@@ -1,0 +1,169 @@
+---
+type: ressource
+title: Recette build Shopify (MCP) — store complet en brouillon, full-auto
+updated: 2026-07-07
+tags: [ecom, build, shopify, mcp, recette]
+---
+
+# 🔧 Recette build Shopify (MCP) — étape 6 du [[📖 PLAYBOOK]]
+
+> LA recette exécutée à l'étape 6 : construire le store complet **en brouillon**, full-auto via les outils MCP Shopify. Une seule étape manuelle dans tout le pipeline : Raji signe le lien de création du store (6.1). Tout le reste, Claude l'exécute.
+> Entrées : BRIEF NICHE + Blueprint + Copy validés. Sortie : store DRAFT complet derrière mot de passe, prêt pour la passe SEO (étape 7) puis le [[_Ressources/SHIP GATE (checklist)]].
+
+---
+
+## Pré-requis (bloquants — vérifier avant de toucher au MCP)
+
+| # | Pré-requis | Où vérifier |
+|---|---|---|
+| 1 | `Niches/<niche>/BRIEF NICHE.md` statut `validé` (persona + offre remplis) | [[_Templates/BRIEF NICHE (template)]] rempli |
+| 2 | `Niches/<niche>/Blueprint store.md` complet (pages, sections, tokens) | [[_Templates/Blueprint store (template)]] |
+| 3 | `Niches/<niche>/Copy.md` complet — chaque bloc mappé à une section du blueprint | sortie étape 5 |
+| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et conformes [[_Ressources/Conformité HALAL (e-commerce)]] : zéro visage d'homme, aucune femme, produit fidèle jamais déformé | `Niches/<niche>/assets/` |
+| 5 | Ligne DASHBOARD à jour, statut `build` | [[🗂️ DASHBOARD]] |
+
+Un pré-requis manque → retour à l'étape correspondante du [[📖 PLAYBOOK]]. On ne « comblera pas pendant le build ».
+
+---
+
+## 6.1 — Création du store (SEULE étape manuelle)
+
+1. `get-new-store-previews` avec une description courte de la niche (angle du BRIEF, pas de jargon interne). Générer 2-3 variantes de description si les previews sont faibles.
+2. Présenter les previews à Raji : thème, produits pré-installés, rendu. `get-storefront-generation` pour suivre une génération en cours, `claim-storefront-preview` si un preview doit être réclamé.
+3. **Raji signe via le lien d'inscription du preview choisi** → le store réel existe. C'est la seule action manuelle du pipeline ; tout ce qui suit est full-auto.
+4. Noter immédiatement dans [[🗂️ DASHBOARD]] : nom du store, domaine `.myshopify.com`, niche associée. **Le mapping niche ↔ store vit dans le DASHBOARD, nulle part ailleurs.**
+
+## 6.2 — Ciblage du store (avant TOUTE écriture)
+
+1. `switch-shop` vers le store de la niche en cours.
+2. `get-shop-info` → comparer nom + domaine avec la ligne DASHBOARD. **Correspondance exacte ou on s'arrête.**
+3. Règle : une niche = un store. Erreur classique à bannir : écrire des produits de la niche A sur le store de la niche B parce qu'un `switch-shop` d'une session précédente traînait. **`get-shop-info` se relance en début de chaque session de build et après tout `switch-shop`.**
+
+## 6.3 — Produits (DRAFT systématique)
+
+Pour chaque produit du blueprint, `create-product` avec :
+
+| Champ | Source | Règle |
+|---|---|---|
+| statut | — | **DRAFT, toujours.** Jamais ACTIVE au build. |
+| titre | Copy.md | mot-clé principal du BRIEF inclus |
+| description | Copy.md | 100 % vraie (matière, dimensions, origine réelles) — GATE HALAL |
+| prix | BRIEF section offre | prix psychologique validé étape 3 |
+| compare-at (prix barré) | BRIEF `prix_barre_justifie` | **uniquement si le prix barré est vrai** (prix réellement pratiqué avant) — sinon champ vide. GATE HALAL. |
+| variantes | BRIEF/blueprint | tailles/couleurs réelles du fournisseur uniquement |
+| SKU | convention `<NICHE>-<PROD>-<VAR>` | unique, traçable au fournisseur |
+| images | `Niches/<niche>/assets/` | URLs si hébergées ; ordre = blueprint |
+| alt text | Copy.md | descriptif + mot-clé (pré-travail étape 7) |
+| poids | fiche fournisseur | réel — pilote les frais de port |
+
+- **Upload direct d'images** (pas d'URL publique) : `fileCreate` via `graphql_mutation` — vérifier le schéma exact via `search_docs_chunks` d'abord (règle 6.5), puis attacher les fichiers au produit.
+- Vérifier chaque création : `get-product` → statut DRAFT confirmé, prix, variantes, images présentes. `search_products` en fin de passe pour lister tout ce qui existe et croiser avec le blueprint (rien en trop, rien en moins).
+- `update-product` pour toute correction — jamais recréer un doublon.
+
+## 6.4 — Collections
+
+Les collections = les pages d'atterrissage du blueprint, pas des grilles nues (critère SEO du SHIP GATE).
+
+1. `create-collection` pour chaque collection du blueprint : titre + texte d'intro tirés de Copy.md.
+2. Peuplement : `add-to-collection` (manuel) ou règles automatiques (par tag/type produit) si le blueprint le prévoit — préférer les règles automatiques quand la niche aura des produits ajoutés plus tard.
+3. Vérifier : `get-collection` (contenu, texte d'intro en place), `search_collections` pour l'inventaire complet. `update-collection` pour corriger.
+
+## 6.5 — Pages, menus, blog (GraphQL)
+
+Pas d'outil dédié → `graphql_mutation`. **RÈGLE ABSOLUE : jamais deviner un schéma GraphQL.** Pour chaque mutation nouvelle :
+
+1. `search_docs_chunks` — trouver la mutation et ses exemples officiels.
+2. `graphql_schema` — vérifier champs/types exacts.
+3. `validate_graphql_codeblocks` — valider le bloc AVANT exécution.
+4. `graphql_mutation` — exécuter. Lire `userErrors` dans la réponse, pas seulement le code HTTP.
+
+À créer :
+
+- **Pages légales FR/EU** (contenu = Copy.md) : mentions légales · CGV · politique de retour (rétractation 14 j EU) · politique de confidentialité (RGPD) · page livraison (délai ≤ 30 j + transparence sur-commande — GATE HALAL).
+- **Pages contenu** du blueprint (à propos, FAQ, guide).
+- **Menus** : menu principal + footer selon le blueprint (le footer porte les liens légaux).
+- **Blog** si le blueprint en prévoit un (articles = étape 7/9, pas ici).
+
+Les lectures de contrôle passent par `graphql_query` (même règle de validation pour toute requête non triviale).
+
+## 6.6 — Thème
+
+- Settings du thème (couleurs, typo, espacements) = design tokens du blueprint (cf [[_Ressources/Design tokens (système)]]), appliqués via `graphql_mutation` quand l'API le permet (même protocole de validation qu'en 6.5 — `search_docs_chunks` sur les capacités theme/OS 2.0 d'abord).
+- Sections de la home : ordre et contenu selon le blueprint, textes de Copy.md.
+- **Ce qui n'est pas faisable par API** (réglages theme editor non exposés, réorganisation fine de sections) : le lister explicitement dans `Niches/<niche>/Build — reste manuel.md` pour Raji, avec la valeur exacte à saisir. Objectif : liste la plus courte possible — tout ce qui peut passer par l'API y passe.
+
+## 6.7 — Réglages commerce
+
+| Réglage | Valeur | Règle |
+|---|---|---|
+| Livraison | délai affiché ≤ 30 j ET tenable | GATE HALAL — affiché page livraison + page produit |
+| Zones d'expédition | France d'abord, EU selon BRIEF | tarifs = coûts réels fournisseur + marge port |
+| TVA / prix | prix TTC, taxes incluses (marché FR/EU) | vérifier le réglage « inclure la TVA dans les prix » |
+| Paiement | Shopify Payments + PayPal + paiement express | si activation manuelle requise → checklist datée pour Raji dans `Build — reste manuel.md` |
+| Inventaire | `set-inventory` : **stock réel uniquement** | jamais de stock gonflé ni de fausse rareté — GATE HALAL. `get-inventory-levels` pour contrôler. |
+
+## 6.8 — Promo de lancement
+
+- `create-discount` : code réel (ex. `LANCEMENT10`), pourcentage tiré de la section offre du BRIEF, **date de fin réelle et respectée** (mécanisme `urgence_reelle` du BRIEF — jamais de compte à rebours bidon, GATE HALAL).
+- Le code et sa date de fin partent dans Copy.md/annonce ET dans le DASHBOARD (pour que la date soit tenue).
+
+## 6.9 — Mode brouillon (état de sortie de l'étape 6)
+
+État obligatoire à la fin du build :
+
+- [ ] Tous les produits en **DRAFT** (contrôle : `search_products` + `get-product` par échantillon)
+- [ ] Store **sous mot de passe** (protection storefront active)
+- [ ] Rien d'indexable, rien d'achetable publiquement
+
+**Bascule live — étape 8 uniquement, APRÈS SHIP GATE 5/5 GO + GO explicite de Raji :**
+
+1. `bulk-update-product-status` → ACTIVE sur les produits validés.
+2. Retirer le mot de passe du store.
+3. DASHBOARD → statut `live`, date notée.
+
+Aucune de ces deux actions ne s'exécute à l'étape 6, jamais.
+
+---
+
+## Étape 10 — Feedback loop (analytics → wiki)
+
+À J+7 et J+30 après le live, `run-analytics-query` (ShopifyQL). Exemples concrets :
+
+```shopifyql
+FROM sessions SHOW sessions, conversion_rate GROUP BY day SINCE -30d
+```
+```shopifyql
+FROM sales SHOW total_sales, orders, average_order_value GROUP BY day SINCE -30d
+```
+```shopifyql
+FROM sales SHOW total_sales, net_quantity GROUP BY product_title SINCE -30d ORDER BY total_sales DESC LIMIT 10
+```
+```shopifyql
+FROM sessions SHOW sessions, conversion_rate GROUP BY referrer_source SINCE -30d ORDER BY sessions DESC
+```
+
+Compléter par `list-orders` / `get-order` (détail commandes) et `list-customers` (récurrence). Export des résultats → `raw/` (fichier daté) → ingest wiki (mode INTELLIGENCE, cf [[CLAUDE.md]] · [[wiki/index]]) : offre qui convertit, top produits, source de trafic gagnante. Le store N+1 part plus intelligent.
+
+---
+
+## Erreurs courantes (à bannir)
+
+| Erreur | Conséquence | Parade |
+|---|---|---|
+| Écrire sur le mauvais store | produits de la niche A pollués chez B, nettoyage pénible | `get-shop-info` avant toute écriture + après chaque `switch-shop` ; croiser avec le mapping [[🗂️ DASHBOARD]] |
+| Schéma GraphQL deviné | mutation qui échoue ou écrit à moitié, `userErrors` ignorées | toujours `search_docs_chunks` → `graphql_schema` → `validate_graphql_codeblocks` avant `graphql_mutation` |
+| Produit créé ACTIVE par accident | produit visible/achetable avant SHIP GATE | statut DRAFT explicite à chaque `create-product` + contrôle `search_products` en fin de passe |
+| Compare-at fictif | prix barré mensonger = GATE HALAL violé | compare-at seulement si `prix_barre_justifie` du BRIEF est rempli et vrai |
+| Stock inventé | fausse rareté = GATE HALAL violé | `set-inventory` = stock réel fournisseur uniquement |
+| Oubli du mapping DASHBOARD | session suivante ne sait plus quel store = quelle niche | noter store + domaine dans le DASHBOARD dès 6.1, avant tout build |
+| Doublon de produit au lieu d'update | catalogue incohérent | `search_products` avant création ; correction = `update-product` |
+
+---
+
+## Vérification de bout en bout (avant de déclarer l'étape 6 finie)
+
+1. Store en mode brouillon : passer le mot de passe via le navigateur (skill `playwright-cli`).
+2. Parcours complet : home → collection → page produit → ajout panier → checkout jusqu'à l'écran de paiement (commande test Shopify si activée — puis l'annuler).
+3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au [[_Ressources/SHIP GATE (checklist)]] (étape 8).
+4. Contrôler pendant le parcours : frais de port annoncés avant checkout, délai ≤ 30 j visible, pages légales accessibles depuis le footer, zéro lien mort, zéro placeholder.
+5. MAJ [[🗂️ DASHBOARD]] (statut `build` → `seo`) + entrée [[📜 Journal sessions]]. Étape suivante : passe SEO ([[📖 PLAYBOOK]] étape 7).

@@ -1,0 +1,79 @@
+---
+type: ressource
+title: SHIP GATE — checklist GO/NO-GO avant live
+updated: 2026-07-07
+tags: [ecom, gate, cro, seo, perf, brand]
+---
+
+# 🚦 SHIP GATE — checklist GO/NO-GO
+
+> Aucun store ne passe live sans dérouler cette checklist **dans l'ordre**. Un critère rate → NO-GO, on corrige, on repasse le gate. Le GO final appartient à Raji (après présentation screenshots + checklist).
+> Ordre = logique de confiance : un store halal mais moche ne convertit pas ; un store beau mais lent perd le trafic qu'il a gagné.
+
+---
+
+## 0. ☪️ HALAL — veto absolu
+
+Checklist complète : [[Conformité HALAL (e-commerce)]]. Résumé :
+
+- [ ] Produit licite, pas de contrefaçon ni marque copiée
+- [ ] Descriptions 100 % vraies (matière, origine, état, dimensions réelles)
+- [ ] Zéro avis/témoignage/chiffre inventé (pas de faux compteurs de ventes, pas de « 2 847 clients satisfaits » sorti de nulle part)
+- [ ] Zéro fausse urgence / fausse rareté (pas de compte à rebours bidon, pas de « plus que 3 en stock » mensonger)
+- [ ] Images : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle (jamais déformé)
+- [ ] Délai de livraison annoncé ≤ 30 j ET tenable ; transparence sur-commande/dropshipping
+- [ ] Fournisseur fiable identifié, paiement intégral à la commande
+
+**Un seul item rate → NO-GO immédiat. Pas de discussion.**
+
+## 1. 🎨 BRAND — le store inspire confiance
+
+- [ ] Design tokens appliqués partout (palette, typo, espacements — cf [[Design tokens (système)]]) : zéro section qui « sort du thème »
+- [ ] Logo + favicon en place, cohérents avec la direction_art du BRIEF
+- [ ] Direction artistique = celle du BRIEF NICHE (mood, couleurs, références) — pas un thème Shopify par défaut
+- [ ] Photos produit cohérentes entre elles (même style, même lumière)
+- [ ] Zéro texte lorem/placeholder, zéro lien mort, zéro page vide
+- [ ] Pages légales complètes : mentions légales, CGV, politique de retour (rétractation 14 j EU), confidentialité (RGPD), livraison
+- [ ] Le store pourrait passer pour une marque, pas pour un dropship monté en 2 h
+
+## 2. 💰 CRO — chaque écran pousse vers l'achat
+
+- [ ] Above-the-fold page produit : photo + promesse (angle du BRIEF) + prix + CTA visibles sans scroll (mobile d'abord)
+- [ ] Preuve sociale RÉELLE présente (avis véridiques, garantie, badges paiement) — jamais inventée
+- [ ] Offre claire : prix psychologique + stack de valeur + garantie visibles (section offre du BRIEF)
+- [ ] Objections du BRIEF traitées : chaque objection listée a sa réponse sur la page (FAQ, section dédiée, garantie)
+- [ ] Friction checkout minimale : paiement express activé, frais de port annoncés avant le checkout
+- [ ] Un seul objectif par page — pas de liens qui fuient hors du funnel sur la page produit
+- [ ] Panier/checkout testés de bout en bout (commande test)
+
+## 3. 🔍 SEO — le store peut gagner du trafic gratuit
+
+- [ ] Title + meta description uniques sur chaque page (mots-clés du BRIEF, intention respectée)
+- [ ] H1 unique par page, hiérarchie Hn propre
+- [ ] Schema JSON-LD : Product (prix, dispo, avis réels si présents) + Organization + BreadcrumbList — validés
+- [ ] Alt text descriptif sur toutes les images
+- [ ] Collections = pages d'atterrissage travaillées (texte d'intro, pas des grilles nues)
+- [ ] Maillage interne : produits ↔ collections ↔ pages contenu
+- [ ] Sitemap accessible, robots.txt sain, aucune page utile en noindex
+
+## 4. ⚡ PERF — le store est rapide
+
+- [ ] Images compressées + dimensionnées (pas de 4000 px pour une vignette), lazy-loading actif
+- [ ] Poids page produit raisonnable (< ~2 Mo), pas d'apps/scripts inutiles installés
+- [ ] Test mobile réel : le store se charge et se lit correctement sur un téléphone
+- [ ] Aucune ressource cassée (console propre)
+- [ ] Core Web Vitals estimés verts (LCP < 2,5 s) — mesurer, pas supposer
+
+---
+
+## Verdict
+
+| Gate | Résultat | Notes |
+|---|---|---|
+| HALAL | ⬜ GO / ⬜ NO-GO | |
+| Brand | ⬜ GO / ⬜ NO-GO | |
+| CRO | ⬜ GO / ⬜ NO-GO | |
+| SEO | ⬜ GO / ⬜ NO-GO | |
+| Perf | ⬜ GO / ⬜ NO-GO | |
+
+**Live = 5/5 GO + validation Raji.** Copier ce verdict rempli dans `Niches/<niche>/` + noter la date dans [[🗂️ DASHBOARD]].
