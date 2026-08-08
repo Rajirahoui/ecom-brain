@@ -21,3 +21,7 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 ## [2026-08-08] schema-change | restructuration 6 cerveaux | _Brains/_Ressources/_Templates dissous dans 00_CERVEAU_MERE + 5 cerveaux spécialisés ; HALAL et SHIP GATE dans la Mère ; discipline de liens contraignante (CLAUDE.md) outillée par _Scripts/graph_audit.py et delink.py ; modularité du graph -0,009 -> +0,392 ; champ brains: renommé cerveaux:
 
 ## [2026-08-08] ingest | Google Ads / Shopping (Yass Fox, 2025-01-16) | 1re source du wiki : 17 claims horodatées, dont Merchant Center exigeant des délais décomposés identiques au site (converge avec le gate HALAL) et seuils de volume de recherche asserted par un vendeur de formation ; résultats d'élèves marqués speculation, non republiables
+
+## [2026-08-08] ingest | concept-extract:2025-01-16-guide-complet-google-ads | 12 concepts + 5 entites + 2 topics crees, 7 relations, 0 doublon (wiki vierge) ; 8 candidats ecartes par le filtre qualite ; champ cerveaux: etendu a MERE
+
+## [2026-08-08] refactor | hygiene du noyau | CLAUDE.md 275 -> 190 lignes (-31% de contexte par tour) : bloc INTELLIGENCE deplace en wiki/_SCHEMA.md derriere un pointeur, table des skills et specificites Shopify degonflees (duplication), via le skill writing-for-agents

@@ -18,15 +18,31 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
-_(vide)_
+- [[Google Ads]] — Google Ads · cerveaux : INTENTION, META
+- [[Google Merchant Center]] — Google Merchant Center · cerveaux : INTENTION, TECHNIQUE
+- [[Google Shopping]] — Google Shopping · cerveaux : INTENTION
+- [[Shopify]] — Shopify · cerveaux : TECHNIQUE
+- [[Simprosys]] — Simprosys · cerveaux : TECHNIQUE, INTENTION
 
 ## Concepts
 
-_(vide)_
+- [[CPC]] — CPC · cerveaux : INTENTION, META
+- [[Demande existante vs interruption]] — Demande existante vs interruption · cerveaux : INTENTION, META, NICHE
+- [[Délai de livraison annoncé]] — Délai de livraison annoncé · cerveaux : MERE, TECHNIQUE, NICHE
+- [[Effet wow]] — Effet wow · cerveaux : NICHE, META
+- [[Flux produit]] — Flux produit · cerveaux : INTENTION, TECHNIQUE
+- [[Isolement produit gagnant]] — Isolement produit gagnant · cerveaux : INTENTION, META
+- [[ROAS]] — ROAS · cerveaux : INTENTION, META, NICHE
+- [[Règle de coupe]] — Règle de coupe · cerveaux : INTENTION, META
+- [[Rétractation 14 jours]] — Rétractation 14 jours · cerveaux : MERE, TECHNIQUE, CREATION
+- [[Stratégie d'enchère]] — Stratégie d'enchère · cerveaux : INTENTION, META
+- [[Suivi de conversion]] — Suivi de conversion · cerveaux : INTENTION, META, TECHNIQUE
+- [[Volume de recherche]] — Volume de recherche · cerveaux : INTENTION, NICHE
 
 ## Topics
 
-_(vide — rare, grandes catégories stables seulement)_
+- [[Acquisition payante]] — Acquisition payante
+- [[Conformité marchande]] — Conformité marchande
 
 ## Syntheses
 
