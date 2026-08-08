@@ -5,8 +5,10 @@
 filters:
   and:
     - 'type == "niche"'
-    - not:
-        - 'file.inFolder("_Templates")'
+    # filtre POSITIF : une niche réelle vit dans Niches/. Exclut donc tout gabarit,
+    # où qu'il soit rangé — l'ancienne exclusion visait _Templates/, dossier dissous
+    # lors du passage aux 6 cerveaux, ce qui laissait le gabarit s'afficher en fausse niche.
+    - 'file.inFolder("Niches")'
 
 formulas:
   jours_depuis_maj: 'if(updated, (today() - date(updated)).days, "")'
