@@ -30,7 +30,7 @@ Chaque décision (`NOUVEAU` / `ENRICHIT` / `LIÉ`) doit apparaître dans le rapp
 
 ## Étape 4bis — `cerveaux:`
 
-Pour chaque candidat retenu, déduire quel(s) cerveau(x) (`INTENTION`/`CREATION`/`TECHNIQUE`/`NICHE`/`META`) consommeraient cette connaissance — d'après le contenu de la claim (pricing → `CREATION`, hook publicitaire → `META`, pattern de conversion visuelle → `TECHNIQUE`, vocabulaire/douleur client → `CREATION`, mot-clé/SERP → `INTENTION`, critère de validation produit → `NICHE`). Vide si vraiment général (aucun cerveau spécifique). Ne pas cocher tous les cerveaux par défaut — ça viderait le filtre de son utilité.
+Pour chaque candidat retenu, déduire quel(s) cerveau(x) (`MERE`/`INTENTION`/`CREATION`/`TECHNIQUE`/`NICHE`/`META`) consommeraient cette connaissance — d'après le contenu de la claim (pricing → `CREATION`, hook publicitaire → `META`, pattern de conversion visuelle → `TECHNIQUE`, vocabulaire/douleur client → `CREATION`, mot-clé/SERP → `INTENTION`, critère de validation produit → `NICHE`, contrainte valable sur toutes les niches → `MERE`). Vide si vraiment général (aucun cerveau spécifique). Ne pas cocher tous les cerveaux par défaut — ça viderait le filtre de son utilité.
 
 ## Étape 5 — Relations
 

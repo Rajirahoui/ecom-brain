@@ -1,7 +1,8 @@
-# CLAUDE.md — Ecom Brain : Usine à stores Shopify (Modes, Routing, Pipeline & Schéma Wiki)
+# CLAUDE.md — Ecom Brain : usine à stores Shopify
 
-> À lire au début de chaque session. Ce projet a DEUX modes. On route d'abord, on agit ensuite.
-> Cloné du système Vinted (méthode prouvée), adapté à la **création de stores Shopify par niche**, full-auto via **Shopify MCP** (API officielle — zéro risque ToS). Marché = **France/EU** par défaut.
+> Constitution du vault, lue au début de chaque session. **On route d'abord, on agit ensuite.**
+> Une niche entre, un store optimisé sort — full-auto via **Shopify MCP** (API officielle, zéro risque ToS). Marché **France/EU** par défaut.
+> Ce fichier tient le routage, la hiérarchie, les gates et la discipline de liens. Tout le reste vit derrière un pointeur : le mode wiki dans [[wiki/_SCHEMA]], la manœuvre Shopify dans le cerveau TECHNIQUE, la carte des skills dans [[_Systeme/Skills — carte d'intégration]].
 
 ---
 
@@ -12,9 +13,12 @@ Projet **opérationnel par défaut**, **intelligence à la demande**.
 | Mode | Quand | Piloté par | Touche |
 |---|---|---|---|
 | **OPÉRATIONNEL** (défaut) | "nouvelle niche", "go store X", brief, design, copy, build, offre, lancement, "où en sommes-nous" | `00_CERVEAU_MERE/00_Orchestrateur.md` (chef) → `📖 PLAYBOOK.md` + le cerveau de l'étape | Niches/, DASHBOARD, Shopify (MCP) |
-| **INTELLIGENCE** (wiki) | "ingest", "query", "lint", "save", déposer un fichier dans `raw/`, "qu'est-ce qu'on sait sur X" | ce CLAUDE.md (§ wiki) + `wiki/index.md` | wiki/ seulement |
+| **INTELLIGENCE** (wiki) | ingest · query · lint · transcribe · concept-extract · une URL ou un fichier déposé · "qu'est-ce qu'on sait sur X" | **[[wiki/_SCHEMA]]** (couches, conventions, opérations, règles) + `wiki/index.md` | wiki/ seulement |
 
-**Règle de routing :** si l'utilisateur veut *créer/optimiser/lancer un store ou une niche* → OPÉRATIONNEL (ne pas lancer le flux wiki). S'il veut *capturer/synthétiser/rappeler une connaissance* → INTELLIGENCE. Si ambigu : faire la tâche opé et **déposer passivement** une note dans le wiki après.
+**Règle de routing :** une demande qui *crée, optimise ou lance* un store ou une niche va en OPÉRATIONNEL ; une demande qui *capture, synthétise ou rappelle* une connaissance va en INTELLIGENCE. Si ambigu : faire la tâche opé, puis **déposer passivement** une note dans le wiki.
+
+> [!note] Lire [[wiki/_SCHEMA]] dès qu'on entre en mode INTELLIGENCE
+> Tout le mode y vit — layout, frontmatter, les 7 opérations, labels de confiance, formats. Il est hors de ce fichier exprès : une session opérationnelle ne le charge jamais.
 
 ## 🧭 Hiérarchie de contrôle (un chef, cinq cerveaux)
 
@@ -171,105 +175,17 @@ Ecom Brain/
 
 ---
 
-## Spécificités Shopify (vs Vinted)
+## 🛒 Invariants Shopify
 
-- **API officielle.** Shopify MCP = sanctionné par la plateforme. Full-auto sans risque ToS — on construit à découvert, pas de cadence humaine à simuler.
-- **Seule étape manuelle incompressible :** la création d'un store passe par un lien d'inscription (`get-new-store-previews` → Raji signe → vrai store). Tout le reste (produits, collections, thème, pages, menus, promos, analytics) = full-auto via MCP.
-- **Multi-stores :** une niche = un store. `switch-shop` pour cibler le bon store avant toute opération. Toujours vérifier avec `get-shop-info` qu'on est sur le bon store avant d'écrire.
-- **Outils dédiés d'abord, GraphQL ensuite :** create-product, create-collection, create-discount… couvrent le courant. Pages, menus, metafields, thème, blogs → `graphql_mutation` (valider avec `graphql_schema` / `search_docs_chunks` avant).
-- **Mode brouillon :** produits créés en `DRAFT`, store derrière mot de passe pendant le build. Passage `ACTIVE`/live = après SHIP GATE + validation Raji (même logique que le mode brouillon Vinted).
-- **Feedback loop :** `run-analytics-query` après lancement → ce qui a converti (offres, pages, produits) retourne au wiki. Le store N+1 part plus intelligent que le store N.
-- **Marché FR/EU :** contenu en français, prix TTC, mentions légales/CGV/rétractation 14 j (droit conso EU), RGPD (bannière cookies, politique de confidentialité).
-- Recette complète : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]].
+Ces quatre-là valent sur **tous** les stores, à toutes les étapes. Le reste de la manœuvre MCP (outils dédiés puis GraphQL, création du store, thème, analytics) vit dans [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] et se lit au moment du build.
 
-## 🧰 Skills & MCP — carte d'intégration (résumé)
+- **Une niche = un store.** `switch-shop` puis `get-shop-info` **avant toute écriture** — le mapping niche ↔ store vit dans `🗂️ DASHBOARD.md`, nulle part ailleurs.
+- **Mode brouillon par défaut.** Produits en `DRAFT`, store sous mot de passe. Le passage en `ACTIVE` se fait à l'étape 8, après SHIP GATE 5/5 et GO de Raji.
+- **Marché FR/EU.** Français, prix TTC, mentions légales, CGV, rétractation 14 j, RGPD.
+- **Tout retour d'expérience remonte au wiki.** `run-analytics-query` après lancement → `raw/` → ingest. Le store N+1 part plus intelligent que le N.
 
-Chaque cerveau **orchestre des skills existants** au lieu de réinventer. Carte complète : [[_Systeme/Skills — carte d'intégration]].
+## 🧰 Skills & MCP
 
-| Cerveau | Skills & MCP principaux |
-|---|---|
-| `01` INTENTION | `claude-seo:seo-audit` / `seo-ecommerce` / `seo-schema` · `keyword-research` · `serp-analysis` · `meta-tags-optimizer` · `marketing-skills:ai-seo` · `marketing-skills:programmatic-seo` · MCP `ubersuggest` |
-| `02` CRÉATION — persona | `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `deep-research` · `marketing-skills:competitor-profiling` |
-| `02` CRÉATION — offres | `marketing-skills:pricing-strategy` · `marketing-skills:lead-magnets` · `marketing-skills:referral-program` · Shopify `create-discount` |
-| `02` CRÉATION — copy | `marketing-skills:copywriting` · `copy-editing` · `humanizer` · `seo-content-writer` · `marketing-skills:email-sequence` |
-| `03` TECHNIQUE | `ui-ux-pro-max` · `marketing-skills:page-cro` / `form-cro` / `popup-cro` · Figma MCP · `shopify-plugin:shopify-liquid` · `playwright-cli` · **Shopify MCP** (étape 6) |
-| `04` NICHE | `deep-research` · `marketing-skills:competitor-profiling` · `firecrawl` · `keyword-research` · `serp-analysis` |
-| `05` META ADS | `marketing-skills:launch-strategy` · `paid-ads` · `ad-creative` · `social-content` · `ab-test-setup` · `analytics-tracking` |
-| images produit (`03`/`05`) | `mcp nanobanana` (gemini_generate_image / gemini_edit_image) — **règles halal appliquées** : zéro visage d'homme, aucune femme |
+Chaque cerveau **orchestre des skills existants** au lieu de réinventer. La répartition complète vit dans [[_Systeme/Skills — carte d'intégration]], et chaque hub de cerveau liste les siens — les consulter là, pas ici.
 
----
-
-# INTELLIGENCE mode — Schéma Wiki
-
-> Actif uniquement en mode INTELLIGENCE (ingest/query/lint/save). Ne jamais lancer ce flux pour une tâche opérationnelle.
-
-## Domaine
-
-Le wiki suit le **e-commerce D2C**, Shopify en sujet principal. Axes : niches et personas, offres et pricing, CRO et design de conversion, copywriting (swipe file), acquisition (ads, SEO, email, organique), fournisseurs et logistique, concurrents et teardowns, plateformes (Shopify, alternatives), régulation (droit conso EU, RGPD, DSA).
-
-## Trois couches
-
-1. **`raw/`** — sources (articles, PDF, transcripts, screenshots, data, exports analytics). **Immuable.** Lecture seule. Images dans `raw/assets/`, transcrits vidéo dans `raw/transcripts/` (produits par `_Scripts/transcribe.sh`, jamais édités à la main).
-2. **`wiki/`** — pages markdown que je rédige et maintiens.
-3. **`CLAUDE.md`** — schéma et règles.
-
-## Layout wiki
-
-```
-wiki/
-  sources/     une page par source (résumé + key takeaways), datée YYYY-MM-DD-<slug>.md
-  entities/    sociétés, marques, fournisseurs, outils, personnes, régulateurs
-  concepts/    sujets récurrents (aov, ltv, awareness-levels, offer-stack, cro-patterns…)
-  topics/      hubs de navigation, grandes catégories stables (Ecommerce, Paid Ads…) — rare, pas de contenu propre
-  syntheses/   analyses multi-sources, thèses, comparaisons
-  queries/     Q&R sauvegardées
-  index.md     catalogue — à lire en premier pour répondre
-  log.md       journal chronologique — append à chaque opération
-```
-
-## Conventions de page
-
-Frontmatter YAML obligatoire :
-
-```yaml
----
-type: source | entity | concept | topic | synthesis | query
-title: Titre lisible
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-tags: [ecom, ...]
-sources: [[source-slug]]
----
-```
-
-`concept`/`entity` portent en plus `aliases: []`, `topics: [[[Topic]]]`, `knowledge_domain: ecommerce|technical|general`, `cerveaux: []` (lequel des 5 cerveaux — `INTENTION`/`CREATION`/`TECHNIQUE`/`NICHE`/`META` — consomme cette connaissance ; vide = général), `relations: [{type, target}]` (types fermés : `dépend_de`/`utilise`/`permet`/`contredit`/`complète`) — schéma complet, anti-doublon et gabarits : [[_Systeme/Recette Knowledge Brain]].
-
-Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire). Une **claim n'est pas un type de page** : elle vit en ligne dans la section `## Claims` de sa source, jamais en fichier séparé (anti-sprawl) — voir [[_Systeme/Recette Knowledge Brain]].
-
-## Opérations
-
-- **Transcribe** : `_Scripts/transcribe.sh <URL|fichier>` → `raw/transcripts/YYYY-MM-DD-<slug>.md` horodaté (sous-titres existants si dispo, sinon Whisper local — bascule automatique). La capture n'est **pas** une ingestion : elle s'arrête à `raw/`. Recette : [[_Systeme/Recette transcription vidéo]]. Raccourci bout en bout : `/ingest-video`.
-- **Ingest** (high-touch, défaut) : lire la source en entier → discuter 3-6 takeaways + contradictions, **attendre l'OK** → écrire la page source avec ses `## Claims` → MAJ `index.md` → append `log.md` → reporter. Jamais batch sans OK. Contradiction = ajouter la nouvelle claim, garder l'ancienne, lier le conflit (ne jamais supprimer). Ne crée/enrichit **pas** les pages concept/entity — c'est `/concept-extract` (couche 2, [[_Systeme/Recette Knowledge Brain]]), décorrélé exprès pour qu'un souci d'extraction ne pollue jamais un ingest frais.
-- **Concept-extract** (couche 2) : `/concept-extract <slug-source> [--dry-run]` — filtre qualité > quantité, résout contre l'existant (lexical puis jugement Claude, anti-doublon en 3 passes), trace la provenance concept→claim→source→timestamp, propose des relations (types fermés). Gate avant écriture, comme Ingest. Recette : [[_Systeme/Recette Knowledge Brain]].
-- **Query** : lire `index.md` → pages candidates → répondre avec citations `(source: [[slug]])` / `(wiki: [[slug]])`. Si le wiki est insuffisant : le dire, ne pas inventer. Proposer de sauver en `wiki/queries/`.
-- **Lint** : contradictions · stale (>30j) · orphelins · liens cassés · concepts manquants (terme 3+ fois sans page) · lacunes. Triage, pas d'auto-fix.
-- **Hygiène du noyau** (rituel ~mensuel, ou dès qu'une session doit charger beaucoup de contexte pour démarrer) : `CLAUDE.md` trop long/redondant → proposer une compression ; [[🗂️ DASHBOARD]] désynchronisé de l'état réel des niches ; un un fichier de cerveau qui a dérivé de la pratique observée. Triage seulement — aucune réécriture sans l'accord de Raji, le noyau est la constitution.
-- **Feedback loop usine** (spécifique Ecom Brain) : après chaque lancement, les données réelles (analytics Shopify, offres qui convertissent, copy qui vend) s'ingèrent comme n'importe quelle source — `raw/` d'abord, wiki ensuite.
-
-## Règles wiki
-
-- Seul `raw/` fait autorité ; toute claim wiki trace vers une source (sauf synthèses, spéculation autorisée si marquée).
-- Labels de confiance : `cited` / `asserted` / `speculation`.
-- Chiffres = toujours unité + date. Dates absolues.
-- Ne jamais supprimer une claim contredite : ajouter + lier.
-- Pas de fluff, pas d'emoji dans les pages wiki. Une source = une page source.
-- **Git checkpoint** après chaque ingest/save/schema-change (repo racine = `Ecom Brain/`).
-
-## Format log / index
-
-- `log.md` append-only : `## [YYYY-MM-DD] <op> | <sujet> | <détail 1 ligne>` (op ∈ ingest/query/lint/save/refactor/schema-change).
-- `index.md` sections (Sources/Entities/Concepts/Syntheses/Queries), 1 ligne/entrée `- [[slug]] — résumé`, tri = MAJ récente d'abord.
-
-## Boundaries
-
-- En mode wiki : ne **jamais** modifier hors `wiki/`. Ne **jamais** modifier `raw/`. Toujours MAJ index.md + log.md. Flag les contradictions.
+Constante quel que soit le skill : images produit via `mcp nanobanana`, **règles halal appliquées** (zéro visage d'homme visible, aucune femme).
