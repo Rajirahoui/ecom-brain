@@ -22,6 +22,10 @@ _(vide)_
 
 _(vide)_
 
+## Topics
+
+_(vide — rare, grandes catégories stables seulement)_
+
 ## Syntheses
 
 _(vide)_

@@ -3,3 +3,7 @@
 .obsidian/cache
 .DS_Store
 .trash/
+
+# Knowledge Brain — index vectoriel régénérable (brain reindex), jamais la vérité canonique
+.venv-brain/
+wiki/.index/

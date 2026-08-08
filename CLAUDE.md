@@ -180,6 +180,7 @@ wiki/
   sources/     une page par source (résumé + key takeaways), datée YYYY-MM-DD-<slug>.md
   entities/    sociétés, marques, fournisseurs, outils, personnes, régulateurs
   concepts/    sujets récurrents (aov, ltv, awareness-levels, offer-stack, cro-patterns…)
+  topics/      hubs de navigation, grandes catégories stables (Ecommerce, Paid Ads…) — rare, pas de contenu propre
   syntheses/   analyses multi-sources, thèses, comparaisons
   queries/     Q&R sauvegardées
   index.md     catalogue — à lire en premier pour répondre
@@ -192,7 +193,7 @@ Frontmatter YAML obligatoire :
 
 ```yaml
 ---
-type: source | entity | concept | synthesis | query
+type: source | entity | concept | topic | synthesis | query
 title: Titre lisible
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
@@ -201,12 +202,15 @@ sources: [[source-slug]]
 ---
 ```
 
-Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire).
+`concept`/`entity` portent en plus `aliases: []`, `topics: [[[Topic]]]`, `knowledge_domain: ecommerce|technical|general`, `relations: [{type, target}]` (types fermés : `dépend_de`/`utilise`/`permet`/`contredit`/`complète`) — schéma complet, anti-doublon et gabarits : [[_Ressources/Recette Knowledge Brain]].
+
+Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire). Une **claim n'est pas un type de page** : elle vit en ligne dans la section `## Claims` de sa source, jamais en fichier séparé (anti-sprawl) — voir [[_Ressources/Recette Knowledge Brain]].
 
 ## Opérations
 
 - **Transcribe** : `_Scripts/transcribe.sh <URL|fichier>` → `raw/transcripts/YYYY-MM-DD-<slug>.md` horodaté (sous-titres existants si dispo, sinon Whisper local — bascule automatique). La capture n'est **pas** une ingestion : elle s'arrête à `raw/`. Recette : [[_Ressources/Recette transcription vidéo]]. Raccourci bout en bout : `/ingest-video`.
-- **Ingest** (high-touch, défaut) : lire la source en entier → discuter 3-6 takeaways + contradictions, **attendre l'OK** → proposer le plan de pages → écrire (source + entités/concepts cités) → MAJ `index.md` → append `log.md` → reporter. Jamais batch sans OK. Contradiction = ajouter la nouvelle claim, garder l'ancienne, lier le conflit (ne jamais supprimer).
+- **Ingest** (high-touch, défaut) : lire la source en entier → discuter 3-6 takeaways + contradictions, **attendre l'OK** → écrire la page source avec ses `## Claims` → MAJ `index.md` → append `log.md` → reporter. Jamais batch sans OK. Contradiction = ajouter la nouvelle claim, garder l'ancienne, lier le conflit (ne jamais supprimer). Ne crée/enrichit **pas** les pages concept/entity — c'est `/concept-extract` (couche 2, [[_Ressources/Recette Knowledge Brain]]), décorrélé exprès pour qu'un souci d'extraction ne pollue jamais un ingest frais.
+- **Concept-extract** (couche 2) : `/concept-extract <slug-source> [--dry-run]` — filtre qualité > quantité, résout contre l'existant (lexical puis jugement Claude, anti-doublon en 3 passes), trace la provenance concept→claim→source→timestamp, propose des relations (types fermés). Gate avant écriture, comme Ingest. Recette : [[_Ressources/Recette Knowledge Brain]].
 - **Query** : lire `index.md` → pages candidates → répondre avec citations `(source: [[slug]])` / `(wiki: [[slug]])`. Si le wiki est insuffisant : le dire, ne pas inventer. Proposer de sauver en `wiki/queries/`.
 - **Lint** : contradictions · stale (>30j) · orphelins · liens cassés · concepts manquants (terme 3+ fois sans page) · lacunes. Triage, pas d'auto-fix.
 - **Feedback loop usine** (spécifique Ecom Brain) : après chaque lancement, les données réelles (analytics Shopify, offres qui convertissent, copy qui vend) s'ingèrent comme n'importe quelle source — `raw/` d'abord, wiki ensuite.
