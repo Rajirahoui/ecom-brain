@@ -5,7 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "path:00_CERVEAU_MERE",
@@ -70,10 +70,10 @@
   "nodeSizeMultiplier": 1.15,
   "lineSizeMultiplier": 0.8,
   "collapse-forces": false,
-  "centerStrength": 0.15,
-  "repelStrength": 13,
-  "linkStrength": 0.35,
-  "linkDistance": 250,
-  "scale": 0.23,
+  "centerStrength": 0,
+  "repelStrength": 17.4931815486778,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.1815751643013594,
   "close": true
 }

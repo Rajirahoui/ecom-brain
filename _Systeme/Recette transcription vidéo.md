@@ -85,6 +85,12 @@ tags: [ecom, raw, transcript]
 
 Corps = paragraphes horodatés `**[HH:MM:SS]** texte`.
 
+> [!warning] Collision de nom transcript ↔ page source — toujours lier par chemin complet
+> Le transcript (`raw/transcripts/`) et sa page source (`wiki/sources/`) portent **le même nom** : `YYYY-MM-DD-<slug>.md`. Un lien par nom seul, `[[YYYY-MM-DD-mon-slug]]`, est donc **ambigu** — Obsidian tranche tout seul et pas forcément du bon côté.
+> Règle : toute référence à l'un des deux s'écrit en chemin complet, avec libellé si besoin —
+> `[[raw/transcripts/YYYY-MM-DD-mon-slug]]` · `[[wiki/sources/YYYY-MM-DD-mon-slug|Titre lisible]]`.
+> Ça vaut pour le champ `sources:` du frontmatter, pour `wiki/index.md`, et pour toute citation.
+
 > [!warning] `raw/` est immuable
 > On ne corrige pas un transcript, on ne le résume pas dedans, on n'y ajoute pas de notes. Un transcript raté → on relance avec un autre slug et on garde les deux. L'horodatage sert à citer précisément : `(source: [[2026-08-08-mon-slug]] @12:34)` — toute claim du wiki doit pouvoir être vérifiée à la seconde près.
 

@@ -12,7 +12,9 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
-_(vide — premiere ingestion a venir. Backlog : ~/Documents/E-Commerce/ via raw/)_
+- [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites|Google Ads 2025 (Yass Fox)]] — Google Ads/Shopping de A a Z pour Shopify (52 min) : Merchant Center et delais decomposes, flux produit et titre SEO, Shopping Standard avant Performance Max, regle de coupe a ~1,5x le prix de vente, isolement des gagnants. Seuils de volume de recherche `asserted` par un vendeur de formation.
+
+_Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 

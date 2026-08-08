@@ -17,3 +17,7 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 ## [2026-08-08] schema-change | knowledge brain couche 2 | types concept/entity/topic étendus (aliases, relations, knowledge_domain), claims = ligne dans source (pas de fichier), anti-doublon 3 passes phase 1 (lexical + jugement Claude, sans vector DB), /concept-extract décorrélé de /ingest-video ; phase 2 (LanceDB + mlx-community/multilingual-e5-large-mlx + /brain-ask) planifiée, pas codée
 
 ## [2026-08-08] schema-change | mémoire par cerveau + hygiène noyau | suite à ingestion vidéo nath.build (archi "5 cerveaux") : ajout champ brains: (tag, pas de silo physique) sur concept/entity, ligne mémoire ajoutée aux inputs copy/design/marketing (persona/offres l'avaient déjà), rituel Hygiène du noyau ajouté à l'op Lint (CLAUDE.md § Opérations)
+
+## [2026-08-08] schema-change | restructuration 6 cerveaux | _Brains/_Ressources/_Templates dissous dans 00_CERVEAU_MERE + 5 cerveaux spécialisés ; HALAL et SHIP GATE dans la Mère ; discipline de liens contraignante (CLAUDE.md) outillée par _Scripts/graph_audit.py et delink.py ; modularité du graph -0,009 -> +0,392 ; champ brains: renommé cerveaux:
+
+## [2026-08-08] ingest | Google Ads / Shopping (Yass Fox, 2025-01-16) | 1re source du wiki : 17 claims horodatées, dont Merchant Center exigeant des délais décomposés identiques au site (converge avec le gate HALAL) et seuils de volume de recherche asserted par un vendeur de formation ; résultats d'élèves marqués speculation, non republiables
