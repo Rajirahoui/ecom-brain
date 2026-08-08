@@ -134,8 +134,8 @@ Où chaque token atterrit ([[_Ressources/Recette build Shopify (MCP)]] pour l'ex
 
 | Token | Valeur |
 |---|---|
-| fond / surface | crème #FAF6F0 / sable #F0E8DC |
-| accent (CTA) | terracotta #C4633E (texte blanc, AA validé) |
+| fond / surface | crème `#FAF6F0` / sable `#F0E8DC` |
+| accent (CTA) | terracotta `#C4633E` (texte blanc, AA validé) |
 | typo | display serif doux + body sans humaniste, ratio 1.25 |
 | style | radius 16, ombres diffuses, aéré (64-96) |
 
@@ -143,8 +143,8 @@ Où chaque token atterrit ([[_Ressources/Recette build Shopify (MCP)]] pour l'ex
 
 | Token | Valeur |
 |---|---|
-| fond / surface | blanc #FFFFFF / gris froid #F2F4F6 |
-| accent (CTA) | bleu électrique #1D4ED8 (texte blanc, AA validé) |
+| fond / surface | blanc `#FFFFFF` / gris froid `#F2F4F6` |
+| accent (CTA) | bleu électrique `#1D4ED8` (texte blanc, AA validé) |
 | typo | display + body = même sans-serif géométrique (2 graisses), ratio 1.2 |
 | style | radius 4, sans ombres, densité moyenne (32-48) |
 
@@ -152,8 +152,8 @@ Où chaque token atterrit ([[_Ressources/Recette build Shopify (MCP)]] pour l'ex
 
 | Token | Valeur |
 |---|---|
-| fond / surface | blanc cassé #FBFAF7 / lin #EDE9E1 |
-| accent (CTA) | vert olive profond #4A5B3E (texte blanc, AA validé) |
+| fond / surface | blanc cassé `#FBFAF7` / lin `#EDE9E1` |
+| accent (CTA) | vert olive profond `#4A5B3E` (texte blanc, AA validé) |
 | typo | display serif éditorial + body sans discret, ratio 1.333 |
 | style | radius 0, bordures fines, très aéré (96), photos 4:5 |
 
