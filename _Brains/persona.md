@@ -38,7 +38,7 @@ tags: [ecom, brain, persona, research]
 
 ### 3a. Wiki d'abord (avance gratuite)
 
-1. `query` : « qu'est-ce qu'on sait sur `<niche>` / ce persona / ces concurrents ? »
+1. `query` : « qu'est-ce qu'on sait sur `<niche>` / ce persona / ces concurrents ? ». Filtre rapide : `grep -l 'brains:.*persona' wiki/concepts/*.md wiki/entities/*.md` pour les patterns déjà validés (vocabulaire, objections récurrentes, teardowns) avant de creuser plus large.
 2. Un persona adjacent déjà construit (même douleur, autre produit) = 60 % du travail fait. Importer les claims avec citation `(wiki: [[slug]])`.
 3. Vérifier la fraîcheur : claim > 6 mois sur du pricing ou des concurrents → re-vérifier avant d'importer.
 4. Zéro résultat wiki = normal pour une niche neuve ; passer en 3b sans forcer.

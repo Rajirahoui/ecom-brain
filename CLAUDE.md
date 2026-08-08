@@ -202,7 +202,7 @@ sources: [[source-slug]]
 ---
 ```
 
-`concept`/`entity` portent en plus `aliases: []`, `topics: [[[Topic]]]`, `knowledge_domain: ecommerce|technical|general`, `relations: [{type, target}]` (types fermés : `dépend_de`/`utilise`/`permet`/`contredit`/`complète`) — schéma complet, anti-doublon et gabarits : [[_Ressources/Recette Knowledge Brain]].
+`concept`/`entity` portent en plus `aliases: []`, `topics: [[[Topic]]]`, `knowledge_domain: ecommerce|technical|general`, `brains: []` (lequel des 5 cerveaux — `persona`/`offres`/`design`/`copy`/`marketing` — consomme cette connaissance ; vide = général, aucun cerveau spécifique), `relations: [{type, target}]` (types fermés : `dépend_de`/`utilise`/`permet`/`contredit`/`complète`) — schéma complet, anti-doublon et gabarits : [[_Ressources/Recette Knowledge Brain]].
 
 Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire). Une **claim n'est pas un type de page** : elle vit en ligne dans la section `## Claims` de sa source, jamais en fichier séparé (anti-sprawl) — voir [[_Ressources/Recette Knowledge Brain]].
 
@@ -213,6 +213,7 @@ Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]
 - **Concept-extract** (couche 2) : `/concept-extract <slug-source> [--dry-run]` — filtre qualité > quantité, résout contre l'existant (lexical puis jugement Claude, anti-doublon en 3 passes), trace la provenance concept→claim→source→timestamp, propose des relations (types fermés). Gate avant écriture, comme Ingest. Recette : [[_Ressources/Recette Knowledge Brain]].
 - **Query** : lire `index.md` → pages candidates → répondre avec citations `(source: [[slug]])` / `(wiki: [[slug]])`. Si le wiki est insuffisant : le dire, ne pas inventer. Proposer de sauver en `wiki/queries/`.
 - **Lint** : contradictions · stale (>30j) · orphelins · liens cassés · concepts manquants (terme 3+ fois sans page) · lacunes. Triage, pas d'auto-fix.
+- **Hygiène du noyau** (rituel ~mensuel, ou dès qu'une session doit charger beaucoup de contexte pour démarrer) : `CLAUDE.md` trop long/redondant → proposer une compression ; [[🗂️ DASHBOARD]] désynchronisé de l'état réel des niches ; un `_Brains/*.md` qui a dérivé de la pratique observée. Triage seulement — aucune réécriture sans l'accord de Raji, le noyau est la constitution.
 - **Feedback loop usine** (spécifique Ecom Brain) : après chaque lancement, les données réelles (analytics Shopify, offres qui convertissent, copy qui vend) s'ingèrent comme n'importe quelle source — `raw/` d'abord, wiki ensuite.
 
 ## Règles wiki

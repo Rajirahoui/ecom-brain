@@ -65,12 +65,19 @@ aliases: [<synonyme 1>, <traduction>, <sigle ou forme longue>]
 entity_kind: société | marque | outil | plateforme | personne | régulateur   # entity seulement
 topics: [[[<Topic>]]]
 knowledge_domain: ecommerce | technical | general
+brains: [persona, offres, design, copy, marketing]   # liste fermée, qui consomme — vide = général
 relations:
   - {type: dépend_de | utilise | permet | contredit | complète, target: "[[<autre page>]]"}
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 tags: [ecom, concept]   # ou entity
 ```
+
+### `brains` — mémoire propre par cerveau, sans silo physique
+
+Chaque cerveau (`persona`/`offres`/`design`/`copy`/`marketing`) doit pouvoir consulter *son* expérience accumulée avant de produire — pas juste écrire au wiki en fin de pipeline (boucle aujourd'hui à sens unique pour `copy`/`design`/`marketing`, déjà bidirectionnelle pour `persona`/`offres`). Solution retenue : **un tag, pas un dossier séparé**. Une idée comme `ROAS` peut nourrir `offres` ET `marketing` à la fois — un silo physique (`wiki/copy/`, `wiki/design/`…) forcerait soit un doublon, soit un choix arbitraire, et casserait l'anti-doublon déjà en place. Le tag `brains:` en frontmatter donne à chaque cerveau une vue filtrée du même wiki partagé, sans dupliquer le stockage.
+
+Protocole (ajouté aux inputs de chaque `_Brains/*.md`) : avant de produire, `grep -l 'brains:.*\b<nom-cerveau>\b' wiki/concepts/*.md wiki/entities/*.md`, trier par `updated` décroissant, lire les pertinents. `/concept-extract` renseigne ce champ à la création/enrichissement — déduit du `knowledge_domain` et du contenu de la claim (ex. une claim sur le pricing → `offres`, sur un hook publicitaire → `marketing`+`copy`).
 
 `relations` = liste **fermée** de 5 types. Ne pas inventer de types au fil de l'eau (ça re-complexifie le graph). Si aucun des 5 ne convient, la relation n'est probablement pas assez fondée pour être encodée — la mentionner en prose dans « Concepts liés » plutôt.
 

@@ -29,6 +29,7 @@ Position dans le pipeline :
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` | vocabulaire exact · douleurs classées · désirs · objections+réponses · awareness · angle · offre · preuve · seo · anti-références |
 | Blueprint | `Niches/<niche>/Blueprint store.md` | liste des pages + sections → un bloc de copy par section |
 | Specs fournisseur | dossier niche / wiki | dimensions, matières, délais RÉELS (jamais embellis) |
+| Mémoire wiki | `grep -l 'brains:.*copy' wiki/concepts/*.md wiki/entities/*.md` | swipe file, hooks/frameworks qui ont marché sur d'autres niches, patterns SEO copy déjà validés — `query` avant d'écrire à froid |
 
 **Output : `Niches/<niche>/Copy.md`** — chaque bloc porte l'ID de la section blueprint qu'il remplit :
 

@@ -4,6 +4,7 @@ title: <Nom du concept>
 aliases: [<synonyme 1>, <synonyme 2>]
 topics: [[[<Topic>]]]
 knowledge_domain: ecommerce | technical | general
+brains: [persona, offres, design, copy, marketing]   # lequel(s) consomme cette connaissance — vide = général
 relations:
   - {type: dépend_de, target: "[[<autre concept>]]"}
 created: YYYY-MM-DD

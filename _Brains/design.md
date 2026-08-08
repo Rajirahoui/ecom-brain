@@ -31,6 +31,7 @@ Position dans le pipeline :
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` | direction_art (mood, palette, références, **anti-références**) · persona (démo, prix psychologique) · objections+réponses · preuve dispo à J0 · angle · offre · concurrents |
 | Photos/specs produit | dossier niche / fournisseur | vraies photos (base img2img), dimensions réelles |
 | Système tokens | [[_Ressources/Design tokens (système)]] | méthode de dérivation palette/typo/espacements |
+| Mémoire wiki | `grep -l 'brains:.*design' wiki/concepts/*.md wiki/entities/*.md` | patterns CRO/layout déjà validés (quelle section convertit, quel ordre), anti-références confirmées — `query` avant de composer le blueprint |
 
 **Output : `Niches/<niche>/Blueprint store.md`** ([[_Templates/Blueprint store (template)]] rempli) — pour chaque page : liste ordonnée de sections avec ID `[BP-...]`, chacune portant `brief_applique:` (le champ du BRIEF qui la justifie) + le mapping section/block Shopify. C'est ce fichier que [[_Brains/copy]] et l'étape 6 exécutent tel quel.
 

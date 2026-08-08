@@ -28,6 +28,10 @@ Pour chaque candidat retenu : `concept` (idée précise et durable) vs `entity` 
 
 Chaque décision (`NOUVEAU` / `ENRICHIT` / `LIÉ`) doit apparaître dans le rapport avec sa raison en une ligne.
 
+## Étape 4bis — `brains:`
+
+Pour chaque candidat retenu, déduire quel(s) cerveau(x) (`persona`/`offres`/`design`/`copy`/`marketing`) consommeraient cette connaissance — d'après le contenu de la claim (pricing → `offres`, hook publicitaire → `marketing`+`copy`, pattern de conversion visuelle → `design`, vocabulaire/douleur client → `persona`). Vide si vraiment général (aucun cerveau spécifique). Ne pas cocher tous les cerveaux par défaut — ça viderait le filtre de son utilité.
+
 ## Étape 5 — Relations
 
 Proposer des relations seulement si la claim ou le contexte les affirme réellement (liste fermée : `dépend_de`, `utilise`, `permet`, `contredit`, `complète`). Ne jamais inventer une relation pour enrichir le graph artificiellement.

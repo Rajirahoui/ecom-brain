@@ -32,6 +32,7 @@ Un cerveau marketing qui réinvente le persona, invente un angle ou improvise un
 | Copy | `Niches/<niche>/Copy.md` | table de voix · hero · séquence bienvenue (contenu écrit par [[_Brains/copy]] §3.i) |
 | Store live | Shopify (MCP) | URL, produits ACTIVE, discount de lancement existant |
 | Verdict SHIP GATE | `Niches/<niche>/` | GO daté par Raji |
+| Mémoire wiki | `grep -l 'brains:.*marketing' wiki/concepts/*.md wiki/entities/*.md` | canaux/créas/angles qui ont gagné ou perdu sur d'autres lancements — `query` avant de fixer le plan 30 j |
 
 **Output : `Niches/<niche>/Plan lancement.md`** ([[_Templates/Plan lancement (template)]]) contenant :
 

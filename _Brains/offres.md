@@ -28,7 +28,7 @@ Position dans le pipeline :
 |---|---|---|
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` | douleurs classées · désirs · objections · prix psychologique (déjà payé, seuil "trop cher", seuil "trop cheap") · preuve dispo à J0 · table concurrents (§8) |
 | Coûts réels | fournisseur / dossier niche | COGS unitaire, port fournisseur→client, frais paiement, budget pub estimé par vente |
-| Wiki | [[wiki/index]] | offres gagnantes de niches précédentes, patterns pricing (`query` avant de partir de zéro) |
+| Wiki | [[wiki/index]] · `grep -l 'brains:.*offres' wiki/concepts/*.md wiki/entities/*.md` | offres gagnantes de niches précédentes, patterns pricing (`query` avant de partir de zéro) |
 
 **Output : section `offre` du BRIEF remplie**, format du template :
 
