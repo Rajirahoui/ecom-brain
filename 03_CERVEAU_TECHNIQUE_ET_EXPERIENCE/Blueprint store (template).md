@@ -7,9 +7,9 @@ tags: [ecom, template, design, blueprint]
 
 # 🏗️ Blueprint store — `<niche>`
 
-> Rempli par [[_Brains/design]] à l'étape 4 du [[📖 PLAYBOOK]]. Copier dans `Niches/<niche>/Blueprint store.md`.
-> Consomme le [[_Templates/BRIEF NICHE (template)|BRIEF NICHE]] rempli (sections persona, angle, offre, preuve, direction_art) — **chaque section du store cite le champ du BRIEF qui la justifie**. Une section sans justification BRIEF n'existe pas.
-> Exécuté ensuite par l'étape 6 via [[_Ressources/Recette build Shopify (MCP)]].
+> Rempli par [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] à l'étape 4 du [[📖 PLAYBOOK]]. Copier dans `Niches/<niche>/Blueprint store.md`.
+> Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] rempli (sections persona, angle, offre, preuve, direction_art) — **chaque section du store cite le champ du BRIEF qui la justifie**. Une section sans justification BRIEF n'existe pas.
+> Exécuté ensuite par l'étape 6 via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]].
 
 ```yaml
 niche: 
@@ -23,7 +23,7 @@ statut: en cours | validé
 
 ## 1. Tokens instanciés
 
-Dérivés de [[_Ressources/Design tokens (système)]] + champ `direction_art` du BRIEF. Règle 60-30-10 : dominante / secondaire / accent (l'accent = CTA uniquement).
+Dérivés de [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] + champ `direction_art` du BRIEF. Règle 60-30-10 : dominante / secondaire / accent (l'accent = CTA uniquement).
 
 | Token | Valeur | Justification (BRIEF) |
 |---|---|---|
@@ -57,7 +57,7 @@ Anti-références du BRIEF respectées : lister ce qu'on s'interdit (ex : néons
 
 ## 3. Page produit — section par section
 
-Structure de détail : [[_Templates/Page produit (template)]] (copy la remplit à l'étape 5). Colonne « Champ BRIEF » = **obligatoire**, jamais vide.
+Structure de détail : [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]] (copy la remplit à l'étape 5). Colonne « Champ BRIEF » = **obligatoire**, jamais vide.
 
 | # | Section | Contenu | Champ BRIEF qui la justifie |
 |---|---|---|---|
@@ -108,7 +108,7 @@ Règle CRO : sur la page produit, la navigation ne fuit pas hors du funnel (pas 
 
 ## 7. Plan images
 
-Génération : nanobanana (`gemini_generate_image` / `gemini_edit_image`), partir du **vrai produit fournisseur**. Rappel halal (veto — [[_Ressources/Conformité HALAL (e-commerce)]] §5) : **zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle, jamais déformé, zéro caractéristique visuelle inventée**.
+Génération : nanobanana (`gemini_generate_image` / `gemini_edit_image`), partir du **vrai produit fournisseur**. Rappel halal (veto — [[00_CERVEAU_MERE/04_Conformité HALAL]] §5) : **zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle, jamais déformé, zéro caractéristique visuelle inventée**.
 
 | Produit | Nb visuels | Mise en scène | Consignes nanobanana (prompt/edit) | Check halal |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Minimum par produit : 1 packshot propre · 1 contexte d'usage · 1 détail mati�
 
 ## 8. Mapping Shopify
 
-Comment chaque bloc du blueprint se pose dans Shopify (exécution : [[_Ressources/Recette build Shopify (MCP)]]).
+Comment chaque bloc du blueprint se pose dans Shopify (exécution : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]]).
 
 | Bloc blueprint | Implémentation Shopify | Outil MCP |
 |---|---|---|
@@ -143,7 +143,7 @@ Comment chaque bloc du blueprint se pose dans Shopify (exécution : [[_Ressource
 | Scripts tiers | 0 hors tracking prévu au plan de mesure |
 | LCP visé | < 2,5 s mobile |
 
-## 10. Pré-check gates Brand/CRO (avant [[_Ressources/SHIP GATE (checklist)]])
+## 10. Pré-check gates Brand/CRO (avant [[00_CERVEAU_MERE/05_SHIP GATE]])
 
 Mini-checklist à valider AVANT de passer le blueprint à l'étape 5 (copy) :
 

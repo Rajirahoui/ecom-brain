@@ -14,7 +14,7 @@ tags: [ecom, concept]
 
 # <Nom du concept>
 
-> Connaissance précise et durable — pas un terme rencontré une fois. Une seule note par idée, enrichie au fil des sources (cf [[CLAUDE.md]] § INTELLIGENCE, [[_Ressources/Recette transcription vidéo]] § 3). Alias : voir frontmatter — ne jamais créer une 2e note pour un synonyme.
+> Connaissance précise et durable — pas un terme rencontré une fois. Une seule note par idée, enrichie au fil des sources (cf [[CLAUDE.md]] § INTELLIGENCE, [[_Systeme/Recette transcription vidéo]] § 3). Alias : voir frontmatter — ne jamais créer une 2e note pour un synonyme.
 
 ## Définition synthétique
 

@@ -15,7 +15,7 @@ tags: [ecom, entity]
 
 # <Nom de l'entité>
 
-> Société, marque, outil, plateforme, personne ou régulateur — pas une idée (ça, c'est [[_Templates/Concept (template)|concept]]). Ex. : Meta Ads, Shopify, TikTok Shop = entity. CAC, ROAS = concept.
+> Société, marque, outil, plateforme, personne ou régulateur — pas une idée (ça, c'est [[wiki/_gabarits/Concept (template)|concept]]). Ex. : Meta Ads, Shopify, TikTok Shop = entity. CAC, ROAS = concept.
 
 ## Ce que c'est
 

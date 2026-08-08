@@ -7,9 +7,9 @@ tags: [ecom, template, page-produit, copy, cro]
 
 # 🛍️ Page produit — `<produit>`
 
-> Structure de référence d'UNE page produit. Remplie par [[_Brains/copy]] (textes, étape 5) + [[_Brains/design]] (ordre des sections fixé au blueprint, étape 4). Une copie par produit dans `Niches/<niche>/`.
-> Source unique du contenu : le [[_Templates/BRIEF NICHE (template)|BRIEF NICHE]] rempli — vocabulaire du persona, angle, objections, preuve. Chaque bloc cite son champ BRIEF.
-> Build : les champs de ce fichier alimentent `create-product` + theme sections (cf [[_Ressources/Recette build Shopify (MCP)]], [[_Templates/Blueprint store (template)]] §3 et §8).
+> Structure de référence d'UNE page produit. Remplie par [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] (textes, étape 5) + [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] (ordre des sections fixé au blueprint, étape 4). Une copie par produit dans `Niches/<niche>/`.
+> Source unique du contenu : le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] rempli — vocabulaire du persona, angle, objections, preuve. Chaque bloc cite son champ BRIEF.
+> Build : les champs de ce fichier alimentent `create-product` + theme sections (cf [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]], [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] §3 et §8).
 
 ```yaml
 produit: 
@@ -67,7 +67,7 @@ Vocabulaire EXACT du persona (BRIEF §1 — jamais notre jargon). Chaque bénéf
 
 ## Bloc preuve (RÉELLE, disponible à J0)
 
-Store neuf = pas d'avis. Interdit d'en inventer ([[_Ressources/Conformité HALAL (e-commerce)]] §3). On compense :
+Store neuf = pas d'avis. Interdit d'en inventer ([[00_CERVEAU_MERE/04_Conformité HALAL]] §3). On compense :
 
 - **Garantie** (texte exact, conditions honnêtes) :
 - **Démonstration honnête** (visuel/vidéo du produit réel, gros plan matière) :
@@ -127,11 +127,11 @@ Règle CRO : cross-sell en bas de page uniquement — rien ne détourne du CTA p
   - [ ] PAS de aggregateRating/review tant qu'il n'existe aucun avis réel (schema mensonger = HALAL §3 + pénalité Google)
 - **Maillage** : lien vers la collection parente + 1-2 pages contenu si existantes.
 
-Validation finale à l'étape 7 (passe SEO) puis [[_Ressources/SHIP GATE (checklist)]] §3.
+Validation finale à l'étape 7 (passe SEO) puis [[00_CERVEAU_MERE/05_SHIP GATE]] §3.
 
 ## ☪️ Checklist HALAL du produit
 
-Extrait de [[_Ressources/Conformité HALAL (e-commerce)]] — à cocher AVANT le build (étape 6). Un item rate → le produit ne se crée pas.
+Extrait de [[00_CERVEAU_MERE/04_Conformité HALAL]] — à cocher AVANT le build (étape 6). Un item rate → le produit ne se crée pas.
 
 - [ ] Produit licite, pas de contrefaçon ni marque copiée
 - [ ] Description 100 % vraie : matière, origine, dimensions, poids = mesures fournisseur vérifiées

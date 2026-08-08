@@ -7,7 +7,7 @@ tags: [ecom, template, brief]
 
 # 🧠 BRIEF NICHE — `<niche>`
 
-> Artefact racine du pipeline. Produit par [[_Brains/persona]] (étapes 2-3 du [[📖 PLAYBOOK]]), consommé par design, copy, offres, marketing.
+> Artefact racine du pipeline. Produit par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] (étapes 2-3 du [[📖 PLAYBOOK]]), consommé par design, copy, offres, marketing.
 > Critère de complétude : un inconnu pourrait écrire une pub crédible pour ce persona en lisant ce document seul.
 > Copier dans `Niches/<niche>/BRIEF NICHE.md` et remplir. Chaque claim importée du wiki cite sa source `(wiki: [[slug]])`.
 
@@ -49,7 +49,7 @@ date:
 ## 2. Awareness & sophistication
 
 **Niveau de conscience (Schwartz)** : unaware / problem-aware / solution-aware / product-aware / most-aware
-→ implication directe sur le hero et l'angle (cf [[_Brains/copy]]).
+→ implication directe sur le hero et l'angle (cf [[02_CERVEAU_CREATION_ET_CONVERSION/copy]]).
 
 **Sophistication du marché** : combien de promesses similaires a-t-il déjà vues ? Qu'est-ce qui est « déjà cramé » dans cette niche ?
 
@@ -61,7 +61,7 @@ date:
 
 **Angles secondaires** (pour A/B ads) :
 
-## 4. Offre (rempli par [[_Brains/offres]] — étape 3)
+## 4. Offre (rempli par [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] — étape 3)
 
 ```yaml
 prix: 

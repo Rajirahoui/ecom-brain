@@ -23,7 +23,7 @@ Les cerveaux ne sont **pas des pairs à plat**. Un chef au-dessus, cinq exécuta
 ```
               [[CLAUDE.md]]  ← constitution (ce fichier)
                     │
-        [[_Brains/00-orchestrateur]]  ← CHEF : route, arbitre, tient le fil
+        [[00_CERVEAU_MERE/00_Orchestrateur]]  ← CHEF : route, arbitre, tient le fil
                     │  délègue selon l'étape ([[📖 PLAYBOOK]])
    ┌────────┬───────┼────────┬─────────┐
 persona   offres  design    copy   marketing   ← 5 exécutants
@@ -31,9 +31,9 @@ persona   offres  design    copy   marketing   ← 5 exécutants
  d'artefact : produit le BRIEF, que les 4 autres CONSOMMENT)
 ```
 
-- **[[_Brains/00-orchestrateur]]** = le chef opérationnel. Il ne produit aucun livrable : il route la demande (mode + étape + cerveau), pose les gates au bon moment, arbitre les conflits (ordre d'autorité **HALAL > Brand > CRO > SEO > Perf**) et tient le fil de session. Il **pointe**, il ne récite pas.
+- **[[00_CERVEAU_MERE/00_Orchestrateur]]** = le chef opérationnel. Il ne produit aucun livrable : il route la demande (mode + étape + cerveau), pose les gates au bon moment, arbitre les conflits (ordre d'autorité **HALAL > Brand > CRO > SEO > Perf**) et tient le fil de session. Il **pointe**, il ne récite pas.
 - **persona** reste la **racine d'artefact** (produit le BRIEF) — distinct du contrôle : la racine dit *quoi*, le chef dit *qui agit quand*.
-- **Skills propres vs partagés** : un skill peut appartenir à un seul cerveau (`ui-ux-pro-max` → design) ou être partagé (`marketing-skills:marketing-psychology` → persona + offres + copy). Répartition dans [[_Ressources/Skills — carte d'intégration]] § skills partagés ; pour un partagé, on passe le contexte du cerveau appelant.
+- **Skills propres vs partagés** : un skill peut appartenir à un seul cerveau (`ui-ux-pro-max` → design) ou être partagé (`marketing-skills:marketing-psychology` → persona + offres + copy). Répartition dans [[_Systeme/Skills — carte d'intégration]] § skills partagés ; pour un partagé, on passe le contexte du cerveau appelant.
 - **Discipline de liens (graph propre)** : un cerveau lie **vers le haut** (orchestrateur) et **vers l'artefact** qu'il produit/consomme (BRIEF), pas latéralement vers chaque pair. C'est ce qui donne une hiérarchie lisible plutôt qu'un nuage plat.
 
 ## 🗺️ Source de vérité (un seul endroit par chose — jamais dupliquer)
@@ -58,7 +58,7 @@ Test : *"recette que j'exécute"* → _Ressources/PLAYBOOK. *"expertise réutili
 
 **Règle n°1 du système :** le persona n'est pas un cerveau pair, c'est la racine. `_Brains/persona.md` **produit** le BRIEF NICHE ; design, copy, offres, marketing le **consomment**. Aucun cerveau ne réinvente le persona dans son coin.
 
-Schéma (template complet : [[_Templates/BRIEF NICHE (template)]]) :
+Schéma (template complet : [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]]) :
 
 ```yaml
 niche / produit
@@ -84,14 +84,14 @@ Une niche = une passe complète du pipeline. Reprise de session : "où en sommes
 
 ## 🚦 SHIP GATE (transverse, obligatoire)
 
-> [!warning] Aucun store ne passe live sans la checklist [[_Ressources/SHIP GATE (checklist)]], dans cet ordre
+> [!warning] Aucun store ne passe live sans la checklist [[00_CERVEAU_MERE/05_SHIP GATE]], dans cet ordre
 > **HALAL (veto) → Brand (confiance) → CRO (convertit) → SEO (trafic) → Perf (vitesse).**
-> Un critère rate → on ne publie pas. Le gate est **intégré au build** (étapes 4-7), pas seulement vérifié à la fin. C'est aussi l'ordre d'arbitrage du chef ([[_Brains/00-orchestrateur]] §4).
+> Un critère rate → on ne publie pas. Le gate est **intégré au build** (étapes 4-7), pas seulement vérifié à la fin. C'est aussi l'ordre d'arbitrage du chef ([[00_CERVEAU_MERE/00_Orchestrateur]] §4).
 
 ## ☪️ GATE HALAL — Bai Salam (transverse, veto absolu)
 
 > [!danger] Veto absolu — une condition manque, on ne publie pas
-> Tout store/produit passe [[_Ressources/Conformité HALAL (e-commerce)]] :
+> Tout store/produit passe [[00_CERVEAU_MERE/04_Conformité HALAL]] :
 > - produit licite · pas de contrefaçon · description vraie (état, matière, origine)
 > - **zéro chiffre/avis/témoignage inventé**
 > - **zéro fausse urgence ni fausse rareté** (compteurs bidons, stocks mensongers = mensonge = interdit)
@@ -140,11 +140,11 @@ Ecom Brain/
 - **Mode brouillon :** produits créés en `DRAFT`, store derrière mot de passe pendant le build. Passage `ACTIVE`/live = après SHIP GATE + validation Raji (même logique que le mode brouillon Vinted).
 - **Feedback loop :** `run-analytics-query` après lancement → ce qui a converti (offres, pages, produits) retourne au wiki. Le store N+1 part plus intelligent que le store N.
 - **Marché FR/EU :** contenu en français, prix TTC, mentions légales/CGV/rétractation 14 j (droit conso EU), RGPD (bannière cookies, politique de confidentialité).
-- Recette complète : [[_Ressources/Recette build Shopify (MCP)]].
+- Recette complète : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]].
 
 ## 🧰 Skills & MCP — carte d'intégration (résumé)
 
-Chaque cerveau **orchestre des skills existants** au lieu de réinventer. Carte complète : [[_Ressources/Skills — carte d'intégration]].
+Chaque cerveau **orchestre des skills existants** au lieu de réinventer. Carte complète : [[_Systeme/Skills — carte d'intégration]].
 
 | Cerveau / étape | Skills & MCP principaux |
 |---|---|
@@ -202,15 +202,15 @@ sources: [[source-slug]]
 ---
 ```
 
-`concept`/`entity` portent en plus `aliases: []`, `topics: [[[Topic]]]`, `knowledge_domain: ecommerce|technical|general`, `brains: []` (lequel des 5 cerveaux — `persona`/`offres`/`design`/`copy`/`marketing` — consomme cette connaissance ; vide = général, aucun cerveau spécifique), `relations: [{type, target}]` (types fermés : `dépend_de`/`utilise`/`permet`/`contredit`/`complète`) — schéma complet, anti-doublon et gabarits : [[_Ressources/Recette Knowledge Brain]].
+`concept`/`entity` portent en plus `aliases: []`, `topics: [[[Topic]]]`, `knowledge_domain: ecommerce|technical|general`, `brains: []` (lequel des 5 cerveaux — `persona`/`offres`/`design`/`copy`/`marketing` — consomme cette connaissance ; vide = général, aucun cerveau spécifique), `relations: [{type, target}]` (types fermés : `dépend_de`/`utilise`/`permet`/`contredit`/`complète`) — schéma complet, anti-doublon et gabarits : [[_Systeme/Recette Knowledge Brain]].
 
-Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire). Une **claim n'est pas un type de page** : elle vit en ligne dans la section `## Claims` de sa source, jamais en fichier séparé (anti-sprawl) — voir [[_Ressources/Recette Knowledge Brain]].
+Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire). Une **claim n'est pas un type de page** : elle vit en ligne dans la section `## Claims` de sa source, jamais en fichier séparé (anti-sprawl) — voir [[_Systeme/Recette Knowledge Brain]].
 
 ## Opérations
 
-- **Transcribe** : `_Scripts/transcribe.sh <URL|fichier>` → `raw/transcripts/YYYY-MM-DD-<slug>.md` horodaté (sous-titres existants si dispo, sinon Whisper local — bascule automatique). La capture n'est **pas** une ingestion : elle s'arrête à `raw/`. Recette : [[_Ressources/Recette transcription vidéo]]. Raccourci bout en bout : `/ingest-video`.
-- **Ingest** (high-touch, défaut) : lire la source en entier → discuter 3-6 takeaways + contradictions, **attendre l'OK** → écrire la page source avec ses `## Claims` → MAJ `index.md` → append `log.md` → reporter. Jamais batch sans OK. Contradiction = ajouter la nouvelle claim, garder l'ancienne, lier le conflit (ne jamais supprimer). Ne crée/enrichit **pas** les pages concept/entity — c'est `/concept-extract` (couche 2, [[_Ressources/Recette Knowledge Brain]]), décorrélé exprès pour qu'un souci d'extraction ne pollue jamais un ingest frais.
-- **Concept-extract** (couche 2) : `/concept-extract <slug-source> [--dry-run]` — filtre qualité > quantité, résout contre l'existant (lexical puis jugement Claude, anti-doublon en 3 passes), trace la provenance concept→claim→source→timestamp, propose des relations (types fermés). Gate avant écriture, comme Ingest. Recette : [[_Ressources/Recette Knowledge Brain]].
+- **Transcribe** : `_Scripts/transcribe.sh <URL|fichier>` → `raw/transcripts/YYYY-MM-DD-<slug>.md` horodaté (sous-titres existants si dispo, sinon Whisper local — bascule automatique). La capture n'est **pas** une ingestion : elle s'arrête à `raw/`. Recette : [[_Systeme/Recette transcription vidéo]]. Raccourci bout en bout : `/ingest-video`.
+- **Ingest** (high-touch, défaut) : lire la source en entier → discuter 3-6 takeaways + contradictions, **attendre l'OK** → écrire la page source avec ses `## Claims` → MAJ `index.md` → append `log.md` → reporter. Jamais batch sans OK. Contradiction = ajouter la nouvelle claim, garder l'ancienne, lier le conflit (ne jamais supprimer). Ne crée/enrichit **pas** les pages concept/entity — c'est `/concept-extract` (couche 2, [[_Systeme/Recette Knowledge Brain]]), décorrélé exprès pour qu'un souci d'extraction ne pollue jamais un ingest frais.
+- **Concept-extract** (couche 2) : `/concept-extract <slug-source> [--dry-run]` — filtre qualité > quantité, résout contre l'existant (lexical puis jugement Claude, anti-doublon en 3 passes), trace la provenance concept→claim→source→timestamp, propose des relations (types fermés). Gate avant écriture, comme Ingest. Recette : [[_Systeme/Recette Knowledge Brain]].
 - **Query** : lire `index.md` → pages candidates → répondre avec citations `(source: [[slug]])` / `(wiki: [[slug]])`. Si le wiki est insuffisant : le dire, ne pas inventer. Proposer de sauver en `wiki/queries/`.
 - **Lint** : contradictions · stale (>30j) · orphelins · liens cassés · concepts manquants (terme 3+ fois sans page) · lacunes. Triage, pas d'auto-fix.
 - **Hygiène du noyau** (rituel ~mensuel, ou dès qu'une session doit charger beaucoup de contexte pour démarrer) : `CLAUDE.md` trop long/redondant → proposer une compression ; [[🗂️ DASHBOARD]] désynchronisé de l'état réel des niches ; un `_Brains/*.md` qui a dérivé de la pratique observée. Triage seulement — aucune réécriture sans l'accord de Raji, le noyau est la constitution.

@@ -7,8 +7,8 @@ tags: [ecom, design, tokens, brand]
 
 # 🎨 Design tokens (système)
 
-> Le système de tokens réutilisable. [[_Brains/design]] l'**instancie** pour chaque niche à partir du champ `direction_art` du BRIEF NICHE ([[_Templates/BRIEF NICHE (template)]], section 7) — le système lui-même ne change jamais.
-> Résultat : une table de tokens dans le [[_Templates/Blueprint store (template)]], appliquée au build (étape 6 du [[📖 PLAYBOOK]]), vérifiée au gate Brand du [[_Ressources/SHIP GATE (checklist)]].
+> Le système de tokens réutilisable. [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] l'**instancie** pour chaque niche à partir du champ `direction_art` du BRIEF NICHE ([[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]], section 7) — le système lui-même ne change jamais.
+> Résultat : une table de tokens dans le [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]], appliquée au build (étape 6 du [[📖 PLAYBOOK]]), vérifiée au gate Brand du [[00_CERVEAU_MERE/05_SHIP GATE]].
 
 ---
 
@@ -105,12 +105,12 @@ Mapping mood → style (choisir via `ui-ux-pro-max:ui-ux-pro-max`, 50+ styles) :
 
 - **Traitement uniforme** : même lumière, même type de fond, même ratio sur toutes les photos produit (1:1 pour les grilles produit, 4:5 ou 16:9 pour le hero — choisi une fois, tenu partout). Le gate Brand vérifie "photos cohérentes entre elles".
 - **Poids (perf)** : produit ≤ 200 Ko, hero ≤ 400 Ko, dimensionnées à l'usage (pas de 4000 px pour une vignette), lazy-loading actif — alimente le gate Perf.
-- **Règles halal** ([[_Ressources/Conformité HALAL (e-commerce)]], veto) : zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle jamais déformé · génération nanobanana = partir du vrai produit, jamais inventer de caractéristiques visuelles.
+- **Règles halal** ([[00_CERVEAU_MERE/04_Conformité HALAL]], veto) : zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle jamais déformé · génération nanobanana = partir du vrai produit, jamais inventer de caractéristiques visuelles.
 - Alt text descriptif sur chaque image (SHIP GATE SEO).
 
 ## 7. Mapping Shopify
 
-Où chaque token atterrit ([[_Ressources/Recette build Shopify (MCP)]] pour l'exécution) :
+Où chaque token atterrit ([[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] pour l'exécution) :
 
 | Token | Cible Shopify |
 |---|---|
@@ -157,7 +157,7 @@ Où chaque token atterrit ([[_Ressources/Recette build Shopify (MCP)]] pour l'ex
 | typo | display serif éditorial + body sans discret, ratio 1.333 |
 | style | radius 0, bordures fines, très aéré (96), photos 4:5 |
 
-## 9. Checklist cohérence (→ gate Brand du [[_Ressources/SHIP GATE (checklist)]])
+## 9. Checklist cohérence (→ gate Brand du [[00_CERVEAU_MERE/05_SHIP GATE]])
 
 À dérouler sur le store DRAFT avant le SHIP GATE :
 

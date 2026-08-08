@@ -7,8 +7,8 @@ tags: [ecom, template, lancement, marketing]
 
 # 🚀 Plan lancement — `<niche>`
 
-> Rempli par [[_Brains/marketing]] à l'étape 9 du [[📖 PLAYBOOK]], APRÈS le GO du [[_Ressources/SHIP GATE (checklist)]]. Copier dans `Niches/<niche>/Plan lancement.md`.
-> Tout le plan dérive du [[_Templates/BRIEF NICHE (template)]] rempli de la niche : canaux = champ « où il traîne », angles des créas = section Angle, promesses = jamais au-delà de ce que le produit tient ([[_Ressources/Conformité HALAL (e-commerce)]]).
+> Rempli par [[05_CERVEAU_META_ADS/marketing]] à l'étape 9 du [[📖 PLAYBOOK]], APRÈS le GO du [[00_CERVEAU_MERE/05_SHIP GATE]]. Copier dans `Niches/<niche>/Plan lancement.md`.
+> Tout le plan dérive du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli de la niche : canaux = champ « où il traîne », angles des créas = section Angle, promesses = jamais au-delà de ce que le produit tient ([[00_CERVEAU_MERE/04_Conformité HALAL]]).
 > Règle : **le bloc 0 (tracking) se coche AVANT tout le reste.** Un euro dépensé sans mesure est un euro perdu.
 
 ```yaml
@@ -63,7 +63,7 @@ Remplir chaque cellule avec des actions concrètes (quoi, où, qui — Claude ex
 
 Skills : `marketing-skills:ad-creative` · `marketing-skills:social-content` · images `nanobanana`.
 
-⚠️ Rappel halal sur CHAQUE créa : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle jamais déformé, zéro promesse fausse — [[_Ressources/Conformité HALAL (e-commerce)]].
+⚠️ Rappel halal sur CHAQUE créa : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle jamais déformé, zéro promesse fausse — [[00_CERVEAU_MERE/04_Conformité HALAL]].
 
 | Créa | Angle du BRIEF utilisé | Format | Canal | Statut |
 |---|---|---|---|---|

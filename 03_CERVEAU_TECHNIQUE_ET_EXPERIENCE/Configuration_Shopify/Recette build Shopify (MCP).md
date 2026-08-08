@@ -8,7 +8,7 @@ tags: [ecom, build, shopify, mcp, recette]
 # 🔧 Recette build Shopify (MCP) — étape 6 du [[📖 PLAYBOOK]]
 
 > LA recette exécutée à l'étape 6 : construire le store complet **en brouillon**, full-auto via les outils MCP Shopify. Une seule étape manuelle dans tout le pipeline : Raji signe le lien de création du store (6.1). Tout le reste, Claude l'exécute.
-> Entrées : BRIEF NICHE + Blueprint + Copy validés. Sortie : store DRAFT complet derrière mot de passe, prêt pour la passe SEO (étape 7) puis le [[_Ressources/SHIP GATE (checklist)]].
+> Entrées : BRIEF NICHE + Blueprint + Copy validés. Sortie : store DRAFT complet derrière mot de passe, prêt pour la passe SEO (étape 7) puis le [[00_CERVEAU_MERE/05_SHIP GATE]].
 
 ---
 
@@ -16,10 +16,10 @@ tags: [ecom, build, shopify, mcp, recette]
 
 | # | Pré-requis | Où vérifier |
 |---|---|---|
-| 1 | `Niches/<niche>/BRIEF NICHE.md` statut `validé` (persona + offre remplis) | [[_Templates/BRIEF NICHE (template)]] rempli |
-| 2 | `Niches/<niche>/Blueprint store.md` complet (pages, sections, tokens) | [[_Templates/Blueprint store (template)]] |
+| 1 | `Niches/<niche>/BRIEF NICHE.md` statut `validé` (persona + offre remplis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli |
+| 2 | `Niches/<niche>/Blueprint store.md` complet (pages, sections, tokens) | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] |
 | 3 | `Niches/<niche>/Copy.md` complet — chaque bloc mappé à une section du blueprint | sortie étape 5 |
-| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et conformes [[_Ressources/Conformité HALAL (e-commerce)]] : zéro visage d'homme, aucune femme, produit fidèle jamais déformé | `Niches/<niche>/assets/` |
+| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et conformes [[00_CERVEAU_MERE/04_Conformité HALAL]] : zéro visage d'homme, aucune femme, produit fidèle jamais déformé | `Niches/<niche>/assets/` |
 | 5 | Ligne DASHBOARD à jour, statut `build` | [[🗂️ DASHBOARD]] |
 
 Un pré-requis manque → retour à l'étape correspondante du [[📖 PLAYBOOK]]. On ne « comblera pas pendant le build ».
@@ -88,7 +88,7 @@ Les lectures de contrôle passent par `graphql_query` (même règle de validatio
 
 ## 6.6 — Thème
 
-- Settings du thème (couleurs, typo, espacements) = design tokens du blueprint (cf [[_Ressources/Design tokens (système)]]), appliqués via `graphql_mutation` quand l'API le permet (même protocole de validation qu'en 6.5 — `search_docs_chunks` sur les capacités theme/OS 2.0 d'abord).
+- Settings du thème (couleurs, typo, espacements) = design tokens du blueprint (cf [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]]), appliqués via `graphql_mutation` quand l'API le permet (même protocole de validation qu'en 6.5 — `search_docs_chunks` sur les capacités theme/OS 2.0 d'abord).
 - Sections de la home : ordre et contenu selon le blueprint, textes de Copy.md.
 - **Ce qui n'est pas faisable par API** (réglages theme editor non exposés, réorganisation fine de sections) : le lister explicitement dans `Niches/<niche>/Build — reste manuel.md` pour Raji, avec la valeur exacte à saisir. Objectif : liste la plus courte possible — tout ce qui peut passer par l'API y passe.
 
@@ -164,6 +164,6 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 
 1. Store en mode brouillon : passer le mot de passe via le navigateur (skill `playwright-cli`).
 2. Parcours complet : home → collection → page produit → ajout panier → checkout jusqu'à l'écran de paiement (commande test Shopify si activée — puis l'annuler).
-3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au [[_Ressources/SHIP GATE (checklist)]] (étape 8).
+3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au [[00_CERVEAU_MERE/05_SHIP GATE]] (étape 8).
 4. Contrôler pendant le parcours : frais de port annoncés avant checkout, délai ≤ 30 j visible, pages légales accessibles depuis le footer, zéro lien mort, zéro placeholder.
 5. MAJ [[🗂️ DASHBOARD]] (statut `build` → `seo`) + entrée [[📜 Journal sessions]]. Étape suivante : passe SEO ([[📖 PLAYBOOK]] étape 7).

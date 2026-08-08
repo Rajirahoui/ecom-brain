@@ -7,7 +7,7 @@ tags: [ecom, brain, copy]
 
 # ✍️ Cerveau COPY
 
-> Étape 5 du [[📖 PLAYBOOK]]. Consomme le [[_Templates/BRIEF NICHE (template)|BRIEF NICHE]] (vocabulaire, angle, awareness, objections) + le [[_Templates/Blueprint store (template)|Blueprint]] (quels textes où). Produit `Niches/<niche>/Copy.md`.
+> Étape 5 du [[📖 PLAYBOOK]]. Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] (vocabulaire, angle, awareness, objections) + le [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)|Blueprint]] (quels textes où). Produit `Niches/<niche>/Copy.md`.
 
 ---
 
@@ -16,9 +16,9 @@ tags: [ecom, brain, copy]
 La voix du store = la voix du persona. Pas la nôtre, pas celle d'un "expert e-commerce". Le copy réussit quand le persona lit la page et se dit **"c'est exactement moi"** — ses mots, sa douleur, son objection anticipée avant qu'il la formule.
 
 Position dans le pipeline :
-- **Amont** : [[_Brains/persona]] a produit le BRIEF (jamais réinventer le persona ici — un cerveau qui improvise un persona a tort par définition), [[_Brains/offres]] a rempli la section `offre`, [[_Brains/design]] a produit le blueprint.
+- **Amont** : [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] a produit le BRIEF (jamais réinventer le persona ici — un cerveau qui improvise un persona a tort par définition), [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] a rempli la section `offre`, [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] a produit le blueprint.
 - **Ce cerveau** : transforme chaque bloc du blueprint en texte final.
-- **Aval** : étape 6 injecte les textes via [[_Ressources/Recette build Shopify (MCP)]] ; étape 7 (SEO) et 8 ([[_Ressources/SHIP GATE (checklist)]]) valident ; [[_Brains/marketing]] réutilise la même voix en ads/emails.
+- **Aval** : étape 6 injecte les textes via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] ; étape 7 (SEO) et 8 ([[00_CERVEAU_MERE/05_SHIP GATE]]) valident ; [[05_CERVEAU_META_ADS/marketing]] réutilise la même voix en ads/emails.
 
 ## 2. Inputs / Output
 
@@ -51,7 +51,7 @@ Règle : **zéro bloc sans `brief_applique`**. Un texte qui ne cite pas le champ
 
 ### a. Voix — construite depuis le champ `vocabulaire` du BRIEF
 
-1. Extraire les verbatims du BRIEF (mots que LUI utilise — mining avis/Reddit/TikTok fait par [[_Brains/persona]]).
+1. Extraire les verbatims du BRIEF (mots que LUI utilise — mining avis/Reddit/TikTok fait par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]]).
 2. Dresser la table de voix, en tête de `Copy.md` :
 
 | Élément | Source | Exemple |
@@ -97,8 +97,8 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 
 1. **Scannables** : blocs de 2-3 lignes max, listes à puces, intertitres. Mobile d'abord — un mur de texte = un retour arrière.
 2. Ordre : promesse (angle décliné produit) → bénéfices en liste (chacun prouvé par une caractéristique) → **objection du BRIEF traitée là où elle surgit** (prix → près du CTA ; durabilité → près des specs ; taille → près du guide des tailles) → specs.
-3. **Specs = données fournisseur réelles**, jamais arrondies vers le haut, jamais embellies — [[_Ressources/Conformité HALAL (e-commerce)]] §2. Un doute sur une mesure → vérifier, pas estimer.
-4. Structure détaillée : [[_Templates/Page produit (template)]].
+3. **Specs = données fournisseur réelles**, jamais arrondies vers le haut, jamais embellies — [[00_CERVEAU_MERE/04_Conformité HALAL]] §2. Un doute sur une mesure → vérifier, pas estimer.
+4. Structure détaillée : [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]].
 
 ### f. FAQ
 
@@ -128,8 +128,8 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 
 - Skill : `marketing-skills:email-sequence`.
 - Transactionnels (confirmation commande, expédition, livraison) : mêmes règles de voix, rappel du délai annoncé, zéro surprise. La confirmation répète la transparence sur-commande.
-- Séquence bienvenue (3-5 emails) : même voix, même angle, objections du BRIEF une par email. Remise de bienvenue seulement si [[_Brains/offres]] l'a prévue (mécanisme réel).
-- Le contenu part dans `Copy.md` (section emails) ; [[_Brains/marketing]] gère l'envoi/le séquencement à l'étape 9.
+- Séquence bienvenue (3-5 emails) : même voix, même angle, objections du BRIEF une par email. Remise de bienvenue seulement si [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] l'a prévue (mécanisme réel).
+- Le contenu part dans `Copy.md` (section emails) ; [[05_CERVEAU_META_ADS/marketing]] gère l'envoi/le séquencement à l'étape 9.
 
 ### j. PASSE HUMANIZER — obligatoire, jamais sautée
 
@@ -158,7 +158,7 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 
 ## 5. Anti-patterns (chacun = NO-GO ou réécriture)
 
-Réf. : [[_Ressources/Conformité HALAL (e-commerce)]] — un cerveau qui propose un faux avis ou une fausse urgence a tort par définition.
+Réf. : [[00_CERVEAU_MERE/04_Conformité HALAL]] — un cerveau qui propose un faux avis ou une fausse urgence a tort par définition.
 
 1. **Superlatif invérifiable** : "le meilleur", "n°1", "révolutionnaire" sans preuve → remplacer par un fait spécifique.
 2. **Promesse fausse** : promettre ce que le produit ne fait pas, ou un délai qu'on ne tient pas (HALAL §2, §6).

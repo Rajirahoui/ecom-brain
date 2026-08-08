@@ -1,0 +1,80 @@
+# Tracker live des niches — lit le frontmatter de chaque Niches/<niche>/_index.md
+# Source unique de l'état d'une niche. Embarqué dans 🗂️ DASHBOARD.md.
+# Modèle de note : _Templates/Niche — index (template).md
+
+filters:
+  and:
+    - 'type == "niche"'
+    - not:
+        - 'file.inFolder("_Templates")'
+
+formulas:
+  jours_depuis_maj: 'if(updated, (today() - date(updated)).days, "")'
+  drapeau: 'if(statut == "abandonnée", "⚫", if(statut == "live" || statut == "feedback", "🟢", "🏭"))'
+
+properties:
+  niche:
+    displayName: "Niche"
+  statut:
+    displayName: "Statut"
+  etape_suivante:
+    displayName: "Étape suivante"
+  store_url:
+    displayName: "Store"
+  live_depuis:
+    displayName: "Live depuis"
+  conv_pct:
+    displayName: "Conv. %"
+  aov:
+    displayName: "AOV"
+  dernier_feedback:
+    displayName: "Dernier feedback"
+  raison_abandon:
+    displayName: "Raison"
+  formula.jours_depuis_maj:
+    displayName: "MAJ (j)"
+  formula.drapeau:
+    displayName: ""
+
+views:
+  - type: table
+    name: "🏭 En usine"
+    filters:
+      and:
+        - 'statut != "live"'
+        - 'statut != "feedback"'
+        - 'statut != "abandonnée"'
+    order:
+      - formula.drapeau
+      - niche
+      - statut
+      - etape_suivante
+      - store_url
+      - formula.jours_depuis_maj
+    groupBy:
+      property: statut
+      direction: ASC
+
+  - type: table
+    name: "🟢 Live"
+    filters:
+      or:
+        - 'statut == "live"'
+        - 'statut == "feedback"'
+    order:
+      - niche
+      - store_url
+      - live_depuis
+      - conv_pct
+      - aov
+      - dernier_feedback
+
+  - type: table
+    name: "⚫ Abandonnées"
+    filters:
+      and:
+        - 'statut == "abandonnée"'
+    order:
+      - niche
+      - raison_abandon
+      - updated

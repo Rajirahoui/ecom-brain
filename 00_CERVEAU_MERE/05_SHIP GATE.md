@@ -14,7 +14,7 @@ tags: [ecom, gate, cro, seo, perf, brand]
 
 ## 0. ☪️ HALAL — veto absolu
 
-Checklist complète : [[Conformité HALAL (e-commerce)]]. Résumé :
+Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 
 - [ ] Produit licite, pas de contrefaçon ni marque copiée
 - [ ] Descriptions 100 % vraies (matière, origine, état, dimensions réelles)
@@ -28,7 +28,7 @@ Checklist complète : [[Conformité HALAL (e-commerce)]]. Résumé :
 
 ## 1. 🎨 BRAND — le store inspire confiance
 
-- [ ] Design tokens appliqués partout (palette, typo, espacements — cf [[Design tokens (système)]]) : zéro section qui « sort du thème »
+- [ ] Design tokens appliqués partout (palette, typo, espacements — cf [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]]) : zéro section qui « sort du thème »
 - [ ] Logo + favicon en place, cohérents avec la direction_art du BRIEF
 - [ ] Direction artistique = celle du BRIEF NICHE (mood, couleurs, références) — pas un thème Shopify par défaut
 - [ ] Photos produit cohérentes entre elles (même style, même lumière)
