@@ -11,10 +11,30 @@ Projet **opérationnel par défaut**, **intelligence à la demande**.
 
 | Mode | Quand | Piloté par | Touche |
 |---|---|---|---|
-| **OPÉRATIONNEL** (défaut) | "nouvelle niche", "go store X", brief, design, copy, build, offre, lancement, "où en sommes-nous" | `📖 PLAYBOOK.md` + `_Brains/` + `_Ressources/` | Niches/, DASHBOARD, Shopify (MCP) |
+| **OPÉRATIONNEL** (défaut) | "nouvelle niche", "go store X", brief, design, copy, build, offre, lancement, "où en sommes-nous" | `_Brains/00-orchestrateur.md` (chef) → `📖 PLAYBOOK.md` + `_Brains/` + `_Ressources/` | Niches/, DASHBOARD, Shopify (MCP) |
 | **INTELLIGENCE** (wiki) | "ingest", "query", "lint", "save", déposer un fichier dans `raw/`, "qu'est-ce qu'on sait sur X" | ce CLAUDE.md (§ wiki) + `wiki/index.md` | wiki/ seulement |
 
 **Règle de routing :** si l'utilisateur veut *créer/optimiser/lancer un store ou une niche* → OPÉRATIONNEL (ne pas lancer le flux wiki). S'il veut *capturer/synthétiser/rappeler une connaissance* → INTELLIGENCE. Si ambigu : faire la tâche opé et **déposer passivement** une note dans le wiki après.
+
+## 🧭 Hiérarchie de contrôle (un chef, cinq exécutants)
+
+Les cerveaux ne sont **pas des pairs à plat**. Un chef au-dessus, cinq exécutants dessous, une racine d'artefact.
+
+```
+              [[CLAUDE.md]]  ← constitution (ce fichier)
+                    │
+        [[_Brains/00-orchestrateur]]  ← CHEF : route, arbitre, tient le fil
+                    │  délègue selon l'étape ([[📖 PLAYBOOK]])
+   ┌────────┬───────┼────────┬─────────┐
+persona   offres  design    copy   marketing   ← 5 exécutants
+(racine    │        │        │        │
+ d'artefact : produit le BRIEF, que les 4 autres CONSOMMENT)
+```
+
+- **[[_Brains/00-orchestrateur]]** = le chef opérationnel. Il ne produit aucun livrable : il route la demande (mode + étape + cerveau), pose les gates au bon moment, arbitre les conflits (ordre d'autorité **HALAL > Brand > CRO > SEO > Perf**) et tient le fil de session. Il **pointe**, il ne récite pas.
+- **persona** reste la **racine d'artefact** (produit le BRIEF) — distinct du contrôle : la racine dit *quoi*, le chef dit *qui agit quand*.
+- **Skills propres vs partagés** : un skill peut appartenir à un seul cerveau (`ui-ux-pro-max` → design) ou être partagé (`marketing-skills:marketing-psychology` → persona + offres + copy). Répartition dans [[_Ressources/Skills — carte d'intégration]] § skills partagés ; pour un partagé, on passe le contexte du cerveau appelant.
+- **Discipline de liens (graph propre)** : un cerveau lie **vers le haut** (orchestrateur) et **vers l'artefact** qu'il produit/consomme (BRIEF), pas latéralement vers chaque pair. C'est ce qui donne une hiérarchie lisible plutôt qu'un nuage plat.
 
 ## 🗺️ Source de vérité (un seul endroit par chose — jamais dupliquer)
 
@@ -24,7 +44,9 @@ Projet **opérationnel par défaut**, **intelligence à la demande**.
 | L'expertise des cerveaux (comment construire un persona, une offre, un design…) | `_Brains/` | PLAYBOOK/wiki |
 | Recettes/configs exécutées en cours de tâche (recette build MCP, SHIP GATE, design tokens, carte skills) | `_Ressources/` | wiki |
 | Intelligence cumulative (personas construits, teardowns concurrents, offres gagnantes, swipe copy, fournisseurs, patterns CRO) | `wiki/` | _Ressources |
-| Tracker vivant (niches, stores, statuts, log usine) | `🗂️ DASHBOARD.md` | wiki/log |
+| Transcript brut d'une vidéo (mot à mot, horodaté) | `raw/transcripts/` — immuable | wiki (n'y va que la synthèse citée) |
+| État d'une niche (statut, étape, store, métriques) | frontmatter de `Niches/<niche>/_index.md` (rendu live par `Niches/Niches.base`) | table markdown recopiée |
+| Tracker vivant (vue d'ensemble + Prochaine action + log) | `🗂️ DASHBOARD.md` (embarque la Base) | wiki/log |
 | Artefacts par niche (BRIEF NICHE rempli, blueprint, copy finale) | `Niches/<niche>/` | _Brains |
 | Routeur cross-session (pointeurs) | mémoire `~/.claude/.../memory/` | — |
 
@@ -62,13 +84,19 @@ Une niche = une passe complète du pipeline. Reprise de session : "où en sommes
 
 ## 🚦 SHIP GATE (transverse, obligatoire)
 
-Aucun store ne passe live sans la checklist [[_Ressources/SHIP GATE (checklist)]], **dans cet ordre** :
-**HALAL (veto) → Brand (confiance) → CRO (convertit) → SEO (trafic) → Perf (vitesse)**.
-Un critère rate → on ne publie pas. Le gate est intégré au build (étapes 4-7), pas seulement vérifié à la fin.
+> [!warning] Aucun store ne passe live sans la checklist [[_Ressources/SHIP GATE (checklist)]], dans cet ordre
+> **HALAL (veto) → Brand (confiance) → CRO (convertit) → SEO (trafic) → Perf (vitesse).**
+> Un critère rate → on ne publie pas. Le gate est **intégré au build** (étapes 4-7), pas seulement vérifié à la fin. C'est aussi l'ordre d'arbitrage du chef ([[_Brains/00-orchestrateur]] §4).
 
 ## ☪️ GATE HALAL — Bai Salam (transverse, veto absolu)
 
-Tout store/produit passe [[_Ressources/Conformité HALAL (e-commerce)]] : produit licite · pas de contrefaçon · description vraie (état, matière, origine) · **zéro chiffre/avis/témoignage inventé** · **zéro fausse urgence ni fausse rareté** (compteurs bidons, stocks mensongers = mensonge = interdit) · **zéro visage d'homme visible** + **aucune femme** sur les images · délai annoncé ≤ 30 j + respecté · transparence dropshipping/sur-commande · paiement intégral · fournisseur fiable. Si une condition manque → on ne publie pas.
+> [!danger] Veto absolu — une condition manque, on ne publie pas
+> Tout store/produit passe [[_Ressources/Conformité HALAL (e-commerce)]] :
+> - produit licite · pas de contrefaçon · description vraie (état, matière, origine)
+> - **zéro chiffre/avis/témoignage inventé**
+> - **zéro fausse urgence ni fausse rareté** (compteurs bidons, stocks mensongers = mensonge = interdit)
+> - **zéro visage d'homme visible** + **aucune femme** sur les images
+> - délai annoncé ≤ 30 j + respecté · transparence dropshipping/sur-commande · paiement intégral · fournisseur fiable
 
 ## 🔁 ANTI-DOUBLON (transverse)
 
@@ -85,17 +113,19 @@ Ecom Brain/
 ├── 📖 PLAYBOOK.md           ← pipeline usine (étapes 0→10)
 ├── 🗂️ DASHBOARD.md         ← tracker niches/stores + prochaine action
 ├── 📜 Journal sessions.md   ← historique daté
-├── _Brains/                 ← expertise des 5 cerveaux
-│   ├── persona.md           ← RACINE — produit le BRIEF NICHE
+├── _Brains/                 ← 1 chef + 5 exécutants
+│   ├── 00-orchestrateur.md  ← CHEF — route, arbitre, tient le fil (ne produit rien)
+│   ├── persona.md           ← RACINE d'artefact — produit le BRIEF NICHE
 │   ├── offres.md            ← pricing psycho, bundles, garanties, promos
 │   ├── design.md            ← BRIEF → blueprint store Shopify (sections, tokens, CRO)
 │   ├── copy.md              ← BRIEF → titres, descriptions, hero, FAQ, emails
 │   └── marketing.md         ← BRIEF → canaux, lancement, ads, acquisition
 ├── _Ressources/             ← recettes exécutées (SHIP GATE, recette MCP, tokens, carte skills, halal)
-├── _Templates/              ← gabarits (BRIEF NICHE, blueprint store, page produit, teardown)
-├── _Scripts/                ← automatisation versionnée (future)
-├── Niches/                  ← un dossier par niche (BRIEF rempli, blueprint, copy, assets)
-├── raw/                     ← sources immuables (intelligence)
+├── _Templates/              ← gabarits (BRIEF NICHE, index niche, blueprint, page produit, teardown)
+├── _Scripts/                ← automatisation versionnée (transcribe.sh + srt2md.py, obsidian-cli)
+├── Niches/                  ← un dossier par niche + Niches.base (tracker live)
+│   └── <niche>/_index.md    ← record card (frontmatter = source de l'état, lu par la Base)
+├── raw/                     ← sources immuables (intelligence) · `raw/transcripts/` = vidéos transcrites
 └── wiki/                    ← base de connaissance générée (intelligence)
 ```
 
@@ -139,7 +169,7 @@ Le wiki suit le **e-commerce D2C**, Shopify en sujet principal. Axes : niches et
 
 ## Trois couches
 
-1. **`raw/`** — sources (articles, PDF, transcripts, screenshots, data, exports analytics). **Immuable.** Lecture seule. Images dans `raw/assets/`.
+1. **`raw/`** — sources (articles, PDF, transcripts, screenshots, data, exports analytics). **Immuable.** Lecture seule. Images dans `raw/assets/`, transcrits vidéo dans `raw/transcripts/` (produits par `_Scripts/transcribe.sh`, jamais édités à la main).
 2. **`wiki/`** — pages markdown que je rédige et maintiens.
 3. **`CLAUDE.md`** — schéma et règles.
 
@@ -175,6 +205,7 @@ Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]
 
 ## Opérations
 
+- **Transcribe** : `_Scripts/transcribe.sh <URL|fichier>` → `raw/transcripts/YYYY-MM-DD-<slug>.md` horodaté (sous-titres existants si dispo, sinon Whisper local — bascule automatique). La capture n'est **pas** une ingestion : elle s'arrête à `raw/`. Recette : [[_Ressources/Recette transcription vidéo]]. Raccourci bout en bout : `/ingest-video`.
 - **Ingest** (high-touch, défaut) : lire la source en entier → discuter 3-6 takeaways + contradictions, **attendre l'OK** → proposer le plan de pages → écrire (source + entités/concepts cités) → MAJ `index.md` → append `log.md` → reporter. Jamais batch sans OK. Contradiction = ajouter la nouvelle claim, garder l'ancienne, lier le conflit (ne jamais supprimer).
 - **Query** : lire `index.md` → pages candidates → répondre avec citations `(source: [[slug]])` / `(wiki: [[slug]])`. Si le wiki est insuffisant : le dire, ne pas inventer. Proposer de sauver en `wiki/queries/`.
 - **Lint** : contradictions · stale (>30j) · orphelins · liens cassés · concepts manquants (terme 3+ fois sans page) · lacunes. Triage, pas d'auto-fix.
