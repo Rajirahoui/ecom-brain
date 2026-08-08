@@ -7,8 +7,8 @@ tags: [ecom, brain, persona, research]
 
 # 🧠 Cerveau PERSONA — la racine
 
-> Étape 2 du [[📖 PLAYBOOK]]. Ce cerveau **produit** le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] ; [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]], [[02_CERVEAU_CREATION_ET_CONVERSION/copy]], [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] et [[05_CERVEAU_META_ADS/marketing]] le **consomment**.
-> Règle n°1 du système (cf [[CLAUDE.md]]) : **un cerveau qui improvise un persona hors de ce processus a tort par définition.** Aucune exception.
+> Étape 2 du 📖 PLAYBOOK. Ce cerveau **produit** le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] ; design, [[02_CERVEAU_CREATION_ET_CONVERSION/copy]], [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] et marketing le **consomment**.
+> Règle n°1 du système (cf CLAUDE.md) : **un cerveau qui improvise un persona hors de ce processus a tort par définition.** Aucune exception.
 
 ---
 
@@ -23,13 +23,13 @@ tags: [ecom, brain, persona, research]
 | Inputs | Détail |
 |---|---|
 | Niche candidate | Validée anti-doublon (étape 0), dossier `Niches/<niche>/` créé (étape 1) |
-| Wiki existant | `query` sur [[wiki/index]] : persona voisin, teardowns, patterns déjà appris |
+| Wiki existant | `query` sur index : persona voisin, teardowns, patterns déjà appris |
 | Ancien workspace E-Commerce | Si Raji signale des recherches passées sur cette niche : les lire, réutiliser, puis les faire ingérer dans le wiki |
 
 | Output | Détail |
 |---|---|
 | `Niches/<niche>/BRIEF NICHE.md` | Sections 1, 2, 3, 5, 6, 7, 8, 9 remplies ; section 4 laissée à [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] |
-| Teardowns | Un [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)]] rempli par concurrent majeur (→ `wiki/entities/` après ingest) |
+| Teardowns | Un Teardown concurrent (template) rempli par concurrent majeur (→ `wiki/entities/` après ingest) |
 | Résidus de recherche | Verbatims bruts + sources → `raw/` pour ingest wiki (section 9 du BRIEF les liste) |
 
 ---
@@ -38,7 +38,7 @@ tags: [ecom, brain, persona, research]
 
 ### 3a. Wiki d'abord (avance gratuite)
 
-1. `query` : « qu'est-ce qu'on sait sur `<niche>` / ce persona / ces concurrents ? ». Filtre rapide : `grep -l 'brains:.*persona' wiki/concepts/*.md wiki/entities/*.md` pour les patterns déjà validés (vocabulaire, objections récurrentes, teardowns) avant de creuser plus large.
+1. `query` : « qu'est-ce qu'on sait sur `<niche>` / ce persona / ces concurrents ? ». Filtre rapide : `grep -l 'cerveaux:.*CREATION' wiki/concepts/*.md wiki/entities/*.md` pour les patterns déjà validés (vocabulaire, objections récurrentes, teardowns) avant de creuser plus large.
 2. Un persona adjacent déjà construit (même douleur, autre produit) = 60 % du travail fait. Importer les claims avec citation `(wiki: [[slug]])`.
 3. Vérifier la fraîcheur : claim > 6 mois sur du pricing ou des concurrents → re-vérifier avant d'importer.
 4. Zéro résultat wiki = normal pour une niche neuve ; passer en 3b sans forcer.
@@ -85,7 +85,7 @@ Invoquer `marketing-skills:marketing-psychology` sur la matière de 3b-3c.
 1. **Jobs-to-be-done** — le « job » pour lequel le client embauche le produit (fonctionnel + émotionnel + social). Formuler : « quand [situation], je veux [motivation], pour [résultat] ».
 2. **Douleurs classées par intensité** — la n°1 est celle qui revient le plus souvent ET avec le plus d'émotion dans les verbatims. **La douleur n°1 porte l'angle (3h) et le hero (copy).** Ne pas classer à l'intuition : compter les occurrences dans le mining.
 3. **Désirs = état final rêvé**, jamais le produit. « Un couteau plus aiguisé » est un produit ; « découper sans forcer et sans se sentir nul en cuisine » est un désir. C'est le désir qu'on vend.
-4. **Objections** — chaque objection du mining reçoit sa réponse prévue DÈS le BRIEF (tableau objection → réponse). Le SHIP GATE CRO vérifiera que chaque réponse existe sur la page ([[00_CERVEAU_MERE/05_SHIP GATE]]). Contrainte HALAL : les réponses sont vraies — on ne neutralise pas « livraison lente » avec un mensonge, on l'annonce et on la compense ([[00_CERVEAU_MERE/04_Conformité HALAL]]).
+4. **Objections** — chaque objection du mining reçoit sa réponse prévue DÈS le BRIEF (tableau objection → réponse). Le SHIP GATE CRO vérifiera que chaque réponse existe sur la page (05_SHIP GATE). Contrainte HALAL : les réponses sont vraies — on ne neutralise pas « livraison lente » avec un mensonge, on l'annonce et on la compense (04_Conformité HALAL).
 
 ### 3e. Awareness (Schwartz) & sophistication
 
@@ -113,7 +113,7 @@ Ces trois chiffres vont dans le champ `prix psychologique` du BRIEF ; [[02_CERVE
 
 ### 3g. Où il traîne → canaux
 
-Lister plateformes, comptes suivis, communautés, hashtags — d'après le mining (où a-t-on TROUVÉ les verbatims ? c'est là qu'il vit). Ce champ devient directement les canaux de l'étape 9 ([[05_CERVEAU_META_ADS/marketing]]) : pas de plan média inventé plus tard, il est déjà dans le BRIEF.
+Lister plateformes, comptes suivis, communautés, hashtags — d'après le mining (où a-t-on TROUVÉ les verbatims ? c'est là qu'il vit). Ce champ devient directement les canaux de l'étape 9 (marketing) : pas de plan média inventé plus tard, il est déjà dans le BRIEF.
 
 ### 3h. Angle / big idea
 
@@ -132,13 +132,13 @@ La DA sort du persona, pas des goûts de qui la fait :
 - **Références** : 2-3 marques/stores dont LE PERSONA admire l'esthétique (vu dans le mining : marques citées positivement, comptes suivis).
 - **Anti-références « ça fait arnaque »** : ce qui le fait fuir — d'après les verbatims Trustpilot/Reddit sur les stores qu'il a méprisés (compteurs clignotants, stock photos, promo -70 % permanente). Aussi contraignant que les références.
 
-[[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] transforme ça en [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] + [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] ; il ne choisit pas le mood, il l'exécute.
+design transforme ça en Blueprint store (template) + Design tokens ; il ne choisit pas le mood, il l'exécute.
 
 ### 3j. SEO seed + concurrents
 
 1. `keyword-research` : mots-clés seed depuis le vocabulaire miné (les mots DU client = ses requêtes). Volume, difficulté, intention → table SEO du BRIEF. Les questions répétées du mining → longue traîne / FAQ.
 2. `serp-analysis` sur les 3-5 requêtes principales : qui gagne, avec quel format de page, quelles features SERP — ça calibre l'awareness (3e) et les pages cibles.
-3. `marketing-skills:competitor-profiling` sur chaque concurrent majeur (3-5 max) → remplir un [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)]] par concurrent : prix, angle, preuve utilisée, faiblesse exploitable. La ligne résumé va dans la table concurrents du BRIEF, le teardown complet part au wiki.
+3. `marketing-skills:competitor-profiling` sur chaque concurrent majeur (3-5 max) → remplir un Teardown concurrent (template) par concurrent : prix, angle, preuve utilisée, faiblesse exploitable. La ligne résumé va dans la table concurrents du BRIEF, le teardown complet part au wiki.
 4. `claude-seo:seo-sxo` sur les pages concurrentes qui rankent : scorer leur adéquation persona (parlent-elles la langue du client ? traitent-elles les objections ?). Chaque trou = opportunité notée dans « faiblesse exploitable ».
 
 ---
@@ -161,12 +161,12 @@ La DA sort du persona, pas des goûts de qui la fait :
 ## 5. Règles & anti-patterns
 
 - **Verbatims > suppositions.** Un champ rempli sans verbatim derrière est une hypothèse, pas une donnée — le marquer comme telle.
-- **Chaque claim marquée** `cited` (source raw/wiki) / `asserted` (constaté pendant la recherche, source notée) / `speculation` (hypothèse à tester). Même convention que le wiki ([[CLAUDE.md]]).
+- **Chaque claim marquée** `cited` (source raw/wiki) / `asserted` (constaté pendant la recherche, source notée) / `speculation` (hypothèse à tester). Même convention que le wiki (CLAUDE.md).
 - **Jamais de persona générique.** « Femme 25-45 qui aime la qualité » = échec du cerveau. Un persona valide a une journée type, une douleur n°1 comptée, un vocabulaire qu'on peut citer entre guillemets.
 - **Pas de mining = pas de BRIEF.** On ne « complète » pas un BRIEF au feeling pour aller plus vite ; un BRIEF faux coûte un store entier.
 - **La section offre reste vide.** La remplir ici = empiéter sur [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] et casser la chaîne de responsabilité.
-- **Les recherches alimentent le wiki après.** Dumps de verbatims, rapports deep-research, teardowns → `raw/` puis proposer l'ingest (mode INTELLIGENCE, cf [[CLAUDE.md]]). La niche suivante part avec cette avance. Lister le tout en section 9 du BRIEF.
-- **HALAL en amont** : angle, réponses aux objections et preuves prévues passent [[00_CERVEAU_MERE/04_Conformité HALAL]] dès leur formulation — pas au gate final.
+- **Les recherches alimentent le wiki après.** Dumps de verbatims, rapports deep-research, teardowns → `raw/` puis proposer l'ingest (mode INTELLIGENCE, cf CLAUDE.md). La niche suivante part avec cette avance. Lister le tout en section 9 du BRIEF.
+- **HALAL en amont** : angle, réponses aux objections et preuves prévues passent 04_Conformité HALAL dès leur formulation — pas au gate final.
 
 ## 6. Definition of done
 
@@ -181,4 +181,4 @@ Le BRIEF est terminé quand TOUT est vrai :
 - [ ] Prix psychologique = 3 chiffres sourcés.
 - [ ] 3-5 teardowns concurrents remplis et liés.
 - [ ] Section 9 : sources wiki citées + recherches à ingérer listées.
-- [ ] `statut_brief: validé`, ligne [[🗂️ DASHBOARD]] passée à `offre`, session notée dans [[📜 Journal sessions]].
+- [ ] `statut_brief: validé`, ligne 🗂️ DASHBOARD passée à `offre`, session notée dans 📜 Journal sessions.

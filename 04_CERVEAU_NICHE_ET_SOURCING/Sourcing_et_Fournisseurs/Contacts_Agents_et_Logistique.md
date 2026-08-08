@@ -1,0 +1,252 @@
+---
+type: gabarit
+title: Contacts, agents & logistique — fiches fournisseurs et délais réels
+cerveau: NICHE
+updated: 2026-08-08
+tags: [fournisseurs, logistique, delais, echantillons]
+---
+
+# 📦 Contacts, agents & logistique
+
+> [!abstract] Nature de ce fichier
+> **Réceptacle.** Les données qui vivent ici — noms, prix, MOQ, délais constatés, incidents — sont les données de Raji : elles se relèvent, elles ne s'inventent jamais. Aucune ligne de ces tableaux ne doit être remplie « au jugé » ; une case vide est une information (« pas encore mesuré »), une case inventée est une faute qui se propage jusqu'à la fiche produit publiée.
+> **Entrée** : un fournisseur ou un agent contacté. **Sortie** : le **délai réel constaté**, la structure de prix par palier, et le verdict d'engagement. Étage 5 de l'entonnoir ([[04_CERVEAU_NICHE_ET_SOURCING/00_Cerveau NICHE|hub NICHE]]).
+
+---
+
+# PARTIE A — MÉTHODE
+
+## A1. Pourquoi le délai RÉEL est la donnée maîtresse
+
+> [!danger] La règle qui remonte jusqu'à la boutique
+> Le délai affiché en boutique doit être **≤ 30 jours et tenu**. Il ne se déduit pas du délai annoncé par le fournisseur : un fournisseur annonce un délai commercial, il ne garantit pas un délai constaté. Annoncer en boutique un délai fondé sur une promesse non vérifiée revient à **promettre au client quelque chose qu'on ne sait pas tenir** — c'est-à-dire à mentir, même sans intention.
+> Conséquence : **le délai affichable est une conclusion du sourcing, pas une décision marketing.** Tant que le délai réel n'est pas mesuré sur au moins un envoi complet, la niche reste en GO conditionnel.
+
+Composition du délai réel, poste par poste — c'est la somme qui compte, pas le maillon le plus visible :
+
+| Segment | Ce qu'il couvre | Où se cache le retard |
+|---|---|---|
+| Traitement commande | de la commande client à la commande fournisseur | week-ends, décalage horaire, jours fériés locaux |
+| Production / préparation | fabrication ou prélèvement sur stock | rupture non annoncée, MOQ non atteint |
+| Contrôle & expédition | contrôle qualité, emballage, remise au transporteur | attente de consolidation d'un lot |
+| Transport principal | aérien / maritime / rail / route | départs hebdomadaires manqués |
+| Dédouanement | déclaration, droits, TVA import, contrôles | document manquant = plusieurs jours immobiles |
+| Acheminement final | plateforme locale → client | livraison manquée, point relais |
+
+Méthode de fixation du délai affiché :
+
+1. Mesurer le délai **de bout en bout** sur chaque envoi (date de commande → date de livraison réelle), jamais segment par segment estimé.
+2. Retenir le **pire cas observé** (ou le délai en dessous duquel tombent au moins 9 envois sur 10), **jamais la moyenne** : la moyenne déçoit la moitié des clients.
+3. Ajouter une marge de sécurité explicite (jours fériés, pointe saisonnière, douane).
+4. Comparer à 30 jours. Au-dessus → **veto**, changement de fournisseur, de mode de transport, ou constitution de stock.
+5. Ré-mesurer à chaque envoi et corriger le délai affiché **à la hausse comme à la baisse**. Un délai affiché qui ne bouge jamais est un délai qu'on ne mesure plus.
+
+## A2. Qualifier un fournisseur avant de s'engager
+
+| Étape | Ce qu'on fait | Ce qu'on obtient | Ne pas passer à la suite si… |
+|---|---|---|---|
+| 1. Identification | vérifier l'existence réelle (raison sociale, ancienneté, adresse, capacité de production ou de stock) | une entité identifiable | l'interlocuteur refuse de nommer l'entreprise |
+| 2. Cadrage produit | fiche technique écrite : matière, dimensions, poids, tolérances, certifications, contenu du colis | des specs **écrites**, qui seront la source de la fiche produit | les specs ne viennent que par oral |
+| 3. Devis structuré | prix par palier, MOQ, conditions de paiement, incoterm, délais annoncés | une base de calcul pour les marges | pas de prix par palier écrit et daté |
+| 4. Échantillon | commander en payant, dans les conditions réelles (même mode d'expédition) | qualité réelle **et premier délai constaté** | l'échantillon est envoyé par un mode plus rapide que la production |
+| 5. Contrôle | comparer l'échantillon aux specs annoncées, poids et dimensions mesurés soi-même | écart specs / réalité | écart non expliqué sur une caractéristique vendeuse |
+| 6. Test de réactivité | poser une question précise et chronométrer la réponse ; poser un problème fictif simple (une pièce manquante) | comportement en cas d'incident | silence de plusieurs jours |
+| 7. Décision | fiche remplie, verdict d'engagement | GO / GO conditionnel / NO-GO fournisseur | une case critique reste vide |
+
+## A3. Questions à poser — et ce que la réponse révèle
+
+| Question | Réponse attendue | Ce que révèle une mauvaise réponse |
+|---|---|---|
+| Êtes-vous fabricant ou revendeur ? | réponse nette, vérifiable | un revendeur qui se dit fabricant cachera aussi le reste |
+| Quel est le MOQ par référence et par coloris/variante ? | chiffre par variante | un MOQ « flexible » masque souvent un stock qui n'existe pas |
+| Prix par palier, et validité du devis ? | grille + date d'expiration | prix sans validité = prix qui bougera après la commande |
+| Délai de production **et** délai d'expédition, séparément ? | deux nombres distincts | un délai global vague est un délai jamais tenu |
+| Que se passe-t-il en cas de rupture en cours de production ? | procédure décrite | « ça n'arrive jamais » = aucune procédure |
+| Quels documents fournissez-vous pour la douane et la conformité (facture, nomenclature, certificats) ? | liste précise | documents flous = immobilisation au dédouanement |
+| Le produit porte-t-il les marquages exigés dans l'UE et une notice en français ? | oui/non documenté | un « on peut ajouter ce que vous voulez » sur un marquage réglementaire est un signal grave |
+| Puis-je faire retirer toute mention de marque tierce ? | oui, avec preuve | un logo tiers sur le produit = risque de contrefaçon |
+| Quels moyens et conditions de paiement ? | conditions écrites | pression pour un paiement non traçable |
+| Fournissez-vous des photos et vidéos du produit réel ? | fichiers bruts | uniquement des visuels retouchés ou empruntés = on ne sait pas ce qu'on vend |
+| Quelle est votre capacité si la demande est multipliée ? | ordre de grandeur honnête | promesse illimitée = promesse creuse |
+
+> [!warning] Sur les visuels fournisseur
+> Les visuels du fournisseur sont réutilisables **seulement** s'ils montrent le produit réellement livré, sans visage d'homme visible et sans aucune femme dans le cadre, et sans marque tierce. Dans les faits, la majorité des packs fournisseurs comporte des visuels non conformes : **prévoir dès le sourcing une production visuelle propre** (produit seul, mains, macro) — c'est un coût du modèle, à intégrer dans la fiche de marge.
+
+## A4. Signaux d'alerte
+
+| Signal | Lecture | Réaction |
+|---|---|---|
+| Prix nettement en dessous du marché sans explication | contrefaçon, qualité dégradée, ou piège au deuxième envoi | demander l'explication, exiger un échantillon du lot de production |
+| Refus d'échantillon payant | rien à montrer | arrêt |
+| Délais qui « dépendent » sans jamais se chiffrer | pas de maîtrise du flux | arrêt ou test grandeur nature avant tout engagement |
+| Specs qui changent entre deux messages | pas de fiche technique réelle | tout figer par écrit, ou arrêt |
+| Logos ou marques tierces sur le produit ou l'emballage | risque de contrefaçon | arrêt (veto d'entrée du hub) |
+| Pression à commander vite (« prix valable aujourd'hui ») | technique de vente, pas une information | ignorer le calendrier imposé |
+| Communication qui bascule vers un canal non traçable | perte de preuve en cas de litige | tout ramener sur un canal écrit et archivé |
+| Interlocuteur qui change à chaque échange | pas d'engagement du côté d'en face | exiger un référent nommé |
+| Échantillon parfait, production différente | pratique connue | contrôler chaque lot, pas seulement le premier |
+| Impossibilité de fournir les documents de conformité | produit non commercialisable en UE | arrêt |
+
+---
+
+# PARTIE B — GABARITS À REMPLIR
+
+## B1. Fiche fournisseur
+
+```yaml
+fournisseur:        <raison sociale>
+alias_interne:      <nom court>
+pays:               <pays>
+type:               fabricant | revendeur | grossiste | plateforme
+contact:            <nom du référent> · <fonction>
+canal:              <canal écrit et archivé>
+premier_contact:    <YYYY-MM-DD>
+statut:             prospect | échantillon en cours | qualifié | actif | écarté
+raison_si_ecarte:   <une phrase factuelle>
+```
+
+**Produits couverts**
+
+| Référence | Description | Specs écrites reçues ? | Certifications / marquages | Notice FR |
+|---|---|---|---|---|
+| `<ref>` | `<description>` | oui / non | `<liste>` | oui / non |
+
+**Prix par palier** (toujours daté — un prix sans date est inutilisable)
+
+| Palier (unités) | Prix unitaire | Incoterm | Devise | Validité | Relevé le |
+|---|---|---|---|---|---|
+| `<n>` | `<montant>` | `<EXW / FOB / DDP…>` | `<devise>` | `<date>` | `<YYYY-MM-DD>` |
+
+**MOQ & conditions**
+
+| Élément | Valeur |
+|---|---|
+| MOQ par référence | `<n>` |
+| MOQ par variante / coloris | `<n>` |
+| Personnalisation possible | `<oui/non — quoi, à quel MOQ, quel surcoût>` |
+| Conditions de paiement | `<acompte / solde / échéances>` |
+| Moyens de paiement acceptés | `<liste — traçables uniquement>` |
+| Documents douane fournis | `<facture commerciale, nomenclature, certificats…>` |
+
+**Délais : annoncé vs RÉEL** (le cœur de la fiche)
+
+| Envoi | Date commande | Délai annoncé | Date livraison réelle | **Délai réel (j)** | Mode de transport | Écart | Cause de l'écart |
+|---|---|---|---|---|---|---|---|
+| `<#1>` | `<YYYY-MM-DD>` | `<n j>` | `<YYYY-MM-DD>` | `<n>` | `<mode>` | `<+/- n>` | `<douane / production / transport>` |
+
+> Synthèse à recalculer après chaque envoi : `délai réel médian : <n> j` · `pire cas observé : <n> j` · `délai affichable retenu : <n> j` · `≤ 30 j : oui / non`.
+
+**Qualité & réactivité**
+
+| Critère | Note `<0-3>` | Preuve / observation |
+|---|---|---|
+| Conformité aux specs annoncées | | `<mesures faites soi-même>` |
+| Régularité entre lots | | `<comparaison lot n / lot n+1>` |
+| Emballage à réception | | `<état, casse>` |
+| Délai de réponse moyen | | `<constaté>` |
+| Comportement en cas d'incident | | `<ce qui s'est passé>` |
+| Transparence (répond aux questions gênantes) | | `<exemples>` |
+
+**Verdict fournisseur**
+
+```yaml
+verdict:            GO | GO conditionnel | NO-GO
+condition:          <ce qui reste à vérifier, avant quelle date>
+delai_affichable:   <n jours>  # dérivé du pire cas + marge, jamais de la promesse fournisseur
+risque_principal:   <une phrase>
+plan_B:             <fournisseur de secours identifié : oui/non — lequel>
+```
+
+## B2. Fiche agent / bureau de sourcing
+
+```yaml
+agent:              <nom>
+societe:            <raison sociale>
+pays:               <pays>
+perimetre:          <recherche fournisseur | contrôle qualité | consolidation | expédition | dédouanement>
+remuneration:       <commission % | forfait | marge sur achat — écrit et daté>
+transparence_prix:  <a-t-on accès au prix usine réel : oui / non / partiel>
+premier_contact:    <YYYY-MM-DD>
+statut:             prospect | testé | actif | écarté
+```
+
+| Point à vérifier | Constat |
+|---|---|
+| Rémunération explicite et unique (pas de marge cachée en plus de la commission) | `<>` |
+| Accès direct au fournisseur possible ? | `<>` |
+| Contrôle qualité : que vérifie-t-il exactement, avec quel rapport écrit ? | `<>` |
+| Prend-il en charge la consolidation et le dédouanement ? | `<>` |
+| Que se passe-t-il si un lot est refusé ? | `<>` |
+| Références vérifiables | `<>` |
+
+## B3. Options logistiques — délais annoncés vs constatés
+
+| Option | Transitaire / service | Délai annoncé | **Délai constaté (min-max)** | Coût par kg / par colis | Suivi | Douane & TVA import | Casse observée | Dernier relevé |
+|---|---|---|---|---|---|---|---|---|
+| `<aérien express>` | `<>` | `<n j>` | `<n-n j>` | `<>` | `<oui/non>` | `<qui déclare, qui avance>` | `<n cas / n envois>` | `<YYYY-MM-DD>` |
+| `<aérien standard>` | | | | | | | | |
+| `<maritime + acheminement>` | | | | | | | | |
+| `<entrepôt UE / stock local>` | | | | | | | | |
+| `<expédition directe au client>` | | | | | | | | |
+
+Colonnes à ne jamais laisser vides : **délai constaté**, **douane & TVA import**, **dernier relevé**. Ce sont les trois qui décident respectivement du délai affichable, de la marge, et de la fraîcheur de l'information.
+
+## B4. Suivi des échantillons
+
+| # | Produit | Fournisseur | Commandé le | Payé | Reçu le | **Délai réel (j)** | Conforme aux specs ? | Écarts constatés | Photos/vidéos prises | Décision |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `<1>` | `<>` | `<>` | `<YYYY-MM-DD>` | `<montant>` | `<YYYY-MM-DD>` | `<n>` | oui / non | `<poids réel, matière, finition, coloris>` | oui / non | garder / re-sourcer / arrêt |
+
+Contrôles minimaux à l'arrivée : peser, mesurer, ouvrir, manipuler, comparer au devis, photographier tel quel. **Les mesures relevées ici deviennent les specs publiées** — elles ne s'arrondissent pas vers le haut.
+
+## B5. Registre des incidents
+
+| Date | Fournisseur / transitaire | Incident | Impact (commandes, jours, €) | Réaction du fournisseur | Résolution | Conséquence sur le délai affiché |
+|---|---|---|---|---|---|---|
+| `<YYYY-MM-DD>` | `<>` | `<retard, casse, non-conformité, rupture>` | `<>` | `<>` | `<>` | `<délai relevé de n j / inchangé>` |
+
+Un incident non écrit se répète. Trois incidents de même nature = re-sourcing, pas une quatrième chance.
+
+## B6. Fiche de décision « délai affiché en boutique »
+
+```yaml
+produit:              <nom>
+envois_mesures:       <n>            # 0 = aucune décision possible
+delai_reel_median:    <n j>
+delai_reel_pire_cas:  <n j>
+marge_securite:       <n j>          # jours fériés, pointe saisonnière, douane
+DELAI_AFFICHE:        <n j>          # pire cas + marge, arrondi vers le haut
+conforme_30j:         oui | non      # non → veto, remonter au hub
+mention_boutique:     "<phrase exacte affichée au client>"
+transparence:         "<mention sur-commande / fabrication après achat, si applicable>"
+revu_le:              <YYYY-MM-DD>
+```
+
+La `mention_boutique` écrite ici est celle qui sera reprise telle quelle dans les pages de la boutique. Si elle change, c'est **ici** qu'elle change d'abord.
+
+---
+
+## Anti-patterns
+
+1. **Reprendre le délai annoncé par le fournisseur** dans la boutique. C'est une promesse commerciale, pas une mesure.
+2. **Afficher la moyenne des délais.** Un client sur deux sera déçu, et la promesse sera fausse pour lui.
+3. **Commander un échantillon par un mode d'expédition plus rapide que la production.** On mesure alors un délai qui n'existera jamais en réel.
+4. **Publier les specs du fournisseur sans les avoir vérifiées.** Poids, dimensions et matière se mesurent soi-même.
+5. **Réutiliser le pack visuel du fournisseur** sans contrôle : visages, femmes à l'image, marques tierces, produits retouchés — non conformes.
+6. **Négocier sur un canal non archivé.** Sans trace écrite, aucun recours en cas de litige.
+7. **Laisser une case du tableau des délais vide en la comblant de mémoire.** Une case inventée ici devient un mensonge publié en boutique.
+8. **N'avoir aucun plan B.** Un fournisseur unique sur un produit héros est un point de rupture unique.
+9. **Ne remesurer jamais.** Les délais dérivent (saison, douane, transport) ; un délai affiché se re-vérifie.
+
+## Definition of done
+
+- [ ] Une fiche B1 par fournisseur envisagé, avec prix par palier **datés** et MOQ par variante.
+- [ ] Au moins un échantillon commandé, payé et reçu dans les conditions réelles d'expédition (B4).
+- [ ] Specs mesurées soi-même et comparées aux specs annoncées ; écarts écrits.
+- [ ] Tableau des délais B1 rempli sur au moins un envoi complet ; médian et pire cas calculés.
+- [ ] Fiche B6 remplie : délai affiché dérivé du **pire cas + marge**, conformité ≤ 30 j tranchée, mention boutique rédigée.
+- [ ] Options logistiques B3 renseignées avec **délais constatés** et traitement douane/TVA import.
+- [ ] Signaux d'alerte de la §A4 passés en revue ; aucun signal grave ouvert.
+- [ ] Production visuelle propre budgétée (produit seul / mains / macro), visuels fournisseur non conformes écartés.
+- [ ] Plan B identifié, ou risque de fournisseur unique écrit dans le verdict.
+- [ ] Verdict fournisseur écrit et reporté dans la fiche de validation du hub.

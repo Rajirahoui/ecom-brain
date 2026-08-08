@@ -7,8 +7,8 @@ tags: [ecom, template, teardown, concurrents]
 
 # 🔬 Teardown concurrent — `<nom>`
 
-> Rempli par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] à l'étape 2 du [[📖 PLAYBOOK]] pour chaque concurrent majeur de la niche (2-4 max — les vrais, pas la longue traîne).
-> Deux vies : (1) copie de travail dans `Niches/<niche>/Teardown - <nom>.md` qui nourrit la section 8 du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] ; (2) version pérenne ingérée ensuite dans `wiki/entities/` (mode INTELLIGENCE — cf [[wiki/index]]), car un concurrent analysé sert à toutes les niches voisines.
+> Rempli par persona à l'étape 2 du 📖 PLAYBOOK pour chaque concurrent majeur de la niche (2-4 max — les vrais, pas la longue traîne).
+> Deux vies : (1) copie de travail dans `Niches/<niche>/Teardown - <nom>.md` qui nourrit la section 8 du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] ; (2) version pérenne ingérée ensuite dans `wiki/entities/` (mode INTELLIGENCE — cf index), car un concurrent analysé sert à toutes les niches voisines.
 > Règle d'or : **verbatims, prix datés, sources**. Un teardown sans citation exacte du concurrent est une opinion, pas de la donnée.
 
 ```yaml
@@ -80,7 +80,7 @@ statut: en cours | complet | ingéré wiki
 
 **Ce qui fait cheap** — éléments concrets qui trahissent (stock photos, popups agressifs, faux compteurs, incohérences) :
 
-⚠️ Faux compteurs / fausse urgence repérés chez eux = à documenter ici mais **jamais à copier** — [[00_CERVEAU_MERE/04_Conformité HALAL]].
+⚠️ Faux compteurs / fausse urgence repérés chez eux = à documenter ici mais **jamais à copier** — 04_Conformité HALAL.
 
 ## 6. Preuve sociale — MINE D'OR persona
 

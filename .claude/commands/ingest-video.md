@@ -4,7 +4,7 @@ argument-hint: <URL|fichier> [--whisper] [--lang fr] [--cookies chrome]
 allowed-tools: Bash(./_Scripts/transcribe.sh:*), Bash(ls:*), Bash(grep:*), Bash(git add:*), Bash(git commit:*), Read, Write, Edit, Glob, Grep
 ---
 
-Mode **INTELLIGENCE**. Recette de référence : `_Ressources/Recette transcription vidéo.md`. Règles wiki : `CLAUDE.md` § INTELLIGENCE. Couche 2 (concepts/entités/relations) : `_Ressources/Recette Knowledge Brain.md` — **pas ici**, cette commande s'arrête à la page source.
+Mode **INTELLIGENCE**. Recette de référence : `_Systeme/Recette transcription vidéo.md`. Règles wiki : `CLAUDE.md` § INTELLIGENCE. Couche 2 (concepts/entités/relations) : `_Systeme/Recette Knowledge Brain.md` — **pas ici**, cette commande s'arrête à la page source.
 
 Cible : $ARGUMENTS
 

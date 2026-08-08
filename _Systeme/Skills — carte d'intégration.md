@@ -23,7 +23,7 @@ tags: [ecom, skills, mcp, pipeline, integration]
 
 Règles :
 
-1. **Le cerveau ORCHESTRE, le skill EXÉCUTE sa spécialité.** Le cerveau (`_Brains/`) fournit le contexte (les champs du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]]), choisit le skill, valide l'output contre le BRIEF et le GATE HALAL. Le skill fait le travail spécialisé.
+1. **Le cerveau ORCHESTRE, le skill EXÉCUTE sa spécialité.** Le cerveau (le dossier du cerveau) fournit le contexte (les champs du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]]), choisit le skill, valide l'output contre le BRIEF et le GATE HALAL. Le skill fait le travail spécialisé.
 2. **Ne jamais réécrire à la main ce qu'un skill fait mieux.** Écrire soi-même une séquence email alors que `marketing-skills:email-sequence` existe = erreur de méthode.
 3. **Nom exact ou rien.** Un nom de skill inventé échoue. Cette carte est la liste blanche ; en cas de doute, chercher ici, pas deviner.
 4. Tout output d'un skill passe le filtre [[00_CERVEAU_MERE/04_Conformité HALAL]] avant d'entrer dans un livrable (les skills marketing génériques proposent volontiers fausse urgence / faux avis → on coupe).

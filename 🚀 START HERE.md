@@ -27,19 +27,22 @@ tags: [ecom, index]
 2. **[[00_CERVEAU_MERE/05_SHIP GATE|SHIP GATE]]** = HALAL (veto) → Brand → CRO → SEO → Perf. 5/5 GO + validation Raji = live.
 3. **Le wiki compose** : chaque store lancé nourrit [[wiki/index]] → le store N+1 part plus intelligent.
 
-## Le chef + les 5 cerveaux
+## Le Cerveau Mère + les 5 cerveaux
 
 > [!info] Hiérarchie
-> Un chef route et arbitre ; cinq exécutants produisent. Schéma complet : [[CLAUDE.md]] § Hiérarchie de contrôle.
+> Le Cerveau Mère porte ce qui est vrai sur **toutes** les niches (identité, catalogue, stratégie, gates) et abrite le chef qui route. Les 5 cerveaux spécialisés produisent. Schéma complet : [[CLAUDE.md]] § Hiérarchie de contrôle.
 
-| Cerveau | Rôle | Fichier |
-|---|---|---|
-| 🧭 Orchestrateur | CHEF — route, arbitre, tient le fil (ne produit rien) | [[00_CERVEAU_MERE/00_Orchestrateur]] |
-| 🧠 Persona | RACINE d'artefact — construit le BRIEF NICHE | [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] |
-| 💰 Offres | prix psycho, stack, garanties, urgence réelle | [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] |
-| 🎨 Design | BRIEF → blueprint store (sections, tokens, CRO) | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] |
-| ✍️ Copy | BRIEF → tous les textes | [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] |
-| 📣 Marketing | BRIEF → canaux, lancement, ads | [[05_CERVEAU_META_ADS/marketing]] |
+| Cerveau | Ce qu'il fait | Étapes | Entrer par |
+|---|---|---|---|
+| 🧭 **00 MÈRE** | contexte global · HALAL (veto) · SHIP GATE · le chef qui route | 8 + transverse | [[00_CERVEAU_MERE/00_Orchestrateur]] |
+| 🔍 **01 INTENTION** | capte la demande **qui existe déjà** — SEO, GEO, Google Ads, veille | 7 | [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION]] |
+| 🧠 **02 CRÉATION** | persona (**RACINE** — produit le BRIEF) · offre · copy · angles | 2 · 3 · 5 | [[02_CERVEAU_CREATION_ET_CONVERSION/00_Cerveau CREATION]] |
+| 🎨 **03 TECHNIQUE** | blueprint · build Shopify MCP · tokens · vitesse & mobile | 4 · 6 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/00_Cerveau TECHNIQUE]] |
+| 🎯 **04 NICHE** | **filtre amont** — valide un produit avec une grille par canal · sourcing · marges | 0 · 1 | [[04_CERVEAU_NICHE_ET_SOURCING/00_Cerveau NICHE]] |
+| 📣 **05 META ADS** | crée la demande **par interruption** — campagnes, scaling, créas, briefs | 9 | [[05_CERVEAU_META_ADS/00_Cerveau META]] |
+
+> [!tip] Pourquoi 01 et 05 sont séparés
+> `01` s'adresse à quelqu'un qui **cherche** (intention formulée) ; `05` à quelqu'un qui **ne cherchait rien** (interruption). Deux états d'esprit, deux méthodes — et deux grilles de validation produit différentes dans `04`. Un produit qui passe l'une peut échouer l'autre.
 
 ## Matière première à ingérer (backlog wiki)
 

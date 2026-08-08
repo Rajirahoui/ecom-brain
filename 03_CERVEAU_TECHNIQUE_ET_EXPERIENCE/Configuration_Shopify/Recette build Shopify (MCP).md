@@ -5,10 +5,10 @@ updated: 2026-07-07
 tags: [ecom, build, shopify, mcp, recette]
 ---
 
-# 🔧 Recette build Shopify (MCP) — étape 6 du [[📖 PLAYBOOK]]
+# 🔧 Recette build Shopify (MCP) — étape 6 du 📖 PLAYBOOK
 
 > LA recette exécutée à l'étape 6 : construire le store complet **en brouillon**, full-auto via les outils MCP Shopify. Une seule étape manuelle dans tout le pipeline : Raji signe le lien de création du store (6.1). Tout le reste, Claude l'exécute.
-> Entrées : BRIEF NICHE + Blueprint + Copy validés. Sortie : store DRAFT complet derrière mot de passe, prêt pour la passe SEO (étape 7) puis le [[00_CERVEAU_MERE/05_SHIP GATE]].
+> Entrées : BRIEF NICHE + Blueprint + Copy validés. Sortie : store DRAFT complet derrière mot de passe, prêt pour la passe SEO (étape 7) puis le 05_SHIP GATE.
 
 ---
 
@@ -19,10 +19,10 @@ tags: [ecom, build, shopify, mcp, recette]
 | 1 | `Niches/<niche>/BRIEF NICHE.md` statut `validé` (persona + offre remplis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli |
 | 2 | `Niches/<niche>/Blueprint store.md` complet (pages, sections, tokens) | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] |
 | 3 | `Niches/<niche>/Copy.md` complet — chaque bloc mappé à une section du blueprint | sortie étape 5 |
-| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et conformes [[00_CERVEAU_MERE/04_Conformité HALAL]] : zéro visage d'homme, aucune femme, produit fidèle jamais déformé | `Niches/<niche>/assets/` |
-| 5 | Ligne DASHBOARD à jour, statut `build` | [[🗂️ DASHBOARD]] |
+| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et conformes 04_Conformité HALAL : zéro visage d'homme, aucune femme, produit fidèle jamais déformé | `Niches/<niche>/assets/` |
+| 5 | Ligne DASHBOARD à jour, statut `build` | 🗂️ DASHBOARD |
 
-Un pré-requis manque → retour à l'étape correspondante du [[📖 PLAYBOOK]]. On ne « comblera pas pendant le build ».
+Un pré-requis manque → retour à l'étape correspondante du 📖 PLAYBOOK. On ne « comblera pas pendant le build ».
 
 ---
 
@@ -31,7 +31,7 @@ Un pré-requis manque → retour à l'étape correspondante du [[📖 PLAYBOOK]]
 1. `get-new-store-previews` avec une description courte de la niche (angle du BRIEF, pas de jargon interne). Générer 2-3 variantes de description si les previews sont faibles.
 2. Présenter les previews à Raji : thème, produits pré-installés, rendu. `get-storefront-generation` pour suivre une génération en cours, `claim-storefront-preview` si un preview doit être réclamé.
 3. **Raji signe via le lien d'inscription du preview choisi** → le store réel existe. C'est la seule action manuelle du pipeline ; tout ce qui suit est full-auto.
-4. Noter immédiatement dans [[🗂️ DASHBOARD]] : nom du store, domaine `.myshopify.com`, niche associée. **Le mapping niche ↔ store vit dans le DASHBOARD, nulle part ailleurs.**
+4. Noter immédiatement dans 🗂️ DASHBOARD : nom du store, domaine `.myshopify.com`, niche associée. **Le mapping niche ↔ store vit dans le DASHBOARD, nulle part ailleurs.**
 
 ## 6.2 — Ciblage du store (avant TOUTE écriture)
 
@@ -142,7 +142,7 @@ FROM sales SHOW total_sales, net_quantity GROUP BY product_title SINCE -30d ORDE
 FROM sessions SHOW sessions, conversion_rate GROUP BY referrer_source SINCE -30d ORDER BY sessions DESC
 ```
 
-Compléter par `list-orders` / `get-order` (détail commandes) et `list-customers` (récurrence). Export des résultats → `raw/` (fichier daté) → ingest wiki (mode INTELLIGENCE, cf [[CLAUDE.md]] · [[wiki/index]]) : offre qui convertit, top produits, source de trafic gagnante. Le store N+1 part plus intelligent.
+Compléter par `list-orders` / `get-order` (détail commandes) et `list-customers` (récurrence). Export des résultats → `raw/` (fichier daté) → ingest wiki (mode INTELLIGENCE, cf CLAUDE.md · index) : offre qui convertit, top produits, source de trafic gagnante. Le store N+1 part plus intelligent.
 
 ---
 
@@ -150,7 +150,7 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 
 | Erreur | Conséquence | Parade |
 |---|---|---|
-| Écrire sur le mauvais store | produits de la niche A pollués chez B, nettoyage pénible | `get-shop-info` avant toute écriture + après chaque `switch-shop` ; croiser avec le mapping [[🗂️ DASHBOARD]] |
+| Écrire sur le mauvais store | produits de la niche A pollués chez B, nettoyage pénible | `get-shop-info` avant toute écriture + après chaque `switch-shop` ; croiser avec le mapping 🗂️ DASHBOARD |
 | Schéma GraphQL deviné | mutation qui échoue ou écrit à moitié, `userErrors` ignorées | toujours `search_docs_chunks` → `graphql_schema` → `validate_graphql_codeblocks` avant `graphql_mutation` |
 | Produit créé ACTIVE par accident | produit visible/achetable avant SHIP GATE | statut DRAFT explicite à chaque `create-product` + contrôle `search_products` en fin de passe |
 | Compare-at fictif | prix barré mensonger = GATE HALAL violé | compare-at seulement si `prix_barre_justifie` du BRIEF est rempli et vrai |
@@ -164,6 +164,6 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 
 1. Store en mode brouillon : passer le mot de passe via le navigateur (skill `playwright-cli`).
 2. Parcours complet : home → collection → page produit → ajout panier → checkout jusqu'à l'écran de paiement (commande test Shopify si activée — puis l'annuler).
-3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au [[00_CERVEAU_MERE/05_SHIP GATE]] (étape 8).
+3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au 05_SHIP GATE (étape 8).
 4. Contrôler pendant le parcours : frais de port annoncés avant checkout, délai ≤ 30 j visible, pages légales accessibles depuis le footer, zéro lien mort, zéro placeholder.
-5. MAJ [[🗂️ DASHBOARD]] (statut `build` → `seo`) + entrée [[📜 Journal sessions]]. Étape suivante : passe SEO ([[📖 PLAYBOOK]] étape 7).
+5. MAJ 🗂️ DASHBOARD (statut `build` → `seo`) + entrée 📜 Journal sessions. Étape suivante : passe SEO (📖 PLAYBOOK étape 7).

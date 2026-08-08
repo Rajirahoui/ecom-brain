@@ -7,7 +7,7 @@ tags: [ecom, template, brief]
 
 # 🧠 BRIEF NICHE — `<niche>`
 
-> Artefact racine du pipeline. Produit par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] (étapes 2-3 du [[📖 PLAYBOOK]]), consommé par design, copy, offres, marketing.
+> Artefact racine du pipeline. Produit par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] (étapes 2-3 du 📖 PLAYBOOK), consommé par design, copy, offres, marketing.
 > Critère de complétude : un inconnu pourrait écrire une pub crédible pour ce persona en lisant ce document seul.
 > Copier dans `Niches/<niche>/BRIEF NICHE.md` et remplir. Chaque claim importée du wiki cite sa source `(wiki: [[slug]])`.
 

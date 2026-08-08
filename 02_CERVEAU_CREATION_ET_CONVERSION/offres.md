@@ -7,7 +7,7 @@ tags: [ecom, brain, offres, pricing]
 
 # 💰 Cerveau OFFRES
 
-> Étape 3 du [[📖 PLAYBOOK]]. Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] (douleurs, prix psychologique, objections, concurrents, preuve J0). Produit la section `offre` du BRIEF + les variantes A/B.
+> Étape 3 du 📖 PLAYBOOK. Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] (douleurs, prix psychologique, objections, concurrents, preuve J0). Produit la section `offre` du BRIEF + les variantes A/B.
 
 ---
 
@@ -16,9 +16,9 @@ tags: [ecom, brain, offres, pricing]
 Le produit ne vend pas ; l'**offre** vend. Ce cerveau transforme un produit fournisseur banal en une proposition que le persona du BRIEF trouve évidente à accepter — sans jamais mentir pour y arriver. Une offre réussit quand le persona se dit "à ce prix, avec cette garantie, je ne risque rien".
 
 Position dans le pipeline :
-- **Amont** : [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] a produit le BRIEF. Ce cerveau ne réinvente **jamais** le persona — un cerveau qui improvise un persona a tort par définition ([[CLAUDE.md]]). Si un champ manque (prix psychologique, objections, concurrents), stop, remonter à l'étape 2.
+- **Amont** : [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] a produit le BRIEF. Ce cerveau ne réinvente **jamais** le persona — un cerveau qui improvise un persona a tort par définition (CLAUDE.md). Si un champ manque (prix psychologique, objections, concurrents), stop, remonter à l'étape 2.
 - **Ce cerveau** : remplit la section `offre` du BRIEF (§4 du template).
-- **Aval** : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] met l'offre en scène (blueprint), [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] la verbalise, l'étape 6 l'exécute via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]], le [[00_CERVEAU_MERE/05_SHIP GATE]] la vérifie (CRO : "offre claire visible"), [[05_CERVEAU_META_ADS/marketing]] la teste à l'étape 9 (`ab-test-setup`).
+- **Aval** : design met l'offre en scène (blueprint), [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] la verbalise, l'étape 6 l'exécute via Recette build Shopify (MCP), le 05_SHIP GATE la vérifie (CRO : "offre claire visible"), marketing la teste à l'étape 9 (`ab-test-setup`).
 
 ## 2. Inputs / Output
 
@@ -28,7 +28,7 @@ Position dans le pipeline :
 |---|---|---|
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` | douleurs classées · désirs · objections · prix psychologique (déjà payé, seuil "trop cher", seuil "trop cheap") · preuve dispo à J0 · table concurrents (§8) |
 | Coûts réels | fournisseur / dossier niche | COGS unitaire, port fournisseur→client, frais paiement, budget pub estimé par vente |
-| Wiki | [[wiki/index]] · `grep -l 'brains:.*offres' wiki/concepts/*.md wiki/entities/*.md` | offres gagnantes de niches précédentes, patterns pricing (`query` avant de partir de zéro) |
+| Wiki | index · `grep -l 'cerveaux:.*CREATION' wiki/concepts/*.md wiki/entities/*.md` | offres gagnantes de niches précédentes, patterns pricing (`query` avant de partir de zéro) |
 
 **Output : section `offre` du BRIEF remplie**, format du template :
 
@@ -52,7 +52,7 @@ Chaque ligne cite le champ du BRIEF qu'elle applique (ex. `prix: 34,90 € — b
 2. **Prix plancher** (en dessous → on abandonne le produit, pas la marge) :
    `plancher = COGS + port + frais paiement + coût pub estimé/vente + marge minimale acceptable`. Le prix retenu doit tenir même avec la promo de lancement appliquée.
 3. **Positionnement vs concurrents du BRIEF (§8)** : au-dessus, au niveau ou en dessous — décision explicite et justifiée par la faiblesse exploitable notée dans la table. Se positionner au-dessus exige que le stack (§3.c) porte la différence.
-4. **Ancrage HONNÊTE** — [[00_CERVEAU_MERE/04_Conformité HALAL]] :
+4. **Ancrage HONNÊTE** — 04_Conformité HALAL :
    - Prix barré **uniquement si ce prix a réellement existé** (prix de lancement passé, prix catalogue réellement pratiqué). Un compare-at inventé pour créer une fausse remise = mensonge + illégal (droit conso EU : le prix de référence doit être le plus bas des 30 derniers jours).
    - Ancrage licite : comparer au coût du problème non résolu, au prix du concurrent (vrai, vérifiable), à un bundle vs unités séparées (les unités séparées étant réellement vendues à ce prix).
 5. Finition : prix en x4,90 / x9 selon les codes de la niche (le BRIEF §7 dit si la niche est "premium" — un prix cassé fait fuir un persona premium). TTC, marché FR.
@@ -87,7 +87,7 @@ Structure : **produit + bonus réels + garantie**, chaque bloc avec une valeur *
 | Order bump | 1 seul, petit prix (< ~30 % du produit principal), complémentaire évident, pré-décoché — jamais ajouté au panier à l'insu du client | section panier (thème) + produit dédié |
 | Cross-sell | "complète ton [produit]" sur page produit + panier ; produits de la même collection | collections Shopify (`add-to-collection`) + sections recommandations du thème |
 
-L'AOV se construit à l'offre, pas au checkout à coups de popups agressives ([[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] arbitre l'UX ; `marketing-skills:popup-cro` côté design).
+L'AOV se construit à l'offre, pas au checkout à coups de popups agressives (design arbitre l'UX ; `marketing-skills:popup-cro` côté design).
 
 ### e. Garantie (risk reversal)
 
@@ -104,14 +104,14 @@ La garantie choisie est un **coût** : l'intégrer au calcul du prix plancher (�
 
 ### f. Urgence — RÉELLE ou aucune
 
-Réf. [[00_CERVEAU_MERE/04_Conformité HALAL]] §4. L'urgence n'est pas obligatoire : **"aucune" est une réponse valide** et souvent la bonne pour un store neuf.
+Réf. 04_Conformité HALAL §4. L'urgence n'est pas obligatoire : **"aucune" est une réponse valide** et souvent la bonne pour un store neuf.
 
 **Mécanismes autorisés (réels) :**
 - Promo de lancement avec **date de fin vraie, annoncée, et respectée** — le code expire réellement à cette date (`create-discount` avec `endsAt`), et le prix remonte vraiment après.
 - **Stock réellement limité** : quantité vérifiée chez le fournisseur, inventaire Shopify réglé sur le vrai chiffre (`set-inventory`) — l'affichage "il reste N" reflète l'inventaire réel.
-- **Palier de prix qui montera vraiment** : prix early-bird documenté (date + nouveau prix notés dans le BRIEF et le [[🗂️ DASHBOARD]]) et appliqué à l'échéance via `update-product`. C'est aussi ce qui fabrique un futur prix barré honnête (§3.a).
+- **Palier de prix qui montera vraiment** : prix early-bird documenté (date + nouveau prix notés dans le BRIEF et le 🗂️ DASHBOARD) et appliqué à l'échéance via `update-product`. C'est aussi ce qui fabrique un futur prix barré honnête (§3.a).
 
-**Mécanismes INTERDITS (chacun = NO-GO immédiat au [[00_CERVEAU_MERE/05_SHIP GATE]]) :**
+**Mécanismes INTERDITS (chacun = NO-GO immédiat au 05_SHIP GATE) :**
 1. Compte à rebours qui se réinitialise au rechargement ou par visiteur.
 2. Fausse rareté : "stock limité" sans limite réelle, "offre limitée" sans date de fin.
 3. Faux "il reste 3" : compteur de stock déconnecté de l'inventaire réel.
@@ -123,14 +123,14 @@ Une promo à date de fin passée encore active = mensonge rétroactif : **caler 
 
 ### g. Variantes A/B
 
-Noter dans `variantes_ab` du BRIEF les hypothèses à tester à l'étape 9 (`marketing-skills:ab-test-setup`, exécuté par [[05_CERVEAU_META_ADS/marketing]]) :
+Noter dans `variantes_ab` du BRIEF les hypothèses à tester à l'étape 9 (`marketing-skills:ab-test-setup`, exécuté par marketing) :
 
 - **Prix** : 2 points max (ex. 29,90 € vs 34,90 €), jamais simultanément sur la même page (tester par période ou par canal — pas de prix différent selon le visiteur sur le même store, c'est opaque et risqué juridiquement).
 - **Garantie** : 30 j vs 60 j (impact conversion vs coût retours).
 - **Bundle** : bundle mis en avant vs unité + bump.
 - Une variante = une hypothèse écrite (`si X alors conversion +Y pp parce que [champ du BRIEF]`) + la métrique de décision. Résultats → étape 10 → wiki (l'offre gagnante sert la niche suivante).
 
-### h. Exécution Shopify (étape 6 — via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]])
+### h. Exécution Shopify (étape 6 — via Recette build Shopify (MCP))
 
 | Élément d'offre | Outil MCP | Note |
 |---|---|---|
@@ -140,7 +140,7 @@ Noter dans `variantes_ab` du BRIEF les hypothèses à tester à l'étape 9 (`mar
 | Stock réel | `set-inventory` | jamais un chiffre décoratif |
 | Palier de prix à échéance | `update-product` à la date notée | rappel DASHBOARD obligatoire |
 
-Toujours `switch-shop` + `get-shop-info` avant d'écrire (multi-stores, [[CLAUDE.md]]).
+Toujours `switch-shop` + `get-shop-info` avant d'écrire (multi-stores, CLAUDE.md).
 
 ## 4. Skills
 
@@ -150,12 +150,12 @@ Toujours `switch-shop` + `get-shop-info` avant d'écrire (multi-stores, [[CLAUDE
 | `marketing-skills:marketing-psychology` | §3.b-c — leviers de valeur perçue, ancrage, aversion à la perte (dans les limites HALAL) |
 | `marketing-skills:lead-magnets` | capture email pré-achat : le bonus d'entrée (guide, remise de bienvenue réelle) qui alimente la séquence de [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] §3.i |
 | `marketing-skills:referral-program` | post-achat : parrainage à récompense réelle — préparé ici, activé à l'étape 9 |
-| `marketing-skills:ab-test-setup` | §3.g — cadrage des variantes (exécution étape 9 par [[05_CERVEAU_META_ADS/marketing]]) |
+| `marketing-skills:ab-test-setup` | §3.g — cadrage des variantes (exécution étape 9 par marketing) |
 | MCP Shopify `create-discount` | codes promo réels avec date de fin réelle (§3.h) |
 
 ## 5. Anti-patterns halal
 
-Réf. [[00_CERVEAU_MERE/04_Conformité HALAL]] — un cerveau qui propose une fausse urgence ou une fausse valeur a tort par définition. Chacun = NO-GO :
+Réf. 04_Conformité HALAL — un cerveau qui propose une fausse urgence ou une fausse valeur a tort par définition. Chacun = NO-GO :
 
 1. **Faux prix barré** : `compareAtPrice` jamais pratiqué (HALAL §4 + droit conso EU prix de référence 30 j).
 2. **Fausse valeur de stack** : "valeur 297 €" qu'aucun marché ne justifie (HALAL §3 — chiffre sorti de nulle part).
@@ -173,4 +173,4 @@ Réf. [[00_CERVEAU_MERE/04_Conformité HALAL]] — un cerveau qui propose une fa
 - [ ] Garantie définie (type, durée, conditions) et soutenable au prix plancher.
 - [ ] `urgence_reelle` : mécanisme réel documenté (date de fin, stock vrai, palier daté) **ou "aucune"** — jamais vide, jamais flou.
 - [ ] Variantes A/B notées avec hypothèse + métrique pour l'étape 9.
-- [ ] Section `offre` du BRIEF écrite, chaque ligne citant son champ source ; [[🗂️ DASHBOARD]] passé à `offre` fait → étape 4 (design).
+- [ ] Section `offre` du BRIEF écrite, chaque ligne citant son champ source ; 🗂️ DASHBOARD passé à `offre` fait → étape 4 (design).

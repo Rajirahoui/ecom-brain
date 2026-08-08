@@ -5,18 +5,75 @@
   "showAttachments": false,
   "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:00_CERVEAU_MERE",
+      "color": {
+        "a": 1,
+        "rgb": 15051068
+      }
+    },
+    {
+      "query": "path:01_CERVEAU_INTENTION",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "path:02_CERVEAU_CREATION",
+      "color": {
+        "a": 1,
+        "rgb": 16740419
+      }
+    },
+    {
+      "query": "path:03_CERVEAU_TECHNIQUE",
+      "color": {
+        "a": 1,
+        "rgb": 4367861
+      }
+    },
+    {
+      "query": "path:04_CERVEAU_NICHE",
+      "color": {
+        "a": 1,
+        "rgb": 11225020
+      }
+    },
+    {
+      "query": "path:05_CERVEAU_META",
+      "color": {
+        "a": 1,
+        "rgb": 15483002
+      }
+    },
+    {
+      "query": "path:wiki",
+      "color": {
+        "a": 1,
+        "rgb": 2541274
+      }
+    },
+    {
+      "query": "path:_Systeme OR path:_Scripts",
+      "color": {
+        "a": 1,
+        "rgb": 7901340
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": -1.5,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.15,
+  "lineSizeMultiplier": 0.8,
   "collapse-forces": false,
   "centerStrength": 0.15,
   "repelStrength": 13,
   "linkStrength": 0.35,
   "linkDistance": 250,
-  "scale": 0.23046348019013227,
+  "scale": 0.23,
   "close": true
 }

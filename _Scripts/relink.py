@@ -33,9 +33,13 @@ def md_files(vault):
 
 
 def build_pattern(old):
-    """[[old]] / [[old|alias]] / [[old#ancre]] — insensible aux espaces de bord."""
+    """[[old]] / [[old|alias]] / [[old\\|alias]] / [[old#ancre]] — bords tolerants.
+
+    Le pipe s'ecrit \\| dans un tableau markdown : la lookahead accepte donc
+    l'antislash, sinon les liens en tableau ne sont pas reecrits.
+    """
     return re.compile(
-        r"(!?\[\[)\s*" + re.escape(old) + r"\s*(?=[\]|#])",
+        r"(!?\[\[)\s*" + re.escape(old) + r"\s*(?=[\]|#\\])",
         re.UNICODE,
     )
 

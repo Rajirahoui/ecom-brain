@@ -32,7 +32,8 @@ ARTEFACT = "02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template).md"
 ORCHESTRATEUR = "00_CERVEAU_MERE/00_Orchestrateur.md"
 
 # capture : 1=prefixe ![[ ou [[ , 2=cible , 3=ancre eventuelle , 4=alias eventuel
-LINK = re.compile(r"(!?\[\[)([^\[\]|#^]+)((?:[#^][^\[\]|]*)?)(?:\|([^\[\]]*))?\]\]")
+# le pipe s'ecrit \| dans un tableau markdown : l'antislash appartient au separateur.
+LINK = re.compile(r"(!?\[\[)([^\[\]|#^\\]+)((?:[#^][^\[\]|\\]*)?)(?:\\?\|([^\[\]]*))?\]\]")
 
 
 def lobe(path):

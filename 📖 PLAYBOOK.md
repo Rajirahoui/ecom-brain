@@ -15,16 +15,18 @@ tags: [ecom, playbook]
 ## Vue d'ensemble
 
 ```
-0 anti-doublon
-1 intake niche          → Niches/<niche>/ créé
-2 persona (RACINE)      → BRIEF NICHE rempli          [_Brains/persona]
-3 offre                 → section offre du BRIEF       [_Brains/offres]
-4 blueprint design      → Blueprint store              [_Brains/design]
-5 copy                  → tous les textes              [_Brains/copy]
-6 build Shopify (MCP)   → store DRAFT complet          [_Ressources/Recette build Shopify (MCP)]
-7 passe SEO             → on-page + schema + meta      [skills claude-seo]
-8 SHIP GATE             → GO / NO-GO                   [_Ressources/SHIP GATE (checklist)]
-9 lancement             → plan acquisition actif       [_Brains/marketing]
+étape                    livrable                      cerveau propriétaire
+────────────────────────────────────────────────────────────────────────────
+0 anti-doublon          → niche pas déjà en usine      [04 NICHE]
+1 intake + validation   → GO/NO-GO + Niches/<niche>/   [04 NICHE]  grille par canal : Meta ≠ Google
+2 persona (RACINE)      → BRIEF NICHE rempli           [02 CRÉATION] persona
+3 offre                 → section offre du BRIEF       [02 CRÉATION] offres
+4 blueprint design      → Blueprint store              [03 TECHNIQUE] design
+5 copy                  → tous les textes              [02 CRÉATION] copy
+6 build Shopify (MCP)   → store DRAFT complet          [03 TECHNIQUE] Recette build Shopify (MCP)
+7 passe SEO + GEO       → on-page, schema, citabilité  [01 INTENTION]
+8 SHIP GATE             → GO / NO-GO                   [00 MÈRE] HALAL veto → Brand → CRO → SEO → Perf
+9 lancement             → plan acquisition actif       [05 META] payant · [01 INTENTION] organique/Google
 10 feedback loop        → data réelle → wiki           [mode INTELLIGENCE]
 ```
 

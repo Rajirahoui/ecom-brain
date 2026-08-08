@@ -7,7 +7,7 @@ tags: [ecom, brain, design, cro]
 
 # 🎨 Cerveau DESIGN
 
-> Étape 4 du [[📖 PLAYBOOK]]. Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] (direction_art, persona, preuve, objections) + la section offre. Produit `Niches/<niche>/Blueprint store.md` → [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]].
+> Étape 4 du 📖 PLAYBOOK. Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] (direction_art, persona, preuve, objections) + la section offre. Produit `Niches/<niche>/Blueprint store.md` → [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]].
 
 ---
 
@@ -18,9 +18,9 @@ Traduire le BRIEF en un store Shopify qui **inspire confiance** (gate Brand) et 
 **Règle d'or : chaque section du store est justifiée par un champ du BRIEF. Une section sans justification saute.** Pas de "section témoignages parce que tous les stores en ont une" — si la preuve n'existe pas (BRIEF §5), la section n'existe pas.
 
 Position dans le pipeline :
-- **Amont** : [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] a produit le BRIEF (jamais réinventer le persona ici), [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] a rempli la section `offre`.
+- **Amont** : persona a produit le BRIEF (jamais réinventer le persona ici), offres a rempli la section `offre`.
 - **Ce cerveau** : architecture des pages, ordre des sections, tokens, consignes images, mapping thème Shopify.
-- **Aval** : [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] écrit un bloc par section du blueprint ; l'étape 6 construit via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] ; les gates Brand/CRO/Perf du [[00_CERVEAU_MERE/05_SHIP GATE]] valident ce que ce cerveau a préparé.
+- **Aval** : copy écrit un bloc par section du blueprint ; l'étape 6 construit via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] ; les gates Brand/CRO/Perf du 05_SHIP GATE valident ce que ce cerveau a préparé.
 
 ## 2. Inputs / Output
 
@@ -31,9 +31,9 @@ Position dans le pipeline :
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` | direction_art (mood, palette, références, **anti-références**) · persona (démo, prix psychologique) · objections+réponses · preuve dispo à J0 · angle · offre · concurrents |
 | Photos/specs produit | dossier niche / fournisseur | vraies photos (base img2img), dimensions réelles |
 | Système tokens | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] | méthode de dérivation palette/typo/espacements |
-| Mémoire wiki | `grep -l 'brains:.*design' wiki/concepts/*.md wiki/entities/*.md` | patterns CRO/layout déjà validés (quelle section convertit, quel ordre), anti-références confirmées — `query` avant de composer le blueprint |
+| Mémoire wiki | `grep -l 'cerveaux:.*TECHNIQUE' wiki/concepts/*.md wiki/entities/*.md` | patterns CRO/layout déjà validés (quelle section convertit, quel ordre), anti-références confirmées — `query` avant de composer le blueprint |
 
-**Output : `Niches/<niche>/Blueprint store.md`** ([[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] rempli) — pour chaque page : liste ordonnée de sections avec ID `[BP-...]`, chacune portant `brief_applique:` (le champ du BRIEF qui la justifie) + le mapping section/block Shopify. C'est ce fichier que [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] et l'étape 6 exécutent tel quel.
+**Output : `Niches/<niche>/Blueprint store.md`** ([[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] rempli) — pour chaque page : liste ordonnée de sections avec ID `[BP-...]`, chacune portant `brief_applique:` (le champ du BRIEF qui la justifie) + le mapping section/block Shopify. C'est ce fichier que copy et l'étape 6 exécutent tel quel.
 
 ## 3. MÉTHODE
 
@@ -51,7 +51,7 @@ Extraire dans l'en-tête du blueprint, avant tout choix :
 | Prix psychologique | §1 | présentation prix, position garantie |
 | Concurrents (faiblesse exploitable) | §8 | ce que notre design fait mieux, visuellement |
 
-Un champ vide = retour à [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] ou [[02_CERVEAU_CREATION_ET_CONVERSION/offres]]. On ne devine pas.
+Un champ vide = retour à persona ou offres. On ne devine pas.
 
 ### b. Tokens — palette, typo, espacements
 
@@ -69,7 +69,7 @@ Squelette standard — chaque page reste conditionnée à une justification BRIE
 | Home | angle + catalogue | §e |
 | Page(s) produit | cœur du funnel | §d — le gros du travail |
 | Collections | ≥ 2 groupes naturels de produits, mots-clés BRIEF §6 | intro texte (pas de grille nue — SHIP GATE SEO) |
-| À propos | preuve BRIEF §5 : l'histoire VRAIE de la marque crée la confiance qu'un store neuf n'a pas | contenu : [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] §3.h |
+| À propos | preuve BRIEF §5 : l'histoire VRAIE de la marque crée la confiance qu'un store neuf n'a pas | contenu : copy §3.h |
 | FAQ | objections BRIEF §1 | 1 objection = 1 entrée, + livraison + retours |
 | Contact | confiance (un store joignable = un store réel) | formulaire simple — `marketing-skills:form-cro` |
 | Livraison | GATE HALAL : délai ≤ 30 j + transparence sur-commande AVANT achat | linkée depuis chaque page produit |
@@ -88,7 +88,7 @@ Ordre fixe, chaque position justifiée. Vérifier avec `marketing-skills:page-cr
 | 3 | Bénéfices | 3-5 bénéfices dans le **vocabulaire du BRIEF**, chacun adossé à une caractéristique | maintenant qu'il fait confiance, il veut savoir ce qu'il y gagne |
 | 4 | Démonstration / visuels | produit en situation (images §f), mesures réelles, zoom matière | voir = croire ; remplace l'essayage en magasin |
 | 5 | Objections, une par une | chaque objection de la table BRIEF §1 traitée là où elle surgit (prix → près du CTA de rappel ; taille → près du guide ; durabilité → près des specs) | l'objection non traitée est la vente perdue ; critère gate CRO |
-| 6 | Garantie | la garantie de [[02_CERVEAU_CREATION_ET_CONVERSION/offres]], visuelle et datée | filet de sécurité juste avant la décision finale |
+| 6 | Garantie | la garantie de offres, visuelle et datée | filet de sécurité juste avant la décision finale |
 | 7 | FAQ (extrait) | 3-4 entrées les plus bloquantes + lien FAQ complète | dernier déminage sans quitter la page |
 | 8 | Cross-sell | 2-4 produits complémentaires | seulement en fin de page : avant, c'est une fuite hors du funnel |
 
@@ -112,7 +112,7 @@ Génération via MCP nanobanana (`gemini_generate_image` / `gemini_edit_image`).
 
 1. **Partir du VRAI produit** : `gemini_edit_image` sur la photo fournisseur réelle — jamais générer le produit de zéro, jamais inventer une caractéristique visuelle (couleur, matière, forme).
 2. **Cohérence catalogue** : définir UNE scène type (décor, lumière, angle) dans le blueprint ; tous les produits la suivent — critère gate Brand "photos cohérentes entre elles".
-3. **RÈGLES HALAL images** ([[00_CERVEAU_MERE/04_Conformité HALAL]] §5) : **zéro visage d'homme visible** (cropé/de dos/hors-champ), **aucune femme dans le cadre**, produit **jamais déformé ni embelli mensongèrement**. Écrire ces contraintes dans chaque prompt, vérifier chaque sortie.
+3. **RÈGLES HALAL images** (04_Conformité HALAL §5) : **zéro visage d'homme visible** (cropé/de dos/hors-champ), **aucune femme dans le cadre**, produit **jamais déformé ni embelli mensongèrement**. Écrire ces contraintes dans chaque prompt, vérifier chaque sortie.
 4. Mise en scène cohérente avec la direction_art (mood, palette des tokens dans le décor) et les anti-références.
 5. **Formats/poids (prépare le gate Perf)** : produit 2048 px max côté long, vignettes ≤ 1024 px, WebP/JPEG compressé, < 300 Ko par image visée, ratio constant sur tout le catalogue (carré ou 4:5), alt text prévu par image (rempli par copy/SEO).
 
@@ -131,7 +131,7 @@ Le gate Perf se gagne au blueprint, pas en optimisation après coup :
 - **Apps ≈ 0** : chaque app tierce ajoute du JS ; une section Liquid remplace presque toujours une app de "sections".
 - Pas de carrousels lourds ni d'animations au scroll : une image hero fixe > un slider (personne ne regarde la slide 3, mais tout le monde paie son JS).
 - Lazy-loading sous la ligne de flottaison, polices : 2 familles max, formats woff2.
-- Écrire le budget dans le blueprint → le gate Perf du [[00_CERVEAU_MERE/05_SHIP GATE]] devient une vérification, pas une découverte.
+- Écrire le budget dans le blueprint → le gate Perf du 05_SHIP GATE devient une vérification, pas une découverte.
 
 ## 4. Skills
 
@@ -169,5 +169,5 @@ Le gate Perf se gagne au blueprint, pas en optimisation après coup :
 - [ ] Consignes images prêtes : scène type, prompts nanobanana avec règles HALAL, formats/poids fixés.
 - [ ] Mapping Shopify complet : chaque section → section/block du thème ou spec Liquid custom ; settings thème = tokens.
 - [ ] Budget perf écrit (poids pages, apps ≈ 0, pas de carrousels lourds).
-- [ ] Pré-validation gates : les checklists Brand, CRO et Perf du [[00_CERVEAU_MERE/05_SHIP GATE]] sont satisfaisables telles quelles par ce blueprint.
-- [ ] [[🗂️ DASHBOARD]] passé à `design` fait → étape 5 (copy).
+- [ ] Pré-validation gates : les checklists Brand, CRO et Perf du 05_SHIP GATE sont satisfaisables telles quelles par ce blueprint.
+- [ ] 🗂️ DASHBOARD passé à `design` fait → étape 5 (copy).

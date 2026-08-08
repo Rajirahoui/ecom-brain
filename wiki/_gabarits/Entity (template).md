@@ -5,7 +5,7 @@ aliases: [<synonyme 1>, <nom commercial alternatif>]
 entity_kind: société | marque | outil | plateforme | personne | régulateur
 topics: [[[<Topic>]]]
 knowledge_domain: ecommerce | technical | general
-brains: [persona, offres, design, copy, marketing]   # lequel(s) consomme cette connaissance — vide = général
+cerveaux: [INTENTION, CREATION, TECHNIQUE, NICHE, META]   # lequel(s) consomme cette connaissance — vide = général
 relations:
   - {type: utilise, target: "[[<concept ou entité>]]"}
 created: YYYY-MM-DD

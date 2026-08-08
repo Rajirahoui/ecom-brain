@@ -1,0 +1,115 @@
+---
+type: cerveau
+title: Cerveau INTENTION & VEILLE — capter la demande qui existe déjà
+cerveau: INTENTION
+updated: 2026-08-08
+tags: [seo, geo, google-ads, veille-serp]
+---
+
+# 🔍 Cerveau INTENTION & VEILLE
+
+> [!abstract] Mission
+> Capter la demande **qui existe déjà**. Quelqu'un tape une requête : il a mis des mots sur son besoin, il cherche activement, il compare. Ce cerveau fait en sorte que la boutique soit là — dans le bon format, sur la bonne page, à la bonne intention — en organique (SEO), en réponse générative (GEO) et en payant à l'intention (Google Ads). Il surveille aussi qui occupe ce terrain.
+>
+> **Entrées** — la section `seo` et le champ `vocabulaire` du BRIEF NICHE (produits par le cerveau CRÉATION & CONVERSION, fichier `persona.md`) · le catalogue et les données fournisseur réelles · les relevés de veille antérieurs consignés dans le wiki.
+> **Sorties** — carte de mots-clés arbitrée (mot-clé → page → intention → priorité) · audit on-page + schema pour l'étape 7 du PLAYBOOK · audit de citabilité GEO · structure de compte Google Ads + flux Merchant Center · relevés de veille datés versés au wiki.
+
+---
+
+## 1. Position dans le pipeline
+
+| Moment | Ce que ce cerveau fait | Ce qu'il rend |
+|---|---|---|
+| Étape 2 (persona, en amont) | fournit le **langage de recherche réel** : ce que le marché tape, avec quelle intention. Il ne rédige pas le persona — il l'outille | section `seo` du BRIEF alimentée en requêtes vérifiées |
+| Étape 4-5 (design, copy) | donne la **page cible** de chaque mot-clé, donc le nombre et le rôle des pages à construire | carte de mots-clés → liste de pages à produire |
+| **Étape 7 du PLAYBOOK — passe SEO** | point de contrôle **bloquant** : titles, meta, Hn, schema, maillage, indexabilité, citabilité IA | checklist SEO du SHIP GATE pré-validée |
+| Étape 8 (SHIP GATE) | fournit le volet SEO du gate — il ne le déroule pas lui-même | verdict SEO argumenté |
+| Étape 9-10 (acquisition, en continu) | pilote Google Ads (Search, Shopping, PMax) et la veille SERP | structure de compte + relevés datés |
+
+Règle d'ordre : **la passe SEO se fait avant le gate, jamais après le live.** Corriger l'architecture d'un store indexé coûte des redirections et des positions perdues ; la faire avant coûte une heure.
+
+## 2. Carte du cerveau
+
+| Fichier | Type | Ce qu'il sert | Quand l'ouvrir |
+|---|---|---|---|
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO\|Mots-clés SEO & GEO]] | méthode | trouver, classer par intention, arbitrer et mapper les mots-clés sur les pages ; éviter la cannibalisation collection/produit ; bâtir le silo | dès l'étape 2, puis à chaque nouvelle page |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Optimisations_GEO\|Optimisations GEO]] | méthode | être cité par les moteurs génératifs (ChatGPT, Perplexity, Claude, AI Overviews) : passages extractibles, données vérifiables, schema, accès crawlers, signaux d'entité | étape 7, et à chaque page de contenu |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | choisir Search / Shopping / PMax, structurer le compte, produire un flux Merchant Center conforme, mesurer avec consentement, décider de couper ou monter | étape 9, jamais avant le SHIP GATE |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Veille_Concurrentielle/Veille_Semantique_Concurrents\|Veille sémantique concurrents]] | méthode | relever qui occupe les requêtes, sur quel format, avec quelles features SERP ; détecter les dérives ; savoir ce qu'on n'imite jamais | en continu (hebdo/mensuel) + à chaque alerte |
+
+Ce hub relève de [[00_CERVEAU_MERE/00_Orchestrateur]] pour le routage et l'arbitrage.
+
+## 3. Intention vs interruption — la ligne de partage
+
+Ce cerveau est l'exact opposé du cerveau META ADS. La séparation est volontaire : ce sont deux métiers, deux briefs, deux temporalités, deux façons de se tromper.
+
+| | **INTENTION** (ce cerveau) | **INTERRUPTION** (cerveau META ADS) |
+|---|---|---|
+| Déclencheur | une requête tapée par la personne | un scroll interrompu par une créa |
+| Conscience du besoin | formulée, verbalisée, souvent comparée | latente, parfois inexistante |
+| Rôle du message | **répondre** : rassurer, qualifier, prouver | **provoquer** : arrêter le pouce, créer le désir |
+| Accroche | fournie par la requête elle-même | à fabriquer entièrement |
+| Plafond de volume | la demande existante — un stock fini | le budget et la qualité créative |
+| Temporalité | SEO/GEO : mois · Ads : immédiat mais borné par le volume | immédiat, élastique |
+| Métrique cardinale | position / part de clics, coût par acquisition sur requête | taux d'accroche, CPA à l'échelle |
+| Échec typique | invisible sur la requête qui compte | créa ignorée, budget brûlé |
+
+**Pourquoi on ne mélange pas les deux :**
+
+1. **Le brief créatif diffère.** Sur intention, la promesse est déjà posée par la requête : le travail est la preuve et la levée d'objection. En interruption, tout commence par capter — un contenu écrit pour l'un est faible pour l'autre.
+2. **La mesure se contamine.** Une attribution au dernier clic crédite l'intention de la demande créée par l'interruption : la recherche de marque récolte ce que la créa a semé. Deux lignes dans le même tableau sans distinction → décisions inversées (couper ce qui sème, surinvestir ce qui récolte).
+3. **Le rythme de décision diffère.** Une créa se juge en jours, une position organique en mois. Piloter le SEO au rythme des ads mène à changer d'architecture avant d'avoir le premier signal.
+4. **Le diagnostic de niche en dépend.** Une niche sans volume de recherche n'est pas un problème SEO à résoudre : c'est le signal qu'il faut créer la demande par interruption. Inversement, une niche à forte demande formulée ne se conquiert pas d'abord à coups de créas.
+
+Conséquence opérationnelle : les budgets, les tableaux de suivi et les comptes rendus restent **séparés**. La réconciliation se fait sur le chiffre d'affaires réel Shopify, pas dans un ROAS de plateforme.
+
+## 4. Skills & MCP mobilisables
+
+| Skill / MCP (nom exact) | Quand |
+|---|---|
+| `keyword-research` | recherche et expansion de mots-clés, étape 2 et étape 7 |
+| `serp-analysis` | lire ce que la SERP récompense sur une requête (intention réelle, format gagnant, features) |
+| `claude-seo:seo-audit` | audit complet du store avant le SHIP GATE |
+| `claude-seo:seo-ecommerce` | spécifique e-commerce : pages produit, collections, visibilité Shopping, schema produit |
+| `claude-seo:seo-schema` | génération et validation du JSON-LD (Product, FAQPage, Organization, BreadcrumbList) |
+| `meta-tags-optimizer` | titles et meta descriptions uniques, par page, alignés sur l'intention |
+| `marketing-skills:ai-seo` | citabilité par les moteurs génératifs |
+| `marketing-skills:programmatic-seo` | génération de pages en série — **uniquement** si chaque page porte une donnée propre et vraie (sinon : doorway, interdit) |
+| MCP `ubersuggest` | volumes, difficulté, SERP, pages et mots-clés d'un domaine, profil de liens, visibilité de marque dans les réponses IA |
+
+Règle d'usage : un skill produit une proposition, pas une décision. L'arbitrage (quelle page cible, quelle priorité, quelle requête on abandonne) reste écrit à la main dans la carte de mots-clés.
+
+## 5. Contraintes non négociables portées par ce cerveau
+
+| Contrainte | Traduction concrète ici |
+|---|---|
+| Zéro chiffre inventé | aucun volume, aucune position, aucun ROAS annoncé sans source **et** date. Les données d'outil sont des estimations, étiquetées comme telles |
+| Zéro fausse preuve | pas de `aggregateRating` sans avis réels affichés, pas de "n°1", pas de "+X clients" |
+| Zéro fausse urgence | pas de compte à rebours ni de "stock limité" dans les annonces, les titles ou les extensions |
+| Prix barré | uniquement si le prix de référence a réellement été pratiqué — sinon le flux Merchant est trompeur et refusable |
+| Images | produit seul, mains, plans objets, silhouettes de dos sans visage. Aucune femme, aucun visage d'homme — y compris dans les visuels Shopping et les pages auteur |
+| FR/EU | prix TTC · rétractation 14 j · mentions légales et coordonnées complètes · RGPD (bannière conforme, politique de confidentialité) · publicité comparative encadrée |
+
+## 6. Anti-patterns du cerveau
+
+1. **Réinventer le persona.** Le vocabulaire client vient du BRIEF NICHE. Un mot-clé "trouvé" qui ne correspond à aucun mot du persona est un mot-clé d'agence, pas de client.
+2. **Faire le SEO après le live.** L'architecture d'URL et le silo se décident avant le build, pas une fois les pages indexées.
+3. **Mélanger intention et interruption** dans un même budget, un même tableau ou un même compte rendu (§3).
+4. **Confondre outil et vérité.** Un volume affiché par un outil est une estimation propriétaire ; il sert à comparer, pas à annoncer.
+5. **Viser la tête de marché avec un domaine neuf** au lieu de gagner la traîne d'abord.
+6. **Lancer Google Ads avant le SHIP GATE ou avant la mesure.** Payer du trafic vers une page non validée et non mesurée, c'est brûler le budget deux fois.
+7. **Copier la preuve d'un concurrent** (avis, chiffres, urgence) au lieu de copier sa structure.
+8. **Veiller sans conclure.** Un relevé qui ne finit pas par une action écrite — même "rien à faire" — est du temps perdu.
+
+## 7. Definition of done — ce cerveau a fait son travail sur une niche
+
+- [ ] Carte de mots-clés écrite et datée : chaque mot-clé principal a **une seule** page cible, une intention et une priorité.
+- [ ] Chaque page prévue au blueprint a un mot-clé principal ; aucun mot-clé principal n'a deux pages (zéro cannibalisation).
+- [ ] Silo posé : collection pilier → collections filles → produits, plus les guides qui pointent vers eux ; toute page utile à ≤ 3 clics de l'accueil.
+- [ ] Passe on-page faite : title et meta uniques, H1 unique, alt descriptifs, fil d'ariane, sitemap propre, aucune page utile en noindex.
+- [ ] Schema JSON-LD posé et validé, décrivant **ce que la page affiche réellement**.
+- [ ] Audit GEO passé : passages autoportants, données factuelles sourcées, accès crawlers IA décidé et écrit, signaux d'entité cohérents.
+- [ ] Zéro claim invérifiable dans les titles, meta, annonces, extensions et flux produit.
+- [ ] Google Ads : compte structuré, flux Merchant conforme, mesure et consentement en place — **et uniquement après le SHIP GATE**.
+- [ ] Liste de requêtes suivies figée, premier relevé de veille daté et consigné dans le wiki.
+- [ ] Volet SEO du SHIP GATE remis à l'orchestrateur avec son verdict argumenté.

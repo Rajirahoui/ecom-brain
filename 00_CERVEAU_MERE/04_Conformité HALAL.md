@@ -63,5 +63,5 @@ tags: [ecom, halal, gate]
 ## Application
 
 - Cette checklist = **gate 0 du [[00_CERVEAU_MERE/05_SHIP GATE]]** — un item rate → NO-GO immédiat.
-- Elle s'applique aussi **pendant** le pipeline : un cerveau qui propose une fausse urgence ou un faux avis a tort par définition ([[02_CERVEAU_CREATION_ET_CONVERSION/offres]], [[02_CERVEAU_CREATION_ET_CONVERSION/copy]], [[05_CERVEAU_META_ADS/marketing]] la citent).
+- Elle s'applique aussi **pendant** le pipeline : un cerveau qui propose une fausse urgence ou un faux avis a tort par définition (offres, copy, marketing la citent).
 - En cas de doute sur un cas limite → demander à Raji, ne pas trancher seul.

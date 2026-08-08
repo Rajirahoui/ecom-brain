@@ -28,7 +28,7 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 
 ## 1. 🎨 BRAND — le store inspire confiance
 
-- [ ] Design tokens appliqués partout (palette, typo, espacements — cf [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]]) : zéro section qui « sort du thème »
+- [ ] Design tokens appliqués partout (palette, typo, espacements — cf Design tokens) : zéro section qui « sort du thème »
 - [ ] Logo + favicon en place, cohérents avec la direction_art du BRIEF
 - [ ] Direction artistique = celle du BRIEF NICHE (mood, couleurs, références) — pas un thème Shopify par défaut
 - [ ] Photos produit cohérentes entre elles (même style, même lumière)
@@ -76,4 +76,4 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 | SEO | ⬜ GO / ⬜ NO-GO | |
 | Perf | ⬜ GO / ⬜ NO-GO | |
 
-**Live = 5/5 GO + validation Raji.** Copier ce verdict rempli dans `Niches/<niche>/` + noter la date dans [[🗂️ DASHBOARD]].
+**Live = 5/5 GO + validation Raji.** Copier ce verdict rempli dans `Niches/<niche>/` + noter la date dans 🗂️ DASHBOARD.

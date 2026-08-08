@@ -7,8 +7,8 @@ tags: [ecom, template, lancement, marketing]
 
 # 🚀 Plan lancement — `<niche>`
 
-> Rempli par [[05_CERVEAU_META_ADS/marketing]] à l'étape 9 du [[📖 PLAYBOOK]], APRÈS le GO du [[00_CERVEAU_MERE/05_SHIP GATE]]. Copier dans `Niches/<niche>/Plan lancement.md`.
-> Tout le plan dérive du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli de la niche : canaux = champ « où il traîne », angles des créas = section Angle, promesses = jamais au-delà de ce que le produit tient ([[00_CERVEAU_MERE/04_Conformité HALAL]]).
+> Rempli par [[05_CERVEAU_META_ADS/marketing]] à l'étape 9 du 📖 PLAYBOOK, APRÈS le GO du 05_SHIP GATE. Copier dans `Niches/<niche>/Plan lancement.md`.
+> Tout le plan dérive du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli de la niche : canaux = champ « où il traîne », angles des créas = section Angle, promesses = jamais au-delà de ce que le produit tient (04_Conformité HALAL).
 > Règle : **le bloc 0 (tracking) se coche AVANT tout le reste.** Un euro dépensé sans mesure est un euro perdu.
 
 ```yaml
@@ -57,13 +57,13 @@ Canaux écartés + raison (1 ligne chacun — évite d'y revenir sans nouvelle d
 | S3 (J15-J21) | | itération : nouvelles créas sur l'angle gagnant | |
 | S4 (J22-J30) | | stabilisation ou pivot (bloc 6) | annonce fin de promo (date RÉELLE, bloc 4) |
 
-Remplir chaque cellule avec des actions concrètes (quoi, où, qui — Claude exécute, cf règle full-auto du [[📖 PLAYBOOK]]).
+Remplir chaque cellule avec des actions concrètes (quoi, où, qui — Claude exécute, cf règle full-auto du 📖 PLAYBOOK).
 
 ## 3. Créas
 
 Skills : `marketing-skills:ad-creative` · `marketing-skills:social-content` · images `nanobanana`.
 
-⚠️ Rappel halal sur CHAQUE créa : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle jamais déformé, zéro promesse fausse — [[00_CERVEAU_MERE/04_Conformité HALAL]].
+⚠️ Rappel halal sur CHAQUE créa : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle jamais déformé, zéro promesse fausse — 04_Conformité HALAL.
 
 | Créa | Angle du BRIEF utilisé | Format | Canal | Statut |
 |---|---|---|---|---|
@@ -137,5 +137,5 @@ Cibles réalistes pour un store neuf (pas de chiffres décoratifs) ; mesure via 
   - offre : la promo a-t-elle converti ? le prix a-t-il tenu ?
   - patterns CRO observés (pages qui fuient, objections revenues en SAV)
   - verdict canal : le champ « où il traîne » du BRIEF était-il juste ?
-- MAJ [[🗂️ DASHBOARD]] (statut `feedback`) + [[📜 Journal sessions]].
+- MAJ 🗂️ DASHBOARD (statut `feedback`) + 📜 Journal sessions.
 - Objectif : le store N+1 part plus intelligent que le store N.

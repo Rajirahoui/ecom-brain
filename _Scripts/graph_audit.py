@@ -32,7 +32,9 @@ NAVIGATION = {
 ARTEFACT = "02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template).md"
 ORCHESTRATEUR = "00_CERVEAU_MERE/00_Orchestrateur.md"
 
-WIKILINK = re.compile(r"!?\[\[([^\[\]|#^]+)(?:[#^][^\[\]|]*)?(?:\|[^\[\]]*)?\]\]")
+# le pipe s'ecrit \| dans un tableau markdown : l'antislash fait partie du separateur,
+# pas de la cible — sans ca toute cible en tableau est comptee non resolue.
+WIKILINK = re.compile(r"!?\[\[([^\[\]|#^\\]+)(?:[#^][^\[\]|\\]*)?(?:\\?\|[^\[\]]*)?\]\]")
 
 
 def is_cerveau(lobe):

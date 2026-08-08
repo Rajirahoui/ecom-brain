@@ -7,7 +7,7 @@ tags: [ecom, template, design, blueprint]
 
 # 🏗️ Blueprint store — `<niche>`
 
-> Rempli par [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] à l'étape 4 du [[📖 PLAYBOOK]]. Copier dans `Niches/<niche>/Blueprint store.md`.
+> Rempli par [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] à l'étape 4 du 📖 PLAYBOOK. Copier dans `Niches/<niche>/Blueprint store.md`.
 > Consomme le [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]] rempli (sections persona, angle, offre, preuve, direction_art) — **chaque section du store cite le champ du BRIEF qui la justifie**. Une section sans justification BRIEF n'existe pas.
 > Exécuté ensuite par l'étape 6 via [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]].
 
@@ -57,7 +57,7 @@ Anti-références du BRIEF respectées : lister ce qu'on s'interdit (ex : néons
 
 ## 3. Page produit — section par section
 
-Structure de détail : [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]] (copy la remplit à l'étape 5). Colonne « Champ BRIEF » = **obligatoire**, jamais vide.
+Structure de détail : Page produit (template) (copy la remplit à l'étape 5). Colonne « Champ BRIEF » = **obligatoire**, jamais vide.
 
 | # | Section | Contenu | Champ BRIEF qui la justifie |
 |---|---|---|---|
@@ -108,7 +108,7 @@ Règle CRO : sur la page produit, la navigation ne fuit pas hors du funnel (pas 
 
 ## 7. Plan images
 
-Génération : nanobanana (`gemini_generate_image` / `gemini_edit_image`), partir du **vrai produit fournisseur**. Rappel halal (veto — [[00_CERVEAU_MERE/04_Conformité HALAL]] §5) : **zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle, jamais déformé, zéro caractéristique visuelle inventée**.
+Génération : nanobanana (`gemini_generate_image` / `gemini_edit_image`), partir du **vrai produit fournisseur**. Rappel halal (veto — 04_Conformité HALAL §5) : **zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle, jamais déformé, zéro caractéristique visuelle inventée**.
 
 | Produit | Nb visuels | Mise en scène | Consignes nanobanana (prompt/edit) | Check halal |
 |---|---|---|---|---|
@@ -143,7 +143,7 @@ Comment chaque bloc du blueprint se pose dans Shopify (exécution : [[03_CERVEAU
 | Scripts tiers | 0 hors tracking prévu au plan de mesure |
 | LCP visé | < 2,5 s mobile |
 
-## 10. Pré-check gates Brand/CRO (avant [[00_CERVEAU_MERE/05_SHIP GATE]])
+## 10. Pré-check gates Brand/CRO (avant 05_SHIP GATE)
 
 Mini-checklist à valider AVANT de passer le blueprint à l'étape 5 (copy) :
 
@@ -157,4 +157,4 @@ Mini-checklist à valider AVANT de passer le blueprint à l'étape 5 (copy) :
 - [ ] Plan images 100 % conforme halal (§7, colonne check cochée)
 - [ ] Budget perf tenable avec le nombre de visuels prévu
 
-Blueprint validé → statut `design` → `copy` dans [[🗂️ DASHBOARD]].
+Blueprint validé → statut `design` → `copy` dans 🗂️ DASHBOARD.
