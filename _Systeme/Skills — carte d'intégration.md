@@ -26,7 +26,7 @@ Règles :
 1. **Le cerveau ORCHESTRE, le skill EXÉCUTE sa spécialité.** Le cerveau (le dossier du cerveau) fournit le contexte (les champs du [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]]), choisit le skill, valide l'output contre le BRIEF et le GATE HALAL. Le skill fait le travail spécialisé.
 2. **Ne jamais réécrire à la main ce qu'un skill fait mieux.** Écrire soi-même une séquence email alors que `marketing-skills:email-sequence` existe = erreur de méthode.
 3. **Nom exact ou rien.** Un nom de skill inventé échoue. Cette carte est la liste blanche ; en cas de doute, chercher ici, pas deviner.
-4. Tout output d'un skill passe le filtre [[00_CERVEAU_MERE/04_Conformité HALAL]] avant d'entrer dans un livrable (les skills marketing génériques proposent volontiers fausse urgence / faux avis → on coupe).
+4. Tout output d'un skill passe le filtre `00_CERVEAU_MERE/04_Conformité HALAL` avant d'entrer dans un livrable (les skills marketing génériques proposent volontiers fausse urgence / faux avis → on coupe).
 5. MCP Shopify : `switch-shop` puis `get-shop-info` **avant toute écriture** — multi-stores oblige.
 6. MCP Ubersuggest : **toujours `locId: 2250` + `language: "fr"`** pour des données France (sans locId = « Global » + difficulté SEO bridée). Compte `raji.rahoui@icloud.com`, **tier0** (gratuit — volumes limités par jour ; certains champs premium peuvent revenir `null`).
 
@@ -38,14 +38,14 @@ Règles :
 |---|---|---|---|---|
 | **0 anti-doublon** | [[🗂️ DASHBOARD]] | — (lecture DASHBOARD + wiki) | `search_products` (si doute sur un store existant) | Niche confirmée nouvelle, ou stop |
 | **1 intake niche** | [[📖 PLAYBOOK]] | mode INTELLIGENCE `query` sur [[wiki/index]] · `deep-research` (scan marché si niche inconnue) | — | `Niches/<niche>/` créé, BRIEF vide copié, acquis wiki chargés |
-| **2 persona → BRIEF** | [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] | `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `marketing-skills:competitor-profiling` · `deep-research` · `keyword-research` · `serp-analysis` | Ubersuggest : `keyword_overview` · `keyword_suggestions` · `serp_analysis` · `competitors` · `domain_keywords` (chiffres FR réels — §2bis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli (sauf offre) + teardowns → [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)]] |
-| **3 offre** | [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] | `marketing-skills:pricing-strategy` · `marketing-skills:marketing-psychology` · `marketing-skills:lead-magnets` · `marketing-skills:referral-program` | (`create-discount` exécuté à l'étape 6) | Section `offre` du BRIEF : prix, stack, garantie, urgence RÉELLE, variantes A/B |
-| **4 blueprint design** | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] | `ui-ux-pro-max:ui-ux-pro-max` · `marketing-skills:page-cro` · `marketing-skills:form-cro` · `marketing-skills:popup-cro` · `marketing-skills:site-architecture` | Figma `generate_design` (maquettes) · `get_screenshot` · `create_new_file` | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] rempli + [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] instanciés |
-| **5 copy** | [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] | `marketing-skills:copywriting` · `marketing-skills:marketing-psychology` (partagé) · `marketing-skills:copy-editing` · `humanizer:humanizer` · `seo-content-writer` · `marketing-skills:product-marketing-context` · `marketing-skills:email-sequence` | — | `Niches/<niche>/Copy.md` : hero, produits ([[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]]), FAQ, légal, emails |
-| **6 build Shopify** | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] | `shopify-plugin:shopify-liquid` (thème) · `shopify-plugin:shopify-custom-data` (metafields) · `playwright-cli` (vérif visuelle) | `get-new-store-previews` (→ **Raji signe**) · `switch-shop` · `get-shop-info` · `create-product` (DRAFT) · `update-product` · `create-collection` · `add-to-collection` · `set-inventory` · `create-discount` · `graphql_mutation` / `graphql_query` / `graphql_schema` · `search_docs_chunks` · `validate_graphql_codeblocks` · nanobanana `gemini_generate_image` / `gemini_edit_image` / `set_aspect_ratio` (images, règles halal) | Store complet en DRAFT, mot de passe activé, rien de live |
+| **2 persona → BRIEF** | `02_CERVEAU_CREATION_ET_CONVERSION/persona` | `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `marketing-skills:competitor-profiling` · `deep-research` · `keyword-research` · `serp-analysis` | Ubersuggest : `keyword_overview` · `keyword_suggestions` · `serp_analysis` · `competitors` · `domain_keywords` (chiffres FR réels — §2bis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli (sauf offre) + teardowns → `04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)` |
+| **3 offre** | `02_CERVEAU_CREATION_ET_CONVERSION/offres` | `marketing-skills:pricing-strategy` · `marketing-skills:marketing-psychology` · `marketing-skills:lead-magnets` · `marketing-skills:referral-program` | (`create-discount` exécuté à l'étape 6) | Section `offre` du BRIEF : prix, stack, garantie, urgence RÉELLE, variantes A/B |
+| **4 blueprint design** | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design` | `ui-ux-pro-max:ui-ux-pro-max` · `marketing-skills:page-cro` · `marketing-skills:form-cro` · `marketing-skills:popup-cro` · `marketing-skills:site-architecture` | Figma `generate_design` (maquettes) · `get_screenshot` · `create_new_file` | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)` rempli + `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens` instanciés |
+| **5 copy** | `02_CERVEAU_CREATION_ET_CONVERSION/copy` | `marketing-skills:copywriting` · `marketing-skills:marketing-psychology` (partagé) · `marketing-skills:copy-editing` · `humanizer:humanizer` · `seo-content-writer` · `marketing-skills:product-marketing-context` · `marketing-skills:email-sequence` | — | `Niches/<niche>/Copy.md` : hero, produits (`02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)`), FAQ, légal, emails |
+| **6 build Shopify** | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)` | `shopify-plugin:shopify-liquid` (thème) · `shopify-plugin:shopify-custom-data` (metafields) · `playwright-cli` (vérif visuelle) | `get-new-store-previews` (→ **Raji signe**) · `switch-shop` · `get-shop-info` · `create-product` (DRAFT) · `update-product` · `create-collection` · `add-to-collection` · `set-inventory` · `create-discount` · `graphql_mutation` / `graphql_query` / `graphql_schema` · `search_docs_chunks` · `validate_graphql_codeblocks` · nanobanana `gemini_generate_image` / `gemini_edit_image` / `set_aspect_ratio` (images, règles halal) | Store complet en DRAFT, mot de passe activé, rien de live |
 | **7 passe SEO** | § 4 ci-dessous | `meta-tags-optimizer` · `on-page-seo-auditor` · `claude-seo:seo-schema` · `schema-markup-generator` · `claude-seo:seo-ecommerce` · `claude-seo:seo-technical` · `keyword-research` · `marketing-skills:ai-seo` | `update-product` · `graphql_mutation` (metafields SEO, pages) · Ubersuggest : `site_audit` · `pagespeed_audit` · `page_overview` · `backlinks_overview` · `seo_opportunities` (§2bis) | Checklist SEO du SHIP GATE pré-validée |
-| **8 SHIP GATE** | [[00_CERVEAU_MERE/05_SHIP GATE]] | § 5 ci-dessous : `playwright-cli` · `claude-seo:seo-visual` · `marketing-skills:page-cro` · `claude-seo:seo-page` · `claude-seo:seo-technical` | `bulk-update-product-status` (DRAFT→ACTIVE **après GO Raji**) | Verdict 5 gates + screenshots → **GO de Raji = seul déclencheur du live** |
-| **9 lancement** | [[05_CERVEAU_META_ADS/marketing]] | `marketing-skills:launch-strategy` · `marketing-skills:paid-ads` · `marketing-skills:ad-creative` · `marketing-skills:social-content` · `marketing-skills:email-sequence` · `marketing-skills:analytics-tracking` · `marketing-skills:ab-test-setup` · `marketing-skills:marketing-ideas` (débloque un canal qui patine) · `marketing-skills:image` · `marketing-skills:video` | nanobanana (visuels ads, règles halal) · `create-discount` (promo lancement réelle) | [[05_CERVEAU_META_ADS/Plan lancement (template)]] rempli : plan 30 j + créas + plan de mesure |
+| **8 SHIP GATE** | `00_CERVEAU_MERE/05_SHIP GATE` | § 5 ci-dessous : `playwright-cli` · `claude-seo:seo-visual` · `marketing-skills:page-cro` · `claude-seo:seo-page` · `claude-seo:seo-technical` | `bulk-update-product-status` (DRAFT→ACTIVE **après GO Raji**) | Verdict 5 gates + screenshots → **GO de Raji = seul déclencheur du live** |
+| **9 lancement** | `05_CERVEAU_META_ADS/marketing` | `marketing-skills:launch-strategy` · `marketing-skills:paid-ads` · `marketing-skills:ad-creative` · `marketing-skills:social-content` · `marketing-skills:email-sequence` · `marketing-skills:analytics-tracking` · `marketing-skills:ab-test-setup` · `marketing-skills:marketing-ideas` (débloque un canal qui patine) · `marketing-skills:image` · `marketing-skills:video` | nanobanana (visuels ads, règles halal) · `create-discount` (promo lancement réelle) | `05_CERVEAU_META_ADS/Plan lancement (template)` rempli : plan 30 j + créas + plan de mesure |
 | **10 feedback loop** | mode INTELLIGENCE | `performance-reporter` · `rank-tracker` · `alert-manager` · `dataviz` (visualiser les exports) | `run-analytics-query` · `list-orders` · `list-customers` · Ubersuggest : `create_project` · `add_project_keywords` · `project_position_info` (suivi positions du store) | Export → `raw/` → ingest wiki : offre gagnante, copy qui vend, patterns CRO |
 
 ---
@@ -59,7 +59,7 @@ Règles :
 > Toujours `locId: 2250` + `language: "fr"` → data France. Sans locId = « Global » + `seo_difficulty` bridé. Compte tier0 (gratuit) : quota journalier limité, un champ premium peut revenir `null`. **`null` ≠ zéro : on laisse vide, on n'invente jamais un chiffre** (GATE HALAL — zéro donnée inventée).
 
 > [!danger] Ne remplace PAS le vocabulary mining
-> Ubersuggest donne des volumes, **pas des verbatims**. Le persona ([[02_CERVEAU_CREATION_ET_CONVERSION/persona]] §3c) se construit toujours sur les mots RÉELS du client (avis, Reddit, TikTok). Ubersuggest valide/priorise les seeds minés ; il ne les remplace pas.
+> Ubersuggest donne des volumes, **pas des verbatims**. Le persona (`02_CERVEAU_CREATION_ET_CONVERSION/persona` §3c) se construit toujours sur les mots RÉELS du client (avis, Reddit, TikTok). Ubersuggest valide/priorise les seeds minés ; il ne les remplace pas.
 
 | Étape | Outils `mcp__ubersuggest__*` | Produit → atterrit dans |
 |---|---|---|
@@ -79,18 +79,18 @@ Overlap assumé : `serp_analysis`, `backlinks*`, `site_audit`, `pagespeed_audit`
 
 ## 3. Détail par cerveau
 
-### [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] (étape 2 — produit le BRIEF)
+### `02_CERVEAU_CREATION_ET_CONVERSION/persona` (étape 2 — produit le BRIEF)
 
 | Skill | Quand / produit → atterrit dans |
 |---|---|
 | `marketing-skills:customer-research` | Dès l'ouverture de la niche. Produit : méthode + questions de mining (avis, Reddit, TikTok) → sections **Persona** (douleurs, désirs, vocabulaire exact, objections) du BRIEF. |
 | `marketing-skills:marketing-psychology` | Après le mining, pour interpréter. Produit : biais/leviers applicables à CE persona → **Awareness & sophistication** + **Angle** du BRIEF. |
-| `marketing-skills:competitor-profiling` | Une fois 3-5 concurrents identifiés. Produit : profil angle/prix/faiblesse par concurrent → table **Concurrents** du BRIEF + un [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)]] par concurrent sérieux. |
+| `marketing-skills:competitor-profiling` | Une fois 3-5 concurrents identifiés. Produit : profil angle/prix/faiblesse par concurrent → table **Concurrents** du BRIEF + un `04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)` par concurrent sérieux. |
 | `deep-research` | Niche inconnue du wiki, ou claim à vérifier. Produit : rapport sourcé (marché, vocabulaire réel) → BRIEF + à ingérer dans le wiki après (section **Sources** du BRIEF). |
 | `keyword-research` | En fin de brief. Produit : mots-clés + volume + intention → table **SEO** du BRIEF. |
 | `serp-analysis` | Sur les 3-5 mots-clés principaux. Produit : qui gagne et avec quel format → affine **Sophistication** + table **SEO**. |
 
-### [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] (étape 3)
+### `02_CERVEAU_CREATION_ET_CONVERSION/offres` (étape 3)
 
 | Skill | Quand / produit → atterrit dans |
 |---|---|
@@ -100,18 +100,18 @@ Overlap assumé : `serp_analysis`, `backlinks*`, `site_audit`, `pagespeed_audit`
 | `marketing-skills:referral-program` | Post-lancement seulement (il faut des clients). Produit : mécanique de parrainage → plan étape 9/10. |
 | Filtre systématique | Toute urgence proposée par un skill passe le test `urgence_reelle` du BRIEF — compteur bidon = coupé (GATE HALAL). |
 
-### [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] (étape 4)
+### `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design` (étape 4)
 
 | Skill / MCP | Quand / produit → atterrit dans |
 |---|---|
-| `ui-ux-pro-max:ui-ux-pro-max` | En premier, avec `direction_art` du BRIEF en entrée. Produit : style, palette, typo, layout → [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] instanciés + Blueprint. |
+| `ui-ux-pro-max:ui-ux-pro-max` | En premier, avec `direction_art` du BRIEF en entrée. Produit : style, palette, typo, layout → `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens` instanciés + Blueprint. |
 | `marketing-skills:page-cro` | Sur le wireframe page produit. Produit : ordre des sections, above-the-fold → Blueprint (sections justifiées par `persona.objections` + `angle`). |
 | `marketing-skills:form-cro` | Formulaires (newsletter, contact). Produit : champs minimaux → Blueprint. |
 | `marketing-skills:popup-cro` | Si popup prévu (exit intent, capture). Produit : déclencheur + design — jamais de fausse urgence (HALAL). |
 | `marketing-skills:site-architecture` | Structure collections/pages/menus. Produit : arborescence → Blueprint + prépare le maillage SEO (étape 7). |
 | Figma `generate_design` / `get_screenshot` / `create_new_file` | Maquette avant build quand la page est complexe. Produit : mockup visuel à valider → `Niches/<niche>/assets/`. |
 
-### [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] (étape 5)
+### `02_CERVEAU_CREATION_ET_CONVERSION/copy` (étape 5)
 
 | Skill | Quand / produit → atterrit dans |
 |---|---|
@@ -123,11 +123,11 @@ Overlap assumé : `serp_analysis`, `backlinks*`, `site_audit`, `pagespeed_audit`
 | `humanizer:humanizer` | Dernière passe obligatoire. Produit : zéro odeur IA dans le texte publié. |
 | `marketing-skills:email-sequence` | Emails transactionnels + bienvenue. Produit : séquence → `Copy.md` § emails (transparence délai ≤ 30 j incluse). |
 
-### [[05_CERVEAU_META_ADS/marketing]] (étape 9)
+### `05_CERVEAU_META_ADS/marketing` (étape 9)
 
 | Skill | Quand / produit → atterrit dans |
 |---|---|
-| `marketing-skills:launch-strategy` | En premier. Produit : plan 30 j séquencé sur `persona.ou_il_traine` → [[05_CERVEAU_META_ADS/Plan lancement (template)]]. |
+| `marketing-skills:launch-strategy` | En premier. Produit : plan 30 j séquencé sur `persona.ou_il_traine` → `05_CERVEAU_META_ADS/Plan lancement (template)`. |
 | `marketing-skills:analytics-tracking` | AVANT le premier euro d'ads. Produit : plan de mesure (événements, UTM) → Plan lancement § tracking. |
 | `marketing-skills:paid-ads` | Si budget ads. Produit : structure campagnes + audiences → Plan lancement (lancement effectif = manuel, cf § 7). |
 | `marketing-skills:ad-creative` | Après paid-ads. Produit : scripts/hooks créas depuis `angle` + `angles secondaires` → Plan lancement + assets. |
@@ -174,11 +174,11 @@ Complément : `marketing-skills:ai-seo` (stratégie citations IA au niveau store
 
 ## 5. SHIP GATE outillé (étape 8)
 
-Ordre strict [[00_CERVEAU_MERE/05_SHIP GATE]] : **HALAL → Brand → CRO → SEO → Perf.**
+Ordre strict `00_CERVEAU_MERE/05_SHIP GATE` : **HALAL → Brand → CRO → SEO → Perf.**
 
 | Gate | Outillage | Preuve produite |
 |---|---|---|
-| ☪️ HALAL | Manuel (checklist [[00_CERVEAU_MERE/04_Conformité HALAL]]) — aucun skill ne décide ici | Checklist cochée item par item ; un rate = NO-GO immédiat |
+| ☪️ HALAL | Manuel (checklist `00_CERVEAU_MERE/04_Conformité HALAL`) — aucun skill ne décide ici | Checklist cochée item par item ; un rate = NO-GO immédiat |
 | 🎨 Brand | `playwright-cli` : screenshots de chaque page (mobile + desktop) · `claude-seo:seo-visual` : revue visuelle | Screenshots présentés à Raji + écarts vs Design tokens / direction_art |
 | 💰 CRO | `marketing-skills:page-cro` en **mode review** (auditer la page construite, pas en produire une nouvelle) · `playwright-cli` : commande test de bout en bout (panier → checkout, sans payer) | Liste objections du BRIEF vs réponses présentes + preuve que le checkout passe |
 | 🔍 SEO | `claude-seo:seo-page` (page produit + home, analyse profonde) ou `claude-seo:seo-audit` (store entier si > ~10 pages) | Score + items bloquants corrigés (recoupe la pré-validation étape 7) |

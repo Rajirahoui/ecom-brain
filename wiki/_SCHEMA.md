@@ -3,6 +3,9 @@ type: schema
 title: Schéma du wiki — mode INTELLIGENCE
 updated: 2026-08-08
 tags: [wiki, intelligence, schema]
+aliases:
+  - SCHEMA
+  - Schema wiki
 ---
 
 # Schéma du wiki — mode INTELLIGENCE
@@ -36,6 +39,8 @@ wiki/
   log.md       journal chronologique — append à chaque opération
   _SCHEMA.md   ce fichier
 ```
+
+Les trois gabarits, à copier avant d'écrire une page : [[wiki/_gabarits/Concept (template)|Concept]] · [[wiki/_gabarits/Entity (template)|Entity]] · [[wiki/_gabarits/Topic (template)|Topic]].
 
 ## Conventions de page
 

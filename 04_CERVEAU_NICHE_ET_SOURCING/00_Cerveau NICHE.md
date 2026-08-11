@@ -4,6 +4,9 @@ title: Cerveau NICHE & SOURCING — le filtre amont
 cerveau: NICHE
 updated: 2026-08-08
 tags: [niche, sourcing, validation, go-no-go]
+aliases:
+  - NICHE
+  - Cerveau 04
 ---
 
 # 🔎 Cerveau NICHE & SOURCING — le filtre amont

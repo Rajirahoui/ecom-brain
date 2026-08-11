@@ -24,4 +24,8 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 
 ## [2026-08-08] ingest | concept-extract:2025-01-16-guide-complet-google-ads | 12 concepts + 5 entites + 2 topics crees, 7 relations, 0 doublon (wiki vierge) ; 8 candidats ecartes par le filtre qualite ; champ cerveaux: etendu a MERE
 
+## [2026-08-11] refactor | discipline de liens etendue aux index | regle 6 dans CLAUDE.md : le graph d'Obsidian n'est pas oriente, donc les fichiers racine et _Systeme ne lient plus que des hubs. 61 wikilinks degrades en chemin code-inline dans 8 fichiers ; modularite +0,490 -> +0,568, intra-lobe 68% -> 81%, 0 orphelin. graph_audit.py et delink.py corriges sur 4 angles morts : dossiers en point non exclus (comptait 285 fichiers au lieu de 76), cibles .base non resolues, wikilinks entre backticks comptes comme liens, aliases ignores. Alias poses sur les 8 hubs.
+
+## [2026-08-11] ingest | concept-extract:2025-01-16-guide-complet-google-ads (2e passe) | 5 concepts + 1 entite crees a partir des candidats ecartes en 1re passe : Validation de niche, Phase d'apprentissage, Shopping Standard vs Performance Max, Taux de conversion, Preuve inverifiable, Nabu. 1 candidat maintenu IGNORE (durabilite d'une boutique : posture d'auteur, fond deja porte par le gate HALAL) et delie dans la source. ROAS break-even resolu en alias existant de ROAS, lien source corrige en [[ROAS|ROAS break-even]]. 3 relations declarees.
+
 ## [2026-08-08] refactor | hygiene du noyau | CLAUDE.md 275 -> 190 lignes (-31% de contexte par tour) : bloc INTELLIGENCE deplace en wiki/_SCHEMA.md derriere un pointeur, table des skills et specificites Shopify degonflees (duplication), via le skill writing-for-agents

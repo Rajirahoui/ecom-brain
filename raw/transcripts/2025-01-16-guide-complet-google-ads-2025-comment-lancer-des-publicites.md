@@ -16,7 +16,7 @@ tags: [ecom, raw, transcript]
 > Transcript brut — couche `raw/`, **immuable** (cf [[CLAUDE.md]] § INTELLIGENCE).
 > Source : https://www.youtube.com/watch?v=ElY-Mnc2hYw · Yass Fox · 52m43s · methode : sous-titres (fr)
 > Citation dans le wiki : `(source: [[2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @HH:MM:SS)`
-> Ingestion : `/ingest-video` ou [[_Ressources/Recette transcription vidéo]] § 3.
+> Ingestion : `/ingest-video` ou [[_Systeme/Recette transcription vidéo]] § 3.
 
 ---
 

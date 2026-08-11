@@ -4,6 +4,9 @@ title: Cerveau INTENTION & VEILLE — capter la demande qui existe déjà
 cerveau: INTENTION
 updated: 2026-08-08
 tags: [seo, geo, google-ads, veille-serp]
+aliases:
+  - INTENTION
+  - Cerveau 01
 ---
 
 # 🔍 Cerveau INTENTION & VEILLE

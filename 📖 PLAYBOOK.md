@@ -49,35 +49,35 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 
 ## Étape 2 — Persona → BRIEF NICHE (la racine)
 
-- Cerveau : [[02_CERVEAU_CREATION_ET_CONVERSION/persona]]. C'est l'étape la plus importante du pipeline — tout le reste consomme son output.
+- Cerveau : `02_CERVEAU_CREATION_ET_CONVERSION/persona`. C'est l'étape la plus importante du pipeline — tout le reste consomme son output.
 - Skills : `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `deep-research` (marché + vocabulaire réel) · `marketing-skills:competitor-profiling` · `keyword-research` (langage de recherche).
 - Remplir TOUTES les sections du BRIEF sauf `offre` (étape 3) : persona, awareness/sophistication, angle, preuve, seo, direction_art.
 - **Sortie :** `Niches/<niche>/BRIEF NICHE.md` rempli. Critère : un inconnu pourrait écrire une pub crédible pour ce persona en lisant le BRIEF seul.
 
 ## Étape 3 — Offre
 
-- Cerveau : [[02_CERVEAU_CREATION_ET_CONVERSION/offres]]. Consomme le BRIEF (douleurs, prix psychologique, objections).
+- Cerveau : `02_CERVEAU_CREATION_ET_CONVERSION/offres`. Consomme le BRIEF (douleurs, prix psychologique, objections).
 - Skills : `marketing-skills:pricing-strategy` · `marketing-skills:marketing-psychology` · `marketing-skills:lead-magnets`.
 - Produit : prix, stack de valeur, bundle, garantie, mécanisme d'urgence **réel** (jamais de faux compteur — GATE HALAL).
 - **Sortie :** section `offre` du BRIEF remplie + variantes A/B notées.
 
 ## Étape 4 — Blueprint design
 
-- Cerveau : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]]. Consomme le BRIEF (direction_art, preuve, persona).
-- Skills : `ui-ux-pro-max` (style, palette, typo, layout) · `marketing-skills:page-cro` · [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]].
-- Produit : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] rempli — pages, ordre des sections, tokens, wireframe descriptif.
+- Cerveau : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design`. Consomme le BRIEF (direction_art, preuve, persona).
+- Skills : `ui-ux-pro-max` (style, palette, typo, layout) · `marketing-skills:page-cro` · `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens`.
+- Produit : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)` rempli — pages, ordre des sections, tokens, wireframe descriptif.
 - **Sortie :** `Niches/<niche>/Blueprint store.md`. Critère : chaque section justifiée par un champ du BRIEF.
 
 ## Étape 5 — Copy
 
-- Cerveau : [[02_CERVEAU_CREATION_ET_CONVERSION/copy]]. Consomme le BRIEF (vocabulaire, angle, objections) + le blueprint (quels textes où).
+- Cerveau : `02_CERVEAU_CREATION_ET_CONVERSION/copy`. Consomme le BRIEF (vocabulaire, angle, objections) + le blueprint (quels textes où).
 - Skills : `marketing-skills:copywriting` · `marketing-skills:copy-editing` · `humanizer` (zéro odeur IA) · `seo-content-writer`.
 - Produit : hero, titres + descriptions produits, FAQ, pages légales/rassurance, emails transactionnels.
 - **Sortie :** `Niches/<niche>/Copy.md` — chaque bloc mappé à une section du blueprint.
 
 ## Étape 6 — Build Shopify (MCP)
 
-- Recette pas-à-pas : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]].
+- Recette pas-à-pas : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)`.
 - 6.1 **Étape manuelle unique** : `get-new-store-previews` → Raji choisit + signe → store réel.
 - 6.2 `switch-shop` + `get-shop-info` (vérifier le bon store AVANT d'écrire).
 - 6.3 Produits en `DRAFT` (create-product), collections, images (règles halal), menus/pages via `graphql_mutation`, thème selon blueprint, discount de lancement (`create-discount`).
@@ -92,14 +92,14 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 
 ## Étape 8 — SHIP GATE (GO / NO-GO)
 
-- Dérouler [[00_CERVEAU_MERE/05_SHIP GATE]] dans l'ordre : **HALAL (veto) → Brand → CRO → SEO → Perf**.
+- Dérouler `00_CERVEAU_MERE/05_SHIP GATE` dans l'ordre : **HALAL (veto) → Brand → CRO → SEO → Perf**.
 - Présenter le résultat à Raji : screenshots + checklist + ce qui rate.
 - **GO de Raji = seul déclencheur du live** (produits → `ACTIVE`, mot de passe retiré).
 - **Sortie :** store live, DASHBOARD → `live`.
 
 ## Étape 9 — Lancement
 
-- Cerveau : [[05_CERVEAU_META_ADS/marketing]]. Consomme le BRIEF (canaux où le persona traîne, angle).
+- Cerveau : `05_CERVEAU_META_ADS/marketing`. Consomme le BRIEF (canaux où le persona traîne, angle).
 - Skills : `marketing-skills:launch-strategy` · `paid-ads` · `ad-creative` · `social-content` · `email-sequence` · `analytics-tracking` (plan de mesure AVANT le premier euro d'ads) · `ab-test-setup`.
 - **Sortie :** plan 30 jours + créas + tracking en place.
 
@@ -118,7 +118,7 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 
 ## Règles transverses (rappel)
 
-- ☪️ [[00_CERVEAU_MERE/04_Conformité HALAL]] — veto à toute étape.
-- 🚦 [[00_CERVEAU_MERE/05_SHIP GATE]] — intégré au build, pas seulement vérifié à la fin.
+- ☪️ `00_CERVEAU_MERE/04_Conformité HALAL` — veto à toute étape.
+- 🚦 `00_CERVEAU_MERE/05_SHIP GATE` — intégré au build, pas seulement vérifié à la fin.
 - 🔁 Anti-doublon — étape 0 obligatoire.
 - 🧠 Le BRIEF NICHE est la seule source persona — un cerveau qui improvise un persona a tort par définition.

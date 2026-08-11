@@ -62,6 +62,27 @@
         "a": 1,
         "rgb": 7901340
       }
+    },
+    {
+      "query": "path:Niches",
+      "color": {
+        "a": 1,
+        "rgb": 15254855
+      }
+    },
+    {
+      "query": "path:raw",
+      "color": {
+        "a": 1,
+        "rgb": 9211020
+      }
+    },
+    {
+      "query": "file:CLAUDE OR file:PLAYBOOK OR file:DASHBOARD OR file:\"START HERE\" OR file:\"Journal sessions\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
     }
   ],
   "collapse-display": true,
@@ -71,9 +92,9 @@
   "lineSizeMultiplier": 0.8,
   "collapse-forces": false,
   "centerStrength": 0,
-  "repelStrength": 17.4931815486778,
+  "repelStrength": 19.2,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.1559632310107175,
+  "scale": 0.21387161305170166,
   "close": true
 }

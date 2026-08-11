@@ -49,9 +49,9 @@ Pourquoi pas d'embeddings dès la phase 1 : le vault démarre vide. La résoluti
 | `type` | Vit dans | Nouveau vs schéma existant |
 |---|---|---|
 | `source` | `wiki/sources/` | + section `## Claims` au format pinné (voir [[_Systeme/Recette transcription vidéo]]) |
-| `concept` | `wiki/concepts/` | connaissance précise et durable (CAC, ROAS, Creative Testing) — template : [[wiki/_gabarits/Concept (template)]] |
-| `entity` | `wiki/entities/` | société/marque/outil/plateforme/personne/régulateur (Meta Ads, Shopify) — template : [[wiki/_gabarits/Entity (template)]] |
-| `topic` | `wiki/topics/` | **nouveau**, hub léger, grande catégorie stable (Ecommerce, Paid Ads, SEO) — template : [[wiki/_gabarits/Topic (template)]]. Rare : pas un topic par sujet. |
+| `concept` | `wiki/concepts/` | connaissance précise et durable (CAC, ROAS, Creative Testing) — template : `wiki/_gabarits/Concept (template)` |
+| `entity` | `wiki/entities/` | société/marque/outil/plateforme/personne/régulateur (Meta Ads, Shopify) — template : `wiki/_gabarits/Entity (template)` |
+| `topic` | `wiki/topics/` | **nouveau**, hub léger, grande catégorie stable (Ecommerce, Paid Ads, SEO) — template : `wiki/_gabarits/Topic (template)`. Rare : pas un topic par sujet. |
 | `synthesis`, `query` | inchangé | inchangé |
 
 **`claim` n'est PAS un type de page.** Une claim vit en ligne dans la section `## Claims` de sa page source, et se retrouve *citée* (jamais dupliquée en fichier) dans les sections `## Chiffres` / `## Contradictions` / `## Sources` des pages concept/entity qu'elle nourrit. Raison : une vidéo produit ~10-20 claims — un fichier par claim = sprawl et graph surconnecté, contraire à « qualité > quantité ». Le markdown reste la vérité canonique ; un futur index vectoriel (phase 2) n'est qu'un cache régénérable dessus (`brain reindex` ne retranscrit rien, ne re-télécharge rien — il rescane juste les `.md`).

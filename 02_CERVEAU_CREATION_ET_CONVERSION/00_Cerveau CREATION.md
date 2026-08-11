@@ -4,6 +4,9 @@ title: Cerveau CRÉATION & CONVERSION — hub
 cerveau: CREATION
 updated: 2026-08-08
 tags: [hub, persona, offre, copywriting]
+aliases:
+  - CREATION
+  - Cerveau 02
 ---
 
 # 🧪 Cerveau CRÉATION & CONVERSION

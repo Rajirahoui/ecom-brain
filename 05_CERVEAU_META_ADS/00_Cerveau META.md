@@ -4,6 +4,9 @@ title: Cerveau META ADS — créer la demande par interruption
 cerveau: META
 updated: 2026-08-08
 tags: [meta-ads, paid-social, creative, interruption]
+aliases:
+  - META
+  - Cerveau 05
 ---
 
 # 📢 Cerveau META ADS

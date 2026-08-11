@@ -21,7 +21,10 @@ import sys
 from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
-EXCLUDE = {".git", ".obsidian", ".venv-brain", "node_modules", ".trash", ".claude", "archi"}
+# Obsidian ignore tout dossier commencant par un point : le script doit voir le meme
+# vault que le graph view, sinon il compte des fichiers qui n'y figurent jamais
+# (.claude/skills, .agents/skills…) et le nombre de fichiers annonce ment.
+EXCLUDE = {"node_modules", "archi"}
 
 # fichiers racine : les citer en wikilink depuis un cerveau est ce qui recolle le graph
 NAVIGATION = {
@@ -36,6 +39,19 @@ ORCHESTRATEUR = "00_CERVEAU_MERE/00_Orchestrateur.md"
 # pas de la cible — sans ca toute cible en tableau est comptee non resolue.
 WIKILINK = re.compile(r"!?\[\[([^\[\]|#^\\]+)(?:[#^][^\[\]|\\]*)?(?:\\?\|[^\[\]]*)?\]\]")
 
+# Obsidian n'interprete pas un wikilink dans un bloc de code ni entre backticks.
+# Depuis que la discipline impose de citer en code inline, ignorer ces zones n'est
+# plus un detail : sans ca chaque citation conforme est comptee comme un lien casse.
+CODE = re.compile(r"```.*?```|~~~.*?~~~|`[^`\n]*`", re.S)
+
+
+def code_spans(text):
+    return [(m.start(), m.end()) for m in CODE.finditer(text)]
+
+
+def in_code(pos, spans):
+    return any(a <= pos < b for a, b in spans)
+
 
 def is_cerveau(lobe):
     return len(lobe) > 2 and lobe[:2].isdigit() and "CERVEAU" in lobe
@@ -46,21 +62,67 @@ def main():
     ap.add_argument("--strict", action="store_true")
     args = ap.parse_args()
 
-    files = [p for p in VAULT.rglob("*.md")
-             if not any(part in EXCLUDE for part in p.parts)]
+    def visible(p):
+        rel = p.relative_to(VAULT)
+        return not any(part.startswith(".") or part in EXCLUDE for part in rel.parts)
+
+    files = [p for p in VAULT.rglob("*.md") if visible(p)]
     by_rel = {p.relative_to(VAULT).as_posix()[:-3]: p.relative_to(VAULT).as_posix()
               for p in files}
     by_base = collections.defaultdict(list)
     for p in files:
         by_base[p.stem].append(p.relative_to(VAULT).as_posix())
 
+    # une Base est une cible de wikilink valide pour Obsidian : sans ca, les 7 liens
+    # vers Niches.base sont comptes non resolus alors qu'ils fonctionnent.
+    for p in VAULT.rglob("*.base"):
+        if visible(p):
+            rel = p.relative_to(VAULT).as_posix()
+            by_rel[rel] = rel
+            by_base[p.name] = [rel]
+            by_base[p.stem] = [rel]
+
+    # Obsidian resout un wikilink par alias. Les ignorer fait passer pour casses des
+    # liens qui fonctionnent — et depuis que les hubs portent des alias, la mesure
+    # deraille completement. Deux syntaxes en circulation : inline et bloc.
+    by_alias = {}
+    for p in files:
+        rel = p.relative_to(VAULT).as_posix()
+        lines = p.read_text(encoding="utf-8", errors="replace").split("\n")
+        if not lines or lines[0].strip() != "---":
+            continue
+        try:
+            end = lines.index("---", 1)
+        except ValueError:
+            continue
+        for i, line in enumerate(lines[1:end], start=1):
+            if not line.startswith("aliases:"):
+                continue
+            raw = line.split(":", 1)[1].strip()
+            names = []
+            if raw.startswith("["):
+                names = [a.strip().strip("\"'") for a in raw.strip("[]").split(",")]
+            else:
+                for nxt in lines[i + 1:end]:
+                    if not nxt.startswith("  - "):
+                        break
+                    names.append(nxt[4:].strip().strip("\"'"))
+            for a in names:
+                if a and "<" not in a and ">" not in a:
+                    by_alias.setdefault(a, rel)
+            break
+
     def resolve(t):
         t = t.strip()
+        if t in by_rel:
+            return by_rel[t]
         if t.endswith(".md"):
             t = t[:-3]
         if t in by_rel:
             return by_rel[t]
-        return by_base[t][0] if t in by_base else None
+        if t in by_base:
+            return by_base[t][0]
+        return by_alias.get(t)
 
     def lobe(n):
         return n.split("/")[0] if "/" in n else "RACINE"
@@ -68,7 +130,11 @@ def main():
     edges, unresolved, violations = [], collections.Counter(), []
     for p in files:
         src = p.relative_to(VAULT).as_posix()
-        for m in WIKILINK.finditer(p.read_text(encoding="utf-8", errors="replace")):
+        text = p.read_text(encoding="utf-8", errors="replace")
+        spans = code_spans(text)
+        for m in WIKILINK.finditer(text):
+            if in_code(m.start(), spans):
+                continue  # citation en code inline : Obsidian n'en fait pas un lien
             target = m.group(1)
             if "<" in target or ">" in target or "YYYY" in target:
                 continue  # placeholder de gabarit
@@ -125,6 +191,45 @@ def main():
     print("\n=== degre le plus eleve (un hub sain a un centre, pas dix) ===")
     for n, d in deg.most_common(8):
         print(f"  {d:3d}  {n}")
+
+    # un noeud sans arete flotte au bord du graph : c'est le ring d'orphelins
+    orphans = sorted(n for n in by_rel.values() if deg[n] == 0)
+    print(f"\n=== orphelins (degre 0) : {len(orphans)} ===")
+    for n in orphans:
+        print(f"  {n}")
+
+    # une cible non resolue n'est pas toujours un bug : cote wiki elle marque une page
+    # a ecrire (cf wiki/_SCHEMA). Ailleurs, c'est un lien casse. Les lister permet de trancher.
+    # Q pénalise un lobe dominant : Q = intra/m - somme((degre_lobe / 2m)^2). Quand un
+    # lobe passe la barre des ~35% des noeuds, Q peut baisser alors que la structure
+    # s'ameliore. C'est alors intra-lobe qu'il faut lire, pas Q.
+    print("\n=== poids des lobes (part du degre total) ===")
+    weight = collections.Counter()
+    for n, d in deg.items():
+        weight[lobe(n)] += d
+    dominant = None
+    for L, d in weight.most_common():
+        share = 100 * d / (2 * m)
+        flag = "  <- dominant, lire intra-lobe plutot que Q" if share >= 35 else ""
+        if share >= 35:
+            dominant = L
+        print(f"  {share:5.1f}%  {L}{flag}")
+    if dominant:
+        print(f"\n  note : {dominant} concentre le graph. Une page de plus dans ce lobe")
+        print("         fait mecaniquement baisser Q sans rien degrader.")
+
+    print(f"\n=== cibles non resolues : {len(unresolved)} ===")
+    for t, n in unresolved.most_common():
+        print(f"  {n:2d}x  {t}")
+
+    # les aretes inter-lobes sont le seul truc qui empeche les pissenlits de se separer
+    print("\n=== colle inter-lobes (aretes qui traversent) ===")
+    bridges = collections.Counter()
+    for a, b in uniq:
+        if lobe(a) != lobe(b):
+            bridges[tuple(sorted((lobe(a), lobe(b))))] += 1
+    for (x, y), n in bridges.most_common(10):
+        print(f"  {n:3d}  {x}  <->  {y}")
 
     if args.strict and violations:
         sys.exit(1)

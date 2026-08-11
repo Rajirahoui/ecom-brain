@@ -1,0 +1,54 @@
+---
+type: concept
+title: Preuve invérifiable
+aliases: [Preuve non vérifiable, Faux social proof, Résultat invérifiable, Capture de résultats]
+topics: [[[Conformité marchande]]]
+cerveaux: [MERE, CREATION]
+knowledge_domain: ecommerce
+relations: []
+created: 2026-08-11
+updated: 2026-08-11
+tags: [halal, preuve, conformite, copywriting]
+---
+
+# Preuve invérifiable
+
+## Définition synthétique
+
+Une preuve invérifiable est un élément présenté comme preuve — chiffre de résultat, capture d'écran, témoignage, avis — que personne d'extérieur ne peut recontrôler : ni source nommée, ni méthode, ni donnée reproductible. Elle n'est pas nécessairement fausse ; le problème est qu'elle est **indistinguable d'une invention**. Pour un store, c'est disqualifiant par construction : le gate impose de ne publier que ce qu'on peut tenir. Ce qu'on ne peut pas prouver ne se publie pas, même si c'est vrai.
+
+## Points importants
+
+- **Le cas d'école, dans la source elle-même.** Des captures de résultats d'élèves sont affichées à l'écran : 13 000 € sur décembre 2022, 90 000 € en 90 jours, 1 600 €/jour, marges annoncées 30-40 %. Invérifiables, produites dans un contexte promotionnel (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:37:49) `speculation`.
+- **Le label ne remonte jamais.** Une claim entrée en `speculation` reste `speculation` du transcript à la source, puis de la source au concept. Aucune reprise, aucune reformulation, aucun arrondi ne la fait passer en `asserted` ou en `cited`.
+- **Trois familles à reconnaître** : les résultats sans méthode (« X € en Y jours »), les témoignages sans identité vérifiable, les chiffres de marché sans source datée. Les trois se citent en interne pour mémoire, jamais sur un store ni dans une publicité.
+- **La conservation n'est pas une validation.** On garde la claim dans le wiki pour se souvenir de ce que la source affirme — pas pour s'en servir. C'est la même logique que pour une claim contredite : on garde, on marque, on ne réutilise pas.
+
+> [!danger] Veto — gate HALAL
+> Reprendre une preuve invérifiable sur un store, une fiche produit ou une publicité tombe directement sous l'interdit « zéro chiffre / avis / témoignage inventé » de `00_CERVEAU_MERE/04_Conformité HALAL`. Le fait qu'une source réputée l'ait affirmé ne transfère aucune vérifiabilité. Une condition manque → on ne publie pas.
+
+## Méthodes
+
+Test de vérifiabilité, à passer avant toute reprise d'un chiffre ou d'un témoignage :
+
+1. **Qui l'affirme, nommément ?** Un pseudonyme, une capture anonyme ou « un de nos clients » ne passent pas.
+2. **Sur quelle donnée ?** Une méthode, une période, un périmètre. « 90 000 € » sans période ni périmètre ne dit rien.
+3. **Quelqu'un d'extérieur peut-il le recontrôler ?** Si la réponse est non, l'élément est invérifiable, quel que soit son auteur.
+4. **Qui gagne quoi à ce que je le croie ?** Un chiffre produit dans un contexte promotionnel porte un conflit d'intérêt qui s'écrit explicitement à côté.
+5. **En cas d'échec du test** : ne pas publier. Chercher une preuve authentique à la place — photo réelle du produit, spécification fournisseur, texte réglementaire, mesure faite sur ses propres données.
+
+## Chiffres
+
+> [!danger] Ne jamais republier
+> Les valeurs ci-dessous sont enregistrées **uniquement** pour mémoire de ce que la source affiche. Elles ne servent de preuve à rien.
+
+- 13 000 € sur décembre 2022 · 90 000 € en 90 jours · 1 600 €/jour · marges annoncées 30-40 % — captures de résultats d'élèves affichées à l'écran — vidéo publiée 2025-01-16 — `speculation` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:37:49)
+
+## Sources
+
+- [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:37:49 — captures de résultats sans méthode ni vérification, en contexte promotionnel.
+
+## Concepts liés
+
+- [[Délai de livraison annoncé]] — voisinage : même famille d'exigence, une déclaration engage et doit être tenable.
+- [[Rétractation 14 jours]] — voisinage : l'obligation légale, versant opposé de la même conformité marchande.

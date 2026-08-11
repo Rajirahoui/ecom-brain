@@ -3,6 +3,9 @@ type: brain
 title: Cerveau ORCHESTRATEUR — le chef (route, arbitre, tient le fil)
 updated: 2026-07-09
 tags: [ecom, brain, orchestrateur, routing, dispatch]
+aliases:
+  - Orchestrateur
+  - Chef
 ---
 
 # 🧭 Cerveau ORCHESTRATEUR — le chef

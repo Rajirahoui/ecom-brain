@@ -4,6 +4,9 @@ title: Cerveau TECHNIQUE & EXPÉRIENCE — la boutique elle-même
 cerveau: TECHNIQUE
 updated: 2026-08-08
 tags: [shopify, build, performance, ux]
+aliases:
+  - TECHNIQUE
+  - Cerveau 03
 ---
 
 # 🛠️ Cerveau TECHNIQUE & EXPÉRIENCE

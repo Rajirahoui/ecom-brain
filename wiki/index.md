@@ -4,6 +4,9 @@ title: Wiki index — catalogue
 created: 2026-07-07
 updated: 2026-07-07
 tags: [ecom, index]
+aliases:
+  - Wiki
+  - Wiki index
 ---
 
 # Wiki index
@@ -22,10 +25,16 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Google Merchant Center]] — Google Merchant Center · cerveaux : INTENTION, TECHNIQUE
 - [[Google Shopping]] — Google Shopping · cerveaux : INTENTION
 - [[Shopify]] — Shopify · cerveaux : TECHNIQUE
+- [[Nabu]] — Nabu · cerveaux : TECHNIQUE, INTENTION
 - [[Simprosys]] — Simprosys · cerveaux : TECHNIQUE, INTENTION
 
 ## Concepts
 
+- [[Validation de niche]] — Validation de niche · cerveaux : NICHE, INTENTION
+- [[Phase d'apprentissage]] — Phase d'apprentissage · cerveaux : INTENTION, META
+- [[Shopping Standard vs Performance Max]] — Shopping Standard vs Performance Max · cerveaux : INTENTION, META
+- [[Taux de conversion]] — Taux de conversion · cerveaux : TECHNIQUE, CREATION, INTENTION
+- [[Preuve invérifiable]] — Preuve invérifiable · cerveaux : MERE, CREATION
 - [[CPC]] — CPC · cerveaux : INTENTION, META
 - [[Demande existante vs interruption]] — Demande existante vs interruption · cerveaux : INTENTION, META, NICHE
 - [[Délai de livraison annoncé]] — Délai de livraison annoncé · cerveaux : MERE, TECHNIQUE, NICHE
@@ -51,3 +60,8 @@ _(vide)_
 ## Queries
 
 _(vide)_
+
+## Tenue du wiki
+
+- [[wiki/_SCHEMA|_SCHEMA]] — couches, frontmatter, les 7 operations, labels de confiance
+- [[wiki/log|log]] — journal append-only : chaque ingest, lint, refactor et changement de schema

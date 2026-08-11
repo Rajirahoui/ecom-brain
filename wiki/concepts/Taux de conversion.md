@@ -1,0 +1,54 @@
+---
+type: concept
+title: Taux de conversion
+aliases: [Conversion rate, CVR, Taux de transformation]
+topics: [[[Acquisition payante]]]
+cerveaux: [TECHNIQUE, CREATION, INTENTION]
+knowledge_domain: ecommerce
+relations: []
+created: 2026-08-11
+updated: 2026-08-11
+tags: [cro, metrique, conversion, google-shopping]
+---
+
+# Taux de conversion
+
+## Définition synthétique
+
+Le taux de conversion est la part des visiteurs qui achètent : conversions / clics (ou / sessions selon l'outil). C'est la mesure de sortie de **la page et de l'offre**, là où le [[ROAS]] mesure le rendement du média et le [[CPC]] son coût d'entrée. Sa lecture est piégeuse pour une raison simple : c'est un ratio, donc il ne veut rien dire tant que le dénominateur est petit. Un taux calculé sur vingt clics n'est pas une information, c'est du bruit.
+
+## Points importants
+
+- **Le format d'annonce déplace le taux.** Shopping convertirait mieux que le réseau de recherche parce que l'internaute voit l'image, le titre et le prix **avant** de cliquer : il arrive en sachant à quoi s'attendre (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:04:44) `asserted`. La qualification se fait donc en amont du clic, pas seulement sur la page.
+- **Le canal aussi.** L'auteur déduit des taux supérieurs sur Google par rapport à Meta/TikTok/Snapchat, au motif que le client vient chercher le produit au lieu d'être interrompu — **sans donner de mesure** (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:01:02) `asserted`. Voir [[Demande existante vs interruption]].
+- **Il ne se lit jamais seul.** Croisé avec le nombre de conversions, la dépense et le ROAS, il oriente l'arbitrage ; isolé, il fait couper des produits qui n'avaient pas de volume — voir [[Règle de coupe]].
+- **Ce qu'il mesure vraiment est en aval du clic** : clarté de la page produit, crédibilité de la marque, prix, frais et délai affichés, friction du checkout. C'est la matière du cerveau TECHNIQUE et du cerveau CRÉATION, pas du média.
+
+> [!warning] Ligne licite / ligne interdite (gate HALAL)
+> - **Licite** : monter le taux par une page plus claire, une offre réellement meilleure, un prix honnête, un délai vrai et tenable, une preuve authentique, moins de friction au paiement.
+> - **Interdit** : le monter par une fausse urgence, une fausse rareté, un compteur inventé, un prix barré fictif ou des avis fabriqués. Voir `00_CERVEAU_MERE/04_Conformité HALAL` — un point de conversion gagné par un mensonge est un point nul.
+
+## Méthodes
+
+1. **Ne pas lire un taux sous un volume de clics suffisant.** Le trier par clics décroissants avant toute analyse.
+2. **Séparer les deux étages** : ce qui se joue avant le clic (format, image, titre, prix affiché) et après (page, offre, checkout). Un taux faible ne dit pas lequel des deux est en cause.
+3. **Comparer à soi-même, pas à un standard.** Les taux publiés varient trop selon niche, panier moyen et canal pour servir de repère.
+4. **Vérifier le suivi avant de conclure.** Un pixel désynchronisé produit un taux faussement bas — voir [[Suivi de conversion]].
+
+## Chiffres
+
+- 1,2 % — taux de conversion lu à l'écran sur un produit réel (71 € de dépense, 125 clics, ROAS 0,63) — vidéo publiée 2025-01-16 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12). Valeur d'illustration sur une seule référence, pas un repère de marché.
+
+## Sources
+
+- [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:01:02 — taux supérieurs affirmés sur Google face aux canaux d'interruption, sans mesure.
+- [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:04:44 — pourquoi Shopping qualifie avant le clic.
+- [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12 — taux observé sur un produit réel pendant l'arbitrage.
+
+## Concepts liés
+
+- [[ROAS]] — voisinage : le taux de conversion est l'un des deux facteurs du ROAS, l'autre étant le [[CPC]].
+- [[Suivi de conversion]] — voisinage : l'instrument qui produit le numérateur ; mal posé, il fausse tout.
+- [[Google Shopping]] — voisinage : format qui qualifie le visiteur avant le clic.
+- [[Demande existante vs interruption]] — voisinage : l'explication avancée pour l'écart de taux entre canaux.
+- [[Règle de coupe]] — voisinage : le taux entre dans la décision de couper, baisser ou laisser tourner.

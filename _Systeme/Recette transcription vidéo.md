@@ -129,15 +129,15 @@ Flux (high-touch — règle [[CLAUDE.md]] § Operations) :
 
 | Nature du contenu | Destination |
 |---|---|
-| douleurs, vocabulaire, objections d'un client type | champ `persona` du `Niches/<niche>/BRIEF NICHE.md` ([[02_CERVEAU_CREATION_ET_CONVERSION/persona]]) |
-| structure d'offre, pricing, garantie | [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] → section offre du BRIEF |
-| tournure de vente, hook, angle | swipe file `wiki/concepts/` → [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] |
-| démontage d'un store concurrent | [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)]] → `wiki/syntheses/` |
-| pattern CRO, layout, section qui convertit | `wiki/concepts/` → [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] |
-| canal d'acquisition, format d'ads | [[05_CERVEAU_META_ADS/marketing]] |
+| douleurs, vocabulaire, objections d'un client type | champ `persona` du `Niches/<niche>/BRIEF NICHE.md` (`02_CERVEAU_CREATION_ET_CONVERSION/persona`) |
+| structure d'offre, pricing, garantie | `02_CERVEAU_CREATION_ET_CONVERSION/offres` → section offre du BRIEF |
+| tournure de vente, hook, angle | swipe file `wiki/concepts/` → `02_CERVEAU_CREATION_ET_CONVERSION/copy` |
+| démontage d'un store concurrent | `04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)` → `wiki/syntheses/` |
+| pattern CRO, layout, section qui convertit | `wiki/concepts/` → `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design` |
+| canal d'acquisition, format d'ads | `05_CERVEAU_META_ADS/marketing` |
 
 > [!danger] Un chiffre entendu dans une vidéo n'est pas un fait
-> Rien de ce qui sort d'un transcript ne part tel quel sur un store. « 87 % des clients… » entendu chez un YouTubeur reste `asserted` : impubliable sur une page produit sans source vérifiable — [[00_CERVEAU_MERE/04_Conformité HALAL]], zéro chiffre inventé. Le wiki mémorise la claim ; le [[00_CERVEAU_MERE/05_SHIP GATE]] décide si elle peut être affichée.
+> Rien de ce qui sort d'un transcript ne part tel quel sur un store. « 87 % des clients… » entendu chez un YouTubeur reste `asserted` : impubliable sur une page produit sans source vérifiable — `00_CERVEAU_MERE/04_Conformité HALAL`, zéro chiffre inventé. Le wiki mémorise la claim ; le `00_CERVEAU_MERE/05_SHIP GATE` décide si elle peut être affichée.
 
 ---
 

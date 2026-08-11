@@ -2,7 +2,7 @@
 
 > Constitution du vault, lue au début de chaque session. **On route d'abord, on agit ensuite.**
 > Une niche entre, un store optimisé sort — full-auto via **Shopify MCP** (API officielle, zéro risque ToS). Marché **France/EU** par défaut.
-> Ce fichier tient le routage, la hiérarchie, les gates et la discipline de liens. Tout le reste vit derrière un pointeur : le mode wiki dans [[wiki/_SCHEMA]], la manœuvre Shopify dans le cerveau TECHNIQUE, la carte des skills dans [[_Systeme/Skills — carte d'intégration]].
+> Ce fichier tient le routage, la hiérarchie, les gates et la discipline de liens. Tout le reste vit derrière un pointeur : le mode wiki dans [[wiki/_SCHEMA]], la manœuvre Shopify dans le cerveau TECHNIQUE, la carte des skills dans `_Systeme/Skills — carte d'intégration`.
 
 ---
 
@@ -42,7 +42,7 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
 - **Le Cerveau Mère porte ce qui ne change pas d'une niche à l'autre** : identité de marque, catalogue consolidé, stratégie, et les deux gates. Un cerveau spécialisé qui contredit le Cerveau Mère a tort par définition.
 - **persona** (dans `02`) reste la **racine d'artefact** (produit le BRIEF) — distinct du contrôle : la racine dit *quoi*, le chef dit *qui agit quand*.
 - **Contexte confiné** : chaque cerveau travaille avec ses propres fichiers. Une donnée ultra-spécifique reste dans son cerveau, elle ne remonte pas alourdir le Cerveau Mère. C'est ce qui évite qu'une session doive tout charger pour agir.
-- **Skills propres vs partagés** : un skill peut appartenir à un seul cerveau (`ui-ux-pro-max` → `03`) ou être partagé (`marketing-skills:marketing-psychology` → `02` + `04`). Répartition dans [[_Systeme/Skills — carte d'intégration]] ; pour un partagé, on passe le contexte du cerveau appelant.
+- **Skills propres vs partagés** : un skill peut appartenir à un seul cerveau (`ui-ux-pro-max` → `03`) ou être partagé (`marketing-skills:marketing-psychology` → `02` + `04`). Répartition dans `_Systeme/Skills — carte d'intégration` ; pour un partagé, on passe le contexte du cerveau appelant.
 - **Discipline de liens** : voir § Architecture ci-dessous. Elle est contraignante, pas indicative.
 
 ## 🗺️ Source de vérité (un seul endroit par chose — jamais dupliquer)
@@ -94,14 +94,14 @@ Une niche = une passe complète du pipeline. Reprise de session : "où en sommes
 
 ## 🚦 SHIP GATE (transverse, obligatoire)
 
-> [!warning] Aucun store ne passe live sans la checklist [[00_CERVEAU_MERE/05_SHIP GATE]], dans cet ordre
+> [!warning] Aucun store ne passe live sans la checklist `00_CERVEAU_MERE/05_SHIP GATE`, dans cet ordre
 > **HALAL (veto) → Brand (confiance) → CRO (convertit) → SEO (trafic) → Perf (vitesse).**
 > Un critère rate → on ne publie pas. Le gate est **intégré au build** (étapes 4-7), pas seulement vérifié à la fin. C'est aussi l'ordre d'arbitrage du chef ([[00_CERVEAU_MERE/00_Orchestrateur]] §4).
 
 ## ☪️ GATE HALAL — Bai Salam (transverse, veto absolu)
 
 > [!danger] Veto absolu — une condition manque, on ne publie pas
-> Tout store/produit passe [[00_CERVEAU_MERE/04_Conformité HALAL]] :
+> Tout store/produit passe `00_CERVEAU_MERE/04_Conformité HALAL` :
 > - produit licite · pas de contrefaçon · description vraie (état, matière, origine)
 > - **zéro chiffre/avis/témoignage inventé**
 > - **zéro fausse urgence ni fausse rareté** (compteurs bidons, stocks mensongers = mensonge = interdit)
@@ -168,16 +168,19 @@ Ecom Brain/
 > 1. Un fichier lie **les autres fichiers de son propre cerveau** — librement.
 > 2. Il lie **le hub de son cerveau** (`00_Cerveau <NOM>.md`).
 > 3. Le hub d'un cerveau est **le seul** autorisé à lier `[[00_CERVEAU_MERE/00_Orchestrateur]]`.
-> 4. **Jamais** de wikilink vers `📖 PLAYBOOK`, `🗂️ DASHBOARD`, `CLAUDE.md`, `🚀 START HERE`, ni vers un fichier d'un autre cerveau. On les cite en **texte simple** : « voir le PLAYBOOK étape 7 », pas `[[📖 PLAYBOOK]]`.
+> 4. **Jamais** de wikilink vers `📖 PLAYBOOK`, `🗂️ DASHBOARD`, `CLAUDE.md`, `🚀 START HERE`, ni vers un fichier d'un autre cerveau. On les cite en **texte simple**, chemin complet en code inline : « voir `📖 PLAYBOOK` étape 7 », pas `[[📖 PLAYBOOK]]`.
 > 5. Exception unique : le **BRIEF NICHE**, artefact partagé, reste liable depuis n'importe quel cerveau.
+> 6. **La règle vaut dans les deux sens.** Le graph d'Obsidian n'est pas orienté : un index qui pointe 15 fichiers de cerveaux recoud 15 lobes, exactement comme 15 liens entrants. Les fichiers racine et `_Systeme/` ne lient donc **que des hubs** — les 6 cerveaux, `wiki/index`, `wiki/_SCHEMA` — plus les autres fichiers racine. Le reste se cite en chemin.
 >
-> Mesure : `python3 _Scripts/graph_audit.py`. Un lien navigationnel de plus = un lobe de moins.
+> Les hubs portent des `aliases` (`CREATION`, `Cerveau 02`, `Wiki`…) : `[[CREATION]]` suffit, et un alias ne crée aucune arête.
+>
+> Mesure : `python3 _Scripts/graph_audit.py` · Application : `python3 _Scripts/delink.py --dry-run` puis sans le flag. Un lien navigationnel de plus = un lobe de moins.
 
 ---
 
 ## 🛒 Invariants Shopify
 
-Ces quatre-là valent sur **tous** les stores, à toutes les étapes. Le reste de la manœuvre MCP (outils dédiés puis GraphQL, création du store, thème, analytics) vit dans [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] et se lit au moment du build.
+Ces quatre-là valent sur **tous** les stores, à toutes les étapes. Le reste de la manœuvre MCP (outils dédiés puis GraphQL, création du store, thème, analytics) vit dans `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)` et se lit au moment du build.
 
 - **Une niche = un store.** `switch-shop` puis `get-shop-info` **avant toute écriture** — le mapping niche ↔ store vit dans `🗂️ DASHBOARD.md`, nulle part ailleurs.
 - **Mode brouillon par défaut.** Produits en `DRAFT`, store sous mot de passe. Le passage en `ACTIVE` se fait à l'étape 8, après SHIP GATE 5/5 et GO de Raji.
@@ -186,6 +189,6 @@ Ces quatre-là valent sur **tous** les stores, à toutes les étapes. Le reste d
 
 ## 🧰 Skills & MCP
 
-Chaque cerveau **orchestre des skills existants** au lieu de réinventer. La répartition complète vit dans [[_Systeme/Skills — carte d'intégration]], et chaque hub de cerveau liste les siens — les consulter là, pas ici.
+Chaque cerveau **orchestre des skills existants** au lieu de réinventer. La répartition complète vit dans `_Systeme/Skills — carte d'intégration`, et chaque hub de cerveau liste les siens — les consulter là, pas ici.
 
 Constante quel que soit le skill : images produit via `mcp nanobanana`, **règles halal appliquées** (zéro visage d'homme visible, aucune femme).

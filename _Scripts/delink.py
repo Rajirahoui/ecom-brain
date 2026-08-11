@@ -2,19 +2,25 @@
 """Applique la discipline de liens de CLAUDE.md : degrade en texte simple tout
 wikilink qui la viole.
 
-Le graph Obsidian ne forme des amas que si les liens restent dans leur cerveau.
+Le graph Obsidian ne forme des amas que si les liens restent dans leur lobe.
 Ce script ne supprime aucune information : il retire les doubles crochets et
-garde le libelle lisible. `[[03_.../design]]` devient `design`, et
-`[[X|libelle]]` devient `libelle`.
+garde le chemin complet en code inline. `[[03_.../design]]` devient
+`` `03_.../design` ``, et `[[X|libelle]]` devient `libelle`.
+
+Un lien SORTANT colle exactement autant qu'un lien entrant : le graph d'Obsidian
+n'est pas oriente. C'est pour ca que la regle vaut aussi pour les index (fichiers
+racine, _Systeme), qui pointaient l'interieur des cerveaux et recousaient tout.
 
 Topologie visee (celle de la capture de reference) :
     orchestrateur  <->  les 5 hubs de cerveaux        (etoile centrale)
     chaque hub     <->  les fichiers de son cerveau   (un pissenlit par cerveau)
+    wiki/index     <->  les pages du wiki             (un pissenlit de plus)
 
 Autorise :
-  1. lier un fichier du meme cerveau
+  1. lier un fichier du meme lobe
   2. lier le BRIEF NICHE (seul artefact partage, cf CLAUDE.md regle 5)
   3. pour un HUB seulement : lier l'orchestrateur et les autres hubs
+  4. pour un fichier racine ou _Systeme : lier un hub ou un autre fichier racine
 
   python3 _Scripts/delink.py --dry-run   # voir sans rien changer
   python3 _Scripts/delink.py             # appliquer
@@ -26,14 +32,32 @@ import re
 from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
-EXCLUDE = {".git", ".obsidian", ".venv-brain", "node_modules", ".trash", ".claude", "archi"}
+# meme filtre que graph_audit.py : Obsidian ignore tout dossier commencant par un point
+EXCLUDE = {"node_modules", "archi"}
 
 ARTEFACT = "02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template).md"
 ORCHESTRATEUR = "00_CERVEAU_MERE/00_Orchestrateur.md"
+# le wiki a deux portes d'entree : le catalogue et le schema. CLAUDE.md route vers
+# _SCHEMA des qu'on entre en mode INTELLIGENCE — le rendre non cliquable casserait le routage.
+WIKI_HUBS = {"wiki/index.md", "wiki/_SCHEMA.md"}
+
+# fichiers de navigation : ils indexent le vault entier, donc ils le recousent.
+# Un lien sortant colle exactement autant qu'un lien entrant — le graph d'Obsidian
+# n'a pas de sens. Ils ne gardent que les hubs.
+NAVIGATION = {
+    "CLAUDE.md", "📖 PLAYBOOK.md", "🗂️ DASHBOARD.md",
+    "🚀 START HERE.md", "📜 Journal sessions.md",
+}
+# outillage transverse : meme probleme, meme traitement
+OUTILLAGE = {"_Systeme"}
 
 # capture : 1=prefixe ![[ ou [[ , 2=cible , 3=ancre eventuelle , 4=alias eventuel
 # le pipe s'ecrit \| dans un tableau markdown : l'antislash appartient au separateur.
 LINK = re.compile(r"(!?\[\[)([^\[\]|#^\\]+)((?:[#^][^\[\]|\\]*)?)(?:\\?\|([^\[\]]*))?\]\]")
+
+# un wikilink entre backticks est deja une citation, pas un lien : Obsidian ne le
+# resout pas et le degrader une seconde fois mangerait l'exemple ecrit dans CLAUDE.md.
+CODE = re.compile(r"```.*?```|~~~.*?~~~|`[^`\n]*`", re.S)
 
 
 def lobe(path):
@@ -46,7 +70,8 @@ def is_cerveau(l):
 
 def is_hub(path):
     name = path.split("/")[-1]
-    return path == ORCHESTRATEUR or name.startswith("00_Cerveau ")
+    return (path == ORCHESTRATEUR or path in WIKI_HUBS
+            or name.startswith("00_Cerveau "))
 
 
 def main():
@@ -54,8 +79,11 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    files = [p for p in VAULT.rglob("*.md")
-             if not any(part in EXCLUDE for part in p.parts)]
+    def visible(p):
+        rel = p.relative_to(VAULT)
+        return not any(part.startswith(".") or part in EXCLUDE for part in rel.parts)
+
+    files = [p for p in VAULT.rglob("*.md") if visible(p)]
     by_rel = {p.relative_to(VAULT).as_posix()[:-3]: p.relative_to(VAULT).as_posix()
               for p in files}
     by_base = collections.defaultdict(list)
@@ -72,31 +100,44 @@ def main():
 
     def allowed(src, dst):
         ls, ld = lobe(src), lobe(dst)
-        if not is_cerveau(ls):
-            return True                      # la regle ne contraint que les cerveaux
         if ls == ld:
-            return True                      # meme cerveau : libre
+            return True                      # meme lobe : libre, c'est ce qui fait le pissenlit
         if dst == ARTEFACT:
-            return True                      # artefact partage
-        if is_hub(src) and (dst == ORCHESTRATEUR or is_hub(dst)):
-            return True                      # etoile centrale hub <-> hub
-        return False
+            return True                      # artefact partage (CLAUDE.md regle 5)
+
+        if is_cerveau(ls):
+            if is_hub(src) and is_hub(dst):
+                return True                  # etoile centrale hub <-> hub
+            return False
+
+        if ls == "RACINE" or ls in OUTILLAGE:
+            # un index qui pointe 15 fichiers de cerveaux recoud 15 lobes.
+            # il ne garde que les hubs et les autres fichiers de navigation.
+            return is_hub(dst) or dst in NAVIGATION
+
+        return True                          # wiki, raw, Niches : hors perimetre
 
     total = 0
     per_file = collections.Counter()
     for p in files:
         src = p.relative_to(VAULT).as_posix()
         text = p.read_text(encoding="utf-8")
+        spans = [(c.start(), c.end()) for c in CODE.finditer(text)]
         cuts = []
 
         def repl(m):
             prefix, target, anchor, alias = m.groups()
+            if any(a <= m.start() < b for a, b in spans):
+                return m.group(0)                      # deja cite en code inline
             if "<" in target or ">" in target or "YYYY" in target:
                 return m.group(0)                      # placeholder de gabarit
             dst = resolve(target)
             if dst is None or dst == src or allowed(src, dst):
                 return m.group(0)
-            label = alias if alias else target.split("/")[-1]
+            # Obsidian suit un wikilink au renommage, jamais un texte simple. On degrade
+            # donc vers le chemin COMPLET en code inline : la cible reste retrouvable au
+            # quick-switcher et au grep, et un `design` nu ne se perd pas dans la prose.
+            label = alias if alias else f"`{target}`"
             cuts.append((target, label))
             return label
 
