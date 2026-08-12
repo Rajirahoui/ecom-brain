@@ -142,6 +142,53 @@ Noter dans `variantes_ab` du BRIEF les hypothèses à tester à l'étape 9 (`mar
 
 Toujours `switch-shop` + `get-shop-info` avant d'écrire (multi-stores, CLAUDE.md).
 
+## 3 bis. Bundles et upsells — le répertoire
+
+Source : `wiki/sources/2026-08-12-guide-rayecom-free-debutant` §6.B et §6.D, label `asserted`. Le répertoire est utile ; sa justification déclarée — « rendre l'offre irrésistible », « le prospect doit avoir le sentiment de faire une excellente affaire » — demande une correction, voir l'encadré.
+
+### Offres en volume
+
+| Format | Mécanique | Où ça marche |
+|---|---|---|
+| 1 unité | prix de base, aucune remise | référence |
+| **1+1** | deux unités au prix d'une | le plus courant |
+| **2+2** | quatre unités, remise plus agressive | paniers moyens élevés |
+| **2+1 offert** | la troisième unité est offerte | « offert » déclenche une perception de gain plus forte qu'une remise équivalente |
+| **3+2 offert** | même logique, palier au-dessus | consommables, usage régulier |
+
+Les offres en volume ne fonctionnent que sur des produits **réellement** consommés en plusieurs exemplaires. Proposer 3 unités d'un objet dont personne n'a besoin en triple ne monte pas le panier, ça abîme la crédibilité de l'offre.
+
+### Offres avec cadeau
+
+| Format | Coût réel | Condition |
+|---|---|---|
+| cadeau physique complémentaire au-delà d'un montant | COGS du cadeau | il doit **servir** au produit principal |
+| **e-book** lié à la niche | quasi nul | il doit exister, être lisible et utile |
+| cadeau + e-book | — | — |
+
+> [!warning] « Valeur perçue » n'autorise pas « valeur affichée »
+> La source recommande l'e-book parce que son « coût de production est quasi nul, mais la valeur perçue élevée ». La valeur perçue est un effet légitime d'une bonne offre. Elle devient un mensonge dès qu'on **chiffre** cette valeur sans qu'elle ait été pratiquée : annoncer « e-book d'une valeur de 47 € » alors qu'il n'a jamais été vendu 47 € est un prix de référence fictif, veto de `00_CERVEAU_MERE/04_Conformité HALAL`. Un cadeau s'annonce **offert**, sans prix inventé.
+
+### Upsells post-achat
+
+Deux formats, au moment où la carte est déjà sortie :
+
+1. **Le même produit à prix réduit** — un clic, pas de ressaisie. Efficace sur les consommables.
+2. **Le produit complémentaire** — il améliore le résultat du produit principal. L'argument s'écrit tout seul.
+
+**Règle d'or de la source, à garder telle quelle** : la proposition doit sembler logique et **dans l'intérêt du client**. Un upsell forcé ou sans lien crée de la méfiance et génère des remboursements — il coûte plus qu'il ne rapporte.
+
+**Trouver les produits complémentaires** : la section « fréquemment achetés ensemble » d'une marketplace révèle ce que le persona achète réellement autour du produit (source §8) `asserted`. C'est un signal d'usage réel, pas une supposition — il alimente aussi le § 1 du BRIEF.
+
+### Ce que ces formats changent au calcul
+
+Un catalogue à plusieurs bundles **n'a pas un seul seuil de rentabilité**. Le COGS et le prix moyens deviennent des **moyennes pondérées** par la répartition réelle des ventes. Deux cerveaux s'en servent et doivent utiliser la même pondération :
+
+- média — `05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets` § 2 bis ;
+- CRO — `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/CRO_Panier_et_AB_Tests` § 2.
+
+Une offre conçue ici sans transmettre sa structure de bundles rend les deux calculs faux en aval.
+
 ## 4. Skills
 
 | Skill / outil (nom exact) | Quand |

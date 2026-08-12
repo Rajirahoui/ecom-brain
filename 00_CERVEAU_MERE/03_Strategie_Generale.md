@@ -36,6 +36,35 @@ Aucun chiffre n'est repris d'un modèle extérieur : les seuils descendent des m
 > [!warning] Objectif non mesurable = objectif absent
 > « Augmenter les ventes », « percer sur une niche » ne sont pas des objectifs. Un objectif porte un chiffre, une date et une source de mesure identifiée (admin Shopify, analytics, relevé bancaire).
 
+### 1 bis. Plancher de trésorerie — pourquoi sous-capitalisé signifie perdu d'avance
+
+Point structurant venu d'une source externe (`wiki/sources/2026-08-12-guide-rayecom-free-debutant` §1.B) `asserted`, à confronter aux chiffres réels de Raji avant d'être adopté.
+
+**Le mécanisme, lui, n'est pas discutable : on avance avant d'encaisser.** Publicité, produit et livraison sortent de la trésorerie avant le premier euro entrant, et le décalage va de quelques jours à plusieurs semaines selon le processeur de paiement (voir `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Compte_Shopify_et_Paiements` §4).
+
+| Trésorerie disponible | Ce que la source dit possible |
+|---|---|
+| **< 3 000 €** | ne pas lancer d'acquisition payante. Économiser d'abord |
+| **3 000 – 5 000 €** | tests sérieux, premiers produits rentables visés |
+| **5 000 – 15 000 €** | itérer et scaler sans contrainte de trésorerie |
+| **> 15 000 €** | plusieurs marchés simultanés |
+
+> [!important] L'argument qui compte n'est pas le seuil, c'est la qualité de décision
+> Un lancement sous-capitalisé échoue rarement parce que la méthode est mauvaise. Il échoue parce qu'on n'a **pas les moyens d'aller au bout des tests**, et parce que le stress biaise l'arbitrage : on coupe un produit qui n'avait pas encore de données, on prolonge un produit qu'on aurait dû tuer. Le budget n'achète pas des ventes, il achète **le droit de décider froidement** — ce que `05_SHIP GATE` et les critères d'arrêt §4 supposent.
+
+**À trancher par Raji** : le plancher réel, et le **plafond ferme de test par niche** du tableau §1. Ces deux chiffres commandent tout le reste — sans eux, aucun critère d'arrêt n'est opposable.
+
+### 1 ter. Modèle de croissance — dupliquer plutôt que diversifier
+
+Toujours `asserted`, même source (§1.C) :
+
+- **La niche se dessine à partir du produit gagnant**, pas l'inverse. On identifie d'abord un produit à traction, puis on construit l'identité et le catalogue autour. C'est cohérent avec l'ordre du pipeline : validation produit (étapes 0-1) **avant** marque et persona (étape 2).
+- **Un seul produit ne tient pas.** « Un produit qui scale à 10 000 €/jour peut s'essouffler en quelques semaines » — aucun produit ne dure indéfiniment.
+- **La stabilité vient de la duplication, pas de la diversification** : un modèle validé sur un marché se rejoue sur des marchés voisins, mêmes créas adaptées, même produit, même structure.
+
+> [!warning] Ce que la duplication implique ici, et que la source ne dit pas
+> Chaque marché supplémentaire ajoute une entité de conformité complète : TVA du pays, traduction **intégrale** des pages légales, délai réellement tenable vers cette destination, SAV dans la langue. Dupliquer une boutique n'est pas dupliquer un fichier. Le plafond de niches en parallèle du §3 doit intégrer ce coût, sinon la duplication produit des stores non conformes plus vite qu'elle ne produit du chiffre.
+
 ## 2. Marchés géographiques
 
 | Marché | Statut | Langue du store | Devise | TVA appliquée | Transporteur / délai | Contraintes spécifiques |

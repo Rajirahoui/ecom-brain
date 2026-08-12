@@ -58,6 +58,42 @@ Rien ne peut être décidé sans un plafond d'acquisition. Ce plafond ne vient p
 
 Règle de prudence : **à J0, on pilote sur la première commande.** Justifier un CPA élevé par une valeur vie client qu'on n'a jamais observée revient à financer une perte avec un espoir.
 
+### 2 bis. Plusieurs bundles = un seul ROAS d'équilibre, pondéré
+
+Le calcul ci-dessus suppose **un** panier. Dès qu'une offre propose plusieurs bundles (1×, 2×, 3×), chacun a son coût produit, son prix de vente et donc son ROAS d'équilibre propre. Piloter sur le seul bundle d'entrée est l'erreur la plus fréquente et elle fausse toutes les décisions de coupe (source: `wiki/sources/2026-08-12-guide-rayecom-free-debutant`) `asserted`.
+
+**Ce qu'on calcule : un COGS moyen pondéré et un prix moyen pondéré**, par la répartition des ventes entre bundles.
+
+| Phase | D'où vient la répartition | Fiabilité |
+|---|---|---|
+| **Testing (aucune donnée)** | estimation assumée. Répartition de départ citée par la source : **30 % petit / 50 % milieu / 20 % grand** | grossière — elle sert à ne pas partir au hasard, pas à décider |
+| **Après ≥ 50 ventes** | répartition **réelle** lue dans l'admin Shopify | c'est celle-là qui commande |
+
+Exemple de la source, à recalculer sur ses propres chiffres (source: `wiki/sources/2026-08-12-guide-rayecom-free-debutant`) `asserted` :
+
+| Bundle | COGS | Prix de vente | Part estimée |
+|---|---|---|---|
+| 1× | 10 € | 45 € | 30 % |
+| 2× | 18 € | 75 € | 50 % |
+| 3× | 25 € | 99 € | 20 % |
+
+→ COGS moyen pondéré = (10 × 0,30) + (18 × 0,50) + (25 × 0,20) = **17 €**
+→ Prix moyen pondéré = (45 × 0,30) + (75 × 0,50) + (99 × 0,20) = **70,80 €**
+
+Ces deux moyennes remplacent le coût produit et le panier moyen dans la chaîne §2. Le reste du calcul est inchangé.
+
+**Cadence de recalibrage** — le ROAS d'équilibre n'est pas une constante :
+
+1. dès **50 ventes**, on recalcule sur la répartition réelle ;
+2. puis **toutes les deux semaines** ;
+3. et **à chaque changement d'offre** — nouveau bundle, nouveau prix, nouveau coût fournisseur.
+
+> [!warning] Pourquoi ça change les décisions, pas seulement les chiffres
+> Si la répartition réelle se déplace vers le grand bundle, le COGS moyen baisse et le seuil d'équilibre avec lui : on peut être **déjà rentable sans le savoir** et couper une campagne qui marchait. L'inverse est vrai aussi. Un seuil calculé une fois au lancement et jamais revu produit des décisions fausses avec une précision trompeuse.
+
+> [!caution] Statut de ces chiffres
+> 30/50/20, les 50 ventes, la quinzaine : recommandations d'un vendeur de formation, jamais des mesures publiées. Le mécanisme (pondérer, puis recalibrer sur du réel) est solide ; les valeurs sont des points de départ.
+
 ## 3. Budget de test par créa
 
 **Question à laquelle ce budget répond** : combien faut-il avoir dépensé pour que l'absence de vente signifie « cette créa ne vend pas » plutôt que « il ne s'est encore rien passé » ?

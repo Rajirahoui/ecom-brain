@@ -15,6 +15,8 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+- [[wiki/sources/2026-08-12-guide-rayecom-free-debutant|Guide RayEcom FREE (Rayane, @kuponktur)]] — pipeline ecom complet en 8 sections, oriente dropshipping + Meta. **Lead magnet** d'un programme payant : tous les seuils sont commerciaux. Apport reel = ROAS BE **pondere par bundle** + funnel TOFU/MOFU/BOFU + structure de native. **4 recommandations interdites par le gate** (FOMO systematique, prix barre, contournement de la detection Meta, faux temoignage) : consignees, refusees.
+- [[wiki/sources/2026-08-12-shopify-dev-liquid-reference|Liquid reference (shopify.dev)]] — doc officielle. Liquid vit dans 4 contextes hors themes (e-mails, Flow, order printer, packing slip) **non couverts par la reference**. Outillage : Theme Check (linter), Shopify CLI (+ REPL). Page vivante, consultee le 2026-08-12 : a reverifier avant tout usage engageant.
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites|Google Ads 2025 (Yass Fox)]] — Google Ads/Shopping de A a Z pour Shopify (52 min) : Merchant Center et delais decomposes, flux produit et titre SEO, Shopping Standard avant Performance Max, regle de coupe a ~1,5x le prix de vente, isolement des gagnants. Seuils de volume de recherche `asserted` par un vendeur de formation.
 
 _Backlog : ~/Documents/E-Commerce/ via raw/_
@@ -30,6 +32,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[Liquid]] — Liquid · cerveaux : TECHNIQUE
 - [[Validation de niche]] — Validation de niche · cerveaux : NICHE, INTENTION
 - [[Phase d'apprentissage]] — Phase d'apprentissage · cerveaux : INTENTION, META
 - [[Shopping Standard vs Performance Max]] — Shopping Standard vs Performance Max · cerveaux : INTENTION, META

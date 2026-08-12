@@ -20,7 +20,7 @@ Le wiki suit le **e-commerce D2C**, Shopify en sujet principal. Axes : niches et
 
 ## Trois couches
 
-1. **`raw/`** — sources (articles, PDF, transcripts, screenshots, data, exports analytics). **Immuable.** Lecture seule. Images dans `raw/assets/`, transcrits vidéo dans `raw/transcripts/` (produits par `_Scripts/transcribe.sh`, jamais édités à la main).
+1. **`raw/`** — sources (articles, PDF, transcripts, screenshots, data, exports analytics). **Immuable.** Lecture seule. Images dans `raw/assets/`, transcrits vidéo dans `raw/transcripts/` (produits par `_Scripts/transcribe.sh`, jamais édités à la main), pages web capturées dans `raw/web/` (markdown rendu — les pages en JavaScript ne se récupèrent pas par un fetch simple, il faut un moteur qui exécute la page).
 2. **`wiki/`** — pages markdown rédigées et maintenues par Claude.
 3. **`CLAUDE.md`** — constitution et routage.
 
@@ -61,8 +61,9 @@ sources: "[[wiki/sources/<slug>]]"
 
 Filenames kebab-case. Sources datées `YYYY-MM-DD-<slug>.md`. Wikilinks `[[slug]]` toujours ; liens orphelins OK (marquent une page à écrire).
 
-> [!warning] Transcript et page source portent le même nom
-> `raw/transcripts/<slug>.md` et `wiki/sources/<slug>.md` sont homonymes : un lien par nom seul est ambigu. Toute référence à l'un des deux s'écrit en **chemin complet** — `[[raw/transcripts/<slug>]]`, `[[wiki/sources/<slug>|Titre]]`.
+> [!warning] Source brute et page wiki portent le même nom — par construction
+> `raw/<couche>/<slug>.md` et `wiki/sources/<slug>.md` sont homonymes : un lien par nom seul est ambigu. Toute référence à l'un des deux s'écrit en **chemin complet** — `[[raw/transcripts/<slug>]]`, `[[raw/web/<slug>]]`, `[[wiki/sources/<slug>|Titre]]`.
+> C'est la **seule** homonymie tolérée du vault, et elle est voulue : elle rend visible qu'une page wiki a toujours une source brute derrière elle. `python3 _Scripts/graph_audit.py` la comptera comme collision — c'est normal, il doit y en avoir exactement autant que de pages `sources/`. Toute autre collision est un défaut.
 
 Une **claim n'est pas un type de page** : elle vit en ligne dans la section `## Claims` de sa source, jamais en fichier séparé (anti-sprawl).
 

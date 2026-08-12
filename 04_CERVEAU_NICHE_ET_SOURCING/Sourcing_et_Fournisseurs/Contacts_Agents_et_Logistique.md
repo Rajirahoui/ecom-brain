@@ -41,6 +41,27 @@ Méthode de fixation du délai affiché :
 4. Comparer à 30 jours. Au-dessus → **veto**, changement de fournisseur, de mode de transport, ou constitution de stock.
 5. Ré-mesurer à chaque envoi et corriger le délai affiché **à la hausse comme à la baisse**. Un délai affiché qui ne bouge jamais est un délai qu'on ne mesure plus.
 
+## A1 bis. Marketplace ou agent — le seuil de bascule
+
+Source : `wiki/sources/2026-08-12-guide-rayecom-free-debutant` §7, label `asserted`.
+
+| Volume | Interlocuteur accessible | Ce qu'on obtient |
+|---|---|---|
+| **0 à 10 commandes/jour** | agents spécialisés pour petits volumes. Les agents privés chinois ne s'intéressent pas encore au volume | expédition sérieuse, accompagnement de montée en charge |
+| **> 10 commandes/jour** | **agents privés** | négociation du COGS au volume · **stocks tampons en Chine** (délai réduit, jamais à court sur un produit qui scale) · packaging brandé · contrôle qualité renforcé à chaque expédition |
+
+La source recommande de **quitter les marketplaces grand public dès les premières ventes**. Le motif qui compte ici n'est pas le prix, c'est le **contrôle** : sans interlocuteur, on ne peut ni constater un délai, ni vérifier une matière, ni corriger un défaut — donc on ne peut rien **annoncer** honnêtement en boutique.
+
+> [!danger] La chaîne de défaillance, et pourquoi elle finit au paiement
+> Relation agent dégradée → délais qui explosent → litiges qui s'accumulent → **processeur de paiement bloqué. Du jour au lendemain.**
+>
+> C'est le rappel le plus utile de cette source : le sourcing n'est pas un poste de coût, c'est ce qui tient le cashflow. Un délai non tenu ne coûte pas un client mécontent, il coûte la capacité à encaisser — voir `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Compte_Shopify_et_Paiements` §4.
+
+Négociation au volume : la source annonce **15 à 30 % de réduction du COGS vers 200 commandes/jour** (`asserted`). À traiter comme un ordre de grandeur, jamais comme une marge à anticiper dans un calcul de rentabilité à J0.
+
+> [!important] Ce que la relation agent débloque et qui n'est pas qu'économique
+> Packaging brandé, contrôle qualité, stocks tampons : ce sont les trois conditions matérielles d'un délai **court et tenu**, donc d'une annonce honnête en boutique et d'un flux Merchant Center conforme. Le gate ne se satisfait pas d'un délai déclaré — il exige un délai **constaté**. Sans agent, il n'y a personne pour le garantir.
+
 ## A2. Qualifier un fournisseur avant de s'engager
 
 | Étape | Ce qu'on fait | Ce qu'on obtient | Ne pas passer à la suite si… |

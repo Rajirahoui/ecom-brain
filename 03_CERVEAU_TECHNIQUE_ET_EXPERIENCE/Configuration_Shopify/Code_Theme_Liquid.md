@@ -13,6 +13,9 @@ tags: [liquid, theme, shopify, sections, a11y, performance]
 > **Sortie** : sections / blocks / snippets versionnés, budget respecté, zéro string codée en dur.
 > **Hub du cerveau** : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/00_Cerveau TECHNIQUE]].
 
+> [!danger] Ce fichier couvre le **thème**. Liquid rend aussi tes e-mails.
+> Shopify utilise Liquid dans quatre contextes de plus, et sa propre documentation les exclut explicitement de la référence des thèmes. Le gate, lui, ne les exclut pas — voir §4bis. Un store peut être irréprochable sur ses pages et mentir dans son e-mail de confirmation.
+
 ---
 
 ## 1. Quand écrire du Liquid — l'échelle de décision
@@ -78,6 +81,32 @@ C'est la section qui justifie ce fichier. Les interdits du gate ne sont pas abst
 
 > [!danger] Le test du code
 > Avant de committer une section : **est-ce que ce que ce code affiche serait encore vrai si le client pouvait voir la base de données ?** Si non, c'est un mensonge, quelle que soit son élégance technique. On supprime, on ne déguise pas.
+
+## 4bis. Liquid hors du thème — le point aveugle du gate
+
+Source : `wiki/sources/2026-08-12-shopify-dev-liquid-reference`, label `cited`. Concept : `wiki/concepts/Liquid`.
+
+| Contexte | Ce qu'il rend | Couvert par la référence des thèmes ? |
+|---|---|---|
+| **Thème** | les pages du store | oui — c'est l'objet de ce fichier |
+| **Notification templates** | **e-mails transactionnels** : confirmation de commande, expédition, remboursement | **non** |
+| **Shopify Flow** | contenu dynamique des automatisations | **non** |
+| **Order printer templates** | documents de commande imprimés | **non** |
+| **Packing slip templates** | bons de livraison | **non** |
+
+La documentation officielle le dit mot pour mot : « **These variations aren't included in this reference.** » Maîtriser le Liquid de thème ne donne donc **aucune** garantie sur un e-mail transactionnel — objets différents, filtres différents, aucun `{% schema %}`, aucun `{% stylesheet %}`.
+
+> [!danger] Ce que ça change pour le gate
+> `00_CERVEAU_MERE/01_Constantes_Operateur` §2 exige la transparence dropshipping « en page produit, page livraison, FAQ **et email de confirmation** ». Cet e-mail est un *notification template*. Tant qu'on ne l'ouvre pas, la conformité s'arrête à la porte du checkout — le client découvre le fonctionnement réel après avoir payé, ce qui est exactement l'opacité que le gate interdit.
+
+**Conséquence opérationnelle** — quatre vérifications à faire dans les notification templates, pas seulement dans le thème :
+
+1. **Mention dropshipping / sur-commande** présente dans l'e-mail de confirmation.
+2. **Délai annoncé décomposé** (traitement + acheminement), identique au mot près à la page Livraison et au flux Merchant Center.
+3. **Zéro promesse ajoutée** par l'e-mail que le store ne fait pas — un « livraison express » de template par défaut est une promesse que personne n'a validée.
+4. **Aucune image interdite** dans les en-têtes d'e-mail : mêmes règles que partout, zéro visage d'homme, aucune femme.
+
+Les templates par défaut de Shopify sont rédigés pour un marchand qui expédie lui-même. Ils sont donc **faux par défaut** dans un modèle dropshipping : ils se relisent et se réécrivent, ils ne se laissent pas tels quels.
 
 ## 5. FR/EU dans le code
 
@@ -151,6 +180,21 @@ Réflexe : **HTML sémantique d'abord, ARIA seulement quand le natif ne suffit p
 | `shopify-plugin:shopify-liquid` | référence objets / filtres / tags officielle en cas de doute |
 | `ui-ux-pro-max:ui-ux-pro-max` | avant de coder : la forme du composant, pas son code |
 
+## 10bis. Outillage officiel — avant la relecture humaine
+
+Trois outils Shopify, cités par la doc officielle (source: `wiki/sources/2026-08-12-shopify-dev-liquid-reference`) `cited`. Ils s'utilisent dans cet ordre.
+
+| Outil | Ce qu'il fait | Quand |
+|---|---|---|
+| **Shopify CLI for Themes** — REPL | évalue une expression Liquid **sans déployer** | dès qu'on doute d'un filtre, d'un objet ou d'une chaîne de filtres |
+| **Shopify CLI for Themes** — `theme dev` | serveur local avec rechargement à chaud sur le vrai store | pendant l'écriture des sections |
+| **Theme Check** | linter en ligne de commande, aussi extension VS Code officielle | avant toute relecture humaine, et avant le gate |
+
+> [!important] Le linter passe avant l'humain
+> Ce que Theme Check attrape ne doit jamais consommer du temps de relecture : `include` déprécié, variable inexistante, traduction manquante, image sans dimension, JSON de schema invalide. La relecture humaine se réserve à ce qu'aucun outil ne voit — le §4, c'est-à-dire ce que le code **affirme au client**.
+
+Ordre complet : **REPL** (je doute) → **`theme dev`** (je construis) → **Theme Check** (je nettoie) → **relecture §4** (je vérifie que ça ne ment pas) → **SHIP GATE**.
+
 ## 11. Anti-patterns
 
 1. **Coder une section pour un besoin que le thème couvre déjà** — dette pure.
@@ -173,5 +217,7 @@ Réflexe : **HTML sémantique d'abord, ARIA seulement quand le natif ne suffit p
 - [ ] `{% stylesheet %}` / `{% javascript %}` par composant, aucun fichier fourre-tout, zéro dépendance externe.
 - [ ] Toutes les images via `image_url` + largeur, `lazy` sauf au-dessus de la ligne de flottaison.
 - [ ] Contraste 4.5:1, focus visible, `prefers-reduced-motion`, lien d'évitement, `<main>` unique.
+- [ ] **Theme Check passé, zéro avertissement non traité** — le linter avant la relecture humaine, jamais l'inverse.
 - [ ] **§4 relu ligne à ligne** : aucun compteur, stock, avis, prix barré ou délai qui ne soit adossé à un fait vérifiable.
+- [ ] **§4bis fait** : notification templates relus — mention dropshipping présente, délai décomposé identique au site, aucune promesse ajoutée par le template par défaut, aucune image interdite en en-tête.
 - [ ] Prix TTC, frais annoncés avant checkout, pages légales liées au footer.
