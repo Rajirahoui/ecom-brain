@@ -51,7 +51,8 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
 |---|---|---|
 | La méthode (le pipeline usine, l'ordre des étapes) | `📖 PLAYBOOK.md` | wiki |
 | L'expertise ET les recettes d'un cerveau (construire un persona, une offre, un design, une campagne…) | le dossier du **cerveau concerné** | PLAYBOOK/wiki |
-| Ce qui est vrai sur toutes les niches (identité, catalogue, stratégie, gates) | `00_CERVEAU_MERE/` | les cerveaux spécialisés |
+| Ce qui est vrai sur toutes les niches (entité juridique, refus, planchers, catalogue, stratégie, gates) | `00_CERVEAU_MERE/` | les cerveaux spécialisés |
+| L'identité d'**une** marque (nom, mission, valeurs, positionnement, voix, promesse) | `BRIEF NICHE` § 0, méthode dans `02_CERVEAU_CREATION_ET_CONVERSION/marque.md` | 00_CERVEAU_MERE |
 | Outillage qui ne sert aucun cerveau en particulier (carte skills, recettes wiki/vidéo) | `_Systeme/` | cerveaux |
 | Intelligence cumulative (personas construits, teardowns concurrents, offres gagnantes, swipe copy, fournisseurs, patterns CRO) | `wiki/` | les cerveaux |
 | Transcript brut d'une vidéo (mot à mot, horodaté) | `raw/transcripts/` — immuable | wiki (n'y va que la synthèse citée) |
@@ -66,12 +67,17 @@ Test : *"quand est-ce que je fais ça ?"* → PLAYBOOK. *"comment je fais ça ?"
 
 ## 🧠 LE BRIEF NICHE — artefact racine (la colonne vertébrale)
 
-**Règle n°1 du système :** le persona n'est pas un cerveau pair, c'est la racine. `02_CERVEAU_CREATION_ET_CONVERSION/persona.md` **produit** le BRIEF NICHE ; tous les autres cerveaux le **consomment**. Aucun cerveau ne réinvente le persona dans son coin. Le BRIEF est le **seul** artefact liable d'un cerveau à l'autre.
+**Règle n°1 du système :** le BRIEF n'est pas un livrable parmi d'autres, c'est la racine. Il est produit dans le cerveau CRÉATION — `marque.md` écrit le §0, `persona.md` les §1-3 et §5-8, `offres.md` le §4 — et tous les autres cerveaux le **consomment**. Aucun cerveau ne réinvente la marque ou le persona dans son coin. Le BRIEF est le **seul** artefact liable d'un cerveau à l'autre.
+
+> [!important] Une niche = une marque = un store
+> Modèle acté le 2026-08-11. L'identité de marque (nom, mission, valeurs, positionnement, voix, promesse) se construit **par niche** et vit dans le BRIEF §0. Le Cerveau Mère ne garde que la couche opérateur : entité juridique, refus non négociables, planchers de service. Un élément qui ne serait pas vrai sur *tous* les stores n'a rien à y faire.
 
 Schéma (template complet : [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]]) :
 
 ```yaml
 niche / produit
+marque:         nom + domaine, mission (étroite), valeurs (5 max, 3 viennent du gate),
+                positionnement + anti-positionnement, voix, promesse (délai DÉCOMPOSÉ)
 persona:        démo, psycho, journée type, douleurs, désirs, objections, vocabulaire exact, où il traîne
 awareness:      niveau de conscience (Schwartz) + sophistication du marché
 angle:          le gros mécanisme (big idea marketing)
@@ -128,7 +134,7 @@ Ecom Brain/
 │
 ├── 00_CERVEAU_MERE/         ← CONTEXTE GLOBAL : ce qui est vrai sur TOUTES les niches
 │   ├── 00_Orchestrateur.md      ← CHEF — route, arbitre, tient le fil (ne produit rien)
-│   ├── 01_Identite_Marque.md    ← mission, valeurs, tonalité, ce qui ne change jamais
+│   ├── 01_Constantes_Operateur.md ← entité juridique, refus, planchers — ce qui ne change JAMAIS
 │   ├── 02_Catalogue_Produits.md ← catalogue consolidé toutes niches
 │   ├── 03_Strategie_Generale.md ← objectifs, marchés, critères d'arrêt d'une niche
 │   ├── 04_Conformité HALAL.md   ← VETO ABSOLU (transverse)
@@ -167,7 +173,7 @@ Ecom Brain/
 > [!important] Un fichier lie son cerveau, pas le vault entier
 > 1. Un fichier lie **les autres fichiers de son propre cerveau** — librement.
 > 2. Il lie **le hub de son cerveau** (`00_Cerveau <NOM>.md`).
-> 3. Le hub d'un cerveau est **le seul** autorisé à lier `[[00_CERVEAU_MERE/00_Orchestrateur]]`.
+> 3. Le hub d'un cerveau est **le seul** autorisé à franchir son lobe. Il lie `[[00_CERVEAU_MERE/00_Orchestrateur]]` (le rayon) **et les hubs voisins dans le pipeline** (l'anneau de relais) : `04 → 02 → 03 → 01 → 05 → wiki/index → 04`. Ce cycle est réel — la boucle de feedback referme le wiki sur la niche suivante. Rayons + anneau = une roue, pas une étoile : sans l'anneau, chaque lobe pend au bout d'un seul ressort et part à la dérive dans le graph.
 > 4. **Jamais** de wikilink vers `📖 PLAYBOOK`, `🗂️ DASHBOARD`, `CLAUDE.md`, `🚀 START HERE`, ni vers un fichier d'un autre cerveau. On les cite en **texte simple**, chemin complet en code inline : « voir `📖 PLAYBOOK` étape 7 », pas `[[📖 PLAYBOOK]]`.
 > 5. Exception unique : le **BRIEF NICHE**, artefact partagé, reste liable depuis n'importe quel cerveau.
 > 6. **La règle vaut dans les deux sens.** Le graph d'Obsidian n'est pas orienté : un index qui pointe 15 fichiers de cerveaux recoud 15 lobes, exactement comme 15 liens entrants. Les fichiers racine et `_Systeme/` ne lient donc **que des hubs** — les 6 cerveaux, `wiki/index`, `wiki/_SCHEMA` — plus les autres fichiers racine. Le reste se cite en chemin.

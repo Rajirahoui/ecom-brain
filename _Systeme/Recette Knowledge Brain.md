@@ -10,6 +10,8 @@ tags: [ecom, intelligence, wiki, knowledge-graph, recette]
 > Couche 1 ([[_Systeme/Recette transcription vidéo]]) : vidéo → transcript → page source avec claims. Couche 2 (ici) : claims → concepts/entités durables, résolus contre l'existant, reliés entre eux, tracés jusqu'à la source.
 > Une nouvelle vidéo doit **enrichir le Brain existant**, pas juste ajouter une note de plus. C'est la règle directrice de toute cette recette.
 
+> **Hub outillage** : [[_Systeme/00_Outillage]].
+
 ```
 wiki/sources/<slug>.md  (## Claims, écrit par /ingest-video)
         ↓  /concept-extract <slug>

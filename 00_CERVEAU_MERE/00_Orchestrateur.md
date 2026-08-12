@@ -48,17 +48,19 @@ Tout le reste est **lié, pas recopié** : routing modes → CLAUDE.md · étape
 | Intention / signal de Raji | Étape | Mode | Cerveau pilote | Gate à poser |
 |---|---|---|---|---|
 | « nouvelle niche », « on lance X » | 0-1 | OPÉ | orchestrateur (anti-doublon 🗂️ DASHBOARD) puis persona | — |
-| « construis le persona », « c'est qui le client » | 2 | OPÉ | persona → produit le BRIEF | HALAL amont (angle/preuve vrais) |
+| « le nom », « la marque », « le positionnement », « le ton » | 2a | OPÉ | marque → BRIEF § 0 (une marque par niche) | HALAL (aucune promesse dans le nom) |
+| « construis le persona », « c'est qui le client » | 2b | OPÉ | persona → BRIEF § 1-3, 5-8 | HALAL amont (angle/preuve vrais) |
 | « le prix », « l'offre », « la garantie » | 3 | OPÉ | offres | HALAL (urgence réelle) |
 | « le design », « le blueprint », « les sections » | 4 | OPÉ | design | CRO + Brand (intégrés) |
 | « écris la copy », « le hero », « la FAQ » | 5 | OPÉ | copy | HALAL (zéro claim inventé) |
 | « build le store », « crée les produits » | 6 | OPÉ | Recette build Shopify (MCP) | tous (DRAFT) |
-| « le SEO », « les meta », « le schema » | 7 | OPÉ | passe SEO (carte §4) | SEO |
+| « le SEO », « les meta », « le schema » | 7a | OPÉ | passe SEO (carte §4) | SEO |
+| « Merchant Center », « le flux produit », « GMC », « produits refusés » | 7b | OPÉ | Merchant Center et flux produit | HALAL (délai décomposé et constaté) |
 | « on peut publier ? », « SHIP GATE » | 8 | OPÉ | [[00_CERVEAU_MERE/05_SHIP GATE]] | **les 5, ordre strict** |
 | « le lancement », « les ads », « le plan 30j » | 9 | OPÉ | marketing | HALAL images |
 | « ça a converti ? », « les analytics » | 10 | OPÉ→INTEL | marketing → ingest wiki | — |
 | « où en sommes-nous » | — | OPÉ | orchestrateur → 🗂️ DASHBOARD § Prochaine action | — |
-| « ingest », « query », « lint », dépôt dans `raw/` | — | INTEL | flux wiki CLAUDE.md § Intelligence | — |
+| « ingest », « query », « lint », dépôt dans `raw/` | — | INTEL | [[wiki/index]] (catalogue) puis [[wiki/_SCHEMA]] (règles du mode) | — |
 
 > [!tip] Demande transversale
 > Une demande qui touche plusieurs cerveaux (ex. « refais la page produit ») se décompose : l'orchestrateur ordonne persona (source) → offres → design → copy, chacun citant le champ du BRIEF. Jamais un cerveau aval qui réinvente l'amont.

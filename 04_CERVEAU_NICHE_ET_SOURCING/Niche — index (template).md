@@ -17,7 +17,7 @@ tags: [ecom, niche]
 # 🎯 <nom de la niche>
 
 > [!abstract] Record card — source de l'état
-> Le **frontmatter ci-dessus est la source unique** de l'état de cette niche. La Base [[Niches/Niches.base|Niches.base]] (et donc [[🗂️ DASHBOARD]]) l'affiche automatiquement. **On change l'état ici, pas dans une table.**
+> Le **frontmatter ci-dessus est la source unique** de l'état de cette niche. La Base [[Niches/Niches.base|Niches.base]] (et donc `🗂️ DASHBOARD`) l'affiche automatiquement. **On change l'état ici, pas dans une table.**
 
 > [!warning] À chaque étape franchie
 > Mettre à jour `statut` + `etape_suivante` + `updated` dans le frontmatter. Statuts valides :
@@ -33,4 +33,4 @@ tags: [ecom, niche]
 
 ## Notes de session
 
-- <YYYY-MM-DD> — niche ouverte (anti-doublon OK, cf [[🗂️ DASHBOARD]]).
+- <YYYY-MM-DD> — niche ouverte (anti-doublon OK, cf `🗂️ DASHBOARD`).

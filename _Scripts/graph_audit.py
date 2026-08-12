@@ -57,6 +57,19 @@ def is_cerveau(lobe):
     return len(lobe) > 2 and lobe[:2].isdigit() and "CERVEAU" in lobe
 
 
+def is_hub(path):
+    """Les hubs sont les seuls points de franchissement autorises entre lobes.
+
+    Ils forment l'anneau de relais du pipeline (04 -> 02 -> 03 -> 01 -> 05 -> wiki -> 04)
+    en plus des rayons vers l'orchestrateur. Sans cette exception, l'audit contredirait
+    delink.py, qui l'autorise depuis toujours.
+    """
+    name = path.split("/")[-1]
+    return (path == ORCHESTRATEUR
+            or path in ("wiki/index.md", "wiki/_SCHEMA.md")
+            or name.startswith("00_Cerveau "))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--strict", action="store_true")
@@ -153,6 +166,8 @@ def main():
                 violations.append((src, dst, "lien navigationnel"))
             elif dst == ARTEFACT or dst == ORCHESTRATEUR:
                 pass                                  # exceptions prevues
+            elif is_hub(src) and is_hub(dst):
+                pass                                  # anneau de relais hub <-> hub
             elif ls != ld and is_cerveau(ld):
                 violations.append((src, dst, "lien vers un autre cerveau"))
 

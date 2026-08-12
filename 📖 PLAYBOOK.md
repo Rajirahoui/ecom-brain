@@ -19,12 +19,13 @@ tags: [ecom, playbook]
 ────────────────────────────────────────────────────────────────────────────
 0 anti-doublon          → niche pas déjà en usine      [04 NICHE]
 1 intake + validation   → GO/NO-GO + Niches/<niche>/   [04 NICHE]  grille par canal : Meta ≠ Google
-2 persona (RACINE)      → BRIEF NICHE rempli           [02 CRÉATION] persona
+2a marque               → BRIEF § 0 (une marque/niche) [02 CRÉATION] marque
+2b persona (RACINE)     → BRIEF § 1-3, 5-8 rempli      [02 CRÉATION] persona
 3 offre                 → section offre du BRIEF       [02 CRÉATION] offres
 4 blueprint design      → Blueprint store              [03 TECHNIQUE] design
 5 copy                  → tous les textes              [02 CRÉATION] copy
 6 build Shopify (MCP)   → store DRAFT complet          [03 TECHNIQUE] Recette build Shopify (MCP)
-7 passe SEO + GEO       → on-page, schema, citabilité  [01 INTENTION]
+7 passe SEO + GEO + GMC → on-page, schema, flux approuvé [01 INTENTION]
 8 SHIP GATE             → GO / NO-GO                   [00 MÈRE] HALAL veto → Brand → CRO → SEO → Perf
 9 lancement             → plan acquisition actif       [05 META] payant · [01 INTENTION] organique/Google
 10 feedback loop        → data réelle → wiki           [mode INTELLIGENCE]
@@ -47,11 +48,21 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 - Interroger le wiki : « qu'est-ce qu'on sait déjà sur cette niche / ce persona / ces concurrents ? » (`query`). Tout acquis antérieur = avance gratuite.
 - **Sortie :** dossier niche créé, connaissances existantes chargées.
 
-## Étape 2 — Persona → BRIEF NICHE (la racine)
+## Étape 2 — Marque + Persona → BRIEF NICHE (la racine)
+
+### 2a — Marque (avant le persona, jamais après)
+
+- Cerveau : `02_CERVEAU_CREATION_ET_CONVERSION/marque`. **Une niche = une marque = un store.**
+- Remplir le **BRIEF § 0** : nom + domaine (vérifier disponibilité et antériorité INPI/EUIPO), mission étroite, valeurs (5 max — les 3 premières descendent du gate et se recopient), positionnement + anti-positionnement, voix, promesse.
+- Ce qui **ne** se décide pas ici parce que c'est vrai de tous les stores — entité juridique, refus non négociables, planchers de service : `00_CERVEAU_MERE/01_Constantes_Operateur`.
+- **Sortie :** BRIEF § 0 complet. Critère : le positionnement échoue au test de substitution (remplacer le nom par celui d'un concurrent → la phrase devient fausse).
+
+### 2b — Persona (la racine d'artefact)
 
 - Cerveau : `02_CERVEAU_CREATION_ET_CONVERSION/persona`. C'est l'étape la plus importante du pipeline — tout le reste consomme son output.
 - Skills : `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `deep-research` (marché + vocabulaire réel) · `marketing-skills:competitor-profiling` · `keyword-research` (langage de recherche).
-- Remplir TOUTES les sections du BRIEF sauf `offre` (étape 3) : persona, awareness/sophistication, angle, preuve, seo, direction_art.
+- Remplir le BRIEF **§ 1-3 et § 5-8** : persona, awareness/sophistication, angle, preuve, seo, direction_art. Le § 4 (offre) est l'étape 3.
+- La voix arrêtée en 2a se **dérive du persona** : les mots signature sortent du vocabulaire relevé sur le terrain, ils ne s'inventent pas. Si le persona contredit la voix, on revient au § 0 — c'est la seule boucle arrière tolérée.
 - **Sortie :** `Niches/<niche>/BRIEF NICHE.md` rempli. Critère : un inconnu pourrait écrire une pub crédible pour ce persona en lisant le BRIEF seul.
 
 ## Étape 3 — Offre
@@ -84,11 +95,21 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 - Images produit : `nanobanana` (gemini_generate_image / gemini_edit_image) — zéro visage d'homme, aucune femme, produit fidèle.
 - **Sortie :** store complet en brouillon (mot de passe activé), rien de live.
 
-## Étape 7 — Passe SEO
+## Étape 7 — Passe SEO + Merchant Center
+
+### 7a — SEO / GEO
 
 - Skills : `claude-seo:seo-ecommerce` (schema produit, shopping) · `claude-seo:seo-schema` · `meta-tags-optimizer` · `keyword-research` (validation) · `marketing-skills:ai-seo` (citations IA) · `claude-seo:seo-technical`.
 - Titres/meta/alt/schema JSON-LD sur chaque page. Maillage collections ↔ produits.
 - **Sortie :** checklist SEO du SHIP GATE pré-validée.
+
+### 7b — Merchant Center (si canal Google)
+
+- Méthode complète : `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit`.
+- **GMC n'est pas une étape d'ads, c'est une condition d'existence** : pages légales → compte vérifié → domaine revendiqué → flux synchronisé → produits approuvés. Chaque flèche est bloquante, et une suspension se lève en semaines.
+- Le piège dropshipping : **délai décomposé** (traitement + acheminement), identique au mot près entre la page Livraison, le paramétrage GMC et le champ `shipping` du flux. Le délai vient d'une **commande test reçue**, jamais du fournisseur.
+- Activer les **fiches gratuites** — le seul trafic Google qui ne coûte rien.
+- **Sortie :** produits approuvés, zéro refus non traité, liaison GMC ↔ Google Ads active.
 
 ## Étape 8 — SHIP GATE (GO / NO-GO)
 

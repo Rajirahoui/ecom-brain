@@ -7,16 +7,56 @@ tags: [ecom, template, brief]
 
 # 🧠 BRIEF NICHE — `<niche>`
 
-> Artefact racine du pipeline. Produit par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] (étapes 2-3 du 📖 PLAYBOOK), consommé par design, copy, offres, marketing.
+> Artefact racine du pipeline. § 0 produit par [[02_CERVEAU_CREATION_ET_CONVERSION/marque]], § 1-3 et 5-8 par [[02_CERVEAU_CREATION_ET_CONVERSION/persona]], § 4 par [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] (étapes 2-3 du PLAYBOOK). Consommé par design, copy, marketing.
 > Critère de complétude : un inconnu pourrait écrire une pub crédible pour ce persona en lisant ce document seul.
 > Copier dans `Niches/<niche>/BRIEF NICHE.md` et remplir. Chaque claim importée du wiki cite sa source `(wiki: [[slug]])`.
 
 ```yaml
 niche: 
 produit: 
+marque: 
+domaine: 
 statut_brief: en cours | validé
 date: 
 ```
+
+---
+
+## 0. Marque
+
+> Une niche = une marque = un store. Méthode et tests : [[02_CERVEAU_CREATION_ET_CONVERSION/marque]].
+> Ce qui n'est **pas** ici parce que c'est vrai de tous les stores — entité juridique, refus non négociables, planchers de service : `00_CERVEAU_MERE/01_Constantes_Operateur`.
+
+**Nom & domaine** — domaine vérifié libre, aucune antériorité INPI/EUIPO, aucune promesse dans le nom :
+
+**Mission** (une phrase : sujet + pour qui + résultat concret ; doit être *étroite*, propre à cette niche) :
+
+**Valeurs** — 5 maximum, les 3 premières descendent du gate et se recopient telles quelles :
+
+| Valeur | Ce qu'elle interdit concrètement | Où ça se voit sur le store |
+|---|---|---|
+| Vérité de l'information | avis / notes / témoignages inventés, specs embellies, superlatif non prouvé | fiches alignées sur les données fournisseur ; absence d'avis assumée sur un store neuf |
+| Refus de la pression fabriquée | compte à rebours qui se réinitialise, « plus que X en stock » non vérifié, prix barré fictif | aucun compteur artificiel ; promotions à date de fin réelle |
+| Transparence sur la transaction | masquer le dropshipping, annoncer un délai non tenable, dissimuler les frais | délai réel avant achat, mode de préparation expliqué en page livraison et FAQ |
+| `<valeur 4>` | `<ce qu'elle fait refuser>` | `<où ça se voit>` |
+| `<valeur 5>` | `<…>` | `<…>` |
+
+**Positionnement** — doit échouer au test de substitution (remplacer le nom par celui d'un concurrent : si la phrase reste vraie, il n'y a pas de positionnement) :
+
+| Pour qui | Catégorie revendiquée | Différence principale | Preuve de la différence | Anti-positionnement | Niveau de prix |
+|---|---|---|---|---|---|
+| `<…>` | `<…>` | `<…>` | `<fait vérifiable>` | `<ce qu'on n'est pas>` | `<entrée / milieu / premium>` |
+
+**Voix** — registre, tutoiement/vouvoiement, personne, humour, emoji, mots signature (tirés du vocabulaire exact du persona), mots bannis. Reportée ensuite dans la [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Charte_Editoriale]] de la niche :
+
+**Promesse** — sous les planchers opérateur (délai ≤ 30 j, rétractation 14 j, prix TTC) :
+
+| Promesse principale | Délai annoncé (décomposé : traitement + acheminement) | Retour | Garantie | Ce qui rend chaque ligne tenable |
+|---|---|---|---|---|
+| `<une phrase>` | `<X-Y j>` + `<Z-W j>` = `<total>` ouvrés | `<…>` | `<…>` | `<commande test / contrainte fournisseur>` |
+
+> [!danger] Le délai se **constate**, il ne se déclare pas
+> Dropshipping : tant qu'une commande test n'a pas été passée et reçue, le délai est inconnu. Un délai non vérifié bloque la fiche produit et le flux Merchant Center — qui exige en plus qu'il soit **décomposé et identique** entre le site et le flux.
 
 ---
 

@@ -88,37 +88,16 @@ Bonnes pratiques : listes de négatifs **partagées au niveau du compte** pour l
 
 ## 4. Flux produit Merchant Center
 
-Le flux est la pièce la plus fragile de tout le dispositif : une erreur de prix suspend la diffusion, une page légale manquante suspend le compte.
+> [!important] Traité en entier ailleurs : [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit]]
+> Merchant Center n'est pas un réglage de campagne mais une **condition d'existence** : sans compte approuvé, aucune campagne Shopping ne se crée. Le fichier dédié couvre l'ordre de mise en place, les pages exigées, la règle du délai décomposé, les champs du flux, les motifs de refus et de suspension, et les fiches gratuites.
 
-| Champ | Attendu | Piège FR/EU |
-|---|---|---|
-| `id` | identifiant stable et unique | le changer casse l'historique du produit |
-| `title` | produit + attributs distinctifs, mot-clé tôt, ~150 caractères max | texte promotionnel ou MAJUSCULES : refus |
-| `description` | factuelle et complète | HTML, liens, mentions promotionnelles |
-| `link` | URL canonique en https | redirection, page 404, page nécessitant un compte |
-| `image_link` | image produit propre, produit seul, fond net | filigrane, texte incrusté, bandeau promo : refus |
-| `availability` | `in stock` / `out of stock` — **réelle** | disponibilité mensongère : suspension |
-| `price` | prix **TTC en EUR**, identique au centime à celui de la page | écart flux/page : cause de refus la plus fréquente |
-| `sale_price` + `sale_price_effective_date` | uniquement si le prix de référence a **réellement** été pratiqué | prix de référence fictif : pratique trompeuse et refus |
-| `brand`, `gtin` / `mpn` | identifiants réels du produit | inventer un GTIN : jamais |
-| `condition` | `new` / `used` / `refurbished`, exact | — |
-| `shipping` | frais et délais réels par zone | délai annoncé qui ne peut être tenu |
-| `google_product_category`, `product_type` | catégorisation correcte et précise | mauvaise catégorie = requêtes hors sujet et budget perdu |
+Ce qu'il faut en retenir ici, au moment de structurer le compte :
 
-Causes fréquentes de refus ou de suspension :
-
-| Motif | Déclencheur concret | Correction |
-|---|---|---|
-| Écart de prix ou de disponibilité | flux non synchronisé avec le store | resynchroniser, vérifier devise et TTC, recontrôler après mise à jour |
-| Informations professionnelles insuffisantes | mentions légales, coordonnées ou politique de retour absentes/incomplètes | publier des pages complètes : identité de l'éditeur, contact réel, CGV, retour 14 j, livraison |
-| Politique de retour manquante ou vague | page absente ou générique | page dédiée : délai, procédure, qui paie le retour, délai de remboursement |
-| Représentation trompeuse | promesse invérifiable, prix barré fictif, avis fabriqués | supprimer la pratique — ne jamais chercher à contourner |
-| Image non conforme | filigrane, texte promo incrusté, visuel générique | image produit propre (produit seul, plan objet, mains ; aucun visage) |
-| Produit interdit ou restreint | catégorie sensible, allégation santé | vérifier la politique en vigueur **avant** de lister |
-| Site incomplet | checkout cassé, page produit inaccessible, frais de port non annoncés | corriger avant re-soumission |
-
-> [!danger] Une suspension se paie cher
-> Lever une suspension de compte Merchant Center est long et incertain. Deux heures de vérification avant la première soumission valent mieux que trois semaines de compte bloqué. Et une pratique trompeuse ne se « corrige » pas en la déguisant : elle se supprime.
+- **Le flux précède la campagne, toujours.** Produits approuvés d'abord, arborescence ensuite.
+- **Prix TTC identiques au centime** entre le flux et la page produit — cause de refus la plus fréquente.
+- **Délais décomposés** (traitement + acheminement), identiques entre la page Livraison, le paramétrage GMC et le champ `shipping`. En dropshipping, le délai vient d'une **commande test reçue**.
+- **Le titre du flux nourrit le ciblage.** Sur Shopping, l'annonceur ne choisit pas ses mots-clés : Google lit le titre et la description du flux. Voir [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO]].
+- **Aucune campagne Shopping ne se lance sur un flux comportant des refus non traités.**
 
 ## 5. Budget de test et règles de décision
 

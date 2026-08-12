@@ -72,7 +72,8 @@ D'où la règle de liaison : **un seul artefact partagé (le BRIEF), une seule v
 
 | Fichier | Type | Rôle |
 |---|---|---|
-| [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] | cerveau exécutant | Racine d'artefact. Mine le marché, classe douleurs/désirs/objections, diagnostique l'awareness, formule l'angle, dérive la DA. Produit le BRIEF sauf §4. |
+| [[02_CERVEAU_CREATION_ET_CONVERSION/marque]] | cerveau exécutant | **Une niche = une marque = un store.** Construit nom, mission, valeurs, positionnement, voix et promesse de la marque de cette niche. Remplit le BRIEF §0, avant le persona. |
+| [[02_CERVEAU_CREATION_ET_CONVERSION/persona]] | cerveau exécutant | Racine d'artefact. Mine le marché, classe douleurs/désirs/objections, diagnostique l'awareness, formule l'angle, dérive la DA. Produit le BRIEF §1-3 et §5-8. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] | cerveau exécutant | Transforme un produit fournisseur en proposition évidente : prix plancher, stack de valeur justifiable, garantie soutenable, urgence réelle ou aucune. Remplit le BRIEF §4. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] | cerveau exécutant | Convertit chaque bloc du blueprint en texte final, dans la voix du persona. Produit `Copy.md`. Passe humanizer obligatoire. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] | gabarit | Le réceptacle de l'artefact racine. Copié dans `Niches/<niche>/` à l'ouverture de la niche. |
@@ -141,3 +142,14 @@ Un livrable de ce cerveau qui viole une de ces lignes est refusé ici. On ne le 
 - [ ] Chaque objection du BRIEF a sa réponse localisable sur une page ou en FAQ.
 - [ ] Zéro claim invérifiable dans les trois livrables : chaque chiffre, spec, délai et badge est vrai et traçable.
 - [ ] Verbatims bruts, teardowns et rapports de recherche déposés dans `raw/`, ingest wiki proposé.
+
+## Passage de relais
+
+Le pipeline est un **cycle** : la boucle de feedback referme le wiki sur la niche suivante. Ce cerveau n'est ni le premier ni le dernier.
+
+| | Cerveau | Ce qui transite |
+|---|---|---|
+| **← recoit de** | [[04_CERVEAU_NICHE_ET_SOURCING/00_Cerveau NICHE|Cerveau NICHE]] | niche validee, produit source, marges et delais reels (etapes 0-1) |
+| **→ transmet a** | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/00_Cerveau TECHNIQUE|Cerveau TECHNIQUE]] | BRIEF NICHE rempli (marque, persona, angle, offre, DA) + Copy finale (etapes 2-3, 5) |
+
+Un relais ne se court-circuite pas : si l'entree manque, la demande remonte au cerveau amont via [[00_CERVEAU_MERE/00_Orchestrateur]], elle ne se comble pas au jugé.

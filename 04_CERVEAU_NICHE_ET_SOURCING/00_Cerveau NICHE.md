@@ -118,6 +118,7 @@ Un produit peut être **rerouté** : score faible en impulsion mais volume de re
 | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges\|Fiches calcul marges]] | méthode | modèle de marge FR/EU complet, contribution unitaire, CAC max, ROAS de point mort |
 | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique\|Contacts, agents & logistique]] | gabarit | fiches fournisseur/agent, délais RÉELS constatés, échantillons, incidents |
 | [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)\|Teardown concurrent]] | gabarit | analyse d'un concurrent — alimente l'étage 6 et, plus tard, le BRIEF NICHE |
+| [[04_CERVEAU_NICHE_ET_SOURCING/Niche — index (template)\|Niche — index]] | gabarit | **record card** d'une niche, copiée en `Niches/<niche>/_index.md` à l'ouverture. Son frontmatter (`statut`, `etape_suivante`, `updated`) est la source d'état lue par la Base — le DASHBOARD ne fait que l'afficher |
 
 Aval : le verdict GO part vers l'étape 2 du pipeline (persona), qui produit le BRIEF NICHE. Les teardowns remplis à l'étage 6 y sont réutilisés tels quels — on ne les refait pas.
 
@@ -196,3 +197,14 @@ Le verdict est **daté**. Un verdict de plus de 6 mois sur une niche non lancée
 - [ ] Fiche de validation complète (bloc YAML §2), datée, avec `raison` factuelle.
 - [ ] Si GO : `Niches/<niche>/_index.md` créé, statut et étape suivante renseignés dans le frontmatter — jamais dans une table recopiée.
 - [ ] Si NO-GO : ligne au registre des écartées avec la donnée qui autoriserait un ré-examen.
+
+## Passage de relais
+
+Le pipeline est un **cycle** : la boucle de feedback referme le wiki sur la niche suivante. Ce cerveau n'est ni le premier ni le dernier.
+
+| | Cerveau | Ce qui transite |
+|---|---|---|
+| **← recoit de** | [[wiki/index|Wiki]] | intelligence cumulative : niches deja testees, patterns, fournisseurs, teardowns (etape 10 du cycle precedent) |
+| **→ transmet a** | [[02_CERVEAU_CREATION_ET_CONVERSION/00_Cerveau CREATION|Cerveau CREATION]] | niche validee par canal, produit source, marges et delais **constates** (etapes 0-1) |
+
+Un relais ne se court-circuite pas : si l'entree manque, la demande remonte au cerveau amont via [[00_CERVEAU_MERE/00_Orchestrateur]], elle ne se comble pas au jugé.

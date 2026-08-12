@@ -65,3 +65,6 @@ _(vide)_
 
 - [[wiki/_SCHEMA|_SCHEMA]] — couches, frontmatter, les 7 operations, labels de confiance
 - [[wiki/log|log]] — journal append-only : chaque ingest, lint, refactor et changement de schema
+- Gabarits, a copier avant d'ecrire une page : [[wiki/_gabarits/Concept (template)|Concept]] · [[wiki/_gabarits/Entity (template)|Entity]] · [[wiki/_gabarits/Topic (template)|Topic]]
+
+> Ce catalogue est la porte d'entree du mode INTELLIGENCE. Routage depuis l'operationnel : [[00_CERVEAU_MERE/00_Orchestrateur]].

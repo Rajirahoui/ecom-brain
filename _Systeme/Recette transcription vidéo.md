@@ -11,6 +11,8 @@ tags: [ecom, intelligence, wiki, transcript, recette]
 > Entrée : une URL ou un fichier. Sortie : une page `wiki/sources/` citée, des entités/concepts liés, et un **hook opé** utilisable dans le pipeline usine.
 > Mode : INTELLIGENCE ([[CLAUDE.md]] § routing). Ne jamais lancer ce flux au milieu d'un build de store.
 
+> **Hub outillage** : [[_Systeme/00_Outillage]].
+
 ```
 vidéo ──┬─ VOIE A  sous-titres existants ──┐
         └─ VOIE B  audio → Whisper local ──┴─→ SRT ─→ raw/transcripts/YYYY-MM-DD-<slug>.md  (IMMUABLE)

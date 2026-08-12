@@ -37,7 +37,8 @@ Règle d'ordre : **la passe SEO se fait avant le gate, jamais après le live.** 
 |---|---|---|---|
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO\|Mots-clés SEO & GEO]] | méthode | trouver, classer par intention, arbitrer et mapper les mots-clés sur les pages ; éviter la cannibalisation collection/produit ; bâtir le silo | dès l'étape 2, puis à chaque nouvelle page |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Optimisations_GEO\|Optimisations GEO]] | méthode | être cité par les moteurs génératifs (ChatGPT, Perplexity, Claude, AI Overviews) : passages extractibles, données vérifiables, schema, accès crawlers, signaux d'entité | étape 7, et à chaque page de contenu |
-| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | choisir Search / Shopping / PMax, structurer le compte, produire un flux Merchant Center conforme, mesurer avec consentement, décider de couper ou monter | étape 9, jamais avant le SHIP GATE |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit\|Google Merchant Center]] | méthode | **condition d'existence de toute l'acquisition Google** : ordre de mise en place, pages exigées, règle du délai décomposé, champs du flux, motifs de refus et de suspension, fiches gratuites | étapes 6-7 (pendant le build), **avant** toute campagne |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | choisir Search / Shopping / PMax, structurer le compte, correspondance des mots-clés, budget de test, mesure sous consentement, décider de couper ou monter | étape 9, jamais avant le SHIP GATE |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Veille_Concurrentielle/Veille_Semantique_Concurrents\|Veille sémantique concurrents]] | méthode | relever qui occupe les requêtes, sur quel format, avec quelles features SERP ; détecter les dérives ; savoir ce qu'on n'imite jamais | en continu (hebdo/mensuel) + à chaque alerte |
 
 Ce hub relève de [[00_CERVEAU_MERE/00_Orchestrateur]] pour le routage et l'arbitrage.
@@ -116,3 +117,14 @@ Règle d'usage : un skill produit une proposition, pas une décision. L'arbitrag
 - [ ] Google Ads : compte structuré, flux Merchant conforme, mesure et consentement en place — **et uniquement après le SHIP GATE**.
 - [ ] Liste de requêtes suivies figée, premier relevé de veille daté et consigné dans le wiki.
 - [ ] Volet SEO du SHIP GATE remis à l'orchestrateur avec son verdict argumenté.
+
+## Passage de relais
+
+Le pipeline est un **cycle** : la boucle de feedback referme le wiki sur la niche suivante. Ce cerveau n'est ni le premier ni le dernier.
+
+| | Cerveau | Ce qui transite |
+|---|---|---|
+| **← recoit de** | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/00_Cerveau TECHNIQUE|Cerveau TECHNIQUE]] | le store DRAFT construit, pages et fiches en place — matiere de la passe SEO (etape 7) |
+| **→ transmet a** | [[05_CERVEAU_META_ADS/00_Cerveau META|Cerveau META ADS]] | store valide SEO, flux Merchant Center approuve : l'acquisition payante peut demarrer (etape 9) |
+
+Un relais ne se court-circuite pas : si l'entree manque, la demande remonte au cerveau amont via [[00_CERVEAU_MERE/00_Orchestrateur]], elle ne se comble pas au jugé.

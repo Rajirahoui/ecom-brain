@@ -1,0 +1,158 @@
+---
+type: methode
+title: Google Merchant Center — le goulot d'étranglement de toute l'acquisition Google
+cerveau: INTENTION
+updated: 2026-08-11
+tags: [merchant-center, gmc, flux-produit, shopping, conformite, dropshipping]
+---
+
+# 🛒 Google Merchant Center
+
+> **Mission.** Obtenir puis **garder** un compte Merchant Center actif avec des produits approuvés. Sans ça, aucune annonce Shopping ne diffuse, aucune fiche gratuite n'apparaît, et tout le travail d'acquisition Google est à l'arrêt.
+> **Entrées** : store Shopify complet (pages légales, livraison, retour), catalogue avec délais **constatés**, `BRIEF NICHE` § 0 (promesse de délai décomposée).
+> **Sortie** : compte vérifié, domaine revendiqué, flux synchronisé, produits en statut approuvé — prêt pour [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google]].
+> **Hub du cerveau** : [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION]].
+
+---
+
+## 1. Pourquoi ce fichier existe séparément
+
+Merchant Center n'est pas un réglage de campagne, c'est une **condition d'existence**. La séquence de dépendance est brutale et strictement ordonnée :
+
+```
+pages légales complètes  →  compte GMC vérifié  →  domaine revendiqué
+      →  flux synchronisé  →  produits approuvés  →  campagne Shopping
+```
+
+Chaque flèche est bloquante. Un store dont la page « Livraison » est vague ne fait pas échouer sa campagne : il fait **suspendre son compte**, et lever une suspension est long et incertain. C'est le seul endroit du pipeline où une erreur de rédaction sur une page annexe coûte des semaines.
+
+> [!danger] Une suspension se paie cher
+> Deux heures de vérification avant la première soumission valent mieux que trois semaines de compte bloqué. Et une pratique trompeuse ne se « corrige » pas en la déguisant : elle se supprime.
+
+## 2. Ordre de mise en place
+
+À exécuter dans cet ordre, jamais en parallèle — chaque étape révèle les manques de la précédente.
+
+| # | Étape | Ce qui bloque si c'est bâclé |
+|---|---|---|
+| 1 | **Pages légales publiées et complètes** sur le store : mentions légales, CGV, politique de retour, politique de livraison, politique de confidentialité, contact réel | « informations professionnelles insuffisantes » — motif de refus le plus fréquent au premier passage |
+| 2 | **Création du compte GMC** avec l'identité de l'éditeur (`00_CERVEAU_MERE/01_Constantes_Operateur` §1) | identité incohérente entre le compte et le site = signal de fraude |
+| 3 | **Vérification et revendication du domaine** | sans revendication, aucun produit ne diffuse |
+| 4 | **Paramètres de livraison et de retour** déclarés dans GMC, **identiques au site** | tout écart site/GMC est un motif de refus |
+| 5 | **Connexion du flux** (Shopify natif ou application tierce) | — |
+| 6 | **Première synchronisation, puis attente d'approbation** | les produits partent en attente, pas en diffusion |
+| 7 | **Liaison GMC ↔ Google Ads** | campagne Shopping impossible à créer sans lien actif |
+| 8 | **Contrôle des refus, correction, re-soumission** | — |
+
+## 3. La règle du délai décomposé — le piège n°1 du dropshipping
+
+C'est la contrainte la plus mal comprise et celle qui coûte le plus cher en modèle dropshipping.
+
+Merchant Center exige que les délais affichés **sur le site** soient identiques et **décomposés** comme ceux déclarés dans le compte :
+
+```
+délai de traitement    2-4 jours ouvrés
+délai d'acheminement   7-10 jours ouvrés
+────────────────────────────────────────
+délai total annoncé    9-14 jours ouvrés
+```
+
+| Formulation | Verdict |
+|---|---|
+| « traitement 2-4 j ouvrés + acheminement 7-10 j ouvrés = 9-14 j ouvrés » | conforme |
+| « 9-14 jours ouvrés » (total seul, sans le détail) | expose au blocage |
+| « environ 15 jours en moyenne » | expose au blocage |
+| « livraison rapide » | expose au blocage |
+
+Source : `wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites` @00:22:31, label `asserted`. Concept : `wiki/concepts/Délai de livraison annoncé`. Catalogue du wiki : `wiki/index`.
+
+> [!warning] Convergence gate HALAL × plateforme
+> L'exigence Google (délai exact, décomposé, tenu) dit **exactement la même chose** que le gate religieux : annoncer un délai vrai et tenable, ≤ 30 jours. Contrainte commerciale et contrainte religieuse convergent ici. Il n'y a donc aucun arbitrage à faire — et aucune excuse à ne pas la respecter.
+
+**Conséquence opérationnelle en dropshipping** : le délai déclaré vient d'une **commande test réellement passée et reçue**, jamais du délai annoncé par le fournisseur. Un produit dont le délai n'est pas `vérifié` au sens de `00_CERVEAU_MERE/02_Catalogue_Produits` ne part pas au flux. Pas de commande test → pas de produit dans GMC.
+
+## 4. Pages exigées par Merchant Center
+
+GMC ne lit pas seulement le flux : il **crawle le store**. Ces pages sont contrôlées.
+
+| Page | Ce qui doit y figurer | Erreur qui suspend |
+|---|---|---|
+| Mentions légales | identité de l'éditeur, forme juridique, SIREN, TVA, adresse, directeur de publication, hébergeur | page absente ou générique copiée d'un modèle |
+| Contact | moyen de contact **réel** et répondant — email au minimum | formulaire seul, adresse morte |
+| CGV | conditions de vente, paiement, exécution de la commande | absentes |
+| Politique de livraison | zones, délais **décomposés**, frais, transporteur | délai vague ou incohérent avec GMC |
+| Politique de retour | délai (≥ 14 j), procédure, qui paie le retour, délai de remboursement | « nous contacter » sans procédure |
+| Confidentialité / RGPD | données collectées, finalité, droits, cookies | bannière non conforme |
+| Transparence dropshipping | fonctionnement expliqué avant achat | dissimulation — refus du gate **et** signal de tromperie côté Google |
+
+## 5. Le flux produit
+
+Le flux est la pièce la plus fragile : une erreur de prix suspend la diffusion.
+
+| Champ | Attendu | Piège FR/EU |
+|---|---|---|
+| `id` | identifiant stable et unique | le changer casse l'historique du produit |
+| `title` | produit + attributs distinctifs, mot-clé tôt, ~150 caractères max | texte promotionnel ou MAJUSCULES : refus |
+| `description` | factuelle et complète | HTML, liens, mentions promotionnelles |
+| `link` | URL canonique en https | redirection, 404, page nécessitant un compte |
+| `image_link` | image produit propre, produit seul, fond net | filigrane, texte incrusté, bandeau promo : refus |
+| `availability` | `in stock` / `out of stock` — **réelle** | disponibilité mensongère : suspension |
+| `price` | prix **TTC en EUR**, identique au centime à celui de la page | écart flux/page : cause de refus la plus fréquente |
+| `sale_price` + `sale_price_effective_date` | uniquement si le prix de référence a **réellement** été pratiqué | prix de référence fictif : pratique trompeuse et refus |
+| `brand`, `gtin` / `mpn` | identifiants réels ; `identifier_exists: false` si aucun GTIN | inventer un GTIN : jamais |
+| `condition` | `new` / `used` / `refurbished`, exact | — |
+| `shipping` | frais et délais réels par zone, décomposés | délai qui ne peut être tenu |
+| `google_product_category`, `product_type` | catégorisation correcte et précise | mauvaise catégorie = requêtes hors sujet et budget perdu |
+
+> [!note] Le titre du flux n'est pas le titre commercial
+> Sur Shopping, l'annonceur ne choisit pas ses mots-clés : Google se nourrit du **titre et de la description du flux**. Un nom commercial opaque (« Plantina XV2 ») ne capte rien — c'est le titre SEO qu'il faut envoyer (« plante verte sur pied »). Voir `wiki/concepts/Flux produit` et [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO]].
+
+### Source du flux : natif ou application
+
+| Option | Ce qu'elle couvre | Quand la retenir |
+|---|---|---|
+| **Shopify → Google & YouTube (natif)** | synchronisation de base, gratuite | catalogue simple, peu de variantes, pas de réglage fin |
+| **Application tierce** (`wiki/entities/Simprosys`, `wiki/entities/Nabu` pour le seul pixel) | mapping champ par champ, gestion des variantes, titres/descriptions SEO, UTM, suivi de conversion | dès que le titre du flux doit différer du titre de la fiche, ou que les variantes comptent |
+
+Arbitrage variantes : **toutes les variantes** quand la couleur ou la taille est le critère d'achat (une requête « plante rouge » ne doit pas renvoyer la verte) ; **première variante seulement** quand les déclinaisons sont secondaires.
+
+## 6. Refus et suspensions
+
+| Motif | Déclencheur concret | Correction |
+|---|---|---|
+| Écart de prix ou de disponibilité | flux non synchronisé avec le store | resynchroniser, vérifier devise et TTC, recontrôler après mise à jour |
+| Informations professionnelles insuffisantes | mentions légales, coordonnées ou politique de retour absentes ou incomplètes | publier des pages complètes et spécifiques, pas un modèle générique |
+| Politique de retour manquante ou vague | page absente ou générique | page dédiée : délai, procédure, qui paie, délai de remboursement |
+| Délai de livraison incohérent | site et GMC ne disent pas la même chose, ou total sans décomposition | aligner au mot près, décomposer traitement + acheminement |
+| Représentation trompeuse | promesse invérifiable, prix barré fictif, avis fabriqués | supprimer la pratique, refondre la page, demander un réexamen — jamais contourner |
+| Image non conforme | filigrane, texte promo incrusté, visuel générique | image produit propre (produit seul, plan objet, mains ; aucun visage) |
+| Produit interdit ou restreint | catégorie sensible, allégation santé | vérifier la politique en vigueur **avant** de lister |
+| Site incomplet | checkout cassé, page produit inaccessible, frais de port non annoncés | corriger avant re-soumission |
+
+## 7. Fiches gratuites — ce qu'on oublie de faire
+
+Un compte GMC approuvé rend le catalogue éligible aux **fiches produit gratuites** de l'onglet Shopping, sans aucune dépense publicitaire. C'est le seul trafic Google qui ne coûte rien et il ne demande qu'une chose : que le compte soit propre. À activer systématiquement, avant même la première campagne payante.
+
+## 8. Anti-patterns
+
+1. **Soumettre le flux avant d'avoir fini les pages légales** — le compte part au refus dès le premier crawl, et le dossier démarre avec un historique négatif.
+2. **Déclarer le délai fournisseur au lieu du délai constaté** — défaut n°1 du dropshipping, sanctionné par la plateforme **et** par le gate.
+3. **Annoncer le délai total sans le décomposer** — conforme en apparence, exposé au blocage en réalité.
+4. **Inventer un GTIN** pour éviter un avertissement. Le champ `identifier_exists: false` existe exactement pour ce cas.
+5. **Laisser le titre commercial partir au flux** quand il ne décrit pas le produit — l'annonce ne capte alors aucune requête.
+6. **Contourner une suspension** en ouvrant un second compte. C'est détecté, et ça grille le domaine.
+7. **Oublier les fiches gratuites** et payer pour du trafic qu'on aurait eu sans dépenser.
+8. **Traiter GMC comme une étape d'ads** — c'est une étape de **build**, à préparer pendant les étapes 6-7 du pipeline, pas à découvrir à l'étape 9.
+
+## 9. Definition of done
+
+- [ ] Les 7 pages du §4 publiées, complètes et spécifiques au store — aucune copiée d'un modèle générique.
+- [ ] Compte GMC créé avec l'identité exacte de l'éditeur, domaine vérifié et revendiqué.
+- [ ] Délais **décomposés**, identiques au mot près entre la page Livraison, le paramétrage GMC et le champ `shipping` du flux.
+- [ ] Chaque produit du flux a un délai issu d'une **commande test reçue**, pas d'une annonce fournisseur.
+- [ ] Prix TTC identiques au centime entre flux et pages produit ; disponibilité réelle.
+- [ ] Images conformes : produit seul, aucun visage d'homme, aucune femme, aucun filigrane ni texte incrusté.
+- [ ] Aucun `sale_price` sans prix de référence réellement pratiqué, avec sa période.
+- [ ] Produits en statut approuvé, zéro refus non traité.
+- [ ] Fiches gratuites activées.
+- [ ] Liaison GMC ↔ Google Ads active — passage de relais à [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google]].

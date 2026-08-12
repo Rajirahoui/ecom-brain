@@ -152,3 +152,14 @@ Cadre FR/EU applicable aux ads : prix TTC affichés, droit de rétractation de 1
 - [ ] Budget de test, durée minimale, seuils de coupe et de montée, dates de revue : écrits AVANT le lancement, pas ajustés en cours de route sans décision datée.
 - [ ] Revues tenues aux dates prévues, décisions motivées et consignées.
 - [ ] Verdicts (gagnants ET perdants, avec le pourquoi) versés en `raw/` pour ingestion wiki.
+
+## Passage de relais
+
+Le pipeline est un **cycle** : la boucle de feedback referme le wiki sur la niche suivante. Ce cerveau n'est ni le premier ni le dernier.
+
+| | Cerveau | Ce qui transite |
+|---|---|---|
+| **← recoit de** | [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION|Cerveau INTENTION]] | store live valide SEO, mesure installee et verifiee par commande test |
+| **→ transmet a** | [[wiki/index|Wiki]] | donnees reelles de lancement : analytics, offres qui convertissent, creas qui accrochent (etape 10) |
+
+Un relais ne se court-circuite pas : si l'entree manque, la demande remonte au cerveau amont via [[00_CERVEAU_MERE/00_Orchestrateur]], elle ne se comble pas au jugé.

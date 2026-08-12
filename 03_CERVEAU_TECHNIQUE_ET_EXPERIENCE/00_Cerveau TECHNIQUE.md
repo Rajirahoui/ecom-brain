@@ -71,6 +71,7 @@ Ce cerveau **n'écrit pas la copy, ne fixe pas les prix, ne choisit pas la niche
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] | méthode | système de tokens 3 couches, dérivation palette 60-30-10, typo, spacing, mapping color schemes | pendant le blueprint, avant tout choix de couleur |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Optimisations_Vitesse_et_Mobile]] | méthode | Core Web Vitals appliqués à une boutique, budget de poids, méthode d'optimisation ordonnée, ergonomie mobile, mesure | au blueprint (budget) **et** avant le gate Perf (vérification) |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] | méthode | la recette d'exécution étape 6 : produits, collections, pages GraphQL, thème, réglages commerce, mode brouillon | étape 6, du début à la fin |
+| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Code_Theme_Liquid]] | méthode | écrire du `.liquid` sans casser le gate : anatomie du thème, les 8 pièges du moteur, **où le mensonge s'écrit physiquement en code**, tokens → CSS, budget de poids, a11y opposable, traductions | dès qu'une section ou un snippet sur mesure est décidé au blueprint |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Integrations_Apps]] | méthode | politique d'applications : coût caché, ordre de décision, catégories, interdits halal, désinstallation propre | dès qu'une fonctionnalité manque et que le réflexe « il y a une app » apparaît |
 
 Ordre de lecture pour une niche neuve : `design` → `Design tokens` → `Blueprint store (template)` → `Optimisations_Vitesse_et_Mobile` (budget) → `Recette build Shopify (MCP)` → `Integrations_Apps` (uniquement si un besoin résiste au natif).
@@ -112,7 +113,9 @@ La bannière de consentement est aussi un sujet de performance : voir [[03_CERVE
 | Skill / outil (nom exact) | Usage dans ce cerveau |
 |---|---|
 | `ui-ux-pro-max` | style, palette 60-30-10, font pairing, revue de layout — étape 4 |
-| `shopify-plugin:shopify-liquid` | sections et snippets sur mesure quand le thème natif ne suffit pas, et à la place d'une app |
+| `shopify-liquid-themes` | **écrire** une section / block / snippet : schema, 33 types de réglages, `{% stylesheet %}`, LiquidDoc, traductions |
+| `liquid-theme-a11y` | tout composant interactif — carrousel, tiroir panier, filtres, modale, formulaire (WCAG 2.2) |
+| `shopify-plugin:shopify-liquid` | référence officielle objets / filtres / tags, en cas de doute |
 | `marketing-skills:page-cro` | audit de l'ordre des sections (home, page produit) |
 | `marketing-skills:form-cro` | formulaire de contact, champs de checkout, friction minimale |
 | `playwright-cli` | parcours de test sur le store DRAFT, screenshots mobile et desktop, contrôle visuel après chaque passe |
@@ -144,3 +147,14 @@ La bannière de consentement est aussi un sujet de performance : voir [[03_CERVE
 - [ ] État de sortie conforme au §4 : tous les produits en `DRAFT`, store sous mot de passe, domaine non branché.
 - [ ] `Niches/<niche>/Build — reste manuel.md` écrit, avec pour chaque item la valeur exacte à saisir.
 - [ ] Gates Brand, CRO et Perf satisfaisables en l'état — le gate est une vérification, jamais une découverte.
+
+## Passage de relais
+
+Le pipeline est un **cycle** : la boucle de feedback referme le wiki sur la niche suivante. Ce cerveau n'est ni le premier ni le dernier.
+
+| | Cerveau | Ce qui transite |
+|---|---|---|
+| **← recoit de** | [[02_CERVEAU_CREATION_ET_CONVERSION/00_Cerveau CREATION|Cerveau CREATION]] | BRIEF NICHE + Copy : les decisions a transformer en pixels et en Liquid |
+| **→ transmet a** | [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION|Cerveau INTENTION]] | store DRAFT complet sous mot de passe, pret pour la passe SEO et le flux GMC (etapes 6-7) |
+
+Un relais ne se court-circuite pas : si l'entree manque, la demande remonte au cerveau amont via [[00_CERVEAU_MERE/00_Orchestrateur]], elle ne se comble pas au jugé.
