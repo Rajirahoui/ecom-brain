@@ -84,6 +84,33 @@ Vrai sur tous les stores, toutes les marques, toutes les niches. Colonnes rempli
 > [!note] Un refus ne se négocie pas au motif d'un test de conversion
 > Les lignes issues du gate ne sont pas des bonnes pratiques optionnelles. Un A/B test qui montre qu'un compteur faux convertit mieux ne rouvre pas la discussion.
 
+## 2 bis. Conformité aux plateformes — régies publicitaires et places de marché
+
+Le vault revendiquait déjà « API officielle, zéro risque ToS » côté Shopify. Cette ligne s'étend ici à **toutes** les plateformes dont dépend l'exploitation : régies publicitaires, processeurs de paiement, places de marché.
+
+**Le test qui tranche : est-ce que je le ferais si la plateforme me regardait le faire ?**
+
+C'est volontairement le même test que celui du gate client — *est-ce que ce serait encore vrai si le client voyait la base de données ?* Une seule exigence de véracité, deux interlocuteurs.
+
+| Optimiser dans les règles — **licite** | Contourner un contrôle — **refusé** |
+|---|---|
+| utiliser un compte personnel réel, ancien, avec une activité authentique | fabriquer une identité, acheter ou **louer un Business Manager** |
+| ajouter des administrateurs de secours réels sur le gestionnaire | multiplier les comptes pour survivre à un bannissement |
+| produire des créatives originales, même inspirées d'un format qui marche | appliquer un filtre ou une transformation **conçue pour empêcher la plateforme de reconnaître un contenu dupliqué** |
+| passer par un partenaire ou une agence via le programme officiel | passer par des proxies ou des structures destinées à masquer l'opérateur |
+| segmenter, tester, structurer un compte | présenter une page différente à la plateforme et à l'acheteur |
+| contester un refus par le canal de réexamen prévu | rouvrir un compte après une suspension pour la contourner |
+
+> [!danger] Pourquoi ce n'est pas qu'une question de principe
+> La cascade est déjà connue ailleurs dans ce vault : un délai non tenu fait exploser les litiges, les litiges bloquent le processeur, et le cashflow s'arrête. La conformité plateforme suit la même mécanique — sauf qu'un bannissement publicitaire ne coûte pas un compte, il coûte **le canal d'acquisition entier**, du jour au lendemain, sans préavis et sans recours utile. En dropshipping, où l'on avance la trésorerie avant d'encaisser, c'est la panne la plus chère du système.
+>
+> Une technique de contournement se juge donc sur deux plans, et elle échoue aux deux : elle est une tromperie, et c'est un pari sur la durée de vie du compte.
+
+**Ce qui reste licite et qu'on ne s'interdit pas** : un compte neuf s'utilise normalement avant de servir — parce qu'un compte réellement utilisé *est* un compte réel. La ligne n'est pas « ne rien préparer », elle est **ne rien simuler**.
+
+> [!note] Ce que ce tableau ne tranche pas
+> Il pose la ligne opérationnelle et contractuelle. La qualification religieuse de la tromperie envers une entreprise plutôt qu'envers un client relève de Raji, pas de ce fichier. En pratique la question ne se pose pas : les deux lectures aboutissent au même refus.
+
 ## 3. Planchers de service
 
 Ce sont des **planchers**, pas des promesses. La promesse d'une marque se formule par niche et ne peut jamais descendre sous ces lignes.

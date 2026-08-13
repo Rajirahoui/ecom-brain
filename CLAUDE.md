@@ -159,12 +159,16 @@ Ecom Brain/
 | Étape du pipeline | Cerveau qui l'exécute |
 |---|---|
 | 0 anti-doublon · 1 intake niche | `04_CERVEAU_NICHE_ET_SOURCING` |
-| 2 persona → BRIEF NICHE · 3 offre · 5 copy | `02_CERVEAU_CREATION_ET_CONVERSION` |
+| 2a marque · 2b persona → BRIEF NICHE · 3 offre · 5 copy | `02_CERVEAU_CREATION_ET_CONVERSION` |
 | 4 blueprint design · 6 build Shopify | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE` |
-| 7 passe SEO | `01_CERVEAU_INTENTION_ET_VEILLE` |
+| 7a passe SEO · 7b Merchant Center | `01_CERVEAU_INTENTION_ET_VEILLE` |
 | 8 SHIP GATE | `00_CERVEAU_MERE` (gate, pas production) |
 | 9 lancement · ads | `05_CERVEAU_META_ADS` (payant) + `01` (organique/Google) |
 | 10 feedback loop | `wiki/` (mode INTELLIGENCE) |
+
+> [!note] Pourquoi il n'y a pas de cerveau RÉTENTION — décision du 2026-08-12
+> La relation client après l'achat (email, SMS, réachat) n'appartient formellement à aucun des cinq. Elle est logée dans `05_CERVEAU_META_ADS` **par adjacence** : la base qu'elle monétise est celle que la publicité a payée. Le rattachement est imparfait et assumé.
+> On ne crée pas le lobe tant qu'aucun store n'est live — un cerveau, c'est un hub, une place dans l'anneau, une entrée au PLAYBOOK et au routage. La condition de graduation est écrite dans `05_CERVEAU_META_ADS/Retention_Email_et_SMS`. La question n'est pas close, elle est datée.
 
 **Google ≠ Meta, volontairement.** `01` capte une intention déjà formulée (l'internaute cherche) ; `05` crée la demande par interruption (l'internaute ne cherchait rien). Deux états d'esprit, deux méthodes, deux grilles de validation produit (`04`) — on ne lance pas sur Meta un produit qui ne marche que sur Google.
 

@@ -15,8 +15,18 @@ tags: [email, sms, retention, klaviyo, flows, cpa]
 
 ---
 
-> [!note] Pourquoi ce fichier est ici, et ce que ça révèle
-> Le vault n'a **pas de cerveau rétention**. Les cinq cerveaux couvrent l'intention, la création, la technique, la niche et l'interruption — la relation client après l'achat n'appartient à aucun. Ce fichier est logé dans META parce que la base qu'il monétise est celle que META a construite, et parce que la source le formule ainsi. **C'est un rattachement par adjacence, pas une évidence d'architecture** : si la rétention prend de l'ampleur, elle méritera son propre lobe.
+> [!important] Décision d'architecture — 2026-08-12
+> Le vault n'a **pas de cerveau rétention**, et il n'en aura pas tout de suite. Les cinq cerveaux couvrent l'intention, la création, la technique, la niche et l'interruption ; la relation client après l'achat n'appartient formellement à aucun.
+>
+> **Ce fichier reste dans META** — la base qu'il monétise est celle que la publicité a payée. Le rattachement est imparfait : envoyer un message à une liste que l'on possède n'est pas de l'interruption. Il est assumé.
+>
+> **Pourquoi ne pas créer le lobe maintenant** : aucun store n'est live, donc la rétention n'a rien sur quoi travailler. Un cerveau, c'est un hub, une place dans l'anneau de relais, une entrée dans le PLAYBOOK et dans la table de routage. Créer tout ça pour un seul fichier, avant la première vente, produirait exactement la structure vide que la discipline de liens sert à éviter.
+>
+> **Condition de graduation — à relire quand elle est atteinte :**
+> - un premier store live avec une base client réelle, **et**
+> - deux des trois suivants : la rétention pèse une part mesurée du chiffre d'affaires · des métriques propres deviennent nécessaires (LTV, taux de réachat, attrition) · le sujet dépasse trois fichiers.
+>
+> Tant qu'un seul de ces éléments manque, on enrichit ce fichier. Le jour où la condition est remplie, la question se rouvre — elle n'est pas close, elle est **datée**.
 
 ## 1. Quand
 

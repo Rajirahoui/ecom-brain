@@ -121,7 +121,7 @@ Le guide est **techniquement précis sur l'achat média** et **frontalement inco
 
 Deux points relèvent de la zone grise, signalés sans verdict :
 
-- **[§3.B]** `asserted` — « chauffer » un compte récent 2-3 semaines pour « ne pas ressembler à un bot aux yeux de Meta », et mention des **BM loués** en repli. Le vault n'a pas de règle écrite sur la conformité aux CGU des régies publicitaires — seulement sur Shopify. À trancher avant tout lancement Meta.
+- ~~**[§3.B]** — conformité aux CGU des régies publicitaires~~ → **tranché le 2026-08-12.** Le vault s'est doté d'une règle : `00_CERVEAU_MERE/01_Constantes_Operateur` § 2 bis. Test retenu — *est-ce que je le ferais si la plateforme me regardait le faire ?* Conséquences sur cette source : **utiliser normalement un compte neuf avant de s'en servir reste licite** (un compte réellement utilisé *est* un compte réel), mais les **BM loués** et le **filtre destiné à empêcher Meta de reconnaître une duplication** (contradiction n°3) sont refusés. La ligne n'est pas « ne rien préparer », elle est « ne rien simuler ».
 - **[§5.A / §6.A]** `asserted` — Reproduire une section d'un site concurrent depuis une capture d'écran, et « partir de ce que les concurrents ont validé » pour les landing pages. S'inspirer d'une **structure** est courant et légitime ; reproduire une mise en page, des visuels ou des textes est un autre sujet. La ligne à tenir : on reprend un **format**, jamais des éléments protégés.
 
 ## Hook opérationnel
