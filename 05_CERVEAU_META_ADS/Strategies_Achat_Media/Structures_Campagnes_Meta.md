@@ -171,7 +171,7 @@ Chaque publicité est également consignée dans le dossier de la niche avec son
 | Performance qui se dégrade après quelques jours de stabilité | fatigue créative · saturation de l'audience | renouveler la créa, vérifier la fréquence — cf. [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets]] |
 | Effondrement juste après une hausse de budget | retour en phase d'apprentissage | revenir au budget précédent, monter par paliers plus petits et plus espacés |
 | Publicité rejetée | politique sur les allégations, les attributs personnels, l'avant/après, ou catégorie spéciale non déclarée | lire le motif exact, corriger la claim — **ne jamais** re-soumettre à l'identique en espérant un examen plus clément |
-| Compte ou page restreints | multiplication des rejets · pratique interdite (fausse urgence, allégation santé) | corriger la cause de fond, faire une demande de réexamen, documenter — pas de contournement |
+| Compte ou page restreints | multiplication des rejets · pratique interdite (fausse urgence, allégation santé) | **d'abord** chercher la cause de fond et la corriger, puis demander un réexamen. Si la restriction est un faux positif et que le recours échoue, la suite relève de l'arbitrage de risque, pas de l'interdit — `00_CERVEAU_MERE/01_Constantes_Operateur` § 2 bis, axe 3. Dans tous les cas : documenter |
 
 ## 11. Conformité — politiques plateforme et cadre FR/EU
 

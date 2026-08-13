@@ -106,7 +106,7 @@ Titre : la douleur, formulée dans le vocabulaire exact relevé sur le terrain. 
 4. **Résultats chiffrés non mesurés**, même « progressifs et spécifiques ».
 5. **FOMO systématique en description** — interdit sans fait derrière.
 6. **Décliner un niveau sans relire l'awareness du BRIEF** — on invente un état de conscience au lieu de le lire.
-7. **Reprendre la créative d'un tiers** en la modifiant pour qu'elle passe pour neuve — voir le §9 de Hooks et la fiche source.
+7. **Reprendre la créative d'un tiers** — c'est le travail d'un autre, indépendamment de ce que la plateforme détecte ou non (`00_CERVEAU_MERE/01_Constantes_Operateur` § 2 bis, axe 2). Reprendre un **format**, un angle, une structure : légitime, et c'est la bonne méthode.
 
 ## 7. Definition of done
 

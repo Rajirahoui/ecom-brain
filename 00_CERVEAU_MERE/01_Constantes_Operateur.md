@@ -84,32 +84,57 @@ Vrai sur tous les stores, toutes les marques, toutes les niches. Colonnes rempli
 > [!note] Un refus ne se négocie pas au motif d'un test de conversion
 > Les lignes issues du gate ne sont pas des bonnes pratiques optionnelles. Un A/B test qui montre qu'un compteur faux convertit mieux ne rouvre pas la discussion.
 
-## 2 bis. Conformité aux plateformes — régies publicitaires et places de marché
+## 2 bis. Plateformes — trois axes qu'il ne faut pas confondre
 
-Le vault revendiquait déjà « API officielle, zéro risque ToS » côté Shopify. Cette ligne s'étend ici à **toutes** les plateformes dont dépend l'exploitation : régies publicitaires, processeurs de paiement, places de marché.
+> [!important] Correction du 2026-08-12
+> Une première version de cette section rangeait sous un même « refusé » des choses de nature très différente. C'était faux. **Une règle de plateforme n'est pas une règle morale**, et la protection d'une activité contre une sanction injustifiée n'est pas une tromperie.
 
-**Le test qui tranche : est-ce que je le ferais si la plateforme me regardait le faire ?**
+### Le point de départ : l'asymétrie est réelle
 
-C'est volontairement le même test que celui du gate client — *est-ce que ce serait encore vrai si le client voyait la base de données ?* Une seule exigence de véracité, deux interlocuteurs.
+L'application des règles publicitaires est **automatisée**. Les faux positifs sont fréquents, le recours est souvent inexistant ou traité par un automate, et une boutique parfaitement conforme peut perdre son compte **sans motif réel et sans préavis**. C'est un fait d'exploitation, pas une plainte.
 
-| Optimiser dans les règles — **licite** | Contourner un contrôle — **refusé** |
-|---|---|
-| utiliser un compte personnel réel, ancien, avec une activité authentique | fabriquer une identité, acheter ou **louer un Business Manager** |
-| ajouter des administrateurs de secours réels sur le gestionnaire | multiplier les comptes pour survivre à un bannissement |
-| produire des créatives originales, même inspirées d'un format qui marche | appliquer un filtre ou une transformation **conçue pour empêcher la plateforme de reconnaître un contenu dupliqué** |
-| passer par un partenaire ou une agence via le programme officiel | passer par des proxies ou des structures destinées à masquer l'opérateur |
-| segmenter, tester, structurer un compte | présenter une page différente à la plateforme et à l'acheteur |
-| contester un refus par le canal de réexamen prévu | rouvrir un compte après une suspension pour la contourner |
+Conséquence directe : **se prémunir contre une sanction arbitraire est de la continuité d'activité**, pas du contournement. Un opérateur qui prépare des accès de secours ne prépare pas une fraude, il prépare une panne.
 
-> [!danger] Pourquoi ce n'est pas qu'une question de principe
-> La cascade est déjà connue ailleurs dans ce vault : un délai non tenu fait exploser les litiges, les litiges bloquent le processeur, et le cashflow s'arrête. La conformité plateforme suit la même mécanique — sauf qu'un bannissement publicitaire ne coûte pas un compte, il coûte **le canal d'acquisition entier**, du jour au lendemain, sans préavis et sans recours utile. En dropshipping, où l'on avance la trésorerie avant d'encaisser, c'est la panne la plus chère du système.
->
-> Une technique de contournement se juge donc sur deux plans, et elle échoue aux deux : elle est une tromperie, et c'est un pari sur la durée de vie du compte.
+### Les trois axes
 
-**Ce qui reste licite et qu'on ne s'interdit pas** : un compte neuf s'utilise normalement avant de servir — parce qu'un compte réellement utilisé *est* un compte réel. La ligne n'est pas « ne rien préparer », elle est **ne rien simuler**.
+| Axe | Nature | Qui tranche |
+|---|---|---|
+| **1. Envers le client** | vérité de ce qui est affiché et promis | **veto du gate** — non négociable, §2 |
+| **2. Bien d'autrui** | contenu, visuels, textes, marques de tiers | **refusé** — indépendant de toute plateforme |
+| **3. Envers la plateforme** | relation **contractuelle** | **arbitrage de risque — décision de Raji** |
 
-> [!note] Ce que ce tableau ne tranche pas
-> Il pose la ligne opérationnelle et contractuelle. La qualification religieuse de la tromperie envers une entreprise plutôt qu'envers un client relève de Raji, pas de ce fichier. En pratique la question ne se pose pas : les deux lectures aboutissent au même refus.
+Confondre les trois est ce qui produit soit du laxisme, soit de la rigidité inutile.
+
+### Axe 2 — le bien d'autrui
+
+Refusé, et le motif n'a rien à voir avec la détection : **reprendre la vidéo, les visuels ou les textes d'un concurrent reste la reprise du travail d'un autre**, que la plateforme s'en aperçoive ou non.
+
+C'est pour ça que le « filtre anti-duplication » recommandé par certaines sources est refusé ici — non pas parce qu'il trompe Meta, mais parce qu'il n'existe que pour rendre réutilisable **un contenu qui ne nous appartient pas**. Appliquer le filtre qu'on veut sur **sa propre** vidéo ne pose évidemment aucun problème.
+
+S'inspirer d'un **format**, d'un angle, d'une structure qui marche : légitime, et c'est même la bonne méthode.
+
+### Axe 3 — ce qui relève du risque, pas de l'interdit
+
+| Pratique | Statut | Ce qu'il faut savoir |
+|---|---|---|
+| **Proxy / VPN** | libre | ne ment à personne. Outil de travail courant |
+| **Comptes et accès de secours**, administrateurs multiples | **recommandé** | c'est la réponse rationnelle à une sanction arbitraire |
+| **Structure multi-comptes / multi-entités** | libre | organisation d'entreprise ordinaire |
+| **Agence ou partenaire** | libre | — |
+| **Chauffer un compte neuf** | libre | un compte réellement utilisé *est* un compte réel |
+| **BM loué ou acheté** | **risque à assumer** | on opère sur l'identité d'un tiers : si le compte tombe, tout ce qui est dessus tombe, et la responsabilité contractuelle et fiscale devient trouble. Ce n'est pas un interdit moral, c'est une dépendance qu'on choisit en connaissance de cause |
+| **Rouvrir après une suspension** | **risque à assumer** | violation d'une clause contractuelle. Le coût n'est pas moral, il est pratique : détection, perte du domaine, perte du pixel et de l'historique |
+
+**Ce qui bascule sur l'axe 1** : le *cloaking* — montrer une page à la plateforme et une autre à l'acheteur. Ce n'est pas un arbitrage de risque, parce que **l'acheteur** est trompé. Veto.
+
+### Ce que le vault attend concrètement
+
+1. **Prévoir la panne plutôt que l'espérer absente.** Accès de secours, domaine et pixel détenus en propre, sauvegarde des créas et des audiences exportables, canal d'acquisition secondaire. C'est ce qui rend un bannissement survivable.
+2. **Ne jamais faire dépendre la conformité client de la tolérance d'une plateforme.** On n'écrit pas une promesse vraie parce que Meta le vérifie, on l'écrit parce que c'est la règle.
+3. **Documenter les paris.** Un BM loué ou une réouverture se notent dans le dossier de la niche avec la raison et ce qu'on perd si ça tombe. Un risque assumé est un risque écrit.
+
+> [!note] Ce que ce fichier ne tranche pas
+> La qualification religieuse de ces pratiques appartient à Raji. Ce fichier n'en fait pas une question de licéité : il sépare ce qui trompe un client (veto), ce qui prend le bien d'un tiers (refusé), et ce qui est un **arbitrage commercial** entre le coût d'une contrainte et le risque d'une sanction.
 
 ## 3. Planchers de service
 
