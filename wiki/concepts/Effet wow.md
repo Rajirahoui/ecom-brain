@@ -7,7 +7,7 @@ cerveaux: [NICHE, META]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-14
 tags: [selection-produit, meta-ads, achat-impulsion]
 ---
 
@@ -42,6 +42,8 @@ L'effet wow qualifie un produit dont la simple démonstration provoque une surpr
 
 - **[[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:06:11 et @00:06:38** : le produit à effet wow est incompatible avec Google, son mot-clé ayant un volume nul — `asserted`. La contradiction avec [[Volume de recherche]] est déclarée en frontmatter depuis cette page-là.
 - **[[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:07:04 et @00:07:33** : la même source pose l'exception inverse — la viralité sociale fabrique rétroactivement le volume de recherche qui manquait, donc l'incompatibilité est temporelle et non absolue — `asserted`.
+
+- **Seconde source, postulat inverse et non mesuré.** La Meute affirme qu'« une boutique qui cartonne sur Facebook Ads génère dans 95 % des cas une demande sur Google » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5]] @00:00:15) `asserted`, ce qui reviendrait à dire qu'un produit à effet wow acquiert presque toujours du volume. C'est la généralisation de l'exception du fidget spinner, sans mesure à l'appui. **Les deux claims sont conservées** : la méthode qui en découle reste utilisable puisqu'elle vérifie la demande Google à chaque candidat, mais le taux réel est inconnu et probablement très inférieur à 95 %.
 
 ## Sources
 

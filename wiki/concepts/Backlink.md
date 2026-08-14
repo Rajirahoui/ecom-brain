@@ -1,0 +1,54 @@
+---
+type: concept
+title: Backlink
+aliases: [Backlinks, Lien retour, Netlinking, Off-site, SEO off-site, Lien entrant, Ninja linking]
+topics: [[[Acquisition payante]]]
+cerveaux: [INTENTION]
+knowledge_domain: ecommerce
+relations:
+  - {type: permet, target: "[[Authority Score]]"}
+  - {type: complète, target: "[[Maillage interne]]"}
+created: 2026-08-14
+updated: 2026-08-14
+tags: [seo, off-site, liens, autorite]
+---
+
+# Backlink
+
+## Définition synthétique
+
+Un lien pointant vers votre site depuis un autre site. C'est le pilier **off-site** du SEO : ce que les autres disent de vous, par opposition au on-site qui est ce que vous dites de vous.
+
+Sa fonction est de construire l'[[Authority Score]], donc la confiance que le moteur accorde au domaine.
+
+## Points importants
+
+- **Le régime a changé.** Autrefois, sans backlinks on ne se positionnait pas du tout. Aujourd'hui on peut atteindre la position 1 sans aucun backlink — mais on ne la tient pas face à un concurrent qui en achète.
+- **Ce sont les [[Domaine référent|domaines référents]] qui comptent**, pas le volume brut : cent liens d'un même site valent moins que cent sites qui en envoient un.
+- **Le volume brut se lit contre le trafic**, jamais seul — voir [[Ratio backlinks-trafic]].
+- **Les sites d'affiliation sont des cibles, pas des concurrents.** Les comparatifs (« meilleur sac à dos cabine ») acceptent de référencer des produits, et le lien qui en résulte est puissant.
+- **Plusieurs voies d'acquisition** : achat, échange réciproque, ninja linking (inscription sur des forums), et référencement chez des affiliés.
+
+## Chiffres
+
+- 100 domaines référents — seuil à partir duquel un profil devient significatif ; achetable pour un coût jugé modéré — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:16:22)
+- 30 100 backlinks pour 4 900 domaines référents — profil d'un concurrent jugé imbattable — 2025-10-19 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:13:31)
+
+## Contradictions / points de vue
+
+- **Le site de référence de la source ranke en position 1 sans backlinks.** « Le site Bien Public, il y a littéralement zéro backlink dessus, on est positionné premier » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:23:30) `asserted` — tout en annonçant devoir en faire pour tenir la position face à la concurrence. Les deux affirmations sont compatibles, mais elles laissent indéterminé l'ordre de priorité pour un site neuf : le module ne dit jamais à quel moment commencer le netlinking.
+
+## Sources
+
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:23:30 — le changement de régime, position 1 sans backlink mais tenue impossible.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:16:18 — les voies d'acquisition, dont le ninja linking.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:10:15 — les sites d'affiliation comme source de liens.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:16:22 — la primauté des domaines référents et l'étalon des 100.
+
+## Concepts liés
+
+- [[Authority Score]] — relation déclarée `permet` : les liens entrants alimentent le score.
+- [[Maillage interne]] — relation déclarée `complète` : la version interne et contrôlée du même mécanisme.
+- [[Domaine référent]] — voisinage : l'unité de compte pertinente.
+- [[Ratio backlinks-trafic]] — voisinage : la lecture qui donne son sens au volume.
+- [[Empreinte SEO]] — voisinage : les footprints servent à retrouver les sources de liens d'un concurrent.

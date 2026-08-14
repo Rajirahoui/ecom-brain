@@ -7,7 +7,7 @@ cerveaux: [MERE, CREATION]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-08-14
 tags: [halal, preuve, conformite, copywriting]
 ---
 
@@ -43,6 +43,9 @@ Test de vérifiabilité, à passer avant toute reprise d'un chiffre ou d'un tém
 > Les valeurs ci-dessous sont enregistrées **uniquement** pour mémoire de ce que la source affiche. Elles ne servent de preuve à rien.
 
 - 13 000 € sur décembre 2022 · 90 000 € en 90 jours · 1 600 €/jour · marges annoncées 30-40 % — captures de résultats d'élèves affichées à l'écran — vidéo publiée 2025-01-16 — `speculation` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:37:49)
+
+- **La Meute, module Recherche de niche (2025-10)** — même famille de preuve, seconde source indépendante : multiple de revente de boutique annoncé à ×30 avec un cas à 3 000 €/mois revendu « quasiment 60 000 € » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:07:39) `speculation` ; chiffres de chiffre d'affaires du site vitrine, 20 000 €/mois puis effondrement puis objectif de 100 000 € (@00:26:55) `speculation` ; multiplicateur ×4 à ×10 au passage au marché américain (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-02-2-introduction-a-la-recherche-de-niche]] @00:14:10) `speculation`. Aucun n'est vérifiable, tous sont produits dans un contexte de vente de formation.
+- **Une claim géographique du même corpus est factuellement fausse** : « le SMIC australien est à 6 000 € » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-02-2-introduction-a-la-recherche-de-niche]] @00:16:11) `speculation` — il tourne autour de 2 000-2 500 € équivalents mensuels en 2025. Utile comme calibrage du niveau de rigueur des chiffres non centraux de cette source.
 
 ## Sources
 

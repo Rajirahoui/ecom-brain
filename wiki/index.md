@@ -43,6 +43,20 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+**Issues du module La Meute 5 (2026-08-14)**
+
+- [[Semrush]] — outil central du corpus ; sous-estime les volumes d'un tiers · cerveaux : INTENTION, NICHE
+- [[Google Keyword Planner]] — gratuit, et la référence de volume · cerveaux : INTENTION, NICHE
+- [[Ubersuggest]] — précis, 99 € à vie via l'offre de rétention (licite) · cerveaux : INTENTION, NICHE
+- [[Google Trends]] — l'outil du critère de saisonnalité · cerveaux : NICHE, INTENTION
+- [[TrendTrack]] — veille boutiques Shopify ; recommandé par affiliation · cerveaux : NICHE, META
+- [[Reddit]] — niche, persona, angle et vocabulaire d'un seul mouvement · cerveaux : CREATION, NICHE
+- [[AliExpress]] — dernier étage de la chaîne chinoise ; sert aussi à valider · cerveaux : NICHE, TECHNIQUE
+- [[1688]] — les vraies usines, en chinois, pour le marché intérieur · cerveaux : NICHE, TECHNIQUE
+- [[Alibaba]] — mêmes usines, vitrine export · cerveaux : NICHE, TECHNIQUE
+
+**Antérieures**
+
 - [[Google Ads]] — Google Ads · cerveaux : INTENTION, META
 - [[Google Merchant Center]] — Google Merchant Center · cerveaux : INTENTION, TECHNIQUE
 - [[Google Shopping]] — Google Shopping · cerveaux : INTENTION
@@ -51,6 +65,36 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Simprosys]] — Simprosys · cerveaux : TECHNIQUE, INTENTION
 
 ## Concepts
+
+**Issus du module La Meute 5 — Recherche de niche (2026-08-14)**
+
+- [[Ratio backlinks-trafic]] — lire si un concurrent est battable, pas seulement sa taille · cerveaux : NICHE, INTENTION
+- [[Intention de recherche]] — les 4 intentions, et pourquoi la SERP prime sur l'outil · cerveaux : INTENTION, NICHE, TECHNIQUE
+- [[Longue traîne]] — courte / moyenne / longue, mappées à accueil / collection / produit · cerveaux : INTENTION, TECHNIQUE
+- [[Marché vs niche]] — l'échelle à trois barreaux, et le test d'existence en 3 questions · cerveaux : NICHE, CREATION
+- [[Angle marketing]] — « il n'y a pas de niche saturée, il y a des angles saturés » · cerveaux : CREATION, NICHE, META
+- [[Niche émotionnelle]] — le contre-poids à la grille chiffrée : la règle du porte-savon · cerveaux : NICHE, CREATION
+- [[Keyword difficulty]] — critère d'entrée, et indicateur que la source déclare non fiable · cerveaux : INTENTION, NICHE
+- [[Mot-clé de collection]] — leur disponibilité décide si une niche est lançable · cerveaux : INTENTION, TECHNIQUE, NICHE
+- [[Cannibalisation]] — contrainte d'architecture, à poser au blueprint · cerveaux : TECHNIQUE, INTENTION
+- [[Méga menu]] — collections mères/filles, ordre = transmission du jus, défaut du thème Dawn · cerveaux : TECHNIQUE, INTENTION
+- [[Maillage interne]] — la page forte alimente les pages à faire monter · cerveaux : INTENTION, TECHNIQUE
+- [[Backlink]] — le pilier off-site, et le changement de régime · cerveaux : INTENTION
+- [[Domaine référent]] — l'unité qui compte, distincte du volume brut · cerveaux : INTENTION, NICHE
+- [[Authority Score]] — métrique **Semrush**, pas Google · cerveaux : INTENTION, NICHE
+- [[SERP]] — l'arbitre qui prime sur tous les outils · cerveaux : INTENTION, NICHE
+- [[Empreinte SEO]] — footprints, usage offensif et défensif · cerveaux : INTENTION, TECHNIQUE
+- [[PBN]] — **refusé, veto du gate** : l'acheteur croit comparer des vendeurs indépendants · cerveaux : MERE, INTENTION
+- [[Fausse urgence]] — **veto** ; le site modèle du module en fait usage · cerveaux : MERE, CREATION, TECHNIQUE
+- [[Panier moyen]] — critère d'entrée en niche, plancher retenu 40 € · cerveaux : CREATION, NICHE
+- [[Upsell]] — ce qui rachète un produit d'appel trop bon marché · cerveaux : CREATION, TECHNIQUE
+- [[Exact match domain]] — décision irréversible prise à l'intake · cerveaux : NICHE, TECHNIQUE, CREATION
+- [[Saisonnalité]] — se vendre toute l'année ; seuil Trends chiffré · cerveaux : NICHE, INTENTION
+- [[Niche de passionnés]] — le critère qui porte sur l'acheteur, et sa contrepartie · cerveaux : NICHE, CREATION
+- [[AI Overview]] — déploiement FR fin 2025 ; la citation IA est déjà mesurable · cerveaux : INTENTION
+- [[Big Four]] — US/CA/UK/AU comme terrain d'observation, pas comme promesse · cerveaux : NICHE
+
+**Antérieurs**
 
 - [[Liquid]] — Liquid · cerveaux : TECHNIQUE
 - [[Validation de niche]] — Validation de niche · cerveaux : NICHE, INTENTION

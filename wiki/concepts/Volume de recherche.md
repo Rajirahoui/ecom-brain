@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: contredit, target: "[[Effet wow]]"}
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-14
 tags: [keyword-research, validation-de-niche, intention-de-recherche]
 ---
 
@@ -41,10 +41,25 @@ Le volume de recherche est le nombre de fois qu'une requête est tapée sur un m
 - ≈ 1 000 — recherches mensuelles par collection — recommandation citée en janvier 2025, marché FR — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:15:00).
 - 20 000 à 30 000 — recherches mensuelles pour une boutique mono-produit — recommandation citée en janvier 2025, marché FR — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:15:00).
 - 0 — recherches mensuelles sur le mot-clé d'un produit nouveau et inconnu (exemple du gant-éponge) — vidéo de janvier 2025 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:06:38).
+- 30 000 à 100-120 000 — volume total de la niche, seconde source, seuils différents des précédents — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:09:43).
+- 1 000 à 10 000 — volume du mot-clé principal seul, à distinguer du volume total — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-07-7-methode-de-recherche-1]] @00:03:50).
+- ~30 % — part du volume affiché perdue après retrait des noms de marque et termes parasites — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:16:22).
+
+## Où lire le chiffre — piège de nommage
+
+> [!warning] Deux champs différents s'appellent « Volume total » dans l'interface française de Semrush
+> - L'**encadré « Volume total »** en haut de la vue d'ensemble n'est que la **somme par pays** du mot-clé seul (6,1 K sur `sac a dos cabine`).
+> - Le chiffre visé par le seuil des 30 000 est plus bas dans la page : **« Variantes de mots clés → Volume total »** (26,5 K sur le même mot-clé).
+>
+> Appliquer le seuil sur le mauvais encadré fait rejeter de bonnes niches. Vérifié sur deux leçons du corpus, en anglais (`Global Volume` 6.1K contre `Keyword Variations / Total Volume` 26.5K) comme en français (6,2 K contre 40,6 K sur `masque de nuit`). Constat issu de la couche visuelle : le mot à mot ne lève jamais l'ambiguïté — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] et [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche]], couche visuelle) `asserted`.
 
 ## Contradictions / points de vue
 
 > Ne jamais supprimer une claim contredite : ajouter la nouvelle, garder l'ancienne, lier les deux.
+
+- **Les deux sources du wiki ne donnent pas le même plancher, à un facteur deux près.** 15 000 chez [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:15:00, 30 000 chez [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:09:43. Toutes deux `asserted` par des vendeurs de formation. Conservées, voir [[Validation de niche]] pour l'analyse complète.
+- **Le volume dépend de l'outil qui le mesure, et l'écart est mesuré dans le corpus.** Sur le même mot-clé : Semrush 3 600, Ubersuggest 5 400, Google Keyword Planner 5 400. La source en conclut que Semrush sous-estime d'environ un tiers, Keyword Planner faisant référence puisqu'il est l'outil de Google (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:29:42) `asserted`.
+  - **Conséquence opératoire** : un seuil posé sur Semrush vaut ~1,5× en données Google. Aucun seuil chiffré n'est transposable sans nommer l'outil. **Fixer l'outil de référence au BRIEF NICHE.**
 
 - **Contradiction avec [[Effet wow]]** — les deux critères de validation produit s'excluent par construction. Un produit à effet de surprise est, par définition, un produit que personne ne connaît encore ; ce qui est inconnu n'est pas cherché ; ce qui n'est pas cherché a un volume nul. Le critère qui fait gagner un produit en interruption est exactement celui qui le disqualifie en demande existante. Relation déclarée en frontmatter depuis cette page — `asserted` (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:06:38).
 - **[[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:07:04** : la même source lève partiellement la contradiction — un produit qui explose sur les réseaux sociaux génère ensuite ses propres recherches (exemple du fidget spinner), donc un produit à effet wow peut acquérir du volume après coup. Cas décrit comme rare et purement tendanciel — `asserted`.
@@ -52,9 +67,16 @@ Le volume de recherche est le nombre de fois qu'une requête est tapée sur un m
 ## Sources
 
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:06:38, @00:14:26, @00:15:00 — pose le volume comme critère d'entrée sur Google, montre où le lire, et chiffre des seuils de validation de niche.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:09:43 — seconde grille de seuils, avec plafond ; couche visuelle : le piège des deux champs homonymes.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-07-7-methode-de-recherche-1]] @00:03:50 — la distinction volume du mot-clé principal / volume total, et son usage en filtrage.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:29:42 — la vérification croisée entre trois outils, qui chiffre l'écart de mesure.
 
 ## Concepts liés
 
 - [[Effet wow]] — critère opposé ; contradiction déclarée depuis cette page.
+- [[Longue traîne]] — voisinage : explique pourquoi un faible volume peut être plus rentable qu'un fort.
+- [[Keyword difficulty]] — voisinage : se filtre conjointement, et souffre du même écart entre outils.
+- [[Google Keyword Planner]] — voisinage : la mesure de référence, gratuite.
+- [[Semrush]] — voisinage : l'outil qui sous-estime d'un tiers.
 - [[Demande existante vs interruption]] — cadre général dont le volume de recherche est le test d'entrée (cité dans cette page, aucune relation déclarée).
 - [[Flux produit]] — récupère les termes validés ici pour les rendre lisibles par Google (cité dans cette page, aucune relation déclarée).
