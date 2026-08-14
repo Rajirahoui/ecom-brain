@@ -1,8 +1,8 @@
 ---
 type: brain
 title: Cerveau ORCHESTRATEUR — le chef (route, arbitre, tient le fil)
-updated: 2026-07-09
-tags: [ecom, brain, orchestrateur, routing, dispatch]
+updated: 2026-08-14
+tags: [ecom, brain, orchestrateur, routing, dispatch, pre-vol]
 aliases:
   - Orchestrateur
   - Chef
@@ -22,48 +22,102 @@ aliases:
 
 | Il possède | Détail | Ailleurs c'est |
 |---|---|---|
-| **Table de dispatch** | intention/phrase de Raji → mode + cerveau(x) + ordre | §3 |
+| **Pré-vol** | quel skill de réflexion s'impose AVANT d'agir | §2 |
+| **Tables de routage** | signal de Raji → mode + étape + pilote + **skills exacts** + gate | §3 |
 | **Arbitrage** | qui gagne quand deux cerveaux se contredisent | §4 |
 | **Fil de session** | protocole ouvrir → agir → fermer | §5 |
 | **Contrat de handoff** | ce que chaque cerveau reçoit / rend | §6 |
 
-Tout le reste est **lié, pas recopié** : routing modes → CLAUDE.md · étapes 0→10 → 📖 PLAYBOOK · gates → [[00_CERVEAU_MERE/05_SHIP GATE]] + [[00_CERVEAU_MERE/04_Conformité HALAL]] · skills → Skills — carte d'intégration · état vivant → 🗂️ DASHBOARD.
+Tout le reste est **lié, pas recopié** : modes → CLAUDE.md · étapes 0→10 → 📖 PLAYBOOK · gates → [[00_CERVEAU_MERE/05_SHIP GATE]] + [[00_CERVEAU_MERE/04_Conformité HALAL]] · détail d'un skill → Skills — carte d'intégration · état vivant → 🗂️ DASHBOARD.
+
+> [!note] Les tables §3 sont lues par une machine
+> `_Scripts/route.py` les parse et injecte la ligne qui matche dans le contexte de chaque prompt (hook `UserPromptSubmit`). D'où les balises `<!-- ROUTES:START/END -->` et la **colonne 1 en mots-clés backtickés** : c'est la clé de match. Ajouter une route = ajouter une ligne ici, nulle part ailleurs. Vérifier : `python3 _Scripts/route.py --lint`.
 
 ---
 
-## 2. Réflexe d'ouverture (à chaque demande de Raji)
+## 2. Pré-vol — réfléchir avant d'agir (obligatoire, avant le routage)
 
-1. **Router le mode** (cf CLAUDE.md § Modes & Routing) : créer/optimiser/lancer un store → **OPÉRATIONNEL** · capturer/rappeler une connaissance → **INTELLIGENCE**. Ambigu → tâche opé + dépôt passif wiki après.
-2. Si OPÉRATIONNEL : **lire 🗂️ DASHBOARD § Prochaine action** avant tout (anti-doublon + reprise).
-3. Identifier l'**étape du pipeline** concernée → déléguer au cerveau pilote (table §3).
-4. Poser les **gates au bon moment** (HALAL en amont, SHIP GATE aux étapes 4-8), jamais seulement à la fin.
+> [!danger] Un skill de méthode passe AVANT l'étape, jamais pendant
+> Ces skills ne sont pas des exécutants : ils décident *comment* on va travailler. On les invoque avant d'ouvrir le moindre fichier de production. Sauter le pré-vol est le défaut n°1 du chef.
+
+| Ce que la demande est | Skill à invoquer d'abord | Ce qu'il produit |
+|---|---|---|
+| Construire / refondre quelque chose qui n'existe pas encore (niche, offre, design, script, structure du vault) | `superpowers:brainstorming` | classification (spike/bounded/architectural) + design validé par Raji **avant** écriture |
+| « ça marche pas », résultat inattendu, échec silencieux, chiffre qui surprend | `superpowers:systematic-debugging` | hypothèse testée, pas un patch au jugé |
+| Design approuvé, exécution en ≥ 3 étapes | `superpowers:writing-plans` puis `superpowers:executing-plans` | plan écrit, étapes cochables, reprise possible après coupure |
+| Avant d'annoncer « c'est fait » | `superpowers:verification-before-completion` | preuve d'exécution, pas une déclaration |
+| Écrire ou modifier du code dans `_Scripts/` | `superpowers:test-driven-development` | test rouge d'abord — les scripts d'ingest touchent des données non reproductibles |
+| Relire un livrable de code | `superpowers:requesting-code-review` · `/code-review` | revue structurée |
+
+**Règle de préséance** : pré-vol (§2) → routage (§3) → gate (§4). Un gate ne rattrape jamais un pré-vol sauté.
 
 ---
 
-## 3. Table de dispatch — intention → cerveau
+## 3. Réflexe de routage (à chaque demande de Raji)
 
-> [!info] Lecture
-> « Quand Raji dit X (ou qu'on en est à l'étape Y), qui pilote ? » Une seule réponse par ligne. L'orchestrateur délègue, il ne fait pas.
+1. **Pré-vol** (§2) — la demande appelle-t-elle un skill de méthode ? Si oui, il passe en premier.
+2. **Mode** — trois seulement : **OPÉ** (un store avance) · **INTEL** (une connaissance entre ou sort) · **ATELIER** (l'outillage ou le vault lui-même). Ambigu → faire la tâche opé, puis dépôt passif wiki.
+3. **Ligne de route** — trouver le signal dans la table du mode ci-dessous. Elle donne l'étape, le pilote, les skills exacts, le gate.
+4. **Si OPÉ** — lire `🗂️ DASHBOARD` § Prochaine action avant d'agir (anti-doublon + reprise).
+5. **Gates au bon moment** — HALAL en amont, SHIP GATE pendant les étapes 4-8, jamais seulement à la fin.
 
-| Intention / signal de Raji | Étape | Mode | Cerveau pilote | Gate à poser |
+> [!info] Lecture d'une table
+> Une ligne = une réponse. Colonne 1 = les mots qui déclenchent (clé de match du hook). L'orchestrateur délègue au pilote, il ne produit pas.
+
+<!-- ROUTES:START -->
+
+### 3A. Mode OPÉRATIONNEL — un store avance
+
+| Signal (mots déclencheurs) | Étape | Pilote | Skills exacts | Gate |
 |---|---|---|---|---|
-| « nouvelle niche », « on lance X » | 0-1 | OPÉ | orchestrateur (anti-doublon 🗂️ DASHBOARD) puis persona | — |
-| « le nom », « la marque », « le positionnement », « le ton » | 2a | OPÉ | marque → BRIEF § 0 (une marque par niche) | HALAL (aucune promesse dans le nom) |
-| « construis le persona », « c'est qui le client » | 2b | OPÉ | persona → BRIEF § 1-3, 5-8 | HALAL amont (angle/preuve vrais) |
-| « le prix », « l'offre », « la garantie » | 3 | OPÉ | offres | HALAL (urgence réelle) |
-| « le design », « le blueprint », « les sections » | 4 | OPÉ | design | CRO + Brand (intégrés) |
-| « écris la copy », « le hero », « la FAQ » | 5 | OPÉ | copy | HALAL (zéro claim inventé) |
-| « build le store », « crée les produits » | 6 | OPÉ | Recette build Shopify (MCP) | tous (DRAFT) |
-| « le SEO », « les meta », « le schema » | 7a | OPÉ | passe SEO (carte §4) | SEO |
-| « Merchant Center », « le flux produit », « GMC », « produits refusés » | 7b | OPÉ | Merchant Center et flux produit | HALAL (délai décomposé et constaté) |
-| « on peut publier ? », « SHIP GATE » | 8 | OPÉ | [[00_CERVEAU_MERE/05_SHIP GATE]] | **les 5, ordre strict** |
-| « le lancement », « les ads », « le plan 30j » | 9 | OPÉ | marketing | HALAL images |
-| « ça a converti ? », « les analytics » | 10 | OPÉ→INTEL | marketing → ingest wiki | — |
-| « où en sommes-nous » | — | OPÉ | orchestrateur → 🗂️ DASHBOARD § Prochaine action | — |
-| « ingest », « query », « lint », dépôt dans `raw/` | — | INTEL | [[wiki/index]] (catalogue) puis [[wiki/_SCHEMA]] (règles du mode) | — |
+| `nouvelle niche` · `on lance` · `je veux vendre` · `anti-doublon` | 0-1 | anti-doublon `🗂️ DASHBOARD`, puis `04_CERVEAU_NICHE_ET_SOURCING` (grille par canal : Meta ≠ Google) | `superpowers:brainstorming` · `keyword-research` · `serp-analysis` · `competitor-analysis` | — |
+| `le nom` · `la marque` · `le positionnement` · `le ton` · `la voix` | 2a | `02_CERVEAU_CREATION_ET_CONVERSION/marque` → BRIEF § 0 | `marketing-skills:product-marketing-context` · `marketing-skills:marketing-psychology` | HALAL (aucune promesse dans le nom) |
+| `le persona` · `c'est qui le client` · `à qui on vend` · `les objections` | 2b | `02_CERVEAU_CREATION_ET_CONVERSION/persona` → BRIEF § 1-3, 5-8 | `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `marketing-skills:competitor-profiling` · `keyword-research` | HALAL amont (angle/preuve vrais) |
+| `le prix` · `l'offre` · `la garantie` · `le bundle` · `l'urgence` | 3 | `02_CERVEAU_CREATION_ET_CONVERSION/offres` | `marketing-skills:pricing-strategy` · `marketing-skills:lead-magnets` · `marketing-skills:marketing-psychology` | HALAL (urgence RÉELLE only) |
+| `le design` · `le blueprint` · `les sections` · `la maquette` · `les couleurs` | 4 | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design` | `ui-ux-pro-max:ui-ux-pro-max` · `marketing-skills:page-cro` · `marketing-skills:form-cro` · `marketing-skills:popup-cro` · `web-design-guidelines` | Brand + CRO (intégrés) |
+| `la copy` · `le hero` · `la FAQ` · `les textes` · `la fiche produit` | 5 | `02_CERVEAU_CREATION_ET_CONVERSION/copy` | `marketing-skills:copywriting` · `marketing-skills:copy-editing` · `humanizer:humanizer` · `seo-content-writer` | HALAL (zéro claim inventé) |
+| `build` · `crée les produits` · `le store` · `le thème` · `liquid` | 6 | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)` | `shopify-liquid-themes` · `liquid-theme-a11y` · `shopify-plugin:shopify-liquid` · `playwright-cli` + MCP Shopify (`switch-shop` → `get-shop-info` avant toute écriture) | tous — produits en `DRAFT` |
+| `le SEO` · `les meta` · `le schema` · `les balises` · `le maillage` | 7a | `01_CERVEAU_INTENTION_ET_VEILLE` | `claude-seo:seo-ecommerce` · `claude-seo:seo-schema` · `meta-tags-optimizer` · `on-page-seo-auditor` · `marketing-skills:ai-seo` | SEO |
+| `merchant center` · `gmc` · `le flux produit` · `produits refusés` | 7b | `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit` | `claude-seo:seo-ecommerce` | HALAL (délai décomposé ET constaté par commande test) |
+| `publier` · `on publie` · `ship gate` · `c'est prêt` · `go live` | 8 | [[00_CERVEAU_MERE/05_SHIP GATE]] | `superpowers:verification-before-completion` · `playwright-cli` · `claude-seo:seo-visual` · `claude-seo:seo-page` | **les 5, ordre strict — GO de Raji = seul déclencheur** |
+| `le lancement` · `les ads` · `le plan 30j` · `les créas` · `meta` · `tiktok` | 9 | `05_CERVEAU_META_ADS` (payant) + `01_CERVEAU_INTENTION_ET_VEILLE` (organique/Google) | `marketing-skills:launch-strategy` · `marketing-skills:paid-ads` · `marketing-skills:ad-creative` · `marketing-skills:analytics-tracking` · `marketing-skills:ab-test-setup` | HALAL images (zéro visage d'homme, aucune femme) |
+| `ça a converti` · `les analytics` · `les chiffres du store` · `le roas` | 10 | `05_CERVEAU_META_ADS` puis bascule INTEL (3B) | `performance-reporter` · `dataviz` · `rank-tracker` + MCP `run-analytics-query` | — |
+| `où en sommes-nous` · `on en est où` · `reprise` | — | `🗂️ DASHBOARD` § Prochaine action | — | — |
+
+### 3B. Mode INTELLIGENCE — une connaissance entre ou sort
+
+Règles complètes du mode : [[wiki/_SCHEMA]]. Catalogue à lire en premier : [[wiki/index]].
+
+| Signal (mots déclencheurs) | Opération | Pilote | Skills exacts | Gate |
+|---|---|---|---|---|
+| `ingest` · `ingère` · un fichier ou une URL déposés · `raw/` | Ingest (high-touch) | [[wiki/index]] puis [[wiki/_SCHEMA]] § Opérations | `firecrawl` (si URL vivante) | 3-6 claims présentées, **attendre l'OK** — jamais de batch |
+| `concept-extract` · `les concepts de` · `extrais les entités` | Concept-extract (couche 2) | `/concept-extract <slug-source>` | — | anti-doublon 3 passes, gate avant écriture |
+| `transcris` · `cette vidéo` · une URL vidéo · `skool` | Transcribe | `/ingest-video` · `_Scripts/transcribe.sh` · `_Scripts/skool_pipeline.py` | — | s'arrête à `raw/` — capturer n'est pas ingérer |
+| `qu'est-ce qu'on sait sur` · `query` · `on a déjà vu` | Query | [[wiki/index]] | — | citations `(source: [[slug]])` obligatoires · wiki insuffisant = le dire |
+| `lint` · `le wiki est à jour` · `des contradictions` | Lint | [[wiki/_SCHEMA]] § Opérations | — | triage seul, **zéro auto-fix** |
+| `claude.md est trop long` · `le vault a dérivé` · `hygiène` | Hygiène du noyau | [[wiki/_SCHEMA]] § Opérations | — | accord de Raji obligatoire — le noyau est la constitution |
+| `feedback loop` · `retour d'expérience` · `les données du store` | Feedback loop | `raw/` d'abord, wiki ensuite | `performance-reporter` · `dataviz` | — |
+
+### 3C. Mode ATELIER — l'outillage ou le vault lui-même
+
+Ni un store n'avance, ni une connaissance n'entre. Hub : `_Systeme/00_Outillage`.
+
+| Signal (mots déclencheurs) | Pilote | Skills exacts | Gate |
+|---|---|---|---|
+| `le script` · `le pipeline` · `ça plante` · `l'ingest est bloqué` | `_Scripts/` + `_Systeme/00_Outillage` | `superpowers:systematic-debugging` (diagnostiquer) · `superpowers:test-driven-development` (écrire) · `python-development:python-pro` | jamais de patch avant hypothèse testée |
+| `le graph` · `les liens` · `les lobes` · `obsidian` · `une base` | `python3 _Scripts/graph_audit.py` → `_Scripts/delink.py --dry-run` | `obsidian:obsidian-markdown` · `obsidian:obsidian-bases` · `obsidian:obsidian-cli` | discipline de liens (CLAUDE.md § Architecture) |
+| `le routage` · `claude.md` · `l'architecture du vault` · `un cerveau` | ce fichier §3 + CLAUDE.md | `superpowers:brainstorming` **obligatoire** | accord explicite de Raji |
+| `une permission` · `un hook` · `settings` · `ça me demande l'autorisation` | `.claude/settings.json` | `update-config` | **Raji seul écrit `settings.json`** — le classifieur bloque l'agent, et c'est sain |
+| `souviens-toi` · `la mémoire` · `note ça pour plus tard` | `~/.claude/projects/<vault>/memory/` | `memory-management` | un fait par fichier + pointeur dans `MEMORY.md` |
+| `commit` · `checkpoint` · `git` | repo racine = ce vault | `caveman:caveman-commit` | message en anglais, jamais de push non demandé |
+
+<!-- ROUTES:END -->
 
 > [!tip] Demande transversale
 > Une demande qui touche plusieurs cerveaux (ex. « refais la page produit ») se décompose : l'orchestrateur ordonne persona (source) → offres → design → copy, chacun citant le champ du BRIEF. Jamais un cerveau aval qui réinvente l'amont.
+
+> [!warning] Aucune ligne ne matche
+> Ne pas improviser un pilote. Remonter d'un cran : quel **mode** ? puis quel **cerveau** possède ce genre de connaissance (CLAUDE.md § Source de vérité) ? Si la demande crée un besoin récurrent, elle mérite une ligne ici — la proposer à Raji.
 
 ---
 
@@ -124,6 +178,8 @@ Détail de la répartition : Skills — carte d'intégration § skills partagés
 
 ## 8. Anti-patterns du chef
 
+- **Sauter le pré-vol** (§2). Se jeter sur un fichier de production parce que la demande « a l'air simple ». C'est le défaut le plus coûteux : un design non validé se découvre après l'écriture, pas avant.
+- **Router à l'instinct alors qu'une ligne existe.** Les tables §3 sont la liste blanche. Improviser un pilote produit un livrable qui ne cite aucun champ du BRIEF.
 - **Faire le travail d'un exécutant.** L'orchestrateur ne rédige pas de copy, ne dessine pas : il délègue et valide contre le BRIEF + gate.
 - **Réciter au lieu de lier.** Copier le pipeline/gates ici = dette. Toujours un wikilink.
 - **Sauter 🗂️ DASHBOARD à l'ouverture.** Risque de doublon de niche ou de reprise à la mauvaise étape.

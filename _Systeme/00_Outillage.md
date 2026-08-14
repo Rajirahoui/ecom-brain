@@ -45,8 +45,34 @@ Le code vit dans `_Scripts/`, pas ici. Les recettes ci-dessus s'y adossent :
 
 | Script | Rôle |
 |---|---|
+| `_Scripts/route.py` | lit les tables de routage de `00_CERVEAU_MERE/00_Orchestrateur` § 3 et rend la ligne qui matche une demande — `--lint`, `--test "phrase"`, `--hook` |
+| `_Scripts/test_route.py` | tests du routeur (20 assertions, zéro dépendance) — à relancer après toute modification des tables § 3 |
+| `_Scripts/skool_pipeline.py` | téléchargement HLS → Whisper → transcript daté + images clés ; idempotent |
 | `_Scripts/transcribe.sh` | vidéo (URL ou fichier) → transcript horodaté dans `raw/transcripts/` |
 | `_Scripts/srt2md.py` | sous-titres → markdown horodaté |
 | `_Scripts/graph_audit.py` | mesure la santé du graph et le respect de la discipline de liens |
 | `_Scripts/delink.py` | applique la discipline : dégrade en chemin code-inline tout wikilink qui la viole |
 | `_Scripts/relink.py` | réécrit les wikilinks après un déplacement de fichiers |
+
+## Hook de routage — à poser par Raji
+
+> [!warning] Un agent ne peut pas s'accorder ses propres permissions
+> Le classifieur bloque toute écriture de l'agent dans `.claude/settings.json`. C'est sain et ça restera vrai (même motif que `yt-dlp` le 2026-08-13). Le bloc ci-dessous se colle **à la main**, dans `.claude/settings.json`, à côté de `permissions` :
+
+```json
+"hooks": {
+  "UserPromptSubmit": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "python3 \"$CLAUDE_PROJECT_DIR/_Scripts/route.py\" --hook"
+        }
+      ]
+    }
+  ]
+}
+```
+
+Effet : à chaque prompt, la ligne de route qui correspond (mode, étape, pilote, skills exacts, gate) est injectée dans le contexte **avant** que Claude réponde. Le routage cesse de dépendre de la discipline de lecture de l'agent.
+Sans le hook, tout marche quand même — le routage redevient simplement manuel (`python3 _Scripts/route.py --test "…"` ou lecture directe de `00_Orchestrateur` § 3).

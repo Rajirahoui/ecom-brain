@@ -1,7 +1,7 @@
 ---
 type: ressource
 title: Skills — carte d'intégration (skills & MCP par étape du pipeline)
-updated: 2026-07-07
+updated: 2026-08-14
 tags: [ecom, skills, mcp, pipeline, integration]
 ---
 
@@ -11,6 +11,27 @@ tags: [ecom, skills, mcp, pipeline, integration]
 > Pipeline de référence : [[📖 PLAYBOOK]]. Schéma général : [[CLAUDE.md]]. Résultat par niche : `Niches/<niche>/`.
 
 > **Hub outillage** : [[_Systeme/00_Outillage]].
+
+---
+
+## 0. Skills de méthode — ils passent AVANT l'étape
+
+> [!danger] Deux familles qui ne se mélangent pas
+> Les skills des §1-7 ci-dessous sont des **exécutants** : ils font un travail spécialisé *dans* une étape du pipeline. Les skills ci-dessous sont des **méthodes** : ils décident *comment* on va travailler, et s'invoquent **avant** d'ouvrir le moindre fichier de production. Un exécutant appelé sans sa méthode produit vite quelque chose de faux.
+
+| Skill | Se déclenche quand | Ce qu'il impose |
+|---|---|---|
+| `superpowers:brainstorming` | on construit ou refond ce qui n'existe pas : niche, offre, blueprint, script, structure du vault | classe la demande (spike / bounded / architectural), puis **design présenté et approuvé par Raji avant toute écriture**. Le gate d'approbation ne se saute jamais, même sur du « simple ». |
+| `superpowers:systematic-debugging` | « ça marche pas », résultat inattendu, échec silencieux, chiffre qui surprend | hypothèse formulée puis testée avant tout correctif. Interdit le patch au jugé — celui qui a coûté 5 h de machine le 2026-08-14 (`setsid` inexistant sur macOS). |
+| `superpowers:writing-plans` → `superpowers:executing-plans` | design approuvé, exécution en ≥ 3 étapes | plan écrit et cochable → reprise possible après coupure de session |
+| `superpowers:verification-before-completion` | avant de dire « c'est fait » — et systématiquement à l'étape 8 | preuve d'exécution, pas une déclaration |
+| `superpowers:test-driven-development` | écrire/modifier du code dans `_Scripts/` | test rouge d'abord. Ces scripts touchent des données non reproductibles (tokens à 24 h, transcriptions de 45 h). |
+| `superpowers:requesting-code-review` · `/code-review` | un livrable de code est prêt | revue structurée avant commit |
+| `superpowers:using-superpowers` | à l'ouverture de session | rappelle que le check des skills précède **toute** réponse, y compris une question de clarification |
+
+Quand quoi : `00_CERVEAU_MERE/00_Orchestrateur` § 2 (table de pré-vol) — c'est la source de vérité du *déclenchement*. Cette page-ci dit *pourquoi* et *ce que le skill impose*.
+
+**Autres skills de méthode disponibles, non routés** (aucune ligne de route à ce jour — les invoquer sur demande explicite de Raji) : `superpowers:subagent-driven-development` · `superpowers:dispatching-parallel-agents` · `superpowers:using-git-worktrees` · `superpowers:finishing-a-development-branch` · `superpowers:writing-skills` · `codebase-design` · `writing-for-agents`.
 
 ---
 

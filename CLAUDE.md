@@ -8,14 +8,33 @@
 
 ## 🔀 Modes & Routing (lire en premier)
 
-Projet **opérationnel par défaut**, **intelligence à la demande**.
+Deux gestes, dans cet ordre, avant toute action : **réfléchir** (pré-vol), puis **router** (mode → ligne de route).
+
+### 1. Pré-vol — un skill de méthode passe avant l'étape
+
+| La demande est… | Skill invoqué D'ABORD |
+|---|---|
+| construire/refondre ce qui n'existe pas (niche, offre, design, script, structure du vault) | `superpowers:brainstorming` — classification + design validé par Raji **avant** d'écrire |
+| « ça marche pas », résultat inattendu, échec | `superpowers:systematic-debugging` |
+| design approuvé, exécution en ≥ 3 étapes | `superpowers:writing-plans` → `superpowers:executing-plans` |
+| avant d'annoncer « c'est fait » | `superpowers:verification-before-completion` |
+| écrire du code dans `_Scripts/` | `superpowers:test-driven-development` |
+
+Détail et cas limites : `00_CERVEAU_MERE/00_Orchestrateur` § 2. **Un gate ne rattrape jamais un pré-vol sauté.**
+
+### 2. Mode — trois, jamais plus
 
 | Mode | Quand | Piloté par | Touche |
 |---|---|---|---|
-| **OPÉRATIONNEL** (défaut) | "nouvelle niche", "go store X", brief, design, copy, build, offre, lancement, "où en sommes-nous" | `00_CERVEAU_MERE/00_Orchestrateur.md` (chef) → `📖 PLAYBOOK.md` + le cerveau de l'étape | Niches/, DASHBOARD, Shopify (MCP) |
-| **INTELLIGENCE** (wiki) | ingest · query · lint · transcribe · concept-extract · une URL ou un fichier déposé · "qu'est-ce qu'on sait sur X" | **[[wiki/_SCHEMA]]** (couches, conventions, opérations, règles) + `wiki/index.md` | wiki/ seulement |
+| **OPÉRATIONNEL** (défaut) | un store avance : "nouvelle niche", brief, offre, design, copy, build, SEO, ship, lancement, "où en sommes-nous" | `00_CERVEAU_MERE/00_Orchestrateur.md` § 3A → `📖 PLAYBOOK.md` + le cerveau de l'étape | Niches/, DASHBOARD, Shopify (MCP) |
+| **INTELLIGENCE** (wiki) | une connaissance entre ou sort : ingest · query · lint · transcribe · concept-extract · une URL ou un fichier déposé · "qu'est-ce qu'on sait sur X" | § 3B → **[[wiki/_SCHEMA]]** (couches, conventions, opérations, règles) + `wiki/index.md` | wiki/, raw/ |
+| **ATELIER** (outillage) | ni l'un ni l'autre : un script, le graph, une permission, le routage lui-même, la mémoire, un commit | § 3C → `_Systeme/00_Outillage` + `_Scripts/` | `_Scripts/`, `_Systeme/`, `.claude/`, racine |
 
-**Règle de routing :** une demande qui *crée, optimise ou lance* un store ou une niche va en OPÉRATIONNEL ; une demande qui *capture, synthétise ou rappelle* une connaissance va en INTELLIGENCE. Si ambigu : faire la tâche opé, puis **déposer passivement** une note dans le wiki.
+**Règle de routing :** *crée / optimise / lance un store* → OPÉRATIONNEL · *capture / synthétise / rappelle une connaissance* → INTELLIGENCE · *répare ou améliore la machine qui fait les deux* → ATELIER. Si ambigu entre les deux premiers : faire la tâche opé, puis **déposer passivement** une note dans le wiki.
+
+### 3. Ligne de route — l'unique table de dispatch
+
+Signal → étape → pilote → **skills exacts** → gate : `00_CERVEAU_MERE/00_Orchestrateur` § 3 (trois tables, une par mode). Elle est aussi lue par `_Scripts/route.py`, qui injecte la ligne qui matche au début de chaque prompt. Aucune route ne s'écrit ailleurs.
 
 > [!note] Lire [[wiki/_SCHEMA]] dès qu'on entre en mode INTELLIGENCE
 > Tout le mode y vit — layout, frontmatter, les 7 opérations, labels de confiance, formats. Il est hors de ce fichier exprès : une session opérationnelle ne le charge jamais.
@@ -49,6 +68,7 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
 
 | Type de connaissance | Vit dans | PAS dans |
 |---|---|---|
+| La route d'une demande (signal → étape → pilote → skills → gate) | `00_CERVEAU_MERE/00_Orchestrateur` § 3 | ici, la carte skills, le PLAYBOOK |
 | La méthode (le pipeline usine, l'ordre des étapes) | `📖 PLAYBOOK.md` | wiki |
 | L'expertise ET les recettes d'un cerveau (construire un persona, une offre, un design, une campagne…) | le dossier du **cerveau concerné** | PLAYBOOK/wiki |
 | Ce qui est vrai sur toutes les niches (entité juridique, refus, planchers, catalogue, stratégie, gates) | `00_CERVEAU_MERE/` | les cerveaux spécialisés |
@@ -199,6 +219,9 @@ Ces quatre-là valent sur **tous** les stores, à toutes les étapes. Le reste d
 
 ## 🧰 Skills & MCP
 
-Chaque cerveau **orchestre des skills existants** au lieu de réinventer. La répartition complète vit dans `_Systeme/Skills — carte d'intégration`, et chaque hub de cerveau liste les siens — les consulter là, pas ici.
+Chaque cerveau **orchestre des skills existants** au lieu de réinventer. Deux familles, et elles ne se mélangent pas :
 
-Constante quel que soit le skill : images produit via `mcp nanobanana`, **règles halal appliquées** (zéro visage d'homme visible, aucune femme).
+- **Skills de méthode** (`superpowers:*`) — ils décident *comment* on travaille, et passent **avant** l'étape. Table de pré-vol ci-dessus, détail dans `00_CERVEAU_MERE/00_Orchestrateur` § 2.
+- **Skills d'exécution** (marketing, seo, shopify, ui-ux, obsidian…) — ils font le travail spécialisé *dans* une étape. Quel skill à quelle étape : les tables `00_Orchestrateur` § 3 · pourquoi et comment l'appeler : `_Systeme/Skills — carte d'intégration`.
+
+Constante quel que soit le skill : images produit via `mcp nanobanana`, **règles halal appliquées** (zéro visage d'homme visible, aucune femme). Tout output d'un skill passe le gate HALAL avant d'entrer dans un livrable — les skills marketing génériques proposent volontiers fausse urgence et faux avis.

@@ -17,27 +17,33 @@ tags: [ecom, dashboard]
 ## ⏭️ Prochaine action
 
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
-> **Aucune niche en cours.** Le vault se remplit avant d'ouvrir la première niche.
->
-> **→ INGEST WIKI, module par module, avec le gate.** C'est là que la valeur se crée : le mot à mot est du brut, pas de la connaissance. **Module 05 fait** (17 pages source + 25 concepts + 9 entités). Reste : **09 SEO ON-SITE** (12 leçons, ~45 000 mots) → **13 Google Ads** (16 leçons). Jamais en masse — le filtre qualité *est* le produit.
->
-> Pour chaque module : lire les images clés du dossier `raw/skool-la-meute/frames/<slug>/` (gestes, valeurs saisies, écrans), fusionner avec le mot à mot, puis passer le gate wiki. Chaque transcript d'action porte déjà un callout vers son dossier d'images. **Cibler les fenêtres où la parole est déictique** — sur le module 05, 16 images bien choisies ont donné plus que les 89 autres.
->
-> **⚠️ 200 leçons uniques, pas 202.** Deux doublons mot pour mot subsistent, invisibles à la clé titre+durée parce que la même vidéo est publiée dans deux cours sous un titre réécrit : « 17. Méga Menu (obligatoire) » (cours 5) = « 5. Création du méga-menu » (cours 9), et « 5. Recherche de Niche » (cours 13) = « Pré-requis avant de te lancer » (cours 6). Le méga menu est **déjà ingéré** via le module 05 — ne pas le refaire. Détection qui marche : `(durée, nombre de mots)` sur les transcripts, pas encore codée dans `_Scripts/skool_pipeline.py`.
->
-> **Transcription TERMINÉE le 2026-08-14 21:16** — **202/202 leçons, 45 h, 633 033 mots** dans `raw/transcripts/`. Couche visuelle : **133 leçons, ~4 200 images** dans `raw/skool-la-meute/frames/` (671 Mo, gitignoré), **non encore décrites**. Pipeline : `_Scripts/skool_pipeline.py` — `list` pour l'état, `run --group action|cours|lives`, `run --tout` pour les écartées, `redup`, `frames-dedupe`.
->
-> **`frames-dedupe` reste à lancer** : `python3 _Scripts/skool_pipeline.py frames-dedupe --seuil 8` écarterait **894 images sur 4 212 (21,2 %)** sans perte de contenu. Il **supprime** des fichiers → le classifieur de permissions le bloque. À autoriser par Raji, comme `yt-dlp` l'a été. Non bloquant : on peut ingérer sans.
->
-> **Périmètre (décision Raji, 2026-08-14)** : Introduction, État d'Esprit & Organisation et les 31 rediffusions de lives sont écartés — 45 leçons, 44 h, ni méthode ni geste. Ils restent dans l'inventaire et se retraitent avec `run --tout`.
->
-> Source énumérée : `raw/skool-la-meute/_inventaire.json` — 34 cours, **380 leçons**, dont **247 retenues (88,9 h)** et **133 doublons écartés**.
->
-> **Reste dû par Raji** : connexion `https://qamar-ecom.mykajabi.com/login` (Qamar Ecom) sur la fenêtre Playwright. Si Kajabi sert du DRM, on ne contourne pas. Plus les 4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale` — trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale.
->
-> **Attention tokens** : les tokens Mux (`_tokens.json`, non versionné) ont été rafraîchis le **14/08 19:31**, donc périmés vers le **15/08 19:31**. Ils ne servent plus qu'à retraiter les écartées ou à ré-extraire des images — les rejouer depuis le navigateur connecté avant tout nouveau run.
->
-> **Leçon d'énumération (2026-08-13)** : dédupliquer sur l'ID de vidéo n'écarte **rien** ici — La Meute héberge deux formations dont les modules communs ont été ré-uploadés. La clé qui marche est **titre + durée**. L'ID prouve l'identité, jamais la différence.
+> **→ Ingest wiki du module 09 SEO ON-SITE** (12 leçons, ~45 000 mots), puis 13 Google Ads (16 leçons). Module par module, avec le gate — jamais en masse.
+> Aucune niche en usine : le vault se remplit avant d'ouvrir la première. Détail du chantier ci-dessous.
+
+## 🔬 Chantier en cours — ingest La Meute
+
+> [!abstract]- Où on en est (corpus complet, wiki à peine entamé)
+> **Transcription terminée le 2026-08-14 21:16** — 202/202 leçons, 45 h, 633 033 mots dans `raw/transcripts/`. Couche visuelle : 133 leçons, ~3 300 images dans `raw/skool-la-meute/frames/` (gitignoré) après `frames-dedupe` (894 écartées sur 4 212).
+> **Module 05 ingéré** : 17 pages source + 25 concepts + 9 entités. Reste **09 SEO ON-SITE** (12 leçons) → **13 Google Ads** (16 leçons).
+> Source énumérée : `raw/skool-la-meute/_inventaire.json` — 34 cours, 380 leçons, 247 retenues (88,9 h), 133 doublons écartés.
+> **Périmètre (décision Raji, 2026-08-14)** : Introduction, État d'Esprit & Organisation et les 31 rediffusions de lives écartés — 45 leçons, 44 h, ni méthode ni geste. Ils restent dans l'inventaire, `run --tout` les retraite.
+
+> [!tip]- Méthode par module (ce qui a marché sur le 05)
+> Lire les images clés de `raw/skool-la-meute/frames/<slug>/` — gestes, valeurs saisies, écrans — fusionner avec le mot à mot, puis passer le gate wiki. Chaque transcript d'action porte déjà un callout vers son dossier d'images.
+> **Cibler les fenêtres où la parole est déictique** (« vous cliquez ici », « j'ai mis quelques filtres ») : sur le module 05, 16 images bien choisies ont donné plus que les 89 autres.
+
+> [!warning]- Pièges connus avant d'ingérer
+> **200 leçons uniques, pas 202.** Deux doublons mot pour mot échappent à la clé titre+durée, parce que la même vidéo est publiée dans deux cours sous un titre réécrit : « 17. Méga Menu (obligatoire) » (cours 5) = « 5. Création du méga-menu » (cours 9) · « 5. Recherche de Niche » (cours 13) = « Pré-requis avant de te lancer » (cours 6). Le méga menu est **déjà ingéré** via le module 05 — ne pas le refaire. Détection qui marche : `(durée, nombre de mots)` sur les transcripts, **pas encore codée** dans `_Scripts/skool_pipeline.py`.
+> **Leçon d'énumération (2026-08-13)** : dédupliquer sur l'ID vidéo n'écarte rien — les modules communs aux deux formations ont été ré-uploadés. L'ID prouve l'identité, jamais la différence.
+> **Tokens Mux** (`_tokens.json`, non versionné) : rafraîchis le 14/08 19:31, périmés vers le 15/08 19:31. Ils ne servent plus qu'à retraiter les écartées ou ré-extraire des images — les rejouer depuis le navigateur connecté avant tout nouveau run.
+
+> [!question]- Ce que Raji doit encore fournir
+> - Connexion `https://qamar-ecom.mykajabi.com/login` (Qamar Ecom) sur la fenêtre Playwright. Si Kajabi sert du DRM, **on ne contourne pas**.
+> - Les 4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale` : trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale.
+> - Le hook de routage dans `.claude/settings.json` (ligne prête — `_Scripts/route.py`). Un agent ne peut pas s'accorder ses propres permissions.
+
+> [!info]- Pipeline — commandes
+> `_Scripts/skool_pipeline.py` : `list` (état) · `run --group action|cours|lives` · `run --tout` (écartées) · `redup` · `frames-dedupe --seuil 8`.
 
 ## 🏭 Niches en usine
 
