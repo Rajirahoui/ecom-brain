@@ -10,3 +10,15 @@ wiki/.index/
 
 # Artefacts de session Playwright MCP (snapshots, logs console) — régénérables
 .playwright-mcp/
+
+# Tokens Mux signés (~24 h de validité) — jamais versionnés, jamais partagés
+raw/skool-la-meute/_tokens.json
+
+# Images clés extraites des vidéos (binaires, volumineuses, réextractibles)
+raw/skool-la-meute/frames/
+
+# Journal d'exécution du pipeline (transitoire)
+raw/skool-la-meute/_run.log
+
+# Bytecode Python des scripts du vault
+__pycache__/
