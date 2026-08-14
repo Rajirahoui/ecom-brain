@@ -107,7 +107,7 @@ Ni un store n'avance, ni une connaissance n'entre. Hub : `_Systeme/00_Outillage`
 | `le script` · `le pipeline` · `ça plante` · `l'ingest est bloqué` | `_Scripts/` + `_Systeme/00_Outillage` | `superpowers:systematic-debugging` (diagnostiquer) · `superpowers:test-driven-development` (écrire) · `python-development:python-pro` | jamais de patch avant hypothèse testée |
 | `le graph` · `les liens` · `les lobes` · `obsidian` · `une base` | `python3 _Scripts/graph_audit.py` → `_Scripts/delink.py --dry-run` | `obsidian:obsidian-markdown` · `obsidian:obsidian-bases` · `obsidian:obsidian-cli` | discipline de liens (CLAUDE.md § Architecture) |
 | `le routage` · `claude.md` · `l'architecture du vault` · `un cerveau` | ce fichier §3 + CLAUDE.md | `superpowers:brainstorming` **obligatoire** | accord explicite de Raji |
-| `une permission` · `un hook` · `settings` · `ça me demande l'autorisation` | `.claude/settings.json` | `update-config` | **Raji seul écrit `settings.json`** — le classifieur bloque l'agent, et c'est sain |
+| `une permission` · `un hook` · `settings` · `ça me demande l'autorisation` | `.claude/settings.json` | `update-config` | le classifieur refuse par défaut. **Il passe si Raji autorise explicitement dans le tour courant** — jamais sur initiative de l'agent, et l'autorisation ne se reporte pas au tour suivant |
 | `souviens-toi` · `la mémoire` · `note ça pour plus tard` | `~/.claude/projects/<vault>/memory/` | `memory-management` | un fait par fichier + pointeur dans `MEMORY.md` |
 | `commit` · `checkpoint` · `git` | repo racine = ce vault | `caveman:caveman-commit` | message en anglais, jamais de push non demandé |
 

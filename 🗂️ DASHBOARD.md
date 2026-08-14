@@ -40,7 +40,7 @@ tags: [ecom, dashboard]
 > [!question]- Ce que Raji doit encore fournir
 > - Connexion `https://qamar-ecom.mykajabi.com/login` (Qamar Ecom) sur la fenêtre Playwright. Si Kajabi sert du DRM, **on ne contourne pas**.
 > - Les 4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale` : trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale.
-> - Le hook de routage dans `.claude/settings.json` (ligne prête — `_Scripts/route.py`). Un agent ne peut pas s'accorder ses propres permissions.
+> - Autoriser les connecteurs **ubersuggest** (routé aux étapes 2 et 7 — chiffres FR réels), Google Calendar et Meltwater, depuis les réglages de connecteurs claude.ai. Sans ubersuggest, le premier persona se construit sans volumes.
 
 > [!info]- Pipeline — commandes
 > `_Scripts/skool_pipeline.py` : `list` (état) · `run --group action|cours|lives` · `run --tout` (écartées) · `redup` · `frames-dedupe --seuil 8`.

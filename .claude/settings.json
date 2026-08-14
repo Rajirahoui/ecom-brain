@@ -2,8 +2,23 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
     "allow": [
-      "mcp__playwright"
+      "mcp__playwright",
+      "Bash(python3 _Scripts/route.py:*)",
+      "Bash(python3 _Scripts/test_route.py)",
+      "Bash(python3 _Scripts/graph_audit.py)"
     ]
   },
-  "enableAllProjectMcpServers": true
+  "enableAllProjectMcpServers": true,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/_Scripts/route.py\" --hook"
+          }
+        ]
+      }
+    ]
+  }
 }

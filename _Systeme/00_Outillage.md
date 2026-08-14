@@ -54,25 +54,22 @@ Le code vit dans `_Scripts/`, pas ici. Les recettes ci-dessus s'y adossent :
 | `_Scripts/delink.py` | applique la discipline : dégrade en chemin code-inline tout wikilink qui la viole |
 | `_Scripts/relink.py` | réécrit les wikilinks après un déplacement de fichiers |
 
-## Hook de routage — à poser par Raji
+## Hook de routage — actif depuis le 2026-08-14
 
-> [!warning] Un agent ne peut pas s'accorder ses propres permissions
-> Le classifieur bloque toute écriture de l'agent dans `.claude/settings.json`. C'est sain et ça restera vrai (même motif que `yt-dlp` le 2026-08-13). Le bloc ci-dessous se colle **à la main**, dans `.claude/settings.json`, à côté de `permissions` :
+`.claude/settings.json` déclare :
 
 ```json
 "hooks": {
   "UserPromptSubmit": [
-    {
-      "hooks": [
-        {
-          "type": "command",
-          "command": "python3 \"$CLAUDE_PROJECT_DIR/_Scripts/route.py\" --hook"
-        }
-      ]
-    }
+    { "hooks": [ { "type": "command",
+        "command": "python3 \"$CLAUDE_PROJECT_DIR/_Scripts/route.py\" --hook" } ] }
   ]
 }
 ```
 
-Effet : à chaque prompt, la ligne de route qui correspond (mode, étape, pilote, skills exacts, gate) est injectée dans le contexte **avant** que Claude réponde. Le routage cesse de dépendre de la discipline de lecture de l'agent.
-Sans le hook, tout marche quand même — le routage redevient simplement manuel (`python3 _Scripts/route.py --test "…"` ou lecture directe de `00_Orchestrateur` § 3).
+Effet : à chaque prompt de Raji, la ligne de route correspondante — mode, étape, pilote, skills exacts, gate — est injectée dans le contexte **avant** que Claude réponde. Le routage ne dépend plus de la discipline de lecture de l'agent. Sans le hook tout fonctionne encore, le routage redevient simplement manuel (`python3 _Scripts/route.py --test "…"`).
+
+> [!warning] Ce que le classifieur autorise vraiment
+> Il refuse par défaut toute écriture de l'agent dans `.claude/settings.json`. Il **passe si Raji l'autorise explicitement dans le tour courant** — c'est ainsi que ce hook a été posé. Deux conséquences : un agent ne s'accorde jamais ses propres permissions de sa propre initiative, et l'autorisation ne se reporte pas au tour suivant. Le refus reste le défaut, pas l'exception.
+
+Le hook se tait quand aucun mot-clé ne matche, et sur JSON malformé — un hook qui plante bloquerait chaque prompt. Après toute modification des tables § 3 de `00_CERVEAU_MERE/00_Orchestrateur` : `python3 _Scripts/test_route.py` puis `python3 _Scripts/route.py --lint`.
