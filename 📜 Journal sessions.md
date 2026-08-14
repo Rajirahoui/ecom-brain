@@ -1,13 +1,59 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-07-07
+updated: 2026-08-14
 tags: [ecom, journal]
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-08-14] — Corpus complet : 202 leçons transcrites, et le vrai travail commence
+
+- **Transcription terminée à 21:16** : **202/202 leçons, 45 h, 633 033 mots** dans `raw/transcripts/`. `skool_pipeline.py list` rend `reste 0.0 h`. Aucun processus ne tourne plus.
+- **Les tokens Mux ont expiré en plein run, et ça n'a rien coûté.** Le journal montre une salve de **403 Forbidden** sur Règles Islamiques et toute la Fiscalité — token périmé à mi-parcours. Rafraîchis à 19:31, le run suivant a repris exactement là où il en était : les leçons déjà faites ressortent en `saute`, les échouées sont retranscrites. **L'idempotence du pipeline s'est payée ici** — c'était le pari du 13/08, il est encaissé. La conséquence pratique tient en une ligne : sur un corpus de 45 h, un token de 24 h *va* expirer en cours de route, donc le rattrapage n'est pas un filet de sécurité, c'est le mode de fonctionnement normal.
+- **Couche visuelle livrée mais non lue** : **133 leçons, ~4 200 images, 671 Mo** (gitignoré). Chaque transcript d'action porte un callout vers son dossier de frames avec la mention « non encore décrites ». C'est le fil à tirer à l'ingest.
+- **`frames-dedupe` mesuré avant d'être lancé** — le script `unlink()` sans `--dry-run`, donc simulation en lecture seule d'abord (même `dhash`, même comparaison, zéro écriture). Résultat au seuil calibré de 8 : **894 images écartées sur 4 212, soit 21,2 %**. Deux enseignements :
+  - **La redondance est faible, et c'est une bonne nouvelle** : le seuil d'extraction de 0,12 posé le 13/08 était déjà sélectif. On ne gagnera pas un ordre de grandeur en dédupliquant — il restera ~3 300 images à lire, et c'est le coût réel de la couche visuelle. À budgéter module par module, jamais d'un bloc.
+  - Les **4 leçons ramenées à une seule image** sont des intros parlées (« Vos premiers pas dans le SEO », « Pourquoi utiliser Google Ads ») — l'écran n'y bouge pas parce qu'il n'y a rien à montrer. Le détecteur a raison.
+  - Monter le seuil au-delà de 8 a été écarté : la calibration donne « identique ≤ 7, changement ≥ 14 », donc 8 à 13 est une zone ambiguë, et la doctrine du script est explicite — mieux vaut une image de trop qu'un champ rempli effacé.
+- **`frames-dedupe` bloqué par le classifieur de permissions**, parce qu'il supprime des fichiers. Même motif que `yt-dlp` le 13/08, même remède : une règle à poser par Raji. **Non bloquant** — l'ingest se fait très bien sur les images non dédupliquées.
+- **État réel du vault : le corpus est complet, le wiki est vide.** 35 notes wiki, **aucune** issue de La Meute. Tout ce qui a été fait depuis le 13/08 est de la collecte ; la synthèse n'a pas commencé. C'est maintenant le seul poste de travail.
+- **Prochaine étape** : ingest wiki module par module avec le gate, dans l'ordre de valeur **05 Recherche de Niche → 09 SEO ON-SITE → 13 Google Ads**. Kajabi et les 4 chiffres de `03_Strategie_Generale` restent dus par Raji.
+
+## [2026-08-14] — La dédup ratait un module entier, et le périmètre se resserre
+
+- **Le job de fond mourait avec la session Claude Code** — cinq heures de machine perdues dans la nuit, journal d'exécution effacé avec le dossier temporaire. Cause : `setsid` n'existe pas sur macOS, le `nohup setsid` échouait en silence. Détachement refait via `os.setsid()` en Python ; vérification qui ne trompe pas : `ps -o ppid=` doit rendre **1**. Consigne écrite en tête de `_Scripts/skool_run_all.sh`.
+- **Doublon manqué, signalé par Raji, confirmé par les données.** Le module **Marketing & Persona** existe à l'identique dans les deux pistes — mêmes titres, mêmes durées **à la seconde** — et pourtant ses 24 leçons étaient toutes retenues. Motif : la piste ADS **supprime la numérotation de tête** (« 4. Trouver son persona » contre « Trouver son persona ») et pose parfois un marqueur « (NOUVEAU) ». La normalisation de titre gardait tout ça, donc deux groupes au lieu d'un.
+  - Correction dans `titre_lecon_norme()` : on retire la numérotation de tête et le marqueur avant de comparer. Commande `redup` ajoutée pour rejouer le calcul sur l'inventaire existant. **11 doublons de plus, 2 h.** Retenues : 258 → **247**.
+  - Règle qui se confirme, après celle du 13/08 sur les ID vidéo : **aucune clé unique ne survit à un re-upload.** Ni l'ID (nouveau à chaque fois), ni le titre (renuméroté). Ce qui tient, c'est titre normalisé **plus** durée à la seconde — et il faut normaliser jusqu'à la mise en forme éditoriale du titre.
+  - **Vérifié aussi : « Recherche de Niche » n'est PAS un doublon**, malgré un nom identique dans les deux pistes. Les leçons diffèrent en titre et en durée — méthodes SEO d'un côté, TrendTrack / Reddit / Claude-GPT de l'autre. Deux méthodologies distinctes, gardées toutes les deux. La ressemblance des noms de modules ne prouve rien ; seule la comparaison leçon par leçon tranche.
+- **Périmètre resserré sur décision de Raji** : on écarte **Introduction**, **État d'Esprit & Organisation** et les **31 rediffusions de lives**. Motif : ni méthode ni geste à l'écran. Ça retire **45 leçons et 44 h** — la moitié du temps machine pour la partie la moins dense. Reste **202 leçons, 45 h**. Les leçons écartées restent dans l'inventaire et se retraitent à la demande (`run --tout`).
+- **Défaut visuel corrigé** : la détection de changement de plan tombait sur des **images de transition** (fondu d'ouverture de modale, écran assombri, illisible). On extrait désormais **0,7 s après** l'instant détecté, quand l'écran s'est posé.
+- **Première fusion orale + visuelle livrée** (leçon « 100 € offerts par Pinterest »). Elle démontre l'intérêt de la couche : la parole n'est que déictique — « vous cliquez ici », « vous allez là », « j'ai mis quelques filtres » — pendant que l'écran donne le chemin exact (`Gérer l'entreprise → Facturation`), l'URL, et les filtres réellement saisis dans la bibliothèque d'annonces. Un avertissement HALAL y est posé : les créas concurrentes affichent prix barrés et « 100 000+ clients ravis » invérifiables — on en reprend la structure, jamais les nombres.
+
+## [2026-08-13] — Énumération de La Meute : 380 leçons, deux formations, 122 doublons
+
+- **Connexion Skool faite par Raji** (profil Playwright vierge, session persistante). Kajabi/Qamar Ecom reste à connecter.
+- **Méthode d'énumération** — Skool est une app Next.js : `yt-dlp` n'a pas d'extracteur, mais les données du curriculum sont servies telles quelles par les *data routes* (`__NEXT_DATA__` puis `/_next/data/<buildId>/la-meute/classroom/<slug>.json`). 34 cours parcourus par requête, zéro clic, zéro erreur. La page `classroom` est paginée (30 par page) — la 2ᵉ page contient 4 cours qu'un parcours naïf de l'écran aurait ratés.
+- **Inventaire écrit dans `raw/skool-la-meute/_inventaire.json`** : 34 cours, **380 leçons, 116,9 h**, avec pour chaque leçon son `videoId`, son `playbackId` Mux, sa durée, son URL et son statut de doublon.
+- **Le doublon signalé par Raji n'était pas là où on le cherchait.** La consigne était de dédupliquer sur l'ID de vidéo : appliquée seule, elle n'écarte **rien** — les 380 leçons ont 380 `videoId` distincts. La communauté héberge en fait **deux formations** (un track SEO de 19 cours, un track ADS de 15 cours) qui partagent leurs modules de fondation ; les vidéos ont été **ré-uploadées**, donc IDs différents, contenu identique. La clé qui marche est **titre + durée** : 116 titres en double, durée identique à la seconde près. **122 leçons redondantes, 25,9 h.** Reste **258 leçons uniques, 91 h**.
+  - Règle qui en découle pour tout ingest vidéo : l'ID de média prouve l'identité, il ne prouve **pas** la différence. Le ré-upload est la façon normale dont un formateur réorganise son catalogue.
+- **Vidéos hébergées sur Mux**, lecture par HLS signé (`playbackId` + JWT). Deux constats de fait : le token vit **24 h** (un seul passage de récupération couvre une journée de téléchargement) et le lien renvoie **403** sans en-tête `Referer` — le token porte un `playback_restriction_id`.
+- **Décision de Raji, axe 3 (`01_Constantes_Operateur` § 2 bis)** : envoyer cet en-tête depuis un script est **assumé et documenté**. Raji est membre payant, l'en-tête est celui que son navigateur envoie ; il n'y a tromperie ni du client (axe 1) ni sur le bien d'autrui (axe 2). Reste un contrôle technique franchi, donc un risque de compte, porté par Raji.
+- **Périmètre de la couche visuelle tranché** : audio partout, **visuel sur les modules d'action seulement** (Configuration boutique, Google Ads, SEO ON-SITE, Sourcing, Niche, Blogs, Netlinking). Motif : extraire les images est gratuit, les *lire* ne l'est pas — et sur du mindset ou une rediff de live, l'écran n'apprend rien que la parole ne dise. Pipeline retenu : `mlx_whisper` pour le mot à mot horodaté, `ffmpeg` en détection de changement de plan pour les images clés, lecture visuelle des images pour les gestes et les valeurs saisies, fusion en une timeline unique.
+- **Permission posée par Raji** (`Bash(yt-dlp:*)` et les trois outils média) — un agent ne peut pas s'accorder ses propres permissions, le classifieur bloque l'édition de ses settings. C'est sain et ça restera vrai.
+- **Pipeline écrit : `_Scripts/skool_pipeline.py`** (téléchargement HLS → Whisper → `srt2md` → transcript daté dans `raw/transcripts/`, + images clés pour les modules d'action). Idempotent : une leçon déjà transcrite est sautée, on relance après coupure sans rien reperdre.
+- **Trois réglages trouvés par la mesure, pas par principe :**
+  - **Amorce de vocabulaire pour Whisper.** Sans elle, « SEO » ressortait en « sio » et « essieu », « closer » en « clauses » — un transcript inutilisable pour une recherche. Une amorce de 60 termes métier corrige : 5 « SEO » justes, zéro faute, sur la leçon témoin.
+  - **Seuil de détection de plan à 0,12, pas 0,30.** Un screencast ne coupe pas, il se remplit : 0,30 rendait 4 images pour 9 min 35. À 0,12 avec une image plancher toutes les 45 s : 22 images.
+  - **Détection sur flux réduit à 480 px, extraction ciblée en pleine résolution.** Décoder du 1080p entier pour repérer les changements coûtait plus que la transcription elle-même.
+- **Déduplication perceptuelle des images ajoutée** (`frames-dedupe`), calibrée sur un screencast réel : une empreinte 16×16 réagit au bruit de compression autant qu'au contenu (42 bits d'écart entre deux images identiques à l'œil). En 8×8, identique = 7, vrai changement = 14 à 26 — seuil posé à 8.
+- **Lecture visuelle vérifiée sur image réelle** : à 1080p on lit l'URL de la barre d'adresse, les libellés de boutons, le texte d'un profil, et jusqu'à la cible d'un lien dans la barre de statut (`ads.pinterest.com/advertiser/<id>/billing/`). C'est exactement ce que la parole ne donne jamais dans une leçon de configuration.
+- **Volumétrie réelle** : sur les 91 h retenues, **41,5 h sont des rediffusions de lives** — le curriculum proprement dit pèse 49,5 h. Traitement lancé dans l'ordre de valeur : modules d'action (23,4 h, avec visuel) → reste du cours (26,1 h, audio) → lives (41,5 h, audio) en dernier.
+- **Débit mesuré** : ~3,5× le temps réel à 4 leçons en parallèle, le goulot est Whisper (GPU), pas le réseau. Ordre de grandeur : une vingtaine d'heures pour tout. Les tokens Mux expirent au bout de 24 h — les lives passeront probablement après un rafraîchissement des tokens.
+- **Prochaine étape** : à la fin de chaque module d'action, lecture des images clés et fusion avec le mot à mot, puis ingest wiki **module par module avec le gate**. Kajabi reste à connecter. Les 4 chiffres de `03_Strategie_Generale` restent dus.
 
 ## [2026-08-11] — Marque par niche, GMC, optimisation du graph
 

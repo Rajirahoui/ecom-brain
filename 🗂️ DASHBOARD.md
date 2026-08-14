@@ -1,7 +1,7 @@
 ---
 type: dashboard
 title: DASHBOARD — Usine à stores
-updated: 2026-07-09
+updated: 2026-08-14
 tags: [ecom, dashboard]
 ---
 
@@ -19,16 +19,23 @@ tags: [ecom, dashboard]
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
 > **Aucune niche en cours.** Le vault se remplit avant d'ouvrir la première niche.
 >
-> **Prochaine action — ingest de deux formations, bloqué sur une connexion à faire par Raji.**
-> Playwright MCP tourne sur un **profil navigateur vierge, séparé de Chrome**. Il faut s'y connecter **une fois** (la session persiste ensuite) sur :
-> 1. `https://qamar-ecom.mykajabi.com/login` — Qamar Ecom
-> 2. `https://www.skool.com/la-meute/classroom` — La Meute (Adam) · Google Ads & SEO conformes aux règles de l'Islam · alimente `01 INTENTION`, le lobe le plus maigre
+> **→ INGEST WIKI, module par module, avec le gate.** C'est la seule chose qui reste, et c'est là que la valeur se crée : le mot à mot est du brut, pas de la connaissance. Ordre de valeur : **05 Recherche de Niche** (17 leçons, 4,9 h) → **09 SEO ON-SITE** (13, 3,5 h) → **13 Google Ads** (17, 4,1 h). Jamais en masse — le filtre qualité *est* le produit.
 >
-> Ensuite, en autonomie : énumérer les curriculums (module → leçon → URL vidéo réelle) · **dédupliquer sur l'ID de vidéo, pas le titre** — Skool contient des doublons signalés par Raji · télécharger et transcrire en masse vers `raw/transcripts/` via `_Scripts/transcribe.sh` · rendre l'inventaire (leçons, durée, doublons écartés, échecs). **L'ingest wiki vient après, module par module, avec le gate** — jamais en masse : le filtre qualité est ce qui fait la valeur.
+> Pour chaque module : lire les images clés du dossier `raw/skool-la-meute/frames/<slug>/` (gestes, valeurs saisies, écrans), fusionner avec le mot à mot, puis passer le gate wiki. Chaque transcript d'action porte déjà un callout vers son dossier d'images.
 >
-> Vérifié le 2026-08-13 : `yt-dlp` · `ffmpeg` · `mlx_whisper` présents. `yt-dlp` lit les cookies Chrome et franchit le 403, mais **n'a pas d'extracteur Skool** (app JS) — d'où Playwright pour l'énumération, yt-dlp pour le téléchargement. Si Kajabi sert du DRM, on ne contourne pas.
+> **Transcription TERMINÉE le 2026-08-14 21:16** — **202/202 leçons, 45 h, 633 033 mots** dans `raw/transcripts/`. Couche visuelle : **133 leçons, ~4 200 images** dans `raw/skool-la-meute/frames/` (671 Mo, gitignoré), **non encore décrites**. Pipeline : `_Scripts/skool_pipeline.py` — `list` pour l'état, `run --group action|cours|lives`, `run --tout` pour les écartées, `redup`, `frames-dedupe`.
 >
-> **En attente de Raji, indépendamment** : les 4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale` — trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale.
+> **`frames-dedupe` reste à lancer** : `python3 _Scripts/skool_pipeline.py frames-dedupe --seuil 8` écarterait **894 images sur 4 212 (21,2 %)** sans perte de contenu. Il **supprime** des fichiers → le classifieur de permissions le bloque. À autoriser par Raji, comme `yt-dlp` l'a été. Non bloquant : on peut ingérer sans.
+>
+> **Périmètre (décision Raji, 2026-08-14)** : Introduction, État d'Esprit & Organisation et les 31 rediffusions de lives sont écartés — 45 leçons, 44 h, ni méthode ni geste. Ils restent dans l'inventaire et se retraitent avec `run --tout`.
+>
+> Source énumérée : `raw/skool-la-meute/_inventaire.json` — 34 cours, **380 leçons**, dont **247 retenues (88,9 h)** et **133 doublons écartés**.
+>
+> **Reste dû par Raji** : connexion `https://qamar-ecom.mykajabi.com/login` (Qamar Ecom) sur la fenêtre Playwright. Si Kajabi sert du DRM, on ne contourne pas. Plus les 4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale` — trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale.
+>
+> **Attention tokens** : les tokens Mux (`_tokens.json`, non versionné) ont été rafraîchis le **14/08 19:31**, donc périmés vers le **15/08 19:31**. Ils ne servent plus qu'à retraiter les écartées ou à ré-extraire des images — les rejouer depuis le navigateur connecté avant tout nouveau run.
+>
+> **Leçon d'énumération (2026-08-13)** : dédupliquer sur l'ID de vidéo n'écarte **rien** ici — La Meute héberge deux formations dont les modules communs ont été ré-uploadés. La clé qui marche est **titre + durée**. L'ID prouve l'identité, jamais la différence.
 
 ## 🏭 Niches en usine
 
@@ -44,5 +51,7 @@ tags: [ecom, dashboard]
 
 ## 📜 Log usine (dernières opérations — historique complet : [[📜 Journal sessions]])
 
+- **2026-08-14** — Transcription La Meute **terminée** : 202/202 leçons, 45 h, 633 033 mots dans `raw/transcripts/`, plus ~4 200 images clés sur 133 leçons d'action. Le corpus est complet ; rien n'est encore ingéré au wiki.
+- **2026-08-13** — Skool/La Meute énuméré : 34 cours, 380 leçons (116,9 h) → 258 retenues (91 h), 122 doublons écartés. Inventaire dans `raw/skool-la-meute/_inventaire.json`. Téléchargement bloqué sur une règle de permission à poser par Raji.
 - **2026-07-09** — Hiérarchie orchestrateur + optimisation Obsidian : ajout [[00_CERVEAU_MERE/00_Orchestrateur]] (chef), DASHBOARD passé en Base live ([[Niches/Niches.base|Niches.base]]), carte skills complétée (skills partagés).
 - **2026-07-07** — Création du système Ecom Brain (charpente + 5 cerveaux + ressources + wiki).

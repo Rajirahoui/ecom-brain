@@ -1,0 +1,82 @@
+---
+type: transcript
+title: "13. Scaler sur Google Ads"
+cours: "13 - Google Ads"
+source: "Skool — La Meute"
+source_url: "https://www.skool.com/la-meute/classroom/5886e88f?md=7256658daf8c48b6b878d71bb32b5fd9"
+duree: 00:10:56
+capture: 2026-08-14
+methode: whisper (whisper-large-v3-turbo) + 15 images cles
+mots: 2789
+tags: [ecom, raw, transcript, la-meute]
+---
+
+# 13. Scaler sur Google Ads
+
+> 13 - Google Ads · leçon 14 · 00:10:56
+
+> [!note] Couche visuelle — 15 images cles dans `raw/skool-la-meute/frames/la-meute-13-13-google-ads-14-13-scaler-sur-google-ads/`
+> Non encore decrites : la lecture des gestes et des valeurs saisies se fait a l'ingest, module par module.
+**[00:00:00]** Comment scaler ses campagnes shopping, ses campagnes search et performance max. Donc déjà dans un premier temps on va voir comment scaler ses campagnes shopping. Le but c'est quoi quand on scale ? C'est d'augmenter les ventes sans forcément détruire la rentabilité. Forcément quand on va scaler, on va voir que du coup nos ROAS vont un peu baisser. C'est logique, c'est normal mais ne vous inquiétez pas, c'est pas forcément quelque chose de très problématique tant que la rentabilité est là.
+
+**[00:00:26]** Donc le premier point sur lequel vous allez pouvoir jouer pour scaler, ça va être d'augmenter progressivement votre budget. La condition par contre pour augmenter progressivement votre budget, c'est que la campagne elle doit avoir un ROAS qui est supérieur à votre ROAS break-even. Si ce n'est pas respecté, vous ne pouvez pas augmenter votre budget parce que forcément vous n'allez pas faire de rentabilité. En fait vous allez juste faire de la perte.
+
+**[00:00:42]** Ensuite il y a Google qui recommande d'augmenter le budget tous les 5 à 7 jours. C'est peut-être pas forcément moi ce que je fais. Moi je sais que j'aime bien augmenter le budget tous les 3-4 jours. Et en règle générale je l'augmente en gros entre 15 et 20% tous les 3-4 jours. Donc en gros ça permet de respecter la phase d'apprentissage, ça permet de ne pas trop brusquer l'algo. En fait si vous faites des augmentations qui sont trop brusques, l'algo ne comprend rien et il arrive plus à s'y retrouver.
+
+**[00:01:06]** Et en gros derrière il fait un peu n'importe quoi. Et en fait des fois ça arrive, moi ça m'arrivait à mes débuts d'augmenter brusquement le budget. Ça a complètement cassé la campagne, il a fallu que je la refasse. Du coup j'ai cut la campagne et j'ai recréé toute une campagne. Je les refais de passer en phase d'apprentissage etc. C'est tout un travail que j'aurais pu m'éviter si au final j'aurais respecté la phase d'apprentissage.
+
+**[00:01:26]** Ensuite une autre façon de scaler ça va être d'identifier les best-sellers. Du coup tous vos produits qui sont au-dessus de vos Ares Breakeven, c'est des produits qui sont best-sellers, c'est des produits qui partent bien. Donc ça c'est des produits qu'on va garder dans notre campagne. Tous les produits qui sont Breakeven, vous avez deux possibilités, soit laisser tourner pour accumuler un peu plus de data pour leur laisser une chance.
+
+**[00:01:42]** Soit du coup couper directement et ne pas se casser la tête. Et après forcément tous les produits qui sont en paire totale, c'est des produits qu'on va couper directement. Ensuite vous avez une autre façon de scaler, ça va être quoi ? Ça va être du coup de passer votre shopping en Ares Cible. Donc en fait c'est une stratégie d'enchères intelligente. En gros en fait ce que vous allez faire c'est que vous allez donner un objectif d'Ares à Google.
+
+**[00:02:02]** Et en gros vous allez dire ok là sur cette campagne là je veux que je vais avoir un objectif d'Ares de 3. Donc voilà là je veux que pour 1€ investi, tu me rapportes 1€. Google en lui donnant ces indications là va permettre de concentrer le budget sur ce qui fonctionne le plus pour atteindre cet objectif là. Et tout ce qui ne fonctionne pas trop, en fait il va moins diffuser parce qu'en fait il estime que c'est moins pertinent.
+
+**[00:02:23]** Par contre pour passer la campagne à Ares Cible, il va falloir respecter certaines conditions. La première ça va être d'avoir un certain nombre de conversions pour que l'algo ait un certain nombre de data. Donc voilà essayer de trouver des clients, essayer où les chercher etc. Donc au minimum il faudra avoir entre 30 et 40 conversions par mois pour passer la campagne en Ares à Cible. Au début avant de la passer en Ares à Cible il va falloir la piloter manuellement.
+
+**[00:02:43]** Forcément si vous voulez passer la commande à Ares à Cible, il vous fera un tracking irréprochable parfaitement installé. Pour que Google remonte bien toutes les bonnes informations du coup à Google Ads. Et comme ça en fait vous avez de la bonne data et vous n'avez pas un problème. C'est pas vous remonter 1€ alors qu'en réalité vous avez fait, normalement c'est censé remonter 2€. Donc l'algo va mal s'optimiser. Et du coup le fait de passer votre campagne en Ares à Cible, ça va vous permettre d'avoir une marge qui est assez stable.
+
+**[00:03:07]** Et du coup c'est une marge qui est maîtrisée, ça va vous permettre aussi d'avoir une certaine stabilité. Comme ça vous évitez les hauts, les bas, les hauts, les bas, là ce mois-ci mon retour son investissement, ma Ares à Cible, là ce mois-ci il est de 2€, là ce mois-ci il est de 3€. Là en fait là ça vous permet d'avoir une certaine stabilité. Donc voilà, donc l'Ares à Cible, c'est un level scanning qui est puissant.
+
+**[00:03:23]** Mais il peut être dangereux si vous l'utilisez trop tôt parce qu'en fait l'algo il n'a pas de data, il n'a pas mangé, il n'a pas assez mangé. Donc forcément si vous l'utilisez trop tôt, en fait c'est pas optimal. Et en gros ça peut jouer contre vous et du coup cramer du budget dans une campagne qui n'est pas forcément optimale. Ensuite, une autre optimisation à faire, ça va être de segmenter les produits au bon moment.
+
+**[00:03:41]** Il ne faut pas segmenter trop tôt parce qu'en fait vous n'avez pas assez de data sur certains produits. Pour vous il y a des produits qui sont mieux que d'autres, mais en fait si vous avez laissé tourner la campagne que sur 2-3 jours, en fait vous n'avez pas assez de data. Peut-être que si vous avez laissé la campagne tourner sur une semaine, deux semaines, vous vous rendez compte que certains produits en fait au premier abord n'étaient pas forcément intéressants.
+
+**[00:03:57]** Mais au bout d'une semaine, ces produits-là commencent à devenir intéressants. Donc il ne faut pas segmenter trop tôt. En règle générale on en sègmente quand on a une trentaine, une quarantaine de ventes par mois. Et en gros derrière comment vous allez segmenter ? Vous allez faire une campagne, vous allez mettre tous vos best-sellers. Donc en gros là c'est du coup les airways, c'est vraiment les produits qui partent le mieux avec des airways qui sont affolants.
+
+**[00:04:15]** Donc là on va faire une campagne, on va mettre que les best-sellers. Après deuxième campagne, on va mettre les produits qui sont du coup très légèrement au-dessous du break-even, qui ne sont pas forcément en perte ou qui font un certain nombre d'airways qui n'est peut-être pas forcément intéressant, mais en fait on arrive à cirquer et on ne perd pas forcément d'argent. Donc en fait c'est une campagne plus pour leur laisser une seconde chance.
+
+**[00:04:34]** Et après derrière on peut faire une troisième campagne où en gros là ça va être les nouveaux produits, les tests qu'on veut voir. Par exemple si on a un produit où on y croit vraiment, on se dit c'est pas normal qu'il ait ce type d'airways. En fait c'est peut-être une campagne où on va pouvoir mettre ce type de produit là pour lui laisser une seconde chance, voir ce qu'on peut faire et mettre les nouveaux produits au fur et à mesure pour voir en gros ce que ça donne et pour éviter de casser en fait les campagnes best-sellers et les campagnes où en gros c'est le catalogue normal avec des airways un peu normal.
+
+**[00:04:58]** Ok du coup ça c'est à peu près tout pour le scaling du coup sur les campagnes shopping. Maintenant on va voir comment scaler une campagne search. Comme sur la campagne shopping on va augmenter progressivement le budget tous les 5 à 7 jours sur la campagne perform. Pareil moi je fais ça tous les 3 à 4 jours. Si la campagne ne dépense pas comme je vous ai dit précédemment dans la vidéo comment analyser ces métriques c'est peut-être un problème de CPC parce qu'en fait l'enchère du moment elle est peut-être un peu plus élevée que l'enchère que vous avez mise.
+
+**[00:05:23]** Normalement si vous avez mis la campagne en stratégie maximiser les clics vous n'êtes pas censé avoir ce problème. Donc on sait jamais si par inadvertance vous avez mis une stratégie d'enchère au CPC manuel parce que vous pouvez mettre un CPC maximum que vous ne voulez pas dépasser. Si vous avez fait cette erreur là essayez de voir en gros si le CPC en l'augmentant si ça n'augmente pas la diffusion. Donc voilà c'est juste pour voir en gros juste savoir comment réagir si vous avez un problème de diffusion.
+
+**[00:05:48]** Au bout d'un moment la campagne vous allez pouvoir la passer en smart bidding du coup en maximiser valeur de conversion ou après la passer en EUROSI. Comme d'habitude il faut avoir un certain nombre de data. Donc quand vous avez atteint 30 à 40 conversions par mois la campagne vous pouvez la passer en maximiser la valeur de conversion parce que là vous avez accumulé de la data l'algo sait où trouver des clients et après quelques jours quand l'EUROS est un peu stabilisé vous pourrez du coup passer la campagne à EUROSI.
+
+**[00:06:13]** Comme d'habitude avec l'EUROSI que vous voulez en règle générale l'algorithme de Google vous propose un EUROSI. Je vous conseille de le suivre, ne pas mettre des EUROSI exorbitant parce qu'en fait Google n'arrivera pas juste à atteindre l'objectif donc c'est pas le but. De toute façon partait du principe que si l'EUROSI est trop élevé la campagne ne diffusera pas parce qu'en fait l'algo estime que c'est pas possible pour lui de trouver des clients du coup avec ce EUROSI là.
+
+**[00:06:34]** Donc au final il diffuse pas. En fait si vous voyez que par rapport à vos campagnes elles diffusent plus etc. C'est aussi un point qu'il va falloir regarder peut-être que l'EUROSI que vous avez mis il est trop élevé donc essayez de le réduire un peu. Et après là logiquement vu que l'EUROSI est moins élevé ça va être moins compliqué pour lui de trouver des clients et à partir de ce moment là vous allez voir que la campagne va recommencer à diffuser.
+
+**[00:06:53]** Par contre juste une petite nuance quand vos campagnes sont à EUROSI cible en fait il a un objectif à atteindre l'objectif c'est d'avoir un EUROSI de 3. Donc en gros en fait l'algorithme ne dépense pas tout votre budget c'est normal. Si vous mettez par exemple 100 euros de budget et que vous vous rendez compte qu'en fait la campagne dépense par jour 40, 50, 60 euros mais elle dépense pas les 100 euros c'est normal. Parce qu'en fait avec 50 euros elle peut atteindre votre objectif donc en gros avec 50 euros elle peut atteindre un objectif de 3 si vous avez mis un EUROSI cible de 3.
+
+**[00:07:21]** Du coup à partir du moment où l'objectif est atteint à l'arrêt de dépenser parce qu'en fait elle estime que le surplus en fait il rentre pas dans l'objectif que vous avez. Donc c'est normal si la campagne ne dépense pas la totalité c'est juste parce que vu que vous avez mis un EUROSI cible à partir du moment où l'objectif est atteint la campagne s'est atteint. La campagne s'arrête et du coup voilà. Ensuite une autre façon de scaler quand on est en search ça va être en gros de passer ses mots clés parce que comme vous le savez au début vos mots clés sont soit un mot clé exact soit un expression exact.
+
+**[00:07:44]** En fait les mots clés sont limités par rapport aux mots clés que vous vous avez mis et par rapport aux mots clés que la personne va taper. Et en fait une façon scaler quand vous avez atteint un certain plafond de verre du coup sur la campagne search par rapport au taux d'impression etc. Taux d'impression sur le réseau de recherche. En gros ça va être de passer ces mots clés là en requête large. Donc en gros tous les mots clés qui se rapprochent de près ou de loin des mots clés que vous avez mis dans l'annonce.
+
+**[00:08:03]** En fait la campagne va s'activer donc en gros ça va permettre d'aller chercher plus de volume. Ça va permettre de découvrir de nouveaux mots clés et de nouvelles intentions. Donc en gros c'est aussi un moyen du coup de scaler sa campagne. Ok du coup la troisième type de campagne à scaler ça va être la performance max en feed only. Déjà le premier truc à voir c'est quand est-ce qu'il va falloir lancer une performance max en feed only.
+
+**[00:08:21]** La performance max on la lance uniquement quand la shopping elle est bien optimisée. Elle a atteint le plafond de verre on n'arrive plus à aller chercher plus de dépenses plus de volume etc. Et quand la search elle tourne correctement. A la limite si la search elle tourne pas c'est pas forcément obligatoire. Le plus idéal c'est quand la shopping a atteint son plafond de verre. Si la search elle a pas atteint son plafond de verre vous pourrez quand même lancer une performance max.
+
+**[00:08:44]** Parce qu'en gros en fait dans tous les cas dans la performance max on va pas diffuser d'annonce textuelle. Donc dans tous les cas il y aura pas forcément ce côté là à scaler. Et en gros c'est quand tu veux du coup augmenter le volume sans forcément casser ta rentabilité. Surtout qu'en fait quand on donne la main à une campagne comme performance max on donne la main vraiment à l'elgo. Et en fait c'est l'elgo qui gère maintenant pour nous.
+
+**[00:09:03]** Et qui va aller chercher les clients où est-ce qu'il est le plus rentable et le plus logique. Une campagne performance max find only du coup comme vous le savez c'est une campagne performance max. On va pas mettre d'image, on va pas mettre de vidéo, on va pas mettre de titre, pas de description, pas de lien à annexe etc. En fait on va vraiment forcer l'elgo à diffuser principalement en shopping. Et en gros on va on va forcer l'elgo à concentrer notre budget du coup sur les annonces shopping.
+
+**[00:09:26]** Parce que comme vous le savez c'est les annonces qui sont le plus rentables en e-commerce. Et c'est ça en fait l'avantage de scaling en feed only. Et surtout que en fait le fait de faire de la feed only d'avoir ses campagnes search en parallèle. Ça permet d'être quand même présent en fait en search. Parce qu'en gros vu que vous avez vos campagnes search qui tournent en parallèle. En fait vous passez à côté de rien et en fait ça permet juste d'optimiser le budget.
+
+**[00:09:44]** Du coup des annonces shopping. La manière de scaling en performance max du coup feed only. Comme d'habitude augmenter le budget de façon progressive tous les 3 à 4 jours. Moi j'ai mis 5 à 7 jours parce que c'est ce que conseille Google. Donc laisser l'algorithme stabiliser la phase d'apprentissage. Au début quand vous avez lancé une campagne performance max. Vous allez voir que la campagne est en phase d'apprentissage.
+
+**[00:10:01]** N'absolument rien touché. Laisser la phase d'apprentissage tourner. Et à partir de ce moment là si vous voulez augmenter le budget. Ou faire des modifications vous pourrez les faire. Mais au début en phase d'apprentissage on touche absolument à rien. Ensuite vous avez aussi notre façon de scaler. Ca va être de segmenter les produits comme en shopping. Donc en gros faire une performance max avec les best-sellers. Et une performance max avec du coup le catalogue général.
+
+**[00:10:21]** Avec des produits qui ont un ROS du coup qui est au delà de votre ROS break-even. Mais c'est pas les best-sellers. Et ensuite après par la suite vous allez pouvoir ajouter un ROS cible. Une fois que la campagne elle a atteint 30 à 40 conversions. Parce qu'au début vous allez être en maximiser la valeur de conversion. Une fois que vous avez atteint ce certain nombre de conversions 30 à 40. On estime que la performance max elle est mature.
+
+**[00:10:41]** Et à ce moment là vous pourrez lui attribuer du coup un ROS cible. Donc voilà c'est à peu près tout comment scaler ses campagnes. Du coup shopping, search et performance max. Donc voilà prenez votre temps. La performance c'est une vertu. Et soyez patient pour avoir le maximum de résultats. Et donc on va voir le maximum de résultats.

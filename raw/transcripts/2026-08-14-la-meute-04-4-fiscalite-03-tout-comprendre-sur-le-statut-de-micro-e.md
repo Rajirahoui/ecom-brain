@@ -1,0 +1,85 @@
+---
+type: transcript
+title: "Tout comprendre sur le statut de micro-entreprise"
+cours: "4 - Fiscalité"
+source: "Skool — La Meute"
+source_url: "https://www.skool.com/la-meute/classroom/42444391?md=796075ce39e046c18d59435f7a56528b"
+duree: 00:11:31
+capture: 2026-08-14
+methode: whisper (whisper-large-v3-turbo)
+mots: 2845
+tags: [ecom, raw, transcript, la-meute]
+---
+
+# Tout comprendre sur le statut de micro-entreprise
+
+> 4 - Fiscalité · leçon 3 · 00:11:31
+**[00:00:00]** Bienvenue à toi sur ce module où on va parler du fonctionnement d'une micro-entreprise. Qu'est-ce que c'est une micro-entreprise ? Quels sont les avantages ? Quels sont les avantages ? Pour qui s'adapter ? Pour qui ne s'est pas adapté ? Et de quelle manière ça fonctionne ? Alors, on va attaquer directement par le principe même de la micro-entreprise. Ce qu'il faut comprendre, c'est l'un des statuts juridiques qui va être le plus utilisé au début pour démarrer par les e-commerçants, par les personnes qui démarrent dans le business en ligne.
+
+**[00:00:00]** C'est pourquoi les personnes vont démarrer avec une micro-entreprise parce que ça va être le plus utilisé au début pour démarrer par les e-commerçants, par les personnes qui démarrent dans le business en ligne. C'est super simple à créer parce que c'est rapide à gérer. Ça ne va pas vous demander un expert comptable ou autre pour la gestion. Il n'y a pas de bilan de comptable fin d'année à faire. C'est ça qui est super agréable.
+
+**[00:00:29]** Et c'est très peu coûteux, voire à la limite pas coûteux. Il y a juste, je crois, un petit frais à payer. Ou même, je crois maintenant, vous pouvez tout faire directement vous-même sur le site de l'INPI. On pourra faire une vidéo dessus. C'est super intéressant. Maintenant, attention à quelques points à prendre en compte. Ce statut va être beaucoup mal compris parce qu'il y a beaucoup de personnes qui cherchent en fait à rester en micro-entreprise longtemps.
+
+**[00:00:29]** En fait, la micro-entreprise, c'est vraiment bien pour démarrer. C'est une étape pour démarrer. Mais très rapidement, ensuite, il faut commencer à regarder les structurations les plus adaptées par rapport au niveau où votre business va être. Ce qu'il faut comprendre, c'est que ton business va évoluer. Et à chaque fois que ton business va évoluer, il aura des problématiques et des besoins qui devront être adaptés. Ça veut dire que la micro-entreprise va pouvoir, au début, dans un premier temps, répondre à ses premières problématiques.
+
+**[00:01:17]** Mais ensuite, elles vont évoluer. Et là, il faudra trouver des structures qui pourra répondre à ces besoins-là. Alors, qu'est-ce que c'est une micro-entreprise ? Ça va être un statut vraiment simplifié d'entreprise individuelle. Ce qu'il faut comprendre, c'est une société qui va être attribuée à vous. OK ? À vous, personne individuelle. Ça veut dire à votre nom, prénom. Ça ne va pas être une personne morale. Exemple comme une société qu'on verra juste après.
+
+**[00:01:33]** Une entité qui sera séparée à vous. D'accord ? L'entreprise et la personne sont juridiquement la même chose. Exemple là, si on prend la partie de la micro-entreprise, c'est écrit ici aussi. Personne n'est égal à l'entreprise. Ça veut dire que si, exemple, vous avez des amendes ou autres, c'est pas la micro-entreprise, mais c'est vous qui les allez. C'est vous qui allez les ramasser. Il n'y a pas de capital social à mettre.
+
+**[00:01:50]** OK ? Il n'y a pas de capital social à injecter. Exemple, dans une société, vous en avez. La création, elle se fait en quelques minutes. Et il n'y a pas de comptabilité réellement à tenir. C'est des comptabilités très simples. Il suffit juste à la fin du mois, soit deux mois, soit trimestriel, faire ce qu'on va appeler la déclaration directement en site auto-entreprise à l'Ursaf et de payer directement là-dessus ce que vous devez à l'Ursaf.
+
+**[00:01:59]** OK ? Et par contre, ce que vous devez comprendre, c'est que vous allez payer sur le chiffre d'affaires. Ça, on le verra juste après. Et ça, c'est vraiment une problématique. Mais ça, on le verra de manière détaillée pour vous expliquer avec des exemples concrets. Alors, une société, du coup, elle va devoir avoir un capital social. Mais la société, ce qui est intéressant, c'est une entité séparée. C'est exemple, plus tard, vous avez exemple ce que je ne vous recommande pas.
+
+**[00:02:30]** Mais si vous avez des amendes ou autres, ce n'est pas vous, mais c'est la société. C'est exemple, avec la société, vous achetez une voiture. Elle ne vous appartient pas à vous, mais elle appartient à la société. Ce qu'il faut comprendre, c'est que c'est une entité séparée. C'est une personne morale à part. OK ? Exemple, si ma société, elle s'appelle Partners LLC, et bien Partners LLC, c'est limite comme un humain. Du coup, si on achète des choses avec, elle appartient à un LLC et pas à Emre.
+
+**[00:02:49]** Ça, il faut le comprendre. C'est une formule un peu plus complexe. Il faut un expert comptable, il faut faire des déclarations annuelles, il faut faire de la gestion de TVA. Il y a pas mal de choses à prendre en compte. Vous avez des bilans comptables annuels obligatoires. Et après, il y a l'histoire des charges sur les bénéfices qu'on verra juste après. Comme ça, vous pourrez comparer avec une micro-entreprise et une société.
+
+**[00:03:09]** Avec la micro-entreprise, tu peux, bien sûr, commencer à vendre des produits. Vous serez immatriculé. Ça veut dire que vous êtes une réelle société. Vous pouvez commencer à exercer votre activité. Vous allez pouvoir vendre des services, vous allez pouvoir vendre des produits, vous allez pouvoir lancer votre business en ligne et faire de l'e-commerce. Ce qui vous correspond très bien pour démarrer. La création, comme je vous l'expliquais, elle est très rapide.
+
+**[00:03:27]** Dans la plupart des cas, ça se fait en quelques minutes. Directement en ligne, 100% en ligne, pas besoin de se déplacer. Il y a besoin d'envoyer de manière physique. Tout se fait directement sur le site de l'INPI. On pourra le voir lors d'une prochaine vidéo. Comment fonctionne la micro-entreprise réellement ? Comment ça fonctionne en termes de charges ? Comment tu dois gérer ça ? Alors, ce qu'il faut comprendre, c'est que tu auras, bien sûr, une charge à payer à l'URSSAF.
+
+**[00:03:49]** Soit de manière mensuelle, soit de manière trimestrielle. Cette charge-là, elle va être calculée sur le chiffre d'affaires encaissés. Ça, c'est une notion à comprendre. Exemple, la cotisation, si vous êtes en e-commerce, elle est de 12,3%. Soit tu la paies de manière mensuelle, soit tu la paies de manière trimestrielle. Ça, c'est ce que vous devez à l'URSSAF. Bien sûr, après la première année, vous pouvez faire la demande de l'ACRE pour avoir une réduction.
+
+**[00:04:08]** Ça, on pourra le voir aussi. Mais si vous n'avez pas cet ACRE-là, vous serez à 12,3%. Bien sûr, en e-commerce. Parce que si vous êtes en vente de prestations de services, là, vous êtes à peu près, je crois maintenant, à 26%. Si je n'ai pas de bêtises, ça a augmenté. Si maintenant, le mois de janvier, tu fais un chiffre d'affaires de 10 000 euros. Sur 10 000 euros, tu as déjà une cotisation de 12,3% paye qui est déjà de 1230 euros.
+
+**[00:04:30]** c'est ce que tu vas donner à l'État sur ta charge. Là, on ne parle pas sur ton bénéfice. C'est ça qui est important. C'est sur le chiffre d'affaires. Ça veut dire quoi ? Ça veut dire que là, on parle de chiffre d'affaires. Je ne te parle pas de bénéfices. Si, admettons, ton produit coûte 5 euros et toi, tu le vends à 10 euros. À la fin du mois, tu as fait 10 000 euros avec, bien sûr, le coût de production. Tu donnes les 1230 euros sur ça.
+
+**[00:04:50]** C'est ce qu'il faut comprendre. C'est ça, le plus gros des avantages. Les dépenses ne sont pas déduites. Exemple, quand vous êtes en société, vous allez pouvoir déduire des dépenses directement en charge. Et vous n'allez pas payer l'imposition sur vos charges. Vous allez payer l'imposition sur le bénéfice. L'imposition de société sur le bénéfice. Ça, on le verra juste après sur les autres vidéos. Ça veut dire que si tu lances dans ta micro-entreprise, tout ce qui va être coût de publicité, ce qui va être les fournisseurs, ce qui va être aussi les outils, les logiciels, tout ça.
+
+**[00:05:16]** Par exemple, Cladio, Shopify, tout ça. Et bien ça, c'est directement comptabilisé dans vos charges, dans votre chiffre d'affaires. Et il n'y a pas de déduction là-dessus. Et ça qui est très, très, très dommage. Du coup, il va te rester 8 770 euros avant de dépenser les impôts sur les revenus. Voilà, ça, c'est après, c'est sur toi. Ça, c'est ce qu'il faut comprendre. Maintenant, si on descend juste après, on explique un peu les plafonds.
+
+**[00:05:36]** Parce qu'il y a des plafonds aussi à la micro-entreprise. elle est limitée par des plafonds chiffrés. OK ? Des plafonds chiffrés en chiffre d'affaires. Surtout sur la partie vente de marchandes du sonicommer. Je vais vous expliquer un peu comment ça fonctionne. Déjà, le premier seuil que vous allez avoir, c'est sur la TVA. Vous avez une franchise de TVA à prendre en compte jusqu'à 91 000 euros. Ça veut dire que vous n'allez pas payer de TVA jusqu'à vos 91 000 euros de chiffre d'affaires.
+
+**[00:05:58]** Mais là, il y a beaucoup, beaucoup d'erreurs de débutants. C'est que les gens, quand ils lancent leur e-com, ils font comme si la TVA, ils ne vont jamais la payer. À un moment donné, la TVA, vous la payerez. Que ce soit sur une structuration internationale, que ce soit sur une société, une structuration française. Peu importe, vous devrez la payer. Ça, il n'y a pas de miracle là-dessus. Si vous êtes sur le marché européen, il est de 20%.
+
+**[00:06:15]** Après, ça dépend des secteurs. Par exemple, sur l'alimentaire, je crois, elle est un peu plus bas. Complément alimentaire doit être à 8%. Mais sur des produits normales, elle a 20%. Dès le début, quand tu crées ton business model, mets les 20% sur ton prix de revente. Comme ça, au moins, tu es tranquille. Parce que si tu oublies de le faire, une fois que tu as fini les 91 000 euros, tu vas devoir passer en structuration de société.
+
+**[00:06:33]** Et là, tu vas devoir ajouter ces 20% et ça va peut-être défoncer tes marges. Tu comprends ? Ça, c'est super important de le comprendre. Maintenant, le plafond d'une micro-entreprise, là, on parle de chiffre d'affaires annuel. Sur le plafond d'une micro-entreprise, en gros, à un moment donné, tu vas devoir changer de statut puisque tu n'auras plus le droit de rester sur ce statut-là. C'est en e-commerce, c'est 200 000 euros.
+
+**[00:06:51]** Là, je l'ai écrit 200 000 euros par an. OK ? Si tu dépasses ces seuils-là, tu dois changer de statut juridique. Tout simplement. Ça, c'est pour ça que ça va être vraiment adapté pour un statut de démarrage. Une fois que vous faites plus, il faut commencer à regarder les différentes possibilités que vous avez. Les charges en micro-entreprise, comme je vous l'ai dit, elles sont calculées sous forme de pourcentage en chiffre d'affaires.
+
+**[00:07:11]** Du coup, qui va être à 12,3% en e-commerce, bien sûr. Cela peut s'ajouter directement sur le revenu selon ta situation. Exemple, tu vas pouvoir le payer via librement, directement, en fait, sur le site de haute entreprise. Juste après, au pire, on pourra l'ouvrir. Comme ça, je vous montrerai de quelle manière tu pourras le faire. Ou sinon, tu pourras l'intégrer sur ton impôt personnel. Ça aussi, on pourra vous l'expliquer de manière détaillée.
+
+**[00:07:34]** Dans tous les cas, le calcul reste beaucoup plus simple avec une société. OK ? La TV en micro-entreprise, ça, il faut la comprendre aussi, cette notion-là. Comment ça fonctionne ? Comme je vous l'ai expliqué, si vous êtes en dessous du seuil des 91 000, vous n'avez pas de TVA facturé, vous n'avez pas de déclaration de TVA. Par contre, vous ne pouvez pas faire de la récupération de TVA. C'est-à-dire, si vous achetez avec votre micro-entreprise, je n'ai pas de quoi, moi, des choses.
+
+**[00:07:55]** Exemple, un PC pour la boîte ou des logiciels ou autre, vous ne pouvez pas récupérer la TVA. OK ? Au-dessus de ces 91 000 €, vous êtes assiduités à la TVA. Du coup, vous avez une TVA obligatoire, une déclaration requise. Et là, vous pourrez récupérer votre TVA. Bien sûr, ça va être possible. Contrepartie importante, tu ne récupères pas la TVA sur tes dépenses. Du coup, sur les publicités, sur les outils, sur les fournisseurs.
+
+**[00:08:16]** C'est un point clé pour les e-commerçants. On verra la TVA en détail directement dans le module dédié qu'on a fait sur vraiment vous expliquer comment fonctionne la TVA, comment on la déclarer à l'OSS, tout ça, de manière détaillée. Les avantages de la micro-entreprise, comme on l'a dit, création simple, OK, en ligne, en quelques minutes, c'est réalisé. Une comptabilité légère, peu de frais, c'est très, très bien pour lancer et idéal pour tester son marché et voir si son marché est rentable ou pas rentable.
+
+**[00:08:38]** Ensuite, les limites d'une micro-entreprise, c'est que tu payes tes charges sur du chiffre d'affaires. Ça, c'est très compliqué de ce qu'il y a de cette manière-là. Tu n'as pas de déduction. Tu ne pourras pas déduire des charges, par exemple, sur tes publicités, sur ton stock, sur des frais marketing. C'est tout ce qui va être déductible. Ensuite, tu as un plafond limité. Ça veut dire à partir de 203 000 € de CA maximum, tu vas devoir atteindre une nouvelle structuration.
+
+**[00:08:58]** Et 203 000 € en chiffre d'affaires en e-commerce, ça peut aller très, très, très vite. Et aussi, tu as une image moins pro quant à une micro-entreprise. C'est sûr que tu n'as pas la même réputation que si tu étais en SAS ou en SARL ou avec une structuration à l'international. L'impact des marges en micro-entreprise. Admettons, si tu fais 60 % de marge, OK, ce qui est très, très bien. Exemple, sur un chiffre d'affaires de 10 000 € de CA, on enlève la cotisation de 12,3, ce qui est fait 1230.
+
+**[00:09:23]** On enlève les dépenses réelles, du coup, de 4 000 €. En gros, résultat net, tu seras à 4770 € sur un chiffre d'affaires à 10 000 € avec une marge à 60 % qui est très élevée. Si vous avez une marge faible, vous voyez que là, c'est très, très, très, très compliqué. Parce que, par exemple, tu n'as qu'une marge de base qui est à 15 %, admettons, si tu fais du dropshipping ou autre. L'ECA, il est de 10 000 €. Les cotisations, du coup, 1 200, 300 €.
+
+**[00:09:45]** 1 1 230 €, excusez-moi. Les dépenses réelles, du coup, 8 500 si tu es en drop, exemple. Du coup, résultat net, TA, 270 €. Bien sûr, j'espère que vous ne faites pas 15 % de marge, mais au moins, vous avez directement une vision là-dessus. Les erreurs fréquentes des e-commerçants, c'est qu'ils ne comprennent pas réellement comment fonctionnent les marges, OK ? C'est que beaucoup vont très mal calculer leur seuil de rentabilité.
+
+**[00:10:06]** Ils vont très, très mal regarder aussi sur la revente du produit, sur la TVA qui va venir juste après. Ils ne le calculent pas sur les marges, sur ce qu'ils doivent payer à l'État. C'est pour ça, prenez vraiment tout ça en compte. Au début, dès le début, vous allez faire le choix de votre produit. Regardez vraiment un produit où vous allez pouvoir faire de la marge, mais en calculant les marges de la bonne manière. Concrètement, qu'est-ce que vous devez à leur serve ?
+
+**[00:10:24]** Qu'est-ce que vous devez en TVA ? Le coût de production et tout ce qui en suit. Beaucoup vont ignorer la TVA. Et aussi, beaucoup vont trop rester en micro-entreprise. Ils vont scale à plus de 100K, 200K, 300K par mois. Et ils sont encore en micro-entreprise et des fois, ils vont se faire défoncer juste après parce qu'ils n'ont même pas déclaré la TV alors qu'ils devaient le faire. Beaucoup ont oublié de déclarer la TV alors qu'ils ont explosé le seuil de 90 000.
+
+**[00:10:44]** Et là, derrière, ça peut te retomber et voire même te causer des très gros problèmes juridiques, OK ? Quand la micro-entreprise est une bonne solution réellement pour lancer ton business, pour tester ton marché, vraiment pour tester ton premier volume de vente qui est encore faible, au moins, tu vas pouvoir vraiment te faire une première idée sur ton business et de voir si c'est intéressant d'investir sur une structuration sur ce business-là.
+
+**[00:11:04]** Quand tu as un volume faible, comme je l'ai expliqué, et ensuite, quand ton business commence à scale, là, il faut commencer à regarder structuration internationale ou structuration en France. Juste après, on en parlera dans d'autres vidéos. En tout cas, pour faire une petite conclusion, la micro-entreprise, c'est souvent une très bonne solution pour commencer. Mais il va être essentiel de comprendre ses limites et de comprendre à quel moment il faut switch rapidement envers une structuration qui est beaucoup plus cohérente, OK ?
+
+**[00:11:27]** J'espère que cette vidéo vous a plu et je vous dis à très bientôt pour la prochaine vidéo.

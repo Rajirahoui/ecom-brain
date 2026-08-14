@@ -1,0 +1,67 @@
+---
+type: transcript
+title: "2. Les erreurs d'états d'esprit à éviter"
+cours: "2 - État d'Esprit & Organisation"
+source: "Skool — La Meute"
+source_url: "https://www.skool.com/la-meute/classroom/13525ec7?md=2911b2c4bfa242ff9e4003b5184e4ebe"
+duree: 00:09:31
+capture: 2026-08-14
+methode: whisper (whisper-large-v3-turbo)
+mots: 2216
+tags: [ecom, raw, transcript, la-meute]
+---
+
+# 2. Les erreurs d'états d'esprit à éviter
+
+> 2 - État d'Esprit & Organisation · leçon 2 · 00:09:31
+**[00:00:00]** Seconde vidéo du module Mindset et Organisation, on va voir ensemble les erreurs d'état d'esprit à éviter. Donc je vous expliquais l'état d'esprit à avoir, mais il faut aussi que je vous explique l'inverse. Qu'est-ce qu'il faut éviter ? Parce que c'est bien beau d'avoir le bon état d'esprit, mais si derrière on a aussi des choses, des restes qui sont mauvais, on va juste se détruire en fait, tout simplement, et ce ne sera pas bénéfique.
+
+**[00:00:20]** La première chose, les pensées négatives. On est des humains, on a tous des pensées négatives, et c'est humain, subhanallah. Mais, ça nous auto-sabote. Parce que quand on se répète qu'on ne va pas y arriver, que ouais, peut-être l'e-commerce n'est pas fait pour moi, ou ouais, je ne suis pas assez bon, ou ouais, lui, il a réussi parce qu'il a des diplômes, ou ouais, lui, il est plus intelligent que moi, moi, je ne suis pas intelligent, tout ça, c'est faux, c'est faux, c'est faux.
+
+**[00:00:39]** Dans l'e-com, j'ai vu des gens réussir des noirs, des blancs, des jaunes, des africains, des asiat, des européens, il n'y a rien qui définit quelqu'un qui va réussir ou pas. Ce n'est pas d'où tu viens, ce n'est pas ta couleur de peau qui va définir si tu réussis ou pas, subhanallah. À quel moment ? Tu es capable de réussir, tu es un muslim, tu es capable de réussir, si tu te donnes les moyens, j'expliquais, si tu es discipliné, si tu places ta coffre en Allah, tu fais les causes, pourquoi tu ne réussiras pas ?
+
+**[00:01:04]** Les autres ne sont pas plus intelligents que toi, ce n'est pas parce qu'ils ont des diplômes que ça fait qu'ils vont réussir. Moi, je n'ai pas de diplôme, j'ai eu un diplôme récemment qui est bidon, ce n'est pas ça, enfin récemment, il y a quelques années, je ne sais même plus quand, en 2023, 2024 peut-être, mais à aucun moment, je faisais déjà des commerces avant ça, ce n'est pas ça qui m'a permis de réussir et je n'ai pas un diplôme de fou.
+
+**[00:01:28]** Je ne suis pas plus intelligent qu'un autre, je n'ai rien de spécial, mais je n'ai jamais lâché, alhamdoulilah, je n'ai jamais lâché et j'ai passé ma coffre sur Allah, azawajal. Donc, tu peux t'assurer que c'est ça, la clé, elle est là, elle n'est pas dans les autres choses, les diplômes ou autres. Donc, arrête de te saboter. Quand tu as des mauvaises pensées, dis à l'aizabillilah minash shaitanir rajim et pense des choses bien, pense des choses bien de ton seigneur, pense des choses bien de ton seigneur.
+
+**[00:01:53]** Dis-toi qu'Allah azawajal est capable de tout, et qu'il peut, s'il le souhaite, tout changer tout simplement. S'il veut t'accorder la réussite, il t'accorde la réussite. D'un instant, on a un cliquement de doigt. Donc, pourquoi tu t'inquiètes ? T'as un musulman, comment tu peux t'inquiéter ? T'es pas un mécréant, t'as un musulman, comment tu t'inquiètes ? Subhanallah. Donc, arrête d'être pessimiste, sois optimiste, avance avec la poitrine ouverte, sois optimiste et tu réussiras, bi-idnillah.
+
+**[00:02:15]** Remplace ces formules négatives par des formules positives. Et quelle meilleure formule que les invocations du matin et du soir ? Je te laisse aller lire les invocations du matin et du soir et les comprendre. Si tu ne parles pas l'arabe, juste lire en français, comprendre le sens en français et lire en arabe. Et tu comprendras de toi-même que si tu les répètes chaque matin et chaque soir, tu peux pas douter. Et tu veux pas t'inquiéter sur ton livre et tu veux pas être pessimiste.
+
+**[00:02:42]** Parce que tu verras qu'Allah est capable de tout. Et tu comprendras, incha'Allah, via ces invocations-là, beaucoup de choses. Donc, c'est les clés aussi. Les clés, les clés, elles sont là, Allah nous les a données. Mais malheureusement, beaucoup de gens préfèrent ne pas les écouter, ne pas écouter cela et plutôt s'écarter. Mais bon, les clés, elles sont devant nous, subhanallah. Deuxièmement, la peur de l'échec et du risque.
+
+**[00:03:02]** Aussi, c'est humain, on a tous peur de l'échec, on a tous peur du risque. Et peut-être même que c'est encore plus un frein que la première chose, que les pensées négatives. Mais c'est ça qui nous empêche de sortir de notre zone de confort. Et c'est en sortant de notre zone de confort qu'on s'améliore et qu'on accomplit des grandes choses. Si tu sors pas de ta zone de confort, tu t'améliores pas, tu fais rien, tu bouges pas.
+
+**[00:03:20]** Et tu finis à 50 ans, 60 ans, sur ton lit de mort, comme t'étais à 20 ans. T'as rien à porter à la Oumma. T'as rien à porter à toi-même. T'as rien à porter à ta famille. Quelle vie médiocre pour être cash ? Quelle vie médiocre ? Alors que tu pouvais faire tellement de choses. Maintenant, craindre de prendre des risques et faire des erreurs, comme je l'ai dit, ça paralysera ta progression, ça paralysera votre progression.
+
+**[00:03:46]** Donc, pour y remédier, comme je l'ai mentionné plus tôt, redéfinissez l'échec. comme je l'ai dit, c'est pas une fatalité, c'est un apprentissage. Et au contraire, dites-vous que l'échec, c'est une bonne chose et que plus t'échoues, plus tu t'améliores. Si, bien sûr, t'as essayé de réfléchir sur ton échec. Donc, qui dit plus d'échec, dit que tu t'améliores beaucoup plus vite qu'une personne qui échoue moins, donc tu deviens meilleur.
+
+**[00:04:10]** Donc, incha'Allah tu réussiras. Aussi simple que ça. L'idée, c'est ça, c'est échec est égal amélioration, est égal progression, est égal réussite. Échec, c'est pas une fatalité, ça fait pas de toi quelqu'un de nul, de mes jambes. Au contraire, toutes les personnes qui ont réussi dans cette Donia, pour donner l'exemple à Donia, c'est des gens qui ont échoué énormément. Et les personnes qui n'ont rien fait qu'ils n'échouent quasiment jamais, on voit où elles sont, elles font rien.
+
+**[00:04:34]** Toi qui m'écoute, tu veux quoi ? Est-ce que tu veux réussir ? Ou est-ce que tu veux rester à la même place à 50 ans ? Comme je l'ai dit, moi j'avais ce mindset-là lorsque j'étais dans ma traversée du désert. C'était chaque échec, je me disais que je me rapprochais de la réussite. J'ai mis plus d'un an à... Alhamdoulilah, j'ai fait des chiffres, puis après j'ai passé traversée du désert pour ensuite en sortir. Pendant un an, j'ai lancé je sais pas combien de boutiques.
+
+**[00:04:56]** J'ai perdu des dizaines de milliers d'euros. Et à chaque échec, je me disais, ok, prochaine fois je vais réussir. Et quand j'avais un nouvel échec, je me disais, prochaine fois je vais réussir. Pourquoi ? Parce qu'à chaque fois, je me rendais compte que je m'améliorais. Je me disais, ok, là je me suis amélioré, la prochaine sur je réussis. Puis la prochaine je lance, je flop, mais je sais que je me suis amélioré. Je me dis, prochaine je vais réussir jusqu'au jour où j'ai réussi par la grâce d'Allah.
+
+**[00:05:15]** Mais ça ne serait jamais arrivé si je n'étais pas sorti de ma zone de confort, si je n'avais pas perdu de l'argent, qu'il n'y avait pas cassé des dettes, je n'avais pas vécu des moments un peu compliqués liés au business. Ça ne serait jamais arrivé là où j'en suis, même si j'en suis encore loin de mon objectif. Mais je ne serais jamais arrivé là où j'en suis si j'avais tout simplement abandonné. Donc voilà pourquoi il ne faut pas abandonner.
+
+**[00:05:34]** Et pourquoi il faut être optimiste, et pourquoi il faut redéfinir l'échec. Lorsque tu redéfinis l'échec, tu te rends compte que c'est une bonne chose. Et c'est juste que nous en Europe, on nous a retourné le cerveau, en nous faisant croire que l'échec c'est mauvais, depuis tout petit. Mais l'échec ce n'est pas du tout une mauvaise chose. Bon, ça c'est connu, mais au state, ils le disent, au state, eux, l'échec c'est une bonne chose par exemple.
+
+**[00:05:50]** Et c'est pour ça qu'ils ont un mindset totalement différent de nous sur cet aspect-là. Donc il faudrait peut-être se poser les bonnes questions sur ça. Donc la personne intelligente, elle cherchera tout simplement à accumuler le plus d'échecs rapidement, et à méditer sur ses échecs, et en tirer des leçons, pour gagner en expérience et réussir plus vite, tout simplement. Ensuite, la comparaison toxique aux autres. Se comparer constamment aux autres entrepreneurs, surtout à l'ère des réseaux sociaux, c'est ultra mauvais.
+
+**[00:06:10]** Je suis passé par cette phase-là à me comparer énormément avec les autres, et ça m'a juste détruit mentalement, entre guillemets. Ça m'a... quand je dis détruit mentalement, dans le sens où ça te met dans une mauvaise position, et ça te bousie un peu ton énergie. Donc ça va te tuer ton moral et ton estime. Et tu risques juste de vous risquer juste. Et toi, tu risques juste de sous-estimer tes propres accomplissements, en les mesurant aux autres, sauf que non, il faut que tu te mesures à toi-même, compare-toi à toi-même, compare-toi à ta propre avance, arrête de te compare aux autres, chacun est différent.
+
+**[00:06:34]** Chacun a son propre background, a son propre passé, chacun est différent. Donc compare-toi à toi-même, me rends-toi compte que toi, tu t'améliore constamment, tous les jours tu bosses, tous les jours tu deviens une meilleure personne, et arrête de te compare aux autres, et dis-toi juste que toi, tu t'améliores, et cherche à t'améliorer toi-même, et c'est la meilleure des choses. Et c'est comme ça que tu seras heureux sur cet aspect-là, alhamdoulilah.
+
+**[00:06:50]** Et en plus de ça, il faut le savoir que la majorité des gens, leur succès est embellé de ouf, et eux-mêmes ils sont même pas heureux, et eux-mêmes si tu rentrais dans leur vie, tu te rendrais compte que c'est pas comme tu le penses. Donc, comme je l'ai dit, rappelez-vous que chacun a son propre parcours, donc on se concentre sur son progrès personnel, on célèbre ses propres victoires, même petites, c'est important, au début vous aurez forcément des petites victoires, pas des grandes, mais c'est important d'être content de ce que tu réalises, tout simplement, et plutôt que tout simplement de se décourager en voie les autres, faire plus que vous, en sachant que sur les réseaux sociaux, encore une fois, la majorité c'est que du fake.
+
+**[00:07:22]** Et je termine avec ça, d'après Abu Huraira, le professeur a dit, regardez ceux qui sont au-dessous de vous, et ne regardez pas ceux qui sont au-dessus de vous, ceci afin que vous minimisiez pas les bienfaits d'Allah sur vous. Et ça c'est un hadith du professeur, qui est super bénéfique. On en pourrait tirer tellement de bénéfices, bon, je suis pas un savant, mais juste comme ça on se rend compte que se comparer dans la dunia aux gens au-dessus de nous, et constamment faire des comparaisons, c'est juste toxique, c'est juste mauvais.
+
+**[00:07:51]** A l'inverse, pourquoi pas regarder les gens qui sont en-dessous de nous ? Ça nous permet d'apprécier nos bienfaits, et se rend compte que les petits accomplissements qu'on a faits, c'est déjà une ni'ma, c'est déjà tellement fort, c'est déjà tellement incroyable. Et ça permet de juste pouvoir être heureux de ce que nous on accomplit, et d'être heureux sur ses propres accomplissements, et de pas minimiser ce que vous faites, tout simplement, de ce que toi tu fais, qui m'écoute.
+
+**[00:08:10]** Donc je pense que ce hadith-là, il suffit, il se suffit à lui-même pour juste expliquer tout ce que je voulais dire au niveau de la comparaison. Et ensuite la procrastination, donc remettre systématiquement les tâches au lendemain, c'est une conséquence courante d'un mauvais état d'esprit. Donc un manque de motivation, objectif flou, peur de mal faire. Donc la procrastination ça génère du stress, et ça fait baisser l'estime de soi-même.
+
+**[00:08:30]** Pour la vaincre, il faut se fixer des objectifs clairs, donc j'expliquerai plus tard dans l'organisation comment se fixer des objectifs clairs, pour savoir exactement où on va, et donc pouvoir être focus. Parce que le fait de ne pas avoir des objectifs clairs, ça défocus et ça fait procrastiner. Donc c'est important d'avoir des objectifs clairs, les découper en tâches, et démarrer dès le départ. Garder ce momentum, comme je l'ai expliqué, il faut absolument garder ce momentum du départ, là où vous êtes ultra motivé.
+
+**[00:08:55]** Et pour le garder, justement il faut avoir fixé ces objectifs que je vais expliquer dans ce module-là. Donc dès le départ, en fixant vos objectifs, en fixant votre vision, et en démarrant directement sur les chapeaux de roue, et en abandonnant pas, en fait, incha'Allah, vous allez atteindre le succès plus rapidement que vous ne le pensiez, bi'idnillah. Donc c'est super important d'avoir cette vision claire, et de les découper en tâches, et ensuite passer à l'action, et tout simplement foncer, tant qu'il y a le momentum.
+
+**[00:09:20]** C'est tout pour moi, c'est tout pour cette vidéo, j'espère qu'elle a été bénéfique, j'essaie d'apporter le plus de valeur, et de dire des choses que je pense super super importantes pour le musulman. Incha'Allah, j'espère que ce sera bénéfique, et on se retrouve dans la prochaine vidéo. Salam alaikum.
