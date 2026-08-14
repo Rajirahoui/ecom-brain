@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-08-14
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,26 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+**Module La Meute 5 — Recherche de niche** (17 lecons, 4,9 h, ingerees le 2026-08-14). Grille de validation de niche chiffree, cinq methodes de recherche, analyse concurrentielle et architecture de mots-cles. Trois recommandations refusees par le gate, signalees dans les pages concernees.
+
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo|5.1 Vos premiers pas dans le SEO]] — cadrage du canal : trafic chaud contre trafic froid, trois piliers, AI Overview annonce en France fin 2025. Chiffres de resultats et multiples de revente `speculation`, non republiables.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-02-2-introduction-a-la-recherche-de-niche|5.2 Introduction a la recherche de niche]] — Maslow comme generateur de niches, distinction marche / niche / sous-niche, test d'existence en 3 questions. Le contre-exemple du porte-savon y nait. Une claim geographique factuellement fausse.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-03-3-les-niches-a-eviter|5.3 Les niches a eviter]] — **« il n'y a pas de niche saturee, il y a des angles marketing satures »**. Quatre categories de produits ecartees, criteres de saisonnalite et de recurrence. Liste d'interdits religieux de l'auteur, recoupant largement notre gate.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2|5.4 Les 7 criteres (1/2)]] — **les seuils chiffres du module** : volume total 30 000-120 000, KD ≤ 30, plus concurrence, intention et Google Trends. Contredit Yass Fox sur le volume. **Fraude a l'essai SEMrush : refusee.**
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-05-5-les-7-criteres-a-respecter-2-2|5.5 Les 7 criteres (2/2)]] — produits dropshippables, hierarchie AliExpress / 1688 / Alibaba, panier moyen (plancher retenu : 40 €), test de rentabilite a 30-40 % du CA en publicite.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-06-6-les-outils|5.6 Les outils]] — SEMrush, Ubersuggest, Keyword Planner, trois extensions. **Distingue une astuce d'abonnement licite (Ubersuggest) d'une fraude (SEMrush).** L'auteur admet que l'outil gratuit de Google est le plus precis.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-07-7-methode-de-recherche-1|5.7 Methode #1 — outil SEO]] — filtrage de masse dans le Keyword Magic Tool : KD 0-29, intention commerciale + transactionnelle, volume 1001-10 000, CPC < 0,50 €. L'ecran chiffre l'entonnoir : 4,6 M mots-cles → 274.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-08-8-methode-de-recherche-2|5.8 Methode #2 — Reddit]] — idéation par la douleur exprimee. La seule methode qui produit niche, persona, angles et vocabulaire d'un seul mouvement. Constate que la promotion agressive est percue comme arnaque en France.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-09-9-methode-de-recherche-3|5.9 Methode #3 — ChatGPT et Perplexity]] — organisation par projets, et trois correctifs qui rendent une sortie de LLM exploitable. L'auteur admet que les premieres sorties sont inutilisables.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-10-10-methode-de-recherche-4|5.10 Methode #4 — TikTok et Instagram]] — entrainer l'algorithme d'un compte neuf, puis valider sur Google. **Une pratique en axe 3 (photo de profil pour paraitre humain) : arbitrage en attente de Raji.**
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5|5.11 Methode #5 — TrendTrack]] — partir des boutiques qui font de l'argent. Postulat non mesure (« 95 % ont une demande sur Google ») en tension avec [[Effet wow]]. Outil recommande par affiliation. Le filtre de trafic est un **plafond**, pas un plancher.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche|5.12 Confirmer notre niche]] — procedure de decision en 4 etapes, deroulee sur une niche **rejetee**. Regle d'arret a deux points negatifs, seuil Google Trends chiffre, calcul de marge livraison incluse.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence|5.13 Analyse de la concurrence]] — **le signal inverse backlinks / trafic**, meilleur raisonnement du module, chiffre par la couche visuelle. Amazon n'est pas un concurrent. 10 pages de SERP. Une pratique de nuisance refusee.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo|5.14 Espionnage et empreinte SEO]] — footprints en usage offensif et defensif, regle de maillage interne. **PBN de saturation de SERP : refuse, axe 1 (veto), l'acheteur croit comparer des vendeurs independants.**
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles|5.15 Recherche de mots-cles]] — **l'architecture du site** : courte / moyenne / longue trainee mappees a accueil / collection / produit. Cannibalisation. Mesure l'ecart d'un tiers entre SEMrush et Keyword Planner, ce qui relativise tous les seuils du module.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-16-16-resume|5.16 Resume du module]] — grille consolidee (incomplete : CPC et volume du mot-cle principal manquent), classement des methodes revu, protocole de teardown concurrent jusqu'au checkout.
+- [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-17-17-mega-menu-obligatoire|5.17 Mega menu (obligatoire)]] — collections meres / filles, ordre = transmission du jus, defaut du theme Dawn et son cout SEO. **La couche visuelle etablit que le site modele du module ne passerait pas notre SHIP GATE.**
 
 - [[wiki/sources/2026-08-12-guide-rayecom-free-debutant|Guide RayEcom FREE (Rayane, @kuponktur)]] — pipeline ecom complet en 8 sections, oriente dropshipping + Meta. **Lead magnet** d'un programme payant : tous les seuils sont commerciaux. Apport reel = ROAS BE **pondere par bundle** + funnel TOFU/MOFU/BOFU + structure de native. **4 recommandations interdites par le gate** (FOMO systematique, prix barre, contournement de la detection Meta, faux temoignage) : consignees, refusees.
 - [[wiki/sources/2026-08-12-shopify-dev-liquid-reference|Liquid reference (shopify.dev)]] — doc officielle. Liquid vit dans 4 contextes hors themes (e-mails, Flow, order printer, packing slip) **non couverts par la reference**. Outillage : Theme Check (linter), Shopify CLI (+ REPL). Page vivante, consultee le 2026-08-12 : a reverifier avant tout usage engageant.
