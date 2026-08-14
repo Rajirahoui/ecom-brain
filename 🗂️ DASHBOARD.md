@@ -19,9 +19,11 @@ tags: [ecom, dashboard]
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
 > **Aucune niche en cours.** Le vault se remplit avant d'ouvrir la première niche.
 >
-> **→ INGEST WIKI, module par module, avec le gate.** C'est la seule chose qui reste, et c'est là que la valeur se crée : le mot à mot est du brut, pas de la connaissance. Ordre de valeur : **05 Recherche de Niche** (17 leçons, 4,9 h) → **09 SEO ON-SITE** (13, 3,5 h) → **13 Google Ads** (17, 4,1 h). Jamais en masse — le filtre qualité *est* le produit.
+> **→ INGEST WIKI, module par module, avec le gate.** C'est là que la valeur se crée : le mot à mot est du brut, pas de la connaissance. **Module 05 fait** (17 pages source + 25 concepts + 9 entités). Reste : **09 SEO ON-SITE** (12 leçons, ~45 000 mots) → **13 Google Ads** (16 leçons). Jamais en masse — le filtre qualité *est* le produit.
 >
-> Pour chaque module : lire les images clés du dossier `raw/skool-la-meute/frames/<slug>/` (gestes, valeurs saisies, écrans), fusionner avec le mot à mot, puis passer le gate wiki. Chaque transcript d'action porte déjà un callout vers son dossier d'images.
+> Pour chaque module : lire les images clés du dossier `raw/skool-la-meute/frames/<slug>/` (gestes, valeurs saisies, écrans), fusionner avec le mot à mot, puis passer le gate wiki. Chaque transcript d'action porte déjà un callout vers son dossier d'images. **Cibler les fenêtres où la parole est déictique** — sur le module 05, 16 images bien choisies ont donné plus que les 89 autres.
+>
+> **⚠️ 200 leçons uniques, pas 202.** Deux doublons mot pour mot subsistent, invisibles à la clé titre+durée parce que la même vidéo est publiée dans deux cours sous un titre réécrit : « 17. Méga Menu (obligatoire) » (cours 5) = « 5. Création du méga-menu » (cours 9), et « 5. Recherche de Niche » (cours 13) = « Pré-requis avant de te lancer » (cours 6). Le méga menu est **déjà ingéré** via le module 05 — ne pas le refaire. Détection qui marche : `(durée, nombre de mots)` sur les transcripts, pas encore codée dans `_Scripts/skool_pipeline.py`.
 >
 > **Transcription TERMINÉE le 2026-08-14 21:16** — **202/202 leçons, 45 h, 633 033 mots** dans `raw/transcripts/`. Couche visuelle : **133 leçons, ~4 200 images** dans `raw/skool-la-meute/frames/` (671 Mo, gitignoré), **non encore décrites**. Pipeline : `_Scripts/skool_pipeline.py` — `list` pour l'état, `run --group action|cours|lives`, `run --tout` pour les écartées, `redup`, `frames-dedupe`.
 >

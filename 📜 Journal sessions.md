@@ -9,6 +9,19 @@ tags: [ecom, journal]
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-08-14] — Module 5 ingéré, et un troisième mode d'échec de la déduplication
+
+- **Module 5 « Recherche de niche » ingéré en entier** : 17 leçons, 4,9 h, 66 763 mots lus. **17 pages source** (une par leçon, conforme au schéma), puis **25 concepts et 9 entités** extraits en une passe consolidée — le wiki passe de 18 à 43 concepts, de 6 à 15 entités. Apport principal : la grille de validation de niche chiffrée que le vault n'avait pas, et le **ratio backlinks/trafic** qui dit si un concurrent est battable au lieu de mesurer sa taille.
+- **Trois recommandations refusées et consignées** : fraude à l'essai gratuit SEMrush (axe 2), **PBN de saturation de SERP** (axe 1, veto — l'acheteur croit comparer des vendeurs indépendants), envoi de faux trafic pour faire pénaliser un concurrent (axe 2, rapporté comme subi). Une pratique en axe 3 laissée à l'arbitrage de Raji. Et une distinction posée exprès pour ne pas refuser une pratique saine par confusion : l'offre de rétention Ubersuggest à 99 € est **licite**, le vendeur l'organise lui-même.
+- **La couche visuelle a payé, et pas là où on l'attendait.** 16 images lues sur 105 ciblées. Deux trouvailles absentes du mot à mot : l'interface française de SEMrush nomme **« Volume total » deux champs différents**, et le seuil des 30 000 vise les variantes, pas l'encadré de répartition par pays — appliquer la grille à l'oreille fait rejeter de bonnes niches ; et le site tenu en exemple sur les 17 leçons, `sac-cabine.com`, affiche un **compteur à rebours et des prix barrés permanents** (« -40 % offre d'automne » en leçon 12, « -50 % pré-Black Friday » avec compteur en leçon 17). Deux dates, deux prétextes, une remise qui ne s'arrête jamais. **On reprend la méthode de ce module, jamais ses dispositifs de conversion.**
+- **`frames-dedupe` passé** : 894 images écartées sur 4 212, 3 318 gardées.
+- **Troisième mode d'échec de la déduplication, trouvé en ouvrant le module 9.** Deux leçons du corpus transcrit sont des doublons mot pour mot que la clé titre+durée n'a pas vus, parce que **la même vidéo est publiée dans deux cours du catalogue sous un titre réécrit** :
+  - « 17. Méga Menu (obligatoire) » (cours 5) = « 5. Création du méga-menu » (cours 9)
+  - « 5. Recherche de Niche » (cours 13) = « Pré-requis avant de te lancer » (cours 6)
+  - Durées identiques à la seconde, corps identiques mot pour mot, titres sans rapport. La clé exige titre **et** durée : un titre réécrit la fait échouer. Après les deux leçons déjà tirées (l'ID ne prouve rien ; le titre se renumérote), celle-ci se formule ainsi : **une fois les transcripts produits, repasser une détection sur (durée, nombre de mots)** — c'est décisif, indépendant du titre, et gratuit puisque le texte existe déjà. La durée seule sur-fusionnerait.
+  - Conséquence de périmètre : le corpus compte **200 leçons uniques**, pas 202. Le module 9 en a 12 à ingérer, pas 13 ; le module 13 en aura 16, pas 17.
+- **Prochaine étape** : ingest du module 9 SEO ON-SITE (12 leçons restantes, 45 000 mots), puis module 13 Google Ads.
+
 ## [2026-08-14] — Corpus complet : 202 leçons transcrites, et le vrai travail commence
 
 - **Transcription terminée à 21:16** : **202/202 leçons, 45 h, 633 033 mots** dans `raw/transcripts/`. `skool_pipeline.py list` rend `reste 0.0 h`. Aucun processus ne tourne plus.
