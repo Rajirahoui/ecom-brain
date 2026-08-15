@@ -2,7 +2,7 @@
 type: methode
 title: Optimisations GEO — être cité par les moteurs génératifs
 cerveau: INTENTION
-updated: 2026-08-08
+updated: 2026-08-15
 tags: [geo, citations-ia, schema-org, llms-txt]
 ---
 
@@ -143,6 +143,8 @@ Un moteur cite plus volontiers une entité qu'il sait identifier. L'identificati
 
 La cohérence est le levier le moins spectaculaire et le plus solide : une marque dont les informations concordent partout est **sûre à citer**. Une marque qui se contredit est écartée par prudence.
 
+La ligne « mentions externes » ci-dessus est la face citable de l'off-site. Sa face de classement — comptage des domaines qui pointent, lecture d'un adversaire, et statut des liens qu'on obtient autrement que par mérite — est tenue par [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite|Netlinking & autorité]]. Les deux ne se confondent pas : une mention obtenue auprès d'une source légitime sert **les deux** usages, un lien acquis ne sert que le second et ne renforce aucun signal d'entité.
+
 ## 7. Pages comparatives honnêtes
 
 Les formats « X ou Y », « alternative à X », « quel X choisir » se prêtent structurellement à la citation : ils contiennent déjà la réponse comparative qu'un moteur cherche à produire.
@@ -189,7 +191,9 @@ Protocole :
 4. Dater le relevé et consigner dans le wiki.
 5. Ne jamais extrapoler d'un relevé unique : les réponses génératives varient d'une exécution à l'autre. **Un relevé est un échantillon daté, pas une position.**
 
-Outillage complémentaire : MCP `ubersuggest` (`brand_visibility_overview`, `brand_prompts`, `brand_config`) donne une lecture instrumentée de la visibilité de marque dans les réponses IA. À croiser avec le relevé manuel — un chiffre d'outil n'est pas une vérité, et se reprend toujours avec sa date. La lecture concurrentielle se fait dans [[01_CERVEAU_INTENTION_ET_VEILLE/Veille_Concurrentielle/Veille_Semantique_Concurrents|Veille sémantique concurrents]].
+Outillage complémentaire : MCP `ubersuggest` (`brand_visibility_overview`, `brand_prompts`, `brand_config`) donne une lecture instrumentée de la visibilité de marque dans les réponses IA. À croiser avec le relevé manuel — un chiffre d'outil n'est pas une vérité, et se reprend toujours avec sa date.
+
+**Le relevé cesse d'être purement introspectif.** Depuis le 2026-08-15, la même liste de prompts sert aussi à compter les citations **des concurrents suivis** : la citation IA est devenue une métrique de veille au même rang que la position organique, et elle se relève à la même fréquence — règle et périmètre dans [[01_CERVEAU_INTENTION_ET_VEILLE/Veille_Concurrentielle/Veille_Semantique_Concurrents|Veille sémantique concurrents]] § 1. Deux instruments existent désormais pour cette lecture, le relevé manuel ci-dessus et un panneau d'outil qui compte par moteur et par page citée ; le premier reste la référence, le second sert à ordonner. Ce qui ne change pas : rien de ce qui circule sur l'effondrement de trafic attendu de cette surface n'entre dans une décision de ce fichier, et notre règle de longueur porte toujours sur le **passage** de 40 à 90 mots, jamais sur l'article qui le contient.
 
 ## 10. Checklist d'audit GEO
 

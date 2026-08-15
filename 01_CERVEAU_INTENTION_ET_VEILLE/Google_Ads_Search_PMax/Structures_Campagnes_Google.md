@@ -2,7 +2,7 @@
 type: methode
 title: Structures de campagnes Google — Search, Shopping, Performance Max
 cerveau: INTENTION
-updated: 2026-08-08
+updated: 2026-08-15
 tags: [google-ads, merchant-center, performance-max, consent-mode]
 ---
 
@@ -20,6 +20,22 @@ tags: [google-ads, merchant-center, performance-max, consent-mode]
 
 ---
 
+## 0. Préalables — ouvrir le compte de la régie, et le garder
+
+Le compte marchand est détaillé sur huit étapes bloquantes dans [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit|Google Merchant Center]] ; le compte de la régie, lui, n'était décrit nulle part. Il l'est ici, et pour la même raison qu'en face : ce n'est pas un formulaire, c'est une dépendance.
+
+| Point | Ce qu'on fait | Ce qui se paie si on l'expédie |
+|---|---|---|
+| **Validation de l'annonceur** | la faire dès l'ouverture, sans attendre d'en avoir besoin | diffusion suspendue au pire moment, avec un délai de traitement subi |
+| **Informations d'entreprise** | exactes et identiques à l'identité de l'éditeur (`00_CERVEAU_MERE/01_Constantes_Operateur.md` § 1) et au compte marchand | incohérence entre les comptes = signal de fraude, comme côté marchand |
+| **Moyens de paiement** | en enregistrer **plusieurs**, et préférer une carte bancaire physique à une carte virtuelle | un rejet de paiement coupe la diffusion, et une carte virtuelle est le motif de blocage le plus banal |
+| **Onglet des recommandations** | ne pas le suivre par défaut, et jamais au lancement | il propose l'élargissement et l'automatisation, c'est-à-dire l'inverse de ce que le § 2 construit |
+
+Les quatre surfaces de l'interface qu'on utilise réellement, et où se posent les réglages du § 3 : le **rapport de termes de recherche** (ce qui a été acheté), la **bibliothèque partagée** (où vivent les listes d'exclusion de niveau compte), les **rapports** (les colonnes qu'on active pour décider), et les **insights**, à lire et jamais à appliquer sans arbitrage.
+
+> [!warning] Un compte bloqué se débloque, mais lentement
+> C'est le même raisonnement de continuité d'activité que le vault applique déjà aux plateformes publicitaires (`00_CERVEAU_MERE/01_Constantes_Operateur.md` § 2 bis), transposé à la régie : un compte se récupère, l'opération est longue, et pendant ce temps l'acquisition payante est à l'arrêt. On prépare donc la panne — identité propre, moyens de paiement redondants, accès administrateur multiples — plutôt que de l'espérer absente. Une offre de crédit d'ouverture peut exister au moment de la création ; elle varie par pays et par période et ne se budgète jamais comme acquise.
+
 ## 1. Search, Shopping ou Performance Max
 
 | Format | Ce qui le déclenche | Ce qui s'affiche | À utiliser quand | À éviter quand |
@@ -34,6 +50,8 @@ tags: [google-ads, merchant-center, performance-max, consent-mode]
 1. **Search Marque** (défense, budget faible) + **Shopping standard** sur le catalogue → on apprend quelles requêtes convertissent réellement, avec des données lisibles.
 2. **Search Générique** sur les requêtes transactionnelles identifiées dans la carte de mots-clés, une fois que les termes de recherche du Shopping ont confirmé lesquelles valent la peine.
 3. **Performance Max** seulement une fois qu'il existe un historique de conversions propre et un flux sans erreur.
+
+Raison de fond, qui vaut au-delà de la qualité de l'apprentissage : Shopping standard **rend l'arbitrage possible**, Performance Max le retire. Couper une référence, baisser une enchère ou isoler un gagnant — les trois gestes de [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Pilotage_Encheres_et_Coupe|Pilotage enchères & coupe]] — supposent tous une campagne où l'on décide encore. Aucun seuil de bascule n'est chiffré, ni en volume, ni en durée, ni en dépense : le critère reste « un historique de conversions propre », et il le reste tant que personne n'a mesuré autre chose.
 
 > [!warning] PMax cannibalise
 > Performance Max peut servir les requêtes de marque et récolter des ventes déjà acquises par ailleurs (SEO, retour direct, notoriété créée par les campagnes d'interruption). Son ROAS paraît alors excellent sans qu'aucune vente nouvelle n'ait été créée. Si PMax tourne en même temps qu'une campagne Search Marque, **exclure la marque de PMax** et juger la performance sur le chiffre d'affaires **total** Shopify, pas sur le tableau de la plateforme.
@@ -109,9 +127,10 @@ Avant de lancer, fixer par écrit : budget total du test · durée minimale · s
 
 | Situation observée **au seuil fixé** | Lecture | Action décidée d'avance |
 |---|---|---|
-| Seuil de dépense atteint, zéro conversion | l'intention ne convertit pas, ou la page ne tient pas la promesse | vérifier d'abord la page de destination ; si elle est conforme, couper le mot-clé/groupe |
-| Conversions, mais au-dessus du coût cible | trafic qualifié, trop cher | resserrer la correspondance, ajouter des négatifs, baisser l'enchère, améliorer la page — une modification à la fois |
-| Conversions au coût cible | ça tient | monter le budget **par paliers** ; un doublement brutal relance la phase d'apprentissage |
+| Seuil de dépense atteint, zéro conversion, **fenêtre d'observation close** | l'intention ne convertit pas, ou la page ne tient pas la promesse | vérifier d'abord la page de destination ; si elle est conforme, couper le mot-clé/groupe |
+| Seuil de dépense atteint, zéro conversion, **fenêtre d'observation en cours** | on paie de la donnée, c'est ce qui était prévu | **laisser tourner sous le point mort** jusqu'à la date de fin écrite au journal — ce n'est pas un motif de coupe |
+| Conversions, mais au-dessus du coût cible | trafic qualifié, trop cher | resserrer la correspondance, ajouter des négatifs, **baisser l'enchère et prolonger**, améliorer la page — une modification à la fois |
+| Conversions au coût cible | ça tient | **isoler d'abord** la référence gagnante en campagne dédiée, l'exclure de la mère, **puis** monter le budget par paliers ; un doublement brutal relance la phase d'apprentissage |
 | Beaucoup d'impressions, très peu de clics | annonce hors sujet, ou requêtes mal ciblées | lire le rapport de termes de recherche, réécrire l'annonce, afficher le prix |
 | Bon taux de clic, très peu de ventes | l'annonce promet autre chose que la page | aligner annonce et page : même offre, même prix, même délai |
 | Dépense concentrée sur un ou deux termes larges | fuite | négatifs immédiats, retour en expression ou exact |
@@ -124,6 +143,9 @@ Règles de patience :
 - Les modifications structurelles (budget, stratégie d'enchères, ciblage) relancent l'apprentissage : les grouper et les espacer.
 - Piloter sur la **marge**, pas sur le chiffre d'affaires ni sur le ROAS affiché.
 
+> [!important] Ce fichier s'arrête ici, le pilotage continue ailleurs
+> La table ci-dessus dit quoi décider ; elle ne dit ni sur quelle durée on regarde, ni à quoi on compare un rendement, ni comment se règle une enchère, ni ce qu'on fait d'un gagnant avant de lui donner plus de budget. Tout cela vit dans [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Pilotage_Encheres_et_Coupe|Pilotage enchères & coupe]], ouvert le 2026-08-15 précisément parce que ce fichier s'arrêtait au moment de piloter. **Trois issues et non deux** : couper · baisser l'enchère et prolonger · laisser tourner sous le point mort pour collecter. La troisième n'existait pas ici, et c'est elle qui rendait la table injuste envers les campagnes encore en apprentissage.
+
 ## 6. Suivi des conversions et consentement RGPD
 
 | Élément | Exigence | Vérification |
@@ -135,6 +157,9 @@ Règles de patience :
 | Politique de confidentialité | ce qui est collecté, par qui, combien de temps, comment s'y opposer | page publiée, à jour, liée depuis la bannière |
 | Mentions légales | identité de l'éditeur, hébergeur, contact | exigé aussi par Merchant Center (§4) |
 | Suivi avancé des conversions | données client hachées : possible, mais exige une base légale et une information claire | ne pas l'activer sans mise à jour préalable de la politique de confidentialité |
+
+> [!check] Décision du 2026-08-15 — un nombre de ventes à virgule n'est pas une erreur de comptage, et il se diagnostique avant toute correction
+> Deux causes produisent un écart entre les conversions de la régie et les commandes de la boutique, et le § 8 n'en connaissait qu'une. Le **double comptage** gonfle un total entier ; l'**attribution fractionnaire** produit des ventes à virgule, quand un visiteur clique sur l'annonce d'une référence et achète une autre référence, la régie répartissant alors la conversion entre elles. Les deux appellent des corrections opposées — dédupliquer, ou ne rien dédupliquer du tout — donc la règle est de **regarder d'abord la forme du nombre** : entier, on cherche un doublon d'événement ; à virgule, on est en présence d'une répartition normale et on ne touche à rien. L'enjeu n'est pas cosmétique : la table du § 5 fait décider référence par référence, et couper une référence sur une fraction de conversion mal lue supprime un produit sain. Ce que ce cerveau n'assouplit pas : son § 6 reste plus exigeant que tout le corpus sur le consentement préalable, la déduplication et la valeur réelle en euros, et l'ordre de pose du suivi reste inchangé — après approbation des produits, avant la première diffusion, avec une préférence pour une pose applicative plutôt que manuelle, qui se désynchronise à la première mise à jour de thème. Un suivi faux est pire qu'un suivi absent : il fait couper et monter en budget sur des chiffres qui ne mesurent rien. Sources et divergences : `wiki/concepts/Suivi de conversion`.
 
 > [!note] Conséquence à assumer
 > Après consentement, la mesure est **partielle par construction**. Un ROAS de plateforme n'est pas un chiffre comptable : il se réconcilie avec le chiffre d'affaires réel Shopify sur la même période. Décider sur le seul tableau de la régie, c'est décider sur une estimation modélisée.
@@ -173,6 +198,11 @@ Règles de patience :
 | Search Marque anormalement cher | concurrents qui enchérissent sur la marque, ou faible qualité annonce/page | aligner annonce et page sur la marque ; évaluer si la défense vaut son coût |
 | Performance instable après chaque modification | trop de changements rapprochés | figer, laisser stabiliser, une variable à la fois |
 | Ventes correctes mais résultat négatif | pilotage sur le CA et non sur la marge | recalculer par produit avec marge, frais de livraison et retours |
+| Conversions Google **à virgule** | attribution fractionnaire, pas double comptage | ne rien dédupliquer ; lire la ligne comme une part de vente (§6) |
+| Taux de conversion faible sans cause évidente | on ne sait pas encore si le problème est avant ou après le clic | trancher les deux étages avant d'agir (décision ci-dessous) |
+
+> [!check] Décision du 2026-08-15 — un taux de conversion se lit en deux étages, et jamais sur une poignée de clics
+> Cette table diagnostiquait des symptômes de taux sans jamais poser la règle de lecture d'un ratio, et sans séparer les deux moments où une vente se perd. Elle les sépare désormais. **Avant le clic** : le format d'annonce, l'image, le titre et le prix affichés dans la vignette qualifient le visiteur en amont — un prix absent ou un titre qui ne décrit pas le produit fait payer des clics qui n'avaient aucune chance. **Après le clic** : la page, l'offre, les frais, le délai, la friction du paiement. Un taux faible ne dit pas lequel des deux est en cause, et l'action à prendre n'est pas la même : le premier étage se corrige dans ce fichier et dans le flux, le second **ne relève pas de ce cerveau** et se renvoie aux cerveaux TECHNIQUE et CRÉATION — on ne réécrit pas une page produit ici. Préalable non négociable dans les deux cas : **trier par clics décroissants et ne juger que ce qui a du volume**. Un taux calculé sur une vingtaine de clics est du bruit, et c'est la même discipline que le seuil de dépense du § 5, exprimée en clics au lieu d'euros — les deux formulations sont utiles, parce que la règle de décision raisonne en euros et l'interface trie en clics. Sources et divergences : `wiki/concepts/Taux de conversion`.
 
 ## 9. Anti-patterns
 
@@ -188,6 +218,11 @@ Règles de patience :
 10. **Traiter le ROAS de la plateforme comme une donnée comptable** au lieu de le réconcilier avec Shopify.
 11. **Reprendre une structure de compte d'un autre marché** sans refaire les négatifs et la catégorisation pour la France.
 12. **Mélanger ce compte avec les campagnes d'interruption** dans un même tableau de bord : les deux logiques ne se jugent pas avec les mêmes métriques ni au même rythme.
+13. **Suivre l'onglet des recommandations** de la régie, surtout au lancement : il pousse exactement l'élargissement que le §2 et le §3 sont là pour contenir.
+14. **Ouvrir le compte avec une carte virtuelle unique** et découvrir le rejet de paiement en pleine diffusion.
+15. **Couper pendant la fenêtre d'observation** : la table du §5 a trois issues, pas deux.
+16. **Dédupliquer un nombre de conversions à virgule** — on corrige une répartition normale et on casse la mesure.
+17. **Juger un taux de conversion sans avoir trié par clics**, ou sans avoir dit si le problème est avant ou après le clic.
 
 ## 10. Definition of done
 
@@ -199,7 +234,8 @@ Règles de patience :
 - [ ] Pages légales complètes et publiées : mentions légales, CGV, retour 14 j, livraison, confidentialité.
 - [ ] Consentement conforme (refus aussi simple qu'accepter, aucun dépôt avant choix) et Consent Mode v2 câblé.
 - [ ] Déduplication des conversions vérifiée ; valeur de conversion = valeur réelle de commande en EUR.
-- [ ] Règles de décision (seuil de dépense, durée, action par cas) écrites **avant** le lancement.
+- [ ] Compte de la régie validé, informations d'entreprise cohérentes avec le compte marchand, **plusieurs** moyens de paiement enregistrés.
+- [ ] Règles de décision (seuil de dépense, durée, action par cas) écrites **avant** le lancement, avec les **trois** issues de la table §5 et la date de fin de la fenêtre d'observation.
 - [ ] Annonces relues : zéro promesse invérifiable, zéro fausse urgence, zéro remise fictive ; combinaisons responsives testées.
 - [ ] Pilotage documenté sur la marge, réconcilié avec le chiffre d'affaires réel Shopify.
 - [ ] `Niches/<niche>/Google Ads — Structure compte.md` écrit et daté ; première revue des termes de recherche planifiée à J+7.

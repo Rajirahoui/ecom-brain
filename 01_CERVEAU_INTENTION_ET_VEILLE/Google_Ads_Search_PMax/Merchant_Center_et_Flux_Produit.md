@@ -2,7 +2,7 @@
 type: methode
 title: Google Merchant Center — le goulot d'étranglement de toute l'acquisition Google
 cerveau: INTENTION
-updated: 2026-08-11
+updated: 2026-08-15
 tags: [merchant-center, gmc, flux-produit, shopping, conformite, dropshipping]
 ---
 
@@ -40,9 +40,12 @@ Chaque flèche est bloquante. Un store dont la page « Livraison » est vague ne
 | 3 | **Vérification et revendication du domaine** | sans revendication, aucun produit ne diffuse |
 | 4 | **Paramètres de livraison et de retour** déclarés dans GMC, **identiques au site** | tout écart site/GMC est un motif de refus |
 | 5 | **Connexion du flux** (Shopify natif ou application tierce) | — |
-| 6 | **Première synchronisation, puis attente d'approbation** | les produits partent en attente, pas en diffusion |
-| 7 | **Liaison GMC ↔ Google Ads** | campagne Shopping impossible à créer sans lien actif |
-| 8 | **Contrôle des refus, correction, re-soumission** | — |
+| 6 | **Première synchronisation, puis attente d'approbation** | les produits partent en attente, pas en diffusion. **Chemin critique du rétroplanning** : ~3 h en régime courant, **48 à 72 h au premier envoi** — c'est la borne haute qu'on planifie |
+| 7 | **Contrôle des refus, correction, re-soumission** | tant qu'un refus traîne, il n'y a rien à diffuser — et chaque re-soumission repart pour un délai d'approbation |
+| 8 | **Liaison GMC ↔ Google Ads** | campagne Shopping impossible à créer sans lien actif |
+
+> [!check] Décision du 2026-08-15 — la liaison des deux comptes passe après le contrôle des refus, et le rétroplanning se cale sur 48-72 h
+> Les étapes 7 et 8 sont **inversées** : on traite les refus, on re-soumet, on obtient des produits approuvés, **puis** on lie le compte marchand à celui de la régie. Le motif retenu est le plus simple et le seul démontrable : **aucune campagne Shopping ne se crée avant l'approbation des produits, donc la liaison faite plus tôt ne débloque rien** — elle occupe une case du plan de bataille sans rien produire, et elle donne l'impression d'avancer alors que le chemin critique est ailleurs. Le motif que le vault **écarte explicitement** : l'idée qu'un compte marchand en difficulté contaminerait le compte publicitaire lié. Elle est avancée par une source sans démonstration, aucune documentation de plateforme ne la confirme, et une inversion d'ordre ne se justifie pas par un mécanisme qu'on ne sait pas établir. L'élément que le cerveau ignorait et qui change son rétroplanning : l'approbation prend de l'ordre de **3 heures en régime courant, mais 48 à 72 heures au premier envoi** — c'est la borne haute qui se planifie, et elle tombe pendant les étapes 6-7 du pipeline, pas à l'étape 9. Une re-soumission après refus recommence ce délai : c'est ce qui rend le contrôle des refus bloquant plutôt qu'accessoire. La consigne d'exécution stricte du § 2 est maintenue, seul l'ordre change. Sources et divergences : `wiki/entities/Google Merchant Center`.
 
 ## 3. La règle du délai décomposé — le piège n°1 du dropshipping
 
@@ -68,6 +71,9 @@ Source : `wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-d
 
 > [!warning] Convergence gate HALAL × plateforme
 > L'exigence Google (délai exact, décomposé, tenu) dit **exactement la même chose** que le gate religieux : annoncer un délai vrai et tenable, ≤ 30 jours. Contrainte commerciale et contrainte religieuse convergent ici. Il n'y a donc aucun arbitrage à faire — et aucune excuse à ne pas la respecter.
+
+> [!important] L'identité littérale vaut à l'intérieur d'un store, pas d'un store à l'autre
+> La règle ci-dessus exige que la formulation du délai soit **recopiée au mot près** entre la page Livraison, le paramétrage du compte marchand et le champ du flux. Elle ne dit rien de ce qui se passe entre deux stores du vault, et la formule standard du modèle sur-commande est précisément le genre de phrase qui les relie tous. Les deux exigences sont compatibles et la règle est écrite dans [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite|Netlinking & autorité]] § 4 : **identité littérale dans un store, formulation propre à chaque store.** Chacun rédige la sienne à partir de ses propres délais constatés — la décomposition reste obligatoire, le total nu et l'approximation restent refusés.
 
 **Conséquence opérationnelle en dropshipping** : le délai déclaré vient d'une **commande test réellement passée et reçue**, jamais du délai annoncé par le fournisseur. Un produit dont le délai n'est pas `vérifié` au sens de `00_CERVEAU_MERE/02_Catalogue_Produits` ne part pas au flux. Pas de commande test → pas de produit dans GMC.
 
@@ -107,6 +113,9 @@ Le flux est la pièce la plus fragile : une erreur de prix suspend la diffusion.
 > [!note] Le titre du flux n'est pas le titre commercial
 > Sur Shopping, l'annonceur ne choisit pas ses mots-clés : Google se nourrit du **titre et de la description du flux**. Un nom commercial opaque (« Plantina XV2 ») ne capte rien — c'est le titre SEO qu'il faut envoyer (« plante verte sur pied »). Voir `wiki/concepts/Flux produit` et [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO]].
 
+> [!check] Décision du 2026-08-15 — le titre SEO est une couche de traduction, pas un renommage, et il se construit depuis le libellé réellement tapé
+> Le fichier affirmait qu'il fallait envoyer autre chose que le nom commercial sans jamais dire par quel moyen, ce qui laissait le choix entre saboter le branding et ne rien capter. Le moyen existe et il est natif : les champs **titre et description SEO** de la boutique servent de couche de traduction — ils envoient à la régie marchande un libellé bâti sur les termes que les gens tapent réellement, **sans toucher à la fiche que le client voit**. Le branding reste sur la page, le référencement part au flux, et l'arbitrage Brand-avant-SEO du SHIP GATE n'a plus à être tranché ici parce qu'il n'y a plus de conflit. Méthode de construction, dans cet ordre : partir du libellé le plus recherché **qui décrit réellement le produit** — repris de la carte de mots-clés, jamais inventé au flux — puis bâtir le titre autour, en tenant compte du fait que la vignette n'affiche qu'environ **70 caractères** avant de couper, quelle que soit la longueur admise par le champ. Cela referme la boucle entre [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO|Mots-clés SEO & GEO]] et ce fichier, qui n'étaient reliés que par un renvoi : le titre de flux devient une **ligne du tableau de mapping**, pas une décision prise au moment de brancher l'application. Sources et divergences : `wiki/concepts/Flux produit`.
+
 ### Source du flux : natif ou application
 
 | Option | Ce qu'elle couvre | Quand la retenir |
@@ -114,7 +123,12 @@ Le flux est la pièce la plus fragile : une erreur de prix suspend la diffusion.
 | **Shopify → Google & YouTube (natif)** | synchronisation de base, gratuite | catalogue simple, peu de variantes, pas de réglage fin |
 | **Application tierce** (`wiki/entities/Simprosys`, `wiki/entities/Nabu` pour le seul pixel) | mapping champ par champ, gestion des variantes, titres/descriptions SEO, UTM, suivi de conversion | dès que le titre du flux doit différer du titre de la fiche, ou que les variantes comptent |
 
-Arbitrage variantes : **toutes les variantes** quand la couleur ou la taille est le critère d'achat (une requête « plante rouge » ne doit pas renvoyer la verte) ; **première variante seulement** quand les déclinaisons sont secondaires.
+Arbitrage variantes : **toutes les variantes** quand la couleur ou la taille est le critère d'achat (une requête « plante rouge » ne doit pas renvoyer la verte) ; **première variante seulement** quand les déclinaisons sont secondaires. Le critère est « le client tape-t-il l'attribut ? », relevé sur la carte de mots-clés — jamais le confort d'administration du catalogue.
+
+Dans une application tierce, deux réglages commandent tout le reste et se posent en premier : **titre par défaut ou titre SEO** — c'est le point d'entrée de la couche de traduction ci-dessus, et l'oublier annule tout le travail de mots-clés — et le **traitement des variantes** ci-dessus. Le reste (mapping des autres champs, UTM, pose du pixel) suit sans arbitrage. Une même application peut couvrir le flux **et** le suivi de conversion, là où ce cerveau les traite dans deux fichiers ; c'est aussi une différence de coût, puisqu'une alternative limitée au seul pixel impose un second abonnement pour le flux.
+
+> [!warning] Aucune de ces applications n'est évaluée
+> Les outils cités sont des **pointeurs**, pas des recommandations : la source du corpus les conseille sans comparaison, sans test publié et sans critère de choix, et le vault ne dispose d'aucune mesure propre. Toute adoption suppose une comparaison menée séparément — fonctionnalités réellement utilisées, tarif vérifié à la date du choix, et vérification que le titre SEO part bien au flux.
 
 ## 6. Refus et suspensions
 
@@ -143,6 +157,10 @@ Un compte GMC approuvé rend le catalogue éligible aux **fiches produit gratuit
 6. **Contourner une suspension** en ouvrant un second compte. C'est détecté, et ça grille le domaine.
 7. **Oublier les fiches gratuites** et payer pour du trafic qu'on aurait eu sans dépenser.
 8. **Traiter GMC comme une étape d'ads** — c'est une étape de **build**, à préparer pendant les étapes 6-7 du pipeline, pas à découvrir à l'étape 9.
+9. **Planifier sur 3 heures d'approbation** alors que le premier envoi peut demander deux à trois jours — et une re-soumission autant.
+10. **Lier les comptes avant d'avoir traité les refus** : ça ne débloque rien et ça masque le vrai chemin critique.
+11. **Recopier la phrase de délai d'un store précédent** parce qu'elle avait passé le contrôle : identité dans le store, variation entre stores (§3).
+12. **Décider le titre du flux au moment de brancher l'application** au lieu de le sortir de la carte de mots-clés.
 
 ## 9. Definition of done
 
@@ -153,6 +171,8 @@ Un compte GMC approuvé rend le catalogue éligible aux **fiches produit gratuit
 - [ ] Prix TTC identiques au centime entre flux et pages produit ; disponibilité réelle.
 - [ ] Images conformes : produit seul, aucun visage d'homme, aucune femme, aucun filigrane ni texte incrusté.
 - [ ] Aucun `sale_price` sans prix de référence réellement pratiqué, avec sa période.
-- [ ] Produits en statut approuvé, zéro refus non traité.
+- [ ] Titre de flux issu de la carte de mots-clés, envoyé par le champ SEO, ~70 caractères utiles — la fiche visible par le client n'a pas été modifiée pour autant.
+- [ ] Délai de l'approbation planifié sur sa **borne haute** (48-72 h au premier envoi), pendant les étapes 6-7 du pipeline.
+- [ ] Produits en statut approuvé, zéro refus non traité — **avant** toute liaison de comptes.
 - [ ] Fiches gratuites activées.
-- [ ] Liaison GMC ↔ Google Ads active — passage de relais à [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google]].
+- [ ] Liaison GMC ↔ Google Ads faite **en dernier**, une fois les produits approuvés — passage de relais à [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google]].

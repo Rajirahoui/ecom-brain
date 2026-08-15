@@ -1,0 +1,118 @@
+---
+type: methode
+title: Pilotage — enchères, fenêtre d'observation, coupe et isolement d'un gagnant
+cerveau: INTENTION
+updated: 2026-08-15
+tags: [google-ads, cpc, encheres, roas, regle-de-coupe, scaling]
+---
+
+# 🎚️ Pilotage des enchères, coupe et isolement
+
+> [!abstract] Mission
+> La structure du compte se décide avant le lancement ; **le pilotage commence à la première dépense.** Ce fichier tient ce que la structure ne dit pas : quel mode d'enchère, à quel niveau, combien de temps on regarde sans toucher, à quoi on compare un rendement, quand on coupe — et ce qu'on fait d'un produit qui gagne, avant de lui donner plus d'argent.
+>
+> **Entrées** — le compte structuré et les règles de décision écrites avant lancement de [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google|Structures de campagnes Google]] § 5 · la fiche de marge du produit (contribution unitaire et ROAS de point mort, calculés dans `04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges.md` § 4) · le flux approuvé.
+> **Sortie** — `Niches/<niche>/Google Ads — Journal de pilotage.md` : une ligne datée par décision, avec le chiffre qui l'a déclenchée et l'issue retenue parmi les trois du § 4.
+> **Cerveau de rattachement** — [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION|Cerveau INTENTION & VEILLE]].
+
+> [!danger] Ce fichier ne s'ouvre jamais avant le lancement
+> Il suppose le SHIP GATE passé, la mesure vérifiée par une commande test, le flux approuvé et les règles de décision déjà écrites. Le lire pendant la construction du compte, c'est régler des enchères sur des campagnes qui n'ont encore rien acheté.
+
+---
+
+## 1. Le coût par clic : ce qu'on fixe, ce qu'on constate
+
+Le prix d'un clic n'est pas un tarif affiché par le moteur : c'est le résultat d'une enchère entre annonceurs sur la même requête. Deux nombres portent le même nom et ne se pilotent pas pareil.
+
+| Nombre | Nature | Ce qu'on en fait |
+|---|---|---|
+| **Enchère** (le plafond qu'on pose) | une décision, révisable à tout moment | c'est le seul levier direct : on la monte, on la baisse, on la règle par référence |
+| **Coût par clic constaté** (le moyen payé) | une observation, produite par la concurrence | c'est un indicateur, jamais une consigne — il se relève, il ne se fixe pas |
+
+Trois exigences de contrôle :
+
+1. **Estimer avant de dépenser.** L'ordre de grandeur du clic sur les requêtes transactionnelles se relève dans l'outil de planification du moteur, gratuit et accessible avec le compte que ce cerveau ouvre de toute façon, **avant** la première diffusion. Une enchère de départ posée sans cette estimation est un chiffre au doigt mouillé.
+2. **Régler par référence, pas par compte.** Dès que le catalogue mélange des prix et des niveaux de concurrence différents, une enchère unique surpaie une moitié du catalogue et sous-paie l'autre. Le réglage descend à la référence — c'est la seule façon de rendre effective la segmentation par marge de [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google|Structures de campagnes Google]] § 2.
+3. **L'ajustement va dans les deux sens.** On baisse sur ce qui dépense sans convertir ; on **monte** sur ce qui ne dépense pas parce que l'enchère est trop basse pour entrer dans l'enchère. Une référence à zéro impression n'est pas une référence morte, c'est souvent une enchère invisible.
+
+> [!note] Bornes de réglage — repères d'ordre de grandeur, non arbitrés
+> Deux bornes circulent dans le corpus comme fautives : une enchère trop basse ne dépense rien et ne produit aucune donnée ; une enchère élevée sur un catalogue à panier ordinaire ne se rentabilise jamais. Elles ne sont **pas** transposables telles quelles : elles dépendent du panier et de la contribution, et le plafond de CPC d'entrée de niche est arbitré ailleurs (`04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention.md` § 3, critère G7). Ce fichier ne le rejoue pas : ici le CPC est un levier quotidien, là-bas c'est un filtre d'entrée. Toute borne en euros écrite dans un dossier de niche porte la mention de sa provenance et la date de son relevé.
+
+## 2. Mode d'enchère — manuel d'abord, et pour une raison qui n'est pas la prudence
+
+| Mode | Ce qu'il permet | Quand |
+|---|---|---|
+| **Manuel** (on pose l'enchère) | l'enchère est **attachée à chaque référence** : la segmentation par marge produit un effet réel | au lancement, et tant que l'historique de conversions est mince |
+| **Maximisation de clics** | l'enchère est **globale** : le moteur répartit comme il veut | jamais sur un compte segmenté par marge — la segmentation devient décorative |
+| **Rendement cible** (automatique) | l'algorithme optimise sur un objectif de rendement | seulement après accumulation d'un historique de conversions réel |
+
+> [!check] Décision du 2026-08-15 — l'enchère reste manuelle tant que la segmentation par marge doit produire un effet
+> Le compte se lance en enchère **manuelle**, et le motif écrit dans le dossier de niche n'est pas « pour garder le contrôle » : c'est la **granularité**. Une arborescence segmentée par marge — le principe structurant du compte — n'a aucun effet si le mode d'enchère répartit le budget globalement, puisque la distinction que l'arborescence dessine n'est alors appliquée par personne. Un compte peut ainsi être structuré correctement et neutralisé par un réglage que ce cerveau n'avait jamais mentionné. Le passage à un mode automatique n'est pas interdit, il est **conditionné** : historique de conversions réel et suffisant pour que l'algorithme apprenne sur autre chose que du bruit, et bascule traitée comme une modification structurelle — donc relance d'apprentissage, donc rien d'autre ne bouge en même temps. Une affirmation de source non reprise, parce qu'elle n'est ni vérifiable ni formulée clairement : que le mode manuel « s'optimiserait tout seul pour la conversion ». Seul l'argument de granularité est opposable. Sources et divergences : `wiki/concepts/Stratégie d'enchère`, `wiki/concepts/CPC`.
+
+## 3. La fenêtre d'observation — ce qu'on accepte de perdre, et pendant combien de temps
+
+> [!check] Décision du 2026-08-15 — la fenêtre d'apprentissage est une durée écrite, et son objectif déclaré n'est pas le profit
+> Une campagne neuve ouvre une fenêtre d'observation de **15 à 20 jours**, écrite au journal de pilotage avec sa date de fin **avant** la première diffusion. Pendant cette fenêtre, l'objectif est l'accumulation de données au moindre coût, pas la rentabilité : **un rendement sous le point mort n'est pas un motif de coupe** et ne se traite pas comme un échec. Ce que la fenêtre autorise malgré tout, et qui reste compatible avec la règle « une variable à la fois » : ajuster l'enchère pour obtenir une dépense exploitable — une campagne qui ne dépense pas ne termine jamais sa fenêtre, elle la prolonge indéfiniment. Ce que la fenêtre exige et que personne n'avait chiffré : accepter une perte pendant trois semaines suppose une trésorerie, et **aucun plancher de budget n'est arbitré** — ni dans le corpus, qui ne le pose nulle part, ni ici. Tant qu'il ne l'est pas, la règle est de rendre la trésorerie explicite : le budget de la fenêtre entière se pose au dossier de la niche avant de lancer, et une campagne qu'on ne peut pas financer jusqu'au bout ne s'allume pas. Sources et divergences : `wiki/concepts/Phase d'apprentissage`, `wiki/concepts/Règle de coupe`.
+
+Toute modification structurelle — budget, mode d'enchère, ciblage — rouvre la fenêtre. Une fenêtre rouverte se redate au journal : c'est ce qui empêche de compter trois semaines d'observation là où il n'y a eu que trois semaines d'agitation.
+
+## 4. Le rendement : à quoi on le compare, et les trois issues
+
+Le rendement d'une campagne ne se compare **jamais à 1**. À 1, la publicité rembourse le chiffre d'affaires et le coût produit sort de la caisse : la campagne perd exactement ce que la marchandise a coûté. Le seul point de comparaison est le **ROAS de point mort** du produit, calculé dans la fiche de marge (`04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges.md` § 4, formule 7). Ce cerveau le **consomme**, il ne le recalcule pas et ne le réénonce pas.
+
+Refusé explicitement : toute cible de rendement générique — un pourcentage recopié d'un formateur, d'un forum ou d'un autre marché. Une cible qui ne descend pas de la contribution du produit ne veut rien dire sur ce produit.
+
+> [!check] Décision du 2026-08-15 — la coupe se pré-trie sur le prix de vente et se tranche sur le coût d'acquisition cible, et elle a trois issues
+> Deux dénominateurs, deux usages, dans cet ordre. **Pré-tri** : la dépense d'une référence rapportée à son **prix de vente**, calculable en une passe sur un export de dizaines de références sans ouvrir une seule fiche de marge — il sert à sortir la file d'attente du lundi matin, jamais à condamner. **Verdict** : la dépense rapportée à un **multiple du coût d'acquisition cible**, adossé à la contribution réelle, seul habilité à couper. Le pré-tri classe, la contribution tranche ; l'un ne remplace pas l'autre et le pré-tri ne rend aucun arrêt. **Aucune valeur n'est arbitrée**, et la source qui en propose une l'affaiblit elle-même trente secondes plus tard en ne coupant pas une référence au-delà de son propre seuil : seul le principe « dépense rapportée au prix de vente » a une portée, la valeur n'en a pas. Le multiple du coût d'acquisition cible n'est pas davantage chiffré ici — il se calibre sur nos données dès qu'une niche aura tourné, et jusque-là chaque dossier de niche écrit le sien avant lancement, avec la mention **valeur de passage**. Le gain qui ne dépend d'aucun seuil, et qui est la vraie correction : la table de décision passe de **deux issues à trois**. Sources et divergences : `wiki/concepts/Règle de coupe`, `wiki/concepts/ROAS`, `wiki/concepts/Taux de conversion`.
+
+Les trois issues, et ce qui les sépare :
+
+| Issue | On la retient quand | Ce qu'on écrit au journal |
+|---|---|---|
+| **Couper** | seuil de verdict atteint, aucune conversion, et la page de destination a été vérifiée conforme | la référence, la dépense, la date, et la donnée qui autoriserait un ré-examen |
+| **Baisser l'enchère et prolonger** | la référence convertit mais au-dessus du coût cible, ou dépense trop vite pour ce qu'elle rapporte | l'ancienne et la nouvelle enchère, et la date de fin de la nouvelle fenêtre |
+| **Laisser tourner sous le point mort** | la fenêtre d'observation n'est pas close, ou le rendement est légèrement insuffisant mais **stable** et la donnée collectée sert la bascule automatique | le montant qu'on accepte de perdre, et jusqu'à quelle date |
+
+Ordre de lecture avant toute décision, et il n'est pas négociable : **trier les références par nombre de clics décroissant**, et ne juger que celles qui ont du volume. Un ratio calculé sur une poignée de clics est du bruit, et couper sur ce bruit détruit des références saines. C'est la même discipline que le seuil de dépense, exprimée en clics au lieu d'euros — les deux formulations sont utiles, parce que la règle de coupe raisonne en euros et l'interface trie en clics.
+
+## 5. Isoler un gagnant — le geste qui précède la montée de budget
+
+Monter le budget d'une campagne qui contient un gagnant ne finance pas le gagnant : ça finance la moyenne dans laquelle il est noyé. Tant qu'une référence rentable partage sa campagne avec des références moyennes, son budget lui est disputé et ses chiffres sont dilués — ce qui est exactement le principe « une campagne = un budget = une décision » appliqué à une référence.
+
+**Conditions d'entrée, toutes les trois requises** — elles existent pour écarter un faux gagnant, c'est-à-dire un rendement flatteur calculé sur une conversion isolée :
+
+- rendement **au-dessus du ROAS de point mort** du produit, pas au-dessus de 1 ;
+- au moins **3 à 4 conversions** — une seule vente ne fait pas un taux ;
+- au moins **100 clics** — le volume qui rend le taux lisible.
+
+**Mise en œuvre**, deux voies, au choix selon ce que l'outil de flux permet : exclusion massive du catalogue puis réactivation de la seule référence par son identifiant, ou étiquette personnalisée posée dans le flux et ciblée par la nouvelle campagne.
+
+> [!check] Décision du 2026-08-15 — un gagnant sort de sa campagne mère avant de recevoir un euro de plus, et il en sort des deux côtés
+> Aucune montée de budget ne se fait sur une campagne mixte : la référence rentable part d'abord dans **sa propre campagne, avec son budget et son enchère**, et seulement ensuite on monte, par paliers. Les trois conditions d'entrée ci-dessus se vérifient et s'écrivent avant l'isolement — un rendement au-dessus du point mort sans les deux seuils de volume ne suffit pas. Point que ce cerveau ajoute et que la source ne dit pas : la référence isolée s'**exclut de la campagne mère** dans le même mouvement. Sans cette exclusion symétrique, deux campagnes du même compte enchérissent l'une contre l'autre sur les mêmes requêtes, et l'opérateur paie sa propre concurrence — l'isolement produit alors l'inverse de ce qu'il cherche. La montée reste soumise à la règle générale : un doublement brutal rouvre la fenêtre du § 3, donc on monte par paliers et rien d'autre ne bouge en même temps. Sources et divergences : `wiki/concepts/Isolement produit gagnant`, `wiki/concepts/ROAS`.
+
+## 6. Anti-patterns
+
+1. **Piloter en enchère globale** un compte structuré par marge : la structure existe et n'est appliquée par personne.
+2. **Basculer en mode automatique** sans historique de conversions, puis lire le résultat comme une performance.
+3. **Couper pendant la fenêtre d'observation** parce que le rendement est sous le point mort : c'est ce que la fenêtre a déclaré accepter.
+4. **Laisser une fenêtre s'éterniser** faute de dépense, sans jamais remonter l'enchère.
+5. **Comparer un rendement à 1**, ou à une cible générique reprise ailleurs.
+6. **Juger une référence sur quelques clics** au lieu de trier par volume avant de regarder quoi que ce soit.
+7. **Traiter le pré-tri sur le prix de vente comme un verdict** — il classe, il ne coupe pas.
+8. **Réciter un multiple** comme s'il était établi : aucune valeur n'est arbitrée, chaque dossier écrit la sienne en valeur de passage.
+9. **Monter le budget d'un gagnant resté dans sa campagne mère.**
+10. **Isoler sans exclure de la mère** : deux campagnes qui s'enchérissent l'une contre l'autre.
+11. **Décider sans écrire au journal** : une décision de pilotage non datée ne se relit pas, donc ne se corrige jamais.
+12. **Changer l'enchère, l'annonce et le budget le même jour**, puis conclure sur ce qui a marché.
+
+## 7. Definition of done
+
+- [ ] Mode d'enchère écrit au dossier de niche, avec le motif de granularité, **avant** la première diffusion.
+- [ ] Ordre de grandeur du coût par clic relevé sur l'outil de planification, daté, avant de poser l'enchère de départ.
+- [ ] Fenêtre d'observation ouverte au journal avec sa date de fin, et budget de la fenêtre entière posé au dossier.
+- [ ] ROAS de point mort du produit repris de la fiche de marge — jamais recalculé ici, jamais remplacé par une cible générique.
+- [ ] Seuil de verdict de coupe écrit avant lancement, marqué **valeur de passage**, avec le pré-tri sur prix de vente séparé et identifié comme tel.
+- [ ] Chaque décision porte au journal sa date, le chiffre déclencheur, et laquelle des **trois** issues a été retenue.
+- [ ] Références triées par clics décroissants avant toute lecture de ratio.
+- [ ] Tout gagnant isolé remplit les trois conditions d'entrée écrites, et il est exclu de la campagne mère le même jour.
+- [ ] Aucune modification structurelle groupée avec une autre ; chaque relance de fenêtre est redatée.

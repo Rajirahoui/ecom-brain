@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau INTENTION & VEILLE — capter la demande qui existe déjà
 cerveau: INTENTION
-updated: 2026-08-08
+updated: 2026-08-15
 tags: [seo, geo, google-ads, veille-serp]
 aliases:
   - INTENTION
@@ -37,11 +37,15 @@ Règle d'ordre : **la passe SEO se fait avant le gate, jamais après le live.** 
 |---|---|---|---|
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO\|Mots-clés SEO & GEO]] | méthode | trouver, classer par intention, arbitrer et mapper les mots-clés sur les pages ; éviter la cannibalisation collection/produit ; bâtir le silo | dès l'étape 2, puis à chaque nouvelle page |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Optimisations_GEO\|Optimisations GEO]] | méthode | être cité par les moteurs génératifs (ChatGPT, Perplexity, Claude, AI Overviews) : passages extractibles, données vérifiables, schema, accès crawlers, signaux d'entité | étape 7, et à chaque page de contenu |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite\|Netlinking & autorité]] | méthode | l'off-site : unité de comptage du profil de liens, verdict de battabilité d'un concurrent, statut de l'acquisition de liens (axe 3), hygiène d'empreinte entre stores | à la première veille concurrentielle, puis à chaque passe trimestrielle |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit\|Google Merchant Center]] | méthode | **condition d'existence de toute l'acquisition Google** : ordre de mise en place, pages exigées, règle du délai décomposé, champs du flux, motifs de refus et de suspension, fiches gratuites | étapes 6-7 (pendant le build), **avant** toute campagne |
-| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | choisir Search / Shopping / PMax, structurer le compte, correspondance des mots-clés, budget de test, mesure sous consentement, décider de couper ou monter | étape 9, jamais avant le SHIP GATE |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | ouvrir le compte de la régie, choisir Search / Shopping / PMax, structurer le compte, correspondance des mots-clés, budget de test, mesure sous consentement — **s'arrête à la première dépense** | étape 9, jamais avant le SHIP GATE |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Pilotage_Encheres_et_Coupe\|Pilotage enchères & coupe]] | méthode | ce qui commence à la première dépense : mode d'enchère, coût par clic, fenêtre d'observation, les **trois** issues de la coupe, isolement d'un gagnant | étape 9, dès la première diffusion — jamais avant |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Veille_Concurrentielle/Veille_Semantique_Concurrents\|Veille sémantique concurrents]] | méthode | relever qui occupe les requêtes, sur quel format, avec quelles features SERP ; détecter les dérives ; savoir ce qu'on n'imite jamais | en continu (hebdo/mensuel) + à chaque alerte |
 
 Ce hub relève de [[00_CERVEAU_MERE/00_Orchestrateur]] pour le routage et l'arbitrage.
+
+Deux fichiers ont été ouverts le 2026-08-15, parce que le cerveau s'arrêtait au milieu de son sujet. **Netlinking & autorité** : l'off-site n'existait ici que comme observation chez l'adversaire et comme liste d'interdits — aucune unité de compte, aucune décision sur notre propre profil de liens. **Pilotage enchères & coupe** : le fichier de structure couvrait l'arborescence et s'arrêtait à l'instant de piloter — aucun mode d'enchère nommé, le coût par clic jamais défini, une fenêtre d'observation sans durée, une table de décision à deux issues sur trois, et rien sur le traitement d'un succès.
 
 ## 3. Intention vs interruption — la ligne de partage
 
@@ -79,9 +83,15 @@ Conséquence opérationnelle : les budgets, les tableaux de suivi et les comptes
 | `meta-tags-optimizer` | titles et meta descriptions uniques, par page, alignés sur l'intention |
 | `marketing-skills:ai-seo` | citabilité par les moteurs génératifs |
 | `marketing-skills:programmatic-seo` | génération de pages en série — **uniquement** si chaque page porte une donnée propre et vraie (sinon : doorway, interdit) |
-| MCP `ubersuggest` | volumes, difficulté, SERP, pages et mots-clés d'un domaine, profil de liens, visibilité de marque dans les réponses IA |
+| MCP `ubersuggest` | volumes, difficulté, SERP, pages et mots-clés d'un domaine, profil de liens, visibilité de marque dans les réponses IA — **outil de référence du vault**, celui sur lequel les planchers sont posés |
+| Outil de planification de mots-clés du moteur (compte Google Ads) | étalon de volume auquel les autres outils s'évaluent, et **fourchette de coût par clic** basse/haute avant lancement — gratuit, déjà accessible avec le compte de la régie |
+| Outil de tendances du moteur | indice **relatif** de 0 à 100 : ligne de base hors pic, mois de pic récurrents, décrochage d'une demande. Ne donne aucun volume absolu — gratuit |
+| Suite payante d'analyse de domaine | veille uniquement : vue d'ensemble d'un domaine, filtrage de masse, mots-clés mal positionnés de plusieurs concurrents d'un coup, suivi de position à alerte, panneau de visibilité IA |
 
 Règle d'usage : un skill produit une proposition, pas une décision. L'arbitrage (quelle page cible, quelle priorité, quelle requête on abandonne) reste écrit à la main dans la carte de mots-clés.
+
+> [!check] Décision du 2026-08-15 — deux outils gratuits entrent au socle, aucun ne déplace l'outil de référence
+> Le cerveau pilote la régie du moteur et n'avait dans aucune de ses trois tables les deux instruments que cette régie donne gratuitement. Ils y entrent avec un rôle chacun, et aucun des deux ne rejoue le choix d'outil de mesure du vault : l'outil de planification sert d'**étalon** — c'est la mesure à laquelle les volumes des autres outils se comparent — et il fournit la fourchette de coût par clic sans laquelle l'enchère de départ se pose à l'aveugle ; l'outil de tendances sert de **détecteur de pente** et ne produit qu'un indice relatif, jamais un volume. La suite payante entre elle aussi, mais en instrument de veille et non de mesure : ses métriques phares sont propriétaires, ses volumes sous-estiment sensiblement l'étalon, et une pratique que sa communauté enseigne — enchaîner des essais gratuits sous de faux comptes — est déjà refusée par le vault comme prise du bien d'autrui. Le choix d'`ubersuggest` comme outil de référence, fait avant tout ingest, n'est pas modifié : le corpus le mesure au niveau de l'étalon. Deux limites connues et assumées : il n'affiche pas de volume total de niche, et il est moins complet que la suite payante sur l'analyse concurrentielle. Sources et divergences : `wiki/entities/Google Keyword Planner`, `wiki/entities/Google Trends`, `wiki/entities/Semrush`, `wiki/entities/Ubersuggest`.
 
 ## 5. Contraintes non négociables portées par ce cerveau
 
@@ -114,7 +124,9 @@ Règle d'usage : un skill produit une proposition, pas une décision. L'arbitrag
 - [ ] Schema JSON-LD posé et validé, décrivant **ce que la page affiche réellement**.
 - [ ] Audit GEO passé : passages autoportants, données factuelles sourcées, accès crawlers IA décidé et écrit, signaux d'entité cohérents.
 - [ ] Zéro claim invérifiable dans les titles, meta, annonces, extensions et flux produit.
-- [ ] Google Ads : compte structuré, flux Merchant conforme, mesure et consentement en place — **et uniquement après le SHIP GATE**.
+- [ ] Google Ads : compte de la régie validé et structuré, flux Merchant conforme et **approuvé avant la liaison des comptes**, mesure et consentement en place — **et uniquement après le SHIP GATE**.
+- [ ] Règles de pilotage écrites avant la première dépense : mode d'enchère, fenêtre d'observation datée, seuil de coupe en valeur de passage, et les **trois** issues de décision.
+- [ ] Profil de liens : unité de comptage relevée, verdict de battabilité écrit pour chaque concurrent suivi, et pari off-site consigné au dossier de niche s'il est pris.
 - [ ] Liste de requêtes suivies figée, premier relevé de veille daté et consigné dans le wiki.
 - [ ] Volet SEO du SHIP GATE remis à l'orchestrateur avec son verdict argumenté.
 
