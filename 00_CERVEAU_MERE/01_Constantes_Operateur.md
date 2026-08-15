@@ -2,7 +2,7 @@
 type: gabarit
 title: Constantes opérateur — ce qui est vrai de Raji, pas d'une marque
 cerveau: MERE
-updated: 2026-08-11
+updated: 2026-08-15
 tags: [operateur, legal, refus, constantes, conformite]
 ---
 
@@ -124,8 +124,12 @@ S'inspirer d'un **format**, d'un angle, d'une structure qui marche : légitime, 
 | **Chauffer un compte neuf** | libre | un compte réellement utilisé *est* un compte réel |
 | **BM loué ou acheté** | **risque à assumer** | on opère sur l'identité d'un tiers : si le compte tombe, tout ce qui est dessus tombe, et la responsabilité contractuelle et fiscale devient trouble. Ce n'est pas un interdit moral, c'est une dépendance qu'on choisit en connaissance de cause |
 | **Rouvrir après une suspension** | **risque à assumer** | violation d'une clause contractuelle. Le coût n'est pas moral, il est pratique : détection, perte du domaine, perte du pixel et de l'historique |
+| **Plusieurs boutiques à soi occupant la même SERP en concurrents apparents** | **risque à assumer** | la sanction est algorithmique et groupée : une empreinte commune détectée déclasse le réseau entier d'un coup, pas un site à la fois. À ne pas confondre avec la détention défensive des variantes de son mot-clé (`.com`, `.fr`, avec et sans tirets) : tant qu'un seul site est exploité, il n'y a ni pari ni question |
 
 **Ce qui bascule sur l'axe 1** : le *cloaking* — montrer une page à la plateforme et une autre à l'acheteur. Ce n'est pas un arbitrage de risque, parce que **l'acheteur** est trompé. Veto.
+
+> [!check] Décision du 2026-08-15 — saturer une SERP avec ses propres boutiques relève de l'axe 3
+> Exploiter plusieurs boutiques qui apparaissent comme concurrentes sur un même mot-clé est **autorisé**, en risque assumé et documenté : ce que l'opérateur met en jeu est son classement et son réseau, pas la vérité due à l'acheteur. Raji porte ce risque en connaissance de cause. La qualification en axe 1 que porte la page `wiki/concepts/PBN` n'est pas retenue : une page de connaissance enregistre ce qu'une source affirme, elle ne qualifie pas les axes — c'est ce §2 bis qui le fait, et il tranche ici. Trois conditions restent commandées par l'axe 1 et ne se négocient sur aucune boutique du réseau : chacune dit la vérité sur ce qu'elle vend, ce qu'elle facture et ce qu'elle livre ; aucune ne se présente comme comparateur, test ou avis indépendant sur les autres ; aucune preuve ne circule d'une boutique à l'autre. Comme tout pari d'axe 3, celui-ci s'écrit dans le dossier de la niche avec ce qu'on perd le jour où il tombe. Sources et divergences : `wiki/concepts/PBN`.
 
 ### Ce que le vault attend concrètement
 
@@ -146,8 +150,11 @@ Ce sont des **planchers**, pas des promesses. La promesse d'une marque se formul
 | Prix | **TTC** affiché, frais de port annoncés avant le checkout | obligation FR/EU + [[00_CERVEAU_MERE/05_SHIP GATE]] § CRO |
 | Retour | rétractation **14 jours** (droit conso EU) | politique de retour réellement appliquée : délai, procédure, qui paie, délai de remboursement |
 | Transparence dropshipping | fonctionnement expliqué avant achat | mention aux mêmes endroits sur tous les stores |
-| Preuve admise | garantie, badges de paiement réels, démonstration honnête — rien d'autre | contrôlé en fiche produit |
+| Preuve admise | la liste unique du gate, HALAL §3 : garantie, badges de paiement réels, avis réels quand ils existent, démonstration honnête, chiffre tracé en interne, spécification fournisseur ou texte réglementaire **cités avec leur référence** — rien hors de cette liste | contrôlé en fiche produit |
 | Ce qu'on ne promet jamais | résultat individuel, effet santé, gain financier, délai plus court que le délai constaté | règles Meta/Google sur allégations santé et finance + HALAL §2 |
+
+> [!check] Décision du 2026-08-15 — le retour est dû, l'échange est une facilité, la page est unique
+> Les 14 jours de rétractation sont un droit de l'acheteur : aucun store ne les présente comme un geste commercial ni ne les met en avant comme un avantage concurrentiel. L'échange, lui, est une facilité que le store accorde ou refuse — refusable, à condition de l'écrire tel quel plutôt que de le laisser deviner. Les deux vivent sur une seule page « Conditions de retour », à URL stable, rédigée **avant** l'ouverture du compte publicitaire puisque son adresse est demandée à la configuration, et recopiée à l'identique dans la déclaration Merchant Center : même règle d'identité et même sanction que pour le délai de livraison. Cinq points ne sont tranchés par aucune source du vault et se vérifient contre le texte en vigueur avant toute publication — point de départ du délai, formalisme de son exercice, frais de retour, délai de remboursement à la charge du vendeur, exceptions par catégorie de produit. Tant qu'un de ces points n'est pas vérifié, la page n'écrit rien dessus : un silence est réparable, une affirmation fausse sur un droit ne l'est pas. Sources et divergences : `wiki/concepts/Rétractation 14 jours`.
 
 > [!danger] Dropshipping — le piège du délai
 > Le modèle retenu est le dropshipping : le fournisseur expédie. Le délai réel n'est donc **pas** connu tant qu'une commande test n'a pas été passée et reçue. Un produit dont le délai n'est pas `vérifié` au sens de [[00_CERVEAU_MERE/02_Catalogue_Produits]] ne part ni en fiche produit, ni en flux Merchant Center.
@@ -166,7 +173,7 @@ La colonne « conséquence opérationnelle » est ce que chaque store exécute s
 | Transparence dropshipping + délai ≤ 30 j | mêmes mentions aux mêmes endroits sur tous les stores | idem |
 | Socle légal FR/EU | mentions légales, CGV, rétractation 14 j, politique de confidentialité RGPD, bannière cookies conforme, prix TTC | [[00_CERVEAU_MERE/05_SHIP GATE]] § Brand |
 | Identité de l'éditeur §1 | mêmes coordonnées légales sur tous les stores | pages légales |
-| Qualité de preuve admise | garantie, badges de paiement réels, démonstration honnête | fiche produit |
+| Qualité de preuve admise | la liste unique du gate (HALAL §3), sans variante locale ; toute preuve documentaire d'un tiers porte sa référence à côté de l'affirmation | fiche produit |
 
 ## 5. Ce qui se décide par niche — hors périmètre de ce fichier
 
