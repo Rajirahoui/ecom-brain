@@ -125,6 +125,10 @@ Comportement quand le nombre manque, sans exception : l'épreuve **calcule quand
 
 ---
 
+> [!danger] Décision du 2026-08-15 — deux filtres qui passent **avant** le calcul, parce qu'ils le rendent inutile
+> **Poids et gabarit : ≤ 15 kg, format Colissimo.** Le port sortant n'est pas un poste comme un autre, c'est celui qui décide. Deux instructions complètes l'ont montré le même jour : 45 € de port sur un bureau assis-debout de 45-55 kg, soit 23 points de marge nette évaporés sur un prix de vente de 196 € HT ; 32 € sur un poulailler hors gabarit, soit 23,5 % du prix HT. Dans les deux cas la niche était morte avant qu'on ouvre une page de fournisseur, et dans les deux cas il a fallu des heures pour le découvrir. Le filtre se pose donc **en tête d'entonnoir** : au-dessus de 15 kg ou hors gabarit Colissimo, la candidate sort sans instruction. La formation le disait déjà sous une autre forme — « coût de livraison bas », « impossible à livrer = abandonne la niche ».
+> **Angle marketing : obligatoire et écrit avant validation.** Le prix de vente se pose 5 % sous la médiane relevée, mais un avantage de prix n'est pas une stratégie : la formation avertit qu'un site sans angle « vendra juste moins cher », et que c'est « une faillite garantie ». Aucune niche ne passe 3c sans qu'une phrase écrite dise **ce qu'on offre que les concurrents n'offrent pas** — qualité, spécialisation, expérience client, positionnement, service. « Moins cher » n'est pas une réponse recevable, c'est l'absence de réponse. Sources et divergences : `wiki/concepts/Angle marketing`.
+
 ## 6. Anti-patterns
 
 1. **Rendre un verdict 3c sans avoir fait le relevé 3b.0.** Sans prix concurrents relevés et datés, le premier terme de la formule est une opinion — et tout ce qui en découle aussi.

@@ -93,6 +93,15 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 > [!check] Décision du 2026-08-15 — la profondeur de catalogue devient une condition, pas une préférence
 > Le critère n'existait ni dans la grille ni dans les sources : il vient de Raji, qui pose une boutique à quinze références minimum, variantes comprises, même quand un seul produit héros sera poussé en publicité. Ce que la décision **ne** dit pas et qu'on n'invente pas : aucun seuil de profondeur par sous-catégorie, aucune règle sur la répartition des références entre gammes. Le compte est global. Sources et divergences : `wiki/concepts/Mot-clé de collection`, `wiki/concepts/Marché vs niche`.
 
+## A2 ter. AliExpress Choice — le mode de sourcing retenu
+
+> [!check] Décision du 2026-08-15 — on source en **AliExpress Choice**, pas en AliExpress ordinaire, pas en Alibaba
+> **Le modèle est l'achat à l'unité, sans stock.** AliExpress vend à la pièce, Alibaba vend du stock avec des minimums de 100 à 500 unités. Une boutique qui vise 50 à 200 références pour ranker en SEO ne peut pas les stocker toutes : c'est AliExpress qui porte le catalogue, et Alibaba qui prendra le relais produit par produit quand un gagnant se dégagera. Sources et divergences : `wiki/entities/AliExpress`, `wiki/entities/Alibaba`.
+> **Pourquoi Choice et pas l'AliExpress ordinaire.** Le programme Choice garantit une livraison de **7 à 10 jours** là où l'expédition ordinaire est longue et imprévisible — c'est ce qui rend le délai compatible avec le plafond de 30 jours du gate HALAL, et sans lui le dropshipping AliExpress ne l'est pas. Il porte en plus quatre protections qui déplacent le risque hors de nous : remboursement si le colis est endommagé, remboursement s'il est perdu, remboursement s'il n'est pas livré sous 35 jours, et **retour garanti 90 jours**. Un client mécontent renvoie à leur adresse, pas à la nôtre.
+> **Ce qu'on refuse, sans exception.** Un produit vendu **uniquement en bundle** : on achète à l'unité ou on passe. Un produit Choice dont les frais de livraison ne sont pas nuls sans que ces frais aient été intégrés au prix de vente. Un produit à livraison gratuite mais dont le délai affiché dépasse le plafond — la gratuité s'achète souvent en semaines.
+> **Ce qu'on vérifie à chaque relevé** : présence du badge Choice · frais de livraison (zéro, ou intégrés au prix) · **délai affiché**, lu et daté · absence d'obligation de bundle · nombre de ventes et d'avis. Un relevé sans le délai n'est pas un relevé.
+> **Viser un maximum de références en Choice** dans le catalogue : c'est ce qui rend la promesse de livraison tenable sur l'ensemble de la boutique, et pas seulement sur le produit d'appel.
+
 ## A3. Questions à poser — et ce que la réponse révèle
 
 | Question | Réponse attendue | Ce que révèle une mauvaise réponse |
