@@ -24,7 +24,11 @@ VAULT = Path(__file__).resolve().parent.parent
 # Obsidian ignore tout dossier commencant par un point : le script doit voir le meme
 # vault que le graph view, sinon il compte des fichiers qui n'y figurent jamais
 # (.claude/skills, .agents/skills…) et le nombre de fichiers annonce ment.
-EXCLUDE = {"node_modules", "archi"}
+# "docs" porte les specs de conception (docs/superpowers/specs/) : ce sont des
+# artefacts de processus, pas de la connaissance du vault. Les compter ajouterait
+# un orphelin par spec et ferait deriver Q — or Q est justement le critere de
+# verification de ces specs. On mesure le vault, pas le journal de bord.
+EXCLUDE = {"node_modules", "archi", "docs"}
 
 # fichiers racine : les citer en wikilink depuis un cerveau est ce qui recolle le graph
 NAVIGATION = {
