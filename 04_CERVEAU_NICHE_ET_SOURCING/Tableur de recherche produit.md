@@ -30,7 +30,7 @@ Le tableur porte cinq critères. Aucun ne se perd, aucun ne décide seul.
 
 | Critère du tableur | Où il atterrit dans la grille |
 |---|---|
-| Volume ≥ 8 000/mois sur le mot-clé principal | **G1** — le seuil est repris, l'outil non : le tableur dit Semrush, le vault relève sur **Ubersuggest** |
+| Volume ≥ 8 000/mois sur le mot-clé principal | **G1** — le seuil est **relevé à 15 000/mois** depuis le 2026-08-15 (formation La Meute) ; l'outil ne change pas : le tableur dit Semrush, le vault relève sur **Ubersuggest**, autorisé et opérationnel depuis le 2026-08-15 |
 | Marge nette ≥ 100 € | **périmé** — remplacé le 2026-08-15 par un **taux** : 45 à 65 % de marge nette du PV HT, panier 100-300 € TTC, prix posé 5 % sous la médiane |
 | Concurrence Google Ads faible ou moyenne | **G7** (économie du clic) et **G3** (difficulté) |
 | Saisonnalité, lancer 4-6 semaines avant le pic | **G6** (stabilité) et le veto **V7** (saisonnière sur le canal Google) |
@@ -88,3 +88,14 @@ Recherches/
 3. **⭐ Synthèse** — le classement, une phrase par niche, et la section « ce qui reste à vérifier ».
 
 **Règle de saisie, la même que partout** : une colonne dont la donnée n'est pas relevée reste **vide**. Un tableur invite à remplir ses cases, c'est son principal danger.
+
+## 8. Campagnes menées — à lire avant d'ouvrir la suivante (anti-doublon)
+
+| Campagne | Vivier construit sur | Instruites | Retenues | Ce qu'elle a démontré |
+|---|---|---|---|---|
+| `2026-08-15 — Équipement de marque grand public` | le **prix** (panier assez haut pour porter 100 € nets) | 5 | 0 | Un seuil de marge en euros par unité force un panier élevé, et tout panier élevé FR est déjà tenu — contrat exclusif, certification, vente directe du fabricant, importateur unique. Le filtre de vivier était le fautif, pas les instructions. |
+| `2026-08-15 — Catégories sans hiérarchie de marque` | l'**absence de marque dominante** | 5 | 0 | Le correctif marche (test de marque passé, 22 % d'écart entre revendeurs) mais un second mur suit : sur une catégorie importée **en conteneur** par la distribution FR, le prix AliExpress **à l'unité** dépasse le plancher de détail français. D'où le **test du plancher de détail**, désormais en tête d'entonnoir. |
+
+**Douze niches sont donc déjà mortes avec leur motif** : adoucisseur d'eau, sondeur pêche, télescope, détecteur de métaux, imprimante 3D, cave à vin, ruche, bureau assis-debout, poulailler, rangement d'atelier, aquariophilie, traitement de l'air. On n'y retourne pas sans donnée nouvelle. Motifs ligne à ligne dans le `Recherche.xlsx` de chaque campagne.
+
+**Ce que les deux campagnes disent ensemble sur la construction du vivier** : filtrer sur le prix sélectionne les catégories que les marques tiennent ; filtrer sur l'absence de marque sélectionne les catégories que la grande distribution importe en masse. La troisième voie n'a pas encore été essayée — les catégories que **personne n'importe en conteneur** : sur-mesure, configurable, vendu à la dimension ou au cahier des charges, accessoire de niche à faible volume unitaire.
