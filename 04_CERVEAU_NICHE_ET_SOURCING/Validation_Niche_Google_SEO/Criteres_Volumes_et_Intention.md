@@ -2,7 +2,7 @@
 type: methode
 title: Critères volumes & intention — grille de validation Google / SEO
 cerveau: NICHE
-updated: 2026-08-08
+updated: 2026-08-15
 tags: [validation, seo, intention-recherche, serp]
 ---
 
@@ -31,7 +31,7 @@ Conséquence pratique : **un score bas sur l'une des grilles n'est pas une conda
 
 ---
 
-## 2. Les cinq vetos (une seule case = NO-GO, sans score)
+## 2. Les sept vetos (une seule case = NO-GO, sans score)
 
 | # | Veto | Pourquoi | Alternative éventuelle |
 |---|---|---|---|
@@ -40,6 +40,14 @@ Conséquence pratique : **un score bas sur l'une des grilles n'est pas une conda
 | **V3** | Produit dont la promotion est restreinte (santé, médical, compléments, finance) et dont la vente exige une allégation interdite | refus des régies + mensonge si non prouvé | reformuler sur un bénéfice matériel vérifiable ; sinon NO-GO |
 | **V4** | Délai fournisseur **réel** > 30 j | condition non négociable | autre fournisseur / stock local, documenté |
 | **V5** | Contribution unitaire négative après coût d'acquisition réaliste du canal | on paierait pour vendre | re-sourcing / prix / bundle, puis re-calcul ([[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges\|fiches marges]]) |
+| **V6** | **Charge émotionnelle non établie** : moins de deux traces relevées sur les trois du test ci-dessous | on n'achète pas en ligne ce à quoi on ne tient pas ; une grille verte posée sur un objet sans désir produit un store techniquement irréprochable qui ne vend rien | aucune sur la niche telle quelle. Descendre sur une sous-niche ou un produit héros qui, eux, portent les traces — jamais compenser par une note ailleurs |
+| **V7** | **Niche saisonnière sur le canal Google** : ligne de base Google Trends ≤ 25 hors pic | l'organique met des mois à monter, donc il finance un contenu pour une fenêtre qu'il rate ; le canal est structurellement inadapté | rerouter vers la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|grille impulsion]], qui se rallume en quelques jours ; ou viser un pays où la même niche est annuelle, relevé Trends de ce pays à l'appui |
+
+> [!check] Décision du 2026-08-15 — l'absence de désir est un veto, et elle se relève avant de noter
+> Une niche qui coche la grille sans que personne ne tienne au produit ne s'ouvre pas : **V6** tombe, et rien ne le rachète — ni un volume large, ni une SERP molle, ni un panier confortable. Le motif est déjà payé deux fois dans le corpus : un porte-savon impeccable sur le papier et commercialement mort, et un panier en osier lancé après avoir passé tous les filtres, jamais vendu une seule fois. Pour que ce veto reste un critère et pas une impression — l'anti-pattern n° 1 du hub interdit toute décision qui ne s'adosse pas à une grille — il se relève par trois traces datées et il en faut **au moins deux** ; un relevé qu'on n'a pas fait compte zéro trace, et « j'ai le sentiment que si » n'en est pas une. **Trace de parole** : dix messages d'acheteurs distincts, publiés en français dans les douze derniers mois, où le produit est raconté par ce qu'il change dans une vie et non par ses dimensions ou son prix ; trois d'entre eux sont recopiés dans la fiche avec leur URL et leur date. **Trace d'écart de prix** : sur les offres relevées pour le même type de produit, la plus chère vaut au moins trois fois la moins chère **et** porte des avis datés — un marché entièrement aligné sur son prix plancher paie un besoin, pas un objet. **Trace d'appartenance** : au moins une communauté francophone de mille membres ou plus, consacrée à la pratique dont le produit fait partie, avec des publications de moins de trente jours. Le test appartient à cette grille-ci ; son extension à la grille impulsion n'a pas été tranchée et ne se fera pas au passage. Sources et divergences : `wiki/concepts/Niche émotionnelle`.
+
+> [!check] Décision du 2026-08-15 — une niche qui ne vit que trois mois ne se référence pas
+> Sur le canal Google, la saisonnalité cesse d'être une note et devient **V7**. La frontière est mesurée, jamais appréciée : courbe Google Trends, filtres France, toutes catégories, recherche sur le Web, lue d'abord depuis 2004 puis sur cinq ans, et c'est le **niveau hors pic** qu'on retient. Au-dessus de 25, la demande existe toute l'année et son pic devient un atout qu'on prépare en stock et en offres — G6 se note normalement. À 25 ou en dessous, avec une pointe isolée qui monte seule au-dessus d'un plateau plat, il n'y a pas de marché, il y a une fenêtre : V7 tombe. Ce refus est propre au canal — on ne refuse pas la niche, on refuse de la travailler par un canal qui met plus longtemps à monter que la fenêtre ne dure. Corollaire appliqué dans le même mouvement : la table du § 7 donnait la sensibilité à la saison pour modérée côté Google et forte côté Meta, c'est l'inverse et elle est corrigée. Une fenêtre publicitaire ratée se relance à la suivante en quelques jours ; un silo écrit pour un pic manqué attend un an entier avant de servir. Sources et divergences : `wiki/concepts/Saisonnalité`, `wiki/entities/Google Trends`.
 
 ---
 
@@ -49,14 +57,14 @@ Barème : **0** (rédhibitoire) · **1** (faible) · **2** (correct) · **3** (f
 
 | # | Critère | Poids | 0 · 1 · 2 · 3 |
 |---|---|---|---|
-| G1 | **Volume FR réel et qualifié** | 3 | 0 : quasi nul sur toute la grappe → **V1** · 1 : uniquement des requêtes ultra-marginales · 2 : tête modeste + traîne consistante · 3 : tête solide + traîne large, en France |
-| G2 | **Part d'intention transactionnelle** | 3 | 0 : purement informationnel (« comment faire… ») · 1 : informationnel dominant · 2 : mixte, avec requêtes commerciales (« meilleur », « comparatif ») · 3 : transactionnel dominant (« acheter », « prix », modèle + référence) |
-| G3 | **Difficulté atteignable pour un site neuf** | 3 | 0 : uniquement des domaines très établis · 1 : quelques brèches en très longue traîne · 2 : sites de taille moyenne classés, brèches identifiables · 3 : forums, blogs, petits sites classés = terrain mou |
-| G4 | **SERP non verrouillée** (place restante) | 3 | 0 : 100 % marketplaces + marques → **V2** · 1 : 1 place potentielle en bas de page 1 · 2 : plusieurs indépendants visibles · 3 : SERP variée, formats accessibles (guides, comparatifs, fiches) |
-| G5 | **Profondeur du champ sémantique** | 2 | 0 : une seule requête, rien autour · 1 : 2-3 requêtes · 2 : de quoi tenir un silo (catégorie + sous-catégories + questions) · 3 : arborescence riche, plusieurs silos possibles |
-| G6 | **Stabilité dans le temps** | 2 | 0 : pic de mode déjà retombé · 1 : tendance jeune et volatile · 2 : saisonnier mais récurrent chaque année · 3 : demande installée depuis plusieurs années |
-| G7 | **Économie du clic (CPC vs contribution)** | 2 | 0 : CPC constaté > CPC maximum supportable et aucune voie organique · 1 : payant hors de portée, organique long · 2 : payant tendu mais viable sur certaines requêtes · 3 : CPC largement couvert par la contribution |
-| G8 | **Compatibilité panier / cycle** | 1 | 0 : panier trop faible pour un canal lent et un cycle de comparaison · 1 : juste · 2 : correct · 3 : panier ou récurrence qui justifient l'investissement contenu |
+| G1 | **Volume FR réel et qualifié** | 3 | 0 : quasi nul sur toute la grappe → **V1** · 1 : uniquement des requêtes ultra-marginales, < 10 000/mois cumulés · 2 : tête modeste + traîne consistante, 10 000 à 30 000/mois · 3 : tête solide + traîne large, en France — **≥ 30 000/mois** sur l'ensemble sémantique, marques retirées, **sans borne haute** |
+| G2 | **Part d'intention transactionnelle** | 3 | 0 : purement informationnel (« comment faire… ») · 1 : informationnel dominant · 2 : mixte, avec requêtes commerciales (« meilleur », « comparatif ») · 3 : transactionnel dominant (« acheter », « prix », modèle + référence) — **critère volontairement sans nombre, cf. § 4** |
+| G3 | **Difficulté atteignable pour un site neuf** | 3 | 0 : uniquement des domaines très établis, indice > 35 % (butée absolue) · 1 : quelques brèches en très longue traîne, 30-35 % · 2 : sites de taille moyenne classés, brèches identifiables, 25-30 % · 3 : forums, blogs, petits sites classés = terrain mou, **< 25 % confirmé sur la SERP ouverte** |
+| G4 | **SERP non verrouillée** (place restante) | 3 | 0 : 100 % marketplaces + marques → **V2** · 1 : 1 place potentielle en bas de page 1, tous les nichés relevés au-dessus de 40 d'autorité · 2 : plusieurs indépendants visibles, nichés entre 15 et 40 · 3 : SERP variée, formats accessibles (guides, comparatifs, fiches), au moins un niché sous 15 d'autorité ou en excédent de domaines référents sur son trafic |
+| G5 | **Profondeur du champ sémantique** | 2 | 0 : une seule requête, rien autour · 1 : 2-3 requêtes · 2 : de quoi tenir un silo (catégorie + sous-catégories + questions), **chaque nœud ≥ 1 000/mois** · 3 : arborescence riche, plusieurs silos possibles, tous au-dessus de 1 000/mois |
+| G6 | **Stabilité dans le temps** | 2 | 0 : pic de mode déjà retombé · 1 : tendance jeune et volatile · 2 : saisonnier mais récurrent chaque année, **ligne de base Trends > 25** (≤ 25 → **V7**) · 3 : demande installée depuis plusieurs années, base stable ou montante ≥ 50 |
+| G7 | **Économie du clic (CPC vs contribution)** | 2 | 0 : CPC constaté > CPC maximum supportable et aucune voie organique · 1 : payant hors de portée, organique long — CPC au-dessus du plafond de pré-filtre · 2 : payant tendu mais viable sur certaines requêtes, CPC entre la moitié et la totalité du plafond · 3 : CPC largement couvert par la contribution, sous la moitié du plafond |
+| G8 | **Compatibilité panier / cycle** | 1 | 0 : panier réalisable **sous 100 €** → arrêt à l'étage 3b, sans score · 1 : juste — 100 à 150 €, achat unique · 2 : correct — 150 à 300 € · 3 : au-delà de 300 €, ou récurrence documentée qui justifie l'investissement contenu |
 
 **Seuils** (en % du maximum) :
 
@@ -66,7 +74,27 @@ Barème : **0** (rédhibitoire) · **1** (faible) · **2** (correct) · **3** (f
 | 55-69 % (≈ 31-39) | **GO conditionnel** | écrire la compensation : angle de grappe latérale, choix d'un sous-segment, ou entrée par le payant en attendant l'organique |
 | < 55 % | **NO-GO Google** | tester la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|grille impulsion]] avant d'écarter |
 
-**Règle plancher** : une note de **0 sur un critère de poids 3** (G1, G2, G3, G4) annule le score total → NO-GO Google.
+**Règle plancher** : une note de **0 sur un critère de poids 3** (G1, G2, G3, G4) annule le score total → NO-GO Google. **Un 0 sur G8 arrête aussi la niche**, malgré son poids 1 : le panier est un pré-filtre, il se lit avant de noter le reste (décision ci-dessous).
+
+> [!check] Décision du 2026-08-15 — le plancher de volume, l'outil qui le mesure, et l'encadré qu'on lit
+> G1 se note désormais contre un nombre : **30 000 recherches mensuelles France**, relevées sur **Ubersuggest**, sur **l'ensemble sémantique cumulé** de la grappe et non sur le mot-clé de tête, **noms de marque et termes parasites retirés** — ce retrait coûte facilement un tiers de ce que l'outil affiche, donc une grappe validée sur le brut est validée sur un chiffre faux. L'outil n'est pas un détail de méthode mais la moitié du seuil : sur un même mot-clé, un outil payant courant relève 3 600 là où Ubersuggest et l'outil de Google relèvent 5 400 chacun, si bien qu'un plancher posé sur le premier vaut la moitié en plus une fois traduit en données Google. Ubersuggest est retenu parce qu'il tombe exactement sur la mesure de référence **et** qu'il est déjà l'outil câblé en MCP par le protocole du § 4 ; un volume relevé ailleurs ne se compare pas au plancher tant qu'il n'a pas été reconverti et daté. Piège d'interface à connaître avant le premier relevé, repéré sur l'interface française d'un outil concurrent mais transposable partout où les deux agrégats coexistent : deux encadrés portent le même intitulé de « volume total » — la somme par pays d'un côté, le cumul des variantes de mots-clés de l'autre, 6,1 K contre 26,5 K sur le même mot-clé. Se tromper d'encadré fait rejeter des niches parfaitement valides, et l'erreur ne laisse aucune trace dans la fiche.
+>
+> **Aucun plafond.** Une niche n'est pas refusée parce qu'elle est grosse : la bande 3 de G1 reste ouverte vers le haut. La concurrence qu'un plafond de volume prétend anticiper de loin, G3 et G4 la mesurent de près et pèsent 3 chacun — on refuse sur une difficulté constatée et sur une SERP relevée, jamais sur la taille du gisement. Sources et divergences : `wiki/concepts/Volume de recherche`, `wiki/concepts/Validation de niche`, `wiki/concepts/Marché vs niche`, `wiki/entities/Ubersuggest`, `wiki/entities/Semrush`.
+
+> [!check] Décision du 2026-08-15 — l'indice de difficulté dégrossit, la SERP tranche
+> G3 gagne un chiffre sans changer de nature. Les seuils : **35 % en butée absolue**, au-delà de laquelle on n'ouvre plus le sujet ; **30 %** comme plafond de la zone travaillable ; **25 %** en dessous duquel le terrain est franchement mou — indice relevé sur le même outil que G1, puisqu'un indice de difficulté est propriétaire et ne se transporte pas d'un outil à l'autre. Son emploi est un tri de volume, pas un verdict : il sert à ramener des dizaines de milliers de requêtes à la centaine qu'on ira regarder à la main, et un indice affiché à 15 % s'est déjà révélé valoir le double une fois les dix premiers résultats ouverts. L'anti-pattern n° 3 est donc renforcé, pas assoupli : la note de G3 se pose sur **qui** est classé, l'indice ne fait qu'ordonner la file d'attente. Un chiffre sous le seuil ne vaut jamais la note 3 tant que la SERP n'a pas été ouverte et que la composition du top 10 n'est pas écrite dans la fiche. Sources et divergences : `wiki/concepts/Keyword difficulty`, `wiki/concepts/Marché vs niche`.
+
+> [!check] Décision du 2026-08-15 — G4 se note sur les concurrents relevés, pas sur des places comptées
+> Compter les places libres d'une SERP est une appréciation ; mesurer les sites qui les occupent n'en est pas une. G4 se note donc sur un relevé par concurrent niché : **autorité de domaine** — sous 15 on passe devant, entre 15 et 40 on paie cher, au-delà de 40 on n'y arrive pas dans l'année —, **nombre de domaines référents distincts** et non de backlinks, un même site qui envoie cent liens comptant pour un, la centaine marquant le profil déjà constitué, et le **rapport entre ces domaines et le trafic**, qui se lit à l'envers de l'intuition : beaucoup de liens pour peu de trafic est une force déjà dépensée sans réserve derrière, donc une porte ; peu de liens pour beaucoup de trafic est un site qui ne tient que par son contenu et qui décollera le jour où il achètera des liens, donc un signal de fuite. Trois conditions de relevé, faute de quoi la note ne vaut rien : navigation privée, **dix pages** de résultats et non deux — les concurrents récents se trouvent en page 5 ou 6 avant de remonter —, onglet Images ouvert en premier parce qu'il révèle des sites absents de l'onglet principal. Le bloc Shopping et les résultats marqués sponsorisés ne comptent pas dans l'analyse organique. Deux garde-fous : l'autorité d'un site de trois mois se lit avec son âge, et la note se pose sur le tableau complet des concurrents, jamais sur un cas isolé. Sources et divergences : `wiki/concepts/Ratio backlinks-trafic`, `wiki/concepts/Authority Score`, `wiki/concepts/Domaine référent`, `wiki/concepts/SERP`.
+
+> [!check] Décision du 2026-08-15 — un nœud de silo qui ne pèse pas mille recherches n'est pas une collection
+> G5 arrête de compter des requêtes et se met à peser des nœuds. Un nœud du silo ne mérite sa page de collection qu'à partir de **1 000 recherches mensuelles**, 500 toléré quand le reste de l'arbre est solide, sur un mot-clé de deux à trois mots — au-delà, on décrit un usage et non une catégorie. Deux contraintes de construction sortent de là et s'appliquent avant d'écrire quoi que ce soit : le mot-clé principal de la niche **ne devient jamais une collection**, il est déjà consommé par la page d'accueil et le doubler revient à faire concourir deux pages du même site sur la même requête ; et le volume qui sert à peser un nœud est le volume net, marques et termes parasites retirés, un tiers plus bas que l'affichage. C'est le seuil le mieux établi de tout le corpus — aucune source ne le conteste — ce qui ne change rien à la règle : il se relève sur l'outil de G1, daté, comme n'importe quel autre nombre de cette grille. Sources et divergences : `wiki/concepts/Mot-clé de collection`, `wiki/concepts/Exact match domain`.
+
+> [!check] Décision du 2026-08-15 — le plafond de CPC se calcule depuis le panier, il ne se copie pas
+> Aucun plafond de CPC fixe n'entre dans cette grille. Un plafond en euros ne veut rien dire tant qu'on ne sait pas ce que la vente rapporte : celui qui circule dans le corpus, 0,50 €, a été calibré sur des paniers de 40 à 120 € et rejetterait mécaniquement des niches rentables au panier que le vault s'est donné. Ce que G7 obtient à la place, c'est un **plafond de pré-filtre indexé**, calculable dès l'étage 3b sans devis fournisseur : `plafond 3b = panier cible × 0,6 %`, où les 0,6 % sont le produit de deux hypothèses conservatrices tenues tant que la fiche de marge n'existe pas — 40 % de contribution et 1,5 % de conversion. Soit 0,60 € sur un panier à 100 € et 1,80 € sur un panier à 300 €. Ce plafond trie des centaines de requêtes, il ne rend aucun verdict. Le verdict reste l'inégalité de l'étage 4, inchangée : `CPC maximum supportable = contribution unitaire × taux de conversion attendu`, calculée sur la contribution réelle. Les deux hypothèses de 40 % et 1,5 % sont des valeurs de passage, à remplacer par les nôtres dès qu'une niche aura tourné — jamais à republier comme des repères de marché. L'anti-pattern n° 6 tient sans exception : même en pré-filtre, le CPC ne se compare pas au prix de vente. Sources et divergences : `wiki/concepts/Validation de niche`, `wiki/entities/Google Keyword Planner`, `wiki/concepts/Panier moyen`.
+
+> [!check] Décision du 2026-08-15 — panier sous 100 €, la niche s'arrête à l'étage 3b
+> Le vault se donne un plancher de panier **plus strict que tout ce que le corpus enseigne**, et il l'assume comme sa décision propre : **100 € de panier réalisable minimum, cible 100 à 300 €**. Les sources du wiki tiennent 40 € et une fourchette de 40 à 120 € ; ce chiffre n'est pas repris, il est écarté. Le motif est notre marché et pas le leur : en France, un panier à 40 € rend vingt pour cent de TVA, paie un port, provisionne un retour de quatorze jours de droit, et ce qui reste ne rembourse pas des mois de contenu écrit avant le premier euro encaissé — c'est le coût du canal lent qui fixe le plancher, pas une moyenne observée ailleurs. Ce plancher se lit à l'étage 3b, en quelques minutes, sur le prix que les concurrents pratiquent réellement : sous 100 €, on n'ouvre pas la fiche de marge, on écrit la ligne au registre des écartées. **V5 reste le seul verdict économique** : une niche au-dessus du plancher n'est pas validée pour autant, elle a seulement mérité qu'on lui calcule sa contribution unitaire, port, emballage, frais de paiement et retours compris. Le plancher élimine tôt et gratuitement, V5 tranche tard et pour de bon — les deux ne se remplacent pas. Sources et divergences : `wiki/concepts/Panier moyen`, `wiki/concepts/Niche émotionnelle`.
 
 > [!note] Statut des seuils et des chiffres d'outil
 > Les seuils sont une convention interne, à recalibrer après quelques niches réelles. Les volumes, CPC et scores de difficulté produits par `keyword-research`, `serp-analysis` ou le MCP `ubersuggest` sont des **estimations** : dans la fiche, chaque nombre porte son outil et sa date (`« <requête> » : ~N/mois, FR, ubersuggest, 2026-08-08`). Aucun de ces chiffres ne sera jamais republié comme un fait dans un contenu de la boutique.
@@ -77,18 +105,20 @@ Barème : **0** (rédhibitoire) · **1** (faible) · **2** (correct) · **3** (f
 
 | Critère | Protocole | Piège fréquent |
 |---|---|---|
-| G1 volume | `keyword-research` puis MCP `ubersuggest` (`keyword_overview`, `keyword_suggestions`, `google_suggestions`) — **localisation France, langue française** | lire un volume mondial ou anglophone et croire au marché français |
+| G1 volume | `keyword-research` puis MCP `ubersuggest` (`keyword_overview`, `keyword_suggestions`, `google_suggestions`) — **localisation France, langue française**. Additionner la grappe entière, retirer les marques et les termes parasites, comparer le net au plancher de **30 000/mois** | lire un volume mondial ou anglophone et croire au marché français · appliquer le plancher au volume brut · confondre les deux encadrés « volume total » (somme par pays contre cumul des variantes) |
 | G2 intention | classer chaque requête de la grappe : informationnel / commercial / transactionnel, **puis vérifier sur la SERP réelle** (`serp-analysis`) : si Google affiche des guides, l'intention est informationnelle, quoi qu'en dise le mot | déduire l'intention du mot seul ; c'est la SERP qui fait foi |
-| G3 difficulté | regarder **qui** occupe le top 10, pas seulement le score de difficulté : un forum ou un blog classé = brèche | prendre un indice de difficulté d'outil pour une vérité |
-| G4 verrouillage | compter les places réellement atteignables : marketplaces, comparateurs, blocs Shopping, résultats de grandes enseignes, réponses générées | compter les positions 1-10 comme si elles étaient toutes accessibles |
-| G5 profondeur | construire l'arbre : tête → sous-catégories → usages → compatibilités → questions. Un silo se tient s'il y a de quoi écrire plusieurs pages utiles, pas une page dupliquée dix fois | confondre variantes proches et vrais sujets distincts |
-| G6 stabilité | historique de la demande sur plusieurs années + saisonnalité mois par mois | prendre le pic d'une mode pour une tendance de fond |
-| G7 économie du clic | `CPC maximum supportable = contribution unitaire × taux de conversion attendu`. Comparer au CPC estimé des requêtes transactionnelles | comparer le CPC au prix de vente au lieu de le comparer à la contribution |
-| G8 panier | panier moyen réaliste et fréquence de rachat | miser sur un rachat qu'aucune donnée ne soutient |
+| G3 difficulté | filtrer en masse sur l'indice (butée 35 %, bandes hautes ≤ 30 %, même outil que G1), puis regarder **qui** occupe le top 10 : un forum ou un blog classé = brèche | prendre un indice de difficulté d'outil pour une vérité · comparer deux indices venus de deux outils |
+| G4 verrouillage | navigation privée, onglet Images d'abord, **dix pages** de résultats. Pour chaque niché : autorité de domaine, domaines référents distincts, trafic estimé — et lire le rapport liens/trafic, pas les trois chiffres séparément | compter les positions 1-10 comme si elles étaient toutes accessibles · s'arrêter à la page 2 · noter sur un concurrent isolé |
+| G5 profondeur | construire l'arbre : tête → sous-catégories → usages → compatibilités → questions. Un nœud ne devient collection qu'à **≥ 1 000/mois** (500 toléré), sur 2-3 mots, le mot-clé principal exclu | confondre variantes proches et vrais sujets distincts · faire une collection du mot-clé que porte déjà la page d'accueil |
+| G6 stabilité | Google Trends, France, toutes catégories, recherche sur le Web : fenêtre « 2004 à ce jour » puis fenêtre cinq ans. Relever la **ligne de base hors pic** et les mois de pic récurrents | prendre le pic d'une mode pour une tendance de fond · lire le pic sans lire le plateau qui le porte |
+| G7 économie du clic | pré-filtre à 3b : `plafond = panier cible × 0,6 %`. Verdict à l'étage 4 : `CPC maximum supportable = contribution unitaire × taux de conversion attendu`. Comparer au CPC estimé des requêtes transactionnelles | comparer le CPC au prix de vente au lieu de le comparer à la contribution · reprendre un plafond en euros calibré sur un autre panier |
+| G8 panier | prix réellement pratiqués par les concurrents → panier réalisable. Sous **100 €**, arrêt immédiat ; entre 100 et 300 €, on continue et on calcule | miser sur un rachat qu'aucune donnée ne soutient · confondre le prix qu'on aimerait afficher et celui que la SERP pratique |
 
 Sur G7, la mécanique à retenir : une requête à CPC élevé signale généralement une intention commerciale rentable **pour d'autres** ; elle n'est rentable pour nous que si la contribution unitaire l'absorbe. Le calcul complet vit dans les [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges|fiches calcul marges]].
 
-Sur G1, ordre de grandeur : une tête de grappe se compte plutôt en centaines de recherches mensuelles qu'en dizaines pour justifier un silo — **repère à calibrer sur ses propres données, jamais une loi**. Une requête à faible volume mais à intention d'achat très forte et à panier élevé peut valoir mieux qu'une requête à gros volume purement informationnelle.
+Sur G1, l'ancien repère « plutôt des centaines que des dizaines sur la tête de grappe » est remplacé par le plancher chiffré ci-dessus : **30 000/mois sur la grappe nette**, la tête seule ne décidant plus de rien. Ce qui survit de l'ancienne formule reste vrai et ne se perd pas dans le nombre : une requête à faible volume mais à intention d'achat très forte et à panier élevé peut valoir mieux qu'une requête à gros volume purement informationnelle — c'est G2 et G8 qui rattrapent ce cas, pas G1.
+
+Sur G2, il n'y a **volontairement aucun seuil chiffré**, et c'est une position tenue, pas un oubli : rien dans le corpus ne mesure une part d'intention transactionnelle à l'entrée d'une niche, et le seul pourcentage voisin qui traîne — autour de 58 % d'informationnel sur un site niché — décrit la répartition de trafic d'un site **déjà installé**, ce qui en ferait un contresens s'il servait de seuil. Le test reste binaire et se lit sur la page : une SERP sans blog ni site d'affiliation, uniquement des marchands, signe le transactionnel. Deux règles s'y ajoutent. Une **quatrième classe** existe, le navigationnel : quand les requêtes dominantes cherchent une marque précise, la niche est écartée, ce trafic ne nous appartiendra jamais. Et l'intention porte sur le **produit** autant que sur les mots : si la SERP est tenue par un modèle précis, en proposer un autre ne convertit pas, même en première position.
 
 ---
 
@@ -114,10 +144,16 @@ Ces points ne sont pas des détails de fin de build : ils changent la faisabilit
 produit:          <nom>
 date:             2026-08-08
 marche:           FR
-vetos:            V1 ok | V2 ok | V3 ok | V4 ok | V5 ok
+vetos:            V1 ok | V2 ok | V3 ok | V4 ok | V5 ok | V6 ok | V7 ok
 requete_tete:     "<requête>" ~<n>/mois (<outil>, <date>)
 grappe:           <nb requêtes> · transactionnelles <n> · commerciales <n> · info <n>
+volume_grappe:    <n>/mois cumulés, marques retirées (ubersuggest, <date>)  # plancher 30 000
 serp_tete:        <qui occupe le top 10 : marketplaces <n>, marques <n>, indépendants <n>>
+concurrents_nichés: <site : autorité <n>, domaines référents <n>, trafic <n>> ×2-4
+trends_base:      <n> hors pic (FR, 5 ans, <date>)                          # V7 si ≤ 25
+panier_cible:     <€> constaté sur les prix concurrents                      # arrêt si < 100
+cpc_plafond_3b:   <€>  (panier cible × 0,6 %)
+emotion_traces:   <n>/3 — parole <oui/non> | écart de prix <oui/non> | communauté <oui/non>
 G1_volume:        <0-3>  # ×3
 G2_intention:     <0-3>  # ×3
 G3_difficulte:    <0-3>  # ×3
@@ -146,7 +182,7 @@ raison:           <une phrase factuelle>
 | Vitesse de validation | jours (test payant) | semaines à mois (organique) — jours si test payant Search |
 | Coût d'entrée | budget média immédiat | temps de contenu, ou budget Search |
 | Exige une marge | élevée en valeur absolue (le CAC est immédiat) | plus tolérante en organique, tendue en payant |
-| Sensibilité à la saison | forte (une fenêtre ratée = campagne morte) | modérée (le contenu capitalise) |
+| Sensibilité à la saison | réelle mais rattrapable : une fenêtre ratée tue la campagne, la suivante se rallume en quelques jours | **plus forte, et éliminatoire** — le référencement met des mois à monter, donc il paie un contenu pour un pic qu'il rate ; niche saisonnière = **V7** |
 | Risque principal | dépendance à la plateforme et au coût média | lenteur, et concurrence installée |
 | Type de store qui en découle | offre resserrée autour d'un héros | catalogue structuré en silos |
 | Contrainte d'image (visage/femme) | **critère de sélection éliminatoire** — sans plan licite, pas de produit | contrainte réelle mais moins bloquante : fiches produit, photos objet, guides |
@@ -179,15 +215,22 @@ raison:           <une phrase factuelle>
 7. **Publier une estimation d'outil comme un fait** dans un contenu de la boutique. Les estimations restent dans la fiche interne.
 8. **Attendre l'organique sans plan de trésorerie.** Le canal est lent : soit on l'assume, soit on ouvre le payant en parallèle et on le budgète.
 9. **Reprendre un NO-GO** parce que « la niche a l'air plus calme maintenant ». Sans relevé daté, ce n'est pas une donnée nouvelle.
+10. **Appliquer le plancher au mauvais encadré ou au volume brut.** Deux agrégats portent le même nom de « volume total » et les marques pèsent un tiers : entre les deux erreurs, la niche est jugée sur un chiffre qui n'existe pas, dans un sens comme dans l'autre.
+11. **Transporter un indice de difficulté d'un outil à l'autre.** Ces indices sont propriétaires : 30 % ne veut rien dire tant qu'on n'a pas dit chez qui.
+12. **Lire le pic de Trends sans lire son plateau.** C'est le niveau hors pic qui décide (V7), la pointe ne fait que dire quand préparer le stock.
+13. **Déclarer la charge émotionnelle sans les traces.** Trois relevés existent pour ça (§ 2) ; « je le sens bien » est exactement ce que V6 est là pour arrêter.
 
 ---
 
 ## 9. Definition of done
 
-- [ ] Les cinq vetos ont été posés avant la notation et documentés.
-- [ ] Volumes relevés en **France / français**, avec outil et date pour chaque requête.
+- [ ] Les **sept** vetos ont été posés avant la notation et documentés — V6 avec ses traces comptées, V7 avec sa ligne de base Trends relevée.
+- [ ] Volumes relevés en **France / français**, avec outil et date pour chaque requête ; grappe cumulée **nette de marques** comparée au plancher de 30 000/mois, encadré de lecture identifié.
+- [ ] Panier réalisable relevé sur les prix concurrents à l'étage 3b, comparé au plancher de 100 €, **avant** toute fiche de marge.
+- [ ] Plafond de CPC de pré-filtre calculé (`panier cible × 0,6 %`) et opposé aux CPC estimés des requêtes transactionnelles.
 - [ ] Grappe construite (tête + variantes + questions) et chaque requête classée par intention, **vérifiée sur la SERP réelle**.
-- [ ] Composition du top 10 relevée pour la requête de tête : marketplaces / marques / indépendants comptés.
+- [ ] Composition du top 10 relevée pour la requête de tête : marketplaces / marques / indépendants comptés — relevé en navigation privée, sur dix pages, onglet Images inclus.
+- [ ] Pour 2 à 4 concurrents nichés : autorité de domaine, domaines référents distincts et trafic estimé relevés, et le rapport liens/trafic interprété.
 - [ ] Les huit critères sont notés avec une justification d'une ligne chacun ; règle plancher vérifiée.
 - [ ] `CPC maximum supportable` calculé à partir de la contribution unitaire, comparé au CPC estimé.
 - [ ] Contraintes FR/EU de la §5 vérifiées (retours, produit réglementé, allégations, affichage des prix).
