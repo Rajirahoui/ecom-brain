@@ -15,6 +15,16 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**Formation Qamar Ecom** (Meta-first, 155 transcripts dans `raw/formation-qamar-ecom/`, migrée de l'ancien vault « Obsidian Meta » le 2026-08-15). Périmètre migré : fondamentaux pré-lancement (recherche produit, persona, angle, copy, offre/CRO, conformité) + 2 concepts Google-ready. Resté en raw : testing/scaling/KPI Meta, créas IA, email, juridique.
+
+- [[wiki/sources/2026-07-19-qamar-recherche-produit-module|Qamar module 1 — Recherche de produit]] — 4 critères éliminatoires, 4 méthodes spy, seuils chiffrés, 7 contradictions internes documentées.
+- [[wiki/sources/2026-07-20-qamar-analyse-concurrentielle-module|Qamar module 2 — Analyse concurrentielle]] — Ads Library multilingue, AdSpy > 400 likes, VPN, `site:myshopify.com` ; 4 contradictions.
+- [[wiki/sources/2026-07-19-qamar-persona-module|Qamar module 3 — Persona]] — fichier persona 4 sources, anatomie de la pub gagnante Tumbler, timebox 1 h.
+- [[wiki/sources/2026-07-20-qamar-boutique-module|Qamar module 4 — Création de la boutique]] — funnel du concurrent calqué, seuils CRO, ⚠️ avis importés non conformes ; 6 contradictions.
+- [[wiki/sources/2026-07-20-qamar-creatives-module|Qamar modules 5.1+5.2 — Créatives]] — hook/body/CTA, Andromeda, verdicts gate sur UGC/témoignages IA ; seuls 2 concepts extraits, le reste en raw.
+- [[wiki/sources/2026-07-20-qamar-canaux-adjacents|Qamar — Canaux adjacents]] — tableau de décision Google/Pinterest/TikTok/SEO, « quand activer quoi », contradiction avec notre doctrine Google-first documentée.
+- [[wiki/sources/2026-07-20-qamar-coachings-groupes|Qamar — Coachings groupés]] — les 2 invités (Jaouad, Malcom), calendrier Q4 corrigé (fin octobre), le ROAS 0,7 des grosses marques.
+
 **Module La Meute 5 — Recherche de niche** (17 lecons, 4,9 h, ingerees le 2026-08-14). Grille de validation de niche chiffree, cinq methodes de recherche, analyse concurrentielle et architecture de mots-cles. Trois recommandations refusees par le gate, signalees dans les pages concernees.
 
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo|5.1 Vos premiers pas dans le SEO]] — cadrage du canal : trafic chaud contre trafic froid, trois piliers, AI Overview annonce en France fin 2025. Chiffres de resultats et multiples de revente `speculation`, non republiables.
@@ -43,6 +53,16 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+**Issues de la formation Qamar Ecom (2026-08-15)**
+
+- [[Meta Ads Library]] — la source de vérité côté interruption : techniques, seuils, hack anti-espionnage, recherche par URL de destination · cerveaux : NICHE, META
+- [[AdSpy]] — l'historique que Meta ne montre plus (2016 →) ; 3 sous-méthodes, vieux winners · cerveaux : NICHE, META
+- [[Minea]] — alternative AdSpy pour produits récents · cerveaux : NICHE, META
+- [[PPSpy]] — extension gratuite Shopify : best-sellers, date du premier produit · cerveaux : NICHE
+- [[SimilarWeb]] — trafic estimé (sous-estimé) ; la source réelle des chiffres TrendTrack · cerveaux : NICHE, INTENTION
+- [[Formation Qamar Ecom]] — la formation elle-même : 21 modules, 85,6 h, état d'ingestion · cerveaux : NICHE, CREATION, META
+- [[Ismail Qamar]] — formateur principal (Émirats, ~6 ans d'e-com) · cerveaux : NICHE, META
+
 **Issues du module La Meute 5 (2026-08-14)**
 
 - [[Semrush]] — outil central du corpus ; sous-estime les volumes d'un tiers · cerveaux : INTENTION, NICHE
@@ -65,6 +85,33 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Simprosys]] — Simprosys · cerveaux : TECHNIQUE, INTENTION
 
 ## Concepts
+
+**Issus de la formation Qamar Ecom (2026-08-15)**
+
+- [[Preuve concurrent parti de zéro]] — LE concept central côté Meta (« 90 % de la recherche ») : fenêtre 2-6 mois, ROAS 0,7 des grosses marques, règle du décollage, red flags marché · cerveaux : NICHE, META
+- [[Critères produit winner]] — les 4 critères éliminatoires + seuils chiffrés + exclusions fermes + liste de testeurs · cerveaux : NICHE, META
+- [[Valeur perçue et marge x3]] — x3-x4 plancher de viabilité ; le prix est plafonné par le concurrent, pas par tes coûts · cerveaux : NICHE, CREATION
+- [[Ratio ads actives-inactives]] — le ratio mesure le coût d'entrée créatif, pas la santé du concurrent · cerveaux : NICHE, META
+- [[Early market]] — exploiter le retard des outils de trafic ; filtre « sous les radars » 2026 · cerveaux : NICHE, META
+- [[Saturation produit vs créas]] — « pas de produit saturé, que des pubs saturées » ; vieux winners relancés · cerveaux : NICHE, CREATION, META
+- [[Sourcing AliExpress et 1688]] — règle d'or de sourçabilité, 1688 comme levier de négo, pipeline fulfilment · cerveaux : NICHE, TECHNIQUE
+- [[Cross-market duplication]] — preuve US → marché FR/UE vide ; le moat par la friction (thèse opposée) · cerveaux : NICHE, META
+- [[Produits saisonniers Q4]] — lancement fin octobre (pas mi-novembre), AdSpy N-1/N-2 ; veto V7 côté Google · cerveaux : NICHE, META
+- [[Méthode feed espion VPN]] — le feed FB/IG comme spy tool gratuit ; seuils de vues · cerveaux : NICHE, META
+- [[Boutique monoproduit déguisée]] — 3-5 produits autour d'un héros ; la structure opposée au catalogue SEO · cerveaux : NICHE, TECHNIQUE, CREATION
+- [[Persona par l'enquête]] — 4 sources, timebox 1 h, persona de LA preuve ; chaîne douleur → angle → copy · cerveaux : CREATION, NICHE
+- [[Stages of awareness]] — les 5 niveaux (Schwartz) + le pont awareness ↔ intention de recherche · cerveaux : CREATION, META, INTENTION
+- [[Bénéfices fonctionnels vs émotionnels]] — « on achète avec l'émotion, on justifie par la raison » · cerveaux : CREATION
+- [[Avis Amazon comme source persona]] — lecture 5★/1★/3-4★, verbatims copywriting, filtre anti-SAV · cerveaux : CREATION, NICHE
+- [[Objections et preuves]] — mapping objection → preuve ; prix → valeur perçue, jamais baisser · cerveaux : CREATION, META
+- [[Hook body CTA]] — structure d'une pub qui convertit ; « la preuve annule la théorie » · cerveaux : META, CREATION
+- [[Les gens ne lisent pas]] — le branding est un gate avant le copywriting ; briques titre-promesse · cerveaux : CREATION, TECHNIQUE
+- [[Advertorial]] — mapping format de créa → landing (ROAS 4,5 vs 1,79) ; priorité au concurrent du même marché · cerveaux : CREATION, META
+- [[Trois piliers CRO]] — offre/ancrage (decoy), urgence vraie uniquement, trust réel ; plafond -40/-50 % FR · cerveaux : CREATION, TECHNIQUE
+- [[Avis importés et conformité]] — ⚠️ la formation se contredit ; verdict gate + version conforme en 5 points · cerveaux : MERE, CREATION, TECHNIQUE
+- [[Litiges et processeurs de paiement]] — SAV quotidien ou blacklist définitive ; PayPal off en testing · cerveaux : MERE, TECHNIQUE
+- [[Google Ads retargeting de marque]] — le filet de sécurité : structure minimale, budget sans risque, CPC max 0,20 € · cerveaux : INTENTION, META
+- [[SEO canal de capitalisation]] — capitalise, ne teste rien ; multiple de revente ~x22 ; réserves documentées · cerveaux : INTENTION, NICHE
 
 **Issus du module La Meute 5 — Recherche de niche (2026-08-14)**
 
@@ -122,7 +169,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Syntheses
 
-_(vide)_
+- [[Recherche produit Meta vs Google]] — le croisement des trois corpus : les 8 variables Meta qui s'ajoutent à la grille Google, les 6 divergences à respecter, les 8 obligations pré-analyse, l'ordre de marche pour la prochaine niche Google Ads.
 
 ## Queries
 

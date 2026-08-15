@@ -30,6 +30,17 @@ Sa particularité tient à ce qu'elle produit **quatre livrables d'un seul mouve
 - **Automatisation possible** : copier des fils entiers et demander à un LLM d'extraire les problématiques et les produits susceptibles de les résoudre.
 - **Utile aussi en analyse concurrentielle** : Reddit ressort régulièrement dans les SERP américaines, ce qui en fait un observatoire du marché anglophone.
 
+## Méthode Qamar — l'enquête persona (fusion du 2026-08-15)
+
+Seconde formation, même verdict : « mine d'or » sous-exploitée, l'erreur n° 1 des élèves est de ne pas y passer assez de temps (coaching 031). Source : [[wiki/sources/2026-07-19-qamar-persona-module]], vidéo 036. Claims `cited`.
+
+- **La requête choisit l'awareness interrogée** ([[Stages of awareness]]) : nom du produit (« rolling knife sharpener ») = réponses product aware ; nom de la solution (« comment aiguiser un couteau ») = solution aware. Varier les requêtes pour couvrir plusieurs segments.
+- Cibler les threads à forts commentaires (« do they really work? »). Récolter : usages réels, limites/objections, comparaisons spontanées, verbatims de douleur ([[Objections et preuves]]).
+- Creuser jusqu'à la personne réelle : profils Reddit/Facebook des commentateurs.
+- Marche surtout pour les produits « douleur réelle » (mal de dos, acné), moins pour les produits wow/saisonniers (031) — cohérent avec [[Effet wow]] : le produit d'interruption n'a pas encore de conversation.
+- LLM : utile pour traduire des forums étrangers et structurer — jamais pour remplacer la lecture (031).
+- Pépite type (aiguiseur) : « trop paresseux pour apprendre à utiliser une pierre » = un angle complet pour les product aware.
+
 ## Contradictions / points de vue
 
 - **Un constat culturel utile en est tiré** : les acheteurs français associent promotion systématique et arnaque, d'où la recommandation de ne pas faire de promotions agressives en France (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-08-8-methode-de-recherche-2]] @00:11:43) `asserted`. Argument commercial qui converge avec l'interdiction de la [[Fausse urgence]] par le gate — deux motifs, même conclusion.

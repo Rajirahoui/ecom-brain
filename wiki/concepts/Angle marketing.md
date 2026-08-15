@@ -35,6 +35,13 @@ C'est le champ `angle` du BRIEF NICHE, et le concept qui redéfinit ce que « sa
 4. Croiser avec les déclencheurs de la niche : soulagement d'un problème (douleur, stress, inconfort), désir d'amélioration (apparence, performance, confort), peur de manquer, statut.
 5. Vérifier que l'angle retenu n'est pas déjà tenu par un concurrent installé sur la même sous-niche.
 
+## Convergence Qamar (fusion du 2026-08-15)
+
+La formation Qamar, corpus Meta indépendant, énonce la même loi : « il n'y a pas de produit saturé, c'est juste les publicités qui sont saturées » (coaching 021, [38:58]) — détail et méthode de relance : [[Saturation produit vs créas]]. Deux ajouts opérationnels :
+
+- **Relancer un produit saturé = affiner le persona, pas changer de produit** (live 142) : segmenter la douleur (« mal de dos » → métiers debout vs métiers assis), choisir UN segment assez grand, capter son vocabulaire sur les forums, ne parler qu'à lui. Les concurrents visent la masse et ne descendront jamais à cette granularité.
+- **« Une pub, c'est UN message »** (coaching 064) : un seul angle par créa — l'angle se teste isolément, jamais en liste de bénéfices ([[Hook body CTA]], [[Les gens ne lisent pas]]).
+
 ## Contradictions / points de vue
 
 - **Reprendre la structure d'un concurrent n'autorise pas à reprendre ses dispositifs.** La source recommande de transposer la structure d'un site Facebook Ads sur un site SEO pour gagner en conversion (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:22:36) `asserted`. C'est licite pour la mise en page, la hiérarchie et les arguments. Ça cesse de l'être pour la [[Fausse urgence]], les prix barrés fictifs et les preuves invérifiables qui peuplent ces sites — voir [[Preuve invérifiable]] et `00_CERVEAU_MERE/04_Conformité HALAL`. **La structure, jamais les nombres.**

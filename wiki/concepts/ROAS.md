@@ -38,6 +38,17 @@ Le ROAS break-even est le ROAS auquel la campagne ne fait ni gagner ni perdre d'
 
 L'auteur insiste sur l'importance de ce calcul et renvoie à un tableur qu'il distribue lui-même (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:44:43) `asserted`.
 
+### Le calcul Qamar du break-even (canal Meta — fusion du 2026-08-15)
+
+Même seuil, formalisé côté interruption (module 6 Qamar, vidéo 077 ; source : [[wiki/sources/2026-07-20-qamar-coachings-groupes]] et raw 077) :
+
+1. Coût total unitaire = prix produit + livraison (ex. 3 + 4 = 7 EUR).
+2. Prix de vente = coût x3-4, arrondi en ,99/,90 ([[Valeur perçue et marge x3]]).
+3. Ajouter une **marge de sûreté de 7 %** (frais Shopify/Stripe/apps).
+4. → ROAS BE = **1,43** dans l'exemple : 100 EUR de pub doivent rapporter 143 EUR de CA.
+
+Règles associées (`cited`) : viser un ROAS BE **≤ 1,3-1,4** — cela impose un produit à forte valeur perçue ; « le ROAS prime sur tous les autres KPI : vous pouvez avoir une KPI considérée comme mauvaise et être en très bonne rentabilité » (077, [01:32]) ; les seuils de scaling s'expriment en **multiples du BE** (1,5× BE → +20 % de budget ; 2× BE → +40-50 %) ; la marge compte plus que le CA — Facebook sous-trace les ventes, vérifier la rentabilité réelle en caisse, pas dans le reporting. Convergence totale avec la règle Yass Fox ci-dessus : deux corpus, deux canaux, le même pivot.
+
 ### Lire un ROAS observé
 
 - Comparer au break-even, jamais à 1.
