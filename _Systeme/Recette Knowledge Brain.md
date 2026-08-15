@@ -26,8 +26,12 @@ wiki/sources/<slug>.md  (## Claims, écrit par /ingest-video)
         ↓
   relations proposées (liste fermée de types)
         ↓
+  réconciliation (obligatoire, par cerveau visé) ← file vide = ingest terminé
+        ↓
   index.md + log.md + git
 ```
+
+Réconciliation : pour chaque concept qui change ce qu'un cerveau DÉCIDE, une ligne `confirme`/`précise`/`contredit`/`ajoute` dans sa fiche — `contredit` ne se tranche jamais à l'ingest, il remonte à Raji. Détail : `docs/superpowers/specs/2026-08-15-arc-retour-wiki-cerveaux-design.md` § 5a.
 
 ---
 

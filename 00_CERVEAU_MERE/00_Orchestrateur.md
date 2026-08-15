@@ -90,7 +90,7 @@ Règles complètes du mode : [[wiki/_SCHEMA]]. Catalogue à lire en premier : [[
 
 | Signal (mots déclencheurs) | Opération | Pilote | Skills exacts | Gate |
 |---|---|---|---|---|
-| `ingest` · `ingère` · un fichier ou une URL déposés · `raw/` | Ingest (high-touch) | [[wiki/index]] puis [[wiki/_SCHEMA]] § Opérations | `firecrawl` (si URL vivante) | 3-6 claims présentées, **attendre l'OK** — jamais de batch |
+| `ingest` · `ingère` · un fichier ou une URL déposés · `raw/` | Ingest (high-touch) | [[wiki/index]] puis [[wiki/_SCHEMA]] § Opérations | `firecrawl` (si URL vivante) | 3-6 claims présentées, **attendre l'OK** — jamais de batch · réconciliation obligatoire avant clôture (`/concept-extract` § Réconciliation) |
 | `concept-extract` · `les concepts de` · `extrais les entités` | Concept-extract (couche 2) | `/concept-extract <slug-source>` | — | anti-doublon 3 passes, gate avant écriture |
 | `transcris` · `cette vidéo` · une URL vidéo · `skool` | Transcribe | `/ingest-video` · `_Scripts/transcribe.sh` · `_Scripts/skool_pipeline.py` | — | s'arrête à `raw/` — capturer n'est pas ingérer |
 | `qu'est-ce qu'on sait sur` · `query` · `on a déjà vu` | Query | [[wiki/index]] | — | citations `(source: [[slug]])` obligatoires · wiki insuffisant = le dire |

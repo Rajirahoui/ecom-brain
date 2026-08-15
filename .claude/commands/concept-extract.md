@@ -36,9 +36,22 @@ Pour chaque candidat retenu, déduire quel(s) cerveau(x) (`MERE`/`INTENTION`/`CR
 
 Proposer des relations seulement si la claim ou le contexte les affirme réellement (liste fermée : `dépend_de`, `utilise`, `permet`, `contredit`, `complète`). Ne jamais inventer une relation pour enrichir le graph artificiellement.
 
+## Étape 5bis — Réconciliation (obligatoire — un ingest n'est pas terminé sans elle)
+
+Pour chaque candidat retenu, répondre : **est-ce que ça change ce qu'un cerveau DÉCIDE ?**
+
+- non → le concept reste classé comme à l'étape 4bis, rien de plus.
+- oui → une ligne dans la fiche de réconciliation du cerveau que `cerveaux:` désigne, avec l'une des quatre issues : `confirme` · `précise` · `contredit` · `ajoute`.
+
+Le wiki dit ce qu'une source **affirme**. Le cerveau dit ce que le vault **décide**, daté, en citant le chemin `wiki/…` en code inline — **jamais** en `[[wikilink]]`, ce qui recoudrait les deux lobes du graph (discipline de liens, `CLAUDE.md`).
+
+Un cas `contredit` ne se tranche **jamais** ici : il remonte à Raji, groupé avec les autres arbitrages en attente — jamais tranché au fil de l'eau par l'agent.
+
+Cette file entre dans le rapport de l'étape 6. Détail du mécanisme : `docs/superpowers/specs/2026-08-15-arc-retour-wiki-cerveaux-design.md` § 5a.
+
 ## Étape 6 — GATE (toujours, avant toute écriture)
 
-Afficher le rapport complet (format exact : `_Systeme/Recette Knowledge Brain.md` § `/concept-extract`) : concepts/entités NOUVEAU/ENRICHIT/LIÉ/IGNORÉ, relations proposées, contradictions détectées, hook opérationnel contextuel (selon `knowledge_domain` — ne pas forcer un hook e-commerce sur du contenu technique/général).
+Afficher le rapport complet (format exact : `_Systeme/Recette Knowledge Brain.md` § `/concept-extract`) : concepts/entités NOUVEAU/ENRICHIT/LIÉ/IGNORÉ, relations proposées, contradictions détectées, file de réconciliation (cerveaux impactés, cas `contredit` en attente d'arbitrage), hook opérationnel contextuel (selon `knowledge_domain` — ne pas forcer un hook e-commerce sur du contenu technique/général).
 
 - Si `--dry-run` : s'arrêter ici. Ne rien écrire, ne rien demander de plus.
 - Sinon : **attendre l'OK explicite de Raji** avant l'étape 7.
