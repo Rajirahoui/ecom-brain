@@ -23,7 +23,7 @@ L'épreuve se joue une fois le panier relevé et le plancher passé, et jamais a
 | Entrée | Où elle se prend | Ce qui la rend irrecevable |
 |---|---|---|
 | **Prix marché médian** | relevé 3b.0, sur les prix réellement affichés par les concurrents, avec sa date | le prix qu'on aimerait pratiquer · une **moyenne** : une seule offre haute la déplace, la médiane ne bouge pas |
-| **Coût d'achat catalogue** | prix affiché sur la place de sourcing, au palier qu'on commanderait vraiment, converti par le coefficient du § 4 | le prix du gros palier qu'on ne commandera pas |
+| **Coût d'achat catalogue** | prix affiché sur la place de sourcing, au palier qu'on commanderait vraiment, converti par le coefficient du § 4 | un prix lu à une quantité que la trésorerie du moment ne permet pas d'engager : le palier retenu se justifie en une ligne, sinon le premier terme du calcul est faux |
 | **Frais variables** | port sortant, emballage, frais de paiement, provision retours — en euros par unité | un pourcentage posé de tête · un poste déclaré négligeable sans l'avoir chiffré |
 | **CPC estimé** | requêtes transactionnelles de la grappe, outil et date écrits | un repère de CPC lu dans un contenu tiers |
 | **Marge nette visée par unité** | décision de Raji, § 5 | absente : l'épreuve ne la suppose pas, elle s'arrête |
@@ -124,7 +124,7 @@ Comportement quand le nombre manque, sans exception : l'épreuve **calcule quand
 4. **Supposer une marge nette visée.** Un seuil supposé rend un verdict qui a l'air d'en être un. « En attente du seuil » est un état légitime, l'invention n'en est pas un.
 5. **Recopier ici une formule des fiches de marge.** Deux exemplaires d'une même formule divergent au premier ajustement ; l'étage 4 reste le seul endroit où la contribution réelle se calcule.
 6. **Calculer sur une moyenne de prix concurrents.** Une offre haute isolée suffit à déplacer une moyenne — la formule dit médiane, elle le dit pour cette raison.
-7. **Compter un levier qui n'existe pas encore.** Un bundle non expédié tel quel ou un upsell qui n'est pas une offre réelle gonflent le panier du calcul et rien d'autre.
+7. **Compter un levier dont les conditions ne sont pas tenues.** Un levier n'entre dans le recalcul que si ses conditions de licéité — celles de la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion|grille impulsion]] § 3, aucune n'est redonnée ici — sont réunies au moment où l'on calcule. Sinon il gonfle le panier de la fiche, et rien d'autre.
 8. **Rejouer 3c sur une seule entrée retouchée** jusqu'à ce que le verdict change. Un recalcul se fait en entier, sur un panier ou un relevé qui a réellement changé, et il porte sa nouvelle date.
 
 ---
