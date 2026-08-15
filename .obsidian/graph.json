@@ -1,7 +1,7 @@
 {
   "collapse-filter": false,
   "search": "",
-  "showTags": false,
+  "showTags": true,
   "showAttachments": false,
   "hideUnresolved": true,
   "showOrphans": true,
@@ -93,8 +93,8 @@
   "collapse-forces": false,
   "centerStrength": 0.00748436103663986,
   "repelStrength": 20,
-  "linkStrength": 0.971235478105451,
-  "linkDistance": 281,
-  "scale": 0.07145410827360983,
+  "linkStrength": 1,
+  "linkDistance": 500,
+  "scale": 0.05877831651739206,
   "close": false
 }
