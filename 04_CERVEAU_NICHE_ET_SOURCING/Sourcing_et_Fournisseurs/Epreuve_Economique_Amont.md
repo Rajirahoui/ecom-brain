@@ -26,7 +26,7 @@ L'épreuve se joue une fois le panier relevé et le plancher passé, et jamais a
 | **Coût d'achat catalogue** | prix affiché sur la place de sourcing, au palier qu'on commanderait vraiment, converti par le coefficient du § 4 | un prix lu à une quantité que la trésorerie du moment ne permet pas d'engager : le palier retenu se justifie en une ligne, sinon le premier terme du calcul est faux |
 | **Frais variables** | port sortant, emballage, frais de paiement, provision retours — en euros par unité | un pourcentage posé de tête · un poste déclaré négligeable sans l'avoir chiffré |
 | **CPC estimé** | requêtes transactionnelles de la grappe, outil et date écrits | un repère de CPC lu dans un contenu tiers |
-| **Marge nette visée par unité** | décision de Raji, § 5 | absente : l'épreuve ne la suppose pas, elle s'arrête |
+| **Marge nette visée** | décision de Raji, § 5 — un **taux**, 45 à 65 % du prix de vente HT | absente : l'épreuve ne la suppose pas, elle s'arrête · convertie en montant fixe : le taux ne se fige pas en euros |
 
 Deux limites de compétence à tenir. Le plafond de pré-filtre de la grille Google trie des **requêtes** ; l'épreuve tranche une **niche** — les deux se lisent au même moment de l'entonnoir et ne se remplacent pas. Et tout ce qui sort d'ici est une **estimation** : un nombre produit à 3c ne se recopie ni dans une fiche de marge, ni dans un contenu de la boutique, ni dans une négociation fournisseur.
 
@@ -81,7 +81,9 @@ epreuve_3c:
   contribution_prev: <€>
   cpc_estime:        <€>   (<outil>, <date>)
   cac_a_0_5:         <€>   |  cac_a_2: <€>
-  marge_nette_visee: <€>   # § 5 — absente : « en attente du seuil »
+  marge_nette_visee: <%>   # § 5 — cible 45-65 % du PV HT ; absente : « en attente du seuil »
+  prix_vente_cible:  <€>   # 5 % sous la médiane du 3b.0
+  coefficient_achat: <×>   # PV HT ÷ prix d'achat — cible ×2,5 à ×5,5
   leviers_testes:    <aucun | lesquels, et le panier obtenu>
   verdict_3c:        GO économique | Pari | Stop | en attente du seuil
   raison:            <une phrase, avec les nombres qui la portent>
@@ -107,10 +109,12 @@ Le coût d'achat entré au § 2 n'est pas un prix payé : c'est un **prix affich
 
 Le troisième terme de l'inégalité est une **décision**, pas un calcul : combien on veut qu'il reste, par unité vendue, une fois l'acquisition payée. Sans ce nombre, l'inégalité du § 2 n'a pas de membre droit complet — elle est indécidable, pas optimiste.
 
-> [!check] Décision du 2026-08-15 — la visée est de **100 € nets par unité**, et l'épreuve cesse d'être à l'arrêt
-> Le nombre que ce paragraphe attendait depuis sa rédaction est arbitré : **100 € de marge nette par unité vendue**, c'est-à-dire ce qui reste après le prix d'achat, le port sortant, l'emballage, les frais de paiement et la provision retours. L'épreuve 3c rend donc un verdict au lieu de s'arrêter, et la niche peut descendre à l'étage 4.
-> **D'où vient le nombre, et ce qu'on n'en reprend pas.** Il vient du tableur de recherche produit de Raji, dont l'onglet d'instructions pose 100 € comme le minimum qui absorbe un coût d'acquisition Google Ads. Mais la colonne que ce même tableur calcule est `prix de vente − prix d'achat`, donc une marge **brute**, lue avant les quatre postes ci-dessus. Les deux ne sont pas le même nombre et l'écart n'est pas petit. **La décision porte sur la nette** — arbitrage explicite, plus strict que ce que le tableur calcule, et il pousse le prix de vente sensiblement plus haut que la lecture naïve du tableau ne le suggère. Son seuil de rejet sous 80 € est un seuil brut, propre à son usage de tri, et il ne remonte pas ici. Sources et divergences : `wiki/concepts/Panier moyen`.
-> **Ce que la visée n'est pas** : un plancher de contribution. L'inégalité reste `contribution prévisionnelle > CAC prévisionnel + 100 €` — les 100 € se lisent **après** le coût d'acquisition, pas à sa place.
+> [!check] Décision du 2026-08-15, **révisée le même jour** — la visée est un **taux**, 45 à 65 % de marge nette
+> **Ce qui est en vigueur : une marge nette de 45 à 65 % du prix de vente HT**, la nette se lisant après le prix d'achat, le port sortant, l'emballage, les frais de paiement et la provision retours. Le panier reste tenu entre **100 et 300 €** TTC, et le prix de vente se pose **5 % sous la médiane** relevée au 3b.0.
+> **Ce que cette révision remplace** : une visée de **100 € nets par unité**, arbitrée quelques heures plus tôt le même jour. Le motif du changement est écrit parce qu'il compte — un montant fixe forçait un panier élevé, et cinq niches instruites ont montré que tout panier élevé en France est déjà tenu par un contrat de marque, une certification ou un fabricant qui vend en direct. Un **taux** ne force aucun panier : il force un **écart** entre le prix d'achat et le prix de vente.
+> **Ce que le taux exige au sourcing, et c'est là qu'il mord.** Frais variables estimés à ~14 € sur un panier de 100 €, ~24 € sur 200 €, ~34 € sur 300 € : le prix d'achat maximum tombe à 32 € / 67 € / 104 € pour 45 % de net, et à 15 € / 34 € / 54 € pour 65 %. Soit un **coefficient de ×2,5 à ×5,5** sur le prix d'achat.
+> **Conséquence non négociable : la revente de marque est arithmétiquement exclue.** Un revendeur agréé encaisse ×1,1 à ×1,4, jamais ×2,5. Ces taux ne s'obtiennent qu'en **sourcing usine direct, sur un produit sans marque installée**. Toute niche dont l'acheteur sait nommer la marque qu'il veut avant d'arriver est hors périmètre : le prix y est déjà fixé par le fabricant. Sources et divergences : `wiki/concepts/Panier moyen`, `wiki/concepts/Isolement produit gagnant`.
+> **Ce que la visée n'est pas** : un plancher de contribution. L'inégalité du § 2 reste `contribution prévisionnelle > CAC prévisionnel + marge visée` — la marge se lit **après** le coût d'acquisition, pas à sa place.
 
 > [!danger] Elle n'est pas la « marge brute minimale acceptable » du Cerveau Mère
 > Le seuil attendu dans `00_CERVEAU_MERE/03_Strategie_Generale` est une **marge brute** : elle se lit **avant** port sortant, emballage, frais de paiement et provision retours. La marge nette visée par unité se lit **après** ces quatre postes. Elles ne sont ni égales, ni proportionnelles, ni dérivables l'une de l'autre — le rapport entre les deux dépend d'un poids de colis, d'un barème de prestataire et d'un taux de retour, c'est-à-dire de trois choses qui changent d'un produit à l'autre. Prendre l'une pour l'autre revient à s'accorder un seuil qu'on n'a jamais fixé.

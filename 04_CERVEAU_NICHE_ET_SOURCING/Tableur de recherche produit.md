@@ -9,7 +9,7 @@ tags: [validation, intake, recherche-produit, outil]
 # 📗 Tableur de recherche produit
 
 > [!abstract] Ce qu'il est, ce qu'il n'est pas
-> Le fichier `04_CERVEAU_NICHE_ET_SOURCING/Template Recherche Produit (ECOM BOSS).xlsx`, déposé par Raji le 2026-08-15, est une **couche d'intake** : le format de saisie de la phase où l'on brasse vingt à trente idées et où la grille coûterait trois heures par candidate.
+> Le tableur déposé par Raji le 2026-08-15 — conservé intact en `04_CERVEAU_NICHE_ET_SOURCING/Recherches/_Template ECOM BOSS (original de Raji, intact).xlsx` — est une **couche d'intake** : le format de saisie de la phase où l'on brasse vingt à trente idées et où la grille coûterait trois heures par candidate.
 > **Il ne remplace pas la grille.** Il n'a ni les sept vetos, ni le gate HALAL, et il ne rend aucun verdict daté. Il dégrossit ; la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention|grille Google / SEO]] tranche les survivants.
 > **Hub du cerveau** : [[04_CERVEAU_NICHE_ET_SOURCING/00_Cerveau NICHE]].
 
@@ -31,7 +31,7 @@ Le tableur porte cinq critères. Aucun ne se perd, aucun ne décide seul.
 | Critère du tableur | Où il atterrit dans la grille |
 |---|---|
 | Volume ≥ 8 000/mois sur le mot-clé principal | **G1** — le seuil est repris, l'outil non : le tableur dit Semrush, le vault relève sur **Ubersuggest** |
-| Marge nette ≥ 100 € | l'**entrée bloquante de l'épreuve 3c** — et c'est bien la marge **nette**, pas la colonne du tableur |
+| Marge nette ≥ 100 € | **périmé** — remplacé le 2026-08-15 par un **taux** : 45 à 65 % de marge nette du PV HT, panier 100-300 € TTC, prix posé 5 % sous la médiane |
 | Concurrence Google Ads faible ou moyenne | **G7** (économie du clic) et **G3** (difficulté) |
 | Saisonnalité, lancer 4-6 semaines avant le pic | **G6** (stabilité) et le veto **V7** (saisonnière sur le canal Google) |
 | Note d'opportunité ≥ 7/10 | **nulle part** — voir § 3 |
@@ -63,3 +63,28 @@ Un format ligne-à-ligne pour la phase amont. Jusqu'ici le cerveau savait tranch
 - [ ] Colonnes non relevées laissées vides — aucune estimation de tête.
 - [ ] Cinq candidates reportées dans l'onglet « Top 5 à lancer », chacune avec son motif de sélection écrit.
 - [ ] La shortlist remontée à Raji avant d'engager les heures d'instruction.
+
+
+---
+
+## 7. Où vivent les recherches — l'organisation, décidée le 2026-08-15
+
+Une recherche produit n'est pas un fichier, c'est une **campagne datée**. Elle vit dans `04_CERVEAU_NICHE_ET_SOURCING/Recherches/` :
+
+```
+Recherches/
+├── _Gabarit — Recherche produit.xlsx        ← vierge, on le copie, on ne le remplit jamais
+├── _Template ECOM BOSS (original de Raji, intact).xlsx
+└── AAAA-MM-JJ — <nom du vivier>/
+    ├── Recherche.xlsx                        ← le détail, une ligne par candidate
+    └── Synthèse.md                           ← ce qu'on lit en premier
+```
+
+**Un dossier par campagne, pas par niche.** Une campagne produit des candidates dont la plupart meurent ; ce qui a de la valeur, c'est le vivier **et son verdict**, y compris les rejets et leur motif — c'est ce qui empêche de réinstruire deux fois la même niche. Une niche qui survit à la campagne sort ensuite vers `Niches/<niche>/`, comme le veut la constitution du vault.
+
+**Le gabarit porte trois onglets**, dans l'ordre où on s'en sert :
+1. **⚖️ Critères en vigueur** — les seuils du moment, écrits dans le fichier lui-même. Une campagne relue dans six mois doit dire contre quoi elle a été jugée.
+2. **🔍 Candidates** — une ligne par niche, 21 colonnes. Les cellules **jaunes** se saisissent, les **grises** se calculent (prix de vente cible, PV HT, prix d'achat maximum, marge nette en euros et en %, coefficient).
+3. **⭐ Synthèse** — le classement, une phrase par niche, et la section « ce qui reste à vérifier ».
+
+**Règle de saisie, la même que partout** : une colonne dont la donnée n'est pas relevée reste **vide**. Un tableur invite à remplir ses cases, c'est son principal danger.
