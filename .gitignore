@@ -22,3 +22,6 @@ raw/skool-la-meute/_run.log
 
 # Bytecode Python des scripts du vault
 __pycache__/
+
+# Reglages locaux : contiennent des jetons, jamais versionnes
+.claude/settings.local.json
