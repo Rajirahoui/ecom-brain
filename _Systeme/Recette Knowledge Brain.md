@@ -166,6 +166,11 @@ Relations proposées :
 Contradictions détectées :
   ROAS : cette source dit "viser 4x" (asserted) vs page existante "3x minimum" (asserted, source précédente) → les deux gardées, liées
 
+Réconciliation (cerveaux impactés) :
+  NICHE   : 1 précise, 0 contredit, 1 ajoute
+  MERE    : 0 précise, 1 contredit — en attente d'arbitrage Raji
+  → fiche : docs/superpowers/reconciliation/2026-08-08-01-NICHE.md, 2026-08-08-00-MERE.md
+
 Hook opérationnel (knowledge_domain: ecommerce) :
   Niche X, section offre — <si applicable>
 ```
