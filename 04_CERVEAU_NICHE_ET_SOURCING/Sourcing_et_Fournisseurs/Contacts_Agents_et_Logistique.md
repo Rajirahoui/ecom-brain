@@ -74,6 +74,25 @@ Négociation au volume : la source annonce **15 à 30 % de réduction du COGS ve
 | 6. Test de réactivité | poser une question précise et chronométrer la réponse ; poser un problème fictif simple (une pièce manquante) | comportement en cas d'incident | silence de plusieurs jours |
 | 7. Décision | fiche remplie, verdict d'engagement | GO / GO conditionnel / NO-GO fournisseur | une case critique reste vide |
 
+## A2 bis. Compter les références d'une niche
+
+Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie aussi sur ce qu'il permet de **remplir**. Une niche qui ne porte pas quinze références n'ouvre pas de store — un catalogue trop court ne tient ni un menu, ni un maillage interne, ni une seconde vente, et le modèle du vault fait de chaque niche une marque entière, pas une page produit.
+
+**Ce qui compte pour une référence.** Une variante distincte, réellement commandable au palier qu'on engagerait : trois tailles d'un même sac font trois références. C'est l'assouplissement voulu par la décision — on compte ce qui remplira des lignes de catalogue, pas des familles de produits.
+
+**Ce qui ne compte pas**, et chacun de ces cas se rencontre :
+
+- une référence qu'**aucun fournisseur identifié ne tient** — une idée de produit n'est pas une référence ;
+- une référence dont le seul fournisseur annonce un **délai supérieur à 30 jours** : elle échoue déjà la première condition de l'étage, elle ne peut pas servir à passer la seconde ;
+- une couleur ou une taille **affichée sur une fiche mais indisponible** au palier retenu — l'affichage d'une place de sourcing n'engage rien.
+
+**Le seuil : 15 références.** En dessous, l'étage 5 s'arrête et la niche part au registre des écartées **avec le compte relevé**, pas avec la mention « catalogue insuffisant ».
+
+**Ce que le compte doit porter**, faute de quoi il n'est pas rejouable : le **fournisseur**, la **date** du relevé, et le **palier de commande** retenu. Un compte fait à un palier d'appel puis appliqué à un palier réel est un compte faux.
+
+> [!check] Décision du 2026-08-15 — la profondeur de catalogue devient une condition, pas une préférence
+> Le critère n'existait ni dans la grille ni dans les sources : il vient de Raji, qui pose une boutique à quinze références minimum, variantes comprises, même quand un seul produit héros sera poussé en publicité. Ce que la décision **ne** dit pas et qu'on n'invente pas : aucun seuil de profondeur par sous-catégorie, aucune règle sur la répartition des références entre gammes. Le compte est global. Sources et divergences : `wiki/concepts/Mot-clé de collection`, `wiki/concepts/Marché vs niche`.
+
 ## A3. Questions à poser — et ce que la réponse révèle
 
 | Question | Réponse attendue | Ce que révèle une mauvaise réponse |
@@ -270,4 +289,5 @@ La `mention_boutique` écrite ici est celle qui sera reprise telle quelle dans l
 - [ ] Signaux d'alerte de la §A4 passés en revue ; aucun signal grave ouvert.
 - [ ] Production visuelle propre budgétée (produit seul / mains / macro), visuels fournisseur non conformes écartés.
 - [ ] Plan B identifié, ou risque de fournisseur unique écrit dans le verdict.
+- [ ] Nombre de références sourçables compté et daté, comparé au seuil de **15 références** — fournisseur et palier de commande inscrits (A2 bis).
 - [ ] Verdict fournisseur écrit et reporté dans la fiche de validation du hub.
