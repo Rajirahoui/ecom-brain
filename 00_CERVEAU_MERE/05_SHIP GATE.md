@@ -1,7 +1,7 @@
 ---
 type: ressource
 title: SHIP GATE — checklist GO/NO-GO avant live
-updated: 2026-07-07
+updated: 2026-08-15
 tags: [ecom, gate, cro, seo, perf, brand]
 ---
 
@@ -39,7 +39,7 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 ## 2. 💰 CRO — chaque écran pousse vers l'achat
 
 - [ ] Above-the-fold page produit : photo + promesse (angle du BRIEF) + prix + CTA visibles sans scroll (mobile d'abord)
-- [ ] Preuve sociale RÉELLE présente (avis véridiques, garantie, badges paiement) — jamais inventée
+- [ ] Preuve présente et prise **exclusivement dans la liste unique** du gate — [[00_CERVEAU_MERE/04_Conformité HALAL]] § 3, aucune variante recopiée ici — chaque preuve documentaire d'un tiers portant sa référence à côté de l'affirmation
 - [ ] Offre claire : prix psychologique + stack de valeur + garantie visibles (section offre du BRIEF)
 - [ ] Objections du BRIEF traitées : chaque objection listée a sa réponse sur la page (FAQ, section dédiée, garantie)
 - [ ] Friction checkout minimale : paiement express activé, frais de port annoncés avant le checkout

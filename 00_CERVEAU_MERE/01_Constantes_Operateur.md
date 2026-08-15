@@ -151,7 +151,7 @@ Ce sont des **planchers**, pas des promesses. La promesse d'une marque se formul
 | Délai de livraison | plafond absolu **30 jours**, annoncé avant achat | délai **constaté sur une commande test**, jamais délai annoncé par le fournisseur seul |
 | Prix | **TTC** affiché, frais de port annoncés avant le checkout | obligation FR/EU + [[00_CERVEAU_MERE/05_SHIP GATE]] § CRO |
 | Retour | rétractation **14 jours** (droit conso EU) | politique de retour réellement appliquée : délai, procédure, qui paie, délai de remboursement |
-| Transparence dropshipping | fonctionnement expliqué avant achat | mention aux mêmes endroits sur tous les stores |
+| Transparence dropshipping | fonctionnement expliqué avant achat | **mêmes emplacements** sur tous les stores, formulation propre à chacun — l'identité littérale vaut à l'intérieur d'un store, la variation est exigée entre stores (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite.md` § 4) |
 | Preuve admise | la liste unique du gate (HALAL §3), sans variante locale ni recopie ici — rien hors de cette liste | contrôlé en fiche produit |
 | Ce qu'on ne promet jamais | résultat individuel, effet santé, gain financier, délai plus court que le délai constaté | règles Meta/Google sur allégations santé et finance + HALAL §2 |
 
@@ -172,7 +172,7 @@ La colonne « conséquence opérationnelle » est ce que chaque store exécute s
 | Vérité de chaque chiffre affiché | tout chiffre publié trace vers une source réelle (fournisseur, commande, analytics) | [[00_CERVEAU_MERE/05_SHIP GATE]] § HALAL |
 | Absence de pression fabriquée | zéro compteur artificiel, zéro rareté non vérifiée, zéro prix barré fictif | idem |
 | Règle image | zéro visage d'homme visible, aucune femme, produit fidèle | idem |
-| Transparence dropshipping + délai ≤ 30 j | mêmes mentions aux mêmes endroits sur tous les stores | idem |
+| Transparence dropshipping + délai ≤ 30 j | **mêmes emplacements** sur tous les stores : dans un store, le délai s'écrit une fois et se recopie au mot près partout où il en est question ; d'un store à l'autre, la formulation varie, hygiène d'empreinte (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite.md` § 4) | idem |
 | Socle légal FR/EU | mentions légales, CGV, rétractation 14 j, politique de confidentialité RGPD, bannière cookies conforme, prix TTC | [[00_CERVEAU_MERE/05_SHIP GATE]] § Brand |
 | Identité de l'éditeur §1 | mêmes coordonnées légales sur tous les stores | pages légales |
 | Qualité de preuve admise | la liste unique du gate (HALAL §3), sans variante locale ; toute preuve documentaire d'un tiers porte sa référence à côté de l'affirmation | fiche produit |

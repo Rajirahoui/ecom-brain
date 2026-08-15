@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau NICHE & SOURCING — le filtre amont
 cerveau: NICHE
-updated: 2026-08-08
+updated: 2026-08-15
 tags: [niche, sourcing, validation, go-no-go]
 aliases:
   - NICHE
@@ -79,13 +79,15 @@ Règle : **un verdict sans `raison` factuelle n'est pas un verdict.** « Ça me 
 | **1** | Le produit est-il licite et démontrable dans nos règles ? | checklist `00_CERVEAU_MERE/04_Conformité HALAL.md` | minutes | **ILLICITE / INDÉMONTRABLE** → stop définitif |
 | **2** | Quel canal ce produit vise-t-il ? | §4 (carrefour) | minutes | **AUCUN canal identifiable** → stop |
 | **3a** | Passe-t-il la grille impulsion ? | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|Grille Meta / TikTok]] | 1-3 h | score < seuil → stop ou bascule 3b |
-| **3b** | Passe-t-il la grille demande existante ? | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|Grille Google / SEO]] | 1-3 h | score < seuil → stop ou bascule 3a |
+| **3b** | Le panier tient-il le plancher, puis passe-t-il la grille demande existante ? | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|Grille Google / SEO]] — pré-filtre panier en § 3 (G8), vetos en § 2 | minutes, puis 1-3 h | panier sous le plancher → stop **sans notation** · un des sept vetos tombé → stop · score < seuil → stop ou bascule 3a |
 | **4** | L'économie unitaire tient-elle ? | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges\|Fiches calcul marges]] | 1 h | contribution insuffisante → stop (ou re-sourcing) |
 | **5** | Un fournisseur réel tient-il le délai ≤ 30 j ? | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique\|Contacts, agents & logistique]] | jours (échantillon) | délai réel > 30 j → stop |
 | **6** | Le terrain est-il prenable face aux concurrents ? | [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)\|Teardown concurrent]] ×2-4 | 2-4 h | terrain verrouillé sans angle → stop |
 | **7** | Verdict + ouverture du dossier | §7 | minutes | — |
 
 **Étage 1 en détail** (le seul veto qui ne se négocie jamais) : produit licite · pas de contrefaçon ni marque copiée · description vraie possible (état, matière, origine connus) · **le produit peut être montré sans visage d'homme visible et sans aucune femme à l'image** · délai annonçable ≤ 30 j · transparence sur-commande possible · paiement intégral à la commande. Un seul item impossible → l'idée meurt ici, avant toute recherche de volume.
+
+**Étage 3b, précision** : la grille Google porte **sept** vetos et non cinq — V6 (charge émotionnelle non établie) et V7 (niche saisonnière sur ce canal) se posent avec V1-V5, avant toute notation. Et le panier passe **avant** le score : un panier réalisable sous le plancher arrête la niche ici, sans fiche de marge et sans note. Seuils, tests de relevé et protocole : `04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention.md` § 2 (les sept vetos) et § 3 (G8, panier). Le hub oriente, il ne redonne aucun chiffre.
 
 **Étage 6, précision** : un terrain « verrouillé » n'est pas un terrain occupé. Des concurrents présents = un marché qui achète. Verrouillé = *aucun angle libre* : ils sont crédibles, transparents, bien produits, et le teardown ne remonte aucune faiblesse exploitable. C'est rare — et c'est un vrai NO-GO quand ça arrive.
 
@@ -140,7 +142,8 @@ Aval : le verdict GO part vers l'étape 2 du pipeline (persona), qui produit le 
 | SERP verrouillée | disparition/recul d'un acteur, ou nouvelle grappe sémantique libre |
 | Démonstration impossible sans visage/femme à l'image | plan de tournage alternatif validé (mains, objet, dos, voix off) |
 | Produit réglementé / allégations impossibles | évolution réglementaire ou certification obtenue, sourcée |
-| Saisonnalité | on entre dans la fenêtre — ré-examen **daté à l'avance**, pas improvisé |
+| Charge émotionnelle non établie (**V6**) | les traces manquantes relevées et datées — au moins deux des trois du test, jamais une note compensatoire ailleurs |
+| Saisonnalité sur le canal Google (**V7**) | **on n'attend pas la fenêtre** : le veto est un veto de canal, ses seules issues sont la grille impulsion ou un marché géographique où la même niche est annuelle, relevé Google Trends de ce pays à l'appui ([[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|grille Google / SEO]] § 2) |
 
 « J'y ai repensé et j'y crois » n'est pas une donnée nouvelle.
 
