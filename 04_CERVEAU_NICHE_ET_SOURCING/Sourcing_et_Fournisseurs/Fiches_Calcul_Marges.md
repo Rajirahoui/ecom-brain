@@ -184,6 +184,10 @@ Trois autres décisions à verrouiller à cette étape :
 | Transparence sur-commande / dropshipping | si le produit est fabriqué ou expédié après commande, le modèle doit supporter que ce soit **dit clairement** ; si l'économie ne tient que parce que le client l'ignore, l'économie ne tient pas |
 | Paiement | intégral à la commande (condition du cadre Bai Salam retenu par le système) — à intégrer dans le plan de trésorerie |
 
+> [!note] Il existe une version rapide de ce calcul — elle est en amont, et elle ne décide rien d'ici
+> L'étage 3c de l'entonnoir rend un verdict économique avant qu'un fournisseur soit contacté, sur des estimations gratuites : un prix relevé sur la page de résultats, un prix catalogue affiché, un CPC d'outil. Elle vit en [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont|épreuve économique amont]]. Ce qu'elle épargne à ce fichier-ci : les candidats dont l'économie ne pouvait pas tenir n'arrivent plus jusqu'au tableau du § 6, où chaque ligne demande un devis, un poids de colis et un barème de prestataire.
+> Le partage est strict et va dans un seul sens. **Ce fichier-ci reste la seule source des neuf formules du § 4** : aucune n'est reprise là-bas, et aucun nombre produit là-bas ne remonte ici remplir une case. Une estimation ne se promeut pas en poste de coût parce qu'elle était déjà écrite. Ce qui traverse, c'est la décision d'ouvrir une fiche — pas son contenu.
+
 Sur les retours : en cas de rétractation dans le délai légal de 14 jours, le remboursement inclut les frais de livraison aller au tarif standard ; les frais de retour peuvent rester à la charge du client **s'il en a été informé avant la commande**. La rédaction retenue dans les conditions de vente change le coût unitaire du retour — donc la contribution. **Décider la politique de retour avant de figer le modèle**, pas l'inverse.
 
 ---

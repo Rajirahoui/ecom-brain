@@ -37,6 +37,7 @@ Trois exigences de contrôle :
 
 > [!note] Bornes de réglage — repères d'ordre de grandeur, non arbitrés
 > Deux bornes circulent dans le corpus comme fautives : une enchère trop basse ne dépense rien et ne produit aucune donnée ; une enchère élevée sur un catalogue à panier ordinaire ne se rentabilise jamais. Elles ne sont **pas** transposables telles quelles : elles dépendent du panier et de la contribution, et le plafond de CPC d'entrée de niche est arbitré ailleurs (`04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention.md` § 3, critère G7). Ce fichier ne le rejoue pas : ici le CPC est un levier quotidien, là-bas c'est un filtre d'entrée. Toute borne en euros écrite dans un dossier de niche porte la mention de sa provenance et la date de son relevé.
+> Et le CPC constaté du tableau ci-dessus se traduit en coût par vente, ce que ni ce fichier ni le plafond G7 ne donnent : **le CAC prévu pour un CPC constaté se calcule à l'étage 3c du cerveau NICHE**, `04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont` § 2. Utile ici pour une raison précise : quand une référence dépense sans convertir, le nombre qui dit s'il faut baisser l'enchère ou couper la référence est un coût par vente, pas un coût par clic.
 
 ## 2. Mode d'enchère — manuel d'abord, et pour une raison qui n'est pas la prudence
 
