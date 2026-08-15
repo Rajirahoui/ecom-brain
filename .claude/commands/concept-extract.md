@@ -41,7 +41,7 @@ Proposer des relations seulement si la claim ou le contexte les affirme réellem
 Pour chaque candidat retenu, répondre : **est-ce que ça change ce qu'un cerveau DÉCIDE ?**
 
 - non → le concept reste classé comme à l'étape 4bis, rien de plus.
-- oui → une ligne dans la fiche de réconciliation du cerveau que `cerveaux:` désigne, avec l'une des quatre issues : `confirme` · `précise` · `contredit` · `ajoute`. Fiche à `docs/superpowers/reconciliation/<AAAA-MM-JJ>-<NN>-<CERVEAU>.md` (`NN` = numéro du cerveau source, ex. `01_CERVEAU_INTENTION...` → `01`) — créer le fichier s'il n'existe pas encore pour ce cerveau et cette date, sinon append une ligne à son tableau.
+- oui → classer la ligne (candidat, cerveau que `cerveaux:` désigne, issue) dans la file de réconciliation — **en mémoire, pour le rapport de l'étape 6** ; rien n'est écrit sur disque à cette étape. Une des quatre issues : `confirme` · `précise` · `contredit` · `ajoute`.
 
 Le wiki dit ce qu'une source **affirme**. Le cerveau dit ce que le vault **décide**, daté, en citant le chemin `wiki/…` en code inline — **jamais** en `[[wikilink]]`, ce qui recoudrait les deux lobes du graph (discipline de liens, `CLAUDE.md`).
 
@@ -65,6 +65,7 @@ Afficher le rapport complet (format exact : `_Systeme/Recette Knowledge Brain.md
 5. `relations:` en frontmatter (dédupliquer — ne pas rajouter une relation déjà présente).
 6. `wiki/index.md` — sections Concepts/Entities (+ Topics si créé), une ligne par page, MAJ récente en premier.
 7. `wiki/log.md` — append `## [YYYY-MM-DD] ingest | concept-extract:<slug> | <N nouveaux, M enrichis, K relations>`.
-8. Git checkpoint.
+8. Fiche de réconciliation (si la file classée à l'étape 5bis n'est pas vide) : écrire chaque ligne à `docs/superpowers/reconciliation/<AAAA-MM-JJ>-<NN>-<CERVEAU>.md` (`NN` = numéro du cerveau source, ex. `01_CERVEAU_INTENTION...` → `01`) — créer le fichier s'il n'existe pas encore pour ce cerveau et cette date, sinon append une ligne à son tableau.
+9. Git checkpoint.
 
-Ne rien modifier hors `wiki/` (jamais `raw/`, jamais `Niches/` sans demande explicite même si un hook opé est identifié — le signaler seulement). Exception unique : la fiche de réconciliation de l'étape 5bis, seul écrit autorisé hors `wiki/` pendant un ingest — elle n'écrit **jamais** dans un cerveau. La promotion effective d'une ligne `confirme`/`précise`/`ajoute` vers un fichier de cerveau, et l'arbitrage d'une ligne `contredit`, sont un travail séparé qui suit l'OK de Raji, jamais fait par `/concept-extract` lui-même.
+Ne rien modifier hors `wiki/` (jamais `raw/`, jamais `Niches/` sans demande explicite même si un hook opé est identifié — le signaler seulement). Exception unique : la fiche de réconciliation (point 8 ci-dessus), seul écrit autorisé hors `wiki/` pendant un ingest — elle n'écrit **jamais** dans un cerveau. La promotion effective d'une ligne `confirme`/`précise`/`ajoute` vers un fichier de cerveau, et l'arbitrage d'une ligne `contredit`, sont un travail séparé qui suit l'OK de Raji, jamais fait par `/concept-extract` lui-même.
