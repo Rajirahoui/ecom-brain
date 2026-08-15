@@ -1,0 +1,65 @@
+---
+type: methode
+title: Tableur de recherche produit — la couche d'intake, et ce qu'elle ne décide pas
+cerveau: NICHE
+updated: 2026-08-15
+tags: [validation, intake, recherche-produit, outil]
+---
+
+# 📗 Tableur de recherche produit
+
+> [!abstract] Ce qu'il est, ce qu'il n'est pas
+> Le fichier `04_CERVEAU_NICHE_ET_SOURCING/Template Recherche Produit (ECOM BOSS).xlsx`, déposé par Raji le 2026-08-15, est une **couche d'intake** : le format de saisie de la phase où l'on brasse vingt à trente idées et où la grille coûterait trois heures par candidate.
+> **Il ne remplace pas la grille.** Il n'a ni les sept vetos, ni le gate HALAL, et il ne rend aucun verdict daté. Il dégrossit ; la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention|grille Google / SEO]] tranche les survivants.
+> **Hub du cerveau** : [[04_CERVEAU_NICHE_ET_SOURCING/00_Cerveau NICHE]].
+
+---
+
+## 1. Les quatre onglets
+
+| Onglet | Ce qu'il porte | Qui le remplit |
+|---|---|---|
+| **📖 Instructions** | les critères de l'auteur du tableur, ses pièges, son code couleur | personne — c'est de la documentation |
+| **🔍 Recherche Produit** | une ligne par produit, rangée par mois de découverte ; marge € et marge % auto-calculées | l'intake, phase large |
+| **⭐ Top 5 à lancer** | la shortlist, avec l'ordre de lancement | après l'intake, avant la grille |
+| **📊 Dashboard** | compteurs auto : produits évalués, marge moyenne, répartition par statut | personne — il se recalcule |
+
+## 2. Où atterrit chaque critère du tableur
+
+Le tableur porte cinq critères. Aucun ne se perd, aucun ne décide seul.
+
+| Critère du tableur | Où il atterrit dans la grille |
+|---|---|
+| Volume ≥ 8 000/mois sur le mot-clé principal | **G1** — le seuil est repris, l'outil non : le tableur dit Semrush, le vault relève sur **Ubersuggest** |
+| Marge nette ≥ 100 € | l'**entrée bloquante de l'épreuve 3c** — et c'est bien la marge **nette**, pas la colonne du tableur |
+| Concurrence Google Ads faible ou moyenne | **G7** (économie du clic) et **G3** (difficulté) |
+| Saisonnalité, lancer 4-6 semaines avant le pic | **G6** (stabilité) et le veto **V7** (saisonnière sur le canal Google) |
+| Note d'opportunité ≥ 7/10 | **nulle part** — voir § 3 |
+
+> [!warning] Le piège de la colonne marge, à connaître avant la première saisie
+> L'onglet Instructions annonce « marge nette minimum 100 € », mais la colonne `MARGE €` calcule `P. VENTE − P. ACHAT` : c'est une marge **brute**, lue avant port sortant, emballage, frais de paiement et provision retours. Ce que Raji a arbitré le 2026-08-15, c'est la **nette** — donc après ces quatre postes. Un produit qui affiche 100 € dans la colonne du tableur n'atteint pas la visée : il faut viser sensiblement plus haut au prix de vente. Le seuil de rejet sous 80 € du tableur est lui aussi un seuil brut, propre à son usage de tri, et il ne remonte pas dans la grille. Détail du raisonnement et de l'écart : [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont|épreuve économique amont]] § 5.
+
+## 3. Les deux choses qu'on ne reprend pas, et pourquoi
+
+**La colonne « Note /10 ».** C'est une appréciation sans grille sous-jacente. L'anti-pattern n° 1 du hub interdit une décision qui ne s'adosse pas à une grille, et c'est exactement le défaut que la réconciliation du 2026-08-15 avait corrigé en remplaçant des notes « à dire d'expert » par des seuils mesurés. La colonne peut servir de tri de confort à l'intérieur du tableur ; elle ne décide rien, elle n'entre dans aucune fiche de validation, et un verdict ne la cite jamais.
+
+**L'exemple d'offre du tableur** — « -50 % + 1 acheté 1 offert » — ne passe pas le gate HALAL tel quel. Un prix barré n'est licite que s'il correspond à un prix réellement pratiqué avant, ce qui se planifie dans la structure de prix et ne s'invente pas le jour de la promotion. Le tableur le donne comme illustration de remplissage ; il ne vaut pas modèle d'offre.
+
+## 4. Ce qu'il apporte que la grille n'avait pas
+
+Un format ligne-à-ligne pour la phase amont. Jusqu'ici le cerveau savait trancher une candidate en trois heures, et n'avait rien pour en brasser trente en une matinée. Le tableur occupe cette place-là, et seulement celle-là : il produit une **shortlist argumentée**, jamais un verdict.
+
+## 5. Règles de saisie
+
+- **Aucun chiffre inventé.** Une colonne dont la donnée n'est pas relevée reste **vide** — un tableur invite à remplir ses cases, c'est son principal danger. `VOLUME` reste vide tant qu'aucun outil de volume n'est autorisé.
+- **Tout nombre relevé porte son outil et sa date**, dans la colonne `COMMENTAIRE` s'il n'a pas de colonne propre.
+- **`STATUT`** suit le code du tableur : `À évaluer` · `Validé` · `Rejeté` · `Lancé`. `Validé` ne se met qu'après un verdict de la grille, pas après une impression de l'intake.
+- Une candidate écartée **garde sa ligne et sa raison** : c'est la règle anti-doublon de l'étage 0, et elle vaut ici comme ailleurs.
+
+## 6. Definition of done de l'intake
+
+- [ ] Vingt à trente candidates saisies, une ligne chacune.
+- [ ] Chaque candidate passée à l'anti-doublon (étage 0) et au gate HALAL amont (étage 1) **avant** toute recherche de volume.
+- [ ] Colonnes non relevées laissées vides — aucune estimation de tête.
+- [ ] Cinq candidates reportées dans l'onglet « Top 5 à lancer », chacune avec son motif de sélection écrit.
+- [ ] La shortlist remontée à Raji avant d'engager les heures d'instruction.
