@@ -54,6 +54,22 @@ Le code vit dans `_Scripts/`, pas ici. Les recettes ci-dessus s'y adossent :
 | `_Scripts/delink.py` | applique la discipline : dégrade en chemin code-inline tout wikilink qui la viole |
 | `_Scripts/relink.py` | réécrit les wikilinks après un déplacement de fichiers |
 
+## Navigateur — profil isolé aujourd'hui, Chrome réel après l'ingest
+
+Deux modes possibles pour le serveur Playwright, et le choix n'est pas neutre :
+
+| Mode | Ce qu'il pilote | Ce qu'on y gagne, ce qu'on y perd |
+|---|---|---|
+| **Profil isolé** *(actif)* | un navigateur dédié, session persistante | **la session Skool y vit** (connectée le 2026-08-13, encore nécessaire aux modules 09 et 13). Trends, transparence publicitaire Google et bibliothèque Meta fonctionnent sans aucun login. |
+| **Extension** | le Chrome réel de Raji, avec ses sessions ouvertes | accès aux services qui exigent un compte. Exige l'extension Playwright MCP installée, et fait perdre l'accès à la session Skool du profil isolé tant qu'on est dessus. |
+
+> [!note] Décision du 2026-08-15 — bascule différée, avec déclencheur
+> On reste sur le profil isolé **jusqu'à la fin de l'ingest de La Meute** (modules 09 et 13), pour ne pas perdre la session Skool en cours d'exploitation. On bascule ensuite, pour la phase de recherche produit.
+> **Pour basculer** : ajouter `--extension` aux `args` du serveur `playwright` dans `.mcp.json`, puis redémarrer la session. Le jeton est déjà en place et n'a pas à être retouché.
+
+> [!danger] Le jeton d'extension ne va jamais dans un fichier suivi par git
+> `.mcp.json` et `.claude/settings.json` sont **tous les deux versionnés**. Le jeton vit dans `.claude/settings.local.json` — ignoré par git, `chmod 600` — et le fichier versionné ne porte que la référence `${PLAYWRIGHT_MCP_EXTENSION_TOKEN}`, résolue à l'exécution. Un secret commité ne s'efface qu'en réécrivant l'historique.
+
 ## Hook de routage — actif depuis le 2026-08-14
 
 `.claude/settings.json` déclare :
