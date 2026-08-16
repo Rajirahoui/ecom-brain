@@ -89,6 +89,11 @@ Recherches/
 
 **Règle de saisie, la même que partout** : une colonne dont la donnée n'est pas relevée reste **vide**. Un tableur invite à remplir ses cases, c'est son principal danger.
 
+> [!check] Trois décisions de Raji du 2026-08-16 — la forme du tableau change
+> **Une ligne = une niche, jamais un produit.** Quatre lignes oreiller/coussin, c'est UN site avec des collections, pas quatre niches. La ligne porte le **mot-clé de niche** (colonne mot-clé), le produit héros en titre, et le reste du catalogue — avec ses liens fournisseur — dans le commentaire. Le compte des « 40 » se fait en niches distinctes.
+> **Tout obligatoire.** Une niche n'entre au tableau qu'**instruite à 100 %** — toutes les colonnes relevées, y compris lien fournisseur, poids, plancher détail, Trends. Pas de ligne « à relever ». Conséquence assumée : 2-3 niches par session, pas 10. Une candidate pressentie mais non instruite vit dans le ledger de session, pas dans le tableau.
+> **Problème-solution en option ++.** Viser des niches **émotionnelles** même en recherche intentionnelle Google : plus le problème est gros, plus la solution se vend. Deux colonnes au tableau : « PROBLÈME RÉSOLU » (une phrase — qui souffre de quoi) et « CHARGE ÉMOTIONNELLE /3 » (0 = plaisir/confort · 1 = inconfort · 2 = problème réel · 3 = douleur/honte/peur quotidienne). Ce n'est **pas un veto** — une niche à 0 peut passer si tout le reste est vert — mais le tri des candidates se fait dessus, et le vivier se construit en priorité dans les marchés à douleur (santé homme, sommeil, dos/posture, bébé, animaux). Convergence : c'est la même intuition que le veto V6 (charge émotionnelle) de la grille — V6 exige des traces *mesurées*, la colonne /3 est le pré-tri d'intake.
+
 ## 8. Campagnes menées — à lire avant d'ouvrir la suivante (anti-doublon)
 
 | Campagne | Vivier construit sur | Instruites | Retenues | Ce qu'elle a démontré |
