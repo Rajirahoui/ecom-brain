@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-14
+updated: 2026-08-17
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,8 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+- [[wiki/sources/2026-08-17-releve-trends-sac-cabine|Relevé Trends « sac cabine » (2026-08-17)]] — le **profil GO de référence** sur les trois fenêtres (2004 / 5 ans / 12 mois), relevé de première main par Raji : +180 % sur 5 ans, creux 12 mois ~60, badge -5 % YoY lu comme bruit. Étalon inverse du profil rejeté de la leçon 5.12. La niche elle-même ne s'ouvre pas.
 
 **Formation Qamar Ecom** (Meta-first, 155 transcripts dans `raw/formation-qamar-ecom/`, migrée de l'ancien vault « Obsidian Meta » le 2026-08-15). Périmètre migré : fondamentaux pré-lancement (recherche produit, persona, angle, copy, offre/CRO, conformité) + 2 concepts Google-ready. Resté en raw : testing/scaling/KPI Meta, créas IA, email, juridique.
 
@@ -68,7 +70,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Semrush]] — outil central du corpus ; sous-estime les volumes d'un tiers · cerveaux : INTENTION, NICHE
 - [[Google Keyword Planner]] — gratuit, et la référence de volume · cerveaux : INTENTION, NICHE
 - [[Ubersuggest]] — précis, 99 € à vie via l'offre de rétention (licite) · cerveaux : INTENTION, NICHE
-- [[Google Trends]] — l'outil du critère de saisonnalité · cerveaux : NICHE, INTENTION
+- [[Google Trends]] — l'outil du critère de saisonnalité ; porte le profil GO de référence (sac cabine, 2026-08-17) et la lecture en trois fenêtres · cerveaux : NICHE, INTENTION
 - [[TrendTrack]] — veille boutiques Shopify ; recommandé par affiliation · cerveaux : NICHE, META
 - [[Reddit]] — niche, persona, angle et vocabulaire d'un seul mouvement · cerveaux : CREATION, NICHE
 - [[AliExpress]] — dernier étage de la chaîne chinoise ; sert aussi à valider · cerveaux : NICHE, TECHNIQUE
