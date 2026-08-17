@@ -102,6 +102,10 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 > **Ce qu'on vérifie à chaque relevé** : présence du badge Choice · frais de livraison (zéro, ou intégrés au prix) · **délai affiché**, lu et daté · absence d'obligation de bundle · nombre de ventes et d'avis. Un relevé sans le délai n'est pas un relevé.
 > **Viser un maximum de références en Choice** dans le catalogue : c'est ce qui rend la promesse de livraison tenable sur l'ensemble de la boutique, et pas seulement sur le produit d'appel.
 
+> [!check] Décision de Raji du 2026-08-17 — le modèle est confirmé et il est exclusif : **drop halal via AliExpress, jamais de stock**
+> Posée face au cas concret qui aurait justifié le conteneur (lit cabane : 60 500/mois, meilleur Trends de sa campagne, mais unité AliExpress au prix du détail FR). Raji tranche : **on ne passe pas au stock/conteneur, même quand l'arithmétique de l'unité est serrée** — le modèle reste l'achat à l'unité AliExpress (Choice de préférence), zéro stock, zéro MOQ. Conséquences mécaniques, appliquées le jour même : une niche dont la catégorie est **bloquée sur AliExpress** est morte définitivement dans ce modèle (couteau japonais, catégorie lames — rejet définitif) ; une niche dont l'unité ne marge pas se retravaille **à l'intérieur d'AliExpress** (autres réfs, autre segment de taille, accessoires margés autour du héros) ou meurt — jamais par un devis Alibaba. Ce que la décision ne ferme pas : Alibaba reste l'étape de **relais produit par produit quand un gagnant est prouvé** (A2 ter) — c'est l'entrée en stock *spéculatif* avant preuve qui est refusée.
+> **Priorité d'instruction ajoutée par Raji le même jour** : ce qui compte le plus dans une niche validée, ce sont **les produits best-sellers des concurrents** — les fiches TrendTrack les donnent boutique par boutique (section Best Seller). À l'étape teardown (grille complète), le relevé des best-sellers concurrents devient un livrable obligatoire.
+
 ## A3. Questions à poser — et ce que la réponse révèle
 
 | Question | Réponse attendue | Ce que révèle une mauvaise réponse |
