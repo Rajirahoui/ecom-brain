@@ -27,6 +27,13 @@
 | `bottes de pressothérapie` | volume + intention | la candidate au meilleur coefficient (×6,3) n'a que son estimation |
 | `abattant wc` | volume + intention | **Trends déjà mesuré : creux 62,5, 5 ans 69 → 81** — il ne manque que le volume |
 
+## 2 ter. Ajouts du 19/08 au matin (3 rapports)
+| Mot-clé | Ce qu'on attend | Enjeu |
+|---|---|---|
+| `housse de fauteuil relax` | volume + intention | **nouveau héros** du store housses (89,90 € chez le leader, 21,19 € à l'achat) — Trends 429 en fin de nuit, non mesuré |
+| `housse de canapé imperméable` | volume | angle « chat / enfants » du même store |
+| `kit hygiène wc` | volume | formulation « rayon » du WC japonais (Leroy vend son kit Sensea 39,90 € sous ce nom) |
+
 ## 3. Exploration — mots-clés jamais mesurés (à dépenser après les deux blocs)
 `rasoir de sûreté` · `préparateur de biberon` · `filtre à eau robinet` · `poêle inox` · `matcha` · `sac à langer` · `attelle poignet` · `visiophone` · `tour de lit` · `couvre lit` · `alèse` · `rideau de douche` · `tapis de bain` · `panier à linge` · `sac sous vide` · `voilage` · `laisse chien` · `collier pour chien` · `matelas à langer` · `souris ergonomique` · `casque vélo` · `intercom moto` · `chaussettes de contention` · `montre automatique` · `bracelet homme`
 
