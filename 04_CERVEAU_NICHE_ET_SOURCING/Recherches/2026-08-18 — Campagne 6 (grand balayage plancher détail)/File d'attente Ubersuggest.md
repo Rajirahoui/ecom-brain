@@ -18,6 +18,15 @@
 ## 2. À vérifier — décide d'un rejet ou d'une réouverture (10 rapports)
 `pouf` · `pouf poire` · `chaussures de sécurité` · `casque anti bruit` · `extracteur de jus` · `niveau laser` · `lit parapluie` · `gigoteuse` · `drap housse` · `déambulateur`
 
+## 2 bis. Ajouts de fin de nuit — les trois qui peuvent encore basculer (5 rapports)
+| Mot-clé | Ce qu'on attend | Enjeu |
+|---|---|---|
+| `applique murale` | volume + intention + SD | creux Trends **68,1** et ~60 000 estimées : si la difficulté passe, c'est une collection entière pour le store lampadaire |
+| `parapluie tempête` | volume propre de la sous-requête | SERP sans une seule enseigne, BLUNT à 85-99 € : la sous-niche vaut la tête |
+| `pommeau de douche filtrant` | volume propre de la sous-requête | même forme, trois nichés à 38-62 € |
+| `bottes de pressothérapie` | volume + intention | la candidate au meilleur coefficient (×6,3) n'a que son estimation |
+| `abattant wc` | volume + intention | **Trends déjà mesuré : creux 62,5, 5 ans 69 → 81** — il ne manque que le volume |
+
 ## 3. Exploration — mots-clés jamais mesurés (à dépenser après les deux blocs)
 `rasoir de sûreté` · `préparateur de biberon` · `filtre à eau robinet` · `poêle inox` · `matcha` · `sac à langer` · `attelle poignet` · `visiophone` · `tour de lit` · `couvre lit` · `alèse` · `rideau de douche` · `tapis de bain` · `panier à linge` · `sac sous vide` · `voilage` · `laisse chien` · `collier pour chien` · `matelas à langer` · `souris ergonomique` · `casque vélo` · `intercom moto` · `chaussettes de contention` · `montre automatique` · `bracelet homme`
 
