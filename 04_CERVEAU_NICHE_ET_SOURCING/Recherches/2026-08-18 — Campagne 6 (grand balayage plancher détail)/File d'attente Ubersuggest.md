@@ -1,0 +1,25 @@
+# File d'attente Ubersuggest — à passer au reset du quota (100 rapports/jour)
+
+> Écrite la nuit du 2026-08-18, quota épuisé à 23 h heure de Paris.
+> **Ordre volontaire** : les candidates d'abord (elles décident d'un lancement), les à-vérifier ensuite, l'exploration en dernier.
+> Rappel : `keyword_overview` (locId **2250**, language `fr`) rend en un appel volume + `search_intent` + 13 mois de saisonnalité. Un appel = un rapport.
+
+## 1. Candidates — bloquant pour l'arbitrage (7 rapports)
+| Mot-clé | Ce qu'on attend | Pourquoi ça bloque |
+|---|---|---|
+| `wc japonais` | volume + intention | la ligne n°1 de la campagne n'a que son estimation Trends |
+| `abattant wc` | volume | tête alternative, est. 29 000 |
+| `toilette japonaise` | volume | 3e formulation possible du même besoin |
+| `wc lavant` | volume | formulation « enseigne » (Leroy, Geberit) |
+| `housse de chaise` | volume + intention | satellite du store housses, est. 15 300 |
+| `pressothérapie` | volume + intention | candidate à réserve, est. 16 900 |
+| `bottes de pressothérapie` | volume | tête produit plus transactionnelle |
+
+## 2. À vérifier — décide d'un rejet ou d'une réouverture (10 rapports)
+`pouf` · `pouf poire` · `chaussures de sécurité` · `casque anti bruit` · `extracteur de jus` · `niveau laser` · `lit parapluie` · `gigoteuse` · `drap housse` · `déambulateur`
+
+## 3. Exploration — mots-clés jamais mesurés (à dépenser après les deux blocs)
+`rasoir de sûreté` · `préparateur de biberon` · `filtre à eau robinet` · `poêle inox` · `matcha` · `sac à langer` · `attelle poignet` · `visiophone` · `tour de lit` · `couvre lit` · `alèse` · `rideau de douche` · `tapis de bain` · `panier à linge` · `sac sous vide` · `voilage` · `laisse chien` · `collier pour chien` · `matelas à langer` · `souris ergonomique` · `casque vélo` · `intercom moto` · `chaussettes de contention` · `montre automatique` · `bracelet homme`
+
+## 4. Ce qu'on ne redemande pas
+Tous les mots-clés déjà mesurés le 18/08 sont dans `Recherche.xlsx` colonne H avec leur intention colonne R — inutile de brûler un rapport dessus. Les volumes < 15 000 relevés ce jour-là sont définitifs pour la campagne.
