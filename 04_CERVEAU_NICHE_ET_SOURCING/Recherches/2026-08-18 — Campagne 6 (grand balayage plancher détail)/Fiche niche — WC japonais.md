@@ -67,6 +67,21 @@ Le produit ne se vend pas sur la technologie, il se vend sur **ce dont personne 
 
 Ce qui distingue une offre d'une autre dans cette niche : la **pose** (robinet 3 voies, cales, adaptateurs), pas le produit. C'est là que BOKU gagne, et c'est copiable.
 
+## 5 bis. V6 — charge émotionnelle : ce qui est relevé, ce qui manque
+
+Le veto V6 exige **deux traces datées sur trois**. État au 18/08 :
+
+- **Trace d'écart de prix : acquise.** Sur le même besoin, l'offre française va de **69 €** (kit BOKU) à **549 €** (I-Kleent électrique) — un facteur **×8** à l'intérieur du marché FR, et ×33 si l'on part du prix d'achat AliExpress (16,39 €). Un marché aligné sur son prix plancher paie un besoin ; celui-ci paie autre chose.
+- **Trace de parole : partielle.** Quatre verbatims relevés sur la fiche produit de BOKU le 18/08 (note affichée 4,7/5) :
+  - « Tout simplement parfait. Testé, adopté ! Le seul truc c'est que je sais pas pourquoi on y a pas pensé avant. »
+  - « Mon entourage m'avait dit que c'était génial. J'avoue avoir douté avant de le recevoir mais dès l'installation, c'est un grand OUI ! »
+  - « Je crois que vous ne vous rendez pas compte de la sensation que cela procure… pour être allé au Japon récemment, je peux vous dire que je suis bien content de… »
+  - « Très satisfaite de mon BOKU : de la commande à l'utilisation, en passant par l'installation et les contacts avec le service après-vente. »
+  La grille en demande **dix**, avec URL et date pour trois d'entre eux. Il en manque six, et les dates ne sont pas capturées.
+- **Trace d'appartenance : non relevée.** Aucune communauté francophone de 1 000 membres et plus n'a été cherchée sur le sujet.
+
+Verdict provisoire : **une trace sur trois est solide, une deuxième est à compléter** — V6 n'est pas encore validé formellement, même si la charge est manifeste.
+
 ## 6. Ce qui reste à faire avant un GO
 
 1. Volume + intention Ubersuggest sur `wc japonais` et `abattant wc` (file d'attente écrite, 100 rapports/jour).
