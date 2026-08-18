@@ -61,6 +61,26 @@ Lecture : le héros ne se vend **pas** nu à 69 € — il se vend **89 € avec
 
 **Les autres** : toptoilet.fr (219 € le Luxe Silver), saniclean.fr, wc-lavant.com, kleent.fr (**199 € le non-électrique**, 449-549 € l'électrique, 24 produits, 1 980 visites/mois). Leroy Merlin et Castorama vendent l'abattant à 100 €. Geberit joue à 1 000 € et plus — un autre marché.
 
+## 4 bis. Le champ complet (similar shops TrendTrack, 19/08)
+
+Douze boutiques françaises vendent la même chose que BOKU, et **aucune ne dépasse 2 000 visites par mois** :
+
+| Boutique | Prix du kit | Trafic/mois |
+|---|---|---|
+| expert-wc.fr | 59,90 € (kit Uranus) · douchette 59,90 € | ~9 000 |
+| pouga.fr | 74,63 € | ~1 000 |
+| bidetpro.shop | 76,20 € | < 1 000 |
+| itsmizu.com | 69 € (duo 130 €) | < 1 000 |
+| peepoo.co | 99,90 € | ~1 000 |
+| iistinja.fr | 129,90 € | < 1 000 |
+| naori.fr | 39-59 € | < 1 000 |
+| KOLLAYKO | 54,90-69,90 € | < 1 000 |
+| plusdebouteille.fr | 44,90 € | < 1 000 |
+| **BOKU** | **89 €** | **149 000** |
+| TUSHY (US) | 129-149 €, 183 ads | 383 000 |
+
+**Ce que ça dit, dans les deux sens.** L'entrée est facile — une dizaine de boutiques l'ont franchie. Et elle ne suffit pas : toutes sont invisibles, une seule a pris le marché. La différence ne se joue pas sur le produit (tout le monde source le même bidet à 16 €) mais sur ce que BOKU a construit autour : la **pose** (robinet, cales, adaptateurs), le **pack** (kit + tabouret, duo), la **récurrence** (filtres, lingettes) et la **garantie vendue**. C'est reproductible, et c'est le seul travail qui compte ici.
+
 ## 5. L'angle
 
 Le produit ne se vend pas sur la technologie, il se vend sur **ce dont personne ne parle** : hémorroïdes, suites de couches, peau irritée par le papier, toilette d'une personne dépendante. La promesse tient en une phrase — *l'eau à la place du papier, sans travaux, sans électricien, en cinq minutes*. Charge émotionnelle 3/3.
