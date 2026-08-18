@@ -6,7 +6,7 @@
 
 ## Ce que la nuit a produit, en une ligne
 
-**Trois niches passent tout ce qui a pu être relevé** (WC japonais, housses de protection meubles, tire-lait), **une est reroutée sur Meta** (rasoir de sûreté), **38 lignes sont mortes avec la donnée qui les tue**. Le chiffre de 30 validées n'est pas atteint et ne l'était pas atteignable en une nuit : le taux de survie réel du filtre est de l'ordre de **5 %** — il faudrait instruire ~600 mots-clés pour en sortir 30, et le goulot n'est pas le temps, c'est le **quota Ubersuggest de 100 rapports par jour**.
+**Trois niches passent tout ce qui a pu être relevé** (WC japonais, housses de protection meubles, tire-lait), **une quatrième entre avec deux réserves** (bottes de pressothérapie), **une est reroutée sur Meta** (rasoir de sûreté), **une reste en veille** (pommeau de douche filtrant) et **64 lignes sont mortes avec la donnée qui les tue** — 70 lignes au total. Le chiffre de 30 validées n'est pas atteint et ne l'était pas atteignable en une nuit : le taux de survie réel du filtre est de l'ordre de **5 %** — il faudrait instruire ~600 mots-clés pour en sortir 30, et le goulot n'est pas le temps, c'est le **quota Ubersuggest de 100 rapports par jour**.
 
 ## Le mur qu'on a rencontré partout : le plancher de détail français
 
@@ -69,3 +69,17 @@ lelamier.com fait **286 k visites/mois avec 403 ads actives**, vend 69 € un ra
 - **Quota Ubersuggest 100/jour épuisé à 23 h** : les volumes des candidates trouvées après (wc japonais, housse de chaise, pouf, chaussures de sécurité…) sont des **estimations Trends**, à confirmer au reset.
 - **Pages produit AliExpress non rendues** au navigateur (anti-bot sur `/item/`) : les prix viennent des pages de résultats (fiables, tri par commandes), mais les **délais de livraison** restent « à relever ».
 - Google Trends rate-limite : deux groupes de fin de nuit sont tombés en 429, leurs mots-clés sont en file.
+
+
+## État final de la nuit (mise à jour 01 h)
+
+**70 lignes** au classeur. Deux corrections et deux ajouts sont arrivés après la première rédaction :
+
+1. **Housses de canapé — l'économie a été corrigée en cours de nuit.** Le prix français n'est pas 69 € mais **34,90-54,90 €**, relevé sur le leader de la SERP (lamaisondelahousse.com, **60 577 visites/mois, 969 produits**). Conséquence directe : le jacquard à 30,79 € sur AliExpress est le **mauvais SKU** (×1,6) ; seule la housse extensible d'entrée-milieu de gamme (4,09-9,90 €) vendue 39,90 € tient le coefficient (**×4,0**). Le leader fait son panier avec deux accessoires qu'on copiera : bâtonnets de maintien 7,90 € et patch de réparation simili cuir 24,90 €.
+2. **La grappe du WC japonais est plus large qu'on croyait** : `abattant wc` ≈ 29 100 (creux 62,5) et `douchette wc` ≈ 9 000 (creux 48) s'ajoutent à la tête — de quoi tenir un silo (critère G5), ce qui manque à presque toutes les autres lignes. Et le Centre de transparence publicitaire Google donne **~400 annonces pour helloboku.com en France**, en plus de ses 70 créas Meta : le leader paie les deux canaux, donc la requête convertit.
+3. **Une cinquième candidate est entrée avec deux réserves** : les **bottes de pressothérapie** (panier natif 169-300 €, achat 65,99 € → ×2,56 ; réserves : creux Trends 30 et interdiction d'employer une allégation « drainage lymphatique », qui serait une allégation de santé).
+4. **Un cas d'école pour la suite : le pommeau de douche.** La tête est morte (Leroy Merlin à **1,89 €**) mais la sous-niche **filtrante** vit à 38-62 € avec trois boutiques nichées dessus (biotege.fr, hydropure.fr, suimy.fr). C'est la forme exacte qui a sauvé le WC japonais : *quand la tête est un produit d'appel d'enseigne, la niche est un cran plus bas dans la longue traîne.* À instruire au prochain quota.
+
+**Deux belles niches tuées par une seule ligne du cahier des charges**, à garder en tête pour l'arbitrage :
+- **Ruche / apiculture** — 77 500 recherches estimées, creux 62, et une SERP **sans une seule enseigne** (apiculture.net, apistore, icko, thomas-apiculture). Morte au **poids** : 15-25 kg de bois par ruche.
+- **Machine à coudre** — 64 600 estimées, creux 51,5. Morte aux **marques** : Valberg 69,98 €, Brother 89 €, Singer 121,87 €, plus le SAV moteur.
