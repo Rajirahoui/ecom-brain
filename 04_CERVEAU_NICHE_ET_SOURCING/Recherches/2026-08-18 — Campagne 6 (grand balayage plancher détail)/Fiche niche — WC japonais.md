@@ -40,6 +40,25 @@ Le WC japonais est devenu un objet de confort domestique en France, porté par t
   - **upsell** : garantie 3 ans vendue **29,70 €**
 - Panier moyen reconstitué : ~90-120 €.
 
+**Catalogue BOKU relevé en direct le 18/08** (`helloboku.com/products.json`, prix du jour — plus frais que l'instantané TrendTrack) :
+
+| Produit | Prix |
+|---|---|
+| **WC Japonais en Kit + Robinet 3 voies** (le héros réel) | **89,00 €** |
+| X2 WC Japonais en Kit (duo) | 124,20 € |
+| Pack Transit Fluide — kit + tabouret physiologique | 107,00 € |
+| Pack Transit Fluide — version abattant | 178,90 € |
+| Abattant Japonais + Filtre hydro ×3 | 189,90 € |
+| Pack 100 % clean | 42,90 € |
+| Vanne de dérivation 3 voies chromée | 24,00 € |
+| Tube TPU 2,5 m | 12,00 € |
+| Serviettes bambou (×5) | 22,90 € |
+| Lingettes WC XL (×48) | 8,90 € |
+| Spray anti-odeur Pshiiit | 14,90 € |
+| **Garantie 3 ans** (upsell pur) | 14,90 € |
+
+Lecture : le héros ne se vend **pas** nu à 69 € — il se vend **89 € avec le robinet**, et les packs montent à 107-190 €. Le panier natif dépasse 100 € sans forcer, et le coefficient sur un achat à 16,39 € passe à **×5,4**.
+
 **Les autres** : toptoilet.fr (219 € le Luxe Silver), saniclean.fr, wc-lavant.com, kleent.fr (**199 € le non-électrique**, 449-549 € l'électrique, 24 produits, 1 980 visites/mois). Leroy Merlin et Castorama vendent l'abattant à 100 €. Geberit joue à 1 000 € et plus — un autre marché.
 
 ## 5. L'angle
