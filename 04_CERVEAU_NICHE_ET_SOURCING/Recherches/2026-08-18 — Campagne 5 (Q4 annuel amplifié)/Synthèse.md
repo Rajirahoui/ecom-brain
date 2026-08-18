@@ -12,7 +12,12 @@ Volumes/intention : MCP Ubersuggest désormais autorisé (locId France = 2250) �
 
 ## Verdict — 18 niches balayées
 
-**4 candidates au tableau** (lignes 5-8) :
+> [!danger] Révision du 2026-08-18, soir — veto Raji sur pièce (capture Trends 5 ans)
+> **Puzzle photo, mug photo et puzzle 3d sont tombés** : plateau 10-20 hors pic, pic isolé chaque décembre = profil V7 en veto sec, « beaucoup trop saisonnier, et quand la courbe n'est pas en pique, elle est beaucoup, beaucoup trop basse ». Ma note de 8 reposait sur une faute d'application : l'assouplissement « expansion » se lit sur la forme du plateau Trends, pas sur le YoY Ubersuggest. Précédent codifié dans `Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention.md` § V7. **Il ne reste qu'une survivante avec réserve renforcée : peinture par numéros** (le plateau le plus haut du balayage, ~35-40, Q4 doux ×1,8 sans pique isolée — sous le plancher 50 strict, Raji tranchera sur pièce). La table ci-dessous est conservée comme trace de l'instruction, les statuts font foi dans le classeur.
+>
+> **Conséquence sur l'axe Q4 entier** : la barre réelle est « niche annuelle solide d'abord, le pic Q4 en bonus » — les formes classiques du cadeau de Noël (personnalisé, jouets, coffrets) ont presque toutes un plateau écrasé. La suite de la campagne 5 cherche des plateaux ≥ 50 avec amplification douce (×1,3-1,8), pas des pics.
+
+**4 candidates instruites** (lignes 5-8 — statuts révisés : 3 rejetées au veto, 1 réserve renforcée) :
 
 | Niche | Note | Le fait décisif |
 |---|---|---|
