@@ -105,7 +105,7 @@ Le plafond Ubersuggest se réinitialise **à minuit UTC**, pas le lendemain mati
 
 **Un contre-exemple utile, mesuré le même quart d'heure : l'étagère murale.** 90 500 recherches, Transactional, difficulté 25, grappe de 164 500 — le meilleur profil chiffré de la nuit. Et elle meurt à la SERP : IKEA, Leroy Merlin, Castorama, Conforama, Gautier, avec un plancher à 14,99-16,99 €. À côté, le luminaire a quatre nichés purs dans son top 8 et une bande design à 99-169 €. **Le volume ne décide de rien ; c'est qui tient la page et à quel prix.**
 
-## Inventaire complet — les 82 lignes de la campagne 6
+## Inventaire complet — les 83 lignes de la campagne 6
 
 > Généré depuis le classeur. Le détail chiffré (volume, intention, creux Trends, poids, plancher, coefficient, délai, problème résolu, charge émotionnelle) est dans `Recherche.xlsx`, colonnes H à Z.
 
@@ -193,3 +193,4 @@ Le plafond Ubersuggest se réinitialise **à minuit UTC**, pas le lendemain mati
 | Panneau acoustique bois (tasseaux) (`panneau acoustique bois`) | Rejeté | STOP 19/08 au FORMAT : le panneau standard fait 240 × 60 cm — colis de 2,4 m, exactement ce qui a tué la tête de lit en campagne 4 (port affiché 24,90 à 59 €). |
 | Moustiquaire fenêtre · lunettes anti mal des transports (`moustiquaire fenêtre`) | Rejeté | Moustiquaire : plancher à 4,63 € et saison de six semaines — deux boutiques FR vivent pourtant du sur-mesure (promoustiquaire.com 15 k visites, flyscreenmaxx.fr 9 k) mais c'est de la pose, p |
 | Micro-niches « taboues » et senior testées en fin de nuit (coussin hém (`urinal`) | Rejeté | Piste suivie parce que le WC japonais a marché sur exactement ce terrain : le besoin tabou que les enseignes servent mal. Elle ne se généralise pas. Les cinq têtes testées pèsent entre 7 et  |
+| Ergonomie et grossesse — huit têtes mesurées d'un coup (tapis anti-fat (`tapis anti fatigue`) | Rejeté | Dernier coup de sonde de la nuit, sur le terrain le plus prometteur qui restait — l'ergonomie et la grossesse, deux douleurs quotidiennes. Les huit têtes sont sous le plancher : la plus gros |
