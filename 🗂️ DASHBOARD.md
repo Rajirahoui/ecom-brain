@@ -17,14 +17,15 @@ tags: [ecom, dashboard]
 ## ⏭️ Prochaine action
 
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
-> **→ ARBITRER LES 4 CANDIDATES DE LA CAMPAGNE 6** (`Recherches/2026-08-18 — Campagne 6 (grand balayage plancher détail)/`, 70 lignes instruites) :
-> 1. **WC japonais — kit bidet NON électrique, note 8,5** : Trends creux 53,3 et **expansion 39 → 65 sur 5 ans**, SERP tenue par cinq nichés mono-produit, panier natif 100-300 € (Leroy 100 €, BOKU 109-149 €, TopToilet 219 €), achat AliExpress 16,39 € → **coefficient ×4,2**, poids ~1 kg, émotion 3/3. Teardown BOKU complet (149 k visites/mois, +44 % en 30 j, 70 ads, récurrence filtres + upsell garantie 29,70 €).
-> 2. **Housses de protection meubles — héros housse de canapé, note 7,5** : 27 100 Transactional, SD 20, creux 60 ; réserve = courbe 5 ans en déclin lent et sourcing à tenir sous 21 € pour ×3.
-> 3. **Tire-lait mains libres, note 8** : la courbe la plus plate du système (creux 72,8, expansion 55,5 → 84), plancher détail haut (80 € Philips) ; **réserve quasi bloquante : dispositif médical de classe IIa** (sources FR de référence) — marquage CE par organisme notifié, déclaration de conformité et mandataire UE à détenir côté importateur : impossible sur un générique AliExpress.
-> 4. **Bottes de pressothérapie, note 6,5 — deux réserves** : panier natif 169-300 € (Zenova 169 €, Reboots 789 €) et achat 65,99 € → ×2,56 ; mais creux Trends normalisé à 30 et interdiction d'employer « drainage lymphatique » (allégation de santé, V3).
-> 5. En veille : **pommeau de douche filtrant** — la tête est morte (Leroy Merlin 1,89 €) mais la sous-niche filtrante vit à 38-62 € avec trois nichés dessus. Même forme que le WC japonais.
-> Le compte de 30 validées n'est **pas** atteint : taux de survie réel ~5 %, et le goulot est le **quota Ubersuggest de 100 rapports/jour**. Voir la synthèse de la campagne pour les leviers proposés (assouplir le panier < 100 € avec récurrence, ouvrir la grille Meta, ou étaler le balayage sur plusieurs jours de quota).
-> Campagnes 4 (30 lignes, 5 candidates) et 5 (22 lignes, 1 candidate avec réserve) restent ouvertes à l'arbitrage.
+> **→ ARBITRER LE TOP 5 DE LA CAMPAGNE 6** (`Recherches/2026-08-18 — Campagne 6 (grand balayage plancher détail)/`, **82 lignes instruites**, volumes figés au relevé Ubersuggest du 19/08) :
+> 1. **Harnais anti-traction chien** (campagne 4, note 9) — 27 100 Transactional, SD 19, achat 6,59 € → 49,90 € = **×7,6**, creux Trends 55, 0,3 kg, aucune réserve. La ligne la plus propre du système.
+> 2. **WC japonais — entrer par « abattant wc »** (note 8,5) — la tête n'est PAS « wc japonais » (12 100, sous plancher) mais **abattant wc 27 100 (SD 26)** + douchette wc 18 100 (SD 19), grappe 58 600. Achat 16,39 € → 89 € = **×5,4**, panier natif > 100 € par le pack, émotion 3/3. BOKU : 149 k visites/mois, n°1 organique, ~400 ads Google, récurrence filtres + garantie vendue.
+> 3. **Housses de protection meubles** (note 8) — housse de canapé 27 100 (SD 20) + housse de chaise 22 200 (**SD 17**, le plus bas de la campagne) ; marge sur la housse de fauteuil relax : 21,19 € → 89,90 € = **×4,2**.
+> 4. **Luminaire design — tête applique murale** (note 8,5) — **74 000 (SD 31)** + lampadaire 49 500 + abat-jour 49 500 + plafonnier 40 500 = **grappe 271 400, la seule en bande 3 de G1**. Creux Trends 67,8. Achat 18,89 € → 69 € = ×3,65. Réserves : plancher enseigne 6,99 € (design obligatoire), marquage CE, émotion 1/3.
+> 5. **Tire-lait** (note 7) — meilleure courbe du système (creux 72,8, expansion 55,5 → 84) mais **dispositif médical de classe IIa** : sans certificat + déclaration de conformité fournisseur, la niche ne s'ouvre pas.
+>
+> **Écartées au relevé de volume** : pressothérapie (22 200 mais **Informational** → Meta) · peinture par numéros (27 100 **Informational** → la campagne 5 n'a plus de candidate) · étagère murale (90 500, SD 25, mais SERP d'enseignes) · genouillère (**Informational**, à arbitrer : la SERP montrait deux nichés marchands).
+> **Le compte de 30 n'est pas atteint** : 5 candidates au Top 5 + 3 en réserve (arbre à chat, mocassin homme, oreiller ergonomique). Taux de survie mesuré ≈ 6 %. Leviers proposés dans la synthèse.
 
 > [!question]- Ce que Raji doit encore fournir
 > - Les **4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale`** : trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale. Bloquant pour l'étage 4 de la grille.
