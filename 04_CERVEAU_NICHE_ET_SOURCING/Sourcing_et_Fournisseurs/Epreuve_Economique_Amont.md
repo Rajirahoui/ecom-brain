@@ -135,6 +135,28 @@ Comportement quand le nombre manque, sans exception : l'épreuve **calcule quand
 > **Le mécanisme, parce qu'il se généralise.** Une catégorie déjà importée **en conteneur** par la distribution française — marques propres IKEA, EQUATION/Leroy Merlin, Lidl — et vendue **en direct** par les marques chinoises elles-mêmes (Xiaomi, Midea, Comfee, Dreame, Hisense, TCL) a un prix de gros que l'achat à l'unité ne bat jamais. Le test de marque du § précédent ne voit pas ce mur : sur le Levoit Core 300S Pro, six revendeurs indépendants s'écartent de **22 %** — aucun prix imposé, marché formellement ouvert, et pourtant infranchissable.
 > **Ce que la règle ne dit pas.** Elle ne condamne pas une catégorie parce qu'elle contient des marques : elle la condamne quand le **plancher** de son rayon est sous le prix d'achat unitaire. Une catégorie que la distribution n'importe pas en masse — sur-mesure, configurable, vendue à la dimension, accessoire de niche à faible volume unitaire — reste ouverte même si des marques y existent. Détail chiffré : `Recherches/2026-08-15 — Catégories sans hiérarchie de marque/Recherche.xlsx`.
 
+## 5 bis. Le CPC relevé trie les niches avant tout le reste — décision du 2026-08-19
+
+> **La règle.** Le CPC rendu par Ubersuggest **dans le même appel que le volume** n'est pas seulement une entrée du calcul 3c : c'est un **critère de sélection à part entière**, et il coûte zéro rapport supplémentaire. On le lit tout de suite, on en tire le **taux de conversion minimum exigé** — `conversion mini = CPC ÷ CAC maximum admissible`, où `CAC max = marge avant publicité − 45 % du prix HT` — et on compare au réel du marché français, **1 à 2,5 %**. Au-dessus de 2,5 %, la niche n'est **pas lançable en acquisition payante**, quel que soit son coefficient.
+
+> **Ce qui l'a fait naître.** La campagne 6 a produit cinq candidates qui tenaient toutes la marge *avant* publicité — de 49,2 % à 71,2 % du HT. Passées au CAC construit sur leur **CPC réellement relevé**, une seule survit :
+>
+> | Candidate | CPC relevé | Panier | Marge avant pub | Conversion mini exigée | Verdict payant |
+> |---|---|---|---|---|---|
+> | **WC japonais** (entrée « abattant wc ») | **0,28 €** | 89 € | 67,2 % | **1,70 %** | **tenable** |
+> | WC japonais en pack | 0,28 € | 129 € | 67,9 % | **1,14 %** | confortable |
+> | Harnais chien | 0,71 € | 49,90 € | 68,8 % | 7,19 % | hors de portée |
+> | Housse de fauteuil relax | 0,72 € | 89,90 € | 59,8 % | 6,51 % | hors de portée |
+> | Applique murale | 0,84 € | 69 € | 53,0 % | 18,3 % | hors de portée |
+> | Tire-lait en pack | 0,69 € | 139 € | 61,3 % | 3,66 % | difficile |
+> | Housse de canapé seule | 0,72 € | 39,90 € | 49,2 % | 52 % | mort-né |
+>
+> Le harnais anti-traction a le meilleur coefficient de tout le système (**×7,6**) et ne passe pas : son clic coûte deux fois et demie celui du bidet. **Le coefficient dit ce qu'on gagne sur un produit ; le CPC dit ce qu'on paye pour avoir le droit de le vendre.**
+
+> **Comment le lire en dix secondes.** Un panier de 89 € HT à 74 € laisse environ 50 € de marge avant pub ; garder 45 % nets impose un CAC sous ~16 €, donc un CPC sous **0,32 €** à 2 % de conversion. Repère opérationnel : **CPC ≤ 0,35 € pour un panier de 89 €**, **≤ 0,50 € pour un panier de 129 €**, **≤ 0,15 € pour un panier de 39 €**. Au-delà, la niche n'existe qu'en **organique** — ce qui reste légitime, mais déplace le premier euro de six à douze mois et doit être dit comme tel dans la fiche.
+
+> **Ce que la règle ne dit pas.** Elle ne condamne pas une niche à CPC élevé : elle la **classe en organique**. Une niche d'organique n'est pas une mauvaise niche, c'est une niche à trésorerie longue — et le choix entre les deux appartient à Raji, pas au calcul. Elle ne dit rien non plus de Meta, où le coût se lit en CPM et en taux d'accroche, pas en CPC de mot-clé.
+
 ## 6. Anti-patterns
 
 1. **Rendre un verdict 3c sans avoir fait le relevé 3b.0.** Sans prix concurrents relevés et datés, le premier terme de la formule est une opinion — et tout ce qui en découle aussi.
