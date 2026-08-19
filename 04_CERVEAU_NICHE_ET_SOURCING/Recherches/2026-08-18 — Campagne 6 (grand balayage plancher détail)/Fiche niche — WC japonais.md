@@ -81,6 +81,18 @@ Douze boutiques françaises vendent la même chose que BOKU, et **aucune ne dép
 
 **Ce que ça dit, dans les deux sens.** L'entrée est facile — une dizaine de boutiques l'ont franchie. Et elle ne suffit pas : toutes sont invisibles, une seule a pris le marché. La différence ne se joue pas sur le produit (tout le monde source le même bidet à 16 €) mais sur ce que BOKU a construit autour : la **pose** (robinet, cales, adaptateurs), le **pack** (kit + tabouret, duo), la **récurrence** (filtres, lingettes) et la **garantie vendue**. C'est reproductible, et c'est le seul travail qui compte ici.
 
+## 4 ter. Le middle ticket : l'abattant lavant ÉLECTRIQUE à 299 € (relevé du 19/08)
+
+La consigne de Raji — panier 100-300 € — déplace le héros. Le kit non électrique reste le produit d'appel ; le produit qui porte le panier est **l'abattant japonais électrique complet**.
+
+**Prix du marché français, relevé sur « abattant wc lavant électrique »** : **299,99 € (Air du Japon)**, **302,45 € (SFA Saniseat)**, 499,00 € (haut de gamme), plus Desineo et Horow au bloc Shopping. SERP tenue par des nichés — saniclean.fr, planetebain.com, toptoilet.fr, sanitaire.fr — avec Leroy Merlin et Amazon.
+
+**Sourcing AliExpress, profondeur remarquable** : 105,53 € (**9 176 ventes**) · 112,39 € (9 104) · 125,69 € (7 223) · 140,39 € (7 486) · 157,39 € (7 241) · 158,69 € (9 162) · 175,76 € · 196,99 € (6 116) · 204,39 € (5 203) · 218,99 € (Smartmi).
+
+**Positionnement** : vendu **299 €**, on est à parité avec Air du Japon et 1 % sous SFA — donc au prix du marché, pas en dessous. Coefficient **×2,83**, marge avant publicité **50,3 %**, marge nette **44,6 %** avec le clic à 0,28 €, conversion exigée 2,14 %.
+
+**Le catalogue complet devient** : kit non électrique 89 € (appel) → kit complet + tabouret + filtres **149 €** (héros, 60,3 % nets) → abattant électrique **299 €** (montée en gamme) → récurrence filtres et consommables.
+
 ## 5. L'angle
 
 Le produit ne se vend pas sur la technologie, il se vend sur **ce dont personne ne parle** : hémorroïdes, suites de couches, peau irritée par le papier, toilette d'une personne dépendante. La promesse tient en une phrase — *l'eau à la place du papier, sans travaux, sans électricien, en cinq minutes*. Charge émotionnelle 3/3.
