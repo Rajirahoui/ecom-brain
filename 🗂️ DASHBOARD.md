@@ -17,13 +17,14 @@ tags: [ecom, dashboard]
 ## ⏭️ Prochaine action
 
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
-> **→ ARBITRER LE TOP 5 DE LA CAMPAGNE 6** (`Recherches/2026-08-18 — Campagne 6 (grand balayage plancher détail)/`, **82 lignes instruites**, volumes figés au relevé Ubersuggest du 19/08) :
+> **→ ARBITRER LE TOP 5 DE LA CAMPAGNE 6** (`Recherches/2026-08-18 — Campagne 6 (grand balayage plancher détail)/`, **86 lignes instruites**, volumes figés au relevé Ubersuggest du 19/08) :
 > 1. **Harnais anti-traction chien** (campagne 4, note 9) — 27 100 Transactional, SD 19, achat 6,59 € → 49,90 € = **×7,6**, creux Trends 55, 0,3 kg, aucune réserve. La ligne la plus propre du système.
 > 2. **WC japonais — entrer par « abattant wc »** (note 8,5) — la tête n'est PAS « wc japonais » (12 100, sous plancher) mais **abattant wc 27 100 (SD 26)** + douchette wc 18 100 (SD 19), grappe 58 600. Achat 16,39 € → 89 € = **×5,4**, panier natif > 100 € par le pack, émotion 3/3. BOKU : 149 k visites/mois, n°1 organique, ~400 ads Google, récurrence filtres + garantie vendue.
 > 3. **Housses de protection meubles** (note 8) — housse de canapé 27 100 (SD 20) + housse de chaise 22 200 (**SD 17**, le plus bas de la campagne) ; marge sur la housse de fauteuil relax : 21,19 € → 89,90 € = **×4,2**.
 > 4. **Luminaire design — tête applique murale** (note 8,5) — **74 000 (SD 31)** + lampadaire 49 500 + abat-jour 49 500 + plafonnier 40 500 = **grappe 271 400, la seule en bande 3 de G1**. Creux Trends 67,8. Achat 18,89 € → 69 € = ×3,65. Réserves : plancher enseigne 6,99 € (design obligatoire), marquage CE, émotion 1/3.
 > 5. **Tire-lait** (note 7) — meilleure courbe du système (creux 72,8, expansion 55,5 → 84) mais **dispositif médical de classe IIa** : sans certificat + déclaration de conformité fournisseur, la niche ne s'ouvre pas.
 >
+> **Veilles sérieuses, à trancher sur un point précis** : **boîte aux lettres murale** (90 500, SD 27, format léger 2-4 kg, achat 20,79 € contre Renz 69,94 € = ×3,3) — bloquée par la **norme française de dimensions** du courrier, à vérifier chez le fournisseur ; **valise cabine** (60 500, SD 27, le profil de référence GO du vault enfin mesuré) — bloquée par l'économie, Decathlon à 30-60 € contre un achat au même prix.
 > **Écartées au relevé de volume** : pressothérapie (22 200 mais **Informational** → Meta) · peinture par numéros (27 100 **Informational** → la campagne 5 n'a plus de candidate) · étagère murale (90 500, SD 25, mais SERP d'enseignes) · genouillère (**Informational**, à arbitrer : la SERP montrait deux nichés marchands).
 > **Le compte de 30 n'est pas atteint** : 5 candidates au Top 5 + 3 en réserve (arbre à chat, mocassin homme, oreiller ergonomique). Taux de survie mesuré ≈ 6 %. Leviers proposés dans la synthèse.
 
