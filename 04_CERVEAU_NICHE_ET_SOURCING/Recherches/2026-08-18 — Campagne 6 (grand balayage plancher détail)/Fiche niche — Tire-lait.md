@@ -42,6 +42,13 @@ Prix de vente retenu : **89 €**, soit sous la médiane et au-dessus du no-name
 
 Lecture : **personne ne vend une pompe seule à ce niveau de trafic — on vend un pack**. C'est ce qui porte le panier de 89 € à 150-250 €.
 
+## 4 bis. La grappe et la SERP — la limite de la niche
+
+**Grappe mesurée le 19/08** : `tire lait` 27 100 (SD 24) · `tire lait electrique` 8 100 (SD 21) · `tire lait portable` 4 400 (SD 19) · `tire lait mains libres` 2 400 (SD 17) → **≈ 42 000, soit 1,55 × la tête**. C'est **court** : les autres candidates de la campagne tournent entre 2,0 et 3,7 ×. Trois ou quatre collections, pas davantage — le contenu devra être **profond plutôt que large** (guides d'usage, tailles de téterelles, horaires de tirage, comparatifs).
+`coussinets d'allaitement` (33 100) n'est pas une porte : difficulté **58**, la SERP appartient aux guides.
+
+**SERP « tire lait » (19/08)** : bebe9.com · grandir-nature.com (guide) · fr.shop-orchestra.com · **boutiqueallaitement.com (niché)** · mambaby.com · philips.fr · **fr.momcozy.com (DTC)** · vertbaudet.fr. Aucune marketplace en tête, un niché installé — la place existe, mais elle se prend contre des marques, pas contre le vide.
+
 ## 5. L'offre à construire
 
 Pack **reprise du travail** à 89 € : tire-lait double mains libres + deux tailles de téterelles (19 et 24 mm) + sacs de conservation + guide d'horaires de tirage. Montée en gamme : pack + coussinets + sac isotherme (139 €). Récurrence : téterelles, valves, sacs.
