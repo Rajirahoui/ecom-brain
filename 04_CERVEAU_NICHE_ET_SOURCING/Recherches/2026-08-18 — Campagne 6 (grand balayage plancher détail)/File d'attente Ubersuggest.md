@@ -34,6 +34,23 @@
 | `housse de canapé imperméable` | volume | angle « chat / enfants » du même store |
 | `kit hygiène wc` | volume | formulation « rayon » du WC japonais (Leroy vend son kit Sensea 39,90 € sous ce nom) |
 
+## 2 quater. FILE PRIORITAIRE DU 19/08 — protocole CPC-first, middle ticket 100-300 €
+
+> Le CPC sort dans le même appel que le volume : on le lit **en premier**, et on jette tout ce qui dépasse le plafond du panier visé (0,35 € à 89 €, 0,50 € à 129 €, 0,70 € à 179 €). Voir `Epreuve_Economique_Amont` § 5 bis.
+
+| Mot-clé | Panier FR constaté | Pourquoi il est en file | Boutique qui le prouve |
+|---|---|---|---|
+| `babyphone` | **114,99-129,99 €** | candidate #4 en attente de son volume et de son CPC ; creux Trends 68,5, sourcing 50,99 € (10 000 ventes) | fr.iegeek.com — 17 k visites avec **8 annonces** |
+| `surmatelas` | 111,90-159,90 € | 48 509 estimées, creux 57,3 ; port volumineux à vérifier | good-nyte.com (19 k) |
+| `liseuse` | 169,99-179,99 € | 91 136 estimées mais creux 35 (pic Noël) ; marché Kindle/Kobo à sonder | liseuses.vivlio.com (26 k, 0 ads) |
+| `rasoir crâne` | 110,99 € + lames 34,99 € | récurrence de lames, panier dans la bande | skullshaver.fr (16 k) |
+| `caméra de surveillance` | 98,90 € | sourcing dense, RGPD à traiter | eyepro.fr (21 k, 0 ads) |
+| `sèche-cheveux ionique` | 99,99-199,99 € | trois boutiques FR dans la bande | novaa.fr, celesta-fr.fr (237 ads), laifentech |
+| `robot lave-vitres` | 149 € | produit d'appel unique | fr.osmo-official.com (33 k) |
+| `enregistreur vocal IA` | 189 € | niche tech neuve | fr.plaud.ai (60 k, 0 ads) |
+
+**Déjà tranchés au CPC, ne pas repayer le rapport** : oreiller ergonomique (1,10 € → Meta), serrure connectée (1,73 €), applique murale (0,84 € → organique), housse de canapé (0,72 €), harnais chien (0,71 €), tire-lait (0,69 €).
+
 ## 3. Exploration — mots-clés jamais mesurés (à dépenser après les deux blocs)
 `rasoir de sûreté` · `préparateur de biberon` · `filtre à eau robinet` · `poêle inox` · `matcha` · `sac à langer` · `attelle poignet` · `visiophone` · `tour de lit` · `couvre lit` · `alèse` · `rideau de douche` · `tapis de bain` · `panier à linge` · `sac sous vide` · `voilage` · `laisse chien` · `collier pour chien` · `matelas à langer` · `souris ergonomique` · `casque vélo` · `intercom moto` · `chaussettes de contention` · `montre automatique` · `bracelet homme`
 
