@@ -46,6 +46,8 @@ Dix collections au-dessus du seuil de 1 000 exigé par G5 — sans compter la tr
 
 **Croissance vérifiée (filtre TrendTrack, +50 % de trafic en 30 jours, boutiques FR à panier 100-300 €)** : sur trente-cinq boutiques, **deux vendent du luminaire** — **atelier-loupiote.fr +942 %** (300 k visites/mois ; suspension Albatros 169 €, ventilateurs de plafond design **399 €**, livraison prioritaire vendue 89 €) et **suspensions-shop.com +154 % avec zéro annonce** (28 k visites, suspensions 99,90 €). Le second prouve que l'organique paye ici.
 
+**Le modèle est international, et il est déjà à notre prix.** Les boutiques voisines de suspensions-shop.com (relevé « similar shops » du 19/08) forment un réseau de petits sites DTC qui vendent exactement dans la bande visée : **artisan-suspensions.com** (FR — suspension verre coloré 109,90 €, travertin 79,90 €), **louminea.com** (FR — lampadaire sculptural 299,99-350 €), clairnuit.com (82,95-182,95 €), dumoire.com (84,95-99,95 €), britey.shop (196,95 €), the-glowcharm.com (105-107 €), gnuhi.com (229-270 €), homesobsessed.com (93,95-149,95 €), namovallc.com (239,99-269,99 €), plumen.com (190 €). Aucune n'a de publicité active. **Le luminaire design en petit site sans pub est un format éprouvé sur plusieurs marchés, pas une intuition française.**
+
 ## 5. Sourcing — relevé le 19/08, liens fermes
 
 | Produit | Prix d'achat | Ventes | Lien |
