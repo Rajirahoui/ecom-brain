@@ -4,6 +4,32 @@
 > Vivier : TrendTrack d'abord (protocole), 543 boutiques FR interrogées par l'API, best-sellers inclus dans la réponse.
 > Classeur : `Recherche.xlsx`, format ECOM BOSS intact, colonnes R-Z ajoutées (intention, creux Trends 12 m, direction 5 ans, poids, plancher détail FR, coefficient, délai, problème résolu, charge émotionnelle).
 
+## ÉTAT AU 19 AOÛT AU SOIR — après les deux consignes de Raji (marge nette, middle ticket 100-300 €)
+
+> Cette section prime sur tout ce qui suit : le reste du document est l'historique daté de la campagne, dans l'ordre où elle s'est faite.
+
+**89 lignes instruites. Quatre candidates, chacune avec son lien fournisseur, son prix d'achat relevé et sa marge nette calculée.**
+
+| # | Niche | Offre middle ticket | Achat (ventes) | Coef. | **% net** | Conv. exigée |
+|---|---|---|---|---|---|---|
+| 1 | **WC japonais** — porte « abattant wc » | kit complet + tabouret + filtres **149 €** | 24 € | ×6,2 | **60,3 %** | 0,85 % |
+| 2 | **Luminaire design** — porte « abat-jour » | suspension rotin + 2 abat-jour **179 €** | 44,17 € (4 106 + 9 217) | ×4,05 | **48,1 %** | 1,62 % |
+| 3 | **Tire-lait** | pack reprise du travail **179 €** | 35 € (10 000) | ×5,11 | **45,7 %** | 1,94 % |
+| 4 | **Babyphone** *(nouveau, 19/08)* | pack veille sereine **149 €** | 50,99 € (10 000) | ×2,92 | 50,7 % avant pub | **CPC à relever** |
+| — | WC japonais, montée en gamme | abattant japonais **électrique 299 €** | 105,53 € (9 176) | ×2,83 | 44,6 % | 2,14 % |
+
+**La règle qui a tout réordonné : le CPC relevé décide autant que le coefficient.** Le harnais anti-traction a le meilleur coefficient du système (×7,6) et ne passe pas — son clic coûte 0,71 € quand celui du bidet coûte 0,28 €. À panier égal, un clic deux fois plus cher, c'est un CAC deux fois plus lourd. Écrit en règle dans `Sourcing_et_Fournisseurs/Epreuve_Economique_Amont` § 5 bis, avec le repère : **CPC ≤ 0,35 € pour un panier de 89 €, ≤ 0,50 € à 129 €, ≤ 0,70 € à 179 €**.
+
+**Ce que le middle ticket a changé.** Le panier est le levier le plus direct sur la marge nette : à 89 € le CAC maximum tolérable est de 12 €, à 179 € il monte à 30 €, à 299 € à 43 €. Trois offres passent la cible 45-65 % dans la bande 100-300 € ; deux lignes en sortent — les **housses** (24,6 % nets même en pack : clic à 0,72 € contre un achat de 45 €) et le **harnais chien**, qui ne fait pas 100 € même bundlé avec une laisse. Bonne niche, mauvais format : c'est un arbitrage de Raji.
+
+**Trois lignes fermées ce jour-là, chacune sur un fait vérifié** : la **valise cabine** (AliExpress FR ne rend que des housses de valise — la valise elle-même n'est pas au catalogue), la **boîte aux lettres** (NF D27-404/405 exigent 260 × 260 × 340 mm de volume intérieur, les modèles sourçables font 20 × 7,5 × 26 cm), le **pommeau filtrant** (se source à 7,99 € avec 10 000 ventes, mais le marché français plafonne à 79 €).
+
+**Et une niche renvoyée vers Meta avec ses chiffres** : l'**oreiller cervical**, 66,6 % de marge brute à 139 € — la meilleure du système — mais un clic à 1,10 € qui exigerait 4,4 % de conversion. Les quatre boutiques françaises qui en vivent sont toutes en publicité sociale : SOYA 548 annonces, Chillow 277, Somnilys 268. Bonne niche, mauvais canal.
+
+**Dossiers complets écrits** : `Fiche niche — WC japonais.md`, `Fiche niche — Tire-lait.md`, `Fiche niche — Luminaire design.md`, `Fiche niche — Babyphone.md`.
+
+---
+
 ## Ce que la nuit a produit, en une ligne
 
 **Trois niches passent tout ce qui a pu être relevé** (WC japonais, housses de protection meubles, tire-lait), **une quatrième entre avec deux réserves** (bottes de pressothérapie), **une est reroutée sur Meta** (rasoir de sûreté), **une reste en veille** (pommeau de douche filtrant) et **64 lignes sont mortes avec la donnée qui les tue** — 70 lignes au total. Le chiffre de 30 validées n'est pas atteint et ne l'était pas atteignable en une nuit : le taux de survie réel du filtre est de l'ordre de **5 %** — il faudrait instruire ~600 mots-clés pour en sortir 30, et le goulot n'est pas le temps, c'est le **quota Ubersuggest de 100 rapports par jour**.
