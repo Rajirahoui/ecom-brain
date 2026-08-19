@@ -105,9 +105,9 @@ Le plafond Ubersuggest se réinitialise **à minuit UTC**, pas le lendemain mati
 
 **Un contre-exemple utile, mesuré le même quart d'heure : l'étagère murale.** 90 500 recherches, Transactional, difficulté 25, grappe de 164 500 — le meilleur profil chiffré de la nuit. Et elle meurt à la SERP : IKEA, Leroy Merlin, Castorama, Conforama, Gautier, avec un plancher à 14,99-16,99 €. À côté, le luminaire a quatre nichés purs dans son top 8 et une bande design à 99-169 €. **Le volume ne décide de rien ; c'est qui tient la page et à quel prix.**
 
-## Inventaire complet — les 83 lignes de la campagne 6
+## Inventaire complet — les 86 lignes de la campagne 6
 
-> Généré depuis le classeur. Le détail chiffré (volume, intention, creux Trends, poids, plancher, coefficient, délai, problème résolu, charge émotionnelle) est dans `Recherche.xlsx`, colonnes H à Z.
+> Généré depuis le classeur. Le détail chiffré est dans `Recherche.xlsx`, colonnes H à Z.
 
 | Niche (mot-clé) | Statut | Ce qui décide |
 |---|---|---|
@@ -194,3 +194,6 @@ Le plafond Ubersuggest se réinitialise **à minuit UTC**, pas le lendemain mati
 | Moustiquaire fenêtre · lunettes anti mal des transports (`moustiquaire fenêtre`) | Rejeté | Moustiquaire : plancher à 4,63 € et saison de six semaines — deux boutiques FR vivent pourtant du sur-mesure (promoustiquaire.com 15 k visites, flyscreenmaxx.fr 9 k) mais c'est de la pose, p |
 | Micro-niches « taboues » et senior testées en fin de nuit (coussin hém (`urinal`) | Rejeté | Piste suivie parce que le WC japonais a marché sur exactement ce terrain : le besoin tabou que les enseignes servent mal. Elle ne se généralise pas. Les cinq têtes testées pèsent entre 7 et  |
 | Ergonomie et grossesse — huit têtes mesurées d'un coup (tapis anti-fat (`tapis anti fatigue`) | Rejeté | Dernier coup de sonde de la nuit, sur le terrain le plus prometteur qui restait — l'ergonomie et la grossesse, deux douleurs quotidiennes. Les huit têtes sont sous le plancher : la plus gros |
+| Boîte aux lettres MURALE (le format léger, à distinguer de la boîte à  (`boîte aux lettres`) | Veille — bloquée par la norme, à trancher | Le meilleur profil chiffré encore ouvert à la fin de la nuit : 90 500 recherches, Transactional, difficulté 27, courbe plate, et un format léger (2-4 kg pour une boîte murale 20×7,5×26 cm) — |
+| Valise cabine (`valise cabine`) | Veille — économie à trancher | Le vault avait relevé « sac cabine » comme étalon de bonne courbe sans jamais mesurer la niche. C'est fait : 60 500 recherches, Transactional, difficulté 27, courbe quasi plate. |
+| Famille chaussures & maroquinerie homme (derbies · bottines · chausson (`chaussures homme cuir`) | Rejeté (sauf le mocassin, déjà en campagne 4) | Test fait pour voir si le mocassin (74 000, SD 24, campagne 4) pouvait devenir un store plutôt qu'un produit. Réponse : non. Les voisins ne suivent pas — « derbies homme » est Informational, |
