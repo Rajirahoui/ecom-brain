@@ -49,6 +49,17 @@
 | `robot lave-vitres` | 149 € | produit d'appel unique | fr.osmo-official.com (33 k) |
 | `enregistreur vocal IA` | 189 € | niche tech neuve | fr.plaud.ai (60 k, 0 ads) |
 
+**Ajouts du 19/08 au soir (balayage des catégories Bed & Bath, Home Improvement, Kitchen, Toys, Medical, Vehicle)** :
+
+| Mot-clé | Panier FR constaté | Ce qu'on attend | Boutique qui le prouve |
+|---|---|---|---|
+| `antivol vélo` (grappe : pliant, U, moto, chaîne) | 158,40-259,99 € | la grappe complète — la tête seule fait 12 100, sous le plancher, mais le **CPC est de 0,26 €** | antivol-store.com (13 k, 0 ads), fr.litelok.com, cactuslock.com |
+| `tour d'observation` | 99-165 € | volume et intention — **mais le produit est introuvable sur AliExpress**, donc pour mémoire | monloove.com, busy-kids.fr |
+| `mangeoire oiseaux caméra` | 119,99-139,99 € | volume — niche affective, 136 annonces actives chez le leader | fr.birdfy.com (10 k) |
+| `détecteur de fumée connecté` | 41,99-139,99 € | volume et intention — marché de renouvellement obligatoire (EN 14604) | fr.x-sense.com (14 k, 30 ads) |
+| `robot lave-vitres` | 189 € | 11 084 estimées (sous plancher) — à confirmer | v3clean.fr (6 k, 0 ads) |
+| `tapis berbère` / `tapis laine` | 169,90-199,90 € | volume et difficulté | tamazi.fr, flairrugs.eu (26 k) |
+
 **Déjà tranchés au CPC, ne pas repayer le rapport** : oreiller ergonomique (1,10 € → Meta), serrure connectée (1,73 €), applique murale (0,84 € → organique), housse de canapé (0,72 €), harnais chien (0,71 €), tire-lait (0,69 €).
 
 ## 3. Exploration — mots-clés jamais mesurés (à dépenser après les deux blocs)
