@@ -12,11 +12,23 @@
 | CPC | **0,49 €** | 0,83 € |
 | Courbe | base 74-110 k toute l'année, Noël 135 k (×1,5) | base 33-49 k, Noël 110-135 k (×3) |
 
-**Grappe : 151 000 recherches/mois sur SD 15-17.** Le plus gros volume utile du système (l'étagère murale faisait 90 500 mais SERP d'enseignes ; le luminaire 271 400 mais en grappe de 11 têtes). Base annuelle solide + amplification Q4 douce = exactement le profil que la campagne 5 cherchait sans le trouver.
+**Grappe complète (mesurée à 6 têtes, 20/08 après-midi) : ≈ 235 000 recherches/mois.**
+
+| Tête | Volume | SD | CPC | Note |
+|---|---|---|---|---|
+| sacoche homme | 90 500 | 17 | 0,49 | tête du store |
+| portefeuille homme | 60 500 | 15 | 0,83 | base 33-49 k + Noël ×3 |
+| ceinture homme | 33 100 | 28 | 0,90 | base 27 k + Noël ×3 |
+| porte carte homme | 27 100 | 17 | 0,87 | base 22 k + Noël |
+| sac bandouliere homme | 22 200 | **50 ⚠** | 0,60 | seule tête difficile, intent non rendu |
+| sacoche cuir homme | 2 900 | 19 | 0,70 | variante d'achat |
+
+Quatre têtes ≥ 27 000 sous SD 30, toutes Transactional. Base annuelle solide + amplification Q4 douce = exactement le profil que la campagne 5 cherchait sans le trouver. Deuxième grappe du système en volume (derrière luminaire 271 400) mais avec des SD nettement plus basses et zéro enseigne-verrou.
 
 ## SERP (20/08, navigateur)
 
-- **Sacoche** : Le Tanneur, Galeries Lafayette, Lacoste, Zalando, Chabrand, Calvin Klein + **deux nichés organiques** : ruedeshommes.com, beausoleilmaroquinerie.fr + GQ (presse). Pas de verrou — des marques mode côte à côte, aucune ne tient la page (cohérent avec SD 17).
+- **Sacoche** : Le Tanneur, Galeries Lafayette, Lacoste, Zalando, Chabrand, Calvin Klein + ruedeshommes.com et beausoleilmaroquinerie.fr — **vérifiés sur site le 20/08 : ce sont des retailers multimarques** (Beausoleil = 8 boutiques physiques, Longchamp/Lancel 135-365 €), PAS des Shopify nichés. Pas de verrou pour autant : des marques côte à côte, aucune ne tient la page (SD 17).
+- **La preuve pure-player est sur la variante d'achat** `sacoche cuir homme` : **la-sacoche-officielle.com** (niché mono-produit) et **paulmarius.fr** (DTC français cuir vintage devenu marque — le plafond du modèle) en organique, avec bleu-de-chauffe, frandi (fabricants FR) et unjourunhomme (niché accessoires homme). Le modèle à copier existe.
 - **Portefeuille** : Galeries Lafayette, labagagerie.com, Le Tanneur, arthur-aston, edisac, Burberry, Lancaster, hexagona. Segment **slim wallet RFID 39-125 €** (type Ridge/Secrid, « The Smart Wallet » 39,95) = le terrain DTC vivant.
 - **Plancher détail** : Jack & Jones 19,99 € (nylon), Bershka 12,99 € (portefeuille) — le plancher est du textile-mode jetable ; **le cuir vit 60-125 €**, c'est une autre bande, non écrasée.
 

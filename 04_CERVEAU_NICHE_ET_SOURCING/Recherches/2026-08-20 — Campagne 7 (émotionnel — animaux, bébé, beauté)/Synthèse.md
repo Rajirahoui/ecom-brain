@@ -67,6 +67,14 @@ La colonne AA du classeur note chaque tête. Le constat honnête : **les niches 
 
 **Le filon « plaisirs d'homme à la maison » (café/thé/whisky/bière) meurt en bloc** : moulin à café 12 100 · verre à whisky 3 600 (Noël ×4) · kit brassage 880. Et caméra de chasse — l'exemple qui illustre le template ECOM BOSS — enfin mesurée : 18 100 mais **SD 36 + CPC 1,02** : elle ne passe pas sa propre grille.
 
+## Suite d'après-midi (14 h) — grappe maroquinerie complète, dettes c4 soldées, et une 2e réserve-images
+
+- **Maroquinerie homme, grappe finale à 6 têtes : ≈ 235 000/mois** — sacoche 90 500 (SD 17) · portefeuille 60 500 (15) · **ceinture 33 100 (28)** · **porte carte 27 100 (17)** · bandoulière 22 200 (50 ⚠) · sacoche cuir 2 900. Et la vérification sur site a corrigé la SERP : ruedeshommes/beausoleil sont des **retailers multimarques**, pas des nichés — la preuve pure-player est sur `sacoche cuir homme` : **la-sacoche-officielle.com** et **paulmarius.fr** (DTC français devenu marque, le plafond du modèle). Satellites de catalogue mesurés : sac à dos homme 14 800 (SD 35), sac de voyage homme 9 900 (SD 38).
+- **Dettes campagne 4 soldées, cinq d'un coup** : jumelles 27 100 **Informational** ✖ · gourde isotherme Informational + SD 38 ✖ · diffuseur 18 100 mais base été sous plancher (Noël ×5) ✖ · valet de chambre 18 100/SD 23/CPC 0,32 **tué à la SERP** (3 sites d'emploi hôtelier dans le top 8 + But/Conforama à 20-50 €) ✖ · gants de boxe 27 100 tué au rayon marques (Venum/Decathlon 19 €) ✖.
+- **ABAYA — la 2e réserve-images, meilleure que les faux ongles : 33 100 · Transactional · SD 16 · CPC 0,42**, base annuelle 22-33 k + Ramadan ×2, SERP de **nichés purs zéro enseigne** (brentiny, alniya, jennah, neyssa, nabira), sourcing 11-31 € contre 39-69 en FR (×2,5-3,5 sur la bande premium). Le seul marché textile où le flat-lay sans mannequin est déjà la norme — le handicap CRO du gate y est minimal. Raji tranche.
+- Filon communautaire homme : **qamis 14 800** (à 200 du plancher, pic Ramadan ×3) — rouvrable par la grappe seulement ; tapis de prière 8 100 ✖.
+- Intercom moto (18 100, SD 21, CPC 0,47 — tous les chiffres verts) **tué à la SERP** : enseignes moto (Dafy, Motoblouz, Maxxess) + duopole Cardo/Sena. Kit lavage voiture 390 ✖.
+
 ## Outillage — à savoir pour la suite
 
 - **TrendTrack : ~37 crédits restants sur 10 000** (9 783 consommés au 20/08, reset le 15 septembre). Les 3 requêtes du jour ont coûté 180. Le vivier spy est **fermé jusqu'au reset** — les campagnes suivantes partent des files existantes ou des SERPs.
