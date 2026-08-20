@@ -51,6 +51,18 @@ Le marché entier vend sur des photos de parents portant l'enfant : mère interd
 
 L'usine chinoise vend en direct (Amazon 55,99 €, 5 400 recherches de marque/mois, +1 900 sur la variante). Stade « présent mais pas dominant » — à surveiller, c'est le motif Huepar au ralenti.
 
+## Conformité sourcing — critères formation (rappel de Raji, 20/08 à 17 h)
+
+| Critère (formation) | État | Détail |
+|---|---|---|
+| Commandes minimum | ✔ | 2 000 à 10 000+ ventes selon SKU |
+| Bonnes évaluations | **⚠ héros à challenger** | 4-en-1 `1005007875446053` : **4.6** (limite). Le clone Omni `1005007987906295` fait **4.9 avec 4 000+ ventes** → candidat héros de remplacement (36,39 € → 99-129 €) |
+| Produit Choice | **à vérifier à la main** | badge non lisible depuis les pages de résultats au navigateur (anti-bot sur les fiches) — à confirmer sur l'app/fiche avant commande test |
+| Best-seller chez le concurrent | ✔ | bamboraco.com (105 K visites, FR main) ne vend QUE des porte-bébés ; Momcozy vend le même format 55,99 € sur Amazon |
+| Délai ≤ 30 j affiché | à relever | sur fiche, à la main |
+
+**Liens fournisseurs figés** : écharpe sling `fr.aliexpress.com/item/1005008255029459.html` (8,89 € · 4.9 · 10 000+) · hipseat `item/1005006064748942` (9,49 € · 4.8 · 5 000+) · 4-en-1 `item/1005007875446053` (17,19 € · 4.6 · 2 000+) · clone Omni 360 `item/1005007987906295` (36,39 € · 4.9 · 4 000+).
+
 ## Prochaine action si GO de Raji
 
 1. Trancher les deux réserves dans l'ordre : demander le rapport EN 13209-2 à 2-3 fournisseurs du tri par ventes (c'est gratuit et ça élimine vite) ; décider du parti-pris images.

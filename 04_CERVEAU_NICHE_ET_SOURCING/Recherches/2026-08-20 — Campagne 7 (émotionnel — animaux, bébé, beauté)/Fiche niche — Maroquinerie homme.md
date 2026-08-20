@@ -61,6 +61,18 @@ Produit seul (flat-lay cuir) + porté cadré épaule-taille **sans visage** : c'
 2. **Positionnement à trancher** : cuir premium 69-99 € (marge, crédibilité face à Le Tanneur) vs urbain PU 39-59 € (volume, face à Jack & Jones). Le pack ne tient le CPC qu'à 119 €+.
 3. **Précédent c6** : la famille « chaussures & maroquinerie homme » avait été fermée sur ses voisins Informational (derbies). Ici les deux têtes sont mesurées **Transactional** — le précédent ne s'applique pas, mais le silo ne s'étendra pas vers la chaussure (sauf mocassin, déjà en réserve c4 avec 74 000).
 
+## Conformité sourcing — critères formation (rappel de Raji, 20/08 à 17 h)
+
+| Critère (formation) | État | Détail |
+|---|---|---|
+| Commandes minimum | ✔ | 1 000 à 5 000+ selon SKU |
+| Bonnes évaluations | ✔ | héros cuir véritable **4.9**, messager étanche 4.9 — seul le PU antivol est à 4.5 |
+| Produit Choice | **à vérifier à la main** | badge non lisible en page résultats — confirmer sur fiche avant commande test |
+| Best-seller chez le concurrent | ✔ double | la-sacoche-officielle.com = mono-produit sacoche (trivial) ; côté wallet, le **Corval Wallet 2.0 est LE héros de maisoncorval.com** (60 K visites) — les deux formats du pack sont des best-sellers prouvés chez un concurrent |
+| Délai ≤ 30 j affiché | à relever | sur fiche, à la main |
+
+**Liens fournisseurs figés** : sacoche cuir véritable `fr.aliexpress.com/item/1005008797125230.html` (9,49-9,69 € · 4.9 · 5 000+) — **le héros** · messager étanche PC `item/1005006994998925` (8,39 € · 4.9 · 5 000+) · PU antivol poitrine `item/1005006639021607` (11,59 € · 4.5 · 5 000+) · messager vintage `item/1005008077416734` (9,69 € · 4.9 · 1 000+).
+
 ## Prochaine action si GO
 
 1. Teardown ruedeshommes.com + beausoleilmaroquinerie.fr (TrendTrack **UI** — l'API est à sec : ~37 crédits jusqu'au 15/09) : best-sellers, bande de prix, ads.
