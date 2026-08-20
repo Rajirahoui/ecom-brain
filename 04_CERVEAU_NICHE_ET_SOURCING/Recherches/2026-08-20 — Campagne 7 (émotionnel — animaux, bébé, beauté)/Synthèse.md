@@ -55,6 +55,18 @@ SERP **100 % nichés, zéro enseigne** (monoeuvre, royalesse, aniportrait, patou
 
 La colonne AA du classeur note chaque tête. Le constat honnête : **les niches parfaitement alignées (animal seul, objet seul) n'ont pas le volume Google** — portrait animal, jouet chien, peluche battement de cœur vivent sur Meta. Ce qui reste d'aligné ET de vivant dans le système à ce jour : **WC japonais (candidate c6, produit seul), luminaire (c6, objet seul), babyphone (c6, produit seul), détecteur de métaux / four à pizza (c6, restés en file), portage bébé (c7, à réserves)**. Le filon « santé/style homme » (mocassin c4, rasoir crâne en file c6) est l'autre direction naturelle de ce critère — c'est là que je chercherais la campagne 8.
 
+## APRÈS-MIDI (boucle continue demandée par Raji jusqu'à ~18 h) — 17 lignes de plus
+
+> Consigne reçue à 12 h 30 : « ne t'arrête pas de chercher tant que je ne suis pas rentré vers 18:00 ». La boucle purge d'abord la file c6 au CPC-first, puis ouvre le filon « sans femmes + marge ».
+
+**LA TROUVAILLE : MAROQUINERIE HOMME — note 8, candidate.** `sacoche homme` **90 500/mois, Transactional, SD 17, CPC 0,49 €** + `portefeuille homme` **60 500, SD 15** = grappe 151 000 — le plus gros volume utile du système sur la difficulté la plus basse. Base annuelle 74-110 k + Noël doux (le profil que la c5 cherchait). SERP sans verrou (Le Tanneur/Lacoste côte à côte + deux nichés organiques). Cuir véritable **9,69 €** à 5 000+ ventes → 69 € = **×7,1** ; pack cuir 119-129 € ≈ 45 % nets en payant, et la vraie voie est l'organique. Zéro norme, ~500 g, **images 100 % sans femme** (produit seul + porté sans visage = standard du secteur). Dossier : `Fiche niche — Maroquinerie homme.md`.
+
+**Renfort de la candidate n°2 du système (WC japonais, c6)** : `toilette japonaise` mesurée **18 100 Transactional (SD 35)** → la grappe passe à **≈ 76 700 avec TROIS têtes ≥ 15 000** (abattant 27 100 · douchette 18 100 · toilette japonaise 18 100). Fiche c6 mise à jour.
+
+**File c6 purgée (14 mesures)** — l'essentiel : housse de fauteuil relax **590** (le héros de marge du store housses n'a pas de tête SEO propre — il vit en catalogue) · surmatelas 33 100 mais **SD 38 + CPC 1,16** (les marques matelas verrouillent tout) ✖ · robot lave-vitres **27 100 réels** (est. 11 084 = erreur de graphie), SERP à 4 nichés mais ~36 % nets à 249 € → veille organique · les deux veilles c6 (pommeau filtrant 3 600, parapluie tempête 720) **fermées** · détecteur de fumée fermé **sans rapport** (veto EN 14604, précédent chaussures de sécurité) · rasoir crâne 1 600, mangeoire caméra 880 (Noël ×7), enregistreur IA 320, tapis berbère 12 100, montre automatique 8 100, trousse de toilette homme (Noël ×7,5) ✖.
+
+**Le filon « plaisirs d'homme à la maison » (café/thé/whisky/bière) meurt en bloc** : moulin à café 12 100 · verre à whisky 3 600 (Noël ×4) · kit brassage 880. Et caméra de chasse — l'exemple qui illustre le template ECOM BOSS — enfin mesurée : 18 100 mais **SD 36 + CPC 1,02** : elle ne passe pas sa propre grille.
+
 ## Outillage — à savoir pour la suite
 
 - **TrendTrack : ~37 crédits restants sur 10 000** (9 783 consommés au 20/08, reset le 15 septembre). Les 3 requêtes du jour ont coûté 180. Le vivier spy est **fermé jusqu'au reset** — les campagnes suivantes partent des files existantes ou des SERPs.

@@ -1,5 +1,9 @@
 # File d'attente Ubersuggest — à passer au reset du quota (100 rapports/jour)
 
+> [!done] Purge du 2026-08-20 (campagne 7, après-midi) — 14 mesures, résultats au classeur c7
+> **Mesurés et tranchés** : `toilette japonaise` **18 100 ✔ (3e tête de la grappe WC japonais → 76 700)** · `wc lavant` 1 300 ✖ · `kit hygiene wc` 110 ✖ · `housse de fauteuil relax` **590** (le héros de marge n'a pas de tête SEO — l'entrée du store housses reste la housse de canapé) · `surmatelas` 33 100 mais SD 38 + CPC 1,16 ✖ · `robot lave vitre` **27 100** (l'est. 11 084 était une erreur de graphie — veille : SERP à 4 nichés mais ~36 % nets à 249 €, sous cible) · `rasoir crane` 1 600 ✖ · `mangeoire oiseaux camera` 880 ✖ · `enregistreur vocal ia` 320 ✖ · `tapis berbere` 12 100 ✖ · `pommeau de douche filtrant` 3 600 ✖ **(veille fermée)** · `parapluie tempete` 720 ✖ **(veille fermée)** · `trousse de toilette homme` V7 Noël ✖ · `montre automatique` 8 100 ✖.
+> **Fermé sans rapport** : `détecteur de fumée connecté` (veto EN 14604). **Restent en file** : liseuse (forme V7 probable), sèche-cheveux ionique, housse de canapé imperméable, sac de couchage grand froid, et le bloc exploration.
+
 > Écrite la nuit du 2026-08-18, quota épuisé à 23 h heure de Paris.
 > **Ordre volontaire** : les candidates d'abord (elles décident d'un lancement), les à-vérifier ensuite, l'exploration en dernier.
 > Rappel : `keyword_overview` (locId **2250**, language `fr`) rend en un appel volume + `search_intent` + 13 mois de saisonnalité. Un appel = un rapport.

@@ -13,7 +13,7 @@ Le WC japonais est devenu un objet de confort domestique en France, porté par t
 |---|---|---|
 | Trends 12 mois, creux lissé 4 sem. | **53,3** (min brut 36, médiane 76) | Google Trends FR, 18/08 |
 | Trends 5 ans, direction | **39 → 65 = expansion nette** | Google Trends FR, 18/08 |
-| Grappe sémantique | `abattant wc` ≈ 29 100 (creux 62,5) · `douchette wc` ≈ 9 000 (creux 48) · `wc lavant` · `toilette japonaise` | comparatif Trends contre référence `harnais chien` = 27 100 |
+| Grappe sémantique — **entièrement mesurée le 20/08** | `abattant wc` **27 100** (SD 26) · `douchette wc` **18 100** (SD 19) · `toilette japonaise` **18 100** (Transactional, SD 35, CPC 0,88) · `wc japonais` 12 100 · `wc lavant` 1 300 · `kit hygiene wc` 110 → **grappe ≈ 76 700, TROIS têtes ≥ 15 000** | Ubersuggest locId 2250, 19-20/08 |
 | Volume tête `wc japonais` | **à confirmer** (quota Ubersuggest épuisé) | file d'attente écrite |
 | Prix marché FR | 100 € (Leroy Merlin) · 109 € et 149 € (BOKU) · **199 € (Kleent, non électrique)** · 219 € (TopToilet) · 449-549 € (Kleent électrique) | bloc Shopping + fiches, 18/08 |
 | Prix d'achat | **16,39 €** (SAMODRA ultra-mince, 5 000+ vendus) · 24,39-31,99 € (double buse autonettoyante, 3 000+) · 3,69-10,29 € (douchette à main, 10 000+) | AliExpress, tri par commandes, 18/08 |
