@@ -4,6 +4,31 @@
 > Protocole tenu dans l'ordre : TrendTrack d'abord (45 boutiques FR, 3 requêtes API ciblées Pets/Family+Toys/Face & Body) → SERP + plancher détail au navigateur (20 têtes ouvertes) → Trends comparatif (réf. « harnais chien » 27 100, 5 groupes) → Ubersuggest en confirmation seulement (~7 rapports) → sourcing AliExpress des finalistes.
 > Classeur : `Recherche.xlsx`, format ECOM BOSS intact, colonnes R-Z de la c6 + **colonne AA « IMAGES SANS FEMME »** (le critère du jour).
 
+## 🏆 LE PRODUIT PARFAIT — verdict demandé par Raji le 20/08 au soir, tranché case par case
+
+> Consigne : « continue jusqu'au produit parfait ». Après 7 campagnes et ~260 têtes instruites, deux lignes cochent toute la grille. Les voici l'une contre l'autre, critère par critère — et la recommandation est tranchée.
+
+| Critère | **WC JAPONAIS** (kit bidet, entrée « abattant wc ») | **MAROQUINERIE HOMME** (pack sacoche cuir) |
+|---|---|---|
+| Volume tête / grappe | 27 100 / **76 700** (3 têtes ≥ 15 000) | **90 500 / 235 000** (4 têtes ≥ 27 000) |
+| Intention | Transactional ✔ | Transactional ✔ |
+| Difficulté SEO | 26 (têtes 19-35) | **15-17** (têtes ≤ 28) |
+| **CPC relevé** | **0,28 €** — le meilleur du système | 0,49 € |
+| **Marge nette au CPC relevé (épreuve § 5 bis)** | **60,3 % à 149 € (héros), 0,85 % de conv exigée** — PROUVÉE | ~45 % à 119 € en payant (limite basse), > 60 % en organique |
+| Courbe | annuelle, 5 ans en EXPANSION 39 → 65 | annuelle + Noël doux ×1,5 |
+| SERP | ouverte, n°1 = niché Shopify (BOKU) | ouverte, pure-players prouvés (la-sacoche-officielle, paulmarius) |
+| Plancher détail FR | 39,90-49,50 € la fonction — le pack défend 89-149 | cuir 60-125 €, non écrasé |
+| Sourcing (critères formation) | SAMODRA 16,39 € · **5 000+ ventes** · coef ×4,2-6,2 | cuir véritable 9,69 € · **5 000+ ventes · 4.9** · coef ×7 |
+| Best-seller concurrent | ✔ BOKU vend LE même kit en héros (149 k visites/mois) | ✔ Corval Wallet héros de maisoncorval (60 k visites) |
+| Poids / normes | ~1 kg · **zéro norme** (NON électrique) | ~500 g · zéro norme |
+| Images sans femme | ✔✔ produit/SDB uniquement | ✔✔ produit + porté sans visage |
+| Émotion (charge /3) | **3/3** — hémorroïdes, post-partum, tabou | 2/3 — statut, pas douleur |
+| Récurrence | ✔ filtres + consommables + garantie vendue (modèle BOKU) | faible (accessoires) |
+| Ce qui reste avant commande test | délai fiche + badge Choice (2 min à la main) | idem + taux de retour mode à sonder |
+
+**RECOMMANDATION TRANCHÉE : le produit parfait est le KIT WC JAPONAIS.** C'est la seule ligne du système qui gagne l'épreuve reine (marge NETTE au CPC réellement relevé : 60,3 %, quand tout le reste plafonne à 45-50 %), avec l'émotion maximale, la récurrence intégrée, et un concurrent qui a déjà tracé le plan du store (teardown BOKU complet en fiche c6). La grappe a encore grossi aujourd'hui (toilette japonaise 18 100 → 76 700 au total). **La maroquinerie homme est le n°2 immédiat** — le plus gros volume sous la SD la plus basse jamais mesurée ici, parfait pour un DEUXIÈME store ou en pivot si le WC révèle un blocage à la commande test.
+**Prochaine action physique (5 minutes, à la main sur l'app AliExpress)** : ouvrir les 2 fiches héros — SAMODRA `item/…` (fiche c6) et sacoche cuir `item/1005008797125230` — vérifier badge Choice + délai ≤ 30 j, puis GO commande test sur le WC japonais.
+
 ## ÉTAT À 18 H — ce qui attend l'arbitrage de Raji
 
 > Cette section prime sur tout ce qui suit. **74 lignes au classeur** (32 têtes émotionnelles du matin + 42 de l'après-midi en boucle continue : files c6/c4 soldées, filon « sans femmes + marge », spy top-scaling).

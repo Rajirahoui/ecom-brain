@@ -19,6 +19,7 @@ tags: [ecom, playbook]
 ────────────────────────────────────────────────────────────────────────────
 0 anti-doublon          → niche pas déjà en usine      [04 NICHE]
 1 intake + validation   → GO/NO-GO + Niches/<niche>/   [04 NICHE]  grille par canal : Meta ≠ Google
+1b teardown concurrents → patterns marché + brief carousels [03 TECHNIQUE] Teardown concurrents (recette)
 2a marque               → BRIEF § 0 (une marque/niche) [02 CRÉATION] marque
 2b persona (RACINE)     → BRIEF § 1-3, 5-8 rempli      [02 CRÉATION] persona
 3 offre                 → section offre du BRIEF       [02 CRÉATION] offres
@@ -47,6 +48,11 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 - Noter la ligne dans le DASHBOARD (statut : `brief`).
 - Interroger le wiki : « qu'est-ce qu'on sait déjà sur cette niche / ce persona / ces concurrents ? » (`query`). Tout acquis antérieur = avance gratuite.
 - **Sortie :** dossier niche créé, connaissances existantes chargées.
+
+## Étape 1b — Teardown concurrents (FR + international)
+
+- Recette complète : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Teardown concurrents (recette)` — une passe, cinq blocs : 10 concurrents FR (5 SERP + 5 TrendTrack), funnel A→Z (home → fiche → panier → checkout, bundles, upsells), créas pub (Meta Ad Library + Google Ads Transparency, carousels slide par slide), benchmark international US/UK/DE/IT/ES (VPN, top 3/pays, test des 10 % de trafic FR), agrégation ≥6/10 = standard marché.
+- **Sortie :** `Niches/<niche>/teardown/` (`Patterns marché.md`, `Brief carousels.md`, screenshots) + notes wiki. Consommée par l'offre (étape 3), le blueprint (étape 4) et les ads (étape 9).
 
 ## Étape 2 — Marque + Persona → BRIEF NICHE (la racine)
 

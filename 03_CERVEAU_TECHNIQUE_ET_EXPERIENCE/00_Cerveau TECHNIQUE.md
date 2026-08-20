@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau TECHNIQUE & EXPÉRIENCE — la boutique elle-même
 cerveau: TECHNIQUE
-updated: 2026-08-08
+updated: 2026-08-20
 tags: [shopify, build, performance, ux]
 aliases:
   - TECHNIQUE
@@ -34,6 +34,7 @@ Position dans le pipeline :
 
 | Étape | Rôle de ce cerveau | Fichier moteur |
 |---|---|---|
+| **1b — Teardown concurrents** | capturer funnel A→Z, créas/carousels et benchmark international des concurrents ; produire patterns marché + brief carousels | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Teardown concurrents (recette)]] |
 | **4 — Blueprint design** | traduire le BRIEF en plan de pages, sections ordonnées, tokens figés, budget perf | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] |
 | **6 — Build Shopify** | exécuter le plan via MCP Shopify : produits, collections, pages, menus, thème, réglages commerce | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] |
 | Transverse | politique d'applications, performance et mobile | fichiers §3 |
@@ -66,6 +67,8 @@ Ce cerveau **n'écrit pas la copy, ne fixe pas les prix, ne choisit pas la niche
 
 | Fichier | Type | Contenu | Quand l'ouvrir |
 |---|---|---|---|
+| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Teardown concurrents (recette)]] | méthode | teardown 10 concurrents FR (funnel A→Z, bundles, upsells) + créas/carousels (Ad Library, Transparency) + benchmark US/UK/DE/IT/ES avec test des 10 % de trafic FR | étape 1b, dès le GO d'intake |
+| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Grille teardown (gabarit)]] | gabarit | grille de capture par concurrent : identité, funnel B1-B6, décomposition carousel slide par slide, langage marketing international | pendant le teardown, une copie par concurrent |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design]] | méthode | BRIEF → blueprint : architecture des pages, ordre CRO de la page produit, consignes images, mapping thème | étape 4, dès que le BRIEF et l'offre sont validés |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] | gabarit | le réceptacle à remplir, une ligne par section avec `brief_applique:` | à la première ligne du blueprint |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] | méthode | système de tokens 3 couches, dérivation palette 60-30-10, typo, spacing, mapping color schemes | pendant le blueprint, avant tout choix de couleur |

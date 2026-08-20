@@ -17,6 +17,8 @@ tags: [ecom, dashboard]
 ## ⏭️ Prochaine action
 
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
+> **→ VERDICT « PRODUIT PARFAIT » RENDU LE 20/08 AU SOIR (demandé par Raji) : le KIT WC JAPONAIS gagne l'épreuve reine — 60,3 % nets au CPC relevé (0,28 €), émotion 3/3, récurrence, grappe portée à 76 700 (3 têtes ≥ 15 000), zéro norme. N°2 immédiat : maroquinerie homme (grappe 235 000, SD 15-17, ×7). Tableau comparatif case par case : Synthèse c7 § 🏆. Reste 5 min à la main avant commande test : badge Choice + délai sur les 2 fiches héros.**
+> L'arbitrage complet du Top 5 c6 reste en dessous :
 > **→ ARBITRER LE TOP 5 DE LA CAMPAGNE 6** (`Recherches/2026-08-18 — Campagne 6 (grand balayage plancher détail)/`, **86 lignes instruites**, volumes figés au relevé Ubersuggest du 19/08) :
 > 1. **Harnais anti-traction chien** (campagne 4, note 9) — 27 100 Transactional, SD 19, achat 6,59 € → 49,90 € = **×7,6**, creux Trends 55, 0,3 kg, aucune réserve. La ligne la plus propre du système.
 > 2. **WC japonais — entrer par « abattant wc »** (note 8,5) — la tête n'est PAS « wc japonais » (12 100, sous plancher) mais **abattant wc 27 100 (SD 26)** + douchette wc 18 100 (SD 19), grappe 58 600. Achat 16,39 € → 89 € = **×5,4**, panier natif > 100 € par le pack, émotion 3/3. BOKU : 149 k visites/mois, n°1 organique, ~400 ads Google, récurrence filtres + garantie vendue.
