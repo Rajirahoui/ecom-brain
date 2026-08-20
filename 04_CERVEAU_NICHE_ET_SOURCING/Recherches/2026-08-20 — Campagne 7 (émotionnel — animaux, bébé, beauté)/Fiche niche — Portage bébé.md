@@ -35,6 +35,10 @@ Prix relevés : Hautstore (Amazon) 9,99-16,99 · Infantino 4-en-1 57,89 · Momco
 **Offre middle ticket** : pack « premiers mois » **149-179 €** = porte-bébé 4-en-1 + écharpe sling + bavoir/cale-nuque (~28 € d'achat total) → **×5,3-6,4 brut**. Marge nette à la grille c6 (pack 179, CPC 0,69, conv 2 %) : CAC ~34,5 € → **≈ 48-52 % nets avant imprévus** — dans la cible 45-65 %. À 149 € il faut 2,3 % de conversion pour la même nette.
 Poids colis 0,7-1 kg ✔. Délais : **à relever** sur fiches `/item/` (anti-bot — ouvrir à la main).
 
+## La preuve vivante (TrendTrack top-scaling FR, relevée le 20/08 à 14 h)
+
+**bamboraco.com** — Shopify anglophone à **marché principal FRANCE**, dans le top-scaling du jour : **105 K visites/mois, 310 ads Meta, 7 produits**, « we design carriers that work with you through parenthood ». Un DTC porte-bébé qui scale sur la France par l'interruption pendant que la recherche pèse 33 100/mois — le marché est chaud par les deux canaux. Son marketing : garantie 90 jours remboursé, social proof « 150 000+ happy customers » (à vérifier avant d'en copier la forme — notre gate interdit les chiffres invérifiables).
+
 ## ⚠ Réserve 1 — EN 13209-2 (celle qui peut tuer la niche)
 
 Le porte-bébé souple relève de l'EN 13209-2:2015 (exigences mécaniques + avertissements). Pas de marquage CE obligatoire type DM, mais **responsabilité produit pleine sur un article qui porte un nourrisson en hauteur** — le précédent système est le lit parapluie (EN 716, rejeté c6) et le tire-lait (dossier CE, réserve bloquante c6). Condition d'entrée : fournisseur AliExpress capable de produire un **rapport de test EN 13209-2** (ou passer par un agent qui le vérifie — voir `Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique`). Sans papier, on ne lance pas.

@@ -46,6 +46,11 @@ Quatre têtes ≥ 27 000 sous SD 30, toutes Transactional. Base annuelle solide 
 - Épreuve de marge (grille c6) : pack 119 € TTC → HT ~99,2 · achat 18 · port ~8 · CAC 24,5 (CPC 0,49 ÷ 2 %) · PSP ~3,5 → **≈ 45 % nets** en payant, limite basse de la cible — et la niche est d'abord **organique** : SD 15-17 sur 151 000, le premier euro SEO est atteignable en mois, pas en années.
 - Poids ~500 g. Zéro norme, zéro DM, zéro certification.
 
+## La preuve vivante (TrendTrack top-scaling FR, relevée le 20/08 à 14 h)
+
+**maisoncorval.com** — Shopify français de **10 mois**, **60 337 visites/mois, 246 ads Meta**, catégorie Luggage & Accessories, repéré dans le top-scaling AVANT de savoir ce qu'il vendait. Catalogue : **Corval Wallet 2.0 à 59 €** (slim wallet, prix barré 85) · Carte Tracker 29 € · Ceinture 49,90 € · Porte-clés 25 € · Chargeur induction 15 €. C'est le modèle Ridge français, exactement le store que la grappe keyword décrit — et il scale. Coût de son pack (wallet + tracker + ceinture ≈ 137 €) à l'achat : ~20-25 € → **×5,5-6,8**.
+⚠ Il vit sur la fausse remise permanente (« -30 % offre d'été », barrés systématiques) — interdite par notre gate ; notre version se défendra par le cuir véritable et le pack, pas par le barré.
+
 ## Halal / images — l'alignement du critère
 
 Produit seul (flat-lay cuir) + porté cadré épaule-taille **sans visage** : c'est déjà le standard photo du secteur. Aucune femme nulle part. C'est la ligne la plus propre du système sur ce critère.
