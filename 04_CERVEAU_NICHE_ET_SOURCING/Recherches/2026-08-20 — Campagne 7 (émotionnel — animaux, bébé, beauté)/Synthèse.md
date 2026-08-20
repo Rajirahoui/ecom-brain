@@ -4,6 +4,20 @@
 > Protocole tenu dans l'ordre : TrendTrack d'abord (45 boutiques FR, 3 requêtes API ciblées Pets/Family+Toys/Face & Body) → SERP + plancher détail au navigateur (20 têtes ouvertes) → Trends comparatif (réf. « harnais chien » 27 100, 5 groupes) → Ubersuggest en confirmation seulement (~7 rapports) → sourcing AliExpress des finalistes.
 > Classeur : `Recherche.xlsx`, format ECOM BOSS intact, colonnes R-Z de la c6 + **colonne AA « IMAGES SANS FEMME »** (le critère du jour).
 
+## ÉTAT À 18 H — ce qui attend l'arbitrage de Raji
+
+> Cette section prime sur tout ce qui suit. **74 lignes au classeur** (32 têtes émotionnelles du matin + 42 de l'après-midi en boucle continue : files c6/c4 soldées, filon « sans femmes + marge », spy top-scaling).
+
+**Deux candidates sans réserve d'images, dans l'ordre :**
+1. **MAROQUINERIE HOMME** (note 8) — grappe **235 000/mois** (sacoche 90 500 SD 17 · portefeuille 60 500 SD 15 · ceinture 33 100 · porte-carte 27 100), CPC 0,49, cuir véritable 9,69 € → 69 € (**×7**), preuve vivante **maisoncorval.com** (60 K visites à 10 mois d'âge). Et posé à côté du **mocassin (74 000, SD 24, CPC 0,72 — réserve c4 complétée)**, l'univers « homme soigné » cumule **~309 000 recherches/mois sous SD 28** : le plus gros territoire chiffré du système. → `Fiche niche — Maroquinerie homme.md`
+2. **PORTAGE BÉBÉ** (note 7,5) — 33 100 SD 31, grappe 57 000, pack ×5,3, preuve vivante **bamboraco.com** (105 K visites, FR main). DEUX réserves : rapport EN 13209-2 exigé du fournisseur + images sans parent. → `Fiche niche — Portage bébé.md`
+
+**Deux réserves-images que toi seul peux trancher :** **abaya** (33 100, SD 16, nichés purs, flat-lay = norme du marché — la contrainte du gate y coûte le moins) · **faux ongles** (33 100, SD 33, ×5-8 — marché de mains de femmes, la contrainte y coûte le plus).
+
+**Renfort majeur d'une candidate existante** : la grappe **WC japonais passe à ~76 700** avec une 3e tête ≥ 15 000 (`toilette japonaise` 18 100 mesurée).
+
+**Et le grand ménage est fait** : files c6 et c4 soldées (surmatelas, robot lave-vitres, caméra de chasse — l'exemple du template ne passe pas sa propre grille —, jumelles, gourde, diffuseur, valet de chambre, gants de boxe, intercom moto, four à pizza ×1,8…), vetos sécurité posés sans dépenser un rapport (détecteur de fumée, casque vélo, tour de lit). **Crédits TrendTrack : ~37 restants jusqu'au 15/09** — le spy passe par l'UI. Quota Ubersuggest restant ce soir : ~55 rapports.
+
 ## Ce que la journée a produit, en une ligne
 
 **32 têtes neuves instruites. Une candidate à deux réserves (portage bébé), une réserve-images que Raji doit trancher (faux ongles), un reroute Meta documenté (portrait animal), 25 rejets avec la donnée qui tue, 3 non-ouverts par précédent.** Le taux de survie reste ~5 % — conforme aux campagnes 4-6.
