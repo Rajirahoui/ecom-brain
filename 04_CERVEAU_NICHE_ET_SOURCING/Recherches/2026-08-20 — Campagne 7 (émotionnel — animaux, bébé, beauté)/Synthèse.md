@@ -1,0 +1,63 @@
+# Campagne 7 — viviers émotionnels (animaux, bébé/enfants, beauté) · Synthèse
+
+> Ouverte le 2026-08-20 sur deux consignes de Raji : **« des niches un peu plus émotionnelles — animaux, enfants, bébé, skincare — reprends-en 30 »**, puis en cours de route : **« des produits où il n'y a pas besoin d'afficher les femmes, et où il y a une assez bonne marge — tu verras ça en regardant les SERPs »**.
+> Protocole tenu dans l'ordre : TrendTrack d'abord (45 boutiques FR, 3 requêtes API ciblées Pets/Family+Toys/Face & Body) → SERP + plancher détail au navigateur (20 têtes ouvertes) → Trends comparatif (réf. « harnais chien » 27 100, 5 groupes) → Ubersuggest en confirmation seulement (~7 rapports) → sourcing AliExpress des finalistes.
+> Classeur : `Recherche.xlsx`, format ECOM BOSS intact, colonnes R-Z de la c6 + **colonne AA « IMAGES SANS FEMME »** (le critère du jour).
+
+## Ce que la journée a produit, en une ligne
+
+**32 têtes neuves instruites. Une candidate à deux réserves (portage bébé), une réserve-images que Raji doit trancher (faux ongles), un reroute Meta documenté (portrait animal), 25 rejets avec la donnée qui tue, 3 non-ouverts par précédent.** Le taux de survie reste ~5 % — conforme aux campagnes 4-6.
+
+## Le verdict qui compte : l'émotionnel ne sauve pas du volume
+
+La consigne « émotionnel » a été prise au pied de la lettre : chien anxieux, deuil de l'animal, sommeil du bébé, propreté avant la maternelle, réveils dans le noir. Résultat brutal : **l'émotion était partout, le volume presque nulle part.** Sur 20 têtes ouvertes à la SERP, 13 meurent au plancher V1 (< 15 000) — et les marchés émotionnels qui se vendent réellement (portrait d'animal, peluche apaisante, culotte d'apprentissage, étiquettes prénom, siège auto chien) se vendent **par interruption Meta**, pas par la recherche. Les boutiques du vivier TrendTrack le confirmaient d'avance : thekiddospace 5,6 M visites avec 74 ads, cocondange 24 k avec 0 SEO, wauzy/heybalu en pub permanente. **Le vivier spy dit « ça se vend » ; il ne dit jamais « ça se cherche ». C'est la leçon réutilisable de la campagne.**
+
+## La candidate : PORTAGE BÉBÉ (porte-bébé ergonomique) — note 7,5, deux réserves
+
+Les chiffres passent tout :
+- **33 100/mois** (Ubersuggest 20/08, graphie `porte bebe` — les graphies accentuées rendent 0), **Transactional**, **SD 31** (< butée 35), **CPC 0,69 €**.
+- **Courbe la plus plate du balayage** : mensuel 27 100-40 500, Trends creux normalisé ~70.
+- **Grappe silo (G5 ✔) ≈ 57 000** : physio 6 600 + physiologiques 5 400 + hanches 4 400 + écharpe 3 600 + naissance 1 900 + ergonomique 1 300 + dorsale 720…
+- **Économie** : 4-en-1 à 17,19 € (2 000+ vendus) · écharpe sling 8,89 € (10 000+) · hipseat 9,49 € · clone Omni 360 à 36,39 €. Pack « premiers mois » à 149 € pour ~28 € d'achat = **×5,3 brut**. Poids 0,7-1 kg.
+- **SERP ouverte** : BabyBjörn + bebe9 + nichés portage (neobulle, naturiou, love-and-carry, lespetitsbaroudeurs) — personne ne verrouille l'organique.
+- **CPC vs panier** (règle § 5 bis) : 0,69 € = la bande 179 € — le pack doit viser 170 €+ ou tenir ≥ 2 % de conversion à 149 €.
+
+**Réserve 1 — sécurité (la vraie)** : EN 13209-2. Même famille de mur que le lit parapluie (EN 716, rejeté en c6). Un porte-bébé qui lâche, c'est un nourrisson au sol : il faut un fournisseur avec rapport de test/dossier de conformité, sinon la niche tombe. À instruire comme le dossier CE du tire-lait.
+**Réserve 2 — images** : le portage se montre porté. Produit-seul + schémas techniques (modèle BOKU) possibles, mais la SERP entière montre des parents. CRO handicapé, pas interdit.
+**Réserve annexe** : Momcozy (l'usine chinoise) vend déjà en direct (5 400 recherches de marque, 55,99 € sur Amazon) — motif Huepar au stade « présent mais pas dominant ».
+
+Dossier complet : `Fiche niche — Portage bébé.md`.
+
+## La réserve-images : FAUX ONGLES PRESS-ON — la meilleure économie, le pire alignement halal
+
+33 100/mois Transactional, SD 33, CPC 0,54 €, mensuel plat, **×5-8 par set** (capsules 1,17-2,99 € à 10 000-50 000 vendus contre 13-23 € chez les nichés FR), récurrence naturelle (un set = 2-3 semaines), poids ~zéro. Deux boutiques du vivier TrendTrack vivent dessus : **ongles-lab.fr 97 758 visites/201 ads, glaamnails.com 81 008/303 ads** — et la SERP organique est à eux (pressonnails.fr n°1, H&M seul plancher enseigne à 6,99 €).
+
+**Mais c'est le contre-exemple exact du critère posé à midi** : tout le marché se vend sur des mains de femmes manucurées. Flat-lay produit-seul = pari CRO jamais prouvé sur ce marché. La ligne entre au classeur avec la réserve en gras — **c'est Raji qui tranche**, pas la campagne.
+
+## Le reroute Meta : PORTRAIT ANIMAL PERSONNALISÉ
+
+SERP **100 % nichés, zéro enseigne** (monoeuvre, royalesse, aniportrait, patoun, animojo, petprinted), prix 33-122 €, marge print ~×10, charge émotionnelle maximale (deuil, amour du chien), **animal seul à l'image = halal parfait**. Et : **Google Trends rend zéro sur la formulation** — la demande ne se formule pas en tête de recherche. Deux boutiques du vivier le prouvent par l'autre canal (wauzy 139 ads, heybalu 101 ads). Même motif que le rasoir de sûreté (c6) : la niche n'est pas mauvaise, elle n'est pas *à nous* tant que le canal est Google. Consignée pour la grille Meta du cerveau 05.
+
+## Les rejets qui apprennent quelque chose
+
+| Tête | La donnée qui tue | Le précédent qu'elle confirme |
+|---|---|---|
+| Collier chien | **12 100 réels** (Trends comparatif disait ~50 000 — écart ×4 !) + CPC 0,81 € | Ubersuggest fait foi ; le comparatif Trends sur-estime quand la référence est dans un creux saisonnier (harnais en août) |
+| Veilleuse bébé | ~11 270 — le « 0 mesuré » de la c3 était un artefact de graphie | les graphies à accent rendent 0 chez Ubersuggest ; un niché pur (madouceveilleuse) vit pourtant en n°2 organique — à re-trancher au prochain quota |
+| Berceau cododo | marques + EN 1130 + volume | triple mur lit parapluie, à l'identique |
+| Matelas à langer / lange / cape de bain | Babylo 9,99 · Kiabi 12,80 · lot de langes 9,50 | le textile bébé d'entrée de gamme appartient aux enseignes — 3e, 4e et 5e confirmations (gigoteuse, drap-housse) |
+| IPL / brosse lissante | Philips, Braun, ghd, Calor + images femmes | l'électro-beauté est un marché de marques, doublement fermé par le gate |
+| Piscine à balles | KiddyMoon/MeowBaby, usines EU en direct 25-189 € | motif Songmics |
+| Étiquettes prénom | ~640 recherches — et thekiddospace fait 5,6 M visites | le spy dit « ça se vend », jamais « ça se cherche » |
+| Tapis d'éveil | 22 200 mais champ **Informational** | cas genouillère : SERP pourtant marchande (mezameparis n°2, SD 18, CPC 0,37) — rouvrable si Raji applique la règle SERP de c5 |
+
+## Réponse à la consigne « sans femmes + bonne marge »
+
+La colonne AA du classeur note chaque tête. Le constat honnête : **les niches parfaitement alignées (animal seul, objet seul) n'ont pas le volume Google** — portrait animal, jouet chien, peluche battement de cœur vivent sur Meta. Ce qui reste d'aligné ET de vivant dans le système à ce jour : **WC japonais (candidate c6, produit seul), luminaire (c6, objet seul), babyphone (c6, produit seul), détecteur de métaux / four à pizza (c6, restés en file), portage bébé (c7, à réserves)**. Le filon « santé/style homme » (mocassin c4, rasoir crâne en file c6) est l'autre direction naturelle de ce critère — c'est là que je chercherais la campagne 8.
+
+## Outillage — à savoir pour la suite
+
+- **TrendTrack : ~37 crédits restants sur 10 000** (9 783 consommés au 20/08, reset le 15 septembre). Les 3 requêtes du jour ont coûté 180. Le vivier spy est **fermé jusqu'au reset** — les campagnes suivantes partent des files existantes ou des SERPs.
+- Google a grillé le `fetch()` same-origin sur la SERP au 5e appel — mais la **navigation réelle passe** : une tête = une navigation + un parse sur place, ~15 s/tête, zéro captcha sur 20 têtes.
+- Trends comparatif : la normalisation se fait sur l'échantillon du groupe — quand la référence est dans son creux saisonnier (harnais chien en août), tout le groupe est **sur-estimé** (collier chien ×4). Le comparatif reste un pré-filtre : il tue bien, il ne valide jamais.
+- Ubersuggest : ~7 rapports dépensés, ~93 restants ce soir. Les graphies accentuées/traits d'union rendent 0 (`porte bébé`, `porte-bébé` → 0 ; `porte bebe` → 33 100).
