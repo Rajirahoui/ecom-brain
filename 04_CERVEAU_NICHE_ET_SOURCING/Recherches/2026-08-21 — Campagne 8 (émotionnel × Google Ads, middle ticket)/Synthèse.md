@@ -1,5 +1,13 @@
 # Campagne 8 — émotionnel × Google Ads × middle ticket · Synthèse
 
+> [!important] Validation au compteur d'ads (critère ajouté par Raji le 21/08) — et fin de la boucle de génération
+> **Le critère « les concurrents diffusent beaucoup d'ads = ils chiffrent » est vérifié sur les trois têtes du système** (adstransparency, région FR, 21/08) :
+> - WC japonais : **BOKU ~400 annonces Google** (relevé c6) ✔
+> - Arbre à chat : **griffedamour.com ~200 annonces** — le n°1 organique paie AUSSI la requête ✔
+> - Coffre-fort : **1001coffres.com 93 annonces** (annonceur M4 Sécurité validé) ✔
+>
+> Et la boucle de génération est allée au bout : **les 6 dernières têtes rendent 6 morts** (terrarium — CPC 0,22, le moins cher du vault, tué au sourcing verre/volume · cage chien · siège massant · borne arcade · enclos chat · table d'inversion). Après ~270 têtes en 8 campagnes, « THE top » n'est plus à chercher, il est trouvé et validé sur tous les critères posés : **le KIT WC JAPONAIS**, avec l'arbre à chat XXL (84 €/cmd) et le coffre-fort (71 €/cmd) derrière. Le travail qui rapporte maintenant : la commande test du n°1 et le port du n°2 — pas une 300e tête.
+
 > Ouverte le 2026-08-21 sur trois consignes de Raji : finir le sourcing des rangs 8-9 du top 10 · chercher de l'émotionnel viable en Google Ads · **panier 100-300 € obligatoire, jugé en € NETS PAR COMMANDE** (« même si le pourcentage est plus bas »). Colonne AB ajoutée au classeur pour ce critère. Critères sourcing formation appliqués partout (commandes min · évals · Choice · best-seller concurrent).
 
 ## Ce que la campagne a produit
