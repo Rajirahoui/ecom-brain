@@ -1,6 +1,8 @@
 # Fiche niche — Maroquinerie homme (sacoche + portefeuille)
 
-> Campagne 7, après-midi du 2026-08-20. Trouvée en cherchant le critère posé par Raji à midi : **produits sans femme à l'image + bonne marge, lisible à la SERP**. Note **8**.
+> [!warning] RÉTROGRADÉE le 2026-08-21 — objection de Raji, vérifiée et confirmée : **la SERP de la tête est une page de MARQUES** (Le Tanneur, Lacoste, Zalando, Calvin Klein, Galeries Lafayette, GQ — zéro Shopify niché), et les pure-players cités ne vivent que sur une variante à 2 900/mois. Maison Corval, la preuve vivante, scale par **246 ads Meta**, pas par la recherche. Précédent étagère murale : « le volume ne décide de rien, c'est qui tient la page. » Note ramenée de 8 à **6** · statut **Rejeté canal Google — reroute Meta** (grille cerveau 05 si le canal s'ouvre un jour). L'économie (×7, grappe 235 000, zéro norme, images sans femme) reste vraie — c'est le canal qui était faux. Leçon consignée : une SD Ubersuggest basse ne mesure pas l'autorité des marques qui occupent réellement la page.
+
+> Campagne 7, après-midi du 2026-08-20. Trouvée en cherchant le critère posé par Raji à midi : **produits sans femme à l'image + bonne marge, lisible à la SERP**.
 
 ## Les chiffres (relevés le 20/08)
 

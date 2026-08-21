@@ -17,7 +17,7 @@ tags: [ecom, dashboard]
 ## ⏭️ Prochaine action
 
 > [!todo] Une seule ligne, toujours à jour — la première chose à faire en ouvrant une session
-> **→ VERDICT « PRODUIT PARFAIT » RENDU LE 20/08 AU SOIR (demandé par Raji) : le KIT WC JAPONAIS gagne l'épreuve reine — 60,3 % nets au CPC relevé (0,28 €), émotion 3/3, récurrence, grappe portée à 76 700 (3 têtes ≥ 15 000), zéro norme. N°2 immédiat : maroquinerie homme (grappe 235 000, SD 15-17, ×7). Tableau comparatif case par case : Synthèse c7 § 🏆. Reste 5 min à la main avant commande test : badge Choice + délai sur les 2 fiches héros.**
+> **→ VERDICT « PRODUIT PARFAIT » RENDU LE 20/08, CONFIRMÉ SANS RIVAL LE 21/08 : le KIT WC JAPONAIS** — 60,3 % nets au CPC relevé (0,28 €), émotion 3/3, récurrence, grappe 76 700 (3 têtes ≥ 15 000), zéro norme, et le n°1 de sa SERP est un spécialiste Shopify (BOKU) — la forme de toutes les survivantes. La maroquinerie homme a été **rétrogradée le 21/08 sur objection de Raji** (SERP de marques, zéro niché — précédent étagère murale) : rejet canal Google, reroute Meta. Tableau case par case : Synthèse c7 § 🏆. **Reste 5 min à la main avant commande test : badge Choice + délai sur la fiche héros SAMODRA.**
 > L'arbitrage complet du Top 5 c6 reste en dessous :
 > **→ ARBITRER LE TOP 5 DE LA CAMPAGNE 6** (`Recherches/2026-08-18 — Campagne 6 (grand balayage plancher détail)/`, **86 lignes instruites**, volumes figés au relevé Ubersuggest du 19/08) :
 > 1. **Harnais anti-traction chien** (campagne 4, note 9) — 27 100 Transactional, SD 19, achat 6,59 € → 49,90 € = **×7,6**, creux Trends 55, 0,3 kg, aucune réserve. La ligne la plus propre du système.
@@ -31,7 +31,7 @@ tags: [ecom, dashboard]
 > **Écartées au relevé de volume** : pressothérapie (22 200 mais **Informational** → Meta) · peinture par numéros (27 100 **Informational** → la campagne 5 n'a plus de candidate) · étagère murale (90 500, SD 25, mais SERP d'enseignes) · genouillère (**Informational**, à arbitrer : la SERP montrait deux nichés marchands).
 > **Le compte de 30 n'est pas atteint** : 5 candidates au Top 5 + 3 en réserve (arbre à chat, mocassin homme, oreiller ergonomique). Taux de survie mesuré ≈ 6 %. Leviers proposés dans la synthèse.
 > **S'ajoute depuis le 20/08 (campagne 7 — matin émotionnel, après-midi en boucle jusqu'à 18 h)** :
-> **6. MAROQUINERIE HOMME** (note 8, la trouvaille du critère « sans femmes + marge ») — grappe **235 000/mois sous SD 28** (sacoche 90 500 SD 17 · portefeuille 60 500 SD 15 · ceinture 33 100 · porte-carte 27 100), CPC 0,49, cuir véritable 9,69 € → 69 € = ×7, preuve vivante maisoncorval.com (60 K visites à 10 mois). Avec le **mocassin complété (74 000, SD 24, CPC 0,72)**, l'univers « homme soigné » cumule ~309 000 recherches/mois.
+> ~~6. MAROQUINERIE HOMME (note 8)~~ — **rétrogradée le 21/08** : SERP de la tête 100 % marques (Le Tanneur, Lacoste, Zalando, CK), zéro Shopify niché — précédent étagère murale. Rejet canal Google, **reroute Meta** (l'économie ×7 et la grappe 235 000 restent vraies ; Maison Corval le prouve… par 246 ads Meta). Le mocassin (74 000, SD 24) reste en réserve c4, seul.
 > **7. Portage bébé** (note 7,5) — 33 100 SD 31, grappe 57 000, pack ×5,3, preuve bamboraco.com (105 K, FR main) — réserves : EN 13209-2 + images sans parent.
 > **Réserves-images à trancher par Raji** : **abaya** (33 100, SD 16, nichés purs, flat-lay = norme du marché) · faux ongles (33 100, SD 33, ×5-8, mains de femmes partout).
 > **Renfort candidate n°2** : grappe WC japonais → **~76 700** (toilette japonaise 18 100 mesurée, 3 têtes ≥ 15 000).
