@@ -77,7 +77,7 @@ Douze boutiques françaises vendent la même chose que BOKU, et **aucune ne dép
 | KOLLAYKO | 54,90-69,90 € | < 1 000 |
 | plusdebouteille.fr | 44,90 € | < 1 000 |
 | **BOKU** | **89 €** | **149 000** |
-| TUSHY (US) | 129-149 €, 183 ads | 383 000 |
+| TUSHY (US) | 129-149 €, 187 Meta + ~300 Google ads | 383 796 | **teardown complet du 21/08 : `Teardown US — TUSHY et le marché bidet attachment.md`** (argument-roi 471 $/an, quiz, comparateur, structure) |
 
 **Ce que ça dit, dans les deux sens.** L'entrée est facile — une dizaine de boutiques l'ont franchie. Et elle ne suffit pas : toutes sont invisibles, une seule a pris le marché. La différence ne se joue pas sur le produit (tout le monde source le même bidet à 16 €) mais sur ce que BOKU a construit autour : la **pose** (robinet, cales, adaptateurs), le **pack** (kit + tabouret, duo), la **récurrence** (filtres, lingettes) et la **garantie vendue**. C'est reproductible, et c'est le seul travail qui compte ici.
 
