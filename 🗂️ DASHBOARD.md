@@ -36,6 +36,7 @@ tags: [ecom, dashboard]
 > **Réserves-images à trancher par Raji** : **abaya** (33 100, SD 16, nichés purs, flat-lay = norme du marché) · faux ongles (33 100, SD 33, ×5-8, mains de femmes partout).
 > **Renfort candidate n°2** : grappe WC japonais → **~76 700** (toilette japonaise 18 100 mesurée, 3 têtes ≥ 15 000).
 > Files c6 + c4 **soldées** (74 lignes au classeur c7). Détail : `Recherches/2026-08-20 — Campagne 7 (émotionnel — animaux, bébé, beauté)/`.
+> **Campagne 8 (21/08 — émotionnel × Google Ads × middle ticket, jugé en € NETS/COMMANDE)** : **ARBRE À CHAT XXL entre n°2 du top (note 8, ≈ 84 €/cmd à 40 %, spécialiste griffedamour n°1 de SERP, sourcing 4.9/1 000-4 000+ ventes — CONDITION : figer le port du colis 15-20 kg)** · coffre-fort n°6 (≈ 71 €/cmd à 34 %, courbe la plus plate du vault, 1001coffres n°2 de SERP — réserves port + no-name vs Yale) · détecteur de métaux et boîte aux lettres MORTS au sourcing (×1,7 · 42-308 ventes) · univers funéraire fermé (plaque CPC 2,02) · alarme maison = record CPC du vault (16,11 €). Détail : `Recherches/2026-08-21 — Campagne 8 (émotionnel × Google Ads, middle ticket)/`.
 
 > [!question]- Ce que Raji doit encore fournir
 > - Les **4 chiffres de `00_CERVEAU_MERE/03_Strategie_Generale`** : trésorerie engageable, plafond de test par niche, heures/semaine, marge brute minimale. Bloquant pour l'étage 4 de la grille.
