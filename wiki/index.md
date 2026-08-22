@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-17
+updated: 2026-08-22
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,17 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+**Formation EcomBoss** (Skool de Yann, Google Shopping-first ; 20 leçons sélectionnées sur 172 dans `raw/ecom-boss-skool/`, tranche module 4 ingérée le 2026-08-22). Comble le trou GMC du vault : levée de suspensions, timeline anti-ban, Consent Mode V2, check-up pré-GMC. Trois arbitrages Raji tranchés le 2026-08-22 : Forcing gardé en secours, bouton Refuser gardé, « petit peu faux » rejeté.
+
+- [[wiki/sources/2026-08-20-ecom-boss-module-04-g-suspension-gmc-misrepresentation|EcomBoss M4.G — Misrepresentation : la trame de levée]] — to-do complète, options post-échec (recréation 48 h / prestataire 2 sur 3), ⛔ une claim rejetée par le gate.
+- [[wiki/sources/2026-08-16-ecom-boss-module-04-k-suspension-gmc-misrepresentation|EcomBoss M4.K — Misrepresentation : ce que Google surveille]] — le motif sanctionne aussi l'absence et l'incohérence, pas que le mensonge ; causes fréquentes.
+- [[wiki/sources/2026-08-20-ecom-boss-module-04-h-suspension-gmc-website-needs-improvement|EcomBoss M4.H — Website Needs Improvement]] — motif plus rare, support Google joignable, checklist ; « zéro avis plutôt qu'importés » (2e formation convergente).
+- [[wiki/sources/2026-08-20-ecom-boss-module-04-d-timeline-pour-passer-en-shopping|EcomBoss M4.D — Timeline anti-ban]] — 24-72 h validation, +48 h avant de créer Ads, +24 h avant de lancer ; jamais de compte Ads avant approbation.
+- [[wiki/sources/2026-08-16-ecom-boss-module-04-m-methode-2-forcing|EcomBoss M4.M — Méthode Forcing]] — provoquer la 1re Misrep au jour 1 pour la purger ; méthode de secours (arbitrage 2026-08-22), zone grise Google assumée.
+- [[wiki/sources/2026-08-16-ecom-boss-module-04-i-creer-une-campagne-high-buy-intent|EcomBoss M4.I — Campagne High Buy Intent]] — un groupe d'annonces par intention, CPC manuel par mot-clé, extraction IA du cluster Semrush ; confirme la décision enchère manuelle.
+- [[wiki/sources/2026-08-16-ecom-boss-module-04-d-installer-google-consent-mode-v2-sur-shopify|EcomBoss M4.D2 — Consent Mode V2 sur Shopify]] — Consentic, défaut tout-refusé, pixel checkout oublié de tous ; bouton Refuser gardé (arbitrage).
+- [[wiki/sources/2026-08-16-ecom-boss-module-04-le-check-up-final-avant-de-lancer-le-gmc|EcomBoss M4 — Check-up final pré-GMC]] — incubation SEO 14 j, chasse aux incohérences par IA sur le sitemap, la « livraison gratuite » fantôme.
 
 - [[wiki/sources/2026-08-17-releve-trends-sac-cabine|Relevé Trends « sac cabine » (2026-08-17)]] — le **profil GO de référence** sur les trois fenêtres (2004 / 5 ans / 12 mois), relevé de première main par Raji : +180 % sur 5 ans, creux 12 mois ~60, badge -5 % YoY lu comme bruit. Étalon inverse du profil rejeté de la leçon 5.12. La niche elle-même ne s'ouvre pas.
 

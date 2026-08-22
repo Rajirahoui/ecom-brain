@@ -2,7 +2,7 @@
 type: methode
 title: Google Merchant Center — le goulot d'étranglement de toute l'acquisition Google
 cerveau: INTENTION
-updated: 2026-08-15
+updated: 2026-08-22
 tags: [merchant-center, gmc, flux-produit, shopping, conformite, dropshipping]
 ---
 
@@ -46,6 +46,10 @@ Chaque flèche est bloquante. Un store dont la page « Livraison » est vague ne
 
 > [!check] Décision du 2026-08-15 — la liaison des deux comptes passe après le contrôle des refus, et le rétroplanning se cale sur 48-72 h
 > Les étapes 7 et 8 sont **inversées** : on traite les refus, on re-soumet, on obtient des produits approuvés, **puis** on lie le compte marchand à celui de la régie. Le motif retenu est le plus simple et le seul démontrable : **aucune campagne Shopping ne se crée avant l'approbation des produits, donc la liaison faite plus tôt ne débloque rien** — elle occupe une case du plan de bataille sans rien produire, et elle donne l'impression d'avancer alors que le chemin critique est ailleurs. Le motif que le vault **écarte explicitement** : l'idée qu'un compte marchand en difficulté contaminerait le compte publicitaire lié. Elle est avancée par une source sans démonstration, aucune documentation de plateforme ne la confirme, et une inversion d'ordre ne se justifie pas par un mécanisme qu'on ne sait pas établir. L'élément que le cerveau ignorait et qui change son rétroplanning : l'approbation prend de l'ordre de **3 heures en régime courant, mais 48 à 72 heures au premier envoi** — c'est la borne haute qui se planifie, et elle tombe pendant les étapes 6-7 du pipeline, pas à l'étape 9. Une re-soumission après refus recommence ce délai : c'est ce qui rend le contrôle des refus bloquant plutôt qu'accessoire. La consigne d'exécution stricte du § 2 est maintenue, seul l'ordre change. Sources et divergences : `wiki/entities/Google Merchant Center`.
+
+> [!check] Décision du 2026-08-22 — le facteur temps entre les étapes est lui-même un facteur de suspension
+> Le § 2 ordonnait les étapes sans dater les attentes entre elles. Le corpus EcomBoss (module 4) apporte quatre bornes, toutes `asserted` par un formateur, retenues parce qu'elles ne coûtent que du calendrier et couvrent un risque que rien d'autre ne couvre :
+> **Un — incubation SEO d'environ 14 jours avant l'étape 2.** Le GMC ne se connecte pas à un site publié de la veille : on attend que la Search Console remonte des requêtes et que des pages entrent dans l'index. **Deux — le compte Google Ads ne se crée pas avant l'approbation des produits.** Plus strict que l'inversion 7↔8 déjà actée : ce n'est pas seulement la *liaison* qui attend, c'est la *création* du compte. **Trois — 48 h après l'approbation avant de créer le compte Ads, puis 24 h après création et liaison avant la première campagne** — le temps que les deux systèmes se synchronisent. **Quatre — dernière passe avant l'étape 5 : le check-up d'incohérences par IA.** Donner le sitemap produits (`/sitemap.xml`) à un modèle avec pour consigne de visiter chaque URL et relever ce qui bloquerait le GMC : matière de fiche contredite par les caractéristiques, référence à une marque ou un artiste dans les titres et balises alt (produit à masquer des canaux de vente), politique annonçant une livraison gratuite que le checkout facture, horaires différents entre footer et page contact, pays des politiques ≠ pays configurés. La démonstration de la source attrape une « livraison gratuite » fantôme qualifiée par l'auteur de blocage immédiat. Sources : `wiki/sources/2026-08-20-ecom-boss-module-04-d-timeline-pour-passer-en-shopping`, `wiki/sources/2026-08-16-ecom-boss-module-04-le-check-up-final-avant-de-lancer-le-gmc`.
 
 ## 3. La règle du délai décomposé — le piège n°1 du dropshipping
 
@@ -142,6 +146,17 @@ Dans une application tierce, deux réglages commandent tout le reste et se posen
 | Image non conforme | filigrane, texte promo incrusté, visuel générique | image produit propre (produit seul, plan objet, mains ; aucun visage) |
 | Produit interdit ou restreint | catégorie sensible, allégation santé | vérifier la politique en vigueur **avant** de lister |
 | Site incomplet | checkout cassé, page produit inaccessible, frais de port non annoncés | corriger avant re-soumission |
+
+### 6 bis. Lever une suspension — les deux motifs et leurs trames (2026-08-22)
+
+La table ci-dessus diagnostique ; cette section lève. Deux motifs couvrent l'essentiel des suspensions, ils ne tombent jamais ensemble, et leurs voies de sortie diffèrent. Source : corpus EcomBoss module 4, tout `asserted` (formateur, aucune mesure publiée).
+
+**Misrepresentation (déclaration trompeuse)** — le motif n°1. Il sanctionne le mensonge **et** l'absence, l'incohérence ou l'opacité d'information ; il bloque toute diffusion Shopping et PMax. Trame de levée, dans l'ordre : lire le reproche exact → coordonnées complètes (adresse physique, téléphone **réellement joignable** — Google peut appeler —, email pro, page à propos sans rien de faux) → footer complet (CGV, confidentialité, retour, expédition, mentions légales, RGPD si UE) → cohérence flux ↔ site (prix, dispo, GTIN/MPN corrigés à la main) → délais identiques au mot près partout (§ 3) → zéro lien mort, zéro icône sociale sans lien, zéro page d'erreur → relecture par un tiers → **appel en révision manuelle**. Si l'appel échoue : supprimer le GMC et en recréer un **après 48 h** (le temps que Google délie l'administrateur), ou prestataire spécialisé Fiverr/Upwork (« GMC unblock », ~50-100 €, filtré au volume d'avis — déblocage annoncé 2 cas sur 3). Distinction maintenue avec l'anti-pattern 6 : un second compte **en parallèle** d'une suspension grille le domaine ; la voie ci-dessus est **séquentielle** — suppression, délai, recréation.
+
+**Website Needs Improvement** — plus rare, bien plus facile : le site est conforme mais l'expérience jugée insuffisante. Spécificités : le **support Google est joignable** sur ce motif (impossible en Misrep) et dit ce qui bloque ; checklist propre : .com, zéro contenu par défaut, collections sectionnées, et pages contact **et** suivi de commande portant chacune les coordonnées complètes (nom, SIREN, téléphone, email, adresse).
+
+> [!check] Décision du 2026-08-22 — la méthode Forcing est gardée, comme méthode de secours
+> Après 2-3 échecs de la voie classique, la source propose de **provoquer volontairement** la première Misrepresentation au jour 1 : lancer les campagnes sans respecter les 48 h du § 2, encaisser les trois erreurs qui tombent (validation d'identité Ads, Misrep GMC, validation d'identité GMC), valider l'identité côté Ads, **délier** les comptes, valider côté GMC, faire appel. Prémisse du formateur : ~90 % des GMC prennent au moins une Misrep — autant la purger dans des conditions contrôlées. **Arbitrage Raji** : le « jamais contourner » de la table § 6 vise la tromperie de l'acheteur, pas le séquencement de la procédure Google ; le Forcing ne ment à aucun client et reste dans le périmètre — zone grise ToS assumée, réservée au cas d'échec répété, jamais méthode par défaut. Sources : `wiki/sources/2026-08-16-ecom-boss-module-04-m-methode-2-forcing`, `wiki/sources/2026-08-20-ecom-boss-module-04-g-suspension-gmc-misrepresentation`, `wiki/sources/2026-08-20-ecom-boss-module-04-h-suspension-gmc-website-needs-improvement`. Ce que le gate rejette dans la même source : « un petit peu faux mais pas trop » (rejeté le 2026-08-22 — pas de mensonge, quel que soit le dosage).
 
 ## 7. Fiches gratuites — ce qu'on oublie de faire
 

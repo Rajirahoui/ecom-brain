@@ -2,7 +2,7 @@
 type: methode
 title: Structures de campagnes Google — Search, Shopping, Performance Max
 cerveau: INTENTION
-updated: 2026-08-15
+updated: 2026-08-22
 tags: [google-ads, merchant-center, performance-max, consent-mode]
 ---
 
@@ -160,6 +160,9 @@ Règles de patience :
 
 > [!check] Décision du 2026-08-15 — un nombre de ventes à virgule n'est pas une erreur de comptage, et il se diagnostique avant toute correction
 > Deux causes produisent un écart entre les conversions de la régie et les commandes de la boutique, et le § 8 n'en connaissait qu'une. Le **double comptage** gonfle un total entier ; l'**attribution fractionnaire** produit des ventes à virgule, quand un visiteur clique sur l'annonce d'une référence et achète une autre référence, la régie répartissant alors la conversion entre elles. Les deux appellent des corrections opposées — dédupliquer, ou ne rien dédupliquer du tout — donc la règle est de **regarder d'abord la forme du nombre** : entier, on cherche un doublon d'événement ; à virgule, on est en présence d'une répartition normale et on ne touche à rien. L'enjeu n'est pas cosmétique : la table du § 5 fait décider référence par référence, et couper une référence sur une fraction de conversion mal lue supprime un produit sain. Ce que ce cerveau n'assouplit pas : son § 6 reste plus exigeant que tout le corpus sur le consentement préalable, la déduplication et la valeur réelle en euros, et l'ordre de pose du suivi reste inchangé — après approbation des produits, avant la première diffusion, avec une préférence pour une pose applicative plutôt que manuelle, qui se désynchronise à la première mise à jour de thème. Un suivi faux est pire qu'un suivi absent : il fait couper et monter en budget sur des chiffres qui ne mesurent rien. Sources et divergences : `wiki/concepts/Suivi de conversion`.
+
+> [!check] Décision du 2026-08-22 — pose concrète du Consent Mode v2 sur Shopify, et le bouton Refuser reste
+> La ligne « Consent Mode v2 » de la table ci-dessus exigeait les signaux sans dire comment les poser. Procédure retenue (corpus EcomBoss module 4, vérifiée conforme à nos exigences) : app **Consentic** (seule gratuite certifiée CMv2 connue de la source) → état par défaut **tout refusé**, vert seulement après acceptation → retirer le bandeau natif Shopify (doublon) → code le plus haut possible sous `<head>` du `theme.liquid` → **pixel personnalisé « événements clients » pour le checkout**, l'étape que tout le monde oublie et sans laquelle les conversions du paiement échappent au consentement → contrôle final à l'extension Consent Mode Inspector, pas de confiance dans l'application (règle déjà posée dans la table). **Arbitrage Raji** : la source recommande un bandeau sans refus direct (« Accepter » + « Préférences ») pour gonfler le taux d'acceptation — écarté. Le bouton Refuser (ou « Continuer sans accepter ») reste visible : refuser aussi simple qu'accepter, la perte de taux d'acceptation est assumée. La ligne « Bannière de consentement » de la table était déjà notre position ; elle est maintenant outillée. Source : `wiki/sources/2026-08-16-ecom-boss-module-04-d-installer-google-consent-mode-v2-sur-shopify`.
 
 > [!note] Conséquence à assumer
 > Après consentement, la mesure est **partielle par construction**. Un ROAS de plateforme n'est pas un chiffre comptable : il se réconcilie avec le chiffre d'affaires réel Shopify sur la même période. Décider sur le seul tableau de la régie, c'est décider sur une estimation modélisée.
