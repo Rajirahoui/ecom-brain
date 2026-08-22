@@ -1,0 +1,562 @@
+{
+  "metadata": {
+    "captured": "2026-08-17",
+    "checksum_audio": "e15db0706df8b50f66bcb69cb10d04f27375c67cb6f880d0736b4ef603f7fe5f",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "3ed3abf039f444d1baf79d28c7bb2f17",
+    "media_duration_ms": 0,
+    "module": "module-05",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/3312bd52?md=3ed3abf039f444d1baf79d28c7bb2f17",
+    "status": "qa-passed",
+    "title": "Trame gestion SAV"
+  },
+  "segments": [
+    {
+      "end_ms": 5760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 440,
+      "text": "Dans cette vidéo, on va voir ensemble comment est-ce qu'on peut gérer les retours clients quand ça ne va pas."
+    },
+    {
+      "end_ms": 10360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 5960,
+      "text": "Je vais vous montrer aussi comment optimiser avec l'IA et je vais vous montrer comment est-ce que je délègue cette partie-là."
+    },
+    {
+      "end_ms": 12260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 10560,
+      "text": "Normalement, j'ai déjà fait un autre module aussi, mais je le rajoute."
+    },
+    {
+      "end_ms": 18260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 13480,
+      "text": "Avant tout, on va voir comment utiliser l'IA à son service pour gérer le SAV."
+    },
+    {
+      "end_ms": 22200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 18380,
+      "text": "Avant tout, le but, c'est de générer des trams email, donc des promptes, des frameworks."
+    },
+    {
+      "end_ms": 27720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 22820,
+      "text": "Pour ça, vous pouvez utiliser Gemini ou Cloud pour créer des trams directement de mail personnalisé."
+    },
+    {
+      "end_ms": 39560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 27720,
+      "text": "Tout simplement, dès que vous recevez un mail d'un client mécontent, vous copiez le mail, vous demandez une réponse avec option de retour directement à Cloud ou à Gemini ou à ChatGPT et vous intégrez votre politique de remboursement là-dedans."
+    },
+    {
+      "end_ms": 44000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 40800,
+      "text": "Comme ça, vous êtes en règle, comme ça, le client est satisfait."
+    },
+    {
+      "end_ms": 53140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 44740,
+      "text": "Moi, ce que je fais pour vous donner exactement la trame, je commence tout simplement avec si, par exemple, la personne n'a pas reçu sa commande."
+    },
+    {
+      "end_ms": 57420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 53440,
+      "text": "Ce que je dis, c'est vérifie que ton voisin ne l'a pas reçu, vérifie que ta famille ne l'a pas reçu."
+    },
+    {
+      "end_ms": 66720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 57720,
+      "text": "Ensuite, ce que je fais, c'est que je fais signer un contrat sur l'honneur qui stipule, une lettre sur l'honneur qui stipule comme quoi la personne n'a vraiment pas reçu son colis."
+    },
+    {
+      "end_ms": 71320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 67020,
+      "text": "Et dans ce cas-là, je commence le prompt en question pour pouvoir rembourser la personne."
+    },
+    {
+      "end_ms": 76960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 72100,
+      "text": "Par contre, si la personne n'est pas satisfait du produit, il faut à ce moment-là vérifier vos marges."
+    },
+    {
+      "end_ms": 81660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 77620,
+      "text": "Êtes-vous plus rentable à renvoyer un nouveau produit ou est-ce que vous êtes plus rentable à faire un retour ?"
+    },
+    {
+      "end_ms": 86020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 81660,
+      "text": "En l'occurrence, les retours, c'est assez compliqué pour la plupart des produits qui sont expédités de la Chine."
+    },
+    {
+      "end_ms": 90180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 86020,
+      "text": "Les retours sont assez compliqués. Moi, je vous recommande plutôt de soit rembourser la personne, soit d'envoyer un nouveau produit."
+    },
+    {
+      "end_ms": 93400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 90360,
+      "text": "Le moins coûteux reste d'envoyer un nouveau produit."
+    },
+    {
+      "end_ms": 96460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 93760,
+      "text": "Vous verrez que dans 90% du temps, le mieux, c'est de renvoyer un nouveau produit."
+    },
+    {
+      "end_ms": 103800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 97580,
+      "text": "Donc, vous faites tout avec l'IA, vous vérifiez bien si ça correspond bien aux politiques de remboursement pour être correct."
+    },
+    {
+      "end_ms": 114220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 104120,
+      "text": "Mais en l'occurrence, le mieux reste de renvoyer souvent la plupart du temps un nouveau produit au client quand cette personne-là ne la soit pas reçue ou ne l'a pas..."
+    },
+    {
+      "end_ms": 116720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 114220,
+      "text": "Enfin, ou l'a reçue, cassée ou dans un mauvais état."
+    },
+    {
+      "end_ms": 122140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 117560,
+      "text": "L'avantage d'un workflow IA, c'est tout simplement que vous n'allez jamais être comme moi à l'époque."
+    },
+    {
+      "end_ms": 125320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 122340,
+      "text": "À l'époque, quand j'ai commencé, il n'y avait pas l'IA, donc c'était terrible. Je ne savais pas comment répondre."
+    },
+    {
+      "end_ms": 130780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 125620,
+      "text": "Le pire, c'est quand j'avais commencé sur d'autres marchés, donc je n'avais pas un SAV multilin comme tu peux le faire avec l'IA."
+    },
+    {
+      "end_ms": 134720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 131260,
+      "text": "Et en plus de ça, ce qui est bien, c'est qu'une fois que tu auras tout essayé pendant un mois tout seul,"
+    },
+    {
+      "end_ms": 136940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 134900,
+      "text": "après tu pourras standardiser ça, faire des SOP."
+    },
+    {
+      "end_ms": 141120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 137040,
+      "text": "Donc, des SOP, c'est quoi ? C'est juste dire à ton futur employé que faire, etc."
+    },
+    {
+      "end_ms": 149080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 142080,
+      "text": "Et une fois que tu auras fait des SOP et un workflow de A à Z complet pour expliquer à la personne qui va gérer le SAV après toi,"
+    },
+    {
+      "end_ms": 152400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 149380,
+      "text": "ça sera good et tu pourras déléguer et te gérer autre chose."
+    },
+    {
+      "end_ms": 154240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 152520,
+      "text": "Donc justement, comment est-ce qu'on peut déléguer ?"
+    },
+    {
+      "end_ms": 157860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 154240,
+      "text": "Tout simplement, moi, ce que je vous recommande, c'est au moins d'attendre au moins un mois de profitabilité."
+    },
+    {
+      "end_ms": 159600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 157980,
+      "text": "C'est toujours bien de..."
+    },
+    {
+      "end_ms": 162240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 159600,
+      "text": "Moi, je trouve que c'est bien de ne pas recruter trop tôt et de gérer un petit peu le SAV au début."
+    },
+    {
+      "end_ms": 165340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 162340,
+      "text": "Pourquoi ? Parce qu'au moins, tu seras confronté au client et tu sauras d'où viennent les problèmes."
+    },
+    {
+      "end_ms": 168620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 165980,
+      "text": "Donc, c'est ce que j'ai écrit là, c'est ne recruter pas trop tôt."
+    },
+    {
+      "end_ms": 171660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 168940,
+      "text": "Attendez au moins d'avoir validé votre rentabilité sur un mois complet."
+    },
+    {
+      "end_ms": 174260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 171780,
+      "text": "Et puis surtout aussi, au moins, vous êtes au contact du client tous les jours."
+    },
+    {
+      "end_ms": 179060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 174360,
+      "text": "C'est comme si demain, vous ouvrez une boulangerie et en fait, vous n'avez jamais été au contact des clients."
+    },
+    {
+      "end_ms": 179420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 179140,
+      "text": "C'est bizarre."
+    },
+    {
+      "end_ms": 184320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 180340,
+      "text": "Par contre, une fois ce palier atteint, moi, je dis qu'il faut absolument réinvestir votre temps dans le marketing"
+    },
+    {
+      "end_ms": 188020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 184600,
+      "text": "et non dans la gestion des colis perdus ou autre et surtout pas dans le SAV."
+    },
+    {
+      "end_ms": 189200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 188440,
+      "text": "C'est quand même..."
+    },
+    {
+      "end_ms": 191320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 189700,
+      "text": "En taux horaire, ce n'est pas très rentable."
+    },
+    {
+      "end_ms": 194260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 191740,
+      "text": "Donc, c'est pour ça que c'est hyper important de déléguer au bout d'un mois."
+    },
+    {
+      "end_ms": 197560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 194560,
+      "text": "C'est hyper important pour pouvoir scaler son shop et scaler d'autres shops."
+    },
+    {
+      "end_ms": 200420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 197940,
+      "text": "Donc, il faut absolument déléguer, surtout que vous allez voir, ce n'est pas si cher."
+    },
+    {
+      "end_ms": 204360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 200760,
+      "text": "Donc, comment recruter à ce niveau-là ?"
+    },
+    {
+      "end_ms": 206420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 204360,
+      "text": "Moi, ce que je recommande, c'est de sourcer sur Upwork."
+    },
+    {
+      "end_ms": 209240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 206920,
+      "text": "Donc, je trouve que c'est là où j'ai trouvé mes gars."
+    },
+    {
+      "end_ms": 215560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 209780,
+      "text": "Donc, tout simplement, vous tapez Customer Support avec Expérience e-commerce, donc Shopify ou Gmail."
+    },
+    {
+      "end_ms": 220880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 216440,
+      "text": "Ce qui est bien, c'est que directement, il faut partir sur des gens qui ont déjà travaillé."
+    },
+    {
+      "end_ms": 222600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 220960,
+      "text": "Enfin, vous verrez de toute façon tous les avis, etc."
+    },
+    {
+      "end_ms": 224320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 222900,
+      "text": "Et ce qui est bien, c'est que tu peux commencer directement."
+    },
+    {
+      "end_ms": 226840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 224940,
+      "text": "Il y en a plein qui sont à Madagascar ou au Bénin."
+    },
+    {
+      "end_ms": 227520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 226920,
+      "text": "Ils parlent tous français."
+    },
+    {
+      "end_ms": 228640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 227900,
+      "text": "Et c'est très bien."
+    },
+    {
+      "end_ms": 229960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 228720,
+      "text": "Vous pourrez leur parler directement."
+    },
+    {
+      "end_ms": 231240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 230420,
+      "text": "Et ce n'est pas si cher."
+    },
+    {
+      "end_ms": 232700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 231340,
+      "text": "Normalement, c'est 5 dollars de l'heure environ."
+    },
+    {
+      "end_ms": 233560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 232880,
+      "text": "À l'époque, c'était 3."
+    },
+    {
+      "end_ms": 234500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 233840,
+      "text": "Maintenant, c'est 5."
+    },
+    {
+      "end_ms": 237040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 235740,
+      "text": "Inflation du SAV."
+    },
+    {
+      "end_ms": 239260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 237600,
+      "text": "Mais franchement, en vrai, c'est super rentable."
+    },
+    {
+      "end_ms": 242800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 240780,
+      "text": "Autrement, moi, je peux vous envoyer mon réseau personnel."
+    },
+    {
+      "end_ms": 244940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 242980,
+      "text": "Donc, si vous avez du mal à..."
+    },
+    {
+      "end_ms": 247620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 244940,
+      "text": "Ou si vous ne voulez pas perdre de temps sur Upwork, vous pouvez me demander."
+    },
+    {
+      "end_ms": 249040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 247720,
+      "text": "Je vous enverrai mon propre contact directement."
+    },
+    {
+      "end_ms": 250920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 249040,
+      "text": "Que j'ai déjà formé, qui travaille avec moi depuis 5 ans."
+    },
+    {
+      "end_ms": 252020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 251520,
+      "text": "Au moins, c'est carré."
+    },
+    {
+      "end_ms": 256760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 252540,
+      "text": "Et vous verrez qu'au début, ça peut vous coûter zéro de tout gérer en IA."
+    },
+    {
+      "end_ms": 260480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 257020,
+      "text": "Et après, ça va vous coûter de 200 à 500 euros d'avoir un agent."
+    },
+    {
+      "end_ms": 264240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 260680,
+      "text": "Mais au moins, derrière, en temps investi, vous n'allez pas passer 1 à 2 heures par jour."
+    },
+    {
+      "end_ms": 265060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 264340,
+      "text": "Mais plutôt 15 minutes."
+    },
+    {
+      "end_ms": 265940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 265240,
+      "text": "Juste pour contrôler."
+    },
+    {
+      "end_ms": 266520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 266060,
+      "text": "Donc, ça, c'est top."
+    },
+    {
+      "end_ms": 271180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 266820,
+      "text": "Et surtout qu'en plus de ça, vous êtes limité en termes de temps."
+    },
+    {
+      "end_ms": 274440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 271320,
+      "text": "Donc, mieux vaut déléguer ça."
+    },
+    {
+      "end_ms": 276100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 274560,
+      "text": "Et moi, j'ai délégué trop tard dans ma vie."
+    },
+    {
+      "end_ms": 278320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 276200,
+      "text": "Donc, je vous conseille vraiment de déléguer le plus vite possible cette partie-là."
+    },
+    {
+      "end_ms": 281620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 278320,
+      "text": "Donc, pour résumer, phase IA pendant un mois."
+    },
+    {
+      "end_ms": 283440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 281820,
+      "text": "Vous gérez tout seul avec Gemini et Claude."
+    },
+    {
+      "end_ms": 284140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 283540,
+      "text": "Vous créez des SOP."
+    },
+    {
+      "end_ms": 290980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 284980,
+      "text": "Phase 2, il faut attendre les 30 jours en l'occurrence pour être rentable et avoir des bénéfices nets constants."
+    },
+    {
+      "end_ms": 293700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 291340,
+      "text": "Et une fois que ça, c'est bon, vous pouvez déléguer, recruter sur Upwork."
+    },
+    {
+      "end_ms": 295740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 293840,
+      "text": "Ou alors, via mon gars, que je vous enverrai directement."
+    },
+    {
+      "end_ms": 295880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 295740,
+      "text": "Et puis, je vous enverrai directement."
+    },
+    {
+      "end_ms": 295920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 295880,
+      "text": "Et puis, je vous enverrai."
+    },
+    {
+      "end_ms": 296080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 295920,
+      "text": "Je vous enverrai."
+    },
+    {
+      "end_ms": 296200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 296080,
+      "text": "Je vous enverrai."
+    },
+    {
+      "end_ms": 296240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 296200,
+      "text": "Je vous enverrai."
+    },
+    {
+      "end_ms": 296380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 296320,
+      "text": "Merci."
+    }
+  ]
+}

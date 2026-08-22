@@ -1,0 +1,1012 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "20b6837d6d102c27273977ecbe20c08e4cbe5e178308494902dad08b3e4336dd",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "29810bd4908141b0944c97ec33799cd3",
+    "media_duration_ms": 658146,
+    "module": "module-04",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/12754e8f?md=29810bd4908141b0944c97ec33799cd3",
+    "status": "qa-passed",
+    "title": "D- Installer Google Consent Mode V2 sur shopify"
+  },
+  "segments": [
+    {
+      "end_ms": 8060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "Donc à cette étape, on a installé un suivi des conversions sur Google Ads, on a testé nos différentes balises de suivi des conversions, ça fonctionne."
+    },
+    {
+      "end_ms": 14120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 8380,
+      "text": "Maintenant, il manque une étape cruciale pour pouvoir faire remonter toute la donnée de manière fiable sur Google."
+    },
+    {
+      "end_ms": 20080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 14440,
+      "text": "C'est tout simplement de passer par un partenaire de cookie qui soit Google Consent Mode V2."
+    },
+    {
+      "end_ms": 22440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 20640,
+      "text": "Qu'est-ce que c'est concrètement ?"
+    },
+    {
+      "end_ms": 32420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 22440,
+      "text": "Si vous n'avez pas un partenaire Google Consent Mode V2 en Union Européenne, Google ne pourra pas utiliser l'entièreté de la donnée que vous allez lui faire remonter."
+    },
+    {
+      "end_ms": 39840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 32800,
+      "text": "Donc ça va être vraiment crucial pour avoir un bon tracking d'installer ce fameux Google Consent Mode V2."
+    },
+    {
+      "end_ms": 46260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 40120,
+      "text": "Et donc il va falloir passer par un partenaire de cookie qui ait cette certification en quelque sorte."
+    },
+    {
+      "end_ms": 51820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 46260,
+      "text": "Donc ici, on va voir l'installation avec Consentic, mais il en existe d'autres."
+    },
+    {
+      "end_ms": 59860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 52320,
+      "text": "L'avantage de Consentic et de ce que je vais vous montrer ici, c'est que c'est à ma connaissance la seule application qui permet de le faire gratuitement."
+    },
+    {
+      "end_ms": 67080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 60560,
+      "text": "Donc avant toute chose, moi je vous recommande d'installer le plugin Consent Mode Inspector by InfoTrust."
+    },
+    {
+      "end_ms": 73400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 67240,
+      "text": "Je pourrais vous mettre le lien en dessous de la vidéo, mais sinon vous recherchez juste l'extension et vous installez."
+    },
+    {
+      "end_ms": 77120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 73400,
+      "text": "Ça va nous permettre de voir ce qui se passe."
+    },
+    {
+      "end_ms": 87860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 77740,
+      "text": "Donc ici, je vais juste charger le site avec la version, le bandeau cookie."
+    },
+    {
+      "end_ms": 93400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 88540,
+      "text": "Et donc ici, si j'active l'extension, on peut voir que par défaut, tout est au vert."
+    },
+    {
+      "end_ms": 97420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 94300,
+      "text": "Et ça, en Union Européenne, c'est une mauvaise configuration."
+    },
+    {
+      "end_ms": 100360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 97800,
+      "text": "L'état par défaut, ça doit être en refusé."
+    },
+    {
+      "end_ms": 103300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 100540,
+      "text": "Et une fois qu'on accepte, ça doit être en vert."
+    },
+    {
+      "end_ms": 110520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 104040,
+      "text": "Mais dans l'état, on n'est pas conforme et donc Google ne pourra pas utiliser toute la donnée qu'on va lui faire remonter."
+    },
+    {
+      "end_ms": 114360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 110900,
+      "text": "Si je prends une grande entreprise, j'ai joué Club en tête."
+    },
+    {
+      "end_ms": 122680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 117940,
+      "text": "Et qu'on regarde leur consentement, eux, ils ont la bonne configuration."
+    },
+    {
+      "end_ms": 126900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 122680,
+      "text": "Donc ici, au niveau des quatre premiers, ils sont bien en rouge."
+    },
+    {
+      "end_ms": 131160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 126960,
+      "text": "Et c'est une fois que je vais accepter que ça va passer en vert."
+    },
+    {
+      "end_ms": 134060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 131460,
+      "text": "C'est ce qu'on recherche à faire pour pouvoir être conforme."
+    },
+    {
+      "end_ms": 136500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 135160,
+      "text": "Donc comment est-ce qu'on fait ?"
+    },
+    {
+      "end_ms": 140540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 136500,
+      "text": "Eh bien, on va venir installer le plugin Consentic."
+    },
+    {
+      "end_ms": 143900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 140740,
+      "text": "Donc ici, je vais rechercher Consentic avec un K."
+    },
+    {
+      "end_ms": 149040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 145340,
+      "text": "Et on va aller le rechercher sur le Shopify App Store."
+    },
+    {
+      "end_ms": 159700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 149980,
+      "text": "Et donc ici, comme vous pouvez voir, c'est, à ma connaissance, la seule qui, en version gratuite, permet d'avoir le mode de consentement Google Consent mode vidéo."
+    },
+    {
+      "end_ms": 161160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 160100,
+      "text": "Donc ici, on va l'installer."
+    },
+    {
+      "end_ms": 168840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 167400,
+      "text": "Et on va faire Installer."
+    },
+    {
+      "end_ms": 174160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 172380,
+      "text": "Je vais pouvoir fermer la page d'avant."
+    },
+    {
+      "end_ms": 185120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 182380,
+      "text": "Donc une fois que c'est installé, je vais pouvoir laisser cocher tous les pays."
+    },
+    {
+      "end_ms": 186060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 185340,
+      "text": "Et je vais faire Suivant."
+    },
+    {
+      "end_ms": 190780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 186780,
+      "text": "Ici, on va pouvoir laisser cocher Bannière simple."
+    },
+    {
+      "end_ms": 192680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 191060,
+      "text": "On va la mettre en flottant."
+    },
+    {
+      "end_ms": 194680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 192860,
+      "text": "Et on va la mettre au centre."
+    },
+    {
+      "end_ms": 197060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 195320,
+      "text": "C'est important de faire cette configuration-là."
+    },
+    {
+      "end_ms": 199460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 197240,
+      "text": "Parce que si le bandeau cookie ne prend pas assez de place,"
+    },
+    {
+      "end_ms": 202840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 199660,
+      "text": "il y a un risque que les visiteurs n'interagissent pas."
+    },
+    {
+      "end_ms": 205760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 202980,
+      "text": "Ils vont scroller sur le site sans interagir avec la bannière."
+    },
+    {
+      "end_ms": 209300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 206020,
+      "text": "Et donc, on ne pourra pas les traquer."
+    },
+    {
+      "end_ms": 213080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 210420,
+      "text": "Ici, on va pouvoir personnaliser les couleurs."
+    },
+    {
+      "end_ms": 214820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 213220,
+      "text": "On le fera par la suite."
+    },
+    {
+      "end_ms": 216840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 216060,
+      "text": "Je vais pouvoir faire Suivant."
+    },
+    {
+      "end_ms": 228360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 218680,
+      "text": "Donc ici, moi, je vous recommande de mettre Accepté et Préférences pour avoir un maximum de personnes qui vont appuyer sur le bouton Accepté."
+    },
+    {
+      "end_ms": 232400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 228360,
+      "text": "Puisqu'ils vont avoir la flemme d'aller dans Gérer les Préférences, Découcher."
+    },
+    {
+      "end_ms": 235240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 232960,
+      "text": "Et on aura plus de taux d'acceptation."
+    },
+    {
+      "end_ms": 237800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 235240,
+      "text": "Ici, en langue, je vais mettre Français."
+    },
+    {
+      "end_ms": 241060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 240580,
+      "text": "French."
+    },
+    {
+      "end_ms": 252580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 242800,
+      "text": "Et donc ici, moi, je vous recommande de travailler un petit peu les textes pour avoir quelque chose d'un peu plus sexy au niveau du bandeau cookie."
+    },
+    {
+      "end_ms": 254480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 252580,
+      "text": "Nous utilisons des cookies à des fins d'analyse."
+    },
+    {
+      "end_ms": 258580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 255020,
+      "text": "On pourrait mettre une phrase avec cookie."
+    },
+    {
+      "end_ms": 277940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 271100,
+      "text": "Et par exemple, nous utilisons les cookies."
+    },
+    {
+      "end_ms": 282300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 279100,
+      "text": "Alors, en plus, c'est pas là qu'il fallait le mettre."
+    },
+    {
+      "end_ms": 289980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 289500,
+      "text": "Ok."
+    },
+    {
+      "end_ms": 293100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 291900,
+      "text": "C'est ici le titre."
+    },
+    {
+      "end_ms": 297500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 294120,
+      "text": "Et ici, de manière générale, vous pouvez tout modifier."
+    },
+    {
+      "end_ms": 303620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 297800,
+      "text": "Ici, on pourrait mettre Consulter notre politique de cookie."
+    },
+    {
+      "end_ms": 307340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 306660,
+      "text": "Accepté."
+    },
+    {
+      "end_ms": 310120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 307960,
+      "text": "Gérer vos préférences."
+    },
+    {
+      "end_ms": 313780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 311100,
+      "text": "Et de toute manière, ici, à vous de voir un petit peu."
+    },
+    {
+      "end_ms": 323360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 313960,
+      "text": "Vous pouvez le personnaliser avec votre niche en disant, afin de vous recommander les meilleurs horloges, nous utilisons les cookies."
+    },
+    {
+      "end_ms": 327940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 323820,
+      "text": "Bref, à vous de modifier et de personnaliser ce texte-là, tout en restant dans la légalité."
+    },
+    {
+      "end_ms": 334940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 328080,
+      "text": "Donc, n'hésitez pas à utiliser l'IA en disant de rendre le message de manière correcte."
+    },
+    {
+      "end_ms": 337940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 335580,
+      "text": "Et tout en restant dans la légalité."
+    },
+    {
+      "end_ms": 347160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 337940,
+      "text": "Une fois qu'on a personnalisé cette partie-là, on va juste devoir activer le plugin sur notre thème."
+    },
+    {
+      "end_ms": 348960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 347420,
+      "text": "Donc ici, de le cocher."
+    },
+    {
+      "end_ms": 351940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 349400,
+      "text": "Et ensuite, on va pouvoir faire Enregistrer."
+    },
+    {
+      "end_ms": 358280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 355460,
+      "text": "Une fois que c'est fait, on peut faire Suivant."
+    },
+    {
+      "end_ms": 362780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 358940,
+      "text": "Ici, à cette étape-là, vous pouvez tout simplement continuer avec le plan gratuit."
+    },
+    {
+      "end_ms": 366220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 364880,
+      "text": "Il suffira amplement."
+    },
+    {
+      "end_ms": 369360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 368960,
+      "text": "Parfait."
+    },
+    {
+      "end_ms": 371180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 369500,
+      "text": "Donc là, l'extension est installée."
+    },
+    {
+      "end_ms": 377240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 371660,
+      "text": "Alors, je peux venir modifier dans la partie paramètres tout ce qu'on a fait juste avant."
+    },
+    {
+      "end_ms": 379120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 377440,
+      "text": "On peut aller un peu plus loin avec les couleurs."
+    },
+    {
+      "end_ms": 381740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 379560,
+      "text": "Notamment ici, le bouton préférence."
+    },
+    {
+      "end_ms": 385480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 381960,
+      "text": "Je peux mettre un arrière-plan en blanc et un texte."
+    },
+    {
+      "end_ms": 388720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 385580,
+      "text": "Je vais juste récupérer la couleur de mon site."
+    },
+    {
+      "end_ms": 392600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 388720,
+      "text": "C'est du 20."
+    },
+    {
+      "end_ms": 402920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 397920,
+      "text": "Donc voilà, comme ça, le bouton à accepter sera plus mis en avant encore."
+    },
+    {
+      "end_ms": 406640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 403380,
+      "text": "On peut jouer un peu sur l'UX également."
+    },
+    {
+      "end_ms": 410640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 408840,
+      "text": "Et une fois que c'est fait, on peut enregistrer."
+    },
+    {
+      "end_ms": 413760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 411820,
+      "text": "Donc là, à cette étape-là, c'est bien."
+    },
+    {
+      "end_ms": 416680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 414260,
+      "text": "On passe donc maintenant par Consentic."
+    },
+    {
+      "end_ms": 420820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 417340,
+      "text": "Un petit réglage à faire juste avant."
+    },
+    {
+      "end_ms": 427480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 422040,
+      "text": "C'est bien de retirer le bandeau cookie natif de Shopify."
+    },
+    {
+      "end_ms": 432320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 428160,
+      "text": "Sinon, en fait, on va avoir un doublon de bandeaux."
+    },
+    {
+      "end_ms": 433320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 432400,
+      "text": "On va avoir deux bandeaux cookies."
+    },
+    {
+      "end_ms": 438100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 433860,
+      "text": "Donc ici, il faut tout simplement supprimer la bannière concernant les cookies."
+    },
+    {
+      "end_ms": 439460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 438380,
+      "text": "Et enfin la supprimer."
+    },
+    {
+      "end_ms": 441360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 440120,
+      "text": "Donc là, si je rafraîchis la page."
+    },
+    {
+      "end_ms": 447560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 446140,
+      "text": "Je ne sais pas pourquoi ça me le remet."
+    },
+    {
+      "end_ms": 451240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 448480,
+      "text": "Oui, c'est parce que ça prévisualise la bannière."
+    },
+    {
+      "end_ms": 454880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 451920,
+      "text": "Voilà, il n'y aura qu'une seule bannière cookie."
+    },
+    {
+      "end_ms": 455920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 455200,
+      "text": "C'est beaucoup mieux."
+    },
+    {
+      "end_ms": 459160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 456680,
+      "text": "Et donc, on peut voir que le bouton à accepter est plus mis en avant."
+    },
+    {
+      "end_ms": 461160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 460120,
+      "text": "Donc ça, c'est la première étape."
+    },
+    {
+      "end_ms": 465700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 461160,
+      "text": "Ensuite, il va falloir qu'on active ce fameux Google ConsentMode V2."
+    },
+    {
+      "end_ms": 468360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 465920,
+      "text": "Et donc là, il va falloir aller dans intégration."
+    },
+    {
+      "end_ms": 474200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 469160,
+      "text": "Ici, dans intégration, on retrouve la fameuse configuration."
+    },
+    {
+      "end_ms": 475840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 474820,
+      "text": "Donc ici, il faut l'activer."
+    },
+    {
+      "end_ms": 480120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 476520,
+      "text": "On va faire ici pas de Google Tag Manager."
+    },
+    {
+      "end_ms": 481180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 480120,
+      "text": "On va l'installer manuellement."
+    },
+    {
+      "end_ms": 487080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 482780,
+      "text": "Et ici, moi, je vous recommande de cocher ces deux options"
+    },
+    {
+      "end_ms": 490200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 487080,
+      "text": "qui permettront de faire en sorte que si quelqu'un refuse les cookies,"
+    },
+    {
+      "end_ms": 494080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 490700,
+      "text": "eh bien, vous allez les traquer au niveau de l'URL."
+    },
+    {
+      "end_ms": 496560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 494700,
+      "text": "Une fois que c'est fait, il faut juste enregistrer."
+    },
+    {
+      "end_ms": 498700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 497020,
+      "text": "Parce que du coup, le code va se mettre à jour."
+    },
+    {
+      "end_ms": 501440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 499840,
+      "text": "Pour être sûr, je vais bien rafraîchir la page."
+    },
+    {
+      "end_ms": 506660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 506380,
+      "text": "Impeccable."
+    },
+    {
+      "end_ms": 509900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 507420,
+      "text": "Et ensuite, je vais venir copier ce code."
+    },
+    {
+      "end_ms": 513000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 510460,
+      "text": "Et il va falloir se rendre dans le theme.liquid."
+    },
+    {
+      "end_ms": 514140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 513140,
+      "text": "Donc là, il nous met un raccourci."
+    },
+    {
+      "end_ms": 521560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 519180,
+      "text": "On va attendre que ça charge."
+    },
+    {
+      "end_ms": 523260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 521780,
+      "text": "Et ici, je vais pouvoir me rendre..."
+    },
+    {
+      "end_ms": 526080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 524400,
+      "text": "Je suis déjà dans le theme.liquid."
+    },
+    {
+      "end_ms": 528940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 526520,
+      "text": "Et donc, l'idée, c'est vraiment de mettre le plus haut possible,"
+    },
+    {
+      "end_ms": 532700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 529060,
+      "text": "en dessous de la balise head, le fameux code."
+    },
+    {
+      "end_ms": 534740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 533520,
+      "text": "Donc, je vais le mettre juste ici."
+    },
+    {
+      "end_ms": 536140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 534940,
+      "text": "Et on va pouvoir faire sauvegarder."
+    },
+    {
+      "end_ms": 541180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 539160,
+      "text": "Alors ici, il me demande le code."
+    },
+    {
+      "end_ms": 543340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 541360,
+      "text": "Je vais juste saisir mon code."
+    },
+    {
+      "end_ms": 551980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 551620,
+      "text": "Parfait."
+    },
+    {
+      "end_ms": 553080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 552200,
+      "text": "Donc, je vais enregistrer."
+    },
+    {
+      "end_ms": 558520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 557380,
+      "text": "Et donc là, on est bon."
+    },
+    {
+      "end_ms": 560020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 558720,
+      "text": "Donc, si j'enregistre,"
+    },
+    {
+      "end_ms": 562160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 560260,
+      "text": "maintenant, je vais venir tester les cookies."
+    },
+    {
+      "end_ms": 564280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 562500,
+      "text": "On peut voir que donc, étapes par défaut,"
+    },
+    {
+      "end_ms": 565340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 564480,
+      "text": "tout étant refusé."
+    },
+    {
+      "end_ms": 567100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 565580,
+      "text": "Et si je fais accepter,"
+    },
+    {
+      "end_ms": 570580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 569300,
+      "text": "et bien maintenant, tout passe au vert."
+    },
+    {
+      "end_ms": 572340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 570800,
+      "text": "Le concept mode est donc activé."
+    },
+    {
+      "end_ms": 574860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 572340,
+      "text": "Google Ads va pouvoir traquer nos conversions."
+    },
+    {
+      "end_ms": 577280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 575520,
+      "text": "Alors, il reste juste une dernière petite étape."
+    },
+    {
+      "end_ms": 580000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 577420,
+      "text": "Ça va être de rajouter également ce script"
+    },
+    {
+      "end_ms": 583920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 580000,
+      "text": "au niveau du checkout Shopify."
+    },
+    {
+      "end_ms": 586640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 584540,
+      "text": "Donc, pour ce faire, il reste juste cette dernière étape."
+    },
+    {
+      "end_ms": 588080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 586960,
+      "text": "Donc ici, on peut cliquer sur"
+    },
+    {
+      "end_ms": 589740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 588080,
+      "text": "voir cette directive."
+    },
+    {
+      "end_ms": 593060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 590300,
+      "text": "Et juste en bas, on va avoir un code à venir copier."
+    },
+    {
+      "end_ms": 595580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 593620,
+      "text": "Donc, comment est-ce qu'on fait pour l'activer"
+    },
+    {
+      "end_ms": 597780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 595580,
+      "text": "sur la page de paiement ?"
+    },
+    {
+      "end_ms": 599040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 597780,
+      "text": "Et on va se rendre sur le Shopify."
+    },
+    {
+      "end_ms": 600900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 599460,
+      "text": "Hop, je vais me décaler une nouvelle fois."
+    },
+    {
+      "end_ms": 602660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 600900,
+      "text": "On va cliquer sur paramètres."
+    },
+    {
+      "end_ms": 604980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 603720,
+      "text": "Je vais pouvoir redescendre."
+    },
+    {
+      "end_ms": 608240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 606020,
+      "text": "On va aller dans événements clients."
+    },
+    {
+      "end_ms": 612160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 608940,
+      "text": "Juste ici, on va faire ajouter un pixel personnalisé."
+    },
+    {
+      "end_ms": 614380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 612760,
+      "text": "Nom du pixel, ça n'a pas d'importance,"
+    },
+    {
+      "end_ms": 615960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 614380,
+      "text": "mais on va l'appeler consentic."
+    },
+    {
+      "end_ms": 623960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 618360,
+      "text": "Consent mode V2 pour tout simplement le retrouver facilement."
+    },
+    {
+      "end_ms": 625680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 624640,
+      "text": "Ici, on va pouvoir tout enlever."
+    },
+    {
+      "end_ms": 628080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 625680,
+      "text": "Au niveau de la configuration et des autorisations,"
+    },
+    {
+      "end_ms": 629560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 628440,
+      "text": "on va mettre non requis."
+    },
+    {
+      "end_ms": 632460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 629960,
+      "text": "Et en vente de données, on va cocher les données collectées"
+    },
+    {
+      "end_ms": 634580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 632460,
+      "text": "ne sont pas considérées comme une vente de données."
+    },
+    {
+      "end_ms": 639420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 635340,
+      "text": "Ici, je vais pouvoir récupérer le code donné par consentic."
+    },
+    {
+      "end_ms": 642580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 639820,
+      "text": "Je vais pouvoir également le coller."
+    },
+    {
+      "end_ms": 643340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 642960,
+      "text": "Juste ici."
+    },
+    {
+      "end_ms": 645380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 644160,
+      "text": "Et on va pouvoir faire enregistrer."
+    },
+    {
+      "end_ms": 646120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 645660,
+      "text": "Et donc, parfait."
+    },
+    {
+      "end_ms": 647680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 646300,
+      "text": "À cette étape, on a bien installé consentic."
+    },
+    {
+      "end_ms": 649800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 648460,
+      "text": "On est valide au niveau des cookies."
+    },
+    {
+      "end_ms": 652380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 649800,
+      "text": "On l'a fait sur notre boutique et également sur la partie de checkout."
+    },
+    {
+      "end_ms": 655180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 652840,
+      "text": "Google va pouvoir récupérer nos conversions"
+    },
+    {
+      "end_ms": 658040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 655180,
+      "text": "et on va pouvoir optimiser nos campagnes avec cela."
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "708cf39354185c14f94a8a342e0b8f2d4a0c7cd1eee9dfb10504e7349bfc9b0b",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "3bbdeaef1a4e492dbede6433b172b5a9",
+    "media_duration_ms": 183763,
+    "module": "module-05",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/3312bd52?md=3bbdeaef1a4e492dbede6433b172b5a9",
+    "status": "qa-passed",
+    "title": "C - Méthodes pour scaler en tout sécurité"
+  },
+  "segments": [
+    {
+      "end_ms": 3400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 1720,
+      "text": "comment scaler en toute sécurité."
+    },
+    {
+      "end_ms": 5400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 3800,
+      "text": "Donc là, c'est un petit module vite fait,"
+    },
+    {
+      "end_ms": 8820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 5460,
+      "text": "mais c'est juste pour un peu vous mettre dans le contexte."
+    },
+    {
+      "end_ms": 10760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 9020,
+      "text": "Donc, scaler, pour moi, c'est la meilleure partie."
+    },
+    {
+      "end_ms": 12440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 11100,
+      "text": "C'est là où je vais vraiment vous accompagner"
+    },
+    {
+      "end_ms": 13940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 12440,
+      "text": "si vous êtes dans l'accompagnement."
+    },
+    {
+      "end_ms": 15360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 14200,
+      "text": "C'est là où on a plus de budget,"
+    },
+    {
+      "end_ms": 16580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 15460,
+      "text": "on commence à avoir plus de ventes,"
+    },
+    {
+      "end_ms": 18080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 16640,
+      "text": "comment ça arrive au 1K Day et plus."
+    },
+    {
+      "end_ms": 20340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 18560,
+      "text": "Donc, c'est la meilleure partie,"
+    },
+    {
+      "end_ms": 22660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 20400,
+      "text": "mais c'est aussi la partie où certains peuvent se planter"
+    },
+    {
+      "end_ms": 25380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 23600,
+      "text": "s'ils ne suivent pas quelques règles."
+    },
+    {
+      "end_ms": 27100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 25900,
+      "text": "Donc, déjà, avant tout,"
+    },
+    {
+      "end_ms": 28560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 27120,
+      "text": "il faut comprendre la logique de Google Ads."
+    },
+    {
+      "end_ms": 31400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 28560,
+      "text": "Google Ads n'aime pas les changements brusques."
+    },
+    {
+      "end_ms": 32060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 31540,
+      "text": "S'il vous plaît,"
+    },
+    {
+      "end_ms": 33800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 32500,
+      "text": "si un jour vous n'êtes pas rentable,"
+    },
+    {
+      "end_ms": 34360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 33900,
+      "text": "ce n'est pas grave,"
+    },
+    {
+      "end_ms": 35340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 34480,
+      "text": "juste parlez-nous-en"
+    },
+    {
+      "end_ms": 37400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 35340,
+      "text": "et ne coupez pas les ads, surtout pas."
+    },
+    {
+      "end_ms": 39220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 37740,
+      "text": "Ne baissez pas le budget brusquement."
+    },
+    {
+      "end_ms": 41160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 39660,
+      "text": "Tous les changements trop brusques,"
+    },
+    {
+      "end_ms": 42260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 41240,
+      "text": "il faut vraiment éviter."
+    },
+    {
+      "end_ms": 44600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 43580,
+      "text": "Encore une fois aussi,"
+    },
+    {
+      "end_ms": 45820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 45180,
+      "text": "n'oubliez pas,"
+    },
+    {
+      "end_ms": 48260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 46880,
+      "text": "évitez, si vous êtes en shopping,"
+    },
+    {
+      "end_ms": 50360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 48680,
+      "text": "évitez de faire des changements trop brusques aussi"
+    },
+    {
+      "end_ms": 51220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 50360,
+      "text": "au niveau des produits."
+    },
+    {
+      "end_ms": 53800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 51620,
+      "text": "C'est-à-dire que ne changez pas la première photo de l'image,"
+    },
+    {
+      "end_ms": 54820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 53880,
+      "text": "ne changez pas les titres,"
+    },
+    {
+      "end_ms": 57240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 55600,
+      "text": "ne supprimez pas un produit, remettez-le."
+    },
+    {
+      "end_ms": 59180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 57240,
+      "text": "Ne faites pas ce genre de changements brusques,"
+    },
+    {
+      "end_ms": 60000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 59300,
+      "text": "ça peut vous faire bannir."
+    },
+    {
+      "end_ms": 62560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 60580,
+      "text": "Donc ça, c'est vraiment les deux choses très importantes."
+    },
+    {
+      "end_ms": 64640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 62700,
+      "text": "C'est à la fois, au niveau du GMC,"
+    },
+    {
+      "end_ms": 66200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 65020,
+      "text": "évitez les mouvements brusques"
+    },
+    {
+      "end_ms": 67620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 66200,
+      "text": "et à la fois au niveau du Google Ads,"
+    },
+    {
+      "end_ms": 68880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 67820,
+      "text": "évitez les mouvements brusques aussi,"
+    },
+    {
+      "end_ms": 69820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 69000,
+      "text": "des changements brusques comme"
+    },
+    {
+      "end_ms": 71000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 69820,
+      "text": "couper une campagne ou autre."
+    },
+    {
+      "end_ms": 72880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 71080,
+      "text": "Ça, ça peut vraiment tout niquer."
+    },
+    {
+      "end_ms": 73920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 73100,
+      "text": "Les algorithmes, en fait,"
+    },
+    {
+      "end_ms": 75500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 74020,
+      "text": "ils s'appuient sur vos données"
+    },
+    {
+      "end_ms": 76800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 75500,
+      "text": "et sur de la stabilité."
+    },
+    {
+      "end_ms": 78060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 77460,
+      "text": "Donc voilà."
+    },
+    {
+      "end_ms": 78980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 78220,
+      "text": "Au niveau du scaling,"
+    },
+    {
+      "end_ms": 81380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 79160,
+      "text": "nous, on va scaler en fonction de signaux positifs."
+    },
+    {
+      "end_ms": 83120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 81760,
+      "text": "Donc pas juste au niveau du ressenti,"
+    },
+    {
+      "end_ms": 84220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 83220,
+      "text": "ah, le produit, je le sens bien ou quoi,"
+    },
+    {
+      "end_ms": 86520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 84220,
+      "text": "c'est juste au niveau des signaux positifs."
+    },
+    {
+      "end_ms": 87600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 87060,
+      "text": "Donc tout simplement,"
+    },
+    {
+      "end_ms": 88900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 87820,
+      "text": "avant d'augmenter le budget,"
+    },
+    {
+      "end_ms": 90000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 89120,
+      "text": "donc on a vu précédemment"
+    },
+    {
+      "end_ms": 91480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 90000,
+      "text": "comment est-ce qu'on a augmenté le budget, etc."
+    },
+    {
+      "end_ms": 92860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 92000,
+      "text": "Et encore une fois, voilà,"
+    },
+    {
+      "end_ms": 93640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 92920,
+      "text": "vérifiez l'euroa."
+    },
+    {
+      "end_ms": 94520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 93740,
+      "text": "Si vous êtes rentable,"
+    },
+    {
+      "end_ms": 95320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 94640,
+      "text": "vous pouvez l'augmenter."
+    },
+    {
+      "end_ms": 96800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 95380,
+      "text": "Si vous avez trouvé votre point de rentabilité,"
+    },
+    {
+      "end_ms": 97920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 96900,
+      "text": "encore une fois, c'est l'objectif,"
+    },
+    {
+      "end_ms": 98820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 98040,
+      "text": "de se dire,"
+    },
+    {
+      "end_ms": 100500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 98960,
+      "text": "ok, ça fait trois jours d'affilée que je suis rentable,"
+    },
+    {
+      "end_ms": 101540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 100580,
+      "text": "là, je peux augmenter les budgets."
+    },
+    {
+      "end_ms": 103260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 101820,
+      "text": "Au niveau des budgets,"
+    },
+    {
+      "end_ms": 104980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 103400,
+      "text": "vous pouvez les augmenter en réalité"
+    },
+    {
+      "end_ms": 106000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 104980,
+      "text": "assez rapidement,"
+    },
+    {
+      "end_ms": 108020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 107120,
+      "text": "mais pas non plus,"
+    },
+    {
+      "end_ms": 109440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 108220,
+      "text": "ne faites pas passer une campagne"
+    },
+    {
+      "end_ms": 111260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 109440,
+      "text": "de 50 euros par jour à 1 000 euros."
+    },
+    {
+      "end_ms": 114200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 111820,
+      "text": "Essayez d'augmenter d'environ 40, 50 % max"
+    },
+    {
+      "end_ms": 115900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 114200,
+      "text": "en sachant qu'une campagne"
+    },
+    {
+      "end_ms": 117060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 115900,
+      "text": "qui est à 50 euros,"
+    },
+    {
+      "end_ms": 118480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 117140,
+      "text": "elle peut aller jusqu'à dépenser"
+    },
+    {
+      "end_ms": 120080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 118480,
+      "text": "jusqu'à 100 euros, ok ?"
+    },
+    {
+      "end_ms": 120960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 120080,
+      "text": "Donc prenez ça en compte"
+    },
+    {
+      "end_ms": 122060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 120960,
+      "text": "au niveau de votre trésorerie"
+    },
+    {
+      "end_ms": 122780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 122060,
+      "text": "parce que demain,"
+    },
+    {
+      "end_ms": 123660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 122940,
+      "text": "vous pouvez vous réveiller"
+    },
+    {
+      "end_ms": 124680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 123660,
+      "text": "avoir mis 50 euros"
+    },
+    {
+      "end_ms": 125820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 124680,
+      "text": "et ça peut dépenser jusqu'à fois 2,"
+    },
+    {
+      "end_ms": 126600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 125920,
+      "text": "donc jusqu'à 100 euros."
+    },
+    {
+      "end_ms": 128720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 127520,
+      "text": "Donc pensez vraiment à ça"
+    },
+    {
+      "end_ms": 129720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 128720,
+      "text": "et c'est vraiment top."
+    },
+    {
+      "end_ms": 130360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 129860,
+      "text": "Et surtout ça,"
+    },
+    {
+      "end_ms": 131360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 130460,
+      "text": "l'avantage, c'est qu'au moins,"
+    },
+    {
+      "end_ms": 132460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 131420,
+      "text": "on peut limiter la casse"
+    },
+    {
+      "end_ms": 134180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 132460,
+      "text": "et ça garde votre stabilité."
+    },
+    {
+      "end_ms": 136960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 135220,
+      "text": "Donc jouez sur les enchères à ce niveau-là"
+    },
+    {
+      "end_ms": 138420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 136960,
+      "text": "et après, vous verrez par la suite,"
+    },
+    {
+      "end_ms": 139700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 138720,
+      "text": "enfin là, c'est le moment vraiment"
+    },
+    {
+      "end_ms": 140740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 139700,
+      "text": "où on est en train de trouver"
+    },
+    {
+      "end_ms": 141480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 140740,
+      "text": "le point de rentabilité."
+    },
+    {
+      "end_ms": 142180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 141580,
+      "text": "Une fois que c'est trouvé,"
+    },
+    {
+      "end_ms": 142960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 142300,
+      "text": "on va scaler du coup"
+    },
+    {
+      "end_ms": 144880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 142960,
+      "text": "par l'augmentation du budget."
+    },
+    {
+      "end_ms": 146080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 145100,
+      "text": "On augmente, on augmente, on augmente"
+    },
+    {
+      "end_ms": 147020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 146080,
+      "text": "jusqu'à ce qu'on n'ait plus"
+    },
+    {
+      "end_ms": 147520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 147020,
+      "text": "à 7 clics."
+    },
+    {
+      "end_ms": 147840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 147560,
+      "text": "À ce moment-là,"
+    },
+    {
+      "end_ms": 148920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 147880,
+      "text": "on sera obligé d'augmenter le CPC."
+    },
+    {
+      "end_ms": 150060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 149060,
+      "text": "Une fois qu'on aura trouvé tout ça,"
+    },
+    {
+      "end_ms": 151000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 150340,
+      "text": "on passe au moment"
+    },
+    {
+      "end_ms": 153340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 151000,
+      "text": "où on scale avec l'ajout de produits"
+    },
+    {
+      "end_ms": 154980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 153340,
+      "text": "et on fait ça en boucle, en boucle, en boucle."
+    },
+    {
+      "end_ms": 155680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 155060,
+      "text": "C'est pas très compliqué."
+    },
+    {
+      "end_ms": 156500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 156080,
+      "text": "Juste voilà,"
+    },
+    {
+      "end_ms": 157480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 156600,
+      "text": "ce qu'il faut vraiment retenir,"
+    },
+    {
+      "end_ms": 159520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 157600,
+      "text": "c'est éviter tous les mouvements brusques,"
+    },
+    {
+      "end_ms": 161100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 160200,
+      "text": "préserver votre GMC,"
+    },
+    {
+      "end_ms": 163000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 162080,
+      "text": "scaler tranquillement aussi,"
+    },
+    {
+      "end_ms": 164220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 163340,
+      "text": "pas trop brusquement"
+    },
+    {
+      "end_ms": 166300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 164760,
+      "text": "et ça va le faire tranquille."
+    },
+    {
+      "end_ms": 167780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 166300,
+      "text": "Après, tout se joue aussi dans la tête"
+    },
+    {
+      "end_ms": 168280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 167780,
+      "text": "en réalité."
+    },
+    {
+      "end_ms": 171560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 170080,
+      "text": "Il ne faut pas pousser trop vite."
+    },
+    {
+      "end_ms": 171980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 171720,
+      "text": "Vaut mieux,"
+    },
+    {
+      "end_ms": 173100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 172260,
+      "text": "c'est une marathon,"
+    },
+    {
+      "end_ms": 174160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 173240,
+      "text": "ce n'est pas une course."
+    },
+    {
+      "end_ms": 175800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 174620,
+      "text": "Donc tranquille."
+    },
+    {
+      "end_ms": 177660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 176300,
+      "text": "Petite augmentation régulière,"
+    },
+    {
+      "end_ms": 179880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 177900,
+      "text": "c'est mieux que des gros bons"
+    },
+    {
+      "end_ms": 180740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 179880,
+      "text": "mais risqués."
+    },
+    {
+      "end_ms": 182020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 181160,
+      "text": "OK ?"
+    },
+    {
+      "end_ms": 183100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 182020,
+      "text": "Donc let's go les gars."
+    },
+    {
+      "end_ms": 183300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 183100,
+      "text": "Merci."
+    },
+    {
+      "end_ms": 183740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 183340,
+      "text": "Merci."
+    }
+  ]
+}

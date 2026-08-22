@@ -1,0 +1,1576 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "cb97dd5d67e01819682c784adb49bb08cb310229dcf5a5a6b7437723bf54f041",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "fdef54f1c91542f19214577be27a779a",
+    "media_duration_ms": 624454,
+    "module": "module-04",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/12754e8f?md=fdef54f1c91542f19214577be27a779a",
+    "status": "qa-passed",
+    "title": "Le check-up final avant de lancer le gmc"
+  },
+  "segments": [
+    {
+      "end_ms": 5200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "Eh bien bonjour et bienvenue dans ce module extrêmement important sur le GMC."
+    },
+    {
+      "end_ms": 8940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 5700,
+      "text": "On a vu toute la partie SEO, incubation."
+    },
+    {
+      "end_ms": 16040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 9720,
+      "text": "Là l'idée c'est d'ici 14 jours ou d'ici le fait du moins que vous ayez la data qui est remontée dans la search console,"
+    },
+    {
+      "end_ms": 20180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 16420,
+      "text": "de pouvoir enchaîner sur la partie Google Merchant Center."
+    },
+    {
+      "end_ms": 23540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 20480,
+      "text": "Alors moi ici, dans le but de vous sortir la formation le plus rapidement possible,"
+    },
+    {
+      "end_ms": 25720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 23780,
+      "text": "je ne peux pas attendre et suivre la timeline."
+    },
+    {
+      "end_ms": 33060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 26320,
+      "text": "Mais on peut voir qu'ici je commence déjà à voir au bout de quelques jours des premières requêtes qui ressortent dans la search console,"
+    },
+    {
+      "end_ms": 34140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 33200,
+      "text": "ce qui est plutôt bon signe."
+    },
+    {
+      "end_ms": 38800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 34260,
+      "text": "Parce que je vous avais dit, le site vient d'être lancé donc c'est complètement normal que je sois sur des positions 48 et 71."
+    },
+    {
+      "end_ms": 41180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 39280,
+      "text": "Mais c'est déjà plutôt bon signe."
+    },
+    {
+      "end_ms": 46180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 41920,
+      "text": "Et ensuite au niveau des pages, on peut voir que j'ai 4 petites pages dans l'index."
+    },
+    {
+      "end_ms": 51460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 47180,
+      "text": "Donc là je vous dis, on est littéralement à 2-3 jours du lancement."
+    },
+    {
+      "end_ms": 54260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 51540,
+      "text": "Donc je n'ai absolument pas attendu les 14 jours comme prévu."
+    },
+    {
+      "end_ms": 56660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 54740,
+      "text": "Je vous croise les doigts, j'espère que ça va quand même passer."
+    },
+    {
+      "end_ms": 62480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 57300,
+      "text": "Mais le but c'est vraiment de vous montrer, vous suivez bien la timeline, attendez plus que moi."
+    },
+    {
+      "end_ms": 68520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 63060,
+      "text": "Et ensuite, là maintenant ça va être de vous montrer comment est-ce qu'on fait de A à Z pour connecter son GLC,"
+    },
+    {
+      "end_ms": 71480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 69360,
+      "text": "quelles informations on doit mettre, comment ne pas se tromper, etc."
+    },
+    {
+      "end_ms": 77380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 71760,
+      "text": "Mais avant de faire ça, à cette étape-là, on va faire un check complet du site internet."
+    },
+    {
+      "end_ms": 82660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 77640,
+      "text": "Vraiment on va repasser de partout et coéreger les moindres petites incohérences."
+    },
+    {
+      "end_ms": 87880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 82660,
+      "text": "Je vous partage le document, je vous partage un petit peu la méthode."
+    },
+    {
+      "end_ms": 93420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 88000,
+      "text": "Donc moi ici sur ChatGPT, j'ai tout simplement dit à partir du sitemap de mes produits,"
+    },
+    {
+      "end_ms": 97480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 93860,
+      "text": "analyse mon site et repère des incohérences qui pourraient potentiellement bloquer le GMC s'il y en a."
+    },
+    {
+      "end_ms": 101340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 97880,
+      "text": "Donc là je suis allé récupérer tout le sitemap produit."
+    },
+    {
+      "end_ms": 102780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 101640,
+      "text": "Comment est-ce que vous faites ?"
+    },
+    {
+      "end_ms": 106260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 102780,
+      "text": "Vous allez sur votre boutique en ligne."
+    },
+    {
+      "end_ms": 107820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 106600,
+      "text": "Moi je vais faire afficher."
+    },
+    {
+      "end_ms": 115560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 108780,
+      "text": "Ici vous mettez « slash sitemap.xml »."
+    },
+    {
+      "end_ms": 116860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 115560,
+      "text": "Je me suis trompé."
+    },
+    {
+      "end_ms": 123600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 120400,
+      "text": "Vous récupérez uniquement le sitemap des produits."
+    },
+    {
+      "end_ms": 124860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 123940,
+      "text": "Donc il est juste ici."
+    },
+    {
+      "end_ms": 127200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 126320,
+      "text": "Je le rentre."
+    },
+    {
+      "end_ms": 129180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 127660,
+      "text": "Et donc là vous avez l'URL de tous vos produits."
+    },
+    {
+      "end_ms": 132960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 129600,
+      "text": "Donc moi je le copie intégralement et je l'ai donné dans le prompt."
+    },
+    {
+      "end_ms": 137660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 133120,
+      "text": "De manière à ce que ChatGPT aille visiter chacune de mes URL qui se contiennent dans mon sitemap."
+    },
+    {
+      "end_ms": 142380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 137660,
+      "text": "Donc là il me dit oui en basant sur le sitemap produit et plusieurs pages du site."
+    },
+    {
+      "end_ms": 143480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 142500,
+      "text": "J'ai vérifié."
+    },
+    {
+      "end_ms": 144500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 143600,
+      "text": "Je vois qu'il y a un risque."
+    },
+    {
+      "end_ms": 148340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 144980,
+      "text": "Donc il y a un premier risque sur l'horloge murale sac à main Corva."
+    },
+    {
+      "end_ms": 153020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 148640,
+      "text": "Parce que dans les caractéristiques on parle d'acrylique et de métal doré."
+    },
+    {
+      "end_ms": 155360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 154100,
+      "text": "Comme matière du cadran."
+    },
+    {
+      "end_ms": 158120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 155600,
+      "text": "C'est une incorréhérence nette parce que nous on parle de cuir dans la fiche produit."
+    },
+    {
+      "end_ms": 159160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 158440,
+      "text": "Je l'ai déjà lu."
+    },
+    {
+      "end_ms": 162000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 159660,
+      "text": "Donc ce que j'ai fait c'est que j'ai réécrit la fiche produit."
+    },
+    {
+      "end_ms": 165500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 162540,
+      "text": "Et on va de suite la modifier ensemble."
+    },
+    {
+      "end_ms": 170000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 168960,
+      "text": "Alors sac."
+    },
+    {
+      "end_ms": 173020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 172180,
+      "text": "Sac à main."
+    },
+    {
+      "end_ms": 176660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 176140,
+      "text": "Impeccable."
+    },
+    {
+      "end_ms": 180020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 178160,
+      "text": "Donc normalement elle est réécrite."
+    },
+    {
+      "end_ms": 183700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 180280,
+      "text": "Donc là le problème c'était qu'on parlait de la surface en cuir."
+    },
+    {
+      "end_ms": 185100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 183840,
+      "text": "Alors que ce n'est pas du cuir."
+    },
+    {
+      "end_ms": 186240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 185720,
+      "text": "Effectivement."
+    },
+    {
+      "end_ms": 187840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 187220,
+      "text": "Et donc là maintenant."
+    },
+    {
+      "end_ms": 191840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 190380,
+      "text": "Si je mets métal."
+    },
+    {
+      "end_ms": 193940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 192460,
+      "text": "Le cadran rectangulaire en métal."
+    },
+    {
+      "end_ms": 196700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 194160,
+      "text": "Ok donc celle-là elle a bien été réécrite."
+    },
+    {
+      "end_ms": 199060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 197660,
+      "text": "Donc j'ai corrigé le premier problème."
+    },
+    {
+      "end_ms": 200720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 199200,
+      "text": "On va dire du produit qui aurait pu poser problème."
+    },
+    {
+      "end_ms": 203180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 201320,
+      "text": "Référence répétée à Dali Salvatore Dali."
+    },
+    {
+      "end_ms": 207080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 203400,
+      "text": "Tu as au moins deux produits qui reprennent explicitement Dali et Salvatore Dali."
+    },
+    {
+      "end_ms": 208560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 207180,
+      "text": "Dans les titres, les images, alt etc."
+    },
+    {
+      "end_ms": 211780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 209220,
+      "text": "Donc ça pourrait poser des problèmes."
+    },
+    {
+      "end_ms": 214360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 212140,
+      "text": "Je suis assez d'accord avec ce qu'il dit."
+    },
+    {
+      "end_ms": 215620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 214460,
+      "text": "Donc pour ne pas prendre de risque."
+    },
+    {
+      "end_ms": 219000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 215620,
+      "text": "Je vais tout simplement masquer les produits en question."
+    },
+    {
+      "end_ms": 226200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 220140,
+      "text": "Donc ici je vais faire exclure des canaux de vente."
+    },
+    {
+      "end_ms": 232820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 229580,
+      "text": "Je vais faire exclure le produit de tous les canaux de vente."
+    },
+    {
+      "end_ms": 235700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 233520,
+      "text": "Et l'autre qui pourrait poser problème."
+    },
+    {
+      "end_ms": 238860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 237760,
+      "text": "C'est celle-ci."
+    },
+    {
+      "end_ms": 243080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 242080,
+      "text": "Je crois que."
+    },
+    {
+      "end_ms": 247160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 244560,
+      "text": "On fait référence à Dali également."
+    },
+    {
+      "end_ms": 252860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 251360,
+      "text": "Bon alors c'est dans les Biles, alt."
+    },
+    {
+      "end_ms": 261920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 260380,
+      "text": "Bon c'est assez minime."
+    },
+    {
+      "end_ms": 264820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 262440,
+      "text": "Bon c'est vraiment ce que je pense que ça ne va pas poser trop de problèmes."
+    },
+    {
+      "end_ms": 265320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 264960,
+      "text": "Je vais la garder."
+    },
+    {
+      "end_ms": 267400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 266240,
+      "text": "C'est juste les balises, alt."
+    },
+    {
+      "end_ms": 270880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 269080,
+      "text": "Incohérence sur la livraison gratuite."
+    },
+    {
+      "end_ms": 272500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 271120,
+      "text": "Alors là c'est le plus gros problème."
+    },
+    {
+      "end_ms": 278000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 272640,
+      "text": "Je peux vous garantir que si j'avais lancé en l'état le site."
+    },
+    {
+      "end_ms": 279680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 278140,
+      "text": "On aurait été bloqué direct."
+    },
+    {
+      "end_ms": 282160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 280220,
+      "text": "Donc ça faudra peut-être que j'aille le modifier dans les templates."
+    },
+    {
+      "end_ms": 283040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 282320,
+      "text": "Que vous ne vous trompiez pas."
+    },
+    {
+      "end_ms": 285500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 283540,
+      "text": "Mais vu que moi j'ai mis une livraison payante."
+    },
+    {
+      "end_ms": 286580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 285600,
+      "text": "Finalement j'ai changé d'avis."
+    },
+    {
+      "end_ms": 288140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 286760,
+      "text": "J'ai mis une livraison payante."
+    },
+    {
+      "end_ms": 289200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 288480,
+      "text": "Le souci."
+    },
+    {
+      "end_ms": 290520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 289960,
+      "text": "Et que."
+    },
+    {
+      "end_ms": 293340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 290740,
+      "text": "On va aller dans les politiques pour les modifier directement."
+    },
+    {
+      "end_ms": 298040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 296860,
+      "text": "Tout, tout, tout, tout, tout."
+    },
+    {
+      "end_ms": 300600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 298540,
+      "text": "Politique d'expédition."
+    },
+    {
+      "end_ms": 304960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 301160,
+      "text": "Ici on indique donc qu'on a une livraison qui est gratuite."
+    },
+    {
+      "end_ms": 306680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 305320,
+      "text": "Mais c'est complètement faux."
+    },
+    {
+      "end_ms": 313540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 307080,
+      "text": "Donc nous il faut qu'on mette frais de livraison."
+    },
+    {
+      "end_ms": 318460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 314680,
+      "text": "Et donc je crois que d'ailleurs je vais demander de reformuler la phrase."
+    },
+    {
+      "end_ms": 321960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 321440,
+      "text": "Nickel."
+    },
+    {
+      "end_ms": 332940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 332580,
+      "text": "Hop."
+    },
+    {
+      "end_ms": 334180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 333300,
+      "text": "Je vais faire ça."
+    },
+    {
+      "end_ms": 338140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 334360,
+      "text": "La livraison est offerte à partir de 49 d'achat pour les commandes inférieures à la corn offre."
+    },
+    {
+      "end_ms": 340240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 338460,
+      "text": "Les frais de livraison appliqués."
+    },
+    {
+      "end_ms": 343800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 343120,
+      "text": "Ce sont de."
+    },
+    {
+      "end_ms": 345300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 343920,
+      "text": "Et je ne me rappelle plus combien il y en avait dit."
+    },
+    {
+      "end_ms": 360360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 357240,
+      "text": "Il me faut une reluge qui soit en dessous de 49."
+    },
+    {
+      "end_ms": 361380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 360940,
+      "text": "Donc nickel."
+    },
+    {
+      "end_ms": 362880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 362400,
+      "text": "Commander."
+    },
+    {
+      "end_ms": 367160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 366060,
+      "text": "Je ne vais pas faire ça."
+    },
+    {
+      "end_ms": 374620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 370640,
+      "text": "On va faire expédition et livraison."
+    },
+    {
+      "end_ms": 380920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 380380,
+      "text": "D'ailleurs."
+    },
+    {
+      "end_ms": 386480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 383560,
+      "text": "J'ai fait une petite faute à cet endroit-là."
+    },
+    {
+      "end_ms": 387340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 386720,
+      "text": "J'ai oublié de la corriger."
+    },
+    {
+      "end_ms": 388400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 388060,
+      "text": "Standard."
+    },
+    {
+      "end_ms": 389380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 388660,
+      "text": "Livraison standard."
+    },
+    {
+      "end_ms": 391940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 389840,
+      "text": "Et on a dit que c'était 4,90."
+    },
+    {
+      "end_ms": 392700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 392320,
+      "text": "C'est bon."
+    },
+    {
+      "end_ms": 394620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 393580,
+      "text": "Donc ici."
+    },
+    {
+      "end_ms": 396600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 395080,
+      "text": "On retourne dans politique."
+    },
+    {
+      "end_ms": 401140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 399980,
+      "text": "Politique d'expédition."
+    },
+    {
+      "end_ms": 402560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 401880,
+      "text": "Donc frais de livraison."
+    },
+    {
+      "end_ms": 404980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 402680,
+      "text": "La livraison est offerte à partir de 49 euros d'achat."
+    },
+    {
+      "end_ms": 407760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 404980,
+      "text": "Pour toute commande inférieure à la corn 9,90."
+    },
+    {
+      "end_ms": 414080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 407860,
+      "text": "Les frais de livraison applicables sont de 4,90 euros."
+    },
+    {
+      "end_ms": 415160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 414080,
+      "text": "Euro, euro, euro."
+    },
+    {
+      "end_ms": 416640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 415620,
+      "text": "Que je viens copier."
+    },
+    {
+      "end_ms": 425460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 424080,
+      "text": "4,90 euros."
+    },
+    {
+      "end_ms": 427200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 426600,
+      "text": "Donc ici."
+    },
+    {
+      "end_ms": 428000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 427480,
+      "text": "On est pas mal."
+    },
+    {
+      "end_ms": 428700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 428400,
+      "text": "Ensuite."
+    },
+    {
+      "end_ms": 430440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 429540,
+      "text": "Il faut que je regarde."
+    },
+    {
+      "end_ms": 431880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 430520,
+      "text": "Je crois qu'il y avait encore quelques coquilles."
+    },
+    {
+      "end_ms": 440640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 438640,
+      "text": "Alors ça c'est simplement qu'il ne récupère pas le code."
+    },
+    {
+      "end_ms": 442480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 441520,
+      "text": "Mais effectivement."
+    },
+    {
+      "end_ms": 443760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 442840,
+      "text": "C'est un bon point."
+    },
+    {
+      "end_ms": 445000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 444100,
+      "text": "Donc bien vérifié."
+    },
+    {
+      "end_ms": 447300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 446240,
+      "text": "Donc nous on indique."
+    },
+    {
+      "end_ms": 450760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 449120,
+      "text": "Qu'on est entre 7 et 10 jours."
+    },
+    {
+      "end_ms": 452580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 451420,
+      "text": "Donc ici faire attention que."
+    },
+    {
+      "end_ms": 453800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 453040,
+      "text": "Livrer chez vous."
+    },
+    {
+      "end_ms": 456660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 454040,
+      "text": "Ça correspond bien à ce qu'on avait dit."
+    },
+    {
+      "end_ms": 460380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 457100,
+      "text": "C'est à dire entre 7 et 10 jours."
+    },
+    {
+      "end_ms": 462180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 460580,
+      "text": "Mais hors week-end."
+    },
+    {
+      "end_ms": 462680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 462420,
+      "text": "Et je refais."
+    },
+    {
+      "end_ms": 463360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 462940,
+      "text": "Donc là."
+    },
+    {
+      "end_ms": 464040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 463540,
+      "text": "Si on fait le calcul."
+    },
+    {
+      "end_ms": 465500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 464040,
+      "text": "Moi je l'avais déjà fait de mon côté."
+    },
+    {
+      "end_ms": 466620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 465900,
+      "text": "Je sais que c'est bon."
+    },
+    {
+      "end_ms": 473080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 472020,
+      "text": "Vraiment je prends bien le temps."
+    },
+    {
+      "end_ms": 473920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 473240,
+      "text": "Sur cette partie là."
+    },
+    {
+      "end_ms": 475300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 474260,
+      "text": "Il faut vraiment vraiment."
+    },
+    {
+      "end_ms": 476520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 475520,
+      "text": "Rechecker absolument."
+    },
+    {
+      "end_ms": 478440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 478020,
+      "text": "Tout ce qu'il y a."
+    },
+    {
+      "end_ms": 481540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 480920,
+      "text": "Le problème."
+    },
+    {
+      "end_ms": 482340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 481860,
+      "text": "Mal préparé."
+    },
+    {
+      "end_ms": 483500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 483180,
+      "text": "Ok."
+    },
+    {
+      "end_ms": 484660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 483700,
+      "text": "Bon ça c'était vraiment la première partie."
+    },
+    {
+      "end_ms": 486460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 485080,
+      "text": "J'ai demandé d'aller un peu plus loin."
+    },
+    {
+      "end_ms": 489840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 489140,
+      "text": "Alors d'ailleurs."
+    },
+    {
+      "end_ms": 490320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 490160,
+      "text": "Hop."
+    },
+    {
+      "end_ms": 491080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 490500,
+      "text": "Super point."
+    },
+    {
+      "end_ms": 492200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 491840,
+      "text": "Ici."
+    },
+    {
+      "end_ms": 493780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 493220,
+      "text": "Pour le moment."
+    },
+    {
+      "end_ms": 494500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 493900,
+      "text": "Moi je n'ai pas embêté."
+    },
+    {
+      "end_ms": 495120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 494620,
+      "text": "Je vais juste."
+    },
+    {
+      "end_ms": 496380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 495220,
+      "text": "Je n'ai que configuré la France."
+    },
+    {
+      "end_ms": 497580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 496480,
+      "text": "Donc je vais le lancer sur la France."
+    },
+    {
+      "end_ms": 498680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 498200,
+      "text": "Donc ici."
+    },
+    {
+      "end_ms": 499740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 498720,
+      "text": "Dans politique d'expédition."
+    },
+    {
+      "end_ms": 502200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 500460,
+      "text": "Je vais enlever Belgique et Suisse."
+    },
+    {
+      "end_ms": 503540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 502520,
+      "text": "Je ne vais mettre que France pour le moment."
+    },
+    {
+      "end_ms": 507340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 506020,
+      "text": "Et donc du coup."
+    },
+    {
+      "end_ms": 510120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 508960,
+      "text": "Politique d'expédition."
+    },
+    {
+      "end_ms": 512360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 511500,
+      "text": "Or j'ai venu."
+    },
+    {
+      "end_ms": 514900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 512720,
+      "text": "Assure les livraisons dans le pays."
+    },
+    {
+      "end_ms": 525000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 521620,
+      "text": "Assure les livraisons dans le pays."
+    },
+    {
+      "end_ms": 525500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 525260,
+      "text": "Avec un."
+    },
+    {
+      "end_ms": 526040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 525680,
+      "text": "Et c'est mieux."
+    },
+    {
+      "end_ms": 527020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 526260,
+      "text": "Suivant France."
+    },
+    {
+      "end_ms": 529180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 528740,
+      "text": "D'ailleurs."
+    },
+    {
+      "end_ms": 531780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 531120,
+      "text": "Suivant."
+    },
+    {
+      "end_ms": 532340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 532080,
+      "text": "Sans S."
+    },
+    {
+      "end_ms": 535640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 535100,
+      "text": "Ok."
+    },
+    {
+      "end_ms": 537200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 536480,
+      "text": "Reprenons ça."
+    },
+    {
+      "end_ms": 539440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 538580,
+      "text": "Donc ici."
+    },
+    {
+      "end_ms": 541240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 539720,
+      "text": "Ce que tu dois configurer dans le GMC."
+    },
+    {
+      "end_ms": 541840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 541400,
+      "text": "Et sinon voilà."
+    },
+    {
+      "end_ms": 542320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 542020,
+      "text": "A part ça."
+    },
+    {
+      "end_ms": 543060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 542460,
+      "text": "Tout était bon."
+    },
+    {
+      "end_ms": 544200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 543480,
+      "text": "Sur le site."
+    },
+    {
+      "end_ms": 546440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 544260,
+      "text": "Il n'y avait pas tant de problèmes que ça."
+    },
+    {
+      "end_ms": 547920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 547380,
+      "text": "Juste."
+    },
+    {
+      "end_ms": 548940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 548000,
+      "text": "Moi j'avais remarqué."
+    },
+    {
+      "end_ms": 550620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 549180,
+      "text": "Une toute petite incohérence."
+    },
+    {
+      "end_ms": 551640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 550780,
+      "text": "Mais ce n'est pas forcément."
+    },
+    {
+      "end_ms": 552780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 551880,
+      "text": "Le plus grave."
+    },
+    {
+      "end_ms": 553680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 553320,
+      "text": "Ici."
+    },
+    {
+      "end_ms": 554240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 553960,
+      "text": "On a."
+    },
+    {
+      "end_ms": 556860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 554900,
+      "text": "0.9 à 18 heures."
+    },
+    {
+      "end_ms": 558660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 558120,
+      "text": "Ici."
+    },
+    {
+      "end_ms": 559560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 558920,
+      "text": "On a."
+    },
+    {
+      "end_ms": 561560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 559840,
+      "text": "0.9 à 18 heures."
+    },
+    {
+      "end_ms": 562880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 561560,
+      "text": "Et sur la page de contact."
+    },
+    {
+      "end_ms": 564100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 563360,
+      "text": "On a."
+    },
+    {
+      "end_ms": 564460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 564400,
+      "text": "De."
+    },
+    {
+      "end_ms": 566660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 565600,
+      "text": "9 à 18."
+    },
+    {
+      "end_ms": 568080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 566980,
+      "text": "Sans le 0.9."
+    },
+    {
+      "end_ms": 568780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 568520,
+      "text": "Donc ça."
+    },
+    {
+      "end_ms": 569400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 568840,
+      "text": "Je vais aller le corriger."
+    },
+    {
+      "end_ms": 571040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 569660,
+      "text": "C'est vraiment un tout petit détail."
+    },
+    {
+      "end_ms": 572080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 571280,
+      "text": "Mais pour vous dire."
+    },
+    {
+      "end_ms": 572640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 572140,
+      "text": "À quel point."
+    },
+    {
+      "end_ms": 574160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 572780,
+      "text": "Il faut être minutieux."
+    },
+    {
+      "end_ms": 574680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 574280,
+      "text": "Précis."
+    },
+    {
+      "end_ms": 575920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 574920,
+      "text": "Et connaître son site."
+    },
+    {
+      "end_ms": 576840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 576040,
+      "text": "Sur le bout des doigts."
+    },
+    {
+      "end_ms": 579340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 577780,
+      "text": "A force de passer dessus."
+    },
+    {
+      "end_ms": 579820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 579480,
+      "text": "Et de vraiment."
+    },
+    {
+      "end_ms": 580780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 580080,
+      "text": "Tout corriger."
+    },
+    {
+      "end_ms": 582000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 581620,
+      "text": "Donc là."
+    },
+    {
+      "end_ms": 582440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 582300,
+      "text": "Hop."
+    },
+    {
+      "end_ms": 582960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 582900,
+      "text": "Hop."
+    },
+    {
+      "end_ms": 583940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 583160,
+      "text": "On va aller dans."
+    },
+    {
+      "end_ms": 585840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 585380,
+      "text": "Page."
+    },
+    {
+      "end_ms": 587360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 586900,
+      "text": "Contact."
+    },
+    {
+      "end_ms": 591640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 590160,
+      "text": "Et on va tout simplement."
+    },
+    {
+      "end_ms": 592840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 592380,
+      "text": "Corriger."
+    },
+    {
+      "end_ms": 593600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 593000,
+      "text": "On va mettre 0."
+    },
+    {
+      "end_ms": 594860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 594120,
+      "text": "C'est bête."
+    },
+    {
+      "end_ms": 595200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 595120,
+      "text": "Mais."
+    },
+    {
+      "end_ms": 597220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 596340,
+      "text": "Ça permet vraiment."
+    },
+    {
+      "end_ms": 597620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 597400,
+      "text": "D'avoir."
+    },
+    {
+      "end_ms": 598660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 598020,
+      "text": "De la cohérence."
+    },
+    {
+      "end_ms": 599020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 598800,
+      "text": "De partout."
+    },
+    {
+      "end_ms": 600280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 599780,
+      "text": "Donc je vais."
+    },
+    {
+      "end_ms": 601020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 600400,
+      "text": "Refaire encore."
+    },
+    {
+      "end_ms": 601580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 601240,
+      "text": "Un check."
+    },
+    {
+      "end_ms": 602420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 601700,
+      "text": "De toutes les pages."
+    },
+    {
+      "end_ms": 603940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 602880,
+      "text": "Je vous invite également."
+    },
+    {
+      "end_ms": 604240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 604060,
+      "text": "A faire."
+    },
+    {
+      "end_ms": 604700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 604360,
+      "text": "C'est vraiment."
+    },
+    {
+      "end_ms": 605800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 604780,
+      "text": "L'étape la plus importante."
+    },
+    {
+      "end_ms": 606580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 606040,
+      "text": "Soyez vraiment."
+    },
+    {
+      "end_ms": 607120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 606720,
+      "text": "Précié."
+    },
+    {
+      "end_ms": 607660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 607300,
+      "text": "Rigoureux."
+    },
+    {
+      "end_ms": 608440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 608200,
+      "text": "Sur."
+    },
+    {
+      "end_ms": 609700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 608900,
+      "text": "Cette étape là."
+    },
+    {
+      "end_ms": 610380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 610060,
+      "text": "De vraiment."
+    },
+    {
+      "end_ms": 610780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 610460,
+      "text": "Repasser."
+    },
+    {
+      "end_ms": 611580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 610900,
+      "text": "Tout votre site."
+    },
+    {
+      "end_ms": 612660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 612120,
+      "text": "Aidez-vous."
+    },
+    {
+      "end_ms": 613060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 612820,
+      "text": "L'IA."
+    },
+    {
+      "end_ms": 613680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 613280,
+      "text": "Demandez-lui."
+    },
+    {
+      "end_ms": 614420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 613760,
+      "text": "De scanner les pages."
+    },
+    {
+      "end_ms": 615760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 614880,
+      "text": "De vous relever."
+    },
+    {
+      "end_ms": 616480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 615780,
+      "text": "La moindre incohérence."
+    },
+    {
+      "end_ms": 617120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 616540,
+      "text": "Qui pourrait y avoir."
+    },
+    {
+      "end_ms": 618300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 617560,
+      "text": "C'est vraiment."
+    },
+    {
+      "end_ms": 619560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 618860,
+      "text": "Hyper important."
+    },
+    {
+      "end_ms": 620320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 619800,
+      "text": "Avant de passer."
+    },
+    {
+      "end_ms": 620820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 620500,
+      "text": "A la suite."
+    },
+    {
+      "end_ms": 621220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 621000,
+      "text": "Et donc."
+    },
+    {
+      "end_ms": 621660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 621240,
+      "text": "On se retrouve."
+    },
+    {
+      "end_ms": 622320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 621920,
+      "text": "Prochainement."
+    },
+    {
+      "end_ms": 623540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 622480,
+      "text": "Pour lancer directement."
+    }
+  ]
+}

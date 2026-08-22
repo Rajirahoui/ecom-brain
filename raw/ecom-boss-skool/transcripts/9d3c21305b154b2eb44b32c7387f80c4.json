@@ -1,0 +1,1240 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "614faba7ba824ba5fa7cd615b7a217cde6689902c178fa9254572ffb336cd26a",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "9d3c21305b154b2eb44b32c7387f80c4",
+    "media_duration_ms": 321968,
+    "module": "module-05",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/3312bd52?md=9d3c21305b154b2eb44b32c7387f80c4",
+    "status": "qa-passed",
+    "title": "C - Préparer son Q4"
+  },
+  "segments": [
+    {
+      "end_ms": 3760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 1680,
+      "text": "Le Q4, qu'est-ce que le Q4 ?"
+    },
+    {
+      "end_ms": 7040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 3760,
+      "text": "Le Q4, c'est la période la plus rentable de l'année en e-commerce."
+    },
+    {
+      "end_ms": 11700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 7540,
+      "text": "Donc, le Q4, c'est juste le quatrième trimestre."
+    },
+    {
+      "end_ms": 15080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 11900,
+      "text": "C'est-à-dire janvier, février, mars, etc."
+    },
+    {
+      "end_ms": 17580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 15560,
+      "text": "Et donc là, en fait, c'est octobre, novembre, décembre."
+    },
+    {
+      "end_ms": 20300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 17700,
+      "text": "C'est les trois mois les plus rentables en e-commerce."
+    },
+    {
+      "end_ms": 24420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 20940,
+      "text": "Sur Google, c'est aussi le moment où la concurrence est plus forte,"
+    },
+    {
+      "end_ms": 26520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 24640,
+      "text": "donc où les clics coûtent plus cher,"
+    },
+    {
+      "end_ms": 29900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 27780,
+      "text": "mais par contre, où les taux de conversion explosent."
+    },
+    {
+      "end_ms": 32940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 30000,
+      "text": "Donc, l'objectif, c'est de tout préparer à l'avance"
+    },
+    {
+      "end_ms": 36520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 32940,
+      "text": "pour arriver dans le rush avec des campagnes déjà optimisées."
+    },
+    {
+      "end_ms": 37440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 36640,
+      "text": "Donc, comment faire ?"
+    },
+    {
+      "end_ms": 41060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 37440,
+      "text": "Déjà, avant tout, il faut comprendre un peu la dynamique du Q4 sur Google."
+    },
+    {
+      "end_ms": 45200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 41580,
+      "text": "Déjà, avant tout, octobre, c'est le moment où c'est un peu la phase de préparation"
+    },
+    {
+      "end_ms": 47460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 45200,
+      "text": "collecte de données, même avant, je dirais septembre."
+    },
+    {
+      "end_ms": 50740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 48760,
+      "text": "Novembre, c'est là où on a les gros événements."
+    },
+    {
+      "end_ms": 53200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 51320,
+      "text": "Donc, il y a French Day, je crois."
+    },
+    {
+      "end_ms": 55160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 53740,
+      "text": "Black Friday, non, French Day, c'est avant."
+    },
+    {
+      "end_ms": 59200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 55540,
+      "text": "Black Friday, Cyber Monday, préparation de Noël."
+    },
+    {
+      "end_ms": 61000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 59200,
+      "text": "Et après décembre, vente de Noël, du coup."
+    },
+    {
+      "end_ms": 63380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 61440,
+      "text": "Et après, il y a post-Noël où ça peut reprendre un peu."
+    },
+    {
+      "end_ms": 66720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 64380,
+      "text": "Les algos de Google, en fait, ils favorisent vraiment,"
+    },
+    {
+      "end_ms": 68280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 66860,
+      "text": "il faut vraiment savoir ce qu'ils favorisent,"
+    },
+    {
+      "end_ms": 71040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 68540,
+      "text": "les campagnes stables et historiques."
+    },
+    {
+      "end_ms": 73060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 71140,
+      "text": "Donc, il faut être actif avant tout ce que je vous ai dit."
+    },
+    {
+      "end_ms": 75320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 73480,
+      "text": "Avant novembre, avant décembre, il faut être actif."
+    },
+    {
+      "end_ms": 77880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 76000,
+      "text": "Toutes les campagnes qui sont lancées trop tard, en fait,"
+    },
+    {
+      "end_ms": 79820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 77980,
+      "text": "c'est trop tard parce qu'on n'a pas assez accumulé de data"
+    },
+    {
+      "end_ms": 81720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 80220,
+      "text": "et on ne prend pas la vague, en fait."
+    },
+    {
+      "end_ms": 83560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 82420,
+      "text": "Donc, ce qu'il faut faire en avance,"
+    },
+    {
+      "end_ms": 86640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 83740,
+      "text": "c'est déjà avant tout préparer son feed produit, logique."
+    },
+    {
+      "end_ms": 89800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 87080,
+      "text": "On pourrait vérifier qu'il n'y a aucune erreur ou suspension dans le GMC."
+    },
+    {
+      "end_ms": 91900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 90020,
+      "text": "C'est pour ça que moi, carrément, là, je suis à Dubaï, on est en août."
+    },
+    {
+      "end_ms": 93680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 92040,
+      "text": "Je fais tous mes shots maintenant."
+    },
+    {
+      "end_ms": 95560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 93960,
+      "text": "Moi, je sais d'avance que je n'ai pas de blocage"
+    },
+    {
+      "end_ms": 96800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 95560,
+      "text": "et que tout est good,"
+    },
+    {
+      "end_ms": 99260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 97380,
+      "text": "que mes images produits, elles sont bien,"
+    },
+    {
+      "end_ms": 101220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 99740,
+      "text": "que tout est bien pour le Merchant Center."
+    },
+    {
+      "end_ms": 102560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 101800,
+      "text": "Ensuite, autre chose,"
+    },
+    {
+      "end_ms": 104740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 103380,
+      "text": "ce que je fais pour mieux scaler,"
+    },
+    {
+      "end_ms": 107420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 105240,
+      "text": "comme je l'ai dit précédemment ou alors après,"
+    },
+    {
+      "end_ms": 109560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 107860,
+      "text": "vous allez voir, je vais vous montrer comment scaler."
+    },
+    {
+      "end_ms": 111700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 109660,
+      "text": "En fait, le but, c'est d'arriver au Q4"
+    },
+    {
+      "end_ms": 113520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 111700,
+      "text": "avec une boutique qui est déjà scalée."
+    },
+    {
+      "end_ms": 115900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 113800,
+      "text": "Parce que si vous arrivez et que vous êtes en train de scaler,"
+    },
+    {
+      "end_ms": 118140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 116380,
+      "text": "si vous avez payé des CPC plus cher,"
+    },
+    {
+      "end_ms": 119020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 118220,
+      "text": "vous allez toujours scaler."
+    },
+    {
+      "end_ms": 121000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 119280,
+      "text": "À l'inverse, si vous arrivez et que vous avez déjà scalé,"
+    },
+    {
+      "end_ms": 122800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 121080,
+      "text": "donc quand vous avez fait votre shop en août"
+    },
+    {
+      "end_ms": 123920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 122800,
+      "text": "et que vous arrivez en septembre,"
+    },
+    {
+      "end_ms": 124840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 123960,
+      "text": "vous êtes déjà sur la vague,"
+    },
+    {
+      "end_ms": 126160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 125240,
+      "text": "et bien après, vous allez bien la prendre."
+    },
+    {
+      "end_ms": 127560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 126340,
+      "text": "Je ne sais pas si vous captez,"
+    },
+    {
+      "end_ms": 130540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 127740,
+      "text": "mais l'objectif, c'est de scaler avant cette période-là."
+    },
+    {
+      "end_ms": 131720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 130540,
+      "text": "Parce que ça vous coûtera moins cher."
+    },
+    {
+      "end_ms": 134160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 133220,
+      "text": "Et donc, comme je l'ai dit,"
+    },
+    {
+      "end_ms": 135900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 134260,
+      "text": "l'objectif, c'est d'entrer en novembre"
+    },
+    {
+      "end_ms": 137920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 135900,
+      "text": "avec déjà un historique de conversion qui est solide"
+    },
+    {
+      "end_ms": 139460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 137920,
+      "text": "pour pouvoir ensuite passer en PerfMax."
+    },
+    {
+      "end_ms": 140780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 139900,
+      "text": "Regardez à la fin du module,"
+    },
+    {
+      "end_ms": 142460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 140920,
+      "text": "je vous montre comment passer en PerfMax."
+    },
+    {
+      "end_ms": 143980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 142720,
+      "text": "L'objectif, c'est d'arriver au Q4"
+    },
+    {
+      "end_ms": 146880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 143980,
+      "text": "avec une PerfMax bien optimisée à ce niveau-là"
+    },
+    {
+      "end_ms": 148500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 146880,
+      "text": "et d'avoir au moins deux, trois semaines"
+    },
+    {
+      "end_ms": 151160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 149620,
+      "text": "de campagne active avant le rush"
+    },
+    {
+      "end_ms": 153960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 151160,
+      "text": "pour avoir un algorithme qui est vraiment très puissant."
+    },
+    {
+      "end_ms": 155720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 154560,
+      "text": "Donc pour ça, évidemment,"
+    },
+    {
+      "end_ms": 158360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 155960,
+      "text": "il faut avoir une enveloppe budgétaire un peu plus élevée"
+    },
+    {
+      "end_ms": 159820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 158360,
+      "text": "si vous faites des produits à haute marge"
+    },
+    {
+      "end_ms": 163900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 159820,
+      "text": "ou si vous avez des mots-clés qui sont très recherchés"
+    },
+    {
+      "end_ms": 164760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 163900,
+      "text": "parce que ça augmente,"
+    },
+    {
+      "end_ms": 166160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 164860,
+      "text": "ou d'avoir des produits cadeaux parce que ça augmente."
+    },
+    {
+      "end_ms": 168260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 167660,
+      "text": "Ensuite, voilà,"
+    },
+    {
+      "end_ms": 170300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 168560,
+      "text": "si vous êtes dans la recherche produit,"
+    },
+    {
+      "end_ms": 171160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 170420,
+      "text": "vous regardez ce module,"
+    },
+    {
+      "end_ms": 172040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 171280,
+      "text": "d'ailleurs ce qui n'est pas normal,"
+    },
+    {
+      "end_ms": 174340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 172200,
+      "text": "pourquoi êtes-vous dans le module Scaling ?"
+    },
+    {
+      "end_ms": 177000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 174940,
+      "text": "Vous pouvez préparer votre Q4"
+    },
+    {
+      "end_ms": 180360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 177000,
+      "text": "avec des produits divers ou des produits cadeaux."
+    },
+    {
+      "end_ms": 182840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 181120,
+      "text": "Typiquement, je n'ai pas d'idée là en fait,"
+    },
+    {
+      "end_ms": 184220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 183020,
+      "text": "mais regardez autour de vous,"
+    },
+    {
+      "end_ms": 186940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 184340,
+      "text": "il y a souvent des produits qui s'offrent à Noël"
+    },
+    {
+      "end_ms": 188980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 186940,
+      "text": "et c'est souvent des produits qui se vendent du coup au Q4,"
+    },
+    {
+      "end_ms": 190380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 189440,
+      "text": "qui se vendent au Black Friday,"
+    },
+    {
+      "end_ms": 191480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 190520,
+      "text": "qui se vendent avant Noël"
+    },
+    {
+      "end_ms": 192760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 191480,
+      "text": "et c'est les meilleurs produits."
+    },
+    {
+      "end_ms": 193740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 193280,
+      "text": "Et ceux-là,"
+    },
+    {
+      "end_ms": 195640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 193800,
+      "text": "essayez de les lancer du coup vers septembre, octobre"
+    },
+    {
+      "end_ms": 197800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 196160,
+      "text": "pour arriver sur la vague"
+    },
+    {
+      "end_ms": 201240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 197800,
+      "text": "et arriver à bien la prendre en fin novembre."
+    },
+    {
+      "end_ms": 202520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 201480,
+      "text": "Comme ça, les produits cadeaux,"
+    },
+    {
+      "end_ms": 203160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 202760,
+      "text": "vous allez voir,"
+    },
+    {
+      "end_ms": 203780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 203280,
+      "text": "c'est une baguerie."
+    },
+    {
+      "end_ms": 205560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 204520,
+      "text": "sur un produit normal,"
+    },
+    {
+      "end_ms": 206660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 205760,
+      "text": "imaginons que tu vends,"
+    },
+    {
+      "end_ms": 207700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 207220,
+      "text": "je ne sais pas,"
+    },
+    {
+      "end_ms": 208300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 207840,
+      "text": "n'importe quoi,"
+    },
+    {
+      "end_ms": 210100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 208380,
+      "text": "une table ou des luminaires,"
+    },
+    {
+      "end_ms": 210640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 210200,
+      "text": "n'importe quoi,"
+    },
+    {
+      "end_ms": 212540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 211360,
+      "text": "ça vous allez faire plus 20%,"
+    },
+    {
+      "end_ms": 213580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 212540,
+      "text": "plus 30% de vente."
+    },
+    {
+      "end_ms": 214260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 213900,
+      "text": "Par contre,"
+    },
+    {
+      "end_ms": 215020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 214360,
+      "text": "un produit cadeau,"
+    },
+    {
+      "end_ms": 216400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 215100,
+      "text": "ça peut être plus 100%,"
+    },
+    {
+      "end_ms": 217260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 216400,
+      "text": "plus 200%,"
+    },
+    {
+      "end_ms": 217940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 217260,
+      "text": "plus 300%."
+    },
+    {
+      "end_ms": 218160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 217940,
+      "text": "Vraiment,"
+    },
+    {
+      "end_ms": 218600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 218260,
+      "text": "c'est violent."
+    },
+    {
+      "end_ms": 219640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 219140,
+      "text": "C'est très violent."
+    },
+    {
+      "end_ms": 221580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 220580,
+      "text": "Et du mieux,"
+    },
+    {
+      "end_ms": 222640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 221760,
+      "text": "c'est compliqué à trouver,"
+    },
+    {
+      "end_ms": 224520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 222760,
+      "text": "mais essayez de trouver des produits cadeaux divers."
+    },
+    {
+      "end_ms": 225520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 225200,
+      "text": "Alors là,"
+    },
+    {
+      "end_ms": 226440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 225600,
+      "text": "c'est le pompon."
+    },
+    {
+      "end_ms": 227660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 226820,
+      "text": "J'en ai en tête,"
+    },
+    {
+      "end_ms": 228420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 227800,
+      "text": "mais vu que je suis dessus,"
+    },
+    {
+      "end_ms": 228980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 228520,
+      "text": "je ne vais pas vous dire,"
+    },
+    {
+      "end_ms": 230840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 229400,
+      "text": "mais j'ai un produit"
+    },
+    {
+      "end_ms": 232500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 230840,
+      "text": "où c'est très violent,"
+    },
+    {
+      "end_ms": 234380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 232880,
+      "text": "où vous pouvez faire des gros sous"
+    },
+    {
+      "end_ms": 235020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 234380,
+      "text": "sur le court terme."
+    },
+    {
+      "end_ms": 235720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 235360,
+      "text": "Par contre,"
+    },
+    {
+      "end_ms": 236120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 235820,
+      "text": "c'est court terme"
+    },
+    {
+      "end_ms": 236460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 236120,
+      "text": "parce que du coup,"
+    },
+    {
+      "end_ms": 237820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 236520,
+      "text": "c'est un produit à la fois cadeau,"
+    },
+    {
+      "end_ms": 238400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 237900,
+      "text": "donc plutôt Noël,"
+    },
+    {
+      "end_ms": 239000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 238460,
+      "text": "et à la fois hiver,"
+    },
+    {
+      "end_ms": 239840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 239100,
+      "text": "donc c'est typiquement le genre de trucs"
+    },
+    {
+      "end_ms": 240580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 239840,
+      "text": "qui se fera Noël."
+    },
+    {
+      "end_ms": 242660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 241480,
+      "text": "Mais essayez de regarder autour de vous,"
+    },
+    {
+      "end_ms": 243580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 242780,
+      "text": "parlez-en à TchagPT,"
+    },
+    {
+      "end_ms": 244420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 243660,
+      "text": "il va vous donner des idées"
+    },
+    {
+      "end_ms": 244900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 244420,
+      "text": "à ce niveau-là"
+    },
+    {
+      "end_ms": 246680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 244900,
+      "text": "de produits qui peuvent vraiment être top."
+    },
+    {
+      "end_ms": 247720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 247520,
+      "text": "Donc,"
+    },
+    {
+      "end_ms": 249200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 248920,
+      "text": "voilà,"
+    },
+    {
+      "end_ms": 250040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 249460,
+      "text": "je crois que c'est tout."
+    },
+    {
+      "end_ms": 251680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 250880,
+      "text": "Analysez bien les produits"
+    },
+    {
+      "end_ms": 252820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 251680,
+      "text": "qui se vendent le plus,"
+    },
+    {
+      "end_ms": 254440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 253500,
+      "text": "mettez la priorité dessus,"
+    },
+    {
+      "end_ms": 254860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 254520,
+      "text": "et c'est parti."
+    },
+    {
+      "end_ms": 255920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 255020,
+      "text": "Et après le Q4 aussi,"
+    },
+    {
+      "end_ms": 256660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 256020,
+      "text": "comment ça se passe"
+    },
+    {
+      "end_ms": 258260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 257220,
+      "text": "une fois que vous avez passé"
+    },
+    {
+      "end_ms": 259100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 258260,
+      "text": "un bon Q4 ?"
+    },
+    {
+      "end_ms": 260380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 259100,
+      "text": "Continuez le retargeting,"
+    },
+    {
+      "end_ms": 261260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 260540,
+      "text": "donc le retargeting,"
+    },
+    {
+      "end_ms": 262120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 261340,
+      "text": "ça fonctionne comment ?"
+    },
+    {
+      "end_ms": 263620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 262120,
+      "text": "C'est sur PerfMax en fait,"
+    },
+    {
+      "end_ms": 264940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 263980,
+      "text": "ou juste si vous avez une PerfMax,"
+    },
+    {
+      "end_ms": 265820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 265020,
+      "text": "ça va continuer un petit peu,"
+    },
+    {
+      "end_ms": 266540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 265860,
+      "text": "vous allez avoir des ventes"
+    },
+    {
+      "end_ms": 267060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 266540,
+      "text": "après le Q4."
+    },
+    {
+      "end_ms": 267860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 267540,
+      "text": "Mais d'ailleurs,"
+    },
+    {
+      "end_ms": 269220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 268320,
+      "text": "entre Noël et Nouvel An,"
+    },
+    {
+      "end_ms": 270300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 269280,
+      "text": "vous allez voir que même parfois,"
+    },
+    {
+      "end_ms": 271220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 270420,
+      "text": "moi je coupe mes campagnes,"
+    },
+    {
+      "end_ms": 272260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 271840,
+      "text": "donc bof."
+    },
+    {
+      "end_ms": 272620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 272400,
+      "text": "Ah ouais,"
+    },
+    {
+      "end_ms": 273640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 272660,
+      "text": "aussi quelque chose à savoir"
+    },
+    {
+      "end_ms": 274340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 273640,
+      "text": "au niveau du Q4,"
+    },
+    {
+      "end_ms": 276000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 274980,
+      "text": "moi à partir du moment"
+    },
+    {
+      "end_ms": 276880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 276000,
+      "text": "où je sais que le client"
+    },
+    {
+      "end_ms": 278400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 276880,
+      "text": "ne va pas recevoir son produit"
+    },
+    {
+      "end_ms": 279300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 278400,
+      "text": "à Noël,"
+    },
+    {
+      "end_ms": 279740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 279440,
+      "text": "à temps,"
+    },
+    {
+      "end_ms": 281820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 280440,
+      "text": "et qu'il l'achète entre,"
+    },
+    {
+      "end_ms": 282920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 282600,
+      "text": "imaginons,"
+    },
+    {
+      "end_ms": 284420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 283140,
+      "text": "c'est vers le 17 décembre environ,"
+    },
+    {
+      "end_ms": 285560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 284600,
+      "text": "à partir du 17 décembre,"
+    },
+    {
+      "end_ms": 286520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 285560,
+      "text": "moi je coupe mes pubs,"
+    },
+    {
+      "end_ms": 288080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 286540,
+      "text": "ou alors je marque dans le header"
+    },
+    {
+      "end_ms": 289300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 288080,
+      "text": "comme quoi ça ne sera pas reçu"
+    },
+    {
+      "end_ms": 289880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 289300,
+      "text": "à temps à Noël."
+    },
+    {
+      "end_ms": 290860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 290260,
+      "text": "Parce que là,"
+    },
+    {
+      "end_ms": 292900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 291020,
+      "text": "si vous vendez encore"
+    },
+    {
+      "end_ms": 294720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 292900,
+      "text": "au 17 décembre,"
+    },
+    {
+      "end_ms": 295880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 295100,
+      "text": "et que la personne"
+    },
+    {
+      "end_ms": 296700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 295880,
+      "text": "n'a pas reçu à Noël"
+    },
+    {
+      "end_ms": 297540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 296700,
+      "text": "et qu'elle n'est pas contente,"
+    },
+    {
+      "end_ms": 298360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 297620,
+      "text": "il y a moyen que vous ayez"
+    },
+    {
+      "end_ms": 299660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 298360,
+      "text": "une grosse grosse vague"
+    },
+    {
+      "end_ms": 300240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 299660,
+      "text": "de litiges."
+    },
+    {
+      "end_ms": 301140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 300620,
+      "text": "Donc les litiges,"
+    },
+    {
+      "end_ms": 301400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 301280,
+      "text": "c'est,"
+    },
+    {
+      "end_ms": 302580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 301440,
+      "text": "attends j'ai vu ça enregistre,"
+    },
+    {
+      "end_ms": 303100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 302660,
+      "text": "les litiges,"
+    },
+    {
+      "end_ms": 304280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 303260,
+      "text": "c'est juste quand les gens"
+    },
+    {
+      "end_ms": 305480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 304280,
+      "text": "font opposition sur la carte,"
+    },
+    {
+      "end_ms": 306880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 305580,
+      "text": "donc évitez vraiment"
+    },
+    {
+      "end_ms": 307700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 306880,
+      "text": "de vendre des produits"
+    },
+    {
+      "end_ms": 308180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 307700,
+      "text": "où vous savez"
+    },
+    {
+      "end_ms": 310400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 308180,
+      "text": "que vous avez un délai de livraison"
+    },
+    {
+      "end_ms": 311080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 310400,
+      "text": "qui est long,"
+    },
+    {
+      "end_ms": 312900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 311940,
+      "text": "à des gens qui l'achètent"
+    },
+    {
+      "end_ms": 313520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 312900,
+      "text": "pour Noël,"
+    },
+    {
+      "end_ms": 315240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 314140,
+      "text": "surtout sur les produits cadeaux,"
+    },
+    {
+      "end_ms": 315640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 315240,
+      "text": "évitez."
+    },
+    {
+      "end_ms": 315900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 315760,
+      "text": "Par contre,"
+    },
+    {
+      "end_ms": 316840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 316000,
+      "text": "si vous vendez n'importe quoi,"
+    },
+    {
+      "end_ms": 317900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 317120,
+      "text": "des trucs qui n'ont rien à voir,"
+    },
+    {
+      "end_ms": 319420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 318300,
+      "text": "vous pouvez continuer à vendre,"
+    },
+    {
+      "end_ms": 320020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 319640,
+      "text": "évidemment."
+    },
+    {
+      "end_ms": 320780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 320680,
+      "text": "Merci."
+    }
+  ]
+}

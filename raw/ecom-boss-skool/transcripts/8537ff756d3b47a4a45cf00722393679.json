@@ -1,0 +1,1246 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "4b92f23a2e2d274414d8090d7f499513136a4a67c77ce301e59a86f6ac00f769",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "8537ff756d3b47a4a45cf00722393679",
+    "media_duration_ms": 773944,
+    "module": "module-04",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/12754e8f?md=8537ff756d3b47a4a45cf00722393679",
+    "status": "qa-passed",
+    "title": "I- Créer une campagne High Buy Intent"
+  },
+  "segments": [
+    {
+      "end_ms": 4200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "Nous allons maintenant voir comment lancer la campagne iBoy Intent."
+    },
+    {
+      "end_ms": 8080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 4400,
+      "text": "L'idée c'est vraiment d'aller chercher les mots-clés les plus rentables de la niche."
+    },
+    {
+      "end_ms": 12520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 8500,
+      "text": "Ici ça va vraiment dépendre sur quel marché vous allez vous lancer."
+    },
+    {
+      "end_ms": 16100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 12920,
+      "text": "Là pour le coup, chaque niche va avoir une structure de campagne différente."
+    },
+    {
+      "end_ms": 20860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 16440,
+      "text": "C'est pour ça que j'ai mis en place un process en utilisant l'IA pour vous aider au maximum."
+    },
+    {
+      "end_ms": 25000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 21880,
+      "text": "Ici l'exemple est un petit peu compliqué puisque sur les horloges murales,"
+    },
+    {
+      "end_ms": 29260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 25440,
+      "text": "on va aller chercher de la search sur un produit qui a un design,"
+    },
+    {
+      "end_ms": 31920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 29740,
+      "text": "non pas des caractéristiques, ce sera beaucoup plus simple."
+    },
+    {
+      "end_ms": 36340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 31960,
+      "text": "Par exemple sur un mot-clé comme caméra de chasse où là on recherche un produit,"
+    },
+    {
+      "end_ms": 39760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 36860,
+      "text": "là il va y avoir le côté design qui va rentrer en compte."
+    },
+    {
+      "end_ms": 42680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 39880,
+      "text": "Donc c'est vrai que la search sur ce type de niche est quand même un peu plus complexe,"
+    },
+    {
+      "end_ms": 44840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 42760,
+      "text": "mais on va voir ce qu'on peut mettre en place."
+    },
+    {
+      "end_ms": 48840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 45160,
+      "text": "Dans tous les cas, je le répète, ça dépendra vraiment de votre niche et des mots-clés qui seront présents."
+    },
+    {
+      "end_ms": 51440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 49420,
+      "text": "Donc déjà on va venir créer la campagne."
+    },
+    {
+      "end_ms": 55320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 51440,
+      "text": "Donc moi pour gagner du temps, je vais simplement dupliquer la campagne de branding."
+    },
+    {
+      "end_ms": 57080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 55600,
+      "text": "Comme ça vous aurez également la manipulation."
+    },
+    {
+      "end_ms": 64520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 57820,
+      "text": "Donc ici je vais juste cliquer sur modifier, je vais faire copier et je vais faire ctrl-v pour la coller."
+    },
+    {
+      "end_ms": 65760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 65360,
+      "text": "Tout simplement."
+    },
+    {
+      "end_ms": 71820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 66380,
+      "text": "Donc ici il va me demander de mettre en veille la nouvelle campagne."
+    },
+    {
+      "end_ms": 75160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 71940,
+      "text": "Une fois collée, je vais le mettre et je vais faire coller."
+    },
+    {
+      "end_ms": 80620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 75520,
+      "text": "En attendant, pour ce fameux process, je vous donne rendez-vous sur l'outil SEMrush."
+    },
+    {
+      "end_ms": 84880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 80620,
+      "text": "Ici on va simplement taper notre mot-clé principal."
+    },
+    {
+      "end_ms": 87200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 85480,
+      "text": "Donc moi par exemple ici c'est horloge mural."
+    },
+    {
+      "end_ms": 90820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 87540,
+      "text": "Si vous êtes sur la niche des caméras de chasse, ce sera caméra de chasse, etc."
+    },
+    {
+      "end_ms": 93400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 91360,
+      "text": "Donc ici je vais mettre horloge mural."
+    },
+    {
+      "end_ms": 101420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 94320,
+      "text": "Et je vais demander à SEMrush de m'extraire toute la liste de mots-clés dérivés de horloge mural sur la France."
+    },
+    {
+      "end_ms": 110420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 101420,
+      "text": "Et donc ici dans idées de mots-clés, je vais pouvoir voir les 15 000 mots-clés sur la niche autour de horloge mural."
+    },
+    {
+      "end_ms": 115420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 111740,
+      "text": "Donc ici bien évidemment on ne va pas lire les 15 000 mots-clés, ça prendrait beaucoup trop de temps."
+    },
+    {
+      "end_ms": 119280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 115540,
+      "text": "Et aujourd'hui on a la chance d'avoir des outils d'intelligence artificielle qui peuvent le faire."
+    },
+    {
+      "end_ms": 124400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 119280,
+      "text": "Donc l'idée ça va être simplement de décocher SERP features."
+    },
+    {
+      "end_ms": 125360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 124620,
+      "text": "Ça, ça ne sert à rien."
+    },
+    {
+      "end_ms": 128220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 126060,
+      "text": "Et le reste on peut le laisser cocher."
+    },
+    {
+      "end_ms": 133300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 128800,
+      "text": "Ensuite je vais venir exporter cette liste en CSV tout simplement."
+    },
+    {
+      "end_ms": 136240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 134980,
+      "text": "Là c'est la première étape."
+    },
+    {
+      "end_ms": 139260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 136460,
+      "text": "Comme ça on va faire travailler l'IA sur l'ensemble de notre cluster de mots-clés."
+    },
+    {
+      "end_ms": 142640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 139260,
+      "text": "Et on va lui demander d'extraire les mots-clés les plus rentables."
+    },
+    {
+      "end_ms": 146260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 143220,
+      "text": "Je vais juste revenir pour voir si la campagne s'est bien dupliquée."
+    },
+    {
+      "end_ms": 148600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 147120,
+      "text": "Je pense que c'est le cas, je vais rafraîchir."
+    },
+    {
+      "end_ms": 154980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 153080,
+      "text": "Campagne en brouillon, pas encore."
+    },
+    {
+      "end_ms": 156680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 155840,
+      "text": "Donc je vais attendre un petit peu."
+    },
+    {
+      "end_ms": 160500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 158460,
+      "text": "Voilà, donc notre campagne s'est bien dupliquée."
+    },
+    {
+      "end_ms": 164340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 161140,
+      "text": "Avant de passer à la suite, on va simplement modifier les paramétrages."
+    },
+    {
+      "end_ms": 167820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 164800,
+      "text": "Donc là je vais juste dans un premier temps la renommer."
+    },
+    {
+      "end_ms": 176020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 169020,
+      "text": "Donc ici on va l'appeler non pas branding, mais on va l'appeler soit HBI, iBuyIntent."
+    },
+    {
+      "end_ms": 181100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 176200,
+      "text": "Soit on va directement l'appeler iBuyIntent."
+    },
+    {
+      "end_ms": 189340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 182120,
+      "text": "Et ensuite au niveau de la stratégie, on va être en, je pense, CPC manuel."
+    },
+    {
+      "end_ms": 195660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 193840,
+      "text": "Donc on va faire enregistrer."
+    },
+    {
+      "end_ms": 198920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 196940,
+      "text": "Ensuite je vais venir paramétrer cette campagne."
+    },
+    {
+      "end_ms": 200480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 199160,
+      "text": "On va modifier quelques petits points."
+    },
+    {
+      "end_ms": 207620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 203440,
+      "text": "Donc ici au niveau du budget, moi je vais la faire passer à 10 euros par jour, celle-ci."
+    },
+    {
+      "end_ms": 209620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 208160,
+      "text": "Puisque pour le coup, il y a de l'intérêt."
+    },
+    {
+      "end_ms": 212460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 209700,
+      "text": "On va aller chercher des mots-clés à forte intention d'achat."
+    },
+    {
+      "end_ms": 214580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 213520,
+      "text": "Ça, on ne va pas y toucher."
+    },
+    {
+      "end_ms": 218280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 214740,
+      "text": "Au niveau des enchères, je vais vous montrer la notion de différents groupes d'annonces."
+    },
+    {
+      "end_ms": 222480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 218280,
+      "text": "Et en fonction des mots-clés qu'on va aller chercher, on ne va pas avoir les mêmes CPC."
+    },
+    {
+      "end_ms": 225540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 222720,
+      "text": "Donc juste ici, en stratégie CPC manuel."
+    },
+    {
+      "end_ms": 228560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 226380,
+      "text": "Et je vais pouvoir faire enregistrer."
+    },
+    {
+      "end_ms": 234380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 232260,
+      "text": "Après au niveau des autres paramètres, on est bon."
+    },
+    {
+      "end_ms": 238460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 235760,
+      "text": "Donc ensuite, je vais rentrer dans cette campagne-là."
+    },
+    {
+      "end_ms": 240760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 238640,
+      "text": "Et on peut voir qu'on n'a qu'un seul groupe d'annonces."
+    },
+    {
+      "end_ms": 245420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 241140,
+      "text": "Alors avant de passer à la suite, justement, on va faire la stratégie avec l'IA."
+    },
+    {
+      "end_ms": 250200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 247320,
+      "text": "Donc juste ici, je vous ai préparé un prompt."
+    },
+    {
+      "end_ms": 252540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 250360,
+      "text": "Vous n'aurez plus qu'à le récupérer en dessous de la vidéo."
+    },
+    {
+      "end_ms": 256740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 253340,
+      "text": "Il va tout simplement falloir remplir les variables."
+    },
+    {
+      "end_ms": 258880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 257240,
+      "text": "Donc ici, URL de la boutique."
+    },
+    {
+      "end_ms": 262100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 258980,
+      "text": "Je vais venir récupérer l'URL de la boutique."
+    },
+    {
+      "end_ms": 267280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 263520,
+      "text": "Au niveau du produit principal, moi, j'ai que des horloges murales."
+    },
+    {
+      "end_ms": 270880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 267320,
+      "text": "Donc je vais mettre horloge mural."
+    },
+    {
+      "end_ms": 274520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 272560,
+      "text": "Pays ciblé, on va mettre France."
+    },
+    {
+      "end_ms": 277560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 275600,
+      "text": "Budget journalier, on va mettre 10 euros par jour."
+    },
+    {
+      "end_ms": 281500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 279620,
+      "text": "Panis moyen, moi, je l'ai calculé."
+    },
+    {
+      "end_ms": 283180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 282000,
+      "text": "Il est de 79."
+    },
+    {
+      "end_ms": 285500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 283440,
+      "text": "Mais si vous ne savez pas, vous pouvez mettre inconnu ici."
+    },
+    {
+      "end_ms": 289140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 286640,
+      "text": "Au niveau de la marge, là, ça va être à vous de la remplir."
+    },
+    {
+      "end_ms": 292560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 289280,
+      "text": "Moi, pour le coup, sur la boutique, on fait un x2,5 sur les prix fournisseurs."
+    },
+    {
+      "end_ms": 293780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 292840,
+      "text": "Donc c'est ce que je vais mettre."
+    },
+    {
+      "end_ms": 298000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 295800,
+      "text": "Taux de conversion réel, pour le coup, là, je ne le connais pas."
+    },
+    {
+      "end_ms": 299060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 298080,
+      "text": "Donc moi, j'ai mis inconnu."
+    },
+    {
+      "end_ms": 301720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 299520,
+      "text": "Et ensuite, l'export c'est monge qu'on vient de faire."
+    },
+    {
+      "end_ms": 303380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 301840,
+      "text": "On va venir le joindre à la conversation."
+    },
+    {
+      "end_ms": 304580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 303680,
+      "text": "Donc voilà, le prompt est prêt."
+    },
+    {
+      "end_ms": 306320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 304900,
+      "text": "Je vais pouvoir le copier."
+    },
+    {
+      "end_ms": 310640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 309320,
+      "text": "Et on va se retrouver sur Cloud."
+    },
+    {
+      "end_ms": 317680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 312500,
+      "text": "Voilà, donc une fois sur Cloud, j'ai bien copié le prompt avec les différentes variables qu'on a remplies ensemble."
+    },
+    {
+      "end_ms": 327040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 317680,
+      "text": "Et je lui ai tout simplement joint le CSV avec tous les mots-clés dérivés d'horloge murale pour qu'il aille trouver les mots-clés les plus rentables parmi ceux-là."
+    },
+    {
+      "end_ms": 329700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 327660,
+      "text": "On va le mettre en Cloud Cowork."
+    },
+    {
+      "end_ms": 333800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 330040,
+      "text": "Et ensuite, au niveau du modèle, je vous recommande d'utiliser minimum Opus 5."
+    },
+    {
+      "end_ms": 336860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 334020,
+      "text": "Si vous avez la possibilité, vous pouvez mettre également Fable."
+    },
+    {
+      "end_ms": 338180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 337000,
+      "text": "Mais Opus fera très bien l'affaire."
+    },
+    {
+      "end_ms": 339800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 338360,
+      "text": "Et vous pouvez envoyer le prompt."
+    },
+    {
+      "end_ms": 343580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 339800,
+      "text": "On se retrouvera dès que j'aurai le résultat."
+    },
+    {
+      "end_ms": 345940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 345620,
+      "text": "Parfait."
+    },
+    {
+      "end_ms": 347200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 346080,
+      "text": "Donc voilà ce que m'a généré Cloud."
+    },
+    {
+      "end_ms": 348580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 347480,
+      "text": "Pour le coup, c'est vraiment pas mal."
+    },
+    {
+      "end_ms": 354860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 348720,
+      "text": "Je le redis, mais sur la niche des horloges murales, c'est vrai que c'est compliqué d'aller trouver des mots-clés très proches de l'achat."
+    },
+    {
+      "end_ms": 356020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 355060,
+      "text": "Ici, il nous le dit très bien."
+    },
+    {
+      "end_ms": 358800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 356180,
+      "text": "Verbe transactionnel avec acheter, prix, commander en ligne, etc."
+    },
+    {
+      "end_ms": 361780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 358980,
+      "text": "C'est quand même très faible avec un volume de moins de 1000 par mois."
+    },
+    {
+      "end_ms": 363900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 362300,
+      "text": "Et c'est vraiment pas mal ce qu'il a fait."
+    },
+    {
+      "end_ms": 368700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 364520,
+      "text": "Lui, ce qu'il recommande, c'est plutôt de partir sur des horloges de taille."
+    },
+    {
+      "end_ms": 372400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 368900,
+      "text": "En disant que la personne a déjà mesuré, elle sait déjà ce qu'elle veut."
+    },
+    {
+      "end_ms": 375020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 372520,
+      "text": "Donc c'est vrai que là, on est vraiment sur des mots qui sont très proches de l'achat."
+    },
+    {
+      "end_ms": 379440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 375760,
+      "text": "Un groupe d'annonce également sur tout ce qui va être bois plus attributs."
+    },
+    {
+      "end_ms": 382880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 379800,
+      "text": "Donc bois et noir, bois mural, origine en bois, etc."
+    },
+    {
+      "end_ms": 386200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 383100,
+      "text": "Donc là, on pourrait renvoyer vers notre page d'horloges en bois."
+    },
+    {
+      "end_ms": 387160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 386420,
+      "text": "Ça serait très pertinent."
+    },
+    {
+      "end_ms": 389240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 387320,
+      "text": "Il y a forte chance qu'on aille chercher de la conversion dessus."
+    },
+    {
+      "end_ms": 391740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 390300,
+      "text": "Un groupe d'annonce sur Silencieux."
+    },
+    {
+      "end_ms": 393600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 391820,
+      "text": "Il me dit bien, attention, il faut créer la collection d'abord."
+    },
+    {
+      "end_ms": 394900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 393740,
+      "text": "Puisque je ne l'ai pas sur le site."
+    },
+    {
+      "end_ms": 396340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 395600,
+      "text": "Et pièces plus styles."
+    },
+    {
+      "end_ms": 398940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 396500,
+      "text": "Mais là, il faudra donc créer cuisine par exemple d'abord."
+    },
+    {
+      "end_ms": 401360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 399440,
+      "text": "Donc c'est vrai que parmi tous les mots-clés horloges."
+    },
+    {
+      "end_ms": 403060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 401580,
+      "text": "Là, on est vraiment sur de la longue train."
+    },
+    {
+      "end_ms": 404980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 403340,
+      "text": "Horloges, murales, design pour cuisine."
+    },
+    {
+      "end_ms": 408120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 405460,
+      "text": "Donc c'est vrai que c'est des moquets qui ont beaucoup plus de chances de convertir."
+    },
+    {
+      "end_ms": 412200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 408300,
+      "text": "Que juste si on avait lancé une search sur horloges murales de manière généraliste."
+    },
+    {
+      "end_ms": 416360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 412760,
+      "text": "Donc on va voir maintenant comment est-ce qu'on fait pour mettre en place cette stratégie-là."
+    },
+    {
+      "end_ms": 419000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 416860,
+      "text": "Et donc l'idée, ce n'est pas de forcément faire toute la campagne."
+    },
+    {
+      "end_ms": 419980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 419000,
+      "text": "Ça prendrait vraiment beaucoup de temps."
+    },
+    {
+      "end_ms": 424640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 420920,
+      "text": "Mais juste de vous montrer comment est-ce qu'on fait pour faire ces fameux groupes d'annonce."
+    },
+    {
+      "end_ms": 427400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 425280,
+      "text": "Et comment est-ce qu'on met ça concrètement en place."
+    },
+    {
+      "end_ms": 428900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 427760,
+      "text": "Donc on va retourner sur la campagne."
+    },
+    {
+      "end_ms": 430920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 429160,
+      "text": "Ici, donc moi, je n'ai qu'un seul groupe d'annonce."
+    },
+    {
+      "end_ms": 434400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 431040,
+      "text": "Pareil, pour gagner du temps, je vais venir le dupliquer."
+    },
+    {
+      "end_ms": 435320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 434540,
+      "text": "Donc je vais le copier."
+    },
+    {
+      "end_ms": 437840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 435800,
+      "text": "Et je vais pouvoir le coller."
+    },
+    {
+      "end_ms": 442960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 440980,
+      "text": "Donc juste sur cette campagne."
+    },
+    {
+      "end_ms": 444880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 443600,
+      "text": "Et on va la coller."
+    },
+    {
+      "end_ms": 448440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 446780,
+      "text": "Ici, je vais en profiter pour le renommer."
+    },
+    {
+      "end_ms": 451080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 448560,
+      "text": "Donc le premier, c'était par taille."
+    },
+    {
+      "end_ms": 456980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 452700,
+      "text": "Donc ici, dans ce groupe d'annonce, on va travailler les horloges par taille."
+    },
+    {
+      "end_ms": 461800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 459860,
+      "text": "Et j'attends que ça ait fini."
+    },
+    {
+      "end_ms": 468220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 465020,
+      "text": "Mais pour l'autre, on va faire bois plus attributs."
+    },
+    {
+      "end_ms": 470480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 469120,
+      "text": "Ce sera la même chose pour les autres."
+    },
+    {
+      "end_ms": 471840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 470600,
+      "text": "Je ne vais pas forcément tous les faire ici."
+    },
+    {
+      "end_ms": 475920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 472540,
+      "text": "Donc ici, ce groupe d'annonce, il sera dédié au bois plus attributs."
+    },
+    {
+      "end_ms": 479620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 476520,
+      "text": "Donc si je récapitule, là, on a donc une campagne."
+    },
+    {
+      "end_ms": 485460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 479620,
+      "text": "Et dans cette campagne, donc iBullIntent, on vient de créer deux groupes d'annonce."
+    },
+    {
+      "end_ms": 491740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 485780,
+      "text": "Et on va pouvoir gérer sur ces différents groupes d'annonce, des annonces qui sont différentes."
+    },
+    {
+      "end_ms": 493880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 492220,
+      "text": "Donc ici, par exemple, par taille."
+    },
+    {
+      "end_ms": 497500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 495040,
+      "text": "Plutôt que par taille, d'ailleurs, je vais plutôt faire grande."
+    },
+    {
+      "end_ms": 506380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 503280,
+      "text": "Je vais plutôt le renommer en petites horloges."
+    },
+    {
+      "end_ms": 511680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 510860,
+      "text": "Ce sera plus simple."
+    },
+    {
+      "end_ms": 514600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 512760,
+      "text": "Je vais mettre toutes les petites tailles dedans."
+    },
+    {
+      "end_ms": 520480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 515560,
+      "text": "Donc hop, je vais retourner au niveau de ma campagne pour voir les deux groupes d'annonce."
+    },
+    {
+      "end_ms": 523900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 520660,
+      "text": "Et on va commencer par celui avec bois plus attributs."
+    },
+    {
+      "end_ms": 526380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 524460,
+      "text": "Donc l'idée, ça va être de cliquer dessus."
+    },
+    {
+      "end_ms": 531440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 527760,
+      "text": "Hop, ici, on va pouvoir du coup changer tous les mots-clés."
+    },
+    {
+      "end_ms": 535160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 531840,
+      "text": "Donc ici, je vais pouvoir supprimer l'ensemble des mots-clés."
+    },
+    {
+      "end_ms": 541520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 538760,
+      "text": "Et donc, on va mettre tous les mots-clés liés au bois."
+    },
+    {
+      "end_ms": 549960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 542460,
+      "text": "Donc nous, sur ce groupe d'annonce, on veut qu'il a visé le mot-clé horloge mural bois design, horloge mural design en bois, horloge mural design bois, etc."
+    },
+    {
+      "end_ms": 554180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 550800,
+      "text": "Donc ici, je vais simplement rajouter ma liste de mots-clés."
+    },
+    {
+      "end_ms": 557200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 556000,
+      "text": "Donc je ne vais pas tous les mettre."
+    },
+    {
+      "end_ms": 562320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 557440,
+      "text": "Mais l'idée pour vous, ça va être de vraiment mettre tous les mots-clés sur votre groupe d'annonce."
+    },
+    {
+      "end_ms": 567920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 562400,
+      "text": "Ça dépendra, je le répète, de la niche et de ce que ça va vous sortir en fonction des mots-clés."
+    },
+    {
+      "end_ms": 571180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 568700,
+      "text": "Je vais les mettre en expression exacte."
+    },
+    {
+      "end_ms": 574240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 572840,
+      "text": "Et je vais pouvoir enregistrer."
+    },
+    {
+      "end_ms": 577660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 575320,
+      "text": "Donc ici, moi, j'en ai mis trois, mais vous pouvez en mettre autant que vous voulez."
+    },
+    {
+      "end_ms": 583700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 578340,
+      "text": "L'avantage du CPCmax, c'est qu'ici, on va pouvoir du coup choisir le CPCmax qu'on veut pour chaque mot-clé."
+    },
+    {
+      "end_ms": 588880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 584160,
+      "text": "Et si je reviens sur le document, le CPCmax, il nous l'a mis ici."
+    },
+    {
+      "end_ms": 592180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 590220,
+      "text": "0,26 pour l'ensemble."
+    },
+    {
+      "end_ms": 600460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 593640,
+      "text": "Donc hop, je pourrais même choisir 0,27 pour celui-là."
+    },
+    {
+      "end_ms": 611460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 607140,
+      "text": "Et en fait, je vais vraiment pouvoir choisir les CPC en fonction de chaque mot-clé."
+    },
+    {
+      "end_ms": 616140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 611780,
+      "text": "Donc j'aurai beaucoup plus de contrôle, d'où l'avantage de cette stratégie au CPC manuel."
+    },
+    {
+      "end_ms": 619160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 617780,
+      "text": "C'est pour la partie mot-clé."
+    },
+    {
+      "end_ms": 622700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 619300,
+      "text": "Il faudra donc bien remplir toute cette partie-là sur chacun de vos groupes d'annonce."
+    },
+    {
+      "end_ms": 627440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 623240,
+      "text": "Et ensuite, dans le groupe d'annonce bois plus attributs, on va venir modifier l'annonce."
+    },
+    {
+      "end_ms": 630320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 627800,
+      "text": "Et c'est ici qu'on va changer tous les titres."
+    },
+    {
+      "end_ms": 636660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 630520,
+      "text": "Parce que là, pour le coup, nous, on veut qu'on colle avec l'intention bois."
+    },
+    {
+      "end_ms": 639040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 637220,
+      "text": "Donc horloge avenue, on pourrait le garder."
+    },
+    {
+      "end_ms": 642080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 639280,
+      "text": "On pourrait même l'épingler en troisième position pour qu'il arrive à la fin."
+    },
+    {
+      "end_ms": 648760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 642080,
+      "text": "Et là, les premiers titres qu'on veut, c'est horloge murale en bois."
+    },
+    {
+      "end_ms": 652640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 649380,
+      "text": "Horloge murale numéro 1 de l'horloge murale en bois, si ça rentre, etc."
+    },
+    {
+      "end_ms": 653500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 652860,
+      "text": "Vous avez compris l'idée."
+    },
+    {
+      "end_ms": 661340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 655000,
+      "text": "Et donc là, en fait, je vais vraiment venir modifier toute mon annonce pour qu'elle colle à l'intention bois."
+    },
+    {
+      "end_ms": 668060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 661340,
+      "text": "Et ici, je ne vais pas oublier de mettre l'URL de destination horloge murale en bois."
+    },
+    {
+      "end_ms": 674040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 668240,
+      "text": "Puisque là, pour le coup, on veut que ce groupe d'annonce, il s'adresse aux personnes qui recherchent des horloges murales par rapport au bois."
+    },
+    {
+      "end_ms": 677160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 674400,
+      "text": "Et de les renvoyer vers la bonne collection, vers la bonne page de destination."
+    },
+    {
+      "end_ms": 679600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 677800,
+      "text": "Donc tout ça, il faudra bien le modifier."
+    },
+    {
+      "end_ms": 683280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 679960,
+      "text": "Pareil pour les liens annexes, pour les autres types de composants."
+    },
+    {
+      "end_ms": 689320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 683280,
+      "text": "Ici, plutôt que ce qu'on avait fait en branding avec horloge en bois, horloge vintage, etc."
+    },
+    {
+      "end_ms": 692700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 689500,
+      "text": "Je pourrais plutôt mettre des modèles de mes produits bois."
+    },
+    {
+      "end_ms": 695320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 693000,
+      "text": "Par exemple, je pourrais mettre le prix pour celle-ci, le prix pour celle-ci."
+    },
+    {
+      "end_ms": 701660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 695920,
+      "text": "Donc vraiment, l'idée, c'est de modifier tous les composants qu'on a vus pour vraiment coller à chaque intention."
+    },
+    {
+      "end_ms": 704480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 702100,
+      "text": "Donc une fois que c'est fait, je peux enregistrer l'annonce."
+    },
+    {
+      "end_ms": 708280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 706700,
+      "text": "Petite confirmation d'identité encore."
+    },
+    {
+      "end_ms": 722280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 720280,
+      "text": "Je peux enregistrer l'annonce."
+    },
+    {
+      "end_ms": 727300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 722860,
+      "text": "Et ensuite, une fois que j'ai fini, je pourrais revenir au niveau de ma campagne."
+    },
+    {
+      "end_ms": 731360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 729000,
+      "text": "Au niveau de mes groupes d'annonce."
+    },
+    {
+      "end_ms": 734060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 731740,
+      "text": "Et faire la même chose pour petites horloges."
+    },
+    {
+      "end_ms": 737400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 734340,
+      "text": "Pour les grandes, pour ensuite les horloges de cuisine."
+    },
+    {
+      "end_ms": 739360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 737660,
+      "text": "Donc je vais me retrouver avec une campagne."
+    },
+    {
+      "end_ms": 741200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 739560,
+      "text": "Dans laquelle je vais avoir plusieurs groupes d'annonce."
+    },
+    {
+      "end_ms": 745940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 741200,
+      "text": "qui vont cibler chacun des intentions proches de l'achat, mais différents."
+    },
+    {
+      "end_ms": 751220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 746440,
+      "text": "Et venir coller mon annonce et ma page de destination exactement à ce que je cherche à viser."
+    },
+    {
+      "end_ms": 753140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 751780,
+      "text": "C'est ça qu'il va falloir répliquer."
+    },
+    {
+      "end_ms": 755340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 753640,
+      "text": "Donc je vous laisserai coller le prompt."
+    },
+    {
+      "end_ms": 757820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 755900,
+      "text": "Récupérer ce que Claude va vous produire."
+    },
+    {
+      "end_ms": 760620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 758220,
+      "text": "Gardez quand même un œil humain dessus."
+    },
+    {
+      "end_ms": 763960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 761000,
+      "text": "Et ne prenez pas pour argent comptant tout ce qui va sortir."
+    },
+    {
+      "end_ms": 766700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 763960,
+      "text": "Et l'idée c'est vraiment de créer cette structure."
+    },
+    {
+      "end_ms": 769100,
+      "speaker": "SPEAKER_00",
+      "start_ms": 766980,
+      "text": "Avec des groupes d'annonce."
+    },
+    {
+      "end_ms": 770580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 769220,
+      "text": "Sur chaque intention précise."
+    },
+    {
+      "end_ms": 773400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 771080,
+      "text": "Et avec le CPC qui va être maîtrisé."
+    }
+  ]
+}

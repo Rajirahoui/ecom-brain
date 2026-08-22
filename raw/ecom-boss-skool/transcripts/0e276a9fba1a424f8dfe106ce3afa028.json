@@ -1,0 +1,250 @@
+{
+  "metadata": {
+    "captured": "2026-08-20",
+    "checksum_audio": "1c1dd8e5fb9d3f451a7de4121864ce73e34da670aa899cade9d5e53966a2e9a7",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "0e276a9fba1a424f8dfe106ce3afa028",
+    "media_duration_ms": 267840,
+    "module": "module-04",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/12754e8f?md=0e276a9fba1a424f8dfe106ce3afa028",
+    "status": "qa-passed",
+    "title": "D - Timeline pour passer en Shopping"
+  },
+  "segments": [
+    {
+      "end_ms": 16620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "Relequip donc tout de suite on va voir la timeline à suivre sur Google Ads pour pouvoir passer en"
+    },
+    {
+      "end_ms": 22440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 16620,
+      "text": "shopping donc tout d'abord la première étape pour vous ça va être la préparation et la soumission"
+    },
+    {
+      "end_ms": 28000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 22440,
+      "text": "des produits sur le Google Merchant Center à l'aide de l'application Symprosis que vous pouvez"
+    },
+    {
+      "end_ms": 34000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 28000,
+      "text": "retrouver directement dans l'app store Shopify normalement ça vous l'avez vu juste avant avec le"
+    },
+    {
+      "end_ms": 39400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 34000,
+      "text": "module d'Anaïs et nous ce qui va nous intéresser c'est la suite parce que pour passer en shopping"
+    },
+    {
+      "end_ms": 48520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 39400,
+      "text": "il y a un timing qui est très précis à suivre pour éviter des bannes qui peuvent s'éviter donc la"
+    },
+    {
+      "end_ms": 53440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 48520,
+      "text": "deuxième étape ça va être si les produits ne sont pas approuvés ce que vous allez faire c'est que"
+    },
+    {
+      "end_ms": 58000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 53440,
+      "text": "vous allez suivre directement les deux l'une des deux vidéos puisque vous pouvez pas avoir les deux"
+    },
+    {
+      "end_ms": 63820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 58000,
+      "text": "bannes en même temps soit vous allez avoir déclaration trompeuse et ou déceptive ça va être le module"
+    },
+    {
+      "end_ms": 71260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 63820,
+      "text": "misrepresentation soit vous allez avoir amélioration du site internet website needs improvement et dans"
+    },
+    {
+      "end_ms": 79300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 71260,
+      "text": "ce cas là vous allez regarder l'autre vidéo vous aurez une une to do list très très précise qui a"
+    },
+    {
+      "end_ms": 84160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 79300,
+      "text": "déjà fait ses effets parce que je viens de la mettre en ligne on a un élève qui a été débloqué très"
+    },
+    {
+      "end_ms": 91600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 84160,
+      "text": "rapidement avec donc je suis très content et au pire des cas si jamais l'une de ces deux vidéos avec"
+    },
+    {
+      "end_ms": 97260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 91600,
+      "text": "la to do list ne fonctionne pas vous pouvez toujours prendre un freelance donc vous ne vous inquiétez pas il"
+    },
+    {
+      "end_ms": 104340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 97260,
+      "text": "n'y a que des solutions il n'y a aucun problème ensuite une fois que vos produits auront été approuvés il"
+    },
+    {
+      "end_ms": 110580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 104340,
+      "text": "ne faudra jamais jamais jamais créer un compte google ads tant que vos produits n'ont pas été"
+    },
+    {
+      "end_ms": 117360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 110580,
+      "text": "approuvés dans le gmc ça ça peut causer un ban alors que vos produits ont déjà été approuvés donc"
+    },
+    {
+      "end_ms": 122040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 117360,
+      "text": "faut vraiment attendre que vos produits soient approuvés et plus qu'attendre il faut attendre 48 heures"
+    },
+    {
+      "end_ms": 130600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 122040,
+      "text": "avant de créer votre votre compte google ads donc pour récapituler vous créez votre compte vous faites"
+    },
+    {
+      "end_ms": 136800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 130600,
+      "text": "la soumission du flux produit via ce process pour le google match center après vous attendez environ je"
+    },
+    {
+      "end_ms": 140880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 136800,
+      "text": "vous ai mis les délais ici de façon je vous ai tout détaillé vous avez juste à lire le google doc"
+    },
+    {
+      "end_ms": 147600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 140880,
+      "text": "et à bien vous en imprégner dès les dates en 24 à 72 heures pour la validation des produits ensuite dans"
+    },
+    {
+      "end_ms": 153120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 147600,
+      "text": "un scénario où les produits sont directement approuvés vous avez vous allez attendre encore"
+    },
+    {
+      "end_ms": 159420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 153120,
+      "text": "48 heures après vos produits aient été approuvés pour pouvoir créer le compte google ads ne créez pas"
+    },
+    {
+      "end_ms": 165240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 159420,
+      "text": "de compte google ads avant ensuite une fois que le compte google ads est créé 48 heures après avoir"
+    },
+    {
+      "end_ms": 172440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 165240,
+      "text": "les produits approuvés vous allez attendre encore 24 heures moi je préfère attendre 24 heures pour vraiment"
+    },
+    {
+      "end_ms": 179460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 172440,
+      "text": "être sûr pour que google fasse bien tous ses verifs n'y que bien le gmc avec le google ads qui plaît le"
+    },
+    {
+      "end_ms": 185880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 179460,
+      "text": "temps de transvaser des informations d'un côté à un autre je préfère faire comme ça et être sûr que"
+    },
+    {
+      "end_ms": 194760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 185880,
+      "text": "ça passe et ensuite 24 heures après avoir créé mon compte google ads et l'avoir link avec mon gmc je peux lancer"
+    },
+    {
+      "end_ms": 203280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 194760,
+      "text": "mes publicités donc les points clés à retenir ici c'est ne jamais soumettre un compte google ads"
+    },
+    {
+      "end_ms": 210000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 203280,
+      "text": "tant que les produits ne sont pas approuvés dans le gmc et ensuite respecter les délais entre les étapes"
+    },
+    {
+      "end_ms": 221280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 210000,
+      "text": "pour éviter toute suspension donc 48 heures après le gmc en fait pour récapituler rapidement 48 heures après le"
+    },
+    {
+      "end_ms": 227340,
+      "speaker": "SPEAKER_00",
+      "start_ms": 221280,
+      "text": "gmc vous allez après l'approbation des produits dans le gmc vous allez pouvoir créer votre google ads"
+    },
+    {
+      "end_ms": 237720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 227340,
+      "text": "et ensuite vous attendez 24 heures et après ces 24 heures là vous pouvez link votre compte gmc et ensuite"
+    },
+    {
+      "end_ms": 244920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 237720,
+      "text": "lancer vos publicités voilà c'était tout pour ce module je trouvais ça vraiment important que l'on parle"
+    },
+    {
+      "end_ms": 251480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 244920,
+      "text": "de cette timeline de cette timeline google ads shopping je vais rajouter shopping cela c'est"
+    },
+    {
+      "end_ms": 257460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 251480,
+      "text": "uniquement pour shopping et au moins ça vous donne vraiment un ordre d'idées et une vue globale de"
+    },
+    {
+      "end_ms": 264240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 257460,
+      "text": "ce que vous avez à faire et des délais que vous avez à attendre pour pouvoir passer de manière simple"
+    },
+    {
+      "end_ms": 267800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 264240,
+      "text": "en shopping on se retrouve tout de suite pour le pro"
+    }
+  ]
+}

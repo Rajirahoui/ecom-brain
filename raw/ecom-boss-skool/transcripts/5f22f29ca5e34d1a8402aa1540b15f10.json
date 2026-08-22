@@ -1,0 +1,394 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "e044cd90833996fefaa748abaa1c0cae521d6ffb6909235bededf3eb468730ba",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "5f22f29ca5e34d1a8402aa1540b15f10",
+    "media_duration_ms": 175009,
+    "module": "module-05",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/3312bd52?md=5f22f29ca5e34d1a8402aa1540b15f10",
+    "status": "qa-passed",
+    "title": "D - Quand couper sa campagne Google Ads ?"
+  },
+  "segments": [
+    {
+      "end_ms": 2500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "Quand couper ces campagnes Google Ads ?"
+    },
+    {
+      "end_ms": 4180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 2500,
+      "text": "Je vais vous montrer, c'est super simple."
+    },
+    {
+      "end_ms": 7680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 4660,
+      "text": "Il faut vraiment piloter ça comme un chef d'entreprise."
+    },
+    {
+      "end_ms": 10720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 8780,
+      "text": "La règle numéro 1, ça va être la règle des 5 jours."
+    },
+    {
+      "end_ms": 14960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 10900,
+      "text": "Il faut savoir que Google, vous êtes en période d'apprentissage tous les 5 jours."
+    },
+    {
+      "end_ms": 18640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 15140,
+      "text": "Il faut au moins attendre 5 jours, ne toucher rien avant ce délai."
+    },
+    {
+      "end_ms": 22900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 18840,
+      "text": "C'est pour ça qu'on commence avec des budgets publicitaires qui sont assez bas."
+    },
+    {
+      "end_ms": 25760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 23640,
+      "text": "La règle numéro 2, ça va être d'avoir un seuil de data."
+    },
+    {
+      "end_ms": 29320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 25900,
+      "text": "Il faut au minimum encaisser au moins 100 clics qualifiés"
+    },
+    {
+      "end_ms": 31200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 30120,
+      "text": "avant de regarder les ventes."
+    },
+    {
+      "end_ms": 35320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 31580,
+      "text": "Pourquoi ? Parce qu'à partir de 100 clics, c'est là où vous rentrez dans la zone"
+    },
+    {
+      "end_ms": 36880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 35320,
+      "text": "où normalement il devrait y avoir une conversion."
+    },
+    {
+      "end_ms": 38860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 37060,
+      "text": "C'est aux alentours de 150 clics."
+    },
+    {
+      "end_ms": 42200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 39500,
+      "text": "Sinon, ça voudrait dire que si vous faites une vente au-dessus de 100 clics,"
+    },
+    {
+      "end_ms": 43780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 42300,
+      "text": "vous avez un taux de conversion qui est au-dessus d'un pourcent,"
+    },
+    {
+      "end_ms": 45280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 43840,
+      "text": "ce qui est assez rare en Google Etiquette."
+    },
+    {
+      "end_ms": 49440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 45760,
+      "text": "Google Etiquette, c'est entre 0,5 et 3% de taux de convoi en général."
+    },
+    {
+      "end_ms": 52980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 50420,
+      "text": "Donc, c'est tout à fait normal de ne pas avoir de vente avant 100 clics."
+    },
+    {
+      "end_ms": 55280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 53220,
+      "text": "Donc, ça se mesure à partir de 100 clics."
+    },
+    {
+      "end_ms": 56300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 55340,
+      "text": "Avant, il ne faut même pas regarder."
+    },
+    {
+      "end_ms": 59280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 56820,
+      "text": "Et non plus pas avant les 5 jours de délai."
+    },
+    {
+      "end_ms": 60820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 59360,
+      "text": "Donc, c'est 5 jours et 100 clics minimum."
+    },
+    {
+      "end_ms": 62260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 61040,
+      "text": "Sinon, ça ne sert à rien de regarder."
+    },
+    {
+      "end_ms": 64840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 62680,
+      "text": "Tant que vous n'avez pas 150 clics, ça ne sert à rien."
+    },
+    {
+      "end_ms": 70560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 65800,
+      "text": "Par contre, la règle 3, le kill switch, c'est à partir du moment"
+    },
+    {
+      "end_ms": 72360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 70560,
+      "text": "où vous avez dépensé deux fois votre marge nette."
+    },
+    {
+      "end_ms": 75760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 72680,
+      "text": "Exemple, en middle ticket, spiquement, imaginez que vous avez une marge de 100 euros."
+    },
+    {
+      "end_ms": 79380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 76100,
+      "text": "Si vous avez déborsé 200 euros avec zéro vente, il faut cut."
+    },
+    {
+      "end_ms": 82420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 79860,
+      "text": "Par exemple, si vous êtes en étiquette et que vous avez une marge à 500 euros,"
+    },
+    {
+      "end_ms": 85260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 82420,
+      "text": "il faut stopper à 1000 euros."
+    },
+    {
+      "end_ms": 86820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 85980,
+      "text": "C'est hyper simple."
+    },
+    {
+      "end_ms": 88460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 87200,
+      "text": "Moi, je fois 2 ma marge nette."
+    },
+    {
+      "end_ms": 91180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 89020,
+      "text": "Ça voudrait dire que là, ce n'est pas un coup de chance."
+    },
+    {
+      "end_ms": 93860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 92120,
+      "text": "Ça veut dire que là, c'est que c'est mort."
+    },
+    {
+      "end_ms": 99720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 96540,
+      "text": "Après, il faut absolument, encore une fois, qu'il y ait minimum 5 jours."
+    },
+    {
+      "end_ms": 102680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 99880,
+      "text": "Il faut au minimum qu'il y ait 100, 150 euros de sphènes."
+    },
+    {
+      "end_ms": 106960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 104100,
+      "text": "Mais en général, si vous avez 100 euros de marge, 200 euros, c'est que c'est mort."
+    },
+    {
+      "end_ms": 108180,
+      "speaker": "SPEAKER_00",
+      "start_ms": 107100,
+      "text": "C'est que c'est pas bon."
+    },
+    {
+      "end_ms": 114300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 110020,
+      "text": "Donc, la checklist, pour résumer, c'est vraiment est-ce que ma campagne tourne depuis 5 jours, oui ou non ?"
+    },
+    {
+      "end_ms": 116760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 114300,
+      "text": "Est-ce que j'ai reçu au moins 100, 150 clics ?"
+    },
+    {
+      "end_ms": 120620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 116760,
+      "text": "Et est-ce que j'ai au moins dépensé x2 ma marge ?"
+    },
+    {
+      "end_ms": 123440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 120620,
+      "text": "En gros, si vous avez dépensé 100 clics et que vous avez zéro vente en étiquette,"
+    },
+    {
+      "end_ms": 127720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 123900,
+      "text": "le problème, ça viendra soit de l'offre, soit du branding, soit de votre site."
+    },
+    {
+      "end_ms": 129620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 128080,
+      "text": "Mais là, en l'occurrence, ça ne viendra pas de la campagne Google."
+    },
+    {
+      "end_ms": 132520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 129940,
+      "text": "C'est super simple à piloter comparé au reste."
+    },
+    {
+      "end_ms": 135980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 132520,
+      "text": "Évidemment, après, pour ceux qui veulent, on pourra en parler sur WhatsApp,"
+    },
+    {
+      "end_ms": 139760,
+      "speaker": "SPEAKER_00",
+      "start_ms": 136260,
+      "text": "on peut aller beaucoup plus loin avec du calcul sur le ROAS."
+    },
+    {
+      "end_ms": 142000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 139900,
+      "text": "Donc, c'est le retour on ad spend."
+    },
+    {
+      "end_ms": 144920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 142500,
+      "text": "Donc, combien est-ce que j'ai gagné quand j'ai dépensé 1 euro ?"
+    },
+    {
+      "end_ms": 146200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 144920,
+      "text": "Combien d'euros ça m'a fait gagner ?"
+    },
+    {
+      "end_ms": 148240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 146200,
+      "text": "Ça, ça se calcule avec la marge, etc. On pourra en parler."
+    },
+    {
+      "end_ms": 151500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 148560,
+      "text": "Mais en l'occurrence, moi, je préfère piloter au 80-20."
+    },
+    {
+      "end_ms": 153440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 151700,
+      "text": "Suis-je rentable ? Oui ? Non ?"
+    },
+    {
+      "end_ms": 154620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 153440,
+      "text": "C'est comme ça qu'on ne cut une campagne."
+    },
+    {
+      "end_ms": 156680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 155000,
+      "text": "Donc, il faut piloter vraiment sans émotion."
+    },
+    {
+      "end_ms": 157600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 156820,
+      "text": "Les chiffres ne décident pas."
+    },
+    {
+      "end_ms": 159940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 157840,
+      "text": "Let's go, on protège son cash flow et on enchaîne."
+    },
+    {
+      "end_ms": 162300,
+      "speaker": "SPEAKER_00",
+      "start_ms": 160220,
+      "text": "Si un shop ne marche pas, ça peut arriver aussi."
+    },
+    {
+      "end_ms": 165020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 162520,
+      "text": "Il y a un shop sur trois qui marche, en général, sur Google."
+    },
+    {
+      "end_ms": 167740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 165180,
+      "text": "Ce qui est énorme comparé aux autres plateformes publicitaires."
+    },
+    {
+      "end_ms": 170040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 167820,
+      "text": "Mais évidemment, pas 100% des sites marchent."
+    },
+    {
+      "end_ms": 171800,
+      "speaker": "SPEAKER_00",
+      "start_ms": 170500,
+      "text": "Donc, go, enchaînez si c'est votre cas."
+    },
+    {
+      "end_ms": 174260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 171880,
+      "text": "Il faut vraiment piloter sans émotion et ça finira par réussir."
+    }
+  ]
+}

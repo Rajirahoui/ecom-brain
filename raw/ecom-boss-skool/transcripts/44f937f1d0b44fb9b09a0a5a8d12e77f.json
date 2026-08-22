@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "captured": "2026-08-16",
+    "checksum_audio": "01bd8f83989f942d79db3f5d27b12a9c6f9a319f8148c0bca3da830170fbcf4e",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "44f937f1d0b44fb9b09a0a5a8d12e77f",
+    "media_duration_ms": 209932,
+    "module": "module-04",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/12754e8f?md=44f937f1d0b44fb9b09a0a5a8d12e77f",
+    "status": "qa-passed",
+    "title": "K - Suspension GMC : \"Misrepresentation\""
+  },
+  "segments": [
+    {
+      "end_ms": 6820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 1340,
+      "text": "Tout de suite du coup on se retrouve pour un module sur la suspension misrepresentation"
+    },
+    {
+      "end_ms": 13040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 6820,
+      "text": "ou la déclaration trompeuse. Donc en plus de la vidéo vous allez retrouver un pdf complémentaire"
+    },
+    {
+      "end_ms": 17660,
+      "speaker": "SPEAKER_00",
+      "start_ms": 13040,
+      "text": "en dessous de cette vidéo. Pour comprendre la déclaration trompeuse c'est que Google"
+    },
+    {
+      "end_ms": 22920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 17660,
+      "text": "considère que le site en fait le sous-produit et les pratiques commerciales peuvent induire en"
+    },
+    {
+      "end_ms": 30280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 24180,
+      "text": "erreur un potentiel client que ce soit de manière volontaire ou non. Ce motif il sanctionne"
+    },
+    {
+      "end_ms": 34940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 30280,
+      "text": "pas uniquement le mensonge pur mais aussi toute absence, incohérence ou opacité au niveau"
+    },
+    {
+      "end_ms": 40620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 34940,
+      "text": "de l'information fournie au client. Donc la suspension de compte n'est pas un refus de"
+    },
+    {
+      "end_ms": 49040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 40620,
+      "text": "produits, elle bloque toutes les diffusions en shopping ou en performance max et il faut"
+    },
+    {
+      "end_ms": 57200,
+      "speaker": "SPEAKER_00",
+      "start_ms": 49040,
+      "text": "vraiment être hyper rigoureux. Donc Google il va surveiller pas mal de signaux. En fait"
+    },
+    {
+      "end_ms": 62260,
+      "speaker": "SPEAKER_00",
+      "start_ms": 57200,
+      "text": "il va combiner une analyse automatisée plus un audit manuel pour détecter la misrepresentation"
+    },
+    {
+      "end_ms": 67440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 62260,
+      "text": "donc la déclaration trompeuse. Donc il faut de la cohérence au niveau des données, prix,"
+    },
+    {
+      "end_ms": 72580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 67600,
+      "text": "disponibilité identique dans le flux et sur votre site, délais, livraisons et conditions"
+    },
+    {
+      "end_ms": 77720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 72580,
+      "text": "affichées identiques sur toutes les pages de vos politiques, j'insiste vraiment, et sur"
+    },
+    {
+      "end_ms": 87820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 77720,
+      "text": "votre GMC. Transparence totale au niveau des notions, enfin des mentions commerciales,"
+    },
+    {
+      "end_ms": 92520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 88000,
+      "text": "présence d'informations légales claires, mentions légales, toutes les politiques qu'on a"
+    },
+    {
+      "end_ms": 96720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 92520,
+      "text": "vu c'est vraiment très très important de les faire. Coordonnées réelles et vérifiables,"
+    },
+    {
+      "end_ms": 101580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 96900,
+      "text": "adresse physique réelle, un mail professionnel réel, un téléphone réel où on peut décrocher"
+    },
+    {
+      "end_ms": 109860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 101800,
+      "text": "même si c'est un numéro un off. Pas de faux avis ou de, ça on l'a déjà vu mais je préfère"
+    },
+    {
+      "end_ms": 118620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 109860,
+      "text": "le répéter, ou de copywriting trop agressif ou informations sur l'entreprise incohérente"
+    },
+    {
+      "end_ms": 126240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 118620,
+      "text": "entre ce que vous avez mis sur votre GMC et sur votre site. Vraiment la cause la plus fréquente"
+    },
+    {
+      "end_ms": 133560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 126240,
+      "text": "ça va être des politiques qui sont pas assez complètes ou pas accessibles. Pas d'adresse"
+    },
+    {
+      "end_ms": 140540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 133560,
+      "text": "physique de retour seulement des boîtes postales, absence totalement d'informations cirées,"
+    },
+    {
+      "end_ms": 148220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 140700,
+      "text": "cirènes ou quelque chose comme ça. Prix affiché différent entre le site et le flux de produits,"
+    },
+    {
+      "end_ms": 152560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 148220,
+      "text": "des délais de livraison contradictoires, ça c'est très important de faire attention."
+    },
+    {
+      "end_ms": 160980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 155020,
+      "text": "Des termes comme livraison gratuite par exemple, des fausses représentations de la marque,"
+    },
+    {
+      "end_ms": 166540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 161100,
+      "text": "donc une situation d'un nom commercial lié à quelque chose de connu, un usage abusif de"
+    },
+    {
+      "end_ms": 172580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 166540,
+      "text": "marque concurrente ou non détenue. La page à propos de nous, donc la page de notre histoire"
+    },
+    {
+      "end_ms": 180080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 172580,
+      "text": "trop trop trompeuse avec trop de mensonges, c'est très important si vous mettez dans votre page"
+    },
+    {
+      "end_ms": 183940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 180080,
+      "text": "à propos de nous, vous mettez des faux noms, Google va automatiquement détecter"
+    },
+    {
+      "end_ms": 187940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 183940,
+      "text": "vu que vous avez mis vos infos de société. Il est pas bête."
+    },
+    {
+      "end_ms": 195120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 189260,
+      "text": "Et du coup c'est très important d'être précis donc avec tout ce qu'on a fait pour la préparation du site"
+    },
+    {
+      "end_ms": 202140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 195120,
+      "text": "et tout le PDF que vous allez retrouver là-dessous, c'est vraiment très important de bien check tout ça"
+    },
+    {
+      "end_ms": 207900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 202140,
+      "text": "et d'être bien sûr avant de faire un appel par rapport à cette déclaration trompeuse."
+    },
+    {
+      "end_ms": 207960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 207900,
+      "text": "!"
+    }
+  ]
+}

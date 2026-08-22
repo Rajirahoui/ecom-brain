@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "captured": "2026-08-20",
+    "checksum_audio": "350cb4a52dffa59bd8ea9f8afa485546deab6a0634e8ec06efdf8366be1a9e68",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "429b727049de43d6b16cfade36d8bfb1",
+    "media_duration_ms": 126272,
+    "module": "module-05",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/3312bd52?md=429b727049de43d6b16cfade36d8bfb1",
+    "status": "qa-passed",
+    "title": "A - Scaling Vertical : Augmenter le budget"
+  },
+  "segments": [
+    {
+      "end_ms": 14520,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "comment scaler sur google ads tout simplement ce que vous faites c'est qu'en fait il faut"
+    },
+    {
+      "end_ms": 21840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 14520,
+      "text": "analyser le cpc si c'est assez élevé ou pas assez élevé tout simplement comment faire c'est à dire"
+    },
+    {
+      "end_ms": 27880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 21840,
+      "text": "que ici vous allez arriver ici vous allez avoir un maximum de données si vous voyez d'après vos"
+    },
+    {
+      "end_ms": 33220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 27880,
+      "text": "calculs que vous êtes rentable il faudra faire augmenter les cpc ce que je montrerai comment on"
+    },
+    {
+      "end_ms": 38140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 33220,
+      "text": "fait tout à l'heure si vous voyez que vous n'êtes pas rentable il faudra baisser les cpc ce qui est"
+    },
+    {
+      "end_ms": 42580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 38140,
+      "text": "important c'est trouver son point de rentabilité son point de rentabilité c'est vraiment important"
+    },
+    {
+      "end_ms": 47280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 42580,
+      "text": "pouvoir ensuite scaler comment baisser et augmenter les cpc ce que vous faites c'est vous allez dans"
+    },
+    {
+      "end_ms": 56620,
+      "speaker": "SPEAKER_00",
+      "start_ms": 47280,
+      "text": "campagne ici puis vous allez dans votre annonce et vous mettez ici paramètres tout simplement ici"
+    },
+    {
+      "end_ms": 63380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 56620,
+      "text": "dans settings vous allez voir votre budget et surtout surtout surtout bidding ici on maximise"
+    },
+    {
+      "end_ms": 69280,
+      "speaker": "SPEAKER_00",
+      "start_ms": 63380,
+      "text": "maximiser les clics ici vous pouvez changer votre cpc si voilà vous voyez que vous n'êtes pas rentable"
+    },
+    {
+      "end_ms": 75400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 69280,
+      "text": "que vous n'arrivez pas à vendre parce que il ya vous dépensez trop d'argent et que ça vous coûte trop"
+    },
+    {
+      "end_ms": 82000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 75400,
+      "text": "cher vous pouvez baisser le cpc ce qu'il faut faire c'est baisser de 5 centimes donc là on est à 0,49 au début"
+    },
+    {
+      "end_ms": 90880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 82000,
+      "text": "0,49 on peut mettre 0,45 44 donc ça c'est vraiment top de faire ça pour baisser de 5 en 5 dès que vous"
+    },
+    {
+      "end_ms": 96000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 90880,
+      "text": "trouvez un point de rentabilité où vous vendez et vous êtes rentable vous pouvez augmenter à ce moment"
+    },
+    {
+      "end_ms": 100540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 96000,
+      "text": "là dès que vous avez trouvé un point vous êtes rentable une fois que c'est fait et que vous avez"
+    },
+    {
+      "end_ms": 104740,
+      "speaker": "SPEAKER_00",
+      "start_ms": 100540,
+      "text": "trouvé le ce point là de rentabilité ce que vous faites c'est tout simplement augmenter le budget le"
+    },
+    {
+      "end_ms": 112120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 104740,
+      "text": "budget se situe ici le budget se situe ici au niveau du budget ce qu'il faut faire enfin moi ce"
+    },
+    {
+      "end_ms": 118900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 112120,
+      "text": "que je fais c'est que je passe de 100 à 500 à 1000 et si ça dépense 1000 par jour et que je suis toujours"
+    },
+    {
+      "end_ms": 126240,
+      "speaker": "SPEAKER_00",
+      "start_ms": 118900,
+      "text": "rentable j'augmente 2000 3000 etc mais en tant que débutant si vous êtes débutant vous pouvez faire 100 150 200"
+    }
+  ]
+}

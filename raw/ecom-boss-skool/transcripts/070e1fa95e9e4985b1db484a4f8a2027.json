@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "captured": "2026-08-20",
+    "checksum_audio": "2e73e1e81894b7b5888589b885bf267ce9e7732a035f640b0fc415c2dde5d62c",
+    "engine": "mlx-whisper-large-v3-turbo",
+    "language": "fr",
+    "lesson_id": "070e1fa95e9e4985b1db484a4f8a2027",
+    "media_duration_ms": 273152,
+    "module": "module-05",
+    "source_url": "https://www.skool.com/ecom-boss-7033/classroom/3312bd52?md=070e1fa95e9e4985b1db484a4f8a2027",
+    "status": "qa-passed",
+    "title": "C - Gérer les retours et remboursements"
+  },
+  "segments": [
+    {
+      "end_ms": 12780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 0,
+      "text": "Yo l'équipe, tout de suite on se retrouve pour le module des retours et des remboursements."
+    },
+    {
+      "end_ms": 17940,
+      "speaker": "SPEAKER_00",
+      "start_ms": 13380,
+      "text": "Donc ça c'est vraiment un module qui va être important lorsque vous allez commencer à vendre."
+    },
+    {
+      "end_ms": 21140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 18360,
+      "text": "Même si on fait du high ticket, même si on n'a pas beaucoup de commandes,"
+    },
+    {
+      "end_ms": 27560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 21440,
+      "text": "on a toujours 1 ou 2% de demandes de retours et de remboursements,"
+    },
+    {
+      "end_ms": 29220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 27560,
+      "text": "ce qui est tout à fait normal."
+    },
+    {
+      "end_ms": 32580,
+      "speaker": "SPEAKER_00",
+      "start_ms": 29220,
+      "text": "Donc dans ce cas là, je vais vous proposer 2 stratégies."
+    },
+    {
+      "end_ms": 36140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 32720,
+      "text": "Il y a une stratégie qui est un petit peu plus border que l'autre."
+    },
+    {
+      "end_ms": 38380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 36580,
+      "text": "Donc on va commencer par la première stratégie,"
+    },
+    {
+      "end_ms": 42860,
+      "speaker": "SPEAKER_00",
+      "start_ms": 38400,
+      "text": "que je n'ai pas notée parce que ce n'est pas celle que je recommande pour un business sain et long terme."
+    },
+    {
+      "end_ms": 45820,
+      "speaker": "SPEAKER_00",
+      "start_ms": 43440,
+      "text": "Mais ce que vous pouvez faire, c'est que dans vos politiques,"
+    },
+    {
+      "end_ms": 51920,
+      "speaker": "SPEAKER_00",
+      "start_ms": 46380,
+      "text": "donc ça c'est plutôt pour search, parce que pour shopping c'est très compliqué de passer avec ce genre de stratégie."
+    },
+    {
+      "end_ms": 56840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 52520,
+      "text": "Mais ce que vous pouvez faire, c'est vous mettez dans vos politiques de retours et de remboursement,"
+    },
+    {
+      "end_ms": 63640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 56840,
+      "text": "que les produits en solde ou en remise, en réduction,"
+    },
+    {
+      "end_ms": 70140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 64180,
+      "text": "ne sont pas éligibles à la possibilité d'un remboursement ou d'un retour."
+    },
+    {
+      "end_ms": 74440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 70620,
+      "text": "Donc ça c'est vraiment une stratégie border que j'ai déjà utilisée,"
+    },
+    {
+      "end_ms": 78220,
+      "speaker": "SPEAKER_00",
+      "start_ms": 74780,
+      "text": "mais je ne recommande pas si vous voulez avoir un business sain, long terme,"
+    },
+    {
+      "end_ms": 82060,
+      "speaker": "SPEAKER_00",
+      "start_ms": 78220,
+      "text": "et surtout pour vos PSP, donc tout ce qui est Stripe, Shopify Payment, etc."
+    },
+    {
+      "end_ms": 87000,
+      "speaker": "SPEAKER_00",
+      "start_ms": 82540,
+      "text": "Si vous prenez trop de litiges, il y a un moment où ça va sauter et vous allez être embêté."
+    },
+    {
+      "end_ms": 89020,
+      "speaker": "SPEAKER_00",
+      "start_ms": 87140,
+      "text": "Donc moi je vous propose plutôt une stratégie,"
+    },
+    {
+      "end_ms": 94780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 89160,
+      "text": "on vous transmettra ce Google Doc là, en dessous de la vidéo du module retour et vos remboursements."
+    },
+    {
+      "end_ms": 97880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 94900,
+      "text": "Ça vous permettra, je vous ai préparé directement des templates,"
+    },
+    {
+      "end_ms": 101900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 98080,
+      "text": "avec une stratégie par palier à appliquer avec vos clients."
+    },
+    {
+      "end_ms": 107080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 101900,
+      "text": "Donc ce que vous faites, c'est que lorsque vous avez un client qui vous demande un retour au remboursement,"
+    },
+    {
+      "end_ms": 114140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 107140,
+      "text": "le premier palier, vous lui faites une proposition de garder le produit avec un remboursement de 20 ou 30%."
+    },
+    {
+      "end_ms": 119680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 114140,
+      "text": "Donc là je vous ai préparé tout de suite directement des templates de mail à lui,"
+    },
+    {
+      "end_ms": 121440,
+      "speaker": "SPEAKER_00",
+      "start_ms": 119760,
+      "text": "à communiquer à vos clients."
+    },
+    {
+      "end_ms": 124380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 121800,
+      "text": "Bien sûr, vous n'oubliez pas de modifier les informations."
+    },
+    {
+      "end_ms": 129880,
+      "speaker": "SPEAKER_00",
+      "start_ms": 124380,
+      "text": "Ensuite, si le client est toujours réticent, vous dit non, mais nous on veut un vrai remboursement,"
+    },
+    {
+      "end_ms": 134380,
+      "speaker": "SPEAKER_00",
+      "start_ms": 130020,
+      "text": "très bien, vous pouvez garder le produit et je vous propose de vous rembourser 50%."
+    },
+    {
+      "end_ms": 140560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 135100,
+      "text": "Déjà, en proposant ça, le premier palier et le deuxième palier,"
+    },
+    {
+      "end_ms": 146900,
+      "speaker": "SPEAKER_00",
+      "start_ms": 141040,
+      "text": "normalement 70% des personnes, 70 à 80% acceptent l'un de ces deux premiers paliers."
+    },
+    {
+      "end_ms": 154500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 146900,
+      "text": "Si jamais ces deux premiers paliers ne sont pas suffisants,"
+    },
+    {
+      "end_ms": 157540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 154800,
+      "text": "ce que vous pouvez proposer soit en premier palier,"
+    },
+    {
+      "end_ms": 159700,
+      "speaker": "SPEAKER_00",
+      "start_ms": 157620,
+      "text": "je vais rajouter un ou trois,"
+    },
+    {
+      "end_ms": 162960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 160040,
+      "text": "parce que ça vous pouvez le proposer, l'offre d'échange de produits,"
+    },
+    {
+      "end_ms": 166460,
+      "speaker": "SPEAKER_00",
+      "start_ms": 163300,
+      "text": "soit en premier, soit en troisième."
+    },
+    {
+      "end_ms": 171600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 166900,
+      "text": "Donc en premier, ça peut être pas mal s'il vous retourne le produit chez vous"
+    },
+    {
+      "end_ms": 174400,
+      "speaker": "SPEAKER_00",
+      "start_ms": 171600,
+      "text": "et vous lui renvoyez un autre produit depuis votre agent."
+    },
+    {
+      "end_ms": 176980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 174400,
+      "text": "C'est quelque chose qui peut être tout à fait faisable."
+    },
+    {
+      "end_ms": 179480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 177060,
+      "text": "Vous pouvez offrir un échange."
+    },
+    {
+      "end_ms": 185080,
+      "speaker": "SPEAKER_00",
+      "start_ms": 179860,
+      "text": "S'il continue de vous dire non, je suis pas d'accord, je veux un remboursement,"
+    },
+    {
+      "end_ms": 186480,
+      "speaker": "SPEAKER_00",
+      "start_ms": 185480,
+      "text": "non, non, non, non, non, non, non,"
+    },
+    {
+      "end_ms": 188540,
+      "speaker": "SPEAKER_00",
+      "start_ms": 186480,
+      "text": "et vous sentez que le client est vraiment une menace,"
+    },
+    {
+      "end_ms": 192600,
+      "speaker": "SPEAKER_00",
+      "start_ms": 188920,
+      "text": "ce que vous allez faire, ça va être directement un remboursement total,"
+    },
+    {
+      "end_ms": 194960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 193020,
+      "text": "mais ça, c'est vraiment dans les cas les plus extraits,"
+    },
+    {
+      "end_ms": 198420,
+      "speaker": "SPEAKER_00",
+      "start_ms": 195040,
+      "text": "dans les cas où vous voyez que le client est vraiment réticent,"
+    },
+    {
+      "end_ms": 200960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 198560,
+      "text": "vraiment embêtant et a vraiment du temps à perdre,"
+    },
+    {
+      "end_ms": 205720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 200960,
+      "text": "là, vous ne vous cassez plus la tête et vous faites un remboursement total."
+    },
+    {
+      "end_ms": 208960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 206180,
+      "text": "Donc là, ce que vous faites, vous l'expliquez,"
+    },
+    {
+      "end_ms": 211840,
+      "speaker": "SPEAKER_00",
+      "start_ms": 209040,
+      "text": "vous comprenez son insatisfaction, etc."
+    },
+    {
+      "end_ms": 214120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 212500,
+      "text": "Donc là, vous avez directement la template."
+    },
+    {
+      "end_ms": 218640,
+      "speaker": "SPEAKER_00",
+      "start_ms": 214620,
+      "text": "Et également, vous avez la stratégie de la demande du retour physique de produit."
+    },
+    {
+      "end_ms": 221680,
+      "speaker": "SPEAKER_00",
+      "start_ms": 219040,
+      "text": "Ce qui peut être pas mal, c'est de demander un retour physique chez vous"
+    },
+    {
+      "end_ms": 226140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 221680,
+      "text": "ou chez un McDonald's ou dans un commerce,"
+    },
+    {
+      "end_ms": 228500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 226400,
+      "text": "un gros commerce type Leclerc, type Carrefour."
+    },
+    {
+      "end_ms": 232360,
+      "speaker": "SPEAKER_00",
+      "start_ms": 228860,
+      "text": "Vous faites renvoyer le produit à cette adresse-là dans une autre ville"
+    },
+    {
+      "end_ms": 236980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 232360,
+      "text": "et une fois que le client vous a envoyé la preuve de retour,"
+    },
+    {
+      "end_ms": 238560,
+      "speaker": "SPEAKER_00",
+      "start_ms": 237500,
+      "text": "vous le remboursez."
+    },
+    {
+      "end_ms": 240040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 238900,
+      "text": "Comme ça, la plupart du temps,"
+    },
+    {
+      "end_ms": 243780,
+      "speaker": "SPEAKER_00",
+      "start_ms": 240460,
+      "text": "lorsque vous demandez un retour physique du produit au client,"
+    },
+    {
+      "end_ms": 245720,
+      "speaker": "SPEAKER_00",
+      "start_ms": 244140,
+      "text": "ça va en dissuader plus d'un de le faire."
+    },
+    {
+      "end_ms": 251120,
+      "speaker": "SPEAKER_00",
+      "start_ms": 245880,
+      "text": "Donc voilà, ça, c'est vraiment à appliquer en cas où la stratégie par palier ne fonctionne pas."
+    },
+    {
+      "end_ms": 253160,
+      "speaker": "SPEAKER_00",
+      "start_ms": 251120,
+      "text": "Donc voilà, j'espère que c'était clair."
+    },
+    {
+      "end_ms": 256960,
+      "speaker": "SPEAKER_00",
+      "start_ms": 253460,
+      "text": "De toute façon, on vous fournit le Google Docs"
+    },
+    {
+      "end_ms": 262140,
+      "speaker": "SPEAKER_00",
+      "start_ms": 256960,
+      "text": "sous la vidéo que je suis en train de faire."
+    },
+    {
+      "end_ms": 265040,
+      "speaker": "SPEAKER_00",
+      "start_ms": 262440,
+      "text": "Donc voilà, j'espère que ça vous sera utile, que ça a été clair."
+    },
+    {
+      "end_ms": 268320,
+      "speaker": "SPEAKER_00",
+      "start_ms": 265440,
+      "text": "Et si vous avez des questions, n'hésitez pas lors des lives"
+    },
+    {
+      "end_ms": 270500,
+      "speaker": "SPEAKER_00",
+      "start_ms": 268320,
+      "text": "ou même directement dans les groupes WhatsApp."
+    },
+    {
+      "end_ms": 272980,
+      "speaker": "SPEAKER_00",
+      "start_ms": 270980,
+      "text": "Je vous dis ciao et à plus pour le prochain module."
+    }
+  ]
+}
