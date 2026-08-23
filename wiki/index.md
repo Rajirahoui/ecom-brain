@@ -73,6 +73,9 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/Consent Mode V2|Consent Mode V2]] — cadre Google conditionnant la donnée de conversion UE au consentement ; pose Shopify en deux surfaces (thème + checkout), bouton Refuser gardé par arbitrage.
+- [[wiki/entities/Consentic|Consentic]] — app Shopify de bandeau cookie certifiée CMv2, gratuite ; « seule gratuite » = état de connaissance du formateur, à revérifier au build.
+
 **Issues de la formation Qamar Ecom (2026-08-15)**
 
 - [[Meta Ads Library]] — la source de vérité côté interruption : techniques, seuils, hack anti-espionnage, recherche par URL de destination · cerveaux : NICHE, META
@@ -105,6 +108,11 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Simprosys]] — Simprosys · cerveaux : TECHNIQUE, INTENTION
 
 ## Concepts
+
+- [[wiki/concepts/Suspension GMC|Suspension GMC]] — les deux motifs (Misrepresentation / WNI), trames de levée, options post-échec, méthode Forcing en secours ; une claim rejetée gate.
+- [[wiki/concepts/Timeline GMC vers Ads|Timeline GMC vers Ads]] — jamais de compte Ads avant approbation ; 24-72 h / +48 h / +24 h.
+- [[wiki/concepts/Incubation pré-GMC|Incubation pré-GMC]] — ~14 j d'existence organique avant le crawl de conformité + check-up IA du sitemap.
+- [[wiki/concepts/Trame SAV|Trame SAV]] — trames par cas, paliers en version conforme (2 pratiques rejetées), délégation en 2 phases ; nourrit le futur lobe Rétention.
 
 **Issus de la formation Qamar Ecom (2026-08-15)**
 
