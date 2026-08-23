@@ -15,7 +15,14 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
-**Formation EcomBoss** (Skool de Yann, Google Shopping-first ; 20 leçons sélectionnées sur 172 dans `raw/ecom-boss-skool/`, tranche module 4 ingérée le 2026-08-22). Comble le trou GMC du vault : levée de suspensions, timeline anti-ban, Consent Mode V2, check-up pré-GMC. Trois arbitrages Raji tranchés le 2026-08-22 : Forcing gardé en secours, bouton Refuser gardé, « petit peu faux » rejeté.
+**Formation EcomBoss** (Skool de Yann, Google Shopping-first ; 20 leçons sélectionnées sur 172 dans `raw/ecom-boss-skool/`, module 4 ingéré le 2026-08-22, module 5 le 2026-08-23, restent 6 lives). Comble les trous GMC, scaling et après-vente du vault. Six arbitrages Raji tranchés : Forcing gardé en secours, bouton Refuser gardé, « petit peu faux » rejeté (2026-08-22) ; règle des trois verrous (5 j / 100 clics / 2× marge nette), exclusion-soldes rejetée, adresse dissuasive rejetée (2026-08-23).
+
+- [[wiki/sources/2026-08-16-ecom-boss-module-05-d-quand-couper-sa-campagne-google-ads|EcomBoss M5.D — Quand couper]] — 5 j / 100-150 clics / kill switch 2× marge nette ; contredit l'ancienne règle de coupe, arbitrage → trois verrous.
+- [[wiki/sources/2026-08-20-ecom-boss-module-05-a-scaling-vertical-augmenter-le-budget|EcomBoss M5.A — Scaling vertical]] — l'enchère trouve la rentabilité (pas de 5 centimes), le budget prend la croissance.
+- [[wiki/sources/2026-08-16-ecom-boss-module-05-c-methodes-pour-scaler-en-tout-securite|EcomBoss M5.C — Scaler en sécurité]] — +40-50 % max, 3 j rentables d'abord, fiches GMC intouchables en diffusion, budget dépensable 2×.
+- [[wiki/sources/2026-08-16-ecom-boss-module-05-c-preparer-son-q4|EcomBoss M5.C2 — Préparer son Q4]] — arriver déjà scalé, PMax 2-3 semaines avant le rush, produits cadeaux +100-300 %, coupe du 17 décembre (converge gate).
+- [[wiki/sources/2026-08-17-ecom-boss-module-05-trame-gestion-sav|EcomBoss M5 — Trame SAV]] — un mois en IA + SOP, puis délégation Upwork ~5 $/h ; renvoyer un produit bat le retour Chine dans 90 % des cas.
+- [[wiki/sources/2026-08-20-ecom-boss-module-05-c-gerer-les-retours-et-remboursements|EcomBoss M5.C3 — Retours et remboursements]] — paliers gardés en version conforme ; ⛔ exclusion-soldes et adresse dissuasive rejetées.
 
 - [[wiki/sources/2026-08-20-ecom-boss-module-04-g-suspension-gmc-misrepresentation|EcomBoss M4.G — Misrepresentation : la trame de levée]] — to-do complète, options post-échec (recréation 48 h / prestataire 2 sur 3), ⛔ une claim rejetée par le gate.
 - [[wiki/sources/2026-08-16-ecom-boss-module-04-k-suspension-gmc-misrepresentation|EcomBoss M4.K — Misrepresentation : ce que Google surveille]] — le motif sanctionne aussi l'absence et l'incohérence, pas que le mensonge ; causes fréquentes.

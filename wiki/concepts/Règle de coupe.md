@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: utilise, target: "[[ROAS]]"}
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-23
 tags: [google-ads, achat-media, arbitrage-budget]
 ---
 
@@ -53,6 +53,8 @@ La règle de coupe est le critère décidé à l'avance qui tranche, référence
 
 ## Contradictions / points de vue
 
+- **[[wiki/sources/2026-08-16-ecom-boss-module-05-d-quand-couper-sa-campagne-google-ads]] @00:00:00-00:01:19** : seconde source, règle en trois parties — fenêtre de **5 jours** sans rien toucher, seuil de data de **100-150 clics** avant tout jugement (taux de conversion Google typique 0,5-3 %), kill switch à **2× la marge nette** dépensée sans vente — `asserted`. Contredit la première source sur la fenêtre (5 j vs 15-20 j) et sur l'unité du seuil (marge nette vs prix de vente).
+- **Arbitrage Raji 2026-08-23 — règle des trois verrous retenue pour le vault** : les trois conditions ci-dessus doivent être **toutes** remplies avant de couper, et elles se protègent entre elles (une marge de 10 € donne un kill switch de 20 € ≈ 60 clics : le verrou des 100 clics n'est pas ouvert, on ne coupe pas encore). L'unité marge nette est retenue parce qu'elle mesure la perte réelle — 2× la marge dépensée sans vente signifie qu'une vente immédiate ne rattraperait même pas la ligne. Les trois issues de la première source (couper / baisser l'enchère et prolonger / laisser tourner) sont **conservées** : le kill switch tranche la coupe, pas les deux autres sorties. Le 1,5× prix de vente devient repère historique. Décision promue dans `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Pilotage_Encheres_et_Coupe.md`.
 - **[[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:49:00** : seuil énoncé — environ 1,5 fois le prix de vente dépensé sans vente, on coupe — `asserted`.
 - **[[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:49:27** : exemple donné trente secondes plus tard — 50 € dépensés sur un produit vendu 30 €, soit environ 1,7 fois le prix de vente, et l'auteur ne coupe pas mais baisse le CPC. Le seuil est donc appliqué comme un ordre de grandeur souple, pas comme une règle. À retenir : la valeur exacte n'a pas de portée, seul le principe « dépense rapportée au prix de vente » en a — les deux énoncés sont `asserted`.
 - Aucune mesure indépendante ne vient appuyer ces seuils dans la source. Ils restent `asserted` et proviennent d'un vendeur de formation.
