@@ -5,7 +5,7 @@ created: 2026-08-23
 updated: 2026-08-23
 tags: [ecom-boss, sav, retention, delegation]
 sources: "[[raw/transcripts/2026-08-17-ecom-boss-module-05-trame-gestion-sav]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:04:56
 conflit_interet: "formateur vendant l'accès à sa communauté Skool et proposant son propre réseau de prestataires SAV"
 ---

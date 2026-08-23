@@ -5,7 +5,7 @@ created: 2026-08-22
 updated: 2026-08-22
 tags: [ecom-boss, gmc, suspension, conformite]
 sources: "[[raw/transcripts/2026-08-16-ecom-boss-module-04-k-suspension-gmc-misrepresentation]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:03:29
 conflit_interet: "formateur vendant l'accès à sa communauté Skool"
 ---

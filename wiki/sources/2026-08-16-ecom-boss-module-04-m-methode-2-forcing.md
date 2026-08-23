@@ -5,7 +5,7 @@ created: 2026-08-22
 updated: 2026-08-22
 tags: [ecom-boss, gmc, suspension, methode-secours]
 sources: "[[raw/transcripts/2026-08-16-ecom-boss-module-04-m-methode-2-forcing]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:02:41
 conflit_interet: "formateur vendant l'accès à sa communauté Skool"
 ---

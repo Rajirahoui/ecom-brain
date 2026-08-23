@@ -5,7 +5,7 @@ created: 2026-08-22
 updated: 2026-08-22
 tags: [ecom-boss, gmc, google-ads, suspension, conformite]
 sources: "[[raw/transcripts/2026-08-20-ecom-boss-module-04-g-suspension-gmc-misrepresentation]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:13:23
 conflit_interet: "formateur vendant l'accès à sa communauté Skool ; recommande des apps et prestataires potentiellement affiliés"
 ---

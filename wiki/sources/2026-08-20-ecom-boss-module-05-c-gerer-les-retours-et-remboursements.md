@@ -5,7 +5,7 @@ created: 2026-08-23
 updated: 2026-08-23
 tags: [ecom-boss, sav, retours, conformite, refus-gate]
 sources: "[[raw/transcripts/2026-08-20-ecom-boss-module-05-c-gerer-les-retours-et-remboursements]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:04:33
 conflit_interet: "formateur vendant l'accès à sa communauté Skool"
 ---

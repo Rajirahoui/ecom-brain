@@ -5,7 +5,7 @@ created: 2026-08-22
 updated: 2026-08-22
 tags: [ecom-boss, gmc, suspension, conformite]
 sources: "[[raw/transcripts/2026-08-20-ecom-boss-module-04-h-suspension-gmc-website-needs-improvement]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:06:37
 conflit_interet: "formateur vendant l'accès à sa communauté Skool ; recommande des apps potentiellement affiliées"
 ---

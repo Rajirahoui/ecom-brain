@@ -5,7 +5,7 @@ created: 2026-08-22
 updated: 2026-08-22
 tags: [ecom-boss, gmc, google-ads, timeline]
 sources: "[[raw/transcripts/2026-08-20-ecom-boss-module-04-d-timeline-pour-passer-en-shopping]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:04:27
 conflit_interet: "formateur vendant l'accès à sa communauté Skool ; recommande Simprosys, potentiellement affilié"
 ---

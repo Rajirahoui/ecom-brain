@@ -5,7 +5,7 @@ created: 2026-08-23
 updated: 2026-08-23
 tags: [ecom-boss, google-ads, q4, saisonnalite]
 sources: "[[raw/transcripts/2026-08-16-ecom-boss-module-05-c-preparer-son-q4]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:05:21
 conflit_interet: "formateur vendant l'accès à sa communauté Skool"
 ---

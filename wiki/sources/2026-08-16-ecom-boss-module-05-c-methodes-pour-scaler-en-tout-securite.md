@@ -5,7 +5,7 @@ created: 2026-08-23
 updated: 2026-08-23
 tags: [ecom-boss, google-ads, scaling, gmc]
 sources: "[[raw/transcripts/2026-08-16-ecom-boss-module-05-c-methodes-pour-scaler-en-tout-securite]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:03:03
 conflit_interet: "formateur vendant l'accès à sa communauté Skool et un accompagnement scaling"
 ---

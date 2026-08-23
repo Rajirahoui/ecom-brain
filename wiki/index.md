@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-22
+updated: 2026-08-23
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -15,7 +15,14 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
-**Formation EcomBoss** (Skool de Yann, Google Shopping-first ; 20 leçons sélectionnées sur 172 dans `raw/ecom-boss-skool/`, module 4 ingéré le 2026-08-22, module 5 le 2026-08-23, restent 6 lives). Comble les trous GMC, scaling et après-vente du vault. Six arbitrages Raji tranchés : Forcing gardé en secours, bouton Refuser gardé, « petit peu faux » rejeté (2026-08-22) ; règle des trois verrous (5 j / 100 clics / 2× marge nette), exclusion-soldes rejetée, adresse dissuasive rejetée (2026-08-23).
+**Formation EcomBoss** (Skool « EcomBoss » de Gaspard — dossier reçu via Yann — Google Shopping-first ; 20 leçons sélectionnées sur 172 dans `raw/ecom-boss-skool/`, **ingest complet** : module 4 le 2026-08-22, module 5 et les 6 lives experts le 2026-08-23). Comble les trous GMC, scaling, après-vente, email et CRO du vault. Arbitrages Raji : Forcing gardé en secours, bouton Refuser gardé, « petit peu faux » rejeté (22/08) ; trois verrous de coupe (5 j / 100 clics / 2× marge nette), exclusion-soldes et adresse dissuasive rejetées, proxy shop gardé en dernier recours documenté, ⛔ faux avis ×3, fake « PayPal down », flèche de paiement trompeuse et piratage de contenu rejetés (23/08).
+
+- [[wiki/sources/2026-08-20-ecom-boss-lives-redif-19-05-25-live-bundle-avec-mat-de-sousa|Live — Bundles, Mat De Sousa (WideBundle)]] — bandes de prix 15-50/120-200 € (zone morte 50-100), decoy effect, structure de page produit des boutiques 10 M€+, 💎 « les meilleurs ne font pas d'urgence, que de la confiance » ; ⛔ 2 claims faux avis rejetées.
+- [[wiki/sources/2026-08-20-ecom-boss-lives-redif-11-07-26-live-expert-bundle|Live — Expert bundle (Moon Bundle)]] — funnel ÷2, upsell en cascade, scaling saisonnier agressif, marge sur les accessoires, alerte LLC/GMC ; proxy shop arbitré dernier recours.
+- [[wiki/sources/2026-08-20-ecom-boss-lives-redif-18-02-2025-live-expert-gmc-avec-sebastien|Live — Expert GMC Sébastien]] — théorie des 100 €, 1 produit pour valider puis 15+, description jamais en dépliant, 24 h verts avant liaison, dilution multi-shops, barrières à l'entrée ; ⛔ piratage de contenu rejeté.
+- [[wiki/sources/2026-08-20-ecom-boss-lives-redif-03-03-2025-live-expert-gg-ads-avec-maxime|Live — Expert Google Ads Maxime]] — PMax Shopping Only, jamais de pause (fenêtres 45/90 j), étiquettes GMC par prix, flux SEO-first + GTIN, tracking double ; contredit l'enchère manuelle (conservé, décision maintenue).
+- [[wiki/sources/2026-08-20-ecom-boss-lives-redif-10-02-2025-e-mailing-klaviyo-avec-rayan|Live — Klaviyo Rayan]] — email 20-40 % du CA, welcome + checkout abandonné = 75-80 % du CA email, séquence retard proactive, règles de délivrabilité, -15 % ≈ -25 %.
+- [[wiki/sources/2026-08-20-ecom-boss-lives-redif-26-01-25-live-cro-avec-louis|Live — CRO Louis]] — galerie-pitch, frais de port 4,99 €, méthodo A/B propre, BJ Fogg, micro-copy checkout FR ; ⛔ fake PayPal down, faux avis 3 étoiles et flèche trompeuse rejetés.
 
 - [[wiki/sources/2026-08-16-ecom-boss-module-05-d-quand-couper-sa-campagne-google-ads|EcomBoss M5.D — Quand couper]] — 5 j / 100-150 clics / kill switch 2× marge nette ; contredit l'ancienne règle de coupe, arbitrage → trois verrous.
 - [[wiki/sources/2026-08-20-ecom-boss-module-05-a-scaling-vertical-augmenter-le-budget|EcomBoss M5.A — Scaling vertical]] — l'enchère trouve la rentabilité (pas de 5 centimes), le budget prend la croissance.

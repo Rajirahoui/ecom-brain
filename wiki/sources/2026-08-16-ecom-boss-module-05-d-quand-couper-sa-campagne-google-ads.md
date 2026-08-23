@@ -5,7 +5,7 @@ created: 2026-08-23
 updated: 2026-08-23
 tags: [ecom-boss, google-ads, pilotage, regle-de-coupe]
 sources: "[[raw/transcripts/2026-08-16-ecom-boss-module-05-d-quand-couper-sa-campagne-google-ads]]"
-auteur: Yann (EcomBoss)
+auteur: "Gaspard (EcomBoss)"
 duree: 00:02:55
 conflit_interet: "formateur vendant l'accès à sa communauté Skool ; seuils non mesurés"
 ---
