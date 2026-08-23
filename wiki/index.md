@@ -80,6 +80,10 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/Klaviyo|Klaviyo]] — plateforme email/SMS de référence Shopify ; segmentation CRM + rapports de délivrabilité.
+- [[wiki/entities/Microsoft Clarity|Microsoft Clarity]] — sessions/heatmaps gratuit ; à activer pour analyser puis couper (vitesse).
+- [[wiki/entities/WideBundle|WideBundle]] — app bundles de Mat De Sousa ; 550 M€ générés par ses utilisateurs en 2024, source des patterns « meilleures boutiques » ; vigilance import d'avis.
+- [[wiki/entities/Dolnail|Dolnail]] — rend la PMax pilotable : répartition budget par produit/réseau, étiquettes de performance ; conflit d'intérêt de la source noté.
 - [[wiki/entities/Consent Mode V2|Consent Mode V2]] — cadre Google conditionnant la donnée de conversion UE au consentement ; pose Shopify en deux surfaces (thème + checkout), bouton Refuser gardé par arbitrage.
 - [[wiki/entities/Consentic|Consentic]] — app Shopify de bandeau cookie certifiée CMv2, gratuite ; « seule gratuite » = état de connaissance du formateur, à revérifier au build.
 
@@ -116,6 +120,13 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Decoy effect|Decoy effect]] — trois offres, l'extrême sert de leurre, le milieu vend ; licite (offres réelles).
+- [[wiki/concepts/Règle du funnel divisé par deux|Règle du funnel divisé par deux]] — ATC → checkout → achat en ÷2 ; l'étape qui casse la division est celle qu'on refait ; ATC 5-6 % en high ticket.
+- [[wiki/concepts/AB test|AB test]] — ~3 000 visites/variante, 1-2 semaines, significativité, visiteurs exposés seulement ; jamais en phase testing.
+- [[wiki/concepts/Frais de port|Frais de port]] — sweet spot 4,99 €, transporteur nommé, cohérence GMC ; variable de pricing à tester.
+- [[wiki/concepts/Flows email|Flows email]] — welcome + checkout abandonné = 75-80 % du CA email ; séquence retard proactive ; -15 % ≈ -25 %.
+- [[wiki/concepts/Délivrabilité email|Délivrabilité email]] — capital par domaine : montée progressive, purge des non-ouvreurs, désinscription obligatoire ; un domaine effondré se remplace.
+- [[wiki/concepts/Modèle BJ Fogg|Modèle BJ Fogg]] — motivation × simplicité : la friction tolérable se dose sur la motivation du persona.
 - [[wiki/concepts/Suspension GMC|Suspension GMC]] — les deux motifs (Misrepresentation / WNI), trames de levée, options post-échec, méthode Forcing en secours ; une claim rejetée gate.
 - [[wiki/concepts/Timeline GMC vers Ads|Timeline GMC vers Ads]] — jamais de compte Ads avant approbation ; 24-72 h / +48 h / +24 h.
 - [[wiki/concepts/Incubation pré-GMC|Incubation pré-GMC]] — ~14 j d'existence organique avant le crawl de conformité + check-up IA du sitemap.
