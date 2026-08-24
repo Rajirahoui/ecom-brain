@@ -15,6 +15,10 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**SEO — sources primaires Google** (ingest ouvert le 2026-08-24). Comble la lacune E-E-A-T du vault, relevée le matin même. Règle de lecture posée d'entrée : E-E-A-T n'est pas un facteur de classement et aucun score n'existe — ce qui s'optimise, ce sont les signaux décrits.
+
+- [[wiki/sources/2026-08-24-google-qrg-2025-09-11|Search Quality Rater Guidelines (Google, 11/09/2025)]] — la définition primaire d'E-E-A-T. **Trust écrase E/E/A** (une page non fiable a un E-E-A-T bas quoi qu'il arrive) · le **conflit d'intérêt** détruit Trust (avis du fabricant, influenceur payé) — appui primaire à notre veto faux avis · boutique = **paiement sécurisé + service client fiable**, nommé · § 5.1 **rien ne compense** un manque d'E-E-A-T · § 4.6.5 scaled content abuse (IA ou non) · § 4.6.4 site reputation abuse. Zone de recouvrement multi-shops examinée, **arbitrage Raji : sujets distincts**, note laissée ouverte.
+
 **Sources faibles / rejetées par la reco** — conservées pour la traçabilité, aucune claim citable.
 
 - [[wiki/sources/2026-08-24-vocal-media-seo-mehboob-shar|The SEO Revolution — Mehboob Shar (vocal.media)]] — publi-reportage d'agence, zéro chiffre, autorité nulle ; **ingest demandé par Raji après reco de rejet**. Apport réel = le relevé de lacunes qu'il révèle : E-E-A-T (0 occurrence), audit technique/serveur SEO (0), recherche vocale (0), IA comme outil SEO (0), SEO international (0), indexation mobile-first (0). ⛔ ne pas lancer `/concept-extract` dessus.
