@@ -25,3 +25,5 @@ __pycache__/
 
 # Reglages locaux : contiennent des jetons, jamais versionnes
 .claude/settings.local.json
+
+.firecrawl/

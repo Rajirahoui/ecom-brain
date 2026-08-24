@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-23
+updated: 2026-08-24
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,10 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+**Sources faibles / rejetées par la reco** — conservées pour la traçabilité, aucune claim citable.
+
+- [[wiki/sources/2026-08-24-vocal-media-seo-mehboob-shar|The SEO Revolution — Mehboob Shar (vocal.media)]] — publi-reportage d'agence, zéro chiffre, autorité nulle ; **ingest demandé par Raji après reco de rejet**. Apport réel = le relevé de lacunes qu'il révèle : E-E-A-T (0 occurrence), audit technique/serveur SEO (0), recherche vocale (0), IA comme outil SEO (0), SEO international (0), indexation mobile-first (0). ⛔ ne pas lancer `/concept-extract` dessus.
 
 **Formation EcomBoss** (Skool « EcomBoss » de Gaspard — dossier reçu via Yann — Google Shopping-first ; 20 leçons sélectionnées sur 172 dans `raw/ecom-boss-skool/`, **ingest complet** : module 4 le 2026-08-22, module 5 et les 6 lives experts le 2026-08-23). Comble les trous GMC, scaling, après-vente, email et CRO du vault. Arbitrages Raji : Forcing gardé en secours, bouton Refuser gardé, « petit peu faux » rejeté (22/08) ; trois verrous de coupe (5 j / 100 clics / 2× marge nette), exclusion-soldes et adresse dissuasive rejetées, proxy shop gardé en dernier recours documenté, ⛔ faux avis ×3, fake « PayPal down », flèche de paiement trompeuse et piratage de contenu rejetés (23/08).
 
