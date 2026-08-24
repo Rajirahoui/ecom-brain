@@ -2,7 +2,7 @@
 type: methode
 title: Critères volumes & intention — grille de validation Google / SEO
 cerveau: NICHE
-updated: 2026-08-15
+updated: 2026-08-22
 tags: [validation, seo, intention-recherche, serp]
 ---
 
@@ -96,6 +96,15 @@ Barème : **0** (rédhibitoire) · **1** (faible) · **2** (correct) · **3** (f
 >
 > **Paliers d'autorité : lissage de rédaction, à faire valider par Raji.** Les deux bornes portées par la grille — sous 15 on passe devant, entre 15 et 40 on paie cher, au-delà de 40 on n'y arrive pas dans l'année — ne sont arbitrées par personne. Elles concilient trois valeurs du corpus qui ne s'accordent pas entre elles : une difficulté annoncée au-delà de 10, un concurrent mesuré à 11 pourtant jugé prenable, un autre à 44 jugé hors de portée. On les applique faute de mieux, et la fiche de score relève l'**autorité brute** à côté de la bande précisément pour ça : le jour où Raji tranche, les notes se rejouent sans refaire un seul relevé. Sources et divergences : `wiki/concepts/Ratio backlinks-trafic`, `wiki/concepts/Authority Score`, `wiki/concepts/Domaine référent`, `wiki/concepts/SERP`.
 
+> [!check] Consigne de Raji du 2026-08-22 — la SERP Shopping se relève pour ses ANNONCEURS, pas seulement pour ses prix
+> **La règle : sur la requête transactionnelle de tête, l'onglet Google Shopping (plus les blocs sponsorisés de la SERP principale) fait l'objet d'un relevé d'annonceurs — qui tient la majorité des annonces sur ce mot-clé.** Le geste est celui du relevé de prix 3b.0, déjà dû sur le même onglet : une seule passe, deux lectures. Pour chaque offre de la première page (~20), on note le **domaine annonceur** ; la sortie est le **nombre d'annonceurs distincts**, le **détenteur de la majorité** des placements avec sa part approximative, la requête exacte et la date.
+> **Pourquoi ce relevé n'existait pas** : la décision du 15/08 sort à juste titre le bloc Shopping de l'analyse organique (G4), et depuis, personne ne le lisait plus du tout. Or c'est la seule vue **côté marché** du canal payant : `adstransparency.google.com` compte les annonces d'un domaine qu'on connaît déjà (plancher ≥ 300, campagne 11 ; [[04_CERVEAU_NICHE_ET_SOURCING/Methode — Arbitrage geographique|arbitrage géographique]] § règle du mot-clé unique) — il faut donc savoir *qui* compter. Le Shopping sur le mot-clé **découvre** les annonceurs, y compris ceux que la SERP organique ne montre pas ; adstransparency **mesure** ensuite combien chacun achète. Les deux relevés se nourrissent, aucun ne remplace l'autre.
+> **Lecture à trois bandes** :
+> - **Majorité chez un seul annonceur** (marque, enseigne ou marketplace) : le canal payant a son roi — Shopping est verrouillé comme une SERP peut l'être, et l'entrée Ads se paiera à l'enchère du roi. Ça ne tue pas seul (le verdict économique reste G7/V5), mais ça interdit de compter Shopping comme porte d'entrée, et ça envoie le domaine au compteur adstransparency pour mesurer l'ampleur.
+> - **Placements éclatés entre nichés** : le marché achète la recherche et laisse une place — c'est la preuve Google Ads lue côté marché, symétrique du compteur ≥ 300 lu côté annonceur. Bande favorable.
+> - **Bloc quasi vide** : place vide — boulevard pour un entrant **si** la demande est prouvée par ailleurs (précédent arbre à chat XXL : griffedamour 2 ads sur 41 K visites = place Ads FR vide, GO), mais aussi signal possible que la recherche ne convertit pas (précédent futon : futons.fr 22 ads) — c'est le compteur d'un spécialiste étranger qui départage.
+> **Ce que la décision ne change pas** : le bloc Shopping et les résultats sponsorisés restent hors de la notation G4 — l'organique se note sur l'organique. Ce relevé informe G7, la détection du roi côté payant, et le choix du canal d'entrée au croisement § 7.
+
 > [!check] Décision du 2026-08-15 — un nœud de silo qui ne pèse pas mille recherches n'est pas une collection
 > G5 arrête de compter des requêtes et se met à peser des nœuds. Un nœud du silo ne mérite sa page de collection qu'à partir de **1 000 recherches mensuelles**, 500 toléré quand le reste de l'arbre est solide, sur un mot-clé de deux à trois mots — au-delà, on décrit un usage et non une catégorie. Deux contraintes de construction sortent de là et s'appliquent avant d'écrire quoi que ce soit : le mot-clé principal de la niche **ne devient jamais une collection**, il est déjà consommé par la page d'accueil et le doubler revient à faire concourir deux pages du même site sur la même requête ; et le volume qui sert à peser un nœud est le volume net, marques et termes parasites retirés, un tiers plus bas que l'affichage. C'est le seuil le mieux établi de tout le corpus — aucune source ne le conteste — ce qui ne change rien à la règle : il se relève sur l'outil de G1, daté, comme n'importe quel autre nombre de cette grille. Sources et divergences : `wiki/concepts/Mot-clé de collection`, `wiki/concepts/Exact match domain`.
 
@@ -122,14 +131,14 @@ Barème : **0** (rédhibitoire) · **1** (faible) · **2** (correct) · **3** (f
 | G4 verrouillage | navigation privée, onglet Images d'abord, **dix pages** de résultats. Pour chaque niché : autorité de domaine, domaines référents distincts, trafic estimé — et lire le rapport liens/trafic, pas les trois chiffres séparément | compter les positions 1-10 comme si elles étaient toutes accessibles · s'arrêter à la page 2 · noter sur un concurrent isolé |
 | G5 profondeur | construire l'arbre : tête → sous-catégories → usages → compatibilités → questions. Un nœud ne devient collection qu'à **≥ 1 000/mois** (500 toléré), sur 2-3 mots, le mot-clé principal exclu | confondre variantes proches et vrais sujets distincts · faire une collection du mot-clé que porte déjà la page d'accueil |
 | G6 stabilité | Google Trends, France, toutes catégories, recherche sur le Web : fenêtre « 2004 à ce jour » (maturité), puis cinq ans (direction), puis **12 mois** (creux hors pic — les deux fenêtres du plancher 50, décision du 2026-08-15). Relever la **ligne de base hors pic** et les mois de pic récurrents. Étalon GO : « sac cabine », `wiki/entities/Google Trends` § Profil de référence | prendre le pic d'une mode pour une tendance de fond · lire le pic sans lire le plateau qui le porte · lire le badge « % vs période précédente » seul — un -5 % au voisinage d'un sommet est du bruit, la fenêtre 5 ans arbitre |
-| G7 économie du clic | pré-filtre à 3b : `plafond = panier cible × 0,6 %`. Verdict à l'étage 4 : `CPC maximum supportable = contribution unitaire × taux de conversion attendu`. Comparer au CPC estimé des requêtes transactionnelles | comparer le CPC au prix de vente au lieu de le comparer à la contribution · reprendre un plafond en euros calibré sur un autre panier |
+| G7 économie du clic | pré-filtre à 3b : `plafond = panier cible × 0,6 %`. Verdict à l'étage 4 : `CPC maximum supportable = contribution unitaire × taux de conversion attendu`. Comparer au CPC estimé des requêtes transactionnelles. **Relever aussi les annonceurs Shopping sur la tête** (consigne du 22/08, § 3) : distincts, majoritaire et part — puis compteur adstransparency sur le majoritaire et les nichés | comparer le CPC au prix de vente au lieu de le comparer à la contribution · reprendre un plafond en euros calibré sur un autre panier · conclure « place Ads libre » sur le seul bloc vide sans compteur étranger qui prouve que la recherche convertit |
 | G8 panier | prix réellement pratiqués par les concurrents → panier réalisable, relevé selon la méthode détaillée sous la table. Sous **100 €**, arrêt immédiat ; entre 100 et 300 €, on continue et on calcule | miser sur un rachat qu'aucune donnée ne soutient · confondre le prix qu'on aimerait afficher et celui que la SERP pratique |
 
 Sur G7, la mécanique à retenir : une requête à CPC élevé signale généralement une intention commerciale rentable **pour d'autres** ; elle n'est rentable pour nous que si la contribution unitaire l'absorbe. Le calcul complet vit dans les [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges|fiches calcul marges]]. Et G7 ne rend qu'un des deux nombres que le CPC permet d'obtenir : il donne l'**enchère à ne pas dépasser**, il ne donne pas ce qu'une vente finit par coûter au CPC qu'on constate réellement. Ce second nombre se prend en [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont|épreuve économique amont]] § 2, dont la formule n'est pas reprise ici — les deux se lisent au même moment de l'entonnoir et répondent à des questions différentes.
 
 Sur G8, le protocole disait quel panier refuser sans jamais dire comment l'établir — un plancher à 100 € ne vaut que ce que vaut le relevé qu'on lui oppose. La méthode, en cinq points, est celle du relevé que l'entonnoir nomme **3b.0** :
 
-- **Source** : la première page de résultats Google sur la requête transactionnelle de tête, plus l'onglet Shopping. Les marketplaces entrent au relevé — elles pratiquent un prix réel, on ne peut pas les ignorer sous prétexte qu'on ne les affrontera pas — mais elles sont **notées comme telles**, ligne par ligne, la grille les lisant à part.
+- **Source** : la première page de résultats Google sur la requête transactionnelle de tête, plus l'onglet Shopping. Les marketplaces entrent au relevé — elles pratiquent un prix réel, on ne peut pas les ignorer sous prétexte qu'on ne les affrontera pas — mais elles sont **notées comme telles**, ligne par ligne, la grille les lisant à part. La même passe sert le **relevé d'annonceurs** de la consigne du 22/08 (§ 3) : le domaine de chaque offre se note en même temps que son prix.
 - **Échantillon** : **10 à 15 offres** portant sur le même type de produit. **Sous 10 offres, le relevé est non concluant** et se déclare tel quel ; il ne se complète ni sur une gamme voisine, ni au jugé.
 - **Sortie** : la **médiane**, le **1er et le 3e quartile**, la **date**, et la **requête exacte** telle qu'elle a été tapée. La requête n'est pas un ornement : sans elle le relevé n'est pas rejouable, et un relevé non rejouable est à refaire, pas à interpréter.
 - **Ce que l'écart interquartile dit du marché** : resserré, le marché est homogène et les concurrents s'alignent — se positionner au-dessus revient alors à parier sur la seule force de la marque, ce qu'un site neuf n'a pas. Large, le marché est éclaté : une position haute est tenable, et la cible 100-300 € est réellement atteignable.
@@ -147,6 +156,11 @@ Sur G2, il n'y a **volontairement aucun seuil chiffré**, et c'est une position 
 > **Pourquoi ça ne coûte rien.** Le champ `search_intent` est rendu par `keyword_overview` dans la **même réponse** que le volume : le filtre est gratuit, il ne demande ni appel supplémentaire ni jugement. Le relevé de SERP reste dû ensuite pour confirmer, mais il ne sert plus à découvrir le problème — il sert à valider une tête déjà qualifiée.
 > **Ce que la décision ne change pas** : le navigationnel reste écarté pour la raison déjà écrite ci-dessus, et une tête `Commercial` reste inférieure à une tête `Transactional` sans être refusée pour autant.
 
+> [!check] Décision de Raji du 2026-08-21 — le canal Google exige un marché ÉDUQUÉ, et l'éducation ne se rachète pas au volume
+> **La règle : la tête de recherche doit nommer un produit que le client français possède ou achète déjà par habitude** — remplacement, ré-équipement, achat standard. Un produit qui exige de **convertir une pratique** (adopter le lavage à l'eau quand on achète du papier toilette) est un produit d'éducation : l'éducation se fait par interruption (Meta — vidéo, démonstration, avant/après), jamais par la recherche, et un volume de curiosité sur la tête ne change rien — chercher n'est pas être prêt à changer d'habitude.
+> **Ce qui la déclenche** : le WC japonais, mis de côté le 21/08 pour son roi (BOKU), reçoit le même jour une seconde raison indépendante par un retour extérieur — le marché français achète du papier toilette par défaut, et l'éduquer sur Google Ads coûte ce que Meta fait mieux. Deux raisons distinctes, une seule conséquence : la veille tient même si BOKU faiblit.
+> **Comment on la lit à l'intake** : la question-test est « le client a-t-il DÉJÀ ce produit (ou son équivalent) chez lui, et le rachète-t-il sans qu'on le convainque de la catégorie ? ». Oui = candidate Google. Non = grille impulsion, sans instruction Google. Elle se pose **avant** le volume, au même moment que le filtre d'intention.
+
 > [!check] Constat du 2026-08-18 (campagne 6) — le quota décide du rythme, et un pré-filtre gratuit le protège
 > **Ce qui a été découvert en le heurtant : Ubersuggest plafonne à 100 rapports par jour**, tous points d'entrée confondus (`keyword_overview`, `match_keywords`, `keyword_suggestions` puisent au même compteur ; message « You have reached the daily reports limit: 100 »). Ce plafond, et non le temps de travail, est ce qui limite le nombre de niches qu'une session peut instruire. Conséquence de méthode : **un rapport Ubersuggest se dépense en confirmation, jamais en exploration.**
 >
@@ -154,6 +168,9 @@ Sur G2, il n'y a **volontairement aucun seuil chiffré**, et c'est une position 
 > **Piège de la méthode, à connaître avant de s'en servir** : dans un groupe, Trends normalise sur le plus gros mot-clé. Mélanger « climatiseur mobile » et « purificateur d'eau » écrase le second à zéro et le fait rejeter à tort — **on groupe par ordre de grandeur**. Et les requêtes passent par la fenêtre du navigateur (fetch same-origin depuis `trends.google.fr`) : lancées depuis un script, elles prennent un 429 au bout d'une trentaine d'appels.
 >
 > **Corollaire de vivier, tiré de la même campagne** : quand la tête d'un mot-clé est un **produit d'appel d'enseigne** — pommeau de douche à 1,89 € chez Leroy Merlin, tapis de bain à 1,79 € chez IKEA — la niche n'est pas morte, elle est **un cran plus bas dans la longue traîne**, là où des boutiques nichées fixent le prix (pommeau de douche *filtrant* : 38 à 62 €, trois nichés dessus). Le réflexe à prendre : avant de jeter, chercher la sous-requête que les enseignes ne servent pas — c'est cette forme qui a sauvé le WC japonais.
+
+> [!important] Règle du 2026-08-23 — la validation va à 100 %, l'API morte ne l'interrompt pas
+> Une instruction de niche se termine **grille complète** : chaque critère relevé, daté, tranché. Un quota MCP épuisé ou une API qui ne répond plus n'est **jamais** une raison de laisser un relevé « à compléter » — on **bascule sur l'interface web Ubersuggest pilotée par Playwright** (même compte, mêmes chiffres : volume, intention, CPC, difficulté) et on finit la grille. Le compteur exact de rapports restants se lit sur `/api/get_token`. Le relevé web se note comme l'autre : `« <requête> » : ~N/mois, FR, ubersuggest(web), <date>`. Recette d'appel et outils : `_Systeme/Skills — carte d'intégration` § 2bis.
 
 ---
 
@@ -185,6 +202,7 @@ grappe:           <nb requêtes> · transactionnelles <n> · commerciales <n> ·
 volume_grappe:    <n>/mois cumulés, marques retirées (ubersuggest, <date>)
 ratio_grappe:     <grappe ÷ tête> ×                             # < 2 → G1 plafonné à 1
 serp_tete:        <qui occupe le top 10 : marketplaces <n>, marques <n>, indépendants <n>>
+shopping_annonceurs: <n> distincts · majoritaire <domaine> ~<part %> · compteur adstransparency <domaine : ~N ads, région> («<requête>», <date>)
 concurrents_nichés: <site : autorité <n>, domaines référents <n>, trafic <n>> ×2-4
 trends_base:      <n> hors pic (FR, 5 ans, <date>)                          # V7 si ≤ 25
 panier_cible:     <€> constaté sur les prix concurrents                      # arrêt si < 100
@@ -255,6 +273,7 @@ raison:           <une phrase factuelle>
 11. **Transporter un indice de difficulté d'un outil à l'autre.** Ces indices sont propriétaires : 30 % ne veut rien dire tant qu'on n'a pas dit chez qui.
 12. **Lire le pic de Trends sans lire son plateau.** C'est le niveau hors pic qui décide (V7), la pointe ne fait que dire quand préparer le stock.
 13. **Déclarer la charge émotionnelle sans les traces.** Trois relevés existent pour ça (§ 2) ; « je le sens bien » est exactement ce que V6 est là pour arrêter.
+14. **Ne plus lire le bloc Shopping du tout parce qu'il sort de l'organique.** Hors G4 ne veut pas dire hors relevé : les annonceurs Shopping sur la tête disent qui tient le canal payant (consigne du 22/08) — les ignorer, c'est choisir un canal d'entrée sans avoir regardé qui l'occupe.
 
 ---
 
@@ -266,6 +285,7 @@ raison:           <une phrase factuelle>
 - [ ] Plafond de CPC de pré-filtre calculé (`panier cible × 0,6 %`) et opposé aux CPC estimés des requêtes transactionnelles.
 - [ ] Grappe construite (tête + variantes + questions) et chaque requête classée par intention, **vérifiée sur la SERP réelle**.
 - [ ] Composition du top 10 relevée pour la requête de tête : marketplaces / marques / indépendants comptés — relevé en navigation privée, sur dix pages, onglet Images inclus.
+- [ ] Annonceurs Shopping relevés sur la tête (consigne du 22/08) : distincts comptés, majoritaire nommé avec sa part, compteur adstransparency posé sur le majoritaire et les nichés, requête et date écrites.
 - [ ] Pour 2 à 4 concurrents nichés : autorité de domaine, domaines référents distincts et trafic estimé relevés, et le rapport liens/trafic interprété.
 - [ ] Les huit critères sont notés avec une justification d'une ligne chacun ; règle plancher vérifiée.
 - [ ] `CPC maximum supportable` calculé à partir de la contribution unitaire, comparé au CPC estimé.
