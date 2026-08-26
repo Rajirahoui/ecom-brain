@@ -1,0 +1,776 @@
+{
+  "arbresauxchats.com": {
+    "platform": {},
+    "format": {},
+    "liveAds": [],
+    "launched": [],
+    "reach": [],
+    "ads": []
+  },
+  "griffedamour.com": {
+    "platform": {
+      "Shopping": 72,
+      "Search": 24,
+      "Other": 3,
+      "Youtube": 1
+    },
+    "format": {
+      "html5_iframe": 77,
+      "static_image": 21,
+      "responsive_display": 2
+    },
+    "liveAds": [
+      32,
+      34,
+      30,
+      29,
+      28,
+      28,
+      27,
+      28,
+      30,
+      30
+    ],
+    "launched": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reach": [
+      2930500,
+      2959500,
+      3427000,
+      3479000,
+      3527000,
+      3544000,
+      3555000,
+      3830500,
+      4097500,
+      4097500
+    ],
+    "ads": []
+  },
+  "catium.fr": {
+    "platform": {},
+    "format": {},
+    "liveAds": [],
+    "launched": [],
+    "reach": [],
+    "ads": []
+  },
+  "mongrosmatou.com": {
+    "platform": {
+      "Search": 4,
+      "Shopping": 2
+    },
+    "format": {
+      "static_image": 4,
+      "html5_iframe": 2
+    },
+    "liveAds": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      6000,
+      6000,
+      6000,
+      7500,
+      7500,
+      8000,
+      9000,
+      10000,
+      10000
+    ],
+    "ads": []
+  },
+  "happyminet.com": {
+    "platform": {
+      "Shopping": 6
+    },
+    "format": {
+      "html5_iframe": 6
+    },
+    "liveAds": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      2405000,
+      2592500,
+      2592500,
+      2592500,
+      2592500,
+      2592500,
+      2592500,
+      2592500,
+      2592500
+    ],
+    "ads": []
+  },
+  "hisopet.com": {
+    "platform": {
+      "Search": 235,
+      "Shopping": 18,
+      "Youtube": 11,
+      "Other": 1
+    },
+    "format": {
+      "static_image": 201,
+      "html5_iframe": 53,
+      "responsive_display": 11
+    },
+    "liveAds": [
+      49,
+      28,
+      28,
+      28,
+      29,
+      30,
+      25,
+      24,
+      24,
+      24
+    ],
+    "launched": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      5230500,
+      4685500,
+      4636500,
+      4791500,
+      4829000,
+      4881500,
+      4888500,
+      4910000,
+      4936000,
+      5005500
+    ],
+    "ads": []
+  },
+  "pewos.com": {
+    "platform": {
+      "Search": 32,
+      "Other": 2,
+      "Shopping": 2,
+      "Youtube": 2
+    },
+    "format": {
+      "static_image": 28,
+      "html5_iframe": 9,
+      "responsive_display": 1
+    },
+    "liveAds": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      9,
+      9,
+      9,
+      9
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      861500,
+      870000,
+      874000,
+      880000,
+      930000,
+      930000,
+      931000,
+      938000,
+      938000
+    ],
+    "ads": []
+  },
+  "rshpets.com": {
+    "platform": {
+      "Search": 8,
+      "Shopping": 1
+    },
+    "format": {
+      "html5_iframe": 5,
+      "static_image": 4
+    },
+    "liveAds": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      317000,
+      225500,
+      195500,
+      195500,
+      195500,
+      195500,
+      195500,
+      195500,
+      195500,
+      195500
+    ],
+    "ads": []
+  },
+  "chezchat.fr": {
+    "platform": {
+      "Search": 27,
+      "Shopping": 2,
+      "Other": 1,
+      "Youtube": 1
+    },
+    "format": {
+      "static_image": 26,
+      "html5_iframe": 3,
+      "responsive_display": 2
+    },
+    "liveAds": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      2510000,
+      2510000,
+      2510000,
+      2510000,
+      2510000,
+      2510000,
+      2510000,
+      2510000,
+      2510000
+    ],
+    "ads": []
+  },
+  "petrebels.com": {
+    "platform": {
+      "Search": 437,
+      "Shopping": 120,
+      "Maps": 40,
+      "Other": 24,
+      "Youtube": 21
+    },
+    "format": {
+      "static_image": 413,
+      "html5_iframe": 205,
+      "responsive_display": 24
+    },
+    "liveAds": [
+      453,
+      202,
+      203,
+      206,
+      207,
+      193,
+      192,
+      196,
+      193,
+      193
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      4,
+      5,
+      2,
+      0,
+      0
+    ],
+    "reach": [
+      99562500,
+      98209000,
+      101198500,
+      106403000,
+      107475500,
+      109056000,
+      110006000,
+      110835000,
+      111913000,
+      111913000
+    ],
+    "ads": []
+  },
+  "tuftandpaw.com": {
+    "platform": {
+      "Search": 182,
+      "Other": 17,
+      "Shopping": 11,
+      "Youtube": 9
+    },
+    "format": {
+      "static_image": 158,
+      "html5_iframe": 50,
+      "responsive_display": 11
+    },
+    "liveAds": [
+      106,
+      112,
+      110,
+      109,
+      109,
+      111,
+      112,
+      113,
+      114
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      12500,
+      12500,
+      12500,
+      12500,
+      12500,
+      12500,
+      13500,
+      13500,
+      13500
+    ],
+    "ads": []
+  },
+  "maupets.com": {
+    "platform": {
+      "Shopping": 29,
+      "Search": 3
+    },
+    "format": {
+      "html5_iframe": 29,
+      "static_image": 3
+    },
+    "liveAds": [
+      21,
+      23,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "ads": []
+  },
+  "lucybalu.com": {
+    "platform": {
+      "Search": 261,
+      "Shopping": 40,
+      "Other": 33,
+      "Youtube": 23,
+      "Maps": 12
+    },
+    "format": {
+      "static_image": 256,
+      "html5_iframe": 81,
+      "responsive_display": 32
+    },
+    "liveAds": [
+      249,
+      141,
+      125,
+      126,
+      125,
+      125,
+      126,
+      123,
+      124,
+      126
+    ],
+    "launched": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      44962000,
+      51612000,
+      53332000,
+      54406500,
+      55157000,
+      55599500,
+      56087000,
+      56443000,
+      57386000,
+      57386500
+    ],
+    "ads": []
+  },
+  "happyandpolly.com": {
+    "platform": {
+      "Search": 48,
+      "Other": 11,
+      "Shopping": 10,
+      "Youtube": 9
+    },
+    "format": {
+      "html5_iframe": 45,
+      "static_image": 23,
+      "responsive_display": 10
+    },
+    "liveAds": [
+      23,
+      26,
+      18,
+      19,
+      18,
+      18,
+      21,
+      24,
+      25,
+      25
+    ],
+    "launched": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      10000,
+      10000,
+      10500,
+      10500,
+      10500,
+      10500,
+      10500,
+      10500,
+      10500,
+      10500
+    ],
+    "ads": []
+  },
+  "stylecats.de": {
+    "platform": {
+      "Search": 91,
+      "Shopping": 13,
+      "Youtube": 12,
+      "Other": 3
+    },
+    "format": {
+      "static_image": 57,
+      "html5_iframe": 50,
+      "responsive_display": 12
+    },
+    "liveAds": [
+      54,
+      54,
+      63,
+      55,
+      59,
+      64,
+      62,
+      62,
+      59,
+      59
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      3506500,
+      3442000,
+      3549000,
+      3577000,
+      3656000,
+      3721000,
+      3741500,
+      3765500,
+      3820500,
+      3820500
+    ],
+    "ads": []
+  },
+  "cattreeking.com": {
+    "platform": {
+      "Search": 6,
+      "Other": 2,
+      "Shopping": 1
+    },
+    "format": {
+      "static_image": 6,
+      "html5_iframe": 3
+    },
+    "liveAds": [
+      1,
+      2,
+      1,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ads": []
+  },
+  "catastrophicreations.com": {
+    "platform": {
+      "Search": 56,
+      "Other": 16,
+      "Youtube": 14,
+      "Shopping": 10,
+      "Maps": 2
+    },
+    "format": {
+      "static_image": 52,
+      "html5_iframe": 32,
+      "responsive_display": 14
+    },
+    "liveAds": [
+      42,
+      41,
+      43,
+      46,
+      52,
+      53,
+      48,
+      63,
+      65
+    ],
+    "launched": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      0
+    ],
+    "reach": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ads": []
+  },
+  "rhrpets.com": {
+    "platform": {
+      "Search": 392,
+      "Youtube": 129,
+      "Shopping": 113,
+      "Other": 86,
+      "Maps": 6
+    },
+    "format": {
+      "static_image": 320,
+      "html5_iframe": 311,
+      "responsive_display": 95
+    },
+    "liveAds": [
+      778,
+      592,
+      579,
+      571,
+      570,
+      565,
+      565,
+      565,
+      565
+    ],
+    "launched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reach": [
+      14365500,
+      14907000,
+      15152500,
+      15322500,
+      15474000,
+      15557500,
+      15735500,
+      15815500,
+      15815500
+    ],
+    "ads": []
+  }
+}

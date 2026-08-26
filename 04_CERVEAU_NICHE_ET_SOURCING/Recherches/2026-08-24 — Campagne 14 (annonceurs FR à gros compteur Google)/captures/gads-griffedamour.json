@@ -1,0 +1,403 @@
+{
+  "platform": {
+    "counts": {
+      "Shopping": 72,
+      "Search": 24,
+      "Other": 3,
+      "Youtube": 1
+    }
+  },
+  "format": {
+    "counts": {
+      "html5_iframe": 77,
+      "static_image": 21,
+      "responsive_display": 2
+    }
+  },
+  "stats": {
+    "liveAds": [
+      {
+        "date": "2026-06-11",
+        "count": 32
+      },
+      {
+        "date": "2026-06-25",
+        "count": 34
+      },
+      {
+        "date": "2026-07-02",
+        "count": 30
+      },
+      {
+        "date": "2026-07-09",
+        "count": 29
+      },
+      {
+        "date": "2026-07-16",
+        "count": 28
+      },
+      {
+        "date": "2026-07-23",
+        "count": 28
+      },
+      {
+        "date": "2026-07-30",
+        "count": 27
+      },
+      {
+        "date": "2026-08-06",
+        "count": 28
+      },
+      {
+        "date": "2026-08-13",
+        "count": 30
+      },
+      {
+        "date": "2026-08-20",
+        "count": 30
+      }
+    ],
+    "adsLaunched": [
+      {
+        "date": "2026-06-11",
+        "count": 4
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0
+      },
+      {
+        "date": "2026-07-09",
+        "count": 0
+      },
+      {
+        "date": "2026-07-16",
+        "count": 0
+      },
+      {
+        "date": "2026-07-23",
+        "count": 0
+      },
+      {
+        "date": "2026-07-30",
+        "count": 0
+      },
+      {
+        "date": "2026-08-06",
+        "count": 1
+      },
+      {
+        "date": "2026-08-13",
+        "count": 0
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0
+      }
+    ],
+    "reach": [
+      {
+        "date": "2026-06-11",
+        "reach": 2930500,
+        "reachLow": 2610000,
+        "reachUp": 3251000
+      },
+      {
+        "date": "2026-06-25",
+        "reach": 2959500,
+        "reachLow": 2638000,
+        "reachUp": 3281000
+      },
+      {
+        "date": "2026-07-02",
+        "reach": 3427000,
+        "reachLow": 3092000,
+        "reachUp": 3762000
+      },
+      {
+        "date": "2026-07-09",
+        "reach": 3479000,
+        "reachLow": 3140000,
+        "reachUp": 3818000
+      },
+      {
+        "date": "2026-07-16",
+        "reach": 3527000,
+        "reachLow": 3186000,
+        "reachUp": 3868000
+      },
+      {
+        "date": "2026-07-23",
+        "reach": 3544000,
+        "reachLow": 3202000,
+        "reachUp": 3886000
+      },
+      {
+        "date": "2026-07-30",
+        "reach": 3555000,
+        "reachLow": 3210000,
+        "reachUp": 3900000
+      },
+      {
+        "date": "2026-08-06",
+        "reach": 3830500,
+        "reachLow": 3481000,
+        "reachUp": 4180000
+      },
+      {
+        "date": "2026-08-13",
+        "reach": 4097500,
+        "reachLow": 3745000,
+        "reachUp": 4450000
+      },
+      {
+        "date": "2026-08-20",
+        "reach": 4097500,
+        "reachLow": 3745000,
+        "reachUp": 4450000
+      }
+    ],
+    "countries": [
+      {
+        "country": "BE",
+        "ads": 22,
+        "reach": 16356
+      },
+      {
+        "country": "CA",
+        "ads": 1,
+        "reach": 0
+      },
+      {
+        "country": "CH",
+        "ads": 3,
+        "reach": 0
+      },
+      {
+        "country": "DE",
+        "ads": 3,
+        "reach": 970
+      },
+      {
+        "country": "ES",
+        "ads": 2,
+        "reach": 970
+      },
+      {
+        "country": "FR",
+        "ads": 153,
+        "reach": 3552516.5
+      },
+      {
+        "country": "IT",
+        "ads": 2,
+        "reach": 970
+      },
+      {
+        "country": "LU",
+        "ads": 3,
+        "reach": 1432.5
+      },
+      {
+        "country": "NL",
+        "ads": 2,
+        "reach": 970
+      },
+      {
+        "country": "PT",
+        "ads": 2,
+        "reach": 970
+      }
+    ],
+    "launchedDates": [
+      "2026-06-11",
+      "2026-06-25",
+      "2026-07-02",
+      "2026-07-09",
+      "2026-07-16",
+      "2026-07-23",
+      "2026-07-30",
+      "2026-08-06",
+      "2026-08-13",
+      "2026-08-20"
+    ],
+    "latestActiveAds": 30,
+    "latestActiveAdsEu": 17,
+    "latestTotalAds": 199,
+    "latestReach": 4097500,
+    "latestReachLow": 3745000,
+    "latestReachUp": 4450000,
+    "targetingMix": {
+      "retargeting": 148,
+      "userInterest": 0,
+      "both": 6,
+      "none": 46
+    },
+    "platformMix": [
+      {
+        "platform": "Shopping",
+        "ads": 72,
+        "adsEu": 67
+      },
+      {
+        "platform": "Search",
+        "ads": 23,
+        "adsEu": 18
+      },
+      {
+        "platform": "Other",
+        "ads": 3,
+        "adsEu": 2
+      },
+      {
+        "platform": "Youtube",
+        "ads": 1,
+        "adsEu": 1
+      }
+    ]
+  },
+  "adsKeys": [
+    "results",
+    "page",
+    "limit",
+    "totalCount"
+  ],
+  "sample": [
+    {
+      "raw": {
+        "ad_id": "CR07212818758069387265",
+        "composite_ad_id": "google_CR07212818758069387265",
+        "domain": "griffedamour.com",
+        "website_id": "6f3a9def-9501-406b-8a88-6a70c5808706",
+        "creator_id": "AR14509352467461832705",
+        "creator_name": "Mai Ha Dang",
+        "media_url": "https://medias.trendtrack.io/google/CR07212818758069387265.png",
+        "is_media_in_bucket": true,
+        "format": "static_image",
+        "reach_low": 0,
+        "reach_up": 0,
+        "reach": 0,
+        "first_seen": "2026-08-12T00:00:00",
+        "last_seen": "2026-08-20T00:00:00",
+        "served_days": null,
+        "platforms": null,
+        "main_country": null,
+        "countries": null,
+        "target_remarketing": false,
+        "target_interest": false,
+        "is_active": true,
+        "main_platform": "Search"
+      },
+      "compositeAdId": "google_CR07212818758069387265",
+      "adId": "CR07212818758069387265",
+      "isActive": true,
+      "media": {
+        "kind": "image",
+        "url": "https://medias.trendtrack.io/google/CR07212818758069387265.png",
+        "format": "static_image"
+      },
+      "advertiser": {
+        "id": "AR14509352467461832705",
+        "name": "Mai Ha Dang",
+        "shopName": "Griffe d'Amour",
+        "domain": "griffedamour.com",
+        "websiteId": "6f3a9def-9501-406b-8a88-6a70c5808706",
+        "adsCount": 30,
+        "liveAds": {
+          "meta": 2,
+          "google": 30,
+          "tiktok": null,
+          "all": 32
+        },
+        "logoUrl": "profile_photos/6f3a9def-9501-406b-8a88-6a70c5808706.jpg"
+      },
+      "reach": {
+        "value": 0,
+        "low": 0,
+        "up": 0
+      },
+      "countries": [],
+      "mainCountry": null,
+      "firstSeen": "2026-08-12T00:00:00",
+      "lastSeen": "2026-08-20T00:00:00",
+      "servedDays": null,
+      "targeting": {
+        "remarketing": false,
+        "interest": false
+      }
+    },
+    {
+      "raw": {
+        "ad_id": "CR04675583801668141057",
+        "composite_ad_id": "google_CR04675583801668141057",
+        "domain": "griffedamour.com",
+        "website_id": "6f3a9def-9501-406b-8a88-6a70c5808706",
+        "creator_id": "AR14855402664014905345",
+        "creator_name": "Kohou Biei",
+        "media_url": "https://medias.trendtrack.io/google/CR04675583801668141057.png",
+        "is_media_in_bucket": true,
+        "format": "html5_iframe",
+        "reach_low": 0,
+        "reach_up": 0,
+        "reach": 0,
+        "first_seen": "2026-08-04T00:00:00",
+        "last_seen": "2026-08-05T00:00:00",
+        "served_days": 16,
+        "platforms": null,
+        "main_country": "DE",
+        "countries": null,
+        "target_remarketing": true,
+        "target_interest": false,
+        "is_active": true,
+        "main_platform": "Shopping"
+      },
+      "compositeAdId": "google_CR04675583801668141057",
+      "adId": "CR04675583801668141057",
+      "isActive": true,
+      "media": {
+        "kind": "image",
+        "url": "https://medias.trendtrack.io/google/CR04675583801668141057.png",
+        "format": "html5_iframe"
+      },
+      "advertiser": {
+        "id": "AR14855402664014905345",
+        "name": "Kohou Biei",
+        "shopName": "Griffe d'Amour",
+        "domain": "griffedamour.com",
+        "websiteId": "6f3a9def-9501-406b-8a88-6a70c5808706",
+        "adsCount": 30,
+        "liveAds": {
+          "meta": 2,
+          "google": 30,
+          "tiktok": null,
+          "all": 32
+        },
+        "logoUrl": "profile_photos/6f3a9def-9501-406b-8a88-6a70c5808706.jpg"
+      },
+      "reach": {
+        "value": 0,
+        "low": 0,
+        "up": 0
+      },
+      "countries": [
+        {
+          "code": "DE",
+          "percentage": 100,
+          "reach": 0
+        }
+      ],
+      "mainCountry": "DE",
+      "firstSeen": "2026-08-04T00:00:00",
+      "lastSeen": "2026-08-05T00:00:00",
+      "servedDays": 16,
+      "targeting": {
+        "remarketing": true,
+        "interest": false
+      }
+    }
+  ]
+}
