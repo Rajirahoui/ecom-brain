@@ -10,7 +10,7 @@ relations:
   - {type: complète, target: "[[Demande existante vs interruption]]"}
   - {type: complète, target: "[[Stratégie d'enchère]]"}
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-08-26
 tags: [google-ads, retargeting, search]
 ---
 
@@ -23,6 +23,8 @@ Source : [[wiki/sources/2026-07-20-qamar-canaux-adjacents|module Google Ads de Q
 **Ce n'est pas un canal d'acquisition, c'est un filet de sécurité.** Les gens touchés par les pubs Meta tapent le nom de la marque sur Google pour se rassurer avant d'acheter — s'il n'y a rien, ils s'évaporent. « Google Ads, nous on l'utilise en complément de Facebook : c'est une synergie » [01:09].
 
 **Prérequis** : que Meta (ou tout canal d'interruption) tourne déjà et dépense réellement. Sans trafic amont, pas de recherches de marque → la campagne ne dépense rien (et ne coûte rien). Présenté comme **obligatoire dès que la boutique tourne**. Réseau **Search uniquement** — ni Shopping, ni Display, ni Performance Max.
+- **Campagne défensive par construction, jamais d'acquisition** — et elle ne se lance pas au début : seulement quand la marque a son propre volume de recherche (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-11-15-les-quatre-campagnes]] @00:00:00) `asserted`.
+- **Vue de l'extérieur, elle trahit le canal du concurrent** : une boutique qui n'a qu'une campagne brandée sur Google fait son chiffre ailleurs (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-04-recherche-via-trendtrack]] @00:01:17) `asserted`.
 
 ## Structure (volontairement minimale)
 

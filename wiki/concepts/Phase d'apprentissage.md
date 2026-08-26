@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Règle de coupe]]"}
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-08-26
 tags: [google-ads, achat-media, donnees, lancement]
 ---
 
@@ -28,6 +28,7 @@ La phase d'apprentissage est la fenêtre initiale d'une campagne pendant laquell
 
 > [!caution] Ce que la source ne chiffre pas
 > Accepter une perte pendant 15 à 20 jours suppose une trésorerie capable de l'absorber. La vidéo ne chiffre jamais cette capacité et ne pose aucun plancher de budget en dessous duquel la fenêtre ne produit rien d'exploitable. Les deux manques sont à combler avant d'appliquer la règle.
+- **Ne jamais couper pendant l'apprentissage** : l'algorithme y teste délibérément des CPC bas, moyens et hauts, les résultats y sont erratiques par construction. Couper avant la fin fausse les données et fait passer à côté de campagnes viables (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-17-21-analyser-scaler-deleguer]] @00:01:29) `asserted`.
 
 ## Chiffres
 

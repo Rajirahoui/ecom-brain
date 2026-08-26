@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: complète, target: "[[Marché vs niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [marche, international, niche, veille]
 ---
 
@@ -26,6 +26,7 @@ Dans ce corpus, leur usage principal n'est pas la vente mais **l'observation** :
 - **Source de niches inexploitées.** Appliquer la méthode de recherche sur des sites anglophones connus, traduire les mots-clés trouvés et les rapatrier : ces niches n'ont pas encore été trouvées par les francophones.
 - **Accès pratique** : un VPN (~5 €/mois), ou le changement de langue et de région dans les paramètres Google — mais le bloc Shopping reste alors localisé en France.
 - **Marchés secondaires cités** : Allemagne (fort pouvoir d'achat, SEO simple), Espagne et Italie (moins concurrentiels, pouvoir d'achat plus faible), pays nordiques (petits marchés, panier élevé, peu de concurrence), Pays-Bas (décrits comme très actifs en e-commerce).
+- **Ordre des marchés conseillé** : France d'abord, puis Allemagne (pouvoir d'achat), Espagne et Italie (moins compétitifs), pays nordiques (premium mais barrière de langue), Australie (proche du sourcing chinois), États-Unis en multiplicateur (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel]] @00:21:55) `asserted`.
 
 ## Contradictions / points de vue
 

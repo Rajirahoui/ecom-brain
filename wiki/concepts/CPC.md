@@ -7,7 +7,7 @@ cerveaux: [INTENTION, META]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [google-ads, achat-media, metrique]
 ---
 
@@ -29,6 +29,8 @@ Le CPC est le prix payé pour un clic sur une annonce. Ce n'est pas un tarif aff
 > [!warning] Ligne licite / ligne interdite (gate HALAL)
 > - **Licite** : améliorer le rapport CPC / conversion par un meilleur titre de flux, une meilleure image, un prix réellement compétitif, une offre vraie.
 > - **Interdit** : gonfler le taux de clic ou le taux de conversion par un prix barré fictif, une réduction qui n'a jamais existé, une fausse urgence ou un faux avis. Un CPC rentabilisé par un mensonge reste un mensonge.
+- **Le CPC se relève sur Google Keyword Planner, jamais sur SEMrush** — « ce n'est pas la data exacte » — en moyenne du mot-clé le moins cher et du plus cher (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-02-classer-ses-niches]] @00:00:49) `asserted`.
+- **Un CPC max sous l'enchère du marché empêche la diffusion** : c'est la cause n°1 d'une campagne sans impressions ni clics ; remède, +10 à 15 centimes (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:00:46) `asserted`.
 
 ## Méthodes
 
@@ -49,6 +51,8 @@ Le CPC est le prix payé pour un clic sur une annonce. Ce n'est pas un tarif aff
 - 0,10 € et 1,00 € — bornes citées comme fautives : trop bas, la campagne ne dépense pas ; trop haut, elle n'est jamais rentable — vidéo publiée 2025-01-16 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:40:52)
 - 20 €/jour — budget quotidien de départ recommandé, marché FR — vidéo publiée 2025-01-16 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:41:18)
 - 0,50 € → 0,40 € — ajustement de CPC max opéré en direct sur un produit qui dépensait sans convertir — vidéo publiée 2025-01-16 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12)
+- Plafond de travail : **0,70 €**, 1 € jugé trop cher pour un débutant — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:08:24)
+- SEMrush ajouterait environ **2 centimes** au CPC réel — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:08:24)
 
 ## Sources
 

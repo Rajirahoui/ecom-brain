@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: complète, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [marketing, angle, positionnement, copywriting]
 ---
 
@@ -26,6 +26,8 @@ C'est le champ `angle` du BRIEF NICHE, et le concept qui redéfinit ce que « sa
 - **Nuance décisive sur les petites sous-niches.** Sur une sous-niche SEO, petite par construction, un angle déjà pris suffit à condamner le segment : il faut changer de sous-niche, pas d'angle. La règle générale ne sauve pas les segments trop étroits.
 - **Les angles se récoltent, ils ne s'inventent pas.** Trois gisements : les fils Reddit où les gens formulent leur douleur dans leurs mots, les ad copies des concurrents qui dépensent (chaque texte encore diffusé a survécu à des A/B tests), et les déclencheurs émotionnels de la niche.
 - **Hériter d'un angle testé, c'est hériter du budget de test.** Un concurrent à l'échelle 100 a déjà payé pour savoir comment parler à cette audience ; l'entrant à l'échelle 1 peut lire le résultat.
+- **La position à viser est l'angle sous-exploité, pas le meilleur angle** : celui qui fonctionne *et* que personne ne pousse (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-01-importance]] @00:03:08) `asserted`.
+- **Le client achète un résultat, pas l'objet** : vendre les matériaux d'un sac plutôt que le temps gagné à l'aéroport est l'erreur type (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel]] @00:01:29) `asserted`.
 
 ## Méthodes
 

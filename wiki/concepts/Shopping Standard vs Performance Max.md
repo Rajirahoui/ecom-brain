@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Phase d'apprentissage]]"}
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-08-26
 tags: [google-ads, google-shopping, campagne, lancement]
 ---
 
@@ -27,6 +27,8 @@ Deux types de campagne Google pour vendre un catalogue. **Shopping Standard** di
 
 > [!caution] Portée de la recommandation
 > La source pose ce choix comme une règle de démarrage sans le chiffrer et sans comparer les deux types sur un même compte. Aucun seuil de bascule (volume de conversions, durée, dépense) n'est donné. À traiter comme un ordre de marche, pas comme un résultat mesuré.
+- **Seuil d'ouverture de Performance Max** : quand le **taux d'impression sur le réseau de recherche atteint 80 à 95 %**, c'est-à-dire quand il n'y a plus de part de marché à prendre en Search et Shopping (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-11-15-les-quatre-campagnes]] @00:00:28) `asserted`.
+- **Répartition de budget** : 80 % Shopping, 20 % Search (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-11-15-les-quatre-campagnes]] @00:00:17) `asserted`.
 
 ## Méthodes
 

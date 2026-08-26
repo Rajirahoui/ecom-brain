@@ -9,7 +9,7 @@ relations:
   - {type: permet, target: "[[Intention de recherche]]"}
   - {type: contredit, target: "[[Keyword difficulty]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [seo, serp, concurrence, validation]
 ---
 
@@ -28,6 +28,9 @@ La page de résultats de Google pour une requête donnée. Dans ce corpus, elle 
 - **Ignorer le bloc Shopping** dans l'analyse organique, et repérer la mention « sponsorisé » qui déguise des annonces en résultats naturels.
 - **Amazon dans le top 3 d'une niche simple est un bon signe** : le segment est exploitable et aucun site niché ne l'occupe. Sur une niche déjà disputée, l'heuristique ne vaut plus.
 - **Une SERP sans blog ni site d'affiliation, uniquement des sites e-commerce, signe une intention transactionnelle.**
+- **Se lit en navigation privée** : l'historique personnalise les résultats (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:10:34) `asserted`.
+- **Elle bouge d'une session à l'autre** — Amazon 5ᵉ dans une leçon, 2ᵉ dans la suivante : la SERP mémorisée par un outil n'est pas la SERP actuelle (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-13-analyser-sa-concurrence]] @00:00:27) `asserted`.
+- **Une SERP étrangère se lit sans VPN** via `isearchfrom.com`, requête traduite au préalable (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:07:01) `asserted`.
 
 ## Méthodes
 

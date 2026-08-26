@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: utilise, target: "[[CPC]]"}
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [google-ads, google-shopping, achat-media, encheres]
 ---
 
@@ -26,6 +26,7 @@ La stratégie d'enchère est le mode selon lequel une campagne décide combien p
 - **ROAS cible** — l'annonceur communique à Google un rendement visé et Google enchérit pour l'atteindre. Ne se lance pas à froid : il faut d'abord de la donnée (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:41:45) `asserted`.
 - **Pourquoi le CPC manuel donne la main produit par produit** : l'enchère y est attachée à chaque référence du flux, alors que « maximiser les clics » applique une logique unique à toute la campagne. Sur un catalogue de cinquante références au prix, à la taille et à la concurrence différents, le CPC supportable diffère d'une référence à l'autre — seul le mode manuel permet d'en tenir compte (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:41:18, @00:41:45) `asserted`.
 - **Règle de séquencement** : CPC manuel au lancement, ROAS cible seulement après accumulation de données — environ 50 ventes selon la source (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:41:18, @00:41:45) `asserted`. La condition préalable est un [[Suivi de conversion]] fiable : sans conversions remontées, aucun mode automatique n'a de matière.
+- **Une enchère sous le marché ne diffuse pas** : à 40 centimes quand le marché est à 60, l'algorithme ne met pas l'annonce en avant. Remède : +10 à 15 centimes sur le CPC max (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:00:46) `asserted`.
 
 ## Méthodes
 

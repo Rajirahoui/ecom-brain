@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Stratégie d'enchère]]"}
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [google-ads, tracking, rgpd, shopify]
 ---
 
@@ -34,6 +34,7 @@ La vidéo n'aborde à aucun moment le consentement. Pour une boutique qui vend e
 > [!warning] Ligne licite / ligne interdite (gate HALAL)
 > - **Licite** : mesurer ses propres ventes, avec le consentement de l'internaute, pour piloter des enchères et savoir ce qui vend réellement.
 > - **Interdit** : déclencher des conversions qui ne correspondent à aucune vente, ou utiliser les données récoltées pour afficher au client une rareté, une urgence ou un chiffre de popularité qui n'existe pas. La mesure sert à décider, jamais à fabriquer de la preuve.
+- **Une balise mal installée fait remonter de mauvaises informations, donc Google Ads s'optimise mal** — étape présentée comme primordiale (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-09-10-configuration]] @00:00:00) `asserted`. Rien ne casse visiblement : c'est toute la mesure post-lancement qui devient fausse.
 
 ## Méthodes
 

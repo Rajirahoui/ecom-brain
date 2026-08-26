@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Persona par l'enquête]]"}
   - {type: complète, target: "[[Stages of awareness]]"}
 created: 2026-07-19
-updated: 2026-08-15
+updated: 2026-08-26
 tags: [creas, copywriting, objections, persona]
 ---
 
@@ -35,6 +35,9 @@ Chaque objection récoltée (forums, avis, Q&A) doit recevoir sa preuve ou son t
 ## Transposition Google
 
 Le même tableau alimente : la FAQ de la page produit (les concurrents la placent après l'ATC), les 4 liens annexes de réassurance des annonces Search ([[Google Ads retargeting de marque]]), et les descriptions responsives. Une objection à fort volume est aussi une requête (`<produit> avis`, `<produit> fiable`) — matière SEO/PAA directe.
+- **Avis vérifiés du Merchant Center** : rubrique « avis », remontés dans l'annonce Shopping — « 90 % de tes concurrents ne le font pas ». Compatible avec le gate à condition que les avis soient réellement collectés (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-12-ab-test-shopping]] @00:04:58) `asserted`.
+- **Des avis visibles dans les annonces concurrentes = acteurs installés** : signal de maturité lisible directement sur la SERP Shopping (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-08-analyser-marche]] @00:02:42) `asserted`.
+- **Le paiement en plusieurs fois est un élément d'offre** au-delà d'un certain prix : ne pas le proposer sur un produit à 169 € coûte des ventes (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-08-analyser-marche]] @00:05:15) `asserted`.
 
 ## Sources
 

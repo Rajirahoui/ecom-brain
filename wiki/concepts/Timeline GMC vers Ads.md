@@ -8,7 +8,7 @@ cerveaux: [INTENTION]
 relations:
   - {type: complète, target: "[[Suspension GMC]]"}
 created: 2026-08-23
-updated: 2026-08-23
+updated: 2026-08-26
 tags: [ecom, concept, gmc, google-ads]
 ---
 
@@ -22,6 +22,8 @@ Le séquencement daté entre l'approbation des produits au Merchant Center et le
 
 - Règle cardinale : **ne jamais créer le compte Google Ads tant que les produits ne sont pas approuvés** dans le GMC (source: [[wiki/sources/2026-08-20-ecom-boss-module-04-d-timeline-pour-passer-en-shopping]] @00:01:44) `asserted`. Plus strict que notre inversion 7↔8 du 2026-08-15, qui ne portait que sur la liaison.
 - La violer **volontairement** est la méthode Forcing — secours documenté dans [[Suspension GMC]], jamais défaut.
+- **L'application Shopify « Google & YouTube » est le point de départ** : c'est elle qui envoie le flux au Merchant Center et connecte Google Ads à Shopify. **Simprosys** joue le même rôle (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-09-10-configuration]] @00:00:19) `asserted`.
+- **Ordre exact** : app installée → flux au Merchant Center → produits validés → balise de conversion vérifiée → campagne. Un produit bloqué au Merchant Center est la cause n°2 d'une campagne qui ne diffuse pas (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:01:27) `asserted`.
 
 ## Méthodes
 

@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE, CREATION]
 relations:
   - {type: utilise, target: "[[Taux de conversion]]"}
 created: 2026-08-23
-updated: 2026-08-23
+updated: 2026-08-26
 tags: [ecom, concept, cro, mesure]
 ---
 
@@ -26,6 +26,8 @@ Comparaison contrôlée de deux variantes (page, offre, prix, email) sur un traf
 - **Périmètre de mesure** : un test sous la ligne de flottaison (FAQ) ne se compte que sur les visiteurs qui l'ont vu — compter tout le trafic noie l'effet (source: live CRO @00:24:21) `asserted`.
 - **Jamais en phase de testing débutant** : le trafic n'y suffit pas, l'A/B test est un outil de scaling (source: live bundle @00:17:59) `asserted`. Les grosses marques testent en continu et remettent le gagnant en concurrence.
 - Cas d'usage à haut rendement documentés : frais de port (sweet spot 4,99 €), profondeur de remise email (-15 % ≈ -25 %), prix (« tu ne peux pas perdre à A/B tester : si ça ne marche pas, tu rechanges »).
+- **Un test doit être drastique** : 120 € → 80 € ou 150 €, jamais 119 € → 116 € (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-12-ab-test-shopping]] @00:02:11) `asserted`.
+- **Une modification à la fois**, quelques jours d'observation, puis la suivante — sinon la donnée ne dit plus ce qui a produit l'effet (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-17-21-analyser-scaler-deleguer]] @00:00:23) `asserted`.
 
 ## Méthodes
 

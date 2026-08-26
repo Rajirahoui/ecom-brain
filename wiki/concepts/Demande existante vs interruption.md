@@ -7,7 +7,7 @@ cerveaux: [INTENTION, META, NICHE]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [acquisition, intention-de-recherche, selection-produit]
 ---
 
@@ -25,6 +25,8 @@ Deux régimes d'acquisition opposés. En régime de **demande existante**, l'ach
 - Conséquence sur le message (raisonnement projet, hors source) : en demande existante, la fiche répond à une question déjà posée — le vocabulaire de la requête doit se retrouver dans le titre et la description ; en interruption, la création doit d'abord justifier l'attention qu'elle prend, ce qui pousse vers la démonstration vidéo.
 - Conséquence sur les métriques (raisonnement projet, hors source) : le régime de demande existante se pilote sur le coût du clic et le rendement publicitaire, le régime d'interruption sur la capacité d'une création à retenir l'attention. Les deux ne se comparent pas terme à terme.
 - Conséquence organisationnelle : c'est cette opposition qui justifie que le vault sépare deux cerveaux d'acquisition — le cerveau INTENTION (Google, demande formulée) et le cerveau META ADS (social, interruption). Ils ne partagent ni la grille de sélection produit, ni la logique de création, ni la lecture des résultats ; seule la mécanique de coupe et d'isolement des gagnants se transpose de l'un à l'autre.
+- **Le persona Google est plus mature que le persona Meta** : il a déjà conscience de sa douleur et de sa problématique. Conséquence pratique — **la veille concurrentielle se filtre par canal**, un concurrent Meta ne sert qu'à l'inspiration de forme (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-02-strategie]] @00:00:43) `asserted`.
+- **Google Ads est un comparateur de prix** : l'internaute compare prix, offre, structure, réassurance et avis avant d'acheter (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-02-strategie]] @00:01:50) `asserted`.
 
 ## Méthodes
 

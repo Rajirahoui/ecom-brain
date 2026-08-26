@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE]
 relations:
   - {type: utilise, target: "[[Taux de conversion]]"}
 created: 2026-08-23
-updated: 2026-08-23
+updated: 2026-08-26
 tags: [ecom, concept, cro, funnel]
 ---
 
@@ -34,6 +34,8 @@ Grille de lecture d'un funnel e-commerce sain : les taux se divisent par deux à
 
 - 4 → 2 → 1 % — funnel de référence — 2026-07 — `asserted` — (source: [[wiki/sources/2026-08-20-ecom-boss-lives-redif-11-07-26-live-expert-bundle]] @00:12:27)
 - 5-6 % — ajout panier typique high ticket — 2025-01 — `asserted` — (source: [[wiki/sources/2026-08-20-ecom-boss-lives-redif-26-01-25-live-cro-avec-louis]] @00:18:44)
+- Ventilation saine : **ajout au panier ≥ 8 %, idéalement 10 %** → paiements atteints **4 %** → conversion finale **2 %** — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:04:15)
+- Sous 8 % d'ajout au panier : problème d'offre, de navigation ou d'incompréhension — jamais la campagne — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:04:33)
 
 ## Contradictions / points de vue
 

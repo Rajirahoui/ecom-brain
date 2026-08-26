@@ -9,7 +9,7 @@ relations:
   - {type: permet, target: "[[Validation de niche]]"}
   - {type: dépend_de, target: "[[Google Trends]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [niche, tendance, validation, saisonnalite]
 ---
 
@@ -29,6 +29,8 @@ Distinction essentielle : un **pic saisonnier** sur une niche annuelle est un at
 - **Une courbe en chute disqualifie**, et annonce que le volume affiché par l'outil baissera aussi.
 - **Un pic isolé ne compte pas.** Une courbe à plateau bas avec un unique sommet à 100 est une mode passée, pas une niche.
 - **Exception géographique** : une niche saisonnière en France peut être annuelle sur les marchés nordiques (peignoirs, doudounes).
+- **Lecture en trois fenêtres** : cinq dernières années, première année, dernière année (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-02-classer-ses-niches]] @00:02:19) `asserted`.
+- **C'est la combinaison qui tue, pas la saisonnalité seule** : saisonnier **et** moins de 30 000 de volume total. Une niche saisonnière à gros volume se travaille toute l'année — « cagoule » relève encore 29 000 début août (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:07:51) `asserted`.
 
 ## Méthodes
 

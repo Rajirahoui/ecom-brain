@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Mot-clé de collection]]"}
   - {type: permet, target: "[[Maillage interne]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [seo, architecture, shopify, navigation, technique]
 ---
 
@@ -28,6 +28,9 @@ Un site sans méga menu n'est pas une boutique — même en mono-produit, il en 
 - **Choisir la collection mère : la logique prime sur le volume.** Il est acceptable qu'une fille pèse plus que sa mère (« gigoteuse bébé fille » > « gigoteuse bébé »). Ce qui ne l'est pas, c'est d'inverser la hiérarchie logique.
 - **Solution de repli** quand aucune collection ne peut servir de mère : des entrées de regroupement sans volume propre (« par saison », « par âge »). Moins bon en SEO, et la source l'admet comme un choix de facilité.
 - **Les collections filles se rangent par volume décroissant.**
+- **L'ordre des collections distribue la puissance** : la première reçoit le plus de jus. Arbitrage donné — **volume au lancement, rentabilité une fois les best-sellers connus** (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-17-preparer-son-mega-menu]] @00:04:12) `asserted`.
+- **Structurer par axes** (par âge, par épaisseur…) : les pages d'un même axe se renforcent entre elles (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-17-preparer-son-mega-menu]] @00:03:08) `asserted`.
+- **Les mots-clés à faible volume ne deviennent pas des collections** mais des fiches produits (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-17-preparer-son-mega-menu]] @00:01:02) `asserted`.
 
 ## Méthodes
 

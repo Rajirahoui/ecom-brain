@@ -7,7 +7,7 @@ cerveaux: [INTENTION, META, NICHE]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [google-ads, rentabilite, metrique, break-even]
 ---
 
@@ -29,6 +29,8 @@ Le ROAS est le rapport entre le chiffre d'affaires attribué à une campagne et 
 > [!warning] Ligne licite / ligne interdite (gate HALAL)
 > - **Licite** : faire monter le ROAS par une meilleure offre réelle, un meilleur prix, une page produit plus claire, un délai de livraison vrai et tenable, une preuve authentique.
 > - **Interdit** : faire monter le ROAS par de faux avis, une fausse rareté, un compteur de stock inventé ou un prix barré fictif. Un ROAS acheté au prix d'un mensonge est un chiffre nul aux yeux du gate.
+- **La rentabilité prime sur le ROAS** : « on est là pour faire de la rentabilité, c'est ça la métrique primordiale » — un ROAS de 2 peut valoir mieux qu'un ROAS de 4 selon la structure de coûts (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-01-03-fondamentaux]] @00:01:29) `asserted`.
+- **Condition de scaling** : n'augmenter le budget que si le ROAS dépasse le **ROAS break-even** (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-17-21-analyser-scaler-deleguer]] @00:00:26) `asserted`.
 
 ## Méthodes
 

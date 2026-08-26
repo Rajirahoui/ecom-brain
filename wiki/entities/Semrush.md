@@ -9,7 +9,7 @@ relations:
   - {type: permet, target: "[[Keyword difficulty]]"}
   - {type: permet, target: "[[Authority Score]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [outil, seo, mots-cles, concurrence]
 ---
 
@@ -28,6 +28,9 @@ Ses métriques propriétaires ([[Authority Score]], [[Keyword difficulty]]) sont
 - **Piège de nommage en français** : deux champs distincts s'appellent « Volume total » — l'encadré de répartition par pays, et « Variantes de mots clés → Volume total ». Le critère de validation vise le second.
 - **Panneau AI Visibility** récent, qui compte les citations par moteur IA — voir [[AI Overview]].
 - **Tarif cité : ~140 €/mois.** Essai gratuit de 14 jours.
+- ⚠️ **L'auteur admet que SEMrush n'a pas la donnée de Google** : les volumes viennent de sa propre base — alors qu'il construit toute sa méthode dessus (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-08-presentation-des-outils]] @00:02:52) `asserted`. Un chiffre relevé chez SEMrush ne se compare pas aux seuils du vault sans conversion.
+- **Tarif ~100 €/mois**, contre ~50 € pour Ubersuggest, pour des fonctions équivalentes (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-08-presentation-des-outils]] @00:01:11) `asserted`.
+- **Le CPC de SEMrush est à éviter** : « ce n'est pas la data exacte », le relevé se fait sur Keyword Planner (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-02-classer-ses-niches]] @00:00:49) `asserted`.
 
 ## Chiffres
 

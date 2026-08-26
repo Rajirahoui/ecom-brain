@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Mot-clé de collection]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [seo, architecture, mots-cles, technique]
 ---
 
@@ -26,6 +26,8 @@ C'est une contrainte **d'architecture**, à poser au blueprint : elle se corrige
 - **Les quasi-doublons cannibalisent aussi.** Un accent en plus, un pluriel, une variante orthographique : ce ne sont pas deux mots-clés, c'est un seul avec des graphies. Ils deviennent secondaires sur une même page.
 - **Le mot-clé principal du site est réservé.** Il porte le nom de domaine et sature la page d'accueil ; en faire aussi une collection cannibalise mécaniquement.
 - **Les variantes à fort volume ne se jettent pas** : elles deviennent mots-clés secondaires de la page d'accueil, qui est la page à plus fort trafic.
+- **Troisième coût, technique** : deux pages identiques consomment le [[Budget de crawl]] pour un seul résultat (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:02:00) `asserted`.
+- **Le cas type est lexical** : « pochette ordinateur » et « housse ordinateur » — deux vocabulaires du même persona, même SERP (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:00:37) `asserted`.
 
 ## Méthodes
 
@@ -34,6 +36,7 @@ C'est une contrainte **d'architecture**, à poser au blueprint : elle se corrige
 3. Vérifier qu'aucune collection ne vise le mot-clé du nom de domaine.
 4. En cas de doute entre une ou deux pages sur des mots-clés voisins, vérifier si les SERP des deux requêtes retournent les mêmes sites — si oui, une seule page.
 5. Ne jamais changer une URL déjà indexée pour corriger : ça crée une 404, que Google pénalise.
+- Test outillé : `1or2pages.com` compare les SERP de deux requêtes — verdict « une seule page » à **6 résultats communs sur 10** (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:05:07) `asserted` ; ~8/10 cité ailleurs dans le corpus, c'est l'outil qui tranche.
 
 ## Sources
 

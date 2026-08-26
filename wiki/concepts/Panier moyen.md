@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Upsell]]"}
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [offre, prix, marge, validation, niche]
 ---
 
@@ -35,6 +35,8 @@ Le montant moyen d'une commande. C'est un **critère d'entrée en niche**, pas s
 - 30 à 40 % du CA — dépense publicitaire maximale compatible avec la rentabilité — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-05-5-les-7-criteres-a-respecter-2-2]] @00:05:25)
 - ~10 € de marge brute sur un produit à 6,50-7 € de coût revendu 14-17 € — jugé **insuffisant**, perdant si l'on paie du Google Ads — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche]] @00:12:58)
 - 30-40 € minimum, 50-60 € confortable, 70-80 € avec produits complémentaires — reformulation en leçon de confirmation — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche]] @00:13:26)
+- Fourchette de marché relevée sur la SERP Shopping : 59 € au plus bas, 169 € au plus haut, **best-seller à 119 €** → cible 60-120 € — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-08-analyser-marche]] @00:06:13)
+- Gamme complémentaire : panier 20 € → 60 € (cas matcha) — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-09-mono-ou-multi-produit]] @00:02:29)
 
 ## Contradictions / points de vue
 

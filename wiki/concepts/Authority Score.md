@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Backlink]]"}
   - {type: dépend_de, target: "[[Semrush]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [seo, autorite, concurrence, semrush]
 ---
 
@@ -34,6 +34,7 @@ Score de 0 à 100 mesurant la confiance accordée à un domaine, principalement 
 - > 10 — seuil au-delà duquel un concurrent devient difficile à battre — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:15:15)
 - 44 — AS d'un concurrent jugé imbattable à moins d'un an et demi — 2025-10-19 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:13:31)
 - 11 — AS d'un concurrent jugé prenable — 2025-10-19 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:15:37)
+- Score propriétaire : Ubersuggest, SEMrush et Ahrefs donnent des autorités « complètement différentes » sur le même site — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-08-presentation-des-outils]] @00:11:27)
 
 ## Contradictions / points de vue
 

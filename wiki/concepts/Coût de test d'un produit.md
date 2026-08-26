@@ -1,0 +1,65 @@
+---
+type: concept
+title: Coût de test d'un produit
+aliases: [Budget de test, Enveloppe par produit, CPC divisé par taux de conversion]
+topics: [[[Acquisition payante]]]
+cerveaux: [NICHE, INTENTION]
+knowledge_domain: ecommerce
+relations:
+  - {type: utilise, target: "[[CPC]]"}
+  - {type: utilise, target: "[[Taux de conversion]]"}
+  - {type: permet, target: "[[Catalogue produit]]"}
+created: 2026-08-26
+updated: 2026-08-26
+tags: [ecom, concept, budget, google-ads]
+---
+
+# Coût de test d'un produit
+
+## Définition synthétique
+
+Ce qu'il faut dépenser pour savoir si un produit vend, avant d'avoir vendu quoi que ce soit. La formule est directe :
+
+> **coût de test = CPC moyen ÷ taux de conversion retenu**
+
+Elle convertit deux métriques déjà relevées à l'intake (le CPC de la niche, une hypothèse de conversion) en **enveloppe minimale par produit**, donc en nombre de produits réellement testables avec un budget donné.
+
+## Points importants
+
+- **Un taux de conversion de 1 % signifie 100 clics avant une vente.** À 0,59 € de CPC, c'est 59 € pour tester un produit convenablement.
+- **Le budget commande le nombre de produits, pas le catalogue.** Avec 400 €, on ne teste pas vingt produits à 59 € pièce.
+- **Le taux de conversion retenu est une hypothèse, pas une mesure**, tant qu'aucun store n'est live. Il doit être écrit explicitement dans le calcul.
+- **Le délai compte autant que le montant** : rien ne s'analyse avant 7 à 10 jours de diffusion, ce qui donne l'ordre de grandeur du budget quotidien.
+- **Un budget trop serré ne se traduit pas d'abord par des pertes mais par une non-diffusion** : un CPC max sous l'enchère du marché et la campagne ne sort pas.
+
+## Méthodes
+
+1. Relever le **CPC** de la niche — sur Google Keyword Planner, en moyenne du mot-clé le moins cher et du plus cher, jamais sur un outil tiers.
+2. Poser le **taux de conversion de référence** (1 % ou 0,5 %) et l'écrire.
+3. Diviser : `CPC ÷ taux` = coût de test unitaire.
+4. Diviser le budget disponible par ce coût = **nombre de produits testables**.
+5. Étaler sur 7 à 10 jours minimum par produit.
+
+## Chiffres
+
+- CPC 0,59 € ÷ CVR 1 % = **59 € pour tester un produit** — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:01:40)
+- Budget 400 € face à vingt produits à 59 € = impossible — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:02:03)
+- Pas d'analyse avant 7 à 10 jours de diffusion — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-17-21-analyser-scaler-deleguer]] @00:00:00)
+
+## Contradictions / points de vue
+
+- **Aucune contradiction relevée.** La formule est cohérente avec les autres seuils du corpus : le plancher de prix de 40 € y est dérivé d'un CPA de 20 €, la marge x3-x4 « finance la pub » — trois façons de dire que le coût d'acquisition commande la structure de prix.
+
+## Sources
+
+- [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:01:21 — la formule et son déroulé.
+- [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:00:46 — le CPC max sous l'enchère du marché empêche la diffusion.
+- [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-05-amazon-jungle-scout]] @00:03:38 — le plancher de prix dérivé du CPA.
+
+## Concepts liés
+
+- [[CPC]] — `utilise` : la première moitié de la formule.
+- [[Taux de conversion]] — `utilise` : la seconde moitié.
+- [[Catalogue produit]] — `permet` : combien de produits entrent en campagne.
+- [[Règle du funnel divisé par deux]] — voisinage : ce qu'on vérifie une fois le test lancé.
+- [[Scaling Google Ads]] — voisinage : ce qui se passe quand un test réussit.

@@ -1,0 +1,44 @@
+---
+type: concept
+title: Budget de crawl
+aliases: [Crawl budget, Budget d'exploration]
+topics: [[[Acquisition payante]]]
+cerveaux: [INTENTION, TECHNIQUE]
+knowledge_domain: ecommerce
+relations:
+  - {type: dépend_de, target: "[[Cannibalisation]]"}
+created: 2026-08-26
+updated: 2026-08-26
+tags: [ecom, concept, seo, technique]
+---
+
+# Budget de crawl
+
+## Définition synthétique
+
+Le temps que le robot d'exploration consacre à un site par passage. Il est limité : chaque page inutile qu'on lui fait analyser est prise sur les pages qui comptent.
+
+C'est le coût **technique** de la cannibalisation, en plus de ses coûts de position et d'autorité.
+
+## Points importants
+
+- **Deux pages qui visent la même intention consomment deux fois le budget pour un seul résultat.**
+- **L'image utile est celle d'un minuteur** : le robot a un temps donné pour analyser le site.
+- **La conséquence est indirecte mais réelle** : moins de passages sur les pages qui doivent classer, indexation plus lente des nouvelles.
+
+## Chiffres
+
+- Aucun chiffre donné par la source — la notion est présentée qualitativement.
+
+## Contradictions / points de vue
+
+- **Vulgarisation à ne pas prendre au pied de la lettre** : le budget de crawl documenté par Google dépend de la santé du serveur et de la demande d'exploration, il n'est pas un minuteur fixe. La conséquence pratique (ne pas dupliquer les pages) reste juste.
+
+## Sources
+
+- [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:02:00 — troisième effet de la cannibalisation.
+
+## Concepts liés
+
+- [[Cannibalisation]] — `dépend_de` : c'est elle qui gaspille le budget.
+- [[Maillage interne]] — voisinage : ce qui oriente le robot vers les bonnes pages.

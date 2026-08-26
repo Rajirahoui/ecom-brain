@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[SERP]]"}
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [seo, mots-cles, intention, conversion]
 ---
 
@@ -28,6 +28,9 @@ Quatre intentions : **informationnelle** (apprendre), **commerciale** (comparer 
 - **L'intention porte aussi sur le produit, pas seulement sur les mots.** Si la SERP d'un mot-clé est dominée par des sacs à compression noirs, proposer autre chose sous ce mot-clé ne convertira pas, même en position 1.
 - **Une niche à intention dominante navigationnelle est à écarter** : le trafic y cherche une marque existante, pas un produit.
 - **L'informationnel n'est pas du déchet, c'est le volume.** Sur un site niché installé, il pèse la majorité du trafic ; son rôle est d'attirer puis de rediriger vers les pages qui vendent, par [[Maillage interne]].
+- **Quatre types** : informationnelle · navigationnelle (une marque tapée) · commerciale · transactionnelle, les deux dernières traitées ensemble (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-03-intention-de-recherche]] @00:01:35) `asserted`.
+- **Se lit par les features et les types de page classés**, jamais par l'étiquette de l'outil : encart Shopping, collections et fiches produits valent commercial ; articles et blogs valent informationnel (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-03-intention-de-recherche]] @00:03:39) `asserted`.
+- **L'étiquette des outils est caduque** : « collier GPS chat » y est marqué informationnel alors que la SERP est commerciale (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-08-presentation-des-outils]] @00:14:21) `asserted`. Conséquence pratique : **cocher aussi l'informationnel** dans les filtres, sinon on perd de bonnes niches (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-06-semrush-keyword-planner]] @00:02:04).
 
 ## Méthodes
 

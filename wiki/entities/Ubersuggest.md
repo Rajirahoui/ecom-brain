@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Volume de recherche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [outil, seo, mots-cles]
 ---
 
@@ -24,6 +24,8 @@ Outil SEO de recherche de mots-clés, moins complet que [[Semrush]] mais plus pr
 - **Interface et fonctions proches de Semrush** pour la recherche de mots-clés, mais il n'affiche pas de volume total de niche — seulement le nombre de mots-clés trouvés.
 - **Offre de rétention à vie.** Prendre l'essai gratuit (3 à 7 jours), puis lancer la résiliation : le service déroule une séquence d'offres dont la dernière est un pack à vie à **99 €** avec 100 recherches par jour.
 - **Cette pratique est licite** : le mécanisme est proposé par le vendeur lui-même, à la différence du contournement d'essai enseigné sur Semrush, qui est une fraude et que le vault refuse.
+- **Donné comme équivalent fonctionnel de SEMrush** à ~50 €/mois — mêmes usages, UX différente (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-08-presentation-des-outils]] @00:01:11) `asserted`.
+- **Seule mention d'Ubersuggest comme outil de validation bloquante** du module : si le volume ne passe ni sur SEMrush ni sur Ubersuggest, l'étape suivante ne sert à rien (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-08-confirmer-la-demande-sur-google]] @00:00:54) `asserted`.
 
 ## Chiffres
 

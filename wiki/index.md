@@ -179,6 +179,10 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/Kalodata|Kalodata]] — CA mensuel par produit sur TikTok Shop US ; source de preuve de ventes, non câblée au vault.
+- [[wiki/entities/TikTok Shop|TikTok Shop]] — observatoire US, jamais la version FR ; se lit via Kalodata.
+- [[wiki/entities/Jungle Scout|Jungle Scout]] — rang best-seller, unités vendues, revenu mensuel par produit ; ~44 €/mois, un mois suffit.
+- [[wiki/entities/1or2pages|1or2pages]] — comparateur de SERP : une page ou deux, verdict à 6 résultats communs sur 10.
 - [[wiki/entities/Klaviyo|Klaviyo]] — plateforme email/SMS de référence Shopify ; segmentation CRM + rapports de délivrabilité.
 - [[wiki/entities/Microsoft Clarity|Microsoft Clarity]] — sessions/heatmaps gratuit ; à activer pour analyser puis couper (vitesse).
 - [[wiki/entities/WideBundle|WideBundle]] — app bundles de Mat De Sousa ; 550 M€ générés par ses utilisateurs en 2024, source des patterns « meilleures boutiques » ; vigilance import d'avis.
@@ -219,6 +223,22 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Campagne Shopping|Campagne Shopping]] — la campagne principale de l'e-commerce : 80 % du budget, CTR cible 1 %, leviers prix/image/avis ; dépend entièrement du flux Merchant Center.
+- [[wiki/concepts/Swipe copy|Swipe copy]] — les textes d'annonces du centre de transparence : ce que les concurrents paient pour diffuser ; toute affirmation reprise doit rester vraie pour notre produit.
+- [[wiki/concepts/Veille concurrentielle|Veille concurrentielle]] — routine quotidienne, filtrée par canal : un concurrent Meta n'est pas un concurrent Google ; viser l'angle sous-exploité.
+- [[wiki/concepts/Nature des campagnes Google|Nature des campagnes Google]] — ce qui tranche un compteur d'annonces : durée de diffusion, search défensive vs acquisition, ratio trafic÷créas, apps Shopify installées.
+- [[wiki/concepts/Protocole de recherche produit|Protocole de recherche produit]] — 4 sources d'idées, un seul point de validation (le volume, bloquant) ; ordre volume → tendance → veille → sourcing.
+- [[wiki/concepts/Site de niche|Site de niche]] — généraliste / marché / niche ; le site de marché resserré est le vrai concurrent ; autorité seule ≠ SERP fermée.
+- [[wiki/concepts/Catalogue produit|Catalogue produit]] — mono vs multi se tranche par canal et par lecture concurrentielle ; 10-15 produits sur Ads, 100-200 en SEO.
+- [[wiki/concepts/Coût de test d'un produit|Coût de test d'un produit]] — `CPC ÷ taux de conversion` : 59 € par produit à 0,59 de CPC et 1 % de CVR ; le budget commande le nombre de produits.
+- [[wiki/concepts/Analyse de la page qui classe|Analyse de la page qui classe]] — 5 critères de page, dont son poids dans le trafic du concurrent : une page qui ne compte pas ne sera pas défendue.
+- [[wiki/concepts/Scaling Google Ads|Scaling Google Ads]] — ROAS > break-even, +15-20 % tous les 3-4 jours, jamais couper pendant l'apprentissage.
+- [[wiki/concepts/Cocon sémantique|Cocon sémantique]] — clusters autour de la page mère ; le sujet du contenu n'est jamais le produit ; rend un mono-produit viable en SEO.
+- [[wiki/concepts/Offre irrésistible|Offre irrésistible]] — Google est un comparateur de prix : augmenter la plus-value plutôt que casser le prix ; paiement fractionné et avis vérifiés.
+- [[wiki/concepts/Arbitrage géographique|Arbitrage géographique]] — signal ailleurs, validation locale ; jamais le TikTok Shop FR ; SERP étrangère sans VPN.
+- [[wiki/concepts/Campagne Search|Campagne Search]] — 20 % du budget, une annonce par collection, ne jamais exclure le nom d'un concurrent.
+- [[wiki/concepts/CTR|CTR]] — cible 1 % en Shopping ; leviers prix, image, avis vérifiés ; tests drastiques seulement.
+- [[wiki/concepts/Budget de crawl|Budget de crawl]] — le coût technique de la cannibalisation.
 - [[wiki/concepts/Decoy effect|Decoy effect]] — trois offres, l'extrême sert de leurre, le milieu vend ; licite (offres réelles).
 - [[wiki/concepts/Règle du funnel divisé par deux|Règle du funnel divisé par deux]] — ATC → checkout → achat en ÷2 ; l'étape qui casse la division est celle qu'on refait ; ATC 5-6 % en high ticket.
 - [[wiki/concepts/AB test|AB test]] — ~3 000 visites/variante, 1-2 semaines, significativité, visiteurs exposés seulement ; jamais en phase testing.

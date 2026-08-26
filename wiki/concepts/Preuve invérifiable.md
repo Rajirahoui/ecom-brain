@@ -7,7 +7,7 @@ cerveaux: [MERE, CREATION]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-11
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [halal, preuve, conformite, copywriting]
 ---
 
@@ -26,6 +26,7 @@ Une preuve invérifiable est un élément présenté comme preuve — chiffre de
 
 > [!danger] Veto — gate HALAL
 > Reprendre une preuve invérifiable sur un store, une fiche produit ou une publicité tombe directement sous l'interdit « zéro chiffre / avis / témoignage inventé » de `00_CERVEAU_MERE/04_Conformité HALAL`. Le fait qu'une source réputée l'ait affirmé ne transfère aucune vérifiabilité. Une condition manque → on ne publie pas.
+- **Chiffres non sourcés du module Google Ads** : 80,2 % du marché mondial du PPC, 63 % d'internautes ayant cliqué sur une annonce, 18 % du CA e-commerce, ROAS moyen de 4 — tous émanant de Google ou d'aucune source identifiée (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-01-03-fondamentaux]] @00:00:19) `asserted`.
 
 ## Méthodes
 

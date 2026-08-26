@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Volume de recherche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [outil, seo, google-ads, mots-cles, gratuit]
 ---
 
@@ -27,6 +27,7 @@ C'est la référence de volume du corpus — y compris pour la source, qui le re
 - **Il affiche une tendance mensuelle** exploitable pour anticiper les pics, en complément de [[Google Trends]].
 - **Accès** : Google Ads → Outils → Planification → Outil de planification des mots-clés → Trouver de nouveaux mots-clés.
 - **Il est gratuit, donc il règle un problème de conformité.** Le contournement d'essai gratuit que la source enseigne sur [[Semrush]] est refusé par le vault ; Keyword Planner rend le contournement inutile.
+- **C'est là que se relève le CPC**, jamais chez SEMrush : noter le mot-clé le moins cher et le plus cher, puis en faire la moyenne (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-02-classer-ses-niches]] @00:00:49) `asserted`.
 
 ## Chiffres
 

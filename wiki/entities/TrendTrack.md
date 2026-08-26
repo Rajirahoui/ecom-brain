@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [outil, veille, concurrence, ecommerce]
 ---
 
@@ -28,6 +28,10 @@ Sert dans ce corpus à une méthode de recherche de niche : partir des boutiques
 - **Filtre par application comme proxy de rentabilité** : filtrer sur la présence de Triple Whale, outil de calcul de marge et de ROAS, sélectionne les boutiques qui pilotent leurs chiffres.
 - **Brand Tracker** : suivi dans le temps d'un concurrent — nouvelles publicités, offres, modifications de site.
 - **Les ad copies récupérées sont des [[Angle marketing|angles]] pré-testés**, chacun ayant survécu à des A/B tests financés par le concurrent.
+- **TrendTrack expose un MCP officiel**, connecteur documenté sur leur site et dans l'application — méthode en deux prompts, une amorce puis le brief avec les filtres (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-12-methode-trendtrack]] @00:00:00) `asserted`.
+- **Filtres de départ** : trafic mensuel 30 000 à 300 000 visites, plus un filtre de niche (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:00:00) `asserted`.
+- **Entrée par le voisinage quand le mot-clé français ne remonte rien** (base majoritairement anglophone) : partir d'un concurrent connu via l'extension gratuite, puis « shops similaires » (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-04-recherche-via-trendtrack]] @00:00:28) `asserted`.
+- **Fonction Google Ads** : affiche les créas Google d'une boutique et la répartition Search/Shopping (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:14:43) `asserted`.
 
 ## Méthode Qamar (canal Meta — fusion du 2026-08-15)
 

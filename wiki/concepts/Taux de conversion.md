@@ -7,7 +7,7 @@ cerveaux: [TECHNIQUE, CREATION, INTENTION]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-08-26
 tags: [cro, metrique, conversion, google-shopping]
 ---
 
@@ -38,6 +38,7 @@ Le taux de conversion est la part des visiteurs qui achètent : conversions / cl
 ## Chiffres
 
 - 1,2 % — taux de conversion lu à l'écran sur un produit réel (71 € de dépense, 125 clics, ROAS 0,63) — vidéo publiée 2025-01-16 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12). Valeur d'illustration sur une seule référence, pas un repère de marché.
+- Tunnel sain : ajout au panier **8-10 %** → paiements atteints **4 %** → conversion **2 %** — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:04:15)
 
 ## Sources
 

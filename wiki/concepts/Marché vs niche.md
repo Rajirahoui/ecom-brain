@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [niche, marche, positionnement, strategie]
 ---
 
@@ -27,6 +27,7 @@ La règle stratégique qui en découle est contre-intuitive : **on ne cherche pa
 - **Google privilégie le site mono-thématique sur le généraliste** sur un mot-clé de niche, parce qu'il le juge expert de son domaine. C'est ce qui rend la sous-niche gagnable face à des acteurs plus gros.
 - **Le découpage du mot-clé fait la niche.** « Coffre de rangement extérieur » échoue au volume ; retirer le mot « extérieur » fait passer tous les critères. La frontière d'une niche est une décision, pas une donnée.
 - **Descendre trop bas tue.** Une sous-niche assez petite pour n'avoir qu'un seul [[Angle marketing]] disponible est condamnée si un concurrent l'occupe déjà.
+- **Typologie de sites correspondante** : généraliste (multimarché) · site de marché, large ou resserré · site de niche (un produit et ses déclinaisons). Voir [[Site de niche]] (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-04-types-de-sites]] @00:00:55) `asserted`.
 
 ## Méthodes
 

@@ -10,7 +10,7 @@ relations:
   - {type: dépend_de, target: "[[Preuve concurrent parti de zéro]]"}
   - {type: utilise, target: "[[Reddit]]"}
 created: 2026-07-19
-updated: 2026-08-15
+updated: 2026-08-26
 tags: [persona, marketing, copywriting]
 ---
 
@@ -26,6 +26,7 @@ Alimente directement les §1-3 et §5-8 du BRIEF NICHE (méthode d'exécution : 
 2. **Pubs des leaders** : Ads Library (actives) + [[AdSpy]] tri par likes (historique). Par pub : angle / bénéfice / cible (broad vs call-out « Dear moms ») / awareness / hook / preuves / upsells.
 3. **Avis Amazon** : [[Avis Amazon comme source persona]].
 4. **Forums (Reddit)** : [[Reddit]] — « mine d'or » sous-exploitée, erreur n° 1 des élèves = ne pas y passer assez de temps (031).
+- **Comptes TikTok et Instagram dédiés à la niche** : l'algorithme de recommandation devient une veille passive ; les comptes d'affiliation avec un lien e-commerce en bio sont des concurrents déguisés (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-05-forums-et-reseaux]] @00:00:51) `asserted`.
 
 ## Règles
 

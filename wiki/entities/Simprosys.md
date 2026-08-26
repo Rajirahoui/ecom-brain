@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE, INTENTION]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [simprosys, flux-produit, suivi-conversion, application-shopify]
 ---
 
@@ -34,6 +34,7 @@ Simprosys est une application Shopify qui synchronise le catalogue d'une boutiqu
 - **Elle pose aussi le suivi de conversion.** Un onglet dédié permet de raccorder le compte [[Google Ads]] et d'installer le pixel automatiquement, en quelques clics. Le motif avancé : un suivi posé à la main doit être tenu à jour et se désynchronise, avec à la clé des conversions non attribuées — problématique pour une stratégie qui repose sur l'accumulation de données (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:34:14, @00:34:46, @00:35:16) `asserted`. Voir [[Suivi de conversion]].
 - **État après synchronisation** : les produits partent en attente d'approbation côté Merchant Center, et l'application remonte les erreurs bloquantes — l'exemple montré à l'écran est un produit sans prix configuré (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:32:20) `asserted`.
 - **Statut de cette recommandation.** La source recommande Simprosys sans comparaison, sans test publié et sans critère de choix explicite ; elle cite Nabu comme alternative pour le seul suivi de conversion (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:34:14, @00:34:46) `asserted`. Cette page est donc **un pointeur, pas une évaluation** : elle enregistre ce que l'outil règle, pas qu'il soit le meilleur. Toute décision d'adoption demande une comparaison à mener séparément.
+- **Sa présence sur une boutique prouve le canal** : Simprosys sert à envoyer le flux produit au Merchant Center, donc une boutique qui l'installe fait du Google Shopping. Filtre TrendTrack conseillé : Simprosys + Google & YouTube (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-07-recherche-de-niche]] @00:00:44) `asserted`.
 
 ## Ligne licite / ligne interdite
 

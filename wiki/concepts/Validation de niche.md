@@ -11,7 +11,7 @@ relations:
   - {type: utilise, target: "[[Ratio backlinks-trafic]]"}
   - {type: dépend_de, target: "[[Panier moyen]]"}
 created: 2026-08-11
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [niche, validation, go-no-go, google-ads]
 ---
 
@@ -30,6 +30,9 @@ La validation de niche est la décision prise **avant toute dépense** : ce marc
 
 > [!caution] Conflit d'intérêt
 > L'auteur de la source vend un accompagnement e-commerce. Ses seuils sont des recommandations commerciales, jamais des mesures publiées. À recalibrer sur ses propres données avant tout go/no-go.
+- **Trois conditions simultanées** : la demande existe · la concurrence est accessible · l'intention est commerciale (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-02-introduction]] @00:00:00) `asserted`.
+- **Zéro concurrence = ne pas se lancer** : pas d'argent, ou un travail d'éducation de plusieurs mois. Corollaire — **du volume ne prouve pas qu'il y a une part de marché à prendre** (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-03-recherche-via-google]] @00:01:26) `asserted`.
+- **Autorité seule ≠ SERP fermée** : des géants présents avec des pages faibles laissent la niche attaquable ; c'est l'autorité **plus** un contenu optimisé qui ferme (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:01:43) `asserted`.
 
 ## Méthodes
 

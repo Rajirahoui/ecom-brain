@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: complète, target: "[[Niche émotionnelle]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [niche, persona, passion, validation]
 ---
 
@@ -26,6 +26,7 @@ Trois propriétés en découlent : ces acheteurs arbitrent moins sur le prix, ra
 - **La récurrence est native.** Une pratique consomme des accessoires dans la durée, ce qui règle le problème du renouvellement d'audience.
 - **Les communautés sont adressables.** Un passionné appartient à des forums et des groupes, donc la niche est à la fois trouvable et étudiable — c'est là que se récoltent persona, vocabulaire et angles.
 - **Contrepartie : ces niches sont disputées.** Le marché des animaux est décrit comme saturé **parce que** les propriétaires sont passionnés. Ce qui rend la niche désirable la rend concurrentielle.
+- **Familles citées** : pêche, animaux, jardinage, sport, chasse — « la personne appartient à une secte, elle est investie à 100 % » et accepte des prix élevés sur des produits objectivement non nécessaires (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel]] @00:07:04) `asserted`.
 
 ## Contradictions / points de vue
 

@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: contredit, target: "[[Effet wow]]"}
 created: 2026-08-08
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [keyword-research, validation-de-niche, intention-de-recherche]
 ---
 
@@ -44,6 +44,11 @@ Le volume de recherche est le nombre de fois qu'une requête est tapée sur un m
 - 30 000 à 100-120 000 — volume total de la niche, seconde source, seuils différents des précédents — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:09:43).
 - 1 000 à 10 000 — volume du mot-clé principal seul, à distinguer du volume total — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-07-7-methode-de-recherche-1]] @00:03:50).
 - ~30 % — part du volume affiché perdue après retrait des noms de marque et termes parasites — 2025-10 — `asserted` — (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:16:22).
+- Zone de travail Google Ads : **15 000 à 40 000** sur le mot-clé principal, borne haute motivée par le CPC — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-06-prerequis]] @00:01:14)
+- Bandes SEO sur le **volume total de la niche** : 0-40 000 petite · 50 000-100 000 moyenne · > 100 000 grosse — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:07:27)
+- Plancher Google Ads annoncé par la nouvelle piste : **3 500 à 10 000+** sur la tête, ≥ 30 000 en cumul des variantes, « on ne regarde même pas » sous 1 000 — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel]] @00:12:05)
+- Graphies non agrégées par les outils : 6 600 (accentué) · 22 000 (non accentué) · 44 000 en cumul sur la même requête — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:05:00)
+- « taie d'oreiller » : 12 000 sur la tête, **158 000 en cumul des variantes** — l'erreur de lecture la plus fréquente — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:04:30)
 
 ## Où lire le chiffre — piège de nommage
 
@@ -63,6 +68,8 @@ Le volume de recherche est le nombre de fois qu'une requête est tapée sur un m
 
 - **Contradiction avec [[Effet wow]]** — les deux critères de validation produit s'excluent par construction. Un produit à effet de surprise est, par définition, un produit que personne ne connaît encore ; ce qui est inconnu n'est pas cherché ; ce qui n'est pas cherché a un volume nul. Le critère qui fait gagner un produit en interruption est exactement celui qui le disqualifie en demande existante. Relation déclarée en frontmatter depuis cette page — `asserted` (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:06:38).
 - **[[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:07:04** : la même source lève partiellement la contradiction — un produit qui explose sur les réseaux sociaux génère ensuite ses propres recherches (exemple du fidget spinner), donc un produit à effet wow peut acquérir du volume après coup. Cas décrit comme rare et purement tendanciel — `asserted`.
+- ⛔ **La formation se contredit sur les graphies.** [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:06:17 affirme que l'outil agrège accents et fautes ; [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:05:00 montre l'inverse en direct, et la mesure propre du vault du 2026-08-22 le confirme (« arbre a chat » 90 500 contre « arbre à chat » 18 100). La confusion est entre ce que **le moteur comprend** et ce que **l'outil relève**. Règle retenue : ne jamais relever un volume sur une seule graphie.
+- **Trois planchers coexistent dans le corpus La Meute** : 3 500 sur la tête (piste Ads 2026-08), **15 000 à 40 000** (module Google Ads), 30 000 sur la grappe (piste SEO). Décision de Raji du 2026-08-26 : le vault garde **15 000 sur la tête**, le plus strict, corroboré par le module Google Ads.
 
 ## Sources
 

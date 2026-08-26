@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Backlink]]"}
   - {type: permet, target: "[[Authority Score]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [seo, on-site, architecture, liens]
 ---
 
@@ -28,6 +28,8 @@ C'est le levier on-site le plus direct, parce qu'il ne dépend de personne d'aut
 - **L'ancre compte autant que le lien.** L'ancre est le mot porteur du lien : « gigoteuse à pied » vers la collection gigoteuse à pied transmet un signal, « Tout » vers la même page n'en transmet aucun.
 - **Le blog n'existe que par le maillage.** Un article informationnel attire du trafic ; sa raison d'être est de le rediriger vers les pages qui vendent.
 - **On-site et off-site en une phrase** : « le on-site, c'est ce que tu dis de toi ; le off-site, c'est ce que les autres disent de toi. »
+- **Chaque collection lie les autres de son axe** puis renvoie au niveau supérieur (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-17-preparer-son-mega-menu]] @00:03:28) `asserted`.
+- **La bascule article → fiche produit** passe par une phrase de transition et un CTA, pas par un lien nu (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-15-strategie-semantique-2]] @00:02:25) `asserted`.
 
 ## Méthodes
 

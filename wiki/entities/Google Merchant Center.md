@@ -8,7 +8,7 @@ cerveaux: [INTENTION, TECHNIQUE]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [merchant-center, flux-produit, conformite-plateforme, approbation-produit]
 ---
 
@@ -28,6 +28,8 @@ Le Merchant Center est l'entrepôt produit de Google, distinct de la régie [[Go
 - **Conditions de retour.** On déclare l'URL de la politique de retour, le pays, l'acceptation ou non des retours (produits défectueux et non défectueux) et des échanges ; la consigne est de déclarer ce qui est réellement pratiqué, et de reproduire à l'identique ces conditions dans la politique publiée sur le site (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:23:07, @00:24:09) `asserted`. Le plancher légal français des 14 jours s'applique par-dessus, voir [[Rétractation 14 jours]] (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:23:39) `cited`.
 - **Envoi des produits.** Plutôt que d'ajouter les produits à la main dans l'interface, la source recommande d'alimenter le Merchant Center par un [[Flux produit]] poussé depuis Shopify via une application tierce — voir [[Simprosys]] (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:24:09) `asserted`.
 - **Association à la régie après approbation.** La liaison Merchant Center → [[Google Ads]] se fait depuis les paramètres du Merchant Center (services Google, ajouter un service, Google Ads) ; la source recommande d'attendre que les produits soient approuvés avant d'associer, pour ne pas propager un problème de compte marchand vers le compte publicitaire (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:32:50, @00:33:17) `asserted`.
+- **Rubrique « avis »** : remonte les avis produits collectés dans l'annonce Shopping — levier décrit comme « game changer » et sous-exploité (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-12-ab-test-shopping]] @00:04:58) `asserted`.
+- **Un produit bloqué au Merchant Center est la cause n°2 d'une campagne qui ne diffuse pas** (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:01:27) `asserted`.
 
 ## Ligne licite / ligne interdite
 

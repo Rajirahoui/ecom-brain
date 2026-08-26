@@ -10,7 +10,7 @@ relations:
   - {type: utilise, target: "[[Longue traîne]]"}
   - {type: utilise, target: "[[Maillage interne]]"}
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-08-26
 tags: [seo, canaux-adjacents, long-terme, revente]
 ---
 
@@ -38,6 +38,8 @@ Autres repères : trafic SEO = chaud/transactionnel · position 1 = 30-50 % des 
 Courte/moyenne/longue traîne mappées accueil/collections/fiches ([[Longue traîne]]) · ~1 000 recherches/mois pour justifier une collection ([[Mot-clé de collection]] — le seuil le mieux établi du corpus, confirmé ici indépendamment) · maillage home → collections (5-10 liens), collections en boucle fermée, produits en chaîne ouverte ([[Maillage interne]]) · un seul H1 par page avec le mot-clé principal (⚠️ une mise à jour de thème Shopify peut vider le H1 — vérifier après chaque update) · alt text = une variante par image · handle URL : Shopify **supprime** les lettres accentuées au lieu de les translittérer → corriger manuellement · blog : méthode **PAA** (répondre à une question « Autres questions posées » — peut ranker en quelques jours), avec fiches produit achetables insérées.
 
 Nuance off-site utile : « avant, ranker sans backlinks était impossible ; aujourd'hui un bon on-site suffit — les backlinks accélèrent ». Ancres : ~95 % naturelles/génériques, minorité d'ancres exactes — « si tu te loupes ici, tu peux te faire ban » [07:44]. Gratuit et sans risque : comptes réseaux sociaux actifs. Inutile : annuaires gratuits.
+- **Deux variables hors métriques pèsent sur le délai de positionnement** : le niveau SEO réel des concurrents de la niche, et la constance de travail de l'opérateur (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:03:49) `asserted`.
+- **Délai annoncé pour un site neuf** sur des requêtes filtrées à KD ≤ 27 % : 0 à 2-3 mois selon le marché — estimation d'auteur, non mesurée (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-11-methode-marche]] @00:01:31) `asserted`.
 
 ## ⚠️ Réserves au dossier
 
