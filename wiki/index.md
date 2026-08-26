@@ -234,6 +234,8 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Conformité produit|Conformité produit]] — le vendeur français est l'IMPORTATEUR donc le responsable ; le logo CE ne prouve rien, le document si (référence exacte, date récente, organisme reconnu).
+- [[wiki/concepts/Validation d'usine|Validation d'usine]] — 5 ans mini, livraison > 90-95 %, score > 4,5, réponse < 3-4 h, zone de production cohérente ; tout se relève sur la fiche avant tout échange.
 - [[wiki/concepts/Campagne Shopping|Campagne Shopping]] — la campagne principale de l'e-commerce : 80 % du budget, CTR cible 1 %, leviers prix/image/avis ; dépend entièrement du flux Merchant Center.
 - [[wiki/concepts/Swipe copy|Swipe copy]] — les textes d'annonces du centre de transparence : ce que les concurrents paient pour diffuser ; toute affirmation reprise doit rester vraie pour notre produit.
 - [[wiki/concepts/Veille concurrentielle|Veille concurrentielle]] — routine quotidienne, filtrée par canal : un concurrent Meta n'est pas un concurrent Google ; viser l'angle sous-exploité.

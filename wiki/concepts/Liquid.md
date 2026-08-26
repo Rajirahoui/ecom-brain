@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE]
 relations:
   - {type: utilise, target: "[[Shopify]]"}
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2026-08-26
 tags: [liquid, shopify, theme, template, outillage]
 ---
 
@@ -31,6 +31,7 @@ Liquid est le langage de template de Shopify : il s'exécute côté serveur et d
 
 > [!warning] Ce que la documentation ne dit pas
 > Elle décrit ce que la plateforme **permet**, jamais ce qui est prudent commercialement ni ce qui est licite au sens du gate. Un compteur d'urgence est parfaitement écrivable en Liquid et parfaitement documenté ; il reste interdit ici. La doc est une source de capacité, pas d'autorisation.
+- ⭐ **Reproduire une section d'un concurrent sans développeur** : capture de la section **et** capture de la version mobile via l'inspecteur, envoyées à l'assistant qui rend le Liquid prêt à coller. Sans la capture mobile, la section ne tient pas sur téléphone (source: [[wiki/sources/2026-08-26-la-meute-app-intelligence-artificielle-01-05-claude-projets-et-skills]] @00:00:44) `asserted`.
 
 ## Méthodes
 

@@ -27,6 +27,8 @@ Alimente directement les §1-3 et §5-8 du BRIEF NICHE (méthode d'exécution : 
 3. **Avis Amazon** : [[Avis Amazon comme source persona]].
 4. **Forums (Reddit)** : [[Reddit]] — « mine d'or » sous-exploitée, erreur n° 1 des élèves = ne pas y passer assez de temps (031).
 - **Comptes TikTok et Instagram dédiés à la niche** : l'algorithme de recommandation devient une veille passive ; les comptes d'affiliation avec un lien e-commerce en bio sont des concurrents déguisés (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-05-forums-et-reseaux]] @00:00:51) `asserted`.
+- ⭐ **Les concurrents mâchent 80 % du travail** : ils ont passé des mois à trouver le bon persona et le bon angle. On leur demande persona principal **et secondaire**, angle principal **et secondaire**, en ne versant que les concurrents qui chiffrent (source: [[wiki/sources/2026-08-26-la-meute-app-persona-01-03-document-et-concurrents]] @00:00:00) `asserted`.
+- **Reddit sert à la langue** : comment les gens formulent réellement leurs problématiques. Trois entrées — taper le problème, la solution, ou le nom du produit (source: [[wiki/sources/2026-08-26-la-meute-app-persona-04-06-forums-avis-et-claude]] @00:00:52) `asserted`.
 
 ## Règles
 

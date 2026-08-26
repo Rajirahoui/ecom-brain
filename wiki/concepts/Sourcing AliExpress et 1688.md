@@ -10,7 +10,7 @@ relations:
   - {type: utilise, target: "[[1688]]"}
   - {type: complète, target: "[[Valeur perçue et marge x3]]"}
 created: 2026-07-19
-updated: 2026-08-15
+updated: 2026-08-26
 tags: [sourcing, aliexpress, 1688, dropshipping]
 ---
 
@@ -25,12 +25,16 @@ Source : [[wiki/sources/2026-07-19-qamar-recherche-produit-module|module 1 Qamar
 Préférer sourcer **exactement le même produit** que le concurrent → double option créas (récupération pour tester OU tournage maison).
 
 Nuance du live 142 : introuvable sur AliExpress **seul** = green flag d'antériorité (passer par l'agent) ; c'est l'introuvable sur les DEUX plateformes qui disqualifie.
+- ⭐ **La recherche par image est le geste central du sourcing** : retrouver le produit d'un concurrent, vérifier si un site est un revendeur AliExpress, comparer les fournisseurs d'un même produit — les marques qui refont leurs visuels y échappent (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-01-04-aliexpress-et-fournisseurs]] @00:00:00) `asserted`.
+- **Identifier le fournisseur** : bloc « vendu par » en haut de fiche, section « Magasin », ou bas de description (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-01-04-aliexpress-et-fournisseurs]] @00:00:30) `asserted`.
 
 ## Progression logistique
 
 1. **AliExpress pour les 10-20 premières commandes** (remboursements souples). Vendeur : note ≥ 4,8/5, ≥ 50 ventes (100+ mieux). Notre critère de campagne ajoute : AliExpress Choice pour les délais.
 2. **Agent de sourcing dès ~10 ventes/jour** (en dessous, l'agent refuse ou néglige). Relation : partenaires, pas prestataires. DHL 2-3 jours en dépannage.
 3. White label / labo (compléments) : MOQ 500-1 000 pièces (~5 000 EUR) — réservé à plus tard.
+- **Les entrepôts locaux changent l'équation** : expédition depuis l'Allemagne en trois jours, prix parfois comparable une fois les frais intégrés — et le délai du gate HALAL devient facile à tenir (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-01-04-aliexpress-et-fournisseurs]] @00:01:14) `asserted`.
+- ⚠️ **Ne pas sourcer sur AliExpress les produits à panier élevé** : les vendeurs y sont eux-mêmes des dropshippers chinois qui rachètent moins cher ailleurs (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-05-amazon-jungle-scout]] @00:07:48) `asserted`.
 
 ## 1688 comme levier
 

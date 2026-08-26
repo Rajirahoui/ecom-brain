@@ -7,7 +7,7 @@ cerveaux: [NICHE, META]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-14
+updated: 2026-08-26
 tags: [selection-produit, meta-ads, achat-impulsion]
 ---
 
@@ -25,6 +25,7 @@ L'effet wow qualifie un produit dont la simple démonstration provoque une surpr
 - Cette exception est présentée comme un cas rare et ultra-tendanciel, pas comme une stratégie reproductible — `asserted` (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:07:33). Corollaire pratique (raisonnement projet, hors source) : miser dessus revient à parier sur un pic de tendance dont on ne contrôle ni le déclenchement ni la durée.
 - **Contrainte propre à ce projet, absente de la source** — la démonstration est le mécanisme même de l'effet wow, et elle passe presque toujours par des mains, un visage ou un corps en situation. Le gate HALAL du projet interdit tout visage d'homme visible et toute présence de femme sur les visuels. Un produit dont la preuve exige de montrer un visage ou une femme est donc structurellement inexploitable ici, même s'il est excellent par ailleurs. Ce filtre s'applique **avant** l'évaluation commerciale, pas après.
 - Ligne licite / ligne interdite (contrainte projet, hors source) : licite = filmer le produit réel en usage réel, à la bonne vitesse, avec le résultat effectivement obtenu, cadrage sur le produit et les mains. Interdit = démonstration accélérée ou truquée, résultat mis en scène qui ne se reproduit pas chez le client, promesse de performance non tenue par le produit livré, ainsi que toute rareté ou urgence fabriquée pour transformer la surprise en pression d'achat.
+- **Observer avant de créer** : le livrable préalable à toute génération visuelle est un **dossier de référence** (source: [[wiki/sources/2026-08-26-la-meute-app-intelligence-artificielle-06-11-univers-visuel]] @00:00:00) `asserted`.
 
 ## Méthodes
 

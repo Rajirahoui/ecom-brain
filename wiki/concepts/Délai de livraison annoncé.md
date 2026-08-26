@@ -7,7 +7,7 @@ cerveaux: [MERE, TECHNIQUE, NICHE]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-08
+updated: 2026-08-26
 tags: [livraison, merchant-center, conformite, halal]
 ---
 
@@ -26,6 +26,7 @@ Durée que la boutique affiche publiquement entre la validation de la commande e
 - **Convergence rare, à noter comme telle.** L'exigence commerciale (garder son compte Google) et l'exigence morale (ne pas mentir au client sur ce qu'il va recevoir et quand) demandent ici la même chose, au mot près. Le cas habituel est l'inverse : la contrainte de conversion pousse à raccourcir l'annonce. Cette page est donc le point du système où la conformité ne coûte rien — elle rapporte.
 - **Conséquence amont : le délai annonçable se décide au sourcing, pas à la rédaction de la fiche produit.** On ne peut afficher que le délai réel constaté chez le fournisseur ; si ce délai n'est pas mesuré ou n'est pas tenable, le produit n'est pas publiable, quel que soit le reste. C'est une contrainte de sélection produit (cerveau NICHE), pas une contrainte de copy.
 - **Rappel de conflit d'intérêt** : les valeurs ci-dessous sont un exemple de saisie filmé à l'écran par un auteur qui vend un accompagnement e-commerce. Ce sont des ordres de grandeur d'illustration, jamais une exigence chiffrée publiée par Google ni une mesure. Les seuls chiffres légitimes sur un store sont ceux mesurés sur son propre fournisseur.
+- ⚠️ **Nouvel An chinois** : chaque partenaire — usine, agent, transitaire — a **son propre calendrier de congés**, à relever un par un et en amont. Sur cette période, un délai standard devient intenable : soit le délai affiché change **avant**, soit on cesse de vendre les références concernées (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-13-17-nouvel-an-chinois]] @00:01:30) `asserted`.
 
 ## Méthodes
 

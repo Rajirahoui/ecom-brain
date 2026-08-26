@@ -9,7 +9,7 @@ relations:
   - {type: permet, target: "[[Persona par l'enquête]]"}
   - {type: permet, target: "[[Objections et preuves]]"}
 created: 2026-07-19
-updated: 2026-08-15
+updated: 2026-08-26
 tags: [persona, amazon, copywriting]
 ---
 
@@ -25,12 +25,14 @@ Source : [[wiki/sources/2026-07-19-qamar-persona-module|module 3 Qamar]] (vidéo
   - **1 étoile** : défauts récurrents → matière pour une V2 meilleure que le concurrent ; analyser la cause (défaut fournisseur vs autre).
   - **3-4 étoiles** : satisfaits mais « il manque un petit quelque chose ».
 - Notes télégraphiques, pas des phrases — colonnes problème rencontré / bénéfice gagné.
+- ⭐ **Viser les avis 1, 2 et 3 étoiles, jamais les 5** : ce qu'on cherche est « pourquoi ça bloque ». Télécharger les avis des **cinq meilleurs produits** et les verser dans un projet d'assistant plutôt que les lire à l'unité (source: [[wiki/sources/2026-08-26-la-meute-app-persona-04-06-forums-avis-et-claude]] @00:00:47) `asserted`.
 
 ## Ce que les avis révèlent
 
 - Le **cadre de comparaison du client** (la whetstone revenait sans cesse → argument « plus simple qu'une pierre » qu'on n'aurait pas deviné).
 - Des verbatims de copywriting prêts à l'emploi (« sharpening like a pro within minutes »).
 - Filtrer sa récolte : un « safety warning » prouve l'efficacité mais ne se reprend pas tel quel en marketing.
+- **Chaque avis négatif est une objection à traiter sur la fiche produit** — un retour demandé pour une fuite d'eau devient un point à couvrir explicitement (source: [[wiki/sources/2026-08-26-la-meute-app-persona-04-06-forums-avis-et-claude]] @00:01:05) `asserted`.
 
 ## Repères de validation produit (031)
 
