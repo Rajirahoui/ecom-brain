@@ -29,6 +29,7 @@ import tempfile
 import time
 import unicodedata
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
@@ -43,6 +44,7 @@ FRAMES_DIR = SRC / "frames"
 OUT_DIR = BRAIN / "raw" / "transcripts"
 REFERER = "https://app.lameuteecom.com/"
 TOLERANCE_DUREE_S = 3     # meme video re-uploadee : l'encodage bouge d'une seconde ou deux
+SEGMENTS_PARALLELES = 8   # le CDN plafonne par connexion, pas par client
 PROXIMITE_TITRE = 0.80    # « avant de se lancer » / « avant de te lancer » : meme leçon
 
 # Modules ou le geste a l'ecran porte l'information (parametrages, outils).
@@ -257,15 +259,22 @@ def telecharge(url, dest, visuel):
         return None, f"playlist inaccessible ({code or e})" + (
             "  — session expiree, refaire l'enumeration" if code == 403 else "")
 
+    # Un segment a la fois plafonne a ~0,8 Mo/s (limite par connexion du CDN) :
+    # 6 h de video mettraient deux heures a descendre. On tire en parallele,
+    # on ecrit dans l'ordre — un flux TS concatene hors sequence est illisible.
     brut = dest.with_suffix(".ts")
+
+    def tire(seg):
+        req = urllib.request.Request(
+            seg, headers={"Referer": REFERER, "User-Agent": "Mozilla/5.0"})
+        return reessaie(lambda: urllib.request.urlopen(req, timeout=120).read())
+
     try:
-        with open(brut, "wb") as f:
-            for i, seg in enumerate(liste):
-                req = urllib.request.Request(
-                    seg, headers={"Referer": REFERER, "User-Agent": "Mozilla/5.0"})
-                f.write(reessaie(lambda: urllib.request.urlopen(req, timeout=120).read()))
+        with open(brut, "wb") as f, ThreadPoolExecutor(max_workers=SEGMENTS_PARALLELES) as ex:
+            for morceau in ex.map(tire, liste):
+                f.write(morceau)
     except Exception as e:
-        return None, f"segment {i + 1}/{len(liste)} : {getattr(e, 'code', None) or e}"
+        return None, f"segments ({len(liste)}) : {getattr(e, 'code', None) or e}"
 
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(brut), "-c", "copy"]
     if not visuel:
