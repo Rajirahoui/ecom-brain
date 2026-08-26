@@ -95,6 +95,21 @@ def url_variante(url_playlist, qualite):
     return f"{base}{qualite}/video.m3u8{requete}"
 
 
+def attend_curriculum(page, essais=20):
+    """Rend la charge RSC des qu'elle porte le curriculum, sinon une chaine vide.
+
+    La charge arrive apres le DOM et son delai varie ; attendre une duree fixe
+    a fini par ne plus suffire (2026-08-26).
+    """
+    for _ in range(essais):
+        page.wait_for_timeout(1000)
+        flux = page.evaluate(
+            "() => (self.__next_f||[]).map(x=>x&&x[1]).filter(Boolean).join('')") or ""
+        if '"isRequiredUnlock"' in flux:
+            return flux
+    return ""
+
+
 def recupere_duree(url_playlist):
     if not url_playlist:
         return None
@@ -106,7 +121,7 @@ def recupere_duree(url_playlist):
         return None
 
 
-def enumere(state, modules_voulus=None, avec_duree=True, verbose=True):
+def enumere(state, modules_voulus=None, avec_duree=True, verbose=True, lecon_entree=None):
     """Ouvre la formation avec une session connectee et rend l'inventaire complet."""
     from playwright.sync_api import sync_playwright  # dependance optionnelle : venv scratchpad
 
@@ -114,20 +129,35 @@ def enumere(state, modules_voulus=None, avec_duree=True, verbose=True):
         nav = p.chromium.launch(headless=True)
         ctx = nav.new_context(storage_state=state)
         page = ctx.new_page()
-        page.goto(f"{BASE}/formation", wait_until="domcontentloaded", timeout=45000)
-        page.wait_for_timeout(3000)
-        if "/login" in page.url:
-            sys.exit("session expiree : refaire la connexion au navigateur")
-
         # Le curriculum complet ne vit pas sur /formation (qui ne porte que l'arbre)
         # mais dans la charge de n'importe quelle page de leçon : on en ouvre une.
-        premiere = re.search(r'href="/formation/([0-9a-f-]{36})"', page.content())
-        if not premiere:
-            sys.exit("aucune leçon accessible depuis /formation")
-        page.goto(f"{BASE}/formation/{premiere.group(1)}", wait_until="domcontentloaded", timeout=45000)
-        page.wait_for_timeout(3000)
-        flux = page.evaluate("() => (self.__next_f||[]).map(x=>x&&x[1]).filter(Boolean).join('')")
-        lecons = aplatis(modules_depuis_flux(flux or ""))
+        # /formation ne se visite QUE si aucune leçon d'entree n'est fournie —
+        # une fois le routeur client demarre, la navigation suivante ne repeuple
+        # plus `self.__next_f` et la charge revient vide (constate le 2026-08-26).
+        entree = lecon_entree
+        if not entree:
+            page.goto(f"{BASE}/formation", wait_until="domcontentloaded", timeout=45000)
+            page.wait_for_timeout(3000)
+            if "/login" in page.url:
+                sys.exit("session expiree : refaire la connexion au navigateur")
+            premiere = re.search(r'href="/formation/([0-9a-f-]{36})"', page.content())
+            if not premiere:
+                sys.exit("aucune leçon accessible depuis /formation")
+            entree = premiere.group(1)
+            page = ctx.new_page()   # page neuve : le routeur client de /formation
+                                    # empeche la charge RSC de se recharger
+        page.goto(f"{BASE}/formation/{entree}", wait_until="domcontentloaded", timeout=45000)
+        if "/login" in page.url:
+            sys.exit("session expiree : refaire la connexion au navigateur")
+        flux = attend_curriculum(page)
+        if not flux:
+            # Certaines leçons (texte, quiz) ne repeuplent pas `self.__next_f`.
+            # Un rechargement franc de la page en redonne une charge complete.
+            page.reload(wait_until="domcontentloaded", timeout=45000)
+            flux = attend_curriculum(page)
+        if not flux:
+            sys.exit("charge RSC introuvable : essayer --lecon <id> sur une leçon video")
+        lecons = aplatis(modules_depuis_flux(flux))
         if modules_voulus:
             lecons = [l for l in lecons if l["module"] in modules_voulus]
         if verbose:
@@ -157,10 +187,12 @@ def main():
     ap.add_argument("--state", required=True, help="storage_state.json d'une session connectee")
     ap.add_argument("--module", action="append", default=[])
     ap.add_argument("--sans-duree", action="store_true")
+    ap.add_argument("--lecon", help="id d'une leçon VIDEO servant de point d'entree")
     ap.add_argument("--sortie", default=str(INVENTAIRE))
     a = ap.parse_args()
 
-    lecons = enumere(a.state, a.module or None, avec_duree=not a.sans_duree)
+    lecons = enumere(a.state, a.module or None, avec_duree=not a.sans_duree,
+                     lecon_entree=a.lecon)
     out = Path(a.sortie)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(lecons, ensure_ascii=False, indent=1))

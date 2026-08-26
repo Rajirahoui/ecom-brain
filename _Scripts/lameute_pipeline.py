@@ -233,8 +233,12 @@ def reessaie(action, essais=4, pause=2):
 
 
 def _http(url):
-    req = urllib.request.Request(url, headers={"Referer": REFERER, "User-Agent": "Mozilla/5.0"})
-    return urllib.request.urlopen(req, timeout=60).read().decode()
+    """GET texte, avec reprises : une coupure DNS ou reseau ne doit pas couter une leçon."""
+    def tire():
+        req = urllib.request.Request(
+            url, headers={"Referer": REFERER, "User-Agent": "Mozilla/5.0"})
+        return urllib.request.urlopen(req, timeout=60).read().decode()
+    return reessaie(tire)
 
 
 def telecharge(url, dest, visuel):

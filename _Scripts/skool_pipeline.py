@@ -65,6 +65,7 @@ DELAI_STABILISATION_S = 0.7   # on extrait APRES l'instant detecte : le changeme
                               # de plan, c'est le fondu d'ouverture d'une modale,
                               # image inexploitable — 0,7 s plus tard, l'ecran est pose
 FRAMES_MAX = 150        # garde-fou par leçon
+SEEKS_PARALLELES = 8    # les seeks d'extraction sont independants entre eux
 
 # Whisper transcrit un vocabulaire generaliste : sans amorce, "SEO" ressort en
 # "sio"/"essieu" et "closer" en "clauses". L'amorce fixe l'orthographe du metier.
@@ -204,14 +205,18 @@ def images_cles(video, dossier):
             break
 
     # Temps 2 — EXTRACTION ciblee, pleine resolution : un seek par instant retenu.
-    garde = []
-    for t in retenus:
+    # Les seeks sont independants : les enchainer un par un coutait 18 min sur une
+    # leçon de build a 150 images (constate le 2026-08-26). En parallele, le meme
+    # travail tient en quelques minutes — ffmpeg ne sature pas un coeur par seek.
+    def extrait(t):
         cible = dossier / f"t{int(t):06d}.jpg"
         pose = min(t + DELAI_STABILISATION_S, max(t, duree - 0.2)) if duree else t
         run(["ffmpeg", "-hide_banner", "-ss", f"{pose:.2f}", "-i", str(video),
              "-frames:v", "1", "-q:v", "3", "-y", str(cible)])
-        if cible.exists():
-            garde.append((int(t), cible))
+        return (int(t), cible) if cible.exists() else None
+
+    with ThreadPoolExecutor(max_workers=SEEKS_PARALLELES) as ex:
+        garde = [g for g in ex.map(extrait, retenus) if g]
     return garde
 
 

@@ -1,0 +1,173 @@
+{
+  "lecon": "7. Les types d'articles de blog",
+  "module": "Blogs",
+  "slug": "la-meute-app-18-blogs-07-les-types-d-articles-de-blog",
+  "transcript": "2026-08-26-la-meute-app-18-blogs-07-les-types-d-articles-de-blog.md",
+  "images": [
+    {
+      "seconde": 17,
+      "hms": "00:00:17",
+      "fichier": "t000017.jpg"
+    },
+    {
+      "seconde": 62,
+      "hms": "00:01:02",
+      "fichier": "t000062.jpg"
+    },
+    {
+      "seconde": 107,
+      "hms": "00:01:47",
+      "fichier": "t000107.jpg"
+    },
+    {
+      "seconde": 152,
+      "hms": "00:02:32",
+      "fichier": "t000152.jpg"
+    },
+    {
+      "seconde": 197,
+      "hms": "00:03:17",
+      "fichier": "t000197.jpg"
+    },
+    {
+      "seconde": 242,
+      "hms": "00:04:02",
+      "fichier": "t000242.jpg"
+    },
+    {
+      "seconde": 287,
+      "hms": "00:04:47",
+      "fichier": "t000287.jpg"
+    },
+    {
+      "seconde": 332,
+      "hms": "00:05:32",
+      "fichier": "t000332.jpg"
+    },
+    {
+      "seconde": 377,
+      "hms": "00:06:17",
+      "fichier": "t000377.jpg"
+    },
+    {
+      "seconde": 422,
+      "hms": "00:07:02",
+      "fichier": "t000422.jpg"
+    },
+    {
+      "seconde": 459,
+      "hms": "00:07:39",
+      "fichier": "t000459.jpg"
+    },
+    {
+      "seconde": 504,
+      "hms": "00:08:24",
+      "fichier": "t000504.jpg"
+    },
+    {
+      "seconde": 549,
+      "hms": "00:09:09",
+      "fichier": "t000549.jpg"
+    },
+    {
+      "seconde": 594,
+      "hms": "00:09:54",
+      "fichier": "t000594.jpg"
+    },
+    {
+      "seconde": 639,
+      "hms": "00:10:39",
+      "fichier": "t000639.jpg"
+    },
+    {
+      "seconde": 654,
+      "hms": "00:10:54",
+      "fichier": "t000654.jpg"
+    },
+    {
+      "seconde": 699,
+      "hms": "00:11:39",
+      "fichier": "t000699.jpg"
+    },
+    {
+      "seconde": 744,
+      "hms": "00:12:24",
+      "fichier": "t000744.jpg"
+    },
+    {
+      "seconde": 789,
+      "hms": "00:13:09",
+      "fichier": "t000789.jpg"
+    },
+    {
+      "seconde": 834,
+      "hms": "00:13:54",
+      "fichier": "t000834.jpg"
+    },
+    {
+      "seconde": 879,
+      "hms": "00:14:39",
+      "fichier": "t000879.jpg"
+    },
+    {
+      "seconde": 924,
+      "hms": "00:15:24",
+      "fichier": "t000924.jpg"
+    },
+    {
+      "seconde": 969,
+      "hms": "00:16:09",
+      "fichier": "t000969.jpg"
+    },
+    {
+      "seconde": 1014,
+      "hms": "00:16:54",
+      "fichier": "t001014.jpg"
+    },
+    {
+      "seconde": 1059,
+      "hms": "00:17:39",
+      "fichier": "t001059.jpg"
+    },
+    {
+      "seconde": 1104,
+      "hms": "00:18:24",
+      "fichier": "t001104.jpg"
+    },
+    {
+      "seconde": 1149,
+      "hms": "00:19:09",
+      "fichier": "t001149.jpg"
+    },
+    {
+      "seconde": 1194,
+      "hms": "00:19:54",
+      "fichier": "t001194.jpg"
+    },
+    {
+      "seconde": 1239,
+      "hms": "00:20:39",
+      "fichier": "t001239.jpg"
+    },
+    {
+      "seconde": 1284,
+      "hms": "00:21:24",
+      "fichier": "t001284.jpg"
+    },
+    {
+      "seconde": 1304,
+      "hms": "00:21:44",
+      "fichier": "t001304.jpg"
+    },
+    {
+      "seconde": 1316,
+      "hms": "00:21:56",
+      "fichier": "t001316.jpg"
+    },
+    {
+      "seconde": 1335,
+      "hms": "00:22:15",
+      "fichier": "t001335.jpg"
+    }
+  ]
+}

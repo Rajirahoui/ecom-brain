@@ -1,0 +1,66 @@
+---
+type: niche
+niche: "Arbre à chat"
+statut: brief
+etape_suivante: "persona → BRIEF § 1-3 (étape 2b)"
+store_url: ""
+live_depuis: ""
+conv_pct: ""
+aov: ""
+dernier_feedback: ""
+raison_abandon: ""
+created: 2026-08-24
+updated: 2026-08-24
+tags: [ecom, niche]
+---
+
+# 🎯 Arbre à chat
+
+> [!abstract] Record card — source de l'état
+> Le **frontmatter ci-dessus est la source unique** de l'état de cette niche. La Base [[Niches/Niches.base|Niches.base]] (et donc `🗂️ DASHBOARD`) l'affiche automatiquement. **On change l'état ici, pas dans une table.**
+
+> [!warning] À chaque étape franchie
+> Mettre à jour `statut` + `etape_suivante` + `updated` dans le frontmatter. Statuts valides :
+> `brief → offre → design → copy → build → seo → gate → live → feedback` · ou `abandonnée` (+ remplir `raison_abandon`).
+
+## Artefacts de la niche
+
+- [[BRIEF NICHE]] — racine. § 0 écrit le 2026-08-24 ; § 1-3 et 5-8 à produire par le cerveau CRÉATION
+- [[Méga-menu et arborescence]] — navigation + chemin de croissance, écrit le 2026-08-24
+- [[Sourcing — fiche technique à lever]] — ⚠️ **BLOQUANT**, checklist à relever depuis le navigateur FR
+- [[Best-sellers des concurrents FR]] — ordre réel des ventes des 6 concurrents, relevé le 2026-08-24
+- [[Blueprint store]] — à produire (cerveau TECHNIQUE, étape 4)
+- [[Copy]] — à produire (cerveau CRÉATION, étape 5)
+- [[Plan lancement]] — à produire (étape 9)
+- `assets/` — visuels (règles halal : zéro visage d'homme, aucune femme)
+
+## Décisions structurantes déjà prises
+
+| Décision | Valeur | Prise le |
+|---|---|---|
+| Tête d'entrée | `arbre a chat` — 90 500/mois, Transactional, SD 30, CPC 0,51 € | 24/08 (Raji) |
+| Catalogue | **1 à 15 articles maximum** au lancement | 24/08 (Raji) |
+| Porte | premium généraliste + **axe race en contenu** (pas en catalogue) | 24/08 (Raji) |
+| Architecture | accueil + 2 collections + 1 guide — **cannibalisation testée** | 24/08 |
+| Canal d'entrée | **Shopping + SEO**, pas Search générique | c14 |
+
+## Architecture validée (test de recouvrement de SERP, 24/08)
+
+| Page | Tête | Volume | SD | Produits |
+|---|---|---|---|---|
+| Accueil | `arbre a chat` | 90 500 | 30 | 6-8 |
+| Collection Griffoirs | `griffoir chat` | 14 800 | 26 | 3-4 |
+| Collection Mural | `arbre a chat mural` | 4 400 | 21 | 3-4 |
+| Guide Maine Coon | `arbre a chat maine coon` | 5 400 | **16** | 0 |
+
+**Écarté : la collection « bois »** — `arbre a chat bois` (6 600) recouvre la SERP de la tête à **58 %**. Même intention, donc l'accueil la couvre nativement ; une collection dédiée diviserait l'autorité sur la requête qui porte tout le trafic. Recouvrements retenus, tous < 40 % : griffoir × mural = **0 %**, tête × mural 25 %, tête × maine coon 25 %.
+
+## ⚠️ Les deux risques ouverts
+
+1. **La fiche technique du sourcing n'est pas connue — et les 3 références c11 ne s'ouvrent plus depuis le scraper** (« indisponible dans ta localisation », locale ES — indéterminé : morte ou géo-restreinte). Le produit à 59,39 € n'a ni matière, ni hauteur, ni poids supporté, ni diamètre de poteau relevés. **La bande 199-289 € ne tient que si le produit la justifie.** Checklist et arbitrage : [[Sourcing — fiche technique à lever]].
+1 bis. **Contradiction de plancher Shopping dans le dossier** : c11 relève une médiane de **284 €** sur `arbre à chat XXL`, c14 une médiane de **101 €** sur `arbre à chat`. Les deux sont justes — ce sont deux marchés. **Mais notre tête est `arbre a chat`, donc c'est 101 € qui fait foi**, et vendre 239 € revient à 2,4× le marché, pas au « 5 % sous la médiane » de la stratégie générale. Le ×4,2 de la c11 se comparait à un marché qu'on ne vise pas.
+2. **Le mot « XXL » et la mention « spécial Maine Coon » sont interdits en fiche** tant que le sourcing lourd n'est pas prouvé : le XXL du marché (petrebels) pèse 77 kg avec des poteaux de 15-20 cm, le nôtre 15-20 kg. Le guide race conseille, il ne revendique pas.
+
+## Notes de session
+
+- 2026-08-24 — niche ouverte. Anti-doublon OK (validée 100 % vert en c11, confirmée par Raji). Teardown catium.fr + petrebels fait, carte concurrents c14 relevée, architecture testée à la cannibalisation, BRIEF § 0 écrit.
