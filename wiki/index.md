@@ -15,6 +15,11 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**Formation La Meute (nouvelle plateforme) — leçons inédites de Blogs et Netlinking** (22 leçons transcrites le 2026-08-26, **en audio seul** — couche visuelle en dette assumée). ⭐ Blogs : la règle **un mot-clé = une page**, tout un bloc sur la forme (casser le pavé de texte, formatage, images), l'indexation manuelle et la jonction blog → capture d'email. ⭐ Netlinking : les **trois critères d'un backlink** qui vaut quelque chose — utiles pour auditer sans acheter. ⛔ Le module qualifie la communication de Google sur les pénalités de « propagande par la peur » : conservé, non transmis.
+
+- [[wiki/sources/2026-08-26-la-meute-app-blogs-nouvelles-lecons|Blogs — leçons inédites]] — 4 leçons de rédaction · liens internes vers les collections · ⭐ **un mot-clé = une page** · l'auteur montre ses propres articles de 2022 comme contre-exemple via Wayback Machine · lead magnet et capture d'email.
+- [[wiki/sources/2026-08-26-la-meute-app-netlinking-nouvelles-lecons|Netlinking — leçons inédites]] — ⭐ **dofollow + page indexée + transmission de puissance** · répartition des ancres · rythme d'acquisition · ⛔ pari assumé sur la non-détection, refusé par le vault.
+
 **Formation La Meute (nouvelle plateforme) — modules « Sourcing », « Intelligence Artificielle » et « Persona & Angle Marketing »** (33 leçons, **ingest complet le 2026-08-26**). Les trois modules adjacents à la recherche produit. ⭐⭐ Trouvaille majeure : **le vendeur français est l'IMPORTATEUR, donc le responsable** — un logo CE sur une photo AliExpress ne prouve rien, et aucun fichier du vault ne traite aujourd'hui la conformité produit. ⭐ Grille de validation d'usine chiffrée · les avis Amazon 1-3 étoiles comme source d'objections · reproduire une section Shopify depuis une capture. ⚠️ **Défaut de la plateforme** : la leçon « Comprendre la psychologie de son client » diffuse en réalité la vidéo de la veille concurrentielle.
 
 - [[wiki/sources/2026-08-26-la-meute-app-sourcing-01-04-aliexpress-et-fournisseurs|Sourcing 1-4 — AliExpress, DSERS, fournisseurs]] — pourquoi commencer par AliExpress · identifier le fournisseur · ventes/avis et **ratio suspect** · ⭐ **la recherche par image** comme geste central · entrepôts locaux.

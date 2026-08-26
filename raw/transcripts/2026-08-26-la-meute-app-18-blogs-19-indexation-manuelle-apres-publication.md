@@ -1,0 +1,79 @@
+---
+type: transcript
+title: "16. Indexation manuelle après publication"
+module: "Blogs"
+source: "La Meute — app.lameuteecom.com"
+source_url: "https://app.lameuteecom.com/formation/30dc2e55-4d2f-476a-8d7a-dd40c4176ace"
+duree: 00:13:18
+capture: 2026-08-26
+methode: whisper (whisper-large-v3-turbo)
+mots: 2619
+tags: [ecom, raw, transcript, la-meute-app]
+---
+
+# 16. Indexation manuelle après publication
+
+> Blogs · leçon 19 · 00:13:18
+**[00:00:00]** Bonjour à tous. Aujourd'hui, nous allons voir ensemble pourquoi est-ce qu'il faut à chaque publication de nouvel article de blog demander une indexation manuelle auprès de la Search Console, enfin auprès de Google plutôt, mais il y a la Search Console. Bon, c'est aussi valable pour des articles de blog que pour des fiches produits, des collections, tout type de contenu en fait sur votre site internet. Avant de partir un peu plus en profondeur sur le sujet tout en faisant le plus rapidement possible, parce que c'est un sujet qui est assez facile à maîtriser, enfin un point plutôt, L'indexation c'est quoi ?
+
+**[00:00:29]** C'est le fait d'être inscrit sur Google, c'est tout simplement quand on tape un mot-clé que votre site à un moment donné apparaisse. Pas forcément premier, deuxième, peu importe la position, mais juste c'est le fait que certaines de vos pages soient inscrites sur Google. Donc on parle d'indexation de votre site internet pour le fait qu'au moins une des pages de votre site soit indexée, mais on va plutôt parler d'indexation de pages, parce qu'une page peut être indexée de votre site, mais pas une autre, etc.
+
+**[00:00:56]** Donc on va plus parler au niveau de la page. Pour être indexée, c'est ce qu'on va faire justement, enfin, et du coup il ne faut pas confondre l'indexation et le crawl. c'est juste le fait qu'un robot de Google navigue sur votre site internet, le parcours, et voit comment il est composé. Et il ne faut pas le confondre aussi avec le positionnement, ce n'est pas parce que vous êtes indexé, c'est-à-dire qu'une de vos pages est sur Google, la page indexée, qu'elle va bien se positionner.
+
+**[00:01:20]** c'est le fait d'être premier, troisième, cinquième, 38ème, c'est une position. Voilà, bon, ça c'est assez sympa à comprendre, je pense pour tout le monde. Et une demande d'indexation, c'est justement le fait de demander à Google d'être juste inscrit, enfin, qu'une page plutôt soit inscrite dans ce qu'on appelle son index. Il faut imaginer le truc, en fait, index Google, c'est comme une énorme bibliothèque. Et une étagère, ça va comme être les résultats de recherche sur un mot-clé.
+
+**[00:01:49]** Et ensuite, chaque livre, ça va être une position. Donc là, quand on demande l'indexation, on demande simplement à ce que le livre, donc notre page, soit dans une des étagères de Google. Demander l'indexation d'une page, ça consiste à quoi ? À signaler une nouvelle URL à Google. On crée un nouvel article de blog, on va sur la search console, on lui dit, regarde, j'ai créé un nouvel article de blog. On va donc lui demander à ses robots, plus exactement, qu'ils visitent cette page.
+
+**[00:02:15]** Cette action est faite pour demander au robot une nouvelle analyse ou une première analyse d'une page. Et donc, c'est quelque chose qu'on peut faire via la search console. Ne vous inquiétez pas, je vais vous montrer comment faire, c'est très facile. Pourquoi est-ce qu'on demande une indexation ou qu'on fait une indexation manuelle et qu'on ne laisse pas que les robots Google arrivent tout seuls sur nos pages pour les découvrir ?
+
+**[00:02:37]** Bon, déjà, ça va permettre que Google les découvre plus rapidement. Parce que si on compte sur le prochain passage des robots, on ne sait pas quand est-ce que ça va arriver. Dans deux jours, une semaine, un mois ? Bon, un mois, quand même, il faut se poser des questions si c'est dans un mois. Mais ce qu'on cherche à faire, c'est attirer l'attention de Google et qu'il envoie du coup le plus tôt possible ces robots. Et donc, ça va être de réduire le délai.
+
+**[00:03:01]** Avant de réduire le délai, en fait, ce qu'on va faire tout simplement, c'est accélérer potentiellement la vitesse à laquelle notre page peut être indexée. Bon, c'est aussi une sorte de vérification, faire une demande d'indexation. Donc, on va faire vérifier par Google qu'il puisse bien accéder à la page et il va faire des vérifications techniques que je vous ai mises ici pour voir si votre page peut être indexée ou non.
+
+**[00:03:24]** quand on soumet une page à la Search Console, c'est aussi ça qu'on lui demande, de manière implicite. Donc, il va regarder si c'est un nom index, la page. Si c'est le cas, il va vous le dire, votre page ne pourra pas être indexée, il faudra juste corriger ça. Les... tout ce qui est balise Canonical, voir si il y a une erreur d'exploration et vérifier comment sera la page finale, une fois indexée, comment les gens voient votre page.
+
+**[00:03:47]** Quand est-ce qu'il faut demander l'indexation de votre page ? Quand vous publiez un nouvel article de blog, il faut le faire manuellement, aussi quand vous faites une modification importante d'une page, par exemple votre page d'accueil, vous la refaites, vous faites aussi... vous refaites aussi... vous changez de thème, simplement, de votre site, il faut demander une indexation. Par contre là, comme le changement est majeur et sur tout le site, on ne fera pas une indexation manuelle.
+
+**[00:04:13]** Ce sera juste en resoumettre notre sitemap. Voilà. Et peut-être soumettre manuellement la page d'accueil, les pages importantes, quelques pages, mais c'est tout. Aussi, quand on corrige des erreurs sur notre site, où on modifie une page importante, comme je vous l'ai dit, la page d'accueil, ça peut être aussi une collection qui est importante, une fiche produit importante, etc. Et par contre, on fait ça que pour quelques URL.
+
+**[00:04:33]** On ne va pas faire ça quand on modifie 50 pages de notre site. On ne va pas manuellement demander à Google d'aller réviser une page. Enfin, les pages, une par une. Pour faire une demande d'indexation manuelle dans la Search Console, c'est très simple. Rendez-vous tout simplement dans l'outil Google Search Console. Dans la barre de recherche qui est en haut, vous entrez l'URL que vous voulez faire indexer. Vous appuyez sur Entrée.
+
+**[00:04:59]** Et là, vous allez voir, normalement, vous n'allez pas voir ça. Moi, mon URL est déjà indexé. C'est pour ça qu'il y a marqué ça. Vous aurez la même interface. Et là, vous appuyez sur Demander une indexation, tout simplement. Et là, normalement, vous allez avoir cette page qui apparaît. Et là, vous n'avez plus qu'à attendre et faire autre chose jusqu'à ce que Google vous dise que la demande a été bien prise en compte.
+
+**[00:05:21]** Là, vous voyez que c'est en cours. Indexation de Demander. Vous appuyez sur Masquer. Et c'est terminé. C'est aussi simple que ça de faire une indexation manuelle sur la Search Console. Attention, la demande d'indexation, elle ne veut pas dire que vous allez être effectivement indexé. C'est Google qui décide. Mais en général, l'expérience, c'est quand vous demandez, votre page est indexée. Bon, combien de temps ça prend ?
+
+**[00:05:46]** Ça va dépendre de comment est fait votre site, de plein de petits paramètres. Mais en général, ça peut prendre quelques heures. Quand vous allez check le lendemain, c'est indexé normalement. Surtout si votre site est nouveau, il n'y a pas de raison. Moi, sur des demandes d'indexation manuelle, honnêtement, je n'ai pas eu des pages qui ne s'indexent pas au bout d'une semaine. Là, si ça ne s'indexe pas au bout d'une semaine, après une demande manuelle, ouvrez un ticket parce que ce n'est pas du tout normal.
+
+**[00:06:14]** Aussi, quand vous voyez qu'une URL n'est pas indexée, ça rende d'envoyer plusieurs fois l'indexation, ça ne va rien changer. Là, dites-vous que cette leçon, pour la faire, j'essaie de vous proposer quelque chose de qualitatif en allant vraiment chercher les déclarations officielles de Google, en les joignant aussi à mon expérience personnelle de référenceur, j'en fais maintenant depuis 2014, et aussi en prenant en compte les retours des autres, des professionnels sur le métier, des outils officiels aussi, HF, Samrach, Moz qui ont des blogs.
+
+**[00:06:47]** Donc, j'ai lu ça, j'ai fait un petit mix, je ne sais que je crois qu'on m'en dit, pour vous proposer quelque chose. Donc, ne prenez pas ces phrases, vous voyez, il y a très peu de phrases, mais il y a la recherche derrière. Donc, le fait d'avoir sa page indexée ou pas, indexée, ça peut prendre plusieurs jours. Google nous dit dans sa documentation que ça peut prendre plusieurs semaines. Moi, je vous dis que si ça prend une semaine à indexer une page, ce n'est pas normal.
+
+**[00:07:15]** Vraiment, c'est trop. Je n'ai de souvenir pas eu l'expérience après une demande manuelle. Voilà. Et ensuite, le dernier point de cette slide, c'est que le fait de demander une indexation, ça ne veut pas dire que vous allez être premier, quatrième, que vous allez avoir une bonne position. C'est juste, votre page va être inscrite. Donc, d'expérience, la demande d'indexation manuelle, elle fonctionne assez rapidement. C'est ce que je vous ai dit juste avant.
+
+**[00:07:40]** C'est encore mieux quand votre site est déjà référencé depuis un petit moment. Bon, après, quand votre site est déjà indexé depuis un moment, en général, les pages s'indexent toutes seules. Il n'y a rien, il n'y a pas besoin de faire une indexation manuelle. Mais je conseille quand même de la faire par sécurité. Ça ne coûte rien. Ça ne pénalise pas. C'est rapide. Voilà. Mais quand, en fait, ça peut être un bon signe aussi d'un site en bonne santé.
+
+**[00:08:04]** Quand vous voyez que sans faire d'indexation manuelle, vos nouveaux articles de blog vont s'indexer tout seuls, ça veut dire que le site va bien. Mais en tout cas, si vous demandez, si vous voulez forcer l'indexation sur une page qui est de mauvaise qualité, qui bénéficie d'un mauvais maillage interne, qui est vraiment une page profonde, c'est-à-dire qu'il n'y a pas beaucoup de liens qui pointent vers cette page-là, de liens de votre propre site.
+
+**[00:08:29]** Mais dans ce cas-là, même si vous forcez l'indexation, c'est possible que la page ne s'indexe pas. Au pire des cas, parce que je trouve que c'est pire, la page peut s'indexer et plus tard se désindexer. Ça, par contre, ça m'est déjà arrivé avec des changements qui ont été faits sur un site internet ou sinon aussi, il y avait tout simplement, j'avais mal maillé un poste, donc c'était désindexé. Donc, je suis heureux de travailler le maillage interne.
+
+**[00:08:53]** Parce qu'à force de créer du contenu, il peut y avoir des oublis ou des erreurs. C'était le cas. Et donc, du coup, j'ai eu cette page qui a été désindexée. Bon, c'est quelque chose qui arrive fréquemment. Il ne faut pas s'inquiéter. Il faut juste corriger, améliorer la qualité de son site général. Également, il faut savoir qu'il y a des erreurs techniques aussi qui peuvent bloquer l'indexation. Donc, une fois de plus, c'était pour vous refaire un tour d'expérience.
+
+**[00:09:15]** C'était pour vous faire un retour d'expérience. Ne vous dites pas que je demande l'indexation manuelle, c'est top, ma page va être indexée, je vais être premier. Donc, il faut savoir qu'il y a une chose que vous avez à retenir pour cette question qui est très importante, c'est que le fait de demander une indexation manuellement, ça ne remplace pas le fait que votre site doit être bien fait. C'est ce que nous rappelle Google, notamment via John Mueller.
+
+**[00:09:38]** Dans de nombreuses publications, il nous dit que le contenu qu'on produit, il doit être utile et original. Utile dans le sens où il va servir à quelque chose pour l'internet. Ce n'est pas juste je vais dans une IA, je tape le nom de mon post, où je fais une sorte de méga prompt, factice, qui va envoyer une bouille de texte de mille mots que je copie-colle sur mon article de blog. Comme vous avez peut-être dû le voir sur mes autres leçons, je vous apprends à faire la chose un peu mieux que ça.
+
+**[00:10:05]** Donc, un texte utile, bon, il peut être utile et sorti dit, attention, je ne dis pas le contraire. Mais il faut que ce soit original. Et là, ça va souvent bloquer avec l'IA parce qu'il ne va pas nous donner un contenu original, il va forcément nous donner un texte qui fait un peu plus qu'il pèse. Donc, il faut faire attention. avec ça. Et aussi, notamment sur les fiches produits au pas original. Après, ça ne veut pas forcément dire excentrique non plus.
+
+**[00:10:27]** La page que vous allez soumettre en indexation, forcément, elle doit bénéficier d'un bon manège interne et elle doit être accessible au robot. C'est une page qui n'est pas en nom index, nofollow, etc. Une page qui doit avoir une balise canonique correcte également et vous devez avoir, bien évidemment, un sitemap qui est à jour. Normalement, il me semble, sur Shopify, ça se voit automatiquement à jour de toute façon.
+
+**[00:10:51]** Donc, vous n'avez pas plus de choses à faire que ça. Par contre, juste dernière précision par rapport à la demande d'indexation manuelle. Si vous faites beaucoup de modifications sur beaucoup de pages ou que vous avez beaucoup de nouveaux contenus, notamment, c'est le cas quand vous lancez votre site internet, je vous déconseille de, comme je vous l'ai dit, de soumettre les pages une par une. moi, je différencie deux choses.
+
+**[00:11:13]** Il y a la première indexation des pages de son site et les indexations suivantes. La première indexation, je conseille de la faire comme ce que je suis en train de vous décrire là, c'est-à-dire qu'on ne soumet pas les pages une par une. On soumet ses sitemaps dans la Search Console. Ça va lui permettre de découvrir de manière plus naturelle toutes les pages de votre site. En parcourant votre site internet, il est bien construit et du coup, vous aurez les pages indexées plus ou moins rapidement.
+
+**[00:11:39]** Et du coup, c'est pour ça qu'on conseille aussi de bien travailler le menu, le méga menu, le maillage interne dans les collections, dans les fiches produits et aussi, attention, dans les articles de blog. Et petit élément qui est très important, quand vous faites un nouveau contenu à chaque fois, il faut que vous fassiez des liens des anciens contenus vers ce nouveau. Voilà, donc comme ça, votre demande d'indexation manuelle sera très efficace parce que si votre site est mal construit, ça c'est quelque chose peut-être que je n'aurais pas dû mettre ici, plutôt ici, mais si votre site est mal construit et que vous faites une demande d'indexation manuelle, il se peut que votre, enfin c'est fort probable que votre page ne soit même pas indexée, donc
+
+**[00:12:22]** ça ne sert à rien de forcer. Le but, ce n'est pas de forcer, mais plutôt d'accélérer la prise en compte de votre nouveau contenu et qu'il apparaisse le plus rapidement possible pour ensuite avoir le plus rapidement possible des bonnes positions, etc. Un SEO qui travaille pour vous, Inchallah. Si vous avez des questions sur ça, n'hésitez pas à les poser. J'ai essayé d'aller peut-être beaucoup dans les détails ici. N'hésitez pas à poser des questions en ouvrant un ticket si vous avez une question sur l'indexation.
+
+**[00:12:50]** n'oubliez pas du coup le process, c'est quoi ? C'est pour un article de blog. Je crée mon article de blog. Une fois qu'il est terminé, je fais des liens des anciens articles vers cette nouvelle URL. Je publie l'article, bien évidemment. Ensuite, je fais les liens des anciens articles, des anciennes pages, peu importe les pages, vers ce nouveau contenu. Et ensuite, je prends mon nouveau post, l'URL. Je vais dans la search console et je soumets l'URL à l'indexation.
+
+**[00:13:16]** Et voilà pour le process. ...
