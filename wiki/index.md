@@ -15,6 +15,7 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+- [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-branche-2-fiche-produit-accueil-offre|La Meute (app) — Créer sa boutique, branche 2 : fiche produit, accueil, offre]] — les 3 leçons que la campagne avait manquées : offre sur la quantité **sans aucune app** (duplication produit + modèles de page + faux sélecteur), prix barré construit sur la valeur réelle des composants, et un chiffre de catégorie remonté à sa source puis écarté.
 **Formation La Meute (nouvelle plateforme) — modules « Retargeting », « Blogs » et « Netlinking »** (**reprise en profondeur le 2026-08-27** — les trois derniers modules à faible densité). ⭐⭐ Le retargeting est le seul module du corpus qui fait travailler ensemble les deux cerveaux d'acquisition ; les blogs ferment la boucle « à quoi sert le trafic SEO » ; le netlinking apporte sa partie analytique, utilisable sans jamais acheter un lien.
 
 - [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca|Retargeting — recibler le trafic Google]] — ⭐⭐ **qualifié ≠ chaud** : le trafic Google est intentionniste mais froid · **97-99 % des clics payés ne convertissent pas** · **7 à 15 points de contact** avant un achat · 4 familles de créas (preuve sociale, démonstration, objection, relance) · ⭐ **l'obstacle n°1 est la confiance, pas le prix** · ⚠️ tracking TikTok jugé moins fiable, donné comme théorie.
