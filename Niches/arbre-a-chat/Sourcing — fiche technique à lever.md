@@ -2,8 +2,8 @@
 type: tache
 title: Sourcing — la fiche technique à lever avant toute copy
 niche: arbre-a-chat
-statut: bloqué — nécessite navigateur FR de Raji
-updated: 2026-08-24
+statut: partiellement levé — 26/08 ; reste la matière précise
+updated: 2026-08-26
 tags: [ecom, sourcing, arbre-a-chat, bloquant]
 ---
 
@@ -30,28 +30,54 @@ d'ouvrir une fiche arbre à chat trouvée depuis cette session pour comparer.
 
 **Conclusion honnête : indéterminé.** À trancher depuis un navigateur français.
 
-## ✅ Ce qu'il faut relever — checklist exacte
+## ✅ Relevé du 26/08 — Playwright extension, session Chrome FR
 
-Ouvrir `https://fr.aliexpress.com/item/1005009660693142.html` depuis le navigateur de Raji (IP FR,
-compte connecté) et noter :
+> La fiche **est vivante**. Le « indisponible dans ta localisation » du 24/08 était bien un artefact
+> de la locale ES du scraper, pas une référence morte. Source brute : `source/1005009660693142.json`.
 
-| Donnée | Pourquoi elle décide | Relevé |
+| Donnée | Relevé | Statut |
 |---|---|---|
-| **La fiche s'ouvre-t-elle ?** | si non → la référence est morte, tout le sourcing c11 est à refaire | `<oui / non>` |
-| **Matière** (aggloméré + moquette ? bois massif ? contreplaqué ?) | **c'est LA donnée qui valide ou casse les 239 €** — un aggloméré-moquette ne se vend pas 239 € | `<…>` |
-| **Hauteur totale** | positionnement gamme + collection « grand arbre » | `<… cm>` |
-| **Poids du produit** | 15-20 kg attendu · rappel : le XXL du marché fait 77 kg | `<… kg>` |
-| **Diamètre des poteaux** | l'argument technique du segment grand chat (petrebels : 15-20 cm) | `<… cm>` |
-| **Poids supporté annoncé** | conditionne ce qu'on peut écrire sur les grands chats | `<… kg>` |
-| **Prix livré en France, variante retenue** | le ×4 se calcule sur le prix **livré**, pas sur le prix affiché | `<… €>` |
-| **Délai affiché vers la France** | doit être décomposé et ≤ 30 j (V4) | `<… j>` |
-| **Nombre de ventes + note** | fiabilité fournisseur | `<…>` |
+| **La fiche s'ouvre-t-elle ?** | **oui** — locale FR/EUR, page complète rendue | ✅ |
+| **Matière** | tableau AliExpress : « Bois ». **Libellé générique, non qualifié.** | ❌ **non tranché** |
+| **Hauteur totale** | 184 cm (libellé de variante ; pas de cote détaillée au tableau) | ⚠️ partiel |
+| **Poids du produit** | absent du tableau | ❌ |
+| **Diamètre des poteaux** | absent du tableau | ❌ |
+| **Poids supporté annoncé** | absent du tableau | ❌ |
+| **Prix livré France, variante retenue** | **70,39 €** (184 cm), livraison **gratuite** | ✅ |
+| **Délai affiché** | **28 août → 4 sept**, soit **2 à 9 j**, **expédié depuis la France** | ✅ |
+| **Ventes + note** | 4,9/5 · 876 avis · +4 000 ventes produit · +3 000 vendeur | ✅ |
+| Marque | **PAWZ Road** (marque réelle, pas un no-name) | ✅ |
 
-> [!warning] Piège de variante — déjà payé une fois sur le panneau acoustique
-> Sur AliExpress, **le prix affiché est presque toujours celui de la variante d'entrée**. Ouvrir le
-> sélecteur et relever le prix de **la variante qu'on vendra réellement** (taille/couleur), pas celui
-> de la vignette. Sur le panneau acoustique, l'écart entre variante 2 pièces et 4 pièces changeait la
-> marge de ×2,4 à ×4,8.
+### Le piège de variante, payé une deuxième fois
+
+| Variante | Prix affiché | Prix barré |
+|---|---|---|
+| 136 cm (celle de la vignette) | 51,39 € | 61,28 € |
+| **184 cm (celle qu'on vendrait)** | **70,39 €** | 83,33 € |
+
+**+37 %.** Le 59,39 € retenu en campagne 11 était la variante d'entrée. Le ×4 se recalcule sur 70,39 €.
+
+### Ce que le relevé change
+
+- **×4 = 281,56 €.** La bande 199-289 € du BRIEF § 0 tient, mais **seulement par son plafond**.
+  À 239 € on est à **×3,4**, pas ×4.
+- **Expédition depuis la France, 2-9 jours, port gratuit.** C'est le vrai gain du relevé : le délai
+  ≤ 30 j du gate HALAL n'est plus un risque, il devient un **argument de vente** face aux 3-6 semaines
+  du dropshipping standard. À décomposer honnêtement dans la promesse (V4).
+- **La question qui décide reste ouverte.** Un aggloméré-moquette ne se vend pas 239 €, et
+  « Bois » ne tranche pas entre aggloméré, contreplaqué et massif. Le module description longue
+  d'AliExpress ne se charge pas sans session connectée.
+
+> [!warning] Les 5 champs manquants ne s'inventent pas
+> Matière précise, poids, diamètre des poteaux, poids supporté : **ils ne figurent nulle part dans la
+> fiche AliExpress**. Aucune copy, aucune fiche produit ne les affirme tant qu'ils ne sont pas relevés
+> à la source. Champ vide dans `source/*.json` → champ vide sur le store.
+
+### Comment lever les 5 derniers champs
+
+PAWZ Road est une marque réelle qui vend en direct — les cotes complètes existent côté marque
+(Amazon FR, site PAWZ Road), pas côté AliExpress. C'est un croisement légitime : même marque,
+même référence produit.
 
 ## ⚠️ La contradiction de plancher Shopping à trancher en même temps
 
@@ -80,4 +106,6 @@ stratégie générale recommande. Trois issues possibles, à trancher avec la fi
 
 ## Prochaine action
 
-Relever la checklist ci-dessus depuis le navigateur FR, puis revenir écrire le § 4 Offre du BRIEF.
+1. Relever matière / poids / diamètre poteaux / poids supporté chez **PAWZ Road** (Amazon FR ou site
+   de marque), consigner dans `source/1005009660693142.json`.
+2. Matière qualifiée → trancher entre les 3 issues ci-dessus, puis écrire le § 4 Offre du BRIEF.

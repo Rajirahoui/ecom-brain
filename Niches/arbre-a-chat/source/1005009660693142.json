@@ -1,0 +1,39 @@
+{
+  "ref": "1005009660693142",
+  "url": "https://fr.aliexpress.com/item/1005009660693142.html",
+  "releve_le": "2026-08-26",
+  "methode": "Playwright extension, session Chrome locale, locale FR/EUR, non connecte",
+  "vivante": true,
+  "titre_fournisseur": "Grand arbre et tour pour chats d'interieur, avec postes a gratter recouvertes de Sisal, hamac spacieux, perchoirs rembourres et condos, jouets pour chats",
+  "marque": "PAWZ Road",
+  "note": 4.9,
+  "avis": 876,
+  "ventes_produit": "+4000",
+  "ventes_vendeur": "+3000",
+  "variantes_taille": ["136cm", "164cm", "184cm"],
+  "variante_retenue": "184cm",
+  "prix": {
+    "136cm": {"actuel_eur": 51.39, "barre_eur": 61.28},
+    "184cm": {"actuel_eur": 70.39, "barre_eur": 83.33}
+  },
+  "livraison": {
+    "cout_eur": 0,
+    "expedie_depuis": "France",
+    "fenetre_affichee": "2026-08-28 -> 2026-09-04",
+    "delai_jours": "2 a 9"
+  },
+  "specs_tableau_aliexpress": {
+    "materiau": "Bois (libelle generique, non qualifie)",
+    "niveaux": "Cinq couches et plus",
+    "origine": "CN",
+    "produit_chimique_haute_preoccupation": "Aucun"
+  },
+  "non_releve": [
+    "matiere precise (agglomere+moquette vs contreplaque vs massif)",
+    "hauteur exacte hors libelle de variante",
+    "poids du produit",
+    "diametre des poteaux",
+    "poids supporte annonce"
+  ],
+  "note_methode": "Le module description longue ne se charge pas sans session connectee. Les 5 champs non releves ne figurent PAS dans le tableau de specs AliExpress. Ne pas les inventer."
+}

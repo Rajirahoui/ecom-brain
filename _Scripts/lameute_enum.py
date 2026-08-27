@@ -121,6 +121,33 @@ def recupere_duree(url_playlist):
         return None
 
 
+def url_fraiche(lecon_id, state):
+    """Rend une URL Bunny signee toute neuve pour UNE leçon.
+
+    Les tokens ne durent que ~3 h : sur un module long, ceux recuperes a
+    l'enumeration expirent avant que la transcription n'y arrive. Le pipeline
+    appelle donc cette fonction quand un tirage repond 403.
+    """
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        nav = p.chromium.launch(headless=True)
+        try:
+            page = nav.new_context(storage_state=state).new_page()
+            page.goto(f"{BASE}/formation/{lecon_id}", wait_until="domcontentloaded", timeout=45000)
+            if "/login" in page.url:
+                return None
+            for _ in range(10):
+                page.wait_for_timeout(1000)
+                html = page.content().replace("\\u0026", "&").replace("&amp;", "&")
+                m = RE_BUNNY.search(html)
+                if m:
+                    return m.group(0)
+            return None
+        finally:
+            nav.close()
+
+
 def enumere(state, modules_voulus=None, avec_duree=True, verbose=True, lecon_entree=None):
     """Ouvre la formation avec une session connectee et rend l'inventaire complet."""
     from playwright.sync_api import sync_playwright  # dependance optionnelle : venv scratchpad

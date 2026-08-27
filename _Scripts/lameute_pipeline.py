@@ -23,6 +23,7 @@ Les URL Bunny sont signees et expirent (~24 h) : reprendre l'inventaire avant un
 import argparse
 import difflib
 import json
+import os
 import re
 import sys
 import tempfile
@@ -43,6 +44,7 @@ INVENTAIRE = SRC / "_inventaire.json"
 FRAMES_DIR = SRC / "frames"
 OUT_DIR = BRAIN / "raw" / "transcripts"
 REFERER = "https://app.lameuteecom.com/"
+STATE = os.environ.get("LAMEUTE_STATE")   # session Playwright, pour rafraichir une URL expiree
 TOLERANCE_DUREE_S = 3     # meme video re-uploadee : l'encodage bouge d'une seconde ou deux
 SEGMENTS_PARALLELES = 8   # le CDN plafonne par connexion, pas par client
 PROXIMITE_TITRE = 0.80    # « avant de se lancer » / « avant de te lancer » : meme leçon
@@ -219,9 +221,14 @@ def segments(texte, url_variante_signee):
     return out
 
 
-def reessaie(action, essais=4, pause=2):
-    """Rejoue `action` jusqu'a `essais` fois. Le CDN lache un segment de temps
-    en temps (Errno 54) : une coupure ne doit pas condamner un tirage entier."""
+def reessaie(action, essais=6, pause=5):
+    """Rejoue `action` jusqu'a `essais` fois, en espacant de plus en plus.
+
+    Deux pannes distinctes a absorber : le CDN qui lache un segment (Errno 54),
+    et la connexion qui tombe (Errno 8, DNS). La nuit du 2026-08-27, une coupure
+    reseau a fait echouer 70 leçons d'affilee parce que les reprises tenaient sur
+    12 secondes. Avec 6 essais espaces de 5 s a 30 s, on couvre ~1 min 45 de trou.
+    """
     for n in range(1, essais + 1):
         try:
             return action()
@@ -292,6 +299,24 @@ def telecharge(url, dest, visuel):
     return dest, None
 
 
+def url_rafraichie(l):
+    """Redemande une URL signee pour une leçon, et la note dans l'inventaire."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import lameute_enum as le
+        neuve = le.url_fraiche(l["id"], STATE)
+    except Exception as e:
+        print(f"   (rafraichissement impossible : {str(e)[:60]})", flush=True)
+        return None
+    if neuve and INVENTAIRE.exists():
+        inv = json.loads(INVENTAIRE.read_text())
+        for x in inv:
+            if x["id"] == l["id"]:
+                x["url"] = neuve
+        INVENTAIRE.write_text(json.dumps(inv, ensure_ascii=False, indent=1))
+    return neuve
+
+
 def traite(l, visuel, dry):
     slug = slug_lecon(l)
     if (existant := deja_fait(l)):
@@ -304,6 +329,14 @@ def traite(l, visuel, dry):
     tmp = Path(tempfile.mkdtemp(prefix="lameute_"))
     try:
         media, err = telecharge(l["url"], tmp / ("v.mp4" if visuel else "a.mp4"), visuel)
+        if err and "403" in err and STATE:
+            # Les tokens Bunny ne durent que ~3 h : sur un module long, ceux de
+            # l'enumeration expirent en cours de route. On en redemande un pour
+            # cette leçon precise plutot que de perdre le lot.
+            neuve = url_rafraichie(l)
+            if neuve:
+                l["url"] = neuve
+                media, err = telecharge(neuve, tmp / ("v.mp4" if visuel else "a.mp4"), visuel)
         if err:
             return "echec", err
         frames = sk.images_cles(media, FRAMES_DIR / slug) if visuel else []
