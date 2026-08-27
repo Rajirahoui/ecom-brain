@@ -10,7 +10,7 @@ relations:
   - {type: utilise, target: "[[1688]]"}
   - {type: complète, target: "[[Valeur perçue et marge x3]]"}
 created: 2026-07-19
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [sourcing, aliexpress, 1688, dropshipping]
 ---
 
@@ -56,10 +56,21 @@ Minimum x2,5-x3 sur prix produit + livraison ([08:24]) ; cible x3-x4 — détail
 
 Commander le produit choisi : Amazon d'abord si disponible (rapide + vérification des avis réels), sinon AliExpress Choice (1-2 semaines). Page produit : max 4 couleurs proposées, commander 2-3 couleurs pour les créas.
 
+## Chercher une usine sur Alibaba (2026-08-27)
+
+Trois gestes de recherche, distincts du sourcing de dropshipping traité plus haut :
+
+- ⭐ **Chercher par « Fabricant », jamais par « Produit »** — une recherche produit rend des milliers de fiches issues des mêmes usines ; la recherche fabricant donne l'usine, dont on lit ensuite le catalogue.
+- **Requête en anglais**, jamais en français : les résultats sont sensiblement plus précis. Balayer 3 à 4 pages, pas une seule.
+- ⭐ **La région de production se déduit du corpus de résultats** : si les usines listées sont majoritairement à Guangzhou, Shenzhen et Dongguan, la zone est le Guangdong — et c'est là que se trouvent les matières premières, donc les meilleurs prix. Une usine hors zone sur ce produit sera plus chère et moins bonne.
+
+Grille de qualification associée : [[Validation d'usine]].
+
 ## Sources
 
 - [[wiki/sources/2026-07-19-qamar-recherche-produit-module]] — règle d'or, 1688, marge.
 - [[wiki/sources/2026-07-20-qamar-boutique-module]] — pipeline fulfilment (048).
+- [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-01-05-trouver-son-usine]] @00:02:06 — chercher par fabricant, requête en anglais, région déduite du corpus.
 
 ## Concepts liés
 

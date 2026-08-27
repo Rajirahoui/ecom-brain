@@ -216,6 +216,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/Alibaba|Alibaba]] — la fiche acheteur est visible du vendeur ; Trade Assurance plafonnée par usine ; Accio, l'IA interne, pour trouver usines et transitaires.
 - [[wiki/entities/Kalodata|Kalodata]] — CA mensuel par produit sur TikTok Shop US ; source de preuve de ventes, non câblée au vault.
 - [[wiki/entities/TikTok Shop|TikTok Shop]] — observatoire US, jamais la version FR ; se lit via Kalodata.
 - [[wiki/entities/Jungle Scout|Jungle Scout]] — rang best-seller, unités vendues, revenu mensuel par produit ; ~44 €/mois, un mois suffit.
@@ -260,6 +261,14 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Payment terms|Payment terms]] — l'escalier 30/70 → 100 % à 60 j après réception ; le solde impayé est ce qui rend le contrôle qualité opposable. Chaîne PI → PO → CI.
+- [[wiki/concepts/Contrôle qualité tiers|Contrôle qualité tiers]] — 200-300 USD par production (SGS, Intertek, QIMA), **payé avant le solde** ; sample de référence renouvelé, pièce archivée par production, audit annuel.
+- [[wiki/concepts/3PL|3PL]] — Chine ou France : un arbitrage de **trésorerie** avant d'être un arbitrage de vitesse. Un bon 3PL branche une app, pas un Excel ; compte prépayé, solde à zéro = commandes bloquées.
+- [[wiki/concepts/Transitaire|Transitaire]] — spécialisé par mode ET destination ; > 10 ans, entrepôt pour la consolidation ; en contacter 10+, en garder plusieurs. La packing list rend la cotation possible.
+- [[wiki/concepts/Négociation fournisseur|Négociation fournisseur]] — cadre win-win, projection de ventes documentée, **négocier juste après le Nouvel An chinois**, prix par paliers ; décomposer chaque poste pour savoir où attaquer.
+- [[wiki/concepts/Incoterm|Incoterm]] — EXW / FOB / DDP : où s'arrête la responsabilité du vendeur. **DDP au démarrage, FOB ensuite.**
+- [[wiki/concepts/Nouvel An chinois|Nouvel An chinois]] — deux faces opposées : la période qui met le délai en défaut, et juste après la fenêtre de négociation la plus favorable de l'année.
+- [[wiki/concepts/Projets IA|Projets IA]] — un espace par domaine métier, instructions en rôle/projet/tâches/ressources ; appui stratégique, jamais remplaçant. 3ᵉ source qui converge vers le contexte confiné du vault.
 - [[wiki/concepts/Conformité produit|Conformité produit]] — le vendeur français est l'IMPORTATEUR donc le responsable ; le logo CE ne prouve rien, le document si (référence exacte, date récente, organisme reconnu).
 - [[wiki/concepts/Validation d'usine|Validation d'usine]] — 5 ans mini, livraison > 90-95 %, score > 4,5, réponse < 3-4 h, zone de production cohérente ; tout se relève sur la fiche avant tout échange.
 - [[wiki/concepts/Campagne Shopping|Campagne Shopping]] — la campagne principale de l'e-commerce : 80 % du budget, CTR cible 1 %, leviers prix/image/avis ; dépend entièrement du flux Merchant Center.

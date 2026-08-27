@@ -7,7 +7,7 @@ cerveaux: [MERE, TECHNIQUE, NICHE]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [livraison, merchant-center, conformite, halal]
 ---
 
@@ -48,6 +48,19 @@ Durée que la boutique affiche publiquement entre la validation de la commande e
 - **Licite** : afficher le délai réel constaté, décomposé, avec ses jours d'ouverture ; indiquer une heure limite de commande si elle correspond à une vraie coupure logistique ; dire que le produit est expédié sur commande quand c'est le cas ; annoncer une fourchette large plutôt qu'une valeur flatteuse.
 - **Interdite** : raccourcir le délai affiché pour convertir ; publier « expédié sous 24 h » quand le fournisseur met une semaine ; masquer la nature sur-commande ou dropshipping ; afficher un compte à rebours d'expédition qui ne correspond à aucune coupure réelle ; annoncer un délai supérieur à 30 jours ou un délai qu'on sait ne pas pouvoir tenir.
 
+### Ce que l'implantation logistique permet d'annoncer (2026-08-27)
+
+Le délai annonçable n'est pas une donnée du produit mais du **montage logistique** (cf. [[3PL]]) :
+
+| Montage | Délai client | Traitement |
+|---|---|---|
+| 3PL en Chine | **3 à 5 j** au mieux, **plafond 10 j** conseillé, traitement compris | 24 h, du lundi au samedi |
+| 3PL en France | 1 à 3 j, parfois le lendemain en express | selon prestataire |
+
+Les deux passent très largement sous le plafond de 30 jours du gate. **La règle ne bouge pas pour autant** : `00_CERVEAU_MERE/01_Constantes_Operateur` § 3 impose un délai **constaté sur commande test**, jamais un délai annoncé par un prestataire — un 3PL neuf se mesure avant d'être affiché.
+
+**La période qui met tout cela en défaut est connue d'avance** : le [[Nouvel An chinois]], avec un calendrier propre à chaque partenaire.
+
 ## Contradictions / points de vue
 
 Aucune contradiction dans les sources disponibles. Une convergence, en revanche, qui mérite d'être enregistrée :
@@ -66,6 +79,7 @@ Trois autorités sans rapport entre elles imposent la même écriture. Là où l
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:23:07 — extension de la même règle d'identité aux frais de port et à la mention de livraison gratuite.
 
 > Les horodatages @00:21:21, @00:21:54 et @00:23:07 ne sont pas indexés comme claims autonomes dans la page source : ils encadrent la claim @00:22:31 et en portent donc le label, `asserted`. Aucun label n'a été relevé.
+- [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-17-21-logistique-et-transport]] @00:01:14 — les délais par implantation, et le plafond de 10 jours.
 
 ## Concepts liés
 

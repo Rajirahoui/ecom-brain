@@ -8,8 +8,9 @@ knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Sourcing AliExpress et 1688]]"}
   - {type: complète, target: "[[Preuve invérifiable]]"}
+  - {type: dépend_de, target: "[[Contrôle qualité tiers]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, conformite, juridique, sourcing]
 ---
 
@@ -39,6 +40,16 @@ Vendre à un consommateur français depuis une boutique française fait de l'exp
 4. Si le fournisseur ne peut pas fournir : changer de fournisseur, ou changer de niche — pas vendre quand même.
 5. Conserver les documents : c'est l'importateur qui doit les produire en cas de contrôle.
 
+### Le packaging, la notice et les mentions — un objet distinct du produit (2026-08-27)
+
+La conformité ne porte pas que sur l'objet vendu : **le packaging, la notice et les mentions légales obligatoires** relèvent de la même exposition — blocage en douane, inspection — et varient par pays de vente. Aucune ligne du vault ne les couvrait.
+
+**Trois voies pour savoir ce qu'un produit exige**, de la moins coûteuse à la plus lente : demander à **l'usine, surtout si elle vend déjà sur votre marché** (elle peut regarder ce que font ses clients établis) · demander au **transitaire**, qui connaît les normes des destinations qu'il sert · chercher soi-même, en ligne ou auprès des services de l'État du pays de vente.
+
+**Deux familles de certifications à ne pas confondre** : les **obligatoires** selon la catégorie — électronique → **CE** et ROHS, batteries → fiche **MSDS** — et les **bonus de confiance**, non obligatoires, comme **OEKO-TEX** sur le textile (matières non toxiques), utilisables en argument de vente. Le textile n'exige généralement rien.
+
+**Filtrer en amont** : la certification produit est un filtre disponible dès la recherche Alibaba. La vérifier là coûte moins cher que la découvrir au moment d'importer.
+
 ## Chiffres
 
 - « 90 % des vendeurs AliExpress » ne peuvent pas fournir un document cochant les trois cases — 2026-02 — `asserted`, **chiffre qualifié de non vérifié par l'auteur lui-même** — (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-05-certifications-ce]] @00:02:41)
@@ -52,6 +63,10 @@ Vendre à un consommateur français depuis une boutique française fait de l'exp
 
 - [[wiki/sources/2026-08-26-la-meute-app-sourcing-05-certifications-ce]] @00:04:15 — la responsabilité d'importateur.
 - [[wiki/sources/2026-08-26-la-meute-app-sourcing-05-certifications-ce]] @00:02:09 — les trois vérifications du certificat.
+
+- [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-13-16-conformite-inspection-et-ia]] @00:00:00 — packaging, notice et mentions ; les trois voies de renseignement.
+- [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-01-05-trouver-son-usine]] @00:00:00 — obligatoires vs bonus (CE, ROHS, MSDS vs OEKO-TEX).
+- [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-17-21-logistique-et-transport]] @00:03:24 — le transitaire gère les formalités, l'acheteur reste responsable de la conformité.
 
 ## Concepts liés
 

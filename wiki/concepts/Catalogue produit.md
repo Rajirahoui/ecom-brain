@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Coût de test d'un produit]]"}
   - {type: complète, target: "[[Site de niche]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, catalogue, google-ads]
 ---
 
@@ -43,6 +43,12 @@ Ce qui commande vraiment le nombre de produits **mis en campagne** n'est pas le 
 - Panier 20 € → 60 € par ajout d'une gamme complémentaire (cas matcha) — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-09-mono-ou-multi-produit]] @00:02:29)
 - 80 % des concurrents en multi-produit = signal qu'il y a une raison — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-09-mono-ou-multi-produit]] @00:04:23)
 
+### Élargir la gamme au passage en stock (2026-08-27)
+
+Travailler avec **plusieurs usines est normal** dès que le catalogue est large — on prend certains modèles chez l'une, d'autres chez l'autre, sans que cela pose de problème. L'objectif énoncé est explicite : « avoir le plus de modèles possibles pour se positionner sur le plus de mots-clés possibles ».
+
+En pratique on commence par mettre en stock les **best-sellers déjà validés**, puis on ajoute des modèles **très proches de ces best-sellers** avec des fonctionnalités différentes — candidats au statut de best-seller suivant. Nuance de prudence de la source : ne pas prendre trop de modèles d'un coup.
+
 ## Contradictions / points de vue
 
 - **Tension interne au corpus** : la leçon Amazon tranche (« le mono-produit fonctionne mais ce n'est pas le mieux », 10-15 produits minimum) ; la leçon mono/multi refuse de trancher et renvoie au marché. Les deux claims sont conservées — le plancher reste utile pour faire tourner le Shopping, la lecture concurrentielle décide de la forme.
@@ -54,6 +60,7 @@ Ce qui commande vraiment le nombre de produits **mis en campagne** n'est pas le 
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-09-mono-ou-multi-produit]] @00:00:00 — la question se déplace vers le besoin client.
 - [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:00:28 — le double tri, puis le budget.
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-15-strategie-semantique-2]] @00:01:36 — le mono-produit viable en SEO.
+- [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-06-11-commander-et-securiser]] @00:03:05 — plusieurs usines, et l'objectif de couverture de mots-clés.
 
 ## Concepts liés
 

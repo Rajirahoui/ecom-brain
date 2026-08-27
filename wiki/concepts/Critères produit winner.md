@@ -70,7 +70,7 @@ Compact/léger (coûts d'envoi) · effet waouh ([[Effet wow]]) · audience mains
 ## Exclusions fermes
 
 Non sourçable sur AliExpress/1688 ([[Sourcing AliExpress et 1688]]) · compléments alimentaires, gummies, skincare, ingérés (labo, MOQ 500-1 000 pièces) · grosses marques comme preuve · preuve issue d'Inde/Pakistan/Asie/AmLat · produits culturellement locaux (détecteur de gaz : marché US, échec France — cas réel) · marketing mensonger/no-ship (vérifier avis Amazon) · trop lourd · trop gadget (non brandable) · > 150 EUR.
-- **Produits lourds ou volumineux**, même à fort volume — une étagère de rangement à 27 000 de cumul est rejetée sur ce seul motif (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-06-semrush-keyword-planner]] @00:06:09) `asserted`.
+- **Produits lourds ou volumineux**, même à fort volume — une étagère de rangement à 27 000 de cumul est rejetée sur ce seul motif (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-06-semrush-keyword-planner]] @00:06:09) `asserted`.
 - **Alimentaire** tant qu'on n'a ni packaging ni logo propres (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:03:28) `asserted`.
 - **Requêtes sans variantes** — une niche sans déclinaisons n'est pas une niche (« console portable ») (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-10-methode-amazon]] @00:02:56) `asserted`.
 

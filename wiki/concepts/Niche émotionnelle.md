@@ -43,7 +43,7 @@ Le cas d'école du module est le **porte-savon** : volume correct, faible concur
 
 - **Ce concept est en tension délibérée avec [[Validation de niche]]**, d'où la relation `contredit` déclarée. La grille dit oui, l'émotion dit non, et c'est l'émotion qui tranche. Les deux pages doivent être lues ensemble : sans la grille, on lance n'importe quoi ; sans l'émotion, on lance des porte-savons.
 - **Cas vécu rapporté** : un élève s'est lancé sur « panier en osier », niche qui passait les filtres, et n'a jamais vendu (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-07-7-methode-de-recherche-1]] @00:10:01) `asserted`.
-- **Deuxième source indépendante sur le porte-savon** : un membre l'a lancé et n'a fait que quelques ventes — « une niche qui n'a pas d'émotion, ça s'achète une fois dans une vie » (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-06-semrush-keyword-planner]] @00:07:02) `asserted`. Test proposé : le produit fait-il surgir un sentiment chez le client ?
+- **Deuxième source indépendante sur le porte-savon** : un membre l'a lancé et n'a fait que quelques ventes — « une niche qui n'a pas d'émotion, ça s'achète une fois dans une vie » (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-06-semrush-keyword-planner]] @00:07:02) `asserted`. Test proposé : le produit fait-il surgir un sentiment chez le client ?
 
 ## Sources
 
