@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE, CREATION]
 relations:
   - {type: utilise, target: "[[Taux de conversion]]"}
 created: 2026-08-23
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, cro, mesure]
 ---
 
@@ -28,6 +28,7 @@ Comparaison contrôlée de deux variantes (page, offre, prix, email) sur un traf
 - Cas d'usage à haut rendement documentés : frais de port (sweet spot 4,99 €), profondeur de remise email (-15 % ≈ -25 %), prix (« tu ne peux pas perdre à A/B tester : si ça ne marche pas, tu rechanges »).
 - **Un test doit être drastique** : 120 € → 80 € ou 150 €, jamais 119 € → 116 € (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-12-ab-test-shopping]] @00:02:11) `asserted`.
 - **Une modification à la fois**, quelques jours d'observation, puis la suivante — sinon la donnée ne dit plus ce qui a produit l'effet (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-17-21-analyser-scaler-deleguer]] @00:00:23) `asserted`.
+- **L'A/B testing s'applique aussi aux collaborations créateur** : tester des formats et des créateurs plutôt que conclure sur un seul essai — le taux de réponse et la variance y sont trop élevés pour qu'un essai unique décide. (source: [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]]) — `asserted`
 
 ## Méthodes
 
@@ -49,6 +50,7 @@ Comparaison contrôlée de deux variantes (page, offre, prix, email) sur un traf
 - [[wiki/sources/2026-08-20-ecom-boss-lives-redif-26-01-25-live-cro-avec-louis]] — méthodo complète et cas frais de port.
 - [[wiki/sources/2026-08-20-ecom-boss-lives-redif-11-07-26-live-expert-bundle]] — plancher de volume, interdiction en phase testing.
 - [[wiki/sources/2026-08-20-ecom-boss-lives-redif-10-02-2025-e-mailing-klaviyo-avec-rayan]] — A/B sur la profondeur de remise.
+- [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] — le test appliqué aux collaborations.
 
 ## Concepts liés
 

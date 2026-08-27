@@ -9,7 +9,7 @@ relations:
   - {type: utilise, target: "[[Domaine référent]]"}
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-27
 tags: [seo, concurrence, backlinks, validation, niche]
 ---
 
@@ -27,6 +27,7 @@ Le raisonnement est contre-intuitif, d'où son nom : **beaucoup de liens et peu 
 - **Ce sont les [[Domaine référent|domaines référents]] qui comptent**, pas le volume brut de backlinks : un même site qui envoie cent liens ne vaut pas cent sites qui en envoient un.
 - **L'ancienneté module la lecture.** Beaucoup de liens, site ancien, très peu de trafic : feu vert franc — il a eu le temps et n'y est pas arrivé. Site neuf sans liens et déjà du trafic : le pire cas pour un entrant.
 - **Le ratio ne remplace pas le reste de la grille.** Il tranche « battable ou non » une fois que la niche a passé les seuils de [[Volume de recherche]] et de [[Keyword difficulty]].
+- **La qualité d'un profil ne se réduit à aucun chiffre** : huit critères sont énumérés par la source, aucun ne suffisant seul. Un ratio est un signal d'alerte, pas un verdict. (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:02:25) — `asserted`
 
 ## Méthodes
 
@@ -58,6 +59,7 @@ Cas d'école lus à l'écran sur la même niche, à un jour d'intervalle (19 oct
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:16:22 — pourquoi les domaines référents priment sur les backlinks bruts.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:17:11 — la décision se prend sur le tableau complet des concurrents.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:15:15 — grille de lecture d'un concurrent, seuil d'Authority Score.
+- [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:02:25 — la qualité est un tout, pas un chiffre.
 
 ## Concepts liés
 

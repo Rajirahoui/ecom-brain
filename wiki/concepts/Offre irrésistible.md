@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Veille concurrentielle]]"}
   - {type: permet, target: "[[Taux de conversion]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, offre, conversion]
 ---
 
@@ -29,6 +29,7 @@ La réponse par défaut à un concurrent installé n'est pas de casser le prix, 
 - **Le paiement en plusieurs fois est un élément d'offre**, pas un détail de checkout : au-delà d'un certain prix, ne pas le proposer coûte des ventes.
 - **Les avis vérifiés remontés dans l'annonce Shopping** sont un levier sous-exploité — « 90 % des concurrents ne le font pas ».
 - **Distinguer bénéfices émotionnels et fonctionnels** dans ce qu'on met en avant, et relever cette distinction chez les concurrents.
+- **Une promotion glissée dans le document offert** transforme le téléchargement en occasion d'achat, une fois le document ouvert. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:00) — `asserted`
 
 ## Méthodes
 
@@ -53,6 +54,7 @@ La réponse par défaut à un concurrent installé n'est pas de casser le prix, 
 - [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-01-importance]] @00:03:32 — augmenter la plus-value plutôt que casser le prix.
 - [[wiki/sources/2026-08-26-la-meute-app-google-ads-08-analyser-marche]] @00:05:15 — le paiement en plusieurs fois comme élément d'offre.
 - [[wiki/sources/2026-08-26-la-meute-app-google-ads-12-ab-test-shopping]] @00:04:58 — les avis vérifiés du Merchant Center.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:00 — la promotion dans le lead magnet.
 
 ## Concepts liés
 

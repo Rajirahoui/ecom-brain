@@ -9,7 +9,7 @@ relations:
   - {type: utilise, target: "[[Bénéfices fonctionnels vs émotionnels]]"}
   - {type: complète, target: "[[Taux de conversion]]"}
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [copywriting, boutique, conversion]
 ---
 
@@ -41,6 +41,9 @@ Le même produit vend ou ne vend pas selon **le seul angle retenu** ([[Angle mar
 - **L'ordre des arguments se COPIE du leader validé** : « il dit ça en premier, je vais dire ça en premier » (050, [1:42:43]).
 - Vidéos/GIFs > images quand possible.
 - Nuance persona (051) : produits santé → persona 40-50+ qui AIME lire → beaucoup de texte est normal chez ces concurrents.
+- ⭐ **L'image d'en-tête d'un article se met en paysage, jamais en portrait** : une image verticale prend trop de hauteur et force à scroller avant d'atteindre le texte. C'est le seul endroit du site où elle apparaît. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:30) — `asserted`
+- ⭐ **Le formatage est la manière dont le contenu est organisé et présenté visuellement** — et ça vaut pour les articles, les fiches produit et les collections. Contre-exemple donné par l'auteur sur ses propres articles de 2022 : « du texte et du texte, l'œil n'est pas orienté ». (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:53) — `asserted`
+- **Casser l'aspect pavé de texte est un objectif en soi**, distinct de la qualité du contenu ; les images d'un article ont un rôle de **rythme**, pas seulement d'illustration. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]]) — `asserted`
 
 ## Portée
 
@@ -49,6 +52,7 @@ S'applique aux créas Meta (hooks courts — [[Hook body CTA]]), aux pages produ
 ## Sources
 
 - [[wiki/sources/2026-07-20-qamar-boutique-module]] — principe, briques, règles de coaching.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:53 — le formatage comme discipline transverse article / produit / collection.
 
 ## Concepts liés
 

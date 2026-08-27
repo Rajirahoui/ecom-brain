@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: contredit, target: "[[SERP]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-27
 tags: [seo, conformite, refuse, gate, halal]
 ---
 
@@ -32,11 +32,13 @@ Réseau de sites détenus par un même exploitant, utilisés pour se faire des l
 
 - **La source recommande, le vault refuse.** « Vous êtes premier sur votre mot-clé principal avec une boutique, la deuxième position avec une autre boutique, la troisième avec une autre. Vous allez littéralement saturer la niche. Une personne va voir qu'il y a 7 concurrents, 8 concurrents, et au final c'est tous vos sites » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo]] @00:03:10) `asserted`. **Consigné, refusé.**
 - **Cas voisin licite, dans le même corpus** : la même source détient une vingtaine de noms de domaine sur sa niche (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:21:44) `asserted` — sans indiquer qu'elle les exploite en boutiques concurrentes. La détention seule ne pose pas de problème.
+- ⚠️ **Claim d'auteur intéressé, conservée telle quelle et non promue** : selon lui, Google « fait de la propagande par la peur » sur l'achat de liens, parce qu'il régule mal ce marché. L'auteur est consultant et achète des liens pour ses clients — intérêt direct à minimiser le risque. Le refus du vault n'en dépend pas : il repose sur la règle, pas sur la probabilité d'être pris. (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:00:30) — `asserted`
 
 ## Sources
 
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo]] @00:03:10 — définition et usage de saturation, recommandé par la source.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:21:44 — la détention défensive de domaines, cas licite à ne pas confondre.
+- [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:00:30 — la minimisation de la pénalité, et qui la formule.
 
 ## Concepts liés
 

@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[SERP]]"}
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [seo, mots-cles, intention, conversion]
 ---
 
@@ -31,6 +31,7 @@ Quatre intentions : **informationnelle** (apprendre), **commerciale** (comparer 
 - **Quatre types** : informationnelle · navigationnelle (une marque tapée) · commerciale · transactionnelle, les deux dernières traitées ensemble (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-03-intention-de-recherche]] @00:01:35) `asserted`.
 - **Se lit par les features et les types de page classés**, jamais par l'étiquette de l'outil : encart Shopping, collections et fiches produits valent commercial ; articles et blogs valent informationnel (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-03-intention-de-recherche]] @00:03:39) `asserted`.
 - **L'étiquette des outils est caduque** : « collier GPS chat » y est marqué informationnel alors que la SERP est commerciale (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-08-presentation-des-outils]] @00:14:21) `asserted`. Conséquence pratique : **cocher aussi l'informationnel** dans les filtres, sinon on perd de bonnes niches (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-06-semrush-keyword-planner]] @00:02:04).
+- **Les articles se répartissent par intention** — informationnelle, commerciale (comparaison de prix, d'avis, de caractéristiques), transactionnelle. Un blog qui ne couvre qu'une intention laisse des étapes du parcours d'achat sans réponse. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:42) — `asserted`
 
 ## Méthodes
 
@@ -55,6 +56,7 @@ Quatre intentions : **informationnelle** (apprendre), **commerciale** (comparer 
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-07-7-methode-de-recherche-1]] @00:03:06 — pourquoi ne cocher que commercial et transactionnel au filtrage.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:08:09 — l'intention porte sur le produit affiché, pas seulement sur les mots.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-06-6-les-outils]] @00:04:31 — répartition mesurée sur un site installé.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:42 — la répartition des articles par intention.
 
 ## Concepts liés
 

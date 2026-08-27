@@ -8,8 +8,10 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Authority Score]]"}
   - {type: complète, target: "[[Maillage interne]]"}
+  - {type: complète, target: "[[Ancre de lien]]"}
+  - {type: dépend_de, target: "[[Indexation]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-27
 tags: [seo, off-site, liens, autorite]
 ---
 
@@ -28,6 +30,9 @@ Sa fonction est de construire l'[[Authority Score]], donc la confiance que le mo
 - **Le volume brut se lit contre le trafic**, jamais seul — voir [[Ratio backlinks-trafic]].
 - **Les sites d'affiliation sont des cibles, pas des concurrents.** Les comparatifs (« meilleur sac à dos cabine ») acceptent de référencer des produits, et le lien qui en résulte est puissant.
 - **Plusieurs voies d'acquisition** : achat, échange réciproque, ninja linking (inscription sur des forums), et référencement chez des affiliés.
+- ⭐⭐ **Trois critères d'acceptabilité, cumulatifs.** Un lien ne compte que s'il est en **dofollow**, si la **page qui le porte est indexée** (cf. [[Indexation]]), et s'il **transmet effectivement** vers une page utile du site. Les trois se vérifient, aucun ne se suppose. (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:00:20) — `asserted`
+- ⭐ **`noopener` et `noreferrer` ne dégradent pas un lien** — ce sont des attributs de sécurité, pas de SEO. Confusion fréquente et coûteuse : elle fait sous-évaluer le profil d'un concurrent. Le contrôle se fait dans le code, attribut `rel` ; sans `nofollow`, le lien est dofollow par défaut. (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:02:05) — `asserted`
+- ⭐ **Le rythme d'acquisition distingue un profil naturel d'un profil suspect** — le nombre de liens compte moins que la vitesse à laquelle ils apparaissent. Deux formes de sanction : la pénalité déclarée, et la **perte de visibilité sur des mots-clés**, plus insidieuse parce qu'elle ne s'annonce pas. (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:03:13) — `asserted`
 
 ## Chiffres
 
@@ -37,6 +42,7 @@ Sa fonction est de construire l'[[Authority Score]], donc la confiance que le mo
 ## Contradictions / points de vue
 
 - **Le site de référence de la source ranke en position 1 sans backlinks.** « Le site Bien Public, il y a littéralement zéro backlink dessus, on est positionné premier » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:23:30) `asserted` — tout en annonçant devoir en faire pour tenir la position face à la concurrence. Les deux affirmations sont compatibles, mais elles laissent indéterminé l'ordre de priorité pour un site neuf : le module ne dit jamais à quel moment commencer le netlinking.
+- ⛔ **Le module dont viennent ces claims repose sur une pratique que le vault refuse** (achat de liens, PBN). Seule la partie **analytique** est ingérée : ce qui fait qu'un lien transmet, et comment juger un profil. Aucune claim n'autorise ni n'organise un achat — et l'utilité première est de lire un concurrent, pas de construire un profil.
 
 ## Sources
 
@@ -44,6 +50,7 @@ Sa fonction est de construire l'[[Authority Score]], donc la confiance que le mo
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:16:18 — les voies d'acquisition, dont le ninja linking.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:10:15 — les sites d'affiliation comme source de liens.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:16:22 — la primauté des domaines référents et l'étalon des 100.
+- [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:00:20 — les trois critères cumulatifs, et le contrôle dans le code.
 
 ## Concepts liés
 
@@ -52,3 +59,5 @@ Sa fonction est de construire l'[[Authority Score]], donc la confiance que le mo
 - [[Domaine référent]] — voisinage : l'unité de compte pertinente.
 - [[Ratio backlinks-trafic]] — voisinage : la lecture qui donne son sens au volume.
 - [[Empreinte SEO]] — voisinage : les footprints servent à retrouver les sources de liens d'un concurrent.
+- [[Ancre de lien]] — `complète` : l'attribut du lien qui dit à Google de quoi parle la cible.
+- [[Indexation]] — `dépend_de` : un lien porté par une page hors index ne vaut rien.

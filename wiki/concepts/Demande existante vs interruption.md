@@ -6,8 +6,9 @@ topics: [[[Acquisition payante]]]
 cerveaux: [INTENTION, META, NICHE]
 knowledge_domain: ecommerce
 relations: []
+  - {type: complète, target: "[[Retargeting]]"}
 created: 2026-08-08
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [acquisition, intention-de-recherche, selection-produit]
 ---
 
@@ -27,6 +28,8 @@ Deux régimes d'acquisition opposés. En régime de **demande existante**, l'ach
 - Conséquence organisationnelle : c'est cette opposition qui justifie que le vault sépare deux cerveaux d'acquisition — le cerveau INTENTION (Google, demande formulée) et le cerveau META ADS (social, interruption). Ils ne partagent ni la grille de sélection produit, ni la logique de création, ni la lecture des résultats ; seule la mécanique de coupe et d'isolement des gagnants se transpose de l'un à l'autre.
 - **Le persona Google est plus mature que le persona Meta** : il a déjà conscience de sa douleur et de sa problématique. Conséquence pratique — **la veille concurrentielle se filtre par canal**, un concurrent Meta ne sert qu'à l'inspiration de forme (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-02-strategie]] @00:00:43) `asserted`.
 - **Google Ads est un comparateur de prix** : l'internaute compare prix, offre, structure, réassurance et avis avant d'acheter (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-02-strategie]] @00:01:50) `asserted`.
+- ⭐⭐ **Qualifié ne veut pas dire chaud.** Le trafic Google est intentionniste — il cherche activement — mais il reste **froid** : il ne connaît pas la boutique, ignore si elle est fiable, et peut être au tout début de sa réflexion. Les deux notions sont distinctes et le vault les confondait. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:00:55) — `asserted`
+- **Dépendre d'une seule source est un risque en soi**, indépendamment de la rentabilité — vrai pour Google comme pour Meta ou TikTok. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:02:22) — `asserted`
 
 ## Méthodes
 
@@ -48,6 +51,7 @@ Deux régimes d'acquisition opposés. En régime de **demande existante**, l'ach
 ## Sources
 
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:01:02, @00:01:32, @00:06:11 — pose l'opposition Google / social comme thèse centrale et en tire la règle de sélection produit.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:00:55 — qualifié ≠ chaud, et le risque de canal unique.
 
 ## Concepts liés
 
@@ -55,3 +59,4 @@ Deux régimes d'acquisition opposés. En régime de **demande existante**, l'ach
 - [[Effet wow]] — critère symétrique, côté interruption.
 - [[CPC]] — unité d'achat du régime de demande existante (cité dans cette page, aucune relation déclarée).
 - [[Google Ads]] · [[Google Shopping]] — les surfaces où s'achète la demande existante (cités dans cette page, aucune relation déclarée).
+- [[Retargeting]] — `complète` : le geste qui recycle sur l'interruption ce que la captation a payé.

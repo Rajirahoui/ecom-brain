@@ -10,7 +10,7 @@ relations:
   - {type: utilise, target: "[[Taux de conversion]]"}
   - {type: permet, target: "[[Catalogue produit]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, budget, google-ads]
 ---
 
@@ -31,6 +31,7 @@ Elle convertit deux métriques déjà relevées à l'intake (le CPC de la niche,
 - **Le taux de conversion retenu est une hypothèse, pas une mesure**, tant qu'aucun store n'est live. Il doit être écrit explicitement dans le calcul.
 - **Le délai compte autant que le montant** : rien ne s'analyse avant 7 à 10 jours de diffusion, ce qui donne l'ordre de grandeur du budget quotidien.
 - **Un budget trop serré ne se traduit pas d'abord par des pertes mais par une non-diffusion** : un CPC max sous l'enchère du marché et la campagne ne sort pas.
+- ⭐ **L'affiliation déplace le risque avant d'avoir la donnée.** On démarre une collaboration en commission pure et on ne passe au fixe qu'une fois qu'on sait qui rapporte combien — payer en fixe sans historique, « c'est jouer au casino ». Même logique que le coût de test : on n'engage un montant sûr qu'en face d'un rendement mesuré. (source: [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] @00:01:19) — `asserted`
 
 ## Méthodes
 
@@ -45,6 +46,7 @@ Elle convertit deux métriques déjà relevées à l'intake (le CPC de la niche,
 - CPC 0,59 € ÷ CVR 1 % = **59 € pour tester un produit** — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:01:40)
 - Budget 400 € face à vingt produits à 59 € = impossible — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:02:03)
 - Pas d'analyse avant 7 à 10 jours de diffusion — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-17-21-analyser-scaler-deleguer]] @00:00:00)
+- Reciblage : **45 ventes sur un mois pour 12 € de coût d'acquisition** — boutique de l'auteur, un seul mois, **non auditable** — 2026-03 — `asserted` — (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:09:35)
 
 ## Contradictions / points de vue
 
@@ -55,6 +57,8 @@ Elle convertit deux métriques déjà relevées à l'intake (le CPC de la niche,
 - [[wiki/sources/2026-08-26-la-meute-app-google-ads-05-combien-de-produits-mettre]] @00:01:21 — la formule et son déroulé.
 - [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:00:46 — le CPC max sous l'enchère du marché empêche la diffusion.
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-05-amazon-jungle-scout]] @00:03:38 — le plancher de prix dérivé du CPA.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:09:35 — un CAC de reciblage à 12 €, non auditable.
+- [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] @00:01:19 — commission d'abord, fixe une fois la donnée acquise.
 
 ## Concepts liés
 
@@ -63,3 +67,4 @@ Elle convertit deux métriques déjà relevées à l'intake (le CPC de la niche,
 - [[Catalogue produit]] — `permet` : combien de produits entrent en campagne.
 - [[Règle du funnel divisé par deux]] — voisinage : ce qu'on vérifie une fois le test lancé.
 - [[Scaling Google Ads]] — voisinage : ce qui se passe quand un test réussit.
+- [[Micro-influenceur]] — `complète` : l'affiliation comme forme de test à risque déplacé.

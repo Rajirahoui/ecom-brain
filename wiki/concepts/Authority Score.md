@@ -8,8 +8,9 @@ knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Backlink]]"}
   - {type: dépend_de, target: "[[Semrush]]"}
+  - {type: complète, target: "[[Critère anti-vanité]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [seo, autorite, concurrence, semrush]
 ---
 
@@ -28,6 +29,7 @@ Score de 0 à 100 mesurant la confiance accordée à un domaine, principalement 
 - **Trois leviers de construction** cités : les [[Backlink|backlinks]], la publicité Google Ads (qui « booste le SEO » selon la source — affirmation à vérifier, Google déclare l'inverse), et les publications sur les réseaux sociaux.
 - **Un site expert de sa niche est favorisé** face à un généraliste sur un mot-clé de niche, ce qui compense un AS plus faible.
 - **La donnée peut être fausse.** Un site à 4 000 de trafic affiché avec 0 backlink et AS 0 a été jugé « buggy » par la source elle-même, à raison.
+- ⭐⭐ **« Les métriques des outils ne sont pas des indicateurs. »** Aucun outil ne mesure la puissance réelle d'un lien — chacun calcule la sienne. Un score élevé n'est pas une preuve de qualité, et il **fait monter le prix** sur le marché des liens. « La qualité d'un backlink, c'est un tout, ce n'est pas un chiffre qu'on trouverait dans un outil. » (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:01:39) — `asserted`
 
 ## Chiffres
 
@@ -47,6 +49,7 @@ Score de 0 à 100 mesurant la confiance accordée à un domaine, principalement 
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-04-4-les-7-criteres-a-respecter-1-2]] @00:15:15 — le seuil de 10 dans la grille de lecture concurrent.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:13:31 — le cas à 44, verdict d'abandon.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5]] @00:09:42 — la donnée d'outil peut être fausse.
+- [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:01:39 — le score d'outil comme métrique vendue au prix fort.
 
 ## Concepts liés
 
@@ -54,3 +57,4 @@ Score de 0 à 100 mesurant la confiance accordée à un domaine, principalement 
 - [[Semrush]] — relation déclarée `dépend_de` : métrique propriétaire de cet outil.
 - [[Ratio backlinks-trafic]] — voisinage : le score seul ne suffit pas à décider.
 - [[Domaine référent]] — voisinage : la diversité des sources pèse plus que le volume.
+- [[Critère anti-vanité]] — `complète` : même refus, formulé comme règle de mesure.

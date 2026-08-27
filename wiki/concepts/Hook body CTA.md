@@ -9,7 +9,7 @@ relations:
   - {type: utilise, target: "[[Bénéfices fonctionnels vs émotionnels]]"}
   - {type: dépend_de, target: "[[Angle marketing]]"}
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [creas, script, copywriting, meta-ads]
 ---
 
@@ -43,13 +43,18 @@ Structure universelle d'une pub vidéo. Source : [[wiki/sources/2026-07-20-qamar
 ## Transposition hors vidéo
 
 La même architecture porte : une page produit ([[Les gens ne lisent pas]] — promesse/hook en haut, corps émotionnel, offre en bas), un advertorial ([[Advertorial]]), et une annonce Search responsive (titre 30 car. = hook, descriptions 90 car. = body compressé, extension = CTA). Un hook validé en créa Meta est un titre d'annonce à tester tel quel.
+- ⭐ **En reciblage, la créa n'a pas besoin d'être travaillée** — « pas besoin de vidéos ultra travaillées, et surtout avec l'IA on fait des trucs très simples ». Sur TikTok, viser au contraire l'organique et le naturel, orienté tendance. L'audience connaît déjà la marque : c'est la répétition qui travaille, pas la production. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:10:19) — `asserted`
+- **En collaboration créateur, privilégier le format natif de la plateforme**, pas une publicité déguisée. (source: [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]]) — `asserted`
 
 ## Sources
 
 - [[wiki/sources/2026-07-20-qamar-creatives-module]] — structure et règles.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:10:19 — la créa de reciblage, volontairement simple.
+- [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] — le format natif contre la pub déguisée.
 
 ## Concepts liés
 
 - [[Angle marketing]] — un hook est un angle compressé en 3 secondes.
 - [[Les gens ne lisent pas]] — la même hiérarchie appliquée à la page.
 - [[Objections et preuves]] — ce que le body doit prouver.
+- [[Micro-influenceur]] — voisinage : la créa produite par un tiers, dans le format de sa plateforme.

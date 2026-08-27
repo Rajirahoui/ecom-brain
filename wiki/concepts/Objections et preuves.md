@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Persona par l'enquête]]"}
   - {type: complète, target: "[[Stages of awareness]]"}
 created: 2026-07-19
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [creas, copywriting, objections, persona]
 ---
 
@@ -31,6 +31,9 @@ Chaque objection récoltée (forums, avis, Q&A) doit recevoir sa preuve ou son t
 - La démonstration live est la preuve reine : « on a juste à montrer l'efficacité en live du produit et les gens sont tout de suite impressionnés » (034, [18:20]).
 - Cohérence pub → site : « c'est ta pub, et derrière ton site doit confirmer ce que t'as dit dans ta pub » (coaching 031, [1:44:15]).
 - Filtrage halal : une preuve reste factuelle (mesures réelles, démonstrations authentiques) — compatible gate (zéro mensonge), contrairement aux fausses urgences ([[Fausse urgence]]).
+- ⭐⭐ **L'obstacle n°1 est la confiance, pas le prix ni le produit.** « Le prix peut être bon, le produit peut être bon — les gens se demandent : est-ce que je peux leur faire confiance ? » L'objection la plus fréquente est « je dois réfléchir » — la remise à plus tard. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:05:48) — `asserted`
+- ⭐⭐ **Chaque objection connue devient une créa de reciblage.** Les quatre familles, dans l'ordre d'efficacité annoncé : preuve sociale · démonstration produit · traitement d'objection · relance douce. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:05:30) — `asserted`
+- ⭐⭐ **Le nom d'auteur est un signal de confiance, et il doit être un vrai prénom et nom.** « Ne mettez pas un truc du genre l'équipe ou admin, c'est trop impersonnel. » Recoupe le socle E-E-A-T des Quality Rater Guidelines, atteint ici par un chemin indépendant. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:30) — `asserted`
 
 ## Transposition Google
 
@@ -42,9 +45,12 @@ Le même tableau alimente : la FAQ de la page produit (les concurrents la placen
 ## Sources
 
 - [[wiki/sources/2026-07-19-qamar-persona-module]] — tableau et principes.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:05:48 — la confiance comme obstacle n°1, et les quatre familles de créas.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:30 — le nom d'auteur réel.
 
 ## Concepts liés
 
 - [[Persona par l'enquête]] — d'où viennent les objections.
 - [[Reddit]] / [[Avis Amazon comme source persona]] — les gisements.
 - [[Trois piliers CRO]] — la garantie comme dérisquage, côté offre.
+- [[Retargeting]] — voisinage : le canal qui traite les objections après la visite.

@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Backlink]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-27
 tags: [seo, veille, footprint, technique]
 ---
 
@@ -26,6 +26,7 @@ Double usage, tous deux licites : **offensif**, pour découvrir les sites et les
 - **L'erreur la plus répandue** est le copier-coller de CGV, délais de livraison et garanties d'un site à l'autre en ne changeant que le nom et l'e-mail. Une phrase entre guillemets dans Google suffit alors à remonter tout le réseau.
 - **Les formulations standard de dropshipping sont des footprints involontaires** : « livraison standard 7 à 10 jours ouvrables » et ses variantes ressortent chez tous ceux qui les ont recopiées.
 - **Le footprint le plus productif pour trouver des niches** est la phrase qu'Amazon impose à ses affiliés : « ce site participe au programme partenaire ». La rechercher fait remonter des sites d'affiliation nichés, donc des niches déjà validées par quelqu'un.
+- ⭐ **Le rythme d'acquisition des liens est une empreinte à part entière** — plus que leur nombre. Il se lit chez un concurrent aussi bien que chez soi. Une répartition d'ancres trop uniforme (cf. [[Ancre de lien]]) en est une autre. (source: [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:03:13) — `asserted`
 
 ## Méthodes
 
@@ -46,9 +47,11 @@ Double usage, tous deux licites : **offensif**, pour découvrir les sites et les
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo]] @00:12:27 — la technique de recherche par phrase entre guillemets.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo]] @00:14:36 — le footprint du programme partenaire Amazon.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo]] @00:16:04 — l'usage défensif.
+- [[wiki/sources/2026-08-27-la-meute-app-netlinking-03-11-qualite-et-ancres]] @00:03:13 — le rythme et la répartition d'ancres comme traces.
 
 ## Concepts liés
 
 - [[Backlink]] — relation déclarée `permet` : le footprint sert à retrouver les sources de liens à solliciter.
 - [[PBN]] — voisinage, **à ne pas confondre** : analyser des traces est licite, saturer une SERP ne l'est pas.
 - [[Marché vs niche]] — voisinage : les footprints d'affiliation sont une source de découverte de niches.
+- [[Ancre de lien]] — `complète` : la répartition trop régulière est une trace.

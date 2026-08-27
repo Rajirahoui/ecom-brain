@@ -7,6 +7,7 @@ cerveaux: [INTENTION, TECHNIQUE]
 knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Cannibalisation]]"}
+  - {type: permet, target: "[[Indexation]]"}
 created: 2026-08-26
 updated: 2026-08-27
 tags: [ecom, concept, seo, technique]
@@ -25,6 +26,7 @@ C'est le coût **technique** de la cannibalisation, en plus de ses coûts de pos
 - **Deux pages qui visent la même intention consomment deux fois le budget pour un seul résultat.**
 - **L'image utile est celle d'un minuteur** : le robot a un temps donné pour analyser le site.
 - **La conséquence est indirecte mais réelle** : moins de passages sur les pages qui doivent classer, indexation plus lente des nouvelles.
+- ⭐ **Crawl, indexation et position sont trois choses distinctes** — le crawl est le passage du robot, l'indexation l'entrée en bibliothèque, la position le rang. Une demande d'indexation ne demande que la deuxième. Détail dans [[Indexation]]. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:56) — `asserted`
 
 ## Chiffres
 
@@ -47,8 +49,10 @@ C'est le coût **technique** de la cannibalisation, en plus de ses coûts de pos
 ## Sources
 
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:02:00 — troisième effet de la cannibalisation.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:56 — la distinction crawl / indexation / position.
 
 ## Concepts liés
 
 - [[Cannibalisation]] — `dépend_de` : c'est elle qui gaspille le budget.
 - [[Maillage interne]] — voisinage : ce qui oriente le robot vers les bonnes pages.
+- [[Indexation]] — `permet` : le crawl est la condition, l'indexation le résultat qui n'est jamais garanti.

@@ -50,7 +50,7 @@ Autres sources : `raw/transcripts/2026-08-14-la-meute-15-16-marketing-d-influenc
 
 ### Contenu et mesure
 
-- **[L9]** `asserted` — **Le contenu à privilégier est celui qui ressemble au format natif de la plateforme**, pas une publicité déguisée. → concepts: [[Ad creative]]
+- **[L9]** `asserted` — **Le contenu à privilégier est celui qui ressemble au format natif de la plateforme**, pas une publicité déguisée. → concepts: [[Hook body CTA|Ad creative]]
 - **[L10]** `asserted` — **L'A/B testing s'applique aussi aux collaborations** : tester des formats et des créateurs plutôt que de conclure sur un seul essai. → concepts: [[AB test]]
 - **[L7]** `asserted` — **GoAffPro** est l'application citée pour gérer l'affiliation et le suivi des commissions. → concepts: —
 

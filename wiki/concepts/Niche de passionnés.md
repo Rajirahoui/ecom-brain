@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: complète, target: "[[Niche émotionnelle]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [niche, persona, passion, validation]
 ---
 
@@ -27,6 +27,7 @@ Trois propriétés en découlent : ces acheteurs arbitrent moins sur le prix, ra
 - **Les communautés sont adressables.** Un passionné appartient à des forums et des groupes, donc la niche est à la fois trouvable et étudiable — c'est là que se récoltent persona, vocabulaire et angles.
 - **Contrepartie : ces niches sont disputées.** Le marché des animaux est décrit comme saturé **parce que** les propriétaires sont passionnés. Ce qui rend la niche désirable la rend concurrentielle.
 - **Familles citées** : pêche, animaux, jardinage, sport, chasse — « la personne appartient à une secte, elle est investie à 100 % » et accepte des prix élevés sur des produits objectivement non nécessaires (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel]] @00:07:04) `asserted`.
+- **L'audience d'un créateur niché est la forme la plus dense de la niche de passionnés** : moins sollicitée, plus qualifiée, et la relation à l'audience y est plus forte — « aspect famille ». C'est ce qui rend le retour sur investissement atteignable là où un gros compte ne le permet pas. (source: [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] @00:00:39) — `asserted`
 
 ## Contradictions / points de vue
 
@@ -37,6 +38,7 @@ Trois propriétés en découlent : ces acheteurs arbitrent moins sur le prix, ra
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-08-8-methode-de-recherche-2]] @00:03:20 — énoncé du critère, avec pêche et couture.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5]] @00:04:29 — priorité de ciblage sur les filtres, et le cas puériculture.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-09-9-methode-de-recherche-3]] @00:09:41 — la contrepartie : passion égale saturation.
+- [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] @00:00:39 — pourquoi les micro-audiences convertissent.
 
 ## Concepts liés
 
@@ -44,3 +46,4 @@ Trois propriétés en découlent : ces acheteurs arbitrent moins sur le prix, ra
 - [[Reddit]] — voisinage : c'est là que ces communautés se lisent.
 - [[Panier moyen]] — voisinage : la passion soutient un prix plus élevé.
 - [[Ratio backlinks-trafic]] — voisinage : ces niches étant disputées, l'analyse concurrentielle y est décisive.
+- [[Micro-influenceur]] — voisinage : le canal qui atteint ces audiences.

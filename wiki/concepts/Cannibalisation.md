@@ -36,6 +36,7 @@ C'est une contrainte **d'architecture**, à poser au blueprint : elle se corrige
 - ⭐ **Deux pages peuvent viser le même sujet sans se cannibaliser** si leurs intentions sont réellement distinctes — collection contre comparatif, transactionnel contre informationnel (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:03:03) `asserted`.
 - **Une SERP mixte complique l'arbitrage** : quand les résultats mélangent collections et articles, c'est au marchand de trancher selon son catalogue — s'il ne vend pas le produit, il fait l'article (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:03:49) `asserted`.
 - **Les slugs trop proches y participent** : Google utilise un **crawl prédictif** qui se base sur la construction des URL pour anticiper leur contenu. Deux slugs quasi identiques brouillent ce signal (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:03:23) `asserted`.
+- **Le blog sert à capter les requêtes que les pages produit et collection ne peuvent pas viser** sans se cannibaliser entre elles. C'est sa justification structurelle, indépendamment du volume. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]]) — `asserted`
 
 ## Méthodes
 
@@ -52,6 +53,7 @@ C'est une contrainte **d'architecture**, à poser au blueprint : elle se corrige
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:00:46 — une page, un mot-clé principal, qui est le H1.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche]] @00:04:28 — le cas du mot-clé principal réservé à la page d'accueil.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:22:50 — l'interdiction de changer une URL indexée.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] — le blog comme exutoire des requêtes non commerciales.
 
 ## Concepts liés
 

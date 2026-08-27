@@ -8,6 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: complète, target: "[[Backlink]]"}
   - {type: permet, target: "[[Authority Score]]"}
+  - {type: complète, target: "[[Ancre de lien]]"}
 created: 2026-08-14
 updated: 2026-08-27
 tags: [seo, on-site, architecture, liens]
@@ -30,6 +31,8 @@ C'est le levier on-site le plus direct, parce qu'il ne dépend de personne d'aut
 - **On-site et off-site en une phrase** : « le on-site, c'est ce que tu dis de toi ; le off-site, c'est ce que les autres disent de toi. »
 - **Chaque collection lie les autres de son axe** puis renvoie au niveau supérieur (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-17-preparer-son-mega-menu]] @00:03:28) `asserted`.
 - **La bascule article → fiche produit** passe par une phrase de transition et un CTA, pas par un lien nu (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-15-strategie-semantique-2]] @00:02:25) `asserted`.
+- **Le lien d'un article vers sa fiche produit a un double rôle** : répondre à la question du client — se poser en solution — et transmettre de la puissance à la page qui vend. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:29) — `asserted`
+- **Deux liens répétés vers la même cible dans un même article sont un défaut** — relevé tel quel lors d'une lecture de concurrent. L'ancre doit être descriptive, courte et cohérente avec la destination (cf. [[Ancre de lien]]). (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:03:40) — `asserted`
 
 ## Méthodes
 
@@ -68,6 +71,7 @@ Trois précisions qui changent l'application :
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-17-17-mega-menu-obligatoire]] @00:02:44 — le méga menu comme dispositif de maillage.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-17-17-mega-menu-obligatoire]] @00:16:03 — le coût d'une ancre générique.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:21:59 — la formule on-site / off-site.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:29 — le double rôle du lien article → produit.
 
 ## Concepts liés
 
@@ -75,3 +79,4 @@ Trois précisions qui changent l'application :
 - [[Authority Score]] — relation déclarée `permet` : le maillage répartit à l'intérieur du site l'autorité acquise à l'extérieur.
 - [[Méga menu]] — voisinage : le principal réseau de liens internes.
 - [[Intention de recherche]] — voisinage : c'est le maillage qui convertit le trafic informationnel en trafic transactionnel.
+- [[Ancre de lien]] — `complète` : le seul terrain où l'on contrôle entièrement ses ancres.

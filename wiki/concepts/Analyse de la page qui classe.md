@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Veille concurrentielle]]"}
   - {type: utilise, target: "[[Authority Score]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, seo, veille, serp]
 ---
 
@@ -29,6 +29,8 @@ Un géant peut occuper la première position avec une page qui ne compte pour ri
 - **La part brandée s'isole en excluant le nom de marque** du filtre : le trafic qu'un concurrent tire de son propre nom n'est pas gagnable.
 - **Pas de backlinks sur la page = page non défendue**, donc attaquable.
 - **La SERP bouge d'une session à l'autre** — la position mémorisée par un outil n'est pas la position actuelle.
+- ⚠️ **Une position ne s'explique jamais par un seul facteur** — ancienneté du domaine, santé de la page, fraîcheur, maillage interne : « le problème peut venir de beaucoup de choses ». Mise en garde explicite contre l'imitation d'un seul concurrent. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:51) — `asserted`
+- **Ce qui se lit en direct sur une page qui classe** : présence ou absence d'image d'en-tête, prénom d'auteur réel, fil d'ariane rangé dans une catégorie, et les liens internes répétés. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:03:40) — `asserted`
 
 ## Méthodes
 
@@ -37,6 +39,7 @@ Un géant peut occuper la première position avec une page qui ne compte pour ri
 3. Relever : date de création, courbe de mots-clés et de top 3, backlinks de la page.
 4. Filtrer les mots-clés en **excluant le nom de marque** → part non brandée.
 5. Comparer le trafic de la page au trafic total du domaine → poids relatif.
+- **Avant de rédiger, lire les trois premiers résultats de la SERP** sur le mot-clé visé : c'est ce qui dit ce que Google récompense sur cette requête précise. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:00) — `asserted`
 
 ## Chiffres
 
@@ -52,6 +55,7 @@ Un géant peut occuper la première position avec une page qui ne compte pour ri
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-13-analyser-sa-concurrence]] @00:00:48 — les cinq critères déroulés sur Ikea.
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-05-niches-a-eviter]] @00:01:43 — autorité + contenu optimisé contre autorité seule.
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-10-methode-amazon]] @00:00:53 — les pages faibles d'Amazon.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:00 — lire le top 3 avant de rédiger, et ce qu'on y lit.
 
 ## Concepts liés
 

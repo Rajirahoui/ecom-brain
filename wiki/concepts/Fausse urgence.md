@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: contredit, target: "[[Taux de conversion]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [conformite, halal, gate, cro, refuse]
 ---
 
@@ -36,6 +36,7 @@ Tout dispositif qui presse l'acheteur en lui présentant comme limité ce qui ne
 - **La même source déconseille pourtant la promotion agressive en France**, sur la foi d'un fil Reddit où les acheteurs l'assimilent à une arnaque (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-08-8-methode-de-recherche-2]] @00:11:43) `asserted`. Le conseil est bon ; la pratique du site ne le suit pas.
 - **Précédent dans le wiki** : le guide RayEcom recommandait déjà FOMO systématique et prix barré en statique, refusés à l'ingestion du 2026-08-12 (voir [[wiki/sources/2026-08-12-guide-rayecom-free-debutant]]). Deux sources indépendantes, même recommandation, même refus.
 - ⭐ **Argument technique qui double l'argument de licéité** : une promotion permanente est **neutralisée par Google** — prix barré en place toute l'année, « Google le comprend » et ne l'affiche pas en Shopping ; la promo non justifiée est pénalisée (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-12-ab-test-shopping]] @00:02:54) `asserted`. Le prix barré permanent n'est donc pas seulement interdit par le gate, il est inopérant.
+- ⚠️ **Le module Retargeting propose la mécanique, et pose lui-même sa réserve** : « bonus limité, réduction temporaire, deadline — ça déclenche la décision. **Bien sûr, toujours sans mentir.** » Le gate est plus précis que cette réserve : l'urgence n'est licite que **datée, réelle et tenue**. Une réduction temporaire qui se renouvelle est une promotion permanente — interdite, et par ailleurs neutralisée par Google (décision du 2026-08-27). Utilisable : le format de créa. Jamais : un compte à rebours fabriqué. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:08:22) — `asserted`
 
 ## Sources
 
@@ -43,6 +44,7 @@ Tout dispositif qui presse l'acheteur en lui présentant comme limité ce qui ne
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche]] — couche visuelle : même site, autre date, autre prétexte de remise.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-08-8-methode-de-recherche-2]] @00:11:43 — la promotion agressive perçue comme arnaque en France.
 - [[wiki/sources/2026-08-12-guide-rayecom-free-debutant]] — précédent de refus sur les mêmes dispositifs.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:08:22 — la mécanique proposée et sa réserve d'origine.
 
 ## Concepts liés
 

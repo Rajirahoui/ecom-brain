@@ -8,8 +8,9 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Veille concurrentielle]]"}
   - {type: complète, target: "[[Google Ads retargeting de marque]]"}
+  - {type: complète, target: "[[Critère anti-vanité]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, google-ads, veille]
 ---
 
@@ -65,3 +66,4 @@ La question opérationnelle qu'il sert : *ce concurrent gagne-t-il de l'argent s
 - [[Veille concurrentielle]] — `permet` : c'est la lecture qui rend la veille conclusive.
 - [[Campagne Shopping]] — voisinage : le type de campagne qui compte en e-commerce.
 - [[ROAS]] — voisinage : la durée de diffusion est un proxy de rentabilité, pas une mesure.
+- [[Critère anti-vanité]] — `complète` : un compteur brut ne prouve rien ; ce qui compte est la récurrence et la durée de vie.

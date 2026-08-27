@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Volume de recherche]]"}
   - {type: permet, target: "[[Intention de recherche]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-08-27
 tags: [seo, mots-cles, architecture, conversion]
 ---
 
@@ -28,6 +28,7 @@ Classement des mots-clés par longueur et par précision, qui commande **l'archi
 - **Une page = un mot-clé principal**, qui est le H1, entouré de secondaires. Deux pages sur des mots-clés quasi identiques produisent une [[Cannibalisation]].
 - **La courte traîne ne se vise qu'après domination**, éventuellement à trois ans. Avant, c'est du temps et de l'argent perdus.
 - **Un site positionné sur 4 000 mots-clés n'a pas 4 000 pages** : un seul mot-clé cible génère des dizaines de variantes positionnées.
+- **L'article de blog est le format de la traîne** : il vise ce que ni la fiche produit ni la collection ne peuvent revendiquer sans cannibaliser la tête. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]]) — `asserted`
 
 ## Méthodes
 
@@ -54,6 +55,7 @@ Classement des mots-clés par longueur et par précision, qui commande **l'archi
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:04:14 à @00:06:11 — les trois familles et leurs seuils.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:14:34 — la séquence temporelle : longue traîne d'abord, collection ensuite.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:14:41 — un mot-clé cible génère des dizaines de variantes positionnées.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] — l'article comme véhicule de la traîne.
 
 ## Concepts liés
 

@@ -9,8 +9,9 @@ relations:
   - {type: complète, target: "[[Demande existante vs interruption]]"}
   - {type: utilise, target: "[[Longue traîne]]"}
   - {type: utilise, target: "[[Maillage interne]]"}
+  - {type: complète, target: "[[Lead magnet]]"}
 created: 2026-07-20
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [seo, canaux-adjacents, long-terme, revente]
 ---
 
@@ -32,6 +33,7 @@ Source : [[wiki/sources/2026-07-20-qamar-canaux-adjacents|module SEO de Qamar]] 
 **L'argument financier n° 1 : la revente.** Un site organique se revend à un multiple **d'environ x22 le bénéfice mensuel** (cas cité : 2 000-2 500 EUR/mois revendu 55 000 EUR). « Tu ne pourras jamais faire ça avec du Facebook » [10:43]. `asserted`, non vérifiable.
 
 Autres repères : trafic SEO = chaud/transactionnel · position 1 = 30-50 % des clics · maintenance une fois positionné = quelques heures/mois · répartition de l'effort 50 % SEO / 50 % branding-conversion.
+- ⭐⭐ **Le trafic n'est pas une audience.** « Avoir une audience, c'est toujours mieux qu'avoir du trafic. » Le SEO produit des visites ; ce qui se capitalise vraiment, c'est ce qu'on en retient — une adresse permet de recontacter, une visite ne laisse rien. Cf. [[Lead magnet]]. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:25) — `asserted`
 
 ## Repères techniques convergents avec La Meute
 
@@ -51,9 +53,11 @@ Nuance off-site utile : « avant, ranker sans backlinks était impossible ; aujo
 ## Sources
 
 - [[wiki/sources/2026-07-20-qamar-canaux-adjacents]] — doctrine, repères, réserves.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:25 — le trafic, l'audience, et ce qui les sépare.
 
 ## Concepts liés
 
 - [[Demande existante vs interruption]] — relation déclarée `complète` : la place du SEO dépend du régime du produit.
 - [[Longue traîne]] / [[Mot-clé de collection]] / [[Maillage interne]] / [[Méga menu]] — la mécanique détaillée, déjà au wiki.
 - [[Backlink]] — la réserve off-site.
+- [[Lead magnet]] — `complète` : le mécanisme qui encaisse l'actif produit par le SEO.

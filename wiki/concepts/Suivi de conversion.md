@@ -7,8 +7,9 @@ cerveaux: [INTENTION, META, TECHNIQUE]
 knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Stratégie d'enchère]]"}
+  - {type: permet, target: "[[Retargeting]]"}
 created: 2026-08-08
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [google-ads, tracking, rgpd, shopify]
 ---
 
@@ -35,6 +36,9 @@ La vidéo n'aborde à aucun moment le consentement. Pour une boutique qui vend e
 > - **Licite** : mesurer ses propres ventes, avec le consentement de l'internaute, pour piloter des enchères et savoir ce qui vend réellement.
 > - **Interdit** : déclencher des conversions qui ne correspondent à aucune vente, ou utiliser les données récoltées pour afficher au client une rareté, une urgence ou un chiffre de popularité qui n'existe pas. La mesure sert à décider, jamais à fabriquer de la preuve.
 - **Une balise mal installée fait remonter de mauvaises informations, donc Google Ads s'optimise mal** — étape présentée comme primordiale (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-09-10-configuration]] @00:00:00) `asserted`. Rien ne casse visiblement : c'est toute la mesure post-lancement qui devient fausse.
+- ⚠️ **Le tracking TikTok est jugé moins fiable que celui de Meta**, sur une même période et une même audience. L'auteur le formule comme une **théorie** et admet que le problème peut venir de sa propre configuration. Sa parade : juger la rentabilité **globale** plutôt que plateforme par plateforme. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:12:09) — `asserted`
+- **Hypothèse d'attribution, non mesurée** : TikTok serait en haut du funnel, la conversion se produisant ensuite via Meta ou en organique quand la personne retape le nom de la marque. Donnée comme hypothèse. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:13:15) — `asserted`
+- 📌 **Le vault n'a aucune procédure de pixel Meta ou TikTok.** La balise Google et le Consent Mode sont couverts ; l'installation des pixels sociaux n'est écrite nulle part, alors qu'une audience de reciblage n'existe pas sans eux.
 
 ## Méthodes
 
@@ -60,6 +64,7 @@ La vidéo n'aborde à aucun moment le consentement. Pour une boutique qui vend e
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:46:07 — attribution fractionnaire des conversions entre produits.
 
 > Les horodatages absents de la liste de claims de la page source sont lus directement dans le transcript brut de la même vidéo. Ils portent le label `asserted` — affirmation de l'auteur, sans mesure publiée. Aucun label n'a été relevé.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:12:09 — fiabilité comparée des trackings, et le jugement en global.
 
 ## Concepts liés
 
@@ -67,3 +72,4 @@ La vidéo n'aborde à aucun moment le consentement. Pour une boutique qui vend e
 - [[ROAS]] — voisinage opérationnel, aucune relation déclarée : la valeur de conversion remontée par le pixel est le numérateur du ROAS.
 - [[Simprosys]] — voisinage opérationnel, aucune relation déclarée : application citée pour poser et maintenir le suivi.
 - [[Shopify]] et [[Google Ads]] — les deux extrémités de la liaison que le pixel établit.
+- [[Retargeting]] — `permet` : sans pixel posé, pas d'audience à recibler.

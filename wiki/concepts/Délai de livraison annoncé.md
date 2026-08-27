@@ -6,6 +6,7 @@ topics: [[[Conformité marchande]]]
 cerveaux: [MERE, TECHNIQUE, NICHE]
 knowledge_domain: ecommerce
 relations: []
+  - {type: complète, target: "[[Bai Salam]]"}
 created: 2026-08-08
 updated: 2026-08-27
 tags: [livraison, merchant-center, conformite, halal]
@@ -27,6 +28,7 @@ Durée que la boutique affiche publiquement entre la validation de la commande e
 - **Conséquence amont : le délai annonçable se décide au sourcing, pas à la rédaction de la fiche produit.** On ne peut afficher que le délai réel constaté chez le fournisseur ; si ce délai n'est pas mesuré ou n'est pas tenable, le produit n'est pas publiable, quel que soit le reste. C'est une contrainte de sélection produit (cerveau NICHE), pas une contrainte de copy.
 - **Rappel de conflit d'intérêt** : les valeurs ci-dessous sont un exemple de saisie filmé à l'écran par un auteur qui vend un accompagnement e-commerce. Ce sont des ordres de grandeur d'illustration, jamais une exigence chiffrée publiée par Google ni une mesure. Les seuls chiffres légitimes sur un store sont ceux mesurés sur son propre fournisseur.
 - ⚠️ **Nouvel An chinois** : chaque partenaire — usine, agent, transitaire — a **son propre calendrier de congés**, à relever un par un et en amont. Sur cette période, un délai standard devient intenable : soit le délai affiché change **avant**, soit on cesse de vendre les références concernées (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-13-17-nouvel-an-chinois]] @00:01:30) `asserted`.
+- ⭐ **Le délai ne suffit pas : il faut dire aussi que le stock n'est pas là.** Une mention de transparence de type Salam existe, prête à adapter — « les produits proposés ne sont pas nécessairement disponibles en stock dans l'immédiat, mais nous nous engageons à les fournir et à les livrer dans les délais prévus ». Elle ne porte ni le pays d'expédition ni le délai décomposé : à combiner, pas à recopier. Cf. [[Bai Salam]]. (source: [[wiki/sources/2026-08-27-la-meute-app-fiqh-ethique-et-transparence-salam]] @00:10:48) — `asserted`
 
 ## Méthodes
 
@@ -70,6 +72,7 @@ Aucune contradiction dans les sources disponibles. Une convergence, en revanche,
 - **Droit de la consommation FR/EU** (non chiffré par la source) : contrainte légale — l'information sur les délais de livraison est due avant la commande.
 
 Trois autorités sans rapport entre elles imposent la même écriture. Là où le reste du système arbitre entre conversion et conformité, ici l'arbitrage n'existe pas.
+- **Où s'affiche la mention de stock : non tranché par la source.** Elle dit « informer le client » sans choisir entre page produit, page livraison, checkout ou CGV. Le gate impose déjà page livraison + page produit pour le délai ; l'alignement se décide au build. (source: [[wiki/sources/2026-08-27-la-meute-app-fiqh-ethique-et-transparence-salam]] @00:08:01)
 
 ## Sources
 
@@ -80,9 +83,11 @@ Trois autorités sans rapport entre elles imposent la même écriture. Là où l
 
 > Les horodatages @00:21:21, @00:21:54 et @00:23:07 ne sont pas indexés comme claims autonomes dans la page source : ils encadrent la claim @00:22:31 et en portent donc le label, `asserted`. Aucun label n'a été relevé.
 - [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-17-21-logistique-et-transport]] @00:01:14 — les délais par implantation, et le plafond de 10 jours.
+- [[wiki/sources/2026-08-27-la-meute-app-fiqh-ethique-et-transparence-salam]] @00:10:48 — la formulation de transparence Salam et son appui institutionnel.
 
 ## Concepts liés
 
 - [[Google Merchant Center]] — la plateforme qui exige l'identité et la décomposition ; c'est à son étape de configuration que le délai se déclare.
 - [[Rétractation 14 jours]] — l'autre exigence de conformité déclarée au même endroit du Merchant Center, avec la même règle d'identité site ↔ déclaration.
 - [[Shopify]] — support des pages où le délai est publié (politique de livraison, bloc livraison des pages produit).
+- [[Bai Salam]] — `complète` : la mention dit que le stock n'est pas là, le délai décomposé dit quand il arrive.

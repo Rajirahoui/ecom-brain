@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: complète, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [marketing, angle, positionnement, copywriting]
 ---
 
@@ -28,6 +28,7 @@ C'est le champ `angle` du BRIEF NICHE, et le concept qui redéfinit ce que « sa
 - **Hériter d'un angle testé, c'est hériter du budget de test.** Un concurrent à l'échelle 100 a déjà payé pour savoir comment parler à cette audience ; l'entrant à l'échelle 1 peut lire le résultat.
 - **La position à viser est l'angle sous-exploité, pas le meilleur angle** : celui qui fonctionne *et* que personne ne pousse (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-01-importance]] @00:03:08) `asserted`.
 - **Le client achète un résultat, pas l'objet** : vendre les matériaux d'un sac plutôt que le temps gagné à l'aéroport est l'erreur type (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel]] @00:01:29) `asserted`.
+- **Le storytelling est le format le plus simple pour capter l'attention** — la même information passée en histoire est mieux retenue qu'énoncée. Donné dans le contexte des créas de reciblage, où l'audience connaît déjà l'offre. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:08:02) — `asserted`
 
 ## Méthodes
 
@@ -56,6 +57,7 @@ La formation Qamar, corpus Meta indépendant, énonce la même loi : « il n'y a
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-03-3-les-niches-a-eviter]] @00:18:10 — la liste des déclencheurs émotionnels.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5]] @00:13:59 — les ad copies comme angles pré-testés.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-08-8-methode-de-recherche-2]] @00:12:50 — Reddit produit angle, persona et vocabulaire d'un seul mouvement.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:08:02 — le storytelling comme format d'attention.
 
 ## Concepts liés
 

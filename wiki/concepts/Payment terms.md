@@ -7,6 +7,7 @@ knowledge_domain: ecommerce
 cerveaux: [NICHE, MERE]
 relations:
   - {type: permet, target: "[[Contrôle qualité tiers]]"}
+  - {type: complète, target: "[[Prestataire et sous-traitance]]"}
 created: 2026-08-27
 updated: 2026-08-27
 tags: [ecom, concept, sourcing, paiement, tresorerie, stock]
@@ -27,6 +28,8 @@ C'est le levier de trésorerie le plus lourd du passage en stock — et il ne s'
 - **Le solde impayé est un levier, pas seulement un délai** — il est ce qui rend opposable le [[Contrôle qualité tiers]] et les clauses de la PO. Payer 100 % d'avance rend le contrat déclaratif.
 - **Les arrhes (`arbun`) sont un mécanisme distinct** : une somme versée d'avance que le prestataire conserve si le contrat est annulé. Licites sous conditions — délai fixé, hors vente de type Salam.
 - **Ce que l'ouverture ne couvre pas** : l'échéance négociée se tient à la date convenue. Le retard délibéré n'en fait pas partie.
+- ⭐⭐ **Un service différé se paie licitement à crédit, contrairement à la marchandise.** L'analogie avec [[Bai Salam]] ne tient pas sur une prestation qui s'exécute dans la durée : service différé et paiement échelonné coexistent, à condition que le prestataire soit identifié. Couvre les transitaires, sociétés de contrôle qualité et agences. (source: [[wiki/sources/2026-08-27-la-meute-app-fiqh-ijara-louage-et-location]] @00:02:05) — `asserted`
+- **L'acquittement des droits borne l'escalier par le haut** : les salaires se paient à échéance et les dettes se remboursent dès qu'on en a la possibilité. Le non-remboursement d'une promesse est qualifié durement — « commence à avoir les caractéristiques d'un hypocrite » (Bukhari et Muslim). (source: [[wiki/sources/2026-08-27-la-meute-app-fiqh-zakat-du-commercant]] @00:07:42) — `cited`
 
 ## Méthodes
 
@@ -60,9 +63,14 @@ C'est le levier de trésorerie le plus lourd du passage en stock — et il ne s'
 - [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-06-11-commander-et-securiser]] @00:07:41 — la chaîne PI → PO → CI.
 - [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-13-16-conformite-inspection-et-ia]] @00:02:21 — le solde impayé comme levier.
 - [[wiki/sources/2026-08-27-la-meute-app-fiqh-ijara-louage-et-location]] @00:12:10 — les arrhes (`arbun`) et leurs conditions.
+- [[wiki/sources/2026-08-27-la-meute-app-fiqh-ijara-louage-et-location]] @00:02:05 — le régime du service différé, distinct de celui de la marchandise.
+- [[wiki/sources/2026-08-27-la-meute-app-fiqh-zakat-du-commercant]] @00:07:42 — gravité du non-remboursement, obligation de payer dès que possible.
+- [[wiki/sources/2026-08-27-la-meute-app-fiqh-ethique-et-transparence-salam]] @00:16:00 — salaires payés à échéance.
 
 ## Concepts liés
 
 - [[Contrôle qualité tiers]] — `permet` : c'est le solde non versé qui rend le contrôle opposable.
 - [[Négociation fournisseur]] — voisinage : l'escalier est ce que la négociation obtient.
 - [[Zakat commerciale]] — voisinage : une dette fournisseur se soustrait de l'assiette.
+- [[Prestataire et sous-traitance]] — `complète` : le crédit de service et les arrhes y ont leur régime propre.
+- [[Bai Salam]] — voisinage : le paiement intégral vaut côté vente, pas côté achat fournisseur.

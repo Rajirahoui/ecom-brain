@@ -9,6 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Validation de niche]]"}
   - {type: permet, target: "[[Angle marketing]]"}
   - {type: utilise, target: "[[Nature des campagnes Google]]"}
+  - {type: complète, target: "[[Critère anti-vanité]]"}
 created: 2026-08-26
 updated: 2026-08-27
 tags: [ecom, concept, veille, concurrence]
@@ -30,6 +31,7 @@ Sa règle centrale : **la veille se filtre par canal**. Un concurrent trouvé su
 - **Une offre qui échoue face à des concurrents alignés n'est pas un hasard** : eux ont testé avant. La réponse est d'augmenter la plus-value, pas de casser le prix.
 - **Le site de marché resserré est le concurrent à ne pas sous-estimer** — il est sur votre thématique, contrairement au généraliste.
 - **On ouvre tous les sites, pas les trois premiers.** La veille est un inventaire, pas un sondage.
+- ⭐ **Un compte se juge sur ses relevés récents, pas sur son historique** — moyenne des vues des dernières publications, pic isolé écarté. Généralisé dans [[Critère anti-vanité]] : c'est la même lecture que pour un compteur d'annonces ou une courbe Trends. (source: [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] @00:00:22) — `asserted`
 
 ## Méthodes
 
@@ -68,6 +70,7 @@ Ce qu'on note par concurrent : URL, visites mensuelles, **marché principal en p
 - [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-06-choisir-5-niches]] @00:00:51 — colonnes du classeur.
 - [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-07-etude-de-cas]] @00:02:49 — teardown complet au centre de transparence.
 - [[wiki/sources/2026-08-26-la-meute-app-google-ads-07-recherche-de-niche]] @00:00:44 — filtre par apps Shopify.
+- [[wiki/sources/2026-08-27-la-meute-app-marketing-influence-strategie-et-criteres]] @00:00:22 — juger un compte sur ses vues récentes.
 
 ## Concepts liés
 
@@ -76,3 +79,4 @@ Ce qu'on note par concurrent : URL, visites mensuelles, **marché principal en p
 - [[Angle marketing]] — `permet` : la veille produit l'angle sous-exploité.
 - [[Site de niche]] — voisinage : la typologie qui dit quel concurrent est dangereux.
 - [[Swipe copy]] — voisinage : ce qu'on ramène des annonces concurrentes.
+- [[Critère anti-vanité]] — `complète` : la règle de lecture commune à tous les compteurs.

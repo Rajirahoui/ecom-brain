@@ -9,7 +9,7 @@ relations:
   - {type: utilise, target: "[[Maillage interne]]"}
   - {type: permet, target: "[[SEO canal de capitalisation]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, seo, contenu]
 ---
 
@@ -29,6 +29,7 @@ L'unité de planification est le **cluster** : une catégorie de sujets sur laqu
 - **La bascule article → produit se fait par une phrase et un CTA**, pas par un lien nu.
 - **Un site mono-produit devient viable en SEO** grâce à ce mécanisme.
 - **La cannibalisation est le risque miroir** : deux articles qui visent la même intention se concurrencent au lieu de s'additionner.
+- ⭐ **Un article couvre une étape du parcours, pas un mot-clé isolé** — il sert à faire avancer le lecteur d'une étape à la suivante. Un cocon qui ne couvre qu'une intention laisse des étapes sans réponse. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:34) — `asserted`
 
 ## Méthodes
 
@@ -37,6 +38,7 @@ L'unité de planification est le **cluster** : une catégorie de sujets sur laqu
 3. Vérifier au préalable qu'ils ne partagent pas la même SERP (test `1or2pages.com`).
 4. Relier les articles à la **page mère** avec une phrase de bascule et un CTA.
 5. Faire correspondre les clusters aux **collections** du méga-menu quand c'est possible.
+- **Inventaire de couverture avant rédaction** : sélectionner les pages du top 3, les coller dans un assistant, demander un plan en parties et sous-parties couvrant tout ce qu'elles disent. Objectif annoncé par la source : **ne rien omettre**. ⚠️ À utiliser comme inventaire, **jamais comme plan de rédaction final** — voir Contradictions. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:51) — `asserted`
 
 ## Chiffres
 
@@ -45,12 +47,14 @@ L'unité de planification est le **cluster** : une catégorie de sujets sur laqu
 ## Contradictions / points de vue
 
 - **« Des milliers de mots-clés au lieu d'une dizaine » est une promesse, pas une mesure** — aucun cas chiffré n'accompagne l'annonce (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-14-strategie-semantique-1]] @00:02:08) `asserted`.
+- ⚠️ **La méthode « coller le top 3 dans un assistant » produit, par construction, un contenu sans gain d'information** : le plan obtenu ne contient que ce que les concurrents disent déjà. Le socle Google ingéré le 2026-08-24 (Quality Rater Guidelines, fuite Content Warehouse) valorise l'inverse — l'apport propre. Les deux claims sont gardées : l'inventaire de couverture est utile, le plan final ne peut pas en sortir tel quel.
 
 ## Sources
 
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-14-strategie-semantique-1]] @00:00:24 — définition et exemple déroulé.
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-15-strategie-semantique-2]] @00:00:00 — le cluster, la page mère, la bascule.
 - [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-17-preparer-son-mega-menu]] @00:03:08 — les axes de collections se renforcent entre eux.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:51 — la méthode d'inventaire par le top 3.
 
 ## Concepts liés
 

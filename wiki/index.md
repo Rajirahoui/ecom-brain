@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -272,6 +272,15 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Critère anti-vanité|Critère anti-vanité]] — on juge sur la moyenne des relevés récents, jamais sur un pic isolé ni un cumul historique. Même règle que le creux Trends, le compteur d'annonces et le score d'outil.
+- [[wiki/concepts/Retargeting|Retargeting]] — 97-99 % des clics payés ne convertissent pas ; le trafic Google se recible sur Meta/TikTok à CPM bas. Qualifié ≠ chaud, 7 à 15 points de contact.
+- [[wiki/concepts/Lead magnet|Lead magnet]] — « avoir une audience, c'est toujours mieux qu'avoir du trafic » ; la capture d'email transforme les visites d'articles en liste. Ce que le SEO doit devenir.
+- [[wiki/concepts/Micro-influenceur|Micro-influenceur]] — commencer par les petits, sélectionner sur les vues récentes, démarrer en commission pure ; collaborations placées après le 5 du mois.
+- [[wiki/concepts/Zakat commerciale|Zakat commerciale]] — assiette = stock **au prix de vente** + liquidités + créances récupérables − dettes ; nisab 85 g d'or ou 595 g d'argent ; en société, jamais au prorata des parts.
+- [[wiki/concepts/Bai Salam|Bai Salam]] — le vendeur s'endette, l'acheteur paie d'avance ; le manque de transparence est structurel et se comble par une **mention à publier**, pas par une refonte du modèle.
+- [[wiki/concepts/Prestataire et sous-traitance|Prestataire et sous-traitance]] — règle de compétence, sous-traitance permise par défaut sauf clause ou style propre, donneur d'ordre seul responsable ; un service différé se paie licitement à crédit.
+- [[wiki/concepts/Indexation|Indexation]] — crawl ≠ indexation ≠ position ; demande manuelle à chaque publication, et un lien porté par une page hors index ne vaut rien.
+- [[wiki/concepts/Ancre de lien|Ancre de lien]] — descriptive, courte, cohérente avec la destination ; trois familles à répartir, une uniformité trop nette est une empreinte.
 - [[wiki/concepts/Fuite de conversion|Fuite de conversion]] — « mieux vaut être sûr qu'il n'y a aucun trou dans la raquette plutôt que d'améliorer cette raquette » ; le biais est d'attention, et aucune boutique n'en est exempte.
 - [[wiki/concepts/Position moyenne|Position moyenne]] — ne veut rien dire au niveau site ni page, seulement au mot-clé ; ignore les encarts ; la SERP bouge toute seule. Filtre > 9,9 pour la file page 2 → page 1.
 - [[wiki/concepts/Balise title|Balise title]] — critère de positionnement direct, contrairement à la meta description qui n'agit que sur le clic ; Google tronque **en pixels**.

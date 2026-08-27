@@ -7,8 +7,9 @@ knowledge_domain: ecommerce
 cerveaux: [META]
 relations:
   - {type: complète, target: "[[Trame SAV]]"}
+  - {type: dépend_de, target: "[[Lead magnet]]"}
 created: 2026-08-23
-updated: 2026-08-23
+updated: 2026-08-27
 tags: [ecom, concept, email, retention]
 ---
 
@@ -28,6 +29,8 @@ Séquences automatiques déclenchées par une action du prospect (inscription, a
 - Win-back dès 3-4 mois de vie : séquences 60/90/150 j — une mise en place couvre 360 jours (même source @00:20:35) `asserted`.
 - Spy licite : s'inscrire aux pop-ups des concurrents et abandonner des paniers → récupérer leurs flows complets (persona, angles, preuve sociale) (même source @00:28:40) `asserted`.
 - ⚠️ Gate : les leviers « stock/urgence » proposés dans les welcome ne passent que si l'urgence est réelle.
+- ⭐⭐ **D'où viennent les adresses : de la capture sur les pages de contenu.** La plupart des visites atterrissent sur les articles de blog, pas sur les fiches produit — c'est là que le [[Lead magnet]] se pose. Sans lui, les séquences n'ont personne à travailler. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:29) — `asserted`
+- **Les newsletters génèrent des ventes** dans des proportions que l'auteur juge sous-estimées — affirmation sans chiffre. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:20) — `asserted`
 
 ## Méthodes
 
@@ -47,9 +50,11 @@ Séquences automatiques déclenchées par une action du prospect (inscription, a
 ## Sources
 
 - [[wiki/sources/2026-08-20-ecom-boss-lives-redif-10-02-2025-e-mailing-klaviyo-avec-rayan]] — l'architecture complète.
+- [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:25 — le trafic n'est pas une audience ; la capture fait la différence.
 
 ## Concepts liés
 
 - [[Trame SAV]] — relation `complète` : la séquence retard proactive est le versant email de la trame.
 - [[Délivrabilité email]] — la condition de survie de tout flow.
 - [[Klaviyo]] — l'outil de référence du corpus.
+- [[Lead magnet]] — `dépend_de` : il remplit la liste que les séquences travaillent.

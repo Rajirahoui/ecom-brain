@@ -27,6 +27,8 @@ Le taux de conversion est la part des visiteurs qui achètent : conversions / cl
 > [!warning] Ligne licite / ligne interdite (gate HALAL)
 > - **Licite** : monter le taux par une page plus claire, une offre réellement meilleure, un prix honnête, un délai vrai et tenable, une preuve authentique, moins de friction au paiement.
 > - **Interdit** : le monter par une fausse urgence, une fausse rareté, un compteur inventé, un prix barré fictif ou des avis fabriqués. Voir `00_CERVEAU_MERE/04_Conformité HALAL` — un point de conversion gagné par un mensonge est un point nul.
+- ⭐⭐ **97 à 99 % des clics payés ne convertissent pas** — corollaire direct d'un taux de 1 à 3 %. « 99 % du trafic pour lequel vous payez, vous ne le rentabilisez pas. » Même rentable, une campagne laisse l'essentiel du budget sans retour : c'est ce qui justifie [[Retargeting]] et [[Lead magnet]]. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:01:15) — `asserted`
+- **Un lecteur d'article de blog n'est pas chaud** : il compare, il réfléchit, et la plupart repartent. Sans point de capture, « on a une visite en plus, et c'est tout ». (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:42) — `asserted`
 
 ## Méthodes
 
@@ -57,12 +59,14 @@ S'y ajoutent l'**appareil** — le taux est souvent **deux fois plus élevé sur
 **Conséquence pour les seuils du vault** : le barème du SHIP GATE (8-10 % → 4 % → 2 %) oriente la recherche d'un défaut, il ne prononce pas de verdict — un store à panier élevé qui convertit à 1 % n'est pas nécessairement défaillant (source: [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-10-15-build-tests-et-conversion]] @00:01:40) `asserted`.
 
 ⭐ **« Les fondations dépassent les fonctionnalités »** — proposition de valeur, bénéfices, angle, visuels produit, offre passent avant tout ce qui est « gadget et parasite le e-commerce, surtout quand on débute et qu'on a l'impression que tout est important » (@00:03:14) `asserted`.
+- **97 à 99 %** des clics payés ne convertissent pas — 2026-03 — `asserted` — (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:01:15)
 
 ## Sources
 
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:01:02 — taux supérieurs affirmés sur Google face aux canaux d'interruption, sans mesure.
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:04:44 — pourquoi Shopping qualifie avant le clic.
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12 — taux observé sur un produit réel pendant l'arbitrage.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:01:15 — la part du trafic payé qui ne convertit jamais.
 
 ## Concepts liés
 
@@ -71,3 +75,4 @@ S'y ajoutent l'**appareil** — le taux est souvent **deux fois plus élevé sur
 - [[Google Shopping]] — voisinage : format qui qualifie le visiteur avant le clic.
 - [[Demande existante vs interruption]] — voisinage : l'explication avancée pour l'écart de taux entre canaux.
 - [[Règle de coupe]] — voisinage : le taux entre dans la décision de couper, baisser ou laisser tourner.
+- [[Retargeting]] — voisinage : explique pourquoi la population reciblée convertit mieux.

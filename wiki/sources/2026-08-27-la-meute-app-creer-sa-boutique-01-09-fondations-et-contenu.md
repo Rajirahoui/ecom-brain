@@ -58,7 +58,7 @@ Autres sources : [[raw/transcripts/2026-08-26-la-meute-app-10-creer-sa-boutique-
 - **[L6 00:01:51]** `asserted` — ⭐ **Sur Internet, c'est la perception de la valeur qui compte**, parce que le client n'a pas le produit en main : il n'achète qu'une promesse. C'est le motif donné pour investir le visuel. → concepts: [[Valeur perçue et marge x3]], [[Objections et preuves]]
 - **[L8 00:00:29]** `asserted` — ⭐ **Préparer toutes les ressources AVANT d'ouvrir l'éditeur de thème.** « Ce serait ne pas faire les choses dans l'ordre et perdre en efficacité. » On rassemble textes, visuels et structure, puis on personnalise — jamais l'inverse. → concepts: —
 - **[L8 00:02:05]** `asserted` — ⭐ **L'histoire de marque ne s'invente pas** : « on ne va pas l'inventer, sauf si vous avez une histoire réelle liée à ce produit ». La source pose elle-même l'interdit. → concepts: [[Preuve invérifiable]]
-- **[L8 00:03:32]** `asserted` — **La construction de l'offre repose sur les coûts réels** : prix d'achat unitaire, frais de port, emballage — « ce sont les facteurs qui permettent de calculer l'offre ». → concepts: [[Offre irrésistible]], [[Marge]]
+- **[L8 00:03:32]** `asserted` — **La construction de l'offre repose sur les coûts réels** : prix d'achat unitaire, frais de port, emballage — « ce sont les facteurs qui permettent de calculer l'offre ». → concepts: [[Offre irrésistible]], [[Valeur perçue et marge x3|Marge]]
 - **[L9 00:02:07]** `asserted` — **Direction artistique minimale au lancement** : trois couleurs, des polices basiques. « Le but est d'aller le plus rapidement possible à la mise au marché. » → concepts: —
 
 ### Le thème comme brique centrale

@@ -7,7 +7,7 @@ cerveaux: [INTENTION, META]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-08
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [google-ads, achat-media, metrique]
 ---
 
@@ -31,6 +31,7 @@ Le CPC est le prix payé pour un clic sur une annonce. Ce n'est pas un tarif aff
 > - **Interdit** : gonfler le taux de clic ou le taux de conversion par un prix barré fictif, une réduction qui n'a jamais existé, une fausse urgence ou un faux avis. Un CPC rentabilisé par un mensonge reste un mensonge.
 - **Le CPC se relève sur Google Keyword Planner, jamais sur SEMrush** — « ce n'est pas la data exacte » — en moyenne du mot-clé le moins cher et du plus cher (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-02-classer-ses-niches]] @00:00:49) `asserted`.
 - **Un CPC max sous l'enchère du marché empêche la diffusion** : c'est la cause n°1 d'une campagne sans impressions ni clics ; remède, +10 à 15 centimes (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:00:46) `asserted`.
+- ⭐ **Le CPM d'une campagne de reciblage est faible** parce que l'audience est étroite et déjà qualifiée — c'est ce qui rend l'opération rentable là où l'acquisition froide ne le serait pas. Le clic Google payé une première fois se re-travaille bien moins cher. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:04:31) — `asserted`
 
 ## Méthodes
 
@@ -64,9 +65,11 @@ Le CPC est le prix payé pour un clic sur une annonce. Ce n'est pas un tarif aff
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:49:57 — bascule vers la coupe quand le CPC ne suffit plus.
 
 > Les horodatages absents de la liste de claims de la page source sont lus directement dans le transcript brut de la même vidéo. Ils portent le label `asserted` — affirmation de l'auteur, sans mesure publiée. Aucun label n'a été relevé.
+- [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:04:31 — pourquoi le CPM de reciblage est bas.
 
 ## Concepts liés
 
 - [[Stratégie d'enchère]] — relation entrante déclarée `utilise` : le choix du mode d'enchère est ce qui décide si le CPC est piloté à la main, produit par produit, ou délégué à Google.
 - [[Règle de coupe]] — voisinage opérationnel, aucune relation déclarée : baisser le CPC est l'alternative à la coupe tant que le produit reste proche de l'équilibre.
 - [[ROAS]] — voisinage opérationnel, aucune relation déclarée : le CPC est le coût d'entrée, le ROAS le rendement de sortie ; l'un ne se juge jamais sans l'autre.
+- [[Retargeting]] — voisinage : le canal où le coût de contact s'effondre.
