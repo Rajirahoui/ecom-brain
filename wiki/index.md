@@ -15,6 +15,10 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**Formation La Meute (nouvelle plateforme) — « Créer sa boutique », leçons inédites** (15 des 20 transcrites les 26-27/08, en audio seul). Le plus gros module de la refonte. ⭐ **Un taux de conversion ne se lit jamais globalement** — il dépend de la qualité du trafic et du prix, donc les seuils du SHIP GATE doivent être lus à panier comparable. ⭐ Sur Internet, c'est **la perception de la valeur** qui compte : le client n'achète qu'une promesse. ⚠️ Deux leçons tenues par le fondateur des applications recommandées, chiffres d'entreprise non repris.
+
+- [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-nouvelles-lecons|Créer sa boutique — leçons inédites]] — nom de domaine · base de contenu textuel et visuel · thème Fullstack · bundles · mise en ligne · ⭐ pyramide de l'impact et lecture segmentée du taux de conversion.
+
 **Formation La Meute (nouvelle plateforme) — leçons inédites de Blogs et Netlinking** (22 leçons transcrites le 2026-08-26, **en audio seul** — couche visuelle en dette assumée). ⭐ Blogs : la règle **un mot-clé = une page**, tout un bloc sur la forme (casser le pavé de texte, formatage, images), l'indexation manuelle et la jonction blog → capture d'email. ⭐ Netlinking : les **trois critères d'un backlink** qui vaut quelque chose — utiles pour auditer sans acheter. ⛔ Le module qualifie la communication de Google sur les pénalités de « propagande par la peur » : conservé, non transmis.
 
 - [[wiki/sources/2026-08-26-la-meute-app-blogs-nouvelles-lecons|Blogs — leçons inédites]] — 4 leçons de rédaction · liens internes vers les collections · ⭐ **un mot-clé = une page** · l'auteur montre ses propres articles de 2022 comme contre-exemple via Wayback Machine · lead magnet et capture d'email.
