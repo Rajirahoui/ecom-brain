@@ -19,6 +19,7 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 - [ ] Produit licite, pas de contrefaçon ni marque copiée
 - [ ] Descriptions 100 % vraies (matière, origine, état, dimensions réelles)
 - [ ] Zéro avis/témoignage/chiffre inventé (pas de faux compteurs de ventes, pas de « 2 847 clients satisfaits » sorti de nulle part)
+- [ ] **Passe de relecture du contenu rédigé**, avant publication, sur trois questions : chaque **affirmation chiffrée est-elle sourcée** dans la fiche technique ou un relevé · une affirmation a-t-elle été **inventée** pour combler un vide · une **promesse de résultat** expose-t-elle juridiquement ? (méthode reprise du corpus le 27/08 — elle s'automatise avec un assistant)
 - [ ] Zéro fausse urgence / fausse rareté (pas de compte à rebours bidon, pas de « plus que 3 en stock » mensonger)
 - [ ] Images : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle (jamais déformé)
 - [ ] Délai de livraison annoncé ≤ 30 j ET tenable ; transparence sur-commande/dropshipping
@@ -39,6 +40,11 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 
 ## 2. 💰 CRO — chaque écran pousse vers l'achat
 
+> [!important] Décision du 2026-08-27 — chercher les fuites AVANT d'optimiser
+> Le gate vérifiait des critères de qualité sans jamais demander de **chasser les incohérences**. C'est pourtant le premier poste de perte : « mieux vaut être sûr qu'il n'y a **aucun trou dans la raquette** plutôt que d'améliorer cette raquette ». Le motif est un biais d'attention — optimiser est plus attirant que débusquer un bug — et un consultant CRO affirme ne trouver **aucune boutique sans fuite**, quelle que soit sa taille.
+> **Les quatre gestes, à passer avant le reste du bloc CRO** : (1) **commande test réelle** de bout en bout, emails de confirmation lus ; (2) **cliquer sur tous les boutons et toutes les entrées de menu**, page par page, **en mobile et en desktop** ; (3) vérifier qu'un **prix, un frais de port ou un délai est identique partout** où il apparaît — page produit, panier, barre d'annonce, conditions Shopify, pages légales, réassurances dans les emails ; (4) vérifier que les **réductions par palier s'appliquent réellement** aux quantités annoncées. Une incohérence entre deux emplacements attaque directement la confiance, et la confiance est ce qui coûte le plus cher à reconstruire.
+> Deux réglages de back-office restent souvent aux valeurs par défaut et se vérifient ici : la **zone d'expédition** (souvent États-Unis) et les **paliers de franco de port**. Sources : `wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-01-09-fondations-et-contenu`.
+
 - [ ] Above-the-fold page produit : photo + promesse (angle du BRIEF) + prix + CTA visibles sans scroll (mobile d'abord)
 - [ ] Preuve présente et prise **exclusivement dans la liste unique** du gate — [[00_CERVEAU_MERE/04_Conformité HALAL]] § 3, aucune variante recopiée ici — chaque preuve documentaire d'un tiers portant sa référence à côté de l'affirmation
 - [ ] Offre claire : prix psychologique + stack de valeur + garantie visibles (section offre du BRIEF)
@@ -50,6 +56,8 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 
 > [!note] Barème de lecture post-lancement (2026-08-27) — pas un critère de gate, un diagnostic
 > Le gate vérifie que le store *peut* convertir ; ces seuils disent où chercher quand il ne convertit pas : **ajout au panier ≥ 8 %, idéalement 10 %**, puis division par deux à chaque étape — **~4 % paiement atteint, ~2 % conversion finale**. Sous 8 % au panier, le problème est l'offre, la navigation ou l'incompréhension du produit — **jamais la campagne**. Sources : `wiki/concepts/Règle du funnel divisé par deux`.
+>
+> ⚠️ **Réserve ajoutée le 2026-08-27 — ces seuils ne sont pas absolus.** Un taux de conversion dépend d'au moins cinq variables extérieures au site : la **qualité du trafic** (donc l'acquisition), le **prix** — un panier élevé convertit structurellement moins —, la **profondeur du besoin**, l'**autorité de la marque**, et le **cycle d'achat** (découverte < retargeting < email capturé < client fidélisé). S'y ajoute l'**appareil** : le taux est souvent **deux fois plus élevé sur ordinateur que sur mobile**. **Un store à panier élevé qui convertit à 1 % n'est donc pas nécessairement défaillant.** Le barème oriente la recherche d'un défaut, il ne prononce pas de verdict — et il ne se lit que sur des données **segmentées**, une lecture globale mélangeant toutes les sources et tous les produits ne signifiant rien. Corollaire à connaître avant de s'alarmer : **plus le trafic augmente, plus le taux baisse**, parce qu'on dilue le cœur d'audience. Sources : `wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-10-15-build-tests-et-conversion`.
 
 ## 3. 🔍 SEO — le store peut gagner du trafic gratuit
 
