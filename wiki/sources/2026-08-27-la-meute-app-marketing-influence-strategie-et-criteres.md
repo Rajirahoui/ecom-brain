@@ -4,7 +4,7 @@ title: "La Meute (app) — Marketing d'influence : micro-influenceurs, critère 
 created: 2026-08-27
 updated: 2026-08-27
 tags: [influence, la-meute, micro-influenceurs, affiliation, ugc, timing]
-sources: "[[raw/transcripts/2026-08-14-la-meute-16-marketing-d-influence-05-5-comment-trouver-les-influenceurs]]"
+sources: "[[raw/transcripts/2026-08-14-la-meute-15-16-marketing-d-influence-05-5-comment-trouver-les-influenceurs]]"
 auteur: "intervenant La Meute (module Marketing d'influence)"
 publie: 2026-02
 duree: 01:00:00
@@ -19,7 +19,7 @@ Reprise en profondeur du module, transcrit le 14/08 et jusqu'ici couvert par cin
 
 Son apport le plus net est un **critère de sélection anti-vanité**, chiffré et immédiatement applicable, qui écarte précisément le biais sur lequel la plupart des collaborations échouent.
 
-Autres sources : `raw/transcripts/2026-08-14-la-meute-16-marketing-d-influence-*` (10 leçons)
+Autres sources : `raw/transcripts/2026-08-14-la-meute-15-16-marketing-d-influence-*` (10 leçons)
 
 ## Claims
 
