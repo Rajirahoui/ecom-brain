@@ -58,7 +58,10 @@ tags: [ecom, halal, gate]
 
 ## 6. La transaction (Bai Salam)
 
-- [ ] **Paiement intégral** à la commande (modèle Salam : vente sur commande licite si conditions réunies).
+> [!check] Décision de Raji du 2026-08-27 — ce §6 régit la vente, pas l'achat
+> Tout ce paragraphe décrit la transaction où **nous sommes vendeurs** et le client acheteur : c'est là que le paiement intégral à la commande est dû, parce que c'est la condition du Salam. **L'achat auprès de notre fournisseur est une transaction distincte, et le paiement différé y est autorisé.** Concrètement : les *payment terms* négociés avec une usine — 30 % d'acompte puis 70 % après contrôle qualité, et jusqu'à 100 % à 60 jours après réception du stock — ne relèvent pas de ce paragraphe et ne le contredisent pas. Le point de vigilance se déplace vers ce que l'échéance engage : une dette contractée envers le fournisseur se tient à la date convenue, et le retard de paiement délibéré n'entre dans aucune des libertés ouvertes ici. Ce que la décision ne touche pas : la vente au client reste intégralement payée à la commande, sans exception ni facilité. Sources et divergences : `wiki/sources/2026-08-27-la-meute-app-passage-en-marque-06-11-commander-et-securiser`.
+
+- [ ] **Paiement intégral** à la commande (modèle Salam : vente sur commande licite si conditions réunies) — **côté vente uniquement**, cf. décision du 27/08 ci-dessus.
 - [ ] **Délai annoncé ≤ 30 j** ET tenable — **décomposé** (traitement + acheminement), annoncé clairement AVANT l'achat (page livraison + page produit).
 - [ ] **Transparence sur-commande** : l'acheteur sait que le produit est commandé/expédié après son achat.
 - [ ] Caractéristiques du produit précisément définies à la vente (pas d'ambiguïté = pas de gharar).

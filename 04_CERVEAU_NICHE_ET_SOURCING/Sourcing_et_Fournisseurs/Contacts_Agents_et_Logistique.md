@@ -142,6 +142,27 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 | Échantillon parfait, production différente | pratique connue | contrôler chaque lot, pas seulement le premier |
 | Impossibilité de fournir les documents de conformité | produit non commercialisable en UE | arrêt |
 
+## A5. Commander en stock — payment terms, documents, contrôle qualité
+
+> Cette section ne s'ouvre qu'au **passage en marque** : elle suppose une niche qui tourne et un fournisseur déjà qualifié par A1-A4. En dropshipping, rien ici ne s'applique.
+
+**L'escalier des payment terms.** Le paiement différé au fournisseur est **autorisé** — arbitrage de Raji du 2026-08-27, consigné dans `00_CERVEAU_MERE/04_Conformité HALAL` § 6 : ce paragraphe régit la vente au client, pas l'achat à l'usine. L'escalier se gagne avec la confiance et ne se demande pas au premier échange : **30 % d'acompte / 70 % après contrôle qualité** au départ, puis 20/80, 10/90, 100 % en fin de production, 70 % + 30 % à un mois, 50/50, jusqu'à **100 % à 60 jours après réception du stock**. À ce dernier palier la marchandise est vendue et encaissée avant d'être payée — c'est le levier de trésorerie que le dropshipping ne donne pas. Ce que l'ouverture ne couvre pas : **l'échéance négociée se tient à la date convenue**, le retard délibéré n'en fait pas partie.
+
+**Le contrôle qualité se paie avant le solde, jamais après.** Produits fabriqués : acompte → production → **contrôle qualité** → solde. Produits déjà en stock chez l'usine : **contrôle qualité** → paiement. L'ordre est le point entier : une fois la marchandise payée et sortie, aucune clause ne se fait respecter à distance. Le contrôle est délégué à un tiers (SGS, Intertek, QIMA), **200 à 300 USD par production**, partiel ou complet — négligeable rapporté à une production, et c'est ce qui rend opposable tout le reste.
+
+**Trois protections qui se posent une fois et servent à chaque production :**
+
+- **Le sample validé devient la référence contractuelle.** Il part chez le tiers qui contrôle, qui s'en sert pour vérifier chaque production. Il **se renouvelle** : un échantillon dégradé par le temps valide des productions contre un objet qui n'est plus celui qu'on a accepté.
+- **Une pièce archivée par production**, étiquetée de son numéro. Permet de comparer la production N à la première, de ses propres yeux, indépendamment du tiers.
+- **Un audit d'usine annuel** par le même tiers — machines, effectif et formation du staff, lignes, certifications. Ce n'est pas un contrôle de production mais un suivi de trajectoire : une usine qui se dégrade d'année en année se quitte, après discussion.
+
+**La chaîne documentaire, dans l'ordre.** **PI** (proforma invoice, émise par l'usine) : produits, quantités, prix unitaire, **incoterm**, payment terms, **lead time** — elle se valide **avant le premier acompte**, à la toute fin de la négociation. **PO** (purchase order, émise par nous) : reprend la PI **et y ajoute nos clauses** — dédommagement en cas de retard sur le lead time, remplacement ou remboursement des défectueux, **obligation de signaler tout changement de matière** ; l'usine la signe et la tamponne. **CI** (commercial invoice) : la facture finale, **archivée à chaque commande** — c'est la preuve d'achat qu'un processeur de paiement peut demander.
+
+**Quand un contrôle échoue.** Le levier n'est pas le contrat, c'est **le solde impayé** : une usine qui n'a pas été payée est celle qui doit trouver la solution, et l'issue la plus fréquente est la reprise à ses frais pour encaisser le solde. Le 30/70 **borne la perte maximale à 30 %** de la production — c'est le motif chiffré du « jamais 100 % d'avance ». Si le défaut vient d'une spécification qu'on n'a pas donnée, l'usine n'est pas en tort : le recours est une **négociation 50/50** sur la reprise. Prévention : ne laisser **aucune zone d'ombre** dans la spécification, ce qui rend tout défaut imputable par construction.
+
+> [!check] Décision du 2026-08-27 — ce que le vault n'a pas tranché sur cette section
+> Deux points restent ouverts et ne se comblent pas au jugé. **Un** — aucun palier de l'escalier n'est adossé à un critère mesurable : la source dit « avec la confiance », sans dire après combien de commandes ni sur quel signal on demande le palier suivant. Chaque dossier de niche écrit donc le palier obtenu et sa date, et rien de plus. **Deux** — la périodicité de renouvellement du sample de référence dépend du produit et n'est chiffrée nulle part ; elle s'écrit à la fiche fournisseur au moment où le premier sample part chez le tiers. Sources : `wiki/sources/2026-08-27-la-meute-app-passage-en-marque-06-11-commander-et-securiser`, `wiki/sources/2026-08-27-la-meute-app-passage-en-marque-13-16-conformite-inspection-et-ia`.
+
 ---
 
 # PARTIE B — GABARITS À REMPLIR
@@ -305,4 +326,5 @@ La `mention_boutique` écrite ici est celle qui sera reprise telle quelle dans l
 - [ ] Production visuelle propre budgétée (produit seul / mains / macro), visuels fournisseur non conformes écartés.
 - [ ] Plan B identifié, ou risque de fournisseur unique écrit dans le verdict.
 - [ ] Nombre de références sourçables compté et daté, comparé au seuil de **15 références** — fournisseur et palier de commande inscrits (A2 bis).
+- [ ] **Si passage en stock (A5)** : payment terms obtenus et datés · contrôle qualité tiers commandé **avant** le versement du solde · PI validée avant l'acompte, PO signée et tamponnée avec ses clauses, CI archivée · sample de référence déposé chez le tiers avec sa date de renouvellement.
 - [ ] Verdict fournisseur écrit et reporté dans la fiche de validation du hub.
