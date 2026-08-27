@@ -125,6 +125,9 @@ Le problème structurel de tout e-commerce : la collection « <produit> <attribu
 | Search Console : deux URLs, mêmes requêtes, CTR faible sur les deux | confirmation par la donnée |
 | Une page perd des positions au moment exact où une autre est publiée | la nouvelle page cannibalise l'ancienne |
 
+> [!check] Correction du 2026-08-27 — le critère de cannibalisation est l'INTENTION, pas le mot-clé commun
+> Ce § traitait la cannibalisation comme « deux pages, un même mot-clé ». C'est incomplet **dans les deux sens**, et l'erreur se paie à la construction du tableau de mapping. **Deux mots-clés différents cannibalisent** dès lors qu'ils portent la même intention — « cage de transport pour chien » et « caisse de transport pour chien » sont deux vocabulaires pour le même achat, et aucun contrôle de graphie ne les rapproche. **Deux pages sur le même sujet ne cannibalisent pas** si leurs intentions diffèrent réellement : une collection « cookie pépites chocolat » et un comparatif « meilleurs cookies pépites chocolat » ont chacune leur place. La règle exacte : **le problème vient du rôle trop proche des pages, jamais du mot-clé partagé.** Conséquence sur les trois contrôles du 15/08 : ils restent valides mais ne suffisent pas — la normalisation des libellés attrape les graphies, elle n'attrape pas deux vocabulaires distincts d'une même intention. Le contrôle par relevé (`1or2pages.com`) reste le seul qui les voie. Le motif mécanique, lui, est simple : **Google ne place qu'une seule URL d'un même site sur un mot-clé** — la conséquence n'est donc pas de perdre une place parmi plusieurs, c'est que **la bonne page n'est pas devant**. Sources et divergences : `wiki/concepts/Cannibalisation`.
+
 **Arbitrage — qui gagne quel type de requête :**
 
 | Type de requête | Page qui gagne | Ce que l'autre page doit faire |
@@ -144,8 +147,32 @@ Le problème structurel de tout e-commerce : la collection « <produit> <attribu
 - Titles délibérément différenciés : la collection porte le générique, le produit porte le modèle + son attribut distinctif.
 - Les variantes Shopify (taille, couleur) restent des **variantes**, pas des URLs indexées séparément ; les URLs `?variant=` pointent en canonique vers le produit.
 - Les URLs de filtre et de tri (`?sort_by=`, filtres de tags) ne sont pas indexables tant qu'elles n'ont pas de contenu propre rédigé.
+- ⚠️ **Exploration et indexation ne sont pas la même chose.** Une page interdite au crawl dans le `robots.txt` **peut quand même être indexée** si un lien pointe vers elle. Pour la garder hors de l'index, les trois conditions se cumulent : `noindex` **et** aucun lien entrant **et** interdiction d'exploration. Le `robots.txt` sert d'abord à **rentabiliser le budget de crawl** — le temps que le robot ne passe pas sur les filtres, le panier et la recherche interne, il le passe sur les pages utiles. Ne jamais y lister un fichier sensible : il est public, et l'y écrire revient à le signaler.
 - Un guide lie **vers** la collection ; il ne duplique jamais son texte d'introduction.
 - Cannibalisation constatée → **fusionner** (redirection 301 vers la page qui reste) **ou différencier** (réécrire l'intention et le title de l'une). Ne jamais laisser les deux en l'état.
+
+## 5 bis. Où placer le mot-clé — la hiérarchie des zones
+
+> [!check] Décision du 2026-08-27 — il n'existe aucune case « mot-clé visé »
+> Ce cerveau disait quel mot-clé viser sur quelle page, jamais **où l'écrire**. La `meta keywords` a été retirée par Google pour cause d'abus ; ce qui la remplace est un **ensemble de zones de poids décroissant**, et c'est le seul signal qu'on émet.
+
+| Zone | Poids | Règle |
+|---|---|---|
+| **Balise title** | le plus fort | mot-clé principal **en début** · jamais remplacé par une variante — « souvent on perd des positions juste parce que le mot-clé visé n'était pas dans le title » |
+| **H1** | fort | **délibérément différent du title**, pour élargir la couverture sémantique, tout en restant cohérent avec lui · une variante naturelle y est tolérée |
+| **Début d'introduction** | moyen | le mot-clé apparaît tôt, et l'intro **ne dérive pas** sur un autre sujet |
+| **Corps du texte** | faible mais réel | synonymes et variantes naturelles fonctionnent ; les composants du mot-clé peuvent être dispersés |
+
+**Aucune densité n'est imposée** — pas de règle « x fois par 500 mots », et c'est une position tenue, pas un oubli. Chaque occurrence doit avoir une utilité de lecture. C'est la **troisième source indépendante** sur ce point, après la primaire Google du 24/08 et l'anti-pattern 1 de ce fichier.
+
+**Title et meta description ne jouent pas le même rôle**, et le confondre coûte cher :
+
+- la **balise title est un critère de positionnement direct** — bien la faire fait gagner des positions, la dégrader en fait perdre ;
+- la **meta description n'influence pas le classement**, seulement le clic ;
+- **longueur : 50-60 caractères en ordre de grandeur, mais Google tronque en PIXELS** — « la lettre M, c'est quasiment deux lettres B » ;
+- ⭐ **signal de diagnostic** : si Google réécrit vos titles de façon récurrente, c'est qu'ils sont mal écrits — il reprend alors le H1 ou un extrait du texte.
+
+Sources et divergences : `wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page`.
 
 ## 6. Structure de silo
 
@@ -173,6 +200,17 @@ Règles de maillage :
 | Le fil d'ariane reflète l'URL | sinon le balisage `BreadcrumbList` devient faux |
 
 Un silo propre sert deux choses à la fois : il concentre les signaux pour le SEO, et il donne aux moteurs génératifs un chemin lisible entre la question et la page qui y répond — voir [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Optimisations_GEO|Optimisations GEO]].
+
+> [!check] Décision du 2026-08-27 — la règle des deux liens, et trois précisions qui manquaient
+> Le maillage descendant était prescrit sans quantité. Elle est posée : **par fiche produit, deux liens internes minimum** — un vers la **collection la plus profonde** du méga-menu qui contient ce produit, un vers le **produit suivant** de la même collection. Un troisième est utile s'il pointe vers un guide pilier à volume réel.
+> **Un — c'est un minimum, pas une limite.** Un catalogue de 300 références peut justifier quatre liens ; « ce n'est pas un chiffre qui, si on le dépasse, fait exploser le SEO ». Un seul lien, en revanche, gaspille la capacité de transmission de la page.
+> **Deux — chaque page doit recevoir autant de liens qu'elle en émet.** Une fiche produit reçoit depuis sa collection, depuis les produits connexes et depuis les guides. Un maillage qui n'émet que vers le bas ne concentre rien.
+> **Trois — ⚠️ les liens du sitemap XML ne comptent PAS dans le maillage.** « C'est juste un fichier qui indique à Google les URL à visiter. » Ne jamais les compter dans les deux liens dus — l'erreur donne l'illusion d'un maillage qui n'existe pas.
+> Deux erreurs constatées en audit, à vérifier avant d'ajouter un lien : **refaire un lien déjà présent** des mois plus tard sans relire l'existant, et **pointer vers un produit supprimé ou bientôt supprimé**. L'ancre reste descriptive, placée haut dans la description et visuellement distincte du texte — jamais un lien sec en fin de contenu. Sources et divergences : `wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page`.
+
+> [!check] Décision du 2026-08-27 — le plan de site HTML est un livrable distinct du sitemap XML
+> La traduction française les rend homonymes et le vault ne portait que le second. Ce sont **deux objets complémentaires, jamais substituables** : le **sitemap XML** est un fichier listant les URL à indexer, généré automatiquement par Shopify ; le **plan de site HTML** est une **page** placée en pied de page, faite pour le visiteur d'abord.
+> **Son usage est tactique**, et c'est ce qui le rend utile ici : toutes les collections ne vont pas au méga-menu — celles à faible volume y dilueraient la puissance. On les crée quand même, on les alimente, et **on leur donne un chemin d'accès par le plan de site**. Il y entrent aussi les guides d'achat importants et les pages hors menu. Effet : il **réduit la profondeur de clics** et donne un second chemin aux pages profondes, en plus du maillage de contenu. Son poids reste modeste — ce n'est pas une page prépondérante.
 
 > [!note] Complément du 2026-08-27 — la couche éditoriale du silo se planifie en clusters, et elle rend le mono-produit viable
 > Le silo ci-dessus range des collections et des produits ; sa couche guides se planifie en **clusters** : une **page mère** par thème (la requête large informationnelle), des articles satellites qui la maillent, et dans chaque article la **bascule article → CTA fiche produit** écrite d'avance — un guide sans destination commerciale est un article de média, pas une page de store. Conséquence stratégique : **un mono-produit devient viable en SEO** par ce mécanisme — le contenu périphérique porte le trafic que le catalogue seul ne peut pas porter. Complète le cocon technique du module SEO ON-SITE déjà ingéré. Sources et divergences : `wiki/concepts/Cocon sémantique`.
@@ -242,6 +280,10 @@ Conventions :
 - [ ] Les occupants du top 10 sont comptés en trois familles séparées ; tout « zéro boutique comparable » porte sa motivation écrite.
 - [ ] L'ordre du menu principal est arbitré et écrit avec le silo — regroupement par axe, première position au plus fort volume tant qu'il n'y a pas de best-seller connu.
 - [ ] Chaque mot-clé principal a **une seule** page cible ; aucune URL ne porte deux mots-clés principaux.
+- [ ] Cannibalisation vérifiée **sur l'intention**, pas seulement sur le libellé : deux vocabulaires d'un même achat comptent comme une seule page (§ 5).
+- [ ] Pour chaque page : mot-clé en **début de title**, H1 **différent du title**, mot-clé tôt dans l'introduction (§ 5 bis).
+- [ ] Maillage : **deux liens minimum par fiche produit**, autant de liens reçus qu'émis, **liens du sitemap XML non comptés** (§ 6).
+- [ ] Plan de site HTML prévu en pied de page, avec les collections hors méga-menu et les guides piliers (§ 6).
 - [ ] Les requêtes écartées figurent dans le tableau avec leur raison.
 - [ ] Tout volume ou indice repris d'un outil porte sa source et sa date.
 - [ ] Le silo est dessiné (pilier → filles → produits + guides) et le maillage descendant est spécifié.

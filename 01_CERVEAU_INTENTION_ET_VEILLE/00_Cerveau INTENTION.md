@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau INTENTION & VEILLE — capter la demande qui existe déjà
 cerveau: INTENTION
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [seo, geo, google-ads, veille-serp]
 aliases:
   - INTENTION
@@ -41,6 +41,7 @@ Règle d'ordre : **la passe SEO se fait avant le gate, jamais après le live.** 
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit\|Google Merchant Center]] | méthode | **condition d'existence de toute l'acquisition Google** : ordre de mise en place, pages exigées, règle du délai décomposé, champs du flux, motifs de refus et de suspension, fiches gratuites | étapes 6-7 (pendant le build), **avant** toute campagne |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | ouvrir le compte de la régie, choisir Search / Shopping / PMax, structurer le compte, correspondance des mots-clés, budget de test, mesure sous consentement — **s'arrête à la première dépense** | étape 9, jamais avant le SHIP GATE |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Pilotage_Encheres_et_Coupe\|Pilotage enchères & coupe]] | méthode | ce qui commence à la première dépense : mode d'enchère, coût par clic, fenêtre d'observation, les **trois** issues de la coupe, isolement d'un gagnant | étape 9, dès la première diffusion — jamais avant |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Diagnostic_SEO_Post_Lancement\|Diagnostic SEO post-lancement]] | méthode | lire la Search Console et interpréter un mouvement : ce que la position moyenne ne dit pas, les trois questions (quand/où/pourquoi), les causes externes à écarter, la file « page 2 → page 1 » | **étape 10**, jamais avant — il faut de la donnée |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Veille_Concurrentielle/Veille_Semantique_Concurrents\|Veille sémantique concurrents]] | méthode | relever qui occupe les requêtes, sur quel format, avec quelles features SERP ; détecter les dérives ; savoir ce qu'on n'imite jamais | en continu (hebdo/mensuel) + à chaque alerte |
 
 Ce hub relève de [[00_CERVEAU_MERE/00_Orchestrateur]] pour le routage et l'arbitrage.

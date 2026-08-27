@@ -7,8 +7,9 @@ cerveaux: [TECHNIQUE, INTENTION]
 knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Mot-clé de collection]]"}
+  - {type: dépend_de, target: "[[Intention de recherche]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [seo, architecture, mots-cles, technique]
 ---
 
@@ -16,7 +17,10 @@ tags: [seo, architecture, mots-cles, technique]
 
 ## Définition synthétique
 
-Deux pages d'un même site visant le même mot-clé, ou deux mots-clés quasi identiques. Google ne sait pas laquelle mettre en avant, se partage entre les deux, et les deux perdent des positions.
+Deux pages d'un même site qui visent **la même intention de recherche**. Google ne sait pas laquelle mettre en avant, alterne entre les deux, et les deux perdent des positions.
+
+> [!check] Correction du 2026-08-27 — le critère est l'intention, pas le mot-clé
+> La définition d'origine faisait du **mot-clé commun** le critère de cannibalisation. C'est incomplet dans les deux sens. **Deux mots-clés différents cannibalisent** s'ils portent la même intention — « cage de transport pour chien » et « caisse de transport pour chien » sont deux vocabulaires pour le même achat. Et **deux pages sur le même sujet ne cannibalisent pas** si leurs intentions diffèrent — une collection « cookie pépites chocolat » et un article « meilleurs cookies pépites chocolat » ont chacune leur place. La règle exacte : *le problème vient du rôle trop proche des pages, pas du mot-clé partagé.*
 
 C'est une contrainte **d'architecture**, à poser au blueprint : elle se corrige mal une fois le site construit, parce qu'elle oblige à supprimer ou fusionner des pages déjà indexées.
 
@@ -28,6 +32,10 @@ C'est une contrainte **d'architecture**, à poser au blueprint : elle se corrige
 - **Les variantes à fort volume ne se jettent pas** : elles deviennent mots-clés secondaires de la page d'accueil, qui est la page à plus fort trafic.
 - **Troisième coût, technique** : deux pages identiques consomment le [[Budget de crawl]] pour un seul résultat (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:02:00) `asserted`.
 - **Le cas type est lexical** : « pochette ordinateur » et « housse ordinateur » — deux vocabulaires du même persona, même SERP (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-16-cannibalisation]] @00:00:37) `asserted`.
+- ⭐⭐ **Le motif mécanique, énoncé clairement** : **Google ne place qu'une seule URL d'un même site sur un mot-clé** (exception faite des requêtes les plus faibles, sur lesquelles il ne faut pas compter). La conséquence n'est donc pas de perdre une place parmi plusieurs — c'est que **la bonne page n'est pas devant**, et que la visibilité alterne sans arbitrage stable (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:01:07) `asserted`.
+- ⭐ **Deux pages peuvent viser le même sujet sans se cannibaliser** si leurs intentions sont réellement distinctes — collection contre comparatif, transactionnel contre informationnel (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:03:03) `asserted`.
+- **Une SERP mixte complique l'arbitrage** : quand les résultats mélangent collections et articles, c'est au marchand de trancher selon son catalogue — s'il ne vend pas le produit, il fait l'article (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:03:49) `asserted`.
+- **Les slugs trop proches y participent** : Google utilise un **crawl prédictif** qui se base sur la construction des URL pour anticiper leur contenu. Deux slugs quasi identiques brouillent ce signal (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:03:23) `asserted`.
 
 ## Méthodes
 

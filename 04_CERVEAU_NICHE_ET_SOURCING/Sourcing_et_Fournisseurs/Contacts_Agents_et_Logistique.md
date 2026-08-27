@@ -2,7 +2,7 @@
 type: gabarit
 title: Contacts, agents & logistique — fiches fournisseurs et délais réels
 cerveau: NICHE
-updated: 2026-08-08
+updated: 2026-08-27
 tags: [fournisseurs, logistique, delais, echantillons]
 ---
 
@@ -74,6 +74,18 @@ Négociation au volume : la source annonce **15 à 30 % de réduction du COGS ve
 | 6. Test de réactivité | poser une question précise et chronométrer la réponse ; poser un problème fictif simple (une pièce manquante) | comportement en cas d'incident | silence de plusieurs jours |
 | 7. Décision | fiche remplie, verdict d'engagement | GO / GO conditionnel / NO-GO fournisseur | une case critique reste vide |
 
+### A2 bis-0. Nature et taille de l'usine — ce qui se lit avant les critères de fiabilité (2026-08-27)
+
+Les critères ci-dessus mesurent la **fiabilité** d'un fournisseur. Trois autres se lisent **avant**, et disqualifient plus vite :
+
+- ⭐ **Trade company ou usine ?** `Import Export Co.` ou `Trade Co.` dans la raison sociale = **intermédiaire** — MOQ plus bas, mais **prix plus élevés** et aucun accès au développement produit. `Co., Ltd` = usine. **Le test décisif : une usine n'est jamais généraliste.** Elle fait les valises *ou* les sacs, jamais les deux. Une société qui couvre toute la niche est presque toujours un intermédiaire.
+- **Le nom se lit en quatre segments** : `<ville ou région> <marque> <type de produit> <forme juridique>`. Le premier donne la **zone de production**, le dernier le statut.
+- **Taille visée : usine moyenne**, 5 à 200 employés, surface **> 2 500-3 000 m²**. « Quand on débute, on ne rentre pas avec des trop grosses usines. » Motif donné : les très petites structures ne tiennent pas les process qualité — la borne haute, elle, n'est pas justifiée par la source.
+- **Recherche : par « Fabricant », jamais par « Produit »**, et **requête en anglais**. Une recherche produit rend des milliers de fiches issues des mêmes usines.
+- ⚠️ **L'usine consulte votre fiche acheteur avant de répondre**, et y voit votre montant dépensé sur la plateforme et votre historique de recherches. Photo propre, email professionnel, volume annuel déclaré honnêtement.
+
+**L'entonnoir de sélection**, en quatre resserrements : **10+ usines** sorties sur fiche → contact et questions (§ A3) → on garde les **5-7** rapides et sérieuses → négociation → on garde les **3 meilleures** → **samples** → usine finale → **une dernière renégociation**.
+
 ## A2 bis. Compter les références d'une niche
 
 Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie aussi sur ce qu'il permet de **remplir**. Une niche qui ne porte pas quinze références n'ouvre pas de store — un catalogue trop court ne tient ni un menu, ni un maillage interne, ni une seconde vente, et le modèle du vault fait de chaque niche une marque entière, pas une page produit.
@@ -127,6 +139,22 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 > [!warning] Sur les visuels fournisseur
 > Les visuels du fournisseur sont réutilisables **seulement** s'ils montrent le produit réellement livré, sans visage d'homme visible et sans aucune femme dans le cadre, et sans marque tierce. Dans les faits, la majorité des packs fournisseurs comporte des visuels non conformes : **prévoir dès le sourcing une production visuelle propre** (produit seul, mains, macro) — c'est un coût du modèle, à intégrer dans la fiche de marge.
 
+### A3 bis. Les leviers de négociation (2026-08-27)
+
+Le § A3 dit **quoi demander** ; il ne disait pas **comment obtenir**. Cinq leviers, dans l'ordre d'efficacité donné par la source :
+
+1. ⭐ **La projection de ventes documentée** — un fichier montrant la courbe mensuelle, les unités et le CA attendu. Double effet : il prouve le professionnalisme, et il donne à l'usine — qui porte des coûts fixes — la visibilité dont elle a besoin pour s'engager.
+2. **La chaîne de valeur explicitée** — de meilleurs prix → plus de budget d'acquisition → plus de ventes → commandes plus grosses et plus fréquentes chez eux. On parle de « nous », jamais de « moi ».
+3. ⭐ **Négocier en basse saison, juste après le Nouvel An chinois** — les usines sortent d'un creux d'activité et sont plus souples sur les MOQ, les lead times et les prix. **Même calendrier que le risque de délai** (`00_CERVEAU_MERE/04_Conformité HALAL` § 6), deux usages opposés : on relève les dates une fois, on s'en sert deux fois.
+4. **La « test order »** — quand le MOQ est trop élevé, formuler la commande comme un test suivi de commandes plus grosses. **À condition que ce soit l'intention réelle** : la source pose elle-même l'interdit de mentir.
+5. **Demander le prix à plusieurs paliers** (50 / 500 / 1 000 pièces) dès le premier message : connaître le prix des gros volumes permet de tenter de l'obtenir plus bas. Le taux de change se négocie aussi.
+
+**Le préalable qui conditionne tout** : ⭐ **décomposer chaque poste avant de négocier.** Un prix de shipping global à 6 USD ne dit pas où attaquer — on demande la ventilation (TVA, taxes, manutention, pick and pack, transport sec), et le prix produit de même (matières, main-d'œuvre, absorption des coûts fixes). « Si vous ne savez pas où vous payez, vous ne savez pas où négocier. »
+
+**Le cadre** : la contrepartie doit rester intéressante pour l'usine. Une concession arrachée sous contrainte ne tient pas, et détériore la relation qui produit les paliers de paiement.
+
+Sources et divergences : `wiki/concepts/Négociation fournisseur`, `wiki/concepts/Nouvel An chinois`.
+
 ## A4. Signaux d'alerte
 
 | Signal | Lecture | Réaction |
@@ -155,6 +183,8 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 - **Le sample validé devient la référence contractuelle.** Il part chez le tiers qui contrôle, qui s'en sert pour vérifier chaque production. Il **se renouvelle** : un échantillon dégradé par le temps valide des productions contre un objet qui n'est plus celui qu'on a accepté.
 - **Une pièce archivée par production**, étiquetée de son numéro. Permet de comparer la production N à la première, de ses propres yeux, indépendamment du tiers.
 - **Un audit d'usine annuel** par le même tiers — machines, effectif et formation du staff, lignes, certifications. Ce n'est pas un contrôle de production mais un suivi de trajectoire : une usine qui se dégrade d'année en année se quitte, après discussion.
+
+**Quel incoterm choisir.** ⭐ **DDP au démarrage, FOB ensuite.** En **DDP**, le transitaire prend la marchandise à l'usine et livre jusqu'à destination — tout est géré, c'est le plus simple quand on ne connaît pas encore la chaîne. En **FOB**, l'usine amène au port de départ et le transitaire prend le relais : plus courant chez les établis, plus optimisable, mais plus de postes à gérer. **EXW** désigne le prix sortie d'usine, l'incoterm par défaut du sourcing chinois. Détail des champs de cotation : `wiki/concepts/Incoterm`.
 
 **La chaîne documentaire, dans l'ordre.** **PI** (proforma invoice, émise par l'usine) : produits, quantités, prix unitaire, **incoterm**, payment terms, **lead time** — elle se valide **avant le premier acompte**, à la toute fin de la négociation. **PO** (purchase order, émise par nous) : reprend la PI **et y ajoute nos clauses** — dédommagement en cas de retard sur le lead time, remplacement ou remboursement des défectueux, **obligation de signaler tout changement de matière** ; l'usine la signe et la tamponne. **CI** (commercial invoice) : la facture finale, **archivée à chaque commande** — c'est la preuve d'achat qu'un processeur de paiement peut demander.
 
@@ -267,6 +297,40 @@ statut:             prospect | testé | actif | écarté
 
 Colonnes à ne jamais laisser vides : **délai constaté**, **douane & TVA import**, **dernier relevé**. Ce sont les trois qui décident respectivement du délai affichable, de la marge, et de la fraîcheur de l'information.
 
+### B3 bis. Où stocke-t-on — l'arbitrage 3PL, et le choix du transitaire (2026-08-27)
+
+Ce gabarit compare des **options de transport** ; il ne posait pas la question qui vient avant : **où la marchandise est stockée**. Elle ne se pose qu'au passage en stock, et l'arbitrage est **de trésorerie avant d'être de vitesse**.
+
+| | 3PL en Chine | 3PL en France |
+|---|---|---|
+| Délai client | **3-5 j** au mieux, plafond conseillé **10 j** traitement compris | 1-3 j, parfois le lendemain |
+| Transit à financer | **aucun** | le transport international, ~55 j par bateau (chiffre conjoncturel, détour Suez) |
+| Cash immobilisé | un cycle de production | **deux mois de stock d'un coup** |
+| Cadence de réappro | production relancée toutes les 2 semaines | rythmée par le transit |
+| Argument site | — | « stock en France » : trust et conversion |
+| Recommandé | **au démarrage** | quand on scale |
+
+Le motif est explicite : depuis la France, « vous sortez beaucoup plus de cash d'un coup, vous pouvez moins investir dans vos ads, vous vous développez moins vite ».
+
+**Trois points de contrôle sur un 3PL**, dans l'ordre :
+
+1. ⭐ **Il branche une application, il ne travaille pas par fichier Excel** — il voit les commandes en direct, les traite automatiquement et **remonte le numéro de suivi dans Shopify**.
+2. **Il fonctionne en compte prépayé (« top-up »)** : on approvisionne d'avance, il prélève à chaque expédition et alerte quand le solde baisse. ⚠️ **Solde à zéro = commandes non expédiées.** Certains avancent les frais et facturent en fin de semaine, ce qui améliore encore la trésorerie.
+3. **Il est proche de l'usine** — transit interne court, frais de pick-up plus bas. La contrainte cède devant la région de production : si le produit se fait à Ningbo, on cherche un 3PL près de Ningbo.
+
+**Choisir un transitaire** — la méthode diffère de celle des usines, parce que la comparaison y est gratuite :
+
+- ⭐ **Spécialisés par mode ET par destination** (mer vers l'Europe, air vers l'Amérique…). Le spécialiste du couple exact donne de meilleurs prix qu'un généraliste.
+- Grille : **> 10 ans**, plusieurs dizaines d'employés, **implanté dans la région des usines**, **dispose d'un entrepôt**, habitué à la destination visée.
+- ⭐ **En contacter plus de 10 et demander des dizaines de cotations** — contrairement aux usines où l'on s'arrête à trois après samples. Puis **en garder plusieurs actifs** : les prix bougent, et plusieurs relations donnent une force de négociation.
+- ⭐ **L'entrepôt sert la consolidation.** Trois usines qui expédient chacune leurs samples = **trois expéditions payées, trois attentes**. Regrouper chez le transitaire = un colis, un prix. Expédier via l'usine coûte toujours plus cher que via le transitaire.
+
+**La cotation se demande deux fois** : une première **approximative, avant tout achat**, pour calculer la marge — « beaucoup oublient le shipping, achètent du stock et se rendent compte après » — puis une seconde à la commande réelle. Elle exige une **packing list** fournie par l'usine : détail de la commande, **dimensions et poids des cartons, poids volumique, adresse de pick-up**. Sans elle, aucun transitaire ne peut chiffrer.
+
+⛔ **Un point du corpus est écarté par le gate** : la source évoque des « astuces pour éviter que le client sache que ça vient de Chine ». Dissimuler l'origine de l'expédition contredit `00_CERVEAU_MERE/04_Conformité HALAL` § 6 et `01_Constantes_Operateur` § 2. **On donne un numéro de suivi lisible parce que c'est un bon service, jamais pour masquer quoi que ce soit.** Le « stock en France » affiché suit la même règle : légitime tant qu'il est vrai, allégation fausse dès qu'une partie du catalogue part encore de Chine.
+
+Sources et divergences : `wiki/concepts/3PL`, `wiki/concepts/Transitaire`, `wiki/concepts/Incoterm`.
+
 ## B4. Suivi des échantillons
 
 | # | Produit | Fournisseur | Commandé le | Payé | Reçu le | **Délai réel (j)** | Conforme aux specs ? | Écarts constatés | Photos/vidéos prises | Décision |
@@ -326,5 +390,6 @@ La `mention_boutique` écrite ici est celle qui sera reprise telle quelle dans l
 - [ ] Production visuelle propre budgétée (produit seul / mains / macro), visuels fournisseur non conformes écartés.
 - [ ] Plan B identifié, ou risque de fournisseur unique écrit dans le verdict.
 - [ ] Nombre de références sourçables compté et daté, comparé au seuil de **15 références** — fournisseur et palier de commande inscrits (A2 bis).
+- [ ] **Si passage en stock, volet logistique (B3 bis)** : implantation du 3PL tranchée avec son motif de trésorerie · 3PL vérifié sur les trois points (application connectée, compte prépayé, proximité usine) · au moins 10 transitaires comparés · packing list obtenue et cotation demandée **avant** l'achat.
 - [ ] **Si passage en stock (A5)** : payment terms obtenus et datés · contrôle qualité tiers commandé **avant** le versement du solde · PI validée avant l'acompte, PO signée et tamponnée avec ses clauses, CI archivée · sample de référence déposé chez le tiers avec sa date de renouvellement.
 - [ ] Verdict fournisseur écrit et reporté dans la fiche de validation du hub.
