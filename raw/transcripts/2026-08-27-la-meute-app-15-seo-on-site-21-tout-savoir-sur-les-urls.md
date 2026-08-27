@@ -1,0 +1,59 @@
+---
+type: transcript
+title: "21. Tout savoir sur les URLs"
+module: "SEO On-Site"
+source: "La Meute — app.lameuteecom.com"
+source_url: "https://app.lameuteecom.com/formation/f99b9f8e-3136-4e56-b471-72f6c508bfe8"
+duree: 00:15:23
+capture: 2026-08-27
+methode: whisper (whisper-large-v3-turbo)
+mots: 1985
+tags: [ecom, raw, transcript, la-meute-app]
+---
+
+# 21. Tout savoir sur les URLs
+
+> SEO On-Site · leçon 21 · 00:15:23
+**[00:00:00]** Assalamu alaikum wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rahmatullahi wa rah et ça permet notamment aussi au robot d'analyser
+
+**[00:00:30]** votre contenu et aux internautes de visiter votre site, la page d'accueil et tout type de contenu que vous proposez. Le problème quand on a des mauvaises URL sur son site internet c'est que on va perdre potentiellement en puissance à SO, on va perdre cette capacité à bien se positionner sur Google et sur les IA etc. et on peut aussi engendrer une sorte de frustration au niveau de l'internaute et ça c'est la pire chose à avoir parce que le plus important je vous le rappelle c'est le sentiment de l'internaute et pas celui des robots parce que les robots essayent de se mettre à la place de l'internaute et nous ce qu'on essaye de faire dans l'idéal c'est pas de se mettre à la place des robots qui essayent de se mettre à la place des internautes mais
+
+**[00:00:56]** on va directement se mettre à la place des humains. Comment se décompose une URL ? Bon on va prendre l'exemple de cette URL là. elle se décompose comme cela donc https 2.0 double slash c'est le protocole ça aurait pu être http 2.0 double slash mais bon sur les sites Shopify en général il me semble que par défaut c'est sur le https de toute façon.
+
+**[00:01:42]** ensuite la cavernation.com c'est le nom de domaine et ce qui va le plus nous intéresser ici c'est la partie qui est modifiable donc en général ça va être ce qu'on appelle le chemin d'accès c'est tout ça c'est la partie qu'il y a après le nom de domaine. pour toutes les url quand on utilise Shopify et c'est même valable sur d'autres CMS on a une partie fixe que j'ai mise ici en violet par exemple pour les produits ça va être le mot product en anglais au pluriel qu'on ne va pas pouvoir modifier.
+
+**[00:02:11]** pour les collections ça va être collection pour les pages ça va être pages au pluriel il me semble et pour les blogs c'est pareil je sais plus si c'est au pluriel ou pas mais en tout cas il faut savoir que à la base normalement sur un site internet cette partie là on peut la modifier on peut la choisir elle est pas obligatoire aussi sur tout site internet. mais c'est mieux en fait d'avoir une sorte de partie fixe comme ça qu'on appelle aussi un dossier pour pouvoir après plus tard quand on fait du SO analyser les différentes url et faire du découpage en terme de contenu parce qu'on va pouvoir analyser que toutes les url qui contiennent produits sont des produits etc etc.
+
+**[00:02:52]** voilà vous comprendrez sûrement plus tard dans la partie analyse SO mais en tout cas c'est important à savoir en tout cas sur Shopify on ne peut pas modifier cette partie là donc c'est pas ici ce qui va nous intéresser dans cette vidéo. ce qui va nous intéresser c'est le slug c'est la partie personnalisable et c'est ce qu'il y a après product slash collection slash etc. les règles d'optimisation de vos url que je vais vous présenter s'appliquent sur tout votre site sur les pages articles de blog fiches produits collection et les autres que j'oublie peut-être.
+
+**[00:03:23]** et voici la première règle d'optimisation concernant le slug donc c'est cette partie c'est la partie après product slash c'est ce qu'on va mettre ici. chaque slug doit être unique et complètement différent c'est à dire imaginons qu'on ait deux cookies au chocolat sur notre site. c'est les produits qu'on vend pour notre exemple on vend des cookies au chocolat mais qui sont similaires et ils sont différent seulement sur la partie qualité.
+
+**[00:03:51]** donc le deuxième cookie au chocolat il est de meilleure qualité que le premier. on va pas utiliser en slug des trucs du genre cookies chocolat, cookies chocolat parce que c'est vraiment trop proche. on va plutôt par exemple faire un truc du genre cookies chocolat classique si on a nommé notre cookie le premier classique et si on a nommé notre deuxième premium voilà on aura un truc du style cookies chocolat premium. ça se ressemble aussi c'est pas complètement différent dans le sens où j'ai pas changé mais là je me dis que je vise le terme aussi cookies chocolat avec ce nom de produit parce que j'espère à terme que l'internaute quand il cherchera ce cookie en particulier il tapera ça sur google.
+
+**[00:04:33]** bon j'ai pas poussé le truc, j'ai pas donné un nom incroyable mais il faudra donner un meilleur nom. mais à terme mon idée c'est que c'est ça. on peut faire ça ou aussi ce qu'on peut faire c'est directement intégrer la différence technique dans l'url. donc là on aura un truc du genre cookie chocolat T45 c'est le nom de la farine utilisée. et là cookie chocolat label rouge c'est une certification, il me semble qu'on appelle ça comme ça, un label qu'on peut obtenir pour certaines farines quand elles respectent certains critères de qualité.
+
+**[00:05:03]** et donc là on voit au moins clairement dans l'url qu'il y a une différence. dans l'url il faut faire en sorte au maximum que ça reprenne le mot clé principal qu'on vise pour ce contenu là. donc par exemple là si je vise le mot clé cookie pépites chocolat, donc le produit dans l'idéal ça aurait été cookie pépites chocolat. bien évidemment vérifier qu'une page collection n'utilise pas déjà ce slip. voilà c'est pour ça que moi, perso ce que je fais toujours quand je fais un site internet, je fais un tableau, j'utilise toutes les url du site et comme ça j'ai pas de doublon.
+
+**[00:05:38]** je suis certain que je vais pas déjà utiliser ce slip étant donné qu'il y a toutes les url dans mon tableau. voilà donc après il faut vérifier que ça c'est pas déjà appris pour une collection mais pour tout autre type de contenu, pour des articles de blog etc. parce que google utilise certaines techniques entre guillemets. c'est le crawl prédictif donc il se base sur, ça rentrait trop dans la technique n'avez pas peur, il se base un peu sur la manière dont on construit vos url pour savoir à l'avance qu'est-ce qui durera dedans ou pas.
+
+**[00:06:08]** donc si on fait des url trop proches voilà ça peut être problématique. donc autre règle d'optimisation quand on a des fiches produits sans mot clé clairement identifié avec du volume etc. on va y intégrer le nom de notre produit comme je vous l'ai dit précédemment. là c'est quelque classique. on choisit un nom pour son produit et on le met dans le url. aussi simple que ça. comment on va faire pour modifier la partie slug.
+
+**[00:06:36]** donc je vous rappelle que le slug c'est ça. comment on fait pour la modifier dans Shopify. je vous montre ça tout de suite. donc ça va dépendre de ce qu'on veut faire exactement pour le produit. dans Shopify vous allez dans la partie produit. ensuite vous appuyez sur le produit en question. là c'est une boutique démo bien évidemment. vous allez tout en bas. et dans la section aperçu sur les moteurs de recherche. on appuie sur le crayon.
+
+**[00:06:58]** et là on peut voir que. il y a un emplacement qui s'appelle encre du url. et la partie slug c'est ça. voilà vous modifiez. et vous appuyez en bas sur enregistrer. comme vous pouvez le voir vous pouvez pas modifier de toute façon la partie fixe ici le dossier. comme je vous le disais c'est comme ça sur Shopify. pour la partie collection on va dans produit, on va dans collection. on appuie sur la collection en question.
+
+**[00:07:23]** et c'est pareil. on va tout en bas dans liste sur les moteurs de recherche. on appuie sur le crayon. et on modifie le slug juste ici. si c'est différent dans votre interface au moment où vous regardez cette vidéo. je vous invite à vraiment regarder ça rapidement sur YouTube. c'est assez facile à trouver comment modifier un slug sur Shopify. en fonction du type de contenu que vous voulez modifier. mais après voilà. même une petite demande sur une IA ça fera l'affaire pour trouver où aller exactement.
+
+**[00:07:52]** pour modifier le slug d'une page on va dans boutique en ligne page. on appuie sur la page en question. donc là j'appuie sur contact et c'est pareil. aperçu sur le moteur de recherche. le crayon modifié. on fait la modif. juste ici du slug. et on appuie tout en bas à droite sur enregistrer. et à chaque fois bien évidemment on laisse cette case coché pour que Shopify fasse la redirection automatiquement. de l'ancienne URL vers la nouvelle.
+
+**[00:08:19]** pour les articles de blog on va dans contenu articles de blog. on appuie sur le blog en question. enfin l'article en question. puis sur le crayon. dans aperçu sur le moteur de recherche. et c'est ici. il faut savoir qu'il y a une particularité sur les articles de blog. c'est que le dossier contient. l'URL final contiendra deux dossiers. le dossier blog. et le dossier en plus. qui est. qui correspond. à la catégorie d'articles.
+
+**[00:08:45]** je sais pas si on peut appeler ça comme ça. moi c'est le nom que je lui donne. donc là par exemple. j'en ai qu'une c'est news. ce que j'aurais pu faire. c'est en créer d'autres. c'est d'aller dans. articles de blog. juste ici. contenu articles de blog. ici je vais sur gérer les blogs. et là vous voyez qu'il y en a une qui s'appelle. news. donc j'aurais pu en faire une autre. et je l'aurais pu l'appeler. tuto. j'enregistre.
+
+**[00:09:12]** enfin j'enregistre. là j'appuie sur modifier plutôt. on aurait vu que là. la partie éditable. qui sera. répercuté dans. les url des articles de blog. elle est juste ici. j'appuie sur enregistrer. et vous allez voir que cette partie. elle est éditable ici. blog. je peux pas. le changer normalement. sur shopify. mais. cette partie là. je peux tuto. donc je reviens ensuite. dans les articles de blog. comment manger des cookies.
+
+**[00:09:38]** j'appuie sur le crayon. modifier. et on peut voir que. si je modifie. et forcément. ça apparaît pas. ah parce que j'ai pas activé. je pense. voilà. ça apparu. c'est un petit bug. je choisis tuto. et quand j'appuie sur le crayon. normalement. hop. vous voyez que ça. c'est une partie qui est censée. ne pas être éditable. mais là. on peut voir que. c'est bon. donc genre. c'est toujours pareil. je modifierai. et j'enregistre.
+
+**[00:10:04]** faut savoir que. sur les. catégories. d'articles de blog. plutôt. je vous conseille. de le faire au tout début. vous en faites plein. vous découpez votre site. en fonction de ce que vous allez faire. comme un type de contenu. et comme ça. sera fait. vous n'aurez pas. vous aurez pas. vous allez comprendre. juste après. pourquoi. ensuite. le dernier truc à faire. c'est. si jamais. vous voulez faire une redirection. sur Shopify.
+
+**[00:10:28]** comment on fait. on se rend dans contenu. c'est pas du tout. un peu bizarre. ensuite. on appuie. sur. redirection. d'url. et ensuite. on va. cliquer. ici. sur. créer. une redirection. d'url. là. ensuite. vous allez. taper. l'url. que vous voulez. modifier. donc. c'est. tout. c'est. par exemple. l'url. lacaverneso. com. laca.
