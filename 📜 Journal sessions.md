@@ -2,12 +2,33 @@
 type: journal
 title: Journal sessions
 updated: 2026-08-27
-tags: [ecom, journal]
+updated: 2026-08-27
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-08-27 · suite] — Campagne de reprise d'ingest close, puis la couche 2 rattrape ses sept sources
+
+- **Ce que la journée a produit avant cette passe** : la campagne de reprise a fermé les trous de densité du corpus La Meute. Modules repris en profondeur — **SEO On-Site** (8 claims → 70), **Créer sa boutique** (7 → 45), **Marketing d'influence** (5 → 21), plus **Fiqh du Commerce** (10 leçons inédites), **Passage en marque** (19 leçons) et les trois modules minces **Retargeting / Blogs / Netlinking**. État final : **655 claims sur 20 modules**, plus aucun sous 0,6 claim/leçon. Les trois exceptions restantes sont datées et motivées — Introduction (aucune leçon transcrite, `Bay' As Salam` bloqué sur un token expiré), État d'Esprit (écarté le 14/08), Pinterest (apport réel déjà capté). Un **comblement rétroactif du log** a été fait au passage : 7 modules avaient été ingérés sans laisser de trace.
+- **Le trou qui restait était en couche 2** : sept sources de la journée n'avaient jamais vu `/concept-extract` — les trois pages de fiqh et les quatre modules minces. Passe consolidée faite : **9 concepts neufs, 34 pages enrichies, 14 relations, 0 entité**.
+- **Le concept le plus transversal vient du module le plus périphérique.** `Critère anti-vanité` — « on juge sur la moyenne des relevés récents, jamais sur un pic isolé » — est formulé dans le module d'influence pour sélectionner un créateur. C'est **exactement** la lecture que le vault applique déjà au creux Google Trends, au compteur d'annonces adstransparency et au score d'autorité d'un outil. Quatrième domaine, même raisonnement, et son motif énoncé pour la première fois : un pic isolé, « ça reviendrait à jouer au casino ». Le concept est écrit comme **règle de mesure**, pas comme astuce d'influence.
+- **Trois pages de fiqh, et la qualification religieuse reste à Raji** (`01_Constantes_Operateur` § 2 bis) :
+  - `Bai Salam` apporte la **mention de transparence prête à adapter** que le gate exigeait depuis l'origine sans jamais la formuler. Elle est incomplète pour nous — ni pays d'expédition, ni délai décomposé — donc elle entre comme base à combiner. Au passage, **la formation se contredit d'un module à l'autre** : son module « Passage en marque » propose des astuces pour cacher l'origine chinoise, son module de fiqh exige d'informer. Le second a raison au sens du gate.
+  - `Zakat commerciale` comble un sujet **absent du vault entier**. Ce qui se promeut sans qualification est la conséquence de trésorerie : l'assiette porte sur le **stock évalué au prix de vente**, donc une provision annuelle apparaît au moment exact où une niche passe en stock. Effet de calcul non prévu par l'arbitrage de la veille : **une dette fournisseur non payée se soustrait de l'assiette**.
+  - `Prestataire et sous-traitance` retient de l'Ijara ce qui nous concerne — règle de compétence, sous-traitance permise par défaut sauf clause ou style propre, donneur d'ordre seul responsable — et établit qu'un **service différé se paie licitement à crédit**. L'arbitrage « achat à terme » du matin portait sur la marchandise ; les transitaires, sociétés de CQ et agences relèvent d'un raisonnement distinct, pas d'une extension.
+- **Le module Retargeting ferme une boucle et en ouvre une autre.** Il pose que **qualifié ≠ chaud** — le vault confondait les deux — et que 97 à 99 % des clics payés ne convertissent jamais. `Lead magnet` répond à la même perte par l'autre bout : « avoir une audience, c'est toujours mieux qu'avoir du trafic ». Recibler (payant) et capturer (gratuit) sont deux réponses au même constat, et **aucune des deux sources ne mentionne l'autre**.
+- **Deux `contredit` classés, remontés, non tranchés.**
+  1. **Le reciblage est à cheval sur les cerveaux 01 et 05** : matière première Google, exécution Meta/TikTok. `CLAUDE.md` range la rétention en 05 « par adjacence » au motif inverse — la base monétisée serait celle que la publicité a payée. Premier cas du corpus où les deux cerveaux d'acquisition travaillent la **même audience**. Trois issues écrites dans la fiche META ; la troisième (graduer un cerveau RÉTENTION) reste bloquée par sa propre condition, aucun store n'étant live.
+  2. **« Coller le top 3 dans un assistant » produit par construction un contenu sans gain d'information**, contre le socle Quality Rater Guidelines du 24/08. Proposition non tranchée : la méthode entre comme **inventaire de couverture**, jamais comme plan de rédaction final.
+- **Six fiches de réconciliation écrites, zéro promotion.** MERE 1 confirme / 1 précise / 3 ajoute · INTENTION 2 confirme / 2 précise / 3 ajoute / 1 contredit · META 3 ajoute / 1 contredit · TECHNIQUE 2 ajoute · NICHE 1 précise / 1 ajoute · CREATION 1 ajoute. Rien n'est écrit dans un cerveau — c'est le travail séparé qui suit l'arbitrage.
+- **Trois manques nommés par cette passe, qu'aucun fichier ne couvre** : aucune procédure de **pixel Meta/TikTok** (la balise Google et le Consent Mode sont couverts, les pixels sociaux non) · aucune procédure de **lead magnet** (ni format, ni emplacement, ni séquence — `Flows email` suppose une liste déjà pleine) · le **rythme d'acquisition des backlinks** comme signal, qui se lit chez un concurrent aussi bien que chez soi.
+- **Contrôles passés** : `check_frontiere.py` en code 0, `graph_audit.py` à **0 violation de la discipline de liens**, intra-lobe 88 %, aucune des 9 pages neuves en orphelin, aucun lien cassé introduit. Liens orphelins corrigés au passage dans 6 pages sources (`[[Ad creative]]` → `[[Hook body CTA]]`, `[[Marge]]` → `[[Valeur perçue et marge x3]]`), dont 3 hors périmètre de cette passe, orphelines depuis leur propre ingest.
+
+**Prochaine étape** : deux arbitrages à rendre (reciblage 01/05 · top 3 en inventaire ou en plan), puis promotion effective des lignes `ajoute`/`précise` vers les six cerveaux. Le dossier `Niches/arbre-a-chat/` n'a pas bougé — la fiche technique du sourcing 59,39 € reste à lever.
+
+---
 
 ## [2026-08-27] — L'arc de retour branche Ads : cinq arbitrages tranchés, la grille et trois cerveaux enrichis
 
