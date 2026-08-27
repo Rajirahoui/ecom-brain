@@ -219,6 +219,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/Fullstack (thème Shopify)|Fullstack (thème Shopify)]] — thème alternatif hors Theme Store, partenaire La Meute ; candidat au déblocage du chantier socle thème, question ouverte.
 - [[wiki/entities/Alibaba|Alibaba]] — la fiche acheteur est visible du vendeur ; Trade Assurance plafonnée par usine ; Accio, l'IA interne, pour trouver usines et transitaires.
 - [[wiki/entities/Kalodata|Kalodata]] — CA mensuel par produit sur TikTok Shop US ; source de preuve de ventes, non câblée au vault.
 - [[wiki/entities/TikTok Shop|TikTok Shop]] — observatoire US, jamais la version FR ; se lit via Kalodata.
@@ -264,6 +265,9 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Fuite de conversion|Fuite de conversion]] — « mieux vaut être sûr qu'il n'y a aucun trou dans la raquette plutôt que d'améliorer cette raquette » ; le biais est d'attention, et aucune boutique n'en est exempte.
+- [[wiki/concepts/Position moyenne|Position moyenne]] — ne veut rien dire au niveau site ni page, seulement au mot-clé ; ignore les encarts ; la SERP bouge toute seule. Filtre > 9,9 pour la file page 2 → page 1.
+- [[wiki/concepts/Balise title|Balise title]] — critère de positionnement direct, contrairement à la meta description qui n'agit que sur le clic ; Google tronque **en pixels**.
 - [[wiki/concepts/Payment terms|Payment terms]] — l'escalier 30/70 → 100 % à 60 j après réception ; le solde impayé est ce qui rend le contrôle qualité opposable. Chaîne PI → PO → CI.
 - [[wiki/concepts/Contrôle qualité tiers|Contrôle qualité tiers]] — 200-300 USD par production (SGS, Intertek, QIMA), **payé avant le solde** ; sample de référence renouvelé, pièce archivée par production, audit annuel.
 - [[wiki/concepts/3PL|3PL]] — Chine ou France : un arbitrage de **trésorerie** avant d'être un arbitrage de vitesse. Un bon 3PL branche une app, pas un Excel ; compte prépayé, solde à zéro = commandes bloquées.

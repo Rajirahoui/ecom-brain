@@ -7,7 +7,7 @@ cerveaux: [TECHNIQUE, CREATION, INTENTION]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-11
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [cro, metrique, conversion, google-shopping]
 ---
 
@@ -39,6 +39,24 @@ Le taux de conversion est la part des visiteurs qui achètent : conversions / cl
 
 - 1,2 % — taux de conversion lu à l'écran sur un produit réel (71 € de dépense, 125 clics, ROAS 0,63) — vidéo publiée 2025-01-16 — `asserted` — (source: [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12). Valeur d'illustration sur une seule référence, pas un repère de marché.
 - Tunnel sain : ajout au panier **8-10 %** → paiements atteints **4 %** → conversion **2 %** — 2026-08 — `asserted` — (source: [[wiki/sources/2026-08-26-la-meute-app-google-ads-16-apres-le-lancement]] @00:04:15)
+
+### Ce dont il dépend, au-delà du site (2026-08-27)
+
+⭐⭐ **Un taux de conversion ne se lit jamais globalement** — les analytics agrègent toutes les sources et tous les produits. Il dépend d'au moins cinq variables extérieures au site :
+
+- la **qualité du trafic**, donc l'acquisition ;
+- le **prix** — « une boutique qui vend des produits très chers aura un taux beaucoup plus faible » ;
+- le **marché et la profondeur du besoin** — plus le besoin est urgent, plus le taux monte ;
+- l'**autorité de la marque** (parutions presse, notoriété) ;
+- le **cycle d'achat**, avec une gradation nette : découverte < retargeting < email capturé < client fidélisé.
+
+S'y ajoutent l'**appareil** — le taux est souvent **deux fois plus élevé sur ordinateur que sur mobile**, moins d'attention disponible sur téléphone — et la **période** (soldes, fin d'année, météo selon la niche).
+
+⭐⭐ **Corollaire contre-intuitif : plus le trafic augmente, plus le taux baisse.** On dilue le cœur d'audience et on fait venir des utilisateurs moins qualifiés, qui demandent plus d'éducation. **Une baisse de taux pendant une montée en trafic n'est pas un signal d'alerte.** C'est le pendant CRO du « gagner des positions et perdre des impressions » côté SEO : un indicateur se dégrade sans qu'il y ait de défaut.
+
+**Conséquence pour les seuils du vault** : le barème du SHIP GATE (8-10 % → 4 % → 2 %) oriente la recherche d'un défaut, il ne prononce pas de verdict — un store à panier élevé qui convertit à 1 % n'est pas nécessairement défaillant (source: [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-10-15-build-tests-et-conversion]] @00:01:40) `asserted`.
+
+⭐ **« Les fondations dépassent les fonctionnalités »** — proposition de valeur, bénéfices, angle, visuels produit, offre passent avant tout ce qui est « gadget et parasite le e-commerce, surtout quand on débute et qu'on a l'impression que tout est important » (@00:03:14) `asserted`.
 
 ## Sources
 

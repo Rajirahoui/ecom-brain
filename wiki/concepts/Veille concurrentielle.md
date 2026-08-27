@@ -10,7 +10,7 @@ relations:
   - {type: permet, target: "[[Angle marketing]]"}
   - {type: utilise, target: "[[Nature des campagnes Google]]"}
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [ecom, concept, veille, concurrence]
 ---
 
@@ -49,6 +49,14 @@ Ce qu'on note par concurrent : URL, visites mensuelles, **marché principal en p
 
 - **Cadence** : la source pose une veille **quotidienne** (« chaque soir je regarde mes concurrents ») ; le vault n'a aujourd'hui aucune routine récurrente, seulement des campagnes ponctuelles. Ce n'est pas un désaccord mais un manque de méthode côté vault.
 - **Limite de reprise** : la consigne de copier les textes d'annonces concurrents est un swipe file légitime, mais la source ne pose **aucune limite de véracité**. Toute affirmation reprise doit être vraie pour notre produit — le gate du vault s'applique, la source ne le porte pas.
+
+### Deux gestes ajoutés le 2026-08-27
+
+⭐⭐ **Chercher les points communs entre concurrents, pas les particularités d'un seul.** Une information qui revient au même endroit chez tous est **un standard du marché** — c'est celle-là qu'on reprend. Reprendre tout d'un seul concurrent revient à hériter de ses erreurs : « ce n'est pas parce qu'il fait quelque chose qu'il a raison », on ne connaît ni sa démarche ni sa cible (source: [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-01-09-fondations-et-contenu]] @00:02:44) `asserted`.
+
+⭐⭐ **Mesurer un concurrent par ses numéros de commande.** « Un beau site n'est pas forcément un site qui performe. » Passer commande, noter le numéro, **revenir 30 jours plus tard** et commander à nouveau : **la différence donne le nombre de commandes sur la période**. Le vault mesure aujourd'hui par le trafic et le nombre de créas — jamais par les ventes réelles (source: [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-10-15-build-tests-et-conversion]] @00:02:25) `asserted`.
+
+**S'inspirer est acceptable au démarrage** — on s'établit sur un marché. Ensuite viennent ses propres tests et le fait de **parler à ses clients**, « votre cœur de valeur numéro un » (@00:02:44) `asserted`.
 
 ## Sources
 

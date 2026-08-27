@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Backlink]]"}
   - {type: permet, target: "[[Authority Score]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-08-27
 tags: [seo, on-site, architecture, liens]
 ---
 
@@ -46,6 +46,20 @@ C'est le levier on-site le plus direct, parce qu'il ne dépend de personne d'aut
 ## Contradictions / points de vue
 
 - **Structure Hn : la source recommande l'inverse de ce qu'elle observe.** Sur la page analysée, le concurrent place le titre en H1, les produits en H2 et les titres de description en H3. L'auteur recommande l'inverse — produits en H3, titres de description en H2 — tout en admettant que « les deux ça marche » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-14-14-espionnage-et-empreinte-seo]] @00:07:58) `asserted`. À confronter au module SEO ON-SITE avant d'en faire une règle.
+
+### La règle des deux liens et le plan de site HTML (2026-08-27)
+
+⭐⭐ **Deux liens internes minimum par fiche produit** : un vers la **collection la plus profonde** du méga-menu qui contient ce produit, un vers le **produit suivant** de la même collection. Un troisième si un guide pilier à volume réel le justifie.
+
+Trois précisions qui changent l'application :
+
+- **C'est un minimum, pas une limite.** Un catalogue de 300 références peut justifier quatre liens — « ce n'est pas un chiffre qui, si on le dépasse, fait exploser le SEO ». Un seul lien gaspille la capacité de transmission.
+- ⭐ **Chaque page doit recevoir autant de liens qu'elle en émet.** Une fiche reçoit depuis sa collection, les produits connexes et les guides.
+- ⚠️ **Les liens du sitemap XML ne comptent pas** — « c'est juste un fichier qui indique à Google les URL à visiter ». Les compter donne l'illusion d'un maillage qui n'existe pas.
+
+**Deux erreurs constatées en audit** : refaire un lien déjà présent des mois plus tard sans relire l'existant, et pointer vers un produit supprimé ou bientôt supprimé. L'ancre reste descriptive, placée haut dans la description, visuellement distincte — jamais un lien sec en fin de contenu.
+
+⭐ **Le plan de site HTML est distinct du sitemap XML** — la traduction française les rend homonymes. Le premier est une **page** en pied de page, faite pour le visiteur ; le second un fichier d'URL à indexer. **Complémentaires, jamais substituables.** Usage tactique du plan de site : y loger les **collections volontairement absentes du méga-menu** (faible volume, qui y dilueraient la puissance), les guides importants et les pages hors menu. Il **réduit la profondeur de clics** et ouvre un second chemin d'accès (source: [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] @00:00:30, @00:01:05) `asserted`.
 
 ## Sources
 
