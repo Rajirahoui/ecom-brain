@@ -2,7 +2,7 @@
 type: cerveau-executant
 title: Marque — construire l'identité d'UNE niche
 cerveau: CREATION
-updated: 2026-08-11
+updated: 2026-08-27
 tags: [marque, identite, positionnement, tonalite, naming]
 ---
 
@@ -54,7 +54,14 @@ Une exception assumée : le **nom** peut rester provisoire jusqu'à l'offre. Le 
 | Disponible en `.fr` ou `.com` | vérification registrar avant tout design | nom arrêté, logo dessiné, domaine pris |
 | Aucune marque tierce, aucune imitation | recherche INPI + EUIPO | « inspiré de » — refus du gate, et illégal |
 | Ne verrouille pas la niche à un seul produit | tenir si le catalogue s'élargit d'un cran | `PlanteVerte24` quand on vendra aussi des pots |
+| Porte la marque avant le mot-clé | le nom tient-il comme marque sans le mot-clé ? | EMD pur : `sac-cabine.com` — lisible comme site jetable (décision du 27/08 ci-dessous) |
 | Pas de promesse dans le nom | un nom qui promet devient une allégation | `SommeilGaranti`, `Minceur…` |
+
+> [!check] Arbitrage de Raji du 2026-08-27 — le mot-clé dans le nom : un bonus résiduel, jamais un motif
+> La question « faut-il un nom de domaine contenant le mot-clé de la niche » (*exact match domain*) est tranchée. **Ce n'est pas une pénalité** — le filtre que Google applique depuis 2012 visait les abus, domaines à rallonge et achat en masse pour saturer les résultats, pas l'usage normal d'un nom qui contient un mot. **Ce n'est pas non plus un levier** : le bonus est résiduel et **décroît avec le temps**.
+> **Règle qui en découle : le nom se choisit sur le branding, et le mot-clé ne sert qu'à départager deux candidats équivalents par ailleurs.** Il ne motive jamais un choix à lui seul, et aucune stratégie d'acquisition ne se fonde dessus.
+> **Trois familles, et l'ordre de préférence.** Le **semi-EMD** est le compromis retenu — un mot-clé plus un élément de marque, sur le modèle *Gym Shark* (« Gym » pour le terme, « Shark » pour la marque) : il garde le résidu de bonus tout en restant un nom qu'on peut porter. Le **branding pur** est également valide et n'a rien à racheter. L'**EMD pur** (`sac-cabine.com`) est celui qu'on évite — non pour le SEO, mais parce qu'« ça fait un peu dropshipping, un peu site jetable », ce qui contredit le modèle une niche = une marque = un store.
+> **Procédure de repli, dans l'ordre** : tenter le semi-EMD ; si le terme exact est pris, garder un des deux mots et changer l'autre ; ajouter un article devant ; sinon partir sur un nom brandé, en y calant un mot-clé si c'est naturel. Une conséquence d'architecture à ne pas oublier : **le mot-clé porté par le domaine sature la page d'accueil et ne peut plus devenir une collection** (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO.md` § 5). Sources et divergences : `wiki/concepts/Exact match domain`.
 
 > [!warning] Allégation dans le nom
 > Un nom qui contient une promesse de résultat (santé, minceur, gain) transforme chaque page du store en allégation. Meta et Google refusent, et le gate aussi. Le nom décrit ou évoque — il ne promet pas.
@@ -146,6 +153,7 @@ La promesse se formule ici, **sous** les planchers de l'opérateur (`00_CERVEAU_
 
 - [ ] `BRIEF NICHE` § 0 complet, aucun `<…>` restant.
 - [ ] Nom vérifié : domaine libre, aucune antériorité INPI/EUIPO, aucune promesse dans le nom.
+- [ ] Choix de nom arbitré **sur le branding** ; si un mot-clé y figure, c'est un bonus résiduel assumé et non le motif du choix (décision du 27/08).
 - [ ] Mission étroite — elle ne pourrait pas servir à la niche voisine.
 - [ ] Valeurs : 5 maximum gate compris, chacune passant les 4 tests, avec preuve observable sur le store.
 - [ ] Positionnement échouant au test de substitution du nom d'un concurrent.
