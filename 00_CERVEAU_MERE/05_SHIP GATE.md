@@ -1,7 +1,7 @@
 ---
 type: ressource
 title: SHIP GATE — checklist GO/NO-GO avant live
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [ecom, gate, cro, seo, perf, brand]
 ---
 
@@ -35,6 +35,7 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 - [ ] Zéro texte lorem/placeholder, zéro lien mort, zéro page vide
 - [ ] Pages légales complètes : mentions légales, CGV, politique de retour (rétractation 14 j EU), confidentialité (RGPD), livraison
 - [ ] Le store pourrait passer pour une marque, pas pour un dropship monté en 2 h
+- [ ] **Collecte d'avis réelle en place** (app d'avis ou avis vérifiés Merchant Center) : la procédure existe avant le premier client — 90 % des concurrents n'exploitent pas la rubrique, mais un avis non collecté ne s'invente jamais (HALAL § 3)
 
 ## 2. 💰 CRO — chaque écran pousse vers l'achat
 
@@ -45,6 +46,10 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 - [ ] Friction checkout minimale : paiement express activé, frais de port annoncés avant le checkout
 - [ ] Un seul objectif par page — pas de liens qui fuient hors du funnel sur la page produit
 - [ ] Panier/checkout testés de bout en bout (commande test)
+- [ ] **Balise de conversion vérifiée par la commande test** : valeur réelle en EUR, un seul événement par commande — une balise mal posée ne casse rien de visible mais fausse l'algorithme et toute lecture post-lancement (détail : `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google.md` § 6)
+
+> [!note] Barème de lecture post-lancement (2026-08-27) — pas un critère de gate, un diagnostic
+> Le gate vérifie que le store *peut* convertir ; ces seuils disent où chercher quand il ne convertit pas : **ajout au panier ≥ 8 %, idéalement 10 %**, puis division par deux à chaque étape — **~4 % paiement atteint, ~2 % conversion finale**. Sous 8 % au panier, le problème est l'offre, la navigation ou l'incompréhension du produit — **jamais la campagne**. Sources : `wiki/concepts/Règle du funnel divisé par deux`.
 
 ## 3. 🔍 SEO — le store peut gagner du trafic gratuit
 

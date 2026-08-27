@@ -2,7 +2,7 @@
 type: methode
 title: Structures de campagnes Google — Search, Shopping, Performance Max
 cerveau: INTENTION
-updated: 2026-08-22
+updated: 2026-08-27
 tags: [google-ads, merchant-center, performance-max, consent-mode]
 ---
 
@@ -50,6 +50,9 @@ Les écrans de l'interface où se posent réellement les réglages du § 3, et q
 1. **Search Marque** (défense, budget faible) + **Shopping standard** sur le catalogue → on apprend quelles requêtes convertissent réellement, avec des données lisibles.
 2. **Search Générique** sur les requêtes transactionnelles identifiées dans la carte de mots-clés, une fois que les termes de recherche du Shopping ont confirmé lesquelles valent la peine.
 3. **Performance Max** seulement une fois qu'il existe un historique de conversions propre et un flux sans erreur.
+
+> [!check] Décision du 2026-08-27 — le séquencement reçoit ses chiffres (refonte La Meute, branche Ads)
+> L'ordre ci-dessus était qualitatif ; la source le chiffre, et les nombres sont compatibles avec ce qui est écrit : **Shopping = 80 % du budget** au lancement · **Search acquisition = 20 %**, structurée **par collection** — la chaîne mots-clés → collections du méga-menu → campagnes Search est continue, un groupe par collection · **branding seulement quand la marque a son propre volume de recherche** (avant, il n'y a rien à défendre) · **Performance Max seulement quand le taux d'impression Search atteint 80-95 %** — c'est le premier seuil chiffré de bascule du vault, il précise « un historique de conversions propre » sans le remplacer : les deux conditions se cumulent. Valeurs de la source, à recalibrer sur nos données dès qu'une niche aura tourné. Sources et divergences : `wiki/concepts/Campagne Search`, `wiki/concepts/Campagne Shopping`.
 
 Raison de fond, qui vaut au-delà de la qualité de l'apprentissage : Shopping standard **rend l'arbitrage possible**, Performance Max le retire. Couper une référence, baisser une enchère ou isoler un gagnant — les trois gestes de [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Pilotage_Encheres_et_Coupe|Pilotage enchères & coupe]] — supposent tous une campagne où l'on décide encore. Aucun seuil de bascule n'est chiffré, ni en volume, ni en durée, ni en dépense : le critère reste « un historique de conversions propre », et il le reste tant que personne n'a mesuré autre chose.
 

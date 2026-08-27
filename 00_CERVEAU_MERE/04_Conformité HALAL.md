@@ -1,7 +1,7 @@
 ---
 type: ressource
 title: Conformité HALAL (Bai Salam) — e-commerce
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [ecom, halal, gate]
 ---
 
@@ -47,7 +47,7 @@ tags: [ecom, halal, gate]
 - [ ] Urgence autorisée : promo de lancement à date de fin réelle et respectée, stock réellement limité, prix qui montera vraiment.
 
 > [!check] Décision du 2026-08-15 — la permanence suffit à établir la fausse urgence
-> Le gate ne demande plus qu'on démontre le trucage du dispositif. Il suffit d'établir la permanence de la remise : deux observations datées à deux moments distincts, montrant chacune une réduction en cours sous un prétexte différent, valent constat. Le prix barré est alors le prix réel maquillé, et la ligne « prix barré n'ayant jamais été pratiqué » de `01_Constantes_Operateur` §2 s'applique sans discussion supplémentaire. Le test vaut dans les deux sens : il refuse le dispositif chez nous, et il qualifie ce qu'on observe chez un concurrent avant de lui emprunter quoi que ce soit — d'un site tenu en exemple, on reprend la méthode, jamais les dispositifs de conversion. Sources et divergences : `wiki/concepts/Fausse urgence`.
+> Le gate ne demande plus qu'on démontre le trucage du dispositif. Il suffit d'établir la permanence de la remise : deux observations datées à deux moments distincts, montrant chacune une réduction en cours sous un prétexte différent, valent constat. Le prix barré est alors le prix réel maquillé, et la ligne « prix barré n'ayant jamais été pratiqué » de `01_Constantes_Operateur` §2 s'applique sans discussion supplémentaire. Le test vaut dans les deux sens : il refuse le dispositif chez nous, et il qualifie ce qu'on observe chez un concurrent avant de lui emprunter quoi que ce soit — d'un site tenu en exemple, on reprend la méthode, jamais les dispositifs de conversion. **Argument technique (2026-08-27), à ressortir quand la tentation revient** : une promotion permanente est **neutralisée par Google** — prix barré en place toute l'année, l'algorithme le détecte, ne l'affiche pas en Shopping et pénalise la promo non justifiée. Le prix barré permanent n'est pas seulement interdit, il est **inopérant**. Sources et divergences : `wiki/concepts/Fausse urgence`.
 
 ## 5. Les images
 
@@ -65,7 +65,7 @@ tags: [ecom, halal, gate]
 - [ ] **Fournisseur fiable** identifié et testé (délais réels vérifiés).
 
 > [!check] Décision du 2026-08-15 — un store n'a qu'une écriture du délai, et elle montre ce qu'elle additionne
-> Trois choses ne se publient pas. Un total nu, qui cache ce dont il est la somme. Un délai approximatif — « environ », « en moyenne », « généralement » sont des mots qui n'engagent à rien et qui ne passent donc pas le gate. Et une seconde formulation du même délai : le store rédige la sienne une fois, avec la part de préparation et la part de transport lisibles séparément, puis la reprend telle quelle partout où il parle de livraison — aucun endroit ne mérite une version raccourcie « pour ne pas alourdir », et c'est cette version raccourcie qui crée l'écart entre ce que l'acheteur lit, ce que le vendeur tient et ce que le vault a déclaré aux plateformes. Le délai n'est publiable que tant qu'il reste constaté : un changement de fournisseur, de transporteur ou une saison chargée le remet à l'état d'hypothèse, et il le reste jusqu'à la commande suivante réellement reçue. Le plafond de 30 jours est propre au vault — aucune source ne l'impose, il ne tient que du gate. Sources et divergences : `wiki/concepts/Délai de livraison annoncé`.
+> Trois choses ne se publient pas. Un total nu, qui cache ce dont il est la somme. Un délai approximatif — « environ », « en moyenne », « généralement » sont des mots qui n'engagent à rien et qui ne passent donc pas le gate. Et une seconde formulation du même délai : le store rédige la sienne une fois, avec la part de préparation et la part de transport lisibles séparément, puis la reprend telle quelle partout où il parle de livraison — aucun endroit ne mérite une version raccourcie « pour ne pas alourdir », et c'est cette version raccourcie qui crée l'écart entre ce que l'acheteur lit, ce que le vendeur tient et ce que le vault a déclaré aux plateformes. Le délai n'est publiable que tant qu'il reste constaté : un changement de fournisseur, de transporteur ou une saison chargée le remet à l'état d'hypothèse, et il le reste jusqu'à la commande suivante réellement reçue. Le plafond de 30 jours est propre au vault — aucune source ne l'impose, il ne tient que du gate. **Précision du 2026-08-27 — la période qui met le délai en défaut est connue d'avance** : le Nouvel An chinois, et chaque partenaire — usine, agent, transitaire — a **son propre calendrier** d'arrêt. Règle : relever les dates en amont, puis **changer le délai affiché avant la période** ou cesser de vendre les références concernées. Annoncer un délai qu'on sait intenable est un mensonge, pas un aléa. Sources et divergences : `wiki/concepts/Délai de livraison annoncé`, `wiki/concepts/Nouvel An chinois`.
 
 ## 7. Le service après
 

@@ -1,0 +1,85 @@
+---
+type: transcript
+title: "9. Comment bien calculer sa vraie marge produit ?"
+module: "Passage en marque"
+source: "La Meute — app.lameuteecom.com"
+source_url: "https://app.lameuteecom.com/formation/9e138c0b-84b2-41ef-bbcd-58562555ec40"
+duree: 00:12:33
+capture: 2026-08-27
+methode: whisper (whisper-large-v3-turbo)
+mots: 2981
+tags: [ecom, raw, transcript, la-meute-app]
+---
+
+# 9. Comment bien calculer sa vraie marge produit ?
+
+> Passage en marque · leçon 9 · 00:12:33
+**[00:00:00]** Ok ok, salam alaykoum, on va voir dans cette vidéo ensemble comment calculer au centime près sa marge pour être sûr d'être bénéficeur de son business et d'avoir un business qui est sain. Ça c'est une feuille de calcul que j'ai faite moi-même juste pour vous expliquer comment ça fonctionne mais je vous recommande de soit en faire une vous-même meilleure ou soit utiliser le chat GPT ou directement régler sur internet pour trouver des feuilles de calcul qui vous permettront de calculer vos marges.
+
+**[00:00:23]** Le mieux c'est d'en avoir une automatisée ça vous permettra vraiment de gagner du temps en sachant que vous vous êtes avec beaucoup de produits beaucoup de références ce qui fait que vous avez beaucoup de produits à calculer les marges en sachant que ça ça va être vraiment utilisé sur vos best-sellers. Le reste de votre site c'est intéressant juste de connaître approximativement vos marges mais vraiment là où ça va être important d'utiliser ces feuilles de calcul c'est sur vos best-sellers donc si vous en avez plusieurs il y a beaucoup de taf.
+
+**[00:00:44]** Pour ce faire en fait vous allez dupliquer les feuilles à chaque fois pour chaque produit comme ça vous avez dans un seul doc vous avez tous vos produits et chaque feuille vous la nommez avec le même nom que sur votre site internet le nom du produit comme ça vous pouvez tout traquer ici. Et en fait c'est toujours la même chose. Ce qui est important c'est que mettre le nom du produit à chaque fois en fonction du produit, mettre le prix de vente du produit TTC et la TVA applicable ici c'est la TVA à l'import donc la TVA qui va être à l'importation du produit.
+
+**[00:01:13]** Je ne parle pas de la TVA sur le prix de vente parce que normalement vous à votre stade vous n'avez pas forcément aucun cas de TVA à comptabiliser sur votre prix de vente. Par contre une fois que vous serez redevable de la TVA là il faudra dans votre calcul de marge prendre en compte la TVA qui est de 20% et donc forcément vos marges sont différentes donc il faudra recalculer à chaque fois pour chacun de vos produits.
+
+**[00:01:30]** Là la TVA c'est la TVA applicable sur l'importation de vos marchandises et en fait elle est déjà comprise dans votre prix de transport quand votre agent vous le donne. En sachant que là moi je prends le cas où admettons on ship depuis la Chine donc on a un agent en Chine qui stocke pour nous notre marchandise et qui ship depuis la Chine parce que c'est vraiment la configuration que je vais vous recommander quand on débute.
+
+**[00:01:48]** C'est la plus simple c'est la qui demande le moins de prise de tête et le moins de connaissances et il y va en 3 à 5 jours avec la méthode la plus rapide ça marche super bien les prix sont intéressants donc je vous recommande vivement de commencer comme ça et après vous pourrez optimiser peut-être en stockant en France et en shipant depuis la France. Mais au début ça fait largement et même ça peut faire à vie en fait c'est très très bien c'est en fonction de chacun.
+
+**[00:02:08]** Donc le 22% pourquoi c'est 22% et pas 20% alors que la TVA l'apport de bas c'est 20% en France tout simplement parce que moi dans mon cas j'ai pas de numéro EORI c'est un numéro en fait qui est obligatoire pour apporter de la marchandise. En l'occurrence quand on fonctionne comme ça en shipant les produits de 1 à 1 au client depuis la Chine il y a moyen de passer sur le numéro EORI de votre agent c'est comme ça qu'ils font mais forcément ils vous taxent une petite taxe en plus parce qu'il y a tout le travail derrière et ils utilisent leur nom et leur numéro à eux.
+
+**[00:02:35]** Donc c'est un peu plus mais en fait si vous avez un numéro EORI vous pouvez le donner à votre agent et ça sera plus que 20% pas 22%. Donc voilà c'est à noter. En fait ce que je vais faire ici c'est vraiment que je vais noter tous les coûts qui sont compris dans le prix final en fait qui font que ça réduit votre marge. En fait tous les coûts qui vont être comptabilisés pour bien calculer votre marge. Il y en a beaucoup ils oublient beaucoup de coûts.
+
+**[00:03:00]** Donc le coût du produit, le coût du contrôle qualité, le coût du transport de Chine à France, les commissions Shopify et Stripe et les frais Stripe aussi parce que Stripe il facture des frais et il facture aussi une commission. Et après je sais avec ça combien tout ça ça me coûte et je connais mon prix de vente. Donc en fait j'ai mon prix de vente, j'enlève tous les coûts et je sais combien je fais de marge. Là c'est dans le cas où on fait de l'organique et qu'on n'a pas là bien sûr que j'ai pas pris en compte les ads, c'est dans le cas où on fait du SEO.
+
+**[00:03:29]** Après bien sûr si vous avez des coûts en ads, vous allez les rajouter. Que ce soit du Google, Facebook, peu importe vous allez les rajouter. Et s'il y a des coûts influenceurs, si vous avez des coûts prestataires, vraiment il faut tout noter. Donc c'est super important, vous pouvez utiliser des outils comme Triple Whale, T-R-I-P-L-E, Whale, donc W-H-A-L-E. C'est gratuit et ça vous permet de traquer votre profit journalier avec en fait toutes vos datas qui sont mentionnées.
+
+**[00:03:52]** Là plus vous pouvez connecter ça à votre Google Ads ou votre Facebook Pixel, votre Facebook Pixel ou je sais plus comment ils appellent ça exactement. En gros ça se connecte directement plutôt, je ne sais pas si c'est le Pixel, mais à votre compte en fait Facebook. Et ça récupère les données et ça permet de vous dire combien vous avez fait de marge exactement aujourd'hui. En fonction de combien vous avez dépensé en pub et tous les autres coûts qui sont mentionnés là.
+
+**[00:04:16]** Et après si vous avez des coûts fixes, tels que des employés, tels que des prestataires chaque mois que vous payez, aussi vous allez les noter. Donc ça vous permet d'avoir vos marges vraiment au searching prêt. Donc je vous le recommande, là vous pouvez déjà faire le calcul de marge au moins avec tous les coûts que vous connaissez. En organique, pour savoir en organique vous êtes profitable à combien. Et après derrière vous pouvez rajouter les autres coûts qui viendront en marketing ou autre sur Triple Whale.
+
+**[00:04:40]** Et comme ça vous pourrez traquer au jour le jour votre profit. En sachant que moi je recommande de marger en organique à facile 70% minimum. 70-60% minimum. Comme ça si vous faites des ads vous serez profitable à peut-être 30%. Ça va dépendre. Et vous aurez des marges saines. Parce que si vous margez à 40-50% en organique et après vous voulez faire des ads vous allez avoir des marges trop basses. Surtout si pour avoir un client et convertir un client ça vous coûte cher.
+
+**[00:05:09]** Vous pouvez retrouver à avoir quasiment des break-even. Et c'est plus du tout intéressant. C'est pas ce qu'on recherche. Ça c'est surtout sur vos best-sellers je parle. Surtout sur vos best-sellers. Parce que généralement si vous faites des ads ça va être surtout sur vos best-sellers. Mais sur le reste des produits s'ils sont à 50% à 40% en organique. Et vous savez que vous n'allez pas faire de ads dessus vu que ce n'est pas des best-sellers.
+
+**[00:05:26]** Il n'y a pas de problème. Là je parle vraiment de vos best-sellers. Donc les coûts en fait on a le sac. Moi pour les coûts je vous recommande de noter. Parce qu'en fait tous les coûts que vous allez avoir ça va être généralement USD tout le temps. Donc il faut les noter en USD. Et après il faut faire la conversion. Vous pouvez utiliser ce site là xe.com pour en fait faire la conversion au jour le jour en euros. Parce que moi j'aime bien calculer mes marges en USD.
+
+**[00:05:47]** Et avoir aussi combien ça me fait en euros. C'est intéressant d'avoir les deux. Tout en sachant que vos marges en euros en fait le taux de change au quotidien il va changer. Mais en fait aujourd'hui vous pouvez marger à 50% en euros en fonction de votre conversion depuis l'USD. Et le lendemain vous pouvez marger peut-être au lieu de 50% vous margerez à 47% ou plus. Ça va dépendre. C'est pour ça en fait ce qui est intéressant de faire c'est que les coûts que vous mettez là c'est les coûts que vous avez payé au moment où vous avez fait la chose.
+
+**[00:06:14]** Au moment où vous avez passé soit la commande soit au moment où vous avez fait le cote de qualité soit au moment où vous avez payé le shipping. Bon ça commission ça ne bouge pas. Pourquoi ? Parce que par exemple là mettons j'ai passé ma commande de sac à dos et j'ai fait le contrôle qualité et j'ai ship. Bon le shipment ça change tous les jours vous shippez des commandes donc ça c'est pas très grave. Pas besoin de vous prendre la tête.
+
+**[00:06:33]** Vous laissez le premier shipment et chaque mois vous mettez à jour. On va dire. C'est pas très important. Même vous mettez comme vous voulez. Ça c'est un truc qui va tellement bouger que c'est pas changeable à chaque fois. Mais c'est surtout important de mettre à jour. A chaque fois que vous achetez du nouveau stock mettre à jour au moment où vous avez payé votre stock combien ça vous a coûté en euros votre stock. Enfin l'unité en euros.
+
+**[00:06:54]** Pour savoir est-ce que là vous avez un meilleur taux. C'était plus favorable pour vous ou c'était moins. Ça vous permet derrière aussi vu que vous avez fait ça de pouvoir négocier sur le taux. Parce que vous savez exactement que là c'était moins intéressant. Là c'était plus intéressant. Ça vous permet de suivre. Est-ce que réellement le taux est intéressant à chaque commande. Ou pas. La même chose pour le contrôle qualité.
+
+**[00:07:14]** C'est intéressant de savoir comment ça vous a coûté en euros. En fonction du moment où vous avez fait le contrôle qualité. Vous avez payé en USD. Vous faites le change. Et vous voyez est-ce que c'était plus ou c'était moins. C'est intéressant de suivre. Et le transport que je vous disais. C'est un peu moins. C'est plus compliqué. Tous les jours vous shippez des commandes. Donc forcément. Et vous shippez je ne sais pas combien de commandes.
+
+**[00:07:29]** Donc ça va être un peu plus compliqué de traquer. Donc en USD ça ne bouge pas. Vous l'aurez compris. Hormis si vous négociez. Ou hormis s'ils augmentent le prix. Vous le notez. USD et Euro. La même chose. Le contrôle qualité. Vous le notez. En USD ça revenait à combien. Et en Euro ça revenait à combien. La même chose pour le transport. En moyenne ça vous revient à combien. Et en moyenne ça vous revient à combien d'euros.
+
+**[00:07:51]** En sachant qu'ici on va mettre à l'unité. En fait. Parce que vu qu'on calcule les marges. Pour un produit. C'est logique. On va calculer. Donc on va regarder. Combien ça nous a coûté. Pour un produit. Le sac à dos. Le contrôle qualité par produit. Et le transport par produit. En sachant que moi. Je note aussi. Le coût que j'ai eu. En fonction de quoi. Par exemple. Là c'est 3,65 USD. Pour 1000 pièces. Mais si je commandais.
+
+**[00:08:13]** Si je mettais juste 3,65 USD. Je ne sais pas. Si j'ai eu 3,65 pour combien de pièces. Est-ce que c'est pour 10 000 pièces. Est-ce que c'est pour 1000 pièces. Donc derrière. Je ne sais pas. C'est par rapport à quoi en fait. 3,65 USD. Ça ne sert à rien. Mais ça ne s'est pas intéressant. Si je ne sais pas combien. C'était de pièces. Donc c'est pour ça que vous le mettez à côté. La même chose pour le contrôle qualité. C'était pour moins de pièces.
+
+**[00:08:37]** Et le transport. Ça. Ce n'est pas important. Il n'y a pas besoin. Ensuite. Comme je l'ai dit. Une fois que vous avez tout noté. Vous avez tout mis à jour. À ce moment-là. Vous pouvez rassembler tout ça. Et ça vous donne. Votre prix total. Votre coût total. Et vous avez juste à le. Soustraire. Donc ce coût. Du coût prix final. Et vous avez votre marge. Donc. Moi personnellement. Ce que je vous recommence. C'est vraiment le basique au basique.
+
+**[00:09:06]** Mais après forcément. Plus on arrive à déconstruire. Les coûts. Plus on arrive à optimiser. Sur les marges. Et c'est ce que j'ai noté ici. Essayez de déconstruire. Au maximum. Chaque dépense. Pour savoir où négocier. Parce que par exemple. Le shipping. Il faut savoir que dans le shipping. Il y a plusieurs choses à prendre en compte. Il y a la TVA. Il y a. Les différentes taxes. Il y a les différents frais de manutention.
+
+**[00:09:28]** Il y a le coût du shipping en lui-même. Donc en fait. Tout ça. Lorsque vous l'avez déconstruit. Donc si vous. Et ça vous demande à votre agent. Est-ce que tu peux me donner. Chaque poste des dépenses. Sur le coût total que tu m'as donné. Mettons. Il vous a donné un coût de shipping à 6 euros. Vous lui dites. Bah écoute. Enfin. Si USD. Vous lui dites. Sur les 6 USD. C'est quoi. Chaque truc. C'est qu'on va. En gros. Sur les 6 USD.
+
+**[00:09:46]** Il y a combien. Que c'est de la. Ça revient. A combien. C'est des taxes. Combien. C'est le shipping. Combien. C'est la manutention. Et les frais. Que tu me fais payer. Dû. A la gestion. De ton. Comment dire. Le fait de faire le pick and pack. Peut-être. Le fait de mettre dans le colis. De ship. Tout ça. Les frais de manutention. Ça revient à combien. Tout ça. C'est important. Parce que forcément. Plus vous êtes au courant.
+
+**[00:10:08]** De chaque poste de dépense. Plus vous pouvez négocier. Chaque chose. Individuellement. Parce que si vous donnez. Un prix de shipping. A 6 euros. Vous savez même pas. Pourquoi c'est 6 euros. Est-ce que c'est parce que. Le shipping c'est cher. Ou est-ce que c'est parce que. La manutention. C'est cher. Est-ce que c'est parce que. Les taxes sont élevées. Donc si c'est une taxe qui est élevée. Si vous ne savez pas. Ou vous ne savez pas.
+
+**[00:10:24]** Où faut négocier. Si vous savez. que c'est les taxes. Qui sont élevées. Donc là. Je peux peut-être négocier sur les taxes. Par exemple. Comme dans mon cas. Faire un numéro E. Pour réduire la TVA. Peut-être qu'il y a moyen de négocier. Avec mon agence. Ou autre chose. Donc en fait. C'est important de connaître. Où on paye. Pour négocier. La même chose. Sur le sac à dos. Là c'est 3,65 USD. Le sac à dos. Pour 1000 pièces.
+
+**[00:10:41]** Mais en fait. Dans ce 3,65 USD. Qu'est-ce qui revient à quoi ? Est-ce que. Il y a peut-être. 2 USD. Ça revient. Au matériau. Et c'est quoi ces matériaux. Comme ça. Si je les connais. Je peux négocier chaque matière. Et le reste. Est-ce que peut-être. C'est la manutention. Et le reste. Peut-être. C'est. Je ne sais pas. Tout ce qui est. Pour supporter les coûts fixes. De l'usine. En fait. C'est important de décomposer.
+
+**[00:11:04]** Chaque prix. Pour pouvoir négocier. Chaque chose. Du prix. Alors que. Lorsque vous avez un prix global. Vous ne savez pas. A quoi ça correspond ce prix. Pourquoi 3,65 USD. Est-ce que c'est les matières premières. Qui sont chères. Qui sont élevées. Est-ce que c'est juste le coût. De production. Donc le coût. Pour payer les employés. Qui est élevé. Et donc forcément. Le prix monte. Et ça. Si vous n'avez pas demandé. Qu'on vous le décompose.
+
+**[00:11:25]** Et vous même. Vous n'avez pas cherché. A poser des questions. A vous renseigner. Vous ne saurez pas. Et vous ne saurez pas. Comment négocier. Et le contrôle qualité. Bon c'est la logique. Il n'y a pas forcément. A décomposer. Vu que c'est un contrôle qualité. Et donc. Ça c'est juste. Essayer de trouver. Le prix le plus intéressant. Pour bien sûr. Des entreprises qui sont sérieuses. Qui font des contrôle qualité. Détaillées.
+
+**[00:11:42]** Voilà. C'est important. Plus vous décomposez. Plus vous pourrez négocier. Et par exemple. Pour le shipping. On peut encore plus décomposer. Lorsque par exemple. On ship. Notre stock en France. Et après on ship. Vient trop. Elle de plus la France. Parce qu'on a encore plus de détails. On peut encore plus optimiser. Encore plus négocier. Généralement. Donc. Super intéressant. Donc. N'oubliez pas. Mais ça. vient avec le temps.
+
+**[00:12:02]** Au début. Je vous déconseille. De vous prendre trop trop la tête. Mais lorsque vraiment. Vous êtes en place. Votre business. Il tourne. Que là. Vous avez bien tout mis en place. Votre supply chain. Cherchez à tout comprendre. A tout détailler. Pour négocier chaque poste. De dépense. Et à ce moment là. Avoir des marges. Beaucoup plus intéressantes. Peut-être que je suis un peu fatigué. Il y a des choses que vous comprenez.
+
+**[00:12:18]** Peut-être moins bien que d'autres. N'hésitez pas. S'il y a des questions. Avec plaisir. Je vous répondrai. J'essaie d'être le plus clair possible. Et essayer de rentrer le plus en détail possible. Pour que vous compreniez. Et j'espère que ça vous a plu cette vidéo. Et on se retrouve à la prochaine. C'est la moelle éco.

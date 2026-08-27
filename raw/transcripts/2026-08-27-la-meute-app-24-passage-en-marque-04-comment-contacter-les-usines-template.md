@@ -1,0 +1,89 @@
+---
+type: transcript
+title: "4. Comment contacter les usines + template"
+module: "Passage en marque"
+source: "La Meute — app.lameuteecom.com"
+source_url: "https://app.lameuteecom.com/formation/c1b7cf65-abb4-4ba8-8be8-966b602db41b"
+duree: 00:13:14
+capture: 2026-08-27
+methode: whisper (whisper-large-v3-turbo)
+mots: 2928
+tags: [ecom, raw, transcript, la-meute-app]
+---
+
+# 4. Comment contacter les usines + template
+
+> Passage en marque · leçon 4 · 00:13:14
+**[00:00:00]** Ok, ok, dans cette vidéo on va voir ensemble comment contacter les usines, c'est quoi le message type à envoyer aux usines. Alors, c'est un message qui est en anglais, donc pour ceux qui comprennent pas l'anglais vous pouvez juste copier le message, je vous le donnerai directement dans la description PDF, vous le copiez ou le traduisez pour ceux qui veulent le comprendre, dans tous les cas je vais l'expliquer. Donc d'abord au contact, on donne le nom de la personne qu'on contacte, sur Alibaba vous y avez accès lorsque vous contactez l'usine, ça vous met directement le nom de la personne en question que vous contactez.
+
+**[00:00:25]** Voilà, j'espère que ce message vous est bien reçu. Mon nom, vous me donnez votre nom, vous vous dites, je représente, vous donnez le nom de votre compagnie, société ou marque en l'occurrence. Vous dites, voilà j'écris « Agreeing » et après vous mettez dans quel domaine vous êtes « Brand in Europe » par exemple si vous êtes en Europe. Donc en gros vous dites que vous êtes une marque qui est en croissance en Europe et vous donnez le secteur dans lequel vous êtes.
+
+**[00:00:52]** Nous c'est en l'occurrence dans l'analyse du voyage, donc « Growing Travel Brand in Europe ». Bien sûr, logiquement si vous passez en stock, c'est que vous êtes réellement en growing, vous êtes réellement en croissance parce que vous passez que du stock, c'est que vous ne mentez pas. Attention à ne pas mentir, j'ai mis des choses, c'est des choses de base, après vous, vous allez faire des modifications en fonction de votre cas, parce que chaque cas va dépendre.
+
+**[00:01:15]** Donc attention à ne pas mentir, c'est logique, mais je le mentionne quand même. Parce que peut-être qu'il y en a qui vont juste réutiliser le message sans même réfléchir. Donc c'est important de faire attention. Là, moi j'ai mis comme quoi on est actuellement en train d'étendre notre collection de produits et qu'on cherche une usine partenaire. Donc c'est important de mentionner partenaire qui est alignée avec notre vision long terme et nos valeurs.
+
+**[00:01:36]** Pourquoi est-ce que tout ça c'est important ? Parce que déjà de une, on explique qu'on est en train d'expandre, d'étendre justement notre collection, ça prouve que réellement on fait de l'argent. Et qu'on cherche un partenaire, une usine partenaire, on ne cherche pas une usine, on cherche une usine partenaire. Ça prouve que réellement on cherche à faire du business win-win. Et ça c'est important cette notion de win-win.
+
+**[00:01:55]** Ce n'est pas juste vous qui devez gagner, ça doit être vraiment un partage de bons procédés on va dire. Et après vous mentionnez que vous avez une vision long terme et que vous cherchez justement quelqu'un qui est aligné à cette vision là et à vos valeurs. Pourquoi c'est important ? Parce que les usines ne veulent pas travailler avec des gens qui veulent faire des one-shot. Ils veulent travailler avec des gens qui sont du long terme.
+
+**[00:02:12]** Et lorsque vous visez sur du long terme, les usines seront aptes à vous donner des bons prix. Quitte à au début de faire peu d'argent parce qu'ils croient en vous et ils pensent réellement que vous allez réussir. Et donc ils vous donneront les meilleurs avantages dès le début. Ensuite j'explique que j'ai analysé leur profil Alibaba et que je suis vraiment impressionné par... Et après vous mentionnez les points qui vous ont impressionné.
+
+**[00:02:33]** Vous pouvez mentionner le nombre d'expériences. Par exemple ça fait 10 ans qu'ils sont dans le secteur. Vous pouvez mentionner les certifications, le fait qu'ils ont beaucoup de certifications intéressantes. Vous pouvez mentionner parce qu'ils sont habitués à exporter sur le marché européen et US. Vous pouvez mentionner parce qu'ils sont habitués à participer à des foires comme la foire de Canton ou autre foire aux Etats-Unis, en Angleterre, peu importe.
+
+**[00:02:54]** Et ça c'est important aussi de vérifier est-ce qu'ils participent souvent à des foires ou pas déjà pour les rencontrer. Et ça prouve aussi qu'ils sont professionnels. Ces participants des foires, surtout à l'étranger, c'est une preuve de leur professionnalisme. Et aussi par exemple s'ils ont des patents, des brevets et des produits qu'ils ont développés eux-mêmes. Donc tout ça, vous mentionnez un ou deux points, pas beaucoup.
+
+**[00:03:14]** Vous mentionnez un ou deux points qui vous ont vraiment plu pour prouver que vous avez réellement analysé leur fiche Alibaba et que vous avez vraiment analysé avant de les contacter. Et ça prouve que vraiment vous êtes pro, vous êtes professionnel. Et après, voilà, vous avez écrit « This shows a serious and capable factory ». Donc ça prouve que vous êtes sérieux et une usine vraiment capable, sérieuse. Which is exactly what we are looking for.
+
+**[00:03:38]** Donc c'est exactement ce qu'on recherche. Donc une fois qu'on s'est présenté brièvement, on a dit ce qui nous a plu chez eux. À ce moment-là, on va lui donner quelques points. La même chose, un ou deux points. Là, je vous en ai mis quelques-uns. Pas besoin d'un met Jimmy. Mettez vraiment juste quelques points. Qui, en gros, c'est des points qui donneraient à l'usine envie de travailler avec vous. Donc là, je vous en ai mis quelques-uns.
+
+**[00:03:57]** Comme le fait qu'on n'est pas des dropshippers, on est une vraie brand. Bon, en l'occurrence, on est des dropshippers dans votre cas. Donc là, c'est un argument qui pourrait être utilisé dans le cas où vous êtes dès le début une vraie brand. Donc bon, à utiliser en fonction de votre cas. Mais par exemple, ça pourrait être un argument, le fait qu'on n'est pas des dropshippers. On est une vraie brand. On investit dans notre packaging, dans l'influence marketing, dans notre compliance.
+
+**[00:04:16]** Donc le fait d'être compliant, donc être en norme avec les normes de notre pays. Et qu'on prévoit de recommander souvent. Ça, we aim to reorder frequently. C'est important de le mentionner. Donc n'oubliez pas. Ensuite, vous pouvez dire que voilà, on a lancé des produits par le passé. Donc ça a super bien marché. Vous pouvez mentionner le pays. Et vous pouvez dire combien vous avez vendu d'unités. Et sur combien de temps.
+
+**[00:04:42]** Donc par exemple, si vous avez fait 3000 ventes sous les deux derniers mois, vous pouvez le mentionner. C'est un bon argument. Ça prouve que réellement, vous faites des ventes. Ensuite, vous pouvez dire que si ça peut être un levier, vous êtes connecté avec des top influenceurs dans votre niche. Ce qui fait que voilà, vous avez des gens qui vous accompagnent, avec qui vous travaillez et qui vous permettent de faire des ventes.
+
+**[00:04:59]** Donc c'est un argument sérieux. Et vous planifiez en l'occurrence de scale via ça aussi. Ça peut être... Donc scale, c'est vraiment booster et faire plus de ventes. Et développer cette partie-là, on va dire. Ici, j'écris K-O-L-S. En fait, c'est comme ça qu'ils nomment les influenceurs en Chine. Donc ça prouve que vous connaissez aussi l'occurrence. C'est intéressant à mentionner. Ensuite, j'ai mis comme quoi... Vous pouvez mentionner comme quoi vous avez l'expérience dans la logistique.
+
+**[00:05:25]** 3PL pour export. Et tout ce qui est compliance, etc. Et que vous êtes organisé sérieux. Donc après, vous pouvez utiliser plein d'arguments. Logiquement, vous avez fait des ventes dans votre cas. Mais si vous êtes quelqu'un qui n'a pas fait de vente, vous pouvez dire que vous êtes un passionné. Et ça fait des années que vous êtes dans ce milieu-là. J'ai n'importe quoi. Vous vendez des articles de golf. Et c'est votre tout premier shop.
+
+**[00:05:42]** Vous ne faites pas encore de vente. Vous pouvez dire, ouais, je suis un prof de golf. Ça fait 5 ans que je fais ça. J'ai une connaissance énorme sur le sujet. Et je sais exactement ce que je dois vendre et ce que les gens recherchent. En fait, vous allez utiliser vos leviers. Et vous ne dites pas parce que je suis un débutant et je n'ai jamais fait d'argent et je débute. C'est mon tout nouveau projet. Ne vous dites pas, je n'ai pas de levier.
+
+**[00:05:59]** Au contraire, vous avez plus de leviers que vous le pensez. À vous de réfléchir. Qu'est-ce que vous pouvez utiliser pour justement vraiment avoir des leviers. Utilisez ce GPT aussi pour vous aider. Mais comme je vous dis, si vous êtes un passionné d'une chose et que vous voulez lancer un projet sur cette chose-là. Vous pouvez dire, ça fait des années que je suis dans le milieu. Je connais les gens. Je connais les influenceurs dans ce milieu-là avec qui travailler.
+
+**[00:06:19]** J'ai des contacts dans ce milieu-là. Je sais ce qui marche et ce que les gens recherchent. Vraiment à vous d'utiliser vos leviers pour pouvoir faire force sur votre usine. Et donc qu'ils souhaitent travailler avec vous et qu'ils vous prennent au sérieux. Ensuite là, on va passer... Alors attendez. On va juste mettre ça comme ça. Ensuite là, c'est vraiment là ce qu'on recherche. Ça va être du cas par cas. En fonction de si vous développez un produit tout nouveau.
+
+**[00:06:43]** Ou si vous voulez juste qu'ils vous donnent une cotation sur leur best-seller. Ou plutôt les produits qui vous ont plu. Ça va être du cas par cas. Ça, c'est dans le cas où vous voulez développer un produit. En fait, dans le cas où vous voulez développer un produit, ça vous le verrez plus en détail dans la partie développement produit. Vous allez en fait attacher en PDF une spécifique question sheet. Donc c'est un document qui détaille tout ce que vous voulez pour votre nouveau produit.
+
+**[00:07:05]** Ça va être un document qui va expliquer comment réaliser le produit que vous souhaitez faire. Donc c'est un nouveau produit. Vous allez expliquer dans ce document comment le faire. Et ensuite, vous allez mettre justement les questions liées à ça. Donc en fait, eux, ils auront le document avec tous les détails. Donc les états pour le faire, les matières utilisées, les features à avoir, etc. Et donc les features, les spécificités à avoir.
+
+**[00:07:26]** Et je fais l'anglophone. Mais en fait, c'est des noms qu'on voit tellement en anglais et pas en français que ça vient dans ma tête. Donc c'est pas pour faire l'ancien. Après, il y a les questions qui sont liées à ce document. Donc en fait, eux, ils vont lire ce document. Ils vont avoir tous les détails pour faire votre produit. Après, vous allez leur demander, j'aimerais le prix EXW et FOB pour 500, 1000 et 5000 pièces.
+
+**[00:07:48]** Et j'aimerais le MOQ. Et j'aimerais le sample. Donc le coût et le temps. Les time et les certifications que vous pouvez proposer sur ce produit-là en question que j'aimerais faire. Là, c'est dans le cas où vous voulez développer un nouveau produit. En l'occurrence, dans votre cas, ça sera plus, pour ceux qui écoutent la formation, des gens qui veulent des produits déjà faits. Donc vous aurez analysé leur catalogue. En fait, ce que vous allez faire, c'est que vous allez faire un document, comme ici.
+
+**[00:08:11]** Vous allez screen tous les produits que vous avez aimés et que vous souhaitez avoir sur votre site. Donc vous connaissez c'est quoi vos best-sellers ? Vous connaissez les produits Kerton. Si vous avez trouvé les mêmes produits, tant mieux. Si vous avez trouvé des produits supplémentaires du même type, prenez-les aussi. Ça peut être, bien sûr, après avoir fait votre analyse, chacun sait ce qu'il doit prendre. Mais vous, vous allez essayer de prendre les best-sellers que vous vendez déjà, les retrouver sur Alibaba pour faire le stock dessus.
+
+**[00:08:34]** Et aussi des produits similaires à vos best-sellers. Parce que si vos best-sellers Kerton, forcément des produits similaires, ça devrait aussi marcher. Vous les screenez et vous les mettez dans le document PDF. Ou vous mettez juste les liens Alibaba. C'est encore mieux. Vous prenez les liens Alibaba de l'usine en question, de leur catalogue. Et en fait, vous les mettez dans un document comme celui-là. Vous le téléchargez en PDF et vous l'envoyez.
+
+**[00:08:53]** Vous dites, please find our product list. En gros, vous dites comme quoi, voilà, veuillez vérifier le fichier joint avec tous les produits qu'on souhaite sourcer chez vous. Et en fait, eux, ils vont l'ouvrir et ils vont avoir tous les liens des produits qui vous ont plu. Et ensuite, vous écrivez ici les questions. C'est approximativement les mêmes questions. Les seules différences, c'est que là, on va demander le prix EXW et FOB aussi on peut.
+
+**[00:09:21]** Vous pouvez dire 5000. En fonction, par exemple, là c'est des sacs. Donc moi, je dirais, par exemple, je serais plus en train de dire pour 50, 300 et 2000 pièces, par exemple. Ou 500 pièces ou plutôt 1000 pièces, par exemple, pour commencer. Pourquoi ? Parce que les sacs, ça coûte déjà cher de base. Donc forcément, 300 sacs, c'est déjà énorme. Donc vous l'aurez compris. Et eux, en fait, ils vont vous donner le prix pour chaque lien.
+
+**[00:09:45]** Donc chaque produit, ils vont vous donner le prix EXW et FOB pour 50, 300 et 1000 pièces, par exemple. Ils vont vous donner le MOQ aussi. Donc ça, ne le mettez même pas. besoin de le mettre dans aucun cas, d'ailleurs. Demandez juste le MOQ. What would be the MOQ ? Et là, dans ce cas-là, vu qu'il y a plusieurs produits for each product. Donc là, vous allez demander aussi le MOQ pour chaque produit, donc chaque lien que vous allez donner.
+
+**[00:10:16]** En l'occurrence, ils sont déjà existants. Donc là, sampling cost and time. Là, vous mettez juste sample cost. Ou plutôt sampling cost and time. En vrai, vous pouvez le laisser parce que si c'est en stock, ils vous le diront. Donc on sait que vous vous donnez aussi le prix des samples pour chaque produit. Et le temps, donc s'ils l'ont en stock, il n'y a pas de délai. Et ensuite, vous pouvez demander le lead time. Ils vont vous donner le lead time pour chaque produit.
+
+**[00:10:46]** Et ensuite, les certifications qu'ils peuvent donner. Donc en l'occurrence, s'ils les ont déjà, ils vous le diront. S'ils les ont pas et qu'il faut le faire. Et qu'ils sont en capacité de le faire, ils vous le mentionneront. Ou demander s'ils ne voulaient pas mentionner. Et donc ici, comme je vous dis, vous avez changé cette phrase-là pour qu'ils puissent se comprendre. Donc comme ça, moi, ils pourront vous donner des points détaillés sur chacun des produits que vous leur avez donné dans la liste.
+
+**[00:11:05]** Et vous, vous avez directement une overview, direct une vue d'ensemble sur chacun des produits. Et vous savez, est-ce que c'est intéressant pour vous ou pas. Et vous pourrez derrière faire votre calcul de marge parfaitement. Et après, le reste du message, c'est en gros, contactez-moi sur WeChat. Et c'est ce que je vous recommande de faire. Dès que vous avez des réponses et que c'est intéressant, cuisiner la intéressante, passez directement sur WeChat pour continuer la discussion.
+
+**[00:11:25]** Ce sera beaucoup plus fluide et beaucoup plus simple. Et ensuite, ici, vous mentionnez que vous êtes vraiment intéressé pour visiter l'usine en personne plus tard dans l'année. Si c'est le cas, laissez. Si ce n'est pas le cas, vous pouvez dire juste, voilà, on est vraiment intéressé pour visiter votre usine plus tard. Et pas dire cette année. Si c'est vraiment votre objectif, si vous ne voulez jamais aller en Chine et ce n'est jamais votre objectif, ne le mentionnez pas.
+
+**[00:11:44]** Mais c'est un point qui est super important et qui fait la différence. Ça prouve votre professionnalisme. Et vous mentionnez à la fin que vous êtes vraiment en train d'essayer de build quelque chose, construire quelque chose de sérieux, de long terme. Et ce n'est pas juste une seule commande. Vous réaffirmez ce que j'ai mentionné plus tôt. Et vous dites que voilà, vous attendez vraiment avec impatience leur réponse et leur quotation.
+
+**[00:12:02]** Thank you. Et vous mettez votre nom. Et vous pouvez mettre votre place. Vous pouvez mettre, si vous êtes le CEO, vous mettez CEO de telle compagnie, le nom de la compagnie. En l'occurrence, ce que je vous recommande, c'est mieux de dire, par exemple, en gestion de la... Enfin, après en anglais, vous l'écrivez. Mais par exemple, en gestion des opérations... Enfin, vous mentionnez que vous êtes la personne en gestion des opérations Supplation, par exemple.
+
+**[00:12:26]** Ça va faire encore plus professionnel. Plutôt que mettre CEO, ils peuvent se dire, le CEO est le contact. C'est que c'est une petite entreprise. Alors que si vous mettez, je suis la personne en gestion de la Supplation, donc par exemple, Supplation Operator, je pense. Voilà, Adam, Supplation Operator of... Et vous mettez le nom de votre compagnie. C'est encore plus professionnel. Donc, c'est un message, Alhamdoulilah, qui est complet, qui permet d'avoir des réponses vraiment précises et qui permet d'être pris au sérieux par les usines.
+
+**[00:12:53]** Donc ça, vous l'enverrez à tous ceux, toutes les usines que je vous ai mentionnées plus tôt, lors de votre recherche, donc dans la dernière vidéo. Et incha'Allah, vous aurez vraiment les meilleures réponses possibles. Ce document-là, je vais vous le mettre en description. Après, à vous de le modifier, n'oubliez pas. À vous de l'adapter en fonction de vos cas, de votre cas. Et incha'Allah, il vous sera super utile, vraiment.
+
+**[00:13:10]** Gardez-le, c'est super important. ...

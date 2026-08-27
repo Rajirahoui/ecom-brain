@@ -92,6 +92,8 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 
 > [!check] Décision du 2026-08-15 — la profondeur de catalogue devient une condition, pas une préférence
 > Le critère n'existait ni dans la grille ni dans les sources : il vient de Raji, qui pose une boutique à quinze références minimum, variantes comprises, même quand un seul produit héros sera poussé en publicité. Ce que la décision **ne** dit pas et qu'on n'invente pas : aucun seuil de profondeur par sous-catégorie, aucune règle sur la répartition des références entre gammes. Le compte est global. Sources et divergences : `wiki/concepts/Mot-clé de collection`, `wiki/concepts/Marché vs niche`.
+>
+> **Corroboration et nuance du 2026-08-27.** La refonte La Meute pose **10-15 produits minimum sur Google Ads** (« le mono-produit fonctionne mais ce n'est pas le mieux ») : le seuil de 15 du vault reste, il est le plus strict des deux. Deux lectures s'ajoutent sans changer le seuil : la question mono/multi se tranche **dans la concurrence** (80 % des concurrents en multi = il y a une raison) ; et un mono-produit n'est admissible que si sa **gamme complémentaire** est sourçable et porte le panier (cas matcha : 20 € → 60 €) — c'est elle qui fournit les références du compte. Les campagnes mono-niches (16-17) restent valides à condition que ce relevé de gamme existe. Sources et divergences : `wiki/concepts/Catalogue produit`, `wiki/concepts/Panier moyen`.
 
 ## A2 ter. AliExpress Choice — le mode de sourcing retenu
 

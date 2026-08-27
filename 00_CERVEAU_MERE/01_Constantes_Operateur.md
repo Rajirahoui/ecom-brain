@@ -2,7 +2,7 @@
 type: gabarit
 title: Constantes opérateur — ce qui est vrai de Raji, pas d'une marque
 cerveau: MERE
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [operateur, legal, refus, constantes, conformite]
 ---
 
@@ -153,6 +153,7 @@ Ce sont des **planchers**, pas des promesses. La promesse d'une marque se formul
 | Retour | rétractation **14 jours** (droit conso EU) | politique de retour réellement appliquée : délai, procédure, qui paie, délai de remboursement |
 | Transparence dropshipping | fonctionnement expliqué avant achat | **mêmes emplacements** sur tous les stores, formulation propre à chacun — l'identité littérale vaut à l'intérieur d'un store, la variation est exigée entre stores (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite.md` § 4) |
 | Preuve admise | la liste unique du gate (HALAL §3), sans variante locale ni recopie ici — rien hors de cette liste | contrôlé en fiche produit |
+| Conformité produit (CE & co) | **le vendeur français est l'importateur, donc le responsable** — blessure client, arrêt en douane. Catégorie à marquage (électrique, électronique, jouets, EPI) : rapport de test d'un **laboratoire accrédité** exigé, vérifié sur trois points (référence exacte, date récente, organisme reconnu) — le logo CE d'une fiche AliExpress ne prouve rien | **vérification documentaire AVANT sourcing** (critère d'intake, grille NICHE § 5) ; le SHIP GATE revérifie avant publication. Afficher une conformité non documentée = description fausse (tadlis), HALAL §2 |
 | Ce qu'on ne promet jamais | résultat individuel, effet santé, gain financier, délai plus court que le délai constaté | règles Meta/Google sur allégations santé et finance + HALAL §2 |
 
 > [!check] Décision du 2026-08-15 — le retour est dû, l'échange est une facilité, la page est unique

@@ -1,13 +1,27 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-08-15
+updated: 2026-08-27
 tags: [ecom, journal]
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-08-27] — L'arc de retour branche Ads : cinq arbitrages tranchés, la grille et trois cerveaux enrichis
+
+**Question de départ** : la recherche produit Google Ads de la refonte La Meute est-elle transcrite, ingérée, et change-t-elle la stratégie ? Réponse : transcrite (8+7+21 leçons), ingérée (26/08, concept-extract 38 sources), et la promotion vers les cerveaux restait à faire — c'est cette session.
+
+- **Cinq `contredit` tranchés par Raji (GO global)** : graphies cumulées (la mesure prime le discours) · aucun plafond de volume maintenu (la borne haute de la source = un problème de CPC, capturé par le **coût de test** CPC ÷ CVR qui entre dans la grille) · deux planchers de prix coexistent (panier ≥ 100 € pour la niche, prix unitaire ≥ 40 € pour la testabilité) · 15 références de l'étage 5 maintenues (mono-produit admis seulement avec gamme complémentaire sourçable) · cannibalisation au verdict de `1or2pages.com`, sans seuil maison.
+- **Décision MERE** : conformité produit (CE) = **critère d'intake** d'abord (docs labo avant sourcing), SHIP GATE revérifie.
+- **Grille NICHE** : + analyse de la page qui classe (5 critères) · typologie généraliste/marché/niche · consigne « prouver le canal Google d'un concurrent » (filtre TrendTrack apps Google & YouTube/Simprosys, en premier à l'étape spy) · conformité CE à l'intake · 2 lignes de fiche (`prix_unitaire`, `cout_test`).
+- **Cerveau INTENTION** : séquencement chiffré (Shopping 80 % / Search par collection 20 % / branding si volume de marque / PMax à 80-95 % d'impression Search) · CPC sur Keyword Planner + remède +10-15 cts · rationale de la phase d'apprentissage + enveloppe minimale · divergence de cadence de scaling réconciliée (15-20 %/3-4 j = cadence, 40-50 % = plafond) · clusters éditoriaux (mono-produit viable en SEO).
+- **MERE** : SHIP GATE + collecte d'avis (Brand), balise vérifiée (CRO), barème funnel 8 %→4 %→2 % en diagnostic · HALAL : promo permanente neutralisée par Google (inopérante, pas seulement interdite) + calendriers du Nouvel An chinois.
+- **Outillage** : `build_recherche.py` ajoute d'office « MARCHÉ PRINCIPAL % » et « DATE LANCEMENT SITE » (testé).
+- Le squelette du protocole ne bouge pas : spy-first → volume → Trends → grille → sourcing. Réconciliations du 26/08 soldées (colonnes Arbitrage remplies), log wiki à jour.
+
+**Prochaine étape** : appliquer les nouveaux relevés (filtre apps TrendTrack, page qui classe, coût de test) dès la campagne 18.
 
 ## [2026-08-18 · nuit] — Campagne 6 : le plancher de détail français, motif de rejet n°1, et deux outils qui rendent le balayage tenable
 

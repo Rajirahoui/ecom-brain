@@ -9,6 +9,11 @@ modifier les existantes. Toutes les cases se remplissent : une donnée non relev
 Usage :
     python3 _Scripts/build_recherche.py <rows.json> <sortie.xlsx>
 
+Deux colonnes standard (décision 2026-08-27, veille concurrentielle La Meute) sont ajoutées
+d'office si absentes : « MARCHÉ PRINCIPAL % » (un concurrent à 80 % de trafic hors France
+n'est pas un concurrent français) et « DATE LANCEMENT SITE » (une boutique de 3 mois qui
+chiffre prouve que le canal reste ouvert).
+
 Le JSON : {"titre": "...", "colonnes_ajoutees": ["SD UBERSUGGEST", ...],
            "lignes": [{"A": "...", "B": "...", ..., "Y": "..."}],
            "top5": [{"rang": "#1", "nom": "...", "pourquoi": "...", "ordre": "..."}]}
@@ -26,6 +31,7 @@ TEMPLATE = VAULT / "04_CERVEAU_NICHE_ET_SOURCING/Recherches/_Template ECOM BOSS 
 FEUILLE = "🔍 Recherche Produit"
 PREMIERE_LIGNE = 5          # 2 = en-têtes, 3 = exemple, 4 = titre de section
 NON_RELEVE = "à relever"
+COLONNES_STANDARD = ["MARCHÉ PRINCIPAL %", "DATE LANCEMENT SITE"]
 BASE = list("ABCDEFGHIJKLMNOPQ")
 
 
@@ -42,6 +48,7 @@ def build(donnees, sortie):
     ws = wb[FEUILLE]
 
     ajoutees = donnees.get("colonnes_ajoutees", [])
+    ajoutees += [c for c in COLONNES_STANDARD if c not in ajoutees]
     modele_entete = ws.cell(2, 17)                      # Q2, l'en-tête à imiter
     for i, nom in enumerate(ajoutees):
         col = 18 + i                                    # R, S, T...
