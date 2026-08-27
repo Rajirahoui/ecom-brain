@@ -15,6 +15,9 @@ conflit_interet: "formateur vendant l'accès à sa communauté ; se présente co
 
 ## Résumé
 
+> [!important] Page de première passe — reprise en profondeur le 2026-08-27
+> Cette page a été écrite au fil de la transcription et n'exploitait que 3 des 21 leçons. L'ingest complet vit désormais dans [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-01-21-fondations-on-page]] (fondations on-page) et [[wiki/sources/2026-08-27-la-meute-app-seo-on-site-24-36-search-console-et-serp]] (diagnostic après mise en ligne). Elle est conservée pour la traçabilité — ses claims sont reprises et développées dans les deux pages ci-dessus.
+
 **21 des 23 leçons inédites** du module le plus retravaillé après Créer sa boutique, transcrites le 27/08 en audio. Elles ajoutent tout un bloc **exploitation de la Search Console** et **lecture de la SERP** qui n'existait pas dans l'ancienne version : détecter une baisse de trafic, passer de la page 2 à la page 1, volatilité, saisonnalité, position mobile contre PC.
 
 Autres sources : `raw/transcripts/2026-08-27-la-meute-app-15-seo-on-site-*`
