@@ -106,9 +106,27 @@ def apparie_ancien(lecon, anciens):
     return proche
 
 
+def durees_transcrites():
+    """Les durees des transcripts REELLEMENT produits, en secondes.
+
+    `charge_anciens()` lit l'inventaire Skool : il dit qu'une video EXISTAIT,
+    pas qu'elle a ete capturee. Une leçon presente sur Skool mais jamais passee
+    par Whisper etait donc classee « deja couverte » et disparaissait du plan —
+    un trou invisible (cas releve le 2026-08-27 : « Bay' As Salam », 50 min).
+    """
+    durees = set()
+    for f in OUT_DIR.glob("*.md"):
+        m = re.search(r"duree:\s*(\d+):(\d+):(\d+)", f.read_text(encoding="utf-8")[:1200])
+        if m:
+            h, mn, s = (int(x) for x in m.groups())
+            durees.add(h * 3600 + mn * 60 + s)
+    return durees
+
+
 def plan(lecons, anciens):
     """Trie les leçons en trois paniers : a transcrire, deja couvert, sans video."""
     res = {"a_transcrire": [], "deja_couvert": [], "sans_video": [], "doublon_interne": []}
+    faits = durees_transcrites()
     vus = {}   # bunnyVideoId -> leçon retenue : la refonte range la meme video
                # dans deux modules (branche Ads et module amont)
     for l in lecons:
@@ -120,9 +138,13 @@ def plan(lecons, anciens):
             res["doublon_interne"].append({"lecon": l, "retenu": vus[bunny]})
             continue
         ancien = apparie_ancien(l, anciens)
-        if ancien:
+        # « Existait sur Skool » ne vaut pas « a ete transcrit » : on ne classe
+        # en deja-couvert que si un transcript porte reellement cette duree.
+        if ancien and any(abs(d - l["duree_s"]) <= TOLERANCE_DUREE_S for d in faits):
             res["deja_couvert"].append({"lecon": l, "ancien": ancien})
         else:
+            if ancien:
+                l = dict(l, _orphelin=ancien["titre"])
             res["a_transcrire"].append(l)
         if bunny:
             vus[bunny] = l
