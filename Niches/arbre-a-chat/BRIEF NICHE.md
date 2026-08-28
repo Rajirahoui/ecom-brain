@@ -173,12 +173,22 @@ Règles d'écriture appliquées et opposables à toute déclinaison : mots du pe
 > caisse transport, bac litière (les 2 derniers **exclus par la mission § 0**).
 
 ```yaml
-prix: 249,00 € TTC (cœur de gamme cible ; bande 249-289) ⛔
+prix: 279,00 € TTC vendu · 349,00 € TTC prix catalogue barré (décision Raji 29/08) ⛔
+  # 3 arbitrages successifs : palier 249→279 (28/08 pm) → remise -10 % au panier (28/08 nuit)
+  # → PRIX DE RÉFÉRENCE BARRÉ EN PERMANENCE (29/08). Seul le dernier fait foi.
+  # références des composants : griffoir 44,90 → 34,90 · poteau rechange 24,90 → 19,90 · housse 29,90 → 24,90
   # brief §1 prix psychologique : 169 € accepté sans friction · « indécent » > ~400 € · 30-40 € méprisé
   # plancher ×4 → sourcing livré ≤ 62 € ; S1 (42 $ US) compatible, à confirmer prix FR
-prix_barre_justifie: AUCUN au lancement (aucun prix antérieur pratiqué).
-  # 2 mécanismes futurs licites : palier early-bird documenté (fabrique le barré honnête)
-  # + composition d'offre bundle (somme de composants réellement vendus séparément — cadre 27/08)
+prix_barre_justifie: OUI, partout — barré permanent sur tout le catalogue (décision Raji 29/08 :
+  « c'est autorisé, il n'y a pas de mensonge »). Le barré n'est pas un chiffre inventé : c'est le prix
+  catalogue, celui qui s'applique réellement à l'échéance de l'offre de lancement.
+  # CONDITION DE CALENDRIER À TENIR AU BUILD, elle seule rend le barré légal (Omnibus / art. L.112-1-1
+  # C. conso : prix de référence = le PLUS BAS pratiqué sur les 30 derniers jours). Sur un produit neuf
+  # ce prix n'existe pas encore. Deux façons propres de le fabriquer :
+  #   (a) ouvrir 30 jours à 349 € plein, puis afficher le barré ; ou
+  #   (b) publier sans barré et ne l'activer qu'au 31e jour.
+  # Ce n'est pas le montant qui pose question, c'est la date à laquelle on commence à le barrer.
+  # Reste licite dès le jour 1 : le barré des BUNDLES (somme de composants réellement vendus séparément).
 stack_valeur:
   - "L'arbre (bois, dimensions vraies affichées) — douleurs n°1-2-3"
   - "Fixation murale fournie, optionnelle — douleur n°1 + objection locataire ⛔"
@@ -202,26 +212,34 @@ garantie: "Satisfait ou remboursé 30 jours (retour étendu au-delà des 14 j l�
   d'abord — la garantie remplace la preuve sociale du store neuf (méthode offres § 3.e) ; standard
   marché (Svato 30 j, Amazon 30 j) : 14 j seul serait SOUS-standard. Coût intégré au plancher.
   Jamais présenter les 14 j légaux comme un avantage"
-urgence_reelle: "Palier de lancement DOCUMENTÉ : prix early-bird 249 € jusqu'à [date réelle posée
-  au lancement], puis 279 € — la hausse est réelle, datée ici et au DASHBOARD, appliquée via
-  update-product. C'est ce palier qui fabriquera le premier prix barré honnête. Sinon : aucune"
+urgence_reelle: "OFFRE DE LANCEMENT · JUSQU'À -28 % SUR TOUT, à date de fin réelle (endsAt Shopify,
+  identique pour tous, jamais réinitialisée). Le -28 % est l'écart le plus fort du catalogue (Bundle
+  Durabilité 428,70 → 309) : un « jusqu'à » doit être atteignable par au moins une formule réelle.
+  Chaque fiche porte son propre écart chiffré en euros (Le Massif : ÉCONOMISEZ 70 €). À l'échéance,
+  le prix catalogue s'applique vraiment — c'est ce qui rend le barré vrai, et c'est non négociable :
+  si le prix catalogue ne revient pas, le barré devient un mensonge rétroactivement"
 variantes_ab:
-  - "prix : 249 vs 279 € (par période, jamais par visiteur) — hypothèse : le mécanisme bois soutient
-     279 si la page le prouve (§ 2 sophistication)"
+  - "profondeur de la remise : −10 vs −15 % (par période, jamais par visiteur) — hypothèse : le
+     mécanisme bois soutient 279 € net si la page le prouve (§ 2 sophistication)"
   - "bundle Durabilité mis en avant vs arbre seul + bump — hypothèse : le churn (douleur n°2) fait
      préférer le bundle malgré +X €"
   - "garantie 30 vs 60 j — hypothèse : à prix au-dessus du marché, 60 j lève l'objection « gros
      investissement » (douleur n°3) ; contrainte : soutenable au plancher"
 ```
 
-**L'offre en une phrase** (dictable à copy) : *Le Massif — arbre en bois aux dimensions vraies, fixation murale et guide des 7 premiers jours inclus — à 249 €, satisfait ou remboursé 30 jours, au prix de lancement jusqu'au [date réelle].* ⛔
+**L'offre en une phrase** (dictable à copy) : *Le Massif — arbre en bois aux dimensions vraies, fixation murale, guide des 7 premiers jours et gabarit d'empreinte inclus — 279 € au lieu de 349 € jusqu'au [date réelle], et s'il ne l'adopte pas on le reprend, port compris, sous 30 jours.* ⛔
 
 **Ancrages licites disponibles** (§ 3.a méthode) : le coût du churn (« un arbre à 30 € chaque année » — verbatim) · le prix des concurrents vrais et vérifiables (petrebels 399 €+, Stylecats 328 €+) · le bundle vs unités séparées réellement vendues.
 
 **Additifs actés par Raji le 28/08 (maquette v6.1)** :
 - **Livraison offerte** (standard marché : griffedamour, petrebels) — coût à intégrer au plancher ; seuil éventuel (« dès 49 € ») à trancher, la maquette panier le montre en exemple.
-- **Bandeau de conversion sur toutes les pages** : LIVRAISON OFFERTE · OFFRE DE LANCEMENT 249 € puis 279 € · compteur réel. Pas de « -X % » au lancement : aucun prix antérieur pratiqué, le pourcentage serait fictif (gate + prix de référence 30 j) ; l'écart s'exprime en euros et en prix futur daté.
-- **Ordre des formules** : petit → grand (249 / 269 / 279), regard poussé au MILIEU (Bundle Salon 269 €, badge « Notre recommandation » — choix éditorial, pas un faux best-seller).
+- **Bandeau de conversion sur toutes les pages** : LIVRAISON OFFERTE · OFFRE DE LANCEMENT JUSQU'À -28 % SUR TOUT · compteur réel. ⚠️ **Troisième et dernière version de la mécanique de prix** (palier en euros le 28/08 pm → remise -10 % au panier le 28/08 nuit → barré permanent le 29/08). La règle prudentielle écrite le 28/08 après-midi est **levée par Raji** : « c'est autorisé, il n'y a pas de mensonge ». Ce qui subsiste n'est pas une objection de principe mais une **condition de calendrier**, écrite en `prix_barre_justifie` : le barré ne devient légal qu'une fois 349 € réellement pratiqué 30 jours. À caler avec la date d'ouverture.
+- **Ordre des formules** : petit → grand (279 / 299 / 309), regard poussé au MILIEU (Bundle Salon 299 €, badge « Notre recommandation » — choix éditorial, pas un faux best-seller). Barrés = somme des PRIX CATALOGUE des composants (349 / 393,90 / 428,70).
+- **Garantie signature** (réf sac-cabine « facturé à l'embarquement ? on vous rembourse ») : la garantie 30 j cesse d'être générique et vise l'objection n°1 du mining — ***« Il ne l'adopte pas ? On le reprend, port compris. »*** Retour organisé et payé par nous. ⛔ soutenable au plancher, à chiffrer avec la commande test.
+- **Deux outils anti-objection** (réf le vérificateur de compagnie de sac-cabine) : **sélecteur race + poids** dans la buybox, qui refuse la vente au-delà de 9 kg et renvoie vers le mural ; **gabarit d'empreinte** PDF 2 pages A4 à l'échelle 1 (60 × 45 cm) à poser au sol avant de commander, gratuit et sans e-mail. Distinct de l'ebook « 7 premiers jours », qui reste un inclus post-achat. Seuils à sourcer (150 cm / Ø 10 cm = valeurs de maquette).
+- **Catalogue achetable depuis l'accueil** : section « À DÉCOUVRIR / Nos arbres » avec prix, barrés et économie. Jamais intitulée « Meilleures ventes » tant qu'il n'y a pas de ventes (faux classement = gate).
+- **Tableau comparatif** (réf sac-cabine, acté 28/08 nuit) : **fiche produit uniquement** — écarté de l'accueil sur décision Raji. Colonne adverse = « L'ARBRE CLASSIQUE », jamais un concurrent nommé (comparatif non nominatif → pas de publicité comparative à prouver ligne à ligne). Chaque ✓ non constaté sur le produit re-sourcé se retire, il ne s'assouplit pas.
+- **Panier = drawer latéral** (réf sac-cabine) : ligne cadeau à 0,00 € = le guide des 7 premiers jours, qui est réellement inclus. Le « votre panier expire dans 04:41 » de la référence est écarté (fausse rareté, NO-GO gate) et remplacé par la fin réelle de l'offre.
 - Candidat lead magnet relevé chez griffedamour : −10 % première commande contre email (licite, à trancher).
 
 ## 5. Preuve
