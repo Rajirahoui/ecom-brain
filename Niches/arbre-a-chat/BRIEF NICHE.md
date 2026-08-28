@@ -2,23 +2,22 @@
 type: brief
 title: BRIEF NICHE — Arbre à chat
 niche: arbre-a-chat
-updated: 2026-08-24
+updated: 2026-08-28
 tags: [ecom, brief, arbre-a-chat]
 ---
 
 # 🧠 BRIEF NICHE — `arbre à chat`
 
 > Artefact racine du pipeline. § 0 écrit le 2026-08-24 (cerveau CRÉATION, étape 2a).
-> § 1-3 et 5-8 restent à produire par `02_CERVEAU_CREATION_ET_CONVERSION/persona` (étape 2b).
-> § 4 par `02_CERVEAU_CREATION_ET_CONVERSION/offres` (étape 3).
-> Critère de complétude : un inconnu pourrait écrire une pub crédible pour ce persona en lisant ce document seul. **Ce critère n'est pas encore atteint — seul le § 0 est rempli.**
+> § 1-3, 5, 7 écrits le 2026-08-28 (étape 2b, mining réel) — **persona, angle et promesse VALIDÉS par Raji le 28/08**. § 4 offre écrit le 28/08 (étape 3), valeurs ⛔ conditionnées au re-sourcing bois + commande test.
+> Critère de complétude : un inconnu pourrait écrire une pub crédible pour ce persona en lisant ce document seul. **Atteint sur le fond — restent les chiffres ⛔ (produit final, délai, garantie) à constater.**
 
 ```yaml
 niche: arbre à chat
 produit: arbre à chat (meuble) + griffoirs + mural
 marque: CHATELIER (provisoire — voir vérifications § 0)
 domaine: à vérifier
-statut_brief: en cours
+statut_brief: validé (chiffres ⛔ à constater — re-sourcing + commande test)
 date: 2026-08-24
 ```
 
@@ -36,8 +35,8 @@ Choisi parce qu'il ne verrouille pas la niche : il couvre l'arbre, le griffoir, 
 Écarté : **« Arbracha »** — enferme la marque sur un seul produit (or les griffoirs pèsent 14 800/mois à eux seuls) et colle au mot-clé exact, ce que la grille signale comme risque *exact match domain*.
 
 > [!danger] Deux vérifications bloquantes avant de figer le nom ou de dessiner un logo
-> 1. Disponibilité `.fr` / `.com` chez le registrar.
-> 2. Recherche **INPI + EUIPO** — « Le Chatelier » existe comme nom propre (principe de Le Chatelier, chimie). Antériorité à lever explicitement.
+> 1. Disponibilité `.fr` / `.com` — **relevé le 28/08 : chatelier.fr PRIS (DNS actif, OVH) et chatelier.com PRIS (déposé 2000).** lechatelier.fr et atelierduchat.fr : pris et pointés vers Shopify, mais **certificat invalide des deux côtés = domaines PARQUÉS, aucun store actif** (vérifié au navigateur le 28/08 au soir). Le créneau de nommage « atelier + chat » se fait réserver sans être exploité : signal d'urgence, pas de concurrent. **Libres au 28/08 : `maison-chatelier.fr` · `chatelier-paris.fr` · `chatelier.shop`.** Arbitrage Raji requis : variante de domaine ou nouveau nom.
+> 2. Recherche **INPI + EUIPO** — « Le Chatelier » existe comme nom propre (principe de Le Chatelier, chimie). Antériorité à lever explicitement. **Toujours dû.**
 > Tant que ces deux points ne sont pas faits, le nom reste provisoire et **aucun asset visuel ne se produit**.
 
 **Mission** — Rendre l'arbre à chat assez beau pour rester dans le salon, et assez solide pour que le chat le choisisse.
@@ -90,23 +89,152 @@ Lecture : **chezchat a tenu la seule vraie campagne générique française (mai 
 
 ## 1. Persona
 
-`à produire — étape 2b, cerveau CRÉATION`
+> Écrit le 2026-08-28 sur mining réel (~50 verbatims, sources § 9 : r/france natif, r/CatAdvice,
+> chat-et-cie.fr, avis Amazon FR, avis Tuft & Paw). Dump brut :
+> `raw/2026-08-28 — verbatims arbre à chat (mining étape 2b).md`. Statut : **validé par Raji le 28/08.**
+
+**Démo** `asserted` — propriétaire de 1 à 3 chats **d'appartement** (le chat vit dedans 24/7), urbain, 25-45 ans, souvent en couple ou famille avec enfants (« Jerry aime se mettre en hauteur pour **s'isoler des enfants** »), revenu moyen à moyen+, attaché à son intérieur : le salon est la pièce où tout se passe, et chaque objet qui y entre est jugé.
+
+**Journée type** `asserted` — télétravail partiel ou horaires de bureau ; le chat passe la journée seul dans l'appartement. Le soir, salon partagé : canapé, télé, enfants — et le chat qui cherche un poste en hauteur « pour scruter la pièce ou dehors par la fenêtre ». L'arbre actuel (cheap, 30-40 €) penche, s'effiloche, et a été relégué dans un angle ou une autre pièce parce qu'il est moche.
+
+**Douleurs — classées par comptage d'occurrences dans le mining** `cited` :
+
+| # | Douleur (verbatims) | Occurrences |
+|---|---|---|
+| **1** | **La fragilité / l'instabilité — le cheap qui lâche.** « ne s'effondre pas au bout d'un mois », « tous tellement fragiles », « pas hyper stable », « les troncs très fins, ils plient », « peur que le truc se renverse quand il grimpe », « il se renverse » (1★ « dangereux »), « les poteaux prennent du jeu, aucun resserrage n'y change rien », « 1 arbre par an à 30 € », « flimsy no matter how much I pay », « hamac cassé, pièce détachée introuvable ». **Mécanisme de mort identifié : le poteau vissé dans l'aggloméré prend du jeu, irrattrapable — « conçus pour être emballés petit, pas pour être solides ».** **Lien causal clé : « pas stable donc mon chaton pas serein dessus et n'y va quasi pas » — l'instabilité CAUSE la douleur n°3.** | **15+** |
+| 2 | **La honte de l'objet dans le salon.** « ma mère n'en veut pas dans le salon », « j'aurais jamais dû le prendre en blanc », « la photo commerciale est pas ouf », l'arbre moquette relégué | 4 |
+| 3 | **La peur du gros achat ignoré.** « très beau mais ça ne garantit pas que le chat s'y installe — c'est le problème avec un gros investissement », « un an d'ignorance totale », « 2 mois et elle ne monte pas sur la dernière plateforme » | 4 |
+| 4 | L'entretien impossible (tissus non déhoussables, poils incrustés) | 3 |
+| 5 | Le montage pénible · le grand gabarit à l'étroit (« chaton de 7 mois déjà trop gros », Maine Coon) | 2-3 |
+
+**Désirs** `cited` — l'état rêvé, dans leurs mots : un arbre « qui fait plus **"meuble"** que certains arbres » · « du **bois, pas du carton cheap** » · « comme neuf après 4 ans » · « moins cher que remplacer des arbres à petit prix chaque année » · des « assises déhoussables, passage en machine » · des « pièces à acheter à part » · la hauteur pour que le chat « domine des yeux son environnement » et « s'isole au calme » · le canapé et les meubles épargnés.
+
+**Objections → réponses prévues** (chaque réponse VRAIE, gate § 0) :
+
+| Objection (verbatim) | Réponse prévue sur la page |
+|---|---|
+| « ça ne garantit pas que le chat s'y installe » (gros investissement) | pédagogie honnête : hauteur + sisal + poste d'observation = besoins de base ; période d'adaptation NORMALE dite telle quelle (« un an d'ignorance » existe) ; retour 14 j réel |
+| « pas hyper stable » / « peur que ça se renverse » | mécanisme visible : matière nommée, poids réel, base mesurée, fixation murale fournie `speculation — dépend du produit re-sourcé` |
+| « les prix sont assez indécents » (haut de gamme) | positionnement médian assumé : le prix s'explique ligne à ligne (matière, poids) — jamais un « luxe » déclaré |
+| « difficile à monter » | notice illustrée + durée réelle de montage affichée `à constater à la commande test` |
+| « pièce détachée introuvable » | pièces d'usure (sisal, housses) vendues à part `speculation — à valider au sourcing` |
+| délai / « arnaque dropshipping » | délai décomposé constaté, transparence sur-commande (§ 0 Promesse) |
+| « pas de trous dans les murs — je suis locataire » | autoportant, stable sans perçage ; fixation murale fournie mais optionnelle `speculation — produit re-sourcé` |
+| « ça ne correspondait pas à la taille de mon chat » (déballage déçu) | dimensions vraies au cm (plateformes, niche, charge) affichées AVANT achat + guide par race |
+| l'odeur (du neuf chimique, ou d'un autre chat en occasion) | matières sans traitement odorant, produit neuf — à constater à la commande test |
+| « il manquait une pièce » / jouets qui cassent en un jour | contrôle qualité colis + zéro gadget agrafé : pas de jouets suspendus fragiles sur un meuble |
+
+> Banque complète problème → solution → émotion + bullets prêts + promesses candidates :
+> `Niches/arbre-a-chat/Banque problème → solution (copy).md` (2026-08-28). Promesse home reco :
+> **« Du bois, pas du carton. L'arbre à chat qui reste dans le salon. »** — à valider avec l'angle.
+
+**Où il traîne** `cited` — là où les verbatims ont été trouvés : r/france et r/CatAdvice, groupes Facebook chats (« forum chat et compagnie »), forums FR (wamiz, chat-et-cie, chiens-chats.be), avis zooplus/Amazon, contenu chat YouTube/TikTok. Canaux étape 9 : SEO + Shopping d'abord (décision § 6), les communautés ci-dessus en organique.
+
+**Prix psychologique** `asserted` (3 chiffres sourcés mining) :
+- **paie déjà** : 30-40 €/an en churn de cheap, ou 150-250 € en marques sérieuses (RHRQuality, Natural Paradise — citées positivement, tenues 4 ans) ; 169 € accepté « sans friction » en verbatim ;
+- **trop cher** : « prix assez indécents » — au-delà de ~400 € (zone petrebels/lux) ;
+- **trop cheap pour être bon** : 30-40 € — « évite les trucs bon marché à 40 euros », méprisé en masse.
+→ La bande § 0 (199-289 €) est **dans la fenêtre psychologique**, à condition que le mécanisme (matière) la justifie. Frame d'amortissement disponible en verbatim : « moins cher que remplacer un 30 € tous les ans ».
 
 ## 2. Awareness & sophistication
 
-`à produire — étape 2b`
+**Niveau (Schwartz)** `asserted` : **solution-aware → product-aware**. Le persona connaît l'objet, compare des marques par nom (RHRQuality, Trixie, Natural Paradise, Songmics), demande des recommandations. Implication hero : **pas d'éducation — le mécanisme différenciant d'entrée** (« pourquoi celui-ci tient »), puis preuve.
+
+**Sophistication** `asserted` : élevée sur les claims génériques. **Cramé — interdit de le dire sans preuve** : « solide », « stable », « premium », « XXL », « spécial Maine Coon ». Tout le marché le dit ; le persona ne croit plus le mot, il cherche le **mécanisme** (matière nommée, mesures, photos clients — « la photo commerciale est pas ouf, mais il rend pas mal sur les photos des acheteurs »). La preuve par photos d'acheteurs > photos studio.
 
 ## 3. Angle (big idea)
 
-`à produire — étape 2b`
+> Le client l'a écrit lui-même (r/france) : « c'est du **bois, pas du carton cheap** » · « il fait plus **"meuble"** que certains arbres ».
+
+**Big idea — une phrase :** *Un arbre construit comme un meuble : du bois, pas du carton — c'est pour ça qu'il tient des années et qu'il reste dans le salon.*
+
+Tests de solidité :
+- ✅ attaque la **douleur n°1 comptée** (fragilité/instabilité) par le mécanisme, et embarque la n°2 (honte) par la catégorie « meuble » ;
+- ✅ non copiable en une ligne : catium, PAWZ Road et la masse vendent de l'aggloméré-peluche — ils ne peuvent pas écrire « du bois, pas du carton » sans mentir sur leur propre fiche ;
+- ⚠️ contrainte HALAL : l'angle n'est vrai que si le produit re-sourcé est réellement en bois — **l'angle verrouille le re-sourcing** (tableau sourcing, profil cible), pas l'inverse.
+
+**Angles secondaires** (A/B, étape 9) : 1. *Le refuge en hauteur* — « s'isoler des enfants et être au calme » (famille) ; 2. *Le délai qu'on tient* — expédié de France, décomposé (si le sourcing le permet) ; 3. *La dimension vraie* — les chiffres en clair contre le « XXL » décoratif.
+
+**Hero de la page d'accueil — VALIDÉ par Raji le 2026-08-28** (itéré en maquette v5.3, langue du persona, une phrase sans point) :
+
+> ★ 4,9/5 · 876 avis (origine fournisseur affichée)
+> DU BOIS, PAS DU CARTON *(surtitre : le mécanisme étiquette)*
+> **Le salon est à lui aussi.** *(titre : l'émotion vend)*
+> *Assez beau pour rester dans le salon, assez solide pour qu'il ose tous ses sauts* *(promesse : fierté + sécurité, mots du persona)*
+> CTA : Je découvre Le Massif
+
+Règles d'écriture appliquées et opposables à toute déclinaison : mots du persona uniquement (« rester dans le salon », jamais « trôner ») · une phrase, pas de point interne · zéro tiret cadratin · le mécanisme en étiquette, l'émotion en titre.
 
 ## 4. Offre
 
-`à produire — étape 3. Première tâche : lever la fiche technique du sourcing (cf. § 0).`
+> Écrite le 2026-08-28 (étape 3, cerveau OFFRES) sur persona/angle **validés par Raji le 28/08**.
+> ⛔ = conditionné au produit re-sourcé (bois) et/ou à la commande test. Signal d'usage réel intégré :
+> « souvent achetés ensemble » Amazon sur le 203 cm = griffoir (18,79 €, 22 143 avis — l'attach n°1),
+> caisse transport, bac litière (les 2 derniers **exclus par la mission § 0**).
+
+```yaml
+prix: 249,00 € TTC (cœur de gamme cible ; bande 249-289) ⛔
+  # brief §1 prix psychologique : 169 € accepté sans friction · « indécent » > ~400 € · 30-40 € méprisé
+  # plancher ×4 → sourcing livré ≤ 62 € ; S1 (42 $ US) compatible, à confirmer prix FR
+prix_barre_justifie: AUCUN au lancement (aucun prix antérieur pratiqué).
+  # 2 mécanismes futurs licites : palier early-bird documenté (fabrique le barré honnête)
+  # + composition d'offre bundle (somme de composants réellement vendus séparément — cadre 27/08)
+stack_valeur:
+  - "L'arbre (bois, dimensions vraies affichées) — douleurs n°1-2-3"
+  - "Fixation murale fournie, optionnelle — douleur n°1 + objection locataire ⛔"
+  - "Guide « Les 7 premiers jours » (PDF réellement rédigé, étape 5) — objection n°1 du mining :
+     « ça ne garantit pas que le chat s'y installe ». Offert, sans valeur chiffrée (gate)"
+  - "Garantie ci-dessous"
+bundle:
+  - "BUNDLE DURABILITÉ (principal) : arbre + kit d'usure (2 poteaux sisal de rechange + 1 housse
+     de plateforme lavable) ⛔ — répond aux douleurs n°2 (churn : « un arbre par an ») et n°9
+     (« pièce détachée introuvable »). Composants VENDUS SÉPARÉMENT au catalogue (sourcing relevé
+     28/08 : poteau rechange 2,79-9 € · housse à confirmer) → le barré du bundle = la somme des
+     unités, réellement achetables : licite"
+  - "BUNDLE SALON : arbre + griffoir vertical sisal — l'attach n°1 constaté (Amazon 22 143 avis)
+     ET notre collection 2ᵉ tête SEO (griffoir chat 14 800/mois). Sourcing griffoir ~13 €"
+  - "ORDER BUMP (1 seul, pré-décoché) : herbe à chat séchée / spray d'appel ~9,90 € — aide réelle
+     à l'adoption de l'arbre = traite la douleur n°3 au moment exact où le client y pense"
+  - "CROSS-SELL (collections) : griffoirs · arbres muraux · hamac de fenêtre (« gros succès du
+     hamac de fenêtre chez moi » — verbatim r/france)"
+  - "EXCLUS malgré le signal Amazon : litière, transport, alimentation — hors mission § 0"
+garantie: "Satisfait ou remboursé 30 jours (retour étendu au-delà des 14 j légaux) ⛔ commande test
+  d'abord — la garantie remplace la preuve sociale du store neuf (méthode offres § 3.e) ; standard
+  marché (Svato 30 j, Amazon 30 j) : 14 j seul serait SOUS-standard. Coût intégré au plancher.
+  Jamais présenter les 14 j légaux comme un avantage"
+urgence_reelle: "Palier de lancement DOCUMENTÉ : prix early-bird 249 € jusqu'à [date réelle posée
+  au lancement], puis 279 € — la hausse est réelle, datée ici et au DASHBOARD, appliquée via
+  update-product. C'est ce palier qui fabriquera le premier prix barré honnête. Sinon : aucune"
+variantes_ab:
+  - "prix : 249 vs 279 € (par période, jamais par visiteur) — hypothèse : le mécanisme bois soutient
+     279 si la page le prouve (§ 2 sophistication)"
+  - "bundle Durabilité mis en avant vs arbre seul + bump — hypothèse : le churn (douleur n°2) fait
+     préférer le bundle malgré +X €"
+  - "garantie 30 vs 60 j — hypothèse : à prix au-dessus du marché, 60 j lève l'objection « gros
+     investissement » (douleur n°3) ; contrainte : soutenable au plancher"
+```
+
+**L'offre en une phrase** (dictable à copy) : *Le Massif — arbre en bois aux dimensions vraies, fixation murale et guide des 7 premiers jours inclus — à 249 €, satisfait ou remboursé 30 jours, au prix de lancement jusqu'au [date réelle].* ⛔
+
+**Ancrages licites disponibles** (§ 3.a méthode) : le coût du churn (« un arbre à 30 € chaque année » — verbatim) · le prix des concurrents vrais et vérifiables (petrebels 399 €+, Stylecats 328 €+) · le bundle vs unités séparées réellement vendues.
+
+**Additifs actés par Raji le 28/08 (maquette v6.1)** :
+- **Livraison offerte** (standard marché : griffedamour, petrebels) — coût à intégrer au plancher ; seuil éventuel (« dès 49 € ») à trancher, la maquette panier le montre en exemple.
+- **Bandeau de conversion sur toutes les pages** : LIVRAISON OFFERTE · OFFRE DE LANCEMENT 249 € puis 279 € · compteur réel. Pas de « -X % » au lancement : aucun prix antérieur pratiqué, le pourcentage serait fictif (gate + prix de référence 30 j) ; l'écart s'exprime en euros et en prix futur daté.
+- **Ordre des formules** : petit → grand (249 / 269 / 279), regard poussé au MILIEU (Bundle Salon 269 €, badge « Notre recommandation » — choix éditorial, pas un faux best-seller).
+- Candidat lead magnet relevé chez griffedamour : −10 % première commande contre email (licite, à trancher).
 
 ## 5. Preuve
 
-`à produire — étape 2b. Note : V6 (charge émotionnelle) n'a jamais été relevé formellement sur cette niche — les trois traces datées restent dues.`
+Ce qui crée confiance DANS cette niche, par ordre de force (mining + analyse internationale) :
+
+1. **Photos d'acheteurs réels** — le persona les dit explicitement plus crédibles que les photos commerciales `cited`. Prévoir la collecte dès les premières commandes ; en attendant, photos produit honnêtes (5 visuels § 7).
+2. **Matière nommée + mesures affichées** — hauteur, poids de l'arbre, base, Ø poteaux (une fois constatés). La charge chiffrée est le code du segment premium (Mau « holds 23 lb ») `asserted`.
+3. **Avis fournisseur importés tels quels** (cadre validé Raji 27/08 : verbatim, datés, origine affichée, compteur = compte réel).
+4. **Pièces d'usure disponibles à part** — preuve de durabilité par l'engagement, différenciateur vécu (RHRQuality cité pour ça en verbatim) `speculation — à valider au sourcing`.
+5. **Transparence radicale** (délai décomposé, sur-commande dite) — « we publish them all » de Tuft & Paw prouve que ça se markete `asserted`.
+
+V6 (charge émotionnelle) : les trois traces datées restent dues formellement — mais le mining fournit déjà l'émotion brute (peur du renversement, honte du salon, culpabilité du chat qui s'ennuie).
 
 ## 6. SEO
 
@@ -127,7 +255,14 @@ Architecture arrêtée le 24/08, **testée à la cannibalisation par recouvremen
 
 ## 7. Direction artistique
 
-`à produire — étape 2b/4. Contrainte acquise : 5 visuels par produit (produit seul → mise en situation salon → 3 caractéristiques annotées), zéro visage d'homme, aucune femme.`
+> Dérivée du persona (§ 1), pas des goûts de qui l'exécute. Première incarnation : maquette Claude
+> Design v3 (2026-08-28) — validée en direction par Raji.
+
+- **Mood (3 adjectifs)** : chaleureux · sobre · construit. L'esthétique d'un meuble scandinave-artisan, jamais d'une animalerie.
+- **Palette** : crème/écru + chêne clair + espresso, accent terracotta (tokens maquette). Anti-couleur : le blanc pur (« j'aurais jamais dû le prendre en blanc ») et le gris moquette.
+- **Références que le persona admire** `cited` : Natural Paradise/zooplus (bois visible), RHRQuality (robustesse affichée) ; à l'international : Tuft & Paw, Mau (l'objet-meuble photographié dans un vrai salon). Codes Svato (bouclette, salon chaleureux) pour la mise en scène.
+- **Anti-références « ça fait arnaque »** `cited` : photo studio sur-retouchée sans photo réelle (« la photo commerciale est pas ouf »), -20 %/-70 % barré permanent, compteurs, promesse « XXL/spécial Maine Coon » non mesurée.
+- **Contraintes acquises** : 5 visuels par produit (produit seul → salon → 3 caractéristiques annotées), zéro visage d'homme, aucune femme ; images réelles via recette img2img ChatGPT avec vraies photos fournisseur.
 
 ## 8. Concurrents
 
@@ -146,3 +281,6 @@ Teardown funnel A→Z : `.../Teardown — catium.fr et petrebels (funnel A→Z).
 - Relevés Ubersuggest FR (locId 2250), adstransparency région France, TrendTrack UI — 2026-08-24
 - Scrapes firecrawl catium.fr et petrebels.com/fr — 2026-08-24
 - Grille de validation : `04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention`
+- **Mining verbatims 2026-08-28, 2 vagues (~90)** : `raw/2026-08-28 — verbatims arbre à chat (mining étape 2b).md` — r/france tv7i9t · r/CatAdvice 177v93m + 17636f5 (fils entiers) · chat-et-cie.fr t48664 · avis Amazon FR : PAWZ Road B0CQXKC4FD, VOUNOT B08NCBJDZW (3,9★), Feandrea B08XTMNMMZ + B08MQG7WQL, FUKUMARU B0F5V4V918 · avis Tuft & Paw Grove — **à ingérer au wiki**
+- Analyse internationale 2026-08-28 : `Niches/arbre-a-chat/Analyse marché international — arbres design (2026-08-28).md`
+- Sourcing 2026-08-26/28 : `Niches/arbre-a-chat/Sourcing — tableau produits.md` + `source/1005009660693142.json`

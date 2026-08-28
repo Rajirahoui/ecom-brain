@@ -65,6 +65,16 @@ Toujours `asserted`, même source (§1.C) :
 > [!warning] Ce que la duplication implique ici, et que la source ne dit pas
 > Chaque marché supplémentaire ajoute une entité de conformité complète : TVA du pays, traduction **intégrale** des pages légales, délai réellement tenable vers cette destination, SAV dans la langue. Dupliquer une boutique n'est pas dupliquer un fichier. Le plafond de niches en parallèle du §3 doit intégrer ce coût, sinon la duplication produit des stores non conformes plus vite qu'elle ne produit du chiffre.
 
+### 1 quater. Doctrine d'entrée sur une niche — décision Raji du 2026-08-28
+
+Valable pour **toutes** les niches, sans exception :
+
+- **On n'arrive jamais « pareil en mieux » : on arrive avec une différenciation ÉMOTIONNELLE.** Le produit peut être générique, l'angle ne l'est pas. La différenciation se construit à l'étape 2b (persona + angle, cerveau CRÉATION) et s'appuie sur une analyse de ce qui fonctionne déjà **sur tous les pays** (pas seulement la France) — on identifie les mécaniques gagnantes à l'étranger et on les rejoue, filtrées par le gate.
+- **La page d'accueil porte une promesse forte et simple à comprendre** — une phrase, comprise en 3 secondes par le persona, dérivée de l'angle du BRIEF §3. Pas de promesse → pas de home. La promesse respecte le gate (tenable, constatée, jamais embellie).
+- Corollaire copy : sur les pages produit, les bullets de la buy box sont émotionnels (problème → solution), jamais des specs — règle détaillée dans `02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)`.
+
+Ordre imposé par cette doctrine dans le pipeline : **sourcing constaté → analyse marché internationale (ce qui marche, tous pays) → persona + angle → offre → copy/design.** L'émotion s'écrit après le persona, jamais avant.
+
 ## 2. Marchés géographiques
 
 | Marché | Statut | Langue du store | Devise | TVA appliquée | Transporteur / délai | Contraintes spécifiques |

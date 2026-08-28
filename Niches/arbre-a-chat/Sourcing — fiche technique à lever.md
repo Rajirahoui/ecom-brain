@@ -2,8 +2,8 @@
 type: tache
 title: Sourcing — la fiche technique à lever avant toute copy
 niche: arbre-a-chat
-statut: partiellement levé — 26/08 ; reste la matière précise
-updated: 2026-08-26
+statut: levé — 28/08 ; matière tranchée (aggloméré) → arbitrage produit chez Raji
+updated: 2026-08-28
 tags: [ecom, sourcing, arbre-a-chat, bloquant]
 ---
 
@@ -104,8 +104,44 @@ stratégie générale recommande. Trois issues possibles, à trancher avec la fi
 3. on descend la bande de prix → mais alors le ×4 impose un sourcing **sous 50 €**, et le précédent
    chezchat (125-129 €, campagne coupée, trafic −82 %) dit que le CAC n'y est pas payable.
 
+## ✅ Relevé du 28/08 — PAWZ Road sur Amazon FR (ASIN B0CQXKC4FD, même modèle)
+
+> Croisement légitime : même marque, même famille 136/164/184 cm, même configuration
+> (7 poteaux sisal + 2 condos + 2 perchoirs + 1 hamac). Consigné dans `source/1005009660693142.json`.
+
+| Donnée | Relevé | Statut |
+|---|---|---|
+| **Matière structure** | **« solid particle board » = PANNEAU DE PARTICULES (aggloméré)** + peluche + sisal 100 % naturel | ✅ **tranché** |
+| **Poids du produit** | **10 kg** (pas les 15-20 kg supposés en c11) | ✅ |
+| **Dimensions** | 53 L × 43 l × 184 H cm · 8 niveaux · condo 53 × 30 × 25 | ✅ |
+| **Poids supporté annoncé** | **aucun chiffre fabricant** — seulement « 4-5 grands chats », « Maine Coon 15-22 lbs » | ✅ (constat : non publié) |
+| **Diamètre des poteaux** | non publié nulle part | ❌ commande test seulement |
+| **Prix public du même produit** | Amazon FR **109,99 → 162,25 €** selon variante (combo L/gris indispo au 28/08) · AliExpress **70,39 € livré** | ✅ |
+| Entretien | « Spot Clean Only » — housses **non** déhoussables | ✅ |
+
+### Le verdict que ce relevé impose
+
+**L'issue 1 (« justifier 239 € ») est morte sur CE produit.** Trois raisons cumulées :
+1. **Aggloméré-peluche** — exactement le cas que le BRIEF § 0 nommait tueur du prix ;
+2. **10 kg** — plus léger encore que supposé, à l'opposé du positionnement « massif » ;
+3. **Produit brandé PAWZ Road, trouvable partout** : 70 € AliExpress, 109-162 € Amazon — une
+   recherche d'image inversée nous met à **+120 % sur le même objet identifiable**. Ce n'est plus
+   un écart à la médiane de marché, c'est un écart au prix affiché du même produit.
+
+Corollaire gate : « poids supporté » n'étant publié par personne, **aucune fiche ne l'affichera
+sans mesure réelle** — et la promesse « stable/massif » exige un produit qui l'incarne.
+
+### Les 2 issues restantes (issue 1 éliminée)
+
+| Issue | Ce qu'elle implique | État |
+|---|---|---|
+| **Re-sourcer vers un produit qui incarne « meuble »** (bois véritable, design salon, non brandé/OEM) | c'est le positionnement CHATELIER déjà acté (§ 0) et la direction visuelle de la maquette design ; sourcing plus cher accepté si ×4 tient sur une bande 249-329 € | **RECO** |
+| Descendre la bande de prix | ×4 impose sourcing < 50 € → produit encore plus bas de gamme, et chezchat prouve le CAC impayable à 125-129 € | déconseillé |
+
 ## Prochaine action
 
-1. Relever matière / poids / diamètre poteaux / poids supporté chez **PAWZ Road** (Amazon FR ou site
-   de marque), consigner dans `source/1005009660693142.json`.
-2. Matière qualifiée → trancher entre les 3 issues ci-dessus, puis écrire le § 4 Offre du BRIEF.
+1. **Arbitrage Raji** entre les 2 issues (reco : re-sourcer).
+2. Si re-sourcing : chercher arbre **bois véritable / design salon, non brandé** (1688/OEM, fabricants
+   EU, gammes « wood cat tree ») — l'analyse marché internationale (étape 3 de la séquence du 28/08)
+   nourrit directement ce choix : on regarde ce que les gagnants US/DE/NL vendent et à quel prix.
+3. Puis § 4 Offre du BRIEF avec le produit arbitré.

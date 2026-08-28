@@ -24,6 +24,11 @@ source_brief: Niches/<niche>/BRIEF NICHE.md
 
 ---
 
+> [!important] Règles transverses Raji du 2026-08-28 — valables sur TOUTES les niches, avant tout remplissage
+> 1. **Zéro tiret cadratin (—) dans la copy du store.** C'est un marqueur d'écriture IA. On coupe la phrase (point, deux-points, virgule) au lieu de tirer un cadratin. S'applique aux fiches, home, emails, FAQ, bandeaux, alt text.
+> 2. **Un bullet = une ligne.** Un bullet qui wrappe sur deux lignes est trop long : on coupe le bénéfice, pas la lisibilité. L'UI/UX prime sur la complétude du bullet ; le détail vit dans les sections, pas dans la buy box.
+> 3. **Les infos logistiques sont les VRAIES données fournisseur** (délai, expédition, colis), jamais des crochets ni des exemples sur une page destinée à être vue. Source citée dans le dossier niche ; constat par commande test avant mise en ligne.
+
 ## 1. Registre et niveau de langue
 
 | Paramètre | Valeur retenue | Justification (champ du BRIEF) |

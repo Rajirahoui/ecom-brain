@@ -1,8 +1,8 @@
 ---
 type: niche
 niche: "Arbre à chat"
-statut: brief
-etape_suivante: "persona → BRIEF § 1-3 (étape 2b)"
+statut: offre
+etape_suivante: "instruire réfs bois S1-S5 (navigateur FR) + commande test → chiffres offre → design v4/copy"
 store_url: ""
 live_depuis: ""
 conv_pct: ""
@@ -10,7 +10,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-08-28
 tags: [ecom, niche]
 ---
 

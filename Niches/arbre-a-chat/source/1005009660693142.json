@@ -10,11 +10,21 @@
   "avis": 876,
   "ventes_produit": "+4000",
   "ventes_vendeur": "+3000",
-  "variantes_taille": ["136cm", "164cm", "184cm"],
+  "variantes_taille": [
+    "136cm",
+    "164cm",
+    "184cm"
+  ],
   "variante_retenue": "184cm",
   "prix": {
-    "136cm": {"actuel_eur": 51.39, "barre_eur": 61.28},
-    "184cm": {"actuel_eur": 70.39, "barre_eur": 83.33}
+    "136cm": {
+      "actuel_eur": 51.39,
+      "barre_eur": 61.28
+    },
+    "184cm": {
+      "actuel_eur": 70.39,
+      "barre_eur": 83.33
+    }
   },
   "livraison": {
     "cout_eur": 0,
@@ -29,11 +39,25 @@
     "produit_chimique_haute_preoccupation": "Aucun"
   },
   "non_releve": [
-    "matiere precise (agglomere+moquette vs contreplaque vs massif)",
-    "hauteur exacte hors libelle de variante",
-    "poids du produit",
-    "diametre des poteaux",
-    "poids supporte annonce"
+    "diametre des poteaux (non publie nulle part - commande test)",
+    "poids supporte chiffre (le fabricant ne le publie pas - a mesurer ou ne pas afficher)"
   ],
-  "note_methode": "Le module description longue ne se charge pas sans session connectee. Les 5 champs non releves ne figurent PAS dans le tableau de specs AliExpress. Ne pas les inventer."
+  "note_methode": "Le module description longue ne se charge pas sans session connectee. Les 5 champs non releves ne figurent PAS dans le tableau de specs AliExpress. Ne pas les inventer.",
+  "releve_pawzroad_amazon_fr": {
+    "releve_le": "2026-08-28",
+    "methode": "Firecrawl, fiche Amazon FR du meme modele (croisement legitime : meme marque, meme famille 136/164/184cm, meme configuration 7 poteaux + 2 condos + 2 perchoirs + 1 hamac)",
+    "asin": "B0CQXKC4FD",
+    "url": "https://www.amazon.fr/dp/B0CQXKC4FD",
+    "matiere_structure": "PANNEAU DE PARTICULES (« solid particle board ») + peluche + sisal 100% naturel sur poteaux",
+    "poids_produit_kg": 10,
+    "dimensions_cm": "53 L x 43 l x 184 H",
+    "niveaux": 8,
+    "condo_cm": "53 x 30 x 25",
+    "griffoir_bas_cm": "26 x 17",
+    "poids_supporte_annonce": "AUCUN chiffre fabricant - revendications d'usage seulement : « 4-5 grands chats », « Maine Coon/Ragdoll 15-22 lbs (6,8-10 kg) »",
+    "diametre_poteaux": "non publie - mesurable uniquement a reception (commande test)",
+    "prix_amazon_fr": "variantes 109,99 a 162,25 EUR ; combo L/gris « Currently unavailable » au 28/08",
+    "entretien": "Spot Clean Only (nettoyage localise, housses non dehoussables)",
+    "consequence": "La question du BRIEF §0 est TRANCHEE : c'est de l'agglomere-peluche a 10 kg, vendu sous sa propre marque 70,39 EUR (AliExpress) a 109-162 EUR (Amazon FR). L'issue « justifier 239 EUR » est morte sur CE produit."
+  }
 }

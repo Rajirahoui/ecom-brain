@@ -1,13 +1,22 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-08-27
-updated: 2026-08-27
+updated: 2026-08-28
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-08-28] — Arbre à chat : du sourcing tranché à la maquette d'offre validée, la journée pipeline la plus dense du vault
+
+- **Étapes posées avec Raji le matin, puis toutes exécutées dans l'ordre.** Doctrine d'entrée gravée (`00_CERVEAU_MERE/03_Strategie_Generale` § 1 quater) : différenciation ÉMOTIONNELLE obligatoire + promesse forte et simple sur la home, construites APRÈS sourcing et analyse marché.
+- **Sourcing levé et il tranche** : le PAWZ Road 184 cm est de l'aggloméré (« solid particle board »), 10 kg, vendu 70-162 € sous sa propre marque partout. L'issue « justifier 239 € » est morte ; **re-sourcing bois acté** (tableau produits créé, 5 réfs « solid wood » shortlistées 42-122 $, S1 compatible ×4). Piège consigné : produit brandé = plafonné à SON prix public, pas à la médiane marché.
+- **Analyse internationale** (T&P, Mau, Stylecats, LucyBalu, Karimoku, petrebels) : la douleur n°1 mondiale est le bancal, la n°2 la honte de l'objet ; le premium passe par la matière réelle partout ; **la bande FR 249-350 € est vide**. Faisabilité bois : 64-68 $ relevés.
+- **Étape 2b sur mining réel (~90 verbatims, 2 vagues)** : r/france, 2 fils r/CatAdvice, forums FR, 4 fiches Amazon FR (dont VOUNOT 3,9★). Mécanisme de mort du marché verbalisé par les clients (« les poteaux prennent du jeu, aucun resserrage n'y fait », « conçus pour être emballés petit, pas pour être solides ») et lien causal clé : l'instabilité CAUSE l'achat ignoré. **L'angle est un verbatim : « du bois, pas du carton cheap ».** Persona, angle et promesse **validés par Raji**.
+- **Étape 3 offre écrite au BRIEF § 4** : 249 € lancement daté puis 279 (pas de barré : aucun prix antérieur), Bundle Durabilité (pièces d'usure, barré = somme des composants réellement vendus), Bundle Salon (griffoir = attach n°1 mesuré + 2ᵉ tête SEO), bump herbe à chat, garantie 30 j conditionnée commande test. Litière/transport exclus malgré le signal Amazon (mission § 0). Statut niche → `offre`.
+- **Maquette Claude Design v3 → v4.2** (même artifact) : offre + sélecteur de formules + bullets de la banque problème→solution + « règle des 3 pourquoi » appliquée (pourquoi profond : le chat d'appartement vit toute sa vie dans le salon du maître ; « solide pour lui, beau pour vous »). Corrections Raji intégrées et gravées en règles transverses (Charte éditoriale + mémoire) : **zéro tiret cadratin (« ça fait IA »), bullets une ligne, vraies données fournisseur au lieu de crochets** (expédié France 2 à 9 j, relevé du 26/08).
+- **Prochaine étape** : session navigateur FR pour instruire S1-S5 et figer le prix · commande test · domaine + INPI/EUIPO CHATELIER · ingest wiki du dump verbatims · puis copy réelle et liquid.
 
 ## [2026-08-27 · suite] — Campagne de reprise d'ingest close, puis la couche 2 rattrape ses sept sources
 

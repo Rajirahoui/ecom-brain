@@ -59,6 +59,9 @@ Visuels générés selon le plan images du blueprint (§7) — halal vérifié (
 
 Vocabulaire EXACT du persona (BRIEF §1 — jamais notre jargon). Chaque bénéfice ancré dans une caractéristique réelle : pas de preuve → pas de bénéfice.
 
+> [!important] Règle Raji du 2026-08-28 — bullets ÉMOTIONNELS, jamais des specs
+> Les bullets de la buy box sont **émotionnels, en structure problème → solution** (la douleur du persona → ce que le produit y change). **Interdit** d'y lister des caractéristiques sèches (« Hauteur 165 cm », « Ø 12 cm », « Charge 20 kg ») : les specs vivent dans l'accordéon Dimensions et le tableau dimensions — jamais dans les bullets. Un bullet qui commence par un chiffre est presque toujours une spec déguisée. Prérequis : persona §1 + angle §3 du BRIEF écrits — ces bullets ne s'écrivent pas avant.
+
 | Bénéfice (mots du persona) | Caractéristique preuve (réelle, vérifiée fournisseur) | Champ BRIEF |
 |---|---|---|
 | | | désirs / douleur n° |
