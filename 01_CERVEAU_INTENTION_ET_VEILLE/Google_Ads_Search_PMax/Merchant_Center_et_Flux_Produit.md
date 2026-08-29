@@ -2,7 +2,7 @@
 type: methode
 title: Google Merchant Center — le goulot d'étranglement de toute l'acquisition Google
 cerveau: INTENTION
-updated: 2026-08-22
+updated: 2026-08-29
 tags: [merchant-center, gmc, flux-produit, shopping, conformite, dropshipping]
 ---
 
@@ -88,12 +88,15 @@ GMC ne lit pas seulement le flux : il **crawle le store**. Ces pages sont contr�
 | Page | Ce qui doit y figurer | Erreur qui suspend |
 |---|---|---|
 | Mentions légales | identité de l'éditeur, forme juridique, SIREN, TVA, adresse, directeur de publication, hébergeur | page absente ou générique copiée d'un modèle |
-| Contact | moyen de contact **réel** et répondant — email au minimum | formulaire seul, adresse morte |
+| Contact | moyen de contact **réel** et répondant : email au minimum, plus téléphone et **horaires du service client** | formulaire seul, adresse morte, horaires différents du pied de page |
 | CGV | conditions de vente, paiement, exécution de la commande | absentes |
-| Politique de livraison | zones, délais **décomposés**, frais, transporteur | délai vague ou incohérent avec GMC |
-| Politique de retour | délai (≥ 14 j), procédure, qui paie le retour, délai de remboursement | « nous contacter » sans procédure |
+| Politique de livraison | zones, délais **décomposés**, frais, transporteur, **heure limite de préparation** avec son fuseau | délai vague ou incohérent avec GMC, cutoff absent |
+| Politique de retour | délai (≥ 14 j), procédure, qui paie le retour **sans condition de prix**, **formulaire de rétractation** en annexe des CGV, délai de remboursement | « nous contacter » sans procédure, retour gratuit conditionné à un montant |
 | Confidentialité / RGPD | données collectées, finalité, droits, cookies | bannière non conforme |
 | Transparence dropshipping | fonctionnement expliqué avant achat | dissimulation — refus du gate **et** signal de tromperie côté Google |
+
+> [!check] Ajout du 2026-08-29 — trois exigences que la table ne portait pas, relevées sur un pack de gabarits FR
+> **Un, les frais de retour n'admettent aucune condition de prix.** La table disait « qui paie le retour » : il faut lire une seule option, à la charge du client ou gratuits, jamais « gratuit au dessus de X € ». Un seuil rend la politique refusable, alors même qu'elle est plus généreuse que la loi. **Deux, la page de livraison porte une heure limite de préparation de commande, avec son fuseau explicite.** C'est le cutoff des paramètres de livraison du compte marchand, et il décale le premier jour ouvré de toute la décomposition du § 3. Une page qui annonce un délai de traitement sans dire à partir de quand il court est incomplète. **Trois, la procédure de retour se matérialise par un formulaire de rétractation en annexe des CGV.** Le § 4 exigeait une « procédure » sans nommer la pièce, ce qui laissait passer un paragraphe descriptif. Le formulaire est ce qui rend la procédure opposable et vérifiable par un crawl. S'ajoute la page contact, qui porte désormais les **horaires du service client** : ils sont l'un des points que le check-up d'incohérences du § 2 compare entre le pied de page et la page contact. Gabarits corrigés et prêts à remplir : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Pages légales (gabarits FR)`. Source et divergences : `wiki/sources/2026-08-29-pack-pages-legales-fr-gmc`.
 
 ## 5. Le flux produit
 
@@ -119,6 +122,39 @@ Le flux est la pièce la plus fragile : une erreur de prix suspend la diffusion.
 
 > [!check] Décision du 2026-08-15 — le titre SEO est une couche de traduction, pas un renommage, et il se construit depuis le libellé réellement tapé
 > Le fichier affirmait qu'il fallait envoyer autre chose que le nom commercial sans jamais dire par quel moyen, ce qui laissait le choix entre saboter le branding et ne rien capter. Le moyen existe et il est natif : les champs **titre et description SEO** de la boutique servent de couche de traduction — ils envoient à la régie marchande un libellé bâti sur les termes que les gens tapent réellement, **sans toucher à la fiche que le client voit**. Le branding reste sur la page, le référencement part au flux, et l'arbitrage Brand-avant-SEO du SHIP GATE n'a plus à être tranché ici parce qu'il n'y a plus de conflit. Méthode de construction, dans cet ordre : partir du libellé le plus recherché **qui décrit réellement le produit** — repris de la carte de mots-clés, jamais inventé au flux — puis bâtir le titre autour, en plaçant ce libellé en tête, parce que la vignette tronque le titre bien avant la longueur admise par le champ. La borne de troncature qui circule dans le corpus — de l'ordre de soixante-dix caractères — est une **valeur de passage** : elle est relevée sur une interface à une date donnée, sans mesure publiée, et elle bouge avec l'affichage. On la vérifie sur l'aperçu réel au moment du build plutôt que de la réciter. Cela referme la boucle entre [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO|Mots-clés SEO & GEO]] et ce fichier, qui n'étaient reliés que par un renvoi : le titre de flux devient une **ligne du tableau de mapping**, pas une décision prise au moment de brancher l'application. Sources et divergences : `wiki/concepts/Flux produit`.
+
+### L'image du flux : dimensions et ratio
+
+Le § 4 dit ce que l'image ne doit pas contenir. Il ne disait pas quelle taille elle doit faire, et c'est la question qui se pose au moment de produire les visuels.
+
+**Merchant Center n'impose aucun ratio.** Il impose une taille et un poids :
+
+| Contrainte | Valeur |
+|---|---|
+| Côté minimum, hors vêtement | 100 × 100 px |
+| Côté minimum, vêtement | 250 × 250 px |
+| Recommandé par Google | 800 × 800 px au moins |
+| Plafond | 64 mégapixels, fichier ≤ 16 Mo |
+| Formats | JPEG (préféré), PNG, GIF non animé, BMP, TIFF, WebP |
+| Occupation du cadre | produit sur 75 à 90 % de l'image |
+
+**Le carré n'est pas exigé, il reste le bon choix.** Les emplacements Shopping (grille de résultats, onglet Shopping, fiches gratuites) affichent la vignette dans un conteneur carré. Une image 4:3 ou 16:9 y entre avec des bandes vides, et le produit paraît plus petit que celui du concurrent affiché à côté. C'est une perte de CTR, **pas un motif de refus** : ne jamais présenter le 1:1 comme une règle de conformité, la confusion ferait retoucher des images conformes pendant qu'un vrai motif de refus passe inaperçu.
+
+**Le 1:1 devient une exigence ailleurs : Performance Max.** Les visuels d'un asset group ne sont pas les images du flux, et eux ont des ratios imposés :
+
+| Ratio | À produire | Statut |
+|---|---|---|
+| 1:1 carré | 1200 × 1200 | obligatoire |
+| 1.91:1 paysage | 1200 × 628 | obligatoire |
+| 4:5 portrait | 960 × 1200 | recommandé (Discover, mobile) |
+| Logo 1:1 | 1200 × 1200 | obligatoire |
+| Logo 4:1 | 1200 × 300 | recommandé |
+
+**Consigne de production.** Générer un master en 2000 × 2000, fond neutre, produit sur environ 85 % du cadre : il sert le flux et le carré PMax. Les ratios paysage et portrait se dérivent en **étendant le fond**, jamais en recadrant, parce qu'un recadrage coupe le produit et fait retomber sous le seuil des 75 %. La recette img2img sait étendre un décor, c'est le geste à demander.
+
+**Piège du produit vertical.** Un arbre à chat de 165 cm laisse beaucoup de vide latéral dans un carré. Le 4:5 le sert mieux à l'écran, mais le flux reste carré : deux jeux d'images, pas un. Le constat vaut pour toute niche à produit haut et étroit.
+
+Règles de contenu inchangées, elles priment sur tout réglage de taille : produit seul, aucun visage d'homme, aucune femme, aucun filigrane ni texte incrusté (§ 4 et `00_CERVEAU_MERE/04_Conformité HALAL`).
 
 ### Source du flux : natif ou application
 
@@ -185,6 +221,7 @@ Un compte GMC approuvé rend le catalogue éligible aux **fiches produit gratuit
 - [ ] Chaque produit du flux a un délai issu d'une **commande test reçue**, pas d'une annonce fournisseur.
 - [ ] Prix TTC identiques au centime entre flux et pages produit ; disponibilité réelle.
 - [ ] Images conformes : produit seul, aucun visage d'homme, aucune femme, aucun filigrane ni texte incrusté.
+- [ ] Images au format : carrées, 800 × 800 px minimum, produit sur 75 à 90 % du cadre.
 - [ ] Aucun `sale_price` sans prix de référence réellement pratiqué, avec sa période.
 - [ ] Titre de flux issu de la carte de mots-clés, envoyé par le champ SEO, libellé recherché placé en tête et longueur vérifiée sur l'aperçu réel — la fiche visible par le client n'a pas été modifiée pour autant.
 - [ ] Délai de l'approbation planifié sur sa **borne haute** (48-72 h au premier envoi), pendant les étapes 6-7 du pipeline.
