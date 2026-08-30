@@ -1,0 +1,37 @@
+{% comment %} CHATELIERS recherche : layout maquette, résultats Liquid réels. {% endcomment %}
+<div class="ch-root" style="min-height: 55vh;">
+  <div style="max-width: 1080px; margin: 0 auto; padding: 40px 24px 80px 24px; display: flex; flex-direction: column; gap: 28px;">
+    <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 38px; color: #2B1F14; margin: 0;">Rechercher</h1>
+    <form action="/search" method="get" role="search" style="display: flex; gap: 10px;">
+      <input type="hidden" name="type" value="product,page,article">
+      <input type="search" name="q" value="{{ search.terms | escape }}" placeholder="Chercher un arbre, une pièce, un conseil" style="flex-grow: 1; border: 1px solid #E2D7C3; border-radius: 12px; padding: 16px 18px; font-size: 15.5px; background: #FDFBF7; color: #2B1F14; min-width: 0;">
+      <button type="submit" style="background: #2B1F14; color: #F5EFE6; border: 0; cursor: pointer; border-radius: 12px; padding: 16px 26px; font-size: 15px; font-weight: 600;">Rechercher</button>
+    </form>
+    {% if search.performed %}
+      {% if search.results_count > 0 %}
+        <div style="font-size: 15px; color: #5C4B3A;"><strong>{{ search.results_count }}</strong> résultat{% if search.results_count > 1 %}s{% endif %} pour « {{ search.terms | escape }} »</div>
+        {% paginate search.results by 12 %}
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px;">
+          {% for item in search.results %}<a href="{{ item.url }}" style="color: inherit; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none;">
+  {% if item.featured_image %}<img src="{{ item.featured_image | image_url: width: 600 }}" alt="{{ item.featured_image.alt | escape }}" style="width: 100%; height: 230px; object-fit: cover; display: block;">{% endif %}
+  <div style="padding: 15px 17px; display: flex; flex-direction: column; gap: 5px;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px;">
+      <span style="font-size: 15px; font-weight: 700;">{{ item.title }}</span>
+      {% if item.price %}<span style="font-size: 15px; font-weight: 700; color: #B4532A; white-space: nowrap;">{{ item.price | money_with_currency | remove: ' EUR' }}</span>{% endif %}
+    </div>
+    {% if item.object_type == 'article' or item.object_type == 'page' %}<span style="font-size: 12.5px; line-height: 1.45; color: #8A7860;">{{ item.content | strip_html | truncate: 90 }}</span>{% endif %}
+  </div>
+</a>{% endfor %}
+        </div>
+        {% if paginate.pages > 1 %}<div style="display: flex; gap: 10px; justify-content: center;">{{ paginate | default_pagination }}</div>{% endif %}
+        {% endpaginate %}
+      {% else %}
+        <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; padding: 40px; display: flex; flex-direction: column; gap: 10px;">
+          <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 24px; color: #2B1F14; margin: 0;">Rien pour « {{ search.terms | escape }} »</h2>
+          <div style="font-size: 15px; color: #5C4B3A;">Essayez « arbre », « sisal », « griffoir », ou parcourez <a href="/collections/arbres-a-chat" style="color: #B4532A;">le catalogue</a>.</div>
+        </div>
+      {% endif %}
+    {% endif %}
+  </div>
+</div>
+{% schema %} { "name": "CH Recherche", "settings": [] } {% endschema %}

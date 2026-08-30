@@ -1,0 +1,30 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "ch-fiche-piece",
+      "settings": {}
+    },
+    "socle": {
+      "type": "ch-fiche-socle",
+      "settings": {}
+    },
+    "maillage": {
+      "type": "ch-maillage",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "socle",
+    "maillage"
+  ]
+}

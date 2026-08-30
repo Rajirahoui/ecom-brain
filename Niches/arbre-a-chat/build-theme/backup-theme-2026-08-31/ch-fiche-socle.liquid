@@ -1,0 +1,287 @@
+{% comment %}
+  CHATELIERS — socle commun de fiche produit, par collection.
+
+  Ordre imposé par la maquette (validation Raji 31/08) :
+  FAQ → [avis fournisseur] → comparatif → usages → pose → maison → footnote.
+
+  L'emplacement des avis est réservé mais NON rendu : le flux Merchant Center
+  part sans avis tant que les verbatim fournisseur ne sont pas relevés, datés
+  et importés tels quels. Gate HALAL : zéro avis inventé, zéro chiffre non mesuré.
+  Les valeurs marquées d'une étoile viennent de la fiche fournisseur et sont
+  reprises par la footnote en bas de section.
+
+  La pose vivait dans ch-fiche-griffoir / ch-fiche-mural : elle a migré ici pour
+  qu'elle tombe après le comparatif et les usages, comme sur la maquette.
+{% endcomment %}
+{% assign coll = 'arbres' %}
+{% for c in product.collections %}
+  {% case c.handle %}
+    {% when 'griffoirs' %}{% assign coll = 'griffoirs' %}
+    {% when 'arbres-muraux' %}{% assign coll = 'muraux' %}
+    {% when 'pieces-de-rechange' %}{% assign coll = 'pieces' %}
+    {% when 'accessoires' %}{% assign coll = 'accessoires' %}
+  {% endcase %}
+{% endfor %}
+{% assign imgs = product.media | where: 'media_type', 'image' %}
+{% assign variant = product.selected_or_first_available_variant %}
+{% assign prix = variant.price | money_without_currency %}
+{% assign au_mur = false %}
+{% if product.handle contains 'mural' or product.handle contains 'planche' %}{% assign au_mur = true %}{% endif %}
+<div class="ch-root ch-socle">
+
+{% if coll == 'arbres' or coll == 'griffoirs' or coll == 'muraux' %}
+
+<!-- 1 · FAQ -->
+<div style="background: #EDE4D3; padding: 64px 20px;">
+  <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px;">
+    <div style="display: flex; flex-direction: column; gap: 10px; text-align: center;">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">ON RÉPOND AVANT QUE VOUS DEMANDIEZ</div>
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 30px; color: #2B1F14; margin: 0;">Les trois questions qu'on nous pose</h2>
+      {% if coll == 'muraux' %}
+      <div style="font-size: 15px; line-height: 1.6; color: #5C4B3A; max-width: 620px; margin: 0 auto;">Fixer un parcours au mur engage votre cloison et un chat vivant. Voilà ce qu'on répond avant que vous perciez.</div>
+      {% endif %}
+    </div>
+    <div class="ch-so-faq">
+      {% if coll == 'arbres' %}
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Va-t-il vraiment s'en servir ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Un arbre posé près du canapé qu'il griffe déjà, ou sur son trajet, se fait adopter. Le guide « Les 7 premiers jours » est offert avec chaque commande pour l'y aider. Et s'il ne l'adopte pas en trente jours, on le reprend, port compris.*</div></div>
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Quelle taille pour mon chat ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Les cotes de chaque arbre sont sur sa fiche, et nous ne publions un chiffre qu'une fois mesuré. Pour les grands gabarits, <a href="/pages/guide-maine-coon" style="color:#B4532A;">le guide Maine Coon</a> explique quels chiffres regarder.</div></div>
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Et s'il ne l'adopte pas ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Trente jours satisfait ou remboursé* : on organise le retour et on rembourse, le transport est pour nous. La rétractation légale de quatorze jours s'applique dans tous les cas.</div></div>
+      {% elsif coll == 'griffoirs' %}
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Va-t-il s'en servir ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Un chat ne griffe pas n'importe où : il marque les zones de passage, debout, en s'étirant. Posé sur cette zone exacte, le griffoir propose la texture qu'il cherche, le sisal. Et s'il ne l'adopte pas en trente jours, on le reprend, port compris.*</div></div>
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Et mon mur, dans tout ça ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Quelques trous de fixation propres, contre une cloison ou un papier peint lacérés qui se voient à hauteur d'yeux. Prévoyez des vis et chevilles adaptées à votre mur : le griffoir couvre la zone déjà attaquée.</div></div>
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Ça va faire animalerie... »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">C'est la raison des motifs : ils se lisent comme des objets décoratifs. Deux ou trois posés ensemble font une composition murale, pas un empilement d'accessoires.</div></div>
+      {% else %}
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Mon mur va-t-il tenir ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Un mur sain, un chat, des fixations adaptées à votre cloison : c'est le cadre d'emploi qu'on affiche tant que la charge par élément n'est pas mesurée. On préfère un cadre strict à un chiffre inventé. En cas de doute, écrivez nous avant de percer.</div></div>
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Le montage, c'est l'enfer ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">C'est un montage de meuble, tournevis et niveau, pas un chantier. Et si un élément manque ou arrive abîmé, on remplace, port compris.*</div></div>
+      <div class="ch-so-q"><div style="font-size: 16px; font-weight: 700; line-height: 1.3;">« Et s'il ne monte jamais dessus ? »</div>
+        <div style="font-size: 14.5px; line-height: 1.65; color: #5C4B3A;">Trente jours pour qu'il l'adopte. Un élément posé sur son trajet naturel, près d'un meuble qu'il escalade déjà, se fait adopter. Sinon, retour et remboursement, transport pour nous.*</div></div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% comment %}
+  2 · EMPLACEMENT AVIS FOURNISSEUR — réservé, non rendu.
+  Bloc maquette : eyebrow CE QU'EN DISENT LES ACHETEURS, titre « Les avis du
+  produit, chez notre fournisseur », trois cartes, footnote de provenance.
+  À publier uniquement avec des verbatim relevés, datés et importés tels quels.
+{% endcomment %}
+
+<!-- 3 · Comparatif -->
+<div style="background: #FDFBF7; padding: 64px 20px;">
+  <div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 30px;">
+    <div style="display: flex; flex-direction: column; gap: 10px; text-align: center;">
+      <div style="font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">LE COMPARATIF</div>
+      {% if coll == 'griffoirs' %}
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; line-height: 1.15; color: #2B1F14; text-wrap: pretty; margin: 0;">Un griffoir qu'on ne cache pas.</h2>
+      {% elsif coll == 'muraux' %}
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; line-height: 1.15; color: #2B1F14; text-wrap: pretty; margin: 0;">Un meuble mural, pas des étagères détournées.</h2>
+      {% else %}
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; line-height: 1.15; color: #2B1F14; text-wrap: pretty; margin: 0;">Un meuble pour le chat, pas un objet d'animalerie.</h2>
+      {% endif %}
+    </div>
+    {% if coll == 'arbres' %}
+      {% assign c1 = "L'ARBRE D'ENTRÉE DE GAMME" %}{% assign c1p = "30 à 90 €" %}
+      {% assign c2 = "LES MARQUES ÉTABLIES" %}{% assign c2p = "150 à 250 €" %}
+      {% assign l1 = "Pièces d'usure à l'unité" %}{% assign v1 = "Oui, sur la boutique" %}{% assign a1 = "Non" %}{% assign b1 = "Selon la marque" %}
+      {% assign l2 = "Chiffres publiés" %}{% assign v2 = "Mesurés avant d'être publiés" %}{% assign a2 = "Invérifiables" %}{% assign b2 = "Rarement publiés" %}
+      {% assign l3 = "Guide d'adoption fourni" %}{% assign v3 = "Oui, offert" %}{% assign a3 = "Non" %}{% assign b3 = "Rarement" %}
+      {% assign livp1 = "0 à 15 €" %}
+    {% elsif coll == 'griffoirs' %}
+      {% assign c1 = "LE GRIFFOIR CARTON" %}{% assign c1p = "5 à 20 €" %}
+      {% assign c2 = "LES GRIFFOIRS DESIGN" %}{% assign c2p = "50 à 90 €" %}
+      {% assign l1 = "Matière de griffade" %}{% assign v1 = "Sisal naturel*" %}{% assign a1 = "Carton ondulé" %}{% assign b1 = "Sisal ou feutre" %}
+      {% if au_mur %}
+        {% assign l2 = "Se pose sur SA zone, au mur" %}{% assign v2 = "Oui" %}{% assign a2 = "Non, posé au sol" %}{% assign b2 = "Selon le modèle" %}
+      {% else %}
+        {% assign l2 = "Griffade debout, en s'étirant" %}{% assign v2 = "Oui, format vertical" %}{% assign a2 = "Non, à plat au sol" %}{% assign b2 = "Selon le modèle" %}
+      {% endif %}
+      {% assign l3 = "Résidus de griffade" %}{% assign v3 = "Fibres, à brosser" %}{% assign a3 = "Miettes de carton au sol" %}{% assign b3 = "Selon la matière" %}
+      {% assign livp1 = "0 à 6 €" %}
+    {% else %}
+      {% assign c1 = "LES ÉTAGÈRES DÉCO DÉTOURNÉES" %}{% assign c1p = "20 à 60 €" %}
+      {% assign c2 = "LES PARCOURS DESIGN" %}{% assign c2p = "200 à 400 €" %}
+      {% assign l1 = "Matière" %}{% assign v1 = "Pin massif*" %}{% assign a1 = "Aggloméré plaqué" %}{% assign b1 = "Bois ou multiplis" %}
+      {% assign l2 = "Prévu pour porter un chat" %}{% assign v2 = "Oui, c'est un meuble*" %}{% assign a2 = "Non, prévues pour des livres" %}{% assign b2 = "Oui" %}
+      {% assign l3 = "Plan de pose fourni" %}{% assign v3 = "Oui, avec la commande*" %}{% assign a3 = "Non" %}{% assign b3 = "Rarement" %}
+      {% assign livp1 = "0 à 10 €" %}
+    {% endif %}
+    <div style="overflow-x: auto;">
+    <div class="ch-so-tab" style="display: grid; grid-template-columns: 1.35fr 1fr 1fr 1fr; align-items: stretch; min-width: 640px;">
+      <div></div>
+      <div style="padding: 16px 14px; text-align: center; border-bottom: 2px solid #B4532A;"><div style="font-family: 'Young Serif', Georgia, serif; font-size: 18px; color: #2B1F14; line-height: 1.2;">LE CHATELIER</div></div>
+      <div style="padding: 16px 14px; text-align: center; border-bottom: 1px solid #E2D7C3;"><div style="font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; color: #8A7860; line-height: 1.3;">{{ c1 }}</div><div style="font-size: 12px; color: #A89678; padding-top: 3px;">{{ c1p }}</div></div>
+      <div style="padding: 16px 14px; text-align: center; border-bottom: 1px solid #E2D7C3;"><div style="font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; color: #8A7860; line-height: 1.3;">{{ c2 }}</div><div style="font-size: 12px; color: #A89678; padding-top: 3px;">{{ c2p }}</div></div>
+      <div class="ch-so-lg">Prix</div>
+      <div class="ch-so-ch">{{ prix }} €</div>
+      <div class="ch-so-au">{{ c1p }}</div>
+      <div class="ch-so-au">{{ c2p }}</div>
+      <div class="ch-so-lg">{{ l1 }}</div>
+      <div class="ch-so-ch" style="color: #B4532A;">{{ v1 }}</div>
+      <div class="ch-so-au">{{ a1 }}</div>
+      <div class="ch-so-au">{{ b1 }}</div>
+      <div class="ch-so-lg">{{ l2 }}</div>
+      <div class="ch-so-ch" style="color: #B4532A;">{{ v2 }}</div>
+      <div class="ch-so-au">{{ a2 }}</div>
+      <div class="ch-so-au">{{ b2 }}</div>
+      <div class="ch-so-lg">{{ l3 }}</div>
+      <div class="ch-so-ch" style="color: #B4532A;">{{ v3 }}</div>
+      <div class="ch-so-au">{{ a3 }}</div>
+      <div class="ch-so-au">{{ b3 }}</div>
+      <div class="ch-so-lg">Livraison</div>
+      <div class="ch-so-ch" style="color: #B4532A;">Offerte</div>
+      <div class="ch-so-au">{{ livp1 }}</div>
+      <div class="ch-so-au">Souvent offerte</div>
+      <div class="ch-so-lg">Retour</div>
+      <div class="ch-so-ch" style="color: #B4532A;">30 jours*</div>
+      <div class="ch-so-au">14 jours</div>
+      <div class="ch-so-au">14 à 30 jours</div>
+    </div>
+    </div>
+    {% if variant and product.available %}
+    <form method="post" action="/cart/add" accept-charset="UTF-8" style="display: flex; justify-content: center;">
+      <input type="hidden" name="id" value="{{ variant.id }}">
+      <input type="hidden" name="quantity" value="1">
+      <button type="submit" class="ch-so-cta">Ajouter au panier</button>
+    </form>
+    {% endif %}
+  </div>
+</div>
+
+<!-- 4 · Usages -->
+<div style="background: #EDE4D3; padding: 64px 20px;">
+  <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px;">
+    <div style="display: flex; flex-direction: column; gap: 12px; text-align: center;">
+      {% if coll == 'arbres' %}
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">PENSÉ NIVEAU PAR NIVEAU</div>
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; color: #2B1F14; margin: 0;">À chaque étage son usage</h2>
+      <div style="font-size: 15px; line-height: 1.6; color: #5C4B3A; max-width: 560px; margin: 0 auto;">Un chat d'appartement vit toute sa vie dans vos mètres carrés. Chaque étage répond à un vrai besoin.</div>
+      {% elsif coll == 'griffoirs' %}
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">PENSÉ POUR ÊTRE UTILISÉ</div>
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; color: #2B1F14; margin: 0;">Trois raisons pour lesquelles il griffera là</h2>
+      <div style="font-size: 15px; line-height: 1.6; color: #5C4B3A; max-width: 560px; margin: 0 auto;">Un griffoir ignoré est un griffoir mal placé ou mal texturé. Ceux-là jouent sur les deux tableaux.</div>
+      {% else %}
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">PENSÉ ÉLÉMENT PAR ÉLÉMENT</div>
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; color: #2B1F14; margin: 0;">À chaque élément son usage</h2>
+      <div style="font-size: 15px; line-height: 1.6; color: #5C4B3A; max-width: 560px; margin: 0 auto;">Un mur équipé n'est pas une décoration : c'est un territoire vertical. Chaque élément y joue un rôle précis.</div>
+      {% endif %}
+    </div>
+    <div class="ch-so-cards">
+      {% if coll == 'arbres' %}
+        {% assign titres = "Le perchoir|Les poteaux sisal|Les couchages|Le refuge" | split: "|" %}
+        {% assign textes = "De là-haut, il voit tout. Un chat qui domine sa pièce est un chat rassuré.|Griffer n'est pas une bêtise, c'est un besoin. Le sisal le prend, votre canapé souffle.|Dormir en hauteur, loin des passages. C'est là qu'il est le plus paisible.|Quand la maison vit trop fort, il lui faut un abri qui ne l'enferme pas." | split: "|" %}
+      {% elsif coll == 'griffoirs' %}
+        {% assign titres = "La zone|Le sisal|La hauteur" | split: "|" %}
+        {% assign textes = "Il se pose sur l'endroit que le chat griffe déjà. On ne le rééduque pas, on remplace la surface.|La fibre qui accroche la griffe et la nettoie. C'est la texture que le papier peint n'a pas.|Griffer debout, en s'étirant de tout son long : la posture qu'un griffoir posé au sol ne permet pas." | split: "|" %}
+      {% else %}
+        {% assign titres = "Le refuge en hauteur|La griffade verticale|Le trajet|La sieste à la fenêtre" | split: "|" %}
+        {% assign textes = "Quand la maison vit trop fort, il se retire en haut du mur sans quitter la pièce.|Le sisal intégré au mur : le besoin est pris en charge, la cloison reste intacte.|Monter, traverser, redescendre : le territoire vertical qui manquait à l'appartement.|À hauteur de fenêtre, au soleil. La place que les chats choisissent d'eux-mêmes." | split: "|" %}
+      {% endif %}
+      {% for t in titres %}
+      {% assign i = forloop.index0 %}
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        {% if imgs[i] %}<img src="{{ imgs[i] | image_url: width: 700 }}" alt="{{ t }} — {{ product.title | escape }}" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; border-radius: 16px; display: block;">{% elsif imgs[0] %}<img src="{{ imgs[0] | image_url: width: 700 }}" alt="{{ t }} — {{ product.title | escape }}" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; border-radius: 16px; display: block;">{% endif %}
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div style="font-size: 16px; font-weight: 700;">{{ t }}</div>
+          <div style="font-size: 14px; color: #5C4B3A; line-height: 1.5;">{{ textes[i] }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- 5 · La pose, en clair -->
+{% if imgs.size > 0 and coll != 'arbres' %}
+<div class="ch-so-pose-wrap" style="background: #FDFBF7; padding: 80px 32px;">
+  <div class="ch-so-pose" style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center;">
+    <div style="position: relative; background: #F5EFE6; border-radius: 18px; padding: 44px 48px;">
+      {% if coll == 'griffoirs' %}
+      <img src="{{ imgs[0] | image_url: width: 800 }}" alt="{{ product.title | escape }} au mur, repères de pose" loading="lazy" style="width: 100%; height: 360px; object-fit: contain; display: block;">
+      <div style="position: absolute; left: 18px; top: 40%; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">SES PATTES TENDUES</div>
+      <div style="position: absolute; right: 24px; bottom: 26px; background: #2B1F14; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">LA ZONE QU'IL GRIFFE DÉJÀ</div>
+      {% else %}
+      <img src="{{ imgs[0] | image_url: width: 800 }}" alt="{{ product.title | escape }}, ordre de pose des éléments" loading="lazy" style="width: 100%; height: 360px; object-fit: contain; display: block;">
+      <div style="position: absolute; left: 30px; bottom: 36px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">1 · LE DÉPART, BAS</div>
+      <div style="position: absolute; left: 42%; top: 46%; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">2 · LES MARCHES</div>
+      <div style="position: absolute; right: 28px; top: 38px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">3 · LE REFUGE, HAUT</div>
+      {% endif %}
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">LA POSE, EN CLAIR</div>
+      {% if coll == 'griffoirs' %}
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; line-height: 1.12; color: #2B1F14; margin: 0;">La bonne hauteur, c'est la sienne</h2>
+      <div style="font-size: 15.5px; line-height: 1.7; color: #5C4B3A;">Observez-le griffer debout : ses pattes avant tendues donnent la hauteur exacte. Posez le haut du griffoir là, sur la zone qu'il attaque déjà, et il devient l'évidence plutôt qu'une nouveauté à imposer.</div>
+      {% else %}
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; line-height: 1.12; color: #2B1F14; margin: 0;">Un trajet se dessine avant de se percer</h2>
+      <div style="font-size: 15.5px; line-height: 1.7; color: #5C4B3A;">Un parcours qui marche commence bas, près d'un meuble qu'il escalade déjà, et finit haut, au refuge. Posez les éléments dans l'ordre de son trajet, pas dans l'ordre du carton : c'est lui qui décide du chemin, vous ne faites que le paver.</div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endif %}
+{% endif %}
+
+<!-- 6 · Maison Chatelier -->
+<div style="background: #2B1F14; padding: 64px 20px;">
+  <div style="max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; text-align: center;">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #C9985F;">LA MAISON CHATELIER</div>
+    {% if coll == 'arbres' %}
+    <div class="ch-so-dkt">Du bois, pas du carton.</div>
+    <div style="font-size: 15.5px; line-height: 1.7; color: #C9B99F;">Votre chat passe sa vie entière dans votre salon. Il mérite mieux qu'un objet qui bascule et qu'on cache quand on reçoit. Nos arbres sont construits comme des meubles : solides pour lui, sobres pour vous. Et quand une donnée n'est pas encore vérifiée, elle porte une étoile plutôt qu'un mensonge.</div>
+    {% elsif coll == 'griffoirs' %}
+    <div class="ch-so-dkt">Un objet, pas un accessoire.</div>
+    <div style="font-size: 15.5px; line-height: 1.7; color: #C9B99F;">Le marché vend du griffoir en carton qui se jette et se rachète. Nous vendons des objets en matières réelles, du sisal naturel, des formes qu'on accepte de montrer dans un salon. Et quand une donnée n'est pas encore vérifiée, elle porte une étoile plutôt qu'un mensonge.</div>
+    {% elsif coll == 'muraux' %}
+    <div class="ch-so-dkt">Du pin massif au mur, pas des étagères jetables.</div>
+    <div style="font-size: 15.5px; line-height: 1.7; color: #C9B99F;">Un parcours mural porte un animal vivant en hauteur : c'est un meuble, il se doit d'être construit comme tel. Le nôtre est en pin massif, et chaque chiffre affiché sur cette page aura été mesuré ou il ne sera pas affiché.</div>
+    {% elsif coll == 'pieces' %}
+    <div class="ch-so-dkt">Le sisal s'use, l'arbre reste.</div>
+    <div style="font-size: 15.5px; line-height: 1.7; color: #C9B99F;">Un arbre qu'on jette quand le sisal est mangé est un meuble jetable. Les pièces d'usure vendues à l'unité, c'est la différence entre un achat et un abonnement déguisé.</div>
+    {% else %}
+    <div class="ch-so-dkt">Le détail qui fait adopter le reste.</div>
+    <div style="font-size: 15.5px; line-height: 1.7; color: #C9B99F;">Un arbre ou un griffoir s'adopte dans les premiers jours. Ces petits compléments servent à ça : guider le chat vers l'objet, et l'y ramener quand une pièce est remplacée.</div>
+    {% endif %}
+    {% comment %} EMPLACEMENT VIDÉO MAISON — réservé. À poser ici dès que la vidéo est tournée et hébergée. {% endcomment %}
+  </div>
+</div>
+
+<!-- 7 · Footnote -->
+<div style="background: #FDFBF7; padding: 22px 20px; border-top: 1px solid #E2D7C3;">
+  <div style="max-width: 880px; margin: 0 auto; font-size: 12.5px; line-height: 1.6; color: #8A7860; text-align: center;">* Retour trente jours en plus de la rétractation légale de quatorze jours, transport de retour à notre charge. Les caractéristiques marquées d'une étoile viennent de la fiche fournisseur : elles seront remplacées par nos propres mesures dès qu'elles seront faites. Détail sur <a href="/policies/refund-policy" style="color:#B4532A;">la page retours</a> et <a href="/policies/shipping-policy" style="color:#B4532A;">la page livraison</a>.</div>
+</div>
+
+</div>
+<style>
+.ch-socle { color: #2B1F14; background: #F5EFE6; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+.ch-socle a { text-decoration: none; }
+.ch-so-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.ch-so-faq { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.ch-so-q { background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 9px; }
+.ch-so-lg { padding: 15px 14px 15px 0; font-size: 14.5px; line-height: 1.35; color: #2B1F14; border-bottom: 1px solid #E2D7C3; display: flex; align-items: center; }
+.ch-so-ch { background: #FDFBF7; padding: 15px 14px; text-align: center; font-size: 14.5px; font-weight: 700; line-height: 1.35; color: #2B1F14; border-bottom: 1px solid #E2D7C3; display: flex; align-items: center; justify-content: center; }
+.ch-so-au { padding: 15px 14px; text-align: center; font-size: 14.5px; line-height: 1.35; color: #5C4B3A; border-bottom: 1px solid #E2D7C3; display: flex; align-items: center; justify-content: center; }
+.ch-so-cta { background: #B4532A; color: #FDFBF7; border: none; border-radius: 999px; padding: 15px 38px; font-family: inherit; font-size: 15.5px; font-weight: 700; cursor: pointer; }
+.ch-so-cta:hover { background: #9C4523; }
+.ch-so-cta:focus-visible { outline: 2px solid #2B1F14; outline-offset: 3px; }
+.ch-so-dkt { font-family: 'Young Serif', Georgia, serif; font-size: 30px; line-height: 1.15; color: #FDFBF7; }
+@media (max-width: 767px) {
+  .ch-so-dkt { font-size: 25px; }
+  .ch-socle .ch-so-pose-wrap { padding: 44px 16px; }
+  .ch-socle .ch-so-pose { grid-template-columns: 1fr !important; gap: 26px !important; }
+  .ch-socle .ch-so-pose > div:first-child { padding: 26px 22px !important; }
+  .ch-socle .ch-so-pose img { height: 240px !important; }
+  .ch-socle .ch-so-pose h2 { font-size: 26px !important; }
+}
+</style>
+{% schema %}
+{ "name": "CH Socle fiche", "settings": [], "presets": [{ "name": "CH Socle fiche" }] }
+{% endschema %}
