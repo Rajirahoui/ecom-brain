@@ -1,4 +1,4 @@
-/* CHATELIER — tokens et habillage global (généré, la maquette fait foi) */
+/* CHATELIERS — tokens et habillage global (généré, la maquette fait foi) */
 @import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap');
 :root {
   --ch-papier: #FDFBF7; --ch-trame: #EDE4D3; --ch-fond: #F5EFE6;
@@ -14,9 +14,9 @@ h1, h2, h3, .h1, .h2, .h3 { font-family: 'Young Serif', Georgia, serif; }
 .cart-drawer, [class*="cart-drawer"] { background: var(--ch-papier); color: var(--ch-sombre); }
 
 /* Wordmark interim : le nom de boutique reste « Ma boutique » tant que domaine + INPI ne sont pas tranchés.
-   On masque le texte et on affiche CHATELIER. À retirer quand le nom sera changé dans Paramètres → Général. */
+   On masque le texte et on affiche CHATELIERS. À retirer quand le nom sera changé dans Paramètres → Général. */
 .header-logo__image-container { font-size: 0 !important; }
-.header-logo__image-container::after { content: "CHATELIER"; font-family: 'Young Serif', Georgia, serif; font-size: 24px; letter-spacing: 0.12em; color: inherit; }
+.header-logo__image-container::after { content: "CHATELIERS"; font-family: 'Young Serif', Georgia, serif; font-size: 24px; letter-spacing: 0.12em; color: inherit; }
 
 /* Bandeau annonce : centré, texte vert maquette */
 #header-group .announcement-bar, #header-group [class*="announcement"] { text-align: center; }

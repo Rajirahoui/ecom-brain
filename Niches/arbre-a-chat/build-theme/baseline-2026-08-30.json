@@ -1,0 +1,855 @@
+{
+ "https://chateliers.com/": {
+  "url": "https://chateliers.com/",
+  "status": 200,
+  "title": "Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/le-massif",
+    "Je découvre Le Massif"
+   ],
+   [
+    "/products/le-massif",
+    ""
+   ],
+   [
+    "/products/le-massif",
+    "Le Massif"
+   ],
+   [
+    "/products/le-massif",
+    "Je découvre Le Massif"
+   ],
+   [
+    "/products/le-massif",
+    ""
+   ],
+   [
+    "/products/le-massif",
+    "Le Massif"
+   ]
+  ],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    ""
+   ],
+   [
+    "/collections/griffoirs",
+    ""
+   ],
+   [
+    "/collections/arbres-muraux",
+    ""
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Voir tout le catalogue →"
+   ]
+  ],
+  "ancres_generiques": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/blogs/actualites": {
+  "url": "https://chateliers.com/blogs/actualites",
+  "status": 200,
+  "title": "Actualités &ndash; Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/blogs/actualites",
+  "h1": 1,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/collections/accessoires": {
+  "url": "https://chateliers.com/collections/accessoires",
+  "status": 200,
+  "title": "Accessoires &ndash; Chateliers",
+  "meta": "L&#39;herbe à chat et les petits compléments qui aident un arbre, un griffoir ou un parcours à être adopté.",
+  "canonical": "https://chateliers.com/collections/accessoires",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/jouet-a-macher-a-lherbe-a-chat",
+    ""
+   ],
+   [
+    "/products/jouet-a-macher-a-lherbe-a-chat",
+    "Jouet à mâcher à l&#39;herbe à chat"
+   ],
+   [
+    "/products/herbe-a-chat-sechee",
+    ""
+   ],
+   [
+    "/products/herbe-a-chat-sechee",
+    "Herbe à chat séchée"
+   ],
+   [
+    "/products/jouet-a-macher-a-lherbe-a-chat",
+    ""
+   ],
+   [
+    "/products/jouet-a-macher-a-lherbe-a-chat",
+    "Jouet à mâcher à l&#39;herbe à chat"
+   ],
+   [
+    "/products/herbe-a-chat-sechee",
+    ""
+   ],
+   [
+    "/products/herbe-a-chat-sechee",
+    "Herbe à chat séchée"
+   ]
+  ],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces de rechange"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces"
+   ]
+  ],
+  "ancres_generiques": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/collections/arbres-a-chat": {
+  "url": "https://chateliers.com/collections/arbres-a-chat",
+  "status": 200,
+  "title": "Arbres à chat &ndash; Chateliers",
+  "meta": "Des arbres construits comme des meubles : structure bois, bouclette et sisal naturel. Chaque fiche publie la hauteur et les cotes relevées sur la fiche technique du fournisseur. Le sisal et les housses se remplaceront à l&#39;unité, l&#39;arbre reste.",
+  "canonical": "https://chateliers.com/collections/arbres-a-chat",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    ""
+   ],
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    "Arbre à chat 184 cm, 7 poteaux sisal, 2 condos, hamac"
+   ],
+   [
+    "/products/le-massif",
+    ""
+   ],
+   [
+    "/products/le-massif",
+    "Le Massif · arbre à chat en bois"
+   ],
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    ""
+   ],
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    "Arbre à chat 184 cm, 7 poteaux sisal, 2 condos, hamac"
+   ],
+   [
+    "/products/le-massif",
+    ""
+   ],
+   [
+    "/products/le-massif",
+    "Le Massif · arbre à chat en bois"
+   ]
+  ],
+  "liens_collection": [
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces de rechange"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces"
+   ]
+  ],
+  "ancres_generiques": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/collections/arbres-muraux": {
+  "url": "https://chateliers.com/collections/arbres-muraux",
+  "status": 200,
+  "title": "Arbres muraux &ndash; Chateliers",
+  "meta": "La hauteur sans l&#39;empreinte au sol : parcours, hamac et perchoirs fixés au mur, en bois et sisal.",
+  "canonical": "https://chateliers.com/collections/arbres-muraux",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/parcours-mural-5-elements",
+    ""
+   ],
+   [
+    "/products/parcours-mural-5-elements",
+    "Parcours mural en pin massif"
+   ],
+   [
+    "/products/parcours-mural-5-elements",
+    ""
+   ],
+   [
+    "/products/parcours-mural-5-elements",
+    "Parcours mural en pin massif"
+   ]
+  ],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces de rechange"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces"
+   ]
+  ],
+  "ancres_generiques": [
+   "",
+   ""
+  ],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/collections/frontpage": {
+  "url": "https://chateliers.com/collections/frontpage",
+  "status": 200,
+  "title": "Page d’accueil &ndash; Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/collections/frontpage",
+  "h1": 1,
+  "h2_main": 1,
+  "h3_main": 4,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    ""
+   ],
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    ""
+   ],
+   [
+    "/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+    "Arbre à chat 184 cm, 7 poteaux sisal, 2 condos, hamac"
+   ],
+   [
+    "/products/le-massif",
+    ""
+   ],
+   [
+    "/products/le-massif",
+    ""
+   ],
+   [
+    "/products/le-massif",
+    "Le Massif · arbre à chat en bois"
+   ]
+  ],
+  "liens_collection": [],
+  "ancres_generiques": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/collections/griffoirs": {
+  "url": "https://chateliers.com/collections/griffoirs",
+  "status": 200,
+  "title": "Griffoirs &ndash; Chateliers",
+  "meta": "Le sisal prend les griffes, le canapé souffle. Muraux ou sur pied, ils se posent là où votre chat griffe déjà.",
+  "canonical": "https://chateliers.com/collections/griffoirs",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/griffoir-mural-sisal-forme-souris",
+    ""
+   ],
+   [
+    "/products/griffoir-mural-sisal-forme-souris",
+    "Griffoir mural sisal, forme souris"
+   ],
+   [
+    "/products/griffoir-mural-sisal-forme-souris",
+    ""
+   ],
+   [
+    "/products/griffoir-mural-sisal-forme-souris",
+    "Griffoir mural sisal, forme souris"
+   ]
+  ],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces de rechange"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/pieces-de-rechange",
+    "Pièces"
+   ]
+  ],
+  "ancres_generiques": [
+   "",
+   ""
+  ],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/collections/pieces-de-rechange": {
+  "url": "https://chateliers.com/collections/pieces-de-rechange",
+  "status": 200,
+  "title": "Pièces de rechange &ndash; Chateliers",
+  "meta": "Ce qui s&#39;use se remplace, l&#39;arbre reste. Les pièces entrent au catalogue avec la commande test, pas avant.",
+  "canonical": "https://chateliers.com/collections/pieces-de-rechange",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Muraux"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/cgu": {
+  "url": "https://chateliers.com/pages/cgu",
+  "status": 200,
+  "title": "Conditions d&#39;utilisation &ndash; Chateliers",
+  "meta": "VUE D’ENSEMBLE Ce site web est exploité par {NOM_SOCIETE}. Sur ce site, les termes &quot;nous&quot;, &quot;notre&quot; et &quot;nos&quot; font référence à {NOM_SOCIETE}. {NOM_SOCIETE} propose ce site web, y compris toutes les informations, tous les outils et tous les services qui y sont disponibles pour vous, l’utilisateur, sous réserve de votre ac",
+  "canonical": "https://chateliers.com/pages/cgu",
+  "h1": 1,
+  "h2_main": 24,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/cgv": {
+  "url": "https://chateliers.com/pages/cgv",
+  "status": 200,
+  "title": "Conditions générales de vente &ndash; Chateliers",
+  "meta": "ARTICLE 1 - Champ d&#39;application Les présentes Conditions Générales de Vente s&#39;appliquent, sans restriction ni réserve à l&#39;ensemble des ventes conclues par {NOM_SOCIETE} (« le Vendeur ») auprès de consommateurs et d&#39;acheteurs non professionnels (« Les Clients ou le Client »), désirant acquérir les produits proposés à la",
+  "canonical": "https://chateliers.com/pages/cgv",
+  "h1": 1,
+  "h2_main": 26,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/confidentialite": {
+  "url": "https://chateliers.com/pages/confidentialite",
+  "status": 200,
+  "title": "Politique de confidentialité &ndash; Chateliers",
+  "meta": "ARTICLE 1 – RENSEIGNEMENTS PERSONNELS RECUEILLIS Lorsque vous effectuez un achat sur notre boutique, dans le cadre de notre processus d’achat et de vente, nous recueillons les renseignements personnels que vous nous fournissez, tels que votre nom, votre adresse et votre adresse e-mail. Lorsque vous naviguez sur notre b",
+  "canonical": "https://chateliers.com/pages/confidentialite",
+  "h1": 1,
+  "h2_main": 10,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/contact": {
+  "url": "https://chateliers.com/pages/contact",
+  "status": 200,
+  "title": "Contact &ndash; Chateliers",
+  "meta": "{NOM_SITE}, édité par {NOM_SOCIETE}Adresse : {ADRESSE}SIRET : {SIRET}TVA intracommunautaire : {TVA} Service client ouvert {HORAIRES_SAV}. E-mail : {EMAIL_CONTACT}Téléphone : {TELEPHONE}",
+  "canonical": "https://chateliers.com/pages/contact",
+  "h1": 1,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/guide-7-premiers-jours": {
+  "url": "https://chateliers.com/pages/guide-7-premiers-jours",
+  "status": 200,
+  "title": "Les sept premiers jours &ndash; Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/pages/guide-7-premiers-jours",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/le-massif",
+    "Voir Le Massif"
+   ]
+  ],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/guide-maine-coon": {
+  "url": "https://chateliers.com/pages/guide-maine-coon",
+  "status": 200,
+  "title": "Quel arbre à chat pour un Maine Coon ? &ndash; Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/pages/guide-maine-coon",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Voir les arbres"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Voir les arbres"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/informations-legales": {
+  "url": "https://chateliers.com/pages/informations-legales",
+  "status": 200,
+  "title": "Informations légales &ndash; Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/pages/informations-legales",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/livraison": {
+  "url": "https://chateliers.com/pages/livraison",
+  "status": 200,
+  "title": "Livraison &ndash; Chateliers",
+  "meta": "Délais de livraison Toutes les commandes sont préparées et expédiées sous {DELAI_PREPARATION} jours ouvrés (hors week-ends et jours fériés). {NOM_SITE} livre dans les pays suivants : {PAYS_LIVRES}. Délai de préparation : {DELAI_PREPARATION} jours ouvrésDélai d&#39;acheminement : {DELAI_ACHEMINEMENT} jours ouvrésDélai total",
+  "canonical": "https://chateliers.com/pages/livraison",
+  "h1": 1,
+  "h2_main": 3,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/mentions-legales": {
+  "url": "https://chateliers.com/pages/mentions-legales",
+  "status": 200,
+  "title": "Mentions légales &ndash; Chateliers",
+  "meta": "Définitions Client : tout professionnel ou personne physique capable au sens des articles 1123 et suivants du Code civil, ou personne morale, qui visite le Site objet des présentes conditions générales. Prestations et Services : {NOM_SOCIETE} met à disposition des Clients : Contenu : Ensemble des éléments constituants ",
+  "canonical": "https://chateliers.com/pages/mentions-legales",
+  "h1": 1,
+  "h2_main": 12,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/notre-histoire": {
+  "url": "https://chateliers.com/pages/notre-histoire",
+  "status": 200,
+  "title": "Notre histoire &ndash; Chateliers",
+  "meta": null,
+  "canonical": "https://chateliers.com/pages/notre-histoire",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [
+   [
+    "/products/le-massif",
+    "Voir la fiche du Massif"
+   ]
+  ],
+  "liens_collection": [
+   [
+    "/collections/pieces-de-rechange",
+    "Voir les pièces de rechange"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Voir le catalogue"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Voir la fiche du Massif →"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Voir les pièces de rechange →"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Voir le catalogue →"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/questions-frequentes": {
+  "url": "https://chateliers.com/pages/questions-frequentes",
+  "status": 200,
+  "title": "Aide &ndash; Chateliers",
+  "meta": "Il tient sous un plafond standard ? Oui. La hauteur se règle de 144 à 180 cm*. À 144 cm, l&#39;arbre tient seul ; à 180 cm, la sangle de fixation fournie se tend entre l&#39;arbre et le mur ou le plafond. Pour un Maine Coon, il convient ? Nous ne revendiquons pas de « spécial Maine Coon » : tant qu&#39;un chiffre n&#39;est pas mesuré,",
+  "canonical": "https://chateliers.com/pages/questions-frequentes",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/retours": {
+  "url": "https://chateliers.com/pages/retours",
+  "status": 200,
+  "title": "Retours et rétractation &ndash; Chateliers",
+  "meta": "Droit de rétractation Conformément à la réglementation, vous disposez de quatorze (14) jours à compter de la réception de votre colis pour exercer votre droit de rétractation et demander un retour ou un échange, sans avoir à justifier de motif. Pour que le retour soit accepté : l&#39;article est retourné dans son état d&#39;or",
+  "canonical": "https://chateliers.com/pages/retours",
+  "h1": 1,
+  "h2_main": 4,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/pages/suivi-de-commande": {
+  "url": "https://chateliers.com/pages/suivi-de-commande",
+  "status": 200,
+  "title": "Suivi de commande &ndash; Chateliers",
+  "meta": "Dès l&#39;expédition de votre commande, vous recevez un e-mail contenant votre numéro de suivi et le lien du transporteur. Le numéro s&#39;active dans les heures qui suivent la prise en charge du colis. Vous ne retrouvez pas votre e-mail d&#39;expédition ? Écrivez-nous, on vous renvoie le suivi. {NOM_SITE}, édité par {NOM_SOCIETE}",
+  "canonical": "https://chateliers.com/pages/suivi-de-commande",
+  "h1": 1,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac": {
+  "url": "https://chateliers.com/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+  "status": 200,
+  "title": "Arbre à chat 184 cm, 7 poteaux sisal, 2 condos, hamac &ndash; Chateliers",
+  "meta": "Un arbre qui tient la hauteur sans occuper le salon : 53 cm sur 43 au sol, 184 cm de haut. Ce qu&#39;il a Huit niveaux, deux niches fermées, deux perchoirs rembourrés, un hamac Sept poteaux habillés de sisal 100 % naturel, plus un griffoir au pied Structure en panneau de particules, revêtement peluche 10 kg une fois monté ",
+  "canonical": "https://chateliers.com/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 4,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/products/griffoir-mural-sisal-forme-souris": {
+  "url": "https://chateliers.com/products/griffoir-mural-sisal-forme-souris",
+  "status": 200,
+  "title": "Griffoir mural sisal, forme souris &ndash; Chateliers",
+  "meta": "Le même principe que la feuille, dans un autre motif. Deux ou trois posés ensemble font une composition, pas un empilement d&#39;accessoires.Ce qu&#39;il a Forme souris, sisal naturel Fixation murale Se combine avec les autres motifs de la collection Ce que nous ne savons pas encoreLes cotes ci-dessus sont celles annoncées par",
+  "canonical": "https://chateliers.com/products/griffoir-mural-sisal-forme-souris",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 4,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ],
+   [
+    "/collections/griffoirs",
+    "Griffoirs"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/products/herbe-a-chat-sechee": {
+  "url": "https://chateliers.com/products/herbe-a-chat-sechee",
+  "status": 200,
+  "title": "Herbe à chat séchée &ndash; Chateliers",
+  "meta": "De l&#39;herbe à chat séchée, à saupoudrer sur un griffoir ou un arbre neuf. C&#39;est ce qui décide un chat à s&#39;y intéresser les premiers jours.Ce que c&#39;est Herbe à chat séchée, sans additif annoncé Se saupoudre sur la surface à faire adopter Tous les chats n&#39;y réagissent pas, c&#39;est normal et connu PrécautionProduit d&#39;agrémen",
+  "canonical": "https://chateliers.com/products/herbe-a-chat-sechee",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 4,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/products/jouet-a-macher-a-lherbe-a-chat": {
+  "url": "https://chateliers.com/products/jouet-a-macher-a-lherbe-a-chat",
+  "status": 200,
+  "title": "Jouet à mâcher à l&#39;herbe à chat &ndash; Chateliers",
+  "meta": "Un petit jouet à mâcher garni d&#39;herbe à chat. Il fait du bruit quand le chat le mord, ce qui l&#39;occupe seul. Ce que c&#39;est Jouet en peluche garni d&#39;herbe à chat Émet un son quand le chat le mord Petit format, environ la taille d&#39;une souris en peluche Offert avec votre arbre Ce jouet vous est offert pour toute commande d&#39;",
+  "canonical": "https://chateliers.com/products/jouet-a-macher-a-lherbe-a-chat",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 4,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/products/le-massif": {
+  "url": "https://chateliers.com/products/le-massif",
+  "status": 200,
+  "title": "Le Massif · arbre à chat en bois &ndash; Chateliers",
+  "meta": "Un arbre à chat construit comme un meuble : structure bois, poteaux gainés de sisal naturel, niche fermée et perchoirs. Assez sobre pour rester au milieu du salon, assez stable pour que votre chat le choisisse. Hauteur réglable de 144 à 180 cm : à 144 cm il tient seul, à 180 cm la sangle de fixation est fournie* Poteau",
+  "canonical": "https://chateliers.com/products/le-massif",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 0,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ],
+   [
+    "/collections/arbres-a-chat",
+    "Arbres à chat"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ },
+ "https://chateliers.com/products/parcours-mural-5-elements": {
+  "url": "https://chateliers.com/products/parcours-mural-5-elements",
+  "status": 200,
+  "title": "Parcours mural en pin massif &ndash; Chateliers",
+  "meta": "Un meuble mural en pin massif : votre chat gagne de la hauteur, vous ne perdez pas un centimètre au sol.Ce que vous recevez Une maisonnette fermée, en pin massif Un poteau à gratter habillé de sisal Une échelle en bois et les étagères du parcours Un seul colis, monté par vos soins D&#39;où il partCet ensemble est expédié d",
+  "canonical": "https://chateliers.com/products/parcours-mural-5-elements",
+  "h1": 0,
+  "h2_main": 0,
+  "h3_main": 6,
+  "ld_blocs": 0,
+  "ld_types": [],
+  "liens_produit": [],
+  "liens_collection": [
+   [
+    "/collections/arbres-muraux",
+    "Arbres muraux"
+   ],
+   [
+    "/collections/arbres-muraux",
+    "Arbres muraux"
+   ]
+  ],
+  "ancres_generiques": [],
+  "prix_affiche": []
+ }
+}

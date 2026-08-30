@@ -1,4 +1,4 @@
-{% comment %} CHATELIER header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
+{% comment %} CHATELIERS header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
 <div class="ch-hd{% if request.page_type == 'index' %} ch-hd--overlay{% endif %}">
 
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
@@ -10,7 +10,7 @@
     <button class="ch-hd-burger" aria-label="Menu" onclick="document.querySelector('.ch-drawer').style.display='block';document.body.style.overflow='hidden'">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg>
     </button>
-    <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIER</a>
+    <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIERS</a>
     <nav class="ch-hd-nav">
       <div class="ch-hd-item ch-hd-item--mega">
         <a href="/collections/arbres-a-chat" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Arbres à chat</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></a>
@@ -114,7 +114,7 @@
         <div style="display: flex; flex-direction: column; gap: 14px;">
           <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692" alt="Assemblage du bois, vis apparente" style="width: 100%; height: 168px; object-fit: cover; border-radius: 14px; display: block;">
           <div style="display: flex; flex-direction: column; gap: 8px;">
-            <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; line-height: 1.2; color: #2B1F14; text-wrap: pretty;">J'ai trois chats, et un canapé en moins.</span>
+            <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; line-height: 1.2; color: #2B1F14; text-wrap: pretty;">J'ai deux chats, et un canapé en moins.</span>
             <span style="font-size: 13.5px; line-height: 1.5; color: #5C4B3A;">Pourquoi cette boutique existe, ce que je refuse de vendre, et les trois endroits où vous pouvez le vérifier.</span>
             <div style="display: flex; align-items: center; gap: 7px; padding-top: 2px;">
               <a href="/pages/notre-histoire" style="font-size: 14px; font-weight: 600; color: #B4532A;">Lire notre histoire</a>
@@ -156,7 +156,7 @@
         <button aria-label="Fermer" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: none; border: 0; cursor: pointer;" onclick="document.querySelector('.ch-drawer').style.display='none';document.body.style.overflow=''">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
         </button>
-        <a href="/" style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIER</a>
+        <a href="/" style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIERS</a>
         <a href="/cart" aria-label="Panier" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; position: relative; color: #2B1F14;">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1.5 13h-15z"></path><path d="M9 10V6a3 3 0 0 1 6 0v4"></path></svg>
           <span class="ch-cart-count" style="position: absolute; top: 5px; right: 4px; background: #2B1F14; color: #FDFBF7; font-size: 10.5px; font-weight: 700; min-width: 17px; height: 17px; border-radius: 999px; display: flex; align-items: center; justify-content: center;">{{ cart.item_count }}</span>
@@ -229,7 +229,7 @@
       <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(24,16,9,0) 26%, rgba(24,16,9,0.6) 60%, rgba(24,16,9,0.94) 100%);"></div>
       <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 18px 16px 18px; display: flex; flex-direction: column; gap: 6px;">
         <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #C9B99F;">NOTRE HISTOIRE</span>
-        <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; line-height: 1.18; color: #FDFBF7; text-wrap: pretty;">J'ai trois chats, et un canapé en moins.</span>
+        <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; line-height: 1.18; color: #FDFBF7; text-wrap: pretty;">J'ai deux chats, et un canapé en moins.</span>
         <span style="font-size: 14px; font-weight: 600; color: #E6DBC9;">Lire →</span>
       </div>
     </div></a>

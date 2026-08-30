@@ -3,7 +3,7 @@
 import re, sys
 sys.path.insert(0, "/private/tmp/claude-501/-Users-rajirahoui-Documents-Ecom-Brain/321756c8-acdf-42e0-b03a-cb9658befcd8/scratchpad")
 from builder_common import *
-from builder_common import _div_bounds
+from builder_common import _div_bounds, BUMP_DESK, BUMP_MOB
 
 DIMS = "Hauteur : réglable de 144 à 180 cm* · Niche : 53 × 30 cm, à reconfirmer* · Colis : 1 carton de 88,5 × 47 × 29 cm, 22,2 kg*."
 NOTE = "* Donnée relevée sur la fiche technique du fournisseur, réf. AMT0279BG. En cours de constat sur une commande réelle : un chiffre non vérifié ne sera jamais présenté comme mesuré."
@@ -61,7 +61,8 @@ t = t.replace('>Fixation murale</span>', '>Sangle de fixation murale</span>')
 t = t.replace('>Optionnelle, aucun trou obligatoire</span>', '>Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>')
 t = t.replace(': la vis tient dans le bois</span>', ': la vis tient dans le bois*</span>')
 t = t.replace("Il se remplace, l'arbre reste</span>", "Il se remplace, l'arbre reste*</span>")
-t = re.sub(r'<div style="border: 1px dashed #C9B99F;.*?9,90 €</span>\s*</div>', '', t, flags=re.S)
+# bump herbe à chat : conservé, mais piloté par le produit réel (prix Liquid, jamais 9,90 € en dur)
+t = re.sub(r'<div style="border: 1px dashed #C9B99F;.*?9,90 €</span>\s*</div>', lambda m: BUMP_DESK, t, flags=re.S)
 t = t.replace('Expédié depuis la France : livraison en 2 à 9 jours ouvrés', 'Expédié depuis la France*, préparé à la commande')
 t = t.replace("Donnée relevée sur la fiche fournisseur le 26/08. Le même délai s'affiche ici, dans l'onglet livraison et dans votre mail de commande.",
               "Le délai détaillé, préparation puis acheminement, s'affiche sur la page Livraison et dans votre mail de commande dès qu'il est constaté sur une commande réelle.")
@@ -73,7 +74,7 @@ t = tag_row(t, "L'arbre seul</div>", f'data-ch-var="{VAR["le-massif"]}" data-ch-
 t = tag_row(t, ">Bundle Salon</div>", f'data-ch-var="{VAR["bundle-salon"]}" data-ch-prix="299,00 €" data-ch-reco')
 t = tag_row(t, ">Bundle Durabilité</div>", f'data-ch-var="{VAR["bundle-durabilite"]}" data-ch-prix="309,00 €"')
 t = t.replace('<div style="background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em;">Ajouter au panier · 299,00 €</div>',
-  f'<form method="post" action="/cart/add" style="margin:0;"><input type="hidden" name="id" value="{VAR["le-massif"]}" class="ch-var-input"><button type="submit" style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <span class="ch-cta-prix">279,00 €</span></button></form>')
+  f'<form method="post" action="/cart/add" class="ch-add-form" style="margin:0;"><input type="hidden" name="id" value="{VAR["le-massif"]}" class="ch-var-input"><button type="submit" style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <span class="ch-cta-prix">279,00 €</span></button></form>')
 
 # accordéons buybox → details
 t = t.replace('Hauteur totale : 165 cm* · Base : 60 × 45 cm* · Plateformes : 40 × 30 cm* · Ø poteaux : 12 cm* · Poids de l\'arbre : 18 kg* · Colis : 1 carton, dimensions [à constater].', DIMS)

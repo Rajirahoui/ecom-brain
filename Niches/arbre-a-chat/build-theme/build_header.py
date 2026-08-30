@@ -118,7 +118,7 @@ CART_DRAWER = f"""
       </button>
     </div>
     <div style="position: relative; height: 96px; overflow: hidden; flex-shrink: 0;">
-      <img src="{CDN['chatelier-salon.jpg']}" alt="Arbre CHATELIER dans un salon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;">
+      <img src="{CDN['chatelier-salon.jpg']}" alt="Arbre CHATELIERS dans un salon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;">
       <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24,16,9,0.86) 0%, rgba(24,16,9,0.62) 55%, rgba(24,16,9,0.12) 100%);"></div>
       <div style="position: relative; height: 100%; padding: 0 20px; display: flex; flex-direction: column; justify-content: center; gap: 7px;">
         <div style="font-size: 15px; font-weight: 700; color: #FDFBF7; line-height: 1.25;">Chaque arbre = <a href="/pages/guide-7-premiers-jours" style="color: #E9A87C;">le guide des 7 premiers jours offert</a></div>
@@ -248,7 +248,7 @@ DRAWER_JS = r"""
 </script>
 """
 
-section = f'''{{% comment %}} CHATELIER header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {{% endcomment %}}
+section = f'''{{% comment %}} CHATELIERS header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {{% endcomment %}}
 <div class="ch-hd{{% if request.page_type == 'index' %}} ch-hd--overlay{{% endif %}}">
 
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
@@ -260,7 +260,7 @@ section = f'''{{% comment %}} CHATELIER header : bandeau, nav, méga panneau, dr
     <button class="ch-hd-burger" aria-label="Menu" onclick="document.querySelector('.ch-drawer').style.display='block';document.body.style.overflow='hidden'">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg>
     </button>
-    <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIER</a>
+    <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIERS</a>
     <nav class="ch-hd-nav">
       <div class="ch-hd-item ch-hd-item--mega">
         <a href="/collections/arbres-a-chat" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Arbres à chat</span>{CHEV}</a>
@@ -290,7 +290,7 @@ section = f'''{{% comment %}} CHATELIER header : bandeau, nav, méga panneau, dr
         <button aria-label="Fermer" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: none; border: 0; cursor: pointer;" onclick="document.querySelector('.ch-drawer').style.display='none';document.body.style.overflow=''">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
         </button>
-        <a href="/" style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIER</a>
+        <a href="/" style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIERS</a>
         <a href="/cart" aria-label="Panier" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; position: relative; color: #2B1F14;">
           {CART_SVG}
           <span class="ch-cart-count" style="position: absolute; top: 5px; right: 4px; background: #2B1F14; color: #FDFBF7; font-size: 10.5px; font-weight: 700; min-width: 17px; height: 17px; border-radius: 999px; display: flex; align-items: center; justify-content: center;">{{{{ cart.item_count }}}}</span>

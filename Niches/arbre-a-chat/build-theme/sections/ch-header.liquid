@@ -1,8 +1,8 @@
-{% comment %} CHATELIER header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
+{% comment %} CHATELIERS header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
 <div class="ch-hd{% if request.page_type == 'index' %} ch-hd--overlay{% endif %}">
 
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
-    <span style="font-weight: 700; color: #7FC98F;">LIVRAISON OFFERTE</span>
+    <span style="font-weight: 700; color: #FDFBF7;">LIVRAISON OFFERTE</span>
   </div>
 
   <div class="ch-hd-bar">
@@ -10,7 +10,7 @@
     <button class="ch-hd-burger" aria-label="Menu" onclick="document.querySelector('.ch-drawer').style.display='block';document.body.style.overflow='hidden'">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg>
     </button>
-    <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIER</a>
+    <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIERS</a>
     <nav class="ch-hd-nav">
       <div class="ch-hd-item ch-hd-item--mega">
         <a href="/collections/arbres-a-chat" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Arbres à chat</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></a>
@@ -87,7 +87,7 @@
             <span style="font-size: 15.5px; font-weight: 700;">Le Massif</span>
             <span style="font-size: 13px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*</span>
             <div style="display: flex; align-items: baseline; gap: 8px;">
-              <span style="font-size: 16px; font-weight: 700;">279,00 €</span>
+              <span style="font-size: 16px; font-weight: 700;">{{ all_products['le-massif'].price | money_without_currency }} €</span>
               
             </div>
             
@@ -162,7 +162,7 @@
       </button>
     </div>
     <div style="position: relative; height: 96px; overflow: hidden; flex-shrink: 0;">
-      <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-salon.jpg?v=1788034694" alt="Arbre CHATELIER dans un salon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;">
+      <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-salon.jpg?v=1788034694" alt="Arbre CHATELIERS dans un salon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;">
       <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24,16,9,0.86) 0%, rgba(24,16,9,0.62) 55%, rgba(24,16,9,0.12) 100%);"></div>
       <div style="position: relative; height: 100%; padding: 0 20px; display: flex; flex-direction: column; justify-content: center; gap: 7px;">
         <div style="font-size: 15px; font-weight: 700; color: #FDFBF7; line-height: 1.25;">Chaque arbre = <a href="/pages/guide-7-premiers-jours" style="color: #E9A87C;">le guide des 7 premiers jours offert</a></div>
@@ -191,13 +191,7 @@
       <div style="display: flex; justify-content: center; gap: 18px; font-size: 11.5px; color: #5C4B3A; text-align: center;">
         <span>Satisfait ou remboursé 30 j*</span><span>Paiement sécurisé, en une fois</span><span>Expédié de France*</span>
       </div>
-      <div style="display: flex; justify-content: center; gap: 7px; flex-wrap: wrap;">
-        <span style="border: 1px solid #E2D7C3; border-radius: 6px; padding: 3px 9px; font-size: 10.5px; font-weight: 700; color: #5C4B3A; background: #FDFBF7;">VISA</span>
-        <span style="border: 1px solid #E2D7C3; border-radius: 6px; padding: 3px 9px; font-size: 10.5px; font-weight: 700; color: #5C4B3A; background: #FDFBF7;">Mastercard</span>
-        <span style="border: 1px solid #E2D7C3; border-radius: 6px; padding: 3px 9px; font-size: 10.5px; font-weight: 700; color: #5C4B3A; background: #FDFBF7;">Apple Pay</span>
-        <span style="border: 1px solid #E2D7C3; border-radius: 6px; padding: 3px 9px; font-size: 10.5px; font-weight: 700; color: #5C4B3A; background: #FDFBF7;">G Pay</span>
-        <span style="border: 1px solid #E2D7C3; border-radius: 6px; padding: 3px 9px; font-size: 10.5px; font-weight: 700; color: #5C4B3A; background: #FDFBF7;">PayPal</span>
-      </div>
+      <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" loading="lazy" width="38" height="24" style="height: 24px; width: auto; display: block; border-radius: 4px;">{% endfor %}</div>
     </div>
   </div>
 
@@ -207,7 +201,7 @@
         <button aria-label="Fermer" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: none; border: 0; cursor: pointer;" onclick="document.querySelector('.ch-drawer').style.display='none';document.body.style.overflow=''">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
         </button>
-        <a href="/" style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIER</a>
+        <a href="/" style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIERS</a>
         <a href="/cart" aria-label="Panier" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; position: relative; color: #2B1F14;">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1.5 13h-15z"></path><path d="M9 10V6a3 3 0 0 1 6 0v4"></path></svg>
           <span class="ch-cart-count" style="position: absolute; top: 5px; right: 4px; background: #2B1F14; color: #FDFBF7; font-size: 10.5px; font-weight: 700; min-width: 17px; height: 17px; border-radius: 999px; display: flex; align-items: center; justify-content: center;">{{ cart.item_count }}</span>
@@ -294,7 +288,7 @@
         <span style="font-size: 15.5px; font-weight: 700;">Le Massif</span>
         <span style="font-size: 12.5px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*</span>
         <div style="display: flex; align-items: baseline; gap: 8px;">
-          <span style="font-size: 16px; font-weight: 700;">279,00 €</span>
+          <span style="font-size: 16px; font-weight: 700;">{{ all_products['le-massif'].price | money_without_currency }} €</span>
           
         </div>
       </div>

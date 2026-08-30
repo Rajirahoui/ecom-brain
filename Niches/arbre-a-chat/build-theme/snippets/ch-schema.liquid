@@ -1,0 +1,218 @@
+{%- comment -%}
+  CHATELIERS — JSON-LD unique, rendu depuis layout/theme.liquid.
+
+  Deux regles, et elles priment sur tout gain de visibilite :
+
+  1. Le balisage decrit CE QUE LA PAGE AFFICHE. Un schema qui annonce autre
+     chose que le rendu est une donnee trompeuse, pour le moteur comme pour le
+     client. Le prix vient donc de la variante Shopify, jamais d'un chiffre
+     ecrit ici.
+  2. Zero preuve fabriquee. Pas d'aggregateRating, pas de review, tant qu'il
+     n'y a pas d'avis reels affiches sur la page. Pas de shippingDetails non
+     plus : aucun delai n'a ete constate sur une commande reelle, donc aucun
+     delai n'est declare.
+{%- endcomment -%}
+
+{%- liquid
+  assign marque = 'Chateliers'
+  assign devise = cart.currency.iso_code | default: 'EUR'
+-%}
+
+{%- if request.page_type == 'index' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": {{ marque | json }},
+  "url": {{ shop.url | json }},
+  {%- if settings.logo %}
+  "logo": {{ settings.logo | image_url: width: 512 | prepend: 'https:' | json }},
+  {%- endif %}
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "contact@chateliers.com",
+    "availableLanguage": ["fr"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ marque | json }},
+  "url": {{ shop.url | json }},
+  "inLanguage": "fr-FR",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "{{ shop.url }}/search?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'product' -%}
+  {%- assign v = product.selected_or_first_available_variant -%}
+  {%- assign coll = product.collections.first -%}
+  {%- comment -%} money_without_currency rend « 249,00 » en FR : schema.org veut un point. {%- endcomment -%}
+  {%- assign prix = v.price | money_without_currency | replace: ' ', '' | replace: ',', '.' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ product.title | json }},
+  "description": {{ product.description | strip_html | truncate: 500 | json }},
+  "url": {{ product.url | prepend: shop.url | json }},
+  {%- if product.featured_image %}
+  "image": [{{ product.featured_image | image_url: width: 1200 | prepend: 'https:' | json }}],
+  {%- endif %}
+  "brand": { "@type": "Brand", "name": {{ product.vendor | default: marque | json }} },
+  {%- if v.sku != blank %}
+  "sku": {{ v.sku | json }},
+  {%- endif %}
+  {%- if product.type != blank %}
+  "category": {{ product.type | json }},
+  {%- endif %}
+  "offers": {
+    "@type": "Offer",
+    "url": {{ product.url | prepend: shop.url | json }},
+    "price": "{{ prix }}",
+    "priceCurrency": {{ devise | json }},
+    "availability": "https://schema.org/{% if v.available %}InStock{% else %}OutOfStock{% endif %}",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@type": "Organization", "name": {{ marque | json }} },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "FR",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} }
+    {%- if coll %},
+    { "@type": "ListItem", "position": 2, "name": {{ coll.title | json }}, "item": {{ coll.url | prepend: shop.url | json }} },
+    { "@type": "ListItem", "position": 3, "name": {{ product.title | json }} }
+    {%- else %},
+    { "@type": "ListItem", "position": 2, "name": {{ product.title | json }} }
+    {%- endif %}
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'collection' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ collection.title | json }},
+  "description": {{ collection.description | strip_html | truncate: 400 | json }},
+  "url": {{ collection.url | prepend: shop.url | json }},
+  "inLanguage": "fr-FR",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ collection.products_count }},
+    "itemListElement": [
+      {%- for p in collection.products limit: 24 -%}
+      {%- assign pv = p.selected_or_first_available_variant -%}
+      {%- assign pprix = pv.price | money_without_currency | replace: ' ', '' | replace: ',', '.' -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "item": {
+          "@type": "Product",
+          "name": {{ p.title | json }},
+          "url": {{ p.url | prepend: shop.url | json }},
+          {%- if p.featured_image %}
+          "image": {{ p.featured_image | image_url: width: 800 | prepend: 'https:' | json }},
+          {%- endif %}
+          "offers": {
+            "@type": "Offer",
+            "price": "{{ pprix }}",
+            "priceCurrency": {{ devise | json }},
+            "availability": "https://schema.org/{% if pv.available %}InStock{% else %}OutOfStock{% endif %}"
+          }
+        }
+      }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} },
+    { "@type": "ListItem", "position": 2, "name": {{ collection.title | json }} }
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'article' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ article.title | json }},
+  "description": {{ article.excerpt_or_content | strip_html | truncate: 300 | json }},
+  "url": {{ article.url | prepend: shop.url | json }},
+  "inLanguage": "fr-FR",
+  {%- if article.image %}
+  "image": [{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}],
+  {%- endif %}
+  "datePublished": {{ article.published_at | date: '%Y-%m-%d' | json }},
+  "dateModified": {{ article.updated_at | date: '%Y-%m-%d' | json }},
+  "author": { "@type": "Organization", "name": {{ marque | json }} },
+  "publisher": { "@type": "Organization", "name": {{ marque | json }} }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} },
+    { "@type": "ListItem", "position": 2, "name": {{ blog.title | json }}, "item": {{ blog.url | prepend: shop.url | json }} },
+    { "@type": "ListItem", "position": 3, "name": {{ article.title | json }} }
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'page' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": {{ page.title | json }},
+  "url": {{ page.url | prepend: shop.url | json }},
+  "inLanguage": "fr-FR"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} },
+    { "@type": "ListItem", "position": 2, "name": {{ page.title | json }} }
+  ]
+}
+</script>
+{%- endif -%}

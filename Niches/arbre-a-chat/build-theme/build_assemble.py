@@ -24,7 +24,7 @@ def linkify_footer(t):
     return t
 
 def wrap(name, inner, extra=""):
-    return f"""{{% comment %}} CHATELIER — généré depuis la maquette v5 (canvas 75b1667d), purge gate/GMC appliquée. La maquette fait foi, ne pas éditer à la main. {{% endcomment %}}
+    return f"""{{% comment %}} CHATELIERS — généré depuis la maquette v5 (canvas 75b1667d), purge gate/GMC appliquée. La maquette fait foi, ne pas éditer à la main. {{% endcomment %}}
 <div class="ch-root">
 <div class="ch-desk">
 {inner['desk']}
@@ -72,11 +72,32 @@ FORMULE_JS = """
   var first = [].filter.call(rows, function(r){ return LIVE.indexOf(r.getAttribute('data-ch-var')) !== -1; })[0];
   if (first) select(first.getAttribute('data-ch-var'), first.getAttribute('data-ch-prix'));
 })();
+(function(){
+  document.querySelectorAll('.ch-add-form').forEach(function(form){
+    var scope = form.closest('.ch-desk, .ch-mob') || document;
+    var bump = scope.querySelector('.ch-bump');
+    if (!bump) return;
+    form.addEventListener('submit', function(e){
+      if (!bump.checked) return;
+      e.preventDefault();
+      var items = [{ id: parseInt(form.querySelector('.ch-var-input').value, 10), quantity: 1 },
+                   { id: parseInt(bump.getAttribute('data-variant'), 10), quantity: 1 }];
+      fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })
+        .then(function(){ window.location.href = '/cart'; })
+        .catch(function(){ window.location.href = '/cart'; });
+    });
+  });
+})();
 </script>"""
 
 sections = {}
 sections["ch-accueil"] = wrap("CH Accueil", {"desk": rd("desk_accueil.html"), "mob": rd("mob_accueil.html")})
 sections["ch-fiche"] = wrap("CH Fiche Le Massif", {"desk": rd("desk_fiche.html"), "mob": rd("mob_fiche.html")}, FORMULE_JS)
+# le bump herbe à chat lit le produit réel : les assigns vont en tête de section
+sections["ch-fiche"] = sections["ch-fiche"].replace('<div class="ch-root">',
+  "{% assign herbe = all_products['herbe-a-chat-sechee'] %}\n"
+  "{% assign herbe_v = herbe.selected_or_first_available_variant %}\n"
+  '<div class="ch-root">', 1)
 sections["ch-collection"] = wrap("CH Collection", {"desk": rd("desk_collection.html"), "mob": rd("mob_collection.html")})
 sections["ch-guide"] = wrap("CH Guide Maine Coon", {"desk": rd("desk_guide.html"), "mob": rd("mob_guide.html")})
 sections["ch-histoire"] = wrap("CH Notre histoire", {"desk": rd("desk_histoire.html"), "mob": rd("mob_histoire.html")})
@@ -95,7 +116,7 @@ CARD = """<a href="{{ item.url }}" style="color: inherit; background: #FDFBF7; b
     {% if item.object_type == 'article' or item.object_type == 'page' %}<span style="font-size: 12.5px; line-height: 1.45; color: #8A7860;">{{ item.content | strip_html | truncate: 90 }}</span>{% endif %}
   </div>
 </a>"""
-sections["ch-recherche"] = """{% comment %} CHATELIER recherche : layout maquette, résultats Liquid réels. {% endcomment %}
+sections["ch-recherche"] = """{% comment %} CHATELIERS recherche : layout maquette, résultats Liquid réels. {% endcomment %}
 <div class="ch-root" style="min-height: 55vh;">
   <div style="max-width: 1080px; margin: 0 auto; padding: 40px 24px 80px 24px; display: flex; flex-direction: column; gap: 28px;">
     <div style="font-family: 'Young Serif', Georgia, serif; font-size: 38px; color: #2B1F14;">Rechercher</div>

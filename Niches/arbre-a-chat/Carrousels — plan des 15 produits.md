@@ -254,8 +254,8 @@ un décalage silencieux de toute la série.
 
 | Rang | Produit | Slides | Pourquoi ici |
 |---|---|---|---|
-| 1 | A1 184 cm, 169 € | 10 | valide la grammaire arbre sur un second produit, +4 000 ventes, entrepôt France |
-| 2 | G3 feuille, 44,90 € | 6 | rang 9 des ventes catium, valide la grammaire griffoir |
+| ✅ 1 | A1 184 cm, 169 € | 10 | **fait le 30/08**, `assets/chat-a1-184/`, gate passé |
+| ⛔ 2 | ~~G3 feuille, 44,90 €~~ | 0 | **écarté** à l'audit galeries : deux tapis verts posés au sol, la fiche décrit un objet vertical |
 | 3 | G4 souris, 34,90 € | 6 | même moule que G3 |
 | 4 | M3 hamac mural, 49,90 € | 6 | coût corrigé à 7,09 €, ×7,04, la meilleure marge du catalogue |
 | ⛔ | ~~G5 planche lot de 2~~ | 0 | **retiré** : ×1,38 au prix barré, à re-sourcer |
@@ -279,3 +279,125 @@ tout lancement réel.
 - Galeries de référence des 4 familles téléchargées dans `refs/familles/`.
 - Vérifié : API TrendTrack à sec (1 crédit sur 10 000, reset le 15/09). Le classement best-selling
   Shopify des concurrents rend le même signal, gratuitement.
+
+
+## 10. Fait le 30/08 au soir
+
+- **A1 184 cm : 10 slides produites et vérifiées**, `assets/chat-a1-184/`, détail dans
+  [[Carrousel A1 184 cm]]. Aucun doublon md5, les 10 fichiers ouverts un par un, halal 5/5.
+- **Le pilotage de ChatGPT a changé de voie.** Le MCP playwright tourne en mode `--extension` et
+  attend un clic dans Chrome qui n'arrivait jamais. Remplacé par un Chrome lancé en
+  `--remote-debugging-port=9222` sur un profil dédié, piloté par `playwright-core` en
+  `connectOverCDP`. Détail dans la mémoire d'outillage.
+- **Deux corrections de méthode**, à appliquer aux carrousels suivants :
+  1. La sélection de l'image générée se fait sur l'attribut `alt` qui commence par « Image générée »,
+     jamais sur la position verticale : le tri par position a rapporté une fois un logo au lieu du
+     rendu.
+  2. Une slide maison jointe en référence de mise en page apporte aussi la géométrie de SON produit.
+     Sur A1, le Massif a injecté deux bols acryliques dans la slide des pièces à plat. La référence
+     se double désormais d'une liste explicite de ce qui n'existe PAS sur le produit.
+- **Prochaine passe** : G4 souris (6 slides), puis M3 hamac, M1 et M2. G3 est sorti du lot à
+  l'audit des galeries, le rang 2 tombe donc sur G4.
+
+
+## 11. Passe du 30/08 au soir, suite
+
+Trois galeries produites, vérifiées et **branchées sur Shopify** par l'Admin API (médias fournisseur
+supprimés, ordre imposé, textes alternatifs français) :
+
+| SKU | Slides | Dossier | Fiche Shopify |
+|---|---|---|---|
+| CHAT-A1-184 | 10 | `assets/chat-a1-184/` | 10 médias, photos fournisseur retirées |
+| CHAT-G4-SOURIS | 5 | `assets/chat-g4-souris/` | 5 médias, photos fournisseur retirées |
+| CHAT-M2-PARCOURS5 | 6 | `assets/chat-m2-parcours5/` | 6 médias, photos fournisseur retirées |
+| CHAT-B1-HERBE | 4 | `assets/chat-b1-herbe/` | 4 médias, photos fournisseur retirées |
+| CHAT-CADEAU-JOUET | 4 | `assets/chat-cadeau-jouet/` | 4 médias, photos fournisseur retirées |
+
+**29 slides produites, 5 fiches habillées.** Avec Le Massif et ses 12 slides du 29/08, six fiches du
+store portent maintenant des visuels CHATELIER.
+
+### Deux produits tombent sous la règle des cotes, et ça raccourcit leur galerie
+
+**G4 souris : 5 slides au lieu de 6.** La galerie fournisseur ne publie aucune cote. La slide de cotes
+n'existe donc pas, exactement comme le prévoit le § 6. La slide « où ça se pose » a été **composée par
+code** à partir de deux photos générées, avec la typographie CHATELIER, plutôt que gravée par le
+moteur : le rendu est reproductible et les deux usages montrés sont les deux usages réels de l'objet,
+suspendu par sa boucle ou posé à plat.
+
+**M2 parcours : 6 slides au lieu de 8.** Les deux infographies prévues supposaient des données
+qu'aucune source ne donne : le **contenu du lot compté** (les photos fournisseur montrent tantôt une
+maisonnette, tantôt deux) et le **plan de pose coté** (aucune cote publiée, la fiche le dit
+elle-même). Les deux slides n'existent pas. Les six autres sont des photographies.
+
+### M3 hamac est bloqué, et ce n'est pas un retard, c'est un verrou manquant
+
+`refs/chat-m3-hamac/produit/` ne contient **aucune photo du hamac seul** : six plans de gamme d'un mur
+entier, et **deux systèmes différents** entre les photos 01 à 05 et la photo 06. Les quatre médias de la
+fiche Shopify sont les mêmes plans de gamme. Impossible de savoir quel hamac est réellement vendu, celui
+à assise polaire blanche ou celui en toile rayée. Générer dessus reviendrait à inventer le produit, ce
+que le verrou 1 interdit.
+
+**Ce qui le débloque** : une photo du hamac seul, du fournisseur ou d'un jumeau identifié. Tant
+qu'elle n'existe pas, M3 sort de la file. Le rang 4 passe donc au bump.
+
+### Deux pièges de pilotage, corrigés dans le script
+
+1. **Un chat neuf ne s'ouvre pas en naviguant vers `chatgpt.com`** : le site restaure la dernière
+   conversation. La première slide de G4 est partie dans le fil de A1 avant que ce soit vu, elle a été
+   régénérée dans un vrai fil neuf. Le script vérifie maintenant qu'il n'y a **aucun tour** dans la page
+   avant d'envoyer.
+2. **Un rendu se reconnaît à son `src`, pas à son rang.** Une slide de M2 a rapporté l'image de G4
+   parce que le script comparait des compteurs. Il compare désormais la liste des `src` d'avant l'envoi,
+   attend que le composer se vide pour confirmer l'envoi, et refuse de continuer si l'URL de la
+   conversation a changé en cours de route.
+
+
+## 12. Deux arbitrages de vérité pris pendant la passe
+
+**Le jouet cadeau se montre en cinq coloris, pas en un seul.** La fiche Shopify n'a qu'une variante,
+`Default Title` : l'acheteur ne choisit pas sa couleur. Montrer un seul jouet brun, celui qui va avec la
+palette, laisserait croire à un choix qui n'existe pas. Le packshot montre donc les cinq coloris réels,
+rose vif compris, et la palette CHATELIER ne tient que sur le décor.
+
+**L'herbe se vend dans un sachet neutre.** Le sachet fournisseur porte une marque imprimée et des textes
+anglais et chinois. Le rendu montre un kraft nu, sans aucun texte : on ne recopie pas la marque d'un
+tiers dans nos visuels. La seule valeur gravée, « Sachet de 10 g », est relevée sur le sachet réel
+(`NET WT 10g`).
+
+## 13. Ce qui reste, et pourquoi ça ne s'enchaîne pas tout seul
+
+Les fiches encore habillées de photos fournisseur brutes sont **exactement celles que l'audit du 30/08 a
+écartées ou signalées hors palette** : A2 (réf morte), A3 (cactus vert, watermark), A4 (gris, 71,8 cm à
+129 €), A5 (gris moquette), A6 (plastique vert, texte anglais imprimé), G3 (tapis verts au sol), M3
+(verrou absent). Produire leurs galeries, c'est 50 à 60 slides sur des produits que le même document
+donne comme candidats à ne pas publier.
+
+> [!warning] Réserve SHIP GATE ouverte
+> Ces sept fiches sont **ACTIVE** et portent du **texte anglais incrusté** et au moins un **watermark
+> concurrent**. En l'état elles ne passent pas le gate Brand. Deux sorties : les repasser en DRAFT le
+> temps de l'arbitrage, ou trancher le catalogue de lancement et ne produire que ce qui part.
+
+
+## 14. Arbitrage du catalogue, tranché par Raji le 30/08 au soir
+
+**Les 7 fiches restées en visuels fournisseur sont repassées en DRAFT.** Aucune slide n'est produite
+dessus : A2, A3, A4, A5, A6, G3 et M3 sortent du lot de lancement. Le store part à **6 fiches ACTIVE,
+toutes entièrement habillées en visuels CHATELIER** :
+
+| SKU | Médias | Produit |
+|---|---|---|
+| CHAT-MASSIF-01 | 12 | Le Massif, le héros |
+| CHAT-A1-184 | 10 | le second arbre |
+| CHAT-M2-PARCOURS5 | 6 | le parcours mural |
+| CHAT-G4-SOURIS | 5 | le griffoir |
+| CHAT-B1-HERBE | 4 | le bump |
+| CHAT-CADEAU-JOUET | 4 | le cadeau |
+
+15 fiches en DRAFT. La décision du 24/08 (1 à 15 articles au lancement) est tenue, et le gate Brand n'a
+plus une seule photo fournisseur brute ni un seul texte anglais incrusté sur une fiche publiée.
+
+> [!note] Les deux médias en plus sur G4 sont de Raji, pas un parasite
+> Ils avaient d'abord été pris pour une resynchronisation d'app et supprimés. **C'est Raji qui les avait
+> ajoutés** : les deux photos sources de l'infographie « où il se pose », l'objet suspendu au crochet et
+> l'objet posé au sol. Elles sont **remises en place**, en positions 3 et 4, avec un texte alternatif.
+> La galerie de G4 compte donc **7 médias**. Rien à surveiller de ce côté.

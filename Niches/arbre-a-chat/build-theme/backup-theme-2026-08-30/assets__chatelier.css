@@ -1,0 +1,11 @@
+/* CHATELIER : tokens et habillage global (généré, la maquette fait foi) */
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap');
+:root {
+  --ch-papier: #FDFBF7; --ch-trame: #EDE4D3; --ch-fond: #F5EFE6;
+  --ch-sombre: #2B1F14; --ch-terra: #B4532A; --ch-texte2: #5C4B3A; --ch-bord: #E2D7C3;
+}
+body { background: var(--ch-fond); }
+body, button, input, select, textarea { font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+h1, h2, h3, .h1, .h2, .h3 { font-family: 'Young Serif', Georgia, serif; }
+/* Panier : couleurs maquette */
+button[name="checkout"], .cart__checkout-button { background: #B4532A !important; color: #FDFBF7 !important; border-radius: 12px; }

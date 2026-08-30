@@ -25,6 +25,14 @@ IMGMAP.update({
   "salon.jpg": CDN["chatelier-salon.jpg"],
 })
 
+BUMP_DESK = (
+  '{% if herbe_v and herbe_v.available %}<label style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;"><input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 18px; height: 18px; accent-color: #B4532A; flex-shrink: 0; margin: 0;"><span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;"><span style="font-size: 13.5px; font-weight: 600;">Ajouter l\'herbe à chat séchée</span><span style="font-size: 12px; color: #8A7860;">Pour guider votre chat vers l\'arbre les premiers jours</span></span><span style="font-size: 14px; font-weight: 700; white-space: nowrap;">{{ herbe_v.price | money_without_currency }} €</span></label>{% endif %}'
+)
+
+BUMP_MOB = (
+  '{% if herbe_v and herbe_v.available %}<label style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 14px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;"><input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 20px; height: 20px; accent-color: #B4532A; flex-shrink: 0; margin: 0;"><span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><span style="font-size: 14.5px; font-weight: 700;">Ajouter l\'herbe à chat séchée</span><span style="font-size: 12.5px; line-height: 1.35; color: #5C4B3A;">Pour guider votre chat vers l\'arbre les premiers jours</span></span><span style="font-size: 15px; font-weight: 700; white-space: nowrap;">{{ herbe_v.price | money_without_currency }} €</span></label>{% endif %}'
+)
+
 def blocks(page):
     t = open(f"{M}/{page}.dc.html", encoding="utf-8").read()
     start = t.find('<div', t.find('</helmet>'))
@@ -58,7 +66,7 @@ def scan(t, page):
               "ÉCONOMISEZ", "04 j", "11 h", "26 m", "fin dans", "-28 %", "JUSQU'À",
               "2 à 9", "24 h ouvrées", "165 cm", "165 CM", "Ø 12", "20 kg", "18 kg",
               "60 × 45", "40 × 30", "abarit d'empreinte", "Imprimer", "1:04",
-              "18 s", "9 s", "ans son", "herbe à chat", "9,90", "compte à rebours", "−70", "−50", "−40", "−10 €"]
+              "18 s", "9 s", "ans son", "9,90", "compte à rebours", "−70", "−50", "−40", "−10 €"]
     hits = [b for b in banned if b in t]
     if hits:
         raise SystemExit(f"[{page}] TOKENS INTERDITS RESTANTS : {hits}")
@@ -70,7 +78,7 @@ def sub(t, pat, rep, n_expected, flags=0, page="?"):
 
 def section(name, inner, extra_css="", schema_name=None):
     schema_name = schema_name or name
-    return f"""{{% comment %}} Généré depuis la maquette CHATELIER v5 (canvas 75b1667d), purge gate/GMC appliquée. Ne pas éditer à la main : la maquette fait foi. {{% endcomment %}}
+    return f"""{{% comment %}} Généré depuis la maquette CHATELIERS v5 (canvas 75b1667d), purge gate/GMC appliquée. Ne pas éditer à la main : la maquette fait foi. {{% endcomment %}}
 <div class="ch-root">
 {inner}
 </div>

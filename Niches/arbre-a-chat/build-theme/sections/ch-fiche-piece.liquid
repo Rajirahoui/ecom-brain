@@ -1,0 +1,209 @@
+{% comment %} CHATELIERS — fiche pièce d'usure, courte volontairement (canvas 70276f14, purge gate/GMC) : la question est la compatibilité et le réachat, pas la conviction. Formules = variantes réelles du produit (unité, lots). Pilotée par l'objet product. {% endcomment %}
+{% assign variant = product.selected_or_first_available_variant %}
+{% assign imgs = product.media | where: 'media_type', 'image' %}
+{% assign desc_intro_html = product.description | split: '</p>' | first | append: '</p>' %}
+{% assign desc_intro = desc_intro_html | strip_html %}
+{% assign desc_reste = product.description | remove_first: desc_intro_html %}
+{% assign herbe = all_products['herbe-a-chat-sechee'] %}
+{% assign herbe_v = herbe.selected_or_first_available_variant %}
+{% assign massif = all_products['le-massif'] %}
+<div class="ch-root">
+
+<div style="background: #FDFBF7;">
+  <div class="ch-pc-crumb" style="max-width: 1100px; margin: 0 auto; padding: 22px 24px 0 24px; font-size: 13px; color: #8A7860;">
+    <a href="/" style="color: inherit;">Accueil</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="/collections/pieces-de-rechange" style="color: inherit;">Pièces de rechange</a>&nbsp;&nbsp;/&nbsp;&nbsp;<span style="color: #2B1F14;">{{ product.title | escape }}</span>
+  </div>
+
+  <div class="ch-pc-grid" style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; padding: 22px 24px 56px 24px;">
+
+    <!-- Galerie -->
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      {% if imgs.size > 0 %}
+      <img src="{{ imgs[0] | image_url: width: 1000 }}" alt="{{ imgs[0].alt | default: product.title | escape }}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px; display: block;">
+      {% if imgs.size > 1 %}
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;">
+        {% for media in imgs offset: 1 limit: 3 %}
+        <img src="{{ media | image_url: width: 500 }}" alt="{{ media.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block;">
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% else %}
+      <div style="background: #F5EFE6; border-radius: 18px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #A89678;">Photos en cours de constat</div>
+      {% endif %}
+    </div>
+
+    <!-- Buybox -->
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="background: #EDE4D3; color: #5C4B3A; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; padding: 5px 11px; border-radius: 999px; align-self: flex-start;">PIÈCE D'USURE</div>
+        <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 36px; line-height: 1.06; color: #2B1F14; margin: 0;">{{ product.title | escape }}</h1>
+        <div style="font-size: 16.5px; line-height: 1.6; color: #3F3123;">{{ desc_intro }}</div>
+      </div>
+
+      <div style="display: flex; align-items: baseline; gap: 10px;">
+        <span class="ch-cta-gros" style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+        <span style="font-size: 14px; color: #8A7860;">TTC · livraison offerte</span>
+      </div>
+
+      {% if product.variants.size > 1 %}
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOS FORMULES</div>
+        {% for v in product.variants %}
+        <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }}" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: {% if forloop.first %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+            <div style="font-size: 14.5px; font-weight: 700;">{{ v.title | escape }}</div>
+          </div>
+          <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div style="display: flex; flex-direction: column;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860; padding-bottom: 4px;">AVEC VOTRE COMMANDE, SANS SUPPLÉMENT</div>
+        <div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;"><a href="/pages/guide-7-premiers-jours" style="color: inherit;">Guide « Les 7 premiers jours »</a></span>
+            <span style="font-size: 12.5px; color: #8A7860;">Pour ramener le chat sur la pièce neuve</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div>
+      </div>
+
+      <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; display: flex; flex-direction: column; gap: 12px;">
+        <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">
+        {% if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' %}
+        <label style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
+          <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 18px; height: 18px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Ajouter l'herbe à chat séchée</span>
+            <span style="font-size: 12px; color: #8A7860;">Le meilleur moyen de ré-attirer le chat sur le sisal neuf</span>
+          </span>
+          <span style="font-size: 14px; font-weight: 700; white-space: nowrap;">{{ herbe_v.price | money_without_currency }} €</span>
+        </label>
+        {% endif %}
+        <button type="submit" {% unless variant.available %}disabled{% endunless %} style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <span class="ch-cta-prix">{{ variant.price | money_without_currency }}</span> €</button>
+        <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" class="ch-pay-icon" loading="lazy" width="38" height="24">{% endfor %}</div>
+      </form>
+
+      {% if product.handle contains 'poteau' %}
+      {% assign parcours5 = all_products['parcours-mural-5-elements'] %}
+      <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 15.5px; font-weight: 700;">Compatible avec</div>
+        {% if massif and massif.available %}
+        <div style="display: flex; align-items: center; gap: 12px;{% if parcours5 and parcours5.available %} padding-bottom: 10px; border-bottom: 1px solid #E7DDCB;{% endif %}">
+          {% if massif.featured_image %}<img src="{{ massif.featured_image | image_url: width: 120 }}" alt="{{ massif.title | escape }}" style="width: 44px; height: 44px; object-fit: cover; border-radius: 8px; display: block;">{% endif %}
+          <div style="display: flex; flex-direction: column; gap: 1px;"><a href="{{ massif.url }}" style="font-size: 14.5px; font-weight: 600; color: #2B1F14;">{{ massif.title | escape }}</a><span style="font-size: 13px; color: #8A7860;">Diamètre et hauteur du poteau en cours de constat sur pièce*</span></div>
+        </div>
+        {% endif %}
+        {% if parcours5 and parcours5.available %}
+        <div style="display: flex; align-items: center; gap: 12px;">
+          {% if parcours5.featured_image %}<img src="{{ parcours5.featured_image | image_url: width: 120 }}" alt="{{ parcours5.title | escape }}" style="width: 44px; height: 44px; object-fit: cover; border-radius: 8px; display: block;">{% endif %}
+          <div style="display: flex; flex-direction: column; gap: 1px;"><a href="{{ parcours5.url }}" style="font-size: 14.5px; font-weight: 600; color: #2B1F14;">{{ parcours5.title | escape }}</a><span style="font-size: 13px; color: #8A7860;">Le poteau à gratter uniquement, en cours de constat*</span></div>
+        </div>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      <div class="ch-bdl-liste">{{ desc_reste }}</div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"></path><path d="M5 10h9a5 5 0 0 1 0 10h-3"></path></svg>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Rétractation 14 jours, sans justification</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Paiement sécurisé, intégral, en une fois</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle></svg>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Expédié depuis la France*, préparé à la commande</span>
+        </div>
+      </div>
+
+      <!-- FAQ courte -->
+      <div style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+          <span style="font-size: 15px; font-weight: 700;">C'est la bonne pièce pour mon arbre ?</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg>
+        </div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Le bloc « Compatible avec » ci-dessus fait foi. Dans le doute, écrivez nous avec une photo de votre arbre avant de commander : on vérifie pour vous.</div></details>
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+          <span style="font-size: 15px; font-weight: 700;">Le changer, c'est compliqué ?</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg>
+        </div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Deux vis, cinq minutes : on dévisse l'ancien par la plateforme, on visse le neuf. L'arbre ne bouge pas du salon pendant l'opération.</div></details>
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+          <span style="font-size: 15px; font-weight: 700;">Quand faut-il remplacer la pièce ?</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg>
+        </div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quand la corde se détend, que des fils pendent ou que le chat la délaisse : la surface ne prend plus la griffe. C'est le signe d'une pièce qui a bien servi, pas d'un défaut.</div></details>
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+          <span style="font-size: 15px; font-weight: 700;">Livraison &amp; retours</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg>
+        </div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, expédié depuis la France*, livraison offerte. Rétractation légale de quatorze jours : procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
+      </div>
+
+    </div>
+  </div>
+</div>
+</div>
+
+<style>
+.ch-root { color: #2B1F14; background: #F5EFE6; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+.ch-root a { text-decoration: none; }
+@media (max-width: 767px) { .ch-pc-grid { grid-template-columns: 1fr !important; gap: 24px !important; padding: 16px 16px 40px 16px !important; } .ch-pc-crumb { padding: 14px 16px 0 16px !important; } }
+summary::-webkit-details-marker{display:none}
+.ch-det summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
+.ch-det summary:focus-visible{outline:2px solid #B4532A;outline-offset:3px;border-radius:8px}
+.ch-root summary:hover, .ch-root summary:hover *{color:#2B1F14 !important}
+.ch-pay-icon{height:24px;width:auto;display:block;border-radius:4px}
+.ch-det > summary svg{transition:transform .25s ease}
+.ch-det[open] > summary svg{transform:rotate(180deg)}
+[data-ch-var]{cursor:pointer}
+.ch-bdl-liste p{margin:0 0 8px 0;font-size:14px;line-height:1.55;color:#5C4B3A}
+.ch-bdl-liste ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.ch-bdl-liste li{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-bottom:1px solid #E2D7C3;font-size:14.5px;line-height:1.5;color:#2B1F14;font-weight:600}
+.ch-bdl-liste li::before{content:"";flex-shrink:0;width:18px;height:18px;margin-top:2px;background:no-repeat center/contain url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>')}
+.ch-bdl-liste em{display:block;padding-top:10px;font-size:12.5px;line-height:1.55;color:#8A7860;font-style:normal;font-weight:400}
+.ch-bdl-liste h3{margin:16px 0 4px 0;font-size:13px;font-weight:700;letter-spacing:0.08em;color:#8A7860;text-transform:uppercase}
+.ch-bdl-liste h3:first-child{margin-top:0}
+</style>
+
+<script>
+(function(){
+  var rows = document.querySelectorAll('[data-ch-var]');
+  function select(v, p){
+    rows.forEach(function(o){
+      var dot = o.querySelector('.ch-dot');
+      var on = o.getAttribute('data-ch-var') === v;
+      if (dot) dot.style.border = on ? '6px solid #B4532A' : '2px solid #C9B99F';
+      o.style.outline = on ? '2px solid #B4532A' : 'none';
+      o.style.outlineOffset = '-1px';
+    });
+    document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = v; });
+    document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = p; });
+  }
+  rows.forEach(function(r){
+    r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix')); });
+  });
+
+  document.querySelectorAll('.ch-add-form').forEach(function(form){
+    var bump = form.querySelector('.ch-bump');
+    if (!bump) return;
+    form.addEventListener('submit', function(e){
+      if (!bump.checked) return;
+      e.preventDefault();
+      var items = [{ id: parseInt(form.querySelector('.ch-var-input').value, 10), quantity: 1 },
+                   { id: parseInt(bump.getAttribute('data-variant'), 10), quantity: 1 }];
+      fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })
+        .then(function(){ window.location.href = '/cart'; })
+        .catch(function(){ window.location.href = '/cart'; });
+    });
+  });
+})();
+</script>
+
+{% schema %}
+{ "name": "CH Fiche Pièce", "settings": [], "presets": [{ "name": "CH Fiche Pièce" }] }
+{% endschema %}
