@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+  <style>
+    body { margin: 0; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; background: #F5EFE6; color: #2B1F14; -webkit-font-smoothing: antialiased; }
+    a { color: #B4532A; text-decoration: none; }
+    a:hover { color: #93411F; }
+  </style>
+</helmet>
+<div style="width: 100%; background: #F5EFE6; color: #2B1F14; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;">
+
+  <!-- Bandeau annonce -->
+  <div style="background: #2B1F14; color: #F5EFE6; padding: 10px 16px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center;">
+    <div style="font-size: 14px; font-weight: 700; line-height: 1.3;"><span style="color: #7FC98F;">LIVRAISON OFFERTE</span> · JUSQU'À −28 % SUR TOUT</div>
+    <div style="display: flex; align-items: center; gap: 6px;">
+      <span style="font-size: 12.5px; color: #C9B99F;">fin dans</span>
+      <span style="background: #F5EFE6; color: #2B1F14; border-radius: 5px; padding: 3px 8px; font-weight: 700; font-size: 13px;">04 j</span>
+      <span style="background: #F5EFE6; color: #2B1F14; border-radius: 5px; padding: 3px 8px; font-weight: 700; font-size: 13px;">11 h</span>
+      <span style="background: #F5EFE6; color: #2B1F14; border-radius: 5px; padding: 3px 8px; font-weight: 700; font-size: 13px;">26 m</span>
+    </div>
+  </div>
+
+  <!-- Header collant -->
+  <div style="position: sticky; top: 0; z-index: 30; background: #F5EFE6; border-bottom: 1px solid #E2D7C3; display: flex; align-items: center; justify-content: space-between; padding: 8px 12px;">
+    <div style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg>
+    </div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; letter-spacing: 0.12em; color: #2B1F14;">CHATELIER</div>
+    <div style="display: flex; align-items: center;">
+      <div style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      </div>
+      <div style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; position: relative;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1.5 13h-15z"></path><path d="M9 10V6a3 3 0 0 1 6 0v4"></path></svg>
+        <span style="position: absolute; top: 5px; right: 4px; background: #2B1F14; color: #FDFBF7; font-size: 10.5px; font-weight: 700; min-width: 17px; height: 17px; border-radius: 999px; display: flex; align-items: center; justify-content: center;">0</span>
+      </div>
+    </div>
+  </div>
+  <div style="background: #FDFBF7; padding: 14px 16px 10px 16px; font-size: 13px; color: #8A7860;">Accueil&nbsp;/&nbsp;Arbres&nbsp;/&nbsp;<span style="color: #2B1F14; font-weight: 600;">Le Parcours · 3 éléments</span></div>
+
+  <div style="background: #FDFBF7; display: flex; flex-direction: column; gap: 8px;">
+    <img src="detail-bouclette.jpg" alt="Parcours mural en bois et sisal" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
+    <div style="padding: 0 16px; display: flex; gap: 8px; overflow-x: auto;">
+      <img src="detail-menuiserie.jpg" alt="L'équerre et la vis" style="width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 10px; border: 2px solid #B4532A; display: block;">
+      <img src="s09.jpg" alt="Le sisal" style="width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 10px; display: block;">
+      <img src="salon.jpg" alt="Dans le salon" style="width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 10px; display: block;">
+      <img src="s11.jpg" alt="Les cotes" style="width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 10px; display: block;">
+    </div>
+  </div>
+
+  <div style="background: #FDFBF7; padding: 20px 16px 36px 16px; display: flex; flex-direction: column; gap: 18px;">
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="display: flex; align-items: center; gap: 8px;"><div style="display: flex; gap: 2px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg></div><span style="font-size: 15px; font-weight: 700;">4,8/5</span><span style="font-size: 12.5px; color: #8A7860;">chez notre fournisseur*</span></div>
+      <div style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.06; color: #2B1F14;">Le Parcours · 3 éléments</div>
+      <div style="font-size: 16px; line-height: 1.6; color: #3F3123;"><strong>Le sol reste libre.</strong> Trois éléments qui suivent le trajet que le chat prend déjà, prévus pour son poids.</div>
+      <div style="display: flex; align-items: baseline; gap: 10px;"><span style="font-family: 'Young Serif', Georgia, serif; font-size: 32px;">179,00 €</span><span style="font-size: 14px; color: #8A7860;">TTC · livraison offerte</span></div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE CONFIGURATION</div>
+      <div style="border: 2px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 15px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+        <div style="display: flex; flex-direction: column; gap: 3px;"><span style="font-size: 15.5px; font-weight: 700;">3 éléments</span><span style="font-size: 13px; color: #5C4B3A;">Mur de 1,60 m minimum*</span></div>
+        <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">179,00 €</span>
+      </div>
+      <div style="border: 1px solid #C9B99F; background: #F5EFE6; border-radius: 12px; padding: 15px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+        <div style="display: flex; flex-direction: column; gap: 3px;"><span style="font-size: 15.5px; font-weight: 700;">5 éléments</span><span style="font-size: 13px; color: #5C4B3A;">Hamac et griffoir, mur de 2,40 m*</span></div>
+        <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">249,00 €</span>
+      </div>
+    </div>
+
+    <div style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+      <div style="font-size: 15.5px; font-weight: 700;">Votre mur peut il le porter ?</div>
+      <div style="font-size: 14.5px; line-height: 1.6; color: #5C4B3A;">Placo, brique, béton : les chevilles fournies couvrent les trois cas. En cas de doute, écrivez nous avant de percer.*</div>
+    </div>
+
+    <div style="display: flex; flex-direction: column;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A; padding-bottom: 4px;">DANS LE CARTON</div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;"><span style="font-size: 15px; font-weight: 600; flex-grow: 1;">Trois éléments montés</span></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;"><span style="font-size: 15px; font-weight: 600; flex-grow: 1;">Chevilles pour les trois murs</span><span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px;">OFFERT</span></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 12px 0;"><span style="font-size: 15px; font-weight: 600; flex-grow: 1;">Le plan de pose à imprimer</span><span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px;">OFFERT</span></div>
+    </div>
+  </div>
+
+  <!-- Barre d'achat collante -->
+  <div style="position: sticky; bottom: 0; z-index: 40; background: #FDFBF7; border-top: 1px solid #E2D7C3; box-shadow: 0 -6px 20px rgba(24,16,9,0.12); padding: 10px 14px; display: flex; align-items: center; gap: 12px;">
+    <img src="detail-bouclette.jpg" alt="Le Parcours" style="width: 46px; height: 46px; object-fit: cover; border-radius: 8px; display: block; flex-shrink: 0;">
+    <div style="display: flex; flex-direction: column; gap: 1px; flex-shrink: 0;">
+      <span style="font-size: 12.5px; font-weight: 600; color: #5C4B3A;">3 éléments</span>
+      <span style="font-size: 17px; font-weight: 700; color: #2B1F14;">179,00 €</span>
+    </div>
+    <div style="background: #B4532A; color: #FDFBF7; padding: 15px 12px; border-radius: 10px; font-size: 15px; font-weight: 700; text-align: center; flex-grow: 1;">Ajouter au panier</div>
+  </div>
+
+  <!-- Footer court -->
+  <div style="background: #2B1F14; color: #8A7860; padding: 24px 20px; display: flex; flex-direction: column; gap: 10px; font-size: 12.5px;">
+    <span style="font-family: 'Young Serif', Georgia, serif; letter-spacing: 0.12em; color: #F5EFE6; font-size: 17px;">CHATELIER</span>
+    <span>© 2026 · Prix TTC · Rétractation 14 jours · Paiement sécurisé</span>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

@@ -51,10 +51,16 @@ tags: [ecom, halal, gate]
 
 ## 5. Les images
 
-- [ ] **Zéro visage d'homme visible** (cropé, de dos, hors-champ).
-- [ ] **Aucune femme dans le cadre.**
+> [!check] Amendement de Raji du 2026-08-29 : le visage d'homme est autorisé, la femme ne l'est pas
+> La règle « zéro visage d'homme visible » est **levée**. Motif : les visuels de marque qui portent la chaleur d'un foyer (un père et son enfant dans le salon, un regard, un sourire) sont hors de portée avec des personnages systématiquement de dos, et les références du marché (svato, sac-cabine) le font toutes. **Ce qui ne bouge pas : aucune femme dans le cadre, à aucune condition.** C'est la ligne qui tient, et l'amendement ne l'entame pas.
+> Portée : visuels de sections, bannières, hero, créas ads, carrousels produit. Le reste du §5 (fidélité produit) s'applique inchangé.
+> Ce que l'amendement n'autorise pas : un visage qui incarne un **client** ou un **témoignage** que nous n'avons pas. Un homme en situation d'usage est une mise en scène, un homme présenté comme acheteur satisfait est un faux avis — §2 garde son veto.
+
+- [ ] ~~Zéro visage d'homme visible~~ → **autorisé depuis le 2026-08-29** (voir ci-dessus).
+- [ ] **Aucune femme dans le cadre.** ← inchangé, veto maintenu
 - [ ] Produit **fidèle** : mise en scène OK, déformation/embellissement mensonger interdit (« sans mentir »).
-- [ ] Génération IA (nanobanana) : partir du vrai produit, ne jamais inventer de caractéristiques visuelles.
+- [ ] Génération IA : partir du vrai produit, ne jamais inventer de caractéristiques visuelles.
+- [ ] Aucun visage ne peut être présenté comme un client réel, un avis ou un témoignage.
 
 ## 6. La transaction (Bai Salam)
 

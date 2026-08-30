@@ -1,0 +1,872 @@
+{
+ "store_id": "1103618087",
+ "nom_boutique": "Aiwang Pet Products Store",
+ "url": "https://fr.aliexpress.com/store/1103618087",
+ "releve_le": "2026-08-29",
+ "methode": "Playwright, session Chrome FR, locale FR/EUR, non connecte. Pagination JS: le parametre page= de l'URL est ignore, il faut cliquer les liens de pagination.",
+ "pages": 5,
+ "refs_relevees": 123,
+ "refs_avec_prix": 122,
+ "identification": "Meme vendeur que S2/S3 du 28/08. 4 refs instruites sur 4 portent un SKU AMT = PAWZ Road.",
+ "non_releve": [
+  "marque des 119 refs non instruites",
+  "matiere precise",
+  "poids constate (les kg cites viennent du bloc descriptif AliExpress, pas d'une mesure)"
+ ],
+ "produits": [
+  {
+   "ref": "1005006978980912",
+   "titre": "Grand arbre et tour pour chats d'intérieur, avec postes à gratter recouvertes de Sisal, hamac spacieux, perchoirs rembourrés et condos, jouets pour chats",
+   "prix_eur": 59.99,
+   "ventes": 3000,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007046546602",
+   "titre": "Gros arbre à chat pour chats de grande taille tour à chat robuste avec plusieurs niveaux maison à chat arbre d'escalade avec hamac 11 poteaux en Sisal grand perche",
+   "prix_eur": 124.99,
+   "ventes": 2000,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007587739822",
+   "titre": "Arbre à chat à 5 niveaux du sol au plafond, tour à chat, grand arbre d'escalade avec poteau à gratter, hamac, boule pendante pour chats d'intérieur",
+   "prix_eur": 52.39,
+   "ventes": 900,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006876287845",
+   "titre": "Arbre à chat pour chats d'intérieur, tour à chat à 5 niveaux pour grands chats avec grand hamac, poteaux à gratter couverts en Sisal, perche supérieure confortable pour Condo",
+   "prix_eur": 60.69,
+   "ventes": 600,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010058304883",
+   "titre": "Lit de bureau pour chat, 360 ° Support de lit rotatif pour chat d'intérieur, panier réglable pour chat, hamac pour Table, lit pour chat doux pour bureau",
+   "prix_eur": 43.59,
+   "ventes": 600,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006864981420",
+   "titre": "Arbre à chat, tour d'activités pour chats d'intérieur, 2 styles, avec poteaux à gratter, grand hamac et perchoir supérieur amovible, gris",
+   "prix_eur": 40.19,
+   "ventes": 500,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008832320186",
+   "titre": "Arbre à chats multi-niveaux pour chats d'intérieur, tour à chat en bois avec griffoirs, grand espace de vie, hamac confortable, grand perchoir supérieur, griffoire pour chat, jouets pour chats, accessoires chat",
+   "prix_eur": 90.39,
+   "ventes": 451,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006876468241",
+   "titre": "Grand arbre à chat en peluche à plusieurs niveaux, tour pour chats d'intérieur, condo avec griffoirs, planches à gratter, perchoirs, grottes",
+   "prix_eur": 70.39,
+   "ventes": 431,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011539595012",
+   "titre": "Arbre à chat multi-niveaux avec poteaux à gratter recouverts de sisal, condos confortables, hamac spacieux, tour à chat haute pour jouets d'intérieur",
+   "prix_eur": 65.39,
+   "ventes": 367,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007574874098",
+   "titre": "Grand arbre à chat tour pour grands chats robuste avec plusieurs niveaux maison à chat arbre d'escalade avec hamac 11 poteaux en Sisal grand perche",
+   "prix_eur": 123.69,
+   "ventes": 361,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007867840610",
+   "titre": "Grand arbre à chat pour gros chats tour à chat robuste avec plusieurs niveaux maison à chat arbre d'escalade avec hamac 11 poteaux en Sisal grand perche",
+   "prix_eur": 133.39,
+   "ventes": 273,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009569744969",
+   "titre": "Arbre à chat en bois réglable en hauteur avec grand hamac, poteaux à gratter en Sisal du sol au plafond, tour à chat confortable pour intérieur",
+   "prix_eur": 85.99,
+   "ventes": 260,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006894678210",
+   "titre": "Tour d'arbre à chat pour chats d'intérieur, avec condo privé et confortable, Double grand perchoir avec grattoir pour chaton",
+   "prix_eur": 42.59,
+   "ventes": 209,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008970835319",
+   "titre": "Arbre à chat haut à hauteur réglable, pour intérieur du sol au plafond, tour à chat avec postes à gratter, arbre d'escalade, jouets pour chat",
+   "prix_eur": 41.19,
+   "ventes": 192,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008969946250",
+   "titre": "Grande tour d'arbre à chat avec grattoir en Sisal, panier en osier, parterre de fleurs, meubles d'intérieur modernes pour chat, accessoires pour chat",
+   "prix_eur": 146.39,
+   "ventes": 173,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008858082358",
+   "titre": "Arbre à chats cactus pour chats d'intérieur, grand griffoir avec 3 poteaux en sisal, balle suspendue interactive, griffoire pour chat, jouets pour chats, accessoires pour chats",
+   "prix_eur": 37.39,
+   "ventes": 172,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009464934966",
+   "titre": "Grand poteau à gratter pour chat d'intérieur pour adultes, poteau à gratter ultime avec boule pendante en Sisal tissée, grand jouet pour chat",
+   "prix_eur": 40.19,
+   "ventes": 170,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007454517526",
+   "titre": "Arbre à chat pour chats d'intérieur, petite tour pour chat avec grand condo pour chat, poteaux à gratter pour chat, hamac confortable et échelle à gratter pour chat",
+   "prix_eur": 44.99,
+   "ventes": 153,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007368104301",
+   "titre": "Arbre à chat pour chats d'intérieur, tour à chat à 5 niveaux pour grands chats avec cadre en métal, grand hamac pour chat condo avec grand perche supérieure",
+   "prix_eur": 53.99,
+   "ventes": 153,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006979036805",
+   "titre": "Arbre à chat Cactus du sol au plafond, tour à chat à 7 niveaux, arbre d'escalade pour chat avec hamacs et condos confortables, 5 plates-formes, griffoirs",
+   "prix_eur": 82.39,
+   "ventes": 149,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007507072664",
+   "titre": "Arbre à chat Cactus du sol au plafond, tour à chat réglable en hauteur avec Hamac confortable pour condote de chat et arbre à gratter, grand arbre d'activité",
+   "prix_eur": 84.99,
+   "ventes": 137,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008034289800",
+   "titre": "Tour d'arbre à chat Cactus pour chats de grande taille avec grand hamac en peluche en métal pour chats d'intérieur avec maison de condo à 2 portes avec grand perche supérieure",
+   "prix_eur": 56.39,
+   "ventes": 116,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007804006939",
+   "titre": "Arbre à Chat du Sol au Plafond, Tour Réglable Recommandée avec Hamac Confortable et Poste à Gratter, Grande Activité",
+   "prix_eur": 87.69,
+   "ventes": 100,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009436830426",
+   "titre": "Tour d'arbre à chat dinosaure avec tire à gratter en Sisal, grand condo pour chat en rotin, lit d'intérieur en osier avec tapis amovible, jouets pour chat",
+   "prix_eur": 89.99,
+   "ventes": 100,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009067408434",
+   "titre": "Arbre à chat du sol au plafond avec grilles à gratter en Sisal, hamac de condo confortable, hauteur réglable, grande tour pour chat, jouets d'intérieur",
+   "prix_eur": 80.39,
+   "ventes": 94,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011608496684",
+   "titre": "Arbre à chat du sol au plafond pour chats d'intérieur, tour à chat en bois à hauteur réglable avec poteaux à gratter épais, grotte en acrylique et jouets pour chats",
+   "prix_eur": 89.69,
+   "ventes": 91,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008869100725",
+   "titre": "Arbre à chats 4 en 1 avec grande niche, griffoir en sisal, hamac profond, perchoir confortable, griffoire pour chat, petite tour pour chat d'intérieur, jouets pour chat, chat accessoires pour chats",
+   "prix_eur": 46.79,
+   "ventes": 89,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007941571061",
+   "titre": "Arbre à Chat Gothique pour Chats d'Nik, Grande Tour à Chat avec Super Grand Hamac, Poteau à Gratter Couvert en Sisal, Perchoir Confortable",
+   "prix_eur": 59.69,
+   "ventes": 87,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011734527266",
+   "titre": "Grand arbre à chat avec 4 condos spacieux, poteau à gratter épais, lit surélevé en forme de fleur, tour à chat haute pour l'intérieur, maison de luxe pour chat, jouets",
+   "prix_eur": 117.99,
+   "ventes": 82,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007209491605",
+   "titre": "Grand arbre à chat pour grands chats d'intérieur, tour de chat haute pour gros chats avec hamac super grand, arbres grimpant pour chats avec tire à gratter",
+   "prix_eur": 69.69,
+   "ventes": 79,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008226675309",
+   "titre": "Grand arbre à chat pour chats d'intérieur, grande tour pour chat avec hamac super grand, arbre d'escalade pour chat avec postes à gratter, maison de condo noire",
+   "prix_eur": 85.39,
+   "ventes": 76,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009666380681",
+   "titre": "Maison pour chat en bois avec tapis doux amovibles, arbre à chat moderne avec griffoir, meubles pour chat, jouets pour chatons",
+   "prix_eur": 53.69,
+   "ventes": 75,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009885413025",
+   "titre": "Tour d'arbre à chat moderne avec poteaux à gratter en bois massif naturel, panier en osier spacieux, lit de luxe pour chat, jouets d'intérieur pour chat",
+   "prix_eur": 70.69,
+   "ventes": 75,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009121932934",
+   "titre": "Grand arbre à chat pour chats d'intérieur, tour à plusieurs niveaux avec condos spacieux, tapis à gratter en Sisal, accessoires pour maison de chaton, jouets pour chats",
+   "prix_eur": 46.79,
+   "ventes": 72,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009816770456",
+   "titre": "Arbre à chat multi-niveaux pour chats d'intérieur, grande tour pour chat avec hamac confortable, postes à gratter en Sisal, lit, jouets pour chat",
+   "prix_eur": 57.39,
+   "ventes": 71,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007493946960",
+   "titre": "Grande tour d'arbre à chat de 184cm pour chats d'intérieur avec postes à gratter recouvertes de Sisal, hamac spacieux, perchoirs rembourrés et condos bleu",
+   "prix_eur": 86.39,
+   "ventes": 71,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006979036721",
+   "titre": "Arbre à chat avec jouets, tour pour chat d'intérieur, maison pour chat avec perchoir rembourré en peluche, hamac confortable et poteaux à gratter en sisal",
+   "prix_eur": 45.99,
+   "ventes": 69,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009843077637",
+   "titre": "Grand arbre à chat avec grilles à gratter épaisses, grand hamac de condo, tour de chat robuste pour grands chats adultes, meubles en peluche, jouets",
+   "prix_eur": 81.39,
+   "ventes": 61,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008978167948",
+   "titre": "Arbre à chats à plusieurs niveaux avec griffoir en sisal, perchoir rembourré, grande niche d'intérieur, griffoire pour chat, niche pour chaton, jouets pour chat, chat accessoires pour chats",
+   "prix_eur": 46.79,
+   "ventes": 60,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009869962457",
+   "titre": "Tour d'arbre à chat multi-niveaux avec postes à gratter en Sisal et coussin, perche supérieure souple, grand condo pour chat d'intérieur, jouets pour chat",
+   "prix_eur": 55.99,
+   "ventes": 60,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008835569149",
+   "titre": "Arbre à chats haut à plusieurs niveaux pour chats d'intérieur, tour du sol au plafond avec griffoirs, hamac confortable pour condo, griffoire pour chat, accessoires pour chat",
+   "prix_eur": 91.39,
+   "ventes": 59,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008986895032",
+   "titre": "Bac à litière pliable pour chat avec pelle et couvercle, grande toilette fermée de type tiroir pour intérieur, anti-éclaboussures, facile à nettoyer",
+   "prix_eur": 43.19,
+   "ventes": 57,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007052175274",
+   "titre": "Arbre à chat à fleurs avec grand cadre en métal, hamac, tour à chat mignonne avec postes à gratter en Sisal pour petits chats d'intérieur avec perche rose",
+   "prix_eur": 47.79,
+   "ventes": 52,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009714583891",
+   "titre": "Arbre à chat multi-niveaux pour grande tour à chat d'intérieur avec postes à gratter, condo spacieux pour chat, perche supérieure souple, meubles pour chat, jouets pour chat",
+   "prix_eur": 84.99,
+   "ventes": 50,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011558593023",
+   "titre": "Lit de bureau pour chat, 360 ° Support de lit rotatif pour chats d'intérieur, panier pour chat réglable, hamac pour chat pour table, lit doux pour chat pour bureau",
+   "prix_eur": 46.79,
+   "ventes": 49,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008095528219",
+   "titre": "Arbre à chat Pantum pour chats d'intérieur, tour à chat de 133cm, arbre à chat mignon avec 2 perchoirs rembourrés, 2 condos et 2 griffoirs",
+   "prix_eur": 64.39,
+   "ventes": 47,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008868416019",
+   "titre": "Arbre à chats fleuri pour chats d'intérieur, tour à chat moderne en bois avec 2 perchoirs, griffoir en sisal, griffoire pour chat, accessoires pour chats, jouets pour chatons",
+   "prix_eur": 70.69,
+   "ventes": 43,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007893623899",
+   "titre": "Tour d'arbre à chat réglable, sol au plafond, 5 niveaux, arbre à chat grimpant, recommandé pour les chats d'intérieur, échelles de poteau à gratter pour condo",
+   "prix_eur": 66.69,
+   "ventes": 39,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008905867507",
+   "titre": "Grand arbre à chats d'intérieur, tour à chat à plusieurs niveaux avec griffoirs en sisal, hamac moelleux, grande niche pour chat, griffoir chat, jouets pour chat, chat accessoires pour chats",
+   "prix_eur": 79.39,
+   "ventes": 36,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008228648634",
+   "titre": "Arbre à chat pour grands chats, tour à chat haute pour chats d'intérieur, mobilier de maison à chat multi-niveaux avec 2 grands jardins d'hibitation et poteau à gratter",
+   "prix_eur": 86.39,
+   "ventes": 34,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009139851576",
+   "titre": "Grand arbre à chat avec postes à gratter, hamac confortable, perche supérieure, grande tour pour chat à plusieurs niveaux, condo spacieux pour jouets d'intérieur pour chat",
+   "prix_eur": 80.69,
+   "ventes": 32,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008333214077",
+   "titre": "Tour d'arbre à chat à plusieurs niveaux avec double condos, perchoir spacieux, entièrement enveloppé, griffoir en sisal et arbre à chat de subdivision Ik",
+   "prix_eur": 51.69,
+   "ventes": 31,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008852870118",
+   "titre": "Petit arbre à chats avec griffoirs en sisal naturel, tour à chat pour chats d'intérieur, niche confortable, griffoire pour chat, jouets pour chatons, chat accessoires pour chats",
+   "prix_eur": 40.19,
+   "ventes": 30,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007481189336",
+   "titre": "Grand Arbre à Chat avec Bac à Litière en Bois, Tour avec Armoire de Rangement et Poste à Gratter Couvert en Sisal",
+   "prix_eur": 108.39,
+   "ventes": 30,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008094974537",
+   "titre": "Poussette pliable pour animaux de compagnie, 4 roues, poussette de voyage pour chien, jogging avec panier de rangement pour chiot, chat, fournitures pour animaux de compagnie en plein air",
+   "prix_eur": 67.39,
+   "ventes": 30,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007480270262",
+   "titre": "Arbre à chat du sol au plafond, tour à chat réglable, grande maison de jeu d'escalade avec postes à gratter, perchoirs de condo confortables, hamac",
+   "prix_eur": 95.99,
+   "ventes": 29,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010049939605",
+   "titre": "Arbre à chat multi-niveaux avec postes à gratter, grattoir amovible, grand hamac de condo pour chat, tour à champignons pour jouets d'intérieur pour chat",
+   "prix_eur": 64.39,
+   "ventes": 27,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011989937608",
+   "titre": "Arbre à chat floral avec poteaux à gratter en sisal et rampe à gratter, nid douillet, perchoir supérieur, tour à chat multi-niveaux pour jouets d'intérieur pour chats",
+   "prix_eur": 60.69,
+   "ventes": 26,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009672655276",
+   "titre": "Lit pliable pour chien pour adultes et enfants, canapé-lit en peluche pour grands chiens, canapé-lit lavable pour animaux de compagnie avec fond antidérapant, accessoires pour chiens",
+   "prix_eur": 64.39,
+   "ventes": 26,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012534243603",
+   "titre": "Arbre à chat du sol au plafond pour intérieur, tour à chat réglable en hauteur avec poteaux à gratter en sisal, grand condo, capsule en acrylique, tapis lavables, mobilier moderne en bois pour chat, jouets pour chat",
+   "prix_eur": 107.39,
+   "ventes": 25,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007046277888",
+   "titre": "Tour d'arbre à chat avec grand griffoir pour chat, entièrement couverte de sisal, adaptée aux grands chats, extrêmement grande, double diversification",
+   "prix_eur": 81.39,
+   "ventes": 25,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007494317024",
+   "titre": "Grande tour d'arbre à chat de 184cm pour chats d'intérieur avec postes à gratter recouvertes de Sisal, hamac spacieux, perchoirs rembourrés et condos vert",
+   "prix_eur": 85.99,
+   "ventes": 25,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007374214442",
+   "titre": "Grand Arbre à Chat Cantique pour Grand Chat, Tour à Plusieurs Niveaux pour Chats d'Nik, Condo avec Grand Hamac, Poteau à Gratter, 2 Perchoirs",
+   "prix_eur": 86.69,
+   "ventes": 20,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011548710760",
+   "titre": "Arbre à chat haut avec poteaux à gratter en sisal épais, hamac spacieux, tour à chat robuste pour chats d'intérieur, jouets pour chats adultes de grande taille",
+   "prix_eur": 125.69,
+   "ventes": 19,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011557679600",
+   "titre": "Arbre à chat réglable en hauteur avec hamac douillet, poteaux à gratter en sisal, balles suspendues, tour pour chat du sol au plafond pour jouets d'intérieur",
+   "prix_eur": 63.69,
+   "ventes": 19,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009232810596",
+   "titre": "Tour d'arbre à chat multi-niveaux avec poteau à gratter en Sisal et coussin, hamac confortable de luxe, grand condo pour chat, jouet d'intérieur, accessoires pour chat",
+   "prix_eur": 73.69,
+   "ventes": 18,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007920015948",
+   "titre": "Arbre à chat Cactus pour chats d'intérieur, petite tour pour chat, condo avec rampe à gratter en Sisal, hamac confortable et perche de lit supérieure amovible",
+   "prix_eur": 41.39,
+   "ventes": 17,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011779980599",
+   "titre": "Arbre à chat multi-niveaux avec deux condos spacieux pour chats, poteaux à gratter en sisal épais, hamac super grand, tour à chat de luxe pour l'intérieur",
+   "prix_eur": 187.99,
+   "ventes": 16,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009776081601",
+   "titre": "Arbre à chat moderne pour chats d'intérieur, tour à chat en bois massif avec condo de luxe, hamac confortable, poste à gratter, lit à fleurs, jouets pour chat",
+   "prix_eur": 111.69,
+   "ventes": 15,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009305515733",
+   "titre": "Sac à dos Portable pour chien, pour voyage en plein air, marche, pliable, polyvalent, pour petits chiens et chats, léger et polyvalent",
+   "prix_eur": 39.79,
+   "ventes": 15,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010434472048",
+   "titre": "Arbre à chat en bois avec postes à gratter en Sisal, grand hamac, lit en peluche, tour à chat moderne à plusieurs niveaux, condo pour jouets d'intérieur pour chats",
+   "prix_eur": 74.69,
+   "ventes": 14,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011676518203",
+   "titre": "Petit arbre à chat d'intérieur avec poteau à gratter en sisal et coussin, large perchoir supérieur, grand condo pour chat, griffoirs et jouets pour chat",
+   "prix_eur": 50.39,
+   "ventes": 13,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008303420549",
+   "titre": "Grand arbre à chat à plusieurs niveaux, tour avec 2 condos spacieux pour chats d'intérieur, grande maison avec hamac confortable, perchoir rembourré",
+   "prix_eur": 62.69,
+   "ventes": 13,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005006894456913",
+   "titre": "Arbre à chat 5 niveaux, structure d'escalade pour chats, avec étagères, tapis, plateformes multicouches, très grande taille et boule suspendue",
+   "prix_eur": 52.39,
+   "ventes": 13,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009767483068",
+   "titre": "Tapis roulant pour chats d'intérieur, grande roue d'exercice pour chat avec piste tapis amovible, roue de sécurité pour chat avec serrure, jouets pour chat",
+   "prix_eur": 82.39,
+   "ventes": 13,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009692148572",
+   "titre": "Poste à gratter en bois pour chat, avec piste de boule roulante, boule suspendue, petits meubles pour chat avec corde en Sisal naturel, jouet interactif pour chat",
+   "prix_eur": 43.79,
+   "ventes": 12,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012191924525",
+   "titre": "Arbre à chat Cactus avec poteaux à gratter, condo confortable, grande plateforme rembourrée, perchoir supérieur en forme de fleur, tour à chat multi-niveaux pour chats d'intérieur",
+   "prix_eur": 37.99,
+   "ventes": 12,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007492623161",
+   "titre": "Arbre à Chat Moderne en Bois avec Poteau à Gratter, Tour Robuste pour Grands Chats d'Nik, Château de Frisco",
+   "prix_eur": 118.39,
+   "ventes": 12,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007046574091",
+   "titre": "Tour d'arbre à chat du sol au plafond, 5 niveaux de hauteur réglables, tour de chat avec perchoir pour chat, hamac remplaçable, Super robuste",
+   "prix_eur": 69.99,
+   "ventes": 11,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012038722946",
+   "titre": "Arbre à chat multi-niveaux avec condo spacieux, poteaux à gratter en sisal épais, perchoir supérieur surdimensionné, tour à chat haute pour chats de grande taille d'intérieur",
+   "prix_eur": 140.99,
+   "ventes": 11,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011631739920",
+   "titre": "Arbre à chat en bois avec poteaux à gratter en sisal, grand hamac, lit confortable, tour à chat multi-niveaux pour chats d'intérieur, meubles et jouets pour chats",
+   "prix_eur": 74.39,
+   "ventes": 11,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012750247467",
+   "titre": "Arbre à chat multi-niveaux avec poteaux à gratter en sisal, plateforme supérieure spacieuse, grand lit pour chat, tour à chat moderne pour chats d'intérieur, mobilier pour animaux de compagnie adultes de grande taille, jouets pour chats",
+   "prix_eur": 68.69,
+   "ventes": 11,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011983956622",
+   "titre": "Arbre à chat cactus réglable en hauteur avec hamac douillet, plateformes et balles suspendues, tour cactus du sol au plafond, jouets pour chat",
+   "prix_eur": 72.69,
+   "ventes": 9,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012584276295",
+   "titre": "Griffoirs pour chats de grande taille pour chats d'intérieur adultes, avec griffoirs plus épais, boule suspendue, base stable renforcée, griffoir robuste, jouet pour chat",
+   "prix_eur": 50.69,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012830176103",
+   "titre": "Bac à litière pour chat en acier inoxydable avec couvercle et pelle, bac à litière fermé XL extra large avec marchepied anti-évasion, plateau métallique anti-adhérent, entrée double avant et supérieure, bac fermé à côtés hauts pour grands chats",
+   "prix_eur": 53.69,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011550176456",
+   "titre": "Arbre à chat réglable en hauteur avec hamac douillet, poteaux à gratter en sisal, balles suspendues, tour pour chat du sol au plafond pour jouets d'intérieur",
+   "prix_eur": 57.39,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012397682886",
+   "titre": "Arbre à chat 2-en-1 avec poteaux à gratter en sisal, niche confortable, hamac doux, perchoir supérieur amovible, petite tour pour chat d'intérieur",
+   "prix_eur": 47.99,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012544524022",
+   "titre": "Arbre à chat en bois avec panier en osier, poteaux à gratter en sisal, tour à chat moderne avec branches en bois véritable, balles suspendues, mobilier de luxe bohème pour chats d'intérieur",
+   "prix_eur": 69.99,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010337847642",
+   "titre": "Poussette pliable pour animaux de compagnie, pour chien, chiot, chat, avec 4 roues et panier de rangement, porte-animaux détachable en plein air, pour voyage et marche",
+   "prix_eur": 74.39,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011741448008",
+   "titre": "Arbre à chat en bois avec niches douillettes, poteaux à gratter naturels, perchoir en forme de fleur, tour à chat moderne pour l'intérieur, maison à chat à plusieurs niveaux, jouets pour chat",
+   "prix_eur": 124.99,
+   "ventes": 8,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012662089378",
+   "titre": "Petit arbre à chat avec poteaux à gratter en sisal naturel, perchoir supérieur doux et lit confortable en peluche avec pompons pour chats d'intérieur",
+   "prix_eur": 48.59,
+   "ventes": 7,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011633968526",
+   "titre": "Arbre à chat moderne avec poteaux à gratter en sisal, deux condos confortables, tour à chat en bois pour chats d'intérieur, mobilier pour chatons, maison pour chat, jouets pour chat",
+   "prix_eur": 82.39,
+   "ventes": 7,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005007391409710",
+   "titre": "Arbre à chat pour chats d'intérieur grand adulte, tour à chat avec tire à gratter recouvert de Sisal, hamac en métal super grand et 2 grands condos",
+   "prix_eur": 76.99,
+   "ventes": 7,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010391810867",
+   "titre": "Arbre à chat multi-niveaux avec postes à gratter en Sisal, hamac confortable, lits en peluche, grande tour pour chat, meubles d'intérieur, jouets pour chats",
+   "prix_eur": 88.39,
+   "ventes": 7,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012739852440",
+   "titre": "Arbre à chat réglable en hauteur pour chats d'intérieur, tour pour chat du sol au plafond avec poteau à gratter en sisal, hamac confortable, grand condo, arbre à grimper multi-niveaux, jouets pour chat",
+   "prix_eur": 82.39,
+   "ventes": 7,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010368869899",
+   "titre": "Petit arbre à chat avec double condos, rampe à gratter en Sisal et poteaux, perche rembourrée, tour pour chat en peluche d'intérieur, lit, jouets pour chat",
+   "prix_eur": 45.99,
+   "ventes": 6,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012774194529",
+   "titre": "Lit de bureau pour chat réglable en hauteur pour chats d'intérieur 360 ° Hamac pour chat Roataion pour bureau, lit pour chat robuste avec housse lavable, lit pour chat doux",
+   "prix_eur": 41.19,
+   "ventes": 6,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012664059882",
+   "titre": "Arbre à chat multi-niveaux avec poteaux à gratter en sisal, hamac en peluche, niche confortable, pompons suspendus, grande tour pour chats d'intérieur, maison-lit, jouets pour chats",
+   "prix_eur": 61.99,
+   "ventes": 5,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012636849617",
+   "titre": "Grand grattoir pour chat avec base robuste en sisal tressé et boule suspendue amovible, grattoir haut pour chats d'intérieur adultes, jouet ultime pour chat",
+   "prix_eur": 48.59,
+   "ventes": 5,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005008070582172",
+   "titre": "Tour d'arbre à chat avec poste à gratter, meubles de maison de jeu mignons, accent condo, grattoir moderne pour animaux de compagnie",
+   "prix_eur": 64.99,
+   "ventes": 5,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010450649354",
+   "titre": "Arbre à chat Cactus à hauteur réglable avec postes à gratter en Sisal épais, hamac confortable du sol au plafond, tour pour chat pour jouets d'intérieur",
+   "prix_eur": 72.69,
+   "ventes": 5,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012677002870",
+   "titre": "Arbre à chat multi-niveaux avec poteaux à gratter en sisal, hamac en peluche, niche confortable, pompons suspendus, grande tour pour chats d'intérieur, maison-lit, jouets pour chats",
+   "prix_eur": 61.99,
+   "ventes": 4,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012169900236",
+   "titre": "Griffoir pour chat avec cordes en sisal naturel, piste à balles, balle suspendue en peluche, griffoir pour chat d'intérieur, jouets interactifs pour animaux de compagnie",
+   "prix_eur": 29.99,
+   "ventes": 4,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012577487754",
+   "titre": "Arbre à chat moderne avec grand panier en osier, poteaux à gratter en bois massif naturel, condo spacieux, hamac, tour à chat de luxe pour jouets d'intérieur",
+   "prix_eur": 87.69,
+   "ventes": 4,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012896497919",
+   "titre": "Lit de bureau pour 2 chats, 360 ° Hamac rotatif pour chat avec coussin amovible et lavable, lit pour chat à fixer sur un bureau en bois avec pince robuste, nid douillet pour bureau",
+   "prix_eur": 31.79,
+   "ventes": 3,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012459222274",
+   "titre": "Arbre à chat multi-niveaux avec niche confortable, grand hamac, poteaux à gratter en sisal, tour à chat haute pour intérieur avec perchoirs doux et jouets pour chat",
+   "prix_eur": 77.99,
+   "ventes": 3,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005009362908887",
+   "titre": "Poste à gratter pour chat avec boule de piste, jouet fusée, petite tour d'arbre pour chat avec poteaux à gratter en Sisal, jouets interactifs pour chat",
+   "prix_eur": 43.79,
+   "ventes": 2,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012755168189",
+   "titre": "Arbre à chat moderne pour chats d'intérieur, tour à chat en bois avec poteaux à gratter recouverts de sisal, condo confortable, hamac, balançoire, tunnel, meubles pour animaux de compagnie, jouets pour chats",
+   "prix_eur": 91.39,
+   "ventes": 2,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012353564192",
+   "titre": "Sièges auto pour chiens de petite et moyenne taille, siège surélevé portable pour chien avec coussin moelleux, ceinture de sécurité et poches de rangement, siège auto antidérapant pour animaux de compagnie, lit de transport pour chiot",
+   "prix_eur": 35.39,
+   "ventes": 2,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012822156572",
+   "titre": "Arbre à chat réglable en hauteur pour chats d'intérieur, tour pour chat du sol au plafond avec poteau à gratter en sisal épaissi, lit en acrylique, jouet à bille, perchoir supérieur souple, jouets pour chat",
+   "prix_eur": 96.99,
+   "ventes": 2,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012075902077",
+   "titre": "Arbre à chat multi-niveaux avec 2 condos confortables, poteaux à gratter en sisal, perchoirs supérieurs doux, grande tour pour chat d'intérieur, mobilier en peluche pour chat",
+   "prix_eur": 58.69,
+   "ventes": 2,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010230213715",
+   "titre": "Poste à gratter pour chat d'intérieur, grand griffoir pour chat avec postes à gratter couvertes en Sisal, balles interactives et jouets pour chat à boule à ressort",
+   "prix_eur": 44.59,
+   "ventes": 2,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012678021821",
+   "titre": "Arbre à chat moderne avec 3 grands nichoirs, tour à chat esthétique avec perchoir floral, structure métallique, griffoir enveloppant, maison-lit multi-niveaux, meuble pour chat en bois pour chats d'intérieur",
+   "prix_eur": 101.69,
+   "ventes": 1,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012357647465",
+   "titre": "Sièges auto pour chiens de petite et moyenne taille, siège surélevé portable pour chien avec coussin moelleux, ceinture de sécurité et poches de rangement, siège auto antidérapant pour animaux de compagnie, lit de transport pour chiot",
+   "prix_eur": 38.19,
+   "ventes": 1,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011659879614",
+   "titre": "Arbre à chat multi-niveaux avec poteaux à gratter en sisal et tapis à gratter, grand condo pour chat, hamac confortable, tour pour chat d'intérieur",
+   "prix_eur": 60.99,
+   "ventes": 1,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011929728657",
+   "titre": "Grand arbre à chat avec poteaux à gratter épais et rampe à gratter en sisal, condo spacieux pour chat, tour à chat robuste pour jouets d'intérieur",
+   "prix_eur": 79.69,
+   "ventes": 1,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010399074904",
+   "titre": "Arbre à fleurs pour chats d'intérieur, petite tour pour chat avec postes à gratter en Sisal, grand hamac confortable, maison de lit pour chatons, jouets pour chat",
+   "prix_eur": 53.39,
+   "ventes": 1,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011559116643",
+   "titre": "Arbre à chat multi-niveaux pour chats d'intérieur, grande tour pour chat avec grand hamac, poteaux à gratter en sisal, condo confortable, maison en peluche pour chat, jouets pour chat",
+   "prix_eur": 66.69,
+   "ventes": 1,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012976676906",
+   "titre": "Siège auto pour chien et chat pour animaux de compagnie de taille moyenne, siège surélevé portable pour chien avec coussin réversible amovible, poches de rangement et sangle de transport, siège auto antidérapant pour animaux de compagnie, lit imperméable",
+   "prix_eur": 18.79,
+   "ventes": null,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005012897265355",
+   "titre": "Litière pour chat facile à nettoyer avec griffoir réutilisable, lot de litière agglomérante à faible teneur en poussière avec litière de manioc et litière de bentonite, fournitures de nettoyage quotidien pour chatons et chats adultes d'intérieur",
+   "prix_eur": 12.29,
+   "ventes": null,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005011558272485",
+   "titre": "Arbre à chat en bois réglable en hauteur avec grand hamac, poteaux à gratter en sisal, tour pour chat du sol au plafond, condo confortable pour chat d'intérieur",
+   "prix_eur": 88.69,
+   "ventes": null,
+   "port_gratuit": true
+  },
+  {
+   "ref": "1005010390538219",
+   "titre": "Poste à gratter en bois naturel pour chat, avec grilles à gratter en Sisal, jouet interactif, boule suspendue, grand grattoir pour chat, jouets d'intérieur",
+   "prix_eur": 43.59,
+   "ventes": null,
+   "port_gratuit": true
+  }
+ ]
+}

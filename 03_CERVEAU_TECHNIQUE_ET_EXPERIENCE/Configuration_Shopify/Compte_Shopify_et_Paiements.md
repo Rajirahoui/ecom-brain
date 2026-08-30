@@ -2,7 +2,7 @@
 type: methode
 title: Compte Shopify & paiements — plan, domaine, TVA, processeurs
 cerveau: TECHNIQUE
-updated: 2026-08-12
+updated: 2026-08-29
 tags: [shopify, plan, domaine, tva, paiement, conformite]
 ---
 
@@ -78,7 +78,31 @@ Deux limites à poser sur la génération de sections assistée par IA, que la s
 
 L'écriture du code elle-même : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Code_Theme_Liquid]].
 
-## 6. Definition of done
+## 6. Accès programmatique à la boutique
+
+L'écriture sur un store passe par un **jeton Admin API** obtenu en `client_credentials` depuis une app custom, pas par une saisie manuelle dans l'admin.
+
+```bash
+curl -X POST "https://<boutique>.myshopify.com/admin/oauth/access_token" \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "grant_type=client_credentials" -d "client_id=..." -d "client_secret=..."
+```
+
+| Point | Ce qu'il impose |
+|---|---|
+| Le jeton **expire en 24 h** (`expires_in: 86399`) | le regénérer avant chaque session de build : `_Scripts/shopify_token.sh` |
+| `client_id` / `client_secret` ne périment pas | ils vivent hors du vault, dans `~/.shopify-ecombrain.env` en `chmod 600` ; jamais dans un fichier versionné, jamais collés dans un prompt |
+| Le connecteur MCP Shopify a sa propre expiration | l'accès direct ne dépend pas de lui : un MCP mort ne bloque pas un build |
+| Débit : 2 000 points, restauration 100/s | largement au-dessus d'un build de catalogue 1 à 15 articles |
+
+**Ce que l'API ne sait pas faire, et qui reste manuel dans l'admin :** le **nom de la boutique** (aucune mutation `shopUpdate` n'existe, Paramètres → Général), le plan, et les processeurs de paiement.
+
+**Ce qu'elle sait faire et qu'on oublie souvent :** `shopPolicyUpdate` écrit les pages légales (CGV, rétractation 14 j, confidentialité, remboursement) sans passer par l'éditeur. Le contenu, lui, descend de `00_CERVEAU_MERE/01_Constantes_Operateur` §1, pas d'un gabarit Shopify générique.
+
+> [!warning] Vérifier avant d'écrire, toujours
+> Un jeton ne dit pas sur quelle boutique il tape. Première requête d'une session : `{ shop { name myshopifyDomain } }`. C'est l'équivalent direct de `switch-shop` + `get-shop-info` de la recette MCP, et l'invariant « une niche = un store » n'a pas d'autre garde-fou.
+
+## 7. Definition of done
 
 - [ ] Plan choisi, et date de revue du comparatif Advanced posée.
 - [ ] Domaine acheté chez un registrar externe, au nom de l'entité — pas pour la masquer.
@@ -86,3 +110,4 @@ L'écriture du code elle-même : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configurat
 - [ ] Mentions légales publiées et cohérentes avec les données du registrar et du compte.
 - [ ] Shopify Payments + PayPal actifs, plafond de montée respecté sur les 3 à 6 premiers mois.
 - [ ] Délai d'encaissement du processeur connu et intégré au plan de trésorerie.
+- [ ] Jeton Admin API obtenu, identifiants stockés hors du vault, mapping niche ↔ store écrit dans le frontmatter de la niche.

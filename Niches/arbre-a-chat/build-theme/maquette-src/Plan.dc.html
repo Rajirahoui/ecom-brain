@@ -1,0 +1,263 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+  <style>
+    body { margin: 0; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; background: #F5EFE6; color: #2B1F14; -webkit-font-smoothing: antialiased; }
+    a { color: #B4532A; text-decoration: none; }
+    a:hover { color: #93411F; }
+  </style>
+</helmet>
+<div style="width: 100%; background: #F5EFE6; color: #2B1F14; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;">
+
+  <!-- Titre -->
+  <div style="background: #2B1F14; color: #F5EFE6; padding: 40px 64px 34px 64px; display: flex; flex-direction: column; gap: 12px;">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; color: #C9B99F;">DOCUMENT DE BUILD, PAS UNE PAGE DU SITE</div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 42px; line-height: 1.1;">Plan du site CHATELIER</div>
+    <div style="font-size: 16px; line-height: 1.6; color: #E6DBC9; max-width: 820px;">Les vingt et une pages du site, leur adresse Shopify, leur profondeur de clic et leur état. Deux règles de la formation gouvernent ce plan : aucune page à plus de trois clics de l'accueil, et aucune page orpheline, c'est à dire sans un seul lien entrant.</div>
+  </div>
+
+  <!-- Les deux regles -->
+  <div style="background: #FDFBF7; border-bottom: 1px solid #E2D7C3; padding: 26px 64px;">
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px;">
+      <div style="display: flex; gap: 14px; align-items: flex-start;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M4 6h16"></path><path d="M4 12h10"></path><path d="M4 18h6"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <span style="font-size: 16px; font-weight: 700;">Règle des trois clics</span>
+          <span style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">Le crawler a un budget. Une page enfouie plus loin n'est pas explorée. Profondeur maximale atteinte ici : <strong>2 clics</strong>.</span>
+        </div>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: flex-start;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><circle cx="7" cy="7" r="3"></circle><circle cx="17" cy="17" r="3"></circle><path d="M9.5 8.5l5 5"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <span style="font-size: 16px; font-weight: 700;">Zéro page orpheline</span>
+          <span style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">Une page sans lien entrant n'est vue ni du visiteur ni du crawler. Chaque ligne ci dessous nomme d'où l'on y arrive.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Arborescence -->
+  <div style="padding: 40px 64px 10px 64px; display: flex; flex-direction: column; gap: 8px;">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">ARBORESCENCE</div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 30px;">Ce qu'on atteint, et en combien de clics</div>
+  </div>
+
+  <div style="padding: 18px 64px 0 64px;">
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden;">
+
+      <!-- En tete -->
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); gap: 0; background: #EDE4D3; border-bottom: 1px solid #E2D7C3;">
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">PAGE</div>
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">ADRESSE SHOPIFY</div>
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">TYPE</div>
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">CLICS</div>
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">ÉTAT ET LIEN ENTRANT</div>
+      </div>
+
+      <!-- Niveau 0 -->
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px; font-size: 14.5px; font-weight: 700;">Accueil</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Thème</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">0</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">MAQUETTÉ</span><span style="font-size: 13px; color: #5C4B3A;">racine</span></div>
+      </div>
+
+      <!-- Niveau 1 -->
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Collection, tout le catalogue</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/collections/arbre-a-chat</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Collection</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">MAQUETTÉ</span><span style="font-size: 13px; color: #5C4B3A;">méga menu, footer, hero</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Fiche produit, Le Massif</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/products/le-massif</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Produit</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">MAQUETTÉ</span><span style="font-size: 13px; color: #5C4B3A;">bouton du hero, méga menu, collection</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Notre histoire</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/pages/notre-histoire</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Page</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">MAQUETTÉ</span><span style="font-size: 13px; color: #5C4B3A;">header de toutes les pages, méga menu</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Guide, quel arbre pour un Maine Coon</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/blogs/conseils/arbre-a-chat-maine-coon</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Article</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">MAQUETTÉ</span><span style="font-size: 13px; color: #5C4B3A;">méga menu, teaser accueil, fiche produit</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Aide : contact, questions, suivi</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/pages/aide</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Page</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #FDECE3; color: #B4532A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">NOUVEAU</span><span style="font-size: 13px; color: #5C4B3A;">header, footer bloc Aide, méga menu</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Les sept pages légales</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/pages/livraison, /pages/cgv, …</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Page ×7</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #FDECE3; color: #B4532A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">NOUVEAU</span><span style="font-size: 13px; color: #5C4B3A;">footer bloc Informations, un gabarit pour les sept</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Panier</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">tiroir, pas d'URL propre</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Thème</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">MAQUETTÉ</span><span style="font-size: 13px; color: #5C4B3A;">icône du header, ajout au panier</span></div>
+      </div>
+
+      <!-- Niveau 2 -->
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 50px; font-size: 14.5px; font-weight: 600;">Guide, les sept premiers jours</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/blogs/conseils/sept-premiers-jours</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Article</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #FDECE3; color: #B4532A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">NOUVEAU</span><span style="font-size: 13px; color: #5C4B3A;">promis six fois : carton, panier, histoire, fiche</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 50px; font-size: 14.5px; font-weight: 600;">Contenu des cinq autres fiches</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/products/&lt;handle&gt;</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Produit</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">2</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #F3ECDD; color: #8A6A2F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">EN ATTENTE</span><span style="font-size: 13px; color: #5C4B3A;">les trois gabarits existent, seules les données réelles manquent</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Conseils, index du blog</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/blogs/conseils</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Blog</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #B4532A; color: NOUVEAU; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">#FDECE3</span><span style="font-size: 13px; color: #5C4B3A;">méga menu, teaser accueil, fin de chaque guide</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Recherche</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/search</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Thème</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #B4532A; color: NOUVEAU; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">#FDECE3</span><span style="font-size: 13px; color: #5C4B3A;">loupe du header, champ du menu mobile</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 34px; font-size: 14.5px; font-weight: 600;">Mon compte</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/account</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Client</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">1</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #B4532A; color: NOUVEAU; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">#FDECE3</span><span style="font-size: 13px; color: #5C4B3A;">icône compte du header, entrée du menu mobile</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 50px; font-size: 14.5px; font-weight: 600;">Fiche parcours mural</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/products/le-parcours-3-elements</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Produit</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">2</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #B4532A; color: NOUVEAU; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">#FDECE3</span><span style="font-size: 13px; color: #5C4B3A;">collection, méga menu. Gabarit des deux parcours</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 50px; font-size: 14.5px; font-weight: 600;">Fiche pièce de rechange</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/products/poteau-sisal</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Produit</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">2</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #B4532A; color: NOUVEAU; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">#FDECE3</span><span style="font-size: 13px; color: #5C4B3A;">collection, fiche du Massif. Gabarit des trois accessoires</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); border-bottom: 1px solid #E7DDCB; align-items: center;">
+        <div style="padding: 13px 18px 13px 50px; font-size: 14.5px; font-weight: 600;">Paiement</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">/checkout</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Shopify</div>
+        <div style="padding: 13px 18px; font-size: 14px; font-weight: 700;">2</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #EDE4D3; color: #5C4B3A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">NATIF</span><span style="font-size: 13px; color: #5C4B3A;">ne se maquette pas, se personnalise dans l'éditeur de checkout</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px 300px 118px 118px minmax(0, 1fr); align-items: center;">
+        <div style="padding: 13px 18px 13px 50px; font-size: 14.5px; font-weight: 600;">Page introuvable</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #5C4B3A; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">404</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">Thème</div>
+        <div style="padding: 13px 18px; font-size: 13px; color: #8A7860;">hors parcours</div>
+        <div style="padding: 13px 18px; display: flex; align-items: center; gap: 10px;"><span style="background: #FDECE3; color: #B4532A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">NOUVEAU</span><span style="font-size: 13px; color: #5C4B3A;">aucun lien entrant volontaire, elle rattrape les liens morts</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Les trois corrections -->
+  <div style="padding: 46px 64px 10px 64px; display: flex; flex-direction: column; gap: 8px;">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">CE QUE L'AUDIT A TROUVÉ</div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 30px;">Trois promesses que le site ne tenait pas</div>
+  </div>
+
+  <div style="padding: 18px 64px 0 64px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;">
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #B4532A;">1 · LIENS SANS DESTINATION</div>
+      <div style="font-size: 16px; font-weight: 700; line-height: 1.35;">Douze entrées de pied de page ne menaient nulle part.</div>
+      <div style="font-size: 14px; line-height: 1.6; color: #5C4B3A;">Contact, questions fréquentes, suivi de commande, et les cinq pages légales n'existaient dans aucune maquette. Un pied de page qui promet douze destinations et n'en sert qu'une est un site qui paraît cassé au premier clic.</div>
+      <div style="font-size: 13.5px; line-height: 1.55; color: #2B1F14; border-top: 1px solid #E2D7C3; padding-top: 10px;"><strong>Réglé :</strong> une page Aide qui porte les trois blocs de service, et un gabarit légal qui sert les sept pages.</div>
+    </div>
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #B4532A;">2 · COLLECTIONS FANTÔMES</div>
+      <div style="font-size: 16px; font-weight: 700; line-height: 1.35;">Le menu annonçait quatre collections pour six produits.</div>
+      <div style="font-size: 14px; line-height: 1.6; color: #5C4B3A;">Griffoirs en compte un, pièces de rechange deux, arbres muraux deux. La règle du blueprint interdit une entrée de menu vers une collection de moins de trois produits : elle produirait des pages creuses et une promesse de choix que la boutique ne tient pas.</div>
+      <div style="font-size: 13.5px; line-height: 1.55; color: #2B1F14; border-top: 1px solid #E2D7C3; padding-top: 10px;"><strong>Réglé :</strong> une seule collection, quatre filtres. Les collections se séparent quand chacune atteint trois références.</div>
+    </div>
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #B4532A;">3 · UN CADEAU SANS PAGE</div>
+      <div style="font-size: 16px; font-weight: 700; line-height: 1.35;">Le guide des sept premiers jours était promis six fois, jamais écrit.</div>
+      <div style="font-size: 14px; line-height: 1.6; color: #5C4B3A;">Il est annoncé offert dans le carton, mis en avant dans le panier, en lien depuis l'histoire et depuis la fiche produit. Un bonus qu'on ne peut pas lire avant d'acheter ne rassure personne, et le gate refuse une promesse sans contenu derrière.</div>
+      <div style="font-size: 13.5px; line-height: 1.55; color: #2B1F14; border-top: 1px solid #E2D7C3; padding-top: 10px;"><strong>Réglé :</strong> le guide existe, en accès libre, et sert aussi de page d'entrée SEO.</div>
+    </div>
+  </div>
+
+  <!-- Ce qui reste a trancher -->
+  <div style="padding: 46px 64px 10px 64px; display: flex; flex-direction: column; gap: 8px;">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">AVANT DE DONNER LA MAQUETTE AU DEV</div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 30px;">Ce qui reste ouvert, et qui décide</div>
+  </div>
+
+  <div style="padding: 18px 64px 56px 64px;">
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden;">
+      <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 210px; background: #EDE4D3; border-bottom: 1px solid #E2D7C3;">
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">POINT OUVERT</div>
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">POURQUOI IL BLOQUE</div>
+        <div style="padding: 12px 18px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #5C4B3A;">CE QUI LE DÉBLOQUE</div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 210px; border-bottom: 1px solid #E7DDCB;">
+        <div style="padding: 14px 18px; font-size: 14.5px; font-weight: 600;">Les cotes du produit</div>
+        <div style="padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #5C4B3A;">Toutes les valeurs marquées d'une étoile viennent de la fiche fournisseur. La page publie hauteur, diamètre et charge comme argument central : une cote fausse coûte plus cher ici qu'ailleurs.</div>
+        <div style="padding: 14px 18px; font-size: 14px; color: #2B1F14; font-weight: 600;">La commande test</div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 210px; border-bottom: 1px solid #E7DDCB;">
+        <div style="padding: 14px 18px; font-size: 14.5px; font-weight: 600;">Le prix barré</div>
+        <div style="padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #5C4B3A;">Le prix de référence au sens Omnibus est le plus bas pratiqué sur trente jours. Sur un produit neuf il n'existe pas encore : c'est le calendrier qui rend le barré licite, pas le montant.</div>
+        <div style="padding: 14px 18px; font-size: 14px; color: #2B1F14; font-weight: 600;">Trente jours à prix plein, puis le barré</div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 210px; border-bottom: 1px solid #E7DDCB;">
+        <div style="padding: 14px 18px; font-size: 14.5px; font-weight: 600;">Les avis</div>
+        <div style="padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #5C4B3A;">La note affichée est celle du produit chez le fournisseur, et la page le dit. Aucun avis n'est écrit par nous : les emplacements attendent des verbatims réels.</div>
+        <div style="padding: 14px 18px; font-size: 14px; color: #2B1F14; font-weight: 600;">Les premières commandes</div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 210px; border-bottom: 1px solid #E7DDCB;">
+        <div style="padding: 14px 18px; font-size: 14.5px; font-weight: 600;">Les vidéos</div>
+        <div style="padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #5C4B3A;">Quatre emplacements sont dessinés, zéro fichier existe. Toute vidéo fournisseur passe le gate : aucune femme, aucun visage d'homme visible, sinon on recadre ou on jette.</div>
+        <div style="padding: 14px 18px; font-size: 14px; color: #2B1F14; font-weight: 600;">Les rushes fournisseur</div>
+      </div>
+      <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 210px;">
+        <div style="padding: 14px 18px; font-size: 14.5px; font-weight: 600;">Les valeurs des pages légales</div>
+        <div style="padding: 14px 18px; font-size: 14px; line-height: 1.55; color: #5C4B3A;">Le pack de gabarits existe au vault, avec sa table de remplissage. Le contrôle du compte marchand est un crawl du site entier : une valeur qui diffère d'une page à l'autre vaut une valeur absente.</div>
+        <div style="padding: 14px 18px; font-size: 14px; color: #2B1F14; font-weight: 600;">Une passe de remplissage, une seule fois</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

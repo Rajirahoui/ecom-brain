@@ -79,3 +79,80 @@ Gate : carrousel complet (même nombre de slides que la structure décidée au t
 | `_Scripts/carousel_samechat.sh` | pilote ChatGPT via Playwright : ouvrir le chat, attacher les 2 réfs, envoyer le prompt, récupérer le rendu | 🚧 squelette — sélecteurs à capturer au premier carrousel réel (convention Vinted : on cracke en live) |
 
 Toute amélioration testée en live → recopier dans `_Scripts/` (versionné).
+
+---
+
+## 6. Grammaire du carrousel — arrêtée le 2026-08-29 (teardown sac-cabine + corpus)
+
+> Le § 3 dit que la structure vient du teardown. Ce § dit **comment une slide est composée** une fois son rôle décidé. Valable toutes niches.
+
+### Ce que le corpus impose
+
+- **Jamais moins de 5 slides**, viser 10 à 15 (La Meute, live Google Ads du 05/02/26). « C'est très compliqué de convertir avec deux images. »
+- **On contre les objections et on met en avant les bénéfices dès la SECONDE slide.** La première part dans Shopping : elle travaille le CTR Google, pas la conversion.
+- Objectif visé mot pour mot : « vos images doivent faire le taf, il n'y aura même pas besoin de scroll ».
+- **Aucun logo sur les images produit** (Qamar Ecom 051) : on est déjà sur le site.
+- La slide 2 de référence chez Qamar est une **qualification de persona** (« ce produit est fait pour les personnes qui… ») : le client se cherche et se trouve.
+
+### Les quatre ancrages, et rien d'autre
+
+Le texte ne flotte jamais. Une slide porte **une seule idée**.
+
+| Ancrage | Usage | Dose |
+|---|---|---|
+| **Bandeau bas**, 3 ou 4 entrées à icône | l'offre et la rassurance | packshot et slides de synthèse |
+| **Titre haut**, 6 mots maximum | la promesse ou l'objection | produit sur les deux tiers bas |
+| **Quatre coins**, une donnée par coin | la synthèse | **une seule fois** dans la galerie |
+| **Annotation fléchée** : un point, un trait fin, 2 à 4 mots | le détail | format dominant, la flèche désigne la pièce sans ambiguïté |
+
+**Rythme obligatoire** : après chaque slide chargée vient une slide nue. C'est ce qui empêche la saturation.
+
+### Mise en page de la galerie (relevée sur svato.fr, 29/08)
+
+Pas de carrousel qui tourne en desktop. **Une grande photo pleine largeur en 4:5, puis une grille à deux colonnes de 4:5**, gouttière 10 px, buybox collante à droite. Tout est visible, la page scrolle. Sous 900 px la galerie passe en colonne unique, ce qui donne le mobile gratuitement.
+
+### Gate sur les avis
+
+Reprendre des avis fournisseur **mot pour mot** est licite (cadre du 27/08). Mais l'habillage doit être aussi vrai que le texte : on garde la **forme masquée d'origine** (`N***a`, la date, la variante) et **aucune photo de profil**. Inventer un nom complet ou un visage serait de la fabrication, et le visage tombe en plus sous la règle halal.
+
+### Le piège de génération à connaître
+
+ChatGPT **reprend la composition de la slide précédente** quand deux demandes se ressemblent. Quand ça arrive, ne pas reformuler : dire explicitement « celle-ci a repris la composition précédente, refais complètement différemment » puis redécrire la scène. Vérifié le 29/08 sur la slide comparatif de hauteur.
+
+Second piège, plus vicieux : le téléchargement peut **récupérer l'image de la demande précédente** si la nouvelle n'est pas encore rendue. Conséquence : les fichiers se décalent d'un cran sans aucune erreur visible. **Contrôle obligatoire : ouvrir les 12 fichiers et vérifier que chacun montre bien ce que son nom annonce**, avant toute intégration.
+
+---
+
+## 7. Les quatre verrous d'une série — arrêtés le 2026-08-29 au soir
+
+Le § 6 dit comment une slide est composée. Ce § dit ce qu'il faut **joindre au chat** pour qu'une série de 12 tienne debout. Chaque verrou vient d'un défaut constaté en production.
+
+### Verrou 1, le produit
+Les vraies photos fournisseur en pièce jointe, rappelées à chaque prompt. **Elles ne servent QUE de verrou : aucune ne doit finir dans la galerie.** Remplir des emplacements avec des photos fournisseur brutes est une erreur, relevée par Raji le 29/08.
+
+### Verrou 2, le vivant
+**Une vraie photographie du chat et une vraie photographie de l'humain, jointes au chat, rappelées dans chaque prompt qui contient un être vivant.** Sans elles, les animaux sortent lisses, fourrure parfaite, pose figée, regard trop net : le rendu crie l'IA. Avec elles, on récupère le poil irrégulier, le sous-poil, les moustaches asymétriques et le grain photographique.
+
+Sourcer les références sur une banque libre de droits commerciale (Pexels). L'animal ne pose aucun problème de droit. **L'humain, si** : reproduire les traits d'une personne réelle identifiable pour vendre relève du droit à l'image (article 9 du Code civil) et exige un contrat. On s'en sert donc comme référence de morphologie, de lumière et de texture de peau, et le visage produit est celui d'une personne qui n'existe pas. Pour un vrai mannequin, acheter une banque avec model release.
+
+**Un seul chat et un seul humain par carrousel**, rappelés par « le chat de la photo A », « l'homme de la photo B ».
+
+### Verrou 3, la typographie
+Le texte est **gravé par le moteur**, pas posé en surcouche. Conséquence acceptée : la position varie. Ce qui ne varie pas, et qu'il faut réécrire dans chaque prompt :
+
+- serif à empattements francs, style Young Serif, graisse regular
+- **chaque ligne fait environ 9 % de la hauteur de l'image** — en dessous, le texte devient illisible en vignette mobile, défaut relevé par Raji le 29/08
+- bloc entre 45 et 60 % de la largeur, deux lignes maximum
+- brun d'encre sur zone claire, papier cassé sur zone sombre
+- alignement à gauche, marge d'au moins 6 %, aucun cadre ni bandeau ni ombre
+- apostrophe typographique, tous les accents
+- **le moteur choisit l'emplacement**, dans la zone la plus calme de cette photo précise
+
+### Verrou 4, le décor
+Un seul lieu pour toute la série, décrit avec la palette de la marque en hexadécimal. Le moteur respecte les codes couleur quand on les donne.
+
+### Format
+**Carré 1:1** décidé le 29/08. Le moteur rend 1254 × 1254. Le 4:5 donne un produit plus grand sur mobile, mais le carré est le format du flux Merchant Center et c'est celui de sac-cabine. **Ne jamais recadrer du 4:5 vers le carré** : on perd 20 % de hauteur et le texte gravé saute. On régénère.
+
+### Ce qui casse encore, et qu'il faut surveiller
+Le moteur **rejoue la composition précédente** quand deux demandes se ressemblent, et le téléchargement peut **rapporter l'image de la demande d'avant**. Les deux se combinent en un décalage silencieux de toute la série. Contrôle obligatoire avant intégration : ouvrir chaque fichier, vérifier qu'il montre ce que son nom annonce, et vérifier qu'aucun n'est un doublon (`md5 -q *.png | sort | uniq -d`).

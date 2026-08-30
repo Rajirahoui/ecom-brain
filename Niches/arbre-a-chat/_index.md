@@ -1,16 +1,17 @@
 ---
 type: niche
 niche: "Arbre à chat"
-statut: offre
-etape_suivante: "instruire réfs bois S1-S5 (navigateur FR) + commande test → chiffres offre → design v4/copy"
-store_url: ""
+statut: build
+etape_suivante: "Carrousels : spec validée 30/08 + galeries fournisseur récoltées (79 photos, contournement Googlebot). Audit galeries : A6, G3, A2 écartés, A3/A4/A5 hors palette. Lot propre 6 produits / 42 slides : A1, M1, M2, M3, G4, herbe. Prochaine : générer A1 puis la famille murale"
+store_url: "vzfbgt-k0.myshopify.com"
+produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
 conv_pct: ""
 aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-08-24
-updated: 2026-08-28
+updated: 2026-08-30
 tags: [ecom, niche]
 ---
 
@@ -28,10 +29,14 @@ tags: [ecom, niche]
 - [[BRIEF NICHE]] — racine. § 0 écrit le 2026-08-24 ; § 1-3 et 5-8 à produire par le cerveau CRÉATION
 - [[Méga-menu et arborescence]] — navigation + chemin de croissance, écrit le 2026-08-24
 - [[Sourcing — fiche technique à lever]] — ⚠️ **BLOQUANT**, checklist à relever depuis le navigateur FR
+- [[Sourcing — tableau produits]] — catalogue entier sourcé le 30/08 : 16 lignes, plafonds Amazon FR, marges réelles
+- [[DSERS — feuille de mapping]] — les 15 SKU et leurs références fournisseur, à saisir à la main
 - [[Best-sellers des concurrents FR]] — ordre réel des ventes des 6 concurrents, relevé le 2026-08-24
-- [[Blueprint store]] — à produire (cerveau TECHNIQUE, étape 4)
+- `Build : reste manuel` : gestes admin restants + ⛔ du BRIEF, écrit au build du 29/08
 - [[Copy]] — à produire (cerveau CRÉATION, étape 5)
 - [[Plan lancement]] — à produire (étape 9)
+- [[Carrousel AMT0279BG]] — 12 slides générées le 29/08, gate passé
+- [[Carrousels — plan des 15 produits]] — spec validée le 30/08 : 4 grammaires, 114 slides, ordre de production
 - `assets/` — visuels (règles halal : zéro visage d'homme, aucune femme)
 
 ## Décisions structurantes déjà prises

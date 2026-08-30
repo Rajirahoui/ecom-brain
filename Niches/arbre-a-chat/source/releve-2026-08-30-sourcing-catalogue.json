@@ -1,0 +1,125 @@
+{
+  "releve_le": "2026-08-30",
+  "methode": "Playwright, session Chromium isolee, locale FR/EUR, non connecte. Pages de RECHERCHE AliExpress accessibles ; toute PDP (fiche produit) sert un reCAPTCHA punish (mtop.aliexpress.pdp.pc.query) sur les 3 endpoints testes (fr/item, www/i, direct). Amazon FR : pages de recherche accessibles sans blocage.",
+  "non_releve": [
+    "prix par variante (le piege de variante n'a PAS pu etre leve : PDP bloquee)",
+    "pays d'entrepot par ref (seule la fenetre de livraison affichee en liste est disponible)",
+    "ligne Brand Name par ref (exige la PDP)",
+    "matiere, poids, diametre de poteau, charge"
+  ],
+  "aliexpress_bestsellers_arbre_a_chat": {
+    "requete": "arbre a chat, SortType=total_tranpro_desc, fr.aliexpress.com",
+    "lecture": "classement par volume de commandes = critere Raji du 28/08 (sourcer ce qui se vend deja)",
+    "produits": [
+      {"ref":"1005009660693142","prix_entree_eur":55.39,"prix_barre":61.38,"ventes":"+4000","note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"le heros c11. Variante 184 cm relevee 70,39 EUR le 26/08. Jumeau Amazon FR B0D3PNGKTV 109,99 EUR"},
+      {"ref":"1005008666542269","prix_entree_eur":129.39,"ventes":"+4000","note":4.9},
+      {"ref":"1005010131295827","prix_entree_eur":118.99,"ventes":"+2000","livraison_affichee":"sep. 01 - 06","commentaire":"meme titre exact que 1005007046546602 vendu 124,99 chez Aiwang = AMT0268BK. Jumeau Amazon FR B0D8DJ3H77 159,99 EUR"},
+      {"ref":"1005008998367322","prix_entree_eur":65.39,"ventes":"+1000","note":4.9,"commentaire":"170 cm"},
+      {"ref":"1005010285586174","prix_entree_eur":31.99,"ventes":"+1000","note":4.9},
+      {"ref":"1005008998356328","prix_entree_eur":75.69,"ventes":"+1000","note":4.9,"commentaire":"210 cm"},
+      {"ref":"1005010173549875","prix_entree_eur":49.69,"ventes":"+900","note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"sol-plafond 5 niveaux ; jumeau du 1005007587739822 (Aiwang 52,39)"},
+      {"ref":"1005012594124873","prix_entree_eur":89.64,"ventes":"+600","note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"bois massif"},
+      {"ref":"1005009530203939","prix_entree_eur":55.69,"ventes":"+600","note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"ref n3 de la campagne 11, vivante"},
+      {"ref":"1005006864981420","prix_entree_eur":40.19,"ventes":"+500","note":4.8,"livraison_affichee":"sep. 01 - 06","commentaire":"present aussi au catalogue Aiwang au meme prix"},
+      {"ref":"1005009530693740","prix_entree_eur":51.89,"ventes":"+500","note":4.8,"commentaire":"marque affichee Dogat, 100 cm 7 colonnes"},
+      {"ref":"1005008824677113","prix_entree_eur":45.19,"ventes":"+500","note":4.6},
+      {"ref":"1005009532753752","prix_entree_eur":65.67,"ventes":453,"note":4.8,"commentaire":"Dogat 158 cm"},
+      {"ref":"1005006876468241","prix_entree_eur":69.69,"ventes":427,"note":4.7,"livraison_affichee":"sep. 01 - 06"},
+      {"ref":"1005012030151568","prix_entree_eur":114.69,"ventes":361,"note":4.9,"livraison_affichee":"sep. 01 - 06"},
+      {"ref":"1005008224161088","prix_entree_eur":42.79,"ventes":307,"note":4.5},
+      {"ref":"1005010133399161","prix_entree_eur":78.99,"ventes":293,"note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"cactus sol-plafond"},
+      {"ref":"1005009936581189","prix_entree_eur":79.69,"ventes":259,"livraison_affichee":"sep. 01 - 06","commentaire":"bois reglable sol-plafond"},
+      {"ref":"1005010173605183","prix_entree_eur":44.99,"ventes":239,"note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"PAWZ AMT0368DGY identifie le 28/08"},
+      {"ref":"1005008283743205","prix_entree_eur":45.79,"ventes":225,"note":4.7,"livraison_affichee":"sep. 01 - 06"},
+      {"ref":"1005010173482926","prix_entree_eur":39.39,"ventes":210,"note":4.9,"livraison_affichee":"sep. 01 - 06"},
+      {"ref":"1005011680384860","prix_entree_eur":49.99,"ventes":178,"note":4.9,"livraison_affichee":"sep. 01 - 06"},
+      {"ref":"1005009664781659","prix_entree_eur":42.79,"ventes":153,"note":4.9,"livraison_affichee":"sep. 01 - 06"}
+    ]
+  },
+  "aliexpress_mural": {
+    "requetes": ["griffoir mural chat", "griffoir mural sisal decoratif chat"],
+    "elements_a_composer": [
+      {"ref":"1005009545492920","prix_eur":13.69,"ventes":"+600","note":4.7,"commentaire":"l'ancre du 28/08 (Qlfyuu), vivante, prix stable"},
+      {"ref":"1005005682304907","prix_eur":10.19,"ventes":451,"note":4.7},
+      {"ref":"1005006000545922","prix_eur":9.99,"ventes":262,"note":4.8},
+      {"ref":"1005008455499864","prix_eur":8.19,"ventes":316,"note":4.9},
+      {"ref":"1005008883232476","prix_eur":17.19,"ventes":331,"note":4.9,"commentaire":"pont + echelle"},
+      {"ref":"1005012090317240","prix_eur":7.79,"ventes":55,"note":5.0},
+      {"ref":"1005010001420312","prix_eur":13.29,"ventes":146,"note":5.0},
+      {"ref":"1005009073809708","prix_eur":11.79,"ventes":245,"note":4.5},
+      {"ref":"1005011761871992","prix_eur":18.19,"ventes":226,"note":4.4,"commentaire":"hamac mural"}
+    ],
+    "sets_tout_faits": [
+      {"ref":"1005007208277241","prix_eur":29.59,"ventes":"+500","note":4.8},
+      {"ref":"1005008191604930","prix_eur":83.39,"ventes":"+500","note":4.7,"commentaire":"SucceBuy, marque affichee"},
+      {"ref":"1005009758883230","prix_eur":87.39,"ventes":104,"note":4.9,"commentaire":"7 pieces"},
+      {"ref":"1005009605243123","prix_eur":89.69,"ventes":36,"note":4.9,"commentaire":"YITAHOME 7 pieces, marque affichee"}
+    ]
+  },
+  "aliexpress_griffoirs": {
+    "muraux_decoratifs": [
+      {"ref":"1005013045782601","prix_eur":16.19,"ventes":null,"forme":"feuille sisal"},
+      {"ref":"1005012774830170","prix_eur":16.99,"ventes":1,"forme":"3 feuilles sisal"},
+      {"ref":"1005010535976447","prix_eur":11.19,"ventes":6,"forme":"souris sisal"},
+      {"ref":"1005012524232200","prix_eur":10.49,"ventes":2,"forme":"souris sisal, sol ou mur"},
+      {"ref":"1005012909697476","prix_eur":28.50,"ventes":1,"forme":"cactus 60 cm base bois"},
+      {"ref":"1005012941049122","prix_eur":12.79,"prix_barre":28.99,"forme":"planche sisal murale, lot de 2"},
+      {"ref":"1005011747201572","prix_eur":10.19,"ventes":1,"forme":"griffoir mural vertical sisal"}
+    ],
+    "verticaux_sur_pied": [
+      {"ref":"1005010004374890","prix_eur":27.79,"ventes":69,"note":4.6,"commentaire":"tour 80 cm base, sisal, jouets"},
+      {"ref":"1005012856522726","prix_eur":15.45,"prix_barre":30.0,"commentaire":"42 cm, base stable 30x42"},
+      {"ref":"1005009464934966","prix_eur":40.19,"ventes":170,"commentaire":"le candidat Aiwang du 29/08 ; meme objet vu a 36,99 chez un autre vendeur (1005011654034839, 170 ventes)"},
+      {"ref":"1005011654034839","prix_eur":36.99,"prix_barre":41.73,"ventes":170,"note":4.9,"commentaire":"MEME produit que 1005009464934966, 3,20 EUR moins cher"},
+      {"ref":"1005011781519219","prix_eur":39.29,"ventes":137,"note":4.9,"livraison_affichee":"sep. 01 - 06","commentaire":"planche a griffer 60/80 cm"}
+    ]
+  },
+  "aliexpress_bump_herbe_a_chat": [
+    {"ref":"1005007306677428","prix_eur":3.09,"ventes":"+5000","note":4.9},
+    {"ref":"1005010376469275","prix_eur":2.44,"ventes":"+2000","note":4.9,"commentaire":"batonnets"},
+    {"ref":"1005010265123270","prix_eur":2.59,"ventes":"+700","note":4.8,"commentaire":"10 g"},
+    {"ref":"1005009525436211","prix_eur":3.69,"ventes":441,"note":4.4},
+    {"ref":"1005012088030228","prix_eur":9.29,"ventes":6,"commentaire":"feuilles bio 20 g"}
+  ],
+  "amazon_fr_plafonds": {
+    "methode": "amazon.fr/s, prix affiches le 2026-08-30",
+    "pawz_road": [
+      {"asin":"B0D3PNGKTV","prix_eur":109.99,"produit":"Grand arbre a chat 184 cm, 7 poteaux, 2 condos, 2 perchoirs","jumeau_aliexpress":"1005009660693142"},
+      {"asin":"B0D8DJ3H77","prix_eur":159.99,"produit":"XXL Maine Coon 170 cm, 13 poteaux 11 cm","jumeau_aliexpress":"1005010131295827 / 1005007046546602"},
+      {"asin":"B09ZP5DQWM","prix_eur":109.99,"produit":"bois + armoire de rangement litiere"},
+      {"asin":"B0CDKZYK21","prix_eur":59.99,"produit":"143 cm hamac griffoirs niche beige"},
+      {"asin":"B097DLQPTB","prix_eur":56.99,"produit":"143 cm gris"},
+      {"asin":"B0BG1V7T75","prix_eur":59.84,"produit":"cactus sol-plafond 229-275 cm"},
+      {"asin":"B0D3DZNZM2","prix_eur":49.95,"produit":"double niche 86 cm"},
+      {"asin":"B0CCNGCGSF","prix_eur":40.99,"produit":"griffoir cactus sisal 68,5 cm"},
+      {"asin":"B0CQNXMPCW","prix_eur":39.99,"produit":"champignon sisal","avis":397}
+    ],
+    "marche_arbre_a_chat_toutes_marques": [
+      {"asin":"B0DLMDNNPV","prix_eur":69.99,"produit":"Feandrea 174 cm multi-niveaux","note":4.6},
+      {"asin":"B08MQG7WQL","prix_eur":68.29,"produit":"Feandrea 203,5 cm","note":4.7},
+      {"asin":"B0D4HGSTGG","prix_eur":58.99,"produit":"Hzuaneri 170 cm","note":4.8},
+      {"asin":"B0GMWM4X7P","prix_eur":84.99,"produit":"Heybly 190 cm XXL base elargie","note":4.7},
+      {"asin":"B0F1D9N76S","prix_eur":83.99,"produit":"Heybly 180 cm","note":4.2},
+      {"asin":"B0GHRLJ2DW","prix_eur":67.99,"produit":"XXL 220 cm","note":4.4},
+      {"asin":"B0H1X2V7RY","prix_eur":109.99,"produit":"Feandrea 170 cm avec cache-litiere","note":4.7},
+      {"asin":"B0FDFPVB3H","prix_eur":86.67,"produit":"Hzuaneri 173 cm avec meuble litiere","note":4.6},
+      {"asin":"B0DBTW92DS","prix_eur":56.99,"produit":"Heybly 152 cm 9 kg","note":4.5}
+    ],
+    "marche_mural": [
+      {"asin":"B0D2GZ4S1Q","prix_eur":74.99,"produit":"FUKUMARU 4 en 1 ensemble mural","note":4.4,"badge":"N1 des ventes"},
+      {"asin":"B0FT36XM4P","prix_eur":101.99,"produit":"GOPLUS parcours mural 6 pieces","note":5.0},
+      {"asin":"B0G1YSX8DF","prix_eur":59.99,"produit":"Yaheetech parcours mural","note":4.5},
+      {"asin":"B0FDW891GP","prix_eur":59.99,"produit":"etageres murales 5 en 1","note":4.4},
+      {"asin":"B0CKMT6VTS","prix_eur":49.99,"produit":"FUKUMARU etagere escalade + griffoir jute","note":4.6},
+      {"asin":"B08NDK3J19","prix_eur":38.79,"produit":"FUKUMARU etagere flottante + tapis griffoir","note":4.7},
+      {"asin":"B0DBZWJKDW","prix_eur":29.99,"produit":"Knupis 3 escaliers muraux pin FSC","note":4.5}
+    ],
+    "marche_griffoir": [
+      {"asin":"B0H3L1XKX1","prix_eur":16.96,"produit":"Feandrea poteau sisal 84 cm base stable","note":4.3},
+      {"asin":"B0D2N294ZC","prix_eur":29.99,"produit":"Fantasreen griffoir 88 cm + balle","note":4.5},
+      {"asin":"B0G32MT74F","prix_eur":29.99,"produit":"DONWEI griffoir sisal lit incurve 60x37","note":4.4},
+      {"asin":"B0DLSBMPMW","prix_eur":16.99,"produit":"Conlun griffoir mural forme L carton","note":4.2},
+      {"asin":"B0DPWYD82G","prix_eur":17.99,"produit":"tapis griffoir adhesif protection","note":4.0}
+    ]
+  }
+}

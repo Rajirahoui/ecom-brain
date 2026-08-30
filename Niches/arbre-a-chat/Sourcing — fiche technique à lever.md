@@ -145,3 +145,26 @@ sans mesure réelle** — et la promesse « stable/massif » exige un produit qu
    EU, gammes « wood cat tree ») — l'analyse marché internationale (étape 3 de la séquence du 28/08)
    nourrit directement ce choix : on regarde ce que les gagnants US/DE/NL vendent et à quel prix.
 3. Puis § 4 Offre du BRIEF avec le produit arbitré.
+
+## Vidéos fournisseur — à récolter (ajouté le 2026-08-29)
+
+État au 29/08 : **aucun fichier vidéo au vault**. `source/1005009660693142.json` est un extrait de 2,8 ko
+sans média ; `refs/le-massif/` ne contient que 12 images fixes. Les emplacements sont dessinés dans la
+maquette, ils attendent les rushes.
+
+À télécharger dans `refs/le-massif/video/` en même temps que la commande test :
+
+| Source | Ce qu'on cherche | Sert à |
+|---|---|---|
+| Fiche AliExpress **S1** `1005012878396263` | plan produit tournant, montage, chat en usage | galerie fiche (« Le montage ») |
+| Fiche AliExpress **ancre murale** `1005009545492920` | pose du parcours, chat qui grimpe | fiche parcours + hero accueil |
+| **Commande test**, filmée par nous | le carton qui s'ouvre, le montage réel, le chat qui saute | « Il saute » — la seule preuve que personne ne peut copier |
+
+**Gate sur toute vidéo fournisseur** (rappel `00_CERVEAU_MERE/04_Conformité HALAL`) : aucune femme à
+l'image, aucun visage d'homme visible. Beaucoup de rushes arbre à chat sont chat-seul et passent tels
+quels ; les autres se recadrent (mains, plan large de dos) ou se jettent. Une vidéo ne bénéficie
+d'aucune tolérance que l'image fixe n'aurait pas.
+
+**Règle d'usage retenue après le teardown svato** : une vidéo n'est pas un habillage, elle sert à
+prouver le mécanisme au moment du doute. Si elle ne lève pas une objection identifiée au mining, elle
+ne va pas sur la fiche.
