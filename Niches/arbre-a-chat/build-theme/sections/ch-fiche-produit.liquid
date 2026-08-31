@@ -192,7 +192,7 @@
         <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">
         {%- if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' -%}
         <label data-ch-bloc="bump" style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
-          <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 18px; height: 18px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+          <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" data-cents="{{ herbe_v.price }}" style="width: 18px; height: 18px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
           <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
             <span style="font-size: 13.5px; font-weight: 600;">Ajouter l'herbe à chat séchée</span>
             <span style="font-size: 12px; color: #8A7860;">Pour guider votre chat vers {{ bump_vers }} les premiers jours</span>
@@ -383,7 +383,7 @@
       <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">
       {%- if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' -%}
       <label data-ch-bloc="bump" style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 14px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
-        <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 20px; height: 20px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+        <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" data-cents="{{ herbe_v.price }}" style="width: 20px; height: 20px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
         <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
           <span style="font-size: 14.5px; font-weight: 700;">Ajouter l'herbe à chat séchée</span>
           <span style="font-size: 12.5px; line-height: 1.35; color: #5C4B3A;">Pour guider votre chat vers {{ bump_vers }} les premiers jours</span>
@@ -426,7 +426,7 @@
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé*</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé*. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
     </div>
   </div>
-  <div style="position: sticky; bottom: 0; z-index: 40; background: #FDFBF7; border-top: 1px solid #E2D7C3; box-shadow: 0 -6px 20px rgba(24,16,9,0.12); padding: 10px 14px; display: flex; align-items: center; gap: 12px;">
+  <div data-ch-barre style="position: sticky; bottom: 0; z-index: 40; background: #FDFBF7; border-top: 1px solid #E2D7C3; box-shadow: 0 -6px 20px rgba(24,16,9,0.12); padding: 10px 14px; display: flex; align-items: center; gap: 12px;">
     {%- if product.featured_image -%}<img src="{{ product.featured_image | image_url: width: 120 }}" alt="{{ product.title | escape }}" style="width: 46px; height: 46px; object-fit: cover; border-radius: 8px; display: block; flex-shrink: 0;">{%- endif -%}
     <div style="display: flex; flex-direction: column; gap: 1px; flex-shrink: 0;">
       <span style="font-size: 12.5px; font-weight: 600; color: #5C4B3A;">{{ product.title | truncate: 22 | escape }}</span>
@@ -454,6 +454,13 @@ summary::-webkit-details-marker{display:none}
 .ch-bump::after{content:none!important}
 .ch-bump:checked{background:#B4532A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FDFBF7' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/74% 74% no-repeat!important;border-color:#B4532A!important}
 .ch-bump:focus-visible{outline:2px solid #B4532A;outline-offset:2px}
+/* La barre d'achat mobile etait sticky DANS la section : passee la fin de la section (FAQ,
+   newsletter, maillage), elle restait coincee a la frontiere au lieu de suivre jusqu'en bas.
+   Fixe au viewport, et la page reserve sa hauteur pour que rien ne reste pris dessous. */
+@media (max-width: 767px){
+  [data-ch-barre]{position:fixed!important;left:0;right:0;bottom:0;padding-bottom:max(10px, env(safe-area-inset-bottom))!important}
+  .ch-root .ch-mob{padding-bottom:80px}
+}
 .ch-det summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
 .ch-det summary:focus-visible{outline:2px solid #B4532A;outline-offset:3px;border-radius:8px}
 .ch-root summary:hover, .ch-root summary:hover *{color:#2B1F14 !important}
@@ -497,6 +504,21 @@ summary::-webkit-details-marker{display:none}
     });
   });
 
+  var baseCents = {{ variant.price }};
+  function enCents(p){ return Math.round(parseFloat(String(p).replace(/[^0-9,]/g, '').replace(',', '.') || '0') * 100); }
+  function majPrix(){
+    var bump = document.querySelector('.ch-bump:checked');
+    var total = baseCents + (bump ? parseInt(bump.getAttribute('data-cents'), 10) : 0);
+    var texte = (total / 100).toFixed(2).replace('.', ',') + ' \u20ac';
+    document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = texte; });
+  }
+  document.querySelectorAll('.ch-bump').forEach(function(b){
+    b.addEventListener('change', function(){
+      document.querySelectorAll('.ch-bump').forEach(function(o){ o.checked = b.checked; });
+      majPrix();
+    });
+  });
+
   var rows = document.querySelectorAll('[data-ch-var]');
   function select(v, p, dispo){
     rows.forEach(function(o){
@@ -507,7 +529,7 @@ summary::-webkit-details-marker{display:none}
       o.style.outlineOffset = '-1px';
     });
     document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = v; });
-    document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = p; });
+    baseCents = enCents(p); majPrix();
     document.querySelectorAll('.ch-add-form button[type="submit"]').forEach(function(btn){
       // On ne memorise que le libelle d'un bouton actif : un bouton rendu deja
       // indisponible porte le texte d'indisponibilite, le garder en cache le
@@ -521,7 +543,7 @@ summary::-webkit-details-marker{display:none}
         btn.innerHTML = btn.dataset.chHtml !== undefined
           ? btn.dataset.chHtml
           : 'Ajouter au panier &middot; <span class="ch-cta-prix"></span>';
-        document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = p; });
+        baseCents = enCents(p); majPrix();
       }
     });
   }
