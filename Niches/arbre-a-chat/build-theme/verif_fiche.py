@@ -139,6 +139,42 @@ def _carte_faq():
         assert "background: #F5EFE6" in t[i:i + 1400], f"carte FAQ {nom} confondue avec son fond"
 
 
+COTES = [("Hauteur", "réglable, 144 à 180 cm*"),
+         ("Niche", "53 × 30 cm, à reconfirmer*"),
+         ("Colis", "88,5 × 47 × 29 cm, 22,2 kg*"),
+         ("Structure", "bois, essence à constater*"),
+         ("Expédition", "depuis la France*")]
+
+TITRE_MAT = "Un arbre à chat solide : bois, sisal et finitions"
+
+
+@check("le titre matieres porte arbre a chat solide")
+def _motcle():
+    assert DESK.count(TITRE_MAT) == 1, "titre desktop non reloge"
+    assert MOB.count(TITRE_MAT) == 1, "titre mobile non reloge"
+    assert "Le Massif de plus près" not in S, "l'ancien titre subsiste"
+
+
+@check("chapo anti XXL en tete de la section matieres, deux branches")
+def _chapo():
+    for nom, t in (("desktop", DESK), ("mobile", MOB)):
+        i = t.find(TITRE_MAT)
+        j = t.find("Le marché vend du « XXL »")
+        assert j > i, f"chapo absent ou mal place en {nom}"
+        assert j - i < 900, f"chapo trop loin du titre en {nom} ({j - i} caracteres)"
+
+
+@check("cotes en tableau dans les deux sections matieres")
+def _cotes():
+    # la buybox garde sa ligne courte : la colonne d'achat est trop etroite
+    # pour un tableau. Il en reste donc exactement deux, une par branche.
+    n = S.count("Hauteur : réglable de 144 à 180 cm* · Niche")
+    assert n == 2, f"lignes a puces restantes : {n}, deux attendues (les deux buybox)"
+    for cle, val in COTES:
+        assert S.count(f">{cle}</span>") >= 2, f"ligne {cle} absente d'une branche"
+        assert S.count(val) >= 2, f"valeur manquante dans une branche : {val}"
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:
