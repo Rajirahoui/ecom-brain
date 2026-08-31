@@ -24,6 +24,38 @@ def check(nom):
     return deco
 
 
+@check("h1 a 27 px")
+def _h1():
+    t = re.findall(r"<h1 style=\"[^\"]*font-size: ([\d.]+)px", DESK)
+    assert t == ["27"], f"tailles h1 trouvees : {t}"
+
+
+@check("titre mobile a 27 px")
+def _h1_mob():
+    t = re.findall(r"font-size: ([\d.]+)px[^\"]*\" role=\"heading\" aria-level=\"1\"", MOB)
+    assert t == ["27"], f"tailles titre mobile : {t}"
+
+
+@check("accroche Du bois retiree des deux branches")
+def _accroche():
+    assert "Du bois, pas du carton" not in S, "l'accroche est encore la"
+
+
+@check("prix a 24 px desktop et 22 px mobile")
+def _prix():
+    pat = r"font-size: ([\d.]+)px; color: #2B1F14;\">\{\{ product\.selected"
+    d = re.findall(pat, DESK)
+    m = re.findall(pat, MOB)
+    assert d == ["24"], f"prix desktop : {d}"
+    assert m == ["22"], f"prix mobile : {m}"
+
+
+@check("mention En stock sur la ligne du prix, deux branches")
+def _stock():
+    assert DESK.count("En stock") == 1, "En stock absent ou double en desktop"
+    assert MOB.count("En stock") == 1, "En stock absent ou double en mobile"
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:
