@@ -45,6 +45,25 @@ puis la carte « celui que je recommande ». Aucun titre, aucun prix, aucun comp
 dur : tout se lit du catalogue par `snippets/ch-mega-panneau.liquid`. C'est ce qui a tué le
 « Voir les 3 arbres » affiché alors que six étaient en ligne.
 
+### Le seuil de 4 — un panneau a deux formes, pas une
+
+Mesuré en headless le 31/08 à 1440 px : avec deux produits, la première colonne du panneau ne
+remplissait que **78 px sur 200**, soit 39 %, et la carte « celui que je recommande » répétait un
+produit déjà listé, un sur deux. Un gabarit dessiné pour six ne tient pas avec deux.
+
+| Produits visibles | Forme du panneau |
+|---|---|
+| **1 à 4** | une **grille de cartes** : photo, titre, prix, une ligne. Pas de carte reco séparée, la fiche recommandée porte un liseré et un ruban. Largeur bornée à 380 px par carte, la densité reste la même de 1 à 4 |
+| **5 et plus** | la **liste sur deux colonnes** plus la carte « celui que je recommande », comme aujourd'hui pour les arbres |
+
+Le seuil est dans `snippets/ch-mega-panneau.liquid`, il se lit du catalogue. Le jour où les muraux
+passent à cinq références, le panneau repasse en liste **tout seul**, sans reprise de code.
+
+> [!note] Pourquoi les vignettes du menu sont en `loading="eager"`
+> Un panneau de méga-menu est `display: none` au chargement. Une image `lazy` dans un conteneur
+> masqué ne se télécharge qu'au premier survol : les cartes s'affichaient vides une fraction de
+> seconde. Les 5 vignettes pèsent 112 Ko en WebP à `width: 400`, c'est le prix accepté.
+
 ### La ligne « Compléter », desktop (B1)
 
 Au pied des trois panneaux, une ligne identique : les accessoires avec leur prix, puis
