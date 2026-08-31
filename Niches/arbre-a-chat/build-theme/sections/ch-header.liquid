@@ -411,6 +411,7 @@ html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: v
   var trigger = null, closing = false;
   var etat = null;          // dernier panier connu du serveur
   var cibles = {};          // cle de ligne -> quantite visee, pas encore envoyee
+  var envoyees = {};        // lot parti, pas encore confirme par le serveur
   var enVol = 0, minuteur = null;
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -494,7 +495,12 @@ html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: v
     return null;
   }
   function quantiteVisee(it){
-    return Object.prototype.hasOwnProperty.call(cibles, it.key) ? cibles[it.key] : it.quantity;
+    // Trois couches, de la plus fraiche a la plus ancienne : pas encore envoye,
+    // envoye mais pas confirme, dernier etat connu du serveur. Sans la couche du
+    // milieu, un clic pendant le vol repart de la quantite d'avant et se perd.
+    if (Object.prototype.hasOwnProperty.call(cibles, it.key)) return cibles[it.key];
+    if (Object.prototype.hasOwnProperty.call(envoyees, it.key)) return envoyees[it.key];
+    return it.quantity;
   }
   function peindreOptimiste(){
     if (!etat) return;
@@ -538,6 +544,7 @@ html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: v
     if (!cles.length) return;
     var updates = {};
     cles.forEach(function(k){ updates[k] = Math.max(0, lot[k]); });
+    envoyees = updates;
     enVol++;
     // /cart/update.js prend plusieurs lignes d'un coup ET renvoie le panier complet :
     // un seul aller-retour la ou /cart.js + /cart/change.js en demandaient deux.
@@ -546,10 +553,12 @@ html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: v
       .then(function(r){ return r.json(); })
       .then(function(cart){
         enVol--;
-        if (Object.keys(cibles).length) planifier();
-        else reconcilier(cart);
+        envoyees = {};
+        // Le serveur fait autorite, puis on repose par-dessus les clics pas encore partis.
+        reconcilier(cart);
+        if (Object.keys(cibles).length){ peindreOptimiste(); planifier(); }
       })
-      .catch(function(){ enVol--; refresh(); });
+      .catch(function(){ enVol--; envoyees = {}; refresh(); });
   }
   function planifier(){
     if (minuteur || enVol) return;

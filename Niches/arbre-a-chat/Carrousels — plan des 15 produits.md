@@ -560,3 +560,72 @@ débloqueront avec eux.
 > **A6** doit pointer sur la variante **camel**, **M3** sur la nouvelle référence `1005006860586828`.
 > Dans les deux cas la galerie montre le bon objet et le mapping montre encore l'ancien. C'est le seul
 > écart entre ce qui est affiché et ce qui serait expédié.
+
+
+## 20. G1, G5 et les deux bundles restants, 31/08
+
+Raji a tranché : **on ne re-source rien, on ne travaille que sur les fiches qui ont déjà une référence
+fournisseur attachée**. Vérification faite dans les métachamps Shopify, G1 et G5 en avaient une, elles
+avaient donc été re-sourcées sans que le plan soit mis à jour.
+
+| SKU | Réf en métachamp | Ce que la galerie a révélé |
+|---|---|---|
+| CHAT-G1-POTEAU42 | `sourcing.aliexpress_ref = 1005012856522726` | poteau sisal sur **base ronde**, liseré bleu marine, trois jouets suspendus. **42 cm de haut, base de 30 cm de diamètre** |
+| CHAT-G5-PLANCHE2 | `sourcing.aliexpress_ref = 1005012941049122` | planche souple en sisal tissé, bord surjeté ocre. **Lot de 2, 60 × 30 cm chacune** |
+
+**6 slides chacun**, avec leurs deux infographies CHATELIER rendues par code : « Où le poser » et la
+planche de cotes.
+
+**Une cote fausse corrigée sur G1.** La fiche annonçait « base de 30 sur 42 », ce qui confondait la
+hauteur et le diamètre d'une base qui est **ronde**. Elle dit maintenant 42 cm de haut et 30 cm de
+diamètre, avec la réserve d'usage sur les cotes fournisseur.
+
+**Les deux bundles restants sont débloqués** par leurs composants : Bundle Salon (6 médias, dont un
+visuel neuf du Massif et du griffoir dans le même salon) et Bundle Durabilité (5 médias, tirés du
+Massif : le sisal qui s'use, les pièces à plat, la housse).
+
+> [!note] Un média partagé entre plusieurs fiches ne se supprime pas globalement
+> Le packshot du Massif portait le **même identifiant de média** sur Le Massif et sur les deux bundles.
+> Le `--purge` du bundle Salon l'a détaché du bundle sans toucher au Massif, vérifié : Le Massif garde
+> ses 12 médias. Bon à savoir, mais **vérifier après coup reste la règle**.
+
+### Ce qui reste, et c'est tout
+
+`CHAT-P1-POTEAU`, le poteau sisal de rechange : **aucune référence fournisseur**, aucun métachamp,
+aucune photo. C'est la seule fiche du store sans un seul média. Elle attend que la pièce d'usure existe
+chez un fournisseur.
+
+**151 médias sur le store, zéro texte alternatif manquant, une seule fiche sans image.**
+
+
+## 21. M3 change encore de référence, et c'est la bonne, 31/08
+
+Raji a fourni `1005008797486893`. Elle remplace la maille noire `1005006860586828`, qui n'aura vécu
+qu'une passe. **La galerie noire est archivée** dans `assets/chat-m3-hamac/_ancienne-maille-noire/`.
+
+| | Maille noire (écartée) | **Toile de coton (retenue)** |
+|---|---|---|
+| Matière | maille synthétique noire, arceau souple | **toile de coton écrue matelassée, piquée en carrés** |
+| Structure | équerre acier | **traverse et tourillons en pin massif** |
+| Palette | hors palette | **dans la palette CHATELIER** |
+| Cotes | 42 cm de diamètre | **53 × 37 cm de couchage** |
+| Charge | 13,6 kg annoncés | non publiée, donc **rien n'est gravé** |
+
+**6 slides**, dont les deux infographies CHATELIER rendues par code. La fiche a été réécrite (elle
+décrivait la maille et la charge), et le métachamp `sourcing.aliexpress_ref` pointe désormais sur la
+bonne référence.
+
+**Le bundle « Le mur complet » a été refait** : son visuel montrait l'ancien hamac noir. Nouveau visuel
+du parcours en pin et du hamac en toile sur le même mur, plus les slides des deux composants.
+
+> [!warning] Une réserve de marge à trancher
+> Le lien fourni affiche **35,29 € barrés pour 17,29 € en promo**. Si la règle du prix barré s'applique
+> comme sur G1 et G5, le coût de référence est **35,29 €**, ce qui donne **×1,41** à 49,90 € et tombe
+> très loin sous le plancher. À 17,29 € le multiplicateur serait de ×2,89, déjà sous ×3. **Le prix de
+> vente ou la référence est à revoir avant publication.** Les images, elles, sont faites et justes.
+
+## 22. P1 poteau de rechange, en attente d'un lien
+
+Raji indique avoir connecté un fournisseur, mais la fiche `CHAT-P1-POTEAU` n'a **ni métachamp
+`sourcing.aliexpress_ref`, ni tag, ni média**. La connexion a dû se faire dans DSERS, qui n'est pas
+lisible depuis l'Admin API. **Il manque le lien AliExpress** pour récolter la galerie et produire.
