@@ -226,7 +226,19 @@
           <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Préparé à la commande, et on vous le dit</span>
         </div>
       </div>
-      <!-- ACCORDEONS DESKTOP -->
+      <div data-ch-bloc="accordeons" style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
+        {%- if dims != blank -%}
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Dimensions annoncées par le fabricant</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ dims }}</div></details>
+        {%- endif -%}
+        {%- if desc_detail != blank -%}
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Ce qu'il a, en détail</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-bdl-liste" style="padding-top: 10px;">{{ desc_detail }}</div></details>
+        {%- endif -%}
+        {%- if desc_note != blank -%}
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Ce que nous ne savons pas encore</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-bdl-liste" style="padding-top: 10px;">{{ desc_note }}</div></details>
+        {%- endif -%}
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, puis expédié depuis la France*. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a> dès qu'il est constaté sur une commande réelle.</div></details>
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé*</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé*. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
+      </div>
     </div>
   </div>
 </div>
@@ -240,12 +252,12 @@
   {% if imgs.size > 0 %}
   <div style="display: flex; flex-direction: column; gap: 8px;">
     <div style="position: relative;">
-      <div id="ChBdlRail" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;">
+      <div id="ChFicheRail" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;">
         {% for media in imgs %}
         <img src="{{ media | image_url: width: 900 }}" alt="{{ media.alt | default: product.title | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %} style="width: 100%; flex: 0 0 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; scroll-snap-align: start;">
         {% endfor %}
       </div>
-      {% if imgs.size > 1 %}<div style="position: absolute; right: 12px; bottom: 12px; background: rgba(43,31,20,0.72); color: #FDFBF7; font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 999px; pointer-events: none;"><span id="ChBdlCount">1</span> / {{ imgs.size }}</div>{% endif %}
+      {% if imgs.size > 1 %}<div style="position: absolute; right: 12px; bottom: 12px; background: rgba(43,31,20,0.72); color: #FDFBF7; font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 999px; pointer-events: none;"><span id="ChFicheCount">1</span> / {{ imgs.size }}</div>{% endif %}
     </div>
   </div>
   {% else %}
@@ -408,13 +420,114 @@
         <span style="font-size: 15px; font-weight: 600; line-height: 1.35;">Préparé à la commande, et on vous le dit</span>
       </div>
     </div>
-    <!-- ACCORDEONS MOBILE -->
+    <div data-ch-bloc="accordeons" style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
+      {%- if dims != blank -%}
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Dimensions annoncées par le fabricant</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ dims }}</div></details>
+      {%- endif -%}
+      {%- if desc_detail != blank -%}
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Ce qu'il a, en détail</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-bdl-liste" style="padding-top: 10px;">{{ desc_detail }}</div></details>
+      {%- endif -%}
+      {%- if desc_note != blank -%}
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Ce que nous ne savons pas encore</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-bdl-liste" style="padding-top: 10px;">{{ desc_note }}</div></details>
+      {%- endif -%}
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, puis expédié depuis la France*. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a> dès qu'il est constaté sur une commande réelle.</div></details>
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé*</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé*. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
+    </div>
+  </div>
+  <div style="position: sticky; bottom: 0; z-index: 40; background: #FDFBF7; border-top: 1px solid #E2D7C3; box-shadow: 0 -6px 20px rgba(24,16,9,0.12); padding: 10px 14px; display: flex; align-items: center; gap: 12px;">
+    {%- if product.featured_image -%}<img src="{{ product.featured_image | image_url: width: 120 }}" alt="{{ product.title | escape }}" style="width: 46px; height: 46px; object-fit: cover; border-radius: 8px; display: block; flex-shrink: 0;">{%- endif -%}
+    <div style="display: flex; flex-direction: column; gap: 1px; flex-shrink: 0;">
+      <span style="font-size: 12.5px; font-weight: 600; color: #5C4B3A;">{{ product.title | truncate: 22 | escape }}</span>
+      <span class="ch-cta-prix" style="font-size: 17px; font-weight: 700; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+    </div>
+    <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; flex-grow:1; display:flex;"><input type="hidden" name="id" value="{{ variant.id }}" class="ch-var-input"><button type="submit" {% unless variant.available %}disabled{% endunless %} style="border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; padding: 15px 12px; border-radius: 10px; font-size: 15px; font-weight: 700; text-align: center; flex-grow: 1; font-family: inherit;">Ajouter au panier</button></form>
   </div>
 </div>
 </div>
 
 <div data-ch-fin="fiche"></div>
 </div>
+
+<style>
+.ch-root .ch-mob { display: none; }
+@media (max-width: 767px) { .ch-root .ch-desk { display: none; } .ch-root .ch-mob { display: block; } }
+.ch-root { color: #2B1F14; background: #F5EFE6; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+.ch-root a { text-decoration: none; }
+summary::-webkit-details-marker{display:none}
+.ch-det summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
+.ch-det summary:focus-visible{outline:2px solid #B4532A;outline-offset:3px;border-radius:8px}
+.ch-root summary:hover, .ch-root summary:hover *{color:#2B1F14 !important}
+.ch-pay-icon{height:24px;width:auto;display:block;border-radius:4px}
+.ch-det > summary svg{transition:transform .25s ease}
+.ch-det[open] > summary svg{transform:rotate(180deg)}
+#ChFicheRail::-webkit-scrollbar{display:none}
+.ch-bdl-liste p{margin:0 0 8px 0;font-size:14px;line-height:1.55;color:#5C4B3A}
+.ch-bdl-liste ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.ch-bdl-liste li{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-bottom:1px solid #E2D7C3;font-size:14.5px;line-height:1.5;color:#2B1F14;font-weight:600}
+.ch-bdl-liste li::before{content:"";flex-shrink:0;width:18px;height:18px;margin-top:2px;background:no-repeat center/contain url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>')}
+.ch-bdl-liste em{display:block;padding-top:10px;font-size:12.5px;line-height:1.55;color:#8A7860;font-style:normal;font-weight:400}
+.ch-bdl-liste h3{margin:16px 0 4px 0;font-size:13px;font-weight:700;letter-spacing:0.08em;color:#8A7860;text-transform:uppercase}
+.ch-bdl-liste h3:first-child{margin-top:0}
+.ch-chapo p{margin:0}
+.ch-chapo strong{color:#2B1F14}
+</style>
+
+<script>
+(function(){
+  var rail = document.getElementById('ChFicheRail');
+  var count = document.getElementById('ChFicheCount');
+  if (rail && count) {
+    var total = rail.children.length, t;
+    rail.addEventListener('scroll', function(){
+      clearTimeout(t);
+      t = setTimeout(function(){
+        count.textContent = Math.max(0, Math.min(total - 1, Math.round(rail.scrollLeft / rail.clientWidth))) + 1;
+      }, 90);
+    }, { passive: true });
+  }
+
+  var rail2 = document.getElementById('ChFicheRail');
+  document.querySelectorAll('[data-ch-thumb]').forEach(function(t){
+    t.addEventListener('click', function(){
+      if (!rail2) return;
+      var i = parseInt(t.getAttribute('data-idx'), 10) - 1;
+      rail2.scrollTo({ left: i * rail2.clientWidth, behavior: 'smooth' });
+      document.querySelectorAll('[data-ch-thumb]').forEach(function(o){ o.style.border = '2px solid transparent'; });
+      t.style.border = '2px solid #B4532A';
+    });
+  });
+
+  var rows = document.querySelectorAll('[data-ch-var]');
+  function select(v, p){
+    rows.forEach(function(o){
+      var dot = o.querySelector('.ch-dot');
+      var on = o.getAttribute('data-ch-var') === v;
+      if (dot) dot.style.border = on ? '6px solid #B4532A' : '2px solid #C9B99F';
+      o.style.outline = on ? '2px solid #B4532A' : 'none';
+      o.style.outlineOffset = '-1px';
+    });
+    document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = v; });
+    document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = p; });
+  }
+  rows.forEach(function(r){
+    r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix')); });
+  });
+
+  document.querySelectorAll('.ch-add-form').forEach(function(form){
+    var bump = form.querySelector('.ch-bump');
+    if (!bump) return;
+    form.addEventListener('submit', function(e){
+      if (!bump.checked) return;
+      e.preventDefault();
+      var items = [{ id: parseInt(form.querySelector('.ch-var-input').value, 10), quantity: 1 },
+                   { id: parseInt(bump.getAttribute('data-variant'), 10), quantity: 1 }];
+      fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })
+        .then(function(){ window.location.href = '/cart'; })
+        .catch(function(){ window.location.href = '/cart'; });
+    });
+  });
+})();
+</script>
 
 {% schema %}
 { "name": "CH Fiche Produit", "settings": [], "presets": [{ "name": "CH Fiche Produit" }] }
