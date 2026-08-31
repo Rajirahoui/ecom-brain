@@ -77,7 +77,36 @@
       {% if imgs.size > 0 %}</div>{% endif %}
       {% if imgs.size == 0 %}<div style="background: #F5EFE6; border-radius: 18px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #A89678;">Photos en cours de constat</div>{% endif %}
     </div>
-    <!-- BUYBOX DESKTOP : taches 5 a 9 -->
+    <div style="display: flex; flex-direction: column; gap: 22px;">
+      <h1 data-ch-bloc="titre" style="font-family: 'Young Serif', Georgia, serif; font-size: 42px; line-height: 1.08; color: #2B1F14; margin: 0;">{{ product.title | escape }}</h1>
+
+      <div class="ch-chapo" style="font-size: 15px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
+
+      <div data-ch-bloc="prix" style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
+        <span style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+        <span style="font-size: 14px; color: #8A7860;">TTC · livraison offerte</span>
+      </div>
+
+      {%- assign benefs = product.metafields.fiche.benefices.value | newline_to_br | split: '<br />' -%}
+      {%- if benefs.size > 0 -%}
+      <div data-ch-bloc="benefices" style="display: flex; flex-direction: column; gap: 12px;">
+        {%- for b in benefs -%}
+        {%- assign bt = b | strip -%}
+        {%- if bt != blank -%}
+        {%- assign duo = bt | split: ' : ' -%}
+        <div data-ch-benef style="display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.5;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>{%- if duo.size > 1 -%}<strong>{{ duo[0] }}</strong> : {{ bt | remove_first: duo[0] | remove_first: ' : ' }}{%- else -%}{{ bt }}{%- endif -%}</span></div>
+        {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {%- endif -%}
+      <!-- CARTON DESKTOP -->
+      <!-- GARANTIE DESKTOP -->
+      <!-- FORMULES DESKTOP -->
+      <!-- BUMP ET ACHAT DESKTOP -->
+      <!-- LIVRAISON DESKTOP -->
+      <!-- RASSURANCES DESKTOP -->
+      <!-- ACCORDEONS DESKTOP -->
+    </div>
   </div>
 </div>
 </div>
@@ -108,7 +137,37 @@
     {% endfor %}
   </div>
   {% endif %}
-  <!-- BUYBOX MOBILE : taches 5 a 9 -->
+  <div style="padding: 22px 16px 40px 16px; display: flex; flex-direction: column; gap: 20px;">
+    <div role="heading" aria-level="1" data-ch-bloc="titre" style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.08; color: #2B1F14;">{{ product.title | escape }}</div>
+
+    <div class="ch-chapo" style="font-size: 16px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
+
+    <div data-ch-bloc="prix" style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
+      <span style="font-family: 'Young Serif', Georgia, serif; font-size: 36px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+      <span style="font-size: 14px; color: #8A7860;">TTC · livraison offerte</span>
+    </div>
+
+    {%- assign benefs_mob = product.metafields.fiche.benefices.value | newline_to_br | split: '<br />' -%}
+    {%- if benefs_mob.size > 0 -%}
+    <div data-ch-bloc="benefices" style="display: flex; flex-direction: column; gap: 12px;">
+      {%- for b in benefs_mob -%}
+      {%- assign bt = b | strip -%}
+      {%- if bt != blank -%}
+      {%- assign duo = bt | split: ' : ' -%}
+      <div data-ch-benef style="display: flex; align-items: flex-start; gap: 10px; font-size: 15.5px; line-height: 1.5;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>{%- if duo.size > 1 -%}<strong>{{ duo[0] }}</strong> : {{ bt | remove_first: duo[0] | remove_first: ' : ' }}{%- else -%}{{ bt }}{%- endif -%}</span></div>
+      {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- endif -%}
+
+    <!-- CARTON MOBILE -->
+    <!-- GARANTIE MOBILE -->
+    <!-- FORMULES MOBILE -->
+    <!-- BUMP ET ACHAT MOBILE -->
+    <!-- LIVRAISON MOBILE -->
+    <!-- RASSURANCES MOBILE -->
+    <!-- ACCORDEONS MOBILE -->
+  </div>
 </div>
 </div>
 
