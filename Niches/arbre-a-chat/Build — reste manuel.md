@@ -154,3 +154,35 @@ Metafield vide, accordéon absent. Aucune valeur devinée n'entre là.
 **Sections orphelines.** `ch-fiche-bundle`, `ch-fiche-griffoir`, `ch-fiche-mural` et `ch-fiche-piece`
 restent sur le thème mais ne sont plus montées par aucun template. Elles servent de filet de retour
 arrière. À supprimer quand le socle aura tenu quelques jours (Task 12 du plan socle).
+
+## 🍪 Le bump herbe à chat ne se cochait pas : c'était le bandeau cookies (31/08)
+
+Signalé par Raji sur une fiche bundle. La case n'a rien : `pointer-events: auto`, non disabled,
+dans son `<label>`, dans le formulaire. Hit-test au centre de la case, viewport 1280 × 900 :
+
+```
+elementFromPoint(694, 835) -> BUTTON.shopify-pc__banner__btn-accept
+```
+
+Le bandeau de consentement est `position: fixed`, `z-index: 2000000`, ancré en bas et **pleine
+largeur** : 896 px de large sur 204 de haut, il couvrait x 192 à 1088. Sur une fiche produit, ça
+tombe pile sur la colonne d'achat : le bump à y 826 **et le bouton Ajouter au panier à y 881**
+étaient dessous. Le premier clic partait donc dans « Accepter », le bandeau se fermait, et rien
+d'autre ne se passait. Un deuxième clic cochait la case. Vu de l'utilisateur : ça ne marche pas.
+
+**Ce n'était pas propre aux bundles.** N'importe quelle fiche dont la buybox tombe dans la bande du
+bas au chargement était touchée, CTA compris. La mitigation du 30/08 ne remontait que la barre
+d'achat collante en mobile (`[style*="position: sticky"][style*="z-index: 40"]`) : le contenu dans
+le flux n'était pas protégé, et le desktop pas du tout.
+
+**Corrigé dans `sections/ch-header.liquid`** :
+- desktop (≥ 768 px) : le bandeau devient une carte ancrée à gauche, `max-width: min(440px, 100vw - 40px)`. La colonne d'achat est à droite, elle n'est plus jamais recouverte.
+- mobile (< 768 px) : il garde la pleine largeur, et `html.ch-consent-on body` prend un `padding-bottom` égal à sa hauteur, sinon les 200 derniers pixels de page restent pris dessous.
+
+**Vérifié en headless, hit-test puis clic réel** (`Input.dispatchMouseEvent`, pas `.click()`) :
+desktop, bump LIBRE et coché au premier clic ; mobile, bump coché et barre d'achat libre.
+
+> [!warning] `sections/ch-header.liquid` n'est pas commité
+> Le fichier portait déjà, non commité, la refonte du tiroir panier en `<dialog>` et les images
+> responsives d'une autre session. Le correctif cookies est **poussé et vérifié en ligne**, mais il
+> attend dans le même fichier que ce travail-là. À commiter ensemble par la session qui le termine.
