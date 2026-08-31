@@ -23,9 +23,10 @@ SHOP = "https://vzfbgt-k0.myshopify.com"
 
 # Ordre contractuel des blocs de buybox. Obligatoires en majuscules dans ORDRE,
 # optionnels dans PLACE avec leur voisin de gauche et de droite.
-ORDRE = ["titre", "prix", "benefices", "garantie", "bump", "achat", "livraison",
+ORDRE = ["titre", "prix", "benefices", "garantie", "achat", "livraison",
          "rassurances", "accordeons"]
-PLACE = {"carton": ("benefices", "garantie"), "formules": ("garantie", "bump")}
+PLACE = {"carton": ("benefices", "garantie"), "formules": ("garantie", "bump"),
+         "bump": ("garantie", "achat")}
 
 GARANTIES = {
     "arbre": "Trente jours pour qu'il choisisse l'arbre",
