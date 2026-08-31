@@ -85,6 +85,60 @@ def _ordre_mob():
     assert pos == sorted(pos), f"ordre mobile casse : {pos}"
 
 
+SECTIONS = ["à chaque étage son usage", "bois, sisal et finitions",
+            "Où Chateliers gagne", "Questions fréquentes sur cet arbre à chat"]
+
+
+def bandes_de_section(t):
+    """[(fond, padding)] des quatre bandes de section, dans l'ordre du document.
+
+    Une bande de section est un div a fond plein qui contient un titre de section.
+    Ce filtre ecarte la bande du pied de page et les cartes interieures.
+    """
+    out = []
+    for m in re.finditer(r"<div[^>]*background: (#[A-F0-9]{6}); padding: (\d+)px (\d+px);", t):
+        if int(m.group(2)) < 40:          # sous 40 px de haut, c'est une carte, pas une bande
+            continue
+        seg = t[m.end():m.end() + 2600]
+        if any(titre in seg for titre in SECTIONS):
+            out.append((m.group(1), f"{m.group(2)}px {m.group(3)}"))
+    return out
+
+
+@check("h2 de section a 26 px partout")
+def _h2():
+    t = sorted(set(re.findall(r"<h2[^>]*font-size: ([\d.]+)px", S)))
+    assert t == ["26"], f"tailles h2 : {t}"
+
+
+@check("kickers a 11 px et en 600")
+def _kickers():
+    t = sorted(set(re.findall(r"font-size: ([\d.]+)px; font-weight: 600; letter-spacing: 0\.14em", S)))
+    assert t == ["11"], f"tailles kicker : {t}"
+    assert "font-weight: 700; letter-spacing: 0.14em" not in S, "un kicker est reste en 700"
+
+
+@check("bandes desktop : 112 px et alternance sable creme")
+def _bandes_desk():
+    b = bandes_de_section(DESK)
+    assert [x[1] for x in b] == ["112px 120px"] * 4, f"paddings desktop : {b}"
+    assert [x[0] for x in b] == ["#EDE4D3", "#FDFBF7", "#EDE4D3", "#FDFBF7"], f"fonds desktop : {b}"
+
+
+@check("bandes mobile : 72 px et alternance sable creme")
+def _bandes_mob():
+    b = bandes_de_section(MOB)
+    assert [x[1] for x in b] == ["72px 20px"] * 4, f"paddings mobile : {b}"
+    assert [x[0] for x in b] == ["#EDE4D3", "#FDFBF7", "#EDE4D3", "#FDFBF7"], f"fonds mobile : {b}"
+
+
+@check("carte de la FAQ en beige, pas en creme")
+def _carte_faq():
+    for nom, t in (("desktop", DESK), ("mobile", MOB)):
+        i = t.index("Questions fréquentes sur cet arbre à chat")
+        assert "background: #F5EFE6" in t[i:i + 1400], f"carte FAQ {nom} confondue avec son fond"
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:
