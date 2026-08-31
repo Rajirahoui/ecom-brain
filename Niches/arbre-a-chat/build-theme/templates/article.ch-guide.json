@@ -1,0 +1,6 @@
+{
+  "sections": {
+    "main": { "type": "ch-article", "settings": {} }
+  },
+  "order": ["main"]
+}

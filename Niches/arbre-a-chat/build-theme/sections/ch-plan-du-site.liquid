@@ -1,0 +1,104 @@
+{%- comment -%}
+  CHATELIERS — plan de site HTML.
+
+  Livrable DISTINCT du sitemap XML (cerveau 01, Mots_Cles_SEO_GEO § 6, décision
+  du 2026-08-27). Le sitemap XML est un fichier pour les robots, généré par
+  Shopify ; ce plan est une PAGE, faite pour le visiteur d'abord.
+
+  Son usage est tactique : toutes les collections n'entrent pas au méga-menu,
+  celles à faible volume y dilueraient la puissance. On les crée quand même et
+  on leur donne un chemin d'accès ici. Effet : la profondeur de clic baisse et
+  les pages profondes gagnent un second chemin, en plus du maillage de contenu.
+
+  Tout est calculé : rien à maintenir à la main quand le catalogue bouge.
+{%- endcomment -%}
+
+<div class="ch-root">
+<div style="max-width: 1080px; margin: 0 auto; padding: 40px 32px 56px 32px;">
+
+  <div style="font-size: 13px; color: #8A7860; margin-bottom: 14px;">
+    <a href="/" style="color: inherit;">Accueil</a>&nbsp;&nbsp;/&nbsp;&nbsp;<span style="color: #2B1F14;">Plan du site</span>
+  </div>
+  <h1 class="ch-ps-h1" style="font-family: 'Young Serif', Georgia, serif; line-height: 1.08; color: #2B1F14; margin: 0 0 10px 0;">Plan du site : toutes nos pages d'arbres à chat</h1>
+  <p style="font-size: 16px; line-height: 1.65; color: #5C4B3A; max-width: 720px; margin: 0 0 34px 0;">
+    Toutes les pages de la boutique, collections, fiches produit et guides compris. Les collections qui ne figurent pas au menu principal sont accessibles ici.
+  </p>
+
+  <div class="ch-ps-grille">
+
+    {%- comment -%} Collections, et sous chacune ses produits visibles. {%- endcomment -%}
+    {%- for c in collections -%}
+      {%- unless c.handle == 'frontpage' or c.handle == 'all' or c.products_count == 0 -%}
+      <div class="ch-ps-bloc">
+        <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14; margin: 0 0 10px 0;">
+          <a href="{{ c.url }}" style="color: inherit;">{{ c.title }}</a>
+        </h2>
+        <ul class="ch-ps-liste">
+          {%- for p in c.products -%}
+          <li><a href="{{ p.url }}">{{ p.title }}</a> <span style="color: #A89678;">· {{ p.price | money_without_currency }} €</span></li>
+          {%- endfor -%}
+        </ul>
+      </div>
+      {%- endunless -%}
+    {%- endfor -%}
+
+    {%- comment -%} Guides : le blog conseils, article par article. {%- endcomment -%}
+    {%- assign conseils = blogs.conseils -%}
+    {%- if conseils and conseils.articles_count > 0 -%}
+    <div class="ch-ps-bloc">
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14; margin: 0 0 10px 0;">
+        <a href="{{ conseils.url }}" style="color: inherit;">Conseils</a>
+      </h2>
+      <ul class="ch-ps-liste">
+        {%- for a in conseils.articles -%}
+        <li><a href="{{ a.url }}">{{ a.title }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </div>
+    {%- endif -%}
+
+    <div class="ch-ps-bloc">
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14; margin: 0 0 10px 0;">Aide et commande</h2>
+      <ul class="ch-ps-liste">
+        <li><a href="/pages/questions-frequentes">Questions fréquentes</a></li>
+        <li><a href="/pages/livraison">Livraison</a></li>
+        <li><a href="/pages/retours">Retours et rétractation</a></li>
+        <li><a href="/pages/suivi-de-commande">Suivi de commande</a></li>
+        <li><a href="/pages/contact">Contact</a></li>
+        <li><a href="/pages/guide-7-premiers-jours">Les sept premiers jours de votre arbre à chat</a></li>
+      </ul>
+    </div>
+
+    <div class="ch-ps-bloc">
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14; margin: 0 0 10px 0;">La maison</h2>
+      <ul class="ch-ps-liste">
+        <li><a href="/pages/notre-histoire">Notre histoire</a></li>
+        <li><a href="/pages/mentions-legales">Mentions légales</a></li>
+        <li><a href="/pages/cgv">Conditions générales de vente</a></li>
+        <li><a href="/pages/cgu">Conditions d'utilisation</a></li>
+        <li><a href="/pages/confidentialite">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<style>
+.ch-root { color: #2B1F14; background: #F5EFE6; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+.ch-root a { text-decoration: none; color: inherit; }
+.ch-root .ch-ps-h1 { font-size: 40px; }
+.ch-root .ch-ps-grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 44px; }
+.ch-root .ch-ps-bloc { border-top: 1px solid #E2D7C3; padding-top: 16px; }
+.ch-root .ch-ps-liste { list-style: none; margin: 0; padding: 0; font-size: 15.5px; line-height: 1.9; }
+.ch-root .ch-ps-liste a { color: #5C4B3A; }
+.ch-root .ch-ps-liste a:hover { color: #B4532A; }
+@media (max-width: 767px) {
+  .ch-root .ch-ps-h1 { font-size: 28px; }
+  .ch-root .ch-ps-grille { grid-template-columns: 1fr; gap: 22px; }
+}
+</style>
+
+{% schema %}
+{ "name": "CH Plan du site", "settings": [], "presets": [{ "name": "CH Plan du site" }] }
+{% endschema %}

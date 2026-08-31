@@ -1,0 +1,4 @@
+{
+  "sections": { "main": { "type": "ch-blog", "settings": {} } },
+  "order": ["main"]
+}

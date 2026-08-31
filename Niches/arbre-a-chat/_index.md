@@ -2,7 +2,7 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "80 slides CHATELIER produites, 11 fiches ACTIVE avec galerie complète (Massif 12, A1 A2 A3 A4 A5 10 chacun, G4 7, G3 6, M2 6, B1 4, jouet 4) + M1 6 et bundle composition 5 en DRAFT. Bloqués : A6 (variante vendue non tranchée), M3 (aucune photo du hamac seul), G1 G5 P1 (zéro photo, à sourcer). Prochaine : copy étape 5, puis SHIP GATE."
+etape_suivante: "Passe SEO 7a terminée le 31/08 : H1 unique et keywordé sur 36/36 pages, titles et metas, JSON-LD complet, maillage 2 liens minimum, blog conseils ouvert avec le guide Maine Coon migré en 301, plan de site HTML, frontpage et blog vide en noindex, graphie de marque unifiée, audit GEO écrit. Auditeur : 109 échecs -> 10, tous des pages de service ou les 2 gestes manuels dus (title et meta de l'accueil dans Préférences, slide avis de Le Massif à reconfirmer). Prochaine étape : SHIP GATE."
 store_url: "vzfbgt-k0.myshopify.com"
 produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
@@ -41,6 +41,7 @@ tags: [ecom, niche]
 - `assets/chat-m2-parcours5/` — 6 slides le 30/08, en ligne
 - `assets/chat-b1-herbe/` — 4 slides le 30/08, en ligne
 - `assets/chat-cadeau-jouet/` — 4 slides le 30/08, en ligne
+- [[GEO — Audit citabilité]] — checklist § 10 remplie, décisions robots et llms écrites
 - [[SEO — Carte mots-clés]] — contrat mot-clé vers URL, volumes Ubersuggest datés du 30/08
 - `SEO — Plan d'implémentation (2026-08-30)` — les 10 tâches de la passe 7a
 - [[Carrousels — plan des 15 produits]] — spec validée le 30/08 : 4 grammaires, 114 slides, ordre de production

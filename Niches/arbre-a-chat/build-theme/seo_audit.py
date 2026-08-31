@@ -39,7 +39,8 @@ HORS_CIBLE = {"/pages/mentions-legales", "/pages/cgv", "/pages/cgu",
               # Page de marque : elle sert le signal d'entite, pas une requete.
               # Lui coller un mot-cle rendrait le recit faux.
               "/pages/notre-histoire",
-              "/collections/frontpage", "/blogs/actualites"}
+              "/collections/frontpage", "/blogs/actualites",
+              "/pages/plan-du-site"}
 
 # Sous ce nombre de H2, on n'exige aucun mot-cle : reclamer une requete dans
 # l'unique sous-titre d'une page courte, c'est du bourrage, et le cerveau 01

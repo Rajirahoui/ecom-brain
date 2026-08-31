@@ -18,6 +18,24 @@
   assign devise = cart.currency.iso_code | default: 'EUR'
 -%}
 
+{%- comment -%}
+  `/collections/frontpage` est la collection par defaut de Shopify. Elle
+  reprend des produits deja listes ailleurs, n'a pas de description propre et
+  figure au sitemap : c'est un doublon d'index. `noindex, follow` la sort de
+  l'index sans couper la transmission de ses liens.
+{%- endcomment -%}
+{%- if request.page_type == 'collection' and collection.handle == 'frontpage' -%}
+<meta name="robots" content="noindex, follow">
+{%- endif -%}
+
+{%- comment -%}
+  `blogs/actualites` est le blog par defaut de Shopify : vide, sans article et
+  hors navigation. Il n'a rien a faire dans l'index tant qu'il ne publie rien.
+{%- endcomment -%}
+{%- if blog.handle == 'actualites' -%}
+<meta name="robots" content="noindex, follow">
+{%- endif -%}
+
 {%- if request.page_type == 'index' -%}
 <script type="application/ld+json">
 {

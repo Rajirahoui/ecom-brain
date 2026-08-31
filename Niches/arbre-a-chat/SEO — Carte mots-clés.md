@@ -33,7 +33,7 @@ Volumes et SERP : Ubersuggest FR locId 2250, relevés le **2026-08-30**. Occupan
 |---|---|---|---|---|---|---|---|---|---|
 | `arbre a chat` | 90 500 | 30 | 4 enseignes (gifi DA 64, animalis 52, maxizoo 51, monmagasinvert 31) · 0 média · **1 boutique** (arbresauxchats DA 15, en déclin) | générique, tous formats | Transactional | `/` | à réécrire | **3** | `arbre a chat pas cher`, `arbre chat` |
 | `griffoir chat` | 14 800 | 26 | 4 enseignes (maxizoo 51, animalis 52, zooplus 55, wanimo 59) · morinfrance 39 · **1 boutique** (pourtoimonchat DA 22, position 2) | griffoir sisal et carton, toutes formes | Commercial | `/collections/griffoirs` | à réécrire | **2** | `griffoir pour chat`, `grattoir chat` |
-| `arbre a chat maine coon` | 5 400 | **16** | **3 boutiques** (arbresauxchats 15 **pos 1**, cattree 17, petrebels 33) · 2 guides (lemainecoon 10, terranimo 38) · 1 marketplace (amazon) | arbre lourd, charge affichée | Transactional | `/blogs/conseils/arbre-a-chat-maine-coon` | à créer | **1** | `arbre a chat pour maine coon`, `arbre a chat grand chat` |
+| `arbre a chat maine coon` | 5 400 | **16** | **3 boutiques** (arbresauxchats 15 **pos 1**, cattree 17, petrebels 33) · 2 guides (lemainecoon 10, terranimo 38) · 1 marketplace (amazon) | arbre lourd, charge affichée | Transactional | `/blogs/conseils/arbre-a-chat-maine-coon` | **en ligne** | **1** | `arbre a chat pour maine coon`, `arbre a chat grand chat` |
 | `arbre a chat mural` | 4 400 | 21 | **3 boutiques** (arbresauxchats 15 pos 1, arboricat 23, grimpet **DA 4** pos 7) · 1 enseigne (leroymerlin 82) · 1 marketplace (amazon) · pinterest | parcours et étagères murales bois | Transactional | `/collections/arbres-muraux` | à réécrire | **2** | `parcours mural chat`, `etagere murale chat` |
 | `griffoir mural chat` | 720 | 18 | non relevé, à faire à l'ouverture de la fiche | griffoir plat à fixer | Transactional | `/products/griffoir-mural-sisal-forme-souris` | à réécrire | **1** | `griffoir a fixer au mur` |
 | `herbe a chat` | 14 800 | 15 | non relevé | herbe séchée en sachet | **Informational** | `/collections/accessoires` | à réécrire | 3 | `herbe a chat sechee` |
@@ -154,6 +154,25 @@ Le 30/08 la hiérarchie a été posée, mais les H2 étaient restés en voix de 
 2. **L'auditeur a un contrôle `--check motscles`** : il refuse un H1 de page commerciale qui ne porte aucune requête, et signale une page de 3 H2 ou plus dont aucun n'en porte. Sous 3 H2, il n'exige rien : réclamer une requête dans l'unique sous-titre d'une page courte serait du bourrage.
 
 **Le trou qui restait, et qui était le plus cher** : la fiche Le Massif avait pour H1 « Le Massif ». Zéro requête, sur le produit phare. Elle porte désormais « Le Massif, arbre à chat en bois massif ».
+
+## 7 ter. Le panneau CONSEILS, corrigé par la donnée — 2026-08-31
+
+Le blueprint du 24/08 prévoyait **trois** guides. Deux d'entre eux n'ont **aucune demande** :
+
+| Requête prévue au blueprint | Volume relevé le 31/08 | Verdict |
+|---|---|---|
+| `arbre a chat mural ou sur pied` | **0** | pas de page |
+| `fixer arbre a chat au mur` | **0** | pas de page |
+| `comment fixer un arbre a chat` | **0** | pas de page |
+
+La méthode le dit au § 3 : une question devient une **page** si elle a un volume propre **et** une intention distincte ; sinon elle reste une **section** de la page existante. Les deux sujets sont donc traités en H2 dans le guide Maine Coon et en entrées FAQ, pas en pages neuves.
+
+Contrôle croisé, pour vérifier que ce n'était pas une graphie malheureuse : `empêcher chat de griffer canapé` = 0, `comment faire pour que le chat utilise son arbre à chat` = 0, `où placer arbre à chat` = 20, `pourquoi les chats griffent` = 30. **L'informationnel de cette niche n'existe quasiment pas en France.** C'est cohérent avec le canal d'entrée arrêté au BRIEF, Shopping plus SEO et pas Search générique.
+
+> [!check] Décision du 2026-08-31 — un seul guide, celui qui a de la demande
+> `/blogs/conseils/arbre-a-chat-maine-coon` est en ligne, migré depuis `/pages/guide-maine-coon` avec redirection permanente et 13 liens internes repointés. Il porte 5 400 recherches par mois à SD 16, et son top 10 contient deux guides éditoriaux, donc la SERP récompense bien ce format. Les deux autres guides ne seront pas écrits tant qu'aucune donnée ne les justifie.
+>
+> **Piste ouverte, non tranchée** : `arbre a chat design` fait 4 400/mois à SD 26. Ubersuggest le classe Informational, mais **sa SERP dit l'inverse** : cinq boutiques dans le top 10, dont `chadorearbreachat.fr` avec une autorité de **6**. C'est une page transactionnelle, pas un guide, et le blueprint l'avait écarté sur la mauvaise lecture. Ouvrir une collection dessus est une décision de catalogue, elle appartient à Raji.
 
 ## 8. Definition of done de ce document
 
