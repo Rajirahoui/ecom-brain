@@ -35,7 +35,16 @@ EXCLUS = re.compile(r"^%s/(agents\.md|.*\.atom)$" % re.escape(BASE))
 HORS_CIBLE = {"/pages/mentions-legales", "/pages/cgv", "/pages/cgu",
               "/pages/confidentialite", "/pages/informations-legales",
               "/pages/contact", "/pages/suivi-de-commande",
+              "/pages/livraison", "/pages/retours",
+              # Page de marque : elle sert le signal d'entite, pas une requete.
+              # Lui coller un mot-cle rendrait le recit faux.
+              "/pages/notre-histoire",
               "/collections/frontpage", "/blogs/actualites"}
+
+# Sous ce nombre de H2, on n'exige aucun mot-cle : reclamer une requete dans
+# l'unique sous-titre d'une page courte, c'est du bourrage, et le cerveau 01
+# l'interdit explicitement (anti-pattern 1).
+H2_MINIMUM_POUR_EXIGER = 3
 
 
 def get(url):
@@ -95,6 +104,10 @@ def parse(url):
         "meta": dec(desc),
         "canonical": canon.group(1) if canon else None,
         "h1": len(re.findall(r"<h1[ >]", flat)),
+        "h1_texte": (lambda m: html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else "")(
+            re.search(r"<h1[^>]*>(.*?)</h1>", main, re.S)),
+        "h2_textes": [html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+                      for t in re.findall(r"<h2[^>]*>(.*?)</h2>", main, re.S)],
         "h2_main": len(re.findall(r"<h2[ >]", main)),
         "h3_main": len(re.findall(r"<h3[ >]", main)),
         "ld_blocs": len(lds),
@@ -113,6 +126,39 @@ def parse(url):
 
 
 # --------------------------------------------------------------------------- checks
+
+# Requetes de `SEO — Carte mots-cles.md`, graphie sans accents, minuscules.
+# Un Hn de page commerciale doit en porter au moins une : sans ca, il occupe
+# la zone la plus lourde de la page (§ 5 bis) avec du vocabulaire de marque
+# que personne ne tape.
+REQUETES = ["arbre a chat", "arbres a chat", "griffoir", "herbe a chat",
+            "maine coon", "poteau", "sisal", "parcours mural", "hamac",
+            "piece detachee", "pieces detachees"]
+
+
+def sans_accents(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t.lower())
+                   if unicodedata.category(c) != "Mn")
+
+
+def porte_une_requete(texte):
+    n = sans_accents(texte)
+    return any(r in n for r in REQUETES)
+
+
+def check_hn_motscles(pages, fails):
+    """Le H1 et au moins un H2 doivent porter une requete, hors pages de service."""
+    for p in pages:
+        chemin = p["url"].replace(BASE, "") or "/"
+        if chemin in HORS_CIBLE:
+            continue
+        if p["h1_texte"] and not porte_une_requete(p["h1_texte"]):
+            fails.append(f"MOTCLE {chemin} : le H1 ne porte aucune requete -> {p['h1_texte'][:60]!r}")
+        h2 = [t for t in p["h2_textes"] if porte_une_requete(t)]
+        if len(p["h2_textes"]) >= H2_MINIMUM_POUR_EXIGER and not h2:
+            fails.append(f"MOTCLE {chemin} : aucun des {len(p['h2_textes'])} H2 ne porte de requete")
+
 
 def check_h1(pages, fails):
     for p in pages:
@@ -234,14 +280,16 @@ def check_profondeur(pages, fails):
             fails.append(f"PROF  {u} : non atteinte en {PROFONDEUR_MAX} clics depuis l'accueil")
 
 
-CHECKS = {"h1": check_h1, "meta": check_meta, "schema": check_schema,
-          "schema-prix": check_schema_prix, "profondeur": check_profondeur}
+CHECKS = {"h1": check_h1, "motscles": check_hn_motscles, "meta": check_meta,
+          "schema": check_schema, "schema-prix": check_schema_prix,
+          "profondeur": check_profondeur}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", required=True,
-                    choices=["h1", "meta", "schema", "schema-prix", "maillage", "profondeur", "all"])
+                    choices=["h1", "motscles", "meta", "schema", "schema-prix",
+                             "maillage", "profondeur", "all"])
     ap.add_argument("--inbound", action="store_true")
     ap.add_argument("--url")
     ap.add_argument("--baseline")

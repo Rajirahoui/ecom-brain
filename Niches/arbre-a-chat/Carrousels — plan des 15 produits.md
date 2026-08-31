@@ -401,3 +401,41 @@ plus une seule photo fournisseur brute ni un seul texte anglais incrusté sur un
 > ajoutés** : les deux photos sources de l'infographie « où il se pose », l'objet suspendu au crochet et
 > l'objet posé au sol. Elles sont **remises en place**, en positions 3 et 4, avec un texte alternatif.
 > La galerie de G4 compte donc **7 médias**. Rien à surveiller de ce côté.
+
+
+## 15. Passe du 31/08 : le reste du catalogue
+
+Raji a levé l'arbitrage du § 14 et demandé **toutes** les images restantes, avec une direction
+nouvelle : **le salon doit être vivant et habité**, pas un studio. Traduction appliquée à chaque série :
+plaid froissé, pile de livres au sol, tasse posée, journal ouvert, chaussures près de la plinthe, et
+**un homme présent mais jamais son visage** (coupé aux épaules, ou seulement mains et avant-bras).
+
+| SKU | Slides | Ce qui a été tranché |
+|---|---|---|
+| CHAT-A2-170 | 10 | beige, verrou pris sur les 2 médias de la fiche. « 170 cm annoncés » reprend le mot de la fiche |
+| CHAT-A3-SOLPLAFOND | 10 | **le tronc reste vert**, c'est la couleur réelle. Watermark PAWZ Road effacé |
+| CHAT-A4-COMPACT | 10 | **gris**, pas beige : la fiche montre le gris, la galerie fournisseur a les deux |
+| CHAT-A5-DUO | 10 | **gris**. Aucun compte de niches gravé : la fiche dit « double niche », la galerie n'en montre qu'une |
+| CHAT-G3-FEUILLE | 4 + 2 de Raji | feuilles **vertes**, les deux usages réels, aucune cote publiée donc pas de slide cotes |
+| CHAT-M1-PARCOURS3 | 6 | débloqué : sa fiche nomme ses 4 éléments, `refs/chat-m1-parcours3/` les montre |
+| CHAT-BUNDLE-COMPO | 5 | 1 visuel neuf des deux motifs au mur + 4 slides de ses composants |
+
+**80 slides produites sur les deux passes.** Onze fiches ACTIVE portent une galerie CHATELIER complète.
+
+### Ce qui reste bloqué, et sur quoi exactement
+
+| SKU | Ce qui manque |
+|---|---|
+| CHAT-A6-NID | **la variante vendue**. La fiche montre la verte, qui porte « shovel shit to the old » imprimé dans la matière. La camel est propre et cotée (60 et 90 cm, 37 × 37 et 37 × 57) mais la fiche n'a **aucune option de coloris** : rien ne garantit laquelle part. Trancher la variante avec le fournisseur, et la galerie se fait en une heure |
+| CHAT-M3-HAMAC | **une photo du hamac seul**. Six plans de gamme, deux systèmes différents, aucune vue isolée |
+| CHAT-BUNDLE-MUR | dépend de M3 |
+| CHAT-G1-POTEAU42 · CHAT-G5-PLANCHE2 | retirés au prix barré, à re-sourcer. Zéro photo |
+| CHAT-P1-POTEAU | la pièce de rechange white-label n'existe pas encore. Zéro photo, zéro cote |
+| CHAT-BUNDLE-SALON · CHAT-BUNDLE-DURA | contiennent G1 et P1. Leurs 2 médias restent des slides du Massif |
+
+### Correction : les médias en plus sont de Raji
+
+Sur G4 comme sur G3, des images sont apparues sans texte alternatif après ma mise en ligne. La première
+fois elles ont été prises pour une resynchronisation d'app **et supprimées à tort**. Ce sont des ajouts
+de Raji. Elles sont remises sur G4, et sur G3 elles ont simplement reçu un texte alternatif. **Règle :
+un média inattendu sur une fiche se documente, il ne se supprime pas.**

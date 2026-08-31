@@ -7,6 +7,7 @@
 {% assign herbe = all_products['herbe-a-chat-sechee'] %}
 {% assign herbe_v = herbe.selected_or_first_available_variant %}
 {% assign massif = all_products['le-massif'] %}
+{%- assign ch_h1 = product.metafields.custom.h1 | default: product.title -%}
 <div class="ch-root">
 
 <div style="background: #FDFBF7;">
@@ -36,7 +37,7 @@
     <div style="display: flex; flex-direction: column; gap: 20px;">
       <div style="display: flex; flex-direction: column; gap: 10px;">
         <div style="background: #EDE4D3; color: #5C4B3A; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; padding: 5px 11px; border-radius: 999px; align-self: flex-start;">PIÈCE D'USURE</div>
-        <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 36px; line-height: 1.06; color: #2B1F14; margin: 0;">{{ product.title | escape }}</h1>
+        <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 36px; line-height: 1.06; color: #2B1F14; margin: 0;">{{ ch_h1 | escape }}</h1>
         <div style="font-size: 16.5px; line-height: 1.6; color: #3F3123;">{{ desc_intro }}</div>
       </div>
 
@@ -69,6 +70,14 @@
             <span style="font-size: 12.5px; color: #8A7860;">Pour ramener le chat sur la pièce neuve</span>
           </div>
           <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div>
+      </div>
+
+      <div style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+          <div style="font-size: 15px; font-weight: 700; line-height: 1.35;">Pas la bonne pièce ? On la reprend, port compris.</div>
+          <div style="font-size: 13.5px; line-height: 1.55; color: #5C4B3A;">Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*</div>
         </div>
       </div>
 

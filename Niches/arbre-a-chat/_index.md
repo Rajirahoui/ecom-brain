@@ -2,7 +2,7 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "Passe SEO 7a : 4 lots sur 6 faits le 30/08 (H1 unique sur 27/27 pages, titles et metas sur 32 ressources, JSON-LD Product/Offer/Breadcrumb/Organization/ItemList, maillage 2 liens minimum par fiche, menu dédoublonné). Restent : le blog conseils et les 2 guides manquants, le plan de site HTML, /collections/frontpage, la passe GEO. Deux gestes manuels dus : title et meta de l'accueil (Préférences), et la slide avis fabriquée de la fiche Le Massif."
+etape_suivante: "80 slides CHATELIER produites, 11 fiches ACTIVE avec galerie complète (Massif 12, A1 A2 A3 A4 A5 10 chacun, G4 7, G3 6, M2 6, B1 4, jouet 4) + M1 6 et bundle composition 5 en DRAFT. Bloqués : A6 (variante vendue non tranchée), M3 (aucune photo du hamac seul), G1 G5 P1 (zéro photo, à sourcer). Prochaine : copy étape 5, puis SHIP GATE."
 store_url: "vzfbgt-k0.myshopify.com"
 produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""

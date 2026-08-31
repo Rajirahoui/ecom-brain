@@ -65,6 +65,21 @@ for suffix, sec in [("ch-griffoir", "ch-fiche-griffoir"), ("ch-mural", "ch-fiche
                       "body": {"type": "TEXT", "value": tpl}})
 run("templates x3", UPSERT, {"themeId": THEME, "files": templates}, "themeFilesUpsert")
 
+
+# ---------- Garde-fou descriptions (regle Raji du 2026-08-31) ----------
+# Deux blocs sont bannis de toute description produit, definitivement :
+#   « Ce qu'il a »                      titre creux, la liste se lit seule
+#   « Ce que nous ne savons pas encore » aveu d'ignorance juste avant l'achat
+# Ils ne se reecrivent pas : ils se suppriment a la source.
+BLOCS_INTERDITS = ("Ce que nous ne savons pas encore", "Ce qu'il a")
+
+
+def verifie_description(html, ou=""):
+    for bloc in BLOCS_INTERDITS:
+        if bloc.lower() in html.lower():
+            raise SystemExit(f"REFUS : bloc interdit « {bloc} » dans la description {ou}")
+    return html
+
 # ---------- 3. Ménage produits existants ----------
 PUPDATE = """mutation($input: ProductUpdateInput!) {
   productUpdate(product: $input) { product { id } userErrors { field message } }
@@ -75,10 +90,9 @@ desc_parcours5 = ("<p>Un meuble mural en pin massif : votre chat gagne de la hau
   "<li>Un poteau à gratter habillé de sisal</li>\n<li>Une échelle en bois et les étagères du parcours</li>\n"
   "<li>Un seul colis, monté par vos soins</li>\n</ul>"
   "<h3>D'où il part</h3><p>Cet ensemble est expédié depuis la France. Nous n'annoncerons un délai chiffré qu'une fois une commande réellement reçue et chronométrée.</p>"
-  "<h3>Ce que nous ne savons pas encore</h3><p>Les cotes et la charge supportée par élément ne sont pas publiées par le fabricant. "
-  "Nous ne les inventerons pas : elles apparaîtront ici une fois mesurées. En attendant, posez le parcours pour un chat, et sur un mur sain.</p>")
+  )
 
-run("desc parcours 5 él. (visserie retirée)", PUPDATE, {"input": {"id": P["parcours5"], "descriptionHtml": desc_parcours5}}, "productUpdate")
+run("desc parcours 5 él. (visserie retirée)", PUPDATE, {"input": {"id": P["parcours5"], "descriptionHtml": verifie_description(desc_parcours5, "parcours5")}}, "productUpdate")
 run("titre doublon nettoyé", PUPDATE, {"input": {"id": P["doublon"], "title": "Parcours mural bois, 3 éléments"}}, "productUpdate")
 run("herbe vendor+template", PUPDATE, {"input": {"id": P["herbe"], "vendor": "CHATELIERS", "templateSuffix": "ch-produit"}}, "productUpdate")
 run("jouet vendor+template", PUPDATE, {"input": {"id": P["jouet"], "vendor": "CHATELIERS", "templateSuffix": "ch-produit"}}, "productUpdate")
@@ -126,7 +140,7 @@ d = run("poteau de rechange (3 formules)", PSET, {"input": {
         "deux vis, cinq minutes, et l'arbre repart pour un tour.</p>"
         "<h3>Pourquoi cette pièce existe</h3><p>Un arbre qu'on jette quand le sisal est mangé est un meuble jetable. "
         "Les pièces d'usure vendues à l'unité, c'est la différence entre un achat et un abonnement déguisé.</p>"
-        "<h3>Ce que nous ne savons pas encore</h3><p>Le diamètre et la hauteur exacts seront constatés sur pièce avant toute annonce chiffrée.</p>"),
+        ),
     "vendor": "CHATELIERS", "productType": "Pièce de rechange", "status": "DRAFT",
     "templateSuffix": "ch-piece",
     "productOptions": [{"name": "Formule", "values": [{"name": "À l'unité"}, {"name": "Lot de 2"}, {"name": "Lot de 4"}]}],

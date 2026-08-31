@@ -11,6 +11,7 @@
   {% assign bundle = all_products['composition-feuille-souris'] %}
   {% assign bundle_v = bundle.selected_or_first_available_variant %}
 {% endif %}
+{%- assign ch_h1 = product.metafields.custom.h1 | default: product.title -%}
 <div class="ch-root">
 
 <div class="ch-desk">
@@ -39,7 +40,7 @@
 
     <!-- Buybox -->
     <div style="display: flex; flex-direction: column; gap: 22px;">
-      <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 42px; line-height: 1.08; color: #2B1F14; margin: 0;">{{ product.title | escape }}</h1>
+      <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 42px; line-height: 1.08; color: #2B1F14; margin: 0;">{{ ch_h1 | escape }}</h1>
 
       <div style="font-size: 15px; line-height: 1.65; color: #5C4B3A;">{{ desc_intro }}</div>
 
@@ -147,7 +148,7 @@
       <!-- Accordéons -->
       <div style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-size: 15px; font-weight: 700;">Ce qu'il a, en détail</span>
+          <span style="font-size: 15px; font-weight: 700;">Les caractéristiques, en détail</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"></path></svg>
         </div></summary><div class="ch-bdl-liste" style="padding-top: 10px;">{{ desc_reste }}</div></details>
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center;">
@@ -166,24 +167,6 @@
     </div>
   </div>
 </div>
-
-{% if imgs.size > 0 %}
-<!-- La bonne hauteur -->
-<div style="background: #FDFBF7; padding: 80px 32px;">
-  <div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center;">
-    <div style="position: relative; background: #F5EFE6; border-radius: 18px; padding: 44px 48px;">
-      <img src="{{ imgs[0] | image_url: width: 800 }}" alt="{{ product.title | escape }} au mur, repères de pose" style="width: 100%; height: 360px; object-fit: contain; display: block;">
-      <div style="position: absolute; left: 18px; top: 40%; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">SES PATTES TENDUES</div>
-      <div style="position: absolute; right: 24px; bottom: 26px; background: #2B1F14; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">LA ZONE QU'IL GRIFFE DÉJÀ</div>
-    </div>
-    <div style="display: flex; flex-direction: column; gap: 14px;">
-      <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #B4532A;">LA POSE, EN CLAIR</div>
-      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 32px; line-height: 1.12; color: #2B1F14; margin: 0;">La bonne hauteur, c'est la sienne</h2>
-      <div style="font-size: 15.5px; line-height: 1.7; color: #5C4B3A;">Observez-le griffer debout : ses pattes avant tendues donnent la hauteur exacte. Posez le haut du griffoir là, sur la zone qu'il attaque déjà, et il devient l'évidence plutôt qu'une nouveauté à imposer.</div>
-    </div>
-  </div>
-</div>
-{% endif %}
 
 </div>
 
@@ -210,7 +193,7 @@
   {% endif %}
 
   <div style="padding: 22px 16px 40px 16px; display: flex; flex-direction: column; gap: 20px;">
-    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.08; color: #2B1F14;" role="heading" aria-level="1">{{ product.title | escape }}</div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.08; color: #2B1F14;" role="heading" aria-level="1">{{ ch_h1 | escape }}</div>
 
     <div style="font-size: 16px; line-height: 1.6; color: #3F3123;">{{ desc_intro }}</div>
 
@@ -308,7 +291,7 @@
     <!-- FAQ -->
     <div style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3; margin-top: 6px;">
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 15px; font-weight: 700;">Ce qu'il a, en détail</span>
+        <span style="font-size: 15px; font-weight: 700;">Les caractéristiques, en détail</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"></path></svg>
       </div></summary><div class="ch-bdl-liste" style="padding-top: 10px;">{{ desc_reste }}</div></details>
 
@@ -318,6 +301,7 @@
   </div>
 </div>
 </div>
+
 </div>
 
 <style>

@@ -70,10 +70,10 @@
 
 {%- if coll -%}
 <div class="ch-root">
-<div style="max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px 32px;">
-  <div style="border-top: 1px solid #E2D7C3; padding-top: 26px; display: flex; flex-direction: column; gap: 16px;">
+<div style="max-width: 1180px; margin: 0 auto; padding: 34px 32px 48px 32px;">
+  <div style="display: flex; flex-direction: column; gap: 16px;">
 
-    <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; color: #2B1F14; margin: 0;">Continuer la visite</h2>
+    <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; color: #2B1F14; margin: 0;">Continuer la visite dans {{ coll.title | downcase }}</h2>
 
     <div class="ch-maillage-grille">
 
@@ -95,7 +95,7 @@
       <a href="{{ guide_url }}" class="ch-maillage-carte">
         <span style="font-size: 12px; letter-spacing: 0.1em; font-weight: 700; color: #B4532A;">LE GUIDE</span>
         <span style="font-size: 17px; font-weight: 700; color: #2B1F14;">{{ guide_titre }}</span>
-        <span style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">Ce qu'il faut regarder avant de choisir, et ce que nous ne savons pas encore.</span>
+        <span style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">Les chiffres qui comptent, et comment les lire avant de choisir.</span>
       </a>
       {%- endif -%}
 

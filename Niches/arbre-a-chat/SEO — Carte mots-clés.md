@@ -126,6 +126,35 @@ Rappel de la hiérarchie des zones, par poids décroissant : **balise title** (c
 
 **Le title de l'accueil se pose dans Boutique en ligne, Préférences**, pas sur une collection. Il vaut `Chateliers` aujourd'hui, soit 10 caractères, et ne contient pas le mot-clé qui porte 90 500 recherches.
 
+## 7 bis. Ce que portent les Hn — passe du 2026-08-31
+
+Le 30/08 la hiérarchie a été posée, mais les H2 étaient restés en voix de marque : « Les trois questions qu'on nous pose », « Un meuble pour le chat », « Continuer la visite ». Aucun ne portait de requête. 41 titres réécrits, volumes Ubersuggest FR locId 2250 relevés le 2026-08-31.
+
+**La règle tenue, et elle limite la passe** : aucune densité imposée, le mot-clé s'adapte à la phrase et jamais l'inverse. Un titre qui ne peut pas accueillir une requête sans devenir faux reste tel quel. La page « Notre histoire » garde son H1 de récit, les pages de service gardent le leur.
+
+| Requête placée | Volume | SD | Où |
+|---|---|---|---|
+| `arbre a chat en bois` | 6 600 | 25 | H2 accueil, H1 collection arbres |
+| `griffoir chat canapé` | 590 | 22 | H2 accueil, H2 socle griffoirs |
+| `arbre a chat solide` | 590 | 26 | H2 fiche Le Massif |
+| `arbre a chat meuble` | 480 | 21 | H2 socle arbres |
+| `arbre a chat gros chat` | 390 | 18 | H2 guide Maine Coon |
+| `arbre a chat bois massif` | 390 | 15 | **H1 fiche Le Massif** |
+| `arbre a chat mural` | 4 400 | 21 | H2 accueil, H2 socle muraux |
+| `griffoir mural chat` | 720 | 18 | H2 socle, H1 des 2 griffoirs muraux |
+| `poteau pour arbre a chat` | 880 | 36 | H1 poteau de rechange |
+| `hamac pour arbre a chat` | 590 | 18 | H1 hamac mural |
+| `piece détachée arbre a chat` | 110 | 16 | H1 collection pièces |
+| `arbre a chat en hauteur` | 170 | 19 | H2 fiche et socle arbres |
+| `griffoir chat vertical` | 110 | 10 | H1 griffoir vertical |
+
+**Deux mécaniques posées, pour que ça tienne dans le temps :**
+
+1. **Les H1 de fiche et de collection viennent d'un metafield `custom.h1`**, avec repli sur le titre. On ne renomme pas le catalogue, qui sert aussi de libellé de carte et de titre de flux Merchant. 13 fiches et 5 collections en portent un.
+2. **L'auditeur a un contrôle `--check motscles`** : il refuse un H1 de page commerciale qui ne porte aucune requête, et signale une page de 3 H2 ou plus dont aucun n'en porte. Sous 3 H2, il n'exige rien : réclamer une requête dans l'unique sous-titre d'une page courte serait du bourrage.
+
+**Le trou qui restait, et qui était le plus cher** : la fiche Le Massif avait pour H1 « Le Massif ». Zéro requête, sur le produit phare. Elle porte désormais « Le Massif, arbre à chat en bois massif ».
+
 ## 8. Definition of done de ce document
 
 - [x] Les seeds viennent du BRIEF § 6 et de la carte concurrents, pas d'une génération d'outil.

@@ -334,15 +334,17 @@ section = f'''{{% comment %}} CHATELIERS header : bandeau, nav, méga panneau, d
 .ch-hd--overlay .ch-hd-bar .ch-hd-logo {{ color: #FDFBF7; }}
 @media (max-width: 767px) {{
   .ch-hd-bar {{ padding: 10px 14px; }}
-  .ch-hd-inner {{ display: grid; grid-template-columns: 1fr auto 1fr; }}
-  .ch-hd-logo {{ justify-self: center; }}
-  .ch-hd-burger {{ justify-self: start; }}
-  .ch-hd-icons {{ justify-self: end; }}
+  .ch-hd-inner {{ display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 10px; align-items: center; padding: 0; }}
+  .ch-hd-logo {{ justify-self: center; font-size: 20px !important; letter-spacing: 0.08em !important; white-space: nowrap; }}
+  .ch-hd-burger {{ justify-self: start; display: flex; }}
+  .ch-hd-icons {{ justify-self: end; gap: 16px; flex-shrink: 0; }}
   .ch-hd-nav {{ display: none; }}
-  .ch-hd-burger {{ display: flex; }}
   .ch-hd-account {{ display: none; }}
-  .ch-hd-logo {{ font-size: 22px; }}
   .ch-mega {{ display: none !important; }}
+}}
+@media (max-width: 359px) {{
+  .ch-hd-logo {{ font-size: 17px !important; letter-spacing: 0.05em !important; }}
+  .ch-hd-icons {{ gap: 13px; }}
 }}
 @media (min-width: 768px) {{ .ch-drawer {{ display: none !important; }} }}
 {DRAWER_CSS}
