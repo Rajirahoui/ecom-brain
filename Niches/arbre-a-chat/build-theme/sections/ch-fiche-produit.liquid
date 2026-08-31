@@ -154,7 +154,7 @@
       <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
         <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
         {%- for v in product.variants -%}
-        <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+        <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" data-ch-dispo="{{ v.available }}" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
           <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: {% if forloop.first %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
           <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 14.5px; font-weight: 700;">{{ v.title | escape }}</div></div>
           <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
@@ -164,7 +164,7 @@
       {%- elsif formules != blank and formules.size > 0 -%}
       <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
         <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
-        <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+        <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" data-ch-dispo="{{ variant.available }}" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
           <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 6px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
           <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 14.5px; font-weight: 700;">{{ seul_label }}</div></div>
           <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ variant.price | money_without_currency }} €</span>
@@ -174,7 +174,7 @@
         {%- if fv and fv.available -%}
         {%- assign est_reco = false -%}{%- if reco and reco.handle == f.handle -%}{%- assign est_reco = true -%}{%- endif -%}
         {%- assign soustitre = f.description | split: '</p>' | first | strip_html | truncate: 92 -%}
-        <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}17px 16px{% else %}13px 16px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
+        <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" data-ch-dispo="{{ fv.available }}" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}17px 16px{% else %}13px 16px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
           {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
           <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
           <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
@@ -348,7 +348,7 @@
     <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
       <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
       {%- for v in product.variants -%}
-      <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
+      <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" data-ch-dispo="{{ v.available }}" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
         <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: {% if forloop.first %}7px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
         <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 15.5px; font-weight: 700;">{{ v.title | escape }}</div></div>
         <span style="font-size: 16.5px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
@@ -358,7 +358,7 @@
     {%- elsif formules_mob != blank and formules_mob.size > 0 -%}
     <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
       <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
-      <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
+      <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" data-ch-dispo="{{ variant.available }}" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
         <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 7px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
         <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 15.5px; font-weight: 700;">{{ seul_label }}</div></div>
         <span style="font-size: 16.5px; font-weight: 700; white-space: nowrap;">{{ variant.price | money_without_currency }} €</span>
@@ -368,7 +368,7 @@
       {%- if fv and fv.available -%}
       {%- assign est_reco = false -%}{%- if reco_mob and reco_mob.handle == f.handle -%}{%- assign est_reco = true -%}{%- endif -%}
       {%- assign soustitre = f.description | split: '</p>' | first | strip_html | truncate: 92 -%}
-      <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}20px 14px 15px 14px{% else %}15px 14px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
+      <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" data-ch-dispo="{{ fv.available }}" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}20px 14px 15px 14px{% else %}15px 14px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
         {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 14px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
         <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
         <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
@@ -498,7 +498,7 @@ summary::-webkit-details-marker{display:none}
   });
 
   var rows = document.querySelectorAll('[data-ch-var]');
-  function select(v, p){
+  function select(v, p, dispo){
     rows.forEach(function(o){
       var dot = o.querySelector('.ch-dot');
       var on = o.getAttribute('data-ch-var') === v;
@@ -508,16 +508,32 @@ summary::-webkit-details-marker{display:none}
     });
     document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = v; });
     document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = p; });
+    document.querySelectorAll('.ch-add-form button[type="submit"]').forEach(function(btn){
+      // On ne memorise que le libelle d'un bouton actif : un bouton rendu deja
+      // indisponible porte le texte d'indisponibilite, le garder en cache le
+      // ferait reapparaitre sur un bouton reactive.
+      if (btn.dataset.chHtml === undefined && !btn.disabled) btn.dataset.chHtml = btn.innerHTML;
+      if (dispo === 'false') {
+        btn.disabled = true;
+        btn.textContent = 'Indisponible pour le moment';
+      } else {
+        btn.disabled = false;
+        btn.innerHTML = btn.dataset.chHtml !== undefined
+          ? btn.dataset.chHtml
+          : 'Ajouter au panier &middot; <span class="ch-cta-prix"></span>';
+        document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = p; });
+      }
+    });
   }
   rows.forEach(function(r){
-    r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix')); });
+    r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix'), r.getAttribute('data-ch-dispo')); });
   });
 
   document.querySelectorAll('.ch-add-form').forEach(function(form){
-    var bump = form.querySelector('.ch-bump');
-    if (!bump) return;
     form.addEventListener('submit', function(e){
-      if (!bump.checked) return;
+      var bump = form.querySelector('.ch-bump');
+      if (!bump || !bump.checked) bump = document.querySelector('.ch-bump:checked');
+      if (!bump || !bump.checked) return;
       e.preventDefault();
       var items = [{ id: parseInt(form.querySelector('.ch-var-input').value, 10), quantity: 1 },
                    { id: parseInt(bump.getAttribute('data-variant'), 10), quantity: 1 }];
