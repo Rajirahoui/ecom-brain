@@ -2,7 +2,7 @@
 type: checklist
 title: Build : reste manuel (store vzfbgt-k0)
 niche: arbre-a-chat
-updated: 2026-08-30
+updated: 2026-08-31
 tags: [ecom, build, shopify, manuel, arbre-a-chat]
 ---
 
@@ -13,7 +13,22 @@ tags: [ecom, build, shopify, manuel, arbre-a-chat]
 
 ## 🔴 Urgent, avant toute autre chose
 
+- [ ] **Trancher les 2 bundles** : `bundle-salon` et `bundle-durabilite` sont en DRAFT, leurs URL
+  renvoient 404 et leur prix est incohérent (Salon à 299 € coûte plus cher que ses composants
+  achetés séparément, 293,90 €). Le sélecteur « VOTRE FORMULE » de la fiche Massif est **masqué**
+  tant qu'aucune formule alternative n'est achetable. Il revient seul, avec les vrais prix, dès
+  qu'un bundle passe en ligne avec un prix qui tient. Rien à faire dans le thème.
+
 - [ ] **Réactiver le mot de passe du storefront** : Admin → Boutique en ligne → Préférences → protection par mot de passe. Il était actif à la connexion, il est retombé à `false` pendant la session (aucune mutation API n'existe pour le rétablir). Les produits sont en DRAFT donc rien n'est achetable, mais le thème et les pages sont visibles publiquement tant que ce n'est pas recoché.
+
+## 🟢 Ce qui se pilote maintenant depuis l'admin, sans toucher au thème
+
+- **La vitrine de l'accueil** (« À découvrir », 4 cartes) lit la collection **Page d'accueil**
+  (`frontpage`), triée par prix décroissant, 4 fiches maximum. Ajouter ou retirer un produit de
+  cette collection change l'accueil, desktop et mobile. Contenu posé le 31/08 : Le Massif,
+  l'arbre 184 cm, le parcours mural en pin massif, la composition feuille + souris. Un par famille.
+- **Les panneaux du méga-menu** lisent leur collection. Sous 5 produits visibles ils passent en
+  cartes photo, au-delà ils repassent en liste. Rien à régler, le seuil se lit du catalogue.
 
 ## 🟠 Gestes admin (l'API ne les couvre pas)
 
