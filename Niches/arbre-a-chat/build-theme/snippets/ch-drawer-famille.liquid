@@ -1,0 +1,38 @@
+{% comment %}
+  CHATELIERS — une famille du tiroir mobile, dépliable.
+  Produits et prix viennent du catalogue. Le bloc « Compléter » est replié
+  avec la famille : il n'apparaît que quand on ouvre.
+  Paramètres : handle_col, titre, mot
+{% endcomment %}
+{%- assign ch_col = collections[handle_col] -%}
+{%- assign ch_n = ch_col.products.size -%}
+{%- assign ch_liste = ch_col.products | sort: 'price' | reverse -%}
+{%- assign ch_pieces = collections['pieces-de-rechange'] -%}
+<div class="ch-dw-fam">
+  <button type="button" class="ch-dw-tete" aria-expanded="false" style="width: 100%; display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0; background: none; border: 0; border-bottom: 1px solid #E2D7C3; font: inherit; color: inherit; cursor: pointer; text-align: left;">
+    <span style="font-size: 18px; font-weight: 700;">{{ titre }}</span>
+    <svg class="ch-dw-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+  </button>
+  <div class="ch-dw-corps" hidden style="background: #F5EFE6; border-bottom: 1px solid #E2D7C3; padding: 6px 14px;">
+    {%- for product in ch_liste -%}
+    <a href="{{ product.url }}" style="color: inherit; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 13px 0; border-bottom: 1px solid #E7DDCB;">
+      <span style="font-size: 15px; font-weight: 600; line-height: 1.3;">{{ product.title | escape }}</span>
+      <span style="font-size: 13px; color: #8A7860; white-space: nowrap;">{{ product.price | money_without_currency }} €</span>
+    </a>
+    {%- endfor -%}
+    <a href="{{ ch_col.url }}" style="display: flex; align-items: center; gap: 7px; padding: 14px 0; font-size: 15px; font-weight: 600; color: #B4532A;">Voir les {{ ch_n }} {{ mot }} →</a>
+    <div style="border-top: 1px solid #D9CBB2; padding-top: 12px;">
+      <div style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; padding-bottom: 4px;">COMPLÉTER</div>
+      {%- for product in collections['accessoires'].products limit: 3 -%}
+      <a href="{{ product.url }}" style="color: inherit; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 11px 0; border-bottom: 1px solid #E7DDCB;">
+        <span style="font-size: 14.5px; font-weight: 600;">{{ product.title | escape }}</span>
+        <span style="font-size: 13px; color: #8A7860; white-space: nowrap;">{{ product.price | money_without_currency }} €</span>
+      </a>
+      {%- endfor -%}
+      <a href="{{ ch_pieces.url }}" style="color: inherit; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 11px 0 14px 0;">
+        <span style="font-size: 14.5px; font-weight: 600;">Pièces de rechange</span>
+        <span style="font-size: 13px; color: #A89678; font-style: italic; white-space: nowrap;">{% if ch_pieces.products.size > 0 %}{{ ch_pieces.products.size }} réf.{% else %}en sourcing{% endif %}</span>
+      </a>
+    </div>
+  </div>
+</div>

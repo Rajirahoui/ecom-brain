@@ -8,6 +8,7 @@
 {%- assign ch_reco = all_products[handle_reco] -%}
 {%- assign ch_n = ch_col.products.size -%}
 {%- assign ch_moitie = ch_n | plus: 1 | divided_by: 2 -%}
+{%- assign ch_liste = ch_col.products | sort: 'price' | reverse -%}
 {%- assign ch_pieces = collections['pieces-de-rechange'] -%}
 <div class="ch-mega" data-mega="{{ cle }}">
   <div style="background: #FDFBF7; border-top: 1px solid #E2D7C3; border-bottom: 1px solid #E2D7C3; box-shadow: 0 24px 40px -24px rgba(43,31,20,0.35); padding: 40px 0 26px 0;"><div style="max-width: 1280px; margin: 0 auto; padding: 0 32px;">
@@ -15,7 +16,7 @@
 
       <div style="display: flex; flex-direction: column; gap: 18px;">
         <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; text-transform: uppercase;">{{ lab }}</div>
-        {%- for product in ch_col.products -%}{%- if forloop.index0 < ch_moitie -%}
+        {%- for product in ch_liste -%}{%- if forloop.index0 < ch_moitie -%}
         <a href="{{ product.url }}" style="color: inherit; display: block;">
           <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
             <span style="font-size: 15px; font-weight: 600; line-height: 1.3;">{{ product.title | escape }}</span>
@@ -28,7 +29,7 @@
 
       <div style="display: flex; flex-direction: column; gap: 18px;">
         <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;" aria-hidden="true">&nbsp;</div>
-        {%- for product in ch_col.products -%}{%- if forloop.index0 >= ch_moitie -%}
+        {%- for product in ch_liste -%}{%- if forloop.index0 >= ch_moitie -%}
         <a href="{{ product.url }}" style="color: inherit; display: block;">
           <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
             <span style="font-size: 15px; font-weight: 600; line-height: 1.3;">{{ product.title | escape }}</span>
