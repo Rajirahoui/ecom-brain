@@ -100,9 +100,7 @@
       </div>
       {%- endif -%}
       {%- assign offerts = product.metafields.fiche.offerts.value -%}
-      {%- if offerts != blank and offerts.size > 0 -%}
-      <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
-        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860; padding-bottom: 4px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+      {%- capture lignes_carton -%}
         {%- for o in offerts -%}
         {%- case o -%}
         {%- when 'sangle' -%}
@@ -136,6 +134,11 @@
         {%- endif -%}
         {%- endcase -%}
         {%- endfor -%}
+      {%- endcapture -%}
+      {%- if lignes_carton != blank -%}
+      <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860; padding-bottom: 4px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+        {{ lignes_carton }}
       </div>
       {%- endif -%}
       <div data-ch-bloc="garantie" style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start;">
@@ -145,7 +148,48 @@
           <div style="font-size: 13.5px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
         </div>
       </div>
-      <!-- FORMULES DESKTOP -->
+      {%- assign formules = product.metafields.fiche.formules.value -%}
+      {%- assign reco = product.metafields.fiche.formule_reco.value -%}
+      {%- if product.variants.size > 1 -%}
+      <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
+        {%- for v in product.variants -%}
+        <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: {% if forloop.first %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 14.5px; font-weight: 700;">{{ v.title | escape }}</div></div>
+          <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
+        </div>
+        {%- endfor -%}
+      </div>
+      {%- elsif formules != blank and formules.size > 0 -%}
+      <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
+        <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 6px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 14.5px; font-weight: 700;">{{ seul_label }}</div></div>
+          <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ variant.price | money_without_currency }} €</span>
+        </div>
+        {%- for f in formules -%}
+        {%- assign fv = f.selected_or_first_available_variant -%}
+        {%- if fv and fv.available -%}
+        {%- assign est_reco = false -%}{%- if reco and reco.handle == f.handle -%}{%- assign est_reco = true -%}{%- endif -%}
+        {%- assign soustitre = f.description | split: '</p>' | first | strip_html | truncate: 92 -%}
+        <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}17px 16px{% else %}13px 16px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
+          {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+            <div style="font-size: {% if est_reco %}15.5px{% else %}14.5px{% endif %}; font-weight: 700;">{{ f.title | escape }}</div>
+            {%- if soustitre != blank -%}<div style="font-size: 12.5px; color: #5C4B3A;">{{ soustitre }}</div>{%- endif -%}
+          </div>
+          <span style="font-size: {% if est_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if est_reco %}color: #B4532A; {% endif %}white-space: nowrap;">{{ fv.price | money_without_currency }} €</span>
+        </div>
+        {%- endif -%}
+        {%- endfor -%}
+        {%- if product.metafields.fiche.formule_note.value != blank -%}
+        <div style="font-size: 11.5px; color: #A89678;">{{ product.metafields.fiche.formule_note.value }}</div>
+        {%- endif -%}
+      </div>
+      {%- endif -%}
       <!-- BUMP ET ACHAT DESKTOP -->
       <!-- LIVRAISON DESKTOP -->
       <!-- RASSURANCES DESKTOP -->
@@ -205,9 +249,7 @@
     {%- endif -%}
 
     {%- assign offerts_mob = product.metafields.fiche.offerts.value -%}
-    {%- if offerts_mob != blank and offerts_mob.size > 0 -%}
-    <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
-      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A; padding-bottom: 6px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+    {%- capture lignes_carton_mob -%}
       {%- for o in offerts_mob -%}
       {%- case o -%}
       {%- when 'sangle' -%}
@@ -241,6 +283,11 @@
       {%- endif -%}
       {%- endcase -%}
       {%- endfor -%}
+    {%- endcapture -%}
+    {%- if lignes_carton_mob != blank -%}
+    <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A; padding-bottom: 6px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+      {{ lignes_carton_mob }}
     </div>
     {%- endif -%}
     <div data-ch-bloc="garantie" style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px; display: flex; gap: 13px; align-items: flex-start;">
@@ -250,7 +297,48 @@
         <div style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
       </div>
     </div>
-    <!-- FORMULES MOBILE -->
+    {%- assign formules_mob = product.metafields.fiche.formules.value -%}
+    {%- assign reco_mob = product.metafields.fiche.formule_reco.value -%}
+    {%- if product.variants.size > 1 -%}
+    <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
+      {%- for v in product.variants -%}
+      <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
+        <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: {% if forloop.first %}7px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 15.5px; font-weight: 700;">{{ v.title | escape }}</div></div>
+        <span style="font-size: 16.5px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
+      </div>
+      {%- endfor -%}
+    </div>
+    {%- elsif formules_mob != blank and formules_mob.size > 0 -%}
+    <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
+      <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
+        <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 7px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 15.5px; font-weight: 700;">{{ seul_label }}</div></div>
+        <span style="font-size: 16.5px; font-weight: 700; white-space: nowrap;">{{ variant.price | money_without_currency }} €</span>
+      </div>
+      {%- for f in formules_mob -%}
+      {%- assign fv = f.selected_or_first_available_variant -%}
+      {%- if fv and fv.available -%}
+      {%- assign est_reco = false -%}{%- if reco_mob and reco_mob.handle == f.handle -%}{%- assign est_reco = true -%}{%- endif -%}
+      {%- assign soustitre = f.description | split: '</p>' | first | strip_html | truncate: 92 -%}
+      <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}20px 14px 15px 14px{% else %}15px 14px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
+        {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 14px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
+        <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <div style="font-size: {% if est_reco %}16px{% else %}15.5px{% endif %}; font-weight: 700;">{{ f.title | escape }}</div>
+          {%- if soustitre != blank -%}<div style="font-size: 13px; line-height: 1.35; color: #5C4B3A;">{{ soustitre }}</div>{%- endif -%}
+        </div>
+        <span style="font-size: {% if est_reco %}17px{% else %}16.5px{% endif %}; font-weight: 700; {% if est_reco %}color: #B4532A; {% endif %}white-space: nowrap;">{{ fv.price | money_without_currency }} €</span>
+      </div>
+      {%- endif -%}
+      {%- endfor -%}
+      {%- if product.metafields.fiche.formule_note.value != blank -%}
+      <div style="font-size: 12px; line-height: 1.45; color: #8A7860;">{{ product.metafields.fiche.formule_note.value }}</div>
+      {%- endif -%}
+    </div>
+    {%- endif -%}
     <!-- BUMP ET ACHAT MOBILE -->
     <!-- LIVRAISON MOBILE -->
     <!-- RASSURANCES MOBILE -->
