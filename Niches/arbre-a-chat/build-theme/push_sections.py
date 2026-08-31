@@ -8,7 +8,8 @@ scratchpad de session morte. Les sections se patchent donc directement dans
 ici.
 
 Usage :
-    python3 push_sections.py sections/                 # tout le dossier
+    python3 push_sections.py sections/                 # tout le dossier, theme EN LIGNE
+    python3 push_sections.py --theme=199333577087 sections/ch-fiche.liquid   # theme d'apercu
     python3 push_sections.py sections/ch-fiche.liquid  # un fichier
     python3 push_sections.py --dry-run sections/
 """
@@ -44,6 +45,20 @@ def nom_distant(p: Path):
     return f"sections/{p.name}"
 
 
+def theme_cible():
+    """Le thema vise par --theme=<gid ou id>, sinon le theme MAIN."""
+    for a in sys.argv[1:]:
+        if a.startswith("--theme="):
+            v = a.split("=", 1)[1]
+            gid = v if v.startswith("gid://") else f"gid://shopify/OnlineStoreTheme/{v}"
+            r = gql("query($id:ID!){ theme(id:$id){ id name role } }", {"id": gid})
+            n = r["data"]["theme"]
+            assert n["role"] != "MAIN", "refus : --theme vise le theme en ligne"
+            print(f"theme : {n['name']}  {n['id']}  ({n['role']})")
+            return n["id"]
+    return theme_principal()
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
@@ -76,7 +91,7 @@ def main():
         print("\nmode simulation, rien pousse")
         return 0
 
-    tid, echecs, pousses = theme_principal(), [], 0
+    tid, echecs, pousses = theme_cible(), [], 0
     for i in range(0, len(payload), 10):        # l'API plafonne le lot
         lot = payload[i:i + 10]
         r = gql(MUTATION, {"id": tid, "files": lot})
