@@ -1,0 +1,120 @@
+{% comment %} CHATELIERS - socle unique de fiche produit. Ordre de buybox calque sur Le Massif (ch-fiche.liquid), qui garde sa propre section. Ce qui change d'un produit a l'autre vient des metafields fiche.*, de la collection et de la description. Ne jamais dupliquer cette section : la parametrer. {% endcomment %}
+{% assign variant = product.selected_or_first_available_variant %}
+{% assign imgs = product.media | where: 'media_type', 'image' %}
+{% assign herbe = all_products['herbe-a-chat-sechee'] %}
+{% assign herbe_v = herbe.selected_or_first_available_variant %}
+{% assign jouet = all_products['jouet-a-macher-a-lherbe-a-chat'] %}
+{% assign jouet_v = jouet.selected_or_first_available_variant %}
+{% assign dims = product.metafields.specs.dimensions %}
+
+{%- comment -%} Chapo : premier paragraphe, HTML conserve pour garder le gras d'attaque. {%- endcomment -%}
+{% assign desc_intro_html = product.description | split: '</p>' | first | append: '</p>' %}
+{% assign desc_reste = product.description | remove_first: desc_intro_html %}
+{% assign parts = desc_reste | split: '<h3>Ce que nous ne savons pas' %}
+{% assign desc_detail = parts[0] %}
+{% assign desc_note = '' %}
+{% if parts.size > 1 %}{% assign desc_note = parts[1] | split: '</h3>' | last %}{% endif %}
+
+{%- comment -%} Famille, deduite de la collection. Elle porte le fil d'ariane, la garantie et la copy du bump. {%- endcomment -%}
+{% assign famille = 'arbre' %}
+{% for c in product.collections %}
+  {% case c.handle %}
+    {% when 'arbres-a-chat' %}{% assign famille = 'arbre' %}
+    {% when 'arbres-muraux' %}{% assign famille = 'mural' %}
+    {% when 'griffoirs' %}{% assign famille = 'griffoir' %}
+    {% when 'pieces-de-rechange' %}{% assign famille = 'piece' %}
+    {% when 'accessoires' %}{% assign famille = 'accessoire' %}
+  {% endcase %}
+{% endfor %}
+{% case famille %}
+  {% when 'arbre' %}
+    {% assign fil_url = '/collections/arbres-a-chat' %}{% assign fil_nom = 'Arbres à chat' %}
+    {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il choisisse l'arbre. S'il préfère le canapé, on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "l'arbre" %}{% assign seul_label = "L'arbre seul" %}
+  {% when 'mural' %}
+    {% assign fil_url = '/collections/arbres-muraux' %}{% assign fil_nom = 'Arbres muraux' %}
+    {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il monte au mur. Sinon on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "le parcours" %}{% assign seul_label = "Le parcours seul" %}
+  {% when 'griffoir' %}
+    {% assign fil_url = '/collections/griffoirs' %}{% assign fil_nom = 'Griffoirs' %}
+    {% assign gar_titre = "Il ne s'en sert pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "le griffoir" %}{% assign seul_label = "À l'unité" %}
+  {% when 'piece' %}
+    {% assign fil_url = '/collections/pieces-de-rechange' %}{% assign fil_nom = 'Pièces de rechange' %}
+    {% assign gar_titre = "Pas la bonne pièce ? On la reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "le sisal neuf" %}{% assign seul_label = "À l'unité" %}
+  {% when 'accessoire' %}
+    {% assign fil_url = '/collections/accessoires' %}{% assign fil_nom = 'Accessoires' %}
+    {% assign gar_titre = "Il n'y touche pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "son coin" %}{% assign seul_label = "À l'unité" %}
+{% endcase %}
+
+<div class="ch-root">
+
+<div class="ch-desk" data-ch-fiche="desk">
+<div style="background: #FDFBF7;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 22px 32px 0 32px; font-size: 13px; color: #8A7860;">
+    <a href="/" style="color: inherit;">Accueil</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="{{ fil_url }}" style="color: inherit;">{{ fil_nom }}</a>&nbsp;&nbsp;/&nbsp;&nbsp;<span style="color: #2B1F14;">{{ product.title | escape }}</span>
+  </div>
+
+  <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; padding: 24px 32px 72px 32px;">
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      {% for media in imgs %}
+      {% if forloop.first %}
+      <div style="position: relative; border-radius: 18px; overflow: hidden;">
+        <img src="{{ media | image_url: width: 1200 }}" alt="{{ media.alt | default: product.title | escape }}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; max-width: 100%;">
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start;">
+      {% else %}
+        <img src="{{ media | image_url: width: 700 }}" alt="{{ media.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block;">
+      {% endif %}
+      {% endfor %}
+      {% if imgs.size > 0 %}</div>{% endif %}
+      {% if imgs.size == 0 %}<div style="background: #F5EFE6; border-radius: 18px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #A89678;">Photos en cours de constat</div>{% endif %}
+    </div>
+    <!-- BUYBOX DESKTOP : taches 5 a 9 -->
+  </div>
+</div>
+</div>
+
+<div class="ch-mob" data-ch-fiche="mob">
+<div style="background: #FDFBF7;">
+  <div style="padding: 14px 16px 10px 16px; font-size: 13px; color: #8A7860;">
+    <a href="/" style="color: inherit;">Accueil</a>&nbsp;/&nbsp;<a href="{{ fil_url }}" style="color: inherit;">{{ fil_nom }}</a>&nbsp;/&nbsp;<span style="color: #2B1F14; font-weight: 600;">{{ product.title | escape }}</span>
+  </div>
+  {% if imgs.size > 0 %}
+  <div style="display: flex; flex-direction: column; gap: 8px;">
+    <div style="position: relative;">
+      <div id="ChBdlRail" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;">
+        {% for media in imgs %}
+        <img src="{{ media | image_url: width: 900 }}" alt="{{ media.alt | default: product.title | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %} style="width: 100%; flex: 0 0 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; scroll-snap-align: start;">
+        {% endfor %}
+      </div>
+      {% if imgs.size > 1 %}<div style="position: absolute; right: 12px; bottom: 12px; background: rgba(43,31,20,0.72); color: #FDFBF7; font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 999px; pointer-events: none;"><span id="ChBdlCount">1</span> / {{ imgs.size }}</div>{% endif %}
+    </div>
+  </div>
+  {% else %}
+  <div style="margin: 0 16px; background: #F5EFE6; border-radius: 16px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #A89678;">Photos en cours de constat</div>
+  {% endif %}
+  {% if imgs.size > 1 %}
+  <div style="padding: 0 16px 4px 16px; display: flex; gap: 8px; overflow-x: auto; align-items: center;">
+    {% for media in imgs %}
+    <img data-ch-thumb data-idx="{{ forloop.index }}" src="{{ media | image_url: width: 160 }}" alt="{{ media.alt | default: product.title | escape }}" loading="lazy" style="width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 8px; cursor: pointer; border: 2px solid {% if forloop.first %}#B4532A{% else %}transparent{% endif %};">
+    {% endfor %}
+  </div>
+  {% endif %}
+  <!-- BUYBOX MOBILE : taches 5 a 9 -->
+</div>
+</div>
+
+<div data-ch-fin="fiche"></div>
+</div>
+
+{% schema %}
+{ "name": "CH Fiche Produit", "settings": [], "presets": [{ "name": "CH Fiche Produit" }] }
+{% endschema %}
