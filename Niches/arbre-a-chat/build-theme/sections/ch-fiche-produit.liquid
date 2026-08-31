@@ -99,8 +99,52 @@
         {%- endfor -%}
       </div>
       {%- endif -%}
-      <!-- CARTON DESKTOP -->
-      <!-- GARANTIE DESKTOP -->
+      {%- assign offerts = product.metafields.fiche.offerts.value -%}
+      {%- if offerts != blank and offerts.size > 0 -%}
+      <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860; padding-bottom: 4px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+        {%- for o in offerts -%}
+        {%- case o -%}
+        {%- when 'sangle' -%}
+        <div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16v16H4z"></path><path d="M4 10h16"></path><path d="M12 10v10"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;">Sangle de fixation murale</span>
+            <span style="font-size: 12.5px; color: #8A7860;">Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div>
+        {%- when 'guide' -%}
+        <a href="/pages/guide-7-premiers-jours" style="color: inherit;"><div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;">Guide « Les 7 premiers jours »</span>
+            <span style="font-size: 12.5px; color: #8A7860;">Pour qu'il soit adopté, pas ignoré</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div></a>
+        {%- when 'jouet' -%}
+        {%- if jouet_v and jouet_v.available -%}
+        <div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><circle cx="12" cy="12" r="8"></circle><path d="M9 10h.01"></path><path d="M15 10h.01"></path><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;"><a href="{{ jouet.url }}" style="color: inherit;">{{ jouet.title | escape }}</a></span>
+            <span style="font-size: 12.5px; color: #8A7860;">Offert pour toute commande</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div>
+        {%- endif -%}
+        {%- endcase -%}
+        {%- endfor -%}
+      </div>
+      {%- endif -%}
+      <div data-ch-bloc="garantie" style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+          <div style="font-size: 15px; font-weight: 700; line-height: 1.35;">{{ gar_titre }}</div>
+          <div style="font-size: 13.5px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
+        </div>
+      </div>
       <!-- FORMULES DESKTOP -->
       <!-- BUMP ET ACHAT DESKTOP -->
       <!-- LIVRAISON DESKTOP -->
@@ -138,7 +182,7 @@
   </div>
   {% endif %}
   <div style="padding: 22px 16px 40px 16px; display: flex; flex-direction: column; gap: 20px;">
-    <div role="heading" aria-level="1" data-ch-bloc="titre" style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.08; color: #2B1F14;">{{ product.title | escape }}</div>
+    <div role="heading" aria-level="1" data-ch-bloc="titre" style="font-family: 'Young Serif', Georgia, serif; font-size: 40px; line-height: 1.08; color: #2B1F14;">{{ product.title | escape }}</div>
 
     <div class="ch-chapo" style="font-size: 16px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
 
@@ -154,14 +198,58 @@
       {%- assign bt = b | strip -%}
       {%- if bt != blank -%}
       {%- assign duo = bt | split: ' : ' -%}
-      <div data-ch-benef style="display: flex; align-items: flex-start; gap: 10px; font-size: 15.5px; line-height: 1.5;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>{%- if duo.size > 1 -%}<strong>{{ duo[0] }}</strong> : {{ bt | remove_first: duo[0] | remove_first: ' : ' }}{%- else -%}{{ bt }}{%- endif -%}</span></div>
+      <div data-ch-benef style="display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 1.5;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>{%- if duo.size > 1 -%}<strong>{{ duo[0] }}</strong> : {{ bt | remove_first: duo[0] | remove_first: ' : ' }}{%- else -%}{{ bt }}{%- endif -%}</span></div>
       {%- endif -%}
       {%- endfor -%}
     </div>
     {%- endif -%}
 
-    <!-- CARTON MOBILE -->
-    <!-- GARANTIE MOBILE -->
+    {%- assign offerts_mob = product.metafields.fiche.offerts.value -%}
+    {%- if offerts_mob != blank and offerts_mob.size > 0 -%}
+    <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A; padding-bottom: 6px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+      {%- for o in offerts_mob -%}
+      {%- case o -%}
+      {%- when 'sangle' -%}
+      <div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16v16H4z"></path><path d="M4 10h16"></path><path d="M12 10v10"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 15px; font-weight: 700;">Sangle de fixation murale</span>
+          <span style="font-size: 13px; color: #5C4B3A;">Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>
+        </div>
+        <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+      </div>
+      {%- when 'guide' -%}
+      <a href="/pages/guide-7-premiers-jours" style="color: inherit;"><div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 15px; font-weight: 700;">Guide « Les 7 premiers jours »</span>
+          <span style="font-size: 13px; color: #5C4B3A;">Pour qu'il soit adopté, pas ignoré</span>
+        </div>
+        <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+      </div></a>
+      {%- when 'jouet' -%}
+      {%- if jouet_v and jouet_v.available -%}
+      <div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><circle cx="12" cy="12" r="8"></circle><path d="M9 10h.01"></path><path d="M15 10h.01"></path><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 15px; font-weight: 700;"><a href="{{ jouet.url }}" style="color: inherit;">{{ jouet.title | escape }}</a></span>
+          <span style="font-size: 13px; color: #5C4B3A;">Offert pour toute commande</span>
+        </div>
+        <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+      </div>
+      {%- endif -%}
+      {%- endcase -%}
+      {%- endfor -%}
+    </div>
+    {%- endif -%}
+    <div data-ch-bloc="garantie" style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px; display: flex; gap: 13px; align-items: flex-start;">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+      <div style="display: flex; flex-direction: column; gap: 5px;">
+        <div style="font-size: 16px; font-weight: 700; line-height: 1.35;">{{ gar_titre }}</div>
+        <div style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
+      </div>
+    </div>
     <!-- FORMULES MOBILE -->
     <!-- BUMP ET ACHAT MOBILE -->
     <!-- LIVRAISON MOBILE -->
