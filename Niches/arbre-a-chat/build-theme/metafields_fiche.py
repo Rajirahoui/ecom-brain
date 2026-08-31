@@ -79,12 +79,18 @@ def ecrire():
             lot.append({"ownerId": oid, "namespace": "fiche", "key": "offerts",
                         "type": "list.single_line_text_field", "value": json.dumps(champs["offerts"])})
         if champs.get("formules"):
+            for h in champs["formules"]:
+                if h not in ids:
+                    print(f"  FORMULE INCONNUE {handle} -> {h}")
             refs = [ids[h] for h in champs["formules"] if h in ids]
             lot.append({"ownerId": oid, "namespace": "fiche", "key": "formules",
                         "type": "list.product_reference", "value": json.dumps(refs)})
-        if champs.get("formule_reco") and champs["formule_reco"] in ids:
-            lot.append({"ownerId": oid, "namespace": "fiche", "key": "formule_reco",
-                        "type": "product_reference", "value": ids[champs["formule_reco"]]})
+        if champs.get("formule_reco"):
+            if champs["formule_reco"] not in ids:
+                print(f"  RECO INCONNUE {handle} -> {champs['formule_reco']}")
+            else:
+                lot.append({"ownerId": oid, "namespace": "fiche", "key": "formule_reco",
+                            "type": "product_reference", "value": ids[champs["formule_reco"]]})
         if champs.get("formule_note"):
             lot.append({"ownerId": oid, "namespace": "fiche", "key": "formule_note",
                         "type": "single_line_text_field", "value": champs["formule_note"]})
