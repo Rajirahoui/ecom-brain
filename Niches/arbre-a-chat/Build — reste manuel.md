@@ -91,3 +91,13 @@ Trois défauts relevés pendant la passe 7a, hors de son périmètre, aucun corr
 - **`sections/ch-collection.liquid`** porte des cartes en dur dont les prix contredisent l'admin : Grand Parcours 249 € contre 149 € réels, griffoir vertical 34,90 € contre 44,90 €. **Elles ne sont pas rendues aujourd'hui** (le template `collection.ch-collection` monte en réalité `ch-collection-generique`), mais le fichier reste une mine.
 - **`ch-collection-generique.liquid` avait un `<div class="ch-root">` jamais fermé**, déjà en ligne sur les 3 pages collection. Même famille que le bug de naissance réparé le 30/08 sur trois autres sections, celle-ci avait été oubliée. **Corrigé pendant la passe.**
 - **Dérive local ↔ live constatée le 30/08 au soir** : les sections locales et le thème live avaient divergé **dans les deux sens**. Le live portait « trois chats » et le bloc Milla (`ch-histoire`, `ch-guide7`, `ch-header`), le local portait le bump herbe à chat (`ch-fiche`, `ch-fiche-bundle`) et un padding hero de 250px contre 150px en ligne. Un push a écrasé la version « trois chats », **restaurée dans la foulée depuis un instantané du live**. Reste à trancher : le padding hero de l'accueil, 150px ou 250px.
+
+## 🖼️ Galerie du Massif : le thème ne lit pas les médias du produit (31/08)
+
+Constat fait en debug, après un remplacement d'image resté invisible. `sections/ch-fiche.liquid` écrit **51 URL CDN en dur** et ne référence **jamais** `product.media`. Conséquence : un média changé dans l'admin ne remonte pas à la page.
+
+Aujourd'hui ça a fonctionné par accident, parce que le fichier a été remplacé au même chemin. **Ajouter une image, en retirer une ou changer l'ordre n'aurait aucun effet sur la fiche.** Les autres fiches (`ch-fiche-bundle`, `ch-fiche-griffoir`, `ch-fiche-mural`, `ch-fiche-piece`) sont, elles, pilotées par l'objet `product` : seule la fiche Massif a ce défaut, hérité de sa construction en maquette statique.
+
+Deuxième effet, celui qui se voit : Shopify sert ces URL avec `cache-control: max-age=31557600`, soit un an. Un navigateur qui a chargé l'ancienne version la garde. **Après tout remplacement d'image sur cette fiche, il faut aligner le `?v=` de la section sur celui de l'admin**, sinon seul un visiteur neuf voit la nouvelle. Fait le 31/08 pour `chatelier-massif-04-avis.png`.
+
+Correctif de fond non fait : basculer la galerie du Massif sur `product.media`, comme les 4 autres sections de fiche.
