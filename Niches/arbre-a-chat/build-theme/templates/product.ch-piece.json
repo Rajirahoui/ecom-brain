@@ -10,7 +10,7 @@
 {
   "sections": {
     "main": {
-      "type": "ch-fiche-piece",
+      "type": "ch-fiche-produit",
       "settings": {}
     },
     "socle": {

@@ -1,0 +1,421 @@
+{% comment %} CHATELIERS - socle unique de fiche produit. Ordre de buybox calque sur Le Massif (ch-fiche.liquid), qui garde sa propre section. Ce qui change d'un produit a l'autre vient des metafields fiche.*, de la collection et de la description. Ne jamais dupliquer cette section : la parametrer. {% endcomment %}
+{% assign variant = product.selected_or_first_available_variant %}
+{% assign imgs = product.media | where: 'media_type', 'image' %}
+{% assign herbe = all_products['herbe-a-chat-sechee'] %}
+{% assign herbe_v = herbe.selected_or_first_available_variant %}
+{% assign jouet = all_products['jouet-a-macher-a-lherbe-a-chat'] %}
+{% assign jouet_v = jouet.selected_or_first_available_variant %}
+{% assign dims = product.metafields.specs.dimensions %}
+
+{%- comment -%} Chapo : premier paragraphe, HTML conserve pour garder le gras d'attaque. {%- endcomment -%}
+{% assign desc_intro_html = product.description | split: '</p>' | first | append: '</p>' %}
+{% assign desc_reste = product.description | remove_first: desc_intro_html %}
+{% assign parts = desc_reste | split: '<h3>Ce que nous ne savons pas' %}
+{% assign desc_detail = parts[0] %}
+{% assign desc_note = '' %}
+{% if parts.size > 1 %}{% assign desc_note = parts[1] | split: '</h3>' | last %}{% endif %}
+
+{%- comment -%} Famille, deduite de la collection. Elle porte le fil d'ariane, la garantie et la copy du bump. {%- endcomment -%}
+{% assign famille = 'arbre' %}
+{% for c in product.collections %}
+  {% case c.handle %}
+    {% when 'arbres-a-chat' %}{% assign famille = 'arbre' %}
+    {% when 'arbres-muraux' %}{% assign famille = 'mural' %}
+    {% when 'griffoirs' %}{% assign famille = 'griffoir' %}
+    {% when 'pieces-de-rechange' %}{% assign famille = 'piece' %}
+    {% when 'accessoires' %}{% assign famille = 'accessoire' %}
+  {% endcase %}
+{% endfor %}
+{% case famille %}
+  {% when 'arbre' %}
+    {% assign fil_url = '/collections/arbres-a-chat' %}{% assign fil_nom = 'Arbres à chat' %}
+    {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il choisisse l'arbre. S'il préfère le canapé, on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "l'arbre" %}{% assign seul_label = "L'arbre seul" %}
+  {% when 'mural' %}
+    {% assign fil_url = '/collections/arbres-muraux' %}{% assign fil_nom = 'Arbres muraux' %}
+    {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il monte au mur. Sinon on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "le parcours" %}{% assign seul_label = "Le parcours seul" %}
+  {% when 'griffoir' %}
+    {% assign fil_url = '/collections/griffoirs' %}{% assign fil_nom = 'Griffoirs' %}
+    {% assign gar_titre = "Il ne s'en sert pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "le griffoir" %}{% assign seul_label = "À l'unité" %}
+  {% when 'piece' %}
+    {% assign fil_url = '/collections/pieces-de-rechange' %}{% assign fil_nom = 'Pièces de rechange' %}
+    {% assign gar_titre = "Pas la bonne pièce ? On la reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "le sisal neuf" %}{% assign seul_label = "À l'unité" %}
+  {% when 'accessoire' %}
+    {% assign fil_url = '/collections/accessoires' %}{% assign fil_nom = 'Accessoires' %}
+    {% assign gar_titre = "Il n'y touche pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign bump_vers = "son coin" %}{% assign seul_label = "À l'unité" %}
+{% endcase %}
+
+<div class="ch-root">
+
+<div class="ch-desk" data-ch-fiche="desk">
+<div style="background: #FDFBF7;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 22px 32px 0 32px; font-size: 13px; color: #8A7860;">
+    <a href="/" style="color: inherit;">Accueil</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="{{ fil_url }}" style="color: inherit;">{{ fil_nom }}</a>&nbsp;&nbsp;/&nbsp;&nbsp;<span style="color: #2B1F14;">{{ product.title | escape }}</span>
+  </div>
+
+  <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; padding: 24px 32px 72px 32px;">
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      {% for media in imgs %}
+      {% if forloop.first %}
+      <div style="position: relative; border-radius: 18px; overflow: hidden;">
+        <img src="{{ media | image_url: width: 1200 }}" alt="{{ media.alt | default: product.title | escape }}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; max-width: 100%;">
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start;">
+      {% else %}
+        <img src="{{ media | image_url: width: 700 }}" alt="{{ media.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block;">
+      {% endif %}
+      {% endfor %}
+      {% if imgs.size > 0 %}</div>{% endif %}
+      {% if imgs.size == 0 %}<div style="background: #F5EFE6; border-radius: 18px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #A89678;">Photos en cours de constat</div>{% endif %}
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 22px;">
+      <h1 data-ch-bloc="titre" style="font-family: 'Young Serif', Georgia, serif; font-size: 42px; line-height: 1.08; color: #2B1F14; margin: 0;">{{ product.title | escape }}</h1>
+
+      <div class="ch-chapo" style="font-size: 15px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
+
+      <div data-ch-bloc="prix" style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
+        <span style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+        <span style="font-size: 14px; color: #8A7860;">TTC · livraison offerte</span>
+      </div>
+
+      {%- assign benefs = product.metafields.fiche.benefices.value | newline_to_br | split: '<br />' -%}
+      {%- if benefs.size > 0 -%}
+      <div data-ch-bloc="benefices" style="display: flex; flex-direction: column; gap: 12px;">
+        {%- for b in benefs -%}
+        {%- assign bt = b | strip -%}
+        {%- if bt != blank -%}
+        {%- assign duo = bt | split: ' : ' -%}
+        <div data-ch-benef style="display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.5;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>{%- if duo.size > 1 -%}<strong>{{ duo[0] }}</strong> : {{ bt | remove_first: duo[0] | remove_first: ' : ' }}{%- else -%}{{ bt }}{%- endif -%}</span></div>
+        {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {%- endif -%}
+      {%- assign offerts = product.metafields.fiche.offerts.value -%}
+      {%- capture lignes_carton -%}
+        {%- for o in offerts -%}
+        {%- case o -%}
+        {%- when 'sangle' -%}
+        <div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16v16H4z"></path><path d="M4 10h16"></path><path d="M12 10v10"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;">Sangle de fixation murale</span>
+            <span style="font-size: 12.5px; color: #8A7860;">Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div>
+        {%- when 'guide' -%}
+        <a href="/pages/guide-7-premiers-jours" style="color: inherit;"><div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;">Guide « Les 7 premiers jours »</span>
+            <span style="font-size: 12.5px; color: #8A7860;">Pour qu'il soit adopté, pas ignoré</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div></a>
+        {%- when 'jouet' -%}
+        {%- if jouet_v and jouet_v.available -%}
+        <div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><circle cx="12" cy="12" r="8"></circle><path d="M9 10h.01"></path><path d="M15 10h.01"></path><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"></path></svg>
+          <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 14px; font-weight: 600;"><a href="{{ jouet.url }}" style="color: inherit;">{{ jouet.title | escape }}</a></span>
+            <span style="font-size: 12.5px; color: #8A7860;">Offert pour toute commande</span>
+          </div>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </div>
+        {%- endif -%}
+        {%- endcase -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {%- if lignes_carton != blank -%}
+      <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860; padding-bottom: 4px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+        {{ lignes_carton }}
+      </div>
+      {%- endif -%}
+      <div data-ch-bloc="garantie" style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+          <div style="font-size: 15px; font-weight: 700; line-height: 1.35;">{{ gar_titre }}</div>
+          <div style="font-size: 13.5px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
+        </div>
+      </div>
+      {%- assign formules = product.metafields.fiche.formules.value -%}
+      {%- assign reco = product.metafields.fiche.formule_reco.value -%}
+      {%- if product.variants.size > 1 -%}
+      <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
+        {%- for v in product.variants -%}
+        <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: {% if forloop.first %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 14.5px; font-weight: 700;">{{ v.title | escape }}</div></div>
+          <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
+        </div>
+        {%- endfor -%}
+      </div>
+      {%- elsif formules != blank and formules.size > 0 -%}
+      <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
+        <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 6px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 14.5px; font-weight: 700;">{{ seul_label }}</div></div>
+          <span style="font-size: 16px; font-weight: 700; white-space: nowrap;">{{ variant.price | money_without_currency }} €</span>
+        </div>
+        {%- for f in formules -%}
+        {%- assign fv = f.selected_or_first_available_variant -%}
+        {%- if fv and fv.available -%}
+        {%- assign est_reco = false -%}{%- if reco and reco.handle == f.handle -%}{%- assign est_reco = true -%}{%- endif -%}
+        {%- assign soustitre = f.description | split: '</p>' | first | strip_html | truncate: 92 -%}
+        <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}17px 16px{% else %}13px 16px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
+          {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
+          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+            <div style="font-size: {% if est_reco %}15.5px{% else %}14.5px{% endif %}; font-weight: 700;">{{ f.title | escape }}</div>
+            {%- if soustitre != blank -%}<div style="font-size: 12.5px; color: #5C4B3A;">{{ soustitre }}</div>{%- endif -%}
+          </div>
+          <span style="font-size: {% if est_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if est_reco %}color: #B4532A; {% endif %}white-space: nowrap;">{{ fv.price | money_without_currency }} €</span>
+        </div>
+        {%- endif -%}
+        {%- endfor -%}
+        {%- if product.metafields.fiche.formule_note.value != blank -%}
+        <div style="font-size: 11.5px; color: #A89678;">{{ product.metafields.fiche.formule_note.value }}</div>
+        {%- endif -%}
+      </div>
+      {%- endif -%}
+      <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; display: flex; flex-direction: column; gap: 12px;">
+        <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">
+        {%- if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' -%}
+        <label data-ch-bloc="bump" style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
+          <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 18px; height: 18px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Ajouter l'herbe à chat séchée</span>
+            <span style="font-size: 12px; color: #8A7860;">Pour guider votre chat vers {{ bump_vers }} les premiers jours</span>
+          </span>
+          <span style="font-size: 14px; font-weight: 700; white-space: nowrap;">{{ herbe_v.price | money_without_currency }} €</span>
+        </label>
+        {%- endif -%}
+        <button data-ch-bloc="achat" type="submit" {% unless variant.available %}disabled{% endunless %} style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em; font-family: inherit;">{% if variant.available %}Ajouter au panier · <span class="ch-cta-prix">{{ variant.price | money_without_currency }} €</span>{% else %}Indisponible pour le moment{% endif %}</button>
+        <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" class="ch-pay-icon" loading="lazy" width="38" height="24">{% endfor %}</div>
+      </form>
+      <div data-ch-bloc="livraison" style="background: #EDE4D3; border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle><path d="M9 18h5"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div style="font-size: 14px; font-weight: 700;">Expédié depuis la France*, préparé à la commande</div>
+          <div style="font-size: 13px; color: #5C4B3A; line-height: 1.5;">Le délai détaillé, préparation puis acheminement, s'affiche sur la page Livraison et dans votre mail de commande dès qu'il est constaté sur une commande réelle.</div>
+        </div>
+      </div>
+      <div data-ch-bloc="rassurances" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"></path><path d="M5 10h9a5 5 0 0 1 0 10h-3"></path></svg>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Satisfait ou remboursé 30 jours*</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Paiement sécurisé, intégral, en une fois</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"></path><path d="M3 8v8l9 5 9-5V8"></path><path d="M12 13v8"></path></svg>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Préparé à la commande, et on vous le dit</span>
+        </div>
+      </div>
+      <!-- ACCORDEONS DESKTOP -->
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="ch-mob" data-ch-fiche="mob">
+<div style="background: #FDFBF7;">
+  <div style="padding: 14px 16px 10px 16px; font-size: 13px; color: #8A7860;">
+    <a href="/" style="color: inherit;">Accueil</a>&nbsp;/&nbsp;<a href="{{ fil_url }}" style="color: inherit;">{{ fil_nom }}</a>&nbsp;/&nbsp;<span style="color: #2B1F14; font-weight: 600;">{{ product.title | escape }}</span>
+  </div>
+  {% if imgs.size > 0 %}
+  <div style="display: flex; flex-direction: column; gap: 8px;">
+    <div style="position: relative;">
+      <div id="ChBdlRail" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;">
+        {% for media in imgs %}
+        <img src="{{ media | image_url: width: 900 }}" alt="{{ media.alt | default: product.title | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %} style="width: 100%; flex: 0 0 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; scroll-snap-align: start;">
+        {% endfor %}
+      </div>
+      {% if imgs.size > 1 %}<div style="position: absolute; right: 12px; bottom: 12px; background: rgba(43,31,20,0.72); color: #FDFBF7; font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 999px; pointer-events: none;"><span id="ChBdlCount">1</span> / {{ imgs.size }}</div>{% endif %}
+    </div>
+  </div>
+  {% else %}
+  <div style="margin: 0 16px; background: #F5EFE6; border-radius: 16px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #A89678;">Photos en cours de constat</div>
+  {% endif %}
+  {% if imgs.size > 1 %}
+  <div style="padding: 0 16px 4px 16px; display: flex; gap: 8px; overflow-x: auto; align-items: center;">
+    {% for media in imgs %}
+    <img data-ch-thumb data-idx="{{ forloop.index }}" src="{{ media | image_url: width: 160 }}" alt="{{ media.alt | default: product.title | escape }}" loading="lazy" style="width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 8px; cursor: pointer; border: 2px solid {% if forloop.first %}#B4532A{% else %}transparent{% endif %};">
+    {% endfor %}
+  </div>
+  {% endif %}
+  <div style="padding: 22px 16px 40px 16px; display: flex; flex-direction: column; gap: 20px;">
+    <div role="heading" aria-level="1" data-ch-bloc="titre" style="font-family: 'Young Serif', Georgia, serif; font-size: 40px; line-height: 1.08; color: #2B1F14;">{{ product.title | escape }}</div>
+
+    <div class="ch-chapo" style="font-size: 16px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
+
+    <div data-ch-bloc="prix" style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
+      <span style="font-family: 'Young Serif', Georgia, serif; font-size: 36px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+      <span style="font-size: 14px; color: #8A7860;">TTC · livraison offerte</span>
+    </div>
+
+    {%- assign benefs_mob = product.metafields.fiche.benefices.value | newline_to_br | split: '<br />' -%}
+    {%- if benefs_mob.size > 0 -%}
+    <div data-ch-bloc="benefices" style="display: flex; flex-direction: column; gap: 12px;">
+      {%- for b in benefs_mob -%}
+      {%- assign bt = b | strip -%}
+      {%- if bt != blank -%}
+      {%- assign duo = bt | split: ' : ' -%}
+      <div data-ch-benef style="display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 1.5;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>{%- if duo.size > 1 -%}<strong>{{ duo[0] }}</strong> : {{ bt | remove_first: duo[0] | remove_first: ' : ' }}{%- else -%}{{ bt }}{%- endif -%}</span></div>
+      {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- endif -%}
+
+    {%- assign offerts_mob = product.metafields.fiche.offerts.value -%}
+    {%- capture lignes_carton_mob -%}
+      {%- for o in offerts_mob -%}
+      {%- case o -%}
+      {%- when 'sangle' -%}
+      <div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16v16H4z"></path><path d="M4 10h16"></path><path d="M12 10v10"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 15px; font-weight: 700;">Sangle de fixation murale</span>
+          <span style="font-size: 13px; color: #5C4B3A;">Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>
+        </div>
+        <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+      </div>
+      {%- when 'guide' -%}
+      <a href="/pages/guide-7-premiers-jours" style="color: inherit;"><div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 15px; font-weight: 700;">Guide « Les 7 premiers jours »</span>
+          <span style="font-size: 13px; color: #5C4B3A;">Pour qu'il soit adopté, pas ignoré</span>
+        </div>
+        <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+      </div></a>
+      {%- when 'jouet' -%}
+      {%- if jouet_v and jouet_v.available -%}
+      <div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><circle cx="12" cy="12" r="8"></circle><path d="M9 10h.01"></path><path d="M15 10h.01"></path><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 15px; font-weight: 700;"><a href="{{ jouet.url }}" style="color: inherit;">{{ jouet.title | escape }}</a></span>
+          <span style="font-size: 13px; color: #5C4B3A;">Offert pour toute commande</span>
+        </div>
+        <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+      </div>
+      {%- endif -%}
+      {%- endcase -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {%- if lignes_carton_mob != blank -%}
+    <div data-ch-bloc="carton" style="display: flex; flex-direction: column;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A; padding-bottom: 6px;">DANS LE CARTON, SANS SUPPLÉMENT</div>
+      {{ lignes_carton_mob }}
+    </div>
+    {%- endif -%}
+    <div data-ch-bloc="garantie" style="border: 1.5px solid #B4532A; background: #FFF6EE; border-radius: 12px; padding: 16px; display: flex; gap: 13px; align-items: flex-start;">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+      <div style="display: flex; flex-direction: column; gap: 5px;">
+        <div style="font-size: 16px; font-weight: 700; line-height: 1.35;">{{ gar_titre }}</div>
+        <div style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
+      </div>
+    </div>
+    {%- assign formules_mob = product.metafields.fiche.formules.value -%}
+    {%- assign reco_mob = product.metafields.fiche.formule_reco.value -%}
+    {%- if product.variants.size > 1 -%}
+    <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
+      {%- for v in product.variants -%}
+      <div data-ch-var="{{ v.id }}" data-ch-prix="{{ v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
+        <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: {% if forloop.first %}7px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 15.5px; font-weight: 700;">{{ v.title | escape }}</div></div>
+        <span style="font-size: 16.5px; font-weight: 700; white-space: nowrap;">{{ v.price | money_without_currency }} €</span>
+      </div>
+      {%- endfor -%}
+    </div>
+    {%- elsif formules_mob != blank and formules_mob.size > 0 -%}
+    <div data-ch-bloc="formules" style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
+      <div data-ch-var="{{ variant.id }}" data-ch-prix="{{ variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
+        <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 7px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;"><div style="font-size: 15.5px; font-weight: 700;">{{ seul_label }}</div></div>
+        <span style="font-size: 16.5px; font-weight: 700; white-space: nowrap;">{{ variant.price | money_without_currency }} €</span>
+      </div>
+      {%- for f in formules_mob -%}
+      {%- assign fv = f.selected_or_first_available_variant -%}
+      {%- if fv and fv.available -%}
+      {%- assign est_reco = false -%}{%- if reco_mob and reco_mob.handle == f.handle -%}{%- assign est_reco = true -%}{%- endif -%}
+      {%- assign soustitre = f.description | split: '</p>' | first | strip_html | truncate: 92 -%}
+      <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}20px 14px 15px 14px{% else %}15px 14px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
+        {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 14px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
+        <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <div style="font-size: {% if est_reco %}16px{% else %}15.5px{% endif %}; font-weight: 700;">{{ f.title | escape }}</div>
+          {%- if soustitre != blank -%}<div style="font-size: 13px; line-height: 1.35; color: #5C4B3A;">{{ soustitre }}</div>{%- endif -%}
+        </div>
+        <span style="font-size: {% if est_reco %}17px{% else %}16.5px{% endif %}; font-weight: 700; {% if est_reco %}color: #B4532A; {% endif %}white-space: nowrap;">{{ fv.price | money_without_currency }} €</span>
+      </div>
+      {%- endif -%}
+      {%- endfor -%}
+      {%- if product.metafields.fiche.formule_note.value != blank -%}
+      <div style="font-size: 12px; line-height: 1.45; color: #8A7860;">{{ product.metafields.fiche.formule_note.value }}</div>
+      {%- endif -%}
+    </div>
+    {%- endif -%}
+    <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; display: flex; flex-direction: column; gap: 12px;">
+      <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">
+      {%- if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' -%}
+      <label data-ch-bloc="bump" style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 14px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
+        <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" style="width: 20px; height: 20px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+        <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+          <span style="font-size: 14.5px; font-weight: 700;">Ajouter l'herbe à chat séchée</span>
+          <span style="font-size: 12.5px; line-height: 1.35; color: #5C4B3A;">Pour guider votre chat vers {{ bump_vers }} les premiers jours</span>
+        </span>
+        <span style="font-size: 15px; font-weight: 700; white-space: nowrap;">{{ herbe_v.price | money_without_currency }} €</span>
+      </label>
+      {%- endif -%}
+      <button data-ch-bloc="achat" type="submit" {% unless variant.available %}disabled{% endunless %} style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 19px 20px; border-radius: 12px; font-size: 17px; font-weight: 700; letter-spacing: 0.02em; font-family: inherit;">{% if variant.available %}Ajouter au panier · <span class="ch-cta-prix">{{ variant.price | money_without_currency }} €</span>{% else %}Indisponible pour le moment{% endif %}</button>
+      <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" class="ch-pay-icon" loading="lazy" width="38" height="24">{% endfor %}</div>
+    </form>
+    <div data-ch-bloc="livraison" style="background: #EDE4D3; border-radius: 12px; padding: 16px; display: flex; gap: 13px; align-items: flex-start;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle><path d="M9 18h5"></path></svg>
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="font-size: 15px; font-weight: 700; line-height: 1.35;">Expédié depuis la France*, préparé à la commande</div>
+        <div style="font-size: 13.5px; line-height: 1.5; color: #5C4B3A;">Le délai détaillé, préparation puis acheminement, s'affiche sur la page Livraison et dans votre mail de commande dès qu'il est constaté sur une commande réelle.</div>
+      </div>
+    </div>
+    <div data-ch-bloc="rassurances" style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="display: flex; align-items: center; gap: 12px; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M9 14l-4-4 4-4"></path><path d="M5 10h9a5 5 0 0 1 0 10h-3"></path></svg>
+        <span style="font-size: 15px; font-weight: 600; line-height: 1.35;">Satisfait ou remboursé 30 jours*</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+        <span style="font-size: 15px; font-weight: 600; line-height: 1.35;">Paiement sécurisé, intégral, en une fois</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M21 8l-9-5-9 5 9 5 9-5z"></path><path d="M3 8v8l9 5 9-5V8"></path><path d="M12 13v8"></path></svg>
+        <span style="font-size: 15px; font-weight: 600; line-height: 1.35;">Préparé à la commande, et on vous le dit</span>
+      </div>
+    </div>
+    <!-- ACCORDEONS MOBILE -->
+  </div>
+</div>
+</div>
+
+<div data-ch-fin="fiche"></div>
+</div>
+
+{% schema %}
+{ "name": "CH Fiche Produit", "settings": [], "presets": [{ "name": "CH Fiche Produit" }] }
+{% endschema %}

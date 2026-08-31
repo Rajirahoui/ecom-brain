@@ -116,3 +116,41 @@ Aujourd'hui ça a fonctionné par accident, parce que le fichier a été remplac
 Deuxième effet, celui qui se voit : Shopify sert ces URL avec `cache-control: max-age=31557600`, soit un an. Un navigateur qui a chargé l'ancienne version la garde. **Après tout remplacement d'image sur cette fiche, il faut aligner le `?v=` de la section sur celui de l'admin**, sinon seul un visiteur neuf voit la nouvelle. Fait le 31/08 pour `chatelier-massif-04-avis.png`.
 
 Correctif de fond non fait : basculer la galerie du Massif sur `product.media`, comme les 4 autres sections de fiche.
+
+## 🧩 Accordéons de fiche : la cause n'était pas les accordéons (31/08)
+
+Signalé par Raji : deux accordéons seulement sur certaines fiches, « Livraison » et « Retours ».
+
+**Cause.** `templates/product.ch-produit.json` déclarait `main: ch-fiche-bundle`. Les huit fiches
+arbres et accessoires rendaient donc la **fiche bundle**, pas le socle. Son jeu d'accordéons vaut
+« Dimensions » si `specs.dimensions` existe, « L'arbre Le Massif en détail » si `product.type == 'Bundle'`,
+puis Livraison et Retours. Un arbre n'est pas un Bundle et six produits sur huit n'avaient pas de cotes :
+il restait deux accordéons. Les quatre autres templates pointaient chacun sur leur section de famille.
+
+**Corrigé.** Les cinq templates (`ch-produit`, `ch-bundle`, `ch-griffoir`, `ch-mural`, `ch-piece`)
+pointent tous sur `ch-fiche-produit`, le socle unique. Les metafields `fiche.*` ont été écrits sur les
+vingt produits au passage, sans quoi la buybox du socle serait partie sans bénéfices. `check_fiches.py`
+passe sur les treize fiches ACTIVE, ordre de buybox compris.
+
+**Deux blocs bannis retirés du socle.** « Ce qu'il a, en détail » et « Ce que nous ne savons pas encore »
+sortaient encore de la description ; ils sont remplacés par **« Matières & entretien »**, piloté par un
+nouveau metafield `specs.matieres`. Écriture par `build-theme/specs_fiche.py` et `specs_contenu.json`.
+
+**Ce qui reste, et qui n'est pas un travail de thème.** Le socle rend quatre accordéons quand la donnée
+existe. Elle n'existe pas partout, et une cote ne s'invente pas :
+
+| Fiche | Accordéons | Ce qui manque |
+|---|---|---|
+| arbre 184 cm | 4 | rien |
+| arbre 170 cm | 4 | rien |
+| arbre compact | 3 | matières, non publiées par le fournisseur |
+| arbre sol-plafond, double niche, nid | 2 | cotes et matières, aucun relevé |
+| griffoirs feuille et souris, parcours 3 et 5, composition | 2 | cotes et matières, aucun relevé |
+| herbe séchée, jouet | 2 | sans objet, ce sont des consommables |
+
+Relever ces champs chez le fournisseur les fait apparaître seuls : metafield rempli, accordéon rendu.
+Metafield vide, accordéon absent. Aucune valeur devinée n'entre là.
+
+**Sections orphelines.** `ch-fiche-bundle`, `ch-fiche-griffoir`, `ch-fiche-mural` et `ch-fiche-piece`
+restent sur le thème mais ne sont plus montées par aucun template. Elles servent de filet de retour
+arrière. À supprimer quand le socle aura tenu quelques jours (Task 12 du plan socle).
