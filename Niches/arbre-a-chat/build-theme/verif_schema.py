@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Verifie le JSON-LD Produit de la fiche.
+
+La page promet trente jours satisfait ou rembourse, port compris. Le schema
+doit dire la meme chose : Merchant Center compare les deux et refuse la
+contradiction.
+"""
+import sys
+from pathlib import Path
+
+S = (Path(__file__).parent / "snippets" / "ch-schema.liquid").read_text(encoding="utf-8")
+
+ATTENDU = [
+    ('"merchantReturnDays": 30', "la fenetre de retour doit dire 30 jours, comme la page"),
+    ("schema.org/FreeReturn", "le retour est annonce port compris sur la page"),
+    ('"@type": "OfferShippingDetails"', "shippingDetails manque, Merchant Center le demande"),
+    ('"priceValidUntil"', "priceValidUntil manque"),
+]
+INTERDIT = [
+    ('"merchantReturnDays": 14', "contredit les 30 jours de la page"),
+    ("ReturnFeesCustomerResponsibility", "contredit le port compris de la page"),
+]
+
+
+def main():
+    rate = 0
+    for aiguille, pourquoi in ATTENDU:
+        if aiguille in S:
+            print(f"  ok    present : {aiguille}")
+        else:
+            rate += 1
+            print(f"  RATE  attendu absent : {aiguille} ({pourquoi})")
+    for aiguille, pourquoi in INTERDIT:
+        if aiguille in S:
+            rate += 1
+            print(f"  RATE  interdit present : {aiguille} ({pourquoi})")
+        else:
+            print(f"  ok    absent : {aiguille}")
+    total = len(ATTENDU) + len(INTERDIT)
+    print(f"{total - rate}/{total} checks passes")
+    return 1 if rate else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
