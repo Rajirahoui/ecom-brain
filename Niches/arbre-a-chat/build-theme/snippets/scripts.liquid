@@ -1,0 +1,138 @@
+{% doc %}
+  Renders all global scripts, module preloads, and importmaps for the theme.
+
+  @param {object} [product] - The product object, available on product pages.
+{% enddoc %}
+
+{% comment %}
+  ELAGAGE PERFORMANCE, 2026-08-31.
+
+  Ce store n'utilise aucune section Horizon native : toutes les sections sont
+  maison (ch-*). Le theme chargeait pourtant sa bibliotheque complete sur chaque
+  page. Recensement des elements custom presents dans le DOM de l'accueil, de la
+  fiche et de la collection : les modules ci-dessous n'avaient AUCUN element a
+  piloter, soit ~325 Ko de source et ~35 requetes pour zero ligne executee.
+
+  RETIRES :
+    accordion-custom.js
+    anchored-popover.js
+    cart-discount.js
+    component-quantity-selector.js
+    dialog.js
+    floating-panel.js
+    fly-to-cart.js
+    layered-slideshow.js
+    localization.js
+    media-gallery.js
+    media.js
+    morph.js
+    overflow-list.js
+    paginated-list-aspect-ratio.js
+    paginated-list.js
+    popover-polyfill.js
+    price-per-item.js
+    product-card.js
+    product-form.js
+    product-inventory.js
+    product-price.js
+    product-sku.js
+    quick-add.js
+    recently-viewed-products.js
+    rte-formatter.js
+    scrolling.js
+    section-hydration.js
+    section-renderer.js
+    show-more.js
+    slideshow.js
+    sticky-add-to-cart.js
+    variant-picker.js
+    video-background.js
+    volume-pricing-info.js
+    volume-pricing.js
+
+  GARDES, et pourquoi :
+    utilities.js, component.js, focus.js, events.js
+        chaine d'imports de theme-drawer.js
+    theme-drawer.js (charge par snippets/theme-drawer.liquid)
+        tiroir du chat Shopify, conserve sur decision de Raji
+    standard-actions-override.js
+        branche l'action openCart de Shopify sur le tiroir maison
+    page-view-event.js    analytics Shopify
+    view-transitions.js   transitions de navigation
+    auto-close-details.js accordeons <details> des sections maison
+
+  POUR EN REMETTRE UN : rajouter sa balise <script src> ci-dessous ET son entree
+  dans l'importmap. Les deux sont necessaires, une seule ne suffit pas.
+{% endcomment %}
+
+<script type="importmap">
+  {
+    "imports": {
+      "@theme/component": "{{ 'component.js' | asset_url }}",
+      "@theme/events": "{{ 'events.js' | asset_url }}",
+      "@shopify/events": "https://cdn.shopify.com/storefront/standard-events.js",
+      "@theme/focus": "{{ 'focus.js' | asset_url }}",
+      "@theme/utilities": "{{ 'utilities.js' | asset_url }}"
+    }
+  }
+</script>
+
+{%- comment -%}
+  Branche les actions standard de Shopify (openCart, updateCart) sur le tiroir
+  panier maison. Les scripts de type module s'executent dans l'ordre du document,
+  donc celui-ci passe apres le bundle standard-actions charge dans <head>.
+{%- endcomment -%}
+<script
+  src="{{ 'standard-actions-override.js' | asset_url }}"
+  type="module"
+></script>
+
+<script
+  src="{{ 'page-view-event.js' | asset_url }}"
+  type="module"
+  defer
+></script>
+
+<script
+  src="{{ 'view-transitions.js' | asset_url }}"
+  async
+  {% if settings.page_transition_enabled or settings.transition_to_main_product %}
+    blocking="render"
+  {% endif %}
+></script>
+
+<link rel="modulepreload" href="{{ 'utilities.js' | asset_url }}" fetchpriority="low">
+<link rel="modulepreload" href="{{ 'component.js' | asset_url }}" fetchpriority="low">
+<link rel="modulepreload" href="{{ 'focus.js' | asset_url }}" fetchpriority="low">
+<link rel="modulepreload" href="{{ 'events.js' | asset_url }}" fetchpriority="low">
+
+<script
+  src="{{ 'auto-close-details.js' | asset_url }}"
+  defer="defer"
+></script>
+
+<script>
+  const Theme = {
+    translations: {
+      placeholder_image: `{{ 'content.placeholder_image' | t }}`,
+      added: `{{ 'actions.added' | t }}`,
+      recipient_form_fields_visible: `{{ 'content.recipient_form_fields_visible' | t }}`,
+      recipient_form_fields_hidden: `{{ 'content.recipient_form_fields_hidden' | t }}`,
+      recipient_form_error: `{{ 'content.recipient_form_error' | t }}`,
+      items_added_to_cart_one: `{{ 'content.items_added_to_cart.one' | t }}`,
+      items_added_to_cart_other: `{{ 'content.items_added_to_cart.other' | t }}`,
+      cart_count: `{{ 'accessibility.cart_count' | t }}`,
+    },
+    routes: {
+      cart_add_url: '{{ routes.cart_add_url | append: '.js' }}',
+      cart_change_url: '{{ routes.cart_change_url }}',
+      cart_update_url: '{{ routes.cart_update_url }}',
+      cart_url: '{{ routes.cart_url }}',
+      predictive_search_url: '{{ routes.predictive_search_url }}',
+      search_url: '{{ routes.search_url }}',
+    },
+    template: {
+      name: '{{ template }}',
+    },
+  };
+</script>

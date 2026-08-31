@@ -439,3 +439,124 @@ Sur G4 comme sur G3, des images sont apparues sans texte alternatif après ma mi
 fois elles ont été prises pour une resynchronisation d'app **et supprimées à tort**. Ce sont des ajouts
 de Raji. Elles sont remises sur G4, et sur G3 elles ont simplement reçu un texte alternatif. **Règle :
 un média inattendu sur une fiche se documente, il ne se supprime pas.**
+
+
+## 16. A6 débloqué, puis arrêté par le quota
+
+**Le verrou d'A6 s'est levé par la galerie fournisseur.** Récoltée par Googlebot sur
+`1005010285586174`, elle confirme que le vendeur propose le **même objet en camel**, sans un seul
+caractère imprimé, là où la variante verte porte « LUCK » et « shovel shit to the old » dans le feutre.
+Le packshot camel est fait et il est propre : `assets/chat-a6-nid/01-packshot.png`.
+
+> [!danger] Condition avant publication d'A6
+> La fiche n'a **aucune option de coloris**, une seule variante `Default Title`. Le mapping DSERS doit
+> être **verrouillé sur le camel**, sinon la galerie montre un objet et le client en reçoit un autre,
+> couvert d'inscriptions anglaises vulgaires. **Aucune cote n'est gravée** sur la série pour la même
+> raison : la planche fournisseur donne 60 cm et 90 cm selon le module, et le module vendu n'est pas
+> tranché.
+
+**A6 est terminé : 10 slides**, `assets/chat-a6-nid/`, branchées sur la fiche, photos fournisseur
+retirées. La production avait d'abord buté sur le **quota d'images du compte ChatGPT Plus**, atteint
+après une centaine de générations dans la journée. Après le reset, la conversation d'origine rendait
+encore « erreur temporaire du service d'images » : **repartir dans un fil neuf a suffi**, en rejoignant
+le packshot camel déjà validé comme verrou produit.
+
+### M3 : le verrou ne se lèvera pas sur cette référence
+
+Galerie complète récoltée par Googlebot sur `1005011761871992` : six images, toutes des plans de gamme.
+La référence est une **annonce multi-variantes de tout un système mural** (poteaux, étagères, échelles,
+hamacs), où le hamac n'est qu'une variante et n'est jamais photographié seul. Ce n'est pas un problème
+d'images, c'est une **référence à re-sourcer** sur une annonce mono-produit. Le bundle « Le mur complet »
+attend la même chose.
+
+### Incident de pilotage, et ce qu'il a coûté
+
+Trois pannes en chaîne sur le navigateur, dans cet ordre : les onglets du Chrome de debug se sont
+fermés, `browser.close()` de Playwright sur une connexion CDP **tuait Chrome** à chaque fin de script,
+puis la connexion a commencé à refuser `Browser.setDownloadBehavior`. La tentative de faire lancer
+Chrome **par Playwright** sur le même profil a **déconnecté la session ChatGPT**, qu'il a fallu rouvrir
+à la main. Corrections en place : plus aucun `browser.close()`, relance automatique de Chrome quand le
+CDP ne rend plus d'onglet, et reprise sur échec de connexion.
+
+
+## 17. État au 31/08 au soir
+
+**90 slides produites.** Treize fiches ACTIVE portent une galerie CHATELIER complète, zéro photo
+fournisseur brute, zéro texte alternatif manquant sur tout le catalogue.
+
+| Statut | SKU | Médias |
+|---|---|---|
+| ACTIVE | MASSIF-01 | 12 |
+| ACTIVE | A1, A2, A3, A4, A5 | 10 chacun |
+| ACTIVE | G4-SOURIS | 7 |
+| ACTIVE | G3-FEUILLE | 6 |
+| ACTIVE | M1-PARCOURS3, M2-PARCOURS5 | 6 chacun |
+| ACTIVE | BUNDLE-COMPO | 5 |
+| ACTIVE | B1-HERBE, CADEAU-JOUET | 4 chacun |
+| DRAFT | A6-NID | 10, prêt, **sous condition de variante** |
+| DRAFT | M3-HAMAC | 4 photos fournisseur, verrou impossible sur cette référence |
+| DRAFT | BUNDLE-MUR, BUNDLE-SALON, BUNDLE-DURA, G1, G5, P1 | composants manquants ou zéro photo |
+
+**Ce qui reste à faire n'est plus du travail d'image, c'est du sourcing** : une référence mono-produit
+pour le hamac, une nouvelle réf pour G1 et G5, et la pièce d'usure P1 qui n'existe pas encore. Les trois
+bundles suivent leurs composants.
+
+
+## 18. M3 débloqué par un changement de référence, 31/08
+
+**La référence du hamac change.** `1005011761871992` est définitivement écartée : c'est une annonce
+multi-variantes de tout un système mural, le hamac n'y est jamais photographié seul, donc aucun verrou
+produit n'était constituable. Remplacée par **`1005006860586828`**, validée par Raji.
+
+| | Ancienne | Nouvelle |
+|---|---|---|
+| Nature | variante d'une gamme murale en pin | **mono-produit** |
+| Objet | hamac bois et textile | coque ronde en **maille noire respirante**, arceau souple, **équerre acier**, **pliable** |
+| Cotes publiées | aucune | **42 cm de diamètre, platine 11 × 6,5 cm, charge annoncée 13,6 kg** |
+| Coût | 18,19 € | **10,69 €** |
+| Multiplicateur à 49,90 € | ×2,74 | **×4,67** |
+| Ventes affichées | 242 | 23 |
+
+**Les deux réserves sont assumées** : le produit est **noir**, hors palette crème, et sa preuve de vente
+est faible. En face, c'est le seul hamac de la niche qui offre un verrou produit propre **et** des cotes
+publiées, donc le seul qui passe la règle des cotes du § 6. Son pliage donne en plus un angle qui parle
+au persona petit appartement.
+
+**6 slides produites**, `assets/chat-m3-hamac/`, dont **deux infographies CHATELIER rendues par code** :
+« Ouvert, ou replié » composée de deux photos, et la planche de cotes. La charge est écrite
+« annoncée par le fabricant », jamais comme une mesure à nous.
+
+**La fiche a été corrigée** : elle disait « Hamac mural en bois et textile », ce qui devenait faux. Elle
+décrit maintenant la maille, l'équerre acier, le pliage et les cotes, avec la réserve sur la charge. La
+copy complète reste à écrire à l'étape 5.
+
+> [!warning] À faire avant publication
+> Le mapping DSERS de `CHAT-M3-HAMAC` pointe encore sur l'ancienne référence. Il doit être **repointé sur
+> `1005006860586828`**, sinon la galerie montre un objet et le client en reçoit un autre. Même nature de
+> risque que la variante camel d'A6.
+
+Le bundle « Le mur complet · parcours + hamac » est débloqué du même coup : ses deux composants ont
+maintenant une galerie.
+
+
+## 19. État au 31/08, fin de passe
+
+**103 slides produites, 126 médias sur le store.** Quatorze fiches ACTIVE et trois DRAFT portent une
+galerie CHATELIER. Aucune photo fournisseur brute ne reste sur une fiche, aucun texte alternatif ne
+manque nulle part.
+
+**Il ne reste que trois fiches sans galerie, et aucune n'est bloquée par les images :**
+
+| SKU | Ce qui manque |
+|---|---|
+| CHAT-G1-POTEAU42 | référence à re-sourcer, sortie au prix barré (×1,49). Zéro photo |
+| CHAT-G5-PLANCHE2 | référence à re-sourcer (×1,38). Zéro photo |
+| CHAT-P1-POTEAU | la pièce d'usure white-label n'existe pas encore chez le fournisseur |
+
+Les deux bundles qui restent à 2 médias, Salon et Durabilité, contiennent précisément G1 et P1 : ils se
+débloqueront avec eux.
+
+> [!warning] Deux mappings DSERS à verrouiller avant toute publication
+> **A6** doit pointer sur la variante **camel**, **M3** sur la nouvelle référence `1005006860586828`.
+> Dans les deux cas la galerie montre le bon objet et le mapping montre encore l'ancien. C'est le seul
+> écart entre ce qui est affiché et ce qui serait expédié.

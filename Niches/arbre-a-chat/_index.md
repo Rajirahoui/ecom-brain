@@ -2,7 +2,7 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "Passe SEO 7a terminée le 31/08 : H1 unique et keywordé sur 36/36 pages, titles et metas, JSON-LD complet, maillage 2 liens minimum, blog conseils ouvert avec le guide Maine Coon migré en 301, plan de site HTML, frontpage et blog vide en noindex, graphie de marque unifiée, audit GEO écrit. Auditeur : 109 échecs -> 10, tous des pages de service ou les 2 gestes manuels dus (title et meta de l'accueil dans Préférences, slide avis de Le Massif à reconfirmer). Prochaine étape : SHIP GATE."
+etape_suivante: "103 slides CHATELIER, 126 médias sur le store, 17 fiches habillées. Ne restent sans galerie que G1, G5 et P1, qui attendent un sourcing, plus les 2 bundles qui les contiennent. AVANT PUBLICATION : verrouiller le mapping DSERS d'A6 sur la variante camel et celui de M3 sur la nouvelle réf 1005006860586828. Prochaine : copy étape 5 puis SHIP GATE."
 store_url: "vzfbgt-k0.myshopify.com"
 produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
@@ -41,6 +41,11 @@ tags: [ecom, niche]
 - `assets/chat-m2-parcours5/` — 6 slides le 30/08, en ligne
 - `assets/chat-b1-herbe/` — 4 slides le 30/08, en ligne
 - `assets/chat-cadeau-jouet/` — 4 slides le 30/08, en ligne
+- `assets/chat-a2-170/`, `chat-a3-solplafond/`, `chat-a4-compact/`, `chat-a5-duo/` — 10 slides chacun le 31/08, en ligne
+- `assets/chat-g3-feuille/`, `chat-m1-parcours3/`, `chat-bundle-compo/` — le 31/08, en ligne
+- `assets/chat-a6-nid/` — 10 slides le 31/08, variante camel, sous condition de mapping
+- `assets/chat-m3-hamac/` — 6 slides le 31/08 sur une NOUVELLE référence mono-produit
+- `assets/chat-bundle-mur/` — le mur complet, le 31/08
 - [[GEO — Audit citabilité]] — checklist § 10 remplie, décisions robots et llms écrites
 - [[SEO — Carte mots-clés]] — contrat mot-clé vers URL, volumes Ubersuggest datés du 30/08
 - `SEO — Plan d'implémentation (2026-08-30)` — les 10 tâches de la passe 7a

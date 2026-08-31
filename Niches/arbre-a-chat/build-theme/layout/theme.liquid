@@ -185,13 +185,18 @@
       </footer>
     </div>
 
-    {% render 'cart-drawer', render_wrapper: true %}
+    {%- comment -%}
+      ELAGAGE PERFORMANCE, 2026-08-31. Trois rendus retires, aucun n'etait
+      atteignable depuis les sections maison :
+        - 'cart-drawer'    tiroir panier Horizon, jamais declenche : le tiroir
+                           reel est .ch-cart-drawer dans sections/ch-header.liquid
+        - 'search-modal'   modal de recherche predictive, ~13 Ko de HTML par page
+                           avec 5 fiches produit prechargees ; l'entete pointe
+                           vers /search en navigation normale
+        - 'quick-add-modal' ajout rapide, aucune carte produit Horizon sur le site
+
+      'theme-drawer' reste : c'est l'infrastructure du tiroir de chat Shopify.
+    {%- endcomment -%}
     {% render 'theme-drawer' %}
-
-    {% render 'search-modal' %}
-
-    {% if settings.quick_add or settings.mobile_quick_add %}
-      {% render 'quick-add-modal' %}
-    {% endif %}
   </body>
 </html>

@@ -2,7 +2,7 @@
 <div class="ch-hd{% if request.page_type == 'index' %} ch-hd--overlay{% endif %}">
 
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
-    <span style="font-weight: 700; color: #7FC98F;">LIVRAISON OFFERTE</span>
+    <span style="font-weight: 700; color: #FDFBF7;">LIVRAISON OFFERTE</span>
   </div>
 
   <div class="ch-hd-bar">
@@ -12,13 +12,17 @@
     </button>
     <a href="/" class="ch-hd-logo" style="font-family: 'Young Serif', Georgia, serif; font-size: 26px; letter-spacing: 0.12em; color: inherit;">CHATELIERS</a>
     <nav class="ch-hd-nav">
-      <div class="ch-hd-item ch-hd-item--mega">
-        <a href="/collections/arbres-a-chat" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Arbres à chat</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></a>
+      <div class="ch-hd-item ch-hd-item--mega" data-mega-trigger="arbres">
+        <a href="/collections/arbres-a-chat" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Arbres à chat</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
       </div>
-      <a href="/collections/griffoirs" style="color: inherit;">Griffoirs</a>
-      <a href="/pages/guide-maine-coon" style="color: inherit;">Conseils</a>
+      <div class="ch-hd-item ch-hd-item--mega" data-mega-trigger="muraux">
+        <a href="/collections/arbres-muraux" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Arbres muraux</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+      </div>
+      <div class="ch-hd-item ch-hd-item--mega" data-mega-trigger="griffoirs">
+        <a href="/collections/griffoirs" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Griffoirs</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+      </div>
+      <a href="/blogs/conseils" style="color: inherit;">Conseils</a>
       <a href="/pages/notre-histoire" style="color: inherit;">Notre histoire</a>
-      <a href="/pages/contact" style="color: inherit;">Contact</a>
     </nav>
     <div class="ch-hd-icons">
       <a href="/search" aria-label="Recherche" style="color: inherit;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></a>
@@ -28,127 +32,69 @@
    </div>
   </div>
 
-  <div class="ch-mega">
-  <div style="background: #FDFBF7; border-top: 1px solid #E2D7C3; border-bottom: 1px solid #E2D7C3; box-shadow: 0 24px 40px -24px rgba(43,31,20,0.35); padding: 40px 0 26px 0;"><div style="max-width: 1280px; margin: 0 auto; padding: 0 32px;">
-    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 44px;">
+  {% render 'ch-mega-panneau',
+     cle: 'arbres', handle_col: 'arbres-a-chat',
+     lab: 'Tous les arbres, posés au sol', mot: 'arbres',
+     handle_reco: 'le-massif',
+     reco_note: "Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*" %}
 
-      <!-- Colonne 1 : par modèle -->
-      <div style="display: flex; flex-direction: column; gap: 22px;">
-        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">PAR MODÈLE</div>
-        <div style="display: flex; flex-direction: column; gap: 18px;">
-          <a href="/products/le-massif" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Le Massif</span>
-            <span style="font-size: 13px; color: #8A7860;">Réglable 144 à 180 cm, niche et perchoirs*</span>
-          </div></a>
-          <a href="/collections/arbres-muraux" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Le Parcours · 3 éléments</span>
-            <span style="font-size: 13px; color: #8A7860;">Mural, plan de pose inclus*</span>
-          </div></a>
-          <a href="/collections/arbres-muraux" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Le Grand Parcours · 5 éléments</span>
-            <span style="font-size: 13px; color: #8A7860;">Le mur entier, marches et hamac*</span>
-          </div></a>
-        </div>
-        <div style="border-top: 1px solid #E2D7C3; padding-top: 16px; display: flex; align-items: center; gap: 7px;">
-          <a href="/collections/arbres-a-chat" style="font-size: 14px; font-weight: 600; color: #B4532A;">Voir les 3 arbres</a>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"></path><path d="M13 6l6 6-6 6"></path></svg>
-        </div>
-      </div>
+  {% render 'ch-mega-panneau',
+     cle: 'muraux', handle_col: 'arbres-muraux',
+     lab: 'Les parcours à fixer au mur', mot: 'parcours',
+     handle_reco: 'parcours-mural-5-elements',
+     reco_note: 'Pin massif : maisonnette, poteau sisal, échelle' %}
 
-      <!-- Colonne 2 : par besoin -->
-      <div style="display: flex; flex-direction: column; gap: 22px;">
-        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">PAR BESOIN</div>
-        <div style="display: flex; flex-direction: column; gap: 18px;">
-          <a href="/pages/guide-maine-coon" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Pour un grand chat</span>
-            <span style="font-size: 13px; color: #8A7860;">Diamètre de poteau et charge publiés</span>
-          </div></a>
-          <a href="/products/le-massif#ch-etages" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Pour plusieurs chats</span>
-            <span style="font-size: 13px; color: #8A7860;">Un sommet, un large couchage, une niche</span>
-          </div></a>
-          <a href="/products/le-massif#ch-dimension" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Pour un petit espace</span>
-            <span style="font-size: 13px; color: #8A7860;">Empreinte au sol donnée au centimètre</span>
-          </div></a>
-          <a href="/products/le-massif#ch-sisal" style="color: inherit;"><div style="display: flex; flex-direction: column; gap: 3px;">
-            <span style="font-size: 15.5px; font-weight: 600;">Pour sauver le canapé</span>
-            <span style="font-size: 13px; color: #8A7860;">Sisal pleine hauteur, poteau remplaçable*</span>
-          </div></a>
-        </div>
-      </div>
+  {% render 'ch-mega-panneau',
+     cle: 'griffoirs', handle_col: 'griffoirs',
+     lab: 'Tous les griffoirs', mot: 'griffoirs',
+     handle_reco: 'composition-feuille-souris',
+     reco_note: 'Les deux motifs posés ensemble sur la zone que le chat a choisie' %}
 
-      <!-- Colonne 3 : le plus choisi -->
-      <div style="display: flex; flex-direction: column; gap: 22px;">
-        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">CELUI QUE JE RECOMMANDE</div>
-        <a href="/products/le-massif" style="color: inherit;"><div style="background: #EDE4D3; border-radius: 14px; overflow: hidden; display: flex;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677" alt="Le Massif, arbre à chat en bois et sisal" style="width: 124px; height: 100%; min-height: 168px; object-fit: cover; display: block;">
-          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; justify-content: center;">
-            <span style="font-size: 15.5px; font-weight: 700;">Le Massif</span>
-            <span style="font-size: 13px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*</span>
-            <div style="display: flex; align-items: baseline; gap: 8px;">
-              <span style="font-size: 16px; font-weight: 700;">279,00 €</span>
-              
-            </div>
-            
-          </div>
-        </div></a>
-        <div style="display: flex; flex-direction: column; gap: 10px;">
-          <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">PIÈCES DE RECHANGE</div>
-          <div style="display: flex; flex-direction: column; gap: 8px;">
-            <div style="display: flex; justify-content: space-between; align-items: baseline;">
-              <a href="/collections/pieces-de-rechange" style="color: inherit; font-size: 14px; font-weight: 500;">Poteau sisal</a>
-              <span style="font-size: 13px; color: #8A7860;">14,90 €</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: baseline;">
-              <a href="/collections/pieces-de-rechange" style="color: inherit; font-size: 14px; font-weight: 500;">Housse de plateforme</a>
-              <span style="font-size: 13px; color: #8A7860;">14,90 €</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Colonne 4 : notre histoire -->
-      <div style="display: flex; flex-direction: column; gap: 22px;">
-        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">À DÉCOUVRIR</div>
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692" alt="Assemblage du bois, vis apparente" style="width: 100%; height: 168px; object-fit: cover; border-radius: 14px; display: block;">
-          <div style="display: flex; flex-direction: column; gap: 8px;">
-            <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; line-height: 1.2; color: #2B1F14; text-wrap: pretty;">J'ai deux chats, et un canapé en moins.</span>
-            <span style="font-size: 13.5px; line-height: 1.5; color: #5C4B3A;">Pourquoi cette boutique existe, ce que je refuse de vendre, et les trois endroits où vous pouvez le vérifier.</span>
-            <div style="display: flex; align-items: center; gap: 7px; padding-top: 2px;">
-              <a href="/pages/notre-histoire" style="font-size: 14px; font-weight: 600; color: #B4532A;">Lire notre histoire</a>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"></path><path d="M13 6l6 6-6 6"></path></svg>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Bandeau réassurance du panneau -->
-    <div style="border-top: 1px solid #E2D7C3; margin-top: 34px; padding-top: 20px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;">
-      <div style="display: flex; align-items: center; gap: 10px;">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-9 9H5v-7z"></path><path d="M13 8l3 3"></path></svg>
-        <span style="font-size: 13px; font-weight: 500;">Cotes publiées : hauteur, empreinte, diamètre</span>
-      </div>
-      <div style="display: flex; align-items: center; gap: 10px;">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle></svg>
-        <span style="font-size: 13px; font-weight: 500;">Livraison offerte, expédié de France*</span>
-      </div>
-      <div style="display: flex; align-items: center; gap: 10px;">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.7"></path><path d="M3 20v-5h5"></path></svg>
-        <span style="font-size: 13px; font-weight: 500;">30 jours pour changer d'avis*</span>
-      </div>
-      <div style="display: flex; align-items: center; gap: 10px;">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
-        <span style="font-size: 13px; font-weight: 500;">Pièces d'usure vendues à l'unité*</span>
-      </div>
-    </div>
-  </div></div>
-
-  </div>
   <div class="ch-mega-backdrop"></div>
+
+  <dialog class="ch-cart-drawer" aria-label="Panier">
+    <div style="display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border-bottom: 1px solid #E2D7C3;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="font-size: 15px; font-weight: 700; letter-spacing: 0.1em;">PANIER</span>
+        <span class="ch-cart-count" style="background: #2B1F14; color: #FDFBF7; font-size: 11.5px; font-weight: 700; min-width: 20px; height: 20px; border-radius: 999px; display: flex; align-items: center; justify-content: center; padding: 0 6px;">{{ cart.item_count }}</span>
+      </div>
+      <button class="ch-cart-close" aria-label="Fermer" style="background: none; border: 0; cursor: pointer; padding: 4px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div style="position: relative; height: 96px; overflow: hidden; flex-shrink: 0;">
+      <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-salon.jpg?v=1788034694" alt="Arbre CHATELIERS dans un salon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;">
+      <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24,16,9,0.86) 0%, rgba(24,16,9,0.62) 55%, rgba(24,16,9,0.12) 100%);"></div>
+      <div style="position: relative; height: 100%; padding: 0 20px; display: flex; flex-direction: column; justify-content: center; gap: 7px;">
+        <div style="font-size: 15px; font-weight: 700; color: #FDFBF7; line-height: 1.25;">Chaque arbre = <a href="/pages/guide-7-premiers-jours" style="color: #E9A87C;">le guide des 7 premiers jours offert</a></div>
+        <div style="display: flex; align-items: center; gap: 7px;">
+          <span style="font-size: 12px; color: #E6DBC9;">Lisible en ligne, envoyé avec chaque arbre</span>
+        </div>
+      </div>
+    </div>
+    <div style="padding: 14px 24px 12px 24px; display: flex; flex-direction: column; gap: 8px; flex-shrink: 0;">
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2B7A3F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
+        <span style="font-size: 13px; font-weight: 600; color: #2B7A3F;">Livraison offerte, elle est déjà comptée dans votre total</span>
+      </div>
+      <div style="height: 4px; background: #2B7A3F; border-radius: 999px;"></div>
+    </div>
+    <div class="ch-cart-items" style="flex-grow: 1; overflow-y: auto; border-top: 1px solid #E2D7C3;"></div>
+    <div style="border-top: 1px solid #E2D7C3; padding: 16px 24px 20px 24px; display: flex; flex-direction: column; gap: 12px; flex-shrink: 0; background: #FDFBF7;">
+      <div style="display: flex; justify-content: space-between; font-size: 13.5px; color: #5C4B3A;">
+        <span>Livraison</span><span style="color: #2B7A3F; font-weight: 700;">Offerte</span>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <span style="font-size: 15px; font-weight: 700;">Total estimé</span>
+        <span style="font-size: 20px; font-weight: 700;"><span class="ch-cart-total">{{ cart.total_price | money_with_currency | remove: ' EUR' }}</span> <span style="font-size: 11px; color: #8A7860; font-weight: 600;">TTC</span></span>
+      </div>
+      <a href="/checkout" class="ch-cart-checkout"{% if cart.item_count == 0 %} aria-disabled="true" tabindex="-1"{% endif %} style="display: block; background: {% if cart.item_count == 0 %}#DCD2C2{% else %}#B4532A{% endif %}; color: {% if cart.item_count == 0 %}#8A7860{% else %}#FDFBF7{% endif %}; text-align: center; padding: 16px 24px; border-radius: 12px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em;{% if cart.item_count == 0 %} pointer-events: none;{% endif %}">Commander</a>
+      <div style="display: flex; justify-content: center; gap: 18px; font-size: 11.5px; color: #5C4B3A; text-align: center;">
+        <span>Satisfait ou remboursé 30 j*</span><span>Paiement sécurisé, en une fois</span><span>Expédié de France*</span>
+      </div>
+      <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" loading="lazy" width="38" height="24" style="height: 24px; width: auto; display: block; border-radius: 4px;">{% endfor %}</div>
+    </div>
+  </dialog>
 
   <div class="ch-drawer" style="display: none;">
     <div style="position: fixed; inset: 0; z-index: 200; background: #FDFBF7; overflow-y: auto;">
@@ -169,39 +115,11 @@
       </div>
   <div style="padding: 10px 16px 0 16px; display: flex; flex-direction: column;">
 
-    <!-- Arbres à chat, déplié -->
-    <div style="display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid #E2D7C3;">
-      <span style="font-size: 18px; font-weight: 700; color: #B4532A;">Arbres à chat</span>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"></path></svg>
-    </div>
-    <div style="background: #F5EFE6; border-bottom: 1px solid #E2D7C3; padding: 6px 14px; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; justify-content: center; height: 56px; gap: 2px; border-bottom: 1px solid #E7DDCB;">
-        <a href="/products/le-massif" style="color: inherit; font-size: 15.5px; font-weight: 600;">Le Massif</a>
-        <span style="font-size: 12.5px; color: #8A7860;">Réglable 144 à 180 cm, niche et perchoirs*</span>
-      </div>
-      <div style="display: flex; flex-direction: column; justify-content: center; height: 56px; gap: 2px; border-bottom: 1px solid #E7DDCB;">
-        <a href="/collections/arbres-muraux" style="color: inherit; font-size: 15.5px; font-weight: 600;">Le Parcours · 3 éléments</a>
-        <span style="font-size: 12.5px; color: #8A7860;">Mural, plan de pose inclus*</span>
-      </div>
-      <div style="display: flex; flex-direction: column; justify-content: center; height: 56px; gap: 2px; border-bottom: 1px solid #E7DDCB;">
-        <a href="/collections/arbres-muraux" style="color: inherit; font-size: 15.5px; font-weight: 600;">Le Grand Parcours · 5 éléments</a>
-        <span style="font-size: 12.5px; color: #8A7860;">Le mur entier, marches et hamac*</span>
-      </div>
-      <div style="display: flex; align-items: center; height: 52px; gap: 7px;">
-        <a href="/collections/arbres-a-chat" style="font-size: 15px; font-weight: 600; color: #B4532A;">Voir les 3 arbres</a>
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"></path><path d="M13 6l6 6-6 6"></path></svg>
-      </div>
-    </div>
+    {% render 'ch-drawer-famille', handle_col: 'arbres-a-chat', titre: 'Arbres à chat', mot: 'arbres' %}
+    {% render 'ch-drawer-famille', handle_col: 'arbres-muraux', titre: 'Arbres muraux', mot: 'parcours' %}
+    {% render 'ch-drawer-famille', handle_col: 'griffoirs', titre: 'Griffoirs', mot: 'griffoirs' %}
 
-    <a href="/collections/griffoirs" style="color: inherit; text-decoration: none;"><div data-ch-row style="display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid #E2D7C3;">
-      <span style="font-size: 18px; font-weight: 700;">Griffoirs</span>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-    </div></a>
-    <a href="/collections/pieces-de-rechange" style="color: inherit; text-decoration: none;"><div data-ch-row style="display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid #E2D7C3;">
-      <span style="font-size: 18px; font-weight: 700;">Pièces de rechange</span>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-    </div></a>
-    <a href="/pages/guide-maine-coon" style="color: inherit; text-decoration: none;"><div data-ch-row style="display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid #E2D7C3;">
+    <a href="/blogs/conseils" style="color: inherit; text-decoration: none;"><div data-ch-row style="display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid #E2D7C3;">
       <span style="font-size: 18px; font-weight: 700;">Conseils</span>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
     </div></a>
@@ -225,7 +143,7 @@
 
   <div style="padding: 22px 16px 0 16px;">
     <a href="/pages/notre-histoire" style="color: inherit;"><div style="position: relative; border-radius: 16px; overflow: hidden;">
-      <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692" alt="Assemblage du bois, vis apparente" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+      <img decoding="async" width="1122" height="1402" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=1122" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=604 604w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=716 716w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=1122 1122w" sizes="(max-width: 989px) 358px, 604px" alt="Assemblage du bois, vis apparente" style="width: 100%; height: 200px; object-fit: cover; display: block;">
       <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(24,16,9,0) 26%, rgba(24,16,9,0.6) 60%, rgba(24,16,9,0.94) 100%);"></div>
       <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 18px 16px 18px; display: flex; flex-direction: column; gap: 6px;">
         <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #C9B99F;">NOTRE HISTOIRE</span>
@@ -238,12 +156,12 @@
   <div style="padding: 18px 16px 0 16px;">
     <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; padding-bottom: 10px;">CELUI QUE JE RECOMMANDE</div>
     <a href="/products/le-massif" style="color: inherit;"><div style="background: #EDE4D3; border-radius: 14px; overflow: hidden; display: flex; align-items: stretch;">
-      <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677" alt="Le Massif, arbre à chat en bois et sisal" style="width: 108px; object-fit: cover; display: block;">
+      <img decoding="async" width="716" height="716" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=267 267w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=534 534w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716 716w" sizes="(max-width: 989px) 358px, 267px" alt="Le Massif, arbre à chat en bois et sisal" style="width: 108px; object-fit: cover; display: block;">
       <div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; justify-content: center;">
         <span style="font-size: 15.5px; font-weight: 700;">Le Massif</span>
         <span style="font-size: 12.5px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*</span>
         <div style="display: flex; align-items: baseline; gap: 8px;">
-          <span style="font-size: 16px; font-weight: 700;">279,00 €</span>
+          <span style="font-size: 16px; font-weight: 700;">{{ all_products['le-massif'].price | money_without_currency }} €</span>
           
         </div>
       </div>
@@ -287,54 +205,532 @@
 .ch-hd-logo { text-decoration: none; }
 .ch-mega { display: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 61; }
 .ch-mega-backdrop { display: none; position: fixed; inset: 0; background: rgba(24,16,9,0.45); z-index: 55; }
-.ch-hd--open .ch-mega, .ch-hd--open .ch-mega-backdrop { display: block; }
+.ch-hd--open .ch-mega--on, .ch-hd--open .ch-mega-backdrop { display: block; }
 .ch-hd--open .ch-hd-bar { background: #F5EFE6 !important; color: #2B1F14 !important; border-bottom: 1px solid #E2D7C3; }
 .ch-hd--open .ch-hd-bar .ch-hd-logo { color: #2B1F14 !important; }
 .ch-mega { color: #2B1F14; }
 .ch-mega a { text-decoration: none; }
 .ch-drawer { color: #2B1F14; }
 .ch-drawer a { text-decoration: none; }
+.ch-dw-fam .ch-dw-tete[aria-expanded="true"] { color: #B4532A; }
+.ch-dw-fam .ch-dw-tete[aria-expanded="true"] .ch-dw-chev { transform: rotate(180deg); stroke: #B4532A; }
+.ch-dw-chev { transition: transform .18s ease; }
+@media (prefers-reduced-motion: reduce) { .ch-dw-chev { transition: none; } }
 /* accueil : header par-dessus le hero */
 .ch-hd--overlay .ch-hd-bar { position: absolute; z-index: 62; left: 0; right: 0; background: transparent; border-bottom: 0; color: #FDFBF7; }
 .ch-hd--overlay .ch-hd-bar .ch-hd-logo { color: #FDFBF7; }
 @media (max-width: 767px) {
   .ch-hd-bar { padding: 10px 14px; }
-  .ch-hd-inner { display: grid; grid-template-columns: 1fr auto 1fr; }
-  .ch-hd-logo { justify-self: center; }
-  .ch-hd-burger { justify-self: start; }
-  .ch-hd-icons { justify-self: end; }
+  .ch-hd-inner { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 10px; align-items: center; padding: 0; }
+  .ch-hd-logo { justify-self: center; font-size: 20px !important; letter-spacing: 0.08em !important; white-space: nowrap; }
+  .ch-hd-burger { justify-self: start; display: flex; }
+  .ch-hd-icons { justify-self: end; gap: 16px; flex-shrink: 0; }
   .ch-hd-nav { display: none; }
-  .ch-hd-burger { display: flex; }
   .ch-hd-account { display: none; }
-  .ch-hd-logo { font-size: 22px; }
   .ch-mega { display: none !important; }
 }
+@media (max-width: 359px) {
+  .ch-hd-logo { font-size: 17px !important; letter-spacing: 0.05em !important; }
+  .ch-hd-icons { gap: 13px; }
+}
 @media (min-width: 768px) { .ch-drawer { display: none !important; } }
+
+:root { --ch-drawer-w: 480px; }
+@media (max-width: 989px) { :root { --ch-drawer-w: 100vw; } }
+
+.ch-cart-drawer {
+  position: fixed; inset: unset; top: 0;
+  right: calc(-1 * var(--ch-drawer-w));
+  width: var(--ch-drawer-w); max-width: 100%;
+  height: 100dvh; max-height: none;
+  margin: 0; padding: 0;
+  border: 0; border-left: 1px solid #E2D7C3;
+  overflow: hidden;
+  background: #FDFBF7; color: #2B1F14;
+  flex-direction: column; z-index: 191;
+  font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+}
+.ch-cart-drawer[open] { display: flex; right: 0; }
+.ch-cart-drawer a { text-decoration: none; }
+.ch-cart-drawer::backdrop { background: rgba(24,16,9,0.15); }
+.ch-cart-drawer--opening { animation: ch-drawer-in 125ms cubic-bezier(0.16, 1, 0.3, 1); }
+.ch-cart-drawer--closing { animation: ch-drawer-out 125ms cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+@keyframes ch-drawer-in  { 0%  { right: calc(-1 * var(--ch-drawer-w)); } }
+@keyframes ch-drawer-out { to  { right: calc(-1 * var(--ch-drawer-w)); } }
+
+/* Retirer : poubelle, couvercle qui bascule au survol et se souleve au clic */
+.ch-rm { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; padding: 0; background: none; border: 0; cursor: pointer; color: #8A7860; transition: color 125ms cubic-bezier(0, 0, 0.2, 1); }
+.ch-rm:hover, .ch-rm:focus-visible { color: #2B1F14; }
+.ch-rm .remove-icon-top, .ch-rm .remove-icon-bottom { transition: transform 125ms cubic-bezier(0, 0, 0.2, 1); }
+.ch-rm:hover .remove-icon-top { transform: translate(-1.2px, 1.2px) rotate(-15deg); }
+.ch-rm:is(:hover, :active) .remove-icon-bottom { transform: translateY(1.2px); }
+.ch-rm.removing .remove-icon-bottom { transform: translateY(0); }
+.ch-rm.removing .remove-icon-top { animation: ch-rm-lid 125ms cubic-bezier(0, 0, 0.2, 1) forwards; }
+@keyframes ch-rm-lid { 50% { transform: translateY(-1.2px); } to { transform: translate(0); } }
+
+/* La vignette du produit qui vole vers l'icone panier */
+ch-fly {
+  --offset-y: 10px;
+  --x-timing: cubic-bezier(0.7, -5, 0.98, 0.5);
+  --y-timing: cubic-bezier(0.15, 0.57, 0.9, 1.05);
+  --scale-timing: cubic-bezier(0.85, 0.05, 0.96, 1);
+  display: block; position: fixed; left: 0; top: 0;
+  width: var(--width, 40px); height: var(--height, 40px);
+  z-index: 2000001; pointer-events: none;
+  border-radius: 10px; overflow: hidden;
+  background-color: #EDE4D3; background-size: cover; background-position: center;
+  opacity: 0;
+  translate: var(--start-x, 0) var(--start-y, 0);
+  transform: translate(-50%, -50%);
+  animation-name: ch-travel-x, ch-travel-y, ch-travel-scale;
+  animation-timing-function: var(--x-timing), var(--y-timing), var(--scale-timing);
+  animation-duration: 0.6s;
+  animation-composition: accumulate;
+  animation-fill-mode: both;
+}
+@keyframes ch-travel-x { to { translate: var(--travel-x, 0) 0; } }
+@keyframes ch-travel-y { to { translate: 0 var(--travel-y, 0); } }
+@keyframes ch-travel-scale {
+  0%  { opacity: var(--start-opacity, 1); }
+  5%  { opacity: 1; }
+  to  { border-radius: 50%; opacity: 1; transform: translate(-50%, calc(-50% + var(--offset-y))) scale(0.25); }
+}
+
+/* Le bouton Ajouter passe en coche pendant 800 ms */
+.ch-added { position: relative; color: transparent !important; }
+.ch-added > * { visibility: hidden; }
+.ch-added::after {
+  content: ""; position: absolute; inset: 0;
+  background: center / 24px no-repeat url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23FDFBF7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='9'/><path d='M8 12l2.5 2.5L16 9'/></svg>");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ch-cart-drawer--opening, .ch-cart-drawer--closing { animation: none; }
+  .ch-rm .remove-icon-top, .ch-rm .remove-icon-bottom { transition: none; }
+  ch-fly { display: none; }
+}
+
+/* Bandeau de consentement Shopify : compact en mobile, et il ne recouvre plus les CTA ancres en bas */
+@media (max-width: 767px) {
+  #shopify-pc__banner.shopify-pc__banner__dialog { padding: 14px 16px 16px !important; border-radius: 14px 14px 0 0 !important; }
+  #shopify-pc__banner .shopify-pc__banner__wrapper { gap: 10px !important; }
+  #shopify-pc__banner .shopify-pc__banner__body { max-height: 76px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  #shopify-pc__banner #shopify-pc__banner__body-title { font-size: 15px !important; margin: 0 0 4px 0 !important; }
+  #shopify-pc__banner .shopify-pc__banner__body p { font-size: 12.5px !important; line-height: 1.45 !important; margin: 0 !important; }
+  #shopify-pc__banner .shopify-pc__banner__btns { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px !important; margin: 0 !important; }
+  #shopify-pc__banner .shopify-pc__banner__btn-accept, #shopify-pc__banner .shopify-pc__banner__btn-decline { margin: 0 !important; padding: 11px 8px !important; }
+  #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs { grid-column: 1 / -1; order: 3; margin: 0 !important; padding: 2px !important; border: 0 !important; background: none !important; font-size: 12.5px !important; text-decoration: underline; min-height: 32px; }
+}
+html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: var(--ch-consent-h, 0px) !important; }
+/* Desktop : le bandeau devient une carte ancree a gauche. Pleine largeur, il recouvrait la colonne
+   d'achat : au chargement d'une fiche, le bouton Ajouter au panier et le bump herbe a chat tombaient
+   sous lui et le premier clic partait dans « Accepter ». */
+@media (min-width: 768px) {
+  #shopify-pc__banner.shopify-pc__banner__dialog {
+    left: 20px !important; right: auto !important; width: auto !important;
+    max-width: min(440px, calc(100vw - 40px)) !important;
+    border-radius: 14px 14px 0 0 !important;
+  }
+}
+/* Mobile : le bandeau tient toute la largeur, donc le bas du document se decale de sa hauteur.
+   Sans ca, les derniers 200 px de page restent pris dessous et ne se cliquent jamais. */
+@media (max-width: 767px) { html.ch-consent-on body { padding-bottom: var(--ch-consent-h, 0px); } }
+
 </style>
 <script>
 (function(){
-  var hd = document.querySelector('.ch-hd');
-  var item = hd.querySelector('.ch-hd-item--mega');
-  var mega = hd.querySelector('.ch-mega');
-  var back = hd.querySelector('.ch-mega-backdrop');
-  var t;
-  var bar = hd.querySelector('.ch-hd-bar');
-  function open(){
-    clearTimeout(t);
-    mega.style.top = (bar.offsetTop + bar.offsetHeight) + 'px';
-    hd.classList.add('ch-hd--open');
+  // Le bandeau de consentement est fixe en bas et passe au-dessus de tout.
+  // On publie sa hauteur reelle pour que le tiroir panier et la barre d'achat remontent au-dessus.
+  var racine = document.documentElement, dernier = -1, planifie = false;
+  function mesure(){
+    var b = document.getElementById('shopify-pc__banner'), h = 0;
+    if (b) {
+      var r = b.getBoundingClientRect();
+      if (r.height > 0 && getComputedStyle(b).visibility !== 'hidden') h = Math.ceil(r.height);
+    }
+    if (h === dernier) return;
+    dernier = h;
+    racine.style.setProperty('--ch-consent-h', h + 'px');
+    racine.classList.toggle('ch-consent-on', h > 0);
   }
-  function close(){ t = setTimeout(function(){ hd.classList.remove('ch-hd--open'); }, 160); }
-  if (item) {
-    item.addEventListener('mouseenter', open);
-    item.addEventListener('mouseleave', close);
-    mega.addEventListener('mouseenter', open);
-    mega.addEventListener('mouseleave', close);
-    back.addEventListener('click', function(){ hd.classList.remove('ch-hd--open'); });
-    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') hd.classList.remove('ch-hd--open'); });
+  function planifier(){
+    if (planifie) return;
+    planifie = true;
+    requestAnimationFrame(function(){ planifie = false; mesure(); });
   }
+  mesure();
+  if (window.MutationObserver) new MutationObserver(planifier).observe(racine, { childList: true, subtree: true });
+  window.addEventListener('resize', planifier);
+  document.addEventListener('click', function(){ setTimeout(mesure, 250); });
 })();
 </script>
+<script>
+(function(){
+  var hd = document.querySelector('.ch-hd');
+  if (!hd) return;
+  var bar = hd.querySelector('.ch-hd-bar');
+  var back = hd.querySelector('.ch-mega-backdrop');
+  var panneaux = hd.querySelectorAll('.ch-mega');
+  var t;
+  function tout_fermer(){
+    hd.classList.remove('ch-hd--open');
+    panneaux.forEach(function(m){ m.classList.remove('ch-mega--on'); });
+  }
+  function fermer(){ t = setTimeout(tout_fermer, 160); }
+  function ouvrir(cle){
+    clearTimeout(t);
+    var haut = (bar.offsetTop + bar.offsetHeight) + 'px';
+    panneaux.forEach(function(m){
+      m.style.top = haut;
+      m.classList.toggle('ch-mega--on', m.getAttribute('data-mega') === cle);
+    });
+    hd.classList.add('ch-hd--open');
+  }
+  hd.querySelectorAll('[data-mega-trigger]').forEach(function(it){
+    var cle = it.getAttribute('data-mega-trigger');
+    it.addEventListener('mouseenter', function(){ ouvrir(cle); });
+    it.addEventListener('mouseleave', fermer);
+    it.addEventListener('focusin', function(){ ouvrir(cle); });
+  });
+  panneaux.forEach(function(m){
+    m.addEventListener('mouseenter', function(){ clearTimeout(t); });
+    m.addEventListener('mouseleave', fermer);
+  });
+  if (back) back.addEventListener('click', tout_fermer);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') tout_fermer(); });
+})();
+</script>
+
+<script>
+(function(){
+  var drawer = document.querySelector('.ch-cart-drawer');
+  if (!drawer) return;
+  var itemsEl = drawer.querySelector('.ch-cart-items');
+  var mq = window.matchMedia('(max-width: 989px)');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var trigger = null, closing = false;
+  var etat = null;          // dernier panier connu du serveur
+  var cibles = {};          // cle de ligne -> quantite visee, pas encore envoyee
+  var enVol = 0, minuteur = null;
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  }); }
+  function eur(cents){ return (cents/100).toFixed(2).replace('.', ',') + ' €'; }
+  function majTotaux(n, cents){
+    document.querySelectorAll('.ch-cart-count').forEach(function(el){ el.textContent = n; });
+    var totalEl = drawer.querySelector('.ch-cart-total');
+    if (totalEl) totalEl.textContent = eur(cents);
+    var vide = n === 0;
+    var co = drawer.querySelector('.ch-cart-checkout');
+    if (co){
+      co.style.background = vide ? '#DCD2C2' : '#B4532A';
+      co.style.color = vide ? '#8A7860' : '#FDFBF7';
+      co.style.pointerEvents = vide ? 'none' : 'auto';
+      co.setAttribute('aria-disabled', vide ? 'true' : 'false');
+      co.tabIndex = vide ? -1 : 0;
+    }
+  }
+  function render(cart){
+    etat = cart;
+    majTotaux(cart.item_count, cart.total_price);
+    var vide = !cart.items.length;
+    if (vide){
+      itemsEl.innerHTML = '<div style="padding: 40px 24px; display: flex; flex-direction: column; gap: 12px;">' +
+        '<div style="font-family: \'Young Serif\', Georgia, serif; font-size: 21px;">Votre panier est vide.</div>' +
+        '<div style="font-size: 14px; color: #5C4B3A;">L\'arbre qui va au salon est par ici.</div>' +
+        '<a href="/collections/arbres-a-chat" style="color: #B4532A; font-weight: 600; font-size: 14.5px;">Voir le catalogue →</a></div>';
+      return;
+    }
+    var h = '';
+    cart.items.forEach(function(it, idx){
+      h += '<div data-ch-row="' + esc(it.key) + '" style="padding: 14px 24px; border-bottom: 1px solid #E2D7C3; display: flex; gap: 14px; align-items: flex-start;">' +
+        (it.image ? '<img src="' + it.image + '&width=128" alt="" style="width: 64px; height: 64px; object-fit: cover; border-radius: 10px; flex-shrink: 0;">' : '') +
+        '<div style="display: flex; flex-direction: column; gap: 6px; flex-grow: 1; min-width: 0;">' +
+          '<div style="display: flex; justify-content: space-between; gap: 10px;">' +
+            '<a href="' + it.url + '" style="font-size: 14px; font-weight: 700; color: inherit;">' + it.product_title + '</a>' +
+            '<span data-ch-lineprice style="font-size: 14px; font-weight: 700; white-space: nowrap;">' + eur(it.final_line_price) + '</span>' +
+          '</div>' +
+          '<div style="display: flex; align-items: center; gap: 10px;">' +
+            '<div style="display: flex; align-items: center; border: 1px solid #E2D7C3; border-radius: 8px;">' +
+              '<button data-ch-qty="-1" data-key="' + esc(it.key) + '" style="width: 28px; height: 28px; background: none; border: 0; cursor: pointer; font-size: 15px; color: #2B1F14;">−</button>' +
+              '<span data-ch-qtyval style="min-width: 22px; text-align: center; font-size: 13.5px; font-weight: 600;">' + it.quantity + '</span>' +
+              '<button data-ch-qty="1" data-key="' + esc(it.key) + '" style="width: 28px; height: 28px; background: none; border: 0; cursor: pointer; font-size: 15px; color: #2B1F14;">+</button>' +
+            '</div>' +
+            '<button data-ch-rm data-key="' + esc(it.key) + '" class="ch-rm" aria-label="Retirer ' + esc(it.product_title) + '">' +
+              '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                '<path class="remove-icon-bottom" d="M11.5 9v4.25M8.5 9v4.25M5.75 12.2V6h8.5c0 2.421 0 3.779 0 6.2 0 .853 0 1.447-.038 1.91-.037.453-.106.714-.207.911a2.498 2.498 0 0 1-.983 1.017c-.197.1-.458.17-.911.207-.463.037-1.057.038-1.91.038h-.4c-.853 0-1.447 0-1.91-.038-.453-.037-.714-.106-.911-.207a2.498 2.498 0 0 1-.984-1.017c-.1-.197-.17-.458-.207-.911C5.75 13.647 5.75 13.053 5.75 12.2z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>' +
+                '<path class="remove-icon-top" d="M4.25 6h11.5M8 5.25a2 2 0 1 1 4 0" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>' +
+              '</svg>' +
+            '</button>' +
+          '</div>' +
+        '</div></div>';
+    });
+    h += '<div style="padding: 14px 24px; border-bottom: 1px solid #E2D7C3; display: flex; gap: 14px; align-items: center; background: #F5EFE6;">' +
+      '<div style="width: 64px; height: 64px; border-radius: 10px; background: #EDE4D3; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">' +
+        '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path></svg>' +
+      '</div>' +
+      '<div style="display: flex; flex-direction: column; gap: 3px; flex-grow: 1;">' +
+        '<div style="display: flex; justify-content: space-between; gap: 10px;">' +
+          '<a href="/pages/guide-7-premiers-jours" style="font-size: 14px; font-weight: 700; color: inherit;">Guide « Les 7 premiers jours »</a>' +
+          '<span style="font-size: 14px; font-weight: 700; color: #2B7A3F;">0,00 €</span>' +
+        '</div>' +
+        '<span style="font-size: 12px; color: #8A7860;">Pour que l\'arbre soit adopté, pas ignoré</span>' +
+        '<span style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; color: #B4532A;">INCLUS AVEC CHAQUE ARBRE</span>' +
+      '</div></div>';
+    itemsEl.innerHTML = h;
+  }
+  function refresh(){ return fetch('/cart.js').then(function(r){ return r.json(); }).then(render); }
+
+  // --- Mise a jour du panier -------------------------------------------------
+  // L'ecran bouge dans le clic ; une seule requete part, et les clics rapides
+  // sont regroupes. La reponse du serveur fait autorite et reconcilie l'affichage.
+  function ligneDe(cle){
+    var sel = (window.CSS && CSS.escape) ? CSS.escape(cle) : cle.replace(/["\\]/g, '\\$&');
+    return itemsEl.querySelector('[data-ch-row="' + sel + '"]');
+  }
+  function itemDe(cle){
+    if (!etat) return null;
+    for (var i = 0; i < etat.items.length; i++) if (etat.items[i].key === cle) return etat.items[i];
+    return null;
+  }
+  function quantiteVisee(it){
+    return Object.prototype.hasOwnProperty.call(cibles, it.key) ? cibles[it.key] : it.quantity;
+  }
+  function peindreOptimiste(){
+    if (!etat) return;
+    var n = 0, total = 0;
+    etat.items.forEach(function(it){
+      var q = quantiteVisee(it);
+      var row = ligneDe(it.key);
+      if (row){
+        row.style.display = q <= 0 ? 'none' : 'flex';
+        if (q > 0){
+          var qv = row.querySelector('[data-ch-qtyval]');
+          if (qv) qv.textContent = q;
+          var lp = row.querySelector('[data-ch-lineprice]');
+          if (lp) lp.textContent = eur(it.final_price * q);
+        }
+      }
+      n += q; total += it.final_price * q;
+    });
+    majTotaux(n, total);
+  }
+  function reconcilier(cart){
+    var memesLignes = etat && cart.items.length === etat.items.length &&
+      cart.items.every(function(it, i){ return etat.items[i].key === it.key; });
+    etat = cart;
+    if (!memesLignes){ render(cart); return; }
+    cart.items.forEach(function(it){
+      var row = ligneDe(it.key);
+      if (!row) return;
+      row.style.display = 'flex';
+      var qv = row.querySelector('[data-ch-qtyval]');
+      if (qv) qv.textContent = it.quantity;
+      var lp = row.querySelector('[data-ch-lineprice]');
+      if (lp) lp.textContent = eur(it.final_line_price);
+    });
+    majTotaux(cart.item_count, cart.total_price);
+  }
+  function envoyer(){
+    minuteur = null;
+    var lot = cibles; cibles = {};
+    var cles = Object.keys(lot);
+    if (!cles.length) return;
+    var updates = {};
+    cles.forEach(function(k){ updates[k] = Math.max(0, lot[k]); });
+    enVol++;
+    // /cart/update.js prend plusieurs lignes d'un coup ET renvoie le panier complet :
+    // un seul aller-retour la ou /cart.js + /cart/change.js en demandaient deux.
+    fetch('/cart/update.js', { method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ updates: updates }) })
+      .then(function(r){ return r.json(); })
+      .then(function(cart){
+        enVol--;
+        if (Object.keys(cibles).length) planifier();
+        else reconcilier(cart);
+      })
+      .catch(function(){ enVol--; refresh(); });
+  }
+  function planifier(){
+    if (minuteur || enVol) return;
+    minuteur = setTimeout(envoyer, 60);
+  }
+  // On attend la vraie fin de l'animation avant de fermer le dialog, sinon la sortie saute.
+  function afterAnim(el, cb){
+    var running = el.getAnimations ? el.getAnimations().filter(function(a){ return a.playState === 'running'; }) : [];
+    if (!running.length) { cb(); return; }
+    var done = false;
+    function fin(){ if (done) return; done = true; cb(); }
+    Promise.all(running.map(function(a){ return a.finished.catch(function(){}); })).then(fin);
+    setTimeout(fin, 400);
+  }
+  function openCart(){
+    if (drawer.open || closing) return;
+    // On glisse tout de suite, le contenu est deja rendu et se rafraichit derriere.
+    drawer.classList.remove('ch-cart-drawer--closing');
+    drawer.classList.add('ch-cart-drawer--opening');
+    if (mq.matches) { document.body.style.overflow = 'hidden'; drawer.showModal(); }
+    else { drawer.show(); }
+    afterAnim(drawer, function(){ drawer.classList.remove('ch-cart-drawer--opening'); });
+    var cb = drawer.querySelector('.ch-cart-close');
+    if (cb) cb.focus();
+    return refresh();
+  }
+  function closeCart(){
+    if (!drawer.open || closing) return;
+    closing = true;
+    drawer.classList.remove('ch-cart-drawer--opening');
+    drawer.classList.add('ch-cart-drawer--closing');
+    afterAnim(drawer, function(){
+      drawer.classList.remove('ch-cart-drawer--closing');
+      drawer.close();
+      document.body.style.overflow = '';
+      closing = false;
+      if (trigger && document.contains(trigger)) trigger.focus();
+      trigger = null;
+    });
+  }
+  // Les actions standard de Shopify (openCart) passent par ici, cf. standard-actions-override.js
+  window.chOpenCart = openCart;
+  drawer.querySelector('.ch-cart-close').addEventListener('click', closeCart);
+  // Clic sur le ::backdrop : la cible est le dialog lui-meme, hors de son rectangle.
+  drawer.addEventListener('click', function(e){
+    if (e.target !== drawer) return;
+    var r = drawer.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) closeCart();
+  });
+  // Echap : natif en showModal (on intercepte pour animer la sortie), a la main en show.
+  drawer.addEventListener('cancel', function(e){ e.preventDefault(); closeCart(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && drawer.open && !mq.matches) { e.preventDefault(); closeCart(); }
+  });
+  // Bascule desktop / mobile pendant que le tiroir est ouvert
+  mq.addEventListener('change', function(){
+    if (!drawer.open) return;
+    drawer.close();
+    if (mq.matches) { document.body.style.overflow = 'hidden'; drawer.showModal(); }
+    else { document.body.style.overflow = ''; drawer.show(); }
+  });
+  itemsEl.addEventListener('click', function(e){
+    var b = e.target.closest('[data-ch-qty], [data-ch-rm]');
+    if (!b) return;
+    var it = itemDe(b.getAttribute('data-key'));
+    if (!it) return;
+    var courant = quantiteVisee(it);
+    var vise = b.hasAttribute('data-ch-rm') ? 0 : Math.max(0, courant + parseInt(b.getAttribute('data-ch-qty'), 10));
+    if (b.hasAttribute('data-ch-rm')) b.classList.add('removing');
+    if (vise === courant) return;
+    cibles[it.key] = vise;
+    peindreOptimiste();
+    planifier();
+  });
+  // délégation : les formulaires des fiches arrivent après ce script dans le DOM
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href="/cart"]');
+    if (a) { e.preventDefault(); trigger = a; openCart(); }
+  });
+
+  // Cible du vol : la premiere icone panier reellement visible (desktop ou mobile).
+  function cartIcon(){
+    var found = null;
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="/cart"]'), function(a){
+      if (found) return;
+      var r = a.getBoundingClientRect();
+      if (r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < window.innerHeight) found = a;
+    });
+    return found;
+  }
+  function mediaFor(f){
+    var m = f.getAttribute('data-ch-media');
+    if (m) return m;
+    var og = document.querySelector('meta[property="og:image"]');
+    if (og && og.content) return og.content.replace(/^http:/, 'https:');
+    var sec = f.closest('section');
+    var img = sec && sec.querySelector('img');
+    return img ? (img.currentSrc || img.src) : null;
+  }
+  function fly(btn, url){
+    if (reduce.matches || !btn || !url) return;
+    var s = btn.getBoundingClientRect();
+    if (!s.width) return;
+    // Le header n'est pas collant : si l'icone a defile hors ecran, on vise le coin haut droit.
+    var icon = cartIcon(), dx, dy;
+    if (icon) { var d = icon.getBoundingClientRect(); dx = d.left + d.width / 2; dy = d.top + d.height / 2; }
+    else { dx = window.innerWidth - 34; dy = 30; }
+    var sx = s.left + s.width / 2, sy = s.top + s.height / 2;
+    var el = document.createElement('ch-fly');
+    el.style.backgroundImage = 'url("' + url + '")';
+    el.style.setProperty('--start-x', sx + 'px');
+    el.style.setProperty('--start-y', sy + 'px');
+    var tx = dx - sx;
+    el.style.setProperty('--travel-x', tx + 'px');
+    el.style.setProperty('--travel-y', (dy - sy) + 'px');
+    el.style.setProperty('--start-opacity', '0');
+    // L'elan arriere de la courbe est proportionnel a la distance parcourue : sans bride,
+    // un bouton eloigne de l'icone envoie la vignette hors ecran. On vise environ 180 px
+    // de recul, plafonnes par la place reellement disponible a gauche du bouton.
+    // Mesure : recul observe ~ 0,4 x |point de controle| x distance.
+    var marge = Math.min(180, Math.max(40, sx - 40));
+    var back = -Math.max(1, Math.min(5, 2.5 * marge / Math.max(60, Math.abs(tx))));
+    el.style.setProperty('--x-timing', 'cubic-bezier(0.7, ' + back.toFixed(2) + ', 0.98, 0.5)');
+    document.body.appendChild(el);
+    setTimeout(function(){ el.remove(); }, 700);
+  }
+  function tick(btn){
+    if (!btn || btn.classList.contains('ch-added')) return;
+    btn.classList.add('ch-added');
+    setTimeout(function(){ btn.classList.remove('ch-added'); }, 800);
+  }
+  // Premier rendu hors chemin critique, pour que l'ouverture n'attende jamais le reseau.
+  if (window.requestIdleCallback) requestIdleCallback(function(){ refresh(); }, { timeout: 2000 });
+  else setTimeout(refresh, 600);
+
+  document.addEventListener('submit', function(e){
+    var f = e.target.closest('form[action="/cart/add"]');
+    if (!f) return;
+    e.preventDefault();
+    var input = f.querySelector('input[name=id]');
+    if (!input) return;
+    var btn = f.querySelector('button[type="submit"], input[type="submit"], button');
+    fly(btn, mediaFor(f));
+    tick(btn);
+    // Le badge monte dans le clic, le serveur confirme derriere.
+    var badge = document.querySelector('.ch-cart-count');
+    if (badge){
+      var n = (parseInt(badge.textContent, 10) || 0) + 1;
+      document.querySelectorAll('.ch-cart-count').forEach(function(el){ el.textContent = n; });
+    }
+    fetch('/cart/add.js', { method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ id: parseInt(input.value, 10), quantity: 1 }) })
+    .then(function(){ return refresh(); })
+    .catch(function(){ return refresh(); });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var familles = document.querySelectorAll('.ch-drawer .ch-dw-fam');
+  if (!familles.length) return;
+  familles.forEach(function(fam){
+    var tete = fam.querySelector('.ch-dw-tete');
+    var corps = fam.querySelector('.ch-dw-corps');
+    tete.addEventListener('click', function(){
+      var ouvert = tete.getAttribute('aria-expanded') === 'true';
+      familles.forEach(function(autre){
+        autre.querySelector('.ch-dw-tete').setAttribute('aria-expanded', 'false');
+        autre.querySelector('.ch-dw-corps').hidden = true;
+      });
+      if (!ouvert) {
+        tete.setAttribute('aria-expanded', 'true');
+        corps.hidden = false;
+      }
+    });
+  });
+  familles[0].querySelector('.ch-dw-tete').click();
+})();
+</script>
+
 {% schema %}
 { "name": "CH Header", "settings": [] }
 {% endschema %}

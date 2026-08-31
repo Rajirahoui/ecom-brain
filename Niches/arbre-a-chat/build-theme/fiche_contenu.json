@@ -1,1 +1,179 @@
-{}
+{
+  "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac": {
+    "benefices": [
+      "Il monte haut sans manger le salon : 184 cm pour 53 sur 43 au sol*",
+      "Fini les griffes sur le canape : sept poteaux gaines de sisal, plus un griffoir au pied",
+      "Deux chats, deux cachettes : deux niches fermees, deux perchoirs et un hamac",
+      "Il ne se derobe pas sous le saut : 10 kg une fois monte*"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "arbre-a-chat-170-cm-multi-niveaux": {
+    "benefices": [
+      "Il domine la piece : 170 cm annonces par le fabricant*",
+      "Fini les griffes sur le canape : poteaux habilles de sisal",
+      "Chacun son etage : perchoirs et espaces de repos etages",
+      "Rien a acheter en plus pour le monter : visserie fournie"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "arbre-a-chat-du-sol-au-plafond-5-niveaux": {
+    "benefices": [
+      "Il monte, votre sol ne bouge pas : il se cale entre le sol et le plafond",
+      "Il s'ajuste a votre piece : cinq niveaux, hauteur reglable",
+      "Fini les griffes sur le canape : poteaux a gratter en sisal",
+      "Rien a percer : il se demonte comme il se pose"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "arbre-a-chat-compact-2-configurations": {
+    "benefices": [
+      "Il passe partout : deux configurations de montage selon la place",
+      "Fini les griffes sur le canape : poteaux a gratter en sisal",
+      "Il a sa cachette : niche fermee et perchoir"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "arbre-a-chat-multi-niveaux-double-niche": {
+    "benefices": [
+      "Deux chats, deux cachettes : double niche fermee",
+      "Fini les griffes sur le canape : poteaux a gratter en sisal",
+      "Chacun son etage : plusieurs niveaux et un perchoir superieur"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "arbre-a-chat-nid-ferme-entree-de-gamme": {
+    "benefices": [
+      "Un premier arbre, pour un chaton : nid ferme et cadre d'escalade",
+      "Fini les griffes sur le canape : surface a gratter integree",
+      "Il ne prend pas la place d'un meuble : pense pour un petit espace"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "bundle-salon": {
+    "benefices": [
+      "Un point de griffade de plus au salon : l'arbre et un griffoir vertical sisal*",
+      "Du bois, pas du carton : Le Massif, hauteur reglable de 144 a 180 cm*",
+      "Fini les griffes sur le canape : le sisal est la pour ca"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "bundle-durabilite": {
+    "benefices": [
+      "Le sisal s'use ? Il se remplace : deux poteaux de rechange aux cotes de l'arbre*",
+      "La housse part en machine : housse de plateforme lavable a 30 degres*",
+      "Du bois, pas du carton : Le Massif, hauteur reglable de 144 a 180 cm*"
+    ],
+    "offerts": ["guide", "jouet"]
+  },
+  "griffoir-vertical-42-cm-base-stable": {
+    "benefices": [
+      "Pose la ou il griffe deja : un poteau a mettre a cote du canape",
+      "Il ne bascule pas quand le chat tire : base large de 30 sur 42",
+      "Fini les griffes sur le tissu : corde de sisal naturel",
+      "Il s'occupe seul : jouets suspendus"
+    ],
+    "offerts": ["guide"]
+  },
+  "griffoir-mural-sisal-forme-feuille": {
+    "benefices": [
+      "Fini le papier peint griffe : le sisal prend les griffes a sa place",
+      "Pose sur SA zone : a la hauteur ou le chat griffe debout",
+      "Un objet au mur : une forme feuille, pas un accessoire d'animalerie"
+    ],
+    "offerts": ["guide"],
+    "formules": ["composition-feuille-souris"],
+    "formule_reco": "composition-feuille-souris",
+    "formule_note": "Chaque motif reste vendu separement sur la boutique."
+  },
+  "griffoir-mural-sisal-forme-souris": {
+    "benefices": [
+      "Fini le papier peint griffe : le sisal prend les griffes a sa place",
+      "Pose sur SA zone : a la hauteur ou le chat griffe debout",
+      "Il se compose : la souris se combine aux autres motifs de la collection"
+    ],
+    "offerts": ["guide"],
+    "formules": ["composition-feuille-souris"],
+    "formule_reco": "composition-feuille-souris",
+    "formule_note": "Chaque motif reste vendu separement sur la boutique."
+  },
+  "planche-murale-sisal-lot-de-2": {
+    "benefices": [
+      "Vous couvrez la zone qu'il a choisie : deux planches, cote a cote ou superposees",
+      "Fini le papier peint griffe : sisal en fixation murale",
+      "Deux plutot qu'une : le lot couvre une plus grande hauteur de griffade"
+    ],
+    "offerts": ["guide"]
+  },
+  "composition-feuille-souris": {
+    "benefices": [
+      "Les deux motifs sur la meme zone : la feuille et la souris posees ensemble",
+      "Fini le papier peint griffe : sisal naturel, fixation murale",
+      "Une composition, pas un empilement : deux formes pensees pour aller ensemble"
+    ],
+    "offerts": ["guide"]
+  },
+  "parcours-mural-3-elements": {
+    "benefices": [
+      "Il tourne en rond ? Vous lui donnez un trajet : un pont, une echelle, un lit mural",
+      "Il monte, votre sol ne bouge pas : tout se fixe au mur",
+      "Il a sa cachette en hauteur : une maison fermee",
+      "Rien a acheter en plus : un seul colis, visserie comprise"
+    ],
+    "offerts": ["guide"]
+  },
+  "parcours-mural-5-elements": {
+    "benefices": [
+      "Du vrai bois, pas du carton : maisonnette et echelle en pin massif",
+      "Il monte, vous ne perdez pas un centimetre au sol : tout est mural",
+      "Fini les griffes sur le canape : un poteau habille de sisal dans le parcours",
+      "Expedie depuis la France : un seul colis, monte par vos soins"
+    ],
+    "offerts": ["guide"],
+    "formules": ["mur-complet-parcours-hamac"],
+    "formule_reco": "mur-complet-parcours-hamac",
+    "formule_note": "Le parcours et le hamac restent vendus separement sur la boutique."
+  },
+  "hamac-mural": {
+    "benefices": [
+      "La place qu'ils choisissent d'eux-memes : un hamac a hauteur de fenetre",
+      "Rien au sol : il se fixe au mur",
+      "Seul ou en bout de parcours : il se pose aussi sur un mur deja equipe"
+    ],
+    "offerts": ["guide"],
+    "formules": ["mur-complet-parcours-hamac"],
+    "formule_reco": "mur-complet-parcours-hamac",
+    "formule_note": "Le parcours et le hamac restent vendus separement sur la boutique."
+  },
+  "mur-complet-parcours-hamac": {
+    "benefices": [
+      "Le trajet, la griffade et la sieste sur le meme mur : le parcours et le hamac",
+      "Du vrai bois : le parcours est en pin massif",
+      "Rien au sol : tout se fixe au mur"
+    ],
+    "offerts": ["guide"]
+  },
+  "poteau-sisal-de-rechange": {
+    "benefices": [
+      "L'arbre reste, la piece change : deux vis, cinq minutes",
+      "Pas un meuble jetable : la piece d'usure se vend a l'unite",
+      "Vous prenez d'avance : disponible a l'unite, par 2 ou par 4"
+    ],
+    "offerts": ["guide"]
+  },
+  "herbe-a-chat-sechee": {
+    "benefices": [
+      "Il ignore son arbre neuf ? Vous le guidez dessus : a saupoudrer sur la surface",
+      "Rien d'ajoute : herbe a chat sechee, sans additif annonce",
+      "On vous le dit franchement : tous les chats n'y reagissent pas, c'est connu"
+    ],
+    "offerts": ["guide"]
+  },
+  "jouet-a-macher-a-lherbe-a-chat": {
+    "benefices": [
+      "Il s'occupe seul : le jouet emet un son quand le chat le mord",
+      "Garni d'herbe a chat : de quoi l'attirer sur un objet a lui",
+      "Offert avec un arbre : commande seul, il est facture a son vrai prix"
+    ]
+  }
+}
