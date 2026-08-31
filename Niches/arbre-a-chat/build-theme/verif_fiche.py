@@ -56,6 +56,35 @@ def _stock():
     assert MOB.count("En stock") == 1, "En stock absent ou double en mobile"
 
 
+TITRES = [
+    "à chaque étage son usage",
+    "bois, sisal et finitions",
+    "Où Chateliers gagne",
+    "Questions fréquentes sur cet arbre à chat",
+]
+
+
+@check("longevite et dimensions supprimees des deux branches")
+def _supprimees():
+    for mort in ("id=\"ch-sisal\"", "id=\"ch-dimension\"", "SOUS LE SISAL",
+                 "La longévité", "Les dimensions vraies"):
+        assert mort not in S, f"{mort} est encore la"
+
+
+@check("quatre sections, dans l'ordre, en desktop")
+def _ordre_desk():
+    pos = [DESK.find(t) for t in TITRES]
+    assert all(p > 0 for p in pos), f"titre introuvable : {list(zip(TITRES, pos))}"
+    assert pos == sorted(pos), f"ordre desktop casse : {pos}"
+
+
+@check("quatre sections, dans l'ordre, en mobile")
+def _ordre_mob():
+    pos = [MOB.find(t) for t in TITRES]
+    assert all(p > 0 for p in pos), f"titre introuvable : {list(zip(TITRES, pos))}"
+    assert pos == sorted(pos), f"ordre mobile casse : {pos}"
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:
