@@ -2,7 +2,7 @@
 type: blueprint
 title: Méga-menu et arborescence — Arbre à chat
 niche: arbre-a-chat
-updated: 2026-08-24
+updated: 2026-08-31
 tags: [ecom, blueprint, navigation, seo, arbre-a-chat]
 ---
 
@@ -23,36 +23,60 @@ négatif, et une promesse de choix que la boutique ne tient pas.
 
 ---
 
-## Méga-menu au lancement — 3 panneaux
+## Méga-menu livré le 2026-08-31 — option B, cinq entrées et trois panneaux
 
-### Panneau 1 — ARBRES À CHAT
+Arbitré par Raji sur maquette : arborescence **B**, ligne de pied « Compléter » côté desktop (variante
+B1), bloc « Compléter » replié par famille côté mobile (variante B2).
 
-| Entrée | Cible | Tête visée | Volume | SD | Produits |
-|---|---|---|---|---|---|
-| Tous les arbres à chat | `/collections/arbre-a-chat` | `arbre a chat` | **90 500** | 30 | 6-8 |
-| Arbre à chat mural | `/collections/arbre-a-chat-mural` | `arbre a chat mural` | 4 400 | 21 | 3-4 |
+**La barre** : `Arbres à chat` · `Arbres muraux` · `Griffoirs` · `Conseils` · `Notre histoire`.
+Les trois premières déroulent un panneau, les deux dernières sont des liens.
+`Contact` quitte la barre : il reste au pied de page et dans le menu Aide de l'admin.
 
-### Panneau 2 — GRIFFOIRS
+### Les trois panneaux
 
-| Entrée | Cible | Tête visée | Volume | SD | Produits |
-|---|---|---|---|---|---|
-| Tous les griffoirs | `/collections/griffoir-chat` | `griffoir chat` | **14 800** | 26 | 3-4 |
-
-### Panneau 3 — CONSEILS *(contenu, zéro produit requis)*
-
-C'est ici que vit **l'axe race**, et c'est délibéré : il capte 5 400 recherches sans qu'aucune fiche
-produit n'ait à revendiquer « spécial Maine Coon » — revendication interdite tant que le sourcing
-lourd n'est pas prouvé (cf. valeur « dire la dimension vraie », BRIEF § 0).
-
-| Entrée | Cible | Tête visée | Volume | SD |
+| Entrée | Collection | Tête visée | Volume | En ligne au 31/08 |
 |---|---|---|---|---|
-| Quel arbre à chat pour un Maine Coon ? | `/blogs/conseils/arbre-a-chat-maine-coon` | `arbre a chat maine coon` | **5 400** | **16** |
-| Mural ou sur pied : lequel choisir ? | `/blogs/conseils/mural-ou-sur-pied` | — | — | — |
-| Bien fixer son arbre à chat | `/blogs/conseils/fixation` | — | — | — |
+| Arbres à chat | `/collections/arbres-a-chat` | `arbre a chat` | **90 500** | **6** |
+| Arbres muraux | `/collections/arbres-muraux` | `arbre a chat mural` | 4 400 | **2** |
+| Griffoirs | `/collections/griffoirs` | `griffoir chat` | **14 800** | **3**, tous muraux |
 
-### Hors panneaux
+Un panneau contient trois colonnes : la collection triée par prix décroissant sur deux colonnes,
+puis la carte « celui que je recommande ». Aucun titre, aucun prix, aucun compteur n'est écrit en
+dur : tout se lit du catalogue par `snippets/ch-mega-panneau.liquid`. C'est ce qui a tué le
+« Voir les 3 arbres » affiché alors que six étaient en ligne.
 
-`Contact` · `Suivi de commande`
+### La ligne « Compléter », desktop (B1)
+
+Au pied des trois panneaux, une ligne identique : les accessoires avec leur prix, puis
+« Pièces de rechange » avec son **état réel**, puis un lien vers la collection accessoires.
+Avant, ce bloc annonçait « Poteau sisal 14,90 € » et « Housse de plateforme 14,90 € » alors que la
+housse n'existe pas au catalogue et que le poteau est en brouillon. Le libellé affiché est
+maintenant celui de la page pièces, « en sourcing », et il redevient un compteur dès qu'une pièce
+passe en ligne.
+
+### Le bloc « Compléter », mobile (B2)
+
+Le tiroir est un accordéon à trois familles, une seule ouverte à la fois
+(`snippets/ch-drawer-famille.liquid`). Le bloc Compléter vit **dans** chaque famille, replié avec
+elle : le complément se décide pendant qu'on regarde un arbre, pas dans une visite séparée.
+
+### Accessoires
+
+La collection existait depuis le 30/08 avec son gabarit et sa description, et **aucune page n'y
+menait**. Elle entre à trois endroits : la ligne Compléter des panneaux, le bloc Compléter mobile,
+et la rangée de pastilles des pages collection (`sections/ch-collection-generique.liquid`).
+
+### La règle des 3 produits, amendée
+
+Elle vaut pour une collection **créée pour le SEO**, pas pour une famille qui existe déjà et que le
+menu rendait invisible. `arbres-muraux` entre au menu avec 2 produits parce que 5 produits muraux
+sont en ligne au total, répartis entre `arbres-muraux` et `griffoirs`, et parce que la requête pèse
+4 400 par mois.
+
+> [!warning] Réassurance passée de 4 à 3 lignes
+> « Pièces d'usure vendues à l'unité* » a été retirée du bandeau des panneaux : zéro pièce n'est
+> achetable, c'est une promesse sans produit derrière. Elle revient telle quelle le jour où le
+> poteau sisal passe en ligne.
 
 ---
 
@@ -63,6 +87,7 @@ lourd n'est pas prouvé (cf. valeur « dire la dimension vraie », BRIEF § 0).
 | **Arbre à chat bois** | 6 600 | **58 % de recouvrement de SERP avec la tête** — même intention, l'accueil la couvre nativement. Une collection dédiée diviserait l'autorité sur la requête qui porte tout le trafic. Le bois reste un argument de fiche produit, pas une collection |
 | **Arbre à chat design** | 4 400 | Intention **Informational** dans la graphie sans accents — ne convertit pas. Peut devenir un guide plus tard, jamais une collection |
 | **Arbre à chat XXL** | 2 400 | Le XXL du marché pèse **77 kg** (petrebels), le nôtre 15-20 kg. Revendiquer le mot serait une description fausse |
+| **Contact** | — | Sorti de la barre le 31/08. Cinq entrées suffisent à couvrir le catalogue ; le contact se trouve au pied de page, dans le menu Aide et sur la page dédiée |
 
 ---
 
