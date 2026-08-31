@@ -446,6 +446,14 @@
 .ch-root { color: #2B1F14; background: #F5EFE6; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
 .ch-root a { text-decoration: none; }
 summary::-webkit-details-marker{display:none}
+/* Le theme Horizon met appearance:none sur les cases a cocher et peint son etat coche en blanc
+   casse sur fond creme : coche et decoche se ressemblent, on croit que la case ne repond pas.
+   Le bump reprend donc son apparence a son compte, en terracotta de marque. */
+.ch-bump{-webkit-appearance:none!important;appearance:none!important;box-sizing:border-box!important;border:2px solid #B4532A!important;border-radius:6px!important;background:#FDFBF7!important;display:inline-flex!important;align-items:center;justify-content:center;padding:0!important;cursor:pointer;transition:background .12s ease}
+
+.ch-bump::after{content:none!important}
+.ch-bump:checked{background:#B4532A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FDFBF7' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/74% 74% no-repeat!important;border-color:#B4532A!important}
+.ch-bump:focus-visible{outline:2px solid #B4532A;outline-offset:2px}
 .ch-det summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
 .ch-det summary:focus-visible{outline:2px solid #B4532A;outline-offset:3px;border-radius:8px}
 .ch-root summary:hover, .ch-root summary:hover *{color:#2B1F14 !important}

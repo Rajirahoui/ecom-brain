@@ -186,3 +186,31 @@ desktop, bump LIBRE et coché au premier clic ; mobile, bump coché et barre d'a
 > Le fichier portait déjà, non commité, la refonte du tiroir panier en `<dialog>` et les images
 > responsives d'une autre session. Le correctif cookies est **poussé et vérifié en ligne**, mais il
 > attend dans le même fichier que ce travail-là. À commiter ensemble par la session qui le termine.
+
+## ✅ La vraie cause du bump : la case se cochait, ça ne se voyait pas (31/08)
+
+Le correctif cookies plus haut était réel (le bandeau recouvrait bien le bouton d'achat au
+chargement) mais **ce n'était pas ce que Raji voyait**. Bandeau accepté, la case restait « morte ».
+
+Sonde du style calculé sur `.ch-bump` :
+
+```
+appearance: none          <- Horizon retire la case native
+decoche : background rgb(255,255,255)      border 1px rgba(255,255,255,0.35)
+coche   : background rgba(255,255,255,0.85) border 1px rgb(255,255,255)  ::after ""
+```
+
+Le thème dépouille la case et peint son état coché en blanc sur blanc, posé sur le fond crème
+`#F5EFE6` du bump. La case **se cochait à chaque clic**, l'état ne se voyait simplement pas.
+`accent-color` en style inline ne sert à rien une fois `appearance: none` posé.
+
+**Corrigé** dans `sections/ch-fiche-produit.liquid` et `sections/ch-fiche.liquid` : le bump reprend
+son apparence à son compte. Contour terracotta `#B4532A` quand il est vide, pavé terracotta plein
+avec une coche blanche en SVG de fond quand il est coché. Pas de pseudo-élément à géométrer, le SVG
+se met à l'échelle de la case, 18 px en desktop comme 20 px en mobile.
+
+Vérifié en capture, desktop et mobile, sur la composition et sur Le Massif : case vide lisible,
+case cochée sans ambiguïté.
+
+**Leçon.** Un `.click()` ou un `checked === true` ne prouve rien sur une case restylée par le thème.
+Tant qu'on n'a pas comparé les deux états **en image**, on n'a pas testé ce que l'utilisateur voit.
