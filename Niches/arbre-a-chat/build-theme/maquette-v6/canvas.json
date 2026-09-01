@@ -1,0 +1,67 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 4700,
+      "title": "Fiche produit · desktop 1440"
+    },
+    {
+      "file": "MobileFiche.dc.html",
+      "x": 1600,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Fiche produit · mobile 390"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "note-rythme",
+      "x": 0,
+      "y": -300,
+      "w": 620,
+      "text": "MAQUETTE v6 — fiche produit Chateliers (desktop a jour, mobile en attente)\n\n4 sections apres tes suppressions (dimensions, puis longevite) :\n  1 sable  etages\n  2 creme  matieres\n  3 sable  comparatif\n  4 creme  FAQ\n\nLe comparatif est repasse en sable : a 4 bandes qui demarrent en sable, l'alternance\nimpose sable-creme-sable-creme. En creme il faisait trois cremes de suite avec matieres\net la FAQ. La carte de la FAQ passe en beige #F5EFE6, elle se confondait avec son fond.\n\nEchelle : h1 27 px, h2 26 px, prix 24 px, bandes 112 px."
+    },
+    {
+      "id": "note-buybox",
+      "x": 0,
+      "y": 6620,
+      "w": 720,
+      "text": "BUYBOX : ordre de la fiche en ligne\ntitre 27 px · prix TTC 24 px + En stock · 4 benefices ·\nDANS LE CARTON (sangle + guide, pastilles OFFERT) · encart de reprise port compris ·\nbump herbe a chat 9,90 € · bouton · icones de paiement reelles · bande livraison ·\n3 rassurances · 4 accordeons, le dernier portant contact@chateliers.com.\n\nSECTION MATIERES : le chapo anti-XXL, recupere de la section dimensions supprimee, ouvre\ndesormais la section. Les cotes passent en tableau a deux colonnes dans l'accordeon\n« Details et dimensions » : hauteur, niche, colis, structure, expedition."
+    },
+    {
+      "id": "note-flottaison",
+      "x": 1600,
+      "y": -300,
+      "w": 500,
+      "text": "MOBILE : PAS ENCORE REPRIS\nL'artboard mobile porte encore l'ordre precedent (matieres, dimensions, etages, longevite,\ncomparatif, FAQ) et l'alternance de fonds correspondante. Il sera aligne sur le desktop\ndans une passe dediee.\n\nLe trait pointille a 844 px marque la flottaison iPhone 14. Avec l'ordre de la fiche en ligne,\nle bouton tombe vers 1 300 px, sous la ligne ; la barre collante rattrape l'achat.\nCe trait est une marque de maquette, a retirer au build."
+    },
+    {
+      "id": "note-gmc",
+      "x": 780,
+      "y": 6620,
+      "w": 660,
+      "text": "COUCHE GMC\n1. Prix TTC visible sans clic, en haut de la colonne d'achat.\n2. Disponibilite explicite (En stock) a cote du bouton.\n3. Livraison : frais annonces (offerte France), delai renvoye a la page Livraison\n   tant qu'il n'est pas constate.\n4. Retours : 14 j legaux etendus a 30 j*, encart de reprise + accordeon.\n5. Contact marchand joignable depuis la fiche : contact@chateliers.com.\n6. Legende d'asterisque en pied de page, 11 px.\n\nDEUX POINTS OUVERTS\n· Le tableau du comparatif annonce 30 a 90 € et 150 a 250 € pour des concurrents anonymes,\n  sans dire d'ou viennent ces fourchettes. Le comparatif publicitaire francais demande\n  qu'il soit verifiable.\n· A NE PAS PERDRE AU BUILD : la reponse FAQ « Pour un Maine Coon, il convient ? » porte le\n  seul lien vers /blogs/conseils/arbre-a-chat-maine-coon (5 400 rech./mois, priorite 1 au\n  plan SEO). L'accordeon est replie dans la maquette, le lien doit exister dans le Liquid."
+    },
+    {
+      "id": "note-jsonld",
+      "x": 1600,
+      "y": 8320,
+      "w": 500,
+      "text": "A TRANCHER AVANT LE BUILD\nLe JSON-LD (snippets/ch-schema.liquid) declare merchantReturnDays 14 et returnFees\nCustomerResponsibility, alors que la page promet 30 jours et le port de retour offert.\nMerchant Center compare les deux : contradiction = refus.\nDeux sorties : aligner le JSON-LD sur 30 jours + retour gratuit (si la promesse tient au\nplancher), ou ramener la page a 14 jours.\nManquent aussi shippingDetails et priceValidUntil."
+    },
+    {
+      "id": "note-portee",
+      "x": 780,
+      "y": 7000,
+      "w": 660,
+      "text": "PORTEE\nFiche du Massif (section ch-fiche). Les 6 gabarits generiques heritent des memes echelles\net de la meme buybox, sans le comparatif propre au Massif.\nAccueil et collections : passe 2.\nLe store repond maintenant sur chateliers.com.\n\nBRIEF § 0 exige hauteur, poids supporte ET diametre de poteau en clair sur chaque fiche.\nLes deux derniers manquent : ils se poseront dans le tableau de l'accordeon\n« Details et dimensions » des que la commande test les aura donnes."
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

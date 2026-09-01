@@ -624,8 +624,37 @@ du parcours en pin et du hamac en toile sur le même mur, plus les slides des de
 > très loin sous le plancher. À 17,29 € le multiplicateur serait de ×2,89, déjà sous ×3. **Le prix de
 > vente ou la référence est à revoir avant publication.** Les images, elles, sont faites et justes.
 
-## 22. P1 poteau de rechange, en attente d'un lien
+## 22. P1 poteau de rechange, fait
 
-Raji indique avoir connecté un fournisseur, mais la fiche `CHAT-P1-POTEAU` n'a **ni métachamp
-`sourcing.aliexpress_ref`, ni tag, ni média**. La connexion a dû se faire dans DSERS, qui n'est pas
-lisible depuis l'Admin API. **Il manque le lien AliExpress** pour récolter la galerie et produire.
+**Leçon d'outillage** : un mapping fait dans DSERS **ne remonte pas dans l'Admin API**. Ni métachamp,
+ni tag, ni variante ne le trahissent. Quand Raji dit « je t'ai connecté un fournisseur », il faut lui
+demander l'URL, il n'y a pas d'autre voie de lecture. Réf donnée : **`1005006319086043`**, désormais
+écrite dans `sourcing.aliexpress_ref` pour que la prochaine passe la trouve seule.
+
+**6 slides**, `assets/chat-p1-poteau/`. Le produit : cylindre de sisal enroulé serré, **6,5 cm de
+diamètre**, un **insert fileté M8 à chaque extrémité**, livré avec une vis M8 de 3,5 cm et une tige
+double filetage de 7 cm. La longueur dépend du modèle, donc **elle n'est gravée nulle part**.
+
+La slide 2 est le vrai argument du produit, montée par code à partir de deux photos : **le poteau usé
+qui se dévisse, le neuf qui prend sa place**, sous le titre « Cinq minutes ». La fiche a été réécrite
+avec les cotes et l'avertissement de vérifier l'entraxe de son arbre avant de commander.
+
+**Le Bundle Durabilité est refait** avec le vrai poteau de rechange à la place des slides du Massif qui
+tenaient lieu de bouche-trou.
+
+
+## 23. Fin de la passe images, 31/08
+
+**158 médias, 21 fiches, aucune fiche sans image, aucun texte alternatif manquant.** Le catalogue entier
+est habillé en visuels CHATELIER, photos fournisseur brutes comprises : il n'en reste aucune.
+
+Trois choses restent à trancher, et aucune n'est un travail d'image :
+
+1. **Le mapping DSERS d'A6** doit pointer sur la variante **camel**. La galerie montre le camel nu, le
+   vert porte des inscriptions anglaises vulgaires imprimées dans le feutre.
+2. **La marge de M3.** La nouvelle référence affiche 35,29 € barrés pour 17,29 €. Au prix barré c'est
+   ×1,41 à 49,90 €, au prix promo ×2,89. Dans les deux cas sous le plancher.
+3. **La marge de P1.** À 14,90 € l'unité, le multiplicateur dépendra du coût réel une fois la variante
+   de longueur choisie.
+
+Le reste appartient à l'étape 5, la copy, puis au SHIP GATE.
