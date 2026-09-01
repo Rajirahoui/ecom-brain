@@ -2,7 +2,7 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "Fiche Le Massif portee en v6 dans le theme d'apercu 199333577087 (Apercu fiche v6 2026-09-01). Le theme en ligne est intact. ATTEND LE GO de Raji pour publier, puis portage sur les 6 gabarits generiques. RESTENT OUVERTS : le prix barre de la nouvelle ref M3 donne x1,41 a 49,90 EUR ; le mapping DSERS d'A6 sur la variante camel ; la source des fourchettes de prix du comparatif, non affichee."
+etape_suivante: "Fiche Le Massif en v6 PUBLIEE sur chateliers.com le 01/09 (theme 199333577087). Retour arriere en une mutation : themePublish sur 199308607871, Horizon passe perf 2026-08-31. SUITE : porter la v6 sur les 6 gabarits generiques (ch-fiche-produit, -griffoir, -mural, -piece, -bundle, -socle). RESTENT OUVERTS : les 45 asterisques de la fiche n'ont plus de legende, a rouvrir avant le flux Merchant Center ; la source des fourchettes du comparatif n'est pas affichee ; le prix barre de la ref M3 donne x1,41 a 49,90 EUR ; le mapping DSERS d'A6 sur la variante camel. Le SHIP GATE 5/5 reste du avant tout lancement paye."
 store_url: "vzfbgt-k0.myshopify.com"
 produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
