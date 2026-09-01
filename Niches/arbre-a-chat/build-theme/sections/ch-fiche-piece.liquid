@@ -11,9 +11,7 @@
 <div class="ch-root">
 
 <div style="background: #FDFBF7;">
-  <div class="ch-pc-crumb" style="max-width: 1100px; margin: 0 auto; padding: 22px 24px 0 24px; font-size: 13px; color: #8A7860;">
-    <a href="/" style="color: inherit;">Accueil</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="/collections/pieces-de-rechange" style="color: inherit;">Pièces de rechange</a>&nbsp;&nbsp;/&nbsp;&nbsp;<span style="color: #2B1F14;">{{ product.title | escape }}</span>
-  </div>
+  <div class="ch-pc-crumb" style="max-width: 1100px; margin: 0 auto; padding: 22px 24px 0 24px; font-size: 13px; color: #8A7860; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; overflow: hidden;"><a href="/" style="color: inherit; flex-shrink: 0;">Accueil</a><span style="flex-shrink: 0;">/</span><a href="/collections/pieces-de-rechange" style="color: inherit; flex-shrink: 0;">Pièces de rechange</a><span style="flex-shrink: 0;">/</span><span style="color: #2B1F14; overflow: hidden; text-overflow: ellipsis; min-width: 0;">{{ product.title | escape }}</span></div>
 
   <div class="ch-pc-grid" style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; padding: 22px 24px 56px 24px;">
 
