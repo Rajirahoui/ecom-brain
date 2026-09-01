@@ -1,53 +1,53 @@
 {
-  "artboards": [
-    {
-      "file": "Main.dc.html",
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 5000,
-      "title": "Parcours mural · desktop 1440"
-    },
-    {
-      "file": "MobileFiche.dc.html",
-      "x": 1600,
-      "y": 0,
-      "w": 390,
-      "h": 6900,
-      "title": "Parcours mural · mobile 390"
-    }
-  ],
-  "annotations": [
-    {
-      "id": "note-cadre",
-      "x": 0,
-      "y": -300,
-      "w": 660,
-      "text": "PARCOURS MURAL EN PIN MASSIF · 149 €\nPremiere fiche ecrite avec le cadre de copy par produit.\n\nFICHE D'IDENTITE, tiree du sourcing, qui sert de gate :\n  matiere      pin massif, poteau sisal\n  composition  5 elements : maisonnette, poteau, echelle, etageres\n  origine      France, 3 jours au sourcing\n  cout / prix  31,30 € / 149 € = x4,76 (la regle du x4 tient)\n  preuve       4,8 sur 5, +3 000 ventes cote fournisseur\n\nAucune phrase de la fiche ne depasse ce tableau."
-    },
-    {
-      "id": "note-problemes",
-      "x": 0,
-      "y": 4720,
-      "w": 700,
-      "text": "PROBLEMES RETENUS, tires de la banque des 90 verbatims\n\nEligibles, car le produit porte le mecanisme :\n  3  le salon : le pin massif se montre, il ne se cache pas\n  5  le canape : le poteau sisal prend les griffes\n  9  les pieces a l'unite : c'est un parcours compose\n\nInverse en objection principale :\n  6  « aucun trou dans le mur » devient ici « il faut percer ».\n     D'ou la section AVANT DE PERCER et la premiere question de la FAQ.\n\nEcartes, faute de donnee :\n  1  le basculement : sans objet au mur\n  7  le montage en X minutes : non constate\n  8  les cotes au centimetre : la charge n'est pas publiee\n\nEmotion porteuse, echelle 2 : « mon salon dit qui je suis, et je refuse\nde choisir entre mon chat et mon interieur ». C'est la seule des trois\nechelles qu'un meuble mural sert mieux qu'un arbre au sol : il rend le sol."
-    },
-    {
-      "id": "note-adeverifier",
-      "x": 780,
-      "y": 4720,
-      "w": 620,
-      "text": "DEUX DONNEES A LEVER AVANT DE PUBLIER\n\n1. La charge supportee par element. Non publiee par le fournisseur.\n2. Les fixations livrees, et pour quel type de mur.\n\nCe sont les deux premieres questions d'un acheteur qui va percer chez lui.\nLa fiche ne les invente pas : la FAQ dit qu'elles sont publiees des qu'elles\nsont constatees, et l'asterisque porte la reserve. Aucune section d'aveu\nd'ignorance, conformement a la regle.\n\nLa commande test les donne toutes les deux."
-    },
-    {
-      "id": "note-structure",
-      "x": 1600,
-      "y": -300,
-      "w": 500,
-      "text": "OSSATURE COMMUNE, SECTIONS PROPRES\n\nCommun avec la fiche du Massif : buybox v6, echelle typo, alternance\nsable / creme, barre d'achat collante, visionneuse d'images.\n\nPropre a ce produit :\n  1 sable  le parcours element par element (4 cartes)\n  2 creme  le pin massif de pres\n  3 sable  avant de percer (3 etapes + l'equerre)\n  4 creme  FAQ\n\nPas de comparatif a trois colonnes ici : un parcours mural compose n'a pas\nd'equivalent ligne a ligne chez les concurrents, la comparaison sonnerait faux.\nPas de section etages non plus : c'est le mur qui fait les etages.\n\nCADRES D'IMAGE : tous carres, sur les deux artboards. Les sources font\n1254 x 1254, donc un cadre rectangulaire en object-fit cover les rognait.\nAu carre, le produit est entier et aucune bande vide n'apparait.\nGALERIE MOBILE : calee sur le rendu reel du site, mesure sur la fiche\nen ligne : pleine largeur, carree, sans marge laterale, sans gouttiere,\nsans coins arrondis, defilement a aimant. Le compteur revient dans le coin.\n\nFIL D'ARIANE : tient sur une ligne. Les trois premiers elements ne se\ncompriment pas, seul le nom du produit se tronque, et seulement s'il deborde."
-    }
-  ],
-  "launch": {
-    "view": "canvas"
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 6050,
+   "title": "Parcours mural · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6900,
+   "title": "Parcours mural · mobile 390"
   }
+ ],
+ "annotations": [
+  {
+   "id": "note-cadre",
+   "x": 0,
+   "y": -300,
+   "w": 660,
+   "text": "PARCOURS MURAL EN PIN MASSIF · 149 €\nPremiere fiche ecrite avec le cadre de copy par produit.\n\nFICHE D'IDENTITE, tiree du sourcing, qui sert de gate :\n  matiere      pin massif, poteau sisal\n  composition  5 elements : maisonnette, poteau, echelle, etageres\n  origine      France, 3 jours au sourcing\n  cout / prix  31,30 € / 149 € = x4,76 (la regle du x4 tient)\n  preuve       4,8 sur 5, +3 000 ventes cote fournisseur\n\nAucune phrase de la fiche ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 0,
+   "y": 4720,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, tires de la banque des 90 verbatims\n\nEligibles, car le produit porte le mecanisme :\n  3  le salon : le pin massif se montre, il ne se cache pas\n  5  le canape : le poteau sisal prend les griffes\n  9  les pieces a l'unite : c'est un parcours compose\n\nInverse en objection principale :\n  6  « aucun trou dans le mur » devient ici « il faut percer ».\n     D'ou la section AVANT DE PERCER et la premiere question de la FAQ.\n\nEcartes, faute de donnee :\n  1  le basculement : sans objet au mur\n  7  le montage en X minutes : non constate\n  8  les cotes au centimetre : la charge n'est pas publiee\n\nEmotion porteuse, echelle 2 : « mon salon dit qui je suis, et je refuse\nde choisir entre mon chat et mon interieur ». C'est la seule des trois\nechelles qu'un meuble mural sert mieux qu'un arbre au sol : il rend le sol."
+  },
+  {
+   "id": "note-adeverifier",
+   "x": 780,
+   "y": 4720,
+   "w": 620,
+   "text": "DEUX DONNEES A LEVER AVANT DE PUBLIER\n\n1. La charge supportee par element. Non publiee par le fournisseur.\n2. Les fixations livrees, et pour quel type de mur.\n\nCe sont les deux premieres questions d'un acheteur qui va percer chez lui.\nLa fiche ne les invente pas : la FAQ dit qu'elles sont publiees des qu'elles\nsont constatees, et l'asterisque porte la reserve. Aucune section d'aveu\nd'ignorance, conformement a la regle.\n\nLa commande test les donne toutes les deux."
+  },
+  {
+   "id": "note-structure",
+   "x": 1600,
+   "y": -300,
+   "w": 500,
+   "text": "OSSATURE COMMUNE, SECTIONS PROPRES\n\nCommun avec la fiche du Massif : buybox v6, echelle typo, alternance\nsable / creme, barre d'achat collante, visionneuse d'images.\n\nPropre a ce produit :\n  1 sable  le parcours element par element (4 cartes)\n  2 creme  le pin massif de pres\n  3 sable  avant de percer (3 etapes + l'equerre)\n  4 creme  FAQ\n\nPas de comparatif a trois colonnes ici : un parcours mural compose n'a pas\nd'equivalent ligne a ligne chez les concurrents, la comparaison sonnerait faux.\nPas de section etages non plus : c'est le mur qui fait les etages.\n\nCADRES D'IMAGE : tous carres, sur les deux artboards. Les sources font\n1254 x 1254, donc un cadre rectangulaire en object-fit cover les rognait.\nAu carre, le produit est entier et aucune bande vide n'apparait.\nGALERIE MOBILE : calee sur le rendu reel du site, mesure sur la fiche\nen ligne : pleine largeur, carree, sans marge laterale, sans gouttiere,\nsans coins arrondis, defilement a aimant. Le compteur revient dans le coin.\n\nFIL D'ARIANE : tient sur une ligne. Les trois premiers elements ne se\ncompriment pas, seul le nom du produit se tronque, et seulement s'il deborde."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
 }
