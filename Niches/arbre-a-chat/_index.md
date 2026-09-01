@@ -2,9 +2,9 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "Fiche Le Massif en v6 PUBLIEE sur chateliers.com le 01/09 (theme 199333577087). Retour arriere en une mutation : themePublish sur 199308607871, Horizon passe perf 2026-08-31. SUITE : porter la v6 sur les 6 gabarits generiques (ch-fiche-produit, -griffoir, -mural, -piece, -bundle, -socle). RESTENT OUVERTS : les 45 asterisques de la fiche n'ont plus de legende, a rouvrir avant le flux Merchant Center ; la source des fourchettes du comparatif n'est pas affichee ; le prix barre de la ref M3 donne x1,41 a 49,90 EUR ; le mapping DSERS d'A6 sur la variante camel. Le SHIP GATE 5/5 reste du avant tout lancement paye."
+etape_suivante: "Passe du 01/09 apres-midi, sur le theme d'apercu 199353794943, RIEN EN LIGNE : carrousel mobile du Massif en carre pleine largeur (les sources 1254x1254 etaient rognees de 17 % dans un cadre 350x420), prix des buybox 24->21 px desktop et 22->19 px mobile, rail de vignettes retire des maquettes v6 et m2 dont la colonne gauche reprend desormais celle du site. Angle canape pose sur 17 fiches : bullet « Un canape neuf ? 249 EUR minimum : le sisal encaisse a sa place » plus un metachamp fiche.source_prix qui affiche la source. Releve IKEA du jour verse au vault. Poteau de rechange passe ACTIVE, catalogue a 20 ACTIVE et 1 DRAFT. SUITE : (1) GO de Raji pour publier l'apercu en ligne ; (2) les 19 maquettes restantes, par produit en vagues par gabarit, spec a ecrire ; (3) les benefices des 16 fiches generiques sont stockes SANS ACCENTS et rendus tels quels en ligne, a reprendre. RESTENT OUVERTS : les 45 asterisques sans legende, la source des fourchettes du comparatif, le prix barre de M3, le mapping DSERS d'A6. SHIP GATE 5/5 toujours du."
 store_url: "vzfbgt-k0.myshopify.com"
-produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
+produit_live: "20 produits ACTIVE au 01/09 (4,90 € à 309 €), 1 DRAFT (bundle Durabilité) ; ancien relevé : 16 ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
 conv_pct: ""
 aov: ""
