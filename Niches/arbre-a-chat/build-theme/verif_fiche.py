@@ -41,13 +41,13 @@ def _accroche():
     assert "Du bois, pas du carton" not in S, "l'accroche est encore la"
 
 
-@check("prix a 24 px desktop et 22 px mobile")
+@check("prix a 21 px desktop et 19 px mobile")
 def _prix():
     pat = r"font-size: ([\d.]+)px; color: #2B1F14;\">\{\{ product\.selected"
     d = re.findall(pat, DESK)
     m = re.findall(pat, MOB)
-    assert d == ["24"], f"prix desktop : {d}"
-    assert m == ["22"], f"prix mobile : {m}"
+    assert d == ["21"], f"prix desktop : {d}"
+    assert m == ["19"], f"prix mobile : {m}"
 
 
 @check("mention En stock sur la ligne du prix, deux branches")
@@ -192,11 +192,19 @@ def _lien_produit():
         assert 'href="/products/' in t[i:i + 900], f"lien hors de l'accordeon en {nom}"
 
 
-@check("galerie mobile calee sur la maquette, sans rail de vignettes")
+@check("galerie mobile carree pleine largeur, sans rail de vignettes")
 def _galerie_mob():
     assert "data-ch-thumb data-idx" not in MOB, "le rail de vignettes mobile subsiste"
-    assert "height: 420px" in MOB, "la galerie mobile n'est pas plafonnee a 420 px"
     assert "ChMobRail" in MOB, "le rail defilable a disparu"
+    assert "height: 420px" not in MOB, "la galerie mobile est encore en 420 px de haut"
+    carre = MOB.count("aspect-ratio: 1 / 1; flex: 0 0 100%")
+    assert carre == 12, f"{carre} images carrees pleine largeur, 12 attendues"
+    rail = re.search(r'<div id="ChMobRail" style="([^"]*)"', MOB)
+    assert rail, "conteneur du rail introuvable"
+    assert "gap:" not in rail.group(1), "gouttiere encore presente entre les images"
+    assert "padding:" not in rail.group(1), "marge laterale encore presente"
+    assert "border-radius: 12px; scroll-snap-align" not in MOB, "arrondi encore present sur les images"
+    assert "358" not in MOB, "le pas du rail est encore code en dur a 358 px"
 
 
 @check("images ouvrables en grand, deux branches")

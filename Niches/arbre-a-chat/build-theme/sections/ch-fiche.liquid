@@ -82,7 +82,7 @@
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
           
-          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 24px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
+          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
           <span style="font-size: 14px; color: #8A7860;">TTC</span>
           <span style="font-size: 13px; color: #2B7A3F; font-weight: 600;">· {% if product.selected_or_first_available_variant.available %}En stock{% else %}Bientôt de retour{% endif %}, livraison offerte en France</span>
           
@@ -485,19 +485,19 @@ summary::-webkit-details-marker{display:none}
     <!-- Galerie : mêmes 12 visuels que le desktop, rail défilable au doigt puis rail de vignettes -->
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="position: relative;">
-        <div id="ChMobRail" style="display: flex; gap: 8px; padding: 0 20px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677" alt="Arbre à chat Le Massif en bois clair, sisal naturel et coussins beige, sur fond papier" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-02-bois.png?v=1788034678" alt="Le bois" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-03-poids.png?v=1788034677" alt="Il ne bouge pas" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-04-avis.png?v=1788121458" alt="Les avis" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-05-emotion.png?v=1788034677" alt="Le salon" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-06-hauteur.png?v=1788034676" alt="Les hauteurs" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-07-pieces.png?v=1788034686" alt="Les pièces" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-08-montage.png?v=1788034685" alt="Le montage" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-09-sisal.png?v=1788034686" alt="Le sisal" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-10-niche.png?v=1788034687" alt="La niche" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-11-synthese.png?v=1788034685" alt="Les cotes" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-12-carton.png?v=1788034686" alt="La livraison" loading="lazy" data-ch-zoom style="width: 350px; height: 420px; flex: 0 0 350px; object-fit: cover; display: block; border-radius: 12px; scroll-snap-align: center; cursor: zoom-in;">
+        <div id="ChMobRail" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677" alt="Arbre à chat Le Massif en bois clair, sisal naturel et coussins beige, sur fond papier" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-02-bois.png?v=1788034678" alt="Le bois" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-03-poids.png?v=1788034677" alt="Il ne bouge pas" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-04-avis.png?v=1788121458" alt="Les avis" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-05-emotion.png?v=1788034677" alt="Le salon" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-06-hauteur.png?v=1788034676" alt="Les hauteurs" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-07-pieces.png?v=1788034686" alt="Les pièces" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-08-montage.png?v=1788034685" alt="Le montage" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-09-sisal.png?v=1788034686" alt="Le sisal" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-10-niche.png?v=1788034687" alt="La niche" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-11-synthese.png?v=1788034685" alt="Les cotes" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-12-carton.png?v=1788034686" alt="La livraison" loading="lazy" data-ch-zoom style="width: 100%; aspect-ratio: 1 / 1; flex: 0 0 100%; object-fit: cover; display: block; scroll-snap-align: start; cursor: zoom-in;">
         </div>
         <div style="position: absolute; right: 12px; bottom: 12px; background: rgba(43,31,20,0.72); color: #FDFBF7; font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 999px; pointer-events: none;"><span id="ChMobCount">1</span> / 12</div>
       </div>
@@ -519,7 +519,7 @@ summary::-webkit-details-marker{display:none}
       <!-- Prix -->
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 22px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
+          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 19px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
           <span style="font-size: 14px; color: #8A7860;">TTC</span>
           
           <span style="font-size: 12.5px; color: #2B7A3F; font-weight: 600;">· {% if product.selected_or_first_available_variant.available %}En stock{% else %}Bientôt de retour{% endif %}, livraison offerte</span>
@@ -898,14 +898,14 @@ summary::-webkit-details-marker{display:none}
   }
   thumbs.forEach(function(th, i){
     th.addEventListener('click', function(){
-      rail.scrollTo({ left: 358 * i, behavior: 'smooth' });
+      rail.scrollTo({ left: rail.clientWidth * i, behavior: 'smooth' });
     });
   });
   var t;
   rail.addEventListener('scroll', function(){
     clearTimeout(t);
     t = setTimeout(function(){
-      setActive(Math.max(0, Math.min(11, Math.round(rail.scrollLeft / 358))));
+      setActive(Math.max(0, Math.min(11, Math.round(rail.scrollLeft / (rail.clientWidth || 1)))));
     }, 90);
   }, { passive: true });
 })();
