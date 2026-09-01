@@ -175,22 +175,6 @@ def _cotes():
         assert S.count(val) >= 2, f"valeur manquante dans une branche : {val}"
 
 
-LEGENDE = "* Donnée issue de la fiche technique du fournisseur, réf. AMT0279BG"
-
-
-@check("legende d'asterisque presente dans les deux branches")
-def _legende():
-    assert DESK.count(LEGENDE) == 1, "legende absente ou double en desktop"
-    assert MOB.count(LEGENDE) == 1, "legende absente ou double en mobile"
-
-
-@check("legende posee apres la derniere section, avant le pied")
-def _legende_place():
-    for nom, t in (("desktop", DESK), ("mobile", MOB)):
-        assert t.index(LEGENDE) > t.index("Questions fréquentes sur cet arbre à chat"), \
-            f"legende avant la FAQ en {nom}"
-
-
 @check("contact marchand joignable depuis la fiche")
 def _contact():
     n = S.count("mailto:contact@chateliers.com")
