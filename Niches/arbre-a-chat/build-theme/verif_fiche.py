@@ -199,6 +199,32 @@ def _contact():
     assert n == 2, f"accordeon des retours non renomme, trouve {n}"
 
 
+@check("un lien produit naturel dans l'accordeon Les matieres")
+def _lien_produit():
+    n = S.count('href="/products/griffoir-vertical-42-cm-base-stable"')
+    assert n == 2, f"un lien par branche attendu, trouve {n}"
+    for nom, t in (("desktop", DESK), ("mobile", MOB)):
+        i = t.index(">Les matières</span>")
+        assert 'href="/products/' in t[i:i + 900], f"lien hors de l'accordeon en {nom}"
+
+
+@check("galerie mobile calee sur la maquette, sans rail de vignettes")
+def _galerie_mob():
+    assert "data-ch-thumb data-idx" not in MOB, "le rail de vignettes mobile subsiste"
+    assert "height: 420px" in MOB, "la galerie mobile n'est pas plafonnee a 420 px"
+    assert "ChMobRail" in MOB, "le rail defilable a disparu"
+
+
+@check("images ouvrables en grand, deux branches")
+def _lightbox():
+    assert S.count('id="ChZoom"') == 1, "une seule visionneuse attendue"
+    d = len(re.findall(r"<img[^>]*data-ch-zoom", DESK))
+    m = len(re.findall(r"<img[^>]*data-ch-zoom", MOB))
+    assert d >= 12, f"desktop : {d} images cliquables, 12 au moins attendues"
+    assert m >= 12, f"mobile : {m} images cliquables, 12 au moins attendues"
+    assert "ChZoomFermer" in S, "pas de bouton de fermeture"
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:

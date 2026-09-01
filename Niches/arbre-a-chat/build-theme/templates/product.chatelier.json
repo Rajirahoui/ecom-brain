@@ -12,14 +12,9 @@
     "main": {
       "type": "ch-fiche",
       "settings": {}
-    },
-    "maillage": {
-      "type": "ch-maillage",
-      "settings": {}
     }
   },
   "order": [
-    "main",
-    "maillage"
+    "main"
   ]
 }
