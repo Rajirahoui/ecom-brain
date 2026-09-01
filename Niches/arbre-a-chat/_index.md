@@ -2,7 +2,7 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "Toutes les fiches sont habillées sauf CHAT-P1-POTEAU, qui attend le lien AliExpress du poteau de rechange. M3 hamac refait sur la réf 1005008797486893 (toile de coton et pin, 53 x 37 cm), fiche et métachamp mis à jour, bundle mur refait. RÉSERVE : le prix barré de la nouvelle réf M3 donne x1,41 a 49,90 EUR, prix ou référence à revoir. AVANT PUBLICATION : mapping DSERS d'A6 sur la variante camel."
+etape_suivante: "Fiche Le Massif portee en v6 dans le theme d'apercu 199333577087 (Apercu fiche v6 2026-09-01). Le theme en ligne est intact. ATTEND LE GO de Raji pour publier, puis portage sur les 6 gabarits generiques. RESTENT OUVERTS : le prix barre de la nouvelle ref M3 donne x1,41 a 49,90 EUR ; le mapping DSERS d'A6 sur la variante camel ; la source des fourchettes de prix du comparatif, non affichee."
 store_url: "vzfbgt-k0.myshopify.com"
 produit_live: "16 produits ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
@@ -11,7 +11,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-08-24
-updated: 2026-08-30
+updated: 2026-09-01
 tags: [ecom, niche]
 ---
 
@@ -48,6 +48,8 @@ tags: [ecom, niche]
 - `assets/chat-bundle-mur/` — le mur complet, le 31/08
 - `assets/chat-g1-poteau42/`, `chat-g5-planche2/` — 6 slides chacun le 31/08
 - `assets/chat-bundle-salon/` — le Massif et le griffoir au salon, le 31/08
+- `assets/chat-p1-poteau/` — 6 slides le 31/08, poteau de rechange
+- `assets/chat-m3-hamac/` — refait le 31/08 sur la réf toile de coton, ancienne série archivée
 - [[GEO — Audit citabilité]] — checklist § 10 remplie, décisions robots et llms écrites
 - [[SEO — Carte mots-clés]] — contrat mot-clé vers URL, volumes Ubersuggest datés du 30/08
 - `SEO — Plan d'implémentation (2026-08-30)` — les 10 tâches de la passe 7a
