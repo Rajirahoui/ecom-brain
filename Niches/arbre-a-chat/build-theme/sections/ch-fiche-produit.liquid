@@ -97,6 +97,9 @@
         {%- endfor -%}
       </div>
       {%- endif -%}
+      {%- if product.metafields.fiche.source_prix != blank -%}
+      <div data-ch-bloc="source-prix" style="font-size: 12px; line-height: 1.4; color: #A89678;">{{ product.metafields.fiche.source_prix }}</div>
+      {%- endif -%}
       {%- assign offerts = product.metafields.fiche.offerts.value -%}
       {%- capture lignes_carton -%}
         {%- for o in offerts -%}
@@ -286,6 +289,9 @@
     </div>
     {%- endif -%}
 
+    {%- if product.metafields.fiche.source_prix != blank -%}
+    <div data-ch-bloc="source-prix" style="font-size: 12px; line-height: 1.4; color: #A89678;">{{ product.metafields.fiche.source_prix }}</div>
+    {%- endif -%}
     {%- assign offerts_mob = product.metafields.fiche.offerts.value -%}
     {%- capture lignes_carton_mob -%}
       {%- for o in offerts_mob -%}
