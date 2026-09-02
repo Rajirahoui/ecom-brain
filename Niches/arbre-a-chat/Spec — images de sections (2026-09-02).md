@@ -70,7 +70,7 @@ Le sujet se lit dans le `kicker` et le `titre` de la bande, jamais ailleurs. Une
 | « Avant de percer » (M1, M2, mur complet) | 3 | 1 |
 | Tout le reste | 59 | 59 |
 
-**66 emplacements servis par 62 fichiers**, plus les 2 vignettes des offerts (§ 7). Soit **64 fichiers** au total.
+**66 emplacements servis par 62 fichiers**, plus les 8 vignettes des offerts (§ 7). Soit **70 fichiers** au total.
 
 Le compte des 66 : 60 bandes de socle (20 fiches × 3) et 6 emplacements du Massif retenus au § 6.
 
@@ -86,7 +86,25 @@ Le compte des 66 : 60 bandes de socle (20 fiches × 3) et 6 emplacements du Mass
 
 ## 7. Le bloc des offerts
 
-`ch-fiche.liquid` lignes 107 et 115 posent deux SVG génériques (un carré divisé, un livre) pour « Sangle de fixation murale » et « Guide Les 7 premiers jours ». Ils sont remplacés par deux vignettes carrées 1200², servies à 18 px en desktop et 56 px en mobile, arrondi 8 px. Même traitement dans `ch-fiche-produit.liquid`, qui rend la liste `fiche.offerts` sur les 20 autres fiches.
+`ch-fiche.liquid` lignes 107 et 115 posent deux SVG génériques (un carré divisé, un livre) pour « Sangle de fixation murale » et « Guide Les 7 premiers jours ». `ch-fiche-produit.liquid` fait pareil sur les 20 autres fiches, à partir de la liste `fiche.offerts`.
+
+Le relevé du 02/09 donne les clés réellement rendues, et elles sont huit :
+
+| Clé | Fiches | Ce que montre la vignette |
+|---|---|---|
+| `guide` | 20 | le livret imprimé, posé à plat |
+| `jouet` | 8 | la souris en peluche à l'herbe à chat |
+| `visserie` | 7 | le sachet de vis et de clés, ouvert |
+| `chevilles` | 7 | les chevilles murales, en tas |
+| `sangle` | 1 (Massif, en dur) | la sangle à cliquet, enroulée |
+| `tenons` | 1 | deux tenons de bois clair |
+| `boucle` | 1 | la boucle de corde de sisal |
+| `deux-planches` | 1 | les deux planches empilées |
+
+Huit vignettes carrées 1200², servies à 18 px en desktop et 56 px en mobile, arrondi 8 px.
+
+> [!warning] Bug en ligne, relevé le 02/09
+> `deux-planches` est écrit dans le métachamp `fiche.offerts` de `planche-murale-sisal-lot-de-2`, mais `ch-fiche-produit.liquid` n'a pas de `{% when 'deux-planches' %}`. La ligne ne s'affiche pas : cette fiche annonce un contenu de carton amputé. Le `when` manquant se pose dans la même passe.
 
 ## 8. Production
 
@@ -99,10 +117,12 @@ Vagues, dans cet ordre, chacune poussée en ligne dès qu'elle est prête :
 | 1 | arbres (6 fiches) | 18 | 16 |
 | 2 | griffoirs et muraux (7 fiches) | 21 | 20 |
 | 3 | bundles (4 fiches) | 12 | 11 |
-| 4 | herbe, jouet, poteau, Massif, offerts | 15 | 17 |
-| | **total** | **66** | **64** |
+| 4 | herbe, jouet, poteau, Massif, offerts | 15 | 23 |
+| | **total** | **66** | **70** |
 
-La vague 4 produit plus de fichiers que d'emplacements : les 2 vignettes des offerts n'occupent aucune bande.
+La vague 4 produit plus de fichiers que d'emplacements : les 8 vignettes des offerts n'occupent aucune bande.
+
+Le rythme réel est de 3 à 12 minutes par image, quota d'environ 90 par jour. 70 fichiers, c'est **deux jours de production** au mieux, étalés sur plusieurs sessions. Aucune vague ne dépend de la précédente.
 
 Le quota ChatGPT Plus tourne autour de 90 générations par jour et la limite arrive déguisée en texte normal, pas en erreur. Une vague qui bute sur le quota s'arrête proprement et reprend le lendemain : rien d'autre ne dépend d'elle.
 
@@ -111,7 +131,7 @@ Le quota ChatGPT Plus tourne autour de 90 générations par jour et la limite ar
 - export **WebP q82** aux dimensions du gabarit, PNG interdit sur ces images
 - noms de fichiers parlants : `ch-<sku>-<bande>.webp`, fini les `1_212d3591`
 - `width` et `height` posés sur chaque `<img>`, contre le CLS
-- `loading="lazy"` partout sauf la première bande visible
+- `loading="lazy"` sur toutes les images de section : aucune n'est au-dessus de la ligne de flottaison, le socle commence sous la buybox
 - `alt` écrit par emplacement, jamais le titre du produit recopié
 - `image_url: width:` calé sur le gabarit, pas laissé à 1040 quand la fente en demande 2400
 
