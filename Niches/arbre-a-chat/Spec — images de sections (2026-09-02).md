@@ -103,8 +103,8 @@ Le relevé du 02/09 donne les clés réellement rendues, et elles sont huit :
 
 Huit vignettes carrées 1200², servies à 18 px en desktop et 56 px en mobile, arrondi 8 px.
 
-> [!warning] Bug en ligne, relevé le 02/09
-> `deux-planches` est écrit dans le métachamp `fiche.offerts` de `planche-murale-sisal-lot-de-2`, mais `ch-fiche-produit.liquid` n'a pas de `{% when 'deux-planches' %}`. La ligne ne s'affiche pas : cette fiche annonce un contenu de carton amputé. Le `when` manquant se pose dans la même passe.
+> [!note] Fausse alerte du 02/09, corrigée le 03/09
+> J'avais annoncé que `ch-fiche-produit.liquid` n'avait pas de `{% when 'deux-planches' %}` et que la fiche des planches annonçait un carton amputé. **C'est faux.** Le `when` existe, aux lignes 126 et 357. Mon relevé cherchait `when '[a-z_]*'`, motif qui exclut le trait d'union. La ligne s'est toujours affichée.
 
 ## 8. Production
 
