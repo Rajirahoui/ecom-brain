@@ -16,15 +16,10 @@
     "socle": {
       "type": "ch-fiche-socle",
       "settings": {}
-    },
-    "maillage": {
-      "type": "ch-maillage",
-      "settings": {}
     }
   },
   "order": [
     "main",
-    "socle",
-    "maillage"
+    "socle"
   ]
 }

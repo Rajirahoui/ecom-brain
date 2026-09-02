@@ -565,7 +565,11 @@ SPECS["a6"] = {
         BULLET_CANAPE,
     ],
     "source_prix": SOURCE_PRIX,
-    "carton": CARTON,
+    "carton": [
+        ("Guide « Les 7 premiers jours »", "Pour qu'il soit adopté, pas ignoré", "OFFERT"),
+        ("Jouet à mâcher à l'herbe à chat", "De quoi l'attirer dessus le premier jour", "OFFERT"),
+        ("Les modules et leurs tenons", "Ils s'emboîtent, rien à visser", "INCLUS"),
+    ],
     "garantie": GARANTIE,
     "bump": BUMP,
     "bandes": [
@@ -1143,7 +1147,9 @@ SPECS["g4"] = {
         BULLET_CANAPE,
     ],
     "source_prix": SOURCE_PRIX,
-    "carton": CARTON_MUR, "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
+    "carton": [("Guide « Les 7 premiers jours »", "Pour qu'il s'en serve, pas qu'il l'ignore", "OFFERT"),
+               ("La boucle de corde", "Il se pend, rien à percer", "INCLUS")],
+    "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
     "bandes": [
         {"type": "colonnes", "kicker": "Une boucle, pas des vis",
          "titre": "Celui-ci se pend à un crochet. C'est le seul du catalogue qui ne se visse pas.",
@@ -1367,6 +1373,7 @@ SPECS["g5"] = {
     "source_prix": SOURCE_PRIX,
     "carton": [
         ("Guide « Les 7 premiers jours »", "Pour qu'il s'en serve, pas qu'il l'ignore", "OFFERT"),
+        ("Visserie et chevilles", "Rien à acheter en plus pour le poser", "INCLUS"),
         ("Deux planches, pas une", "60 × 30 cm chacune*", "INCLUS"),
     ],
     "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
