@@ -1475,7 +1475,7 @@ GARANTIE_SIMPLE = (
 BUMP_JOUET = ("Ajouter un jouet à mâcher", "Garni d'herbe à chat", "4,90 €")
 
 SPECS["bs"] = {
-    "titre": "Bundle Salon · Le Massif + griffoir vertical", "court": "Bundle Salon", "prix": "299,00 €",
+    "titre": "Bundle Salon · Le Massif + griffoir vertical", "court": "Bundle Salon", "prix": "279,00 €",
     "fil": "Arbres à chat", "n_visuels": 5,
     "packshot": ("bs-salon.jpg", "L'arbre à chat Le Massif et le griffoir vertical installés dans le même salon"),
     "grille": [
@@ -1520,7 +1520,7 @@ SPECS["bs"] = {
          "specs": [("Le Massif", "144 à 180 cm, hauteur réglable*"),
                    ("Le griffoir", "42 cm, base ronde de 30 cm*"),
                    ("Griffade", "poteaux gainés de sisal sur les deux"),
-                   ("Séparément", "249 € et 44,90 €"),
+                   ("Séparément", "249 € et 44,90 €, soit 293,90 €"),
                    ("Montage", "par vos soins, visserie fournie")],
          "image": "bs-griffe-massif.jpg",
          "alt": "Chat qui griffe le poteau en sisal de l'arbre Le Massif"},
@@ -1538,10 +1538,10 @@ SPECS["bs"] = {
         {"type": "faq", "kicker": "Questions fréquentes",
          "titre": "Trois questions sur ce pack",
          "questions": [
-             ("C'est moins cher que les deux séparément ?",
-              "Non. Le Massif est à 249 € et le griffoir vertical à 44,90 €, soit 293,90 € "
-              "séparément. Ce pack est à 299 €. Il vous évite deux commandes et deux colis, pas "
-              "de l'argent : nous préférons vous le dire que vous laisser le découvrir."),
+             ("Combien je gagne à prendre le pack ?",
+              "Le Massif est à 249 € et le griffoir vertical à 44,90 €, soit 293,90 € "
+              "séparément. Ce pack est à 279 €, donc 14,90 € de moins, soit le prix d'un "
+              "poteau de rechange. Les deux fiches restent disponibles à l'unité."),
              ("Je peux prendre l'arbre seul ?",
               "Oui, et le griffoir aussi. Les deux fiches existent séparément sur la boutique. Le "
               "pack n'a d'intérêt que si vous vouliez déjà les deux."),
@@ -1555,7 +1555,7 @@ SPECS["bs"] = {
         "  contenu      Le Massif (249 €) + griffoir vertical 42 cm (44,90 €)\n"
         "  griffade     poteaux gaines de sisal sur les deux\n"
         "  separement   293,90 €\n"
-        "  en pack      299 €\n\n"
+        "  en pack      279 €, soit 14,90 € de moins\n\n"
         "Aucune phrase de la maquette ne depasse ce tableau.",
         "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
         "Eligibles :\n"
@@ -1563,20 +1563,21 @@ SPECS["bs"] = {
         "     arbre unique : il occupe un coin, l'accoudoir reste le point pratique.\n"
         "  4  la zone : la bande 3 dit ou poser le SECOND, et surtout ou ne pas le poser.\n\n"
         "Ecartes : les memes que sur la fiche du Massif.",
-        "ECART A INSTRUIRE, ET C'EST UN PROBLEME DE PRIX, PAS DE COPY\n\n"
-        "LE PACK COUTE PLUS CHER QUE LA SOMME DE SES DEUX PRODUITS.\n"
+        "ECART DE PRIX, TROUVE PUIS CORRIGE LE 02/09\n\n"
+        "Le pack coutait PLUS CHER que la somme de ses deux produits :\n"
         "  Le Massif             249,00 €\n"
         "  Griffoir vertical      44,90 €\n"
         "  ------------------------------\n"
         "  Separement            293,90 €\n"
-        "  En pack               299,00 €   soit +5,10 €\n\n"
-        "Un client qui verifie le trouvera, et un pack plus cher que ses composants\n"
-        "detruit la confiance sur tout le catalogue. Aucune mention d'economie n'est\n"
-        "ecrite nulle part sur cette fiche, et la FAQ 1 le dit franchement plutot que\n"
-        "de laisser decouvrir.\n\n"
-        "A TRANCHER PAR RAJI : soit le pack descend sous 293,90 € (269 ou 279 €\n"
-        "donneraient une vraie raison de le prendre), soit il est retire. En l'etat il\n"
-        "ne se justifie que par « une commande au lieu de deux », ce qui est mince."),
+        "  En pack, avant        299,00 €   soit +5,10 €\n"
+        "  En pack, apres        279,00 €   soit -14,90 €\n\n"
+        "Un client qui verifie l'aurait trouve, et un pack plus cher que ses composants\n"
+        "detruit la confiance sur tout le catalogue. Le prix est descendu a 279 € le\n"
+        "02/09 sur GO de Raji, ce qui donne au pack une vraie raison d'exister :\n"
+        "l'ecart vaut exactement un poteau de rechange.\n\n"
+        "La FAQ affiche les trois montants : les deux prix unitaires et celui du pack,\n"
+        "tous verifiables sur nos propres fiches.\n"
+        ""),
 }
 
 SPECS["bd"] = {
@@ -2194,4 +2195,121 @@ SPECS["p1"] = {
         "Ils ne sont pas repris dans la maquette. Ils n'ont pas ete supprimes : Raji\n"
         "travaille dans l'admin en parallele, et l'absence d'alt ne prouve pas qu'un\n"
         "media est parasite. A lui de trancher."),
+}
+
+# ------------------------------------- M2, le parcours en pin massif, rapatrie
+# Ecrit a la main le 01/09, hors generateur. Rapatrie le 02/09 : sans spec, il
+# n'avait pas de metachamp fiche.bandes, et le socle reecrit ne rend rien sans.
+# Il avait donc perdu ses bandes en ligne.
+
+SPECS["m2"] = {
+    "titre": "Parcours mural en pin massif", "court": "Parcours pin", "prix": "149,00 €",
+    "fil": "Arbres muraux", "n_visuels": 6,
+    "packshot": ("m2-packshot.jpg", "Parcours mural en pin massif : maisonnette, poteau sisal, étagères et passerelle"),
+    "grille": [
+        ("m2-mur-habite.jpg", "Le parcours mural posé sur un pan de mur, le chat en train de monter"),
+        ("m2-passerelle.jpg", "Chat qui traverse la passerelle en lattes de pin entre deux étagères"),
+        ("m2-matiere.jpg", "Pin massif et corde de sisal du poteau à gratter, détail de matière"),
+        ("m2-maisonnette.jpg", "Chat installé dans la maisonnette fermée en pin, découpe tête de chat"),
+        ("m2-fixation.jpg", "Équerre en pin massif vissée au mur, détail de fixation"),
+    ],
+    "bullets": [
+        ("Du vrai bois", " : maisonnette en pin"),
+        ("Tout est mural, zéro cm au sol", ""),
+        ("Un poteau de sisal dans le parcours", ""),
+        ("Expédié de France*, un seul colis", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Du vrai bois", " : maisonnette en pin"),
+        ("Tout est mural, zéro cm au sol", ""),
+        ("Un poteau de sisal dans le parcours", ""),
+        ("Expédié de France*, un seul colis", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_MUR, "garantie": GARANTIE_MUR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Élément par élément",
+         "titre": "Cinq pièces qui s'enchaînent, et un poteau qui prend les griffes au passage.",
+         "chapo": "Un parcours ne vaut que par son ordre : on monte, on traverse, on griffe, on se "
+                  "cache. Chaque élément a sa fonction, et aucun n'est là pour faire nombre.",
+         "colonnes": [
+             ("L'échelle", "L'entrée du parcours. C'est par là qu'il quitte le sol."),
+             ("La passerelle", "Des lattes de pin entre deux étagères. La partie qu'il traverse."),
+             ("Le poteau sisal", "Sur le trajet. La griffade se fait en passant, pas en détour."),
+             ("La maisonnette", "Fermée, en pin massif. L'endroit où il disparaît."),
+         ],
+         "image": "m2-mur-habite.jpg",
+         "alt": "Le parcours mural posé sur un pan de mur, le chat en train de monter"},
+        {"type": "texte_image", "kicker": "Les matières",
+         "titre": "Du pin massif, et on le montre de près",
+         "chapo": "C'est le seul mural du catalogue en pin massif, et c'est ce qui sépare un meuble "
+                  "d'une étagère détournée. Le poteau, lui, est habillé de corde de sisal : c'est "
+                  "la pièce qui prend les griffes.",
+         "specs": [("Matière", "pin massif"), ("Composition", "cinq éléments"),
+                   ("Griffade", "un poteau habillé de corde de sisal"),
+                   ("Fixation", "équerres en pin, à visser au mur"),
+                   ("Origine", "expédié depuis la France*")],
+         "image": "m2-matiere.jpg",
+         "alt": "Pin massif et corde de sisal du poteau à gratter, détail de matière"},
+        {"type": "image_texte", "kicker": "Avant de percer",
+         "titre": "Trois décisions, et le mur est à lui",
+         "paras": [
+             "Où il monte, par où il passe, où il s'arrête. Placez l'échelle près d'un meuble "
+             "d'appui, faites passer la passerelle à hauteur de saut, et terminez par la "
+             "maisonnette : le trajet se lit tout seul.",
+             "Marquez les positions au crayon, faites monter le chat sur un meuble pour vérifier "
+             "les écarts, et percez seulement après. Un trou se rebouche, un parcours mal ordonné "
+             "ne s'utilise pas.",
+         ],
+         "note": "Cet ensemble est expédié depuis la France. Nous n'annoncerons un délai chiffré "
+                 "qu'une fois une commande réellement reçue et chronométrée.*",
+         "image": "m2-fixation.jpg",
+         "alt": "Équerre en pin massif vissée au mur, détail de fixation"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce parcours mural",
+         "questions": [
+             FAQ_PERCER,
+             ("Quelle différence avec le parcours à 119 € ?",
+              "Celui-ci est en pin massif, compte cinq éléments et porte un poteau gainé de sisal. "
+              "Le parcours à trois éléments est en bois clair, sans poteau de griffade. Si la "
+              "griffade fait partie de vos raisons d'acheter, c'est celui-ci qu'il vous faut."),
+             ("Il tient combien de temps à monter ?",
+              "Nous ne l'annoncerons pas avant de l'avoir constaté sur une commande réelle. Ce que "
+              "nous savons : tout arrive dans un seul colis, et rien d'autre n'est à acheter."),
+         ]},
+    ],
+    "canvas": canvas("Parcours pin massif · desktop 1440", "Parcours pin massif · mobile 390", 5600, 7200,
+        "PARCOURS MURAL EN PIN MASSIF · 149 €\n"
+        "Ecrit a la main le 01/09, rapatrie dans le generateur le 02/09.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  matiere      PIN MASSIF, le seul mural du catalogue dans ce cas\n"
+        "  composition  5 elements : maisonnette, poteau sisal, echelle, etageres\n"
+        "  griffade     un poteau habille de corde de sisal, sur le trajet\n"
+        "  fixation     equerres en pin, a visser au mur\n"
+        "  origine      France, 3 jours au sourcing\n"
+        "  cout / prix  31,30 € / 149 € = x4,76\n"
+        "  preuve       4,8 sur 5, +3 000 ventes cote fournisseur\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  3  le salon : le pin massif se montre, il ne se cache pas\n"
+        "  5  le canape : le poteau sisal prend les griffes\n"
+        "  9  les pieces a l'unite : c'est un parcours compose\n\n"
+        "Inverse en objection principale :\n"
+        "  6  « aucun trou dans le mur » devient ici « il faut percer ». D'ou la bande\n"
+        "     AVANT DE PERCER et la premiere question de la FAQ.\n\n"
+        "Ecartes, faute de donnee :\n"
+        "  1  le basculement : sans objet au mur\n"
+        "  7  le montage en X minutes : non constate\n"
+        "  8  les cotes au centimetre : la charge n'est pas publiee",
+        "POURQUOI CETTE SPEC EXISTE\n\n"
+        "La maquette m2 avait ete ecrite a la main, donc absente de specs_maquettes.py\n"
+        "et de la table HANDLES de porter_bandes.py. Le portage du 02/09 l'a sautee.\n"
+        "Le socle reecrit ne rendant RIEN sans metachamp, cette fiche a perdu ses bandes\n"
+        "en ligne le temps que Raji le signale.\n\n"
+        "Lecon : un socle qui ne rend rien sans donnee est le bon choix, mais il rend\n"
+        "toute fiche oubliee visiblement vide. C'est preferable a une fiche qui ment,\n"
+        "et ca demande un controle de couverture apres chaque portage."),
 }

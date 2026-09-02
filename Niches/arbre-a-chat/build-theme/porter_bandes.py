@@ -31,6 +31,7 @@ HANDLES = {
     "a6": "arbre-a-chat-nid-ferme-entree-de-gamme",
     "m3": "hamac-mural",
     "m1": "parcours-mural-3-elements",
+    "m2": "parcours-mural-5-elements",
     "g3": "griffoir-mural-sisal-forme-feuille",
     "g4": "griffoir-mural-sisal-forme-souris",
     "g1": "griffoir-vertical-42-cm-base-stable",
@@ -158,6 +159,13 @@ def main():
         for t, a in rates:
             print(f'      [{t}] alt introuvable : {a}')
         total_rates += len(rates)
+
+    sans = [h for h, v in prods.items()
+            if h not in res and v["famille"] != "aucune" and h != "le-massif"]
+    if sans:
+        print("\nFICHES SANS BANDES, le socle ne rendra rien dessus :")
+        for h in sorted(sans):
+            print("   " + h)
 
     if total_rates:
         print(f"\n{total_rates} appariements manques : rien n'est ecrit.")
