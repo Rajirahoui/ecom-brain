@@ -586,7 +586,7 @@ git commit -m "feat(arbre-a-chat): la table des 66 emplacements d'image et de le
 
 **Fichiers :**
 - Modifier : `porter_bandes.py`
-- Créer : `images_urls.json` (produit par la tâche, vide au départ)
+- Ne crée PAS `images_urls.json` : le fichier reste absent, `urls_en_ligne()` rend un dictionnaire vide, et le repli de la tâche 1 continue de servir. Ce sont les vagues 5 à 10 qui le peuplent.
 
 **Interfaces :**
 - Consomme : `images_sections.BANDES`, `images_sections.fichier_de`.
