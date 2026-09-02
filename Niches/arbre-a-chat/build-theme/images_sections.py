@@ -11,6 +11,9 @@ GABARITS = {
     "carre": (1200, 1200),
     "duo": (1400, 1176),
     "vignette": (1200, 1200),
+    # le schema cote est en portrait et servi en object-fit: contain :
+    # le recadrer en paysage couperait la ligne de cote qu'il porte
+    "schema": (1128, 1400),
 }
 
 # (cle_maquette, indice_bande) -> (fichier, gabarit, alt)
@@ -93,6 +96,7 @@ MASSIF = {
     "maison_niche": ("ch-massif-niche.webp", "duo", "Niche fermee du Massif, entree ronde en bois clair"),
     "onglet_matieres": ("ch-massif-matieres.webp", "duo", "Poteau de sisal et panneau de chene du Massif, vus de pres"),
     "onglet_livraison": ("ch-massif-carton.webp", "duo", "Carton du Massif ouvert au sol, pieces calees dans la mousse"),
+    "onglet_infos": ("ch-massif-cotes.webp", "schema", "Le Massif cote : hauteur reglable de 144 a 180 cm"),
 }
 
 # Bloc « dans le carton ». Cle du metachamp fiche.offerts -> (fichier, gabarit, alt)
