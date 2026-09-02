@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5200,
+   "title": "Herbe à chat · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6600,
+   "title": "Herbe à chat · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "HERBE A CHAT SECHEE · 9,90 €\nVague 4, les accessoires. Sert aussi de bump sur les fiches d'arbre.\n\nFICHE D'IDENTITE, qui sert de gate :\n  contenu      herbe a chat sechee\n  additifs     AUCUN ANNONCE par le fournisseur\n  sachet       kraft refermable\n  contenance   l'alt d'un visuel dit 10 g. NON confirme par la fiche\n               fournisseur, donc la maquette ne l'ecrit nulle part.\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  4  « ca ne garantit pas que le chat s'y installe », « un an d'ignorance\n     totale ». Ce produit EST la reponse tactique a ce probleme : il sert le\n     premier jour, sur l'arbre neuf. La bande 1 explique ou en mettre.\n\nEcartes :\n  5  le canape griffe : ce produit ne griffe rien, hors perimetre du bullet\n     canape, et c'est pour ca qu'il n'y figure pas.\n\nHONNETETE, ET C'EST LE CŒUR DE LA FICHE :\nLa bande 3 et la FAQ 1 disent qu'une partie des chats n'y reagit pas. C'est\nun interdit du mining retourne en argument : le client SAIT que la promesse\nd'adoption est fausse, donc l'admettre est un differenciateur.\n\nLa contenance de 10 g apparait dans l'alt d'un visuel deja en ligne mais n'est\npas dans la fiche fournisseur. Elle n'est donc ecrite nulle part dans la\nmaquette. A lever au prochain relevé fournisseur."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

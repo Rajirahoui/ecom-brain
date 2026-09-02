@@ -1,0 +1,46 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5400,
+   "title": "Bundle Durabilité · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6800,
+   "title": "Bundle Durabilité · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "BUNDLE DURABILITE, LE MASSIF + KIT D'USURE · 309 €\nVague 3, les bundles. CE PRODUIT EST EN DRAFT, il n'est pas en vente.\n\nFICHE D'IDENTITE, qui sert de gate :\n  contenu      Le Massif (249 €) + deux poteaux de rechange + une housse\n               de plateforme lavable\n  poteau seul  14,90 € l'unite, 27,90 € par deux, 49,90 € par quatre\n  duree        NON CONSTATEE. On n'annonce aucune longevite.\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  2  « un arbre par an a 30 € », « racheter avant l'ete ». C'est LA fiche du\n     catalogue batie sur ce probleme, et la seule ou le mecanisme est reellement\n     dans le carton : deux poteaux d'avance.\n  9  « piece detachee introuvable ». La FAQ 2 donne les trois prix du catalogue.\n  5  le canape griffe\n\nEcartes :\n  la DUREE de vie d'un poteau. Le verbatim appelle une promesse de longevite,\n  et la FAQ 1 refuse de la donner : rien n'est constate. La fiche vend la\n  DISPONIBILITE de la piece, pas sa duree."
+  },
+  {
+   "id": "note-ecarts",
+   "x": 0,
+   "y": 5560,
+   "w": 700,
+   "text": "A INSTRUIRE\n\n1. LE PRODUIT EST EN DRAFT. La maquette est prete, la fiche n'est pas en vente.\n   A activer ou a retirer du plan.\n\n2. LA HOUSSE DE PLATEFORME N'EST PAS AU CATALOGUE a l'unite. Elle n'existe que\n   dans ce pack. Si le sisal se remplace mais pas la housse, l'argument\n   « chaque piece existe a l'unite » ne tient qu'a moitie."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

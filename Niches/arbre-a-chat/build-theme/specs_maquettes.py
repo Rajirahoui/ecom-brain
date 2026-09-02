@@ -1450,3 +1450,748 @@ SPECS["g5"] = {
         "repose sur aucun chiffre : il decrit un mecanisme de rupture observable, pas\n"
         "une promesse de longevite."),
 }
+
+# ============================================================ VAGUES 3 ET 4
+# Les bundles, les accessoires et la piece de rechange. Trois familles qui ne
+# se vendent pas comme un arbre : un bundle se justifie par sa composition, un
+# accessoire par son usage du premier jour, une piece par ce qu'elle evite.
+
+CARTON_BUNDLE = [
+    ("Guide « Les 7 premiers jours »", "Pour qu'il soit adopté, pas ignoré", "OFFERT"),
+    ("Jouet à mâcher à l'herbe à chat", "De quoi l'attirer dessus le premier jour", "OFFERT"),
+    ("Visserie complète et notice", "Rien à acheter en plus pour le monter", "INCLUS"),
+]
+
+CARTON_PETIT = [
+    ("Guide « Les 7 premiers jours »", "Pour qu'il s'en serve, pas qu'il l'ignore", "OFFERT"),
+]
+
+GARANTIE_SIMPLE = (
+    "Il n'en veut pas ? Repris sous 30 jours, port compris*",
+    "Trente jours pour que votre chat décide. S'il n'en veut pas, on organise le retour "
+    "et on rembourse. Le transport est pour nous.*",
+)
+
+BUMP_JOUET = ("Ajouter un jouet à mâcher", "Garni d'herbe à chat", "4,90 €")
+
+SPECS["bs"] = {
+    "titre": "Bundle Salon · Le Massif + griffoir vertical", "court": "Bundle Salon", "prix": "299,00 €",
+    "fil": "Arbres à chat", "n_visuels": 5,
+    "packshot": ("bs-salon.jpg", "L'arbre à chat Le Massif et le griffoir vertical installés dans le même salon"),
+    "grille": [
+        ("bs-griffe-massif.jpg", "Chat qui griffe le poteau en sisal de l'arbre Le Massif"),
+        ("bs-griffoir-angle.jpg", "Le griffoir vertical posé dans un angle du salon"),
+        ("bs-griffe-griffoir.jpg", "Chat dressé qui griffe le poteau du griffoir vertical"),
+        ("bs-base.jpg", "Base de l'arbre à chat Le Massif posée au sol"),
+    ],
+    "bullets": [
+        ("L'arbre et un griffoir vertical*", ""),
+        ("Du bois", " : le Massif, 144 à 180 cm*"),
+        ("Fini les griffes sur le canapé", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("L'arbre et un griffoir vertical*", ""),
+        ("Du bois", " : le Massif, 144 à 180 cm*"),
+        ("Fini les griffes sur le canapé", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_BUNDLE, "garantie": GARANTIE, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Deux points, pas un",
+         "titre": "Un chat ne griffe pas là où vous avez posé l'arbre. Il griffe là où il est.",
+         "chapo": "C'est l'angle mort du bel arbre unique : il occupe un coin, et l'accoudoir du "
+                  "canapé reste le point le plus pratique pour un chat qui se lève d'une sieste. "
+                  "Deux surfaces couvrent deux endroits.",
+         "colonnes": [
+             ("L'arbre", "Le Massif, au coin de la pièce. La hauteur, la niche, les poteaux."),
+             ("Le griffoir", "42 cm, à poser contre l'accoudoir. Là où ça commence."),
+             ("Deux zones", "Celle qu'il a choisie, et celle que vous lui proposez."),
+             ("Un seul achat", "Les deux arrivent ensemble, montés par vos soins."),
+         ],
+         "image": "bs-salon.jpg",
+         "alt": "L'arbre à chat Le Massif et le griffoir vertical installés dans le même salon"},
+        {"type": "texte_image", "kicker": "Ce que contient le pack",
+         "titre": "Le Massif en bois, et le poteau de 42 cm à poser ailleurs",
+         "chapo": "Rien n'est spécifique au pack : ce sont les deux produits du catalogue, vendus "
+                  "ensemble. Vous pouvez les acheter séparément, et la fiche de chacun donne le "
+                  "détail complet.",
+         "specs": [("Le Massif", "144 à 180 cm, hauteur réglable*"),
+                   ("Le griffoir", "42 cm, base ronde de 30 cm*"),
+                   ("Griffade", "poteaux gainés de sisal sur les deux"),
+                   ("Séparément", "249 € et 44,90 €"),
+                   ("Montage", "par vos soins, visserie fournie")],
+         "image": "bs-griffe-massif.jpg",
+         "alt": "Chat qui griffe le poteau en sisal de l'arbre Le Massif"},
+        {"type": "image_texte", "kicker": "Où poser le second",
+         "titre": "Le griffoir va contre le canapé, pas à côté de l'arbre",
+         "paras": [
+             "Poser les deux dans le même coin annule l'intérêt du pack. Le poteau de 42 cm existe "
+             "pour couvrir la zone que l'arbre ne couvre pas : contre l'accoudoir, dans l'angle du "
+             "mur, ou sur son passage de réveil.",
+             "Cherchez les marques avant de poser. Elles sont déjà là, et elles vous disent où le "
+             "chat a décidé de griffer.",
+         ],
+         "image": "bs-griffoir-angle.jpg",
+         "alt": "Le griffoir vertical posé dans un angle du salon"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce pack",
+         "questions": [
+             ("C'est moins cher que les deux séparément ?",
+              "Non. Le Massif est à 249 € et le griffoir vertical à 44,90 €, soit 293,90 € "
+              "séparément. Ce pack est à 299 €. Il vous évite deux commandes et deux colis, pas "
+              "de l'argent : nous préférons vous le dire que vous laisser le découvrir."),
+             ("Je peux prendre l'arbre seul ?",
+              "Oui, et le griffoir aussi. Les deux fiches existent séparément sur la boutique. Le "
+              "pack n'a d'intérêt que si vous vouliez déjà les deux."),
+             FAQ_CARTON,
+         ]},
+    ],
+    "canvas": canvas("Bundle Salon · desktop 1440", "Bundle Salon · mobile 390", 5400, 6800,
+        "BUNDLE SALON, LE MASSIF + GRIFFOIR VERTICAL · 299 €\n"
+        "Vague 3, les bundles.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  contenu      Le Massif (249 €) + griffoir vertical 42 cm (44,90 €)\n"
+        "  griffade     poteaux gaines de sisal sur les deux\n"
+        "  separement   293,90 €\n"
+        "  en pack      299 €\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  5  le canape griffe. L'angle du pack est precisement l'angle mort du bel\n"
+        "     arbre unique : il occupe un coin, l'accoudoir reste le point pratique.\n"
+        "  4  la zone : la bande 3 dit ou poser le SECOND, et surtout ou ne pas le poser.\n\n"
+        "Ecartes : les memes que sur la fiche du Massif.",
+        "ECART A INSTRUIRE, ET C'EST UN PROBLEME DE PRIX, PAS DE COPY\n\n"
+        "LE PACK COUTE PLUS CHER QUE LA SOMME DE SES DEUX PRODUITS.\n"
+        "  Le Massif             249,00 €\n"
+        "  Griffoir vertical      44,90 €\n"
+        "  ------------------------------\n"
+        "  Separement            293,90 €\n"
+        "  En pack               299,00 €   soit +5,10 €\n\n"
+        "Un client qui verifie le trouvera, et un pack plus cher que ses composants\n"
+        "detruit la confiance sur tout le catalogue. Aucune mention d'economie n'est\n"
+        "ecrite nulle part sur cette fiche, et la FAQ 1 le dit franchement plutot que\n"
+        "de laisser decouvrir.\n\n"
+        "A TRANCHER PAR RAJI : soit le pack descend sous 293,90 € (269 ou 279 €\n"
+        "donneraient une vraie raison de le prendre), soit il est retire. En l'etat il\n"
+        "ne se justifie que par « une commande au lieu de deux », ce qui est mince."),
+}
+
+SPECS["bd"] = {
+    "titre": "Bundle Durabilité · Le Massif + kit d'usure", "court": "Bundle Durabilité", "prix": "309,00 €",
+    "fil": "Arbres à chat", "n_visuels": 5,
+    "packshot": ("bd-massif.jpg", "Arbre à chat Le Massif, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("bd-poteau.jpg", "Poteau sisal de rechange et sa visserie"),
+        ("bd-devisse.jpg", "Le poteau usé se dévisse, le poteau neuf prend sa place"),
+        ("bd-griffe.jpg", "Chat qui griffe le poteau en sisal de l'arbre Le Massif, la pièce qui s'use"),
+        ("bd-cotes.jpg", "Cotes du poteau de rechange : 6,5 cm de diamètre, insert M8, vis fournies"),
+    ],
+    "bullets": [
+        ("Le sisal s'use ? Deux poteaux fournis*", ""),
+        ("Housse de plateforme lavable*", ""),
+        ("Du bois", " : le Massif, 144 à 180 cm*"),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Le sisal s'use ? Deux poteaux fournis*", ""),
+        ("Housse de plateforme lavable*", ""),
+        ("Du bois", " : le Massif, 144 à 180 cm*"),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_BUNDLE, "garantie": GARANTIE, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Ce qui s'use, et ce qui reste",
+         "titre": "Un arbre à chat ne meurt pas. Ce sont ses poteaux qui s'usent.",
+         "chapo": "C'est le reproche qui revient partout : un arbre par an, jeté parce que la corde "
+                  "est mangée alors que la structure tient encore. Ce pack sépare les deux et vous "
+                  "donne les pièces d'avance.",
+         "colonnes": [
+             ("La structure", "Le Massif. Le bois, les plateformes, la niche. Ça ne s'use pas."),
+             ("Les poteaux", "Deux de rechange dans le carton. Deux vis, et c'est reparti.*"),
+             ("La housse", "De plateforme, lavable. Le textile part en machine.*"),
+             ("Le reste", "Rien. Il n'y a rien d'autre à racheter."),
+         ],
+         "image": "bd-devisse.jpg",
+         "alt": "Le poteau usé se dévisse, le poteau neuf prend sa place"},
+        {"type": "texte_image", "kicker": "Ce que contient le pack",
+         "titre": "L'arbre, deux poteaux d'avance et une housse lavable",
+         "chapo": "Le poteau de rechange existe aussi seul, à 14,90 € l'unité et 27,90 € le lot de "
+                  "deux. Ce pack vous les met dans le même carton que l'arbre, pour que la pièce "
+                  "d'usure soit là le jour où elle sert.",
+         "specs": [("Le Massif", "144 à 180 cm, hauteur réglable*"),
+                   ("Poteaux de rechange", "deux, avec leur visserie*"),
+                   ("Housse", "de plateforme, lavable en machine*"),
+                   ("Poteau seul", "14,90 € l'unité, 27,90 € par deux"),
+                   ("Montage", "par vos soins, visserie fournie")],
+         "image": "bd-poteau.jpg",
+         "alt": "Poteau sisal de rechange et sa visserie"},
+        {"type": "image_texte", "kicker": "Le remplacement",
+         "titre": "Deux vis. Ce n'est pas une réparation, c'est un changement de pièce.",
+         "paras": [
+             "Le poteau se dévisse par ses deux extrémités et le neuf reprend exactement sa place. "
+             "Aucun démontage complet, aucun outil spécial, et l'arbre ne bouge pas de son coin "
+             "pendant l'opération.",
+             "C'est ce qui sépare un meuble d'un consommable : sur un arbre en carton habillé de "
+             "moquette collée, la corde usée condamne l'objet entier.",
+         ],
+         "image": "bd-cotes.jpg",
+         "alt": "Cotes du poteau de rechange : 6,5 cm de diamètre, insert M8, vis fournies"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce pack",
+         "questions": [
+             ("Combien de temps tient un poteau ?",
+              "Nous ne l'annoncerons pas avant de l'avoir constaté. Ça dépend du chat, de ses "
+              "griffes et de sa fréquence. Ce que nous savons : le jour où il est mangé, vous avez "
+              "les deux suivants sous la main."),
+             ("Je peux acheter les poteaux plus tard ?",
+              "Oui. Le poteau de rechange est au catalogue à 14,90 € l'unité, 27,90 € le lot de "
+              "deux et 49,90 € le lot de quatre. Ce pack sert si vous préférez les avoir tout de "
+              "suite plutôt que de commander en urgence."),
+             FAQ_CARTON,
+         ]},
+    ],
+    "canvas": canvas("Bundle Durabilité · desktop 1440", "Bundle Durabilité · mobile 390", 5400, 6800,
+        "BUNDLE DURABILITE, LE MASSIF + KIT D'USURE · 309 €\n"
+        "Vague 3, les bundles. CE PRODUIT EST EN DRAFT, il n'est pas en vente.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  contenu      Le Massif (249 €) + deux poteaux de rechange + une housse\n"
+        "               de plateforme lavable\n"
+        "  poteau seul  14,90 € l'unite, 27,90 € par deux, 49,90 € par quatre\n"
+        "  duree        NON CONSTATEE. On n'annonce aucune longevite.\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  2  « un arbre par an a 30 € », « racheter avant l'ete ». C'est LA fiche du\n"
+        "     catalogue batie sur ce probleme, et la seule ou le mecanisme est reellement\n"
+        "     dans le carton : deux poteaux d'avance.\n"
+        "  9  « piece detachee introuvable ». La FAQ 2 donne les trois prix du catalogue.\n"
+        "  5  le canape griffe\n\n"
+        "Ecartes :\n"
+        "  la DUREE de vie d'un poteau. Le verbatim appelle une promesse de longevite,\n"
+        "  et la FAQ 1 refuse de la donner : rien n'est constate. La fiche vend la\n"
+        "  DISPONIBILITE de la piece, pas sa duree.",
+        "A INSTRUIRE\n\n"
+        "1. LE PRODUIT EST EN DRAFT. La maquette est prete, la fiche n'est pas en vente.\n"
+        "   A activer ou a retirer du plan.\n\n"
+        "2. LA HOUSSE DE PLATEFORME N'EST PAS AU CATALOGUE a l'unite. Elle n'existe que\n"
+        "   dans ce pack. Si le sisal se remplace mais pas la housse, l'argument\n"
+        "   « chaque piece existe a l'unite » ne tient qu'a moitie."),
+}
+
+SPECS["bc"] = {
+    "titre": "La composition · feuille + souris", "court": "La composition", "prix": "71,90 €",
+    "fil": "Griffoirs", "n_visuels": 5,
+    "packshot": ("bc-les-deux.jpg", "Les deux griffoirs muraux, feuille et souris, accrochés ensemble au mur"),
+    "grille": [
+        ("bc-feuille.jpg", "Griffoir mural sisal, forme feuille, vue d'ensemble"),
+        ("bc-souris.jpg", "Griffoir mural sisal, forme souris, vue d'ensemble"),
+        ("bc-chat-feuille.jpg", "Chat qui griffe le motif feuille fixé au mur"),
+        ("bc-chat-souris.jpg", "Chat qui griffe le motif souris posé au sol"),
+    ],
+    "bullets": [
+        ("La feuille et la souris ensemble", ""),
+        ("Fini le papier peint griffé", ""),
+        ("Deux formes pensées pour aller ensemble", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("La feuille et la souris ensemble", ""),
+        ("Fini le papier peint griffé", ""),
+        ("Deux formes pensées pour aller ensemble", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_MUR, "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Une composition",
+         "titre": "Deux formes au mur se lisent comme une intention. Une seule se lit comme un accessoire.",
+         "chapo": "C'est la différence entre un objet de décoration et un truc pour le chat. Deux "
+                  "motifs posés avec un écart voulu font un ensemble ; le même motif seul reste un "
+                  "griffoir accroché au mur.",
+         "colonnes": [
+             ("La feuille", "Sisal tissé à plat, nervures brodées. Elle se visse."),
+             ("La souris", "Corde tressée en spirale. Elle se pend par une boucle."),
+             ("Deux reliefs", "Deux surfaces différentes sous la griffe, pas deux fois la même."),
+             ("Deux zones", "Un chat griffe plusieurs points. Deux formes en couvrent deux."),
+         ],
+         "image": "bc-les-deux.jpg",
+         "alt": "Les deux griffoirs muraux, feuille et souris, accrochés ensemble au mur"},
+        {"type": "texte_image", "kicker": "Ce que contient le lot",
+         "titre": "Les deux motifs du catalogue, dans le même colis",
+         "chapo": "Rien de spécifique au lot : ce sont les deux griffoirs muraux, vendus ensemble. "
+                  "La fiche de chacun donne le détail de sa matière et de sa pose.",
+         "specs": [("La feuille", "sisal tissé, se visse au mur, 44,90 €"),
+                   ("La souris", "corde tressée, se pend, 34,90 €"),
+                   ("Séparément", "79,80 €"),
+                   ("En lot", "71,90 €"),
+                   ("Fixation", "visserie fournie pour la feuille, un crochet pour la souris")],
+         "image": "bc-feuille.jpg",
+         "alt": "Griffoir mural sisal, forme feuille, vue d'ensemble"},
+        {"type": "image_texte", "kicker": "Où les poser",
+         "titre": "Pas côte à côte au centimètre. Décalés, et à sa hauteur.",
+         "paras": [
+             "Un alignement parfait fait panneau de signalisation. Décalez-les en hauteur et en "
+             "largeur, comme on accroche deux cadres, et l'ensemble se lit comme voulu.",
+             "La contrainte du chat passe avant celle de l'œil : le point bas doit être à la "
+             "hauteur où il griffe debout. Regardez-le faire une fois, marquez au crayon, "
+             "composez à partir de là.",
+         ],
+         "image": "bc-chat-feuille.jpg",
+         "alt": "Chat qui griffe le motif feuille fixé au mur"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur cette composition",
+         "questions": [
+             ("Combien je gagne à prendre le lot ?",
+              "La feuille est à 44,90 € et la souris à 34,90 €, soit 79,80 € séparément. Le lot est "
+              "à 71,90 €, donc 7,90 € de moins. Les deux fiches restent disponibles à l'unité."),
+             ("Il faut percer pour les deux ?",
+              "Pour la feuille seulement : elle se visse. La souris se pend par une boucle de "
+              "corde, un crochet existant suffit. C'est un point pratique si vous hésitez à "
+              "percer deux fois."),
+             ("Mon chat va griffer les deux ?",
+              "Pas forcément, et c'est prévu : les deux reliefs ne sont pas les mêmes sous la "
+              "griffe, certains chats ont une préférence nette. Celui qu'il boude peut se déplacer "
+              "ailleurs dans la pièce."),
+         ]},
+    ],
+    "canvas": canvas("La composition · desktop 1440", "La composition · mobile 390", 5400, 6800,
+        "LA COMPOSITION, FEUILLE + SOURIS · 71,90 €\n"
+        "Vague 3, les bundles.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  contenu      griffoir feuille (44,90 €) + griffoir souris (34,90 €)\n"
+        "  feuille      sisal TISSE a plat, se visse\n"
+        "  souris       CORDE tressee en spirale, se pend par une boucle\n"
+        "  separement   79,80 €\n"
+        "  en lot       71,90 €, soit 7,90 € de moins\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  3  « ma mere n'en veut pas dans le salon ». C'est l'argument central : deux\n"
+        "     formes se lisent comme une intention, une seule comme un accessoire.\n"
+        "  5  le papier peint et le canape griffes\n"
+        "  4  la zone : un chat griffe plusieurs points, deux formes en couvrent deux\n\n"
+        "L'ECART DE PRIX EST REEL ET DANS LE BON SENS, contrairement au Bundle Salon :\n"
+        "79,80 € separement contre 71,90 € en lot. La FAQ 1 l'affiche en clair, avec les\n"
+        "deux prix unitaires, ce qui est verifiable sur nos propres fiches. Ce n'est pas\n"
+        "un prix barre au sens Omnibus : c'est la somme de deux prix de vente courants,\n"
+        "pas un prix de reference anterieur."),
+}
+
+SPECS["bm"] = {
+    "titre": "Le mur complet · parcours + hamac", "court": "Le mur complet", "prix": "184,90 €",
+    "fil": "Arbres muraux", "n_visuels": 8,
+    "packshot": ("bm-les-deux.jpg", "Le parcours en pin et le hamac en toile installés sur le même mur"),
+    "grille": [
+        ("bm-parcours.jpg", "Parcours mural en pin massif : maisonnette, poteau sisal, étagères et passerelle"),
+        ("bm-hamac.jpg", "Chat couché de tout son long dans le hamac mural"),
+        ("bm-passerelle.jpg", "Chat qui traverse la passerelle du parcours mural"),
+        ("bm-angle.jpg", "Le hamac mural installé dans l'angle d'un salon, près de la fenêtre"),
+        ("bm-coton.jpg", "Toile de coton matelassée piquée en carrés, détail de matière"),
+    ],
+    "bullets": [
+        ("Le parcours et le hamac, même mur", ""),
+        ("Du vrai bois", " : le parcours est en pin"),
+        ("Rien au sol", " : tout se fixe au mur"),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Le parcours et le hamac, même mur", ""),
+        ("Du vrai bois", " : le parcours est en pin"),
+        ("Rien au sol", " : tout se fixe au mur"),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_MUR, "garantie": GARANTIE_MUR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Le mur fini",
+         "titre": "Un parcours sans point d'arrivée, c'est un couloir. Le hamac en fait une destination.",
+         "chapo": "Le chat monte, traverse, se cache, griffe. Ce qui manque au parcours seul, c'est "
+                  "l'endroit où il s'arrête et dort une heure au soleil. C'est ce que le hamac "
+                  "ajoute, sur le même mur.",
+         "colonnes": [
+             ("L'échelle", "L'entrée. C'est par là qu'il quitte le sol."),
+             ("La passerelle", "Des lattes de pin. La partie qu'il traverse en marchant."),
+             ("Le poteau sisal", "Sur le trajet. La griffade se fait en passant."),
+             ("Le hamac", "La destination. Toile de coton, à hauteur de fenêtre."),
+         ],
+         "image": "bm-les-deux.jpg",
+         "alt": "Le parcours en pin et le hamac en toile installés sur le même mur"},
+        {"type": "texte_image", "kicker": "Ce que contient le pack",
+         "titre": "Le parcours en pin massif, et le hamac en toile de coton",
+         "chapo": "Deux produits du catalogue, vendus ensemble. Le parcours apporte le bois, la "
+                  "griffade et la cachette ; le hamac apporte le couchage. Chacun a sa fiche, avec "
+                  "le détail de ses matières.",
+         "specs": [("Le parcours", "pin massif, cinq éléments, 149 €"),
+                   ("Le hamac", "toile de coton, traverse en pin, 49,90 €"),
+                   ("Couchage du hamac", "53 × 37 cm*"),
+                   ("Séparément", "198,90 €"),
+                   ("En pack", "184,90 €")],
+         "image": "bm-parcours.jpg",
+         "alt": "Parcours mural en pin massif : maisonnette, poteau sisal, étagères et passerelle"},
+        {"type": "image_texte", "kicker": "Avant de percer",
+         "titre": "Placez le hamac en premier, le reste vient à lui",
+         "paras": [
+             "Le hamac a une contrainte que le parcours n'a pas : il veut la fenêtre. Repérez-la, "
+             "posez-le là, puis dessinez le trajet qui y mène en partant d'un meuble d'appui.",
+             "Marquez tout au crayon avant de sortir la perceuse, faites monter le chat sur un "
+             "meuble pour vérifier les écarts, et percez ensuite. Un trou se rebouche, un parcours "
+             "mal ordonné ne s'utilise pas.",
+         ],
+         "note": "La charge supportée par le hamac n'est pas publiée par le fabricant, et nous ne "
+                 "l'avons pas mesurée. Nous ne l'annoncerons pas tant qu'elle ne sera pas "
+                 "constatée.*",
+         "image": "bm-angle.jpg",
+         "alt": "Le hamac mural installé dans l'angle d'un salon, près de la fenêtre"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce pack mural",
+         "questions": [
+             ("Combien je gagne à prendre le pack ?",
+              "Le parcours en pin massif est à 149 € et le hamac à 49,90 €, soit 198,90 € "
+              "séparément. Le pack est à 184,90 €, donc 14 € de moins. Les deux fiches restent "
+              "disponibles à l'unité."),
+             FAQ_PERCER,
+             ("Il faut un grand mur ?",
+              "Un pan dégagé, oui, et de préférence près d'une fenêtre pour le hamac. Le fabricant "
+              "ne publie pas l'encombrement total du parcours,* donc mesurez votre mur et "
+              "écrivez-nous en cas de doute avant de commander."),
+         ]},
+    ],
+    "canvas": canvas("Le mur complet · desktop 1440", "Le mur complet · mobile 390", 5600, 7000,
+        "LE MUR COMPLET, PARCOURS + HAMAC · 184,90 €\n"
+        "Vague 3, les bundles.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  contenu      parcours mural en pin massif (149 €) + hamac mural (49,90 €)\n"
+        "  parcours     pin massif, cinq elements, un poteau gaine de sisal\n"
+        "  hamac        toile de coton matelassee, traverse en pin, couchage 53 x 37 cm\n"
+        "  separement   198,90 €\n"
+        "  en pack      184,90 €, soit 14 € de moins\n"
+        "  charge       du hamac : NON PUBLIEE, non mesuree\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  4  « rien ne garantit qu'il s'y installe ». L'angle du pack : un parcours sans\n"
+        "     point d'arrivee est un couloir. Le hamac lui donne une destination, et la\n"
+        "     fenetre est un choix que le chat fait deja.\n"
+        "  5  le canape griffe : le poteau sisal est sur le trajet\n"
+        "  6  inverse : il faut percer, deux fois. FAQ 2.\n\n"
+        "Ecartes :\n"
+        "  8  ni l'encombrement du parcours, ni la charge du hamac ne sont publies.\n"
+        "     La FAQ 3 invite a mesurer et a ecrire, plutot qu'a deviner.\n\n"
+        "L'ECART DE PRIX EST DANS LE BON SENS : 198,90 € separement contre 184,90 €.\n"
+        "La FAQ 1 l'affiche avec les deux prix unitaires, verifiables sur nos fiches."),
+}
+
+# -------------------------------------------------- vague 4, petits produits
+
+SPECS["b1"] = {
+    "titre": "Herbe à chat séchée", "court": "Herbe à chat", "prix": "9,90 €",
+    "fil": "Accessoires", "n_visuels": 4,
+    "packshot": ("b1-packshot.jpg", "Sachet kraft refermable d'herbe à chat séchée, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("b1-saupoudrer.jpg", "Herbe à chat séchée saupoudrée à la main sur un poteau en sisal"),
+        ("b1-chat.jpg", "Chat qui renifle le poteau en sisal saupoudré d'herbe à chat"),
+        ("b1-sachet.jpg", "Le sachet de 10 g d'herbe à chat séchée tenu dans une main"),
+    ],
+    "bullets": [
+        ("À saupoudrer sur son arbre neuf", ""),
+        ("Herbe séchée, sans additif annoncé*", ""),
+        ("Tous les chats n'y réagissent pas", ""),
+    ],
+    "bullets_mob": [
+        ("À saupoudrer sur son arbre neuf", ""),
+        ("Herbe séchée, sans additif annoncé*", ""),
+        ("Tous les chats n'y réagissent pas", ""),
+    ],
+    "source_prix": "",
+    "carton": CARTON_PETIT, "garantie": GARANTIE_SIMPLE, "bump": BUMP_JOUET,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Le premier jour",
+         "titre": "Un arbre neuf ne sent rien. C'est exactement le problème.",
+         "chapo": "Un chat évalue un meuble au nez avant d'y monter. Un objet sorti du carton n'a "
+                  "aucune odeur qui lui parle, et c'est souvent pour ça qu'il le contourne pendant "
+                  "une semaine.",
+         "colonnes": [
+             ("Sur le poteau", "Une pincée frottée sur le sisal. C'est là qu'il faut qu'il gratte."),
+             ("Sur la niche", "Une pincée au fond, pour qu'il y entre une première fois."),
+             ("Pas partout", "Trois points suffisent. Saupoudrer l'arbre entier ne sert à rien."),
+             ("Puis on arrête", "Une fois qu'il l'a adopté, l'herbe n'a plus de rôle à jouer."),
+         ],
+         "image": "b1-saupoudrer.jpg",
+         "alt": "Herbe à chat séchée saupoudrée à la main sur un poteau en sisal"},
+        {"type": "texte_image", "kicker": "Le sachet",
+         "titre": "De l'herbe séchée, dans un kraft qui se referme",
+         "chapo": "Le sachet se referme, ce qui compte pour une plante séchée : à l'air libre elle "
+                  "perd son intérêt en quelques semaines. Gardez-le fermé entre deux usages, et "
+                  "hors de sa portée, sinon il s'en occupera lui-même.",
+         "specs": [("Contenu", "herbe à chat séchée"), ("Additifs", "aucun annoncé*"),
+                   ("Sachet", "kraft refermable"),
+                   ("Usage", "à saupoudrer ou à frotter"),
+                   ("Conservation", "sachet fermé, à l'abri de l'air")],
+         "image": "b1-sachet.jpg",
+         "alt": "Le sachet de 10 g d'herbe à chat séchée tenu dans une main"},
+        {"type": "image_texte", "kicker": "Ce qu'on ne vous promet pas",
+         "titre": "Entre un et deux chats sur trois n'y réagissent pas du tout",
+         "paras": [
+             "La sensibilité à l'herbe à chat est héréditaire, et les chatons de moins de six mois "
+             "n'y répondent en général pas. Ce n'est ni un défaut du produit, ni un défaut de "
+             "votre chat.",
+             "C'est pour cette raison que ce sachet coûte 9,90 € et pas davantage, et qu'il est "
+             "proposé en complément d'un arbre plutôt que vendu comme une solution.",
+         ],
+         "image": "b1-chat.jpg",
+         "alt": "Chat qui renifle le poteau en sisal saupoudré d'herbe à chat"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur cette herbe à chat",
+         "questions": [
+             ("Mon chat n'a aucune réaction, c'est normal ?",
+              "Oui, c'est fréquent. La sensibilité est héréditaire et une partie des chats n'y "
+              "répond pas, les chatons de moins de six mois notamment. Nous le disons avant "
+              "l'achat plutôt qu'après."),
+             ("J'en mets combien ?",
+              "Une pincée sur deux ou trois points, pas plus : le poteau, le fond de la niche, le "
+              "perchoir. Un arbre entièrement saupoudré ne l'attire pas davantage."),
+             ("C'est dangereux ?",
+              "Ce que nous savons vient de la fiche fournisseur : herbe séchée, sans additif "
+              "annoncé.* Pour toute question de santé sur votre chat en particulier, votre "
+              "vétérinaire répondra mieux que nous."),
+         ]},
+    ],
+    "canvas": canvas("Herbe à chat · desktop 1440", "Herbe à chat · mobile 390", 5200, 6600,
+        "HERBE A CHAT SECHEE · 9,90 €\n"
+        "Vague 4, les accessoires. Sert aussi de bump sur les fiches d'arbre.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  contenu      herbe a chat sechee\n"
+        "  additifs     AUCUN ANNONCE par le fournisseur\n"
+        "  sachet       kraft refermable\n"
+        "  contenance   l'alt d'un visuel dit 10 g. NON confirme par la fiche\n"
+        "               fournisseur, donc la maquette ne l'ecrit nulle part.\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  4  « ca ne garantit pas que le chat s'y installe », « un an d'ignorance\n"
+        "     totale ». Ce produit EST la reponse tactique a ce probleme : il sert le\n"
+        "     premier jour, sur l'arbre neuf. La bande 1 explique ou en mettre.\n\n"
+        "Ecartes :\n"
+        "  5  le canape griffe : ce produit ne griffe rien, hors perimetre du bullet\n"
+        "     canape, et c'est pour ca qu'il n'y figure pas.\n\n"
+        "HONNETETE, ET C'EST LE CŒUR DE LA FICHE :\n"
+        "La bande 3 et la FAQ 1 disent qu'une partie des chats n'y reagit pas. C'est\n"
+        "un interdit du mining retourne en argument : le client SAIT que la promesse\n"
+        "d'adoption est fausse, donc l'admettre est un differenciateur.\n\n"
+        "La contenance de 10 g apparait dans l'alt d'un visuel deja en ligne mais n'est\n"
+        "pas dans la fiche fournisseur. Elle n'est donc ecrite nulle part dans la\n"
+        "maquette. A lever au prochain relevé fournisseur."),
+}
+
+SPECS["j1"] = {
+    "titre": "Jouet à mâcher à l'herbe à chat", "court": "Jouet à mâcher", "prix": "4,90 €",
+    "fil": "Accessoires", "n_visuels": 4,
+    "packshot": ("j1-packshot.jpg", "Jouet à mâcher à l'herbe à chat, les cinq coloris alignés sur fond neutre"),
+    "grille": [
+        ("j1-chat.jpg", "Chat couché qui mord le jouet à mâcher garni d'herbe à chat"),
+        ("j1-paume.jpg", "Le jouet à mâcher posé dans une paume, taille d'une souris en peluche"),
+        ("j1-plateau.jpg", "Le jouet à mâcher posé sur le plateau d'un arbre à chat"),
+    ],
+    "bullets": [
+        ("Il émet un son quand le chat mord", ""),
+        ("Garni d'herbe à chat", ""),
+        ("Offert avec un arbre", ""),
+    ],
+    "bullets_mob": [
+        ("Il émet un son quand le chat mord", ""),
+        ("Garni d'herbe à chat", ""),
+        ("Offert avec un arbre", ""),
+    ],
+    "source_prix": "",
+    "carton": CARTON_PETIT, "garantie": GARANTIE_SIMPLE, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Ce qu'il fait",
+         "titre": "Un jouet qui répond. C'est la seule chose qui retient un chat seul.",
+         "chapo": "Une balle ne fait rien quand personne ne la lance. Celui-ci émet un son sous la "
+                  "morsure, ce qui suffit à relancer la séquence sans que vous soyez dans la pièce.",
+         "colonnes": [
+             ("Il sonne", "Sous la dent. Le bruit relance le jeu tout seul."),
+             ("Il sent", "Garni d'herbe à chat, pour ceux qui y sont sensibles."),
+             ("Sa taille", "Celle d'une souris. De quoi le tenir entre les pattes."),
+             ("Sur l'arbre", "Posé sur un plateau, il donne une raison d'y monter."),
+         ],
+         "image": "j1-chat.jpg",
+         "alt": "Chat couché qui mord le jouet à mâcher garni d'herbe à chat"},
+        {"type": "texte_image", "kicker": "Le format",
+         "titre": "La taille d'une souris, cinq coloris",
+         "chapo": "Il tient dans une paume, ce qui veut dire qu'un chat peut le bloquer entre ses "
+                  "pattes avant et le mordre à deux mâchoires. C'est le format qui déclenche la "
+                  "séquence de jeu, pas la couleur.",
+         "specs": [("Format", "celui d'une souris"), ("Coloris", "cinq"),
+                   ("Garniture", "herbe à chat"), ("Son", "à la morsure"),
+                   ("Offert", "avec tout arbre à chat")],
+         "image": "j1-paume.jpg",
+         "alt": "Le jouet à mâcher posé dans une paume, taille d'une souris en peluche"},
+        {"type": "image_texte", "kicker": "Offert",
+         "titre": "Il part dans le carton de tout arbre à chat, sans rien demander",
+         "paras": [
+             "Nous ne le vendons pas comme un accessoire à rajouter : il est offert avec chaque "
+             "arbre du catalogue, parce qu'un objet à lui posé sur un plateau neuf est ce qui "
+             "l'y fait monter la première fois.",
+             "Commandé seul, il est facturé à son prix. C'est le seul cas où vous le payez.",
+         ],
+         "image": "j1-plateau.jpg",
+         "alt": "Le jouet à mâcher posé sur le plateau d'un arbre à chat"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce jouet",
+         "questions": [
+             ("Je choisis la couleur ?",
+              "Non. Cinq coloris existent et celui qui part est celui qui est en stock. Un chat ne "
+              "distingue pas le rouge du vert comme nous : la couleur est un choix humain, pas un "
+              "critère de jeu."),
+             ("Mon chat ne réagit pas à l'herbe à chat.",
+              "Le son fonctionne indépendamment : c'est la morsure qui le déclenche, pas l'odeur. "
+              "Une partie des chats ne répond pas à l'herbe, et ce jouet a deux mécanismes "
+              "justement pour cette raison."),
+             ("Il est offert, vraiment ?",
+              "Oui, avec tout arbre à chat du catalogue. Il apparaît dans la liste du carton sur "
+              "chaque fiche d'arbre. Commandé seul, il est facturé 4,90 €."),
+         ]},
+    ],
+    "canvas": canvas("Jouet à mâcher · desktop 1440", "Jouet à mâcher · mobile 390", 5200, 6600,
+        "JOUET A MACHER A L'HERBE A CHAT · 4,90 €\n"
+        "Vague 4, les accessoires. Produit le moins cher du catalogue, et cadeau\n"
+        "dans le carton de tout arbre.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  mecanisme    emet un son a la morsure\n"
+        "  garniture    herbe a chat\n"
+        "  format       celui d'une souris, tient dans une paume\n"
+        "  coloris      cinq, non choisis par le client\n"
+        "  offert       avec tout arbre a chat. Facture 4,90 € commande seul.\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  4  « ca ne garantit pas que le chat s'y installe ». Le jouet pose sur un\n"
+        "     plateau neuf est un declencheur, et c'est pour ca qu'il est offert avec\n"
+        "     les arbres plutot que vendu a cote.\n\n"
+        "Ecartes :\n"
+        "  5  le canape griffe : ne griffe rien, hors perimetre du bullet canape.\n"
+        "  8  aucune cote publiee. La bande 2 parle de « la taille d'une souris » et\n"
+        "     s'appuie sur un visuel qui le montre dans une paume, pas sur un chiffre.\n\n"
+        "La FAQ 2 assume que l'herbe ne marche pas sur tous les chats et met en avant le\n"
+        "SON, qui lui fonctionne toujours. Deux mecanismes, on cite celui qui tient.\n\n"
+        "ATTENTION AU GATE : ce produit est offert par une remise automatique, pas par\n"
+        "une ligne de commande. Si la remise est desactivee, la bande 3 et la FAQ 3\n"
+        "deviennent fausses. A verifier avant toute mise en ligne de cette fiche."),
+}
+
+SPECS["p1"] = {
+    "titre": "Poteau sisal de rechange", "court": "Poteau rechange", "prix": "14,90 €",
+    "fil": "Pièces de rechange", "n_visuels": 8,
+    "packshot": ("p1-packshot.jpg", "Poteau sisal de rechange et sa visserie, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("p1-devisse.jpg", "Le poteau usé se dévisse, le poteau neuf prend sa place"),
+        ("p1-remonte.jpg", "Chat qui griffe le poteau de rechange remonté sur son arbre"),
+        ("p1-insert.jpg", "Insert fileté M8 à l'extrémité du poteau et sa tige en acier"),
+        ("p1-sisal.jpg", "Corde de sisal enroulée serré sur le poteau, détail de matière"),
+        ("p1-cotes.jpg", "Cotes du poteau de rechange : 6,5 cm de diamètre, insert M8, vis fournies"),
+    ],
+    "bullets": [
+        ("L'arbre reste, la pièce change", ""),
+        ("La pièce d'usure se vend à l'unité", ""),
+        ("À l'unité, par 2 ou par 4", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("L'arbre reste, la pièce change", ""),
+        ("La pièce d'usure se vend à l'unité", ""),
+        ("À l'unité, par 2 ou par 4", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_PETIT, "garantie": GARANTIE_SIMPLE, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Ce qui s'use",
+         "titre": "On ne jette pas un meuble parce qu'une corde est mangée.",
+         "chapo": "C'est pourtant ce que le marché organise : des arbres dont le sisal est collé, "
+                  "agrafé ou noyé dans la structure, donc irremplaçable. Un an, et l'objet entier "
+                  "part à la benne.",
+         "colonnes": [
+             ("La structure", "Le bois, les plateformes, la niche. Ça ne s'use pas."),
+             ("Le poteau", "La corde. C'est lui qui prend les griffes, donc lui qui part."),
+             ("Deux vis", "Un insert fileté à chaque extrémité. Rien d'autre à démonter."),
+             ("Cinq minutes", "L'arbre ne quitte pas son coin pendant le changement."),
+         ],
+         "image": "p1-devisse.jpg",
+         "alt": "Le poteau usé se dévisse, le poteau neuf prend sa place"},
+        {"type": "texte_image", "kicker": "Ce que vous recevez",
+         "titre": "Un poteau gainé de sisal, ses inserts et sa visserie",
+         "chapo": "La corde est enroulée serré sur toute la longueur. Aux deux extrémités, un "
+                  "insert fileté M8 reçoit soit la vis courte, soit la tige à double filetage, "
+                  "selon la position du poteau sur l'arbre.",
+         "specs": [("Diamètre", "6,5 cm*"), ("Gaine", "corde de sisal enroulée serré"),
+                   ("Extrémités", "un insert fileté M8 à chaque bout*"),
+                   ("Visserie fournie", "une vis M8 de 3,5 cm, une tige de 7 cm*"),
+                   ("Conditionnement", "à l'unité, par 2 ou par 4")],
+         "image": "p1-insert.jpg",
+         "alt": "Insert fileté M8 à l'extrémité du poteau et sa tige en acier"},
+        {"type": "image_texte", "kicker": "La compatibilité",
+         "titre": "Prévu pour Le Massif. Vérifiez avant de commander pour un autre arbre.",
+         "paras": [
+             "Ce poteau est celui du Massif : c'est sur cet arbre que la compatibilité est établie. "
+             "Le diamètre, l'entraxe et le filetage M8 y correspondent.",
+             "Sur un autre arbre, même de notre catalogue, nous ne l'affirmons pas tant que nous ne "
+             "l'avons pas vérifié. Mesurez le diamètre de votre poteau et écrivez-nous : on vous "
+             "répond avant que vous commandiez, pas après.",
+         ],
+         "note": "Les cotes ci-dessus sont celles publiées par le fabricant. Nous ne les avons pas "
+                 "encore mesurées nous-mêmes sur pièce.*",
+         "image": "p1-sisal.jpg",
+         "alt": "Corde de sisal enroulée serré sur le poteau, détail de matière"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce poteau de rechange",
+         "questions": [
+             ("Il va sur n'importe quel arbre à chat ?",
+              "Non, et nous ne le prétendrons pas. Il est prévu pour Le Massif, où la compatibilité "
+              "est établie. Pour un autre arbre, mesurez le diamètre du poteau et son mode de "
+              "fixation, puis écrivez-nous à contact@chateliers.com."),
+             ("J'en prends combien ?",
+              "Un par poteau à remplacer. Le lot de deux à 27,90 € et celui de quatre à 49,90 € "
+              "existent pour ceux qui préfèrent en avoir d'avance plutôt que de recommander en "
+              "urgence."),
+             ("Combien de temps tient un poteau ?",
+              "Nous ne l'annoncerons pas avant de l'avoir constaté. Ça dépend du chat et de sa "
+              "fréquence de griffade. Ce que nous pouvons dire, c'est que le jour où il est mangé, "
+              "la pièce existe."),
+         ]},
+    ],
+    "canvas": canvas("Poteau de rechange · desktop 1440", "Poteau de rechange · mobile 390", 5600, 7000,
+        "POTEAU SISAL DE RECHANGE · 14,90 € l'unite\n"
+        "Vague 4. Piece de rechange, passee ACTIVE le 01/09.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  diametre     6,5 cm\n"
+        "  gaine        corde de sisal enroulee serre\n"
+        "  extremites   un insert filete M8 a chaque bout\n"
+        "  visserie     une vis M8 de 3,5 cm, une tige double filetage de 7 cm\n"
+        "  conditions   14,90 € l'unite, 27,90 € par 2, 49,90 € par 4\n"
+        "  compatible   LE MASSIF. Rien d'autre n'est etabli.\n"
+        "  duree        NON CONSTATEE\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  2  « un arbre par an a 30 € », « racheter avant l'ete »\n"
+        "  9  « piece detachee introuvable », et le verbatim 5 etoiles « le vendeur m'a\n"
+        "     renvoye un poteau ». C'est la fiche qui incarne ces deux problemes.\n\n"
+        "Ecartes :\n"
+        "  la DUREE de vie. La FAQ 3 refuse de la donner : rien n'est constate. La fiche\n"
+        "  vend la DISPONIBILITE de la piece, pas sa longevite.\n\n"
+        "LE POINT DUR, ET LA BANDE 3 EST BATIE DESSUS :\n"
+        "la compatibilite n'est etablie QUE pour Le Massif. Laisser croire que ce poteau\n"
+        "va sur n'importe quel arbre generait des retours et un mensonge. La fiche le\n"
+        "dit, et renvoie vers contact@chateliers.com avant l'achat.\n"
+        "C'est aussi pour ca que le 14,90 € ne figure QUE sur la fiche du Massif.",
+        "A DOCUMENTER, PAS A CORRIGER\n\n"
+        "Deux des huit medias de cette fiche n'ont PAS d'alt, en position 4 et 5.\n"
+        "Ils ne sont pas repris dans la maquette. Ils n'ont pas ete supprimes : Raji\n"
+        "travaille dans l'admin en parallele, et l'absence d'alt ne prouve pas qu'un\n"
+        "media est parasite. A lui de trancher."),
+}

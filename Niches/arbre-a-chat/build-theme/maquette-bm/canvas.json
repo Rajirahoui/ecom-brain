@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Le mur complet · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7000,
+   "title": "Le mur complet · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "LE MUR COMPLET, PARCOURS + HAMAC · 184,90 €\nVague 3, les bundles.\n\nFICHE D'IDENTITE, qui sert de gate :\n  contenu      parcours mural en pin massif (149 €) + hamac mural (49,90 €)\n  parcours     pin massif, cinq elements, un poteau gaine de sisal\n  hamac        toile de coton matelassee, traverse en pin, couchage 53 x 37 cm\n  separement   198,90 €\n  en pack      184,90 €, soit 14 € de moins\n  charge       du hamac : NON PUBLIEE, non mesuree\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  4  « rien ne garantit qu'il s'y installe ». L'angle du pack : un parcours sans\n     point d'arrivee est un couloir. Le hamac lui donne une destination, et la\n     fenetre est un choix que le chat fait deja.\n  5  le canape griffe : le poteau sisal est sur le trajet\n  6  inverse : il faut percer, deux fois. FAQ 2.\n\nEcartes :\n  8  ni l'encombrement du parcours, ni la charge du hamac ne sont publies.\n     La FAQ 3 invite a mesurer et a ecrire, plutot qu'a deviner.\n\nL'ECART DE PRIX EST DANS LE BON SENS : 198,90 € separement contre 184,90 €.\nLa FAQ 1 l'affiche avec les deux prix unitaires, verifiables sur nos fiches."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

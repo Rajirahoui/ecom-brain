@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5400,
+   "title": "La composition · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6800,
+   "title": "La composition · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "LA COMPOSITION, FEUILLE + SOURIS · 71,90 €\nVague 3, les bundles.\n\nFICHE D'IDENTITE, qui sert de gate :\n  contenu      griffoir feuille (44,90 €) + griffoir souris (34,90 €)\n  feuille      sisal TISSE a plat, se visse\n  souris       CORDE tressee en spirale, se pend par une boucle\n  separement   79,80 €\n  en lot       71,90 €, soit 7,90 € de moins\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  3  « ma mere n'en veut pas dans le salon ». C'est l'argument central : deux\n     formes se lisent comme une intention, une seule comme un accessoire.\n  5  le papier peint et le canape griffes\n  4  la zone : un chat griffe plusieurs points, deux formes en couvrent deux\n\nL'ECART DE PRIX EST REEL ET DANS LE BON SENS, contrairement au Bundle Salon :\n79,80 € separement contre 71,90 € en lot. La FAQ 1 l'affiche en clair, avec les\ndeux prix unitaires, ce qui est verifiable sur nos propres fiches. Ce n'est pas\nun prix barre au sens Omnibus : c'est la somme de deux prix de vente courants,\npas un prix de reference anterieur."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

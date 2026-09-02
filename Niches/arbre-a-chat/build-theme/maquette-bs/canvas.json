@@ -1,0 +1,46 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5400,
+   "title": "Bundle Salon · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6800,
+   "title": "Bundle Salon · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "BUNDLE SALON, LE MASSIF + GRIFFOIR VERTICAL · 299 €\nVague 3, les bundles.\n\nFICHE D'IDENTITE, qui sert de gate :\n  contenu      Le Massif (249 €) + griffoir vertical 42 cm (44,90 €)\n  griffade     poteaux gaines de sisal sur les deux\n  separement   293,90 €\n  en pack      299 €\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  5  le canape griffe. L'angle du pack est precisement l'angle mort du bel\n     arbre unique : il occupe un coin, l'accoudoir reste le point pratique.\n  4  la zone : la bande 3 dit ou poser le SECOND, et surtout ou ne pas le poser.\n\nEcartes : les memes que sur la fiche du Massif."
+  },
+  {
+   "id": "note-ecarts",
+   "x": 0,
+   "y": 5560,
+   "w": 700,
+   "text": "ECART A INSTRUIRE, ET C'EST UN PROBLEME DE PRIX, PAS DE COPY\n\nLE PACK COUTE PLUS CHER QUE LA SOMME DE SES DEUX PRODUITS.\n  Le Massif             249,00 €\n  Griffoir vertical      44,90 €\n  ------------------------------\n  Separement            293,90 €\n  En pack               299,00 €   soit +5,10 €\n\nUn client qui verifie le trouvera, et un pack plus cher que ses composants\ndetruit la confiance sur tout le catalogue. Aucune mention d'economie n'est\necrite nulle part sur cette fiche, et la FAQ 1 le dit franchement plutot que\nde laisser decouvrir.\n\nA TRANCHER PAR RAJI : soit le pack descend sous 293,90 € (269 ou 279 €\ndonneraient une vraie raison de le prendre), soit il est retire. En l'etat il\nne se justifie que par « une commande au lieu de deux », ce qui est mince."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

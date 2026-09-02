@@ -1,0 +1,46 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Poteau de rechange · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7000,
+   "title": "Poteau de rechange · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "POTEAU SISAL DE RECHANGE · 14,90 € l'unite\nVague 4. Piece de rechange, passee ACTIVE le 01/09.\n\nFICHE D'IDENTITE, qui sert de gate :\n  diametre     6,5 cm\n  gaine        corde de sisal enroulee serre\n  extremites   un insert filete M8 a chaque bout\n  visserie     une vis M8 de 3,5 cm, une tige double filetage de 7 cm\n  conditions   14,90 € l'unite, 27,90 € par 2, 49,90 € par 4\n  compatible   LE MASSIF. Rien d'autre n'est etabli.\n  duree        NON CONSTATEE\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  2  « un arbre par an a 30 € », « racheter avant l'ete »\n  9  « piece detachee introuvable », et le verbatim 5 etoiles « le vendeur m'a\n     renvoye un poteau ». C'est la fiche qui incarne ces deux problemes.\n\nEcartes :\n  la DUREE de vie. La FAQ 3 refuse de la donner : rien n'est constate. La fiche\n  vend la DISPONIBILITE de la piece, pas sa longevite.\n\nLE POINT DUR, ET LA BANDE 3 EST BATIE DESSUS :\nla compatibilite n'est etablie QUE pour Le Massif. Laisser croire que ce poteau\nva sur n'importe quel arbre generait des retours et un mensonge. La fiche le\ndit, et renvoie vers contact@chateliers.com avant l'achat.\nC'est aussi pour ca que le 14,90 € ne figure QUE sur la fiche du Massif."
+  },
+  {
+   "id": "note-ecarts",
+   "x": 0,
+   "y": 5760,
+   "w": 700,
+   "text": "A DOCUMENTER, PAS A CORRIGER\n\nDeux des huit medias de cette fiche n'ont PAS d'alt, en position 4 et 5.\nIls ne sont pas repris dans la maquette. Ils n'ont pas ete supprimes : Raji\ntravaille dans l'admin en parallele, et l'absence d'alt ne prouve pas qu'un\nmedia est parasite. A lui de trancher."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

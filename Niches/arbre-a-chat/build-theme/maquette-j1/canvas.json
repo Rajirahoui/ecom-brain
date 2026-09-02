@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5200,
+   "title": "Jouet à mâcher · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6600,
+   "title": "Jouet à mâcher · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "JOUET A MACHER A L'HERBE A CHAT · 4,90 €\nVague 4, les accessoires. Produit le moins cher du catalogue, et cadeau\ndans le carton de tout arbre.\n\nFICHE D'IDENTITE, qui sert de gate :\n  mecanisme    emet un son a la morsure\n  garniture    herbe a chat\n  format       celui d'une souris, tient dans une paume\n  coloris      cinq, non choisis par le client\n  offert       avec tout arbre a chat. Facture 4,90 € commande seul.\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  4  « ca ne garantit pas que le chat s'y installe ». Le jouet pose sur un\n     plateau neuf est un declencheur, et c'est pour ca qu'il est offert avec\n     les arbres plutot que vendu a cote.\n\nEcartes :\n  5  le canape griffe : ne griffe rien, hors perimetre du bullet canape.\n  8  aucune cote publiee. La bande 2 parle de « la taille d'une souris » et\n     s'appuie sur un visuel qui le montre dans une paume, pas sur un chiffre.\n\nLa FAQ 2 assume que l'herbe ne marche pas sur tous les chats et met en avant le\nSON, qui lui fonctionne toujours. Deux mecanismes, on cite celui qui tient.\n\nATTENTION AU GATE : ce produit est offert par une remise automatique, pas par\nune ligne de commande. Si la remise est desactivee, la bande 3 et la FAQ 3\ndeviennent fausses. A verifier avant toute mise en ligne de cette fiche."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}
