@@ -44,6 +44,14 @@ def _dimensions():
     assert 'width="1200" height="1200"' in SOCLE, "carre sans width/height"
 
 
+@check("porter_bandes ecrit src et alt")
+def _porte_src():
+    src = (RACINE / "porter_bandes.py").read_text(encoding="utf-8")
+    assert "images_urls.json" in src, "porter_bandes ne lit pas la table des URL"
+    assert '"src"' in src, "porter_bandes n'ecrit pas la cle src"
+    assert '"alt"' in src, "porter_bandes n'ecrit pas la cle alt"
+
+
 def main():
     ko = 0
     for nom, f in CHECKS:

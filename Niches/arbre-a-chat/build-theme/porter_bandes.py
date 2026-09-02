@@ -21,7 +21,18 @@ sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402
 from specs_maquettes import SPECS  # noqa: E402
 from nettoyer_copy import nettoyer, nettoyer_spec  # noqa: E402
+from images_sections import BANDES, fichier_de  # noqa: E402
 SPECS = {k: nettoyer_spec(dict(v)) for k, v in SPECS.items()}
+
+RACINE = Path(__file__).parent
+URLS = RACINE / "images_urls.json"
+
+
+def urls_en_ligne():
+    """Fichier -> URL CDN, pour les images deja televersees. Vide si le fichier manque."""
+    if not URLS.exists():
+        return {}
+    return json.loads(URLS.read_text(encoding="utf-8"))
 
 # cle de maquette -> handle du produit
 HANDLES = {
@@ -109,6 +120,7 @@ def construire(prods):
         for i, a in enumerate(p["alts"]):
             index.setdefault(cle(a), i)
         bandes, rates = [], []
+        dispo = urls_en_ligne()
 
         for b in spec["bandes"]:
             d = {"type": b["type"], "kicker": b["kicker"], "titre": b["titre"]}
@@ -131,6 +143,11 @@ def construire(prods):
                     rates.append((b["type"], b["alt"]))
                 else:
                     d["image"] = i
+                pos = len(bandes)
+                fichier = fichier_de(k, pos) if (k, pos) in BANDES else None
+                if fichier and fichier in dispo:
+                    d["src"] = dispo[fichier]
+                    d["alt"] = BANDES[(k, pos)][2]
             bandes.append(d)
 
         titre, texte = SIGNATURES[p["famille"]]
