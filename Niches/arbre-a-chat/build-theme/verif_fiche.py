@@ -207,6 +207,24 @@ def _galerie_mob():
     assert "358" not in MOB, "le pas du rail est encore code en dur a 358 px"
 
 
+@check("bullets de buybox sur une ligne, deux branches")
+def _bullets_une_ligne():
+    """Budget mesure au navigateur le 2026-09-02 : la colonne de texte fait
+    328 px a 16 px en mobile, soit 42 caracteres. Le desktop est plus large,
+    c'est donc le mobile qui commande. Un bullet plus long passe sur deux
+    lignes et casse le rythme de la buybox."""
+    motif = re.compile(r'M4 12\.5l5 5L20 6\.5"></path></svg>'
+                       r'<span><strong[^>]*>([^<]*)</strong>([^<]*)</span>')
+    for nom, bloc in (("desktop", DESK), ("mobile", MOB)):
+        trouves = motif.findall(bloc)
+        assert len(trouves) >= 5, f"{nom} : {len(trouves)} bullets trouves, 5 au moins attendus"
+        # la meme coche sert plus bas dans les accordeons : seuls les cinq
+        # premiers de chaque branche sont les bullets de buybox
+        for gras, suite in trouves[:5]:
+            t = gras + suite
+            assert len(t) <= 42, f"{nom} : {len(t)} caracteres, 42 au plus : {t}"
+
+
 @check("images ouvrables en grand, deux branches")
 def _lightbox():
     assert S.count('id="ChZoom"') == 1, "une seule visionneuse attendue"
