@@ -2,7 +2,8 @@
 type: niche
 niche: "Arbre à chat"
 statut: seo
-etape_suivante: "COPY NETTE le 02/09 au soir, theme 199439483263 en ligne : zero asterisque et zero phrase « pas encore verifie » sur tout le site (fiches, header, panier, accueil, collections), decision de Raji, encart livraison garde. Nettoyage centralise dans nettoyer_copy.py, branche sur generateur, portage et verificateur. 21 maquettes republiees, la m2 passee au generateur : une seule source pour les 21 fiches. verif_conformite 20/20, verif_fiche 21/21. Bundle Durabilite REPASSE EN DRAFT : la housse n'a aucun fournisseur (regle du 30/08), sourcing du 02/09 verse au tableau (la categorie existe sur Amazon FR, 16-22 EUR detail, brouillon white-label pret a envoyer au vendeur, section 24). SUITE : (1) Raji envoie la demande white-label au vendeur (4 points, brouillon dans le tableau sourcing) ; (2) G1 griffoir vertical monte a 59 EUR le 02/09 sur decision de Raji, multiplicateur 1,95 sur cout 30,23 EUR, toujours sous la cible x2,7 du vault : le re-sourcing ou le prix volume du white-label reste a obtenir ; le Bundle Salon economise desormais 29 EUR (308 EUR separement contre 279) ; (3) avis fournisseur : APRES Merchant Center, decide le 02/09 ; (4) v6 du Massif encore hors generateur ; (5) source des fourchettes du comparatif v6 ; (6) mapping DSERS d'A6. SHIP GATE 5/5 toujours du avant toute pub payante."
+etape_suivante: "FICHE MASSIF REPAREE le 02/09 au soir. La passe copy de 17h01 avait retire les asterisques a la main dans sections/ch-fiche.liquid (hors generateur) et mange deux multiplications JS : les deux blocs script morts en SyntaxError. En ligne, le Bundle Salon s'affichait coche a 279 EUR et le panier partait sur l'arbre seul a 249 EUR, la coche herbe a chat n'ajoutait rien, onglets et carrousel morts, plus un > orphelin sous les formules (quatre </div{% endif %}> latents depuis le 31/08, sortis le jour ou le Bundle Durabilite est passe en DRAFT). Corrige et pousse sur le theme 199439483263 : arbre 249 et bundle 279 tous deux cliquables desktop et mobile, panier verifie a 288,90 EUR sur deux lignes. verif_fiche 24/24 avec trois checks neufs (node --check des scripts, balises coupees par un endif, variantes affichees hors du tableau LIVE) : les trois echouent sur le fichier publie d'avant et passent apres. Audit des 390 fichiers liquid/js du theme publie : zero defaut. Description du Bundle Salon reecrite, elle disait « avant toute mise en vente » sur un produit en vente et « composition en cours de sourcing » alors que le griffoir est source a 59 EUR. Curseur pointer pose sur les lignes de formule des 20 fiches a socle. Maths des bundles toutes justes : Salon 279 contre 308, composition 71,90 contre 79,80, mur complet 184,90 contre 198,90. SUITE : (1) l'economie du bundle n'est ecrite nulle part sur la fiche, le span est vide, decision de Raji ; (2) Raji envoie la demande white-label au vendeur pour la housse ; (3) avis fournisseur APRES Merchant Center ; (4) v6 du Massif encore hors generateur, c'est ce qui a permis la casse ; (5) source des fourchettes du comparatif v6 ; (6) mapping DSERS d'A6. SHIP GATE 5/5 toujours du avant toute pub payante."
+
 store_url: "vzfbgt-k0.myshopify.com"
 produit_live: "20 produits ACTIVE au 01/09 (4,90 € à 309 €), 1 DRAFT (bundle Durabilité) ; ancien relevé : 16 ACTIVE au 30/08 (4,90 € à 249 €) + jouet offert par remise auto, avant SHIP GATE, sur GO explicite de Raji"
 live_depuis: ""
@@ -11,7 +12,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-08-24
-updated: 2026-09-01
+updated: 2026-09-02
 tags: [ecom, niche]
 ---
 

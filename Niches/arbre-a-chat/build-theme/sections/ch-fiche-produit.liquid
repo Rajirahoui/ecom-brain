@@ -642,6 +642,9 @@ summary::-webkit-details-marker{display:none}
     });
   }
   rows.forEach(function(r){
+    // la ligne repond au clic : elle doit le dire au survol, sinon la formule
+    // recommandee se lit comme une etiquette et personne ne la choisit
+    r.style.cursor = 'pointer';
     r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix'), r.getAttribute('data-ch-dispo')); });
   });
 

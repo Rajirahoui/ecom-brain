@@ -161,7 +161,7 @@
             <span style="font-size: 17px; font-weight: 700; color: #B4532A;">{{ b_salon_v.price | money_without_currency }} €</span>
             
           </div>
-        </div{% endif %}>
+        </div>{% endif %}
         {% if b_dura_v and b_dura_v.available %}<div data-ch-var="{{ b_dura_v.id }}" data-ch-prix="{{ b_dura_v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
           <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
           <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
@@ -172,7 +172,7 @@
             <span style="font-size: 16px; font-weight: 700;">{{ b_dura_v.price | money_without_currency }} €</span>
             
           </div>
-        </div{% endif %}>
+        </div>{% endif %}
         
       </div>{% endif %}
 
@@ -600,7 +600,7 @@ summary::-webkit-details-marker{display:none}
             <span style="font-size: 17px; font-weight: 700; color: #B4532A;">{{ b_salon_v.price | money_without_currency }} €</span>
             
           </div>
-        </div{% endif %}>
+        </div>{% endif %}
         {% if b_dura_v and b_dura_v.available %}<div data-ch-var="{{ b_dura_v.id }}" data-ch-prix="{{ b_dura_v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
           <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
           <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
@@ -611,7 +611,7 @@ summary::-webkit-details-marker{display:none}
             <span style="font-size: 16.5px; font-weight: 700;">{{ b_dura_v.price | money_without_currency }} €</span>
             
           </div>
-        </div{% endif %}>
+        </div>{% endif %}
         <div style="font-size: 12px; line-height: 1.45; color: #8A7860;"></div>
       </div>{% endif %}
 
@@ -902,7 +902,7 @@ summary::-webkit-details-marker{display:none}
   }
   thumbs.forEach(function(th, i){
     th.addEventListener('click', function(){
-      rail.scrollTo({ left: rail.clientWidth i, behavior: 'smooth' });
+      rail.scrollTo({ left: rail.clientWidth * i, behavior: 'smooth' });
     });
   });
   var t;
@@ -996,9 +996,9 @@ summary::-webkit-details-marker{display:none}
 
 <script>
 (function(){
-  var LIVE = ["{{ product.selected_or_first_available_variant.id }}"];
+  var LIVE = ["{{ product.selected_or_first_available_variant.id }}"{% if b_salon_v and b_salon_v.available %}, "{{ b_salon_v.id }}"{% endif %}{% if b_dura_v and b_dura_v.available %}, "{{ b_dura_v.id }}"{% endif %}];
   var baseCents = {{ product.selected_or_first_available_variant.price }};
-  function enCents(p){ return Math.round(parseFloat(String(p).replace(/[^0-9,]/g, '').replace(',', '.') || '0') 100); }
+  function enCents(p){ return Math.round(parseFloat(String(p).replace(/[^0-9,]/g, '').replace(',', '.') || '0') * 100); }
   function majPrix(){
     var bump = document.querySelector('.ch-bump:checked');
     var total = baseCents + (bump ? parseInt(bump.getAttribute('data-cents'), 10) : 0);

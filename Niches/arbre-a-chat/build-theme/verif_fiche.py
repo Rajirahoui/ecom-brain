@@ -225,6 +225,76 @@ def _bullets_une_ligne():
             assert len(t) <= 42, f"{nom} : {len(t)} caracteres, 42 au plus : {t}"
 
 
+def _erreur_node(stderr):
+    """La derniere ligne de node --check est sa banniere de version : inutile.
+    On rend la ligne qui porte reellement l'erreur."""
+    for ligne in stderr.splitlines():
+        if "Error" in ligne:
+            return ligne.strip()
+    return stderr.strip().splitlines()[0] if stderr.strip() else "erreur muette"
+
+
+def _scripts_invalides(src):
+    """Rend [(numero, message)] pour chaque bloc <script> qui ne parse pas."""
+    import subprocess
+    import tempfile
+    rates = []
+    for i, b in enumerate(re.findall(r"<script>(.*?)</script>", src, re.S)):
+        b = re.sub(r"\{\{.*?\}\}", "0", b)          # les sorties Liquid deviennent des valeurs
+        b = re.sub(r"\{%.*?%\}", "", b)
+        with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
+            f.write(b); chemin = f.name
+        r = subprocess.run(["node", "--check", chemin], capture_output=True, text=True)
+        if r.returncode != 0:
+            rates.append((i + 1, _erreur_node(r.stderr)))
+    return rates
+
+
+@check("les scripts de la fiche sont du JavaScript valide")
+def _scripts_valides():
+    """Le nettoyage d'asterisques du 02/09 a mange deux multiplications JS et
+    tue les scripts en SyntaxError. Chaque bloc <script> passe par node --check."""
+    assert re.search(r"<script>", S), "aucun bloc script trouve"
+    rates = _scripts_invalides(S)
+    assert not rates, "; ".join(f"script {i} : {m}" for i, m in rates)
+
+
+def _balises_coupees(src):
+    """Rend les balises fermantes ou un endif/endfor a ete avale dans le chevron.
+
+    `</div{% endif %}>` rend `</div>` quand la condition est vraie, mais laisse
+    un `>` orphelin en clair sur la page quand elle est fausse. Le defaut dort
+    tant que la condition tient, et sort le jour ou le produit passe en DRAFT."""
+    return re.findall(r"</[a-z]+\{%\s*end(?:if|for)\s*%\}>", src)
+
+
+@check("aucun endif avale dans une balise fermante")
+def _pas_de_balise_coupee():
+    c = _balises_coupees(S)
+    assert not c, f"{len(c)} balise(s) coupee(s), un > s'affichera en clair : {c[0]}"
+
+
+def _formules_orphelines(src):
+    """Rend les variantes proposees dans le bloc formule que le JS ne rend pas
+    cliquables, faute d'etre listees dans LIVE.
+
+    Une ligne affichee mais absente de LIVE se voit, ne se clique pas, et le
+    panier part sur la variante d'a cote : le client croit prendre le bundle
+    et repart avec l'arbre seul."""
+    m = re.search(r"var LIVE = \[(.*?)\];", src)
+    if not m:
+        return ["bloc LIVE introuvable"]
+    live = set(re.findall(r"\{\{\s*(.*?)\s*\}\}", m.group(1)))
+    rendues = set(re.findall(r'data-ch-var="\{\{\s*(.*?)\s*\}\}"', src))
+    return sorted(rendues - live)
+
+
+@check("chaque formule affichee est cliquable (couverte par LIVE)")
+def _formules_cliquables():
+    o = _formules_orphelines(S)
+    assert not o, f"variante(s) affichee(s) hors de LIVE, donc mortes au clic : {o}"
+
+
 @check("images ouvrables en grand, deux branches")
 def _lightbox():
     assert S.count('id="ChZoom"') == 1, "une seule visionneuse attendue"
