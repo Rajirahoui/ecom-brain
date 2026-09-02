@@ -2,6 +2,9 @@
 """Helper Admin API — usage: python3 shopify.py <fichier.graphql|-> [fichier_variables.json]"""
 import json, os, sys, urllib.request
 
+# Un socket qui pend fige l'appelant sans signal : chaque appel porte un delai.
+DELAI = 60
+
 def load_env():
     env = {}
     for line in open(os.path.expanduser("~/.shopify-ecombrain.env")):
@@ -18,7 +21,7 @@ def gql(query, variables=None):
         data=json.dumps({"query": query, "variables": variables or {}}).encode(),
         headers={"X-Shopify-Access-Token": e["SHOPIFY_ACCESS_TOKEN"], "Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(req) as r:
+    with urllib.request.urlopen(req, timeout=DELAI) as r:
         return json.load(r)
 
 if __name__ == "__main__":

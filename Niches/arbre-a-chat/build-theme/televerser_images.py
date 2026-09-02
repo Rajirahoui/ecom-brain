@@ -7,10 +7,12 @@ dans le carrousel, et le carrousel est hors perimetre.
 
 Usage bibliotheque :
     from televerser_images import televerser
-    url, fid = televerser(Path("ch-a1-deux-chats.webp"), "Deux chats sur l'arbre")
+    url, fid = televerser(Path("ch-a1-deux-chats.webp"), "Deux chats sur l'arbre",
+                          gabarit="bandeau")
 
 Usage ligne de commande :
-    python3 televerser_images.py <fichier> "<texte alternatif>"
+    python3 televerser_images.py <fichier> "<texte alternatif>" [gabarit]
+    python3 televerser_images.py --supprimer gid://shopify/MediaImage/123
 """
 import json
 import mimetypes
@@ -19,9 +21,16 @@ import time
 import urllib.request
 import uuid
 from pathlib import Path
+from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402
+from images_sections import GABARITS  # noqa: E402
+
+# Spec 10.5 : aucun fichier de section au-dessus de 250 Ko.
+POIDS_MAX = 250 * 1024
+# Un socket qui pend fige une vague sans signal : chaque envoi porte un delai.
+DELAI_ENVOI = 120
 
 M_STAGED = """
 mutation($input: [StagedUploadInput!]!) {
@@ -42,6 +51,13 @@ mutation($files: [FileCreateInput!]!) {
 M_DELETE = """
 mutation($ids: [ID!]!) {
   fileDelete(fileIds: $ids) { deletedFileIds userErrors { field message } }
+}"""
+
+Q_PAR_NOM = """
+query($q: String!) {
+  files(first: 20, query: $q) {
+    nodes { id fileStatus ... on MediaImage { image { url } } }
+  }
 }"""
 
 Q_STATUS = """
@@ -85,6 +101,11 @@ def _sans_erreurs(reponse, chemin_data):
         if data is None:
             raise RuntimeError(f"champ manquant dans data : {chemin_data}")
         data = data.get(cle) if isinstance(data, dict) else None
+    if data is None:
+        # La derniere descente n'etait pas gardee : un noeud rendu a None par
+        # Shopify sortait tel quel, et l'appelant plantait sur un TypeError
+        # illisible au lieu du message que cette fonction doit produire.
+        raise RuntimeError(f"champ manquant dans data : {chemin_data}")
     return data
 
 
@@ -103,13 +124,110 @@ def _multipart(url, champs, nom_fichier, octets, mime):
     req = urllib.request.Request(
         url, data=corps,
         headers={"Content-Type": f"multipart/form-data; boundary={limite}"})
-    with urllib.request.urlopen(req) as r:
+    with urllib.request.urlopen(req, timeout=DELAI_ENVOI) as r:
         if r.status not in (200, 201, 204):
             raise RuntimeError(f"televersement refuse : {r.status}")
 
 
-def televerser(chemin: Path, alt: str):
+def _dimensions_webp(octets):
+    """(largeur, hauteur) d'un WebP, lues dans l'en-tete RIFF, sans dependance.
+
+    Les trois formes de chunk qu'un encodeur WebP peut produire portent les
+    cotes a trois endroits differents. Leve RuntimeError si l'en-tete n'est
+    pas lisible, jamais un silence : un fichier qu'on ne sait pas mesurer ne
+    doit pas passer pour conforme.
+    """
+    if len(octets) < 30 or octets[:4] != b"RIFF" or octets[8:12] != b"WEBP":
+        raise RuntimeError("en-tete RIFF/WEBP absent")
+    chunk = octets[12:16]
+    if chunk == b"VP8 ":
+        if octets[23:26] != b"\x9d\x01\x2a":
+            raise RuntimeError("code de synchro VP8 absent")
+        return (int.from_bytes(octets[26:28], "little") & 0x3FFF,
+                int.from_bytes(octets[28:30], "little") & 0x3FFF)
+    if chunk == b"VP8L":
+        if octets[20] != 0x2F:
+            raise RuntimeError("signature VP8L absente")
+        bits = int.from_bytes(octets[21:25], "little")
+        return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    if chunk == b"VP8X":
+        return (int.from_bytes(octets[24:27], "little") + 1,
+                int.from_bytes(octets[27:30], "little") + 1)
+    raise RuntimeError(f"chunk WebP inconnu : {chunk!r}")
+
+
+def controler(chemin: Path, octets: bytes, gabarit=None):
+    """Refuse un fichier qui ne tient pas la spec, avant tout appel reseau.
+
+    Trois refus, dans cet ordre :
+    - extension autre que .webp : la spec 9 interdit le PNG sur ces images
+    - au-dessus de 250 Ko : plafond de poids du gate, spec 10.5
+    - cotes differentes du gabarit nomme : la fente declare ses cotes en dur
+
+    `gabarit` est nomme par l'appelant, jamais deduit du fichier. Une
+    deduction ferait passer pour valide un bandeau 2400 x 880 pose dans une
+    fente carree : les cotes seraient celles d'un gabarit connu, mais pas
+    celui de la fente. Les gestes de vague le nomment toujours.
+
+    Leve ValueError : le refus est local, il ne vient pas de Shopify.
+    """
+    if chemin.suffix.lower() != ".webp":
+        raise ValueError(
+            f"{chemin.name} : extension {chemin.suffix or 'absente'}, .webp exige (spec 9)")
+    if len(octets) > POIDS_MAX:
+        raise ValueError(
+            f"{chemin.name} : {len(octets) // 1024} Ko, plafond {POIDS_MAX // 1024} Ko (spec 10.5)")
+    if gabarit is None:
+        return
+    if gabarit not in GABARITS:
+        raise ValueError(
+            f"{chemin.name} : gabarit inconnu {gabarit!r}, connus {sorted(GABARITS)}")
+    attendu = GABARITS[gabarit]
+    trouve = _dimensions_webp(octets)
+    if trouve != attendu:
+        raise ValueError(
+            f"{chemin.name} : {trouve[0]} x {trouve[1]}, "
+            f"le gabarit {gabarit} exige {attendu[0]} x {attendu[1]}")
+
+
+def deja_en_ligne(nom):
+    """(url, id) du fichier de Files qui porte exactement ce nom, sinon None.
+
+    images_urls.json est le journal local des vagues, pas une reservation
+    cote Shopify. Un processus tue entre le retour READY et l'ecriture du
+    journal, ou un journal perdu, relanceraient un envoi que Shopify
+    accepterait sous un nom suffixe : l'orphelin resterait dans Files et
+    rien ne le verrait. On demande donc a Files avant d'envoyer.
+
+    Le journal voisin cdn_urls.json a la meme forme mais porte les images du
+    build historique du theme, pas les fichiers de section de ce chantier.
+    Les deux ne se melangent jamais.
+
+    Le filtre `filename:` de Shopify est approximatif : le nom exact est
+    reverifie sur le chemin de l'URL rendue.
+    """
+    r = gql(Q_PAR_NOM, {"q": f"filename:{nom}"})
+    for n in _sans_erreurs(r, ["files", "nodes"]):
+        url = (n.get("image") or {}).get("url")
+        if not url or urlparse(url).path.rsplit("/", 1)[-1] != nom:
+            continue
+        if n.get("fileStatus") != "READY":
+            raise RuntimeError(
+                f"{nom} existe deja dans Files, statut {n.get('fileStatus')} : "
+                "le traiter a la main plutot que d'en creer un doublon suffixe")
+        return url, n["id"]
+    return None
+
+
+def televerser(chemin: Path, alt: str, gabarit=None):
     """Rend (url_cdn, file_id). Leve RuntimeError si Shopify refuse.
+
+    Le fichier passe d'abord controler() : format, poids et, quand le
+    gabarit est nomme, cotes. Un refus leve ValueError avant tout reseau.
+
+    Puis deja_en_ligne() : si Files porte deja ce nom de fichier, son URL
+    est rendue telle quelle et rien n'est envoye. Deux relances de la meme
+    vague ne creent donc pas deux fichiers.
 
     Si l'echec survient apres que fileCreate a deja reussi, l'exception
     levee est une TeleversementEchec (sous-classe de RuntimeError) qui
@@ -118,7 +236,12 @@ def televerser(chemin: Path, alt: str):
     """
     chemin = Path(chemin)
     octets = chemin.read_bytes()
+    controler(chemin, octets, gabarit)
     mime = mimetypes.guess_type(chemin.name)[0] or "image/webp"
+
+    deja = deja_en_ligne(chemin.name)
+    if deja:
+        return deja
 
     r = gql(M_STAGED, {"input": [{
         "filename": chemin.name, "mimeType": mime,
@@ -167,6 +290,31 @@ def supprimer(file_id: str):
         raise RuntimeError(f"fileDelete : {err}")
 
 
-if __name__ == "__main__":
-    url, fid = televerser(Path(sys.argv[1]), sys.argv[2])
+def cli(argv):
+    """Televerse un fichier, ou supprime un fichier deja en ligne.
+
+    Usage :
+        python3 televerser_images.py <fichier> "<texte alternatif>" [gabarit]
+        python3 televerser_images.py --supprimer gid://shopify/MediaImage/123
+
+    La suppression sert la procedure de remplacement d'une image : sans
+    elle, un fichier regenere sous le meme nom repart dans Files sous un
+    nom suffixe et la fiche continue de servir l'ancien.
+    """
+    if argv[:1] == ["--supprimer"]:
+        if len(argv) != 2:
+            print(cli.__doc__)
+            return 2
+        supprimer(argv[1])
+        print(json.dumps({"supprime": argv[1]}, ensure_ascii=False))
+        return 0
+    if len(argv) not in (2, 3):
+        print(cli.__doc__)
+        return 2
+    url, fid = televerser(Path(argv[0]), argv[1], argv[2] if len(argv) > 2 else None)
     print(json.dumps({"url": url, "id": fid}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(cli(sys.argv[1:]))
