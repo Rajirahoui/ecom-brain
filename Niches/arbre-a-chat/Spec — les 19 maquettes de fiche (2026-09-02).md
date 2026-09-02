@@ -44,6 +44,21 @@ Géométrie figée, alignée sur le site en ligne :
 - prix : 21 px en desktop, 19 px en mobile ; h1 27 px ; h2 de bande 26 px
 - palette : encre `#2B1F14`, corps `#5C4B3A`, terre cuite `#B4532A`, crème `#FDFBF7`, sable `#EDE4D3`, beige `#F5EFE6`, filet `#E2D7C3`, gris `#8A7860`, vert `#2B7A3F`
 
+## 2 bis. Les trois points où le site s'écarte de la maquette, exprès
+
+Décisions de Raji du 2026-09-02, postérieures aux artboards. Elles priment sur le § 2 : une passe de conformité qui les annulerait ferait revenir ce qui a été retiré.
+
+| Point | La maquette dit | Le site fait | Pourquoi |
+|---|---|---|---|
+| Rail de vignettes mobile | aucune vignette | aucune vignette | déjà aligné, rien à faire |
+| Fil d'Ariane | présent en desktop et en mobile | **desktop seulement** | la ligne tronquée en mobile ne servait à rien |
+| Bloc « Continuer la visite » | absent des artboards, monté un temps en section | **remplacé par l'accordéon « Le reste de la gamme »** | les trois liens reviennent en texte suivi, sans pavé de cartes |
+| Chapô sous le titre | absent | **présent** | c'est une vraie ligne de copy, la retirer coûterait du contenu |
+
+Le maillage vit dans `build-theme/snippets/ch-gamme.liquid` : collection la plus profonde, voisin de collection, guide. L'ancre porte le mot-clé que `SEO — Carte mots-clés` attribue à la page cible.
+
+Mesure : `python3 build-theme/verif_maquette.py` compare les deux branches des 21 fiches à leur artboard, en section et en ligne, et vérifie ces trois écarts.
+
 ## 3. Le cadre de copy par produit
 
 Chaque maquette produit, dans cet ordre :
