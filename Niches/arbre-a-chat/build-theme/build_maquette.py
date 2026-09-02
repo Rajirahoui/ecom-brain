@@ -450,6 +450,8 @@ def rendre(cle, s):
 
 if __name__ == "__main__":
     from specs_maquettes import SPECS
+    from nettoyer_copy import nettoyer_spec
+    SPECS = {k: nettoyer_spec(dict(v)) for k, v in SPECS.items()}
     cles = list(SPECS) if "--toutes" in sys.argv else [a for a in sys.argv[1:] if not a.startswith("--")]
     for c in cles:
         d = rendre(c, SPECS[c])

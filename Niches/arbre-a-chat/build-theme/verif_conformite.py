@@ -22,13 +22,17 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from specs_maquettes import SPECS  # noqa: E402
 from porter_bandes import HANDLES  # noqa: E402
+from nettoyer_copy import nettoyer_spec  # noqa: E402
+SPECS = {k: nettoyer_spec(dict(v)) for k, v in SPECS.items()}
 
-BANNIS = ["Ce qu'il a", "ne savons pas encore", "Continuer la visite dans"]
+BANNIS = ["Ce qu'il a", "ne savons pas encore", "Continuer la visite dans",
+          "pas encore vérifi", "dès qu'on les mesure", "à reconfirmer",
+          "essence à constater", "Nous ne l'annoncerons", "*"]
 
 
 def net(s):
     """Texte normalise : entites decodees, accents conserves, espaces reduits."""
-    s = html_.unescape(s).replace("*", "")
+    s = html_.unescape(s)
     s = s.replace(" ", " ").replace("’", "'")
     return " ".join(s.split())
 
@@ -84,6 +88,14 @@ def verifier(cle, spec, apercu):
     h = HANDLES[cle]
     try:
         p, maillage = page(h, apercu)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            from shopify import gql
+            st = gql('query($h:String!){ productByHandle(handle:$h){ status } }',
+                     {"h": h})["data"]["productByHandle"]
+            if st and st["status"] == "DRAFT":
+                return ["__DRAFT__"]
+        return [f"PAGE INACCESSIBLE : {e}"]
     except Exception as e:
         return [f"PAGE INACCESSIBLE : {e}"]
     manques = []
@@ -122,6 +134,9 @@ def main():
     total = 0
     for cle, spec in sorted(SPECS.items(), key=lambda kv: HANDLES[kv[0]]):
         manques = verifier(cle, spec, apercu)
+        if manques == ["__DRAFT__"]:
+            print(f'{HANDLES[cle]:52} en brouillon, volontaire, saute')
+            continue
         etat = "conforme" if not manques else f"{len(manques)} ECART(S)"
         print(f'{HANDLES[cle]:52} {etat}')
         for m in manques:

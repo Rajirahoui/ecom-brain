@@ -139,11 +139,11 @@ def _carte_faq():
         assert "background: #F5EFE6" in t[i:i + 1400], f"carte FAQ {nom} confondue avec son fond"
 
 
-COTES = [("Hauteur", "réglable, 144 à 180 cm*"),
-         ("Niche", "53 × 30 cm, à reconfirmer*"),
-         ("Colis", "88,5 × 47 × 29 cm, 22,2 kg*"),
-         ("Structure", "bois, essence à constater*"),
-         ("Expédition", "depuis la France*")]
+COTES = [("Hauteur", "réglable, 144 à 180 cm"),
+         ("Niche", "53 × 30 cm"),
+         ("Colis", "88,5 × 47 × 29 cm, 22,2 kg"),
+         ("Structure", "bois"),
+         ("Expédition", "depuis la France")]
 
 TITRE_MAT = "Un arbre à chat solide : bois, sisal et finitions"
 
@@ -168,7 +168,7 @@ def _chapo():
 def _cotes():
     # la buybox garde sa ligne courte : la colonne d'achat est trop etroite
     # pour un tableau. Il en reste donc exactement deux, une par branche.
-    n = S.count("Hauteur : réglable de 144 à 180 cm* · Niche")
+    n = S.count("Hauteur : réglable de 144 à 180 cm · Niche")
     assert n == 2, f"lignes a puces restantes : {n}, deux attendues (les deux buybox)"
     for cle, val in COTES:
         assert S.count(f">{cle}</span>") >= 2, f"ligne {cle} absente d'une branche"

@@ -1,4 +1,4 @@
-{% comment %} CHATELIERS - socle unique de fiche produit. Ordre de buybox calque sur Le Massif (ch-fiche.liquid), qui garde sa propre section. Ce qui change d'un produit a l'autre vient des metafields fiche.*, de la collection et de la description. Ne jamais dupliquer cette section : la parametrer. {% endcomment %}
+{% comment %} CHATELIERS - socle unique de fiche produit. Ordre de buybox calque sur Le Massif (ch-fiche.liquid), qui garde sa propre section. Ce qui change d'un produit a l'autre vient des metafields fiche., de la collection et de la description. Ne jamais dupliquer cette section : la parametrer. {% endcomment %}
 {% assign variant = product.selected_or_first_available_variant %}
 {% assign imgs = product.media | where: 'media_type', 'image' %}
 {% assign herbe = all_products['herbe-a-chat-sechee'] %}
@@ -28,27 +28,27 @@
   {% when 'arbre' %}
     {% assign fil_url = '/collections/arbres-a-chat' %}{% assign fil_nom = 'Arbres à chat' %}
     {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
-    {% assign gar_texte = "Trente jours pour qu'il choisisse l'arbre. S'il préfère le canapé, on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign gar_texte = "Trente jours pour qu'il choisisse l'arbre. S'il préfère le canapé, on organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "l'arbre" %}{% assign seul_label = "L'arbre seul" %}
   {% when 'mural' %}
     {% assign fil_url = '/collections/arbres-muraux' %}{% assign fil_nom = 'Arbres muraux' %}
     {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
-    {% assign gar_texte = "Trente jours pour qu'il monte au mur. Sinon on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign gar_texte = "Trente jours pour qu'il monte au mur. Sinon on organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "le parcours" %}{% assign seul_label = "Le parcours seul" %}
   {% when 'griffoir' %}
     {% assign fil_url = '/collections/griffoirs' %}{% assign fil_nom = 'Griffoirs' %}
     {% assign gar_titre = "Il ne s'en sert pas ? On le reprend, port compris." %}
-    {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "le griffoir" %}{% assign seul_label = "À l'unité" %}
   {% when 'piece' %}
     {% assign fil_url = '/collections/pieces-de-rechange' %}{% assign fil_nom = 'Pièces de rechange' %}
     {% assign gar_titre = "Pas la bonne pièce ? On la reprend, port compris." %}
-    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "le sisal neuf" %}{% assign seul_label = "À l'unité" %}
   {% when 'accessoire' %}
     {% assign fil_url = '/collections/accessoires' %}{% assign fil_nom = 'Accessoires' %}
     {% assign gar_titre = "Il n'y touche pas ? On le reprend, port compris." %}
-    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous.*" %}
+    {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "son coin" %}{% assign seul_label = "À l'unité" %}
 {% endcase %}
 
@@ -127,7 +127,7 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M4 7.5l8 4.5 8-4.5"></path><path d="M12 12v9"></path></svg>
           <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
             <span style="font-size: 14px; font-weight: 600;">Deux planches, pas une</span>
-            <span style="font-size: 12.5px; color: #8A7860;">60 × 30 cm chacune*</span>
+            <span style="font-size: 12.5px; color: #8A7860;">60 × 30 cm chacune</span>
           </div>
           <span style="background: #EDE4D3; color: #5C4B3A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">INCLUS</span>
         </div>
@@ -154,7 +154,7 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16v16H4z"></path><path d="M4 10h16"></path><path d="M12 10v10"></path></svg>
           <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
             <span style="font-size: 14px; font-weight: 600;">Sangle de fixation murale</span>
-            <span style="font-size: 12.5px; color: #8A7860;">Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>
+            <span style="font-size: 12.5px; color: #8A7860;">Fournie ; nécessaire au-delà de 144 cm de hauteur</span>
           </div>
           <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
         </div>
@@ -254,14 +254,14 @@
       <div data-ch-bloc="livraison" style="background: #EDE4D3; border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start;">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle><path d="M9 18h5"></path></svg>
         <div style="display: flex; flex-direction: column; gap: 4px;">
-          <div style="font-size: 14px; font-weight: 700;">Expédié depuis la France*, préparé à la commande</div>
+          <div style="font-size: 14px; font-weight: 700;">Expédié depuis la France, préparé à la commande</div>
           <div style="font-size: 13px; color: #5C4B3A; line-height: 1.5;">Le délai détaillé, préparation puis acheminement, s'affiche sur la page Livraison et dans votre mail de commande dès qu'il est constaté sur une commande réelle.</div>
         </div>
       </div>
       <div data-ch-bloc="rassurances" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
         <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"></path><path d="M5 10h9a5 5 0 0 1 0 10h-3"></path></svg>
-          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Satisfait ou remboursé 30 jours*</span>
+          <span style="font-size: 12.5px; font-weight: 600; line-height: 1.35;">Satisfait ou remboursé 30 jours</span>
         </div>
         <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px 10px;">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
@@ -279,8 +279,8 @@
         {%- if matieres != blank -%}
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Matières &amp; entretien</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ matieres }}</div></details>
         {%- endif -%}
-        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, puis expédié depuis la France*. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a> dès qu'il est constaté sur une commande réelle.</div></details>
-        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé*</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé*. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, puis expédié depuis la France. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a> dès qu'il est constaté sur une commande réelle.</div></details>
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
       </div>
     </div>
   </div>
@@ -364,7 +364,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M4 7.5l8 4.5 8-4.5"></path><path d="M12 12v9"></path></svg>
         <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
           <span style="font-size: 14px; font-weight: 600;">Deux planches, pas une</span>
-          <span style="font-size: 12.5px; color: #8A7860;">60 × 30 cm chacune*</span>
+          <span style="font-size: 12.5px; color: #8A7860;">60 × 30 cm chacune</span>
         </div>
         <span style="background: #EDE4D3; color: #5C4B3A; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">INCLUS</span>
       </div>
@@ -391,7 +391,7 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16v16H4z"></path><path d="M4 10h16"></path><path d="M12 10v10"></path></svg>
         <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
           <span style="font-size: 15px; font-weight: 700;">Sangle de fixation murale</span>
-          <span style="font-size: 13px; color: #5C4B3A;">Fournie ; nécessaire au-delà de 144 cm de hauteur*</span>
+          <span style="font-size: 13px; color: #5C4B3A;">Fournie ; nécessaire au-delà de 144 cm de hauteur</span>
         </div>
         <span style="background: #E8F3EA; color: #2B7A3F; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
       </div>
@@ -491,14 +491,14 @@
     <div data-ch-bloc="livraison" style="background: #EDE4D3; border-radius: 12px; padding: 16px; display: flex; gap: 13px; align-items: flex-start;">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle><path d="M9 18h5"></path></svg>
       <div style="display: flex; flex-direction: column; gap: 4px;">
-        <div style="font-size: 15px; font-weight: 700; line-height: 1.35;">Expédié depuis la France*, préparé à la commande</div>
+        <div style="font-size: 15px; font-weight: 700; line-height: 1.35;">Expédié depuis la France, préparé à la commande</div>
         <div style="font-size: 13.5px; line-height: 1.5; color: #5C4B3A;">Le délai détaillé, préparation puis acheminement, s'affiche sur la page Livraison et dans votre mail de commande dès qu'il est constaté sur une commande réelle.</div>
       </div>
     </div>
     <div data-ch-bloc="rassurances" style="display: flex; flex-direction: column; gap: 10px;">
       <div style="display: flex; align-items: center; gap: 12px; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px;">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M9 14l-4-4 4-4"></path><path d="M5 10h9a5 5 0 0 1 0 10h-3"></path></svg>
-        <span style="font-size: 15px; font-weight: 600; line-height: 1.35;">Satisfait ou remboursé 30 jours*</span>
+        <span style="font-size: 15px; font-weight: 600; line-height: 1.35;">Satisfait ou remboursé 30 jours</span>
       </div>
       <div style="display: flex; align-items: center; gap: 12px; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 12px; padding: 14px;">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
@@ -516,8 +516,8 @@
       {%- if matieres != blank -%}
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Matières &amp; entretien</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ matieres }}</div></details>
       {%- endif -%}
-      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, puis expédié depuis la France*. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a> dès qu'il est constaté sur une commande réelle.</div></details>
-      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé*</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé*. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande, puis expédié depuis la France. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a> dès qu'il est constaté sur une commande réelle.</div></details>
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
     </div>
   </div>
   <div data-ch-barre style="position: sticky; bottom: 0; z-index: 40; background: #FDFBF7; border-top: 1px solid #E2D7C3; box-shadow: 0 -6px 20px rgba(24,16,9,0.12); padding: 10px 14px; display: flex; align-items: center; gap: 12px;">

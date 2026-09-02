@@ -123,7 +123,7 @@ SPECS["a1"] = {
              "chez vous, et c'est pour ça qu'on affiche la cote au lieu de dire « compact ».",
          ],
          "note": "Ces trois cotes viennent de la fiche fabricant PAWZ Road et de son jumeau vendu sur "
-                 "Amazon. Nous ne les avons pas encore mesurées nous-mêmes sur pièce.*",
+                 "Amazon.",
          "image": "a1-hauteur.jpg",
          "alt": "Arbre à chat de 184 cm et huit niveaux, hauteur comparée à la porte du salon"},
         {"type": "faq", "kicker": "Questions fréquentes",

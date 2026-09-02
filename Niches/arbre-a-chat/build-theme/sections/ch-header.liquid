@@ -36,7 +36,7 @@
      cle: 'arbres', handle_col: 'arbres-a-chat',
      lab: 'Tous les arbres, posés au sol', mot: 'arbres',
      handle_reco: 'le-massif',
-     reco_note: "Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*" %}
+     reco_note: "Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal" %}
 
   {% render 'ch-mega-panneau',
      cle: 'muraux', handle_col: 'arbres-muraux',
@@ -90,7 +90,7 @@
       </div>
       <a href="/checkout" class="ch-cart-checkout"{% if cart.item_count == 0 %} aria-disabled="true" tabindex="-1"{% endif %} style="display: block; background: {% if cart.item_count == 0 %}#DCD2C2{% else %}#B4532A{% endif %}; color: {% if cart.item_count == 0 %}#8A7860{% else %}#FDFBF7{% endif %}; text-align: center; padding: 16px 24px; border-radius: 12px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em;{% if cart.item_count == 0 %} pointer-events: none;{% endif %}">Commander</a>
       <div style="display: flex; justify-content: center; gap: 18px; font-size: 11.5px; color: #5C4B3A; text-align: center;">
-        <span>Satisfait ou remboursé 30 j*</span><span>Paiement sécurisé, en une fois</span><span>Expédié de France*</span>
+        <span>Satisfait ou remboursé 30 j</span><span>Paiement sécurisé, en une fois</span><span>Expédié de France</span>
       </div>
       <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" loading="lazy" width="38" height="24" style="height: 24px; width: auto; display: block; border-radius: 4px;">{% endfor %}</div>
     </div>
@@ -159,7 +159,7 @@
       <img decoding="async" width="716" height="716" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=267 267w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=534 534w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716 716w" sizes="(max-width: 989px) 358px, 267px" alt="Le Massif, arbre à chat en bois et sisal" style="width: 108px; object-fit: cover; display: block;">
       <div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; justify-content: center;">
         <span style="font-size: 15.5px; font-weight: 700;">Le Massif</span>
-        <span style="font-size: 12.5px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal*</span>
+        <span style="font-size: 12.5px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal</span>
         <div style="display: flex; align-items: baseline; gap: 8px;">
           <span style="font-size: 16px; font-weight: 700;">{{ all_products['le-massif'].price | money_without_currency }} €</span>
           
@@ -175,15 +175,15 @@
     </div>
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle></svg>
-      <span style="font-size: 13.5px; font-weight: 500;">Livraison offerte, expédié de France*</span>
+      <span style="font-size: 13.5px; font-weight: 500;">Livraison offerte, expédié de France</span>
     </div>
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.7"></path><path d="M3 20v-5h5"></path></svg>
-      <span style="font-size: 13.5px; font-weight: 500;">30 jours pour changer d'avis*</span>
+      <span style="font-size: 13.5px; font-weight: 500;">30 jours pour changer d'avis</span>
     </div>
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
-      <span style="font-size: 13.5px; font-weight: 500;">Pièces d'usure vendues à l'unité*</span>
+      <span style="font-size: 13.5px; font-weight: 500;">Pièces d'usure vendues à l'unité</span>
     </div>
   </div>
 
@@ -321,7 +321,7 @@ ch-fly {
   #shopify-pc__banner .shopify-pc__banner__btn-accept, #shopify-pc__banner .shopify-pc__banner__btn-decline { margin: 0 !important; padding: 11px 8px !important; }
   #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs { grid-column: 1 / -1; order: 3; margin: 0 !important; padding: 2px !important; border: 0 !important; background: none !important; font-size: 12.5px !important; text-decoration: underline; min-height: 32px; }
 }
-html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: var(--ch-consent-h, 0px) !important; }
+html.ch-consent-on [style="position: sticky"][style="z-index: 40"] { bottom: var(--ch-consent-h, 0px) !important; }
 /* Desktop : le bandeau devient une carte ancree a gauche. Pleine largeur, il recouvrait la colonne
    d'achat : au chargement d'une fiche, le bouton Ajouter au panier et le bump herbe a chat tombaient
    sous lui et le premier clic partait dans « Accepter ». */

@@ -20,6 +20,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402
 from specs_maquettes import SPECS  # noqa: E402
+from nettoyer_copy import nettoyer, nettoyer_spec  # noqa: E402
+SPECS = {k: nettoyer_spec(dict(v)) for k, v in SPECS.items()}
 
 # cle de maquette -> handle du produit
 HANDLES = {
@@ -52,7 +54,7 @@ SIGNATURES = {
     "arbres": ("Ce qui est écrit est ce qui est constaté.",
                "Votre chat passe sa vie entière dans votre salon, et vous méritez de savoir ce que "
                "vous lui achetez. Chaque chiffre de cette page vient du fabricant ou de nos mesures. "
-               "Celui qui n'a pas encore été vérifié porte un astérisque, pas une certitude."),
+               "Sa source est dite en clair, ou le chiffre n'est pas affiché."),
     "muraux": ("Au mur, ça reste un meuble.",
                "Un parcours ou un couchage mural porte un animal vivant en hauteur : ça se construit "
                "comme un meuble, pas comme une étagère. Et chaque chiffre affiché ici aura été "
@@ -60,7 +62,7 @@ SIGNATURES = {
     "griffoirs": ("Un objet, pas un accessoire.",
                   "Le marché vend du griffoir en carton qui se jette et se rachète. Nous vendons des "
                   "objets en matières réelles, du sisal naturel, des formes qu'on accepte de montrer "
-                  "dans un salon. Et une donnée non vérifiée porte un astérisque."),
+                  "dans un salon. Et chaque donnée vient de la fiche fabricant ou de nos relevés."),
     "pieces": ("Le sisal s'use, l'arbre reste.",
                "Un arbre qu'on jette quand le sisal est mangé est un meuble jetable. Les pièces "
                "d'usure vendues à l'unité, c'est la différence entre un achat et un abonnement "
