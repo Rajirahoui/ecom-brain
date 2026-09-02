@@ -7,7 +7,7 @@ Les cles de maquette sont celles de porter_bandes.HANDLES.
 """
 
 GABARITS = {
-    "bandeau": (2400, 880),
+    "bandeau": (1600, 587),
     "carre": (1200, 1200),
     "duo": (1400, 1176),
     "vignette": (1200, 1200),

@@ -77,7 +77,7 @@ def _largeurs():
 
 @check("width et height poses sur les images dediees")
 def _dimensions():
-    assert 'width="2400" height="880"' in SOCLE, "bandeau sans width/height"
+    assert 'width="1600" height="587"' in SOCLE, "bandeau sans width/height"
     assert 'width="1200" height="1200"' in SOCLE, "carre sans width/height"
 
 
