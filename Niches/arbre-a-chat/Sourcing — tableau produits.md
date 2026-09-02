@@ -458,3 +458,40 @@ Deux corrections de dernière minute : **Le Massif** avait sa quantité et son c
 **Le parcours en pin massif devient la meilleure ligne du catalogue** : ×4,76, 68 unités, expédié de France, une seule variante donc aucun piège de variante possible. C'est la seule fiche qui coche tout.
 
 **Le classement s'est inversé.** Les arbres, qui portaient le positionnement, sont en bas du tableau : A1 à ×2,04, Le Massif à ×2,56. Ce sont les **accessoires et le mural** qui tiennent la marge. Si le catalogue devait être arbitré sur l'économie seule, il faudrait mettre en avant le parcours mural et les griffoirs, pas les arbres.
+
+## 24. La housse de plateforme, passe du 2026-09-02
+
+Demande de Raji : « fais le sourcing » de la housse du Bundle Durabilité, absente du catalogue à l'unité.
+
+**Ce que la passe confirme d'abord :** le poteau P1 a bien son fournisseur, réf `1005006319086043`, connectée par Raji dans DSERS et écrite dans `sourcing.aliexpress_ref` (§ 22). Le constat du § 21 « Bundle Durabilité sans composants » ne tient plus que pour la housse.
+
+**Le relevé housse :**
+
+| source | résultat |
+|---|---|
+| Catalogue Aiwang | 🔴 toujours rien (constat du 30/08, § « Housse de plateforme ») |
+| AliExpress, 2 recherches (`cat tree platform cover replacement`, `housse plateforme arbre chat`) | pages rendues en JavaScript, rien d'exploitable au scrape ; à refaire au navigateur si besoin |
+| Amazon FR, `housse plateforme arbre à chat lavable` | ✅ la catégorie existe : housses de rechange à élastique pour plateformes d'arbre |
+
+Candidats Amazon FR relevés le 02/09 :
+
+| réf | produit | prix |
+|---|---|---|
+| B0C62FPYYH | SHENGOCASE Replacement Cushion Cover Elastic | 16,52 € |
+| B0F6VHG5Q4 | Abbylike Replacement Platform Elastic, lot de 2 | 43,38 € soit 21,69 € l'unité |
+| B0CLTVZV1W | SHENGOCASE Replacement Cushion Cover (set) | 102,48 € |
+
+**Ce que ça dit :** le produit s'appelle « housse à élastique » et se vend 16 à 22 € au détail FR. C'est un plafond de prix pour une vente à l'unité, et un argument pour la négociation vendeur. **Ce que ça ne dit pas :** la compatibilité avec la plateforme du Massif, dont la cote n'est pas publiée. Aucune housse ne s'achète avant d'avoir mesuré la plateforme sur pièce.
+
+**La voie reste la demande white-label au vendeur** (§ « Conséquence sur la demande white-label »), quatre points. Brouillon prêt à envoyer dans le chat AliExpress ou DSERS :
+
+> Hello, we sell your cat trees on our French store and want to move to a long-term white-label setup. Four points:
+> 1. Unbranded product and packaging (no logo on items or boxes).
+> 2. Our own SKU on the cartons.
+> 3. Spare parts sold separately: sisal posts AND platform covers (washable, elastic type). Which sizes can you supply, at what unit price?
+> 4. Volume price for the vertical scratcher 1005009464934966, for 20/50/100 units.
+> Can you send a price list for these?
+
+**En attendant la réponse :** le Bundle Durabilité est repassé en DRAFT le 02/09. Il avait été activé le matin même par erreur, contre la règle écrite ici le 30/08 (« le bundle ne se figera pas avant »). La housse n'ayant aucun fournisseur, un bundle actif la contenant était une promesse sans arrière-boutique.
+
+**Au passage, toujours ouvert et plus urgent que la housse :** `CHAT-G1-POTEAU42` (griffoir vertical, 44,90 €, EN LIGNE) est marqué ⛔ à re-sourcer depuis le 30/08 : coût réel 30,23 €, multiplicateur **1,49**. C'est la pire marge du catalogue et elle est en vente.
