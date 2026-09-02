@@ -80,7 +80,7 @@
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 8px;">
-        <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
+        <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
           
           <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
           <span style="font-size: 14px; color: #8A7860;">TTC</span>
@@ -234,6 +234,7 @@
           <span style="font-size: 15px; font-weight: 700;">Retours, rétractation et contact</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"></path></svg>
         </div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>. Une question avant d'acheter : <a href="mailto:contact@chateliers.com" style="color: #B4532A;">contact@chateliers.com</a>.</div></details>
+          {% render 'ch-gamme', taille: 15, pad: '18px 4px' %}
       </div>
     </div>
   </div>
@@ -474,7 +475,6 @@ summary::-webkit-details-marker{display:none}
 <div style="background: #FDFBF7;">
 
     <!-- Fil d'ariane -->
-    <div style="padding: 14px 16px 10px 16px; font-size: 13px; color: #8A7860; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; overflow: hidden;"><a href="/" style="color: inherit; flex-shrink: 0;">Accueil</a><span style="flex-shrink: 0;">/</span><a href="/collections/arbres-a-chat" style="color: inherit; flex-shrink: 0;">Arbres à chat</a><span style="flex-shrink: 0;">/</span><span style="color: #2B1F14; font-weight: 600; overflow: hidden; text-overflow: ellipsis; min-width: 0;">Le Massif</span></div>
 
     <!-- Galerie : mêmes 12 visuels que le desktop, rail défilable au doigt puis rail de vignettes -->
     <div style="display: flex; flex-direction: column; gap: 8px;">
@@ -668,6 +668,7 @@ summary::-webkit-details-marker{display:none}
           <span style="font-size: 16px; font-weight: 700;">Retours, rétractation et contact</span>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg>
         </div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>. Une question avant d'acheter : <a href="mailto:contact@chateliers.com" style="color: #B4532A;">contact@chateliers.com</a>.</div></details>
+          {% render 'ch-gamme', taille: 16, pad: '18px 2px' %}
       </div>
 
     </div>

@@ -1,0 +1,102 @@
+{%- comment -%}
+  CHATELIERS — le maillage interne de la fiche, en accordeon.
+
+  Decision de Raji du 2026-09-02 : le bloc « Continuer la visite » et le fil
+  d'Ariane mobile disparaissent, les liens qu'ils portaient reviennent en
+  texte suivi dans un accordeon. La regle du cerveau 01 (Mots_Cles_SEO_GEO
+  § 6, 2026-08-27) tient donc toujours : deux liens internes minimum par
+  fiche, un vers la collection la plus profonde, un vers un autre produit,
+  un troisieme vers le guide.
+
+  Rien n'est ecrit en dur : la collection, le voisin et le compte se
+  calculent. L'ancre, elle, porte le mot-cle de la page cible tel que
+  `SEO — Carte mots-cles` l'attribue, jamais un « cliquez ici ».
+
+  Parametres : taille (px du corps), pad (padding du <details>).
+{%- endcomment -%}
+
+{%- liquid
+  assign taille = taille | default: 15
+  assign pad = pad | default: '18px 4px'
+
+  assign coll = nil
+  for c in product.collections
+    if c.handle != 'frontpage' and c.handle != 'all'
+      if coll == nil or c.products_count < coll.products_count
+        assign coll = c
+      endif
+    endif
+  endfor
+
+  assign suivant = nil
+  assign hors_silo = false
+  if coll
+    assign n = coll.products_count
+    for p in coll.products
+      if p.handle == product.handle
+        assign i = forloop.index0 | plus: 1
+        if i >= n
+          assign i = 0
+        endif
+        assign suivant = coll.products[i]
+        break
+      endif
+    endfor
+  endif
+
+  comment
+    Repli : une collection d'un seul produit n'a pas de voisin. On sort du
+    silo, mais vers un trajet que le client fait deja, la ou la boutique
+    vend l'arbre et sa piece de rechange ensemble.
+  endcomment
+  if suivant == nil or suivant.handle == product.handle
+    assign repli = collections['arbres-a-chat']
+    for p in repli.products
+      if p.handle != product.handle
+        assign suivant = p
+        assign hors_silo = true
+        break
+      endif
+    endfor
+  endif
+
+  case coll.handle
+    when 'arbres-a-chat'
+      assign ancre = 'arbres à chat en bois'
+    when 'griffoirs'
+      assign ancre = 'griffoirs pour chat'
+    when 'arbres-muraux'
+      assign ancre = 'arbres à chat muraux'
+    when 'accessoires'
+      assign ancre = 'accessoires, herbe à chat comprise'
+    when 'pieces-de-rechange'
+      assign ancre = 'pièces de rechange'
+    else
+      assign ancre = coll.title | downcase
+  endcase
+
+  case coll.handle
+    when 'arbres-a-chat'
+      assign guide_url = '/blogs/conseils/arbre-a-chat-maine-coon'
+      assign guide_titre = 'Quel arbre à chat pour un Maine Coon ?'
+      assign guide_suite = 'donne les cotes à vérifier avant de choisir une hauteur.'
+    when 'arbres-muraux'
+      assign guide_url = '/blogs/conseils/arbre-a-chat-maine-coon'
+      assign guide_titre = 'Quel arbre à chat pour un Maine Coon ?'
+      assign guide_suite = 'donne la charge et les cotes à vérifier avant de fixer quoi que ce soit.'
+    else
+      assign guide_url = '/pages/guide-7-premiers-jours'
+      assign guide_titre = 'Les sept premiers jours'
+      assign guide_suite = "explique comment le faire adopter au lieu d'être ignoré."
+  endcase
+-%}
+
+{%- if coll -%}
+<details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: {{ pad }}; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: {{ taille | plus: 1 }}px; font-weight: 700;">Le reste de la gamme</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: {{ taille }}px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">
+  <p style="margin: 0 0 8px 0;">Ce produit fait partie de nos <a href="{{ coll.url }}" style="color:#B4532A;">{{ ancre }}</a>{% if coll.products_count > 1 %}, {{ coll.products_count }} références au catalogue{% endif %}.</p>
+  {%- if suivant and suivant.handle != product.handle -%}
+  <p style="margin: 0 0 8px 0;">{% if hors_silo %}À voir aussi{% else %}Dans la même collection{% endif %} : <a href="{{ suivant.url }}" style="color:#B4532A;">{{ suivant.title }}</a>, à {{ suivant.price | money_without_currency }} €.</p>
+  {%- endif -%}
+  <p style="margin: 0;">Le guide <a href="{{ guide_url }}" style="color:#B4532A;">{{ guide_titre }}</a> {{ guide_suite }}</p>
+</div></details>
+{%- endif -%}
