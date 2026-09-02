@@ -616,7 +616,7 @@ SPECS["a6"] = {
              ("Il n'y a pas de sisal ?",
               "Non, et c'est volontaire sur ce modèle : la griffade se fait sur la paroi en feutre. "
               "Si vous cherchez du sisal, tous nos autres arbres en portent, et le griffoir vertical "
-              "se pose à côté de celui-ci pour 44,90 €."),
+              "se pose à côté de celui-ci pour 59 €."),
              ("C'est pour un chaton ou pour un chat adulte ?",
               "Pour un chaton, un chat âgé, ou un adulte qui vit dans peu de mètres carrés. Un chat "
               "adulte en pleine forme qui cherche de la hauteur sera mieux sur un modèle de 170 ou "
@@ -661,7 +661,7 @@ SPECS["a6"] = {
         "Consequence sur la regle : la formule reste unique mot pour mot sur les 16\n"
         "fiches a sisal. A6 fait exception pour une raison factuelle, pas de style.\n"
         "La FAQ 1 assume l'absence de sisal au lieu de la masquer, et renvoie vers le\n"
-        "griffoir vertical a 44,90 €, qui se pose a cote."),
+        "griffoir vertical a 59 €, qui se pose a cote."),
 }
 
 # ------------------------------------------------------------------ A2, 170 cm
@@ -1232,7 +1232,7 @@ SPECS["g4"] = {
 }
 
 SPECS["g1"] = {
-    "titre": "Griffoir vertical 42 cm, base stable", "court": "Griffoir vertical", "prix": "44,90 €",
+    "titre": "Griffoir vertical 42 cm, base stable", "court": "Griffoir vertical", "prix": "59,00 €",
     "fil": "Griffoirs", "n_visuels": 8,
     "packshot": ("g1-packshot.jpg", "Griffoir vertical en sisal sur base ronde, vue d'ensemble sur fond neutre"),
     "grille": [
@@ -1318,7 +1318,7 @@ SPECS["g1"] = {
          ]},
     ],
     "canvas": canvas("Griffoir vertical · desktop 1440", "Griffoir vertical · mobile 390", 5600, 7000,
-        "GRIFFOIR VERTICAL 42 CM, BASE STABLE · 44,90 €\n"
+        "GRIFFOIR VERTICAL 42 CM, BASE STABLE · 59 €\n"
         "Vague 2, les griffoirs.\n\n"
         "FICHE D'IDENTITE, qui sert de gate :\n"
         "  hauteur      42 cm\n"
@@ -1527,7 +1527,7 @@ SPECS["bs"] = {
          "specs": [("Le Massif", "144 à 180 cm, hauteur réglable*"),
                    ("Le griffoir", "42 cm, base ronde de 30 cm*"),
                    ("Griffade", "poteaux gainés de sisal sur les deux"),
-                   ("Séparément", "249 € et 44,90 €, soit 293,90 €"),
+                   ("Séparément", "249 € et 59 €, soit 308 €"),
                    ("Montage", "par vos soins, visserie fournie")],
          "image": "bs-griffe-massif.jpg",
          "alt": "Chat qui griffe le poteau en sisal de l'arbre Le Massif"},
@@ -1546,9 +1546,9 @@ SPECS["bs"] = {
          "titre": "Trois questions sur ce pack",
          "questions": [
              ("Combien je gagne à prendre le pack ?",
-              "Le Massif est à 249 € et le griffoir vertical à 44,90 €, soit 293,90 € "
-              "séparément. Ce pack est à 279 €, donc 14,90 € de moins, soit le prix d'un "
-              "poteau de rechange. Les deux fiches restent disponibles à l'unité."),
+              "Le Massif est à 249 € et le griffoir vertical à 59 €, soit 308 € "
+              "séparément. Ce pack est à 279 €, donc 29 € de moins. Les deux fiches "
+              "restent disponibles à l'unité."),
              ("Je peux prendre l'arbre seul ?",
               "Oui, et le griffoir aussi. Les deux fiches existent séparément sur la boutique. Le "
               "pack n'a d'intérêt que si vous vouliez déjà les deux."),
@@ -1559,10 +1559,10 @@ SPECS["bs"] = {
         "BUNDLE SALON, LE MASSIF + GRIFFOIR VERTICAL · 299 €\n"
         "Vague 3, les bundles.\n\n"
         "FICHE D'IDENTITE, qui sert de gate :\n"
-        "  contenu      Le Massif (249 €) + griffoir vertical 42 cm (44,90 €)\n"
+        "  contenu      Le Massif (249 €) + griffoir vertical 42 cm (59 €)\n"
         "  griffade     poteaux gaines de sisal sur les deux\n"
-        "  separement   293,90 €\n"
-        "  en pack      279 €, soit 14,90 € de moins\n\n"
+        "  separement   308,00 €\n"
+        "  en pack      279 €, soit 29 € de moins\n\n"
         "Aucune phrase de la maquette ne depasse ce tableau.",
         "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
         "Eligibles :\n"
@@ -1573,9 +1573,9 @@ SPECS["bs"] = {
         "ECART DE PRIX, TROUVE PUIS CORRIGE LE 02/09\n\n"
         "Le pack coutait PLUS CHER que la somme de ses deux produits :\n"
         "  Le Massif             249,00 €\n"
-        "  Griffoir vertical      44,90 €\n"
+        "  Griffoir vertical       59,00 €\n"
         "  ------------------------------\n"
-        "  Separement            293,90 €\n"
+        "  Separement            308,00 €\n"
         "  En pack, avant        299,00 €   soit +5,10 €\n"
         "  En pack, apres        279,00 €   soit -14,90 €\n\n"
         "Un client qui verifie l'aurait trouve, et un pack plus cher que ses composants\n"
