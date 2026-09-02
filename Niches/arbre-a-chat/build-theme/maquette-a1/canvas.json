@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Arbre 184 cm · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Arbre 184 cm · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "ARBRE A CHAT 184 CM, 7 POTEAUX SISAL, 2 CONDOS, HAMAC · 169 €\nVague 1 des arbres. Cadre de copy par produit.\n\nFICHE D'IDENTITE, qui sert de gate :\n  reference    AliExpress 1005009660693142, fiche fabricant PAWZ Road, jumeau Amazon\n  cotes        184 cm de haut, 53 x 43 cm au sol, 10 kg monte. ANNONCEES.\n  poteaux      sept, gaines de sisal 100 % naturel, plus un griffoir au pied\n  couchages    deux niches fermees, deux perchoirs, un hamac\n  structure    panneau de particules, revetement peluche. PAS du bois massif.\n  entretien    nettoyage localise, les housses ne se retirent pas\n  cout / prix  55,39 € / 169 € = x3,05, soit +54 % du plafond Amazon FR\n  preuve       +4 000 ventes, 4,9 sur 5 cote fournisseur\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  8  les cotes au centimetre : c'est LA fiche qui peut le dire. Trois cotes\n     publiees, la hauteur, l'emprise au sol et le poids. La bande 3 est batie\n     dessus, et repond au verbatim « chaton de 7 mois deja trop gros ».\n  5  le canape griffe : sept poteaux sisal plus un griffoir au pied\n  4  « rien ne garantit qu'il s'y installe » : hauteur, sisal, poste d'observation\n  1  partiellement : les 10 kg annonces repondent a « il se renverse ».\n     MAIS la structure est en panneau de particules : interdiction d'ecrire\n     « la vis tient dans le bois », qui est l'argument du Massif, pas celui-ci.\n\nEcartes, faute de donnee :\n  7  le montage en X minutes : non constate\n  2 et 9  les pieces d'usure : compatibilite du poteau de rechange non constatee\n 10  l'absence d'odeur : non constate\n\nEmotion porteuse : le foyer a deux chats. Pas la place, la hierarchie.\nDeux chats se disputent le point haut. La fiche vend deux points hauts."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

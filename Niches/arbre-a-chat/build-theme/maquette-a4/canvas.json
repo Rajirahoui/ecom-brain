@@ -1,0 +1,46 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Arbre compact · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Arbre compact · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "ARBRE A CHAT COMPACT, 2 CONFIGURATIONS · 129 €\nVague 1 des arbres. Gris, entree de gamme haute.\n\nFICHE D'IDENTITE, qui sert de gate :\n  reference    AliExpress 1005006864981420\n  hauteur      71,8 cm\n  base         38 x 27 cm\n  niche        34 x 27 x 30 cm\n  plateau      37 x 30 cm\n  poteaux      27,5 et 34 cm, gaines de sisal\n  matieres     peluche grise, sisal beige\n  montage      deux configurations, par vos soins\n  cout / prix  40,19 € / 129 € = x3,21, soit +126 % du plafond Amazon FR\n  preuve       +500 ventes, 4,8 sur 5 cote fournisseur\n\nTOUTES les cotes sont publiees, c'est la seule fiche du catalogue dans ce cas."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  8  LES COTES AU CENTIMETRE. C'est le differenciateur de cette fiche et le\n     seul endroit du catalogue ou le probleme 8 se resout completement.\n     Verbatims : « chaton de 7 mois deja trop gros », « les cases pas adaptees\n     aux gros chats », « il ne pourra pas s'allonger dans le panier ».\n     La bande 1 EST la reponse, cote par cote. La FAQ 1 aussi.\n  5  le canape griffe : deux poteaux gaines de sisal\n  4  « rien ne garantit qu'il s'y installe » : niche, perchoir, reprise 30 jours\n\nEcartes, faute de donnee :\n  1  la non-bascule : aucun poids publie\n  7  le montage en X minutes : non constate\n  2 et 9  les pieces d'usure : non constate sur cette reference\n 10  l'absence d'odeur : non constate\n\nARBITRAGE ASSUME, FAQ 2 : la fiche dit qu'a 71,8 cm ce n'est PAS un poste\nd'observation, et renvoie vers les 170 et 184 cm. On perd la vente ici, on la\ngarde dans le catalogue, et on evite un retour. Interdit du BRIEF : promettre\nde la hauteur a un produit qui n'en a pas."
+  },
+  {
+   "id": "note-ecarts",
+   "x": 0,
+   "y": 5760,
+   "w": 700,
+   "text": "ECART A INSTRUIRE\n\nLe sourcing du 30/08 note A5 comme « doublon de gamme avec A4 ». Les deux\nmaquettes ont ete ecrites separement pour verifier : A4 tient par les cotes\npubliees et le petit espace, A5 par la double niche et le duo de chats.\nLes angles ne se recouvrent pas, mais les produits se ressemblent en rayon.\nA trancher au moment de choisir lesquels partent au lancement."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

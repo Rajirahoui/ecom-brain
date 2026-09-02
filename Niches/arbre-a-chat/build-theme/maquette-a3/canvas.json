@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Sol au plafond · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Sol au plafond · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "ARBRE A CHAT DU SOL AU PLAFOND, 5 NIVEAUX · 149 €\nVague 1 des arbres. Modele cactus, vert.\n\nFICHE D'IDENTITE, qui sert de gate :\n  reference    AliExpress 1005010173549875\n  hauteur      REGLABLE, en appui entre le sol et le plafond. Aucune cote publiee.\n  niveaux      cinq, plus un hamac suspendu en haut\n  tronc        gaine de corde de sisal\n  fixation     par pression, embout reglable. AUCUN percage.\n  montage      par vos soins, visserie fournie\n  cout / prix  49,69 € / 149 € = x3,00, soit +149 % du plafond Amazon FR\n  preuve       +900 ventes, 4,9 sur 5 cote fournisseur\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  6  « pas de trous dans les murs, pas de sueur froide pour les locataires ».\n     C'est LE produit du catalogue qui porte cet argument le plus fort : il ne\n     tient par aucune vis. La bande 3 est batie dessus.\n  5  le canape griffe : le tronc est gaine de sisal sur toute la hauteur\n  4  « rien ne garantit qu'il s'y installe » : hauteur, sisal, poste d'observation\n\nEcartes, faute de donnee, et c'est le point dur :\n  8  les cotes : le fabricant ne publie NI l'empreinte au sol, NI la plage de\n     hauteur reglable, NI la charge du hamac. La FAQ transforme le manque en\n     invitation a nous ecrire plutot qu'en aveu.\n  1  la non-bascule : un arbre en appui ne se renverse pas de la meme facon,\n     mais rien n'est mesure. On n'ecrit rien.\n  7  le montage en X minutes : non constate\n  2 et 9  les pieces d'usure : non constate sur cette reference\n\nEmotion porteuse : echelle 2 et 3 melees, le petit appartement.\nLe maitre veut de la hauteur pour son chat sans sacrifier son metre carre\nni sa caution. L'angle est la colonne d'air que personne n'utilise."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

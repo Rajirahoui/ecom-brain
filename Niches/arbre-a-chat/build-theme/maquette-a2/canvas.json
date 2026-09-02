@@ -1,30 +1,46 @@
 {
  "artboards": [
-  {"file": "Main.dc.html", "x": 0, "y": 0, "w": 1440, "h": 5400, "title": "Arbre 170 cm · desktop 1440"},
-  {"file": "MobileFiche.dc.html", "x": 1600, "y": 0, "w": 390, "h": 7000, "title": "Arbre 170 cm · mobile 390"}
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Arbre 170 cm · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Arbre 170 cm · mobile 390"
+  }
  ],
  "annotations": [
   {
    "id": "note-identite",
    "x": 0,
-   "y": -420,
+   "y": -460,
    "w": 700,
-   "text": "ARBRE A CHAT 170 CM MULTI-NIVEAUX · 199 €\nVague 1 des arbres, premiere du lot. Cadre de copy par produit, comme la m2.\n\nFICHE D'IDENTITE, tiree du sourcing et des metachamps, qui sert de gate :\n  reference    AliExpress 1005008998367322\n  hauteur      170 cm ANNONCES par le fabricant. Seule cote publiee.\n  poteaux      habilles de sisal naturel\n  couchages    niche fermee, panier rond suspendu, hamac en toile, perchoirs etages\n  base         large, l'arbre est autoportant\n  entretien    tapis lavable ANNONCE\n  montage      par vos soins, visserie fournie\n  cout / prix  65,39 € / 199 € = x3,04, soit +184 % du plafond Amazon FR\n  preuve       +1 000 ventes, 4,9 sur 5 cote fournisseur\n  offerts      guide « Les 7 premiers jours » et jouet a macher\n\nAucune phrase de la maquette ne depasse ce tableau."
+   "text": "ARBRE A CHAT 170 CM MULTI-NIVEAUX · 199 €\nVague 1 des arbres, premiere du lot. Cadre de copy par produit, comme la m2.\n\nFICHE D'IDENTITE, qui sert de gate :\n  reference    AliExpress 1005008998367322\n  hauteur      170 cm ANNONCES par le fabricant. Seule cote publiee.\n  poteaux      habilles de sisal naturel\n  couchages    niche fermee, panier rond suspendu, hamac en toile, perchoirs etages\n  base         large, l'arbre est autoportant\n  entretien    tapis lavable ANNONCE\n  montage      par vos soins, visserie fournie\n  cout / prix  65,39 € / 199 € = x3,04, soit +184 % du plafond Amazon FR\n  preuve       +1 000 ventes, 4,9 sur 5 cote fournisseur\n\nAucune phrase de la maquette ne depasse ce tableau."
   },
   {
    "id": "note-problemes",
    "x": 760,
-   "y": -420,
+   "y": -460,
    "w": 700,
-   "text": "PROBLEMES RETENUS, tires de la banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  5  le canape griffe : les poteaux sisal prennent les griffes\n  4  « rien ne garantit qu'il s'y installe » : hauteur, sisal, poste d'observation,\n     plus la reprise 30 jours qui assume l'incertitude au lieu de la nier\n  6  « aucun trou dans le mur » : l'arbre est autoportant, argument locataire\n\nECARTES, faute de donnee, et c'est le point dur de cette fiche :\n  8  les cotes au centimetre : le fabricant ne publie QUE la hauteur.\n     Pas de cote de plateforme, de niche ni de charge. Le bullet « dimensions\n     en clair » est donc interdit ici, alors qu'il porte la fiche du Massif.\n  7  le montage en X minutes : non constate\n  1  la non-bascule : demande du bois reel et un poids publie, on n'a ni l'un ni l'autre\n  2  et 9  les pieces d'usure : la compatibilite du poteau de rechange n'est\n     pas constatee sur cette reference. Le 14,90 € reste sur la fiche du Massif.\n 10  l'absence d'odeur : non constate\n\nEmotion porteuse : echelle 3, l'usage.\nLe chat vit toute sa vie dans le salon du maitre, le maitre veut qu'il y soit\nheureux. D'ou l'angle : ce n'est pas un meuble de plus, c'est un poste\nd'observation. La hauteur sert le chat, pas la vitrine."
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  5  le canape griffe : les poteaux sisal prennent les griffes\n  4  « rien ne garantit qu'il s'y installe » : hauteur, sisal, poste d'observation,\n     plus la reprise 30 jours qui assume l'incertitude au lieu de la nier\n  6  « aucun trou dans le mur » : l'arbre est autoportant, argument locataire\n\nECARTES, faute de donnee, et c'est le point dur de cette fiche :\n  8  les cotes au centimetre : le fabricant ne publie QUE la hauteur.\n     Le bullet « dimensions en clair » est donc interdit ici, alors qu'il porte\n     la fiche du Massif et celle de l'arbre compact.\n  7  le montage en X minutes : non constate\n  1  la non-bascule : demande du bois reel et un poids publie, on n'a ni l'un ni l'autre\n  2 et 9  les pieces d'usure : compatibilite non constatee sur cette reference\n 10  l'absence d'odeur : non constate\n\nEmotion porteuse : echelle 3, l'usage. Le chat vit toute sa vie dans le salon du\nmaitre. L'angle : ce n'est pas un meuble de plus, c'est un poste d'observation."
   },
   {
    "id": "note-ecarts",
    "x": 0,
-   "y": 5560,
+   "y": 5760,
    "w": 700,
-   "text": "ECARTS A INSTRUIRE, remontes par cette maquette\n\n1. LE COMPARATIF DE FAMILLE NE TIENT PAS ICI.\n   ch-fiche-socle rend, pour la collection arbres, un H2 « Un arbre a chat meuble,\n   pas un objet d'animalerie ». C'est le positionnement du Massif, qui est en bois.\n   Cet arbre-ci est en panneau habille de peluche. La bande ment par heritage.\n   Cette maquette le remplace par « Pourquoi 170 cm », que le produit porte vraiment.\n   A trancher : bande parametrable par metachamp, ou variante par gamme.\n\n2. LES ASTERISQUES N'ONT PLUS DE LEGENDE depuis le 31/08.\n   Cette maquette en pose 9. Ils sont vrais mais muets. La legende doit revenir\n   avant le flux Merchant Center, sinon on affiche une reserve que personne ne lit.\n\n3. LE CARROUSEL COMPTE 10 VISUELS EN LIGNE, la maquette n'en embarque que 5.\n   Les 5 autres (base, panier, pieces a plat, synthese) existent dans\n   assets/chat-a2-170/. Rien a produire, seulement a charger au portage."
+   "text": "ECARTS A INSTRUIRE\n\n1. LE COMPARATIF DE FAMILLE NE TIENT PAS ICI.\n   ch-fiche-socle rend, pour la collection arbres, un H2 « Un arbre a chat meuble,\n   pas un objet d'animalerie ». C'est le positionnement du Massif, qui est en bois.\n   Cet arbre-ci est en panneau habille de peluche. La bande ment par heritage.\n   Cette maquette la remplace par « Pourquoi 170 cm ».\n\n2. LES ASTERISQUES N'ONT PLUS DE LEGENDE depuis le 31/08.\n\n3. LE CARROUSEL COMPTE 10 VISUELS EN LIGNE, la maquette n'en embarque que 5."
   }
  ],
- "launch": {"view": "canvas"}
+ "launch": {
+  "view": "canvas"
+ }
 }

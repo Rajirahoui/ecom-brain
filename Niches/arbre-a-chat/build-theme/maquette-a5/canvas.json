@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Double niche · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Double niche · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "ARBRE A CHAT MULTI-NIVEAUX, DOUBLE NICHE · 139 €\nVague 1 des arbres. Gris.\n\nFICHE D'IDENTITE, qui sert de gate :\n  reference    AliExpress 1005008824677113\n  couchages    DEUX niches fermees, un perchoir superieur a rebord\n  poteaux      gaines de sisal beige\n  jeu          une corde suspendue le long du tronc\n  matieres     peluche grise, sisal beige\n  cotes        AUCUNE publiee par le fabricant\n  cout / prix  45,19 € / 139 € = x3,08, soit +132 % du plafond Amazon FR\n  preuve       +500 ventes, 4,6 sur 5 cote fournisseur.\n               C'est la note la plus basse des six arbres. A surveiller aux\n               premiers retours, pas a afficher.\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  5  le canape griffe : poteaux gaines de sisal\n  4  « rien ne garantit qu'il s'y installe » : le rebord du perchoir est un vrai\n     mecanisme d'adoption, un chat se couche contre un bord, pas au milieu\n     d'une planche. La bande 3 est batie dessus.\n\nEcartes, faute de donnee :\n  8  les cotes : le fabricant n'en publie AUCUNE. La FAQ 2 assume et renvoie\n     vers l'arbre compact, qui les affiche toutes. On perd la vente ici, on la\n     garde dans le catalogue.\n  1  la non-bascule : aucun poids publie\n  7  le montage en X minutes : non constate\n  2 et 9  les pieces d'usure : non constate sur cette reference\n\nEmotion porteuse : le foyer a deux chats, cote hierarchie.\nAngle distinct de l'A1, qui vend deux chats PAR LA HAUTEUR. Celui-ci vend deux\nchats PAR LE NOMBRE DE RETRAITES. Deux niches fermees, pas deux perchoirs."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

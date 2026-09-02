@@ -1,0 +1,46 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Tour-nid · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Tour-nid · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "ARBRE A CHAT, NID FERME, ENTREE DE GAMME · 99 €\nVague 1 des arbres. Tour-nid en feutre camel. Marche d'entree du catalogue.\n\nFICHE D'IDENTITE, qui sert de gate :\n  reference    AliExpress 1005010285586174, variante camel\n  matiere      FEUTRE epais camel, tenons de bois clair\n  griffade     la paroi en feutre. IL N'Y A PAS DE SISAL SUR CE PRODUIT.\n  couchages    un nid ferme a ouverture ronde, un module bas a ouverture carree\n  assemblage   modules empiles sur tenons\n  cotes        AUCUNE publiee par le fabricant\n  cout / prix  31,99 € / 99 € = x3,09, soit +147 % du plafond Amazon FR\n  preuve       +1 000 ventes, 4,9 sur 5 cote fournisseur\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles, le produit porte le mecanisme :\n  3  « ma mere n'en veut pas dans le salon », « couleur moche ». Le feutre camel\n     et les tenons de bois apparents portent vraiment cet argument, la ou les\n     cinq autres arbres sont en peluche sur panneau. La bande 2 est batie dessus.\n  5  le canape griffe, MAIS reformule : c'est le FEUTRE qui encaisse, pas le sisal.\n  4  « rien ne garantit qu'il s'y installe » : le nid ferme est le mecanisme\n     d'adoption le plus fiable chez un chaton.\n\nEcartes, faute de donnee :\n  8  les cotes : aucune publiee\n  1  la non-bascule : aucun poids publie\n  7  le montage en X minutes : non constate\n  2 et 9  les pieces d'usure : non constate\n\nEmotion porteuse : le premier achat. Le maitre vient d'adopter, il ne sait pas\nencore ce que son chat aimera, il ne veut pas se tromper de 200 €."
+  },
+  {
+   "id": "note-ecarts",
+   "x": 0,
+   "y": 5760,
+   "w": 700,
+   "text": "CORRECTION APPORTEE LE 02/09\n\nLe bullet canape avait ete pose ici le 01/09 dans sa formule unique :\n« le sisal encaisse a sa place ». CE PRODUIT N'A PAS DE SISAL. Sa surface de\ngriffade est en feutre. La formule est donc reecrite sur cette seule fiche,\n« le feutre encaisse a sa place », et le metachamp a ete corrige en base.\n\nConsequence sur la regle : la formule reste unique mot pour mot sur les 16\nfiches a sisal. A6 fait exception pour une raison factuelle, pas de style.\nLa FAQ 1 assume l'absence de sisal au lieu de la masquer, et renvoie vers le\ngriffoir vertical a 44,90 €, qui se pose a cote."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}
