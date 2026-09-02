@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Parcours 3 éléments · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Parcours 3 éléments · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "PARCOURS MURAL BOIS, 3 ELEMENTS · 119 €\nVague 2, les muraux.\n\nFICHE D'IDENTITE, qui sert de gate :\n  composition  un pont suspendu, une echelle, une maison fermee, un lit mural\n  matiere      bois clair, equerres apparentes\n  fixation     a visser au mur\n  colis        un seul, visserie comprise\n  origine      Pologne, donc Union europeenne\n  cotes        AUCUNE publiee\n  offert       le guide seul\n\nIL N'Y A PAS DE SISAL SUR CE PRODUIT. C'est ce qui le distingue du parcours\nen pin massif a 149 €, et c'est pour ca qu'il est hors du perimetre du bullet\ncanape."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  4  « rien ne garantit qu'il s'y installe ». Le mecanisme est le TRAJET :\n     un chat monte du point bas vers le point haut. La bande 3 en fait une\n     methode de pose plutot qu'une promesse.\n  6  inverse : ici il FAUT percer. L'objection devient la bande 3 et la FAQ 1,\n     comme sur la m2.\n\nEcartes :\n  5  le canape griffe : pas de sisal, pas de surface de griffade. Hors perimetre.\n  8  les cotes : aucune publiee\n  7  le montage : non constate, la FAQ 3 le dit au lieu de l'inventer\n\nARBITRAGE ASSUME, FAQ 2 : la fiche envoie vers le parcours en pin massif a\n149 € si la griffade compte. On monte le panier moyen au lieu de vendre le\nmauvais produit."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

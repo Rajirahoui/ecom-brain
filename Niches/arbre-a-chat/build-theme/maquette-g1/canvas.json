@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Griffoir vertical · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7000,
+   "title": "Griffoir vertical · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "GRIFFOIR VERTICAL 42 CM, BASE STABLE · 44,90 €\nVague 2, les griffoirs.\n\nFICHE D'IDENTITE, qui sert de gate :\n  hauteur      42 cm\n  base         ronde, 30 cm de diametre, enroulee de sisal elle aussi\n  matiere      corde de sisal naturel enroulee sur le poteau et la base\n  jouets       trois suspendus : un pompon, deux poissons en feutrine\n  finition     lisere bleu marine sur la base\n  offert       le guide seul\n\nLes deux cotes sont publiees. Aucune autre donnee ne l'est."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  1  « il se renverse ». C'est LA fiche ou l'argument tient sans bois massif :\n     la base fait 30 cm pour 42 cm de haut, soit presque les trois quarts.\n     La bande 3 explique le geste reel du chat, une traction, pas un frottement.\n  5  le canape griffe : c'est la fonction unique du produit\n  4  la zone : la bande 1 dit ou le poser, et surtout ou NE PAS le poser.\n     C'est l'erreur qui fait croire que les griffoirs ne marchent pas.\n  8  les cotes : deux publiees, hauteur et base. La bande 2 les affiche.\n\nEcartes :\n  2 et 9  les pieces d'usure : le poteau NE se remplace PAS sur ce modele.\n     La FAQ 2 le dit franchement et precise que le rechange a 14,90 € est\n     prevu pour les arbres, pas pour lui. Ne jamais laisser croire l'inverse.\n  7  le montage : sans objet, rien a monter\n\nARBITRAGE ASSUME, FAQ 1 : la fiche reconnait que 42 cm est court pour un chat\nqui s'etire au maximum, et renvoie vers les arbres. On perd la vente ici, on\nla garde au catalogue, on evite un retour."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

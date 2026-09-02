@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5400,
+   "title": "Griffoir souris · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6800,
+   "title": "Griffoir souris · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "GRIFFOIR MURAL SISAL, FORME SOURIS · 34,90 €\nVague 2, les griffoirs. Le produit le moins cher du catalogue apres les\naccessoires.\n\nFICHE D'IDENTITE, qui sert de gate :\n  matiere      CORDE de sisal tressee en spirale, pas du sisal tisse a plat\n  forme        souris\n  pose         SUSPENDUE par une boucle de corde, ou a plat au sol\n  fixation     un crochet suffit, AUCUN percage obligatoire\n  collection   se combine avec la feuille a 44,90 €, lot a 71,90 €\n  cotes        AUCUNE publiee\n  offert       le guide seul\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  6  « pas de trous dans les murs ». C'EST LE SEUL GRIFFOIR MURAL QUI NE SE\n     VISSE PAS. La boucle est le differenciateur de cette fiche, la bande 1 et\n     la FAQ 1 sont baties dessus. Les autres griffoirs muraux perdent cet\n     argument, celui-ci le gagne.\n  5  le canape et le papier peint griffes\n  3  le salon : une composition murale, pas un accessoire\n  4  la zone : deplaçable, donc l'essai ne coute rien\n\nEcartes :\n  8  les cotes : aucune publiee\n  2 et 9  les pieces d'usure : sans objet, l'objet EST la piece d'usure\n\nARBITRAGE, FAQ 2 : la fiche explique la difference avec la feuille au lieu de\nla masquer, et laisse le client choisir. Deux produits proches se cannibalisent\nmoins quand chacun dit ce qu'il est."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

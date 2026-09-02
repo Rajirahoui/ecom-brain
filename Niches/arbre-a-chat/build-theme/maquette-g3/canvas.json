@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5400,
+   "title": "Griffoir feuille · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 6800,
+   "title": "Griffoir feuille · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "GRIFFOIR MURAL SISAL, FORME FEUILLE · 44,90 €\nVague 2, les griffoirs.\n\nFICHE D'IDENTITE, qui sert de gate :\n  matiere      sisal naturel TISSE, nervures brodees\n  forme        feuille\n  pose         au mur, ou a plat au sol\n  fixation     visserie fournie\n  collection   se combine avec la souris a 34,90 €, lot des deux a 71,90 €\n  cotes        AUCUNE publiee\n  offert       le guide seul\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  5  le canape et le papier peint griffes. C'est le produit dont c'est la\n     SEULE fonction, donc l'argument porte a plein.\n  3  « ma mere n'en veut pas dans le salon ». Une forme decoupee en sisal sur\n     un mur creme se lit comme une decoration. La bande 3 est batie dessus.\n  4  « rien ne garantit qu'il s'en serve » : le mecanisme est la ZONE. Un chat\n     griffe toujours au meme endroit, donc la zone est deja designee. La FAQ 3\n     le dit franchement au lieu de promettre.\n\nEcartes :\n  8  les cotes : aucune publiee\n  1  la non-bascule : sans objet au mur\n  2 et 9  les pieces d'usure : sans objet, l'objet EST la piece d'usure\n\nObjection principale inversee : il faut percer. FAQ 2."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

@@ -780,3 +780,673 @@ SPECS["a2"] = {
         "2. LES ASTERISQUES N'ONT PLUS DE LEGENDE depuis le 31/08.\n\n"
         "3. LE CARROUSEL COMPTE 10 VISUELS EN LIGNE, la maquette n'en embarque que 5."),
 }
+
+# =================================================================== VAGUE 2
+# Les muraux et les griffoirs. Deux differences de fond avec les arbres :
+# ces produits se VISSENT, donc l'objection principale devient le percage ;
+# et ils n'emportent pas le jouet, seulement le guide.
+
+CARTON_MUR = [
+    ("Guide « Les 7 premiers jours »", "Pour qu'il s'en serve, pas qu'il l'ignore", "OFFERT"),
+    ("Visserie et chevilles", "Rien à acheter en plus pour le poser", "INCLUS"),
+]
+
+GARANTIE_MUR = (
+    "Il ne s'en sert pas ? Repris sous 30 jours*",
+    "Un mur, ça se décide. Si votre chat préfère rester au sol, on organise le retour et "
+    "on rembourse, le transport est pour nous. Les trous se rebouchent, la déception non.*",
+)
+
+GARANTIE_GRIFFOIR = (
+    "Il l'ignore ? Repris sous 30 jours, port compris*",
+    "Un chat choisit sa zone de griffade, personne ne la choisit pour lui. Trente jours "
+    "pour qu'il valide celle-ci. Sinon on organise le retour et on rembourse.*",
+)
+
+FAQ_PERCER = ("Il faut vraiment percer ?",
+              "Oui. C'est le prix de la hauteur sans emprise au sol. La visserie et les chevilles "
+              "sont dans le colis, et le guide explique comment repérer avant de percer. Si vous "
+              "ne pouvez pas percer, regardez plutôt nos arbres autoportants.")
+
+SPECS["m3"] = {
+    "titre": "Hamac mural", "court": "Hamac mural", "prix": "49,90 €",
+    "fil": "Arbres muraux", "n_visuels": 8,
+    "packshot": ("m3-packshot.jpg", "Hamac mural en toile de coton et pin, vue de trois quarts sur fond neutre"),
+    "grille": [
+        ("m3-ou-le-poser.jpg", "Le hamac mural posé près de la fenêtre ou au-dessus du canapé"),
+        ("m3-chat.jpg", "Chat couché de tout son long dans le hamac mural près de la fenêtre"),
+        ("m3-coton.jpg", "Toile de coton matelassée piquée en carrés, détail de matière"),
+        ("m3-fixation.jpg", "Traverse en pin du hamac mural vissée au mur, détail de fixation"),
+        ("m3-cotes.jpg", "Cotes du hamac mural : 53 × 37 cm de surface de couchage"),
+    ],
+    "bullets": [
+        ("Un hamac à hauteur de fenêtre", ""),
+        ("Rien au sol", " : il se fixe au mur"),
+        ("Il se pose sur un mur déjà équipé", ""),
+    ],
+    "bullets_mob": [
+        ("Un hamac à hauteur de fenêtre", ""),
+        ("Rien au sol", " : il se fixe au mur"),
+        ("Il se pose sur un mur déjà équipé", ""),
+    ],
+    "source_prix": "",
+    "carton": CARTON_MUR, "garantie": GARANTIE_MUR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Où le poser",
+         "titre": "La fenêtre. Un chat qui a le choix dort toujours devant la fenêtre.",
+         "chapo": "Ce n'est pas une préférence de décoration, c'est une préférence de chat : de la "
+                  "lumière, de la hauteur, et le trottoir à surveiller. Posez-le là d'abord.",
+         "colonnes": [
+             ("Devant la fenêtre", "Le premier choix. Chaleur, lumière et spectacle toute la journée."),
+             ("Au-dessus du canapé", "Il vous surveille de haut, et le canapé reste à vous."),
+             ("Dans un angle", "Deux murs porteurs, un couchage qui ne gêne aucun passage."),
+             ("En bout de parcours", "Sur un mur déjà équipé, il devient la dernière étape du trajet."),
+         ],
+         "image": "m3-ou-le-poser.jpg",
+         "alt": "Le hamac mural posé près de la fenêtre ou au-dessus du canapé"},
+        {"type": "texte_image", "kicker": "Les matières",
+         "titre": "De la toile de coton matelassée, une traverse en pin massif",
+         "chapo": "La toile est écrue, matelassée et piquée en carrés, ce qui l'empêche de se creuser "
+                  "en sac. La traverse et les tourillons qui la tiennent sont en pin massif, à visser "
+                  "au mur. Un pompon de feutrine pend au cordon.",
+         "specs": [("Surface de couchage", "53 × 37 cm*"), ("Toile", "coton écru matelassé"),
+                   ("Traverse et tourillons", "pin massif"), ("Fixation", "à visser au mur"),
+                   ("Détail", "un pompon de feutrine au cordon")],
+         "image": "m3-coton.jpg",
+         "alt": "Toile de coton matelassée piquée en carrés, détail de matière"},
+        {"type": "image_texte", "kicker": "La fixation",
+         "titre": "Deux tourillons de pin, une traverse, et le sol reste libre",
+         "paras": [
+             "Le hamac ne pose rien par terre. Toute la charge passe par la traverse vissée au mur, "
+             "ce qui libère le mètre carré qu'un couchage au sol vous aurait pris.",
+             "C'est aussi ce qui le rend invisible quand le chat n'est pas dedans : une pièce de "
+             "bois contre le mur, pas un panier au milieu du passage.",
+         ],
+         "note": "La charge supportée n'est pas publiée par le fabricant, et nous ne l'avons pas "
+                 "mesurée. Nous ne l'annoncerons pas tant qu'elle ne sera pas constatée.*",
+         "image": "m3-fixation.jpg",
+         "alt": "Traverse en pin du hamac mural vissée au mur, détail de fixation"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce hamac mural",
+         "questions": [
+             ("Quel poids de chat supporte-t-il ?",
+              "Le fabricant ne publie pas cette valeur, et nous ne l'avons pas encore mesurée.* "
+              "Nous ne l'annoncerons pas avant de l'avoir constatée : un chiffre de portance inventé "
+              "n'a aucun sens sur un objet qui porte un animal."),
+             FAQ_PERCER,
+             ("Il va vraiment dedans ?",
+              "S'il dort déjà en hauteur ou devant la fenêtre, la probabilité est bonne. Sinon, le "
+              "guide « Les 7 premiers jours » explique comment l'y amener, et la reprise à trente "
+              "jours couvre le cas où il refuse.*"),
+         ]},
+    ],
+    "canvas": canvas("Hamac mural · desktop 1440", "Hamac mural · mobile 390", 5600, 7200,
+        "HAMAC MURAL · 49,90 €\n"
+        "Vague 2, les muraux.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  toile        coton ecru matelasse, pique en carres\n"
+        "  ossature     traverse et tourillons en PIN MASSIF, a visser au mur\n"
+        "  couchage     53 x 37 cm. Seule cote publiee.\n"
+        "  detail       un pompon de feutrine suspendu au cordon\n"
+        "  charge       NON PUBLIEE par le fabricant, non mesuree par nous\n"
+        "  offert       le guide seul, pas de jouet\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  4  « rien ne garantit qu'il s'y installe ». Le hamac a un avantage rare :\n"
+        "     la fenetre est un choix que le chat fait DEJA. La bande 1 part de la.\n"
+        "  3  le salon : replie, c'est une piece de bois contre un mur, pas un panier\n"
+        "     au milieu du passage.\n\n"
+        "Ecartes :\n"
+        "  5  le canape griffe : CE PRODUIT NE GRIFFE RIEN. Pas de sisal, pas de surface\n"
+        "     de griffade. Il est hors du perimetre du bullet canape, et c'est pour ca\n"
+        "     qu'il n'y figure pas.\n"
+        "  1  la non-bascule : sans objet au mur\n"
+        "  8  les cotes : seule la surface de couchage est publiee. La charge ne l'est\n"
+        "     pas, et la FAQ 1 refuse de l'inventer. C'est le point le plus sensible de\n"
+        "     cette fiche : un chiffre de portance faux sur un objet qui porte un animal\n"
+        "     serait une faute, pas une approximation.\n\n"
+        "Objection principale inversee : il faut percer. D'ou la FAQ 2."),
+}
+
+SPECS["m1"] = {
+    "titre": "Parcours mural bois, 3 éléments", "court": "Parcours 3 él.", "prix": "119,00 €",
+    "fil": "Arbres muraux", "n_visuels": 6,
+    "packshot": ("m1-packshot.jpg", "Parcours mural bois 3 éléments : maisonnette, pont suspendu, échelle et lit rond"),
+    "grille": [
+        ("m1-mur-habite.jpg", "Le parcours mural posé sur un pan de mur, le chat qui traverse le pont"),
+        ("m1-pont.jpg", "Chat qui traverse le pont suspendu en lattes de bois du parcours mural"),
+        ("m1-maison.jpg", "Chat installé dans la maisonnette fermée en bois clair fixée au mur"),
+        ("m1-lit.jpg", "Chat couché dans le lit mural rond du parcours"),
+        ("m1-fixation.jpg", "Équerre en bois clair vissée au mur, détail de fixation du parcours"),
+    ],
+    "bullets": [
+        ("Un pont, une échelle, un lit mural", ""),
+        ("Il monte, votre sol ne bouge pas", ""),
+        ("Sa cachette en hauteur, fermée", ""),
+        ("Un seul colis, visserie comprise", ""),
+    ],
+    "bullets_mob": [
+        ("Un pont, une échelle, un lit mural", ""),
+        ("Il monte, votre sol ne bouge pas", ""),
+        ("Sa cachette en hauteur, fermée", ""),
+        ("Un seul colis, visserie comprise", ""),
+    ],
+    "source_prix": "",
+    "carton": CARTON_MUR, "garantie": GARANTIE_MUR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Un trajet, pas des étagères",
+         "titre": "Un chat qui tourne en rond dans un appartement ne manque pas de place. Il manque de trajet.",
+         "chapo": "Trois étagères vissées au hasard ne font pas un parcours. Ces éléments sont "
+                  "pensés pour s'enchaîner : on monte, on traverse, on se cache, on dort.",
+         "colonnes": [
+             ("L'échelle", "L'entrée du parcours. C'est par là qu'il quitte le sol."),
+             ("Le pont", "Des lattes de bois suspendues. La partie qu'il traverse en marchant."),
+             ("La maison", "Fermée, au bout. L'endroit où il disparaît quand vous recevez."),
+             ("Le lit rond", "Le couchage mural. La fin du trajet, et la vue sur la pièce."),
+         ],
+         "image": "m1-mur-habite.jpg",
+         "alt": "Le parcours mural posé sur un pan de mur, le chat qui traverse le pont"},
+        {"type": "texte_image", "kicker": "Les matières",
+         "titre": "Du bois clair, des équerres qui se voient, et rien de plus",
+         "chapo": "Les éléments sont en bois clair et se fixent sur des équerres apparentes. Rien "
+                  "n'est caché, ce qui vous permet de vérifier ce qui tient quoi avant de laisser "
+                  "un chat de cinq kilos sauter dessus.",
+         "specs": [("Composition", "pont, échelle, maison fermée, lit rond"),
+                   ("Fixation", "équerres à visser au mur"),
+                   ("Colis", "un seul, visserie comprise"),
+                   ("Origine", "expédié depuis la Pologne, donc de l'Union européenne"),
+                   ("Montage", "par vos soins")],
+         "image": "m1-maison.jpg",
+         "alt": "Chat installé dans la maisonnette fermée en bois clair fixée au mur"},
+        {"type": "image_texte", "kicker": "Avant de percer",
+         "titre": "Dessinez le trajet au crayon avant de sortir la perceuse",
+         "paras": [
+             "L'ordre des éléments compte plus que leur nombre. Un chat monte par le point le plus "
+             "bas et progresse vers le plus haut : placez l'échelle près d'un meuble d'appui, et "
+             "faites finir le parcours par la maison ou le lit.",
+             "Marquez les positions au crayon, faites monter le chat sur un meuble pour vérifier "
+             "les écarts, et percez seulement après. Un trou mal placé se rebouche, mais un "
+             "parcours mal ordonné ne s'utilise pas.",
+         ],
+         "note": "Cet ensemble est expédié depuis la Pologne, donc depuis l'Union européenne. Aucun "
+                 "délai chiffré ne sera annoncé avant d'avoir été constaté sur une commande réelle.",
+         "image": "m1-fixation.jpg",
+         "alt": "Équerre en bois clair vissée au mur, détail de fixation du parcours"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce parcours mural",
+         "questions": [
+             FAQ_PERCER,
+             ("Quelle différence avec le parcours en pin massif ?",
+              "Celui-ci compte trois éléments et se pose sur un pan de mur. Le parcours en pin "
+              "massif en compte cinq, ajoute un poteau gainé de sisal, et coûte 149 €. Si la "
+              "griffade fait partie de vos raisons d'acheter, prenez celui-là."),
+             ("Il tient combien de temps à monter ?",
+              "Nous ne l'annoncerons pas avant de l'avoir constaté sur une commande réelle. Ce que "
+              "nous savons : tout arrive dans un seul colis, visserie comprise, et rien d'autre "
+              "n'est à acheter."),
+         ]},
+    ],
+    "canvas": canvas("Parcours 3 éléments · desktop 1440", "Parcours 3 éléments · mobile 390", 5600, 7200,
+        "PARCOURS MURAL BOIS, 3 ELEMENTS · 119 €\n"
+        "Vague 2, les muraux.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  composition  un pont suspendu, une echelle, une maison fermee, un lit mural\n"
+        "  matiere      bois clair, equerres apparentes\n"
+        "  fixation     a visser au mur\n"
+        "  colis        un seul, visserie comprise\n"
+        "  origine      Pologne, donc Union europeenne\n"
+        "  cotes        AUCUNE publiee\n"
+        "  offert       le guide seul\n\n"
+        "IL N'Y A PAS DE SISAL SUR CE PRODUIT. C'est ce qui le distingue du parcours\n"
+        "en pin massif a 149 €, et c'est pour ca qu'il est hors du perimetre du bullet\n"
+        "canape.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  4  « rien ne garantit qu'il s'y installe ». Le mecanisme est le TRAJET :\n"
+        "     un chat monte du point bas vers le point haut. La bande 3 en fait une\n"
+        "     methode de pose plutot qu'une promesse.\n"
+        "  6  inverse : ici il FAUT percer. L'objection devient la bande 3 et la FAQ 1,\n"
+        "     comme sur la m2.\n\n"
+        "Ecartes :\n"
+        "  5  le canape griffe : pas de sisal, pas de surface de griffade. Hors perimetre.\n"
+        "  8  les cotes : aucune publiee\n"
+        "  7  le montage : non constate, la FAQ 3 le dit au lieu de l'inventer\n\n"
+        "ARBITRAGE ASSUME, FAQ 2 : la fiche envoie vers le parcours en pin massif a\n"
+        "149 € si la griffade compte. On monte le panier moyen au lieu de vendre le\n"
+        "mauvais produit."),
+}
+
+# ------------------------------------------------------------- les griffoirs
+
+SPECS["g3"] = {
+    "titre": "Griffoir mural sisal, forme feuille", "court": "Griffoir feuille", "prix": "44,90 €",
+    "fil": "Griffoirs", "n_visuels": 6,
+    "packshot": ("g3-packshot.jpg", "Griffoir en sisal tissé, forme feuille, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("g3-ou-ca-se-pose.jpg", "Griffoir feuille fixé au mur ou posé à plat au sol"),
+        ("g3-chat.jpg", "Chat qui griffe le griffoir feuille fixé au mur du salon"),
+        ("g3-matiere.jpg", "Sisal tissé serré et nervures brodées du griffoir feuille, détail de matière"),
+    ],
+    "bullets": [
+        ("Fini le papier peint griffé", ""),
+        ("Posé là où il griffe debout", ""),
+        ("Une forme feuille, pas un accessoire", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Fini le papier peint griffé", ""),
+        ("Posé là où il griffe debout", ""),
+        ("Une forme feuille, pas un accessoire", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_MUR, "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Où ça se pose",
+         "titre": "Un chat ne griffe pas n'importe où. Il griffe toujours au même endroit.",
+         "chapo": "C'est une bonne nouvelle : la zone est déjà désignée, vous n'avez pas à la "
+                  "choisir. Regardez le mur ou le canapé, trouvez les traces, et posez le griffoir "
+                  "dessus.",
+         "colonnes": [
+             ("Sur SA zone", "Là où les marques sont déjà. Ailleurs, il l'ignorera."),
+             ("À sa hauteur", "Un chat griffe debout, bras tendus. Le griffoir monte avec lui."),
+             ("Au mur", "Il protège la cloison et le papier peint derrière."),
+             ("Ou à plat", "Posé au parquet, pour un chat qui griffe couché."),
+         ],
+         "image": "g3-ou-ca-se-pose.jpg",
+         "alt": "Griffoir feuille fixé au mur ou posé à plat au sol"},
+        {"type": "texte_image", "kicker": "La matière",
+         "titre": "Du sisal tissé serré, avec des nervures brodées",
+         "chapo": "Le sisal est une fibre végétale : elle accroche la griffe et elle s'effiloche, "
+                  "ce qui est exactement son travail. Tissé serré, il tient plus longtemps qu'une "
+                  "corde enroulée. Les nervures sont brodées, pas imprimées.",
+         "specs": [("Matière", "sisal naturel tissé"), ("Forme", "feuille, nervures brodées"),
+                   ("Pose", "au mur ou à plat au sol"),
+                   ("Fixation", "au mur, visserie fournie"),
+                   ("Collection", "se combine avec la souris")],
+         "image": "g3-matiere.jpg",
+         "alt": "Sisal tissé serré et nervures brodées du griffoir feuille, détail de matière"},
+        {"type": "image_texte", "kicker": "Un objet",
+         "titre": "Une feuille sur un mur. Personne ne devine que c'est pour le chat.",
+         "paras": [
+             "C'est le reproche qui revient partout : on refuse un accessoire d'animalerie dans un "
+             "salon qu'on montre. Une forme découpée en sisal sur un mur crème se lit comme une "
+             "décoration murale, et ça n'enlève rien à sa fonction.",
+             "Deux ou trois motifs posés ensemble font une composition. La souris à 34,90 € se "
+             "combine avec celle-ci, et le lot des deux existe à 71,90 €.",
+         ],
+         "image": "g3-chat.jpg",
+         "alt": "Chat qui griffe le griffoir feuille fixé au mur du salon"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce griffoir mural",
+         "questions": [
+             ("À quelle hauteur le poser ?",
+              "À la hauteur où votre chat s'étire debout, pattes tendues. Le plus simple est de le "
+              "regarder griffer une fois, de marquer le point haut au crayon, et de poser le "
+              "griffoir en partant de là."),
+             FAQ_PERCER,
+             ("Ça remplace vraiment le canapé ?",
+              "Ça remplace la zone que vous couvrez. Un chat qui griffe l'accoudoir gauche ne "
+              "changera pas parce qu'un griffoir est à l'autre bout de la pièce. Posez-le sur sa "
+              "zone, et la reprise à trente jours couvre le cas où il n'en veut pas.*"),
+         ]},
+    ],
+    "canvas": canvas("Griffoir feuille · desktop 1440", "Griffoir feuille · mobile 390", 5400, 6800,
+        "GRIFFOIR MURAL SISAL, FORME FEUILLE · 44,90 €\n"
+        "Vague 2, les griffoirs.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  matiere      sisal naturel TISSE, nervures brodees\n"
+        "  forme        feuille\n"
+        "  pose         au mur, ou a plat au sol\n"
+        "  fixation     visserie fournie\n"
+        "  collection   se combine avec la souris a 34,90 €, lot des deux a 71,90 €\n"
+        "  cotes        AUCUNE publiee\n"
+        "  offert       le guide seul\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  5  le canape et le papier peint griffes. C'est le produit dont c'est la\n"
+        "     SEULE fonction, donc l'argument porte a plein.\n"
+        "  3  « ma mere n'en veut pas dans le salon ». Une forme decoupee en sisal sur\n"
+        "     un mur creme se lit comme une decoration. La bande 3 est batie dessus.\n"
+        "  4  « rien ne garantit qu'il s'en serve » : le mecanisme est la ZONE. Un chat\n"
+        "     griffe toujours au meme endroit, donc la zone est deja designee. La FAQ 3\n"
+        "     le dit franchement au lieu de promettre.\n\n"
+        "Ecartes :\n"
+        "  8  les cotes : aucune publiee\n"
+        "  1  la non-bascule : sans objet au mur\n"
+        "  2 et 9  les pieces d'usure : sans objet, l'objet EST la piece d'usure\n\n"
+        "Objection principale inversee : il faut percer. FAQ 2."),
+}
+
+SPECS["g4"] = {
+    "titre": "Griffoir mural sisal, forme souris", "court": "Griffoir souris", "prix": "34,90 €",
+    "fil": "Griffoirs", "n_visuels": 7,
+    "packshot": ("g4-packshot.jpg", "Griffoir en corde de sisal, forme souris, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("g4-ou-ca-se-pose.jpg", "Griffoir souris suspendu par sa boucle ou posé à plat au sol"),
+        ("g4-chat.jpg", "Chat qui griffe le griffoir souris posé sur le parquet"),
+        ("g4-sisal.jpg", "Corde de sisal tressée en spirale, détail de matière du griffoir"),
+        ("g4-fixation.jpg", "La boucle de corde du griffoir souris passée sur un crochet mural"),
+    ],
+    "bullets": [
+        ("Fini le papier peint griffé", ""),
+        ("Posé là où il griffe debout", ""),
+        ("Il se compose avec les autres motifs", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Fini le papier peint griffé", ""),
+        ("Posé là où il griffe debout", ""),
+        ("Il se compose avec les autres motifs", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": CARTON_MUR, "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Une boucle, pas des vis",
+         "titre": "Celui-ci se pend à un crochet. C'est le seul du catalogue qui ne se visse pas.",
+         "chapo": "Une boucle de corde suffit : un crochet, un clou, une patère existante. C'est "
+                  "la version du griffoir mural qui ne demande aucune décision définitive.",
+         "colonnes": [
+             ("Suspendu", "Par sa boucle, sur n'importe quel crochet déjà en place."),
+             ("Ou à plat", "Posé au parquet au pied du canapé, pour griffer couché."),
+             ("Déplaçable", "Il ne lui plaît pas là ? Vous le décrochez et vous essayez ailleurs."),
+             ("Composable", "Avec la feuille, il fait une composition murale, pas un empilement."),
+         ],
+         "image": "g4-ou-ca-se-pose.jpg",
+         "alt": "Griffoir souris suspendu par sa boucle ou posé à plat au sol"},
+        {"type": "texte_image", "kicker": "La matière",
+         "titre": "De la corde de sisal, tressée en spirale",
+         "chapo": "Ici la corde n'est pas tissée à plat mais enroulée en spirale, ce qui donne du "
+                  "relief sous la griffe. Le sisal est une fibre végétale : elle accroche, elle "
+                  "s'effiloche, et c'est exactement son travail.",
+         "specs": [("Matière", "corde de sisal tressée"), ("Forme", "souris, spirale"),
+                   ("Pose", "suspendue par sa boucle, ou à plat"),
+                   ("Fixation", "un crochet, aucun perçage obligatoire"),
+                   ("Collection", "se combine avec la feuille")],
+         "image": "g4-sisal.jpg",
+         "alt": "Corde de sisal tressée en spirale, détail de matière du griffoir"},
+        {"type": "image_texte", "kicker": "La composition",
+         "titre": "Deux motifs valent mieux qu'un grand griffoir",
+         "paras": [
+             "Un chat ne griffe pas une zone, il griffe plusieurs points. Deux formes posées "
+             "ensemble couvrent mieux qu'une seule surface, et se lisent comme une composition "
+             "voulue plutôt que comme un accessoire agrandi.",
+             "La feuille est à 44,90 €, celle-ci à 34,90 €, et le lot des deux à 71,90 €.",
+         ],
+         "image": "g4-fixation.jpg",
+         "alt": "La boucle de corde du griffoir souris passée sur un crochet mural"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce griffoir souris",
+         "questions": [
+             ("Il faut percer ?",
+              "Non, pas forcément. Il se pend par une boucle de corde : un crochet existant, une "
+              "patère, un clou suffisent. C'est le seul griffoir du catalogue qui n'impose aucun "
+              "trou, et c'est ce qui le rend facile à déplacer."),
+             ("Quelle différence avec la feuille ?",
+              "La matière et la pose. La feuille est en sisal tissé à plat et se visse au mur, "
+              "celle-ci est en corde tressée en spirale et se suspend. Le relief n'est pas le même "
+              "sous la griffe, et certains chats ont une préférence nette."),
+             ("Il l'ignore, je fais quoi ?",
+              "Vous le décrochez et vous le déplacez : c'est justement l'avantage de la boucle. "
+              "Si après plusieurs essais il n'en veut pas, la reprise à trente jours s'applique, "
+              "port compris.*"),
+         ]},
+    ],
+    "canvas": canvas("Griffoir souris · desktop 1440", "Griffoir souris · mobile 390", 5400, 6800,
+        "GRIFFOIR MURAL SISAL, FORME SOURIS · 34,90 €\n"
+        "Vague 2, les griffoirs. Le produit le moins cher du catalogue apres les\n"
+        "accessoires.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  matiere      CORDE de sisal tressee en spirale, pas du sisal tisse a plat\n"
+        "  forme        souris\n"
+        "  pose         SUSPENDUE par une boucle de corde, ou a plat au sol\n"
+        "  fixation     un crochet suffit, AUCUN percage obligatoire\n"
+        "  collection   se combine avec la feuille a 44,90 €, lot a 71,90 €\n"
+        "  cotes        AUCUNE publiee\n"
+        "  offert       le guide seul\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  6  « pas de trous dans les murs ». C'EST LE SEUL GRIFFOIR MURAL QUI NE SE\n"
+        "     VISSE PAS. La boucle est le differenciateur de cette fiche, la bande 1 et\n"
+        "     la FAQ 1 sont baties dessus. Les autres griffoirs muraux perdent cet\n"
+        "     argument, celui-ci le gagne.\n"
+        "  5  le canape et le papier peint griffes\n"
+        "  3  le salon : une composition murale, pas un accessoire\n"
+        "  4  la zone : deplaçable, donc l'essai ne coute rien\n\n"
+        "Ecartes :\n"
+        "  8  les cotes : aucune publiee\n"
+        "  2 et 9  les pieces d'usure : sans objet, l'objet EST la piece d'usure\n\n"
+        "ARBITRAGE, FAQ 2 : la fiche explique la difference avec la feuille au lieu de\n"
+        "la masquer, et laisse le client choisir. Deux produits proches se cannibalisent\n"
+        "moins quand chacun dit ce qu'il est."),
+}
+
+SPECS["g1"] = {
+    "titre": "Griffoir vertical 42 cm, base stable", "court": "Griffoir vertical", "prix": "44,90 €",
+    "fil": "Griffoirs", "n_visuels": 8,
+    "packshot": ("g1-packshot.jpg", "Griffoir vertical en sisal sur base ronde, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("g1-ou-le-poser.jpg", "Le griffoir posé à côté du canapé ou dans un angle du salon"),
+        ("g1-chat.jpg", "Chat dressé qui griffe le poteau en sisal près du canapé"),
+        ("g1-base.jpg", "Base ronde de 30 cm du griffoir, sisal et liseré bleu marine"),
+        ("g1-sisal.jpg", "Corde de sisal naturel enroulée sur le poteau, détail de matière"),
+        ("g1-cotes.jpg", "Cotes du griffoir vertical : 42 cm de haut, base de 30 cm de diamètre"),
+    ],
+    "bullets": [
+        ("Posé là où il griffe déjà", ""),
+        ("Base large", " : il ne bascule pas"),
+        ("Fini les griffes sur le tissu", ""),
+        ("Il s'occupe seul", " : jouets suspendus"),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Posé là où il griffe déjà", ""),
+        ("Base large", " : il ne bascule pas"),
+        ("Fini les griffes sur le tissu", ""),
+        ("Il s'occupe seul", " : jouets suspendus"),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": [
+        ("Guide « Les 7 premiers jours »", "Pour qu'il s'en serve, pas qu'il l'ignore", "OFFERT"),
+        ("Trois jouets suspendus", "Un pompon et deux poissons en feutrine", "INCLUS"),
+    ],
+    "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Où le poser",
+         "titre": "À côté du canapé. Pas à l'autre bout de la pièce.",
+         "chapo": "C'est l'erreur qui fait dire que les griffoirs ne servent à rien. Un chat "
+                  "n'abandonne pas l'accoudoir pour un poteau situé à trois mètres : il faut poser "
+                  "l'alternative à touche-touche avec ce qu'il griffe déjà.",
+         "colonnes": [
+             ("Contre l'accoudoir", "La position qui marche. Il change de support sans changer de place."),
+             ("Dans son angle", "S'il griffe un coin de mur, le poteau prend l'angle."),
+             ("Sur son passage", "Beaucoup de chats griffent au réveil, près du couchage."),
+             ("Pas au fond", "Un griffoir qu'on range dans un coin ne sert à personne."),
+         ],
+         "image": "g1-ou-le-poser.jpg",
+         "alt": "Le griffoir posé à côté du canapé ou dans un angle du salon"},
+        {"type": "texte_image", "kicker": "Les cotes",
+         "titre": "42 cm de haut, base ronde de 30 cm. Les deux comptent.",
+         "chapo": "La hauteur décide s'il peut s'étirer dessus, la base décide s'il ose tirer "
+                  "dessus. Un poteau qui bascule à la première traction est abandonné le jour même, "
+                  "et c'est pour ça que la base fait presque les trois quarts de la hauteur.",
+         "specs": [("Hauteur", "42 cm*"), ("Base", "ronde, 30 cm de diamètre*"),
+                   ("Poteau et base", "corde de sisal naturel enroulée"),
+                   ("Jouets", "un pompon et deux poissons en feutrine"),
+                   ("Finition", "liseré bleu marine sur la base")],
+         "image": "g1-cotes.jpg",
+         "alt": "Cotes du griffoir vertical : 42 cm de haut, base de 30 cm de diamètre"},
+        {"type": "image_texte", "kicker": "La base",
+         "titre": "Large et plate, parce qu'un chat ne gratte pas, il tire",
+         "paras": [
+             "Le geste de griffade n'est pas un frottement, c'est une traction : le chat plante ses "
+             "griffes et tire vers le bas de tout son poids. Un pied étroit se soulève, l'objet "
+             "part en arrière, et l'expérience ne se répète pas.",
+             "Ici la base fait 30 cm pour 42 cm de haut, et elle est enroulée de sisal elle aussi : "
+             "elle sert de seconde surface pour les chats qui griffent à plat.",
+         ],
+         "note": "Les deux cotes ci-dessus sont celles publiées par le fabricant. Nous ne les avons "
+                 "pas encore mesurées nous-mêmes sur pièce.*",
+         "image": "g1-base.jpg",
+         "alt": "Base ronde de 30 cm du griffoir, sisal et liseré bleu marine"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ce griffoir vertical",
+         "questions": [
+             ("42 cm, ce n'est pas un peu court ?",
+              "Pour un chat adulte qui s'étire debout de tout son long, oui, ça l'est. Ce poteau "
+              "vise le chat qui griffe à mi-hauteur, à côté du canapé. Si le vôtre s'étire au "
+              "maximum, prenez un arbre dont les poteaux montent sur toute la hauteur."),
+             ("Le sisal va s'user, et après ?",
+              "C'est son travail de s'user. Sur ce modèle, le poteau ne se remplace pas à l'unité : "
+              "c'est un objet entier. Notre poteau de rechange à 14,90 € est prévu pour les arbres, "
+              "pas pour ce griffoir."),
+             ("Mon chat s'en servira ?",
+              "S'il est posé sur sa zone, la probabilité est bonne : les trois jouets suspendus "
+              "servent justement à l'attirer les premiers jours. Sinon la reprise à trente jours "
+              "s'applique, port compris.*"),
+         ]},
+    ],
+    "canvas": canvas("Griffoir vertical · desktop 1440", "Griffoir vertical · mobile 390", 5600, 7000,
+        "GRIFFOIR VERTICAL 42 CM, BASE STABLE · 44,90 €\n"
+        "Vague 2, les griffoirs.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  hauteur      42 cm\n"
+        "  base         ronde, 30 cm de diametre, enroulee de sisal elle aussi\n"
+        "  matiere      corde de sisal naturel enroulee sur le poteau et la base\n"
+        "  jouets       trois suspendus : un pompon, deux poissons en feutrine\n"
+        "  finition     lisere bleu marine sur la base\n"
+        "  offert       le guide seul\n\n"
+        "Les deux cotes sont publiees. Aucune autre donnee ne l'est.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  1  « il se renverse ». C'est LA fiche ou l'argument tient sans bois massif :\n"
+        "     la base fait 30 cm pour 42 cm de haut, soit presque les trois quarts.\n"
+        "     La bande 3 explique le geste reel du chat, une traction, pas un frottement.\n"
+        "  5  le canape griffe : c'est la fonction unique du produit\n"
+        "  4  la zone : la bande 1 dit ou le poser, et surtout ou NE PAS le poser.\n"
+        "     C'est l'erreur qui fait croire que les griffoirs ne marchent pas.\n"
+        "  8  les cotes : deux publiees, hauteur et base. La bande 2 les affiche.\n\n"
+        "Ecartes :\n"
+        "  2 et 9  les pieces d'usure : le poteau NE se remplace PAS sur ce modele.\n"
+        "     La FAQ 2 le dit franchement et precise que le rechange a 14,90 € est\n"
+        "     prevu pour les arbres, pas pour lui. Ne jamais laisser croire l'inverse.\n"
+        "  7  le montage : sans objet, rien a monter\n\n"
+        "ARBITRAGE ASSUME, FAQ 1 : la fiche reconnait que 42 cm est court pour un chat\n"
+        "qui s'etire au maximum, et renvoie vers les arbres. On perd la vente ici, on\n"
+        "la garde au catalogue, on evite un retour."),
+}
+
+SPECS["g5"] = {
+    "titre": "Planche murale sisal, lot de 2", "court": "Planches x2", "prix": "39,90 €",
+    "fil": "Griffoirs", "n_visuels": 8,
+    "packshot": ("g5-packshot.jpg", "Lot de deux planches à griffer en sisal, vue d'ensemble sur fond neutre"),
+    "grille": [
+        ("g5-ou-la-poser.jpg", "La planche fixée au mur ou plaquée sur le flanc du canapé"),
+        ("g5-chat.jpg", "Chat dressé qui griffe une planche fixée au mur du salon"),
+        ("g5-sisal.jpg", "Sisal tissé fin et dense de la planche, détail de matière"),
+        ("g5-bord.jpg", "Bord surjeté cousu tout autour de la planche, détail"),
+        ("g5-cotes.jpg", "Cotes des planches : 60 × 30 cm chacune, lot de 2"),
+    ],
+    "bullets": [
+        ("Deux planches, côte à côte ou empilées", ""),
+        ("Fini le papier peint griffé", ""),
+        ("Le lot couvre plus de hauteur", ""),
+        BULLET_CANAPE,
+    ],
+    "bullets_mob": [
+        ("Deux planches, côte à côte ou empilées", ""),
+        ("Fini le papier peint griffé", ""),
+        ("Le lot couvre plus de hauteur", ""),
+        BULLET_CANAPE,
+    ],
+    "source_prix": SOURCE_PRIX,
+    "carton": [
+        ("Guide « Les 7 premiers jours »", "Pour qu'il s'en serve, pas qu'il l'ignore", "OFFERT"),
+        ("Deux planches, pas une", "60 × 30 cm chacune*", "INCLUS"),
+    ],
+    "garantie": GARANTIE_GRIFFOIR, "bump": BUMP,
+    "bandes": [
+        {"type": "colonnes", "kicker": "Deux, et pas une",
+         "titre": "Une planche couvre une zone. Deux couvrent une habitude.",
+         "chapo": "Un chat ne griffe pas un point, il griffe une bande, souvent plus haute que "
+                  "large. Deux planches de 60 sur 30 se posent l'une au-dessus de l'autre et "
+                  "couvrent 60 cm de hauteur de griffade au lieu de 30.*",
+         "colonnes": [
+             ("Empilées", "L'une sur l'autre. 60 cm de hauteur, pour un chat qui s'étire."),
+             ("Côte à côte", "En bande horizontale, pour une zone large de canapé."),
+             ("Au mur", "Le cas classique : la cloison et le papier peint derrière."),
+             ("Sur le canapé", "Plaquée sur un flanc, exactement là où il a commencé."),
+         ],
+         "image": "g5-ou-la-poser.jpg",
+         "alt": "La planche fixée au mur ou plaquée sur le flanc du canapé"},
+        {"type": "texte_image", "kicker": "La matière",
+         "titre": "Du sisal tissé fin et dense, bordé d'un surjet cousu",
+         "chapo": "Un tissage dense s'effiloche moins vite qu'une corde enroulée, et le bord "
+                  "surjeté empêche la planche de se déliter par les angles, qui est l'endroit où "
+                  "un griffoir plat lâche en premier.",
+         "specs": [("Dimensions", "60 × 30 cm chacune*"), ("Quantité", "lot de deux"),
+                   ("Matière", "sisal tissé fin et dense"),
+                   ("Finition", "bord surjeté cousu tout autour"),
+                   ("Pose", "au mur, ou plaquée sur un flanc de canapé")],
+         "image": "g5-sisal.jpg",
+         "alt": "Sisal tissé fin et dense de la planche, détail de matière"},
+        {"type": "image_texte", "kicker": "Le bord",
+         "titre": "Le surjet, c'est ce qui décide de la durée de vie",
+         "paras": [
+             "Une planche à griffer ne meurt pas par le milieu, elle meurt par les angles : la "
+             "griffe accroche un fil au bord, le chat tire, et la trame se défait de proche en "
+             "proche. Un bord surjeté cousu ferme ce chemin.",
+             "C'est un détail de confection, invisible sur une photo de catalogue, et c'est "
+             "pourtant la différence entre une saison et plusieurs.",
+         ],
+         "image": "g5-bord.jpg",
+         "alt": "Bord surjeté cousu tout autour de la planche, détail"},
+        {"type": "faq", "kicker": "Questions fréquentes",
+         "titre": "Trois questions sur ces planches à griffer",
+         "questions": [
+             ("Je peux n'en poser qu'une ?",
+              "Oui, elles se posent indépendamment. Le lot existe parce qu'un chat qui s'étire "
+              "debout dépasse souvent 30 cm : la seconde planche sert à monter la zone, pas à "
+              "doubler le stock."),
+             ("Ça tient sur un canapé ?",
+              "Une planche se plaque contre un flanc de canapé, oui. Sur du tissu, il n'y a pas de "
+              "fixation prévue : elle tient par appui ou par un lien que vous ajoutez. La fixation "
+              "fournie est murale."),
+             FAQ_PERCER,
+         ]},
+    ],
+    "canvas": canvas("Planches × 2 · desktop 1440", "Planches × 2 · mobile 390", 5600, 7000,
+        "PLANCHE MURALE SISAL, LOT DE 2 · 39,90 €\n"
+        "Vague 2, les griffoirs.\n\n"
+        "FICHE D'IDENTITE, qui sert de gate :\n"
+        "  dimensions   60 x 30 cm chacune\n"
+        "  quantite     lot de DEUX\n"
+        "  matiere      sisal tisse fin et dense\n"
+        "  finition     bord surjete cousu tout autour\n"
+        "  pose         au mur, ou plaquee sur un flanc de canape\n"
+        "  fixation     murale, visserie fournie. Rien de prevu pour le tissu.\n"
+        "  offert       le guide seul\n\n"
+        "Aucune phrase de la maquette ne depasse ce tableau.",
+        "PROBLEMES RETENUS, banque des 90 verbatims\n\n"
+        "Eligibles :\n"
+        "  5  le canape et le papier peint griffes\n"
+        "  8  les cotes : 60 x 30 publiees. La bande 1 s'en sert pour justifier le LOT :\n"
+        "     un chat qui s'etire debout depasse 30 cm, donc deux planches empilees\n"
+        "     couvrent 60 cm. Le chiffre porte l'argument commercial, pas l'inverse.\n"
+        "  4  la zone : quatre facons de poser, dont sur le canape lui-meme\n\n"
+        "Ecartes :\n"
+        "  1  la non-bascule : sans objet, c'est plat\n"
+        "  2 et 9  les pieces d'usure : sans objet, l'objet EST la piece d'usure\n"
+        "  7  le montage : rien a monter, seulement a fixer\n\n"
+        "HONNETETE, FAQ 2 : la fiche dit qu'AUCUNE fixation n'est prevue pour le tissu.\n"
+        "L'alt de la photo montre la planche plaquee sur un canape : sans cette reponse,\n"
+        "l'image promettrait une pose que le produit ne fournit pas.\n\n"
+        "La bande 3 sur le surjet est le seul argument de DUREE du catalogue qui ne\n"
+        "repose sur aucun chiffre : il decrit un mecanisme de rupture observable, pas\n"
+        "une promesse de longevite."),
+}

@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Planches × 2 · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7000,
+   "title": "Planches × 2 · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "PLANCHE MURALE SISAL, LOT DE 2 · 39,90 €\nVague 2, les griffoirs.\n\nFICHE D'IDENTITE, qui sert de gate :\n  dimensions   60 x 30 cm chacune\n  quantite     lot de DEUX\n  matiere      sisal tisse fin et dense\n  finition     bord surjete cousu tout autour\n  pose         au mur, ou plaquee sur un flanc de canape\n  fixation     murale, visserie fournie. Rien de prevu pour le tissu.\n  offert       le guide seul\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  5  le canape et le papier peint griffes\n  8  les cotes : 60 x 30 publiees. La bande 1 s'en sert pour justifier le LOT :\n     un chat qui s'etire debout depasse 30 cm, donc deux planches empilees\n     couvrent 60 cm. Le chiffre porte l'argument commercial, pas l'inverse.\n  4  la zone : quatre facons de poser, dont sur le canape lui-meme\n\nEcartes :\n  1  la non-bascule : sans objet, c'est plat\n  2 et 9  les pieces d'usure : sans objet, l'objet EST la piece d'usure\n  7  le montage : rien a monter, seulement a fixer\n\nHONNETETE, FAQ 2 : la fiche dit qu'AUCUNE fixation n'est prevue pour le tissu.\nL'alt de la photo montre la planche plaquee sur un canape : sans cette reponse,\nl'image promettrait une pose que le produit ne fournit pas.\n\nLa bande 3 sur le surjet est le seul argument de DUREE du catalogue qui ne\nrepose sur aucun chiffre : il decrit un mecanisme de rupture observable, pas\nune promesse de longevite."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}

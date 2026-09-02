@@ -1,0 +1,39 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Hamac mural · desktop 1440"
+  },
+  {
+   "file": "MobileFiche.dc.html",
+   "x": 1600,
+   "y": 0,
+   "w": 390,
+   "h": 7200,
+   "title": "Hamac mural · mobile 390"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-identite",
+   "x": 0,
+   "y": -460,
+   "w": 700,
+   "text": "HAMAC MURAL · 49,90 €\nVague 2, les muraux.\n\nFICHE D'IDENTITE, qui sert de gate :\n  toile        coton ecru matelasse, pique en carres\n  ossature     traverse et tourillons en PIN MASSIF, a visser au mur\n  couchage     53 x 37 cm. Seule cote publiee.\n  detail       un pompon de feutrine suspendu au cordon\n  charge       NON PUBLIEE par le fabricant, non mesuree par nous\n  offert       le guide seul, pas de jouet\n\nAucune phrase de la maquette ne depasse ce tableau."
+  },
+  {
+   "id": "note-problemes",
+   "x": 760,
+   "y": -460,
+   "w": 700,
+   "text": "PROBLEMES RETENUS, banque des 90 verbatims\n\nEligibles :\n  4  « rien ne garantit qu'il s'y installe ». Le hamac a un avantage rare :\n     la fenetre est un choix que le chat fait DEJA. La bande 1 part de la.\n  3  le salon : replie, c'est une piece de bois contre un mur, pas un panier\n     au milieu du passage.\n\nEcartes :\n  5  le canape griffe : CE PRODUIT NE GRIFFE RIEN. Pas de sisal, pas de surface\n     de griffade. Il est hors du perimetre du bullet canape, et c'est pour ca\n     qu'il n'y figure pas.\n  1  la non-bascule : sans objet au mur\n  8  les cotes : seule la surface de couchage est publiee. La charge ne l'est\n     pas, et la FAQ 1 refuse de l'inventer. C'est le point le plus sensible de\n     cette fiche : un chiffre de portance faux sur un objet qui porte un animal\n     serait une faute, pas une approximation.\n\nObjection principale inversee : il faut percer. D'ou la FAQ 2."
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ }
+}
