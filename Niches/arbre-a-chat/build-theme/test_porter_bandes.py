@@ -10,6 +10,11 @@ une entree absente laisse la bande intacte, avec son seul repli sur
 l'indice de galerie. C'est ce repli qui protege les 20 fiches en ligne
 tant qu'une image n'est pas televersee.
 
+Round de correction 2, constat I7 : --handles restreint l'ecriture aux
+fiches d'une vague. Sans lui, chacun des quatre appels du plan reecrit les
+20 fiches et emporte au passage toute edition faite entre-temps par une
+autre session.
+
 Aucun acces reseau : produits() est monkeypatche, jamais appele pour de
 vrai. images_urls.json est ecrit au chemin reel le temps du test puis
 restaure a l'identique (contenu d'origine s'il existait, absence sinon) :
@@ -106,9 +111,48 @@ def test_aucune_entree_ne_pose_de_src():
     print("ok   aucune entree : aucune bande ne recoit de src, le repli tient")
 
 
+def test_handles_accepte_cle_et_handle():
+    """Le filtre nomme une fiche par sa cle de maquette ou par son handle :
+    la revue et le plan emploient l'un pour l'autre."""
+    assert pb.cles_demandees(["--ecrire"]) is None, "sans le filtre, aucune restriction"
+    assert pb.cles_demandees(["--handles=a1,g3"]) == {"a1", "g3"}
+    assert pb.cles_demandees([f"--handles={pb.HANDLES['m3']}"]) == {"m3"}
+    assert pb.cles_demandees(["--handles=a1, g3 ,a1"]) == {"a1", "g3"}, "espaces et doublons"
+    for mauvais in ("--handles=zz", "--handles=", "--handles=a1,inconnu"):
+        try:
+            pb.cles_demandees([mauvais])
+        except SystemExit:
+            pass
+        else:
+            raise AssertionError(f"{mauvais} aurait du etre refuse")
+    print("ok   --handles : cle ou handle, refus net sur un nom inconnu")
+
+
+def test_construire_ne_sort_que_les_fiches_filtrees():
+    """Ce qui n'est pas construit n'est pas ecrit : c'est le filtre qui
+    empeche une vague de reecrire les 20 fiches. Deux maquettes sont
+    disponibles, une seule est demandee, une seule doit sortir."""
+    autre = "g3"
+    alts = {h: [b["alt"] for b in pb.SPECS[c]["bandes"] if b["type"] != "faq"]
+            for c, h in ((CLE, HANDLE), (autre, pb.HANDLES[autre]))}
+    prods = {h: {"id": f"gid://shopify/Product/{i}", "alts": a, "famille": "arbres"}
+             for i, (h, a) in enumerate(alts.items())}
+
+    deux = {CLE: pb.SPECS[CLE], autre: pb.SPECS[autre]}
+    with patch.object(pb, "SPECS", deux):
+        entier = pb.construire(prods)
+        filtre = pb.construire(prods, {CLE})
+
+    assert set(entier) == {HANDLE, pb.HANDLES[autre]}, f"sans filtre : {sorted(entier)}"
+    assert set(filtre) == {HANDLE}, f"avec filtre : {sorted(filtre)}"
+    print("ok   --handles : seule la fiche demandee est construite, donc ecrite")
+
+
 def main():
     test_entree_presente_pose_src_et_alt()
     test_aucune_entree_ne_pose_de_src()
+    test_handles_accepte_cle_et_handle()
+    test_construire_ne_sort_que_les_fiches_filtrees()
 
 
 if __name__ == "__main__":

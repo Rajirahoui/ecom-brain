@@ -11,6 +11,13 @@ Usage :
     python3 porter_bandes.py --definition   cree la definition fiche.bandes
     python3 porter_bandes.py --verifier     apparie et affiche, n'ecrit rien
     python3 porter_bandes.py --ecrire       ecrit les metachamps
+    python3 porter_bandes.py --handles=a1,g3 --ecrire   ne touche que ces fiches
+
+Sans --handles, une ecriture reecrit les 20 fiches. Le plan appelle ce
+script apres chacune des quatre vagues : sans filtre, chaque vague
+emporte silencieusement toute edition de specs_maquettes ou de
+nettoyer_copy faite entre-temps par une autre session. Une vague ne doit
+ecrire que les fiches qu'elle vient de pourvoir.
 """
 import json
 import sys
@@ -88,6 +95,38 @@ FAMILLE = {"arbres-a-chat": "arbres", "arbres-muraux": "muraux", "griffoirs": "g
            "pieces-de-rechange": "pieces", "accessoires": "accessoires"}
 
 
+def cles_demandees(argv):
+    """Les cles de maquette visees par --handles=..., None si le filtre est absent.
+
+    Accepte indifferemment une cle de maquette (`a1`) ou le handle du
+    produit (`arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac`) : les
+    deux nomment la meme fiche, et le plan comme la revue emploient l'un
+    pour l'autre. Un nom inconnu leve, plutot que d'ecrire moins de fiches
+    que demande sans le dire.
+    """
+    valeurs = None
+    for a in argv:
+        if a.startswith("--handles="):
+            valeurs = a.split("=", 1)[1]
+    if valeurs is None:
+        return None
+    par_handle = {h: k for k, h in HANDLES.items()}
+    cles = set()
+    for brut in valeurs.split(","):
+        nom = brut.strip()
+        if not nom:
+            continue
+        if nom in HANDLES:
+            cles.add(nom)
+        elif nom in par_handle:
+            cles.add(par_handle[nom])
+        else:
+            raise SystemExit(f"--handles : {nom} n'est ni une cle de maquette ni un handle connu")
+    if not cles:
+        raise SystemExit("--handles : aucune fiche nommee")
+    return cles
+
+
 def cle(s):
     """Alt normalise : sans accent, sans casse, sans ponctuation ni espaces doubles."""
     s = unicodedata.normalize("NFD", s or "")
@@ -110,10 +149,17 @@ def produits():
     return out
 
 
-def construire(prods):
-    """Rend {handle: (json des bandes, [ratés])}."""
+def construire(prods, cles=None):
+    """Rend {handle: (json des bandes, [ratés])}.
+
+    `cles` restreint le travail aux maquettes nommees : ce qui n'est pas
+    construit n'est pas ecrit, et une vague ne reecrit donc que ses propres
+    fiches.
+    """
     res = {}
     for k, spec in SPECS.items():
+        if cles is not None and k not in cles:
+            continue
         h = HANDLES[k]
         p = prods[h]
         index = {}
@@ -168,8 +214,11 @@ def definition():
 
 
 def main():
+    cles = cles_demandees(sys.argv[1:])
     prods = produits()
-    res = construire(prods)
+    res = construire(prods, cles)
+    if cles is not None:
+        print(f"filtre --handles : {len(cles)} fiche(s) sur {len(SPECS)} ({', '.join(sorted(cles))})")
     total_rates = 0
     for h, (bandes, rates) in sorted(res.items()):
         n_img = sum(1 for b in bandes if "image" in b)
@@ -179,8 +228,11 @@ def main():
             print(f'      [{t}] alt introuvable : {a}')
         total_rates += len(rates)
 
-    sans = [h for h, v in prods.items()
-            if h not in res and v["famille"] != "aucune" and h != "le-massif"]
+    # Sous filtre, tout le reste du catalogue serait signale comme sans bandes :
+    # ce n'est pas un manque, c'est le filtre qui l'a ecarte.
+    sans = [] if cles is not None else [
+        h for h, v in prods.items()
+        if h not in res and v["famille"] != "aucune" and h != "le-massif"]
     if sans:
         print("\nFICHES SANS BANDES, le socle ne rendra rien dessus :")
         for h in sorted(sans):
