@@ -99,6 +99,21 @@ Portage des fiches enrichies de la maquette (canvas `70276f14`) vers Shopify, **
 - **Socle commun par collection (même soir, décision Raji)** : nouvelle section `ch-fiche-socle.liquid`, détecte la collection du produit et rend les sections basses partagées par TOUTES les fiches de la collection (bundles compris) : raisons/usage (photos du produit courant), **comparatif sûr réintroduit** (2 concurrents génériques, lignes sans chiffre fournisseur : prix réel, pièces à l'unité, chiffres mesurés avant publication, livraison offerte, retour 30 j*), FAQ 3 questions, section sombre Maison, footnote. Ajoutée aux templates ch-produit / ch-bundle / ch-griffoir / ch-mural / ch-piece (`order: [main, socle]`). Les fiches griffoir/mural ont perdu leurs sections basses intégrées (source unique = socle) et gardent leurs blocs spécifiques (« La bonne hauteur », « Du bas vers le haut »). Le Massif garde sa fiche riche et reçoit le comparatif sûr inline (desk + mob). Pièces/accessoires : socle réduit (section sombre seule). Vérifié live sur 6 fiches : socle rendu par collection, zéro doublon, zéro erreur Liquid.
 - **Passe de conformité maquette (même soir, sur relecture de Raji)** : 5 écarts corrigés et repoussés : rangée paiements VISA/MC/Apple Pay/PayPal restaurée sous le CTA · garantie remontée avant les formules (ordre maquette : carton → garantie → formules → CTA) · blocs buybox « Où le poser ? » et « CE QUE NOUS NE SAVONS PAS ENCORE » réintégrés (griffoir + mural) · cartes usage repassées en photos produit (fallback si image absente) · fiche pièce : guide OFFERT ajouté, « Compatible avec » complété du Grand Parcours, FAQ « Le changer, c'est compliqué ? » réintégrée. Au passage : fermeture `ch-root` manquante réparée sur les 3 sections (bug de naissance). Vérifié live : ordre des blocs conforme, zéro erreur Liquid.
 
+## 2026-09-03 — Track123 branché sur la page Livraison
+
+Track123 est installé et sert déjà sa page de suivi par **app proxy**, sur `chateliers.com/apps/track123` : formulaire en français, numéro de commande plus e-mail, ou numéro de suivi seul, rendu dans notre header et notre footer. Aucun app embed n'est déclaré dans le thème, donc **le script Track123 ne charge que sur cette route**, jamais sur le reste du site. Rien à installer côté Liquid.
+
+Ce qui manquait, c'était le lien. Deux pages le portent maintenant, par `pageUpdate` :
+
+- `/pages/livraison` : bloc « Suivre votre commande » en tête de page, bouton terracotta vers `/apps/track123`, testé cliquable au hit-test en 390 px.
+- `/pages/suivi-de-commande` : la page disait d'aller chercher l'e-mail d'expédition, elle ouvre maintenant le suivi. Les menus principal et footer y pointent déjà, rien à rebrancher.
+
+> [!warning] Deux choses restent dans l'admin, l'API ne les couvre pas
+> **Le visuel de la page de suivi** est une photo de camion « TRACKING » générique, hors marque. Il se change dans Track123 → Tracking page → bannière. Le « Powered by Track123 » sous le formulaire se retire dans un plan payant, pas en Starter.
+> **Le quota Starter est de 50 suivis par mois.** Au-delà, les commandes cessent d'être suivies.
+
+Effet de bord assumé : `/pages/suivi-de-commande` ne porte plus le bloc d'identité légale en variables. Il faisait doublon avec `/pages/mentions-legales`, qui garde les siennes, et la page y renvoie en une ligne. La passe unique de remplissage a donc **une page de moins à traiter**, pas une de plus.
+
 ## 📋 Séquence GMC (rappel, cerveau 01 § 2)
 
 Ne démarre qu'après : entité remplie + domaine + commande test + live. Ordre : pages complètes → **14 j d'incubation SEO** → compte GMC → domaine revendiqué → paramètres livraison identiques au site **au mot près** → flux (app tierce, titre SEO ≠ titre fiche) → approbation (**48-72 h premier envoi**) → 48 h → compte Ads → 24 h → campagne. Fiches gratuites à activer dès l'approbation.
@@ -220,3 +235,84 @@ case cochée sans ambiguïté.
 
 **Leçon.** Un `.click()` ou un `checked === true` ne prouve rien sur une case restylée par le thème.
 Tant qu'on n'a pas comparé les deux états **en image**, on n'a pas testé ce que l'utilisateur voit.
+
+---
+
+## 2026-09-02 — Page panier refaite, et le réglage monnaie qui reste à faire à la main
+
+`/cart` tournait encore sur la section Horizon native (`main-cart` + `product-list`), jamais habillée :
+lignes de 340 px, encadré de total gris `#e5e5e5` hors palette, aucune ligne Livraison alors que le
+bandeau la promet, aucune réassurance, pas de retour catalogue.
+
+Remplacée par `sections/ch-panier.liquid`, montée par `templates/cart.json`. Maquette de référence :
+canvas `c8e2b208-9d20-4839-b31e-b3f1265a1b95`, sources dans `build-theme/maquette-panier/`.
+La sauvegarde du template d'origine est dans `build-theme/backup-theme-2026-09-02-panier/`.
+
+Ce que la section fait, et que l'ancienne ne faisait pas : sous-total, ligne **Livraison Offerte**,
+total TTC, réassurance (délai, rétractation, guide), code promo replié **sous** le CTA, lien
+« Continuer mes achats », recos avec prix, état panier vide rédigé, barre d'achat collée en mobile
+posée sur `--ch-consent-h` pour passer au-dessus du bandeau de consentement.
+
+### Reste manuel : le format monnaie de la boutique
+
+`shop.currencyFormats` vaut aujourd'hui :
+
+```
+moneyFormat             : €{{amount_with_comma_separator}}       ->  €249,00
+moneyWithCurrencyFormat : €{{amount_with_comma_separator}} EUR   ->  €249,00 EUR
+```
+
+Le symbole est **avant** le nombre, ce qui n'est pas la convention française. L'Admin API n'expose
+aucune mutation pour ce réglage : il se change dans **Paramètres → Données de la boutique →
+Formatage de la devise**. Valeurs à saisir :
+
+| Champ | Valeur |
+|---|---|
+| HTML avec devise | `{{amount_with_comma_separator}} €` |
+| HTML sans devise | `{{amount_with_comma_separator}}` |
+| E-mail avec devise | `{{amount_with_comma_separator}} € EUR` |
+| E-mail sans devise | `{{amount_with_comma_separator}}` |
+
+Tant que ce n'est pas fait, la page panier reste juste : elle passe par `money_without_currency`
+puis ajoute son propre `&nbsp;€`. Mais le **checkout**, les **e-mails de commande** et tout écran
+Shopify non thémé afficheront encore `€249,00`.
+
+### Les badges de paiement : ce que la vérification a trouvé
+
+La section panier lit `shop.enabled_payment_types` et n'affiche **que** ce que Shopify y met. Sondé
+sur le thème d'aperçu le 02/09, la valeur rendue est :
+
+```
+CHDEBUG types=[] taille=0 nil=non
+```
+
+Un tableau **vide**, pas un nil. L'Admin API dit la même chose de son côté :
+`shop.paymentSettings.supportedDigitalWallets` = `[]`. Deux sources indépendantes : **aucun moyen de
+paiement n'est déclaré actif sur cette boutique.** Plan Basic, `setupRequired: false`, 0 commande.
+
+Conséquence pour le panier : aucun badge ne s'affiche aujourd'hui, et c'est voulu. Le jour où les
+paiements sont activés dans Paramètres → Paiements, les badges apparaissent seuls, sans retoucher la
+section.
+
+> [!danger] À arbitrer par Raji — les fiches produit, elles, affichent six badges en dur
+> `ch-header`, `ch-fiche`, `ch-fiche-produit`, `ch-fiche-bundle`, `ch-fiche-griffoir`,
+> `ch-fiche-mural` et `ch-fiche-piece` contiennent tous ce repli :
+>
+> ```liquid
+> {% assign ch_pay = shop.enabled_payment_types %}
+> {% if ch_pay.size == 0 %}
+>   {% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}
+> {% endif %}
+> ```
+>
+> La liste étant vide, **c'est toujours le repli qui s'affiche**. Le site annonce donc Visa,
+> Mastercard, Apple Pay, Google Pay, PayPal et Shop Pay alors que Shopify n'en déclare aucun.
+> C'est une affirmation invérifiable sur le paiement, donc un manquement au gate HALAL, et il est
+> antérieur à cette passe. Deux issues : activer réellement les paiements, ou retirer le repli des
+> sept sections. Je n'ai pas tranché à sa place.
+
+### Incohérence corrigée au passage
+
+L'ancienne page affichait « 3 » en titre et « 2 » sur la pastille du header : le titre comptait les
+quantités, la pastille les lignes. La nouvelle section lit `cart.item_count` des deux côtés, et le
+JS met à jour toutes les `.ch-cart-count` de la page d'un coup.
