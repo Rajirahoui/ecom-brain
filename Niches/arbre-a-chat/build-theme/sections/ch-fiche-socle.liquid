@@ -43,6 +43,17 @@
   {% if i_fond == 0 %}{% assign fond = '#EDE4D3' %}{% assign i_fond = 1 %}
   {% else %}{% assign fond = '#FDFBF7' %}{% assign i_fond = 0 %}{% endif %}
   {% assign im = imgs[b.image] %}
+  {%- if b.src != blank -%}
+    {%- assign im_large = b.src -%}
+    {%- assign im_carre = b.src -%}
+    {%- assign im_alt = b.alt -%}
+    {%- assign im_dedie = true -%}
+  {%- else -%}
+    {%- assign im_large = im | image_url: width: 2400 -%}
+    {%- assign im_carre = im | image_url: width: 1200 -%}
+    {%- assign im_alt = im.alt -%}
+    {%- assign im_dedie = false -%}
+  {%- endif -%}
 
   <div class="ch-so-bande" style="background: {{ fond }};">
     <div class="ch-so-in">
@@ -63,7 +74,7 @@
           </div>
           {% endfor %}
         </div>
-        {% if im %}<img src="{{ im | image_url: width: 1400 }}" alt="{{ im.alt | escape }}" loading="lazy" class="ch-so-large">{% endif %}
+        {% if im_large != blank %}<img src="{{ im_large }}" alt="{{ im_alt | escape }}"{% if im_dedie %} width="2400" height="880"{% endif %} loading="lazy" class="ch-so-large">{% endif %}
 
       {% when 'texte_image' %}
         <div class="ch-so-duo">
@@ -77,12 +88,12 @@
               {% endfor %}
             </div>
           </div>
-          {% if im %}<img src="{{ im | image_url: width: 1040 }}" alt="{{ im.alt | escape }}" loading="lazy" class="ch-so-carre">{% endif %}
+          {% if im_carre != blank %}<img src="{{ im_carre }}" alt="{{ im_alt | escape }}"{% if im_dedie %} width="1200" height="1200"{% endif %} loading="lazy" class="ch-so-carre">{% endif %}
         </div>
 
       {% when 'image_texte' %}
         <div class="ch-so-duo ch-so-duo-inv">
-          {% if im %}<img src="{{ im | image_url: width: 1040 }}" alt="{{ im.alt | escape }}" loading="lazy" class="ch-so-carre">{% endif %}
+          {% if im_carre != blank %}<img src="{{ im_carre }}" alt="{{ im_alt | escape }}"{% if im_dedie %} width="1200" height="1200"{% endif %} loading="lazy" class="ch-so-carre">{% endif %}
           <div style="display: flex; flex-direction: column; gap: 18px;">
             <div class="ch-so-k">{{ b.kicker }}</div>
             <h2 class="ch-so-h2">{{ b.titre }}</h2>
