@@ -65,8 +65,8 @@ SPECS["a1"] = {
     "n_visuels": 10,
     "packshot": ("a1-packshot.jpg", "Arbre à chat 184 cm beige, vue d'ensemble sur fond neutre"),
     "grille": [
-        ("a1-salon.jpg", "L'arbre à chat 184 cm dans un salon, le chat installé sur le plateau haut"),
-        ("a1-hauteur.jpg", "L'arbre à chat de 184 cm, hauteur comparée à la porte du salon"),
+        ("a1-salon.jpg", "Arbre à chat 184 cm dans un salon, le chat installé sur le plateau haut"),
+        ("a1-hauteur.jpg", "Arbre à chat de 184 cm et huit niveaux, hauteur comparée à la porte du salon"),
         ("a1-matiere.jpg", "Peluche beige et poteau en sisal naturel, détail de matière"),
         ("a1-niche.jpg", "Chat installé dans la niche fermée de l'arbre à chat 184 cm"),
         ("a1-carton.jpg", "Carton de livraison de l'arbre à chat 184 cm"),
@@ -102,7 +102,7 @@ SPECS["a1"] = {
              ("Les sept poteaux", "Gainés de sisal, plus un griffoir au pied. La griffade sur toute la hauteur."),
          ],
          "image": "a1-salon.jpg",
-         "alt": "L'arbre à chat 184 cm dans un salon, le chat installé sur le plateau haut"},
+         "alt": "Arbre à chat 184 cm dans un salon, le chat installé sur le plateau haut"},
         {"type": "texte_image", "kicker": "Les matières",
          "titre": "Du sisal naturel sur les poteaux, de la peluche sur les plateaux",
          "chapo": "On dit ce qu'il y a. La structure est en panneau de particules habillé de peluche, "
@@ -125,7 +125,7 @@ SPECS["a1"] = {
          "note": "Ces trois cotes viennent de la fiche fabricant PAWZ Road et de son jumeau vendu sur "
                  "Amazon. Nous ne les avons pas encore mesurées nous-mêmes sur pièce.*",
          "image": "a1-hauteur.jpg",
-         "alt": "L'arbre à chat de 184 cm, hauteur comparée à la porte du salon"},
+         "alt": "Arbre à chat de 184 cm et huit niveaux, hauteur comparée à la porte du salon"},
         {"type": "faq", "kicker": "Questions fréquentes",
          "titre": "Trois questions sur cet arbre de 184 cm",
          "questions": [
@@ -178,7 +178,7 @@ SPECS["a3"] = {
     "n_visuels": 10,
     "packshot": ("a3-packshot.jpg", "Arbre à chat cactus du sol au plafond, vue d'ensemble sur fond neutre"),
     "grille": [
-        ("a3-salon.jpg", "Arbre à chat cactus calé du sol au plafond dans un salon habité"),
+        ("a3-salon.jpg", "Arbre à chat cactus calé du sol au plafond dans un salon parisien habité"),
         ("a3-plafond.jpg", "Embout réglable de l'arbre à chat pressé contre le plafond, sans perçage"),
         ("a3-matiere.jpg", "Corde de sisal verte du tronc cactus, détail de matière"),
         ("a3-hamac.jpg", "Chat endormi dans le hamac suspendu en haut de l'arbre cactus"),
@@ -214,7 +214,7 @@ SPECS["a3"] = {
              ("Le sol", "Une embase, et c'est tout. Le reste de la pièce vous reste."),
          ],
          "image": "a3-salon.jpg",
-         "alt": "Arbre à chat cactus calé du sol au plafond dans un salon habité"},
+         "alt": "Arbre à chat cactus calé du sol au plafond dans un salon parisien habité"},
         {"type": "texte_image", "kicker": "Les matières",
          "titre": "De la corde de sisal sur le tronc, un embout réglable sous le plafond",
          "chapo": "Le sisal est une fibre végétale. Elle accroche la griffe et elle s'effiloche, "
@@ -296,7 +296,7 @@ SPECS["a4"] = {
     "n_visuels": 10,
     "packshot": ("a4-packshot.jpg", "Arbre à chat compact gris, vue d'ensemble sur fond neutre"),
     "grille": [
-        ("a4-salon.jpg", "Arbre à chat compact gris dans un salon habité, le chat sur le perchoir"),
+        ("a4-salon.jpg", "Arbre à chat compact gris dans un salon parisien habité, le chat sur le perchoir"),
         ("a4-niche.jpg", "Chat installé dans la niche fermée de l'arbre à chat compact"),
         ("a4-matiere.jpg", "Peluche grise et poteau en sisal beige, détail de matière"),
         ("a4-hauteur.jpg", "Arbre à chat compact de 71,8 cm posé au sol du salon"),
@@ -333,7 +333,7 @@ SPECS["a4"] = {
              ("Plateau", "37 × 30 cm. De quoi s'asseoir et surveiller."),
          ],
          "image": "a4-salon.jpg",
-         "alt": "Arbre à chat compact gris dans un salon habité, le chat sur le perchoir"},
+         "alt": "Arbre à chat compact gris dans un salon parisien habité, le chat sur le perchoir"},
         {"type": "texte_image", "kicker": "Les matières",
          "titre": "Du sisal beige sur les poteaux, de la peluche grise sur les couchages",
          "chapo": "Le sisal est une fibre végétale. Elle accroche la griffe et elle s'effiloche, "
@@ -424,7 +424,7 @@ SPECS["a5"] = {
     "n_visuels": 10,
     "packshot": ("a5-packshot.jpg", "Arbre à chat multi-niveaux gris, vue d'ensemble sur fond neutre"),
     "grille": [
-        ("a5-salon.jpg", "Arbre à chat gris dans un salon habité, le chat sur le plateau rond"),
+        ("a5-salon.jpg", "Arbre à chat gris dans un salon parisien habité, le chat sur le plateau rond"),
         ("a5-niche.jpg", "Chat installé dans la niche fermée de l'arbre à chat gris"),
         ("a5-matiere.jpg", "Peluche grise et poteau en sisal beige, détail de matière"),
         ("a5-perchoir.jpg", "Perchoir supérieur à rebord de l'arbre à chat gris"),
@@ -461,7 +461,7 @@ SPECS["a5"] = {
              ("La corde", "Suspendue le long du tronc. Le jeu qui ne demande personne."),
          ],
          "image": "a5-salon.jpg",
-         "alt": "Arbre à chat gris dans un salon habité, le chat sur le plateau rond"},
+         "alt": "Arbre à chat gris dans un salon parisien habité, le chat sur le plateau rond"},
         {"type": "texte_image", "kicker": "Les matières",
          "titre": "Du sisal beige sur les poteaux, de la peluche grise sur les couchages",
          "chapo": "Le sisal est une fibre végétale. Elle accroche la griffe et elle s'effiloche, "
@@ -544,7 +544,7 @@ SPECS["a6"] = {
     "n_visuels": 10,
     "packshot": ("a6-packshot.jpg", "Tour-nid pour chat en feutre camel, vue d'ensemble sur fond neutre"),
     "grille": [
-        ("a6-salon.jpg", "Tour-nid en feutre camel dans un salon habité, le chat sur le plateau du haut"),
+        ("a6-salon.jpg", "Tour-nid en feutre camel dans un salon parisien habité, le chat sur le plateau du haut"),
         ("a6-nid.jpg", "Chat installé dans le nid fermé, ouverture ronde et pompon suspendu"),
         ("a6-matiere.jpg", "Feutre épais camel et tenon de bois clair, détail de matière"),
         ("a6-modules.jpg", "Les modules empilés de la tour-nid et leurs tenons de bois"),
@@ -581,7 +581,7 @@ SPECS["a6"] = {
              ("Les parois", "En feutre épais. C'est là qu'il gratte, et ça se voit à l'usage."),
          ],
          "image": "a6-salon.jpg",
-         "alt": "Tour-nid en feutre camel dans un salon habité, le chat sur le plateau du haut"},
+         "alt": "Tour-nid en feutre camel dans un salon parisien habité, le chat sur le plateau du haut"},
         {"type": "texte_image", "kicker": "Les matières",
          "titre": "Du feutre épais camel, des tenons de bois clair",
          "chapo": "Pas de moquette grise, pas de peluche synthétique, pas de plastique. Les modules "
@@ -670,8 +670,8 @@ SPECS["a2"] = {
     "n_visuels": 10,
     "packshot": ("a2-packshot.jpg", "Arbre à chat 170 cm beige, vue d'ensemble sur fond neutre"),
     "grille": [
-        ("a2-salon.jpg", "L'arbre à chat 170 cm dans un salon habité, le chat sur le perchoir haut"),
-        ("a2-hauteur.jpg", "L'arbre à chat de 170 cm annoncés posé contre le mur du salon"),
+        ("a2-salon.jpg", "Arbre à chat 170 cm dans un salon parisien habité, le chat sur le perchoir haut"),
+        ("a2-hauteur.jpg", "Arbre à chat de 170 cm annoncés posé contre le mur du salon"),
         ("a2-matiere.jpg", "Peluche beige et poteau en sisal naturel, détail de matière"),
         ("a2-niche.jpg", "Chat installé dans la niche fermée de l'arbre à chat 170 cm"),
         ("a2-carton.jpg", "Carton de livraison de l'arbre à chat 170 cm dans l'entrée"),
@@ -707,7 +707,7 @@ SPECS["a2"] = {
              ("Partout", "Les poteaux habillés de sisal. Sur toute la hauteur, pas seulement au pied."),
          ],
          "image": "a2-salon.jpg",
-         "alt": "L'arbre à chat 170 cm dans un salon habité, le chat sur le perchoir haut"},
+         "alt": "Arbre à chat 170 cm dans un salon parisien habité, le chat sur le perchoir haut"},
         {"type": "texte_image", "kicker": "Les matières",
          "titre": "Du sisal naturel sur les poteaux, de la peluche sur les plateformes",
          "chapo": "Le sisal est une fibre végétale. Elle accroche la griffe, elle s'effiloche, et "
@@ -730,7 +730,7 @@ SPECS["a2"] = {
          "note": "Le fabricant publie la hauteur et rien d'autre. Les cotes des plateformes et de "
                  "la niche arrivent ici dès qu'on les mesure sur pièce.*",
          "image": "a2-hauteur.jpg",
-         "alt": "L'arbre à chat de 170 cm annoncés posé contre le mur du salon"},
+         "alt": "Arbre à chat de 170 cm annoncés posé contre le mur du salon"},
         {"type": "faq", "kicker": "Questions fréquentes",
          "titre": "Trois questions sur cet arbre à chat de 170 cm",
          "questions": [
