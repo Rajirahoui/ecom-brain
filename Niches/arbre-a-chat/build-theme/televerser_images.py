@@ -52,6 +52,22 @@ query($id: ID!) {
 }"""
 
 
+class TeleversementEchec(RuntimeError):
+    """RuntimeError qui porte l'id Shopify d'un fichier deja cree.
+
+    Levee uniquement quand fileCreate a reussi mais que la suite echoue
+    (statut FAILED, timeout de 120 s, ou toute autre erreur pendant
+    l'attente du statut READY) : a ce stade le fichier existe deja cote
+    Shopify. L'appelant recupere l'id via l'attribut file_id et nettoie
+    avec supprimer(exc.file_id), meme s'il n'a jamais recu le tuple
+    (url, fid) que rend televerser() en cas de succes.
+    """
+
+    def __init__(self, message, file_id):
+        super().__init__(message)
+        self.file_id = file_id
+
+
 def _sans_erreurs(reponse, chemin_data):
     """Verifie qu'une reponse gql() est exploitable, leve RuntimeError sinon.
 
@@ -93,7 +109,13 @@ def _multipart(url, champs, nom_fichier, octets, mime):
 
 
 def televerser(chemin: Path, alt: str):
-    """Rend (url_cdn, file_id). Leve RuntimeError si Shopify refuse."""
+    """Rend (url_cdn, file_id). Leve RuntimeError si Shopify refuse.
+
+    Si l'echec survient apres que fileCreate a deja reussi, l'exception
+    levee est une TeleversementEchec (sous-classe de RuntimeError) qui
+    porte le file_id du fichier orphelin, pour permettre a l'appelant de
+    le nettoyer meme quand il n'a jamais recu le tuple de retour normal.
+    """
     chemin = Path(chemin)
     octets = chemin.read_bytes()
     mime = mimetypes.guess_type(chemin.name)[0] or "image/webp"
@@ -120,15 +142,21 @@ def televerser(chemin: Path, alt: str):
         raise RuntimeError(f"fileCreate : {err}")
     fid = d["files"][0]["id"]
 
-    for _ in range(60):
-        r = gql(Q_STATUS, {"id": fid})
-        n = _sans_erreurs(r, ["node"])
-        if n and n.get("fileStatus") == "READY":
-            return n["image"]["url"], fid
-        if n and n.get("fileStatus") == "FAILED":
-            raise RuntimeError(f"traitement echoue pour {chemin.name}")
-        time.sleep(2)
-    raise RuntimeError(f"toujours pas READY apres 120 s : {chemin.name}")
+    # A partir d'ici le fichier existe deja cote Shopify : toute erreur
+    # pendant l'attente doit porter fid pour que l'appelant puisse le
+    # nettoyer, meme s'il n'a jamais recu le tuple (url, fid) de retour.
+    try:
+        for _ in range(60):
+            r = gql(Q_STATUS, {"id": fid})
+            n = _sans_erreurs(r, ["node"])
+            if n and n.get("fileStatus") == "READY":
+                return n["image"]["url"], fid
+            if n and n.get("fileStatus") == "FAILED":
+                raise RuntimeError(f"traitement echoue pour {chemin.name}")
+            time.sleep(2)
+        raise RuntimeError(f"toujours pas READY apres 120 s : {chemin.name}")
+    except Exception as exc:
+        raise TeleversementEchec(str(exc), fid) from exc
 
 
 def supprimer(file_id: str):
