@@ -177,7 +177,7 @@ Attendu : `4/4`, code 0.
 
 ```bash
 python3 push_sections.py --theme=199333577087 sections/ch-fiche-socle.liquid
-curl -s "https://vzfbgt-k0.myshopify.com/products/hamac-mural?preview_theme_id=199333577087" | grep -c "ch-so-carre"
+curl -sL "https://vzfbgt-k0.myshopify.com/products/hamac-mural?preview_theme_id=199333577087" | grep -c "ch-so-carre"
 ```
 
 Attendu : au moins 2. Une fiche non migrée doit rendre exactement comme avant : le repli fonctionne.
@@ -703,7 +703,7 @@ mkdir -p ~/.chrome-debug-claude
 nohup "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
   --remote-debugging-port=9222 --user-data-dir="$HOME/.chrome-debug-claude" \
   --no-first-run --no-default-browser-check "https://chatgpt.com/" &
-curl -s http://127.0.0.1:9222/json/version
+curl -sL http://127.0.0.1:9222/json/version
 ```
 
 Un chat par famille. Joindre en référence de rendu la slide de galerie correspondante depuis `../assets/chat-a1-184/`, et le dire explicitement : « ceci est ma référence de rendu absolue ». Le prompt décrit le sujet de la colonne `alt`, jamais un texte à écrire dans l'image.
@@ -779,7 +779,7 @@ Attendu : 16 lignes `ok`, `images_urls.json` à 16 entrées.
 ```bash
 python3 porter_bandes.py --verifier   # les 6 arbres doivent porter src et alt
 python3 porter_bandes.py --ecrire
-curl -s "https://chateliers.com/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac" \
+curl -sL "https://chateliers.com/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac" \
   | grep -o 'ch-a1-[a-z-]*\.webp' | sort -u
 ```
 
@@ -844,7 +844,7 @@ Attendu : 20 lignes `ok`, `images_urls.json` à 36 entrées.
 
 ```bash
 python3 porter_bandes.py --ecrire
-curl -s "https://chateliers.com/products/hamac-mural" | grep -o 'ch-m3-[a-z-]*\.webp' | sort -u
+curl -sL "https://chateliers.com/products/hamac-mural" | grep -o 'ch-m3-[a-z-]*\.webp' | sort -u
 ```
 
 Attendu : `ch-m3-fixation.webp`, `ch-m3-matieres.webp`, `ch-m3-ou-le-poser.webp`.
@@ -906,7 +906,7 @@ Attendu : 11 lignes `ok`, `images_urls.json` à 47 entrées.
 
 ```bash
 python3 porter_bandes.py --ecrire
-curl -s "https://chateliers.com/products/mur-complet-parcours-hamac" | grep -o 'ch-[a-z0-9-]*\.webp' | sort -u
+curl -sL "https://chateliers.com/products/mur-complet-parcours-hamac" | grep -o 'ch-[a-z0-9-]*\.webp' | sort -u
 ```
 
 Attendu : `ch-bm-contenu.webp`, `ch-bm-mur-fini.webp`, `ch-m1-avant-de-percer.webp`.
@@ -1113,7 +1113,7 @@ Attendu : `verif_fiche.py` toujours à 24/24. Aucune régression sur la fiche v6
 
 ```bash
 python3 push_sections.py sections/ch-fiche.liquid
-curl -s "https://chateliers.com/products/le-massif" | grep -o 'ch-massif-[a-z-]*\.webp' | sort -u | wc -l
+curl -sL "https://chateliers.com/products/le-massif" | grep -o 'ch-massif-[a-z-]*\.webp' | sort -u | wc -l
 ```
 
 Attendu : 6.
@@ -1225,7 +1225,7 @@ Attendu : `12/12`.
 
 ```bash
 python3 push_sections.py --theme=199333577087 sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
-curl -s "https://vzfbgt-k0.myshopify.com/products/planche-murale-sisal-lot-de-2?preview_theme_id=199333577087" \
+curl -sL "https://vzfbgt-k0.myshopify.com/products/planche-murale-sisal-lot-de-2?preview_theme_id=199333577087" \
   | grep -c "Les deux planches"
 ```
 
