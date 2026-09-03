@@ -1,143 +1,195 @@
 {
-  "_source": "Niches/arbre-a-chat/SEO — Carte mots-clés.md, § 7. Aucun mot-clé ne se choisit ici.",
-  "_regles": "title 50-60 car, mot-clé en début. meta 150-160 car. Zéro chiffre non prouvé, zéro superlatif.",
-  "collections": {
-    "arbres-a-chat": {
-      "h1": "Nos arbres à chat en bois, construits comme des meubles",
-      "title": "Arbre à chat en bois massif : la collection",
-      "description": "Des arbres à chat en bois et sisal naturel, pensés pour rester dans un salon. Chaque fiche publie les cotes relevées sur la fiche technique du fournisseur."
-    },
-    "griffoirs": {
-      "h1": "Griffoirs pour chat, sisal et fixation murale",
-      "title": "Griffoir chat en sisal, mural ou sur pied",
-      "description": "Des griffoirs en sisal à poser ou à fixer au mur, là où votre chat griffe déjà. Le sisal prend les griffes, le canapé souffle. Cotes du fabricant publiées."
-    },
-    "arbres-muraux": {
-      "h1": "Arbres à chat muraux : la hauteur sans le sol",
-      "title": "Arbre à chat mural : parcours et hamac",
-      "description": "Parcours, étagères et hamacs à fixer au mur, en bois et sisal naturel. Votre chat gagne de la hauteur, vous ne perdez pas un centimètre de surface au sol."
-    },
-    "accessoires": {
-      "h1": "Herbe à chat et compléments",
-      "title": "Herbe à chat et accessoires pour arbre à chat",
-      "description": "L'herbe à chat séchée et les petits compléments qui aident un arbre, un griffoir ou un parcours à se faire adopter par votre chat dès les premiers jours."
-    },
-    "pieces-de-rechange": {
-      "h1": "Pièces de rechange : ce qui s'use se remplace",
-      "title": "Pièces de rechange pour arbre à chat en sisal",
-      "description": "Le sisal s'use, l'arbre reste. Poteaux et housses vendus à l'unité, pour remplacer ce qui s'abîme au lieu de racheter un meuble entier tous les deux ans."
-    }
+ "_source": "Niches/arbre-a-chat/SEO — Carte mots-clés.md, § 7. Aucun mot-clé ne se choisit ici.",
+ "_regles": "title 50-60 car, mot-clé en début. meta 150-160 car. Zéro chiffre non prouvé, zéro superlatif.",
+ "collections": {
+  "arbres-a-chat": {
+   "h1": "Nos arbres à chat en bois, construits comme des meubles",
+   "title": "Arbre à chat en bois massif : la collection",
+   "description": "Des arbres à chat en bois et sisal naturel, pensés pour rester dans un salon. Chaque fiche publie les cotes relevées sur la fiche technique du fournisseur."
   },
-  "produits": {
-    "le-massif": {
-      "title": "Le Massif : arbre à chat en bois, 144 à 180 cm",
-      "description": "Un arbre à chat construit comme un meuble : structure bois, poteaux gainés de sisal naturel, niche fermée et perchoirs. Hauteur réglable de 144 à 180 cm."
-    },
-    "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac": {
-      "title": "Arbre à chat 184 cm : 7 poteaux sisal, 2 niches",
-      "description": "Un arbre à chat de 184 cm qui tient la hauteur sans occuper le salon : 53 sur 43 cm au sol, huit niveaux, deux niches fermées, un hamac et sept poteaux sisal."
-    },
-    "arbre-a-chat-170-cm-multi-niveaux": {
-      "title": "Arbre à chat 170 cm multi-niveaux, sisal",
-      "description": "Un arbre à chat de 170 cm pour un chat qui veut dominer la pièce sans prendre la place d'un meuble. Plusieurs niveaux, poteaux habillés de sisal naturel."
-    },
-    "arbre-a-chat-du-sol-au-plafond-5-niveaux": {
-      "title": "Arbre à chat du sol au plafond, 5 niveaux",
-      "description": "Un arbre à chat qui se cale entre le sol et le plafond : votre chat monte, votre surface au sol ne bouge pas. Hauteur réglable, se démonte sans percer le mur."
-    },
-    "arbre-a-chat-compact-2-configurations": {
-      "title": "Arbre à chat compact, 2 configurations",
-      "description": "Un arbre à chat compact qui passe partout : assez d'espace pour un chat adulte, assez discret pour un salon. Deux configurations selon la place disponible."
-    },
-    "arbre-a-chat-multi-niveaux-double-niche": {
-      "title": "Arbre à chat multi-niveaux, double niche",
-      "description": "Deux niches fermées sur le même arbre à chat, donc deux chats qui ne se disputent pas la même cachette. Poteaux à gratter en sisal et perchoir supérieur."
-    },
-    "arbre-a-chat-nid-ferme-entree-de-gamme": {
-      "title": "Arbre à chat avec nid fermé, premier prix",
-      "description": "Un premier arbre à chat pour un chaton ou un petit espace : nid fermé, cadre d'escalade et surface à gratter. Il fait le travail sans faire l'événement."
-    },
-    "griffoir-mural-sisal-forme-souris": {
-      "title": "Griffoir mural chat en sisal, forme souris",
-      "description": "Un griffoir mural en sisal naturel, forme souris, à fixer à la hauteur où le chat s'étire. Il protège la cloison et se combine aux autres motifs de la gamme."
-    },
-    "griffoir-mural-sisal-forme-feuille": {
-      "title": "Griffoir mural chat en sisal, forme feuille",
-      "description": "Un griffoir mural en sisal naturel, forme feuille, qui se pose à la verticale là où le chat griffe debout. Il ressemble à un objet, pas à un accessoire."
-    },
-    "griffoir-vertical-42-cm-base-stable": {
-      "title": "Griffoir vertical 42 cm, base large et stable",
-      "description": "Un griffoir vertical de 42 cm à poser là où le chat griffe déjà, à côté du canapé. Corde de sisal naturel, base large pour qu'il ne bascule pas quand il tire."
-    },
-    "planche-murale-sisal-lot-de-2": {
-      "title": "Planches murales en sisal pour chat, lot de 2",
-      "description": "Deux planches murales en sisal à poser côte à côte ou l'une au-dessus de l'autre, pour couvrir la zone que votre chat a choisie pour faire ses griffes."
-    },
-    "parcours-mural-5-elements": {
-      "title": "Parcours mural pour chat en pin massif",
-      "description": "Un parcours mural en pin massif : maisonnette fermée, poteau sisal, échelle et étagères. Votre chat gagne de la hauteur, vous ne perdez rien au sol du tout."
-    },
-    "parcours-mural-3-elements": {
-      "title": "Parcours mural pour chat en bois, 3 éléments",
-      "description": "Un parcours mural en bois qui relie deux murs : pont suspendu, échelle, cachette fermée et lit mural, pour un chat qui tourne en rond dans un appartement."
-    },
-    "hamac-mural": {
-      "title": "Hamac mural pour chat, près de la fenêtre",
-      "description": "Un hamac mural en bois et textile, à fixer à hauteur de fenêtre si vous le pouvez. C'est la place que les chats choisissent d'eux-mêmes dans une pièce."
-    },
-    "poteau-sisal-de-rechange": {
-      "title": "Poteau sisal de rechange pour arbre à chat",
-      "description": "Le sisal s'use, l'arbre reste. Le poteau de rechange se remplace en deux vis et cinq minutes, au lieu de jeter un arbre à chat entier tous les deux ans."
-    },
-    "herbe-a-chat-sechee": {
-      "title": "Herbe à chat séchée pour griffoir et arbre",
-      "description": "De l'herbe à chat séchée à saupoudrer sur un griffoir ou sur un arbre neuf. C'est ce qui décide un chat à s'y intéresser pendant les tout premiers jours."
-    },
-    "jouet-a-macher-a-lherbe-a-chat": {
-      "title": "Jouet à mâcher pour chat garni d'herbe à chat",
-      "description": "Un petit jouet à mâcher garni d'herbe à chat, qui émet un son quand le chat le mord, et qui l'occupe seul. Offert pour toute commande d'un arbre à chat."
-    },
-    "bundle-salon": {
-      "title": "Le Massif et son griffoir vertical en sisal",
-      "description": "L'arbre à chat Le Massif accompagné d'un griffoir vertical en sisal naturel : un point de griffade de plus au salon, en complément de l'arbre lui-même."
-    },
-    "bundle-durabilite": {
-      "title": "Le Massif avec son kit de pièces d'usure",
-      "description": "L'arbre à chat Le Massif avec deux poteaux de rechange et une housse lavable. Ce qui porte ne bouge pas, ce qui s'use se remplace à l'unité, sans tout jeter."
-    },
-    "composition-feuille-souris": {
-      "title": "Griffoirs muraux en sisal, feuille et souris",
-      "description": "Les deux motifs, feuille et souris, posés ensemble sur la zone que le chat griffe déjà. Une composition murale en sisal, pas un empilement d'accessoires."
-    },
-    "mur-complet-parcours-hamac": {
-      "title": "Mur complet pour chat : parcours et hamac mural",
-      "description": "Le parcours mural en pin massif prolongé d'un hamac fixé à hauteur de fenêtre : le trajet, la griffade et la sieste réunis sur un seul mur de votre salon."
-    }
+  "griffoirs": {
+   "h1": "Griffoirs pour chat, sisal et fixation murale",
+   "title": "Griffoir chat en sisal, mural ou sur pied",
+   "description": "Des griffoirs en sisal à poser ou à fixer au mur, là où votre chat griffe déjà. Le sisal prend les griffes, le canapé souffle. Cotes du fabricant publiées."
   },
-  "pages": {
-    "guide-maine-coon": {
-      "title": "Arbre à chat Maine Coon : lequel choisir",
-      "description": "Charge par plateau, diamètre des poteaux, taille réelle des couchages : les trois critères qui comptent pour choisir un arbre à chat adapté à un Maine Coon."
-    },
-    "guide-7-premiers-jours": {
-      "title": "Les sept premiers jours de votre arbre à chat",
-      "description": "Sept gestes pour qu'un arbre à chat neuf soit adopté au lieu d'être ignoré : où le poser, quand sortir l'herbe à chat, et ce qu'il faut regarder chez le chat."
-    },
-    "notre-histoire": {
-      "title": "Chateliers : trois chats et un canapé en moins, l'histoire",
-      "description": "Pourquoi cette boutique existe : trois chats, des arbres achetés qui ont mal vieilli, et deux choses qui m'ont agacé assez pour ouvrir un site de vente."
-    },
-    "questions-frequentes": {
-      "title": "Questions fréquentes sur nos arbres à chat",
-      "description": "Livraison, montage, fixation au mur, entretien du sisal et retours sous quatorze jours : les réponses aux questions qu'on nous pose avant de commander."
-    },
-    "livraison": {
-      "title": "Livraison de votre arbre à chat en France",
-      "description": "Comment se passe la préparation et l'acheminement de votre commande, et ce que nous refusons d'annoncer comme délai tant que nous ne l'avons pas mesuré."
-    },
-    "retours": {
-      "title": "Retours et rétractation sous quatorze jours",
-      "description": "Votre droit de rétractation de quatorze jours, la procédure de retour, qui prend en charge les frais et sous quel délai le remboursement vous est versé."
-    }
+  "arbres-muraux": {
+   "h1": "Arbres à chat muraux : la hauteur sans le sol",
+   "title": "Arbre à chat mural : parcours et hamac",
+   "description": "Parcours, étagères et hamacs à fixer au mur, en bois et sisal naturel. Votre chat gagne de la hauteur, vous ne perdez pas un centimètre de surface au sol."
+  },
+  "accessoires": {
+   "h1": "Herbe à chat et compléments",
+   "title": "Herbe à chat et accessoires pour arbre à chat",
+   "description": "L'herbe à chat séchée et les petits compléments qui aident un arbre, un griffoir ou un parcours à se faire adopter par votre chat dès les premiers jours."
+  },
+  "pieces-de-rechange": {
+   "h1": "Pièces détachées pour arbre à chat",
+   "title": "Pièce détachée arbre à chat : poteau sisal",
+   "description": "Le sisal s'use, l'arbre reste. La pièce détachée d'arbre à chat se remplace à l'unité, en deux vis et cinq minutes, plutôt que de racheter un meuble entier."
   }
+ },
+ "produits": {
+  "le-massif": {
+   "title": "Le Massif : arbre à chat en bois, 144 à 180 cm",
+   "description": "Un arbre à chat construit comme un meuble : structure bois, poteaux gainés de sisal naturel, niche fermée et perchoirs. Hauteur réglable de 144 à 180 cm."
+  },
+  "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac": {
+   "title": "Arbre à chat 184 cm : 7 poteaux sisal, 2 niches",
+   "description": "Un arbre à chat de 184 cm qui tient la hauteur sans occuper le salon : 53 sur 43 cm au sol, huit niveaux, deux niches fermées, un hamac et sept poteaux sisal."
+  },
+  "arbre-a-chat-170-cm-multi-niveaux": {
+   "title": "Arbre à chat 170 cm multi-niveaux, sisal",
+   "description": "Un arbre à chat de 170 cm pour un chat qui veut dominer la pièce sans prendre la place d'un meuble. Plusieurs niveaux, poteaux habillés de sisal naturel."
+  },
+  "arbre-a-chat-du-sol-au-plafond-5-niveaux": {
+   "title": "Arbre à chat du sol au plafond, 5 niveaux",
+   "description": "Un arbre à chat qui se cale entre le sol et le plafond : votre chat monte, votre surface au sol ne bouge pas. Hauteur réglable, se démonte sans percer le mur."
+  },
+  "arbre-a-chat-compact-2-configurations": {
+   "title": "Petit arbre à chat compact, 2 configurations",
+   "description": "Un arbre à chat compact qui passe partout : assez d'espace pour un chat adulte, assez discret pour un salon. Deux configurations selon la place disponible."
+  },
+  "arbre-a-chat-multi-niveaux-double-niche": {
+   "title": "Arbre à chat pour 2 chats : double niche fermée",
+   "description": "Deux niches fermées sur le même arbre à chat, donc deux chats qui ne se disputent pas la même cachette. Poteaux à gratter en sisal et perchoir supérieur."
+  },
+  "arbre-a-chat-nid-ferme-entree-de-gamme": {
+   "title": "Arbre à chat avec nid fermé, premier prix",
+   "description": "Un premier arbre à chat pour un chaton ou un petit espace : nid fermé, cadre d'escalade et surface à gratter. Il fait le travail sans faire l'événement."
+  },
+  "griffoir-mural-sisal-forme-souris": {
+   "title": "Griffoir mural chat en sisal, forme souris",
+   "description": "Un griffoir mural en sisal naturel, forme souris, à fixer à la hauteur où le chat s'étire. Il protège la cloison et se combine aux autres motifs de la gamme."
+  },
+  "griffoir-mural-sisal-forme-feuille": {
+   "title": "Griffoir mural chat en sisal, forme feuille",
+   "description": "Un griffoir mural en sisal naturel, forme feuille, qui se pose à la verticale là où le chat griffe debout. Il ressemble à un objet, pas à un accessoire."
+  },
+  "griffoir-vertical-42-cm-base-stable": {
+   "title": "Griffoir vertical 42 cm, base large et stable",
+   "description": "Un griffoir vertical de 42 cm à poser là où le chat griffe déjà, à côté du canapé. Corde de sisal naturel, base large pour qu'il ne bascule pas quand il tire."
+  },
+  "planche-murale-sisal-lot-de-2": {
+   "title": "Planches murales en sisal pour chat, lot de 2",
+   "description": "Deux planches murales en sisal à poser côte à côte ou l'une au-dessus de l'autre, pour couvrir la zone que votre chat a choisie pour faire ses griffes."
+  },
+  "parcours-mural-5-elements": {
+   "title": "Parcours mural pour chat en pin massif",
+   "description": "Un parcours mural en pin massif : maisonnette fermée, poteau sisal, échelle et étagères. Votre chat gagne de la hauteur, vous ne perdez rien au sol du tout."
+  },
+  "parcours-mural-3-elements": {
+   "title": "Parcours mural pour chat en bois, 3 éléments",
+   "description": "Un parcours mural en bois qui relie deux murs : pont suspendu, échelle, cachette fermée et lit mural, pour un chat qui tourne en rond dans un appartement."
+  },
+  "hamac-mural": {
+   "title": "Hamac mural pour chat, près de la fenêtre",
+   "description": "Un hamac mural en bois et textile, à fixer à hauteur de fenêtre si vous le pouvez. C'est la place que les chats choisissent d'eux-mêmes dans une pièce."
+  },
+  "poteau-sisal-de-rechange": {
+   "title": "Poteau sisal de rechange pour arbre à chat",
+   "description": "Le sisal s'use, l'arbre reste. Le poteau de rechange se remplace en deux vis et cinq minutes, au lieu de jeter un arbre à chat entier tous les deux ans."
+  },
+  "herbe-a-chat-sechee": {
+   "title": "Herbe à chat séchée pour griffoir et arbre",
+   "description": "De l'herbe à chat séchée à saupoudrer sur un griffoir ou sur un arbre neuf. C'est ce qui décide un chat à s'y intéresser pendant les tout premiers jours."
+  },
+  "jouet-a-macher-a-lherbe-a-chat": {
+   "title": "Jouet à mâcher pour chat garni d'herbe à chat",
+   "description": "Un petit jouet à mâcher garni d'herbe à chat, qui émet un son quand le chat le mord, et qui l'occupe seul. Offert pour toute commande d'un arbre à chat."
+  },
+  "bundle-salon": {
+   "title": "Le Massif et son griffoir vertical en sisal",
+   "description": "L'arbre à chat Le Massif accompagné d'un griffoir vertical en sisal naturel : un point de griffade de plus au salon, en complément de l'arbre lui-même."
+  },
+  "bundle-durabilite": {
+   "title": "Le Massif avec son kit de pièces d'usure",
+   "description": "L'arbre à chat Le Massif avec deux poteaux de rechange et une housse lavable. Ce qui porte ne bouge pas, ce qui s'use se remplace à l'unité, sans tout jeter."
+  },
+  "composition-feuille-souris": {
+   "title": "Griffoirs muraux en sisal, feuille et souris",
+   "description": "Les deux motifs, feuille et souris, posés ensemble sur la zone que le chat griffe déjà. Une composition murale en sisal, pas un empilement d'accessoires."
+  },
+  "mur-complet-parcours-hamac": {
+   "title": "Mur complet pour chat : parcours et hamac mural",
+   "description": "Le parcours mural en pin massif prolongé d'un hamac fixé à hauteur de fenêtre : le trajet, la griffade et la sieste réunis sur un seul mur de votre salon."
+  },
+  "bundle-salon-184": {
+   "title": "Bundle Salon · Arbre 184 cm + griffoir vertical",
+   "description": "L'arbre à chat 184 cm, huit niveaux et sept poteaux sisal, avec le griffoir vertical sisal de 42 cm : 199 € au lieu de 228 € séparément. Livraison offerte."
+  },
+  "bundle-salon-170": {
+   "title": "Bundle Salon · Arbre 170 cm + griffoir vertical",
+   "description": "L'arbre à chat 170 cm multi-niveaux et ses poteaux sisal, avec le griffoir vertical sisal de 42 cm : 229 € au lieu de 258 € séparément. Livraison offerte."
+  },
+  "bundle-salon-sol-plafond": {
+   "title": "Bundle Salon · Arbre sol-plafond + griffoir",
+   "description": "L'arbre à chat du sol au plafond, cinq niveaux et poteaux sisal, avec le griffoir vertical de 42 cm : 179 € au lieu de 208 € séparément. Livraison offerte."
+  },
+  "bundle-salon-compact": {
+   "title": "Bundle Salon · Arbre compact + griffoir sisal",
+   "description": "L'arbre à chat compact, deux configurations possibles, avec le griffoir vertical sisal de 42 cm : 159 € au lieu de 188 € séparément. Livraison offerte."
+  },
+  "bundle-salon-double-niche": {
+   "title": "Bundle Salon · Arbre double niche + griffoir",
+   "description": "L'arbre à chat multi-niveaux à double niche et le griffoir vertical sisal de 42 cm, vendus ensemble à 169 € au lieu de 198 € séparément. Livraison offerte."
+  },
+  "bundle-salon-nid-ferme": {
+   "title": "Bundle Salon · Le nid fermé + griffoir vertical",
+   "description": "Le nid fermé d'entrée de gamme et le griffoir vertical sisal de 42 cm, ensemble à 129 € au lieu de 158 € séparément. Livraison offerte sur l'ensemble."
+  },
+  "coin-sieste-planches-hamac": {
+   "title": "Le coin sieste · planches sisal + hamac mural",
+   "description": "Deux planches de griffade en sisal et un hamac mural en coton, réunis sur le même mur : le coin sieste complet pour le chat à 82,90 €, livraison offerte."
+  }
+ },
+ "pages": {
+  "guide-maine-coon": {
+   "title": "Arbre à chat Maine Coon : lequel choisir",
+   "description": "Charge par plateau, diamètre des poteaux, taille réelle des couchages : les trois critères qui comptent pour choisir un arbre à chat adapté à un Maine Coon."
+  },
+  "guide-7-premiers-jours": {
+   "title": "Les sept premiers jours de votre arbre à chat",
+   "description": "Sept gestes pour qu'un arbre à chat neuf soit adopté au lieu d'être ignoré : où le poser, quand sortir l'herbe à chat, et ce qu'il faut regarder chez le chat."
+  },
+  "notre-histoire": {
+   "title": "Chateliers : trois chats et un canapé en moins, l'histoire",
+   "description": "Pourquoi cette boutique existe : trois chats, des arbres achetés qui ont mal vieilli, et deux choses qui m'ont agacé assez pour ouvrir un site de vente."
+  },
+  "questions-frequentes": {
+   "title": "Questions fréquentes sur nos arbres à chat",
+   "description": "Livraison, montage, fixation au mur, entretien du sisal et retours sous quatorze jours : les réponses aux questions qu'on nous pose avant de commander."
+  },
+  "livraison": {
+   "title": "Livraison de votre arbre à chat en France",
+   "description": "Comment se passe la préparation et l'acheminement de votre commande, et ce que nous refusons d'annoncer comme délai tant que nous ne l'avons pas mesuré."
+  },
+  "retours": {
+   "title": "Retours et rétractation sous quatorze jours",
+   "description": "Votre droit de rétractation de quatorze jours, la procédure de retour, qui prend en charge les frais et sous quel délai le remboursement vous est versé."
+  },
+  "contact": {
+   "title": "Contact : une question sur votre arbre à chat",
+   "description": "Une question sur un arbre à chat, une commande en cours ou une pièce de rechange ? Écrivez à contact@chateliers.com, on vous répond par mail, en français."
+  },
+  "cgv": {
+   "title": "Conditions générales de vente, prix et paiement",
+   "description": "Les conditions générales de vente de la boutique : commande, prix en euros TTC, paiement sécurisé, livraison, droit de rétractation et garanties légales."
+  },
+  "cgu": {
+   "title": "Conditions générales d'utilisation du site",
+   "description": "Les conditions générales d'utilisation du site chateliers.com : accès au service, compte client, propriété intellectuelle et responsabilités de chacun."
+  },
+  "mentions-legales": {
+   "title": "Mentions légales du site chateliers.com",
+   "description": "Les mentions légales du site chateliers.com : identité de l'éditeur, hébergeur, coordonnées de contact, données personnelles et propriété intellectuelle."
+  },
+  "confidentialite": {
+   "title": "Politique de confidentialité des données",
+   "description": "La politique de confidentialité de Chateliers : quelles données personnelles sont collectées, pour quoi faire, combien de temps, et comment exercer vos droits."
+  },
+  "suivi-de-commande": {
+   "title": "Suivi de commande : où en est votre colis",
+   "description": "Suivez votre commande Chateliers : entrez votre numéro de commande ou votre adresse mail pour situer votre colis, de la préparation à la livraison chez vous."
+  }
+ }
 }

@@ -208,6 +208,14 @@ bundle:
   - "CROSS-SELL (collections) : griffoirs · arbres muraux · hamac de fenêtre (« gros succès du
      hamac de fenêtre chez moi » — verbatim r/france)"
   - "EXCLUS malgré le signal Amazon : litière, transport, alimentation — hors mission § 0"
+  - "RÈGLE D'ÉCHELLE (2026-09-03, analyse concurrentielle + persona) : une formule affichée sur une
+     fiche coûte AU PLUS ~×2 le prix de cette fiche, échelle croissante si deux options. Le sens du
+     bundle suit l'attach (arbre → griffoir, jamais l'inverse : le 279 € sur la fiche griffoir 59 €
+     était une ancre cassée). Bundles vivants : 7 packs Salon (arbre +30 €, griffoir à 30 € au lieu
+     de 59), Composition 71,90, Coin sieste 82,90, Duo canapé 89,90, Pack parcours-3 + hamac 154,90,
+     Mur complet 184,90. Mode option seule : aucun bundle en collection ni à l'accueil, ils
+     n'existent que comme formule sur la fiche de leur composant porteur. Accessoires ≤ 15 € :
+     jamais de bundle, ce sont les bumps et les offerts."
 garantie: "Satisfait ou remboursé 30 jours (retour étendu au-delà des 14 j légaux) ⛔ commande test
   d'abord — la garantie remplace la preuve sociale du store neuf (méthode offres § 3.e) ; standard
   marché (Svato 30 j, Amazon 30 j) : 14 j seul serait SOUS-standard. Coût intégré au plancher.

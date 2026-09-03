@@ -97,7 +97,7 @@ def main():
 
     print(f"{len(plan)} ecriture(s) prevue(s), {len(refuses)} refus, {len(absents)} introuvable(s)\n")
     for c, h, _, v in plan:
-        rendu = len(v["title"]) + SUFFIXE_BOUTIQUE
+        rendu = len(v["title"]) + (0 if "Chateliers" in v["title"] else SUFFIXE_BOUTIQUE)
         marque = " +h1" if "h1" in v else ""
         print(f"  {c[:4]:5} {h:52} title {rendu:>3}  meta {len(v['description']):>3}{marque}")
     for r in refuses:

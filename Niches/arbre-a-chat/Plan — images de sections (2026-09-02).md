@@ -32,8 +32,14 @@ Elles s'appliquent à toutes les tâches, sans être répétées.
 - Nommage : `ch-<cle>-<sujet>.webp`. Jamais un nom généré par Shopify.
 - Génération : toujours avec au moins une image existante du site jointe en référence de rendu. Le text2img pur est refusé.
 - Quota ChatGPT Plus : environ 90 générations par jour, 3 à 12 minutes par image. La limite arrive comme une réponse texte normale, pas comme une erreur : toujours lire la fin du fil avant de conclure à une panne.
-- Poussée de thème : `python3 push_sections.py --theme=<id apercu> sections/<fichier>` d'abord, jamais directement en ligne.
+- Poussée de thème : `python3 push_sections.py --theme=<id apercu> sections/<fichier>` d'abord. La mise en ligne vient ensuite, explicitement, et le socle a la sienne en tête de la vague 1.
+- Vérification sur un thème d'aperçu : **toujours par session à cookie**, jamais par `preview_theme_id` dans l'URL de la fiche. Recette à la tâche 1, étape 5.
+- Téléversement idempotent : `televerser()` demande d'abord à Files si le nom existe et rend son URL au lieu de renvoyer. Relancer une vague interrompue ne crée donc aucun doublon suffixé, même si `images_urls.json` a été perdu.
+- Contrôle avant envoi : `televerser()` refuse une extension autre que `.webp`, un fichier au-dessus de 250 Ko, et des cotes qui ne sont pas celles du gabarit **nommé à l'appel**. Les gestes de vague nomment toujours leur gabarit.
 - Commit après chaque tâche, message en français, sans tiret cadratin.
+
+> [!note] Le repli ne se paie pas en `format:`, mesuré le 02/09
+> La branche de repli sert `image_url: width: 2400` et `width: 1200`, calées sur le gabarit comme la spec § 9 le demande. Le CDN Shopify sert déjà du WebP par négociation de contenu dès que le client annonce `Accept: image/webp`, ce que fait tout navigateur, et le paramètre `format=webp` n'y change rien : sur `04-coton.png`, 145 782 octets en `width=1040` contre 166 212 en `width=1200`, à l'octet près avec ou sans `format=webp`. Le surcoût réel du repli élargi est donc d'environ 20 Ko par fente carrée et de zéro sur la fente large, dont la source est plus petite que 2400 px. Un relevé fait sans en-tête `Accept` mesure le PNG que personne ne reçoit et multiplie l'écart par dix. Ne pas ajouter `format: 'webp'` : le paramètre est inerte, seul `format=jpg` est honoré par ce CDN.
 
 ---
 
@@ -175,12 +181,29 @@ Attendu : `4/4`, code 0.
 
 - [ ] **Étape 5 : pousser sur un thème d'aperçu et regarder une fiche non migrée**
 
+`preview_theme_id` posé dans l'URL d'une fiche est ignoré par Shopify : la réponse est celle du thème en ligne, octet pour octet. Il faut une session, c'est-à-dire un cookie posé sur la racine du domaine puis renvoyé sur la fiche.
+
 ```bash
 python3 push_sections.py --theme=199333577087 sections/ch-fiche-socle.liquid
-curl -sL "https://vzfbgt-k0.myshopify.com/products/hamac-mural?preview_theme_id=199333577087" | grep -c "ch-so-carre"
+jar=$(mktemp)
+curl -s -o /dev/null -c "$jar" "https://chateliers.com/?preview_theme_id=199333577087"
+curl -s -b "$jar" "https://chateliers.com/products/hamac-mural" \
+  | grep -o '<img src="[^"]*"[^>]*class="ch-so-[a-z]*"' | grep -o 'width=[0-9]*' | sort | uniq -c
 ```
 
-Attendu : au moins 2. Une fiche non migrée doit rendre exactement comme avant : le repli fonctionne.
+Attendu : `2 width=1200` et `1 width=2400`. Ce sont les largeurs que seul le socle patché demande, sur une fiche non migrée qui passe donc par le repli.
+
+Témoin obligatoire, sans le cookie, à quatre secondes d'intervalle pour ne pas se faire jeter par le throttle :
+
+```bash
+curl -sL "https://chateliers.com/products/hamac-mural?preview_theme_id=199333577087" \
+  | grep -o '<img src="[^"]*"[^>]*class="ch-so-[a-z]*"' | grep -o 'width=[0-9]*' | sort | uniq -c
+```
+
+Attendu : `2 width=1040` et `1 width=1400`, les largeurs d'avant le patch. Si les deux commandes rendent la même chose, la session d'aperçu n'a pas pris et l'étape ne prouve rien.
+
+> [!warning] Ne jamais compter un nom de classe
+> `grep -c "ch-so-carre"` rend 5 sur la page **non patchée** : la feuille de style porte le même nom. Une vérification bâtie dessus aurait donné PASS sur le code d'avant. Un grep de vérification porte sur une chaîne que seul le code patché produit, jamais sur un nom partagé avec le CSS.
 
 - [ ] **Étape 6 : commit**
 
@@ -608,7 +631,7 @@ def _porte_src():
 - [ ] **Étape 2 : lancer, vérifier que ça échoue**
 
 Lancer : `python3 verif_images.py`
-Attendu : `4/5`, le nouveau check en ECHEC.
+Attendu : le nouveau check en ECHEC, les autres passants.
 
 - [ ] **Étape 3 : modifier `porter_bandes.py`**
 
@@ -655,7 +678,7 @@ Toujours dans `construire()`, la branche `if b["type"] != "faq":` des lignes 127
 - [ ] **Étape 4 : lancer les deux vérifications**
 
 Lancer : `python3 verif_images.py`
-Attendu : `5/5`.
+Attendu : tous les checks passants.
 
 Lancer : `python3 porter_bandes.py --verifier`
 Attendu : l'appariement par alt passe comme avant, et aucune bande ne porte encore de `src` puisque `images_urls.json` est absent. C'est le comportement voulu : le repli tient tant qu'aucune image n'est téléversée.
@@ -678,6 +701,27 @@ git commit -m "feat(arbre-a-chat): porter_bandes pose src et alt quand l'image d
 **Interfaces :**
 - Consomme : `images_sections.BANDES`, `televerser_images.televerser`.
 - Produit : 16 entrées dans `images_urls.json`, fichier vers URL CDN.
+
+- [ ] **Étape 0 : mettre le socle en ligne, une seule fois, avant tout `--ecrire`**
+
+La tâche 1 n'a poussé `ch-fiche-socle.liquid` que vers le thème d'aperçu. Tant que le thème MAIN porte l'ancienne version, il ignore `b.src` : les 16 images de cette vague seraient téléversées, référencées dans les métachamps, et invisibles. Cette étape passe en tête de la vague 1, et elle ne se repasse pas aux vagues suivantes.
+
+```bash
+cd "Niches/arbre-a-chat/build-theme"
+python3 verif_images.py
+python3 push_sections.py sections/ch-fiche-socle.liquid
+```
+
+Attendu : `6/6` d'abord, puis le nom du thème MAIN et `1 fichier(s) pousse(s)`. `push_sections.py` sans `--theme` vise le thème en ligne, c'est ici le geste voulu.
+
+Contrôler qu'une fiche non migrée rend toujours ses trois images, sur le thème en ligne cette fois :
+
+```bash
+curl -s "https://chateliers.com/products/hamac-mural" \
+  | grep -o '<img src="[^"]*"[^>]*class="ch-so-[a-z]*"' | grep -o 'width=[0-9]*' | sort | uniq -c
+```
+
+Attendu : `2 width=1200` et `1 width=2400`. Ce sont les largeurs du socle patché, servies par le repli. Si ce sont `1040` et `1400`, la poussée n'a pas pris et la vague ne doit pas commencer.
 
 - [ ] **Étape 1 : lister ce qui est à produire**
 
@@ -758,14 +802,14 @@ from televerser_images import televerser
 
 urls_p = Path("images_urls.json")
 urls = json.loads(urls_p.read_text(encoding="utf-8")) if urls_p.exists() else {}
-for (c, i), (_, _, alt) in BANDES.items():
+for (c, i), (_, gabarit, alt) in BANDES.items():
     if c[0] != "a":
         continue
     f = fichier_de(c, i)
     if f in urls:
         continue
     chemin = Path("..") / "assets" / "sections" / f
-    url, _fid = televerser(chemin, alt)
+    url, _fid = televerser(chemin, alt, gabarit)
     urls[f] = url
     print("ok", f)
     urls_p.write_text(json.dumps(urls, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -774,14 +818,19 @@ EOF
 
 Attendu : 16 lignes `ok`, `images_urls.json` à 16 entrées.
 
+Le gabarit est passé à `televerser()`, jamais deviné : un fichier qui n'est pas un WebP, qui dépasse 250 Ko, ou dont les cotes ne sont pas celles du gabarit nommé est refusé sur place, avant le moindre appel réseau. Une vague coupée en route se relance telle quelle : les fichiers déjà dans `images_urls.json` sont sautés, et pour les autres `televerser()` demande à Files si le nom existe déjà avant d'envoyer. Aucun doublon suffixé, même si le journal a été perdu.
+
 - [ ] **Étape 6 : écrire les métachamps et vérifier en ligne**
 
 ```bash
-python3 porter_bandes.py --verifier   # les 6 arbres doivent porter src et alt
-python3 porter_bandes.py --ecrire
+python3 porter_bandes.py --handles=a1,a2,a3,a4,a5,a6 --verifier
+python3 porter_bandes.py --handles=a1,a2,a3,a4,a5,a6 --ecrire
 curl -sL "https://chateliers.com/products/arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac" \
   | grep -o 'ch-a1-[a-z-]*\.webp' | sort -u
+python3 verif_images.py
 ```
+
+`--handles` n'est pas décoratif. Sans lui, `--ecrire` réécrit les 20 fiches, et cette vague emporterait toute édition de `specs_maquettes` ou de `nettoyer_copy` faite entre-temps par une autre session. Une vague n'écrit que ce qu'elle vient de pourvoir.
 
 Attendu : `ch-a1-deux-chats.webp`, `ch-a1-emprise.webp`, `ch-a1-matieres.webp`.
 
@@ -843,8 +892,9 @@ Attendu : 20 lignes `ok`, `images_urls.json` à 36 entrées.
 - [ ] **Étape 6 : écrire et vérifier**
 
 ```bash
-python3 porter_bandes.py --ecrire
+python3 porter_bandes.py --handles=g1,g3,g4,g5,m1,m2,m3 --ecrire
 curl -sL "https://chateliers.com/products/hamac-mural" | grep -o 'ch-m3-[a-z-]*\.webp' | sort -u
+python3 verif_images.py
 ```
 
 Attendu : `ch-m3-fixation.webp`, `ch-m3-matieres.webp`, `ch-m3-ou-le-poser.webp`.
@@ -905,8 +955,9 @@ Attendu : 11 lignes `ok`, `images_urls.json` à 47 entrées.
 - [ ] **Étape 6 : écrire et vérifier**
 
 ```bash
-python3 porter_bandes.py --ecrire
+python3 porter_bandes.py --handles=bs,bd,bc,bm --ecrire
 curl -sL "https://chateliers.com/products/mur-complet-parcours-hamac" | grep -o 'ch-[a-z0-9-]*\.webp' | sort -u
+python3 verif_images.py
 ```
 
 Attendu : `ch-bm-contenu.webp`, `ch-bm-mur-fini.webp`, `ch-m1-avant-de-percer.webp`.
@@ -967,7 +1018,8 @@ Attendu : 9 lignes `ok`, `images_urls.json` à 56 entrées.
 - [ ] **Étape 6 : écrire et vérifier que les 20 fiches à socle sont migrées**
 
 ```bash
-python3 porter_bandes.py --ecrire
+python3 porter_bandes.py --handles=b1,j1,p1 --ecrire
+python3 verif_images.py
 python3 - <<'EOF'
 import json, subprocess
 q = '{ products(first:50){ nodes { handle metafield(namespace:"fiche", key:"bandes"){ value } } } }'
@@ -1072,7 +1124,7 @@ for _cle, (f, g, alt) in MASSIF.items():
     im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
     x, y = (im.width - w) // 2, (im.height - h) // 2
     im.crop((x, y, x + w, y + h)).save(out / f, "WEBP", quality=82, method=6)
-    urls[f] = televerser(out / f, alt)[0]
+    urls[f] = televerser(out / f, alt, g)[0]
     print("ok", f, (out / f).stat().st_size // 1024, "Ko")
     urls_p.write_text(json.dumps(urls, ensure_ascii=False, indent=1), encoding="utf-8")
 EOF
@@ -1100,7 +1152,7 @@ Ne pas toucher aux lignes 64 et 502 : ce sont les slides de galerie, hors périm
 - [ ] **Étape 6 : lancer les checks et pousser**
 
 Lancer : `python3 verif_images.py`
-Attendu : `8/8`.
+Attendu : `9/9`. Le socle en portait 6 après la passe de correction du 02/09, les trois checks du Massif s'y ajoutent.
 
 ```bash
 python3 push_sections.py --theme=199333577087 sections/ch-fiche.liquid
@@ -1221,7 +1273,7 @@ Dans `sections/ch-fiche.liquid`, faire de même lignes 107 et 115 pour la sangle
 - [ ] **Étape 6 : lancer les checks et vérifier la fiche des planches**
 
 Lancer : `python3 verif_images.py`
-Attendu : `12/12`.
+Attendu : `13/13`.
 
 ```bash
 python3 push_sections.py --theme=199333577087 sections/ch-fiche-produit.liquid sections/ch-fiche.liquid

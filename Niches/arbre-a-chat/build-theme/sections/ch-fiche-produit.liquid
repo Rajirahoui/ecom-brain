@@ -31,12 +31,12 @@
     {% assign gar_texte = "Trente jours pour qu'il choisisse l'arbre. S'il préfère le canapé, on organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "l'arbre" %}{% assign seul_label = "L'arbre seul" %}
   {% when 'mural' %}
-    {% assign fil_url = '/collections/arbres-muraux' %}{% assign fil_nom = 'Arbres muraux' %}
+    {% assign fil_url = '/collections/arbres-muraux' %}{% assign fil_nom = 'Arbres à chat muraux' %}
     {% assign gar_titre = "Il ne l'adopte pas ? On le reprend, port compris." %}
     {% assign gar_texte = "Trente jours pour qu'il monte au mur. Sinon on organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "le parcours" %}{% assign seul_label = "Le parcours seul" %}
   {% when 'griffoir' %}
-    {% assign fil_url = '/collections/griffoirs' %}{% assign fil_nom = 'Griffoirs' %}
+    {% assign fil_url = '/collections/griffoirs' %}{% assign fil_nom = 'Griffoirs pour chat' %}
     {% assign gar_titre = "Il ne s'en sert pas ? On le reprend, port compris." %}
     {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "le griffoir" %}{% assign seul_label = "À l'unité" %}
@@ -46,7 +46,7 @@
     {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "le sisal neuf" %}{% assign seul_label = "À l'unité" %}
   {% when 'accessoire' %}
-    {% assign fil_url = '/collections/accessoires' %}{% assign fil_nom = 'Accessoires' %}
+    {% assign fil_url = '/collections/accessoires' %}{% assign fil_nom = 'Herbe à chat et accessoires' %}
     {% assign gar_titre = "Il n'y touche pas ? On le reprend, port compris." %}
     {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "son coin" %}{% assign seul_label = "À l'unité" %}
@@ -161,7 +161,7 @@
         </div>
         {%- when 'guide' -%}
         <a href="/pages/guide-7-premiers-jours" style="color: inherit;"><div style="display: flex; align-items: center; gap: 11px; padding: 10px 0; border-bottom: 1px solid #E2D7C3;">
-          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v2.webp?v=1788397257&width=128" alt="Livret Les 7 premiers jours pose a plat" width="1200" height="1200" loading="lazy" style="width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v3.webp?v=1788398076&width=128" alt="Guide Les 7 premiers jours, couverture au chaton endormi" width="1200" height="1200" loading="lazy" style="width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
           <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
             <span style="font-size: 14px; font-weight: 600;">Guide « Les 7 premiers jours »</span>
             <span style="font-size: 12.5px; color: #8A7860;">Pour qu'il soit adopté, pas ignoré</span>
@@ -224,9 +224,12 @@
         <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" data-ch-dispo="{{ fv.available }}" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}17px 16px{% else %}13px 16px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
           {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
           <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
+          {%- assign comps = f.metafields.fiche.composants.value -%}
+{%- if comps and comps.size > 1 -%}<div style="display: flex; align-items: center; gap: 3px; flex-shrink: 0;">{%- for c in comps -%}{%- if forloop.first == false -%}<span style="font-size: 13px; font-weight: 700; color: #8A7860;">+</span>{%- endif -%}{%- if c.featured_image -%}<img src="{{ c.featured_image | image_url: width: 80 }}" alt="{{ c.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; background: #FDFBF7;">{%- endif -%}{%- endfor -%}</div>{%- elsif f.featured_image -%}<img src="{{ f.featured_image | image_url: width: 96 }}" alt="" width="48" height="48" loading="lazy" style="width: 48px; height: 48px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
           <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
             <div style="font-size: {% if est_reco %}15.5px{% else %}14.5px{% endif %}; font-weight: 700;">{{ f.title | escape }}</div>
             {%- if soustitre != blank -%}<div style="font-size: 12.5px; color: #5C4B3A;">{{ soustitre }}</div>{%- endif -%}
+            <a href="{{ f.url }}" onclick="event.stopPropagation()" style="font-size: 12px; color: #8A7860; text-decoration: underline; align-self: flex-start;">Voir la fiche du pack</a>
           </div>
           <span style="font-size: {% if est_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if est_reco %}color: #B4532A; {% endif %}white-space: nowrap;">{{ fv.price | money_without_currency }} €</span>
         </div>
@@ -242,6 +245,8 @@
         {%- if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' -%}
         <label data-ch-bloc="bump" style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
           <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" data-cents="{{ herbe_v.price }}" style="width: 18px; height: 18px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+        {%- if herbe.featured_image -%}<img src="{{ herbe.featured_image | image_url: width: 88 }}" alt="" width="44" height="44" loading="lazy" style="width: 44px; height: 44px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+        
           <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
             <span style="font-size: 13.5px; font-weight: 600;">Ajouter l'herbe à chat séchée</span>
             <span style="font-size: 12px; color: #8A7860;">Pour guider votre chat vers {{ bump_vers }} les premiers jours</span>
@@ -274,6 +279,7 @@
         </div>
       </div>
       <div data-ch-bloc="accordeons" style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
+        {%- if desc_reste != blank -%}<details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Description</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-desc-full" style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ desc_reste }}</div></details>{%- endif -%}
         {%- if dims != blank -%}
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Dimensions annoncées par le fabricant</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ dims }}</div></details>
         {%- endif -%}
@@ -392,7 +398,7 @@
       </div>
       {%- when 'guide' -%}
       <a href="/pages/guide-7-premiers-jours" style="color: inherit;"><div style="display: flex; align-items: center; gap: 11px; padding: 12px 0; border-bottom: 1px solid #E2D7C3;">
-        <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v2.webp?v=1788397257&width=128" alt="Livret Les 7 premiers jours pose a plat" width="1200" height="1200" loading="lazy" style="width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+        <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v3.webp?v=1788398076&width=128" alt="Guide Les 7 premiers jours, couverture au chaton endormi" width="1200" height="1200" loading="lazy" style="width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
         <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
           <span style="font-size: 15px; font-weight: 700;">Guide « Les 7 premiers jours »</span>
           <span style="font-size: 13px; color: #5C4B3A;">Pour qu'il soit adopté, pas ignoré</span>
@@ -455,9 +461,12 @@
       <div data-ch-var="{{ fv.id }}" data-ch-prix="{{ fv.price | money_without_currency }} €" data-ch-dispo="{{ fv.available }}" {% if est_reco %}data-ch-reco{% endif %} style="border: {% if est_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if est_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if est_reco %}20px 14px 15px 14px{% else %}15px 14px{% endif %}; display: flex; align-items: center; gap: 12px;{% if est_reco %} box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;{% endif %}">
         {%- if est_reco -%}<div style="position: absolute; top: -10px; left: 14px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>{%- endif -%}
         <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
+        {%- assign comps = f.metafields.fiche.composants.value -%}
+{%- if comps and comps.size > 1 -%}<div style="display: flex; align-items: center; gap: 3px; flex-shrink: 0;">{%- for c in comps -%}{%- if forloop.first == false -%}<span style="font-size: 13px; font-weight: 700; color: #8A7860;">+</span>{%- endif -%}{%- if c.featured_image -%}<img src="{{ c.featured_image | image_url: width: 72 }}" alt="{{ c.title | escape }}" width="36" height="36" loading="lazy" style="width: 36px; height: 36px; border-radius: 8px; object-fit: cover; background: #FDFBF7;">{%- endif -%}{%- endfor -%}</div>{%- elsif f.featured_image -%}<img src="{{ f.featured_image | image_url: width: 96 }}" alt="" width="48" height="48" loading="lazy" style="width: 48px; height: 48px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
         <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
           <div style="font-size: {% if est_reco %}16px{% else %}15.5px{% endif %}; font-weight: 700;">{{ f.title | escape }}</div>
           {%- if soustitre != blank -%}<div style="font-size: 13px; line-height: 1.35; color: #5C4B3A;">{{ soustitre }}</div>{%- endif -%}
+          <a href="{{ f.url }}" onclick="event.stopPropagation()" style="font-size: 12.5px; color: #8A7860; text-decoration: underline; align-self: flex-start;">Voir la fiche du pack</a>
         </div>
         <span style="font-size: {% if est_reco %}17px{% else %}16.5px{% endif %}; font-weight: 700; {% if est_reco %}color: #B4532A; {% endif %}white-space: nowrap;">{{ fv.price | money_without_currency }} €</span>
       </div>
@@ -473,6 +482,8 @@
       {%- if herbe_v and herbe_v.available and product.handle != 'herbe-a-chat-sechee' -%}
       <label data-ch-bloc="bump" style="border: 1px dashed #C9B99F; border-radius: 12px; padding: 14px; display: flex; align-items: center; gap: 12px; background: #F5EFE6; cursor: pointer;">
         <input type="checkbox" class="ch-bump" data-variant="{{ herbe_v.id }}" data-cents="{{ herbe_v.price }}" style="width: 20px; height: 20px; accent-color: #B4532A; flex-shrink: 0; margin: 0;">
+        {%- if herbe.featured_image -%}<img src="{{ herbe.featured_image | image_url: width: 88 }}" alt="" width="44" height="44" loading="lazy" style="width: 44px; height: 44px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+        
         <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
           <span style="font-size: 14.5px; font-weight: 700;">Ajouter l'herbe à chat séchée</span>
           <span style="font-size: 12.5px; line-height: 1.35; color: #5C4B3A;">Pour guider votre chat vers {{ bump_vers }} les premiers jours</span>
@@ -505,6 +516,7 @@
       </div>
     </div>
     <div data-ch-bloc="accordeons" style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
+      {%- if desc_reste != blank -%}<details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Description</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-desc-full" style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ desc_reste }}</div></details>{%- endif -%}
       {%- if dims != blank -%}
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Dimensions annoncées par le fabricant</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ dims }}</div></details>
       {%- endif -%}
@@ -567,6 +579,10 @@ summary::-webkit-details-marker{display:none}
 .ch-bdl-liste h3:first-child{margin-top:0}
 .ch-chapo p{margin:0}
 .ch-chapo strong{color:#2B1F14}
+.ch-root .ch-desc-full h2 { font-family: 'Young Serif', Georgia, serif; font-size: 20px; color: #2B1F14; margin: 14px 0 8px 0; }
+.ch-root .ch-desc-full h3 { font-size: 16px; font-weight: 700; color: #2B1F14; margin: 12px 0 6px 0; }
+.ch-root .ch-desc-full p { margin: 0 0 10px 0; }
+.ch-root .ch-desc-full ul { margin: 0 0 10px 0; padding-left: 18px; }
 </style>
 
 <script>

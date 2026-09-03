@@ -5,18 +5,18 @@
   Paramètres : product, taille ('desk' ou 'mob')
 {% endcomment %}
 {%- if taille == 'mob' -%}
-  {%- assign ch_h = 168 -%}{%- assign ch_r = 14 -%}{%- assign ch_pad = '12px 12px 14px 12px' -%}
+  {%- assign ch_r = 14 -%}{%- assign ch_pad = '12px 12px 14px 12px' -%}
   {%- assign ch_ft = 15.5 -%}{%- assign ch_fd = 13 -%}{%- assign ch_fp = 18 -%}{%- assign ch_coupe = 46 -%}
 {%- else -%}
-  {%- assign ch_h = 260 -%}{%- assign ch_r = 16 -%}{%- assign ch_pad = '16px 18px 18px 18px' -%}
+  {%- assign ch_r = 16 -%}{%- assign ch_pad = '16px 18px 18px 18px' -%}
   {%- assign ch_ft = 16 -%}{%- assign ch_fd = 13 -%}{%- assign ch_fp = 19 -%}{%- assign ch_coupe = 72 -%}
 {%- endif -%}
 <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: {{ ch_r }}px; overflow: hidden; display: flex; flex-direction: column;">
   <a href="{{ product.url }}" style="display: block;">
     {%- if product.featured_image -%}
-    <img src="{{ product.featured_image | image_url: width: 700 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; height: {{ ch_h }}px; object-fit: cover; display: block;">
+    <img src="{{ product.featured_image | image_url: width: 700 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
     {%- else -%}
-    <div style="width: 100%; height: {{ ch_h }}px; background: #EDE4D3; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #A89678;">Photos en cours de constat</div>
+    <div style="width: 100%; aspect-ratio: 1 / 1; background: #EDE4D3; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #A89678;">Photos en cours de constat</div>
     {%- endif -%}
   </a>
   <div style="padding: {{ ch_pad }}; display: flex; flex-direction: column; gap: 6px; flex-grow: 1;">

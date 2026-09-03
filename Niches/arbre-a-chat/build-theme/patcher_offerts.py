@@ -19,7 +19,7 @@ from images_sections import VIGNETTES  # noqa: E402
 
 RACINE = Path(__file__).parent
 URLS = json.loads((RACINE / "images_urls.json").read_text(encoding="utf-8"))
-STYLE = ("width: 18px; height: 18px; border-radius: 4px; object-fit: cover; "
+STYLE = ("width: 64px; height: 64px; border-radius: 10px; object-fit: cover; "
          "flex-shrink: 0; background: #FDFBF7;")
 
 # cle du metachamp -> (fichier de section, cle VIGNETTES)
@@ -31,7 +31,7 @@ CIBLES = ["guide", "jouet", "visserie", "chevilles", "tenons", "boucle", "sangle
 def remplacer_svg(bloc, url, alt):
     """Le premier SVG du bloc devient une vignette."""
     return re.sub(r'<svg\b(?:(?!<svg).)*?</svg>',
-                  f'<img src="{url}" alt="{alt}" width="1200" height="1200" '
+                  f'<img src="{url}&width=128" alt="{alt}" width="1200" height="1200" '
                   f'loading="lazy" style="{STYLE}">',
                   bloc, count=1, flags=re.S)
 
@@ -76,7 +76,7 @@ def traiter_massif(s):
     for cle, motif_txt in ANCRES:
         fic, _g, alt = VIGNETTES[cle]
         url = URLS[fic]
-        img = (f'<img src="{url}" alt="{alt}" width="1200" height="1200" '
+        img = (f'<img src="{url}&width=128" alt="{alt}" width="1200" height="1200" '
                f'loading="lazy" style="{STYLE}">')
         motif = re.compile(motif_txt, re.S)
         n = len(motif.findall(s))

@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "panier": {
+      "type": "ch-panier",
+      "settings": {}
+    }
+  },
+  "order": ["panier"]
+}

@@ -13,7 +13,7 @@
         {% paginate search.results by 12 %}
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px;">
           {% for item in search.results %}<a href="{{ item.url }}" style="color: inherit; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none;">
-  {% if item.featured_image %}<img src="{{ item.featured_image | image_url: width: 600 }}" alt="{{ item.featured_image.alt | escape }}" style="width: 100%; height: 230px; object-fit: cover; display: block;">{% endif %}
+  {% if item.featured_image %}<img src="{{ item.featured_image | image_url: width: 600 }}" alt="{{ item.featured_image.alt | escape }}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">{% endif %}
   <div style="padding: 15px 17px; display: flex; flex-direction: column; gap: 5px;">
     <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px;">
       <span style="font-size: 15px; font-weight: 700;">{{ item.title }}</span>

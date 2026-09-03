@@ -101,7 +101,7 @@ MASSIF = {
 
 # Bloc « dans le carton ». Cle du metachamp fiche.offerts -> (fichier, gabarit, alt)
 VIGNETTES = {
-    "guide": ("ch-off-guide-v2.webp", "vignette", "Livret Les 7 premiers jours pose a plat"),
+    "guide": ("ch-off-guide-v3.webp", "vignette", "Guide Les 7 premiers jours, couverture au chaton endormi"),
     "jouet": ("ch-off-jouet-v2.webp", "vignette", "Jouet souris a l'herbe a chat, seul sur fond clair"),
     "visserie": ("ch-off-visserie-v2.webp", "vignette", "Sachet de visserie ouvert, vis et cle visibles"),
     "chevilles": ("ch-off-chevilles-v2.webp", "vignette", "Chevilles murales en tas sur fond clair"),

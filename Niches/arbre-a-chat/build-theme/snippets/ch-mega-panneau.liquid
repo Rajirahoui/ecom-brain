@@ -16,15 +16,16 @@
     par produit, celle qui est recommandée porte le liseré. Au-delà, les vignettes
     deviennent trop petites pour servir et la liste reprend la main. {%- endcomment -%}
     {%- if ch_n > 0 and ch_n <= 4 -%}
-    {%- assign ch_larg = ch_n | times: 380 -%}
+    {%- assign ch_cols = ch_n -%}{%- if img_ambiance != blank -%}{%- assign ch_cols = ch_n | plus: 1 -%}{%- endif -%}
+    {%- assign ch_larg = ch_cols | times: 380 -%}
     <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; text-transform: uppercase; margin-bottom: 18px;">{{ lab }}</div>
-    <div style="display: grid; grid-template-columns: repeat({{ ch_n }}, minmax(0, 1fr)); gap: 20px; max-width: {{ ch_larg }}px;">
+    <div style="display: grid; grid-template-columns: repeat({{ ch_cols }}, minmax(0, 1fr)); gap: 20px; max-width: {{ ch_larg }}px;">
       {%- for product in ch_liste -%}
       {%- assign ch_on = false -%}{%- if product.handle == handle_reco -%}{%- assign ch_on = true -%}{%- endif -%}
       <a href="{{ product.url }}" style="color: inherit; display: flex; flex-direction: column; position: relative; border: 1px solid {% if ch_on %}#B4532A{% else %}#E2D7C3{% endif %}; border-radius: 14px; overflow: hidden; background: #FDFBF7;{% if ch_on %} box-shadow: 0 0 0 1px #B4532A;{% endif %}">
         {%- if ch_on -%}<span style="position: absolute; top: 12px; left: 12px; z-index: 1; background: #B4532A; color: #FDFBF7; font-size: 10px; font-weight: 700; letter-spacing: 0.11em; padding: 4px 9px; border-radius: 999px;">JE RECOMMANDE</span>{%- endif -%}
         {%- if product.featured_image -%}
-        <img src="{{ product.featured_image | image_url: width: 400 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="eager" decoding="async" fetchpriority="low" width="400" height="180" style="width: 100%; height: 180px; object-fit: cover; display: block;">
+        <img src="{{ product.featured_image | image_url: width: 400 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="eager" decoding="async" fetchpriority="low" width="400" height="180" style="width: 100%; height: 180px; object-fit: contain; background: #FDFBF7; padding: 10px; box-sizing: border-box; display: block;">
         {%- else -%}
         <div style="width: 100%; height: 180px; background: #EDE4D3; display: flex; align-items: center; justify-content: center; font-size: 12.5px; color: #A89678;">Photos en cours de constat</div>
         {%- endif -%}
@@ -35,6 +36,12 @@
         </div>
       </a>
       {%- endfor -%}
+      {%- if img_ambiance != blank -%}
+      <a href="{{ ch_col.url }}" aria-label="Voir la collection" style="display: block; position: relative; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden; background: #EDE4D3;">
+        <img src="{{ img_ambiance }}" alt="{{ ambiance_alt | escape }}" loading="eager" decoding="async" fetchpriority="low" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+        <span style="position: absolute; left: 12px; bottom: 12px; background: rgba(24,16,9,0.72); color: #FDFBF7; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; padding: 5px 11px; border-radius: 999px;">CHEZ VOUS</span>
+      </a>
+      {%- endif -%}
     </div>
     <div style="margin-top: 20px; display: flex; align-items: center; gap: 7px;">
       <a href="{{ ch_col.url }}" style="font-size: 14px; font-weight: 600; color: #B4532A;">Voir les {{ ch_n }} {{ mot }}</a>

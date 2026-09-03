@@ -42,6 +42,29 @@
       {%- endunless -%}
     {%- endfor -%}
 
+    {%- comment -%}
+      Packs et compositions : ces produits n'appartiennent à aucune collection
+      (audit maillage du 2026-09-03 : 12 fiches orphelines). Le bloc se calcule
+      via la collection automatique `all`, filtre « aucune collection » : un
+      pack ajouté demain apparaît seul, rien à maintenir.
+    {%- endcomment -%}
+    {%- assign tous = collections['all'] -%}
+    {%- if tous and tous.products_count > 0 -%}
+    {%- capture packs_liste -%}
+      {%- for p in tous.products limit: 50 -%}
+        {%- if p.collections.size == 0 -%}
+        <li><a href="{{ p.url }}">{{ p.title }}</a> <span style="color: #A89678;">· {{ p.price | money_without_currency }} €</span></li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {%- if packs_liste != blank -%}
+    <div class="ch-ps-bloc">
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14; margin: 0 0 10px 0;">Les packs et compositions</h2>
+      <ul class="ch-ps-liste">{{ packs_liste }}</ul>
+    </div>
+    {%- endif -%}
+    {%- endif -%}
+
     {%- comment -%} Guides : le blog conseils, article par article. {%- endcomment -%}
     {%- assign conseils = blogs.conseils -%}
     {%- if conseils and conseils.articles_count > 0 -%}

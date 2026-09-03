@@ -495,3 +495,24 @@ Candidats Amazon FR relevés le 02/09 :
 **En attendant la réponse :** le Bundle Durabilité est repassé en DRAFT le 02/09. Il avait été activé le matin même par erreur, contre la règle écrite ici le 30/08 (« le bundle ne se figera pas avant »). La housse n'ayant aucun fournisseur, un bundle actif la contenant était une promesse sans arrière-boutique.
 
 **Au passage, toujours ouvert et plus urgent que la housse :** `CHAT-G1-POTEAU42` (griffoir vertical, 44,90 €, EN LIGNE) est marqué ⛔ à re-sourcer depuis le 30/08 : coût réel 30,23 €, multiplicateur **1,49**. C'est la pire marge du catalogue et elle est en vente.
+
+### La carte housse est de nouveau visible, et sa description corrigée — 2026-09-03
+
+Demande de Raji : remettre la housse en sourcing sur la page pièces. Elle avait disparu sans que personne la retire.
+
+**Pourquoi elle avait disparu.** Les deux cartes de sourcing de `ch-collection-generique.liquid` étaient conditionnées à `collection.products.size == 0`. Le poteau est passé en ligne le 01/09 : la collection a cessé d'être vide, et les **deux** cartes se sont éteintes d'un coup, housse comprise. Effet de bord, pas décision.
+
+**Ce qui a été posé.** Chaque carte dépend désormais de son propre produit, plus du remplissage de la collection :
+
+```liquid
+{% assign p_housse = all_products['housse-de-plateforme-lavable'] %}
+{% if p_housse.handle == blank %}  … carte « en sourcing » …  {% endif %}
+```
+
+Le jour où la fiche est publiée sous ce handle, la carte s'efface seule. Le poteau garde la même mécanique : sa carte de sourcing revient toute seule s'il repassait un jour en brouillon, ce qui arrive quand une app touche au catalogue. Vérifié en headless à 1440 et 390 px : **une seule** carte « En sourcing » visible, pas de doublon entre les gabarits desktop et mobile.
+
+> [!danger] Gate — la description affichée annonçait une matière que le sourcing ne soutient pas
+> La carte disait « **Bouclette écrue, passe en machine à 30°** ». Le relevé du 02/09 (§ 24) ne connaît que des « housses à élastique » génériques à 16-22 € sur Amazon FR, **matière non relevée**, et la compatibilité avec la plateforme du Massif reste non vérifiée faute de cote publiée. Annoncer une matière et une température de lavage sur un produit non sourcé est une description non vraie, donc un manquement au gate — même sur une carte marquée « fiche à venir ».
+> Remplacé le 2026-09-03 par « **La housse du couchage, dimensions à relever sur pièce** », qui ne promet que ce qui est constaté. La formulation d'origine pourra revenir **le jour où un fournisseur confirmera bouclette et lavage 30°**, pas avant.
+
+Le reste du § 24 ne bouge pas : la voie reste la demande white-label, et rien ne s'achète avant d'avoir mesuré la plateforme sur pièce.

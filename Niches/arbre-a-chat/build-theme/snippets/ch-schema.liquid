@@ -26,14 +26,21 @@
 {%- endcomment -%}
 {%- if request.page_type == 'collection' and collection.handle == 'frontpage' -%}
 <meta name="robots" content="noindex, follow">
-{%- endif -%}
-
+{%- elsif blog.handle == 'actualites' -%}
 {%- comment -%}
   `blogs/actualites` est le blog par defaut de Shopify : vide, sans article et
   hors navigation. Il n'a rien a faire dans l'index tant qu'il ne publie rien.
 {%- endcomment -%}
-{%- if blog.handle == 'actualites' -%}
 <meta name="robots" content="noindex, follow">
+{%- elsif page.handle == 'informations-legales' -%}
+{%- comment -%}
+  Hub legal redondant : le footer lie deja les sept pages legales une a une.
+  Orpheline, sans meta description, H1 errone (audit du 2026-09-03). Sortie de
+  l'index sans couper la transmission de ses liens.
+{%- endcomment -%}
+<meta name="robots" content="noindex, follow">
+{%- else -%}
+<meta name="robots" content="index, follow">
 {%- endif -%}
 
 {%- if request.page_type == 'index' -%}
@@ -183,6 +190,29 @@
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} },
     { "@type": "ListItem", "position": 2, "name": {{ collection.title | json }} }
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'blog' and blog.handle != 'actualites' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": {{ blog.title | json }},
+  "url": {{ blog.url | prepend: shop.url | json }},
+  "inLanguage": "fr-FR",
+  "publisher": { "@type": "Organization", "name": {{ marque | json }} }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} },
+    { "@type": "ListItem", "position": 2, "name": {{ blog.title | json }} }
   ]
 }
 </script>
