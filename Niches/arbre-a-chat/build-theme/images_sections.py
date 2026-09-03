@@ -96,19 +96,19 @@ MASSIF = {
     "maison_niche": ("ch-massif-niche.webp", "duo", "Niche fermee du Massif, entree ronde en bois clair"),
     "onglet_matieres": ("ch-massif-matieres.webp", "duo", "Poteau de sisal et panneau de chene du Massif, vus de pres"),
     "onglet_livraison": ("ch-massif-carton.webp", "duo", "Carton du Massif ouvert au sol, pieces calees dans la mousse"),
-    "onglet_infos": ("ch-massif-cotes-v3.webp", "schema", "Le Massif cote : hauteur reglable de 144 a 180 cm"),
+    "onglet_infos": ("ch-massif-cotes-v5.webp", "schema", "Le Massif cote : hauteur reglable de 144 a 180 cm"),
 }
 
 # Bloc « dans le carton ». Cle du metachamp fiche.offerts -> (fichier, gabarit, alt)
 VIGNETTES = {
-    "guide": ("ch-off-guide.webp", "vignette", "Livret Les 7 premiers jours pose a plat"),
-    "jouet": ("ch-off-jouet.webp", "vignette", "Jouet souris a l'herbe a chat, seul sur fond clair"),
-    "visserie": ("ch-off-visserie.webp", "vignette", "Sachet de visserie ouvert, vis et cle visibles"),
-    "chevilles": ("ch-off-chevilles.webp", "vignette", "Chevilles murales en tas sur fond clair"),
-    "sangle": ("ch-off-sangle.webp", "vignette", "Sangle de fixation murale a cliquet, enroulee"),
-    "tenons": ("ch-off-tenons.webp", "vignette", "Deux tenons de bois clair poses cote a cote"),
-    "boucle": ("ch-off-boucle.webp", "vignette", "Boucle de corde de sisal posee a plat"),
-    "deux-planches": ("ch-off-planches.webp", "vignette", "Les deux planches murales empilees, vues de dessus"),
+    "guide": ("ch-off-guide-v2.webp", "vignette", "Livret Les 7 premiers jours pose a plat"),
+    "jouet": ("ch-off-jouet-v2.webp", "vignette", "Jouet souris a l'herbe a chat, seul sur fond clair"),
+    "visserie": ("ch-off-visserie-v2.webp", "vignette", "Sachet de visserie ouvert, vis et cle visibles"),
+    "chevilles": ("ch-off-chevilles-v2.webp", "vignette", "Chevilles murales en tas sur fond clair"),
+    "sangle": ("ch-off-sangle-v2.webp", "vignette", "Sangle de fixation murale a cliquet, enroulee"),
+    "tenons": ("ch-off-tenons-v2.webp", "vignette", "Deux tenons de bois clair poses cote a cote"),
+    "boucle": ("ch-off-boucle-v2.webp", "vignette", "Boucle de corde de sisal posee a plat"),
+    "deux-planches": ("ch-off-planches-v2.webp", "vignette", "Les deux planches murales empilees, vues de dessus"),
 }
 
 
