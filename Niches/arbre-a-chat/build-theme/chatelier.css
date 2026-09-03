@@ -1,4 +1,4 @@
-/* CHATELIERS — tokens et habillage global (généré, la maquette fait foi) */
+/* CHATELIERS : tokens et habillage global (généré, la maquette fait foi) */
 @import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap');
 :root {
   --ch-papier: #FDFBF7; --ch-trame: #EDE4D3; --ch-fond: #F5EFE6;
@@ -7,31 +7,15 @@
 body { background: var(--ch-fond); }
 body, button, input, select, textarea { font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
 h1, h2, h3, .h1, .h2, .h3 { font-family: 'Young Serif', Georgia, serif; }
-/* Header Horizon aux couleurs maquette */
-#header-group .header, #header-group header { background: var(--ch-papier); color: var(--ch-sombre); }
-#header-group a, #header-group summary, #header-group span { color: var(--ch-sombre); }
-/* Drawer panier */
-.cart-drawer, [class*="cart-drawer"] { background: var(--ch-papier); color: var(--ch-sombre); }
-
-/* Wordmark interim : le nom de boutique reste « Ma boutique » tant que domaine + INPI ne sont pas tranchés.
-   On masque le texte et on affiche CHATELIERS. À retirer quand le nom sera changé dans Paramètres → Général. */
-.header-logo__image-container { font-size: 0 !important; }
-.header-logo__image-container::after { content: "CHATELIERS"; font-family: 'Young Serif', Georgia, serif; font-size: 24px; letter-spacing: 0.12em; color: inherit; }
-
-/* Bandeau annonce : centré, texte vert maquette */
-#header-group .announcement-bar, #header-group [class*="announcement"] { text-align: center; }
-#header-group [class*="announcement"] p, #header-group [class*="announcement"] span { color: #7FC98F; font-weight: 700; letter-spacing: 0.02em; justify-content: center; }
-
-/* Méga-menu : la grille 6 colonnes devient un flex centré (liens + cartes collections groupés) */
-.mega-menu__grid { display: flex !important; justify-content: center; align-items: flex-start; gap: 72px; }
-.mega-menu__list { display: flex; flex-direction: column; gap: 4px; width: auto; padding: 4px 0 0 0; }
-.mega-menu__column, .mega-menu__list > li { width: auto !important; min-width: 220px; white-space: nowrap; }
-.mega-menu__content { width: auto !important; }
-.mega-menu__content-list { display: flex !important; justify-content: center !important; gap: 22px; }
-.mega-menu__content-list-item { width: 220px; }
-.mega-menu__link { font-family: 'Figtree', sans-serif; color: #2B1F14; font-size: 15px; line-height: 2; white-space: nowrap; }
-.mega-menu__link--parent { font-weight: 700; letter-spacing: 0.06em; }
-
-/* Panier : couleurs maquette sur la page panier Horizon */
-.cart-page, [class*="cart__summary"], .cart__summary-container { background: #FDFBF7; }
+/* Panier : couleurs maquette */
 button[name="checkout"], .cart__checkout-button { background: #B4532A !important; color: #FDFBF7 !important; border-radius: 12px; }
+
+/* Le corps de page n'avait pas de couleur a lui : le schema Horizon le peignait en
+   blanc, invisible sur le creme. Aucune de nos pages ne le montrait, parce que nos
+   sections posent toujours la leur. La page de suivi Track123 n'est pas une section :
+   elle heritait, et tout son texte sortait a 1,14 de contraste. */
+body { color: var(--ch-sombre); }
+
+/* Page de suivi Track123 : elle arrive sans section, on lui pose la palette. */
+#track123-app .track123_form_button { background: var(--ch-terra); border-color: var(--ch-terra); border-radius: 12px; }
+#track123-app { --Track123-primary: var(--ch-sombre); }
