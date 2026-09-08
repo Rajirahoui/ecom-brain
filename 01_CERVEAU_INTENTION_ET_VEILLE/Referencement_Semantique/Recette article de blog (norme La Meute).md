@@ -1,6 +1,6 @@
 ---
 type: recette
-title: Recette article de blog — norme La Meute, module Blogs
+title: Recette article de blog : norme La Meute, module Blogs
 cerveau: INTENTION
 etape: 7a
 source: "raw/transcripts/*la-meute-11-11-blogs-* et *la-meute-app-18-blogs-* (27 leçons, ~76 000 mots)"
@@ -52,7 +52,11 @@ Google bloque Firecrawl et l'API Ubersuggest ne rend pas le texte des questions.
 
 Alimenté par un métachamp `custom.faq` de type `json`, une liste d'objets `{q, a}`, rendu par la section d'article. **Ne jamais parser le corps de l'article** pour le construire : un balisage décalé d'une question rend un rich result faux, ce qui est pire qu'absent.
 
-## 6. Ce que la recette ne couvre pas encore
+## 6. Le gabarit par store
+
+La recette dit *quoi* ; le squelette HTML, les classes, les métachamps et les champs de la fiche article dépendent du thème de chaque store. Pour Chateliers (arbre à chat), la base validée le 2026-09-09 est dans `Niches/arbre-a-chat/Gabarit : article de blog (base 2026-09-09)` : on la copie pour chaque nouveau guide. Un nouveau store écrit le sien à côté de son BRIEF, au même format.
+
+## 7. Ce que la recette ne couvre pas encore
 
 - **Les avis étoiles** en bas d'article demandent une application Shopify. Non tranchée.
 - **La capture d'e-mail** et le lead magnet ont leur propre leçon dans le module, non appliquée.
