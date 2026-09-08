@@ -24,6 +24,9 @@
   figure au sitemap : c'est un doublon d'index. `noindex, follow` la sort de
   l'index sans couper la transmission de ses liens.
 {%- endcomment -%}
+{%- assign incompletes = 'contact,cgv,cgu,mentions-legales,livraison,retours' | split: ',' -%}
+{%- assign pol_incompletes = 'shipping-policy,refund-policy,terms-of-service,legal-notice,contact-information' | split: ',' -%}
+{%- assign fin_chemin = request.path | split: '/' | last -%}
 {%- if request.page_type == 'collection' and collection.handle == 'frontpage' -%}
 <meta name="robots" content="noindex, follow">
 {%- elsif blog.handle == 'actualites' -%}
@@ -38,6 +41,15 @@
   Orpheline, sans meta description, H1 errone (audit du 2026-09-03). Sortie de
   l'index sans couper la transmission de ses liens.
 {%- endcomment -%}
+<meta name="robots" content="noindex, follow">
+{%- elsif request.page_type == 'page' and incompletes contains page.handle -%}
+{%- comment -%}
+  Pages legales encore en variables de gabarit (entite juridique et delais
+  non renseignes, audit GSC du 2026-09-06). Hors index tant qu'elles ne sont
+  pas completes ; a retirer de la liste page par page, jamais en bloc.
+{%- endcomment -%}
+<meta name="robots" content="noindex, follow">
+{%- elsif request.page_type == 'policy' and pol_incompletes contains fin_chemin -%}
 <meta name="robots" content="noindex, follow">
 {%- else -%}
 <meta name="robots" content="index, follow">
@@ -92,8 +104,12 @@
   "name": {{ product.title | json }},
   "description": {{ product.description | strip_html | truncate: 500 | json }},
   "url": {{ product.url | prepend: shop.url | json }},
-  {%- if product.featured_image %}
-  "image": [{{ product.featured_image | image_url: width: 1200 | prepend: 'https:' | json }}],
+  {%- if product.images.size > 0 %}
+  "image": [
+    {%- for img in product.images limit: 4 -%}
+    {{ img | image_url: width: 1200 | prepend: 'https:' | json }}{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ],
   {%- endif %}
   "brand": { "@type": "Brand", "name": {{ product.vendor | default: marque | json }} },
   {%- if v.sku != blank %}
@@ -158,25 +174,10 @@
     "numberOfItems": {{ collection.products_count }},
     "itemListElement": [
       {%- for p in collection.products limit: 24 -%}
-      {%- assign pv = p.selected_or_first_available_variant -%}
-      {%- assign pprix = pv.price | money_without_currency | replace: ' ', '' | replace: ',', '.' -%}
       {
         "@type": "ListItem",
         "position": {{ forloop.index }},
-        "item": {
-          "@type": "Product",
-          "name": {{ p.title | json }},
-          "url": {{ p.url | prepend: shop.url | json }},
-          {%- if p.featured_image %}
-          "image": {{ p.featured_image | image_url: width: 800 | prepend: 'https:' | json }},
-          {%- endif %}
-          "offers": {
-            "@type": "Offer",
-            "price": "{{ pprix }}",
-            "priceCurrency": {{ devise | json }},
-            "availability": "https://schema.org/{% if pv.available %}InStock{% else %}OutOfStock{% endif %}"
-          }
-        }
+        "url": {{ p.url | prepend: shop.url | json }}
       }{%- unless forloop.last -%},{%- endunless -%}
       {%- endfor -%}
     ]

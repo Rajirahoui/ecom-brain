@@ -16,10 +16,15 @@ ATTENDU = [
     ("schema.org/FreeReturn", "le retour est annonce port compris sur la page"),
     ('"@type": "OfferShippingDetails"', "shippingDetails manque, Merchant Center le demande"),
     ('"priceValidUntil"', "priceValidUntil manque"),
+    ("incompletes contains page.handle", "les pages legales encore en variables doivent etre noindex"),
+    ("pol_incompletes contains fin_chemin", "les policies encore en variables doivent etre noindex"),
+    ("for img in product.images limit: 4", "le Product doit pousser plusieurs images"),
+    ('"url": {{ p.url | prepend: shop.url | json }}\n      }', "les items de collection doivent etre des URL seules"),
 ]
 INTERDIT = [
     ('"merchantReturnDays": 14', "contredit les 30 jours de la page"),
     ("ReturnFeesCustomerResponsibility", "contredit le port compris de la page"),
+    ('"name": {{ p.title | json }}', "Product imbrique dans l'ItemList : Google l'evalue en fiche marchand incomplete"),
 ]
 
 
