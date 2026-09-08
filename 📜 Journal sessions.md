@@ -1,12 +1,21 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-08-28
+updated: 2026-09-09
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-09] : Arbre à chat : le blog entre en page d'accueil, et toute page d'article est habillée
+
+- **Analyse avant tout** : « Lire le guide » était un `<span>` (desktop) et un `<div>` (mobile) dans `ch-accueil.liquid`, jamais un lien. Deux blocs consécutifs sur `#FDFBF7` (différence puis CONSEILS statique). 5 articles sur 6 sans `templateSuffix`, rendus par le `article.json` Horizon (titre centré, « À RETENIR » brut). Dates du gabarit en anglais. Index du blog en liste texte. Footer vers un seul article.
+- **Maquette validée par Raji** (artifact `3294823b`, desktop 1440 + mobile 390, vrais textes et images) : bloc Conseils sur fond crème entre « Ce qui fait la différence » et la newsletter, 3 derniers guides, images 16:9, rangée à faire glisser sur mobile.
+- **Construit et en ligne** (5 commits sur `fiche-produit-socle`) : snippet `ch-carte-guide` (une carte, un lien, date FR par `ch-date-fr`, temps de lecture calculé) consommé par l'accueil (`ch-conseils-cartes`), l'index du blog (grille, paginé par 12) et le bas d'article (« À lire ensuite », 3 autres guides). `templates/article.json` et `blog.json` montent désormais `ch-article` et `ch-blog` : plus de suffixe à poser. Footer : « Conseils » vers `/blogs/conseils`. CSS des cartes dans `assets/chatelier.css`.
+- **Méthode** : `patcher_conseils.py` (6 tests pytest via `uv run --with pytest`) restructure l'accueil par ancres de texte, jamais à la main ; `apercu_theme.py` duplique MAIN et attend `processing: false` ; `verif_conseils.py` : 11 contrôles, rouges avant, verts sur l'aperçu puis sur le live. Aperçu supprimé après bascule.
+- **Appris** : Shopify minifie les assets CSS (espaces retirés, hex en minuscules) : un contrôle textuel doit normaliser. `themeDuplicate` rend `newTheme`. `?preview_theme_id=` + cookie suffit à `urllib` pour vérifier un aperçu sans session admin.
+- **Prochaine étape** : cadrer les images à la une des prochains articles pour un recadrage 16:9 centré ; pages légales et JSON-LD (plan du 09/09) toujours en attente.
 
 ## [2026-08-28] — Arbre à chat : du sourcing tranché à la maquette d'offre validée, la journée pipeline la plus dense du vault
 
