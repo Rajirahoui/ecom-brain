@@ -1,0 +1,14 @@
+{%- comment -%}
+  CHATELIERS : date en francais, « 8 septembre 2026 ».
+  Le filtre date de Liquid sort les mois en anglais sur cette boutique.
+  Parametre : date (datetime).
+{%- endcomment -%}
+{%- liquid
+  assign mois = 'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre' | split: ','
+  assign m = date | date: '%-m' | plus: 0 | minus: 1
+  echo date | date: '%-d'
+  echo ' '
+  echo mois[m]
+  echo ' '
+  echo date | date: '%Y'
+-%}

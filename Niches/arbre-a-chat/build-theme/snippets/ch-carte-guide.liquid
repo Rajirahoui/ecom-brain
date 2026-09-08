@@ -1,0 +1,40 @@
+{%- comment -%}
+  CHATELIERS : une carte de guide, consommee par l'accueil, l'index du blog et
+  le bas d'article. Parametres : article (objet), niveau ('h2' ou 'h3', defaut h3).
+
+  Toute la carte est le lien : un seul lien par guide, jamais deux vers la meme
+  cible dans un bloc. Date en francais par ch-date-fr. Temps de lecture calcule
+  sur le corps a 200 mots par minute : un chiffre lu, jamais pose a la main.
+  Image en 16:9 recadree au centre : le format qui menage le mieux les deux
+  gabarits d'images a la une deja produits (bandeau 1600x587, duo 1400x1176).
+  L'alt est vide : le titre porte deja le texte du lien.
+  Styles : assets/chatelier.css, bloc « Cartes guide ».
+{%- endcomment -%}
+{%- liquid
+  assign tag = niveau | default: 'h3'
+  assign mots = article.content | strip_html | split: ' ' | size
+  assign minutes = mots | divided_by: 200.0 | round
+  if minutes < 1
+    assign minutes = 1
+  endif
+-%}
+<a class="ch-cs-carte" href="{{ article.url }}">
+  <div class="ch-cs-img">
+    {%- if article.image -%}
+    <img src="{{ article.image | image_url: width: 800 }}"
+         srcset="{{ article.image | image_url: width: 400 }} 400w, {{ article.image | image_url: width: 800 }} 800w, {{ article.image | image_url: width: 1200 }} 1200w"
+         sizes="(max-width: 767px) 82vw, 400px"
+         alt="" width="800" height="450" loading="lazy" decoding="async">
+    {%- endif -%}
+  </div>
+  <div class="ch-cs-corps">
+    <div class="ch-cs-meta">
+      <time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{%- render 'ch-date-fr', date: article.published_at -%}</time>
+      <span aria-hidden="true">·</span>
+      <span>{{ minutes }} min de lecture</span>
+    </div>
+    <{{ tag }} class="ch-cs-t">{{ article.title | escape }}</{{ tag }}>
+    <p class="ch-cs-x">{{ article.excerpt_or_content | strip_html | truncate: 170 }}</p>
+    <span class="ch-cs-lire">Lire le guide <span aria-hidden="true">→</span></span>
+  </div>
+</a>
