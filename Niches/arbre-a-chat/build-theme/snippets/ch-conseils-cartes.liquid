@@ -1,0 +1,29 @@
+{%- comment -%}
+  CHATELIERS : bloc Conseils de l'accueil. Lit les trois derniers guides de
+  blogs.conseils, du plus recent au plus ancien. Un article publie demain
+  matin est en accueil demain matin, sans retoucher le theme.
+  Rendu une seule fois par ch-accueil, entre « Ce qui fait la différence »
+  et la newsletter : fond #F5EFE6 entre le papier et la trame.
+  Sur mobile la grille devient une rangee a faire glisser (ch-cs-glisse).
+  Styles : assets/chatelier.css, bloc « Cartes guide ».
+{%- endcomment -%}
+{%- assign guides = blogs.conseils.articles -%}
+{%- if guides.size > 0 -%}
+<section class="ch-cs" aria-labelledby="ch-cs-titre">
+  <div class="ch-cs-in">
+    <div class="ch-cs-tete">
+      <div class="ch-cs-tete-txt">
+        <div class="ch-cs-kicker">CONSEILS</div>
+        <h2 id="ch-cs-titre" class="ch-cs-h2">Ce qu'il faut regarder avant d'acheter</h2>
+        <p class="ch-cs-sub">Des guides qui répondent en chiffres : charge par plateau, diamètre des poteaux, hauteur utile.</p>
+      </div>
+      <a class="ch-cs-tous" href="{{ blogs.conseils.url }}">Tous les conseils <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="ch-cs-grille ch-cs-glisse">
+      {%- for a in guides limit: 3 -%}
+        {%- render 'ch-carte-guide', article: a, niveau: 'h3' -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
