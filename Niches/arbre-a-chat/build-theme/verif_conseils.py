@@ -125,9 +125,11 @@ def _css():
     url = url if url.startswith("http") else "https:" + url
     with ouvre.open(url, timeout=60) as r:
         css = r.read().decode("utf-8", "replace")
-    for attendu in [".ch-cs { background: #F5EFE6", "aspect-ratio: 16 / 9", ".ch-cs-glisse",
-                    "scroll-snap-type: x mandatory"]:
-        assert attendu in css, f"manque : {attendu}"
+    # Shopify minifie les assets CSS : on compare sans aucun espace.
+    compact = re.sub(r"\s+", "", css).lower()   # et passe les couleurs en minuscules
+    for attendu in [".ch-cs{background:#f5efe6", "aspect-ratio:16/9", ".ch-cs-glisse",
+                    "scroll-snap-type:xmandatory"]:
+        assert attendu in compact, f"manque : {attendu}"
 
 
 @controle("articles : tous rendus par ch-article (section main, ch-prose, ch-art-h1)")

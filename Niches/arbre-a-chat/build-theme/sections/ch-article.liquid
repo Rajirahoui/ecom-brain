@@ -1,5 +1,5 @@
 {%- comment -%}
-  CHATELIERS — gabarit d'article de conseil, pilote par l'objet `article`.
+  CHATELIERS : gabarit d'article de conseil, pilote par l'objet `article`.
 
   Il remplace les pages statiques `ch-guide` : un article porte une date de
   publication et une date de mise a jour reelles, ce qu'une page Shopify ne
@@ -10,7 +10,7 @@
   vers sa collection et vers deux produits reels, ancres descriptives. Un guide
   sans destination commerciale est un article de media, pas une page de store.
 
-  Passe du 2026-09-03 — mise a la norme du module Blogs de la formation :
+  Passe du 2026-09-03 : mise a la norme du module Blogs de la formation :
   image a la une en paysage, signature d'auteur (jamais « l'equipe » ni
   « admin »), encart « A retenir » et sommaire automatique places par le corps
   de l'article, encart de partage, et styles d'encart pour casser l'aspect pave.
@@ -35,9 +35,9 @@
     <div class="ch-art-meta">
       <span class="ch-art-auteur">Par {{ auteur }}</span>
       <span aria-hidden="true">·</span>
-      <span>Publié le {{ article.published_at | date: '%-d %B %Y' }}</span>
+      <span>Publié le {% render 'ch-date-fr', date: article.published_at %}</span>
       {%- if article.updated_at > article.published_at -%}
-        <span aria-hidden="true">·</span><span>mis à jour le {{ article.updated_at | date: '%-d %B %Y' }}</span>
+        <span aria-hidden="true">·</span><span>mis à jour le {% render 'ch-date-fr', date: article.updated_at %}</span>
       {%- endif -%}
     </div>
   </div>
@@ -84,6 +84,35 @@
       </a>
       {%- endfor -%}
     </div>
+  </div>
+</div>
+{%- endif -%}
+
+{%- comment -%}
+  Maillage horizontal : trois autres guides du meme blog, le courant exclu.
+  Meme carte que l'accueil (snippets/ch-carte-guide). Vient APRES le maillage
+  produit : la destination commerciale d'abord, la lecture ensuite.
+{%- endcomment -%}
+{%- assign n = 0 -%}
+{%- capture autres -%}
+  {%- for a in blog.articles -%}
+    {%- if a.id != article.id and n < 3 -%}
+      {%- render 'ch-carte-guide', article: a, niveau: 'h3' -%}
+      {%- assign n = n | plus: 1 -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if n > 0 -%}
+<div class="ch-cs ch-cs-suite">
+  <div class="ch-cs-in">
+    <div class="ch-cs-tete">
+      <div class="ch-cs-tete-txt">
+        <div class="ch-cs-kicker">CONSEILS</div>
+        <h2 class="ch-cs-h2">À lire ensuite</h2>
+      </div>
+      <a class="ch-cs-tous" href="{{ blog.url }}">Tous les conseils <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="ch-cs-grille ch-cs-glisse">{{ autres }}</div>
   </div>
 </div>
 {%- endif -%}
