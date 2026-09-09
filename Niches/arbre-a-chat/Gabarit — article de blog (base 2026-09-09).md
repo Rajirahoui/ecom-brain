@@ -19,7 +19,7 @@ tags: [ecom, niche, blog, gabarit, seo]
 | Zone | Source | Détail |
 |---|---|---|
 | Fil d'Ariane | `blog`, `article` | Accueil / Conseils / titre |
-| Kicker terra en capitales | **premier tag** de l'article | `article.tags.first`, sinon CONSEILS. Choisir un premier tag qui se lit en majuscules seul : `canapé`, `entretien`, `appartement` |
+| Kicker terra en capitales | **premier tag par ordre alphabétique** | `article.tags.first`, sinon CONSEILS. Shopify trie les tags : le kicker voulu doit être alphabétiquement avant les deux autres |
 | H1 Young Serif à gauche | `article.title` | 44 px desktop, 30 mobile |
 | Signature et dates | `article.author`, `published_at`, `updated_at` | « Par Raji R. · Publié le 4 septembre 2026 », dates en français par `snippets/ch-date-fr` |
 | Image à la une | `article.image` | paysage, largeur 1120, coins 16 px |
@@ -94,17 +94,17 @@ Ordre observé sur les six guides en ligne : intro (3 p) → À retenir → somm
 | `title` | question ou promesse concrète, mot-clé dedans, sans « Guide 2026 » | c'est aussi le titre de la carte (2 lignes max) |
 | `handle` | le mot-clé sans accents, tirets | fixé une fois, jamais renommé |
 | `author` | `Raji R.` | prénom + initiale, jamais « Chateliers » ni « l'équipe » |
-| `tags` | 3 tags en minuscules, le premier = kicker | ex. `canapé, comportement, griffoir` |
+| `tags` | 3 tags en minuscules ; **Shopify les trie par ordre alphabétique**, et le kicker est le premier dans cet ordre | ex. `canapé, comportement, griffoir` affiche CANAPÉ ; `ennui, occupation, stimulation` affiche ENNUI. Choisir les deux autres tags pour qu'ils passent après |
 | `summary` (excerpt) | 140 à 160 caractères, phrase complète, sans point de suspension | rendu sur les trois cartes, tronqué à 170 |
 | `image` | paysage, **sujet au centre**, 1600×900 idéal | la carte recadre en 16:9 centré ; un bandeau 1600×587 perd ses bords, un duo 1400×1176 perd le haut et le bas |
 | `image.altText` | ce que montre l'image, une phrase | |
 | `templateSuffix` | vide | le gabarit est le défaut ; `ch-guide` reste accepté |
-| métachamp `custom.title_tag` | 50 à 60 caractères | balise title |
-| métachamp `custom.description_tag` | 140 à 155 caractères | meta description |
+| métachamp `global.title_tag` | 50 à 60 caractères | balise title (espace de noms `global`, pas `custom`) |
+| métachamp `global.description_tag` | 140 à 155 caractères | meta description (espace de noms `global`) |
 | métachamp `custom.collection` | handle de la collection cible (`arbres-a-chat`, `griffoirs`, `arbres-muraux`, `accessoires`) | maillage descendant automatique |
 | métachamp `custom.faq` | JSON `[{"q":"…","a":"…"}]`, les PAA verbatim | FAQPage |
 
-Publication : `articleCreate` en brouillon, puis `isPublished: false` **avec** `publishDate` futur pour programmer (l'inverse est refusé). Un article par jour à 9 h Paris = `T07:00:00Z`. Voir `SEO — Carte mots-clés` § 12 quinquies.
+Publication : `articleCreate` en brouillon, puis `isPublished: false` **avec** `publishDate` futur pour programmer (l'inverse est refusé). Paris = UTC + 2 en été : 9 h Paris = `T07:00:00Z`. Outillage prêt : `build-theme/articles/lot2.json` (manifeste modèle), `verif_articles_lot2.py` (norme et gabarit, à passer avant), `creer_articles.py` (création et programmation). Récolte des PAA : `_Scripts/paa_google.py`. Voir `SEO — Carte mots-clés` § 12 quinquies et § 14.
 
 ## 4. Voix et interdits (rappel du BRIEF § 0)
 

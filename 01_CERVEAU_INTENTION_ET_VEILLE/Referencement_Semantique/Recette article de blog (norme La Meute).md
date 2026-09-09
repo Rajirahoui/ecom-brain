@@ -42,7 +42,7 @@ Le Googlebot ne lit pas tout. Il attaque par les **zones chaudes** : H1, les Hn,
 
 ## 4. Récolter les PAA
 
-Google bloque Firecrawl et l'API Ubersuggest ne rend pas le texte des questions. La route qui marche est **Chrome debug sur le port 9222, piloté en CDP**, profil dédié pour éviter la course avec la session de Raji. Script : scratchpad `paa.py`, réutilisable.
+Google bloque Firecrawl et l'API Ubersuggest ne rend pas le texte des questions. Le Chrome **headless** prend un captcha à la première requête (constaté le 2026-09-09). La route qui marche est **un Chrome visible, profil neuf, piloté en CDP** : `python3 _Scripts/paa_google.py "requête 1" "requête 2"` ouvre une fenêtre, accepte le consentement, déplie les quatre premières questions et écrit `paa.json`. Quatre requêtes espacées de huit secondes sont passées sans captcha.
 
 - Cliquer une PAA en fait apparaître d'autres : déplier avant d'extraire, on passe de 5 à 7 questions typiquement.
 - **Filtrer le bruit** : Google mélange aux PAA ses filtres interactifs (« Quel âge a votre chat ? », « Est-ce un chat d'intérieur ou d'extérieur ? ») et des questions en anglais. Ce ne sont pas des PAA.

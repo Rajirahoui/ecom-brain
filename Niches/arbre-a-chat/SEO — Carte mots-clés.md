@@ -1,6 +1,6 @@
 ---
 type: livrable
-title: SEO — Carte mots-clés — Arbre à chat
+title: SEO : Carte mots-clés : Arbre à chat
 niche: arbre-a-chat
 etape: 7a
 outil_reference: ubersuggest
@@ -11,7 +11,7 @@ updated: 2026-09-03
 tags: [ecom, seo, mots-cles, cannibalisation, arbre-a-chat]
 ---
 
-# 🗝️ SEO — Carte mots-clés
+# 🗝️ SEO : Carte mots-clés
 
 > Contrat entre le cerveau INTENTION et les cerveaux qui construisent les pages.
 > Une ligne par URL destinée à se positionner. **Aucune page ne choisit son mot-clé ailleurs qu'ici.**
@@ -55,7 +55,7 @@ Elles restent au tableau : sans ça, elles seront reproposées à chaque passe.
 | `arbre a chat design` | 4 400 (SD 26) | Intention **Informational** dans la graphie sans accents. Ne convertit pas. Peut devenir un guide, jamais une collection |
 | `arbre a chat xxl` | 2 400 | Description fausse : le XXL du marché pèse 77 kg avec des poteaux de 15 à 20 cm de diamètre, le nôtre 15 à 20 kg. Interdit par le gate, pas par le SEO |
 
-## 3. Ce que porte `/collections/arbres-a-chat` — tranché le 2026-08-30
+## 3. Ce que porte `/collections/arbres-a-chat` : tranché le 2026-08-30
 
 **Le problème.** L'accueil porte `arbre a chat` (décision de Raji, 2026-08-30). La collection a besoin d'un mot-clé distinct. Les deux candidats naturels sont morts : `arbre a chat sur pied` n'a aucun volume, `grand arbre a chat` attend un produit XXL qu'on n'a pas.
 
@@ -74,7 +74,7 @@ Elles restent au tableau : sans ça, elles seront reproposées à chaque passe.
 
 **Communs : 5 sur 10, soit 50 %.** Et deux des cinq sont Instagram et Facebook, qui ne vendent rien : en ne comptant que les marchands, **3 sur 10, soit 30 %**. Le corpus porte deux seuils, 6/10 et environ 8/10, aucun promu. 5/10 passe sous les deux.
 
-> [!check] Décision du 2026-08-30 — la collection prend `arbre a chat bois`
+> [!check] Décision du 2026-08-30 : la collection prend `arbre a chat bois`
 > Le blueprint du 24/08 l'écartait à 58 % de recouvrement, sous une prémisse qui a changé : la collection devait alors disputer la tête à l'accueil, ce qui n'est plus le cas depuis l'arbitrage de Raji du 30/08. Le relevé refait à instrument constant donne **50 %, ou 30 % hors réseaux sociaux**, sous les deux seuils du corpus. Trois éléments l'appuient. Le **produit attendu correspond** : la SERP montre du bois massif visible, ce qu'est notre catalogue, là où `grand arbre a chat` demandait un XXL qu'on n'a pas. La **SERP est jeune** : trois boutiques à DA 17, 12 et 11 tiennent le top 10, ce que l'indice de difficulté 31 ne laissait pas voir. Et le mot-clé **est le positionnement de la marque**, écrit en toutes lettres dans le hero (« DU BOIS, PAS DU CARTON »). Réversible : si un relevé ultérieur montre les deux URLs qui alternent sur la même requête, on fusionne par redirection permanente vers l'accueil.
 
 ## 4. Les trois contrôles de cannibalisation
@@ -127,7 +127,7 @@ Rappel de la hiérarchie des zones, par poids décroissant : **balise title** (c
 
 **Le title de l'accueil se pose dans Boutique en ligne, Préférences**, pas sur une collection. Il vaut `Chateliers` aujourd'hui, soit 10 caractères, et ne contient pas le mot-clé qui porte 90 500 recherches.
 
-## 7 bis. Ce que portent les Hn — passe du 2026-08-31
+## 7 bis. Ce que portent les Hn : passe du 2026-08-31
 
 Le 30/08 la hiérarchie a été posée, mais les H2 étaient restés en voix de marque : « Les trois questions qu'on nous pose », « Un meuble pour le chat », « Continuer la visite ». Aucun ne portait de requête. 41 titres réécrits, volumes Ubersuggest FR locId 2250 relevés le 2026-08-31.
 
@@ -156,7 +156,7 @@ Le 30/08 la hiérarchie a été posée, mais les H2 étaient restés en voix de 
 
 **Le trou qui restait, et qui était le plus cher** : la fiche Le Massif avait pour H1 « Le Massif ». Zéro requête, sur le produit phare. Elle porte désormais « Le Massif, arbre à chat en bois massif ».
 
-## 7 ter. Le panneau CONSEILS, corrigé par la donnée — 2026-08-31
+## 7 ter. Le panneau CONSEILS, corrigé par la donnée : 2026-08-31
 
 Le blueprint du 24/08 prévoyait **trois** guides. Deux d'entre eux n'ont **aucune demande** :
 
@@ -170,7 +170,7 @@ La méthode le dit au § 3 : une question devient une **page** si elle a un volu
 
 Contrôle croisé, pour vérifier que ce n'était pas une graphie malheureuse : `empêcher chat de griffer canapé` = 0, `comment faire pour que le chat utilise son arbre à chat` = 0, `où placer arbre à chat` = 20, `pourquoi les chats griffent` = 30. **L'informationnel de cette niche n'existe quasiment pas en France.** C'est cohérent avec le canal d'entrée arrêté au BRIEF, Shopping plus SEO et pas Search générique.
 
-> [!check] Décision du 2026-08-31 — un seul guide, celui qui a de la demande
+> [!check] Décision du 2026-08-31 : un seul guide, celui qui a de la demande
 > `/blogs/conseils/arbre-a-chat-maine-coon` est en ligne, migré depuis `/pages/guide-maine-coon` avec redirection permanente et 13 liens internes repointés. Il porte 5 400 recherches par mois à SD 16, et son top 10 contient deux guides éditoriaux, donc la SERP récompense bien ce format. Les deux autres guides ne seront pas écrits tant qu'aucune donnée ne les justifie.
 >
 > **Piste ouverte, non tranchée** : `arbre a chat design` fait 4 400/mois à SD 26. Ubersuggest le classe Informational, mais **sa SERP dit l'inverse** : cinq boutiques dans le top 10, dont `chadorearbreachat.fr` avec une autorité de **6**. C'est une page transactionnelle, pas un guide, et le blueprint l'avait écarté sur la mauvaise lecture. Ouvrir une collection dessus est une décision de catalogue, elle appartient à Raji.
@@ -315,7 +315,7 @@ Demande réelle sans produit chez nous, consignée pour le cerveau 04 : `roue a 
 
 ---
 
-## 10. Titres produit et ancres de menu — passe du 2026-09-03
+## 10. Titres produit et ancres de menu : passe du 2026-09-03
 
 Arbitrage de Raji le 2026-09-03 : **aucune sous-collection**. La structure à 5 collections reste, l'optimisation passe par le **nom des produits** et les **libellés de navigation**. Volumes du § 9, Ubersuggest FR locId 2250 sans accents.
 
@@ -323,7 +323,7 @@ Arbitrage de Raji le 2026-09-03 : **aucune sous-collection**. La structure à 5 
 
 Un titre de produit Shopify sert quatre surfaces d'un coup : le **H1 de la fiche** quand aucun metafield `custom.h1` ne le surcharge, le libellé de **carte** en collection et en méga-menu, la ligne de **panier**, et le titre du **flux Merchant Center**. C'est le seul champ qui touche le SEO organique et le Shopping en même temps.
 
-Les **handles n'ont pas bougé** : zéro redirection, zéro lien interne cassé. Le champ `title` de l'admin est indépendant de la balise `<title>`, qui reste pilotée par `seo_meta.json` — les deux passes ne se marchent pas dessus.
+Les **handles n'ont pas bougé** : zéro redirection, zéro lien interne cassé. Le champ `title` de l'admin est indépendant de la balise `<title>`, qui reste pilotée par `seo_meta.json` : les deux passes ne se marchent pas dessus.
 
 ### 10.2 Les 15 renommages
 
@@ -369,7 +369,7 @@ Appliqué partout, à ancre constante : barre desktop et tiroir mobile (`ch-head
 
 ---
 
-## 11. Audit de volume des 5 collections — 2026-09-03
+## 11. Audit de volume des 5 collections : 2026-09-03
 
 Demandé par Raji : est-ce que **toutes** les collections portent une requête qui existe ? Relevé Ubersuggest FR locId 2250 le 2026-09-03, sans accents, `keyword_overview` par requête plus une lecture de SERP là où l'intention était en doute.
 
@@ -378,12 +378,12 @@ Demandé par Raji : est-ce que **toutes** les collections portent une requête q
 | `/collections/arbres-a-chat` | `arbre a chat bois` | 6 600 | 31 | Transactional | 7 | **sain** |
 | `/collections/griffoirs` | `griffoir chat` | 14 800 | 26 | Commercial | 4 | **sain** |
 | `/collections/arbres-muraux` | `arbre a chat mural` | 4 400 | 21 | Transactional | 3 | **sain** |
-| `/collections/accessoires` | `herbe a chat` | 14 800 | 15 | Transactional (arbitré) | 2 | **sain** — voir § 11.1 |
+| `/collections/accessoires` | `herbe a chat` | 14 800 | 15 | Transactional (arbitré) | 2 | **sain** : voir § 11.1 |
 | `/collections/pieces-de-rechange` | ~~`poteau sisal arbre a chat`~~ → **`piece detachee arbre a chat`** | 30 → **110** | 36 → **14** | Commercial | 1 | **basculée le 03/09** |
 
 Quatre collections sur cinq sont correctement adossées après l'arbitrage du § 11.1. La cinquième, `pieces-de-rechange`, porte une requête à 30 recherches par mois.
 
-### 11.1 `accessoires` garde `herbe a chat` — arbitrage de Raji du 2026-09-03
+### 11.1 `accessoires` garde `herbe a chat` : arbitrage de Raji du 2026-09-03
 
 > [!check] Décision : la collection reste sur `herbe a chat`, 14 800, SD 15
 > J'avais proposé de la déplacer sur `herbe a chat pour griffoir` (110, SD 12) au motif d'une intention informationnelle. **Raji a ouvert la SERP en direct le 2026-09-03 et l'a lue transactionnelle.** L'observation directe prime sur le relevé d'outil, c'est la règle du § 2 : c'est la SERP qui tranche, et une SERP se regarde.
@@ -392,17 +392,17 @@ Quatre collections sur cinq sont correctement adossées après l'arbitrage du §
 
 **Ce que le relevé périmé montrait quand même, et qui allait dans le sens de Raji** : deux blocs **produits populaires** en positions 4 et 7, soit du Shopping au cœur du top 10, et quatre marchands sur les dix résultats. Le § 5 note déjà que les produits populaires sont présents sur toutes nos requêtes cœur. J'ai compté les organiques et négligé les blocs, ce qui est exactement l'erreur que le § 5 met en garde de ne pas commettre.
 
-**La réserve qui subsiste, et qui n'est pas une objection à la décision.** Les marchands visibles dans ce relevé vendaient de l'herbe **à ingérer** : pot frais « digestion, boules de poils », graines, plante séchée. La nôtre est un **attractant à saupoudrer** sur un griffoir. Si la position venait un jour sans conversion, c'est le premier endroit où regarder — pas le volume, le produit attendu. En attendant, la collection porte le mot-clé le plus fort du catalogue à SD 15, et sa description dit déjà « à saupoudrer sur un griffoir ou un arbre neuf », ce qui la démarque sans lui coûter la requête.
+**La réserve qui subsiste, et qui n'est pas une objection à la décision.** Les marchands visibles dans ce relevé vendaient de l'herbe **à ingérer** : pot frais « digestion, boules de poils », graines, plante séchée. La nôtre est un **attractant à saupoudrer** sur un griffoir. Si la position venait un jour sans conversion, c'est le premier endroit où regarder : pas le volume, le produit attendu. En attendant, la collection porte le mot-clé le plus fort du catalogue à SD 15, et sa description dit déjà « à saupoudrer sur un griffoir ou un arbre neuf », ce qui la démarque sans lui coûter la requête.
 
 `herbe a chat pour griffoir` (110, SD 12, Transactional) et `accessoire arbre a chat` (110, SD 18, Commercial) restent disponibles en **secondaires** de la même page. Ils ne demandent aucune page à eux.
 
 Écarté au passage : `accessoire pour chat`, 4 400 mais **SD 45**, tête généraliste d'animalerie. Hors de portée d'un domaine neuf, et le § 4 interdit de viser la tête de marché en direct.
 
-### 11.2 `pieces-de-rechange` — la requête portée n'existe quasiment pas
+### 11.2 `pieces-de-rechange` : la requête portée n'existe quasiment pas
 
 `poteau sisal arbre a chat` rend **30 recherches par mois** pour un SD de 36, et son historique sur treize mois oscille entre 10 et 40. C'est la seule ligne du tableau dont le volume est inférieur à la difficulté.
 
-**Le remplaçant :** `piece detachee arbre a chat`, **110/mois, SD 14, Commercial**. Presque quatre fois le volume, vingt-deux points de difficulté en moins, une intention qualifiée, et un historique qui monte à 140 en novembre et janvier — la saison où un arbre acheté un an plus tôt commence à s'user. Aucun conflit avec la fiche : le poteau porte `poteau pour arbre a chat` (880), la collection porterait la requête de la pièce détachée. Deux requêtes distinctes, deux pages, le contrôle du § 5 passe.
+**Le remplaçant :** `piece detachee arbre a chat`, **110/mois, SD 14, Commercial**. Presque quatre fois le volume, vingt-deux points de difficulté en moins, une intention qualifiée, et un historique qui monte à 140 en novembre et janvier : la saison où un arbre acheté un an plus tôt commence à s'user. Aucun conflit avec la fiche : le poteau porte `poteau pour arbre a chat` (880), la collection porterait la requête de la pièce détachée. Deux requêtes distinctes, deux pages, le contrôle du § 5 passe.
 
 > [!warning] Écart entre ce document et le live, relevé le 2026-09-03
 > Le § 7 bis annonce `piece détachée arbre a chat` comme **posé en H1** de la collection pièces depuis le 31/08. Le H1 réellement servi est « Pièces de rechange : ce qui s'use se remplace » : il ne contient ni « détachée » ni « arbre à chat », donc **il ne porte pas la requête**. Le tableau de mapping du § 1 n'avait pas suivi non plus, il porte encore `poteau sisal arbre a chat`. La ligne du § 7 bis décrivait une intention, pas un état.
@@ -413,7 +413,7 @@ Le faible nombre de produits de ces deux collections n'est pas un défaut de mot
 
 ---
 
-## 12. Les URL et les handles : faut-il les changer ? — 2026-09-03
+## 12. Les URL et les handles : faut-il les changer ? : 2026-09-03
 
 Question de Raji : est-ce **obligatoire** pour le SEO. Réponse courte : **non**, et sur ce store le calcul penche franchement contre.
 
@@ -440,12 +440,12 @@ Un changement de handle par l'API **ne crée pas** la redirection automatique qu
 
 Le store est publié depuis le **2026-08-29**, soit cinq jours, et la Search Console date du 31/08. C'est effectivement le seul moment où renommer coûterait presque rien côté indexation. Mais la fenêtre ne change pas le rapport : le gain reste marginal et le risque de casse silencieuse reste entier.
 
-> [!check] Décision du 2026-09-03 — on ne touche pas aux handles
+> [!check] Décision du 2026-09-03 : on ne touche pas aux handles
 > Les URL restent telles quelles. Le mot-clé se gagne là où il pèse : la balise `title`, le `H1`, le chapo et les ancres internes, tous trois réécrits ce jour (§ 10). Si un handle devait bouger un jour, ce serait **avant** toute acquisition de liens entrants, avec la redirection 301 posée dans le même geste, et un contrôle des `all_products` du thème juste après.
 
 ---
 
-## 12. Le lot de 5 articles de blog — 2026-09-03
+## 12. Le lot de 5 articles de blog : 2026-09-03
 
 Relevé Ubersuggest FR locId 2250, graphie sans accents, le 2026-09-03. Le § 7 ter avait conclu que **l'informationnel de cette niche n'existe quasiment pas en France**, et cette passe le confirme sur les seeds évidents : `pourquoi les chats aiment la hauteur` = 0, `chat qui ne va pas sur son arbre a chat` = 0, `nettoyer arbre a chat` = 10, `ou placer un arbre a chat` = 30, `comment choisir un arbre a chat` = 10.
 
@@ -498,7 +498,7 @@ Raji a ouvert la porte à la génération et à Pexels le 2026-09-03. Non utilis
 - **Aucune clé Pexels** sur la machine.
 - Surtout, les **87 webp du lot sections couvrent les huit emplacements**, y compris le plan serré qui manquait (`ch-massif-sisal` = griffes plantées dans le poteau). Elles sont à la charte, déjà dans Files, déjà passées au gate. Mélanger de la photo de stock à une direction visuelle homogène coûterait plus qu'elle ne rapporte.
 
-### 12 quinquies. Le lot est programmé, pas publié à la main — 2026-09-03
+### 12 quinquies. Le lot est programmé, pas publié à la main : 2026-09-03
 
 Arbitrage de Raji le 2026-09-03 : programmation immédiate, un article par jour à 9 h heure de Paris, et **arrêt de la production après les cinq**.
 
@@ -520,7 +520,7 @@ Arbitrage de Raji le 2026-09-03 : programmation immédiate, un article par jour 
 
 ---
 
-## 13. Reprise complète du lot à la norme de la formation — 2026-09-03 (soir)
+## 13. Reprise complète du lot à la norme de la formation : 2026-09-03 (soir)
 
 Le lot du matin avait été écrit **sans le module Blogs de la formation**. Sa lecture (27 leçons, ~76 000 mots) a montré neuf manquements, dont deux structurants. Norme extraite et rendue réutilisable dans `01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Recette article de blog (norme La Meute)`. Ce qui suit est le constat sur cette niche.
 
@@ -557,8 +557,62 @@ Les cinq brouillons rendent 404, vérifié. La programmation avait été annulé
 
 Ajouts : rendu de l'image à la une, signature d'auteur, styles `.ch-retenir` et `.ch-encart`, sommaire rempli en JS depuis les H2 (masqué s'il y a moins de deux H2), encart de partage avec bouton de copie, et **FAQPage JSON-LD alimenté par le métachamp `custom.faq`**. Vérifié en live sur le Maine Coon : 3 blocs JSON-LD valides, Article + BreadcrumbList + FAQPage à 7 questions.
 
-> [!check] Décision du 2026-09-03 — l'article 4 garde sa requête pivotée
+> [!check] Décision du 2026-09-03 : l'article 4 garde sa requête pivotée
 > La bascule de `comment couper griffes chat` vers `faire ses griffes chat` (§ 12 bis) est confirmée après lecture de la formation : le module insiste sur l'expertise comme signal, et un tutoriel de coupe écrit par un marchand de mobilier en face de dix cliniques vétérinaires envoie le signal inverse. L'article traite l'usure sur sisal et l'ergot, et renvoie l'acte au vétérinaire en toutes lettres.
 
 > [!warning] Ce qui reste non tenu de la norme
 > Les **avis étoiles** en bas d'article demandent une application Shopify, non choisie. La **capture d'e-mail** et le **lead magnet** ont leurs leçons dans le module et n'ont pas été appliqués. L'**indexation manuelle après publication** est à lire au moment du premier passage en ligne, pas avant.
+
+---
+
+## 14. Le lot 2 de quatre guides : la demande à côté du produit, deuxième passe (2026-09-09)
+
+Demande de Raji : quatre guides programmés à partir du 10/09, un par jour, à une heure aléatoire entre 9 h et 18 h. Méthode de la formation appliquée : sujets tirés des questions réelles, top 3 de la SERP lu avant d'écrire (titres H2/H3 et longueur des occupants), PAA récoltées verbatim sur Google FR, un article par étape du parcours, aucune requête déjà portée par une fiche ou une collection.
+
+### 14.1 Relevé Ubersuggest FR (locId 2250, sans accents), 20 requêtes de recherche consommées
+
+| Grappe | Tête et suites mesurées | Cumul | SD | Verdict |
+|---|---|---|---|---|
+| **Chat qui s'ennuie** | `comment savoir si mon chat s'ennuie` 170 · `mon chat s'ennuie` 140 · `mon chat s'ennuie que faire` 110 · `est ce qu'un chat s'ennuie` 90 · `mon chat s'ennuie prendre un autre chat` 90 · `comment savoir si un chat s'ennuie` 90 · `mon chat s'ennuie comment l'occuper` 70 · `comment occuper son chat` 90 · `... quand il est seul` 50 | ~1 000 | 12-16 | **retenu**, article 1 |
+| **Nouveau chat** | `nouveau chat` 480 · `mon chat n'accepte pas le nouveau chat` 210 · `nouveau chat dans la maison` 170 · `nouveau chat à la maison` 110 · `nouveau chat se cache et ne mange pas` 90 · `prendre un deuxieme chat male ou femelle` 70 · `nouveau chat à la maison bagarre` 50 · `comment introduire un nouveau chat` 30 | ~1 200 | 6-19 | **retenu**, article 2 |
+| **Déménagement** | `demenagement chat` 1 000 · `adaptation chat nouvelle maison` 90 · `temps adaptation chat nouvelle maison` 90 + 70 + 50 · `chat nouvelle maison dehors` 70 · `demenagement chat stress` 30 | ~1 400 | 8-21 | **retenu**, article 3 |
+| **Court partout / hyperactif** | `chat hyperactif` 320 · `mon chat court partout comme un fou` 110 · `... et miaule` 110 · `chat hyperactif symptôme` 90 · `chat hyperactif comment le calmer` 90 · `pourquoi mon chat court partout` 70 · `mon chat court partout` 70 · `... le soir` 30 | ~900 | 11-17 | **retenu**, article 4, angle « quart d'heure de folie », l'hyperactivité vraie renvoyée au vétérinaire |
+| Chat heureux en appartement | `un chat heureux en appartement` 170 · `chat heureux` 720 (mixte, miaulement, café) · `signe chat heureux` 90 | ~400 utile | 13-16 | écarté : recouvre l'article m², et un livre du même titre tient la SERP |
+| Chat stressé | `chat stresse que faire` 390 · `chat stresse symptome` 260 · `chat anxieux` 210 | ~1 000 | 13-22 | écarté : SERP tenue par les marques anti-stress (Feliway, Beaphar, Francodex), terrain santé |
+| Griffe les murs, la porte, le lit | `repulsif chat griffe mur` 10 · `chat griffe porte` 10 · le reste 0 | ~30 | | écarté : pas de demande |
+| Monte sur la table, rideaux | `mon chat monte sur la table quand on mange` 70 | 70 | 21 | écarté |
+| Chat âgé, hauteur | 0 sur tous les seeds | 0 | | écarté |
+| Races en appartement | `maine coon appartement` 70 · `chat bengal appartement` 50 · `arbre a chat bengal` 70 (SD 36) | ~200 | | écarté : les « guides par race » promis par la newsletter n'ont pas de volume hors Maine Coon |
+| Gros chat, solide | `arbre a chat solide` 590 · `arbre a chat pour gros chat` 390 | ~1 000 | 22-26 | **transactionnel** : pas un guide. À porter en secondaires du guide Maine Coon et de la collection, à trancher |
+| Chaton et arbre | `chaton arbre a chat` 140 (informational) · `chaton griffe canapé` 390 (SD 44) | | | écarté : cannibaliserait la fiche nid fermé qui porte `arbre a chat chaton` |
+
+### 14.2 Les SERP lues, et ce qu'elles récompensent
+
+- `mon chat s'ennuie` : AI Overview + PAA, puis **manavibe.fr DA 13 en position 2** (blog de boutique, 1 982 mots, structure signes → causes → solutions → produits), biocanina 37, reddit, vetostore 46 (1 939 mots), platinum 47, vetocanis 35, ziggyfamily 37. Une boutique à autorité basse tient la 2. Format : signes puis solutions.
+- `nouveau chat` : educhateur 35 (2 564 mots, « méthode infaillible », 3 étapes), spaestrie 33, hillspet 37, medoretcie 38, whiskas 34, agria 37. Aucune boutique, mais aucun média lourd : DA 30-38 partout. Format : méthode par étapes.
+- `demenagement chat` : zooplus 55 (2 122 mots), educhateur 21 (2 272 mots, 7 conseils), quatre-pattes 34, demeco 45, santevet 58, **litiere-tranquille.com DA 26 en 8** (blog de boutique), royalcanin 70. La plus disputée des quatre. Format : liste de conseils par moment (avant, jour J, après).
+- `chat hyperactif` : assuropoil 49, goodflair 40 (vétérinaire), ouest-france 93 (syndrome HS-HA), clinique DA 20, equilicat 31, azur-fleursdebach 16 et petitscompagnons 17 (boutiques). Mixte santé et boutiques ; d'où l'angle « quart d'heure de folie » sur la sous-grappe `court partout`, et le HS-HA traité comme diagnostic vétérinaire, jamais comme conseil.
+
+**Ce qu'aucun des occupants n'écrit**, et qui fait l'apport propre des quatre pages : le rôle du territoire vertical. Deux postes en hauteur pour deux chats, le trajet qui use plus que la course, l'ordre d'installation des repères après un déménagement, le poste d'observation comme programme de la journée. C'est ce qu'un vendeur de mobilier félin sait et que les sites de santé ou de nourriture ne traitent pas.
+
+### 14.3 PAA récoltées verbatim (Google FR, Chrome visible profil neuf, le headless a rendu un captcha)
+
+`mon chat s'ennuie` 10 questions · `mon chat court partout comme un fou` 7 · `nouveau chat` 7 · `déménagement chat` 8. Écartées : les questions d'appât (« 7 choses à ne jamais faire »), le « proche de la mort », le « temps qui passe ». La règle 3-3-3 revient sur trois requêtes sur quatre : elle est traitée dans les trois articles concernés, présentée comme un ordre de grandeur de refuge, pas comme une mesure.
+
+### 14.4 Les quatre articles, tels que créés le 2026-09-09
+
+| Article | Mots | H2 | PAA | Collection liée | Produits liés | Mise en ligne (Paris) | UTC |
+|---|---|---|---|---|---|---|---|
+| `mon-chat-s-ennuie` | 2 669 | 10 | 6 | arbres-muraux | parcours 5 éléments, hamac mural, herbe séchée | jeu. 10 sept. 10 h 37 | `2026-09-10T08:37:00Z` |
+| `nouveau-chat-a-la-maison` | 2 444 | 11 | 5 | arbres-a-chat | double niche, 184 cm | ven. 11 sept. 15 h 52 | `2026-09-11T13:52:00Z` |
+| `demenager-avec-un-chat` | 2 534 | 11 | 5 | arbres-a-chat | sol-plafond, griffoir vertical 42 | sam. 12 sept. 9 h 24 | `2026-09-12T07:24:00Z` |
+| `chat-court-partout-comme-un-fou` | 2 382 | 10 | 5 | arbres-a-chat | 184 cm, sol-plafond | dim. 13 sept. 17 h 11 | `2026-09-13T15:11:00Z` |
+
+Heures tirées au hasard entre 9 h et 18 h Paris (arbitrage de Raji). Programmation native (`isPublished: false` + `publishDate`), rien ne tourne côté opérateur. Les quatre sont modifiables et repoussables jusqu'à leur heure. Maillage horizontal : chaque article ne lie que des guides déjà en ligne à sa date (ennui le 10, cité par nouveau chat le 11 et court partout le 13 ; nouveau chat cité par déménagement le 12).
+
+**Aucun chiffre inventé.** Les seuls nombres du lot sont des cotes fournisseur déjà publiées sur les fiches (184 cm, 53 sur 43, 42 cm), des repères de refuges et de vétérinaires présentés comme tels (règle 3-3-3, « une litière par chat plus une », deux à trois semaines avant la première sortie, jeûne complet au-delà d'une journée), et l'obligation légale d'identification. Aucun taux, aucune durée mesurée par nous.
+
+Outillage : `build-theme/articles/lot2.json` (manifeste), `verif_articles_lot2.py` (norme et gabarit, 4/4 avant création), `creer_articles.py` (création et programmation, espaces de noms lus sur un article existant). Gabarit de référence : `Gabarit : article de blog (base 2026-09-09)`.
+
+> [!check] Piège relevé à la création
+> Shopify **trie les tags par ordre alphabétique**. Le kicker du gabarit (`article.tags.first`) est donc le premier tag dans cet ordre, pas le premier saisi : `ennui, appartement, stimulation` aurait affiché APPARTEMENT. Corrigé sur deux articles par `articleUpdate`, règle gravée au gabarit.

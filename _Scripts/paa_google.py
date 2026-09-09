@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Recolte les « Autres questions posees » (PAA) de Google FR pour une ou plusieurs requetes.
+
+Le Chrome headless prend un captcha a la premiere requete (constate le 2026-09-09). Ce script
+ouvre donc un Chrome VISIBLE, profil neuf, pilote en CDP par le websocket stdlib de cdp_headless.
+Il accepte le consentement, lit les attributs data-q, deplie les quatre premieres questions pour
+en faire apparaitre d'autres, et ecrit paa.json dans le repertoire courant.
+
+Usage :
+    python3 _Scripts/paa_google.py "mon chat s'ennuie" "déménagement chat"
+    python3 _Scripts/paa_google.py --sortie /chemin/paa.json "requête"
+
+Espacer les requetes (8 s ici), rester sous une dizaine par session : Google soft-banne vite.
+La fenetre s'ouvre sur l'ecran : prevenir si la session est partagee.
+"""
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from cdp_headless import WS  # noqa: E402
+
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+PORT = 9423
+PAUSE = 8
+
+
+class ChromeVisible:
+    def __init__(self, port=PORT):
+        self.profil = tempfile.mkdtemp(prefix="chrome-paa-")
+        self.proc = subprocess.Popen(
+            [CHROME, f"--remote-debugging-port={port}", f"--user-data-dir={self.profil}", "--no-first-run",
+             "--no-default-browser-check", "--disable-blink-features=AutomationControlled",
+             "--window-size=1280,900", "--window-position=40,40", "about:blank"],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(60):
+            try:
+                json.load(urllib.request.urlopen(f"http://127.0.0.1:{port}/json/version"))
+                break
+            except Exception:
+                time.sleep(0.5)
+        else:
+            raise RuntimeError("chrome pas pret")
+        tabs = json.load(urllib.request.urlopen(f"http://127.0.0.1:{port}/json/list"))
+        page = [t for t in tabs if t["type"] == "page"][0]
+        self.ws = WS(page["webSocketDebuggerUrl"])
+        self.id = 0
+
+    def cmd(self, method, **params):
+        self.id += 1
+        self.ws.send(json.dumps({"id": self.id, "method": method, "params": params}))
+        while True:
+            m = json.loads(self.ws.recv())
+            if m.get("id") == self.id:
+                if "error" in m:
+                    raise RuntimeError(m["error"])
+                return m.get("result", {})
+
+    def js(self, expr):
+        return self.cmd("Runtime.evaluate", expression=expr, returnByValue=True,
+                        awaitPromise=True).get("result", {}).get("value")
+
+    def close(self):
+        try:
+            self.proc.terminate()
+        finally:
+            shutil.rmtree(self.profil, ignore_errors=True)
+
+
+def recolter(c, requete):
+    url = "https://www.google.fr/search?q=" + urllib.parse.quote(requete) + "&hl=fr&gl=fr&pws=0"
+    c.cmd("Page.navigate", url=url)
+    time.sleep(5)
+    c.js("(function(){var b=document.querySelector('#L2AGLb')||[...document.querySelectorAll('button')]"
+         ".find(x=>/Tout accepter|Accepter tout/i.test(x.textContent)); if(b){b.click();}})()")
+    time.sleep(2.5)
+    if "/sorry/" in (c.js("location.href") or ""):
+        return {"q": requete, "erreur": "captcha"}
+
+    def paa():
+        return c.js("[...document.querySelectorAll('[data-q]')].map(e=>e.getAttribute('data-q')).filter(Boolean)") or []
+
+    avant = paa()
+    for i in range(min(4, len(avant))):
+        c.js(f"(function(){{var e=document.querySelectorAll('[data-q]')[{i}]; "
+             f"var b=e&&(e.querySelector('[role=button]')||e); if(b) b.click();}})()")
+        time.sleep(2)
+    vues = []
+    for x in avant + paa():
+        if x not in vues and x.lower() != requete.lower():
+            vues.append(x)
+    return {"q": requete, "paa": vues}
+
+
+def main(argv):
+    sortie = Path("paa.json")
+    if "--sortie" in argv:
+        i = argv.index("--sortie")
+        sortie = Path(argv[i + 1])
+        argv = argv[:i] + argv[i + 2:]
+    requetes = [a for a in argv if not a.startswith("--")]
+    if not requetes:
+        print(__doc__)
+        return 2
+    c = ChromeVisible()
+    resultats = {}
+    try:
+        c.cmd("Page.enable")
+        for n, q in enumerate(requetes):
+            r = recolter(c, q)
+            resultats[q] = r
+            if "erreur" in r:
+                print(f"{q} : CAPTCHA, arret")
+                break
+            print(f"{q} : {len(r['paa'])} PAA")
+            for p in r["paa"]:
+                print("   -", p)
+            if n < len(requetes) - 1:
+                time.sleep(PAUSE)
+    finally:
+        c.close()
+    sortie.write_text(json.dumps(resultats, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("ecrit :", sortie)
+    return 1 if any("erreur" in r for r in resultats.values()) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
