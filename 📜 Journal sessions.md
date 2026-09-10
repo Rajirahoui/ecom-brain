@@ -1,12 +1,21 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-09
+updated: 2026-09-10
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-10] : Arbre à chat : l'entité juridique entre dans le store, le GMC est préparé jusqu'au dernier jeton
+
+- **Reçu** : capture de l'immatriculation RNE (Raji Rahoui, entrepreneur individuel, SIREN 109 561 860, SIRET 109 561 860 00015, APE 47.91A, 10/09/2026, 178 Chemin des Postes 59120 Loos) et le téléphone +33 7 81 23 36 28. Demande : gros audit GMC, tout remplir, même format partout.
+- **Audit** : 0 commande, Shopify Payments non activé, marché France seul (zones UE et International dormantes), 30 produits sans GTIN, 29 sans poids, pages légales à 17 jetons, CGV qui disaient « à l'international » et « frais de retour à la charge du client » contre une fiche et un JSON-LD à 30 jours retour gratuit, page Aide avec une note interne fuitée et 7 questions de FAQ sans réponse, footer sans coordonnées.
+- **Fait** : constantes opérateur § 1 remplies ; `remplir_entite.py` (172 remplacements, sauvegarde) ; thème footer, aide, schema poussés ; page Suivi, emplacement, hub légal dépublié, 90 métachamps `mm-google-shopping` ; `verif_pages_legales.py` étendu au contrôle de cohérence des coordonnées, 26/26 vert ; `GMC — fiche de saisie (2026-09-10)`.
+- **Décisions prises par défaut, à confirmer** : TVA franchise 293 B, horaires 9 h-18 h lundi-vendredi, cutoff 12 h, retour gratuit 30 jours (aligné sur l'existant), Express 10,99 € laissé mais signalé.
+- **Non fait, et pourquoi** : les trois délais (gate : rien de constaté). Réglages Shopify sans mutation API : téléphone de boutique, nom légal, e-mail expéditeur, Payments.
+- **Prochaine étape** : Raji active Payments et confirme les quatre décisions ; première commande reçue → délais → noindex levé → 14 jours → compte GMC avec la fiche de saisie.
 
 ## [2026-09-09] : Arbre à chat : le blog entre en page d'accueil, et toute page d'article est habillée
 

@@ -2,7 +2,7 @@
 type: gabarit
 title: Constantes opérateur — ce qui est vrai de Raji, pas d'une marque
 cerveau: MERE
-updated: 2026-08-27
+updated: 2026-09-10
 tags: [operateur, legal, refus, constantes, conformite]
 ---
 
@@ -49,15 +49,21 @@ Une seule entité juridique, quel que soit le nombre de marques.
 | Champ | Valeur | Statut |
 |---|---|---|
 | Modèle de marque | **une marque par niche** — décision arrêtée le 2026-08-11 | acté |
-| Raison sociale (éditeur) | `<…>` | À REMPLIR |
-| Forme juridique | `<micro-entreprise / EURL / SASU / …>` | À REMPLIR |
-| SIREN / SIRET | `<…>` | À REMPLIR |
-| TVA intracommunautaire | `<FR… ou "franchise en base — mention obligatoire sur factures">` | À REMPLIR |
-| Adresse de l'éditeur (mentions légales) | `<…>` | À REMPLIR |
-| Directeur de la publication | `<…>` | À REMPLIR |
-| Email de contact client | `<…>` | À REMPLIR |
-| Hébergeur (mentions légales) | `<Shopify Inc. — coordonnées à recopier depuis la source officielle>` | À REMPLIR |
-| Délégué / responsable RGPD | `<…>` | À REMPLIR |
+| Raison sociale (éditeur) | **Raji Rahoui**, entrepreneur individuel (EI). Dénomination RNE : « raji rahoui », nom commercial « Raji Rahoui ». Forme écrite sur les pages : `Raji Rahoui, entrepreneur individuel (EI)` dans les blocs d'identité, `Raji Rahoui (EI)` dans le corps des textes | acté 2026-09-10 (extrait RNE) |
+| Forme juridique | Entrepreneur individuel (EI) | acté 2026-09-10 |
+| SIREN / SIRET | SIREN `109 561 860` · SIRET (établissement principal) `109 561 860 00015` · code APE `47.91A` (vente à distance sur catalogue général) · immatriculation au RNE le `10/09/2026` · département 59 Nord | acté 2026-09-10 |
+| TVA intracommunautaire | `non applicable, article 293 B du CGI` (franchise en base, régime par défaut d'une EI nouvellement créée) | **HYPOTHÈSE à confirmer par Raji** : si option pour la TVA, remplacer par le numéro FR sur toutes les pages |
+| Adresse de l'éditeur (mentions légales) | `178 Chemin des Postes, 59120 Loos, France` (forme unique, virgules, pays en toutes lettres). Même adresse pour les retours | acté 2026-09-10 |
+| Téléphone | `+33 7 81 23 36 28` (affiché ainsi partout, lien `tel:+33781233628`) | acté 2026-09-10 |
+| Horaires du service client | `du lundi au vendredi, de 9 h à 18 h (heure de Paris)` : même chaîne en pied de page, page contact, policy Coordonnées, JSON-LD | **décision par défaut à confirmer** ; Google peut appeler ce numéro à ces heures |
+| Directeur de la publication | Raji Rahoui (personne physique) | acté 2026-09-10 |
+| Email de contact client | par store ; store n°1 : `contact@chateliers.com` | acté 2026-08-30 |
+| Hébergeur (mentions légales) | Shopify Inc., 151 O'Connor Street, Ground Floor, Ottawa, Ontario K2P 2L8, Canada, +1 888 746 7439 | acté (source Shopify) |
+| Délégué / responsable RGPD | Raji Rahoui | acté 2026-09-10 |
+| Juridiction citée dans les mentions | tribunaux compétents de Lille (siège à Loos, Nord) | acté 2026-09-10 |
+
+> [!check] Rempli le 2026-09-10 depuis l'extrait d'immatriculation RNE (capture fournie par Raji)
+> Règle d'identité littérale : ces chaînes se recopient **au caractère près** sur toutes les pages d'un store, dans les paramètres Shopify (Paramètres → Général, emplacement, e-mail expéditeur) et dans le compte Merchant Center. Un format différent d'une page à l'autre vaut une valeur absente. Ce qui n'est pas sur cette table (délais, frais de retour, pays livrés) est **par store** et vit dans `Niches/<niche>/GMC — fiche de saisie`.
 
 > [!warning] Ces champs alimentent les mentions légales, les CGV et la politique de confidentialité de **chaque** store. Ils se recopient, ils ne se réécrivent pas store par store.
 
