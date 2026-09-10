@@ -260,7 +260,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Google Keyword Planner]] — gratuit, et la référence de volume · cerveaux : INTENTION, NICHE
 - [[Ubersuggest]] — précis, 99 € à vie via l'offre de rétention (licite) · cerveaux : INTENTION, NICHE
 - [[Google Trends]] — l'outil du critère de saisonnalité ; porte le profil GO de référence (sac cabine, 2026-08-17) et la lecture en trois fenêtres · cerveaux : NICHE, INTENTION
-- [[TrendTrack]] — veille boutiques Shopify ; recommandé par affiliation · cerveaux : NICHE, META
+- [[TrendTrack]] — veille boutiques Shopify ; recommandé par affiliation ; ⚠️ **statut de campagne Google faux (actif donné pour inactif) — preuve sur adstransparency.google.com** · cerveaux : NICHE, META
 - [[Reddit]] — niche, persona, angle et vocabulaire d'un seul mouvement · cerveaux : CREATION, NICHE
 - [[AliExpress]] — dernier étage de la chaîne chinoise ; sert aussi à valider · cerveaux : NICHE, TECHNIQUE
 - [[1688]] — les vraies usines, en chinois, pour le marché intérieur · cerveaux : NICHE, TECHNIQUE
@@ -302,7 +302,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[wiki/concepts/Campagne Shopping|Campagne Shopping]] — la campagne principale de l'e-commerce : 80 % du budget, CTR cible 1 %, leviers prix/image/avis ; dépend entièrement du flux Merchant Center.
 - [[wiki/concepts/Swipe copy|Swipe copy]] — les textes d'annonces du centre de transparence : ce que les concurrents paient pour diffuser ; toute affirmation reprise doit rester vraie pour notre produit.
 - [[wiki/concepts/Veille concurrentielle|Veille concurrentielle]] — routine quotidienne, filtrée par canal : un concurrent Meta n'est pas un concurrent Google ; viser l'angle sous-exploité.
-- [[wiki/concepts/Nature des campagnes Google|Nature des campagnes Google]] — ce qui tranche un compteur d'annonces : durée de diffusion, search défensive vs acquisition, ratio trafic÷créas, apps Shopify installées.
+- [[wiki/concepts/Nature des campagnes Google|Nature des campagnes Google]] — ce qui tranche un compteur d'annonces : durée de diffusion, search défensive vs acquisition, ratio trafic÷créas, apps Shopify installées ; le statut de campagne se prouve au centre de transparence Google, jamais dans TrendTrack.
 - [[wiki/concepts/Protocole de recherche produit|Protocole de recherche produit]] — 4 sources d'idées, un seul point de validation (le volume, bloquant) ; ordre volume → tendance → veille → sourcing.
 - [[wiki/concepts/Site de niche|Site de niche]] — généraliste / marché / niche ; le site de marché resserré est le vrai concurrent ; autorité seule ≠ SERP fermée.
 - [[wiki/concepts/Catalogue produit|Catalogue produit]] — mono vs multi se tranche par canal et par lecture concurrentielle ; 10-15 produits sur Ads, 100-200 en SEO.
@@ -408,8 +408,11 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Acquisition payante]] — Acquisition payante
 - [[Conformité marchande]] — Conformité marchande
 
+- [[wiki/sources/2026-09-07-avis-clients-luminaires-fr|Trois corpus d'avis luminaires — Trustpilot, Amazon, Reddit]] — 248 + 285 + 647 verbatims. Les trois convergent : la taille pèse 2-3 % partout. Mais les COTES fausses sont un vrai grief, le montage est la douleur n° 1 du produit (17 %), et les lumens annoncés ne sont plus crus. L'angle est la transparence sur les chiffres.
+
 ## Syntheses
 
+- [[wiki/syntheses/2026-09-07-ce-qui-convertit-sur-une-fiche-produit-fr|Ce qui convertit sur une fiche produit FR]] — huit boutiques disséquées : l'anatomie de fiche qui revient partout, les six leviers de preuve sociale qui nous sont fermés et par quoi les remplacer, et le trou commun aux huit — aucune ne démontre sa promesse au-dessus de la ligne de flottaison.
 - [[Recherche produit Meta vs Google]] — le croisement des trois corpus : les 8 variables Meta qui s'ajoutent à la grille Google, les 6 divergences à respecter, les 8 obligations pré-analyse, l'ordre de marche pour la prochaine niche Google Ads.
 
 ## Queries

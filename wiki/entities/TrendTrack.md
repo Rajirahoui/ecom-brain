@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations:
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-26
+updated: 2026-09-10
 tags: [outil, veille, concurrence, ecommerce]
 ---
 
@@ -32,6 +32,7 @@ Sert dans ce corpus à une méthode de recherche de niche : partir des boutiques
 - **Filtres de départ** : trafic mensuel 30 000 à 300 000 visites, plus un filtre de niche (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:00:00) `asserted`.
 - **Entrée par le voisinage quand le mot-clé français ne remonte rien** (base majoritairement anglophone) : partir d'un concurrent connu via l'extension gratuite, puis « shops similaires » (source: [[wiki/sources/2026-08-26-la-meute-app-veille-concurrentielle-04-recherche-via-trendtrack]] @00:00:28) `asserted`.
 - **Fonction Google Ads** : affiche les créas Google d'une boutique et la répartition Search/Shopping (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-04-trendtrack-adlibrary]] @00:14:43) `asserted`.
+- **Le statut des campagnes Google affiché par TrendTrack est faux — constat de session 2026-09-10, `asserted`.** L'outil a marqué comme inactives des campagnes Shopping qui tournaient encore chez l'annonceur. Conséquence : ni le statut « actif / inactif », ni le compteur d'annonces Google de TrendTrack ne valent preuve. TrendTrack sert à **découvrir** des annonceurs ; la preuve qu'une campagne tourne ou non se prend sur `adstransparency.google.com` (annonce visible, date de première et de dernière diffusion) et sur l'onglet Shopping de la SERP relevé en navigation privée. Ne jamais conclure « ce concurrent a coupé ses pubs » sur TrendTrack seul.
 
 ## Méthode Qamar (canal Meta — fusion du 2026-08-15)
 
@@ -48,6 +49,7 @@ L'outil n° 1 de la méthode de recherche produit Qamar (« le meilleur tool du 
 
 - **Conflit d'intérêt structurel.** La méthode entière repose sur cet outil, et la leçon s'ouvre sur un code promo d'affiliation à -20 % (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5]] @00:01:03) `asserted`. Le choix de TrendTrack plutôt qu'un concurrent n'est jamais argumenté sur des critères techniques.
 - **Le résumé du module le rétrograde.** Présenté comme « la meilleure méthode » en leçon 11, il redevient une méthode « plus classique » dans la synthèse finale, derrière Reddit et les réseaux sociaux (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-16-16-resume]] @00:03:23) `asserted`. Le classement final est plus honnête que la leçon qui le vendait.
+- **Le statut « pubs actives » ne se vérifie pas de l'extérieur.** L'outil affiche un état de campagne qu'il n'a pas mesuré en direct : constat du 2026-09-10, des campagnes Shopping actives données pour inactives. Le red flag enseigné « 50 k visites avec 0 ad active = pubs coupées » repose donc sur un champ non fiable — il demande confirmation à `adstransparency.google.com` avant d'écarter un concurrent ou une niche.
 - **Postulat non mesuré** : « une boutique qui cartonne sur Facebook Ads génère dans 95 % des cas une demande sur Google » (source: [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-11-11-methode-de-recherche-5]] @00:00:15) `asserted` — en tension avec [[Effet wow]] et [[Demande existante vs interruption]] : un produit qui marche par interruption n'a pas nécessairement de volume de recherche.
 
 ## Sources

@@ -59,6 +59,9 @@ Sources publiques, Playwright :
 - **Meta Ad Library** (facebook.com/ads/library) — par page/domaine, filtre France.
 - **Google Ads Transparency Center** (adstransparency.google.com) — même filtre.
 
+> [!warning] Le statut d'une pub se lit sur Google Ads Transparency, jamais sur TrendTrack (consigne du 2026-09-10)
+> TrendTrack donne des campagnes Shopping actives pour inactives. Il sert à trouver les concurrents ; `adstransparency.google.com` seul dit ce qui tourne, depuis quand, et sous quel format.
+
 Par concurrent, relever les pubs **actives** et surtout les **anciennes encore actives** (longévité ≥ 2-3 mois = proxy « rentable » — personne ne paie 3 mois une pub qui perd).
 
 Par carousel : **structure slide par slide** — rôle de chaque slide (hook / problème / bénéfice / preuve / offre / CTA), texte posé sur l'image (mot à mot, comme donnée), type de visuel (produit seul, contexte, avant/après, infographie), format, angle général, nb de slides. Grille dans le [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Grille teardown (gabarit)|gabarit]] § C.

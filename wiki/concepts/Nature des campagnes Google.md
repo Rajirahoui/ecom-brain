@@ -10,7 +10,7 @@ relations:
   - {type: complète, target: "[[Google Ads retargeting de marque]]"}
   - {type: complète, target: "[[Critère anti-vanité]]"}
 created: 2026-08-26
-updated: 2026-08-27
+updated: 2026-09-10
 tags: [ecom, concept, google-ads, veille]
 ---
 
@@ -34,7 +34,7 @@ La question opérationnelle qu'il sert : *ce concurrent gagne-t-il de l'argent s
 
 ## Méthodes
 
-1. Relever le **nombre d'annonces actives** et leur **répartition** (Shopping / Search / Display / YouTube) — centre de transparence Google, ou fonction Google Ads de TrendTrack.
+1. Relever le **nombre d'annonces actives** et leur **répartition** (Shopping / Search / Display / YouTube) — **au centre de transparence Google** (`adstransparency.google.com`). La fonction Google Ads de TrendTrack sert à repérer l'annonceur, pas à statuer : son statut de campagne est faux (voir Contradictions).
 2. Ouvrir les annonces Search : portent-elles le nom de la marque, ou des requêtes génériques ?
 3. Relever la **date de première diffusion** de l'annonce sur le produit visé.
 4. Comparer **trafic mensuel ÷ créas actives**.
@@ -49,6 +49,7 @@ La question opérationnelle qu'il sert : *ce concurrent gagne-t-il de l'argent s
 
 ## Contradictions / points de vue
 
+- **TrendTrack donne des campagnes Shopping actives pour inactives** — constat de session 2026-09-10, `asserted`. Le statut de campagne de l'outil n'est pas une mesure : il a affiché « inactif » sur des campagnes Shopping qui tournaient. Règle : un statut de campagne Google se prouve au centre de transparence (annonce visible, dates de diffusion) ou sur l'onglet Shopping en navigation privée. Une absence de campagne relevée dans TrendTrack ne vaut rien — ni pour écarter un concurrent, ni pour déclarer une place libre.
 - **Le relevé d'annonces à l'œil sur une SERP est faussé par un bloqueur de publicité** — une SERP FR peut s'afficher sans un seul bloc « Sponsorisé ». Les annonces se relèvent au centre de transparence ou dans TrendTrack, jamais à l'œil sur un navigateur de travail.
 
 ## Sources
