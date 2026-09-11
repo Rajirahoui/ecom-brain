@@ -22,9 +22,22 @@
   assign coll_handle = article.metafields.custom.collection | default: 'arbres-a-chat'
   assign coll = collections[coll_handle]
   assign auteur = article.author | default: 'Raji R.'
+  assign mots_corps = article.content | strip_html | split: ' ' | size
+  assign minutes = mots_corps | divided_by: 200.0 | round
+  if minutes < 1
+    assign minutes = 1
+  endif
 -%}
+{%- comment -%}
+  Le marqueur [[PRODUIT]] du corps devient une carte rendue depuis l'objet
+  product : un prix ecrit en dur dans un article se perime sans prevenir, et le
+  panier finit par contredire la page. Si le metachamp est vide, le marqueur
+  disparait au lieu d'etre servi tel quel.
+{%- endcomment -%}
+{%- capture encart_produit -%}{%- render 'ch-encart-produit', handle: article.metafields.custom.produit_encart -%}{%- endcapture -%}
 
 <div class="ch-root">
+<div class="ch-progress" aria-hidden="true"><div class="ch-progress-bar"></div></div>
 
   <div style="max-width: 820px; margin: 0 auto; padding: 40px 32px 8px 32px; display: flex; flex-direction: column; gap: 14px;">
     <div style="font-size: 13px; color: #8A7860;">
@@ -36,9 +49,14 @@
       <span class="ch-art-auteur">Par {{ auteur }}</span>
       <span aria-hidden="true">·</span>
       <span>Publié le {% render 'ch-date-fr', date: article.published_at %}</span>
-      {%- if article.updated_at > article.published_at -%}
+      {%- comment -%} Compare au jour, pas a la seconde : une correction faite le jour
+         de la parution n'est pas une mise a jour, et l'afficher n'informe personne. {%- endcomment -%}
+      {%- assign jour_pub = article.published_at | date: '%Y-%m-%d' -%}
+      {%- assign jour_maj = article.updated_at | date: '%Y-%m-%d' -%}
+      {%- if jour_maj > jour_pub -%}
         <span aria-hidden="true">·</span><span>mis à jour le {% render 'ch-date-fr', date: article.updated_at %}</span>
       {%- endif -%}
+      <span aria-hidden="true">·</span><span>{{ minutes }} min de lecture</span>
     </div>
   </div>
 
@@ -51,8 +69,11 @@
   {%- endif -%}
 
   <div class="ch-prose" style="max-width: 820px; margin: 0 auto; padding: 18px 32px 44px 32px;">
-    {{ article.content }}
+    {{ article.content | replace: '[[PRODUIT]]', encart_produit }}
   </div>
+
+  {%- comment -%} Le script remonte ce bloc juste avant le sommaire. {%- endcomment -%}
+  {%- render 'ch-resume-ia' -%}
 
   <div style="max-width: 820px; margin: 0 auto; padding: 0 32px 40px 32px;">
     <div class="ch-partage">
@@ -88,6 +109,31 @@
 </div>
 {%- endif -%}
 
+{%- render 'ch-auteur' -%}
+
+{%- comment -%}
+  Capture d'e-mail : la lecon du module Blogs dit que les visites atterrissent
+  sur les articles, et qu'une adresse vaut mieux qu'une visite. On ne met pas de
+  code promo permanent a la place : aucune remise reelle n'existe, et une fausse
+  offre tombe sous le gate. Bloc dans le flux, jamais en popup.
+{%- endcomment -%}
+<div class="ch-capture">
+  <div class="ch-capture-in">
+    <div class="ch-capture-txt">
+      <span class="ch-capture-t">Le prochain guide, dans votre boîte mail</span>
+      <span class="ch-capture-s">Un mail quand un guide paraît. Les cotes qu'on relève, et ce qu'on ne sait pas encore mesurer.</span>
+    </div>
+    {%- form 'customer', class: 'ch-capture-f' -%}
+      <input type="hidden" name="contact[tags]" value="newsletter">
+      <input type="email" name="contact[email]" required placeholder="votre@email.fr" aria-label="Votre adresse e-mail">
+      <button type="submit">S'inscrire</button>
+      {%- if form.posted_successfully? -%}<span class="ch-capture-ok">C'est noté. À bientôt dans votre boîte mail.</span>{%- endif -%}
+      {%- if form.errors -%}<span class="ch-capture-ko">Adresse invalide ou déjà inscrite.</span>{%- endif -%}
+    {%- endform -%}
+    <span class="ch-capture-n">Désinscription en un clic. Aucune adresse revendue.</span>
+  </div>
+</div>
+
 {%- comment -%}
   Maillage horizontal : trois autres guides du meme blog, le courant exclu.
   Meme carte que l'accueil (snippets/ch-carte-guide). Vient APRES le maillage
@@ -117,6 +163,7 @@
 </div>
 {%- endif -%}
 
+<button type="button" class="ch-haut" aria-label="Revenir en haut de la page"><span aria-hidden="true">↑</span></button>
 </div>
 
 {%- comment -%}
@@ -208,6 +255,45 @@
 
 <script>
 (function () {
+  // Barre de progression : part de la premiere ligne de texte, finit au dernier
+  // mot de l'article, pas au bas de la page. Un pied de page ne se lit pas.
+  var progres = document.querySelector('.ch-root .ch-progress-bar');
+  var corps = document.querySelector('.ch-root .ch-prose');
+  if (progres && corps) {
+    var majProgres = function () {
+      var haut = corps.offsetTop;
+      var course = corps.offsetHeight - window.innerHeight * 0.5;
+      var fait = window.scrollY - haut;
+      var pct = course > 0 ? (fait / course) * 100 : 0;
+      progres.style.width = Math.max(0, Math.min(100, pct)) + '%';
+    };
+    window.addEventListener('scroll', majProgres, { passive: true });
+    window.addEventListener('resize', majProgres);
+    majProgres();
+  }
+
+  // Le bloc de resume par un assistant est rendu apres le corps pour rester
+  // lisible sans JS. On le remonte devant le sommaire : c'est la que le lecteur
+  // decide s'il lit ou s'il fait resumer.
+  var ia = document.querySelector('.ch-root .ch-ia');
+  var sommaire = document.querySelector('.ch-root .ch-toc');
+  // Le masquage d'un sommaire trop court se fait plus bas : meme dans ce cas, le
+  // bloc reste a une place correcte dans le flux.
+  if (ia && sommaire) {
+    sommaire.parentNode.insertBefore(ia, sommaire);
+  }
+
+  // Retour en haut : apparait une fois le premier ecran passe.
+  var haut = document.querySelector('.ch-root .ch-haut');
+  if (haut) {
+    haut.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+    var majHaut = function () { haut.classList.toggle('ch-haut-on', window.scrollY > window.innerHeight); };
+    window.addEventListener('scroll', majHaut, { passive: true });
+    majHaut();
+  }
+
   var prose = document.querySelector('.ch-root .ch-prose');
   var toc = document.querySelector('.ch-root .ch-toc');
   if (prose && toc) {

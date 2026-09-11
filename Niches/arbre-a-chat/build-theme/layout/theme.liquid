@@ -36,7 +36,11 @@
     {% endif %}
 
     {%- render 'meta-tags' -%}
-    <meta name="author" content="Chateliers">
+    {%- if article and article.author != blank -%}
+      <meta name="author" content="{{ article.author | escape }}">
+    {%- else -%}
+      <meta name="author" content="Chateliers">
+    {%- endif -%}
     <meta name="publisher" content="Chateliers">
     {%- render 'stylesheets' -%}
     {%- render 'card-hover-effect-styles' -%}

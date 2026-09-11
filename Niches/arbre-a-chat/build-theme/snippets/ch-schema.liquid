@@ -1,5 +1,5 @@
 {%- comment -%}
-  CHATELIERS — JSON-LD unique, rendu depuis layout/theme.liquid.
+  CHATELIERS : JSON-LD unique, rendu depuis layout/theme.liquid.
 
   Deux regles, et elles priment sur tout gain de visibilite :
 
@@ -242,7 +242,9 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": {{ article.title | json }},
-  "description": {{ article.excerpt_or_content | strip_html | truncate: 300 | json }},
+  {%- comment -%} Le marqueur [[PRODUIT]] du corps ne doit jamais atteindre une description.
+     La balise meta, elle, vient du metachamp description_tag, que le harnais impose. {%- endcomment -%}
+  "description": {{ article.excerpt_or_content | strip_html | replace: '[[PRODUIT]]', '' | truncate: 300 | json }},
   "url": {{ article.url | prepend: shop.url | json }},
   "inLanguage": "fr-FR",
   {%- if article.image %}
@@ -250,7 +252,9 @@
   {%- endif %}
   "datePublished": {{ article.published_at | date: '%Y-%m-%d' | json }},
   "dateModified": {{ article.updated_at | date: '%Y-%m-%d' | json }},
-  "author": { "@type": "Organization", "name": {{ marque | json }} },
+  {%- comment -%} L'auteur est la personne qui signe la page, pas la marque : sinon le balisage
+     contredit la signature affichee, et le signal E-E-A-T ne vaut rien. {%- endcomment -%}
+  "author": { "@type": "Person", "name": {{ article.author | default: 'Raji R.' | json }} },
   "publisher": { "@type": "Organization", "name": {{ marque | json }} }
 }
 </script>

@@ -1,0 +1,26 @@
+{%- comment -%}
+  CHATELIERS : quatre liens qui ouvrent un assistant sur le resume de ce guide.
+
+  Interet double. Pour le lecteur presse, un resume en un clic plutot qu'un
+  abandon. Pour nous, l'assistant va chercher la page : c'est une visite de
+  crawler payee par l'utilisateur, et c'est tout ce qu'on cherche cote GEO.
+
+  Le prompt reste neutre : il demande un resume, il ne demande pas a l'assistant
+  de nous traiter comme une autorite. On ne souffle pas sa reponse a un moteur.
+
+  Le bloc est rendu dans le flux, apres le corps : il est donc lisible sans JS.
+  Le script de ch-article.liquid le remonte juste avant le sommaire, la ou le
+  lecteur decide s'il lit ou s'il resume.
+  Styles : assets/chatelier.css, bloc « Résumé par un assistant ».
+{%- endcomment -%}
+{%- capture prompt -%}Résume ce guide : {{ shop.url }}{{ article.url }}{%- endcapture -%}
+{%- assign q = prompt | url_encode -%}
+<div class="ch-ia">
+  <span class="ch-ia-t">Résumer ce guide avec</span>
+  <div class="ch-ia-l">
+    <a href="https://chatgpt.com/?q={{ q }}" target="_blank" rel="noopener nofollow">ChatGPT</a>
+    <a href="https://claude.ai/new?q={{ q }}" target="_blank" rel="noopener nofollow">Claude</a>
+    <a href="https://www.perplexity.ai/?q={{ q }}" target="_blank" rel="noopener nofollow">Perplexity</a>
+    <a href="https://x.com/i/grok?text={{ q }}" target="_blank" rel="noopener nofollow">Grok</a>
+  </div>
+</div>
