@@ -656,19 +656,9 @@ summary::-webkit-details-marker{display:none}
     r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix'), r.getAttribute('data-ch-dispo')); });
   });
 
-  document.querySelectorAll('.ch-add-form').forEach(function(form){
-    form.addEventListener('submit', function(e){
-      var bump = form.querySelector('.ch-bump');
-      if (!bump || !bump.checked) bump = document.querySelector('.ch-bump:checked');
-      if (!bump || !bump.checked) return;
-      e.preventDefault();
-      var items = [{ id: parseInt(form.querySelector('.ch-var-input').value, 10), quantity: 1 },
-                   { id: parseInt(bump.getAttribute('data-variant'), 10), quantity: 1 }];
-      fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })
-        .then(function(){ window.location.href = '/cart'; })
-        .catch(function(){ window.location.href = '/cart'; });
-    });
-  });
+  // L'ajout au panier (vol, badge, bump herbe a chat, ouverture du tiroir, erreurs) vit
+  // dans sections/ch-header.liquid : un seul ecouteur submit pour toutes les fiches. Un
+  // second ecouteur ici ajoutait le produit deux fois quand le bump etait coche.
 })();
 </script>
 

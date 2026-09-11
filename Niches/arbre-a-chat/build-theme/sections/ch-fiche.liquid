@@ -1036,22 +1036,9 @@ summary::-webkit-details-marker{display:none}
     });
   });
 })();
-(function(){
-  document.querySelectorAll('.ch-add-form').forEach(function(form){
-    var scope = form.closest('.ch-desk, .ch-mob') || document;
-    var bump = scope.querySelector('.ch-bump');
-    if (!bump) return;
-    form.addEventListener('submit', function(e){
-      if (!bump.checked) return;
-      e.preventDefault();
-      var items = [{ id: parseInt(form.querySelector('.ch-var-input').value, 10), quantity: 1 },
-                   { id: parseInt(bump.getAttribute('data-variant'), 10), quantity: 1 }];
-      fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })
-        .then(function(){ window.location.href = '/cart'; })
-        .catch(function(){ window.location.href = '/cart'; });
-    });
-  });
-})();
+// L'ajout au panier (vol, badge, bump herbe a chat, ouverture du tiroir, erreurs) vit dans
+// sections/ch-header.liquid : un seul ecouteur submit pour toutes les fiches. Un second
+// ecouteur ici ajoutait le produit deux fois quand le bump etait coche.
 </script>
 {% schema %}
 { "name": "CH Fiche Le Massif", "settings": [], "presets": [{ "name": "CH Fiche Le Massif" }] }
