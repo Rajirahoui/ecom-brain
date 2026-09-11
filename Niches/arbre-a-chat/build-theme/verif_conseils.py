@@ -14,6 +14,7 @@ import http.cookiejar
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -26,13 +27,16 @@ MOIS_EN = "January|February|March|April|May|June|July|August|September|October|N
 RACINE = Path(__file__).parent
 FICHIERS_COPY = ["sections/ch-accueil.liquid", "sections/ch-article.liquid", "sections/ch-blog.liquid",
                  "sections/ch-footer.liquid", "snippets/ch-carte-guide.liquid", "snippets/ch-date-fr.liquid",
-                 "snippets/ch-conseils-cartes.liquid", "assets/chatelier.css",
+                 "snippets/ch-conseils-cartes.liquid", "snippets/ch-encart-produit.liquid",
+                 "snippets/ch-resume-ia.liquid", "snippets/ch-auteur.liquid", "assets/chatelier.css",
                  "templates/article.json", "templates/blog.json"]
 
 jar = http.cookiejar.CookieJar()
 ouvre = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
 ouvre.addheaders = [("User-Agent", "Mozilla/5.0 (verif Chateliers)")]
 THEME = None
+TEST = None                 # --test <handle> : article de test, pour la carte produit
+REF = "/blogs/conseils/chat-griffe-canape"   # article publie, sert aux controles de theme
 _CACHE = {}
 
 
@@ -75,6 +79,10 @@ def articles():
          "{ nodes { handle isPublished blog { handle } } } }")
     return [f"/blogs/{a['blog']['handle']}/{a['handle']}"
             for a in gql(q)["data"]["articles"]["nodes"] if a["isPublished"]]
+
+
+class NonApplicable(Exception):
+    """Controle qui n'a pas de cible dans ce run : ni PASS ni FAIL."""
 
 
 CONTROLES = []
@@ -183,6 +191,81 @@ def _liens():
         assert s == 200, f"{u} : {s}"
 
 
+@controle("article : auteur en Person dans le JSON-LD, plus l'Organization")
+def _schema_auteur():
+    h = page(TEST or REF)
+    m = re.search(r'"@type":\s*"Article".*?\}\s*</script>', h, re.S)
+    assert m, "JSON-LD Article absent"
+    bloc = m.group(0)
+    a = re.search(r'"author":\s*\{[^}]*\}', bloc)
+    assert a, "champ author absent"
+    assert '"Person"' in a.group(0), f"author pas en Person : {a.group(0)[:90]}"
+    assert "Raji" in a.group(0), f"author sans le nom de l'auteur : {a.group(0)[:90]}"
+
+
+@controle("article : temps de lecture affiche dans la ligne meta")
+def _temps_lecture():
+    h = page(TEST or REF)
+    m = re.search(r'class="ch-art-meta".*?</div>', h, re.S)
+    assert m, "ligne meta absente"
+    assert re.search(r"\d+ min de lecture", m.group(0)), "temps de lecture absent de la ligne meta"
+
+
+@controle("article : barre de progression de lecture")
+def _progression():
+    h = page(TEST or REF)
+    assert 'class="ch-progress"' in h, "barre de progression absente"
+    assert 'ch-progress-bar' in h, "remplissage de la barre absent"
+
+
+@controle("article : quatre boutons de resume IA, prompt vers la bonne URL")
+def _resume_ia():
+    h = page(TEST or REF)
+    m = re.search(r'class="ch-ia".*?</div>\s*</div>', h, re.S)
+    assert m, "bloc de resume IA absent"
+    bloc = m.group(0)
+    for hote in ("chatgpt.com", "claude.ai", "perplexity.ai", "x.com/i/grok"):
+        assert hote in bloc, f"lien {hote} absent"
+    cible = urllib.parse.quote((TEST or REF), safe="")
+    assert cible in bloc or (TEST or REF).lstrip("/") in urllib.parse.unquote(bloc), "le prompt ne cite pas l'URL de l'article"
+
+
+@controle("article : encadre auteur avec monogramme, titre et bio")
+def _encadre_auteur():
+    h = page(TEST or REF)
+    m = re.search(r'class="ch-auteur".*?</div>\s*</div>\s*</div>', h, re.S)
+    assert m, "encadre auteur absent"
+    bloc = m.group(0)
+    assert "Raji R." in bloc, "nom absent"
+    assert "ch-auteur-mono" in bloc, "monogramme absent"
+    assert len(section(bloc, "x") or bloc) > 200, "encadre auteur vide"
+    assert "Fondateur" in bloc, "titre ou bio absents"
+
+
+@controle("article : capture d'e-mail en fin d'article, sans popup")
+def _capture():
+    h = page(TEST or REF)
+    m = re.search(r'class="ch-capture".*?</form>', h, re.S)
+    assert m, "bloc de capture absent"
+    bloc = m.group(0)
+    assert 'name="contact[email]"' in bloc, "champ e-mail absent"
+    assert 'value="newsletter"' in bloc, "tag newsletter absent"
+    assert not re.search(r"position:\s*fixed", bloc), "la capture est en position fixe : pas de popup"
+
+
+@controle("article : carte produit rendue avec le prix de l'objet product (--test requis)")
+def _carte_produit():
+    if not TEST:
+        raise NonApplicable("aucun article de test : relancer avec --test <handle>")
+    h = page(TEST)
+    m = re.search(r'class="ch-encart-prod".*?</a>\s*</div>\s*</div>', h, re.S)
+    assert m, "carte produit absente"
+    bloc = m.group(0)
+    assert re.search(r"\d+[,.]\d\d\s?€", bloc), "prix absent de la carte"
+    assert "[[PRODUIT]]" not in h, "le marqueur est servi tel quel"
+    assert bloc.count('href="/products/') == 2, f"{bloc.count('href=\"/products/')} liens produit dans la carte, 2 attendus"
+
+
 @controle("copy : zero cadratin dans les fichiers du lot")
 def _cadratins():
     fautifs = [f for f in FICHIERS_COPY
@@ -191,23 +274,29 @@ def _cadratins():
 
 
 def main():
-    global THEME
+    global THEME, TEST
+    if "--test" in sys.argv:
+        TEST = "/blogs/conseils/" + sys.argv[sys.argv.index("--test") + 1].lstrip("/")
     if "--theme" in sys.argv:
         THEME = sys.argv[sys.argv.index("--theme") + 1]
         with ouvre.open(f"{BASE}/?preview_theme_id={THEME}", timeout=60) as r:   # pose le cookie
             r.read()
-    echecs = 0
+    echecs, sautes = 0, 0
     for nom, f in CONTROLES:
         try:
             f()
             print(f"PASS  {nom}")
+        except NonApplicable as e:
+            sautes += 1
+            print(f"SKIP  {nom}\n      {e}")
         except AssertionError as e:
             echecs += 1
             print(f"FAIL  {nom}\n      {e}")
         except Exception as e:  # reseau, parse : on le voit, on ne le cache pas
             echecs += 1
             print(f"FAIL  {nom}\n      {type(e).__name__}: {e}")
-    print(f"\n{len(CONTROLES) - echecs}/{len(CONTROLES)} controles passent")
+    total = len(CONTROLES) - sautes
+    print(f"\n{total - echecs}/{total} controles passent" + (f", {sautes} sans cible" if sautes else ""))
     return 1 if echecs else 0
 
 

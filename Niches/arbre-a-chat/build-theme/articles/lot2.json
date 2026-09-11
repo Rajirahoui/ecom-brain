@@ -40,7 +40,8 @@
         "q": "Quelle est la position d'un chat malheureux ?",
         "a": "Ramassé sur lui-même, au sol, dans un coin ou sous un meuble, la queue collée au corps, les oreilles en arrière, et surtout jamais en hauteur. Un chat qui va bien occupe les points hauts de la pièce."
       }
-    ]
+    ],
+    "enrichi": false
   },
   {
     "handle": "nouveau-chat-a-la-maison",
@@ -79,7 +80,8 @@
         "q": "Où un chaton doit-il dormir la première nuit à la maison ?",
         "a": "Dans sa pièce fermée, dans un couchage qui porte déjà son odeur, avec la litière à portée. Pas dans votre lit la première nuit : il découvre un espace réduit avant la maison entière. La porte se rouvre quand il sort de lui-même."
       }
-    ]
+    ],
+    "enrichi": false
   },
   {
     "handle": "demenager-avec-un-chat",
@@ -118,7 +120,9 @@
         "q": "Quelle est la règle 3-3-3 pour les chats qui déménagent ?",
         "a": "Trois jours pour sortir de la pièce refuge, trois semaines pour reprendre ses habitudes, trois mois pour considérer le lieu comme le sien. Un ordre de grandeur, pas une échéance : un chat craintif ou âgé prend le haut de la fourchette."
       }
-    ]
+    ],
+    "enrichi": true,
+    "produit_encart": "arbre-a-chat-du-sol-au-plafond-5-niveaux"
   },
   {
     "handle": "chat-court-partout-comme-un-fou",
@@ -157,6 +161,8 @@
         "q": "Quels sont les signes qu'un chat ne va pas bien ?",
         "a": "Un changement net et durable : il ne mange plus ou mange beaucoup plus, il boit davantage, il se cache, il ne se toilette plus, il miaule la nuit sans raison de jeu, il urine hors de sa litière. Un seul de ces signes qui dure quelques jours motive une consultation."
       }
-    ]
+    ],
+    "enrichi": true,
+    "produit_encart": "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac"
   }
 ]

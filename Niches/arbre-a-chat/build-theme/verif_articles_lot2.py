@@ -20,6 +20,7 @@ from pathlib import Path
 RACINE = Path(__file__).parent
 MANIFESTE = Path(sys.argv[1]) if len(sys.argv) > 1 else RACINE / "articles" / "lot2.json"
 IMAGES = json.load(open(RACINE / "images_urls.json"))
+MARQUEUR = "[[PRODUIT]]"
 
 
 def texte(html):
@@ -32,7 +33,8 @@ def sections_h2(body):
     return [len(re.findall(r"<h3\b", m)) for m in morceaux[1:]]
 
 
-def controles_corps(nom, body, faq):
+def controles_corps(a, body):
+    faq = a["faq"]
     e = []
     mots = len(texte(body).split())
     if mots < 2000:
@@ -82,9 +84,49 @@ def controles_corps(nom, body, faq):
             e.append(f"image hors CDN ou sans alt : {img[:80]}")
     if "—" in body:
         e.append("cadratin dans le corps")
-    if re.search(r"\[[A-Z_ ]{3,}\]", body):
+    reste = body.replace(MARQUEUR, "")
+    if re.search(r"\[[A-Z_ ]{3,}\]", reste):
         e.append("crochet de placeholder")
+    if a.get("enrichi"):
+        e += controles_enrichis(a, body, hrefs)
     return mots, e
+
+
+def bloc_h2(body, titre):
+    """Le HTML d'une section H2 dont le titre contient `titre`, jusqu'au H2 suivant."""
+    m = re.search(r"<h2[^>]*>[^<]*%s[^<]*</h2>(.*?)(?=<h2\b|$)" % re.escape(titre), body, re.S | re.I)
+    return m.group(1) if m else None
+
+
+def controles_enrichis(a, body, hrefs):
+    """Blocs ajoutes le 2026-09-11 : reponse rapide, carte produit, figures, personas, resume."""
+    e = []
+    rep = re.findall(r'<div class="ch-reponse">(.*?)</div>\s*(?=<|$)', body, re.S)
+    if len(rep) != 1:
+        e.append(f"{len(rep)} bloc ch-reponse, 1 attendu")
+    elif len(re.findall(r"<li\b", rep[0])) != 3:
+        e.append("bloc ch-reponse sans 3 puces")
+    elif not re.search(r"<span class=\"ch-reponse-t\">", rep[0]):
+        e.append("bloc ch-reponse sans son intitule")
+    if body.count(MARQUEUR) != 1:
+        e.append(f"{body.count(MARQUEUR)} marqueur {MARQUEUR}, 1 attendu")
+    handle = a.get("produit_encart")
+    if not handle:
+        e.append("produit_encart absent du manifeste")
+    elif f"/products/{handle}" in body:
+        e.append(f"produit_encart {handle} aussi lie en texte : lien en double")
+    for img in re.findall(r"<img\b[^>]*>", body):
+        pos = body.index(img)
+        avant, apres = body[max(0, pos - 400):pos], body[pos:pos + 400]
+        if "<figure" not in avant or "<figcaption" not in apres:
+            e.append(f"image sans figure/figcaption : {img[:60]}")
+    for titre, mini in (("Pour qui est ce guide", 3), ("En résumé", 3)):
+        b = bloc_h2(body, titre)
+        if b is None:
+            e.append(f"section « {titre} » absente")
+        elif len(re.findall(r"<li\b", b)) < mini:
+            e.append(f"section « {titre} » : moins de {mini} puces")
+    return e
 
 
 def controles_fiche(a):
@@ -125,7 +167,7 @@ def main():
             print(f"FAIL  {a['handle']} : corps absent ({chemin.name})")
             echecs += 1
             continue
-        mots, e1 = controles_corps(a["handle"], chemin.read_text(encoding="utf-8"), a["faq"])
+        mots, e1 = controles_corps(a, chemin.read_text(encoding="utf-8"))
         e2 = controles_fiche(a)
         if e1 or e2:
             echecs += 1
