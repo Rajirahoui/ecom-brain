@@ -8,6 +8,17 @@ updated: 2026-09-11
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-09-11 (nuit)] : Arbre à chat : les guides prennent ce que le concurrent faisait de mieux, sans ses fautes
+
+- **GO de Raji sur le teardown de harnais-chien-expert.fr** : tout ajouter aux guides encore programmés. Deux arbitrages cochés : monogramme pour l'encadré auteur (aucune photo dans Files), capture d'e-mail en fin d'article à la place d'un code promo permanent (aucune remise réelle n'existe).
+- **Thème, en ligne pour les dix guides** : auteur du JSON-LD en Person (il disait la marque quand la page signait Raji R., faute relevée chez le concurrent et présente chez nous), temps de lecture, barre de progression, boutons « Résumer ce guide avec » remontés avant le sommaire, encadré auteur, capture d'e-mail, retour en haut, légendes d'images. « Mis à jour » n'apparaît plus le jour même de la parution.
+- **Carte produit dans le corps** par marqueur `[[PRODUIT]]` et métachamp `custom.produit_encart` : prix et bénéfices lus sur la fiche, toute la carte est un seul lien, aucun prix en dur, aucun barré.
+- **Corps des deux guides encore programmés** (déménagement le 12/09 à 9 h 24, chat qui court le 13/09 à 17 h 11) : réponse rapide pour l'opératoire, À retenir pour les repères, carte produit, deux figures légendées, « Pour qui est ce guide ? », « En résumé ». Le produit mis en carte n'est plus lié en texte. Programmation relue intacte.
+- **Méthode** : harnais étendus et rouges avant construction, thème d'aperçu, article de test publié sur le blog Actualités pour contrôler un rendu qu'un article programmé ne permet pas. 18/18 sur l'aperçu, 18/18 en ligne, 17/17 en ligne sur un guide déjà publié. Test et aperçu supprimés. Commits `e6f1047`, `20f5c0b`, `a275a1d`, `dbcf94a`.
+- **Appris** : sans `global.description_tag`, la meta description d'un article est son corps brut, et le marqueur a fui dans trois balises méta de l'article de test. Ceinture posée dans le JSON-LD, règle au gabarit et en mémoire.
+- **Risque ouvert, session parallèle** : le duplicata de la passe perf, `199884308863` « Passe perf polices 2026-09-11 », a été touché pour la dernière fois à 23 h 21, avant la mise en ligne de l'enrichissement à 23 h 35. Il n'a ni les trois snippets, ni la nouvelle section d'article, ni le schéma Person, et ses `chatelier.css` et `theme.liquid` ont bougé des deux côtés. **Publié tel quel, il efface l'enrichissement, et le guide déménagement sert `[[PRODUIT]]` en texte brut.** Fusion préparée : `build-theme/fusionner_enrichissement.py --theme 199884308863 --appliquer`, qui ajoute notre travail à leur version sans toucher à leurs polices.
+- **Prochaine étape** : fusionner avant toute publication de la passe perf. Contrôle à l'œil du guide déménagement après 9 h 24 le 12/09, et du guide chat qui court après 17 h 11 le 13/09. Photo de Raji à poser dans `snippets/ch-auteur.liquid`.
+
 ## [2026-09-11] : Arbre à chat : le tiroir panier s'ouvre après l'ajout, et un double ajout silencieux meurt
 
 - **Demande de Raji** : au clic sur « Ajouter au panier », après l'effet qui envoie le produit vers l'icône, le tiroir doit s'ouvrir pour finaliser. Questions posées avant d'écrire, quatre réponses : tiroir aussi sur mobile, effet = la vignette qui vole puis le tiroir, tiroir qui reste ouvert, erreur affichée sous le bouton sans navigation.

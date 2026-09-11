@@ -2,7 +2,7 @@
 type: plan
 niche: "Arbre à chat"
 created: 2026-09-11
-statut: en cours
+statut: fait
 tags: [ecom, niche, plan, blog, seo, geo]
 ---
 
@@ -41,13 +41,13 @@ tags: [ecom, niche, plan, blog, seo, geo]
 - Produces: `verif_articles_lot2.py` contrôle en plus, par article du manifeste : bloc `ch-reponse` unique, section « Pour qui est ce guide » avec 3 puces, section « En résumé » avec 3 puces, marqueur `[[PRODUIT]]` présent une fois, `produit_encart` renseigné et non re-lié dans le corps, chaque image dans un `figure` avec `figcaption`.
 - Produces: `verif_conseils.py` contrôle en plus, sur le site rendu : `author` du JSON-LD en `Person`, temps de lecture affiché, barre de progression, quatre boutons de résumé IA, encadré auteur, formulaire de capture, carte produit rendue avec le prix de l'objet `product`.
 
-- [ ] **Step 1 : ajouter les contrôles de corps dans `verif_articles_lot2.py`**
+- [x] **Step 1 : ajouter les contrôles de corps dans `verif_articles_lot2.py`**
 
 Autoriser le marqueur produit dans le contrôle de placeholder (il n'est pas un crochet oublié), puis ajouter les contrôles listés ci-dessus. Le contrôle de doublon de liens doit compter `produit_encart` comme un lien déjà posé.
 
-- [ ] **Step 2 : ajouter les contrôles de rendu dans `verif_conseils.py`**
+- [x] **Step 2 : ajouter les contrôles de rendu dans `verif_conseils.py`**
 
-- [ ] **Step 3 : lancer les deux harnais, ils doivent être rouges**
+- [x] **Step 3 : lancer les deux harnais, ils doivent être rouges**
 
 ```bash
 cd "Niches/arbre-a-chat/build-theme"
@@ -55,7 +55,7 @@ python3 verif_articles_lot2.py      # attendu : FAIL sur les 4 (blocs absents)
 python3 verif_conseils.py           # attendu : FAIL sur les 7 nouveaux controles
 ```
 
-- [ ] **Step 4 : commit**
+- [x] **Step 4 : commit**
 
 ---
 
@@ -75,15 +75,15 @@ python3 verif_conseils.py           # attendu : FAIL sur les 7 nouveaux controle
 - Produces: `{% render 'ch-encart-produit', handle: <handle> %}` rend une carte avec image, pastille, titre lié, contexte, trois bénéfices lus du métachamp fiche, prix de l'objet `product`, bouton. Rien si le handle est vide ou le produit introuvable.
 - Produces: `{% render 'ch-resume-ia' %}` rend quatre liens de résumé. `{% render 'ch-auteur' %}` rend l'encadré auteur avec monogramme.
 
-- [ ] **Step 1 : schéma auteur en `Person`, et meta author dynamique**
+- [x] **Step 1 : schéma auteur en `Person`, et meta author dynamique**
 
-- [ ] **Step 2 : écrire les trois snippets**
+- [x] **Step 2 : écrire les trois snippets**
 
-- [ ] **Step 3 : `ch-article.liquid` : temps de lecture, progression, injection du marqueur, auteur, capture, retour en haut**
+- [x] **Step 3 : `ch-article.liquid` : temps de lecture, progression, injection du marqueur, auteur, capture, retour en haut**
 
-- [ ] **Step 4 : styles dans `assets/chatelier.css`**
+- [x] **Step 4 : styles dans `assets/chatelier.css`**
 
-- [ ] **Step 5 : pousser sur un thème d'aperçu et vérifier le rendu**
+- [x] **Step 5 : pousser sur un thème d'aperçu et vérifier le rendu**
 
 ```bash
 python3 apercu_theme.py "Apercu enrichissement 2026-09-11"   # note l'id
@@ -92,7 +92,7 @@ python3 push_sections.py --theme=$APERCU sections/ch-article.liquid layout/theme
 python3 verif_conseils.py --theme $APERCU
 ```
 
-- [ ] **Step 6 : commit**
+- [x] **Step 6 : commit**
 
 ---
 
@@ -108,23 +108,23 @@ python3 verif_conseils.py --theme $APERCU
 - Consumes: les snippets de la tâche 2.
 - Produces: `python3 mettre_a_jour_articles.py [--dry-run] [--seulement <handle>]` pousse corps, résumé, métachamps et `produit_encart` par `articleUpdate`, en refusant tout article déjà publié sauf `--force`.
 
-- [ ] **Step 1 : ajouter les blocs rédactionnels aux deux corps**
+- [x] **Step 1 : ajouter les blocs rédactionnels aux deux corps**
 
 Réponse rapide nommée, marqueur `[[PRODUIT]]` après le premier tiers, `figure` + `figcaption` sur chaque image, section « Pour qui est ce guide » à trois personas, section « En résumé » à trois puces avant la section commerciale.
 
-- [ ] **Step 2 : renseigner `produit_encart` au manifeste**
+- [x] **Step 2 : renseigner `produit_encart` au manifeste**
 
-- [ ] **Step 3 : harnais de corps vert**
+- [x] **Step 3 : harnais de corps vert**
 
 ```bash
 python3 verif_articles_lot2.py    # attendu : les 2 guides vises en PASS
 ```
 
-- [ ] **Step 4 : écrire `mettre_a_jour_articles.py`, simuler, puis pousser**
+- [x] **Step 4 : écrire `mettre_a_jour_articles.py`, simuler, puis pousser**
 
-- [ ] **Step 5 : vérifier sur l'aperçu, à l'œil et au harnais**
+- [x] **Step 5 : vérifier sur l'aperçu, à l'œil et au harnais**
 
-- [ ] **Step 6 : commit**
+- [x] **Step 6 : commit**
 
 ---
 
@@ -136,14 +136,14 @@ python3 verif_articles_lot2.py    # attendu : les 2 guides vises en PASS
 - Modify: `📜 Journal sessions.md`
 - Modify: ce plan (`statut: fait`)
 
-- [ ] **Step 1 : harnais complet vert sur l'aperçu**
+- [x] **Step 1 : harnais complet vert sur l'aperçu**
 
-- [ ] **Step 2 : captures desktop et mobile de l'aperçu, relues**
+- [x] **Step 2 : captures desktop et mobile de l'aperçu, relues**
 
-- [ ] **Step 3 : pousser sur le thème en ligne, vérifier, supprimer l'aperçu**
+- [x] **Step 3 : pousser sur le thème en ligne, vérifier, supprimer l'aperçu**
 
-- [ ] **Step 4 : le gabarit absorbe les nouveaux blocs**
+- [x] **Step 4 : le gabarit absorbe les nouveaux blocs**
 
 Squelette mis à jour avec réponse rapide, marqueur produit, figure, pour qui, en résumé. Nouvelle ligne de fiche : `custom.produit_encart`. Ce que le thème rend seul complété.
 
-- [ ] **Step 5 : journal, record card, plan clos, commit**
+- [x] **Step 5 : journal, record card, plan clos, commit**
