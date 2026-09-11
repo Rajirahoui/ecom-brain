@@ -1,12 +1,23 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-10
+updated: 2026-09-11
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-10 (nuit)] : Arbre à chat : les bandes mortes sous les accordéons, et quatre règles CSS ressuscitées
+
+- **Reçu** : capture mobile de Raji, deux zones colorées vides entre l'accordéon « Le reste de la gamme » et le kicker « CE QU'IL FAIT ». Demande : corriger, et dire si je vois la même chose.
+- **Mesuré avant de toucher** (Chrome headless 430×932, 29 fiches + 8 autres types de page) : 152 px sans contenu à la jonction fiche → socle sur 28 fiches, en deux couleurs : 80 px de `#F5EFE6` (padding-bottom du `.ch-mob` de la fiche) puis 72 px de `#EDE4D3` (haut de la première bande du socle). Pages hors produit propres. Le Massif épargné, pour une mauvaise raison.
+- **Cause** : `ch-fiche-produit.liquid:564`, `@media (max-width:767px){ .ch-root .ch-mob{padding-bottom:80px} }`, réserve pensée pour la barre d'achat passée `fixed`, mais posée sur tous les blocs mobiles au lieu du seul pied. Sur `ch-fiche.liquid` (le Massif), une session précédente avait retiré la règle, et la passe « zéro astérisque » du 02/09 avait transformé deux `/* */` en `/ /`, laissé une accolade orpheline et mangé un `*` : le navigateur jetait `.ch-bump`, tout le `@media` de la barre et `.ch-det summary` (13 règles servies sur 16). Même coup de balai dans `ch-header.liquid:324` : `[style*=]` devenu `[style=]`, sélecteur insatisfiable, la barre d'achat mobile restait sous le bandeau cookies (z-index 40 contre 2 000 000) tant que le visiteur n'avait pas répondu.
+- **Fait** (thème MAIN `199439483263`, deux pushs, originaux conservés) : réserve déplacée sur le pied par `[id$="__ch_footer"] .ch-mob{padding-bottom:calc(96px + max(10px, env(safe-area-inset-bottom)));background:#2B1F14}` dans `ch-fiche-produit`, `ch-fiche` et `ch-panier` (qui avait la même faute, 92 px dans `.ch-pan`) ; le pied, fichier généré, n'est pas touché. Commentaires CSS et sélecteurs réparés dans `ch-fiche` et `ch-header`. Vault recopié byte-identique. `nettoyer_copy.py` refuse désormais tout texte contenant `<style`, `<script`, `/*`, `*/`, `{%`, `{{` (`test_nettoyer_copy.py`, 6 tests, 20 specs réelles sans refus). Nouveau `verif_reserve_barre.py`.
+- **Vérifié sur le live** : jonction fiche → socle 0 px hors padding de bande (avant 152), réserve fiche 0 px, pied 106 px sombre ; le Massif : barre `fixed`, bump `rgb(180,83,42)`, dernière ligne légale à 268 px au-dessus de la barre ; bandeau affiché : barre à `bottom:207px`, hit-test au centre = barre ; panier : trou 0 px, barre fixe, pied dégagé.
+- **Méthode** : `superpowers:systematic-debugging` puis workflow de contradiction (3 lectures, sceptiques) avant d'écrire. Le workflow a corrigé le premier plan sur quatre points : ne pas éditer le pied généré (ancrer par id de section), peindre la réserve (sinon 9 px de crème sous le pied), la dimensionner sur la safe area et le bouton à deux lignes sous 360 px (80 px figés étaient courts de 5 à 29 px), et l'accolade orpheline coûtait une règle. Beaucoup de sceptiques n'ont pas tourné (limite de session), les trois lectures oui.
+- **Fragilités laissées** : le bloc `<style>` riche de `ch-fiche.liquid` (bump, barre, réserve) n'existe que dans le `.liquid`, `build_fiche.py` et `build_fiche_mobile.py` n'émettent que le CSS minimal des accordéons : une régénération l'effacerait. À porter dans le générateur ou à écrire en tête du fichier. Les 144 px entre deux bandes du socle (72 + 72) sont du dessin, pas un défaut, laissés tels quels.
+- **Prochaine étape** : inchangée (Payments, quatre décisions, première commande). Modifications du vault non commitées, à la demande.
 
 ## [2026-09-10] : Arbre à chat : l'entité juridique entre dans le store, le GMC est préparé jusqu'au dernier jeton
 

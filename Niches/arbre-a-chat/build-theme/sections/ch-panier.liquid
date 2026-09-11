@@ -365,7 +365,11 @@
   .ch-pan-barre-t > span:last-child { font-size: 18px; font-weight: 700; }
   .ch-pan-barre-f { flex-grow: 1; margin: 0; }
   .ch-pan-barre .ch-pan-checkout { padding: 15px 20px; }
-  .ch-pan { padding-bottom: 92px; }
+  /* La barre est fixee au viewport : la reserve de hauteur ne vaut qu'a la toute fin du document,
+     sur le bloc mobile du pied (ancre par l'identifiant de section, le pied est genere). Posee sur
+     .ch-pan elle peignait 92 px de creme morts entre le panier et le pied, et laissait la fin du
+     pied sous la barre. Meme formule que les fiches : corps de barre + safe area + marge. */
+  [id$="__ch_footer"] .ch-mob { padding-bottom: calc(96px + max(10px, env(safe-area-inset-bottom))); background: #2B1F14; }
 }
 </style>
 

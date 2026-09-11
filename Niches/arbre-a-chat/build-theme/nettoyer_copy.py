@@ -15,8 +15,18 @@ est GARDE sur decision de Raji : promesse de methode, pas aveu.
 
 Les annotations de canvas ne passent PAS par ici : ce sont des notes de
 gate internes, pas de la copy publique.
+
+Garde-fou du 2026-09-10 : `nettoyer` refuse tout texte qui ressemble a du
+code. Passe a la main sur `sections/ch-fiche.liquid`, le retrait des etoiles
+avait transforme deux `/* ... */` en `/ ... /` (le navigateur avale alors la
+regle CSS qui suit), mange un selecteur universel `*` et deux `*=` de
+selecteurs d'attribut. Resultat live : barre d'achat jamais fixee sur le
+Massif, case du bump invisible, CTA cache sous le bandeau cookies.
 """
 import re
+
+# Un texte qui contient l'un de ces marqueurs est du code, pas de la copy.
+_MARQUEURS_CODE = ("<style", "<script", "/*", "*/", "{%", "{{")
 
 _MORTES = [
     # « ..., pas encore verifiees par nous sur piece. » : la clause tombe
@@ -43,6 +53,10 @@ def nettoyer(t):
     """Rend le texte public sans etoiles ni aveux de non-verification."""
     if not isinstance(t, str):
         return t
+    if any(m in t for m in _MARQUEURS_CODE):
+        raise ValueError(
+            "nettoyer() a recu du code, pas de la copy : le retrait des etoiles "
+            "casserait /* */, un selecteur * ou un *=. Ne passer que des chaines de contenu.")
     for m in _MORTES:
         t = m.sub("", t)
     t = t.replace("*", "")

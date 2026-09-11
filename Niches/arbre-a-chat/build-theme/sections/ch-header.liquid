@@ -321,7 +321,11 @@ ch-fly {
   #shopify-pc__banner .shopify-pc__banner__btn-accept, #shopify-pc__banner .shopify-pc__banner__btn-decline { margin: 0 !important; padding: 11px 8px !important; }
   #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs { grid-column: 1 / -1; order: 3; margin: 0 !important; padding: 2px !important; border: 0 !important; background: none !important; font-size: 12.5px !important; text-decoration: underline; min-height: 32px; }
 }
-html.ch-consent-on [style="position: sticky"][style="z-index: 40"] { bottom: var(--ch-consent-h, 0px) !important; }
+/* Mobile : la barre d'achat des fiches (inline position: sticky + z-index: 40, passee fixed par la
+   section) remonte de la hauteur du bandeau pour rester cliquable au-dessus de lui. Les deux
+   selecteurs d'attribut sont en *= (contient) : en = (egal) ils ne peuvent jamais matcher, l'attribut
+   style porte toute la liste de declarations. */
+html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: var(--ch-consent-h, 0px) !important; }
 /* Desktop : le bandeau devient une carte ancree a gauche. Pleine largeur, il recouvrait la colonne
    d'achat : au chargement d'une fiche, le bouton Ajouter au panier et le bump herbe a chat tombaient
    sous lui et le premier clic partait dans « Accepter ». */

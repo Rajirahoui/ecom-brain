@@ -558,10 +558,17 @@ summary::-webkit-details-marker{display:none}
 .ch-bump:focus-visible{outline:2px solid #B4532A;outline-offset:2px}
 /* La barre d'achat mobile etait sticky DANS la section : passee la fin de la section (FAQ,
    newsletter, maillage), elle restait coincee a la frontiere au lieu de suivre jusqu'en bas.
-   Fixe au viewport, et la page reserve sa hauteur pour que rien ne reste pris dessous. */
+   Fixe au viewport. */
 @media (max-width: 767px){
   [data-ch-barre]{position:fixed!important;left:0;right:0;bottom:0;padding-bottom:max(10px, env(safe-area-inset-bottom))!important}
-  .ch-root .ch-mob{padding-bottom:80px}
+  /* La reserve ne vaut qu'a la toute fin du document : la barre est fixee au viewport, elle ne
+     recouvre jamais que le bas de l'ecran. Elle est donc ancree sur le bloc mobile du PIED, par
+     l'identifiant de la section (le pied est genere depuis le canvas, on n'y ecrit pas a la main).
+     Sa hauteur suit celle de la barre : 59px de corps + le padding bas qui absorbe la safe area,
+     plus la marge du bouton qui passe sur deux lignes sous 360px. Peinte au fond du pied, elle
+     est invisible. Posee sur .ch-root .ch-mob elle touchait AUSSI le bloc mobile de la fiche et
+     peignait la une bande de fond morte en plein milieu de la page. */
+  [id$="__ch_footer"] .ch-mob{padding-bottom:calc(96px + max(10px, env(safe-area-inset-bottom)));background:#2B1F14}
 }
 .ch-det summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
 .ch-det summary:focus-visible{outline:2px solid #B4532A;outline-offset:3px;border-radius:8px}
