@@ -2,6 +2,10 @@
 # -*- coding: utf-8 -*-
 """Porte l'enrichissement des guides du 2026-09-11 dans un autre theme, sans ecraser son travail.
 
+NON APPLIQUE, 2026-09-11 : le duplicata 199884308863 est declare perime. Le garde-fou de la session perf
+a refuse --appliquer, et la passe perf est refaite sur une copie fraiche du theme en ligne. Ne pas lancer
+ce script sur 199884308863. Il reste un modele de fusion a trois voies pour un cas futur.
+
 Contexte : la passe perf « polices » prepare un duplicata (199884308863) copie AVANT la mise en
 ligne de l'enrichissement. Publie tel quel, il effacerait les blocs d'article, et le guide
 programme servirait le marqueur [[PRODUIT]] en texte brut. Pousser nos fichiers dessus effacerait
