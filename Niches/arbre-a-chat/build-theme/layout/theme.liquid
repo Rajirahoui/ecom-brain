@@ -53,7 +53,38 @@
       {%- render 'theme-editor' -%}
     {% endif %}
 
+    {%- comment -%}
+      Passe perf du 2026-09-11. Les deux polices de la maquette etaient tirees
+      de Google par un @import en tete de chatelier.css : le navigateur devait
+      recevoir le HTML, puis le CSS, puis ouvrir deux connexions vers Google
+      avant de peindre le premier texte. Quatre allers-retours en serie, 5,2 s
+      de delai de rendu sur le LCP mobile. Elles sont desormais servies depuis
+      nos assets, et prechargees ici pour que Shopify les remonte en Early Hints.
+      Figtree est variable : un seul fichier couvre 400 a 700.
+    {%- endcomment -%}
+    {{ 'figtree-latin.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2' }}
+    {{ 'youngserif-latin.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2' }}
+    <style>
+      @font-face {
+        font-family: 'Figtree';
+        src: url({{ 'figtree-latin.woff2' | asset_url }}) format('woff2');
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Young Serif';
+        src: url({{ 'youngserif-latin.woff2' | asset_url }}) format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
     {{ 'chatelier.css' | asset_url | stylesheet_tag }}
+    {%- comment -%} L'habillage des articles ne part que sur les articles. {%- endcomment -%}
+    {%- if request.page_type == 'article' -%}
+      {{ 'chatelier-article.css' | asset_url | stylesheet_tag }}
+    {%- endif -%}
     {%- render 'ch-schema' -%}
     {{ content_for_header }}
   </head>
