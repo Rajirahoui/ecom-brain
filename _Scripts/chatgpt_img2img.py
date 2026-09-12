@@ -36,7 +36,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from cdp_headless import WS  # noqa: E402
 
 PORT = 9222
-ATTENTE_MAX = 420
+# Rythme reel constate : 3 a 12 minutes par image. 420 s coupait les rendus lents.
+ATTENTE_MAX = 900
 
 CONSIGNE = """Use ONLY the two images I just attached.
 Image 1 = staging reference: reproduce its composition, camera angle, lighting, mood and background exactly.
