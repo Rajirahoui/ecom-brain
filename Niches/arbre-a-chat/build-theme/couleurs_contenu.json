@@ -1,0 +1,72 @@
+{
+  "ecru": {
+    "nom": "Écru",
+    "hex": "#E4D9C3",
+    "fibre": "sisal",
+    "valeur_fournisseur": "Sisal column",
+    "handle": "poteau-sisal-de-rechange"
+  },
+  "vert": {
+    "nom": "Vert",
+    "hex": "#7B9A4B",
+    "fibre": "sisal",
+    "valeur_fournisseur": "Green sisal column",
+    "titre": "Poteau pour arbre à chat, sisal vert de rechange",
+    "h1": "Poteau de rechange en sisal vert",
+    "seo_titre": "Poteau sisal vert de rechange pour arbre à chat",
+    "seo_description": "Le poteau de rechange en sisal vert : mêmes cotes, même insert M8, une corde qui se voit. Deux vis, cinq minutes, et l'arbre repart pour un tour.",
+    "accroche": "Le <strong>sisal vert</strong> ne se cache pas. Là où la corde écrue disparaît dans le meuble, celle-ci marque la zone à griffer, et le chat la trouve tout de suite.",
+    "benefices": [
+      "La corde se voit, le chat la repère",
+      "L'arbre reste, la pièce change",
+      "À l'unité, par 2 ou par 4",
+      "Un canapé neuf ? 249 € minimum"
+    ],
+    "matieres": "Corde de sisal teintée vert, enroulée serré sur toute la longueur. Compatibilité établie pour Le Massif uniquement.",
+    "bande_titre": "Une pièce d'usure qu'on voit, et qui se remplace.",
+    "bande_chapo": "Un poteau discret se fait oublier, y compris par le chat. Le sisal vert marque le point de griffade au milieu d'un arbre en bois clair, sans repeindre quoi que ce soit.",
+    "gaine": "corde de sisal teintée vert"
+  },
+  "brun": {
+    "nom": "Brun",
+    "hex": "#7A6A4A",
+    "fibre": "sisal",
+    "valeur_fournisseur": "Brown sisal column",
+    "titre": "Poteau pour arbre à chat, sisal brun de rechange",
+    "h1": "Poteau de rechange en sisal brun",
+    "seo_titre": "Poteau sisal brun de rechange pour arbre à chat",
+    "seo_description": "Le poteau de rechange en sisal brun : mêmes cotes, même insert M8, une corde qui se fond dans un arbre foncé. Deux vis, cinq minutes.",
+    "accroche": "Le <strong>sisal brun</strong> se fond dans un arbre en bois foncé. La pièce neuve ne tranche pas avec le reste du meuble, elle reprend sa place sans se remarquer.",
+    "benefices": [
+      "La teinte foncée ne tranche pas",
+      "L'arbre reste, la pièce change",
+      "À l'unité, par 2 ou par 4",
+      "Un canapé neuf ? 249 € minimum"
+    ],
+    "matieres": "Corde de sisal teintée brun, enroulée serré sur toute la longueur. Compatibilité établie pour Le Massif uniquement.",
+    "bande_titre": "Remplacer une pièce sans que ça se voie.",
+    "bande_chapo": "Sur un arbre en bois foncé, une corde écrue neuve saute aux yeux à côté des poteaux patinés. Le brun règle ça sans qu'on ait à changer les autres poteaux le même jour.",
+    "gaine": "corde de sisal teintée brun"
+  },
+  "jute": {
+    "nom": "Jute",
+    "hex": "#C2A878",
+    "fibre": "jute",
+    "valeur_fournisseur": "Jute column",
+    "titre": "Poteau pour arbre à chat, jute de rechange",
+    "h1": "Poteau de rechange en corde de jute",
+    "seo_titre": "Poteau de rechange en jute pour arbre à chat",
+    "seo_description": "Le poteau de rechange en corde de jute : un toron plus gros, mêmes cotes, même insert M8. Deux vis, cinq minutes, et l'arbre repart pour un tour.",
+    "accroche": "La <strong>corde de jute</strong> est une autre fibre : le toron est plus gros, la surface plus souple sous la griffe. Mêmes cotes, même fixation, même geste de remplacement.",
+    "benefices": [
+      "Fibre de jute, toron plus gros",
+      "L'arbre reste, la pièce change",
+      "À l'unité, par 2 ou par 4",
+      "Un canapé neuf ? 249 € minimum"
+    ],
+    "matieres": "Corde de jute enroulée serré sur toute la longueur. Le jute est une fibre distincte du sisal, au toron plus gros. Compatibilité établie pour Le Massif uniquement.",
+    "bande_titre": "Du jute, et la différence se sent sous la griffe.",
+    "bande_chapo": "Le fournisseur range le jute parmi ses couleurs. C'est en réalité une autre fibre : toron plus gros, surface plus souple. Nous préférons le dire plutôt que de le vendre pour une teinte.",
+    "gaine": "corde de jute"
+  }
+}
