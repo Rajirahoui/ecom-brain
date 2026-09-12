@@ -516,3 +516,28 @@ Le jour où la fiche est publiée sous ce handle, la carte s'efface seule. Le po
 > Remplacé le 2026-09-03 par « **La housse du couchage, dimensions à relever sur pièce** », qui ne promet que ce qui est constaté. La formulation d'origine pourra revenir **le jour où un fournisseur confirmera bouclette et lavage 30°**, pas avant.
 
 Le reste du § 24 ne bouge pas : la voie reste la demande white-label, et rien ne s'achète avant d'avoir mesuré la plateforme sur pièce.
+
+## 25. Le poteau de rechange a quatre fibres, relevé du 2026-09-12
+
+Demande de Raji : décliner la fiche du poteau en plusieurs couleurs, « le fournisseur en a différentes ».
+
+La fiche AliExpress [1005006319086043](https://fr.aliexpress.com/item/1005006319086043.html), déjà connectée dans DSERS et écrite dans `sourcing.aliexpress_ref` (§ 22), a été ouverte au scrape Firecrawl. Sa propre meta description dit : « Poteau de recharge en sisal pour chat, diamètre 6,5 cm, hauteur 10 à 50 cm, **couleur marron, vert ou jute**. »
+
+**Les huit pastilles sont quatre fibres fois deux fixations**, pas huit couleurs :
+
+| Fibre | Pastille posée | Pastille suspendue |
+|---|---|---|
+| Écru | `Sisal column` | `Hang sisal column` |
+| Vert | `Green sisal column` | `Hang green sisal` |
+| Brun | `Brown sisal column` | `Hang brown sisal` |
+| Jute | `Jute column` | `Hang Jute column` |
+
+La fixation `Hang` n'est pas une couleur : elle ne donne pas de page.
+
+**Ce que le relevé corrige.** Le prix source réel est de **5,39 €**, pas 7,79 € comme noté au § « Sourcing du catalogue entier » du 30/08. À 14,90 € l'unité, le multiplicateur est donc de ×2,76 et non ×1,91.
+
+**Le jute n'est pas du sisal.** Le fournisseur le range parmi ses couleurs, à tort : ses propres photos montrent un toron nettement plus gros et une torsade plus lâche. C'est une autre fibre. La fiche jute le dit dans son titre, son H1, son SEO et ses matières. Écrire « sisal jute » serait une description non vraie, donc un manquement au gate.
+
+**Les longueurs restent un trou.** Le fournisseur vend en 10, 20, 30, 40 et 50 cm, toutes en Ø 6,5. Les quatre fiches n'annoncent aucune longueur et disent « prévu pour Le Massif ». Seule la commande test donnera la longueur réellement montée sur cet arbre. Rien ne se publie avant.
+
+Photos fournisseur des quatre fibres rangées dans `Niches/arbre-a-chat/refs/chat-p1-poteau/couleurs/`.
