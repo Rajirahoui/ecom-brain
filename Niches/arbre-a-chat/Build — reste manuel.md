@@ -325,3 +325,21 @@ section.
 L'ancienne page affichait « 3 » en titre et « 2 » sur la pastille du header : le titre comptait les
 quantités, la pastille les lignes. La nouvelle section lit `cart.item_count` des deux côtés, et le
 JS met à jour toutes les `.ch-cart-count` de la page d'un coup.
+
+## 2026-09-12 — Trois couleurs de poteau de rechange, en DRAFT
+
+Le poteau de rechange existe désormais en quatre fibres, celles que le fournisseur vend vraiment (relevé au § 25 de `Sourcing — tableau produits`). L'écrue est la fiche d'origine, les trois autres ont été créées ce jour.
+
+| Fiche | Handle | Statut |
+|---|---|---|
+| Écru | `poteau-sisal-de-rechange` | ACTIVE, inchangée |
+| Vert | `poteau-sisal-de-rechange-vert` | DRAFT |
+| Brun | `poteau-sisal-de-rechange-brun` | DRAFT |
+| Jute | `poteau-jute-de-rechange` | DRAFT |
+
+- [ ] **Basculer les 3 couleurs en ACTIVE.** La rangée de pastilles couleur est déjà en ligne dans `sections/ch-fiche-produit.liquid`, mais elle ne rend que si au moins deux couleurs sont disponibles sur le storefront. La bascule suffit à la faire apparaître sur les quatre fiches, **zéro edit de thème**. Même mécanique que les formules de bundle.
+- [ ] **Trancher la longueur.** Le fournisseur vend le poteau en 10, 20, 30, 40 et 50 cm, toutes en Ø 6,5. Les quatre fiches n'annoncent aucune longueur et disent « prévu pour Le Massif ». Seule la commande test donnera la longueur réellement montée sur cet arbre. Rien ne se publie avant, et aucune cote ne s'invente.
+
+Prix identiques sur les quatre : 14,90 à l'unité, 27,90 le lot de 2, 49,90 le lot de 4. Le coût source est le même, 5,39 €.
+
+**Le jute n'est pas du sisal.** Le fournisseur le range parmi ses couleurs, à tort : c'est une autre fibre, au toron plus gros. Sa fiche le dit dans son titre, son H1, son SEO et ses matières. Ne pas « harmoniser » ces textes en écrivant sisal partout, ce serait une description non vraie.
