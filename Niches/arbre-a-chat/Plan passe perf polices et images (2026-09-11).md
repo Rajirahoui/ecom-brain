@@ -52,6 +52,18 @@ statut: Raji a rebascule sur 199884308863 ; theme corrige 199887192447 pret, non
 
 **Diagnostic source :** audit Lighthouse mobile du 2026-09-10 sur le thème publié `199439483263`. Score performance 66, FCP 4,2 s, LCP 7,2 s, TBT 0 ms, CLS 0. Les quatre phases du LCP : TTFB 627 ms, délai de chargement 956 ms, téléchargement 360 ms, **délai de rendu 5 223 ms soit 73 %**. Le délai de rendu est la cible ; le reste est déjà sain.
 
+## Chantiers du 2026-09-12, prêts sur la copie `199887847807`, non publiée
+
+**Image LCP de la fiche.** `fetchpriority="high"` posé dans `sections/ch-fiche.liquid` sur la galerie desktop et sur la première image du rail mobile. Le packshot y figure trois fois : la troisième est la vignette de 46 px de la barre d'achat, laissée intacte.
+
+**CLS de la fiche, 0,072.** Ni la vignette sans dimensions, ni le chargement de police, ni le bouton sur deux lignes. La cause est dans `sections/ch-header.liquid` : la règle qui relève les CTA ancrés en bas au-dessus du bandeau de consentement le faisait par `bottom: var(--ch-consent-h, 0px) !important`. Le bandeau Shopify mesure 207 px et n'apparaît qu'à environ 6 s sous bridage ; un changement de `bottom` sur un élément fixé est un décalage de mise en page. Le style en ligne disait toujours `bottom: 0` alors que la valeur calculée valait `207px`, ce qui a écarté toute écriture JavaScript.
+
+Correction : `transform: translateY(calc(-1 * var(--ch-consent-h, 0px))) !important`. Une transformation déplace sans toucher à la mise en page et Chrome ne la compte pas. Vérifié sous bridage 4G lente et processeur divisé par quatre : zéro décalage contre 0,0715, bord bas de la barre à 616 px et haut du bandeau à 616 px, donc aucun recouvrement, et le bouton d'ajout reste le premier élément sous le doigt au pointage.
+
+**Mesure des deux chantiers, fiche, aperçu contre aperçu, 3 tirs alternés.** En ligne contre chantiers : CLS 0,072 contre 0,000 sur les trois tirs · FCP médian 4 865 contre 2 195 ms · Speed Index médian 5 048 contre 3 110 ms · score médian 62 contre 92, tirs 38, 62, 79 contre 63, 92, 93 · `lcp-discovery-insight` passe de `priorityHinted: false` à `true`, ce qui confirme que la priorité est bien prise en compte.
+
+Le LCP médian passe de 9 434 à 3 055 ms, mais un tir aberrant à 17 763 ms traverse la série côté chantiers, donc ce chiffre est une tendance et pas un acquis. Les deux gains certains sont le CLS ramené à zéro, prouvé deux fois par deux instruments, et la priorité enfin reconnue sur l'image principale de la fiche.
+
 ## Contraintes globales
 
 - **Une seule niche, un seul store** : `vzfbgt-k0.myshopify.com`. Vérifier `{ shop { myshopifyDomain } }` avant toute écriture.
