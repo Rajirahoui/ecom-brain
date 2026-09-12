@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Pilote ChatGPT en img2img par CDP, sans playwright.
+
+  python3 _Scripts/chatgpt_img2img.py <ref_mise_en_scene> <ref_produit> <sortie.png> ["<consigne en plus>"]
+
+Ni playwright-core ni le playwright Python ne sont installes sur ce poste : on
+parle CDP en stdlib, avec le client websocket de cdp_headless.py. Le navigateur
+n'est PAS lance ici, on se connecte a celui qui tourne deja sur le port 9222,
+profil dedie, session ChatGPT ouverte :
+
+  nohup "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \\
+    --remote-debugging-port=9222 --user-data-dir="$HOME/.chrome-debug-claude" \\
+    --no-first-run --no-default-browser-check "https://chatgpt.com/" &
+
+Profil dedie obligatoire : Chrome 136 et plus refuse le port de debug sur le
+profil par defaut, et piloter le profil de Raji ferait recuperer les images
+qu'il genere de son cote.
+
+Regle de la recette carrousel : UN PRODUIT = UN CHAT. Ouvrir un fil neuf entre
+deux couleurs, sinon la couleur precedente contamine le contexte.
+
+Selecteurs releves le 2026-08-30, a recapturer s'ils bougent :
+  composer            #prompt-textarea (ProseMirror)
+  champ de fichiers   #upload-photos
+  generation en cours [data-testid="stop-button"]
+"""
+import base64
+import json
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from cdp_headless import WS  # noqa: E402
+
+PORT = 9222
+ATTENTE_MAX = 420
+
+CONSIGNE = """Use ONLY the two images I just attached.
+Image 1 = staging reference: reproduce its composition, camera angle, lighting, mood and background exactly.
+Image 2 = the product: keep it EXACTLY identical, shape, rope colour, fibre texture, proportions, material, finish. Do not redesign it. The rope colour and fibre of image 2 are what must appear.
+Replace the product of image 1 by the product of image 2.
+Remove any brand name, logo, watermark or text coming from either image.
+No people in frame, neither men nor women.
+Photorealistic, 4K, square 1:1.
+{extra}"""
+
+
+def onglet_chatgpt(port=PORT):
+    try:
+        tabs = json.load(urllib.request.urlopen(f"http://127.0.0.1:{port}/json/list", timeout=8))
+    except Exception as exc:
+        raise SystemExit(
+            f"pas de Chrome en debug sur {port} ({exc}). Le lancer avec le profil dedie, "
+            "voir l'en-tete de ce fichier.") from exc
+    for t in tabs:
+        if t["type"] == "page" and "chatgpt.com" in t.get("url", ""):
+            return t
+    raise SystemExit("aucun onglet chatgpt.com : ouvrir https://chatgpt.com/ dans le Chrome de debug")
+
+
+class Chat:
+    def __init__(self, port=PORT):
+        self.ws = WS(onglet_chatgpt(port)["webSocketDebuggerUrl"])
+        self.id = 0
+        self.cmd("DOM.enable")
+        self.cmd("Runtime.enable")
+
+    def cmd(self, method, **params):
+        self.id += 1
+        self.ws.send(json.dumps({"id": self.id, "method": method, "params": params}))
+        while True:
+            msg = json.loads(self.ws.recv())
+            if msg.get("id") == self.id:
+                if "error" in msg:
+                    raise RuntimeError(f"{method} : {msg['error']}")
+                return msg.get("result", {})
+
+    def js(self, expr):
+        r = self.cmd("Runtime.evaluate", expression=expr,
+                     returnByValue=True, awaitPromise=True)
+        return r.get("result", {}).get("value")
+
+    def connecte(self):
+        """Vrai si la session est ouverte : le composer n'existe que connecte."""
+        return bool(self.js("!!document.querySelector('#prompt-textarea')"))
+
+    def joindre(self, chemins):
+        doc = self.cmd("DOM.getDocument")["root"]["nodeId"]
+        noeud = self.cmd("DOM.querySelector", nodeId=doc, selector="#upload-photos")["nodeId"]
+        if not noeud:
+            raise SystemExit("champ #upload-photos introuvable : selecteur a recapturer")
+        self.cmd("DOM.setFileInputFiles", nodeId=noeud,
+                 files=[str(Path(p).resolve()) for p in chemins])
+        # l'apercu des pieces jointes doit apparaitre avant l'envoi, sinon le
+        # prompt part sans ses references et ChatGPT repond du texte.
+        for _ in range(30):
+            time.sleep(2)
+            if self.js("document.querySelectorAll('img[alt*=\"chargé\"], "
+                       "[data-testid*=\"attachment\"], .group\\\\/attachment').length") :
+                return
+        time.sleep(4)
+
+    def ecrire(self, texte):
+        """Depose la consigne dans le composer, sur UNE seule ligne.
+
+        `Input.insertText` s'arrete au premier saut de ligne dans ProseMirror :
+        un prompt multi-ligne n'y depose que sa premiere phrase, et le reste est
+        perdu en silence. On aplatit donc la consigne avant de l'ecrire, et on
+        verifie la longueur posee au lieu de faire confiance a l'appel.
+        """
+        plat = " ".join(l.strip() for l in texte.splitlines() if l.strip())
+        # ChatGPT restaure le brouillon du fil precedent : sans vidage, la consigne
+        # se colle derriere et part en double.
+        self.js("""(() => {
+          const p = document.querySelector('#prompt-textarea');
+          p.focus();
+          const s = window.getSelection(); const r = document.createRange();
+          r.selectNodeContents(p); s.removeAllRanges(); s.addRange(r);
+          document.execCommand('delete');
+        })()""")
+        self.cmd("Input.insertText", text=plat)
+        pose = self.js("document.querySelector('#prompt-textarea').textContent.length") or 0
+        if pose < len(plat) * 0.9:
+            raise SystemExit(
+                f"consigne tronquee : {pose} caracteres poses sur {len(plat)} attendus")
+        return pose
+
+    def envoyer(self):
+        """Clique le bouton d'envoi, et verifie qu'un message utilisateur est parti.
+
+        La touche Entree ne declenche rien ici : le 2026-09-12, un envoi par
+        `Input.dispatchKeyEvent` a laisse le fil vide, sans erreur, et le script a
+        cru avoir un rendu alors qu'il relisait la vignette de la piece jointe.
+        """
+        avant = self.js("document.querySelectorAll('[data-message-author-role=\"user\"]').length") or 0
+        clic = self.js("""(() => {
+          const b = document.querySelector('[data-testid="send-button"]')
+                 || document.querySelector('#composer-submit-button')
+                 || document.querySelector('button[aria-label*="Envoyer"], button[aria-label*="Send"]');
+          if (!b) return 'introuvable';
+          if (b.disabled) return 'desactive';
+          b.click(); return 'clique';
+        })()""")
+        if clic != "clique":
+            raise SystemExit(f"bouton d'envoi {clic}")
+        for _ in range(30):
+            time.sleep(1)
+            apres = self.js("document.querySelectorAll('[data-message-author-role=\"user\"]').length") or 0
+            if apres > avant:
+                return apres
+        raise SystemExit("le message n'est jamais parti : aucun tour utilisateur n'est apparu")
+
+    # Une image de rendu n'est PAS dans un tour d'auteur : son conteneur ne porte
+    # aucun data-message-author-role. On la reconnait donc en excluant le tour
+    # utilisateur (les pieces jointes) et les avatars, pas en la cherchant dans
+    # un tour assistant qui n'existe pas.
+    JS_RENDUS = """[...document.querySelectorAll('img')].filter(i =>
+        i.naturalWidth >= 512 && i.naturalHeight >= 512 &&
+        (i.closest('[data-message-author-role]')||{}).getAttribute?.('data-message-author-role') !== 'user' &&
+        !/auth0|avatar/.test(i.src||''))"""
+
+    def compte_rendus(self):
+        return self.js(f"({self.JS_RENDUS}).length") or 0
+
+    def attendre(self, avant=0):
+        """Attend qu'une image de rendu DE PLUS apparaisse.
+
+        Guetter la disparition de [data-testid="stop-button"] ne marche pas : le
+        bouton n'est pas encore la dans les premieres secondes, donc la condition
+        est vraie tout de suite et on repart avec la vignette de la piece jointe.
+        """
+        debut = time.time()
+        while time.time() - debut < ATTENTE_MAX:
+            if self.compte_rendus() > avant:
+                time.sleep(3)
+                return True
+            time.sleep(4)
+        raise SystemExit(
+            f"aucun rendu neuf au bout de {ATTENTE_MAX} s. Generation refusee, ou quota "
+            "journalier atteint : il arrive comme un message texte ordinaire, pas comme "
+            "une erreur.")
+
+    def dernier_rendu(self, sortie):
+        """Ecrit la derniere grande image du fil. Rend son cote en pixels.
+
+        Le quota journalier d'images n'arrive pas comme une erreur mais comme un
+        message texte : dans ce cas il n'y a tout simplement pas d'image neuve,
+        et on le dit clairement plutot que d'ecrire un fichier vide.
+        """
+        data = self.js("""
+          (() => {
+            const imgs = %s;
+            if (!imgs.length) return null;
+            const im = imgs[imgs.length - 1];
+            const c = document.createElement('canvas');
+            c.width = im.naturalWidth; c.height = im.naturalHeight;
+            c.getContext('2d').drawImage(im, 0, 0);
+            return JSON.stringify({w: im.naturalWidth, h: im.naturalHeight,
+                                   alt: (im.alt||'').slice(0, 60),
+                                   d: c.toDataURL('image/png').split(',')[1]});
+          })()
+        """ % self.JS_RENDUS)
+        if not data:
+            raise SystemExit(
+                "aucune image assez grande dans le fil. Soit la generation a ete refusee, "
+                "soit le quota journalier est atteint : il arrive comme un message texte "
+                "ordinaire, pas comme une erreur.")
+        d = json.loads(data)
+        Path(sortie).write_bytes(base64.b64decode(d["d"]))
+        return d["w"], d["h"], d["alt"]
+
+
+def main():
+    if len(sys.argv) < 4:
+        raise SystemExit(__doc__)
+    ref_scene, ref_produit, sortie = sys.argv[1], sys.argv[2], sys.argv[3]
+    extra = sys.argv[4] if len(sys.argv) > 4 else ""
+    for p in (ref_scene, ref_produit):
+        if not Path(p).exists():
+            raise SystemExit(f"reference absente : {p}")
+    chat = Chat()
+    if not chat.connecte():
+        raise SystemExit("session ChatGPT fermee sur le profil de debug : se connecter a la main")
+    avant = chat.compte_rendus()
+    chat.joindre([ref_scene, ref_produit])
+    chat.ecrire(CONSIGNE.format(extra=extra))
+    chat.envoyer()
+    chat.attendre(avant)
+    w, h, alt = chat.dernier_rendu(sortie)
+    print(f"{sortie}  {w}x{h}  alt={alt!r}")
+
+
+if __name__ == "__main__":
+    main()
