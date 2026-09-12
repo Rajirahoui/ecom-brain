@@ -87,7 +87,7 @@ Cinq générations par couleur, quinze au total. Le design annonçait quatre par
 | 4 | `sources/02b-neuf.png` | refait | la corde neuve est le sujet |
 | 5 | `03-insert.png` | repris | macro métal |
 | 6 | `04-sisal.png` | refait | macro matière |
-| 7 | `05-cotes.png` | refait | schéma coté, corde visible |
+| 7 | `05-cotes.png` | **composé** | infographie : ChatGPT refuse, on remplace l'encart photo |
 | bande | `ch-p1-contenu-<couleur>.webp` | refait | corde à plat |
 
 L'ordre des médias est contractuel : `fiche.bandes` pointe ses images par indice (`image: 2`, `image: 5`, `image: 6`). Task 7 le rétablit explicitement.
@@ -840,7 +840,11 @@ python3 _Scripts/chatgpt_img2img.py \
 ```
 Expected: quatre PNG. Contrôler chacun à l'oeil.
 
-`05-cotes` porte du texte coté (6,5 cm, M8, 3,5 cm, 7 cm). Si un chiffre dérive à la génération, ne pas le corriger au prompt : reprendre le schéma écru et n'en recolorer que la corde avec Pillow, les chiffres restent alors ceux du fabricant, au pixel près.
+> **Corrigé le 2026-09-12 à l'exécution.** `05-cotes` ne se génère pas du tout. Ce n'est pas une photo mais une **infographie de marque** : titre « Les cotes. », trois chiffres, filets, note de bas de bloc. Demandé deux fois à ChatGPT, dont une dans un fil neuf avec 900 s d'attente : **aucune réponse, ni image ni texte**. Il laisse tomber en silence les demandes de reproduction d'une maquette portant du texte.
+>
+> Le repli devient la route par défaut, et il est meilleur : `build-theme/cotes_couleur.py` détecte l'encart photo (un carré de 529 px, retrouvé par différence au fond crème, pas codé en dur), y colle le packshot de la couleur, et **prouve que rien n'a bougé hors de l'encart**. Les chiffres publiés restent ceux du fabricant au pixel près, et aucun ne transite par le modèle, ce que le gate HALAL demande de toute façon.
+>
+> Conséquence : **quatre générations par couleur**, pas cinq. `python3 cotes_couleur.py vert brun jute` fait le reste.
 
 - [ ] **Step 5: Ouvrir un chat neuf et refaire pour le brun, puis pour le jute**
 

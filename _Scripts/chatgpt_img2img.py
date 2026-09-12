@@ -88,6 +88,24 @@ class Chat:
         """Vrai si la session est ouverte : le composer n'existe que connecte."""
         return bool(self.js("!!document.querySelector('#prompt-textarea')"))
 
+    def fil_neuf(self):
+        """Repart d'un fil vide, et ne rend la main que quand il l'est vraiment.
+
+        Un fil neuf par image, et pas seulement par produit : le 2026-09-12, une
+        generation qu'on croyait perdue est arrivee tres en retard, dans le fil
+        ouvert, et le script l'a prise pour la reponse a la requete SUIVANTE. Le
+        visuel enregistre n'avait alors rien a voir avec ce qui etait demande.
+        Dans un fil vide, tout rendu present est forcement le notre.
+        """
+        self.cmd("Page.enable")
+        self.cmd("Page.navigate", url="https://chatgpt.com/")
+        for _ in range(30):
+            time.sleep(2)
+            if self.connecte() and not self.compte_rendus() and not self.js(
+                    "document.querySelectorAll('[data-message-author-role]').length"):
+                return True
+        raise SystemExit("le fil neuf ne se vide pas : page bloquee ou session perdue")
+
     def joindre(self, chemins):
         doc = self.cmd("DOM.getDocument")["root"]["nodeId"]
         noeud = self.cmd("DOM.querySelector", nodeId=doc, selector="#upload-photos")["nodeId"]
@@ -225,6 +243,7 @@ def main():
     chat = Chat()
     if not chat.connecte():
         raise SystemExit("session ChatGPT fermee sur le profil de debug : se connecter a la main")
+    chat.fil_neuf()
     avant = chat.compte_rendus()
     chat.joindre([ref_scene, ref_produit])
     chat.ecrire(CONSIGNE.format(extra=extra))
