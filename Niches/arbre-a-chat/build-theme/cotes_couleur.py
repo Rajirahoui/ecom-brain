@@ -76,7 +76,32 @@ def construire(cle):
     return sortie
 
 
+def normaliser(cle):
+    """Repasse les rendus en RGB opaque, comme les visuels ecrus.
+
+    Le canvas du navigateur rend du RGBA : Shopify l'accepte, mais le fichier
+    pese pres du double pour une image sans transparence. Conversion sur fond
+    blanc, qui est deja le fond des packshots.
+    """
+    dossier = ASSETS / f"chat-p1-poteau-{cle}"
+    avant = apres = 0
+    for p in sorted(dossier.glob("*.png")):
+        im = Image.open(p)
+        avant += p.stat().st_size
+        if im.mode == "RGBA":
+            fond = Image.new("RGB", im.size, (255, 255, 255))
+            fond.paste(im, mask=im.split()[3])
+            fond.save(p, optimize=True)
+        elif im.mode != "RGB":
+            im.convert("RGB").save(p, optimize=True)
+        apres += p.stat().st_size
+    if avant:
+        print(f"  {cle} : {avant // 1024} Ko -> {apres // 1024} Ko en RGB")
+
+
 if __name__ == "__main__":
     cles = sys.argv[1:] or ["vert", "brun", "jute"]
     for c in cles:
+        # normaliser AVANT de composer : le schema reprend le packshot converti
+        normaliser(c)
         construire(c)
