@@ -18,6 +18,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
+from shopify import gql  # noqa: E402  helper existant du build
+
 RACINE = Path(__file__).parent
 CONTENU = RACINE / "couleurs_contenu.json"
 
@@ -76,5 +78,51 @@ def verifie_copy(texte, ou=""):
     return texte
 
 
+# ---------------------------------------------------------------- definitions
+
+DEFINITIONS = [
+    ("couleurs", "Couleurs disponibles", "list.product_reference",
+     "Les fiches de la meme piece dans les autres fibres de gaine, soi-meme inclus, "
+     "dans l'ordre d'affichage du selecteur."),
+    ("couleur_nom", "Nom de la couleur", "single_line_text_field",
+     "Libelle de la pastille : Ecru, Vert, Brun, Jute."),
+    ("couleur_hex", "Teinte de la pastille", "single_line_text_field",
+     "Couleur du rond affiche dans le selecteur, en hexadecimal."),
+]
+
+M_DEF = """
+mutation($d: MetafieldDefinitionInput!) {
+  metafieldDefinitionCreate(definition: $d) {
+    createdDefinition { id key }
+    userErrors { field message code }
+  }
+}"""
+
+
+def definitions():
+    for key, nom, typ, desc in DEFINITIONS:
+        r = gql(M_DEF, {"d": {"name": nom, "namespace": "fiche", "key": key,
+                              "description": desc, "type": typ, "ownerType": "PRODUCT"}})
+        d = r["data"]["metafieldDefinitionCreate"]
+        # TAKEN : la definition existe deja, c'est le cas nominal d'une relance.
+        errs = [e for e in d["userErrors"] if e.get("code") != "TAKEN"]
+        if errs:
+            print(f"  ERREUR {key} : {errs}")
+        else:
+            print(f"  ok {key}")
+
+
+def lire():
+    q = """{ products(first: 60, query: "poteau") { nodes { handle status
+      metafields(first: 20, namespace: "fiche") { nodes { key } } } } }"""
+    for n in gql(q)["data"]["products"]["nodes"]:
+        cles = sorted(m["key"] for m in n["metafields"]["nodes"])
+        print(f"{n['handle'][:44]:45} {n['status']:7} {cles}")
+
+
 if __name__ == "__main__":
-    print(__doc__)
+    a = sys.argv[1:]
+    if "--definitions" in a:
+        definitions()
+    if "--lire" in a or not a:
+        lire()
