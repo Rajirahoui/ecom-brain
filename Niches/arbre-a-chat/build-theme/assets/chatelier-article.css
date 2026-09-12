@@ -8,6 +8,41 @@
    Rien ici n'est decoratif : chaque bloc repond a un manque mesure.
    ------------------------------------------------------------------------ */
 
+/* ------------------------------------------------------------------------
+   NAPPE UNIQUE, posee le 2026-09-12 sur demande de Raji.
+   Avant, la page portait trois largeurs qui ne s'accordaient pas : 820 px
+   pour le texte, 1120 px pour l'image a la une, pleine page pour les
+   bandeaux. Sur une fenetre de 1440, le texte ne tenait que 756 px et la
+   prose se lisait comme un pave : 130 lignes sur l'article mesure, dont 15
+   paragraphes de plus de trois lignes.
+   Le trait qui definit harnais-chien-expert.fr n'est pas sa largeur, c'est
+   qu'un seul bord droit court du titre au dernier lien. On reprend ca :
+   un seul jeton --ch-nappe, porte par tous les blocs.
+   Les objets (images, figures) restent a --ch-objet et rompent ce bord a
+   droite. Sans cette rupture, une colonne large redevient une nappe.
+   Une seule valeur a changer si la ligne parait trop longue : --ch-nappe.
+   ------------------------------------------------------------------------ */
+.ch-root {
+  --ch-nappe: 1232px;
+  --ch-gout: clamp(16px, 4vw, 32px);
+  --ch-objet: 780px;
+}
+.ch-root .ch-col { max-width: var(--ch-nappe); margin-left: auto; margin-right: auto; padding-left: var(--ch-gout); padding-right: var(--ch-gout); }
+.ch-root .ch-art-tete { padding-top: 40px; padding-bottom: 8px; display: flex; flex-direction: column; gap: 14px; }
+.ch-root .ch-prose { padding-top: 18px; padding-bottom: 44px; }
+.ch-root .ch-bloc-partage { padding-bottom: 40px; }
+.ch-root .ch-bloc-maillage { padding-bottom: 48px; }
+.ch-root .ch-prose > img, .ch-root .ch-prose > figure { max-width: var(--ch-objet); }
+.ch-root .ch-prose > figure img { width: 100%; }
+.ch-root .ch-cs-suite .ch-cs-in { max-width: calc(var(--ch-nappe) - 2 * var(--ch-gout)); }
+
+/* Tableau : il glisse dans sa boite, la page ne glisse pas. Avant cette
+   boite, un article a tableau rendait 448 px de large sur un telephone de
+   390 : un scroll horizontal reel, jamais releve. La boite est posee en JS
+   par ch-article, autour d'un tableau deja ecrit dans le corps. */
+.ch-root .ch-tab { overflow-x: auto; margin: 0 0 22px 0; }
+.ch-root .ch-tab table { margin: 0; min-width: 520px; }
+
 /* Barre de progression de lecture : dit au lecteur combien il reste. */
 .ch-root .ch-progress { position: sticky; top: 0; z-index: 30; height: 3px; background: transparent; }
 .ch-root .ch-progress-bar { height: 100%; width: 0; background: #B4532A; transition: width .1s linear; }
@@ -44,15 +79,23 @@
 .ch-root .ch-encart-prod-prix { font-size: 20px; font-weight: 700; color: #2B1F14; font-variant-numeric: tabular-nums; }
 .ch-root .ch-encart-prod-cta { font-size: 14.5px; font-weight: 700; color: #B4532A; }
 
-/* Résumé par un assistant : un resume en un clic, et une visite de crawler. */
-.ch-root .ch-ia { max-width: 820px; margin: 0 auto 30px auto; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+/* Résumé par un assistant : un resume en un clic, et une visite de crawler.
+   Les marques sont dessinees en SVG dans le snippet, chacune a sa couleur
+   sauf les deux marques noires qui passent a l'encre du store : un logo sert
+   a etre reconnu, un aplat uniforme ne serait plus un logo. */
+.ch-root .ch-ia { max-width: var(--ch-nappe); margin: 0 auto 30px auto; padding-left: var(--ch-gout); padding-right: var(--ch-gout); display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .ch-root .ch-ia-t { font-size: 14.5px; color: #5C4B3A; }
 .ch-root .ch-ia-l { display: flex; flex-wrap: wrap; gap: 8px; }
-.ch-root .ch-ia-l a { font-size: 13.5px; font-weight: 600; color: #5C4B3A; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 999px; padding: 7px 15px; }
+.ch-root .ch-ia-l a { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 600; color: #5C4B3A; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 999px; padding: 7px 15px; }
 .ch-root .ch-ia-l a:hover { border-color: #C9A576; color: #B4532A; }
+.ch-root .ch-ia-l svg { flex: 0 0 16px; width: 16px; height: 16px; display: block; }
+/* Une fois remonte devant le sommaire par le JS, le bloc vit DANS .ch-prose,
+   qui porte deja la gouttiere : sans ca il la paie deux fois et se retrouve
+   64 px plus etroit que le texte au-dessus de lui. */
+.ch-root .ch-prose .ch-ia { max-width: none; padding-left: 0; padding-right: 0; }
 
 /* Encadré auteur : un nom, pas « l'equipe ». */
-.ch-root .ch-auteur { max-width: 820px; margin: 0 auto; padding: 0 32px 40px 32px; }
+.ch-root .ch-auteur { max-width: var(--ch-nappe); margin: 0 auto; padding: 0 var(--ch-gout) 40px var(--ch-gout); }
 .ch-root .ch-auteur-in { display: flex; gap: 20px; align-items: flex-start; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; padding: 22px 24px; }
 .ch-root .ch-auteur-mono { flex: 0 0 56px; height: 56px; border-radius: 50%; background: #B4532A; color: #FDFBF7; font-family: 'Young Serif', Georgia, serif; font-size: 20px; display: flex; align-items: center; justify-content: center; letter-spacing: 0.04em; }
 .ch-root .ch-auteur-photo { flex: 0 0 56px; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; display: block; }
@@ -63,8 +106,8 @@
 .ch-root .ch-auteur-bio { font-size: 14.5px; line-height: 1.6; color: #5C4B3A; margin: 6px 0 0 0; }
 
 /* Capture d'e-mail : une adresse vaut mieux qu'une visite. Jamais en popup. */
-.ch-root .ch-capture { background: #EDE4D3; padding: 44px 32px; }
-.ch-root .ch-capture-in { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+.ch-root .ch-capture { background: #EDE4D3; padding: 44px var(--ch-gout); }
+.ch-root .ch-capture-in { max-width: calc(var(--ch-nappe) - 2 * var(--ch-gout)); margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
 .ch-root .ch-capture-t { display: block; font-family: 'Young Serif', Georgia, serif; font-size: 25px; line-height: 1.2; color: #2B1F14; }
 .ch-root .ch-capture-s { display: block; font-size: 14.5px; line-height: 1.55; color: #5C4B3A; max-width: 520px; }
 .ch-root .ch-capture-f { display: flex; gap: 10px; width: 100%; max-width: 440px; flex-wrap: wrap; }
@@ -86,10 +129,10 @@
   .ch-root .ch-encart-prod-lien { flex-direction: column; gap: 0; }
   .ch-root .ch-encart-prod-img { flex: 0 0 auto; aspect-ratio: 16 / 10; }
   .ch-root .ch-encart-prod-corps { padding: 18px 18px 20px 18px; }
-  .ch-root .ch-ia { padding: 0 16px; flex-direction: column; align-items: flex-start; gap: 9px; }
-  .ch-root .ch-auteur { padding: 0 16px 32px 16px; }
+  .ch-root .ch-ia { flex-direction: column; align-items: flex-start; gap: 9px; }
+  .ch-root .ch-auteur { padding-bottom: 32px; }
   .ch-root .ch-auteur-in { padding: 18px; gap: 15px; }
-  .ch-root .ch-capture { padding: 36px 16px; }
+  .ch-root .ch-capture { padding-top: 36px; padding-bottom: 36px; }
   .ch-root .ch-capture-t { font-size: 22px; }
   .ch-root .ch-capture-f { flex-direction: column; }
   .ch-root .ch-capture-f button { width: 100%; }

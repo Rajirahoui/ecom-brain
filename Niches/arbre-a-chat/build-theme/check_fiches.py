@@ -25,8 +25,8 @@ SHOP = "https://vzfbgt-k0.myshopify.com"
 # optionnels dans PLACE avec leur voisin de gauche et de droite.
 ORDRE = ["titre", "prix", "benefices", "garantie", "achat", "livraison",
          "rassurances", "accordeons"]
-PLACE = {"carton": ("benefices", "garantie"), "formules": ("garantie", "bump"),
-         "bump": ("garantie", "achat")}
+PLACE = {"carton": ("benefices", "garantie"), "couleurs": ("garantie", "formules"),
+         "formules": ("garantie", "bump"), "bump": ("garantie", "achat")}
 
 GARANTIES = {
     "arbre": "Trente jours pour qu'il choisisse l'arbre",

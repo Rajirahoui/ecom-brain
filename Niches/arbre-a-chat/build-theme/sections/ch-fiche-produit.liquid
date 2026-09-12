@@ -195,6 +195,26 @@
           <div style="font-size: 13.5px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
         </div>
       </div>
+      {%- comment -%} Rangee de couleurs : la meme piece dans une autre fibre de gaine. Pilotee par fiche.couleurs, donc une couleur de plus ne demande aucune retouche de section. Une pastille ne rend que si sa fiche est disponible : les couleurs en DRAFT restent invisibles jusqu'a leur bascule. {%- endcomment -%}
+      {%- assign ch_couleurs = product.metafields.fiche.couleurs.value -%}
+      {%- assign ch_coul_n = 0 -%}
+      {%- if ch_couleurs -%}{%- for c in ch_couleurs -%}{%- if c.handle == product.handle or c.available -%}{%- assign ch_coul_n = ch_coul_n | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+      {%- if ch_coul_n > 1 -%}
+      <div data-ch-bloc="couleurs" style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">LA COULEUR DE LA CORDE</div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          {%- for c in ch_couleurs -%}
+          {%- assign ch_ici = false -%}{%- if c.handle == product.handle -%}{%- assign ch_ici = true -%}{%- endif -%}
+          {%- if ch_ici or c.available -%}
+          <a href="{{ c.url }}"{% if ch_ici %} aria-current="page"{% endif %} style="text-decoration: none; color: inherit; border: {% if ch_ici %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_ici %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: 9px 13px; display: flex; align-items: center; gap: 9px;">
+            <span style="width: 18px; height: 18px; border-radius: 50%; background: {{ c.metafields.fiche.couleur_hex.value | default: '#E4D9C3' }}; border: 1px solid rgba(43,31,20,0.18); flex-shrink: 0;"></span>
+            <span style="font-size: 14px; font-weight: {% if ch_ici %}700{% else %}600{% endif %};">{{ c.metafields.fiche.couleur_nom.value | default: c.title | escape }}</span>
+          </a>
+          {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </div>
+      {%- endif -%}
       {%- assign formules = product.metafields.fiche.formules.value -%}
       {%- assign reco = product.metafields.fiche.formule_reco.value -%}
       {%- if product.variants.size > 1 -%}
@@ -432,6 +452,25 @@
         <div style="font-size: 14px; line-height: 1.55; color: #5C4B3A;">{{ gar_texte }}</div>
       </div>
     </div>
+    {%- assign ch_couleurs_mob = product.metafields.fiche.couleurs.value -%}
+    {%- assign ch_coul_n_mob = 0 -%}
+    {%- if ch_couleurs_mob -%}{%- for c in ch_couleurs_mob -%}{%- if c.handle == product.handle or c.available -%}{%- assign ch_coul_n_mob = ch_coul_n_mob | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+    {%- if ch_coul_n_mob > 1 -%}
+    <div data-ch-bloc="couleurs" style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">LA COULEUR DE LA CORDE</div>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        {%- for c in ch_couleurs_mob -%}
+        {%- assign ch_ici_mob = false -%}{%- if c.handle == product.handle -%}{%- assign ch_ici_mob = true -%}{%- endif -%}
+        {%- if ch_ici_mob or c.available -%}
+        <a href="{{ c.url }}"{% if ch_ici_mob %} aria-current="page"{% endif %} style="text-decoration: none; color: inherit; border: {% if ch_ici_mob %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_ici_mob %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: 11px 14px; display: flex; align-items: center; gap: 9px;">
+          <span style="width: 20px; height: 20px; border-radius: 50%; background: {{ c.metafields.fiche.couleur_hex.value | default: '#E4D9C3' }}; border: 1px solid rgba(43,31,20,0.18); flex-shrink: 0;"></span>
+          <span style="font-size: 15px; font-weight: {% if ch_ici_mob %}700{% else %}600{% endif %};">{{ c.metafields.fiche.couleur_nom.value | default: c.title | escape }}</span>
+        </a>
+        {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+    {%- endif -%}
     {%- assign formules_mob = product.metafields.fiche.formules.value -%}
     {%- assign reco_mob = product.metafields.fiche.formule_reco.value -%}
     {%- if product.variants.size > 1 -%}

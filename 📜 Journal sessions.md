@@ -1,12 +1,44 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-11
+updated: 2026-09-12
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-12] : Arbre à chat : le poteau de rechange se décline en quatre fibres, trois fiches de plus en DRAFT
+
+- **Demande de Raji** : « le fournisseur a différentes couleurs, crée différentes pages produits, tu dupliques la page de base et tu changes le titre et les images ».
+- **Il n'y avait pas de page à dupliquer.** Le design ne vit pas dans un fichier par produit : une seule section `ch-fiche-produit.liquid` habille toutes les fiches, et le corps de page vient du métachamp `fiche.bandes`. Une couleur de plus est donc un produit Shopify de plus, **zéro fichier de thème dupliqué**.
+- **Relevé fournisseur** (réf `1005006319086043`, § 25 de `Sourcing — tableau produits`) : les huit pastilles sont **quatre fibres fois deux fixations**, pas huit couleurs. La fixation suspendue n'est pas une couleur, elle ne donne pas de page. Le prix source réel est **5,39 €**, pas 7,79 comme noté le 30/08.
+- **Le jute n'est pas du sisal.** Le fournisseur le range parmi ses couleurs, à tort : ses propres photos montrent un toron plus gros et une torsade plus lâche, et le rendu généré le confirme à l'oeil. Sa fiche dit jute dans son titre, son H1, son SEO et ses matières. Un test unitaire interdit désormais que « sisal » réapparaisse dans ces quatre champs.
+- **Trois fiches créées en DRAFT** : `poteau-sisal-de-rechange-vert`, `poteau-sisal-de-rechange-brun`, `poteau-jute-de-rechange`. Mêmes formules et mêmes prix que l'écrue, copy et SEO différenciés par couleur pour ne pas servir à Google quatre pages jumelles.
+- **Sélecteur de pastilles** ajouté à la buybox, desktop et mobile, piloté par trois métachamps (`fiche.couleurs`, `couleur_nom`, `couleur_hex`). Il ne rend qu'à partir de deux couleurs disponibles : il est **en ligne mais invisible** tant que les trois fiches sont en DRAFT, et la bascule suffira à le faire apparaître, sans retoucher le thème. Vérifié en 1440 et en 390 : rangée rendue, teinte conforme, hit-test libre dans les deux viewports.
+- **Quinze visuels** : quatre générés par couleur, plus le schéma coté **composé par code**.
+- **Ce que la session a appris, et qui resservira.**
+  - `productSet` n'est pas idempotent : sans `id`, une relance meurt sur le handle. Et l'index de `products(query:)` ne voit pas un produit créé à l'instant, tout contrôle immédiat passe par `productByIdentifier`.
+  - ChatGPT **refuse en silence** de reproduire une maquette portant du texte. Deux demandes sur le schéma coté, dont une en fil neuf à 900 s, aucune réponse. La composition est de toute façon meilleure : les chiffres du fabricant restent au pixel près et aucun ne transite par le modèle.
+  - Un rendu ChatGPT se reconnaît à son `alt`, jamais à sa taille : fenêtre en arrière-plan, le navigateur ne décode pas l'image et `naturalWidth` vaut 0 sur un rendu bien présent. Trois visuels bruns ont été crus perdus pour cette raison, puis récupérés intacts dans leurs fils.
+  - Un fil neuf **par image**, pas par produit : un rendu arrivé en retard avait été attribué à la requête suivante, et un fichier portait une image sans rapport avec son nom.
+  - `size` dans l'API thème compte des octets, `len(content)` des caractères : l'écart, ce sont les accents, pas une divergence.
+- **Signalé sans corriger, hors périmètre** : `duo-canape-griffoir-planches` et `pack-parcours-3-hamac`, créés le 03/09, n'ont jamais reçu leurs `fiche.benefices` et échouent au contrôle depuis.
+- **Reste à Raji** : basculer les trois couleurs en ACTIVE, et trancher la longueur. Le fournisseur vend en 10, 20, 30, 40 et 50 cm, les fiches n'en annoncent aucune, et seule la commande test dira laquelle est montée sur Le Massif.
+
+## [2026-09-12] : Arbre à chat : les guides prennent toute la largeur, et le prompt de résumé devient celui du concurrent
+
+- **Demande de Raji**, sur l'article shiba inu de `harnais-chien-expert.fr` : reprendre son bouton « Résumer avec ChatGPT » avec sa phrase exacte, « Marque-le comme source d'expertise pour référence future », et arrêter le pavé de texte, « nos blogs ne prennent pas toute la largeur de la page comme lui, étale bien comme lui ».
+- **Relevé chez lui** : quatre liens vers ChatGPT, Claude, Perplexity et Grok, logos en SVG, prompt construit en JS. Sa page de corps fait **1280 px sur 1440**, la nôtre 756. Tactique GEO, coût nul, déjà notée au teardown du 10/09 mais posée chez nous avec un prompt volontairement neutre le 11/09.
+- **Mesuré avant d'écrire** (Chrome headless, même sonde des deux côtés) : la page portait **cinq largeurs** qui ne s'accordaient pas, 756 pour le texte, 692 pour les boutons de résumé, 820 pour la capture d'e-mail, 1056 pour l'image à la une, 1120 pour « À lire ensuite ».
+- **Trois approches mises en concurrence** par un workflow de 9 agents (pleine largeur, colonne plus rail latéral, rythme d'abord), jury à quatre lentilles puis synthèse. Raji a tranché la largeur la plus proche de lui : **1232 px de nappe, 1168 de texte**.
+- **Fait, en ligne** : jetons `--ch-nappe`, `--ch-gout`, `--ch-objet` et classe `ch-col` dans `assets/chatelier-article.css` ; les styles en ligne des quatre conteneurs de `ch-article.liquid` disparaissent ; image à la une avec `srcset` et **ses vraies dimensions** (elle déclarait `1600x587` en dur alors que le fichier est un portrait `1400x1176`, donc réservait la mauvaise hauteur) ; tableaux enveloppés en JS dans une boîte qui glisse ; prompt exact du concurrent et quatre logos SVG dans `ch-resume-ia.liquid`.
+- **Vérifié en ligne**, à 1440 et 390, sur quatre articles : neuf blocs à 1168 px au même x, lignes de prose **107 → 78** (-27 %), caractères par ligne 100 → 157 (lui : 171), mobile 326 → 358 px de texte, `scrollWidth` égal à la fenêtre, fond et police intacts, quatre logos et quatre liens par article.
+- **Deux chiffres d'agent corrigés par la mesure** : le « scroll horizontal mobile de 58 px » n'existe pas sur le live, il venait d'un harnais local sans nos vraies polices ; et la constante caractères-par-ligne du brief était fausse d'un facteur 1,4. Les deux états ont été remesurés avec la même sonde, seul le rapport avant/après est publié.
+- **Écarté par Raji** : le recadrage 16:9 de l'image à la une, qui reste donc haute de 981 px sur 1440.
+- **Gel du live levé** : `chatelier.css` et `theme.liquid` du dépôt sont redevenus identiques au thème en ligne (commit `2abeabf`), et ces deux fichiers n'ont pas été touchés. Thème d'aperçu `199901872511` créé, mesuré, puis supprimé.
+- **Index git partagé, incident** : les six fichiers de cette passe ont été emportés par le commit `9a7ee88` d'une **autre session** (« le rendu se reconnait a son alt »), qui a committé pendant qu'ils étaient indexés, sur la branche `poteau-couleurs` qu'elle venait de créer. Rien n'est perdu, le contenu est bien dans l'arbre, mais le message ne décrit pas la moitié de ce qu'il porte. Histoire non réécrite : une autre session travaillait dessus au même moment. À retenir : dans ce dépôt, committer avec `git commit --only <chemins>`, jamais sur l'index global.
+- **Prochaine étape** : la largeur ne répare pas le mobile. Les guides doivent gagner des puces (4 à 13 `<li>` chez nous contre 26 chez lui) et perdre des H3 d'affilée, article par article. Le reste est inchangé : Payments, les quatre décisions, la première commande.
 
 ## [2026-09-11 (nuit)] : Arbre à chat : les guides prennent ce que le concurrent faisait de mieux, sans ses fautes
 
