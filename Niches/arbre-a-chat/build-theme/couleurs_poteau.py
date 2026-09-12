@@ -259,6 +259,17 @@ M_REORDER = """mutation($id: ID!, $moves: [MoveInput!]!) {
 }"""
 
 
+def matiere_de(c):
+    """« sisal vert », « sisal brun », mais « jute » tout court.
+
+    Le jute est une fibre, pas une teinte : son nom de couleur et sa fibre sont
+    le meme mot, et les coller donnerait « corde de jute jute ».
+    """
+    if c["fibre"] == c["nom"].lower():
+        return c["fibre"]
+    return f"{c['fibre']} {c['nom'].lower()}"
+
+
 def stager(chemin, nom_distant):
     """Depose un fichier sur le stockage temporaire Shopify, rend son resourceUrl.
 
@@ -313,8 +324,7 @@ def medias():
             src = (dossier_neuf if origine == "neuf" else dossier_ecru) / nom
             if not src.exists():
                 sys.exit(f"absent : {src}")
-            alt = gabarit_alt.format(en=f"en {c['fibre']} {c['nom'].lower()}",
-                                     de=f"de {c['fibre']} {c['nom'].lower()}")
+            alt = gabarit_alt.format(en=f"en {matiere_de(c)}", de=f"de {matiere_de(c)}")
             # Path(nom).stem, pas nom.replace : « sources/02a-use.png » porte un
             # separateur qui ferait un nom de fichier distant invalide.
             nom_distant = f"ch-p1-{cle}-{Path(nom).stem}.png"
