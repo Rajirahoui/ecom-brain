@@ -149,8 +149,8 @@ def controles_fiche(a):
         e.append("faq : 5 entrees minimum, questions terminees par ?")
     if a["collection"] not in ("arbres-a-chat", "griffoirs", "arbres-muraux", "accessoires", "pieces-de-rechange"):
         e.append("collection inconnue")
-    m = re.match(r"2026-09-(\d\d)T(\d\d):(\d\d):00Z$", a["publish"])
-    if not m or not (7 <= int(m.group(2)) < 16):
+    m = re.match(r"2026-(\d\d)-(\d\d)T(\d\d):(\d\d):00Z$", a["publish"])
+    if not m or not (7 <= int(m.group(3)) < 16):
         e.append(f"publication hors 9 h-18 h Paris : {a['publish']}")
     for champ in ("summary", "title_tag", "description_tag"):
         if "—" in a[champ]:

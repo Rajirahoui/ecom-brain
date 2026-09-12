@@ -616,3 +616,140 @@ Outillage : `build-theme/articles/lot2.json` (manifeste), `verif_articles_lot2.p
 
 > [!check] Piège relevé à la création
 > Shopify **trie les tags par ordre alphabétique**. Le kicker du gabarit (`article.tags.first`) est donc le premier tag dans cet ordre, pas le premier saisi : `ennui, appartement, stimulation` aurait affiché APPARTEMENT. Corrigé sur deux articles par `articleUpdate`, règle gravée au gabarit.
+
+---
+
+## 15. Le lot 3 de dix guides : marques concurrentes et demande hors produit (2026-09-13)
+
+Demande de Raji le 2026-09-13 : dix nouveaux articles programmés, cannibalisation vérifiée, aucun doublon avec les dix déjà en ligne, et **des pages qui reprennent le nom des gros concurrents pour se positionner dessus**, avec des chiffres et des comparaisons datés de 2026.
+
+> [!warning] Ce que ce lot renverse, et qui l'a décidé
+> Le § 9.4 écartait « toutes les requêtes enseigne ou marque (gifi, action, lidl, amazon, temu, maxi zoo, trixie...) » au motif qu'elles sont navigationnelles. Cet écartement visait **le catalogue** : aucune fiche ni collection ne doit porter le nom d'une enseigne. Il ne visait pas le blog, et la SERP de plusieurs de ces requêtes accueille bel et bien des pages éditoriales tierces (§ 15.2). Le § 12 quinquies arrêtait par ailleurs la production à cinq articles jusqu'au relevé Search Console du 2026-10-04. Raji a tranché l'inverse le 13/09 : on produit dix pages de plus maintenant. La ligne du § 9.4 reste vraie pour les pages commerciales.
+
+### 15.1 Volumes relevés le 2026-09-12, Ubersuggest FR locId 2250, sans accents
+
+| Requête tête | Volume | SD | Grappe mesurée | Verdict |
+|---|---|---|---|---|
+| `arbre a chat gifi` | **6 600** | 24 | + `arbre a chat gifi bois` 20, `petit arbre a chat gifi` 20 | **retenu**, article 1 |
+| `arbre a chat amazon` | 2 900 | 25 | + `amazon grand` 40 | **écarté** : SERP 100 % amazon.fr, terrain fermé |
+| `petrebels` | **2 400** | 20 | + `arbre a chat petrebels` 480, `petrebels arbre à chat` 320, `petrebels france` 110, `code promo petrebels` 110 + 90, `petrebels avis` 90, `xxl` 70 | **retenu**, article 9, grappe ~3 600 |
+| `arbre a chat maxi zoo` | 1 900 | 16 | | **écarté** : 8 URL sur 10 sont maxizoo.fr |
+| `arbre a chat action` | 1 300 | 22 | + `action montage` 30, `avis action` 10 | **retenu**, article 3 |
+| `arbre a chat trixie` | 880 | 16 | + `trixie xxl` 90, `lucano` 40, `humberto` 30 | **retenu**, article 8 |
+| `arbre a chat lidl` | 880 | 18 | + `lidl zoofari` 10 | **retenu**, article 5 |
+| `arbre a chat cdiscount` | 720 | 23 | | écarté : même lecture qu'Amazon, la marketplace tient sa requête |
+| `arbre a chat zooplus` | 720 | 17 | | écarté : idem |
+| `arbre a chat temu` | 590 | 20 | | **retenu**, article 7 |
+| `arbre a chat truffaut` / `jardiland` | 260 / 260 | 19 / 18 | | écartés : volume faible, SERP tenue par l'enseigne |
+| `arbre a chat ikea` | 320 | **43** | | écarté : SD 43 et IKEA ne vend pas d'arbre à chat, la SERP est du bricolage |
+| `combien de temps dort un chat` | **1 900** | 22 | + `par jour` 480, `d appartement` 320, `en hiver` 140, `de 1 an` 110, `age` 90 | **retenu**, article 2, grappe ~3 000 |
+| `chat qui miaule la nuit` | 880 | 19 | + `solution` 390, `vieux chat` 110, `devant la porte` 90 | **retenu**, article 4, grappe ~1 500 |
+| `arbre a chat sapin de noel` | 720 | 15 | + `chat sapin de noel` 170, `arbre à chat sapin` (accentué) 140, `repulsif` 90, `tunnel` 70 | **retenu**, article 10, saisonnier |
+| `combien coute un chat par mois` | 480 | 14 | | **retenu**, article 6 |
+| `securiser balcon chat sans percer` | 590 | 16 | + `securiser balcon chat` 110 | écarté ce tour : aucun filet au catalogue, la page promettrait un produit qu'on n'a pas |
+| `plante toxique chat` | 2 400 | 27 | | écarté : terrain vétérinaire, aucun lien produit honnête |
+| `chat qui se cache` | 320 | 13 | + `après adoption` 170 | écarté : recouvre `nouveau-chat-a-la-maison`, déjà en ligne |
+| `laisser son chat seul` | 70 | 18 | grappe éclatée en durées | écarté : 450 cumulés sur douze requêtes, aucune tête |
+| `prix arbre a chat` | 210 | 33 | | écarté : SD 33 pour 210 recherches |
+
+### 15.2 Les SERP lues avant de choisir, et la règle qui en sort
+
+Une requête de marque n'est jouable que si **une page tierce y figure déjà**. Relevés du 2026-09-12 :
+
+| Requête | Occupants du top 10 | Place pour nous |
+|---|---|---|
+| `arbre a chat gifi` | gifi.fr ×3 (DA 64), instagram, facebook, tiktok, **pause-maison.ouest-france ×2** (DA 93), gifi-guyane (DA 23), **custplace avis** (DA 43) | oui : deux pages de presse et une page d'avis tiennent déjà des positions |
+| `arbre a chat action` | action.com ×5 (DA 76), **instagram « mon avis sincère (et déçue) »**, facebook ×3, cdiscount | oui : la SERP accepte du témoignage tiers, aucune page éditoriale construite |
+| `arbre a chat lidl` | lidl.fr ×4, facebook, ouest-france, leparisien, 20minutes, **leguideduchat.fr DA 12**, offerscheck DA 19 | oui : un blog à DA 12 est dans le top 15 |
+| `arbre a chat temu` | temu.com ×6, **reddit ×2**, tiktok | oui : zéro page éditoriale, trou complet |
+| `arbre a chat trixie` | trixie.de ×5 (DA 45), amazon, idealo, polytrans, truffaut, animalis | moyen : terrain de revendeurs, pas de média |
+| `arbre a chat petrebels` | petrebels.com ×5 (DA 33), amazon, medoretcie, trustpilot, leboncoin, idealo | oui : positions 5 à 10 tenues par des pages faibles |
+| `arbre a chat maxi zoo` | maxizoo.fr ×8, bonial, animalis | **non** |
+| `arbre a chat amazon` | amazon.fr ×10 | **non** |
+
+Les quatre requêtes hors marque, même lecture : `chat qui miaule la nuit` laisse la-spa 63 et zooplus 55 en tête mais ziggyfamily 37, zylkene 25 et clubvetshop 31 tiennent le milieu ; `combien de temps dort un chat` est gagné par sheba DA 28 devant royalcanin ; `combien coute un chat par mois` a **tobalgo DA 16 en position 6** avec un titre daté 2026 ; `arbre a chat sapin de noel` mélange boutiques et articles, avec homycat 29, assuropoil 50 et rhinov 46 en pages éditoriales.
+
+### 15.3 Contrôle de cannibalisation, méthode du § 4 appliquée aux 10 nouvelles pages
+
+**Un, normalisation.** Les dix requêtes tête, passées sans accents et au singulier, ne se confondent avec aucune ligne du § 1, aucune page produit, aucune des dix URL déjà en ligne.
+
+**Deux, ce que le domaine consomme.** `chateliers.com` ne porte aucun terme de marque concurrente. Sans effet.
+
+**Trois, recouvrement de SERP mesuré, domaines communs sur le top 10 :**
+
+| Paire testée | Communs | % | Verdict |
+|---|---|---|---|
+| `arbre a chat gifi` × `arbre a chat action` | instagram, facebook | 20 %, **0 marchand** | deux pages |
+| `arbre a chat gifi` × `arbre a chat lidl` | facebook, ouest-france | 20 %, 0 marchand | deux pages |
+| `arbre a chat action` × `arbre a chat temu` | 0 | 0 % | deux pages |
+| `arbre a chat trixie` × `arbre a chat petrebels` | amazon, idealo | 20 % | deux pages |
+| `arbre a chat gifi` × `arbre a chat` (accueil) | gifi.fr | 10 % | pas de conflit avec l'accueil |
+| `arbre a chat sapin de noel` × `arbre a chat bois` (collection) | arbresauxchats, griffedamour | 20 % | deux pages |
+| `chat qui miaule la nuit` × `mon chat s'ennuie` (en ligne) | ziggyfamily | 10 % | deux pages |
+| `combien de temps dort un chat` × `mon chat s'ennuie` (en ligne) | vetostore, vetocanis | 20 % | deux pages |
+| `combien coute un chat par mois` × `combien de m2...` (en ligne) | reddit | 10 % | deux pages |
+
+Aucune paire n'approche les seuils du corpus (6/10, ou environ 8/10). Le risque réel de ce lot n'est pas le recouvrement de SERP mais la **ressemblance des six pages de marque entre elles** : il est traité au § 15.4.
+
+### 15.4 Ce qui empêche six pages de marque de se ressembler
+
+Chaque page porte des **cotes publiées différentes**, relevées le 2026-09-12 sur le site de la marque, et une question différente. Aucun chiffre n'est estimé.
+
+| Page | Donnée d'ancrage relevée | Source |
+|---|---|---|
+| Gifi | `Arbre à chat 49x30xH138cm`, 29,99 € dont 2,66 € d'éco-part, matières « polyester, bois » ; `XL 4 niveaux H133cm` 34,00 € ; `branche bois 2 niveaux 68x50xH64cm` 34,90 € | gifi.fr |
+| Action | `Arbre à chat en peluche` 47 × 28 × 65 cm, 14,95 € ; `Arbre à chat` Ø 39 × 43 cm, 6,99 € ; balle griffoir Ø 35 × 20 cm, 9,95 € | action.com |
+| Lidl | `ZOOFARI` Ø 38 × H 54 cm, 11,99 € dont 0,40 € d'éco-part, **panneau de particules + revêtement 100 % polyester**, **1,4 kg** (Cactus) et 1,6 kg (barre), épuisé en ligne au relevé | lidl.fr |
+| Temu | annonces à `hauteur 200 cm, 6 plateformes, 2 niches` ; **ni poids ni matière publiés**, page inaccessible au robot | titres Google + temu.com |
+| Trixie | `Lucano XXL` : emprise 58 × 48 cm, hauteur 110 cm, poteau ø 9 cm, filetage M8, jute ø 5 mm, peluche polyester 250 g/m². Et cette phrase : « **il n'est donc pas possible de donner une indication forfaitaire en kg** » | trixie.de |
+| Petrebels | XXL 118 × 45 × 200 cm pour **77 kg**, 599 € (barré 739 €) ; 187 × 82 × 200 cm pour 108 kg, 899 € ; gamme de 265 à 1 065 €, poteaux ø 15 et 20 cm | petrebels.com |
+
+Repères maison cités en face, déjà publiés sur les fiches : Le Massif 144 à 180 cm, colis 88,5 × 47 × 29 cm pour 22,2 kg (fiche fournisseur AMT0279BG) ; le 184 cm, 53 × 43 au sol, 10 kg une fois monté ; le compact, 71,8 cm, base 38 × 27 cm.
+
+**Le gate HALAL sur ce lot.** Aucune de ces pages n'invente un défaut. Elles publient les cotes des marques, elles disent quand la marque ne publie rien, et elles nomment ce que la marque fait mieux que nous quand c'est le cas (Petrebels sur la masse, Lidl sur le prix d'un premier griffoir). Aucun avis client inventé, aucun test que nous n'avons pas fait, aucune comparaison de prix sans date.
+
+### 15.5 Le lot, tel que programmé
+
+Un article par jour à une heure tirée entre 9 h et 18 h Paris, du 14 au 22 septembre. Le saisonnier part le 18 novembre : la SERP de Noël se joue en décembre, une page a besoin de plusieurs semaines pour être indexée et prise au sérieux.
+
+| # | Handle | Requête portée | Mise en ligne (Paris) | Collection | Produit en carte |
+|---|---|---|---|---|---|
+| 1 | `arbre-a-chat-gifi` | `arbre a chat gifi` | dim. 14 sept. | arbres-a-chat | nid fermé |
+| 2 | `combien-de-temps-dort-un-chat` | `combien de temps dort un chat` | lun. 15 sept. | arbres-muraux | hamac mural |
+| 3 | `arbre-a-chat-action` | `arbre a chat action` | mar. 16 sept. | griffoirs | griffoir vertical 42 |
+| 4 | `chat-qui-miaule-la-nuit` | `chat qui miaule la nuit` | mer. 17 sept. | arbres-a-chat | 170 cm |
+| 5 | `arbre-a-chat-lidl` | `arbre a chat lidl` | jeu. 18 sept. | arbres-a-chat | compact |
+| 6 | `combien-coute-un-chat-par-mois` | `combien coute un chat par mois` | ven. 19 sept. | pieces-de-rechange | poteau de rechange |
+| 7 | `arbre-a-chat-temu` | `arbre a chat temu` | sam. 20 sept. | arbres-a-chat | 184 cm |
+| 8 | `arbre-a-chat-trixie` | `arbre a chat trixie` | dim. 21 sept. | arbres-a-chat | double niche |
+| 9 | `arbre-a-chat-petrebels` | `petrebels` + `arbre a chat petrebels` | lun. 22 sept. | arbres-a-chat | Le Massif |
+| 10 | `chat-et-sapin-de-noel` | `arbre a chat sapin de noel` | mer. 18 nov. | arbres-a-chat | sol-plafond |
+
+### 15.6 PAA récoltées le 2026-09-12, Google FR, Chrome visible
+
+Vingt requêtes passées en quatre sessions de cinq, huit secondes d'écart, aucun captcha. Les PAA de marque sont **largement génériques et partagées** entre `gifi`, `action`, `lidl` et `temu` (« Quel est le meilleur arbre à chat pour un chat ? », « Où placer l'arbre à chat dans la maison ? »). Pour éviter dix FAQ jumelles, chaque question n'est utilisée que **sur une seule page** du lot, et les requêtes secondaires (`avis arbre à chat gifi`, `arbre à chat trixie avis`, `arbre à chat pas cher`, `quelle hauteur arbre à chat`, `arbre à chat stable`) ont été passées exprès pour élargir le vivier. Bruit filtré : les « 0.5 » rendus par le filtre interactif de Google, « Quelles sont les 7 choses à ne jamais faire avec un chat ? » (appât), « signification spirituelle », et les questions de polémique enseigne (produit contaminé, produits à ne pas acheter chez Lidl) qui n'ont rien à voir avec le sujet.
+
+### 15.7 Le lot, tel que créé le 2026-09-13
+
+Dix `articleCreate` sans erreur, `isPublished: false` avec `publishDate` futur, programmation native Shopify. Les dix URL publiques rendent **404**, vérifié en HEAD juste après création. Le blog Conseils passe de 10 à **20 articles**.
+
+| Handle | Mots | H2 | PAA | Image à la une | Produit en carte | `publishedAt` (UTC) |
+|---|---|---|---|---|---|---|
+| `arbre-a-chat-gifi` | 2 095 | 11 | 5 | ch-a6-premier-arbre | nid fermé | `2026-09-14T08:42:00Z` |
+| `combien-de-temps-dort-un-chat` | 2 006 | 12 | 5 | ch-m3-ou-le-poser | hamac mural | `2026-09-15T13:08:00Z` |
+| `arbre-a-chat-action` | 2 060 | 11 | 5 | ch-g4-boucle | griffoir vertical 42 | `2026-09-16T07:37:00Z` |
+| `chat-qui-miaule-la-nuit` | 2 035 | 12 | 6 | ch-a2-etages | 170 cm | `2026-09-17T14:53:00Z` |
+| `arbre-a-chat-lidl` | 2 007 | 12 | 5 | ch-a4-cotes | compact | `2026-09-18T09:26:00Z` |
+| `combien-coute-un-chat-par-mois` | 2 071 | 12 | 5 | ch-p1-usure | poteau de rechange | `2026-09-19T12:19:00Z` |
+| `arbre-a-chat-temu` | 2 054 | 11 | 5 | ch-bs-deux-points | 184 cm | `2026-09-20T08:05:00Z` |
+| `arbre-a-chat-trixie` | 2 057 | 12 | 5 | ch-a5-deux-niches | double niche | `2026-09-21T15:32:00Z` |
+| `arbre-a-chat-petrebels` | 2 057 | 12 | 5 | ch-bd-usure | Le Massif | `2026-09-22T10:47:00Z` |
+| `chat-et-sapin-de-noel` | 2 040 | 12 | 6 | ch-bm-mur-fini | sol-plafond | `2026-11-18T08:53:00Z` |
+
+**Contrôles passés avant création**, tous automatiques : harnais `verif_articles_lot2.py` sur `articles/lot3.json` **10/10** (norme de la formation et gabarit Chateliers, y compris les blocs enrichis du 11/09) · **zéro question de FAQ en double**, ni dans le lot ni contre les dix articles déjà en ligne · tous les `produit_encart` et toutes les collections existent · **aucun lien interne mort** et **aucun lien vers un guide non encore en ligne à la date de publication de la page qui le cite** · zéro tiret cadratin.
+
+**Deux outils modifiés, minimalement** : `verif_articles_lot2.py` accepte désormais n'importe quel mois de 2026 dans `publish` (il était figé sur septembre, le saisonnier de Noël l'aurait fait échouer), et `creer_articles.py` prend un `--manifeste` et écrit le métachamp `custom.produit_encart`, qu'il ignorait puisqu'il précédait la passe d'enrichissement. Le lot 2 repasse **4/4** après ces modifications.
+
+**Ce que le lot n'a pas fait, et pourquoi.** Aucune image nouvelle n'a été générée : les 87 webp du lot sections couvrent les dix emplacements, et chacune a été regardée avant d'écrire son `alt`. Aucun prix concurrent n'a été recopié sans sa date. Aucun avis client n'a été inventé, et sur Temu comme sur Petrebels la page dit en toutes lettres que nous n'avons pas testé le produit.
+
+**Prochain point de décision, inchangé** : le relevé Search Console à 30 jours du lot 1, vers le 2026-10-04. C'est lui qui dira si ces vingt pages captent, et sur quelles requêtes il faut renforcer plutôt que produire.

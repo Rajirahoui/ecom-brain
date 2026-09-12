@@ -1,12 +1,24 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-12
+updated: 2026-09-13
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-13] : Arbre à chat : dix guides de plus, dont six qui portent le nom d'un concurrent
+
+- **Demande de Raji** : « écris moi 10 nouveaux blogs à programmer avec de la recherche, vérifie tout le temps la cannibalisation des SERP, ne refais jamais 2x les mêmes blogs, et fais aussi des blogs en reprenant le nom des gros concurrents pour ranker dessus, avec des chiffres et des comparaisons depuis 2026 ».
+- **Ce que ça renverse, et c'est assumé.** Le § 9.4 de la carte mots-clés écartait toutes les requêtes de marque et d'enseigne, et le § 12 quinquies arrêtait la production à cinq articles jusqu'au relevé Search Console du 04/10. L'écartement visait le catalogue, pas le blog, et la SERP de plusieurs de ces requêtes accueille déjà des pages éditoriales tierces. Raji a tranché : on produit maintenant.
+- **La règle de sélection qui sort de la lecture des SERP** : une requête de marque n'est jouable que si une page tierce y figure déjà. Gifi (ouest-france ×2, custplace), Action (Instagram, Facebook), Lidl (leguideduchat à DA 12, Le Parisien, 20 Minutes), Temu (Reddit ×2, aucune page éditoriale), Trixie et Petrebels : retenus. **Maxi Zoo (1 900/mois) et Amazon (2 900/mois) écartés : 8 URL sur 10 appartiennent à l'enseigne, le terrain est fermé.**
+- **Cannibalisation mesurée, pas supposée** : neuf paires testées par recouvrement de domaines sur le top 10, toutes entre 0 et 20 %, loin des seuils du corpus. Les six pages de marque ne partagent que des réseaux sociaux, **zéro marchand commun**.
+- **Ce qui empêche six pages de marque de se ressembler** : chacune porte des cotes publiées différentes, relevées le 12/09 sur le site de la marque. Lidl publie un poids (1,4 kg), Gifi publie des matières (polyester, bois) sans poids, Trixie publie un diamètre de poteau (9 cm) et un filetage (M8) et écrit qu'il ne peut pas donner de charge en kilos, Petrebels publie 77 kg pour 200 cm, Temu ne publie rien de mesurable. C'est cette asymétrie qui fait le contenu.
+- **Les FAQ ne se répètent nulle part** : 53 questions PAA récoltées en cinq sessions Chrome visible, chacune utilisée une seule fois sur les vingt articles du blog, contrôle croisé automatique contre les FAQ déjà en ligne.
+- **Dix articles créés et programmés**, un par jour du 14 au 22 septembre à une heure tirée entre 9 h et 18 h, plus le saisonnier de Noël au 18 novembre. 2 006 à 2 095 mots chacun, harnais 10/10, les dix URL rendent 404 jusqu'à leur date.
+- **Ce que la session a appris** : l'endpoint SERP d'Ubersuggest tombe en 502/503 quand on l'appelle en parallèle, il faut le sérialiser ; Temu ne se laisse pas lire par un robot, mais ses titres d'annonces suffisent à travailler ; et le calcul du coût mensuel d'un arbre à chat donne 2 à 3 euros, ce qui tue l'argument budget dans les deux sens et devient l'apport propre de la page.
+- **Reste à Raji** : relire avant chaque bascule. Un article programmé est modifiable et repoussable jusqu'à son heure, corriger après coûte une page déjà indexée.
 
 ## [2026-09-12] : Arbre à chat : le poteau de rechange se décline en quatre fibres, trois fiches de plus en DRAFT
 

@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402
 
 RACINE = Path(__file__).parent
-MANIFESTE = RACINE / "articles" / "lot2.json"
+MANIFESTE = RACINE / "articles" / "lot2.json"   # surchargeable par --manifeste
 IMAGES = json.load(open(RACINE / "images_urls.json"))
 BLOG_CONSEILS = "gid://shopify/Blog/127694537087"
 
@@ -71,14 +71,18 @@ def entree(a, ns):
             {"namespace": ns["description_tag"][0], "key": "description_tag", "type": ns["description_tag"][1], "value": a["description_tag"]},
             {"namespace": ns["faq"][0], "key": "faq", "type": ns["faq"][1], "value": json.dumps(a["faq"], ensure_ascii=False)},
             {"namespace": ns["collection"][0], "key": "collection", "type": ns["collection"][1], "value": a["collection"]},
-        ],
+        ] + ([{"namespace": "custom", "key": "produit_encart",
+               "type": "single_line_text_field", "value": a["produit_encart"]}]
+             if a.get("produit_encart") else []),
     }
 
 
 def main():
     dry = "--dry-run" in sys.argv
     seul = sys.argv[sys.argv.index("--seulement") + 1] if "--seulement" in sys.argv else None
-    lot = json.load(open(MANIFESTE, encoding="utf-8"))
+    manif = Path(sys.argv[sys.argv.index("--manifeste") + 1]) if "--manifeste" in sys.argv else MANIFESTE
+    lot = json.load(open(manif, encoding="utf-8"))
+    print("manifeste :", manif)
     ns = espaces_de_noms()
     print("espaces de noms :", {k: v[0] for k, v in ns.items()})
     code = 0
