@@ -172,14 +172,17 @@ class Chat:
                 return apres
         raise SystemExit("le message n'est jamais parti : aucun tour utilisateur n'est apparu")
 
-    # Une image de rendu n'est PAS dans un tour d'auteur : son conteneur ne porte
-    # aucun data-message-author-role. On la reconnait donc en excluant le tour
-    # utilisateur (les pieces jointes) et les avatars, pas en la cherchant dans
-    # un tour assistant qui n'existe pas.
+    # Un rendu se reconnait a son ALT, jamais a sa taille. Il porte
+    # « Image générée : … » (« Generated image » en anglais), la ou une piece
+    # jointe porte son nom de fichier.
+    #
+    # Le filtrer sur naturalWidth >= 512 est un piege paye deux fois : tant que
+    # la fenetre est en arriere-plan, le navigateur ne DECODE pas l'image, donc
+    # naturalWidth vaut 0 sur un rendu bel et bien present. On croit alors que la
+    # generation a echoue alors qu'elle a reussi. La taille ne se lit qu'APRES un
+    # decode() force.
     JS_RENDUS = """[...document.querySelectorAll('img')].filter(i =>
-        i.naturalWidth >= 512 && i.naturalHeight >= 512 &&
-        (i.closest('[data-message-author-role]')||{}).getAttribute?.('data-message-author-role') !== 'user' &&
-        !/auth0|avatar/.test(i.src||''))"""
+        /^\\s*(image g[ée]n[ée]r[ée]e|generated image)/i.test(i.alt || ''))"""
 
     def compte_rendus(self):
         return self.js(f"({self.JS_RENDUS}).length") or 0
@@ -210,10 +213,20 @@ class Chat:
         et on le dit clairement plutot que d'ecrire un fichier vide.
         """
         data = self.js("""
-          (() => {
+          (async () => {
             const imgs = %s;
             if (!imgs.length) return null;
             const im = imgs[imgs.length - 1];
+            // Fenetre en arriere-plan : l'image est dans le DOM mais pas decodee,
+            // naturalWidth vaut 0 et le canvas sortirait vide. On force le
+            // chargement avant de lire quoi que ce soit.
+            im.loading = 'eager';
+            im.scrollIntoView({block: 'center'});
+            try { await im.decode(); } catch (e) {}
+            for (let i = 0; i < 60 && !im.naturalWidth; i++) {
+              await new Promise(r => setTimeout(r, 500));
+            }
+            if (!im.naturalWidth) return JSON.stringify({w: 0, h: 0, alt: im.alt, d: null});
             const c = document.createElement('canvas');
             c.width = im.naturalWidth; c.height = im.naturalHeight;
             c.getContext('2d').drawImage(im, 0, 0);
@@ -228,6 +241,10 @@ class Chat:
                 "soit le quota journalier est atteint : il arrive comme un message texte "
                 "ordinaire, pas comme une erreur.")
         d = json.loads(data)
+        if not d.get("d"):
+            raise SystemExit(
+                f"rendu present ({d.get('alt')!r}) mais jamais decode : la fenetre est "
+                "peut-etre reduite ou masquee. La garder visible.")
         Path(sortie).write_bytes(base64.b64decode(d["d"]))
         return d["w"], d["h"], d["alt"]
 
