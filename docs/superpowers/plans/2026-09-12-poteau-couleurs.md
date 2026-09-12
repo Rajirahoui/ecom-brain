@@ -561,9 +561,24 @@ def description_de(cle, c):
     )
 
 
+Q_PAR_HANDLE = """query($h: String!) {
+  productByIdentifier(identifier: {handle: $h}) { id }
+}"""
+
+
+def id_par_handle(handle):
+    """L'identifiant d'un produit, ou None. Par le handle, jamais par la recherche.
+
+    `products(query: "...")` s'appuie sur un index qui met plusieurs minutes a voir
+    un produit neuf : une fiche creee a l'instant en est absente, ce qui ferait
+    croire a un echec. `productByIdentifier` lit la donnee, pas l'index.
+    """
+    n = gql(Q_PAR_HANDLE, {"h": handle})["data"]["productByIdentifier"]
+    return n["id"] if n else None
+
+
 def ids_par_handle():
-    q = """{ products(first: 60) { nodes { id handle } } }"""
-    return {n["handle"]: n["id"] for n in gql(q)["data"]["products"]["nodes"]}
+    return {h: i for h in (handle_de(k) for k in TOUTES) if (i := id_par_handle(h))}
 
 
 def produits():
@@ -589,10 +604,15 @@ def produits():
                 for lot in (1, 2, 4)
             ],
         }
-        r = gql(PSET, {"input": entree})
-        d = r["data"]["productSet"]
+        # productSet CREE par defaut : sans `id`, une relance echoue sur
+        # « Handle already in use ». On resout donc le produit existant d'abord,
+        # ce qui transforme la relance en mise a jour.
+        existant = id_par_handle(entree["handle"])
+        if existant:
+            entree["id"] = existant
+        d = gql(PSET, {"input": entree})["data"]["productSet"]
         if d["userErrors"]:
-            sys.exit(f"[{cle}] {d['userErrors']}")
+            sys.exit(f"[{cle}] productSet : {d['userErrors']}")
         pid = d["product"]["id"]
         print(f"  ok {cle} : {d['product']['handle']}  {pid}")
         rp = gql(PPUB, {"id": pid, "input": [{"publicationId": PUBLICATION_ONLINE}]})
@@ -620,7 +640,9 @@ Expected: quatre produits poteau, les trois nouveaux en `DRAFT`, `templateSuffix
 - [ ] **Step 4: Relancer pour prouver l'idempotence**
 
 Run: `python3 couleurs_poteau.py --produits`
-Expected: trois `ok` de nouveau, et le contrôle du Step 3 rend toujours quatre produits, pas sept. `productSet` met à jour sur le handle.
+Expected: trois `ok` de nouveau, et le contrôle du Step 3 rend toujours quatre produits, pas sept.
+
+> **Corrigé le 2026-09-12 à l'exécution.** `productSet` n'est PAS idempotent sur le handle : sans `id`, la relance meurt sur `Handle 'poteau-sisal-de-rechange-vert' already in use`. C'est `id_par_handle()` qui rend la relance possible, en la transformant en mise à jour. Au passage, `products(query: "poteau")` ne voyait pas les fiches créées à l'instant : son index a plusieurs minutes de retard, tout contrôle passe donc par `productByIdentifier`.
 
 - [ ] **Step 5: Commit**
 
