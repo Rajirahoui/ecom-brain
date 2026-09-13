@@ -11,19 +11,58 @@ La remise n'est PAS "la moitie du moins cher du palier" : cette formule
 reproduisait 10 des 11 paliers de la spec mais ratait le Durable du Massif
 (griffoir + poteau lot de 2), ou deux remises distinctes s'additionnent.
 La regle juste, celle que Shopify applique reellement : chaque regle de
-remise automatique porte sur l'article le MOINS CHER de sa propre liste
-remisable present au panier, a condition qu'un AUTRE article du panier
-serve de declencheur pour cette regle. L'economie d'un palier est la somme
-sur les regles qui s'appliquent : voir `_regles()` et `remise_du_panier()`.
+remise automatique porte sur les N articles les MOINS CHERS de sa propre
+liste remisable presents au panier (N etant sa quantite remisable), a
+condition qu'un AUTRE article du panier serve de declencheur pour cette
+regle. L'economie d'un palier est la somme sur les regles qui s'appliquent :
+voir `_regles()` et `remise_du_panier()`.
 
-Deux pieges a respecter dans `remise_du_panier()` :
+Ruling du 13/09 (deuxieme revue, apres l'epreuve de panier reel de la
+tache 3) : cinq regles independantes ne suffisent pas des que deux d'entre
+elles partagent le meme declencheur en quantite 1 au panier. Shopify
+consomme la ligne declencheuse pour la premiere regle qui la reclame, et la
+seconde ne trouve plus rien a declencher : ce n'est pas une competition
+arbitraire, c'est le fonctionnement normal de « achetez X, obtenez Y ».
+Constate en reel : le panier Durable du Massif (le-massif + griffoir +
+poteau lot de 2) ne rendait que 29,50 EUR de remise (regle ARBRES), jamais
+43,45, parce que `CH-REMISE-MASSIF-POTEAU` partageait `le-massif` avec
+`CH-REMISE-ARBRES` en quantite 1 chacune. Premiere correction tentee :
+fusionner les deux dans `CH-REMISE-ARBRES` avec une quantite remisable de
+2. Rejetee : l'epreuve de panier a montre qu'avec quantite 2, la regle ne
+se declenche PAS DU TOUT des qu'un seul article remisable est present (le
+palier Essentiel, present sur les 6 fiches arbre, tombait a zero remise
+au lieu de 29,50). Reparation d'urgence : quantite revenue a 1 sur
+`CH-REMISE-ARBRES`, remisable encore griffoir + 4 fibres a ce stade.
+
+Troisieme piste envisagee, jamais poussee jusqu'au panier reel : une
+cinquieme regle `CH-REMISE-POTEAU-AVEC-GRIFFOIR` (declencheur le griffoir,
+remisable les 4 fibres de poteau), pour verifier si un article deja remise
+par une regle peut servir de declencheur a une autre. Le code a ete ecrit
+mais l'epreuve de panier n'a jamais eu lieu : Raji a tranche avant, sur le
+principe plutot que sur un resultat, que le palier Durable n'a pas besoin
+de cumuler deux remises. La piste est abandonnee, aucune regle
+`CH-REMISE-POTEAU-AVEC-GRIFFOIR` ne doit exister chez Shopify.
+
+Ruling du 13/09 (decision finale) : le palier Durable du Massif encaisse
+UNE seule remise, celle de `CH-REMISE-ARBRES` sur le griffoir (29,50 EUR),
+pas deux. `CH-REMISE-ARBRES` revient a sa toute premiere forme : remisable
+= griffoir SEUL (les 4 fibres de poteau en sont retirees ; les y laisser
+ferait remiser le poteau, le moins cher des deux, au lieu du griffoir, et
+changerait le montant sans le dire). Quatre regles au total, toutes en
+quantite remisable 1. La table REFERENCE de `verif_paliers.py` porte
+desormais 29,50 d'economie sur les trois variantes du Durable (poteau a
+l'unite, lot de 2, lot de 4), et non plus 43,45.
+
+Trois pieges a respecter dans `remise_du_panier()` :
   1. les candidats remisables se cherchent parmi TOUTES les lignes du
      panier, produit principal compris, pas seulement les complements
      (Shopify voit un panier, pas la fiche d'origine : c'est ce qui fait
      que la fiche souris et la fiche feuille sortent toutes deux a 62,35) ;
   2. une regle ne s'applique que si un article AUTRE que celui qu'on remise
      figure dans ses declencheurs (un article seul ne peut pas etre a la
-     fois l'achat et le cadeau).
+     fois l'achat et le cadeau) ;
+  3. une regle remise jusqu'a N articles (sa quantite), pas un seul : on
+     prend les N moins chers parmi les eligibles, pas seulement le premier.
 """
 TAUX = 0.50
 PLANCHER = 2.0
@@ -156,37 +195,45 @@ def _prix_cout(cat, handle, variante):
 
 
 def _regles():
-    """Les 5 regles de remise automatique Shopify, une par famille.
+    """Les 4 regles de remise automatique Shopify, une par famille.
 
-    Chaque regle est un triplet (nom, declencheurs, remisables) : achetez un
-    handle des declencheurs, obtenez un handle des remisables a moitie prix.
-    La tache 4 (`creer_remises.py`) cree les regles Shopify a partir de cette
-    meme liste, pour que le prix affiche et le prix encaisse ne puissent pas
-    diverger par recopie.
+    Chaque regle est un quadruplet (nom, declencheurs, remisables, quantite) :
+    achetez un handle des declencheurs, obtenez jusqu'a `quantite` handles
+    des remisables a moitie prix (les moins chers d'abord). `creer_remises.py`
+    cree les regles Shopify a partir de cette meme liste, pour que le prix
+    affiche et le prix encaisse ne puissent pas diverger par recopie.
+
+    `CH-REMISE-MASSIF-POTEAU` n'existe plus (voir le ruling en tete de
+    fichier), pas plus que la quantite remisable de 2 ni la regle
+    `CH-REMISE-POTEAU-AVEC-GRIFFOIR` un temps envisagees pour lui redonner
+    une deuxieme remise. Decision finale : `CH-REMISE-ARBRES` remise le
+    griffoir SEUL (quantite 1), jamais le poteau. Le palier Durable du
+    Massif n'encaisse donc plus qu'une seule remise (29,50 EUR sur le
+    griffoir), pas deux.
     """
     return [
-        ("CH-REMISE-ARBRES", ARBRES_ELIGIBLES, [GRIFFOIR]),
-        ("CH-REMISE-MASSIF-POTEAU", ["le-massif"], FIBRES_POTEAU),
-        ("CH-REMISE-GRIFFOIRS", [GRIFFOIR, FEUILLE, SOURIS], [FEUILLE, SOURIS]),
-        ("CH-REMISE-MURAUX", [PARCOURS5, PARCOURS3, HAMAC], [HAMAC, FEUILLE]),
-        ("CH-REMISE-PIECES", FIBRES_POTEAU, [HERBE]),
+        ("CH-REMISE-ARBRES", ARBRES_ELIGIBLES, [GRIFFOIR], 1),
+        ("CH-REMISE-GRIFFOIRS", [GRIFFOIR, FEUILLE, SOURIS], [FEUILLE, SOURIS], 1),
+        ("CH-REMISE-MURAUX", [PARCOURS5, PARCOURS3, HAMAC], [HAMAC, FEUILLE], 1),
+        ("CH-REMISE-PIECES", FIBRES_POTEAU, [HERBE], 1),
     ]
 
 
 def remise_du_panier(lignes):
     """Economie totale d'un panier : somme des regles qui s'y appliquent.
 
-    Pour chaque regle (nom, declencheurs, remisables) : on cherche parmi
-    TOUTES les lignes du panier (produit principal compris, piege 1) celles
-    dont le handle est remisable, puis parmi elles celles pour qui un AUTRE
-    article du panier figure dans les declencheurs (piege 2 : un article
-    seul ne peut pas etre a la fois l'achat et le cadeau). Si au moins un
-    candidat est eligible, la regle remise le moins cher d'entre eux, une
-    fois. Le total est la somme sur les regles qui s'appliquent : il n'y a
-    pas de formule unique, c'est le jeu des regles qui produit le chiffre.
+    Pour chaque regle (nom, declencheurs, remisables, quantite) : on cherche
+    parmi TOUTES les lignes du panier (produit principal compris, piege 1)
+    celles dont le handle est remisable, puis parmi elles celles pour qui un
+    AUTRE article du panier figure dans les declencheurs (piege 2 : un
+    article seul ne peut pas etre a la fois l'achat et le cadeau). Parmi les
+    eligibles, la regle remise les `quantite` moins chers (piege 3 : jusqu'a
+    N articles, pas un seul). Le total est la somme sur les regles qui
+    s'appliquent : il n'y a pas de formule unique, c'est le jeu des regles
+    qui produit le chiffre.
     """
     total = 0.0
-    for _nom, declencheurs, remisables in _regles():
+    for _nom, declencheurs, remisables, quantite in _regles():
         eligibles = []
         for ligne in lignes:
             if ligne["handle"] not in remisables:
@@ -196,9 +243,9 @@ def remise_du_panier(lignes):
                 for autre in lignes)
             if a_un_declencheur:
                 eligibles.append(ligne)
-        if eligibles:
-            moins_cher = min(l["prix"] for l in eligibles)
-            total += round(moins_cher * TAUX, 2)
+        eligibles.sort(key=lambda l: l["prix"])
+        for ligne in eligibles[:quantite]:
+            total += round(ligne["prix"] * TAUX, 2)
     return round(total, 2)
 
 

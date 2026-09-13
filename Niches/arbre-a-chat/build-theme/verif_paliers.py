@@ -26,9 +26,15 @@ TOK = os.environ["SHOPIFY_ACCESS_TOKEN"]
 # _regles() (handle mal recopie, liste remisable inversee, taux qui derive)
 # a maintenant quelque chose de fixe a heurter.
 # cle : (handle, cle_de_palier) -> (barre, economie, pack)
+#
+# Ruling du 13/09 (decision finale sur les remises, tache 3) : le palier
+# Durable du Massif n'encaisse plus qu'une seule remise (le griffoir, pas
+# le poteau) : economie 29,50 au lieu de 43,45, pack 306,40 au lieu de
+# 292,45. `CH-REMISE-ARBRES` ne porte plus le poteau dans sa liste
+# remisable, la remise ne peut plus s'y poser.
 REFERENCE = {
     ("le-massif", "essentiel"): (308.00, 29.50, 278.50),
-    ("le-massif", "durable"): (335.90, 43.45, 292.45),
+    ("le-massif", "durable"): (335.90, 29.50, 306.40),
     ("arbre-a-chat-170-cm-multi-niveaux", "essentiel"): (258.00, 29.50, 228.50),
     ("arbre-a-chat-du-sol-au-plafond-5-niveaux", "essentiel"): (208.00, 29.50, 178.50),
     ("arbre-a-chat-multi-niveaux-double-niche", "essentiel"): (198.00, 29.50, 168.50),
