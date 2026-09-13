@@ -34,7 +34,7 @@ body { color: var(--ch-sombre); }
 /* Cartes guide : accueil (bloc Conseils), index du blog, bas d'article.
    Un markup (snippets/ch-carte-guide.liquid), deux dispositions. */
 .ch-root .ch-cs { background: #F5EFE6; padding: 88px 32px; }
-.ch-root .ch-cs-in { max-width: 1680px; margin: 0 auto; }
+.ch-root .ch-cs-in { max-width: 1280px; margin: 0 auto; }
 .ch-root .ch-cs-tete { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 36px; }
 .ch-root .ch-cs-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #A64B23; margin-bottom: 12px; }
 .ch-root .ch-cs-h2 { font-family: 'Young Serif', Georgia, serif; font-size: 36px; line-height: 1.1; font-weight: 400; color: #2B1F14; margin: 0 0 12px 0; text-wrap: balance; }
