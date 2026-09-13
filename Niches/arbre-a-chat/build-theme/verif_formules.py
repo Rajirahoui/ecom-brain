@@ -428,6 +428,67 @@ def _substitut_branche_sur_change():
     assert 'data-ch-substitut' in corps, "l'ecouteur ne cible pas les select[data-ch-substitut]"
 
 
+# --- Fusion du 2026-09-13 : le bloc « DANS LE CARTON » disparait des sections, --------
+# --- fusionne dans l'accordeon des paliers (ce meme snippet) --------------------------
+
+# Les huit cles que peut porter fiche.offerts (paliers.py) : le guide et le
+# jouet deja geres avant cette passe, plus les six pieces materielles que le
+# bloc carton rendait seul jusque-la (visserie, tenons, chevilles, boucle,
+# sangle, deux-planches).
+OFFERTS_CLES = ["guide", "jouet", "visserie", "tenons", "chevilles",
+                "boucle", "sangle", "deux-planches"]
+
+
+@check("le bloc « DANS LE CARTON » n'existe plus dans aucune section")
+def _carton_disparu_des_sections():
+    """Le proprietaire a trouve un trou general (la sangle du Massif absente
+    de tous les paliers) parce que deux blocs tenaient le meme discours sur
+    la meme fiche : le carton statique au-dessus de l'accordeon, et
+    l'accordeon lui-meme. Le recreer ailleurs recreerait la contradiction
+    que la revue finale du 13/09 avait deja trouvee une fois."""
+    for f in glob.glob(str(RACINE / "sections" / "ch-fiche*.liquid")):
+        t = Path(f).read_text(encoding="utf-8")
+        assert "DANS LE CARTON" not in t, f"{f} rend encore le bloc carton"
+
+
+@check("le snippet sait rendre les huit cles possibles de fiche.offerts")
+def _huit_cles_offerts_rendues():
+    manquantes = [c for c in OFFERTS_CLES if f"offerts contains '{c}'" not in S]
+    assert not manquantes, f"cle(s) sans rendu dans ch-formules.liquid : {manquantes}"
+
+
+@check("catalogue : chaque cle de fiche.offerts (hors jouet) survit sur le palier « seul »")
+def _offerts_seul_catalogue():
+    """Le palier « seul » n'est jamais un pack : 'jouet' est la seule cle qui
+    peut legitimement lui manquer (paliers.py, ruling du 13/09 : le jouet ne
+    depend jamais du produit seul, seulement d'une formule complete d'une
+    famille eligible). Toute autre cle de fiche.offerts (guide, ou une piece
+    materielle : visserie, tenons, chevilles, boucle, sangle, deux-planches)
+    doit survivre telle quelle sur ce palier, sinon calculer() a perdu une
+    piece en route."""
+    if "SHOPIFY_SHOP" not in os.environ or "SHOPIFY_ACCESS_TOKEN" not in os.environ:
+        print("  (ignore : SHOPIFY_SHOP/SHOPIFY_ACCESS_TOKEN absents de l'environnement)")
+        return
+    from verif_paliers import catalogue  # noqa: E402 (import tardif, depend de l'env)
+    from paliers import FICHES, EXCLUES, SANS_PACK, calculer  # noqa: E402
+    cat = catalogue()
+    toutes = list(FICHES) + list(EXCLUES) + list(SANS_PACK)
+    manques = []
+    for h in toutes:
+        if h not in cat:
+            manques.append(f"{h} absent du catalogue live")
+            continue
+        base = [k for k in cat[h].get("offerts", []) if k != "jouet"]
+        seul = next((p for p in calculer(h, cat) if p["cle"] == "seul"), None)
+        if seul is None:
+            manques.append(f"{h} : aucun palier 'seul' calcule")
+            continue
+        absentes = [k for k in base if k not in seul["offerts"]]
+        if absentes:
+            manques.append(f"{h} : {absentes} absente(s) du palier seul {seul['offerts']}")
+    assert not manques, "; ".join(manques)
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:

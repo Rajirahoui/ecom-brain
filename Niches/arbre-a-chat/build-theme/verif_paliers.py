@@ -59,17 +59,27 @@ def gql(q):
 
 
 def catalogue():
-    """handle -> {variante: (prix, cout)}. Le titre de variante fait la cle."""
+    """handle -> {variante: (prix, cout)}. Le titre de variante fait la cle.
+
+    Fusion du 2026-09-13 : "offerts" porte la valeur brute (liste de cles)
+    du metachamp fiche.offerts, source des offerts d'un palier dans
+    paliers.calculer() (guide + pieces materielles, jouet ajoute a part).
+    Absent ou vide -> [], jamais None (calculer() en fait une liste tout de
+    suite, pas de cas particulier a gerer plus loin).
+    """
     q = """{ products(first:60){ nodes{ handle status
              variants(first:5){ nodes{ title price
-               inventoryItem{ unitCost{ amount } } } } } } }"""
+               inventoryItem{ unitCost{ amount } } } }
+             metafield(namespace:"fiche", key:"offerts"){ value } } } }"""
     out = {}
     for p in gql(q)["data"]["products"]["nodes"]:
         vs = {}
         for v in p["variants"]["nodes"]:
             uc = v["inventoryItem"]["unitCost"]
             vs[v["title"]] = (float(v["price"]), float(uc["amount"]) if uc else None)
-        out[p["handle"]] = {"variants": vs, "status": p["status"]}
+        mf = p["metafield"]
+        offerts = json.loads(mf["value"]) if mf else []
+        out[p["handle"]] = {"variants": vs, "status": p["status"], "offerts": offerts}
     return out
 
 

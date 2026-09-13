@@ -193,7 +193,18 @@ EXCLUES = {
 # Sans pack par nature, spec decision 9.
 SANS_PACK = {"herbe-a-chat-sechee", "jouet-a-macher-a-lherbe-a-chat"}
 
-# guide partout, jouet sur arbres, muraux et griffoirs seulement.
+# Familles qui ajoutent le jouet au palier PACK (arbres, arbres muraux,
+# griffoirs) : decision du proprietaire, le jouet n'est jamais du a un
+# produit seul, seulement a une formule complete. Depuis la fusion du
+# 2026-09-13 (point 2 de la revue), ce n'est plus le tableau qui decide de
+# CE QUE porte le carton : c'est le metachamp fiche.offerts (guide + toute
+# piece materielle : visserie, tenons, chevilles, boucle, sangle,
+# deux-planches), lu par calculer() ci-dessous. OFFERTS_JOUET ne sert plus
+# qu'a UNE seule decision, conditionnelle au palier : ajouter 'jouet' en
+# plus de fiche.offerts quand le palier est un pack ET que la fiche est de
+# cette famille. Le jouet n'est jamais lui-meme une cle de fiche.offerts en
+# vigueur : s'il y trainait encore (ecrire_offerts_jouet.py, tache 8), il
+# est retire par calculer() avant toute autre chose (voir base_offerts).
 OFFERTS_JOUET = {GRIFFOIR, FEUILLE, SOURIS, HAMAC,
                  "le-massif", "arbre-a-chat-170-cm-multi-niveaux",
                  "arbre-a-chat-du-sol-au-plafond-5-niveaux",
@@ -270,6 +281,18 @@ def calculer(handle, cat):
     Un unitCost absent au catalogue (None) est une erreur de donnee, pas un
     zero : on leve plutot que de laisser une marge gonflee a l'infini (ou
     un palier vendu a perte) passer sans qu'aucun echec ne s'affiche.
+
+    Fusion du 2026-09-13 (bloc « DANS LE CARTON » retire des sections,
+    fusionne dans l'accordeon des paliers) : les offerts d'un palier sont
+    les cles de fiche.offerts de la fiche (lu au catalogue, cat[handle]
+    ["offerts"], guide et toute piece materielle : visserie, tenons,
+    chevilles, boucle, sangle, deux-planches), MOINS 'jouet' (retire
+    inconditionnellement, qu'il y traine ou non), PLUS 'jouet' si et
+    seulement si ce palier precis est un pack ET que la fiche appartient a
+    une famille eligible (OFFERTS_JOUET). Le jouet reste le seul offert dont
+    la presence depend du palier : tout le reste est dans le carton quoi
+    qu'il arrive et s'affiche identiquement sur tous les paliers, produit
+    seul compris.
     """
     if handle in EXCLUES or handle in SANS_PACK:
         modele = [FICHES.get(handle, [("seul", "Le produit seul", "", [])])[0]]
@@ -278,6 +301,7 @@ def calculer(handle, cat):
     prix_f, cout_f = _prix_cout(cat, handle, None)
     if cout_f is None:
         raise ValueError(f"unitCost manquant au catalogue : {handle}")
+    base_offerts = [k for k in cat[handle].get("offerts", []) if k != "jouet"]
     sortie = []
     for cle, nom, sous, comps in modele:
         lignes = [{"handle": handle, "variante": None, "prix": prix_f}]
@@ -301,14 +325,14 @@ def calculer(handle, cat):
             sortie.append({"cle": cle, "nom": nom, "sous_titre": sous,
                            "composants": lignes, "barre": None, "prix": somme,
                            "economie": 0.0, "marge": round(somme / cout, 4),
-                           "offerts": ["guide"]})
+                           "offerts": list(base_offerts)})
             continue
         eco = remise_du_panier(lignes)
         pack = round(somme - eco, 2)
         marge = round(pack / cout, 4)
         if marge < PLANCHER:
             continue                      # le palier ne s'affiche pas
-        offerts = ["guide"] + (["jouet"] if handle in OFFERTS_JOUET else [])
+        offerts = base_offerts + (["jouet"] if handle in OFFERTS_JOUET else [])
         sortie.append({"cle": cle, "nom": nom, "sous_titre": sous,
                        "composants": lignes, "barre": somme, "prix": pack,
                        "economie": eco, "marge": marge, "offerts": offerts})

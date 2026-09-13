@@ -21,13 +21,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from verif_paliers import gql  # noqa: E402
-from paliers import OFFERTS_JOUET  # noqa: E402
 
 RACINE = Path(__file__).parent
-
-# le-massif n'a pas de metachamp fiche.offerts : son carton est ecrit en
-# dur dans sections/ch-fiche.liquid (voir le check dedie plus bas).
-HANDLES_OFFERTS_METACHAMP = sorted(OFFERTS_JOUET - {"le-massif"})
 
 JOUET = "jouet-a-macher-a-lherbe-a-chat"
 
@@ -229,33 +224,49 @@ def _rien_d_autre_en_draft():
     assert not inattendu, f"en DRAFT sans etre dans la liste des bundles : {inattendu}"
 
 
-@check("toute fiche dont un palier annonce le jouet porte 'jouet' dans fiche.offerts")
-def _offerts_metachamp_aligne_sur_les_paliers():
-    """Point 4 (passe du 13/09) : le bloc « DANS LE CARTON » (fiche.offerts)
-    doit dire la meme chose que l'accordeon des paliers (OFFERTS_JOUET,
-    paliers.py) sur le meme produit. `le-massif` est hors de ce check : il
-    n'a pas de metachamp, verifie separement ci-dessous sur le Liquid.
+@check("fiche.offerts n'est plus jamais lu comme exigeant 'jouet' (fusion du 13/09)")
+def _offerts_ne_reclame_plus_jouet():
+    """Jusqu'a la fusion du 13/09, ce fichier exigeait l'INVERSE de ce qui
+    suit : que toute fiche eligible au jouet (OFFERTS_JOUET, paliers.py)
+    porte 'jouet' dans son metachamp fiche.offerts. Depuis la fusion du bloc
+    carton dans l'accordeon, paliers.calculer() retire 'jouet' de
+    fiche.offerts INCONDITIONNELLEMENT avant tout calcul (base_offerts) et
+    le rajoute lui-meme, palier par palier, selon OFFERTS_JOUET + le palier
+    (pack ou non) : que le metachamp porte 'jouet' ou pas ne change plus
+    rien au rendu. Ce check ne verifie donc plus une presence, mais que le
+    calcul reste correct meme quand fiche.offerts NE porte PAS 'jouet' (cas
+    de toutes les fiches accessoires : poteau, herbe, jouet lui-meme) :
+    aucune ne doit lever ni faire apparaitre 'jouet' hors d'un palier pack
+    d'une famille eligible.
     """
-    q = """{ products(first:100){ nodes{ handle
+    from verif_paliers import catalogue  # noqa: E402 (import tardif, evite un cycle au chargement)
+    from paliers import calculer, OFFERTS_JOUET  # noqa: E402
+    cat = catalogue()
+    for h in ("poteau-sisal-de-rechange", "herbe-a-chat-sechee", JOUET):
+        assert h not in OFFERTS_JOUET, f"{h} ne devrait pas etre dans OFFERTS_JOUET"
+        for p in calculer(h, cat):
+            assert "jouet" not in p["offerts"], (
+                f"{h} : palier {p['cle']} porte 'jouet' alors que la fiche "
+                f"n'est pas dans OFFERTS_JOUET")
+
+
+@check("le-massif porte desormais un metachamp fiche.offerts normal, plus de carton en dur")
+def _offerts_massif_normalise():
+    """Fusion du 13/09 (revue du proprietaire, sangle absente de tous les
+    paliers) : le-massif etait le seul produit sans metachamp fiche.offerts,
+    son carton ecrit en dur dans sections/ch-fiche.liquid. Ce hardcode a
+    disparu (ecrire_offerts_massif.py a pose le metachamp, paliers.calculer()
+    le lit comme toute autre fiche) : plus de check dedie sur le Liquid, un
+    metachamp normal suffit desormais.
+    """
+    q = """{ products(first:1, query:"handle:le-massif"){ nodes{
              metafield(namespace:"fiche", key:"offerts"){ value } } } }"""
-    par_handle = {n["handle"]: n for n in gql(q)["data"]["products"]["nodes"]}
-    manquants = []
-    for h in HANDLES_OFFERTS_METACHAMP:
-        n = par_handle.get(h)
-        assert n is not None, f"{h} introuvable au catalogue"
-        valeur = json.loads(n["metafield"]["value"]) if n["metafield"] else []
-        if "jouet" not in valeur:
-            manquants.append((h, valeur))
-    assert not manquants, "fiche.offerts sans 'jouet' : " + ", ".join(
-        f"{h} {v}" for h, v in manquants)
-
-
-@check("le-massif : le carton hardcode (ch-fiche.liquid) porte le jouet, desktop et mobile")
-def _offerts_massif_hardcode():
-    texte = (RACINE / "sections" / "ch-fiche.liquid").read_text(encoding="utf-8")
-    occurrences = texte.count("jouet_v and jouet_v.available")
-    assert occurrences >= 2, (
-        f"{occurrences} bloc(s) jouet trouve(s) dans ch-fiche.liquid, 2 attendus (desktop + mobile)")
+    nodes = gql(q)["data"]["products"]["nodes"]
+    assert nodes, "le-massif introuvable au catalogue"
+    mf = nodes[0]["metafield"]
+    valeur = json.loads(mf["value"]) if mf else None
+    assert valeur == ["sangle", "guide"], (
+        f"fiche.offerts sur le-massif = {valeur}, attendu ['sangle', 'guide']")
 
 
 def main():

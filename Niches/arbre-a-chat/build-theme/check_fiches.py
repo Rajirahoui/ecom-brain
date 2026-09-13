@@ -23,9 +23,15 @@ SHOP = "https://vzfbgt-k0.myshopify.com"
 
 # Ordre contractuel des blocs de buybox. Obligatoires en majuscules dans ORDRE,
 # optionnels dans PLACE avec leur voisin de gauche et de droite.
+#
+# Fusion du 2026-09-13 : le bloc « carton » (data-ch-bloc="carton") a disparu
+# de sections/ch-fiche-produit.liquid, fusionne dans l'accordeon des paliers
+# (data-ch-bloc="formules" le porte desormais, via ch_p.offerts). Retire de
+# PLACE en meme temps que sa derniere trace dans la source : le laisser ici
+# aurait fait echouer ce lint sur un bloc qui ne peut plus jamais exister.
 ORDRE = ["titre", "prix", "benefices", "garantie", "achat", "livraison",
          "rassurances", "accordeons"]
-PLACE = {"carton": ("benefices", "garantie"), "couleurs": ("garantie", "formules"),
+PLACE = {"couleurs": ("garantie", "formules"),
          "formules": ("garantie", "bump"), "bump": ("garantie", "achat")}
 
 GARANTIES = {
