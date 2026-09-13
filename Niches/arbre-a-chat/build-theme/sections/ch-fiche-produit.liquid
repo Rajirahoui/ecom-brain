@@ -216,7 +216,7 @@
       </div>
       {%- endif -%}
       <div data-ch-bloc="formules">
-        {%- render 'ch-formules', product: product, instance: 'desk' -%}
+        {%- render 'ch-formules', product: product, section: section, instance: 'desk' -%}
       </div>
       <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; display: flex; flex-direction: column; gap: 12px;">
         <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">
@@ -430,7 +430,7 @@
     </div>
     {%- endif -%}
     <div data-ch-bloc="formules">
-      {%- render 'ch-formules', product: product, instance: 'mob' -%}
+      {%- render 'ch-formules', product: product, section: section, instance: 'mob' -%}
     </div>
     <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; display: flex; flex-direction: column; gap: 12px;">
       <input type="hidden" name="id" class="ch-var-input" value="{{ variant.id }}">

@@ -181,7 +181,7 @@
         {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">Economie de {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
       </span>
     </span>
-    <span class="ch-formule-detail" {% unless ch_checked %}hidden{% endunless %} style="display: block; overflow: hidden; max-height: {% if ch_checked %}1600{% else %}0{% endif %}px; transition: max-height .24s ease;">
+    <span class="ch-formule-detail" {% unless ch_checked %}hidden{% endunless %} style="overflow: hidden; max-height: {% if ch_checked %}1600{% else %}0{% endif %}px; transition: max-height .24s ease;">
       <span style="display: flex; flex-direction: column; gap: 9px; padding-top: 13px;">
         {%- if ch_var_gate -%}
         {%- comment -%}
@@ -232,6 +232,17 @@
 </form>
 <style>
 .ch-formule-radio:focus-visible + .ch-dot { outline: 2px solid #B4532A; outline-offset: 2px; }
+{%- comment -%}
+  display:block ne se pose QUE quand hidden est absent. Un display:block pose
+  sans condition (meme via une classe) est une regle AUTEUR : elle bat
+  toujours [hidden] { display: none }, qui est une regle du NAVIGATEUR, quelle
+  que soit la specificite comparee. Pose ainsi, hidden ne masquait plus rien :
+  le contenu et son select de variante restaient dans l'arbre de rendu et
+  atteignables au clavier meme quand le palier n'etait pas coche. Le
+  :not([hidden]) est ce qui laisse la regle du navigateur gagner quand
+  l'attribut est present.
+{%- endcomment -%}
+.ch-formule-detail:not([hidden]) { display: block; }
 @media (prefers-reduced-motion: reduce) { .ch-formule-detail { transition: none; } }
 </style>
 <script>
@@ -268,7 +279,7 @@
   // deux branches desktop/mobile) recalcule le barre et le prix de CHAQUE palier, pas
   // seulement de celui qu'on regarde : l'economie ne bouge pas, elle porte sur le
   // complement (l'herbe a chat), jamais sur le produit principal.
-  function recalcVariante(idVariante, prixCents){
+  function recalcVariante(idVariante, prixCents, origine){
     document.querySelectorAll('.ch-variante-select').forEach(function(s){
       if (s.value !== idVariante) s.value = idVariante;
     });
@@ -309,7 +320,14 @@
     // ce produit principal doit etre la bonne variante, pas systematiquement la
     // premiere du catalogue.
     document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = idVariante; });
-    var coche = document.querySelector('input.ch-formule-radio:checked');
+    // Le radio coche de la MEME colonne que le select qui a change, jamais
+    // "le premier du document" : sans ca, un changement de lot sur mobile se
+    // resynchronisait sur le radio desktop (souvent reste sur "seul"), rouvrait
+    // la mauvaise carte et repeignait le bouton sur le mauvais prix, alors que
+    // c'est ce meme radio qui decide de ce qui part au panier (tache 5).
+    var scope = (origine && origine.closest('.ch-desk, .ch-mob')) || document;
+    var coche = scope.querySelector('input.ch-formule-radio:checked')
+             || document.querySelector('input.ch-formule-radio:checked');
     if (coche) maj(coche);
   }
 
@@ -345,7 +363,7 @@
     if (e.target.matches('input.ch-formule-radio')) maj(e.target);
     if (e.target.matches('select.ch-variante-select')) {
       var opt = e.target.selectedOptions[0];
-      if (opt) recalcVariante(e.target.value, parseInt(opt.getAttribute('data-prix-cents'), 10));
+      if (opt) recalcVariante(e.target.value, parseInt(opt.getAttribute('data-prix-cents'), 10), e.target);
     }
   });
 

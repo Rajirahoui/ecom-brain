@@ -51,6 +51,28 @@ def _defaut():
     assert S.count("checked") >= 1, "aucun palier coche"
 
 
+@check("les quatre appels au snippet passent section, sinon pre_selection vaut toujours nil")
+def _section_transmise():
+    """Bug reel du 2026-09-13 (revue de Raji) : {% render %} isole son contexte,
+    contrairement a {% include %} : il ne recoit que ce qu'on lui donne. Sans
+    section: section explicite, section.settings.pre_selection vaut nil dans le
+    snippet, ch_pre retombe sur son default 'seul' : le rendu est correct
+    aujourd'hui par coincidence (le defaut voulu EST 'seul'), mais le jour ou
+    Raji bascule le reglage sur 'reco' apres validation Merchant Center, rien ne
+    changerait, sans aucun message. `'pre_selection' in S` ne pouvait pas
+    attraper ca : une chaine presente dans le fichier ne prouve pas qu'elle est
+    alimentee. Ce check lit les appels reels dans les deux gabarits."""
+    manquants = []
+    for nom in ("ch-fiche-produit.liquid", "ch-fiche.liquid"):
+        t = (RACINE / "sections" / nom).read_text(encoding="utf-8")
+        appels = re.findall(r"render\s+'ch-formules'[^%]*", t)
+        assert len(appels) == 2, f"{nom} : {len(appels)} appel(s) au snippet trouve(s), 2 attendus"
+        for appel in appels:
+            if "section: section" not in appel and 'section: "section"' not in appel:
+                manquants.append(f"{nom} : {appel.strip()}")
+    assert not manquants, "appel(s) sans section: section : " + " | ".join(manquants)
+
+
 @check("un seul ruban recommande")
 def _ruban():
     assert S.count('data-ch-reco') == 1, f"{S.count('data-ch-reco')} rubans"
@@ -80,6 +102,23 @@ def _pas_de_display():
     assert '.style.display' not in S, "le script pose style.display quelque part"
     assert 'det.hidden = false' in S, "l'ouverture ne passe pas par el.hidden = false"
     assert 'det.hidden = true' in S, "la fermeture ne repose jamais sur el.hidden = true"
+
+
+@check("le style RENDU de .ch-formule-detail ne porte pas de display en dur (sinon hidden ne masque plus rien)")
+def _rendu_pas_de_display_en_dur():
+    """Trouve par Raji le 2026-09-13 : une regle AUTEUR (meme une classe) qui
+    pose display sans condition bat TOUJOURS [hidden] { display: none }, qui
+    est une regle du NAVIGATEUR, quelle que soit la specificite comparee.
+    Consequence reelle : sur les fiches poteau, le select de la carte non
+    coloree restait dans l'arbre de rendu et atteignable au clavier. Il ne
+    suffit pas de verifier le JS (il ne touchait deja pas a style.display) :
+    c'est l'attribut style RENDU par Liquid qu'il fallait lire."""
+    m = re.search(r'<span class="ch-formule-detail"[^>]*style="([^"]*)"', S)
+    assert m, "balise .ch-formule-detail introuvable"
+    assert "display" not in m.group(1), \
+        f"style rendu porte encore un display en dur : {m.group(1)}"
+    assert ".ch-formule-detail:not([hidden])" in S, \
+        "aucune regle CSS conditionnelle : le display doit ceder le pas a [hidden]"
 
 
 @check("le jouet ne s'affiche que si la cle jouet est dans les offerts du palier")
@@ -133,6 +172,26 @@ def _variante_gate_structure():
     assert j != -1 and j > i, "reperage de la fenetre du garde-fou impossible"
     assert 'class="ch-variante-select"' in S[i:j], \
         "le select de variante n'est pas a l'interieur du garde-fou ch_var_gate"
+
+
+@check("recalcVariante() cherche le radio coche dans la colonne du select qui a change, pas dans tout le document")
+def _recalc_cantonne_a_la_colonne():
+    """Bug bloquant depuis la tache 5 (Raji, 2026-09-13) : sans perimetre, on lit
+    toujours le premier radio coche dans l'ordre du document, donc celui de la
+    branche desktop. Sur mobile, choisir 'essentiel' puis changer le lot
+    resynchronisait sur le radio desktop reste sur 'seul' : la carte se
+    refermait cote mobile et le bouton se repeignait au mauvais prix, alors que
+    c'est ce meme radio qui decide de ce qui part au panier."""
+    i = S.find("function recalcVariante(")
+    j = S.find("function maj(radio)")
+    assert i != -1 and j != -1 and j > i, "recalcVariante() ou maj() introuvable"
+    corps = S[i:j]
+    assert "origine" in corps, "recalcVariante() ne recoit pas l'element declencheur"
+    assert re.search(r"origine[^;]*closest\(['\"]\.ch-desk, \.ch-mob['\"]\)", corps), \
+        "recalcVariante() ne cantonne pas la recherche du radio coche a la colonne de l'element declencheur"
+    m = S.find("recalcVariante(e.target.value", i)
+    assert m != -1 and "e.target)" in S[m:m + 200], \
+        "l'appel a recalcVariante() ne transmet pas e.target (l'element qui a change)"
 
 
 @check("le selecteur recalcule le barre/prix du palier et l'identifiant du formulaire, jamais l'economie")
