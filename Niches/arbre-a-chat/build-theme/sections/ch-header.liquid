@@ -720,11 +720,33 @@ html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: v
   function articlesDe(f){
     var input = f.querySelector('input[name=id]');
     if (!input) return null;
-    var items = [{ id: parseInt(input.value, 10), quantity: 1 }];
+    var items = [];
+    // Le palier choisi (snippets/ch-formules.liquid), s'il y en a un : ses lignes
+    // remplacent le produit seul. Meme colonne (desktop ou mobile) que le formulaire,
+    // sinon n'importe quel palier coche sur la page (barre collee, qui n'a pas sa
+    // propre colonne).
+    var scope = f.closest('.ch-desk, .ch-mob') || document;
+    var radio = scope.querySelector('input[name="ch-formule"]:checked')
+             || document.querySelector('input[name="ch-formule"]:checked');
+    var lignes = radio && radio.getAttribute('data-ch-lignes');
+    if (lignes) {
+      try {
+        JSON.parse(lignes).forEach(function(l){
+          // l.id : identifiant de variante Shopify pose par le snippet (produit principal
+          // sur sa variante REELLEMENT choisie, complements resolus par titre), tenu a
+          // jour par recalcVariante() quand le client change de lot. Jamais l.prix : ce
+          // n'est qu'un affichage, /cart/add.js n'en a pas besoin et le prix reel vient
+          // de la remise Shopify appliquee au panier.
+          if (l.id) items.push({ id: parseInt(l.id, 10), quantity: 1 });
+        });
+      } catch (e) { items = []; }   // data-ch-lignes corrompu : on retombe sur le repli
+    }
+    // Repli : le produit seul, comme avant la tache 5. Jamais de panier vide.
+    if (!items.length) items = [{ id: parseInt(input.value, 10), quantity: 1 }];
     // Le bump : la case de la meme colonne (desktop ou mobile), sinon n'importe quelle
     // case cochee de la page, la barre collee n'ayant pas de case a elle.
-    var scope = f.closest('.ch-desk, .ch-mob');
-    var bump = (scope && scope.querySelector('.ch-bump:checked')) || document.querySelector('.ch-bump:checked');
+    var bump = (scope.querySelector && scope.querySelector('.ch-bump:checked'))
+            || document.querySelector('.ch-bump:checked');
     var vb = bump && parseInt(bump.getAttribute('data-variant'), 10);
     if (vb) items.push({ id: vb, quantity: 1 });
     return items;

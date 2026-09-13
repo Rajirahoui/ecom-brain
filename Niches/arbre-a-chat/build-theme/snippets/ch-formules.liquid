@@ -129,6 +129,34 @@
       assign ch_prix_calc_cents = ch_var_prix_cents
     endif
   -%}
+  {%- comment -%}
+    Tache 5 (panier multi-lignes) : data-ch-lignes portait handle/variante/prix
+    mais aucun identifiant de variante Shopify, rien que le bouton d'achat
+    puisse envoyer a /cart/add.js. Chaque ligne recoit ici son propre id.
+    Le premier composant est toujours le produit principal (paliers.py) : son
+    id suit la variante REELLEMENT choisie sur la page
+    (product.selected_or_first_available_variant), la meme base que
+    ch_var_prix_cents plus haut, jamais une variante par defaut. Les
+    complements resolvent leur propre variante par titre (ch_c.variante, ex
+    "Lot de 2" pour le poteau du palier Durable du Massif) et retombent sur
+    la premiere variante disponible du produit quand aucun titre n'est
+    demande (les accessoires n'ont qu'une seule variante).
+  {%- endcomment -%}
+  {%- capture ch_lignes_json -%}
+    [{%- for ch_c in ch_p.composants -%}
+      {%- if forloop.first -%}
+        {%- assign ch_c_id = product.selected_or_first_available_variant.id -%}
+      {%- else -%}
+        {%- assign ch_c_prod = all_products[ch_c.handle] -%}
+        {%- assign ch_c_id = ch_c_prod.selected_or_first_available_variant.id -%}
+        {%- if ch_c.variante != blank -%}
+          {%- assign ch_c_match = ch_c_prod.variants | where: 'title', ch_c.variante | first -%}
+          {%- if ch_c_match -%}{%- assign ch_c_id = ch_c_match.id -%}{%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+      {"handle":{{ ch_c.handle | json }},"variante":{{ ch_c.variante | json }},"prix":{{ ch_c.prix | json }},"id":{{ ch_c_id | json }}}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}]
+  {%- endcapture -%}
   <label class="ch-formule" data-ch-cle="{{ ch_p.cle }}" data-ch-reste-cents="{{ ch_reste_cents }}" data-ch-economie-cents="{{ ch_economie_cents }}" style="position: relative; display: block; border: {% if ch_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if ch_reco %}18px 16px 14px 16px{% else %}13px 16px{% endif %}; cursor: pointer; box-shadow: {% if ch_reco %}0 4px 18px rgba(180,83,42,0.14){% else %}none{% endif %};">
     {%- if ch_reco -%}<span data-ch-reco style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</span>{%- endif -%}
     <span style="display: flex; align-items: center; gap: 12px;">
@@ -140,7 +168,7 @@
         {% if ch_checked %}checked{% endif %}
         data-ch-prix="{{ ch_prix_calc_cents | money_without_currency }} €"
         {% if ch_barre_calc_cents %}data-ch-barre="{{ ch_barre_calc_cents | money_without_currency }} €"{% endif %}
-        data-ch-lignes='{{ ch_p.composants | json }}'
+        data-ch-lignes='{{ ch_lignes_json | strip }}'
         style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;">
       <span class="ch-dot" aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; border: {% if ch_checked %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></span>
       <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
@@ -263,13 +291,15 @@
       if (barreEl && barreTxt) barreEl.textContent = barreTxt;
       radio.setAttribute('data-ch-prix', prixTxt);
       if (barreTxt) radio.setAttribute('data-ch-barre', barreTxt);
-      // data-ch-lignes sert a la tache 5 (panier multi-lignes) : on y garde le prix
-      // du produit principal a jour, sans quoi elle partirait d'un prix perime des
-      // que le client change de lot.
+      // data-ch-lignes alimente le panier multi-lignes (ch-header.liquid,
+      // articlesDe()) : on y garde le prix ET l'id de variante du produit
+      // principal a jour, sans quoi le panier partirait sur un prix ou une
+      // variante perimes des que le client change de lot.
       try {
         var lignes = JSON.parse(radio.getAttribute('data-ch-lignes'));
         if (lignes && lignes[0]) {
           lignes[0].prix = prixCents / 100;
+          lignes[0].id = parseInt(idVariante, 10);
           radio.setAttribute('data-ch-lignes', JSON.stringify(lignes));
         }
       } catch (e) { /* JSON deja invalide : on ne l'aggrave pas */ }

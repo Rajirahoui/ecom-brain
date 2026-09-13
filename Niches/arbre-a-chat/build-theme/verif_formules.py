@@ -16,6 +16,7 @@ from pathlib import Path
 RACINE = Path(__file__).parent
 SRC = RACINE / "snippets" / "ch-formules.liquid"
 S = SRC.read_text(encoding="utf-8")
+HDR = (RACINE / "sections" / "ch-header.liquid").read_text(encoding="utf-8")
 
 # Regression du 2026-09-13 (signalee par Raji) : ce sont les seules fiches, sur les
 # vingt, qui portent plus d'une variante Shopify reelle (a l'unite / lot de 2 / lot
@@ -213,6 +214,76 @@ def _schema_reglage():
         m = re.search(r"\{% schema %\}(.*?)\{% endschema %\}", t, re.S)
         assert m, f"{nom} : schema introuvable"
         assert '"pre_selection"' in m.group(1), f"{nom} : reglage pre_selection absent du schema"
+
+
+# --- Tache 5 : le palier choisi part au panier en lignes reelles -------------------------
+
+@check("data-ch-lignes porte l'identifiant de variante de chaque ligne, pas seulement handle/prix")
+def _lignes_portent_id():
+    assert '"id":{{ ch_c_id | json }}' in S, "le champ id n'est pas ecrit dans data-ch-lignes"
+    assert "data-ch-lignes='{{ ch_lignes_json" in S, \
+        "le radio ne pose plus data-ch-lignes depuis le JSON recompose avec les id"
+
+
+@check("le premier composant (produit principal) prend la variante REELLEMENT choisie sur la page")
+def _premier_composant_variante_reelle():
+    i = S.find("capture ch_lignes_json")
+    assert i != -1, "le capture ch_lignes_json a disparu"
+    fenetre = S[i:i + 900]
+    assert "forloop.first" in fenetre, "aucune distinction du premier composant"
+    assert "product.selected_or_first_available_variant.id" in fenetre, \
+        "le premier composant ne prend pas la variante reellement selectionnee"
+
+
+@check("un complement a variante nommee (ex Lot de 2) resout SA variante, pas la premiere venue")
+def _complement_variante_nommee():
+    i = S.find("capture ch_lignes_json")
+    fenetre = S[i:i + 900]
+    assert "where: 'title', ch_c.variante" in fenetre, \
+        "aucune resolution par titre de variante pour les complements"
+
+
+@check("le changement de variante (select) tient a jour l'id de la ligne, pas seulement son prix")
+def _recalc_tient_id_a_jour():
+    assert "lignes[0].id" in S, "recalcVariante ne remet pas a jour l'id de la ligne apres un changement de variante"
+    assert "lignes[0].prix" in S, "recalcVariante ne remet plus a jour le prix (regression)"
+
+
+@check("ch-header.liquid : un seul ecouteur de submit dans tout le theme")
+def _un_seul_ecouteur_submit():
+    """Le piege central de la tache 5 : ch-header.liquid porte l'UNIQUE ecouteur de
+    submit du site. En ajouter un second (ou un ecouteur click sur un bouton d'achat)
+    ferait partir chaque produit deux fois, en silence (regression deja vecue)."""
+    total = 0
+    fichiers = (glob.glob(str(RACINE / "sections" / "*.liquid"))
+                + glob.glob(str(RACINE / "snippets" / "*.liquid")))
+    for f in fichiers:
+        t = Path(f).read_text(encoding="utf-8")
+        total += len(re.findall(r"addEventListener\(\s*['\"]submit['\"]", t))
+    assert total == 1, f"{total} ecouteur(s) de submit trouves dans sections/+snippets/, 1 attendu"
+
+
+@check("ch-header.liquid : articlesDe() lit le palier coche via data-ch-lignes")
+def _articlesde_lit_le_palier():
+    i = HDR.find("function articlesDe(f)")
+    j = HDR.find("function compteBadge(")
+    assert i != -1 and j != -1 and j > i, "articlesDe() ou son voisin de reperage introuvable"
+    corps = HDR[i:j]
+    assert 'ch-formule' in corps, "articlesDe() ne cherche pas le radio ch-formule coche"
+    assert "data-ch-lignes" in corps, "articlesDe() ne lit pas data-ch-lignes"
+    assert "closest('.ch-desk, .ch-mob')" in corps or 'closest(".ch-desk, .ch-mob")' in corps, \
+        "articlesDe() ne se cantonne pas a la colonne (desktop/mobile) du formulaire"
+
+
+@check("ch-header.liquid : articlesDe() replie sur le produit seul, jamais un panier vide")
+def _articlesde_repli_jamais_vide():
+    i = HDR.find("function articlesDe(f)")
+    j = HDR.find("function compteBadge(")
+    corps = HDR[i:j]
+    assert "return null" in corps, "le repli initial (aucun champ id) a disparu"
+    assert "items.length" in corps, "aucun repli visible si data-ch-lignes ne rend aucune ligne exploitable"
+    assert "parseInt(input.value, 10)" in corps, \
+        "le repli ne recree plus la ligne produit seul depuis input[name=id]"
 
 
 def main():
