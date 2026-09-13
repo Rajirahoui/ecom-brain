@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Pousse des sections vers le theme live, en refusant d'ecraser une modification tierce.
+"""Pousse des sections vers un theme, en refusant d'ecraser une modification tierce.
+
+Cible le theme live par defaut. Pour viser un autre theme (un apercu, par exemple),
+passer --theme <id numerique ou gid complet> ou poser la variable d'environnement
+SHOPIFY_THEME_ID. Un theme different a son propre instantane .live/<id>/, pour
+qu'un push sur l'apercu ne fasse jamais croire au live qu'il porte deja le patch,
+et inversement.
 
 Usage : python3 pousser_sections.py sections/ch-header.liquid [autres...]
+        python3 pousser_sections.py --theme 199961215359 sections/ch-header.liquid
 """
 import json
 import os
@@ -10,9 +17,32 @@ import sys
 import urllib.request
 from pathlib import Path
 
-THEME = "gid://shopify/OnlineStoreTheme/199887847807"
+THEME_LIVE = "199887847807"
 RACINE = Path(__file__).parent
 LIMITE_FICHIERS = 20  # plafond de la requete LIRE (parametre first)
+
+
+def theme_gid(brut):
+    """Accepte un id numerique nu ou un gid deja complet."""
+    return brut if brut.startswith("gid://") else f"gid://shopify/OnlineStoreTheme/{brut}"
+
+
+def extraire_theme(argv):
+    """Rend (theme_gid, chemins) en retirant --theme/--theme=<id> de argv.
+
+    Priorite : --theme explicite > SHOPIFY_THEME_ID > theme live (comportement
+    inchange par defaut, aucun appelant existant n'a besoin de changer)."""
+    brut = os.environ.get("SHOPIFY_THEME_ID", THEME_LIVE)
+    reste = []
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == "--theme" and i + 1 < len(argv):
+            brut = argv[i + 1]; i += 2; continue
+        if a.startswith("--theme="):
+            brut = a.split("=", 1)[1]; i += 1; continue
+        reste.append(a); i += 1
+    return theme_gid(brut), reste
 
 
 def gql(q, v=None):
@@ -31,39 +61,45 @@ POUSSER = '''mutation($id:ID!,$files:[OnlineStoreThemeFilesUpsertFileInput!]!){
     upsertedThemeFiles{ filename } userErrors{ filename code message } } }'''
 
 
-def main(chemins):
+def main(argv):
+    theme, chemins = extraire_theme(argv)
     if not chemins:
-        print("Usage : python3 pousser_sections.py <chemin> [<chemin>...]")
+        print("Usage : python3 pousser_sections.py [--theme <id>] <chemin> [<chemin>...]")
         return 1
     if len(chemins) > LIMITE_FICHIERS:
         print(f"ARRET : {len(chemins)} fichiers demandes, la requete de lecture "
               f"est plafonnee a {LIMITE_FICHIERS}. Scinder l'appel.")
         return 1
 
-    reponse = gql(LIRE, {"id": THEME, "f": chemins})
+    reponse = gql(LIRE, {"id": theme, "f": chemins})
     live = {x["filename"]: x["body"]["content"]
             for x in reponse["data"]["theme"]["files"]["nodes"]}
 
     absents = [ch for ch in chemins if ch not in live]
     if absents:
-        print("ARRET : fichier absent du theme live, rien n'est cree ni pousse :", absents)
+        print("ARRET : fichier absent du theme cible, rien n'est cree ni pousse :", absents)
         return 1
 
-    instantane = RACINE / ".live"
-    instantane.mkdir(exist_ok=True)
+    # Un instantane par theme : le meme fichier vit potentiellement sur plusieurs
+    # themes a la fois (live + un ou plusieurs apercus) avec un contenu different.
+    # Un instantane partage aurait fait croire au live qu'il portait deja un patch
+    # pousse seulement sur l'apercu, ou l'inverse.
+    id_theme = theme.rsplit("/", 1)[-1]
+    instantane = RACINE / ".live" / id_theme
+    instantane.mkdir(parents=True, exist_ok=True)
     bloque = []
     for ch in chemins:
         garde = instantane / ch.replace("/", "__")
         if garde.exists() and garde.read_text(encoding="utf-8") != live[ch]:
             bloque.append(ch)
     if bloque:
-        print("ARRET : le live a change depuis la derniere lecture :", bloque)
-        print("Relire le live, refaire le patch dessus, puis repousser.")
+        print("ARRET : le theme cible a change depuis la derniere lecture :", bloque)
+        print("Relire le theme cible, refaire le patch dessus, puis repousser.")
         return 1
 
     files = [{"filename": ch, "body": {"type": "TEXT",
               "value": (RACINE / ch).read_text(encoding="utf-8")}} for ch in chemins]
-    r = gql(POUSSER, {"id": THEME, "files": files})["data"]["themeFilesUpsert"]
+    r = gql(POUSSER, {"id": theme, "files": files})["data"]["themeFilesUpsert"]
     if r["userErrors"]:
         print("ERREURS :", r["userErrors"])
         return 1
@@ -76,7 +112,7 @@ def main(chemins):
     if non_confirmes:
         print("ATTENTION : accepte sans erreur mais non confirme, instantane inchange pour :", non_confirmes)
         return 1
-    print("pousses :", [ch for ch in chemins if ch in confirmes])
+    print(f"pousses sur {theme} :", [ch for ch in chemins if ch in confirmes])
     return 0
 
 
