@@ -203,30 +203,40 @@ def remise_du_panier(lignes):
 
 
 def calculer(handle, cat):
-    """Rend la liste des paliers chiffres d'une fiche, plancher applique."""
+    """Rend la liste des paliers chiffres d'une fiche, plancher applique.
+
+    Un unitCost absent au catalogue (None) est une erreur de donnee, pas un
+    zero : on leve plutot que de laisser une marge gonflee a l'infini (ou
+    un palier vendu a perte) passer sans qu'aucun echec ne s'affiche.
+    """
     if handle in EXCLUES or handle in SANS_PACK:
         modele = [FICHES.get(handle, [("seul", "Le produit seul", "", [])])[0]]
     else:
         modele = FICHES[handle]
     prix_f, cout_f = _prix_cout(cat, handle, None)
+    if cout_f is None:
+        raise ValueError(f"unitCost manquant au catalogue : {handle}")
     sortie = []
     for cle, nom, sous, comps in modele:
         lignes = [{"handle": handle, "variante": None, "prix": prix_f}]
-        cout = cout_f or 0.0
+        cout = cout_f
         for h, var in comps:
             p, c = _prix_cout(cat, h, var)
+            if c is None:
+                variante = f" ({var})" if var else ""
+                raise ValueError(f"unitCost manquant au catalogue : {h}{variante}")
             lignes.append({"handle": h, "variante": var, "prix": p})
-            cout += c or 0.0
+            cout += c
         somme = round(sum(l["prix"] for l in lignes), 2)
         if cle == "seul":
             sortie.append({"cle": cle, "nom": nom, "sous_titre": sous,
                            "composants": lignes, "barre": None, "prix": somme,
-                           "economie": 0.0, "marge": round(somme / cout, 4) if cout else 0,
+                           "economie": 0.0, "marge": round(somme / cout, 4),
                            "offerts": ["guide"]})
             continue
         eco = remise_du_panier(lignes)
         pack = round(somme - eco, 2)
-        marge = round(pack / cout, 4) if cout else 0
+        marge = round(pack / cout, 4)
         if marge < PLANCHER:
             continue                      # le palier ne s'affiche pas
         offerts = ["guide"] + (["jouet"] if handle in OFFERTS_JOUET else [])
