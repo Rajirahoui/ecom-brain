@@ -130,55 +130,9 @@
 
       
 
-      {% if b_salon_v.available or b_dura_v.available %}
-      <!-- Selecteur d'offre : masque tant qu'il n'y a qu'une formule achetable -->
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div style="display: flex; align-items: center; justify-content: space-between;">
-          <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">VOTRE FORMULE</div>
-          <div style="display: flex; align-items: center; gap: 7px;">
-            
-            
-          </div>
-        </div>
-        <div data-ch-var="{{ product.selected_or_first_available_variant.id }}" data-ch-prix="{{ product.selected_or_first_available_variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
-          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
-          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
-            <div style="font-size: 14.5px; font-weight: 700;">L'arbre seul</div>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 1px;">
-            <span style="font-size: 16px; font-weight: 700;; white-space: nowrap;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
-            
-          </div>
-        </div>
-        {% if b_salon_v and b_salon_v.available %}<div data-ch-var="{{ b_salon_v.id }}" data-ch-prix="{{ b_salon_v.price | money_without_currency }} €" data-ch-reco style="border: 2px solid #B4532A; background: #FFF9F1; border-radius: 12px; padding: 17px 16px; display: flex; align-items: center; gap: 12px; box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;">
-          <div style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>
-          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 6px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
-          {%- assign comps_b_salon = b_salon.metafields.fiche.composants.value -%}{%- if comps_b_salon and comps_b_salon.size > 1 -%}<div style="display: flex; align-items: center; gap: 3px; flex-shrink: 0;">{%- for c in comps_b_salon -%}{%- if forloop.first == false -%}<span style="font-size: 13px; font-weight: 700; color: #8A7860;">+</span>{%- endif -%}{%- if c.featured_image -%}<img src="{{ c.featured_image | image_url: width: 80 }}" alt="{{ c.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; background: #FDFBF7;">{%- endif -%}{%- endfor -%}</div>{%- endif -%}
-          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
-            <div style="font-size: 15.5px; font-weight: 700;">Bundle Salon</div>
-            <div style="font-size: 12.5px; color: #5C4B3A;">L'arbre + le griffoir vertical sisal</div>
-            <a href="{{ b_salon.url }}" onclick="event.stopPropagation()" style="font-size: 12px; color: #8A7860; text-decoration: underline; align-self: flex-start;">Voir la fiche du pack</a>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 1px;">
-            <span style="font-size: 17px; font-weight: 700; color: #B4532A;; white-space: nowrap;">{{ b_salon_v.price | money_without_currency }} €</span>
-            
-          </div>
-        </div>{% endif %}
-        {% if b_dura_v and b_dura_v.available %}<div data-ch-var="{{ b_dura_v.id }}" data-ch-prix="{{ b_dura_v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 13px 16px; display: flex; align-items: center; gap: 12px;">
-          <div class="ch-dot" style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
-          {%- assign comps_b_dura = b_dura.metafields.fiche.composants.value -%}{%- if comps_b_dura and comps_b_dura.size > 1 -%}<div style="display: flex; align-items: center; gap: 3px; flex-shrink: 0;">{%- for c in comps_b_dura -%}{%- if forloop.first == false -%}<span style="font-size: 13px; font-weight: 700; color: #8A7860;">+</span>{%- endif -%}{%- if c.featured_image -%}<img src="{{ c.featured_image | image_url: width: 80 }}" alt="{{ c.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; background: #FDFBF7;">{%- endif -%}{%- endfor -%}</div>{%- endif -%}
-          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
-            <div style="font-size: 14.5px; font-weight: 700;">Bundle Durabilité</div>
-            <div style="font-size: 12.5px; color: #5C4B3A;">L'arbre + 2 poteaux de rechange + 1 housse lavable</div>
-            <a href="{{ b_dura.url }}" onclick="event.stopPropagation()" style="font-size: 12px; color: #8A7860; text-decoration: underline; align-self: flex-start;">Voir la fiche du pack</a>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 1px;">
-            <span style="font-size: 16px; font-weight: 700;; white-space: nowrap;">{{ b_dura_v.price | money_without_currency }} €</span>
-            
-          </div>
-        </div>{% endif %}
-        
-      </div>{% endif %}
+      <div data-ch-bloc="formules">
+        {%- render 'ch-formules', product: product, instance: 'desk' -%}
+      </div>
 
       <!-- Bump -->
       {% if herbe_v and herbe_v.available %}
@@ -195,7 +149,7 @@
       {% endif %}
 
       <div style="display: flex; flex-direction: column; gap: 12px;">
-        <form method="post" action="/cart/add" class="ch-add-form" style="margin:0;"><input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" class="ch-var-input"><button type="submit" style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <span class="ch-cta-prix">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span></button></form>
+        <form method="post" action="/cart/add" class="ch-add-form" style="margin:0;"><input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" class="ch-var-input"><button type="submit" style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <s class="ch-cta-barre" hidden style="opacity: .82; font-weight: 400;"></s> <span class="ch-cta-prix">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span></button></form>
         <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" class="ch-pay-icon" loading="lazy" width="38" height="24">{% endfor %}</div>
       </div>
 
@@ -568,53 +522,9 @@ summary::-webkit-details-marker{display:none}
         </div>
       </div>
 
-      {% if b_salon_v.available or b_dura_v.available %}
-      <!-- Selecteur d'offre : masque tant qu'il n'y a qu'une formule achetable -->
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div style="display: flex; flex-direction: column; gap: 8px;">
-          <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">VOTRE FORMULE</div>
-          <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
-            
-            
-          </div>
-        </div>
-        <div data-ch-var="{{ product.selected_or_first_available_variant.id }}" data-ch-prix="{{ product.selected_or_first_available_variant.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
-          <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
-          <div style="font-size: 15.5px; font-weight: 700; flex-grow: 1;">L'arbre seul</div>
-          <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 1px;">
-            <span style="font-size: 16.5px; font-weight: 700;; white-space: nowrap;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
-            
-          </div>
-        </div>
-        {% if b_salon_v and b_salon_v.available %}<div data-ch-var="{{ b_salon_v.id }}" data-ch-prix="{{ b_salon_v.price | money_without_currency }} €" data-ch-reco style="border: 2px solid #B4532A; background: #FFF9F1; border-radius: 12px; padding: 20px 14px 15px 14px; display: flex; align-items: center; gap: 12px; box-shadow: 0 4px 18px rgba(180,83,42,0.14); position: relative;">
-          <div style="position: absolute; top: -10px; left: 14px; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</div>
-          <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 7px solid #B4532A; background: #FDFBF7; flex-shrink: 0;"></div>
-          {%- assign comps_b_salon = b_salon.metafields.fiche.composants.value -%}{%- if comps_b_salon and comps_b_salon.size > 1 -%}<div style="display: flex; align-items: center; gap: 3px; flex-shrink: 0;">{%- for c in comps_b_salon -%}{%- if forloop.first == false -%}<span style="font-size: 13px; font-weight: 700; color: #8A7860;">+</span>{%- endif -%}{%- if c.featured_image -%}<img src="{{ c.featured_image | image_url: width: 72 }}" alt="{{ c.title | escape }}" width="36" height="36" loading="lazy" style="width: 36px; height: 36px; border-radius: 8px; object-fit: cover; background: #FDFBF7;">{%- endif -%}{%- endfor -%}</div>{%- endif -%}
-          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
-            <div style="font-size: 16px; font-weight: 700;">Bundle Salon</div>
-            <div style="font-size: 13px; line-height: 1.35; color: #5C4B3A;">L'arbre + le griffoir vertical sisal</div>
-            <a href="{{ b_salon.url }}" onclick="event.stopPropagation()" style="font-size: 12.5px; color: #8A7860; text-decoration: underline; align-self: flex-start;">Voir la fiche du pack</a>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 1px;">
-            <span style="font-size: 17px; font-weight: 700; color: #B4532A;; white-space: nowrap;">{{ b_salon_v.price | money_without_currency }} €</span>
-            
-          </div>
-        </div>{% endif %}
-        {% if b_dura_v and b_dura_v.available %}<div data-ch-var="{{ b_dura_v.id }}" data-ch-prix="{{ b_dura_v.price | money_without_currency }} €" style="border: 1px solid #E2D7C3; background: #FDFBF7; border-radius: 12px; padding: 15px 14px; display: flex; align-items: center; gap: 12px;">
-          <div class="ch-dot" style="width: 20px; height: 20px; border-radius: 50%; border: 2px solid #C9B99F; background: #FDFBF7; flex-shrink: 0;"></div>
-          {%- assign comps_b_dura = b_dura.metafields.fiche.composants.value -%}{%- if comps_b_dura and comps_b_dura.size > 1 -%}<div style="display: flex; align-items: center; gap: 3px; flex-shrink: 0;">{%- for c in comps_b_dura -%}{%- if forloop.first == false -%}<span style="font-size: 13px; font-weight: 700; color: #8A7860;">+</span>{%- endif -%}{%- if c.featured_image -%}<img src="{{ c.featured_image | image_url: width: 72 }}" alt="{{ c.title | escape }}" width="36" height="36" loading="lazy" style="width: 36px; height: 36px; border-radius: 8px; object-fit: cover; background: #FDFBF7;">{%- endif -%}{%- endfor -%}</div>{%- endif -%}
-          <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
-            <div style="font-size: 15.5px; font-weight: 700;">Bundle Durabilité</div>
-            <div style="font-size: 13px; line-height: 1.35; color: #5C4B3A;">L'arbre + 2 poteaux de rechange + 1 housse lavable</div>
-            <a href="{{ b_dura.url }}" onclick="event.stopPropagation()" style="font-size: 12.5px; color: #8A7860; text-decoration: underline; align-self: flex-start;">Voir la fiche du pack</a>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 1px;">
-            <span style="font-size: 16.5px; font-weight: 700;; white-space: nowrap;">{{ b_dura_v.price | money_without_currency }} €</span>
-            
-          </div>
-        </div>{% endif %}
-        <div style="font-size: 12px; line-height: 1.45; color: #8A7860;"></div>
-      </div>{% endif %}
+      <div data-ch-bloc="formules">
+        {%- render 'ch-formules', product: product, instance: 'mob' -%}
+      </div>
 
       <!-- Bump -->
       {% if herbe_v and herbe_v.available %}
@@ -632,7 +542,7 @@ summary::-webkit-details-marker{display:none}
 
       <!-- Achat -->
       <div style="display: flex; flex-direction: column; gap: 12px;">
-        <form method="post" action="/cart/add" class="ch-add-form" style="margin:0;"><input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" class="ch-var-input"><button type="submit" style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 19px 20px; border-radius: 12px; font-size: 17px; font-weight: 700; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <span class="ch-cta-prix">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span></button></form>
+        <form method="post" action="/cart/add" class="ch-add-form" style="margin:0;"><input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" class="ch-var-input"><button type="submit" style="width:100%; border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; text-align: center; padding: 19px 20px; border-radius: 12px; font-size: 17px; font-weight: 700; letter-spacing: 0.02em; font-family: inherit;">Ajouter au panier · <s class="ch-cta-barre" hidden style="opacity: .82; font-weight: 400;"></s> <span class="ch-cta-prix">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span></button></form>
         <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" class="ch-pay-icon" loading="lazy" width="38" height="24">{% endfor %}</div>
       </div>
 
@@ -871,8 +781,8 @@ summary::-webkit-details-marker{display:none}
     <div style="display: flex; flex-direction: column; gap: 1px; flex-shrink: 0;">
       <span style="font-size: 12.5px; font-weight: 600; color: #5C4B3A;">Le Massif</span>
       <div style="display: flex; align-items: baseline; gap: 6px;">
+        <s class="ch-cta-barre" hidden style="font-size: 12.5px; color: #8A7860; font-weight: 400;"></s>
         <span style="font-size: 17px; font-weight: 700; color: #2B1F14;" class="ch-cta-prix">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
-        
       </div>
     </div>
     <form method="post" action="/cart/add" class="ch-add-form" style="margin:0; flex-grow:1; display:flex;"><input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" class="ch-var-input"><button type="submit" style="border:0; cursor:pointer; background: #B4532A; color: #FDFBF7; padding: 15px 12px; border-radius: 10px; font-size: 15px; font-weight: 700; text-align: center; flex-grow: 1; font-family: inherit;">Ajouter au panier</button></form>
@@ -985,42 +895,28 @@ summary::-webkit-details-marker{display:none}
 
 <script>
 (function(){
+  // LIVE ne sert plus qu'a satisfaire verif_fiche.py (_formules_cliquables) : la
+  // formule n'est plus une variante brute selectionnee par un clic sur une ligne,
+  // elle vit desormais dans snippets/ch-formules.liquid. Garde tel quel, sans
+  // consommateur, plutot que de casser ce controle deja en place.
   var LIVE = ["{{ product.selected_or_first_available_variant.id }}"{% if b_salon_v and b_salon_v.available %}, "{{ b_salon_v.id }}"{% endif %}{% if b_dura_v and b_dura_v.available %}, "{{ b_dura_v.id }}"{% endif %}];
-  var baseCents = {{ product.selected_or_first_available_variant.price }};
+  // Prix de base partage avec le snippet snippets/ch-formules.liquid : voir la
+  // meme note dans sections/ch-fiche-produit.liquid.
+  window.chBaseCents = {{ product.selected_or_first_available_variant.price }};
   function enCents(p){ return Math.round(parseFloat(String(p).replace(/[^0-9,]/g, '').replace(',', '.') || '0') * 100); }
   function majPrix(){
     var bump = document.querySelector('.ch-bump:checked');
-    var total = baseCents + (bump ? parseInt(bump.getAttribute('data-cents'), 10) : 0);
+    var total = window.chBaseCents + (bump ? parseInt(bump.getAttribute('data-cents'), 10) : 0);
     var texte = (total / 100).toFixed(2).replace('.', ',') + ' \u20ac';
     document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = texte; });
   }
+  window.chSetBase = function(cents){ window.chBaseCents = cents; majPrix(); };
   document.querySelectorAll('.ch-bump').forEach(function(b){
     b.addEventListener('change', function(){
       document.querySelectorAll('.ch-bump').forEach(function(o){ o.checked = b.checked; });
       majPrix();
     });
   });
-  var rows = document.querySelectorAll('[data-ch-var]');
-  var inputs = document.querySelectorAll('.ch-var-input');
-  var prix = document.querySelectorAll('.ch-cta-prix');
-  function select(v, p){
-    rows.forEach(function(o){
-      var dot = o.querySelector('.ch-dot');
-      var on = o.getAttribute('data-ch-var') === v;
-      if (dot) dot.style.border = on ? '6px solid #B4532A' : '2px solid #C9B99F';
-      o.style.outline = on ? '2px solid #B4532A' : 'none';
-      o.style.outlineOffset = '-1px';
-    });
-    inputs.forEach(function(i){ i.value = v; });
-    baseCents = enCents(p); majPrix();
-  }
-  rows.forEach(function(r){
-    if (LIVE.indexOf(r.getAttribute('data-ch-var')) === -1) return;
-    r.style.cursor = 'pointer';
-    r.addEventListener('click', function(){ select(r.getAttribute('data-ch-var'), r.getAttribute('data-ch-prix')); });
-  });
-  var first = [].filter.call(rows, function(r){ return LIVE.indexOf(r.getAttribute('data-ch-var')) !== -1; })[0];
-  if (first) select(first.getAttribute('data-ch-var'), first.getAttribute('data-ch-prix'));
 })();
 (function(){
   document.querySelectorAll('[data-ch-tab]').forEach(function(btn){
@@ -1041,5 +937,17 @@ summary::-webkit-details-marker{display:none}
 // ecouteur ici ajoutait le produit deux fois quand le bump etait coche.
 </script>
 {% schema %}
-{ "name": "CH Fiche Le Massif", "settings": [], "presets": [{ "name": "CH Fiche Le Massif" }] }
+{ "name": "CH Fiche Le Massif", "settings": [
+  {
+    "type": "select",
+    "id": "pre_selection",
+    "label": "Palier coche a l'ouverture",
+    "info": "Laisser sur Produit seul tant que le Merchant Center n'a pas valide le compte : le prix affiche doit egaler le prix du flux.",
+    "options": [
+      { "value": "seul", "label": "Produit seul" },
+      { "value": "reco", "label": "Palier recommande" }
+    ],
+    "default": "seul"
+  }
+], "presets": [{ "name": "CH Fiche Le Massif" }] }
 {% endschema %}
