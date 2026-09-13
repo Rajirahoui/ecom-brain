@@ -234,14 +234,22 @@ def exiger(condition, message):
 
 def main():
     cat = catalogue()
-    for handle, paliers in FICHES.items():
+    # Ruling 1 du scan de pre-vol : on controle les 20 fiches ecrites,
+    # pas seulement les 16 qui portent un pack.
+    from paliers import EXCLUES, SANS_PACK
+    toutes = list(FICHES) + list(EXCLUES) + list(SANS_PACK)
+    for handle in toutes:
         print(f"\n{handle}")
         exiger(handle in cat, f"{handle} existe au catalogue")
         if handle not in cat:
             continue
         calcules = calculer(handle, cat)
-        exiger(len(calcules) == len(paliers),
-               f"{len(paliers)} paliers attendus, {len(calcules)} calcules")
+        if handle in EXCLUES or handle in SANS_PACK:
+            exiger(len(calcules) == 1,
+                   f"  fiche exclue : un seul palier, {len(calcules)} calcule(s)")
+        else:
+            exiger(len(calcules) == len(FICHES[handle]),
+                   f"{len(FICHES[handle])} paliers attendus, {len(calcules)} calcules")
         for p in calcules:
             for c in p["composants"]:
                 exiger(c["handle"] in cat, f"  composant {c['handle']} existe")
@@ -481,7 +489,7 @@ et, dans `main()`, juste avant le `print` final :
 ```python
     mf = metachamps()
     print("\nmetachamp fiche.paliers")
-    for handle in FICHES:
+    for handle in toutes:
         brut = mf.get(handle)
         exiger(brut is not None, f"  {handle} porte fiche.paliers")
         if not brut:
@@ -1010,7 +1018,18 @@ Attendu, palier `durable` de `le-massif` :
 
 Ces chiffres supposent que la remise du griffoir, 29,50, s'ajoute : le total affiché doit donc être celui du tableau moins 29,50. Vérifier chaque ligne contre `cart.js`, jamais contre l'affichage seul.
 
-- [ ] **Étape 4 : commit**
+- [ ] **Étape 4 : réécrire le métachamp, ruling 2 du scan de pré-vol**
+
+Ajouter la clé `substituts` change la forme rendue par `calculer()`. Le métachamp écrit à la tâche 2 ne la porte pas encore, et le snippet lirait une donnée sans substituts : le sélecteur de fibre ne s'afficherait pas.
+
+```bash
+python3 ecrire_paliers.py
+python3 verif_paliers.py; echo "code $?"
+```
+
+Attendu : 20 métachamps réécrits, puis `code 0`. Le contrôle d'égalité entre le métachamp et le calcul est ce qui prouve que la forme a suivi.
+
+- [ ] **Étape 5 : commit**
 
 ```bash
 git add "Niches/arbre-a-chat/build-theme/snippets/ch-formules.liquid" "Niches/arbre-a-chat/build-theme/paliers.py"
@@ -1073,6 +1092,9 @@ git commit -m "feat(arbre-a-chat): les cinq gabarits rendent l'accordeon des for
 **Files:**
 - Create: `build-theme/reecrire_jouet.py`
 - Create: `build-theme/basculer_bundles.py`
+- Create: `build-theme/verif_offerts.py`
+
+> **Ruling 3 du scan de pré-vol.** Ces contrôles vont dans `verif_offerts.py`, pas dans `verif_formules.py`. Le second lit un fichier Liquid local et n'a aucune raison d'ouvrir le catalogue live : une responsabilité par fichier de contrôle.
 
 Ces deux changements vont ensemble : le jouet ne peut s'afficher offert hors de la famille arbres qu'une fois sa fiche réécrite, et les produits-bundle ne doivent plus être atteignables une fois que les paliers les remplacent.
 
@@ -1145,8 +1167,9 @@ Par `productUpdate` avec `status: DRAFT`. Les métachamps `fiche.composants` res
 - [ ] **Étape 5 : relancer les contrôles et commiter**
 
 ```bash
+python3 verif_offerts.py; echo "code $?"
 python3 verif_formules.py; echo "code $?"
-git add "Niches/arbre-a-chat/build-theme/reecrire_jouet.py" "Niches/arbre-a-chat/build-theme/basculer_bundles.py"
+git add "Niches/arbre-a-chat/build-theme/reecrire_jouet.py" "Niches/arbre-a-chat/build-theme/basculer_bundles.py" "Niches/arbre-a-chat/build-theme/verif_offerts.py"
 git commit -m "feat(arbre-a-chat): jouet offert des la formule, bundles en DRAFT"
 ```
 
@@ -1166,6 +1189,55 @@ Pour chacune des 20 fiches, charger l'URL publique et affirmer trois égalités 
 1. le prix du JSON-LD `Offer.price` égale le prix de la variante par défaut du produit,
 2. le prix affiché dans le bouton d'achat au chargement égale ce même prix,
 3. aucun prix barré n'apparaît sur un palier `seul`.
+
+Les quatre aides, à définir dans `verif_gmc_prix.py` même, ruling 4 du scan de pré-vol :
+
+```python
+import re
+import urllib.request
+
+
+def charger(url):
+    with urllib.request.urlopen(url) as r:
+        assert r.status == 200, f"{url} rend {r.status}"
+        return r.read().decode("utf-8", "replace")
+
+
+def prix_catalogue():
+    """handle -> prix de la variante par defaut, lu du catalogue public."""
+    d = json.loads(charger("https://chateliers.com/products.json?limit=250"))
+    return {p["handle"]: float(p["variants"][0]["price"]) for p in d["products"]}
+
+
+def prix_jsonld(html):
+    for bloc in re.findall(r'application/ld\+json[^>]*>(.*?)</script>', html, re.S):
+        try:
+            d = json.loads(bloc)
+        except ValueError:
+            continue
+        trouve = []
+
+        def marche(o):
+            if isinstance(o, dict):
+                if "price" in o and "priceCurrency" in o:
+                    trouve.append(float(o["price"]))
+                for v in o.values():
+                    marche(v)
+            elif isinstance(o, list):
+                for v in o:
+                    marche(v)
+        marche(d)
+        if trouve:
+            return trouve[0]
+    raise AssertionError("aucun prix dans le JSON-LD")
+
+
+def prix_cta(html):
+    """Le prix ecrit dans le bouton d'achat au chargement."""
+    m = re.search(r'class="ch-cta-prix"[^>]*>\s*([\d\s\u00a0]+,\d{2})', html)
+    assert m, "aucun prix dans le bouton d'achat"
+    return float(m.group(1).replace("\u00a0", "").replace(" ", "").replace(",", "."))
+```
 
 ```python
 @check("prix affiche = prix du flux, sur les 20 fiches")
