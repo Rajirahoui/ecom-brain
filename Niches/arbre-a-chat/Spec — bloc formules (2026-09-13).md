@@ -94,7 +94,7 @@ Contrôle du plancher ×2 sur le pack entier, avec les coûts Shopify du 2026-09
 | nid fermé | Essentiel | griffoir vertical | 158,00 | 128,50 | 29,50 | 62,42 | ×2,06 |
 | griffoir vertical | Essentiel | griffoir mural feuille | 103,90 | 81,45 | 22,45 | 38,28 | ×2,13 |
 | griffoir feuille | Essentiel | griffoir mural souris | 79,80 | 62,35 | 17,45 | 21,14 | ×2,95 |
-| griffoir souris | Essentiel | griffoir mural feuille | 79,80 | 57,35 | 22,45 | 21,14 | ×2,71 |
+| griffoir souris | Essentiel | griffoir mural feuille | 79,80 | 62,35 | 17,45 | 21,14 | ×2,95 |
 | parcours 5 él. | Essentiel | hamac mural | 198,90 | 173,95 | 24,95 | 53,51 | ×3,25 |
 | parcours 3 él. | Essentiel | hamac mural | 168,90 | 143,95 | 24,95 | 54,32 | ×2,65 |
 | hamac mural | Essentiel | griffoir mural feuille | 94,80 | 72,35 | 22,45 | 30,26 | ×2,39 |
@@ -103,6 +103,14 @@ Contrôle du plancher ×2 sur le pack entier, avec les coûts Shopify du 2026-09
 Le complément de chaque fiche est celui que le relevé désigne comme le second achat réel de sa
 famille : le griffoir du canapé pour les arbres, l'autre motif mural pour les griffoirs, le hamac
 pour les parcours, l'herbe à chat pour faire adopter un poteau neuf.
+
+> [!important] La remise porte toujours sur l'article le moins cher du panier
+> Une paire symétrique produit le même panier quelle que soit la fiche d'entrée : feuille puis
+> souris, ou souris puis feuille, c'est le même contenu. Shopify remise l'article le moins cher,
+> donc les deux fiches doivent afficher **le même total**, 62,35 €. Calculer la remise sur le
+> complément nominal de la fiche ferait promettre 57,35 € depuis la fiche souris et encaisser
+> 62,35 €, soit un prix affiché faux. La règle d'affichage est donc : la remise vaut la moitié du
+> **moins cher** des articles du palier, jamais la moitié du complément nominal.
 
 Quatorze paliers sur seize tiennent. Le palier Essentiel de `le-massif` retombe à 278,50 €, soit
 cinquante centimes sous le `bundle-salon` déjà en ligne à 279 €.
