@@ -345,6 +345,89 @@ def _articlesde_repli_jamais_vide():
         "le repli ne recree plus la ligne produit seul depuis input[name=id]"
 
 
+# --- Tache 6 : fibre et lot du poteau choisis dans la ligne -----------------------------
+
+@check("la ligne du poteau porte ses deux selecteurs")
+def _poteau():
+    assert 'data-ch-substitut="fibre"' in S
+    assert 'data-ch-substitut="lot"' in S
+
+
+@check("le prix du palier se recalcule au changement de lot")
+def _recalc():
+    assert 'data-ch-substitut' in S and 'ch-cta-prix' in S
+
+
+@check("un composant a substituts porte ses deux menus, un composant sans substituts n'en porte aucun")
+def _substitut_gate_structure():
+    """Statiquement, la garantie « une ligne a substituts porte deux menus, une
+    ligne sans substituts n'en porte aucun » se lit dans la garde Liquid : les
+    deux data-ch-substitut="..." doivent vivre STRICTEMENT dans la branche
+    {% if ch_c.substituts %}, jamais dans son {% else %} (la ligne simple,
+    partagee par tous les composants sans substituts sur les 20 fiches)."""
+    i = S.find("{%- if ch_c.substituts")
+    assert i != -1, "aucune garde ch_c.substituts trouvee"
+    j = S.find("{%- else -%}", i)
+    assert j != -1 and j > i, "aucune branche {% else %} apres la garde ch_c.substituts"
+    k = S.find("{%- endif -%}", j)
+    assert k != -1 and k > j, "aucun endif refermant la garde ch_c.substituts / else"
+    dans_garde = S[i:j]
+    hors_garde = S[j:k]
+    assert 'data-ch-substitut="fibre"' in dans_garde, "le select fibre n'est pas dans la garde ch_c.substituts"
+    assert 'data-ch-substitut="lot"' in dans_garde, "le select lot n'est pas dans la garde ch_c.substituts"
+    assert 'data-ch-substitut=' not in hors_garde, \
+        "la branche sans substituts (else) porte quand meme un select de substitut"
+
+
+@check("la matrice fibre x lot vient du catalogue (all_products), aucun prix ecrit en dur")
+def _substitut_matrice_catalogue():
+    i = S.find("capture ch_sub_matrice")
+    assert i != -1, "le capture de la matrice de substituts a disparu"
+    fenetre = S[i:i + 900]
+    assert "all_products[ch_h]" in fenetre, "la matrice ne resout pas le produit depuis le handle"
+    assert "ch_hp.variants | where: 'title', ch_lv" in fenetre, \
+        "la matrice ne resout pas la variante par titre de lot"
+    assert "ch_hv.price" in fenetre, "le prix de la matrice ne vient pas de la variante live"
+
+
+@check("le changement de fibre ou de lot tient a jour le barre, le prix ET l'identifiant de variante de la ligne")
+def _substitut_recalc_complet():
+    assert "function recalcSubstitut(" in S, "aucune fonction de recalcul au changement de fibre/lot"
+    i = S.find("function recalcSubstitut(")
+    j = S.find("document.addEventListener('change'", i)
+    assert i != -1 and j != -1 and j > i, "recalcSubstitut() introuvable ou mal repere"
+    corps = S[i:j]
+    assert re.search(r"lignes\[\w+\]\.id\s*=", corps), \
+        "recalcSubstitut() ne remet pas a jour l'id de la ligne substituee"
+    assert re.search(r"lignes\[\w+\]\.prix\s*=", corps), \
+        "recalcSubstitut() ne remet pas a jour le prix de la ligne substituee"
+    assert "data-ch-barre" in corps and "data-ch-prix" in corps, \
+        "recalcSubstitut() ne repose pas le barre/prix du palier sur le radio"
+    assert "data-ch-economie-cents" in corps, \
+        "recalcSubstitut() ne relit pas l'economie depuis le metachamp (elle ne doit jamais se recalculer)"
+    assert 'setAttribute(\'data-ch-economie' not in corps and 'setAttribute("data-ch-economie' not in corps, \
+        "le JS ecrit dans data-ch-economie-cents, l'economie ne doit jamais bouger"
+
+
+@check("recalcSubstitut() cherche le radio coche dans la colonne du select qui a change, pas dans tout le document")
+def _substitut_cantonne_a_la_colonne():
+    i = S.find("function recalcSubstitut(")
+    j = S.find("document.addEventListener('change'", i)
+    assert i != -1 and j != -1 and j > i, "recalcSubstitut() introuvable ou mal repere"
+    corps = S[i:j]
+    assert re.search(r"closest\(['\"]\.ch-desk, \.ch-mob['\"]\)", corps), \
+        "recalcSubstitut() ne cantonne pas la recherche du radio coche a la colonne de l'element declencheur"
+
+
+@check("le select de substituts est branche sur l'ecouteur de changement unique du snippet")
+def _substitut_branche_sur_change():
+    i = S.find("document.addEventListener('change'")
+    assert i != -1, "l'ecouteur de changement du snippet a disparu"
+    corps = S[i:i + 700]
+    assert "recalcSubstitut" in corps, "l'ecouteur de changement n'appelle pas recalcSubstitut()"
+    assert 'data-ch-substitut' in corps, "l'ecouteur ne cible pas les select[data-ch-substitut]"
+
+
 def main():
     rate = 0
     for nom, f in CHECKS:

@@ -25,6 +25,15 @@
   snippet : c'est ce que verifie build-theme/check_fiches.py, un controle
   deja en place sur ch-fiche-produit.liquid, et ce snippet ne doit pas lui
   faire perdre la trace du bloc.
+
+  Tache 6 : un composant peut porter une cle "substituts" (fibre/lot/defaut,
+  build-theme/paliers.py). C'est le cas du poteau du palier "durable" de
+  le-massif : les quatre fibres (ecru, brun, vert, jute) sont quatre PRODUITS
+  distincts, pas des variantes d'un seul, chacun portant les trois memes
+  variantes de lot. Ce n'est donc jamais un select a douze options, mais deux
+  selects (fibre -> handle, lot -> variante du handle choisi) qui recomposent
+  a eux deux la ligne du composant. Un composant sans cette cle rend la ligne
+  simple d'avant, inchangee.
 {%- endcomment -%}
 {%- liquid
   assign ch_instance = instance | default: 'x'
@@ -203,12 +212,75 @@
         {%- endif -%}
         {%- for ch_c in ch_lignes -%}
         {%- assign ch_cp = all_products[ch_c.handle] -%}
+        {%- if ch_c.substituts -%}
+        {%- comment -%}
+          Composant a substituts (tache 6) : le poteau du palier Durable n'est
+          pas une ligne simple. Les quatre fibres (ecru, brun, vert, jute) sont
+          quatre PRODUITS distincts, chacun avec les trois memes variantes de
+          lot, douze combinaisons au total. data-ch-substitut-matrice porte, en
+          JSON, l'id de variante et le prix (en cents, natifs a Liquid, jamais
+          recalcules) de chacune des douze, lus depuis all_products : le JS ne
+          suppose jamais que les quatre fibres partagent le meme tarif, meme
+          si c'est le cas aujourd'hui, il lit la matrice a chaque changement.
+          ch_sub_index est la position de ce composant dans ch_p.composants
+          (donc dans le data-ch-lignes du radio, meme tableau, meme ordre) :
+          ch_lignes a deja saute le produit principal (slice 1,19), d'ou le
+          +1 sur forloop.index0.
+        {%- endcomment -%}
+        {%- liquid
+          assign ch_sub = ch_c.substituts
+          assign ch_sub_index = forloop.index0 | plus: 1
+        -%}
+        {%- capture ch_sub_matrice -%}
+          {"lots":{{ ch_sub.lot | json }},"produits":{
+          {%- for ch_h in ch_sub.fibre -%}
+            {%- assign ch_hp = all_products[ch_h] -%}
+            {{ ch_h | json }}:{"titre":{{ ch_hp.title | json }},"image":{{ ch_hp.featured_image | image_url: width: 128 | json }},"variantes":{
+              {%- for ch_lv in ch_sub.lot -%}
+                {%- assign ch_hv = ch_hp.variants | where: 'title', ch_lv | first -%}
+                {{ ch_lv | json }}:{"id":{{ ch_hv.id | json }},"prixCents":{{ ch_hv.price | json }}}{% unless forloop.last %},{% endunless %}
+              {%- endfor -%}
+            }}{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+          }}
+        {%- endcapture -%}
+        {%- comment -%}
+          "A l'unite" porte une apostrophe reelle : dans un attribut delimite par des
+          quotes SIMPLES (obligatoire ici, le JSON lui-meme est plein de guillemets
+          doubles), une apostrophe non echappee referme l'attribut en plein milieu.
+          replace: "'", "&#39;" la neutralise ; le navigateur la redecode toute seule
+          avant que JSON.parse() ne la relise (constate au premier essai : l'attribut
+          coupait a 13 caracteres, "SyntaxError: Unterminated string").
+        {%- endcomment -%}
+        <span class="ch-substitut-ligne" data-ch-substitut-index="{{ ch_sub_index }}" data-ch-substitut-matrice='{{ ch_sub_matrice | strip_newlines | strip | replace: "'", "&#39;" }}' style="display: flex; flex-direction: column; gap: 7px;">
+          <span style="display: flex; align-items: center; gap: 9px;">
+            <svg width="16" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 3v7a4 4 0 0 0 4 4h9"></path><path d="M13 10l4 4-4 4"></path></svg>
+            {%- if ch_cp.featured_image -%}<img class="ch-substitut-img" src="{{ ch_cp.featured_image | image_url: width: 128 }}" alt="{{ ch_cp.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+            <span class="ch-substitut-titre" style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_cp.title | escape }}</span>
+            <span class="ch-substitut-prix" style="font-size: 13.5px; font-weight: 700; white-space: nowrap;">{{ ch_c.prix | times: 100 | round | money_without_currency }} €</span>
+          </span>
+          <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-left: 25px;">
+            <select class="ch-substitut-select" data-ch-substitut="fibre" aria-label="Choisir la fibre du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
+              {%- for ch_h in ch_sub.fibre -%}
+              {%- assign ch_hp2 = all_products[ch_h] -%}
+              <option value="{{ ch_h }}" {% if ch_h == ch_c.handle %}selected{% endif %}>{{ ch_hp2.metafields.fiche.couleur_nom.value | default: ch_hp2.title | escape }}</option>
+              {%- endfor -%}
+            </select>
+            <select class="ch-substitut-select" data-ch-substitut="lot" aria-label="Choisir le lot du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
+              {%- for ch_lv in ch_sub.lot -%}
+              <option value="{{ ch_lv }}" {% if ch_lv == ch_c.variante %}selected{% endif %}>{{ ch_lv }}</option>
+              {%- endfor -%}
+            </select>
+          </span>
+        </span>
+        {%- else -%}
         <span style="display: flex; align-items: center; gap: 9px;">
           <svg width="16" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 3v7a4 4 0 0 0 4 4h9"></path><path d="M13 10l4 4-4 4"></path></svg>
           {%- if ch_cp.featured_image -%}<img src="{{ ch_cp.featured_image | image_url: width: 128 }}" alt="{{ ch_cp.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
           <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_cp.title | escape }}{% if ch_c.variante %} · {{ ch_c.variante }}{% endif %}</span>
           <span style="font-size: 13.5px; font-weight: 700; white-space: nowrap;">{{ ch_c.prix | times: 100 | round | money_without_currency }} €</span>
         </span>
+        {%- endif -%}
         {%- endfor -%}
         {%- if ch_p.offerts contains 'guide' -%}
         <span style="display: flex; align-items: center; gap: 9px; padding-top: {% if ch_lignes_avant %}4px; border-top: 1px dashed #E2D7C3;{% else %}0;{% endif %}">
@@ -358,6 +430,80 @@
     });
   }
 
+  // Changement de fibre ou de lot sur le poteau du palier Durable (tache 6). Contrairement
+  // a recalcVariante() (le produit principal, une seule ligne concernee sur TOUS les
+  // paliers), un composant a substituts ne concerne qu'UNE ligne d'UN seul palier : pas
+  // besoin de reparcourir toutes les cartes, seule celle qui porte cette ligne recalcule
+  // son barre et son prix. La ligne existe en double (branche desktop, branche mobile,
+  // meme convention que le reste du bloc) : les deux copies restent synchronisees, sans
+  // quoi la copie non visible partirait au panier avec une combinaison perimee si le
+  // client redimensionne la fenetre apres avoir choisi.
+  function recalcSubstitut(origine){
+    var ligneOrigine = origine.closest('.ch-substitut-ligne');
+    if (!ligneOrigine) return;
+    var selFibreOrigine = ligneOrigine.querySelector('[data-ch-substitut="fibre"]');
+    var selLotOrigine = ligneOrigine.querySelector('[data-ch-substitut="lot"]');
+    if (!selFibreOrigine || !selLotOrigine) return;
+    var handle = selFibreOrigine.value;
+    var lot = selLotOrigine.value;
+
+    document.querySelectorAll('.ch-substitut-ligne').forEach(function(ligne){
+      var matrice;
+      try { matrice = JSON.parse(ligne.getAttribute('data-ch-substitut-matrice')); }
+      catch (e) { return; }                      // JSON deja invalide : on ne l'aggrave pas
+      var produit = matrice.produits && matrice.produits[handle];
+      var variante = produit && produit.variantes && produit.variantes[lot];
+      if (!produit || !variante) return;          // combinaison absente de la matrice : rien a faire
+
+      var selFibre = ligne.querySelector('[data-ch-substitut="fibre"]');
+      var selLot = ligne.querySelector('[data-ch-substitut="lot"]');
+      if (selFibre && selFibre.value !== handle) selFibre.value = handle;
+      if (selLot && selLot.value !== lot) selLot.value = lot;
+
+      var img = ligne.querySelector('.ch-substitut-img');
+      if (img && produit.image) { img.src = produit.image; img.alt = produit.titre; }
+      var titreEl = ligne.querySelector('.ch-substitut-titre');
+      if (titreEl && produit.titre) titreEl.textContent = produit.titre;
+      var prixLigneEl = ligne.querySelector('.ch-substitut-prix');
+      if (prixLigneEl) prixLigneEl.textContent = formatCents(variante.prixCents);
+
+      var carte = ligne.closest('.ch-formule');
+      var radio = carte && carte.querySelector('input.ch-formule-radio');
+      if (!radio) return;
+      var idx = parseInt(ligne.getAttribute('data-ch-substitut-index'), 10);
+      try {
+        var lignes = JSON.parse(radio.getAttribute('data-ch-lignes'));
+        if (!lignes || !lignes[idx]) return;
+        lignes[idx].handle = handle;
+        lignes[idx].variante = lot;
+        lignes[idx].prix = variante.prixCents / 100;
+        lignes[idx].id = parseInt(variante.id, 10);
+        radio.setAttribute('data-ch-lignes', JSON.stringify(lignes));
+        // Barre = somme reelle des lignes (meme invariant que verif_paliers.py cote
+        // serveur). L'economie ne bouge JAMAIS ici : elle porte sur le griffoir, pas
+        // sur le poteau (paliers.py, ruling du 13/09), donc on la relit telle quelle.
+        var barreCents = 0;
+        lignes.forEach(function(l){ barreCents += Math.round(l.prix * 100); });
+        var ecoCents = parseInt(carte.getAttribute('data-ch-economie-cents') || '0', 10);
+        var prixTxt = formatCents(barreCents - ecoCents);
+        var barreTxt = formatCents(barreCents);
+        radio.setAttribute('data-ch-prix', prixTxt);
+        radio.setAttribute('data-ch-barre', barreTxt);
+        var prixCardEl = carte.querySelector('.ch-formule-prix');
+        var barreCardEl = carte.querySelector('.ch-formule-barre');
+        if (prixCardEl) prixCardEl.textContent = prixTxt;
+        if (barreCardEl) barreCardEl.textContent = barreTxt;
+      } catch (e) { /* JSON deja invalide : on ne l'aggrave pas */ }
+    });
+
+    // Le bouton d'achat suit la MEME colonne que le select qui a change, jamais
+    // "le premier coche du document" (meme piege, meme correction que recalcVariante).
+    var scope = ligneOrigine.closest('.ch-desk, .ch-mob') || document;
+    var coche = scope.querySelector('input.ch-formule-radio:checked')
+             || document.querySelector('input.ch-formule-radio:checked');
+    if (coche) maj(coche);
+  }
+
   document.addEventListener('change', function(e){
     if (!e.target || !e.target.matches) return;
     if (e.target.matches('input.ch-formule-radio')) maj(e.target);
@@ -365,6 +511,7 @@
       var opt = e.target.selectedOptions[0];
       if (opt) recalcVariante(e.target.value, parseInt(opt.getAttribute('data-prix-cents'), 10), e.target);
     }
+    if (e.target.matches('select[data-ch-substitut]')) recalcSubstitut(e.target);
   });
 
   // Etat initial : deja correct cote serveur (checked/hidden rendus par Liquid), rien a

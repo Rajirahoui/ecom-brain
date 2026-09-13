@@ -90,6 +90,21 @@ FIBRES_POTEAU = [
     "poteau-sisal-de-rechange-vert",
     "poteau-jute-de-rechange",
 ]
+LOTS_POTEAU = ["À l'unité", "Lot de 2", "Lot de 4"]
+
+# Tache 6 : les quatre fibres du poteau de rechange ne sont PAS quatre variantes
+# d'un produit, ce sont quatre PRODUITS distincts (memes cotes : Ø 6,5 cm, insert
+# M8 aux deux extremites), chacun portant les trois memes variantes de lot. Un
+# composant qui porte cette cle peut se substituer par fibre (changement de
+# handle) et par lot (changement de variante, a l'interieur du handle choisi).
+# "defaut" est le couple deja pose en dur sur la ligne (POTEAU, "Lot de 2")
+# juste en dessous : ce n'est pas une deuxieme source de verite, seulement de
+# quoi le JS sache ou revenir si besoin.
+SUBSTITUTS_POTEAU = {
+    "fibre": FIBRES_POTEAU,
+    "lot": LOTS_POTEAU,
+    "defaut": [POTEAU, LOTS_POTEAU[1]],
+}
 
 # handle de fiche -> liste de paliers. Un palier = (cle, nom, sous_titre, [complements]).
 # Un complement = (handle, titre_de_variante). None signifie la variante unique.
@@ -100,7 +115,7 @@ FICHES = {
          "Le griffoir se pose la ou le chat griffe deja", [(GRIFFOIR, None)]),
         ("durable", "L'arbre, le griffoir et la piece d'usure",
          "Le sisal se remplace, l'arbre reste",
-         [(GRIFFOIR, None), (POTEAU, "Lot de 2")]),
+         [(GRIFFOIR, None), (POTEAU, "Lot de 2", SUBSTITUTS_POTEAU)]),
     ],
     "arbre-a-chat-170-cm-multi-niveaux": [
         ("seul", "L'arbre seul", "Juste l'arbre, rien d'autre", []),
@@ -267,12 +282,19 @@ def calculer(handle, cat):
     for cle, nom, sous, comps in modele:
         lignes = [{"handle": handle, "variante": None, "prix": prix_f}]
         cout = cout_f
-        for h, var in comps:
+        for comp in comps:
+            # Un composant ordinaire est (handle, variante) ; un composant a
+            # substituts (tache 6) porte un troisieme element, le dict
+            # substituts (fibre/lot/defaut) recopie tel quel dans la ligne.
+            h, var, subs = comp if len(comp) == 3 else (*comp, None)
             p, c = _prix_cout(cat, h, var)
             if c is None:
                 variante = f" ({var})" if var else ""
                 raise ValueError(f"unitCost manquant au catalogue : {h}{variante}")
-            lignes.append({"handle": h, "variante": var, "prix": p})
+            ligne = {"handle": h, "variante": var, "prix": p}
+            if subs:
+                ligne["substituts"] = subs
+            lignes.append(ligne)
             cout += c
         somme = round(sum(l["prix"] for l in lignes), 2)
         if cle == "seul":
