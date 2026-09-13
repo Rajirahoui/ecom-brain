@@ -2,20 +2,28 @@
 # -*- coding: utf-8 -*-
 """Source unique des compositions de paliers. Aucun effet de bord.
 
-Regles, spec du 2026-09-13 :
-  - le complement est a moitie prix,
-  - la remise porte sur l'article le MOINS CHER du palier, comme Shopify,
+Regles, spec du 2026-09-13, corrigees le meme jour apres la revue de tache 1 :
   - un palier ne s'affiche que si prix_pack / cout_pack >= 2,0,
   - deux paliers partout, trois sur le-massif,
   - les accessoires n'ont pas de pack.
 
-Note sur "le moins cher DU PALIER" (et non du seul complement) :
-la fiche souris et la fiche feuille partagent le meme panier (souris a 34,90,
-feuille a 44,90) et doivent toutes deux afficher 62,35 EUR. Comparer
-uniquement les complements (en excluant l'article de la fiche elle-meme)
-donnerait 57,35 EUR quand on regarde depuis la fiche souris, un prix faux
-puisque le panier encaisse reellement 62,35 EUR des deux cotes. "moins_cher"
-compare donc TOUS les articles du palier, y compris celui de la fiche.
+La remise n'est PAS "la moitie du moins cher du palier" : cette formule
+reproduisait 10 des 11 paliers de la spec mais ratait le Durable du Massif
+(griffoir + poteau lot de 2), ou deux remises distinctes s'additionnent.
+La regle juste, celle que Shopify applique reellement : chaque regle de
+remise automatique porte sur l'article le MOINS CHER de sa propre liste
+remisable present au panier, a condition qu'un AUTRE article du panier
+serve de declencheur pour cette regle. L'economie d'un palier est la somme
+sur les regles qui s'appliquent : voir `_regles()` et `remise_du_panier()`.
+
+Deux pieges a respecter dans `remise_du_panier()` :
+  1. les candidats remisables se cherchent parmi TOUTES les lignes du
+     panier, produit principal compris, pas seulement les complements
+     (Shopify voit un panier, pas la fiche d'origine : c'est ce qui fait
+     que la fiche souris et la fiche feuille sortent toutes deux a 62,35) ;
+  2. une regle ne s'applique que si un article AUTRE que celui qu'on remise
+     figure dans ses declencheurs (un article seul ne peut pas etre a la
+     fois l'achat et le cadeau).
 """
 TAUX = 0.50
 PLANCHER = 2.0
@@ -26,6 +34,23 @@ SOURIS = "griffoir-mural-sisal-forme-souris"
 HAMAC = "hamac-mural"
 HERBE = "herbe-a-chat-sechee"
 POTEAU = "poteau-sisal-de-rechange"
+PARCOURS5 = "parcours-mural-5-elements"
+PARCOURS3 = "parcours-mural-3-elements"
+
+ARBRES_ELIGIBLES = [
+    "le-massif",
+    "arbre-a-chat-170-cm-multi-niveaux",
+    "arbre-a-chat-du-sol-au-plafond-5-niveaux",
+    "arbre-a-chat-multi-niveaux-double-niche",
+    "arbre-a-chat-compact-2-configurations",
+    "arbre-a-chat-nid-ferme-entree-de-gamme",
+]
+FIBRES_POTEAU = [
+    "poteau-sisal-de-rechange",
+    "poteau-sisal-de-rechange-brun",
+    "poteau-sisal-de-rechange-vert",
+    "poteau-jute-de-rechange",
+]
 
 # handle de fiche -> liste de paliers. Un palier = (cle, nom, sous_titre, [complements]).
 # Un complement = (handle, titre_de_variante). None signifie la variante unique.
@@ -130,6 +155,53 @@ def _prix_cout(cat, handle, variante):
     return vs[cle]
 
 
+def _regles():
+    """Les 5 regles de remise automatique Shopify, une par famille.
+
+    Chaque regle est un triplet (nom, declencheurs, remisables) : achetez un
+    handle des declencheurs, obtenez un handle des remisables a moitie prix.
+    La tache 4 (`creer_remises.py`) cree les regles Shopify a partir de cette
+    meme liste, pour que le prix affiche et le prix encaisse ne puissent pas
+    diverger par recopie.
+    """
+    return [
+        ("CH-REMISE-ARBRES", ARBRES_ELIGIBLES, [GRIFFOIR]),
+        ("CH-REMISE-MASSIF-POTEAU", ["le-massif"], FIBRES_POTEAU),
+        ("CH-REMISE-GRIFFOIRS", [GRIFFOIR, FEUILLE, SOURIS], [FEUILLE, SOURIS]),
+        ("CH-REMISE-MURAUX", [PARCOURS5, PARCOURS3, HAMAC], [HAMAC, FEUILLE]),
+        ("CH-REMISE-PIECES", FIBRES_POTEAU, [HERBE]),
+    ]
+
+
+def remise_du_panier(lignes):
+    """Economie totale d'un panier : somme des regles qui s'y appliquent.
+
+    Pour chaque regle (nom, declencheurs, remisables) : on cherche parmi
+    TOUTES les lignes du panier (produit principal compris, piege 1) celles
+    dont le handle est remisable, puis parmi elles celles pour qui un AUTRE
+    article du panier figure dans les declencheurs (piege 2 : un article
+    seul ne peut pas etre a la fois l'achat et le cadeau). Si au moins un
+    candidat est eligible, la regle remise le moins cher d'entre eux, une
+    fois. Le total est la somme sur les regles qui s'appliquent : il n'y a
+    pas de formule unique, c'est le jeu des regles qui produit le chiffre.
+    """
+    total = 0.0
+    for _nom, declencheurs, remisables in _regles():
+        eligibles = []
+        for ligne in lignes:
+            if ligne["handle"] not in remisables:
+                continue
+            a_un_declencheur = any(
+                autre is not ligne and autre["handle"] in declencheurs
+                for autre in lignes)
+            if a_un_declencheur:
+                eligibles.append(ligne)
+        if eligibles:
+            moins_cher = min(l["prix"] for l in eligibles)
+            total += round(moins_cher * TAUX, 2)
+    return round(total, 2)
+
+
 def calculer(handle, cat):
     """Rend la liste des paliers chiffres d'une fiche, plancher applique."""
     if handle in EXCLUES or handle in SANS_PACK:
@@ -152,10 +224,7 @@ def calculer(handle, cat):
                            "economie": 0.0, "marge": round(somme / cout, 4) if cout else 0,
                            "offerts": ["guide"]})
             continue
-        # Moins cher DU PALIER entier (fiche + complements), pas des seuls
-        # complements : voir la note de module sur souris/feuille.
-        moins_cher = min(l["prix"] for l in lignes)
-        eco = round(moins_cher * TAUX, 2)
+        eco = remise_du_panier(lignes)
         pack = round(somme - eco, 2)
         marge = round(pack / cout, 4) if cout else 0
         if marge < PLANCHER:

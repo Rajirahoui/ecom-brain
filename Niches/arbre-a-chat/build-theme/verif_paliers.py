@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from paliers import FICHES, TAUX, PLANCHER, calculer  # noqa: E402
+from paliers import FICHES, PLANCHER, calculer, remise_du_panier  # noqa: E402
 
 SHOP = os.environ["SHOPIFY_SHOP"]
 TOK = os.environ["SHOPIFY_ACCESS_TOKEN"]
@@ -79,12 +79,11 @@ def main():
             somme = round(sum(c["prix"] for c in p["composants"]), 2)
             exiger(abs(p["barre"] - somme) < 0.005,
                    f"  barre {p['barre']} = somme reelle {somme}")
-            # Moins cher DU PALIER entier, base comprise : cf. la note de
-            # module dans paliers.py (cas souris/feuille).
-            moins_cher = min(c["prix"] for c in p["composants"])
-            attendu = round(moins_cher * TAUX, 2)
+            # Recalcule la remise depuis les regles de paliers.py, pas une
+            # formule locale : voir _regles()/remise_du_panier() la-bas.
+            attendu = remise_du_panier(p["composants"])
             exiger(abs(p["economie"] - attendu) < 0.005,
-                   f"  economie {p['economie']} = moitie du moins cher {moins_cher}")
+                   f"  economie {p['economie']} = remise recalculee {attendu}")
             exiger(p["marge"] >= PLANCHER,
                    f"  marge {p['marge']:.2f} >= plancher {PLANCHER}")
     print(f"\n{len(ECHECS)} echec(s)")
