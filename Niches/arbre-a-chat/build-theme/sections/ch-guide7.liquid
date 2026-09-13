@@ -103,7 +103,7 @@
         <div style="font-size: 15.5px; line-height: 1.65; color: #E6DBC9;">Le sommet pour celui qui grimpe, le large couchage à mi hauteur pour celle qui s'installe, la niche fermée pour celle qui se cache. Cotes publiées, sisal remplaçable, dimensions en clair avant de commander.</div>
         <div style="display: flex; align-items: center; gap: 16px; padding-top: 4px;">
           <a href="/products/le-massif" style="background: #FDFBF7; color: #2B1F14; padding: 14px 26px; border-radius: 10px; font-size: 15px; font-weight: 700; display: inline-block;">Voir Le Massif</a>
-          <span style="font-size: 14.5px; color: #C9B99F;">279,00 € au lieu de 349,00 €</span>
+          <span style="font-size: 14.5px; color: #C9B99F;">{{ all_products['le-massif'].price | money_without_currency }} €</span>
         </div>
       </div>
     </div>
@@ -208,7 +208,7 @@
       <div style="padding: 22px 20px; display: flex; flex-direction: column; gap: 12px;">
         <div style="font-family: 'Young Serif', Georgia, serif; font-size: 25px; line-height: 1.2; color: #FDFBF7;" role="heading" aria-level="2">Un arbre à chat qui porte les trois usages</div>
         <div style="font-size: 15.5px; line-height: 1.65; color: #E6DBC9;">Le sommet pour celui qui grimpe, le large couchage pour celle qui s'installe, la niche pour celle qui se cache. Cotes publiées, sisal remplaçable.</div>
-        <div style="background: #FDFBF7; color: #2B1F14; padding: 16px 24px; border-radius: 10px; font-size: 16px; font-weight: 700; text-align: center;">Voir Le Massif · 279,00 €</div>
+        <div style="background: #FDFBF7; color: #2B1F14; padding: 16px 24px; border-radius: 10px; font-size: 16px; font-weight: 700; text-align: center;">Voir Le Massif · {{ all_products['le-massif'].price | money_without_currency }} €</div>
       </div>
     </div>
   </div>

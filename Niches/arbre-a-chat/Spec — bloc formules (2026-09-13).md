@@ -1,0 +1,265 @@
+---
+type: spec
+title: Bloc formules sur les fiches produit
+niche: arbre-a-chat
+etape: 3 (offre) puis 4 (blueprint design) puis 6 (build)
+created: 2026-09-13
+tags: [ecom, offre, design, fiche, bundle, arbre-a-chat]
+---
+
+# Spec : le bloc formules
+
+Remplace le sélecteur « VOTRE FORMULE » actuel, qui bascule un `variant id` vers un produit-bundle
+séparé et n'affiche qu'un titre, une ligne et un prix. Le nouveau bloc détaille chaque composant
+avec sa vignette et son prix, affiche l'économie, et ajoute les composants au panier en lignes
+réelles.
+
+Toutes les décisions ci-dessous ont été prises par Raji le 2026-09-13. Les chiffres de coût
+viennent du champ `unitCost` lu en direct dans Shopify le même jour, pas du tableau de sourcing
+du 30/08 qui a divergé.
+
+---
+
+## 1. Les treize décisions qui tiennent le bloc
+
+| # | Décision | Conséquence directe |
+|---|---|---|
+| 1 | Panier **multi-lignes** par `/cart/add.js`, plus une remise automatique Shopify | Les 12 produits-bundle passent en DRAFT. Le panier détaille, le SAV remplace une pièce sans casser la commande |
+| 2 | Périmètre : **les 5 familles**, 20 fiches | La section est product-driven, elle lit le catalogue |
+| 3 | **Deux paliers partout, trois sur `le-massif`** | Le poteau de rechange est déclaré « prévu pour Le Massif » sur ses 4 fiches. Ailleurs, un palier Durable serait une description fausse |
+| 4 | **Produit seul pré-sélectionné**, jusqu'à validation GMC | Réglage de section, une case dans l'éditeur de thème. Voir § 6 |
+| 5 | Prix barré **sur les packs seulement** | Le barré est la somme des composants vendus séparément aujourd'hui. Licite dès le jour 1, sans attendre 30 jours |
+| 6 | Offerts : le **guide** partout, le **jouet** sur arbres, muraux et griffoirs | Le jouet est exclu des pièces et des accessoires. Voir § 4 |
+| 7 | Remise en **pourcentage sur les compléments**, une règle par famille | Un seul prix net par composant, et une seule règle donc aucune collision |
+| 8 | Plancher de marge **×2 appliqué au pack entier**, pas ligne par ligne | Voir § 3. C'est le panier qui part qui doit tenir, pas une ligne isolée |
+| 9 | Accessoires : **un seul palier**, pas de pack | Le pack herbe + jouet vaudrait le prix de l'herbe seule une fois le jouet offert |
+| 10 | Variante **2, l'accordéon**, le palier recommandé ouvert | Seule la carte sélectionnée déplie son contenu |
+| 11 | Le griffoir vertical et les planches **restent à leur sourcing actuel** | Deux fiches sortent des packs. Voir § 3 |
+| 12 | Format des prix de la boutique à corriger en `249,00 €` | Réglage admin manuel, aucune API. Voir § 8 |
+| 13 | Délais : phrase vraie sans chiffre opérationnel | Fait le 2026-09-13, dette déplacée dans `Build — reste manuel` |
+
+---
+
+## 2. Ce que le bloc affiche
+
+Trois cartes au maximum, du moins cher au plus cher, dans un conteneur titré « Votre formule ».
+Chaque carte porte son nom, sa promesse en une ligne, son prix, et son prix barré s'il s'agit
+d'un pack. La carte recommandée porte un ruban.
+
+**Seule la carte sélectionnée déplie son contenu.** Le contenu est une liste de lignes, une par
+composant : une flèche de rattachement, la vignette réelle du produit, son nom, son prix unitaire.
+La ligne du poteau de rechange porte deux menus déroulants, la fibre et le lot.
+
+Sous les lignes, la liste des offerts. Le guide s'affiche « OFFERT » sans montant, parce qu'il
+n'est pas vendu. Le jouet s'affiche « OFFERT » avec son prix de 4,90 € barré, parce qu'il est
+réellement vendu à ce prix. Sur le palier seul, la ligne du jouet est grisée.
+
+Le bouton porte le prix de la formule choisie, et son barré quand il y en a un.
+
+### Pourquoi l'accordéon, et ce que ça coûte
+
+Mesuré en Chrome headless à 390 × 844 le 2026-09-13, sur la maquette comparative :
+
+| Variante | Hauteur au repos, puis palier haut | Bouton d'achat |
+|---|---|---|
+| Lignes dépliées en permanence | 1060 puis 1077 px | 939 px, fixe |
+| **Accordéon** | **710 puis 959 px** | **590 puis 822 px** |
+| Tableau comparé | 814 puis 907 px | 693 puis 769 px |
+| Composition libre | 814 puis 855 px | 693 puis 718 px |
+
+L'accordéon est le plus court au repos et le plus variable ensuite. Son défaut connu, le contenu
+du pack caché derrière un clic, disparaît le jour où le palier recommandé est celui qui s'ouvre
+(§ 6). En attendant, il est atténué par le ruban et par l'économie chiffrée, visibles sans clic.
+
+**Le bouton descend de 232 px au changement de palier.** Une hauteur animée est obligatoire,
+sinon le bouton fuit sous le doigt au moment exact du choix.
+
+---
+
+## 3. L'économie de chaque palier
+
+Règle unique : **le complément est à moitié prix quand il accompagne le produit principal.**
+Une phrase, un taux, la même sur les cinq familles.
+
+Contrôle du plancher ×2 sur le pack entier, avec les coûts Shopify du 2026-09-13 :
+
+| Fiche | Palier | Complément ajouté | Barré | Pack | Économie | Coût | × pack |
+|---|---|---|---|---|---|---|---|
+| le-massif | Essentiel | griffoir vertical | 308,00 | **278,50** | 29,50 | 127,56 | ×2,18 |
+| le-massif | Durable | griffoir vertical + poteau, lot de 2 | 335,90 | **292,45** | 43,45 | 138,34 | ×2,11 |
+| 170 cm | Essentiel | griffoir vertical | 258,00 | 228,50 | 29,50 | 95,83 | ×2,38 |
+| sol-plafond | Essentiel | griffoir vertical | 208,00 | 178,50 | 29,50 | 83,17 | ×2,15 |
+| double-niche | Essentiel | griffoir vertical | 198,00 | 168,50 | 29,50 | 77,76 | ×2,17 |
+| compact | Essentiel | griffoir vertical | 188,00 | 158,50 | 29,50 | 71,07 | ×2,23 |
+| nid fermé | Essentiel | griffoir vertical | 158,00 | 128,50 | 29,50 | 62,42 | ×2,06 |
+| griffoir vertical | Essentiel | griffoir mural feuille | 103,90 | 81,45 | 22,45 | 38,28 | ×2,13 |
+| griffoir feuille | Essentiel | griffoir mural souris | 79,80 | 62,35 | 17,45 | 21,14 | ×2,95 |
+| griffoir souris | Essentiel | griffoir mural feuille | 79,80 | 57,35 | 22,45 | 21,14 | ×2,71 |
+| parcours 5 él. | Essentiel | hamac mural | 198,90 | 173,95 | 24,95 | 53,51 | ×3,25 |
+| parcours 3 él. | Essentiel | hamac mural | 168,90 | 143,95 | 24,95 | 54,32 | ×2,65 |
+| hamac mural | Essentiel | griffoir mural feuille | 94,80 | 72,35 | 22,45 | 30,26 | ×2,39 |
+| poteau de rechange | Essentiel | herbe à chat séchée | 24,80 | 19,85 | 4,95 | 7,98 | ×2,49 |
+
+Le complément de chaque fiche est celui que le relevé désigne comme le second achat réel de sa
+famille : le griffoir du canapé pour les arbres, l'autre motif mural pour les griffoirs, le hamac
+pour les parcours, l'herbe à chat pour faire adopter un poteau neuf.
+
+Quatorze paliers sur seize tiennent. Le palier Essentiel de `le-massif` retombe à 278,50 €, soit
+cinquante centimes sous le `bundle-salon` déjà en ligne à 279 €.
+
+### Les deux fiches qui restent à un seul palier
+
+| Fiche | Prix | Coût | × solo | Pourquoi |
+|---|---|---|---|---|
+| **184 cm** | 169,00 | 82,74 | ×2,04 | Son pack tomberait à ×1,76. Sa remise maximale au plancher est de **2,06 €**, ce qui ne fait pas une offre. Le coût est monté de 61,38 à 82,74 depuis le relevé du 30/08 |
+| **planches lot de 2** | 39,90 | 28,99 | ×1,38 | La pire marge du catalogue. Tout pack qui la contient passe sous le plancher |
+
+Ces deux fiches affichent un palier unique, sans barré, sans économie. Elles récupèrent leur
+deuxième palier le jour où leur coût baisse, sans reprise de code : la section ne rend un palier
+pack que si le calcul passe le plancher.
+
+> [!warning] Le `bundle-salon` en ligne aujourd'hui vend à perte sur une ligne
+> À 279 €, il donne le griffoir vertical à 30,00 € pour un coût de 30,23 €, port non compris.
+> Ce n'est pas une projection. La règle du complément à moitié prix ne corrige pas ce cas
+> précis, elle le rend seulement visible : le griffoir est à ×1,95 dès le plein tarif.
+> Le re-sourcing reste ouvert, décision de Raji du 2026-09-13 de le laisser en l'état.
+
+---
+
+## 4. Les offerts, et ce qu'il faut réécrire
+
+| Offert | Familles | Affichage | Vérité |
+|---|---|---|---|
+| Guide « 7 premiers jours » | les 5 | OFFERT, **sans montant** | Page réelle `/pages/guide-7-premiers-jours`, jamais vendue, donc aucun prix à barrer |
+| Jouet à mâcher | arbres, muraux, griffoirs | OFFERT, **4,90 € barré** | Produit réellement vendu 4,90 € seul, donc le barré est vrai |
+
+Le jouet est exclu des pièces de rechange, où il pèserait 24,7 % du pack, et des accessoires, dont
+il est lui-même un composant.
+
+> [!danger] À réécrire avant de publier le bloc
+> La fiche `jouet-a-macher-a-lherbe-a-chat` publie aujourd'hui l'inverse, à quatre endroits dont
+> une bande visuelle : « Ce jouet vous est offert pour toute commande d'un arbre à chat. Commandé
+> sans arbre, il est facturé. » Le remplacement décidé est **« Offert avec toute formule
+> complète »**, une seule phrase qui couvre les trois familles sans les énumérer et qui ne se
+> périme pas quand le catalogue bouge. Tant que ces quatre passages ne sont pas réécrits, le
+> jouet ne peut pas s'afficher offert hors de la famille arbres.
+
+---
+
+## 5. Mécanique de panier
+
+### Ajout
+
+Un clic sur le bouton envoie un seul `POST /cart/add.js` avec un tableau `items`, une entrée par
+composant. Le mécanisme existe déjà sur les fiches griffoir, mural et pièce, où il sert le bump
+herbe à chat. On l'étend, on ne l'invente pas.
+
+Repli sans JavaScript : le formulaire natif poste le produit principal seul. Le client n'obtient
+pas son pack, mais il n'obtient jamais un panier faux.
+
+### La remise
+
+Une règle automatique par famille, « le complément à moitié prix ». Une seule règle, donc :
+
+- aucune collision possible entre deux remises qui se chevaucheraient,
+- un composant a **un seul prix net**, quelle que soit la fiche d'où il part.
+
+C'est ce qui règle le défaut de la remise en montant fixe, où le même poteau ressortait à 7,00 €,
+12,00 € ou 14,90 € selon la page, et le même griffoir à 30, 50, 54 ou 59 €.
+
+> [!important] Le prix affiché doit être contrôlé au checkout, pas seulement sur la fiche
+> C'est le seul endroit où l'affichage et la remise réelle peuvent diverger. Un passage de
+> commande complet est obligatoire avant publication, sur chaque famille.
+
+---
+
+## 6. Le pré-sélectionné, et le Merchant Center
+
+Le palier pré-sélectionné est un **réglage de section**, pas une valeur en dur. Deux positions :
+
+| Position | Quand | Pourquoi |
+|---|---|---|
+| **Produit seul** | maintenant, jusqu'à validation GMC | Le prix affiché à l'atterrissage égale le prix du flux et celui du JSON-LD, 249,00 € sur `le-massif` (vérifié le 13/09). Aucun écart, donc aucun motif de refus pour price mismatch |
+| Palier recommandé | après validation GMC | Décision de Raji. Bascule en une case cochée, aucun build |
+
+Deux risques sont attachés à la seconde position, et ils sont assumés sciemment :
+
+1. **Price mismatch GMC.** Le CTA afficherait 278,50 € pendant que le flux dit 249,00 €. C'est le
+   motif de refus le plus courant, et il frappe au niveau du compte.
+2. **Supplément pré-coché.** L'art. L.221-16 du Code de la consommation, qui transpose l'art. 22
+   de la directive 2011/83, interdit la case pré-cochée qui ajoute un paiement. Le risque baisse
+   nettement si le bloc se lit « trois formules, choisissez la vôtre » plutôt que « produit plus
+   option » : trois cartes de même rang, un titre « Votre formule », le palier seul visible et à
+   un clic, l'écart de prix écrit en clair. Le bloc est dessiné comme ça exprès.
+
+---
+
+## 7. Modèle de données
+
+Les métachamps existants portent déjà la structure, à une exception près.
+
+| Champ | Rôle | État |
+|---|---|---|
+| `fiche.formules` | liste des paliers liables depuis la fiche | existe |
+| `fiche.formule_reco` | le palier recommandé | existe |
+| `fiche.composants` | les produits contenus dans un palier | existe |
+| `fiche.offerts` | clés rendues en « DANS LE CARTON » | existe |
+
+**Ce qui manque.** Un composant est décrit par un handle et une variante. Le poteau de rechange du
+palier Durable demande un choix sur **quatre handles distincts** (écru, brun, vert, jute) croisé
+avec **trois variantes de lot**, soit douze combinaisons à envoyer au panier. La couleur n'est pas
+une variante Shopify ici, ce sont quatre produits.
+
+Le champ à ajouter porte la liste des handles interchangeables et le handle par défaut. Les quatre
+fiches déclarent les mêmes cotes, Ø 6,5 cm et insert M8 aux deux extrémités, donc la substitution
+est sans risque de description fausse.
+
+---
+
+## 8. Ce qui reste manuel
+
+- **Format monétaire.** Réglé sur `€{{amount_with_comma_separator}}`, donc tout prix rendu par
+  Liquid sort `€249,00`. Aucune mutation de l'API Admin ne l'expose, vérifié par introspection du
+  schéma le 13/09. À corriger à la main dans Paramètres, Général, formatage des devises :
+  `{{amount_with_comma_separator}} €` pour les deux formats HTML, et
+  `{{amount_with_comma_separator}} EUR` pour le format avec devise.
+- **Délais réels.** Consignés dans `Build — reste manuel`, à poser après la commande test.
+- **Re-sourcing** du griffoir vertical et des planches, laissé ouvert.
+
+---
+
+## 9. Contrôles avant publication
+
+- [ ] Les quatre passages de la fiche jouet sont réécrits.
+- [ ] Aucun palier n'affiche un barré qui ne soit pas la somme exacte des prix catalogue du jour.
+- [ ] Aucun palier ne descend sous le plancher ×2 au niveau du pack.
+- [ ] Le 184 cm et les planches lot de 2 n'affichent qu'un palier.
+- [ ] Un passage de commande complet par famille, avec contrôle du montant encaissé contre le
+      montant affiché.
+- [ ] Le prix affiché à l'atterrissage égale le prix du flux, sur les 20 fiches.
+- [ ] Hauteur du bloc et position du bouton remesurées à 390 px, les deux états.
+- [ ] Le tiroir de panier affiche les lignes et la remise, sans double ajout.
+
+---
+
+## Ce qui a été corrigé en amont de cette spec, le 2026-09-13
+
+Trois fautes étaient en ligne et bloquaient le gate avant même le bloc :
+
+1. `/pages/guide-7-premiers-jours` affichait « Voir Le Massif · 279,00 € au lieu de 349,00 € ».
+   Le Massif est à 249 € et aucun `compare_at_price` n'existe au catalogue : le 349 n'a jamais
+   été pratiqué. Le prix est maintenant **lu du catalogue en Liquid**, il ne peut plus diverger.
+2. « Le sisal et les housses se remplacent » promettait une pièce inexistante, à cinq endroits :
+   accueil ×2, collection ×2, fiche ×1. Supprimé partout. La formulation négative du 184 cm,
+   « les housses ne se retirent pas », est vraie et a été laissée.
+3. `/pages/livraison` et la policy `SHIPPING_POLICY` servaient `{DELAI_PREPARATION}`,
+   `{DELAI_ACHEMINEMENT}` et `{DELAI_TOTAL}` en clair au client. Remplacés par la seule phrase
+   vraie disponible sans commande test, la livraison sous 30 jours au plus, plafond légal de
+   l'art. L.216-1.
+
+Vérifié en direct après push sur `/`, `/collections/arbres-a-chat`, `/products/le-massif`,
+`/pages/guide-7-premiers-jours`, `/pages/livraison` et `/policies/shipping-policy`.
+Zéro occurrence restante, zéro jeton sur les 30 pages et toutes les policies.
+
+Les 12 variantes de poteau de rechange ont reçu leur `unitCost`, 5,39 € par unité, relevé du
+12/09 au § 25 de `Sourcing — tableau produits`. Leur marge était inconnue jusque-là.
