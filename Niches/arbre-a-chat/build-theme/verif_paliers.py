@@ -111,6 +111,13 @@ def verifier_exclues_justifiees(cat):
                f"exclusion justifiee par le chiffre")
 
 
+def metachamps():
+    q = """{ products(first:60){ nodes{ handle
+             metafield(namespace:"fiche", key:"paliers"){ value } } } }"""
+    return {p["handle"]: (p["metafield"]["value"] if p["metafield"] else None)
+            for p in gql(q)["data"]["products"]["nodes"]}
+
+
 def main():
     cat = catalogue()
     # Ruling 1 du scan de pre-vol : on controle les 20 fiches ecrites,
@@ -157,6 +164,18 @@ def main():
     exiger(reference_vue == set(REFERENCE),
            f"  {len(reference_vue)}/{len(REFERENCE)} lignes de la table de "
            f"reference verifiees")
+
+    mf = metachamps()
+    print("\nmetachamp fiche.paliers")
+    for handle in toutes:
+        brut = mf.get(handle)
+        exiger(brut is not None, f"  {handle} porte fiche.paliers")
+        if not brut:
+            continue
+        ecrits = json.loads(brut)
+        calcules = [{k: v for k, v in p.items() if k != "marge"}
+                    for p in calculer(handle, cat)]
+        exiger(ecrits == calcules, f"  {handle} : le metachamp egale le calcul")
 
     print(f"\n{len(ECHECS)} echec(s)")
     return 1 if ECHECS else 0
