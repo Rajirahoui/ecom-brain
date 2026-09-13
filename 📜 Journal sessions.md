@@ -8,6 +8,37 @@ updated: 2026-09-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-09-13] : Arbre à chat : bloc formules, tâche 9, le contrôle qui autorise ou refuse la publication
+
+- **Dernière tâche du plan `Plan — bloc formules (2026-09-13)`** (dix tâches, 0 à 9) : le contrôle
+  Merchant Center, la remesure mobile sur le bloc réel, et la checklist annotée de la spec.
+  Rapport complet : `.superpowers/sdd/Plan — bloc formules (2026-09-13)/tache-9-report.md`.
+- **Contrôle Merchant Center (`build-theme/verif_gmc_prix.py`) : 20/20 fiches conformes, 0 écart.**
+  Sur chaque fiche publique, prix du flux public (`/products.json`) = prix du JSON-LD = prix du
+  bouton d'achat au chargement, palier `seul` coché à l'ouverture, aucun prix barré visible.
+  Toujours sur le thème d'aperçu `199961215359` (porte-cookies, `Shopify.theme.id` contrôlé sur
+  chaque page) ; contre-preuve directe que le thème live `199887847807` ne porte toujours aucune
+  trace du bloc.
+- **Remesure mobile sur le bloc réel** (`build-theme/mesurer_bloc_mobile.py`), 390 × 844, cinq
+  fiches (une par famille), les deux états (repos, palier le plus cher), une seule navigation par
+  fiche. Chiffres écrits dans `Niches/arbre-a-chat/Spec — bloc formules (2026-09-13).md` § 2, à la
+  place du tableau mesuré sur la maquette avant que le bloc n'existe.
+- **Deux trous comblés en vérifiant la checklist, hors brief** : la famille murale
+  (`parcours-mural-5-elements` + `hamac-mural`) n'avait jamais eu de panier réel poussé malgré sa
+  règle de remise déjà active — comblé (`verif_panier_muraux.py`, panier réel à 173,95 €, conforme).
+  Et aucun script antérieur ne lisait le DOM du tiroir de panier pour un vrai palier pack (seulement
+  `/cart.js`) — comblé (`verif_tiroir_lignes.py`, deux lignes réelles dans le tiroir, 278,50 €,
+  aucun doublon).
+- **Checklist de la spec (§ 9) : 7/8.** La seule ligne non cochée, un passage de commande jusqu'au
+  paiement par famille, est bloquée par l'absence de tout moyen de paiement configuré sur la
+  boutique, pas par un défaut du bloc. Remplacée par les paniers réels ci-dessus sur les quatre
+  familles à remise.
+- **Verdict : ne pas publier aujourd'hui**, mais uniquement parce que Payments n'est pas configuré
+  (déjà la prochaine action GMC en tête de `🗂️ DASHBOARD`) : la boutique ne peut de toute façon
+  encaisser aucune commande, avec ou sans ce bloc. Le bloc formules lui-même est propre sur tout ce
+  qui était vérifiable aujourd'hui. **Prochaine étape : Raji active Payments, rejouer un passage de
+  commande réel par famille, puis lever le mot de passe et passer les 20 fiches en `ACTIVE`.**
+
 ## [2026-09-13] : Arbre à chat : dix guides de plus, dont six qui portent le nom d'un concurrent
 
 - **Demande de Raji** : « écris moi 10 nouveaux blogs à programmer avec de la recherche, vérifie tout le temps la cannibalisation des SERP, ne refais jamais 2x les mêmes blogs, et fais aussi des blogs en reprenant le nom des gros concurrents pour ranker dessus, avec des chiffres et des comparaisons depuis 2026 ».

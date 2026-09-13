@@ -58,21 +58,42 @@ Le bouton porte le prix de la formule choisie, et son barré quand il y en a un.
 
 ### Pourquoi l'accordéon, et ce que ça coûte
 
-Mesuré en Chrome headless à 390 × 844 le 2026-09-13, sur la maquette comparative :
+Le choix de l'accordéon a été arrêté par Raji le 2026-09-13 sur une comparaison avec trois autres
+variantes (lignes dépliées en permanence, tableau comparé, composition libre), mesurées sur une
+maquette avant que le bloc n'existe. Cette comparaison n'est pas rejouée ici.
 
-| Variante | Hauteur au repos, puis palier haut | Bouton d'achat |
-|---|---|---|
-| Lignes dépliées en permanence | 1060 puis 1077 px | 939 px, fixe |
-| **Accordéon** | **710 puis 959 px** | **590 puis 822 px** |
-| Tableau comparé | 814 puis 907 px | 693 puis 769 px |
-| Composition libre | 814 puis 855 px | 693 puis 718 px |
+**Les chiffres ci-dessous remplacent ceux de la maquette : ils sont mesurés le 2026-09-13 sur le
+bloc réel, construit et poussé sur le thème d'aperçu `199961215359`, pas sur une maquette.**
+Chrome headless, 390 × 844, une fiche par famille (cinq au total), une seule navigation par fiche
+(le passage de « repos » à « palier haut » se fait par un clic réel sur le radio du palier le plus
+cher, jamais par un rechargement). « Hauteur du bloc » mesure `[data-ch-bloc="formules"]` dans la
+colonne mobile (`.ch-mob`, celle que le CSS rend visible à cette largeur) ; « bouton depuis le haut
+du bloc » mesure l'écart entre le haut de ce même bloc et le haut du bouton d'achat qui le suit,
+indépendamment du défilement de la page :
 
-L'accordéon est le plus court au repos et le plus variable ensuite. Son défaut connu, le contenu
-du pack caché derrière un clic, disparaît le jour où le palier recommandé est celui qui s'ouvre
-(§ 6). En attendant, il est atténué par le ruban et par l'économie chiffrée, visibles sans clic.
+| Fiche (famille) | Palier haut mesuré | Hauteur du bloc : repos → palier haut | Bouton depuis le haut du bloc : repos → palier haut |
+|---|---|---|---|
+| `le-massif` (arbres, gabarit bespoke Massif) | durable | 390 → 590 px | 525 → 725 px |
+| `arbre-a-chat-170-cm-multi-niveaux` (arbres) | essentiel | 264 → 373 px | 408 → 517 px |
+| `griffoir-vertical-42-cm-base-stable` (griffoirs) | essentiel | 244 → 353 px | 388 → 497 px |
+| `parcours-mural-5-elements` (muraux) | essentiel | 244 → 350 px | 388 → 494 px |
+| `poteau-sisal-de-rechange` (pièces) | essentiel | 323 → 372 px | 467 → 516 px |
 
-**Le bouton descend de 232 px au changement de palier.** Une hauteur animée est obligatoire,
-sinon le bouton fuit sous le doigt au moment exact du choix.
+Sur les cinq fiches, l'écart entre « bouton depuis le haut du bloc » à l'ouverture et au palier
+haut est **exactement égal** à l'écart de hauteur du bloc lui-même (200, 109, 109, 106 et 49 px
+respectivement) : le bouton est le sibling direct du bloc, sans contenu variable entre les deux,
+ce qui confirme que la mesure est cohérente. L'écart croît avec ce que la carte ouverte ajoute
+réellement (une ligne simple sur le poteau, deux lignes dont une à double substitut, fibre et lot,
+sur le Massif), pas avec un chiffre fixe.
+
+Le défaut connu de l'accordéon, le contenu du pack caché derrière un clic, reste vrai et disparaît
+le jour où le palier recommandé est celui qui s'ouvre par défaut (§ 6). En attendant, il est
+atténué par le ruban et par l'économie chiffrée, visibles sans clic.
+
+**Le bouton descend de 49 à 200 px au changement de palier selon la fiche, jamais un chiffre
+unique.** Une hauteur animée reste obligatoire (transition CSS déjà en place sur
+`.ch-formule-detail`, `max-height .24s ease`), sinon le bouton fuit sous le doigt au moment exact
+du choix, quelle que soit la fiche.
 
 ---
 
@@ -249,15 +270,32 @@ est sans risque de description fausse.
 
 ## 9. Contrôles avant publication
 
-- [ ] Les quatre passages de la fiche jouet sont réécrits.
-- [ ] Aucun palier n'affiche un barré qui ne soit pas la somme exacte des prix catalogue du jour.
-- [ ] Aucun palier ne descend sous le plancher ×2 au niveau du pack.
-- [ ] Le 184 cm et les planches lot de 2 n'affichent qu'un palier.
+Contrôlé le 2026-09-13 (tâche 9 du plan, sur le thème d'aperçu `199961215359`). Détail complet,
+scripts et chiffres : `.superpowers/sdd/Plan — bloc formules (2026-09-13)/tache-9-report.md`.
+
+- [x] Les quatre passages de la fiche jouet sont réécrits.
+      `verif_offerts.py`, 7/7, rejoué le 13/09.
+- [x] Aucun palier n'affiche un barré qui ne soit pas la somme exacte des prix catalogue du jour.
+      `verif_paliers.py` contre le catalogue live, 0 échec.
+- [x] Aucun palier ne descend sous le plancher ×2 au niveau du pack.
+      Même run de `verif_paliers.py` (`marge >= 2.0` sur les 20 fiches).
+- [x] Le 184 cm et les planches lot de 2 n'affichent qu'un palier.
+      `verif_paliers.py` (`len(calcules) == 1`) + confirmé sur le rendu réel (palier `seul` seul
+      coché).
 - [ ] Un passage de commande complet par famille, avec contrôle du montant encaissé contre le
       montant affiché.
-- [ ] Le prix affiché à l'atterrissage égale le prix du flux, sur les 20 fiches.
-- [ ] Hauteur du bloc et position du bouton remesurées à 390 px, les deux états.
-- [ ] Le tiroir de panier affiche les lignes et la remise, sans double ajout.
+      **Non réalisable : aucun moyen de paiement configuré sur la boutique**, indépendamment du
+      bloc formules. Remplacé par des paniers réels (`/cart.js`, clic navigateur, pas un calcul)
+      qui coïncident au centime près sur les quatre familles à remise : arbres, griffoirs, muraux
+      (comblé le 13/09, jamais éprouvé avant), pièces. Détail dans le rapport de tâche 9.
+- [x] Le prix affiché à l'atterrissage égale le prix du flux, sur les 20 fiches.
+      `verif_gmc_prix.py`, 0 échec sur 20/20, thème d'aperçu confirmé sur chaque fiche.
+- [x] Hauteur du bloc et position du bouton remesurées à 390 px, les deux états.
+      `mesurer_bloc_mobile.py`, cinq familles, écrit ci-dessus en § 2.
+- [x] Le tiroir de panier affiche les lignes et la remise, sans double ajout.
+      `verif_tiroir_lignes.py` : 2 lignes réelles dans le DOM du tiroir, total net, `item_count`
+      égal aux lignes envoyées. La remise se lit dans le prix net par ligne, pas comme une
+      étiquette « -X € » séparée (aucune n'existe dans le tiroir aujourd'hui).
 
 ---
 
