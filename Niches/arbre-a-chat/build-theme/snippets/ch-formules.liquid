@@ -150,6 +150,14 @@
     "Lot de 2" pour le poteau du palier Durable du Massif) et retombent sur
     la premiere variante disponible du produit quand aucun titre n'est
     demande (les accessoires n'ont qu'une seule variante).
+
+    Correction du 13/09 (revue finale) : cet attribut est pose dans des quotes
+    HTML simples, sans aucun echappement jusque-la. "A l'unite" (LOTS_POTEAU,
+    paliers.py) porte une apostrophe reelle qui referme l'attribut en plein
+    milieu ; une esperluette ou un chevron dans un handle ou une variante fait
+    le meme degat sur le JSON une fois redecode. `escape` puis le replace de
+    l'apostrophe (voir data-ch-substitut-matrice plus bas, meme piege) neutra-
+    lisent les deux avant que le navigateur ne les redecode pour JSON.parse().
   {%- endcomment -%}
   {%- capture ch_lignes_json -%}
     [{%- for ch_c in ch_p.composants -%}
@@ -177,7 +185,7 @@
         {% if ch_checked %}checked{% endif %}
         data-ch-prix="{{ ch_prix_calc_cents | money_without_currency }} €"
         {% if ch_barre_calc_cents %}data-ch-barre="{{ ch_barre_calc_cents | money_without_currency }} €"{% endif %}
-        data-ch-lignes='{{ ch_lignes_json | strip }}'
+        data-ch-lignes='{{ ch_lignes_json | strip | escape | replace: "'", "&#39;" }}'
         style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;">
       <span class="ch-dot" aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; border: {% if ch_checked %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></span>
       <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
@@ -250,9 +258,14 @@
           doubles), une apostrophe non echappee referme l'attribut en plein milieu.
           replace: "'", "&#39;" la neutralise ; le navigateur la redecode toute seule
           avant que JSON.parse() ne la relise (constate au premier essai : l'attribut
-          coupait a 13 caracteres, "SyntaxError: Unterminated string").
+          coupait a 13 caracteres, "SyntaxError: Unterminated string"). Correction du
+          13/09 (revue finale) : le titre d'un produit (ch_hp.title, ch_cp.title) peut
+          porter une esperluette ou un chevron, ce que le seul replace de l'apostrophe
+          ne couvrait pas. `escape` passe avant : il neutralise & < > ", le replace
+          ajoute ensuite ce qu'`escape` ne couvre pas (l'apostrophe). Le navigateur
+          decode les deux au retour, JSON.parse() ne voit jamais l'entite.
         {%- endcomment -%}
-        <span class="ch-substitut-ligne" data-ch-substitut-index="{{ ch_sub_index }}" data-ch-substitut-matrice='{{ ch_sub_matrice | strip_newlines | strip | replace: "'", "&#39;" }}' style="display: flex; flex-direction: column; gap: 7px;">
+        <span class="ch-substitut-ligne" data-ch-substitut-index="{{ ch_sub_index }}" data-ch-substitut-matrice='{{ ch_sub_matrice | strip_newlines | strip | escape | replace: "'", "&#39;" }}' style="display: flex; flex-direction: column; gap: 7px;">
           <span style="display: flex; align-items: center; gap: 9px;">
             <svg width="16" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 3v7a4 4 0 0 0 4 4h9"></path><path d="M13 10l4 4-4 4"></path></svg>
             {%- if ch_cp.featured_image -%}<img class="ch-substitut-img" src="{{ ch_cp.featured_image | image_url: width: 128 }}" alt="{{ ch_cp.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
@@ -385,7 +398,7 @@
           lignes[0].id = parseInt(idVariante, 10);
           radio.setAttribute('data-ch-lignes', JSON.stringify(lignes));
         }
-      } catch (e) { /* JSON deja invalide : on ne l'aggrave pas */ }
+      } catch (e) { console.error('ch-formules: data-ch-lignes illisible (recalcVariante), le selecteur de variante ne remet plus le panier a jour', e); }
     });
     // L'identifiant que le formulaire d'ajout au panier enverra : la fiche n'ajoute
     // encore que le produit principal (le panier multi-lignes est la tache 5), mais
@@ -403,6 +416,24 @@
     if (coche) maj(coche);
   }
 
+  // Isole la seule partie de maj() qui touche le bouton d'achat (jamais
+  // l'ouverture/fermeture des cartes) : c'est ce qui permet de resynchroniser
+  // le bouton au chargement sans rejouer l'animation d'un accordeon deja
+  // ouvert cote serveur (voir l'appel a l'initialisation, plus bas).
+  function majBouton(radio){
+    var prixTxt = radio.getAttribute('data-ch-prix');
+    var barreTxt = radio.getAttribute('data-ch-barre');
+    if (window.chSetBase) {
+      window.chSetBase(enCents(prixTxt));
+    } else {
+      document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = prixTxt; });
+    }
+    document.querySelectorAll('.ch-cta-barre').forEach(function(x){
+      if (barreTxt) { x.textContent = barreTxt; x.hidden = false; }
+      else { x.hidden = true; x.textContent = ''; }
+    });
+  }
+
   function maj(radio){
     var cle = radio.value;
     document.querySelectorAll('.ch-formule').forEach(function(carte){
@@ -417,17 +448,7 @@
       var dot = carte.querySelector('.ch-dot');
       if (dot) dot.style.border = (carte.getAttribute('data-ch-cle') === cle) ? '6px solid #B4532A' : '2px solid #C9B99F';
     });
-    var prixTxt = radio.getAttribute('data-ch-prix');
-    var barreTxt = radio.getAttribute('data-ch-barre');
-    if (window.chSetBase) {
-      window.chSetBase(enCents(prixTxt));
-    } else {
-      document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = prixTxt; });
-    }
-    document.querySelectorAll('.ch-cta-barre').forEach(function(x){
-      if (barreTxt) { x.textContent = barreTxt; x.hidden = false; }
-      else { x.hidden = true; x.textContent = ''; }
-    });
+    majBouton(radio);
   }
 
   // Changement de fibre ou de lot sur le poteau du palier Durable (tache 6). Contrairement
@@ -450,7 +471,7 @@
     document.querySelectorAll('.ch-substitut-ligne').forEach(function(ligne){
       var matrice;
       try { matrice = JSON.parse(ligne.getAttribute('data-ch-substitut-matrice')); }
-      catch (e) { return; }                      // JSON deja invalide : on ne l'aggrave pas
+      catch (e) { console.error('ch-formules: data-ch-substitut-matrice illisible, le choix de fibre/lot ne recalcule plus rien sur cette ligne', e); return; }
       var produit = matrice.produits && matrice.produits[handle];
       var variante = produit && produit.variantes && produit.variantes[lot];
       if (!produit || !variante) return;          // combinaison absente de la matrice : rien a faire
@@ -493,7 +514,7 @@
         var barreCardEl = carte.querySelector('.ch-formule-barre');
         if (prixCardEl) prixCardEl.textContent = prixTxt;
         if (barreCardEl) barreCardEl.textContent = barreTxt;
-      } catch (e) { /* JSON deja invalide : on ne l'aggrave pas */ }
+      } catch (e) { console.error('ch-formules: data-ch-lignes illisible (recalcSubstitut), le prix de la carte ne recalcule plus', e); }
     });
 
     // Le bouton d'achat suit la MEME colonne que le select qui a change, jamais
@@ -514,8 +535,32 @@
     if (e.target.matches('select[data-ch-substitut]')) recalcSubstitut(e.target);
   });
 
-  // Etat initial : deja correct cote serveur (checked/hidden rendus par Liquid), rien a
-  // faire ici tant que le prix de depart du bouton egale la formule seul par defaut.
+  // Etat initial : l'accordeon (checked/hidden/max-height) est deja correct cote
+  // serveur, rendu par Liquid selon ch_checked_cle. Mais le bouton d'achat lui-meme
+  // (.ch-cta-prix / .ch-cta-barre) vit dans le gabarit appelant, hors de ce snippet,
+  // et n'est jamais rendu qu'au prix nu de la variante (voir ch-fiche.liquid,
+  // ch-fiche-produit.liquid) : quand section.settings.pre_selection vaut 'reco', le
+  // radio coche au chargement est 'essentiel', pas 'seul', et sans cet appel le
+  // bouton restait au prix variante tant qu'aucun 'change' n'avait eu lieu (constate
+  // le 13/09 : carte a 278,50 barre 308,00, bouton reste a 249,00 sans barre).
+  // majBouton() seul (jamais maj() en entier) : la carte cochee est deja ouverte
+  // cote serveur, rejouer ouvrir() la ferait cligner (max-height 0 puis retour) au
+  // chargement pour rien.
+  //
+  // Le bouton n'existe pas forcement encore dans le DOM au moment ou ce script
+  // s'execute (il est rendu APRES le bloc formules dans le gabarit appelant, et ce
+  // <script> est synchrone, au fil du parseur) : DOMContentLoaded attend que tout le
+  // document soit present, avec un appel immediat de secours si le script se charge
+  // apres coup (readyState deja 'complete' ou 'interactive').
+  function chFormulesInitial(){
+    var coche = document.querySelector('input.ch-formule-radio:checked');
+    if (coche) majBouton(coche);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', chFormulesInitial);
+  } else {
+    chFormulesInitial();
+  }
 })();
 </script>
 {%- endif -%}
