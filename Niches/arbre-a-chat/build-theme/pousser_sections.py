@@ -67,10 +67,16 @@ def main(chemins):
     if r["userErrors"]:
         print("ERREURS :", r["userErrors"])
         return 1
-    for ch in chemins:                      # l'instantane suit ce qu'on vient de pousser
-        (instantane / ch.replace("/", "__")).write_text(
-            (RACINE / ch).read_text(encoding="utf-8"), encoding="utf-8")
-    print("pousses :", [x["filename"] for x in r["upsertedThemeFiles"]])
+    confirmes = {x["filename"] for x in r["upsertedThemeFiles"]}
+    for ch in chemins:
+        if ch in confirmes:                 # l'instantane ne suit QUE ce qui est confirme pousse
+            (instantane / ch.replace("/", "__")).write_text(
+                (RACINE / ch).read_text(encoding="utf-8"), encoding="utf-8")
+    non_confirmes = [ch for ch in chemins if ch not in confirmes]
+    if non_confirmes:
+        print("ATTENTION : accepte sans erreur mais non confirme, instantane inchange pour :", non_confirmes)
+        return 1
+    print("pousses :", [ch for ch in chemins if ch in confirmes])
     return 0
 
 
