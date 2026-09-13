@@ -14,12 +14,20 @@ ici, pas dans verif_formules.py qui ne lit qu'un fichier Liquid local.
 Usage : python3 verif_offerts.py
 Sortie : une ligne par check, code 1 si au moins un echoue.
 """
+import json
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from verif_paliers import gql  # noqa: E402
+from paliers import OFFERTS_JOUET  # noqa: E402
+
+RACINE = Path(__file__).parent
+
+# le-massif n'a pas de metachamp fiche.offerts : son carton est ecrit en
+# dur dans sections/ch-fiche.liquid (voir le check dedie plus bas).
+HANDLES_OFFERTS_METACHAMP = sorted(OFFERTS_JOUET - {"le-massif"})
 
 JOUET = "jouet-a-macher-a-lherbe-a-chat"
 
@@ -31,13 +39,23 @@ BUNDLES = ["bundle-salon", "bundle-salon-170", "bundle-salon-184",
            "duo-canape-griffoir-planches", "pack-parcours-3-hamac",
            "mur-complet-parcours-hamac"]
 
-# La remise BXGY qui offre le jouet quand le client l'ajoute lui-meme au
-# panier depuis sa fiche (le carton l'inclut deja physiquement, cette regle
-# est un filet pour l'ajout manuel). Identifiee le 13/09 par lecture directe
-# du catalogue : titre d'origine « Jouet offert pour tout arbre a chat »,
-# seule collection declenchante = arbres-a-chat.
+# La remise BXGY qui offrait le jouet quand le client l'ajoutait lui-meme au
+# panier depuis sa fiche a ete SUPPRIMEE le 13/09 (revue finale, point 2) :
+# etendue le matin meme aux trois collections arbres-a-chat/griffoirs/
+# arbres-muraux, elle partageait alors son declencheur avec les quatre
+# regles CH-REMISE-* sur les memes produits. Eprouve sur trois vrais
+# paniers (Massif+griffoir+jouet, griffoir vertical+feuille+jouet,
+# parcours 5+hamac+jouet) : Shopify consomme la ligne declencheuse pour
+# UNE seule des regles concurrentes, jamais les deux. Sur les deux paniers
+# eprouves, la regle de famille (CH-REMISE-ARBRES, CH-REMISE-GRIFFOIRS)
+# gagnait systematiquement et le jouet repartait facture 4,90 EUR alors
+# qu'annonce offert. Le jouet reste une INCLUSION PHYSIQUE au carton
+# (fiche.offerts, ecrire_offerts_jouet.py) : il ne part plus jamais comme
+# ligne de panier depuis le bloc formules, la remise n'aurait plus servi
+# qu'au client ajoutant le jouet seul, pour un cout (le conflit) superieur
+# au benefice. `_remise_jouet_absente` ci-dessous prouve la suppression au
+# lieu de supposer qu'un ID reste valide indefiniment.
 REMISE_JOUET = "gid://shopify/DiscountAutomaticNode/2629797675391"
-COLLECTIONS_ATTENDUES = {"arbres-a-chat", "griffoirs", "arbres-muraux"}
 
 # Formulations qui reservaient le cadeau aux arbres, relevees sur la fiche
 # live le 13/09 avant correction, sur descriptionHtml + fiche.bandes +
@@ -138,13 +156,9 @@ def tous_les_produits():
     return {p["handle"]: p["status"] for p in catalogue_complet()}
 
 
-def remise_jouet():
-    q = ('{ automaticDiscountNode(id: "%s") { automaticDiscount { '
-         '... on DiscountAutomaticBxgy { title status '
-         'customerBuys { items { ... on DiscountCollections { '
-         'collections(first:10){ nodes{ handle } } } } } } } } }'
-         % REMISE_JOUET)
-    return gql(q)["data"]["automaticDiscountNode"]["automaticDiscount"]
+def remise_jouet_node():
+    q = '{ automaticDiscountNode(id: "%s") { id } }' % REMISE_JOUET
+    return gql(q)["data"]["automaticDiscountNode"]
 
 
 CHECKS = []
@@ -185,13 +199,10 @@ def _jouet_mentions_legitimes():
         assert texte in combine, f"mention legitime disparue : « {texte} »"
 
 
-@check("la remise du jouet est active et couvre exactement les trois collections promises")
-def _remise_trois_collections():
-    d = remise_jouet()
-    assert d, "remise introuvable"
-    assert d["status"] == "ACTIVE", f"statut {d['status']}"
-    vues = {c["handle"] for c in d["customerBuys"]["items"]["collections"]["nodes"]}
-    assert vues == COLLECTIONS_ATTENDUES, f"collections vues : {vues}"
+@check("la remise BXGY du jouet reste supprimee (conflit de declencheur avec CH-REMISE-*, 13/09)")
+def _remise_jouet_absente():
+    d = remise_jouet_node()
+    assert d is None, f"la remise existe encore : {d} (voir le ruling du 13/09 en tete de fichier)"
 
 
 @check("exactement les treize bundles repertories portent le template ch-bundle")
@@ -216,6 +227,35 @@ def _rien_d_autre_en_draft():
     hors_draft = {h for h, s in tous.items() if s != "ACTIVE"}
     inattendu = hors_draft - set(BUNDLES)
     assert not inattendu, f"en DRAFT sans etre dans la liste des bundles : {inattendu}"
+
+
+@check("toute fiche dont un palier annonce le jouet porte 'jouet' dans fiche.offerts")
+def _offerts_metachamp_aligne_sur_les_paliers():
+    """Point 4 (passe du 13/09) : le bloc « DANS LE CARTON » (fiche.offerts)
+    doit dire la meme chose que l'accordeon des paliers (OFFERTS_JOUET,
+    paliers.py) sur le meme produit. `le-massif` est hors de ce check : il
+    n'a pas de metachamp, verifie separement ci-dessous sur le Liquid.
+    """
+    q = """{ products(first:100){ nodes{ handle
+             metafield(namespace:"fiche", key:"offerts"){ value } } } }"""
+    par_handle = {n["handle"]: n for n in gql(q)["data"]["products"]["nodes"]}
+    manquants = []
+    for h in HANDLES_OFFERTS_METACHAMP:
+        n = par_handle.get(h)
+        assert n is not None, f"{h} introuvable au catalogue"
+        valeur = json.loads(n["metafield"]["value"]) if n["metafield"] else []
+        if "jouet" not in valeur:
+            manquants.append((h, valeur))
+    assert not manquants, "fiche.offerts sans 'jouet' : " + ", ".join(
+        f"{h} {v}" for h, v in manquants)
+
+
+@check("le-massif : le carton hardcode (ch-fiche.liquid) porte le jouet, desktop et mobile")
+def _offerts_massif_hardcode():
+    texte = (RACINE / "sections" / "ch-fiche.liquid").read_text(encoding="utf-8")
+    occurrences = texte.count("jouet_v and jouet_v.available")
+    assert occurrences >= 2, (
+        f"{occurrences} bloc(s) jouet trouve(s) dans ch-fiche.liquid, 2 attendus (desktop + mobile)")
 
 
 def main():
