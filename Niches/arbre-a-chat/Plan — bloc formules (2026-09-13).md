@@ -221,6 +221,36 @@ def catalogue():
     return out
 
 
+# Table de reference, ecrite a la main depuis la spec. Elle est l'ETALON : comparer
+# le calcul a la fonction qui l'a produit ne prouve rien, une epreuve doit opposer
+# une valeur independante a une valeur calculee.
+# (handle, cle de palier) -> (barre, economie, pack)
+REFERENCE = {
+    ("le-massif", "essentiel"): (308.00, 29.50, 278.50),
+    ("le-massif", "durable"): (335.90, 43.45, 292.45),
+    ("arbre-a-chat-170-cm-multi-niveaux", "essentiel"): (258.00, 29.50, 228.50),
+    ("arbre-a-chat-du-sol-au-plafond-5-niveaux", "essentiel"): (208.00, 29.50, 178.50),
+    ("arbre-a-chat-multi-niveaux-double-niche", "essentiel"): (198.00, 29.50, 168.50),
+    ("arbre-a-chat-compact-2-configurations", "essentiel"): (188.00, 29.50, 158.50),
+    ("arbre-a-chat-nid-ferme-entree-de-gamme", "essentiel"): (158.00, 29.50, 128.50),
+    ("griffoir-vertical-42-cm-base-stable", "essentiel"): (103.90, 22.45, 81.45),
+    ("griffoir-mural-sisal-forme-feuille", "essentiel"): (79.80, 17.45, 62.35),
+    ("griffoir-mural-sisal-forme-souris", "essentiel"): (79.80, 17.45, 62.35),
+    ("parcours-mural-5-elements", "essentiel"): (198.90, 24.95, 173.95),
+    ("parcours-mural-3-elements", "essentiel"): (168.90, 24.95, 143.95),
+    ("hamac-mural", "essentiel"): (94.80, 22.45, 72.35),
+    ("poteau-sisal-de-rechange", "essentiel"): (24.80, 4.95, 19.85),
+}
+
+# Les deux fiches a un seul palier doivent l'etre parce que le chiffre l'impose,
+# pas parce qu'une liste le declare. On calcule leur pack hypothetique et on exige
+# qu'il tombe sous le plancher : c'est ce qui exerce la branche de rejet.
+SOUS_PLANCHER = {
+    "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac":
+        "griffoir-vertical-42-cm-base-stable",
+    "planche-murale-sisal-lot-de-2": "griffoir-mural-sisal-forme-feuille",
+}
+
 ECHECS = []
 
 
@@ -259,10 +289,13 @@ def main():
             somme = round(sum(c["prix"] for c in p["composants"]), 2)
             exiger(abs(p["barre"] - somme) < 0.005,
                    f"  barre {p['barre']} = somme reelle {somme}")
-            from paliers import remise_du_panier
-            attendu = remise_du_panier(p["composants"])
-            exiger(abs(p["economie"] - attendu) < 0.005,
-                   f"  economie {p['economie']} = somme des regles applicables {attendu}")
+            ref = REFERENCE.get((handle, p["cle"]))
+            exiger(ref is not None, f"  {p['cle']} figure dans la table de reference")
+            if ref:
+                b, e, pk = ref
+                exiger(abs(p["barre"] - b) < 0.005, f"  barre {p['barre']} = reference {b}")
+                exiger(abs(p["economie"] - e) < 0.005, f"  economie {p['economie']} = reference {e}")
+                exiger(abs(p["prix"] - pk) < 0.005, f"  pack {p['prix']} = reference {pk}")
             exiger(p["marge"] >= PLANCHER,
                    f"  marge {p['marge']:.2f} >= plancher {PLANCHER}")
     print(f"\n{len(ECHECS)} echec(s)")
@@ -445,14 +478,19 @@ def calculer(handle, cat):
     else:
         modele = FICHES[handle]
     prix_f, cout_f = _prix_cout(cat, handle, None)
+    if cout_f is None:
+        raise ValueError(f"{handle} n'a pas de unitCost : marge incalculable, "
+                         "on ne rend aucun palier plutot que d'en inventer la marge")
     sortie = []
     for cle, nom, sous, comps in modele:
         lignes = [{"handle": handle, "variante": None, "prix": prix_f}]
-        cout = cout_f or 0.0
+        cout = cout_f
         for h, var in comps:
             p, c = _prix_cout(cat, h, var)
+            if c is None:
+                raise ValueError(f"{h} n'a pas de unitCost, composant de {handle}")
             lignes.append({"handle": h, "variante": var, "prix": p})
-            cout += c or 0.0
+            cout += c
         somme = round(sum(l["prix"] for l in lignes), 2)
         if cle == "seul":
             sortie.append({"cle": cle, "nom": nom, "sous_titre": sous,
