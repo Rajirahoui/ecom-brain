@@ -31,7 +31,7 @@ Ces règles s'appliquent à **toutes** les tâches, sans être répétées à ch
 - **Zéro tiret cadratin** dans tout texte affiché au client comme dans le vault.
 - **Gate HALAL** : aucun chiffre, avis, prix ou délai inventé. Un prix barré est une somme de prix réellement pratiqués. Un offert chiffré est un produit réellement vendu à ce prix.
 - **Plancher de marge** : `prix_pack / coût_pack >= 2.0`, appliqué au pack entier. Un palier qui ne passe pas n'est pas affiché.
-- **La remise porte sur l'article le moins cher du palier**, pas sur le complément nominal. C'est le comportement de Shopify, et l'affichage doit le suivre au centime.
+- **Le calcul de la remise suit les règles Shopify, pas une formule de façade.** Chaque règle remise l'article **le moins cher de sa propre liste « obtient »** présent au panier, à condition qu'un **autre** article du panier puisse servir de déclencheur d'achat. L'économie d'un palier est la **somme sur les règles applicables**. C'est ce qui donne 43,45 € sur le palier Durable du Massif, deux règles qui s'additionnent, et 62,35 € des deux côtés de la paire feuille et souris, parce que Shopify voit un panier et non une fiche d'entrée.
 - **Pré-sélection** : le palier `seul` est sélectionné à l'ouverture tant que le Merchant Center n'a pas validé le compte. C'est un réglage de section, pas une valeur en dur.
 - **Marché FR** : prix TTC, français, `money_without_currency` suivi d'une espace et de `€` tant que le format boutique n'est pas corrigé.
 
@@ -259,10 +259,10 @@ def main():
             somme = round(sum(c["prix"] for c in p["composants"]), 2)
             exiger(abs(p["barre"] - somme) < 0.005,
                    f"  barre {p['barre']} = somme reelle {somme}")
-            moins_cher = min(c["prix"] for c in p["composants"][1:])
-            attendu = round(moins_cher * TAUX, 2)
+            from paliers import remise_du_panier
+            attendu = remise_du_panier(p["composants"])
             exiger(abs(p["economie"] - attendu) < 0.005,
-                   f"  economie {p['economie']} = moitie du moins cher {moins_cher}")
+                   f"  economie {p['economie']} = somme des regles applicables {attendu}")
             exiger(p["marge"] >= PLANCHER,
                    f"  marge {p['marge']:.2f} >= plancher {PLANCHER}")
     print(f"\n{len(ECHECS)} echec(s)")
@@ -299,6 +299,19 @@ Regles, spec du 2026-09-13 :
 """
 TAUX = 0.50
 PLANCHER = 2.0
+
+# Les regles de remise Shopify, source unique : la tache 3 les cree a partir d'ici,
+# et le calcul des paliers s'en sert pour afficher le prix que le panier encaissera.
+# (nom, handles declencheurs, handles remisables)
+def _regles():
+    return [
+        ("CH-REMISE-ARBRES", ARBRES_ELIGIBLES, [GRIFFOIR]),
+        ("CH-REMISE-MASSIF-POTEAU", ["le-massif"], FIBRES),
+        ("CH-REMISE-GRIFFOIRS", [GRIFFOIR, FEUILLE, SOURIS], [FEUILLE, SOURIS]),
+        ("CH-REMISE-MURAUX", ["parcours-mural-5-elements", "parcours-mural-3-elements", HAMAC],
+         [HAMAC, FEUILLE]),
+        ("CH-REMISE-PIECES", FIBRES, [HERBE]),
+    ]
 
 GRIFFOIR = "griffoir-vertical-42-cm-base-stable"
 FEUILLE = "griffoir-mural-sisal-forme-feuille"
@@ -410,6 +423,21 @@ def _prix_cout(cat, handle, variante):
     return vs[cle]
 
 
+def remise_du_panier(lignes):
+    """Somme sur les regles applicables. Chacune remise le moins cher de SA liste
+    remisable present au panier, si un AUTRE article peut servir de declencheur."""
+    total = 0.0
+    for _nom, declencheurs, remisables in _regles():
+        cands = sorted([l for l in lignes if l["handle"] in remisables],
+                       key=lambda l: l["prix"])
+        for y in cands:
+            autres = [l for l in lignes if l is not y]
+            if any(a["handle"] in declencheurs for a in autres):
+                total += y["prix"] * TAUX
+                break
+    return round(total, 2)
+
+
 def calculer(handle, cat):
     """Rend la liste des paliers chiffres d'une fiche, plancher applique."""
     if handle in EXCLUES or handle in SANS_PACK:
@@ -432,8 +460,7 @@ def calculer(handle, cat):
                            "economie": 0.0, "marge": round(somme / cout, 4) if cout else 0,
                            "offerts": ["guide"]})
             continue
-        moins_cher = min(l["prix"] for l in lignes[1:])
-        eco = round(moins_cher * TAUX, 2)
+        eco = remise_du_panier(lignes)
         pack = round(somme - eco, 2)
         marge = round(pack / cout, 4) if cout else 0
         if marge < PLANCHER:
@@ -690,6 +717,8 @@ Attendu : `code 1`, cinq lignes `ECHEC ... absente`.
 - [ ] **Étape 3 : écrire `creer_remises.py`**
 
 Le script construit chaque règle avec `discountAutomaticBxgyCreate`. Forme de l'entrée, à reproduire pour les cinq :
+
+> **Ruling du 13/09.** Les cinq règles ne se réécrivent pas ici : elles vivent dans `paliers.py`, fonction `_regles()`, parce que le calcul des prix affichés et la création des remises doivent sortir de la même source. `creer_remises.py` fait `from paliers import _regles` et boucle dessus. La table ci-dessous documente ce que `_regles()` contient, elle ne se recopie pas dans le script.
 
 ```python
 REGLES = [
@@ -1012,11 +1041,11 @@ Attendu, palier `durable` de `le-massif` :
 
 | Lot | Barré | Économie | Pack |
 |---|---|---|---|
-| À l'unité, 14,90 | 322,90 | 7,45 | 315,45 |
-| Lot de 2, 27,90 | 335,90 | 13,95 | 321,95 |
-| Lot de 4, 49,90 | 357,90 | 24,95 | 332,95 |
+| À l'unité, 14,90 | 322,90 | 36,95 | 285,95 |
+| Lot de 2, 27,90 | 335,90 | 43,45 | 292,45 |
+| Lot de 4, 49,90 | 357,90 | 54,45 | 303,45 |
 
-Ces chiffres supposent que la remise du griffoir, 29,50, s'ajoute : le total affiché doit donc être celui du tableau moins 29,50. Vérifier chaque ligne contre `cart.js`, jamais contre l'affichage seul.
+L'économie est la somme de deux règles : 29,50 sur le griffoir, plus la moitié du lot choisi. Vérifier chaque ligne contre `cart.js`, jamais contre l'affichage seul.
 
 - [ ] **Étape 4 : réécrire le métachamp, ruling 2 du scan de pré-vol**
 

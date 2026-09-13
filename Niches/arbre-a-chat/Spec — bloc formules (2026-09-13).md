@@ -104,13 +104,17 @@ Le complément de chaque fiche est celui que le relevé désigne comme le second
 famille : le griffoir du canapé pour les arbres, l'autre motif mural pour les griffoirs, le hamac
 pour les parcours, l'herbe à chat pour faire adopter un poteau neuf.
 
-> [!important] La remise porte toujours sur l'article le moins cher du panier
-> Une paire symétrique produit le même panier quelle que soit la fiche d'entrée : feuille puis
-> souris, ou souris puis feuille, c'est le même contenu. Shopify remise l'article le moins cher,
-> donc les deux fiches doivent afficher **le même total**, 62,35 €. Calculer la remise sur le
-> complément nominal de la fiche ferait promettre 57,35 € depuis la fiche souris et encaisser
-> 62,35 €, soit un prix affiché faux. La règle d'affichage est donc : la remise vaut la moitié du
-> **moins cher** des articles du palier, jamais la moitié du complément nominal.
+> [!important] La remise se calcule règle par règle, et les règles s'additionnent
+> Chaque règle de remise porte sur l'article **le moins cher de sa propre liste remisable**
+> présent au panier, à condition qu'un **autre** article puisse servir de déclencheur. L'économie
+> d'un palier est la **somme sur les règles applicables**.
+>
+> Deux conséquences se vérifient sur les chiffres. Une paire symétrique produit le même panier
+> quelle que soit la fiche d'entrée, feuille puis souris ou l'inverse : les deux fiches affichent
+> donc **62,35 €**, parce que Shopify voit un panier et non une fiche. Et le palier Durable du
+> Massif déclenche **deux** règles, le griffoir et le poteau, donc son économie vaut 29,50 plus
+> 13,95, soit **43,45 €**. Une formule unique du type « la moitié du moins cher du palier » ne
+> reproduit ni l'un ni l'autre : elle promettrait un prix et en encaisserait un autre.
 
 Quatorze paliers sur seize tiennent. Le palier Essentiel de `le-massif` retombe à 278,50 €, soit
 cinquante centimes sous le `bundle-salon` déjà en ligne à 279 €.
