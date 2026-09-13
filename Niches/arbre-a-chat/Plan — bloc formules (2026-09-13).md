@@ -668,13 +668,29 @@ git commit -m "feat(arbre-a-chat): metachamp fiche.paliers ecrit sur les 20 fich
 
 Les cinq règles, telles qu'elles doivent exister :
 
-| Nom | Le client achète 1 de | Il obtient 1 de, à moitié prix |
-|---|---|---|
-| `CH-REMISE-ARBRES` | les 6 arbres éligibles, sans le 184 cm | griffoir vertical |
-| `CH-REMISE-MASSIF-POTEAU` | le-massif | les 4 poteaux de rechange |
-| `CH-REMISE-GRIFFOIRS` | griffoir vertical, feuille, souris | feuille, souris |
-| `CH-REMISE-MURAUX` | parcours 5 él., parcours 3 él., hamac | hamac, feuille |
-| `CH-REMISE-PIECES` | les 4 poteaux de rechange | herbe à chat séchée |
+| Nom | Le client achète 1 de | Il obtient, à moitié prix | Combien |
+|---|---|---|---|
+| `CH-REMISE-ARBRES` | les 6 arbres éligibles, sans le 184 cm | griffoir vertical | 1 |
+| `CH-REMISE-GRIFFOIRS` | griffoir vertical, feuille, souris | feuille, souris | 1 |
+| `CH-REMISE-MURAUX` | parcours 5 él., parcours 3 él., hamac | hamac, feuille | 1 |
+| `CH-REMISE-PIECES` | les 4 poteaux de rechange | herbe à chat séchée | 1 |
+
+> [!danger] Quatre règles, toutes en quantité 1, et le palier Durable n'a qu'une remise
+> Deux épreuves de panier réel ont établi deux limites des remises natives Shopify, dont aucune
+> n'est lisible dans le schéma GraphQL.
+>
+> **Deux règles ne peuvent pas partager un déclencheur.** La première consomme la ligne, la
+> seconde reste inerte. Le panier Durable rendait 30640 centimes au lieu de 29245.
+>
+> **Une quantité remisable de 2 exige deux articles éligibles.** Avec un seul, la règle ne se
+> déclenche pas du tout, elle ne se rabat pas sur l'article disponible. Le panier Essentiel est
+> tombé à 30800 centimes et zéro remise, ce qui aurait cassé les six fiches arbre.
+>
+> **Décision de Raji du 13/09** : le palier Durable porte une seule remise, celle du griffoir.
+> Le poteau de rechange y entre à son prix normal. Le palier reste attractif, 335,90 € d'articles
+> pour 306,40 €, et surtout le prix affiché est exactement le prix encaissé. La liste remisable de
+> la règle arbres se réduit au seul griffoir : si les poteaux y restaient, la remise se poserait
+> sur le poteau, l'article le moins cher, et le Durable tomberait à 321,95 au lieu de 306,40.
 
 - [ ] **Étape 1 : écrire le contrôle qui échoue**
 
@@ -801,13 +817,15 @@ def entree(nom, achete, obtient, gid):
         "customerGets": {
             "items": {"products": {"productsToAdd": [gid[h] for h in obtient]}},
             "value": {"discountOnQuantity": {
-                "quantity": "1",
+                "quantity": str(quantite),        # 2 sur les arbres, 1 ailleurs
                 "effect": {"percentage": 0.5}}}},
         "usesPerOrderLimit": "1",
     }
 ```
 
-`usesPerOrderLimit` à 1 est ce qui empêche un panier de deux poteaux d'obtenir deux moitiés de prix.
+`usesPerOrderLimit` à 1 borne le nombre d'applications de la règle par commande. Il ne borne pas
+la quantité remisable à l'intérieur d'une application : c'est `discountOnQuantity.quantity` qui le
+fait, et c'est lui qui vaut 2 sur la famille arbres.
 
 - [ ] **Étape 4 : créer les règles et relancer le contrôle**
 
@@ -830,7 +848,14 @@ curl -sS -X POST "https://chateliers.com/cart/add.js" -H "Content-Type: applicat
 curl -sS -b /tmp/ch-cookies.txt "https://chateliers.com/cart.js" | python3 -m json.tool | grep -E "total_price|total_discount"
 ```
 
-Attendu : `total_price` à 29245 centimes et `total_discount` à 4345. Si une seule des deux remises s'applique, le total sera de 30645 et **il faut s'arrêter là** : les deux règles ne se combinent pas, et la mécanique de remise doit être reprise avant d'aller plus loin.
+Attendu : `total_price` à 29245 centimes et `total_discount` à 4345.
+
+**Trois paniers, pas un.** Le Durable du Massif à 29245 et 4345 ; feuille plus souris à 6235 et
+1745, témoin de non-régression ; l'Essentiel du Massif à 27850 et 2950, qui vérifie qu'une
+quantité remisable de 2 ne remise pas deux fois quand un seul article est éligible.
+
+Si le Durable ne donne pas 4345, **il faut s'arrêter là** : c'est une limite de la mécanique
+elle-même, et l'arbitrage remonte à Raji.
 
 - [ ] **Étape 6 : commit**
 
@@ -1079,11 +1104,12 @@ Attendu, palier `durable` de `le-massif` :
 
 | Lot | Barré | Économie | Pack |
 |---|---|---|---|
-| À l'unité, 14,90 | 322,90 | 36,95 | 285,95 |
-| Lot de 2, 27,90 | 335,90 | 43,45 | 292,45 |
-| Lot de 4, 49,90 | 357,90 | 54,45 | 303,45 |
+| À l'unité, 14,90 | 322,90 | 29,50 | 293,40 |
+| Lot de 2, 27,90 | 335,90 | 29,50 | 306,40 |
+| Lot de 4, 49,90 | 357,90 | 29,50 | 328,40 |
 
-L'économie est la somme de deux règles : 29,50 sur le griffoir, plus la moitié du lot choisi. Vérifier chaque ligne contre `cart.js`, jamais contre l'affichage seul.
+L'économie ne bouge pas avec le lot : elle porte sur le griffoir, pas sur le poteau. Changer de lot
+change donc le barré et le prix du même montant. Vérifier chaque ligne contre `cart.js`, jamais contre l'affichage seul.
 
 - [ ] **Étape 4 : réécrire le métachamp, ruling 2 du scan de pré-vol**
 

@@ -86,7 +86,7 @@ Contrôle du plancher ×2 sur le pack entier, avec les coûts Shopify du 2026-09
 | Fiche | Palier | Complément ajouté | Barré | Pack | Économie | Coût | × pack |
 |---|---|---|---|---|---|---|---|
 | le-massif | Essentiel | griffoir vertical | 308,00 | **278,50** | 29,50 | 127,56 | ×2,18 |
-| le-massif | Durable | griffoir vertical + poteau, lot de 2 | 335,90 | **292,45** | 43,45 | 138,34 | ×2,11 |
+| le-massif | Durable | griffoir vertical + poteau, lot de 2 | 335,90 | **306,40** | 29,50 | 138,34 | ×2,21 |
 | 170 cm | Essentiel | griffoir vertical | 258,00 | 228,50 | 29,50 | 95,83 | ×2,38 |
 | sol-plafond | Essentiel | griffoir vertical | 208,00 | 178,50 | 29,50 | 83,17 | ×2,15 |
 | double-niche | Essentiel | griffoir vertical | 198,00 | 168,50 | 29,50 | 77,76 | ×2,17 |
@@ -171,7 +171,9 @@ pas son pack, mais il n'obtient jamais un panier faux.
 
 ### La remise
 
-Une règle automatique par famille, « le complément à moitié prix ». Une seule règle, donc :
+Une règle automatique par famille, « le complément à moitié prix », **quatre au total**, toutes en
+quantité remisable 1. Le palier Durable ne porte donc qu'une seule remise, celle du griffoir : le
+poteau de rechange y entre à son prix normal. Une seule règle par famille, donc :
 
 - aucune collision possible entre deux remises qui se chevaucheraient,
 - un composant a **un seul prix net**, quelle que soit la fiche d'où il part.
@@ -179,9 +181,14 @@ Une règle automatique par famille, « le complément à moitié prix ». Une se
 C'est ce qui règle le défaut de la remise en montant fixe, où le même poteau ressortait à 7,00 €,
 12,00 € ou 14,90 € selon la page, et le même griffoir à 30, 50, 54 ou 59 €.
 
-> [!important] Le prix affiché doit être contrôlé au checkout, pas seulement sur la fiche
-> C'est le seul endroit où l'affichage et la remise réelle peuvent diverger. Un passage de
-> commande complet est obligatoire avant publication, sur chaque famille.
+> [!important] Le prix affiché doit être contrôlé sur un panier réel, pas seulement sur la fiche
+> C'est le seul endroit où l'affichage et la remise réelle peuvent diverger, et ce n'est pas une
+> précaution théorique : la première version de ces règles en portait cinq, dont deux déclenchées
+> par le même produit. Le panier réel a rendu 30640 centimes au lieu de 29245. Shopify consomme la
+> ligne déclencheuse pour la première règle, et la seconde ne trouve plus rien à déclencher. Le
+> contrôle passe par une session Chrome de débogage, jamais par curl : le storefront throttle les
+> requêtes répétées et rend une page courte sans code d'erreur, qu'on lirait comme un panier vide.
+> Un passage de commande complet reste obligatoire avant publication, sur chaque famille.
 
 ---
 
