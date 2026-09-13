@@ -1,13 +1,30 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Etend la remise « Jouet offert pour tout arbre à chat » aux trois familles.
+"""HISTORIQUE, remise supprimee le 13/09 : ce script ne s'execute plus.
 
-Cette remise automatique (BXGY) ne sert pas au rendu du bloc formules : le
-jouet part deja comme inclusion physique au carton sur les paliers pack. Elle
-couvre le cas ou le client ajoute lui-meme le produit jouet a son panier
-depuis sa fiche, en presence d'un autre article d'une des familles
-promises. Sans extension, ce client serait facture 4,90 EUR pour un article
-annonce offert deux blocs plus haut sur les fiches griffoir et mural.
+Etendait la remise « Jouet offert pour tout arbre à chat » aux trois familles
+(arbres-a-chat, griffoirs, arbres-muraux). Cette extension meme est ce qui a
+cree le conflit trouve en revue finale du 13/09 (point 2) : les trois
+collections declenchantes sont EXACTEMENT celles des quatre regles
+CH-REMISE-*, et Shopify ne consomme une ligne declencheuse que pour une
+seule regle. Eprouve sur trois vrais paniers (voir verif_offerts.py) : la
+regle de famille gagnait systematiquement, le jouet repartait facture
+4,90 EUR malgre la promesse d'offre. La remise BXGY (id gardee dans
+verif_offerts.py, REMISE_JOUET) a ete supprimee ; le jouet reste une
+inclusion physique au carton (fiche.offerts, ecrire_offerts_jouet.py), plus
+jamais une ligne de panier issue du bloc formules. Fichier garde pour la
+trace de decision, pas pour etre rejoue -- relance sur un ID de remise
+supprime, `lire()` echoue des le premier appel.
+
+Etendait la remise (BXGY) : le jouet part deja comme inclusion physique au
+carton sur les paliers pack. Elle couvrait le cas ou le client ajoutait
+lui-meme le produit jouet a son panier depuis sa fiche, en presence d'un
+autre article d'une des familles promises. Sans extension, ce client aurait
+ete facture 4,90 EUR pour un article annonce offert deux blocs plus haut sur
+les fiches griffoir et mural -- mais avec extension, c'est un AUTRE client
+(celui qui prend le griffoir/l'arbre/le mural EN MEME TEMPS que le jouet) qui
+se retrouvait facture le jouet, la remise de famille ayant gagne le
+declencheur partage. Aucune des deux versions n'etait sans faille.
 
 Ne touche a aucune des quatre regles CH-REMISE-* (closes, verifiees par
 verif_remises.py) : autre regle, autre script, meme piege documente dans
