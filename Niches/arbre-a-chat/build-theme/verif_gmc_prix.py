@@ -13,12 +13,19 @@ memes lecteurs que verif_paliers.py, aucun catalogue reecrit), trois egalites :
      consulte reellement) ;
   2. le prix ecrit dans le bouton d'achat (.ch-cta-prix) au chargement, sans
      aucun clic (page recuperee par urllib, aucun JS n'a tourne), egale ce
-     meme prix ;
-  3. aucun prix barre n'apparait sur le palier coche a l'ouverture, qui doit
-     etre le palier "seul" : verifie en deux temps, la cle du/des radio(s)
-     coche(s) au chargement vaut "seul", et chaque balise .ch-cta-barre porte
-     bien l'attribut "hidden" tel que rendu par Liquid (jamais un JS qui
-     tournerait ici, on lit du HTML brut).
+     meme prix. Ces deux egalites-la ne dependent jamais de pre_selection :
+     ni le JSON-LD ni le rendu serveur du bouton ne lisent ce reglage ;
+  3. le palier coche a l'ouverture correspond a ce que pre_selection impose
+     REELLEMENT sur le theme controle (lu sur le fichier de template du
+     theme, jamais suppose "seul" -- correction du 13/09, revue finale : ce
+     controle echouait pour de mauvaises raisons des qu'on bascule sur
+     "reco"). En position "seul" : aucune balise .ch-cta-barre visible
+     (attribut "hidden" tel que rendu par Liquid, aucun JS n'a tourne). En
+     position "reco" : le radio coche doit porter, dans ses propres
+     attributs data-ch-prix/data-ch-barre rendus par Liquid, exactement le
+     pack et le barre de la table REFERENCE (verif_paliers.py) -- la balise
+     .ch-cta-barre du bouton, elle, reste "hidden" dans tous les cas au
+     rendu serveur, elle n'est levee que par le JS qui ne tourne pas ici.
 
 Thread THEME D'APERCU uniquement (199961215359 par defaut). Jamais le theme en
 ligne par defaut : le porte-cookies pose le cookie d'apercu sur la premiere
@@ -45,6 +52,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from paliers import FICHES, EXCLUES, SANS_PACK  # noqa: E402
+from shopify import gql as gql_admin  # noqa: E402
+from verif_paliers import REFERENCE  # noqa: E402
 
 BASE = "https://chateliers.com"
 THEME_APERCU_DEFAUT = "199961215359"
@@ -54,6 +63,78 @@ THEME_LIVE = "199887847807"
 # deuxieme liste tapee a la main). FICHES porte les 4 fibres de poteau comme
 # cles distinctes (le for-loop de paliers.py les copie), donc l'union vaut 20.
 HANDLES = sorted(set(FICHES) | set(EXCLUES) | set(SANS_PACK))
+
+# Handle -> fichier de template (Admin API, templateSuffix), pour aller lire
+# le reglage pre_selection REELLEMENT pose sur le theme controle. Correction
+# du 13/09 (revue finale) : ce controle supposait la position "seul" en dur.
+# Une bascule vers "reco" (apres feu vert Merchant Center) l'aurait fait
+# echouer pour de mauvaises raisons - il compare desormais au reglage lu,
+# jamais a une position supposee.
+TEMPLATE_PAR_SUFFIXE = {
+    "chatelier": "templates/product.chatelier.json",
+    "ch-produit": "templates/product.ch-produit.json",
+    "ch-griffoir": "templates/product.ch-griffoir.json",
+    "ch-mural": "templates/product.ch-mural.json",
+    "ch-piece": "templates/product.ch-piece.json",
+}
+
+
+def templates_par_handle():
+    q = '{ products(first:60){ nodes{ handle templateSuffix } } }'
+    r = gql_admin(q)
+    return {n["handle"]: n["templateSuffix"] for n in r["data"]["products"]["nodes"]}
+
+
+def pre_selection_par_theme(theme_id, suffixes):
+    """suffixe de template -> valeur de pre_selection REELLEMENT posee sur ce
+    theme (defaut schema 'seul' si la cle est absente, comme Liquid le ferait
+    avec `| default: 'seul'`). Les fichiers portent un bloc de commentaire
+    JS avant le JSON ("contenu auto-genere") : on ne json.loads() qu'a partir
+    de la premiere accolade, jamais le fichier entier."""
+    fichiers = sorted({TEMPLATE_PAR_SUFFIXE[s] for s in suffixes if s in TEMPLATE_PAR_SUFFIXE})
+    if not fichiers:
+        return {}
+    q = '''query($id:ID!,$f:[String!]){ theme(id:$id){ files(filenames:$f,first:20){
+      nodes{ filename body{ ... on OnlineStoreThemeFileBodyText { content } } } } } }'''
+    r = gql_admin(q, {"id": f"gid://shopify/OnlineStoreTheme/{theme_id}", "f": fichiers})
+    out = {}
+    for noeud in r["data"]["theme"]["files"]["nodes"]:
+        contenu = noeud["body"]["content"]
+        contenu_json = contenu[contenu.index("{"):]
+        d = json.loads(contenu_json)
+        reglages = d["sections"]["main"]["settings"]
+        suffixe = next(s for s, f in TEMPLATE_PAR_SUFFIXE.items() if f == noeud["filename"])
+        out[suffixe] = reglages.get("pre_selection", "seul")
+    return out
+
+
+def cle_attendue(handle, pre_selection):
+    """La cle que Liquid coche a l'ouverture (ch-formules.liquid,
+    ch_checked_cle) : 'essentiel' seulement si le reglage vaut 'reco' ET que
+    la fiche porte un palier de cette cle (jamais les fiches EXCLUES/SANS_PACK,
+    qui n'ont qu'un seul palier 'seul', quel que soit le reglage)."""
+    if handle in EXCLUES or handle in SANS_PACK:
+        return "seul"
+    return "essentiel" if pre_selection == "reco" else "seul"
+
+
+def _txt_vers_float(txt):
+    return float(txt.replace("\xa0", "").replace(" ", "").replace("€", "").replace(",", "."))
+
+
+def prix_barre_radio(html, cle):
+    """data-ch-prix / data-ch-barre du radio 'ch-formule' portant cette cle,
+    lus dans le HTML brut (rendus par Liquid, jamais par le JS qui ne tourne
+    pas ici). Rend (prix, barre_ou_None) pour la premiere occurrence trouvee
+    (les branches desktop/mobile portent la meme valeur)."""
+    m = re.search(
+        r'name="ch-formule"[^>]*value="%s"[^>]*data-ch-prix="([^"]+)"(?:[^>]*data-ch-barre="([^"]+)")?'
+        % re.escape(cle), html)
+    if not m:
+        return None, None
+    prix = _txt_vers_float(m.group(1))
+    barre = _txt_vers_float(m.group(2)) if m.group(2) else None
+    return prix, barre
 
 
 def ouvreur():
@@ -155,7 +236,7 @@ def exiger(condition, message):
     return condition
 
 
-def controler_fiche(ouvre, handle, prix_flux, theme_id):
+def controler_fiche(ouvre, handle, prix_flux, theme_id, cle_visee):
     url = f"{BASE}/products/{handle}"
     html = charger(ouvre, url)
     rendu = theme_rendu(html)
@@ -168,25 +249,58 @@ def controler_fiche(ouvre, handle, prix_flux, theme_id):
     coches = paliers_coches(html)
     non_cachees = barres_non_cachees(html)
 
+    # JSON-LD et CTA (bouton, rendu serveur AVANT tout JS) restent toujours le
+    # prix nu du flux : aucun des deux gabarits appelants ne lit pre_selection
+    # pour ces deux elements, quelle que soit la position du reglage. C'est
+    # cette invariance-la que Merchant Center consulte reellement (JSON-LD et
+    # /products.json), donc elle ne depend jamais de la position.
     eg_jsonld = abs(jsonld - prix_flux) < 0.005
     eg_cta = all(abs(c - prix_flux) < 0.005 for c in ctas)
-    seul_ouvert = bool(coches) and all(c == "seul" for c in coches)
-    aucun_barre = not non_cachees
 
-    exiger(eg_jsonld, f"{handle} : JSON-LD {jsonld} == flux {prix_flux}")
-    exiger(eg_cta, f"{handle} : CTA {ctas} == flux {prix_flux}")
-    exiger(seul_ouvert,
-           f"{handle} : palier(s) coche(s) a l'ouverture {coches or '(aucun trouve)'} == ['seul']")
-    exiger(aucun_barre,
-           f"{handle} : aucune balise .ch-cta-barre visible au chargement "
-           f"({len(non_cachees)} non cachee(s) trouvee(s))" if non_cachees
-           else f"{handle} : aucune balise .ch-cta-barre visible au chargement")
+    # Ce qui DEPEND de la position, en revanche, c'est le palier coche a
+    # l'ouverture (rendu par Liquid selon section.settings.pre_selection) :
+    # comparer a la cle REELLEMENT attendue pour ce reglage plutot que de
+    # supposer 'seul' partout, sans quoi ce controle devient du bruit des
+    # qu'on bascule sur 'reco' (corrige le 13/09, revue finale).
+    cle_ouverte_conforme = bool(coches) and all(c == cle_visee for c in coches)
+    exiger(cle_ouverte_conforme,
+           f"{handle} : palier(s) coche(s) a l'ouverture {coches or '(aucun trouve)'} "
+           f"== ['{cle_visee}'] (reglage courant)")
+
+    if cle_visee == "seul":
+        aucun_barre = not non_cachees
+        exiger(aucun_barre,
+               f"{handle} : aucune balise .ch-cta-barre visible au chargement "
+               f"({len(non_cachees)} non cachee(s) trouvee(s))")
+        prix_radio_ok = True
+    else:
+        # Reglage 'reco' : la balise .ch-cta-barre du BOUTON reste hidden
+        # dans le HTML brut que ce controle lit (elle n'est levee que par le
+        # JS de ch-formules.liquid, qui ne tourne jamais ici) — seule la
+        # carte de l'accordeon, deja rendue cote serveur, peut prouver que le
+        # prix affiche correspond a la position 'reco'. On lit ces deux
+        # attributs sur le radio coche et on les compare a la table de
+        # reference (verif_paliers.REFERENCE), pas a une supposition.
+        aucun_barre = True  # invariant du bouton, sans rapport avec la position
+        prix_radio, barre_radio = prix_barre_radio(html, cle_visee)
+        cle_ref = (handle, cle_visee)
+        if cle_ref in REFERENCE:
+            barre_ref, eco_ref, pack_ref = REFERENCE[cle_ref]
+            prix_radio_ok = (prix_radio is not None and abs(prix_radio - pack_ref) < 0.005
+                              and barre_radio is not None and abs(barre_radio - barre_ref) < 0.005)
+            exiger(prix_radio_ok,
+                   f"{handle} : radio '{cle_visee}' prix={prix_radio} barre={barre_radio} "
+                   f"== reference pack={pack_ref} barre={barre_ref}")
+        else:
+            prix_radio_ok = prix_radio is not None
+            exiger(prix_radio_ok,
+                   f"{handle} : radio '{cle_visee}' porte un prix lisible ({prix_radio})")
 
     LIGNES.append({
         "handle": handle, "flux": prix_flux, "jsonld": jsonld, "cta": ctas,
-        "coches": coches, "barres_non_cachees": len(non_cachees),
-        "jsonld_ok": eg_jsonld, "cta_ok": eg_cta, "seul_ok": seul_ouvert,
-        "barre_ok": aucun_barre,
+        "coches": coches, "cle_visee": cle_visee, "barres_non_cachees": len(non_cachees),
+        "jsonld_ok": eg_jsonld, "cta_ok": eg_cta, "cle_ouverte_ok": cle_ouverte_conforme,
+        "barre_ok": aucun_barre, "prix_radio_ok": prix_radio_ok,
     })
 
 
@@ -215,14 +329,24 @@ def main():
            f"le flux et paliers.py (FICHES+EXCLUES+SANS_PACK) portent les memes "
            f"20 handles (ecart : {set(flux) ^ set(HANDLES)})")
 
+    # Reglage REELLEMENT pose sur le theme controle, par fiche : jamais une
+    # position supposee (voir TEMPLATE_PAR_SUFFIXE / pre_selection_par_theme
+    # plus haut, correction du 13/09).
+    suffixes = templates_par_handle()
+    reglages = pre_selection_par_theme(theme_id, set(suffixes.values()))
+    print("\nreglage pre_selection lu sur le theme controle, par template")
+    for suf, val in sorted(reglages.items()):
+        print(f"  {suf:14} -> {val}")
+    cles_visees = {h: cle_attendue(h, reglages.get(suffixes.get(h), "seul")) for h in HANDLES}
+
     print(f"\ncontrole des {len(HANDLES)} fiches (theme {theme_id})")
     for handle in HANDLES:
-        print(f"\n{handle}")
+        print(f"\n{handle}  (cle visee : {cles_visees[handle]})")
         if handle not in flux:
             exiger(False, f"{handle} absent du flux /products.json")
             continue
         time.sleep(1.2)  # espacement volontaire, memoire storefront-429
-        controler_fiche(ouvre, handle, flux[handle], theme_id)
+        controler_fiche(ouvre, handle, flux[handle], theme_id, cles_visees[handle])
 
     print(f"\n{len(ECHECS)} echec(s) sur {len(HANDLES)} fiches")
     print("\n=== JSON (pour le rapport) ===")
