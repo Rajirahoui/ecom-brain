@@ -23,15 +23,22 @@ seul article remisable est present) ; puis une cinquieme regle
 le-massif (abandonnee avant meme l'epreuve de panier, par decision de
 principe : le Durable n'a pas besoin de deux remises). Decision retenue :
 4 regles, toutes en quantite 1, `CH-REMISE-ARBRES` ne remise que le
-griffoir. Ce script supprime explicitement toute regle
-`CH-REMISE-MASSIF-POTEAU` ou `CH-REMISE-POTEAU-AVEC-GRIFFOIR` qui
-resterait active chez Shopify : une regle orpheline qui traine fausserait
-tous les calculs de panier bien plus qu'une regle absente.
+griffoir.
+
+Revue du 13/09 (Critique) : la premiere version de ce script supprimait
+une liste figee `["CH-REMISE-MASSIF-POTEAU", "CH-REMISE-POTEAU-AVEC-GRIFFOIR"]`,
+c'est-a-dire les deux erreurs DEJA rencontrees cette session, pas une
+regle generale. Une famille future renommee ou retiree de `_regles()`
+aurait laisse sa regle active indefiniment, invisible tant qu'un humain
+n'aurait pas pense a l'ajouter a la liste. Corrige : toute regle dont le
+titre commence par `CH-REMISE-` et qui n'apparait pas dans `_regles()` est
+calculee comme orpheline (difference d'ensembles contre l'etat reellement
+lu chez Shopify) et supprimee, sans liste a maintenir a la main.
 
 Rejouable : une regle du meme nom (CH-REMISE-*) deja presente est mise a
 jour (discountAutomaticBxgyUpdate), jamais dupliquee. Relancer ce script
-deux fois de suite laisse exactement 4 regles en place, et confirme a
-chaque fois l'absence des deux orphelines.
+deux fois de suite laisse exactement les regles de `_regles()` en place,
+et confirme a chaque fois l'absence de toute autre regle `CH-REMISE-*`.
 
 Usage : python3 creer_remises.py
 """
@@ -47,7 +54,6 @@ from verif_paliers import gql  # noqa: E402
 from ecrire_paliers import ids  # noqa: E402
 
 DEBUT = "2026-09-13T00:00:00Z"
-ORPHELINES = ["CH-REMISE-MASSIF-POTEAU", "CH-REMISE-POTEAU-AVEC-GRIFFOIR"]
 
 CREATE = """mutation($d:DiscountAutomaticBxgyInput!){
   discountAutomaticBxgyCreate(automaticBxgyDiscount:$d){
@@ -136,19 +142,29 @@ def existantes():
     return out
 
 
-def supprimer_orphelines(deja):
-    """Retire les regles perimees des revues precedentes si elles trainent.
+def orphelines(deja):
+    """Regles CH-REMISE-* presentes chez Shopify mais absentes de
+    _regles() : une difference d'ensembles contre l'etat reellement lu,
+    pas une liste figee des erreurs deja rencontrees (voir la revue du
+    13/09 en tete de fichier). Calculee a chaque appel : une famille
+    renommee ou retiree de `_regles()` demain se retrouve ici sans qu'il
+    faille toucher ce fichier.
+    """
+    noms_attendus = {nom for nom, *_ in _regles()}
+    return [nom for nom in deja if nom not in noms_attendus]
 
-    Une regle absente de paliers._regles() mais toujours ACTIVE chez
-    Shopify fausserait la combinaison sur le palier Durable du Massif
-    exactement comme avant la decision finale : elle doit disparaitre, pas
-    juste etre ignoree.
+
+def supprimer_orphelines(deja):
+    """Retire toute regle CH-REMISE-* qui trainerait sans etre dans
+    _regles(). Une regle orpheline active fausserait la combinaison des
+    remises au panier exactement comme avant la decision finale.
     """
     ok = True
-    for orpheline in ORPHELINES:
-        if orpheline not in deja:
-            print("ok    ", orpheline, "deja absente")
-            continue
+    a_supprimer = orphelines(deja)
+    if not a_supprimer:
+        print("ok    ", "aucune regle orpheline")
+        return True
+    for orpheline in a_supprimer:
         r = _post(DELETE, {"id": deja[orpheline]["id"]})
         payload = r["data"]["discountAutomaticDelete"]
         if payload["userErrors"]:
