@@ -20,7 +20,12 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).parent
-FICHIERS = sorted(RACINE.glob("sections/*.liquid")) + sorted(RACINE.glob("snippets/*.liquid"))
+# Les feuilles de style comptent : le bloc Conseils de l'accueil portait son plafond
+# dans assets/chatelier.css, et une premiere passe qui ne scannait que les sections
+# l'a laisse seul a 1280 px au milieu d'un site passe a 1680.
+FICHIERS = (sorted(RACINE.glob("sections/*.liquid"))
+            + sorted(RACINE.glob("snippets/*.liquid"))
+            + sorted(RACINE.glob("assets/*.css")))
 
 PLAFOND = "1680px"
 ANCIEN = "1280px"
