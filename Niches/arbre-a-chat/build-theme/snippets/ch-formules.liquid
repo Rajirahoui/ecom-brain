@@ -44,6 +44,19 @@
     assign ch_checked_cle = 'essentiel'
   endif
   assign ch_jouet = all_products['jouet-a-macher-a-lherbe-a-chat']
+  comment
+    Regression signalee par Raji le 2026-09-13 : sur les fiches a variantes reelles
+    (les 4 fibres de poteau, "A l'unite"/"Lot de 2"/"Lot de 4"), l'ancien bloc formules
+    doublait comme selecteur de variante. En le remplacant par l'accordeon des paliers,
+    ces 4 fiches avaient perdu tout moyen de choisir leur lot. Le premier composant de
+    chaque palier EST le produit principal : ce garde-fou decide si ses variantes se
+    rendent en menu deroulant sur la ligne du produit principal. Sur les 16 autres
+    fiches, product.variants.size vaut 1, rien de plus ne s'affiche.
+  endcomment
+  assign ch_var_gate = false
+  if product.variants.size > 1
+    assign ch_var_gate = true
+  endif
 -%}
 {%- comment -%}
   Le <form> qui suit n'est pas celui du panier : il n'a ni action ni bouton
@@ -70,8 +83,53 @@
       assign ch_reco = true
     endif
     assign ch_lignes = ch_p.composants | slice: 1, 19
+    assign ch_lignes_avant = false
+    if ch_var_gate or ch_lignes.size > 0
+      assign ch_lignes_avant = true
+    endif
+
+    comment
+      Le premier composant est toujours le produit principal (paliers.py,
+      calculer() : "lignes = [{handle, variante: None, prix: prix_f}, ...]"),
+      a son prix suppose (la premiere variante du catalogue). ch_reste_cents
+      isole ce que le palier ajoute EN PLUS de ce produit (l'herbe a chat pour
+      le poteau) : c'est un ecart entre deux valeurs du metachamp, jamais un
+      montant invente, et il ne bouge pas quand la variante change puisque
+      l'economie porte sur ce complement-la, pas sur le produit principal.
+    endcomment
+    assign ch_var_assume_cents = ch_p.composants.first.prix | times: 100 | round
+    assign ch_reste_cents = 0
+    assign ch_economie_cents = 0
+    if ch_p.barre
+      assign ch_barre_statique_cents = ch_p.barre | times: 100 | round
+      assign ch_reste_cents = ch_barre_statique_cents | minus: ch_var_assume_cents
+      assign ch_economie_cents = ch_p.economie | times: 100 | round
+    endif
+
+    comment
+      ch_var_prix_cents part de la variante REELLEMENT selectionnee sur la page
+      (product.selected_or_first_available_variant, deja en cents en Liquid),
+      pas de l'hypothese du metachamp : c'est ce qui garde le prix affiche a
+      l'atterrissage egal au prix du flux meme quand la premiere variante du
+      catalogue n'est pas celle que Shopify a preselectionnee (rupture de
+      stock, ?variant= dans l'URL). Le JS de selection prend le relais pour
+      les changements apres coup.
+    endcomment
+    assign ch_var_prix_cents = ch_var_assume_cents
+    if ch_var_gate
+      assign ch_var_prix_cents = product.selected_or_first_available_variant.price
+    endif
+
+    assign ch_prix_calc_cents = ch_p.prix | times: 100 | round
+    assign ch_barre_calc_cents = null
+    if ch_p.barre
+      assign ch_barre_calc_cents = ch_var_prix_cents | plus: ch_reste_cents
+      assign ch_prix_calc_cents = ch_barre_calc_cents | minus: ch_economie_cents
+    elsif ch_var_gate
+      assign ch_prix_calc_cents = ch_var_prix_cents
+    endif
   -%}
-  <label class="ch-formule" data-ch-cle="{{ ch_p.cle }}" style="position: relative; display: block; border: {% if ch_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if ch_reco %}18px 16px 14px 16px{% else %}13px 16px{% endif %}; cursor: pointer; box-shadow: {% if ch_reco %}0 4px 18px rgba(180,83,42,0.14){% else %}none{% endif %};">
+  <label class="ch-formule" data-ch-cle="{{ ch_p.cle }}" data-ch-reste-cents="{{ ch_reste_cents }}" data-ch-economie-cents="{{ ch_economie_cents }}" style="position: relative; display: block; border: {% if ch_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if ch_reco %}18px 16px 14px 16px{% else %}13px 16px{% endif %}; cursor: pointer; box-shadow: {% if ch_reco %}0 4px 18px rgba(180,83,42,0.14){% else %}none{% endif %};">
     {%- if ch_reco -%}<span data-ch-reco style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</span>{%- endif -%}
     <span style="display: flex; align-items: center; gap: 12px;">
       <input
@@ -80,8 +138,8 @@
         class="ch-formule-radio"
         value="{{ ch_p.cle }}"
         {% if ch_checked %}checked{% endif %}
-        data-ch-prix="{{ ch_p.prix | times: 100 | round | money_without_currency }} €"
-        {% if ch_p.barre %}data-ch-barre="{{ ch_p.barre | times: 100 | round | money_without_currency }} €"{% endif %}
+        data-ch-prix="{{ ch_prix_calc_cents | money_without_currency }} €"
+        {% if ch_barre_calc_cents %}data-ch-barre="{{ ch_barre_calc_cents | money_without_currency }} €"{% endif %}
         data-ch-lignes='{{ ch_p.composants | json }}'
         style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;">
       <span class="ch-dot" aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; border: {% if ch_checked %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></span>
@@ -90,13 +148,31 @@
         {%- if ch_p.sous_titre != blank -%}<span style="font-size: 12.5px; color: #5C4B3A;">{{ ch_p.sous_titre | escape }}</span>{%- endif -%}
       </span>
       <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex-shrink: 0;">
-        {%- if ch_p.barre -%}<s style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_p.barre | times: 100 | round | money_without_currency }} €</s>{%- endif -%}
-        <span style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{{ ch_p.prix | times: 100 | round | money_without_currency }} €</span>
+        {%- if ch_barre_calc_cents -%}<s class="ch-formule-barre" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_barre_calc_cents | money_without_currency }} €</s>{%- endif -%}
+        <span class="ch-formule-prix" style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{{ ch_prix_calc_cents | money_without_currency }} €</span>
         {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">Economie de {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
       </span>
     </span>
     <span class="ch-formule-detail" {% unless ch_checked %}hidden{% endunless %} style="display: block; overflow: hidden; max-height: {% if ch_checked %}1600{% else %}0{% endif %}px; transition: max-height .24s ease;">
       <span style="display: flex; flex-direction: column; gap: 9px; padding-top: 13px;">
+        {%- if ch_var_gate -%}
+        {%- comment -%}
+          Le premier composant, c'est le produit principal. Quand il porte plusieurs
+          variantes reelles (les 4 fibres de poteau : a l'unite, lot de 2, lot de 4),
+          c'est ici, pas dans une case a cocher, qu'on choisit laquelle acheter. Sur
+          les fiches a variante unique, ch_var_gate est faux et ce bloc ne rend rien
+          du tout, pas meme un menu a une seule entree.
+        {%- endcomment -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          {%- if product.featured_image -%}<img src="{{ product.featured_image | image_url: width: 128 }}" alt="{{ product.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ product.title | escape }}</span>
+          <select class="ch-variante-select" aria-label="Choisir la quantite de {{ product.title | escape }}" style="font-size: 13.5px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 7px 8px; background: #FDFBF7; font-family: inherit;">
+            {%- for ch_v in product.variants -%}
+            <option value="{{ ch_v.id }}" data-prix-cents="{{ ch_v.price }}" {% if ch_v.id == product.selected_or_first_available_variant.id %}selected{% endif %} {% unless ch_v.available %}disabled{% endunless %}>{{ ch_v.title }} · {{ ch_v.price | money_without_currency }} €</option>
+            {%- endfor -%}
+          </select>
+        </span>
+        {%- endif -%}
         {%- for ch_c in ch_lignes -%}
         {%- assign ch_cp = all_products[ch_c.handle] -%}
         <span style="display: flex; align-items: center; gap: 9px;">
@@ -107,7 +183,7 @@
         </span>
         {%- endfor -%}
         {%- if ch_p.offerts contains 'guide' -%}
-        <span style="display: flex; align-items: center; gap: 9px; padding-top: {% if ch_lignes.size > 0 %}4px; border-top: 1px dashed #E2D7C3;{% else %}0;{% endif %}">
+        <span style="display: flex; align-items: center; gap: 9px; padding-top: {% if ch_lignes_avant %}4px; border-top: 1px dashed #E2D7C3;{% else %}0;{% endif %}">
           <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v3.webp?v=1788398076&width=128" alt="Guide Les 7 premiers jours" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
           <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">Guide « Les 7 premiers jours »</span>
           <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
@@ -156,6 +232,57 @@
     }, 260);
   }
 
+  function formatCents(c){ return (c / 100).toFixed(2).replace('.', ',') + ' €'; }
+
+  // Le premier composant de chaque palier est le produit principal : quand il porte
+  // plusieurs variantes reelles, le menu deroulant qui les liste (une ligne, "seul" et
+  // "essentiel" en portent chacun un exemplaire, synchronises entre eux et entre les
+  // deux branches desktop/mobile) recalcule le barre et le prix de CHAQUE palier, pas
+  // seulement de celui qu'on regarde : l'economie ne bouge pas, elle porte sur le
+  // complement (l'herbe a chat), jamais sur le produit principal.
+  function recalcVariante(idVariante, prixCents){
+    document.querySelectorAll('.ch-variante-select').forEach(function(s){
+      if (s.value !== idVariante) s.value = idVariante;
+    });
+    document.querySelectorAll('.ch-formule').forEach(function(carte){
+      var radio = carte.querySelector('input.ch-formule-radio');
+      if (!radio) return;
+      var estPack = radio.hasAttribute('data-ch-barre');
+      var prixTxt, barreTxt = null;
+      if (estPack) {
+        var reste = parseInt(carte.getAttribute('data-ch-reste-cents') || '0', 10);
+        var eco = parseInt(carte.getAttribute('data-ch-economie-cents') || '0', 10);
+        barreTxt = formatCents(prixCents + reste);
+        prixTxt = formatCents(prixCents + reste - eco);
+      } else {
+        prixTxt = formatCents(prixCents);
+      }
+      var prixEl = carte.querySelector('.ch-formule-prix');
+      var barreEl = carte.querySelector('.ch-formule-barre');
+      if (prixEl) prixEl.textContent = prixTxt;
+      if (barreEl && barreTxt) barreEl.textContent = barreTxt;
+      radio.setAttribute('data-ch-prix', prixTxt);
+      if (barreTxt) radio.setAttribute('data-ch-barre', barreTxt);
+      // data-ch-lignes sert a la tache 5 (panier multi-lignes) : on y garde le prix
+      // du produit principal a jour, sans quoi elle partirait d'un prix perime des
+      // que le client change de lot.
+      try {
+        var lignes = JSON.parse(radio.getAttribute('data-ch-lignes'));
+        if (lignes && lignes[0]) {
+          lignes[0].prix = prixCents / 100;
+          radio.setAttribute('data-ch-lignes', JSON.stringify(lignes));
+        }
+      } catch (e) { /* JSON deja invalide : on ne l'aggrave pas */ }
+    });
+    // L'identifiant que le formulaire d'ajout au panier enverra : la fiche n'ajoute
+    // encore que le produit principal (le panier multi-lignes est la tache 5), mais
+    // ce produit principal doit etre la bonne variante, pas systematiquement la
+    // premiere du catalogue.
+    document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = idVariante; });
+    var coche = document.querySelector('input.ch-formule-radio:checked');
+    if (coche) maj(coche);
+  }
+
   function maj(radio){
     var cle = radio.value;
     document.querySelectorAll('.ch-formule').forEach(function(carte){
@@ -184,7 +311,12 @@
   }
 
   document.addEventListener('change', function(e){
-    if (e.target && e.target.matches && e.target.matches('input.ch-formule-radio')) maj(e.target);
+    if (!e.target || !e.target.matches) return;
+    if (e.target.matches('input.ch-formule-radio')) maj(e.target);
+    if (e.target.matches('select.ch-variante-select')) {
+      var opt = e.target.selectedOptions[0];
+      if (opt) recalcVariante(e.target.value, parseInt(opt.getAttribute('data-prix-cents'), 10));
+    }
   });
 
   // Etat initial : deja correct cote serveur (checked/hidden rendus par Liquid), rien a

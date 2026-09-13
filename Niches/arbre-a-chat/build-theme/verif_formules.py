@@ -6,13 +6,27 @@ Usage : python3 verif_formules.py
 Sortie : une ligne par check, code 1 si au moins un echoue.
 """
 import glob
+import json
+import os
 import re
 import sys
+import urllib.request
 from pathlib import Path
 
 RACINE = Path(__file__).parent
 SRC = RACINE / "snippets" / "ch-formules.liquid"
 S = SRC.read_text(encoding="utf-8")
+
+# Regression du 2026-09-13 (signalee par Raji) : ce sont les seules fiches, sur les
+# vingt, qui portent plus d'une variante Shopify reelle (a l'unite / lot de 2 / lot
+# de 4). L'ancien bloc formules doublait comme selecteur de variante pour elles
+# precisement ; le nouveau doit le leur rendre, et ne rien afficher de plus ailleurs.
+FIBRES_MULTI_VARIANTE = {
+    "poteau-sisal-de-rechange",
+    "poteau-sisal-de-rechange-vert",
+    "poteau-sisal-de-rechange-brun",
+    "poteau-jute-de-rechange",
+}
 
 CHECKS = []
 
@@ -97,6 +111,59 @@ def _focusable():
 def _label():
     assert re.search(r'<label class="ch-formule"', S), "pas de label.ch-formule"
     assert 'data-ch-var' not in S, "le snippet reprend l'ancien attribut data-ch-var"
+
+
+@check("le selecteur de variante est cantonne au garde-fou ch_var_gate (variants.size > 1)")
+def _variante_gate_structure():
+    """Regression du 2026-09-13 : le premier composant de chaque palier EST le
+    produit principal. Sur les fiches a plusieurs vraies variantes Shopify (les 4
+    fibres de poteau), il doit se choisir en menu deroulant ; ailleurs, rien de
+    plus ne doit apparaitre, pas meme un menu a une seule entree."""
+    assert "ch_var_gate = false" in S, "le gate n'est pas initialise a faux par defaut"
+    assert "product.variants.size > 1" in S, "le gate ne teste pas variants.size > 1"
+    # Les blocs Liquid s'imbriquent (le select porte lui-meme un {% if
+    # product.featured_image %}) : un regex non-gourmand sur le premier {%- endif -%}
+    # rencontre s'arreterait sur un endif interne. On borne plutot la fenetre par le
+    # marqueur suivant connu du gabarit (la boucle des lignes de complement), stable
+    # tant que le select reste rendu avant elle.
+    i = S.find("{%- if ch_var_gate -%}")
+    j = S.find("{%- for ch_c in ch_lignes -%}")
+    assert i != -1, "aucun bloc {%- if ch_var_gate -%} trouve"
+    assert j != -1 and j > i, "reperage de la fenetre du garde-fou impossible"
+    assert 'class="ch-variante-select"' in S[i:j], \
+        "le select de variante n'est pas a l'interieur du garde-fou ch_var_gate"
+
+
+@check("le selecteur recalcule le barre/prix du palier et l'identifiant du formulaire, jamais l'economie")
+def _variante_recalc():
+    assert "recalcVariante" in S, "aucune fonction de recalcul au changement de variante"
+    assert "ch-var-input" in S, "le recalcul ne met pas a jour l'identifiant envoye au panier"
+    assert "data-ch-economie-cents" in S and "eco" in S, \
+        "l'economie n'est pas lue depuis le metachamp (elle ne doit jamais se recalculer)"
+    # l'economie se LIT (carte.getAttribute) mais ne doit jamais s'ecrire par le JS :
+    # seuls data-ch-prix et data-ch-barre sont reposes apres un changement de variante.
+    assert 'setAttribute(\'data-ch-economie' not in S and 'setAttribute("data-ch-economie' not in S, \
+        "le JS ecrit dans data-ch-economie-cents, l'economie ne doit jamais bouger"
+
+
+@check("catalogue : le select de variante ne peut exister que sur les fiches a variantes multiples")
+def _variante_gate_catalogue():
+    """Controle live, pas seulement structurel : si Raji ajoute ou retire une
+    variante sur une fiche, cette liste se perime et ce check doit le dire, plutot
+    que de laisser le gate statique mentir sur ce qui est reellement en ligne."""
+    if "SHOPIFY_SHOP" not in os.environ or "SHOPIFY_ACCESS_TOKEN" not in os.environ:
+        print("  (ignore : SHOPIFY_SHOP/SHOPIFY_ACCESS_TOKEN absents de l'environnement)")
+        return
+    q = "{ products(first:60){ nodes{ handle variants(first:5){ nodes{ id } } } } }"
+    req = urllib.request.Request(
+        f"https://{os.environ['SHOPIFY_SHOP']}/admin/api/2025-07/graphql.json",
+        data=json.dumps({"query": q}).encode(),
+        headers={"X-Shopify-Access-Token": os.environ["SHOPIFY_ACCESS_TOKEN"],
+                 "Content-Type": "application/json"})
+    data = json.load(urllib.request.urlopen(req))["data"]["products"]["nodes"]
+    multi = {p["handle"] for p in data if len(p["variants"]["nodes"]) > 1}
+    ecart = multi.symmetric_difference(FIBRES_MULTI_VARIANTE)
+    assert not ecart, f"le catalogue live et FIBRES_MULTI_VARIANTE divergent sur : {ecart}"
 
 
 # --- Tache 7 : branchement sur les cinq gabarits --------------------------------------
