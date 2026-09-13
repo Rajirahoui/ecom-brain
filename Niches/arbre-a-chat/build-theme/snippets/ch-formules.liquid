@@ -1,0 +1,180 @@
+{%- comment -%}
+  CHATELIERS - accordeon des formules (paliers).
+
+  Source unique : product.metafields.fiche.paliers.value (JSON ecrit par
+  ecrire_paliers.py depuis build-theme/paliers.py). Ce snippet ne recalcule
+  rien : il rend ce qui est ecrit. Chaque palier porte cle, nom, sous_titre,
+  composants (le produit principal en premiere ligne, les complements
+  ensuite), barre, prix, economie, offerts.
+
+  Parametres :
+    product  - le produit de la fiche (obligatoire)
+    instance - 'desk' ou 'mob', pour ne jamais dupliquer un id dans le DOM
+               quand ce snippet est rendu deux fois sur la meme page
+               (ch-fiche.liquid porte une branche desktop et une branche
+               mobile). Purement technique, aucun effet visuel.
+
+  Le palier coche a l'ouverture vient du reglage de section pre_selection
+  (defaut 'seul'). Le palier recommande - celui qui porte le ruban - est
+  toujours celui de cle 'essentiel' : c'est le seul palier pack sur quinze
+  fiches sur seize, et sur le-massif (qui en porte trois), c'est le palier
+  du milieu, pas le plus cher, la meme convention que l'ancien bundle-salon.
+
+  L'appelant (sections/ch-fiche-produit.liquid, sections/ch-fiche.liquid)
+  garde son propre <div data-ch-bloc="formules"> autour de l'appel a ce
+  snippet : c'est ce que verifie build-theme/check_fiches.py, un controle
+  deja en place sur ch-fiche-produit.liquid, et ce snippet ne doit pas lui
+  faire perdre la trace du bloc.
+{%- endcomment -%}
+{%- liquid
+  assign ch_instance = instance | default: 'x'
+  assign ch_paliers = product.metafields.fiche.paliers.value
+-%}
+{%- if ch_paliers and ch_paliers.size > 0 -%}
+{%- liquid
+  assign ch_pre = section.settings.pre_selection | default: 'seul'
+  assign ch_a_essentiel = false
+  for ch_p in ch_paliers
+    if ch_p.cle == 'essentiel'
+      assign ch_a_essentiel = true
+    endif
+  endfor
+  assign ch_checked_cle = 'seul'
+  if ch_pre == 'reco' and ch_a_essentiel
+    assign ch_checked_cle = 'essentiel'
+  endif
+  assign ch_jouet = all_products['jouet-a-macher-a-lherbe-a-chat']
+-%}
+<div id="ch-formules-{{ product.id }}-{{ ch_instance }}" role="radiogroup" aria-label="Votre formule" style="display: flex; flex-direction: column; gap: 10px;">
+  {%- for ch_p in ch_paliers -%}
+  {%- liquid
+    assign ch_checked = false
+    if ch_p.cle == ch_checked_cle
+      assign ch_checked = true
+    endif
+    assign ch_reco = false
+    if ch_p.cle == 'essentiel'
+      assign ch_reco = true
+    endif
+    assign ch_lignes = ch_p.composants | slice: 1, 19
+  -%}
+  <label class="ch-formule" data-ch-cle="{{ ch_p.cle }}" style="position: relative; display: block; border: {% if ch_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if ch_reco %}18px 16px 14px 16px{% else %}13px 16px{% endif %}; cursor: pointer; box-shadow: {% if ch_reco %}0 4px 18px rgba(180,83,42,0.14){% else %}none{% endif %};">
+    {%- if ch_reco -%}<span data-ch-reco style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</span>{%- endif -%}
+    <span style="display: flex; align-items: center; gap: 12px;">
+      <input
+        type="radio"
+        name="ch-formule"
+        class="ch-formule-radio"
+        value="{{ ch_p.cle }}"
+        {% if ch_checked %}checked{% endif %}
+        data-ch-prix="{{ ch_p.prix | times: 100 | round | money_without_currency }} €"
+        {% if ch_p.barre %}data-ch-barre="{{ ch_p.barre | times: 100 | round | money_without_currency }} €"{% endif %}
+        data-ch-lignes='{{ ch_p.composants | json }}'
+        style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;">
+      <span class="ch-dot" aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; border: {% if ch_checked %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></span>
+      <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+        <span style="font-size: {% if ch_reco %}15.5px{% else %}14.5px{% endif %}; font-weight: 700;">{{ ch_p.nom | escape }}</span>
+        {%- if ch_p.sous_titre != blank -%}<span style="font-size: 12.5px; color: #5C4B3A;">{{ ch_p.sous_titre | escape }}</span>{%- endif -%}
+      </span>
+      <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex-shrink: 0;">
+        {%- if ch_p.barre -%}<s style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_p.barre | times: 100 | round | money_without_currency }} €</s>{%- endif -%}
+        <span style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{{ ch_p.prix | times: 100 | round | money_without_currency }} €</span>
+        {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">Economie de {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
+      </span>
+    </span>
+    <span class="ch-formule-detail" {% unless ch_checked %}hidden{% endunless %} style="display: block; overflow: hidden; max-height: {% if ch_checked %}1600{% else %}0{% endif %}px; transition: max-height .24s ease;">
+      <span style="display: flex; flex-direction: column; gap: 9px; padding-top: 13px;">
+        {%- for ch_c in ch_lignes -%}
+        {%- assign ch_cp = all_products[ch_c.handle] -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <svg width="16" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 3v7a4 4 0 0 0 4 4h9"></path><path d="M13 10l4 4-4 4"></path></svg>
+          {%- if ch_cp.featured_image -%}<img src="{{ ch_cp.featured_image | image_url: width: 128 }}" alt="{{ ch_cp.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_cp.title | escape }}{% if ch_c.variante %} · {{ ch_c.variante }}{% endif %}</span>
+          <span style="font-size: 13.5px; font-weight: 700; white-space: nowrap;">{{ ch_c.prix | times: 100 | round | money_without_currency }} €</span>
+        </span>
+        {%- endfor -%}
+        {%- if ch_p.offerts contains 'guide' -%}
+        <span style="display: flex; align-items: center; gap: 9px; padding-top: {% if ch_lignes.size > 0 %}4px; border-top: 1px dashed #E2D7C3;{% else %}0;{% endif %}">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v3.webp?v=1788398076&width=128" alt="Guide Les 7 premiers jours" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">Guide « Les 7 premiers jours »</span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'jouet' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-jouet-v2.webp?v=1788397262&width=128" alt="Jouet a macher a l'herbe a chat" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_jouet.title | escape }} <s style="font-weight: 400; color: #8A7860;">{{ ch_jouet.price | money_without_currency }} €</s></span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+      </span>
+    </span>
+  </label>
+  {%- endfor -%}
+</div>
+<style>
+.ch-formule-radio:focus-visible + .ch-dot { outline: 2px solid #B4532A; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .ch-formule-detail { transition: none; } }
+</style>
+<script>
+(function(){
+  if (window.__chFormulesListo) return;   // le snippet peut se rendre deux fois (desk + mob) sur la meme page
+  window.__chFormulesListo = true;
+
+  function enCents(txt){ return Math.round(parseFloat(String(txt).replace(/[^0-9,]/g, '').replace(',', '.') || '0') * 100); }
+
+  function ouvrir(det){
+    det.hidden = false;
+    var cible = det.scrollHeight;
+    det.style.maxHeight = '0px';
+    // reflow force pour que le passage a la valeur cible transitionne bien.
+    // eslint-disable-next-line no-unused-expressions
+    det.offsetHeight;
+    det.style.maxHeight = cible + 'px';
+  }
+  function fermer(det){
+    det.style.maxHeight = det.scrollHeight + 'px';
+    det.offsetHeight;
+    det.style.maxHeight = '0px';
+    clearTimeout(det._chTimer);
+    det._chTimer = setTimeout(function(){
+      if (det.style.maxHeight === '0px') det.hidden = true;   // rien d'entre-temps n'a rouvert la carte
+    }, 260);
+  }
+
+  function maj(radio){
+    var cle = radio.value;
+    document.querySelectorAll('.ch-formule').forEach(function(carte){
+      var det = carte.querySelector('.ch-formule-detail');
+      if (!det) return;
+      if (carte.getAttribute('data-ch-cle') === cle){
+        clearTimeout(det._chTimer);
+        ouvrir(det);
+      } else if (!det.hidden || parseFloat(det.style.maxHeight) > 0) {
+        fermer(det);
+      }
+      var dot = carte.querySelector('.ch-dot');
+      if (dot) dot.style.border = (carte.getAttribute('data-ch-cle') === cle) ? '6px solid #B4532A' : '2px solid #C9B99F';
+    });
+    var prixTxt = radio.getAttribute('data-ch-prix');
+    var barreTxt = radio.getAttribute('data-ch-barre');
+    if (window.chSetBase) {
+      window.chSetBase(enCents(prixTxt));
+    } else {
+      document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = prixTxt; });
+    }
+    document.querySelectorAll('.ch-cta-barre').forEach(function(x){
+      if (barreTxt) { x.textContent = barreTxt; x.hidden = false; }
+      else { x.hidden = true; x.textContent = ''; }
+    });
+  }
+
+  document.addEventListener('change', function(e){
+    if (e.target && e.target.matches && e.target.matches('input.ch-formule-radio')) maj(e.target);
+  });
+
+  // Etat initial : deja correct cote serveur (checked/hidden rendus par Liquid), rien a
+  // faire ici tant que le prix de depart du bouton egale la formule seul par defaut.
+})();
+</script>
+{%- endif -%}
