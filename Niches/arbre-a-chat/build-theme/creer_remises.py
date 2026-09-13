@@ -124,7 +124,25 @@ def entree(nom, achete, obtient, quantite, gid, existant=None):
             "value": {"discountOnQuantity": {
                 "quantity": str(quantite),
                 "effect": {"percentage": TAUX}}}},
-        "usesPerOrderLimit": "1",
+        # Retire le 13/09 (revue finale, point 3). Epreuve de panier reel :
+        # deux formules de la meme famille achetees ensemble (griffoir +
+        # feuille x2 + souris, une ligne par formule) ne remisaient qu'UNE
+        # fois avec la limite a 1 -- 17,45 EUR au lieu des 39,90 EUR promis
+        # par les deux fiches, 22,45 EUR factures en trop. Sans la limite,
+        # la regle s'applique une fois par paire declencheur+remisable
+        # reellement presente au panier (borne par la quantite de chaque
+        # cote, jamais par un plafond artificiel par commande) : le meme
+        # panier encaisse alors exactement les 39,90 EUR promis (143,80 EUR
+        # au lieu de 166,25 EUR), preuve par panier reel le 13/09 (voir le
+        # rapport de la passe de corrections). Panier d'abus eprouve dans la
+        # foulee (1 arbre + 4 griffoirs, CH-REMISE-ARBRES) : 455,50 EUR
+        # encaisses, UN SEUL griffoir remise (29,50 EUR) sur les quatre --
+        # bornee par l'unique arbre declencheur present, pas par la limite
+        # retiree. Retirer usesPerOrderLimit ne cree pas de remise en
+        # cascade des lors que le declencheur reste rare.
+        # `null` explicite (pas juste omis) : discountAutomaticBxgyUpdate
+        # applique un champ absent comme "inchange", pas comme "efface".
+        "usesPerOrderLimit": None,
     }
 
 
