@@ -27,6 +27,12 @@ def theme_gid(brut):
     return brut if brut.startswith("gid://") else f"gid://shopify/OnlineStoreTheme/{brut}"
 
 
+def extraire_creer(argv):
+    """Rend (creer, chemins) en retirant --creer de argv."""
+    reste = [a for a in argv if a != "--creer"]
+    return len(reste) != len(argv), reste
+
+
 def extraire_theme(argv):
     """Rend (theme_gid, chemins) en retirant --theme/--theme=<id> de argv.
 
@@ -62,9 +68,10 @@ POUSSER = '''mutation($id:ID!,$files:[OnlineStoreThemeFilesUpsertFileInput!]!){
 
 
 def main(argv):
+    creer, argv = extraire_creer(argv)
     theme, chemins = extraire_theme(argv)
     if not chemins:
-        print("Usage : python3 pousser_sections.py [--theme <id>] <chemin> [<chemin>...]")
+        print("Usage : python3 pousser_sections.py [--theme <id>] [--creer] <chemin> [<chemin>...]")
         return 1
     if len(chemins) > LIMITE_FICHIERS:
         print(f"ARRET : {len(chemins)} fichiers demandes, la requete de lecture "
@@ -76,9 +83,14 @@ def main(argv):
             for x in reponse["data"]["theme"]["files"]["nodes"]}
 
     absents = [ch for ch in chemins if ch not in live]
-    if absents:
+    if absents and not creer:
         print("ARRET : fichier absent du theme cible, rien n'est cree ni pousse :", absents)
+        print("Si la creation est voulue, la demander explicitement avec --creer.")
         return 1
+    if absents:
+        # La garde existe pour qu'une faute de frappe ne fabrique pas un fichier
+        # fantome. Une premiere publication est legitime, mais elle se demande.
+        print("CREATION demandee pour :", absents)
 
     # Un instantane par theme : le meme fichier vit potentiellement sur plusieurs
     # themes a la fois (live + un ou plusieurs apercus) avec un contenu different.
