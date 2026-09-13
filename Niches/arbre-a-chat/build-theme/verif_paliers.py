@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from paliers import (FICHES, PLANCHER, TAUX, calculer,  # noqa: E402
-                      GRIFFOIR, FEUILLE, _prix_cout)
+                      GRIFFOIR, FEUILLE, _prix_cout, _regles)
 
 SHOP = os.environ["SHOPIFY_SHOP"]
 TOK = os.environ["SHOPIFY_ACCESS_TOKEN"]
@@ -117,6 +117,38 @@ def verifier_exclues_justifiees(cat):
                f"exclusion justifiee par le chiffre")
 
 
+def verifier_centimes_pairs(cat):
+    """Garde ajoutee le 13/09 (revue finale) : TAUX vaut 0.50 (paliers.py),
+    une remise est donc exactement une moitie de prix. Un prix dont le
+    centime est impair (ex. 34,91) donne une moitie non entiere en centimes
+    (17,455) : Python (round(), banker's rounding) et le moteur de remise
+    Shopify au checkout n'arrondissent pas forcement pareil sur ce cas
+    limite, et l'affiche (calcule ici) peut alors diverger de l'encaisse
+    (calcule par Shopify) d'un centime. Aucun prix du catalogue actuel n'est
+    dans ce cas (tout finit par ,X0), mais rien n'empechait hier un futur
+    prix impair de passer sans qu'aucun controle ne le voie venir.
+
+    Verifie tout handle qui apparait un jour comme REMISABLE dans une regle
+    de _regles() (celui dont le prix est coupe en deux), pas les
+    declencheurs : un declencheur n'est jamais divise, seul le remisable
+    l'est.
+    """
+    print("\ncentimes pairs sur tout remisable (moitie de prix exacte)")
+    remisables = set()
+    for _nom, _declencheurs, remisables_regle, _quantite in _regles():
+        remisables.update(remisables_regle)
+    for handle in sorted(remisables):
+        if handle not in cat:
+            exiger(False, f"  {handle} (remisable) : introuvable au catalogue")
+            continue
+        for titre_variante, (prix, _cout) in cat[handle]["variants"].items():
+            cents = round(prix * 100)
+            variante = f" ({titre_variante})" if titre_variante else ""
+            exiger(cents % 2 == 0,
+                   f"  {handle}{variante} : {prix:.2f} € = {cents} centimes, "
+                   f"pair attendu (moitie exacte)")
+
+
 def metachamps():
     q = """{ products(first:60){ nodes{ handle
              metafield(namespace:"fiche", key:"paliers"){ value } } } }"""
@@ -166,6 +198,7 @@ def main():
                    f"  marge {p['marge']:.2f} >= plancher {PLANCHER}")
 
     verifier_exclues_justifiees(cat)
+    verifier_centimes_pairs(cat)
 
     exiger(reference_vue == set(REFERENCE),
            f"  {len(reference_vue)}/{len(REFERENCE)} lignes de la table de "
