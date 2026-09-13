@@ -45,6 +45,19 @@
   endif
   assign ch_jouet = all_products['jouet-a-macher-a-lherbe-a-chat']
 -%}
+{%- comment -%}
+  Le <form> qui suit n'est pas celui du panier : il n'a ni action ni bouton
+  d'envoi, il existe seulement pour donner a ce groupe de radios sa PROPRE
+  portee. Sans lui, les radios "name=ch-formule" de la branche desktop et
+  ceux de la branche mobile (toutes deux dans le DOM en meme temps, l'une
+  cachee par CSS selon la largeur) appartiendraient au MEME groupe natif : le
+  navigateur ne garde coche que le dernier du groupe analyse dans le document,
+  et decoche silencieusement l'autre branche. Constate au controle du
+  2026-09-13 : la branche desktop perdait sa case "seul" au profit de la
+  branche mobile, analysee plus loin dans le HTML. display:contents pour que
+  le <form> ne casse rien de la mise en page du groupe qu'il isole.
+{%- endcomment -%}
+<form novalidate onsubmit="return false;" style="display: contents;">
 <div id="ch-formules-{{ product.id }}-{{ ch_instance }}" role="radiogroup" aria-label="Votre formule" style="display: flex; flex-direction: column; gap: 10px;">
   {%- for ch_p in ch_paliers -%}
   {%- liquid
@@ -112,6 +125,7 @@
   </label>
   {%- endfor -%}
 </div>
+</form>
 <style>
 .ch-formule-radio:focus-visible + .ch-dot { outline: 2px solid #B4532A; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .ch-formule-detail { transition: none; } }
