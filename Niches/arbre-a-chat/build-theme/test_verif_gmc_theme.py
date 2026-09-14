@@ -24,6 +24,20 @@ def test_un_nom_de_fichier_offert_est_tolere():
     assert offerts_hors_livraison('src="/cdn/shop/files/04-offert.png" ; files/ch-j1-offert.webp ; /offert/') == []
 
 
+def test_les_outils_offerts_des_cgu_sont_toleres():
+    assert offerts_hors_livraison("Si vous utilisez les outils facultatifs offerts sur le site") == []
+    assert offerts_hors_livraison("conditions auxquelles ces outils sont offerts par le ou les fournisseurs") == []
+    assert offerts_hors_livraison("le guide offert avec chaque arbre") != []
+
+
+def test_chaines_interdites_ciblent_la_promesse_pas_le_constat():
+    from verif_gmc_theme import interdits_presents
+    assert interdits_presents("<p>Le poteau vissé dans l'aggloméré prend du jeu. Ici la vis tient dans le bois.</p>") == []
+    assert interdits_presents("<p>La vis tient dans le bois, pas dans l'aggloméré</p>") == ["pas dans l'aggloméré"]
+    assert "{{ phone }}" in interdits_presents("<p>appeler au {{ phone }}</p>")
+    assert ">Submit<" in interdits_presents("<button>Submit</button>")
+
+
 def test_defauts_fiche_vide_sur_une_fiche_propre():
     html = ('<form class="ch-add-form"><input name="id" value="1">'
             '<s class="ch-cta-barre" hidden></s><span class="ch-cta-prix">249,00</span></form>'

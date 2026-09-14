@@ -22,8 +22,9 @@ from gmc_minimal import FICHIERS as FICHIERS_MINIMAL  # noqa: E402
 from gmc_coherence import FICHIERS as FICHIERS_COHERENCE  # noqa: E402
 
 # Les fichiers que le theme GMC a le droit de differer de l'ancien : les 5 du retrait
-# des formules plus les 3 de l'audit de coherence (ch-aide, ch-histoire, ch-accueil).
-FICHIERS = sorted(set(FICHIERS_MINIMAL) | set(FICHIERS_COHERENCE))
+# des formules, les 3 de l'audit de coherence (ch-aide, ch-histoire, ch-accueil) et le
+# template de la page contact (bouton « Submit » devenu « Envoyer », passe GMC du soir).
+FICHIERS = sorted(set(FICHIERS_MINIMAL) | set(FICHIERS_COHERENCE) | {"templates/page.contact.json"})
 from remises_gmc import basculer  # noqa: E402
 
 JOURNAL = Path(__file__).parent / "veilleur_bascule.log"

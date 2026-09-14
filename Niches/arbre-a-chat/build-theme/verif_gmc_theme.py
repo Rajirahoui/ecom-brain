@@ -48,7 +48,7 @@ PAGES = [("/", "racine (tiroir panier servi dans le header)"),
 # aucune ne doit revenir, sur aucune page servie. Le rapport GMC transmis par Raji
 # le 14/09 au soir a montre que le harnais ne les cherchait pas : trou de couverture.
 INTERDITS_SITE = [
-    "constaté sur une commande réelle", "part dans le carton", "dans l'aggloméré",
+    "constaté sur une commande réelle", "part dans le carton", "pas dans l'aggloméré",
     "délai réel est écrit", "refusons d'annoncer", "entre à l'atelier",
     "existe en pack", "existent sur la boutique", "composition sur la boutique", "lot des deux",
     "En stock, livraison", "Expédition depuis la France", "Expédié de France", "bois véritable",
@@ -75,8 +75,14 @@ ECHECS = []
 
 
 def offerts_hors_livraison(html):
-    return [html[max(0, m.start() - 20):m.end() + 20].replace("\n", " ")
-            for m in OFFERT.finditer(html)]
+    """Sauf « outils (facultatifs) offerts » des Conditions de service, ou « offert »
+    veut dire « fourni » et ne promet rien au client."""
+    out = []
+    for m in OFFERT.finditer(html):
+        if "outils" in html[max(0, m.start() - 40):m.start()].lower():
+            continue
+        out.append(html[max(0, m.start() - 20):m.end() + 20].replace("\n", " "))
+    return out
 
 
 def offert_majuscule(html):
