@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Les 12 controles de conformite GMC, tels que Google les voit sur le live.
+"""Les 15 controles de conformite GMC, tels que Google les voit sur le live.
 
 Ce harnais est ecrit AVANT les corrections : au premier lancement il doit echouer
-sur 10 des 12 : seuls les deux controles de non regression (prix, metachamps) partent
+sur 10 des 12 premiers : seuls les deux controles de non regression (prix, metachamps)
+partent
 au vert. Chaque tache du plan en fait passer un groupe au vert.
 
 Usage : python3 verif_gmc.py
@@ -377,6 +378,19 @@ for p in gql("""{ products(first:60){ nodes{ handle
             if "jouet" in liste and JOUET not in donnes:
                 annonces.append((p["handle"], m["key"]))
 dit(not annonces, "14. Rien n'est annonce offert sans etre donne", str(sorted(set(annonces))[:6]))
+
+# 15 : le site promet « Paiement securise, en une fois ». Aucun moyen de paiement
+# fractionne ne doit donc s'afficher. Klarna a ete retire le 14/09 par Raji ; ce
+# controle empeche qu'il revienne, lui ou un equivalent, sans que personne le voie.
+# Les icones servies par Shopify refletent les moyens reellement actives.
+FRACTIONNE = ["klarna", "clearpay", "afterpay", "alma", "oney", "cofidis", "scalapay", "sezzle"]
+accueil = lire("/")
+presents = [m for m in FRACTIONNE if f"payment_icons/{m}-" in accueil]
+promet = "en une fois" in accueil
+dit(not (promet and presents),
+    "15. Aucun paiement fractionne alors que le site promet en une fois",
+    f"promesse={promet} fractionnes={presents}")
+
 
 print(f"\n{sum(resultats)}/{len(resultats)} controles au vert")
 sys.exit(0 if all(resultats) else 1)
