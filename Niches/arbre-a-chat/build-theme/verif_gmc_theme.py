@@ -35,7 +35,39 @@ MARQUEURS_FICHE = [
 REQUIS_FICHE = ['class="ch-add-form"', 'name="id"']
 PAGES = [("/", "racine (tiroir panier servi dans le header)"),
          ("/cart", "page panier"),
-         ("/pages/guide-7-premiers-jours", "page du guide")]
+         ("/pages/guide-7-premiers-jours", "page du guide"),
+         ("/pages/notre-histoire", "page Notre histoire"),
+         ("/pages/livraison", "page Livraison"),
+         ("/pages/questions-frequentes", "page FAQ"),
+         ("/pages/cgu", "page Conditions de service"),
+         ("/pages/cgv", "page CGV"),
+         ("/pages/contact", "page Contact"),
+         ("/pages/confidentialite", "page Confidentialité"),
+         ("/collections/arbres-a-chat", "collection Arbres à chat")]
+# Chaines qui ont ete fausses ou contradictoires un jour sur ce site (audits des 14/09) :
+# aucune ne doit revenir, sur aucune page servie. Le rapport GMC transmis par Raji
+# le 14/09 au soir a montre que le harnais ne les cherchait pas : trou de couverture.
+INTERDITS_SITE = [
+    "constaté sur une commande réelle", "part dans le carton", "dans l'aggloméré",
+    "délai réel est écrit", "refusons d'annoncer", "entre à l'atelier",
+    "existe en pack", "existent sur la boutique", "composition sur la boutique", "lot des deux",
+    "En stock, livraison", "Expédition depuis la France", "Expédié de France", "bois véritable",
+    "Les remises sont automatiques", "sur la fiche de chaque produit", "indiqué sur la fiche Produit",
+    "72 heures", "GUIDE OFFERT", "7 premiers jours offert", "Où Chateliers gagne",
+    ">Submit<", "{{ phone }}", "{{ email }}", "{% if", "adressecontact",
+]
+
+
+def interdits_presents(html):
+    """Les chaines interdites presentes dans le texte servi (balises retirees pour le texte,
+    HTML brut pour les marqueurs de balise et de Liquid)."""
+    texte = re.sub(r"<[^>]+>", " ", html)
+    out = []
+    for m in INTERDITS_SITE:
+        cible = html if m.startswith((">", "{")) else texte
+        if m in cible:
+            out.append(m)
+    return out
 # « offert », « offerts », « OFFERT » sont des promesses ; « offerte » est la
 # livraison, vraie ; un nom de fichier (04-offert.png, /offert/) n'en est pas une.
 OFFERT = re.compile(r"(?i)(?<![-/])offert(?!e)")
@@ -57,11 +89,13 @@ def defauts_fiche(html):
     d += [f"requis absent : {m}" for m in REQUIS_FICHE if m not in html]
     d += [f"barre non cache : {t}" for t in barres_non_cachees(html)]
     d += [f"offert : {c}" for c in offerts_hors_livraison(html)]
+    d += [f"chaine interdite : {m}" for m in interdits_presents(html)]
     return d
 
 
 def defauts_page(html):
-    return [f"offert : {c}" for c in offerts_hors_livraison(html)]
+    return ([f"offert : {c}" for c in offerts_hors_livraison(html)]
+            + [f"chaine interdite : {m}" for m in interdits_presents(html)])
 
 
 def handles_a_controler(connus, flux):
