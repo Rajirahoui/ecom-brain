@@ -74,7 +74,8 @@ Cohérence vérifiée le 10/09 : fiche produit (accordéon « Retours, rétracta
 - Titres de flux : les métachamps `global.title_tag` existent sur la plupart des fiches (couche de traduction SEO, pilote § 5). À vérifier fiche par fiche au branchement.
 - Poids : seul Le Massif porte un poids (22,2 kg), les 29 autres sont à 0 kg. Sans effet sur les frais (tarifs fixes), à remplir avant tout tarif au poids.
 - Application de flux : non installée (`Google & YouTube` absent de la liste des apps). Le branchement suit la séquence du § 6.
-- Catalogue au 14/09 : **33 produits, 20 ACTIVE et 13 DRAFT**. Les trois métachamps ci dessus sont posés sur les 33, contrôle 12 du harnais.
+- Catalogue au 14/09 au soir : **33 produits, 19 ACTIVE et 14 DRAFT**. `arbre-a-chat-multi-niveaux-double-niche` est passé en DRAFT le 14/09, son packshot et les images fournisseur ne montrant qu'une seule niche pour un produit vendu sur ce mot. Les trois métachamps ci dessus sont posés sur les 33, contrôle 12 du harnais.
+- **Taxonomie Shopify posée le 14/09** sur les 19 ACTIVE, qui étaient toutes en `Uncategorized` ou vides. C'est le seul champ que lit le canal natif. Répartition : `Cat Trees & Towers` (6 arbres), `Cat Scratchers & Scratching Posts` (4 griffoirs), `Cat Perches & Shelves` (3 muraux), `Cat Furniture Accessories` (4 poteaux), `Catnip Toys` (herbe et jouet). **Les 13 bundles DRAFT n'en ont pas** : à poser s'ils passent ACTIVE.
 
 > [!danger] Règle d'exclusion d'images, à appliquer au branchement du flux
 > **Trente-sept visuels portent du texte gravé** et ne doivent jamais partir en `additional_image_link` : titre, cotes et légendes incrustés, produit parfois sous 40 % du cadre. Ils restent sur les fiches, où ils vendent, mais le flux les refuserait.
