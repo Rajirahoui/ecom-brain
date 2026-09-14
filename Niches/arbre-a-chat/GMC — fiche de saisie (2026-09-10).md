@@ -77,9 +77,15 @@ Cohérence vérifiée le 10/09 : fiche produit (accordéon « Retours, rétracta
 - Catalogue au 14/09 : **33 produits, 20 ACTIVE et 13 DRAFT**. Les trois métachamps ci dessus sont posés sur les 33, contrôle 12 du harnais.
 
 > [!danger] Règle d'exclusion d'images, à appliquer au branchement du flux
-> **Vingt visuels sur 161 portent du texte gravé** et ne doivent jamais partir en `additional_image_link` : titre, cotes et légendes incrustés, produit sous 40 % du cadre. Ils restent sur les fiches, où ils vendent, mais le flux les refuserait.
+> **Trente-sept visuels portent du texte gravé** et ne doivent jamais partir en `additional_image_link` : titre, cotes et légendes incrustés, produit parfois sous 40 % du cadre. Ils restent sur les fiches, où ils vendent, mais le flux les refuserait.
 >
-> Ils se reconnaissent à leur nom de fichier : **`-cotes`, `-hauteur`, `-synthese`, `-poids`**. Répartition : 3 sur Le Massif, 2 sur chacun des arbres 184, 170, sol-plafond et compact, 1 sur le double niche, 1 sur le nid fermé, 1 sur le griffoir 42, 1 sur la planche murale, 1 sur le hamac, et 1 sur chacun des 4 poteaux de rechange.
+> **Première famille, 19 images, les fiches techniques** : noms en `-cotes`, `-hauteur`, `-synthese`, `-poids`. Vérifié à l'œil le 14/09 sur `ch-p1-vert-05-cotes` et `chatelier-massif-11-synthese` : titre en Young Serif et chiffres incrustés, produit sur moins de 40 % du cadre.
+>
+> **Seconde famille, 18 images, les scènes titrées**, relevée par la sweep du 14/09 : noms en `-salon`, `-ou-le-poser`, `-ou-la-poser`, `-ou-ca-se-pose`, `-mur-habite`, `-cinq-minutes`, `-saupoudrer`, `-contenance`, `-taille`, `-offert`, `-emotion`. Vérifié à l'œil sur `02-salon.png` : « Il monte, le salon reste à vous. » gravé en haut à gauche, et sur `02-cinq-minutes.png` : « Cinq minutes. » plus deux légendes.
+>
+> **Le détecteur** : `python3 build-theme/verif_gmc.py` ne les couvre pas, c'est une règle de branchement du flux, pas un contrôle de page. La liste se régénère avec les deux motifs ci dessus.
+>
+> **Un cas à refaire, pas seulement à exclure** : `ch-j1-offert.webp` sur la fiche du jouet montre le jouet posé dans le carton d'un arbre avant fermeture. La promesse qu'elle illustre a été retirée le 14/09, le colis partant directement du fournisseur. L'image devrait suivre.
 >
 > Les images principales sont toutes des `01-packshot` propres (produit seul, fond neutre, 1254 × 1254 px), sauf `hamac-mural` dont l'image principale s'appelle `1_12b97126...` : à vérifier visuellement avant la première soumission.
 

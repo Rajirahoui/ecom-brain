@@ -174,3 +174,17 @@ Remontées par la sweep du 14/09, **vérifiées une par une contre l'Admin API a
 > Non touché, parce que vrai : `Des guides qui répondent en chiffres : charge par plateau, diamètre des poteaux, hauteur utile` dans `ch-conseils-cartes.liquid`. Ça parle des **guides du blog**, qui traitent bien ces deux chiffres, pas des fiches.
 
 **Script** : `build-theme/gmc_promesses.py`, sauvegardes dans `backup-promesses-2026-09-14/`. **Contrôles qui les gardent** : 13 (promesses intenables) et 14 (rien d'annoncé offert sans être donné) de `verif_gmc.py`.
+
+## 9. Les images de poteau coloré, 3 retraits
+
+**Ce qui est constaté.** Les fiches vert, brun et jute servaient le **même fichier** que la fiche écrue pour `02-cinq-minutes` : même sha256, 1 436 999 octets, mesuré le 14/09. Il montre deux panneaux, « Le poteau usé se dévisse » et « Le neuf prend sa place », et **les deux poteaux sont en sisal naturel beige**. Sur la fiche verte, « le neuf » était donc écru, alors que la même page dit « Le sisal vert ne se cache pas. Là où la corde écrue disparaît… ».
+
+| Geste | Où |
+|---|---|
+| Image `02-cinq-minutes` détachée de la fiche | `poteau-sisal-de-rechange-vert`, `-brun`, `poteau-jute-de-rechange` (8 images → 7) |
+
+**Le fichier n'est pas supprimé** : il reste sur `poteau-sisal-de-rechange`, la fiche écrue, où il est vrai.
+
+**Trois choses n'ont pas été touchées, et c'est délibéré.** `02a-use`, partagé aussi, montre le **vieux** poteau qu'on dévisse : remplacer un poteau usé écru par un neuf vert est exactement le geste décrit. `03-insert`, partagé aussi, montre l'insert métallique, identique quelle que soit la couleur de la corde. Et `01-packshot`, `02b-neuf`, `04-sisal`, `06-chat` étaient **déjà propres à chaque couleur**, empreintes distinctes vérifiées : la fiche verte garde donc un « neuf » réellement vert.
+
+**Pour remettre** : rattacher le média à la fiche, ou mieux, générer une version par couleur. `gmc_poteaux_couleur.py` porte le constat et les identifiants.
