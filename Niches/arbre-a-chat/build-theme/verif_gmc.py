@@ -30,10 +30,16 @@ DELAI_ACHEMINEMENT = "3 à 17 jours ouvrés"
 DELAI_TOTAL = "4 à 20 jours ouvrés"
 
 PAGES_DELAI = ["/pages/livraison", "/policies/shipping-policy"]
+# « bois massif » tout nu condamnerait deux phrases legitimes : le dementi de la
+# fiche 184 (« pas en bois massif ») et le conseil de bricolage d'un guide
+# (« prevoyez du bois massif ou du contreplaque »). Ce qui est interdit, c'est
+# d'AFFIRMER la matiere sur un produit vendu, donc on cherche les deux formules
+# qui affirment, pas la matiere elle-meme.
 INTERDITS_GLOBAUX = [
     "xpédié de France", "xpédiée de France", "xpédiés de France",
     "xpédié depuis la France", "xpédiée depuis la France",
-    "Rétractation 14 jours", "bois massif",
+    "Rétractation 14 jours",
+    "à chat en bois massif", "modèle en bois massif",
 ]
 INTERDITS_FICHES = ["PAWZ", "AliExpress", "AMT0279", "B0CQXKC4FD"]
 
@@ -43,35 +49,6 @@ resultats = []
 def dit(ok, libelle, detail=""):
     resultats.append(ok)
     print(f"  {'OK   ' if ok else 'ECHEC'} {libelle}{(' : ' + detail) if detail else ''}")
-
-
-_cache = {}
-
-
-def lire(chemin):
-    """Une seule requete par URL sur toute la passe.
-
-    Le harnais touche 24 URL et deux controles en relisent 20 : sans ce cache on
-    recharge la meme page deux fois et le storefront finit par throttler. Un 429
-    ne se voit pas au code HTTP, il se sert comme une page de 9 Ko : on le detecte
-    a la taille, et on preferera echouer bruyamment qu'affirmer un faux vert.
-    """
-    if chemin in _cache:
-        return _cache[chemin]
-    req = urllib.request.Request(BASE + chemin, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        corps = r.read().decode("utf-8", "replace")
-    if len(corps) < 40000:
-        raise RuntimeError(f"{chemin} rend {len(corps)} octets, storefront probablement throttle")
-    _cache[chemin] = corps
-    return corps
-
-
-def handles_actifs():
-    q = """{ products(first:50){ nodes{ handle status onlineStoreUrl title descriptionHtml
-            variants(first:20){ nodes{ price } }
-            metafields(first:25){ nodes{ namespace key } } } } }"""
-    return gql(q)["data"]["products"]["nodes"]
 
 
 def _reessayer(fn, quoi, essais=4):
@@ -90,6 +67,36 @@ def _reessayer(fn, quoi, essais=4):
             attente = 5 * (essai + 1)
             print(f"    429 sur {quoi}, nouvelle tentative dans {attente} s")
             time.sleep(attente)
+
+
+_cache = {}
+
+
+def lire(chemin):
+    """Une seule requete par URL sur toute la passe.
+
+    Le harnais touche 24 URL et deux controles en relisent 20 : sans ce cache on
+    recharge la meme page deux fois et le storefront finit par throttler. Un 429
+    ne se voit pas au code HTTP, il se sert comme une page de 9 Ko : on le detecte
+    a la taille, et on preferera echouer bruyamment qu'affirmer un faux vert.
+    """
+    if chemin in _cache:
+        return _cache[chemin]
+    req = urllib.request.Request(BASE + chemin, headers=UA)
+    r = _reessayer(lambda: urllib.request.urlopen(req, timeout=60), chemin)
+    with r:
+        corps = r.read().decode("utf-8", "replace")
+    if len(corps) < 40000:
+        raise RuntimeError(f"{chemin} rend {len(corps)} octets, storefront probablement throttle")
+    _cache[chemin] = corps
+    return corps
+
+
+def handles_actifs():
+    q = """{ products(first:50){ nodes{ handle status onlineStoreUrl title descriptionHtml
+            variants(first:20){ nodes{ price } }
+            metafields(first:25){ nodes{ namespace key } } } } }"""
+    return gql(q)["data"]["products"]["nodes"]
 
 
 _panier = None
@@ -128,24 +135,44 @@ def tarifs(pays, cp):
 
 print("Controles GMC sur le live")
 
-# 1 et 2 : les pays vendus sont ceux annonces
-try:
-    dit(tarifs("BE", "1000") == [], "1. Belgique ne recoit aucun tarif")
-except urllib.error.HTTPError:
-    dit(True, "1. Belgique ne recoit aucun tarif", "checkout refuse le pays")
-try:
-    dit(tarifs("CH", "1200") == [], "2. Suisse ne recoit aucun tarif")
-except urllib.error.HTTPError:
-    dit(True, "2. Suisse ne recoit aucun tarif", "checkout refuse le pays")
+# 1 a 4 : les pays vendus et les promesses du checkout.
+# Un 429 sur le panier n'est pas un verdict : il ne doit ni faire passer un
+# controle au vert, ni empecher les huit suivants de tourner. On marque
+# NON MESURE, ce qui compte comme echec sans se faire passer pour un defaut.
+def non_mesure(libelle, pourquoi):
+    resultats.append(False)
+    print(f"  ?     {libelle} : NON MESURE, {pourquoi}")
 
-# 3 : une seule methode France, offerte, sans date promise
-fr = tarifs("FR", "59120")
-noms = sorted(r["name"] for r in fr)
-dit(noms == ["Livraison offerte"] and fr[0]["price"] == "0.00",
-    "3. France : une seule methode, offerte", str(noms))
-dit(all(not r["delivery_days"] for r in fr),
-    "4. Aucune date de livraison promise au checkout",
-    str([(r["name"], r["delivery_days"]) for r in fr]))
+
+try:
+    try:
+        dit(tarifs("BE", "1000") == [], "1. Belgique ne recoit aucun tarif")
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            raise
+        dit(True, "1. Belgique ne recoit aucun tarif", "checkout refuse le pays")
+    try:
+        dit(tarifs("CH", "1200") == [], "2. Suisse ne recoit aucun tarif")
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            raise
+        dit(True, "2. Suisse ne recoit aucun tarif", "checkout refuse le pays")
+
+    fr = tarifs("FR", "59120")
+    noms = sorted(r["name"] for r in fr)
+    dit(noms == ["Livraison offerte"] and fr[0]["price"] == "0.00",
+        "3. France : une seule methode, offerte", str(noms))
+    dit(all(not r["delivery_days"] for r in fr),
+        "4. Aucune date de livraison promise au checkout",
+        str([(r["name"], r["delivery_days"]) for r in fr]))
+except urllib.error.HTTPError as e:
+    if e.code != 429:
+        raise
+    for libelle in ("1. Belgique ne recoit aucun tarif",
+                    "2. Suisse ne recoit aucun tarif",
+                    "3. France : une seule methode, offerte",
+                    "4. Aucune date de livraison promise au checkout")[len(resultats):]:
+        non_mesure(libelle, "storefront throttle sur le panier, relancer plus tard")
 
 # 5 : le delai decompose, au mot pres, sur les deux URL
 corps_delai = {c: lire(c) for c in PAGES_DELAI}
