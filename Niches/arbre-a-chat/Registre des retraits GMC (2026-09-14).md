@@ -188,3 +188,51 @@ Remontées par la sweep du 14/09, **vérifiées une par une contre l'Admin API a
 **Trois choses n'ont pas été touchées, et c'est délibéré.** `02a-use`, partagé aussi, montre le **vieux** poteau qu'on dévisse : remplacer un poteau usé écru par un neuf vert est exactement le geste décrit. `03-insert`, partagé aussi, montre l'insert métallique, identique quelle que soit la couleur de la corde. Et `01-packshot`, `02b-neuf`, `04-sisal`, `06-chat` étaient **déjà propres à chaque couleur**, empreintes distinctes vérifiées : la fiche verte garde donc un « neuf » réellement vert.
 
 **Pour remettre** : rattacher le média à la fiche, ou mieux, générer une version par couleur. `gmc_poteaux_couleur.py` porte le constat et les identifiants.
+
+## 10. Le thème GMC minimal et l'audit de cohérence, 14/09 au soir
+
+Motif : Raji veut un thème sans bundles ni offres pour passer la revue Merchant Center, qu'il publie lui même. Thème `GMC minimal 2026-09-14`, id `200017871231`, copie du live `199887847807` prise à 20:49. Le live n'a pas été touché. Spec `docs/superpowers/specs/2026-09-14-theme-gmc-minimal-design.md`, plan `docs/superpowers/plans/2026-09-14-theme-gmc-minimal.md`.
+
+### 10.1 Retiré du thème GMC seulement (8 fichiers)
+
+| Avant | Après | Où | Nb |
+|---|---|---|---|
+| `<div data-ch-bloc="formules">…</div>` (bloc formules) | supprimé | `ch-fiche-produit.liquid`, `ch-fiche.liquid` | 2 + 2 |
+| case « Ajouter l'herbe à chat séchée » (bump) | supprimé | `ch-fiche-produit.liquid`, `ch-fiche.liquid` | 2 + 2 |
+| bandeau image « Chaque arbre = le guide des 7 premiers jours offert » | supprimé | `ch-header.liquid` (tiroir panier) | 1 |
+| « Le guide des 7 premiers jours, offert avec chaque arbre » | supprimé | `ch-panier.liquid` | 1 |
+| `GUIDE OFFERT AVEC CHAQUE ARBRE`, `GUIDE OFFERT, À LIRE EN LIGNE` | `GUIDE À LIRE EN LIGNE` | `ch-guide7.liquid` | 2 |
+| « dès qu'il est constaté sur une commande réelle » | supprimé (le délai est publié depuis le 14/09 midi) | `ch-fiche-produit` (4), `ch-fiche` (5), `ch-aide` (2) | 11 |
+| « En stock, livraison offerte » | « Disponible, livraison offerte » | `ch-fiche-produit` (2), `ch-fiche` (2) | 4 |
+| « Expédition · depuis la France » | « Expédition · préparée à la commande » | `ch-fiche.liquid` (specs du Massif) | 2 |
+| bloc « LE COMPARATIF · Où Chateliers gagne » (chiffres concurrents sans source) | supprimé | `ch-fiche.liquid`, desktop et mobile | 2 |
+| « Les remises sont automatiques » + « la remise s'applique au panier… » | « Aucun code, aucune remise cachée » + « Le prix affiché est le prix payé, le même pour tout le monde. Aucun code à chercher, aucune condition. » | `ch-histoire.liquid` | 2 + 2 |
+| « Du bois véritable » | « La matière dite en clair » (l'arbre 184 est en panneau de particules) | `ch-accueil.liquid` | 4 |
+
+Originaux : `build-theme/backup-gmc-2026-09-14/sections__*.liquid` (état d'avant le retrait des formules) et `coherence__sections__*.liquid` (état d'avant l'audit). Scripts rejouables sur une copie fraîche : `gmc_minimal.py --theme <id> --ecrire` puis `gmc_coherence.py --theme <id> --ecrire`.
+
+### 10.2 Corrigé dans les données de la boutique (vaut pour les deux thèmes)
+
+Ces phrases étaient déjà fausses sur le live : aucune remise ne donne le jouet depuis le 14/09 midi, les bundles sont en DRAFT, le vendeur ne touche jamais le colis, aucune fiche n'affiche de délai.
+
+| Avant | Après | Où |
+|---|---|---|
+| « Offert avec toute formule complète » (4 champs) | « Vendu à l'unité, 4,90 € », « S'ajoute à n'importe quelle commande » | `jouet-a-macher-a-lherbe-a-chat` : description, `seo.description`, `fiche.benefices`, `fiche.bandes` |
+| « les deux existent d'ailleurs en pack sur la boutique » et variantes | clause supprimée | descriptions de `arbre-a-chat-170-cm-multi-niveaux`, `griffoir-vertical-42-cm-base-stable`, `planche-murale-sisal-lot-de-2`, `parcours-mural-3-elements`, `parcours-mural-5-elements` |
+| « et le lot des deux existe à 71,90 € » | clause supprimée | `fiche.bandes` de `griffoir-mural-sisal-forme-feuille`, `-souris` |
+| « Le guide « Les 7 premiers jours » part dans le carton » | « …, à lire en ligne, est là » | `fiche.bandes` de l'arbre 184, du 170, du sol au plafond |
+| « délai d'expédition indiqué sur la fiche Produit… délai moyen… » | « délai publié sur la page Livraison, préparation puis acheminement, en jours ouvrés » | page `cgv` et policy `TERMS_OF_SERVICE` (identiques) |
+| « …et sur la fiche de chaque produit » | supprimé | page `cgv`, policy, page `cgu`, corps de `questions-frequentes` |
+| « numéro de tracking au bout de 72 heures » | « numéro de suivi au plus tard 3 jours ouvrés après votre commande » | page `cgu` |
+| « quatorze (14) jours pour changer d'avis » (corps non affiché) | « quatorze jours de rétractation légale, étendus à trente jours » | corps de `questions-frequentes` |
+| ancien texte de confidentialité (9 618 caractères) | copie mot pour mot de la policy Shopify `PRIVACY_POLICY` | page `confidentialite` |
+
+État d'avant : `build-theme/backup-gmc-2026-09-14/jouet-avant.json` et `coherence-donnees-avant.json`. Scripts : `gmc_jouet.py`, `coherence_donnees.py`.
+
+### 10.3 Ce qui se passe à la publication, et comment revenir
+
+- Raji publie le thème dans l'admin. `veilleur_bascule.py` (lancé le 14/09 à 22:22, 12 h) voit la bascule, lance `remises_gmc.py --desactiver` (les 4 `CH-REMISE-*` passent `INACTIVE`) et diffe ancien / nouveau : 8 fichiers attendus.
+- Les sections locales `build-theme/sections/` restent la version complète. `push_sections.py` et `pousser_sections.py` refusent désormais formules et bump vers un thème nommé « GMC minimal » (`garde_gmc.py`, sauf `--forcer`).
+- **Pour remettre** : republier `199887847807` (`publier_theme.py --publier 199887847807`), puis `remises_gmc.py --reactiver`, dans cet ordre. Les données de 10.2 ne se remettent pas : elles étaient fausses.
+- Gardé exprès : « expédié depuis la Pologne » du parcours 3 éléments (entrepôt Pologne au tableau de sourcing), « Livraison offerte » (0 € France au checkout), « Retour 14 jours » dans les CGV (délai légal), « En stock » du filtre natif de `/collections/frontpage`.
+

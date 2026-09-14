@@ -1,12 +1,23 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-14 (soir)] : Arbre à chat : un thème GMC minimal prêt à publier par Raji, et un audit de cohérence sur 58 pages
+
+- Thème `GMC minimal 2026-09-14` (`200017871231`) : copie du live à 20:49, 12 substitutions puis 15 de plus et 2 blocs retirés, 8 sections différentes du live, le live jamais touché.
+- Retiré du thème : bloc formules, bump herbe à chat, guide offert (tiroir, panier, page du guide), « constaté sur une commande réelle », « En stock », « Expédition depuis la France » du Massif, comparatif concurrents, « remises automatiques », « bois véritable ».
+- Corrigé dans les données, pour les deux thèmes : jouet vendu à l'unité (4 champs), 5 descriptions sans « pack », 2 bandes sans lot à 71,90 €, 3 bandes sans guide dans le carton, CGV et policy sans délai « sur la fiche Produit », CGU sans « 72 heures », FAQ, Confidentialité = policy Shopify.
+- Preuves : `verif_gmc_theme.py` 84/84 sur l'aperçu, `verif_ajout_gmc.py` 4/4 (desktop et mobile, fiche standard et Massif), `audit_coherence.py` 58 pages, diff `checksumMd5` = 8 fichiers.
+- Outillage versionné : `empreintes_theme.py`, `gmc_minimal.py`, `gmc_coherence.py`, `gmc_jouet.py`, `coherence_donnees.py`, `remises_gmc.py`, `veilleur_bascule.py`, `garde_gmc.py` (les scripts de push refusent formules et bump vers un thème GMC), `verif_ajout_gmc.py`, `audit_coherence.py`.
+- Décisions de Raji : il publie lui même ; remises coupées à la bascule par le veilleur ; livraison offerte gardée ; accueil reformulé plutôt que 184 en DRAFT ; comparatif masqué ; page Confidentialité alignée sur la policy.
+- Erreur d'outillage consignée en mémoire : une boucle zsh ne découpe pas `$run`, deux heures de faux 404 headless.
+- Prochaine étape : Raji publie ; puis harnais live, `verif_gmc.py`, `THEME_LIVE`, Klarna à couper par Raji, flux GMC à soumettre.
 
 ## [2026-09-13] : Arbre à chat : bloc formules, tâche 9, le contrôle qui autorise ou refuse la publication
 
