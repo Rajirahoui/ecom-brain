@@ -271,3 +271,7 @@ Gardé, avec sa raison : « DU BOIS, PAS DU CARTON » sur l'accueil (kicker, vis
 
 Le harnais `verif_gmc_theme.py` porte désormais une liste `INTERDITS_SITE` (constaté, carton, aggloméré, délai réel, refusons, atelier, pack, boutique, lot des deux, En stock, Expédition depuis la France, bois véritable, remises automatiques, fiche de chaque produit, 72 heures, GUIDE OFFERT, comparatif, Submit, Liquid brut, e-mail collé) contrôlée sur les 19 fiches et 11 pages : 100 contrôles verts sur l'aperçu GMC le 14/09 à 23 h 30. État d'avant : `backup-gmc-2026-09-14/coherence3__*` et `coherence-donnees-3-avant.json`.
 
+### 10.6 Bascule faite, 14/09 à 23 h 23
+
+Raji a publié `GMC minimal 2026-09-14` (`200017871231`) à 23 h 23. Le veilleur a vu la bascule à 23 h 24 et coupé les 4 remises `CH-REMISE-*` : Shopify les passe en statut `EXPIRED` avec `endsAt` à l'instant (il n'existe pas de statut INACTIVE, le script attendait le mauvais mot et s'est arrêté avant le diff, corrigé). Contrôles après bascule, sur le live : `verif_gmc_theme.py --live` 100/100, `verif_gmc.py` 15/15, diff ancien / nouveau = les 9 fichiers attendus, panier réel arbre 170 + griffoir vertical = 258,00 € pour 258,00 € et remise 0. `THEME_LIVE` de `pousser_sections.py` = `200017871231`. L'ancien `199887847807` reste UNPUBLISHED : retour arrière = le republier puis `remises_gmc.py --reactiver`.
+
