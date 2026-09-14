@@ -38,7 +38,7 @@ def test_une_remise_hors_prefixe_est_ignoree():
 
 
 def test_statut_attendu_par_action():
-    assert statut_attendu("desactiver") == "INACTIVE"
+    assert statut_attendu("desactiver") == "EXPIRED"  # Shopify ne connait pas INACTIVE
     assert statut_attendu("reactiver") == "ACTIVE"
     with raises(KeyError):
         statut_attendu("supprimer")

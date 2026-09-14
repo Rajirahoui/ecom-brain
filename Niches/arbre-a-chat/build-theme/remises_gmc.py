@@ -18,7 +18,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402
 
 TITRES = ["CH-REMISE-ARBRES", "CH-REMISE-GRIFFOIRS", "CH-REMISE-MURAUX", "CH-REMISE-PIECES"]
-STATUTS = {"desactiver": "INACTIVE", "reactiver": "ACTIVE"}
+# discountAutomaticDeactivate rend EXPIRED (enum DiscountStatus : ACTIVE, EXPIRED, SCHEDULED),
+# il n'existe pas de INACTIVE : constate a la bascule du 14/09 a 23 h 24.
+STATUTS = {"desactiver": "EXPIRED", "reactiver": "ACTIVE"}
 MUTATIONS = {"desactiver": "discountAutomaticDeactivate", "reactiver": "discountAutomaticActivate"}
 
 LIRE = """{ automaticDiscountNodes(first: 50) { nodes { id automaticDiscount {
