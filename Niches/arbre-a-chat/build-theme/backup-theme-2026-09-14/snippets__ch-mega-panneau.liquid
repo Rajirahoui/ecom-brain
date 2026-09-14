@@ -1,0 +1,125 @@
+{% comment %}
+  CHATELIERS — un panneau du méga-menu, piloté par une collection.
+  Aucun titre, prix ni compteur n'est écrit en dur : tout vient du catalogue,
+  donc le panneau ne peut pas mentir quand une fiche entre ou sort.
+  Paramètres : cle, handle_col, lab, mot, handle_reco, reco_note
+{% endcomment %}
+{%- assign ch_col = collections[handle_col] -%}
+{%- assign ch_reco = all_products[handle_reco] -%}
+{%- assign ch_n = ch_col.products.size -%}
+{%- assign ch_moitie = ch_n | plus: 1 | divided_by: 2 -%}
+{%- assign ch_liste = ch_col.products | sort: 'price' | reverse -%}
+{%- assign ch_pieces = collections['pieces-de-rechange'] -%}
+<div class="ch-mega" data-mega="{{ cle }}">
+  <div style="background: #FDFBF7; border-top: 1px solid #E2D7C3; border-bottom: 1px solid #E2D7C3; box-shadow: 0 24px 40px -24px rgba(43,31,20,0.35); padding: 40px 0 26px 0;"><div style="max-width: 1680px; margin: 0 auto; padding: 0 32px;">
+    {%- comment -%} Sous 5 produits, on ne liste pas la famille, on la montre : une carte
+    par produit, celle qui est recommandée porte le liseré. Au-delà, les vignettes
+    deviennent trop petites pour servir et la liste reprend la main. {%- endcomment -%}
+    {%- if ch_n > 0 and ch_n <= 4 -%}
+    {%- assign ch_cols = ch_n -%}{%- if img_ambiance != blank -%}{%- assign ch_cols = ch_n | plus: 1 -%}{%- endif -%}
+    {%- assign ch_larg = ch_cols | times: 380 -%}
+    <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; text-transform: uppercase; margin-bottom: 18px;">{{ lab }}</div>
+    <div style="display: grid; grid-template-columns: repeat({{ ch_cols }}, minmax(0, 1fr)); gap: 20px; max-width: {{ ch_larg }}px;">
+      {%- for product in ch_liste -%}
+      {%- assign ch_on = false -%}{%- if product.handle == handle_reco -%}{%- assign ch_on = true -%}{%- endif -%}
+      <a href="{{ product.url }}" style="color: inherit; display: flex; flex-direction: column; position: relative; border: 1px solid {% if ch_on %}#B4532A{% else %}#E2D7C3{% endif %}; border-radius: 14px; overflow: hidden; background: #FDFBF7;{% if ch_on %} box-shadow: 0 0 0 1px #B4532A;{% endif %}">
+        {%- if ch_on -%}<span style="position: absolute; top: 12px; left: 12px; z-index: 1; background: #B4532A; color: #FDFBF7; font-size: 10px; font-weight: 700; letter-spacing: 0.11em; padding: 4px 9px; border-radius: 999px;">JE RECOMMANDE</span>{%- endif -%}
+        {%- if product.featured_image -%}
+        <img src="{{ product.featured_image | image_url: width: 400 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="eager" decoding="async" fetchpriority="low" width="400" height="180" style="width: 100%; height: 180px; object-fit: contain; background: #FDFBF7; padding: 10px; box-sizing: border-box; display: block;">
+        {%- else -%}
+        <div style="width: 100%; height: 180px; background: #EDE4D3; display: flex; align-items: center; justify-content: center; font-size: 12.5px; color: #A89678;">Photos en cours de constat</div>
+        {%- endif -%}
+        <div style="padding: 14px 16px 16px 16px; display: flex; flex-direction: column; gap: 5px;">
+          <span style="font-size: 15px; font-weight: 700; line-height: 1.25;">{{ product.title | escape }}</span>
+          <span style="font-size: 12.5px; color: #8A7860; line-height: 1.4;">{{ product.description | strip_html | truncate: 62 }}</span>
+          <span style="font-size: 16px; font-weight: 700; padding-top: 2px;">{{ product.price | money_without_currency }} €</span>
+        </div>
+      </a>
+      {%- endfor -%}
+      {%- if img_ambiance != blank -%}
+      <a href="{{ ch_col.url }}" aria-label="Voir la collection" style="display: block; position: relative; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden; background: #EDE4D3;">
+        <img src="{{ img_ambiance }}" alt="{{ ambiance_alt | escape }}" loading="eager" decoding="async" fetchpriority="low" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+        <span style="position: absolute; left: 12px; bottom: 12px; background: rgba(24,16,9,0.72); color: #FDFBF7; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; padding: 5px 11px; border-radius: 999px;">CHEZ VOUS</span>
+      </a>
+      {%- endif -%}
+    </div>
+    <div style="margin-top: 20px; display: flex; align-items: center; gap: 7px;">
+      <a href="{{ ch_col.url }}" style="font-size: 14px; font-weight: 600; color: #B4532A;">Voir les {{ ch_n }} {{ mot }}</a>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"></path><path d="M13 6l6 6-6 6"></path></svg>
+    </div>
+    {%- else -%}
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1.05fr; gap: 44px;">
+
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; text-transform: uppercase;">{{ lab }}</div>
+        {%- for product in ch_liste -%}{%- if forloop.index0 < ch_moitie -%}
+        <a href="{{ product.url }}" style="color: inherit; display: block;">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
+            <span style="font-size: 15px; font-weight: 600; line-height: 1.3;">{{ product.title | escape }}</span>
+            <span style="font-size: 13px; color: #8A7860; white-space: nowrap;">{{ product.price | money_without_currency }} €</span>
+          </div>
+          <span style="display: block; font-size: 12.5px; color: #8A7860; line-height: 1.4; margin-top: 3px;">{{ product.description | strip_html | truncate: 52 }}</span>
+        </a>
+        {%- endif -%}{%- endfor -%}
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;" aria-hidden="true">&nbsp;</div>
+        {%- for product in ch_liste -%}{%- if forloop.index0 >= ch_moitie -%}
+        <a href="{{ product.url }}" style="color: inherit; display: block;">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
+            <span style="font-size: 15px; font-weight: 600; line-height: 1.3;">{{ product.title | escape }}</span>
+            <span style="font-size: 13px; color: #8A7860; white-space: nowrap;">{{ product.price | money_without_currency }} €</span>
+          </div>
+          <span style="display: block; font-size: 12.5px; color: #8A7860; line-height: 1.4; margin-top: 3px;">{{ product.description | strip_html | truncate: 52 }}</span>
+        </a>
+        {%- endif -%}{%- endfor -%}
+        <div style="border-top: 1px solid #E2D7C3; padding-top: 16px; margin-top: auto; display: flex; align-items: center; gap: 7px;">
+          <a href="{{ ch_col.url }}" style="font-size: 14px; font-weight: 600; color: #B4532A;">Voir les {{ ch_n }} {{ mot }}</a>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"></path><path d="M13 6l6 6-6 6"></path></svg>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">CELUI QUE JE RECOMMANDE</div>
+        <a href="{{ ch_reco.url }}" style="color: inherit;"><div style="background: #EDE4D3; border-radius: 14px; overflow: hidden; display: flex; align-items: stretch;">
+          {%- if ch_reco.featured_image -%}
+          <img src="{{ ch_reco.featured_image | image_url: width: 300 }}" alt="{{ ch_reco.featured_image.alt | default: ch_reco.title | escape }}" loading="lazy" style="width: 124px; min-height: 168px; object-fit: cover; display: block; flex: none;">
+          {%- endif -%}
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; justify-content: center;">
+            <span style="font-size: 15.5px; font-weight: 700; line-height: 1.25;">{{ ch_reco.title | escape }}</span>
+            <span style="font-size: 13px; color: #5C4B3A; line-height: 1.45;">{{ reco_note }}</span>
+            <span style="font-size: 16px; font-weight: 700;">{{ ch_reco.price | money_without_currency }} €</span>
+          </div>
+        </div></a>
+      </div>
+
+    </div>
+    {%- endif -%}
+
+    <div style="border-top: 1px solid #E2D7C3; margin-top: 30px; padding-top: 17px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 13.5px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860;">COMPLÉTER</span>
+      {%- for product in collections['accessoires'].products limit: 3 -%}
+      <a href="{{ product.url }}" style="color: inherit;"><span style="font-weight: 600;">{{ product.title | escape }}</span> <span style="color: #8A7860;">{{ product.price | money_without_currency }} €</span></a>
+      <span style="color: #E2D7C3;" aria-hidden="true">·</span>
+      {%- endfor -%}
+      <a href="{{ ch_pieces.url }}" style="color: inherit;"><span style="font-weight: 600;">Pièces de rechange</span> <span style="color: #8A7860;">{% if ch_pieces.products.size > 0 %}{{ ch_pieces.products.size }} réf.{% else %}en sourcing{% endif %}</span></a>
+      <a href="/collections/accessoires" style="margin-left: auto; font-weight: 600; color: #B4532A;">Voir les accessoires →</a>
+    </div>
+
+    <div style="border-top: 1px solid #E2D7C3; margin-top: 22px; padding-top: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3l7 7-9 9H5v-7z"></path><path d="M13 8l3 3"></path></svg>
+        <span style="font-size: 13px; font-weight: 500;">Cotes publiées : hauteur, empreinte, diamètre</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle></svg>
+        <span style="font-size: 13px; font-weight: 500;">Livraison offerte, expédié de France</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 1 3 6.7"></path><path d="M3 20v-5h5"></path></svg>
+        <span style="font-size: 13px; font-weight: 500;">30 jours pour changer d'avis</span>
+      </div>
+    </div>
+  </div></div>
+</div>

@@ -1,0 +1,499 @@
+{% comment %} CHATELIERS page panier. Genere depuis maquette-panier (canvas c8e2b208). La maquette fait foi. {% endcomment %}
+
+{%- liquid
+  assign reco_handles = 'griffoirs,accessoires,pieces-de-rechange' | split: ','
+  assign deja = ''
+  for item in cart.items
+    assign deja = deja | append: item.product_id | append: ','
+  endfor
+-%}
+
+<div class="ch-pan">
+
+{%- if cart.item_count == 0 -%}
+
+  <div class="ch-pan-wrap">
+    <div class="ch-pan-vide">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1.5 13h-15z"></path><path d="M9 10V6a3 3 0 0 1 6 0v4"></path></svg>
+      <h1 class="ch-pan-h1">Votre panier est vide</h1>
+      <p class="ch-pan-vide-txt">Rien dedans pour l’instant. Un arbre pour le chat, un canapé qui reste entier.</p>
+      <div class="ch-pan-vide-cta">
+        <a href="/collections/arbres-a-chat" class="ch-pan-btn">Voir les arbres à chat</a>
+        <a href="/collections/griffoirs" class="ch-pan-btn2">Voir les griffoirs</a>
+      </div>
+      <div class="ch-pan-vert">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2B7A3F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
+        <span>Livraison offerte, sans condition de montant</span>
+      </div>
+    </div>
+
+    <div class="ch-pan-reco">
+      <div class="ch-pan-reco-tete">
+        <h2 class="ch-pan-h2">Les plus choisis</h2>
+        <a href="/collections/arbres-a-chat" class="ch-pan-lien">Tout voir</a>
+      </div>
+      <div class="ch-pan-grid4">
+        {%- assign n = 0 -%}
+        {%- for p in collections['arbres-a-chat'].products -%}
+          {%- if n < 4 and p.available -%}
+            {%- assign n = n | plus: 1 -%}
+            <a href="{{ p.url }}" class="ch-pan-card">
+              {%- if p.featured_image -%}<img src="{{ p.featured_image | image_url: width: 480 }}" alt="{{ p.featured_image.alt | default: p.title | escape }}" width="480" height="360" loading="lazy" class="ch-pan-card-img">{%- endif -%}
+              <div class="ch-pan-card-bas">
+                <span class="ch-pan-card-nom">{{ p.title }}</span>
+                <span class="ch-pan-card-prix">{{ p.price | money_without_currency }}&nbsp;€</span>
+              </div>
+            </a>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+{%- else -%}
+
+  <div class="ch-pan-wrap">
+
+    <div class="ch-pan-tete">
+      <h1 class="ch-pan-h1">Votre panier</h1>
+      <span class="ch-pan-compte"><span class="ch-cart-count">{{ cart.item_count }}</span> article{% if cart.item_count > 1 %}s{% endif %}</span>
+    </div>
+
+    <div class="ch-pan-cols">
+
+      <div class="ch-pan-gauche">
+        <div class="ch-pan-carte">
+
+          <div class="ch-pan-livr">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2B7A3F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
+            <span>Livraison offerte, elle est déjà comptée dans votre total</span>
+          </div>
+
+          <div class="ch-pan-lignes">
+            {%- for item in cart.items -%}
+              <div class="ch-pan-ligne" data-ch-row="{{ item.key }}">
+                <a href="{{ item.url }}" class="ch-pan-vign" tabindex="-1" aria-hidden="true">
+                  {%- if item.image -%}<img src="{{ item.image | image_url: width: 220 }}" alt="" width="220" height="256" loading="lazy">{%- endif -%}
+                </a>
+                <div class="ch-pan-corps">
+                  <div class="ch-pan-nomprix">
+                    <a href="{{ item.url }}" class="ch-pan-nom">{{ item.product.title }}</a>
+                    <span class="ch-pan-total-ligne" data-ch-lineprice>{{ item.final_line_price | money_without_currency }}&nbsp;€</span>
+                  </div>
+                  {%- unless item.variant.title contains 'Default' -%}
+                    <span class="ch-pan-var">{{ item.variant.title }}</span>
+                  {%- endunless -%}
+                  <span class="ch-pan-unit">{{ item.final_price | money_without_currency }}&nbsp;€ l’unité</span>
+                  <div class="ch-pan-actions">
+                    <div class="ch-pan-step">
+                      <button type="button" data-ch-qty="-1" data-key="{{ item.key }}" aria-label="Retirer une unité de {{ item.product.title | escape }}">−</button>
+                      <span data-ch-qtyval>{{ item.quantity }}</span>
+                      <button type="button" data-ch-qty="1" data-key="{{ item.key }}" aria-label="Ajouter une unité de {{ item.product.title | escape }}">+</button>
+                    </div>
+                    <button type="button" data-ch-rm data-key="{{ item.key }}" class="ch-rm ch-pan-rm" aria-label="Retirer {{ item.product.title | escape }} du panier">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path class="remove-icon-bottom" d="M11.5 9v4.25M8.5 9v4.25M5.75 12.2V6h8.5c0 2.421 0 3.779 0 6.2 0 .853 0 1.447-.038 1.91-.037.453-.106.714-.207.911a2.498 2.498 0 0 1-.983 1.017c-.197.1-.458.17-.911.207-.463.037-1.057.038-1.91.038h-.4c-.853 0-1.447 0-1.91-.038-.453-.037-.714-.106-.911-.207a2.498 2.498 0 0 1-.984-1.017c-.1-.197-.17-.458-.207-.911C5.75 13.647 5.75 13.053 5.75 12.2z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                        <path class="remove-icon-top" d="M4.25 6h11.5M8 5.25a2 2 0 1 1 4 0" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      <span class="ch-pan-rm-txt">Retirer</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+
+        </div>
+
+        <a href="/collections/arbres-a-chat" class="ch-pan-retour">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+          <span>Continuer mes achats</span>
+        </a>
+      </div>
+
+      <div class="ch-pan-droite">
+
+        <form action="{{ routes.cart_url }}" method="post" novalidate class="ch-pan-recap">
+          <h2 class="ch-pan-recap-t">Récapitulatif</h2>
+
+          <div class="ch-pan-recap-l">
+            <div class="ch-pan-l">
+              <span>Sous-total</span>
+              <span data-ch-soustotal>{{ cart.original_total_price | money_without_currency }}&nbsp;€</span>
+            </div>
+            {%- if cart.cart_level_discount_applications.size > 0 -%}
+              {%- for d in cart.cart_level_discount_applications -%}
+                <div class="ch-pan-l ch-pan-l--vert">
+                  <span>{{ d.title }}</span>
+                  <span>−{{ d.total_allocated_amount | money_without_currency }}&nbsp;€</span>
+                </div>
+              {%- endfor -%}
+            {%- endif -%}
+            <div class="ch-pan-l">
+              <span>Livraison en France</span>
+              <span class="ch-pan-offerte">Offerte</span>
+            </div>
+          </div>
+
+          <div class="ch-pan-filet"></div>
+
+          <div class="ch-pan-l ch-pan-l--total">
+            <span>Total</span>
+            <span><span class="ch-cart-total" data-ch-total>{{ cart.total_price | money_without_currency }}&nbsp;€</span> <span class="ch-pan-ttc">TTC</span></span>
+          </div>
+
+          <p class="ch-pan-note">TVA incluse. Aucun frais ne s’ajoute au paiement.</p>
+
+          <button type="submit" name="checkout" class="ch-pan-checkout">Commander</button>
+
+          <div class="ch-pan-secu">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="18" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+            <span>Vous vérifiez votre commande avant de payer</span>
+          </div>
+
+          <div class="ch-pan-filet"></div>
+
+          <details class="ch-pan-promo">
+            <summary>J’ai un code de réduction</summary>
+            <div class="ch-pan-promo-ligne">
+              <input type="text" class="ch-pan-promo-champ" placeholder="Votre code" autocomplete="off" spellcheck="false" aria-label="Code de réduction">
+              <button type="button" class="ch-pan-promo-btn">Appliquer</button>
+            </div>
+          </details>
+        </form>
+
+        <div class="ch-pan-reass">
+          <div class="ch-pan-reass-l">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle></svg>
+            <span>Expédié de France, livré en 2 à 9 jours*</span>
+          </div>
+          <div class="ch-pan-reass-l">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+            <span><a href="/pages/retours">14 jours pour changer d’avis</a>, retour possible</span>
+          </div>
+          <div class="ch-pan-reass-l">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"></path></svg>
+            <span><a href="/pages/guide-7-premiers-jours">Le guide des 7 premiers jours</a>, offert avec chaque arbre</span>
+          </div>
+          {%- if shop.enabled_payment_types.size > 0 -%}
+            <div class="ch-pan-pays">
+              {%- for type in shop.enabled_payment_types -%}
+                {{ type | payment_type_svg_tag: class: 'ch-pan-pay' }}
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </div>
+
+      </div>
+    </div>
+
+    <div class="ch-pan-reco">
+      <div class="ch-pan-reco-tete">
+        <h2 class="ch-pan-h2">Vous pourriez aussi aimer</h2>
+        <a href="/collections/griffoirs" class="ch-pan-lien">Tout voir</a>
+      </div>
+      <div class="ch-pan-grid4">
+        {%- assign n = 0 -%}
+        {%- for h in reco_handles -%}
+          {%- for p in collections[h].products -%}
+            {%- assign marque = p.id | append: ',' -%}
+            {%- unless deja contains marque -%}
+              {%- if n < 4 and p.available -%}
+                {%- assign n = n | plus: 1 -%}
+                {%- assign deja = deja | append: marque -%}
+                <a href="{{ p.url }}" class="ch-pan-card">
+                  {%- if p.featured_image -%}<img src="{{ p.featured_image | image_url: width: 480 }}" alt="{{ p.featured_image.alt | default: p.title | escape }}" width="480" height="360" loading="lazy" class="ch-pan-card-img">{%- endif -%}
+                  <div class="ch-pan-card-bas">
+                    <span class="ch-pan-card-nom">{{ p.title }}</span>
+                    <span class="ch-pan-card-prix">{{ p.price | money_without_currency }}&nbsp;€</span>
+                  </div>
+                </a>
+              {%- endif -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <p class="ch-pan-ast">* Délai constaté sur les expéditions depuis la France, hors jours fériés.</p>
+
+  </div>
+
+  <div class="ch-pan-barre">
+    <div class="ch-pan-barre-t">
+      <span>Total TTC</span>
+      <span data-ch-total>{{ cart.total_price | money_without_currency }}&nbsp;€</span>
+    </div>
+    <form action="{{ routes.cart_url }}" method="post" novalidate class="ch-pan-barre-f">
+      <button type="submit" name="checkout" class="ch-pan-checkout">Commander</button>
+    </form>
+  </div>
+
+{%- endif -%}
+
+</div>
+
+<style>
+.ch-pan { background: #F5EFE6; color: #2B1F14; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+.ch-pan a { color: #B4532A; text-decoration: none; }
+.ch-pan a:hover { color: #93411F; }
+.ch-pan-wrap { max-width: 1680px; margin: 0 auto; padding: 40px 32px 0 32px; display: flex; flex-direction: column; gap: 28px; }
+
+.ch-pan-h1 { font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.1; margin: 0; font-weight: 400; color: #2B1F14; }
+.ch-pan-h2 { font-family: 'Young Serif', Georgia, serif; font-size: 24px; line-height: 1.15; margin: 0; font-weight: 400; color: #2B1F14; }
+.ch-pan-tete { display: flex; align-items: baseline; gap: 14px; }
+.ch-pan-compte { font-size: 14.5px; color: #8A7860; }
+
+.ch-pan-cols { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 40px; align-items: start; }
+.ch-pan-gauche { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.ch-pan-droite { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 20px; }
+
+.ch-pan-carte { background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; overflow: hidden; }
+.ch-pan-livr { display: flex; align-items: center; gap: 9px; padding: 14px 24px; background: #F2F7F1; border-bottom: 1px solid #E2D7C3; font-size: 13.5px; font-weight: 600; color: #2B7A3F; line-height: 1.35; }
+.ch-pan-livr svg { flex-shrink: 0; }
+.ch-pan-lignes { display: flex; flex-direction: column; }
+.ch-pan-ligne { display: flex; gap: 20px; padding: 22px 24px; align-items: flex-start; }
+.ch-pan-ligne + .ch-pan-ligne { border-top: 1px solid #E2D7C3; }
+.ch-pan-vign { width: 96px; height: 112px; flex-shrink: 0; border-radius: 10px; overflow: hidden; background: #F5EFE6; display: block; }
+.ch-pan-vign img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ch-pan-corps { display: flex; flex-direction: column; gap: 4px; flex-grow: 1; min-width: 0; }
+.ch-pan-nomprix { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.ch-pan-nom { font-size: 15.5px; font-weight: 700; line-height: 1.3; color: #2B1F14 !important; min-width: 0; overflow-wrap: anywhere; }
+.ch-pan-nom:hover { color: #B4532A !important; }
+.ch-pan-total-ligne { font-size: 16.5px; font-weight: 700; white-space: nowrap; flex-shrink: 0; }
+.ch-pan-var { font-size: 13px; color: #8A7860; }
+.ch-pan-unit { font-size: 13.5px; color: #5C4B3A; padding-top: 2px; }
+.ch-pan-actions { display: flex; align-items: center; gap: 14px; padding-top: 12px; }
+.ch-pan-step { display: flex; align-items: center; border: 1px solid #E2D7C3; border-radius: 9px; background: #FDFBF7; overflow: hidden; }
+.ch-pan-step button { width: 40px; height: 40px; background: none; border: 0; cursor: pointer; color: #8A7860; font-size: 17px; font-family: inherit; line-height: 1; padding: 0; }
+.ch-pan-step button:hover { color: #2B1F14; }
+.ch-pan-step span { min-width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; border-left: 1px solid #E2D7C3; border-right: 1px solid #E2D7C3; }
+.ch-pan-rm { width: auto !important; gap: 6px; padding: 0 4px !important; font-family: inherit; }
+.ch-pan-rm-txt { font-size: 13px; }
+.ch-pan-retour { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; min-height: 44px; align-self: flex-start; }
+
+.ch-pan-recap { background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px; margin: 0; }
+.ch-pan-recap-t { font-size: 16px; font-weight: 700; margin: 0; font-family: inherit; }
+.ch-pan-recap-l { display: flex; flex-direction: column; gap: 11px; }
+.ch-pan-l { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14px; color: #5C4B3A; }
+.ch-pan-l > span:last-child { font-weight: 600; color: #2B1F14; }
+.ch-pan-l--vert, .ch-pan-l--vert > span:last-child { color: #2B7A3F; font-weight: 700; }
+.ch-pan-offerte { color: #2B7A3F !important; font-weight: 700 !important; }
+.ch-pan-l--total { font-size: 17px; font-weight: 700; color: #2B1F14; }
+.ch-pan-l--total > span:last-child { font-size: 24px; font-weight: 700; white-space: nowrap; }
+.ch-pan-ttc { font-size: 12px; color: #8A7860; font-weight: 600; }
+.ch-pan-filet { height: 1px; background: #E2D7C3; }
+.ch-pan-note { font-size: 12px; color: #8A7860; line-height: 1.5; margin: 0; }
+.ch-pan-checkout { display: block; width: 100%; background: #B4532A; color: #FDFBF7; text-align: center; padding: 17px 24px; border: 0; border-radius: 12px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; font-family: inherit; cursor: pointer; }
+.ch-pan-checkout:hover { background: #A04724; }
+.ch-pan-secu { display: flex; align-items: center; justify-content: center; gap: 7px; font-size: 12.5px; color: #8A7860; text-align: center; }
+.ch-pan-secu svg { flex-shrink: 0; }
+.ch-pan-promo summary { font-size: 13.5px; color: #5C4B3A; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.ch-pan-promo summary::-webkit-details-marker { display: none; }
+.ch-pan-promo summary::after { content: "+"; font-size: 17px; color: #8A7860; line-height: 1; }
+.ch-pan-promo[open] summary::after { content: "−"; }
+.ch-pan-promo-ligne { display: flex; gap: 8px; padding-top: 4px; }
+.ch-pan-promo-champ { flex-grow: 1; min-width: 0; border: 1px solid #E2D7C3; border-radius: 9px; background: #FDFBF7; padding: 0 12px; height: 44px; font-size: 14px; font-family: inherit; color: #2B1F14; }
+.ch-pan-promo-champ:focus { outline: 2px solid #B4532A; outline-offset: -1px; }
+.ch-pan-promo-btn { border: 1px solid #2B1F14; background: none; border-radius: 9px; height: 44px; padding: 0 16px; font-size: 13px; font-weight: 700; font-family: inherit; color: #2B1F14; cursor: pointer; flex-shrink: 0; }
+
+.ch-pan-reass { background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+.ch-pan-reass-l { display: flex; align-items: flex-start; gap: 11px; font-size: 13px; color: #5C4B3A; line-height: 1.45; }
+.ch-pan-reass-l svg { flex-shrink: 0; }
+.ch-pan-pays { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px; }
+.ch-pan-pay { height: 24px; width: auto; display: block; border: 1px solid #E2D7C3; border-radius: 6px; background: #FFFFFF; }
+
+.ch-pan-reco { display: flex; flex-direction: column; gap: 18px; padding-top: 30px; }
+.ch-pan-reco-tete { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.ch-pan-lien { font-size: 13.5px; font-weight: 600; }
+.ch-pan-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.ch-pan-card { background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; color: #2B1F14 !important; }
+.ch-pan-card:hover { border-color: #C9B99F; }
+.ch-pan-card-img { width: 100%; height: 176px; object-fit: cover; background: #F5EFE6; display: block; }
+.ch-pan-card-bas { padding: 14px 16px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.ch-pan-card-nom { font-size: 14px; font-weight: 600; line-height: 1.35; }
+.ch-pan-card-prix { font-size: 15px; font-weight: 700; margin-top: auto; }
+.ch-pan-ast { font-size: 11.5px; color: #8A7860; line-height: 1.5; margin: 0; padding-bottom: 8px; }
+
+.ch-pan-vide { background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; padding: 64px 32px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.ch-pan-vide-txt { font-size: 15px; color: #5C4B3A; line-height: 1.6; max-width: 460px; margin: 0; }
+.ch-pan-vide-cta { display: flex; align-items: center; gap: 14px; padding-top: 10px; flex-wrap: wrap; justify-content: center; }
+.ch-pan-btn { background: #B4532A; color: #FDFBF7 !important; padding: 15px 30px; border-radius: 12px; font-size: 15.5px; font-weight: 700; }
+.ch-pan-btn:hover { background: #A04724; color: #FDFBF7 !important; }
+.ch-pan-btn2 { border: 1px solid #2B1F14; color: #2B1F14 !important; padding: 15px 30px; border-radius: 12px; font-size: 15.5px; font-weight: 700; }
+.ch-pan-btn2:hover { background: #2B1F14; color: #FDFBF7 !important; }
+.ch-pan-vert { display: flex; align-items: center; gap: 9px; font-size: 13.5px; font-weight: 600; color: #2B7A3F; padding-top: 8px; }
+
+/* Barre d'achat : mobile seulement, posee au-dessus du bandeau de consentement */
+.ch-pan-barre { display: none; }
+
+@media (max-width: 899px) {
+  .ch-pan-cols { grid-template-columns: 1fr; gap: 22px; }
+  .ch-pan-droite { position: static; }
+  .ch-pan-grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+@media (max-width: 767px) {
+  .ch-pan-wrap { padding: 22px 16px 0 16px; gap: 18px; }
+  .ch-pan-h1 { font-size: 27px; }
+  .ch-pan-h2 { font-size: 21px; }
+  .ch-pan-carte, .ch-pan-recap, .ch-pan-reass, .ch-pan-vide { border-radius: 14px; }
+  .ch-pan-livr { padding: 12px 16px; font-size: 12.5px; }
+  .ch-pan-ligne { padding: 16px; gap: 14px; }
+  .ch-pan-vign { width: 84px; height: 98px; }
+  .ch-pan-nom { font-size: 14.5px; }
+  .ch-pan-total-ligne { font-size: 15px; }
+  .ch-pan-step button, .ch-pan-step span { width: 44px; height: 44px; min-width: 44px; }
+  .ch-pan-rm-txt { display: none; }
+  .ch-pan-rm { width: 44px !important; padding: 0 !important; }
+  .ch-pan-actions { justify-content: space-between; }
+  .ch-pan-recap { padding: 18px 16px; }
+  .ch-pan-vide { padding: 40px 20px; }
+  .ch-pan-card-img { height: 132px; }
+  .ch-pan-card-bas { padding: 12px; gap: 9px; }
+  .ch-pan-card-nom { font-size: 13px; }
+  /* le recap garde son bouton ; la barre collee reprend le meme total */
+  .ch-pan-barre {
+    display: flex; align-items: center; gap: 14px;
+    position: fixed; left: 0; right: 0; bottom: var(--ch-consent-h, 0px);
+    z-index: 190;
+    background: #FDFBF7; border-top: 1px solid #E2D7C3;
+    box-shadow: 0 -8px 24px rgba(24, 16, 9, 0.10);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom)) 16px;
+  }
+  .ch-pan-barre-t { display: flex; flex-direction: column; gap: 1px; flex-shrink: 0; }
+  .ch-pan-barre-t > span:first-child { font-size: 11.5px; color: #8A7860; }
+  .ch-pan-barre-t > span:last-child { font-size: 18px; font-weight: 700; }
+  .ch-pan-barre-f { flex-grow: 1; margin: 0; }
+  .ch-pan-barre .ch-pan-checkout { padding: 15px 20px; }
+  /* La barre est fixee au viewport : la reserve de hauteur ne vaut qu'a la toute fin du document,
+     sur le bloc mobile du pied (ancre par l'identifiant de section, le pied est genere). Posee sur
+     .ch-pan elle peignait 92 px de creme morts entre le panier et le pied, et laissait la fin du
+     pied sous la barre. Meme formule que les fiches : corps de barre + safe area + marge. */
+  [id$="__ch_footer"] .ch-mob { padding-bottom: calc(96px + max(10px, env(safe-area-inset-bottom))); background: #2B1F14; }
+}
+</style>
+
+<script>
+(function () {
+  var pan = document.querySelector('.ch-pan');
+  if (!pan) return;
+  var lignes = pan.querySelector('.ch-pan-lignes');
+  if (!lignes) return;
+
+  var etat = null, cibles = {}, envoyees = {}, enVol = 0, minuteur = null;
+
+  function eur(cents) { return (cents / 100).toFixed(2).replace('.', ',') + '\u00a0€'; }
+  function ligneDe(cle) {
+    var sel = (window.CSS && CSS.escape) ? CSS.escape(cle) : cle.replace(/["\\]/g, '\\$&');
+    return lignes.querySelector('[data-ch-row="' + sel + '"]');
+  }
+  function viseeDe(it) {
+    if (Object.prototype.hasOwnProperty.call(cibles, it.key)) return cibles[it.key];
+    if (Object.prototype.hasOwnProperty.call(envoyees, it.key)) return envoyees[it.key];
+    return it.quantity;
+  }
+  function majTotaux(n, sous, total) {
+    document.querySelectorAll('.ch-cart-count').forEach(function (el) { el.textContent = n; });
+    pan.querySelectorAll('[data-ch-total]').forEach(function (el) { el.textContent = eur(total); });
+    var st = pan.querySelector('[data-ch-soustotal]');
+    if (st) st.textContent = eur(sous);
+    var cpt = pan.querySelector('.ch-pan-compte');
+    if (cpt) cpt.innerHTML = '<span class="ch-cart-count">' + n + '</span> article' + (n > 1 ? 's' : '');
+  }
+  function peindre() {
+    if (!etat) return;
+    var n = 0, sous = 0, total = 0, reste = 0;
+    etat.items.forEach(function (it) {
+      var q = viseeDe(it), row = ligneDe(it.key);
+      if (row) {
+        row.style.display = q <= 0 ? 'none' : 'flex';
+        if (q > 0) {
+          var qv = row.querySelector('[data-ch-qtyval]');
+          if (qv) qv.textContent = q;
+          var lp = row.querySelector('[data-ch-lineprice]');
+          if (lp) lp.textContent = eur(it.final_price * q);
+        }
+      }
+      n += q; sous += it.original_price * q; total += it.final_price * q; reste += q;
+    });
+    majTotaux(n, sous, total);
+    if (reste === 0) window.location.reload();
+  }
+  function reconcilier(cart) {
+    var memes = etat && cart.items.length === etat.items.length &&
+      cart.items.every(function (it, i) { return etat.items[i].key === it.key; });
+    etat = cart;
+    if (!memes) { window.location.reload(); return; }
+    cart.items.forEach(function (it) {
+      var row = ligneDe(it.key);
+      if (!row) return;
+      row.style.display = 'flex';
+      var qv = row.querySelector('[data-ch-qtyval]');
+      if (qv) qv.textContent = it.quantity;
+      var lp = row.querySelector('[data-ch-lineprice]');
+      if (lp) lp.textContent = eur(it.final_line_price);
+    });
+    majTotaux(cart.item_count, cart.original_total_price, cart.total_price);
+  }
+  function envoyer() {
+    minuteur = null;
+    var lot = cibles; cibles = {};
+    var cles = Object.keys(lot);
+    if (!cles.length) return;
+    var updates = {};
+    cles.forEach(function (k) { updates[k] = Math.max(0, lot[k]); });
+    envoyees = updates;
+    enVol++;
+    fetch('/cart/update.js', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ updates: updates })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (cart) {
+        enVol--; envoyees = {};
+        reconcilier(cart);
+        if (Object.keys(cibles).length) { peindre(); planifier(); }
+      })
+      .catch(function () { enVol--; envoyees = {}; window.location.reload(); });
+  }
+  function planifier() { if (minuteur || enVol) return; minuteur = setTimeout(envoyer, 60); }
+
+  function viser(cle, q) {
+    cibles[cle] = Math.max(0, q);
+    peindre();
+    planifier();
+  }
+
+  pan.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-ch-qty], [data-ch-rm]');
+    if (!b || !etat) return;
+    var cle = b.getAttribute('data-key');
+    var it = null;
+    for (var i = 0; i < etat.items.length; i++) if (etat.items[i].key === cle) it = etat.items[i];
+    if (!it) return;
+    if (b.hasAttribute('data-ch-rm')) { b.classList.add('removing'); viser(cle, 0); return; }
+    viser(cle, viseeDe(it) + parseInt(b.getAttribute('data-ch-qty'), 10));
+  });
+
+  var promo = pan.querySelector('.ch-pan-promo');
+  if (promo) {
+    var champ = promo.querySelector('.ch-pan-promo-champ');
+    var appliquer = function () {
+      var code = (champ.value || '').trim();
+      if (!code) { champ.focus(); return; }
+      window.location.href = '/discount/' + encodeURIComponent(code) + '?redirect=/cart';
+    };
+    promo.querySelector('.ch-pan-promo-btn').addEventListener('click', appliquer);
+    champ.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); appliquer(); } });
+  }
+
+  fetch('/cart.js').then(function (r) { return r.json(); }).then(function (c) { etat = c; });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Panier CHATELIERS",
+  "settings": []
+}
+{% endschema %}

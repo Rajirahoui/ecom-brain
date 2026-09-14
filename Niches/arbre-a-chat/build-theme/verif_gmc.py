@@ -12,6 +12,7 @@ Sortie : une ligne par controle, code 1 si un seul echoue.
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -73,21 +74,55 @@ def handles_actifs():
     return gql(q)["data"]["products"]["nodes"]
 
 
-def tarifs(pays, cp):
-    """Tarifs reels du checkout, panier rempli avec la premiere variante ACTIVE.
+def _reessayer(fn, quoi, essais=4):
+    """Le storefront rend 429 des qu'on enchaine les requetes de panier.
+
+    On patiente de facon croissante plutot que d'abandonner : un 429 dit
+    « trop vite », pas « interdit », et le confondre avec un echec de controle
+    ferait passer un vrai defaut pour un probleme de reseau.
+    """
+    for essai in range(essais):
+        try:
+            return fn()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or essai == essais - 1:
+                raise
+            attente = 5 * (essai + 1)
+            print(f"    429 sur {quoi}, nouvelle tentative dans {attente} s")
+            time.sleep(attente)
+
+
+_panier = None
+
+
+def panier():
+    """Un seul panier pour toute la passe, remplis une fois.
 
     Un panier vide ne renvoie aucun tarif : sans article, les trois pays se
-    ressembleraient et le controle passerait au vert sans rien prouver.
+    ressembleraient et les controles passeraient au vert sans rien prouver.
+    Trois ajouts d'affilee declenchent en revanche le 429, d'ou l'ajout unique.
     """
+    global _panier
+    if _panier is not None:
+        return _panier
     q = """{ products(first:1, query:"status:active"){ nodes{ variants(first:1){ nodes{ id } } } } }"""
     vid = gql(q)["data"]["products"]["nodes"][0]["variants"]["nodes"][0]["id"].split("/")[-1]
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor())
     corps = json.dumps({"items": [{"id": int(vid), "quantity": 1}]}).encode()
     req = urllib.request.Request(BASE + "/cart/add.js", data=corps,
                                  headers={**UA, "Content-Type": "application/json"})
-    op.open(req, timeout=60)
+    _reessayer(lambda: op.open(req, timeout=60), "/cart/add.js")
+    _panier = op
+    return op
+
+
+def tarifs(pays, cp):
+    """Tarifs reels du checkout pour un pays, sur le panier deja rempli."""
+    op = panier()
     qs = urllib.parse.urlencode({"shipping_address[country]": pays, "shipping_address[zip]": cp})
-    with op.open(urllib.request.Request(BASE + "/cart/shipping_rates.json?" + qs, headers=UA), timeout=60) as r:
+    demande = urllib.request.Request(BASE + "/cart/shipping_rates.json?" + qs, headers=UA)
+    r = _reessayer(lambda: op.open(demande, timeout=60), f"shipping_rates {pays}")
+    with r:
         return json.load(r)["shipping_rates"]
 
 
