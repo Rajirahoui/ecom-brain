@@ -34,17 +34,24 @@ Où ces chaînes sont déjà publiées : pied de page (toutes les pages), `/page
 
 ## 3. Livraison (Merchant Center → Livraison et retours → Services de livraison)
 
+> [!check] Bloc réécrit le 14/09 après la passe de conformité
+> Ce qui a changé : le marché **Francophone est supprimé**, les zones **UE 22 € et International 29 € sont supprimées**, le service **Express 10,99 € est supprimé**, et les **trois délais sont écrits**. Détail et preuves : `Niches/arbre-a-chat/Audit GMC — 2026-09-14` § 7.
+
 | Champ GMC | Valeur |
 |---|---|
-| Pays de livraison | `France` (seul marché actif sur Shopify ; les zones UE 22 € et International 29 € existent dans le profil de livraison mais aucun marché ne les ouvre au checkout) |
-| Service 1 | nom `Livraison offerte`, frais `0,00 €`, tous les produits |
-| Service 2 | nom `Express`, frais `10,99 €` **(à définir ou à supprimer : aucun délai propre n'est connu, un « Express » sans délai plus court est une promesse vide)** |
+| Pays de livraison | `France`, et rien d'autre. Un seul marché, une seule zone. Vérifié au checkout le 14/09 : la Belgique et la Suisse ne reçoivent **aucun** tarif. |
+| Service unique | nom `Livraison offerte`, frais `0,00 €`, tous les produits |
 | Heure limite de commande | `12:00`, fuseau `Europe/Paris` (page Livraison : « du lundi au vendredi, 12 h (heure de Paris) ») |
-| Délai de préparation | **⛔ NE PAS SAISIR** : `{DELAI_PREPARATION}` encore en variable sur la page |
-| Délai d'acheminement | **⛔ NE PAS SAISIR** : `{DELAI_ACHEMINEMENT}` encore en variable |
+| Délai de préparation | `1 à 3 jours ouvrés` |
+| Délai d'acheminement | `3 à 17 jours ouvrés` |
+| Délai total annoncé | `4 à 20 jours ouvrés` à compter du paiement |
 
-> [!danger] Les trois délais sont le seul point encore vide, et il bloque toute la séquence GMC
-> 0 commande sur la boutique au 10/09, donc rien de constaté, donc rien de publié (gate HALAL § 6, cerveau 01 § 3). La page `/pages/livraison` et la policy `shipping-policy` restent en `noindex` tant qu'ils ne sont pas écrits. Le chemin le plus court : activer Shopify Payments (non activé au 10/09, aucune commande ne peut passer), passer la première vraie commande ou une commande test, relever les deux dates, puis remplir les trois jetons par `remplir_entite.py` en ajoutant `{DELAI_PREPARATION}`, `{DELAI_ACHEMINEMENT}`, `{DELAI_TOTAL}` à `VALEURS`, retirer `livraison` et `shipping-policy` des listes de `snippets/ch-schema.liquid`, et recopier les mêmes nombres ici et dans GMC.
+> [!warning] Ce délai vient du fournisseur, pas d'un constat. Il est provisoire.
+> **Décision de Raji du 14/09.** Aucune commande n'a été reçue, donc rien n'est constaté. La commande `#1001` du 10/09 était un test de Shopify Payments et ne sera pas honorée. Plutôt que de laisser la séquence GMC bloquée sans date de sortie, la décomposition est bâtie sur les **fenêtres de livraison relevées au sourcing** (2 à 9 j pour l'arbre 184 depuis la France, 2 à 7 j pour le compact, 6 à 11 j pour le parcours, jusqu'à 25 j pour les lignes chinoises acceptées le 30/08), élargie pour couvrir les références jamais ouvertes.
+>
+> **C'est un écart assumé avec `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit` § 3 et son anti-pattern n° 2**, qui exigent un délai issu d'une commande test reçue. Ce que l'écart préserve : la décomposition est réelle, le total nu a disparu, le plafond de 30 jours du gate HALAL est tenu (20 jours ouvrés valent environ 28 jours calendaires), et la fenêtre est large donc tenable. Ce qu'il ne préserve pas : personne n'a vu un colis arriver.
+>
+> **À refaire dès la première commande réelle livrée** : relever la date d'expédition et la date de réception, puis rejouer `build-theme/gmc_delais.py` avec les vraies valeurs, et recopier les mêmes nombres ici et dans GMC.
 
 ## 4. Retours (Merchant Center → Livraison et retours → Règles de retour)
 
@@ -67,6 +74,14 @@ Cohérence vérifiée le 10/09 : fiche produit (accordéon « Retours, rétracta
 - Titres de flux : les métachamps `global.title_tag` existent sur la plupart des fiches (couche de traduction SEO, pilote § 5). À vérifier fiche par fiche au branchement.
 - Poids : seul Le Massif porte un poids (22,2 kg), les 29 autres sont à 0 kg. Sans effet sur les frais (tarifs fixes), à remplir avant tout tarif au poids.
 - Application de flux : non installée (`Google & YouTube` absent de la liste des apps). Le branchement suit la séquence du § 6.
+- Catalogue au 14/09 : **33 produits, 20 ACTIVE et 13 DRAFT**. Les trois métachamps ci dessus sont posés sur les 33, contrôle 12 du harnais.
+
+> [!danger] Règle d'exclusion d'images, à appliquer au branchement du flux
+> **Vingt visuels sur 161 portent du texte gravé** et ne doivent jamais partir en `additional_image_link` : titre, cotes et légendes incrustés, produit sous 40 % du cadre. Ils restent sur les fiches, où ils vendent, mais le flux les refuserait.
+>
+> Ils se reconnaissent à leur nom de fichier : **`-cotes`, `-hauteur`, `-synthese`, `-poids`**. Répartition : 3 sur Le Massif, 2 sur chacun des arbres 184, 170, sol-plafond et compact, 1 sur le double niche, 1 sur le nid fermé, 1 sur le griffoir 42, 1 sur la planche murale, 1 sur le hamac, et 1 sur chacun des 4 poteaux de rechange.
+>
+> Les images principales sont toutes des `01-packshot` propres (produit seul, fond neutre, 1254 × 1254 px), sauf `hamac-mural` dont l'image principale s'appelle `1_12b97126...` : à vérifier visuellement avant la première soumission.
 
 ## 6. Séquence (rappel, cerveau 01 § 2, inchangée)
 
@@ -82,14 +97,13 @@ Cohérence vérifiée le 10/09 : fiche produit (accordéon « Retours, rétracta
 
 | Geste | Où | Valeur |
 |---|---|---|
-| Activer Shopify Payments | Paramètres → Paiements | entité EI, SIREN 109 561 860, IBAN. **Sans ça, 0 commande possible, donc 0 délai constaté.** |
-| Téléphone de la boutique | Paramètres → Général → Coordonnées de la boutique | `+33 7 81 23 36 28` |
-| Nom légal de l'entreprise (facturation) | Paramètres → Général | `Raji Rahoui` |
-| E-mail expéditeur des notifications clients | Paramètres → Notifications → E-mail de l'expéditeur | `contact@chateliers.com` (actuellement `vini542378@gmail.com`) |
-| Option « Express » 10,99 € | Paramètres → Expédition → zone France | définir un délai propre ou supprimer le tarif |
-| Zones UE 22 € et International 29 € | Paramètres → Expédition | supprimer, ou ouvrir les marchés correspondants et étendre les pages : tant que rien n'est tranché, la page Livraison dit « France métropolitaine » et c'est vrai au checkout |
-| TVA | à confirmer | franchise 293 B (écrit) ou numéro FR (à corriger partout) |
-| Médiateur de la consommation | adhésion à souscrire (art. L612-1) | les CGV disent « désignation en cours » et renvoient à la plateforme européenne ODR |
+| **E-mail expéditeur des notifications clients** | Paramètres → Notifications → E-mail de l'expéditeur | `contact@chateliers.com`. **Toujours `vini542378@gmail.com` au 14/09** : les e-mails de commande partent d'une adresse qui n'est ni la marque ni un domaine vérifié. C'est le geste manuel le plus visible pour un examinateur GMC. |
+| **Téléphone de la boutique** | Paramètres → Général → Coordonnées de la boutique | `+33 7 81 23 36 28`. Champ **vide** au 14/09 alors que le site l'affiche partout. |
+| **Nom légal de l'entreprise** | Paramètres → Général | `Raji Rahoui`. Champ **vide** au 14/09. |
+| Poids des produits | Admin, fiche par fiche | 19 fiches sur 20 sont à 0 kg. Sans effet tant que les tarifs sont fixes, bloquant dès un tarif au poids. |
+| Médiateur de la consommation | adhésion à souscrire (art. L612-1) | les CGV disent « désignation en cours » et renvoient à la plateforme européenne ODR. **Laissé tel quel sur décision du 14/09** : à régler avant les premières vraies ventes, pas avant le flux. |
+
+Réglés depuis, plus rien à faire dessus : Shopify Payments est actif (commande `#1001` passée le 10/09) · l'Express et les zones UE et International sont supprimés par `gmc_marches.py` · la TVA en franchise 293 B est **confirmée par Raji le 14/09**, la mention publiée partout est juste.
 
 ## 8. Contrôle
 

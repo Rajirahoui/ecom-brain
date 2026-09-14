@@ -64,7 +64,7 @@ def _reessayer(fn, quoi, essais=4):
         except urllib.error.HTTPError as e:
             if e.code != 429 or essai == essais - 1:
                 raise
-            attente = 5 * (essai + 1)
+            attente = 15 * (essai + 1)
             print(f"    429 sur {quoi}, nouvelle tentative dans {attente} s")
             time.sleep(attente)
 
@@ -82,6 +82,11 @@ def lire(chemin):
     """
     if chemin in _cache:
         return _cache[chemin]
+    # Le harnais lit 24 pages : enchainees sans pause elles declenchent le 429,
+    # alors que chacune prise seule repond 200. On se cale sur un rythme de
+    # crawler plutot que de courir apres des faux echecs.
+    if _cache:
+        time.sleep(2)
     req = urllib.request.Request(BASE + chemin, headers=UA)
     r = _reessayer(lambda: urllib.request.urlopen(req, timeout=60), chemin)
     with r:
@@ -145,6 +150,18 @@ def non_mesure(libelle, pourquoi):
 
 
 try:
+    # La France se demande EN PREMIER, sur un panier neuf. Interroger d'abord un
+    # pays sans zone laisse le panier dans un etat ou la requete suivante rend une
+    # liste vide : on lirait « la France ne livre plus », ce qui est faux et ce qui
+    # ferait courir apres un incident inexistant.
+    fr = tarifs("FR", "59120")
+    noms = sorted(r["name"] for r in fr)
+    dit(noms == ["Livraison offerte"] and fr and fr[0]["price"] == "0.00",
+        "3. France : une seule methode, offerte", str(noms))
+    dit(bool(fr) and all(not r["delivery_days"] for r in fr),
+        "4. Aucune date de livraison promise au checkout",
+        str([(r["name"], r["delivery_days"]) for r in fr]))
+
     try:
         dit(tarifs("BE", "1000") == [], "1. Belgique ne recoit aucun tarif")
     except urllib.error.HTTPError as e:
@@ -157,21 +174,13 @@ try:
         if e.code == 429:
             raise
         dit(True, "2. Suisse ne recoit aucun tarif", "checkout refuse le pays")
-
-    fr = tarifs("FR", "59120")
-    noms = sorted(r["name"] for r in fr)
-    dit(noms == ["Livraison offerte"] and fr[0]["price"] == "0.00",
-        "3. France : une seule methode, offerte", str(noms))
-    dit(all(not r["delivery_days"] for r in fr),
-        "4. Aucune date de livraison promise au checkout",
-        str([(r["name"], r["delivery_days"]) for r in fr]))
 except urllib.error.HTTPError as e:
     if e.code != 429:
         raise
-    for libelle in ("1. Belgique ne recoit aucun tarif",
-                    "2. Suisse ne recoit aucun tarif",
-                    "3. France : une seule methode, offerte",
-                    "4. Aucune date de livraison promise au checkout")[len(resultats):]:
+    for libelle in ("3. France : une seule methode, offerte",
+                    "4. Aucune date de livraison promise au checkout",
+                    "1. Belgique ne recoit aucun tarif",
+                    "2. Suisse ne recoit aucun tarif")[len(resultats):]:
         non_mesure(libelle, "storefront throttle sur le panier, relancer plus tard")
 
 # 5 : le delai decompose, au mot pres, sur les deux URL

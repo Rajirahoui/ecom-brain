@@ -1,0 +1,333 @@
+{%- comment -%}
+  CHATELIERS - menu deroulant maison (remplace la liste native du systeme).
+
+  Pourquoi ce snippet existe : un <select> natif dessine son bouton avec le CSS
+  de la page, mais la LISTE qui se deploie est peinte par le systeme, pas par le
+  navigateur. Sur macOS c'est un panneau gris anthracite avec sa surbrillance
+  bleue, sur Android un autre, et aucune declaration CSS ne l'atteint. Constate
+  par Raji le 2026-09-14 sur le menu des fibres du poteau : creme sur la fiche,
+  anthracite une fois ouvert. La seule facon d'accorder la liste au site, c'est
+  de la dessiner nous-memes.
+
+  Principe, et c'est le point important : le <select> RESTE dans le DOM. Il
+  garde la valeur, ses <option>, et c'est toujours lui qui emet 'change'. Le
+  menu maison n'est qu'une peau posee dessus : il pose selectedIndex puis
+  declenche 'change' a la main. Tout ce qui ecoute ces selects (le recalcul de
+  prix, l'id de variante du formulaire, les lignes du panier, dans
+  snippets/ch-formules.liquid) n'a pas une ligne a changer, et les epreuves
+  headless qui pilotent ces selects par .value + 'change'
+  (build-theme/test_substituts_poteau.py) continuent de passer telles quelles.
+
+  Usage : poser data-ch-menu sur le <select> ('sm' pour la taille compacte),
+  et data-ch-pastille="#RRGGBB" sur une <option> qui merite un rond de couleur.
+  Rendre ce snippet une fois par page ({% render 'ch-menu' %}). Sans
+  JavaScript, rien ne se monte et le select natif reste visible et utilisable.
+{%- endcomment -%}
+<style>
+.ch-menu { position: relative; display: inline-flex; }
+{%- comment -%}
+  Le select monte est sorti du flux et rogne a zero : il ne prend aucune place
+  dans le conteneur flex de la ligne (un element en position absolue n'est plus
+  un enfant flex), mais il reste lisible et pilotable par script.
+{%- endcomment -%}
+.ch-menu-natif { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.ch-menu-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+.ch-menu-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  font: inherit; font-size: 13.5px; font-weight: 700; line-height: 1.2; color: #2B1F14;
+  background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 8px;
+  padding: 7px 9px; cursor: pointer; text-align: left;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+.ch-menu-btn.ch-menu-sm { font-size: 13px; padding: 6px 8px; }
+.ch-menu-btn:hover { border-color: #C9B99F; background: #F5EFE6; }
+.ch-menu-btn[aria-expanded="true"] { border-color: #B4532A; background: #FDFBF7; }
+.ch-menu-btn:focus-visible { outline: 2px solid #B4532A; outline-offset: 2px; }
+.ch-menu-txt { white-space: nowrap; }
+.ch-menu-chev { flex-shrink: 0; transition: transform .18s ease; }
+.ch-menu-btn[aria-expanded="true"] .ch-menu-chev { transform: rotate(180deg); stroke: #B4532A; }
+.ch-menu-pastille { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(43, 31, 20, 0.18); }
+
+{%- comment -%}
+  Le panneau vit sur <body>, en position fixed, jamais aupres de son bouton :
+  la carte de palier qui contient ces menus (.ch-formule-detail) est en
+  overflow:hidden, c'est ce qui lui permet d'animer sa hauteur. Un panneau
+  laisse dans le flux y serait tranche net des qu'il depasse la carte.
+{%- endcomment -%}
+.ch-menu-pan {
+  position: fixed; z-index: 1000; top: 0; left: 0; margin: 0; padding: 5px;
+  background: #FDFBF7; color: #2B1F14;
+  border: 1px solid #E2D7C3; border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(43, 31, 20, 0.14);
+  overflow-y: auto; -webkit-overflow-scrolling: touch;
+  font-family: inherit;
+}
+.ch-menu-pan:focus { outline: none; }
+.ch-menu-opt {
+  display: flex; align-items: center; gap: 8px; min-height: 36px;
+  padding: 7px 9px; border-radius: 7px; cursor: pointer;
+  font-size: 13.5px; font-weight: 600; white-space: nowrap;
+}
+.ch-menu-opt.est-actif { background: #F5EFE6; }
+.ch-menu-opt.est-choisi { color: #B4532A; font-weight: 700; }
+.ch-menu-opt[aria-disabled="true"] { color: #A9998A; cursor: default; text-decoration: line-through; }
+.ch-menu-coche { margin-left: auto; flex-shrink: 0; opacity: 0; }
+.ch-menu-opt.est-choisi .ch-menu-coche { opacity: 1; }
+@media (pointer: coarse) { .ch-menu-opt { min-height: 44px; } .ch-menu-btn { min-height: 40px; } }
+@media (prefers-reduced-motion: reduce) { .ch-menu-btn, .ch-menu-chev { transition: none; } }
+</style>
+<script>
+(function(){
+  if (window.__chMenuListo) return;   // le snippet appelant peut se rendre deux fois (desk + mob)
+  window.__chMenuListo = true;
+
+  var CHEV = '<svg class="ch-menu-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A7860" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>';
+  var COCHE = '<svg class="ch-menu-coche" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>';
+
+  var menus = [];      // tous les menus montes sur la page
+  var ouvert = null;   // celui qui est deploye, au plus un a la fois
+  var compteur = 0;
+
+  function estChoisissable(sel, i){
+    var o = sel.options[i];
+    return !!o && !o.disabled;
+  }
+
+  function peindre(m){
+    var o = m.sel.options[m.sel.selectedIndex];
+    m.txt.textContent = o ? o.textContent.trim() : '';
+    var teinte = o && o.getAttribute('data-ch-pastille');
+    if (teinte) { m.pastille.hidden = false; m.pastille.style.background = teinte; }
+    else { m.pastille.hidden = true; }
+    m.opts.forEach(function(el, i){
+      var choisi = (i === m.sel.selectedIndex);
+      el.setAttribute('aria-selected', choisi ? 'true' : 'false');
+      el.classList.toggle('est-choisi', choisi);
+    });
+  }
+
+  function activer(m, i, defiler){
+    if (i < 0 || i >= m.opts.length) return;
+    m.actif = i;
+    m.opts.forEach(function(el, j){ el.classList.toggle('est-actif', j === i); });
+    m.pan.setAttribute('aria-activedescendant', m.opts[i].id);
+    if (defiler) m.opts[i].scrollIntoView({ block: 'nearest' });
+  }
+
+  // Le bouton donne la largeur minimale et l'ancrage. Le panneau s'ouvre vers le
+  // bas quand la place y est, vers le haut sinon, et se borne au viewport : sur
+  // une fiche, ces menus sont souvent a mi-hauteur d'un accordeon deja long.
+  function placer(m){
+    var r = m.btn.getBoundingClientRect();
+    var pan = m.pan;
+    pan.style.maxHeight = '';
+    pan.style.minWidth = Math.round(r.width) + 'px';
+    var h = pan.offsetHeight;
+    var dessous = window.innerHeight - r.bottom - 14;
+    var dessus = r.top - 14;
+    var enBas = (h <= dessous) || (dessous >= dessus);
+    var dispo = Math.max(120, enBas ? dessous : dessus);
+    if (h > dispo) { pan.style.maxHeight = dispo + 'px'; h = dispo; }
+    pan.style.top = Math.round(enBas ? r.bottom + 6 : r.top - 6 - h) + 'px';
+    var g = r.left;
+    var l = pan.offsetWidth;
+    if (g + l > window.innerWidth - 8) g = window.innerWidth - 8 - l;
+    if (g < 8) g = 8;
+    pan.style.left = Math.round(g) + 'px';
+  }
+
+  // Le panneau etant fixe et hors de son conteneur, il ne suit plus la page tout
+  // seul. Le scroll se capte en phase de capture : sur ce theme, ce n'est pas la
+  // fenetre qui defile mais .page-wrapper (body est en overflow:hidden), et un
+  // ecouteur pose sur window sans capture ne verrait jamais rien passer.
+  function suivre(){ if (ouvert) placer(ouvert); }
+
+  function dehors(e){
+    if (!ouvert) return;
+    if (ouvert.pan.contains(e.target) || ouvert.enveloppe.contains(e.target)) return;
+    fermer(ouvert, false);
+  }
+
+  function ouvrir(m){
+    if (ouvert && ouvert !== m) fermer(ouvert, false);
+    m.pan.hidden = false;
+    m.btn.setAttribute('aria-expanded', 'true');
+    ouvert = m;
+    placer(m);
+    activer(m, m.sel.selectedIndex >= 0 ? m.sel.selectedIndex : 0, true);
+    m.pan.focus({ preventScroll: true });
+    document.addEventListener('pointerdown', dehors, true);
+    window.addEventListener('scroll', suivre, true);
+    window.addEventListener('resize', suivre);
+  }
+
+  function fermer(m, rendreFocus){
+    m.pan.hidden = true;
+    m.pan.removeAttribute('aria-activedescendant');
+    m.btn.setAttribute('aria-expanded', 'false');
+    if (ouvert === m) ouvert = null;
+    document.removeEventListener('pointerdown', dehors, true);
+    window.removeEventListener('scroll', suivre, true);
+    window.removeEventListener('resize', suivre);
+    if (rendreFocus) m.btn.focus({ preventScroll: true });
+  }
+
+  // Le seul endroit qui touche a la valeur. selectedIndex puis 'change' emis a la
+  // main : un select pilote par script n'emet rien de lui-meme, et c'est ce
+  // 'change' qui fait vivre tout le recalcul de prix du bloc formules.
+  function choisir(m, i){
+    if (!estChoisissable(m.sel, i)) return;
+    if (m.sel.selectedIndex !== i) {
+      m.sel.selectedIndex = i;
+      m.sel.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    peindre(m);
+    fermer(m, true);
+  }
+
+  function voisin(m, depart, pas){
+    var i = depart;
+    for (var n = 0; n < m.opts.length; n++) {
+      i += pas;
+      if (i < 0 || i >= m.opts.length) return -1;
+      if (estChoisissable(m.sel, i)) return i;
+    }
+    return -1;
+  }
+
+  function premier(m, pas){
+    var i = pas > 0 ? -1 : m.opts.length;
+    return voisin(m, i, pas);
+  }
+
+  function monter(sel){
+    if (sel.__chMenu) return;
+    var m = { sel: sel, actif: -1, opts: [], frappe: '', frappeTimer: null };
+    var id = 'ch-menu-' + (++compteur);
+
+    var enveloppe = document.createElement('span');
+    enveloppe.className = 'ch-menu';
+    sel.parentNode.insertBefore(enveloppe, sel);
+    enveloppe.appendChild(sel);
+
+    var btn = document.createElement('button');
+    btn.type = 'button';   // le bloc formules vit dans un <form> : sans ca, un clic vaut envoi
+    btn.id = id + '-b';
+    btn.className = 'ch-menu-btn' + (sel.getAttribute('data-ch-menu') === 'sm' ? ' ch-menu-sm' : '');
+    btn.setAttribute('aria-haspopup', 'listbox');
+    btn.setAttribute('aria-expanded', 'false');
+    // L'intitule du select devient un texte lu mais invisible DANS le bouton, jamais
+    // un aria-label : un aria-label remplacerait le nom accessible du bouton, et la
+    // valeur choisie (« Ecru ») ne serait plus annoncee du tout.
+    var intitule = sel.getAttribute('aria-label') || '';
+    btn.innerHTML = (intitule ? '<span class="ch-menu-vh">' + intitule + '</span>' : '')
+      + '<span class="ch-menu-pastille" hidden></span><span class="ch-menu-txt"></span>' + CHEV;
+    enveloppe.insertBefore(btn, sel);
+
+    var pan = document.createElement('div');
+    pan.className = 'ch-menu-pan';
+    pan.id = id + '-l';
+    pan.hidden = true;
+    pan.tabIndex = -1;
+    pan.setAttribute('role', 'listbox');
+    if (intitule) pan.setAttribute('aria-label', intitule);
+    btn.setAttribute('aria-controls', pan.id);
+
+    Array.prototype.forEach.call(sel.options, function(o, i){
+      var el = document.createElement('div');
+      el.id = id + '-o' + i;
+      el.className = 'ch-menu-opt';
+      el.setAttribute('role', 'option');
+      el.setAttribute('aria-selected', 'false');
+      if (o.disabled) el.setAttribute('aria-disabled', 'true');
+      var teinte = o.getAttribute('data-ch-pastille');
+      el.innerHTML = (teinte ? '<span class="ch-menu-pastille" style="background: ' + teinte + ';"></span>' : '')
+        + '<span></span>' + COCHE;
+      el.querySelector('span:not(.ch-menu-pastille)').textContent = o.textContent.trim();
+      pan.appendChild(el);
+      m.opts.push(el);
+    });
+    document.body.appendChild(pan);
+
+    // Le style en ligne du select ne servait qu'a lui donner l'allure du site tant
+    // qu'il etait visible. Monte, il est rogne a zero : ce style ne ferait plus que
+    // contrarier .ch-menu-natif (padding, bordure), sans jamais rien afficher.
+    sel.removeAttribute('style');
+    sel.classList.add('ch-menu-natif');
+    sel.setAttribute('tabindex', '-1');
+    sel.setAttribute('aria-hidden', 'true');
+
+    m.enveloppe = enveloppe;
+    m.btn = btn;
+    m.pan = pan;
+    m.txt = btn.querySelector('.ch-menu-txt');
+    m.pastille = btn.querySelector('.ch-menu-pastille');
+    sel.__chMenu = m;
+    menus.push(m);
+
+    btn.addEventListener('click', function(){
+      if (pan.hidden) ouvrir(m); else fermer(m, true);
+    });
+    btn.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+        e.preventDefault();
+        ouvrir(m);
+      }
+    });
+
+    pan.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('.ch-menu-opt') : null;
+      if (!el) return;
+      choisir(m, m.opts.indexOf(el));
+    });
+    pan.addEventListener('mousemove', function(e){
+      var el = e.target.closest ? e.target.closest('.ch-menu-opt') : null;
+      if (!el) return;
+      var i = m.opts.indexOf(el);
+      if (estChoisissable(sel, i) && i !== m.actif) activer(m, i, false);
+    });
+    pan.addEventListener('keydown', function(e){
+      var i;
+      if (e.key === 'ArrowDown') { i = voisin(m, m.actif, 1); if (i >= 0) activer(m, i, true); e.preventDefault(); }
+      else if (e.key === 'ArrowUp') { i = voisin(m, m.actif, -1); if (i >= 0) activer(m, i, true); e.preventDefault(); }
+      else if (e.key === 'Home') { i = premier(m, 1); if (i >= 0) activer(m, i, true); e.preventDefault(); }
+      else if (e.key === 'End') { i = premier(m, -1); if (i >= 0) activer(m, i, true); e.preventDefault(); }
+      else if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') { choisir(m, m.actif); e.preventDefault(); }
+      else if (e.key === 'Escape') { fermer(m, true); e.preventDefault(); }
+      else if (e.key === 'Tab') { fermer(m, true); }
+      else if (e.key && e.key.length === 1) {
+        // Frappe au clavier : on saute a la premiere entree qui commence par ce qui
+        // a ete tape, comme le fait une liste native.
+        clearTimeout(m.frappeTimer);
+        m.frappe += e.key.toLowerCase();
+        m.frappeTimer = setTimeout(function(){ m.frappe = ''; }, 700);
+        for (var j = 0; j < m.opts.length; j++) {
+          if (estChoisissable(sel, j) && m.opts[j].textContent.trim().toLowerCase().indexOf(m.frappe) === 0) {
+            activer(m, j, true);
+            break;
+          }
+        }
+      }
+    });
+
+    peindre(m);
+  }
+
+  // Un select pilote par ailleurs (le bloc formules synchronise la colonne desktop
+  // et la colonne mobile en posant .value directement, sans emettre 'change' sur
+  // ces copies) doit quand meme voir son etiquette suivre. On repeint tout apres
+  // coup, en fin de tour de boucle, une fois que ces synchronisations ont eu lieu.
+  function repeindreTout(){ menus.forEach(peindre); }
+  document.addEventListener('change', function(e){
+    if (e.target && e.target.matches && e.target.matches('select[data-ch-menu]')) setTimeout(repeindreTout, 0);
+  });
+
+  // Le snippet appelant se rend deux fois (branche desktop, branche mobile) et ce
+  // script est synchrone : au moment ou il s'execute, la seconde branche n'est pas
+  // encore analysee. On monte donc quand le document entier est la.
+  function monterTout(){ document.querySelectorAll('select[data-ch-menu]').forEach(monter); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', monterTout);
+  else monterTout();
+})();
+</script>

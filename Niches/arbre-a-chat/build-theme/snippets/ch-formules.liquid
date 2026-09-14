@@ -211,7 +211,7 @@
         <span style="display: flex; align-items: center; gap: 9px;">
           {%- if product.featured_image -%}<img src="{{ product.featured_image | image_url: width: 128 }}" alt="{{ product.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
           <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ product.title | escape }}</span>
-          <select class="ch-variante-select" aria-label="Choisir la quantite de {{ product.title | escape }}" style="font-size: 13.5px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 7px 8px; background: #FDFBF7; font-family: inherit;">
+          <select class="ch-variante-select" data-ch-menu="md" aria-label="Choisir la quantite de {{ product.title | escape }}" style="font-size: 13.5px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 7px 8px; background: #FDFBF7; font-family: inherit;">
             {%- for ch_v in product.variants -%}
             <option value="{{ ch_v.id }}" data-prix-cents="{{ ch_v.price }}" {% if ch_v.id == product.selected_or_first_available_variant.id %}selected{% endif %} {% unless ch_v.available %}disabled{% endunless %}>{{ ch_v.title }} · {{ ch_v.price | money_without_currency }} €</option>
             {%- endfor -%}
@@ -273,13 +273,13 @@
             <span class="ch-substitut-prix" style="font-size: 13.5px; font-weight: 700; white-space: nowrap;">{{ ch_c.prix | times: 100 | round | money_without_currency }} €</span>
           </span>
           <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-left: 25px;">
-            <select class="ch-substitut-select" data-ch-substitut="fibre" aria-label="Choisir la fibre du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
+            <select class="ch-substitut-select" data-ch-menu="sm" data-ch-substitut="fibre" aria-label="Choisir la fibre du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
               {%- for ch_h in ch_sub.fibre -%}
               {%- assign ch_hp2 = all_products[ch_h] -%}
-              <option value="{{ ch_h }}" {% if ch_h == ch_c.handle %}selected{% endif %}>{{ ch_hp2.metafields.fiche.couleur_nom.value | default: ch_hp2.title | escape }}</option>
+              <option value="{{ ch_h }}" data-ch-pastille="{{ ch_hp2.metafields.fiche.couleur_hex.value }}" {% if ch_h == ch_c.handle %}selected{% endif %}>{{ ch_hp2.metafields.fiche.couleur_nom.value | default: ch_hp2.title | escape }}</option>
               {%- endfor -%}
             </select>
-            <select class="ch-substitut-select" data-ch-substitut="lot" aria-label="Choisir le lot du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
+            <select class="ch-substitut-select" data-ch-menu="sm" data-ch-substitut="lot" aria-label="Choisir le lot du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
               {%- for ch_lv in ch_sub.lot -%}
               <option value="{{ ch_lv }}" {% if ch_lv == ch_c.variante %}selected{% endif %}>{{ ch_lv }}</option>
               {%- endfor -%}
@@ -637,4 +637,11 @@
   }
 })();
 </script>
+{%- comment -%}
+  Le menu deroulant maison (snippets/ch-menu.liquid) se pose sur les trois selects
+  ci-dessus, reperes par data-ch-menu. Il ne remplace pas le select : il le rend
+  invisible et pilote sa valeur, de sorte que tout le script ci-dessus continue de
+  travailler sur le meme 'change' qu'avant.
+{%- endcomment -%}
+{% render 'ch-menu' %}
 {%- endif -%}

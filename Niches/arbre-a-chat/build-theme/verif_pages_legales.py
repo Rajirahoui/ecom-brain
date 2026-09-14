@@ -19,13 +19,17 @@ import urllib.request
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"}
 BASE = "https://chateliers.com"
-NOINDEX = ["/pages/livraison", "/policies/shipping-policy"]
+# Vides depuis le 14/09 : les delais sont ecrits, donc les deux pages que GMC
+# crawle sont sorties du noindex (voir `Audit GMC - 2026-09-14` paragraphe 7).
+NOINDEX = []
 INDEX_PROPRES = [
     "/pages/contact", "/pages/cgv", "/pages/cgu", "/pages/mentions-legales", "/pages/retours",
     "/pages/confidentialite", "/pages/questions-frequentes", "/pages/guide-7-premiers-jours",
     "/pages/suivi-de-commande", "/pages/notre-histoire",
+    "/pages/livraison",
     "/policies/refund-policy", "/policies/terms-of-service", "/policies/legal-notice",
     "/policies/contact-information", "/policies/privacy-policy",
+    "/policies/shipping-policy",
 ]
 # Identite litterale (00_CERVEAU_MERE/01_Constantes_Operateur paragraphe 1) : les memes chaines,
 # au caractere pres, partout ou une coordonnee apparait. Le pied de page en porte une copie sur
