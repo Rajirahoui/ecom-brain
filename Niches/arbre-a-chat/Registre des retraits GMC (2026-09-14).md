@@ -250,6 +250,8 @@ Contrôlé et conforme : pages de variantes (`?variant=` rend le prix de la vari
 | « les packs existent sur la boutique » | supprimé | description de `hamac-mural` |
 | bouton du formulaire de contact « Submit » | « Envoyer » | thème GMC, `templates/page.contact.json` |
 
+**Le Massif est écrit en dur** : ses douze visuels sont référencés par URL dans `sections/ch-fiche.liquid`, détacher le média du produit n'y change rien (vu par Raji sur la page en ligne à 23 h 40). `gmc_massif_carton.py` a retiré le visuel des deux galeries de la section sur le thème en ligne (bloc desktop, balise mobile, compteur « / 11 »), état d'avant dans `backup-gmc-2026-09-14/carton__sections__ch-fiche.liquid`. La seconde photo de carton, `ch-massif-carton.webp` (bande Matières), est la même scène sans texte : gardée.
+
 **Pour rattacher une image** : `fileUpdate` avec `referencesToAdd: [productId]` sur le `MediaImage` noté, puis `productReorderMedia` pour la position. **Réserve connue** : une trentaine d'images secondaires portent des cotes ou une phrase incrustée (« 22,2 kg au sol », « Les cotes », « Où le poser »). Ce n'est pas du texte promotionnel, Google le tolère en général, mais une application de flux tierce (Simprosys) permettrait de n'envoyer que les positions 1 à 3 si des images étaient refusées.
 
 ### 10.5 Résidus du rapport GMC transmis par Raji, 14/09 tard
