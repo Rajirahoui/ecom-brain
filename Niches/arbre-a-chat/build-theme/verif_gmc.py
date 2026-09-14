@@ -97,6 +97,29 @@ def lire(chemin):
     return corps
 
 
+THEME = "gid://shopify/OnlineStoreTheme/199887847807"
+
+
+def fichiers_theme():
+    """Tous les fichiers du theme live, pagines.
+
+    theme.files plafonne a 250 et le theme en compte plus de 500 : sans
+    pagination, un audit rend « rien a signaler » en ratant la fin.
+    """
+    q = """query($id:ID!,$c:String){ theme(id:$id){ files(first:250, after:$c){
+             pageInfo{hasNextPage endCursor}
+             nodes{ filename body{ ... on OnlineStoreThemeFileBodyText { content } } } } } }"""
+    out, c = {}, None
+    while True:
+        d = gql(q, {"id": THEME, "c": c})["data"]["theme"]["files"]
+        for n in d["nodes"]:
+            out[n["filename"]] = (n["body"] or {}).get("content", "") or ""
+        if not d["pageInfo"]["hasNextPage"]:
+            break
+        c = d["pageInfo"]["endCursor"]
+    return out
+
+
 def handles_actifs():
     q = """{ products(first:50){ nodes{ handle status onlineStoreUrl title descriptionHtml
             variants(first:20){ nodes{ price } }
@@ -198,17 +221,52 @@ dit(not encore, "6. Ni la page Livraison ni la policy ne sont en noindex", str(e
 avec_express = [c for c in PAGES_DELAI if "Express" in corps_delai[c]]
 dit(not avec_express, "7. Plus de mention Express", str(avec_express))
 
-# 8 et 9 : les chaines interdites, sur les pages et sur les fiches
+# 8 : les chaines interdites, dans TOUT le contenu, pas seulement sur 24 URL.
+# La premiere version ne lisait que l'accueil, trois pages et les fiches. Elle a
+# laisse passer « expedie depuis la France » dans un article de blog, que Raji a
+# vu avant le harnais. On interroge donc l'API plutot que le storefront : c'est
+# exhaustif, et ca ne se fait pas throttler.
 produits = handles_actifs()
 actifs = [p for p in produits if p["status"] == "ACTIVE" and p["onlineStoreUrl"]]
-pages = ["/", "/pages/livraison", "/pages/questions-frequentes", "/pages/retours"]
+
+CONTENU = """{
+  products(first:60){ nodes{ handle status descriptionHtml
+      metafields(first:40){ nodes{ namespace key value } } } }
+  pages(first:40){ nodes{ handle body } }
+  articles(first:60){ nodes{ handle title body summary } }
+  collections(first:30){ nodes{ handle descriptionHtml
+      metafields(first:20){ nodes{ namespace key value } } } }
+}"""
+
+
+def corpus():
+    """(ou, texte) pour chaque morceau de contenu que Google peut lire."""
+    d = gql(CONTENU)["data"]
+    for p in d["products"]["nodes"]:
+        yield f"produit/{p['handle']}", p["descriptionHtml"] or ""
+        for m in p["metafields"]["nodes"]:
+            yield f"produit/{p['handle']}/{m['namespace']}.{m['key']}", str(m["value"])
+    for pg in d["pages"]["nodes"]:
+        yield f"page/{pg['handle']}", pg["body"] or ""
+    for a in d["articles"]["nodes"]:
+        yield f"article/{a['handle']}", f"{a['title']} {a['body'] or ''} {a['summary'] or ''}"
+    for c in d["collections"]["nodes"]:
+        yield f"collection/{c['handle']}", c["descriptionHtml"] or ""
+        for m in c["metafields"]["nodes"]:
+            yield f"collection/{c['handle']}/{m['namespace']}.{m['key']}", str(m["value"])
+
+
 fautes = []
-for chemin in pages + [f"/products/{p['handle']}" for p in actifs]:
-    c = lire(chemin)
+for ou, texte in corpus():
     for mot in INTERDITS_GLOBAUX:
-        if mot in c:
-            fautes.append((chemin, mot))
-dit(not fautes, "8. Aucune chaine interdite sur le live", str(fautes[:6]))
+        if mot in texte:
+            fautes.append((ou, mot))
+# Le theme porte le reste : bandeaux, pieds de page, socles de fiche.
+for f, contenu in fichiers_theme().items():
+    for mot in INTERDITS_GLOBAUX:
+        if mot in contenu:
+            fautes.append((f"theme/{f}", mot))
+dit(not fautes, "8. Aucune chaine interdite, contenu et theme", str(fautes[:8]))
 
 # Le controle porte sur le HTML SERVI, pas sur la description admin : les trois
 # references fournisseur vivent dans des metachamps (specs.matieres, fiche.bandes),
