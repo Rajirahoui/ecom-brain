@@ -18,7 +18,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402
 from empreintes_theme import empreintes, diff  # noqa: E402
-from gmc_minimal import FICHIERS  # noqa: E402
+from gmc_minimal import FICHIERS as FICHIERS_MINIMAL  # noqa: E402
+from gmc_coherence import FICHIERS as FICHIERS_COHERENCE  # noqa: E402
+
+# Les fichiers que le theme GMC a le droit de differer de l'ancien : les 5 du retrait
+# des formules plus les 3 de l'audit de coherence (ch-aide, ch-histoire, ch-accueil).
+FICHIERS = sorted(set(FICHIERS_MINIMAL) | set(FICHIERS_COHERENCE))
 from remises_gmc import basculer  # noqa: E402
 
 JOURNAL = Path(__file__).parent / "veilleur_bascule.log"
