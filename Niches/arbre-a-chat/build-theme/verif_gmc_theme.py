@@ -55,6 +55,7 @@ INTERDITS_SITE = [
     "Les remises sont automatiques", "sur la fiche de chaque produit", "indiqué sur la fiche Produit",
     "72 heures", "GUIDE OFFERT", "7 premiers jours offert", "Où Chateliers gagne",
     ">Submit<", "{{ phone }}", "{{ email }}", "{% if", "adressecontact",
+    "INCLUS AVEC CHAQUE ARBRE", "ch-off-guide", "massif-12-carton", "fiche à venir", "en sourcing",
 ]
 
 
