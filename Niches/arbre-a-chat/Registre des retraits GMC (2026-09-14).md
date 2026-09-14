@@ -286,3 +286,12 @@ Raji a publié `GMC minimal 2026-09-14` (`200017871231`) à 23 h 23. Le veilleur
 
 Balayage complet des 65 visuels codés en dur dans le thème et les 11 articles (planche contact) : aucun autre ne parle de livraison, d'origine ou de cadeau. Restent des textes de cotes ou d'affirmations sur le kit (« Tout est numéroté, rien ne manque », « Pièces numérotées, une seule clé », « 144 cm : il tient seul, 180 cm : sangle fournie ») sur le Massif, non vérifiés mais hors livraison. Fausse alerte : `chatelier-poteau-sisal.png` en 404 sous `/files/` n'est référencé que par `sections/ch-collection.liquid`, section morte jamais montée (cartes fantômes à 179 €, 249 €, 34,90 €, « fiche à venir ») ; l'image de la collection Griffoirs vit sous `/collections/` et répond 200. Chaînes ajoutées au harnais : « INCLUS AVEC CHAQUE ARBRE », `ch-off-guide`, `massif-12-carton`, « fiche à venir », « en sourcing ».
 
+### 10.8 Go de Raji, 15/09 vers 0 h 15 : les affirmations sur le kit, et la section morte
+
+| Avant | Après | Où |
+|---|---|---|
+| visuels du Massif « 144 cm : il tient seul. 180 cm : sangle fournie. », « Tout est numéroté, rien ne manque. », « Pièces numérotées, une seule clé. » (affirmations non constatées, gravées) | retirés des deux galeries de la section (compteur « / 8 ») et détachés du produit (11 médias vers 8) ; fichiers conservés | thème en ligne `sections/ch-fiche.liquid` et produit `le-massif` (`gmc_massif_kit.py`, sauvegardes `kit__sections__ch-fiche.liquid`, `massif-kit-medias.json`) |
+| `sections/ch-collection.liquid`, section morte à cartes fantômes (179 €, 249 €, 34,90 €, « fiche à venir » ×10, image en 404), montée par aucun template | supprimée du thème en ligne et du dépôt | `gmc_section_morte.py`, sauvegarde `morte__sections__ch-collection.liquid` ; les 5 pages de collection répondent 200 avec leurs produits |
+
+Le JSON-LD du Massif cite les quatre premières images du produit (packshot, bois, poids, bulle) : inchangé. Le Massif garde 8 visuels : packshot, « Du bois, pas du carton », « 22,2 kg au sol », la bulle, le salon, le sisal, la niche, la synthèse des cotes.
+
