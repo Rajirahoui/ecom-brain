@@ -17,6 +17,7 @@ updated: 2026-09-14
 - Outillage versionné : `empreintes_theme.py`, `gmc_minimal.py`, `gmc_coherence.py`, `gmc_jouet.py`, `coherence_donnees.py`, `remises_gmc.py`, `veilleur_bascule.py`, `garde_gmc.py` (les scripts de push refusent formules et bump vers un thème GMC), `verif_ajout_gmc.py`, `audit_coherence.py`.
 - Décisions de Raji : il publie lui même ; remises coupées à la bascule par le veilleur ; livraison offerte gardée ; accueil reformulé plutôt que 184 en DRAFT ; comparatif masqué ; page Confidentialité alignée sur la policy.
 - Erreur d'outillage consignée en mémoire : une boucle zsh ne découpe pas `$run`, deux heures de faux 404 headless.
+- Passe Merchant Center (angle refus) : variantes, schéma, identifiants, titres, images principales conformes ; 7 images à texte incrusté faux ou promotionnel détachées (ids au registre § 10.4), packshot rose du jouet en image 1, 2 phrases « pack » de plus retirées, bouton de contact « Envoyer ». Canal Google & YouTube pas encore installé.
 - Prochaine étape : Raji publie ; puis harnais live, `verif_gmc.py`, `THEME_LIVE`, Klarna à couper par Raji, flux GMC à soumettre.
 
 ## [2026-09-13] : Arbre à chat : bloc formules, tâche 9, le contrôle qui autorise ou refuse la publication

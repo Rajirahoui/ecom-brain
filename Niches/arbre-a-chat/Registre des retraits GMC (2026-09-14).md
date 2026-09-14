@@ -236,3 +236,19 @@ Ces phrases étaient déjà fausses sur le live : aucune remise ne donne le joue
 - **Pour remettre** : republier `199887847807` (`publier_theme.py --publier 199887847807`), puis `remises_gmc.py --reactiver`, dans cet ordre. Les données de 10.2 ne se remettent pas : elles étaient fausses.
 - Gardé exprès : « expédié depuis la Pologne » du parcours 3 éléments (entrepôt Pologne au tableau de sourcing), « Livraison offerte » (0 € France au checkout), « Retour 14 jours » dans les CGV (délai légal), « En stock » du filtre natif de `/collections/frontpage`.
 
+### 10.4 Passe Merchant Center du 14/09 au soir, angle « ce qui fait refuser »
+
+Contrôlé et conforme : pages de variantes (`?variant=` rend le prix de la variante dans le JSON-LD, le bouton et `name=id` ; canonical nue ; `lang="fr"`), un seul `Offer` par page avec `priceCurrency` EUR, `availability`, `itemCondition`, `hasMerchantReturnPolicy` 30 jours retour gratuit et `shippingDetails` 0 € FR, aucun `aggregateRating` ni `Review`, `mm-google-shopping.custom_product` / `condition` / `google_product_category` sur les 19, catégorie Shopify posée, titres sans majuscules ni mot promotionnel, 19 images principales = packshots propres sur fond neutre, `robots.txt` ouvert, `meta robots index`, aucune icône Klarna servie, canal Google & YouTube pas encore installé (le flux se branchera plus tard).
+
+| Avant | Après | Où |
+|---|---|---|
+| image « Expédié de France, reçu en 2 à 7 jours » (texte incrusté, faux) | détachée du produit, fichier conservé | `le-massif` #12, `gid://shopify/MediaImage/72403078185343` |
+| image « Offert dès qu'un arbre est au panier » (texte incrusté, faux) | détachée | `jouet-a-macher-a-lherbe-a-chat` #4, `MediaImage/72410059833727` |
+| 5 images « Livraison offerte en France » (texte promotionnel incrusté) | détachées | arbres 184, 170, sol au plafond, compact, nid : #10 chacune, ids dans `backup-gmc-2026-09-14/images-detachees.json` |
+| image principale du jouet : cinq coloris du fabricant | packshot du rose seul, 1254 × 1254, recadré depuis la même photo ; l'ancienne passe en position 4 | `jouet-a-macher-a-lherbe-a-chat`, `jouet_packshot.py`, état d'avant `jouet-medias-avant.json` |
+| « Le duo existe en composition sur la boutique. » | supprimé | description de `griffoir-mural-sisal-forme-souris` |
+| « les packs existent sur la boutique » | supprimé | description de `hamac-mural` |
+| bouton du formulaire de contact « Submit » | « Envoyer » | thème GMC, `templates/page.contact.json` |
+
+**Pour rattacher une image** : `fileUpdate` avec `referencesToAdd: [productId]` sur le `MediaImage` noté, puis `productReorderMedia` pour la position. **Réserve connue** : une trentaine d'images secondaires portent des cotes ou une phrase incrustée (« 22,2 kg au sol », « Les cotes », « Où le poser »). Ce n'est pas du texte promotionnel, Google le tolère en général, mais une application de flux tierce (Simprosys) permettrait de n'envoyer que les positions 1 à 3 si des images étaient refusées.
+
