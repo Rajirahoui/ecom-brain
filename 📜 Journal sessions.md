@@ -18,6 +18,7 @@ updated: 2026-09-14
 - Décisions de Raji : il publie lui même ; remises coupées à la bascule par le veilleur ; livraison offerte gardée ; accueil reformulé plutôt que 184 en DRAFT ; comparatif masqué ; page Confidentialité alignée sur la policy.
 - Erreur d'outillage consignée en mémoire : une boucle zsh ne découpe pas `$run`, deux heures de faux 404 headless.
 - Passe Merchant Center (angle refus) : variantes, schéma, identifiants, titres, images principales conformes ; 7 images à texte incrusté faux ou promotionnel détachées (ids au registre § 10.4), packshot rose du jouet en image 1, 2 phrases « pack » de plus retirées, bouton de contact « Envoyer ». Canal Google & YouTube pas encore installé.
+- Rapport GMC transmis par Raji : 7 résidus corrigés (aggloméré et vis dans le bois sur l'accueil, délai réel sur la fiche, atelier du Massif, structure bois de la collection, méta Livraison, source du pin massif) et une régression de la session réparée (page Confidentialité servait le gabarit Liquid de la policy). Harnais étendu à 11 pages et à une liste de chaînes interdites : 100/100. Trou de couverture consigné en mémoire.
 - Prochaine étape : Raji publie ; puis harnais live, `verif_gmc.py`, `THEME_LIVE`, Klarna à couper par Raji, flux GMC à soumettre.
 
 ## [2026-09-13] : Arbre à chat : bloc formules, tâche 9, le contrôle qui autorise ou refuse la publication

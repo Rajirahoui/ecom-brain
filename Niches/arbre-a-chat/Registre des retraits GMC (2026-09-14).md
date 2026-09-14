@@ -252,3 +252,22 @@ Contrôlé et conforme : pages de variantes (`?variant=` rend le prix de la vari
 
 **Pour rattacher une image** : `fileUpdate` avec `referencesToAdd: [productId]` sur le `MediaImage` noté, puis `productReorderMedia` pour la position. **Réserve connue** : une trentaine d'images secondaires portent des cotes ou une phrase incrustée (« 22,2 kg au sol », « Les cotes », « Où le poser »). Ce n'est pas du texte promotionnel, Google le tolère en général, mais une application de flux tierce (Simprosys) permettrait de n'envoyer que les positions 1 à 3 si des images étaient refusées.
 
+### 10.5 Résidus du rapport GMC transmis par Raji, 14/09 tard
+
+Un rapport externe listait des contradictions que les audits du soir n'avaient pas toutes attrapées (motifs trop étroits : « en pack » sans « les packs », « constaté » sans « délai réel est écrit »). Vérifié ligne à ligne sur l'aperçu GMC, puis corrigé.
+
+| Avant | Après | Où |
+|---|---|---|
+| « La vis tient dans le bois, pas dans l'aggloméré » | « La matière et la fixation, dites en clair » | thème GMC, `ch-accueil.liquid` (2) |
+| « Le poteau vissé dans l'aggloméré prend du jeu… la vis tient dans le bois, les pièces d'usure… » | « Un poteau qui prend du jeu… la matière et la fixation sont dites en clair sur chaque fiche, les pièces d'usure… » | thème GMC, `ch-accueil.liquid` (2) |
+| « le délai réel est écrit sur la fiche avant que vous payiez » | « le délai, préparation puis acheminement, est publié sur la page Livraison avant que vous payiez » | thème GMC, `ch-histoire.liquid` (2) |
+| « Ce qui entre à l'atelier » (Notre histoire dit « je n'ai pas d'atelier ») | « Ce qui entre au catalogue » | thème GMC, `ch-fiche.liquid`, bloc newsletter du Massif (2) |
+| « structure bois, bouclette et sisal naturel » | « structure bois ou panneau, dite en clair sur chaque fiche, bouclette et sisal naturel » | description de la collection `arbres-a-chat` |
+| méta-description « …ce que nous refusons d'annoncer comme délai tant que nous ne l'avons pas mesuré » | « …préparation puis acheminement, en jours ouvrés, livraison offerte en France métropolitaine, suivi par e-mail » | page `livraison`, `global.description_tag` |
+| « pin massif » sans source | « en pin massif annoncé par le fabricant » dans « Ce que vous recevez » ; bénéfice « Maisonnette en pin, matière annoncée par le fabricant » | `parcours-mural-5-elements`, description et `fiche.benefices` |
+| page Confidentialité = gabarit Liquid de la policy (`{{ phone }}`, `{% if %}` servis bruts, régression du soir) | HTML rendu de `/policies/privacy-policy`, extrait par équilibrage de balises, espace rétabli avant l'e-mail | page `confidentialite` |
+
+Gardé, avec sa raison : « DU BOIS, PAS DU CARTON » sur l'accueil (kicker, vise le griffoir en carton ; choix de Raji du 14/09 au soir) ; sur la fiche du Massif « le poteau vissé dans l'aggloméré prend du jeu… ici la vis tient dans le bois » (vrai pour le Massif, structure bois) ; « 14 jours » des CGV (délai légal) ; la phrase de `ch-legal.liquid` « la même valeur figure sur la fiche produit, dans le panier » n'est servie sur aucune page (bloc mort avec le marqueur `[DELAI_TOTAL]`).
+
+Le harnais `verif_gmc_theme.py` porte désormais une liste `INTERDITS_SITE` (constaté, carton, aggloméré, délai réel, refusons, atelier, pack, boutique, lot des deux, En stock, Expédition depuis la France, bois véritable, remises automatiques, fiche de chaque produit, 72 heures, GUIDE OFFERT, comparatif, Submit, Liquid brut, e-mail collé) contrôlée sur les 19 fiches et 11 pages : 100 contrôles verts sur l'aperçu GMC le 14/09 à 23 h 30. État d'avant : `backup-gmc-2026-09-14/coherence3__*` et `coherence-donnees-3-avant.json`.
+
