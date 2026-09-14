@@ -19,6 +19,8 @@ from pathlib import Path
 
 THEME_LIVE = "199887847807"
 RACINE = Path(__file__).parent
+sys.path.insert(0, str(RACINE))
+from garde_gmc import fichiers_interdits  # noqa: E402  refuse formules et bump vers un theme GMC minimal
 LIMITE_FICHIERS = 20  # plafond de la requete LIRE (parametre first)
 
 
@@ -69,6 +71,8 @@ POUSSER = '''mutation($id:ID!,$files:[OnlineStoreThemeFilesUpsertFileInput!]!){
 
 def main(argv):
     creer, argv = extraire_creer(argv)
+    forcer = "--forcer" in argv
+    argv = [a for a in argv if a != "--forcer"]
     theme, chemins = extraire_theme(argv)
     if not chemins:
         print("Usage : python3 pousser_sections.py [--theme <id>] [--creer] <chemin> [<chemin>...]")
@@ -107,6 +111,13 @@ def main(argv):
     if bloque:
         print("ARRET : le theme cible a change depuis la derniere lecture :", bloque)
         print("Relire le theme cible, refaire le patch dessus, puis repousser.")
+        return 1
+
+    nom = gql("query($id:ID!){ theme(id:$id){ name } }", {"id": theme})["data"]["theme"]["name"]
+    interdits = fichiers_interdits(nom, [(ch, (RACINE / ch).read_text(encoding="utf-8")) for ch in chemins])
+    if interdits and not forcer:
+        print(f"ARRET : le theme {nom!r} est un theme GMC minimal, ces fichiers y remettraient "
+              f"formules ou bump : {interdits}. Relire garde_gmc.py, ou --forcer en connaissance de cause.")
         return 1
 
     files = [{"filename": ch, "body": {"type": "TEXT",

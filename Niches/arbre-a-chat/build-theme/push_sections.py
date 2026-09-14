@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402  helper existant du build
+from garde_gmc import fichiers_interdits  # noqa: E402  refuse formules et bump vers un theme GMC minimal
 
 RACINE = Path(__file__).parent
 MUTATION = """
@@ -33,7 +34,7 @@ def theme_principal():
     r = gql("{ themes(first:1, roles:[MAIN]) { nodes { id name } } }")
     n = r["data"]["themes"]["nodes"][0]
     print(f"theme : {n['name']}  {n['id']}")
-    return n["id"]
+    return n["id"], n["name"]
 
 
 def nom_distant(p: Path):
@@ -46,7 +47,7 @@ def nom_distant(p: Path):
 
 
 def theme_cible():
-    """Le thema vise par --theme=<gid ou id>, sinon le theme MAIN."""
+    """Le theme vise par --theme=<gid ou id>, sinon le theme MAIN. Rend (id, nom)."""
     for a in sys.argv[1:]:
         if a.startswith("--theme="):
             v = a.split("=", 1)[1]
@@ -55,7 +56,7 @@ def theme_cible():
             n = r["data"]["theme"]
             assert n["role"] != "MAIN", "refus : --theme vise le theme en ligne"
             print(f"theme : {n['name']}  {n['id']}  ({n['role']})")
-            return n["id"]
+            return n["id"], n["name"]
     return theme_principal()
 
 
@@ -91,7 +92,13 @@ def main():
         print("\nmode simulation, rien pousse")
         return 0
 
-    tid, echecs, pousses = theme_cible(), [], 0
+    tid, nom = theme_cible()
+    interdits = fichiers_interdits(nom, [(p["filename"], p["body"]["value"]) for p in payload])
+    if interdits and "--forcer" not in sys.argv:
+        print(f"ARRET : le theme {nom!r} est un theme GMC minimal, ces fichiers y remettraient "
+              f"formules ou bump : {interdits}. Relire garde_gmc.py, ou --forcer en connaissance de cause.")
+        return 1
+    echecs, pousses = [], 0
     for i in range(0, len(payload), 10):        # l'API plafonne le lot
         lot = payload[i:i + 10]
         r = gql(MUTATION, {"id": tid, "files": lot})
