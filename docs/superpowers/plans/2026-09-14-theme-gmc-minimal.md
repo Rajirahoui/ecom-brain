@@ -1390,7 +1390,7 @@ Message aux sessions `ecom-brain-04` et `ecom-brain-81` : « Le thème GMC minim
 
 `📜 Journal sessions.md` : entrée `2026-09-14 (soir)` en 5 puces d'une ligne : thème créé, 12 substitutions, harnais, veilleur et remises, ce qui reste.
 
-Contrôle : `grep -c '—' <chacun des 4 fichiers>` inchangé par rapport à avant l'édition (aucun tiret cadratin ajouté).
+Contrôle : `grep -c $'\u2014' <chacun des 4 fichiers>` inchangé par rapport à avant l'édition (aucun tiret cadratin ajouté).
 
 - [ ] **Step 6 : commits**
 
