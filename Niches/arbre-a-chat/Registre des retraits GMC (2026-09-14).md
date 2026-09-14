@@ -123,3 +123,54 @@ Elles ne sont pas du texte, aucun script ne les rejoue.
 {%- assign incompletes = 'livraison' | split: ',' -%}
 {%- assign pol_incompletes = 'shipping-policy' | split: ',' -%}
 ```
+
+---
+
+## 8. Les trois promesses intenables, 60 occurrences
+
+Remontées par la sweep du 14/09, **vérifiées une par une contre l'Admin API avant écriture** : les agents de vérification de la sweep avaient tous échoué sur la limite de session, donc leurs trouvailles étaient brutes.
+
+### 8.1 Le jouet annoncé offert, 30 occurrences
+
+**Ce qui est constaté.** Aucune des quatre remises automatiques actives ne contient `jouet-a-macher-a-lherbe-a-chat`. `CH-REMISE-ARBRES` donne un griffoir vertical, `CH-REMISE-GRIFFOIRS` un griffoir mural, `CH-REMISE-MURAUX` un hamac, `CH-REMISE-PIECES` de l'herbe séchée. Le client voyait `OFFERT`, payait, et ne recevait rien.
+
+| Avant | Après | Où |
+|---|---|---|
+| `"jouet"` dans la liste | liste sans `"jouet"` | métachamp `fiche.offerts` de **20 produits** (12 ACTIVE, 8 DRAFT) |
+| `"offerts":[...,"jouet"]` | tableau sans `"jouet"` | métachamp `fiche.paliers` de **13 paliers** sur 12 produits ACTIVE |
+| `"kicker":"Offert","titre":"Il part dans le carton de toute formule complète, sans rien demander"` | `"kicker":"Le prix","titre":"Quatre euros quatre-vingt-dix, à ajouter à la commande si vous le voulez"` | fiche du jouet, `fiche.bandes` |
+| `["Il est offert, vraiment ?","Oui, avec toute formule complète du catalogue. Il apparaît dans la liste du carton sur chaque fiche concernée. Commandé seul, il est facturé 4,90 €."]` | `["Il se commande seul ?","Oui. Il coûte 4,90 € et s'ajoute à n'importe quelle commande, seul ou avec un arbre."]` | fiche du jouet, FAQ |
+| `"alt":"Le jouet souris pose dans le carton d'un arbre, avant fermeture"` | `"alt":"Le jouet souris, posé à côté du carton d'un arbre"` | fiche du jouet |
+
+> **Pour le remettre**, il ne suffit pas de remettre le mot. Il faut **créer une remise automatique** qui donne réellement `jouet-a-macher-a-lherbe-a-chat` à 100 %, puis vérifier sur un panier réel. Le contrôle 14 du harnais refuse l'un sans l'autre.
+> L'image `ch-j1-offert.webp` montre encore le jouet dans un carton avant fermeture. Elle n'a pas été remplacée : à refaire si la promesse ne revient pas.
+
+### 8.2 Le guide et le jouet annoncés dans le carton, 15 occurrences
+
+**Ce qui est constaté.** La page Livraison dit : « votre arbre est commandé auprès de notre fabricant partenaire au moment de votre achat, puis expédié directement ». Le vendeur ne touche jamais le colis, il ne peut donc rien y glisser.
+
+| Avant | Après | Où |
+|---|---|---|
+| `Toutes les pièces à plat, la visserie et la notice, le guide et le jouet à mâcher.` | `Toutes les pièces à plat, la visserie et la notice.` | `fiche.bandes`, FAQ carton de **12 produits** |
+| `Tous les modules, les tenons et la notice, le guide et le jouet à mâcher.` | `Tous les modules, les tenons et la notice.` | `bundle-salon-nid-ferme` |
+| `Lisible en ligne, envoyé avec chaque arbre` | `Lisible en ligne, dès la commande` | `sections/ch-header.liquid` |
+| `GUIDE OFFERT, LIVRÉ AVEC CHAQUE ARBRE` | `GUIDE OFFERT, À LIRE EN LIGNE` | `sections/ch-guide7.liquid` |
+
+> Le **guide n'est pas retiré** : il existe et il est lisible en ligne. Seul le mot « livré » était faux. « Chaque arbre = le guide des 7 premiers jours offert » reste, c'est vrai.
+
+### 8.3 La charge et le diamètre annoncés sur chaque fiche, 11 occurrences
+
+**Ce qui est constaté.** Zéro arbre sur sept ne publie de charge. Le diamètre n'existe que sur les 4 poteaux de rechange et 1 griffoir. Et **deux fiches disent le contraire mot pour mot** : « La charge supportée n'est pas publiée par le fabricant et nous ne l'annoncerons pas » (hamac mural), « Le fabricant ne publie ni l'empreinte au sol, ni la charge admissible du hamac » (sol au plafond). La promesse se contredisait elle-même sur le même site.
+
+| Avant | Après | Où |
+|---|---|---|
+| `Hauteur, charge et diamètre des poteaux en clair` | `Les cotes constatées, en clair` | `ch-accueil.liquid` ×2 |
+| `Chaque fiche publie la hauteur, la charge et le diamètre des poteaux.` | `Chaque fiche publie les cotes constatées, et dit lesquelles manquent.` | `ch-collection.liquid` ×2 |
+| `Chaque fiche CHATELIERS publie la hauteur, la charge et le diamètre des poteaux.` | `Chaque fiche CHATELIERS publie les cotes constatées, et dit lesquelles manquent.` | `ch-guide.liquid` ×2 |
+| `Hauteur totale, empreinte au sol, diamètre des poteaux et charge par plateau, en clair sur chaque fiche.` | `Les cotes constatées, en clair sur chaque fiche.` | `ch-histoire.liquid` ×2 |
+| `Cotes publiées : hauteur, empreinte, diamètre` | `Les cotes constatées, publiées` | `ch-header.liquid`, `ch-mega-panneau.liquid` |
+
+> **Pour remettre la promesse d'origine**, il faut d'abord **relever la charge par plateau et le diamètre des poteaux auprès du fournisseur**, puis les publier sur les sept arbres. Le relevé est ouvert depuis le 02/09 et n'a jamais été fait.
+> Non touché, parce que vrai : `Des guides qui répondent en chiffres : charge par plateau, diamètre des poteaux, hauteur utile` dans `ch-conseils-cartes.liquid`. Ça parle des **guides du blog**, qui traitent bien ces deux chiffres, pas des fiches.
+
+**Script** : `build-theme/gmc_promesses.py`, sauvegardes dans `backup-promesses-2026-09-14/`. **Contrôles qui les gardent** : 13 (promesses intenables) et 14 (rien d'annoncé offert sans être donné) de `verif_gmc.py`.

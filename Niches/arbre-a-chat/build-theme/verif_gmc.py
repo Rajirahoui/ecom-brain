@@ -43,6 +43,23 @@ INTERDITS_GLOBAUX = [
 ]
 INTERDITS_FICHES = ["PAWZ", "AliExpress", "AMT0279", "B0CQXKC4FD"]
 
+# Trois promesses que l'execution du store ne peut pas tenir, retirees le 14/09.
+# Elles reviennent des qu'un generateur de fiche rejoue une vieille donnee, donc
+# elles se surveillent comme les autres.
+PROMESSES_INTENABLES = [
+    # le colis part du fournisseur : le vendeur ne peut rien y glisser
+    "le guide et le jouet à mâcher",
+    "envoyé avec chaque arbre",
+    "LIVRÉ AVEC CHAQUE ARBRE",
+    # aucune remise automatique ne donne le jouet
+    "Il est offert, vraiment ?",
+    "Il part dans le carton de toute formule complète",
+    # zero arbre sur sept ne publie de charge, et deux fiches disent le contraire
+    "charge et diamètre des poteaux",
+    "la charge et le diamètre des poteaux",
+    "diamètre des poteaux et charge par plateau",
+]
+
 resultats = []
 
 
@@ -313,6 +330,53 @@ sans = [p["handle"] for p in produits
         if not attendus <= {m["key"] for m in p["metafields"]["nodes"]
                             if m["namespace"] == "mm-google-shopping"}]
 dit(not sans, "12. Metachamps GMC sur tous les produits", str(sans))
+
+# 13 : les promesses intenables, dans le contenu et dans le theme
+tenues = []
+for ou, texte in corpus():
+    for mot in PROMESSES_INTENABLES:
+        if mot in texte:
+            tenues.append((ou, mot))
+for f, contenu in fichiers_theme().items():
+    for mot in PROMESSES_INTENABLES:
+        if mot in contenu:
+            tenues.append((f"theme/{f}", mot))
+dit(not tenues, "13. Aucune promesse que l'execution ne tient pas", str(tenues[:6]))
+
+# 14 : tout ce qui s'affiche OFFERT doit etre livre par une remise ou par le carton.
+# Le jouet est un SKU vendu 4,90 EUR : s'il reapparait dans une liste d'offerts
+# sans remise qui le donne, le client paie et ne recoit rien.
+JOUET = "jouet-a-macher-a-lherbe-a-chat"
+donnes = set()
+for n in gql("""{ automaticDiscountNodes(first:20){ nodes{ automaticDiscount{
+                   ... on DiscountAutomaticBxgy { status customerGets{ items{
+                     ... on DiscountProducts { products(first:25){ nodes{ handle } } } } } } } } } }"""
+             )["data"]["automaticDiscountNodes"]["nodes"]:
+    d = n["automaticDiscount"]
+    if d.get("status") != "ACTIVE":
+        continue
+    for p in ((d.get("customerGets") or {}).get("items") or {}).get("products", {}).get("nodes", []):
+        donnes.add(p["handle"])
+
+annonces = []
+for p in gql("""{ products(first:60){ nodes{ handle
+                   metafields(first:40){ nodes{ namespace key value } } } } }"""
+             )["data"]["products"]["nodes"]:
+    for m in p["metafields"]["nodes"]:
+        if m["key"] not in ("offerts", "paliers"):
+            continue
+        try:
+            data = json.loads(m["value"])
+        except Exception:
+            continue
+        # On ne regarde QUE les listes d'offerts. Sur la fiche du jouet lui-meme,
+        # son handle apparait legitimement comme composant d'un palier : le
+        # confondre avec une promesse de cadeau rendrait un faux echec a vie.
+        listes = [data] if m["key"] == "offerts" else [x.get("offerts") or [] for x in data]
+        for liste in listes:
+            if "jouet" in liste and JOUET not in donnes:
+                annonces.append((p["handle"], m["key"]))
+dit(not annonces, "14. Rien n'est annonce offert sans etre donne", str(sorted(set(annonces))[:6]))
 
 print(f"\n{sum(resultats)}/{len(resultats)} controles au vert")
 sys.exit(0 if all(resultats) else 1)
