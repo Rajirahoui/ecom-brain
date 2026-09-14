@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Les 12 controles de conformite GMC, tels que Google les voit sur le live.
+
+Ce harnais est ecrit AVANT les corrections : au premier lancement il doit echouer
+sur 10 des 12 : seuls les deux controles de non regression (prix, metachamps) partent
+au vert. Chaque tache du plan en fait passer un groupe au vert.
+
+Usage : python3 verif_gmc.py
+Sortie : une ligne par controle, code 1 si un seul echoue.
+"""
+import json
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from shopify import gql  # noqa: E402
+
+BASE = "https://chateliers.com"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"}
+
+# La chaine de delai, une seule fois dans le code, comme sur le site.
+DELAI_PREPARATION = "1 à 3 jours ouvrés"
+DELAI_ACHEMINEMENT = "3 à 17 jours ouvrés"
+DELAI_TOTAL = "4 à 20 jours ouvrés"
+
+PAGES_DELAI = ["/pages/livraison", "/policies/shipping-policy"]
+INTERDITS_GLOBAUX = [
+    "xpédié de France", "xpédiée de France", "xpédiés de France",
+    "xpédié depuis la France", "xpédiée depuis la France",
+    "Rétractation 14 jours", "bois massif",
+]
+INTERDITS_FICHES = ["PAWZ", "AliExpress", "AMT0279", "B0CQXKC4FD"]
+
+resultats = []
+
+
+def dit(ok, libelle, detail=""):
+    resultats.append(ok)
+    print(f"  {'OK   ' if ok else 'ECHEC'} {libelle}{(' : ' + detail) if detail else ''}")
+
+
+_cache = {}
+
+
+def lire(chemin):
+    """Une seule requete par URL sur toute la passe.
+
+    Le harnais touche 24 URL et deux controles en relisent 20 : sans ce cache on
+    recharge la meme page deux fois et le storefront finit par throttler. Un 429
+    ne se voit pas au code HTTP, il se sert comme une page de 9 Ko : on le detecte
+    a la taille, et on preferera echouer bruyamment qu'affirmer un faux vert.
+    """
+    if chemin in _cache:
+        return _cache[chemin]
+    req = urllib.request.Request(BASE + chemin, headers=UA)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        corps = r.read().decode("utf-8", "replace")
+    if len(corps) < 40000:
+        raise RuntimeError(f"{chemin} rend {len(corps)} octets, storefront probablement throttle")
+    _cache[chemin] = corps
+    return corps
+
+
+def handles_actifs():
+    q = """{ products(first:50){ nodes{ handle status onlineStoreUrl title descriptionHtml
+            variants(first:20){ nodes{ price } }
+            metafields(first:25){ nodes{ namespace key } } } } }"""
+    return gql(q)["data"]["products"]["nodes"]
+
+
+def tarifs(pays, cp):
+    """Tarifs reels du checkout, panier rempli avec la premiere variante ACTIVE.
+
+    Un panier vide ne renvoie aucun tarif : sans article, les trois pays se
+    ressembleraient et le controle passerait au vert sans rien prouver.
+    """
+    q = """{ products(first:1, query:"status:active"){ nodes{ variants(first:1){ nodes{ id } } } } }"""
+    vid = gql(q)["data"]["products"]["nodes"][0]["variants"]["nodes"][0]["id"].split("/")[-1]
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor())
+    corps = json.dumps({"items": [{"id": int(vid), "quantity": 1}]}).encode()
+    req = urllib.request.Request(BASE + "/cart/add.js", data=corps,
+                                 headers={**UA, "Content-Type": "application/json"})
+    op.open(req, timeout=60)
+    qs = urllib.parse.urlencode({"shipping_address[country]": pays, "shipping_address[zip]": cp})
+    with op.open(urllib.request.Request(BASE + "/cart/shipping_rates.json?" + qs, headers=UA), timeout=60) as r:
+        return json.load(r)["shipping_rates"]
+
+
+print("Controles GMC sur le live")
+
+# 1 et 2 : les pays vendus sont ceux annonces
+try:
+    dit(tarifs("BE", "1000") == [], "1. Belgique ne recoit aucun tarif")
+except urllib.error.HTTPError:
+    dit(True, "1. Belgique ne recoit aucun tarif", "checkout refuse le pays")
+try:
+    dit(tarifs("CH", "1200") == [], "2. Suisse ne recoit aucun tarif")
+except urllib.error.HTTPError:
+    dit(True, "2. Suisse ne recoit aucun tarif", "checkout refuse le pays")
+
+# 3 : une seule methode France, offerte, sans date promise
+fr = tarifs("FR", "59120")
+noms = sorted(r["name"] for r in fr)
+dit(noms == ["Livraison offerte"] and fr[0]["price"] == "0.00",
+    "3. France : une seule methode, offerte", str(noms))
+dit(all(not r["delivery_days"] for r in fr),
+    "4. Aucune date de livraison promise au checkout",
+    str([(r["name"], r["delivery_days"]) for r in fr]))
+
+# 5 : le delai decompose, au mot pres, sur les deux URL
+corps_delai = {c: lire(c) for c in PAGES_DELAI}
+manque = [c for c in PAGES_DELAI
+          if not all(v in corps_delai[c] for v in (DELAI_PREPARATION, DELAI_ACHEMINEMENT, DELAI_TOTAL))]
+dit(not manque, "5. Delai decompose present sur page et policy", str(manque))
+
+# 6 : plus de noindex sur les deux pages que GMC crawle
+rx = re.compile(r'name="robots"[^>]*noindex')
+encore = [c for c in PAGES_DELAI if rx.search(corps_delai[c])]
+dit(not encore, "6. Ni la page Livraison ni la policy ne sont en noindex", str(encore))
+
+# 7 : plus aucune trace d'Express
+avec_express = [c for c in PAGES_DELAI if "Express" in corps_delai[c]]
+dit(not avec_express, "7. Plus de mention Express", str(avec_express))
+
+# 8 et 9 : les chaines interdites, sur les pages et sur les fiches
+produits = handles_actifs()
+actifs = [p for p in produits if p["status"] == "ACTIVE" and p["onlineStoreUrl"]]
+pages = ["/", "/pages/livraison", "/pages/questions-frequentes", "/pages/retours"]
+fautes = []
+for chemin in pages + [f"/products/{p['handle']}" for p in actifs]:
+    c = lire(chemin)
+    for mot in INTERDITS_GLOBAUX:
+        if mot in c:
+            fautes.append((chemin, mot))
+dit(not fautes, "8. Aucune chaine interdite sur le live", str(fautes[:6]))
+
+# Le controle porte sur le HTML SERVI, pas sur la description admin : les trois
+# references fournisseur vivent dans des metachamps (specs.matieres, fiche.bandes),
+# donc un controle qui ne lirait que descriptionHtml rendrait un faux vert.
+refs = []
+for p in actifs:
+    c = lire(f"/products/{p['handle']}")
+    for mot in INTERDITS_FICHES:
+        if mot.lower() in c.lower():
+            refs.append((p["handle"], mot))
+    for mot in INTERDITS_FICHES:
+        if mot.lower() in p["descriptionHtml"].lower() or mot.lower() in p["title"].lower():
+            refs.append((p["handle"], mot + " (admin)"))
+dit(not refs, "9. Aucune reference fournisseur dans les fiches", str(sorted(set(refs))))
+
+# 10 : le titre du Massif
+massif = [p for p in produits if p["handle"] == "le-massif"][0]
+dit(massif["title"] == "Le Massif · arbre à chat en bois", "10. Titre du Massif", massif["title"])
+
+# 11 : non regression, prix JSON-LD egal au prix admin
+ecarts = []
+for p in actifs:
+    c = lire(f"/products/{p['handle']}")
+    bloc = re.findall(r'type="application/ld\+json"[^>]*>(.*?)</script>', c, re.S)
+    prix_page = None
+    for b in bloc:
+        try:
+            d = json.loads(b)
+        except Exception:
+            continue
+        for d2 in (d if isinstance(d, list) else [d]):
+            if d2.get("@type") == "Product":
+                o = d2.get("offers")
+                o = o[0] if isinstance(o, list) else o
+                prix_page = float(o.get("price") or o.get("lowPrice"))
+    prix_admin = min(float(v["price"]) for v in p["variants"]["nodes"])
+    if prix_page is None or abs(prix_page - prix_admin) > 0.005:
+        ecarts.append((p["handle"], prix_admin, prix_page))
+dit(not ecarts, "11. Prix JSON-LD egal au prix admin", str(ecarts))
+
+# 12 : non regression, les trois metachamps GMC sur tous les produits
+attendus = {"custom_product", "condition", "google_product_category"}
+sans = [p["handle"] for p in produits
+        if not attendus <= {m["key"] for m in p["metafields"]["nodes"]
+                            if m["namespace"] == "mm-google-shopping"}]
+dit(not sans, "12. Metachamps GMC sur tous les produits", str(sans))
+
+print(f"\n{sum(resultats)}/{len(resultats)} controles au vert")
+sys.exit(0 if all(resultats) else 1)
