@@ -1,0 +1,95 @@
+{
+ "id": "gid://shopify/Product/15867837088127",
+ "handle": "jouet-a-macher-a-lherbe-a-chat",
+ "descriptionHtml": "<p>Un petit <strong>jouet à mâcher</strong> garni d'<strong>herbe à chat</strong>. Il fait du bruit quand le chat le mord, ce qui l'occupe seul.</p>\n<h3>Ce que c'est</h3>\n<ul>\n<li>Jouet en peluche garni d'herbe à chat</li>\n<li>Émet un son quand le chat le mord</li>\n<li>Petit format, environ la taille d'une souris en peluche</li>\n</ul>\n<h3>Offert avec toute formule complète</h3>\n<p>Ce jouet vous est offert dès que vous choisissez une formule complète. Son prix seul est son vrai prix : commandé seul, il vous est facturé.</p>\n<h2>Un jouet garni d'herbe à chat, qui s'écoute</h2>\n<p>Peluche au format d'une souris, garnie d'<strong>herbe à chat</strong> : le jouet émet un son quand le chat le mord, ce qui l'occupe seul, sans vous.</p>\n<h3>Offert avec une formule, facturé seul</h3>\n<p>Dès que vous choisissez une formule complète, ce jouet est offert. Commandé seul, il est facturé : son prix seul est son vrai prix.</p>",
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "sourcing",
+    "key": "aliexpress_ref",
+    "type": "single_line_text_field",
+    "value": "1005007539889448"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "single_line_text_field",
+    "value": "Un petit jouet à mâcher garni d'herbe à chat, qui émet un son quand le chat le mord, et qui l'occupe seul. Offert dès que vous choisissez une formule complète."
+   },
+   {
+    "namespace": "fiche",
+    "key": "benefices",
+    "type": "multi_line_text_field",
+    "value": "Il émet un son quand le chat mord\nGarni d'herbe à chat\nOffert avec toute formule complète"
+   },
+   {
+    "namespace": "fiche",
+    "key": "bandes",
+    "type": "json",
+    "value": "[{\"type\":\"colonnes\",\"kicker\":\"Ce qu'il fait\",\"titre\":\"Un jouet qui répond. C'est la seule chose qui retient un chat seul.\",\"chapo\":\"Une balle ne fait rien quand personne ne la lance. Celui-ci émet un son sous la morsure, ce qui suffit à relancer la séquence sans que vous soyez dans la pièce.\",\"colonnes\":[[\"Il sonne\",\"Sous la dent. Le bruit relance le jeu tout seul.\"],[\"Il sent\",\"Garni d'herbe à chat, pour ceux qui y sont sensibles.\"],[\"Sa taille\",\"Celle d'une souris. De quoi le tenir entre les pattes.\"],[\"Sur l'arbre\",\"Posé sur un plateau, il donne une raison d'y monter.\"]],\"image\":1,\"src\":\"https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-j1-ce-quil-fait.webp?v=1788390096\",\"alt\":\"Chat qui mache le jouet souris, seul sur un tapis\"},{\"type\":\"texte_image\",\"kicker\":\"Le format\",\"titre\":\"La taille d'une souris, cinq coloris\",\"chapo\":\"Il tient dans une paume, ce qui veut dire qu'un chat peut le bloquer entre ses pattes avant et le mordre à deux mâchoires. C'est le format qui déclenche la séquence de jeu, pas la couleur.\",\"specs\":[[\"Format\",\"celui d'une souris\"],[\"Coloris\",\"cinq\"],[\"Garniture\",\"herbe à chat\"],[\"Son\",\"à la morsure\"],[\"Offert\",\"avec toute formule complète\"]],\"image\":2,\"src\":\"https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-j1-format.webp?v=1788390099\",\"alt\":\"Le jouet souris dans une main ouverte, pour donner l'echelle\"},{\"type\":\"image_texte\",\"kicker\":\"Le prix\",\"titre\":\"Quatre euros quatre-vingt-dix, à ajouter à la commande si vous le voulez\",\"paras\":[\"Nous ne le vendons pas comme un accessoire à rajouter : il est offert avec chaque formule complète du catalogue, parce qu'un objet à lui posé sur un plateau neuf est ce qui l'y fait monter la première fois.\",\"Commandé seul, il est facturé à son prix. C'est le seul cas où vous le payez.\"],\"image\":3,\"src\":\"https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-j1-offert.webp?v=1788390104\",\"alt\":\"Le jouet souris, posé à côté du carton d'un arbre\"},{\"type\":\"faq\",\"kicker\":\"Questions fréquentes\",\"titre\":\"Trois questions sur ce jouet\",\"questions\":[[\"Je choisis la couleur ?\",\"Non. Cinq coloris existent et celui qui part est celui qui est en stock. Un chat ne distingue pas le rouge du vert comme nous : la couleur est un choix humain, pas un critère de jeu.\"],[\"Mon chat ne réagit pas à l'herbe à chat.\",\"Le son fonctionne indépendamment : c'est la morsure qui le déclenche, pas l'odeur. Une partie des chats ne répond pas à l'herbe, et ce jouet a deux mécanismes justement pour cette raison.\"],[\"Il se commande seul ?\",\"Oui. Il coûte 4,90 € et s'ajoute à n'importe quelle commande, seul ou avec un arbre.\"]]},{\"type\":\"signature\",\"titre\":\"Le détail qui fait adopter le reste.\",\"texte\":\"Un arbre ou un griffoir s'adopte dans les premiers jours. Ces petits compléments servent à ça : guider le chat vers l'objet, et l'y ramener quand une pièce est remplacée.\"}]"
+   },
+   {
+    "namespace": "fiche",
+    "key": "offerts",
+    "type": "list.single_line_text_field",
+    "value": "[\"guide\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "5001"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "single_line_text_field",
+    "value": "new"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "custom_product",
+    "type": "boolean",
+    "value": "true"
+   },
+   {
+    "namespace": "fiche",
+    "key": "paliers",
+    "type": "json",
+    "value": "[{\"cle\":\"seul\",\"nom\":\"Le produit seul\",\"sous_titre\":\"\",\"composants\":[{\"handle\":\"jouet-a-macher-a-lherbe-a-chat\",\"variante\":null,\"prix\":4.9}],\"barre\":null,\"prix\":4.9,\"economie\":0.0,\"offerts\":[\"guide\"]}]"
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/72410059735423",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/01-packshot_278a9342-f018-4b5d-93ca-18d369f49803.png?v=1788118099",
+     "altText": "Jouet à mâcher à l'herbe à chat, les cinq coloris alignés sur fond neutre"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/72410059768191",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/02-chat.png?v=1788118099",
+     "altText": "Chat couché qui mord le jouet à mâcher garni d'herbe à chat"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/72410059800959",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/03-taille.png?v=1788118101",
+     "altText": "Le jouet à mâcher posé dans une paume, taille d'une souris en peluche"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/72410059833727",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/04-offert.png?v=1788118099",
+     "altText": "Le jouet à mâcher posé sur le plateau d'un arbre à chat"
+    }
+   }
+  ]
+ }
+}
