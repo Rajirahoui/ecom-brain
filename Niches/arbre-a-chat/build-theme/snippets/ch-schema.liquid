@@ -24,8 +24,8 @@
   figure au sitemap : c'est un doublon d'index. `noindex, follow` la sort de
   l'index sans couper la transmission de ses liens.
 {%- endcomment -%}
-{%- assign incompletes = 'livraison' | split: ',' -%}
-{%- assign pol_incompletes = 'shipping-policy' | split: ',' -%}
+{%- assign incompletes = '' | split: ',' -%}
+{%- assign pol_incompletes = '' | split: ',' -%}
 {%- assign fin_chemin = request.path | split: '/' | last -%}
 {%- if request.page_type == 'collection' and collection.handle == 'frontpage' -%}
 <meta name="robots" content="noindex, follow">
