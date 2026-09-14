@@ -1,0 +1,75 @@
+/* CHATELIERS : tokens et habillage global (généré, la maquette fait foi) */
+:root {
+  --ch-papier: #FDFBF7; --ch-trame: #EDE4D3; --ch-fond: #F5EFE6;
+  --ch-sombre: #2B1F14; --ch-terra: #B4532A; --ch-texte2: #5C4B3A; --ch-bord: #E2D7C3;
+}
+/* Passe perf du 2026-09-11 : les polices ne viennent plus de Google, elles sont
+   auto-hebergees et declarees dans layout/theme.liquid. Horizon pointait ses
+   quatre variables sur Inter, que plus aucun @font-face ne charge : on les remet
+   sur la sans de la maquette, pour que base.css et les elements natifs (panier,
+   page de suivi Track123) heritent de la marque au lieu d'une police absente.
+   Les titres h1 a h3 restent en serif par la regle ci-dessous, comme avant. */
+:root {
+  --font-body--family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-subheading--family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-heading--family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-accent--family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+}
+body { background: var(--ch-fond); }
+body, button, input, select, textarea { font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+h1, h2, h3, .h1, .h2, .h3 { font-family: 'Young Serif', Georgia, serif; }
+/* Panier : couleurs maquette */
+button[name="checkout"], .cart__checkout-button { background: #B4532A !important; color: #FDFBF7 !important; border-radius: 12px; }
+
+/* Le corps de page n'avait pas de couleur a lui : le schema Horizon le peignait en
+   blanc, invisible sur le creme. Aucune de nos pages ne le montrait, parce que nos
+   sections posent toujours la leur. La page de suivi Track123 n'est pas une section :
+   elle heritait, et tout son texte sortait a 1,14 de contraste. */
+body { color: var(--ch-sombre); }
+
+/* Page de suivi Track123 : elle arrive sans section, on lui pose la palette. */
+#track123-app .track123_form_button { background: var(--ch-terra); border-color: var(--ch-terra); border-radius: 12px; }
+#track123-app { --Track123-primary: var(--ch-sombre); }
+
+/* Cartes guide : accueil (bloc Conseils), index du blog, bas d'article.
+   Un markup (snippets/ch-carte-guide.liquid), deux dispositions. */
+.ch-root .ch-cs { background: #F5EFE6; padding: 88px 32px; }
+.ch-root .ch-cs-in { max-width: 1680px; margin: 0 auto; }
+.ch-root .ch-cs-tete { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 36px; }
+.ch-root .ch-cs-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #A64B23; margin-bottom: 12px; }
+.ch-root .ch-cs-h2 { font-family: 'Young Serif', Georgia, serif; font-size: 36px; line-height: 1.1; font-weight: 400; color: #2B1F14; margin: 0 0 12px 0; text-wrap: balance; }
+.ch-root .ch-cs-sub { font-size: 15.5px; line-height: 1.6; color: #5C4B3A; max-width: 560px; margin: 0; }
+.ch-root .ch-cs-tous { flex-shrink: 0; font-size: 15px; font-weight: 600; color: #2B1F14; border-bottom: 1.5px solid #2B1F14; padding-bottom: 2px; margin-bottom: 6px; }
+.ch-root .ch-cs-tous:hover { color: #B4532A; border-color: #B4532A; }
+.ch-root .ch-cs-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.ch-root .ch-cs-carte { display: flex; flex-direction: column; background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; overflow: hidden; color: inherit; transition: transform .2s ease, border-color .2s ease; }
+.ch-root .ch-cs-carte:hover { transform: translateY(-3px); border-color: #C9A576; }
+.ch-root .ch-cs-carte:focus-visible { outline: 2px solid #B4532A; outline-offset: 3px; }
+.ch-root .ch-cs-img { aspect-ratio: 16 / 9; overflow: hidden; background: #EDE4D3; }
+.ch-root .ch-cs-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ch-root .ch-cs-corps { padding: 22px 24px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1; }
+.ch-root .ch-cs-meta { font-size: 12.5px; color: #7A6850; display: flex; gap: 8px; font-variant-numeric: tabular-nums; }
+.ch-root .ch-cs-t { font-family: 'Young Serif', Georgia, serif; font-size: 21px; line-height: 1.25; font-weight: 400; color: #2B1F14; margin: 0; text-wrap: pretty; }
+.ch-root .ch-cs-x { font-size: 14.5px; line-height: 1.6; color: #5C4B3A; margin: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ch-root .ch-cs-lire { margin-top: auto; padding-top: 6px; font-size: 14.5px; font-weight: 700; color: #B4532A; }
+/* Index du blog : le fil d'Ariane et le H1 sont au-dessus, on serre le haut. */
+.ch-root .ch-cs-index { padding-top: 40px; }
+.ch-root .ch-cs-index .ch-cs-grille { margin-top: 34px; }
+/* Bas d'article : separe du maillage produit par un filet. */
+.ch-root .ch-cs-suite { border-top: 1px solid #E2D7C3; padding-top: 56px; }
+.ch-root .ch-cs-suite .ch-cs-in { max-width: 1120px; }
+@media (max-width: 767px) {
+  .ch-root .ch-cs { padding: 44px 0 48px 0; }
+  .ch-root .ch-cs-in { padding: 0 16px; }
+  .ch-root .ch-cs-tete { flex-direction: column; align-items: flex-start; gap: 14px; margin-bottom: 22px; }
+  .ch-root .ch-cs-h2 { font-size: 28px; }
+  .ch-root .ch-cs-grille { grid-template-columns: 1fr; gap: 16px; }
+  .ch-root .ch-cs-glisse { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin: 0 -16px; padding: 0 16px 8px 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .ch-root .ch-cs-glisse::-webkit-scrollbar { display: none; }
+  .ch-root .ch-cs-glisse .ch-cs-carte { flex: 0 0 82%; scroll-snap-align: start; }
+  .ch-root .ch-cs-corps { padding: 18px 18px 20px 18px; }
+  .ch-root .ch-cs-t { font-size: 20px; }
+  .ch-root .ch-cs-index { padding-top: 28px; }
+  .ch-root .ch-cs-suite { padding-top: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .ch-root .ch-cs-carte { transition: none; } .ch-root .ch-cs-carte:hover { transform: none; } }

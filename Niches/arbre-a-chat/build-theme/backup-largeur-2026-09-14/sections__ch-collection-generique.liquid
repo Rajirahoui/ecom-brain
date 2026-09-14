@@ -1,0 +1,97 @@
+{% comment %} CHATELIER — page collection générique (30/08, dérivée des artboards CollectionGriffoirs/Muraux/Pieces validés). Pilotée par l'objet collection : titre, description, produits, prix et images viennent de Shopify. Les produits DRAFT ne rendent pas (comportement storefront normal). {% endcomment %}
+{%- assign ch_h1 = collection.metafields.custom.h1 | default: collection.title -%}
+<div class="ch-root">
+
+<div class="ch-desk">
+  <div style="max-width: 1680px; margin: 0 auto; padding: 36px 32px 8px 32px; display: flex; flex-direction: column; gap: 14px;">
+    <div style="font-size: 13px; color: #8A7860;"><a href="/" style="color: inherit;">Accueil</a>&nbsp;&nbsp;/&nbsp;&nbsp;<span style="color: #2B1F14;">{{ collection.title | escape }}</span></div>
+    <h1 style="font-family: 'Young Serif', Georgia, serif; font-size: 42px; color: #2B1F14; margin: 0;">{{ ch_h1 | escape }}</h1>
+    <div class="ch-coll-desc" style="font-size: 15.5px; line-height: 1.6; color: #5C4B3A; max-width: 720px;">{{ collection.description }}</div>
+    <div style="display: flex; gap: 10px; padding-top: 8px; flex-wrap: wrap;">
+      {% assign pills = 'arbres-a-chat:Arbres à chat,griffoirs:Griffoirs,arbres-muraux:Muraux,accessoires:Accessoires,pieces-de-rechange:Pièces de rechange' | split: ',' %}
+      {% for p in pills %}{% assign parts = p | split: ':' %}
+      {% if collection.handle == parts[0] %}
+      <span style="background: #2B1F14; color: #F5EFE6; font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: 999px;">{{ parts[1] }}</span>
+      {% else %}
+      <a href="/collections/{{ parts[0] }}" style="border: 1px solid #C9B99F; color: #2B1F14; font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: 999px; background: #FDFBF7; display: inline-block;">{{ parts[1] }}</a>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <div style="max-width: 1680px; margin: 0 auto; padding: 32px 32px 80px 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
+    {% for product in collection.products %}
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;">
+      <a href="{{ product.url }}" style="display: block;">
+      {% if product.featured_image %}
+        <img src="{{ product.featured_image | image_url: width: 700 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
+      {% else %}
+        <div style="width: 100%; aspect-ratio: 1 / 1; background: #EDE4D3; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #A89678;">Photos en cours de constat</div>
+      {% endif %}
+      </a>
+      <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px;">
+          <h2 style="font-size: 16px; font-weight: 700; margin: 0;"><a href="{{ product.url }}" style="color: inherit;">{{ product.title | escape }}</a></h2>
+          <span style="font-size: 16px; font-weight: 700; color: #2B1F14; white-space: nowrap;">{{ product.price | money_without_currency }} €</span>
+        </div>
+        <div style="font-size: 13px; color: #8A7860;">{{ product.description | strip_html | truncate: 90 }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="ch-mob">
+  <div style="background: #FDFBF7; padding: 22px 16px 18px 16px; display: flex; flex-direction: column; gap: 12px;">
+    <div style="font-size: 13px; color: #8A7860;"><a href="/" style="color: inherit;">Accueil</a>&nbsp;/&nbsp;<span style="color: #2B1F14; font-weight: 600;">{{ collection.title | escape }}</span></div>
+    <div style="font-family: 'Young Serif', Georgia, serif; font-size: 34px; line-height: 1.1; color: #2B1F14;" role="heading" aria-level="1">{{ ch_h1 | escape }}</div>
+    <div class="ch-coll-desc" style="font-size: 16px; line-height: 1.6; color: #5C4B3A;">{{ collection.description }}</div>
+  </div>
+
+  <div style="background: #FDFBF7; border-bottom: 1px solid #E2D7C3; padding: 0 16px 16px 16px;">
+    <div style="display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;">
+      {% assign pills_m = 'arbres-a-chat:Arbres à chat,griffoirs:Griffoirs,arbres-muraux:Muraux,accessoires:Accessoires,pieces-de-rechange:Pièces' | split: ',' %}
+      {% for p in pills_m %}{% assign parts = p | split: ':' %}
+      {% if collection.handle == parts[0] %}
+      <span style="background: #2B1F14; color: #F5EFE6; font-size: 14px; font-weight: 700; padding: 10px 18px; border-radius: 999px; white-space: nowrap;">{{ parts[1] }}</span>
+      {% else %}
+      <a href="/collections/{{ parts[0] }}" style="border: 1px solid #C9B99F; color: #2B1F14; font-size: 14px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #FDFBF7; white-space: nowrap; display: inline-block;">{{ parts[1] }}</a>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <div style="background: #FDFBF7; padding: 18px 16px 40px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: stretch;">
+    {% for product in collection.products %}
+    <div style="background: #FDFBF7; border: 1px solid #E2D7C3; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;">
+      <a href="{{ product.url }}" style="display: block;">
+      {% if product.featured_image %}
+        <img src="{{ product.featured_image | image_url: width: 500 }}" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
+      {% else %}
+        <div style="width: 100%; aspect-ratio: 1 / 1; background: #EDE4D3; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #A89678; text-align: center; padding: 0 10px; box-sizing: border-box;">Photos en cours de constat</div>
+      {% endif %}
+      </a>
+      <div style="padding: 12px; display: flex; flex-direction: column; gap: 5px; flex-grow: 1;">
+        <div style="font-size: 15.5px; font-weight: 700; line-height: 1.25;" role="heading" aria-level="3"><a href="{{ product.url }}" style="color: inherit;">{{ product.title | escape }}</a></div>
+        <div style="font-size: 13px; line-height: 1.4; color: #5C4B3A; flex-grow: 1;">{{ product.description | strip_html | truncate: 70 }}</div>
+        <div style="font-size: 18px; font-weight: 700; color: #2B1F14;">{{ product.price | money_without_currency }} €</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+</div>
+
+<style>
+.ch-root .ch-mob { display: none; }
+@media (max-width: 767px) { .ch-root .ch-desk { display: none; } .ch-root .ch-mob { display: block; } }
+.ch-root { color: #2B1F14; background: #F5EFE6; font-family: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif; }
+.ch-root a { text-decoration: none; }
+.ch-root .ch-coll-desc p { margin: 0; }
+.ch-root .ch-coll-desc strong, .ch-root .ch-coll-desc b { color: #2B1F14; }
+</style>
+
+{% schema %}
+{ "name": "CH Collection générique", "settings": [], "presets": [{ "name": "CH Collection générique" }] }
+{% endschema %}

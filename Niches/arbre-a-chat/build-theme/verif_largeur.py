@@ -30,9 +30,48 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).parent
-FICHIERS = (sorted(RACINE.glob("sections/*.liquid"))
-            + sorted(RACINE.glob("snippets/*.liquid"))
-            + sorted(RACINE.glob("assets/*.css")))
+
+# Par defaut ce harnais lit le THEME EN LIGNE, pas le disque.
+#
+# Pourquoi : le 14/09, le revert a 1280 a ete applique en local, commite, et
+# valide ici meme avec « 0 echec ». Le theme en ligne, lui, est reste a 1680 px
+# pendant toute la journee, et c'est Raji qui l'a vu, pas le harnais. Un controle
+# qui lit le disque ne prouve rien sur ce que le client recoit.
+#
+# `--local` garde l'ancien comportement, utile avant un push.
+LOCAL = "--local" in sys.argv
+THEME = "gid://shopify/OnlineStoreTheme/199887847807"
+
+
+def _charger():
+    if LOCAL:
+        chemins = (sorted(RACINE.glob("sections/*.liquid"))
+                   + sorted(RACINE.glob("snippets/*.liquid"))
+                   + sorted(RACINE.glob("assets/*.css")))
+        return {p.name: p.read_text(encoding="utf-8") for p in chemins}, "disque"
+
+    sys.path.insert(0, str(RACINE))
+    from shopify import gql  # noqa: E402
+
+    q = """query($id:ID!,$c:String){ theme(id:$id){ files(first:250, after:$c){
+             pageInfo{hasNextPage endCursor}
+             nodes{ filename body{ ... on OnlineStoreThemeFileBodyText { content } } } } } }"""
+    out, curseur = {}, None
+    while True:  # theme.files plafonne a 250, le theme en compte plus de 500
+        d = gql(q, {"id": THEME, "c": curseur})["data"]["theme"]["files"]
+        for n in d["nodes"]:
+            f = n["filename"]
+            if f.startswith(("sections/", "snippets/")) and f.endswith(".liquid") \
+               or f.startswith("assets/") and f.endswith(".css"):
+                out[f.split("/")[-1]] = (n["body"] or {}).get("content", "") or ""
+        if not d["pageInfo"]["hasNextPage"]:
+            break
+        curseur = d["pageInfo"]["endCursor"]
+    return out, "theme en ligne"
+
+
+CONTENUS, SOURCE = _charger()
+FICHIERS = sorted(CONTENUS)
 
 SITE = "1280px"
 FICHE = "1680px"
@@ -53,29 +92,29 @@ def exiger(condition, message):
 
 
 def main():
+    print(f"source lue : {SOURCE} ({len(FICHIERS)} fichiers)")
     print("le plafond large ne vit que sur les fiches produit")
     trouves = {}
     for f in FICHIERS:
-        n = f.read_text(encoding="utf-8").count(f"max-width: {FICHE}")
+        n = CONTENUS[f].count(f"max-width: {FICHE}")
         if n:
-            trouves[f.name] = n
+            trouves[f] = n
     exiger(trouves == LARGES,
            f"conteneurs a {FICHE} : {trouves}, attendu {LARGES}")
 
     print(f"\nle reste du site est revenu a {SITE}")
     for f in FICHIERS:
-        t = f.read_text(encoding="utf-8")
-        if f.name in LARGES:
+        t = CONTENUS[f]
+        if f in LARGES:
             continue
         # tout fichier qui portait un plafond doit en porter un a la largeur du site
         if "max-width: " in t and re.search(r"max-width: 1\d{3}px", t):
             exiger(f"max-width: {FICHE}" not in t,
-                   f"{f.name} ne porte plus le plafond large")
+                   f"{f} ne porte plus le plafond large")
 
     print("\nle haut de fiche, ses deux conteneurs larges")
     for nom in LARGES:
-        rel = "sections/" + nom
-        t = (RACINE / rel).read_text(encoding="utf-8")
+        t = CONTENUS[nom]
         fil = re.findall(
             r"max-width: %s; margin: 0 auto; padding: 22px 32px 0 32px" % re.escape(FICHE), t)
         exiger(len(fil) == 1, f"{nom} : le fil d'Ariane est large ({len(fil)})")
