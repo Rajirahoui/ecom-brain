@@ -1,0 +1,65 @@
+[
+ {
+  "handle": "le-massif",
+  "productId": "gid://shopify/Product/15867385610623",
+  "position": 12,
+  "mediaId": "gid://shopify/MediaImage/72403078185343",
+  "alt": "Le carton de livraison de l'arbre à chat Le Massif",
+  "fichier": "chatelier-massif-12-carton.png",
+  "total_avant": 12
+ },
+ {
+  "handle": "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+  "productId": "gid://shopify/Product/15867446755711",
+  "position": 10,
+  "mediaId": "gid://shopify/MediaImage/72409485738367",
+  "alt": "Carton de livraison de l'arbre à chat 184 cm",
+  "fichier": "10-carton.png",
+  "total_avant": 10
+ },
+ {
+  "handle": "arbre-a-chat-170-cm-multi-niveaux",
+  "productId": "gid://shopify/Product/15867446821247",
+  "position": 10,
+  "mediaId": "gid://shopify/MediaImage/72410258637183",
+  "alt": "Carton de livraison de l'arbre à chat 170 cm dans l'entrée",
+  "fichier": "10-carton_8ab196d4-a26e-414b-a7fb-d159e11b1565.png",
+  "total_avant": 10
+ },
+ {
+  "handle": "arbre-a-chat-du-sol-au-plafond-5-niveaux",
+  "productId": "gid://shopify/Product/15867446952319",
+  "position": 10,
+  "mediaId": "gid://shopify/MediaImage/72410433749375",
+  "alt": "Carton de livraison de l'arbre à chat cactus dans l'entrée",
+  "fichier": "10-carton_987d1e89-05f3-43ba-b207-7ddb4e1f5e95.png",
+  "total_avant": 10
+ },
+ {
+  "handle": "arbre-a-chat-compact-2-configurations",
+  "productId": "gid://shopify/Product/15867447017855",
+  "position": 10,
+  "mediaId": "gid://shopify/MediaImage/72410531463551",
+  "alt": "Carton de livraison de l'arbre à chat compact dans l'entrée",
+  "fichier": "10-carton_24a830ea-9a5e-45d7-9e58-495fba438a18.png",
+  "total_avant": 10
+ },
+ {
+  "handle": "arbre-a-chat-nid-ferme-entree-de-gamme",
+  "productId": "gid://shopify/Product/15867447181695",
+  "position": 10,
+  "mediaId": "gid://shopify/MediaImage/72421569888639",
+  "alt": "Carton de livraison de la tour-nid dans l'entrée",
+  "fichier": "10-carton_d0361da8-dc01-481c-b192-267382fdcf43.png",
+  "total_avant": 10
+ },
+ {
+  "handle": "jouet-a-macher-a-lherbe-a-chat",
+  "productId": "gid://shopify/Product/15867837088127",
+  "position": 4,
+  "mediaId": "gid://shopify/MediaImage/72410059833727",
+  "alt": "Le jouet à mâcher posé sur le plateau d'un arbre à chat",
+  "fichier": "04-offert.png",
+  "total_avant": 4
+ }
+]

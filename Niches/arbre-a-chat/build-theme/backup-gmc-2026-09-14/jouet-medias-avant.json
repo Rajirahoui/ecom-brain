@@ -1,0 +1,32 @@
+[
+ {
+  "id": "gid://shopify/MediaImage/72410059735423",
+  "alt": "Les cinq coloris du jouet à mâcher, photo du fabricant",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/01-packshot_278a9342-f018-4b5d-93ca-18d369f49803.png?v=1788118099",
+   "width": 1254,
+   "height": 1254
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72410059768191",
+  "alt": "Chat couché qui mord le jouet à mâcher garni d'herbe à chat",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/02-chat.png?v=1788118099",
+   "width": 1254,
+   "height": 1254
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72410059800959",
+  "alt": "Le jouet à mâcher posé dans une paume, pour donner l'échelle",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/03-taille.png?v=1788118101",
+   "width": 1254,
+   "height": 1254
+  }
+ }
+]
