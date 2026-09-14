@@ -1,0 +1,24 @@
+{
+ "productId": "gid://shopify/Product/15867385610623",
+ "total_avant": 11,
+ "cibles": [
+  {
+   "position": 6,
+   "mediaId": "gid://shopify/MediaImage/72403077398911",
+   "fichier": "chatelier-massif-06-hauteur.png",
+   "alt": "Arbre à chat réglable : 144 cm autoportant, 180 cm avec sangle fournie"
+  },
+  {
+   "position": 7,
+   "mediaId": "gid://shopify/MediaImage/72403078021503",
+   "fichier": "chatelier-massif-07-pieces.png",
+   "alt": "Toutes les pièces numérotées de l'arbre à chat à plat avant montage"
+  },
+  {
+   "position": 8,
+   "mediaId": "gid://shopify/MediaImage/72403078054271",
+   "fichier": "chatelier-massif-08-montage.png",
+   "alt": "Montage de l'arbre à chat avec la clé fournie"
+  }
+ ]
+}
