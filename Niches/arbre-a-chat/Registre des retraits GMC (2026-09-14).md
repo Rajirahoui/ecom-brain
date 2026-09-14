@@ -277,3 +277,12 @@ Le harnais `verif_gmc_theme.py` porte désormais une liste `INTERDITS_SITE` (con
 
 Raji a publié `GMC minimal 2026-09-14` (`200017871231`) à 23 h 23. Le veilleur a vu la bascule à 23 h 24 et coupé les 4 remises `CH-REMISE-*` : Shopify les passe en statut `EXPIRED` avec `endsAt` à l'instant (il n'existe pas de statut INACTIVE, le script attendait le mauvais mot et s'est arrêté avant le diff, corrigé). Contrôles après bascule, sur le live : `verif_gmc_theme.py --live` 100/100, `verif_gmc.py` 15/15, diff ancien / nouveau = les 9 fichiers attendus, panier réel arbre 170 + griffoir vertical = 258,00 € pour 258,00 € et remise 0. `THEME_LIVE` de `pousser_sections.py` = `200017871231`. L'ancien `199887847807` reste UNPUBLISHED : retour arrière = le republier puis `remises_gmc.py --reactiver`.
 
+### 10.7 Après la bascule, ce que Raji a encore vu, 14/09 vers minuit
+
+| Avant | Après | Où |
+|---|---|---|
+| visuel « Expédié de France, reçu en 2 à 7 jours » toujours affiché sur le Massif : la fiche est écrite en dur, ses 12 images sont des URL dans le Liquid, le détachement du média n'y changeait rien | bloc desktop et balise mobile retirés, compteur « / 11 » | thème en ligne, `sections/ch-fiche.liquid` (`gmc_massif_carton.py`, sauvegarde `carton__sections__ch-fiche.liquid`) |
+| tiroir panier : ligne « Guide « Les 7 premiers jours » 0,00 € · INCLUS AVEC CHAQUE ARBRE » sous les articles, construite en JS | bloc retiré | thème en ligne, `sections/ch-header.liquid` (`gmc_tiroir_guide.py`, sauvegarde `tiroir__sections__ch-header.liquid`) |
+
+Balayage complet des 65 visuels codés en dur dans le thème et les 11 articles (planche contact) : aucun autre ne parle de livraison, d'origine ou de cadeau. Restent des textes de cotes ou d'affirmations sur le kit (« Tout est numéroté, rien ne manque », « Pièces numérotées, une seule clé », « 144 cm : il tient seul, 180 cm : sangle fournie ») sur le Massif, non vérifiés mais hors livraison. Fausse alerte : `chatelier-poteau-sisal.png` en 404 sous `/files/` n'est référencé que par `sections/ch-collection.liquid`, section morte jamais montée (cartes fantômes à 179 €, 249 €, 34,90 €, « fiche à venir ») ; l'image de la collection Griffoirs vit sous `/collections/` et répond 200. Chaînes ajoutées au harnais : « INCLUS AVEC CHAQUE ARBRE », `ch-off-guide`, `massif-12-carton`, « fiche à venir », « en sourcing ».
+
