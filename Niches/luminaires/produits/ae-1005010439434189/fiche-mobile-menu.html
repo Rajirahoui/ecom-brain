@@ -1,0 +1,804 @@
+<!doctype html><html><head><meta charset="utf-8">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap">
+  <style>
+    body { margin: 0; background: #DED7C9; }
+    a { color: #8A6220; text-decoration: none; }
+    .tap { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .tap:active { opacity: .74; }
+    .stage { transition: background .6s ease; }
+    .lamp { transition: all .55s cubic-bezier(.2,.7,.3,1); }
+    .beam { transition: opacity .6s ease; }
+    .acc-sign { transition: transform .3s ease; }
+    .pill { transition: background .22s ease, border-color .22s ease; }
+    .sheet { animation: up .32s cubic-bezier(.2,.7,.3,1) both; }
+    @keyframes up { from { transform: translateY(100%); } to { transform: none; } }
+    .marquee { animation: mq 24s linear infinite; }
+    @keyframes mq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .veil { animation: fade .28s ease both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+</head><body>
+
+
+<div style="position: relative; width: 390px; margin: 0 auto; background: #FAF6EF; color: #241F19; font-family: Jost, 'Helvetica Neue', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.6; overflow: hidden;">
+
+  <!-- HEADER -->
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 58px; padding: 0 20px; border-bottom: 1px solid #E6DED1;">
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -12px;" onClick="">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.3"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+    </div>
+    <div style="font-family: Marcellus, Georgia, serif; font-size: 18px; letter-spacing: 0.3em; padding-left: 8px;">ESTRORA</div>
+    <div style="display: flex; align-items: center; gap: 2px; margin-right: -12px;">
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px;" onClick="">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.3"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg>
+    </div>
+    <div class="tap" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px;" onClick="">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.3"><path d="M6 8h12l-1.1 12H7.1L6 8Z"/><path d="M9 8V6.2A3 3 0 0 1 15 6.2V8"/></svg>
+      <div style="display: none;">0</div>
+    </div>
+    </div>
+  </div>
+
+  
+
+  <!-- GALERIE : vignettes verticales a gauche, image a droite -->
+  <div style="display: flex; gap: 10px; padding: 14px;">
+    <div style="display: flex; flex-direction: column; gap: 8px; width: 58px; flex-shrink: 0; max-height: 322px; overflow-y: auto;">
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #8A6220;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/01-198084a5.jpg" alt="Applique murale LED noire installée sur une façade extérieure, détecteur de mouvement visible" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/02-f8508a0c.jpg" alt="Applique murale LED allumée au-dessus d’une porte d’entrée" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/03-bb299104.jpg" alt="Schéma fournisseur : le corps de l’applique pivote sur 350°" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/04-94397582.jpg" alt="Applique murale LED orientée vers le haut au-dessus d’une table de chevet" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/05-477fc899.jpg" alt="Comparaison de l’applique allumée puis éteinte" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/06-1101f4d3.jpg" alt="Cotes fournisseur du modèle 30 cm avec détecteur : 30 cm de long, 13 cm de profondeur, 16 cm de hauteur" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/07-f265920d.jpg" alt="Cotes fournisseur du modèle 20 cm sans détecteur : 20 cm de long, 13 cm de profondeur, 16 cm de hauteur" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+        <div class="tap" style="position: relative; height: 58px; overflow: hidden; background: #FFFFFF; border: 1px solid #E6DED1;" onClick="">
+          <img src="../../assets/products/ae-1005010439434189/10-1d034f24.jpg" alt="Cotes fournisseur du modèle 50 cm avec détecteur" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      
+    </div>
+
+    <div class="tap" style="position: relative; flex-grow: 1; height: 322px; overflow: hidden;" onClick="">
+      <img src="../../assets/products/ae-1005010439434189/01-198084a5.jpg" alt="Applique murale LED noire installée sur une façade extérieure, détecteur de mouvement visible" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #F3EDE2;">
+      <div style="position: absolute; left: 12px; top: 12px; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: rgba(250,246,239,.9); border: 1px solid #E1D8C8;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#554C41" stroke-width="1.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4 21 21M10.5 7.8v5.4M7.8 10.5h5.4"/></svg>
+      </div>
+      <div style="position: absolute; left: 12px; bottom: 12px; padding: 5px 10px; background: rgba(250,246,239,.9); border: 1px solid #E1D8C8; font-size: 11px; color: #554C41;">En façade</div>
+      <div style="position: absolute; right: 12px; bottom: 12px; padding: 5px 9px; background: rgba(250,246,239,.9); border: 1px solid #E1D8C8; font-size: 11px; color: #554C41;">1 / 8</div>
+    </div>
+  </div>
+
+  <!-- IDENTITE + PRIX -->
+  <div style="display: flex; flex-direction: column; gap: 12px; padding: 22px 20px 0;">
+    <h1 style="margin: 0; font-family: Jost, 'Helvetica Neue', sans-serif; font-weight: 400; font-size: 23px; line-height: 1.28; letter-spacing: -0.005em;">Applique murale LED orientable Pivot 350, 20 à 50 cm</h1>
+    <div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #6E655A;">
+      <svg width="14" height="14" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#B3A288" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      Pas encore d'avis : nous n'en achetons pas.
+    </div>
+    <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+      <div style="font-family: Jost, 'Helvetica Neue', sans-serif; font-weight: 400; font-size: 21px;">PRIX À FIXER €</div>
+      <div style="font-size: 13px; color: #6E655A;">TTC</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 4px;">
+      
+        <div style="display: flex; align-items: flex-start; gap: 10px;">
+          <svg width="16" height="16" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.7"><path d="M4 12.5 9.5 18 20 7"/></svg>
+          <div style="font-size: 15px; line-height: 1.5;">Installation facile sur platine murale.</div>
+        </div>
+      
+        <div style="display: flex; align-items: flex-start; gap: 10px;">
+          <svg width="16" height="16" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.7"><path d="M4 12.5 9.5 18 20 7"/></svg>
+          <div style="font-size: 15px; line-height: 1.5;">20, 30, 40 ou 50 cm. Hauteur 16 cm.</div>
+        </div>
+      
+        <div style="display: flex; align-items: flex-start; gap: 10px;">
+          <svg width="16" height="16" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.7"><path d="M4 12.5 9.5 18 20 7"/></svg>
+          <div style="font-size: 15px; line-height: 1.5;">Noir mat : s’accorde à tout décor.</div>
+        </div>
+      
+        <div style="display: flex; align-items: flex-start; gap: 10px;">
+          <svg width="16" height="16" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.7"><path d="M4 12.5 9.5 18 20 7"/></svg>
+          <div style="font-size: 15px; line-height: 1.5;">LED intégrée, aucune ampoule à acheter.</div>
+        </div>
+      
+    </div>
+  </div>
+
+  <!-- VARIANTES -->
+  <div style="display: flex; flex-direction: column; gap: 22px; padding: 26px 20px;">
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; align-items: baseline; justify-content: space-between;">
+        <div style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #6E655A;">Version</div>
+        <div style="font-size: 15px;">Avec détecteur</div>
+      </div>
+      <div style="display: flex; gap: 12px;">
+        
+          <div class="tap" style="width: 44px; height: 44px; border-radius: 50%; background: #3A3733; box-shadow: 0 0 0 2px #8A6220, 0 0 0 5px #FAF6EF;" onClick=""></div>
+        
+          <div class="tap" style="width: 44px; height: 44px; border-radius: 50%; background: #57534E; box-shadow: 0 0 0 1px #D6CBB9, 0 0 0 0 #FAF6EF;" onClick=""></div>
+        
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; align-items: baseline; justify-content: space-between;">
+        <div style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #6E655A;">Longueur</div>
+        <span class="tap" style="font-size: 14px; color: #8A6220; border-bottom: 1px solid #D6CBB9;" onClick="">Comment choisir ?</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;">
+        
+          <div class="pill tap" style="display: flex; flex-direction: column; gap: 2px; align-items: center; justify-content: center; height: 64px; border: 1px solid #D6CBB9; background: transparent;" onClick="">
+            <div style="font-size: 16px;">20 cm</div>
+            <div style="font-size: 11px; color: #6E655A;">12 W annoncés</div>
+          </div>
+        
+          <div class="pill tap" style="display: flex; flex-direction: column; gap: 2px; align-items: center; justify-content: center; height: 64px; border: 1px solid #8A6220; background: #F7F1E5;" onClick="">
+            <div style="font-size: 16px;">30 cm</div>
+            <div style="font-size: 11px; color: #6E655A;">18 W annoncés</div>
+          </div>
+        
+          <div class="pill tap" style="display: flex; flex-direction: column; gap: 2px; align-items: center; justify-content: center; height: 64px; border: 1px solid #D6CBB9; background: transparent;" onClick="">
+            <div style="font-size: 16px;">40 cm</div>
+            <div style="font-size: 11px; color: #6E655A;">24 W annoncés</div>
+          </div>
+        
+          <div class="pill tap" style="display: flex; flex-direction: column; gap: 2px; align-items: center; justify-content: center; height: 64px; border: 1px solid #D6CBB9; background: transparent;" onClick="">
+            <div style="font-size: 16px;">50 cm</div>
+            <div style="font-size: 11px; color: #6E655A;">30 W annoncés</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA DANS LE FLUX -->
+  <div style="display: flex; flex-direction: column; gap: 14px; padding: 0 20px;">
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 56px; background: #241F19; color: #FAF6EF; font-size: 16px; letter-spacing: .05em; gap: 12px;" onClick="">Ajouter au panier <span style="opacity:.5;">|</span> PRIX À FIXER €</div>
+    <div style="display: flex; align-items: center; gap: 8px;">
+      <div style="width: 34px; height: 23px; border: 1px solid #DCD1BD; border-radius: 3px;"></div>
+      <div style="width: 34px; height: 23px; border: 1px solid #DCD1BD; border-radius: 3px;"></div>
+      <div style="width: 34px; height: 23px; border: 1px solid #DCD1BD; border-radius: 3px;"></div>
+      <div style="width: 34px; height: 23px; border: 1px solid #DCD1BD; border-radius: 3px;"></div>
+      <div style="width: 34px; height: 23px; border: 1px solid #DCD1BD; border-radius: 3px;"></div>
+      <div style="font-size: 12px; color: #6E655A; padding-left: 2px;">Paiement chiffré</div>
+    </div>
+  </div>
+
+  <!-- GARANTIE CIBLEE -->
+  <div style="display: flex; gap: 12px; margin: 22px 20px 0; padding: 16px 18px; background: #F7F1E5; border-left: 3px solid #8A6220;">
+    <svg width="20" height="20" style="flex-shrink: 0; margin-top: 2px;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M12 3 4.5 6v5.4c0 4.6 3.1 8.4 7.5 9.6 4.4-1.2 7.5-5 7.5-9.6V6z"/><path d="M8.8 12.2 11 14.5l4.2-4.4"/></svg>
+    <div style="display: flex; flex-direction: column; gap: 5px;">
+      <div style="font-size: 15px; font-weight: 500;">Pas le bon format ? On le reprend.</div>
+      <div style="font-size: 14px; color: #554C41; line-height: 1.6;">Vous avez 14 jours pour changer d’avis, sans avoir à vous justifier. Écrivez-nous avant de commander si vous hésitez entre deux formats : on compare avec les mesures de votre pièce.</div>
+    </div>
+  </div>
+
+  <!-- CARTES DEROULANTES -->
+  <div style="display: flex; flex-direction: column; margin: 24px 20px 0;">
+    
+      <div style="border-top: 1px solid #E6DED1;">
+        <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0;" onClick="">
+          <div style="font-size: 16px;">Description</div>
+          <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(45deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div style="overflow: hidden; max-height: 460px; opacity: 1; transition: max-height .4s cubic-bezier(.2,.7,.3,1), opacity .3s ease;">
+          <div style="padding-bottom: 18px; display: flex; flex-direction: column; gap: 10px;">
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Pivot 350 est une applique murale à LED intégrée, au corps rectangulaire en aluminium monté sur une platine. Le schéma du fournisseur annonce une rotation de 350°, ce qui permet de diriger la lumière vers le haut, vers le bas ou le long du mur.</div>
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Quatre longueurs sont proposées (20, 30, 40 et 50 cm) pour une hauteur de 16 cm et une profondeur de 13 cm. Les puissances annoncées suivent la longueur : 12, 18, 24 et 30 W. La seule température de lumière proposée est le blanc chaud.</div>
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Deux versions existent : avec détecteur de mouvement, ou sans. L’indice IP65 et la tension de 220 V sont ceux annoncés par le fournisseur ; ils devront être confirmés par la documentation de conformité avant la mise en vente.</div>
+            
+          </div>
+        </div>
+      </div>
+    
+      <div style="border-top: 1px solid #E6DED1;">
+        <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0;" onClick="">
+          <div style="font-size: 16px;">Expédition et retours</div>
+          <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .4s cubic-bezier(.2,.7,.3,1), opacity .3s ease;">
+          <div style="padding-bottom: 18px; display: flex; flex-direction: column; gap: 10px;">
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Cette fiche est un brouillon : le délai client sera affiché après validation du mode d’approvisionnement.</div>
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Le droit de rétractation de 14 jours et les conditions de retour applicables seront ceux publiés dans les politiques Estrora.</div>
+            
+          </div>
+        </div>
+      </div>
+    
+      <div style="border-top: 1px solid #E6DED1; border-bottom: 1px solid #E6DED1;">
+        <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0;" onClick="">
+          <div style="font-size: 16px;">Garantie</div>
+          <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .4s cubic-bezier(.2,.7,.3,1), opacity .3s ease;">
+          <div style="padding-bottom: 18px; display: flex; flex-direction: column; gap: 10px;">
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">La garantie légale de conformité s’applique à compter de la livraison.</div>
+            
+              <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Aucune garantie commerciale supplémentaire n’est annoncée sur cette fiche.</div>
+            
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+  <!-- BANDE DE REASSURANCE -->
+  <div style="overflow: hidden; max-width: 100%; background: #FAF6EF; border-top: 1px solid #E6DED1; border-bottom: 1px solid #E6DED1; padding: 24px 0;">
+    <div class="marquee" style="display: flex; width: max-content;">
+        <div style="display: flex; align-items: center; flex-shrink: 0;">
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M2 7h11v9H2z"/><path d="M13 10h4.4l3.1 3.4V16H13z"/><circle cx="6.4" cy="18.4" r="1.9"/><circle cx="16.6" cy="18.4" r="1.9"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Livraison</div>
+              <div style="font-size: 13px; color: #9C9182;">Frais affichés avant paiement</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M12 3 20.5 7.6v8.8L12 21l-8.5-4.6V7.6z"/><path d="M3.5 7.6 12 12.2l8.5-4.6M12 12.2V21"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Rétractation sous 14 jours</div>
+              <div style="font-size: 13px; color: #9C9182;">Droit légal, sans justification</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M12 3 4.5 6v5.4c0 4.6 3.1 8.4 7.5 9.6 4.4-1.2 7.5-5 7.5-9.6V6z"/><path d="M8.8 12.2 11 14.5l4.2-4.4"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Garantie de 2 ans</div>
+              <div style="font-size: 13px; color: #9C9182;">Conformité légale</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.4l3.4 2"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Délai d’expédition</div>
+              <div style="font-size: 13px; color: #9C9182;">À confirmer avant mise en ligne</div>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; flex-shrink: 0;">
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M2 7h11v9H2z"/><path d="M13 10h4.4l3.1 3.4V16H13z"/><circle cx="6.4" cy="18.4" r="1.9"/><circle cx="16.6" cy="18.4" r="1.9"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Livraison</div>
+              <div style="font-size: 13px; color: #9C9182;">Frais affichés avant paiement</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M12 3 20.5 7.6v8.8L12 21l-8.5-4.6V7.6z"/><path d="M3.5 7.6 12 12.2l8.5-4.6M12 12.2V21"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Rétractation sous 14 jours</div>
+              <div style="font-size: 13px; color: #9C9182;">Droit légal, sans justification</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M12 3 4.5 6v5.4c0 4.6 3.1 8.4 7.5 9.6 4.4-1.2 7.5-5 7.5-9.6V6z"/><path d="M8.8 12.2 11 14.5l4.2-4.4"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Garantie de 2 ans</div>
+              <div style="font-size: 13px; color: #9C9182;">Conformité légale</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 0 26px; border-right: 1px solid #E6DED1; white-space: nowrap;">
+            <svg width="26" height="26" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.4l3.4 2"/></svg>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <div style="font-size: 15px; font-weight: 500; color: #241F19;">Délai d’expédition</div>
+              <div style="font-size: 13px; color: #9C9182;">À confirmer avant mise en ligne</div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </div>
+
+  <!-- SIMULATEUR -->
+  <div style="display: flex; flex-direction: column; gap: 20px; padding: 48px 20px; background: #F3EDE2;">
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <div style="font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #8A6220;">La bonne longueur</div>
+      <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.18;">Voyez la longueur réelle</h2>
+      <p style="margin: 0; font-size: 15px; color: #554C41; line-height: 1.65;">Les quatre longueurs sont dessinées à l’échelle. Le plan de référence mesure 160 cm de large : comparez-le à votre mur avant de choisir.</p>
+    </div>
+    <div style="position: relative; height: 300px; background: #FAF6EF; border: 1px solid #E6DED1; overflow: hidden;">
+      <div style="position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: 1px; height: 54px; background: #C8BCA6;"></div>
+      <div class="lamp" style="position: absolute; left: 50%; top: 54px; transform: translateX(-50%); width: 63px;"><img src="../../assets/products/ae-1005010439434189/01-198084a5.jpg" alt="Applique murale LED noire installée sur une façade extérieure, détecteur de mouvement visible" style="width: 100%; display: block;"></div>
+      <div style="position: absolute; left: 50%; top: 96px; transform: translateX(-50%); width: 109px; height: 190px; background: radial-gradient(ellipse at top, rgba(212,166,92,.3) 0%, rgba(212,166,92,0) 68%);"></div>
+      <div style="position: absolute; left: 50%; bottom: 62px; transform: translateX(-50%); width: 250px; height: 9px; background: #C9B99B;"></div>
+      <div style="position: absolute; left: 50%; bottom: 18px; transform: translateX(-128px); width: 7px; height: 44px; background: #B3A288;"></div>
+      <div style="position: absolute; left: 50%; bottom: 18px; transform: translateX(121px); width: 7px; height: 44px; background: #B3A288;"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: #EDE4D5;"></div>
+      <div style="position: absolute; left: 50%; bottom: 38px; transform: translateX(-50%); font-size: 11px; color: #8A7A63;">repère : plan de 160 cm</div>
+      <div style="position: absolute; left: 50%; top: 36px; transform: translateX(-50%); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #8A6220;">30 cm</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      
+        <div class="pill tap" style="display: flex; align-items: baseline; gap: 12px; padding: 14px 16px; border: 1px solid #E1D8C8; background: transparent;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">20 cm</div>
+          <div style="font-size: 13px; color: #6E655A;">la plus courte</div>
+        </div>
+      
+        <div class="pill tap" style="display: flex; align-items: baseline; gap: 12px; padding: 14px 16px; border: 1px solid #8A6220; background: #FAF6EF;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">30 cm</div>
+          <div style="font-size: 13px; color: #6E655A;">format intermédiaire</div>
+        </div>
+      
+        <div class="pill tap" style="display: flex; align-items: baseline; gap: 12px; padding: 14px 16px; border: 1px solid #E1D8C8; background: transparent;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">40 cm</div>
+          <div style="font-size: 13px; color: #6E655A;">format large</div>
+        </div>
+      
+        <div class="pill tap" style="display: flex; align-items: baseline; gap: 12px; padding: 14px 16px; border: 1px solid #E1D8C8; background: transparent;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">50 cm</div>
+          <div style="font-size: 13px; color: #6E655A;">la plus longue</div>
+        </div>
+      
+    </div>
+    <div style="font-size: 14px; color: #554C41; line-height: 1.65;"></div>
+  </div>
+
+  <!-- BENEFICES -->
+  <div style="display: flex; flex-direction: column; margin-top: 44px; border-top: 1px solid #E6DED1;">
+    <div style="display: flex; flex-direction: column; gap: 8px; padding: 26px 20px; border-bottom: 1px solid #E6DED1;">
+      <div style="font-family: Marcellus, Georgia, serif; font-size: 19px;">Deux versions, dites avant l’achat</div>
+      <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">La version à détecteur s’allume au passage : le fournisseur l’annonce sous le nom « Sensor ».</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; padding: 26px 20px; border-bottom: 1px solid #E6DED1;">
+      <div style="font-family: Marcellus, Georgia, serif; font-size: 19px;">Quatre longueurs cotées</div>
+      <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">Chaque longueur est publiée avec ses cotes relevées sur les visuels du fournisseur : 20, 30, 40 ou 50 cm, hauteur 16 cm, profondeur 13 cm.</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; padding: 26px 20px; border-bottom: 1px solid #E6DED1;">
+      <div style="font-family: Marcellus, Georgia, serif; font-size: 19px;">Ce qui est annoncé, et par qui</div>
+      <div style="font-size: 14px; color: #6E655A; line-height: 1.65;">L’indice IP65 et les puissances sont des annonces du fournisseur. Nous l’écrivons ainsi plutôt que de les présenter comme des mesures Estrora.</div>
+    </div>
+  </div>
+
+
+  <!-- LES DETAILS -->
+  <div style="display: flex; flex-direction: column; gap: 22px; padding: 48px 20px;">
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.18;">Les détails qui se voient à l'usage</h2>
+      <p style="margin: 0; font-size: 15px; color: #6E655A;">Ce qu'on ne remarque pas sur une photo, et qui décide au bout de six mois.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      
+        <div style="display: flex; gap: 16px; padding: 18px; background: #FFFFFF; border: 1px solid #E6DED1;">
+          <div style="width: 84px; height: 84px; flex-shrink: 0; background: #F3EDE2; display: flex; align-items: center; justify-content: center;"><div style="width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(158deg,#E7DAC2,#C9B99B); border: 1px solid #B3A288;"></div></div>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 17px;">Le corps orientable</div>
+            <div style="font-size: 14px; color: #6E655A; line-height: 1.6;">Le schéma fournisseur annonce une rotation de 350° : le faisceau se dirige vers le haut, vers le bas ou en éclairage rasant.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 16px; padding: 18px; background: #FFFFFF; border: 1px solid #E6DED1;">
+          <div style="width: 84px; height: 84px; flex-shrink: 0; background: #F3EDE2; display: flex; align-items: center; justify-content: center;"><div style="width: 2px; height: 56px; background: #8A7A63;"></div></div>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 17px;">Les quatre longueurs</div>
+            <div style="font-size: 14px; color: #6E655A; line-height: 1.6;">20, 30, 40 et 50 cm, toutes avec la même hauteur de 16 cm et la même profondeur de 13 cm.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 16px; padding: 18px; background: #FFFFFF; border: 1px solid #E6DED1;">
+          <div style="width: 84px; height: 84px; flex-shrink: 0; background: #F3EDE2; display: flex; align-items: center; justify-content: center;"><div style="width: 62px; height: 11px; border-radius: 50%; background: #D4A65C; opacity: .6;"></div></div>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 17px;">Les deux versions</div>
+            <div style="font-size: 14px; color: #6E655A; line-height: 1.6;">Une version à détecteur de mouvement et une version sans, à choisir avant la commande : elles ne se transforment pas l’une en l’autre.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 16px; padding: 18px; background: #FFFFFF; border: 1px solid #E6DED1;">
+          <div style="width: 84px; height: 84px; flex-shrink: 0; background: #F3EDE2; display: flex; align-items: center; justify-content: center;"><div style="width: 62px; height: 30px; border-radius: 62px 62px 0 0; background: #FBF3E2; border: 1px solid #C8BCA6; border-bottom: none;"></div></div>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 17px;">La lumière</div>
+            <div style="font-size: 14px; color: #6E655A; line-height: 1.6;">Une seule température est proposée par le fournisseur : le blanc chaud.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 16px; padding: 18px; background: #FFFFFF; border: 1px solid #E6DED1;">
+          <div style="width: 84px; height: 84px; flex-shrink: 0; background: #F3EDE2; display: flex; align-items: center; justify-content: center;"><div style="width: 54px; height: 40px; background: #E7DAC2; border: 1px solid #B3A288;"></div></div>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 17px;">L’aluminium</div>
+            <div style="font-size: 14px; color: #6E655A; line-height: 1.6;">Le corps est annoncé en aluminium. Aucune information n’est donnée sur le traitement de surface.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 16px; padding: 18px; background: #FFFFFF; border: 1px solid #E6DED1;">
+          <div style="width: 84px; height: 84px; flex-shrink: 0; background: #F3EDE2; display: flex; align-items: center; justify-content: center;"><div style="width: 50px; height: 36px; border-radius: 5px; background: #E4DCCE; border: 1px solid #C0B6A4; transform: rotate(-8deg);"></div></div>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 17px;">L’usage extérieur</div>
+            <div style="font-size: 14px; color: #6E655A; line-height: 1.6;">Le fournisseur annonce un indice IP65. Nous reprenons cette valeur en la présentant comme une annonce fournisseur, pas comme un essai vérifié.</div>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+  <!-- ACCORDEONS : SPECS / CARTON / INSTALLATION -->
+  <div style="display: flex; flex-direction: column; padding: 12px 20px 0;">
+    
+      <div style="border-top: 1px solid #E6DED1;">
+        <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 20px;">Caractéristiques</div>
+          <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(45deg);"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div style="overflow: hidden; max-height: 520px; opacity: 1; transition: max-height .4s cubic-bezier(.2,.7,.3,1), opacity .3s ease;">
+          <div style="padding-bottom: 22px; display: flex; flex-direction: column; gap: 2px;">
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Type</div>
+                <div style="text-align: right;">Applique murale à LED intégrée</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Matière du corps</div>
+                <div style="text-align: right;">Aluminium</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Longueurs proposées</div>
+                <div style="text-align: right;">20, 30, 40 et 50 cm</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Hauteur</div>
+                <div style="text-align: right;">16 cm</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Profondeur</div>
+                <div style="text-align: right;">13 cm</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Orientation</div>
+                <div style="text-align: right;">350° selon le schéma fournisseur</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Puissances annoncées</div>
+                <div style="text-align: right;">12 W (20 cm), 18 W (30 cm), 24 W (40 cm), 30 W (50 cm)</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Température de lumière</div>
+                <div style="text-align: right;">Blanc chaud, seule option proposée</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Tension indiquée</div>
+                <div style="text-align: right;">220 V</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Indice de protection annoncé</div>
+                <div style="text-align: right;">IP65</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Détecteur de mouvement</div>
+                <div style="text-align: right;">Selon la version choisie</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Origine indiquée</div>
+                <div style="text-align: right;">Chine</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Référence fournisseur</div>
+                <div style="text-align: right;">Mood light</div>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    
+      <div style="border-top: 1px solid #E6DED1;">
+        <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 20px;">Dans le carton</div>
+          <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .4s cubic-bezier(.2,.7,.3,1), opacity .3s ease;">
+          <div style="padding-bottom: 22px; display: flex; flex-direction: column; gap: 2px;">
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Applique murale</div>
+                <div style="text-align: right;">1, dans la longueur et la version choisies</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Source lumineuse</div>
+                <div style="text-align: right;">LED intégrée, non remplaçable</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Visserie de fixation</div>
+                <div style="text-align: right;">non communiquée par le fournisseur</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Notice</div>
+                <div style="text-align: right;">non communiquée par le fournisseur</div>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    
+      <div style="border-top: 1px solid #E6DED1; border-bottom: 1px solid #E6DED1;">
+        <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0;" onClick="">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 20px;">L’installation</div>
+          <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .4s cubic-bezier(.2,.7,.3,1), opacity .3s ease;">
+          <div style="padding-bottom: 22px; display: flex; flex-direction: column; gap: 2px;">
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">1. Couper le courant</div>
+                <div style="text-align: right;">au disjoncteur</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">2. Fixer la platine</div>
+                <div style="text-align: right;">sur un support plein</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">3. Raccorder</div>
+                <div style="text-align: right;">phase, neutre, terre</div>
+              </div>
+            
+              <div style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid #F0E9DC; font-size: 14px;">
+                <div style="color: #6E655A;">Raccordement extérieur</div>
+                <div style="text-align: right;">électricien conseillé</div>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+
+  <!-- ENGAGEMENTS -->
+  <div style="display: flex; flex-direction: column; gap: 20px; padding: 48px 20px; background: #241F19; color: #EFE7DA;">
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #C79A4E;">Nos engagements</div>
+      <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 27px; line-height: 1.2;">Ce que vous ne verrez jamais sur cette fiche</h2>
+    </div>
+    <div style="display: flex; flex-direction: column;">
+      
+        <div style="display: flex; gap: 14px; padding: 18px 0; border-top: 1px solid #3A332A;">
+          <svg width="18" height="18" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#C79A4E" stroke-width="1.3"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-size: 15px; color: #EFE7DA;">Pas de prix barré inventé</div>
+            <div style="font-size: 14px; color: #C4B9A8; line-height: 1.6;">Le prix reste à fixer ; aucun prix de référence jamais pratiqué ne sera affiché.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 14px; padding: 18px 0; border-top: 1px solid #3A332A;">
+          <svg width="18" height="18" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#C79A4E" stroke-width="1.3"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-size: 15px; color: #EFE7DA;">Pas d’avis fournisseur repris</div>
+            <div style="font-size: 14px; color: #C4B9A8; line-height: 1.6;">La section avis reste vide jusqu’à la première évaluation client vérifiée.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 14px; padding: 18px 0; border-top: 1px solid #3A332A;">
+          <svg width="18" height="18" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#C79A4E" stroke-width="1.3"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-size: 15px; color: #EFE7DA;">Pas de compte à rebours</div>
+            <div style="font-size: 14px; color: #C4B9A8; line-height: 1.6;">Aucune urgence artificielle n’est ajoutée à cette fiche.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 14px; padding: 18px 0; border-top: 1px solid #3A332A;">
+          <svg width="18" height="18" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#C79A4E" stroke-width="1.3"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-size: 15px; color: #EFE7DA;">Pas de stock inventé</div>
+            <div style="font-size: 14px; color: #C4B9A8; line-height: 1.6;">La disponibilité sera reliée au mode d’approvisionnement réel.</div>
+          </div>
+        </div>
+      
+        <div style="display: flex; gap: 14px; padding: 18px 0; border-top: 1px solid #3A332A;">
+          <svg width="18" height="18" style="flex-shrink: 0; margin-top: 3px;" viewBox="0 0 24 24" fill="none" stroke="#C79A4E" stroke-width="1.3"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <div style="font-size: 15px; color: #EFE7DA;">Pas de délai non vérifié</div>
+            <div style="font-size: 14px; color: #C4B9A8; line-height: 1.6;">Le produit reste en brouillon tant que le délai client n’est pas confirmé.</div>
+          </div>
+        </div>
+      
+      <div style="height: 1px; background: #3A332A;"></div>
+    </div>
+  </div>
+  <!-- FAQ -->
+  <div style="display: flex; flex-direction: column; gap: 18px; padding: 44px 20px; background: #F3EDE2; margin-top: 32px;">
+    <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 28px;">Avant de commander</h2>
+    <div style="display: flex; flex-direction: column;">
+      
+        <div style="border-top: 1px solid #E1D8C8;">
+          <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0;" onClick="">
+            <div style="font-size: 16px;">Quelle différence entre les deux versions ?</div>
+            <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(45deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+          </div>
+          <div style="overflow: hidden; max-height: 300px; opacity: 1; transition: max-height .38s cubic-bezier(.2,.7,.3,1), opacity .3s ease;"><div style="padding-bottom: 20px; font-size: 15px; color: #6E655A; line-height: 1.7;">La version « avec détecteur » intègre un capteur de mouvement, visible sous le corps de l’applique. La version « sans détecteur » se commande par l’interrupteur du circuit. Le choix se fait à la commande.</div></div>
+        </div>
+      
+        <div style="border-top: 1px solid #E1D8C8;">
+          <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0;" onClick="">
+            <div style="font-size: 16px;">Peut-on l’installer dehors ?</div>
+            <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+          </div>
+          <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .38s cubic-bezier(.2,.7,.3,1), opacity .3s ease;"><div style="padding-bottom: 20px; font-size: 15px; color: #6E655A; line-height: 1.7;">Le fournisseur annonce un indice de protection IP65. Nous reprenons cette annonce sans l’avoir mesurée nous-mêmes ; la documentation de conformité sera vérifiée avant la mise en vente.</div></div>
+        </div>
+      
+        <div style="border-top: 1px solid #E1D8C8;">
+          <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0;" onClick="">
+            <div style="font-size: 16px;">Faut-il une ampoule ?</div>
+            <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+          </div>
+          <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .38s cubic-bezier(.2,.7,.3,1), opacity .3s ease;"><div style="padding-bottom: 20px; font-size: 15px; color: #6E655A; line-height: 1.7;">Non. La LED est intégrée à l’applique et n’est pas remplaçable.</div></div>
+        </div>
+      
+        <div style="border-top: 1px solid #E1D8C8;">
+          <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0;" onClick="">
+            <div style="font-size: 16px;">Quelles sont les dimensions ?</div>
+            <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+          </div>
+          <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .38s cubic-bezier(.2,.7,.3,1), opacity .3s ease;"><div style="padding-bottom: 20px; font-size: 15px; color: #6E655A; line-height: 1.7;">La longueur dépend du modèle : 20, 30, 40 ou 50 cm. La hauteur est de 16 cm et la profondeur de 13 cm sur tous les modèles, d’après les visuels cotés du fournisseur.</div></div>
+        </div>
+      
+        <div style="border-top: 1px solid #E1D8C8; border-bottom: 1px solid #E1D8C8;">
+          <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0;" onClick="">
+            <div style="font-size: 16px;">La lumière est-elle réglable ?</div>
+            <div class="acc-sign" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(0deg);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg></div>
+          </div>
+          <div style="overflow: hidden; max-height: 0px; opacity: 0; transition: max-height .38s cubic-bezier(.2,.7,.3,1), opacity .3s ease;"><div style="padding-bottom: 20px; font-size: 15px; color: #6E655A; line-height: 1.7;">Non. Le fournisseur ne propose qu’une température, le blanc chaud, et n’annonce aucune variation d’intensité.</div></div>
+        </div>
+      
+    </div>
+  </div>
+
+  <!-- AVIS -->
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 48px 26px; text-align: center;">
+    <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 26px;">Avis clients</h2>
+    <div style="font-size: 15px; color: #554C41; line-height: 1.7;">Cette pièce n'a pas encore été notée. Nous ouvrons la boutique, et nous préférons un emplacement vide à des avis achetés.</div>
+    <div style="font-size: 13px; color: #9C9182;">[SECTION AVIS : s'active à la première évaluation vérifiée]</div>
+  </div>
+
+  <!-- CROSS-SELL -->
+  <div style="display: flex; flex-direction: column; gap: 20px; padding: 0 0 44px;">
+    <h2 style="margin: 0 20px; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 26px;">Compléter la pièce</h2>
+    <div style="display: flex; gap: 14px; padding: 0 20px; overflow-x: auto;">
+      
+        <div class="tap" style="flex-shrink: 0; width: 168px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="position: relative; height: 190px; background: #FFFFFF; border: 1px solid #E6DED1; overflow: hidden;">
+            <img src="../../assets/products/ae-1005007059518926/01-b69c2931.jpg" alt="Applique LED noire allumée au-dessus d’un miroir de salle de bain" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 2px;">
+            <div style="font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #8A6220;">Appliques murales</div>
+            <div style="font-size: 14px;">Reflet</div>
+            <div style="font-size: 14px;">PRIX À FIXER</div>
+          </div>
+        </div>
+      
+        <div class="tap" style="flex-shrink: 0; width: 168px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="position: relative; height: 190px; background: #FFFFFF; border: 1px solid #E6DED1; overflow: hidden;">
+            <img src="../../assets/products/ae-1005010305622556/01-79572773.jpg" alt="Applique linéaire noire allumée sur le mur d’une terrasse" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 2px;">
+            <div style="font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #8A6220;">Appliques murales</div>
+            <div style="font-size: 14px;">Linéa</div>
+            <div style="font-size: 14px;">PRIX À FIXER</div>
+          </div>
+        </div>
+      
+        <div class="tap" style="flex-shrink: 0; width: 168px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="position: relative; height: 190px; background: #FFFFFF; border: 1px solid #E6DED1; overflow: hidden;">
+            <img src="../../assets/products/temu-601100366703821/01-cd54259f.png" alt="Abat-jour Atelier 27 décliné en plusieurs coloris ; accessoires électriques non inclus" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 2px;">
+            <div style="font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #8A6220;">Abat-jour</div>
+            <div style="font-size: 14px;">Atelier 27</div>
+            <div style="font-size: 14px;">PRIX À FIXER</div>
+          </div>
+        </div>
+      
+        <div class="tap" style="flex-shrink: 0; width: 168px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="position: relative; height: 190px; background: #FFFFFF; border: 1px solid #E6DED1; overflow: hidden;">
+            <img src="../../assets/products/temu-601103756215229/01-92ab3427.png" alt="Abat-jour blanc Nébuleuse 32 suspendu dans une chambre" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 2px;">
+            <div style="font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #8A6220;">Abat-jour</div>
+            <div style="font-size: 14px;">Nébuleuse 32</div>
+            <div style="font-size: 14px;">PRIX À FIXER</div>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="display: flex; flex-direction: column; gap: 22px; padding: 40px 20px 110px; background: #241F19; color: #C4B9A8;">
+    <div style="font-family: Marcellus, Georgia, serif; font-size: 18px; letter-spacing: 0.3em; color: #EFE7DA;">ESTRORA</div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+      <a href="#" style="color: #C4B9A8; font-size: 14px;">Politique d'expédition</a>
+      <a href="#" style="color: #C4B9A8; font-size: 14px;">Retours et remboursement</a>
+      <a href="#" style="color: #C4B9A8; font-size: 14px;">Conditions générales de vente</a>
+      <a href="#" style="color: #C4B9A8; font-size: 14px;">Mentions légales</a>
+    </div>
+    <div style="font-size: 13px; color: #7A7065; line-height: 1.6;">contact@estrora.com · Lun à ven, 9h à 18h<br>© 2026 Estrora, Rue des Eburons 66, Boîte 01, 4000 Liège</div>
+  </div>
+
+  <!-- BARRE D'ACHAT COLLANTE -->
+  <div style="position: sticky; bottom: 0; z-index: 50; display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: rgba(250,246,239,.97); border-top: 1px solid #E1D8C8; box-shadow: 0 -10px 26px rgba(36,31,25,.08);">
+    <div style="position: relative; width: 52px; height: 52px; background: #FFFFFF; border: 1px solid #E6DED1; flex-shrink: 0;">
+      <div style="position: absolute; left: 50%; top: 14px; transform: translateX(-50%);">
+        <div style="width: 30px; height: 14px; margin: 0 auto; border-radius: 30px 30px 0 0; background: linear-gradient(158deg,#4A4744,#26241F); border: 1px solid #B3A288; border-bottom: none;"></div><div style="width: 30px; height: 4px; margin: 0 auto; border-radius: 50%; background: #D4A65C; opacity: .58;"></div>
+      </div>
+    </div>
+    <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0;">
+      <div style="font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Pivot 350 · 30 cm</div>
+      <div style="font-size: 13px; color: #6E655A;">PRIX À FIXER € · frais affichés au panier</div>
+    </div>
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 50px; padding: 0 22px; background: #241F19; color: #FAF6EF; font-size: 15px; flex-shrink: 0; gap: 10px;" onClick="">Ajouter <span style="opacity:.5;">|</span> PRIX À FIXER €</div>
+  </div>
+
+
+  <!-- MENU PLEIN ECRAN -->
+  
+    <div style="position: fixed; top: 0; left: 0; right: 0; height: 844px; max-height: 100%; z-index: 85; background: #FAF6EF; display: flex; flex-direction: column;">
+      <div style="display: flex; align-items: center; justify-content: space-between; height: 58px; padding: 0 20px; border-bottom: 1px solid #E6DED1; flex-shrink: 0;">
+        <div style="font-family: Marcellus, Georgia, serif; font-size: 18px; letter-spacing: 0.3em;">ESTRORA</div>
+        <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -12px;" onClick="">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </div>
+      </div>
+      <div style="padding: 14px 20px 4px;">
+        <div style="display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 14px; background: #FFFFFF; border: 1px solid #E1D8C8;">
+          <svg width="17" height="17" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A7A63" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg>
+          <input type="text" placeholder="Rechercher une pièce" style="width: 100%; border: none; outline: none; background: transparent; font-family: Jost, sans-serif; font-weight: 300; font-size: 15px; color: #241F19;">
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; padding: 10px 20px 0;">
+        <div class="tap" style="display: flex; align-items: center; height: 56px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 21px;">Suspensions</div>
+        <div class="tap" style="display: flex; align-items: center; height: 56px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 21px;">Appliques murales</div>
+        <div class="tap" style="display: flex; align-items: center; height: 56px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 21px;">Abat-jour</div>
+        <div class="tap" style="display: flex; align-items: center; height: 56px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 21px;">Plafonniers</div>
+        <div class="tap" style="display: flex; align-items: center; height: 56px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 21px;">Inspirations</div>
+      </div>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px; padding: 22px 20px 28px; border-top: 1px solid #E6DED1; font-size: 14px; color: #6E655A;">
+        <div>contact@estrora.com</div>
+        <div>Du lundi au vendredi, 9h à 18h</div>
+      </div>
+    </div>
+  
+
+  <!-- ZOOM -->
+  
+
+  <!-- FEUILLE PANIER -->
+  
+
+</div>
+</body></html>

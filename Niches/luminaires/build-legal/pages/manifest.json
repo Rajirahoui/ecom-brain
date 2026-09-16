@@ -1,0 +1,51 @@
+[
+  {
+    "handle": "mentions-legales",
+    "title": "Mentions légales",
+    "policy": "LEGAL_NOTICE",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/mentions-legales.html",
+    "bytes": 21998
+  },
+  {
+    "handle": "conditions-generales-de-vente",
+    "title": "Conditions générales de vente",
+    "policy": "TERMS_OF_SALE",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/conditions-generales-de-vente.html",
+    "bytes": 23884
+  },
+  {
+    "handle": "conditions-de-service",
+    "title": "Conditions de service",
+    "policy": "TERMS_OF_SERVICE",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/conditions-de-service.html",
+    "bytes": 25030
+  },
+  {
+    "handle": "politique-de-confidentialite",
+    "title": "Politique de confidentialité",
+    "policy": "PRIVACY_POLICY",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/politique-de-confidentialite.html",
+    "bytes": 9790
+  },
+  {
+    "handle": "politique-d-expedition",
+    "title": "Politique d'expédition",
+    "policy": "SHIPPING_POLICY",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/politique-d-expedition.html",
+    "bytes": 1262
+  },
+  {
+    "handle": "politique-de-retour-et-remboursement",
+    "title": "Politique de retour et de remboursement",
+    "policy": "REFUND_POLICY",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/politique-de-retour-et-remboursement.html",
+    "bytes": 1584
+  },
+  {
+    "handle": "coordonnees",
+    "title": "Coordonnées",
+    "policy": "CONTACT_INFORMATION",
+    "path": "/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/08f1e87c-4f63-4976-b32b-f0a85cb80a3b/scratchpad/pages/coordonnees.html",
+    "bytes": 492
+  }
+]

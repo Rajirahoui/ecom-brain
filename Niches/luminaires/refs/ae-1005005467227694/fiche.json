@@ -1,0 +1,189 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005005467227694",
+  "titre": "Lampes suspendues rétro industrielles colorées Restaurant cuisine maison plafonniers Vintage suspendus abat-jour lampes décoratives",
+  "prix": "13,89€",
+  "prix_barre": "",
+  "vendeur": "The Lighting World Store",
+  "specs": [
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Méthode d'installation",
+      "valeurs": [
+        "autonome"
+      ]
+    },
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "249-2000"
+      ]
+    },
+    {
+      "nom": "Lieu",
+      "valeurs": [
+        "Salon,étude,Chambre principale,d'autres chambres,Hall de l'hôtel,Chambre d'hôtel"
+      ]
+    },
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "BLANC,noir,vert,GRIS,Bleu,Jaune,Rose"
+      ]
+    },
+    {
+      "nom": "Est-ce un appareil intelligent",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Techniques",
+      "valeurs": [
+        "peint"
+      ]
+    },
+    {
+      "nom": "Nombre de sources lumineuses",
+      "valeurs": [
+        "1"
+      ]
+    },
+    {
+      "nom": "Terminer",
+      "valeurs": [
+        "Nickel brossé"
+      ]
+    },
+    {
+      "nom": "Type de base",
+      "valeurs": [
+        "E27d"
+      ]
+    },
+    {
+      "nom": "Type d'installation",
+      "valeurs": [
+        "Pendentif en cordon"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Lampes suspendues"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "Ampoules LED"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce,CQC,CEM,FCC,Gs,Tension de déclenchement de la protection (LVD),s'il te plaît,ROHS,oui,UL,VDE,CEA"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "courant alternatif"
+      ]
+    },
+    {
+      "nom": "Est à intensité variable",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Zone d'éclairage",
+      "valeurs": [
+        "5-10 mètres carrés"
+      ]
+    },
+    {
+      "nom": "Type de commutateur",
+      "valeurs": [
+        "Interrupteur à bouton"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "220 V"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Body Color",
+      "valeurs": [
+        "Style B-Green",
+        "Black",
+        "Blue",
+        "Green",
+        "Pink",
+        "White",
+        "Yellow",
+        "Grey",
+        "Style B-Grey",
+        "Style B-Yellow",
+        "Style B-Pink",
+        "Style B-Blue"
+      ]
+    },
+    {
+      "nom": "Size",
+      "valeurs": [
+        "No Bulb",
+        "Warm Light",
+        "White Light",
+        "Tricolor Light"
+      ]
+    },
+    {
+      "nom": "Color",
+      "valeurs": [
+        "1pcs"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005005467227694.html",
+  "recupere_le": "2026-09-15",
+  "images": {
+    "galerie": 6,
+    "variantes": 12,
+    "description": 25
+  }
+}

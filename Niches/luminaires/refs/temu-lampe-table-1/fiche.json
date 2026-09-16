@@ -1,0 +1,206 @@
+{
+  "plateforme": "temu",
+  "id": "601103831950069",
+  "titre": "1 Lampe de Bureau, Lampe de Table, Lampe Décorative d'Intérieur, Lampe de Bureau Sans Fil, Lampe de Bureau Rechargeable, Lampe de Lecture, Lampe de Bureau, pour Bureau, Bureau, Chambre à Coucher, Lampe d'Halloween, Lampe de Bar, Lampe de Restaurant, Lampe Cadeau, Lampe de Bureau de Luxe",
+  "prix": "12,27€-18,26€",
+  "vendus": 10000,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Type de lampe",
+      "valeurs": [
+        "Banquier"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Forme de l'abat-jour",
+      "valeurs": [
+        "Tambouriner"
+      ]
+    },
+    {
+      "nom": "Thème",
+      "valeurs": [
+        "Espace"
+      ]
+    },
+    {
+      "nom": "Matériel",
+      "valeurs": [
+        "Métal",
+        "Plastique",
+        "Fer"
+      ]
+    },
+    {
+      "nom": "Accessoires inclus",
+      "valeurs": [
+        "Aucun accessoire",
+        "Câble"
+      ]
+    },
+    {
+      "nom": "Méthode d'éclairage",
+      "valeurs": [
+        "Ajustable"
+      ]
+    },
+    {
+      "nom": "Type de finition",
+      "valeurs": [
+        "Brossé"
+      ]
+    },
+    {
+      "nom": "Type de chambre",
+      "valeurs": [
+        "Bureau"
+      ]
+    },
+    {
+      "nom": "Type de finition métal",
+      "valeurs": [
+        "Brossé"
+      ]
+    },
+    {
+      "nom": "Motifs",
+      "valeurs": [
+        "Couleur unie"
+      ]
+    },
+    {
+      "nom": "Usages recommandées",
+      "valeurs": [
+        "En lisant"
+      ]
+    },
+    {
+      "nom": "Type d'interrupteur",
+      "valeurs": [
+        "Touche"
+      ]
+    },
+    {
+      "nom": "Méthode de contrôle",
+      "valeurs": [
+        "Tactile"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Alimenté par pile (pas de prise)"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Batterie rechargeable"
+      ]
+    },
+    {
+      "nom": "Batterie rechargeable",
+      "valeurs": [
+        "Batterie au lithium"
+      ]
+    },
+    {
+      "nom": "Marque",
+      "valeurs": [
+        "Kexinlighting"
+      ]
+    },
+    {
+      "nom": "Contient une source de lumière",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Est-ce vendu avec une télécommande ?",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Mode de couleur",
+      "valeurs": [
+        "Changement de lumière tricolore"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "WA8106034"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: 1 PC Argent"
+      ],
+      "prix": "18,13€",
+      "stock": 222,
+      "image": "https://img.kwcdn.com/product/fancy/3554222e-98b4-4e5c-a5df-1b0036c09d79.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 1 Pièce D'or"
+      ],
+      "prix": "12,27€",
+      "stock": 106,
+      "image": "https://img.kwcdn.com/product/fancy/4fd1c557-af02-42c7-8a29-8f71cf5f0531.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 1 PC Rouge"
+      ],
+      "prix": "18,26€",
+      "stock": 196,
+      "image": "https://img.kwcdn.com/product/fancy/048d044c-3936-4c58-a652-3d9c5d19dbfc.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 1 PC Blanc"
+      ],
+      "prix": "12,36€",
+      "stock": 34,
+      "image": "https://img.kwcdn.com/product/fancy/219c6d14-3a5c-4ecf-96eb-a5f70ecbff60.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 1 PC Noir"
+      ],
+      "prix": "12,35€",
+      "stock": 14,
+      "image": "https://img.kwcdn.com/product/fancy/e188dc06-c5bc-4a7a-be35-65d6d8361188.jpg"
+    }
+  ],
+  "url_source": "https://share.temu.com/BPTUFVZOr7B",
+  "recupere_le": "2026-09-13",
+  "images": {
+    "galerie": 17,
+    "variantes": 5,
+    "description": 0
+  }
+}

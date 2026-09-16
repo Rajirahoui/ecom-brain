@@ -1,0 +1,2339 @@
+{
+ "genere": "2026-09-11",
+ "source": "raw/reddit-transport-chat-2026-09-11, raw/reddit-vie-de-chat-2026-09-11",
+ "regle": "un moment = une scene reelle. Ne jamais presenter ces verbatims comme vecus par nous.",
+ "familles": {
+  "lien-et-calins": 28,
+  "reveil-et-nuit": 26,
+  "poils-et-brossage": 20,
+  "sommeil-et-territoire": 19,
+  "gamelle": 16,
+  "fatigue-de-l-humain": 13,
+  "veto-et-sante": 12,
+  "meteo-et-saisons": 11,
+  "transport-et-sac": 8,
+  "betises-et-degats": 6
+ },
+ "moments": [
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 947,
+   "texte": "Mon chat pose ses deux pattes sur ma peau et commence à appuyer alternativement avec ses petites griffes, exactement comme quand il tète sa maman. Il ronronne en même temps. Vos chats font ça aussi?",
+   "sub": "chats",
+   "fil": "Est-ce que votre chat fait ceci ?",
+   "url": "https://www.reddit.com/r/chats/comments/1w2p4m3/estce_que_votre_chat_fait_ceci/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 799,
+   "texte": "Coucou tout le monde, j'ai adopté un petit chaton de 3 mois il y a une semaine et son premier rendez-vous véto approche ... Je ne sais absolument pas quel nom lui donner, alors si sa petite frimousse vous inspiré, n'hésitez pas à partager :) C'est un petit male très joueur, une vraie pile électrique, très curieux et téméraire, mais aussi très câlin quand il choisit de l'être :) Merci !",
+   "sub": "chats",
+   "fil": "A la recherche d'un prénom pour mon chat",
+   "url": "https://www.reddit.com/r/chats/comments/1dvsiaa/a_la_recherche_dun_prénom_pour_mon_chat/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 381,
+   "texte": "Il y a un peu plus d'un an, je tombais amoureuse de mon chéri et de sa chipie. Entre elle et moi, ça a été le coup de foudre ! Elle m'a tout de suite couverte de câlins et m'a donné beaucoup d'affection. Depuis, je n'ai plus peur des chats ! Je n'avais jamais pensé pouvoir autant aimer une minette &lt;3",
+   "sub": "chats",
+   "fil": "Elle a atténué ma phobie des chats",
+   "url": "https://www.reddit.com/r/chats/comments/1v2g7ks/elle_a_atténué_ma_phobie_des_chats/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 321,
+   "texte": "Photo 1 Azrael 7ans qui dort sur moi Photo 2 Azrael à qqs jours, dans ma main Vous l'aurez compris il est né sous mes yeux et a toujours vécu avec moi, depuis sa venue au monde. C'est mon chat d'amour 😻",
+   "sub": "chats",
+   "fil": "Le câlin d'Azrael 😻",
+   "url": "https://www.reddit.com/r/chats/comments/1vvbhwk/le_câlin_dazrael/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 131,
+   "texte": "Bonjour. Dans mon village il y a un chat roux dès qu'il me vois il me cours après, il me suit partout,il saute et tout 'fin il a l'air content. Et il a pas de collier. Est-ce que je devrais m'en méfier ou pas ?",
+   "sub": "chats",
+   "fil": "J'ai un léger doute.",
+   "url": "https://www.reddit.com/r/chats/comments/1kp329v/jai_un_léger_doute/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 103,
+   "texte": "Bonjour, Ce matin, mon chat de 5 ans est rentré (il a accès à l’extérieur) et je l’ai trouvé comme ça, avec une dent qui sort de sa bouche et il ne ferme plus la bouche. Il mange, ronronne, joue, se fait câliner… on dirait qu’il n’a pas de douleur, c’est très étrange. Je prévoie de l’emmener chez le vétérinaire mais auriez vous une idée de ce qui s’est passé ? Une bagarre peut être ?",
+   "sub": "chats",
+   "fil": "Dent qui ressort?",
+   "url": "https://www.reddit.com/r/chats/comments/1kn2rwz/dent_qui_ressort/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 42,
+   "texte": "alors, j'ai 4 chats, et j'en ai eu d'autres. Les bonnes cages existent, et si jamais tu as peur (ce qui est raisonnable), tu peux toujours garder la main sur la porte et un autre côté. Il ne faut pas s'amuser à laisser l'animal seul, ou ouvrir pour le câliner (surtout sur les quais)",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 16,
+   "texte": "Un truc qu'on ne sait pas toujours Un chat se rentre par l'arrière c'est-à-dire le cul en premier. C'est ma véto et amie qui m'avait appris ça. Mais ça n'empêche que j'en ai une qui de base est 'feral' et qui maintenant même si elle adore les câlins ne se laissera jamais mettre dans une caisse de transport. Quelque soient les moyens employés. Pour elle ça sera Gabapentine.",
+   "sub": "chats",
+   "fil": "Chat difficile à mettre dans sa cage de voyage...Help",
+   "url": "https://www.reddit.com/r/chats/comments/1po21tw/chat_difficile_à_mettre_dans_sa_cage_de_voyagehelp/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 16,
+   "texte": "Normalement pas de sortie avant deux à trois semaines le temps que le chat ait exploré son intérieur et commencé à repérer les nouvelles odeurs. Et mis les siennes pour s'approprier le territoire. Pour l'aider il y a éventuellement les diffuseurs mais surtout votre présence si elle a besoin. Ne pas la forcer à faire des trucs (câlin, jeu etc) pour ne pas la stresser.",
+   "sub": "chats",
+   "fil": "Déménagement avec un chat âgée",
+   "url": "https://www.reddit.com/r/chats/comments/1tozmdw/déménagement_avec_un_chat_âgée/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 11,
+   "texte": "Bonsoir ! Mon chat se cache souvent sous les draps de mon lit, elle dort ou alors se pose juste comme n’importe où Elle ronronne toute seule et se laisse approcher sans problème Quelqu’un a un chat qui fait la même chose ? Une explication ? Merci d’avance ☺️🙏🏻",
+   "sub": "chats",
+   "fil": "Pourquoi mon chat se cache sous mes draps ?",
+   "url": "https://www.reddit.com/r/chats/comments/1qv36ue/pourquoi_mon_chat_se_cache_sous_mes_draps/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 10,
+   "texte": "Depuis son retour du véterinaire (ou il est resté 4 jrs), mon chat a repris quelques habitudes de quand il était bébé. Il ronronne un peu plus, mange mes doigts plus souvent, \"parle\" plus, et... mange mes cables. (Plus gênant que le reste) &#x200B; &#x200B; Est-ce normal?",
+   "sub": "chats",
+   "fil": "Mon chat a un peu régressé depuis le veto... normal?",
+   "url": "https://www.reddit.com/r/chats/comments/1u6dgji/mon_chat_a_un_peu_régressé_depuis_le_veto_normal/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 5,
+   "texte": "Il faut compter 4 heures pour mettre mon chat dans la boîte. Quand il rentre dedans, il regarde en mode « tu as trahi ma confiance ». Chez la veto où on allait avant, il se débattait, en général on faisait le minimum de soins. Je suis passée au veto à domicile, déjà ça se passe bien, il est beaucoup plus calme.",
+   "sub": "chats",
+   "fil": "Ça se passe comment vos chats chez le vétérinaire ?",
+   "url": "https://www.reddit.com/r/chats/comments/1g83t4d/ça_se_passe_comment_vos_chats_chez_le_vétérinaire/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Wah, si on nourrissait mon chat à chaque fois qu'il miaule il pèserais au moins 20kg 🤣 ça partait sans doute d'une bonne attention mais il vaux mieux laissé son animal quel qui soit à quelqu’un qui si connais un minimum et en qui on as confiance",
+   "sub": "chats",
+   "fil": "Propriétaires de chats : avez vous eu de mauvaises expériences en laissant votre chat à quelqu'un pendant vos vacances ?",
+   "url": "https://www.reddit.com/r/chats/comments/1u47by3/propriétaires_de_chats_avez_vous_eu_de_mauvaises/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Vraiment désolé pour toi et sincères condoléances. Mon chat a le même prénom, il aura une triple dose de câlins ce soir. Soit fort.",
+   "sub": "france",
+   "fil": "Mon chat est mort brutalement hier et je n'arrive pas m'en sortir",
+   "url": "https://www.reddit.com/r/france/comments/1gfiqzf/mon_chat_est_mort_brutalement_hier_et_je_narrive/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Je dirais déjà change de véto. Un véto qui refuse de soigner un animal souffrant sous prétexte que t'es pas son propriétaire ça n'inspire pas confiance. Je connais des personnes qui ont fait soigner des chats trouvés. Le véto n'a jamais rien trouvé à y redire. Sinon l'association de protección animale du coin doit pouvoir t'aider. Donne-nous des nouvelles de ce pauvre chat.",
+   "sub": "france",
+   "fil": "Véto pour un chat qui n'est pas à moi?",
+   "url": "https://www.reddit.com/r/france/comments/htcwo1/véto_pour_un_chat_qui_nest_pas_à_moi/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "Je donne du Ziggy aussi à mes chats. Ils vont très bien (8 et 11 ans). Les vétos sont aussi des VRP des marques qu’ils vendent. Ils touchent des commissions et ne sont pas digne de confiance à ce niveau.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "* Roucaille. (Saucisse). * Chalacon. * Purrpura. * Pacharli. * Chtouille. (Parce que j'ai déjà plus d'inspiration et c'était déjà pas ouf à la base) * Patounet * Leboncoin (j'appelle mon chat comme ça quand il est chiant et que j'envisage de le donner)",
+   "sub": "AskFrance",
+   "fil": "Comment appelleriez vous ce chat ? Style jeu de mot etc.. pas de caramel ou simba",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1jnmkcf/comment_appelleriez_vous_ce_chat_style_jeu_de_mot/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "Le mieux c'est souvent de le laisser dans son environnement avec quelqu'un qui passe le voir plutot que de le déplacer, le changement de lieu c'est ce qui angoisse le plus ces chats là. Une personne qui vient un moment chaque jour pour une présence et des câlins ça le rassure",
+   "sub": "chats",
+   "fil": "Chat stressé en l'absence de compagnie - que faire de plus ?",
+   "url": "https://www.reddit.com/r/chats/comments/1v3u1n1/chat_stressé_en_labsence_de_compagnie_que_faire/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 2,
+   "texte": "Hello petit sondage sur la personnalité de votre chat : Mon chat était tout gris aux poils mi longs très câlins et ronron assez peureux et anxieux Et vous ? Est ce vrai que les 3 couleurs ont un salle caractère ? Ou complément faux ? Merci",
+   "sub": "chats",
+   "fil": "Personnalité et couleur de votre chat",
+   "url": "https://www.reddit.com/r/chats/comments/1vrnbjr/personnalité_et_couleur_de_votre_chat/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Trop content que cette merveilleuse petite boule de tendresse soit enfin dans son home sweet home et qu'elle soit submergé par les câlins et votre amour. Pour ce qui est du coryza, c'est courant surtout dans les lieux où il y a beaucoup de chats. Les problèmes que vous avez rencontré sont sûrement dû au fait des problèmes d'inondation et qu'ils ont paré au plus pressé.",
+   "sub": "chats",
+   "fil": "Chat chez le vétérinaire le lendemain de l’adoption à la SPAA",
+   "url": "https://www.reddit.com/r/chats/comments/1rknfu3/chat_chez_le_vétérinaire_le_lendemain_de/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Oh merde pauvre chou :( un veto qui passe a la maison peut-etre ? Je sais pas si y’en a dans Paris. Mon chat est assez stressed aussi donc j’ai une veto qui passe en visite au besoin et ça marche bien. Bon courage, j’espère que tu as/vas vite trouver une solution. Un gros calin à ta chatoune de ma part",
+   "sub": "france",
+   "fil": "Le vétérinaire ne veut pas me vendre un médicament pour mon chat parce que l'ordonnance n'est pas la sienne... C'est normal ?",
+   "url": "https://www.reddit.com/r/france/comments/zlz3yl/le_vétérinaire_ne_veut_pas_me_vendre_un/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "J'en pense que je ferai d'avantage confiance aux charcutiers pour gérer le problème des chats qu'aux chasseurs. Le problème est réel, il y'a plein de solutions législatives pour le pallier. Les chasseurs sont des ordures incompétentes et les derniers à qui je ferai confiance pour respecter la nature et les animaux, sauvages ou domestiques...",
+   "sub": "france",
+   "fil": "Le président des chasseurs propose de piéger les chats qui se trouvent à plus de 300 mètres des habitations (vidéo)",
+   "url": "https://www.reddit.com/r/france/comments/ghyprx/le_président_des_chasseurs_propose_de_piéger_les/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 1,
+   "texte": "Bonjour, Depuis toujours (26 ans) je dis que mes chats font des patapons lorsqu'il ronronnent en malaxant quelque chose (ventre, coussin, plaid) avec leur griffes. MAIS il semblerait que ce terme n'existe pas et que les gens appellent ça autrement ? Si oui comment ?",
+   "sub": "AskFrance",
+   "fil": "Comment appelez vous un chat qui ronronne en malaxant avec ses griffes ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/18l56ke/comment_appelez_vous_un_chat_qui_ronronne_en/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 4113,
+   "texte": "Aww poor kitty, must have been super stressful for the both of you.. Non-cat people don’t really understand that when a cat is in “i-am-pissed” mode they REALLY don’t want to be cuddled or touched or consoled in anyway and the best thing you can do sometimes is let them stew.",
+   "sub": "cats",
+   "fil": "Warning— if you’re flying with your cat",
+   "url": "https://www.reddit.com/r/cats/comments/17g7aqy/warning_if_youre_flying_with_your_cat/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "fil",
+   "score": 2754,
+   "texte": "I was considering bringing her but I know how stressful moves are for cats. She’s going to be a little over one year old by the time of the vacation. I don’t really trust places like pet hotels or vets to take good care of her. Should I just bring her with me? Cat tax included",
+   "sub": "cats",
+   "fil": "What should I do for my cat while I’m gone for a 5 day vacation 2 hours away?",
+   "url": "https://www.reddit.com/r/cats/comments/13691jr/what_should_i_do_for_my_cat_while_im_gone_for_a_5/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 2398,
+   "texte": "This is so hard to read since I had to surrender my two cats when I became homeless. They were so affectionate and used to follow me around my one-bed flat, snuggle under the duvet with me, and express deep concern when I took a bath. They were 6 when I surrendered them, so I just hope they found a happy home 😭",
+   "sub": "cats",
+   "fil": "Next month, I’m moving abroad with my cat (15h flight). Some people said that it’s animal abuse, that she’ll suffer, and I should rehome her instead. Please tell me I’m doing the right thing !",
+   "url": "https://www.reddit.com/r/cats/comments/10zonyb/next_month_im_moving_abroad_with_my_cat_15h/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "fil",
+   "score": 1603,
+   "texte": "She's the best girl. Her behaviour is great. She plays alot, cuddles and enjoys hanging out with me. Except for being constantly hungry and meowing for food she's the perfect cat. But, she is terrified of leaving my apartment, even the hallways scare her. I tried the leash, she hates it. I tried a backpack carrier and I've never seen her more terrified. Should I just leave her be?",
+   "sub": "CatTraining",
+   "fil": "My rescue cat hates leaving the apartment",
+   "url": "https://www.reddit.com/r/CatTraining/comments/1jbcsk3/my_rescue_cat_hates_leaving_the_apartment/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 1052,
+   "texte": "You need to ask for gabapentin. I would be willing to bet the wipes were some Feliway type compound. Since they are pheromone based, all it takes is for a more dominant odour to overpower them and make them useless. We tried those with our older cat. They did not work well enough for us to trust them. Our vet gave us a prescription of gabapentin to settle her down for Vet visits.",
+   "sub": "cats",
+   "fil": "Warning— if you’re flying with your cat",
+   "url": "https://www.reddit.com/r/cats/comments/17g7aqy/warning_if_youre_flying_with_your_cat/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 196,
+   "texte": "People really take the jokes about how “cats don’t care” way too seriously because of course cats like their owners (usually lol) and absolutely have feelings. Our cat pouted for 8 hours after we picked him up from being boarded when we went to the cottage for 10 days one year, but then when he was done ignoring us, he went back to cuddling with my dad and following him around everywhere.",
+   "sub": "cats",
+   "fil": "Next month, I’m moving abroad with my cat (15h flight). Some people said that it’s animal abuse, that she’ll suffer, and I should rehome her instead. Please tell me I’m doing the right thing !",
+   "url": "https://www.reddit.com/r/cats/comments/10zonyb/next_month_im_moving_abroad_with_my_cat_15h/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 135,
+   "texte": "She's safer off the balcony anyway. Depending on where you moved, birds of prey can swipe cats from balconies. Also I've never trusted a cat to not have the overwhelming urge to make a stupid jump one day.",
+   "sub": "cats",
+   "fil": "UPDATE : A few months ago my family told me it was animal abuse to move abroad with my cat (15hours flight). Reddit told me to get my shit together and take her with me. Well, here’s Pistachio, happily watching over her new city and proving all my family wrong !",
+   "url": "https://www.reddit.com/r/cats/comments/13hpi0j/update_a_few_months_ago_my_family_told_me_it_was/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 111,
+   "texte": "I’ve moved cats internationally a few times, nearly always taking them on as my carry-on bag. Poor babies hated it, but the alternative would have been far worse and, frankly, I simply don’t trust airlines with delicate cargo as checked luggage. Musical instruments and pets come with me (obviously not both on the same flight!)",
+   "sub": "cats",
+   "fil": "After 9 years, a cat lost by an airline was found at the car rental park in the airport",
+   "url": "https://www.reddit.com/r/cats/comments/1drgufk/after_9_years_a_cat_lost_by_an_airline_was_found/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 93,
+   "texte": "You just have to push through it, the same way a toddler has to be forced to eat vegetables. Alternatively you'd need a second person to hold your cat on a leash with a harness, while in the car and between the parking space and the vet. And pray that person can be trusted to not let go of the leash because they're doomscrolling Instagram at the same time.",
+   "sub": "CatAdvice",
+   "fil": "How do I get a cat to the vet if said cat will not tolerate a carrier?",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1rrl3j4/how_do_i_get_a_cat_to_the_vet_if_said_cat_will/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 61,
+   "texte": "I put my Maine Coon in a large dog kennel and we drove from AZ to WV. He had drugs for the drive which did seem to help. The worse thing that happened was when I arrived at our hotel halfway across the country and learned that for them...Pet Friendly means dogs only. So call the actual hotel first, don't trust their website.",
+   "sub": "CatAdvice",
+   "fil": "Cat who cannot fly in-cabin - would you fly cargo or drive 4 days?",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1nmt70n/cat_who_cannot_fly_incabin_would_you_fly_cargo_or/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 45,
+   "texte": "Yes, they will often do that. It freaked my cat out and the TSA agent almost got smacked. Do that asking for a private room screen for purr.",
+   "sub": "cats",
+   "fil": "We’re moving tomorrow. Cats have no clue they’ll be cruising on the plane with us…",
+   "url": "https://www.reddit.com/r/cats/comments/1t45dp8/were_moving_tomorrow_cats_have_no_clue_theyll_be/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 39,
+   "texte": "Also I've never trusted a cat to not have the overwhelming urge to make a stupid jump one day. I had to catch my cat on the fly once when she tried to go after a pigeon. Since then it's closed windows even in the hottest of summers until I can afford a cat-proof net (hopefully soon).",
+   "sub": "cats",
+   "fil": "UPDATE : A few months ago my family told me it was animal abuse to move abroad with my cat (15hours flight). Reddit told me to get my shit together and take her with me. Well, here’s Pistachio, happily watching over her new city and proving all my family wrong !",
+   "url": "https://www.reddit.com/r/cats/comments/13hpi0j/update_a_few_months_ago_my_family_told_me_it_was/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 35,
+   "texte": "I think she had a mental image of the kitty purring and curled up in my lap. Um. Not so much",
+   "sub": "cats",
+   "fil": "Warning— if you’re flying with your cat",
+   "url": "https://www.reddit.com/r/cats/comments/17g7aqy/warning_if_youre_flying_with_your_cat/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 35,
+   "texte": "I have one cat that freaks out right up until she gets put in my lap, then it’s a purr fest. She remains in her flexible carrier the whole time but if she can feel me then she’s happy and relaxed.",
+   "sub": "cats",
+   "fil": "Help needed : Is this serious for a year old male cat while car rides? I am a new cat parent.",
+   "url": "https://www.reddit.com/r/cats/comments/1deus0b/help_needed_is_this_serious_for_a_year_old_male/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 30,
+   "texte": "lol my cat is a weirdo. We take him to the vet and literally the whole time he just purrs and tries to rub his head onto the vets hand ... even when they shove the thermometer up his butt! The only thing he hates/stresses him out is the car ride and being transported outside.",
+   "sub": "cats",
+   "fil": "Kitten (that's his name) did NOT enjoy his day at the Vet. He wouldn't let go of me on the way home.",
+   "url": "https://www.reddit.com/r/cats/comments/586yde/kitten_thats_his_name_did_not_enjoy_his_day_at/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 25,
+   "texte": "The best part was our other cat, a particularly attractive tabby, was a HUGE priss. The Maine coon was constantly trying to cuddle and be buddies, but mr.prissycat would just give him disgusted glares and walk away.",
+   "sub": "cats",
+   "fil": "My Maine Coon doesn't lick/clean himself as much as he is supposed to, which caused him to get extremely knotted. I went to the vet with a large cat and left with a small lion",
+   "url": "https://www.reddit.com/r/cats/comments/27fl06/my_maine_coon_doesnt_lickclean_himself_as_much_as/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "fil",
+   "score": 20,
+   "texte": "When my cat cuddles and sleeps next to me he likes to press his head on me and/or tuck his face in somewhere. He loves it when my hand is cupping his face. (I call him a “reverse face-hugger”) Is this normal behavior?",
+   "sub": "catcare",
+   "fil": "Headbutts and cuddles or head pressing?",
+   "url": "https://www.reddit.com/r/catcare/comments/10ta4dz/headbutts_and_cuddles_or_head_pressing/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 19,
+   "texte": "With a leash? Whenever I walk my dogs and the cat decides to come out he'll stalk/follow us the entire time. I have to keep an eye on him though because he'll get bored and wander off. Then he'll sit in the woods and meow because he doesn't know how to get home. I don't know why he follows our dogs. He doesn't follow me, lol.",
+   "sub": "cats",
+   "fil": "Got jealous of how dog owners can go places with their dogs. So bought a front cat carrier, but Bender and Sketch were not amused. Now we just use it to clip their nails. #crazycatlady #lovemyfurrysons",
+   "url": "https://www.reddit.com/r/cats/comments/5wa7be/got_jealous_of_how_dog_owners_can_go_places_with/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 14,
+   "texte": "Trust your cats! As long as they're cuddled up in their carriers with their blanket/toys, they definitely calm down. Just don't take them out to \"see the sights\" because that would just rile them up. Also like another poster suggested, have their carriers out and around them days before.",
+   "sub": "cats",
+   "fil": "Need help! I am about to move 5 hours away. I have 6 cats! Any advice with keeping them calm during travel? I heard vets can give them meds to make them sleep, but my vet said it would cost $400, which I cant do. Anything I can safely give them myself that will calm them/help them sleep through it?",
+   "url": "https://www.reddit.com/r/cats/comments/yg7ehb/need_help_i_am_about_to_move_5_hours_away_i_have/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 14,
+   "texte": "Yeah, we got him from a breeder and the vet said that he is pretty sure the cat was inbred. It was the vet's idea that he is inbred, not ours. One of the few cats that purrs while getting a rectal thermometer and shots haha edit- just to be clear, we did not buy an inbred cat intentionally, but we were told that this is a common problem with Maine Coon breeders",
+   "sub": "cats",
+   "fil": "My Maine Coon doesn't lick/clean himself as much as he is supposed to, which caused him to get extremely knotted. I went to the vet with a large cat and left with a small lion",
+   "url": "https://www.reddit.com/r/cats/comments/27fl06/my_maine_coon_doesnt_lickclean_himself_as_much_as/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 12,
+   "texte": "I would definitely call ahead and see if they can be put in a room for the screening. I wouldn’t trust my cats loose in an airport either",
+   "sub": "CatAdvice",
+   "fil": "Would You Drive 12 Hours or Fly 1.5 Hours With a Cat?",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1vufo2j/would_you_drive_12_hours_or_fly_15_hours_with_a/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 12,
+   "texte": "Same! My cat is very demanding. Sounds similar to OP except he loves to cuddle. But it can be very stressful/annoying. He's always in my face and demanding things. Ignoring him does work, but it requires my strongest poker face...",
+   "sub": "CatAdvice",
+   "fil": "My cat stresses me out more then brings me joy. I am a cat lover. Had them my whole life. This particular cat is more work then any I have ever had and doesn’t even cuddle. I am very torn between rehoming him or just getting used to him because I care about the little guy, he is just so demanding.",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/120vls8/my_cat_stresses_me_out_more_then_brings_me_joy_i/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 11,
+   "texte": "Kids are dicks too sometimes, I wouldnt trust them with my cat.",
+   "sub": "CatAdvice",
+   "fil": "Walking my kitten on harness at kids park",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1jh9uux/walking_my_kitten_on_harness_at_kids_park/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "fil",
+   "score": 10,
+   "texte": "I’ve seen soft carriers and hard carriers of different styles and wondered what the experts prefer for their own pets. Also, is it better to get each animal it’s own carrier or a single carrier big enough to allow two nervous cats/dogs to cuddle? I’m just curious about your opinions on the topic.",
+   "sub": "AskVet",
+   "fil": "Vets: What kind of carrier do you prefer for cats and small dogs?",
+   "url": "https://www.reddit.com/r/AskVet/comments/mglyou/vets_what_kind_of_carrier_do_you_prefer_for_cats/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 10,
+   "texte": "I did the same. Adopted bonded, older sisters who cuddle with eachother all day long and found a super reliable cat sitter they like.",
+   "sub": "travel",
+   "fil": "I want a cat but feel like I travel too often. Frequent travelers with pets, how do you handle this?",
+   "url": "https://www.reddit.com/r/travel/comments/1giso4x/i_want_a_cat_but_feel_like_i_travel_too_often/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "Poor kitty looks traumatized. Kitten deserves lots of cuddles.",
+   "sub": "cats",
+   "fil": "Kitten (that's his name) did NOT enjoy his day at the Vet. He wouldn't let go of me on the way home.",
+   "url": "https://www.reddit.com/r/cats/comments/586yde/kitten_thats_his_name_did_not_enjoy_his_day_at/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "ok-place keep doing this! it took like…over a year but one of our cats went to flailing anytime he was picked up, to now he will purr and bonk his head against my neck and make lil bread on my shoulder! it was so worth the wait.",
+   "sub": "CatAdvice",
+   "fil": "tried getting cat into carrier and now worried i severely f'd up",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1vbwqbw/tried_getting_cat_into_carrier_and_now_worried_i/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "My cat won't use the litter box unless I am in the room with her. Just flat out won't. Will wake me up in the middle of the night to go potty. She is a rescue and I guess feels safer with someone she trusts having her back.",
+   "sub": "CatAdvice",
+   "fil": "My cat wont use the bathroom. Im at my wits end (we’ve been to the vet multiple times)",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1mf365q/my_cat_wont_use_the_bathroom_im_at_my_wits_end/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 8,
+   "texte": "Oh 100%. It’s been less than a week now and he’s acting like he’s known us for 10 years. Not shy at all. When he came home the first thing he did was sprawl out on the couch, cuddle and lick us and then he ran around playing with his new cat tower and toys. Though it could be because Devon Rex are very dog like cats.",
+   "sub": "cats",
+   "fil": "My kitten Gizmo, an hour into the car ride home. The day we first got him. Slept on my lap the whole way.🩷✨",
+   "url": "https://www.reddit.com/r/cats/comments/1ne6jwe/my_kitten_gizmo_an_hour_into_the_car_ride_home/"
+  },
+  {
+   "famille": "lien-et-calins",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 8,
+   "texte": "I understand you mean well, but you need to honor your commitment to this cat. I’ve had my cat since a kitten and she’s four and just started rarely cuddling with me. Some cats like cuddles, some don’t. But a year isn’t very long for him to really get to know you and relax and be himself.",
+   "sub": "CatAdvice",
+   "fil": "My cat stresses me out more then brings me joy. I am a cat lover. Had them my whole life. This particular cat is more work then any I have ever had and doesn’t even cuddle. I am very torn between rehoming him or just getting used to him because I care about the little guy, he is just so demanding.",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/120vls8/my_cat_stresses_me_out_more_then_brings_me_joy_i/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 28,
+   "texte": "Bonjour et bonne année. J'avais une question concernant un comportement de mon chat qui est un peu chiant. Je veille toujours que sa gamelle soit pleine la nuit, comme ça s'il a faim il peut manger. Mais depuis quelque temps, ce con me réveille la nuit pour que je l'amène à sa gamelle et je le regarde manger. :')",
+   "sub": "chats",
+   "fil": "Réveillé par mon chat.",
+   "url": "https://www.reddit.com/r/chats/comments/1q2mpkz/réveillé_par_mon_chat/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "Essayez de laisser la cage de transport ouverte toute la nuit pendant quelques jours avant le voyage. Laissez-la ouverte et placez-y un petit jouet ou une couverture qu'il apprécie. Laissez le chat l'explorer à son aise, y entrer et en sortir librement, sans le forcer. D'ici vendredi, ce ne sera plus un problème (enfin, on l'espère !).",
+   "sub": "chats",
+   "fil": "Chat difficile à mettre dans sa cage de voyage...Help",
+   "url": "https://www.reddit.com/r/chats/comments/1po21tw/chat_difficile_à_mettre_dans_sa_cage_de_voyagehelp/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 4,
+   "texte": "Bonjour 😼 Depuis qu’il a passé le cap de ses 1 an, mon chat miaule toute la nuit, notamment dès lors qu’on va se coucher. Ce sont des miaulements assez forts. Je précise qu’il n’est pas (encore) castré, est ce que ça peut être des appels aux femelles ? Et est ce que la castration peut faire cesser les miaulements ? Merci pour vos réponses !",
+   "sub": "chats",
+   "fil": "Chat qui miaule la nuit",
+   "url": "https://www.reddit.com/r/chats/comments/1q29f4a/chat_qui_miaule_la_nuit/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Fun fact: si on remplace \"un chat\" par \"un bambin de deux ans\" on peut appliquer exactement le même raisonnement (ça court partout, ça n'écoute pas, ça n'a pas conscience du danger, et c'est une énergie dingue de le gérer en voyage!)",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "Mon chat est tombé de la fenêtre il y a quelques années (j'étais au 1er, j'ai passé toute la nuit dans la rue à lappeler en pleurant et je l'ai retrouvé à 4h du matin)",
+   "sub": "AskFrance",
+   "fil": "Conseil garde de chat pendant les vacances ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1u99a1z/conseil_garde_de_chat_pendant_les_vacances/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 7,
+   "texte": "the cat being relaxed in hotels is the real miracle - mine would've spent the first night under the bed and only come out at 3am to knock something off the dresser.",
+   "sub": "cats",
+   "fil": "Moving across the country, best way to transport 18 lb cat (Midwest to Utah)",
+   "url": "https://www.reddit.com/r/cats/comments/1vwhd9e/moving_across_the_country_best_way_to_transport/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "en",
+   "genre": "fil",
+   "score": 2,
+   "texte": "Bonjour j ai une chatière électronique et le bruit quand elle se declenche est insupportable, ça me réveille la nuit quand un des chats rentre et l'autre à trop peur du \"clac\" pour rentrer! Des solutions ou des marques plus silencieuses? Merci",
+   "sub": "CatAdvice",
+   "fil": "Bruits chatière",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1ndbof1/bruits_chatière/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "This is the wrong way to approach this. Zoomies are normal for cats. They need to burn off the energy and putting them in a confined space doesnt allow them to complete their burn off. A cat will get frustrated and it can lead to behaviors issues. Put anything you dont want knocked over, away. And let the cat burn off the energy. It only lasts a few seconds to a few minutes.",
+   "sub": "CatAdvice",
+   "fil": "am i a bad owner for putting my cat in his carrier to calm him down",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1qjplnf/am_i_a_bad_owner_for_putting_my_cat_in_his/"
+  },
+  {
+   "famille": "reveil-et-nuit",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Ah, cats... 😅 (Well, I know dogs can do it too lol) She's acting fine but naturally my scheduled plumber came during all of this and she ran off so I'm gonna have to hunt her down again to see how she's feeling 😓 I have a coworker who's cat eats then immediately does zoomies and then throws up in her room, like daily. But I'd have assumed they're working with a vet on that 😅",
+   "sub": "cats",
+   "fil": "Cat has thrown up twice now in a one month period. Is this the moment to bring her to a vet? (Details in description)",
+   "url": "https://www.reddit.com/r/cats/comments/1w5c0r6/cat_has_thrown_up_twice_now_in_a_one_month_period/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 310,
+   "texte": "Vos boules de poils le font aussi ? Quelqu’un connaît la signification de ce mouvement chez nos félins ?",
+   "sub": "chats",
+   "fil": "Mon chat est-il le seul à faire ça ?",
+   "url": "https://www.reddit.com/r/chats/comments/1kptt41/mon_chat_estil_le_seul_à_faire_ça/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 229,
+   "texte": "J'ai adopté mon chat Jipiti (Un upvote à la personne qui comprend la ref en 1e) en juillet 2024, la LPA me l'a annoncé comme étant un chat européen, mais j'y connais rien en marques de chats 🤣 Bref, pas mal de gens mettent cette question en doute vu ses poils longs, sa queue en plumeau et sa taille (Il faisait 6,3Kg quand je l'ai eu et maintenant, il fait 5,3Kg sur un poids un peu plus normal) 🤔",
+   "sub": "chats",
+   "fil": "Quelle race de chat est-ce ?",
+   "url": "https://www.reddit.com/r/chats/comments/1q2v18l/quelle_race_de_chat_estce/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 159,
+   "texte": "Est-ce que vos petites boules de poils dorment, elles aussi, constamment avec le buste surélevé sur quelque chose ? Mon chat est peut-être spécial… ou simplement fan de coussins.",
+   "sub": "chats",
+   "fil": "Mon chat est-il le seul à faire ça ?",
+   "url": "https://www.reddit.com/r/chats/comments/1kk8ck2/mon_chat_estil_le_seul_à_faire_ça/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 106,
+   "texte": "Je comprends vraiment pas son délire, il en trouve 1 on dirait que c'est Noël, il se roule et il saute en jetant le machin en l'air, ou alors il me le ramène pour que je lui lance comme si c'était un petit chien 🙄 bref, ce chat est un peu bizarre des fois. Et vous, quels objets inattendus du quotidien font la joie de vos poilus ?",
+   "sub": "chats",
+   "fil": "Mon chat ADORE les cotons tiges",
+   "url": "https://www.reddit.com/r/chats/comments/1w78bor/mon_chat_adore_les_cotons_tiges/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 100,
+   "texte": "N'oubliez pas de les faire stériliser ! 1. Pour tout mignon qu'il soit, le chat est un chasseur redoutable qui déboite absolument tout ce qui bouge. 2. Les assos sont pleines de chats abandonnés, et de chatons non seuvrés laissés à l'abandon. https://agriculture.gouv.fr/la-sterilisation-des-chats-un-acte-de-protection Coeur sur vous et sur vos boules de poils.",
+   "sub": "france",
+   "fil": "En parlant de chats et de couilles brisées...",
+   "url": "https://www.reddit.com/r/france/comments/u3avvg/en_parlant_de_chats_et_de_couilles_brisées/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 34,
+   "texte": "Mon chat s’appelle Jean-Poil, et il est également roux et blanc. Ce serait son digne successeur. Je vote pour Jean-Poil II !",
+   "sub": "AskFrance",
+   "fil": "Comment appelleriez vous ce chat ? Style jeu de mot etc.. pas de caramel ou simba",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1jnmkcf/comment_appelleriez_vous_ce_chat_style_jeu_de_mot/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 22,
+   "texte": "Elle est bien grasse la donzelle pour un chat errant et son poil est bien brillant. Soit c'est une excellente pique assiette, soit elle n'est pas si errante que ça.",
+   "sub": "chats",
+   "fil": "Je ne sais pas si je devrais adopter le chat errant qui vit chez ma grand mère qui elle, va déménager ?",
+   "url": "https://www.reddit.com/r/chats/comments/1w39huk/je_ne_sais_pas_si_je_devrais_adopter_le_chat/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 12,
+   "texte": "Notre chat s'appelle Pixel Von Krowketsky je te propose d'agrandir la lignée, ainsi qu'un anoblissement et de le nommer Voxel von Krowketsky. Avec un peu de temps on aura créé les nouveaux Hasbourgs, mais avec des poils. J'y crois.",
+   "sub": "france",
+   "fil": "Idées de noms pour ce petit chaton trouvé?",
+   "url": "https://www.reddit.com/r/france/comments/i2hd83/idées_de_noms_pour_ce_petit_chaton_trouvé/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 7,
+   "texte": "Bonjour Voilà, d'habitude, il ne va pas si loin, il est sorti pendant à peu près une bonne heure. Nous sommes en campagne. Il y a d'autre chats... Et une fois rentré, là il s'allonge, se roule par terre, se lèche.. toilettage ... C'est peu habituel... Que lui arrive-t-il ? Outre ça, je l'ai vu grimper aux arbres... Merci par avance !!",
+   "sub": "chats",
+   "fil": "Balade en solo de sa part de mon chat castré de 9 mois... questions",
+   "url": "https://www.reddit.com/r/chats/comments/1irkck6/balade_en_solo_de_sa_part_de_mon_chat_castré_de_9/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 7,
+   "texte": "mon chat perd tellement de poils en ce moment j'ai vraiment besoin d'une solution .",
+   "sub": "chats",
+   "fil": "mon chat perd tellement de poils , des solutions possible ?",
+   "url": "https://www.reddit.com/r/chats/comments/1vcsnij/mon_chat_perd_tellement_de_poils_des_solutions/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 6,
+   "texte": "Bonjour, Je viens de remarquer des sortes de pellicules blanches dans les poils de mon chat en le caressant. Pour information, c’est une femelle de 9/10 ans qui vit exclusivement en appartement. Merci !",
+   "sub": "chats",
+   "fil": "Pellicules blanches dans les poils de mon chat",
+   "url": "https://www.reddit.com/r/chats/comments/1suabym/pellicules_blanches_dans_les_poils_de_mon_chat/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Salut Soit il ces cogner dehors. Soit un insecte là piquer. Soit ces un autres chat qui lui a fait cela griffure infecter .",
+   "sub": "chats",
+   "fil": "Un chat rencontré en vacances, vous savez d'où peux venir cette bosse sur sa truffe ?",
+   "url": "https://www.reddit.com/r/chats/comments/1qdl7c9/un_chat_rencontré_en_vacances_vous_savez_doù_peux/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Oui. En meme temps je suis mega allergique aux poils de chat mais je fais pas chier le monde pour autant, je me sens justifié dans mon mepris.",
+   "sub": "france",
+   "fil": "Message d'utilité publique - chats et transports en commun",
+   "url": "https://www.reddit.com/r/france/comments/13cn354/message_dutilité_publique_chats_et_transports_en/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 2,
+   "texte": "J'ai remarqué que mon chat toussait comme s'il essayait d'expulser quelque chose. Il s'enfuit dès que je sors la.brosse, donc de ce côté là c'est difficile (c'est un gros froussard)",
+   "sub": "chats",
+   "fil": "Comment aider mon chat avec ses boule de poils ?",
+   "url": "https://www.reddit.com/r/chats/comments/1s2oxke/comment_aider_mon_chat_avec_ses_boule_de_poils/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Merci pour les quelques réponses obtenues. Je suis étonnée, car je pensais que les poils seuls n'étaient pas allergisants, mais que c'était la salive fraîche du chat (donc il n'y en aura pas, vu que le chat ne sera pas là).",
+   "sub": "chats",
+   "fil": "Question allergie aux chats maison de vacances",
+   "url": "https://www.reddit.com/r/chats/comments/1m5je8k/question_allergie_aux_chats_maison_de_vacances/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "C'est une idée reçu, c'est plus compliqué, ce qui est allergène c'est la protéine FEL D1, qui est présente literallement dans tout le chat, donc salive, poils et globalement tout le chat.",
+   "sub": "chats",
+   "fil": "Question allergie aux chats maison de vacances",
+   "url": "https://www.reddit.com/r/chats/comments/1m5je8k/question_allergie_aux_chats_maison_de_vacances/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Tu as mieux traité ton chat que ce que nous faisons avec certains humains condamnés par la maladie à qui on ne permet pas de mourir dignement quand ils l'ont décidé. Malgré tout ce manque, il y aura bien une petite boule de poil qui te fera sentir à nouveau tout cet amour même si ce sera différent. 🫂",
+   "sub": "chats",
+   "fil": "Mon amour de chat est parti mercredi, le vide laissé est insoutenable 😔",
+   "url": "https://www.reddit.com/r/chats/comments/1k2802k/mon_amour_de_chat_est_parti_mercredi_le_vide/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 0,
+   "texte": "Y'a aucun argument Un enfant est humain, pas les chients/chats Tu peux les appeler tes furbabys si tu veux mais ça reste des animaux",
+   "sub": "france",
+   "fil": "Pourquoi faut-il payer pour les chats dans les trains? ",
+   "url": "https://www.reddit.com/r/france/comments/1efwm9m/pourquoi_fautil_payer_pour_les_chats_dans_les/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "fil",
+   "score": 3579,
+   "texte": "I've had Mary for like 4 years and I've always thought she looked funny. She has these short legs that make her less nimble than other cats & sometimes she seems more like a dog than a cat. Fur is like medium-long. Maybe she's some kind of mix?",
+   "sub": "catcare",
+   "fil": "What kind of cat is this?",
+   "url": "https://www.reddit.com/r/catcare/comments/15ydlt3/what_kind_of_cat_is_this/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "fil",
+   "score": 987,
+   "texte": "My cat absolutely hates having her nails clipped and fur brushed. Every time I try to do it she runs away and the only way I am able to do even a little bit of it is by restraining her, but I really don’t wanna do that anymore. I will appreciate any suggestions that anybody has. Also please enjoy this picture of my cat in a box, her name is Ella. Thank you",
+   "sub": "CatTraining",
+   "fil": "Does anybody have any tips on how to brush and clip a cats nails when they hate having those things done?",
+   "url": "https://www.reddit.com/r/CatTraining/comments/16vpbfl/does_anybody_have_any_tips_on_how_to_brush_and/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 485,
+   "texte": "The fact that someone would even consider leaving their cat willy-nilly infuriates me. They’re your freaking family. I don’t like to judge people but it’s hard not to in situations like these.",
+   "sub": "cats",
+   "fil": "What to do with cat when moving from house?",
+   "url": "https://www.reddit.com/r/cats/comments/1v4puhd/what_to_do_with_cat_when_moving_from_house/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 290,
+   "texte": "I've heard of house checks before homing an animal. One shelter did a follow up email a couple of months after the adoption. I sent a photo of my fur baby all settled in. But home visits long after, nope. Also it does sound like OP has every intention of taking the cat with.",
+   "sub": "CatAdvice",
+   "fil": "Animal rescue wants my cat back because im moving",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1jzwnv9/animal_rescue_wants_my_cat_back_because_im_moving/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "fil",
+   "score": 271,
+   "texte": "My cat is very fluffy, got a lot of fur and I can't tell if he's overweight or not. Sometimes he looks huge but at times my hands just disappear in his fur. I want him to be healthy.",
+   "sub": "catcare",
+   "fil": "Is my cat overweight?",
+   "url": "https://www.reddit.com/r/catcare/comments/1ek4noe/is_my_cat_overweight/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 150,
+   "texte": "I say this as a cat lover with two incredible fur babies that I would be devastated to lose: someone would have to harm your cat in front of you, intentionally, for IIED to apply. Losing an animal through carelessness isn't intentional.",
+   "sub": "cats",
+   "fil": "After 9 years, a cat lost by an airline was found at the car rental park in the airport",
+   "url": "https://www.reddit.com/r/cats/comments/1drgufk/after_9_years_a_cat_lost_by_an_airline_was_found/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 145,
+   "texte": "Speaking from experience here, take that baby in BEFORE you move. Heaven forbid she disappears before hand, and you lose your chance to spoil her forever. Yeah, it puts you over the limit, but cats are easy enough to hide 🤭 edit, sneaky extra comma",
+   "sub": "cats",
+   "fil": "What to do with cat when moving from house?",
+   "url": "https://www.reddit.com/r/cats/comments/1v4puhd/what_to_do_with_cat_when_moving_from_house/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 97,
+   "texte": "You shouldn't take cats on boats to/from Germany either, as it is Fur-boatin' (verboten).",
+   "sub": "cats",
+   "fil": "If You’re Flying with a Cat, don’t choose Lufthansa",
+   "url": "https://www.reddit.com/r/cats/comments/1bbh0o4/if_youre_flying_with_a_cat_dont_choose_lufthansa/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "fil",
+   "score": 71,
+   "texte": "I think he's a medium haired cat, his tail is really fluffy, but idk what his fur length classifies as. What sort of brush should I get for him?",
+   "sub": "catcare",
+   "fil": "This is my cat, what brush should I be using on him?",
+   "url": "https://www.reddit.com/r/catcare/comments/16vzw5s/this_is_my_cat_what_brush_should_i_be_using_on_him/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 70,
+   "texte": "I just adopted two 6 year old cats a month ago, so there's a good chance someone out there did the same for your fur babies too.",
+   "sub": "cats",
+   "fil": "Next month, I’m moving abroad with my cat (15h flight). Some people said that it’s animal abuse, that she’ll suffer, and I should rehome her instead. Please tell me I’m doing the right thing !",
+   "url": "https://www.reddit.com/r/cats/comments/10zonyb/next_month_im_moving_abroad_with_my_cat_15h/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 62,
+   "texte": "Is this a single seater bathroom or are you in a stall? Because I've done this with my cat on a leash, in a stall, and the cat kept trying to walk under the divider into the next stall to scare unsuspecting airport patrons. No one is expecting something furry to brush past their leg in an airport bathroom...",
+   "sub": "cats",
+   "fil": "UPDATE : A few months ago my family told me it was animal abuse to move abroad with my cat (15hours flight). Reddit told me to get my shit together and take her with me. Well, here’s Pistachio, happily watching over her new city and proving all my family wrong !",
+   "url": "https://www.reddit.com/r/cats/comments/13hpi0j/update_a_few_months_ago_my_family_told_me_it_was/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 61,
+   "texte": "I would imagine her bag was the only familiar scent the cat could find that wasnt actually her owner ...The poor desperate cat probably surmised it was the safest place to relieve themselves. Should have been congratulated not banished.",
+   "sub": "cats",
+   "fil": "Next month, I’m moving abroad with my cat (15h flight). Some people said that it’s animal abuse, that she’ll suffer, and I should rehome her instead. Please tell me I’m doing the right thing !",
+   "url": "https://www.reddit.com/r/cats/comments/10zonyb/next_month_im_moving_abroad_with_my_cat_15h/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 50,
+   "texte": "My vet pretty strongly advises *not* to feed raw because the risk of spreading bacteria through the house through contact with the cat's face is surprisingly high. It had never occurred to me until it came up in conversation, but raw meat juice sits on their chin and whiskers, which they then rub on the furniture, your hands, your face. The cat is fine, but Salmonella is nasty to get as a human.",
+   "sub": "CatAdvice",
+   "fil": "Animal rescue wants my cat back because im moving",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1jzwnv9/animal_rescue_wants_my_cat_back_because_im_moving/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 44,
+   "texte": "Yes! You get a furry friend when it’s convenient and you help kitty get a permanent home.",
+   "sub": "travel",
+   "fil": "I want a cat but feel like I travel too often. Frequent travelers with pets, how do you handle this?",
+   "url": "https://www.reddit.com/r/travel/comments/1giso4x/i_want_a_cat_but_feel_like_i_travel_too_often/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 39,
+   "texte": "Gabapentin is a lifesaver for this! My one cat is a travel kitty who lives to look out plane and car windows, but my other one is an anxiety ridden furball with a meow that sounds like something is being brutally and slowly murdered. We use gabapentin for him every time we travel anywhere, it's the only way.",
+   "sub": "cats",
+   "fil": "We’re moving tomorrow. Cats have no clue they’ll be cruising on the plane with us…",
+   "url": "https://www.reddit.com/r/cats/comments/1t45dp8/were_moving_tomorrow_cats_have_no_clue_theyll_be/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 38,
+   "texte": "I mean the idea of leaving your cat outdoors (or letting them be outdoors) 24/7 is infuriating to me. Shorter lifespans and painful deaths. That's not responsible pet ownership. I'm not surprised the same person would just dump the cat when they move.",
+   "sub": "cats",
+   "fil": "What to do with cat when moving from house?",
+   "url": "https://www.reddit.com/r/cats/comments/1v4puhd/what_to_do_with_cat_when_moving_from_house/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 34,
+   "texte": "I would have a god damn heart attack if a cat brushed my leg while I'm on a public toilet",
+   "sub": "cats",
+   "fil": "UPDATE : A few months ago my family told me it was animal abuse to move abroad with my cat (15hours flight). Reddit told me to get my shit together and take her with me. Well, here’s Pistachio, happily watching over her new city and proving all my family wrong !",
+   "url": "https://www.reddit.com/r/cats/comments/13hpi0j/update_a_few_months_ago_my_family_told_me_it_was/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 31,
+   "texte": "My cat peed in his carrier in my car twice in a row. It was unusual for him so I wiped my car interior very thoroughly and washed the crap out of his carrier. He doesn’t pee in the carrier anymore. I might be wrong but I read somewhere that cats can smell anxiety from when they peed previously and repeat the behavior.",
+   "sub": "cats",
+   "fil": "Next month, I’m moving abroad with my cat (15h flight). Some people said that it’s animal abuse, that she’ll suffer, and I should rehome her instead. Please tell me I’m doing the right thing !",
+   "url": "https://www.reddit.com/r/cats/comments/10zonyb/next_month_im_moving_abroad_with_my_cat_15h/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 31,
+   "texte": "My own adoptee had some serious knotting and looked like this when I got him: [Aron album Imgur](https://imgur.com/a/VwEMx#0) Three years of living wild will do terrible things to a long-haired cat. I brush him daily now, at least.",
+   "sub": "cats",
+   "fil": "My Maine Coon doesn't lick/clean himself as much as he is supposed to, which caused him to get extremely knotted. I went to the vet with a large cat and left with a small lion",
+   "url": "https://www.reddit.com/r/cats/comments/27fl06/my_maine_coon_doesnt_lickclean_himself_as_much_as/"
+  },
+  {
+   "famille": "poils-et-brossage",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 30,
+   "texte": "Sounds like you both went through a lot to give that sweet kitty a better life. It's amazing what we do for our furry friends. Props to you and that grandma for stepping up!",
+   "sub": "cats",
+   "fil": "What’s the longest car ride you’ve had to make with your cat?",
+   "url": "https://www.reddit.com/r/cats/comments/1e76v4p/whats_the_longest_car_ride_youve_had_to_make_with/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 675,
+   "texte": "Laissez-vous votre chat monter sur votre lit ? Quel problème peut être engendré par la présence de mon chat dans mon lit ?",
+   "sub": "chats",
+   "fil": "Laissez-vous votre chat monter sur votre lit ?",
+   "url": "https://www.reddit.com/r/chats/comments/1qpceg9/laissezvous_votre_chat_monter_sur_votre_lit/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 300,
+   "texte": "Salut mon chat ne dors jamais avec moi mais c’est la première à dormir sur mon lit quand je suis occupé ou que je joue ! Pourquoi ?",
+   "sub": "chats",
+   "fil": "Pourquoi mon chat aime dormir sur mon lit ?",
+   "url": "https://www.reddit.com/r/chats/comments/1ukg4lw/pourquoi_mon_chat_aime_dormir_sur_mon_lit/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 97,
+   "texte": "Je voulais faire mon lit, mais mon chat était allongé. Je me suis dit \"Je le fais quand même, elle va sortir\" que nenni..",
+   "sub": "chats",
+   "fil": "Faire son lit en ayant un chat",
+   "url": "https://www.reddit.com/r/chats/comments/1ucysv4/faire_son_lit_en_ayant_un_chat/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 91,
+   "texte": "tout est dans le titre, j'ai recueillis un chaton il y a un an, j'ai récemment emménager dans un appartement ou il a l'air de ce plaire. Mais, si quelqu'un viens chez moi, ou PIRE, partage mon lit alors il deviens plus agressifs, il ne mord pas très fort, mais il montre bien qu'il n'est pas contents. c'est un peu bête, mais est ce déjà arrivé a quelqu'un ?",
+   "sub": "france",
+   "fil": "mon chat est jaloux",
+   "url": "https://www.reddit.com/r/france/comments/104s9tw/mon_chat_est_jaloux/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 51,
+   "texte": "Les chats apprennent à associer rapidement des images à un mot. Et ils réagissent mieux aux voix humaines qu'au bruit pour les associer aux images. Donc quand je dis a mon chat de pas faire ses griffes sur le canapé, mais sur son putain de griffoir, pour la dixième fois, en fait, il se fout de ma gueule.",
+   "sub": "chats",
+   "fil": "Preuve 3746 que les chats sont intelligents, c'est juste qu'ils en ont rien à foutre de nous.",
+   "url": "https://www.reddit.com/r/chats/comments/1sv6alq/preuve_3746_que_les_chats_sont_intelligents_cest/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 3,
+   "texte": "Bonjour, j’ai un chat d’appartement qui a 3 ans. Jusqu’à il y a peu de temps, il ne faisait pas de bêtises. Mais depuis quelques jours il urine chaque nuit sur le canapé. Auriez-vous des idées de pourquoi et comment y remédier ?",
+   "sub": "chats",
+   "fil": "Chat qui urine sur le canapé.",
+   "url": "https://www.reddit.com/r/chats/comments/1d1ktis/chat_qui_urine_sur_le_canapé/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 3,
+   "texte": "Bonjour à tous, Je vis avec deux chats depuis des années, et j'ai récemment acheté un nouveau canapé. Ils pouvaient faire leurs griffes sur l'ancien, donc font de même sur le nouveau. Je cherche des solutions miracles pour qu'ils arrêtent de défoncer mon canapé. Ils ont des griffoirs mais ne les utilisent jamais... Des idées ?",
+   "sub": "AskFrance",
+   "fil": "Aux propriétaires de chats, comment protégez vous vos canapés ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1p15bba/aux_propriétaires_de_chats_comment_protégez_vous/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "A titre perso mon chat est en \"liberté\" dans la voiture, il est juste intenable en cage. (Fait tomber la cage, tenter d'ouvrir avec sa patte à travers...) En cage il me déconcentre plus qu'autre chose Alors que quand il est en \"liberté\" il va juste se coucher sur la planche arrière et râler quand une voiture nous double. Quand je dis liberté c'est harnais + laisse ceinture",
+   "sub": "chats",
+   "fil": "Des conseils pour déménager minou ?",
+   "url": "https://www.reddit.com/r/chats/comments/1vswmwb/des_conseils_pour_déménager_minou/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "Et ca se passe mieux avec tout ca maintenant ? J'y avais pas pensé aux couches, c'est pas bete. Ca fonctionne bien ? Ton chat n'essaye pas de se battre avec pendant tout le trajet ahah ?",
+   "sub": "chats",
+   "fil": "Prendre l'avion avec son chat",
+   "url": "https://www.reddit.com/r/chats/comments/1hec9ip/prendre_lavion_avec_son_chat/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 2,
+   "texte": "Bonjour, j'envisage de prendre un chaton mais j'ai peur qu'il ruine mes meubles ... surtout que je suis dans un nouvel appartement avec meubles neufs. ➡️Vous auriez des conseils / astuces pour qu'il ne fasse pas ses griffes sur mon nouveau canapé ? Merciii",
+   "sub": "AskFrance",
+   "fil": "Comment empêcher un chat de faire ses griffes sur les meubles ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1t2jaly/comment_empêcher_un_chat_de_faire_ses_griffes_sur/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Mon chat déteste la caisse. C’est la guerre pour le faire rentrer dedans… Je l’emballe dans une serviette en ayant caché la caisse à proximité. Il miaule non stop tant qu’il est dedans. Par contre, chez le véto, c’est une crème. Il reste couché dans sa caisse et se laisse manipuler gentiment.",
+   "sub": "chats",
+   "fil": "Ça se passe comment vos chats chez le vétérinaire ?",
+   "url": "https://www.reddit.com/r/chats/comments/1g83t4d/ça_se_passe_comment_vos_chats_chez_le_vétérinaire/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Oui des langetes qui ressembent à des couches, mon chat à peur en voiture et au bout de quelques minutes il fait ses besoins, les lingettes c'est pratique et facile à changer, par contre je pose la question de leur évacuation pendant le vol, je crois que les couches ou les langettes ont une poubelle spéciale pour les évacuer .",
+   "sub": "chats",
+   "fil": "Voyager avec son chat en avion",
+   "url": "https://www.reddit.com/r/chats/comments/1wa24ug/voyager_avec_son_chat_en_avion/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Laisse tomber, on est sur un obsédé du pipi de chat, apparement beaucoup plus fréquent et difficile à nettoyer que du coca, de la mayo de thon-crudités, du vomi d’enfant ou autre debordement de couche de bébé.",
+   "sub": "france",
+   "fil": "Pourquoi faut-il payer pour les chats dans les trains? ",
+   "url": "https://www.reddit.com/r/france/comments/1efwm9m/pourquoi_fautil_payer_pour_les_chats_dans_les/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 243,
+   "texte": "I'd say better place him in a baby chair which can be fixed on the regular seat, then buckle him up, even give him a film to watch so he can enjoy the ride :) This way he could feel like a royal cat during the drive. https://preview.redd.it/qg1xoluwjc6d1.png?width=2400&format=png&auto=webp&s=88f882ec3e7fbfdbb0f9c897eda3d3670657fddd",
+   "sub": "cats",
+   "fil": "Help needed : Is this serious for a year old male cat while car rides? I am a new cat parent.",
+   "url": "https://www.reddit.com/r/cats/comments/1deus0b/help_needed_is_this_serious_for_a_year_old_male/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 90,
+   "texte": "I've traveled long distances with 2 cats. One prefers her carrier with a blanket like the person above recommended. My other cat will vomit if left in her carrier, she does best on a harness and allowed to move between my lap and floor (as a passenger) sometimes they meow for a bit but they calm down and usually sleep the rest of the way.",
+   "sub": "cats",
+   "fil": "Need help! I am about to move 5 hours away. I have 6 cats! Any advice with keeping them calm during travel? I heard vets can give them meds to make them sleep, but my vet said it would cost $400, which I cant do. Anything I can safely give them myself that will calm them/help them sleep through it?",
+   "url": "https://www.reddit.com/r/cats/comments/yg7ehb/need_help_i_am_about_to_move_5_hours_away_i_have/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 85,
+   "texte": "The blanket helps a lot, we used one of our cats favourite ones and it worked like a charm. No one even realized there were kitties on the flight!",
+   "sub": "cats",
+   "fil": "We’re moving tomorrow. Cats have no clue they’ll be cruising on the plane with us…",
+   "url": "https://www.reddit.com/r/cats/comments/1t45dp8/were_moving_tomorrow_cats_have_no_clue_theyll_be/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 76,
+   "texte": "I had a small rescue cat that tore her left rear ACL trying to jump up on my very high antique bed. She got treated but wisely decided to use the pet bed I put underneath afterwards. My 16 year old still jumps on my bed, but she also gets Solensia shots.",
+   "sub": "cats",
+   "fil": "My cat no longer jumps up onto furniture - getting her a vet visit asap but what do you think?",
+   "url": "https://www.reddit.com/r/cats/comments/1w1dj1n/my_cat_no_longer_jumps_up_onto_furniture_getting/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 53,
+   "texte": "Leave out familliar items that may entice your cat like a shirt or blanket that smells like you/home. Cats naturally will try to shelter to escape the cold so consider putting a carrier/covered box out with a blanket, food so she will want to go there. Hope you find her!",
+   "sub": "CatAdvice",
+   "fil": "Lost cat: My cat got out of her harness and is outside",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1hwya7p/lost_cat_my_cat_got_out_of_her_harness_and_is/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 44,
+   "texte": "I remember this post. I'm happy the cat is happy and it worked out. Meanwhile here I am on couch in living room, on a hotter 80 degree day and all four cats of mine are hiding in the garage so it feels like I have zero cats for the next few hours until dinnertime rolls around.",
+   "sub": "cats",
+   "fil": "UPDATE : A few months ago my family told me it was animal abuse to move abroad with my cat (15hours flight). Reddit told me to get my shit together and take her with me. Well, here’s Pistachio, happily watching over her new city and proving all my family wrong !",
+   "url": "https://www.reddit.com/r/cats/comments/13hpi0j/update_a_few_months_ago_my_family_told_me_it_was/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 42,
+   "texte": "I just leave mine in the living room at all times. Kitty sleeps in it sometimes.",
+   "sub": "cats",
+   "fil": "LPT: feed cats in carriers. They won’t fear them for vet trips. By leaving them out it becomes a safe place.",
+   "url": "https://www.reddit.com/r/cats/comments/afxye2/lpt_feed_cats_in_carriers_they_wont_fear_them_for/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 27,
+   "texte": "My anxious cat is the opposite. She almost broke out of her soft carrier but sleeps in her hard carrier all the time! Definitely recommend top load as well! My hard carrier is also top load and it is way easier.",
+   "sub": "CatAdvice",
+   "fil": "how to explain to my cat that he's coming with us, and that his carrier is not an evil prison",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1nyf4um/how_to_explain_to_my_cat_that_hes_coming_with_us/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 22,
+   "texte": "Wait my cat does this too! He sits with his arms over the chair arm https://preview.redd.it/fi4ua2a983fh1.jpeg?width=3000&format=pjpg&auto=webp&s=8fcbe6f505268f5135ba441b1b3de48774e950a2",
+   "sub": "cats",
+   "fil": "What to do with cat when moving from house?",
+   "url": "https://www.reddit.com/r/cats/comments/1v4puhd/what_to_do_with_cat_when_moving_from_house/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 21,
+   "texte": "I got a large carrier - when I go the vet, they sometimes assume I brought a small dog. :) But it's the size my cat feels comfortable in, it makes him less stressed during travel. I leave it on the floor and it's always available to him, he often sleeps in it during the day, it's like a safe little cave.",
+   "sub": "CatAdvice",
+   "fil": "My cat won’t let me take him to the vet ",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1beog1b/my_cat_wont_let_me_take_him_to_the_vet/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 20,
+   "texte": "My kitty stresses in car rides too, I ntocied the best thing that helped him along with the carrier, blanket, and cool air blasting on him, was to put a pillow under the carrier. Like a super thick one. It helped him immensely as I'm guessing it dumbed down the vibrations!",
+   "sub": "cats",
+   "fil": "Help needed : Is this serious for a year old male cat while car rides? I am a new cat parent.",
+   "url": "https://www.reddit.com/r/cats/comments/1deus0b/help_needed_is_this_serious_for_a_year_old_male/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 17,
+   "texte": "- get a carrier - put cat inside - place towel/blanket on top so its dark inside - fasten seatbelts - dont sedate your cat",
+   "sub": "cats",
+   "fil": "Help needed : Is this serious for a year old male cat while car rides? I am a new cat parent.",
+   "url": "https://www.reddit.com/r/cats/comments/1deus0b/help_needed_is_this_serious_for_a_year_old_male/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 17,
+   "texte": "I keep ours all open and filled with blankets, they're \"extra play spaces\" meaning \"mumma can't be bothered folding them up and putting them away, but my cats never mind going on them",
+   "sub": "CatAdvice",
+   "fil": "How do I comfort the cat after a horrible vet visit? Are your cats that hysterical? ",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1fuelh7/how_do_i_comfort_the_cat_after_a_horrible_vet/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 16,
+   "texte": "Whenever we visit my parents, their cat will sleep in our cat's carrier. But if you even *think* about bringing out his carrier, he'll hide under the bed for the rest of the day.",
+   "sub": "cats",
+   "fil": "LPT: feed cats in carriers. They won’t fear them for vet trips. By leaving them out it becomes a safe place.",
+   "url": "https://www.reddit.com/r/cats/comments/afxye2/lpt_feed_cats_in_carriers_they_wont_fear_them_for/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 13,
+   "texte": "YOU are your cats world! Sun moon and stars! Yes moving is a few days of stress for them but i kept mine in my bedroom at first. That was the room i set up first. Then they sniffed around and said “you’re here so this is home” please take your baby. You may not think of her often but she’s always thinking of you.",
+   "sub": "cats",
+   "fil": "Moving cities, Should I take my 14 yo cat with me? If I don't she will stay with my grandma and will get limited care (just food and water, no play time and no heating in the winter). If I do, I might stress her out, but I'll provide her the best care possible. What do you guys think?",
+   "url": "https://www.reddit.com/r/cats/comments/pu1yop/moving_cities_should_i_take_my_14_yo_cat_with_me/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 12,
+   "texte": "I used rescue remedy for an overseas cat flight and it was excellent. Vet recommended it over sedatives because going to sleep in the office and waking up (possibly) alone in a noisy plane cargo, would be WAY more traumatizing than safely but scared knowing what’s happening….with help. He was 100% chill when I picked him up, I was 99% a mess. It was perfect 😍 😂",
+   "sub": "cats",
+   "fil": "Moving cities, Should I take my 14 yo cat with me? If I don't she will stay with my grandma and will get limited care (just food and water, no play time and no heating in the winter). If I do, I might stress her out, but I'll provide her the best care possible. What do you guys think?",
+   "url": "https://www.reddit.com/r/cats/comments/pu1yop/moving_cities_should_i_take_my_14_yo_cat_with_me/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 10,
+   "texte": "My one cat got gaba when we moved. Neither of them will use the litter box when stressed, so I just bundled them up with blankets around the carriers and kept driving. I had to keep stopping and checking on them because I was worried, but they wouldn't eat or use the litter box until we finally got there",
+   "sub": "cats",
+   "fil": "UPDATE : A few months ago my family told me it was animal abuse to move abroad with my cat (15hours flight). Reddit told me to get my shit together and take her with me. Well, here’s Pistachio, happily watching over her new city and proving all my family wrong !",
+   "url": "https://www.reddit.com/r/cats/comments/13hpi0j/update_a_few_months_ago_my_family_told_me_it_was/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "I had the same fear and got one of those waterproof pet blanket/barrier things that goes over the whole backseat. It wasn’t an issue. They just used the litter box once settled at the hotel. Cats are remarkable with only going when they want to.",
+   "sub": "CatAdvice",
+   "fil": "Cat who cannot fly in-cabin - would you fly cargo or drive 4 days?",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1nmt70n/cat_who_cannot_fly_incabin_would_you_fly_cargo_or/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "Yeah when I moved across the country, the cats shared a large kennel and we moved them under a blanket with my plants every day. They somehow managed to be silent the entire time. We also brought a vacuum to clean up any stray litter, and never had any issues.",
+   "sub": "CatAdvice",
+   "fil": "Cat who cannot fly in-cabin - would you fly cargo or drive 4 days?",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1nmt70n/cat_who_cannot_fly_incabin_would_you_fly_cargo_or/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "It’s great that your keep your carrier out. They should see it as their safe place not a prison I keep my cat’s [carrier ](https://www.amazon.com/Pet-Magasin-Cover-Collapsible-Carrier/dp/B01KAWUHQY) at the end of my bed and it’s become her little cave. I can even get her lazy butt playing by popping toys in and out of the holes on the side.",
+   "sub": "CatAdvice",
+   "fil": "PSA: PLEASE buy appropriately sized carriers for EACH of your cats",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/qhxjq6/psa_please_buy_appropriately_sized_carriers_for/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 8,
+   "texte": "Try putting him in a carrier with a blanket draped over it so he can't see anything. This is typically very calming for cats and works like a charm with mine in the car.",
+   "sub": "cats",
+   "fil": "Help needed : Is this serious for a year old male cat while car rides? I am a new cat parent.",
+   "url": "https://www.reddit.com/r/cats/comments/1deus0b/help_needed_is_this_serious_for_a_year_old_male/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 7,
+   "texte": "We have a feral cat that we’re trying to trap to get spayed. We currently have the trap locked open and are in the process of trap training her. The other ferals are making it harder because they sleep in the darn thing all the time.",
+   "sub": "CatAdvice",
+   "fil": "how to explain to my cat that he's coming with us, and that his carrier is not an evil prison",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1nyf4um/how_to_explain_to_my_cat_that_hes_coming_with_us/"
+  },
+  {
+   "famille": "sommeil-et-territoire",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 7,
+   "texte": "I had a cat that hated her carrier. When we moved, thankfully only 6 miles away, I threw a big blanket over her, scooped her up, with her fighting the whole time, and put her in the car. When we got to the new house, I pulled into the garage, close the garage door, and then I was able to just let her out, and she could walk into the house on her own.",
+   "sub": "CatAdvice",
+   "fil": "how to explain to my cat that he's coming with us, and that his carrier is not an evil prison",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1nyf4um/how_to_explain_to_my_cat_that_hes_coming_with_us/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 179,
+   "texte": "Il mange absolument rien pas même le genre d’aliments que les chats pourraient aimer (poisson friandise fruits de mer) mais par contre moi il me déguste comme si c’était son dernier repas J’adore ça hein mais pourquoi 😭",
+   "sub": "chats",
+   "fil": "Mon chat tente de me manger",
+   "url": "https://www.reddit.com/r/chats/comments/1qhy0p1/mon_chat_tente_de_me_manger/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 46,
+   "texte": "Y'avait une étude qui disait que les chats sans collier avaient en moyenne 4 ou 5 maisons où ils avaient une gamelle et un prénom. Tu peux peut-être mettre des affiches dans les quartiers voisins pour savoir si quelqu'un s'occupe déjà de Croki et/ou si quelqu'un est intéressé ?",
+   "sub": "AskFrance",
+   "fil": "Que faire du chat après notre déménagement ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1sxsiwl/que_faire_du_chat_après_notre_déménagement/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 43,
+   "texte": "Bonsoir, j’ai ce chat qui miaule pour visiblement entrer chez moi ainsi que se nourrir (je suppose car quelqu’un a eu la bonne idée de faire rentrer plein de chat la nuit comme ça ils pouvait entrer en conflit avec mon chat et se nourrir de ses croquettes Bref maintenant impossible pour eux de rentrer mais je me demande quand même d’ou il vient et pourquoi il vient içi ?",
+   "sub": "chats",
+   "fil": "Que dois je faire",
+   "url": "https://www.reddit.com/r/chats/comments/1w977mi/que_dois_je_faire/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 27,
+   "texte": "Les croquettes de veto ça fait vivre les chats plus longtemps et en meilleure santé. J’y suis passé sans regret depuis 20 ans. Faut passer par des sites spécialisés et acheter en grosse quantité par contre. On se rapproche ainsi du prix des croquettes-mcdo de supermarché.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 24,
+   "texte": "Aucun souci pour l’âge Prends le bus ton chat sera moins secoué et stressé, les gens diront rien pour des miaulements Mets lui des gourmandises dans le sac de transport et essaie de pas trop trop le stresser en le mettant dedans",
+   "sub": "AskFrance",
+   "fil": "Quel est l'âge minimum pour pouvoir emmener seule son chat chez le vétérinaire ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1vy7iv7/quel_est_lâge_minimum_pour_pouvoir_emmener_seule/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 7,
+   "texte": "Je te conseille d'aller voir les vidéos décryptage de the Little Carnivore sur YouTube. Elle décrit le marketing et la composition des aliments pour chats, en tenant compte de l'éthique de la marque. J'avais fini par choisir 100% pâtée Ziggy pour mon chat et ça lui convenait très bien, il avait perdu le poids qu'il devait perdre.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 4,
+   "texte": "Pas de transports ? Mutuelle ? Les chats c'est 50 euros minimum par mois avec litière et croquettes. Donc pas d'alcool, pas de cigarettes, pas de chocolat, pas de netflix, pas de cinéma, pas de bouquins , pas de sport ... et la bouffe ça doit être très restreint. C'est beaucoup de privations mais bravo si tu arrives à économiser tout cet argent chaque mois.",
+   "sub": "france",
+   "fil": "Bilan 2022 - Mec tout seul avec deux chats dans une ville d'environ 70 000 habitants, moyennes mensuelles",
+   "url": "https://www.reddit.com/r/france/comments/136lndc/bilan_2022_mec_tout_seul_avec_deux_chats_dans_une/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Si je peux me permettre de te demander, tu passes par quel site s'il te plaît ? J'aimerais justement améliorer la qualité de ce qu'on donne à notre chat mais les croquettes du véto sont bien au-dessus de mon budget pour le moment.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Bonjour oui, je fais déjà cela et mon chaton se régule vraiment bien ! Pour éviter un gâchis de qualité de la pâtée je lui en donne petit par petit chaque jours ! Et les croquettes sont à côté (pas en libre service) seulement quand je lui sers les croquettes il les mange pareil petit par petit il se rationne ! Rien à dire là dessus !",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 2,
+   "texte": "Ma mère a recemment acheter un sac de croquettes pour chats sur le boncoin (me demandez pas pour quoi) Les chats refusent de les manger alors que c'est la meme marque que d'habitude c'est possible que ce soit des croquettes de contrefaçon ?!",
+   "sub": "AskFrance",
+   "fil": "nourriture pour chat de contrefaçon ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/vazb71/nourriture_pour_chat_de_contrefaçon/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "J'ai toujours habitué mon chat à la caisse de transport. Plusieurs jours/semaine avant, je la laisse ouverte avec un plaid dedans pour que ça devienne un coin dodo. Je mets aussi des friandises au fond, sans jamais fermer la porte. S'il associe caisse de transport = expérience positive c'est plutôt simple.",
+   "sub": "chats",
+   "fil": "Chat difficile à mettre dans sa cage de voyage...Help",
+   "url": "https://www.reddit.com/r/chats/comments/1po21tw/chat_difficile_à_mettre_dans_sa_cage_de_voyagehelp/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Hello, je prend aussi sur place des vétos (recommandé par mon veto car moins cher qu’en clinique et il y aurait des contrefaçons sur d’autres sites) et j’utilise un grand container fait pour les croquettes chien / chat de la marque curver avec 2 roues. Je prend des sacs de 12kg et le fond des croquettes est fini après 2/3 mois avec 4 chats.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Pour le sans céréales je ne sais pas, mais mon chat à eu des problèmes urinaires à cause des croquettes de supermarché. Après plusieurs recherches et des converstions avec d’autres amis ayant des chats plus ou moins âgées, c’est un consensus : beaucoup de chats developpent des carences/des problèmes urinaires à cause des croquettes supermarchés.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Je donnais du Félix à mon chat puis des croquettes sans céréales et du Ziggy. Résultat: ça lui a bousillé les réins, elle est sous traitement et alimentation spécialisée.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "J'y connais rien en nutrition pour chat donc j'ai continué sur les croquettes de mon éleveur, malgré tout le bien que j'avais lu des croquettes sans céréales pendant mes recherches.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "… alors que un sac de croquettes vendu par lui c est parfait! Ignore le et continue. Si ton chat se met a vomir tu avisera.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Dans sa pâtée qui est le 3/4 de son alimentation par jours le contenu est vraiment top ! À la base Ziggy est une marque spéciale pour pâtée ! https://ziggyfamily.com/products/patee-naturelle-sans-cereale-chaton-boeuf?gad_source=1&gad_campaignid=22325154200&gbraid=0AAAAACToHY59CSZZs7PkbpzKfEhKZRmjl&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIkGapyzf5ob60rdht56NDg30cxqWW1UTI1aI_pS40WSTZvRezCsvQaAke8EALw_wcB",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Il y a deux ans j'ai testé la pâtée ziggy, j'ai trouvé des vers dedans après quelques heures.. Alors je suis peut-être malchanceux, mais ça semblait pas top, et mon chat l'a confirmé!",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Mah non, les chats n'oublient pas comme cela. Quand je m'absente, les miens me font la tête quand je rentre, 24h et quelques friandises plus tard, c'est oublié :)",
+   "sub": "chats",
+   "fil": "Garde du chat pendant vacances",
+   "url": "https://www.reddit.com/r/chats/comments/1urrk6e/garde_du_chat_pendant_vacances/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "j'ai grandi avec des chats qui sortaient, j'en ai un qui est revenu 6 mois apres, probablement un voisin avec de meilleures croquettes \\^\\^",
+   "sub": "chats",
+   "fil": "Propriétaires de chats : avez vous eu de mauvaises expériences en laissant votre chat à quelqu'un pendant vos vacances ?",
+   "url": "https://www.reddit.com/r/chats/comments/1u47by3/propriétaires_de_chats_avez_vous_eu_de_mauvaises/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Il existe un type de croquette qui permet de réduire les allergènes produits par le chat (de la marque Purina). Tu peux en parler à ton véto ☺️ Ton amie devrait aussi prendre des anti histaminiques au cas où. https://preview.redd.it/q8jcdjaxz2ff1.jpeg?width=1179&format=pjpg&auto=webp&s=6cbadbf072e43c403f1d220301000188966eb34c",
+   "sub": "chats",
+   "fil": "Question allergie aux chats maison de vacances",
+   "url": "https://www.reddit.com/r/chats/comments/1m5je8k/question_allergie_aux_chats_maison_de_vacances/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Entrée d Australie en angleterre avec 2 chats , long vol je n avais pas le choix , en soute. Ils m ont promis Ils check les chats pour eau et nourriture mais quand je les ai récupérer, pas d eau et pas de bouffe dans la gamelle. Les chats etaient venere pour le temps pourri et le changement de climat 🙃",
+   "sub": "france",
+   "fil": "Voyager en avion avec un chat, Soute ou Cabine?",
+   "url": "https://www.reddit.com/r/france/comments/1erhc5u/voyager_en_avion_avec_un_chat_soute_ou_cabine/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Bah le sac de croquettes c'est 8euros non ? 4 par mois, 1 par semaine. Ça me semble correcte. J'ai 1 seul chat c'est 1 paquet pour 2 semaine. Ça se recoupe. Et des fois il prend le reste de la boîte de thon",
+   "sub": "france",
+   "fil": "Bilan 2022 - Mec tout seul avec deux chats dans une ville d'environ 70 000 habitants, moyennes mensuelles",
+   "url": "https://www.reddit.com/r/france/comments/136lndc/bilan_2022_mec_tout_seul_avec_deux_chats_dans_une/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Des croquettes à 8 euros le sac c'est bon pour se retrouver avec un chat en mauvaise santé qui va te coûter très cher en véto... Sauf si c'est un sac de 1 kg mais je vois pas l'intérêt d'acheter aussi petit.",
+   "sub": "france",
+   "fil": "Bilan 2022 - Mec tout seul avec deux chats dans une ville d'environ 70 000 habitants, moyennes mensuelles",
+   "url": "https://www.reddit.com/r/france/comments/136lndc/bilan_2022_mec_tout_seul_avec_deux_chats_dans_une/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Bah quand t'as pas de voiture. Faut ramener la bouffe du chat Ok j'ai vérifié en ce moment c'est 3kg pour 13€, et ça dure presque le mois. Et tkt même les croquettes plus chères c'est de la merde",
+   "sub": "france",
+   "fil": "Bilan 2022 - Mec tout seul avec deux chats dans une ville d'environ 70 000 habitants, moyennes mensuelles",
+   "url": "https://www.reddit.com/r/france/comments/136lndc/bilan_2022_mec_tout_seul_avec_deux_chats_dans_une/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 0,
+   "texte": "Ne change pas l'alimentation que tu fournis à ton chaton, c’est parfait. Les vetos sont juste sponsorisés par Royal Canin, elle fait juste la promotion de ses croquettes, rien de plus.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 0,
+   "texte": "Pour paques je pars vendredi matin et je reviens lundi soir, je compter laisser mon chat tout seul, il peut tenir ? Si je remplis plusieurs gamelles + eau ?",
+   "sub": "chats",
+   "fil": "Je pars 4j, ça peut aller pour mon chat ?",
+   "url": "https://www.reddit.com/r/chats/comments/1sabvf5/je_pars_4j_ça_peut_aller_pour_mon_chat/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": -1,
+   "texte": "Il faudra le dire combien de fois sur ce sub : les croquettes ne sont PAS et ne doit pas être la nourriture de base de votre chat. Un chat à besoin de pâté pour l'humidité quelle contiennent. Leur reins en ont besoin.",
+   "sub": "chats",
+   "fil": "Le vétérinaire dénigre les croquettes sans céréales pour chat",
+   "url": "https://www.reddit.com/r/chats/comments/1lg0kc6/le_vétérinaire_dénigre_les_croquettes_sans/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 269,
+   "texte": "I would, but she won’t eat anything but catfood- no chicken, shrimp, cat treats, nothin’ , although once she licked Cheeto dust off my finger. Shall I give her a half-empty roll of TP to shred? She loves those.",
+   "sub": "cats",
+   "fil": "Warning— if you’re flying with your cat",
+   "url": "https://www.reddit.com/r/cats/comments/17g7aqy/warning_if_youre_flying_with_your_cat/"
+  },
+  {
+   "famille": "gamelle",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 260,
+   "texte": "unlike my cat, who is sweet, gentle, quiet and affectionate— unless she’s wrongly accused of being a terrorist Your cat sounds amazing, please give a treat from me.",
+   "sub": "cats",
+   "fil": "Warning— if you’re flying with your cat",
+   "url": "https://www.reddit.com/r/cats/comments/17g7aqy/warning_if_youre_flying_with_your_cat/"
+  },
+  {
+   "famille": "fatigue-de-l-humain",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 16,
+   "texte": "Ils l’ont pas adopter, c’est le chat qui les a adoptés. Ils le nourrissent juste, ils ne vont pas le laisser crever de faim dans leur jardin quand même.",
+   "sub": "AskFrance",
+   "fil": "Que faire du chat après notre déménagement ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1sxsiwl/que_faire_du_chat_après_notre_déménagement/"
+  },
+  {
+   "famille": "fatigue-de-l-humain",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "Exiger non, par contre anecdotiquement j'ai un chat au tempérament très anxieux pour qui je demande un anxiolytique (gabapentin) avant d'aller au vet, ca coute des peanuts par pillule et au lieu de crever de stress il fait de la façon au staff, franchement 10/10",
+   "sub": "Quebec",
+   "fil": "Est-ce que c'est normal que ma vétérinaire exige que ma chatte soit sous sédatif pour un rappel de vaccins ?",
+   "url": "https://www.reddit.com/r/Quebec/comments/1v5ffmo/estce_que_cest_normal_que_ma_vétérinaire_exige/"
+  },
+  {
+   "famille": "fatigue-de-l-humain",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "Tu planque le chat dans un sac en laissant juste dépasser la tête, sauf quand le contrôleur passe: la tu ferme trois minutes le chat va pas crever. Problème résolu. (poste à ne pas prendre vraiment au sérieux...)",
+   "sub": "france",
+   "fil": "Pourquoi faut-il payer pour les chats dans les trains? ",
+   "url": "https://www.reddit.com/r/france/comments/1efwm9m/pourquoi_fautil_payer_pour_les_chats_dans_les/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 58,
+   "texte": "Hello tout le monde ! Je cherche à remplacer la litière de mon chat parce que la mienne commence à me poser problème (odeurs qui reviennent vite + poussière partout dans l'appart). Vous utilisez quoi chez vous qui fonctionne vraiment bien sur la durée ? Je suis preneur de vos retours d'expérience, merci !",
+   "sub": "chats",
+   "fil": "Quelle est la meilleure litière pour chat selon vous ?",
+   "url": "https://www.reddit.com/r/chats/comments/1vqmm7z/quelle_est_la_meilleure_litière_pour_chat_selon/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 47,
+   "texte": "Relax au pire tu dis à ton père ou ta mère de garder le téléphone prêt d'eux et répondre si le vétérinaire se posent des questions, et oublie pas le carnet de santé du chat ;)",
+   "sub": "AskFrance",
+   "fil": "Quel est l'âge minimum pour pouvoir emmener seule son chat chez le vétérinaire ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1vy7iv7/quel_est_lâge_minimum_pour_pouvoir_emmener_seule/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 30,
+   "texte": "J'ai eu des chats tombés de plus haut et qui allaient très bien, sans véto. Par contre, j'étais gamine et c'étaient mes parents qui décidaient de la chose. Une visite véto qui te dit \"tranquille il n'a rien\" ne te coûtera pas très cher non plus, ça vaut quand même pour se rassurer, non?",
+   "sub": "AskFrance",
+   "fil": "Mon chat a fait une chute de 6 mètres mais parait s'en être tiré sans blessures. Voir un véto quand meme ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1ifw928/mon_chat_a_fait_une_chute_de_6_mètres_mais_parait/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 27,
+   "texte": "Je voyage souvent avec mon chat et en effet ils ont ajouté ça y'a quelque temps. Ça me fait chier mais c'est pas illogique non plus : un animal ça demeure un truc qui peut causer des imprévus, par exemple un pipi par terre, c'est bien chiant à nettoyer.",
+   "sub": "france",
+   "fil": "Pourquoi faut-il payer pour les chats dans les trains? ",
+   "url": "https://www.reddit.com/r/france/comments/1efwm9m/pourquoi_fautil_payer_pour_les_chats_dans_les/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 26,
+   "texte": "La technique ultime, caisse à la verticale et tu rentres le chat par le cul, il voit pas où tu le mets et son poids le plaque au fond le temps de refermer. 😅",
+   "sub": "chats",
+   "fil": "Je dois avoir le chat le moins chiant à mettre dans sa cage de transport ",
+   "url": "https://www.reddit.com/r/chats/comments/18s08l6/je_dois_avoir_le_chat_le_moins_chiant_à_mettre/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 26,
+   "texte": "Pour tenir compagnie au premier ? Parfois j'hésite à le faire pour que ma minette ne s'ennuie pas, même si je joue avec elle, etc. Ma vétérinaire m'a dit que c'était pas forcément une bonne idée, les chats étant très territoriaux, on sait jamais comment ça peut se passer, etc... Avez vous des témoignages, dans un sens comme dans l'autre ?",
+   "sub": "chats",
+   "fil": "Est ce que certains d'entre vous ont pris un deuxième chat",
+   "url": "https://www.reddit.com/r/chats/comments/1wbjjpd/est_ce_que_certains_dentre_vous_ont_pris_un/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 26,
+   "texte": "Un changement d'environnement est un évènement stressant pour les chats. Remettez-lui ses anciennes litière et une fois adaptée à sa nouvelle maison, mettez-lui les deux litières. Elle va naturellement continuer d'utiliser l'ancienne, mais le fait d'avoir une deuxième option, plus propre puisque non utilisée, pourrait la tenter. La litière fermée doit aussi être adaptée à sa taille.",
+   "sub": "AskFrance",
+   "fil": "Déménagement du chat, comment faire pour la litière ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1vkfhzp/déménagement_du_chat_comment_faire_pour_la_litière/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 25,
+   "texte": "Mes chats sont stressés au vet pis elles ont jamais eu de médication pour ça. Je changerais de vet",
+   "sub": "Quebec",
+   "fil": "Est-ce que c'est normal que ma vétérinaire exige que ma chatte soit sous sédatif pour un rappel de vaccins ?",
+   "url": "https://www.reddit.com/r/Quebec/comments/1v5ffmo/estce_que_cest_normal_que_ma_vétérinaire_exige/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 24,
+   "texte": "Bonjour! Chaque fois que mon chat va à la litière, je deviens l’esclave des petits grains qu’il sème un peu partout. Pour info c’est une litière végétale, j’ai essayé avec d’autres litières le résultat est le même ! Des astuces ? Merci beaucoup :)",
+   "sub": "chats",
+   "fil": "Astuce sortie litière",
+   "url": "https://www.reddit.com/r/chats/comments/1vamsee/astuce_sortie_litière/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 20,
+   "texte": "Appelles des vétérinaires autour de toi et exposes leur la situation au téléphone. Tu en trouveras forcément un qui ne laissera pas un animal en détresse malgré ça. Tu peux aussi essayer de passer par une association qui s'occupe des chats errants, ils t'aiguilleront.",
+   "sub": "france",
+   "fil": "Véto pour un chat qui n'est pas à moi?",
+   "url": "https://www.reddit.com/r/france/comments/htcwo1/véto_pour_un_chat_qui_nest_pas_à_moi/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 16,
+   "texte": "Non mais c'est certain que mon veto se trompe, déjà il a dit que mon chat était gros (ALORS QU'IL S'EST PAS REGARDÉ DANS UNE GLACE HEIN, TAKES ONE TO KNOW ONE)",
+   "sub": "chats",
+   "fil": "Quelle est la race de ce chat? Le veto m'a dit que c'était un Lumbago mais j'ai des doutes...",
+   "url": "https://www.reddit.com/r/chats/comments/1w7sa9q/quelle_est_la_race_de_ce_chat_le_veto_ma_dit_que/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 15,
+   "texte": "C’est très cute. Mais s’il a la langue sortir ça souvent c’est peut-être le signe d’une maladie des gencives. C’est arrivé à un de mes chat. Tu demanderas au vet de checker ça pendant qu’il règle son autre problème",
+   "sub": "Quebec",
+   "fil": "Tu dois absolument remplir un formulaire pour prendre rendez-vous à la clinique vet de Pointe St-Charles, mais y'a pas de formulaire pour le problème de mon chat",
+   "url": "https://www.reddit.com/r/Quebec/comments/umqzu4/tu_dois_absolument_remplir_un_formulaire_pour/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 14,
+   "texte": "Vous pouvez acheter des \"calmants\" chez un vétérinaire. Mélangez-les avec son alimentation préférée puis attendez que ça agisse. Je ne vous cache pas que le voyage sera éprouvant pour vous deux mais si vous tenez absolument à la garder il n'y a pas 36 solutions. Longues Vies aux Amis des Chats 💖",
+   "sub": "chats",
+   "fil": "Chat sourd + sauvage en déménagement ",
+   "url": "https://www.reddit.com/r/chats/comments/1f0rhcw/chat_sourd_sauvage_en_déménagement/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 12,
+   "texte": "Es-tu sûr que c'est un chat errant ? Elle en a vraiment pas l'air. Tu devrais vérifier avec les voisins si elle a pas déjà une famille, et potentiellement l'emmener chez un véto pour vérifier si elle est pucé",
+   "sub": "chats",
+   "fil": "Je ne sais pas si je devrais adopter le chat errant qui vit chez ma grand mère qui elle, va déménager ?",
+   "url": "https://www.reddit.com/r/chats/comments/1w39huk/je_ne_sais_pas_si_je_devrais_adopter_le_chat/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 11,
+   "texte": "Perso j'habite en plein Paris, je sais pas ce que je peux faire le jour où mon chat va mourir, à part la crémation chez le véto...",
+   "sub": "AskFrance",
+   "fil": "Que faire du cadavre d'un chat en attendant l'ouverture du vétérinaire ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1u4ws2v/que_faire_du_cadavre_dun_chat_en_attendant/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "L'est gros ton chat ! Mais oui pepouze pour l'emmener chez le véto",
+   "sub": "chats",
+   "fil": "Je dois avoir le chat le moins chiant à mettre dans sa cage de transport ",
+   "url": "https://www.reddit.com/r/chats/comments/18s08l6/je_dois_avoir_le_chat_le_moins_chiant_à_mettre/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "Tente la pharmacie avant de déplacer à nouveau ton chat, certaines vendent des médicaments véto. :)",
+   "sub": "france",
+   "fil": "Le vétérinaire ne veut pas me vendre un médicament pour mon chat parce que l'ordonnance n'est pas la sienne... C'est normal ?",
+   "url": "https://www.reddit.com/r/france/comments/zlz3yl/le_vétérinaire_ne_veut_pas_me_vendre_un/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "Mon chat est arrivé un peu comme ça chez nous (en vrai c'est une longue histoire). Ma copine l'emmenait chez le veto de temps en temps et payait les soins. On déménageait et on voulait le garder mais en règle. Le véto a contacté le proprio officiel, sans réponse de sa part au bout d'un mois (il me semble), il a fait les papiers du chat à notre nom.",
+   "sub": "france",
+   "fil": "Véto pour un chat qui n'est pas à moi?",
+   "url": "https://www.reddit.com/r/france/comments/htcwo1/véto_pour_un_chat_qui_nest_pas_à_moi/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 9,
+   "texte": "Si le chat est sous la garde de l'association, et que l'association fait examiner le chat, j'aurais tendance à dire que le chat appartient à l'association. Quand le chat est pris chez le veto, il y a forcément le nom d'une personne ou d'un organisme qui lui est associé. Quelqu'un leur a remis. Le chat ne sort pas de nul part.",
+   "sub": "AskFrance",
+   "fil": "Le vétérinaire a euthanasié le chat sans accord, des recours?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/13qh0ji/le_vétérinaire_a_euthanasié_le_chat_sans_accord/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 8,
+   "texte": "Je suis pas vétérinaire mais je crois que normalement on voit pas à travers les chats",
+   "sub": "france",
+   "fil": "Idées de noms pour ce petit chaton trouvé?",
+   "url": "https://www.reddit.com/r/france/comments/i2hd83/idées_de_noms_pour_ce_petit_chaton_trouvé/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 8,
+   "texte": "Tu fais constater par le véto, quitte à appeler devant lui, que la personne ne veut pas s'en occuper. Tu n'es pas le propriétaire, certes, mais le chat n'appartient à personne d'identifié et tu l'as en ta possession. Le bien-être de l'animal passe avant les arguties juridiques. Tu peux signaler au véto que le refus de soins est mal vu des tribunaux.",
+   "sub": "france",
+   "fil": "Véto pour un chat qui n'est pas à moi?",
+   "url": "https://www.reddit.com/r/france/comments/htcwo1/véto_pour_un_chat_qui_nest_pas_à_moi/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 7,
+   "texte": "Perso je transporte quasiment jamais mes chats mais quand on le fait même pour aller chez le veto c'est avec tous les lockets + des cadenas supplémentaires, je suis super stressée par rapport à ça. Parfois ça peut vraiment être vénère un animal stressé donc depuis on fait comme ça et y'a plus jamais eu de soucis",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "veto-et-sante",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 7,
+   "texte": " Nous capturons les chats, nous les faisons stériliser, vacciner, soigner, **pucer au nom de l'association** Il appartenait à l'association",
+   "sub": "AskFrance",
+   "fil": "Le vétérinaire a euthanasié le chat sans accord, des recours?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/13qh0ji/le_vétérinaire_a_euthanasié_le_chat_sans_accord/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 1155,
+   "texte": "Aller je me lance, je partage une photo de mon chat, quand il fait sa tête mignonne.",
+   "sub": "chats",
+   "fil": "Mon chat qui attend ses gratouilles",
+   "url": "https://www.reddit.com/r/chats/comments/1qvi7cr/mon_chat_qui_attend_ses_gratouilles/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 938,
+   "texte": "Mikey (pas Mickey, aucun lien avec une certaine souris plutôt connue xD) est un chat d'extérieur, bien que récemment il préfère se prélasser dans le salon xD Durant une de ses récentes sorties, il a été surpris par la pluie, et ça lui donne plutôt un certain look à la rock-style, vous ne trouvez pas 😎 ? Manque plus que la veste en cuir xD",
+   "sub": "chats",
+   "fil": "Vous validez ou pas la nouvelle coupe😼",
+   "url": "https://www.reddit.com/r/chats/comments/1tbsrev/vous_validez_ou_pas_la_nouvelle_coupe/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 733,
+   "texte": "Elle s’appelle Luz, elle vient d’avoir tout juste 6 mois et pour tout vous dire je n’étais vraiment pas prête à ce qu’elle grandisse aussi vite. Elle a sauvé ma vie lorsque j’étais au plus bas. Si vous voulez partager des photos de vos chat avec leurs histoires c’est avec plaisir 😊",
+   "sub": "chats",
+   "fil": "Juste pour vous montrer mon chat 🐈 ☺️",
+   "url": "https://www.reddit.com/r/chats/comments/1pvz6o5/juste_pour_vous_montrer_mon_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 683,
+   "texte": "Il avait un billet mais il s’est échappée de son sac de transport pour se mettre sous la rame du train , le train a démarré malgré que les deux femmes ont implorées de pas le faire partir et qu’elles puissent récupérer leur chat sauf que du coup… vous pensez que si il y a procès la SNCF va perdre ?",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 574,
+   "texte": "Salut, Un pote a trouvé ce chat dans la rue et l’a adopté. Je me demande juste quelle race c’est. Je mets quelques photos pour vous aider à juger",
+   "sub": "chats",
+   "fil": "Mon pote a trouvé ce chat dans la rue, quelle race c’est ?",
+   "url": "https://www.reddit.com/r/chats/comments/1nh6niu/mon_pote_a_trouvé_ce_chat_dans_la_rue_quelle_race/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 431,
+   "texte": "C’est le chat de ma vie… il a bientôt 16 ans et a été là dans toutes les étapes importantes de ma vie. Il est plus vieux que mes enfants. J’en ai 2 autres, mais lui il a une place toute particulière dans mon coeur. Il fait de l’hypothyroïdie et il a des injections pour soulager son arthrose. Je redoute le jour où je devrai lui dire au revoir.",
+   "sub": "chats",
+   "fil": "Le chat de ma vie",
+   "url": "https://www.reddit.com/r/chats/comments/1qryxtp/le_chat_de_ma_vie/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 328,
+   "texte": "Mon chat Azrael en train de me juger sans pitié au petit matin..",
+   "sub": "chats",
+   "fil": "Il me juge",
+   "url": "https://www.reddit.com/r/chats/comments/1w4jyok/il_me_juge/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 300,
+   "texte": "Bonjour, voici Ocho, chat tabby de 2 ans et demi que j’ai reccueili il y a environ 6 mois. Quand je le caresse, il fait souvent ça et je suis pas sur de ce que ça veut dire. Petite précision, c’est un chat qui n’a pas été sevré. Merci !",
+   "sub": "chats",
+   "fil": "Jeu, affection ou agacement ?",
+   "url": "https://www.reddit.com/r/chats/comments/1qhzzqo/jeu_affection_ou_agacement/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 259,
+   "texte": "Mon chat a ce comportement depuis quelques semaines. C’est tout nouveau, et il est castré. Sachant qu’il avait été mal sevré par sa mère, donc il a toujours un réflexe de morsure après les caresses. Savez vous à quoi correspond cette attitude chez les chats ?",
+   "sub": "chats",
+   "fil": "Pourquoi mon chat fait ça ?",
+   "url": "https://www.reddit.com/r/chats/comments/1vlrd6j/pourquoi_mon_chat_fait_ça/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 151,
+   "texte": "Bonjour, ma femme a eu un chat qui lui a été offert il y a 4 ans. Mais nous ne connaissons pas la race de celle ci. Auriez vous une idée ?",
+   "sub": "chats",
+   "fil": "La race de se chat svp ?",
+   "url": "https://www.reddit.com/r/chats/comments/16yqwcv/la_race_de_se_chat_svp/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 136,
+   "texte": "Bonjour, J’ai adopté un chat abandonné qui avais 3 semaine environ y’a pas peu de temps, je voudrais avoir un avis sur la race, aujourd’hui elle à environ 1mois et 3 semaines et fais 700/800g. Beaucoup me disent Maine Coon, je l’ai prise en photo sur Google Lens ils suggèrent Maine Coon aussi ou Syberien. Qu’en pensez vous ?",
+   "sub": "chats",
+   "fil": "Avis race de chat",
+   "url": "https://www.reddit.com/r/chats/comments/1gi72q1/avis_race_de_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 115,
+   "texte": "Holà tout le monde, Je voulais vous demander si mes deux chats sont en train de se battre ou pas. Moon (noir, 1 an) a été porté disparu pendant 3 mois et nous l’avons retrouvé il y a moins d’une semaine. Isha (noir/gris, 4 mois) a été adoptée il y a 2 mois. Je ne sais pas s’il faudrait que je fasse autrement pour qu’ils s’entendent mieux. J’ai besoin de votre aide ! 🙏 Merci de vos réponses !",
+   "sub": "chats",
+   "fil": "jeu ou bagarre ?",
+   "url": "https://www.reddit.com/r/chats/comments/1v5ksog/jeu_ou_bagarre/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 102,
+   "texte": "C'est sans doute une erreur d'étourderie de la part des propriétaires de ce pauvre chat. Mais même, ça m'aurait pas paru déconnant de mettre le train en retard pour récupérer un être vivant (je suis végé donc sans doute biaisé..).",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 88,
+   "texte": "Honnêtement je m'en fou et l'immense majorité des gens qui font les chouineuse auraient hurlé au scandale que leur train ait 1h de retard pour sauver un chat. De plus la surmédiatisation d'un fait aussi insignifiant montre bien que notre système médiatique est totalement pourri, je pense qu'il y'a des sujets plus important à traiter en une nationale.",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 87,
+   "texte": "En 2021, je suis rentré en France depuis Shanghai avec mon chat, la cabine n'était pas une option (Covid) Et bien je peux te dire que, même encore aujourd'hui, mon chat n'est plus le même, il est craintif au possible, boîte (c'est psychologique) et j'en passe, alors que même que c'était un chat super joueur et affectueux. Prends ton chat en cabine, sérieusement.",
+   "sub": "france",
+   "fil": "Voyager en avion avec un chat, Soute ou Cabine?",
+   "url": "https://www.reddit.com/r/france/comments/1erhc5u/voyager_en_avion_avec_un_chat_soute_ou_cabine/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 70,
+   "texte": "Tout à fait ! On ne se poserait pas la question si un gosse était sur la voie. Et je trouve bien que ce soit la sncf qui soit attaquée et pas le chauffeur parce qu'ils doivent mettre en place des procédures pour que ça n'arrive plus. Mais franchement, croire qu'un chat est assez intelligent pour éviter un truc de la taille d'un train, faut être con comme un chauffeur sans volant.",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 66,
+   "texte": "Si tu me met dans un appartement absolument inconnu et qu'il n'y a rien qui ressemble aux toilettes que je connais, moi aussi je pisserais sur le tapis. Le chat a été déménagé, attends au moins un mois avant de lui mettre des nouveaux trucs.",
+   "sub": "AskFrance",
+   "fil": "Déménagement du chat, comment faire pour la litière ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1vkfhzp/déménagement_du_chat_comment_faire_pour_la_litière/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 60,
+   "texte": "Et la SNCF devint la Société Nationale de Coupage de Félins...",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 57,
+   "texte": "\" On va pas mettre en retard un train pour un chat \" Bien sûr, pareil quand une vieille traverse lentement et que le feu passe au vert, je lui roule dessus, faudrait quand même pas que je sois en retard.",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 53,
+   "texte": "Alors qu'il suffisait de soulever le train pour récupérer le chat",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "meteo-et-saisons",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 47,
+   "texte": "Une vie ? Tu sais combien d animaux sont heurtés par des trains chaque jour ? Si les maîtresses de ce pauvre chat avaient été moins bêtes/ inconscientes il serait en vie",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 848,
+   "texte": "on était trois. Trois humains. Trois chats. C’était pas un trajet, c’était un pur moment de plaisir (j’ai raté mon arrêt de 4 stations) La mienne c’est la plus belle ( pour les aveugles celle à droite de couleur cendre)",
+   "sub": "chats",
+   "fil": "Moi: je vais être le seul gars chelou avec son chat dans les transports . Le métro : hold my beer",
+   "url": "https://www.reddit.com/r/chats/comments/1kp06cn/moi_je_vais_être_le_seul_gars_chelou_avec_son/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 172,
+   "texte": "Il y a un an un ami à nous a trouvé 4 chatons abandonnés. Il en a pris un qu’il a appelé Alfred, il a donné Achille à son frère et Azuki est allé chez sa voisine. Nous avions déjà un chat (Moustique) mais on en voulait un 2ème. Alors on a adopté Athéna. Aujourd'hui elle a 1 an 1 mois et elle s’est très bien intégrée chez nous !",
+   "sub": "chats",
+   "fil": "Voilà un an que tu es chez nous !",
+   "url": "https://www.reddit.com/r/chats/comments/1t8cehg/voilà_un_an_que_tu_es_chez_nous/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 138,
+   "texte": "Bonjour à tous, Est ce que vous avez déjà fais un vol longue distance avec votre chat, comment ça s'est passé et qu'est ce que vous avez fais pour que ça se passe au mieux ? Je vais devoir déménager au Canada l'année prochaine et j'aimerai que tout ce passe au mieux pour mon chat, j'ai vu que je peux la prendre en cabine avec moi ce qui me rassure déjà beaucoup.",
+   "sub": "chats",
+   "fil": "Voyage en avion",
+   "url": "https://www.reddit.com/r/chats/comments/1v7zecw/voyage_en_avion/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 124,
+   "texte": "Je m'ennuie en voiture donc je demande à chat GPT de me raconter des blagues nulles. Quelle ne fut pas ma surprise de voir que même les IA ont peurs de tomber du balcon du 5ème !",
+   "sub": "france",
+   "fil": "Chat GPT a un humour variable, histoire en 5 actes. La fin va vous surprendre !",
+   "url": "https://www.reddit.com/r/france/comments/16jfzxg/chat_gpt_a_un_humour_variable_histoire_en_5_actes/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 120,
+   "texte": "\"La mère et sa fille s'apprêtent à quitter la capitale en direction de Bordeaux, en Gironde, quand le chat, transporté dans une caisse, échappe à leur attention et parvient à se faire la malle.\" Faudra m'expliquer, ils ont ouvert la caisse du chat ? En pleine gare? Faut être très inconscient pour faire ça",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 112,
+   "texte": "J'ai toujours entendu que les chats sont difficiles, mais perso mon chat adore vraiment tout ce qu'on lui donne ! Peluches, petits jouets, nouveaux griffoirs (quelque soit la matière), nouveau sac de transport, nouveau plaid, ... La voici deux seconde après avoir reçu un nouveau jouet, et elle joue encore avec des semaines plus tard dès que je le ressors du placard !",
+   "sub": "chats",
+   "fil": "Mon chat adore littéralement tout ce qu'on lui donne",
+   "url": "https://www.reddit.com/r/chats/comments/1ls82zb/mon_chat_adore_littéralement_tout_ce_quon_lui/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "fil",
+   "score": 81,
+   "texte": "J'essaie de trouver une justification au fait qu'il faille payer un billet pour les chats qui voyagent en cage sur nos genoux, vu que le fait de payer ne donne lieu à strictement aucun service, mais je ne trouve juste pas de réponse. Parce que j'ai juste l'impression de bien me faire pigeonner en payant un billet pour mon sac à dos juste parce qu'il y a un chat dedans.",
+   "sub": "france",
+   "fil": "Pourquoi faut-il payer pour les chats dans les trains? ",
+   "url": "https://www.reddit.com/r/france/comments/1efwm9m/pourquoi_fautil_payer_pour_les_chats_dans_les/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 53,
+   "texte": "Un chat qui se sauve apeuré dans un endroit bruyant qu'il ne connait pas, c'est pas 15 minutes pour l'attraper et le remettre dans sa cage",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 44,
+   "texte": "perso quand j'ai besoin de mettre mon chat dans son sac de transport, je fais gaffe à ce que ce soit la première chose faite, pour pas l'alerter et le mettre en mode fuite en commençant à déplacer une valise, mettre mes chaussures,etc. J'essaie de le cueillir quand il dort donc un peu pataud et pas bien reveillé pour qu'il soit docile donc.",
+   "sub": "chats",
+   "fil": "Chat difficile à mettre dans sa cage de voyage...Help",
+   "url": "https://www.reddit.com/r/chats/comments/1po21tw/chat_difficile_à_mettre_dans_sa_cage_de_voyagehelp/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 42,
+   "texte": "TLDR : le chat miaulait, des voyageurs s'en sont plaints, les contrôleurs ont proposé à la voyageuse de bouger dans une voiture moins pleine, la voyageuse a refusé, et c'est là que la prune est tombée",
+   "sub": "france",
+   "fil": "Une voyageuse verbalisée par un contrôleur SNCF car son chat miaulait dans le train",
+   "url": "https://www.reddit.com/r/france/comments/1n0nrzt/une_voyageuse_verbalisée_par_un_contrôleur_sncf/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 33,
+   "texte": "En plus des techniques déjà citées, tu as celle du burrito félin. Un bon gros plaid, tu le poses sur le chat puis tu l'enroules dedans, et tu glisses le burrito dans la cage, avant d'enlever le plaid.",
+   "sub": "chats",
+   "fil": "Chat difficile à mettre dans sa cage de voyage...Help",
+   "url": "https://www.reddit.com/r/chats/comments/1po21tw/chat_difficile_à_mettre_dans_sa_cage_de_voyagehelp/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 30,
+   "texte": " et je peux imaginer qu'il ait réussi à ouvrir sa cage ou son sac à force de se débattre dedans. Une cage conçue pour le transport d'animaux et correctement fermée ? non - ou alors c'est le LockPickingKitty ton chat.",
+   "sub": "AskFrance",
+   "fil": "Vous en pensez quoi de l’histoire du pauvre chat écrasée par un train de la SNCF ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/10ku8as/vous_en_pensez_quoi_de_lhistoire_du_pauvre_chat/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 27,
+   "texte": "Attention prendre un animal dans un petit contenant (genre d'un chat dans sa caisse) c'est une option en plus a prendre qui est facturée. Je ne savais pas et je me suis pris une amende la première fois.",
+   "sub": "AskFrance",
+   "fil": "Comment prendre le train avec son chat ?",
+   "url": "https://www.reddit.com/r/AskFrance/comments/1vf604p/comment_prendre_le_train_avec_son_chat/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 23,
+   "texte": "On a toujours déménagé les chats en dernier. On les enferme dans une pièce vide avec leurs affaires puis une fois que tout est fini on vient les chercher. Ça évite justement de les perdre avec la porte ouverte. Sinon si tu veux les emmener en premier, même principe, enfermé dans une pièce vide avec surtout un gros warning si vous êtes plusieurs à faire le déménagement.",
+   "sub": "chats",
+   "fil": "Déménagement avec deux chats",
+   "url": "https://www.reddit.com/r/chats/comments/1lgwk86/déménagement_avec_deux_chats/"
+  },
+  {
+   "famille": "transport-et-sac",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 19,
+   "texte": "J'ai pris l'article de BFM qui parle d'une caisse parce que celui de 20min expliquant que le chat est dans une sacoche sans laisse... J'ose espérer que BFM a raison et 20min se trompe",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "betises-et-degats",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 22,
+   "texte": "Aucune chance, parce que de la même manière, les maitres sont responsables du chat et pourraient être poursuivi pour les dégats économiques liés au retard.",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "betises-et-degats",
+   "langue": "fr",
+   "genre": "commentaire",
+   "score": 2,
+   "texte": "La chose horrible c'est qu'une petite fille aie vu son chat mourir devant ses yeux du fait de la bêtise puis de l'inaction de sa mère. Ensuite si on prend du recul le chat est une espèce invasive responsable d'un vrai désastre écologique https://www.sciencesetavenir.fr/animaux/chats/les-chats-responsables-d-un-desastre-ecologique_105142",
+   "sub": "france",
+   "fil": "Paris: La décision de la SNCF de faire rouler un train sur un chat suscite l’indignation",
+   "url": "https://www.reddit.com/r/france/comments/10h2d4d/paris_la_décision_de_la_sncf_de_faire_rouler_un/"
+  },
+  {
+   "famille": "betises-et-degats",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 3,
+   "texte": "Then they asked me to take her out. I explained that was a bad idea and told them about the “relaxing wipes.” A guy ordered me to take her out! Keep in mind that the room we were in was like somebody’s office, with computers, bookshelves, and stuff everywhere, OMG. I can only imagine the chaos if you'd taken her out. My cat would run riot.",
+   "sub": "cats",
+   "fil": "Warning— if you’re flying with your cat",
+   "url": "https://www.reddit.com/r/cats/comments/17g7aqy/warning_if_youre_flying_with_your_cat/"
+  },
+  {
+   "famille": "betises-et-degats",
+   "langue": "en",
+   "genre": "commentaire",
+   "score": 1,
+   "texte": "My cat doesn't love the car but the chaos of the airport would be sooo much worse. Especially going through security. I would drive personally",
+   "sub": "CatAdvice",
+   "fil": "Would You Drive 12 Hours or Fly 1.5 Hours With a Cat?",
+   "url": "https://www.reddit.com/r/CatAdvice/comments/1vufo2j/would_you_drive_12_hours_or_fly_15_hours_with_a/"
+  }
+ ]
+}

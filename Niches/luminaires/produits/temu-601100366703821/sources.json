@@ -1,0 +1,108 @@
+{
+  "supplier": "Temu Belgium",
+  "supplier_product_id": "601100366703821",
+  "supplier_reference": "GU1620576",
+  "source_url": "https://www.temu.com/goods.html?goods_id=601100366703821",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": null,
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/carrousels/atelier-27-v3/01-cover-fond-blanc.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jour Atelier 27 vert monté sur un kit de suspension E27 ; câble, douille et ampoule non inclus"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/carrousels/atelier-27-v3/02-bauhaus-parisien-jaune-gris-bleu.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jours Atelier 27 jaune, gris et bleu au-dessus d’un îlot de cuisine"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/carrousels/atelier-27-v3/03-seventies-inox-rose.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jour Atelier 27 rose au-dessus d’une table ronde en inox"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/carrousels/atelier-27-v3/04-maison-campagne-kaki.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jour Atelier 27 kaki au-dessus d’une table de salle à manger en bois"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/carrousels/atelier-27-v3/05-cabane-atlantique-bleu-blanc-kaki.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jours Atelier 27 bleu, blanc et kaki au-dessus d’un îlot face à l’océan"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/carrousels/atelier-27-v3/06-chalet-retro-noir.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jour Atelier 27 noir au-dessus d’une table de chalet"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/carrousels/atelier-27-v3/07-bistrot-fifties-vert-rose-jaune.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jours Atelier 27 vert, rose et jaune au-dessus d’un îlot de bistrot"
+    },
+    {
+      "order": 8,
+      "local": "../../assets/carrousels/atelier-27-v3/08-neo-folklore-noir-blanc.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Abat-jour Atelier 27 noir et blanc dans un couloir d’entrée"
+    },
+    {
+      "order": 9,
+      "local": "../../assets/carrousels/atelier-27-v3/09-dimensions.png",
+      "source": null,
+      "generated": "atelier-27-v3",
+      "alt": "Diamètre de l’abat-jour Atelier 27 : 27 cm"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Abat-jour seul",
+    "Matière": "Métal",
+    "Diamètre": "27 cm",
+    "Hauteur": "Non communiquée par le fournisseur",
+    "Compatibilité annoncée": "Douille à vis E27",
+    "Partie électrique": "Aucune : l’abat-jour n’est pas un appareil électrique",
+    "Coloris": "Jaune, gris, rose, kaki, noir et blanc, tout noir, blanc, bleu, vert",
+    "Origine indiquée": "Guangdong, Chine",
+    "Référence fournisseur": "GU1620576"
+  },
+  "variants": {
+    "Couleur": [
+      "Jaune",
+      "Gris",
+      "Rose",
+      "Kaki",
+      "Noir et blanc",
+      "Tout noir",
+      "Blanc",
+      "Bleu",
+      "Vert"
+    ],
+    "Diamètre": [
+      "Ø 27 cm"
+    ]
+  },
+  "unknowns": [
+    "Hauteur de l’abat-jour : non lisible sur la fiche fournisseur.",
+    "Diamètre exact de l’ouverture de fixation : non communiqué.",
+    "Poids et épaisseur du métal : non communiqués.",
+    "Prix de vente TTC : à fixer.",
+    "Délai client réel depuis la Belgique : à confirmer avant publication."
+  ],
+  "blocking": []
+}

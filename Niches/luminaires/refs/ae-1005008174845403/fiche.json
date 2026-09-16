@@ -1,0 +1,202 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005008174845403",
+  "titre": "Applique Murale Nordique en Fer pour Décoration de Chambre à Coucher, Lumière Linéaire avec Spot de Lecture, Hôtel, Nik, Luxe, Moderne",
+  "prix": "21,19€",
+  "prix_barre": "21,78€",
+  "vendeur": "Homocean Lighting Store",
+  "specs": [
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "249-2000"
+      ]
+    },
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Méthode d'installation",
+      "valeurs": [
+        "autonome"
+      ]
+    },
+    {
+      "nom": "est_personnalisé",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Est-ce un appareil intelligent",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Inclut-il le PCBA ?",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Numéro de Modèle",
+      "valeurs": [
+        "0jc109"
+      ]
+    },
+    {
+      "nom": "Zone d'éclairage",
+      "valeurs": [
+        "3-5 mètres carrés"
+      ]
+    },
+    {
+      "nom": "Application",
+      "valeurs": [
+        "Salle à manger,Chambre à coucher,entrée,étude"
+      ]
+    },
+    {
+      "nom": "Nombre de sources lumineuses",
+      "valeurs": [
+        "2"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Type d'ombre",
+      "valeurs": [
+        "Acrylique"
+      ]
+    },
+    {
+      "nom": "Direction de l'ombre",
+      "valeurs": [
+        "Vers le bas"
+      ]
+    },
+    {
+      "nom": "Type de base",
+      "valeurs": [
+        "LED"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "courant alternatif"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Appliques murales"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce,ROHS"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "LED"
+      ]
+    },
+    {
+      "nom": "Type d'installation",
+      "valeurs": [
+        "Fixé au mur"
+      ]
+    },
+    {
+      "nom": "Nom de marque",
+      "valeurs": [
+        "Homocean"
+      ]
+    },
+    {
+      "nom": "Est à intensité variable",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Matériau du corps",
+      "valeurs": [
+        "Fer"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "90-260V"
+      ]
+    },
+    {
+      "nom": "Utiliser",
+      "valeurs": [
+        "Éclairage quotidien"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "WD255-Black",
+        "WD255-BlackGold",
+        "WD255-Gold",
+        "WD256-Black",
+        "WD256-BlackGold",
+        "WD256-Gold",
+        "WD256-Black-2PCS",
+        "WD256-BlackGold-2PCS",
+        "WD256-Gold-2PCS"
+      ]
+    },
+    {
+      "nom": "Température de Couleur",
+      "valeurs": [
+        "Blanc chaud (2700-3500K)",
+        "Blanc froid (5500-7000K)"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005008174845403.html",
+  "recupere_le": "2026-09-10",
+  "images": {
+    "galerie": 6,
+    "variantes": 9,
+    "description": 10
+  }
+}

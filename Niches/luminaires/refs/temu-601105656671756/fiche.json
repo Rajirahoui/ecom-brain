@@ -1,0 +1,129 @@
+{
+  "plateforme": "temu",
+  "id": "601105656671756",
+  "titre": "Lustre suspendu moderne minimaliste à LED tricolore et intensité variable pour salle à manger, comptoir de bar, lustre suspendu de plafond long et ondulé",
+  "prix": "54,59€",
+  "vendus": 43,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Méthode de contrôle",
+      "valeurs": [
+        "Interrupteur"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Embellissement",
+      "valeurs": [
+        "Autres embellissements"
+      ]
+    },
+    {
+      "nom": "Type de luminaire",
+      "valeurs": [
+        "Non détachable"
+      ]
+    },
+    {
+      "nom": "Forme du luminaire",
+      "valeurs": [
+        "Près du plafond"
+      ]
+    },
+    {
+      "nom": "Matériau de l'abat-jour",
+      "valeurs": [
+        "Acrylique"
+      ]
+    },
+    {
+      "nom": "Type de montage",
+      "valeurs": [
+        "Fixation semi-encastrée"
+      ]
+    },
+    {
+      "nom": "Accessoires inclus",
+      "valeurs": [
+        "Matériel d'installation"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Câblé"
+      ]
+    },
+    {
+      "nom": "Plage de tension acceptable",
+      "valeurs": [
+        "220V-240V"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Sans batterie"
+      ]
+    },
+    {
+      "nom": "Contient une source de lumière",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Est-ce vendu avec une télécommande ?",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Mode de couleur",
+      "valeurs": [
+        "Changement de lumière tricolore"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "HG12111436"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: Noir"
+      ],
+      "prix": "54,59€",
+      "stock": 1,
+      "image": "https://img.kwcdn.com/product/fancy/a23295ce-a051-431d-a122-8b45d0711a1c.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?goods_id=601105656671756",
+  "recupere_le": "2026-09-08",
+  "images": {
+    "galerie": 15,
+    "variantes": 1,
+    "description": 0
+  }
+}

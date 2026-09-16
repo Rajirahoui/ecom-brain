@@ -1,0 +1,139 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005009580354246",
+  "titre": "Lampadaire LED à intensité variable 32W, 183cm, 3000LM, 2700K-6500K, lampe de lecture réglable, fonction mémoire, noir avec télécommande",
+  "prix": "62,69€",
+  "prix_barre": "",
+  "vendeur": "OEEGOO EU Store",
+  "specs": [
+    {
+      "nom": "Is Smart Device",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "High-concerned chemical",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Installation Method",
+      "valeurs": [
+        "Assemblage"
+      ]
+    },
+    {
+      "nom": "Luminous Flux",
+      "valeurs": [
+        "2000-82000"
+      ]
+    },
+    {
+      "nom": "Model Number",
+      "valeurs": [
+        "FL1011"
+      ]
+    },
+    {
+      "nom": "Is Include PCBA",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Is Dimmable",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Is Bulbs Included",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "ce"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Power Source",
+      "valeurs": [
+        "courant alternatif"
+      ]
+    },
+    {
+      "nom": "Item Type",
+      "valeurs": [
+        "Lampadaires"
+      ]
+    },
+    {
+      "nom": "Brand Name",
+      "valeurs": [
+        "Oraymin"
+      ]
+    },
+    {
+      "nom": "Application",
+      "valeurs": [
+        "Chambre à coucher"
+      ]
+    },
+    {
+      "nom": "Switch Type",
+      "valeurs": [
+        "télécommande"
+      ]
+    },
+    {
+      "nom": "Voltage",
+      "valeurs": [
+        "220 V"
+      ]
+    },
+    {
+      "nom": "Body Material",
+      "valeurs": [
+        "Fer"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "32W"
+      ]
+    },
+    {
+      "nom": "Couleur du corps",
+      "valeurs": [
+        "noir"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005009580354246.html",
+  "recupere_le": "2026-09-10",
+  "images": {
+    "galerie": 6,
+    "variantes": 1,
+    "description": 7
+  }
+}

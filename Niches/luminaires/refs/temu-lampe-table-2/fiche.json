@@ -1,0 +1,159 @@
+{
+  "plateforme": "temu",
+  "id": "601100123984564",
+  "titre": "Lampe de Bureau LED Luxe Léger, Style INS, Aurore Tricolore, Batterie Rechargeable 1200mAh, Longue Durée de Vie de la Batterie, Artisanat en Plastique Traditionnel, Chargement par Interface USB, Portable, Convient pour les Dîners Familiaux, Ambiance Actif, Restaurant, Bureau, Lecture",
+  "prix": "9,66€-11,15€",
+  "vendus": 6100,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Méthode de contrôle",
+      "valeurs": [
+        "Touche"
+      ]
+    },
+    {
+      "nom": "Matériel",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Méthode d'éclairage",
+      "valeurs": [
+        "Ajustable"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Plastique"
+      ]
+    },
+    {
+      "nom": "Type d'interrupteur",
+      "valeurs": [
+        "Touche"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Chargement USB"
+      ]
+    },
+    {
+      "nom": "Tension de fonctionnement",
+      "valeurs": [
+        "≤36V"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Batterie rechargeable"
+      ]
+    },
+    {
+      "nom": "Batterie rechargeable",
+      "valeurs": [
+        "Batterie lithium-ion-série 18650"
+      ]
+    },
+    {
+      "nom": "Contient des composants électroniques/carte mère",
+      "valeurs": [
+        "Contient des composants électroniques ou une carte mère"
+      ]
+    },
+    {
+      "nom": "Type de source lumineuse",
+      "valeurs": [
+        "Lumières LED"
+      ]
+    },
+    {
+      "nom": "Utilisations spécifiques du produit",
+      "valeurs": [
+        "Pour la décoration"
+      ]
+    },
+    {
+      "nom": "Capacité de la batterie (mAh)",
+      "valeurs": [
+        "1200"
+      ]
+    },
+    {
+      "nom": "Couleur",
+      "valeurs": [
+        "Blanc",
+        "Noir",
+        "Doré",
+        "Orange",
+        "Café"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "AF1234411"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: 【Noir】"
+      ],
+      "prix": "9,68€",
+      "stock": 70,
+      "image": "https://img.kwcdn.com/product/fancy/fff3d989-aa32-46cf-8d72-54cb61a6fb72.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 【Blanc】"
+      ],
+      "prix": "9,64€",
+      "stock": 29,
+      "image": "https://img.kwcdn.com/product/fancy/d1600bf0-8ea5-478a-aeb1-c7bb93e67238.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 【Doré】"
+      ],
+      "prix": "9,72€",
+      "stock": 28,
+      "image": "https://img.kwcdn.com/product/fancy/19e6074a-6fc7-4eac-bfb8-b5a1c1fc8c64.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: 【Café】"
+      ],
+      "prix": "9,70€",
+      "stock": 80,
+      "image": "https://img.kwcdn.com/product/fancy/2cb5968d-2575-431b-9baa-8900399e8ada.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Orange"
+      ],
+      "prix": "8,22€",
+      "stock": 62,
+      "image": "https://img.kwcdn.com/product/fancy/6d8d720f-fead-463e-b6e9-85eb0aed3204.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601100123984564&from_share=1",
+  "recupere_le": "2026-09-13",
+  "images": {
+    "galerie": 13,
+    "variantes": 5,
+    "description": 0
+  }
+}

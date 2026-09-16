@@ -1,0 +1,137 @@
+{
+  "plateforme": "temu",
+  "id": "605853134504196",
+  "titre": "1 Lustre Long Pendentif Moderne Minimaliste en Forme de Vague avec LED LED Tricolore à Intensité Variable - Plafonnier Doré/Noir Adapté pour Chambre, Salle à Manger, Installation Semi-Encastrée, Plafonnier Filaire (Interrupteur Non Inclus)",
+  "prix": "63,13€-63,41€",
+  "vendus": 177,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Méthode de contrôle",
+      "valeurs": [
+        "Interrupteur"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Embellissement",
+      "valeurs": [
+        "Autres embellissements"
+      ]
+    },
+    {
+      "nom": "Type de luminaire",
+      "valeurs": [
+        "Non détachable"
+      ]
+    },
+    {
+      "nom": "Forme du luminaire",
+      "valeurs": [
+        "Près du plafond"
+      ]
+    },
+    {
+      "nom": "Matériau de l'abat-jour",
+      "valeurs": [
+        "Silicone"
+      ]
+    },
+    {
+      "nom": "Type de montage",
+      "valeurs": [
+        "Fixation semi-encastrée"
+      ]
+    },
+    {
+      "nom": "Accessoires inclus",
+      "valeurs": [
+        "Matériel d'installation"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Câblé"
+      ]
+    },
+    {
+      "nom": "Plage de tension acceptable",
+      "valeurs": [
+        "220V-240V"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Sans batterie"
+      ]
+    },
+    {
+      "nom": "Contient une source de lumière",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Est-ce vendu avec une télécommande ?",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Mode de couleur",
+      "valeurs": [
+        "Changement de lumière tricolore"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "53M4G52083"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Personnes concernées: Luxe léger doré"
+      ],
+      "prix": "63,13€",
+      "stock": 13,
+      "image": "https://img.kwcdn.com/product/fancy/17e02217-9bcd-47d6-bbbc-97c0e2aa6f6b.jpg"
+    },
+    {
+      "specs": [
+        "Personnes concernées: Noir atmosphérique"
+      ],
+      "prix": "63,41€",
+      "stock": 10,
+      "image": "https://img.kwcdn.com/product/fancy/5517f026-0635-4151-b0e9-d5da7046e6a8.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?goods_id=605853134504196",
+  "recupere_le": "2026-09-08",
+  "images": {
+    "galerie": 12,
+    "variantes": 2,
+    "description": 0
+  }
+}

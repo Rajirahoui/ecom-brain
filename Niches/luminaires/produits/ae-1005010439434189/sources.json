@@ -1,0 +1,102 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005010439434189",
+  "source_url": "https://fr.aliexpress.com/item/1005010439434189.html",
+  "supplier_title": "LED applique extérieure IP65 capteur de mouvement étanche rotatif porche lumière Villa entrée cour salon maison décorative",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": "Livraison gratuite \nLivraison : sep. 15 - 19 \nService de livraison :   Colissimo   Colis Privé   Mondial Relay , etc.  ",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/carrousels/pivot-350-v1/01-cover.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "Applique murale LED noire allumée sur un mur d’entrée, détecteur visible sous le corps"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/carrousels/pivot-350-v1/02-ambiance-entree.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "L’applique éclaire une porte d’entrée à la tombée du jour"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/carrousels/pivot-350-v1/03-detail-produit.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "Vue rapprochée du corps en aluminium, du diffuseur et du détecteur"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/carrousels/pivot-350-v1/04-rotation-350.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "Schéma de la rotation du corps sur 350°, du plafond vers le sol"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/carrousels/pivot-350-v1/05-eclairage-acces.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "La lumière descend sur les marches d’un accès extérieur"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/carrousels/pivot-350-v1/06-avec-sans-detecteur.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "Comparaison de la version avec détecteur et de la version sans détecteur"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/carrousels/pivot-350-v1/07-design-sans-detecteur.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "La version sans détecteur, montée près d’une porte"
+    },
+    {
+      "order": 8,
+      "local": "../../assets/carrousels/pivot-350-v1/08-guide-tailles.png",
+      "source": null,
+      "generated": "pivot-350-v1",
+      "alt": "Guide des formats : 20 cm 12 W, 30 cm 18 W, 40 cm 24 W, 50 cm 30 W, hauteur 16 cm, profondeur 13 cm"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Applique murale à LED intégrée",
+    "Matière du corps": "Aluminium",
+    "Longueurs proposées": "20, 30, 40 et 50 cm",
+    "Hauteur": "16 cm",
+    "Profondeur": "13 cm",
+    "Orientation": "350° selon le schéma fournisseur",
+    "Puissances annoncées": "12 W (20 cm), 18 W (30 cm), 24 W (40 cm), 30 W (50 cm)",
+    "Température de lumière": "Blanc chaud, seule option proposée",
+    "Tension indiquée": "220 V",
+    "Indice de protection annoncé": "IP65",
+    "Détecteur de mouvement": "Selon la version choisie",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "Mood light"
+  },
+  "variants": {
+    "Version": [
+      "Avec détecteur",
+      "Sans détecteur"
+    ],
+    "Longueur": [
+      "20 cm",
+      "30 cm",
+      "40 cm",
+      "50 cm"
+    ]
+  },
+  "unknowns": [
+    "Contradiction fournisseur : la fiche indique « ampoules incluses : non » alors que la LED est intégrée. À clarifier.",
+    "Indice IP65 et tension 220 V : annonces fournisseur, sans document de conformité fourni.",
+    "Portée et angle du détecteur de mouvement : non communiqués.",
+    "Poids, flux lumineux réel et durée de vie annoncée : non communiqués de façon fiable.",
+    "Contenu exact du carton (visserie, notice, langue de la notice) : non communiqué.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": []
+}

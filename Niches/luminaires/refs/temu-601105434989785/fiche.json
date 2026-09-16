@@ -1,0 +1,75 @@
+{
+  "plateforme": "temu",
+  "id": "601105434989785",
+  "titre": "Lampe Suspendue Moderne à Niveaux Courbés - Abat-jour Élégant à Couches avec Courbes Douces en Blanc, Matériau Plastique Durable, Design Contemporain Minimaliste, Adaptée pour Chambre, Salon, Couloir - Compatible avec les Appareils d'Éclairage Intelligents (Ampoule/Source de Lumière Non Incluse) ",
+  "prix": "24,06€",
+  "vendus": 673,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Plastique"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Forme",
+      "valeurs": [
+        "Autres formes"
+      ]
+    },
+    {
+      "nom": "Type de finition métal",
+      "valeurs": [
+        "Autres types"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Utilisation sans électricité"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Sans batterie"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "CH11504898"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Anhui, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: Blanc"
+      ],
+      "prix": "24,06€",
+      "stock": 3,
+      "image": "https://img.kwcdn.com/product/open/75173626d6654bb4842554749dc35872-goods.jpeg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?goods_id=601105434989785",
+  "recupere_le": "2026-09-08",
+  "images": {
+    "galerie": 8,
+    "variantes": 1,
+    "description": 0
+  }
+}

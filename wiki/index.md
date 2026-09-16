@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-27
+updated: 2026-09-14
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -277,6 +277,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/decors-reels-generation-images-produit|Décors réels pour la génération d'images produit]] — base cumulative : on reprend une photo d'un lieu réellement construit et on y pose le produit. Deux régimes (vitrine / projection), sources qui marchent (AD pour la vitrine, **annonces PAP meublées** pour la projection), indices de vraie vie, décors rejetés et pourquoi.
 - [[wiki/concepts/Critère anti-vanité|Critère anti-vanité]] — on juge sur la moyenne des relevés récents, jamais sur un pic isolé ni un cumul historique. Même règle que le creux Trends, le compteur d'annonces et le score d'outil.
 - [[wiki/concepts/Retargeting|Retargeting]] — 97-99 % des clics payés ne convertissent pas ; le trafic Google se recible sur Meta/TikTok à CPM bas. Qualifié ≠ chaud, 7 à 15 points de contact.
 - [[wiki/concepts/Lead magnet|Lead magnet]] — « avoir une audience, c'est toujours mieux qu'avoir du trafic » ; la capture d'email transforme les visites d'articles en liste. Ce que le SEO doit devenir.

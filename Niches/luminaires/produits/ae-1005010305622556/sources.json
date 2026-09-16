@@ -1,0 +1,87 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005010305622556",
+  "source_url": "https://fr.aliexpress.com/item/1005010305622556.html",
+  "supplier_title": "Éclairage LED applique IP65 jardin AC longue applique murale extérieure étanche moderne longue bande 85-256v décoration extérieure",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": "Livraison gratuite \nLivraison : sep. 12 - 16 \nService de livraison :   Colissimo   Colis Privé   Mondial Relay , etc.  ",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/products/ae-1005010305622556/01-79572773.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S8a2fc523aee54909a4f485bc0716ce88A.jpg",
+      "alt": "Applique linéaire noire allumée sur le mur d’une terrasse"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/products/ae-1005010305622556/02-9041220a.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sefbb4339e4fd4a17a191a5b11a5f688cY.jpg",
+      "alt": "Applique linéaire de 145 cm installée verticalement sur une façade"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/products/ae-1005010305622556/03-03feb815.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S07fead8355364f64b3fcc19456ee75f3r.jpg",
+      "alt": "Schéma fournisseur des cinq longueurs : 55, 80, 100, 120 et 145 cm"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/products/ae-1005010305622556/04-6c17126a.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S7a55a9f510fc4a8893e0acb11b94ed62E.jpg",
+      "alt": "Cotes fournisseur de la section : 3,7 cm de haut et 2,6 cm de profondeur"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/products/ae-1005010305622556/05-6b0b8ab1.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sd6bfdb61cd8b446a9132b28b0e4df26bm.jpg",
+      "alt": "Applique linéaire installée en extérieur puis dans une cage d’escalier"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/products/ae-1005010305622556/06-f9e67b0f.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S7fea70d9bcc048f0967593d70e694e93U.jpg",
+      "alt": "Applique linéaire allumée près d’une pergola"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/products/ae-1005010305622556/07-97176867.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S2cfa535b025d4bb8904cb8e34ad8b75aL.jpg",
+      "alt": "Vue de profil du corps en aluminium, épaisseur 2,6 cm"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Applique murale linéaire à LED intégrée",
+    "Matière du corps": "Aluminium",
+    "Longueurs proposées": "55, 80, 100, 120 et 145 cm",
+    "Section": "3,7 cm de haut sur 2,6 cm de profondeur",
+    "Températures proposées": "Blanc chaud ou lumière naturelle",
+    "Puissances annoncées": "12, 22, 32, 40 et 48 W, correspondance avec les longueurs non précisée",
+    "Tension indiquée": "85-265 V",
+    "Indice de protection annoncé": "IP65",
+    "Certifications indiquées": "CE, RoHS",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "BD-01"
+  },
+  "variants": {
+    "Température": [
+      "Blanc chaud",
+      "Lumière naturelle"
+    ],
+    "Longueur": [
+      "55 cm",
+      "80 cm",
+      "100 cm",
+      "120 cm",
+      "145 cm"
+    ]
+  },
+  "unknowns": [
+    "Correspondance entre les puissances annoncées (12 à 48 W) et les cinq longueurs : non publiée.",
+    "Indice IP65 et certifications CE/RoHS : annonces fournisseur, sans document joint.",
+    "Poids par longueur : le tableau indique « 2 à 2,9 lb » sans préciser le modèle.",
+    "Contradiction fournisseur : « résistant à l’humidité » dans le tableau, « IP65 » dans le titre et sur les visuels.",
+    "Flux lumineux réel et température de couleur en kelvins : non communiqués.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": []
+}

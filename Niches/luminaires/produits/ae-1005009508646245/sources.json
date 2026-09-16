@@ -1,0 +1,93 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005009508646245",
+  "source_url": "https://fr.aliexpress.com/item/1005009508646245.html",
+  "supplier_title": "Nordique minimaliste Wabi Sabi tissu lustre salon salle à manger chambre suspension maison éclairage intérieur lampe suspendue luminaire",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": "Économique: Livraison gratuite \nLivraison : oct. 12 - nov. 08 ,l'article est expédié dans les 10 jours ",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/products/ae-1005009508646245/01-3083260f.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sab7ac83c286d44b9be6b48809f6f362fa.jpg",
+      "alt": "Suspension en tissu à deux étages, fixée sous une rosace de plafond moulurée"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/products/ae-1005009508646245/03-723a564d.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S218b8ef22b7f41f29800bbfabea63da9o.jpg",
+      "alt": "Suspension en tissu au-dessus d’un lit, dans une chambre claire"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/products/ae-1005009508646245/04-a40e37ab.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sc9924bb74e8544709daceef895b96158E.jpg",
+      "alt": "Vue rapprochée du tissu et des deux étages de l’abat-jour"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/products/ae-1005009508646245/05-3011b0b4.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S12d6c8bd3f5b49eaa2f510e6ed94eaf3v.jpg",
+      "alt": "Suspension en tissu allumée, vue d’ensemble"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/products/ae-1005009508646245/06-20dfe9de.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S4199e1c54d7c44e5a6e3b84a380d6831O.jpg",
+      "alt": "Suspension en tissu vue de trois quarts, câble et embout en bois visibles"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/products/ae-1005009508646245/07-e810e5a7.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S8d66d5e6ef3e4c8eb11be96b1dcfb63c9.jpg",
+      "alt": "Cotes fournisseur du modèle 45 cm : diamètre 45 cm, rosace 10 cm, câble 150 cm réglable, douille E27"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/products/ae-1005009508646245/08-2927179f.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sfd8bb08487af47199f0aa8dc40e95aed1.jpg",
+      "alt": "Cotes fournisseur du modèle 70 cm : diamètre 70 cm, rosace 10 cm, câble 150 cm réglable, douille E27"
+    },
+    {
+      "order": 8,
+      "local": "../../assets/products/ae-1005009508646245/09-f53259c8.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S554b986b1396467ca7941c985f8499edQ.jpg",
+      "alt": "Cotes fournisseur du modèle 58 cm : diamètre 58 cm, rosace 10 cm, câble 150 cm réglable, douille E27"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Suspension",
+    "Matières": "Tissu et métal",
+    "Diamètres proposés": "45, 58 et 70 cm",
+    "Hauteur de l’abat-jour": "Non communiquée par le fournisseur",
+    "Longueur de câble": "150 cm, annoncée réglable",
+    "Diamètre de la rosace": "10 cm",
+    "Douille": "E27, d’après la fiche fournisseur",
+    "Ampoule": "Annoncée incluse par le fournisseur, à confirmer",
+    "Couleur du câble": "Noir par défaut, blanc possible d’après le fournisseur",
+    "Tension indiquée": "90-260 V",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "FSDMS011"
+  },
+  "variants": {
+    "Finition": [
+      "Blanc"
+    ],
+    "Diamètre": [
+      "Ø 45 cm",
+      "Ø 58 cm",
+      "Ø 70 cm"
+    ]
+  },
+  "unknowns": [
+    "Hauteur de l’abat-jour : non communiquée.",
+    "Composition et entretien du tissu : non communiqués.",
+    "Ampoule incluse : annoncée, non confirmée.",
+    "Poids de la suspension : non communiqué.",
+    "Finition noire annoncée dans le tableau fournisseur mais absente du sélecteur de variantes.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": [
+    "Délai fournisseur annoncé du 12 octobre au 8 novembre 2026, soit bien au-delà du plafond interne de 30 jours. Produit non publiable en l’état."
+  ]
+}

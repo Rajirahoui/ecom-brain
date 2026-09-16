@@ -1,0 +1,145 @@
+{
+  "plateforme": "temu",
+  "id": "601100366703821",
+  "titre": "Style Industriel Vintage à Trois Trous Créatif Moderne Simple pour Couverture de Pot de Café de Restaurant Magasin de Vêtements Bar Abat-jour, Convient pour la Source Lumineuse à Bouche Spirale E27, Ne Comprend Pas l'Alimentation ni la Source Lumineuse",
+  "prix": "13,58€-14,29€",
+  "vendus": 3000,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Méthode de contrôle",
+      "valeurs": [
+        "N / A"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Forme",
+      "valeurs": [
+        "Autres formes"
+      ]
+    },
+    {
+      "nom": "Type de finition métal",
+      "valeurs": [
+        "Autres types"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Utilisation sans électricité"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Sans batterie"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "GU1620576"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: Jaune"
+      ],
+      "prix": "14,29€",
+      "stock": 7,
+      "image": "https://img.kwcdn.com/product/fancy/4e881929-4ca4-4aa0-beee-0b953faf94fe.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Gris"
+      ],
+      "prix": "13,58€",
+      "stock": 3,
+      "image": "https://img.kwcdn.com/product/fancy/db18d398-b876-4441-8825-ef0162133897.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: couleur rose"
+      ],
+      "prix": "14,29€",
+      "stock": 2,
+      "image": "https://img.kwcdn.com/product/fancy/c42f352a-8a8c-4840-8a7a-a0795463e072.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Kaki"
+      ],
+      "prix": "14,29€",
+      "stock": 2,
+      "image": "https://img.kwcdn.com/product/fancy/a24e9cb0-1201-4a47-ba58-1ce86914d33e.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Noir blanc"
+      ],
+      "prix": "14,13€",
+      "stock": 12,
+      "image": "https://img.kwcdn.com/product/fancy/64e92c99-aea7-4fe6-8368-06d3171190b0.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Tout Noir"
+      ],
+      "prix": "14,13€",
+      "stock": 4,
+      "image": "https://img.kwcdn.com/product/fancy/35fd9068-b00c-49e5-b2f0-c9d52a072c1f.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Blanc"
+      ],
+      "prix": "10,03€",
+      "stock": 0,
+      "image": "https://img.kwcdn.com/product/fancy/ef5f4761-b17a-4c3f-9d50-6e21ca9b96ec.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Bleu"
+      ],
+      "prix": "10,03€",
+      "stock": 0,
+      "image": "https://img.kwcdn.com/product/fancy/34b1d6fe-6d0f-467b-b834-6e3d9e0c58f0.jpg"
+    },
+    {
+      "specs": [
+        "Couleur: Vert"
+      ],
+      "prix": "10,03€",
+      "stock": 0,
+      "image": "https://img.kwcdn.com/product/fancy/aef1b22b-e28b-41af-8e91-fc5e15cb8268.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?goods_id=601100366703821",
+  "recupere_le": "2026-09-08",
+  "images": {
+    "galerie": 20,
+    "variantes": 9,
+    "description": 0
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "supplier": "Temu Belgium",
+  "supplier_product_id": "601103756215229",
+  "supplier_reference": "PW7948276",
+  "source_url": "https://www.temu.com/goods.html?goods_id=601103756215229",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": null,
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/products/temu-601103756215229/01-92ab3427.png",
+      "source": "https://img.kwcdn.com/product/fancy/92ab3427-6c75-42a2-b464-cc4b83093f14.jpg",
+      "alt": "Abat-jour blanc Nébuleuse 32 suspendu dans une chambre"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/products/temu-601103756215229/02-f8900c40.png",
+      "source": "https://img.kwcdn.com/product/fancy/f8900c40-15c3-4091-ae55-a3879df1c51e.jpg",
+      "alt": "Abat-jour Nébuleuse 32 allumé dans un salon"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/products/temu-601103756215229/03-0792c074.png",
+      "source": "https://img.kwcdn.com/product/fancy/0792c074-1895-4031-889b-958de249f3d1.jpg",
+      "alt": "Schéma fournisseur : 32 cm de large et 19,5 cm de haut"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/products/temu-601103756215229/04-8fbd02dc.png",
+      "source": "https://img.kwcdn.com/product/algo_check/auto/8fbd02dce86fa3887210c45a6d33b2c8_1758276148993.jpg",
+      "alt": "Abat-jour Nébuleuse 32 blanc vu en entier"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/products/temu-601103756215229/05-3bfbb8dc.png",
+      "source": "https://img.kwcdn.com/product/fancy/3bfbb8dc-823c-42e5-b5f0-84961cabd849.jpg",
+      "alt": "Vue de profil de l’abat-jour blanc Nébuleuse 32"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/products/temu-601103756215229/06-bf517f1b.png",
+      "source": "https://img.kwcdn.com/product/fancy/bf517f1b-2abf-4f3f-943a-670905895382.jpg",
+      "alt": "Abat-jour Nébuleuse 32 au-dessus d’une table de salon"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/products/temu-601103756215229/07-dc4b6f12.png",
+      "source": "https://img.kwcdn.com/product/fancy/dc4b6f12-f9c9-4464-b4d3-64df29cdaa51.jpg",
+      "alt": "Abat-jour Nébuleuse 32 mis en scène dans une cuisine"
+    },
+    {
+      "order": 8,
+      "local": "../../assets/products/temu-601103756215229/08-d054bf84.png",
+      "source": "https://img.kwcdn.com/product/fancy/d054bf84-a2a1-4f5c-9973-d375f1e37425.jpg",
+      "alt": "Abat-jour Nébuleuse 32 suspendu dans un intérieur clair"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Abat-jour seul",
+    "Matière": "Plastique",
+    "Couleur": "Blanc",
+    "Largeur": "32 cm",
+    "Hauteur": "19,5 cm",
+    "Douille compatible": "Non précisée par le fournisseur",
+    "Partie électrique": "Aucune : l’abat-jour n’est pas un appareil électrique",
+    "Origine indiquée": "Guangdong, Chine",
+    "Référence fournisseur": "PW7948276"
+  },
+  "variants": {
+    "Couleur": [
+      "Blanc"
+    ],
+    "Format": [
+      "32 × 19,5 cm"
+    ]
+  },
+  "unknowns": [
+    "Type de douille compatible : non précisé par le fournisseur.",
+    "Diamètre de l’ouverture de fixation : non communiqué.",
+    "Poids : non communiqué.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": [
+    "Délai fournisseur annoncé de 23 à 42 jours ouvrés vers la Belgique : au-dessus du plafond interne de 30 jours. Produit non publiable en l’état."
+  ]
+}

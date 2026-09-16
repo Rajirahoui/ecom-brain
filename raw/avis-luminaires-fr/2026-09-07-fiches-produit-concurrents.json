@@ -1,0 +1,525 @@
+[
+ {
+  "url": "https://korvenstudio.com/products/applique-murale-ceramique-design-floral-wabi-sabi-voa",
+  "domaine": "korvenstudio.com",
+  "titre": "Applique Murale | VOA",
+  "type": "",
+  "vendor": "Korven studio",
+  "prix": "119.00 €",
+  "prix_barre": "145.00 €",
+  "description": "/* === STYLE ULTRA PREMIUM ÉPURÉ — VOA (V23 - CÉRAMIQUE WABI-SABI) === */ @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600&display=swap'); .ks-spec-wrap { padding: 15px 20px; background: #fafafa; font-family: 'Josefin Sans', sans-serif; color: #1a1a1a; } .ks-spec { display: grid; gap: 40px; align-items: center; max-width: 1300px; margin: 0 auto; } @media (min-width: 990px) { .ks-spec { grid-template-columns: 32% 64%; gap: 70px; } } .ks-spec__left { display: flex; justify-content: center; align-items: center; } .ks-spec__imgbox { width: 100%; max-width: 380px; } .ks-spec__img { width: 100%; height: auto; object-fit: contain; display: block; } .ks-spec__right { padding-top: 0; } /* --- ACCORDÉONS --- */ .ks-acc { border-bottom: 1px solid #e5e5e5; background: transparent; margin: 0; border-top: 1px solid #e5e5e5; margin-top: -1px; } .ks-acc summary { list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 18px 0; cursor: pointer; font-size: 11px; font-weight: 600; color: #000; text-transform: uppercase; letter-spacing: 2px; outline: none; } .ks-acc summary::-webkit-details-marker { display: none; } .ks-summary-left { display: flex; align-items: center; gap: 12px; } .ks-icon-svg { width: 14px; height: 14px; stroke: #1a1a1a; stroke-width: 1.2; fill: none; } .ks-acc__icon { font-size: 16px; font-weight: 300; color: #1a1a1a; transition: transform 0.3s ease; } .ks-acc[open] .ks-acc__icon { transform: rotate(45deg); } .ks-acc__body { padding: 10px 0 30px 0; font-size: 13px; line-height: 1.9; color: #4a4a4a; font-weight: 300; text-align: justify; } /* LIGNES DE DÉTAILS (Tableau technique) */ .ks-dl__row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #f0f0f0; } .ks-dl__row:last-child { border-bottom: none; } .ks-dl__term { color: #888; font-weight: 400; width: 45%; font-size: 12px; text-align: left; } .ks-dl__val { color: #000; font-weight: 500; width: 55%; text-align: right; font-size: 13px; } /* TEXTE RICHE & TITRES DE PARAGRAPHES */ .ks-text-block { margin-bottom: 24px; } .ks-block-title { display: block; font-weight: 600; color: #000; margin-bottom: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; } .ks-bold { font-weight: 600; color: #000; } .ks-text-block:last-child { margin-bottom: 0; } /* --- MOBILE --- */ @media (max-width: 767px) { .ks-spec { grid-template-columns: 1fr; gap: 25px; } .ks-spec__left { justify-content: center; } .ks-spec__img { max-height: 350px; } .ks-spec__imgbox { margin-bottom: 0; } } Dimensions &amp; Configurations + Format Applique Sculpturale (Design Floral Corolle) Dimensions Exactes Diamètre 25 cm Finitions Minérales Blanc, Vert, Marron Cuivré ou Noir Environnement Intérieur (Salon, Tête de lit, Couloir) Installation Murale (Câblage électrique fixe) Matériaux &amp; Spécifications + Corps de l'Applique Céramique Façonnée (Texture mate et organique) Diffuseur Central Sphère Opaque (Lum",
+  "tags": [],
+  "images": 9,
+  "variantes": [
+   {
+    "titre": "Vert",
+    "prix": "119.00 €",
+    "barre": "145.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir",
+    "prix": "119.00 €",
+    "barre": "145.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Brun",
+    "prix": "119.00 €",
+    "barre": "145.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc",
+    "prix": "119.00 €",
+    "barre": "145.00 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Couleur: Vert / Noir / Brun / Blanc"
+  ]
+ },
+ {
+  "url": "https://korvenstudio.com/products/applique-murale-evoa-modulaire-assemblage",
+  "domaine": "korvenstudio.com",
+  "titre": "Applique Murale | EVOA",
+  "type": "",
+  "vendor": "Korven studio",
+  "prix": "99.00 €",
+  "prix_barre": "125.00 €",
+  "description": "/* === STYLE ULTRA PREMIUM ÉPURÉ — EVOA (V23 - VERRE & ALUMINIUM PREMIUM) === */ @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600&display=swap'); .ks-spec-wrap { padding: 15px 20px; background: #fafafa; font-family: 'Josefin Sans', sans-serif; color: #1a1a1a; } .ks-spec { display: grid; gap: 40px; align-items: center; max-width: 1300px; margin: 0 auto; } @media (min-width: 990px) { .ks-spec { grid-template-columns: 32% 64%; gap: 70px; } } .ks-spec__left { display: flex; justify-content: center; align-items: center; } .ks-spec__imgbox { width: 100%; max-width: 380px; } .ks-spec__img { width: 100%; height: auto; object-fit: contain; display: block; } .ks-spec__right { padding-top: 0; } /* --- ACCORDÉONS --- */ .ks-acc { border-bottom: 1px solid #e5e5e5; background: transparent; margin: 0; border-top: 1px solid #e5e5e5; margin-top: -1px; } .ks-acc summary { list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 18px 0; cursor: pointer; font-size: 11px; font-weight: 600; color: #000; text-transform: uppercase; letter-spacing: 2px; outline: none; } .ks-acc summary::-webkit-details-marker { display: none; } .ks-summary-left { display: flex; align-items: center; gap: 12px; } .ks-icon-svg { width: 14px; height: 14px; stroke: #1a1a1a; stroke-width: 1.2; fill: none; } .ks-acc__icon { font-size: 16px; font-weight: 300; color: #1a1a1a; transition: transform 0.3s ease; } .ks-acc[open] .ks-acc__icon { transform: rotate(45deg); } .ks-acc__body { padding: 10px 0 30px 0; font-size: 13px; line-height: 1.9; color: #4a4a4a; font-weight: 300; text-align: justify; } /* LIGNES DE DÉTAILS (Tableau technique) */ .ks-dl__row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #f0f0f0; } .ks-dl__row:last-child { border-bottom: none; } .ks-dl__term { color: #888; font-weight: 400; width: 40%; font-size: 12px; text-align: left; } .ks-dl__val { color: #000; font-weight: 500; width: 60%; text-align: right; font-size: 13px; } /* TEXTE RICHE & TITRES DE PARAGRAPHES */ .ks-text-block { margin-bottom: 24px; } .ks-block-title { display: block; font-weight: 600; color: #000; margin-bottom: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; } .ks-bold { font-weight: 600; color: #000; } .ks-text-block:last-child { margin-bottom: 0; } /* --- MOBILE --- */ @media (max-width: 767px) { .ks-spec { grid-template-columns: 1fr; gap: 25px; } .ks-spec__left { justify-content: center; } .ks-spec__img { max-height: 350px; } .ks-spec__imgbox { margin-bottom: 0; } } Dimensions + Diamètre 13,5 cm Profondeur 7,5 cm Poids 1,7 kg Caractéristiques + Matériaux Aluminium Premium &amp; Verre d'Exception Technologie LED 12W • Calibration Chromatique Unique Contrôle Via Interrupteur Mural Classique Alimentation 110-220V • Compatibilité Universelle Installation Murale ou Plafond Indice de protection IP44 (Anti-projections d'eau) L'Expérience EVOA + Une sculpture lumineuse A",
+  "tags": [
+   "applique murale",
+   "couloir",
+   "design",
+   "lampe murale",
+   "led",
+   "modulaire",
+   "petit",
+   "plafonnier"
+  ],
+  "images": 29,
+  "variantes": [
+   {
+    "titre": "Ambre Noir",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Vert",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Jade",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Ambre Écho",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Ambre",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Ambre Striée",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Smoke",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Smoke Écho",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc Striée",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc Écho",
+    "prix": "99.00 €",
+    "barre": "125.00 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Couleur: Ambre Noir / Vert / Jade / Ambre Écho / Ambre / Ambre Striée / Smoke / Smoke Écho / Blanc / Blanc Striée / Blanc Écho"
+  ]
+ },
+ {
+  "url": "https://luminaire-essenza.fr/products/modern-led-wall-lamp-bathroom-hardwares-sconce-three-colors-lights-aluminum-bathroom-bath-mirror-line-home-decor-light-fixture",
+  "domaine": "luminaire-essenza.fr",
+  "titre": "Applique Murale Miroir Salle de Bain",
+  "type": "",
+  "vendor": "Luminaire Essenza",
+  "prix": "52.40 €",
+  "prix_barre": "36.68 €",
+  "description": "Cette applique murale pour miroir est l'élément idéal pour apporter une touche d'élégance et de fonctionnalité à votre salle de bain . Avec son design moderne et épuré, elle s'intègre parfaitement dans n'importe quel style d'intérieur. Que ce soit pour illuminer votre espace ou pour créer une ambiance chaleureuse, cette applique est conçue pour répondre à tous vos besoins d'éclairage. Son miroir intégré vous permet de vous préparer avec aisance tout en ajoutant une dimension supplémentaire à votre décoration. En choisissant cette applique, vous faites le choix d'un éclairage pratique et esthétique qui s'harmonise avec votre intérieur. Profitez d'une lumière douce et diffuse qui met en valeur chaque recoin de votre espace, tout en apportant une touche de sophistication. Caractéristiques principales : Nombre de lumières &gt; 20 Matériaux Métal Tension 90-260V Distance d'éclairage 3 à 5 mètres carrés Dimensions de l'article 40 cm, 60 cm Couleur de la lumière Blanc chaud, Blanc froid Informations supplémentaires : Source d'alimentation AC Dimmable Non Style Moderne Couleur Or, Noir, Blanc Ampoule LED Idéale pour Salle de bain Délai de traitement 1 à 2 jours (Du Lundi au Dimanche) Délai de livraison 6 à 8 jours (Du Lundi au Vendredi) Expédition via",
+  "tags": [
+   "Applique murale salle de bain"
+  ],
+  "images": 11,
+  "variantes": [
+   {
+    "titre": "Noir - 60 cm / Blanc chaud",
+    "prix": "104.90 €",
+    "barre": "73.43 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir - 60 cm / Blanc froid",
+    "prix": "104.90 €",
+    "barre": "73.43 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir - 40 cm / Blanc chaud",
+    "prix": "52.40 €",
+    "barre": "36.68 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir - 40 cm / Blanc froid",
+    "prix": "52.40 €",
+    "barre": "36.68 €",
+    "dispo": true
+   },
+   {
+    "titre": "Or - 60 cm / Blanc chaud",
+    "prix": "104.90 €",
+    "barre": "73.43 €",
+    "dispo": true
+   },
+   {
+    "titre": "Or - 60 cm / Blanc froid",
+    "prix": "104.90 €",
+    "barre": "73.43 €",
+    "dispo": true
+   },
+   {
+    "titre": "Or - 40 cm / Blanc chaud",
+    "prix": "52.40 €",
+    "barre": "36.68 €",
+    "dispo": true
+   },
+   {
+    "titre": "Or - 40 cm / Blanc froid",
+    "prix": "52.40 €",
+    "barre": "36.68 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc - 60 cm / Blanc chaud",
+    "prix": "104.90 €",
+    "barre": "73.43 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc - 60 cm / Blanc froid",
+    "prix": "104.90 €",
+    "barre": "73.43 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc - 40 cm / Blanc chaud",
+    "prix": "52.40 €",
+    "barre": "36.68 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc - 40 cm / Blanc froid",
+    "prix": "52.40 €",
+    "barre": "36.68 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Couleur et Taille: Noir - 60 cm / Noir - 40 cm / Or - 60 cm / Or - 40 cm / Blanc - 60 cm / Blanc - 40 cm",
+   "Couleur de la lumière: Blanc chaud / Blanc froid"
+  ]
+ },
+ {
+  "url": "https://luminaire-essenza.fr/products/outdoor-motion-sensor-wall-light-waterproof-led-wall-lamp-rotatable-porch-lights-exterior-garden-decoration-balcony-wall-sconces",
+  "domaine": "luminaire-essenza.fr",
+  "titre": "Applique Murale LED Extérieur Facciata | Détecteur | 4 Tailles | Noir",
+  "type": "",
+  "vendor": "Luminaire Essenza",
+  "prix": "71.32 €",
+  "prix_barre": "83.90 €",
+  "description": "Transformez votre entrée en expérience haut de gamme. Avec son design moderne minimaliste et sa lumière douce en blanc chaud 3000K , cette A pplique Murale LED Extérieure sublime chaque façade. Elle s’illumine dès que vous passez grâce à son détecteur de mouvement intelligent , mais reste discrète quand vous n’en avez pas besoin. C’est la touche qui change tout. Solide, élégante, sans effort. Fabriquée en aluminium résistant et certifiée IP65 , elle brave pluie, vent et poussière sans faiblir. Facile à installer , elle transforme votre mur en statement. Une lumière belle, pratique, et pensée pour durer. Vous allez vous demander pourquoi vous ne l'avez pas fait avant. Caractéristiques principales : Nombre de lumières 1 Puissance 12W / 18W / 24W / 30W Matériaux Métal et Acrylique Tension 85-265V Distance d'éclairage Jusqu'à 3 mètres Culot LED intégrée Dimensions de l'article 20 cm, 30 cm, 40 cm, 50 cm Température de lumière Blanc chaud (3000K) Informations supplémentaires : Source d'alimentation AC Dimmable Non Style Moderne, Minimaliste Couleur Noir sablé Conformité CE et RoHS Ampoule LED Idéale pour Entrée, Façade, Porche, Balcon, Jardin, Bar, Café Délai de traitement 1 à 2 jours (Du Lundi au Dimanche) Délai de livraison 6 à 8 jours (Du Lundi au Vendredi) Expédition via",
+  "tags": [
+   "Applique murale verre"
+  ],
+  "images": 17,
+  "variantes": [
+   {
+    "titre": "20 cm / Blanc chaud",
+    "prix": "71.32 €",
+    "barre": "83.90 €",
+    "dispo": true
+   },
+   {
+    "titre": "30 cm / Blanc chaud",
+    "prix": "93.63 €",
+    "barre": "110.15 €",
+    "dispo": true
+   },
+   {
+    "titre": "40 cm / Blanc chaud",
+    "prix": "107.02 €",
+    "barre": "125.90 €",
+    "dispo": true
+   },
+   {
+    "titre": "50 cm / Blanc chaud",
+    "prix": "133.79 €",
+    "barre": "157.40 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Taille: 20 cm / 30 cm / 40 cm / 50 cm",
+   "Couleur de la lumière: Blanc chaud"
+  ]
+ },
+ {
+  "url": "https://luminaire-europe.com/products/applique-murale-exterieur-led-etanche",
+  "domaine": "luminaire-europe.com",
+  "titre": "Applique Murale Extérieur LED Étanche en Métal Noir",
+  "type": "Maison > Éclairage > Éclairage extérieur > Applique murale extérieur",
+  "vendor": "LUMINAIRE EUROPE",
+  "prix": "59.00 €",
+  "prix_barre": "79.00 €",
+  "description": "Sublimez votre extérieur avec cette applique murale LED étanche au design minimaliste et épuré. Son boîtier en métal résistant à la corrosion et son diffuseur en acrylique haute qualité garantissent une durabilité optimale face aux intempéries (IP65). Disponible en 8 tailles (30 cm à 200 cm), elle s'adapte à tous vos espaces : jardin, terrasse, patio, couloir, entrée. Montage vertical ou horizontal selon vos envies. Dimmable avec 3 températures de couleur ajustables : blanc chaud, blanc neutre, blanc froid. LED intégrée.",
+  "tags": [
+   "APEX",
+   "appliques-murales",
+   "dimmable",
+   "eclairage-exterieur",
+   "etanche",
+   "EXT",
+   "ip65",
+   "led",
+   "metal",
+   "noir",
+   "vsk_disable"
+  ],
+  "images": 18,
+  "variantes": [
+   {
+    "titre": "30cm",
+    "prix": "59.00 €",
+    "barre": "79.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "60cm",
+    "prix": "79.00 €",
+    "barre": "99.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "80cm",
+    "prix": "99.00 €",
+    "barre": "119.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "100cm",
+    "prix": "119.00 €",
+    "barre": "149.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "120cm",
+    "prix": "139.00 €",
+    "barre": "169.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "150cm",
+    "prix": "159.00 €",
+    "barre": "199.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "170cm",
+    "prix": "229.00 €",
+    "barre": "279.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "200cm",
+    "prix": "259.00 €",
+    "barre": "319.00 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Longueur: 30cm / 60cm / 80cm / 100cm / 120cm / 150cm / 170cm / 200cm"
+  ]
+ },
+ {
+  "url": "https://luminaire-europe.com/products/plafonnier-scandinave-led-rond",
+  "domaine": "luminaire-europe.com",
+  "titre": "Plafonnier LED Scandinave Aapo Rond en Métal Blanc",
+  "type": "Maison > Éclairage > Plafonniers",
+  "vendor": "Luminaire Europe",
+  "prix": "79.00 €",
+  "prix_barre": "119.00 €",
+  "description": "Découvrez le plafonnier Aapo, un luminaire au design scandinave épuré en forme de globe. Ses lignes minimalistes et sa lumière douce créent une atmosphère chaleureuse et accueillante dans tout votre intérieur. Disponible en 3 tailles (30 cm, 50 cm, 80 cm). Dimmable avec télécommande incluse — réglez l'intensité et la température de couleur selon vos envies. LED intégrée — Ampoules fournies.",
+  "tags": [
+   "bureau",
+   "chambre",
+   "dimmable",
+   "eclairage-principal",
+   "entree",
+   "led",
+   "metal",
+   "moderne",
+   "noir",
+   "Plafonnier-GADS",
+   "plafonniers",
+   "salle-a-manger",
+   "salon",
+   "scandinave"
+  ],
+  "images": 13,
+  "variantes": [
+   {
+    "titre": "Blanc / 30cm",
+    "prix": "79.00 €",
+    "barre": "119.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc / 50cm",
+    "prix": "129.00 €",
+    "barre": "189.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Blanc / 80cm",
+    "prix": "289.00 €",
+    "barre": "319.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir / 30cm",
+    "prix": "79.00 €",
+    "barre": "119.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir / 50cm",
+    "prix": "129.00 €",
+    "barre": "189.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "Noir / 80cm",
+    "prix": "289.00 €",
+    "barre": "319.00 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Couleur du cadre: Blanc / Noir",
+   "Diamètre: 30cm / 50cm / 80cm"
+  ]
+ },
+ {
+  "url": "https://ambienthome.fr/products/suspension-en-tissu-ondule-elegance-sculpturale-lumiere-douce",
+  "domaine": "ambienthome.fr",
+  "titre": "Suspension Design Beige en Bois & Tissu - Calora",
+  "type": "Lustre",
+  "vendor": "AMBIENT HOME",
+  "prix": "275.00 €",
+  "prix_barre": "344.00 €",
+  "description": "Une suspension sculpturale et chaleureuse, pensée comme un rythme doux dans l’espace. Calora diffuse une lumière enveloppante et transforme la pièce en ambiance calme, chic et naturellement cosy.",
+  "tags": [
+   "AliExpress",
+   "exclude_review",
+   "offre-soldes-ete"
+  ],
+  "images": 5,
+  "variantes": [
+   {
+    "titre": "45 cm x 27.5 cm",
+    "prix": "275.00 €",
+    "barre": "344.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "58 cm x 35.5 cm",
+    "prix": "330.00 €",
+    "barre": "413.00 €",
+    "dispo": true
+   },
+   {
+    "titre": "70 cm x 42.5 cm",
+    "prix": "390.00 €",
+    "barre": "488.00 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Taille: 45 cm x 27.5 cm / 58 cm x 35.5 cm / 70 cm x 42.5 cm"
+  ]
+ },
+ {
+  "url": "https://luminaria-paris.fr/products/florea",
+  "domaine": "luminaria-paris.fr",
+  "titre": "Suspension nordique sculpturale Aurelisa",
+  "type": "",
+  "vendor": "Luminaria",
+  "prix": "109.99 €",
+  "prix_barre": "149.99 €",
+  "description": "Suspension blanche sculpturale d'inspiration nordique Aurelis exprime une vision douce et contemporaine de la lumière. Inspirée par la nature et épurée par le minimalisme scandinave , cette suspension blanche évoque la délicatesse d'une fleur en pleine éclosion , traduite dans une forme sculpturale légère et équilibrée. Son abat-jour est composé de lames blanches finement incurvées , disposées avec précision pour diffuser une lumière douce, homogène et enveloppante . Le rendu lumineux crée une atmosphère poétique et apaisante, idéale pour accompagner les moments de vie quotidiens sans éblouir. Véritable plafonnier blanc décoratif , Aurelis transforme la lumière en élément architectural. Elle s'intègre naturellement dans une chambre, un salon, une cuisine ou une salle à manger, apportant une présence aérienne qui sublime l'espace sans l'alourdir. Deux formats sont proposés afin de s'adapter aux volumes de chaque pièce : Aurelis Compact : parfait pour les espaces intimes Aurelis Ample : idéal pour les pièces plus ouvertes Dimensions &amp; caractéristiques techniques Modèles disponibles : Aurelis Compact : diamètre 33 cm Aurelis Ample : diamètre 43 cm Hauteur totale : câble réglable jusqu'à 120 cm Éclairage de surface : Compact : 5 à 10 m² Ample : 10 à 15 m² Matériaux : PVC sculpté &amp; base en métal Couleur : blanc mat Type d'ampoule : LED E27 Tension : 90–260 V CA Style : scandinave, contemporain, organique interrupteur : mural (marche/arrêt) Installation : suspension par cordon Certifications : CE, CCC, RoHS, UL, EMC, SAA Avantages clés Design floral sculptural inspiré du minimalisme nordique Lumière douce et enveloppante , idéale pour les espaces de vie Deux dimensions disponibles selon la taille de la pièce Esthétique blanche intemporelle , facile à associer Installation simple , rendu décoratif immédiat Conseils d'entretien Nettoyer avec un chiffon doux et sec Éviter les produits abrasifs pour préserver la finition mate Couper l'alimentation avant toute manipulation",
+  "tags": [
+   "Suspension blanche"
+  ],
+  "images": 20,
+  "variantes": [
+   {
+    "titre": "Ø 33 cm",
+    "prix": "109.99 €",
+    "barre": "149.99 €",
+    "dispo": true
+   },
+   {
+    "titre": "Ø 43 cm",
+    "prix": "189.99 €",
+    "barre": "249.99 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Modèle: Ø 33 cm / Ø 43 cm"
+  ]
+ },
+ {
+  "url": "https://universabatjour.com/products/abat-jour-papier-nuage-celeste",
+  "domaine": "universabatjour.com",
+  "titre": "Abat-jour papier - Nuage Céleste",
+  "type": "",
+  "vendor": "Univers abat jour",
+  "prix": "42.90 €",
+  "prix_barre": "10.23 €",
+  "description": "Transformez instantanément l’ambiance de votre pièce avec cet abat-jour au design aérien et organique. Ses plis délicats créent un jeu de formes et de lumière unique, idéal pour apporter du caractère à un salon, une chambre ou un coin lecture. Léger, poétique et visuellement fort, il habille votre suspension avec élégance sans surcharger la décoration. Une fois allumé, il diffuse une lumière douce et enveloppante, parfaite pour créer une atmosphère cosy et raffinée. Son style sculptural en fait bien plus qu’un simple abat-jour : c’est une pièce déco à part entière, pensée pour celles et ceux qui veulent un intérieur chaleureux, personnel et différent des modèles vus partout.",
+  "tags": [
+   "abat-jour papier",
+   "abat-jour suspension"
+  ],
+  "images": 7,
+  "variantes": [
+   {
+    "titre": "42cmx42cm",
+    "prix": "42.90 €",
+    "barre": "10.23 €",
+    "dispo": true
+   },
+   {
+    "titre": "60cmx40cm",
+    "prix": "64.90 €",
+    "barre": "15.51 €",
+    "dispo": true
+   },
+   {
+    "titre": "85cmx54cm",
+    "prix": "104.90 €",
+    "barre": "35.06 €",
+    "dispo": true
+   }
+  ],
+  "options": [
+   "Tailles: 42cmx42cm / 60cmx40cm / 85cmx54cm"
+  ]
+ }
+]

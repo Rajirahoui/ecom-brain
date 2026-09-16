@@ -1,0 +1,230 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005005775349612",
+  "titre": "Applique murale LED moderne pour salle de bain, luminaire mural à trois couleurs, lampe de miroir de salle de bain en aluminium, éclairage de maquillage",
+  "prix": "12,39€",
+  "prix_barre": "",
+  "vendeur": "Sanoni LED Store",
+  "specs": [
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "249-2000"
+      ]
+    },
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Méthode d'installation",
+      "valeurs": [
+        "autonome"
+      ]
+    },
+    {
+      "nom": "Couleur",
+      "valeurs": [
+        "noir,Ivoire"
+      ]
+    },
+    {
+      "nom": "est_personnalisé",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Est-ce un appareil intelligent",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Caractéristiques",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Inclut-il le PCBA ?",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Numéro de Modèle",
+      "valeurs": [
+        "1005009896290173"
+      ]
+    },
+    {
+      "nom": "Zone d'éclairage",
+      "valeurs": [
+        "3-5 mètres carrés"
+      ]
+    },
+    {
+      "nom": "Application",
+      "valeurs": [
+        "Cuisine,Salle à manger,Chambre à coucher,entrée,étude"
+      ]
+    },
+    {
+      "nom": "Techniques",
+      "valeurs": [
+        "plaqué"
+      ]
+    },
+    {
+      "nom": "Nombre de sources lumineuses",
+      "valeurs": [
+        "1"
+      ]
+    },
+    {
+      "nom": "Assemblage requis",
+      "valeurs": [
+        "oui"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "ACRYLIQUE"
+      ]
+    },
+    {
+      "nom": "Garantie",
+      "valeurs": [
+        "1 years"
+      ]
+    },
+    {
+      "nom": "Type d'ombre",
+      "valeurs": [
+        "Acrylique"
+      ]
+    },
+    {
+      "nom": "Direction de l'ombre",
+      "valeurs": [
+        "Vers le bas"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "batterie rechargeable"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Appliques murales"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce,CEM,FCC,Tension de déclenchement de la protection (LVD),UL"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "LED"
+      ]
+    },
+    {
+      "nom": "Type d'installation",
+      "valeurs": [
+        "Fixé au mur"
+      ]
+    },
+    {
+      "nom": "Nom de marque",
+      "valeurs": [
+        "sanoni"
+      ]
+    },
+    {
+      "nom": "Est à intensité variable",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Matériau du corps",
+      "valeurs": [
+        "Fer"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "90-260V"
+      ]
+    },
+    {
+      "nom": "Utiliser",
+      "valeurs": [
+        "Éclairage quotidien"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Bathroom Mirror Lamp"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "White40cm",
+        "White60cm",
+        "Gold 40cm",
+        "Gold 60cm",
+        "Black40cm",
+        "Black60cm"
+      ]
+    },
+    {
+      "nom": "Température de Couleur",
+      "valeurs": [
+        "Warm White 3000k",
+        "Cool White 5500k",
+        "Tricolor White"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005005775349612.html",
+  "recupere_le": "2026-09-08",
+  "images": {
+    "galerie": 6,
+    "variantes": 6,
+    "description": 18
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Coupole — Lampe à poser en verre nervuré et laiton",
+  "status": "DRAFT",
+  "media": {
+    "nodes": [
+      {
+        "id": "gid://shopify/MediaImage/71827314377034",
+        "alt": "Lampe à poser Coupole, abat-jour de verre nervuré sur pied laiton, vue 1",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/01_f052ddf6-397f-45f5-8508-92ae28e98adb.webp?v=1789045100"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71827314409802",
+        "alt": "Lampe à poser Coupole, abat-jour de verre nervuré sur pied laiton, vue 3",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/03_92ae1c3c-ba9b-4534-846a-7340e0a280c6.webp?v=1789045100"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71827314442570",
+        "alt": "Lampe à poser Coupole, abat-jour de verre nervuré sur pied laiton, vue 4",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/04_ad0e2414-02f7-467d-a23e-09b0b6243f7d.webp?v=1789045100"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71827314475338",
+        "alt": "Lampe à poser Coupole, abat-jour de verre nervuré sur pied laiton, vue 5",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/05_715224c6-6915-4feb-a0a6-8919157be6f5.webp?v=1789045100"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71827314508106",
+        "alt": "Lampe à poser Coupole, abat-jour de verre nervuré sur pied laiton, vue 6",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/06_1c2fd580-7ffc-43aa-b7a7-4ea2d7e898b0.webp?v=1789045100"
+        }
+      }
+    ]
+  }
+}

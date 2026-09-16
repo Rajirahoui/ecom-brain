@@ -5,7 +5,21 @@
       "mcp__playwright",
       "Bash(python3 _Scripts/route.py:*)",
       "Bash(python3 _Scripts/test_route.py)",
-      "Bash(python3 _Scripts/graph_audit.py)"
+      "Bash(python3 _Scripts/graph_audit.py)",
+      "Bash(osascript:*)",
+      "Bash(python3 _Scripts/*)",
+      "Bash(node _Scripts/*)",
+      "Bash(swift _Scripts/*)",
+      "Bash(screencapture:*)",
+      "Bash(sips:*)",
+      "Bash(pbcopy:*)",
+      "Bash(pbpaste:*)",
+      "Bash(open -a:*)",
+      "Bash(curl -s -m 2 http://127.0.0.1:*)",
+      "Bash(curl -s -m 3 http://127.0.0.1:*)",
+      "Read",
+      "Bash(node /Users/redle/Desktop/Obsidian Google/_Scripts/*)",
+      "Bash(python3 /Users/redle/Desktop/Ecom Brain/_Scripts/*)"
     ]
   },
   "enableAllProjectMcpServers": true,

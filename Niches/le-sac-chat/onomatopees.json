@@ -1,0 +1,165 @@
+{
+ "regle": "L'onomatopee se choisit sur l'EMOTION de la derniere slide et sur QUI parle. VARIER est un objectif, pas une interdiction : si le contexte appelle la meme onomatopee qu'une publication recente, on la reprend — une onomatopee juste vaut mieux qu'une onomatopee neuve mais a cote. 'derniers_usages' sert a SAVOIR ce qui a deja servi, pas a l'interdire.",
+ "qui_parle": {
+  "chat": "sons felins ou interjections tres courtes — il ne parle pas francais couramment, il ponctue",
+  "humain": "interjections humaines, toujours de dos, jamais plus de trois mots"
+ },
+ "banque": {
+  "resignation": {
+   "humain": [
+    "Pfff…",
+    "Bon.",
+    "Voilà.",
+    "D'accord.",
+    "C'est ça.",
+    "Mouais…"
+   ],
+   "chat": [
+    "…",
+    "Hmpf.",
+    "Mrrr…"
+   ]
+  },
+  "vexation": {
+   "humain": [
+    "Ah bon.",
+    "Très bien."
+   ],
+   "chat": [
+    "Hmpf.",
+    "…",
+    "Grmbl…",
+    "Mrrrp."
+   ]
+  },
+  "surprise": {
+   "humain": [
+    "Hein ?!",
+    "Oh.",
+    "Ah—"
+   ],
+   "chat": [
+    "Mrrrp ?!",
+    "Miaou ?!",
+    "!!"
+   ]
+  },
+  "satisfaction": {
+   "humain": [
+    "Ahhh…",
+    "Voilà voilà."
+   ],
+   "chat": [
+    "Prrr…",
+    "Mrrrr…",
+    "Mrrp."
+   ]
+  },
+  "fatigue": {
+   "humain": [
+    "Haaan…",
+    "Bon…"
+   ],
+   "chat": [
+    "Zzz…",
+    "Mrrr…"
+   ]
+  },
+  "reclamation": {
+   "humain": [
+    "Oui, oui…",
+    "J'arrive."
+   ],
+   "chat": [
+    "Miaou.",
+    "MIAOU.",
+    "Mrrrp ?",
+    "Miaaaou !"
+   ]
+  },
+  "effort": {
+   "humain": [
+    "Hop !",
+    "Hmpf !"
+   ],
+   "chat": [
+    "Hop.",
+    "Nnngh…"
+   ]
+  },
+  "attendrissement": {
+   "humain": [
+    "Oh…",
+    "Bon, d'accord."
+   ],
+   "chat": [
+    "Prrr…",
+    "Mrrp ♥"
+   ]
+  },
+  "gene": {
+   "humain": [
+    "Euh…",
+    "Ahem."
+   ],
+   "chat": [
+    "…",
+    "Mrrp ?"
+   ]
+  },
+  "degout": {
+   "humain": [
+    "Beurk.",
+    "Ah non."
+   ],
+   "chat": [
+    "Pfff.",
+    "Hmpf."
+   ]
+  }
+ },
+ "derniers_usages": [
+  {
+   "date": "2026-09-11",
+   "publication": "le brossage",
+   "texte": "Prrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-09-12",
+   "publication": "la nuit",
+   "texte": "Bon…",
+   "locuteur": "humain",
+   "emotion": "fatigue"
+  },
+  {
+   "date": "2026-09-13",
+   "publication": "le petrissage",
+   "texte": "Bon, d'accord.",
+   "locuteur": "humain",
+   "emotion": "attendrissement"
+  },
+  {
+   "date": "2026-09-14",
+   "publication": "le chat adopte",
+   "texte": "Mrrrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-09-15",
+   "publication": "la degustation",
+   "texte": "Mrrp.",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-09-16",
+   "publication": "la litiere",
+   "texte": "Mouais…",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  }
+ ]
+}

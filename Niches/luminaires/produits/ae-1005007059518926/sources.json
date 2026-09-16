@@ -1,0 +1,95 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005007059518926",
+  "source_url": "https://fr.aliexpress.com/item/1005007059518926.html",
+  "supplier_title": "Applique murale LED moderne pour salle de bain, luminaire mural à trois couleurs, lampe de miroir de salle de bain en aluminium, éclairage de maquillage",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": "Livraison gratuite \nLivraison : sep. 12 - 17 \nService de livraison :   Colissimo   Colis Privé   Mondial Relay , etc.  ",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/products/ae-1005007059518926/01-b69c2931.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S928526169d1a4c918687f58146cb1dafc.jpg",
+      "alt": "Applique LED noire allumée au-dessus d’un miroir de salle de bain"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/products/ae-1005007059518926/02-58c03439.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sd452ae746cdc4db08e9091f3e4ed44ff6.jpg",
+      "alt": "Applique LED noire fixée au-dessus d’un miroir ovale"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/products/ae-1005007059518926/03-2be72f80.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S9bdba0e0871d453091b61273ea305ee1J.jpg",
+      "alt": "Vue rapprochée de l’applique de miroir et de sa fixation"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/products/ae-1005007059518926/04-0e6ef5db.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S403f7151faca4bd2bfe9f545408c8e36G.jpg",
+      "alt": "Applique LED installée au-dessus d’un grand miroir rectangulaire"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/products/ae-1005007059518926/05-7d3c9c02.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sb100f4830b644f76888660f03bc76a19c.jpg",
+      "alt": "Détail du profil en aluminium et du bras de fixation"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/products/ae-1005007059518926/06-66e1c171.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S810c9f700b874b39afbc575de902f97am.jpg",
+      "alt": "Tableau fournisseur des longueurs proposées"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/products/ae-1005007059518926/09-0e2d045d.png",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sba64a369eafc43e7b0d63d1519d22b56U.png",
+      "alt": "Cotes fournisseur du modèle 40 cm : 40 cm de long, 4,5 cm de large, 11 cm de haut"
+    },
+    {
+      "order": 8,
+      "local": "../../assets/products/ae-1005007059518926/10-9b1bafb9.png",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S9a62027dab564b4ebe58f08553447d92P.png",
+      "alt": "Cotes fournisseur du modèle 60 cm : 60 cm de long, 4,5 cm de large, 11 cm de haut"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Applique de miroir à LED intégrée",
+    "Matière du corps": "Aluminium",
+    "Longueurs proposées": "40 et 60 cm",
+    "Largeur": "4,5 cm",
+    "Hauteur": "11 cm",
+    "Puissances annoncées": "8 W (40 cm) ; 11 à 12 W (60 cm) selon les visuels",
+    "Températures annoncées": "Blanc chaud 3000 K, blanc froid 5500 K, ou tricolore",
+    "Finitions": "Blanc, doré, noir",
+    "Tension indiquée": "220 V, 110 V ou 90-260 V selon la fiche fournisseur",
+    "Indice de protection": "Non communiqué par le fournisseur",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "LWL039"
+  },
+  "variants": {
+    "Finition": [
+      "Blanc",
+      "Doré",
+      "Noir"
+    ],
+    "Longueur": [
+      "40 cm",
+      "60 cm"
+    ]
+  },
+  "unknowns": [
+    "Indice de protection : non communiqué. Bloquant pour un usage en salle de bain, qui est pourtant l’usage montré par le fournisseur.",
+    "Puissance du modèle 60 cm : 11 W ou 12 W selon les visuels du fournisseur.",
+    "Matière du diffuseur : « acrylique » dans le tableau, « silicone » sur les visuels.",
+    "Contradiction fournisseur : « ampoules incluses : non » alors que la LED est intégrée.",
+    "Mode de sélection des trois températures de lumière : non décrit.",
+    "Tension d’alimentation réelle du modèle vendu : la fiche annonce 220 V, 110 V et 90-260 V.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": [
+    "Aucun indice de protection annoncé alors que la fiche fournisseur met en scène le produit en salle de bain. À obtenir avant publication."
+  ]
+}

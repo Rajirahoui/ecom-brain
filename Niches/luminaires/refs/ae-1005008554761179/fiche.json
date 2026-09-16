@@ -1,0 +1,183 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005008554761179",
+  "titre": "Lustre papillon volant à LED minimaliste européen moderne, crème, salon, salle à manger occidentale, chambre à coucher, éclairage d'étude, rétro",
+  "prix": "32,39€",
+  "prix_barre": "",
+  "vendeur": "",
+  "specs": [
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Méthode d'installation",
+      "valeurs": [
+        "Assemblage"
+      ]
+    },
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "249-2000"
+      ]
+    },
+    {
+      "nom": "Lieu",
+      "valeurs": [
+        "étude,Chambre principale,d'autres chambres,Chambre d'hôtel"
+      ]
+    },
+    {
+      "nom": "Inclut-il le PCBA ?",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "vert,Rouge,Beige"
+      ]
+    },
+    {
+      "nom": "Est-ce un appareil intelligent",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Terminer",
+      "valeurs": [
+        "Fer"
+      ]
+    },
+    {
+      "nom": "Garantie",
+      "valeurs": [
+        "2"
+      ]
+    },
+    {
+      "nom": "Type de base",
+      "valeurs": [
+        "Cale"
+      ]
+    },
+    {
+      "nom": "Type d'installation",
+      "valeurs": [
+        "Pendentif en cordon"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "l'Europe"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Lampes suspendues"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "Ampoules LED"
+      ]
+    },
+    {
+      "nom": "Nom de marque",
+      "valeurs": [
+        "WHGL i ght"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce,Tension de déclenchement de la protection (LVD),UL"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "courant alternatif"
+      ]
+    },
+    {
+      "nom": "Est à intensité variable",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Zone d'éclairage",
+      "valeurs": [
+        "10-15 mètres carrés"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "90-260V"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur du corps",
+      "valeurs": [
+        "30cm red",
+        "40cm beige",
+        "40cm red",
+        "40cm green",
+        "30cm beige",
+        "30cm green"
+      ]
+    },
+    {
+      "nom": "Taille",
+      "valeurs": [
+        "110V",
+        "220V"
+      ]
+    },
+    {
+      "nom": "Couleur d'émission",
+      "valeurs": [
+        "Blanc froid",
+        "blanc chaud",
+        "4000K"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005008554761179.html",
+  "recupere_le": "2026-09-10",
+  "images": {
+    "galerie": 6,
+    "variantes": 6,
+    "description": 14
+  }
+}

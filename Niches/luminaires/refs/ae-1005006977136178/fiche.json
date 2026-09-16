@@ -1,0 +1,121 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005006977136178",
+  "titre": "Lampe de chevet USB créative, lampe de Table à gradation tactile, veilleuse LED pour chambre à coucher, dortoir, étudiant, lampe de lecture de livres 2026",
+  "prix": "5,99€",
+  "prix_barre": "6,01€",
+  "vendeur": "Chensen Factory Store",
+  "specs": [
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "2000-82000"
+      ]
+    },
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Tension nominale",
+      "valeurs": [
+        "5V"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "5V"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "Ampoules LED"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce,FCC,ROHS"
+      ]
+    },
+    {
+      "nom": "Forme",
+      "valeurs": [
+        "rond"
+      ]
+    },
+    {
+      "nom": "Production d'énergie",
+      "valeurs": [
+        "Touchez"
+      ]
+    },
+    {
+      "nom": "Type",
+      "valeurs": [
+        "veilleuse"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Puissance",
+      "valeurs": [
+        "0-5W"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Veilleuses"
+      ]
+    },
+    {
+      "nom": "Les piles sont-elles incluses",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "courant continu"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur d'émission",
+      "valeurs": [
+        "Plug-in(no battery)"
+      ]
+    },
+    {
+      "nom": "Type de prise",
+      "valeurs": [
+        "Prise USB"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005006977136178.html",
+  "recupere_le": "2026-09-10",
+  "images": {
+    "galerie": 6,
+    "variantes": 1,
+    "description": 10
+  }
+}

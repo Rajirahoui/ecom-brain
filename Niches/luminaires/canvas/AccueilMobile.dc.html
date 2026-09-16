@@ -1,0 +1,659 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap">
+  <style>
+    body { margin: 0; background: #DED7C9; overflow-x: hidden; }
+    a { color: #8A6220; text-decoration: none; }
+    a:hover { color: #5E4214; }
+    .tap { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .tap:active { opacity: .72; }
+    .halo { animation: breathe 7s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: .82; } 50% { opacity: 1; } }
+    .rise { animation: rise .8s cubic-bezier(.2,.7,.3,1) both; }
+    .rise-c { animation: riseC .8s cubic-bezier(.2,.7,.3,1) both; }
+    @keyframes riseC { from { opacity: 0; transform: translateX(-50%) translateY(20px); } to { opacity: 1; transform: translateX(-50%); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+    .sheet { animation: up .32s cubic-bezier(.2,.7,.3,1) both; }
+    @keyframes up { from { transform: translateY(100%); } to { transform: none; } }
+    .veil { animation: fade .28s ease both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    .menu { animation: fade .26s ease both; }
+    .faq-sign { transition: transform .3s ease; }
+    .chip { transition: background .22s ease, color .22s ease, border-color .22s ease; }
+    .sizecard { transition: border-color .25s ease, background .25s ease; }
+  </style>
+</helmet>
+
+<div style="position: relative; width: 390px; margin: 0 auto; background: #FAF6EF; color: #241F19; font-family: Jost, 'Helvetica Neue', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.6; overflow: hidden;">
+
+  <!-- BANDEAU -->
+  <div style="display: flex; align-items: center; justify-content: center; height: 40px; padding: 0 16px; background: #241F19; color: #EFE7DA; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; text-align: center;">
+    Livraison gratuite
+  </div>
+
+  <!-- HEADER -->
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 62px; padding: 0 20px; border-bottom: 1px solid #E6DED1;">
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -12px;" onClick="{{openMenu}}">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.3"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+    </div>
+    <div style="font-family: Marcellus, Georgia, serif; font-size: 19px; letter-spacing: 0.3em; padding-left: 8px;">ESTRORA</div>
+    <div style="display: flex; align-items: center; gap: 2px; margin-right: -12px;">
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px;" onClick="{{openSearch}}">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.3"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg>
+    </div>
+    <div class="tap" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px;" onClick="{{openCart}}">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.3"><path d="M6 8h12l-1.1 12H7.1L6 8Z"/><path d="M9 8V6.2A3 3 0 0 1 15 6.2V8"/></svg>
+      <div style="{{badgeStyle}}">{{cartCount}}</div>
+    </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div style="position: relative; background: #F3EDE2; overflow: hidden;">
+    <div style="position: relative; height: 320px;">
+      <div class="halo" style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 40%, rgba(212,166,92,0.42) 0%, rgba(212,166,92,0.10) 36%, rgba(243,237,226,0) 64%);"></div>
+      <img class="rise" src="01-3083260f.jpg" alt="Suspension en tissu à deux étages, fixée sous une rosace de plafond moulurée" style="position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: 250px; height: 320px; object-fit: cover;">
+    </div>
+    <div class="rise" style="display: flex; flex-direction: column; gap: 20px; padding: 4px 24px 44px; animation-delay: .08s;">
+      <div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8A6220;">Luminaires d'intérieur</div>
+      <h1 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 38px; line-height: 1.1; text-wrap: pretty;">La bonne taille avant tout le reste</h1>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #554C41;">Une suspension trop petite disparaît au-dessus d'une table. On commence par le diamètre, la pièce vient après.</p>
+      <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 54px; background: #241F19; color: #FAF6EF; font-size: 15px; letter-spacing: 0.05em;">Trouver mon diamètre</div>
+    </div>
+  </div>
+
+  <!-- REASSURANCE -->
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-bottom: 1px solid #E6DED1;">
+    <div style="display: flex; flex-direction: column; gap: 6px; padding: 22px 20px; border-right: 1px solid #E6DED1; border-bottom: 1px solid #E6DED1;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M2 7h11v9H2z"/><path d="M13 10h4.4l3.1 3.4V16H13z"/><circle cx="6.4" cy="18.4" r="1.9"/><circle cx="16.6" cy="18.4" r="1.9"/></svg>
+      <div style="font-size: 14px; font-weight: 500;">Livraison</div>
+      <div style="font-size: 13px; color: #6E655A;">Frais affichés avant paiement</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; padding: 22px 20px; border-bottom: 1px solid #E6DED1;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M3 12a9 9 0 1 1 3 6.7"/><path d="M3 19v-5h5"/></svg>
+      <div style="font-size: 14px; font-weight: 500;">Rétractation 14 jours</div>
+      <div style="font-size: 13px; color: #6E655A;">Droit légal, sans justification</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; padding: 22px 20px; border-right: 1px solid #E6DED1;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><rect x="3" y="10" width="18" height="11" rx="1.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3"/></svg>
+      <div style="font-size: 14px; font-weight: 500;">Paiement sécurisé</div>
+      <div style="font-size: 13px; color: #6E655A;">Transactions chiffrées</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; padding: 22px 20px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.2"><path d="M21 15.5a2.5 2.5 0 0 1-2.5 2.5H7l-4 3V5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5z"/></svg>
+      <div style="font-size: 14px; font-weight: 500;">Un conseil</div>
+      <div style="font-size: 13px; color: #6E655A;">Lun — ven, 9h à 18h</div>
+    </div>
+  </div>
+
+  <!-- NOS UNIVERS -->
+  <div style="display: flex; flex-direction: column; gap: 26px; padding: 56px 20px;">
+    <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 30px;">Nos univers</h2>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
+        <div class="tap" style="display: flex; flex-direction: column; gap: 12px;" onClick="{{universes.0.pick}}">
+          <div style="{{universes.0.frameStyle}}">
+            <img src="01-3083260f.jpg" alt="Suspension en tissu à deux étages, fixée sous une rosace de plafond moulurée" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">Suspensions</div>
+        </div>
+        <div class="tap" style="display: flex; flex-direction: column; gap: 12px;" onClick="{{universes.1.pick}}">
+          <div style="{{universes.1.frameStyle}}">
+            <img src="01-b69c2931.jpg" alt="Applique LED noire allumée au-dessus d’un miroir de salle de bain" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">Appliques murales</div>
+        </div>
+        <div class="tap" style="display: flex; flex-direction: column; gap: 12px;" onClick="{{universes.2.pick}}">
+          <div style="{{universes.2.frameStyle}}">
+            <img src="06-003ce43e.jpg" alt="Plafonnier LED rond vu de trois quarts, épaisseur visible" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">Plafonniers</div>
+        </div>
+        <div class="tap" style="display: flex; flex-direction: column; gap: 12px;" onClick="{{universes.3.pick}}">
+          <div style="{{universes.3.frameStyle}}">
+            <img src="01-92ab3427.jpg" alt="Abat-jour blanc Nébuleuse 32 suspendu dans une chambre" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 18px;">Abat-jour</div>
+        </div>
+    </div>
+  </div>
+
+  <!-- GUIDE DES TAILLES -->
+  <div style="display: flex; flex-direction: column; gap: 24px; padding: 52px 20px; background: #F3EDE2;">
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.15;">Quel diamètre pour votre pièce ?</h2>
+      <p style="margin: 0; font-size: 15px; color: #6E655A;">{{sizeHint}}</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      <sc-for list="{{sizes}}" as="s" hint-placeholder-count="3">
+        <div class="sizecard tap" style="{{s.style}}" onClick="{{s.pick}}">
+          <div style="{{s.domeWrapStyle}}">
+            <div style="{{s.domeStyle}}"></div>
+            <div style="{{s.lipStyle}}"></div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <div style="font-family: Marcellus, Georgia, serif; font-size: 20px; color: #241F19;">{{s.title}}</div>
+            <div style="font-size: 14px; color: #6E655A;">{{s.note}}</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <!-- MANIFESTE -->
+  <div style="display: flex; flex-direction: column; background: #241F19; color: #EFE7DA;">
+    <div style="position: relative; height: 300px; background: #2C261E; overflow: hidden;">
+      <div class="halo" style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 44%, rgba(212,166,92,0.34) 0%, rgba(212,166,92,0.06) 42%, rgba(44,38,30,0) 68%);"></div>
+      <img src="06-f9e67b0f.jpg" alt="Applique linéaire allumée près d’une pergola" style="position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: 220px; height: 300px; object-fit: cover;">
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 18px; padding: 44px 24px 52px;">
+      <div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #C79A4E;">Notre parti pris</div>
+      <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.2;">Une lampe se choisit à la main, pas à l'écran</h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C4B9A8;">Sur une photo, toutes les suspensions font la même taille. On s'en aperçoit une fois la sienne accrochée : trop petite, elle disparaît ; trop grande, elle écrase la pièce. Nous partons donc du format — la matière vient ensuite.</p>
+      <span class="tap" style="align-self: flex-start; font-size: 15px; color: #EFE7DA; border-bottom: 1px solid #7A6B54; padding-bottom: 3px;">Notre maison</span>
+    </div>
+  </div>
+
+  <!-- SELECTION + FILTRE -->
+  <div style="display: flex; flex-direction: column; gap: 22px; padding: 56px 0;">
+    <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 20px;">
+      <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 30px;">Notre sélection</h2>
+      <p style="margin: 0; font-size: 15px; color: #6E655A;">{{countLabel}}</p>
+    </div>
+    <div style="display: flex; gap: 8px; padding: 0 20px; overflow-x: auto; min-width: 0; width: 100%; box-sizing: border-box;">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="6">
+        <div class="chip tap" style="{{f.style}}" onClick="{{f.pick}}">{{f.label}}</div>
+      </sc-for>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 0 20px;">
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="position: relative; aspect-ratio: 1 / 1; border-radius: 16px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 12px; overflow: hidden;">
+            <img src="01-cd54259f.jpg" alt="Abat-jour Atelier 27 décliné en plusieurs coloris ; accessoires électriques non inclus" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #FFFFFF;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 3px;">
+            <div style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #8A6220;"></div>
+            <div style="font-size: 15px;">Atelier 27</div>
+            <div style="font-size: 15px; color: #6E655A;">Ø 27 cm</div>
+            <div style="font-size: 15px;">PRIX À FIXER</div>
+          </div>
+          <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 44px; border: 1px solid #241F19; font-size: 14px; gap: 8px;" onClick="{{products.0.add}}">Ajouter <span style="opacity:.5;">|</span> PRIX À FIXER</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="position: relative; aspect-ratio: 1 / 1; border-radius: 16px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 12px; overflow: hidden;">
+            <img src="01-92ab3427.jpg" alt="Abat-jour blanc Nébuleuse 32 suspendu dans une chambre" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #FFFFFF;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 3px;">
+            <div style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #8A6220;"></div>
+            <div style="font-size: 15px;">Nébuleuse 32</div>
+            <div style="font-size: 15px; color: #6E655A;">32 × 19,5 cm</div>
+            <div style="font-size: 15px;">PRIX À FIXER</div>
+          </div>
+          <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 44px; border: 1px solid #241F19; font-size: 14px; gap: 8px;" onClick="{{products.1.add}}">Ajouter <span style="opacity:.5;">|</span> PRIX À FIXER</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="position: relative; aspect-ratio: 1 / 1; border-radius: 16px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 12px; overflow: hidden;">
+            <img src="01-cover.jpg" alt="Applique murale LED noire allumée sur un mur d’entrée, détecteur visible sous le corps" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #FFFFFF;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 3px;">
+            <div style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #8A6220;"></div>
+            <div style="font-size: 15px;">Pivot 350</div>
+            <div style="font-size: 15px; color: #6E655A;">20 à 50 cm</div>
+            <div style="font-size: 15px;">PRIX À FIXER</div>
+          </div>
+          <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 44px; border: 1px solid #241F19; font-size: 14px; gap: 8px;" onClick="{{products.2.add}}">Ajouter <span style="opacity:.5;">|</span> PRIX À FIXER</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="position: relative; aspect-ratio: 1 / 1; border-radius: 16px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 12px; overflow: hidden;">
+            <img src="01-b69c2931.jpg" alt="Applique LED noire allumée au-dessus d’un miroir de salle de bain" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #FFFFFF;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 3px;">
+            <div style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #8A6220;"></div>
+            <div style="font-size: 15px;">Reflet</div>
+            <div style="font-size: 15px; color: #6E655A;">40 ou 60 cm</div>
+            <div style="font-size: 15px;">PRIX À FIXER</div>
+          </div>
+          <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 44px; border: 1px solid #241F19; font-size: 14px; gap: 8px;" onClick="{{products.3.add}}">Ajouter <span style="opacity:.5;">|</span> PRIX À FIXER</div>
+        </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div style="display: flex; flex-direction: column; gap: 20px; padding: 48px 20px; border-top: 1px solid #E6DED1;">
+    <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 30px;">Questions fréquentes</h2>
+    <div style="display: flex; flex-direction: column;">
+      <sc-for list="{{faqs}}" as="f" hint-placeholder-count="4">
+        <div style="{{f.rowStyle}}">
+          <div class="tap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0;" onClick="{{f.toggle}}">
+            <div style="font-size: 16px;">{{f.q}}</div>
+            <div class="faq-sign" style="{{f.signStyle}}">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </div>
+          <div style="{{f.bodyStyle}}">
+            <div style="padding-bottom: 20px; font-size: 15px; color: #6E655A;">{{f.a}}</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <!-- NEWSLETTER -->
+  <div style="display: flex; flex-direction: column; gap: 18px; padding: 48px 20px; background: #F3EDE2;">
+    <h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.2;">Les nouvelles pièces, avant tout le monde</h2>
+    <p style="margin: 0; font-size: 15px; color: #6E655A;">Une lettre courte, à chaque arrivage. Rien d'autre.</p>
+    <input type="email" placeholder="Votre adresse e-mail" style="height: 52px; padding: 0 16px; background: #FAF6EF; border: 1px solid #D6CBB9; color: #241F19; font-family: Jost, sans-serif; font-size: 15px; font-weight: 300; outline: none; box-sizing: border-box;">
+    <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 52px; background: #241F19; color: #FAF6EF; font-size: 15px;">S'inscrire</div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="display: flex; flex-direction: column; gap: 34px; padding: 48px 20px 32px; background: #241F19; color: #C4B9A8;">
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      <div style="font-family: Marcellus, Georgia, serif; font-size: 19px; letter-spacing: 0.3em; color: #EFE7DA;">ESTRORA</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7;">Des luminaires choisis pour leur matière, livrés en France et en Belgique.</p>
+      <div style="display: flex; gap: 16px; padding-top: 4px;">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C4B9A8" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1"/></svg>
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C4B9A8" stroke-width="1.2"><path d="M14 8.5h3V5h-3c-2.2 0-3.7 1.6-3.7 3.8V11H8v3.4h2.3V21h3.4v-6.6H16l.6-3.4h-2.9V9.2c0-.5.2-.7.7-.7Z"/></svg>
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C4B9A8" stroke-width="1.2"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.7-.2-1.9 0-2.7l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.6-.2 1.1.5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.4-4.4-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.1.2-.3.1-1.3-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.6-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.2 6.3-1 0-2-.5-2.3-1.2l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3Z"/></svg>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 20px;">
+      <div style="display: flex; flex-direction: column; gap: 11px;">
+        <div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #EFE7DA;">Boutique</div>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Suspensions</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Appliques murales</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Plafonniers</a>
+        <a href="#" style="color: #C4B9A8; font-size: 15px;">Abat-jour</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 11px;">
+        <div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #EFE7DA;">Aide</div>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Suivre ma commande</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Politique d'expédition</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Retours et remboursement</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Coordonnées</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 11px;">
+        <div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #EFE7DA;">Informations</div>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Notre maison</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Conditions générales de vente</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Confidentialité</a>
+        <a href="#" style="color: #C4B9A8; font-size: 14px;">Mentions légales</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 11px;">
+        <div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #EFE7DA;">Contact</div>
+        <div style="font-size: 14px;">contact@estrora.com</div>
+        <div style="font-size: 14px;">Lun — ven, 9h à 18h</div>
+      </div>
+    </div>
+    <div style="display: flex; gap: 10px; padding-top: 24px; border-top: 1px solid #3A332A;">
+      <div style="width: 40px; height: 26px; border: 1px solid #3A332A; border-radius: 3px;"></div>
+      <div style="width: 40px; height: 26px; border: 1px solid #3A332A; border-radius: 3px;"></div>
+      <div style="width: 40px; height: 26px; border: 1px solid #3A332A; border-radius: 3px;"></div>
+      <div style="width: 40px; height: 26px; border: 1px solid #3A332A; border-radius: 3px;"></div>
+    </div>
+    <div style="font-size: 12px; color: #7A7065; line-height: 1.6;">© 2026 Estrora — Rue des Eburons 66, Boîte 01, 4000 Liège, Belgique</div>
+  </div>
+
+
+  <!-- RECHERCHE PLEIN ECRAN -->
+  <sc-if value="{{searchOpen}}" hint-placeholder-val="{{ true }}">
+    <div style="position: fixed; top: 0; height: 844px; max-height: 100%; left: 50%; transform: translateX(-50%); width: 390px; z-index: 88; background: #FAF6EF; display: flex; flex-direction: column;">
+      <div style="display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid #E6DED1; flex-shrink: 0;">
+        <div style="flex-grow: 1; display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 14px; background: #FFFFFF; border: 1px solid #8A6220;">
+          <svg width="18" height="18" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg>
+          <input type="text" placeholder="Rechercher une pièce" style="width: 100%; border: none; outline: none; background: transparent; font-family: Jost, sans-serif; font-weight: 300; font-size: 16px; color: #241F19;">
+        </div>
+        <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 46px; font-size: 15px; color: #554C41; flex-shrink: 0;" onClick="{{closeSearch}}">Annuler</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 26px; padding: 26px 20px;">
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div style="font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #8A6220; padding-bottom: 8px;">Recherches fréquentes</div>
+          <sc-for list="{{searchTerms}}" as="q" hint-placeholder-count="5">
+            <div class="tap" style="display: flex; align-items: center; gap: 12px; padding: 15px 0; border-bottom: 1px solid #EDE5D8;">
+              <svg width="16" height="16" style="flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="#B3A288" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg>
+              <div style="font-size: 16px;">{{q.text}}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- MENU PLEIN ECRAN -->
+  <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ true }}">
+    <div class="menu" style="position: fixed; top: 0; height: 844px; max-height: 100%; left: 50%; transform: translateX(-50%); width: 390px; z-index: 70; background: #FAF6EF; display: flex; flex-direction: column;">
+      <div style="display: flex; align-items: center; justify-content: space-between; height: 62px; padding: 0 20px; border-bottom: 1px solid #E6DED1;">
+        <div style="font-family: Marcellus, Georgia, serif; font-size: 19px; letter-spacing: 0.3em;">ESTRORA</div>
+        <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -12px;" onClick="{{closeMenu}}">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; padding: 12px 20px 0;">
+        <div class="tap" style="display: flex; align-items: center; height: 58px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 22px;">Suspensions</div>
+        <div class="tap" style="display: flex; align-items: center; height: 58px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 22px;">Appliques murales</div>
+        <div class="tap" style="display: flex; align-items: center; height: 58px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 22px;">Plafonniers</div>
+        <div class="tap" style="display: flex; align-items: center; height: 58px; border-bottom: 1px solid #EDE5D8; font-family: Marcellus, Georgia, serif; font-size: 22px;">Abat-jour</div>
+      </div>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px; padding: 24px 20px 30px; border-top: 1px solid #E6DED1; font-size: 14px; color: #6E655A;">
+        <div>contact@estrora.com</div>
+        <div>Du lundi au vendredi, 9h à 18h</div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- PANIER -->
+  <sc-if value="{{cartOpen}}" hint-placeholder-val="{{ true }}">
+    <div style="position: fixed; top: 0; height: 844px; max-height: 100%; left: 50%; transform: translateX(-50%); width: 390px; z-index: 80;">
+      <div class="veil" style="position: absolute; inset: 0; background: rgba(36,31,25,.42);" onClick="{{closeCart}}"></div>
+      <div class="sheet" style="position: absolute; left: 0; right: 0; bottom: 0; max-height: 76%; background: #FAF6EF; display: flex; flex-direction: column; border-radius: 14px 14px 0 0; overflow: hidden;">
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 22px 20px; border-bottom: 1px solid #E6DED1;">
+          <div style="font-family: Marcellus, Georgia, serif; font-size: 20px;">Votre panier</div>
+          <div class="tap" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -12px;" onClick="{{closeCart}}">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#241F19" stroke-width="1.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; padding: 12px 20px; background: #EFE8DA; font-size: 13px; color: #5E4214;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6220" stroke-width="1.3"><path d="M2 7h11v9H2z"/><path d="M13 10h4.4l3.1 3.4V16H13z"/><circle cx="6.4" cy="18.4" r="1.9"/><circle cx="16.6" cy="18.4" r="1.9"/></svg>
+          Frais de livraison affichés au panier
+        </div>
+        <div style="flex-grow: 1; overflow: hidden;">
+          <sc-for list="{{cartLines}}" as="l" hint-placeholder-count="1">
+            <div style="display: flex; gap: 14px; padding: 18px 20px; border-bottom: 1px solid #EDE5D8;">
+              <div style="position: relative; width: 72px; height: 72px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 12px; flex-shrink: 0;">
+                <div style="position: absolute; left: 50%; top: 20px; transform: translateX(-50%);">
+                  <div style="width: 46px; height: 21px; border-radius: 46px 46px 0 0; background: linear-gradient(158deg,#E7DAC2,#C9B99B); border: 1px solid #B3A288; border-bottom: none;"></div>
+                  <div style="width: 46px; height: 6px; border-radius: 50%; background: #D4A65C; opacity: .55;"></div>
+                </div>
+              </div>
+              <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 3px;">
+                <div style="font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #8A6220;">{{l.material}}</div>
+                <div style="font-size: 14px;">{{l.material}}</div>
+                <div style="font-size: 13px; color: #6E655A;">Quantité {{l.qty}}</div>
+              </div>
+              <div style="font-size: 14px;">PRIX À FIXER</div>
+            </div>
+          </sc-for>
+          <sc-if value="{{cartEmpty}}" hint-placeholder-val="{{ true }}">
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 54px 30px; text-align: center;">
+              <div style="width: 68px; height: 30px; border-radius: 68px 68px 0 0; background: #EFE8DA; border: 1px solid #DCD1BD; border-bottom: none;"></div>
+              <div style="font-size: 15px; color: #6E655A;">Votre panier est vide.</div>
+              <div style="font-size: 13px; color: #9C9182;">Touchez « Ajouter » sous une pièce.</div>
+            </div>
+          </sc-if>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 20px; border-top: 1px solid #E6DED1;">
+          <div style="display: flex; align-items: center; justify-content: space-between; font-size: 15px;"><span>Sous-total</span><span>PRIX À FIXER</span></div>
+          <div class="tap" style="display: flex; align-items: center; justify-content: center; height: 52px; background: #241F19; color: #FAF6EF; font-size: 15px;">Commander</div>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+
+<script data-dc-script data-props='{"$preview":{"width":390,"height":6300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { searchOpen: false, menuOpen: false, cartOpen: false, filter: 'tous', size: null, openFaq: 0, cart: [] };
+  }
+
+  renderVals() {
+    var self = this, st = this.state;
+
+    var MAT = [
+      {
+        "key": "suspensions",
+        "label": "Suspensions",
+        "note": "Au-dessus de la table, dans l’entrée"
+      },
+      {
+        "key": "appliques",
+        "label": "Appliques murales",
+        "note": "Couloir, miroir, façade"
+      },
+      {
+        "key": "plafonniers",
+        "label": "Plafonniers",
+        "note": "Chambre, couloir, plafond bas"
+      },
+      {
+        "key": "abatjour",
+        "label": "Abat-jour",
+        "note": "À monter sur un kit existant"
+      }
+    ];
+    var TILE = {
+      "suspensions": "url(\"01-3083260f.jpg\") center/cover no-repeat",
+      "appliques": "url(\"01-b69c2931.jpg\") center/cover no-repeat",
+      "plafonniers": "url(\"06-003ce43e.jpg\") center/cover no-repeat",
+      "abatjour": "url(\"01-92ab3427.jpg\") center/cover no-repeat"
+    };
+    var byKey = {};
+    MAT.forEach(function (m) { byKey[m.key] = m.label; });
+
+    var materials = MAT.map(function (m) {
+      return {
+        label: m.label,
+        chipStyle: 'width: 26px; height: 26px; border-radius: 50%; background: ' + TILE[m.key] + '; border: 1px solid #C8BCA6; flex-shrink: 0;',
+        pick: function () { self.setState({ filter: m.key, menuOpen: false }); }
+      };
+    });
+
+    var UNI = [
+      {
+        "key": "suspensions",
+        "title": "Suspensions",
+        "note": "Au-dessus de la table, dans l’entrée",
+        "src": "01-3083260f.jpg",
+        "alt": "Suspension en tissu à deux étages, fixée sous une rosace de plafond moulurée"
+      },
+      {
+        "key": "appliques",
+        "title": "Appliques murales",
+        "note": "Couloir, miroir, façade",
+        "src": "01-b69c2931.jpg",
+        "alt": "Applique LED noire allumée au-dessus d’un miroir de salle de bain"
+      },
+      {
+        "key": "plafonniers",
+        "title": "Plafonniers",
+        "note": "Chambre, couloir, plafond bas",
+        "src": "06-003ce43e.jpg",
+        "alt": "Plafonnier LED rond vu de trois quarts, épaisseur visible"
+      },
+      {
+        "key": "abatjour",
+        "title": "Abat-jour",
+        "note": "À monter sur un kit existant",
+        "src": "01-92ab3427.jpg",
+        "alt": "Abat-jour blanc Nébuleuse 32 suspendu dans une chambre"
+      }
+    ];
+    var universes = UNI.map(function (u) {
+      return {
+        title: u.title, note: u.note, src: u.src, alt: u.alt,
+        frameStyle: 'position: relative; aspect-ratio: 1 / 1; border-radius: 16px; background: #EDE4D5; overflow: hidden;',
+        glowStyle: 'display: none;',
+        pick: function () { self.setState({ filter: u.key, menuOpen: false }); }
+      };
+    });
+
+    var PROD = [
+      {
+        "key": "abatjour",
+        "name": "Atelier 27",
+        "badge": "Ø 27 cm",
+        "src": "01-cd54259f.jpg",
+        "alt": "Abat-jour Atelier 27 décliné en plusieurs coloris ; accessoires électriques non inclus"
+      },
+      {
+        "key": "abatjour",
+        "name": "Nébuleuse 32",
+        "badge": "32 × 19,5 cm",
+        "src": "01-92ab3427.jpg",
+        "alt": "Abat-jour blanc Nébuleuse 32 suspendu dans une chambre"
+      },
+      {
+        "key": "appliques",
+        "name": "Pivot 350",
+        "badge": "20 à 50 cm",
+        "src": "01-cover.jpg",
+        "alt": "Applique murale LED noire allumée sur un mur d’entrée, détecteur visible sous le corps"
+      },
+      {
+        "key": "appliques",
+        "name": "Reflet",
+        "badge": "40 ou 60 cm",
+        "src": "01-b69c2931.jpg",
+        "alt": "Applique LED noire allumée au-dessus d’un miroir de salle de bain"
+      },
+      {
+        "key": "suspensions",
+        "name": "Halo Lin",
+        "badge": "45, 58 ou 70 cm",
+        "src": "01-3083260f.jpg",
+        "alt": "Suspension en tissu à deux étages, fixée sous une rosace de plafond moulurée"
+      },
+      {
+        "key": "plafonniers",
+        "name": "Cercle",
+        "badge": "20 ou 30 cm",
+        "src": "06-003ce43e.jpg",
+        "alt": "Plafonnier LED rond vu de trois quarts, épaisseur visible"
+      },
+      {
+        "key": "appliques",
+        "name": "Linéa",
+        "badge": "55 à 145 cm",
+        "src": "01-79572773.jpg",
+        "alt": "Applique linéaire noire allumée sur le mur d’une terrasse"
+      },
+      {
+        "key": "abatjour",
+        "name": "Nuage",
+        "badge": "3 formats",
+        "src": "01-180c3942.jpg",
+        "alt": "Abat-jour nuage blanc suspendu au-dessus d’un canapé"
+      }
+    ];
+    var visible = PROD.filter(function (p) { return st.filter === 'tous' || p.key === st.filter; }).slice(0, 4);
+    var products = visible.map(function (p) {
+      return {
+        material: byKey[p.key], name: p.name, badge: p.badge, src: p.src, alt: p.alt,
+        add: function () { self.setState({ cart: st.cart.concat([{ material: p.name }]), cartOpen: true }); }
+      };
+    });
+
+    var chipOn  = 'display: flex; align-items: center; height: 42px; padding: 0 18px; font-size: 14px; white-space: nowrap; background: #241F19; color: #FAF6EF; border: 1px solid #241F19; flex-shrink: 0;';
+    var chipOff = 'display: flex; align-items: center; height: 42px; padding: 0 18px; font-size: 14px; white-space: nowrap; background: transparent; color: #241F19; border: 1px solid #D6CBB9; flex-shrink: 0;';
+    var filters = [{ key: 'tous', label: 'Tout' }].concat(MAT).map(function (f) {
+      return {
+        label: f.label,
+        style: st.filter === f.key ? chipOn : chipOff,
+        pick: function () { self.setState({ filter: f.key }); }
+      };
+    });
+
+    var SIZ = [
+      { key: 's', title: '20 — 35 cm',    note: 'Chevet, entrée, plan de travail en trio', w: 56 },
+      { key: 'm', title: '40 — 60 cm',    note: 'Table jusqu’à six couverts. Le plus demandé', w: 72 },
+      { key: 'l', title: '70 cm et plus', note: 'Grande table, cage d’escalier, plafond haut', w: 88 }
+    ];
+    var sizes = SIZ.map(function (s) {
+      var on = st.size === s.key;
+      return {
+        title: s.title, note: s.note,
+        style: 'display: flex; align-items: center; gap: 18px; padding: 20px; background: ' + (on ? '#FFFDF8' : '#FAF6EF') + '; border: 1px solid ' + (on ? '#8A6220' : '#E6DED1') + ';',
+        domeWrapStyle: 'width: ' + s.w + 'px; flex-shrink: 0;',
+        domeStyle: 'width: ' + s.w + 'px; height: ' + Math.round(s.w * 0.42) + 'px; border-radius: ' + s.w + 'px ' + s.w + 'px 0 0; background: linear-gradient(158deg,#E7DAC2,#C9B99B); border: 1px solid #B3A288; border-bottom: none;',
+        lipStyle: 'width: ' + s.w + 'px; height: 9px; border-radius: 50%; background: #D4A65C; opacity: ' + (on ? '.85' : '.5') + ';',
+        pick: function () { self.setState({ size: s.key }); }
+      };
+    });
+    var sizeHint = st.size === null
+      ? 'La seule question qui fasse rater un achat.'
+      : 'Format retenu : ' + SIZ.filter(function (s) { return s.key === st.size; })[0].title + '.';
+
+    var FAQ = [
+      {
+        "q": "En combien de temps suis-je livré ?",
+        "a": "Le délai n’est pas encore affiché. Il le sera décomposé — préparation puis acheminement — une fois le mode d’approvisionnement arrêté. Tant qu’il ne l’est pas, nous préférons ne rien annoncer plutôt qu’annoncer faux."
+      },
+      {
+        "q": "Puis-je retourner une pièce ?",
+        "a": "Oui, sous 14 jours après réception et sans avoir à vous justifier : c’est le droit de rétractation. Les modalités de prise en charge des frais de renvoi figureront dans les conditions générales de vente."
+      },
+      {
+        "q": "Les ampoules sont-elles fournies ?",
+        "a": "Cela dépend de la pièce, et c’est écrit sur chaque fiche. Certaines sont des luminaires à LED intégrée, d’autres des abat-jour seuls, livrés sans câble, sans douille et sans ampoule. Quand le fournisseur indique le culot, il figure dans les caractéristiques."
+      },
+      {
+        "q": "L’installation est-elle compliquée ?",
+        "a": "Chaque fiche liste ce que contient le carton et ce qu’il ne contient pas. Pour un raccordement au plafond ou en extérieur, l’intervention d’un électricien reste recommandée."
+      }
+    ];
+    var faqs = FAQ.map(function (f, i) {
+      var on = st.openFaq === i;
+      return {
+        q: f.q, a: f.a,
+        rowStyle: 'border-top: 1px solid #E6DED1;' + (i === FAQ.length - 1 ? ' border-bottom: 1px solid #E6DED1;' : ''),
+        signStyle: 'display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; transform: rotate(' + (on ? '45deg' : '0deg') + ');',
+        bodyStyle: 'overflow: hidden; max-height: ' + (on ? '300px' : '0px') + '; opacity: ' + (on ? '1' : '0') + '; transition: max-height .38s cubic-bezier(.2,.7,.3,1), opacity .3s ease;',
+        toggle: function () { self.setState({ openFaq: on ? -1 : i }); }
+      };
+    });
+
+    var count = st.filter === 'tous' ? PROD.length : PROD.filter(function (p) { return p.key === st.filter; }).length;
+    var countLabel = st.filter === 'tous'
+      ? PROD.length + ' pièces au catalogue'
+      : count + (count > 1 ? ' pièces · ' : ' pièce · ') + byKey[st.filter].toLowerCase();
+
+    return {
+      searchOpen: st.searchOpen,
+      openSearch: function () { self.setState({ searchOpen: true }); },
+      closeSearch: function () { self.setState({ searchOpen: false }); },
+      searchTerms: [
+        { text: 'Suspension pour table' }, { text: 'Suspension 48 cm' },
+        { text: 'Applique murale' }, { text: 'Lampe à poser' },
+        { text: 'Grande suspension' }
+      ],
+      menuOpen: st.menuOpen,
+      openMenu: function () { self.setState({ menuOpen: true }); },
+      closeMenu: function () { self.setState({ menuOpen: false }); },
+      materials: materials,
+      navMaterials: MAT.map(function (m) {
+        return {
+          label: m.label,
+          chipStyle: 'width: 26px; height: 26px; border-radius: 50%; background: ' + TILE[m.key] + '; border: 1px solid #C8BCA6; flex-shrink: 0;',
+          pickSearch: function () { self.setState({ searchOpen: false, filter: m.key }); }
+        };
+      }),
+      universes: universes,
+      filters: filters,
+      products: products,
+      countLabel: countLabel,
+      sizes: sizes,
+      sizeHint: sizeHint,
+      faqs: faqs,
+      cartCount: st.cart.length,
+      badgeStyle: st.cart.length > 0
+        ? 'position: absolute; top: 4px; right: 4px; min-width: 17px; height: 17px; padding: 0 5px; border-radius: 9px; background: #8A6220; color: #FAF6EF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box;'
+        : 'display: none;',
+      cartOpen: st.cartOpen,
+      cartEmpty: st.cart.length === 0,
+      cartLines: st.cart.map(function (l) { return { material: l.material, qty: 1 }; }),
+      openCart: function () { self.setState({ cartOpen: true }); },
+      closeCart: function () { self.setState({ cartOpen: false }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

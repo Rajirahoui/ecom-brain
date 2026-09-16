@@ -1,0 +1,121 @@
+{
+  "id": "gid://shopify/Product/16022602776906",
+  "title": "Atelier 27 — Abat-jour en métal Ø 27 cm",
+  "handle": "atelier-27-abat-jour-metal",
+  "status": "ACTIVE",
+  "totalInventory": 0,
+  "media": {
+    "nodes": [
+      {
+        "id": "gid://shopify/MediaImage/71790317273418",
+        "mediaContentType": "IMAGE",
+        "alt": "Abat-jour Atelier 27 en métal, trois coloris sur fond blanc",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/01-cover-fond-blanc.png?v=1788880129",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790319010122",
+        "mediaContentType": "IMAGE",
+        "alt": "Abat-jour Atelier 27 rose dans une chambre",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/02-chambre-rose.png?v=1788880138",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790319731018",
+        "mediaContentType": "IMAGE",
+        "alt": "Abat-jour Atelier 27 vert sauge dans un salon japandi",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/03-salon-japandi-vert.png?v=1788880145",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790320714058",
+        "mediaContentType": "IMAGE",
+        "alt": "Trois abat-jour Atelier 27 au-dessus d'un îlot de cuisine",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/04-cuisine-trois-coloris.png?v=1788880152",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790321893706",
+        "mediaContentType": "IMAGE",
+        "alt": "Abat-jour Atelier 27 bleu dans une villa méditerranéenne",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/05-villa-mediterraneenne-bleu.png?v=1788880159",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790324416842",
+        "mediaContentType": "IMAGE",
+        "alt": "Dimensions de l'abat-jour Atelier 27 : diamètre 27 cm",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/06-dimensions-jaune.png?v=1788880168",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790325432650",
+        "mediaContentType": "IMAGE",
+        "alt": "Abat-jour Atelier 27 gris dans un intérieur brutaliste",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/07-penthouse-brutaliste-gris.png?v=1788880177",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790326448458",
+        "mediaContentType": "IMAGE",
+        "alt": "Détail du métal et des trois ouvertures de l'abat-jour Atelier 27",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/08-macro-metal-vert.png?v=1788880184",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790327759178",
+        "mediaContentType": "IMAGE",
+        "alt": "Abat-jour Atelier 27 blanc dans un intérieur parisien sombre",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/09-paris-sombre-blanc.png?v=1788880190",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790328578378",
+        "mediaContentType": "IMAGE",
+        "alt": "Contenu du colis : abat-jour seul, kit E27 non inclus",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/10-contenu-e27-non-inclus.png?v=1788880195",
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/71790330478922",
+        "mediaContentType": "IMAGE",
+        "alt": "Les neuf coloris de l'abat-jour Atelier 27",
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/11-neuf-coloris.png?v=1788880203",
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    ]
+  }
+}

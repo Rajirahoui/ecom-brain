@@ -1,0 +1,113 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005007029906536",
+  "source_url": "https://fr.aliexpress.com/item/1005007029906536.html",
+  "supplier_title": "Applique murale de luxe nordique salon moderne minimaliste LED noir or créatif TV fond mur couloir chambre lampe de chevet",
+  "checked_at": "2026-09-14",
+  "supplier_delivery_notice": "",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/carrousels/epingle-55-v1/01-cover-fond-blanc.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "L’applique dorée seule sur fond blanc, tige en épingle et deux tubes de verre dépoli visibles"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/carrousels/epingle-55-v1/02-passage-clair-50m2.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Deux appliques dorées en miroir de part et d’autre d’une porte, dans le passage clair d’un appartement de 50 m²"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/carrousels/epingle-55-v1/03-escalier-garde-corps-plein-paris.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Deux appliques dorées encadrant un miroir ovale, au départ d’un escalier à marches pleines"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/carrousels/epingle-55-v1/04-tete-lit-vert-eau.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Deux appliques dorées symétriques au-dessus d’une tête de lit vert d’eau, lit fait et rideaux tirés"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/carrousels/epingle-55-v1/05-salon-pavillon-familial.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Deux appliques dorées encadrant un mur de cadres, dans le salon d’un pavillon familial"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/carrousels/epingle-55-v1/06-coin-repas-bleu-50m2.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Deux appliques dorées au-dessus d’un soubassement bleu, dans le coin repas d’un appartement de 50 m²"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/carrousels/epingle-55-v1/07-porte-verte-66m2.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Deux appliques dorées de part et d’autre d’une porte verte à moulures, dans un appartement de 66 m²"
+    },
+    {
+      "order": 8,
+      "local": "../../assets/carrousels/epingle-55-v1/09-macro-finition.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Gros plan de la bague en laiton brossé et du tube de verre dépoli"
+    },
+    {
+      "order": 9,
+      "local": "../../assets/carrousels/epingle-55-v1/10-dimensions.png",
+      "source": null,
+      "generated": "epingle-55-v1",
+      "alt": "Applique de face sur fond studio : 55 cm de haut, 34,5 cm de bras court, 10 cm de large, tube de 7 cm sur 3 cm"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Applique murale",
+    "Matière du corps": "Fer",
+    "Finition": "Métal plaqué doré",
+    "Hauteur totale": "55 cm",
+    "Bras court": "34,5 cm",
+    "Largeur vue de face": "10 cm",
+    "Tube": "7 cm de haut, 3 cm de large",
+    "Nombre de sources": "2",
+    "Culot": "G9",
+    "Ampoules": "non fournies",
+    "Sens de l’éclairage": "vers le haut et vers le bas",
+    "Tension indiquée": "90 à 260 V",
+    "Orientations proposées": "gauche et droite",
+    "Résistance à l’eau": "annoncée non résistante à l’eau",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "TRAZOS"
+  },
+  "variants": {
+    "Orientation": [
+      "Version droite",
+      "Version gauche"
+    ],
+    "Format": [
+      "55 cm"
+    ]
+  },
+  "unknowns": [
+    "Puissance en watts, flux lumineux réel, poids et longueur de câble : non communiqués. Le « 249-2000 » du tableau fournisseur est une plage de formulaire, pas une valeur.",
+    "Température de lumière : aucune option proposée, aucune valeur annoncée.",
+    "Déport mural : absent de la fiche et des schémas. Le 10 cm est une largeur vue de face.",
+    "Interrupteur tactile annoncé dans le tableau de caractéristiques mais visible sur aucune des 18 images.",
+    "Certification indiquée « CCC, ce », sans numéro d’organisme ni document.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": [
+    "Le fournisseur liste la salle de bain dans les usages tout en annonçant un produit non résistant à l’eau. La mention salle de bain ne doit jamais être reprise.",
+    "Marquage CE non documenté : la conformité doit être obtenue avant toute mise en vente d’un luminaire raccordé au secteur.",
+    "Interrupteur tactile non vérifiable sur les visuels : ne pas l’annoncer tant qu’il n’est pas confirmé."
+  ]
+}

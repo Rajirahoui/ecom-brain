@@ -1,0 +1,88 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5200,
+      "title": "Accueil — desktop",
+      "is_interactive": true,
+      "page": "page-1",
+      "expand": "fill"
+    },
+    {
+      "file": "Mobile.dc.html",
+      "x": 1620,
+      "y": 0,
+      "w": 390,
+      "h": 5300,
+      "title": "Accueil — mobile",
+      "is_interactive": true,
+      "page": "page-1",
+      "expand": "fill"
+    },
+    {
+      "file": "Fiche.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7500,
+      "title": "Fiche produit — desktop",
+      "is_interactive": true,
+      "page": "page-2",
+      "expand": "fill"
+    },
+    {
+      "file": "FicheMobile.dc.html",
+      "x": 1620,
+      "y": 0,
+      "w": 390,
+      "h": 7200,
+      "title": "Fiche produit — mobile",
+      "is_interactive": true,
+      "page": "page-2",
+      "expand": "fill"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "brief",
+      "x": 0,
+      "y": -190,
+      "w": 620,
+      "text": "Estrora — page d'accueil.\nDirection retenue : la MATIERE plutot que la lampe (le meilleur angle des 6 concurrents).\nMarcellus + Jost. Ivoire chaud #FAF6EF, brun profond #241F19, laiton #8A6220.\nZero prix barre, zero avis, zero compteur : rien n'est inventable tant que le sourcing n'est pas fait.",
+      "page": "page-1"
+    },
+    {
+      "id": "placeholders",
+      "x": 1620,
+      "y": -190,
+      "w": 390,
+      "text": "Prototype cliquable.\nDesktop : menu Par matiere, filtres, hover carte produit -> Ajouter, guide des tailles selectionnable, FAQ accordeon, tiroir panier.\nMobile : burger plein ecran, memes filtres, feuille panier.\nA remplacer apres sourcing : [NOM DU PRODUIT], [PRIX], la reponse ampoules.",
+      "page": "page-1"
+    },
+    {
+      "id": "fiche-notes",
+      "page": "page-2",
+      "x": 0,
+      "y": -230,
+      "w": 700,
+      "text": "Fiche produit — forme reprise de sac-cabine.com et le-sac-chat.com, gate HALAL applique.\nFOLD : vignettes verticales a gauche + image a droite (desktop ET mobile), loupe et zoom plein ecran,\ntitre porteur de spec, mention avis honnete, prix, description courte, 4 puces benefice, badges de spec,\nselecteurs, CTA, reassurance courte, moyens de paiement, garantie ciblee sur le diametre.\nJuste apres le fold : le simulateur d'echelle = la preuve de la promesse.\nEcarte : prix barre, badge de remise, compte a rebours, notes et temoignages (Omnibus + gate).\nRemplace par la section Engagements : les 5 pratiques qu'on s'interdit.\nA remplir apres sourcing : [NOM DU PRODUIT], [PRIX], toutes les lignes [VALEUR]."
+    }
+  ],
+  "launch": {
+    "view": "canvas",
+    "page": "page-1"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Accueil"
+    },
+    {
+      "id": "page-2",
+      "name": "Fiche produit"
+    }
+  ]
+}

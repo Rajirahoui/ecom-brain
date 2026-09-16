@@ -2,7 +2,7 @@
 type: gabarit
 title: Constantes opérateur — ce qui est vrai de Raji, pas d'une marque
 cerveau: MERE
-updated: 2026-08-27
+updated: 2026-09-07
 tags: [operateur, legal, refus, constantes, conformite]
 ---
 
@@ -49,17 +49,31 @@ Une seule entité juridique, quel que soit le nombre de marques.
 | Champ | Valeur | Statut |
 |---|---|---|
 | Modèle de marque | **une marque par niche** — décision arrêtée le 2026-08-11 | acté |
-| Raison sociale (éditeur) | `<…>` | À REMPLIR |
-| Forme juridique | `<micro-entreprise / EURL / SASU / …>` | À REMPLIR |
-| SIREN / SIRET | `<…>` | À REMPLIR |
+| Raison sociale (éditeur) | **aucune** — l'exploitant est **Reda Tahraoui**, personne physique. Les stores portent des noms commerciaux (Estrora…), pas des raisons sociales | BLOQUANT |
+| Forme juridique | **aucune — Raji opère en particulier, sans immatriculation** (constaté le 2026-09-07) | BLOQUANT |
+| SIREN / SIRET | `<…>` — **sans objet si l'entité est belge** : la BCE délivre un numéro d'entreprise `0XXX.XXX.XXX`, pas un SIRET | À REMPLIR |
+| Numéro d'entreprise BCE (si entité belge) | `<…>` | À REMPLIR |
 | TVA intracommunautaire | `<FR… ou "franchise en base — mention obligatoire sur factures">` | À REMPLIR |
-| Adresse de l'éditeur (mentions légales) | `<…>` | À REMPLIR |
-| Directeur de la publication | `<…>` | À REMPLIR |
-| Email de contact client | `<…>` | À REMPLIR |
-| Hébergeur (mentions légales) | `<Shopify Inc. — coordonnées à recopier depuis la source officielle>` | À REMPLIR |
-| Délégué / responsable RGPD | `<…>` | À REMPLIR |
+| Adresse de l'éditeur (mentions légales) | Rue des Eburons 66, Boîte 01, 4000 Liège, Belgique | confirmé le 2026-09-07 |
+| Directeur de la publication | Reda Tahraoui | confirmé le 2026-09-07 |
+| Email de contact client | **une adresse par store** (`contact@<domaine>`), pas une constante opérateur — elle vit dans le `BRIEF NICHE` | par store |
+| Téléphone du service client | 0467079575 (format international `+32467079575`) | confirmé le 2026-09-07 |
+| Horaires du service client | du lundi au vendredi, de 9h à 18h — **valeur à recopier à l'identique en pied de page et en page contact** | confirmé le 2026-09-07 |
+| Hébergeur (mentions légales) | Shopify Inc., 151 O'Connor Street Ground Floor, Ottawa, Ontario, K2P 2L8, Canada — tél. 1-888-746-7439 | rempli |
+| Délégué / responsable RGPD | Reda Tahraoui | confirmé le 2026-09-07 |
 
 > [!warning] Ces champs alimentent les mentions légales, les CGV et la politique de confidentialité de **chaque** store. Ils se recopient, ils ne se réécrivent pas store par store.
+
+> [!danger] Constat du 2026-09-07 — l'opérateur n'est pas immatriculé
+> Raji vend depuis la Belgique et vise le marché français, **en tant que particulier, sans numéro d'entreprise ni numéro de TVA**.
+>
+> Ce n'est pas un champ manquant parmi d'autres, c'est une condition d'exercice :
+> - **Belgique** — toute activité commerciale habituelle impose une inscription à la Banque-Carrefour des Entreprises (BCE) et un numéro d'entreprise, obtenus via un guichet d'entreprises agréé.
+> - **France** — l'article 6-III de la LCEN et l'article L111-1 du Code de la consommation imposent au vendeur professionnel d'afficher son identité et son numéro d'immatriculation. Une boutique qui vend de façon répétée à des consommateurs français est un vendeur professionnel, quelle que soit l'étiquette qu'elle se donne.
+> - **Paiements** — Shopify Payments et Stripe demandent l'identité du bénéficiaire ; sans entité, l'encaissement ne s'ouvre pas.
+> - **TVA** — au-delà de 10 000 € de ventes B2C annuelles vers d'autres États membres, la TVA du pays du client s'applique et se déclare via le guichet OSS. En dessous, c'est la TVA belge.
+>
+> Conséquence directe sur le pipeline : **tout le travail amont reste faisable** (niche, persona, offre, blueprint, copy, build en `DRAFT`), et c'est bien ce qui a été fait sur `sduiz1-1g`. Le passage en `ACTIVE` est verrouillé jusqu'à immatriculation.
 
 > [!danger] Bloquant de publication
 > Tant que ce tableau porte un `À REMPLIR` sur les lignes légales, **aucun store ne passe live**. Le travail amont (niche, persona, offre, blueprint, copy, build en `DRAFT`) reste entièrement faisable — c'est le passage en `ACTIVE` qui est verrouillé.

@@ -1,0 +1,77 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005005192168697",
+  "source_url": "https://fr.aliexpress.com/item/1005005192168697.html",
+  "supplier_title": "Abat-jour Nuage DIY 42x42/60x40/85x54cm pour Lampe Plafond, Décoration Luminaire Fleur, Lustre Suspendu pour Salon, Chambre, Bar",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": "Livraison gratuite dès 10,00€ d'achat  \nLivraison : sep. 12 - 16 \nService de livraison :   Colissimo   Colis Privé   Mondial Relay , etc.  ",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/products/ae-1005005192168697/01-180c3942.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/H815eabaeedc340768a8a64ccb2fec2f1O.jpg",
+      "alt": "Abat-jour nuage blanc suspendu au-dessus d’un canapé"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/products/ae-1005005192168697/02-68b68102.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S104df214d62b44e59e4bab15dc0df04eo.jpg",
+      "alt": "Schéma fournisseur des trois formats et des diamètres après dépliage"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/products/ae-1005005192168697/03-ad54607f.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/H75961591d5ae4945a2f053abdd396e56Y.jpg",
+      "alt": "Les quatre étapes de mise en forme de l’abat-jour, du plat au volume"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/products/ae-1005005192168697/04-3d701613.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/H8a2a321674934968ad6d0e2aced17f6fI.jpg",
+      "alt": "Visuel fournisseur précisant qu’il s’agit d’un abat-jour seul, sans lampe"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/products/ae-1005005192168697/05-c94ada02.png",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Hddec83b34330402d9741d6fd0dbdb9a4n.png",
+      "alt": "Abat-jour nuage peint par l’acheteur, à titre d’exemple"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/products/ae-1005005192168697/06-793559dd.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/H42a47f9349ba4ce09fb001f073f1c7d8e.jpg",
+      "alt": "Abat-jour nuage installé dans un salon, une chambre et une entrée"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Abat-jour seul, livré à plat",
+    "Formats de feuille": "42 × 42 cm, 60 × 40 cm, 85 × 54 cm",
+    "Diamètres annoncés après dépliage": "35 cm, 48 cm, 65 cm",
+    "Couleur": "Blanc",
+    "Matière": "Annoncée « papier » sur les visuels et « plastique » dans le tableau du fournisseur",
+    "Poids indiqué": "0,24 kg, sans précision de format",
+    "Partie électrique": "Aucune : l’abat-jour n’est pas un appareil électrique",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "DIY Cloud Lamp"
+  },
+  "variants": {
+    "Couleur": [
+      "Blanc"
+    ],
+    "Format": [
+      "42 × 42 cm",
+      "60 × 40 cm",
+      "85 × 54 cm"
+    ]
+  },
+  "unknowns": [
+    "Matière : « papier » sur les visuels, « plastique » dans le tableau du fournisseur.",
+    "Comportement au chaud et compatibilité avec une ampoule donnée : non communiqués.",
+    "Poids : 0,24 kg indiqués sans préciser à quel format cela correspond.",
+    "Système d’accroche sur un kit de suspension : non décrit.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": [
+    "Matière contradictoire (papier ou plastique) sur un abat-jour destiné à entourer une source lumineuse : point de sécurité à trancher avant publication."
+  ]
+}

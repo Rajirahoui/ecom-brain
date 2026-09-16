@@ -1,0 +1,249 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005005714841221",
+  "titre": "Applique murale LED ronde moderne, applique murale en acrylique, salon, allée, couloir, chambre à coucher, décoration de la maison, éclairage intérieur",
+  "prix": "28,31€",
+  "prix_barre": "",
+  "vendeur": "Fiona Lighting Store Store",
+  "specs": [
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "249-2000"
+      ]
+    },
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Méthode d'installation",
+      "valeurs": [
+        "autonome"
+      ]
+    },
+    {
+      "nom": "Couleur",
+      "valeurs": [
+        "noir,Or,Orange,BLANC"
+      ]
+    },
+    {
+      "nom": "est_personnalisé",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Est-ce un appareil intelligent",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Caractéristiques",
+      "valeurs": [
+        "Round Wall Lamp"
+      ]
+    },
+    {
+      "nom": "Inclut-il le PCBA ?",
+      "valeurs": [
+        "n"
+      ]
+    },
+    {
+      "nom": "Numéro de Modèle",
+      "valeurs": [
+        "JK-X1-01"
+      ]
+    },
+    {
+      "nom": "Zone d'éclairage",
+      "valeurs": [
+        "3-5 mètres carrés"
+      ]
+    },
+    {
+      "nom": "Application",
+      "valeurs": [
+        "Cuisine,Salle à manger,Chambre à coucher,entrée,étude,Salle de bain"
+      ]
+    },
+    {
+      "nom": "Techniques",
+      "valeurs": [
+        "plaqué"
+      ]
+    },
+    {
+      "nom": "Poids",
+      "valeurs": [
+        "0.8kg"
+      ]
+    },
+    {
+      "nom": "Nombre de sources lumineuses",
+      "valeurs": [
+        "1"
+      ]
+    },
+    {
+      "nom": "Assemblage requis",
+      "valeurs": [
+        "non"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Garantie",
+      "valeurs": [
+        "3 years"
+      ]
+    },
+    {
+      "nom": "Niveau de résistance à l'eau",
+      "valeurs": [
+        "Non résistant à l'eau"
+      ]
+    },
+    {
+      "nom": "Type d'ombre",
+      "valeurs": [
+        "Acrylique"
+      ]
+    },
+    {
+      "nom": "Direction de l'ombre",
+      "valeurs": [
+        "Haut et bas"
+      ]
+    },
+    {
+      "nom": "Type de base",
+      "valeurs": [
+        "Cale"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "courant alternatif"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Appliques murales"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce,CQC,CEM,FCC,Gs,Tension de déclenchement de la protection (LVD),s'il te plaît,ROHS,oui,UL,VDE,CEA"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "Ampoules LED"
+      ]
+    },
+    {
+      "nom": "Type d'installation",
+      "valeurs": [
+        "Fixé au mur"
+      ]
+    },
+    {
+      "nom": "Nom de marque",
+      "valeurs": [
+        "YongYing Lumin"
+      ]
+    },
+    {
+      "nom": "Est à intensité variable",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Type de commutateur",
+      "valeurs": [
+        "Interrupteur à bouton,télécommande"
+      ]
+    },
+    {
+      "nom": "Matériau du corps",
+      "valeurs": [
+        "verre"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "220 V,110 V,90-260V"
+      ]
+    },
+    {
+      "nom": "Utiliser",
+      "valeurs": [
+        "Éclairage quotidien"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "A White",
+        "A Orange",
+        "B Orange",
+        "B Grey",
+        "B White",
+        "C Black",
+        "C Gold"
+      ]
+    },
+    {
+      "nom": "Température de Couleur",
+      "valeurs": [
+        "warm light",
+        "cold light",
+        "3colors light"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005005714841221.html",
+  "recupere_le": "2026-09-08",
+  "images": {
+    "galerie": 6,
+    "variantes": 7,
+    "description": 17
+  }
+}

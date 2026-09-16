@@ -1,0 +1,202 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005007029906536",
+  "titre": "Applique murale de luxe nordique salon moderne minimaliste LED noir or créatif TV fond mur couloir chambre lampe de chevet",
+  "prix": "17,19€",
+  "prix_barre": "17,61€",
+  "vendeur": "TRAZOS Lighting Store",
+  "specs": [
+    {
+      "nom": "Flux lumineux",
+      "valeurs": [
+        "249-2000"
+      ]
+    },
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Méthode d'installation",
+      "valeurs": [
+        "autonome"
+      ]
+    },
+    {
+      "nom": "Couleur",
+      "valeurs": [
+        "noir,Or"
+      ]
+    },
+    {
+      "nom": "est_personnalisé",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Est-ce un appareil intelligent",
+      "valeurs": [
+        "no"
+      ]
+    },
+    {
+      "nom": "Inclut-il le PCBA ?",
+      "valeurs": [
+        "n"
+      ]
+    },
+    {
+      "nom": "Zone d'éclairage",
+      "valeurs": [
+        "3-5 mètres carrés"
+      ]
+    },
+    {
+      "nom": "Application",
+      "valeurs": [
+        "Cuisine,Salle à manger,Chambre à coucher,entrée,étude,Salle de bain"
+      ]
+    },
+    {
+      "nom": "Techniques",
+      "valeurs": [
+        "plaqué"
+      ]
+    },
+    {
+      "nom": "Nombre de sources lumineuses",
+      "valeurs": [
+        "2"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Niveau de résistance à l'eau",
+      "valeurs": [
+        "Non résistant à l'eau"
+      ]
+    },
+    {
+      "nom": "Direction de l'ombre",
+      "valeurs": [
+        "Haut et bas"
+      ]
+    },
+    {
+      "nom": "Type de base",
+      "valeurs": [
+        "G9"
+      ]
+    },
+    {
+      "nom": "Source d'énergie",
+      "valeurs": [
+        "courant alternatif"
+      ]
+    },
+    {
+      "nom": "Les ampoules sont-elles incluses",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Appliques murales"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "Certification",
+      "valeurs": [
+        "CCC,ce"
+      ]
+    },
+    {
+      "nom": "Source de lumière",
+      "valeurs": [
+        "LED"
+      ]
+    },
+    {
+      "nom": "Type d'installation",
+      "valeurs": [
+        "Fixé au mur"
+      ]
+    },
+    {
+      "nom": "Nom de marque",
+      "valeurs": [
+        "TRAZOS"
+      ]
+    },
+    {
+      "nom": "Est à intensité variable",
+      "valeurs": [
+        "Non"
+      ]
+    },
+    {
+      "nom": "Type de commutateur",
+      "valeurs": [
+        "Touchez l'interrupteur marche/arrêt"
+      ]
+    },
+    {
+      "nom": "Matériau du corps",
+      "valeurs": [
+        "Fer"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Moderne"
+      ]
+    },
+    {
+      "nom": "Tension",
+      "valeurs": [
+        "90-260V"
+      ]
+    },
+    {
+      "nom": "Utiliser",
+      "valeurs": [
+        "Éclairage quotidien"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur de l'abat-jour",
+      "valeurs": [
+        "Gold right",
+        "Black right",
+        "Black left",
+        "Gold left"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005007029906536.html",
+  "recupere_le": "2026-09-14",
+  "images": {
+    "galerie": 5,
+    "variantes": 4,
+    "description": 9
+  }
+}

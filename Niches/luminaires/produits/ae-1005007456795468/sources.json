@@ -1,0 +1,87 @@
+{
+  "supplier": "AliExpress",
+  "supplier_product_id": "1005007456795468",
+  "source_url": "https://fr.aliexpress.com/item/1005007456795468.html",
+  "supplier_title": "Plafonnier LED circulaire télécommandé nordique, lustre d'éclairage minimaliste, chambre à coucher, salon, allée, salle d'étude, balcon",
+  "checked_at": "2026-09-07",
+  "supplier_delivery_notice": "Livraison gratuite \nLivraison : sep. 13 - 18 \nService de livraison :   Colissimo   Colis Privé   Mondial Relay , etc.  ",
+  "images": [
+    {
+      "order": 1,
+      "local": "../../assets/products/ae-1005007456795468/06-003ce43e.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7cd12ea67bf433cb576e907c2c6e821G.jpg",
+      "alt": "Plafonnier LED rond vu de trois quarts, épaisseur visible"
+    },
+    {
+      "order": 2,
+      "local": "../../assets/products/ae-1005007456795468/02-181c0c6b.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S0eb5df2b166d42acb8fc5c8cabcdf41bX.jpg",
+      "alt": "Plafonnier LED rond installé au plafond d’un salon"
+    },
+    {
+      "order": 3,
+      "local": "../../assets/products/ae-1005007456795468/03-ee7672e1.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S33c8b789d5904134a68a17c9c74a9e79v.jpg",
+      "alt": "Plafonnier LED rond à contour blanc au plafond d’une chambre"
+    },
+    {
+      "order": 4,
+      "local": "../../assets/products/ae-1005007456795468/04-f16cb1de.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S734107d9103442f2b644108319d54156U.jpg",
+      "alt": "Plafonnier LED rond allumé, vu en contre-plongée"
+    },
+    {
+      "order": 5,
+      "local": "../../assets/products/ae-1005007456795468/05-460390e3.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sa62938274798441fb6f376145162357eI.jpg",
+      "alt": "Plafonnier LED rond installé dans une pièce à grandes fenêtres"
+    },
+    {
+      "order": 6,
+      "local": "../../assets/products/ae-1005007456795468/07-dc979316.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/S222827512bf447f78417eb2d77060fa3I.jpg",
+      "alt": "Fiche fournisseur du modèle blanc de 20 cm : 20 × 4,5 cm"
+    },
+    {
+      "order": 7,
+      "local": "../../assets/products/ae-1005007456795468/08-70451143.jpg",
+      "source": "https://ae-pic-a1.aliexpress-media.com/kf/Sb865ebc9670748bebef5bc85544a82a59.jpg",
+      "alt": "Fiche fournisseur du modèle noir de 30 cm : 30 × 4,5 cm"
+    }
+  ],
+  "verified_specs": {
+    "Type": "Plafonnier à LED intégrée, monté en surface",
+    "Matières": "Aluminium et acrylique",
+    "Diamètres proposés": "20 et 30 cm",
+    "Épaisseur": "4,5 cm",
+    "Puissance annoncée": "36 W sur les visuels fournisseur, pour les deux diamètres",
+    "Températures annoncées": "Blanc chaud, blanc froid, ou tricolore",
+    "Télécommande": "Aucune : toutes les variantes proposées sont notées « sans télécommande »",
+    "Finitions": "Blanc, noir, doré",
+    "Tension indiquée": "90-260 V",
+    "Surface annoncée": "5 à 10 m² sur les visuels fournisseur",
+    "Origine indiquée": "Chine",
+    "Référence fournisseur": "SLCL010"
+  },
+  "variants": {
+    "Finition": [
+      "Blanc",
+      "Noir",
+      "Doré"
+    ],
+    "Diamètre": [
+      "Ø 20 cm",
+      "Ø 30 cm"
+    ]
+  },
+  "unknowns": [
+    "Puissance : 36 W annoncés pour les deux diamètres, ce qui reste à confirmer.",
+    "Variation d’intensité : annoncée dans le tableau, absente des variantes.",
+    "Télécommande : présente dans le titre du fournisseur, absente de toutes les variantes.",
+    "Contradiction fournisseur : « ampoules incluses : oui » pour un luminaire à LED intégrée.",
+    "Flux lumineux réel, indice de rendu des couleurs et durée de vie : non communiqués.",
+    "Contenu exact du carton : non communiqué.",
+    "Prix de vente TTC : à fixer."
+  ],
+  "blocking": []
+}

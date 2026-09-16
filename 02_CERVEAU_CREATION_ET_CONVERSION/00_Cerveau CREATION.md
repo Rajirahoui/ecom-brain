@@ -77,11 +77,15 @@ D'où la règle de liaison : **un seul artefact partagé (le BRIEF), une seule v
 | [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] | cerveau exécutant | Transforme un produit fournisseur en proposition évidente : prix plancher, stack de valeur justifiable, garantie soutenable, urgence réelle ou aucune. Remplit le BRIEF §4. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] | cerveau exécutant | Convertit chaque bloc du blueprint en texte final, dans la voix du persona. Produit `Copy.md`. Passe humanizer obligatoire. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] | gabarit | Le réceptacle de l'artefact racine. Copié dans `Niches/<niche>/` à l'ouverture de la niche. |
+| [[02_CERVEAU_CREATION_ET_CONVERSION/Angles_Marketing/Recette angle par produit (Google)]] | méthode | **un angle par produit, pas par marque** : où le trouver dans ce que le concurrent tait, comment le valider sur les verbatims AVANT de l'écrire, les 9 sections d'une fiche d'angle, les contraintes rédactionnelles Google 30/90, et ce qui ne s'écrit pas tant que le produit n'est pas sourcé |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/Angles_Marketing/Arguments_Psychologiques]] | méthode | Bibliothèque des leviers de persuasion, chacun avec sa forme licite et sa forme interdite. Sert à dériver l'angle depuis la douleur n°1 et à le décliner hero / fiche / ad. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Charte_Editoriale]] | gabarit | La voix de la marque figée par niche : registre, tu/vous, mots signature, mots bannis, ponctuation, CTA, ton des erreurs et des emails. |
 | [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]] | gabarit | Structure canonique d'une fiche produit : ordre des blocs, emplacement des objections, des specs et du CTA. |
 
 Ordre d'usage sur une niche neuve : BRIEF NICHE (template) → persona → offres → Charte_Editoriale → copy (avec Arguments_Psychologiques et Page produit (template) sous la main).
+
+> [!important] L'angle se valide sur les verbatims avant d'être écrit
+> Sur luminaires, un angle bâti sur les guides du secteur — « quel diamètre pour votre table » — s'est effondré face à 1 180 verbatims : la taille pesait 2 à 3 % des avis dans trois corpus indépendants. Voir [[02_CERVEAU_CREATION_ET_CONVERSION/Angles_Marketing/Recette angle par produit (Google)]] § 7.
 
 ## 5. Position dans le pipeline
 

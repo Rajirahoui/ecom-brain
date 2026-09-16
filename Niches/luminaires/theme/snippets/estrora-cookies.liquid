@@ -1,0 +1,326 @@
+{%- comment -%}
+  Bandeau de consentement Estrora. Il remplace le bandeau natif de Shopify.
+
+  Le consentement est réellement enregistré : le snippet passe par l'API
+  Customer Privacy de Shopify (`consent-tracking-api`). Sans cet appel, aucun
+  choix ne serait transmis et la boutique resterait non conforme.
+
+  Le bandeau natif a été désactivé le 2026-09-16 par la mutation
+  `privacyFeaturesDisable(featuresToDisable: [COOKIE_BANNER])`. La règle CSS
+  `shopify-privacy-banner` plus bas reste comme filet, au cas où il reviendrait.
+{%- endcomment -%}
+
+<style>
+  shopify-privacy-banner,
+  #shopify-pc__banner,
+  #shopify-pc__prefs { display: none !important; }
+
+  .e-ck {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 2147483000;
+    display: none;
+    padding: 0 24px 24px;
+    font-family: var(--e-sans, Jost, 'Helvetica Neue', sans-serif);
+    color: var(--e-texte, #241F19);
+  }
+  .e-ck[data-ouvert] { display: block; }
+  .e-ck__boite {
+    max-width: 1060px;
+    margin: 0 auto;
+    background: #F3EDE2;
+    border: 1px solid var(--e-trait, rgba(36, 31, 25, .18));
+    box-shadow: 0 24px 60px rgba(36, 31, 25, .14);
+    padding: 32px 36px;
+    animation: e-ck-monte .5s cubic-bezier(.2, .7, .3, 1) both;
+  }
+  @keyframes e-ck-monte { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .e-ck__boite { animation: none; } }
+
+  .e-ck__sur {
+    font-size: 12px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--e-laiton, #8A6220);
+    margin: 0 0 10px;
+  }
+  .e-ck__titre {
+    font-family: var(--e-serif, Marcellus, Georgia, serif);
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.15;
+    margin: 0 0 12px;
+  }
+  .e-ck__texte {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.65;
+    color: #554C41;
+    margin: 0;
+    max-width: 62ch;
+  }
+  .e-ck__texte a { color: var(--e-laiton, #8A6220); text-decoration: none; border-bottom: 1px solid currentColor; }
+  .e-ck__texte a:hover { color: var(--e-laiton-fonce, #5E4214); }
+
+  .e-ck__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .e-ck__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    padding: 0 30px;
+    font-family: inherit;
+    font-size: 14px;
+    letter-spacing: .06em;
+    border: 1px solid var(--e-texte, #241F19);
+    background: none;
+    color: var(--e-texte, #241F19);
+    cursor: pointer;
+    transition: background .25s ease, color .25s ease, border-color .25s ease;
+  }
+  .e-ck__btn--plein { background: var(--e-texte, #241F19); color: #FAF6EF; }
+  .e-ck__btn--plein:hover { background: #3E362B; }
+  .e-ck__btn--vide:hover { background: rgba(36, 31, 25, .06); }
+  .e-ck__btn--nu {
+    border-color: transparent;
+    padding: 0 8px;
+    color: #6E655A;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .e-ck__btn--nu:hover { color: var(--e-texte, #241F19); }
+
+  .e-ck__choix { display: none; margin-top: 28px; border-top: 1px solid var(--e-trait, rgba(36, 31, 25, .18)); }
+  .e-ck[data-choix] .e-ck__choix { display: block; }
+  .e-ck__ligne {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--e-trait, rgba(36, 31, 25, .18));
+  }
+  .e-ck__ligne:last-child { border-bottom: none; }
+  .e-ck__nom { font-family: var(--e-serif, Marcellus, Georgia, serif); font-size: 18px; margin: 0 0 4px; }
+  .e-ck__note { font-size: 14px; font-weight: 300; line-height: 1.55; color: #6E655A; margin: 0; }
+  .e-ck__fige { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #8A8073; white-space: nowrap; padding-top: 4px; }
+
+  .e-ck__bascule {
+    position: relative;
+    flex: 0 0 auto;
+    width: 46px;
+    height: 26px;
+    margin-top: 2px;
+    border: 1px solid var(--e-trait, rgba(36, 31, 25, .18));
+    border-radius: 26px;
+    background: #E4DCCE;
+    cursor: pointer;
+    transition: background .25s ease, border-color .25s ease;
+  }
+  .e-ck__bascule::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #FAF6EF;
+    box-shadow: 0 1px 3px rgba(36, 31, 25, .25);
+    transition: transform .25s cubic-bezier(.2, .7, .3, 1);
+  }
+  .e-ck__bascule[aria-checked='true'] { background: var(--e-laiton, #8A6220); border-color: var(--e-laiton, #8A6220); }
+  .e-ck__bascule[aria-checked='true']::after { transform: translateX(20px); }
+  .e-ck__bascule:focus-visible { outline: 2px solid var(--e-laiton, #8A6220); outline-offset: 3px; }
+
+  @media (max-width: 720px) {
+    .e-ck { padding: 0; }
+    .e-ck__boite {
+      max-height: 86svh;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+      padding: 24px 20px calc(24px + env(safe-area-inset-bottom));
+      border-left: none;
+      border-right: none;
+      border-bottom: none;
+      box-shadow: 0 -18px 44px rgba(36, 31, 25, .18);
+    }
+    .e-ck__sur { margin-bottom: 8px; }
+    .e-ck__titre { font-size: 22px; line-height: 1.2; }
+    .e-ck__texte { font-size: 14px; line-height: 1.6; }
+    .e-ck__actions { flex-direction: column; align-items: stretch; gap: 10px; margin-top: 20px; }
+    .e-ck__btn { width: 100%; height: 52px; }
+    .e-ck__btn--nu { height: 44px; }
+    .e-ck__choix { margin-top: 20px; }
+    .e-ck__ligne { padding: 16px 0; gap: 14px; }
+    .e-ck__nom { font-size: 17px; }
+    .e-ck__note { font-size: 13px; }
+    .e-ck__ligne:first-child { flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
+    .e-ck__fige { font-size: 11px; padding-top: 0; }
+    .e-ck__bascule { width: 52px; height: 30px; }
+    .e-ck__bascule::after { width: 22px; height: 22px; }
+    .e-ck__bascule[aria-checked='true']::after { transform: translateX(22px); }
+  }
+</style>
+
+<div class="e-ck" id="e-ck" role="dialog" aria-modal="false" aria-labelledby="e-ck-titre" aria-describedby="e-ck-texte">
+  <div class="e-ck__boite">
+    <p class="e-ck__sur">Votre vie privée</p>
+    <h2 class="e-ck__titre" id="e-ck-titre">Vous choisissez ce que nous mesurons</h2>
+    <p class="e-ck__texte" id="e-ck-texte">
+      Certains cookies font marcher la boutique : votre panier, votre commande. Les autres nous
+      disent ce qui vous intéresse. Vous gardez la main, et vous pouvez changer d'avis quand vous
+      voulez depuis notre <a href="/policies/privacy-policy">politique de confidentialité</a>.
+    </p>
+
+    <div class="e-ck__actions">
+      <button type="button" class="e-ck__btn e-ck__btn--plein" data-ck="tout">Tout accepter</button>
+      <button type="button" class="e-ck__btn e-ck__btn--vide" data-ck="rien">Tout refuser</button>
+      <button type="button" class="e-ck__btn e-ck__btn--nu" data-ck="ouvrir">Choisir</button>
+    </div>
+
+    <div class="e-ck__choix">
+      <div class="e-ck__ligne">
+        <span class="e-ck__fige">Toujours actifs</span>
+        <div>
+          <h3 class="e-ck__nom">Nécessaires</h3>
+          <p class="e-ck__note">Panier, connexion, paiement, sécurité. Sans eux, la commande ne passe pas.</p>
+        </div>
+      </div>
+
+      <div class="e-ck__ligne">
+        <span class="e-ck__bascule" role="switch" tabindex="0" aria-checked="false" data-ck-cat="analytics" aria-labelledby="e-ck-nom-mesure"></span>
+        <div>
+          <h3 class="e-ck__nom" id="e-ck-nom-mesure">Mesure d'audience</h3>
+          <p class="e-ck__note">Les pages vues, le temps passé, ce qui bloque. C'est ce qui nous dit quoi corriger.</p>
+        </div>
+      </div>
+
+      <div class="e-ck__ligne">
+        <span class="e-ck__bascule" role="switch" tabindex="0" aria-checked="false" data-ck-cat="preferences" aria-labelledby="e-ck-nom-prefs"></span>
+        <div>
+          <h3 class="e-ck__nom" id="e-ck-nom-prefs">Préférences</h3>
+          <p class="e-ck__note">Votre langue, votre pays de livraison, ce que vous avez déjà regardé.</p>
+        </div>
+      </div>
+
+      <div class="e-ck__ligne">
+        <span class="e-ck__bascule" role="switch" tabindex="0" aria-checked="false" data-ck-cat="marketing" aria-labelledby="e-ck-nom-pub"></span>
+        <div>
+          <h3 class="e-ck__nom" id="e-ck-nom-pub">Publicité</h3>
+          <p class="e-ck__note">Nous permet de ne pas vous montrer deux fois la même annonce, et de savoir si elle a servi.</p>
+        </div>
+      </div>
+
+      <div class="e-ck__actions">
+        <button type="button" class="e-ck__btn e-ck__btn--plein" data-ck="enregistrer">Enregistrer mes choix</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var boite = document.getElementById('e-ck');
+    if (!boite) return;
+
+    var bascules = boite.querySelectorAll('[data-ck-cat]');
+    var api = null;
+    var CATEGORIES = ['analytics', 'marketing', 'preferences', 'sale_of_data'];
+    var MEMOIRE = 'estrora_cookies_v1';
+
+    // Garde-fou local : si le visiteur a déjà répondu sur cet appareil, on ne
+    // redemande pas, même si l'API met du temps à rendre son verdict.
+    var dejaRepondu = false;
+    try { dejaRepondu = localStorage.getItem(MEMOIRE) === '1'; } catch (e) {}
+
+    function etat(cat) {
+      var b = boite.querySelector('[data-ck-cat="' + cat + '"]');
+      return b ? b.getAttribute('aria-checked') === 'true' : false;
+    }
+
+    function poser(consentement) {
+      // sale_of_data suit la publicité : c'est la catégorie que Shopify utilise
+      // pour les régions qui distinguent la revente de données.
+      var charge = {
+        analytics: consentement.analytics,
+        marketing: consentement.marketing,
+        preferences: consentement.preferences,
+        sale_of_data: consentement.marketing
+      };
+      if (api && typeof api.setTrackingConsent === 'function') {
+        api.setTrackingConsent(charge, function () {});
+      }
+      try { localStorage.setItem(MEMOIRE, '1'); } catch (e) {}
+      boite.removeAttribute('data-ouvert');
+      boite.removeAttribute('data-choix');
+    }
+
+    boite.addEventListener('click', function (e) {
+      var cible = e.target.closest('[data-ck]');
+      if (cible) {
+        var action = cible.getAttribute('data-ck');
+        if (action === 'tout') return poser({ analytics: true, marketing: true, preferences: true });
+        if (action === 'rien') return poser({ analytics: false, marketing: false, preferences: false });
+        if (action === 'ouvrir') return boite.setAttribute('data-choix', '');
+        if (action === 'enregistrer') {
+          return poser({ analytics: etat('analytics'), marketing: etat('marketing'), preferences: etat('preferences') });
+        }
+      }
+      var bascule = e.target.closest('[data-ck-cat]');
+      if (bascule) basculer(bascule);
+    });
+
+    function basculer(b) {
+      b.setAttribute('aria-checked', b.getAttribute('aria-checked') === 'true' ? 'false' : 'true');
+    }
+
+    Array.prototype.forEach.call(bascules, function (b) {
+      b.addEventListener('keydown', function (e) {
+        if (e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          basculer(b);
+        }
+      });
+    });
+
+    // Rouvrir depuis un lien « Gérer les cookies » posé n'importe où dans le thème.
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('[data-e-ck-ouvrir]')) {
+        e.preventDefault();
+        boite.setAttribute('data-ouvert', '');
+        boite.setAttribute('data-choix', '');
+      }
+    });
+
+    function demarrer() {
+      if (dejaRepondu) return;
+      if (!window.Shopify || !window.Shopify.loadFeatures) return;
+      window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.1' }], function (erreur) {
+        if (erreur) return; // l'API n'a pas chargé : on n'affiche rien plutôt que de mentir
+        api = window.Shopify.customerPrivacy;
+        if (!api) return;
+        // `shouldShowBanner()` reste à true même après un choix : il décrit la
+        // région du visiteur, pas sa décision. S'y fier faisait réapparaître le
+        // bandeau à chaque page. La décision se lit dans currentVisitorConsent :
+        // '' = pas encore décidé, 'yes' ou 'no' = décidé, on se tait.
+        var actuel = typeof api.currentVisitorConsent === 'function' ? api.currentVisitorConsent() : {};
+        var decide = CATEGORIES.some(function (k) { return actuel[k] === 'yes' || actuel[k] === 'no'; });
+        if (decide) {
+          try { localStorage.setItem(MEMOIRE, '1'); } catch (e) {}
+          return;
+        }
+        Array.prototype.forEach.call(bascules, function (b) {
+          if (actuel[b.getAttribute('data-ck-cat')] === 'yes') b.setAttribute('aria-checked', 'true');
+        });
+        boite.setAttribute('data-ouvert', '');
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', demarrer);
+    } else {
+      demarrer();
+    }
+  })();
+</script>

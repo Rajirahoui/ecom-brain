@@ -1,0 +1,80 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5224,
+      "title": "Accueil — desktop",
+      "is_interactive": true,
+      "page": "page-1",
+      "expand": "fill"
+    },
+    {
+      "file": "AccueilMobile.dc.html",
+      "x": 1620,
+      "y": 0,
+      "w": 390,
+      "h": 5622,
+      "title": "Accueil — mobile",
+      "is_interactive": true,
+      "page": "page-1",
+      "expand": "fill"
+    },
+    {
+      "file": "Fiche.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 9547,
+      "title": "Fiche produit — desktop",
+      "is_interactive": true,
+      "page": "page-2",
+      "expand": "fill"
+    },
+    {
+      "file": "FicheMobile.dc.html",
+      "x": 1620,
+      "y": 0,
+      "w": 390,
+      "h": 9321,
+      "title": "Fiche produit — mobile",
+      "is_interactive": true,
+      "page": "page-2",
+      "expand": "fill"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "accueil",
+      "page": "page-1",
+      "x": 0,
+      "y": -230,
+      "w": 700,
+      "text": "Accueil Estrora, sur le catalogue reel du 07/09/2026.\n4 univers : Suspensions (1 piece), Appliques murales (3), Plafonniers (1), Abat-jour (3).\nLes 8 pieces en vitrine avec leurs photos fournisseur. Filtre par univers, pas par matiere : la matiere de Nuage est contradictoire chez le fournisseur.\nPRIX A FIXER partout. Promesses de service neutralisees : ni livraison offerte ni delai, tant que l'approvisionnement n'est pas arrete.\nBandeau de tete : « Livraison gratuite », sur decision de Raji du 08/09. C'est une promesse de service qui n'est pas encore arretee : a confirmer avant mise en ligne."
+    },
+    {
+      "id": "fiche",
+      "page": "page-2",
+      "x": 0,
+      "y": -230,
+      "w": 700,
+      "text": "Fiche produit : Pivot 350, applique murale LED orientable, 20 a 50 cm.\\nGALERIE : les 8 slides generees le 07/09 (img2img ChatGPT). Vignettes verticales a gauche, image carree, compteur 1/8. La loupe n'existe qu'en mobile : elle ouvre les 8 vues empilees a la verticale, plein cadre, sur un ecran de telephone qui defile. En desktop, pas de loupe ni de zoom. Les artboards restent cliquables.\\nSECTIONS : trois blocs pleine largeur, image carree et texte, en alternance.\\nAucune valeur nouvelle n'est gravee dans les images : cotes, puissances et rotation viennent du tableau fournisseur.\\nTitre et prix en Jost. Quatre puces d'une ligne en mobile. Caracteristiques a un seul endroit.\\nPRIX A FIXER : le prix de vente n'est pas arrete.\\nCoins arrondis sur les cadres d'image et les cartes. La galerie ne porte plus de legende ni de compteur."
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Accueil"
+    },
+    {
+      "id": "page-2",
+      "name": "Fiche produit"
+    }
+  ],
+  "launch": {
+    "view": "canvas",
+    "page": "page-2"
+  }
+}

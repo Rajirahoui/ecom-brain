@@ -1,0 +1,31 @@
+[shell_environment_policy]
+inherit = "core"
+
+[shell_environment_policy.set]
+PLAYWRIGHT_MCP_EXTENSION_TOKEN = "Rkr4wHEVCIpouUaZLJKRuQr22ar2PuYcCj9USql6Dd0"
+
+[mcp_servers.playwright]
+command = "npx"
+args = [
+    "-y",
+    "@playwright/mcp@latest",
+    "--extension",
+]
+env_vars = ["PLAYWRIGHT_MCP_EXTENSION_TOKEN"]
+
+[mcp_servers.reactbits]
+command = "npx"
+args = [
+    "-y",
+    "reactbits-dev-mcp-server",
+]
+
+[mcp_servers.shadcn]
+command = "npx"
+args = [
+    "shadcn@latest",
+    "mcp",
+]
+
+[mcp_servers.ubersuggest]
+url = "https://ubersuggest-mcp.neilpatelapi.com/mcp"
