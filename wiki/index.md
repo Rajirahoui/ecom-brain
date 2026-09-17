@@ -15,6 +15,10 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**Guide Annonces Astra** (ingest du 2026-09-17) : la rédaction d'une annonce Search traitée comme un artisanat, seule source du corpus à le faire.
+
+- [[wiki/sources/2026-09-17-guide-annonces-astra-ecom-durability|Guide Annonces Astra, annonces Google Ads au Q4]] : architecture de titres en **trois axes** (identification, preuve, levée d'objection) et méthode d'identification des objections en deux étapes · **six écarts avec la documentation officielle vérifiés le 2026-09-17**, dont l'épinglage unique en position 1 que la régie déconseille, le titre 3 non garanti d'affichage, et le plafond de **quatre** descriptions de 90 caractères que le guide ignore · quatre gabarits de preuve qu'un store neuf ne peut pas remplir honnêtement · le **composant de promotion** et ses dates, absents du cerveau jusqu'ici.
+
 **Pack de gabarits de pages légales FR** (ingest du 2026-08-29) — la matière à publier pour les sept pages que le compte marchand crawle, lue de façon critique.
 
 - [[wiki/sources/2026-08-29-pack-pages-legales-fr-gmc|Pack de gabarits de pages légales FR, lu pour le Merchant Center]] — deux règles Google absentes du vault (**frais de retour sans aucune condition de prix**, **heure limite de préparation** avec son fuseau) · le **formulaire de rétractation** nomme enfin la pièce que le § 4 exigeait sans la désigner · la CGV du pack **contredit** le délai décomposé en le disant « à titre indicatif » · trois contaminations codées en dur par l'auteur (e-mail d'un autre store, livraison gratuite fantôme, médiateur non souscrit) · 171 emplacements à remplir, dont 91 dans les seules mentions légales.

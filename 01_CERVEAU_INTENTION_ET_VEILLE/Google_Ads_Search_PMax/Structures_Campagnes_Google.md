@@ -2,7 +2,7 @@
 type: methode
 title: Structures de campagnes Google — Search, Shopping, Performance Max
 cerveau: INTENTION
-updated: 2026-08-27
+updated: 2026-09-17
 tags: [google-ads, merchant-center, performance-max, consent-mode]
 ---
 
@@ -171,6 +171,9 @@ Règles de patience :
 > Après consentement, la mesure est **partielle par construction**. Un ROAS de plateforme n'est pas un chiffre comptable : il se réconcilie avec le chiffre d'affaires réel Shopify sur la même période. Décider sur le seul tableau de la régie, c'est décider sur une estimation modélisée.
 
 ## 7. Rédaction d'annonces conforme
+
+> [!note] Cette section dit ce qu'une annonce a le droit d'affirmer, pas comment l'écrire
+> La composition (axes de titre, règle d'épinglage, plafonds de la régie, descriptions, composant de promotion) vit dans [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Redaction_Annonces_Search|Rédaction d'annonces Search]], ouvert le 2026-09-17. Les deux se lisent ensemble à l'étape 9 : la grille ci-dessous est le filtre, l'autre fichier est l'atelier.
 
 | Règle | Application | Interdit |
 |---|---|---|
