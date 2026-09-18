@@ -11,6 +11,7 @@ SHOPIFY_SHOP dans l'environnement).
 Usage :
     python3 verif_gmc_theme.py --theme <id>
     python3 verif_gmc_theme.py --live
+    python3 verif_gmc_theme.py --theme <id> --formules   (bloc formules attendu present)
 """
 import re
 import sys
@@ -30,7 +31,10 @@ MARQUEURS_FICHE = [
     ('data-ch-bloc="formules"', re.compile(r'data-ch-bloc="formules"')),
     ('data-ch-bloc="bump"', re.compile(r'data-ch-bloc="bump"')),
     ('class="ch-bump"', re.compile(r'class="ch-bump"')),
-    ("économi", re.compile("économi")),
+    # Le badge du bloc rend « Economie de 29,50 € », SANS accent : le motif
+    # accentue d'origine ne l'attrapait pas, il aurait laisse passer un bloc
+    # formules servi en mode GMC minimal. Insensible a la casse et a l'accent.
+    ("economie", re.compile(r"(?i)[eé]conomie")),
 ]
 REQUIS_FICHE = ['class="ch-add-form"', 'name="id"']
 PAGES = [("/", "racine (tiroir panier servi dans le header)"),
@@ -47,16 +51,13 @@ PAGES = [("/", "racine (tiroir panier servi dans le header)"),
 # Chaines qui ont ete fausses ou contradictoires un jour sur ce site (audits des 14/09) :
 # aucune ne doit revenir, sur aucune page servie. Le rapport GMC transmis par Raji
 # le 14/09 au soir a montre que le harnais ne les cherchait pas : trou de couverture.
-INTERDITS_SITE = [
-    "constaté sur une commande réelle", "part dans le carton", "pas dans l'aggloméré",
-    "délai réel est écrit", "refusons d'annoncer", "entre à l'atelier",
-    "existe en pack", "existent sur la boutique", "composition sur la boutique", "lot des deux",
-    "En stock, livraison", "Expédition depuis la France", "Expédié de France", "bois véritable",
-    "Les remises sont automatiques", "sur la fiche de chaque produit", "indiqué sur la fiche Produit",
-    "72 heures", "GUIDE OFFERT", "7 premiers jours offert", "Où Chateliers gagne",
-    ">Submit<", "{{ phone }}", "{{ email }}", "{% if", "adressecontact",
-    "INCLUS AVEC CHAQUE ARBRE", "ch-off-guide", "massif-12-carton", "fiche à venir", "en sourcing",
-]
+from interdits import INTERDITS_SITE  # noqa: E402
+
+
+# En mode --formules, les quatre remises CH-REMISE-* sont de nouveau actives :
+# « Les remises sont automatiques » redevient exact sur Notre histoire, et nier
+# la remise serait la vraie faute. La chaine reste interdite hors de ce mode.
+EXEMPTES_FORMULES = {"Les remises sont automatiques"}
 
 
 def interdits_presents(html):
@@ -65,6 +66,8 @@ def interdits_presents(html):
     texte = re.sub(r"<[^>]+>", " ", html)
     out = []
     for m in INTERDITS_SITE:
+        if FORMULES and m in EXEMPTES_FORMULES:
+            continue
         cible = html if m.startswith((">", "{")) else texte
         if m in cible:
             out.append(m)
@@ -91,7 +94,46 @@ def offert_majuscule(html):
     return re.search(r"OFFERT(?!E)", html) is not None
 
 
-def defauts_fiche(html):
+# --formules : le bloc formules et le bump sont REVENUS sur les fiches (decision
+# de Raji du 17/09, apres l'approbation des 27 offres par Merchant Center). Les
+# marqueurs deviennent alors des requis, et la zone du bloc a ses propres regles :
+# les badges « OFFERT » et le prix barre du palier y sont voulus, tout le reste du
+# site reste soumis aux memes interdits qu'avant.
+FORMULES = "--formules" in sys.argv
+# La zone va du bloc formules au formulaire d'ajout : elle couvre le bloc ET le bump.
+ZONE_BLOC = re.compile(r'<div data-ch-bloc="formules">.*?class="ch-add-form"', re.S)
+# Tolere DANS la zone seulement : la vignette du guide et le badge du guide.
+INTERDITS_HORS_ZONE = {"GUIDE OFFERT", "ch-off-guide"}
+
+
+def hors_bloc(html):
+    """Le HTML prive des zones du bloc formules (desktop et mobile)."""
+    return ZONE_BLOC.sub(" ", html)
+
+
+# La fiche de l'herbe a chat ne porte pas le bump : on ne se propose pas
+# soi-meme en complement (`product.handle != 'herbe-a-chat-sechee'`).
+SANS_BUMP = "herbe-a-chat-sechee"
+# L'economie n'existe que sur un palier pack : une fiche sans pack (herbe, jouet,
+# pieces) n'en affiche aucune. On l'exige donc globalement, pas fiche par fiche.
+ECONOMIE_VUE = []
+
+
+def defauts_fiche(html, handle=""):
+    if FORMULES:
+        if re.search(r"(?i)[eé]conomie de", html):
+            ECONOMIE_VUE.append(handle)
+        attendus = [(nom, motif) for nom, motif in MARQUEURS_FICHE
+                    if nom != "economie" and not (handle == SANS_BUMP and "bump" in nom)]
+        d = [f"marqueur absent : {nom}" for nom, motif in attendus if not motif.search(html)]
+        reste = hors_bloc(html)
+        d += [f"requis absent : {m}" for m in REQUIS_FICHE if m not in html]
+        d += [f"barre non cache hors bloc : {t}" for t in barres_non_cachees(reste)]
+        d += [f"offert hors bloc : {c}" for c in offerts_hors_livraison(reste)]
+        d += [f"chaine interdite hors bloc : {m}" for m in interdits_presents(reste)]
+        d += [f"chaine interdite DANS le bloc : {m}" for m in interdits_presents(html)
+              if m not in INTERDITS_HORS_ZONE and m not in interdits_presents(reste)]
+        return d
     d = [f"marqueur present : {nom}" for nom, motif in MARQUEURS_FICHE if motif.search(html)]
     d += [f"requis absent : {m}" for m in REQUIS_FICHE if m not in html]
     d += [f"barre non cache : {t}" for t in barres_non_cachees(html)]
@@ -160,7 +202,7 @@ def main(argv):
             exiger(False, f"page injoignable : HTTP {e.code}")
             continue
         exiger(theme_rendu(html) == theme_id, "theme rendu conforme")
-        defauts = defauts_fiche(html)
+        defauts = defauts_fiche(html, handle)
         for d in defauts:
             exiger(False, d)
         if not defauts:
@@ -171,7 +213,14 @@ def main(argv):
             exiger(False, f"lecture des prix : {e}")
             continue
         exiger(jl == flux[handle], f"controle 5, JSON-LD {jl} = flux {flux[handle]}")
+        # Le palier pre-selectionne est 'seul' (reglage de section pre_selection) :
+        # le bouton porte donc le prix du produit seul, bloc formules ou pas.
         exiger(all(c == flux[handle] for c in ctas), f"controle 6, bouton {ctas} = flux {flux[handle]}")
+
+    if FORMULES:
+        print(f"\nbloc formules : economie affichee sur {len(ECONOMIE_VUE)} fiche(s)")
+        exiger(len(ECONOMIE_VUE) >= 10,
+               f"au moins 10 fiches affichent une economie (vu : {len(ECONOMIE_VUE)})")
 
     for chemin, libelle in PAGES:
         time.sleep(1.2)

@@ -295,3 +295,369 @@ Balayage complet des 65 visuels codés en dur dans le thème et les 11 articles 
 
 Le JSON-LD du Massif cite les quatre premières images du produit (packshot, bois, poids, bulle) : inchangé. Le Massif garde 8 visuels : packshot, « Du bois, pas du carton », « 22,2 kg au sol », la bulle, le salon, le sisal, la niche, la synthèse des cotes.
 
+
+---
+
+## 11. Merchant Center approuve, les formules reviennent — 17/09
+
+Raji : « je crois qu'on a passé le GMC ». Vérifié par l'Admin API : **19 fiches ACTIVE, 27 variantes, toutes publiées sur le canal Google & YouTube, 27 approuvées, 0 limitée, 0 refusée**. Le canal est installé, le flux est passé. Seul avertissement restant côté Shopify : aucun compte Google Ads lié, ce qui ne concerne que les campagnes, pas la conformité.
+
+### 11.1 Ce qu'on n'a pas fait, et pourquoi
+
+Raji demandait d'abord à republier l'ancien thème `199887847807`, renommé « after gmc ». Refusé, mesuré avant de répondre : **onze fichiers** séparent ce thème du thème en ligne, et ces onze portent aussi tout le travail postérieur. Le republier aurait effacé en silence la passe de cohérence du 15/09 (38 écritures, 16 contradictions), la passe perf de la fiche Massif (CLS 0,957 → 0, page 3,2 → 2,6 Mo), les visuels à texte gravé retirés et la suppression de `ch-collection.liquid`. Il aurait aussi remis les phrases fausses du § 10.1, que le gate halal refuse indépendamment de Google : « constaté sur une commande réelle », « Expédition depuis la France », « Du bois véritable », le comparatif sans source.
+
+Méthode retenue : **substitution ciblée sur une copie du thème en ligne**, et Raji publie lui-même.
+
+### 11.2 Le jouet, décision du 17/09
+
+Le jouet passe de 4,90 € à **9,90 €** (`jouet_990.py`, coût 1,92 €, marge ×5,15). Le prix vivait à six endroits, tous repris : variante, `descriptionHtml`, `seo.description`, `global.description_tag`, `fiche.bandes` (dont un titre écrit en toutes lettres, « Quatre euros quatre-vingt-dix »), et le palier « seul » de sa propre fiche.
+
+Il redevient **offert sur les paliers pack** des douze familles éligibles (`jouet_paliers.py`, patch ciblé, jamais une régénération). Le bloc affiche son prix barré lu du catalogue, donc 9,90 €.
+
+**Il n'y aura pas de remise « jouet offert ».** Le 13/09, cette règle partageait ses produits déclencheurs avec les quatre `CH-REMISE-*`, et Shopify ne consomme une ligne que pour une seule règle : éprouvé sur trois paniers réels, la règle de famille gagnait et le jouet repartait facturé. Le jouet part donc du stock, ajouté à la commande, à la main. **Condition de vérité de la promesse, et elle est opérationnelle, pas technique :** chaque commande contenant un arbre, un griffoir ou un mural doit partir avec un jouet.
+
+### 11.3 Remis sur la copie « Formules 2026-09-17 » (`200172011903`)
+
+| Quoi | Où | Comment |
+|---|---|---|
+| `<div data-ch-bloc="formules">` + appel du snippet, et le bump « Ajouter l'herbe à chat séchée » | `ch-fiche-produit.liquid` (desktop et mobile), `ch-fiche.liquid` (desktop et mobile) | `formules_retour.py`, fragments repris mot pour mot de `backup-gmc-2026-09-14/` |
+| libellé du guide « Guide « Les 7 premiers jours » » → « …, en ligne » | `snippets/ch-formules.liquid` | le guide n'est pas dans le carton ; badge OFFERT gardé, décision de Raji |
+| `data-ch-bloc="bump"` posé sur les deux labels du Massif | `ch-fiche.liquid` | `massif_bump_attr.py` : la fiche écrite en dur ne portait pas la convention |
+| « Aucun code, aucune remise cachée » → « Les remises sont automatiques » et son paragraphe | `ch-histoire.liquid` (×2) | `histoire_remises.py` : les remises sont rallumées, nier la remise serait la faute |
+| accents de dix libellés de paliers (« canape », « la ou le chat griffe deja », « le coin fenetre ») | métachamps `fiche.paliers` des 11 fiches **et** `paliers.py` | `paliers_accents.py`, signes seuls, aucun mot déplacé |
+
+Le CSS `.ch-bump` et le JavaScript du bloc n'avaient jamais été retirés du thème : seul le HTML manquait.
+
+Les quatre remises `CH-REMISE-*` sont repassées **ACTIVE** le 17/09 (`remises_gmc.py --reactiver`), pour que Raji puisse éprouver le panier sur l'aperçu. Panier réel arbre 170 + griffoir vertical : **228,50 €**, remise de 29,50 € portée par `CH-REMISE-ARBRES`, exactement le prix que le bloc annonce.
+
+### 11.4 Les outils, et un trou de couverture trouvé en chemin
+
+- `verif_gmc_theme.py --formules` : le harnais exigeait l'**absence** du bloc, il exige maintenant sa présence quand on le lui demande. Hors de la zone du bloc, tous les contrôles d'origine s'appliquent à l'identique.
+- **Le marqueur « économi » ne matchait rien.** Le badge rend « Economie de 29,50 € », sans accent. Le contrôle censé détecter un bloc formules servi par erreur en mode GMC minimal n'aurait jamais rien vu. Motif rendu insensible à la casse et à l'accent.
+- `interdits.py` : la liste des chaînes interdites devient une source unique, lue par le harnais **et** par le garde-fou de push. Les deux listes avaient vocation à diverger.
+- **`garde_gmc.py` retourné.** Il refusait le bloc formules vers un thème nommé « GMC minimal ». Cette règle est morte. Ce qu'elle protégeait ne l'est pas : les sections locales de `build-theme/sections/` sont restées à leur état d'avant le 14/09 et portent encore cinq phrases fausses (`constaté sur une commande réelle`, `En stock, livraison`, `bois véritable`, `Où Chateliers gagne`, `GUIDE OFFERT`). Le garde refuse désormais ces chaînes vers **n'importe quel** thème. Six tests dans `test_garde_gmc.py`.
+- Deux contrôles de prix, complémentaires. `verif_prix_formules.py` **(statique, Admin API seule)** rejoue les quatre règles telles que Shopify les déclare contre chaque palier : **16 paliers pack, 0 écart**, lançable à tout moment. `verif_panier_formules.py` **(vrais paniers)** est le contrôle qui manquait le 13/09, mais il exige que le storefront ne limite pas l'adresse.
+- **Le seul panier ambigu du catalogue : feuille + souris.** Deux articles y sont remisables à la fois. Une première version du contrôle statique figeait le déclencheur sur la première ligne et annonçait un faux écart de 5 €. La règle réelle, déjà établie sur paniers réels le 13/09, est que Shopify remise **le moins cher** des éligibles en prenant une autre ligne comme déclencheur. Avec elle, les 16 paliers tombent juste.
+- Vérifié aussi, sans toucher au storefront : les **composants de tous les paliers sont ACTIVE, publiés sur le canal boutique et disponibles** (un composant en brouillon casserait l'ajout au panier en silence).
+- `test_verif_gmc_theme.py` portait une attente périmée : la phrase du Massif « vissé dans l'aggloméré », gardée le 14/09, a été interdite partout par l'audit du 15/09 (§ C). Test aligné sur la décision la plus récente.
+
+### 11.5 Reste à faire
+
+- **Raji publie** `Formules 2026-09-17` (`200172011903`) après aperçu. Retour arrière : republier `GMC minimal 2026-09-14` (`200017871231`), les remises peuvent rester actives.
+- **Le jouet dans chaque colis éligible**, sinon la promesse du bloc tombe.
+- **Le mapping DSERS**, jamais terminé depuis le 30/08 : sans lui aucune commande ne part chez le fournisseur.
+- Poids à 0 kg sur 18 des 19 fiches ACTIVE, Klarna à couper, description de boutique encore en « Cotes du fabricant publiées. » (hors API).
+
+---
+
+## 12. La couche avis et confiance — 17/09
+
+Décidée et maquettée avec Raji le 17/09 (maquette `https://claude.ai/artifact/1eJCf5qCoBCW7t2zmtGj91`, spec `docs/superpowers/specs/2026-09-17-avis-et-confiance-design.md`, plan `docs/superpowers/plans/2026-09-17-avis-et-confiance.md`). Montée sur le thème **`Avis 2026-09-17` (`200190951807`)**, copie du thème Formules publié par Raji à 13 h 47. **En attente de publication par Raji.**
+
+### 12.1 La règle, en une phrase
+
+Chaque compteur porte le mot **fournisseur** : « 6 554 avis fournisseur », « 361 avis fournisseur ». Sans lui, la page attribue à Chateliers les clients d'un autre vendeur. Raji a d'abord retiré la mention du héros et le paragraphe d'introduction de la section avis, puis choisi cette forme courte quand la conséquence lui a été montrée. Le mot n'est pas un ornement, il est la condition de l'affichage.
+
+### 12.2 Les chiffres, relevés le 17/09 et non recopiés
+
+| Produit | Note | Notes | Avis écrits |
+|---|---|---|---|
+| Jouet à mâcher | 4,9 | 3 766 | 683 |
+| Herbe à chat | 4,9 | 1 125 | 202 |
+| Arbre 184 | 4,9 | 798 | 269 |
+| Arbre 170 | 4,9 | 361 | 360 |
+| Sol au plafond | 4,9 | 159 | 53 |
+| Nid fermé | 4,9 | 145 | 30 |
+| Compact | 4,8 | 101 | 101 |
+| Le Massif | 4,8 | 76 | 76 |
+| Hamac mural | 4,3 | 23 | 23 |
+| **Agrégat du héros** | **4,9** | **6 554** | |
+
+Ne comptent pas : l'arbre double niche, en brouillon donc pas en vente ; les deux parcours et les quatre griffoirs muraux, **aucune note** chez le fournisseur ; les quatre poteaux de rechange, sans référence fournisseur relevée. Ces dix fiches n'affichent aucune étoile, ce qui est le comportement voulu.
+
+**Le vault avait dérivé** : il portait 876 avis pour le 184 et 82 pour le Massif, relevés le 28/08 ; le 17/09 les vrais chiffres sont 798 et 76. Un relevé est une mesure, il se refait, il ne se recopie pas.
+
+**Le jouet pèse 57 % de l'agrégat** à lui seul. Écrit ici pour que personne ne le redécouvre en croyant à une erreur. Raji a choisi de l'inclure : c'est un produit de la boutique.
+
+### 12.3 Les photos d'acheteurs
+
+206 photos candidates relevées, 71 téléchargées et **regardées une par une** sur neuf planches contact. **Quatre écartées** : trois montrent une femme à côté de l'arbre 184, une montre quelqu'un de dos sur le compact, sexe indéterminable et produit à peine visible. Les 67 autres sont gardées et téléversées, préfixe `ch-avis-`.
+
+**Le cadre image a été relu en chemin.** La première passe écartait toute personne, y compris une main. L'amendement du 29/08 autorise les hommes, visage compris, et n'interdit que les femmes : sept photos de mains ont donc été remises. C'est Raji qui l'a signalé.
+
+### 12.4 Les cinq visuels « Livraison offerte en France » reviennent
+
+Détachés le 14/09 avant la revue Merchant Center (§ 10.4), rattachés le 17/09 aux arbres 184, 170, sol au plafond, compact et nid (`gmc_images_rattacher.py`, retour arrière par `--detacher`). Ils n'avaient jamais été retirés pour mensonge : la livraison **est** offerte en France. Ils l'avaient été parce que Google n'aime pas le texte promotionnel incrusté, et que les 27 offres n'étaient pas encore approuvées.
+
+**Ne reviennent pas, et chacun pour sa raison** : le carton du Massif, « Expédié de France, reçu en 2 à 7 jours », faux sur les deux moitiés ; le visuel du jouet, « Offert dès qu'un arbre est au panier », qui promet plus que la mécanique ne donne puisque le jouet n'est offert que sur les paliers pack ; les trois visuels du kit du Massif, affirmations que personne n'a constatées.
+
+⚠️ **À surveiller deux jours** : le canal Google & YouTube envoie toutes les images d'un produit. Si une de ces cinq fiches est refusée, relancer `gmc_images_rattacher.py --detacher`.
+
+### 12.5 Ce qui a été construit
+
+| Fichier | Rôle |
+|---|---|
+| `avis_source.py` + `test_avis_source.py` | Parseur de la réponse d'avis, 8 tests. Sépare le nombre de **notes** du nombre d'avis **écrits**, le piège qui avait trompé le relevé du vault |
+| `avis_collecte.py` | Relève les 16 références, écrit `avis/releve-<date>.json`. Ne compte que les produits en vente |
+| `avis_photos.py` | Télécharge, réduit, et fabrique une planche contact par produit pour la revue à l'œil |
+| `avis_televerser.py` | Téléverse chez Shopify, attend le statut `READY` sans quoi l'url est vide |
+| `avis_metachamps.py` | Pose `fiche.note`, `fiche.avis_n`, `fiche.avis`. Les avis français passent devant les traductions automatiques |
+| `avis_agregat.py` | Pose l'agrégat en métachamp de **boutique**, le héros ne parlant d'aucun produit |
+| `snippets/ch-etoiles.liquid` | Une ligne d'étoiles, trois variantes. **Ne rend rien sans note** |
+| `snippets/ch-avis.liquid` | La section avis : note, ventilation complète négatifs compris, trois cartes |
+| `verif_avis.py` | Six contrôles sur les pages servies, 67 verts |
+| `gmc_images_rattacher.py` | Les cinq visuels de livraison, et leur retour arrière |
+
+Emplacements touchés : `ch-accueil.liquid` (héros, 2 branches), `ch-carte-produit.liquid` (accueil), `ch-collection-generique.liquid` (collections, 2 branches), `ch-fiche-produit.liquid` et `ch-fiche.liquid` (ligne d'étoiles au dessus du titre et section avis, 2 branches chacune).
+
+### 12.6 Deux pièges trouvés en chemin
+
+- **La carte de l'accueil ne sert pas les collections.** `ch-carte-produit.liquid` n'est montée que par `ch-accueil.liquid` ; les cinq collections portent le suffixe `ch-collection` et montent `ch-collection-generique.liquid`, qui a son propre gabarit de carte. Vérifier le template avant de patcher un snippet partagé.
+- **`pousser_sections.py` refuse de créer un fichier absent du thème** sans `--creer`. C'est voulu et c'est bien : un nom de fichier mal orthographié créerait un doublon muet.
+
+### 12.7 Reste ouvert
+
+- **Le Massif**, toujours : ses avis fournisseur parlent de contreplaqué quand sa fiche dit « DU BOIS, PAS DU CARTON ». Ses avis sont publiés en l'état, décision non prise.
+- **La page « Comment nous collectons les avis »**, promise par un lien de la maquette d'origine, pas écrite : le lien n'est donc pas posé.
+- **La bascule vers les avis clients** à la première commande livrée : elle change la source et le compteur, elle ne se fera pas toute seule.
+- **Les dates par avis**, coupées par Raji, prêtes dans un bloc commenté de `ch-avis.liquid`.
+
+---
+
+## 13. Le positionnement « bois contre carton » est retiré — 17/09
+
+Décision de Raji le 17/09, après que la couche avis a rendu la contradiction visible sur la page même du produit vedette. L'audit de cohérence du 15/09 l'avait relevée (§ C) sans la trancher.
+
+### 13.1 Pourquoi
+
+Le site opposait le bois au carton comme argument de vente, alors que son catalogue n'est pas tout en bois : l'arbre 184 est en panneau de particules, et sa propre fiche le dit. Le site désignait donc comme défaut ce qu'il vend.
+
+**Et une raison plus lourde est apparue en chemin.** Un avis fournisseur du Massif, à cinq étoiles, écrit : « La description indique que c'est en bois, mais ce qu'ils ne vous disent pas, c'est que les poteaux sont des cubes de carton recouverts de tissu ou de corde, avec des inserts en plastique. » Si c'est exact, le kicker dénonçait ce que le produit vedette **est**. ⚠️ **À vérifier auprès du fournisseur ou à la commande test** : ce n'est plus une question de vocabulaire, c'est ce qui est vendu 249 €.
+
+### 13.2 Ce qui a été retiré, et remplacé
+
+| Avant | Après | Où | Nb |
+|---|---|---|---|
+| kicker « DU BOIS, PAS DU CARTON » | « SON POSTE POUR REGARDER DEHORS » | `ch-accueil.liquid`, desktop et mobile | 2 |
+| « Des arbres à chat en bois, assez beaux » | « Des arbres à chat assez beaux » | `ch-accueil.liquid` | 2 |
+| « Le Massif, arbre à chat en bois » | « Le Massif, arbre à chat » | `ch-fiche.liquid`, H1 et titre mobile | 2 |
+| « Ici la vis tient dans le bois, la base est large et posée à plat. » | « Ici la base est large et posée à plat. » | `ch-fiche.liquid` | 2 |
+| « Du bois, pas du carton. Et des chiffres, pas des adjectifs. » | « Des chiffres, pas des adjectifs. » | `ch-guide.liquid` | 2 |
+| alt « Le Massif, arbre à chat en bois et sisal » | « Le Massif, arbre à chat » | `ch-guide7.liquid`, `ch-header.liquid` | 3 |
+| titre produit « Le Massif · arbre à chat en bois » | « Le Massif · arbre à chat » | catalogue | 1 |
+| SEO « Le Massif : arbre à chat en bois, 144 à 180 cm » | « Le Massif : arbre à chat, 144 à 180 cm » | `seo.title` et `global.title_tag` | 2 |
+| « structure bois, poteaux gainés de sisal naturel » | « poteaux gainés de sisal naturel » | description et `seo.description` | 2 |
+| « L'arbre à chat en bois qui se règle à votre pièce » | « L'arbre à chat qui se règle à votre pièce » | description, H2 | 1 |
+
+Script `bois_retrait.py`, rejouable, qui refuse d'écrire sur le thème en ligne.
+
+**Le kicker** vient des cinq propositions faites à Raji, toutes en mots du persona. Il a choisi « SON POSTE POUR REGARDER DEHORS », tiré de la journée type du BRIEF : le chat seul la journée, qui cherche un poste en hauteur pour scruter dehors par la fenêtre. C'est le seul des cinq qui parle du chat plutôt que du meuble, et il ne promet rien à prouver.
+
+### 13.3 Ce qui n'a PAS été retiré, et c'est délibéré
+
+Les mentions de matière qui sont des **faits** et non un positionnement : « structure en panneau de particules, pas en bois massif » sur le 184, qui est un aveu et doit le rester ; « bois clair » des parcours muraux ; « pin massif annoncé par le fabricant ». Retirer un fait vrai serait l'erreur symétrique de garder une revendication fausse.
+
+### 13.4 Trois avis du Massif écartés du rendu
+
+`avis_metachamps.py` porte une liste `ECARTES`, chaque motif avec sa raison écrite. Aucune raison n'est « il est négatif » : les trois sont à cinq étoiles. Deux décrivent la matière autrement que la fiche, un est la traduction d'un avis portant sur des **ciseaux**, donc un autre article. La ventilation continue de compter tous les avis, négatifs compris : écarter du rendu n'est pas effacer du décompte.
+
+### 13.5 La description de boutique, contournée par le thème
+
+**Elle n'est modifiable par aucune mutation de l'Admin API** : vérifié le 17/09 sur la liste complète des mutations, il n'existe que `shopLocale*`, `shopPolicyUpdate` et `shopResourceFeedbackCreate`. Elle portait « Des arbres à chat en bois et sisal naturel » et « Cotes du fabricant publiées », les deux retirées du reste du site.
+
+Elle n'est pourtant qu'un **repli** dans `snippets/meta-tags.liquid`. Un métachamp de boutique `fiche.meta_defaut` passe donc devant elle (`meta_boutique.py`), et le site sert :
+
+> Des arbres à chat, griffoirs, parcours muraux et pièces de rechange, pensés pour rester dans le salon. Chaque cote affichée porte sa source.
+
+**Deux pièges dans cette manœuvre, tous deux vus en mesurant la page servie et non en lisant le code.**
+
+1. **Un simple `default:` ne gagne jamais sur l'accueil.** Shopify recopie la description de boutique dans `page_description`, qui est donc non vide : le repli n'est jamais atteint. La règle correcte ne demande pas « la page a-t-elle une description », elle demande « cette description est-elle celle de la boutique », et ne remplace que dans ce cas.
+2. **La balise `description` et l'`og:description` étaient construites séparément.** La première sortait de `page_description`, la seconde de `og_description` : après le premier correctif, la page servait deux textes différents dans deux balises voisines. Les deux sortent maintenant de la même variable.
+
+Reste vrai : le champ de l'admin garde son ancien texte, sans effet sur les pages, et c'est lui que Shopify montre dans ses propres aperçus. À corriger à la main un jour, sans urgence.
+
+### 13.6 Un trou de couverture du harnais, fermé au passage
+
+La collection `arbres-a-chat` annonçait « structure bois ou panneau, **dite** en clair sur chaque fiche ». La liste des interdits ne connaissait que le pluriel, « dites en clair sur chaque fiche », banni le 15/09 : le singulier passait depuis deux jours. Texte remplacé par « structure bois ou panneau selon le modèle », et les deux formes sont désormais interdites. C'est le même motif qu'au § 10.5, des motifs trop étroits qui laissent filer une variante.
+
+### 13.7 Contrôles
+
+`verif_gmc_theme.py --theme 200190951807 --formules` : **101 verts, 0 échec**, avec treize nouvelles chaînes interdites dans `interdits.py`, dont les cinq du positionnement bois. Le garde-fou de push les refuse désormais vers n'importe quel thème.
+
+**Piège d'outillage à retenir** : `grep -c` qui compte zéro sort en code 1 et coupe une chaîne `&&`. Deux patchs de `interdits.py` ont ainsi été silencieusement sautés, en affichant le succès des commandes suivantes. Ne jamais enchaîner une écriture derrière un `grep -c`.
+
+
+---
+
+## 14. La section avis remonte sur la fiche du Massif — 18/09
+
+Demande de Raji : la section avis doit être **la première après la présentation du produit**, photos et formules comprises.
+
+### 14.1 Elle l'était déjà sur dix-huit fiches, pas sur la dix-neuvième
+
+Le gabarit `product.ch-produit.json` monte **deux sections** : `ch-fiche-produit`, qui porte la galerie, la colonne d'achat et les accordéons, puis `ch-fiche-socle`, qui porte les bandes de contenu. La section avis étant posée à la fin de la première, elle tombait déjà entre les deux. Rien à changer.
+
+Le Massif est le seul produit sur `product.chatelier.json`, une section unique écrite en dur qui contient **aussi** ses bandes. La section avis, posée en fin de fichier, arrivait donc après tout. C'était la page de la capture de Raji.
+
+### 14.2 Une question mal posée, corrigée avant d'exécuter
+
+J'ai proposé à Raji de faire passer la section avis « devant Le reste de la gamme » sur les fiches génériques, en décrivant ce bloc comme une bande de page. Il a accepté. **C'était faux** : `ch-gamme` est la dernière ligne de la pile d'accordéons, à l'intérieur de la colonne d'achat. Y insérer un bloc pleine largeur aurait cassé la colonne. Corrigé avant d'écrire, et dit à Raji.
+
+### 14.3 Ce qui a été fait
+
+Le Massif duplique toute sa page en une branche `.ch-desk` et une branche `.ch-mob`, masquées l'une ou l'autre par une requête média. La section avis est donc insérée **deux fois**, une par branche, juste après les accordéons de caractéristiques et avant la bande « PENSÉ NIVEAU PAR NIVEAU ».
+
+**Deux ancres distinctes, et ce n'est pas un détail** : un `id="avis"` répété dans le DOM ferait pointer le lien « 76 avis fournisseur » de la branche mobile vers le bloc de la branche desktop, qui est masqué. `ch-avis.liquid` et `ch-etoiles.liquid` acceptent donc un paramètre `ancre`, et la branche mobile utilise `avis-mob`. Vérifié sur la page servie : une occurrence de chaque id, un lien vers chacun.
+
+Ordre rendu, identique sur les deux branches : galerie et colonne d'achat, accordéons, **LA PREUVE**, PENSÉ NIVEAU PAR NIVEAU, TOUT EST DANS LE DÉTAIL, questions fréquentes.
+
+### 14.4 Deux pièges d'outillage
+
+- **`pousser_sections.py` a refusé le push**, à juste titre : son instantané `.live/<id>/` datait d'avant les écritures directes de `bois_retrait.py` et `meta_boutique.py`, qui passent par `themeFilesUpsert` sans le mettre à jour. Le garde a donc vu une divergence réelle. Résolu en relisant le thème, en refaisant le patch dessus et en réalignant l'instantané. **Tout script qui écrit un fichier de thème hors de `pousser_sections.py` devrait réaligner l'instantané**, sinon le prochain push légitime est bloqué.
+- **Le contrôle 6 de `verif_avis.py` échouait sur une page juste.** Il retirait l'espace fine insécable du compteur du héros, alors que le rendu sert une espace ordinaire depuis l'ajout du séparateur de milliers. Un contrôle qui échoue à tort est aussi grave qu'un contrôle qui passe à tort : il apprend à ignorer le rouge. Toutes les espaces sont désormais normalisées.
+
+### 14.5 Contrôles
+
+`verif_avis.py` : **67 verts, 0 échec**. `verif_gmc_theme.py --formules` : **101 verts, 0 échec**.
+
+
+---
+
+## 15. Les quatre poteaux entrent dans la couche avis, six fiches restent dehors — 18/09
+
+### 15.1 Les poteaux de rechange
+
+Raji a fourni la référence fournisseur qui manquait à la feuille DSERS : `1005006319086043`, **4,6 sur 62 notes**. Ses avis parlent bien d'un poteau de remplacement, « remplacement parfait pour mon griffoir », « la vis était incluse ». Les quatre couleurs sont des variantes de cette seule annonce.
+
+**Treize fiches sur dix-neuf portent désormais leurs étoiles**, contre neuf la veille.
+
+### 15.2 Trois défauts trouvés en posant ces quatre fiches
+
+- **L'agrégat comptait quatre fois la même annonce.** Les quatre poteaux partagent un listing : ses 62 notes entraient quatre fois dans le total du héros, qui annonçait 6 802 au lieu de 6 616. L'agrégat compte maintenant les **annonces distinctes**, pas les fiches.
+- **Le même avis sortait deux fois sur une fiche.** Sur le poteau vert, « Bonjour, bonjour, bonjour… » occupait deux des trois cartes : la source renvoie parfois un doublon. Dédoublonnage par texte normalisé dans `avis_source.py`, avec un test qui le prouve.
+- **Les quatre fiches montraient les trois mêmes avis.** Quatre pages manifestement recopiées. La sélection tourne maintenant d'une fiche à l'autre quand plusieurs partagent une annonce : mêmes avis disponibles, ordre décalé, chacun toujours mot pour mot.
+
+S'y ajoute un **plancher de longueur** de 45 caractères dans le classement. « C'est bon. » et « bon griffoir » ne valent pas une carte. C'est un plancher de longueur, pas un filtre de sentiment : l'avis à quatre étoiles « facile à installer, mais il vacille » passe devant un « super » de trois mots, et c'est voulu.
+
+### 15.3 Les six fiches sans avis, et pourquoi la recherche a échoué
+
+Griffoir vertical 42, griffoir feuille, griffoir souris, planche lot de 2, parcours 3 et parcours 5. Leur annonce fournisseur existe et porte **zéro avis** : ce sont des mises en ligne récentes.
+
+La consigne de Raji était de chercher la **même** annonce ailleurs, pour y rebasculer l'achat et rendre les avis légitimes. Trois chemins essayés, trois impasses :
+
+1. **Recherche par mots-clés** (`avis_chercher_ref.py`, écrit pour l'occasion) : la recherche AliExpress répond sans captcha et rend soixante produits avec leur note. Mais sur trois produits testés, la feuille, le griffoir vertical et la planche, **aucun candidat n'est le même article**. Les planches contact le montrent sans ambiguïté.
+2. **Recherche par image** : l'endpoint `wholesale?imageAddress=` n'accepte pas une URL externe, il rend zéro produit.
+3. **Lecture de la fiche fournisseur** pour en tirer le titre exact : bloquée par le captcha sur toute page produit AliExpress, connu depuis le 30/08.
+
+**Ce qui n'a pas été fait, et ne le sera pas sans décision** : afficher sur ces fiches les avis d'une annonce voisine. Les avis porteraient sur un autre article que celui vendu, et le mot « fournisseur » ne couvre pas ça.
+
+### 15.4 Trois voies possibles, à trancher par Raji
+
+1. **Les six restent sans étoiles.** Le socle le gère déjà : pas de ligne vide, pas de section avis, juste le prix. Rien à risquer.
+2. **Re-sourcer ces six produits** vers des annonces qui portent des avis. C'est un travail de sourcing, pas de copy : il change le fournisseur, le prix d'achat et le mapping DSERS.
+3. **Ouvrir les fiches fournisseur dans un Chrome visible** pour lire leur titre exact et chercher l'article identique. Incertain, et manuel.
+
+### 15.5 Contrôles
+
+`verif_avis.py` : **79 verts, 0 échec**, 13 fiches avec note, 6 sans, aucune étoile là où il n'y a pas de note.
+
+
+---
+
+## 16. Les photos d'avis reprises en qualité — 18/09
+
+Remarque de Raji : les photos d'acheteurs manquent de qualité. Il avait raison, et la cause était une faute de méthode, pas un réglage trop bas.
+
+### 16.1 Ce qui n'allait pas
+
+Le script prenait le **plus petit format** du CDN fournisseur, `_480x480.jpg`, soit 360 × 480 pixels, puis le **redimensionnait à 520** en qualité 55. Un agrandissement n'ajoute aucun détail : il ne fait que rendre flou, et la compression finissait le travail. Résultat stocké : 390 × 520 pour 23 Ko.
+
+Le CDN sert pourtant le fichier d'origine quand on ne met **aucun suffixe** : 1500 × 2000 pour 120 Ko sur les photos mesurées.
+
+### 16.2 Ce qui a été fait
+
+Téléchargement de l'original, **une seule** réduction à 1000 pixels de large, qualité 82. Résultat stocké : 750 × 1000 pour environ 125 Ko, cinq fois plus de matière.
+
+Côté page, la vignette ne fait que 280 pixels : `ch-avis.liquid` laisse désormais le CDN Shopify servir la taille utile, avec un `srcset` en 280, 560 et 840. La page ne télécharge pas un fichier de 750 pixels pour une vignette de 280.
+
+### 16.3 Un piège évité de justesse
+
+Reprendre les originaux a **renuméroté les fichiers**, puisqu'ils étaient nommés par un compteur d'ordre. Or le relevé avait changé entre-temps, avec le dédoublonnage : une décision de tri écrite « écarter 2.jpg » aurait alors pointé sur une **autre photo**. Une image écartée parce qu'une femme y apparaît serait revenue sous un autre numéro, sans que rien ne le signale.
+
+Les fichiers portent désormais un nom dérivé de l'empreinte de leur URL, stable d'un relevé à l'autre. La revue à l'œil a été **refaite entièrement**, treize planches contact, et les mêmes huit photos ont été écartées : trois femmes à côté de l'arbre 184, une silhouette de dos sur le compact, et quatre fois la même image abstraite sans rapport sur les quatre poteaux qui partagent une annonce.
+
+Deuxième piège dans le piège : la planche contact **tronquait les noms à huit caractères** alors qu'ils en font dix. Les exclusions écrites depuis la planche ne correspondaient à aucun fichier et passaient sans erreur, laissant les huit photos en place. Vu au compte final, corrigé, et l'étiquette affiche maintenant le nom entier.
+
+### 16.4 Ménage
+
+`avis_menage.py` supprime les fichiers `ch-avis-` que plus aucune fiche ne référence, et eux seuls : tout fichier présent dans `urls.json` est conservé.
+
+## 17. Photos d'avis, troisième passe (2026-09-18)
+
+La passe 16 disait avoir supprimé l'agrandissement. Elle ne l'avait pas fait.
+
+### 17.1 `sips -Z` agrandit
+
+`sips -Z 1000` est documenté « aren't greater than », ce qui se lit comme une réduction seule. C'en est une dans un sens seulement : une image **plus petite** que la cible est **agrandie**. Vérifié, un original de 326 × 578 en ressort en 564 × 1000.
+
+Les 91 photos stockées faisaient donc toutes exactement 1000 pixels de haut, alors que les originaux du fournisseur vont de 226 × 500 à 1500 × 2000 selon le téléphone de l'acheteur. Cinq fois plus d'octets, zéro détail de plus.
+
+Second verrou : `avis_photos.py` ne téléchargeait que si le fichier était absent. Corriger le traitement ne changeait donc rien tant qu'on ne forçait pas. Le drapeau `--refaire` existe pour ça.
+
+Le traitement est maintenant : mesurer, réduire **seulement** si le plus grand côté dépasse 1000, et ne pas re-encoder une image qui tient déjà dans le cadre.
+
+### 17.2 Ce que la vraie taille a révélé
+
+Une fois l'agrandissement retiré, 54 des 91 photos retenues faisaient moins de 400 pixels de large, pour une vignette qui en demande 560 sur un écran dense. La fiche 184 plafonnait à 284.
+
+Deux leviers, tous deux appliqués :
+
+- **Le tri.** `avis_metachamps.py` pose sur les trois cartes visibles les premières URL de la fiche. `avis_televerser.py` classe désormais les photos de la plus large à la plus étroite, donc les trois cartes prennent les plus nettes. L'ensemble retenu ne change pas, seul l'ordre change.
+- **Le vivier.** `avis_collecte.py` ne lit que la première page d'avis du fournisseur, soit vingt. `avis_photos_plus.py` explore six pages sur les fiches sous le seuil et ne garde que les candidates à 500 pixels ou plus. 61 nouvelles candidates.
+
+La largeur native entre dans le nom du fichier téléversé. À nom égal, Shopify aurait gardé l'ancien fichier et la page n'aurait rien changé.
+
+### 17.3 Ce que la revue à l'œil avait laissé passer
+
+La première revue n'avait filtré que les personnes, et mal. Étaient servies en ligne :
+
+| Fiche | Ce qui s'affichait |
+|---|---|
+| 184 cm | une notice de montage, un arbre gris, une **acheteuse** sur une autre candidate retenue |
+| du sol au plafond | un chat sur un plaid rose, aucun produit |
+| hamac mural | des rouleaux sous film, qui sont des poteaux, pas un hamac |
+| herbe à chat | des bocaux de marque, quand la fiche vend un sachet kraft |
+| les 4 poteaux | une image abstraite violette |
+
+La légende dit « photo d'un acheteur du même produit ». C'était faux. Le gate HALAL interdit la description fausse autant que l'avis inventé.
+
+Revue refaite en trois passes, planche contact avec le packshot de la fiche en première tuile : personnes, puis autre article, puis teinte franchement différente. 91 retenues tombent à 78.
+
+### 17.4 Le coloris, dit plutôt que masqué
+
+Le fournisseur vend plusieurs teintes du même article sous **une** annonce, et ses acheteurs photographient la leur. Écarter toute teinte différente vidait cinq fiches. Les garder en silence laissait croire qu'on livre du gris sous une fiche beige.
+
+`ch-avis.liquid` porte maintenant une ligne sous les cartes, affichée seulement s'il y a au moins une photo : « Photos prises par des acheteurs du même article chez notre fournisseur. Le coloris photographié n'est pas toujours celui vendu sur cette page. » Les teintes franches, rose, bleu, rouge, restent écartées : elles se lisent comme un autre produit.
+
+### 17.5 Résultat servi
+
+| Fiche | Largeurs des 3 photos |
+|---|---|
+| Le Massif, 184, 170, du sol au plafond, les 4 poteaux | 750, 750, 750 |
+| jouet à mâcher | 750, 512, 384 |
+| compact | 622, 540, 375 |
+| nid fermé | 565, 562, 540 |
+| hamac mural | 500, 225, 225 |
+| herbe à chat séchée | aucune |
+
+229 fichiers `ch-avis-` orphelins supprimés au total. Les 108 URL servies répondent toutes en 200. `verif_avis.py` et `verif_gmc_theme.py --formules` : 0 échec.
+
+### 17.6 Un écart qui n'est pas une question de photo
+
+**L'herbe à chat séchée n'affiche plus aucune photo**, et c'est le symptôme d'autre chose. Les acheteurs photographient tous un **pot en plastique de marque**, quand la fiche vend un **sachet kraft**. Ce n'est pas une teinte, c'est un emballage. Soit le packshot ne montre pas ce que le fournisseur expédie, soit l'annonce mappée n'est pas la bonne. À trancher avant la première commande, voir `Build — reste manuel`.
+
+### 17.7 Un push peut réussir sans rien changer
+
+Le premier push du snippet a été lu conforme par l'Admin API et n'a jamais atteint le storefront pendant huit minutes. Ni cache Cloudflare, ni cache de page, ni mauvais thème : tout a été vérifié. Repousser le **même** fichier a débloqué en 26 secondes.
+
+À retenir : après un push, vérifier la **page servie**, jamais seulement la relecture par l'API.

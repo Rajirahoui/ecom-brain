@@ -2,7 +2,7 @@
 type: checklist
 title: Build : reste manuel (store vzfbgt-k0)
 niche: arbre-a-chat
-updated: 2026-08-31
+updated: 2026-09-17
 tags: [ecom, build, shopify, manuel, arbre-a-chat]
 ---
 
@@ -10,6 +10,15 @@ tags: [ecom, build, shopify, manuel, arbre-a-chat]
 
 > Store `vzfbgt-k0.myshopify.com`, build du 29/08 au soir. Tout le reste est fait par API et vérifié au navigateur.
 > Rien ne passe live ici : c'est la liste des gestes que l'API ne couvre pas, plus les ⛔ du BRIEF.
+
+## 🎁 Le jouet offert : promesse tenue à la main (décidé le 2026-09-17)
+
+> [!danger] Sans ce geste, le bloc formules ment
+> Le bloc formules affiche, sur chaque palier pack des arbres, griffoirs et muraux : **« Jouet à mâcher à l'herbe à chat · 9,90 € barré · OFFERT »**. Aucune remise Shopify ne le donne, et il n'y en aura pas : une règle « jouet offert » partage ses produits déclencheurs avec les quatre `CH-REMISE-*`, et Shopify ne consomme une ligne que pour une seule règle. Éprouvé sur trois paniers réels le 13/09, le jouet repartait facturé.
+
+- [ ] **Ajouter un jouet à chaque commande contenant un arbre, un griffoir ou un mural.** Coût 1,92 €, SKU `CHAT-CADEAU-JOUET`. C'est une commande fournisseur de plus à passer, pas une ligne de panier.
+- [ ] Le dire dans la routine d'expédition, au même endroit que le mapping DSERS, sinon l'oubli est certain dès la deuxième commande.
+- [ ] Si ce geste ne peut pas être tenu, **retirer « jouet » des paliers** (`jouet_paliers.py` écrit la liste, la retirer se fait par le même chemin) plutôt que de laisser la promesse à l'écran.
 
 ## 🔴 Urgent, avant toute autre chose
 
@@ -344,3 +353,14 @@ Le poteau de rechange existe désormais en quatre fibres, celles que le fourniss
 Prix identiques sur les quatre : 14,90 à l'unité, 27,90 le lot de 2, 49,90 le lot de 4. Le coût source est le même, 5,39 €.
 
 **Le jute n'est pas du sisal.** Le fournisseur le range parmi ses couleurs, à tort : c'est une autre fibre, au toron plus gros. Sa fiche le dit dans son titre, son H1, son SEO et ses matières. Ne pas « harmoniser » ces textes en écrivant sisal partout, ce serait une description non vraie.
+
+## Herbe à chat séchée : sachet ou pot ?
+
+Relevé le 2026-09-18 en refaisant la revue des photos d'avis. Les 22 photos d'acheteurs de cette annonce montrent toutes un **pot en plastique** avec une étiquette de marque. La fiche vend un **sachet kraft**, et son packshot montre un sachet kraft.
+
+Aucune photo d'acheteur n'est donc affichable sur cette fiche, et c'est le moindre problème : si le fournisseur expédie un pot, la fiche décrit un article qu'il ne livre pas.
+
+- [ ] **Trancher.** Soit le mapping DSERS pointe la mauvaise annonce, soit le packshot ne montre pas ce qui est expédié. La commande test répond, rien ne se décide avant.
+- [ ] Une fois tranché : corriger le packshot ou le mapping, puis relancer `avis_photos_plus.py herbe-a-chat-sechee` pour reconstituer des photos d'avis.
+
+Référence fournisseur actuelle : `1005007306677428`. Le poids annoncé sur les photos est de 20 g.

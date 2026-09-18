@@ -1,0 +1,70 @@
+{
+  "artboards": [
+    {
+      "file": "Accueil.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1100,
+      "h": 800,
+      "title": "Accueil, héros et ligne d'étoiles"
+    },
+    {
+      "file": "Confiance.dc.html",
+      "x": 0,
+      "y": 920,
+      "w": 900,
+      "h": 420,
+      "title": "Bande de confiance, toutes les pages"
+    },
+    {
+      "file": "Main.dc.html",
+      "x": 1220,
+      "y": 0,
+      "w": 560,
+      "h": 700,
+      "title": "Fiche produit, colonne d'achat"
+    },
+    {
+      "file": "Cartes.dc.html",
+      "x": 1220,
+      "y": 820,
+      "w": 900,
+      "h": 520,
+      "title": "Cartes produit, accueil et collections"
+    },
+    {
+      "file": "Avis.dc.html",
+      "x": 2240,
+      "y": 0,
+      "w": 940,
+      "h": 1080,
+      "title": "Section avis, bas de fiche"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "note-hero",
+      "x": 0,
+      "y": -170,
+      "w": 1100,
+      "text": "Héros : ta ligne d'étoiles, or sur le fond sombre.\nLa meilleure note avec le plus d'avis possible, c'est le catalogue entier : 4,9/5 sur 2 895 avis.\nLe détail du calcul est affiché sous le héros, il ne servira pas sur le site, il est là pour que tu vérifies."
+    },
+    {
+      "id": "note-alt",
+      "x": 1220,
+      "y": -170,
+      "w": 900,
+      "text": "Si tu préfères un seul produit plutôt qu'une moyenne : l'arbre 184 fait 4,9 sur 798 avis,\nle meilleur couple note et volume du catalogue. Mais le héros pousse Le Massif,\nqui ne fait que 4,8 sur 76."
+    },
+    {
+      "id": "note-massif",
+      "x": 2240,
+      "y": -170,
+      "w": 940,
+      "text": "Toujours à trancher : les avis du Massif chez le fournisseur disent\n« dommage qu'il ne soit pas en bois mais en contreplaqué »,\nquand le héros affiche « DU BOIS, PAS DU CARTON » juste en dessous."
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

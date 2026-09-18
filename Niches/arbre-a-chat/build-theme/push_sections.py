@@ -18,7 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from shopify import gql  # noqa: E402  helper existant du build
-from garde_gmc import fichiers_interdits  # noqa: E402  refuse formules et bump vers un theme GMC minimal
+from garde_gmc import fichiers_interdits  # noqa: E402  refuse toute phrase retiree du site
 
 RACINE = Path(__file__).parent
 MUTATION = """
@@ -96,7 +96,7 @@ def main():
     interdits = fichiers_interdits(nom, [(p["filename"], p["body"]["value"]) for p in payload])
     if interdits and "--forcer" not in sys.argv:
         print(f"ARRET : le theme {nom!r} est un theme GMC minimal, ces fichiers y remettraient "
-              f"formules ou bump : {interdits}. Relire garde_gmc.py, ou --forcer en connaissance de cause.")
+              f"une phrase retiree du site : {interdits}. Relire garde_gmc.py, ou --forcer en connaissance de cause.")
         return 1
     echecs, pousses = [], 0
     for i in range(0, len(payload), 10):        # l'API plafonne le lot

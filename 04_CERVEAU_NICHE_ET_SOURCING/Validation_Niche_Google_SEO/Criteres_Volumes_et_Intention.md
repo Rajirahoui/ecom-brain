@@ -2,7 +2,7 @@
 type: methode
 title: Critères volumes & intention — grille de validation Google / SEO
 cerveau: NICHE
-updated: 2026-08-27
+updated: 2026-09-16
 tags: [validation, seo, intention-recherche, serp]
 ---
 
@@ -95,6 +95,53 @@ Barème : **0** (rédhibitoire) · **1** (faible) · **2** (correct) · **3** (f
 
 > [!check] Décision de Raji du 2026-08-24 — la bande 15 000-25 000 n'est pas une faiblesse
 > **« Si c'est sous la barre des 25 000, c'est très très bien. Il faut minimum 15 000. »** La lecture antérieure traitait toute tête entre 15 000 et 25 000 comme automatiquement plafonnée à la note 1 (bande jaune) — une pénalité de palier qui n'existait dans aucun raisonnement écrit, seulement dans la formulation de la table. Elle est corrigée : **une tête ≥ 15 000 note 2 dès que le ratio grappe/tête ≥ 2**, sans palier intermédiaire entre le plancher V1 et la bande 3. Le seul motif de note 1 au-dessus du plancher reste celui déjà écrit au paragraphe précédent : une **grappe insuffisante** (requête isolée), jamais le simple niveau de la tête. Déclenché par le panneau acoustique (tête 22 200) : sous l'ancienne lecture elle portait deux colonnes jaunes (G1 + G3, SD 31) et tombait sous la règle stricte du 22/08 (deux jaunes = mort) ; sous cette correction elle n'en porte plus qu'une. Conséquence pour la règle stricte : une tête dans cette bande ne compte plus comme une des deux jaunes nécessaires à la mort de la niche.
+
+> [!check] Décision de Raji du 2026-09-16 — G8 se lit sur le panier **qu'on construit**, pas sur la médiane du rayon
+> **Ce qui change.** Le plancher de 100 € de G8 se mesure sur le **panier réalisable par la boutique** —
+> l'offre qu'on met en vente — et non sur la médiane Shopping de la requête. Le reste de G8 ne bouge pas :
+> sous 100 € de panier réalisable, la niche s'arrête toujours sans score, et le plafond de ticket de Raji
+> (350-400 €, cf. `Epreuve_Economique_Amont`) borne l'autre côté.
+>
+> **Pourquoi.** La médiane Shopping d'une requête large mélange des objets qui ne sont pas la même offre.
+> Sur `poele inox` elle vaut 49,99 € parce qu'elle agrège la poêle seule à 21 € et la batterie à 249 € ;
+> sur `batterie de cuisine inox` elle vaut 99,99 € en agrégeant des lots de camping à 17 €. Prendre ce
+> nombre comme panier revient à se faire dicter son offre par le bas de gamme du rayon.
+> **La preuve qui a fait la décision :** le leader organique de `poele inox`, **atmakitchenware.fr**, vend son
+> Pack Brigade de 3 poêles **215 €**, soit plus du double de la médiane, avec **91 410 visites par mois,
+> 82 % de trafic français et 50 annonces Google actives**. Le marché paie ce panier ; la médiane ne le dit pas.
+>
+> **Ce que la décision n'autorise pas.** Elle ne supprime pas le relevé de la médiane : il reste obligatoire,
+> parce qu'il sert à deux autres choses — le **test du plancher de détail** (qui fixe le prix, une enseigne
+> ou des boutiques nichées) et le **calcul du coefficient**, qui se fait toujours sur un produit du **même
+> tier de gamme** que celui qu'on vend. Le prix posé 5 % sous la médiane reste la règle par défaut **à
+> l'intérieur du tier visé** ; ce qui est écarté, c'est de comparer un set premium à la médiane d'un rayon
+> qui contient des lots de camping.
+
+> [!check] Décision de Raji du 2026-09-16 — le plancher passe de 15 000 à **8 000**, avec une grappe ≥ 30 000
+> **Ce qui change.** V1 et la bande 0 de G1 se lisent désormais contre **8 000 recherches mensuelles France**
+> sur le mot-clé principal, **et** un cumul des variantes de la grappe **≥ 30 000**. Les deux conditions sont
+> exigées ensemble : une tête à 8 000 sans grappe derrière reste une requête isolée, pas une niche.
+> **Ce qui ne change pas.** Aucun autre seuil ne bouge — intention transactionnelle, difficulté ≤ 35 en butée,
+> V7 à 50 sur le creux, panier ≥ 100 €, marge nette 45-65 %, et le test du spécialiste dans le top 3 de la tête.
+>
+> **Ce qui l'a fait naître, et c'est une mesure, pas une préférence.** Les campagnes 18 et 19 ont criblé
+> **115 têtes pour zéro niche retenue**. En dépouillant les motifs de mort, **36 têtes meurent uniquement sur
+> le plancher de volume**, et **18 d'entre elles ont une difficulté ≤ 25 avec une intention transactionnelle** —
+> c'est-à-dire les niches les plus faciles à prendre de tout le corpus : fauteuil relax électrique 12 100 SD 22 ·
+> commode à langer 12 100 SD 25 · fauteuil massant 9 900 SD 17 · meuble sous évier 9 900 SD 19 ·
+> valise diagnostic auto 8 100 SD 21 · tapis d'acupression 8 100 SD 15 · fauteuil coquille 5 400 SD 12 ·
+> fauteuil releveur 4 400 SD 18 · chaise de douche 4 400 SD 16 · rideau phonique 4 400 SD 20.
+> Le plancher à 15 000 sélectionnait mécaniquement les requêtes que tout le monde vise, donc celles dont la
+> difficulté est haute, et écartait celles qu'un site neuf pouvait réellement prendre. Les deux campagnes le
+> montrent en creux : sur c19, les sept têtes au-dessus de 15 000 meurent toutes en difficulté (caméra de
+> surveillance 55, vidéoprojecteur 74, borne de recharge 39, machine à coudre 38, caméra thermique 36).
+>
+> **Ce que la décision reprend, et à qui.** Elle rejoint la piste Google Ads de La Meute, qui pose 3 500 à
+> 10 000+ avec un cumul de variantes ≥ 30 000 — source `wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads`.
+> L'arbitrage du **2026-08-26**, qui avait gardé 15 000 au motif que leur seuil bas est assorti d'un filet de
+> coachs que le vault n'a pas, est **révisé sur preuve** : le filet manquant ne justifie pas un seuil qui rend
+> zéro niche sur 115. On garde le cumul de grappe ≥ 30 000, qui est précisément le garde-fou de cette piste.
+> **On ne descend pas à 3 500** : 8 000 est le compromis retenu.
 
 > [!check] Décision de Raji du 2026-08-26 — La Meute abaisse son seuil, le vault garde 15 000
 > La formation a été refondue (nouvelle plateforme `app.lameuteecom.com`) et sa **piste Google Ads**, créée à cette occasion, pose un plancher **beaucoup plus bas** : **3 500 à 10 000+ recherches mensuelles sur le mot-clé principal**, un cumul des variantes ≥ 30 000, et un « on ne regarde même pas » sous 1 000 — cf. `wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-ads-01-criteres-produit-fort-potentiel` `@00:12:05`. C'est la **même formation qui avait donné le 15 000** repris ci-dessus : elle se contredit d'une version à l'autre.

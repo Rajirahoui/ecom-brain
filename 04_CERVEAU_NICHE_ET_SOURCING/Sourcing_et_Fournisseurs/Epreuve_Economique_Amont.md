@@ -125,6 +125,24 @@ Comportement quand le nombre manque, sans exception : l'épreuve **calcule quand
 
 ---
 
+> [!check] Décision de Raji du 2026-09-16 — le drop AliExpress reste le modèle, et le ticket est plafonné
+> **Corrige une version antérieure du même jour, écrite puis annulée dans l'heure.** Une première rédaction
+> ouvrait le « sourcing usine direct sur une niche à la fois » ; Raji l'a écartée. Elle est sans effet.
+>
+> **Ce qui vaut.** Le modèle arrêté le 2026-08-17 tient **sans amendement** : drop halal via **AliExpress**,
+> jamais de stock, pas de MOQ engagé. Alibaba ne sert toujours qu'en relais **après** un gagnant prouvé.
+>
+> **Ce qui s'ajoute — le plafond de ticket.** Raji ne vend pas de high ticket : **panier maximum 350 à 400 €**.
+> Le § 5 tenait déjà le panier entre 100 et 300 € TTC ; la borne haute est désormais explicite et fait règle.
+> Conséquence directe sur le corpus : toute niche dont la médiane Shopping dépasse 400 € sort du périmètre,
+> quels que soient ses autres chiffres — lit escamotable (502,78 €), volet roulant solaire (489,26 €) et
+> lit coffre (422,55 €) en sortent, en plus des motifs qui les tuaient déjà.
+>
+> **Ce que la mesure du jour laisse debout.** Les 14 coefficients relevés en c18 et c19 gardent leur valeur
+> de constat : médiane **×2,23**, un seul sur quatorze au-dessus de ×4, quatre au-dessus de ×2,5. Ils disent
+> ce que le drop AliExpress rend réellement, et c'est contre cette réalité que les prochaines campagnes se
+> dimensionnent — pas contre un espoir de prix usine.
+
 > [!danger] Décision du 2026-08-15 — deux filtres qui passent **avant** le calcul, parce qu'ils le rendent inutile
 > **Poids et gabarit : ≤ 15 kg, format Colissimo.** Le port sortant n'est pas un poste comme un autre, c'est celui qui décide. Deux instructions complètes l'ont montré le même jour : 45 € de port sur un bureau assis-debout de 45-55 kg, soit 23 points de marge nette évaporés sur un prix de vente de 196 € HT ; 32 € sur un poulailler hors gabarit, soit 23,5 % du prix HT. Dans les deux cas la niche était morte avant qu'on ouvre une page de fournisseur, et dans les deux cas il a fallu des heures pour le découvrir. Le filtre se pose donc **en tête d'entonnoir** : au-dessus de 15 kg ou hors gabarit Colissimo, la candidate sort sans instruction. La formation le disait déjà sous une autre forme — « coût de livraison bas », « impossible à livrer = abandonne la niche ».
 > **Angle marketing : obligatoire et écrit avant validation.** Le prix de vente se pose 5 % sous la médiane relevée, mais un avantage de prix n'est pas une stratégie : la formation avertit qu'un site sans angle « vendra juste moins cher », et que c'est « une faillite garantie ». Aucune niche ne passe 3c sans qu'une phrase écrite dise **ce qu'on offre que les concurrents n'offrent pas** — qualité, spécialisation, expérience client, positionnement, service. « Moins cher » n'est pas une réponse recevable, c'est l'absence de réponse. Sources et divergences : `wiki/concepts/Angle marketing`.

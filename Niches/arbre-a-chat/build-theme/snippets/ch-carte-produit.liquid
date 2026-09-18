@@ -31,6 +31,7 @@
   </a>
   <div style="padding: {{ ch_pad }}; display: flex; flex-direction: column; gap: 6px; flex-grow: 1;">
     <div style="font-size: {{ ch_ft }}px; font-weight: 700; line-height: 1.25;"><a href="{{ product.url }}" style="color: inherit;">{{ product.title | escape }}</a></div>
+    {%- render 'ch-etoiles', product: product, variante: 'carte' -%}
     <div style="font-size: {{ ch_fd }}px; line-height: 1.45; color: #8A7860; flex-grow: 1;">{{ product.description | strip_html | truncate: ch_coupe }}</div>
     <div style="display: flex; align-items: baseline; gap: 9px; padding-top: 4px;">
       <span style="font-size: {{ ch_fp }}px; font-weight: 700; color: #2B1F14;">{{ product.price | money_without_currency }} €</span>

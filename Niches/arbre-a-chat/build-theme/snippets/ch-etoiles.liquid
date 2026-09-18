@@ -1,0 +1,77 @@
+{%- comment -%}
+  CHATELIERS — la ligne d'étoiles.
+
+  Source unique : `product.metafields.fiche.note` et `.avis_n`, écrits par
+  `build-theme/avis_metachamps.py` depuis un relevé daté chez le fournisseur.
+  Ce snippet ne calcule rien, n'arrondit rien, ne complète rien.
+
+  Un produit SANS note ne rend RIEN. Six produits du catalogue sont dans ce cas,
+  les deux parcours muraux et les quatre griffoirs muraux, ceux que nous
+  composons nous mêmes : une ligne d'étoiles vide vaudrait aveu, une absence ne
+  dit rien de faux.
+
+  Le mot « fournisseur » est collé au compteur, et il n'est pas décoratif : sans
+  lui la page attribue à Chateliers les clients d'un autre vendeur. Décision de
+  Raji du 2026-09-17, c'est la forme la plus courte qui dise l'origine.
+
+  Paramètres :
+    product  — obligatoire, sauf si `total` est fourni
+    variante — 'fiche' (défaut), 'carte' ou 'hero'
+    total    — pour le héros : `{note, n}` agrégés sur le catalogue, qui ne
+               viennent d'aucun produit en particulier
+{%- endcomment -%}
+{%- liquid
+  assign ch_v = variante | default: 'fiche'
+  assign ch_ancre = ancre | default: 'avis'
+  assign ch_note = product.metafields.fiche.note.value
+  assign ch_n = product.metafields.fiche.avis_n.value
+  if total
+    assign ch_note = total.note
+    assign ch_n = total.n
+  endif
+-%}
+{%- if ch_note and ch_n and ch_n > 0 -%}
+{%- liquid
+  if ch_v == 'hero'
+    assign ch_taille = 17
+    assign ch_plein = '#F0B429'
+    assign ch_vide = '#8A7860'
+  else
+    assign ch_taille = 15
+    assign ch_plein = '#B4532A'
+    assign ch_vide = '#C9A98F'
+  endif
+  assign ch_pleines = ch_note | round
+  assign ch_txt = ch_note | replace: '.', ','
+  comment
+    Liquid n'a pas de formatage de milliers : « 6554 » se lit mal a cote d'une
+    note. On compose a la main, et le compteur porte white-space: nowrap pour
+    que l'espace des milliers ne serve jamais de point de coupure.
+  endcomment
+  assign ch_aff = ch_n
+  if ch_n >= 1000
+    assign ch_mil = ch_n | divided_by: 1000
+    assign ch_reste = ch_n | modulo: 1000 | prepend: '00' | slice: -3, 3
+    assign ch_aff = ch_mil | append: ' ' | append: ch_reste
+  endif
+-%}
+<div style="display: flex; align-items: center; gap: 9px; flex-wrap: wrap;{% if ch_v == 'fiche' %} padding-top: 2px;{% endif %}">
+  <div style="display: flex; gap: 2px;">
+    {%- for i in (1..5) -%}
+      {%- if i <= ch_pleines -%}
+    <svg width="{{ ch_taille }}" height="{{ ch_taille }}" viewBox="0 0 24 24" fill="{{ ch_plein }}" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+      {%- else -%}
+    <svg width="{{ ch_taille }}" height="{{ ch_taille }}" viewBox="0 0 24 24" fill="none" stroke="{{ ch_vide }}" stroke-width="1.6" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  {%- if ch_v == 'hero' -%}
+  <span style="font-size: 14px; color: #F5EFE6; font-weight: 600; white-space: nowrap;">{{ ch_txt }}/5 &middot; {{ ch_aff }} avis fournisseur</span>
+  {%- elsif ch_v == 'carte' -%}
+  <span style="font-size: 13.5px; font-weight: 700; color: #2B1F14;">{{ ch_txt }}/5</span><span style="font-size: 12.5px; color: #8A7860; white-space: nowrap;">{{ ch_aff }} avis fournisseur</span>
+  {%- else -%}
+  <span style="font-size: 14px; font-weight: 700;">{{ ch_txt }}/5</span>
+  <a href="#{{ ch_ancre }}" style="font-size: 13.5px; font-weight: 600; text-decoration: underline; white-space: nowrap;">{{ ch_aff }} avis fournisseur</a>
+  {%- endif -%}
+</div>
+{%- endif -%}

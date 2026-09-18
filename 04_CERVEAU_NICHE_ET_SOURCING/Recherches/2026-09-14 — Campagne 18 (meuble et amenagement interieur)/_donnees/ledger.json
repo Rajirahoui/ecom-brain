@@ -1,0 +1,4332 @@
+{
+ "campagne": "18 — meuble et amenagement interieur",
+ "date_ouverture": "2026-09-14",
+ "perimetre": "elargi a l'amenagement (tranche par Raji le 2026-09-14)",
+ "archetype": "probleme -> solution",
+ "cible": "25 lignes REELLEMENT toutes vertes",
+ "outils": {
+  "ubersuggest_mcp": "authentifie tier0, locId 2250, ~100 rapports/jour",
+  "trendtrack_api": "A SEC (1 credit sur 10000), reset 2026-09-15 19h46 -> UI Chrome debug",
+  "chrome_debug": "port 9222, profil ~/.chrome-debug-claude"
+ },
+ "mesures": [
+  {
+   "tete": "lit coffre",
+   "volume": 60500,
+   "intention": "Transactional",
+   "sd": 33,
+   "cpc": 1.05,
+   "creux": 49500,
+   "pic": 74000,
+   "verdict": "VERTE criblage",
+   "tueuse": ""
+  },
+  {
+   "tete": "meuble a chaussures",
+   "volume": 60500,
+   "intention": "Transactional",
+   "sd": 25,
+   "cpc": 0.32,
+   "creux": 40500,
+   "pic": 74000,
+   "verdict": "VERTE criblage",
+   "tueuse": "",
+   "reserve": "panier a verifier, IKEA est sur ce rayon"
+  },
+  {
+   "tete": "table basse relevable",
+   "volume": 40500,
+   "intention": "Transactional",
+   "sd": 35,
+   "cpc": 0.56,
+   "creux": 27100,
+   "pic": 60500,
+   "verdict": "VERTE criblage",
+   "tueuse": "",
+   "reserve": "SD 35 pile a la butee = jaune"
+  },
+  {
+   "tete": "lit gigogne",
+   "volume": 40500,
+   "intention": "Transactional",
+   "sd": 18,
+   "cpc": 0.46,
+   "creux": 40500,
+   "pic": 49500,
+   "verdict": "VERTE",
+   "tueuse": "",
+   "serp_verdict_g4": "VERTE",
+   "serp_specialistes": [
+    "meubleslufe.fr",
+    "nateoconcept.com",
+    "houseandgarden-discount.com",
+    "alfredetcompagnie.com",
+    "sobreal.fr",
+    "lamaisonconvertible.fr"
+   ],
+   "serp_lecture": "IKEA ecrase la tete avec 12 851 clics et Conforama tient la 3, mais un specialiste a DA 25 (meubleslufe.fr) est intercale en position 2 et un second (nateoconcept.com, DA 33) en position 4, avec sept petits sites niches dans le top 20 dont lelitgigogne.fr a DA 14, donc la page reste prenable par une boutique mono-categorie malgre les enseignes (SERP Ubersuggest datee du 2026-08-07, deux blocs Shopping en 5 et 12)."
+  },
+  {
+   "tete": "lit escamotable",
+   "volume": 33100,
+   "intention": "Transactional",
+   "sd": 33,
+   "cpc": 0.59,
+   "creux": 27100,
+   "pic": 40500,
+   "verdict": "VERTE criblage",
+   "tueuse": ""
+  },
+  {
+   "tete": "table extensible",
+   "volume": 33100,
+   "intention": "Transactional",
+   "sd": 22,
+   "cpc": 0.86,
+   "creux": 18100,
+   "pic": 49500,
+   "verdict": "VERTE",
+   "tueuse": "",
+   "serp_verdict_g4": "VERTE",
+   "serp_specialistes": [
+    "menzzo.fr",
+    "so-inside.com",
+    "meubles.fr",
+    "hellin.fr",
+    "mobilifiver.com (Shopify, URL /collections/, DA 34)"
+   ],
+   "serp_lecture": "Ce sont les pure-players qui tiennent la page, pas les enseignes : menzzo.fr (DA 41, 8 159 clics) prend la P1 devant IKEA (DA 93), mobilifiver.com (DA 34, boutique Shopify) la P2, et so-inside.com (DA 25) passe devant Habitat, Conforama et BUT, donc l'autorité de marque ne verrouille rien ici et la place est prenable (SERP en cache du 07/08/2026, aucun bloc Shopping listé, features aux positions 7, 17 et 18)."
+  },
+  {
+   "tete": "bureau d angle",
+   "volume": 27100,
+   "intention": "Navigational",
+   "sd": 20,
+   "cpc": 0.88,
+   "creux": 14800,
+   "pic": 33100,
+   "verdict": "VERTE",
+   "tueuse": "",
+   "serp_verdict_g4": "VERTE",
+   "serp_specialistes": [
+    "bd-mobilier.com",
+    "gosto.com",
+    "francebureau.com",
+    "matelpro.com"
+   ],
+   "serp_lecture": "Le n°1 est bd-mobilier.com, une boutique nichee de mobilier de bureau a DA 20 qui rafle 8 235 clics devant BUT (DA 75) et IKEA (DA 93), et gosto.com (DA 32) tient la 3e place : deux specialistes sur trois en tete, donc la place est prenable sans autorite de marque, avec la reserve que la SERP servie par Ubersuggest est en cache date du 2026-08-07 et qu'un bloc Shopping occupe la position 5."
+  },
+  {
+   "tete": "fauteuil de bureau",
+   "volume": 27100,
+   "intention": "Transactional",
+   "sd": 30,
+   "cpc": 1.64,
+   "creux": 14800,
+   "pic": 40500,
+   "verdict": "VERTE",
+   "tueuse": "",
+   "serp_verdict_g4": "VERTE",
+   "serp_specialistes": [
+    "chaisepro.fr",
+    "francebureau.com",
+    "burostock.fr",
+    "monsieurbureau.com",
+    "navailles.fr",
+    "desktronic.fr"
+   ],
+   "serp_lecture": "IKEA et BUT encadrent la page, mais chaisepro.fr (DA 41, mono-categorie siege de bureau) tient la position 2 organique avec 2008 clics devant BUT et Conforama, et quatre autres specialistes occupent le bas du top 20 : la place est prenable, la SERP n'est pas verrouillee par les seules enseignes."
+  },
+  {
+   "tete": "banquette lit",
+   "volume": 22200,
+   "intention": "Transactional",
+   "sd": 28,
+   "cpc": 0.36,
+   "creux": 18100,
+   "pic": 27100,
+   "verdict": "VERTE",
+   "tueuse": "",
+   "serp_verdict_g4": "VERTE",
+   "serp_specialistes": [
+    "lamaisonconvertible.fr",
+    "meubleslufe.fr",
+    "nateoconcept.com",
+    "alfredetcompagnie.com"
+   ],
+   "serp_lecture": "Deux petites boutiques mono-categorie tiennent la page avant IKEA (lamaisonconvertible.fr 1er avec 7 425 clics estimes, meubleslufe.fr 2e, IKEA seulement 3e), les enseignes et marketplaces sont reléguees de la 4e place a la 26e, donc la place est prenable en organique meme si six blocs Shopping repoussent le premier lien bleu tres bas."
+  },
+  {
+   "tete": "dressing",
+   "volume": 165000,
+   "intention": "Informational",
+   "sd": 34,
+   "cpc": 0.39,
+   "creux": 135000,
+   "pic": 201000,
+   "verdict": "MORT",
+   "tueuse": "intention (Informational, quel que soit le volume)"
+  },
+  {
+   "tete": "meuble tv",
+   "volume": 165000,
+   "intention": "Transactional",
+   "sd": 30,
+   "cpc": 0.65,
+   "creux": 135000,
+   "pic": 246000,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "dessinetonmeuble.fr",
+    "livarea.fr"
+   ],
+   "serp_lecture": "Le top 3 organique est tenu par Tikamoon (marque bois massif, DA 51, 49 153 clics), IKEA (DA 93) et Made in Meubles (DA 34), tous généralistes du meuble avec catalogue maison complet, et le premier vrai spécialiste mono-catégorie, dessinetonmeuble.fr (DA 22, 18 clics), n'arrive qu'en 17e position derrière deux blocs Shopping, donc la place n'est pas prenable (SERP servie en cache, relevé du 2026-07-21)."
+  },
+  {
+   "tete": "meuble salle de bain",
+   "volume": 165000,
+   "intention": "Transactional",
+   "sd": 44,
+   "cpc": 0.64,
+   "creux": 135000,
+   "pic": 201000,
+   "verdict": "MORT",
+   "tueuse": "difficulte"
+  },
+  {
+   "tete": "porte coulissante",
+   "volume": 60500,
+   "intention": "Transactional",
+   "sd": 25,
+   "cpc": 0.27,
+   "creux": 49500,
+   "pic": 74000,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "wood-ind.com",
+    "centimetre.com",
+    "bricozor.com"
+   ],
+   "serp_lecture": "Les enseignes bricolage tiennent la page (Leroy Merlin 17 871 clics, Brico Depot 7 561, puis Mobistoxx, Lapeyre, Bricoman) avec quatre blocs Popular Products intercales, le premier specialiste Shopify (wood-ind.com, DA 11, 94 clics) n'apparait qu'en 16e position, donc la place est imprenable sur la tete."
+  },
+  {
+   "tete": "table a langer",
+   "volume": 49500,
+   "intention": "Transactional",
+   "sd": 20,
+   "cpc": 0.34,
+   "creux": 40500,
+   "pic": 60500,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "petiteamelie.fr",
+    "made4baby.fr",
+    "chambre-enfant-bebe.fr",
+    "bambinou.com",
+    "wesco.fr"
+   ],
+   "serp_lecture": "IKEA rafle la page avec 14 246 clics estimes soit 7 fois le reste du top 3 reuni, Cdiscount et Vertbaudet tiennent les deux autres marches, et les premieres petites boutiques nichees (made4baby DA 25, chambre-enfant-bebe DA 30, bambinou DA 50) n'apparaissent qu'a partir de la position 21 avec 14 clics chacune, sous un empilement de 3 blocs produits populaires et 1 comparateur qui pousse l'organique encore plus bas : la place n'est pas prenable, c'est une tete d'enseigne meuble et puericulture."
+  },
+  {
+   "tete": "canape convertible",
+   "volume": 40500,
+   "intention": "Transactional",
+   "sd": 40,
+   "cpc": 0.84,
+   "creux": 27100,
+   "pic": 60500,
+   "verdict": "MORT",
+   "tueuse": "difficulte (40 > butee 35)"
+  },
+  {
+   "tete": "ilot central cuisine",
+   "volume": 40500,
+   "intention": "Navigational",
+   "sd": 29,
+   "cpc": 0.58,
+   "creux": 33100,
+   "pic": 49500,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [],
+   "serp_lecture": "Les enseignes de meuble/bricolage et les cuisinistes-fabricants tiennent la page de bout en bout (IKEA, Conforama, Castorama, Leroy Merlin, Brico Depot, Schmidt, Cuisinella, Perene, Aviva, SoCoo'c), le seul pure player en tete est ID Market, un generaliste maison multi-categories et non une boutique nichee, et 5 blocs Shopping plus 2 blocs Images ecrasent encore le peu de place organique restante."
+  },
+  {
+   "tete": "surmatelas",
+   "volume": 33100,
+   "intention": "Transactional",
+   "sd": 38,
+   "cpc": 1.16,
+   "creux": 22200,
+   "pic": 40500,
+   "verdict": "MORT",
+   "tueuse": "difficulte"
+  },
+  {
+   "tete": "penderie",
+   "volume": 33100,
+   "intention": "Transactional",
+   "sd": 31,
+   "cpc": 0.4,
+   "creux": 27100,
+   "pic": 40500,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "pickawood.com",
+    "tylko.com"
+   ],
+   "serp_lecture": "Le top 3 organique est un mur d'enseignes (IKEA DA 93 avec 7 775 clics, Conforama DA 80, BUT DA 75), Leroy Merlin et La Redoute suivent, et les deux seuls spécialistes (Pickawood pos. 9, Tylko pos. 15) sont relégués derrière avec 80 et 4 clics : la place n'est pas prenable, verdict MORT. SERP en cache Ubersuggest datée du 2026-08-07, avec 2 blocs images et un PAA qui mangent encore de la place."
+  },
+  {
+   "tete": "colonne salle de bain",
+   "volume": 33100,
+   "intention": "Transactional",
+   "sd": 18,
+   "cpc": 0.33,
+   "creux": 27100,
+   "pic": 40500,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "masalledebain.com",
+    "matelpro.com"
+   ],
+   "serp_lecture": "Les enseignes du bricolage et de l'ameublement tiennent la page (Tecnomat, Leroy Merlin, Conforama, Brico Depot, BUT, Lapeyre, IKEA, Castorama, Cedeo) avec la marque DTC Tikamoon en tete a 8 235 clics, le seul pure player salle de bain (masalledebain.com) tombe en position 9 a 169 clics, et le haut de page est en plus mange par 3 blocs Shopping et un comparateur, donc la place n'est pas prenable."
+  },
+  {
+   "tete": "claustra",
+   "volume": 33100,
+   "intention": "Informational",
+   "sd": 20,
+   "cpc": 0.3,
+   "creux": 27100,
+   "pic": 40500,
+   "verdict": "MORT",
+   "tueuse": "intention"
+  },
+  {
+   "tete": "chaise haute",
+   "volume": 27100,
+   "intention": "Transactional",
+   "sd": 20,
+   "cpc": 0.7,
+   "creux": 22200,
+   "pic": 33100,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "universpoussette.com"
+   ],
+   "serp_lecture": "Le top 3 est tenu par l'enseigne Orchestra puis deux fabricants qui vendent en direct, Maxi-Cosi et Chicco, avec Kinderkraft, Allobébé, Conforama et IKEA derrière : le premier spécialiste nichable, universpoussette.com (DA 23, 9 clics), n'arrive qu'en position 20, donc la page appartient aux marques et aux enseignes et la place n'est pas prenable (SERP Ubersuggest en cache, updated_at 2026-08-07)."
+  },
+  {
+   "tete": "cloison amovible",
+   "volume": 22200,
+   "intention": "Transactional",
+   "sd": 22,
+   "cpc": 0.26,
+   "creux": 14800,
+   "pic": 22200,
+   "verdict": "MORT",
+   "tueuse": "SERP verrouillee (aucun specialiste dans le top 3)",
+   "serp_verdict_g4": "MORT",
+   "serp_specialistes": [
+    "ad-lyon.fr",
+    "espace-cloisons-alu.fr",
+    "tertia.fr",
+    "concept-bureau.fr",
+    "eco-verriere.fr",
+    "direct-decor.fr"
+   ],
+   "serp_lecture": "Le top 3 organique est verrouille par trois enseignes de bricolage (Leroy Merlin DA 82 avec 7 425 clics, Tecnomat/Bricoman DA 53, Castorama DA 81) suivies d'IKEA, Amazon et ManoMano, les premiers specialistes n'apparaissant qu'en position 7-8 avec DA 24 et 14 et dix fois moins de clics : la place n'est pas prenable, c'est un rayon de GSB, pas une niche (SERP en cache Ubersuggest du 2026-08-07)."
+  },
+  {
+   "tete": "canape d angle convertible",
+   "volume": 18100,
+   "intention": "null",
+   "sd": 41,
+   "cpc": 0.55,
+   "creux": 9900,
+   "pic": 49500,
+   "verdict": "MORT",
+   "tueuse": "difficulte"
+  },
+  {
+   "tete": "monte escalier",
+   "volume": 18100,
+   "intention": "Transactional",
+   "sd": 41,
+   "cpc": 21.23,
+   "creux": 9900,
+   "pic": 60500,
+   "verdict": "MORT",
+   "tueuse": "difficulte"
+  },
+  {
+   "tete": "armoire penderie",
+   "volume": 14800,
+   "intention": "Transactional",
+   "sd": 31,
+   "cpc": 0.45,
+   "creux": 9900,
+   "pic": 18100,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "fauteuil relax electrique",
+   "volume": 12100,
+   "intention": "Transactional",
+   "sd": 22,
+   "cpc": 0.66,
+   "creux": 9900,
+   "pic": 14800,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "bureau gamer",
+   "volume": 12100,
+   "intention": "Informational",
+   "sd": 38,
+   "cpc": 0.55,
+   "creux": 6600,
+   "pic": 22200,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "commode a langer",
+   "volume": 12100,
+   "intention": "Transactional",
+   "sd": 25,
+   "cpc": 0.42,
+   "creux": 8100,
+   "pic": 14800,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "fauteuil massant",
+   "volume": 9900,
+   "intention": "Transactional",
+   "sd": 17,
+   "cpc": 0.96,
+   "creux": 6600,
+   "pic": 14800,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "coffre de rangement",
+   "volume": 9900,
+   "intention": "Transactional",
+   "sd": 24,
+   "cpc": 0.32,
+   "creux": 8100,
+   "pic": 12100,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "meuble sous evier",
+   "volume": 9900,
+   "intention": "Transactional",
+   "sd": 19,
+   "cpc": 0.21,
+   "creux": 6600,
+   "pic": 9900,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "matelas bebe",
+   "volume": 9900,
+   "intention": "Transactional",
+   "sd": 29,
+   "cpc": 0.74,
+   "creux": 8100,
+   "pic": 12100,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "chaise gamer",
+   "volume": 8100,
+   "intention": "Transactional",
+   "sd": 56,
+   "cpc": 0.99,
+   "creux": 4400,
+   "pic": 14800,
+   "verdict": "MORT",
+   "tueuse": "volume (8100) + difficulte (56)"
+  },
+  {
+   "tete": "matelas memoire de forme",
+   "volume": 8100,
+   "intention": "Transactional",
+   "sd": 29,
+   "cpc": 2.36,
+   "creux": 5400,
+   "pic": 9900,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "meuble d entree",
+   "volume": 8100,
+   "intention": "non renseigne",
+   "sd": 46,
+   "cpc": 0.38,
+   "creux": 5400,
+   "pic": 12100,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "fauteuil coquille",
+   "volume": 5400,
+   "intention": "Transactional",
+   "sd": 12,
+   "cpc": 0.23,
+   "creux": 5400,
+   "pic": 6600,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "fauteuil releveur",
+   "volume": 4400,
+   "intention": "Transactional",
+   "sd": 18,
+   "cpc": 1.21,
+   "creux": 2900,
+   "pic": 5400,
+   "verdict": "MORT",
+   "tueuse": "volume (4400 < 15000)"
+  },
+  {
+   "tete": "placard sur mesure",
+   "volume": 4400,
+   "intention": "Transactional",
+   "sd": 26,
+   "cpc": 3.14,
+   "creux": 2900,
+   "pic": 5400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "chaise de douche",
+   "volume": 4400,
+   "intention": "Transactional",
+   "sd": 16,
+   "cpc": 0.29,
+   "creux": 4400,
+   "pic": 5400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "rideau phonique",
+   "volume": 4400,
+   "intention": "Transactional",
+   "sd": 20,
+   "cpc": 1.65,
+   "creux": 2400,
+   "pic": 5400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "dressing modulable",
+   "volume": 3600,
+   "intention": "Informational",
+   "sd": 18,
+   "cpc": 0.61,
+   "creux": 2400,
+   "pic": 3600,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "rangement sous escalier",
+   "volume": 3600,
+   "intention": "Transactional",
+   "sd": 22,
+   "cpc": 0.55,
+   "creux": 1900,
+   "pic": 4400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "bureau mural rabattable",
+   "volume": 3600,
+   "intention": "Transactional",
+   "sd": 18,
+   "cpc": 0.35,
+   "creux": 2900,
+   "pic": 5400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "table de bar",
+   "volume": 3600,
+   "intention": "Transactional",
+   "sd": 20,
+   "cpc": 0.56,
+   "creux": 2900,
+   "pic": 4400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "siege de bain",
+   "volume": 3600,
+   "intention": "Transactional",
+   "sd": 17,
+   "cpc": 0.2,
+   "creux": 2900,
+   "pic": 3600,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "caisson de bureau",
+   "volume": 2900,
+   "intention": "Transactional",
+   "sd": 28,
+   "cpc": 0.68,
+   "creux": 1900,
+   "pic": 4400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "desserte de cuisine",
+   "volume": 2900,
+   "intention": "Informational",
+   "sd": 29,
+   "cpc": 0.37,
+   "creux": 1900,
+   "pic": 3600,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "escalier gain de place",
+   "volume": 2900,
+   "intention": "Transactional",
+   "sd": 14,
+   "cpc": 0.79,
+   "creux": 1600,
+   "pic": 3600,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "verriere atelier",
+   "volume": 2900,
+   "intention": "Navigational",
+   "sd": 34,
+   "cpc": 2.32,
+   "creux": 1900,
+   "pic": 3600,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "lit mezzanine adulte",
+   "volume": 2400,
+   "intention": "Transactional",
+   "sd": 21,
+   "cpc": 0.35,
+   "creux": 1900,
+   "pic": 2900,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "lit medicalise",
+   "volume": 1900,
+   "intention": "non renseigne",
+   "sd": 49,
+   "cpc": 0.8,
+   "creux": 1300,
+   "pic": 2400,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "barre d appui",
+   "volume": 1900,
+   "intention": "non renseigne",
+   "sd": 44,
+   "cpc": 0.355,
+   "creux": 1600,
+   "pic": 2900,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "verriere interieure",
+   "volume": 1300,
+   "intention": "Transactional",
+   "sd": 32,
+   "cpc": 1.5,
+   "creux": 880,
+   "pic": 1600,
+   "verdict": "MORT",
+   "tueuse": "volume (1300 < 15000)"
+  },
+  {
+   "tete": "sommier relevable",
+   "volume": 260,
+   "intention": "Informational",
+   "sd": 14,
+   "cpc": 0.91,
+   "creux": 210,
+   "pic": 390,
+   "verdict": "MORT",
+   "tueuse": "volume"
+  },
+  {
+   "tete": "bureau enfant",
+   "volume": -1,
+   "intention": "inconnue",
+   "sd": 17,
+   "cpc": 0,
+   "creux": null,
+   "pic": null,
+   "verdict": "A RELEVER",
+   "tueuse": ""
+  },
+  {
+   "tete": "lit enfant",
+   "volume": -1,
+   "intention": "Transactional",
+   "sd": 31,
+   "cpc": 0,
+   "creux": -1,
+   "pic": -1,
+   "verdict": "A RELEVER",
+   "tueuse": ""
+  },
+  {
+   "tete": "armoire enfant",
+   "volume": -1,
+   "intention": "inconnu",
+   "sd": 17,
+   "cpc": 0,
+   "creux": -1,
+   "pic": -1,
+   "verdict": "A RELEVER",
+   "tueuse": ""
+  }
+ ],
+ "anti_doublon_exclues": [
+  "bureau assis-debout",
+  "chaise de bureau ergonomique",
+  "lit cabane",
+  "lit superpose et mezzanine",
+  "lit Montessori",
+  "lit bebe evolutif",
+  "etagere murale",
+  "luminaire design",
+  "panneau acoustique",
+  "tete de lit",
+  "housses de canape",
+  "rangement d atelier",
+  "cave a vin",
+  "arbre a chat (store actif)"
+ ],
+ "tetes_minees_chez_specialistes": [
+  {
+   "tete": "table basse",
+   "volume": 201000,
+   "sd": 28,
+   "intention": "Transactional",
+   "position": 14,
+   "cpc": 0.59,
+   "url": "http://so-inside.com/74-tables-basses",
+   "trouve_chez": "so-inside.com"
+  },
+  {
+   "tete": "chaise de bureau",
+   "volume": 74000,
+   "sd": 29,
+   "cpc": 1.29,
+   "intention": "Transactional",
+   "position": 9,
+   "url": "http://francebureau.com/siege-28",
+   "trouve_chez": "francebureau.com"
+  },
+  {
+   "tete": "table a manger",
+   "volume": 74000,
+   "sd": 31,
+   "intention": "Transactional",
+   "position": 2,
+   "cpc": 0.64,
+   "url": "http://menzzo.fr/tables-tables-basses/table-de-salle-a-manger.html",
+   "trouve_chez": "menzzo.fr"
+  },
+  {
+   "tete": "moustiquaire",
+   "volume": 60500,
+   "sd": 35,
+   "intention": "Transactional",
+   "position": 2,
+   "cpc": 0.82,
+   "url": "http://stores-discount.com/c/moustiquaire/",
+   "trouve_chez": "stores-discount.com"
+  },
+  {
+   "tete": "lit coffre 160 x 200",
+   "volume": 60500,
+   "sd": 32,
+   "intention": "Transactional",
+   "position": 10,
+   "cpc": 1.22,
+   "url": "http://lamaisonconvertible.fr/collections/lit-coffre-160x200",
+   "trouve_chez": "lamaisonconvertible.fr"
+  },
+  {
+   "tete": "table ronde extensible",
+   "volume": 60500,
+   "sd": 22,
+   "intention": "Transactional",
+   "position": 3,
+   "cpc": 0.81,
+   "url": "http://menzzo.fr/tables/table-ronde.html",
+   "trouve_chez": "menzzo.fr"
+  },
+  {
+   "tete": "rideaux occultant",
+   "volume": 49500,
+   "sd": 33,
+   "intention": "Transactional",
+   "position": 7,
+   "cpc": 0.815,
+   "url": "http://stores-discount.com/p/rideau-occultant/",
+   "trouve_chez": "stores-discount.com"
+  },
+  {
+   "tete": "canapés et lits",
+   "volume": 49500,
+   "sd": 33,
+   "intention": "Transactional",
+   "position": 12,
+   "cpc": 0.71,
+   "url": "http://halleausommeil.fr/9-canape",
+   "trouve_chez": "halleausommeil.fr"
+  },
+  {
+   "tete": "volet roulant solaire",
+   "volume": 40500,
+   "sd": 33,
+   "intention": "Transactional",
+   "position": 1,
+   "cpc": 2.3,
+   "url": "http://stores-discount.com/p/volet-roulant-renovation-motorise-solaire/",
+   "trouve_chez": "stores-discount.com"
+  },
+  {
+   "tete": "lit gigogne",
+   "volume": 40500,
+   "sd": 18,
+   "intention": "Transactional",
+   "position": 4,
+   "cpc": 0.46,
+   "url": "http://nateoconcept.com/fr/53-lit-gigogne",
+   "trouve_chez": "nateoconcept.com"
+  },
+  {
+   "tete": "lit bebe",
+   "volume": 40500,
+   "sd": 31,
+   "intention": "Transactional",
+   "position": 7,
+   "cpc": 0.35,
+   "url": "http://nateoconcept.com/fr/19-lit-bebe",
+   "trouve_chez": "nateoconcept.com"
+  },
+  {
+   "tete": "table basse relevable",
+   "volume": 40500,
+   "sd": 35,
+   "intention": "Transactional",
+   "position": 6,
+   "cpc": 0.56,
+   "url": "http://lamaisonconvertible.fr/collections/table-console-table-relevable",
+   "trouve_chez": "lamaisonconvertible.fr"
+  },
+  {
+   "tete": "sommier 140x190",
+   "volume": 40500,
+   "sd": 33,
+   "intention": "Transactional",
+   "position": 2,
+   "cpc": 0.8,
+   "url": "http://litrimarche.fr/s/17/sommiers-140-x-190-cm",
+   "trouve_chez": "litrimarche.fr"
+  },
+  {
+   "tete": "table basse ronde",
+   "volume": 40500,
+   "sd": 18,
+   "intention": "Transactional",
+   "position": 3,
+   "cpc": 0.47,
+   "url": "http://menzzo.fr/tables-basses/table-basse-ronde-ovale.html",
+   "trouve_chez": "menzzo.fr"
+  },
+  {
+   "tete": "chaise bureau",
+   "volume": 33100,
+   "sd": 27,
+   "intention": "Transactional",
+   "position": 2,
+   "cpc": 1.46,
+   "url": "http://chaisepro.fr/fauteuils-de-bureau.html",
+   "trouve_chez": "chaisepro.fr"
+  },
+  {
+   "tete": "moustiquaire porte fenetre",
+   "volume": 33100,
+   "sd": 22,
+   "intention": "Transactional",
+   "position": 3,
+   "cpc": 0.59,
+   "url": "http://avosdim.com/moustiquaire/porte.html",
+   "trouve_chez": "avosdim.com"
+  },
+  {
+   "tete": "table extensible",
+   "volume": 33100,
+   "sd": 22,
+   "intention": "Transactional",
+   "position": 35,
+   "cpc": 0.86,
+   "url": "http://pickawood.com/fr/tables/tables-extensibles",
+   "trouve_chez": "pickawood.com"
+  },
+  {
+   "tete": "lit escamotable",
+   "volume": 33100,
+   "sd": 33,
+   "intention": "Transactional",
+   "position": 1,
+   "cpc": 0.59,
+   "url": "http://lamaisonconvertible.fr/pages/armoire-lit",
+   "trouve_chez": "lamaisonconvertible.fr"
+  },
+  {
+   "tete": "fauteuil de bureau",
+   "volume": 27100,
+   "sd": 30,
+   "cpc": 1.64,
+   "intention": "Transactional",
+   "position": 13,
+   "url": "http://francebureau.com/siege-28",
+   "trouve_chez": "francebureau.com"
+  },
+  {
+   "tete": "lampadaires de bureau",
+   "volume": 27100,
+   "sd": 14,
+   "cpc": 0.5,
+   "intention": "Transactional",
+   "position": 50,
+   "url": "http://monsieurbureau.com/collections/luminaire",
+   "trouve_chez": "monsieurbureau.com"
+  },
+  {
+   "tete": "rideaux voilage",
+   "volume": 27100,
+   "sd": 18,
+   "intention": "Transactional",
+   "position": 5,
+   "cpc": 0.53,
+   "url": "http://stores-discount.com/c/voilage/",
+   "trouve_chez": "stores-discount.com"
+  },
+  {
+   "tete": "table salle a manger",
+   "volume": 27100,
+   "sd": 30,
+   "intention": "Transactional",
+   "position": 2,
+   "cpc": 0.66,
+   "url": "http://menzzo.fr/tables-tables-basses/table-de-salle-a-manger.html",
+   "trouve_chez": "menzzo.fr"
+  },
+  {
+   "tete": "chaise ergonomique",
+   "volume": 22200,
+   "sd": 29,
+   "intention": "Transactional",
+   "position": 13,
+   "cpc": 1.85,
+   "url": "http://chaisepro.fr/chaises-ergonomiques.html",
+   "trouve_chez": "chaisepro.fr"
+  },
+  {
+   "tete": "volet roulant electrique",
+   "volume": 22200,
+   "sd": 33,
+   "intention": "Transactional",
+   "position": 1,
+   "cpc": 2.92,
+   "url": "http://stores-discount.com/p/volet-roulant-renovation-motorise-filaire/",
+   "trouve_chez": "stores-discount.com"
+  },
+  {
+   "tete": "moustiquaire velux",
+   "volume": 22200,
+   "sd": 24,
+   "intention": "Transactional",
+   "position": 1,
+   "cpc": 0.77,
+   "url": "http://avosdim.com/moustiquaire-fenetre-de-toit.html",
+   "trouve_chez": "avosdim.com"
+  },
+  {
+   "tete": "moustiquaire baie vitree",
+   "volume": 22200,
+   "sd": 16,
+   "intention": "Transactional",
+   "position": 9,
+   "cpc": 0.6,
+   "url": "http://avosdim.com/moustiquaire-coulissante-porte-fenetre.html",
+   "trouve_chez": "avosdim.com"
+  },
+  {
+   "tete": "meuble vinyle",
+   "volume": 22200,
+   "sd": 17,
+   "intention": "Transactional",
+   "position": 43,
+   "cpc": 0.5,
+   "url": "http://pickawood.com/fr/p/meuble-de-rangement-vinyles/11482",
+   "trouve_chez": "pickawood.com"
+  },
+  {
+   "tete": "etagere bois",
+   "volume": 22200,
+   "sd": 13,
+   "intention": "Transactional",
+   "position": 38,
+   "cpc": 0.38,
+   "url": "http://pickawood.com/fr/etageres",
+   "trouve_chez": "pickawood.com"
+  },
+  {
+   "tete": "banquette lit",
+   "volume": 22200,
+   "sd": 28,
+   "intention": "Transactional",
+   "position": 10,
+   "cpc": 0.36,
+   "url": "http://nateoconcept.com/fr/129-lit-banquette",
+   "trouve_chez": "nateoconcept.com"
+  },
+  {
+   "tete": "lit king size",
+   "volume": 22200,
+   "sd": 14,
+   "intention": "Transactional",
+   "position": 10,
+   "cpc": 0.71,
+   "url": "http://nateoconcept.com/fr/blog/quelle-est-la-taille-dun-lit-king-size-dimensions-confort-et-conseils-n302",
+   "trouve_chez": "nateoconcept.com"
+  },
+  {
+   "tete": "lit banquette",
+   "volume": 22200,
+   "sd": 21,
+   "intention": "Transactional",
+   "position": 5,
+   "cpc": 0.36,
+   "url": "http://alfredetcompagnie.com/lit-banquette/2712-lit-extensible-en-largeur-80-160x200-ayden.html",
+   "trouve_chez": "alfredetcompagnie.com"
+  },
+  {
+   "tete": "lit double",
+   "volume": 22200,
+   "sd": 20,
+   "intention": "Transactional",
+   "position": 70,
+   "cpc": 0.49,
+   "url": "http://interbeds.fr/lits-doubles",
+   "trouve_chez": "interbeds.fr"
+  },
+  {
+   "tete": "canape bubble",
+   "volume": 22200,
+   "sd": 20,
+   "intention": "Transactional",
+   "position": 5,
+   "cpc": 0.61,
+   "url": "http://bestmobilier.com/canape-nuage-c257",
+   "trouve_chez": "bestmobilier.com"
+  },
+  {
+   "tete": "cheminee ethanol",
+   "volume": 22200,
+   "sd": 13,
+   "intention": "Transactional",
+   "position": 34,
+   "cpc": 1.13,
+   "url": "http://azurahomedesign.com/fr/274-cheminee-bio-ethanol",
+   "trouve_chez": "azurahomedesign.com"
+  },
+  {
+   "tete": "insert cheminee",
+   "volume": 22200,
+   "sd": 18,
+   "intention": "Transactional",
+   "position": 60,
+   "cpc": 1.17,
+   "url": "http://azurahomedesign.com/fr/260-insert-cheminee",
+   "trouve_chez": "azurahomedesign.com"
+  },
+  {
+   "tete": "stores exterieurs",
+   "volume": 18100,
+   "sd": 35,
+   "intention": "Transactional",
+   "position": 8,
+   "cpc": 0.57,
+   "url": "http://stores-discount.com/c/store-exterieur/",
+   "trouve_chez": "stores-discount.com"
+  },
+  {
+   "tete": "placard",
+   "volume": 18100,
+   "sd": 18,
+   "intention": "Transactional",
+   "position": 6,
+   "cpc": 0.38,
+   "url": "http://pickawood.com/fr/armoires/placard",
+   "trouve_chez": "pickawood.com"
+  },
+  {
+   "tete": "table console extensible",
+   "volume": 18100,
+   "sd": 18,
+   "intention": "Transactional",
+   "position": 2,
+   "cpc": 0.55,
+   "url": "http://lamaisonconvertible.fr/pages/comment-choisir-sa-console-extensible",
+   "trouve_chez": "lamaisonconvertible.fr"
+  },
+  {
+   "tete": "matelas 180x200",
+   "volume": 18100,
+   "sd": 15,
+   "intention": "Transactional",
+   "position": 12,
+   "cpc": 2.9,
+   "url": "http://litrimarche.fr/s/6/matelas-180-x-200-cm",
+   "trouve_chez": "litrimarche.fr"
+  },
+  {
+   "tete": "canape velours cotele",
+   "volume": 18100,
+   "sd": 17,
+   "intention": "Transactional",
+   "position": 9,
+   "cpc": 0.7,
+   "url": "http://bestmobilier.com/canape-en-velours-c20",
+   "trouve_chez": "bestmobilier.com"
+  }
+ ],
+ "serp_manuelles": [
+  {
+   "tete": "lit escamotable",
+   "occupants": [
+    {
+     "position": 1,
+     "domaine": "lamaisonconvertible.fr",
+     "type": "specialiste",
+     "clics": 7807,
+     "da": 33
+    },
+    {
+     "position": 2,
+     "domaine": "bivouack.fr",
+     "type": "specialiste",
+     "clics": 1683,
+     "da": 19
+    },
+    {
+     "position": 5,
+     "domaine": "conforama.fr",
+     "type": "enseigne",
+     "clics": 1904,
+     "da": 80
+    },
+    {
+     "position": 6,
+     "domaine": "meubles-celio.fr",
+     "type": "marque",
+     "clics": 700,
+     "da": 30
+    },
+    {
+     "position": 9,
+     "domaine": "boconfort.fr",
+     "type": "specialiste",
+     "clics": 427,
+     "da": 7
+    },
+    {
+     "position": 10,
+     "domaine": "laplacedanslamaison.com",
+     "type": "media",
+     "clics": 205,
+     "da": 17
+    },
+    {
+     "position": 11,
+     "domaine": "lamaisonconvertible.fr",
+     "type": "specialiste",
+     "clics": 139,
+     "da": 33
+    },
+    {
+     "position": 12,
+     "domaine": "espace-loggia.com",
+     "type": "marque",
+     "clics": 121,
+     "da": 46
+    },
+    {
+     "position": 14,
+     "domaine": "kamazza.fr",
+     "type": "specialiste",
+     "clics": 110,
+     "da": 21
+    },
+    {
+     "position": 16,
+     "domaine": "kamazza.fr",
+     "type": "specialiste",
+     "clics": 62,
+     "da": 21
+    },
+    {
+     "position": 17,
+     "domaine": "convertibledefrance.fr",
+     "type": "specialiste",
+     "clics": 9,
+     "da": 16
+    },
+    {
+     "position": 18,
+     "domaine": "fr.pinterest.com",
+     "type": "media",
+     "clics": 6,
+     "da": 94
+    },
+    {
+     "position": 19,
+     "domaine": "francoisdesile.fr",
+     "type": "marque",
+     "clics": 7,
+     "da": 16
+    },
+    {
+     "position": 20,
+     "domaine": "meubles.fr",
+     "type": "enseigne",
+     "clics": 7,
+     "da": 32
+    },
+    {
+     "position": 21,
+     "domaine": "emma.fr",
+     "type": "marque",
+     "clics": 7,
+     "da": 47
+    },
+    {
+     "position": 22,
+     "domaine": "facebook.com",
+     "type": "media",
+     "clics": 7,
+     "da": 96
+    },
+    {
+     "position": 23,
+     "domaine": "rangeocean.fr",
+     "type": "specialiste",
+     "clics": 7,
+     "da": 4
+    },
+    {
+     "position": 24,
+     "domaine": "youtube.com",
+     "type": "media",
+     "clics": 8,
+     "da": 100
+    },
+    {
+     "position": 25,
+     "domaine": "livarea.fr",
+     "type": "specialiste",
+     "clics": 18,
+     "da": 8
+    },
+    {
+     "position": 27,
+     "domaine": "gautier.fr",
+     "type": "marque",
+     "clics": 15,
+     "da": 53
+    }
+   ],
+   "specialiste_dans_top3": true,
+   "verdict_g4": "VERTE",
+   "specialistes_nommes": [
+    "lamaisonconvertible.fr",
+    "bivouack.fr",
+    "boconfort.fr",
+    "kamazza.fr",
+    "convertibledefrance.fr",
+    "rangeocean.fr",
+    "livarea.fr"
+   ],
+   "lecture": "Deux specialistes tiennent la tete de page, pas une enseigne. Le top 3 organique est lamaisonconvertible.fr (DA 33, 7 807 clics estimes, structure /pages/ et /collections/ typique Shopify), bivouack.fr (DA 19, 1 683 clics) et seulement ensuite conforama.fr (DA 80, 1 904 clics). La position 1 est donc detenue par une boutique nichee mono-categorie qui pese 4x les clics de Conforama sur la meme requete, avec 47 points de DA en moins. C'est l'inverse exact du precedent \"sacoche homme\" ou Le Tanneur, Lacoste et Zalando verrouillaient les trois premieres places.\n\nZero marketplace dans les 27 resultats. Ni Amazon, ni Cdiscount, ni Leboncoin, ni Rakuten, ni Temu. Une seule enseigne physique classee dans le haut de page (Conforama en 3e organique), plus meubles.fr loin derriere en 20. Ikea n'apparait que dans le titre d'une video YouTube de tiers, pas avec son propre domaine.\n\nLe reste de la page est rempli par des specialistes a tres faible autorite: boconfort.fr entre en 9 avec DA 7, kamazza.fr occupe deux positions avec DA 21, rangeocean.fr passe avec DA 4, livarea.fr avec DA 8. Un DA a un chiffre qui se classe sur une tete, c'est le signal que la SERP recompense la pertinence de categorie et non l'autorite de marque.\n\nLes marques presentes sont des fabricants de meuble gain de place qui vendent en direct (meubles-celio.fr, espace-loggia.com, gautier.fr, francoisdesile.fr) et Emma sur son edito matelas. Elles occupent le milieu et le bas de page, pas la tete. Media minoritaire: un guide d'achat (laplacedanslamaison.com), Pinterest, Facebook et YouTube en fin de liste.\n\nReserves a garder en tete. Ce releve Ubersuggest est date du 2026-08-07, donc en cache depuis un peu plus d'un mois. La page porte aussi des blocs compare_sites (position 3), popular_products (4), short_videos (7), people_also_ask (8) et images (13) qui mangent le dessus de l'ecran et ecrasent le CTR reel du rang 1. Une verification directe de la SERP live avant d'engager est recommandee, et le volume de la tete n'a pas ete releve ici."
+  },
+  {
+   "tete": "lit coffre",
+   "occupants": [
+    {
+     "position": 1,
+     "domaine": "ikea.com",
+     "type": "enseigne",
+     "da": 93,
+     "clics": 17871
+    },
+    {
+     "position": 2,
+     "domaine": "decoinparis.com",
+     "type": "specialiste",
+     "da": 23,
+     "clics": 7561
+    },
+    {
+     "position": 3,
+     "domaine": "casanovaparis.fr",
+     "type": "specialiste",
+     "da": 25,
+     "clics": 4835
+    },
+    {
+     "position": 4,
+     "domaine": "bobochicparis.com",
+     "type": "marque",
+     "da": 47,
+     "clics": 965
+    },
+    {
+     "position": 8,
+     "domaine": "meubles-celio.fr",
+     "type": "marque",
+     "da": 30,
+     "clics": 716
+    },
+    {
+     "position": 9,
+     "domaine": "conforama.fr",
+     "type": "enseigne",
+     "da": 80,
+     "clics": 500
+    },
+    {
+     "position": 10,
+     "domaine": "lematelas.fr",
+     "type": "specialiste",
+     "da": 37,
+     "clics": 436
+    },
+    {
+     "position": 11,
+     "domaine": "laredoute.fr",
+     "type": "enseigne",
+     "da": 80,
+     "clics": 154
+    },
+    {
+     "position": 12,
+     "domaine": "lamaisonconvertible.fr",
+     "type": "specialiste",
+     "da": 33,
+     "clics": 146
+    },
+    {
+     "position": 13,
+     "domaine": "litierfrancais.com",
+     "type": "specialiste",
+     "da": 12,
+     "clics": 94
+    },
+    {
+     "position": 15,
+     "domaine": "idealo.fr",
+     "type": "marketplace",
+     "da": 67,
+     "clics": 28
+    },
+    {
+     "position": 16,
+     "domaine": "lelit.fr",
+     "type": "specialiste",
+     "da": 28,
+     "clics": 14
+    },
+    {
+     "position": 17,
+     "domaine": "youtube.com",
+     "type": "media",
+     "da": 100,
+     "clics": 14
+    },
+    {
+     "position": 18,
+     "domaine": "casafab.com",
+     "type": "specialiste",
+     "da": 14,
+     "clics": 13
+    },
+    {
+     "position": 19,
+     "domaine": "nateoconcept.com",
+     "type": "marque",
+     "da": 33,
+     "clics": 13
+    },
+    {
+     "position": 20,
+     "domaine": "homifab.com",
+     "type": "marque",
+     "da": 30,
+     "clics": 14
+    },
+    {
+     "position": 21,
+     "domaine": "sweeek.fr",
+     "type": "marque",
+     "da": 46,
+     "clics": 13
+    },
+    {
+     "position": 23,
+     "domaine": "meubles.fr",
+     "type": "media",
+     "da": 32,
+     "clics": 11
+    },
+    {
+     "position": 24,
+     "domaine": "facebook.com",
+     "type": "media",
+     "da": 96,
+     "clics": 12
+    },
+    {
+     "position": 27,
+     "domaine": "habitat.fr",
+     "type": "enseigne",
+     "da": 59,
+     "clics": 10
+    }
+   ],
+   "specialiste_dans_top3": true,
+   "verdict_g4": "VERTE",
+   "specialistes_nommes": [
+    "decoinparis.com",
+    "casanovaparis.fr",
+    "lematelas.fr",
+    "lamaisonconvertible.fr",
+    "litierfrancais.com",
+    "lelit.fr",
+    "casafab.com"
+   ],
+   "lecture": "QUI TIENT LA PAGE : IKEA tient la position 1 et rien d'autre au sommet. Derrière lui, les positions 2 et 3 sont tenues par deux petites boutiques Shopify mono-catégorie, decoinparis.com (DA 23) et casanovaparis.fr (DA 25), sur des URL /collections/lit-coffre. Ce sont des spécialistes, pas des enseignes, pas des marques connues, pas des marketplaces.\n\nLE TEST G4 : un spécialiste est présent dans le TOP 3 ORGANIQUE, et il y en a deux. Verdict VERTE.\n\nCE QUI REND LE SIGNAL FORT, pas juste conforme :\n1. Le rapport de force en clics. IKEA prend 17 871 clics estimés, mais decoinparis en prend 7 561 et casanovaparis 4 835. Les deux spécialistes cumulent 12 396 clics, soit environ 69 % de ce que fait IKEA, avec un DA de 23 et 25 contre 93. Le lien entre autorité de domaine et rang est cassé sur cette tête, ce qui est exactement l'inverse du précédent \"sacoche homme\".\n2. La profondeur. Sur 20 occupants organiques relevés, 7 sont des spécialistes et 6 des marques fabricantes de taille moyenne. Les grosses enseignes sont repoussées loin : Conforama en 9, La Redoute en 11, Habitat en 27. Une seule marketplace, idealo en 15, et Amazon comme Cdiscount sont absents du relevé. Ce n'est pas une page tenue par la distribution.\n3. Le plafond de verre est bas. Au-dessus de decoinparis il n'y a qu'IKEA, c'est-à-dire une seule position structurellement imprenable. Les positions 2 et 3 se disputent entre boutiques de même poids.\n\nCE QUI COÛTE QUAND MÊME :\nQuatre blocs SERP occupent les positions 5, 6, 7 et 14 (Shopping/produits populaires, comparateur de sites, People Also Ask, recherches associées). Le bloc Shopping en position 5 signale une tête achetée en payant ; le top 4 organique reste au-dessus, donc le coût porte sur les positions 5 et suivantes, pas sur la cible.\nMeubles-celio, nateoconcept, homifab et litierfrancais se positionnent comme fabricants français, avec un argument de fabrication qu'un dropship ne peut pas copier. L'angle de différenciation devra se jouer ailleurs que sur l'origine.\n\nRÉSERVE SUR LA DONNÉE :\nLa SERP servie par Ubersuggest est datée du 2026-07-30 et n'est pas fraîche (newData: false). Les rangs et clics ci-dessus sont ceux de ce relevé. Les positions 22, 25 et 26 ne figurent pas dans la réponse de l'outil, elles ne sont ni inventées ni interprétées."
+  },
+  {
+   "lecture": "Cache Ubersuggest daté du 2026-08-07, France, français. Le top 3 organique est tenu par sweeek.fr (pure player ameublement/jardin, DA 46, 22 046 clics estimés, à lui seul plus de clics que tout le reste de la page cumulé), cdiscount.com (marketplace, DA 91) et sobuy.fr (marque fabricant de mobilier qui vend en direct sur Shopify, DA 12, URL /collections/entree donc page catégorie large, pas mono-produit). Aucune petite boutique nichée mono-catégorie dans ces trois places. Derrière, la page est un mur d'enseignes et de médias : Pinterest (x2), Conforama, IKEA, Marie Claire (x2), idealo, Fly, Sklum, ID Market, vente-unique, meubles.fr, leboncoin, Facebook/Conforama, BUT. Le seul DA faible du top 3 (sobuy, 12) n'est pas un signal d'ouverture : c'est une marque produit déjà installée sur les marketplaces, pas un concurrent de même nature qu'un store neuf. Sept blocs Google non organiques occupent la page (comparateur de sites en 4, produits populaires en 5 et 11, recherches associées en 6 et 15, vidéos courtes en 9, images en 13) : deux blocs Shopping dans le premier écran, l'intention est achat pur et le trafic part vers le payant et les gros catalogues avant même le premier lien bleu. Même schéma que le précédent payé sur \"sacoche homme\" : difficulté basse côté optimisation, autorité de marque imprenable côté propriétaires. Une faille éventuelle ne se trouverait pas sur cette tête mais sur des longues traînes de type meuble à chaussures + contrainte d'espace ou de style, et cela ne se teste pas sur ce rapport.",
+   "occupants": [
+    {
+     "position": 1,
+     "domaine": "sweeek.fr",
+     "type": "enseigne",
+     "clics": 22046,
+     "da": 46
+    },
+    {
+     "position": 2,
+     "domaine": "cdiscount.com",
+     "type": "marketplace",
+     "clics": 7639,
+     "da": 91
+    },
+    {
+     "position": 3,
+     "domaine": "sobuy.fr",
+     "type": "marque",
+     "clics": 4913,
+     "da": 12
+    },
+    {
+     "position": 7,
+     "domaine": "fr.pinterest.com",
+     "type": "media",
+     "clics": 1100,
+     "da": 94
+    },
+    {
+     "position": 8,
+     "domaine": "conforama.fr",
+     "type": "enseigne",
+     "clics": 721,
+     "da": 80
+    },
+    {
+     "position": 10,
+     "domaine": "ikea.com",
+     "type": "enseigne",
+     "clics": 444,
+     "da": 93
+    },
+    {
+     "position": 12,
+     "domaine": "marieclaire.fr",
+     "type": "media",
+     "clics": 391,
+     "da": 76
+    },
+    {
+     "position": 14,
+     "domaine": "fr.pinterest.com",
+     "type": "media",
+     "clics": 132,
+     "da": 94
+    },
+    {
+     "position": 16,
+     "domaine": "marieclaire.fr",
+     "type": "media",
+     "clics": 114,
+     "da": 76
+    },
+    {
+     "position": 17,
+     "domaine": "idealo.fr",
+     "type": "marketplace",
+     "clics": 40,
+     "da": 67
+    },
+    {
+     "position": 18,
+     "domaine": "fly.fr",
+     "type": "enseigne",
+     "clics": 26,
+     "da": 54
+    },
+    {
+     "position": 19,
+     "domaine": "sklum.com",
+     "type": "enseigne",
+     "clics": 17,
+     "da": 57
+    },
+    {
+     "position": 20,
+     "domaine": "idmarket.com",
+     "type": "marque",
+     "clics": 18,
+     "da": 48
+    },
+    {
+     "position": 21,
+     "domaine": "vente-unique.com",
+     "type": "enseigne",
+     "clics": 16,
+     "da": 70
+    },
+    {
+     "position": 22,
+     "domaine": "meubles.fr",
+     "type": "enseigne",
+     "clics": 16,
+     "da": 32
+    },
+    {
+     "position": 24,
+     "domaine": "leboncoin.fr",
+     "type": "marketplace",
+     "clics": 17,
+     "da": 86
+    },
+    {
+     "position": 25,
+     "domaine": "facebook.com",
+     "type": "media",
+     "clics": 16,
+     "da": 96
+    },
+    {
+     "position": 32,
+     "domaine": "meubles.fr",
+     "type": "enseigne",
+     "clics": 14,
+     "da": 32
+    },
+    {
+     "position": 33,
+     "domaine": "facebook.com",
+     "type": "media",
+     "clics": 14,
+     "da": 96
+    },
+    {
+     "position": 34,
+     "domaine": "but.fr",
+     "type": "enseigne",
+     "clics": 12,
+     "da": 75
+    }
+   ],
+   "specialiste_dans_top3": false,
+   "specialistes_nommes": [],
+   "tete": "meuble a chaussures",
+   "verdict_g4": "MORT"
+  },
+  {
+   "lecture": "SERP datee du 16/08/2026 (cache Ubersuggest, newData false), France, francais.\n\nQUI TIENT LA PAGE. Avant le premier lien bleu, Google sert un bloc Produits populaires (pos 1) puis un bloc Sites de produits (pos 2), et quatre autres blocs Produits populaires plus bas (pos 7, 17, 18, 20). Six blocs Shopping au total : le haut de page est commercial, pas editorial.\n\nLes trois premiers ORGANIQUES :\n1er organique, idmarket.com (pos 3, DA 48, 12 926 clics estimes) : ID Market, pure player francais qui vend sous sa propre marque, PrestaShop, catalogue maison/jardin large. Il ecrase la page, il prend plus de clics que tous les autres organiques reunis.\n2e organique, fr.homary.com (pos 4, DA 52, 1 759 clics) : Homary, marque DTC mobilier et deco qui vend en direct.\n3e organique, lamaisonconvertible.fr (pos 6, DA 33, 1 980 clics) : SPECIALISTE. Verifie en direct : en-tete \"powered-by: Shopify\" et cdn.shopify.com, DA 33 seulement, 41 collections toutes centrees sur le meuble gain de place (canape convertible, lit escamotable, table console et relevable). Sa meta description dit \"marque specialiste Francaise du canape convertible et des armoires lits escamotables depuis 1980\". Une boutique Shopify monotheme, sans autorite de domaine, tient le 3e rang organique et fait plus de clics que Conforama sur cette tete.\n\nDerriere : Conforama (4e organique, DA 80, 776 clics) puis meubles.fr (comparateur), menzzo.fr et miliboo.com (marques mobilier en direct), notreloft.com et marieclaire.fr (media), Camif, BUT, Leroy Merlin et Maisons du Monde (enseignes), Amazon et Cdiscount relegues en positions 31 et 35. Les grosses enseignes sont presentes mais elles ne tiennent pas le haut : elles rangent des pages de filtre generiques loin derriere.\n\nVERDICT G4 : VERTE. Le test tranche sur le 3e organique. Le contre-exemple \"sacoche homme\" ne se reproduit pas ici : sur cette tete, les DA 75 a 93 sont sous les DA 33 a 52, et la page qui gagne n'est pas celle qui appartient a la plus grosse marque.\n\nDeux reserves a porter a l'etape suivante, elles ne changent pas le verdict mais changent le plan. Un, le specialiste en place n'est pas un Shopify de six mois : c'est une maison de 1980 avec un catalogue gain de place profond, donc la porte est ouverte mais pas vide. Deux, six blocs Shopping avant le premier organique veut dire que la tete se joue aussi en Merchant Center, pas seulement en SEO : un flux GMC propre est une condition de recolte, pas un bonus.\n\nAucun domaine ni chiffre invente : tout vient de l'appel serp_analysis, sauf les empreintes de plateforme (Shopify, PrestaShop) et les 41 collections, releves par requete HTTP directe sur les sites.",
+   "occupants": [
+    {
+     "position": 3,
+     "domaine": "idmarket.com",
+     "type": "marque",
+     "clics": 12926,
+     "da": 48
+    },
+    {
+     "position": 4,
+     "domaine": "fr.homary.com",
+     "type": "marque",
+     "clics": 1759,
+     "da": 52
+    },
+    {
+     "position": 6,
+     "domaine": "lamaisonconvertible.fr",
+     "type": "specialiste",
+     "clics": 1980,
+     "da": 33
+    },
+    {
+     "position": 9,
+     "domaine": "conforama.fr",
+     "type": "enseigne",
+     "clics": 776,
+     "da": 80
+    },
+    {
+     "position": 11,
+     "domaine": "meubles.fr",
+     "type": "media",
+     "clics": 395,
+     "da": 32
+    },
+    {
+     "position": 12,
+     "domaine": "menzzo.fr",
+     "type": "marque",
+     "clics": 177,
+     "da": 41
+    },
+    {
+     "position": 13,
+     "domaine": "notreloft.com",
+     "type": "media",
+     "clics": 113,
+     "da": 46
+    },
+    {
+     "position": 14,
+     "domaine": "facebook.com",
+     "type": "media",
+     "clics": 97,
+     "da": 96
+    },
+    {
+     "position": 16,
+     "domaine": "camif.fr",
+     "type": "enseigne",
+     "clics": 86,
+     "da": 56
+    },
+    {
+     "position": 19,
+     "domaine": "tousmesmeubles.com",
+     "type": "specialiste",
+     "clics": 30,
+     "da": 23
+    },
+    {
+     "position": 21,
+     "domaine": "lionshome.fr",
+     "type": "media",
+     "clics": 25,
+     "da": 31
+    },
+    {
+     "position": 22,
+     "domaine": "miliboo.com",
+     "type": "marque",
+     "clics": 21,
+     "da": 58
+    },
+    {
+     "position": 23,
+     "domaine": "marieclaire.fr",
+     "type": "media",
+     "clics": 21,
+     "da": 76
+    },
+    {
+     "position": 25,
+     "domaine": "but.fr",
+     "type": "enseigne",
+     "clics": 21,
+     "da": 75
+    },
+    {
+     "position": 26,
+     "domaine": "instagram.com",
+     "type": "media",
+     "clics": 20,
+     "da": 94
+    },
+    {
+     "position": 27,
+     "domaine": "leroymerlin.fr",
+     "type": "enseigne",
+     "clics": 14,
+     "da": 82
+    },
+    {
+     "position": 29,
+     "domaine": "aosom.fr",
+     "type": "marque",
+     "clics": 13,
+     "da": 33
+    },
+    {
+     "position": 31,
+     "domaine": "amazon.fr",
+     "type": "marketplace",
+     "clics": 13,
+     "da": 93
+    },
+    {
+     "position": 33,
+     "domaine": "maisonsdumonde.com",
+     "type": "enseigne",
+     "clics": 14,
+     "da": 78
+    },
+    {
+     "position": 35,
+     "domaine": "cdiscount.com",
+     "type": "marketplace",
+     "clics": 11,
+     "da": 91
+    }
+   ],
+   "specialiste_dans_top3": true,
+   "specialistes_nommes": [
+    "lamaisonconvertible.fr",
+    "tousmesmeubles.com"
+   ],
+   "tete": "table basse relevable",
+   "verdict_g4": "VERTE"
+  }
+ ],
+ "plancher_detail": [
+  {
+   "tete": "homcom table a manger extensible",
+   "n_offres": 45,
+   "mediane": 129.9,
+   "cinq_plus_bas": [
+    {
+     "prix": 71.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 72.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 80.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 80.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 85.42,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "Aosom.fr",
+    "Kreabel",
+    "Prix habituel : 156 €",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 123.41,
+   "achat_max_pour_x4": 30.85
+  },
+  {
+   "tete": "lit coffre",
+   "n_offres": 90,
+   "mediane": 422.55,
+   "cinq_plus_bas": [
+    {
+     "prix": 134.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 139.99,
+     "marchand": "BUT Marketplace",
+     "type": "enseigne"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 153.02,
+     "marchand": "AliExpress - AliExpress_6003897797",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "1 090",
+    "1 200",
+    "Bobochic",
+    "CasaFab",
+    "DecoInParis FR",
+    "Homifab",
+    "Kreabel",
+    "Litier Français",
+    "Menzzo FR",
+    "Mobili Fiver",
+    "Sampur",
+    "Sklum"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 401.42,
+   "achat_max_pour_x4": 100.36
+  },
+  {
+   "tete": "lit gigogne",
+   "n_offres": 83,
+   "mediane": 269.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 80.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 80.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 99.0,
+     "marchand": "DecoInParis FR",
+     "type": "specialiste"
+    },
+    {
+     "prix": 124.95,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "Conforama",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "Cazoov",
+    "Chambrekids",
+    "Coreme",
+    "DecoInParis FR",
+    "Maison Aveni",
+    "Meubles LUFE",
+    "Miliboo.com",
+    "Prix habituel : 313 €",
+    "Sampur",
+    "Sklum",
+    "Sobreal",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "enseigne",
+   "prix_pose_5pc_sous_mediane": 255.55,
+   "achat_max_pour_x4": 63.89
+  },
+  {
+   "tete": "banquette lit",
+   "n_offres": 98,
+   "mediane": 326.8,
+   "cinq_plus_bas": [
+    {
+     "prix": 99.0,
+     "marchand": "DecoInParis FR",
+     "type": "specialiste"
+    },
+    {
+     "prix": 112.54,
+     "marchand": "La Redoute",
+     "type": "enseigne"
+    },
+    {
+     "prix": 119.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 119.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 121.99,
+     "marchand": "Meubles LUFE",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "1 000 €",
+    "1 090",
+    "Coreme",
+    "DecoInParis FR",
+    "La Maison Convertible",
+    "Meubles LUFE",
+    "Miliboo.com",
+    "Prix habituel : 285 €",
+    "Sklum",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 310.46,
+   "achat_max_pour_x4": 77.61
+  },
+  {
+   "tete": "meuble a chaussures",
+   "n_offres": 93,
+   "mediane": 74.99,
+   "cinq_plus_bas": [
+    {
+     "prix": 15.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.89,
+     "marchand": "AliExpress",
+     "type": "marketplace"
+    },
+    {
+     "prix": 24.39,
+     "marchand": "AliExpress - AliExpress-6001356030",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "Afibel",
+    "Buxibo",
+    "Homary FR",
+    "Homary.com",
+    "Klast Home",
+    "Kreabel",
+    "Prix habituel : 100 €",
+    "Prix habituel : 49 €",
+    "Prix habituel : 55 €",
+    "Prix habituel : 64 €",
+    "Sklum",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "enseigne",
+   "prix_pose_5pc_sous_mediane": 71.24,
+   "achat_max_pour_x4": 17.81
+  },
+  {
+   "tete": "table basse relevable",
+   "n_offres": 81,
+   "mediane": 119.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 39.99,
+     "marchand": "IDmarket",
+     "type": "usine directe"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 49.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "Adov destockage",
+    "Homary FR",
+    "Homary.com",
+    "Horizon Home",
+    "Klast Home",
+    "Maisondunreve.com",
+    "Oviala",
+    "Prix habituel : 65 €",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "usine directe",
+   "prix_pose_5pc_sous_mediane": 113.05,
+   "achat_max_pour_x4": 28.26
+  },
+  {
+   "tete": "lit escamotable",
+   "n_offres": 38,
+   "mediane": 502.78,
+   "cinq_plus_bas": [
+    {
+     "prix": 199.99,
+     "marchand": "But",
+     "type": "enseigne"
+    },
+    {
+     "prix": 199.99,
+     "marchand": "But",
+     "type": "enseigne"
+    },
+    {
+     "prix": 234.99,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 320.87,
+     "marchand": "AliExpress - AliExpress-2676336480",
+     "type": "marketplace"
+    },
+    {
+     "prix": 338.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "1 050",
+    "Crack",
+    "La Maison Convertible",
+    "Muemue",
+    "Pratix",
+    "Prix habituel : 899 €",
+    "Sampur",
+    "Wall Bed King",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "enseigne",
+   "prix_pose_5pc_sous_mediane": 477.64,
+   "achat_max_pour_x4": 119.41
+  },
+  {
+   "tete": "table extensible",
+   "n_offres": 58,
+   "mediane": 299.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 87.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 89.99,
+     "marchand": "E.Leclerc Marketplace",
+     "type": "specialiste"
+    },
+    {
+     "prix": 99.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 107.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 119.99,
+     "marchand": "Vente-unique.com",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "E.Leclerc Marketplace",
+    "Kreabel",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 284.05,
+   "achat_max_pour_x4": 71.01
+  },
+  {
+   "tete": "bureau d angle",
+   "n_offres": 55,
+   "mediane": 169.99,
+   "cinq_plus_bas": [
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 59.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 64.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 69.99,
+     "marchand": "But",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "BD Mobilier",
+    "FlexiSpot France",
+    "Mondoffice",
+    "Prix habituel : 100 €",
+    "Prix habituel : 150 €",
+    "Prix habituel : 180 €",
+    "Prix habituel : 320 €",
+    "Prix habituel : 99 €",
+    "Usine Bureau",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 161.49,
+   "achat_max_pour_x4": 40.37
+  },
+  {
+   "tete": "fauteuil de bureau",
+   "n_offres": 59,
+   "mediane": 119.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 52.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 59.99,
+     "marchand": "But",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "Bureau Vallée",
+    "ChaiseBureau365",
+    "Chaisepro.fr",
+    "Dowinx eu",
+    "Kreabel",
+    "Mondoffice",
+    "Prix habituel : 160 €",
+    "So-inside.com",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 113.05,
+   "achat_max_pour_x4": 28.26
+  },
+  {
+   "tete": "moustiquaire",
+   "n_offres": 47,
+   "mediane": 32.79,
+   "cinq_plus_bas": [
+    {
+     "prix": 15.2,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 17.19,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 17.24,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 18.59,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 19.58,
+     "marchand": "AliExpress",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "1store1pro",
+    "AvosDim",
+    "Domondo.fr",
+    "Stores-Discount",
+    "Voletshop",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 31.15,
+   "achat_max_pour_x4": 7.79
+  },
+  {
+   "tete": "moustiquaire velux",
+   "n_offres": 41,
+   "mediane": 120.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 20.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 21.99,
+     "marchand": "ManoMano.fr",
+     "type": "marketplace"
+    },
+    {
+     "prix": 22.8,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 24.0,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 25.0,
+     "marchand": "Leboncoin",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "Concept Moustiquaire",
+    "EmmetiStore.fr",
+    "Flyscreenmaxx.fr",
+    "Home-Direct",
+    "Prosolair.com",
+    "Stores-Discount",
+    "Stores-et-Rideaux.com",
+    "Takfonster",
+    "Voletshop",
+    "barthelemybois.com",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "marketplace",
+   "prix_pose_5pc_sous_mediane": 114.0,
+   "achat_max_pour_x4": 28.5
+  },
+  {
+   "tete": "moustiquaire baie vitree",
+   "n_offres": 45,
+   "mediane": 44.1,
+   "cinq_plus_bas": [
+    {
+     "prix": 20.99,
+     "marchand": "Prix habituel : 58 €",
+     "type": "specialiste"
+    },
+    {
+     "prix": 21.59,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 23.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 24.57,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 24.99,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "1store1pro",
+    "Moskera",
+    "Prix habituel : 58 €",
+    "Stores-Discount",
+    "Stores-et-Rideaux.com",
+    "Tecnomat",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 41.89,
+   "achat_max_pour_x4": 10.47
+  },
+  {
+   "tete": "volet roulant solaire",
+   "n_offres": 49,
+   "mediane": 489.26,
+   "cinq_plus_bas": [
+    {
+     "prix": 41.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 95.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 95.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 101.08,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 237.26,
+     "marchand": "boutique.pro-volet.fr",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "AvosDim",
+    "Fermeture Online",
+    "Home-Direct",
+    "Ici Store",
+    "Rue du Store",
+    "Stores-Discount",
+    "boutique.pro-volet.fr",
+    "clic-volet.fr",
+    "et plus de prix",
+    "store-volet.com",
+    "veluxshop.fr",
+    "www.prix-de-gros.com"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 464.8,
+   "achat_max_pour_x4": 116.2
+  },
+  {
+   "tete": "volet roulant electrique",
+   "n_offres": 49,
+   "mediane": 329.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 69.0,
+     "marchand": "store-volet.com",
+     "type": "specialiste"
+    },
+    {
+     "prix": 79.9,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 95.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 103.99,
+     "marchand": "Stores-Discount",
+     "type": "specialiste"
+    },
+    {
+     "prix": 141.35,
+     "marchand": "Domondo.fr",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "AvosDim",
+    "BENZ24.fr",
+    "Domondo.fr",
+    "Madeco.fr",
+    "Prix habituel : 818 €",
+    "Stores-Discount",
+    "Tecnomat",
+    "Volet Dumont",
+    "Voletshop",
+    "boutique.pro-volet.fr",
+    "et plus de prix",
+    "store-volet.com"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 312.55,
+   "achat_max_pour_x4": 78.14
+  },
+  {
+   "tete": "rideaux occultant",
+   "n_offres": 95,
+   "mediane": 44.9,
+   "cinq_plus_bas": [
+    {
+     "prix": 15.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 16.67,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 17.85,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 19.49,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 19.9,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "AvosDim",
+    "Blancheporte",
+    "Bonsoirs",
+    "Eminza",
+    "Linvosges",
+    "Madura",
+    "Ombre Interieur",
+    "Prix habituel : 39 €",
+    "Stores-Discount",
+    "Stores-et-Rideaux.com",
+    "et plus de prix",
+    "moondream.fr"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 42.65,
+   "achat_max_pour_x4": 10.66
+  },
+  {
+   "tete": "chaise de bureau",
+   "n_offres": 69,
+   "mediane": 104.49,
+   "cinq_plus_bas": [
+    {
+     "prix": 29.99,
+     "marchand": "But",
+     "type": "enseigne"
+    },
+    {
+     "prix": 40.19,
+     "marchand": "AliExpress - AliExpress-2676458532",
+     "type": "marketplace"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 57.47,
+     "marchand": "AliExpress",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "BD Mobilier",
+    "Bruneau.fr",
+    "Bureau Vallée",
+    "Chaisepro.fr",
+    "Electro Dépôt",
+    "FlexiSpot France",
+    "Kreabel",
+    "Mondoffice",
+    "NV Gallery",
+    "Northdeco",
+    "Prix habituel : 160 €",
+    "Prix habituel : 161 €"
+   ],
+   "plancher_tenu_par": "enseigne",
+   "prix_pose_5pc_sous_mediane": 99.27,
+   "achat_max_pour_x4": 24.82
+  },
+  {
+   "tete": "lit coffre 160 x 200",
+   "n_offres": 49,
+   "mediane": 383.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 123.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 123.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 164.99,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "1 410 €",
+    "CasaFab",
+    "Litier Français",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "marketplace",
+   "prix_pose_5pc_sous_mediane": 363.85,
+   "achat_max_pour_x4": 90.96
+  },
+  {
+   "tete": "table ronde extensible",
+   "n_offres": 42,
+   "mediane": 429.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 79.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 89.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 89.99,
+     "marchand": "E.Leclerc Marketplace",
+     "type": "specialiste"
+    },
+    {
+     "prix": 129.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "E.Leclerc Marketplace",
+    "Klast Home",
+    "Northdeco",
+    "Pierimport",
+    "Prix habituel : 226 €",
+    "Prix habituel : 382 €",
+    "Roble.store",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 407.55,
+   "achat_max_pour_x4": 101.89
+  },
+  {
+   "tete": "sommier 140x190",
+   "n_offres": 60,
+   "mediane": 167.64,
+   "cinq_plus_bas": [
+    {
+     "prix": 49.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 49.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 50.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 50.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 52.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "1 160 €",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 159.26,
+   "achat_max_pour_x4": 39.81
+  },
+  {
+   "tete": "chaise ergonomique",
+   "n_offres": 82,
+   "mediane": 187.44,
+   "cinq_plus_bas": [
+    {
+     "prix": 59.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 59.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 69.5,
+     "marchand": "AliExpress",
+     "type": "marketplace"
+    },
+    {
+     "prix": 69.99,
+     "marchand": "songmics.fr",
+     "type": "usine directe"
+    },
+    {
+     "prix": 71.99,
+     "marchand": "Mondoffice",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "(149 $US)",
+    "BD Mobilier",
+    "Bruneau.fr",
+    "Bureau Vallée",
+    "Burolia",
+    "ChaiseBureau365",
+    "Chaisepro.fr",
+    "FlexiSpot France",
+    "KQUEO",
+    "Manutan Collectivités",
+    "Manutan.fr",
+    "Mondoffice"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 178.07,
+   "achat_max_pour_x4": 44.52
+  },
+  {
+   "tete": "cheminee ethanol",
+   "n_offres": 51,
+   "mediane": 299.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 48.27,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 49.99,
+     "marchand": "Rivorine",
+     "type": "specialiste"
+    },
+    {
+     "prix": 58.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 59.95,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 64.74,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "Artfire",
+    "Bio-cheminée.fr",
+    "ChauffageAndCo",
+    "Direct cheminée",
+    "Maison Fondé",
+    "Prix habituel : 1 038 €",
+    "Rivorine",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 284.05,
+   "achat_max_pour_x4": 71.01
+  },
+  {
+   "tete": "insert cheminee",
+   "n_offres": 17,
+   "mediane": 330.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 145.89,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 145.89,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 147.99,
+     "marchand": "costway.fr",
+     "type": "usine directe"
+    },
+    {
+     "prix": 224.01,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 249.0,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "Hudson Reed",
+    "Prix habituel : 1 808 €",
+    "TopChaleur.com",
+    "Truffaut",
+    "et plus de prix",
+    "libielektro.cz"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 313.5,
+   "achat_max_pour_x4": 78.38
+  },
+  {
+   "tete": "table console extensible",
+   "n_offres": 42,
+   "mediane": 299.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 102.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 144.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 144.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 156.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 169.99,
+     "marchand": "Prix habituel : 180 €",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "La Maison Convertible",
+    "Mobili Fiver",
+    "Prix habituel : 180 €",
+    "Prix habituel : 190 €",
+    "Prix habituel : 500 €",
+    "Prix habituel : 505 €",
+    "Prix habituel : 540 €",
+    "Prix habituel : 879 €",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 284.05,
+   "achat_max_pour_x4": 71.01
+  },
+  {
+   "tete": "matelas 180x200",
+   "n_offres": 81,
+   "mediane": 384.99,
+   "cinq_plus_bas": [
+    {
+     "prix": 99.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 124.99,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 125.61,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 127.69,
+     "marchand": "AliExpress - AliExpress-6000854740",
+     "type": "marketplace"
+    },
+    {
+     "prix": 129.99,
+     "marchand": "ManoMano.fr",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "1 020",
+    "1 030 €",
+    "1 050 €",
+    "1 058",
+    "1 167",
+    "1 199",
+    "1 319",
+    "1 396",
+    "1 396 €",
+    "1 400 €",
+    "1 500 €",
+    "Emma FR"
+   ],
+   "plancher_tenu_par": "marketplace",
+   "prix_pose_5pc_sous_mediane": 365.74,
+   "achat_max_pour_x4": 91.44
+  },
+  {
+   "tete": "moustiquaire porte fenetre",
+   "n_offres": 34,
+   "mediane": 29.99,
+   "cinq_plus_bas": [
+    {
+     "prix": 15.49,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 16.49,
+     "marchand": "Prix habituel : 25 €",
+     "type": "specialiste"
+    },
+    {
+     "prix": 16.98,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 17.49,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 17.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    }
+   ],
+   "specialistes": [
+    "AvosDim",
+    "Domondo.fr",
+    "Moskera",
+    "Moustiqu'Out",
+    "Prix habituel : 25 €",
+    "Prix habituel : 26 €",
+    "Stores-Discount",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 28.49,
+   "achat_max_pour_x4": 7.12
+  },
+  {
+   "tete": "rideaux voilage",
+   "n_offres": 67,
+   "mediane": 22.9,
+   "cinq_plus_bas": [
+    {
+     "prix": 15.0,
+     "marchand": "La Redoute",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.0,
+     "marchand": "La Redoute",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.65,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 15.9,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.9,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "Blancheporte",
+    "Bonsoirs",
+    "Eminza",
+    "Le Roi du Rideau",
+    "Loberon France",
+    "Ombre Interieur",
+    "Prix habituel : 33 €",
+    "et plus de prix",
+    "moondream.fr"
+   ],
+   "plancher_tenu_par": "enseigne",
+   "prix_pose_5pc_sous_mediane": 21.75,
+   "achat_max_pour_x4": 5.44
+  },
+  {
+   "tete": "stores exterieurs",
+   "n_offres": 53,
+   "mediane": 199.0,
+   "cinq_plus_bas": [
+    {
+     "prix": 31.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "Lidl.fr",
+     "type": "enseigne"
+    },
+    {
+     "prix": 40.99,
+     "marchand": "Carrefour",
+     "type": "enseigne"
+    },
+    {
+     "prix": 49.9,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 53.7,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "specialistes": [
+    "Domondo.fr",
+    "E-Davray",
+    "ECO-Stores",
+    "Flex-wood",
+    "OOGarden.com",
+    "Sunny Inch",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "specialiste",
+   "prix_pose_5pc_sous_mediane": 189.05,
+   "achat_max_pour_x4": 47.26
+  },
+  {
+   "tete": "lit banquette",
+   "n_offres": 50,
+   "mediane": 319.2,
+   "cinq_plus_bas": [
+    {
+     "prix": 119.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 144.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 159.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 159.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 159.99,
+     "marchand": "But",
+     "type": "enseigne"
+    }
+   ],
+   "specialistes": [
+    "1 000 €",
+    "Meubles LUFE",
+    "Prix habituel : 310 €",
+    "Sobreal",
+    "et plus de prix"
+   ],
+   "plancher_tenu_par": "enseigne",
+   "prix_pose_5pc_sous_mediane": 303.24,
+   "achat_max_pour_x4": 75.81
+  }
+ ],
+ "sourcing_aliexpress": [
+  {
+   "requete": "matelas 180x200",
+   "prix_tries": [
+    4.33,
+    18.06,
+    36.79,
+    62.39,
+    77.69,
+    80.11,
+    83.99,
+    84.39,
+    89.69,
+    91.99,
+    115.39,
+    150.81
+   ],
+   "echantillon_titres": [
+    "Matelas pliant Vesgantti, matelas pliable en mousse à mémoire de forme gel de 15 et 8 CM à trois volets pour voyage, camping, lit d'invité | 62,39€ | ",
+    "Matelas en mousse Vesgantti, blanc, épaisseur 16/18/26 cm, matelas en mousse à mémoire de forme gel, support zoné vous garde bien aligné | 77,69€ | 4.",
+    "Vesgantti Matelas portable à trois volets en mousse à mémoire de forme gel de 15 cm – Lit d'invité pliant pour le camping et les voyages | 115,39€ | 4",
+    "Matelas pliant Vesgantti Gel Memory Foam 15 cm – Lit d'invité à trois volets, idéal pour les voyages et le camping | 91,99€ | 4.9 | 165 vendus | 10,88",
+    "Surmatelas 4 cm INRE - Confort Optimal - Moelleux, Anti-acarien, Respirant - Bande Elastique - pour Matelas 2 Places - Lavable | 18,06€ | 4.9 | 36 ven"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "sommier 140x190",
+   "prix_tries": [
+    1.34,
+    65.54,
+    98.99,
+    136.41,
+    183.83,
+    186.88,
+    197.74,
+    248.93,
+    250.28,
+    259.84,
+    280.81,
+    346.62
+   ],
+   "echantillon_titres": [
+    "Lit double Mihtrov 140x190cm en PU avec rangement sous le lit, cadre de lit rembourré avec télécommande et éclairage LED RGB pour une ambiance de somm",
+    "Cadre de lit double 140x190cm avec porte rabattable inférieure et rangement, cadre de lit LED RGB réglable, lit multifonctionnel pour chambre à couche",
+    "Lit double Mihtrov 140x190cm en PU avec rangement sous le lit, cadre de lit rembourré avec télécommande et éclairage LED RGB pour une ambiance de somm",
+    "Cadre de lit double en métal 140x190 cm, base de lit plateforme moderne avec sommier à lattes, espace de rangement sous le lit, meubles de chambre en ",
+    "Cadre de lit double en métal 140x190 cm, base de lit plateforme moderne avec sommier à lattes, espace de rangement sous le lit, meubles de chambre en "
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "lit escamotable",
+   "prix_tries": [
+    36.12,
+    42.19,
+    47.87,
+    91.39,
+    135.01,
+    220.77,
+    232.32,
+    255.02,
+    290.02,
+    327.96,
+    580.04
+   ],
+   "echantillon_titres": [
+    "Fauteuil-lit pliable multifonctionnel, installation rapide en 10 secondes, base antidérapante avec sac de rangement, idéal pour le bureau, les voyages",
+    "Lit Pliant 1 Personne Adulte 190 x 80 cm avec Matelas Orthopédique en Mémoire 6,5 cm, Charge 130 kg, Lit d’Appoint Pliable à 4 roulettes et Sommier à ",
+    "Lit de camp pliable, toile en polyester Oxford 600D, portable, léger, lit de camping, jusqu'à 100 kg, pour tente, utilisation en extérieur, voyage, ja",
+    "Lit de camping multifonctionnel en tissu Oxford avec oreiller intégré, chaise inclinable relaxante, cadre en acier stable antidérapant, lit de loisirs",
+    "Canapé-lit pliable gris 120x60x49 cm en tissu | 135,01€ | 5 | 1 vendus | Offre lève-tôt, plus que 4 | Livraison gratuite"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "lit coffre",
+   "prix_tries": [
+    27.05,
+    116.86,
+    202.92,
+    210.84,
+    229.91,
+    232.78,
+    233.72,
+    235.84,
+    239.19,
+    273.34,
+    279.04,
+    663.59
+   ],
+   "echantillon_titres": [
+    "Lit double rembourré Superaly avec 4 tiroirs de rangement 140x200cm/160x200cm/180x200cm, tête de lit LED avec port de charge USB | 232,78€ | 4.4 | 50 ",
+    "Lit double Superaly 140/160x200cm, lit rembourré avec rangement, éclairage LED et 3 tiroirs, tête de lit avec fonction de charge USB | 210,84€ | 4.9 |",
+    "Anajqaqia Lit double rembourré 160x200 cm avec 4 tiroirs de rangement à roulettes, cadre de lit plateforme moderne pour adultes, tissu en lin gris | 2",
+    "Cadre de Lit Double Capitonné avec Rangement Hydraulique, Station de Recharge, Éclairage LED Réglable, Tête de Lit en PU avec Rangement, Sommier à Lat",
+    "Lit, 140*200 cm, lit simple, lit multifonctionnel avec tiroirs, bibliothèque et armoire de rangement, grand espace de rangement, sommier à lattes, san"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "volet roulant solaire",
+   "prix_tries": [
+    18.19,
+    18.89,
+    20.59,
+    20.99,
+    63.99,
+    67.69,
+    69.39,
+    71.69,
+    89.69,
+    135.69,
+    137.27,
+    157.39
+   ],
+   "echantillon_titres": [
+    "Module de relais pour volets roulants intelligents LoraTap Tuya Smart Life, commande à distance, minuterie, commande vocale par Google Home Alexa | 18",
+    "SucceBuy auvent latéral rétractable pour l'extérieur, écran de Patio rétractable imperméable en Polyester, UV 30 +, séparateur de pièce, pare-vent | 6",
+    "SucceBuy auvent latéral rétractable pour l'extérieur, écran de Patio rétractable imperméable en Polyester, UV 30 +, séparateur de pièce, pare-vent | 6",
+    "Auvent rétractable manuel avec manivelle pour balcon | Auvent de terrasse sans perçage | Auvent de balcon télescopique (150/200/250/350 cm) | 69,39€ |",
+    "SucceBuy Auvent rétractable manuel Auvent extérieur Pare-soleil rétractable Polyester résistant à l'eau Porte de patio Fenêtre pour cour arrière-cour "
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "lit gigogne",
+   "prix_tries": [
+    243.67,
+    280.81,
+    297.33,
+    297.33,
+    333.11,
+    344.42,
+    486.49,
+    488.82,
+    516.16,
+    517.05,
+    550.02,
+    827.92
+   ],
+   "echantillon_titres": [
+    "Lit superposé en métal blanc 140x200 cm avec lit gigogne extractible pour 3 personnes, cadre de lit pour jeunes et enfants | 333,11€ | 3 vendus | 24,6",
+    "Lit gigogne 90/180x200 cm,lit multifonctionnel dossier et accoudoirs, lit capitonné canapé,lit escamotable,velours,Gris/Beige | 243,67€ | 2 vendus | O",
+    "Lit d'appoint en métal, 90 x 200 cm, avec lit gigogne, rangements, éclairage LED et ports USB, noir | 517,05€ | 1 vendus | 17,65€ économisés | Offre l",
+    "Lit superposé en pin blanc et MDF avec rangement sous le lit et lit gigogne, 90x200 cm, pour enfants | 516,16€ | 1 vendus | Offre lève-tôt, plus que 4",
+    "Lit capitonné pour enfant avec lit gigogne extractible, 140 x 200 cm, matériau PU rose, éclairage d'ambiance LED, 2 tiroirs de rangement | 344,42€ | 1"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "banquette lit",
+   "prix_tries": [
+    105.28,
+    135.01,
+    183.09,
+    203.36,
+    232.32,
+    232.69,
+    255.02,
+    289.39,
+    290.02,
+    297.33,
+    327.96,
+    554.05
+   ],
+   "echantillon_titres": [
+    "(=WX001039AAE) Lit d'appoint, canapé-lit, 90*200cm, bande lumineuse LED à l'extrémité du lit, rangement hydraulique, sans matelas, USB + TYPE-C, lin, ",
+    "Canapé-lit en velours en forme de L 2-en-1 90/180 x 200 cm en rose beige, design compact pour enfants et invités | 297,33€ | 2 vendus | 46,27€ économi",
+    "Canapé-lit pliable gris 120x60x49 cm en tissu | 135,01€ | 5 | 1 vendus | Offre lève-tôt, plus que 4 | Livraison gratuite",
+    "Canapé-lit Rosahqnda 90/180x200 cm avec lit escamotable, canapé-lit double convertible pour salon, canapé-lit gain de place, tissu velours, gris/beige",
+    "Fauteuil chauffeuse pliant 3 en 1 avec coussin, convertible, matelas dépliant pour invités, salon, bureau, gris | 203,36€ | 1 vendus | 27,56€ économis"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "table extensible",
+   "prix_tries": [
+    34.18,
+    61.17,
+    66.29,
+    85.14,
+    85.56,
+    85.56,
+    106.02,
+    122.85,
+    157.83,
+    171.83,
+    246.89
+   ],
+   "echantillon_titres": [
+    "HOMCOM Table à manger pliante, table pliante cuisine rectangulaire extensible sur roulettes jusqu'à 4 personnes avec compartiments ouverts, pour petit",
+    "HOMCOM Table à manger extensible rectangle pour 4 à 6 personnes, table de cuisine 70-140 cm, poignées PU, patins en feutre, style moderne, pour petits",
+    "HOMCOM Table à manger extensible 80-120 cm pour 4 à 6 personnes, table de cuisine avec extension coulissante, blanc | 106,02€ | 6 vendus | Livraison g",
+    "HOMCOM Table pliable de cuisine salle à manger 2 abattants - table ovale extensible - en bois blanc | 66,29€ | 2.7 | 6 vendus | Livraison gratuite",
+    "Outsunny Table extensible de jardin grande taille dim. dépliées 160 x 80 x 75 cm foncé plateau verre trempé noir aluminium gris | 157,1€ | 5 | 5 vendu"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "chaise ergonomique",
+   "prix_tries": [
+    7.27,
+    20.71,
+    59.23,
+    66.76,
+    69.99,
+    87.53,
+    99.51,
+    109.05,
+    113.69,
+    121.39,
+    121.79,
+    125.42
+   ],
+   "echantillon_titres": [
+    "Lot 4 Chaises Salle à Manger Rembourrées Velours Beige, Fauteuil Ergonomique Pieds Métal, Assise Confortable pour Cuisine Salon Chambre | 109,05€ | 4.",
+    "SucceBuy – chaise ergonomique à genoux, tabouret avec coussin épais, chaise de bureau à domicile, améliorant la Posture du corps, chaise d'ordinateur ",
+    "HOMALL Chaise de jeu massante réglable en hauteur, design ergonomique avec support lombaire, appui-tête, chaise pivotante | 87,53€ | 4.7 | 74 vendus |",
+    "SONGMICS Fauteuil gamer ergonomique, Chaise gaming, Fauteuil de bureau, avec repose-pieds télescopique, appui-tête réglable, support lombaire, capacit",
+    "Chaise de bureau ergonomique avec support lombaire réglable, chaise de travail pivotante pour la maison avec appui-tête et repose-pieds, chaise de gam"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "bureau d angle",
+   "prix_tries": [
+    25.26,
+    47.99,
+    61.87,
+    66.92,
+    74.05,
+    79.14,
+    80.88,
+    93.54,
+    96.48,
+    98.02,
+    120.02
+   ],
+   "echantillon_titres": [
+    "Table de jeu en forme de L Mihtrov 136x75cm, bureau de jeu d'angle avec LED réglable, tables d'ordinateur avec prise USB pour le travail et le jeu | 8",
+    "HOMCOM Bureau d'angle, 110 x 100 x 75 cm, bureau d'ordinateur en forme de L avec tiroir en tissu et compartiments ouverts, table d'ordinateur pour dom",
+    "Bureau de jeu en forme de L Mihtrov avec étagère de bureau, table d'ordinateur ergonomique avec ports USB et prise de courant, tables de jeu d'angle L",
+    "Table de jeu en forme de L Mihtrov 136x75cm, bureau de jeu d'angle avec LED réglable, tables d'ordinateur avec prise USB pour le travail et le jeu | 9",
+    "Bureau de jeu en forme de L Mihtrov avec étagère de bureau, table d'ordinateur ergonomique avec ports USB et prise de courant, tables de jeu d'angle L"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "table basse relevable",
+   "prix_tries": [
+    77.79,
+    80.97,
+    88.44,
+    91.39,
+    103.86,
+    113.84,
+    144.96,
+    146.92,
+    150.71,
+    220.89,
+    346.86
+   ],
+   "echantillon_titres": [
+    "VASAGLE Table Basse Relevable, Vérin à Gaz, 2 Tiroirs, 3 Compartiments | 150,71€ | 4 vendus | 18,44€ économisés | Livraison gratuite",
+    "Tables basses pour salon, table basse ronde avec plateau relevable et compartiment caché, petite table basse ronde rustique, table centrale en bois | ",
+    "Table basse relevable de 80 cm avec compartiment de rangement dissimulé et 2 étagères de rangement - Naturel | 77,79€ | 1 | 2 vendus | Offre lève-tôt,",
+    "Anajqaqia, table basse réglable en hauteur 100×55×35 cm, table basse de salon avec bande lumineuse LED, table basse en verre trempé, table basse moder",
+    "Table basse relevable avec grand compartiment caché et 3 compartiments ouverts - Brun rustique | 146,92€ | 2 vendus | Offre lève-tôt, plus que 4 | Liv"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "fauteuil de bureau",
+   "prix_tries": [
+    7.27,
+    52.69,
+    54.99,
+    59.23,
+    63.39,
+    65.96,
+    69.99,
+    87.53,
+    99.51,
+    113.69,
+    121.79,
+    125.42
+   ],
+   "echantillon_titres": [
+    "SucceBuy – chaise ergonomique à genoux, tabouret avec coussin épais, chaise de bureau à domicile, améliorant la Posture du corps, chaise d'ordinateur ",
+    "HOMALL Chaise de jeu massante réglable en hauteur, design ergonomique avec support lombaire, appui-tête, chaise pivotante | 87,53€ | 4.7 | 74 vendus |",
+    "SONGMICS Fauteuil gamer ergonomique, Chaise gaming, Fauteuil de bureau, avec repose-pieds télescopique, appui-tête réglable, support lombaire, capacit",
+    "Chaise de bureau ergonomique avec support lombaire réglable, chaise de travail pivotante pour la maison avec appui-tête et repose-pieds, chaise de gam",
+    "Chaise de bureau ergonomique avec accoudoirs réglables, revêtement en maille, support lombaire, hauteur réglable, rotation à 360° ° Chaise pivotante |"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "moustiquaire velux",
+   "prix_tries": [
+    10.03,
+    14.59,
+    25.66,
+    57.76,
+    62.19,
+    72.23,
+    74.06
+   ],
+   "echantillon_titres": [
+    "Moustiquaire d'extérieur en maille pour parapluie, lit, maison, tente, jardin, chaise pivotante | 14,59€ | 3 vendus | Meilleur prix sur des offres sim",
+    "Moustiquaire extérieure rectangulaire 300x300x250cm, 220 mailles, avec fermeture éclair et cordes, protection contre les insectes | 74,06€ | 2 vendus ",
+    "Store roulant d'extérieur noir 160x140cm PEHD anti-UV 90% accessoires inclus Store occultant extérieur respirant facile à poser pour balcon et terrass",
+    "Moustiquaire plissée pour fenêtres, aluminium, 80 x 100 cm | 57,76€ | 1 vendus | 6,41€ économisés | Offre lève-tôt, plus que 4",
+    "Moustiquaire plissée en aluminium pour fenêtres 80x100 cm avec persiennes, moustiquaire de fenêtre en aluminium | 78,4€ | 1 vendus | 10,03€ économisés"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "volet roulant electrique",
+   "prix_tries": [
+    11.89,
+    18.89,
+    20.59,
+    20.99,
+    23.39,
+    24.19,
+    26.99,
+    55.12,
+    62.19,
+    89.69,
+    108.88,
+    127.43
+   ],
+   "echantillon_titres": [
+    "Module de relais pour volets roulants intelligents LoraTap Tuya Smart Life, commande à distance, minuterie, commande vocale par Google Home Alexa | 18",
+    "LoraTap Tuya Smart Life 80*80 Stores Électriques Rideaux Pare-Soleil Interrupteur à Bouton Contrôle en Pourcentage Minuterie Commande Vocale par Googl",
+    "Module de relais pour volets roulants intelligents LoraTap Tuya Smart Life, contrôle par pourcentage, compatible avec Google Home Alexa | 11,89€ | 4.5",
+    "Rideaux Intelligents Automatisés (Local) - Système de Moteur pour Rideaux - Prise en Charge Tuya Wifi - Alexa - Google Assistant | 89,69€ | 16 vendus ",
+    "Interrupteur intelligent pour rideaux et volets roulants LoraTap Tuya, application Smart Life, commande à distance, commande vocale par Google Assista"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "cheminee ethanol",
+   "prix_tries": [
+    64.21,
+    91.49,
+    92.62,
+    107.97,
+    141.72,
+    157.31,
+    159.06,
+    202.12,
+    202.12,
+    213.92,
+    272.18,
+    362.39
+   ],
+   "echantillon_titres": [
+    "Camino à bioéthanol de table avec brûleur de 1,15 L et durée de combustion de 30 à 45 min., Biocamino avec panneau en verre et éteignoir, 33 | 92,62€ ",
+    "HOMCOM Cheminée bioéthanol brûleur 0,9 L avec plateau de rangement en verre trempé 60 x 20 x 79 cm Acier Noir et Blanc | 91,49€ | 186,84€ | -51% | Off",
+    "Cheminée à bioéthanol murale 110 x 63 x 16 cm, cadre en tissu composite avec structure en S, installation rapide et simple | 362,39€ | Offre lève-tôt,",
+    "Camino à bioéthanol de table avec brûleur de 1,15 L et durée de combustion de 30 à 45 min., Biocamino avec panneau en verre et éteignoir, 33x16x18 cm,",
+    "Cheminée au bioéthanol autoportante, brûleur à bioéthanol portable avec effet de flamme réaliste, chauffage au bioéthanol de table pour salon et chamb"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "insert cheminee",
+   "prix_tries": [
+    40.93,
+    56.69,
+    62.15,
+    92.62,
+    159.34,
+    220.58
+   ],
+   "echantillon_titres": [
+    "HOMCOM Cheminée électrique effet flammes LED luminosité réglable avec télécommande - 1800 W - 80,5 x 32,3 x 80,5 cm blanc | 159,34€ | 5 | 12 vendus | ",
+    "VEVOR Pare-feu de Cheminée 1 Panneau Grille de Protection de Cheminée en Fer 99x78 cm Robuste avec Porte Pare-étincelles Autoportant Installation Simp",
+    "HOMCOM Cheminée électrique sur pied 750/1500 W, fausse cheminée décorative avec effet flamme LED, protection contre la surchauff | 40,93€ | 5 | 7 vend",
+    "Camino à bioéthanol de table avec brûleur de 1,15 L et durée de combustion de 30 à 45 min., Biocamino avec panneau en verre et éteignoir, 33 | 92,62€ ",
+    "Four à pizza extérieur 16 pouces à 2 niveaux, au feu de bois, avec pierre carrée - Noir | 220,58€ | 2 vendus | Offre lève-tôt, plus que 4 | Livraison "
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "table console extensible",
+   "prix_tries": [
+    21.12,
+    27.39,
+    29.67,
+    30.73,
+    53.69,
+    53.69,
+    67.05,
+    79.69,
+    84.94,
+    85.56,
+    103.99,
+    104.59
+   ],
+   "echantillon_titres": [
+    "Table de pique-nique pliante de 120cm, Table de camping en alliage d'aluminium qui se plie,Table de barbecue de plage de jardin | 29,67€ | 4.9 | 194 v",
+    "Table de cuisine pliante/table de salon 102,5 x 76 x 73 cm Table de salle à manger pour 4 à 6 personnes - Blanc/Béton | 79,69€ | 4.3 | 43 vendus | Liv",
+    "Table pliable Portable, mobilier d'extérieur de Camping, lit d'ordinateur, pique-nique, bureau pliant Ultra léger en alliage d'aluminium 6061 | 27,39€",
+    "Table pliante murale antirouille, facile à nettoyer, pour chambre à coucher, salon, bureau, cuisine | 53,69€ | 5 | 25 vendus | 0,05€ économisés | Livr",
+    "HOMCOM Bureau d'ordinateur pliable avec étagères de rangement à 4 niveaux , bureau avec 2 niches, table informatique pour chambre, bureau, salle d'étu"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "table ronde extensible",
+   "prix_tries": [
+    37.79,
+    47.39,
+    53.94,
+    65.13,
+    87.63,
+    104.59,
+    119.69,
+    214.75,
+    222.15,
+    340.24,
+    340.24
+   ],
+   "echantillon_titres": [
+    "Table pour ordinateur portable réglable 360 ° Support mobile pour ordinateur rotatif, support roulant pour ordinateur portable avec dessus inclinable ",
+    "Ensemble de 2 tables basses gigognes Superaly, plateau en motif marbre, cadre en métal noir, table d'appoint pour salon. | 87,63€ | 4.9 | 75 vendus | ",
+    "Table basse ronde, lot de 2, table de salon, ensemble de tables d'appoint, table de canapé pour salon, chambre, bureau, balcon | 47,39€ | 3.5 | 59 ven",
+    "HOMCOM Table pliante de cuisine salle à manger amovible sur roulettes 75L x 140l x 74H cm 2 étagères intégrées en bois | 104,59€ | 4.9 | 14 vendus | 1",
+    "Tribesigns Table basse ronde industrielle, table basse circulaire à 2 niveaux de 80 cm avec étagères de rangement, table d'appoint de canapé moderne e"
+   ],
+   "bloque": false
+  },
+  {
+   "requete": "stores exterieurs",
+   "prix_tries": [],
+   "echantillon_titres": [],
+   "bloque": false
+  }
+ ],
+ "verdict_marge": [
+  {
+   "tete": "lit escamotable",
+   "mediane_fr": 502.78,
+   "achat_max_x4": 119.41,
+   "plancher_tenu_par": "enseigne",
+   "trois_plus_bas": [
+    {
+     "prix": 199.99,
+     "marchand": "But",
+     "type": "enseigne"
+    },
+    {
+     "prix": 199.99,
+     "marchand": "But",
+     "type": "enseigne"
+    },
+    {
+     "prix": 234.99,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucune armoire-lit : lits pliants, lits de camp, canapes-lits seulement",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "volet roulant solaire",
+   "mediane_fr": 489.26,
+   "achat_max_x4": 116.2,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 41.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 95.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    },
+    {
+     "prix": 95.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucun volet roulant : modules relais Tuya et auvents retractables",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "table ronde extensible",
+   "mediane_fr": 429.0,
+   "achat_max_x4": 101.89,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 79.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 89.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 89.99,
+     "marchand": "E.Leclerc Marketplace",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucune table ronde extensible : tables basses et tables pliantes",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "lit coffre",
+   "mediane_fr": 422.55,
+   "achat_max_x4": 100.36,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 134.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 139.99,
+     "marchand": "BUT Marketplace",
+     "type": "enseigne"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 210.84,
+   "preuve_sourcing": "Superaly lit double rembourre avec rangement ; le 27 € est un accessoire",
+   "coefficient_reel": 1.9,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 210.84 € > max 100.36 € (coef reel x1.9)"
+  },
+  {
+   "tete": "matelas 180x200",
+   "mediane_fr": 384.99,
+   "achat_max_x4": 91.44,
+   "plancher_tenu_par": "marketplace",
+   "trois_plus_bas": [
+    {
+     "prix": 99.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 124.99,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 125.61,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucun matelas 180x200 de chambre : la liste ne rend que des matelas pliants d'appoint Vesgantti (3 volets)",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "lit coffre 160 x 200",
+   "mediane_fr": 383.0,
+   "achat_max_x4": 90.96,
+   "plancher_tenu_par": "marketplace",
+   "trois_plus_bas": [
+    {
+     "prix": 123.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 123.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 149.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 210.84,
+   "preuve_sourcing": "meme produit que 'lit coffre' : Superaly lit rembourre avec rangement",
+   "verdict": "MORT",
+   "tueuse": "marge : achat 210.84 € > max 90.96 € (coef reel x1.73)",
+   "coefficient_reel": 1.73
+  },
+  {
+   "tete": "insert cheminee",
+   "mediane_fr": 330.0,
+   "achat_max_x4": 78.38,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 145.89,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 145.89,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 147.99,
+     "marchand": "costway.fr",
+     "type": "usine directe"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucun insert a bois : cheminees electriques LED et pare-feu",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "volet roulant electrique",
+   "mediane_fr": 329.0,
+   "achat_max_x4": 78.14,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 69.0,
+     "marchand": "store-volet.com",
+     "type": "specialiste"
+    },
+    {
+     "prix": 79.9,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 95.18,
+     "marchand": "AvosDim",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucun volet roulant motorise : modules relais et moteurs de rideaux",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "banquette lit",
+   "mediane_fr": 326.8,
+   "achat_max_x4": 77.61,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 99.0,
+     "marchand": "DecoInParis FR",
+     "type": "specialiste"
+    },
+    {
+     "prix": 112.54,
+     "marchand": "La Redoute",
+     "type": "enseigne"
+    },
+    {
+     "prix": 119.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    }
+   ],
+   "ali_prix_produit_reel": 105.28,
+   "preuve_sourcing": "premiere vraie banquette-lit",
+   "coefficient_reel": 2.95,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 105.28 € > max 77.61 € (coef reel x2.95)",
+   "ali_prix_produit_reel_corrige_16_09": 225.29,
+   "preuve_sourcing_corrigee": "KOMHTOM / Rosahqnda canape-lit 90x190 a 140x200, livraison gratuite — le 105,28 € releve le 14/09 ne correspondait a aucune vraie banquette-lit"
+  },
+  {
+   "tete": "lit banquette",
+   "mediane_fr": 319.2,
+   "achat_max_x4": 75.81,
+   "plancher_tenu_par": "enseigne",
+   "trois_plus_bas": [
+    {
+     "prix": 119.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 144.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 159.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    }
+   ],
+   "ali_prix_produit_reel": 105.28,
+   "preuve_sourcing": "meme produit que 'banquette lit'",
+   "verdict": "MORT",
+   "tueuse": "marge : achat 105.28 € > max 75.81 € (coef reel x2.88)",
+   "coefficient_reel": 2.88
+  },
+  {
+   "tete": "table extensible",
+   "mediane_fr": 299.0,
+   "achat_max_x4": 71.01,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 87.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 89.99,
+     "marchand": "E.Leclerc Marketplace",
+     "type": "specialiste"
+    },
+    {
+     "prix": 99.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 66.29,
+   "preuve_sourcing": "HOMCOM table ovale extensible 2 abattants — MAIS HOMCOM vend en direct en France a 71,90-129,90 €",
+   "coefficient_reel": 4.28,
+   "verdict": "MORT",
+   "tueuse": "usine qui vend en direct : HOMCOM / Aosom vend en direct en France a 71,90-129,90 € (mediane 129,90)"
+  },
+  {
+   "tete": "cheminee ethanol",
+   "mediane_fr": 299.0,
+   "achat_max_x4": 71.01,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 48.27,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 49.99,
+     "marchand": "Rivorine",
+     "type": "specialiste"
+    },
+    {
+     "prix": 58.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 91.49,
+   "preuve_sourcing": "HOMCOM cheminee bioethanol 60x20x79 ; le 64,21 € est un brûleur de TABLE, pas le produit qui fixe la mediane a 299 €",
+   "coefficient_reel": 3.1,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 91.49 € > max 71.01 € (coef reel x3.1)",
+   "ali_prix_produit_reel_corrige_16_09": 80.16,
+   "preuve_sourcing_corrigee": "HOMCOM estufa de bioetanol 0,9 L, acier inox, livraison gratuite"
+  },
+  {
+   "tete": "table console extensible",
+   "mediane_fr": 299.0,
+   "achat_max_x4": 71.01,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 102.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 144.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 144.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucune console extensible : tables pliantes et de camping",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "lit gigogne",
+   "mediane_fr": 269.0,
+   "achat_max_x4": 63.89,
+   "plancher_tenu_par": "enseigne",
+   "trois_plus_bas": [
+    {
+     "prix": 80.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 80.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 99.0,
+     "marchand": "DecoInParis FR",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 243.67,
+   "preuve_sourcing": "premier vrai lit gigogne",
+   "coefficient_reel": 1.05,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 243.67 € > max 63.89 € (coef reel x1.05)"
+  },
+  {
+   "tete": "stores exterieurs",
+   "mediane_fr": 199.0,
+   "achat_max_x4": 47.26,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 31.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "Lidl.fr",
+     "type": "enseigne"
+    },
+    {
+     "prix": 40.99,
+     "marchand": "Carrefour",
+     "type": "enseigne"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "aucune carte rendue par la recherche",
+   "verdict": "MORT",
+   "tueuse": "sourcing : categorie absente d'AliExpress"
+  },
+  {
+   "tete": "chaise ergonomique",
+   "mediane_fr": 187.44,
+   "achat_max_x4": 44.52,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 59.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 59.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 69.5,
+     "marchand": "AliExpress",
+     "type": "marketplace"
+    }
+   ],
+   "ali_prix_produit_reel": 59.23,
+   "preuve_sourcing": "chaise de bureau ergonomique maille, support lombaire",
+   "coefficient_reel": 3.01,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 59.23 € > max 44.52 € (coef reel x3.01)",
+   "ali_prix_produit_reel_corrige_16_09": 62.99,
+   "preuve_sourcing_corrigee": "Symino chaise de bureau appui-tete + soutien lombaire — la liste au tri par ventes ne descend pas sous 62,99 €"
+  },
+  {
+   "tete": "bureau d angle",
+   "mediane_fr": 169.99,
+   "achat_max_x4": 40.37,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 59.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 47.99,
+   "preuve_sourcing": "premier bureau d'angle plausible",
+   "coefficient_reel": 3.37,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 47.99 € > max 40.37 € (coef reel x3.37)",
+   "ali_prix_produit_reel_corrige_16_09": 59.99,
+   "preuve_sourcing_corrigee": "Coleshome bureau gaming d'angle en L, livraison gratuite — le 47,99 € releve le 14/09 etait un bureau simple"
+  },
+  {
+   "tete": "sommier 140x190",
+   "mediane_fr": 167.64,
+   "achat_max_x4": 39.81,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 49.9,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 49.99,
+     "marchand": "Cdiscount",
+     "type": "marketplace"
+    },
+    {
+     "prix": 50.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    }
+   ],
+   "ali_prix_produit_reel": 65.54,
+   "preuve_sourcing": "aucun sommier seul : la liste rend des CADRES de lit ; le moins cher comparable est un cadre metal a lattes 65,54 €",
+   "verdict": "MORT",
+   "tueuse": "marge : achat 65.54 € > max 39.81 € (coef reel x2.43)",
+   "coefficient_reel": 2.43
+  },
+  {
+   "tete": "moustiquaire velux",
+   "mediane_fr": 120.0,
+   "achat_max_x4": 28.5,
+   "plancher_tenu_par": "marketplace",
+   "trois_plus_bas": [
+    {
+     "prix": 20.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    },
+    {
+     "prix": 21.99,
+     "marchand": "ManoMano.fr",
+     "type": "marketplace"
+    },
+    {
+     "prix": 22.8,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 10.03,
+   "preuve_sourcing": "moustiquaire plissee alu 80x100 de fenetre DROITE — ce n'est pas un modele fenetre de toit",
+   "coefficient_reel": 11.37,
+   "verdict": "MORT",
+   "tueuse": "gate HALAL : la requete porte une compatibilite de marque et de dimension non prouvee : vendre une moustiquaire de fenetre droite dessus promet un ajustement qu'on n'a pas verifie"
+  },
+  {
+   "tete": "table basse relevable",
+   "mediane_fr": 119.0,
+   "achat_max_x4": 28.26,
+   "plancher_tenu_par": "usine directe",
+   "trois_plus_bas": [
+    {
+     "prix": 39.99,
+     "marchand": "IDmarket",
+     "type": "usine directe"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 39.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 77.79,
+   "preuve_sourcing": "premiere vraie relevable, compartiment cache",
+   "coefficient_reel": 1.45,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 77.79 € > max 28.26 € (coef reel x1.45)"
+  },
+  {
+   "tete": "fauteuil de bureau",
+   "mediane_fr": 119.0,
+   "achat_max_x4": 28.26,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 52.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 52.69,
+   "preuve_sourcing": "chaise de bureau ergonomique maille",
+   "coefficient_reel": 2.15,
+   "verdict": "MORT",
+   "tueuse": "marge : achat 52.69 € > max 28.26 € (coef reel x2.15)"
+  },
+  {
+   "tete": "chaise de bureau",
+   "mediane_fr": 104.49,
+   "achat_max_x4": 24.82,
+   "plancher_tenu_par": "enseigne",
+   "trois_plus_bas": [
+    {
+     "prix": 29.99,
+     "marchand": "But",
+     "type": "enseigne"
+    },
+    {
+     "prix": 40.19,
+     "marchand": "AliExpress - AliExpress-2676458532",
+     "type": "marketplace"
+    },
+    {
+     "prix": 54.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": 52.69,
+   "preuve_sourcing": "meme produit que 'fauteuil de bureau' : chaise ergonomique maille",
+   "verdict": "MORT",
+   "tueuse": "marge : achat 52.69 € > max 24.82 € (coef reel x1.88)",
+   "coefficient_reel": 1.88
+  },
+  {
+   "tete": "meuble a chaussures",
+   "mediane_fr": 74.99,
+   "achat_max_x4": 17.81,
+   "plancher_tenu_par": "enseigne",
+   "trois_plus_bas": [
+    {
+     "prix": 15.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.0,
+     "marchand": "IKEA",
+     "type": "enseigne"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "non source",
+   "verdict": "MORT",
+   "tueuse": "G8 panier (74.99 € < 100 €)"
+  },
+  {
+   "tete": "rideaux occultant",
+   "mediane_fr": 44.9,
+   "achat_max_x4": 10.66,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 15.99,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 16.67,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 17.85,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "non source",
+   "verdict": "MORT",
+   "tueuse": "G8 panier (44.9 € < 100 €)"
+  },
+  {
+   "tete": "moustiquaire baie vitree",
+   "mediane_fr": 44.1,
+   "achat_max_x4": 10.47,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 20.99,
+     "marchand": "Prix habituel : 58 €",
+     "type": "specialiste"
+    },
+    {
+     "prix": 21.59,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    },
+    {
+     "prix": 23.99,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "non source",
+   "verdict": "MORT",
+   "tueuse": "G8 panier (44.1 € < 100 €)"
+  },
+  {
+   "tete": "moustiquaire",
+   "mediane_fr": 32.79,
+   "achat_max_x4": 7.79,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 15.2,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 17.19,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 17.24,
+     "marchand": "Leroy Merlin",
+     "type": "enseigne"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "non source",
+   "verdict": "MORT",
+   "tueuse": "G8 panier (32.79 € < 100 €)"
+  },
+  {
+   "tete": "moustiquaire porte fenetre",
+   "mediane_fr": 29.99,
+   "achat_max_x4": 7.12,
+   "plancher_tenu_par": "specialiste",
+   "trois_plus_bas": [
+    {
+     "prix": 15.49,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    },
+    {
+     "prix": 16.49,
+     "marchand": "Prix habituel : 25 €",
+     "type": "specialiste"
+    },
+    {
+     "prix": 16.98,
+     "marchand": "Amazon.fr - Seller",
+     "type": "marketplace"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "non source",
+   "verdict": "MORT",
+   "tueuse": "G8 panier (29.99 € < 100 €)"
+  },
+  {
+   "tete": "rideaux voilage",
+   "mediane_fr": 22.9,
+   "achat_max_x4": 5.44,
+   "plancher_tenu_par": "enseigne",
+   "trois_plus_bas": [
+    {
+     "prix": 15.0,
+     "marchand": "La Redoute",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.0,
+     "marchand": "La Redoute",
+     "type": "enseigne"
+    },
+    {
+     "prix": 15.65,
+     "marchand": "et plus de prix",
+     "type": "specialiste"
+    }
+   ],
+   "ali_prix_produit_reel": null,
+   "preuve_sourcing": "non source",
+   "verdict": "MORT",
+   "tueuse": "G8 panier (22.9 € < 100 €)"
+  }
+ ],
+ "bilan": {
+  "tetes_criblees": 97,
+  "instruites_a_fond": 28,
+  "vertes": 0,
+  "planchers_releves": 29,
+  "sourcings_releves": 19
+ },
+ "correction_du_16_09": "Relecture du sourcing au tri par ventes sur AliExpress : quatre prix d'achat du 14/09 etaient trop bas parce que j'avais retenu 'le premier produit plausible' au lieu du moins cher dont le TITRE correspond exactement au type de produit. Correction appliquee ci-dessus. Effet : les trois lignes qui passaient la marge a moins de 10 % de la limite retombent toutes."
+}

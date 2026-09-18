@@ -17,10 +17,12 @@ import sys
 import urllib.request
 from pathlib import Path
 
-THEME_LIVE = "200017871231"
+# Plus d'id de theme en dur : il devient faux a chaque publication, et un push
+# sur un ancien theme ne rate pas, il ecrit dans le vide. Le defaut est le theme
+# reellement MAIN, lu au moment du push (`theme_live()`).
 RACINE = Path(__file__).parent
 sys.path.insert(0, str(RACINE))
-from garde_gmc import fichiers_interdits  # noqa: E402  refuse formules et bump vers un theme GMC minimal
+from garde_gmc import fichiers_interdits  # noqa: E402  refuse toute phrase retiree du site
 LIMITE_FICHIERS = 20  # plafond de la requete LIRE (parametre first)
 
 
@@ -35,12 +37,22 @@ def extraire_creer(argv):
     return len(reste) != len(argv), reste
 
 
+def theme_live():
+    """L'id du theme MAIN, lu chez Shopify. Un id fige dans le fichier survit a
+    la publication suivante et fait pousser dans un theme que plus personne ne
+    sert : l'ecriture reussit, elle ne change rien de visible."""
+    r = gql("{ themes(first:1, roles:[MAIN]) { nodes { id name } } }")
+    n = r["data"]["themes"]["nodes"][0]
+    print(f"theme live : {n['name']} ({n['id'].rsplit('/', 1)[-1]})")
+    return n["id"]
+
+
 def extraire_theme(argv):
     """Rend (theme_gid, chemins) en retirant --theme/--theme=<id> de argv.
 
-    Priorite : --theme explicite > SHOPIFY_THEME_ID > theme live (comportement
-    inchange par defaut, aucun appelant existant n'a besoin de changer)."""
-    brut = os.environ.get("SHOPIFY_THEME_ID", THEME_LIVE)
+    Priorite : --theme explicite > SHOPIFY_THEME_ID > theme MAIN lu en direct."""
+    # Resolu en dernier : inutile d'appeler Shopify quand --theme est passe.
+    brut = os.environ.get("SHOPIFY_THEME_ID")
     reste = []
     i = 0
     while i < len(argv):
@@ -50,7 +62,7 @@ def extraire_theme(argv):
         if a.startswith("--theme="):
             brut = a.split("=", 1)[1]; i += 1; continue
         reste.append(a); i += 1
-    return theme_gid(brut), reste
+    return theme_gid(brut or theme_live()), reste
 
 
 def gql(q, v=None):
@@ -117,7 +129,7 @@ def main(argv):
     interdits = fichiers_interdits(nom, [(ch, (RACINE / ch).read_text(encoding="utf-8")) for ch in chemins])
     if interdits and not forcer:
         print(f"ARRET : le theme {nom!r} est un theme GMC minimal, ces fichiers y remettraient "
-              f"formules ou bump : {interdits}. Relire garde_gmc.py, ou --forcer en connaissance de cause.")
+              f"une phrase retiree du site : {interdits}. Relire garde_gmc.py, ou --forcer en connaissance de cause.")
         return 1
 
     files = [{"filename": ch, "body": {"type": "TEXT",

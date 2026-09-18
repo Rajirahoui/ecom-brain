@@ -1,0 +1,56 @@
+[
+ {
+  "id": "gid://shopify/Collection/703657967999",
+  "handle": "frontpage",
+  "descriptionHtml": "",
+  "seo": {
+   "title": null,
+   "description": null
+  }
+ },
+ {
+  "id": "gid://shopify/Collection/703664423295",
+  "handle": "arbres-a-chat",
+  "descriptionHtml": "<p>Des <strong>arbres à chat</strong> construits comme des meubles : structure bois ou panneau, dite en clair sur chaque fiche, bouclette et <strong>sisal naturel</strong>. Chaque fiche publie les cotes que le fournisseur donne, et nomme celles qui manquent. Sur Le Massif, le sisal se remplace à l'unité, l'arbre reste.</p>",
+  "seo": {
+   "title": "Arbre à chat : la collection Chateliers",
+   "description": null
+  }
+ },
+ {
+  "id": "gid://shopify/Collection/703664456063",
+  "handle": "griffoirs",
+  "descriptionHtml": "<p>Le <strong>sisal</strong> prend les griffes, le canapé souffle. <strong>Griffoirs muraux ou verticaux</strong>, du poteau griffoir sur pied à la planche murale, ils se posent là où votre chat griffe déjà.</p>",
+  "seo": {
+   "title": null,
+   "description": "Des griffoirs en sisal à poser ou à fixer au mur, là où votre chat griffe déjà. Le sisal prend les griffes, le canapé souffle. Fixation et matière dites sur chaque fiche."
+  }
+ },
+ {
+  "id": "gid://shopify/Collection/703664488831",
+  "handle": "arbres-muraux",
+  "descriptionHtml": "<p>La hauteur sans l'empreinte au sol : <strong>parcours mural</strong>, étagères murales, hamac et perchoirs fixés au mur, en <strong>bois et sisal</strong>.</p>",
+  "seo": {
+   "title": "Arbre à chat mural : parcours et hamac",
+   "description": "Parcours, étagères et hamacs à fixer au mur, en bois et sisal naturel. Votre chat gagne de la hauteur, vous ne perdez pas un centimètre de surface au sol."
+  }
+ },
+ {
+  "id": "gid://shopify/Collection/703664521599",
+  "handle": "pieces-de-rechange",
+  "descriptionHtml": "<p>Ce qui s'use se remplace, l'arbre reste. Les pièces, <strong>poteau sisal</strong> en tête, entrent au catalogue une fois la référence commandée et reçue.</p>",
+  "seo": {
+   "title": "Pièce détachée arbre à chat : poteau sisal",
+   "description": "Le sisal s'use, l'arbre reste. La pièce détachée d'arbre à chat se remplace à l'unité, en deux vis et cinq minutes, plutôt que de racheter un meuble entier."
+  }
+ },
+ {
+  "id": "gid://shopify/Collection/703722455423",
+  "handle": "accessoires",
+  "descriptionHtml": "<p>L'<strong>herbe à chat</strong> en sachet, le jouet à mâcher et les petits compléments qui aident un arbre, un griffoir ou un parcours à être adopté.</p>",
+  "seo": {
+   "title": "Herbe à chat et accessoires pour arbre à chat",
+   "description": "L'herbe à chat séchée et les petits compléments qui aident un arbre, un griffoir ou un parcours à se faire adopter par votre chat dès les premiers jours."
+  }
+ }
+]

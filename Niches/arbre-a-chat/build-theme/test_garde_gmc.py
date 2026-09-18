@@ -1,36 +1,46 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Garde fou garde_gmc.py : vers un theme « GMC minimal », un fichier qui porte
-formules ou bump est refuse ; vers tout autre theme, rien ne change.
-Se lance seul (python3 test_garde_gmc.py) ou sous pytest."""
+"""Garde fou garde_gmc.py : un fichier qui porte une phrase retiree est refuse,
+vers n'importe quel theme. Se lance seul (python3 test_garde_gmc.py) ou sous pytest."""
 import sys
 
-from garde_gmc import est_theme_gmc, fichiers_interdits, MARQUEURS
+from garde_gmc import MARQUEURS, chaines_fautives, fichiers_interdits
+from interdits import EXEMPTES_FORMULES, INTERDITS_SITE, MARQUEURS_RENDU
 
 
-def test_seul_un_theme_gmc_minimal_est_garde():
-    assert est_theme_gmc("GMC minimal 2026-09-14")
-    assert not est_theme_gmc("Chantiers fiche 2026-09-12")
-    assert not est_theme_gmc(None)
-    assert not est_theme_gmc("")
+def test_une_phrase_retiree_bloque_vers_tout_theme():
+    fichiers = [("sections/a.liquid", "x constaté sur une commande réelle y"),
+                ("sections/b.liquid", "propre")]
+    for theme in ("GMC minimal 2026-09-14", "Formules 2026-09-17", "n'importe quoi", None):
+        assert fichiers_interdits(theme, fichiers) == ["sections/a.liquid"], theme
 
 
-def test_les_trois_marqueurs_bloquent_vers_un_theme_gmc():
-    fichiers = [("sections/a.liquid", 'x data-ch-bloc="formules" y'),
-                ("sections/b.liquid", 'x class="ch-bump" y'),
-                ("sections/c.liquid", "x {%- render 'ch-formules', product: product -%} y"),
-                ("sections/d.liquid", "propre")]
-    assert fichiers_interdits("GMC minimal 2026-09-14", fichiers) == [
-        "sections/a.liquid", "sections/b.liquid", "sections/c.liquid"]
+def test_le_bloc_formules_ne_bloque_plus():
+    fichiers = [("sections/a.liquid", 'data-ch-bloc="formules" class="ch-bump"')]
+    assert fichiers_interdits("Formules 2026-09-17", fichiers) == []
 
 
-def test_rien_ne_bloque_vers_un_autre_theme():
-    fichiers = [("sections/a.liquid", 'data-ch-bloc="formules"')]
-    assert fichiers_interdits("Chantiers fiche 2026-09-12", fichiers) == []
+def test_les_remises_automatiques_sont_exemptes():
+    """Rallumees le 17/09 : la phrase est de nouveau exacte sur Notre histoire."""
+    fichiers = [("sections/ch-histoire.liquid", "Les remises sont automatiques")]
+    assert fichiers_interdits("Formules 2026-09-17", fichiers) == []
 
 
-def test_trois_marqueurs_exactement():
-    assert len(MARQUEURS) == 3
+def test_un_gabarit_liquid_ordinaire_passe():
+    """« {% if » est interdit dans une page RENDUE, jamais dans une source."""
+    fichiers = [("sections/a.liquid", "{% if product.available %}oui{% endif %}")]
+    assert fichiers_interdits("Formules 2026-09-17", fichiers) == []
+
+
+def test_la_liste_de_push_derive_de_celle_du_harnais():
+    attendu = len(INTERDITS_SITE) - len(EXEMPTES_FORMULES) - len(MARQUEURS_RENDU)
+    assert len(MARQUEURS) == attendu
+    assert all(m in INTERDITS_SITE for m in MARQUEURS)
+
+
+def test_chaines_fautives_dit_quoi_retirer():
+    assert chaines_fautives("bois véritable et En stock, livraison") == [
+        "En stock, livraison", "bois véritable"]
 
 
 def main():

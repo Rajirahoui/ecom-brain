@@ -1,12 +1,36 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-14
+updated: 2026-09-18
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-18] : les photos d'avis reprises, et ce que leur netteté a révélé
+
+- **`sips -Z` agrandit.** La passe du 17/09 disait avoir supprimé l'agrandissement des photos d'avis. Elle avait corrigé l'URL source, pas le redimensionnement : `sips -Z 1000` **agrandit** une image plus petite que la cible, un 326 × 578 en ressort en 564 × 1000. Les 91 photos faisaient donc toutes 1000 px de haut sans un détail de plus. Second verrou, `avis_photos.py` ne téléchargeait que l'absent : le drapeau `--refaire` manquait.
+- **Netteté réelle.** Traitement corrigé, tri des photos de la plus large à la plus étroite dans `avis_televerser.py`, largeur native dans le nom du fichier. `avis_photos_plus.py` explore six pages d'avis sur les fiches faibles et ramène 61 candidates à 500 px ou plus. Huit fiches sur douze servent maintenant trois photos en 750 px.
+- **La revue à l'œil avait laissé passer autre chose que du flou.** Servies en ligne : une notice de montage, un smiley, une image abstraite violette, un chat sur un plaid sans produit, des colis sous film sur la fiche hamac, et **une acheteuse** sur la fiche 184. La légende dit « photo d'un acheteur du même produit » : c'était faux. Revue refaite en trois passes avec le packshot en première tuile, 91 retenues → 78.
+- **Le coloris est dit, pas masqué.** Le fournisseur vend plusieurs teintes sous une annonce. Une ligne sous les cartes le dit désormais, affichée seulement s'il y a une photo. Les teintes franches restent écartées.
+- **Un écart d'emballage, pas de photo** : les acheteurs de l'herbe à chat photographient tous un pot en plastique de marque, la fiche vend un sachet kraft. Aucune photo affichée sur cette fiche, et une décision inscrite dans `Build — reste manuel` : mapping DSERS ou packshot, la commande test tranche.
+- **Un push peut réussir sans rien changer.** Le premier push du snippet a été lu conforme par l'Admin API et n'a pas atteint le storefront pendant huit minutes, sans cache en cause. Repousser le même fichier a débloqué en 26 secondes. Vérifier la page servie, jamais la seule relecture API.
+- 229 fichiers `ch-avis-` orphelins supprimés. Les 108 URL servies répondent en 200. `verif_avis.py` et `verif_gmc_theme.py --formules` : **0 échec**.
+- Scripts : `avis_photos_plus.py` créé ; `avis_photos.py`, `avis_televerser.py`, `snippets/ch-avis.liquid` modifiés.
+- **Prochaine étape** : Raji tranche l'emballage de l'herbe à chat et le sourcing des six fiches sans avis.
+
+## [2026-09-17] : Merchant Center approuve les 27 offres, le bloc formules revient sur une copie
+
+- **GMC passé** : 19 fiches ACTIVE, 27 variantes, canal Google & YouTube installé, **27 approuvées, 0 limitée, 0 refusée**. Reste l'avertissement « aucun compte Google Ads lié », qui ne concerne que les campagnes.
+- **Refus argumenté de republier `after gmc` (`199887847807`)**, ce que Raji demandait d'abord : onze fichiers l'en séparent, et ces onze portent la cohérence du 15/09, la perf du Massif et les visuels retirés. Méthode retenue : substitution ciblée sur une copie, Raji publie.
+- **Copie `Formules 2026-09-17` (`200172011903`)** : bloc formules et bump remis aux 4 emplacements, badges OFFERT gardés (décision de Raji), guide en « , en ligne », `data-ch-bloc="bump"` posé sur le Massif, « Les remises sont automatiques » rétabli sur Notre histoire, accents remis sur 10 libellés de paliers.
+- **Jouet à 9,90 €** (coût 1,92 €), remis dans les paliers pack des 12 familles éligibles. **Sans remise** : une règle « jouet offert » partage ses déclencheurs avec les quatre `CH-REMISE-*` et Shopify n'en sert qu'une par ligne (3 paniers réels le 13/09). Le jouet part du stock, à la main : geste inscrit dans `Build — reste manuel`, avec la porte de sortie si Raji ne peut pas le tenir.
+- Les 4 remises repassées **ACTIVE**. Panier réel arbre 170 + griffoir : 228,50 € pour 228,50 € annoncés, remise portée par `CH-REMISE-ARBRES`.
+- **Deux contrôles qui ne contrôlaient rien**, trouvés en chemin. Le marqueur « économi » ne matchait jamais « Economie » (sans accent) : le garde-fou contre un bloc formules servi par erreur était aveugle depuis sa création. Et `garde_gmc.py` protégeait un **nom de thème** au lieu du contenu, alors que les sections locales portent encore cinq phrases fausses qu'un push aurait republiées. Liste unique dans `interdits.py`, partagée harnais et push, 6 tests.
+- Harnais `verif_gmc_theme.py --formules` sur la copie : **101 verts, 0 échec**. `test_verif_gmc_theme.py` portait une attente périmée du 14/09 (« vissé dans l'aggloméré », interdit partout depuis le 15/09), alignée.
+- Scripts versionnés : `jouet_990.py`, `jouet_paliers.py`, `formules_retour.py`, `massif_bump_attr.py`, `histoire_remises.py`, `paliers_accents.py`, `verif_panier_formules.py`, `interdits.py`.
+- **Prochaine étape** : Raji previews et publie la copie. Puis un jouet dans chaque colis éligible, le mapping DSERS, Klarna, la description de boutique. Registre § 11.
 
 ## [2026-09-14 (soir)] : Arbre à chat : un thème GMC minimal prêt à publier par Raji, et un audit de cohérence sur 58 pages
 

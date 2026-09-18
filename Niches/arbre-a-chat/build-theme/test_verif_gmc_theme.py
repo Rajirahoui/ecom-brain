@@ -32,7 +32,11 @@ def test_les_outils_offerts_des_cgu_sont_toleres():
 
 def test_chaines_interdites_ciblent_la_promesse_pas_le_constat():
     from verif_gmc_theme import interdits_presents
-    assert interdits_presents("<p>Le poteau vissé dans l'aggloméré prend du jeu. Ici la vis tient dans le bois.</p>") == []
+    # Le 14/09, cette phrase du Massif etait gardee : sa structure est en bois,
+    # l'opposition y etait vraie. L'audit de coherence du 15/09 l'a interdite
+    # partout (§ C) : le site vend aussi la 184, en panneau de particules, et
+    # designait donc comme defaut ce qu'il vend. La decision du 15/09 prime.
+    assert interdits_presents("<p>Le poteau vissé dans l'aggloméré prend du jeu.</p>") == ["vissé dans l'aggloméré"]
     assert interdits_presents("<p>La vis tient dans le bois, pas dans l'aggloméré</p>") == ["pas dans l'aggloméré"]
     assert "{{ phone }}" in interdits_presents("<p>appeler au {{ phone }}</p>")
     assert ">Submit<" in interdits_presents("<button>Submit</button>")
