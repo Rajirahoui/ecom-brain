@@ -110,6 +110,12 @@ def main():
         if len(freres) > 1 and len(classes) > MAX_AVIS:
             decalage = (freres.index(handle) * MAX_AVIS) % len(classes)
             classes = classes[decalage:] + classes[:decalage]
+        # Les photos, elles, ne tournent PAS entre fiches soeurs. Essaye le
+        # 18/09 : avec six photos classees 750, 750, 750, 326, 326, 284, faire
+        # tourner donne les trois nettes a deux fiches et les trois floues aux
+        # deux autres. Quatre fiches qui montrent les memes photos disent la
+        # verite, elles partagent une annonce ; deux fiches floues, non. La
+        # nettete passe avant la variete.
         choisis = []
         for a in classes[:MAX_AVIS]:
             choisis.append({
