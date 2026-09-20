@@ -7,15 +7,22 @@ produit sans note n'a AUCUN des trois, et le theme n'affiche alors ni etoile ni
 section. C'est le comportement voulu, pas un cas d'erreur, et c'est ce qui evite
 une ligne d'etoiles vide sur les six produits que nous composons nous memes.
 
-Trois avis au maximum par fiche. Les avis choisis sont ceux qui portent une
-photo retenue a la revue a l'oeil, completes au besoin par des avis sans photo :
-une photo ecartee parce qu'une personne y apparait ne doit pas faire disparaitre
-le texte de l'avis, qui, lui, reste publiable.
+Six avis au maximum par fiche, et ce script ne les CHOISIT pas : il lit
+`avis/selection-<date>.json`, etabli avis par avis en jugeant le sens de chaque
+phrase. Un tri automatique ne sait pas faire ce travail, il l'a montre : il
+laissait passer « Cependant, les surfaces en bois sont tres lisses, ce que tous
+les chats n'apprecient pas », qui est un cinq etoiles.
+
+Le texte pose vient toujours du RELEVE, jamais de la selection, qui ne sert qu'a
+designer des index. Une citation recopiee perd ses espaces insecables sans que
+rien ne le signale.
 
 Usage : python3 avis_metachamps.py            essai a blanc
         python3 avis_metachamps.py --ecrire   ecrit
 """
+import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,28 +31,46 @@ from shopify import gql  # noqa: E402
 
 RACINE = Path(__file__).parent
 AVIS = RACINE / "avis"
-MAX_AVIS = 3
-MINI_TEXTE = 45   # en deca, un avis ne dit rien d'utile
+MAX_AVIS = 6
 
-# Avis ecartes du RENDU, jamais du comptage : la ventilation continue de les
-# porter. Chaque motif a sa raison, et aucune n'est « il est negatif » : les
-# trois ci-dessous sont a cinq etoiles.
-ECARTES = [
-    ("contreplaqué", "parle d'une matiere que la fiche ne revendique plus"),
-    ("pas en bois", "parle d'une matiere que la fiche ne revendique plus"),
-    ("cubes de carton", "decrit la matiere des poteaux autrement que la fiche"),
-    ("ce qu'ils ne vous disent pas", "met en cause la description du vendeur"),
-    ("ciseaux", "traduction d'un avis portant sur un autre article"),
-    ("tondeuse", "traduction d'un avis portant sur un autre article"),
-]
+def definition_utile(url):
+    """Largeur reellement servie une fois la photo posee dans le cadre 3/4 de la
+    carte. Le nom du fichier televerse la porte : ch-avis-<handle>-<cle>-<w>.jpg.
+    """
+    m = re.search(r"-(\d+)\.jpg", url)
+    return int(m.group(1)) if m else 0
 
 
-def a_ecarter(texte):
-    bas = texte.lower()
-    for motif, raison in ECARTES:
-        if motif in bas:
-            return raison
-    return None
+def apparier(retenues, avis):
+    """Une photo par carte. Deux regles, dans cet ordre.
+
+    1. La photo de SON auteur, quand l'une des siennes a passe la revue a
+       l'oeil. Un avis qui dit « le chat sur la photo pese 8 kg » devient alors
+       vrai ; coiffe de la photo d'un inconnu, il ferait mentir la page. C'est
+       ce qui sauve la carte du hamac mural, dont l'acheteuse ecrit que sa
+       chatte « est devenue notre modele » : les trois photos retenues de cette
+       fiche sont justement les siennes.
+    2. Les cartes restantes prennent la plus nette encore libre.
+
+    Les deux passes sont separees, et dans cet ordre : une passe unique
+    donnerait la photo d'un auteur a la carte qui le precede.
+
+    `retenues` ne porte que ce que la revue a l'oeil a garde. Une photo ecartee
+    parce qu'une personne y apparait ne revient donc jamais par son auteur.
+    """
+    libres = sorted(retenues.values(), key=definition_utile, reverse=True)
+    sortie = []
+    for a in avis:
+        sienne = ""
+        for u in a.get("photos", []):
+            cle = hashlib.sha1(u.encode()).hexdigest()[:10] + ".jpg"
+            if cle in retenues and retenues[cle] in libres:
+                sienne = retenues[cle]
+                libres.remove(sienne)
+                break
+        sortie.append(sienne)
+    return [s or (libres.pop(0) if libres else "") for s in sortie]
+
 
 M_SET = """mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){
   metafields{ key } userErrors{ field message } } }"""
@@ -56,25 +81,37 @@ RELU = """{ products(first:250){nodes{ handle status
   avis: metafield(namespace:"fiche", key:"avis"){ value } }}}"""
 
 
-def dernier_releve():
-    fichiers = sorted(AVIS.glob("releve-*.json"))
+def derniere_selection():
+    """La selection la plus recente, et LE releve qu'elle cite.
+
+    La selection designe ses avis par leur INDEX dans un releve precis. Prendre
+    le dernier releve venu decalerait donc tous les textes en silence le jour
+    ou quelqu'un relance une collecte : la fiche afficherait d'autres avis que
+    ceux qui ont ete lus et valides, sans la moindre erreur.
+    """
+    fichiers = sorted(AVIS.glob("selection-*.json"))
     if not fichiers:
-        raise SystemExit("ARRET : aucun releve. Lancer avis_collecte.py.")
-    return json.loads(fichiers[-1].read_text()), fichiers[-1].name
+        raise SystemExit("ARRET : aucune selection dans avis/.")
+    date = fichiers[-1].stem.split("selection-")[1]
+    releve = AVIS / f"releve-{date}.json"
+    if not releve.exists():
+        raise SystemExit(f"ARRET : {fichiers[-1].name} cite {releve.name}, absent.")
+    return (json.loads(fichiers[-1].read_text()), fichiers[-1].name,
+            json.loads(releve.read_text()), releve.name)
 
 
 def main():
     ecrire = "--ecrire" in sys.argv
-    releve, nom_releve = dernier_releve()
+    selection, nom_selection, releve, nom_releve = derniere_selection()
     urls = json.loads((AVIS / "photos" / "urls.json").read_text())
     produits = {n["handle"]: n for n in gql(LIRE)["data"]["products"]["nodes"]}
-    print(f"releve : {nom_releve}")
+    print(f"selection : {nom_selection}  sur  {nom_releve}")
 
     # Plusieurs fiches peuvent partager une annonce : les quatre poteaux de
-    # rechange, dont les fibres sont des variantes. Leur servir les trois memes
-    # avis donnerait quatre pages manifestement recopiees. On decale donc la
-    # selection d'une fiche a l'autre : memes avis, ordre different, et chacun
-    # reste mot pour mot celui du releve.
+    # rechange, dont les fibres sont des variantes. Leur pool d'avis est donc le
+    # meme, et leur selection aussi. On decale l'ORDRE des cartes d'une fiche a
+    # l'autre pour que les quatre pages ne soient pas quatre copies. Les avis
+    # eux-memes ne changent pas : il n'en existe pas d'autres.
     par_ref = {}
     for h, x in releve["produits"].items():
         par_ref.setdefault(x["ref"], []).append(h)
@@ -85,54 +122,41 @@ def main():
         if not n:
             absents.append(handle)
             continue
-        photos = list(urls.get(handle, {}).values())
-        # Les mieux notes d'abord ; les FRANCAIS ensuite, parce qu'un avis
-        # ecrit en francais se lit mieux qu'une traduction automatique du
-        # fournisseur (« ce qui permet aux voitures de voir a l'interieur »
-        # etait le premier avis retenu avant ce tri) ; les plus longs enfin, un
-        # texte detaille valant mieux qu'un « parfait » de trois mots.
-        retenus, ecartes = [], []
-        for a in p["avis"]:
-            raison = a_ecarter(a["texte"])
-            (ecartes if raison else retenus).append((a, raison))
-        for a, raison in ecartes:
-            print(f"    ecarte ({raison}) : {a['texte'][:56]}")
-        # Ordre : les mieux notes, puis ceux qui DISENT quelque chose (« C'est
-        # bon. » et « bon griffoir » ne valent pas une carte), puis les francais
-        # devant les traductions automatiques, puis les plus longs. C'est un
-        # plancher de longueur, pas un filtre de sentiment : l'avis a 4 etoiles
-        # « facile a installer, mais il vacille » passe devant un « super » de
-        # trois mots, et c'est voulu.
-        classes = sorted((a for a, _ in retenus),
-                         key=lambda a: (-a["etoiles"], len(a["texte"]) < MINI_TEXTE,
-                                        a["pays"] != "FR", -len(a["texte"])))
+        # Les avis affiches viennent de la SELECTION, choisie phrase par phrase
+        # le 20/09 : un avis qui porte une reserve y a ete remplace par un autre
+        # avis du meme fournisseur, jamais tronque. Aucun tri ne sait faire ce
+        # choix, il demande de juger le sens de chaque phrase.
+        cartes = selection.get(handle, [])[:MAX_AVIS]
         freres = par_ref[p["ref"]]
-        if len(freres) > 1 and len(classes) > MAX_AVIS:
-            decalage = (freres.index(handle) * MAX_AVIS) % len(classes)
-            classes = classes[decalage:] + classes[:decalage]
-        # Les photos, elles, ne tournent PAS entre fiches soeurs. Essaye le
-        # 18/09 : avec six photos classees 750, 750, 750, 326, 326, 284, faire
-        # tourner donne les trois nettes a deux fiches et les trois floues aux
-        # deux autres. Quatre fiches qui montrent les memes photos disent la
-        # verite, elles partagent une annonce ; deux fiches floues, non. La
-        # nettete passe avant la variete.
+        if len(freres) > 1 and len(cartes) > 1:
+            d = freres.index(handle) % len(cartes)
+            cartes = cartes[d:] + cartes[:d]
+        pool = p["avis"]
+        # Le texte vient du RELEVE, jamais de la selection : le releve fait foi,
+        # et une recopie perd les espaces insecables sans que rien ne le dise.
+        photos = apparier(urls.get(handle, {}), [pool[c["index"]] for c in cartes])
         choisis = []
-        for a in classes[:MAX_AVIS]:
+        for c, photo in zip(cartes, photos):
+            a = pool[c["index"]]
+            if a["texte"] != c["texte"]:
+                raise SystemExit(f"ARRET : {handle} index {c['index']}, la selection "
+                                 f"et le releve ne portent pas le meme texte.")
             choisis.append({
                 "texte": a["texte"],
                 "pays": a["pays"],
                 "date": a["date"],
                 "etoiles": a["etoiles"],
                 "traduit": a["traduit"],
-                "photo": photos[len(choisis)] if len(choisis) < len(photos) else "",
+                "photo": photo,
             })
         # `photos` garde TOUTES les urls retenues a la revue, pas seulement
-        # les trois posees sur les avis affiches : une photo relevee et
-        # televersee ne doit pas se perdre parce que le rendu du jour n'a que
-        # trois cartes.
+        # celles posees sur les cartes affichees : une photo relevee et
+        # televersee ne doit pas se perdre parce que le rendu du jour a moins
+        # de cartes que la fiche n'a de photos.
+        toutes_photos = list(urls.get(handle, {}).values())
         charge = {"releve_le": releve["releve_le"], "ecrits": p["ecrits"],
                   "ventilation": p["ventilation"], "avis": choisis,
-                  "photos": photos}
+                  "photos": toutes_photos}
         print(f"  {handle} : {p['note']} sur {p['notes']} notes, "
               f"{len(choisis)} avis, {sum(1 for c in choisis if c['photo'])} photo(s)")
         lot += [
@@ -174,4 +198,5 @@ def main():
     return 1 if manques else 0
 
 
-sys.exit(main())
+if __name__ == "__main__":
+    sys.exit(main())
