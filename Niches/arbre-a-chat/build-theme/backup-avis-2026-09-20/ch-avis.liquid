@@ -1,0 +1,138 @@
+{%- comment -%}
+  CHATELIERS — la section avis, en bas de fiche.
+
+  Rend `product.metafields.fiche.avis`, écrit par `build-theme/avis_metachamps.py`
+  depuis un relevé daté. Rien n'est reformulé ici : le texte d'un avis est celui
+  du relevé, mot pour mot, y compris sa ponctuation et ses maladresses.
+
+  Deux choses portent l'honnêteté de ce bloc, et aucune n'est décorative :
+    — « chez notre fournisseur » sur la ligne de compteur, qui dit à qui sont
+      ces clients ;
+    — la ventilation complète, négatifs compris. Montrer trois avis choisis
+      au-dessus d'un décompte qui cache les mauvais serait une sélection
+      déguisée ; au-dessus d'un décompte entier, c'en est une assumée.
+
+  Un produit sans métachamp `fiche.avis` ne rend rien. Six produits du catalogue
+  sont dans ce cas.
+
+  Les dates de chaque avis existent dans le métachamp et ne sont pas affichées :
+  choix de Raji du 2026-09-17. Elles se rallument en décommentant le bloc marqué
+  plus bas, sans retoucher aux données.
+{%- endcomment -%}
+{%- comment -%}
+  `ancre` : l'id du bloc, et donc la cible du lien « N avis fournisseur ». La
+  fiche du Massif duplique toute sa page en une branche desktop et une branche
+  mobile, masquees l'une ou l'autre en CSS : les deux sections d'avis coexistent
+  dans le DOM, et un id repete ferait pointer le lien vers un bloc cache.
+{%- endcomment -%}
+{%- liquid
+  assign ch_ancre = ancre | default: 'avis'
+  assign ch_a = product.metafields.fiche.avis.value
+  assign ch_note = product.metafields.fiche.note.value
+  assign ch_n = product.metafields.fiche.avis_n.value
+-%}
+{%- if ch_a and ch_a.avis.size > 0 -%}
+<div id="{{ ch_ancre }}" style="background: #FDFBF7; padding: 56px 32px;">
+  <div style="max-width: 1232px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px;">
+
+    <div style="display: flex; flex-direction: column; gap: 6px;">
+      <div style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #A89678;">LA PREUVE</div>
+      <h2 style="font-family: 'Young Serif', Georgia, serif; font-size: 30px; line-height: 1.15; font-weight: 400; margin: 0;">Ce qu'en disent ceux qui l'ont reçu</h2>
+    </div>
+
+    <div class="ch-avis-tete" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: center; background: #EDE4D3; border-radius: 14px; padding: 24px 28px;">
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <div style="display: flex; align-items: baseline; gap: 10px;">
+          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 52px; line-height: 1;">{{ ch_note | replace: '.', ',' }}</span>
+          <span style="font-size: 17px; color: #5C4B3A;">sur 5</span>
+        </div>
+        <div style="display: flex; gap: 3px;">
+          {%- assign ch_pleines = ch_note | round -%}
+          {%- for i in (1..5) -%}
+            {%- if i <= ch_pleines -%}
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="#B4532A" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+            {%- else -%}
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#C9A98F" stroke-width="1.6" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        <div style="font-size: 14px; color: #5C4B3A;"><strong>{{ ch_n }} notes</strong>{% if ch_a.ecrits %} et {{ ch_a.ecrits }} avis écrits{% endif %}, chez notre fournisseur</div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 7px;">
+        {%- for ligne in ch_a.ventilation -%}
+        {%- liquid
+          assign ch_part = ligne[1] | times: 100.0 | divided_by: ch_n
+          if ligne[0] == '12'
+            assign ch_lib = '1 et 2'
+          else
+            assign ch_lib = ligne[0] | append: ' étoiles'
+          endif
+        -%}
+        <div style="display: flex; align-items: center; gap: 10px; font-size: 13px;">
+          <span style="width: 56px; color: #5C4B3A;">{{ ch_lib }}</span>
+          <span style="flex-grow: 1; height: 8px; border-radius: 99px; background: #FDFBF7; overflow: hidden;"><span style="display: block; width: {{ ch_part }}%; height: 100%; background: #B4532A;"></span></span>
+          <span style="width: 34px; text-align: right; font-weight: 600;">{{ ligne[1] }}</span>
+        </div>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="ch-avis-cartes" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;">
+      {%- for a in ch_a.avis -%}
+      <div style="display: flex; flex-direction: column; gap: 12px; border: 1px solid #E2D7C3; border-radius: 14px; padding: 18px; background: #FDFBF7;">
+        <div style="display: flex; gap: 2px;">
+          {%- for i in (1..5) -%}
+            {%- if i <= a.etoiles -%}
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+            {%- else -%}
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C9A98F" stroke-width="1.6" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        <p style="font-size: 14px; line-height: 1.55; color: #2B1F14; margin: 0;">{{ a.texte }}</p>
+        {%- if a.photo != blank -%}
+        {%- comment -%}
+          La photo est stockee en 750 px de large, nette sur un ecran dense. La
+          vignette n'en fait que 280 : on laisse le CDN Shopify servir la taille
+          utile plutot que le fichier entier. Une premiere version descendait le
+          petit format du fournisseur PUIS l'agrandissait, ce qui ne faisait
+          qu'ajouter du flou.
+        {%- endcomment -%}
+        <img src="{{ a.photo }}&width=560"
+             srcset="{{ a.photo }}&width=280 280w, {{ a.photo }}&width=560 560w, {{ a.photo }}&width=750 750w"
+             sizes="(max-width: 767px) 92vw, 280px"
+             alt="Photo d'un acheteur du même produit chez notre fournisseur"
+             width="280" height="210" loading="lazy" decoding="async"
+             style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block;">
+        {%- endif -%}
+        {%- comment -%}
+          Date de l'avis, coupée par choix de Raji le 17/09. Elle est dans le
+          métachamp : décommenter cette ligne suffit à la rallumer.
+          <div style="font-size: 12px; color: #8A7860; border-top: 1px solid #E2D7C3; padding-top: 10px;">Avis fournisseur &middot; {{ a.date }}</div>
+        {%- endcomment -%}
+      </div>
+      {%- endfor -%}
+    </div>
+{%- comment -%}
+  Le fournisseur vend plusieurs teintes du meme article sous UNE annonce, et ses
+  acheteurs photographient la leur. Sans cette ligne, une photo grise sous une
+  fiche beige laisse croire qu'on livre du gris. Elle ne s'affiche que s'il y a
+  au moins une photo, et elle dit la seule chose qu'on sache : c'est le meme
+  article, pas forcement la meme teinte.
+{%- endcomment -%}
+    {%- assign ch_avec_photo = 0 -%}
+    {%- for a in ch_a.avis -%}{%- if a.photo != blank -%}{%- assign ch_avec_photo = 1 -%}{%- endif -%}{%- endfor -%}
+    {%- if ch_avec_photo == 1 -%}
+    <p style="font-size: 13px; line-height: 1.5; color: #8A7860; margin: 0;">Photos prises par des acheteurs du même article chez notre fournisseur. Le coloris photographié n'est pas toujours celui vendu sur cette page.</p>
+    {%- endif -%}
+
+  </div>
+</div>
+<style>
+  @media (max-width: 767px) {
+    .ch-avis-tete { grid-template-columns: 1fr !important; gap: 18px !important; align-items: start !important; }
+    .ch-avis-cartes { grid-template-columns: 1fr !important; }
+  }
+</style>
+{%- endif -%}

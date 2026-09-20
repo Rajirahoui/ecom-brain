@@ -78,34 +78,51 @@
       </div>
     </div>
 
-    <div class="ch-avis-cartes" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;">
+{%- comment -%}
+  Le rail, et non plus une grille de trois colonnes. Trois choses le tiennent,
+  et aucune n'est decorative :
+    - la photo est le PREMIER element de la carte, dans un cadre 3/4 fixe. Sous
+      le texte, comme jusqu'au 20/09, elle descendait avec la longueur de
+      l'avis : six cartes, six hauteurs de photo differentes.
+    - le cadre est en 3/4 parce que c'est le format natif des photos retenues,
+      toutes en 750x1000. Le 4/3 precedent en amputait 44 % : un arbre de
+      184 cm photographie debout n'y montrait que son milieu.
+    - le texte est pince a quatre lignes, sans quoi un avis long fait une carte
+      plus haute que ses voisines et le rail se deforme.
+  Aucun JavaScript : le defilement natif suffit au doigt comme a la molette, et
+  la carte suivante depasse toujours du bord, ce qui dit qu'il y a une suite.
+{%- endcomment -%}
+    <div class="ch-avis-rail" style="display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 32px; margin: 0 -32px;">
       {%- for a in ch_a.avis -%}
-      <div style="display: flex; flex-direction: column; gap: 12px; border: 1px solid #E2D7C3; border-radius: 14px; padding: 18px; background: #FDFBF7;">
-        <div style="display: flex; gap: 2px;">
-          {%- for i in (1..5) -%}
-            {%- if i <= a.etoiles -%}
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
-            {%- else -%}
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C9A98F" stroke-width="1.6" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
-            {%- endif -%}
-          {%- endfor -%}
-        </div>
-        <p style="font-size: 14px; line-height: 1.55; color: #2B1F14; margin: 0;">{{ a.texte }}</p>
+      <div class="ch-avis-carte" style="flex-shrink: 0; width: 280px; scroll-snap-align: start; border: 1px solid #E2D7C3; border-radius: 14px; background: #FDFBF7; overflow: hidden; display: flex; flex-direction: column;">
         {%- if a.photo != blank -%}
         {%- comment -%}
-          La photo est stockee en 750 px de large, nette sur un ecran dense. La
-          vignette n'en fait que 280 : on laisse le CDN Shopify servir la taille
-          utile plutot que le fichier entier. Une premiere version descendait le
-          petit format du fournisseur PUIS l'agrandissait, ce qui ne faisait
-          qu'ajouter du flou.
+          La photo est stockee a sa taille reelle, celle du telephone de
+          l'acheteur. La carte en sert 280, soit 560 sur un ecran dense : en
+          dessous de cette largeur la photo est etiree, et rien ne le rattrape.
+          `avis_televerser.py` classe les photos d'une fiche par leur definition
+          UTILE dans ce cadre, min(largeur, hauteur x 3/4), donc les plus nettes
+          tombent sur les premieres cartes.
         {%- endcomment -%}
         <img src="{{ a.photo }}&width=560"
              srcset="{{ a.photo }}&width=280 280w, {{ a.photo }}&width=560 560w, {{ a.photo }}&width=750 750w"
-             sizes="(max-width: 767px) 92vw, 280px"
+             sizes="(max-width: 767px) 280px, 296px"
              alt="Photo d'un acheteur du même produit chez notre fournisseur"
-             width="280" height="210" loading="lazy" decoding="async"
-             style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block;">
+             width="280" height="373" loading="lazy" decoding="async"
+             style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; background: #EDE4D3;">
         {%- endif -%}
+        <div style="padding: 14px; display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; gap: 2px;">
+            {%- for i in (1..5) -%}
+              {%- if i <= a.etoiles -%}
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#B4532A" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+              {%- else -%}
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C9A98F" stroke-width="1.6" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+          <p class="ch-avis-texte" style="font-size: 14px; line-height: 1.5; color: #2B1F14; margin: 0;">{{ a.texte }}</p>
+        </div>
         {%- comment -%}
           Date de l'avis, coupée par choix de Raji le 17/09. Elle est dans le
           métachamp : décommenter cette ligne suffit à la rallumer.
@@ -130,9 +147,17 @@
   </div>
 </div>
 <style>
+  /* Le rail defile au doigt sur mobile, a la molette ou au trackpad sur
+     desktop. La barre est masquee : elle couperait le bas des cartes. */
+  .ch-avis-rail { scrollbar-width: none; -ms-overflow-style: none; }
+  .ch-avis-rail::-webkit-scrollbar { display: none; }
+  /* Quatre lignes, pour que toutes les cartes d'une fiche aient la meme hauteur
+     quelle que soit la longueur de l'avis. */
+  .ch-avis-texte { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+  @media (min-width: 768px) { .ch-avis-carte { width: 296px !important; } }
   @media (max-width: 767px) {
     .ch-avis-tete { grid-template-columns: 1fr !important; gap: 18px !important; align-items: start !important; }
-    .ch-avis-cartes { grid-template-columns: 1fr !important; }
+    .ch-avis-rail { padding-left: 16px !important; padding-right: 16px !important; margin: 0 -16px !important; }
   }
 </style>
 {%- endif -%}
