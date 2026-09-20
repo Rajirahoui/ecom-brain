@@ -1,0 +1,61 @@
+{
+  "le-massif": {
+    "axes": {
+      "dimensions_grille": {"valeur": "Hauteur réglable de 144 à 180 cm. Niche 53 × 30 cm. Colis de 88,5 × 47 × 29 cm, 22,2 kg", "source": "section ch-fiche.liquid, accordéon Dimensions"},
+      "matiere": {"valeur": "Structure bois, poteaux gainés de sisal naturel, couchages en bouclette", "source": "section ch-fiche.liquid, accordéon Matières & entretien"},
+      "profil_chat": {"valeur": "Chat qui grimpe et qui griffe, dans une pièce où l'arbre reste visible", "source": "notre conseil, appuyé sur la description"},
+      "entretien_grille": {"valeur": "Brossage doux des couchages. Le sisal se remplace à l'unité", "source": "section ch-fiche.liquid et description"},
+      "montage": {"valeur": "Pièces numérotées, une seule clé fournie. Sangle de fixation fournie pour le réglage à 180 cm", "source": "description du produit"}
+    },
+    "note": "Cotes et matières annoncées par le fabricant, relevées sur sa fiche technique. Le profil de chat est notre conseil."
+  },
+  "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac": {
+    "axes": {
+      "dimensions_grille": {"valeur": "53 × 43 × 184 cm, 10 kg une fois monté", "source": "métachamp specs.dimensions"},
+      "matiere": {"valeur": "Panneau de particules, revêtement peluche, poteaux sisal 100 % naturel", "source": "métachamp specs.matieres"},
+      "nb_chats": {"valeur": "Deux chats, une niche fermée chacun", "source": "bénéfices et bande de la fiche"},
+      "profil_chat": {"valeur": "Grimpeur, ou deux chats qui se partagent la hauteur", "source": "notre conseil, appuyé sur la bande de la fiche"},
+      "entretien_grille": {"valeur": "Nettoyage localisé, les housses ne se retirent pas", "source": "métachamp specs.matieres"},
+      "montage": {"valeur": "Visserie et notice fournies", "source": "métachamp fiche.offerts et description"}
+    },
+    "note": "Cotes et matières annoncées par le fabricant, relevées sur sa fiche technique le 28/08. Le nombre de chats et le profil sont notre conseil."
+  },
+  "arbre-a-chat-170-cm-multi-niveaux": {
+    "axes": {
+      "dimensions_grille": {"valeur": "Hauteur de 170 cm annoncés", "source": "métachamp specs.dimensions"},
+      "matiere": {"valeur": "Poteaux habillés de sisal", "source": "description du produit"},
+      "profil_chat": {"valeur": "Chat qui aime dominer la pièce", "source": "description du produit"},
+      "entretien_grille": {"valeur": "Tapis lavable annoncé par le fabricant", "source": "métachamp specs.matieres"},
+      "montage": {"valeur": "À faire soi-même, visserie fournie", "source": "description du produit"}
+    },
+    "note": "Le fabricant ne publie pas l'empreinte au sol ni le poids. Données relevées sur sa fiche technique le 30/08. Le profil de chat est notre conseil."
+  },
+  "arbre-a-chat-du-sol-au-plafond-5-niveaux": {
+    "axes": {
+      "dimensions_grille": {"valeur": "Hauteur réglable, la colonne se cale entre le sol et le plafond", "source": "description du produit"},
+      "matiere": {"valeur": "Tronc et poteaux gainés de sisal", "source": "description du produit"},
+      "profil_chat": {"valeur": "Chat d'appartement qui grimpe, quand la place manque au sol", "source": "description du produit"},
+      "montage": {"valeur": "Se cale sans percer, se démonte et se règle de nouveau", "source": "description du produit"}
+    },
+    "note": "Le fabricant ne publie pas les cotes détaillées. Le profil de chat est notre conseil."
+  },
+  "arbre-a-chat-compact-2-configurations": {
+    "axes": {
+      "dimensions_grille": {"valeur": "71,8 cm de haut, base 38 × 27 cm. Niche 34 × 27 × 30 cm, plateau 37 × 30 cm", "source": "métachamp specs.dimensions"},
+      "matiere": {"valeur": "Poteaux à gratter en sisal", "source": "description du produit"},
+      "nb_chats": {"valeur": "Un chat adulte", "source": "description du produit"},
+      "profil_chat": {"valeur": "Chat qui reste au sol, ou salon où un grand arbre ne passe pas", "source": "description du produit"},
+      "montage": {"valeur": "Deux configurations selon la place, visserie fournie", "source": "description du produit"}
+    },
+    "note": "Cotes annoncées par le fabricant. Le profil de chat est notre conseil."
+  },
+  "arbre-a-chat-nid-ferme-entree-de-gamme": {
+    "axes": {
+      "matiere": {"valeur": "Feutre épais et bois", "source": "métachamp fiche.benefices et description"},
+      "nb_chats": {"valeur": "Un chaton, ou un chat de petit gabarit", "source": "description du produit"},
+      "profil_chat": {"valeur": "Chaton qui découvre, ou petit espace", "source": "description du produit"},
+      "montage": {"valeur": "Modules qui s'empilent sur tenons de bois", "source": "métachamp fiche.benefices et fiche.offerts"}
+    },
+    "note": "Le fabricant ne publie pas les cotes. Le profil de chat est notre conseil."
+  }
+}
