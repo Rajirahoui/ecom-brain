@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maquette caracteristiques</title>
+<style>
+@font-face{font-family:'Figtree';src:url(https://chateliers.com/cdn/shop/t/22/assets/figtree-latin.woff2?v=117303353605767658981789667686) format('woff2');font-display:swap}
+@font-face{font-family:'Young Serif';src:url(https://chateliers.com/cdn/shop/t/22/assets/youngserif-latin.woff2?v=38393623890128350351789667686) format('woff2');font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#FDFBF7;font-family:'Figtree','Avenir Next','Segoe UI',sans-serif;color:#2B1F14}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 24px 80px}
+.bandeau{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#B4532A;font-weight:700;margin:44px 0 6px}
+.bandeau:first-of-type{margin-top:0}
+.sous{font-size:13px;color:#8A7860;margin:0 0 22px;max-width:760px;line-height:1.5}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+.fiche{background:#fff;border:1px solid #E2D7C3;border-radius:14px;padding:18px 18px 20px}
+.fiche h3{font-family:'Young Serif',Georgia,serif;font-weight:400;font-size:17px;margin:0 0 4px;line-height:1.2}
+.cas{font-size:11.5px;color:#8A7860;margin:0 0 16px}
+
+/* accordeon, calque sur ch-fiche-produit */
+.det{border-top:1px solid #E2D7C3;border-bottom:1px solid #E2D7C3;padding:16px 2px;display:block}
+.det+.det{border-top:none}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:14px;cursor:pointer}
+.sum span{font-size:15px;font-weight:700}
+.sum svg{flex-shrink:0;transform:rotate(180deg)}
+
+/* VARIANTE A : cartes */
+.gridA{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:14px}
+.cardA{background:#FDFBF7;border:1px solid #EDE3D3;border-radius:11px;padding:12px 13px}
+.cardA.full{grid-column:1/-1}
+.cardA .lab{display:flex;align-items:center;gap:7px;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#8A7860;font-weight:600;margin-bottom:5px}
+.cardA .val{font-size:14.5px;line-height:1.4;color:#2B1F14}
+
+/* VARIANTE B : lignes */
+.gridB{padding-top:12px}
+.rowB{display:flex;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid #F0E7D9}
+.rowB:last-child{border-bottom:none}
+.rowB .ic{flex-shrink:0;margin-top:1px}
+.rowB .lab{font-size:13px;color:#8A7860;width:150px;flex-shrink:0}
+.rowB .val{font-size:14.5px;line-height:1.45;color:#2B1F14;font-weight:500}
+@media(max-width:520px){
+  .rowB{display:grid;grid-template-columns:20px 1fr;column-gap:8px;row-gap:2px}
+  .rowB .ic{grid-column:1;grid-row:1}
+  .rowB .lab{grid-column:2;grid-row:1;width:auto}
+  .rowB .val{grid-column:2;grid-row:2}
+  .gridA{grid-template-columns:1fr}
+  .cardA{display:flex;align-items:baseline;gap:10px}
+  .cardA .lab{margin-bottom:0;flex-shrink:0}
+  .cardA .val{font-size:14px}
+}
+
+.note{font-size:11.5px;color:#8A7860;font-style:italic;margin-top:12px;line-height:1.45}
+.avant{background:#FFF6EE;border:1px dashed #E2C4AE;border-radius:11px;padding:13px 14px;font-size:14px;line-height:1.6;color:#5C4B3A;margin-top:14px}
+</style></head><body><div class="wrap">
+
+<div class="bandeau">Variante A, cartes</div>
+<p class="sous">Deux colonnes, une carte par axe. Seuls les axes renseignes sortent : la grille se raccourcit au lieu d'avouer un trou.</p>
+<div class="cols" id="A"></div>
+
+<div class="bandeau">Variante B, lignes</div>
+<p class="sous">Meme donnee, rangees pleine largeur. Plus proche du reste de la fiche, moins « application ».</p>
+<div class="cols" id="B"></div>
+
+<div class="bandeau">Pour memoire, ce qu'il y a aujourd'hui</div>
+<p class="sous">Deux accordeons distincts, de la prose.</p>
+<div class="cols" id="C"></div>
+
+<script>
+const IC = {
+  dim:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A08A6C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20v8H2z"/><path d="M6 8v3M10 8v3M14 8v3M18 8v3"/></svg>',
+  mat:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A08A6C" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
+  chats:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A08A6C" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="8" r="2.2"/><circle cx="16" cy="8" r="2.2"/><circle cx="5.5" cy="13.5" r="1.8"/><circle cx="18.5" cy="13.5" r="1.8"/><path d="M12 12.5c-2.6 0-4.5 2-4.5 4.2 0 1.6 1.3 2.3 2.6 1.9 1.3-.4 2.5-.4 3.8 0 1.3.4 2.6-.3 2.6-1.9 0-2.2-1.9-4.2-4.5-4.2z"/></svg>',
+  profil:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A08A6C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-7-9.2A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7 2.8C19 15.7 12 20 12 20z"/></svg>',
+  entretien:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A08A6C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5a4 4 0 0 0-5.3 5.3L4 15v5h5l5.2-5.2a4 4 0 0 0 5.3-5.3l-2.8 2.8-2.2-2.2z"/></svg>',
+  montage:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A08A6C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.6v8.8L12 21l-8-4.6V7.6z"/><circle cx="12" cy="12" r="2.6"/></svg>'
+};
+const CHEV='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
+
+const FICHES=[
+ {t:"Arbre a chat 184 cm",cas:"6 axes sur 6 : la fiche la mieux documentee",
+  lignes:[
+   ["dim","Dimensions & poids","53 x 43 x 184 cm, 10 kg une fois monte"],
+   ["mat","Matiere","Panneau de particules, revetement peluche, poteaux sisal 100 % naturel"],
+   ["chats","Nombre de chats","4 a 5 grands chats annonces"],
+   ["profil","Pour quel chat","Grimpeur, ou plusieurs chats qui se partagent la hauteur"],
+   ["entretien","Entretien","Nettoyage localise, les housses ne se retirent pas"],
+   ["montage","Montage","Visserie et notice fournies"]],
+  note:"Cotes et matieres annoncees par le fabricant, relevees sur sa fiche technique le 28/08. Le nombre de chats est son annonce, pas une mesure. Le profil de chat est notre conseil.",
+  avant:"<b>Dimensions annoncees par le fabricant</b><br>Hauteur : 184 cm annonces · Empreinte au sol : 53 × 43 cm · Poids une fois monte : 10 kg. Cotes annoncees par le fabricant.<br><br><b>Matieres &amp; entretien</b><br>Structure en panneau de particules, revetement peluche · poteaux gaines de sisal 100 % naturel · nettoyage localise, les housses ne se retirent pas. Donnees relevees sur la fiche technique du fournisseur le 28/08."},
+ {t:"Arbre a chat compact 71,8 cm",cas:"4 axes : pas de matiere ni d'entretien releves",
+  lignes:[
+   ["dim","Dimensions","Base 38 x 27 cm, hauteur 71,8 cm. Niche 34 x 27 x 30 cm, plateau 37 x 30 cm"],
+   ["chats","Nombre de chats","Un chat adulte"],
+   ["profil","Pour quel chat","Chat qui reste au sol, ou petit interieur"],
+   ["montage","Montage","Deux configurations possibles, visserie fournie"]],
+  note:"Cotes annoncees par le fabricant. Le profil de chat est notre conseil.",
+  avant:"<b>Dimensions annoncees par le fabricant</b><br>Hauteur : 71,8 cm · Base : 38 × 27 cm · Niche : 34 × 27 × 30 cm · Plateau : 37 × 30 cm · Poteaux : 27,5 et 34 cm. Cotes annoncees par le fabricant.<br><br><b>Matieres &amp; entretien</b><br><i>(accordeon vide : aucune donnee)</i>"},
+ {t:"Arbre a chat 170 cm",cas:"3 axes : le fabricant ne publie presque rien",
+  lignes:[
+   ["dim","Hauteur","170 cm annonces"],
+   ["entretien","Entretien","Tapis lavable annonce par le fabricant"],
+   ["montage","Montage","A faire soi-meme, visserie fournie"]],
+  note:"Le fabricant ne publie pas l'empreinte au sol ni le poids. Donnees relevees sur sa fiche technique le 30/08.",
+  avant:"<b>Dimensions annoncees par le fabricant</b><br>Hauteur : 170 cm annonces. Cote annoncee par le fabricant. Le fabricant ne publie pas les autres dimensions.<br><br><b>Matieres &amp; entretien</b><br>Tapis lavable annonce par le fabricant. Donnees relevees sur la fiche technique du fournisseur le 30/08."}
+];
+
+function accord(inner){return '<div class="det"><div class="sum"><span>Caracteristiques</span>'+CHEV+'</div>'+inner+'</div>';}
+
+document.getElementById('A').innerHTML=FICHES.map(f=>{
+  const cards=f.lignes.map((l,i)=>{
+    const full=(f.lignes.length%2===1 && i===f.lignes.length-1)?' full':'';
+    return '<div class="cardA'+full+'"><div class="lab">'+IC[l[0]]+l[1]+'</div><div class="val">'+l[2]+'</div></div>';
+  }).join('');
+  return '<div class="fiche"><h3>'+f.t+'</h3><p class="cas">'+f.cas+'</p>'+
+    accord('<div class="gridA">'+cards+'</div><p class="note">'+f.note+'</p>')+'</div>';
+}).join('');
+
+document.getElementById('B').innerHTML=FICHES.map(f=>{
+  const rows=f.lignes.map(l=>'<div class="rowB"><span class="ic">'+IC[l[0]]+'</span><span class="lab">'+l[1]+'</span><span class="val">'+l[2]+'</span></div>').join('');
+  return '<div class="fiche"><h3>'+f.t+'</h3><p class="cas">'+f.cas+'</p>'+
+    accord('<div class="gridB">'+rows+'</div><p class="note">'+f.note+'</p>')+'</div>';
+}).join('');
+
+document.getElementById('C').innerHTML=FICHES.map(f=>'<div class="fiche"><h3>'+f.t+'</h3><p class="cas">etat actuel du store</p><div class="avant">'+f.avant+'</div></div>').join('');
+</script>
+</div></body></html>
