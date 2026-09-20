@@ -52,8 +52,8 @@ Elles restent au tableau : sans ça, elles seront reproposées à chaque passe.
 |---|---|---|
 | `arbre a chat sur pied` | **0** | Aucun volume. Relevé 2026-08-30. C'était l'angle envisagé pour `/collections/arbres-a-chat` : il est mort, la ligne existe pour ne pas le reproposer |
 | `grand arbre a chat` | 1 000 (SD 23) | **Produit attendu incompatible.** La SERP est tenue par le XXL : arbresauxchats « Grand et XL », Amazon « arbre à chat xxl », petrebels « XXL », zooplus « XXL », idealo « XXL ». Le nôtre pèse 15-20 kg quand le XXL du marché en pèse 77. Viser la requête reviendrait à promettre un objet qu'on n'a pas, et le mot XXL est interdit en fiche tant que le sourcing lourd n'est pas prouvé (`_index`, risque 2). Relevé 2026-08-30 |
-| `arbre a chat design` | 4 400 (SD 26) | Intention **Informational** dans la graphie sans accents. Ne convertit pas. Peut devenir un guide, jamais une collection |
-| `arbre a chat xxl` | 2 400 | Description fausse : le XXL du marché pèse 77 kg avec des poteaux de 15 à 20 cm de diamètre, le nôtre 15 à 20 kg. Interdit par le gate, pas par le SEO |
+| `arbre a chat design` | 4 400 (SD 26) | Intention **Informational** dans la graphie sans accents. Ne convertit pas. Peut devenir un guide, jamais une collection. **Devenu le guide `/blogs/conseils/arbre-a-chat-design` le 2026-09-20 (§ 16). La collection reste interdite.** |
+| `arbre a chat xxl` | 2 400 | Description fausse : le XXL du marché pèse 77 kg avec des poteaux de 15 à 20 cm de diamètre, le nôtre 15 à 20 kg. Interdit par le gate, pas par le SEO . **Re-testé le 2026-09-20 pour le blog : SERP 100 % collections marchandes, zéro page éditoriale. Fermé au contenu aussi (§ 16.2)** |
 
 ## 3. Ce que porte `/collections/arbres-a-chat` : tranché le 2026-08-30
 
@@ -753,3 +753,137 @@ Dix `articleCreate` sans erreur, `isPublished: false` avec `publishDate` futur, 
 **Ce que le lot n'a pas fait, et pourquoi.** Aucune image nouvelle n'a été générée : les 87 webp du lot sections couvrent les dix emplacements, et chacune a été regardée avant d'écrire son `alt`. Aucun prix concurrent n'a été recopié sans sa date. Aucun avis client n'a été inventé, et sur Temu comme sur Petrebels la page dit en toutes lettres que nous n'avons pas testé le produit.
 
 **Prochain point de décision, inchangé** : le relevé Search Console à 30 jours du lot 1, vers le 2026-10-04. C'est lui qui dira si ces vingt pages captent, et sur quelles requêtes il faut renforcer plutôt que produire.
+
+---
+
+## 16. Le lot 4 de sept guides : cinq navigationnelles de plus, deux requêtes de fond (2026-09-20)
+
+Demande de Raji le 2026-09-20 : sept nouveaux articles programmés à la suite du lot 3, travail de cannibalisation refait, reprise de mots-clés **navigationnels concurrents** pour capter leur volume, et **l'année dans le titre**. Recadrage en cours de passe : *« garde des mots-clés sur mon site, pour avoir des trucs spécialisés »*, appliqué au tri des PAA (voir § 16.6).
+
+Les sept titres portent tous `en 2026`. Le lot 3 ne le faisait pas.
+
+### 16.1 Volumes relevés le 2026-09-20, Ubersuggest FR locId 2250, sans accents
+
+| Requête tête | Volume | SD | Grappe mesurée | Verdict |
+|---|---|---|---|---|
+| `arbre a chat design` | **4 400** | 26 | + `luxe` 90, `pas cher` 90, `bois` 70, `japonais` 50, `japonais` et `scandinave` 20 | **retenu**, article 6 |
+| `arbre a chat feandrea` | **880** | 19 | + `feandrea` 1 000, `feandrea arbre à chat` 1 000, graphie accentuée 260, `xxl` 90, `site officiel` 90 : **grappe ~3 400** | **retenu**, article 1, meilleure grappe du lot |
+| `arbre a chat b&m` | **720** | 26 | `arbre a chat b m` 720 est la même ligne après normalisation | **retenu**, article 2 |
+| `arbre a chat zooplus` | **720** | 17 | | **retenu**, article 3 |
+| `arbre a chat leclerc` | **590** | 19 | + `promo` 20, `leclerc animaux` 40, `leclerc 20 €` 20 | **retenu**, article 4 |
+| `arbre a chat solide` | **590** | 21 | + `grand` 70, `maine coon` 30, `et design` 10 | **retenu**, article 7 |
+| `arbre a chat animalis` | **480** | 16 | | **retenu**, article 5 |
+| `arbre a chat amazon` | 2 900 | 25 | | **écarté** : SERP 10/10 amazon.fr, relevé refait le 20/09. Confirme le § 15.1 |
+| `arbre a chat xxl` | 2 400 | | | **écarté** : SERP 100 % collections marchandes, **zéro page éditoriale**. Et le gate XXL du `_index` tient |
+| `arbre a chat pas cher` | 4 400 | 34 | | **écarté** : SERP 100 % enseignes et marketplaces, zéro éditorial. Le § 9.4 tenait pour une autre raison, la SERP le confirme pour celle-ci |
+| `arbre a chat maxi zoo` | 1 900 | 16 | | **écarté** : 8 URL sur 10 sont maxizoo.fr, relevé refait |
+| `arbre a chat cdiscount` | 720 | 23 | | **écarté** : 9 URL sur 10 sont cdiscount.com |
+| `combien de temps vit un chat` | 3 600 | 22 | | **écarté ce tour** : AI Overview en tête, SPA 63, Figaro 93, Wikipédia. Terrain média lourd, et lien produit indirect |
+| `arbre a chat zoomalia` / `noz` / `carrefour` / `songmics` / `truffaut` | 260 / 170 / 170 / 90 / 260 | | | écartés : volume sous le plancher pour une page dédiée |
+| `arbre a chat kerbl` / `vidaxl` | 40 / 50 | 36 | | écartés : volume nul |
+| `les arbres aux chats` | 90 | 34 | | écarté : la marque du concurrent n°1 ne pèse que 90 recherches |
+| `arbre a chat occasion` | 170 | 19 | | écarté : intention seconde main, aucune page à nous |
+| `meilleur arbre a chat` | 210 | 14 | | écarté : recouvre les FAQ déjà en ligne sur six articles |
+
+### 16.2 Les SERP lues avant de choisir
+
+La règle du § 15.2 reste la même : **une requête de marque n'est jouable que si une page tierce y figure déjà**.
+
+| Requête | Occupants du top 10 | Place pour nous |
+|---|---|---|
+| `arbre a chat feandrea` | amazon.fr (DA 93), songmics.fr (DA 27), **feandreafr.com DA 10**, idealo, but.fr, **le-feandrea.fr DA 6**, youtube « avis », cdiscount, zooplus, manomano | **oui** : deux sites affiliés à DA 10 et DA 6 tiennent des positions |
+| `arbre a chat b&m` | bmstores.fr ×4 (DA 43), tiktok ×2, facebook ×2, instagram, cdiscount | **oui** : zéro page éditoriale, trou complet, même profil que Temu |
+| `arbre a chat zooplus` | zooplus.fr ×4, idealo (DA 67), bitiba, amazon, leguide, meilleurvendeur (DA 28), **wanekat.fr DA 16 éditorial**, zoo-mania DA 6 | oui : terrain de comparateurs, une page éditoriale y tient déjà |
+| `arbre a chat leclerc` | e.leclerc ×5 (DA 76), facebook, **pause-maison.ouest-france (DA 93) en position 5**, brico.leclerc-langon DA 23, instagram, leclercbrico DA 25 | **oui** : une page de presse en position 5, même schéma que Gifi |
+| `arbre a chat animalis` | animalis.com ×4 (DA 52), facebook, reddit, puis **deeplearning.ai, arte.tv, ultrapremiumdirect, lapsa-lab** | **oui** : la SERP dégénère en hors-sujet après la position 7, signe d'une requête affamée de pages pertinentes |
+| `arbre a chat design` | griffedamour (DA 22) pos 1, dog-and-cat-design (DA 29), animalis, arbresauxchats, pinterest, **chadorearbreachat DA 6 pos 9**, **notreloft DA 46 « 29 arbres à chat et meubles design »**, **jardiland « 5 arbres à chat design »**, catit, lozamo | **oui** : le format éditorial est explicitement récompensé, deux listicles dans le top 11 |
+| `arbre a chat solide` | arbresauxchats pos 1, animalis, griffedamour, petrebels, **feli-nature.com DA 11 avec un ARTICLE DE BLOG en position 7**, instagram, amazon, youtube « TOP 5 2026 », truffaut, maxizoo | **oui** : un blog à DA 11 tient la position 7 |
+| `arbre a chat amazon` | amazon.fr ×10 | **non** |
+| `arbre a chat xxl` | zooplus, arbresauxchats, petrebels, cattree, wanimo, idealo, maxizoo, cdiscount, pinterest, amazon : **que des collections** | **non** |
+| `arbre a chat pas cher` | gifi, animalis, e.leclerc, zoomalia, idealo, maxizoo, cdiscount, facebook, truffaut, but | **non** |
+
+### 16.3 Contrôle de cannibalisation, méthode du § 4 appliquée aux 7 nouvelles pages
+
+**Un, normalisation.** Les sept requêtes tête, sans accents et au singulier, ne se confondent avec aucune ligne du § 1, aucune page produit, ni aucune des 20 URL déjà créées. Deux cas demandent un mot :
+
+- `arbre a chat b&m` et `arbre a chat b m` sont **une seule ligne**, pas deux pages. Ubersuggest les compte séparément à 720 chacune, la normalisation les fusionne.
+- `arbre a chat design` figurait au **§ 2 comme écartée** (4 400, SD 26, intention Informational) avec la mention « peut devenir un guide, jamais une collection ». La ligne est donc **honorée, pas renversée** : elle devient un guide, et la collection reste interdite.
+
+**Deux, ce que le domaine consomme.** `chateliers.com` ne porte aucun terme de marque concurrente ni le mot design. Sans effet.
+
+**Trois, recouvrement de SERP mesuré, domaines communs sur le top 10 :**
+
+| Paire testée | Communs | % | Verdict |
+|---|---|---|---|
+| `feandrea` × `zooplus` | amazon, idealo | 20 % | deux pages |
+| `feandrea` × `b&m` | cdiscount | 10 % | deux pages |
+| `b&m` × `leclerc` | facebook, instagram | 20 % | deux pages |
+| `b&m` × `arbre a chat temu` (en ligne) | tiktok | 10 % | deux pages |
+| `b&m` × `arbre a chat action` (en ligne) | instagram, facebook, cdiscount | 30 % | deux pages, différenciation § 16.4 |
+| `leclerc` × `arbre a chat gifi` (en ligne) | facebook, pause-maison.ouest-france, instagram | 30 % | deux pages, différenciation § 16.4 |
+| `animalis` × `design` | animalis.com | 10 % | deux pages |
+| `design` × `solide` | arbresauxchats, animalis, griffedamour | **30 %** | deux pages, la plus haute du lot |
+| `design` × `arbre a chat` (accueil) | animalis, arbresauxchats | 20 % | pas de conflit avec l'accueil |
+| `design` × `arbre a chat bois` (`/collections/arbres-a-chat`) | animalis, arbresauxchats | 20 % | pas de conflit avec la collection |
+| `solide` × `arbre a chat bois` (collection) | feli-nature, animalis, arbresauxchats | 30 % | deux pages |
+| `solide` × `arbre a chat maine coon` (en ligne) | arbresauxchats, petrebels, amazon | 30 % | deux pages, différenciation § 16.4 |
+| `zooplus` × `arbre a chat trixie` (programmé) | amazon, idealo | 20 % | deux pages |
+| `feandrea` × `arbre a chat petrebels` (programmé) | amazon, idealo | 20 % | deux pages |
+
+Aucune paire n'approche les seuils du corpus (6/10, ou environ 8/10). **Quatre paires à 30 %** sont traitées par la donnée, pas par le hasard : § 16.4.
+
+### 16.4 Ce qui empêche les sept pages de se ressembler
+
+Chaque page porte des **cotes publiées différentes**, relevées le 2026-09-20 sur le site de la marque, et pose une question différente. Aucun chiffre n'est estimé.
+
+| Page | Donnée d'ancrage relevée | Question propre | Source |
+|---|---|---|---|
+| Feandrea | `PCT02` 50 × 50 × 141 cm, poteaux ø 11,5 cm, **18,8 kg**, **charge statique 83 kg** · `PCT003` 50 × 50 × 160 cm, ø 11,1 cm, **22,6 kg**, **charge 105 kg**, sisal ø 5,6 mm · `PCT01` 70 × 60 × 107 cm, ø 8,6 cm, **26,6 kg**, **tube en carton déclaré dans les matériaux** | que vaut une charge annoncée, et pourquoi le 107 cm pèse plus que le 160 | songmics.fr |
+| B&M | `multi-niveaux` 40 × 40 × 110 cm, 29,99 € · `XL aire de jeu` **105 × 40 × 171 cm**, 59,99 € · `peluche` 60 × 40 × 165 cm, 69,99 € · éco-part 0,56 € sur les trois, **aucun poids** | le rapport hauteur sur la plus petite cote de base : 2,75, 4,1, 4,3 | bmstores.fr |
+| Zooplus | **355 références** sur la seule tranche « grand modèle » · Magnolia XL 178,99 € **4,5/5 sur 1 996 avis** · Magnolia XL Plus 185,99 € 1 602 avis · La Digue III 93,99 € 1 853 avis · Amaryllis L 157,99 € 767 avis · Cat's Flower 82,99 € **3,9/5** sur 212 · Laguna 126,99 € 79 avis · housses **Oeko-Tex lavables** | lire le volume d'avis avant la note, et ce que 355 références coûtent à l'acheteur | zooplus.fr |
+| Leclerc | Marque Repère « Tous mes amis » **110 × 48 × 48 cm**, particule de bois + sisal + polyester, **39,90 €** · opération magasin **19,90 € du 29/06 au 12/07/2026** · une page de presse annonce 12 € dans le réseau · livraison 4,90 à 7,90 € | pourquoi le prix varie du simple au triple dans un groupement d'indépendants | e.leclerc |
+| Animalis | `Karla XL` 165 × 50 × 60 cm, poteaux **ø 7 cm**, **22,9 kg**, 168,99 € · `Saaga XL` 175 × 60 × 60 cm, **ø 12 cm**, **29 kg**, peluche **450 g/m²**, 198,99 € · `Sanka` 110 × 50 × 60 cm, 108,99 €, poids absent | ce que coûte la stabilité en euros par kilo : 4,92 €/kg entre les deux XL | animalis.com |
+| design | `dog-and-cat-design` The Sanctuary 120 cm 300 €, The Companion 170 cm hêtre 450 €, The Explorer 220 cm 600 €, The Visionary 270 cm 750 € · `griffedamour` 85,90 à 354 € · `Ch'adore` 120 et 175 cm, bois naturel, fabrication française | le prix au centimètre est **constant à ~2,70 €** sur tout le haut de gamme | trois boutiques |
+| solide | synthèse des huit relevés : Lidl 1,4 kg · Leclerc sans poids · Saaga 29 kg ø 12 · Feandrea 22,6 kg ø 11,1 · Karla 22,9 kg ø 7 · B&M sans poids · **Chateliers 184 cm, 10 kg, rapport 4,3** · Petrebels 77 kg ø 15 | trois calculs : hauteur/base, kg par cm, diamètre de poteau | huit catalogues |
+
+**Le gate HALAL sur ce lot.** Aucune page n'invente un défaut. Elles publient les cotes des marques, elles disent quand la marque ne publie rien, et elles nomment ce que la marque fait mieux que nous : les **housses lavables Oeko-Tex de Zooplus**, face à nos housses qui ne se retirent pas. L'article `solide` applique sa propre grille à nos produits et **écrit que notre 184 cm affiche 4,3 et 0,054 kg/cm, donc qu'il exige une fixation**. Aucun avis client inventé, aucun test que nous n'avons pas fait, aucun prix sans date.
+
+### 16.5 Le lot, tel que créé le 2026-09-20
+
+Un article par jour, du 23 au 29 septembre, à une heure tirée entre 9 h et 18 h Paris. Sept `articleCreate` sans erreur, `isPublished: false` avec `publishDate` futur. Les sept URL rendent **404**, vérifié en HEAD juste après création. Le blog Conseils passe de 20 à **27 articles**, dont 10 programmés.
+
+| # | Handle | Requête portée | Mise en ligne (Paris) | Mots | Collection | Produit en carte |
+|---|---|---|---|---|---|---|
+| 1 | `arbre-a-chat-feandrea` | `arbre a chat feandrea` | mar. 23 sept. 10 h 36 | 2 127 | arbres-a-chat | 184 cm |
+| 2 | `arbre-a-chat-b-m` | `arbre a chat b&m` | mer. 24 sept. 15 h 47 | 2 100 | arbres-a-chat | compact |
+| 3 | `arbre-a-chat-zooplus` | `arbre a chat zooplus` | jeu. 25 sept. 9 h 52 | 2 036 | arbres-a-chat | 170 cm |
+| 4 | `arbre-a-chat-leclerc` | `arbre a chat leclerc` | ven. 26 sept. 17 h 18 | 2 051 | arbres-a-chat | nid fermé |
+| 5 | `arbre-a-chat-animalis` | `arbre a chat animalis` | sam. 27 sept. 12 h 29 | 2 034 | arbres-a-chat | Le Massif |
+| 6 | `arbre-a-chat-design` | `arbre a chat design` | dim. 28 sept. 14 h 05 | 2 026 | **arbres-muraux** | parcours mural 5 éléments |
+| 7 | `arbre-a-chat-solide` | `arbre a chat solide` | lun. 29 sept. 11 h 41 | 2 030 | arbres-a-chat | sol-plafond |
+
+**Contrôles passés avant création** : harnais `verif_articles_lot2.py` sur `articles/lot4.json` **7/7** · **35 questions de FAQ, zéro doublon** contre les 112 déjà en ligne ni entre elles · tous les `produit_encart` et toutes les collections existent et sont en ligne · **aucun lien interne mort** · zéro tiret cadratin · kickers vérifiés (FEANDREA, B&M, CATALOGUE, LECLERC, ANIMALIS, DESIGN, SOLIDE).
+
+### 16.6 Les PAA : Google a captché trois fois, et le tri a été recadré
+
+`_Scripts/paa_google.py` a rendu `/sorry/` à la première requête de la session, puis a fonctionné après une heure de pause, puis a re-captché. **Quatre sessions ont été nécessaires** pour 24 requêtes. Firecrawl sur une URL google.fr est refusé par toutes ses machines, Bing ne rend aucun bloc de questions en français sur ces requêtes.
+
+Recadrage de Raji en cours de passe : les PAA de `marque repère leclerc` ramenaient des yaourts, de la viande et Michel-Édouard Leclerc, celles de `éco-participation` du droit fiscal, celles de `b&m animalerie` des chiens au McDonald's. **Toutes écartées.** Seules sont retenues les questions qui parlent d'arbre à chat, ou de l'enseigne **en tant que vendeur d'arbre à chat**. Les quatre questions Marque Repère conservées sur l'article Leclerc sont répondues sur l'arbre à chat, jamais sur le reste du catalogue de l'enseigne.
+
+Bruit filtré, comme au § 15.6 : les « 0.5 » du filtre interactif de Google, « Quelles sont les 5 choses à ne jamais faire à son chat ? » (appât), « Comment le chat dit-il je t'aime ? », et les questions qui n'ont aucun rapport avec le produit.
+
+### 16.7 Images : sept photos Pexels, gate halal passé à l'œil
+
+Les 87 webp de sections sont déjà utilisés en image à la une sur les 20 articles existants. Sur proposition de Raji, sept photos ont été prises sur **Pexels**, énumérées par Firecrawl puis téléchargées avec un en-tête navigateur (l'accès sans `User-Agent` rend 403). **102 candidates réduites à 7**, regardées une par une sur planches de contrôle : aucune personne visible sur aucune des sept, chats et objets uniquement. Converties en webp 1600 × 900, de 64 à 187 Ko, téléversées dans Shopify Files sous le préfixe `ch-l4-`.
+
+### 16.8 Definition of done du lot 4
+
+- [x] 7 requêtes tête relevées Ubersuggest FR locId 2250, sans accents, le 2026-09-20
+- [x] 10 requêtes écartées avec leur raison, dont 3 par lecture de SERP refaite
+- [x] SERP lues avant de choisir, règle « une page tierce doit déjà y figurer » appliquée
+- [x] Cannibalisation : normalisation, domaine, 14 paires de recouvrement mesurées
+- [x] 4 paires à 30 % différenciées par la donnée, pas par le hasard
+- [x] Gate HALAL : ce que le concurrent fait mieux est écrit, notre propre faiblesse aussi
+- [x] Harnais 7/7, 35 FAQ sans doublon, zéro lien mort
+- [x] Créés et programmés du 23 au 29 septembre, 404 vérifiés
+- [ ] Relevé Search Console à 30 jours, vers le 2026-10-23, pour savoir lesquelles captent
