@@ -116,10 +116,11 @@ def main():
     if not ecrire:
         print("Essai a blanc. Relancer avec --ecrire.")
         return 0
-    if not a_faire:
-        print("Rien a faire.")
-        return 0
-
+    # Pas de sortie anticipee quand il n'y a rien a televerser : RETIRER une
+    # photo de la revue ne donne rien a televerser non plus, et c'est pourtant
+    # le cas ou urls.json doit etre reecrit. Le 20/09, une photo montrant un
+    # autre article est restee en ligne pour cette raison, alors qu'elle avait
+    # bien ete sortie de retenues.json.
     ids = {}
     for h, f in a_faire:
         chemin = PHOTOS / h / f
@@ -141,7 +142,7 @@ def main():
 
     # fileCreate rend le fichier en UPLOADED : son url n'existe qu'une fois READY.
     noeuds = {}
-    for _ in range(40):
+    for _ in range(40 if ids else 0):
         time.sleep(3)
         r = gql(LIRE, {"ids": list(ids.values())})
         noeuds = {n["id"]: n for n in r["data"]["nodes"] if n}
@@ -151,7 +152,8 @@ def main():
             break
         print(f"  {len(restants)} fichier(s) pas encore READY", flush=True)
     else:
-        raise SystemExit("ARRET : des fichiers ne sont pas passes READY en 2 min")
+        if ids:
+            raise SystemExit("ARRET : des fichiers ne sont pas passes READY en 2 min")
 
     for (h, f), i in ids.items():
         deja.setdefault(h, {})[f] = noeuds[i]["image"]["url"]

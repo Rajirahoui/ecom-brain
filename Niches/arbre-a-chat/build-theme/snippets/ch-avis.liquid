@@ -103,9 +103,16 @@
           `avis_televerser.py` classe les photos d'une fiche par leur definition
           UTILE dans ce cadre, min(largeur, hauteur x 3/4), donc les plus nettes
           tombent sur les premieres cartes.
+
+          Le srcset ne propose PAS de candidat a 280 px. Il en portait un le
+          20/09, et Chrome le decodait avant d'avoir reevalue la largeur reelle
+          de la carte : l'image restait a 280 px de source dans un cadre qui en
+          demande 560, donc molle, alors que currentSrc annonçait bien 560. Un
+          candidat a 280 ne sert de toute façon qu'un ecran a densite 1, que
+          plus aucun telephone n'a. Le pire cas est desormais 560.
         {%- endcomment -%}
         <img src="{{ a.photo }}&width=560"
-             srcset="{{ a.photo }}&width=280 280w, {{ a.photo }}&width=560 560w, {{ a.photo }}&width=750 750w"
+             srcset="{{ a.photo }}&width=560 560w, {{ a.photo }}&width=750 750w"
              sizes="(max-width: 767px) 280px, 296px"
              alt="Photo d'un acheteur du même produit chez notre fournisseur"
              width="280" height="373" loading="lazy" decoding="async"
