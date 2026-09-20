@@ -13,7 +13,15 @@ Deux garde-fous dans le comptage :
   - un produit sans note n'entre pas dans le releve, et le theme n'affichera
     donc aucune etoile sur sa fiche.
 
-Usage : python3 avis_collecte.py            releve et ecrit
+Profondeur : une page du fournisseur porte vingt avis. Tant que le bloc n'en
+affichait que trois, une page suffisait. Le 20/09 il passe a six cartes sans la
+moindre reserve dans le texte, et deux fiches ne suivaient plus : le nid ferme
+n'offrait que deux avis exploitables sur vingt, le hamac mural un seul sur sept.
+`--pages` va chercher les suivantes. Les statistiques, elles, ne viennent que de
+la premiere page, seule qui les porte.
+
+Usage : python3 avis_collecte.py            releve et ecrit (une page)
+        python3 avis_collecte.py --pages 6  six pages par fiche
         python3 avis_collecte.py --montrer  affiche sans ecrire
 """
 import json
@@ -32,7 +40,7 @@ SORTIE = RACINE / "avis"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 API = ("https://feedback.aliexpress.com/pc/searchEvaluation.do"
-       "?productId={ref}&lang=fr_FR&country=FR&page=1&pageSize=20"
+       "?productId={ref}&lang=fr_FR&country=FR&page={page}&pageSize=20"
        "&filter=all&sort=complex_default")
 
 # handle Shopify -> reference fournisseur.
@@ -69,10 +77,30 @@ REFS = {
 }
 
 
-def interroger(ref):
-    req = urllib.request.Request(API.format(ref=ref), headers={
+def interroger(ref, page=1):
+    req = urllib.request.Request(API.format(ref=ref, page=page), headers={
         "User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9"})
     return json.loads(urllib.request.urlopen(req, timeout=30).read())
+
+
+def fusionner(pages):
+    """Concatene les avis de plusieurs pages en ecartant les doublons.
+
+    La cle est le texte normalise, la meme que `avis_utiles` emploie a
+    l'interieur d'une page : le fournisseur repete parfois un avis d'une page
+    sur la suivante, et publie tel quel il occuperait deux des six cartes.
+    L'ordre des pages est conserve : le fournisseur classe par pertinence, on
+    ne rebat pas ses cartes.
+    """
+    out, vus = [], set()
+    for page in pages:
+        for a in page:
+            cle = " ".join(a["texte"].split()).lower()
+            if cle in vus:
+                continue
+            vus.add(cle)
+            out.append(a)
+    return out
 
 
 def statuts():
@@ -82,6 +110,7 @@ def statuts():
 
 def main():
     montrer = "--montrer" in sys.argv
+    pages_max = int(sys.argv[sys.argv.index("--pages") + 1]) if "--pages" in sys.argv else 1
     etat = statuts()
     produits, total_n, total_pondere = {}, 0, 0.0
     refs_comptees = set()
@@ -104,7 +133,21 @@ def main():
         if st["notes"] == 0:
             sans_note.append(handle)
             continue
-        produits[handle] = {"ref": ref, **st, "avis": avis_utiles(rep)}
+        # La premiere page porte les statistiques ; les suivantes n'apportent
+        # que des avis. Une page vide arrete la fiche : le fournisseur a rendu
+        # tout ce qu'il avait.
+        lots = [avis_utiles(rep)]
+        for p in range(2, pages_max + 1):
+            time.sleep(0.8)
+            try:
+                lot = avis_utiles(interroger(ref, p))
+            except Exception as e:  # noqa: BLE001
+                print(f"  {handle} page {p} : {e!r}, on s'arrete la pour cette fiche")
+                break
+            if not lot:
+                break
+            lots.append(lot)
+        produits[handle] = {"ref": ref, **st, "avis": fusionner(lots)}
         # L'agregat compte les ANNONCES, pas les fiches. Les quatre poteaux de
         # rechange partagent une seule annonce : compter ses 62 notes quatre
         # fois gonflerait le chiffre du heros de 186 avis qui n'existent pas.
@@ -146,4 +189,5 @@ def main():
     return 0
 
 
-sys.exit(main())
+if __name__ == "__main__":
+    sys.exit(main())

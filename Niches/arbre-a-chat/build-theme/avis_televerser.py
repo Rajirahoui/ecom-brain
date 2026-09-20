@@ -64,6 +64,24 @@ def largeur(chemin):
     return 0
 
 
+def definition_utile(chemin):
+    """Largeur reellement servie une fois la photo posee dans le cadre 3/4 de
+    la carte. Une photo paysage y perd ses cotes : c'est alors sa HAUTEUR qui
+    plafonne la definition, pas sa largeur. Trier sur la largeur nue mettrait
+    un 1000x783 devant un 750x1000, alors qu'il rend 587 px utiles contre 750.
+    Sert au TRI seulement ; le nom du fichier porte toujours la largeur native.
+    """
+    r = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", str(chemin)],
+                       capture_output=True, text=True)
+    w = h = 0
+    for ligne in r.stdout.splitlines():
+        if "pixelWidth" in ligne:
+            w = int(ligne.split()[-1])
+        if "pixelHeight" in ligne:
+            h = int(ligne.split()[-1])
+    return min(w, h * 3 // 4)
+
+
 def deposer(cible, chemin):
     """POST multipart vers la cible signee, sans dependance externe."""
     limite = "----chateliers"
@@ -84,9 +102,10 @@ def main():
     refaire = "--refaire" in sys.argv
     retenues = {k: v for k, v in json.loads(RETENUES.read_text()).items()
                 if not k.startswith("_")}
-    # La plus large d'abord, le nom en second pour que deux photos de meme
-    # largeur gardent un ordre stable d'un passage a l'autre.
-    retenues = {h: sorted(fs, key=lambda f: (-largeur(PHOTOS / h / f), f))
+    # La plus nette d'abord dans le cadre de la carte, le nom en second pour que
+    # deux photos de meme definition gardent un ordre stable d'un passage a
+    # l'autre.
+    retenues = {h: sorted(fs, key=lambda f: (-definition_utile(PHOTOS / h / f), f))
                 for h, fs in retenues.items()}
     deja = {} if refaire else (json.loads(URLS.read_text()) if URLS.exists() else {})
     a_faire = [(h, f) for h, fs in retenues.items() for f in fs

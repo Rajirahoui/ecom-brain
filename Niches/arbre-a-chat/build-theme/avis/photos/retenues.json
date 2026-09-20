@@ -1,6 +1,12 @@
 {
- "_comment": "Revue a l'oeil du 18/09, troisieme passe. Deux regles, dans cet ordre. 1) Aucune personne : une acheteuse apparait sur e9cc076359 (fiche 184), deux autres sur 40878dc0c7 et c8584d4c28, un torse sur 01ebe79905 (compact), des jambes sur dee8fde5ad, des mains sur 7ead603ecb et 6d747430e2 (jouet) et 946dbb0297 (nid). 2) La photo montre l'ARTICLE de la fiche : sont sorties une notice de montage (5baae698c8), un smiley (9228ffd7c2e), une image abstraite violette (a58191d2e8), un chat sur un plaid sans produit (3b19c8ab56), et des colis sous film qui ne montrent rien (0fafaebed2, 3d774d27d7, 2905f30860). Le coloris peut differer de celui vendu : le fournisseur vend plusieurs teintes sous une seule annonce, et la section le dit sous les cartes. Les teintes franches (rose, bleu, rouge) restent ecartees, elles se lisent comme un autre produit. herbe-a-chat-sechee n'a AUCUNE photo retenue : les acheteurs photographient un pot en plastique de marque quand la fiche vend un sachet kraft, ce qui est un ecart d'emballage, pas de teinte.",
+ "_comment": "Revue a l'oeil du 18/09, troisieme passe. Deux regles, dans cet ordre. 1) Aucune personne : une acheteuse apparait sur e9cc076359 (fiche 184), deux autres sur 40878dc0c7 et c8584d4c28, un torse sur 01ebe79905 (compact), des jambes sur dee8fde5ad, des mains sur 7ead603ecb et 6d747430e2 (jouet) et 946dbb0297 (nid). 2) La photo montre l'ARTICLE de la fiche : sont sorties une notice de montage (5baae698c8), un smiley (9228ffd7c2e), une image abstraite violette (a58191d2e8), un chat sur un plaid sans produit (3b19c8ab56), et des colis sous film qui ne montrent rien (0fafaebed2, 3d774d27d7, 2905f30860). Le coloris peut differer de celui vendu : le fournisseur vend plusieurs teintes sous une seule annonce, et la section le dit sous les cartes. Les teintes franches (rose, bleu, rouge) restent ecartees, elles se lisent comme un autre produit. herbe-a-chat-sechee n'a AUCUNE photo retenue : les acheteurs photographient un pot en plastique de marque quand la fiche vend un sachet kraft, ce qui est un ecart d'emballage, pas de teinte. | Quatrieme passe, 20/09, pour passer le bloc de trois a six cartes : chaque carte porte une photo, il en faut donc six NETTES par fiche (560 px au moins, la carte en sert 280 sur un ecran dense). avis_photos_plus.py a explore six pages d'avis de plus. Retenues : six sur le Massif, six sur le sol-plafond, six sur le jouet. Ecartees, memes regles qu'au 18/09 : un carton marque Amazon (d5898c48aa), un autre modele a hamac rouge (a55ffbc62b), un modele gris (6fb7bb4af2), un gros plan ou l'arbre n'est pas lisible (f8a864fcdf), une vitre derriere laquelle des personnes se devinent (a144d32f4b), et six photos du jouet tenues a la main (b1c1be96ff, 86c6ef1e53, 338ede292e, e0c98ed8ac, de9eabc014, c9058cdb4c). Le nid ferme, le hamac mural et les poteaux n'ont rien rapporte de plus : leurs annonces n'ont pas d'autres photos exploitables. L'herbe a chat reste sans photo, pour la raison ecrite plus haut.",
  "le-massif": [
+  "8a85968952.jpg",
+  "e86642a570.jpg",
+  "71d8ba021e.jpg",
+  "e426fce6db.jpg",
+  "3c56d19818.jpg",
+  "79e7e61da5.jpg",
   "acb197de7a.jpg",
   "7c2334f8f7.jpg",
   "173709bd98.jpg",
@@ -32,12 +38,18 @@
   "053fc4e732.jpg"
  ],
  "arbre-a-chat-du-sol-au-plafond-5-niveaux": [
+  "9829c56966.jpg",
+  "d06d93b3df.jpg",
+  "3cb2181f41.jpg",
+  "745a4ae01c.jpg",
   "c5590f3c0b.jpg",
   "310c7b2b8a.jpg",
   "cf1a6af95f.jpg",
   "3c3fefcb2c.jpg",
   "043fe435f3.jpg",
-  "68132d725d.jpg"
+  "68132d725d.jpg",
+  "ee747815a1.jpg",
+  "978819ee3b.jpg"
  ],
  "arbre-a-chat-compact-2-configurations": [
   "8ab8cb6240.jpg",
@@ -49,8 +61,8 @@
   "081bfd065f.jpg"
  ],
  "arbre-a-chat-nid-ferme-entree-de-gamme": [
-  "51fc0fc686.jpg",
   "3cb6fee8b0.jpg",
+  "51fc0fc686.jpg",
   "445d70a18c.jpg",
   "083fdf28ef.jpg",
   "49dd8aad54.jpg",
@@ -61,15 +73,21 @@
   "5461974754.jpg"
  ],
  "hamac-mural": [
-  "032e6fafd8.jpg",
   "bdf2cf6483.jpg",
-  "c50046d527.jpg"
+  "c50046d527.jpg",
+  "032e6fafd8.jpg"
  ],
  "herbe-a-chat-sechee": [],
  "jouet-a-macher-a-lherbe-a-chat": [
+  "1c252e5fb9.jpg",
+  "fc1aa42bf3.jpg",
+  "a160b4540d.jpg",
+  "fed2107e03.jpg",
   "86c634aac5.jpg",
-  "d7d2752e7e.jpg",
-  "3333a6169b.jpg"
+  "1506cf9072.jpg",
+  "20601c9b29.jpg",
+  "3333a6169b.jpg",
+  "d7d2752e7e.jpg"
  ],
  "poteau-sisal-de-rechange": [
   "f6ac934082.jpg",
