@@ -8,6 +8,32 @@ updated: 2026-09-20
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-09-20] : les accordeons de specs deviennent une grille, et ce qu'on n'a pas copie au concurrent
+
+**Demande de Raji.** Analyser `chezneko.com/products/arbre-a-chat-xxl-beige`, un concurrent SEO, puis poser sur nos fiches un bloc de caracteristiques en cartes a la place de la prose des accordeons. Analyse d'abord, questions, maquette, prod : l'ordre a ete tenu.
+
+**Ce que le concurrent fait bien.** Sept lignes lisibles en trois secondes (dimensions et poids, diametre des poteaux, nombre de chats, type de chat, stabilite, entretien, montage), un vocabulaire de tri qui tranche (« Actif », « Jusqu'a 4 chats »), des bullets de buybox a un benefice par ligne, et un bloc Livraison chiffre sur place au lieu d'un renvoi vers une page.
+
+**Ce qu'on ne pouvait pas copier, et pourquoi.** Trois de ses sept lignes sont hors d'atteinte. La note `Stabilite 10.0/10, attribuee en interne par notre equipe` est un chiffre sans protocole : la mention « en interne » ne la sauve pas. Le `diametre des poteaux 9 cm` et la charge supportee ne sont publies par aucun fournisseur, notre propre tableau de sourcing l'ecrit depuis le 28/08, et la commande test qui les aurait mesures a ete annulee. Sa frise de livraison datee (`sept. 20 achat, 21-23 expedie, 26-29 livre`) suppose un delai constate : Payments est inactif, aucune expedition n'a jamais ete mesuree, nos trois delais sont en jeton.
+
+**Sa faute technique, qu'on evite.** Son bloc est du HTML colle a la main dans un champ, fiche par fiche : on trouve un `<link>` Google Fonts, un `<style>` et la webfont Tabler **a l'interieur du contenu produit**. 519 Ko servis contre 310 chez nous, et Google Fonts reimporte en plein corps de page, exactement le bug LCP tue en septembre. Notre bloc est un snippet unique, SVG en ligne, CSS dans la section.
+
+**Le vrai chantier n'etait pas le CSS, c'etait la donnee.** Sur 19 fiches, 7 seulement portaient `specs.dimensions`, en texte libre. Sept metachamps par produit ont ete crees et remplis pour les six arbres, **sans rien inventer** : chaque valeur vient d'un endroit deja publie par Chateliers, et sa provenance est ecrite dans `specs/grille-2026-09-20.json`, ou un test la refuse si elle manque.
+
+**La grille se raccourcit, elle n'avoue jamais.** Le 184 porte six axes, le Massif cinq, le 170 cinq, le compact cinq, le sol-plafond quatre, le nid ferme quatre. Un axe sans donnee ne produit pas de carte : pas de « non communique », regle Raji du 31/08.
+
+**Une incoherence attrapee au passage.** La maquette annoncait « 4 a 5 grands chats », l'annonce du fabricant relevee au sourcing. Or les benefices et la bande de cette meme fiche disent « deux chats, deux niches fermees ». Deux chiffres sur une page, c'est la contradiction traquee par l'audit du 15/09 : la carte dit desormais « Deux chats, une niche fermee chacun ».
+
+**Ce que les treize autres fiches sont devenues.** Rien. Le snippet ne rend rien quand les six axes sont vides, et l'appelant retombe alors sur les accordeons d'origine, au byte pres. Les etendre reviendra a remplir sept metachamps, sans toucher au code.
+
+**Trois pieges payes pendant l'execution.** `metafieldsSet` refuse une valeur vide, donc un axe absent se supprime au lieu de s'ecrire vide. Dans `ch-fiche-produit`, le mobile est en 16 px et le desktop en 15 px, l'inverse de ce qu'on attend : la distinction se lit au padding. Et surtout, `preview_theme_id` en URL ne suffit pas, Shopify le pose en cookie : le harnais lisait le theme **en ligne** en croyant lire l'apercu. Il lit maintenant l'id de theme ecrit dans chaque page et refuse d'avancer s'il ne correspond pas.
+
+**Controles.** `test_specs_grille.py` 8 verts, `verif_specs.py --live` 19 fiches conformes, dont les 13 du repli. Controle negatif passe avant publication : sur le theme non encore pousse, le harnais sort en echec sur les six arbres. `verif_avis.py --live` et `verif_gmc_theme.py --live --formules` restent a zero echec.
+
+**Deux trous SEO ouverts, chez eux comme chez nous.** Leur page affiche 4,7 et 1 147 avis sans `aggregateRating`, et cinq questions sans `FAQPage`. Nous non plus. `interdits.py` bannit `aggregateRating` tant qu'aucun client n'a ecrit ; le `FAQPage` reste a instruire.
+
+**Prochaine etape.** Le pave beige « Prepare a la commande » que Raji veut retirer de la fiche, mis de cote le 20/09. Plan : `Niches/arbre-a-chat/Plan — bloc Caracteristiques (2026-09-20)`.
+
 ## [2026-09-20] : le bloc avis passe à six cartes, et on ne coupe pas dans une citation
 
 **Demande de Raji.** Homogénéiser les photos du bloc avis (même taille, même position, environ 70 % de la carte), retirer des commentaires les phrases qui freinent, passer en carrousel, mobile d'abord. Maquette validée avant de toucher au thème : `https://claude.ai/artifact/BfXoz3jW2hLZ8LTyAZJmR5`.
