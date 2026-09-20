@@ -174,11 +174,16 @@
       </div>
       <div data-ch-bloc="accordeons" style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
         {%- if desc_reste != blank -%}<details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Description</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-desc-full" style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ desc_reste }}</div></details>{%- endif -%}
+        {%- capture specs_html -%}{%- render 'ch-specs', product: product -%}{%- endcapture -%}
+        {%- if specs_html != blank -%}
+        <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Caractéristiques</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary>{{ specs_html }}</details>
+        {%- else -%}
         {%- if dims != blank -%}
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Dimensions annoncées par le fabricant</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ dims }}</div></details>
         {%- endif -%}
         {%- if matieres != blank -%}
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Matières &amp; entretien</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ matieres }}</div></details>
+        {%- endif -%}
         {%- endif -%}
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a>.</div></details>
         <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 4px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 15px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
@@ -304,11 +309,16 @@
     </div>
     <div data-ch-bloc="accordeons" style="display: flex; flex-direction: column; border-top: 1px solid #E2D7C3;">
       {%- if desc_reste != blank -%}<details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Description</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div class="ch-desc-full" style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ desc_reste }}</div></details>{%- endif -%}
+      {%- capture specs_html -%}{%- render 'ch-specs', product: product -%}{%- endcapture -%}
+      {%- if specs_html != blank -%}
+      <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Caractéristiques</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary>{{ specs_html }}</details>
+      {%- else -%}
       {%- if dims != blank -%}
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Dimensions annoncées par le fabricant</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ dims }}</div></details>
       {%- endif -%}
       {%- if matieres != blank -%}
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Matières &amp; entretien</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">{{ matieres }}</div></details>
+      {%- endif -%}
       {%- endif -%}
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Livraison &amp; préparation à la commande</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Préparé à la commande. Le délai détaillé, préparation puis acheminement, est publié sur la <a href="/pages/livraison" style="color:#B4532A;">page Livraison</a>.</div></details>
       <details class="ch-det" style="border-bottom: 1px solid #E2D7C3; padding: 18px 2px; display: block;"><summary><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px;"><span style="font-size: 16px; font-weight: 700;">Retours : 30 jours satisfait ou remboursé</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0;"><path d="M6 9l6 6 6-6"></path></svg></div></summary><div style="font-size: 15px; line-height: 1.65; color: #5C4B3A; padding-top: 10px;">Quatorze jours de rétractation légale, étendus à trente jours satisfait ou remboursé. Procédure et adresse sur la page <a href="/pages/retours" style="color:#B4532A;">Retours et rétractation</a>.</div></details>
@@ -363,6 +373,22 @@ summary::-webkit-details-marker{display:none}
 .ch-pay-icon{height:24px;width:auto;display:block;border-radius:4px}
 .ch-det > summary svg{transition:transform .25s ease}
 .ch-det[open] > summary svg{transform:rotate(180deg)}
+.ch-specs{padding-top:14px}
+.ch-specs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ch-spec{background:#FDFBF7;border:1px solid #EDE3D3;border-radius:11px;padding:12px 13px}
+.ch-spec--full{grid-column:1/-1}
+.ch-spec-lab{display:flex;align-items:center;gap:7px;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#8A7860;font-weight:600;margin-bottom:5px}
+.ch-spec-lab svg{width:15px;height:15px;flex-shrink:0;color:#A08A6C}
+.ch-spec-val{font-size:14.5px;line-height:1.4;color:#2B1F14;display:block}
+.ch-specs-note{font-size:11.5px;color:#8A7860;font-style:italic;margin:12px 0 0;line-height:1.45}
+@media(max-width:749px){
+.ch-specs-grid{display:block}
+.ch-spec{background:none;border:none;border-radius:0;padding:11px 0;border-bottom:1px solid #F0E7D9;display:grid;grid-template-columns:20px 1fr;column-gap:9px;row-gap:2px}
+.ch-spec:last-child{border-bottom:none}
+.ch-spec-lab{grid-column:1/-1;display:grid;grid-template-columns:20px 1fr;column-gap:9px;align-items:center;text-transform:none;letter-spacing:0;font-size:13px;font-weight:400;margin-bottom:0}
+.ch-spec-val{grid-column:1/-1;margin-left:29px;font-weight:500}
+}
+
 #ChFicheRail::-webkit-scrollbar{display:none}
 .ch-bdl-liste p{margin:0 0 8px 0;font-size:14px;line-height:1.55;color:#5C4B3A}
 .ch-bdl-liste ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
