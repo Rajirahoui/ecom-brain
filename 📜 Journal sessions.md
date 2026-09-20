@@ -1,12 +1,36 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-18
+updated: 2026-09-20
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-09-20] : le bloc avis passe à six cartes, et on ne coupe pas dans une citation
+
+**Demande de Raji.** Homogénéiser les photos du bloc avis (même taille, même position, environ 70 % de la carte), retirer des commentaires les phrases qui freinent, passer en carrousel, mobile d'abord. Maquette validée avant de toucher au thème : `https://claude.ai/artifact/BfXoz3jW2hLZ8LTyAZJmR5`.
+
+**Le refus, et ce qu'on a fait à la place.** Raji demandait de supprimer des bouts de phrase du type « Cependant, les surfaces en bois sont très lisses, ce que tous les chats n'apprécient pas ». Couper dans une citation client est une fausse citation : gate HALAL du vault, et directive Omnibus, sanctionnable en France. Le rendu voulu s'obtient sans mentir, en **remplaçant l'avis par un autre avis vrai** du même fournisseur, mot pour mot. Cinq avis remplacés sur cette base.
+
+**Pour que le remplacement soit possible, il a fallu plus de matière.** `avis_collecte.py` ne lisait que la première page du fournisseur, soit vingt avis. Il sait paginer : le relevé du 20/09 porte 36 avis sur le Massif, 120 sur le 184 et le 170, 30 sur le nid fermé. `avis_photos_plus.py` a ramené 45 candidates photo, 18 retenues à la revue à l'œil : le Massif passe de 3 à 9 photos nettes.
+
+**Deux fiches ne suivent pas, et c'est un constat, pas un choix de présentation.** Le nid fermé n'offre que **2 avis** sans réserve sur 30 : les autres parlent de légèreté, de basculement, de fixation murale nécessaire, d'un mois de livraison. Le hamac mural en offre **1** sur 7, et ses trois photos plafonnent à 225 px utiles. Leurs blocs affichent donc 2 et 1 carte.
+
+**Ce que les contrôles ont attrapé, et que l'œil n'aurait pas vu.**
+- Un avis du Massif promettait « les gants offerts ». Aucune fiche, aucun sourcing ne promet de gants : attente non tenue, avis remplacé.
+- Un avis de l'herbe à chat décrivait un **pot**, quand la fiche vend un sachet kraft.
+- Deux avis renvoyaient à **leurs propres photos** (« le chat sur la photo pèse 8 kg »). Les photos étant appariées au hasard, ces avis faisaient mentir la page. D'où la nouvelle règle : **chaque carte reçoit la photo de son auteur** quand l'une des siennes a été retenue, le hasard ne servant que pour le reste. 16 cartes sur 59 sont dans ce cas, dont celle du hamac, ce qui la rend publiable.
+- Une **espace insécable** avait été remplacée par une espace normale dans une citation recopiée par un agent. Le texte posé vient désormais du relevé, jamais d'une transcription, et une assertion bloque au moindre écart.
+- `173709bd98` montrait **un autre article** que le Massif (niche à un trou sur un meuble blanc, hamac en toile). Elle était en ligne depuis le 18/09 : la règle « aucune personne » avait été vérifiée, la règle « c'est bien l'article » non.
+- `avis_televerser.py` sortait avant de reconstruire `urls.json` quand il n'y avait rien à téléverser. Or retirer une photo ne donne rien à téléverser non plus : la photo écartée restait affichée.
+
+**Deux erreurs de ma part, consignées parce qu'elles se répètent.** Importer `avis_collecte.py` l'exécutait (`sys.exit(main())` sans garde), ce qui a lancé une collecte non désirée. Et le harnais `verif_avis.py` a été écrasé au lieu d'être étendu, perdant quatre contrôles sur six ; restauré, il en porte neuf.
+
+**Mesuré sur la page servie, iPhone 390 × 844 :** six cartes de 508 px, photo à 1 px du haut dans chacune, 278 × 371 soit **73 % de la carte**, source 560 × 747. `verif_avis.py --live` : 0 échec sur neuf contrôles, 13 fiches.
+
+**Prochaine étape :** surveiller si les deux fiches pauvres méritent une autre annonce fournisseur, et décider si le desktop gagne des flèches (aujourd'hui, défilement natif seulement).
 
 ## [2026-09-18] : les photos d'avis reprises, et ce que leur netteté a révélé
 
