@@ -267,12 +267,34 @@ mutation($id: ID!, $files: [OnlineStoreThemeFilesUpsertFileInput!]!) {
 """
 
 
-def pousser(theme_id, fichier, contenu):
-    """Pousse un fichier. Refuse d'abord tout contenu que le garde signale : les
-    phrases retirees du site ne doivent jamais revenir par une passe perf."""
+def reintroduites(avant, apres, marqueurs):
+    """Les phrases que le patch FAIT REVENIR, pas celles qui etaient deja la.
+
+    Le garde de garde_gmc refuse toute phrase retiree du site, et c'est la bonne
+    regle pour un push depuis les fichiers locaux, restes a l'etat d'avant le
+    14/09. Une passe qui part du fichier EN LIGNE est un autre cas : une phrase
+    deja presente dans la source n'est pas reintroduite par nous, et la refuser
+    bloquerait la correction sans rien proteger. Exemple rencontre le 22/09 :
+    ch-mega-panneau.liquid porte « en sourcing » dans un {% else %} qui ne rend
+    rien tant que la collection a des produits, et le mot n'apparait sur aucune
+    page servie.
+
+    On compare donc les OCCURRENCES : une de plus qu'avant est une
+    reintroduction, autant qu'avant ne l'est pas."""
+    return [m for m in marqueurs if apres.count(m) > avant.count(m)]
+
+
+def pousser(theme_id, fichier, contenu, source=None):
+    """Pousse un fichier. Refuse tout marqueur que le patch ferait revenir.
+
+    Sans `source`, on retombe sur la regle stricte de garde_gmc, celle qui vaut
+    pour un push depuis les fichiers locaux."""
     from garde_gmc import MARQUEURS
 
-    trouves = [m for m in MARQUEURS if m in contenu]
+    if source is None:
+        trouves = [m for m in MARQUEURS if m in contenu]
+    else:
+        trouves = reintroduites(source, contenu, MARQUEURS)
     if trouves:
         raise RuntimeError("garde_gmc refuse %s : %s" % (fichier, trouves[:3]))
     data = _gql(
@@ -290,7 +312,7 @@ def pousser(theme_id, fichier, contenu):
 _M_DUPLIQUER = """
 mutation($id: ID!, $name: String) {
   themeDuplicate(id: $id, name: $name) {
-    theme { id name }
+    newTheme { id name }
     userErrors { field message }
   }
 }
@@ -306,7 +328,7 @@ def dupliquer(source_id, nom):
     erreurs = data["themeDuplicate"]["userErrors"]
     if erreurs:
         raise RuntimeError(str(erreurs))
-    neuf = data["themeDuplicate"]["theme"]["id"].rsplit("/", 1)[-1]
+    neuf = data["themeDuplicate"]["newTheme"]["id"].rsplit("/", 1)[-1]
     for _ in range(120):
         etat = _gql(_Q_THEME, {"id": "gid://shopify/OnlineStoreTheme/%s" % neuf})["theme"]
         if not etat.get("processing"):
@@ -353,7 +375,7 @@ def main(argv=None):
     cible = cible or a.source
 
     for nom, contenu in sorted(changes.items()):
-        pousser(cible, nom, contenu)
+        pousser(cible, nom, contenu, source=src[nom])
         print("   pousse   %s -> %s" % (nom, cible))
     print("\nTheme cible : %s" % cible)
     print("Controler le HTML servi, pas la relecture API. Un push peut rester")

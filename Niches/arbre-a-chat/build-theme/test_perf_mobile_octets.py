@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from perf_mobile_octets import appliquer, BASCULE  # noqa: E402
+from perf_mobile_octets import appliquer, BASCULE, reintroduites  # noqa: E402
 
 
 def test_appliquer_rend_le_contenu_inchange_si_aucun_patch_ne_vise_le_fichier():
@@ -135,6 +135,24 @@ def test_le_packshot_du_guide_est_dimensionne_et_lazy():
     assert '&width=380' in apres and '&width=800' in apres
     encore, n2 = appliquer('sections/ch-guide7.liquid', apres)
     assert n2 == 0 and encore == apres
+
+
+def test_le_garde_refuse_une_phrase_que_le_patch_introduit():
+    avant = '<p>texte propre</p>'
+    apres = '<p>texte propre, en sourcing</p>'
+    assert reintroduites(avant, apres, ['en sourcing']) == ['en sourcing']
+
+
+def test_le_garde_laisse_passer_une_phrase_deja_presente_avant_le_patch():
+    avant = '<p>{% if x %}a{% else %}en sourcing{% endif %}</p>'
+    apres = '<style>bascule</style>\n' + avant
+    assert reintroduites(avant, apres, ['en sourcing']) == []
+
+
+def test_le_garde_compte_les_occurrences_pas_seulement_la_presence():
+    avant = '<p>en sourcing</p>'
+    apres = '<p>en sourcing</p><p>en sourcing</p>'
+    assert reintroduites(avant, apres, ['en sourcing']) == ['en sourcing']
 
 
 def main():
