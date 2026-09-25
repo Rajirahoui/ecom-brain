@@ -27,8 +27,21 @@ from carrousel_solplafond import (  # noqa: E402  meme decor, meme typo, meme pi
     ATTENTE_MAX, PAS,
 )
 
-DOSSIER = NICHE / "assets" / "chat-g6-cactus"
 PRODUIT = NICHE / "refs" / "chat-g6-cactus" / "produit"
+
+# Deux coloris de base, vendus en DEUX FICHES distinctes depuis le 26/09 : chacune
+# montre SA base, sinon elle decrit un article que l'acheteur ne recevra pas.
+COLORIS = {
+    "vert": {"dossier": "chat-g6-cactus", "lock": "pawz-vert.webp",
+             "base": "the round base is covered in green plush"},
+    "jute": {"dossier": "chat-g6-cactus-jute", "lock": "pawz-jute.webp",
+             "base": "the round base is covered in tan jute coloured plush"},
+}
+DOSSIER = NICHE / "assets" / COLORIS["vert"]["dossier"]   # compatibilite medias_cactus.py
+
+
+def dossier_de(coloris):
+    return NICHE / "assets" / COLORIS[coloris]["dossier"]
 
 # La corde EST teinte en vert sur ce produit : le dire au moteur, et ne jamais
 # graver « sisal naturel » sur une fiche qui livre du vert.
@@ -76,7 +89,7 @@ NOTE = ("Cotes publiées par le fabricant sur son visuel de dimensions, relevé 
         "Le poids est celui annoncé, pas une pesée.")
 
 
-def consigne(slide, texte):
+def consigne(slide, texte, coloris="vert"):
     _cle, _f, _s, _lock, _t, vivant, scene = slide
     lignes = [
         "Use ONLY the attached images.",
@@ -89,7 +102,7 @@ def consigne(slide, texte):
     if vivant:
         lignes.append("Image 3 = a real photograph of a cat: copy its irregular fur, its undercoat, "
                       "its asymmetric whiskers and the photographic grain. One single cat.")
-    lignes += [f"Scene: {DECOR}.", scene]
+    lignes += [f"Scene: {DECOR}.", scene + " " + COLORIS[coloris]["base"] + "."]
     lignes.append(GRAVURE.format(texte=texte) if texte else "No text at all in the image.")
     lignes += [
         "Remove any brand name, logo, watermark or printed text coming from the attached images: "
@@ -100,13 +113,16 @@ def consigne(slide, texte):
     return " ".join(lignes)
 
 
-def generer(cles=None):
-    DOSSIER.mkdir(parents=True, exist_ok=True)
+def generer(coloris="vert", cles=None):
+    dossier = dossier_de(coloris)
+    dossier.mkdir(parents=True, exist_ok=True)
+    lock_couleur = COLORIS[coloris]["lock"]
     for slide in SLIDES:
         cle, fichier, scene, lock, texte, vivant, _s = slide
         if cles and cle not in cles:
             continue
-        sortie = DOSSIER / fichier
+        lock = lock_couleur
+        sortie = dossier / fichier
         if sortie.exists():
             print(f"  {cle} deja la, passe", flush=True)
             continue
@@ -120,7 +136,7 @@ def generer(cles=None):
         c.fil_neuf()
         avant = c.compte_rendus()
         c.joindre([str(r) for r in refs])
-        c.ecrire(consigne(slide, texte))
+        c.ecrire(consigne(slide, texte, coloris))
         c.envoyer()
         _ferme(c)
 
@@ -145,14 +161,15 @@ def generer(cles=None):
         time.sleep(5)
 
 
-def cotes():
+def cotes(coloris="vert"):
     """L'infographie des cotes, composee et non generee.
 
     Meme raison qu'au poteau de rechange : un chiffre grave par le moteur peut
     deriver, et une cote fausse est un mensonge au sens du gate HALAL.
     """
     from PIL import Image, ImageDraw, ImageFont
-    packshot = DOSSIER / "01-packshot-vert.png"
+    dossier = dossier_de(coloris)
+    packshot = dossier / ("01-packshot-vert.png" if coloris == "vert" else "01-packshot-jute.png")
     if not packshot.exists():
         raise SystemExit(f"l'infographie part du packshot, absent : {packshot}")
     cote = 1254
@@ -192,23 +209,24 @@ def cotes():
         d.text((x, yy), l, font=note, fill=(139, 124, 106))
         yy += int(cote * 0.023)
 
-    out = DOSSIER / "06-cotes.png"
+    out = dossier / "06-cotes.png"
     pl.save(out)
-    print(f"  cotes -> {out.name}  " + " · ".join(v for v, _ in COTES))
+    print(f"  {coloris} cotes -> {out.name}  " + " · ".join(v for v, _ in COTES))
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
+    coloris = next((x for x in a if x in COLORIS), "vert")
     if "--plan" in a:
         for cle, fichier, scene, lock, texte, vivant, _s in SLIDES:
-            etat = "OK " if (DOSSIER / fichier).exists() else "-> "
+            etat = "OK " if (dossier_de(coloris) / fichier).exists() else "-> "
             print(f"  {etat}{cle} {fichier:22s} scene={scene:16s} lock={lock:14s}"
                   f" chat={'oui' if vivant else 'non'}  {texte or '(sans texte)'}")
-        print(f"  {'OK ' if (DOSSIER / '06-cotes.png').exists() else '-> '}05 06-cotes.png"
+        print(f"  {'OK ' if (dossier_de(coloris) / '06-cotes.png').exists() else '-> '}05 06-cotes.png"
               "        rendue par code   " + " · ".join(v for v, _ in COTES))
     elif "--cotes" in a:
-        cotes()
+        cotes(coloris)
     elif "--generer" in a:
-        generer([x for x in a if x not in ("--generer",)] or None)
+        generer(coloris, [x for x in a if x not in ("--generer",) and x not in COLORIS] or None)
     else:
         raise SystemExit(__doc__)
