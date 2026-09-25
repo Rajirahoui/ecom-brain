@@ -392,3 +392,30 @@ guide retirées le 14/09. Il attrapait aussi `ch-off-guide-v3.webp`, la vignette
 `snippets/ch-formules.liquid` était refusé pour une image licite. Le marqueur nomme maintenant les
 deux versions retirées, `ch-off-guide.webp` et `ch-off-guide-v2`, et `test_garde_gmc.py` porte le
 contrôle de non-régression.
+
+### 10.5 Le panier réel, mesuré par une autre porte
+
+Le contrôle `verif_panier_formules.py` monte ses paniers par `/cart/add.js`, et Shopify bride cet
+endpoint : **HTTP 429 sur quatre tentatives espacées**, repli exponentiel jusqu'à 180 s, jamais
+passé. Un contrôle qu'on ne peut pas lancer ne protège rien.
+
+L'API Storefront applique les mêmes remises automatiques, parce que c'est le même moteur de prix.
+`verif_panier_storefront.py` monte donc un vrai panier par palier pack et lit
+`cost.totalAmount` plus les `discountAllocations` de chaque ligne. Résultat du 2026-09-25 :
+
+**16 paliers pack contrôlés, 1 ignoré, 0 écart.** Les deux paliers que la hausse a déplacés sont
+facturés au prix affiché : `le-massif/durable` à **311,40 €** et les quatre fiches poteau à
+**24,85 €**, herbe à chat remisée de 4,95 € par `CH-REMISE-PIECES`.
+
+> [!warning] Le panier refuse une ligne sans le moindre `userErrors`
+> Un composant en DRAFT n'est pas achetable par l'API Storefront. Sa ligne est écartée en
+> silence : `userErrors` reste vide, le panier se crée, et son total est celui des autres lignes.
+> Mesuré sur `arbre-a-chat-multi-niveaux-double-niche` : **2 lignes demandées, 1 rendue, panier à
+> 59,00 € contre 168,50 € annoncés.** Sans compter les lignes rendues, une ligne perdue se lit
+> comme un prix faux, et on irait chercher le défaut dans les remises. Le contrôle compte donc les
+> lignes avant de comparer le moindre montant, et écarte les paliers à composant DRAFT en les
+> nommant.
+
+Ce qui reste non mesuré : le passage en caisse. Aucun moyen de paiement n'est configuré sur la
+boutique, donc le montant réellement encaissé n'est toujours pas observable. Le point du § 9
+reste ouvert pour cette raison, pas pour une autre.
