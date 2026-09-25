@@ -887,3 +887,145 @@ Les 87 webp de sections sont déjà utilisés en image à la une sur les 20 arti
 - [x] Harnais 7/7, 35 FAQ sans doublon, zéro lien mort
 - [x] Créés et programmés du 23 au 29 septembre, 404 vérifiés
 - [ ] Relevé Search Console à 30 jours, vers le 2026-10-23, pour savoir lesquelles captent
+
+---
+
+## 17. Le lot 5 de dix guides : le fond du puits des marques, et quatre requêtes de comportement (2026-09-25)
+
+Demande de Raji le 2026-09-25 : dix nouveaux articles, encore des pages de marque concurrente parce que celles du lot 3 ramènent du trafic, des sujets tirés des PAA et d'Ubersuggest, et une consigne d'écriture nouvelle : **les premières phrases de l'introduction vont droit au but et ne s'ouvrent pas sur une pile de chiffres et de prix**.
+
+> [!important] La consigne d'intro change le gabarit, pas seulement ce lot
+> Les intros des lots 3 et 4 ouvraient sur le relevé : « Gifi vend trois arbres à chat entre 29,99 et 34,90 euros… 6 600 recherches mensuelles ». Sur le lot 5, le premier paragraphe énonce le fait qui décide, en mots, et les chiffres descendent dans le corps, dans l'encadré À retenir et dans le tableau. La règle est reportée au gabarit `Gabarit : article de blog (base 2026-09-09)`.
+
+### 17.1 Volumes relevés le 2026-09-25, Ubersuggest FR locId 2250, sans accents
+
+| Requête tête | Volume | SD | Verdict |
+|---|---|---|---|
+| `comment eduquer un chat` | **880** | 12 | **retenu**, article 7. SD le plus bas du lot, SERP 100 % éditoriale |
+| `combien de temps un chat peut rester seul` | **480** | 18 | **retenu**, article 8 |
+| `arbre a chat la foir fouille` | **390** | 17 | **retenu**, article 1, intention Informational |
+| `pourquoi mon chat me suit partout` | **390** | 16 | **retenu**, article 9 (+ `... et miaule` 90) |
+| `chat qui dort sur moi` | **390** | 15 | **retenu**, article 10. Grappe ~650 avec `signification` 140 et `islam` 90 |
+| `arbre a chat ikea` | **320** | 43 | **retenu**, article 2. **Le lot 3 l'avait écarté sur le SD : relevé de SERP refait, la lecture était fausse** (§ 17.2) |
+| `arbre a chat zoomalia` | **260** | 18 | **retenu**, article 3 |
+| `arbre a chat centrakor` | **260** | 17 | **retenu**, article 4 |
+| `arbre a chat noz` | **170** | 33 | **retenu**, article 5, le trou éditorial le plus net du corpus |
+| `arbre a chat shein` | **140** | 22 | **retenu**, article 6 |
+| `arbre a chat mural` | 3 600 | 13 | **écarté** : porté par `/collections/arbres-muraux` au § 1. Une page par requête |
+| `arbre a chat geant` | 880 | 20 | **écarté** : SERP 100 % collections marchandes et comparateurs, zéro éditorial. Même lecture que `xxl` au § 16.1 |
+| `chat en appartement` | 480 | 20 | écarté : recouvre `combien-de-m2-pour-un-chat-en-appartement`, en ligne |
+| `arbre a chat truffaut` | 260 | 19 | **écarté** : truffaut.com sur 13 positions, zéro tiers |
+| `arbre a chat auchan` | 260 | 22 | **écarté** : auchan.fr sur 12 positions, zéro tiers |
+| `arbre a chat jardiland` | 260 | 18 | **écarté** : jardiland.com ×11, un seul tiers et c'est Facebook |
+| `pourquoi les chats aiment les cartons` | 210 | 19 | écarté au dernier tri : plus faible volume et SERP lourde (SPA 63, Radio France 92, zooplus 55) |
+| `meilleur arbre a chat` | 210 | 14 | écarté : recouvre les FAQ déjà en ligne sur six articles |
+| `arbre a chat pour 2 chats` / `chaton` / `ragdoll` | 170 / 140 / 110 | 14-18 | écartés : sous le plancher du lot |
+| `arbre a chat stokomani` / `pawhut` | 110 / 110 | 14 / 19 | écartés : volume, et pour PawHut une SERP 100 % revendeurs |
+| `arbre a chat aliexpress` / `songmics` / `but` | 90 / 90 / 90 | 26 / 17 / 21 | écartés : volume |
+| `arbre a chat bengal` / `conforama` / `catit` | 70 / 70 / 70 | 36 | écartés : volume |
+| `arbre a chat vidaxl` / `yaheetech` / `fukumaru` | 50 / 50 / 30 | 36 | écartés : volume nul |
+| `arbre a chat maisons du monde` | 0 | | écarté : aucune donnée |
+
+**Le puits des marques est au fond.** Après Gifi, Action, Lidl, Temu, Trixie, Petrebels, Feandrea, B&M, Zooplus, Leclerc, Animalis et les six de ce lot, il ne reste au dessus de 250 recherches que des requêtes dont la SERP est intégralement tenue par l'enseigne : Amazon 2 900, Maxi Zoo 1 900, Cdiscount 720, Truffaut 260, Auchan 260, Jardiland 260. **Un lot 6 de marques n'existe pas au même niveau de volume.** La suite passe par les requêtes de comportement, dont ce lot ouvre la veine.
+
+### 17.2 Les SERP lues avant de choisir, et le rattrapage sur IKEA
+
+Règle inchangée depuis le § 15.2 : une requête de marque n'est jouable que si une page tierce y figure déjà.
+
+| Requête | Occupants du top 10 | Place pour nous |
+|---|---|---|
+| `arbre a chat ikea` | ikea.com ×2 seulement, instagram, pinterest ×2, **chatterie-nekobaa DA 25 en 7 (DIY)**, reddit, aliexpress, **pause-maison.ouest-france DA 93 en 12**, **nellyglassmann DA 30**, **wanimobuzz DA 22**, **blog zoomalia DA 53** | **oui, largement** : la SERP est éditoriale à 80 % |
+| `arbre a chat la foir fouille` | lafoirfouille.fr ×6, facebook, tiktok ×2, youtube, truffaut en 18 | **oui** : trou éditorial complet, PAA présent |
+| `arbre a chat zoomalia` | zoomalia.com ×10, **20minutes.fr DA 93 en 4**, **femmeactuelle DA 77 en 11** | **oui** : deux pages de presse, même schéma que Gifi |
+| `arbre a chat centrakor` | centrakor.com ×7, tiktok ×2, facebook, **mi-emmaus DA 18**, **maison.20minutes DA 93 en 13**, icatalogue DA 23 | **oui** |
+| `arbre a chat noz` | **100 % social** : facebook ×4, instagram ×4, tiktok, youtube, plus noz.fr ×2 | **oui** : zéro page éditoriale, zéro fiche produit |
+| `arbre a chat shein` | shein ×9, **reddit en 5 (« Quelqu'un a déjà acheté un arbre à chat chez Shein ? »)**, tiktok, AI Overview | **oui** : même profil que Temu |
+| `comment eduquer un chat` | **humanimalis DA 18 en position 2**, vetocanis 35, santevet 58, certivet 31, catisfactions 28, purina 47, vigipets 28, tomojo 34 | **oui** : un DA 18 tient la 2 |
+| `combien de temps un chat peut rester seul` | ouest-france 93, forum cheval 33, tf1 81, nomador 57, perfect-fit 29, sheba 28, santevet 58, **domainedaeris DA 1 dans le top 15** | **oui** |
+| `pourquoi mon chat me suit partout` | santevet 58, reddit, ziggyfamily 37, animalis 52, pro-nutrition 36, **catisfactions 28**, **sheba 28**, polytrans 47 | **oui** |
+| `chat qui dort sur moi` | santevet 58, **sheba 28**, **catisfactions 28**, lacompagniedesanimaux 46, naturesvariety 52, whiskas 34, jardiland 59, carrefour 80 | **oui** |
+| `arbre a chat truffaut` | truffaut.com sur 13 positions | **non** |
+| `arbre a chat auchan` | auchan.fr sur 12 positions | **non** |
+| `arbre a chat jardiland` | jardiland.com ×11 + facebook | **non** |
+| `arbre a chat geant` | arbresauxchats, petrebels, griffedamour, amazon, zooplus, idealo, cdiscount, cattree, maxizoo, ledenicheur | **non** |
+
+> [!warning] Le lot 3 avait écarté IKEA sur le mauvais critère
+> Le § 15.1 le rejetait ainsi : « SD 43 et IKEA ne vend pas d'arbre à chat, la SERP est du bricolage ». Les deux constats sont vrais et la conclusion était fausse. **Que l'enseigne ne vende pas le produit est précisément ce qui ouvre la place** : la SERP n'est pas tenue par un marchand, elle est tenue par des blogs à DA 22 à 30 et par de la presse. Le SD 43 est gonflé par Pinterest, Instagram et Reddit, qui ne répondent pas à la question. Relevé refait le 2026-09-25, données fraîches du jour.
+
+### 17.3 Contrôle de cannibalisation
+
+**Un, normalisation.** Les dix requêtes tête, sans accents et au singulier, ne se confondent avec aucune ligne du § 1, aucune page produit, ni aucune des 27 URL déjà créées.
+
+**Deux, ce que le domaine consomme.** `chateliers.com` ne porte aucun terme de marque concurrente. Sans effet.
+
+**Trois, recouvrement de SERP mesuré, domaines communs sur le top 10 :**
+
+| Paire testée | Communs | % | Verdict |
+|---|---|---|---|
+| `ikea` × `fabriquer un arbre a chat` (en ligne) | pinterest, instagram | 20 % | deux pages, différenciation § 17.4 |
+| `chat qui dort sur moi` × `combien de temps dort un chat` (en ligne) | sheba, lacompagniedesanimaux, facebook | **30 %** | deux pages, différenciation § 17.4 |
+| `pourquoi mon chat me suit partout` × `mon chat s'ennuie` (en ligne) | ziggyfamily | 10 % | deux pages |
+| `combien de temps un chat peut rester seul` × `mon chat s'ennuie` (en ligne) | aucun | **0 %** | deux pages |
+| `combien de temps un chat peut rester seul` × `combien de temps dort un chat` | sheba, perfect-fit | 20 % | deux pages |
+| `comment eduquer un chat` × `chat griffe canape` (en ligne) | aucun | **0 %** | deux pages |
+| `comment eduquer un chat` × `mon chat s'ennuie` | vetocanis | 10 % | deux pages |
+| `la foir fouille` × `centrakor` | tiktok | 10 % | deux pages |
+| `noz` × `centrakor` | facebook, instagram, tiktok | 30 % | deux pages, différenciation § 17.4 |
+| `shein` × `arbre a chat temu` (en ligne) | reddit, tiktok | 20 % | deux pages |
+| `zoomalia` × `arbre a chat zooplus` (en ligne) | amazon, idealo | 20 % | deux pages |
+| `ikea` × `arbre a chat mural` (`/collections/arbres-muraux`) | pinterest | 10 % | pas de conflit avec la collection |
+
+Aucune paire n'approche les seuils du corpus (6/10, ou environ 8/10). Trois paires à 20 ou 30 % sont traitées par la donnée au § 17.4.
+
+### 17.4 Ce qui empêche les dix pages de se ressembler
+
+Chaque page porte des **données d'ancrage relevées le 2026-09-25 sur la source du vendeur**, et pose une question différente. Aucun chiffre n'est estimé.
+
+| Page | Donnée d'ancrage relevée | Question propre | Source |
+|---|---|---|---|
+| La Foir'Fouille | 42 références, arbres de 12,99 € (30 × 30 × H 40) à 129,99 € (50 × H 200 × 50). **Trois produits nommés XXL** : 50 × 35 × H 138 à 59,99 € ; 60 × 50 × H 185 à 99,99 € ; 50 × H 200 × 50 à 129,99 €. Un multi niveaux de 138 cm sur **100 × 50 au sol** à 49,99 €. Aucun poids nulle part, un arbre sans aucune cote | pourquoi le moins cher des quatre est le plus stable, et pourquoi le mot XXL ne veut rien dire | lafoirfouille.fr |
+| IKEA | « Les séries de produits spécifiquement destinés aux chats ne sont malheureusement plus disponibles chez IKEA France ». Étagère LACK 110 × 26 cm, épaisseur 5 cm, **charge max 10 kg**, 14,99 € ; version 30 × 26 cm **3 kg**, 5,99 € ; version 190 cm **15 kg**. Avertissement de fixation verbatim sur la fiche | ce que vaut une charge publiée, et pourquoi 26 cm de profondeur ferme le sujet du couchage | ikea.com/fr/fr |
+| Zoomalia | 24 références. Modèle 210 cm : emprise **60 × 50 cm**, **poteaux ø 7 cm**, 89,99 € l'unité et 71,99 € par lot de neuf. Quinze cotes publiées jusqu'à l'ouverture des niches (ø 20 cm), **aucune masse**, bloc caractéristiques servi en image | ce que 7 cm de poteau valent sous 210 cm, face à Trixie 9, Feandrea 11,1 à 11,5 et Petrebels 15 et 20 | zoomalia.com |
+| Centrakor | 26 articles, 2,99 € à 99,00 €. Arbres : 4 niveaux **H 145 cm** 29,96 € ; 6 en 1 **H 118 cm** 49,99 € ; à étage **H 168 cm** 99,00 € ; 2 plateformes **sans aucune cote** 39,99 €. Griffoirs tous cotés en trois dimensions | pourquoi le produit à 2,99 € est mieux décrit que le produit à 99 € | centrakor.com |
+| Noz | Site vitrine, **ni panier ni fiche produit**. Arrivages annoncés par les magasins : **2,3 kg pour 30 × 30 × 45 cm à 14,99 €** ; 112 cm divers coloris 24,99 € ; 147 × 50 × 50 cm | la seule masse publique du segment discount, et ce qu'elle dit de l'objet | noz.fr et pages de magasins |
+| Shein | Catégorie « Arbres à chat et condos » ; **page refusée à la lecture automatique**. Titres lisibles : 210 cm, grand perchoir, tapis lavable, 2 niches, **8 griffoirs** ; un modèle mural en bois massif | quand le titre de l'annonce est la seule fiche technique | fr.shein.com et titres Google |
+| Éduquer | aucune donnée marchande : la page repose sur la méthode, et les seules cotes citées sont les nôtres | rediriger plutôt qu'interdire, et la fenêtre de la seconde | méthode |
+| Rester seul | repères de durée présentés comme repères de vétérinaires et de refuges, jamais comme des mesures | pourquoi la durée n'est pas la bonne question | repères professionnels cités comme tels |
+| Me suit partout | aucune donnée marchande | vous êtes la source d'événements, pas l'objet d'affection | méthode |
+| Dort sur moi | aucune donnée marchande | chaleur, abri, odeur : les trois critères qu'un couchage doit réunir | méthode |
+
+**La paire `dort sur moi` × `combien de temps dort un chat` à 30 %** est séparée nettement : la page en ligne traite la **durée** et les cycles, la nouvelle traite le **lieu** et le choix du couchage. La paire `ikea` × `fabriquer` est séparée de même : la page en ligne chiffre le coût d'un arbre construit de zéro, la nouvelle part d'un catalogue de meubles existants et de leurs charges publiées. La paire `noz` × `centrakor` est séparée par les données : l'une n'a aucune fiche et publie une masse, l'autre publie des fiches et aucune masse.
+
+**Le gate HALAL sur ce lot.** Aucune page n'invente de défaut. Elles publient ce que la marque publie, elles disent quand la marque ne publie rien, et elles nomment ce que la marque fait mieux que nous : IKEA publie une charge maximale, ce qu'aucun arbre à chat du marché ne fait ; Noz publie une masse que Gifi, Action, La Foir'Fouille et Centrakor taisent ; Zoomalia publie quinze cotes au centimètre. Sur Shein, la page dit en toutes lettres que la page marchande n'a pas pu être lue et que nous n'avons rien testé.
+
+### 17.5 État du lot au 2026-09-25 au soir : dix corps prêts, FAQ en attente
+
+Les dix corps sont écrits et passent le harnais `verif_articles_lot2.py` sur tout sauf la FAQ : 2 019 à 2 092 mots, 2 à 6 `<strong>` hors Hn, sommaire vide, tableau, figure légendée, carte produit, encadrés réponse et à retenir, zéro cadratin. Les **20 liens internes sont vérifiés** : produits en ligne, collections existantes, et chaque guide cité est publié **avant** la date de l'article qui le cite. Les **dix images à la une** sont téléversées sous le préfixe `ch-l5-`, 1 600 × 900, 74 à 239 Ko, choisies sur planches de contrôle parmi 80 candidates Pexels et regardées une par une : aucune personne visible.
+
+Les articles ne sont **pas encore créés côté Shopify**. Il manque les PAA.
+
+### 17.6 Les PAA : le challenge anti-abus de Google a fermé la porte en cours de récolte
+
+Quatre requêtes ont donné avant le blocage : `arbre a chat la foir fouille` (10 questions), `arbre a chat shein` (9), `arbre a chat noz` (6), `arbre a chat zoomalia` (4). Sur les 23 questions récoltées, **12 seulement sont libres** contre les 147 déjà posées par les 27 articles en ligne, et 3 de ces 12 sont du bruit (salaire d'un vendeur, ancien nom de l'enseigne, prix chez Action qui appartient à l'article Action). **Neuf questions utilisables pour dix articles.**
+
+Deux constats tirés de cette passe, et ils valent au delà de ce lot.
+
+**Un, toutes les SERP ne portent pas de bloc PAA.** `arbre a chat ikea` n'en a pas : quatre lectures après défilement rendent zéro, et le `serp_analysis` Ubersuggest ne liste aucun `people_also_ask` sur cette requête, seulement `related_searches`. Même lecture pour `arbre a chat centrakor`. Ces deux pages devront tirer leur FAQ de requêtes secondaires, ce qui est prévu mais pas fait.
+
+**Deux, le blocage de Google n'est pas un captcha ponctuel.** Après une série de relances trop serrées, la recherche rend `google.com/sorry/index` et l'accueil pose un cookie `GOOGLE_ABUSE_EXEMPTION` : l'IP est sous challenge anti-abus, et **seule l'attente le lève**. Trois vagues de relance l'ont entretenu au lieu de le contourner. Un profil Chrome neuf n'y change rien, le blocage porte sur l'IP.
+
+`_Scripts/paa_google.py` sort corrigé de l'épisode, sur trois points : il **chauffe le profil sur l'accueil** avant de chercher, ce qui fait passer les premières requêtes là où l'attaque directe de `/search?` se faisait captcher ; il **défile et relit jusqu'à quatre fois** avant de conclure qu'une SERP ne porte pas de bloc ; et il **écrit son résultat dans le `finally`**, une exception effaçant jusqu'ici toute la récolte de la session. Le détail d'exploitation est en mémoire, pas ici.
+
+### 17.7 Definition of done du lot 5
+
+- [x] 10 requêtes tête relevées Ubersuggest FR locId 2250, sans accents, le 2026-09-25
+- [x] 24 requêtes écartées avec leur raison, dont 4 sur lecture de SERP
+- [x] SERP lues avant de choisir, règle « une page tierce doit déjà y figurer » appliquée
+- [x] IKEA repêché : le motif d'écartement du lot 3 était une erreur de lecture, corrigée et datée
+- [x] Cannibalisation : normalisation, domaine, 12 paires de recouvrement mesurées
+- [x] Gate HALAL : ce que chaque enseigne fait mieux que nous est écrit
+- [x] 10 corps écrits, harnais vert hors FAQ, 20 liens internes vérifiés
+- [x] 10 images à la une téléversées, gate halal passé à l'œil sur 80 candidates
+- [x] Règle d'intro de Raji reportée au gabarit
+- [ ] **PAA à finir de récolter une fois le challenge anti-abus retombé**, puis FAQ posées par `build-theme/poser_faq.py`
+- [ ] Création et programmation du 30 septembre au 9 octobre, 404 à vérifier

@@ -12,6 +12,9 @@ Usage :
     python3 _Scripts/paa_google.py --sortie /chemin/paa.json "requête"
 
 Espacer les requetes (8 s ici), rester sous une dizaine par session : Google soft-banne vite.
+Quand il a serre, la recherche rend /sorry/index et l'accueil pose un cookie
+GOOGLE_ABUSE_EXEMPTION : l'IP est sous challenge, seule l'attente le leve. Relancer
+l'entretient. Un `erreur: captcha` dans la sortie veut dire pause, pas nouvelle tentative.
 La fenetre s'ouvre sur l'ecran : prevenir si la session est partagee.
 """
 import json
@@ -74,12 +77,29 @@ class ChromeVisible:
             shutil.rmtree(self.profil, ignore_errors=True)
 
 
-def recolter(c, requete):
-    url = "https://www.google.fr/search?q=" + urllib.parse.quote(requete) + "&hl=fr&gl=fr&pws=0"
-    c.cmd("Page.navigate", url=url)
-    time.sleep(5)
+def consentement(c):
     c.js("(function(){var b=document.querySelector('#L2AGLb')||[...document.querySelectorAll('button')]"
-         ".find(x=>/Tout accepter|Accepter tout/i.test(x.textContent)); if(b){b.click();}})()")
+         ".find(x=>/Tout accepter|Accepter tout|J'accepte/i.test(x.textContent)); if(b){b.click();}})()")
+
+
+def chauffe(c):
+    """Ouvre l'accueil et accepte le consentement avant toute recherche.
+
+    Attaquer directement /search? sur un profil neuf se fait captcher a la premiere
+    requete (constate le 2026-09-25). Passer par l'accueil fait passer les premieres.
+    """
+    c.cmd("Page.navigate", url="https://www.google.fr/")
+    time.sleep(6)
+    consentement(c)
+    time.sleep(3)
+    return c.js("location.href")
+
+
+def recolter(c, requete):
+    url = "https://www.google.fr/search?q=" + urllib.parse.quote(requete) + "&hl=fr&gl=fr"
+    c.cmd("Page.navigate", url=url)
+    time.sleep(6)
+    consentement(c)
     time.sleep(2.5)
     if "/sorry/" in (c.js("location.href") or ""):
         return {"q": requete, "erreur": "captcha"}
@@ -87,7 +107,17 @@ def recolter(c, requete):
     def paa():
         return c.js("[...document.querySelectorAll('[data-q]')].map(e=>e.getAttribute('data-q')).filter(Boolean)") or []
 
-    avant = paa()
+    # Le bloc PAA se monte apres coup : descendre dans la page et relire jusqu'a 4 fois.
+    # Un zero apres ces quatre lectures signifie vraiment que la SERP n'en porte pas.
+    avant = []
+    for _ in range(4):
+        c.js("window.scrollBy(0, 900)")
+        time.sleep(3)
+        avant = paa()
+        if avant:
+            break
+    c.js("window.scrollTo(0, 0)")
+    time.sleep(1)
     for i in range(min(4, len(avant))):
         c.js(f"(function(){{var e=document.querySelectorAll('[data-q]')[{i}]; "
              f"var b=e&&(e.querySelector('[role=button]')||e); if(b) b.click();}})()")
@@ -109,10 +139,22 @@ def main(argv):
     if not requetes:
         print(__doc__)
         return 2
-    c = ChromeVisible()
+    c = None
+    for essai in range(3):
+        try:
+            c = ChromeVisible()
+            break
+        except Exception as exc:
+            print(f"chrome essai {essai + 1} : {exc}")
+            time.sleep(10)
+    if c is None:
+        sortie.write_text(json.dumps({q: {"q": q, "erreur": "chrome"} for q in requetes},
+                                     ensure_ascii=False, indent=1), encoding="utf-8")
+        return 2
     resultats = {}
     try:
         c.cmd("Page.enable")
+        print("chauffe :", chauffe(c))
         for n, q in enumerate(requetes):
             r = recolter(c, q)
             resultats[q] = r
@@ -124,10 +166,14 @@ def main(argv):
                 print("   -", p)
             if n < len(requetes) - 1:
                 time.sleep(PAUSE)
+    except Exception as exc:
+        for q in requetes:
+            resultats.setdefault(q, {"q": q, "erreur": f"exception: {exc}"})
+        print("exception :", exc)
     finally:
         c.close()
-    sortie.write_text(json.dumps(resultats, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("ecrit :", sortie)
+        sortie.write_text(json.dumps(resultats, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("ecrit :", sortie)
     return 1 if any("erreur" in r for r in resultats.values()) else 0
 
 

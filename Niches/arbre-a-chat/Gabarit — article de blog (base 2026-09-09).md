@@ -57,8 +57,13 @@ Deux pièges à connaître avant de toucher à cette partie. Le bloc de résumé
 
 Les classes sont celles que `ch-article.liquid` stylise. Le sommaire reste **vide** : le JS le remplit depuis les H2. Aucun `<h1>` dans le corps. Aucun gras dans les puces : 2 à 6 `<strong>` sur tout l'article, dans le texte courant.
 
+> [!important] L'intro va droit au but, sans pile de chiffres : règle de Raji du 2026-09-25
+> Les trois paragraphes d'ouverture énoncent le fait qui décide, **en mots**. Un chiffre au maximum dans le premier paragraphe, zéro prix. Les cotes, les prix et les dates de relevé descendent dans l'encadré À retenir, dans le corps et dans le tableau, où le lecteur les cherche.
+> Ce que faisaient les lots 3 et 4, et qu'on ne refait plus : « Gifi vend trois arbres à chat entre 29,99 et 34,90 euros, et une dizaine de griffoirs entre 1,90 et 9,99 euros. Relevé le 12 septembre 2026. […] les 6 600 recherches mensuelles ». Quatre prix et un volume de recherche avant la deuxième phrase.
+> Ce qu'on écrit à la place : « La Foir'Fouille vend des arbres à chat toute l'année, en magasin et sur son site. Le rayon va du griffoir en carton à la colonne qui dépasse la hauteur d'une porte. »
+
 ```html
-<p>Réponse directe en première phrase. Deux à trois phrases.</p>
+<p>Réponse directe en première phrase, en mots. Deux à trois phrases.</p>
 <p>La nuance : ce qui change selon le cas.</p>
 <p>L'ouverture : ce que le guide va couvrir, en une phrase par H2.</p>
 
