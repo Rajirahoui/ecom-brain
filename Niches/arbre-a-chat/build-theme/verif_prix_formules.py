@@ -12,6 +12,14 @@ storefront ne soit pas en train de limiter l'adresse.
 Ce qu'il ne prouve pas : que Shopify se comporte comme sa declaration. Seul un
 vrai panier le dit. Les deux sont complementaires.
 
+Il ne prouve pas non plus que `fiche.paliers` dise le prix du CATALOGUE : les
+prix des composants sont lus dans le metachamp lui-meme (`pal["composants"]`),
+donc une hausse de tarif non repercutee laisse ce controle vert sur des montants
+faux. Constate le 2026-09-25, hausse de 5,00 EUR sur les poteaux. C'est
+`verif_paliers.py` qui couvre ce cas : il compare le metachamp a `calculer()`,
+nourri du catalogue vivant. Les deux se lancent ensemble apres tout changement
+de prix.
+
 La regle d'allocation, etablie sur paniers reels (voir la memoire
 `shopify-remises-auto-trois-pieges`) : Shopify remise le **moins cher** des
 articles eligibles presents, en prenant une AUTRE ligne comme declencheur. Une

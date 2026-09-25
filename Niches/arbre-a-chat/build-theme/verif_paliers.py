@@ -32,9 +32,15 @@ TOK = os.environ["SHOPIFY_ACCESS_TOKEN"]
 # le poteau) : economie 29,50 au lieu de 43,45, pack 306,40 au lieu de
 # 292,45. `CH-REMISE-ARBRES` ne porte plus le poteau dans sa liste
 # remisable, la remise ne peut plus s'y poser.
+# Hausse du 2026-09-25 (decision de Raji) : les quatre poteaux de rechange
+# passent de 14,90 / 27,90 / 49,90 a 19,90 / 32,90 / 54,90, les trois variantes
+# montant de 5,00 EUR. Deux lignes de cette table en dependent, et elles seules :
+# le palier Durable du Massif, qui contient le poteau lot de 2, et le palier
+# Essentiel des fiches poteau. L'economie ne bouge sur ni l'un ni l'autre : elle
+# porte sur le griffoir (29,50) et sur l'herbe a chat (4,95), pas sur le poteau.
 REFERENCE = {
     ("le-massif", "essentiel"): (308.00, 29.50, 278.50),
-    ("le-massif", "durable"): (335.90, 29.50, 306.40),
+    ("le-massif", "durable"): (340.90, 29.50, 311.40),
     ("arbre-a-chat-170-cm-multi-niveaux", "essentiel"): (258.00, 29.50, 228.50),
     ("arbre-a-chat-du-sol-au-plafond-5-niveaux", "essentiel"): (208.00, 29.50, 178.50),
     ("arbre-a-chat-multi-niveaux-double-niche", "essentiel"): (198.00, 29.50, 168.50),
@@ -46,7 +52,7 @@ REFERENCE = {
     ("parcours-mural-5-elements", "essentiel"): (198.90, 24.95, 173.95),
     ("parcours-mural-3-elements", "essentiel"): (168.90, 24.95, 143.95),
     ("hamac-mural", "essentiel"): (94.80, 22.45, 72.35),
-    ("poteau-sisal-de-rechange", "essentiel"): (24.80, 4.95, 19.85),
+    ("poteau-sisal-de-rechange", "essentiel"): (29.80, 4.95, 24.85),
 }
 
 

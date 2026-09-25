@@ -320,3 +320,75 @@ Zéro occurrence restante, zéro jeton sur les 30 pages et toutes les policies.
 
 Les 12 variantes de poteau de rechange ont reçu leur `unitCost`, 5,39 € par unité, relevé du
 12/09 au § 25 de `Sourcing — tableau produits`. Leur marge était inconnue jusque-là.
+
+---
+
+## 10. Amendement du 2026-09-25 : hausse des poteaux, et le menu déroulant retrouvé
+
+### 10.1 Les poteaux montent de 5,00 €
+
+Décision de Raji du 2026-09-25 : **les quatre fiches poteau** (écru, brun, vert, jute) et **les
+trois variantes de chacune** montent de 5,00 €.
+
+| Variante | Avant | Après |
+|---|---|---|
+| À l'unité | 14,90 € | **19,90 €** |
+| Lot de 2 | 27,90 € | **32,90 €** |
+| Lot de 4 | 49,90 € | **54,90 €** |
+
+Le jute suit le sisal : les quatre fibres sont substituables dans la ligne du palier Durable du
+Massif, un prix différent ferait bouger le total au changement de fibre.
+
+**Ce que la hausse déplace dans la table du § 3**, et rien d'autre :
+
+| Fiche | Palier | Barré | Pack | Économie |
+|---|---|---|---|---|
+| le-massif | durable | 335,90 → **340,90** | 306,40 → **311,40** | 29,50, inchangée |
+| les 4 poteaux | essentiel | 24,80 → **29,80** | 19,85 → **24,85** | 4,95, inchangée |
+
+L'économie ne bouge ni sur l'un ni sur l'autre : elle porte sur le griffoir (29,50) et sur l'herbe
+à chat (4,95), jamais sur le poteau lui-même. Le plancher ×2 tient sur les seize paliers.
+
+> [!warning] Le bloc se corrige seul sur la fiche poteau, pas sur le Massif
+> Sur une fiche à variantes réelles, `ch_var_prix_cents` repart de la variante vivante : la fiche
+> poteau aurait affiché le bon prix même sans toucher au métachamp. Le Massif n'a qu'une variante,
+> donc `ch_var_gate` y est faux et tout vient de `fiche.paliers`. Sans la réécriture, il aurait
+> affiché 335,90 € pendant que le panier facturait 340,90 €.
+
+### 10.2 Huit endroits écrivaient le prix en dur
+
+Le tarif était recopié dans le métachamp `fiche.bandes` de six fiches (`bundle-durabilite`,
+`griffoir-vertical-42-cm-base-stable`, les quatre poteaux) et dans l'article
+`combien-coute-un-chat-par-mois`. Tous réécrits. Le calcul de l'article suit : 2,15 + (2 × 19,90
+/ 60) = **2,81 €/mois**, et sa conclusion « moins de trois euros » reste vraie.
+
+> [!important] Un contrôle vert ne dit pas que le prix est celui du catalogue
+> `verif_prix_formules.py` lit les prix des composants **dans le métachamp**, pas chez Shopify :
+> il est resté vert sur 19,85 € alors que le panier facturait 24,85 €. C'est `verif_paliers.py`
+> qui couvre ce cas, en comparant le métachamp à `calculer()` nourri du catalogue vivant.
+> **Les deux se lancent ensemble après tout changement de prix**, jamais l'un sans l'autre.
+
+### 10.3 Le menu déroulant maison avait été perdu par la bascule du 14/09
+
+Raji a signalé le 2026-09-25 que la liste déroulante des lots sortait en noir, alors qu'il l'avait
+corrigée. Elle l'avait été : `snippets/ch-menu.liquid` existe depuis le 14/09 et dessine la liste
+aux couleurs du site, parce qu'un `<select>` natif fait peindre sa liste ouverte par le système et
+qu'aucun CSS ne l'atteint.
+
+**Le thème `GMC minimal 2026-09-14` a été recopié sans ce fichier.** Les cinq thèmes suivants en
+descendent, dont celui en ligne : le menu manquait depuis onze jours, et les trois `<select>`
+avaient aussi perdu leurs attributs `data-ch-menu` et `data-ch-pastille` dans
+`snippets/ch-formules.liquid`. Restauré par patch minimal, pas par écrasement : le live portait
+une correction plus récente que le dépôt (« Guide « Les 7 premiers jours », en ligne »).
+
+Le harnais `test_menu_couleur.py` prend désormais l'id d'aperçu en argument, au lieu d'un id figé
+qui le faisait rendre vert sur un thème que plus personne ne sert.
+
+### 10.4 Le garde de push refusait une image sanctionnée
+
+`interdits.py` portait le marqueur nu `ch-off-guide`, posé pour bloquer les deux bannières du
+guide retirées le 14/09. Il attrapait aussi `ch-off-guide-v3.webp`, la vignette de couverture que
+`images_sections.py` déclare et que le bloc formules sert déjà en ligne : tout push de
+`snippets/ch-formules.liquid` était refusé pour une image licite. Le marqueur nomme maintenant les
+deux versions retirées, `ch-off-guide.webp` et `ch-off-guide-v2`, et `test_garde_gmc.py` porte le
+contrôle de non-régression.
