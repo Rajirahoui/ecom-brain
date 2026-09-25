@@ -21,27 +21,46 @@ class WS:
 
     def _read(self, n):
         while len(self.buf) < n:
-            self.buf += self.s.recv(65536)
+            bout = self.s.recv(65536)
+            if not bout:
+                raise ConnectionResetError("le pair a ferme le websocket")
+            self.buf += bout
         out, self.buf = self.buf[:n], self.buf[n:]
         return out
 
-    def send(self, text):
-        data = text.encode()
-        hdr = b"\x81"
+    def _trame(self, op, data=b""):
+        """Emet une trame masquee, opcode libre (1 texte, 9 ping, 10 pong)."""
         n = len(data)
-        mask = os.urandom(4)
+        hdr = bytes([0x80 | op])
         if n < 126:
             hdr += bytes([0x80 | n])
         elif n < 65536:
             hdr += bytes([0x80 | 126]) + struct.pack(">H", n)
         else:
             hdr += bytes([0x80 | 127]) + struct.pack(">Q", n)
-        masked = bytes(b ^ mask[i % 4] for i, b in enumerate(data))
-        self.s.sendall(hdr + mask + masked)
+        mask = os.urandom(4)
+        self.s.sendall(hdr + mask + bytes(b ^ mask[i % 4] for i, b in enumerate(data)))
+
+    def send(self, text):
+        self._trame(1, text.encode())
 
     def recv(self):
+        """Rend le prochain message TEXTE complet.
+
+        Trois choses que la premiere version ne faisait pas, et chacune a coute
+        une generation d'image le 2026-09-25 :
+          - un PING sans PONG fait fermer la connexion par Chrome au bout de
+            quelques minutes, ce qui sortait en ConnectionResetError au milieu
+            d'une attente ;
+          - un message fragmente (FIN a 0 puis opcode 0) ne se lit pas en une
+            trame : n'en rendre que le premier morceau donnait un JSON tronque ;
+          - une trame CLOSE doit se dire, pas se boucler en silence.
+        """
+        morceaux = []
+        op_message = None
         while True:
             b1, b2 = self._read(2)
+            fin = b1 & 0x80
             op = b1 & 0x0F
             n = b2 & 0x7F
             if n == 126:
@@ -49,8 +68,22 @@ class WS:
             elif n == 127:
                 n = struct.unpack(">Q", self._read(8))[0]
             payload = self._read(n)
-            if op == 1:
-                return payload.decode()
+            if op == 0x9:                      # ping : repondre, sinon on est coupe
+                self._trame(0xA, payload)
+                continue
+            if op == 0xA:                      # pong
+                continue
+            if op == 0x8:                      # close
+                raise ConnectionResetError("le pair a ferme le websocket (trame close)")
+            if op in (1, 2):
+                op_message = op
+                morceaux = [payload]
+            elif op == 0:                      # continuation
+                morceaux.append(payload)
+            if fin and op_message == 1:
+                return b"".join(morceaux).decode()
+            if fin and op_message == 2:        # binaire : pas notre usage
+                morceaux, op_message = [], None
 
 class Chrome:
     def __init__(self, port=9333, profile="/tmp/cdp-profile"):

@@ -1,0 +1,42 @@
+{
+ "vert": {
+  "handle": "arbre-a-chat-sol-plafond-256-cm-vert",
+  "detaches": [
+   {
+    "id": "gid://shopify/MediaImage/72669853745535",
+    "alt": "Arbre à chat sol-plafond à colonne verte, vue d'ensemble sur fond blanc",
+    "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/S2b60ade7c78d4bff94e1445e358c3b78l.webp?v=1790098407"
+   },
+   {
+    "id": "gid://shopify/MediaImage/72669853778303",
+    "alt": "Arbre à chat sol-plafond vert calé entre le parquet et le plafond d'un salon",
+    "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/S05224ce5b45c46de92cc11fd464424e3v.webp?v=1790098407"
+   }
+  ]
+ },
+ "beige": {
+  "handle": "arbre-a-chat-sol-plafond-256-cm-beige",
+  "detaches": [
+   {
+    "id": "gid://shopify/MediaImage/72669854466431",
+    "alt": "Arbre à chat sol-plafond beige, vue d'ensemble sur fond blanc",
+    "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/S947baf9eb3b4498e9c9d850e03bcb800c.webp?v=1790098408"
+   },
+   {
+    "id": "gid://shopify/MediaImage/72669854499199",
+    "alt": "Arbre à chat sol-plafond beige calé du sol au plafond dans un salon clair",
+    "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/S22a9d507226740c2984fe0386b28f138o.webp?v=1790098409"
+   }
+  ]
+ },
+ "brun": {
+  "handle": "arbre-a-chat-sol-plafond-256-cm-brun",
+  "detaches": [
+   {
+    "id": "gid://shopify/MediaImage/72669855121791",
+    "alt": "Arbre à chat sol-plafond brun, vue d'ensemble sur fond blanc",
+    "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/Sd20b178469894d569727d8f97e5aa58eB.webp?v=1790098410"
+   }
+  ]
+ }
+}

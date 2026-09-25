@@ -21,8 +21,8 @@ Regle de la recette carrousel : UN PRODUIT = UN CHAT. Ouvrir un fil neuf entre
 deux couleurs, sinon la couleur precedente contamine le contexte.
 
 Selecteurs releves le 2026-08-30, a recapturer s'ils bougent :
-  composer            #prompt-textarea (ProseMirror)
-  champ de fichiers   #upload-photos
+  composer            #prompt-textarea, sinon div.ProseMirror[contenteditable]
+  champ de fichiers   #upload-photos, sinon input[type=file][accept^="image"]
   generation en cours [data-testid="stop-button"]
 """
 import base64
@@ -36,6 +36,16 @@ sys.path.insert(0, str(Path(__file__).parent))
 from cdp_headless import WS  # noqa: E402
 
 PORT = 9222
+
+# Le 2026-09-25, ChatGPT a change son interface en pleine serie : le composer a
+# perdu l'id `prompt-textarea` et le champ de fichiers l'id `upload-photos`, les
+# nouveaux etant des identifiants generes (`_r_lr_`). On vise donc la classe et
+# l'attribut `accept`, qui eux decrivent la fonction et pas la version de l'UI.
+SEL_COMPOSER = ("document.querySelector('#prompt-textarea') "
+                "|| document.querySelector('div.ProseMirror[contenteditable=\"true\"]')")
+SEL_FICHIERS = ("document.querySelector('#upload-photos') "
+                "|| [...document.querySelectorAll('input[type=file]')]"
+                ".find(e => (e.accept || '').startsWith('image'))")
 # Rythme reel constate : 3 a 12 minutes par image. 420 s coupait les rendus lents.
 ATTENTE_MAX = 900
 
@@ -66,8 +76,10 @@ class Chat:
     def __init__(self, port=PORT):
         self.ws = WS(onglet_chatgpt(port)["webSocketDebuggerUrl"])
         self.id = 0
-        self.cmd("DOM.enable")
-        self.cmd("Runtime.enable")
+        # NI DOM.enable NI Runtime.enable : les commandes qu'on utilise marchent
+        # sans (verifie le 2026-09-25), et les activer fait pousser par Chrome le
+        # flot d'evenements de ChatGPT, qui saturait la connexion pendant les
+        # minutes d'attente d'une generation.
 
     def cmd(self, method, **params):
         self.id += 1
@@ -86,7 +98,7 @@ class Chat:
 
     def connecte(self):
         """Vrai si la session est ouverte : le composer n'existe que connecte."""
-        return bool(self.js("!!document.querySelector('#prompt-textarea')"))
+        return bool(self.js(f"!!({SEL_COMPOSER})"))
 
     def fil_neuf(self):
         """Repart d'un fil vide, et ne rend la main que quand il l'est vraiment.
@@ -110,7 +122,17 @@ class Chat:
         doc = self.cmd("DOM.getDocument")["root"]["nodeId"]
         noeud = self.cmd("DOM.querySelector", nodeId=doc, selector="#upload-photos")["nodeId"]
         if not noeud:
-            raise SystemExit("champ #upload-photos introuvable : selecteur a recapturer")
+            # L'id a disparu : on retrouve le champ par son accept, et on lui en
+            # repose un pour pouvoir le viser par selecteur.
+            self.js(f"""(() => {{
+              const e = {SEL_FICHIERS};
+              if (e) e.id = 'upload-photos-claude';
+              return !!e;
+            }})()""")
+            noeud = self.cmd("DOM.querySelector", nodeId=doc,
+                             selector="#upload-photos-claude")["nodeId"]
+        if not noeud:
+            raise SystemExit("champ de fichiers introuvable : selecteur a recapturer")
         self.cmd("DOM.setFileInputFiles", nodeId=noeud,
                  files=[str(Path(p).resolve()) for p in chemins])
         # l'apercu des pieces jointes doit apparaitre avant l'envoi, sinon le
@@ -133,15 +155,15 @@ class Chat:
         plat = " ".join(l.strip() for l in texte.splitlines() if l.strip())
         # ChatGPT restaure le brouillon du fil precedent : sans vidage, la consigne
         # se colle derriere et part en double.
-        self.js("""(() => {
-          const p = document.querySelector('#prompt-textarea');
+        self.js(f"""(() => {{
+          const p = {SEL_COMPOSER};
           p.focus();
           const s = window.getSelection(); const r = document.createRange();
           r.selectNodeContents(p); s.removeAllRanges(); s.addRange(r);
           document.execCommand('delete');
-        })()""")
+        }})()""")
         self.cmd("Input.insertText", text=plat)
-        pose = self.js("document.querySelector('#prompt-textarea').textContent.length") or 0
+        pose = self.js(f"({SEL_COMPOSER}).textContent.length") or 0
         if pose < len(plat) * 0.9:
             raise SystemExit(
                 f"consigne tronquee : {pose} caracteres poses sur {len(plat)} attendus")
@@ -155,22 +177,37 @@ class Chat:
         cru avoir un rendu alors qu'il relisait la vignette de la piece jointe.
         """
         avant = self.js("document.querySelectorAll('[data-message-author-role=\"user\"]').length") or 0
-        clic = self.js("""(() => {
-          const b = document.querySelector('[data-testid="send-button"]')
-                 || document.querySelector('#composer-submit-button')
-                 || document.querySelector('button[aria-label*="Envoyer"], button[aria-label*="Send"]');
-          if (!b) return 'introuvable';
-          if (b.disabled) return 'desactive';
-          b.click(); return 'clique';
-        })()""")
+        # Le bouton n'apparait qu'une fois les pieces jointes MONTEES : tant que
+        # l'upload tourne, il est absent ou desactive. Echouer au premier coup
+        # d'oeil jetait une generation entiere (constate le 2026-09-25).
+        clic = "introuvable"
+        for _ in range(60):
+            clic = self.js("""(() => {
+              const b = document.querySelector('[data-testid="send-button"]')
+                     || document.querySelector('#composer-submit-button')
+                     || document.querySelector('button[aria-label*="Envoyer"], button[aria-label*="Send"]');
+              if (!b) return 'introuvable';
+              if (b.disabled) return 'desactive';
+              b.click(); return 'clique';
+            })()""")
+            if clic == "clique":
+                break
+            time.sleep(3)
         if clic != "clique":
-            raise SystemExit(f"bouton d'envoi {clic}")
+            raise SystemExit(f"bouton d'envoi {clic} au bout de 180 s")
+        # Deux signaux, parce que le premier a disparu : l'interface du 25/09 ne
+        # pose plus `data-message-author-role`, et le controle repondait « jamais
+        # parti » sur une demande bel et bien envoyee, en cours de generation. Le
+        # composer qui se vide, lui, ne depend d'aucune version de l'UI.
         for _ in range(30):
             time.sleep(1)
             apres = self.js("document.querySelectorAll('[data-message-author-role=\"user\"]').length") or 0
             if apres > avant:
                 return apres
-        raise SystemExit("le message n'est jamais parti : aucun tour utilisateur n'est apparu")
+            reste = self.js(f"(({SEL_COMPOSER}) || {{}}).textContent?.length") or 0
+            if reste < 20:
+                return apres
+        raise SystemExit("le message n'est jamais parti : le composer ne s'est pas vide")
 
     # Un rendu se reconnait a son ALT, jamais a sa taille. Il porte
     # « Image générée : … » (« Generated image » en anglais), la ou une piece
