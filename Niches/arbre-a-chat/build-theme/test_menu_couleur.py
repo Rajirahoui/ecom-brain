@@ -31,6 +31,7 @@ theme d'apercu, jamais le live. Une seule navigation par page (memoire
 Usage : python3 test_menu_couleur.py
 """
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -39,7 +40,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "_Scripts"))
 from cdp_headless import Chrome  # noqa: E402
 
 BASE = "https://chateliers.com"
-PREVIEW_THEME = "199961215359"
+# L'apercu vise se passe en argument ou par CH_THEME : un id fige ici pointe le
+# theme d'un lot deja publie, et l'epreuve rendrait vert sur un thema que
+# plus personne ne sert (memoire "apercu-theme-exige-un-cookie").
+PREVIEW_THEME = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get("CH_THEME", "199961215359"))
 PORT = 9393
 PROFIL = "/tmp/cdp-menu"
 

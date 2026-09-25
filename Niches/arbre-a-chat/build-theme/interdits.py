@@ -19,7 +19,13 @@ INTERDITS_SITE = [
     "Les remises sont automatiques", "sur la fiche de chaque produit", "indiqué sur la fiche Produit",
     "72 heures", "GUIDE OFFERT", "7 premiers jours offert", "Où Chateliers gagne",
     ">Submit<", "{{ phone }}", "{{ email }}", "{% if", "adressecontact",
-    "INCLUS AVEC CHAQUE ARBRE", "ch-off-guide", "massif-12-carton", "fiche à venir", "en sourcing",
+    "INCLUS AVEC CHAQUE ARBRE", "massif-12-carton", "fiche à venir", "en sourcing",
+    # Les deux bannieres du guide retirees le 14/09, nommees. Le marqueur nu
+    # « ch-off-guide » attrapait aussi ch-off-guide-v3.webp, la vignette de
+    # couverture que `images_sections.py` declare et que le bloc formules sert
+    # aujourd'hui : il refusait donc tout push de snippets/ch-formules.liquid
+    # pour une image sanctionnee, deja en ligne. Constate le 2026-09-25.
+    "ch-off-guide.webp", "ch-off-guide-v2",
     "150 rue Elgin", "tribunaux compétents de Lille", "lois en vigueur à Paris",
     # audit coherence 15/09 (coherence_site.py) : promesses reformulees
     "qu'il choisisse l'arbre", "qu'il monte au mur", "Il ne l'adopte pas", "reprise à trente jours",

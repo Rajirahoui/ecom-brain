@@ -32,6 +32,20 @@ def test_un_gabarit_liquid_ordinaire_passe():
     assert fichiers_interdits("Formules 2026-09-17", fichiers) == []
 
 
+def test_la_vignette_v3_du_guide_passe_les_deux_bannieres_non():
+    """Le marqueur nu « ch-off-guide » refusait snippets/ch-formules.liquid pour
+    ch-off-guide-v3.webp, la couverture que `images_sections.py` declare. Les deux
+    bannieres retirees le 14/09 restent bloquees, la vignette passe."""
+    v3 = [("snippets/ch-formules.liquid",
+           'src="https://cdn.shopify.com/.../ch-off-guide-v3.webp?v=1788398076&width=128"')]
+    assert fichiers_interdits("Perf mobile 2026-09-22", v3) == []
+
+    for retire in ("ch-off-guide.webp", "ch-off-guide-v2.webp"):
+        fichiers = [("sections/ch-header.liquid", f'src=".../{retire}?v=1"')]
+        assert fichiers_interdits("Perf mobile 2026-09-22", fichiers) == \
+            ["sections/ch-header.liquid"], retire
+
+
 def test_la_liste_de_push_derive_de_celle_du_harnais():
     attendu = len(INTERDITS_SITE) - len(EXEMPTES_FORMULES) - len(MARQUEURS_RENDU)
     assert len(MARQUEURS) == attendu
