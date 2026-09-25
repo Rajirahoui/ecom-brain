@@ -32,7 +32,8 @@ from cdp_headless import WS  # noqa: E402
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 PORT = 9423
-PAUSE = 8
+PAUSE = 25
+PAUSE_CAPTCHA = 300
 
 
 class ChromeVisible:
@@ -95,9 +96,34 @@ def chauffe(c):
     return c.js("location.href")
 
 
+def chercher(c, requete):
+    """Tape la requete dans le champ de la page courante plutot que de recharger une URL.
+
+    Une session qui reste sur la meme page et enchaine les recherches par le champ passe
+    beaucoup mieux qu'une suite de /search? rechargees : c'est le parcours d'un humain.
+    Retombe sur la navigation directe quand le champ n'est pas la (premiere requete).
+    """
+    js = """(function(q){
+      var i = document.querySelector('textarea[name=q], input[name=q]');
+      if (!i) return false;
+      var proto = Object.getPrototypeOf(i);
+      var set = Object.getOwnPropertyDescriptor(proto, 'value').set;
+      set.call(i, q);
+      i.dispatchEvent(new Event('input', {bubbles: true}));
+      var f = i.form;
+      if (!f) return false;
+      f.submit();
+      return true;
+    })(%s)""" % json.dumps(requete)
+    if c.js(js):
+        return True
+    c.cmd("Page.navigate",
+          url="https://www.google.fr/search?q=" + urllib.parse.quote(requete) + "&hl=fr&gl=fr")
+    return False
+
+
 def recolter(c, requete):
-    url = "https://www.google.fr/search?q=" + urllib.parse.quote(requete) + "&hl=fr&gl=fr"
-    c.cmd("Page.navigate", url=url)
+    chercher(c, requete)
     time.sleep(6)
     consentement(c)
     time.sleep(2.5)
@@ -157,13 +183,21 @@ def main(argv):
         print("chauffe :", chauffe(c))
         for n, q in enumerate(requetes):
             r = recolter(c, q)
+            if "erreur" in r:
+                # Un captcha ne tue plus la session : on laisse retomber, on retente une
+                # fois la meme requete, puis on passe a la suivante sans tout abandonner.
+                print(f"{q} : captcha, pause de {PAUSE_CAPTCHA} s")
+                time.sleep(PAUSE_CAPTCHA)
+                r = recolter(c, q)
             resultats[q] = r
             if "erreur" in r:
-                print(f"{q} : CAPTCHA, arret")
-                break
-            print(f"{q} : {len(r['paa'])} PAA")
-            for p in r["paa"]:
-                print("   -", p)
+                print(f"{q} : captcha encore, on passe")
+            else:
+                print(f"{q} : {len(r['paa'])} PAA")
+                for x in r["paa"]:
+                    print("   -", x)
+            sortie.write_text(json.dumps(resultats, ensure_ascii=False, indent=1),
+                              encoding="utf-8")
             if n < len(requetes) - 1:
                 time.sleep(PAUSE)
     except Exception as exc:

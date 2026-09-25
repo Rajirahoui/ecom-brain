@@ -998,13 +998,28 @@ Chaque page porte des **données d'ancrage relevées le 2026-09-25 sur la source
 
 **Le gate HALAL sur ce lot.** Aucune page n'invente de défaut. Elles publient ce que la marque publie, elles disent quand la marque ne publie rien, et elles nomment ce que la marque fait mieux que nous : IKEA publie une charge maximale, ce qu'aucun arbre à chat du marché ne fait ; Noz publie une masse que Gifi, Action, La Foir'Fouille et Centrakor taisent ; Zoomalia publie quinze cotes au centimètre. Sur Shein, la page dit en toutes lettres que la page marchande n'a pas pu être lue et que nous n'avons rien testé.
 
-### 17.5 État du lot au 2026-09-25 au soir : dix corps prêts, FAQ en attente
+### 17.5 Le lot, tel que créé le 2026-09-25
 
 Les dix corps sont écrits et passent le harnais `verif_articles_lot2.py` sur tout sauf la FAQ : 2 019 à 2 092 mots, 2 à 6 `<strong>` hors Hn, sommaire vide, tableau, figure légendée, carte produit, encadrés réponse et à retenir, zéro cadratin. Les **20 liens internes sont vérifiés** : produits en ligne, collections existantes, et chaque guide cité est publié **avant** la date de l'article qui le cite. Les **dix images à la une** sont téléversées sous le préfixe `ch-l5-`, 1 600 × 900, 74 à 239 Ko, choisies sur planches de contrôle parmi 80 candidates Pexels et regardées une par une : aucune personne visible.
 
-Les articles ne sont **pas encore créés côté Shopify**. Il manque les PAA.
+Dix `articleCreate` sans erreur, `isPublished: false` avec `publishDate` futur. Les dix URL publiques rendent **404**, vérifié en HEAD juste après création. Le blog Conseils passe de 27 à **37 articles**, dont 11 programmés. Un par jour du 30 septembre au 9 octobre, à une heure tirée entre 9 h et 18 h Paris.
 
-### 17.6 Les PAA : le challenge anti-abus de Google a fermé la porte en cours de récolte
+| # | Handle | Requête portée | Mise en ligne (Paris) | Mots | Collection | Produit en carte |
+|---|---|---|---|---|---|---|
+| 1 | `arbre-a-chat-la-foir-fouille` | `arbre a chat la foir fouille` | mar. 30 sept. 9 h 14 | 2 045 | arbres-a-chat | 170 cm |
+| 2 | `arbre-a-chat-ikea` | `arbre a chat ikea` | mer. 1 oct. 15 h 38 | 2 074 | **arbres-muraux** | parcours mural 3 éléments |
+| 3 | `arbre-a-chat-zoomalia` | `arbre a chat zoomalia` | jeu. 2 oct. 11 h 05 | 2 134 | arbres-a-chat | sol-plafond |
+| 4 | `arbre-a-chat-centrakor` | `arbre a chat centrakor` | ven. 3 oct. 17 h 22 | 2 065 | arbres-a-chat | compact |
+| 5 | `arbre-a-chat-noz` | `arbre a chat noz` | sam. 4 oct. 10 h 47 | 2 081 | arbres-a-chat | Le Massif |
+| 6 | `arbre-a-chat-shein` | `arbre a chat shein` | dim. 5 oct. 14 h 03 | 2 083 | arbres-a-chat | 184 cm |
+| 7 | `comment-eduquer-un-chat` | `comment eduquer un chat` | lun. 6 oct. 12 h 31 | 2 097 | **griffoirs** | griffoir vertical 42 |
+| 8 | `combien-de-temps-un-chat-peut-rester-seul` | `combien de temps un chat peut rester seul` | mar. 7 oct. 16 h 49 | 2 134 | **arbres-muraux** | parcours mural 5 éléments |
+| 9 | `pourquoi-mon-chat-me-suit-partout` | `pourquoi mon chat me suit partout` | mer. 8 oct. 9 h 58 | 2 077 | **arbres-muraux** | hamac mural |
+| 10 | `chat-qui-dort-sur-moi` | `chat qui dort sur moi` | jeu. 9 oct. 13 h 26 | 2 062 | arbres-a-chat | nid fermé |
+
+**Contrôles passés avant création** : harnais `verif_articles_lot2.py` **10/10** · **51 questions de FAQ, zéro doublon** ni dans le lot ni contre les 145 déjà en ligne · les dix `produit_encart` sont distincts et en ligne · **21 cibles de liens internes vérifiées, zéro morte**, et chaque guide cité est publié avant la date de l'article qui le cite · zéro cadratin · kickers vérifiés (FOIR FOUILLE, IKEA, COTES, CENTRAKOR, NOZ, SHEIN, EDUCATION, ABSENCE, COMPORTEMENT, COUCHAGE).
+
+### 17.6 Les PAA : une fenêtre Chrome unique, et le challenge anti-abus qu'elle évite
 
 Quatre requêtes ont donné avant le blocage : `arbre a chat la foir fouille` (10 questions), `arbre a chat shein` (9), `arbre a chat noz` (6), `arbre a chat zoomalia` (4). Sur les 23 questions récoltées, **12 seulement sont libres** contre les 147 déjà posées par les 27 articles en ligne, et 3 de ces 12 sont du bruit (salaire d'un vendeur, ancien nom de l'enseigne, prix chez Action qui appartient à l'article Action). **Neuf questions utilisables pour dix articles.**
 
@@ -1014,7 +1029,11 @@ Deux constats tirés de cette passe, et ils valent au delà de ce lot.
 
 **Deux, le blocage de Google n'est pas un captcha ponctuel.** Après une série de relances trop serrées, la recherche rend `google.com/sorry/index` et l'accueil pose un cookie `GOOGLE_ABUSE_EXEMPTION` : l'IP est sous challenge anti-abus, et **seule l'attente le lève**. Trois vagues de relance l'ont entretenu au lieu de le contourner. Un profil Chrome neuf n'y change rien, le blocage porte sur l'IP.
 
-`_Scripts/paa_google.py` sort corrigé de l'épisode, sur trois points : il **chauffe le profil sur l'accueil** avant de chercher, ce qui fait passer les premières requêtes là où l'attaque directe de `/search?` se faisait captcher ; il **défile et relit jusqu'à quatre fois** avant de conclure qu'une SERP ne porte pas de bloc ; et il **écrit son résultat dans le `finally`**, une exception effaçant jusqu'ici toute la récolte de la session. Le détail d'exploitation est en mémoire, pas ici.
+**Trois, la cause était la façon de piloter le navigateur, pas Google.** Le script relançait une fenêtre Chrome et un profil neuf à chaque requête : vu de Google, une flotte de navigateurs jetables. Recadrage de Raji : *« arrête d'essayer d'ouvrir à chaque fois une nouvelle page Google, ouvre-en une et navigue dessus »*. Une fois la requête **tapée dans le champ de recherche de la page ouverte** plutôt que chargée par une nouvelle URL, le taux de captcha est passé d'une requête sur deux à **une sur douze**. Les 20 requêtes suivantes ont été récoltées en deux sessions, sans blocage durable.
+
+`_Scripts/paa_google.py` sort corrigé de l'épisode, sur cinq points : il **chauffe le profil sur l'accueil** avant de chercher ; il **enchaîne les requêtes dans la page ouverte** via le champ de recherche ; il **défile et relit jusqu'à quatre fois** avant de conclure qu'une SERP ne porte pas de bloc ; un captcha ne tue plus la session, il déclenche une pause puis une reprise ; et il **écrit son résultat à chaque requête**, une exception effaçant jusqu'ici toute la récolte. Le détail d'exploitation est en mémoire, pas ici.
+
+**Bilan de récolte** : 33 requêtes passées, 145 PAA relevées, **51 retenues** après retrait des doublons contre le corpus en ligne et du bruit (le « 0.5 » du filtre interactif, les questions d'appât, le salaire d'un vendeur, la signification spirituelle). Les requêtes tête de marque étant largement épuisées, la moitié du vivier vient de secondaires passées exprès : `griffoir pour chat`, `étagère murale pour chat`, `comment choisir un arbre à chat`, `acheter un arbre à chat`, `arbre à chat centrakor avis`.
 
 ### 17.7 Definition of done du lot 5
 
@@ -1027,5 +1046,6 @@ Deux constats tirés de cette passe, et ils valent au delà de ce lot.
 - [x] 10 corps écrits, harnais vert hors FAQ, 20 liens internes vérifiés
 - [x] 10 images à la une téléversées, gate halal passé à l'œil sur 80 candidates
 - [x] Règle d'intro de Raji reportée au gabarit
-- [ ] **PAA à finir de récolter une fois le challenge anti-abus retombé**, puis FAQ posées par `build-theme/poser_faq.py`
-- [ ] Création et programmation du 30 septembre au 9 octobre, 404 à vérifier
+- [x] 51 PAA verbatim récoltées, FAQ posées par `build-theme/poser_faq.py` depuis une source unique
+- [x] Créés et programmés du 30 septembre au 9 octobre, **404 vérifiés en HEAD sur les dix**
+- [ ] Relevé Search Console à 30 jours, vers le 2026-11-08, pour savoir lesquelles captent
