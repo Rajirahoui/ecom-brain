@@ -419,3 +419,48 @@ facturés au prix affiché : `le-massif/durable` à **311,40 €** et les quatre
 Ce qui reste non mesuré : le passage en caisse. Aucun moyen de paiement n'est configuré sur la
 boutique, donc le montant réellement encaissé n'est toujours pas observable. Le point du § 9
 reste ouvert pour cette raison, pas pour une autre.
+
+### 10.6 Le Massif descend à 229 €, et pourquoi pas à 209 €
+
+Raji a demandé 209 € le 2026-09-25. **Le plancher ×2 y supprimait les deux paliers pack du
+produit phare**, le calcul étant fait avant écriture :
+
+| Prix du Massif | Paliers rendus | Marge du pack Essentiel |
+|---|---|---|
+| 249 € (avant) | seul + essentiel + durable | ×2,18 |
+| **229 € (retenu)** | **seul + essentiel + durable** | **×2,03** |
+| 226 € | les trois, sur le fil | ×2,003 |
+| 225 € | seul + durable | Essentiel tombe |
+| 209 € (demandé) | seul, tout court | ×1,87 et ×1,96 |
+
+Le point de rupture exact est **225,62 €**. Il n'est pas tenu par le Massif, dont la marge solo
+resterait à ×2,15 même à 209 €, mais par **le griffoir vertical** : 30,23 € de coût pour 59 € de
+prix, soit ×1,95 à plein tarif. Il entre dans les deux packs et les tire sous le plancher. Le
+re-sourcer débloquerait 209 €, et ce chantier reste ouvert depuis le 13/09 (§ 3).
+
+Décision de Raji après lecture du calcul : **229 €**, les trois paliers conservés.
+
+| Palier | Barré | Pack | Économie |
+|---|---|---|---|
+| seul | — | 229,00 | — |
+| essentiel | 308,00 → **288,00** | 278,50 → **258,50** | 29,50, inchangée |
+| durable | 340,90 → **320,90** | 311,40 → **291,40** | 29,50, inchangée |
+
+Contrôlé sur paniers réels : Essentiel facturé 258,50 €, Durable 291,40 €, zéro écart.
+
+**Quatre endroits écrivaient un prix devenu faux**, dont deux qu'un balayage naïf aurait ratés :
+
+- `bundle-salon`, métachamp `bandes`, deux passages : « 249 € et 59 €, soit 308 € ». Le pack y
+  est à 279 €, il ne fait donc plus gagner 29 € mais **9 €**, phrase réécrite. La fiche est en
+  DRAFT, aucun client ne la voit, mais la contradiction aurait survécu à sa republication.
+- l'article `arbre-a-chat-petrebels`, ligne du Massif dans le tableau comparatif.
+- **les articles `arbre-a-chat-gifi` et `arbre-a-chat-petrebels`, qui annoncent « notre catalogue
+  va de 99 à 249 euros »**, trois phrases au total. La borne haute du catalogue, c'était le
+  Massif : elle vaut 229 € désormais. Rien dans ces phrases ne nomme le Massif, un balayage sur
+  son nom ne les trouve pas.
+
+> [!important] « 249 » n'a pas toujours parlé du Massif
+> Vingt-six métachamps portent « Un canapé neuf ? 249 € minimum » et « de 249 à 1 149 € », qui
+> viennent d'un relevé IKEA du 1er septembre 2026 sur 22 canapés trois places. La coïncidence
+> avec l'ancien prix du Massif est fortuite. Un remplacement global de « 249 » aurait falsifié
+> vingt-six fois une donnée sourcée. Tout balayage de prix se lit en contexte, jamais en nombre nu.

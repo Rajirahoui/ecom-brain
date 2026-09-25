@@ -38,9 +38,17 @@ TOK = os.environ["SHOPIFY_ACCESS_TOKEN"]
 # le palier Durable du Massif, qui contient le poteau lot de 2, et le palier
 # Essentiel des fiches poteau. L'economie ne bouge sur ni l'un ni l'autre : elle
 # porte sur le griffoir (29,50) et sur l'herbe a chat (4,95), pas sur le poteau.
+# Baisse du 2026-09-25 (decision de Raji, meme session que la hausse ci-dessus) :
+# le Massif passe de 249,00 a 229,00 EUR. 209,00 avait ete demande, puis ecarte
+# parce que le plancher x2 y supprimait les DEUX paliers pack du produit phare
+# (Essentiel a x1,87, Durable a x1,96) : la fiche serait tombee a une seule
+# carte, sans barre ni economie. 229,00 est la coupe la plus profonde qui les
+# garde, Essentiel a x2,03. Le point de rupture exact est 225,62 EUR, et il est
+# tenu par le griffoir vertical (30,23 EUR de cout pour 59,00), pas par le
+# Massif.
 REFERENCE = {
-    ("le-massif", "essentiel"): (308.00, 29.50, 278.50),
-    ("le-massif", "durable"): (340.90, 29.50, 311.40),
+    ("le-massif", "essentiel"): (288.00, 29.50, 258.50),
+    ("le-massif", "durable"): (320.90, 29.50, 291.40),
     ("arbre-a-chat-170-cm-multi-niveaux", "essentiel"): (258.00, 29.50, 228.50),
     ("arbre-a-chat-du-sol-au-plafond-5-niveaux", "essentiel"): (208.00, 29.50, 178.50),
     ("arbre-a-chat-multi-niveaux-double-niche", "essentiel"): (198.00, 29.50, 168.50),
