@@ -123,7 +123,7 @@ def produits():
     q = """{ products(first: 50) {
       nodes { handle status
         collections(first: 8) { nodes { handle } }
-        variants(first: 5) { nodes { id } }
+        variants(first: 30) { nodes { id } }
         benefices: metafield(namespace: "fiche", key: "benefices") { value }
       } } }"""
     return gql(q)["data"]["products"]["nodes"]

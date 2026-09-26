@@ -245,7 +245,19 @@
             {%- assign ch_hp = all_products[ch_h] -%}
             {{ ch_h | json }}:{"titre":{{ ch_hp.title | json }},"image":{{ ch_hp.featured_image | image_url: width: 128 | json }},"variantes":{
               {%- for ch_lv in ch_sub.lot -%}
-                {%- assign ch_hv = ch_hp.variants | where: 'title', ch_lv | first -%}
+                {%- comment -%}
+                  Apparier par TITRE cassait des qu'une fiche gagnait une seconde
+                  option : depuis le 27/09 le poteau se vend aussi par longueur, et
+                  son titre de variante vaut « Lot de 2 / 30 cm », jamais « Lot de 2 ».
+                  On vise donc l'option : `option1` porte le lot sur les quatre
+                  fibres, `option2` la longueur quand elle existe. Sans longueur
+                  declaree, le premier lot trouve reste choisi, comme avant.
+                {%- endcomment -%}
+                {%- assign ch_hvs = ch_hp.variants | where: 'option1', ch_lv -%}
+                {%- if ch_sub.longueur -%}
+                  {%- assign ch_hvs = ch_hvs | where: 'option2', ch_sub.longueur -%}
+                {%- endif -%}
+                {%- assign ch_hv = ch_hvs | first -%}
                 {{ ch_lv | json }}:{"id":{{ ch_hv.id | json }},"prixCents":{{ ch_hv.price | json }}}{% unless forloop.last %},{% endunless %}
               {%- endfor -%}
             }}{% unless forloop.last %},{% endunless %}

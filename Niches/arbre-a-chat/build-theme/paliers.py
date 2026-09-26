@@ -100,10 +100,24 @@ LOTS_POTEAU = ["À l'unité", "Lot de 2", "Lot de 4"]
 # "defaut" est le couple deja pose en dur sur la ligne (POTEAU, "Lot de 2")
 # juste en dessous : ce n'est pas une deuxieme source de verite, seulement de
 # quoi le JS sache ou revenir si besoin.
+# Depuis le 27/09 le poteau se vend aussi par longueur (10 a 50 cm). Le bundle du
+# Massif doit donc en viser une : personne n'a mesure celle montee sur cet arbre,
+# Raji a tranche pour la mediane, 30 cm, en attendant la commande test. Le thème
+# lit cette cle pour apparier `option2` ; sans elle il apparie le seul lot.
+LONGUEUR_BUNDLE = "30 cm"
+# Shopify nomme une variante a deux options « option1 / option2 » : le lot puis
+# la longueur. Chercher « Lot de 2 » seul ne trouvait plus rien depuis le 27/09,
+# et `_prix_cout` retombait en silence sur la PREMIERE variante du produit, la
+# moins chere : le palier affichait alors un prix que le panier ne pratiquait pas.
+VARIANTE_BUNDLE = f"{LOTS_POTEAU[1]} / {LONGUEUR_BUNDLE}"
+
 SUBSTITUTS_POTEAU = {
     "fibre": FIBRES_POTEAU,
     "lot": LOTS_POTEAU,
+    "longueur": LONGUEUR_BUNDLE,
     "defaut": [POTEAU, LOTS_POTEAU[1]],
+    # `defaut` reste le couple (handle, lot) que le JS pre-selectionne : le
+    # thème y ajoute la longueur par la cle ci-dessus.
 }
 
 # handle de fiche -> liste de paliers. Un palier = (cle, nom, sous_titre, [complements]).
@@ -115,7 +129,7 @@ FICHES = {
          "Le griffoir se pose là où le chat griffe déjà", [(GRIFFOIR, None)]),
         ("durable", "L'arbre, le griffoir et la pièce d'usure",
          "Le sisal se remplace, l'arbre reste",
-         [(GRIFFOIR, None), (POTEAU, "Lot de 2", SUBSTITUTS_POTEAU)]),
+         [(GRIFFOIR, None), (POTEAU, VARIANTE_BUNDLE, SUBSTITUTS_POTEAU)]),
     ],
     "arbre-a-chat-170-cm-multi-niveaux": [
         ("seul", "L'arbre seul", "Juste l'arbre, rien d'autre", []),
@@ -215,9 +229,19 @@ OFFERTS_JOUET = {GRIFFOIR, FEUILLE, SOURIS, HAMAC,
 
 
 def _prix_cout(cat, handle, variante):
+    """Prix et cout d'une variante nommee. Une variante demandee et introuvable
+    est une ERREUR, pas un repli : jusqu'au 27/09 le repli prenait la premiere
+    variante du produit, donc la moins chere, et le palier annoncait un prix que
+    le panier ne pratiquait pas. Seul `variante=None` autorise le repli, pour les
+    fiches a variante unique."""
     vs = cat[handle]["variants"]
-    cle = variante if variante in vs else list(vs)[0]
-    return vs[cle]
+    if variante is None:
+        return vs[list(vs)[0]]
+    if variante not in vs:
+        raise ValueError(
+            f"variante introuvable au catalogue : {handle} / {variante!r}. "
+            f"Connues : {sorted(vs)[:6]}...")
+    return vs[variante]
 
 
 def _regles():

@@ -214,7 +214,7 @@ def _variante_gate_catalogue():
     if "SHOPIFY_SHOP" not in os.environ or "SHOPIFY_ACCESS_TOKEN" not in os.environ:
         print("  (ignore : SHOPIFY_SHOP/SHOPIFY_ACCESS_TOKEN absents de l'environnement)")
         return
-    q = "{ products(first:60){ nodes{ handle variants(first:5){ nodes{ id } } } } }"
+    q = "{ products(first:60){ nodes{ handle variants(first:30){ nodes{ id } } } } }"
     req = urllib.request.Request(
         f"https://{os.environ['SHOPIFY_SHOP']}/admin/api/2025-07/graphql.json",
         data=json.dumps({"query": q}).encode(),

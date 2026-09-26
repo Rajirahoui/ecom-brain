@@ -82,7 +82,7 @@ def catalogue():
     suite, pas de cas particulier a gerer plus loin).
     """
     q = """{ products(first:60){ nodes{ handle status
-             variants(first:5){ nodes{ title price
+             variants(first:30){ nodes{ title price
                inventoryItem{ unitCost{ amount } } } }
              metafield(namespace:"fiche", key:"offerts"){ value } } } }"""
     out = {}
