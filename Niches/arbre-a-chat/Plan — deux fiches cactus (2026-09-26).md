@@ -2,7 +2,7 @@
 type: plan
 title: Plan, scinder le griffoir cactus en deux fiches SEO
 niche: arbre-a-chat
-statut: à exécuter
+statut: exécuté le 2026-09-26, les deux fiches sont en DRAFT
 updated: 2026-09-26
 tags: [ecom, fiche, seo, arbre-a-chat]
 ---
@@ -62,7 +62,7 @@ ce qu'elle apporte que la place de marché n'apporte pas. Aucune slide et aucune
 Les slides déjà produites montrent la base verte. La fiche jute doit montrer sa propre base, sinon elle
 décrit un article que l'acheteur ne recevra pas.
 
-- [ ] **Étape 1 : ajouter le coloris jute au pilote**
+- [x] **Étape 1 : ajouter le coloris jute au pilote**
 
 Dans `carrousel_cactus.py`, sortir le dossier et le lock en paramètre, et ajouter une table :
 
@@ -78,7 +78,7 @@ COLORIS = {
 Le packshot jute existe déjà (`assets/chat-g6-cactus/02-packshot-jute.png`) : le copier dans le dossier
 jute sous le nom `01-packshot-jute.png` au lieu de le régénérer.
 
-- [ ] **Étape 2 : générer les quatre photos, une par appel**
+- [x] **Étape 2 : générer les quatre photos, une par appel**
 
 ```bash
 cd "Niches/arbre-a-chat/build-theme"
@@ -88,13 +88,13 @@ for s in 02 03 04 06; do python3 carrousel_cactus.py --generer jute $s; done
 Le pilote se fait tuer s'il tourne en arrière-plan derrière une tâche qui se termine : **un appel par
 slide, au premier plan**, constaté le 26/09.
 
-- [ ] **Étape 3 : rendre l'infographie des cotes du jute**
+- [x] **Étape 3 : rendre l'infographie des cotes du jute**
 
 ```bash
 python3 carrousel_cactus.py --cotes jute
 ```
 
-- [ ] **Étape 4 : contrôler**
+- [x] **Étape 4 : contrôler**
 
 ```bash
 md5 -q ../assets/chat-g6-cactus-jute/*.png | sort | uniq -d   # doit ne rien rendre
@@ -102,7 +102,7 @@ md5 -q ../assets/chat-g6-cactus-jute/*.png | sort | uniq -d   # doit ne rien ren
 
 Puis ouvrir les cinq fichiers : chacun montre la base **jute**, aucun ne montre la base verte.
 
-- [ ] **Étape 5 : commit**
+- [x] **Étape 5 : commit**
 
 ```bash
 git add "Niches/arbre-a-chat/assets/chat-g6-cactus-jute" "Niches/arbre-a-chat/build-theme/carrousel_cactus.py"
@@ -120,7 +120,7 @@ git commit -m "feat(arbre-a-chat): les cinq slides du cactus a base jute"
 Une bande de fiche porte sa propre image, servie depuis Files et **plafonnée à 250 Ko**, pas depuis la
 galerie. Trois bandes portent une image, sur deux fiches, donc six fichiers.
 
-- [ ] **Étape 1 : écrire le test de la contrainte de poids**
+- [x] **Étape 1 : écrire le test de la contrainte de poids**
 
 ```python
 # build-theme/test_bandes_cactus.py
@@ -133,14 +133,14 @@ def test_chaque_derive_tient_sous_250_ko(tmp_path):
         assert out.stat().st_size <= 250 * 1024, f"{nom} : {out.stat().st_size} octets"
 ```
 
-- [ ] **Étape 2 : lancer le test, vérifier qu'il échoue**
+- [x] **Étape 2 : lancer le test, vérifier qu'il échoue**
 
 ```bash
 python3 -m pytest build-theme/test_bandes_cactus.py -q
 ```
 Attendu : ÉCHEC, `bandes_cactus` n'existe pas.
 
-- [ ] **Étape 3 : écrire `bandes_cactus.py`**
+- [x] **Étape 3 : écrire `bandes_cactus.py`**
 
 ```python
 A_DERIVER = [
@@ -164,15 +164,15 @@ def deriver(src, dst):
     return dst
 ```
 
-- [ ] **Étape 4 : lancer le test, vérifier qu'il passe**
+- [x] **Étape 4 : lancer le test, vérifier qu'il passe**
 
-- [ ] **Étape 5 : téléverser et enregistrer les URL**
+- [x] **Étape 5 : téléverser et enregistrer les URL**
 
 ```bash
 python3 bandes_cactus.py --televerser   # ecrit urls_cactus.json
 ```
 
-- [ ] **Étape 6 : commit**
+- [x] **Étape 6 : commit**
 
 ---
 
@@ -182,7 +182,7 @@ python3 bandes_cactus.py --televerser   # ecrit urls_cactus.json
 - Créer : `build-theme/fiches_cactus.py`, `build-theme/cactus_contenu.json`
 - Cible : produit `gid://shopify/Product/15907249258879`
 
-- [ ] **Étape 1 : écrire le test de la garde de copy**
+- [x] **Étape 1 : écrire le test de la garde de copy**
 
 ```python
 # build-theme/test_fiches_cactus.py
@@ -210,9 +210,9 @@ def test_les_deux_fiches_ont_des_titres_et_handles_distincts():
     assert v["description"] != j["description"]
 ```
 
-- [ ] **Étape 2 : lancer les tests, vérifier qu'ils échouent**
+- [x] **Étape 2 : lancer les tests, vérifier qu'ils échouent**
 
-- [ ] **Étape 3 : écrire `cactus_contenu.json`, partie verte**
+- [x] **Étape 3 : écrire `cactus_contenu.json`, partie verte**
 
 Contenu exact à poser, angle propre au coloris : le vert se fond dans les plantes.
 
@@ -238,7 +238,7 @@ Contenu exact à poser, angle propre au coloris : le vert se fond dans les plant
 }
 ```
 
-- [ ] **Étape 4 : écrire les cinq bandes de la fiche verte**
+- [x] **Étape 4 : écrire les cinq bandes de la fiche verte**
 
 Même schéma que les griffoirs en ligne : `colonnes`, `texte_image`, `image_texte`, `faq`, `signature`.
 Les cotes des bandes viennent du visuel fabricant, aucune autre.
@@ -271,9 +271,9 @@ Les cotes des bandes viennent du visuel fabricant, aucune autre.
 ]
 ```
 
-- [ ] **Étape 5 : lancer les tests, vérifier qu'ils passent**
+- [x] **Étape 5 : lancer les tests, vérifier qu'ils passent**
 
-- [ ] **Étape 6 : écrire la fiche sur Shopify**
+- [x] **Étape 6 : écrire la fiche sur Shopify**
 
 `fiches_cactus.py --vert --ecrire` fait, dans cet ordre :
 
@@ -285,14 +285,14 @@ Les cotes des bandes viennent du visuel fabricant, aucune autre.
    `specs.dimensions`, `specs.matieres`, `mm-google-shopping.*` ;
 3. relecture et affichage de ce qui a été posé.
 
-- [ ] **Étape 7 : contrôler**
+- [x] **Étape 7 : contrôler**
 
 ```bash
 python3 fiches_cactus.py --lire
 ```
 Attendu : prix 89,90 €, une variante, dix métachamps, sept médias, aucune image de base jute.
 
-- [ ] **Étape 8 : commit**
+- [x] **Étape 8 : commit**
 
 ---
 
@@ -304,7 +304,7 @@ Attendu : prix 89,90 €, une variante, dix métachamps, sept médias, aucune im
 Angle distinct : le jute s'accorde au bois et aux paniers, il se fait oublier là où le vert se remarque.
 Ni le titre, ni le H1, ni la description, ni les bandes ne se paraphrasent.
 
-- [ ] **Étape 1 : compléter `cactus_contenu.json` pour le jute**
+- [x] **Étape 1 : compléter `cactus_contenu.json` pour le jute**
 
 ```json
 {
@@ -328,18 +328,18 @@ Ni le titre, ni le H1, ni la description, ni les bandes ne se paraphrasent.
 }
 ```
 
-- [ ] **Étape 2 : écrire les cinq bandes du jute**, sur le même schéma, avec leurs propres textes et les
+- [x] **Étape 2 : écrire les cinq bandes du jute**, sur le même schéma, avec leurs propres textes et les
   URL `ch-g6-jute-*`. La bande « Où le poser » parle du parquet et des paniers, pas des plantes.
 
-- [ ] **Étape 3 : lancer les tests de la tâche 3**, qui couvrent aussi le jute (titres et handles distincts).
+- [x] **Étape 3 : lancer les tests de la tâche 3**, qui couvrent aussi le jute (titres et handles distincts).
 
-- [ ] **Étape 4 : créer la fiche**
+- [x] **Étape 4 : créer la fiche**
 
 `fiches_cactus.py --jute --ecrire` crée le produit en DRAFT, gabarit `ch-griffoir`, une variante à
 89,90 € SKU `CHAT-G6-CACTUS-JUTE`, coût 39,30 €, le publie sur le canal Online Store, puis pose ses
 sept médias depuis `assets/chat-g6-cactus-jute/` avec les alts en français.
 
-- [ ] **Étape 5 : contrôler et commit**
+- [x] **Étape 5 : contrôler et commit**
 
 ---
 
@@ -349,7 +349,7 @@ sept médias depuis `assets/chat-g6-cactus-jute/` avec les alts en français.
 - Modifier : `build-theme/fiches_cactus.py`
 - Créer : `Niches/arbre-a-chat/Fiches — griffoir cactus (2026-09-26).md`
 
-- [ ] **Étape 1 : écrire le test du croisement**
+- [x] **Étape 1 : écrire le test du croisement**
 
 ```python
 def test_le_croisement_pointe_les_deux_fiches():
@@ -359,7 +359,7 @@ def test_le_croisement_pointe_les_deux_fiches():
         assert len(refs) == 2 and len(set(refs)) == 2
 ```
 
-- [ ] **Étape 2 : poser les trois métachamps sur les deux fiches**
+- [x] **Étape 2 : poser les trois métachamps sur les deux fiches**
 
 ```bash
 python3 fiches_cactus.py --croisement
@@ -368,13 +368,13 @@ python3 fiches_cactus.py --croisement
 `fiche.couleurs` reçoit la liste des deux identifiants, dans l'ordre vert puis jute, sur les deux fiches.
 `fiche.couleur_nom` et `fiche.couleur_hex` reçoivent leur valeur propre.
 
-- [ ] **Étape 3 : vérifier le rendu**
+- [x] **Étape 3 : vérifier le rendu**
 
 Les deux fiches étant en DRAFT, les pastilles ne rendent pas encore sur le storefront : le thème masque
 une couleur indisponible. Contrôler par l'API que les trois métachamps sont présents des deux côtés, et
 noter que le rendu se vérifie au passage en ACTIVE.
 
-- [ ] **Étape 4 : écrire le livrable vault** : les deux fiches, leur angle, leurs cotes et leur source,
+- [x] **Étape 4 : écrire le livrable vault** : les deux fiches, leur angle, leurs cotes et leur source,
   le prix et sa justification, le rappel de marge.
 
-- [ ] **Étape 5 : commit final**
+- [x] **Étape 5 : commit final**
