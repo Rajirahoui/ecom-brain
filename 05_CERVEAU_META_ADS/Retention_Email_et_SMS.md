@@ -2,7 +2,7 @@
 type: methode
 title: Rétention — email & SMS sur la base construite par la publicité
 cerveau: META
-updated: 2026-08-12
+updated: 2026-09-26
 tags: [email, sms, retention, klaviyo, flows, cpa]
 ---
 
@@ -10,7 +10,8 @@ tags: [email, sms, retention, klaviyo, flows, cpa]
 
 > **Mission.** Monétiser la base client que la publicité a payée, à un coût d'acquisition très inférieur. Le trafic payant est déjà acheté : le laisser repartir sans rien capitaliser, c'est repayer Meta pour chaque vente suivante.
 > **Entrées** : store qui tourne, base client qui se constitue, `BRIEF NICHE` § 0 (voix) et § 1 (vocabulaire du persona).
-> **Sortie** : deux flows automatisés qui tournent, conformes au gate et au RGPD.
+> **Sortie** : trois flows automatisés et un popup de capture, conformes au gate et au RGPD.
+> **Le montage pas à pas** (Klaviyo, DNS, API, popup, les 9 mails) : [[05_CERVEAU_META_ADS/Recette montage flows email Klaviyo]]. Ce fichier-ci garde le pourquoi et les règles.
 > **Hub du cerveau** : [[05_CERVEAU_META_ADS/00_Cerveau META]].
 
 ---
@@ -36,9 +37,15 @@ Ordre de grandeur annoncé : l'email marketing peut représenter **jusqu'à 30 %
 
 Outil cité : **Klaviyo**, intégré nativement à Shopify.
 
+> [!note] Pratique retenue le 2026-09-03 — contradiction consignée
+> Sur Olyvor, trois flows (Bienvenue, Abandon de checkout, Post-achat) et le popup ont été montés **au lancement, à 0 commande**. Motif : le plan gratuit de Klaviyo les rend gratuits, et ils travaillent dès le premier visiteur. Le seuil de 5 000 € par jour ci-dessus reste la claim de RayEcom ; le live EcomBoss avec Rayan dit « dès le premier trafic payant » (`wiki/sources/2026-08-20-ecom-boss-lives-redif-10-02-2025-e-mailing-klaviyo-avec-rayan`). Les autres flows attendent toujours des données : liste dans la recette, §9.
+
 ## 2. Les deux flows
 
 ### Panier abandonné
+
+> [!note] Version de la source, pas celle qu'on monte
+> La table ci-dessous est la séquence RayEcom. La séquence montée sur Olyvor est H+1 / J+1 / J+3, **sans aucune remise avant 24 h** (Tom Boeglin, `wiki/sources/2026-09-03-tom-boeglin-10-flows-emailing-klaviyo`), avec le code à J+3 réservé aux non-inscrits. Détail : recette §3.8.
 
 | # | Moment | Contenu proposé par la source | Verdict |
 |---|---|---|---|

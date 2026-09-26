@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau META ADS — créer la demande par interruption
 cerveau: META
-updated: 2026-08-08
+updated: 2026-09-26
 tags: [meta-ads, paid-social, creative, interruption]
 aliases:
   - META
@@ -83,6 +83,7 @@ Ce cerveau est l'**opposé volontaire** du cerveau INTENTION ET VEILLE (Google, 
 | [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Structures_Campagnes_Meta]] | méthode | objectifs, CBO/ABO, audiences, protocole de test créa, attribution, Pixel + API de conversions, consentement RGPD, nomenclature, diagnostic, politiques Meta |
 | [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets]] | méthode | budget de test, durée minimale de jugement, seuils de coupe/montée, scaling vertical vs horizontal, fatigue créative, saisonnalité |
 | [[05_CERVEAU_META_ADS/Retention_Email_et_SMS]] | méthode | monétiser la base que la publicité a payée : flows panier abandonné et post-achat, SMS, cadre RGPD. **Rattaché ici par adjacence — le vault n'a pas de cerveau rétention** |
+| [[05_CERVEAU_META_ADS/Recette montage flows email Klaviyo]] | recette | le montage complet rejoué d'Olyvor : compte et clé API, domaine d'envoi, code de bienvenue, 3 flows, popup, les 9 mails, pièges de l'API, contrôle halal. **À lire dès qu'on remonte les mails d'un store** |
 | [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Funnel_Creatif_et_Natives]] | méthode | **quoi produire et en quelle proportion** : TOFU/MOFU/BOFU adossé à l'awareness du BRIEF, structure de native et sa ligne licite, statics, structure d'ad copy |
 | [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Hooks_et_Angles_Creatifs]] | méthode | typologie de hooks, dérivation depuis l'angle du BRIEF, structure de vidéo courte, formats, TikTok vs Reels, répertoire de tournage conforme |
 | [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Briefs_UGC_et_Editeurs]] | méthode + gabarit | brief créateur/monteur prêt à copier, sélection, recette de livraison, droits d'usage, alternatives sans UGC |

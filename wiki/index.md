@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-09-14
+updated: 2026-09-26
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,8 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+- [[wiki/sources/2026-09-03-tom-boeglin-10-flows-emailing-klaviyo|Tom Boeglin — 10 flows emailing indispensables (Klaviyo)]] — les 10 automatisations d'une agence Klaviyo en 3 phases CRM (intention, post-achat, inactifs) · **aucune remise avant 24 h** dans l'abandon de checkout · popup à **≥ 3 %** de soumission · post-achat > 60 % d'ouverture · winback : enquête plutôt qu'offre. Stratégie de départ du montage Olyvor, rejoué dans la recette META.
 
 **Pack de gabarits de pages légales FR** (ingest du 2026-08-29) — la matière à publier pour les sept pages que le compte marchand crawle, lue de façon critique.
 

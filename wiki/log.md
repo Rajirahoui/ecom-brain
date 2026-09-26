@@ -139,3 +139,5 @@ Ce que le relevé apprend :
 - Boucle écrite : après chaque génération, on verse les sources qui ont marché, celles qui ont déçu, et les rejets.
 
 → [[wiki/concepts/decors-reels-generation-images-produit]]
+
+## [2026-09-26] ingest | Tom Boeglin — 10 flows emailing Klaviyo (YouTube, 2023) + montage Olyvor du 2026-09-03 | **1 page source, 11 claims `asserted`, 2 contradictions consignées** (remise avant 24 h contre RayEcom ; seuil de démarrage). Le transcript venait d'un clipping du vault Obsidian Google Ads, copié tel quel dans `raw/transcripts/`. Le document de montage Olyvor et son script API sont figés dans `raw/montages/` : c'est la mise en œuvre réelle de la stratégie, rejouée en recette générique dans `05_CERVEAU_META_ADS/Recette montage flows email Klaviyo` à la demande de Raji (« je vais te demander de le refaire pour un autre shop »). Ingest écrit sans gate d'OK, sur délégation explicite. Concept-extract non lancé : `Flows email` pourra absorber les claims des flows reportés.

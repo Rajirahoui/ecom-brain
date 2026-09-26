@@ -8,6 +8,16 @@ updated: 2026-09-15
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-09-26] — Montage mail Olyvor ancré dans le cerveau META
+
+Raji a demandé de retrouver la vidéo sur les mails envoyée lors de la mise en place de la stratégie email, puis de l'**ancrer**, pour redemander le même montage sur un autre shop. Elle n'était pas dans ce vault mais dans **Obsidian Google Ads** (`Clippings/`), avec le document de montage d'Olyvor (`_Ressources/SETUP - Flows email Olyvor (Klaviyo).md`, 2026-09-03).
+
+- **Sources figées** : transcript Tom Boeglin → `raw/transcripts/2026-09-03-tom-boeglin-10-flows-emailing-klaviyo.md` ; montage Olyvor et script API → `raw/montages/` (nouveau dossier : mises en œuvre réelles d'un autre vault, gardées comme référence).
+- **Recette** : `05_CERVEAU_META_ADS/Recette montage flows email Klaviyo`. Store-agnostique : ce que seul Raji fait, table des faits, clé API à 11 portées, DNS, code, 3 flows, popup, rôle des 9 mails, 7 pièges de l'API, contrôle halal, budget du plan gratuit, les 7 flows reportés.
+- **Branchements** : route 3A dans l'orchestrateur (`montage mail`, `klaviyo`, `les flows`…, testée avec `route.py --test`), ligne dans la carte du hub META, renvoi et deux contradictions consignées dans `Retention_Email_et_SMS`, page source wiki + index + log, pointeur en mémoire.
+- **Constat sur le snapshot Olyvor** : c'est un journal de chantier dont plusieurs sections sont périmées par des décisions prises plus bas (délais de transit, visuels). La recette dit lesquelles font foi.
+- **Prochaine étape** : au premier montage dans ce vault, poser `_Scripts/klaviyo-api.sh` paramétré par store (pré-vol TDD) et consigner les IDs dans `Niches/<niche>/Flows email.md`.
+
 ## [2026-09-16] — le-sac-chat : tournée quotidienne (article, Pinterest, Instagram)
 
 Réveil du robot sur trois tâches en retard : **article, Pinterest, Instagram**. Pas de backlink aujourd'hui — septembre est déjà à 5 liens (plafond mensuel), la commande `maviedechat.net` du 15-09 attend encore la réponse du partenaire, et l'écart minimum de 4 à 8 jours n'est pas écoulé.
