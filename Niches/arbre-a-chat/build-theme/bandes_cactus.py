@@ -23,6 +23,11 @@ PLAFOND = 250 * 1024
 
 # source dans assets/, nom servi dans Files
 A_DERIVER = [
+    # La bande des cotes montre le PRODUIT, pas une infographie : decision de Raji
+    # du 26/09. Les chiffres vivent dans le tableau de la bande, l'image sert a
+    # voir l'objet. L'infographie reste dans la galerie.
+    ("chat-g6-cactus/01-packshot-vert.png", "ch-g6-vert-packshot"),
+    ("chat-g6-cactus-jute/01-packshot-jute.png", "ch-g6-jute-packshot"),
     ("chat-g6-cactus/03-salon.png", "ch-g6-vert-ou-le-poser"),
     ("chat-g6-cactus/06-cotes.png", "ch-g6-vert-cotes"),
     ("chat-g6-cactus/04-base.png", "ch-g6-vert-base"),
@@ -32,6 +37,8 @@ A_DERIVER = [
 ]
 
 ALTS = {
+    "ch-g6-vert-packshot": "Griffoir cactus a base verte, vue d'ensemble sur fond clair",
+    "ch-g6-jute-packshot": "Griffoir cactus a base jute, vue d'ensemble sur fond clair",
     "ch-g6-vert-ou-le-poser": "Griffoir cactus a base verte pose au sol pres d'un canape",
     "ch-g6-vert-cotes": "Cotes du griffoir cactus a base verte, troncs de 83, 58 et 33 cm",
     "ch-g6-vert-base": "Base ronde verte du griffoir cactus, a ras du parquet",

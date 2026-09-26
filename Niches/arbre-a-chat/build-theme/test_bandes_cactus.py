@@ -23,10 +23,10 @@ def test_les_six_sources_existent():
         assert (bandes_cactus.ASSETS / src).exists(), src
 
 
-def test_les_deux_coloris_ont_chacun_leurs_trois_images():
+def test_les_deux_coloris_ont_chacun_leurs_quatre_images():
     noms = [n for _s, n in bandes_cactus.A_DERIVER]
-    assert len([n for n in noms if "-vert-" in n]) == 3
-    assert len([n for n in noms if "-jute-" in n]) == 3
+    assert len([n for n in noms if "-vert-" in n]) == 4
+    assert len([n for n in noms if "-jute-" in n]) == 4
     assert len(set(noms)) == len(noms)
 
 

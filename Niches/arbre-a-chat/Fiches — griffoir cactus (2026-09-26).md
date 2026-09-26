@@ -68,6 +68,18 @@ Les tests de copy tournent sans réseau et sans pytest (`python3 test_fiches_cac
 Contrôlé en plus sur l'API après écriture : prix 89,90 €, coût 39,30 € conservé, six médias en 1254 par
 fiche, aucun média de l'autre coloris, croisement pointant deux fiches distinctes.
 
+## La bande des cotes montre le produit, pas un schéma
+
+Décision de Raji du 26/09, après rendu : à droite de la bande « Les cotes », l'image est **le packshot
+de la fiche**, celui du bon coloris, sans aucun texte, sur le fond crème de la marque. Les chiffres
+restent à gauche, dans le tableau de la bande, où ils sont sélectionnables et exacts.
+
+L'infographie des cotes n'est pas supprimée : elle reste dans la galerie, en sixième position, où elle
+sert encore. Ce qui disparaît, c'est la redondance entre le tableau et l'image de la même bande.
+
+Le fond reste `#FDFBF7` et non blanc pur : le bloc lui-même est crème, une image sur blanc franc y
+découperait un rectangle visible.
+
 ## Ce qui reste
 
 - **Les pastilles de couleur ne rendent pas tant que les fiches sont en DRAFT** : le thème masque une
