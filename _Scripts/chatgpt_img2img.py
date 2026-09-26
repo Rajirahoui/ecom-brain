@@ -108,13 +108,31 @@ class Chat:
         ouvert, et le script l'a prise pour la reponse a la requete SUIVANTE. Le
         visuel enregistre n'avait alors rien a voir avec ce qui etait demande.
         Dans un fil vide, tout rendu present est forcement le notre.
+
+        Le 2026-09-27, `Page.navigate` vers la racine est parfois restee sur le
+        fil precedent (l'application reecrit l'URL). On verifie donc l'URL
+        obtenue, et a defaut on clique le lien « Nouveau chat ».
         """
         self.cmd("Page.enable")
-        self.cmd("Page.navigate", url="https://chatgpt.com/")
-        for _ in range(30):
-            time.sleep(2)
-            if self.connecte() and not self.compte_rendus() and not self.js(
-                    "document.querySelectorAll('[data-message-author-role]').length"):
+        for essai in range(3):
+            self.cmd("Page.navigate", url="https://chatgpt.com/")
+            for _ in range(15):
+                time.sleep(2)
+                url = self.js("location.href") or ""
+                if "/c/" not in url and self.connecte() and not self.compte_rendus():
+                    return True
+            if essai == 0:
+                continue
+            # Repli : le bouton de l'interface, qui lui vide toujours le composer.
+            self.js("""(() => {
+              const b = [...document.querySelectorAll('a, button')].find(
+                e => /nouveau chat|new chat/i.test(e.textContent || '')
+                     || e.getAttribute('data-testid') === 'create-new-chat-button');
+              if (b) b.click();
+              return !!b;
+            })()""")
+            time.sleep(4)
+            if not self.compte_rendus() and self.connecte():
                 return True
         raise SystemExit("le fil neuf ne se vide pas : page bloquee ou session perdue")
 

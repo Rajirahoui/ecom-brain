@@ -90,6 +90,23 @@ JavaScript, ce qui le faisait rendre zéro sans erreur. Signalé par Raji, corri
   schéma, la FAQ « Quelle longueur je prends ? », et zéro occurrence de « prévu pour Le Massif ».
 - Sur la fiche du Massif : les douze combinaisons du bundle résolues, toutes sur le 30 cm.
 
+## Chaque fiche ne montre plus que sa propre fibre
+
+Relevé par Raji le 27/09 : sur une fiche de couleur, quatre visuels montraient encore la corde écrue.
+Deux étaient dans la galerie (le dévissage du poteau usé, la macro de l'insert), deux étaient des images
+de bande (l'usure sur l'arbre, l'insert face à son logement). Ils avaient été téléversés sous un nom
+coloré, mais le fichier venait du dossier écru : le nom mentait, l'image aussi.
+
+Les douze déclinaisons manquantes ont été produites, trois fibres fois quatre visuels, chacune en img2img
+avec deux références, le visuel écru pour la composition et la photo de la fibre pour la corde. Le
+contrôle porte maintenant sur les fichiers servis par la page réelle : douze visuels par fiche, tous au
+nom de leur fibre, aucun emprunt à une autre.
+
+Le schéma des cinq longueurs entre aussi dans la galerie, en plus de sa bande, sur les quatre fiches.
+
+**Le brun et le jute se ressemblent réellement.** Ce n'est pas une dérive du moteur : les deux photos
+fournisseur sont déjà proches, et chaque rendu suit la sienne. Les packshots en ligne le montraient déjà.
+
 ## Ce qui reste
 
 - **Le mapping DSERS des soixante variantes** est à faire à la main, fournisseur par longueur.
