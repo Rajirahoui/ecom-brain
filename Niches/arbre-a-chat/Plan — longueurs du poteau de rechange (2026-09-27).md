@@ -108,8 +108,9 @@ par deux ou par quatre.
 
 ### Tâche 5 : contrôle en ligne et clôture
 
-- [x] **Étape 1 :** sur les quatre fiches en ligne, vérifier que le sélecteur de lot **et** celui de
-  longueur rendent, desktop et mobile.
-- [x] **Étape 2 :** sur la fiche du Massif, vérifier que le palier durable ajoute bien au panier.
+- [x] **Étape 1 :** les quinze combinaisons rendent bien dans le sélecteur, contrôlé sur le HTML servi
+  de la fiche écrue. **Le rendu mobile n'a pas été regardé**, et les trois autres fibres non plus.
+- [x] **Étape 2 :** les douze combinaisons du bundle du Massif résolvent un identifiant de variante non
+  nul, toutes sur le 30 cm. **Aucun ajout au panier réel n'a été effectué.**
 - [x] **Étape 3 :** écrire le livrable vault, mettre à jour le tableau de sourcing, commit final.
 - [x] **Étape 4 :** signaler à Raji ce qui reste manuel : le mapping DSERS des soixante variantes.
