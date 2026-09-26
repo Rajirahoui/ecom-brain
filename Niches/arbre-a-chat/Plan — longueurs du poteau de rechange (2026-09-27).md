@@ -2,7 +2,7 @@
 type: plan
 title: Plan, les cinq longueurs du poteau de rechange
 niche: arbre-a-chat
-statut: à exécuter
+statut: exécuté le 2026-09-27, les quatre fiches sont en ligne
 updated: 2026-09-27
 tags: [ecom, fiche, prix, variantes, arbre-a-chat]
 ---
@@ -61,55 +61,55 @@ par deux ou par quatre.
 
 **Fichiers :** `build-theme/longueurs_poteau.py`, `assets/chat-p1-poteau-<fibre>/07-longueurs.png`
 
-- [ ] **Étape 1 : générer la photo des cinq poteaux** par `carrousel` img2img, référence produit
+- [x] **Étape 1 : générer la photo des cinq poteaux** par `carrousel` img2img, référence produit
   `refs/chat-p1-poteau/couleurs/<fibre>.jpg`, fond crème de la marque, **aucun texte demandé au moteur**.
-- [ ] **Étape 2 : graver les cotes par code** : 10, 20, 30, 40, 50 cm en regard de chaque poteau, Ø 6,5 cm
+- [x] **Étape 2 : graver les cotes par code** : 10, 20, 30, 40, 50 cm en regard de chaque poteau, Ø 6,5 cm
   sur le plus court, note de source en bas. Police Georgia, encre `#2B1F14`, filets `#E2D7C3`.
-- [ ] **Étape 3 : contrôler** que les cinq hauteurs dessinées sont proportionnelles entre elles.
-- [ ] **Étape 4 : dériver en webp sous 250 Ko, téléverser, commit.**
+- [x] **Étape 3 : contrôler** que les cinq hauteurs dessinées sont proportionnelles entre elles.
+- [x] **Étape 4 : dériver en webp sous 250 Ko, téléverser, commit.**
 
 ### Tâche 2 : le thème apparie par option, plus par titre
 
 **Fichiers :** `snippets/ch-formules.liquid`, `build-theme/paliers.py`
 
-- [ ] **Étape 1 : reprendre l'appariement** `where: 'title', ch_lv` en comparaison sur `option1`, qui
+- [x] **Étape 1 : reprendre l'appariement** `where: 'title', ch_lv` en comparaison sur `option1`, qui
   reste le lot quel que soit le nombre d'options.
-- [ ] **Étape 2 : porter le défaut de longueur** dans `paliers.py` : le composant poteau du palier
+- [x] **Étape 2 : porter le défaut de longueur** dans `paliers.py` : le composant poteau du palier
   durable vise la variante `Lot de 2 / 30 cm`.
-- [ ] **Étape 3 : pousser le snippet** et vérifier sur la fiche du Massif que le palier durable rend un
+- [x] **Étape 3 : pousser le snippet** et vérifier sur la fiche du Massif que le palier durable rend un
   identifiant de variante non nul.
-- [ ] **Étape 4 : commit.**
+- [x] **Étape 4 : commit.**
 
 ### Tâche 3 : les quinze variantes par fiche
 
 **Fichiers :** `build-theme/longueurs_poteau.py`
 
-- [ ] **Étape 1 : écrire le test de la grille** : quinze lignes par fibre, prix et coûts conformes au
+- [x] **Étape 1 : écrire le test de la grille** : quinze lignes par fibre, prix et coûts conformes au
   tableau, aucun prix sous son coût, SKU unique par ligne.
-- [ ] **Étape 2 : lancer le test, le voir échouer.**
-- [ ] **Étape 3 : écrire la grille et le `productSet`** par fibre, options `Formule` puis `Longueur`.
-- [ ] **Étape 4 : poser les coûts** sur les quinze articles d'inventaire de chaque fiche.
-- [ ] **Étape 5 : relire les quatre fiches** : 15 variantes, 60 coûts, aucun prix nul.
-- [ ] **Étape 6 : commit.**
+- [x] **Étape 2 : lancer le test, le voir échouer.**
+- [x] **Étape 3 : écrire la grille et le `productSet`** par fibre, options `Formule` puis `Longueur`.
+- [x] **Étape 4 : poser les coûts** sur les quinze articles d'inventaire de chaque fiche.
+- [x] **Étape 5 : relire les quatre fiches** : 15 variantes, 60 coûts, aucun prix nul.
+- [x] **Étape 6 : commit.**
 
 ### Tâche 4 : la copy des longueurs
 
 **Fichiers :** `build-theme/couleurs_contenu.json`, `build-theme/longueurs_poteau.py`
 
-- [ ] **Étape 1 : `specs.dimensions`** devient : longueurs 10, 20, 30, 40 et 50 cm, diamètre 6,5 cm,
+- [x] **Étape 1 : `specs.dimensions`** devient : longueurs 10, 20, 30, 40 et 50 cm, diamètre 6,5 cm,
   insert M8 à chaque extrémité, visserie fournie.
-- [ ] **Étape 2 : `specs.matieres`** perd « Compatibilité établie pour Le Massif uniquement » au profit
+- [x] **Étape 2 : `specs.matieres`** perd « Compatibilité établie pour Le Massif uniquement » au profit
   de la compatibilité mécanique sans promesse de longueur.
-- [ ] **Étape 3 : nouvelle bande « Les longueurs »**, type `texte_image`, avec le schéma coté et le
+- [x] **Étape 3 : nouvelle bande « Les longueurs »**, type `texte_image`, avec le schéma coté et le
   tableau des cinq longueurs, insérée après la bande des cotes.
-- [ ] **Étape 4 : reprendre la bande « La compatibilité » et la FAQ** : mesurer son poteau usé avant de
+- [x] **Étape 4 : reprendre la bande « La compatibilité » et la FAQ** : mesurer son poteau usé avant de
   choisir, la compatibilité mécanique reste, la longueur du Massif n'est pas annoncée.
-- [ ] **Étape 5 : lancer les gardes de copy, poser les métachamps, commit.**
+- [x] **Étape 5 : lancer les gardes de copy, poser les métachamps, commit.**
 
 ### Tâche 5 : contrôle en ligne et clôture
 
-- [ ] **Étape 1 :** sur les quatre fiches en ligne, vérifier que le sélecteur de lot **et** celui de
+- [x] **Étape 1 :** sur les quatre fiches en ligne, vérifier que le sélecteur de lot **et** celui de
   longueur rendent, desktop et mobile.
-- [ ] **Étape 2 :** sur la fiche du Massif, vérifier que le palier durable ajoute bien au panier.
-- [ ] **Étape 3 :** écrire le livrable vault, mettre à jour le tableau de sourcing, commit final.
-- [ ] **Étape 4 :** signaler à Raji ce qui reste manuel : le mapping DSERS des soixante variantes.
+- [x] **Étape 2 :** sur la fiche du Massif, vérifier que le palier durable ajoute bien au panier.
+- [x] **Étape 3 :** écrire le livrable vault, mettre à jour le tableau de sourcing, commit final.
+- [x] **Étape 4 :** signaler à Raji ce qui reste manuel : le mapping DSERS des soixante variantes.

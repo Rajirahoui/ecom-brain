@@ -119,30 +119,60 @@ class Chat:
         raise SystemExit("le fil neuf ne se vide pas : page bloquee ou session perdue")
 
     def joindre(self, chemins):
+        """Attache les fichiers au composer, et NE REND LA MAIN QUE SI c'est fait.
+
+        Le 27/09, l'attachement a echoue en silence : la nouvelle interface pose
+        trois `input[type=file]` et un seul est celui du composer. L'ancien code
+        visait le premier `accept` d'images, ne voyait aucune vignette, attendait
+        quatre secondes et rendait la main quand meme. Le prompt partait donc SANS
+        ses references, et ChatGPT repondait en les reclamant, en texte : cote
+        script, cela ressemble a une generation lente, pas a une erreur.
+
+        On essaie donc chaque champ candidat, et on exige une vignette.
+        """
+        chemins = [str(Path(p).resolve()) for p in chemins]
         doc = self.cmd("DOM.getDocument")["root"]["nodeId"]
-        noeud = self.cmd("DOM.querySelector", nodeId=doc, selector="#upload-photos")["nodeId"]
-        if not noeud:
-            # L'id a disparu : on retrouve le champ par son accept, et on lui en
-            # repose un pour pouvoir le viser par selecteur.
-            self.js(f"""(() => {{
-              const e = {SEL_FICHIERS};
-              if (e) e.id = 'upload-photos-claude';
-              return !!e;
-            }})()""")
+        candidats = self.js("""(() => {
+          const es = [...document.querySelectorAll('input[type=file]')];
+          es.forEach((e, i) => { if (!e.id) e.id = 'ch-file-' + i; });
+          return JSON.stringify(es.map(e => ({id: e.id, accept: e.accept || ''})));
+        })()""")
+        candidats = json.loads(candidats or "[]")
+        ordre = [c for c in candidats if "image" in c["accept"]] + \
+                [c for c in candidats if "image" not in c["accept"]]
+        if not ordre:
+            raise SystemExit("aucun input[type=file] dans la page : selecteur a recapturer")
+        for c in ordre:
             noeud = self.cmd("DOM.querySelector", nodeId=doc,
-                             selector="#upload-photos-claude")["nodeId"]
-        if not noeud:
-            raise SystemExit("champ de fichiers introuvable : selecteur a recapturer")
-        self.cmd("DOM.setFileInputFiles", nodeId=noeud,
-                 files=[str(Path(p).resolve()) for p in chemins])
-        # l'apercu des pieces jointes doit apparaitre avant l'envoi, sinon le
-        # prompt part sans ses references et ChatGPT repond du texte.
-        for _ in range(30):
-            time.sleep(2)
-            if self.js("document.querySelectorAll('img[alt*=\"chargé\"], "
-                       "[data-testid*=\"attachment\"], .group\\\\/attachment').length") :
-                return
-        time.sleep(4)
+                             selector=f"#{c['id']}")["nodeId"]
+            if not noeud:
+                continue
+            self.cmd("DOM.setFileInputFiles", nodeId=noeud, files=chemins)
+            for _ in range(15):
+                time.sleep(2)
+                if self.compte_jointes() >= len(chemins):
+                    return
+        raise SystemExit(
+            f"les {len(chemins)} piece(s) jointe(s) ne sont jamais apparues. "
+            "Champ de fichiers a recapturer.")
+
+    def compte_jointes(self):
+        """Vignettes de pieces jointes dans le composer.
+
+        Le selecteur tient sur UNE ligne : un saut de ligne au milieu d'une
+        chaine JavaScript est une erreur de syntaxe, `Runtime.evaluate` rend
+        alors un `exceptionDetails` que `js()` ignore, donc None, donc zero. Le
+        27/09, l'attachement marchait et le compteur disait qu'il n'avait pas eu
+        lieu.
+
+        L'interface rend chaque piece jointe en `form img` dont le `src` est une
+        data-URL et l'`alt` le nom du fichier. L'input, lui, est remis a zero
+        fichier des que React a consomme la selection : compter `files.length`
+        rendrait toujours zero.
+        """
+        return self.js(
+            "document.querySelectorAll('form img[src^=\"data:\"], form img[src^=\"blob:\"]').length"
+        ) or 0
 
     def ecrire(self, texte):
         """Depose la consigne dans le composer, sur UNE seule ligne.

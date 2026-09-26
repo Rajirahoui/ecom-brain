@@ -2,7 +2,7 @@
 type: sourcing
 title: Sourcing — tableau produits (candidats + instruits)
 niche: arbre-a-chat
-updated: 2026-08-28
+updated: 2026-09-22
 tags: [ecom, sourcing, arbre-a-chat]
 ---
 
@@ -538,6 +538,26 @@ La fixation `Hang` n'est pas une couleur : elle ne donne pas de page.
 
 **Le jute n'est pas du sisal.** Le fournisseur le range parmi ses couleurs, à tort : ses propres photos montrent un toron nettement plus gros et une torsade plus lâche. C'est une autre fibre. La fiche jute le dit dans son titre, son H1, son SEO et ses matières. Écrire « sisal jute » serait une description non vraie, donc un manquement au gate.
 
-**Les longueurs restent un trou.** Le fournisseur vend en 10, 20, 30, 40 et 50 cm, toutes en Ø 6,5. Les quatre fiches n'annoncent aucune longueur et disent « prévu pour Le Massif ». Seule la commande test donnera la longueur réellement montée sur cet arbre. Rien ne se publie avant.
+**Les longueurs ne sont plus un trou depuis le 2026-09-27** : les cinq (10, 20, 30, 40, 50 cm) se vendent sur les quatre fiches, coûts 6 à 20 €, voir `Longueurs du poteau de rechange (2026-09-27)`. Ce qui suit vaut pour l'état d'avant.
+
+**Les longueurs restaient un trou.** Le fournisseur vend en 10, 20, 30, 40 et 50 cm, toutes en Ø 6,5. Les quatre fiches n'annoncent aucune longueur et disent « prévu pour Le Massif ». Seule la commande test donnera la longueur réellement montée sur cet arbre. Rien ne se publie avant.
 
 Photos fournisseur des quatre fibres rangées dans `Niches/arbre-a-chat/refs/chat-p1-poteau/couleurs/`.
+
+## 26. Le sol-plafond 256 cm à trois coloris, relevé du 2026-09-22
+
+Raji a déposé [AliExpress 1005009936581189](https://fr.aliexpress.com/item/1005009936581189.html) en demandant les trois coloris en fiches séparées. Le lien vient d'un autre vendeur de [1005009569744969](https://fr.aliexpress.com/item/1005009569744969.html), déjà listé au § 24 sans SKU testé. Le SKU est levé : c'est du **PAWZ Road**, codes `AMT0249GN` (vert), `AMT0296BG` (beige), `AMT0249BN` (brun). Le logo de la marque est visible en clair sur l'un des visuels fournisseur.
+
+| Coloris | Code | Prix AliExpress 22/09 | Prix public Amazon FR 22/09 | Écart |
+|---|---|---|---|---|
+| Vert | `AMT0249GN` | **82,69 €** (promo close le 23/09, 90,91 € sur 30 j) | **106,99 €** ([B0F18R8SYF](https://www.amazon.fr/dp/B0F18R8SYF)) | 24,30 € |
+| Beige | `AMT0296BG` | **106,39 €** | **139,99 €** ([B0DRY1KWTR](https://www.amazon.fr/PAWZ-Road-Arbre-chat-AMT0296BG/dp/B0DRY1KWTR)) | 33,60 € |
+| Brun | `AMT0249BN` | **82,69 €** | **106,99 €** ([B0F31XW17P](https://www.amazon.fr/dp/B0F31XW17P)) | 24,30 € |
+
+**La réf était déjà passée devant nous.** Le balayage du 30/08 l'a relevée (`source/releve-2026-08-30-sourcing-catalogue.json`, ligne 31) à **79,69 € de prix d'entrée**, 259 ventes, sans SKU testé, avec pour seul commentaire « bois reglable sol-plafond ». Elle n'a été ni instruite ni écartée. Le prix d'entrée de la liste masquait le piège de variante : il valait pour les coloris AMT0249, pas pour le beige à 106,39 €. C'est ce que la PDP ouverte en Chrome visible lève, et que la page de recherche ne donne pas.
+
+**Ce que le fournisseur annonce** : hauteur réglable de 237 à 256 cm, charge statique totale 20,5 kg, poteaux gainés de sisal, hamac large, niche fermée, plateaux étagés, taille unique XL, expédition depuis la France. La fiche Amazon du beige reprend les mêmes cotes 237-256 cm, ce qui confirme que c'est le même objet. Note vendeur AliExpress 5,0 sur 42 avis, 269 ventes.
+
+**Le verrou est double, et c'est le même qu'aux § S2 et S3.** Le fabricant vend lui-même les trois coloris sur Amazon.fr, avec ses propres photos, celles que la fiche reprendrait. L'écart entre le coût et ce prix public va de 24 à 34 €, avant le port, le SAV et le retour d'un colis de plus de vingt kilos. Aucun des trois ne porte un prix de catalogue Chateliers.
+
+**Verdict** : les trois sont créés **en brouillon** sur la boutique, tagués `a-completer` et `verrou-marque`, prix repère aligné sur le prix public constaté. Rien ne se publie tant que l'arbitrage n'est pas fait. Deux issues seulement : trouver le même objet chez un fournisseur non brandé, ou fermer la piste comme S2 et S3.
