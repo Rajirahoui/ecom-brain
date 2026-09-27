@@ -7,6 +7,7 @@
   python3 fiches_mural5.py --ecrire --noir
   python3 fiches_mural5.py --collection              les ajoute aux Arbres muraux
   python3 fiches_mural5.py --croisement              pose les pastilles de couleur
+  python3 fiches_mural5.py --activer                passe les deux fiches en ACTIVE
 
 Deux coloris, deux fiches, un seul produit fournisseur. Le croisement passe par
 `fiche.couleurs`, `fiche.couleur_nom` et `fiche.couleur_hex`, que
@@ -68,7 +69,7 @@ MEDIAS = {
         ("06-chat.png",
          "Chat en train de monter les deux marches de l'escalier mural en bois clair"),
         ("07-cotes.png",
-         "Cotes de l'ensemble mural en bois clair : plateforme 84 cm, poteau 64 cm, charge 18 kg"),
+         "Les neuf cotes de l'ensemble mural en bois clair, sous une photo des cinq pièces"),
     ]),
     "noir": ("chat-m4-mural5-noir", [
         ("01-packshot.png",
@@ -84,7 +85,7 @@ MEDIAS = {
         ("06-chat.png",
          "Chat en train de monter les deux marches de l'escalier mural noir"),
         ("07-cotes.png",
-         "Cotes de l'ensemble mural noir : plateforme 84 cm, poteau 64 cm, charge 18 kg"),
+         "Les neuf cotes de l'ensemble mural noir, sous une photo des cinq pièces"),
     ]),
 }
 
@@ -354,6 +355,53 @@ def croisement():
     print(f"  croisement pose sur les {len(refs)} fiches, ordre clair puis noir")
 
 
+M_STATUT = """mutation($input: ProductInput!){
+  productUpdate(input:$input){ product{ id handle status } userErrors{ field message } } }"""
+
+# Ce qu'une fiche doit porter pour avoir le droit de passer en ligne. La bascule
+# n'est pas un interrupteur : une fiche a qui il manque une image ou le
+# croisement s'affiche cassee au client, et personne ne la regarde apres coup.
+EXIGES = ["custom.h1", "fiche.avis", "fiche.avis_n", "fiche.bandes", "fiche.benefices",
+          "fiche.couleur_hex", "fiche.couleur_nom", "fiche.couleurs", "fiche.note",
+          "fiche.paliers", "global.description_tag", "global.title_tag",
+          "specs.dimensions", "specs.matieres"]
+
+
+def activer():
+    """Passe les deux fiches en ACTIVE, apres avoir verifie qu'elles sont completes."""
+    ids = ids_par_handle()
+    manquants = [c for c in ("clair", "noir") if c not in ids]
+    if manquants:
+        sys.exit(f"fiche absente : {manquants}")
+
+    refus = []
+    for cle, oid in ids.items():
+        p = gql(Q_LIRE, {"id": oid})["data"]["product"]
+        champs = {f"{m['namespace']}.{m['key']}" for m in p["metafields"]["nodes"]}
+        absents = [c for c in EXIGES if c not in champs]
+        if absents:
+            refus.append(f"{cle} : metachamps absents {absents}")
+        if len(p["media"]["nodes"]) != 7:
+            refus.append(f"{cle} : {len(p['media']['nodes'])} medias, 7 attendus")
+        for v in p["variants"]["nodes"]:
+            if float(v["price"]) <= float(COUT):
+                refus.append(f"{cle} : {v['price']} EUR sous le cout {COUT}")
+            if not (v["inventoryItem"].get("unitCost") or {}).get("amount"):
+                refus.append(f"{cle} : variante sans cout d'achat")
+        croise = next((m for m in p["metafields"]["nodes"]
+                       if m["namespace"] == "fiche" and m["key"] == "couleurs"), None)
+        if not croise:
+            refus.append(f"{cle} : croisement de couleurs absent")
+    if refus:
+        sys.exit("bascule refusee :\n  " + "\n  ".join(refus))
+
+    for cle, oid in ids.items():
+        d = gql(M_STATUT, {"input": {"id": oid, "status": "ACTIVE"}})["data"]["productUpdate"]
+        if d["userErrors"]:
+            sys.exit(f"[{cle}] bascule : {d['userErrors']}")
+        print(f"  {cle} : {d['product']['handle']} -> {d['product']['status']}")
+
+
 def lire():
     ids = ids_par_handle()
     if not ids:
@@ -375,7 +423,9 @@ def lire():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if "--croisement" in a:
+    if "--activer" in a:
+        activer()
+    elif "--croisement" in a:
         croisement()
     elif "--collection" in a:
         collection()

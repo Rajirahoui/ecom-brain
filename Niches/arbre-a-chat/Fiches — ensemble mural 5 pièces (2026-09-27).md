@@ -2,15 +2,15 @@
 type: livrable
 title: Fiches, l'ensemble mural 5 pièces en deux coloris
 niche: arbre-a-chat
-statut: en DRAFT, en attente du GO de Raji
+statut: EN LIGNE depuis le 2026-09-27
 updated: 2026-09-27
 tags: [ecom, fiche, mural, coloris, arbre-a-chat]
 ---
 
 # Fiches, l'ensemble mural 5 pièces (bois clair, noir)
 
-Deux fiches créées le 2026-09-27, **en DRAFT**, dans la collection Arbres muraux, qui passe de
-trois à cinq produits. Le passage en ACTIVE est la décision de Raji, après SHIP GATE.
+Deux fiches créées le 2026-09-27, **en ligne le jour même sur décision de Raji**, dans la
+collection Arbres muraux, qui passe de trois à cinq produits.
 
 | | Bois clair | Noir |
 |---|---|---|
@@ -172,6 +172,21 @@ ligne sous un script qui annonce un succès.
 
 Deux photos fournisseur sur vingt et une ont été **écartées d'office** : une femme est assise
 dans le canapé dessus. Elles ne servent ni de référence ni de verrou.
+
+### L'infographie des cotes, refaite
+
+Reprise le 27/09 sur remarque de Raji. La première version posait le texte **par dessus** le
+packshot voilé : les filets traversaient les étagères, et neuf lignes indifférenciées se lisaient
+mal.
+
+Trois changements. La photo occupe une bande en haut, le texte une bande en dessous, et un test
+mesure leur intersection au lieu de la supposer. Les cotes sont groupées par nature, surfaces,
+hauteurs, poids, sur deux colonnes. Et **le tapis à griffer entre dans la liste** : il était
+absent de la planche alors que le fabricant le cote et que le tableau de la bande l'affichait,
+donc la planche disait moins que la page. Neuf mesures au lieu de huit.
+
+Le cadrage de la photo part de la **boîte englobante du produit**, mesurée sur l'image : recadrer
+au jugé coupait l'escalier et le tapis, trois pièces sur cinq restaient dans le cadre.
 
 ## Le croisement des couleurs
 
