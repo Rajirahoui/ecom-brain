@@ -192,8 +192,14 @@ au jugé coupait l'escalier et le tapis, trois pièces sur cinq restaient dans l
 
 `fiche.couleurs` porte sur les **deux** fiches la même liste de deux identifiants, dans l'ordre
 clair puis noir. `fiche.couleur_nom` et `fiche.couleur_hex` portent leur valeur propre.
-`sections/ch-fiche-produit.liquid` rend déjà ces pastilles cliquables, desktop et mobile, sans
-aucune retouche de thème : cliquer sur une pastille mène à la page de l'autre coloris.
+`sections/ch-fiche-produit.liquid` rend ces pastilles cliquables, desktop et mobile : cliquer sur
+une pastille mène à la page de l'autre coloris.
+
+> [!check] Contrôlé sur les pages servies, le 27/09, les deux fiches étant ACTIVE
+> Les deux répondent 200. La rangée rend sous l'intitulé « LE COLORIS », avec les deux pastilles
+> « Bois clair » et « Noir », deux liens qui répondent 200 eux aussi, et la pastille de la page
+> courante marquée `aria-current`. C'est le contrôle qui ne pouvait pas se faire tant que les
+> fiches étaient en brouillon, le thème masquant une couleur indisponible.
 
 > [!note] Le libellé de la rangée a été corrigé le 27/09
 > Le thème écrivait **« LA COULEUR DE LA CORDE »** en dur au-dessus des pastilles, lignes 118 et
@@ -216,9 +222,12 @@ aucune retouche de thème : cliquer sur une pastille mène à la page de l'autre
 
 ## Ce qui reste manuel
 
-1. **Le passage en ACTIVE** des deux fiches, après SHIP GATE. Décision de Raji.
-2. **Le rendu des pastilles**, à regarder une fois les deux fiches actives.
-3. **Le mapping DSERS** des deux fiches sur la référence AMT0379.
+1. **Le mapping DSERS** des deux fiches sur la référence AMT0379. C'est le seul point ouvert.
+2. Les six anciennes images de bande, gravées, restent dans Files sans être référencées par
+   aucune fiche. Elles ne gênent rien, elles encombrent.
+3. Le passage en ACTIVE a été fait le 27/09 sur instruction de Raji, sans passe SHIP GATE
+   formelle. La bascule est scriptée (`fiches_mural5.py --activer`) et refuse une fiche à qui il
+   manque un des quatorze métachamps, une des sept images, le coût d'achat ou le croisement.
 
 ## Outillage produit
 
