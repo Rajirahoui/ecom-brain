@@ -144,6 +144,32 @@ sur la fiche noire, elle aurait donné à croire au bois clair.
 Contrôle à l'œil passé sur les quatorze : le bon coloris partout, aucune personne, aucun
 filigrane PAWZ ROAD, aucune légende anglaise, les cinq pièces présentes et aucune inventée.
 
+### Les bandes ne portent aucun texte dans leur image
+
+Décision de Raji du 27/09, en regardant la bande « Les cotes » rendue. Dans une bande, la colonne
+de gauche porte déjà le kicker, le titre, le chapô et le tableau : une phrase gravée dans l'image
+redit le titre juste à côté, et l'infographie des cotes rejouait le tableau entier, ligne pour
+ligne.
+
+Les six images de bande viennent donc désormais de prises de vue **sans gravure** :
+
+| Bande | Image servie |
+|---|---|
+| Où le poser | `02-mur-habite-nu.png`, la même scène sans la phrase |
+| Les cotes | `01-packshot.png`, les cinq pièces sur fond clair |
+| La fixation / Les matières | `04-fixation-nu.png` et `05-sisal-nu.png`, sans la phrase |
+
+La mention de source, qui n'existait que dans l'infographie, passe **à la fin du chapô** : la
+bande `texte_image` du thème ne rend pas de champ `note`, contrairement à `image_texte`, et la
+faire rendre aurait demandé un push de section de plus.
+
+**Les slides de la galerie gardent leur gravure**, y compris l'infographie des cotes en septième
+position : là, rien ne les accompagne, la phrase ne redit rien.
+
+Les noms servis portent un suffixe `-v2`. `televerser_images` rend l'URL existante quand le nom
+de fichier ne change pas : sans ce suffixe, les anciennes images gravées seraient restées en
+ligne sous un script qui annonce un succès.
+
 Deux photos fournisseur sur vingt et une ont été **écartées d'office** : une femme est assise
 dans le canapé dessus. Elles ne servent ni de référence ni de verrou.
 

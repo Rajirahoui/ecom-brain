@@ -23,33 +23,69 @@
     "titre": "Un mur nu, et le sol reste à vous.",
     "chapo": "Cinq pièces indépendantes, aucune disposition imposée. Vous les placez selon la hauteur de votre plafond, la place devant le mur et la façon dont votre chat grimpe déjà.",
     "colonnes": [
-     ["Au-dessus du canapé", "Il vous surveille de haut, le canapé reste à vous."],
-     ["Le long d'une fenêtre", "La lumière, la hauteur et le trottoir à surveiller."],
-     ["Dans un angle", "Deux murs, un parcours qui tourne, aucun passage gêné."],
-     ["En escalier", "Les marches d'abord, les couchages en haut du trajet."]
+     [
+      "Au-dessus du canapé",
+      "Il vous surveille de haut, le canapé reste à vous."
+     ],
+     [
+      "Le long d'une fenêtre",
+      "La lumière, la hauteur et le trottoir à surveiller."
+     ],
+     [
+      "Dans un angle",
+      "Deux murs, un parcours qui tourne, aucun passage gêné."
+     ],
+     [
+      "En escalier",
+      "Les marches d'abord, les couchages en haut du trajet."
+     ]
     ],
     "image": 2,
-    "src": "ch-m4-clair-ou-le-poser",
+    "src": "ch-m4-clair-ou-le-poser-v2",
     "alt": "Ensemble mural en bois clair fixe au-dessus d'un canape, un chat couche sur la grande plateforme"
    },
    {
     "type": "texte_image",
     "kicker": "Les cotes",
     "titre": "84 cm pour le grand couchage, 42 pour le perchoir.",
-    "chapo": "Chaque pièce est cotée par le fabricant. Mesurez votre mur avant de percer : c'est la seule contrainte du montage, puisque rien ne se pose au sol.",
+    "chapo": "Chaque pièce est cotée par le fabricant. Mesurez votre mur avant de percer : c'est la seule contrainte du montage, puisque rien ne se pose au sol. Ces cotes sont celles publiées par le fabricant sur son visuel de dimensions, relevé le 27 septembre 2026. Il annonce une tolérance de 2 à 3 cm, la mesure étant manuelle, et nous ne les avons pas mesurées nous-mêmes sur pièce.",
     "specs": [
-     ["Grande plateforme", "84 × 30 cm"],
-     ["Perchoir", "42 × 30 cm"],
-     ["Plateau du poteau", "30 × 20 cm"],
-     ["Poteau de sisal", "64 cm"],
-     ["Corde d'escalade", "45 cm"],
-     ["Tapis à griffer", "42 × 30 cm"],
-     ["Charge annoncée", "18 kg"],
-     ["Poids de l'ensemble", "8,2 kg"]
+     [
+      "Grande plateforme",
+      "84 × 30 cm"
+     ],
+     [
+      "Perchoir",
+      "42 × 30 cm"
+     ],
+     [
+      "Plateau du poteau",
+      "30 × 20 cm"
+     ],
+     [
+      "Poteau de sisal",
+      "64 cm"
+     ],
+     [
+      "Corde d'escalade",
+      "45 cm"
+     ],
+     [
+      "Tapis à griffer",
+      "42 × 30 cm"
+     ],
+     [
+      "Charge annoncée",
+      "18 kg"
+     ],
+     [
+      "Poids de l'ensemble",
+      "8,2 kg"
+     ]
     ],
-    "image": 7,
-    "src": "ch-m4-clair-cotes",
-    "alt": "Cotes de l'ensemble mural en bois clair, plateforme de 84 cm et poteau de 64 cm"
+    "image": 1,
+    "src": "ch-m4-clair-cotes-v2",
+    "alt": "Les cinq pièces de l'ensemble mural en bois clair, vues sur fond clair"
    },
    {
     "type": "image_texte",
@@ -61,7 +97,7 @@
     ],
     "note": "La charge de 18 kg est celle annoncée par le fabricant. Nous ne l'avons pas mise à l'épreuve nous-mêmes.",
     "image": 4,
-    "src": "ch-m4-clair-fixation",
+    "src": "ch-m4-clair-fixation-v2",
     "alt": "Equerres metalliques noires vissees sous une plateforme en bois clair, sol degage dessous"
    },
    {
@@ -69,9 +105,18 @@
     "kicker": "Questions fréquentes",
     "titre": "Trois questions sur cet ensemble mural",
     "questions": [
-     ["Ça tient sur du placo ?", "Les chevilles fournies sont prévues pour la cloison sèche. Visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement écrit qu'il fallait trancher entre un mur en ciment et une plaque de plâtre avant de commencer."],
-     ["Je peux le monter comme je veux ?", "Oui, c'est le principe. Les cinq pièces sont indépendantes, aucune ne se fixe sur une autre. Le fabricant ne publie donc aucune hauteur totale : elle dépend de votre mur et de votre montage."],
-     ["Quelle différence avec le modèle noir ?", "Le bois, les garnitures et le sisal. Ici tout est clair : contreplaqué clair, peluche écrue, feutre beige, et un poteau de sisal naturel. Le modèle noir a un poteau de sisal teinté noir."]
+     [
+      "Ça tient sur du placo ?",
+      "Les chevilles fournies sont prévues pour la cloison sèche. Visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement écrit qu'il fallait trancher entre un mur en ciment et une plaque de plâtre avant de commencer."
+     ],
+     [
+      "Je peux le monter comme je veux ?",
+      "Oui, c'est le principe. Les cinq pièces sont indépendantes, aucune ne se fixe sur une autre. Le fabricant ne publie donc aucune hauteur totale : elle dépend de votre mur et de votre montage."
+     ],
+     [
+      "Quelle différence avec le modèle noir ?",
+      "Le bois, les garnitures et le sisal. Ici tout est clair : contreplaqué clair, peluche écrue, feutre beige, et un poteau de sisal naturel. Le modèle noir a un poteau de sisal teinté noir."
+     ]
     ]
    },
    {
@@ -105,33 +150,69 @@
     "titre": "Sur un mur clair, il se voit. C'est fait pour.",
     "chapo": "Le brun foncé et le noir ne se fondent dans rien. Ce modèle se place là où vous acceptez de le montrer, et il structure le mur au lieu de le remplir.",
     "colonnes": [
-     ["Sur un grand pan vide", "Les cinq pièces dessinent la diagonale, le mur devient une ligne."],
-     ["Face à l'entrée du salon", "C'est le premier objet qu'on voit, autant que ce soit voulu."],
-     ["Au-dessus d'un meuble bas", "Le brun foncé répond au bois du buffet ou de la bibliothèque."],
-     ["Pas sur un mur chargé", "À côté d'un cadre ou d'une étagère, le trajet devient illisible."]
+     [
+      "Sur un grand pan vide",
+      "Les cinq pièces dessinent la diagonale, le mur devient une ligne."
+     ],
+     [
+      "Face à l'entrée du salon",
+      "C'est le premier objet qu'on voit, autant que ce soit voulu."
+     ],
+     [
+      "Au-dessus d'un meuble bas",
+      "Le brun foncé répond au bois du buffet ou de la bibliothèque."
+     ],
+     [
+      "Pas sur un mur chargé",
+      "À côté d'un cadre ou d'une étagère, le trajet devient illisible."
+     ]
     ],
     "image": 2,
-    "src": "ch-m4-noir-ou-le-poser",
+    "src": "ch-m4-noir-ou-le-poser-v2",
     "alt": "Ensemble mural noir fixe sur un grand mur clair, un chat couche sur la grande plateforme"
    },
    {
     "type": "texte_image",
     "kicker": "Les cotes",
     "titre": "Les mêmes cinq pièces, cotées une par une.",
-    "chapo": "Le coloris ne change aucune dimension. Relevez la hauteur disponible et l'écart entre vos montants avant de percer, le reste du montage est libre.",
+    "chapo": "Le coloris ne change aucune dimension. Relevez la hauteur disponible et l'écart entre vos montants avant de percer, le reste du montage est libre. Ces cotes sont celles publiées par le fabricant sur son visuel de dimensions, relevé le 27 septembre 2026. Il annonce une tolérance de 2 à 3 cm, la mesure étant manuelle, et nous ne les avons pas mesurées nous-mêmes sur pièce.",
     "specs": [
-     ["Grande plateforme", "84 × 30 cm"],
-     ["Perchoir", "42 × 30 cm"],
-     ["Plateau du poteau", "30 × 20 cm"],
-     ["Poteau de sisal", "64 cm"],
-     ["Corde d'escalade", "45 cm"],
-     ["Tapis à griffer", "42 × 30 cm"],
-     ["Charge annoncée", "18 kg"],
-     ["Poids de l'ensemble", "8,2 kg"]
+     [
+      "Grande plateforme",
+      "84 × 30 cm"
+     ],
+     [
+      "Perchoir",
+      "42 × 30 cm"
+     ],
+     [
+      "Plateau du poteau",
+      "30 × 20 cm"
+     ],
+     [
+      "Poteau de sisal",
+      "64 cm"
+     ],
+     [
+      "Corde d'escalade",
+      "45 cm"
+     ],
+     [
+      "Tapis à griffer",
+      "42 × 30 cm"
+     ],
+     [
+      "Charge annoncée",
+      "18 kg"
+     ],
+     [
+      "Poids de l'ensemble",
+      "8,2 kg"
+     ]
     ],
-    "image": 7,
-    "src": "ch-m4-noir-cotes",
-    "alt": "Cotes de l'ensemble mural noir, plateforme de 84 cm et poteau de 64 cm"
+    "image": 1,
+    "src": "ch-m4-noir-cotes-v2",
+    "alt": "Les cinq pièces de l'ensemble mural noir, vues sur fond clair"
    },
    {
     "type": "image_texte",
@@ -143,7 +224,7 @@
     ],
     "note": "Les équerres et la visserie sont noires sur les deux coloris.",
     "image": 5,
-    "src": "ch-m4-noir-matieres",
+    "src": "ch-m4-noir-matieres-v2",
     "alt": "Poteau gaine de sisal teinte noir et tapis a griffer en sisal ecru borde de noir"
    },
    {
@@ -151,9 +232,18 @@
     "kicker": "Questions fréquentes",
     "titre": "Trois questions sur cet ensemble mural",
     "questions": [
-     ["Le sisal noir griffe aussi bien ?", "C'est le même sisal, teinté. La fibre et le tressage ne changent pas, seule la couleur change. Le tapis à griffer, lui, est resté en sisal naturel avec une bordure noire."],
-     ["Le bois est vraiment noir ?", "Non, et nous ne l'écrirons pas. Les panneaux sont teintés d'un brun foncé, et la tranche du contreplaqué reste claire. Ce qui est noir, ce sont les coussins, la bordure du tapis, le poteau et les équerres."],
-     ["Ça tient sur du placo ?", "Les chevilles fournies sont prévues pour la cloison sèche. Visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement écrit qu'il fallait trancher entre un mur en ciment et une plaque de plâtre avant de commencer."]
+     [
+      "Le sisal noir griffe aussi bien ?",
+      "C'est le même sisal, teinté. La fibre et le tressage ne changent pas, seule la couleur change. Le tapis à griffer, lui, est resté en sisal naturel avec une bordure noire."
+     ],
+     [
+      "Le bois est vraiment noir ?",
+      "Non, et nous ne l'écrirons pas. Les panneaux sont teintés d'un brun foncé, et la tranche du contreplaqué reste claire. Ce qui est noir, ce sont les coussins, la bordure du tapis, le poteau et les équerres."
+     ],
+     [
+      "Ça tient sur du placo ?",
+      "Les chevilles fournies sont prévues pour la cloison sèche. Visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement écrit qu'il fallait trancher entre un mur en ciment et une plaque de plâtre avant de commencer."
+     ]
     ]
    },
    {

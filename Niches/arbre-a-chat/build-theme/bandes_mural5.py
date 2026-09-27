@@ -26,26 +26,31 @@ SORTIE = ASSETS / "sections"
 URLS = RACINE / "urls_mural5.json"
 
 A_DERIVER = [
-    ("chat-m4-mural5-clair/02-mur-habite.png", "ch-m4-clair-ou-le-poser"),
-    ("chat-m4-mural5-clair/07-cotes.png", "ch-m4-clair-cotes"),
-    ("chat-m4-mural5-clair/04-fixation.png", "ch-m4-clair-fixation"),
-    ("chat-m4-mural5-noir/02-mur-habite.png", "ch-m4-noir-ou-le-poser"),
-    ("chat-m4-mural5-noir/07-cotes.png", "ch-m4-noir-cotes"),
-    ("chat-m4-mural5-noir/05-sisal.png", "ch-m4-noir-matieres"),
+    # Aucune source ne porte de gravure : a droite d'une bande, la colonne de
+    # gauche dit deja tout. Les slides `-nu` sont les memes prises de vue, sans
+    # texte, et la bande des cotes prend le packshot, son tableau etant deja
+    # rendu a cote. Le suffixe -v2 force un nom neuf : televerser_images rend
+    # l'URL existante quand le nom ne change pas, et garderait les vieux octets.
+    ("chat-m4-mural5-clair/02-mur-habite-nu.png", "ch-m4-clair-ou-le-poser-v2"),
+    ("chat-m4-mural5-clair/01-packshot.png", "ch-m4-clair-cotes-v2"),
+    ("chat-m4-mural5-clair/04-fixation-nu.png", "ch-m4-clair-fixation-v2"),
+    ("chat-m4-mural5-noir/02-mur-habite-nu.png", "ch-m4-noir-ou-le-poser-v2"),
+    ("chat-m4-mural5-noir/01-packshot.png", "ch-m4-noir-cotes-v2"),
+    ("chat-m4-mural5-noir/05-sisal-nu.png", "ch-m4-noir-matieres-v2"),
 ]
 
 ALTS = {
-    "ch-m4-clair-ou-le-poser":
+    "ch-m4-clair-ou-le-poser-v2":
         "Ensemble mural en bois clair fixe au-dessus d'un canape, un chat couche sur la grande plateforme",
-    "ch-m4-clair-cotes":
-        "Cotes de l'ensemble mural en bois clair, plateforme de 84 cm et poteau de 64 cm",
-    "ch-m4-clair-fixation":
+    "ch-m4-clair-cotes-v2":
+        "Les cinq pieces de l'ensemble mural en bois clair, vues sur fond clair",
+    "ch-m4-clair-fixation-v2":
         "Equerres metalliques noires vissees sous une plateforme en bois clair, sol degage dessous",
-    "ch-m4-noir-ou-le-poser":
+    "ch-m4-noir-ou-le-poser-v2":
         "Ensemble mural noir fixe sur un grand mur clair, un chat couche sur la grande plateforme",
-    "ch-m4-noir-cotes":
-        "Cotes de l'ensemble mural noir, plateforme de 84 cm et poteau de 64 cm",
-    "ch-m4-noir-matieres":
+    "ch-m4-noir-cotes-v2":
+        "Les cinq pieces de l'ensemble mural noir, vues sur fond clair",
+    "ch-m4-noir-matieres-v2":
         "Poteau gaine de sisal teinte noir et tapis a griffer en sisal ecru borde de noir",
 }
 

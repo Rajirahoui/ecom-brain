@@ -35,6 +35,23 @@ def test_les_noms_couvrent_exactement_ce_que_la_copy_demande():
     assert demandes == produits, f"manquants {demandes - produits}, inutiles {produits - demandes}"
 
 
+def test_aucun_visuel_de_bande_ne_porte_de_texte_grave():
+    """Decision de Raji du 27/09 : a droite d'une bande, une image, pas du texte.
+
+    La colonne de gauche porte deja le kicker, le titre, le chapo et le tableau.
+    Une phrase gravee dans l'image redit le titre a cote, et l'infographie des
+    cotes rejouait le tableau entier, ligne pour ligne.
+
+    Les slides de la GALERIE gardent leur gravure : la, rien ne les accompagne.
+    """
+    import carrousel_mural5 as c
+    graves = c.fichiers_graves()
+    for src, nom in bandes_mural5.A_DERIVER:
+        fichier = src.split("/")[-1]
+        assert fichier not in graves, (
+            f"{nom} derive de {fichier}, qui porte une gravure")
+
+
 def test_chaque_source_vient_du_dossier_de_son_coloris():
     for src, nom in bandes_mural5.A_DERIVER:
         coloris = "clair" if "-clair-" in nom else "noir"

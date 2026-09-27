@@ -16,8 +16,9 @@ RACINE = Path(__file__).parent
 CONTENU = json.loads((RACINE / "mural5_contenu.json").read_text(encoding="utf-8"))
 
 # Relevees le 2026-09-27 sur le visuel de dimensions du fabricant et son module
-# de description. 249 vient du releve canape IKEA, 5 du nombre de pieces.
-COTES_PUBLIEES = {"84", "42", "30", "20", "64", "45", "22", "18", "8,2", "249", "5"}
+# de description. 249 vient du releve canape IKEA, 5 du nombre de pieces, et
+# « 2 a 3 cm » est la tolerance que le fabricant annonce lui-meme.
+COTES_PUBLIEES = {"84", "42", "30", "20", "64", "45", "22", "18", "8,2", "249", "5", "2", "3"}
 
 
 def texte_public():

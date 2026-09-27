@@ -84,6 +84,21 @@ SLIDES = [
 ]
 
 
+# Les BANDES de la fiche portent deja leur texte dans la colonne d'a cote : une
+# phrase gravee y redit le titre, et l'infographie des cotes y rejouait le
+# tableau entier. Decision de Raji du 27/09 : a droite d'une bande, une image et
+# rien d'autre. Les slides de la GALERIE gardent leur gravure, la rien ne les
+# accompagne. Les trois slides reprises en bande ont donc une version nue.
+SLIDES_NUES = [(cle, fichier.replace(".png", "-nu.png"), scene, None, vivant, sc)
+               for cle, fichier, scene, _texte, vivant, sc in SLIDES
+               if cle in ("02", "04", "05")]
+
+
+def fichiers_graves():
+    """Les fichiers qui portent une gravure. Une bande ne peut pas en deriver."""
+    return {fichier for _c, fichier, _s, texte, _v, _sc in SLIDES if texte}
+
+
 def consigne(coloris, slide, texte):
     """La consigne double verrou de la recette, avec les matieres du coloris.
 
@@ -124,22 +139,22 @@ def dossier_de(coloris):
     return NICHE / "assets" / COLORIS[coloris]["dossier"]
 
 
-def plan(coloris):
+def plan(coloris, slides=None):
     d = dossier_de(coloris)
-    for cle, fichier, scene, texte, _vivant, _s in SLIDES:
+    for cle, fichier, scene, texte, _vivant, _s in (slides or SLIDES):
         etat = "deja la  " if (d / fichier).exists() else "a generer"
         print(f"  {coloris:6s} {cle}  {fichier:20s} scene={scene:20s} {etat}"
               + (f"  « {texte} »" if texte else "  (sans texte)"))
 
 
-def produire(coloris, cles=None):
+def produire(coloris, cles=None, slides=None):
     verrou = refs_mural5.VERROU[coloris]
     if not verrou.exists():
         raise SystemExit(f"verrou produit absent : {verrou}. Lancer refs_mural5.py --ranger.")
     d = dossier_de(coloris)
     d.mkdir(parents=True, exist_ok=True)
 
-    for slide in SLIDES:
+    for slide in (slides or SLIDES):
         cle, fichier, scene, texte, vivant, _s = slide
         if cles and cle not in cles:
             continue
@@ -191,10 +206,11 @@ def produire(coloris, cles=None):
 
 if __name__ == "__main__":
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
+    jeu = SLIDES_NUES if "--nues" in sys.argv else SLIDES
     if "--plan" in sys.argv:
         for coloris in COLORIS:
-            plan(coloris)
+            plan(coloris, jeu)
     elif args:
-        produire(args[0], args[1:] or None)
+        produire(args[0], args[1:] or None, jeu)
     else:
         print(__doc__)
