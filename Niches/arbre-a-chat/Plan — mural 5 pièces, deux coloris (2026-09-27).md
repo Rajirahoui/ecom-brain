@@ -60,6 +60,7 @@ Relevé le 2026-09-27 sur la fiche AliExpress et son module de description.
 | Poids de l'ensemble | 8,2 kg |
 | Colis | 43,5 × 31,5 × 18,5 cm |
 | Matière | Bois, supports métalliques, coussins peluche amovibles lavables en machine |
+| Matières par coloris | **relevées à la loupe le 27/09, elles ne sont pas les mêmes.** BG : contreplaqué clair, poteau en sisal naturel écru, tapis en sisal écru bordé écru, marches en feutre beige, coussins écrus. BK : panneaux en noyer à chant clair, **poteau en sisal teinté noir**, tapis en sisal écru **bordé de noir**, marches en feutre gris foncé, coussins noirs. Équerres noires des deux côtés. |
 | Visserie | vis et chevilles pour cloison sèche fournies, notice illustrée, perceuse non fournie |
 | Tolérance | 2 à 3 cm, mesure manuelle annoncée par le fabricant |
 | Expédition | depuis l'Allemagne |
@@ -324,8 +325,9 @@ SLIDES = [
      "clearly visible, the empty floor far below out of focus."),
     ("05", "05-sisal.png", "04-matiere.png", "Sisal sur le poteau et le tapis.", False,
      "Tight macro on the sisal post and the sisal scratching mat side by side, the rope "
-     "winding and the woven mat visible fibre by fibre. The sisal is NATURAL undyed beige on "
-     "both coloris, never stained to the colour of the wood."),
+     "winding and the woven mat visible fibre by fibre."),
+    # La matiere du sisal n'est PAS la meme d'un coloris a l'autre : elle est
+    # posee par COLORIS[coloris]["sisal"] sur les six slides, pas ici.
     ("06", "06-chat.png", "06-passerelle.png", "Il monte marche après marche.", True,
      "The cat of image 3 caught mid climb, front paws on the upper step of the two step "
      "stair, back legs still on the lower one, seen from the side. Keep the scale honest: "
@@ -898,7 +900,7 @@ Même schéma que les trois muraux en ligne : `colonnes`, `texte_image`, `image_
  {"type":"faq","kicker":"Questions fréquentes","titre":"Trois questions sur cet ensemble mural",
   "questions":[["Ça tient sur du placo ?","Les chevilles fournies sont prévues pour la cloison sèche. Sur du placo, visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement signalé qu'il fallait trancher entre ciment et plaque de plâtre avant de commencer."],
                ["Je peux le monter comme je veux ?","Oui, c'est le principe. Les cinq pièces sont indépendantes, aucune ne se fixe sur une autre. Le fabricant ne publie donc aucune hauteur totale : elle dépend de votre montage."],
-               ["Le sisal est teinté en noir sur le modèle noir ?","Non. Sur les deux coloris, le poteau et le tapis sont en sisal naturel écru. Seuls le bois et la peluche changent de couleur."]]},
+               ["Quelle différence avec le modèle noir ?","Le bois, les garnitures et le sisal. Ici tout est clair : contreplaqué de bouleau, peluche écrue, feutre beige, et un poteau de sisal naturel. Le modèle noir a un poteau de sisal teinté noir."]]},
  {"type":"signature","titre":"Au mur, ça reste un meuble.",
   "texte":"Un parcours mural porte un animal vivant en hauteur : ça se construit comme un meuble, pas comme une étagère. Et chaque chiffre affiché ici vient de la fiche du fabricant, ou il n'est pas affiché."}
 ]
