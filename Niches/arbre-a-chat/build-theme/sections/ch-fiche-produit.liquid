@@ -1,3 +1,4 @@
+<style>.ch-root .ch-mob{display:none}@media (max-width:767px){.ch-root .ch-desk{display:none}.ch-root .ch-mob{display:block}}</style>
 {% comment %} CHATELIERS - socle unique de fiche produit. Ordre de buybox calque sur Le Massif (ch-fiche.liquid), qui garde sa propre section. Ce qui change d'un produit a l'autre vient des metafields fiche., de la collection et de la description. Ne jamais dupliquer cette section : la parametrer. {% endcomment %}
 {% assign variant = product.selected_or_first_available_variant %}
 {% assign imgs = product.media | where: 'media_type', 'image' %}
@@ -115,7 +116,7 @@
       {%- if ch_couleurs -%}{%- for c in ch_couleurs -%}{%- if c.handle == product.handle or c.available -%}{%- assign ch_coul_n = ch_coul_n | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif -%}
       {%- if ch_coul_n > 1 -%}
       <div data-ch-bloc="couleurs" style="display: flex; flex-direction: column; gap: 10px;">
-        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">LA COULEUR DE LA CORDE</div>
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #8A7860;">{{ product.metafields.fiche.couleur_libelle.value | default: 'LA COULEUR DE LA CORDE' }}</div>
         <div style="display: flex; gap: 10px; flex-wrap: wrap;">
           {%- for c in ch_couleurs -%}
           {%- assign ch_ici = false -%}{%- if c.handle == product.handle -%}{%- assign ch_ici = true -%}{%- endif -%}
@@ -250,7 +251,7 @@
     {%- if ch_couleurs_mob -%}{%- for c in ch_couleurs_mob -%}{%- if c.handle == product.handle or c.available -%}{%- assign ch_coul_n_mob = ch_coul_n_mob | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif -%}
     {%- if ch_coul_n_mob > 1 -%}
     <div data-ch-bloc="couleurs" style="display: flex; flex-direction: column; gap: 10px;">
-      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">LA COULEUR DE LA CORDE</div>
+      <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #5C4B3A;">{{ product.metafields.fiche.couleur_libelle.value | default: 'LA COULEUR DE LA CORDE' }}</div>
       <div style="display: flex; gap: 10px; flex-wrap: wrap;">
         {%- for c in ch_couleurs_mob -%}
         {%- assign ch_ici_mob = false -%}{%- if c.handle == product.handle -%}{%- assign ch_ici_mob = true -%}{%- endif -%}

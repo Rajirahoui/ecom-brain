@@ -41,6 +41,34 @@ def test_le_theme_masque_une_pastille_indisponible():
     assert "ch_coul_n > 1" in liquid, "la rangee doit disparaitre s'il ne reste qu'un coloris"
 
 
+def test_le_libelle_de_la_rangee_vient_d_un_metachamp_avec_defaut():
+    """« LA COULEUR DE LA CORDE » etait ecrit en dur, et faux hors des poteaux.
+
+    Sur le mural la corde est la seule piece IDENTIQUE entre les deux coloris ;
+    sur les cactus c'est la base qui change. Le libelle est donc lu sur
+    `fiche.couleur_libelle`, avec pour defaut la chaine historique : les quatre
+    fiches de poteau, qui n'ont pas le metachamp, rendent inchangees.
+    """
+    liquid = (THEME / "sections" / "ch-fiche-produit.liquid").read_text(encoding="utf-8")
+    assert liquid.count("couleur_libelle") == 2, "le libelle doit etre pilote en desktop ET en mobile"
+    assert liquid.count("default: 'LA COULEUR DE LA CORDE'") == 2, (
+        "sans defaut, les quatre fiches de poteau perdraient leur intitule")
+    # Plus aucune occurrence en dur hors de ces deux valeurs par defaut.
+    assert liquid.count("LA COULEUR DE LA CORDE") == 2
+
+
+def test_le_style_de_bascule_mobile_est_dans_la_copie_locale():
+    """Le 27/09, la copie locale ne portait pas ce bloc alors que le live si.
+
+    La pousser aurait retire la bascule desktop/mobile de TOUTES les fiches
+    produit. Un fichier local en retard sur le live est une bombe a retardement :
+    ce test le fait remarquer avant le push, pas apres.
+    """
+    liquid = (THEME / "sections" / "ch-fiche-produit.liquid").read_text(encoding="utf-8")
+    assert ".ch-root .ch-mob{display:none}" in liquid
+    assert "@media (max-width:767px)" in liquid
+
+
 def test_la_mise_en_garde_de_coloris_des_avis_est_toujours_dans_le_theme():
     """Elle porte la decision de mettre la photo du noir sur les deux fiches.
 

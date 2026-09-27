@@ -154,28 +154,24 @@ clair puis noir. `fiche.couleur_nom` et `fiche.couleur_hex` portent leur valeur 
 `sections/ch-fiche-produit.liquid` rend déjà ces pastilles cliquables, desktop et mobile, sans
 aucune retouche de thème : cliquer sur une pastille mène à la page de l'autre coloris.
 
-> [!danger] À régler avant le passage en ACTIVE : le libellé de la rangée est faux
-> Le thème écrit **« LA COULEUR DE LA CORDE »** au-dessus des pastilles, en dur, aux lignes 118
-> et 253 de `sections/ch-fiche-produit.liquid`. Sur ce produit, la corde est justement la seule
-> pièce **identique** sur les deux coloris : elle est en fibre naturelle des deux côtés. Ce qui
-> change, c'est le bois, les garnitures et le poteau.
+> [!note] Le libellé de la rangée a été corrigé le 27/09
+> Le thème écrivait **« LA COULEUR DE LA CORDE »** en dur au-dessus des pastilles, lignes 118 et
+> 253 de `sections/ch-fiche-produit.liquid`. Faux ici, la corde étant la seule pièce identique
+> sur les deux coloris, et **déjà faux en ligne** sur les deux fiches cactus.
 >
-> Le défaut est **déjà en ligne** sur les deux fiches cactus, qui affichent « Base verte » et
-> « Base jute » sous ce même libellé. Il est juste pour les quatre fiches de poteau, où la
-> couleur est bien celle de la corde.
+> Le libellé est maintenant lu sur `fiche.couleur_libelle`, avec pour défaut la chaîne
+> historique. Les quatre fiches de poteau n'ont pas le métachamp et rendent inchangées.
+> Posé : « LE COLORIS » sur les deux fiches murales, « LA COULEUR DE LA BASE » sur les deux
+> cactus.
 >
-> Le correctif tient en un métachamp : `fiche.couleur_libelle`, lu par la section avec pour
-> défaut la chaîne actuelle, ce qui laisse les quatre poteaux inchangés au bit près. Il n'a pas
-> été appliqué : la copie locale de la section diffère de celle en ligne de 134 octets, la
-> pousser effacerait en silence ce qu'ils portent, et le plan validé dit « sans aucune retouche
-> de thème ». C'est une écriture sur le thème d'une boutique en production, donc une décision
-> de Raji.
-
-> [!warning] Ce qui n'a pas pu être vérifié
-> Le thème masque une pastille dont la fiche n'est pas disponible. **Les deux fiches étant en
-> DRAFT, aucune pastille ne rend aujourd'hui sur le storefront**, et c'est le comportement
-> voulu. Le rendu visuel ne se contrôle qu'au passage en ACTIVE. Les trois métachamps sont
-> présents et corrects des deux côtés, vérifiés par l'API.
+> **Le fichier local était en retard sur le live de 134 octets** : il lui manquait le bloc
+> `<style>` de bascule desktop/mobile. Le pousser tel quel aurait retiré cette bascule de toutes
+> les fiches produit. Le local a donc été resynchronisé sur le contenu servi par l'API avant
+> d'être patché, le diff poussé se limitait aux deux lignes de libellé, et un test refuse
+> désormais une copie locale sans ce bloc.
+>
+> Contrôlé sur les pages réellement servies : cactus en « LA COULEUR DE LA BASE », poteau
+> toujours en « LA COULEUR DE LA CORDE », les deux rangées de pastilles rendent.
 
 ## Ce qui reste manuel
 
