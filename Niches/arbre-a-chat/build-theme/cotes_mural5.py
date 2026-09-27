@@ -36,6 +36,12 @@ NOTE = ("Cotes publiées par le fabricant sur son visuel de dimensions, relevé 
 DOSSIERS = {"clair": "chat-m4-mural5-clair", "noir": "chat-m4-mural5-noir"}
 FILET = (226, 215, 195)     # #E2D7C3
 
+# Le voile est regle PAR COLORIS. Voiles pareil, le noir ressort aussi pale que
+# le clair et sa planche donne a croire au bois clair sur la fiche noire : c'est
+# exactement le defaut que le reste du plan traque. Le noir garde donc plus de
+# matiere, ce qui reste lisible puisque le texte tient dans la moitie gauche.
+VOILE = {"clair": 0.80, "noir": 0.58}
+
 
 def _replier(texte, largeur):
     lignes, courante = [], ""
@@ -58,7 +64,7 @@ def rendre(coloris):
     # Le packshot du bon coloris sert de fond, tres voile : la page reste lisible
     # et l'acheteur voit quand meme quel objet est cote.
     im = Image.open(fond).convert("RGB").resize((1600, 1600), Image.LANCZOS)
-    im = Image.blend(im, Image.new("RGB", (1600, 1600), PAPIER), 0.80)
+    im = Image.blend(im, Image.new("RGB", (1600, 1600), PAPIER), VOILE[coloris])
     dr = ImageDraw.Draw(im)
     titre = ImageFont.truetype(SERIF, 66)
     gros = ImageFont.truetype(SERIF, 52)
