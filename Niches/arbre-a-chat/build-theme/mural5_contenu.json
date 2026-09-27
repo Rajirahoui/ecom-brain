@@ -71,7 +71,7 @@
     "questions": [
      ["Ça tient sur du placo ?", "Les chevilles fournies sont prévues pour la cloison sèche. Visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement écrit qu'il fallait trancher entre un mur en ciment et une plaque de plâtre avant de commencer."],
      ["Je peux le monter comme je veux ?", "Oui, c'est le principe. Les cinq pièces sont indépendantes, aucune ne se fixe sur une autre. Le fabricant ne publie donc aucune hauteur totale : elle dépend de votre mur et de votre montage."],
-     ["Quelle différence avec le modèle noir ?", "Le bois, les garnitures et le sisal. Ici tout est clair : contreplaqué de bouleau, peluche écrue, feutre beige, et un poteau de sisal naturel. Le modèle noir a un poteau de sisal teinté noir."]
+     ["Quelle différence avec le modèle noir ?", "Le bois, les garnitures et le sisal. Ici tout est clair : contreplaqué clair, peluche écrue, feutre beige, et un poteau de sisal naturel. Le modèle noir a un poteau de sisal teinté noir."]
     ]
    },
    {
@@ -85,9 +85,9 @@
   "handle": "ensemble-mural-chat-5-pieces-noir",
   "titre": "Ensemble mural pour chat, 5 pièces, noir",
   "h1": "Ensemble mural 5 pièces, noir",
-  "seo_titre": "Ensemble mural chat 5 pièces, noyer et noir",
-  "seo_description": "Le même ensemble de cinq pièces murales, en bois de noyer et garnitures noires. Il dessine une ligne nette sur un mur clair et libère tout le sol.",
-  "description": "<p>Le <strong>même ensemble de cinq pièces</strong>, en noyer et noir : sur un mur clair, le parcours devient une ligne graphique au lieu de se faire oublier.</p><h3>Ce que vous recevez</h3><ul>\n<li>Une plateforme de 84 cm et un perchoir de 42 cm, coussins noirs amovibles</li>\n<li>Un poteau gainé de sisal teinté noir et sa corde d'escalade de 45 cm</li>\n<li>Un escalier à deux marches en feutre gris et un tapis à griffer de 42 cm</li>\n<li>Vis et chevilles pour cloison sèche, notice illustrée</li>\n</ul><h3>D'où il part</h3><p>Cet ensemble est préparé à la commande et part depuis l'Allemagne.</p>",
+  "seo_titre": "Ensemble mural chat 5 pièces, bois foncé et noir",
+  "seo_description": "Le même ensemble de cinq pièces murales, en bois teinté brun foncé et garnitures noires. Il dessine une ligne nette sur un mur clair et libère tout le sol.",
+  "description": "<p>Le <strong>même ensemble de cinq pièces</strong>, en brun foncé et noir : sur un mur clair, le parcours devient une ligne graphique au lieu de se faire oublier.</p><h3>Ce que vous recevez</h3><ul>\n<li>Une plateforme de 84 cm et un perchoir de 42 cm, coussins noirs amovibles</li>\n<li>Un poteau gainé de sisal teinté noir et sa corde d'escalade de 45 cm</li>\n<li>Un escalier à deux marches en feutre gris et un tapis à griffer de 42 cm</li>\n<li>Vis et chevilles pour cloison sèche, notice illustrée</li>\n</ul><h3>D'où il part</h3><p>Cet ensemble est préparé à la commande et part depuis l'Allemagne.</p>",
   "couleur_nom": "Noir",
   "couleur_hex": "#2A2724",
   "sku": "CHAT-M4-MURAL5-NOIR",
@@ -103,11 +103,11 @@
     "type": "colonnes",
     "kicker": "Où le poser",
     "titre": "Sur un mur clair, il se voit. C'est fait pour.",
-    "chapo": "Le noyer et le noir ne se fondent dans rien. Ce modèle se place là où vous acceptez de le montrer, et il structure le mur au lieu de le remplir.",
+    "chapo": "Le brun foncé et le noir ne se fondent dans rien. Ce modèle se place là où vous acceptez de le montrer, et il structure le mur au lieu de le remplir.",
     "colonnes": [
      ["Sur un grand pan vide", "Les cinq pièces dessinent la diagonale, le mur devient une ligne."],
      ["Face à l'entrée du salon", "C'est le premier objet qu'on voit, autant que ce soit voulu."],
-     ["Au-dessus d'un meuble bas", "Le noir répond au bois foncé du buffet ou de la bibliothèque."],
+     ["Au-dessus d'un meuble bas", "Le brun foncé répond au bois du buffet ou de la bibliothèque."],
      ["Pas sur un mur chargé", "À côté d'un cadre ou d'une étagère, le trajet devient illisible."]
     ],
     "image": 2,
@@ -136,9 +136,9 @@
    {
     "type": "image_texte",
     "kicker": "Les matières",
-    "titre": "Du noyer, du feutre gris, et un sisal teinté noir",
+    "titre": "Du bois brun foncé, du feutre gris, et un sisal teinté noir",
     "paras": [
-     "Ce n'est pas le modèle clair repeint. Les panneaux sont en bois de noyer, le chant du contreplaqué reste visible et clair sur la tranche. Les coussins sont en peluche noire, les marches en feutre gris foncé.",
+     "Ce n'est pas le modèle clair repeint. Les panneaux sont teintés d'un brun foncé, et le chant du contreplaqué reste visible et clair sur la tranche. Le fabricant annonce du bois, sans préciser l'essence, et nous n'en inventerons pas une. Les coussins sont en peluche noire, les marches en feutre gris foncé.",
      "Le poteau est gainé de sisal teinté noir, et c'est la vraie différence à l'usage : le tapis à griffer, lui, garde son sisal naturel écru, seule sa bordure est noire."
     ],
     "note": "Les équerres et la visserie sont noires sur les deux coloris.",
@@ -152,7 +152,7 @@
     "titre": "Trois questions sur cet ensemble mural",
     "questions": [
      ["Le sisal noir griffe aussi bien ?", "C'est le même sisal, teinté. La fibre et le tressage ne changent pas, seule la couleur change. Le tapis à griffer, lui, est resté en sisal naturel avec une bordure noire."],
-     ["Le bois est vraiment noir ?", "Non, et nous ne l'écrirons pas. Les panneaux sont d'un brun noyer foncé, et la tranche du contreplaqué reste claire. Ce qui est noir, ce sont les coussins, la bordure du tapis, le poteau et les équerres."],
+     ["Le bois est vraiment noir ?", "Non, et nous ne l'écrirons pas. Les panneaux sont teintés d'un brun foncé, et la tranche du contreplaqué reste claire. Ce qui est noir, ce sont les coussins, la bordure du tapis, le poteau et les équerres."],
      ["Ça tient sur du placo ?", "Les chevilles fournies sont prévues pour la cloison sèche. Visez les montants quand vous le pouvez, surtout pour les deux couchages. Un acheteur a justement écrit qu'il fallait trancher entre un mur en ciment et une plaque de plâtre avant de commencer."]
     ]
    },

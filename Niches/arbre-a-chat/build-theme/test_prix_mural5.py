@@ -15,9 +15,13 @@ def test_le_prix_couvre_le_cout():
 
 
 def test_le_coefficient_tient_la_fourchette_du_catalogue():
-    """Le catalogue tient ses coefficients entre 2,2 et 3,3 depuis la campagne poteau."""
+    """Le catalogue tient ses coefficients entre 2,2 et 3,3 depuis la campagne poteau.
+
+    Le plancher assere doit etre celui de la docstring : a 2,0, un prix de 140 EUR
+    (coef 2,07) passait tout en cassant la regle ecrite.
+    """
     coef = float(f.PRIX) / float(f.COUT)
-    assert 2.0 <= coef <= 3.3, f"coefficient {coef:.2f} hors de la fourchette du catalogue"
+    assert 2.2 <= coef <= 3.3, f"coefficient {coef:.2f} hors de la fourchette du catalogue"
 
 
 def test_le_prix_est_celui_decide_par_raji():
@@ -44,11 +48,34 @@ def test_aucun_media_ne_vient_du_dossier_de_l_autre_coloris():
 
 
 def test_chaque_alt_nomme_son_coloris():
-    """Un alt qui ne dit pas le coloris se recopie d'une fiche a l'autre sans qu'on le voie."""
-    for cle, mots in (("clair", ("clair",)), ("noir", ("noir", "noire"))):
+    """Un alt qui ne dit pas le coloris se recopie d'une fiche a l'autre sans qu'on le voie.
+
+    La moitie positive seule ne suffit pas : quatre des sept alts du noir
+    contiennent deja « clair » (« sur fond clair », « sur un grand mur clair »),
+    donc coller un alt du noir sur la fiche claire passait le test. La moitie
+    NEGATIVE est celle qui attrape le piege principal du produit.
+    """
+    for cle, exiges, interdits in (
+            ("clair", ("bois clair",), ("noir", "noire")),
+            ("noir", ("noir", "noire"), ("bois clair",))):
         _dossier, ordre = f.MEDIAS[cle]
         for nom, alt in ordre:
-            assert any(m in alt.lower() for m in mots), f"{cle}/{nom} : alt muet sur le coloris"
+            a = alt.lower()
+            assert any(m in a for m in exiges), f"{cle}/{nom} : alt muet sur son coloris"
+            assert not any(m in a for m in interdits), (
+                f"{cle}/{nom} : l'alt annonce l'autre coloris. « {alt} »")
+
+
+def test_aucun_alt_ni_spec_ne_nomme_une_essence_de_bois():
+    """Le fournisseur publie « Matériau : Bois », sans essence. En nommer une serait faux."""
+    essences = ("bouleau", "noyer", "chêne", "chene", "hêtre", "hetre", "pin massif",
+                "acacia", "teck", "bambou")
+    textes = [f.SPECS_MATIERES, f.SPECS_DIMENSIONS]
+    for _cle, (_d, ordre) in f.MEDIAS.items():
+        textes += [alt for _n, alt in ordre]
+    t = " ".join(textes).lower()
+    trouvees = [e for e in essences if e in t]
+    assert not trouvees, f"essences nommees : {trouvees}"
 
 
 def test_le_gabarit_est_celui_des_autres_muraux():

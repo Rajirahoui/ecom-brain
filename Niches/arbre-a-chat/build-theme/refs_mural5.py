@@ -63,12 +63,26 @@ VERROU = {"clair": REFS / "produit" / "clair" / "pack-BG.jpg",
 
 
 def ranger():
+    """Copie les photos du coloris, PUIS retire du dossier tout ce qui n'est pas
+    dans sa liste.
+
+    Sans ce menage, corriger le tri ne corrige rien : l'incident d05 du 27/09 se
+    rejouerait a l'identique, la photo du mauvais coloris survivant a la relance
+    pendant que `lire()` annonce un dossier propre, puisqu'il ne rend que les
+    fichiers DE la liste.
+    """
     for coloris, noms in (("clair", TRI_CLAIR), ("noir", TRI_NOIR)):
         d = REFS / "produit" / coloris
         d.mkdir(parents=True, exist_ok=True)
         for n in noms:
             shutil.copy2(SOURCE / n, d / n)
-        print(f"  {coloris} : {len(noms)} photos")
+        intrus = [p for p in d.iterdir()
+                  if p.is_file() and not p.name.startswith(".") and p.name not in noms]
+        for p in intrus:
+            p.unlink()
+        print(f"  {coloris} : {len(noms)} photos"
+              + (f", {len(intrus)} retiree(s) : {', '.join(p.name for p in intrus)}"
+                 if intrus else ""))
     d = REFS / "avis"
     d.mkdir(parents=True, exist_ok=True)
     for n in AVIS:

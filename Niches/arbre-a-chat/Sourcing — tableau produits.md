@@ -589,5 +589,6 @@ contreplaqué clair ; le BK a un poteau en **sisal teinté noir**, des panneaux 
 que du montage et du type de mur.
 
 **Rayon FR au 27/09 :** les ensembles muraux de cinq pièces se vendent entre **45 € et 76 €**
-sur Amazon FR, avec un haut de gamme isolé à 205 et 218 €. Le coût d'achat dépasse donc déjà le
-haut de la fourchette courante : l'écart de prix est structurel et la fiche doit le porter.
+sur Amazon FR, avec un haut de gamme isolé à 205 et 218 €. Le coût d'achat, 67,69 €, se place dans le haut
+de cette fourchette, à huit euros de son plafond : l'écart de prix est structurel, et la fiche
+doit le porter.

@@ -113,10 +113,26 @@ def test_chaque_fiche_annonce_la_matiere_de_SON_poteau():
 
 
 def test_le_noir_ne_pretend_pas_avoir_du_bois_noir():
-    """Les panneaux sont brun noyer : ecrire bois noir serait une description fausse."""
+    """Les panneaux sont d'un brun fonce : ecrire bois noir serait une description fausse."""
     n = json.dumps(CONTENU["noir"], ensure_ascii=False).lower()
     assert "bois noir" not in n
-    assert "noyer" in n
+    assert "brun foncé" in n
+
+
+# Le fournisseur publie « Matériau : Bois », et rien de plus : ni essence, ni
+# provenance. Verifie le 27/09 dans refs/chat-m4-mural5/_brut/_description-
+# fournisseur.html. Nommer une essence serait une description fausse au sens du
+# gate HALAL, et c'est exactement ce que la premiere version de cette copy a
+# fait : « contreplaqué de bouleau » et « bois de noyer ».
+ESSENCES = ("bouleau", "noyer", "chêne", "chene", "hêtre", "hetre", "pin massif",
+            "acacia", "teck", "bambou", "birch", "walnut", "oak")
+
+
+def test_aucune_essence_de_bois_nommee():
+    t = texte_public().lower()
+    trouvees = [e for e in ESSENCES if e in t]
+    assert not trouvees, (f"essences nommees alors que le fournisseur n'annonce que « Bois » : "
+                          f"{trouvees}")
 
 
 def test_chaque_bande_a_image_a_son_nom_de_fichier():

@@ -55,7 +55,7 @@ ni du plan : il vient de l'inspection à la loupe des photos, le 27/09.
 
 | | Bois clair (BG) | Noir (BK) |
 |---|---|---|
-| Panneaux | contreplaqué clair | **bois brun noyer**, chant de contreplaqué clair visible |
+| Panneaux | contreplaqué clair | **bois teinté brun foncé**, chant de contreplaqué clair visible |
 | Poteau | sisal naturel écru | **sisal teinté noir** |
 | Tapis | sisal écru, bordure écrue | sisal écru, **bordure noire** |
 | Marches | feutre beige | **feutre gris foncé** |
@@ -69,9 +69,13 @@ Deux conséquences portées partout :
    macro : le 25/09 sur le palmier, le moteur avait teint la corde à la couleur de l'arbre sur
    une slide de salon où personne ne la surveillait.
 2. **La fiche noire dit ce qu'elle n'est pas.** Sa FAQ porte la question « Le bois est vraiment
-   noir ? » et la réponse est non : les panneaux sont brun noyer, la tranche reste claire, et ce
+   noir ? » et la réponse est non : les panneaux sont teintés brun foncé, la tranche reste claire, et ce
    qui est noir, ce sont les coussins, la bordure du tapis, le poteau et les équerres. Appeler
    la teinte « Noir » sans l'écrire aurait été une description fausse.
+3. **Aucune essence de bois n'est nommée.** Le fournisseur publie « Matériau : Bois », et rien
+   de plus. La première version de la copy annonçait « contreplaqué de bouleau » et « bois de
+   noyer » : deux essences inventées, que la revue a attrapées. Elles sont retirées, et deux
+   tests refusent désormais toute essence dans la copy comme dans les alts.
 
 ## Les deux angles
 
@@ -92,8 +96,9 @@ perdent le bénéfice SEO recherché.
 tient sa fourchette entre 2,2 et 3,3.
 
 Le rayon Amazon FR relevé le 27/09 place les ensembles muraux de cinq pièces entre **45 € et
-76 €**, avec un haut de gamme isolé à 205 et 218 €. **Notre coût d'achat seul dépasse déjà le
-haut de la fourchette courante.** L'écart n'est donc pas un choix de marge, il est structurel :
+76 €**, avec un haut de gamme isolé à 205 et 218 €. **Notre coût d'achat seul, 67,69 €, se place
+dans le haut de cette fourchette, à huit euros de son plafond.** L'écart de prix n'est donc pas
+un confort de marge, il est structurel :
 la fiche doit le porter, comme celle du cactus à 89,90 € face à une gamme PAWZ Road de 40,99 à
 89,99 €.
 
@@ -148,6 +153,23 @@ dans le canapé dessus. Elles ne servent ni de référence ni de verrou.
 clair puis noir. `fiche.couleur_nom` et `fiche.couleur_hex` portent leur valeur propre.
 `sections/ch-fiche-produit.liquid` rend déjà ces pastilles cliquables, desktop et mobile, sans
 aucune retouche de thème : cliquer sur une pastille mène à la page de l'autre coloris.
+
+> [!danger] À régler avant le passage en ACTIVE : le libellé de la rangée est faux
+> Le thème écrit **« LA COULEUR DE LA CORDE »** au-dessus des pastilles, en dur, aux lignes 118
+> et 253 de `sections/ch-fiche-produit.liquid`. Sur ce produit, la corde est justement la seule
+> pièce **identique** sur les deux coloris : elle est en fibre naturelle des deux côtés. Ce qui
+> change, c'est le bois, les garnitures et le poteau.
+>
+> Le défaut est **déjà en ligne** sur les deux fiches cactus, qui affichent « Base verte » et
+> « Base jute » sous ce même libellé. Il est juste pour les quatre fiches de poteau, où la
+> couleur est bien celle de la corde.
+>
+> Le correctif tient en un métachamp : `fiche.couleur_libelle`, lu par la section avec pour
+> défaut la chaîne actuelle, ce qui laisse les quatre poteaux inchangés au bit près. Il n'a pas
+> été appliqué : la copie locale de la section diffère de celle en ligne de 134 octets, la
+> pousser effacerait en silence ce qu'ils portent, et le plan validé dit « sans aucune retouche
+> de thème ». C'est une écriture sur le thème d'une boutique en production, donc une décision
+> de Raji.
 
 > [!warning] Ce qui n'a pas pu être vérifié
 > Le thème masque une pastille dont la fiche n'est pas disponible. **Les deux fiches étant en

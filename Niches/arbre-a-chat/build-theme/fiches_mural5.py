@@ -48,9 +48,10 @@ SPECS_DIMENSIONS = (
 SPECS_MATIERES = (
     "Panneaux de bois et équerres métalliques noires. Coussins en peluche amovibles, lavables en "
     "machine. Vis et chevilles pour cloison sèche fournies, perceuse non fournie. "
+    "Le fabricant annonce du bois, sans préciser l'essence : nous n'en nommons donc aucune. "
     "Bois clair : contreplaqué clair, poteau en sisal naturel écru, tapis en sisal écru, marches "
-    "en feutre beige. Noir : panneaux en noyer, poteau gainé de sisal teinté noir, tapis en sisal "
-    "écru bordé de noir, marches en feutre gris foncé.")
+    "en feutre beige. Noir : panneaux teintés brun foncé à chant de contreplaqué clair, poteau "
+    "gainé de sisal teinté noir, tapis en sisal écru bordé de noir, marches en feutre gris foncé.")
 
 MEDIAS = {
     "clair": ("chat-m4-mural5-clair", [
@@ -71,11 +72,11 @@ MEDIAS = {
     ]),
     "noir": ("chat-m4-mural5-noir", [
         ("01-packshot.png",
-         "Ensemble mural pour chat noir et noyer, les cinq pièces sur fond clair"),
+         "Ensemble mural pour chat en bois brun foncé et noir, les cinq pièces sur fond clair"),
         ("02-mur-habite.png",
          "Ensemble mural noir fixé sur un grand mur clair, un chat couché sur la grande plateforme"),
         ("03-plateforme.png",
-         "Grande plateforme de 84 cm en noyer et son coussin en peluche noire"),
+         "Grande plateforme de 84 cm en bois brun foncé et son coussin en peluche noire"),
         ("04-fixation.png",
          "Équerres métalliques vissées sous une plateforme noire, sol dégagé dessous"),
         ("05-sisal.png",

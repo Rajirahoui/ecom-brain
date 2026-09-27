@@ -61,6 +61,22 @@ def test_les_matieres_different_entre_les_deux_coloris():
     assert "naturel" in c["poteau"] and "teinte noir" in n["poteau"]
 
 
+def test_le_dossier_d_un_coloris_ne_contient_QUE_sa_liste():
+    """`--ranger` copie ; sans menage, une photo mal rangee survit a la correction.
+
+    C'est l'incident d05 rejoue : on corrige la liste, on relance `--ranger`, et
+    la photo du mauvais coloris reste sur le disque. `lire()` ne la voit pas, il
+    ne rend que les fichiers DE la liste, et quiconque prend une reference a la
+    main dans ce dossier repart avec le mauvais coloris.
+    """
+    for coloris, liste in (("clair", refs_mural5.TRI_CLAIR), ("noir", refs_mural5.TRI_NOIR)):
+        d = refs_mural5.REFS / "produit" / coloris
+        sur_disque = {p.name for p in d.iterdir() if p.is_file() and not p.name.startswith(".")}
+        assert sur_disque == set(liste), (
+            f"{coloris} : en trop {sorted(sur_disque - set(liste))}, "
+            f"manquantes {sorted(set(liste) - sur_disque)}")
+
+
 if __name__ == "__main__":
     for nom, f in sorted(globals().items()):
         if nom.startswith("test_"):
