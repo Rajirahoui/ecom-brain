@@ -2,7 +2,7 @@
 type: sourcing
 title: Sourcing — tableau produits (candidats + instruits)
 niche: arbre-a-chat
-updated: 2026-09-22
+updated: 2026-09-27
 tags: [ecom, sourcing, arbre-a-chat]
 ---
 
@@ -561,3 +561,33 @@ Raji a déposé [AliExpress 1005009936581189](https://fr.aliexpress.com/item/100
 **Le verrou est double, et c'est le même qu'aux § S2 et S3.** Le fabricant vend lui-même les trois coloris sur Amazon.fr, avec ses propres photos, celles que la fiche reprendrait. L'écart entre le coût et ce prix public va de 24 à 34 €, avant le port, le SAV et le retour d'un colis de plus de vingt kilos. Aucun des trois ne porte un prix de catalogue Chateliers.
 
 **Verdict** : les trois sont créés **en brouillon** sur la boutique, tagués `a-completer` et `verrou-marque`, prix repère aligné sur le prix public constaté. Rien ne se publie tant que l'arbitrage n'est pas fait. Deux issues seulement : trouver le même objet chez un fournisseur non brandé, ou fermer la piste comme S2 et S3.
+
+---
+
+## AMT0379, ensemble mural 5 pièces (relevé le 2026-09-27)
+
+Deux coloris, un seul prix. Fiches créées en DRAFT le 27/09, collection Arbres muraux.
+Source : [AliExpress 1005012613233403](https://fr.aliexpress.com/item/1005012613233403.html) ·
+vendeur Aiwang Pet Products Store · **expédié depuis l'Allemagne**, port 0 €.
+
+| Coloris | Code | Prix AliExpress 27/09 | Prix boutique | Coût | Marge | Coefficient |
+|---|---|---|---|---|---|---|
+| Bois clair | `AMT0379BG` | **67,69 €** (68,30 € sur 30 j) | 149,00 € | 67,69 € | 81,31 € | 2,20 |
+| Noir | `AMT0379BK` | **67,69 €** | 149,00 € | 67,69 € | 81,31 € | 2,20 |
+
+**Contenu :** plateforme 84 × 30 cm, perchoir 42 × 30 cm, poteau de sisal 64 cm avec plateau
+30 × 20 cm et corde de 45 cm, escalier deux marches 30 × 20 cm montant 22 cm, tapis à griffer
+42 × 30 cm. Charge annoncée 18 kg, ensemble 8,2 kg, colis 43,5 × 31,5 × 18,5 cm.
+Tolérance fabricant 2 à 3 cm. **Aucune hauteur totale publiée**, le montage étant libre.
+
+**Matières, et elles diffèrent d'un coloris à l'autre** (relevé à la loupe le 27/09, la fiche
+fournisseur ne le dit pas) : le BG a un poteau en sisal naturel écru et des panneaux en
+contreplaqué clair ; le BK a un poteau en **sisal teinté noir**, des panneaux en **brun noyer**
+à chant clair, un tapis en sisal écru bordé de noir et des marches en feutre gris foncé.
+
+**Preuve sociale :** 5,0 sur 2 notes, 29 ventes. Une seule note porte un texte, et il ne parle
+que du montage et du type de mur.
+
+**Rayon FR au 27/09 :** les ensembles muraux de cinq pièces se vendent entre **45 € et 76 €**
+sur Amazon FR, avec un haut de gamme isolé à 205 et 218 €. Le coût d'achat dépasse donc déjà le
+haut de la fourchette courante : l'écart de prix est structurel et la fiche doit le porter.

@@ -21,6 +21,8 @@ photographie n'est pas toujours celui vendu sur cette page. »
 import json
 import subprocess
 import sys
+import time
+import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -55,8 +57,19 @@ PHOTOS_ECARTEES = {
                   "produit se devine a peine."),
 }
 
+ALT = "Photo d'un acheteur du meme produit chez notre fournisseur"
+
 M_META = """mutation($m:[MetafieldsSetInput!]!){
   metafieldsSet(metafields:$m){ userErrors{ field message } } }"""
+
+M_CIBLE = """mutation($input:[StagedUploadInput!]!){ stagedUploadsCreate(input:$input){
+  stagedTargets{ url resourceUrl parameters{ name value } } userErrors{ message } } }"""
+
+M_CREER = """mutation($files:[FileCreateInput!]!){ fileCreate(files:$files){
+  files{ id fileStatus } userErrors{ message } } }"""
+
+Q_FICHIERS = """query($ids:[ID!]!){ nodes(ids:$ids){ ... on MediaImage {
+  id fileStatus image{ url } } } }"""
 
 
 def taille(nom):
@@ -95,19 +108,70 @@ def charge(cle):
     }
 
 
+def deposer(cible, chemin):
+    """POST multipart vers la cible signee. Recopie de `avis_televerser`, comme
+    ce fichier recopie deja `largeur` : l'importer executerait son main."""
+    limite = "----chateliers"
+    corps = b""
+    for p in cible["parameters"]:
+        corps += (f'--{limite}\r\nContent-Disposition: form-data; name="{p["name"]}"'
+                  f'\r\n\r\n{p["value"]}\r\n').encode()
+    corps += (f'--{limite}\r\nContent-Disposition: form-data; name="file"; '
+              f'filename="{chemin.name}"\r\nContent-Type: image/jpeg\r\n\r\n').encode()
+    corps += chemin.read_bytes() + f"\r\n--{limite}--\r\n".encode()
+    req = urllib.request.Request(cible["url"], data=corps, headers={
+        "Content-Type": f"multipart/form-data; boundary={limite}"})
+    urllib.request.urlopen(req, timeout=120).read()
+
+
 def televerser_photos():
-    from televerser_images import televerser
+    """Depose les photos d'avis dans Files.
+
+    `televerser_images.televerser` n'est PAS la bonne porte : elle n'accepte que
+    du .webp (sa spec 9), regle faite pour les images de section. Une photo
+    d'acheteur reste un JPEG tel qu'il a ete pris, et passe par la meme chaine
+    que `avis_televerser` : cible signee, depot, fileCreate, puis attente du
+    statut READY, l'url n'existant pas avant.
+    """
     table = urls_photos()
-    for nom in PHOTOS_RETENUES:
-        if nom in table:
-            print(f"  {nom} deja en ligne, passe")
-            continue
+    a_faire = [n for n in PHOTOS_RETENUES if n not in table]
+    if not a_faire:
+        print("  toutes les photos sont deja en ligne")
+        return table
+
+    ids = {}
+    for nom in a_faire:
+        chemin = PHOTOS / nom
         w, h = taille(nom)
         distant = f"ch-avis-mural5-{Path(nom).stem}-{w}.jpg"
-        url, _fid = televerser(PHOTOS / nom,
-                              "Chat assis sur l'ensemble mural noir, photo d'un acheteur")
-        table[nom] = url
-        print(f"  {nom}  {w}x{h}  utile={min(w, h * 3 // 4)}  {distant}  {url}")
+        r = gql(M_CIBLE, {"input": [{"filename": distant, "mimeType": "image/jpeg",
+                                     "httpMethod": "POST", "resource": "FILE"}]})
+        err = r["data"]["stagedUploadsCreate"]["userErrors"]
+        if err:
+            sys.exit(f"cible de {distant} : {err}")
+        cible = r["data"]["stagedUploadsCreate"]["stagedTargets"][0]
+        deposer(cible, chemin)
+        r2 = gql(M_CREER, {"files": [{"originalSource": cible["resourceUrl"],
+                                      "contentType": "IMAGE", "alt": ALT}]})
+        err = r2["data"]["fileCreate"]["userErrors"]
+        if err:
+            sys.exit(f"{distant} : {err}")
+        ids[nom] = r2["data"]["fileCreate"]["files"][0]["id"]
+        print(f"  depose {distant}  {w}x{h}  utile={min(w, h * 3 // 4)} px", flush=True)
+
+    noeuds = {}
+    for _ in range(40):
+        time.sleep(3)
+        r = gql(Q_FICHIERS, {"ids": list(ids.values())})
+        noeuds = {n["id"]: n for n in r["data"]["nodes"] if n}
+        if all(noeuds.get(i, {}).get("fileStatus") == "READY" for i in ids.values()):
+            break
+        print("  pas encore READY", flush=True)
+    else:
+        sys.exit("des fichiers ne sont pas passes READY en 2 min")
+
+    for nom, i in ids.items():
+        table[nom] = noeuds[i]["image"]["url"]
     URLS.write_text(json.dumps(table, ensure_ascii=False, indent=1), encoding="utf-8")
     return table
 

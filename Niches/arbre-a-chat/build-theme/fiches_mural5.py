@@ -315,7 +315,20 @@ def collection():
                      "ids": [ids["clair"], ids["noir"]]})["data"]["collectionAddProducts"]
     if d["userErrors"]:
         sys.exit(f"collection : {d['userErrors']}")
-    print(f"  collection Arbres muraux : {d['collection']['productsCount']['count']} produits")
+    # Le compteur rendu PAR la mutation est en retard sur l'ajout : le 27/09 il
+    # annonçait encore 3 alors que les deux fiches venaient d'entrer. Un controle
+    # qui lit la reponse de sa propre ecriture ne controle rien : on relit la
+    # collection, et on verifie que les deux handles y sont.
+    q = """query($id: ID!){ collection(id:$id){ productsCount{ count }
+      products(first:50){ nodes{ handle } } } }"""
+    c = gql(q, {"id": COLLECTION_MURAUX})["data"]["collection"]
+    dedans = {n["handle"] for n in c["products"]["nodes"]}
+    absents = [CONTENU[k]["handle"] for k in ("clair", "noir")
+               if CONTENU[k]["handle"] not in dedans]
+    if absents:
+        sys.exit(f"collection : {absents} ne sont pas dans les Arbres muraux apres l'ajout")
+    print(f"  collection Arbres muraux : {c['productsCount']['count']} produits, "
+          f"les deux fiches sont dedans")
 
 
 def croisement():

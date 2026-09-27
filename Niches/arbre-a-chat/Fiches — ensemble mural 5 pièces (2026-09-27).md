@@ -1,0 +1,171 @@
+---
+type: livrable
+title: Fiches, l'ensemble mural 5 pièces en deux coloris
+niche: arbre-a-chat
+statut: en DRAFT, en attente du GO de Raji
+updated: 2026-09-27
+tags: [ecom, fiche, mural, coloris, arbre-a-chat]
+---
+
+# Fiches, l'ensemble mural 5 pièces (bois clair, noir)
+
+Deux fiches créées le 2026-09-27, **en DRAFT**, dans la collection Arbres muraux, qui passe de
+trois à cinq produits. Le passage en ACTIVE est la décision de Raji, après SHIP GATE.
+
+| | Bois clair | Noir |
+|---|---|---|
+| Handle | `ensemble-mural-chat-5-pieces-bois-clair` | `ensemble-mural-chat-5-pieces-noir` |
+| Identifiant | `15913805152639` | `15913806037375` |
+| SKU | `CHAT-M4-MURAL5-CLAIR` | `CHAT-M4-MURAL5-NOIR` |
+| Prix | 149,00 € | 149,00 € |
+| Coût | 67,69 € | 67,69 € |
+| Marge brute | 81,31 € | 81,31 € |
+| Pastille | Bois clair, `#D9B98A` | Noir, `#2A2724` |
+| Gabarit | `ch-mural` | `ch-mural` |
+
+## Le produit
+
+PAWZ Road **AMT0379**, vendu par Aiwang Pet Products Store, expédié depuis l'Allemagne,
+livraison fournisseur gratuite. 29 ventes et 2 avis au relevé du 27/09.
+Source : `https://fr.aliexpress.com/item/1005012613233403.html`.
+
+Cinq pièces indépendantes, à fixer au mur, montage libre :
+
+| Pièce | Cote publiée |
+|---|---|
+| Grande plateforme | 84 × 30 cm |
+| Perchoir | 42 × 30 cm |
+| Plateau du poteau | 30 × 20 cm |
+| Poteau de sisal | 64 cm |
+| Corde d'escalade | 45 cm |
+| Escalier | deux marches de 30 × 20 cm, montant de 22 cm |
+| Tapis à griffer | 42 × 30 cm |
+| Charge annoncée | 18 kg |
+| Poids de l'ensemble | 8,2 kg |
+| Colis | 43,5 × 31,5 × 18,5 cm |
+
+**Aucune hauteur totale n'est publiée, et la boutique n'en publiera pas.** Les cinq pièces sont
+indépendantes, chacun place les siennes : la hauteur dépend du mur, pas du produit. Le fabricant
+annonce une tolérance de 2 à 3 cm, la mesure étant manuelle.
+
+## Les deux coloris ne sont pas le même objet repeint
+
+C'est le constat qui a le plus pesé sur la journée, et il ne venait ni de la fiche fournisseur
+ni du plan : il vient de l'inspection à la loupe des photos, le 27/09.
+
+| | Bois clair (BG) | Noir (BK) |
+|---|---|---|
+| Panneaux | contreplaqué clair | **bois brun noyer**, chant de contreplaqué clair visible |
+| Poteau | sisal naturel écru | **sisal teinté noir** |
+| Tapis | sisal écru, bordure écrue | sisal écru, **bordure noire** |
+| Marches | feutre beige | **feutre gris foncé** |
+| Coussins | peluche écrue | peluche noire |
+| Équerres | métal noir | métal noir |
+
+Deux conséquences portées partout :
+
+1. **La consigne de génération est pilotée par la matière, pas par la couleur du bois.** La
+   phrase sur le sisal est posée sur les six slides de chaque coloris, pas seulement sur la
+   macro : le 25/09 sur le palmier, le moteur avait teint la corde à la couleur de l'arbre sur
+   une slide de salon où personne ne la surveillait.
+2. **La fiche noire dit ce qu'elle n'est pas.** Sa FAQ porte la question « Le bois est vraiment
+   noir ? » et la réponse est non : les panneaux sont brun noyer, la tranche reste claire, et ce
+   qui est noir, ce sont les coussins, la bordure du tapis, le poteau et les équerres. Appeler
+   la teinte « Noir » sans l'écrire aurait été une description fausse.
+
+## Les deux angles
+
+Les deux copies sont écrites séparément. Deux fiches qui se paraphrasent se cannibalisent et
+perdent le bénéfice SEO recherché.
+
+- **Bois clair : il se fait oublier.** Contreplaqué clair et peluche écrue sur un mur clair. Sa
+  bande « Où le poser » parle des quatre emplacements qui marchent, canapé, fenêtre, angle,
+  escalier.
+- **Noir : il s'assume.** Sa bande « Où le poser » ne liste pas les mêmes emplacements : elle
+  parle du grand pan vide où les cinq pièces dessinent une diagonale, et elle dit où **ne pas**
+  le poser, à savoir un mur déjà chargé où le trajet devient illisible. Sa troisième bande
+  n'est pas la fixation mais les matières, parce que c'est là que son écart se joue.
+
+## Le prix, et l'écart qu'il faut porter
+
+149 € pour un coût de 67,69 €, soit un coefficient de **2,20**, le plus bas du catalogue, qui
+tient sa fourchette entre 2,2 et 3,3.
+
+Le rayon Amazon FR relevé le 27/09 place les ensembles muraux de cinq pièces entre **45 € et
+76 €**, avec un haut de gamme isolé à 205 et 218 €. **Notre coût d'achat seul dépasse déjà le
+haut de la fourchette courante.** L'écart n'est donc pas un choix de marge, il est structurel :
+la fiche doit le porter, comme celle du cactus à 89,90 € face à une gamme PAWZ Road de 40,99 à
+89,99 €.
+
+Ce qui justifie l'écart, et qui est écrit sur la page : la charge annoncée de 18 kg, les
+équerres métalliques, le montage entièrement libre, et l'expédition depuis l'Allemagne. Aucune
+bande ne compare un prix.
+
+## Les avis
+
+Deux notes chez le fournisseur, cinq étoiles toutes les deux, laissées toutes les deux sur le
+coloris noir. **Une seule porte un texte**, repris mot pour mot :
+
+> Très amusant à assembler. Il faut réfléchir à la question de savoir si l'installation se fera
+> sur un mur en ciment ou en plaques de plâtre. Mais dans l'ensemble, c'est très bien. J'ai
+> adoré.
+> — Acheteur AliExpress, 26 août 2026
+
+Ce texte ne parle que du montage et du type de mur, jamais du coloris : il coiffe donc les deux
+fiches, et un test refuse qu'il mentionne une couleur. La seconde note compte dans les deux
+notes affichées et ne remplit pas de carte.
+
+Des deux photos d'acheteur, **une seule est retenue**. La règle est celle déjà écrite dans
+`avis_televerser` : définition utile = min(largeur, hauteur × 3/4), soit la largeur réellement
+servie dans le cadre 3/4 de la carte. La retenue en rend 360, au-dessus des 296 px de la carte.
+L'écartée n'en rend que 270 et montre surtout une fenêtre sombre avec une peluche. Aucun
+agrandissement.
+
+La photo montre le meuble noir et va quand même sur les deux fiches : `snippets/ch-avis.liquid`
+rend déjà, sous les cartes, la phrase « Photos prises par des acheteurs du même article chez
+notre fournisseur. Le coloris photographié n'est pas toujours celui vendu sur cette page. »
+
+## Les visuels
+
+Quatorze au total, sept par fiche. Six rendus au moteur img2img selon la recette carrousel,
+scène de référence prise sur le parcours mural déjà en ligne, verrou produit pris dans le
+dossier du bon coloris. La septième, l'infographie des cotes, est **gravée par code** : le
+moteur dérive sur les chiffres, et une cote inventée est un mensonge au sens du gate.
+
+Le voile de cette infographie est réglé par coloris. Voilées pareil, les deux planches ne se
+distinguaient plus que de 3,8 points de luminance et celle du noir montrait un produit pâle :
+sur la fiche noire, elle aurait donné à croire au bois clair.
+
+Contrôle à l'œil passé sur les quatorze : le bon coloris partout, aucune personne, aucun
+filigrane PAWZ ROAD, aucune légende anglaise, les cinq pièces présentes et aucune inventée.
+
+Deux photos fournisseur sur vingt et une ont été **écartées d'office** : une femme est assise
+dans le canapé dessus. Elles ne servent ni de référence ni de verrou.
+
+## Le croisement des couleurs
+
+`fiche.couleurs` porte sur les **deux** fiches la même liste de deux identifiants, dans l'ordre
+clair puis noir. `fiche.couleur_nom` et `fiche.couleur_hex` portent leur valeur propre.
+`sections/ch-fiche-produit.liquid` rend déjà ces pastilles cliquables, desktop et mobile, sans
+aucune retouche de thème : cliquer sur une pastille mène à la page de l'autre coloris.
+
+> [!warning] Ce qui n'a pas pu être vérifié
+> Le thème masque une pastille dont la fiche n'est pas disponible. **Les deux fiches étant en
+> DRAFT, aucune pastille ne rend aujourd'hui sur le storefront**, et c'est le comportement
+> voulu. Le rendu visuel ne se contrôle qu'au passage en ACTIVE. Les trois métachamps sont
+> présents et corrects des deux côtés, vérifiés par l'API.
+
+## Ce qui reste manuel
+
+1. **Le passage en ACTIVE** des deux fiches, après SHIP GATE. Décision de Raji.
+2. **Le rendu des pastilles**, à regarder une fois les deux fiches actives.
+3. **Le mapping DSERS** des deux fiches sur la référence AMT0379.
+
+## Outillage produit
+
+`build-theme/refs_mural5.py` · `carrousel_mural5.py` · `cotes_mural5.py` · `bandes_mural5.py` ·
+`mural5_contenu.json` · `fiches_mural5.py` · `avis_mural5.py`, et leurs sept fichiers de tests,
+60 tests verts. Les photos fournisseur brutes, la planche contact qui a servi au tri et la
+description fournisseur sont gardées dans `refs/chat-m4-mural5/_brut/`.
+
+Plan d'exécution : `Niches/arbre-a-chat/Plan — mural 5 pièces, deux coloris (2026-09-27)`.
