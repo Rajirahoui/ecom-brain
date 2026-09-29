@@ -2,12 +2,20 @@
 type: livrable
 title: Carrousels produit, sol-plafond 256 cm (CHAT-A7, A8, A9)
 niche: arbre-a-chat
-statut: 30 slides produites et posées sur les 3 fiches DRAFT le 2026-09-25, gate passé
-updated: 2026-09-25
+statut: 30 slides en ligne ; 6 slides fausses remplacées le 2026-09-30 (vert 03, 05, 09 ; brun 03, 05, 09)
+updated: 2026-09-30
 tags: [ecom, carrousel, images, arbre-a-chat]
 ---
 
 # 🖼️ Carrousels des trois sol-plafond 256 cm
+
+> [!danger] Corrigé le 2026-09-30 : cette note se trompait sur les cotes du vert et du brun
+> Le visuel de cotes ci-dessous est celui du **beige** (`AMT0296BG`). Le vert (`AMT0249GN`) et le
+> brun (`AMT0249BN`) sont un autre châssis, que le fabricant publie à **230 à 252 cm** sur base
+> 40 × 44. La section « Pourquoi les cotes ne sont pas les mêmes sur les trois » supposait à tort
+> que hauteur et charge valaient pour les trois. Et la consigne de la slide 03 imposait une corde
+> naturelle sur planche nue : juste sur le beige, fausse sur le vert (corde teintée verte, plateaux
+> en peluche). Détail, preuves et slides remplacées : `Fiches, sol-plafond en trois coloris (2026-09-29).md`.
 
 > Trois fiches DRAFT ouvertes le 22/09, galeries vides sauf une ou deux photos fournisseur.
 > 10 slides par coloris, carré 1254 × 1254, grammaire « arbres » de la spec des carrousels.

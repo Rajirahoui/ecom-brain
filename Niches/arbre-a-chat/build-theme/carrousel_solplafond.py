@@ -42,35 +42,55 @@ COLORIS = {
         "sku": "CHAT-A7-PALMIER",
         "dossier": "chat-a7-palmier",
         "produit": "refs/chat-a7-palmier/produit/pawz-packshot.jpg",
-        "decrit": ("a floor-to-ceiling cat tree with sage green plush columns, natural wood "
-                   "shelves, natural sisal on the lower posts, a green palm leaf on top, "
-                   "fabric bowl hammocks, a green closed condo and a ramp"),
+        # Corrige le 2026-09-29 : la corde du vert est TEINTEE verte et ses
+        # plateaux sont en peluche couleur sable (packshot et visuel fabricant).
+        "decrit": ("a floor-to-ceiling cat tree with sage green boucle plush columns, "
+                   "green-dyed sisal rope segments on the left post, sand beige boucle "
+                   "plush shelves and bowl hammocks, a green plush closed condo, a ramp "
+                   "with a natural sisal mat and a green palm leaf on top"),
     },
     "beige": {
         "sku": "CHAT-A8-BEIGE256",
         "dossier": "chat-a8-beige256",
         "produit": "refs/chat-a8-beige256/produit/pawz-packshot.jpg",
-        "decrit": ("a floor-to-ceiling cat tree in cream plush and light wood, natural sisal "
-                   "posts, a green palm leaf on top, a wide fabric hammock and a light wood "
-                   "closed condo box"),
+        "decrit": ("a floor-to-ceiling cat tree in cream plush and light wood, two natural "
+                   "sisal posts, tall cream plush posts, a green palm leaf on top, wide "
+                   "fabric hammocks and a light wood closed condo box"),
     },
     "brun": {
         "sku": "CHAT-A9-CHAMPIGNON",
         "dossier": "chat-a9-champignon",
         "produit": "refs/chat-a9-champignon/produit/pawz-packshot.jpg",
-        "decrit": ("a floor-to-ceiling cat tree with walnut brown plush columns, sage green "
-                   "platforms, natural sisal posts, a brown closed condo, a red mushroom step "
-                   "and a red bowl hammock"),
+        "decrit": ("a floor-to-ceiling cat tree with walnut brown plush columns, natural "
+                   "sisal rope segments on the left post, sage green plush platforms, a "
+                   "brown closed condo, a red rope mushroom step and a red bowl hammock"),
     },
 }
 
 # Les cotes ne sont publiees que sur le visuel de dimensions du beige : la niche
 # et le hamac cotes ne se gravent que la. Hauteur et charge sont annoncees sur
 # les trois. Une cote absente ne s'affiche pas (gate du plan des 15 produits).
+# Le 2026-09-29 : vert et brun sont le chassis AMT0249, publie a 230 a 252 cm.
+# Le beige seul fait 237 a 256. Et le brun ne porte que des TRONCONS de sisal,
+# « Poteaux gainés de sisal » le decrivait mieux qu'il n'est.
 TEXTE_COTE = {
     "beige": {"06": "Sa niche fermée, 40 × 28 cm.", "08": "Le hamac fait 33 cm de large."},
-    "vert": {"06": "Il a sa pièce à lui.", "08": "Le hamac, tout en haut."},
-    "brun": {"06": "Il a sa pièce à lui.", "08": "Le hamac, tout en haut."},
+    "vert": {"03": "Du sisal teinté vert.", "05": "230 à 252 cm, du sol au plafond.",
+             "06": "Il a sa pièce à lui.", "08": "Le hamac, tout en haut."},
+    "brun": {"03": "Des tronçons de sisal naturel.", "05": "230 à 252 cm, du sol au plafond.",
+             "06": "Il a sa pièce à lui.", "08": "Le hamac, tout en haut."},
+}
+
+# La scene 03 imposait une corde ecrue et une planche nue aux trois coloris.
+# Juste sur le beige, fausse sur le vert : sa corde est verte, ses plateaux en
+# peluche. Le rendu du 25/09 avait obei a la consigne, pas au produit.
+SCENE_PAR_COLORIS = {
+    ("vert", "03"): (
+        "Tight macro on the left post where a green-dyed sisal rope segment meets the "
+        "sage green boucle plush, and the round shelf above it, shallow depth of field, "
+        "room blurred behind. The sisal rope is GREEN-dyed sage green, exactly like "
+        "image 2, never natural beige. The shelf is sand beige boucle plush, exactly "
+        "like image 2, never bare wood and never a wooden board."),
 }
 
 # cle, fichier, scene de reference, texte grave, chat reel joint, consigne de scene
@@ -121,6 +141,7 @@ GRAVURE = (
 
 def consigne(coloris, slide, texte):
     cle, _fichier, _scene, _t, vivant, scene = slide
+    scene = SCENE_PAR_COLORIS.get((coloris, cle), scene)
     lignes = [
         "Use ONLY the attached images.",
         "Image 1 = staging reference: reproduce its room, composition, camera angle, "
@@ -213,41 +234,123 @@ def produire(coloris, cles=None):
         t = texte_de(coloris, cle, texte)
         print(f"  {coloris} {cle} -> {sortie.name}" + (f"  « {t} »" if t else "  (sans texte)"),
               flush=True)
+        _rendre(refs, consigne(coloris, slide, t), sortie)
 
-        c = _chat()
-        c.fil_neuf()
-        avant = c.compte_rendus()
-        c.joindre([str(r) for r in refs])
-        c.ecrire(consigne(coloris, slide, t))
-        c.envoyer()
-        fil = (c.js("location.href") or "").rsplit("/", 1)[-1]
-        _ferme(c)
 
-        debut = time.time()
-        pret = False
-        while time.time() - debut < ATTENTE_MAX:
-            time.sleep(PAS)
-            c = _chat()
-            try:
-                pret = c.compte_rendus() > avant
-            finally:
-                _ferme(c)
-            if pret:
-                break
-        if not pret:
-            raise SystemExit(
-                f"aucun rendu neuf au bout de {ATTENTE_MAX} s sur le fil {fil}. Generation "
-                "refusee, ou quota journalier atteint : il arrive comme un message texte "
-                "ordinaire, pas comme une erreur.")
+def _rendre(refs, texte_consigne, sortie):
+    """Un fil neuf, les references jointes, la consigne envoyee, le rendu rapatrie."""
+    c = _chat()
+    c.fil_neuf()
+    avant = c.compte_rendus()
+    c.joindre([str(r) for r in refs])
+    c.ecrire(texte_consigne)
+    c.envoyer()
+    fil = (c.js("location.href") or "").rsplit("/", 1)[-1]
+    _ferme(c)
 
-        time.sleep(4)
+    debut = time.time()
+    pret = False
+    while time.time() - debut < ATTENTE_MAX:
+        time.sleep(PAS)
         c = _chat()
         try:
-            w, h, alt = c.dernier_rendu(sortie)
+            pret = c.compte_rendus() > avant
         finally:
             _ferme(c)
-        print(f"     {w}x{h}  alt={alt!r}  fil={fil}", flush=True)
-        time.sleep(5)
+        if pret:
+            break
+    if not pret:
+        raise SystemExit(
+            f"aucun rendu neuf au bout de {ATTENTE_MAX} s sur le fil {fil}. Generation "
+            "refusee, ou quota journalier atteint : il arrive comme un message texte "
+            "ordinaire, pas comme une erreur.")
+
+    time.sleep(4)
+    c = _chat()
+    try:
+        w, h, alt = c.dernier_rendu(sortie)
+    finally:
+        _ferme(c)
+    print(f"     {w}x{h}  alt={alt!r}  fil={fil}", flush=True)
+    time.sleep(5)
+
+
+# ----------------------------------------------------------------- retouches
+# Une retouche repart d'une slide DEJA validee et n'en change que le texte :
+# le retirer pour une bande (decision du 27/09, une bande ne porte aucune
+# gravure), ou le remplacer quand la phrase gravee est fausse. Repartir de la
+# slide plutot que de la scene garde la meme prise de vue, le meme chat, la
+# meme lumiere, et le moteur n'a qu'une chose a changer.
+def consigne_retouche(coloris, texte):
+    lignes = [
+        "Use ONLY the attached images.",
+        "Image 1 = the photograph to reproduce. Reproduce it EXACTLY: same framing, same "
+        "camera angle, same room, same light, same cat, same cat tree, same colours, same "
+        "materials. Do not move, add or remove a single object.",
+        "Image 2 = the product reference: " + COLORIS[coloris]["decrit"] + ". Use it only to "
+        "keep every colour and material of the cat tree faithful, never to change the scene.",
+    ]
+    if texte:
+        lignes.append("The ONLY change: the line of text engraved in image 1 is replaced by "
+                      "this one. " + GRAVURE.format(texte=texte))
+    else:
+        lignes.append("The ONLY change: remove the engraved text of image 1 entirely, and fill "
+                      "its area with what would naturally be behind it. No text at all in the "
+                      "image.")
+    lignes += [
+        "Remove any brand name, logo, watermark or printed text coming from the attached images.",
+        "No people in frame, neither men nor women, no hand, no silhouette.",
+        "Photorealistic, 4K, square 1:1.",
+    ]
+    return " ".join(lignes)
+
+
+# coloris, slide de depart, sortie, texte (None = sans texte, pour une bande).
+# Les sorties portent un nom neuf : aucune slide en ligne n'est ecrasee, et
+# une relance ne refait que ce qui manque. La 03 du vert est regeneree en
+# entier (`--vert03`) avant que sa version nue en derive.
+RETOUCHES = [
+    ("beige", "02-salon.png", "02-salon-nu.png", None),
+    ("beige", "03-sisal.png", "03-sisal-nu.png", None),
+    ("vert", "02-salon.png", "02-salon-nu.png", None),
+    ("vert", "05-hauteur.png", "05-hauteur-v2.png", TEXTE_COTE["vert"]["05"]),
+    ("vert", "03-sisal-v2.png", "03-sisal-nu.png", None),
+    ("brun", "02-salon.png", "02-salon-nu.png", None),
+    ("brun", "03-sisal.png", "03-sisal-v2.png", TEXTE_COTE["brun"]["03"]),
+    ("brun", "03-sisal.png", "03-sisal-nu.png", None),
+    ("brun", "05-hauteur.png", "05-hauteur-v2.png", TEXTE_COTE["brun"]["05"]),
+]
+
+
+def retoucher(seulement=None):
+    for coloris, src, sortie, texte in RETOUCHES:
+        if seulement and coloris not in seulement:
+            continue
+        dossier = NICHE / "assets" / COLORIS[coloris]["dossier"]
+        if (dossier / sortie).exists():
+            print(f"  {coloris} {sortie} deja la, passe", flush=True)
+            continue
+        if not (dossier / src).exists():
+            print(f"  {coloris} {sortie} attend sa source {src}", flush=True)
+            continue
+        print(f"  {coloris} {src} -> {sortie}" + (f"  « {texte} »" if texte else "  (nue)"),
+              flush=True)
+        _rendre([dossier / src, NICHE / COLORIS[coloris]["produit"]],
+                consigne_retouche(coloris, texte), dossier / sortie)
+
+
+def vert03():
+    """La 03 du vert, regeneree en entier depuis la scene : corde verte, plateau en peluche."""
+    dossier = NICHE / "assets" / COLORIS["vert"]["dossier"]
+    sortie = dossier / "03-sisal-v2.png"
+    if sortie.exists():
+        print(f"  vert {sortie.name} deja la, passe")
+        return
+    slide = next(sl for sl in SLIDES if sl[0] == "03")
+    t = texte_de("vert", "03", slide[3])
+    print(f"  vert 03 -> {sortie.name}  « {t} »", flush=True)
+    _rendre([SCENES / slide[2], NICHE / COLORIS["vert"]["produit"]],
+            consigne("vert", slide, t), sortie)
 
 
 # --------------------------------------------------------------------- 09 et 10
@@ -259,12 +362,18 @@ SERIF = "/System/Library/Fonts/Supplemental/Georgia.ttf"
 ENCRE = (43, 31, 20)        # #2B1F14
 PAPIER = (253, 251, 247)    # #FDFBF7
 
-# Hauteur et charge sont annoncees sur les trois coloris (metachamp
-# specs.dimensions_grille et le visuel de cotes du fournisseur).
-COINS = ["Sisal naturel", "237 à 256 cm", "20,5 kg annoncés", "Sans percer"]
+# Hauteur et charge viennent du visuel de cotes du fabricant de CHAQUE modele :
+# refs/chat-a8-beige256/produit/pawz-cotes.jpg pour le beige,
+# refs/chat-a7-palmier/produit/fabricant-cotes-AMT0249GN.jpg pour le vert,
+# refs/chat-a9-champignon/produit/fabricant-cotes-AMT0249BN.jpg pour le brun.
+COINS = {
+    "beige": ["Sisal naturel", "237 à 256 cm", "20,5 kg annoncés", "Sans percer"],
+    "vert": ["Sisal teinté vert", "230 à 252 cm", "20,5 kg annoncés", "Sans percer"],
+    "brun": ["Sisal naturel", "230 à 252 cm", "20,5 kg annoncés", "Sans percer"],
+}
 
 
-def synthese(coloris):
+def synthese(coloris, nom="09-synthese.png"):
     from PIL import Image, ImageDraw, ImageFont
     dossier = NICHE / "assets" / COLORIS[coloris]["dossier"]
     src = dossier / "01-packshot.png"
@@ -278,14 +387,14 @@ def synthese(coloris):
     d = ImageDraw.Draw(planche)
     f = ImageFont.truetype(SERIF, int(cote * 0.036))
     marge = int(cote * 0.07)
-    hg, hd, bg, bd = COINS
+    hg, hd, bg, bd = COINS[coloris]
     d.text((marge, marge), hg, font=f, fill=ENCRE)
     d.text((cote - marge, marge), hd, font=f, fill=ENCRE, anchor="ra")
     d.text((marge, cote - marge), bg, font=f, fill=ENCRE, anchor="ls")
     d.text((cote - marge, cote - marge), bd, font=f, fill=ENCRE, anchor="rs")
-    out = dossier / "09-synthese.png"
+    out = dossier / nom
     planche.save(out)
-    print(f"  {coloris} 09 -> {out.name}  {' · '.join(COINS)}")
+    print(f"  {coloris} 09 -> {out.name}  {' · '.join(COINS[coloris])}")
 
 
 def carton(coloris):
@@ -306,6 +415,16 @@ if __name__ == "__main__":
                 etat = "OK " if sortie.exists() else "-> "
                 print(f"  {etat}{cle} {sortie.name:18s} scene={scene.name:16s}"
                       f" chat={'oui' if vivant else 'non'}  {texte or '(sans texte)'}")
+        sys.exit(0)
+    if "--vert03" in args:
+        vert03()
+        sys.exit(0)
+    if "--retouches" in args:
+        retoucher([a for a in args if a in COLORIS] or None)
+        sys.exit(0)
+    if "--syntheses-v2" in args:
+        for c in ("vert", "brun"):
+            synthese(c, "09-synthese-v2.png")
         sys.exit(0)
     if "--finir" in args:
         for c in ("beige", "vert", "brun"):
