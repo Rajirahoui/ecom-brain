@@ -1,0 +1,100 @@
+{
+ "id": "gid://shopify/Product/15902294507903",
+ "handle": "arbre-a-chat-sol-plafond-256-cm-beige",
+ "title": "Arbre à chat sol-plafond 256 cm, beige et hamac",
+ "status": "ACTIVE",
+ "onlineStoreUrl": "https://chateliers.com/products/arbre-a-chat-sol-plafond-256-cm-beige",
+ "descriptionHtml": "<p>Une colonne beige qui se fond dans la pièce, un hamac large en haut, du sisal sur toute la hauteur.</p>\n<ul>\n<li>Se cale entre le sol et le plafond, rien à percer</li>\n<li>Hauteur réglable de 237 à 256 cm</li>\n<li>Poteaux à gratter en sisal</li>\n<li>Hamac large, niche fermée, plateaux étagés</li>\n</ul>\n<h2>La colonne se cale, le sol reste libre</h2>\n<p>La colonne se serre entre le parquet et le plafond, sans une vis dans le mur. Elle se règle de 237 à 256 cm, se desserre et se remonte ailleurs.</p>\n<h3>Ce que le fabricant annonce</h3>\n<ul>\n<li>Hauteur réglable de 237 à 256 cm</li>\n<li>Charge statique totale annoncée à 20,5 kg</li>\n<li>Poteaux gainés de sisal sur toute la colonne</li>\n<li>Un hamac large, une niche fermée, des plateaux étagés</li>\n</ul>",
+ "seo": {
+  "title": null,
+  "description": "Un arbre à chat beige qui se cale du sol au plafond, réglable de 237 à 256 cm, hamac large et poteaux en sisal."
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "sourcing",
+    "key": "aliexpress_ref",
+    "type": "single_line_text_field",
+    "value": "1005009936581189"
+   },
+   {
+    "namespace": "sourcing",
+    "key": "variante_ref",
+    "type": "single_line_text_field",
+    "value": "AMT0296BG"
+   },
+   {
+    "namespace": "sourcing",
+    "key": "releve",
+    "type": "single_line_text_field",
+    "value": "2026-09-22 : 106.39 € en promo (fin 23/09), prix 30 j avant réduction 90,91 € sur le coloris vert"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "single_line_text_field",
+    "value": "Un arbre à chat beige qui se cale du sol au plafond, réglable de 237 à 256 cm, hamac large et poteaux en sisal."
+   },
+   {
+    "namespace": "specs",
+    "key": "dimensions_grille",
+    "type": "single_line_text_field",
+    "value": "Hauteur réglable de 237 à 256 cm, la colonne se cale entre le sol et le plafond"
+   },
+   {
+    "namespace": "specs",
+    "key": "matiere",
+    "type": "single_line_text_field",
+    "value": "Poteaux gainés de sisal, plateaux et niche en panneau"
+   },
+   {
+    "namespace": "specs",
+    "key": "montage",
+    "type": "single_line_text_field",
+    "value": "Se cale sans percer, se règle et se démonte de nouveau"
+   },
+   {
+    "namespace": "specs",
+    "key": "profil_chat",
+    "type": "single_line_text_field",
+    "value": "Chat grimpeur sous un plafond haut, quand la place manque au sol"
+   },
+   {
+    "namespace": "specs",
+    "key": "grille_note",
+    "type": "single_line_text_field",
+    "value": "Cotes relevées sur le visuel de dimensions du fournisseur le 2026-09-22. La charge de 20,5 kg est une charge statique totale annoncée, pas une mesure. Le profil de chat est notre conseil."
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "4997"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "single_line_text_field",
+    "value": "new"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "custom_product",
+    "type": "boolean",
+    "value": "true"
+   },
+   {
+    "namespace": "sourcing",
+    "key": "plafond_public",
+    "type": "single_line_text_field",
+    "value": "Amazon.fr le 2026-09-22 : 139,99 € vendu par le fabricant, ASIN B0DRY1KWTR, coloris beige, cotes 237-256 cm identiques."
+   },
+   {
+    "namespace": "sourcing",
+    "key": "marge_note",
+    "type": "single_line_text_field",
+    "value": "Coût 106.39 € contre un prix public 139,99 : la marge ne couvre pas le service, arbitrage à faire."
+   }
+  ]
+ }
+}
