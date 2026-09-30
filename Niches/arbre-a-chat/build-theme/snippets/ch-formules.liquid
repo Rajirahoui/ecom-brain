@@ -80,6 +80,7 @@
   le <form> ne casse rien de la mise en page du groupe qu'il isole.
 {%- endcomment -%}
 <form novalidate onsubmit="return false;" style="display: contents;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px;"><span style="font-size: 13px; font-weight: 800; letter-spacing: 0.09em; color: #5C4B3A;">VOTRE FORMULE</span>{%- render 'ch-minuteur' -%}</div>
 <div id="ch-formules-{{ product.id }}-{{ ch_instance }}" role="radiogroup" aria-label="Votre formule" style="display: flex; flex-direction: column; gap: 10px;">
   {%- for ch_p in ch_paliers -%}
   {%- liquid
@@ -195,7 +196,7 @@
       <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex-shrink: 0;">
         {%- if ch_barre_calc_cents -%}<s class="ch-formule-barre" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_barre_calc_cents | money_without_currency }} €</s>{%- endif -%}
         <span class="ch-formule-prix" style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{{ ch_prix_calc_cents | money_without_currency }} €</span>
-        {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">Economie de {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
+        {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">ÉCONOMISEZ {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
       </span>
     </span>
     <span class="ch-formule-detail" {% unless ch_checked %}hidden{% endunless %} style="overflow: hidden; max-height: {% if ch_checked %}1600{% else %}0{% endif %}px; transition: max-height .24s ease;">

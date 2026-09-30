@@ -1,0 +1,30 @@
+{% comment %}
+  CHATELIERS - la pastille de l'offre du jour, sur l'image d'une carte.
+
+  Elle annonce l'OFFRE, pas une economie. Hors evenement date aucun prix n'est
+  barre, donc il n'y a aucune economie a annoncer : une pastille ECONOMISEZ
+  serait fausse. C'est ch-prix qui porte ECONOMISEZ, et seulement quand un
+  compare_at_price existe vraiment.
+
+  Elle ne se rend que si le produit est dans la cible de l'offre en cours, et
+  que l'echeance n'est pas passee.
+
+  Parametre : product
+{% endcomment %}
+{%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
+{%- assign ch_fin = ch_offre.fin -%}
+{%- assign ch_fin_ts = ch_fin | date: '%s' | plus: 0 -%}
+{%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
+{%- if ch_offre != blank and ch_fin != blank and ch_fin_ts > ch_now_ts -%}
+  {%- assign ch_vise = false -%}
+  {%- if ch_offre.cible == 'tout' -%}
+    {%- assign ch_vise = true -%}
+  {%- else -%}
+    {%- for ch_c in product.collections -%}
+      {%- if ch_c.handle == ch_offre.cible -%}{%- assign ch_vise = true -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- if ch_vise and ch_offre.badge != blank -%}
+    <span style="position: absolute; top: 12px; left: 12px; z-index: 2; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; padding: 5px 11px; border-radius: 999px;">{{ ch_offre.badge }}</span>
+  {%- endif -%}
+{%- endif -%}
