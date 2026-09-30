@@ -1,0 +1,659 @@
+{%- comment -%}
+  CHATELIERS - accordeon des formules (paliers).
+
+  Source unique : product.metafields.fiche.paliers.value (JSON ecrit par
+  ecrire_paliers.py depuis build-theme/paliers.py). Ce snippet ne recalcule
+  rien : il rend ce qui est ecrit. Chaque palier porte cle, nom, sous_titre,
+  composants (le produit principal en premiere ligne, les complements
+  ensuite), barre, prix, economie, offerts.
+
+  Parametres :
+    product  - le produit de la fiche (obligatoire)
+    instance - 'desk' ou 'mob', pour ne jamais dupliquer un id dans le DOM
+               quand ce snippet est rendu deux fois sur la meme page
+               (ch-fiche.liquid porte une branche desktop et une branche
+               mobile). Purement technique, aucun effet visuel.
+
+  Le palier coche a l'ouverture vient du reglage de section pre_selection
+  (defaut 'seul'). Le palier recommande - celui qui porte le ruban - est
+  toujours celui de cle 'essentiel' : c'est le seul palier pack sur quinze
+  fiches sur seize, et sur le-massif (qui en porte trois), c'est le palier
+  du milieu, pas le plus cher, la meme convention que l'ancien bundle-salon.
+
+  L'appelant (sections/ch-fiche-produit.liquid, sections/ch-fiche.liquid)
+  garde son propre <div data-ch-bloc="formules"> autour de l'appel a ce
+  snippet : c'est ce que verifie build-theme/check_fiches.py, un controle
+  deja en place sur ch-fiche-produit.liquid, et ce snippet ne doit pas lui
+  faire perdre la trace du bloc.
+
+  Tache 6 : un composant peut porter une cle "substituts" (fibre/lot/defaut,
+  build-theme/paliers.py). C'est le cas du poteau du palier "durable" de
+  le-massif : les quatre fibres (ecru, brun, vert, jute) sont quatre PRODUITS
+  distincts, pas des variantes d'un seul, chacun portant les trois memes
+  variantes de lot. Ce n'est donc jamais un select a douze options, mais deux
+  selects (fibre -> handle, lot -> variante du handle choisi) qui recomposent
+  a eux deux la ligne du composant. Un composant sans cette cle rend la ligne
+  simple d'avant, inchangee.
+{%- endcomment -%}
+{%- liquid
+  assign ch_instance = instance | default: 'x'
+  assign ch_paliers = product.metafields.fiche.paliers.value
+-%}
+{%- if ch_paliers and ch_paliers.size > 0 -%}
+{%- liquid
+  assign ch_pre = section.settings.pre_selection | default: 'seul'
+  assign ch_a_essentiel = false
+  for ch_p in ch_paliers
+    if ch_p.cle == 'essentiel'
+      assign ch_a_essentiel = true
+    endif
+  endfor
+  assign ch_checked_cle = 'seul'
+  if ch_pre == 'reco' and ch_a_essentiel
+    assign ch_checked_cle = 'essentiel'
+  endif
+  assign ch_jouet = all_products['jouet-a-macher-a-lherbe-a-chat']
+  comment
+    Regression signalee par Raji le 2026-09-13 : sur les fiches a variantes reelles
+    (les 4 fibres de poteau, "A l'unite"/"Lot de 2"/"Lot de 4"), l'ancien bloc formules
+    doublait comme selecteur de variante. En le remplacant par l'accordeon des paliers,
+    ces 4 fiches avaient perdu tout moyen de choisir leur lot. Le premier composant de
+    chaque palier EST le produit principal : ce garde-fou decide si ses variantes se
+    rendent en menu deroulant sur la ligne du produit principal. Sur les 16 autres
+    fiches, product.variants.size vaut 1, rien de plus ne s'affiche.
+  endcomment
+  assign ch_var_gate = false
+  if product.variants.size > 1
+    assign ch_var_gate = true
+  endif
+-%}
+{%- comment -%}
+  Le <form> qui suit n'est pas celui du panier : il n'a ni action ni bouton
+  d'envoi, il existe seulement pour donner a ce groupe de radios sa PROPRE
+  portee. Sans lui, les radios "name=ch-formule" de la branche desktop et
+  ceux de la branche mobile (toutes deux dans le DOM en meme temps, l'une
+  cachee par CSS selon la largeur) appartiendraient au MEME groupe natif : le
+  navigateur ne garde coche que le dernier du groupe analyse dans le document,
+  et decoche silencieusement l'autre branche. Constate au controle du
+  2026-09-13 : la branche desktop perdait sa case "seul" au profit de la
+  branche mobile, analysee plus loin dans le HTML. display:contents pour que
+  le <form> ne casse rien de la mise en page du groupe qu'il isole.
+{%- endcomment -%}
+<form novalidate onsubmit="return false;" style="display: contents;">
+<div id="ch-formules-{{ product.id }}-{{ ch_instance }}" role="radiogroup" aria-label="Votre formule" style="display: flex; flex-direction: column; gap: 10px;">
+  {%- for ch_p in ch_paliers -%}
+  {%- liquid
+    assign ch_checked = false
+    if ch_p.cle == ch_checked_cle
+      assign ch_checked = true
+    endif
+    assign ch_reco = false
+    if ch_p.cle == 'essentiel'
+      assign ch_reco = true
+    endif
+    assign ch_lignes = ch_p.composants | slice: 1, 19
+    assign ch_lignes_avant = false
+    if ch_var_gate or ch_lignes.size > 0
+      assign ch_lignes_avant = true
+    endif
+
+    comment
+      Le premier composant est toujours le produit principal (paliers.py,
+      calculer() : "lignes = [{handle, variante: None, prix: prix_f}, ...]"),
+      a son prix suppose (la premiere variante du catalogue). ch_reste_cents
+      isole ce que le palier ajoute EN PLUS de ce produit (l'herbe a chat pour
+      le poteau) : c'est un ecart entre deux valeurs du metachamp, jamais un
+      montant invente, et il ne bouge pas quand la variante change puisque
+      l'economie porte sur ce complement-la, pas sur le produit principal.
+    endcomment
+    assign ch_var_assume_cents = ch_p.composants.first.prix | times: 100 | round
+    assign ch_reste_cents = 0
+    assign ch_economie_cents = 0
+    if ch_p.barre
+      assign ch_barre_statique_cents = ch_p.barre | times: 100 | round
+      assign ch_reste_cents = ch_barre_statique_cents | minus: ch_var_assume_cents
+      assign ch_economie_cents = ch_p.economie | times: 100 | round
+    endif
+
+    comment
+      ch_var_prix_cents part de la variante REELLEMENT selectionnee sur la page
+      (product.selected_or_first_available_variant, deja en cents en Liquid),
+      pas de l'hypothese du metachamp : c'est ce qui garde le prix affiche a
+      l'atterrissage egal au prix du flux meme quand la premiere variante du
+      catalogue n'est pas celle que Shopify a preselectionnee (rupture de
+      stock, ?variant= dans l'URL). Le JS de selection prend le relais pour
+      les changements apres coup.
+    endcomment
+    assign ch_var_prix_cents = ch_var_assume_cents
+    if ch_var_gate
+      assign ch_var_prix_cents = product.selected_or_first_available_variant.price
+    endif
+
+    assign ch_prix_calc_cents = ch_p.prix | times: 100 | round
+    assign ch_barre_calc_cents = null
+    if ch_p.barre
+      assign ch_barre_calc_cents = ch_var_prix_cents | plus: ch_reste_cents
+      assign ch_prix_calc_cents = ch_barre_calc_cents | minus: ch_economie_cents
+    elsif ch_var_gate
+      assign ch_prix_calc_cents = ch_var_prix_cents
+    endif
+  -%}
+  {%- comment -%}
+    Tache 5 (panier multi-lignes) : data-ch-lignes portait handle/variante/prix
+    mais aucun identifiant de variante Shopify, rien que le bouton d'achat
+    puisse envoyer a /cart/add.js. Chaque ligne recoit ici son propre id.
+    Le premier composant est toujours le produit principal (paliers.py) : son
+    id suit la variante REELLEMENT choisie sur la page
+    (product.selected_or_first_available_variant), la meme base que
+    ch_var_prix_cents plus haut, jamais une variante par defaut. Les
+    complements resolvent leur propre variante par titre (ch_c.variante, ex
+    "Lot de 2" pour le poteau du palier Durable du Massif) et retombent sur
+    la premiere variante disponible du produit quand aucun titre n'est
+    demande (les accessoires n'ont qu'une seule variante).
+
+    Correction du 13/09 (revue finale) : cet attribut est pose dans des quotes
+    HTML simples, sans aucun echappement jusque-la. "A l'unite" (LOTS_POTEAU,
+    paliers.py) porte une apostrophe reelle qui referme l'attribut en plein
+    milieu ; une esperluette ou un chevron dans un handle ou une variante fait
+    le meme degat sur le JSON une fois redecode. `escape` puis le replace de
+    l'apostrophe (voir data-ch-substitut-matrice plus bas, meme piege) neutra-
+    lisent les deux avant que le navigateur ne les redecode pour JSON.parse().
+  {%- endcomment -%}
+  {%- capture ch_lignes_json -%}
+    [{%- for ch_c in ch_p.composants -%}
+      {%- if forloop.first -%}
+        {%- assign ch_c_id = product.selected_or_first_available_variant.id -%}
+      {%- else -%}
+        {%- assign ch_c_prod = all_products[ch_c.handle] -%}
+        {%- assign ch_c_id = ch_c_prod.selected_or_first_available_variant.id -%}
+        {%- if ch_c.variante != blank -%}
+          {%- assign ch_c_match = ch_c_prod.variants | where: 'title', ch_c.variante | first -%}
+          {%- if ch_c_match -%}{%- assign ch_c_id = ch_c_match.id -%}{%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+      {"handle":{{ ch_c.handle | json }},"variante":{{ ch_c.variante | json }},"prix":{{ ch_c.prix | json }},"id":{{ ch_c_id | json }}}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}]
+  {%- endcapture -%}
+  <label class="ch-formule" data-ch-cle="{{ ch_p.cle }}" data-ch-reste-cents="{{ ch_reste_cents }}" data-ch-economie-cents="{{ ch_economie_cents }}" style="position: relative; display: block; border: {% if ch_reco %}2px solid #B4532A{% else %}1px solid #E2D7C3{% endif %}; background: {% if ch_reco %}#FFF9F1{% else %}#FDFBF7{% endif %}; border-radius: 12px; padding: {% if ch_reco %}18px 16px 14px 16px{% else %}13px 16px{% endif %}; cursor: pointer; box-shadow: {% if ch_reco %}0 4px 18px rgba(180,83,42,0.14){% else %}none{% endif %};">
+    {%- if ch_reco -%}<span data-ch-reco style="position: absolute; top: -10px; left: 16px; background: #B4532A; color: #FDFBF7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 999px;">NOTRE RECOMMANDATION</span>{%- endif -%}
+    <span style="display: flex; align-items: center; gap: 12px;">
+      <input
+        type="radio"
+        name="ch-formule"
+        class="ch-formule-radio"
+        value="{{ ch_p.cle }}"
+        {% if ch_checked %}checked{% endif %}
+        data-ch-prix="{{ ch_prix_calc_cents | money_without_currency }} €"
+        {% if ch_barre_calc_cents %}data-ch-barre="{{ ch_barre_calc_cents | money_without_currency }} €"{% endif %}
+        data-ch-lignes='{{ ch_lignes_json | strip | escape | replace: "'", "&#39;" }}'
+        style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;">
+      <span class="ch-dot" aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; border: {% if ch_checked %}6px solid #B4532A{% else %}2px solid #C9B99F{% endif %}; background: #FDFBF7; flex-shrink: 0;"></span>
+      <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1;">
+        <span style="font-size: {% if ch_reco %}15.5px{% else %}14.5px{% endif %}; font-weight: 700;">{{ ch_p.nom | escape }}</span>
+        {%- if ch_p.sous_titre != blank -%}<span style="font-size: 12.5px; color: #5C4B3A;">{{ ch_p.sous_titre | escape }}</span>{%- endif -%}
+      </span>
+      <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex-shrink: 0;">
+        {%- if ch_barre_calc_cents -%}<s class="ch-formule-barre" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_barre_calc_cents | money_without_currency }} €</s>{%- endif -%}
+        <span class="ch-formule-prix" style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{{ ch_prix_calc_cents | money_without_currency }} €</span>
+        {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">Economie de {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
+      </span>
+    </span>
+    <span class="ch-formule-detail" {% unless ch_checked %}hidden{% endunless %} style="overflow: hidden; max-height: {% if ch_checked %}1600{% else %}0{% endif %}px; transition: max-height .24s ease;">
+      <span style="display: flex; flex-direction: column; gap: 9px; padding-top: 13px;">
+        {%- if ch_var_gate -%}
+        {%- comment -%}
+          Le premier composant, c'est le produit principal. Quand il porte plusieurs
+          variantes reelles (les 4 fibres de poteau : a l'unite, lot de 2, lot de 4),
+          c'est ici, pas dans une case a cocher, qu'on choisit laquelle acheter. Sur
+          les fiches a variante unique, ch_var_gate est faux et ce bloc ne rend rien
+          du tout, pas meme un menu a une seule entree.
+        {%- endcomment -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          {%- if product.featured_image -%}<img src="{{ product.featured_image | image_url: width: 128 }}" alt="{{ product.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ product.title | escape }}</span>
+          <select class="ch-variante-select" data-ch-menu="md" aria-label="Choisir la quantite de {{ product.title | escape }}" style="font-size: 13.5px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 7px 8px; background: #FDFBF7; font-family: inherit;">
+            {%- for ch_v in product.variants -%}
+            <option value="{{ ch_v.id }}" data-prix-cents="{{ ch_v.price }}" {% if ch_v.id == product.selected_or_first_available_variant.id %}selected{% endif %} {% unless ch_v.available %}disabled{% endunless %}>{{ ch_v.title }} · {{ ch_v.price | money_without_currency }} €</option>
+            {%- endfor -%}
+          </select>
+        </span>
+        {%- endif -%}
+        {%- for ch_c in ch_lignes -%}
+        {%- assign ch_cp = all_products[ch_c.handle] -%}
+        {%- if ch_c.substituts -%}
+        {%- comment -%}
+          Composant a substituts (tache 6) : le poteau du palier Durable n'est
+          pas une ligne simple. Les quatre fibres (ecru, brun, vert, jute) sont
+          quatre PRODUITS distincts, chacun avec les trois memes variantes de
+          lot, douze combinaisons au total. data-ch-substitut-matrice porte, en
+          JSON, l'id de variante et le prix (en cents, natifs a Liquid, jamais
+          recalcules) de chacune des douze, lus depuis all_products : le JS ne
+          suppose jamais que les quatre fibres partagent le meme tarif, meme
+          si c'est le cas aujourd'hui, il lit la matrice a chaque changement.
+          ch_sub_index est la position de ce composant dans ch_p.composants
+          (donc dans le data-ch-lignes du radio, meme tableau, meme ordre) :
+          ch_lignes a deja saute le produit principal (slice 1,19), d'ou le
+          +1 sur forloop.index0.
+        {%- endcomment -%}
+        {%- liquid
+          assign ch_sub = ch_c.substituts
+          assign ch_sub_index = forloop.index0 | plus: 1
+        -%}
+        {%- capture ch_sub_matrice -%}
+          {"lots":{{ ch_sub.lot | json }},"produits":{
+          {%- for ch_h in ch_sub.fibre -%}
+            {%- assign ch_hp = all_products[ch_h] -%}
+            {{ ch_h | json }}:{"titre":{{ ch_hp.title | json }},"image":{{ ch_hp.featured_image | image_url: width: 128 | json }},"variantes":{
+              {%- for ch_lv in ch_sub.lot -%}
+                {%- comment -%}
+                  Apparier par TITRE cassait des qu'une fiche gagnait une seconde
+                  option : depuis le 27/09 le poteau se vend aussi par longueur, et
+                  son titre de variante vaut « Lot de 2 / 30 cm », jamais « Lot de 2 ».
+                  On vise donc l'option : `option1` porte le lot sur les quatre
+                  fibres, `option2` la longueur quand elle existe. Sans longueur
+                  declaree, le premier lot trouve reste choisi, comme avant.
+                {%- endcomment -%}
+                {%- assign ch_hvs = ch_hp.variants | where: 'option1', ch_lv -%}
+                {%- if ch_sub.longueur -%}
+                  {%- assign ch_hvs = ch_hvs | where: 'option2', ch_sub.longueur -%}
+                {%- endif -%}
+                {%- assign ch_hv = ch_hvs | first -%}
+                {{ ch_lv | json }}:{"id":{{ ch_hv.id | json }},"prixCents":{{ ch_hv.price | json }}}{% unless forloop.last %},{% endunless %}
+              {%- endfor -%}
+            }}{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+          }}
+        {%- endcapture -%}
+        {%- comment -%}
+          "A l'unite" porte une apostrophe reelle : dans un attribut delimite par des
+          quotes SIMPLES (obligatoire ici, le JSON lui-meme est plein de guillemets
+          doubles), une apostrophe non echappee referme l'attribut en plein milieu.
+          replace: "'", "&#39;" la neutralise ; le navigateur la redecode toute seule
+          avant que JSON.parse() ne la relise (constate au premier essai : l'attribut
+          coupait a 13 caracteres, "SyntaxError: Unterminated string"). Correction du
+          13/09 (revue finale) : le titre d'un produit (ch_hp.title, ch_cp.title) peut
+          porter une esperluette ou un chevron, ce que le seul replace de l'apostrophe
+          ne couvrait pas. `escape` passe avant : il neutralise & < > ", le replace
+          ajoute ensuite ce qu'`escape` ne couvre pas (l'apostrophe). Le navigateur
+          decode les deux au retour, JSON.parse() ne voit jamais l'entite.
+        {%- endcomment -%}
+        <span class="ch-substitut-ligne" data-ch-substitut-index="{{ ch_sub_index }}" data-ch-substitut-matrice='{{ ch_sub_matrice | strip_newlines | strip | escape | replace: "'", "&#39;" }}' style="display: flex; flex-direction: column; gap: 7px;">
+          <span style="display: flex; align-items: center; gap: 9px;">
+            <svg width="16" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 3v7a4 4 0 0 0 4 4h9"></path><path d="M13 10l4 4-4 4"></path></svg>
+            {%- if ch_cp.featured_image -%}<img class="ch-substitut-img" src="{{ ch_cp.featured_image | image_url: width: 128 }}" alt="{{ ch_cp.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+            <span class="ch-substitut-titre" style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_cp.title | escape }}</span>
+            <span class="ch-substitut-prix" style="font-size: 13.5px; font-weight: 700; white-space: nowrap;">{{ ch_c.prix | times: 100 | round | money_without_currency }} €</span>
+          </span>
+          <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-left: 25px;">
+            <select class="ch-substitut-select" data-ch-menu="sm" data-ch-substitut="fibre" aria-label="Choisir la fibre du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
+              {%- for ch_h in ch_sub.fibre -%}
+              {%- assign ch_hp2 = all_products[ch_h] -%}
+              <option value="{{ ch_h }}" data-ch-pastille="{{ ch_hp2.metafields.fiche.couleur_hex.value }}" {% if ch_h == ch_c.handle %}selected{% endif %}>{{ ch_hp2.metafields.fiche.couleur_nom.value | default: ch_hp2.title | escape }}</option>
+              {%- endfor -%}
+            </select>
+            <select class="ch-substitut-select" data-ch-menu="sm" data-ch-substitut="lot" aria-label="Choisir le lot du poteau de rechange" style="font-size: 13px; font-weight: 700; color: #2B1F14; border: 1px solid #E2D7C3; border-radius: 8px; padding: 6px 7px; background: #FDFBF7; font-family: inherit;">
+              {%- for ch_lv in ch_sub.lot -%}
+              <option value="{{ ch_lv }}" {% if ch_lv == ch_c.variante %}selected{% endif %}>{{ ch_lv }}</option>
+              {%- endfor -%}
+            </select>
+          </span>
+        </span>
+        {%- else -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <svg width="16" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9B99F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 3v7a4 4 0 0 0 4 4h9"></path><path d="M13 10l4 4-4 4"></path></svg>
+          {%- if ch_cp.featured_image -%}<img src="{{ ch_cp.featured_image | image_url: width: 128 }}" alt="{{ ch_cp.title | escape }}" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">{%- endif -%}
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_cp.title | escape }}{% if ch_c.variante %} · {{ ch_c.variante }}{% endif %}</span>
+          <span style="font-size: 13.5px; font-weight: 700; white-space: nowrap;">{{ ch_c.prix | times: 100 | round | money_without_currency }} €</span>
+        </span>
+        {%- endif -%}
+        {%- endfor -%}
+        {%- comment -%}
+          Fusion du 2026-09-13 (bloc « DANS LE CARTON » retire des sections,
+          voir sections/ch-fiche.liquid et sections/ch-fiche-produit.liquid) :
+          ch_p.offerts porte desormais les huit cles possibles, composees par
+          build-theme/paliers.py a partir du metachamp fiche.offerts (les
+          pieces materielles + guide, toujours presentes) plus 'jouet' quand
+          le palier est un pack d'une famille eligible. Les huit rendus
+          ci-dessous reprennent mot pour mot le libelle, la description et la
+          vignette que portait l'ancien bloc carton (sections/ch-fiche-produit.
+          liquid avant retrait) : aucune n'est inventee. Seuls le guide (jamais
+          vendu, pas de montant) et le jouet (montant barre lu du catalogue,
+          jamais ecrit en dur) different sur le prix ; toute piece materielle
+          s'affiche OFFERT sans le moindre montant, aucune n'etant vendue seule.
+        {%- endcomment -%}
+        {%- if ch_p.offerts contains 'guide' -%}
+        <span style="display: flex; align-items: center; gap: 9px; padding-top: {% if ch_lignes_avant %}4px; border-top: 1px dashed #E2D7C3;{% else %}0;{% endif %}">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v3.webp?v=1788398076&width=128" alt="Guide Les 7 premiers jours" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">Guide « Les 7 premiers jours », en ligne</span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'visserie' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-visserie-v2.webp?v=1788397265&width=128" alt="Sachet de visserie ouvert, vis et cle visibles" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Visserie complète et notice</span>
+            <span style="font-size: 11.5px; color: #8A7860;">Rien à acheter en plus pour le monter</span>
+          </span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'tenons' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-tenons-v2.webp?v=1788397281&width=128" alt="Deux tenons de bois clair poses cote a cote" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Les modules et leurs tenons</span>
+            <span style="font-size: 11.5px; color: #8A7860;">Ils s'emboîtent, rien à visser</span>
+          </span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'chevilles' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-chevilles-v2.webp?v=1788397271&width=128" alt="Chevilles murales en tas sur fond clair" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Visserie et chevilles</span>
+            <span style="font-size: 11.5px; color: #8A7860;">Rien à acheter en plus pour le poser</span>
+          </span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'boucle' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-boucle-v2.webp?v=1788397286&width=128" alt="Boucle de corde de sisal posee a plat" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">La boucle de corde</span>
+            <span style="font-size: 11.5px; color: #8A7860;">Il se pend, rien à percer</span>
+          </span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'sangle' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-sangle-v2.webp?v=1788397278&width=128" alt="Sangle de fixation murale a cliquet, enroulee" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Sangle de fixation murale</span>
+            <span style="font-size: 11.5px; color: #8A7860;">Fournie ; nécessaire au-delà de 144 cm de hauteur</span>
+          </span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'deux-planches' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-planches-v2.webp?v=1788397291&width=128" alt="Les deux planches murales empilees, vues de dessus" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1;">
+            <span style="font-size: 13.5px; font-weight: 600;">Deux planches, pas une</span>
+            <span style="font-size: 11.5px; color: #8A7860;">60 × 30 cm chacune</span>
+          </span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+        {%- if ch_p.offerts contains 'jouet' -%}
+        <span style="display: flex; align-items: center; gap: 9px;">
+          <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-jouet-v2.webp?v=1788397262&width=128" alt="Jouet a macher a l'herbe a chat" width="40" height="40" loading="lazy" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #FDFBF7;">
+          <span style="font-size: 13.5px; font-weight: 600; flex-grow: 1;">{{ ch_jouet.title | escape }} <s style="font-weight: 400; color: #8A7860;">{{ ch_jouet.price | money_without_currency }} €</s></span>
+          <span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">OFFERT</span>
+        </span>
+        {%- endif -%}
+      </span>
+    </span>
+  </label>
+  {%- endfor -%}
+</div>
+</form>
+<style>
+.ch-formule-radio:focus-visible + .ch-dot { outline: 2px solid #B4532A; outline-offset: 2px; }
+{%- comment -%}
+  display:block ne se pose QUE quand hidden est absent. Un display:block pose
+  sans condition (meme via une classe) est une regle AUTEUR : elle bat
+  toujours [hidden] { display: none }, qui est une regle du NAVIGATEUR, quelle
+  que soit la specificite comparee. Pose ainsi, hidden ne masquait plus rien :
+  le contenu et son select de variante restaient dans l'arbre de rendu et
+  atteignables au clavier meme quand le palier n'etait pas coche. Le
+  :not([hidden]) est ce qui laisse la regle du navigateur gagner quand
+  l'attribut est present.
+{%- endcomment -%}
+.ch-formule-detail:not([hidden]) { display: block; }
+@media (prefers-reduced-motion: reduce) { .ch-formule-detail { transition: none; } }
+</style>
+<script>
+(function(){
+  if (window.__chFormulesListo) return;   // le snippet peut se rendre deux fois (desk + mob) sur la meme page
+  window.__chFormulesListo = true;
+
+  function enCents(txt){ return Math.round(parseFloat(String(txt).replace(/[^0-9,]/g, '').replace(',', '.') || '0') * 100); }
+
+  function ouvrir(det){
+    det.hidden = false;
+    var cible = det.scrollHeight;
+    det.style.maxHeight = '0px';
+    // reflow force pour que le passage a la valeur cible transitionne bien.
+    // eslint-disable-next-line no-unused-expressions
+    det.offsetHeight;
+    det.style.maxHeight = cible + 'px';
+  }
+  function fermer(det){
+    det.style.maxHeight = det.scrollHeight + 'px';
+    det.offsetHeight;
+    det.style.maxHeight = '0px';
+    clearTimeout(det._chTimer);
+    det._chTimer = setTimeout(function(){
+      if (det.style.maxHeight === '0px') det.hidden = true;   // rien d'entre-temps n'a rouvert la carte
+    }, 260);
+  }
+
+  function formatCents(c){ return (c / 100).toFixed(2).replace('.', ',') + ' €'; }
+
+  // Le premier composant de chaque palier est le produit principal : quand il porte
+  // plusieurs variantes reelles, le menu deroulant qui les liste (une ligne, "seul" et
+  // "essentiel" en portent chacun un exemplaire, synchronises entre eux et entre les
+  // deux branches desktop/mobile) recalcule le barre et le prix de CHAQUE palier, pas
+  // seulement de celui qu'on regarde : l'economie ne bouge pas, elle porte sur le
+  // complement (l'herbe a chat), jamais sur le produit principal.
+  function recalcVariante(idVariante, prixCents, origine){
+    document.querySelectorAll('.ch-variante-select').forEach(function(s){
+      if (s.value !== idVariante) s.value = idVariante;
+    });
+    document.querySelectorAll('.ch-formule').forEach(function(carte){
+      var radio = carte.querySelector('input.ch-formule-radio');
+      if (!radio) return;
+      var estPack = radio.hasAttribute('data-ch-barre');
+      var prixTxt, barreTxt = null;
+      if (estPack) {
+        var reste = parseInt(carte.getAttribute('data-ch-reste-cents') || '0', 10);
+        var eco = parseInt(carte.getAttribute('data-ch-economie-cents') || '0', 10);
+        barreTxt = formatCents(prixCents + reste);
+        prixTxt = formatCents(prixCents + reste - eco);
+      } else {
+        prixTxt = formatCents(prixCents);
+      }
+      var prixEl = carte.querySelector('.ch-formule-prix');
+      var barreEl = carte.querySelector('.ch-formule-barre');
+      if (prixEl) prixEl.textContent = prixTxt;
+      if (barreEl && barreTxt) barreEl.textContent = barreTxt;
+      radio.setAttribute('data-ch-prix', prixTxt);
+      if (barreTxt) radio.setAttribute('data-ch-barre', barreTxt);
+      // data-ch-lignes alimente le panier multi-lignes (ch-header.liquid,
+      // articlesDe()) : on y garde le prix ET l'id de variante du produit
+      // principal a jour, sans quoi le panier partirait sur un prix ou une
+      // variante perimes des que le client change de lot.
+      try {
+        var lignes = JSON.parse(radio.getAttribute('data-ch-lignes'));
+        if (lignes && lignes[0]) {
+          lignes[0].prix = prixCents / 100;
+          lignes[0].id = parseInt(idVariante, 10);
+          radio.setAttribute('data-ch-lignes', JSON.stringify(lignes));
+        }
+      } catch (e) { console.error('ch-formules: data-ch-lignes illisible (recalcVariante), le selecteur de variante ne remet plus le panier a jour', e); }
+    });
+    // L'identifiant que le formulaire d'ajout au panier enverra : la fiche n'ajoute
+    // encore que le produit principal (le panier multi-lignes est la tache 5), mais
+    // ce produit principal doit etre la bonne variante, pas systematiquement la
+    // premiere du catalogue.
+    document.querySelectorAll('.ch-var-input').forEach(function(i){ i.value = idVariante; });
+    // Le radio coche de la MEME colonne que le select qui a change, jamais
+    // "le premier du document" : sans ca, un changement de lot sur mobile se
+    // resynchronisait sur le radio desktop (souvent reste sur "seul"), rouvrait
+    // la mauvaise carte et repeignait le bouton sur le mauvais prix, alors que
+    // c'est ce meme radio qui decide de ce qui part au panier (tache 5).
+    var scope = (origine && origine.closest('.ch-desk, .ch-mob')) || document;
+    var coche = scope.querySelector('input.ch-formule-radio:checked')
+             || document.querySelector('input.ch-formule-radio:checked');
+    if (coche) maj(coche);
+  }
+
+  // Isole la seule partie de maj() qui touche le bouton d'achat (jamais
+  // l'ouverture/fermeture des cartes) : c'est ce qui permet de resynchroniser
+  // le bouton au chargement sans rejouer l'animation d'un accordeon deja
+  // ouvert cote serveur (voir l'appel a l'initialisation, plus bas).
+  function majBouton(radio){
+    var prixTxt = radio.getAttribute('data-ch-prix');
+    var barreTxt = radio.getAttribute('data-ch-barre');
+    if (window.chSetBase) {
+      window.chSetBase(enCents(prixTxt));
+    } else {
+      document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = prixTxt; });
+    }
+    document.querySelectorAll('.ch-cta-barre').forEach(function(x){
+      if (barreTxt) { x.textContent = barreTxt; x.hidden = false; }
+      else { x.hidden = true; x.textContent = ''; }
+    });
+  }
+
+  function maj(radio){
+    var cle = radio.value;
+    document.querySelectorAll('.ch-formule').forEach(function(carte){
+      var det = carte.querySelector('.ch-formule-detail');
+      if (!det) return;
+      if (carte.getAttribute('data-ch-cle') === cle){
+        clearTimeout(det._chTimer);
+        ouvrir(det);
+      } else if (!det.hidden || parseFloat(det.style.maxHeight) > 0) {
+        fermer(det);
+      }
+      var dot = carte.querySelector('.ch-dot');
+      if (dot) dot.style.border = (carte.getAttribute('data-ch-cle') === cle) ? '6px solid #B4532A' : '2px solid #C9B99F';
+    });
+    majBouton(radio);
+  }
+
+  // Changement de fibre ou de lot sur le poteau du palier Durable (tache 6). Contrairement
+  // a recalcVariante() (le produit principal, une seule ligne concernee sur TOUS les
+  // paliers), un composant a substituts ne concerne qu'UNE ligne d'UN seul palier : pas
+  // besoin de reparcourir toutes les cartes, seule celle qui porte cette ligne recalcule
+  // son barre et son prix. La ligne existe en double (branche desktop, branche mobile,
+  // meme convention que le reste du bloc) : les deux copies restent synchronisees, sans
+  // quoi la copie non visible partirait au panier avec une combinaison perimee si le
+  // client redimensionne la fenetre apres avoir choisi.
+  function recalcSubstitut(origine){
+    var ligneOrigine = origine.closest('.ch-substitut-ligne');
+    if (!ligneOrigine) return;
+    var selFibreOrigine = ligneOrigine.querySelector('[data-ch-substitut="fibre"]');
+    var selLotOrigine = ligneOrigine.querySelector('[data-ch-substitut="lot"]');
+    if (!selFibreOrigine || !selLotOrigine) return;
+    var handle = selFibreOrigine.value;
+    var lot = selLotOrigine.value;
+
+    document.querySelectorAll('.ch-substitut-ligne').forEach(function(ligne){
+      var matrice;
+      try { matrice = JSON.parse(ligne.getAttribute('data-ch-substitut-matrice')); }
+      catch (e) { console.error('ch-formules: data-ch-substitut-matrice illisible, le choix de fibre/lot ne recalcule plus rien sur cette ligne', e); return; }
+      var produit = matrice.produits && matrice.produits[handle];
+      var variante = produit && produit.variantes && produit.variantes[lot];
+      if (!produit || !variante) return;          // combinaison absente de la matrice : rien a faire
+
+      var selFibre = ligne.querySelector('[data-ch-substitut="fibre"]');
+      var selLot = ligne.querySelector('[data-ch-substitut="lot"]');
+      if (selFibre && selFibre.value !== handle) selFibre.value = handle;
+      if (selLot && selLot.value !== lot) selLot.value = lot;
+
+      var img = ligne.querySelector('.ch-substitut-img');
+      if (img && produit.image) { img.src = produit.image; img.alt = produit.titre; }
+      var titreEl = ligne.querySelector('.ch-substitut-titre');
+      if (titreEl && produit.titre) titreEl.textContent = produit.titre;
+      var prixLigneEl = ligne.querySelector('.ch-substitut-prix');
+      if (prixLigneEl) prixLigneEl.textContent = formatCents(variante.prixCents);
+
+      var carte = ligne.closest('.ch-formule');
+      var radio = carte && carte.querySelector('input.ch-formule-radio');
+      if (!radio) return;
+      var idx = parseInt(ligne.getAttribute('data-ch-substitut-index'), 10);
+      try {
+        var lignes = JSON.parse(radio.getAttribute('data-ch-lignes'));
+        if (!lignes || !lignes[idx]) return;
+        lignes[idx].handle = handle;
+        lignes[idx].variante = lot;
+        lignes[idx].prix = variante.prixCents / 100;
+        lignes[idx].id = parseInt(variante.id, 10);
+        radio.setAttribute('data-ch-lignes', JSON.stringify(lignes));
+        // Barre = somme reelle des lignes (meme invariant que verif_paliers.py cote
+        // serveur). L'economie ne bouge JAMAIS ici : elle porte sur le griffoir, pas
+        // sur le poteau (paliers.py, ruling du 13/09), donc on la relit telle quelle.
+        var barreCents = 0;
+        lignes.forEach(function(l){ barreCents += Math.round(l.prix * 100); });
+        var ecoCents = parseInt(carte.getAttribute('data-ch-economie-cents') || '0', 10);
+        var prixTxt = formatCents(barreCents - ecoCents);
+        var barreTxt = formatCents(barreCents);
+        radio.setAttribute('data-ch-prix', prixTxt);
+        radio.setAttribute('data-ch-barre', barreTxt);
+        var prixCardEl = carte.querySelector('.ch-formule-prix');
+        var barreCardEl = carte.querySelector('.ch-formule-barre');
+        if (prixCardEl) prixCardEl.textContent = prixTxt;
+        if (barreCardEl) barreCardEl.textContent = barreTxt;
+      } catch (e) { console.error('ch-formules: data-ch-lignes illisible (recalcSubstitut), le prix de la carte ne recalcule plus', e); }
+    });
+
+    // Le bouton d'achat suit la MEME colonne que le select qui a change, jamais
+    // "le premier coche du document" (meme piege, meme correction que recalcVariante).
+    var scope = ligneOrigine.closest('.ch-desk, .ch-mob') || document;
+    var coche = scope.querySelector('input.ch-formule-radio:checked')
+             || document.querySelector('input.ch-formule-radio:checked');
+    if (coche) maj(coche);
+  }
+
+  document.addEventListener('change', function(e){
+    if (!e.target || !e.target.matches) return;
+    if (e.target.matches('input.ch-formule-radio')) maj(e.target);
+    if (e.target.matches('select.ch-variante-select')) {
+      var opt = e.target.selectedOptions[0];
+      if (opt) recalcVariante(e.target.value, parseInt(opt.getAttribute('data-prix-cents'), 10), e.target);
+    }
+    if (e.target.matches('select[data-ch-substitut]')) recalcSubstitut(e.target);
+  });
+
+  // Etat initial : l'accordeon (checked/hidden/max-height) est deja correct cote
+  // serveur, rendu par Liquid selon ch_checked_cle. Mais le bouton d'achat lui-meme
+  // (.ch-cta-prix / .ch-cta-barre) vit dans le gabarit appelant, hors de ce snippet,
+  // et n'est jamais rendu qu'au prix nu de la variante (voir ch-fiche.liquid,
+  // ch-fiche-produit.liquid) : quand section.settings.pre_selection vaut 'reco', le
+  // radio coche au chargement est 'essentiel', pas 'seul', et sans cet appel le
+  // bouton restait au prix variante tant qu'aucun 'change' n'avait eu lieu (constate
+  // le 13/09 : carte a 278,50 barre 308,00, bouton reste a 249,00 sans barre).
+  // majBouton() seul (jamais maj() en entier) : la carte cochee est deja ouverte
+  // cote serveur, rejouer ouvrir() la ferait cligner (max-height 0 puis retour) au
+  // chargement pour rien.
+  //
+  // Le bouton n'existe pas forcement encore dans le DOM au moment ou ce script
+  // s'execute (il est rendu APRES le bloc formules dans le gabarit appelant, et ce
+  // <script> est synchrone, au fil du parseur) : DOMContentLoaded attend que tout le
+  // document soit present, avec un appel immediat de secours si le script se charge
+  // apres coup (readyState deja 'complete' ou 'interactive').
+  function chFormulesInitial(){
+    var coche = document.querySelector('input.ch-formule-radio:checked');
+    if (coche) majBouton(coche);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', chFormulesInitial);
+  } else {
+    chFormulesInitial();
+  }
+})();
+</script>
+{%- comment -%}
+  Le menu deroulant maison (snippets/ch-menu.liquid) se pose sur les trois selects
+  ci-dessus, reperes par data-ch-menu. Il ne remplace pas le select : il le rend
+  invisible et pilote sa valeur, de sorte que tout le script ci-dessus continue de
+  travailler sur le meme 'change' qu'avant.
+{%- endcomment -%}
+{% render 'ch-menu' %}
+{%- endif -%}
