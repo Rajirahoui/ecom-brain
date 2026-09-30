@@ -1,0 +1,843 @@
+{
+ "remises": [
+  {
+   "id": "gid://shopify/DiscountAutomaticNode/2635089478015",
+   "discount": {
+    "title": "CH-REMISE-ARBRES",
+    "status": "ACTIVE",
+    "startsAt": "2026-09-13T00:00:00Z",
+    "endsAt": null
+   }
+  },
+  {
+   "id": "gid://shopify/DiscountAutomaticNode/2635089609087",
+   "discount": {
+    "title": "CH-REMISE-GRIFFOIRS",
+    "status": "ACTIVE",
+    "startsAt": "2026-09-13T00:00:00Z",
+    "endsAt": null
+   }
+  },
+  {
+   "id": "gid://shopify/DiscountAutomaticNode/2635089641855",
+   "discount": {
+    "title": "CH-REMISE-MURAUX",
+    "status": "ACTIVE",
+    "startsAt": "2026-09-13T00:00:00Z",
+    "endsAt": null
+   }
+  },
+  {
+   "id": "gid://shopify/DiscountAutomaticNode/2635089674623",
+   "discount": {
+    "title": "CH-REMISE-PIECES",
+    "status": "ACTIVE",
+    "startsAt": "2026-09-13T00:00:00Z",
+    "endsAt": null
+   }
+  }
+ ],
+ "produits": [
+  {
+   "id": "gid://shopify/Product/15867385610623",
+   "handle": "le-massif",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302018912639",
+      "price": "229.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867385643391",
+   "handle": "bundle-salon",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302018945407",
+      "price": "279.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867385676159",
+   "handle": "bundle-durabilite",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302018978175",
+      "price": "309.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867446755711",
+   "handle": "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477140351",
+      "price": "169.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867446821247",
+   "handle": "arbre-a-chat-170-cm-multi-niveaux",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477205887",
+      "price": "199.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867446952319",
+   "handle": "arbre-a-chat-du-sol-au-plafond-5-niveaux",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477402495",
+      "price": "149.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447017855",
+   "handle": "arbre-a-chat-compact-2-configurations",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477664639",
+      "price": "129.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447083391",
+   "handle": "arbre-a-chat-multi-niveaux-double-niche",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477730175",
+      "price": "139.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447181695",
+   "handle": "arbre-a-chat-nid-ferme-entree-de-gamme",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477828479",
+      "price": "99.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447247231",
+   "handle": "griffoir-vertical-42-cm-base-stable",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477894015",
+      "price": "59.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447345535",
+   "handle": "griffoir-mural-sisal-forme-feuille",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302477992319",
+      "price": "44.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447411071",
+   "handle": "griffoir-mural-sisal-forme-souris",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302478057855",
+      "price": "34.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447542143",
+   "handle": "planche-murale-sisal-lot-de-2",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302478582143",
+      "price": "39.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447640447",
+   "handle": "parcours-mural-3-elements",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302478680447",
+      "price": "119.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447705983",
+   "handle": "parcours-mural-5-elements",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302478745983",
+      "price": "149.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447804287",
+   "handle": "hamac-mural",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302478844287",
+      "price": "49.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447869823",
+   "handle": "herbe-a-chat-sechee",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58302478909823",
+      "price": "9.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867837088127",
+   "handle": "jouet-a-macher-a-lherbe-a-chat",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58312466825599",
+      "price": "9.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867957903743",
+   "handle": "composition-feuille-souris",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58313181888895",
+      "price": "71.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867957936511",
+   "handle": "mur-complet-parcours-hamac",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58313181921663",
+      "price": "184.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58313181954431",
+      "price": "19.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456080255",
+      "price": "26.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456113023",
+      "price": "29.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456145791",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456178559",
+      "price": "64.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58313181987199",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456211327",
+      "price": "44.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456244095",
+      "price": "49.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456276863",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456309631",
+      "price": "106.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58313182019967",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456342399",
+      "price": "74.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456375167",
+      "price": "82.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456407935",
+      "price": "89.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456440703",
+      "price": "179.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873792934271",
+   "handle": "coin-sieste-planches-hamac",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346738221439",
+      "price": "82.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873798635903",
+   "handle": "bundle-salon-184",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346860052863",
+      "price": "199.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873798668671",
+   "handle": "bundle-salon-170",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346860085631",
+      "price": "229.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873798701439",
+   "handle": "bundle-salon-sol-plafond",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346860118399",
+      "price": "179.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873798766975",
+   "handle": "bundle-salon-compact",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346860282239",
+      "price": "159.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873798799743",
+   "handle": "bundle-salon-double-niche",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346860315007",
+      "price": "169.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15873798832511",
+   "handle": "bundle-salon-nid-ferme",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58346860347775",
+      "price": "129.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15874881749375",
+   "handle": "duo-canape-griffoir-planches",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58353489543551",
+      "price": "89.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15874881782143",
+   "handle": "pack-parcours-3-hamac",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58353489576319",
+      "price": "154.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58415694610815",
+      "price": "19.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456604543",
+      "price": "26.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456637311",
+      "price": "29.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456670079",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456702847",
+      "price": "64.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58415694643583",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456735615",
+      "price": "44.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456768383",
+      "price": "49.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456801151",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456833919",
+      "price": "106.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58415694676351",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456866687",
+      "price": "74.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456899455",
+      "price": "82.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456932223",
+      "price": "89.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456964991",
+      "price": "179.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58415694741887",
+      "price": "19.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535456997759",
+      "price": "26.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457030527",
+      "price": "29.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457063295",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457096063",
+      "price": "64.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58415694774655",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457128831",
+      "price": "44.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457161599",
+      "price": "49.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457194367",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457227135",
+      "price": "106.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58415694807423",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457259903",
+      "price": "74.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457292671",
+      "price": "82.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457325439",
+      "price": "89.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535457358207",
+      "price": "179.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58415694840191",
+      "price": "19.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535460929919",
+      "price": "26.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535460962687",
+      "price": "29.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535460995455",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461028223",
+      "price": "64.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58415694872959",
+      "price": "32.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461060991",
+      "price": "44.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461093759",
+      "price": "49.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461126527",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461159295",
+      "price": "106.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58415694905727",
+      "price": "54.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461192063",
+      "price": "74.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461224831",
+      "price": "82.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461257599",
+      "price": "89.90",
+      "compareAtPrice": null
+     },
+     {
+      "id": "gid://shopify/ProductVariant/58535461290367",
+      "price": "179.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15902294475135",
+   "handle": "arbre-a-chat-sol-plafond-252-cm-vert",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58491314602367",
+      "price": "179.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15902294507903",
+   "handle": "arbre-a-chat-sol-plafond-256-cm-beige",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58491314635135",
+      "price": "190.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15902294606207",
+   "handle": "arbre-a-chat-sol-plafond-252-cm-brun",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58491314700671",
+      "price": "179.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15907249258879",
+   "handle": "griffoir-cactus-chat-83-cm-base-verte",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58527761236351",
+      "price": "89.90",
+      "compareAtPrice": "39.30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15909358961023",
+   "handle": "griffoir-cactus-chat-83-cm-base-jute",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58527661425023",
+      "price": "89.90",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15913805152639",
+   "handle": "ensemble-mural-chat-5-pieces-bois-clair",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58553757598079",
+      "price": "149.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15913806037375",
+   "handle": "ensemble-mural-chat-5-pieces-noir",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/58553762251135",
+      "price": "149.00",
+      "compareAtPrice": null
+     }
+    ]
+   }
+  }
+ ],
+ "pris_le": "2026-09-30T19:21:32.884318"
+}

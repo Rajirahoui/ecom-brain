@@ -34,7 +34,9 @@ NOUVEAU = """  {%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
   </style>
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
     <span class="ch-bandeau-msg ch-on">LIVRAISON OFFERTE EN FRANCE MÉTROPOLITAINE</span>
-    {%- if ch_offre != blank -%}
+    {%- assign ch_fin_ts = ch_offre.fin | date: '%s' | plus: 0 -%}
+    {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
+    {%- if ch_offre != blank and ch_offre.fin != blank and ch_fin_ts > ch_now_ts -%}
     <span class="ch-bandeau-msg">{{ ch_offre.bandeau }}{%- render 'ch-minuteur', libelle: 'Fin', clair: true -%}</span>
     {%- endif -%}
     <span class="ch-bandeau-msg">RETOURS SOUS 30 JOURS, TRANSPORT OFFERT</span>
@@ -53,6 +55,9 @@ NOUVEAU = """  {%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
     // Le minuteur vise une date unique, la meme pour tous, lue sur la remise.
     // A l'echeance il se retire au lieu de repartir : une horloge qui redemarre
     // est une fausse urgence.
+    // Le bloc formules rend son minuteur bien plus bas dans le document : ce
+    // script tourne pendant l'analyse, il ne le verrait pas encore.
+    document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.ch-minuteur').forEach(function (racine) {
       var fin = new Date(racine.dataset.chFin).getTime();
       var boite = racine.querySelector('.ch-minuteur-chiffres');
@@ -74,6 +79,7 @@ NOUVEAU = """  {%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
       }
       battre();
       setInterval(battre, 1000);
+    });
     });
   })();
   </script>"""

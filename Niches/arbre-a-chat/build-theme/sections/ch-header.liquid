@@ -10,7 +10,9 @@
   </style>
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
     <span class="ch-bandeau-msg ch-on">LIVRAISON OFFERTE EN FRANCE MÉTROPOLITAINE</span>
-    {%- if ch_offre != blank -%}
+    {%- assign ch_fin_ts = ch_offre.fin | date: '%s' | plus: 0 -%}
+    {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
+    {%- if ch_offre != blank and ch_offre.fin != blank and ch_fin_ts > ch_now_ts -%}
     <span class="ch-bandeau-msg">{{ ch_offre.bandeau }}{%- render 'ch-minuteur', libelle: 'Fin', clair: true -%}</span>
     {%- endif -%}
     <span class="ch-bandeau-msg">RETOURS SOUS 30 JOURS, TRANSPORT OFFERT</span>
@@ -29,6 +31,9 @@
     // Le minuteur vise une date unique, la meme pour tous, lue sur la remise.
     // A l'echeance il se retire au lieu de repartir : une horloge qui redemarre
     // est une fausse urgence.
+    // Le bloc formules rend son minuteur bien plus bas dans le document : ce
+    // script tourne pendant l'analyse, il ne le verrait pas encore.
+    document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.ch-minuteur').forEach(function (racine) {
       var fin = new Date(racine.dataset.chFin).getTime();
       var boite = racine.querySelector('.ch-minuteur-chiffres');
@@ -50,6 +55,7 @@
       }
       battre();
       setInterval(battre, 1000);
+    });
     });
   })();
   </script>
@@ -124,6 +130,27 @@
       <div style="display: flex; justify-content: space-between; font-size: 13.5px; color: #5C4B3A;">
         <span>Livraison</span><span style="color: #2B7A3F; font-weight: 700;">Offerte</span>
       </div>
+      {%- comment -%}
+        Les quatre CH-REMISE-* sont des BXGY, donc des remises de LIGNE :
+        cart.cart_level_discount_applications ne les contient pas. Une boucle
+        dessus aurait ete un controle vert sur du vide. On lit les allocations
+        de ligne, et on nomme la remise reellement retenue par Shopify, qui
+        n'en applique qu'une par commande.
+      {%- endcomment -%}
+      {%- for ch_l in cart.items -%}
+        {%- for ch_r in ch_l.line_level_discount_allocations -%}
+        <div class="ch-remise-appliquee" style="display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; color: #24693A; font-weight: 600;">
+          <span>{{ ch_r.discount_application.title }}</span>
+          <span>moins {{ ch_r.amount | money_without_currency }} €</span>
+        </div>
+        {%- endfor -%}
+      {%- endfor -%}
+      {%- if cart.total_discount > 0 -%}
+      <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; color: #24693A; font-weight: 700;">
+        <span>Vous économisez</span>
+        <span>{{ cart.total_discount | money_without_currency }} €</span>
+      </div>
+      {%- endif -%}
       <div style="display: flex; justify-content: space-between; align-items: baseline;">
         <span style="font-size: 15px; font-weight: 700;">Total estimé</span>
         <span style="font-size: 20px; font-weight: 700;"><span class="ch-cart-total">{{ cart.total_price | money_with_currency | remove: ' EUR' }}</span> <span style="font-size: 11px; color: #8A7860; font-weight: 600;">TTC</span></span>

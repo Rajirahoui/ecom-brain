@@ -113,9 +113,37 @@ def offre_du_jour(jour=None):
 
 
 def fin_de_journee(maintenant=None):
-    """Minuit du jour en cours, la date que le minuteur decompte."""
+    """Minuit du jour en cours, avec son decalage horaire.
+
+    Sans decalage, Liquid lit la chaine dans le fuseau de la boutique et le JS
+    du navigateur dans celui du visiteur. Le marche est la France, DOM compris :
+    un client en Guadeloupe verrait le decompte continuer six heures apres la
+    mort de l'offre. La garde serveur ne rattrape pas ca, elle ne joue qu'au
+    chargement de la page.
+    """
     maintenant = maintenant or dt.datetime.now()
+    if maintenant.tzinfo is None:
+        maintenant = maintenant.astimezone()
     return maintenant.replace(hour=23, minute=59, second=0, microsecond=0)
+
+
+def viabilite_pire(offre, cat, handles, plancher=PLANCHER):
+    """La viabilite du PIRE panier parmi les handles vises, pas celle d'un heros.
+
+    Une offre qui vise une collection s'applique a tous ses produits. La juger
+    sur le seul Massif laisserait passer une offre qui casse le plancher sur
+    l'arbre a marge la plus courte de la meme collection.
+
+    Un handle vise mais absent du catalogue rend (False, None) : il ne vaut pas
+    un panier confortable.
+    """
+    if not handles:
+        return False, None
+    resultats = [viabilite(offre, cat, h, plancher) for h in handles]
+    inconnus = [r for r in resultats if r[1] is None]
+    if inconnus:
+        return False, None
+    return min(resultats, key=lambda r: r[1])
 
 
 def snapshot(chemin=None):
@@ -130,7 +158,7 @@ def snapshot(chemin=None):
             "... on DiscountAutomaticBasic{title status startsAt endsAt}}}}}"
         )["data"]["discountNodes"]["nodes"],
         "produits": gql(
-            "{products(first:100){nodes{handle variants(first:3)"
+            "{products(first:100){nodes{id handle variants(first:50)"
             "{nodes{id price compareAtPrice}}}}}"
         )["data"]["products"]["nodes"],
         "pris_le": dt.datetime.now().isoformat(),

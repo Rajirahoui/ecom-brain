@@ -9,7 +9,14 @@ plus rien a barrer au bout de trois jours.
 """
 import datetime as dt
 
-from offres import ROTATION, badge, fin_de_journee, offre_du_jour, viabilite
+from offres import (
+    ROTATION,
+    badge,
+    fin_de_journee,
+    offre_du_jour,
+    viabilite,
+    viabilite_pire,
+)
 
 
 def test_la_rotation_a_trois_creneaux():
@@ -43,10 +50,20 @@ def test_la_fin_est_minuit_du_jour_meme():
     assert fin.minute == 59
 
 
+def test_la_fin_porte_son_decalage_horaire():
+    # Sans decalage, Liquid lit l'heure de la boutique et le JS celle du
+    # visiteur : un client en Guadeloupe verrait six heures de decompte apres
+    # la mort de l'offre. Le marche est France, DOM compris.
+    fin = fin_de_journee(dt.datetime(2026, 10, 1, 14, 30))
+    assert fin.tzinfo is not None
+    assert "+" in fin.isoformat() or "-" in fin.isoformat()[10:]
+
+
 def test_la_fin_reste_dans_la_journee_meme_a_une_seconde_pres():
-    fin = fin_de_journee(dt.datetime(2026, 10, 1, 23, 58, 59))
+    depart = dt.datetime(2026, 10, 1, 23, 58, 59).astimezone()
+    fin = fin_de_journee(depart)
     assert fin.day == 1
-    assert fin > dt.datetime(2026, 10, 1, 23, 58, 59)
+    assert fin > depart
 
 
 def test_aucune_offre_ne_touche_au_prix_du_produit_principal():
@@ -133,3 +150,37 @@ def test_une_offre_dont_un_composant_manque_au_catalogue_est_refusee():
     ok, x = viabilite(o, {"le-massif": CAT["le-massif"]}, hero="le-massif")
     assert ok is False
     assert x is None
+
+
+# Le pire panier, pas le heros. Une offre visant une collection s'applique a
+# TOUS ses produits : la juger sur le seul Massif laisse passer une offre qui
+# casse le plancher sur l'arbre a marge la plus courte.
+CAT_LARGE = dict(
+    CAT,
+    **{
+        "arbre-a-chat-184-cm": {"prix": 169.00, "cout": 82.74, "plafond": 2},
+    },
+)
+
+
+def test_le_pire_panier_est_celui_qui_decide():
+    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    handles = ["le-massif", "arbre-a-chat-184-cm"]
+    ok, x = viabilite_pire(o, CAT_LARGE, handles)
+    # 169 encaisses pour 82,74 + 2,59 : x1,98, sous le plancher.
+    assert ok is False
+    assert round(x, 2) == 1.98
+
+
+def test_le_pire_panier_ignore_un_handle_absent_du_catalogue():
+    # un handle cible mais absent ne doit pas faire passer l'offre pour viable
+    # ni faire planter le calcul.
+    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    ok, x = viabilite_pire(o, CAT_LARGE, ["le-massif", "handle-fantome"])
+    assert ok is False
+    assert x is None
+
+
+def test_le_pire_panier_sur_un_seul_handle_vaut_la_viabilite_simple():
+    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    assert viabilite_pire(o, CAT, ["le-massif"]) == viabilite(o, CAT, "le-massif")
