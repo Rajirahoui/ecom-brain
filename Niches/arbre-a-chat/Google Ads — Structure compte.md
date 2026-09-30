@@ -12,7 +12,7 @@ tags: [ecom, google-ads, shopping, lancement, arbre-a-chat]
 
 Première dépense publicitaire de l'usine. Une campagne **Shopping standard en CPC manuel**, sept fiches, 20 € par jour, 400 € sortis de la poche de Raji. Tout ce qui suit a été arbitré avec Raji les 29 et 30/09/2026 à partir de cinq analyses menées le 29/09 : la méthode du cerveau INTENTION, le savoir des formations (wiki et transcripts bruts), l'économie unitaire lue en direct dans Shopify, le marché (Ubersuggest, TrendTrack, idealo, Search Console) et l'état de la régie en 2026.
 
-Ce fichier est la sortie prévue par `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google` § 10. Il porte les règles de décision **écrites avant la première dépense**. Le pilotage jour par jour vivra dans `Google Ads — Journal de pilotage`, créé le jour de l'activation.
+Ce fichier est la sortie prévue par `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google` § 10. Il porte les règles de décision **écrites avant la première dépense**. Le pilotage jour par jour vivra dans `Google Ads — Journal de pilotage`, ouvert dès la mise en place (relevés du compte), puis daté à J0 le jour de l'activation.
 
 ---
 
@@ -40,7 +40,7 @@ Si les arbres ne prennent pas de clics, la réponse porte sur le prix, pas sur l
 | 5 | **Sept fiches** : quatre muraux, trois arbres. Tout le reste du catalogue exclu | Choix de Raji du 29/09, fiches regardées une par une |
 | 6 | **Les 256 cm et le 184 cm hors lancement** | Même objet vendu par le fabricant sur Amazon FR à 106,99 € et 139,99 € (256 cm, nous 179-190 €), 109,99 € (184 cm, nous 169 €). Repris en phase 2 si les arbres convertissent à notre prix. Choix de Raji du 30/09 |
 | 7 | **Lancement sans SHIP GATE 5/5**, risque assumé | Décision de Raji du 29/09, voir § 9 |
-| 8 | **Pilotage par Chrome debug** sur la session Google de Raji | Je règle, Raji valide avant chaque enregistrement. La campagne se crée **en pause**, Raji l'active |
+| 8 | **Pilotage dans la session Google de Raji** : extension Playwright de son Chrome habituel, Chrome debug sur profil dédié en secours | Je règle, Raji valide avant chaque enregistrement. La campagne se crée **en pause**, Raji l'active. Chrome refuse le port de debug sur le profil par défaut : le debug imposerait de se reconnecter à Google dans un profil neuf, l'extension non |
 | 9 | La campagne se monte **dans Google Ads**, pas dans l'app Shopify | L'app Google & YouTube ne sait créer que du Performance Max |
 
 ## 3. Les sept fiches
@@ -207,14 +207,14 @@ Exigences, toutes vérifiées **avant** l'activation :
 1. **Une seule conversion principale : l'Achat de l'app** (`AW-18457515678/YIlYCI_Y8_ocEJ6tneFE`). Les six autres passent en secondaire. Tout autre achat (import GA4, action créée à la main, remontée serveur « Checkout completed ») est soit dédupliqué par Google, soit passé en secondaire. Une vente comptée deux fois fausse toutes les décisions du § 5.
 2. **Valeur = montant réel de la commande, en EUR.**
 3. **Consent Mode v2 prouvé sur le site**, pas supposé : avant tout choix, aucun cookie publicitaire (`_gcl_au`) et les requêtes Google portent l'état refusé ; après acceptation, l'état accordé. Refuser reste aussi simple qu'accepter (bouton visible, décision de Raji du 22/08).
-4. **Une vente réelle remontée dans Google Ads.** Contrôle d'abord sur la commande #1002 du 24/09. Si elle n'apparaît pas (balise posée après elle), une commande test réelle devient nécessaire.
+4. **Une commande test réelle, observée au réseau.** Google Ads ne rapporte que les ventes issues d'une interaction avec une annonce : la commande #1002 (organique) n'y apparaîtra jamais, et un compteur de conversions à zéro ne prouve rien. La preuve est donc directe : pendant un achat réel (cookies acceptés), la requête de conversion Achat (`YIlYCI_Y8_ocEJ6tneFE`) part **une seule fois**, avec la valeur de la commande et la devise EUR. La commande est ensuite remboursée.
 5. Lecture sur le chiffre d'affaires Shopify, pas sur le ROAS de la régie. Un nombre de ventes à virgule est une attribution fractionnaire, pas un doublon.
 
 ## 7. Préalables, dans l'ordre
 
 | # | Préalable | Qui | Bloque quoi |
 |---|---|---|---|
-| 1 | Chrome ouvert en mode debug (port 9222) sur le profil Google qui porte le compte Ads | Raji | tout le reste |
+| 1 | Accès navigateur à la session Google de Raji : extension Playwright de son Chrome habituel (un clic sur l'icône au moment de la connexion), ou à défaut Raji clique et je guide | Raji | tout le reste |
 | 2 | **Audit du compte Ads** : mode Expert (pas Intelligent), pays France, EUR, fuseau Paris ; aucune campagne existante (une PMax créée par l'app se met en pause) ; application automatique des recommandations désactivée | moi, Raji valide | la création de campagne |
 | 3 | **Facturation** : carte bancaire physique, plus un prélèvement sur RIB si possible, validé par micro-virement | Raji | la diffusion |
 | 4 | **Validation de l'annonceur** : extrait RNE et pièce d'identité, au nom exact de l'entité (Raji Rahoui EI, SIREN 109 561 860), identique au profil de paiement et au site | Raji | diffusion bridée tant qu'elle n'est pas faite |
@@ -224,7 +224,7 @@ Exigences, toutes vérifiées **avant** l'activation :
 | 8 | Attente d'approbation des deux ensembles (48 à 72 h au premier envoi), puis 24 h après liaison des comptes | | l'activation |
 | 9 | Relevé du CPC dans l'outil de planification, reporté au § 4 | moi | les enchères |
 | 10 | Campagne créée **en pause**, relue par Raji | moi, puis Raji | |
-| 11 | `Google Ads — Journal de pilotage` ouvert : J0, date de fin, enveloppe, crédit | moi | |
+| 11 | `Google Ads — Journal de pilotage` daté à J0 : date de fin, enveloppe, crédit | moi | |
 | 12 | **Activation** | Raji | |
 
 ## 8. Hors périmètre du test 1
