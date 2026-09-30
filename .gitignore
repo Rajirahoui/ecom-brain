@@ -30,3 +30,9 @@ __pycache__/
 
 # Instantanes du controle anti-ecrasement de pousser_sections.py (regenerables, jamais versionnes)
 Niches/arbre-a-chat/build-theme/.live/
+
+# Venv de test local (pytest), regenerable
+Niches/arbre-a-chat/build-theme/.venv/
+
+# Ledger et artefacts des plans superpowers, le git est le vrai record
+.superpowers/
