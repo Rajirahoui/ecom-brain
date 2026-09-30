@@ -17,32 +17,93 @@ import sys
 
 sys.path.insert(0, ".")
 
+PLANCHER = 2.0
+
 ROTATION = [
     {
         "cle": "herbe-offerte",
         "type": "cadeau",
         "titre": "L'herbe à chat offerte avec tout arbre",
-        "badge": "14,90 € OFFERTS",
         "bandeau": "L'HERBE À CHAT OFFERTE AVEC TOUT ARBRE",
         "cible": "arbres-a-chat",
+        "cadeau": "herbe-a-chat-sechee",
     },
     {
         "cle": "vingt-des-deux-cents",
         "type": "panier",
         "titre": "20 € de remise dès 200 € d'achat",
-        "badge": "20 € DE REMISE",
         "bandeau": "20 € DE REMISE DÈS 200 € D'ACHAT",
         "cible": "tout",
+        "montant": 20,
+        "seuil": 200,
     },
     {
         "cle": "griffoir-moitie-prix",
         "type": "second_article",
         "titre": "Le griffoir vertical à -50 % avec tout arbre",
-        "badge": "ÉCONOMISEZ 32 €",
         "bandeau": "LE GRIFFOIR VERTICAL À -50 % AVEC TOUT ARBRE",
         "cible": "arbres-a-chat",
+        "article": "griffoir-vertical-42-cm-base-stable",
+        "remise_pct": 50,
     },
 ]
+
+
+def euros(v):
+    """9.9 rend '9,90'. La virgule est la separatrice decimale en francais."""
+    return f"{v:.2f}".replace(".", ",")
+
+
+def badge(offre, cat):
+    """Le texte de la pastille, calcule sur le prix reellement affiche.
+
+    Un montant fige dans la table ment des que le prix bouge. Celui-ci se lit
+    sur le catalogue au moment de poser la remise.
+    """
+    if offre["type"] == "cadeau":
+        return f"{euros(cat[offre['cadeau']]['prix'])} € OFFERTS"
+    if offre["type"] == "panier":
+        return f"{offre['montant']} € DE REMISE"
+    if offre["type"] == "second_article":
+        eco = cat[offre["article"]]["prix"] * offre["remise_pct"] / 100
+        return f"ÉCONOMISEZ {int(eco)} €"
+    raise ValueError(f"type d'offre inconnu : {offre['type']}")
+
+
+def viabilite(offre, cat, hero, plancher=PLANCHER):
+    """La marge du PANIER sous cette offre, et si elle tient le plancher.
+
+    On juge le panier, pas la ligne. Le griffoir vendu a moitie prix sort sous
+    son cout sur sa seule ligne, mais le panier qui le porte reste au-dessus du
+    plancher : refuser sur la ligne ferait jeter une offre rentable.
+
+    Rend (False, None) si un composant manque au catalogue : un handle absent
+    ne vaut pas un cout de zero.
+    """
+    if hero not in cat:
+        return False, None
+    prix, cout = cat[hero]["prix"], cat[hero]["cout"]
+    if not cout:
+        return False, None
+
+    if offre["type"] == "cadeau":
+        donne = cat.get(offre["cadeau"])
+        if not donne or not donne["cout"]:
+            return False, None
+        cout += donne["cout"]
+    elif offre["type"] == "panier":
+        prix -= offre["montant"]
+    elif offre["type"] == "second_article":
+        art = cat.get(offre["article"])
+        if not art or not art["cout"]:
+            return False, None
+        prix += art["prix"] * (100 - offre["remise_pct"]) / 100
+        cout += art["cout"]
+    else:
+        raise ValueError(f"type d'offre inconnu : {offre['type']}")
+
+    x = prix / cout
+    return x >= plancher, x
 
 
 def offre_du_jour(jour=None):
@@ -80,9 +141,35 @@ def snapshot(chemin=None):
     return chemin
 
 
+HERO = "le-massif"
+
+
+def etat_du_jour():
+    """L'offre du jour avec son badge calcule et la marge du panier qu'elle donne."""
+    from plancher import catalogue
+
+    cat = catalogue()
+    o = offre_du_jour()
+    ok, x = viabilite(o, cat, HERO)
+    return {
+        **o,
+        "fin": fin_de_journee().isoformat(),
+        "badge_calcule": badge(o, cat),
+        "marge_panier": round(x, 2) if x else None,
+        "viable": ok,
+    }
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["snapshot"]:
         snapshot()
+    elif sys.argv[1:2] == ["controle"]:
+        from plancher import catalogue
+
+        cat = catalogue()
+        for o in ROTATION:
+            ok, x = viabilite(o, cat, HERO)
+            marge = f"x{x:.2f}" if x else "x?"
+            print(f"{'OK ' if ok else 'KO '} {marge:>6}  {badge(o, cat):<22}  {o['titre']}")
     else:
-        o = offre_du_jour()
-        print(json.dumps({**o, "fin": fin_de_journee().isoformat()}, ensure_ascii=False, indent=1))
+        print(json.dumps(etat_du_jour(), ensure_ascii=False, indent=1))

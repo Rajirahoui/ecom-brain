@@ -9,7 +9,7 @@ plus rien a barrer au bout de trois jours.
 """
 import datetime as dt
 
-from offres import ROTATION, fin_de_journee, offre_du_jour
+from offres import ROTATION, badge, fin_de_journee, offre_du_jour, viabilite
 
 
 def test_la_rotation_a_trois_creneaux():
@@ -56,16 +56,80 @@ def test_aucune_offre_ne_touche_au_prix_du_produit_principal():
         assert "prix_produit" not in o
 
 
-def test_chaque_offre_porte_son_texte_de_bandeau_et_son_badge():
+def test_chaque_offre_porte_son_texte_de_bandeau():
     # le texte est ecrit par la commande qui pose la remise, jamais a la main.
     for o in ROTATION:
         assert o["bandeau"].strip()
-        assert o["badge"].strip()
         assert o["bandeau"] == o["bandeau"].upper()
+
+
+def test_aucune_offre_ne_porte_de_montant_en_dur():
+    # un montant fige ment des que le prix bouge : il se calcule au moment
+    # de poser la remise, sur le prix reellement affiche.
+    for o in ROTATION:
+        assert "badge" not in o, f"{o['cle']} porte un badge en dur"
 
 
 def test_aucun_tiret_cadratin_dans_les_textes_clients():
     # regle de Raji : zero tiret cadratin dans tout ce qui s'ecrit.
     for o in ROTATION:
-        for champ in ("titre", "badge", "bandeau"):
+        for champ in ("titre", "bandeau"):
             assert "—" not in o[champ], f"{o['cle']} porte un cadratin dans {champ}"
+
+
+# Le catalogue tel que plancher.catalogue() le rend, fige au releve du 2026-09-30.
+CAT = {
+    "le-massif": {"prix": 229.00, "cout": 97.33, "plafond": 14},
+    "herbe-a-chat-sechee": {"prix": 9.90, "cout": 2.59, "plafond": 20},
+    "griffoir-vertical-42-cm-base-stable": {"prix": 59.00, "cout": 30.23, "plafond": None},
+}
+
+
+def test_le_badge_se_calcule_sur_le_prix_reel_pas_en_dur():
+    # l'herbe est a 9,90 aujourd'hui : le badge doit dire 9,90, pas 14,90.
+    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    assert badge(o, CAT) == "9,90 € OFFERTS"
+
+
+def test_le_badge_du_second_article_est_la_moitie_de_son_prix():
+    o = [x for x in ROTATION if x["cle"] == "griffoir-moitie-prix"][0]
+    assert badge(o, CAT) == "ÉCONOMISEZ 29 €"
+
+
+def test_le_badge_de_la_remise_panier_est_son_montant():
+    o = [x for x in ROTATION if x["cle"] == "vingt-des-deux-cents"][0]
+    assert badge(o, CAT) == "20 € DE REMISE"
+
+
+def test_le_cadeau_se_juge_sur_la_marge_du_panier():
+    # 229 encaisses pour 97,33 + 2,59 de cout : x2,29, le panier tient.
+    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    ok, x = viabilite(o, CAT, hero="le-massif")
+    assert ok is True
+    assert round(x, 2) == 2.29
+
+
+def test_le_second_article_sous_son_cout_passe_quand_meme_au_niveau_du_panier():
+    # le griffoir seul sort a 29,50 pour 30,23 de cout, sous l'eau. Mais le
+    # panier encaisse 258,50 pour 127,56 de cout, soit x2,03 : il tient.
+    o = [x for x in ROTATION if x["cle"] == "griffoir-moitie-prix"][0]
+    ok, x = viabilite(o, CAT, hero="le-massif")
+    assert ok is True
+    assert round(x, 2) == 2.03
+
+
+def test_une_offre_qui_casse_le_plancher_est_refusee():
+    # un hero a marge plus courte fait tomber le meme panier sous x2.
+    maigre = dict(CAT, **{"le-massif": {"prix": 199.00, "cout": 97.33, "plafond": 2}})
+    o = [x for x in ROTATION if x["cle"] == "griffoir-moitie-prix"][0]
+    ok, x = viabilite(o, maigre, hero="le-massif")
+    assert ok is False
+    assert x < 2.0
+
+
+def test_une_offre_dont_un_composant_manque_au_catalogue_est_refusee():
+    # un handle absent ne vaut pas un cout de zero : on refuse, on n'invente pas.
+    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    ok, x = viabilite(o, {"le-massif": CAT["le-massif"]}, hero="le-massif")
+    assert ok is False
+    assert x is None
