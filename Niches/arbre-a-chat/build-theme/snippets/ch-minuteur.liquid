@@ -1,0 +1,30 @@
+{% comment %}
+  CHATELIERS - le minuteur.
+
+  Une seule date pour tous les visiteurs, lue sur la date de fin de la remise
+  Shopify. Aucun cookie, aucun redemarrage par visite : ce serait une fausse
+  urgence, et le gate la refuse.
+
+  Garde-fou serveur : si la date est absente ou passee, le snippet ne rend
+  RIEN. Un minuteur qui survivrait a son echeance parce qu'un metachamp traine
+  encore serait un controle qui ne controle rien.
+
+  Parametres :
+    libelle  le texte devant le decompte, par defaut « Offre du jour »
+    clair    true sur fond sombre (bandeau) : pastilles claires sur fond brun
+{% endcomment %}
+{%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
+{%- assign ch_fin = ch_offre.fin -%}
+{%- assign ch_fin_ts = ch_fin | date: '%s' | plus: 0 -%}
+{%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
+{%- if ch_offre != blank and ch_fin != blank and ch_fin_ts > ch_now_ts -%}
+  {%- if clair -%}
+    {%- assign ch_fond = '#453425' -%}{%- assign ch_encre = '#FDFBF7' -%}{%- assign ch_texte = '#D9CBB4' -%}
+  {%- else -%}
+    {%- assign ch_fond = '#2B1F14' -%}{%- assign ch_encre = '#FDFBF7' -%}{%- assign ch_texte = '#6E5D48' -%}
+  {%- endif -%}
+<span class="ch-minuteur" data-ch-fin="{{ ch_fin }}" style="display: inline-flex; align-items: center; gap: 9px;">
+  <span style="font-size: 13px; color: {{ ch_texte }};">{{ libelle | default: 'Offre du jour' }}, fin dans</span>
+  <span class="ch-minuteur-chiffres" style="display: flex; gap: 6px;" data-ch-fond="{{ ch_fond }}" data-ch-encre="{{ ch_encre }}"></span>
+</span>
+{%- endif -%}

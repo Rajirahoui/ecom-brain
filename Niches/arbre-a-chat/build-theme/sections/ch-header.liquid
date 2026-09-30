@@ -1,9 +1,58 @@
 {% comment %} CHATELIERS header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
 <div class="ch-hd{% if request.page_type == 'index' %} ch-hd--overlay{% endif %}">
 
+  {%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
+  <style>
+    .ch-hd-bandeau { min-height: 42px; }
+    .ch-bandeau-msg { display: none; align-items: center; gap: 12px; font-weight: 700; color: #FDFBF7; text-align: center; }
+    .ch-bandeau-msg.ch-on { display: inline-flex; }
+    @media (max-width: 480px) { .ch-hd-bandeau { font-size: 10.5px; padding-left: 8px; padding-right: 8px; } }
+  </style>
   <div class="ch-hd-bandeau" style="background: #2B1F14; color: #F5EFE6; display: flex; justify-content: center; align-items: center; gap: 16px; padding: 10px 24px; font-size: 13px; letter-spacing: 0.02em;">
-    <span style="font-weight: 700; color: #FDFBF7;">LIVRAISON OFFERTE</span>
+    <span class="ch-bandeau-msg ch-on">LIVRAISON OFFERTE EN FRANCE MÉTROPOLITAINE</span>
+    {%- if ch_offre != blank -%}
+    <span class="ch-bandeau-msg">{{ ch_offre.bandeau }}{%- render 'ch-minuteur', libelle: 'Fin', clair: true -%}</span>
+    {%- endif -%}
+    <span class="ch-bandeau-msg">RETOURS SOUS 30 JOURS, TRANSPORT OFFERT</span>
   </div>
+  <script>
+  (function () {
+    var msgs = document.querySelectorAll('.ch-hd-bandeau .ch-bandeau-msg');
+    if (msgs.length > 1) {
+      var i = 0;
+      setInterval(function () {
+        msgs[i].classList.remove('ch-on');
+        i = (i + 1) % msgs.length;
+        msgs[i].classList.add('ch-on');
+      }, 5000);
+    }
+    // Le minuteur vise une date unique, la meme pour tous, lue sur la remise.
+    // A l'echeance il se retire au lieu de repartir : une horloge qui redemarre
+    // est une fausse urgence.
+    document.querySelectorAll('.ch-minuteur').forEach(function (racine) {
+      var fin = new Date(racine.dataset.chFin).getTime();
+      var boite = racine.querySelector('.ch-minuteur-chiffres');
+      if (!boite || isNaN(fin)) { racine.remove(); return; }
+      var fond = boite.dataset.chFond, encre = boite.dataset.chEncre;
+      function pastille(v, u) {
+        return '<span style="background:' + fond + ';color:' + encre
+          + ';font-size:12.5px;font-weight:700;padding:4px 9px;border-radius:7px;">'
+          + String(v).padStart(2, '0') + ' ' + u + '</span>';
+      }
+      function battre() {
+        var reste = fin - Date.now();
+        if (reste <= 0) { racine.remove(); return; }
+        var s = Math.floor(reste / 1000);
+        var j = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600);
+        var m = Math.floor(s % 3600 / 60), sec = s % 60;
+        boite.innerHTML = (j > 0 ? pastille(j, 'j') : '') + pastille(h, 'h')
+          + pastille(m, 'm') + (j > 0 ? '' : pastille(sec, 's'));
+      }
+      battre();
+      setInterval(battre, 1000);
+    });
+  })();
+  </script>
 
   <div class="ch-hd-bar">
    <div class="ch-hd-inner">
