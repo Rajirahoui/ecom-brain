@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Tire des fichiers d'un theme vers .theme/<id>/, pour les patcher a la main.
+"""Tire des fichiers d'un theme vers sections/ et snippets/, pour les patcher.
 
 On ne regenere jamais une section par un generateur : depuis le 2026-09-11 les
 generateurs effacent les patchs directs poses sur le theme. On tire, on patche,
@@ -23,8 +23,6 @@ def tirer(theme_id, noms):
     from shopify import gql
 
     gid = f"gid://shopify/OnlineStoreTheme/{theme_id}"
-    dossier = os.path.join(".theme", str(theme_id))
-    os.makedirs(dossier, exist_ok=True)
     rendus, vus = [], set()
     for i in range(0, len(noms), LOT):
         lot = noms[i : i + LOT]
@@ -34,7 +32,8 @@ def tirer(theme_id, noms):
             {"id": gid, "n": lot},
         )["data"]["theme"]["files"]["nodes"]
         for f in r:
-            chemin = os.path.join(dossier, f["filename"].replace("/", "__"))
+            chemin = f["filename"]
+            os.makedirs(os.path.dirname(chemin), exist_ok=True)
             with open(chemin, "w") as fd:
                 fd.write(f["body"]["content"])
             rendus.append(chemin)

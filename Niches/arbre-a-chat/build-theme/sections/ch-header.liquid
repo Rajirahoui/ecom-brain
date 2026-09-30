@@ -62,16 +62,7 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B1F14" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
       </button>
     </div>
-    <div style="position: relative; height: 96px; overflow: hidden; flex-shrink: 0;">
-      <img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-salon.jpg?v=1788034694&width=600" alt="Arbre CHATELIERS dans un salon" loading="lazy" decoding="async" width="600" height="400" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;">
-      <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24,16,9,0.86) 0%, rgba(24,16,9,0.62) 55%, rgba(24,16,9,0.12) 100%);"></div>
-      <div style="position: relative; height: 100%; padding: 0 20px; display: flex; flex-direction: column; justify-content: center; gap: 7px;">
-        <div style="font-size: 15px; font-weight: 700; color: #FDFBF7; line-height: 1.25;">Chaque arbre = <a href="/pages/guide-7-premiers-jours" style="color: #E9A87C;">le guide des 7 premiers jours offert</a></div>
-        <div style="display: flex; align-items: center; gap: 7px;">
-          <span style="font-size: 12px; color: #E6DBC9;">Lisible en ligne, envoyé avec chaque arbre</span>
-        </div>
-      </div>
-    </div>
+    
     <div style="padding: 14px 24px 12px 24px; display: flex; flex-direction: column; gap: 8px; flex-shrink: 0;">
       <div style="display: flex; align-items: center; gap: 8px;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2B7A3F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
@@ -90,7 +81,7 @@
       </div>
       <a href="/checkout" class="ch-cart-checkout"{% if cart.item_count == 0 %} aria-disabled="true" tabindex="-1"{% endif %} style="display: block; background: {% if cart.item_count == 0 %}#DCD2C2{% else %}#B4532A{% endif %}; color: {% if cart.item_count == 0 %}#8A7860{% else %}#FDFBF7{% endif %}; text-align: center; padding: 16px 24px; border-radius: 12px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em;{% if cart.item_count == 0 %} pointer-events: none;{% endif %}">Commander</a>
       <div style="display: flex; justify-content: center; gap: 18px; font-size: 11.5px; color: #5C4B3A; text-align: center;">
-        <span>Satisfait ou remboursé 30 j</span><span>Paiement sécurisé, en une fois</span><span>Expédié de France</span>
+        <span>Satisfait ou remboursé 30 j</span><span>Paiement sécurisé, en une fois</span><span>Préparé à la commande</span>
       </div>
       <div style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">{% assign ch_pay = shop.enabled_payment_types %}{% if ch_pay.size == 0 %}{% assign ch_pay = 'visa,master,apple_pay,google_pay,paypal,shopify_pay' | split: ',' %}{% endif %}{% for ch_pt in ch_pay %}<img src="{{ ch_pt | payment_type_img_url }}" alt="{{ ch_pt | replace: '_', ' ' | capitalize }}" loading="lazy" width="38" height="24" style="height: 24px; width: auto; display: block; border-radius: 4px;">{% endfor %}</div>
     </div>
@@ -143,7 +134,7 @@
 
   <div style="padding: 22px 16px 0 16px;">
     <a href="/pages/notre-histoire" style="color: inherit;"><div style="position: relative; border-radius: 16px; overflow: hidden;">
-      <img decoding="async" width="1122" height="1402" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=1122" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=604 604w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=716 716w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=1122 1122w" sizes="(max-width: 989px) 358px, 604px" alt="Assemblage du bois, vis apparente" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+      <img loading="lazy" decoding="async" width="1122" height="1402" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=1122" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=604 604w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=716 716w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-detail-menuiserie.png?v=1788034692&width=1122 1122w" sizes="(max-width: 989px) 358px, 604px" alt="Assemblage du bois, vis apparente" style="width: 100%; height: 200px; object-fit: cover; display: block;">
       <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(24,16,9,0) 26%, rgba(24,16,9,0.6) 60%, rgba(24,16,9,0.94) 100%);"></div>
       <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 18px 16px 18px; display: flex; flex-direction: column; gap: 6px;">
         <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #C9B99F;">NOTRE HISTOIRE</span>
@@ -156,7 +147,7 @@
   <div style="padding: 18px 16px 0 16px;">
     <div style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; color: #8A7860; padding-bottom: 10px;">CELUI QUE JE RECOMMANDE</div>
     <a href="/products/le-massif" style="color: inherit;"><div style="background: #EDE4D3; border-radius: 14px; overflow: hidden; display: flex; align-items: stretch;">
-      <img decoding="async" width="716" height="716" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=267 267w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=534 534w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716 716w" sizes="(max-width: 989px) 358px, 267px" alt="Le Massif, arbre à chat en bois et sisal" style="width: 108px; object-fit: cover; display: block;">
+      <img loading="lazy" decoding="async" width="716" height="716" src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716" srcset="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=267 267w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=358 358w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=534 534w, https://cdn.shopify.com/s/files/1/1028/6730/4831/files/chatelier-massif-01-packshot.png?v=1788034677&width=716 716w" sizes="(max-width: 989px) 358px, 267px" alt="Le Massif, arbre à chat" style="width: 108px; object-fit: cover; display: block;">
       <div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; justify-content: center;">
         <span style="font-size: 15.5px; font-weight: 700;">Le Massif</span>
         <span style="font-size: 12.5px; color: #5C4B3A; line-height: 1.45;">Réglable jusqu'à 180 cm, niche fermée, poteaux en sisal</span>
@@ -171,11 +162,11 @@
   <div style="padding: 22px 16px 26px 16px; display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #E2D7C3; margin-top: 22px;">
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-9 9H5v-7z"></path><path d="M13 8l3 3"></path></svg>
-      <span style="font-size: 13.5px; font-weight: 500;">Cotes publiées : hauteur, empreinte, diamètre</span>
+      <span style="font-size: 13.5px; font-weight: 500;">Les cotes publiées avec leur source</span>
     </div>
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"></path><path d="M13 10h4l3 3v3h-3"></path><circle cx="7" cy="18" r="2"></circle><circle cx="16.5" cy="18" r="2"></circle></svg>
-      <span style="font-size: 13.5px; font-weight: 500;">Livraison offerte, expédié de France</span>
+      <span style="font-size: 13.5px; font-weight: 500;">Livraison offerte, préparé à la commande</span>
     </div>
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 3 6.7"></path><path d="M3 20v-5h5"></path></svg>
@@ -183,7 +174,7 @@
     </div>
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l2.5 2.5L16 9"></path></svg>
-      <span style="font-size: 13.5px; font-weight: 500;">Pièces d'usure vendues à l'unité</span>
+      <span style="font-size: 13.5px; font-weight: 500;">Poteau sisal vendu à l'unité</span>
     </div>
   </div>
 
@@ -473,18 +464,6 @@ html.ch-consent-on [style*="position: sticky"][style*="z-index: 40"] { bottom: v
           '</div>' +
         '</div></div>';
     });
-    h += '<div style="padding: 14px 24px; border-bottom: 1px solid #E2D7C3; display: flex; gap: 14px; align-items: center; background: #F5EFE6;">' +
-      '<div style="width: 64px; height: 64px; border-radius: 10px; background: #EDE4D3; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">' +
-        '<img src="https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-off-guide-v3-beige.webp?v=1788398321&width=128" alt="Guide Les 7 premiers jours, couverture au chaton endormi, fond beige" width="1200" height="1200" loading="lazy" style="width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex-shrink: 0;">' +
-      '</div>' +
-      '<div style="display: flex; flex-direction: column; gap: 3px; flex-grow: 1;">' +
-        '<div style="display: flex; justify-content: space-between; gap: 10px;">' +
-          '<a href="/pages/guide-7-premiers-jours" style="font-size: 14px; font-weight: 700; color: inherit;">Guide « Les 7 premiers jours »</a>' +
-          '<span style="font-size: 14px; font-weight: 700; color: #2B7A3F;">0,00 €</span>' +
-        '</div>' +
-        '<span style="font-size: 12px; color: #8A7860;">Pour que l\'arbre soit adopté, pas ignoré</span>' +
-        '<span style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; color: #B4532A;">INCLUS AVEC CHAQUE ARBRE</span>' +
-      '</div></div>';
     itemsEl.innerHTML = h;
   }
   function refresh(){ return fetch('/cart.js').then(function(r){ return r.json(); }).then(render); }
