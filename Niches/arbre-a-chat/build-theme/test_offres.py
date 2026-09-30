@@ -15,6 +15,7 @@ from offres import (
     fin_de_journee,
     offre_du_jour,
     viabilite,
+    viabilite_panier,
     viabilite_pire,
 )
 
@@ -95,6 +96,24 @@ def test_aucun_tiret_cadratin_dans_les_textes_clients():
 
 
 # Le catalogue tel que plancher.catalogue() le rend, fige au releve du 2026-09-30.
+# Offres litterales : cadeau et second_article ne tournent plus (Shopify
+# n'applique qu'une remise produit par commande, place deja prise par les
+# formules), mais viabilite() et badge() les gerent pour les evenements dates.
+O_CADEAU = {
+    "cle": "herbe-offerte",
+    "type": "cadeau",
+    "cible": "arbres-a-chat",
+    "cadeau": "herbe-a-chat-sechee",
+}
+O_SECOND = {
+    "cle": "griffoir-moitie-prix",
+    "type": "second_article",
+    "cible": "arbres-a-chat",
+    "article": "griffoir-vertical-42-cm-base-stable",
+    "remise_pct": 50,
+}
+O_PANIER = {"cle": "vingt", "type": "panier", "cible": "tout", "montant": 20, "seuil": 200}
+
 CAT = {
     "le-massif": {"prix": 229.00, "cout": 97.33, "plafond": 14},
     "herbe-a-chat-sechee": {"prix": 9.90, "cout": 2.59, "plafond": 20},
@@ -104,23 +123,23 @@ CAT = {
 
 def test_le_badge_se_calcule_sur_le_prix_reel_pas_en_dur():
     # l'herbe est a 9,90 aujourd'hui : le badge doit dire 9,90, pas 14,90.
-    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    o = O_CADEAU
     assert badge(o, CAT) == "9,90 € OFFERTS"
 
 
 def test_le_badge_du_second_article_est_la_moitie_de_son_prix():
-    o = [x for x in ROTATION if x["cle"] == "griffoir-moitie-prix"][0]
+    o = O_SECOND
     assert badge(o, CAT) == "ÉCONOMISEZ 29 €"
 
 
 def test_le_badge_de_la_remise_panier_est_son_montant():
-    o = [x for x in ROTATION if x["cle"] == "vingt-des-deux-cents"][0]
+    o = O_PANIER
     assert badge(o, CAT) == "20 € DE REMISE"
 
 
 def test_le_cadeau_se_juge_sur_la_marge_du_panier():
     # 229 encaisses pour 97,33 + 2,59 de cout : x2,29, le panier tient.
-    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    o = O_CADEAU
     ok, x = viabilite(o, CAT, hero="le-massif")
     assert ok is True
     assert round(x, 2) == 2.29
@@ -129,7 +148,7 @@ def test_le_cadeau_se_juge_sur_la_marge_du_panier():
 def test_le_second_article_sous_son_cout_passe_quand_meme_au_niveau_du_panier():
     # le griffoir seul sort a 29,50 pour 30,23 de cout, sous l'eau. Mais le
     # panier encaisse 258,50 pour 127,56 de cout, soit x2,03 : il tient.
-    o = [x for x in ROTATION if x["cle"] == "griffoir-moitie-prix"][0]
+    o = O_SECOND
     ok, x = viabilite(o, CAT, hero="le-massif")
     assert ok is True
     assert round(x, 2) == 2.03
@@ -138,7 +157,7 @@ def test_le_second_article_sous_son_cout_passe_quand_meme_au_niveau_du_panier():
 def test_une_offre_qui_casse_le_plancher_est_refusee():
     # un hero a marge plus courte fait tomber le meme panier sous x2.
     maigre = dict(CAT, **{"le-massif": {"prix": 199.00, "cout": 97.33, "plafond": 2}})
-    o = [x for x in ROTATION if x["cle"] == "griffoir-moitie-prix"][0]
+    o = O_SECOND
     ok, x = viabilite(o, maigre, hero="le-massif")
     assert ok is False
     assert x < 2.0
@@ -146,7 +165,7 @@ def test_une_offre_qui_casse_le_plancher_est_refusee():
 
 def test_une_offre_dont_un_composant_manque_au_catalogue_est_refusee():
     # un handle absent ne vaut pas un cout de zero : on refuse, on n'invente pas.
-    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    o = O_CADEAU
     ok, x = viabilite(o, {"le-massif": CAT["le-massif"]}, hero="le-massif")
     assert ok is False
     assert x is None
@@ -164,7 +183,7 @@ CAT_LARGE = dict(
 
 
 def test_le_pire_panier_est_celui_qui_decide():
-    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    o = O_CADEAU
     handles = ["le-massif", "arbre-a-chat-184-cm"]
     ok, x = viabilite_pire(o, CAT_LARGE, handles)
     # 169 encaisses pour 82,74 + 2,59 : x1,98, sous le plancher.
@@ -175,12 +194,43 @@ def test_le_pire_panier_est_celui_qui_decide():
 def test_le_pire_panier_ignore_un_handle_absent_du_catalogue():
     # un handle cible mais absent ne doit pas faire passer l'offre pour viable
     # ni faire planter le calcul.
-    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
+    o = O_CADEAU
     ok, x = viabilite_pire(o, CAT_LARGE, ["le-massif", "handle-fantome"])
     assert ok is False
     assert x is None
 
 
-def test_le_pire_panier_sur_un_seul_handle_vaut_la_viabilite_simple():
-    o = [x for x in ROTATION if x["cle"] == "herbe-offerte"][0]
-    assert viabilite_pire(o, CAT, ["le-massif"]) == viabilite(o, CAT, "le-massif")
+def test_les_trois_creneaux_sont_des_offres_panier():
+    # Decision Raji du 30/09 : Shopify n'applique qu'une remise PRODUIT par
+    # commande, et les quatre CH-REMISE-* la occupent deja pour les formules.
+    # Seules les remises de commande se cumulent avec elles.
+    for o in ROTATION:
+        assert o["type"] == "panier", f"{o['cle']} n'est pas une offre panier"
+        assert o["cible"] == "tout"
+
+
+def test_aucun_creneau_ne_declenche_sur_une_collection_produit():
+    # une offre declenchee par les arbres entrerait en collision avec
+    # CH-REMISE-ARBRES : une seule des deux s'applique, et en silence.
+    for o in ROTATION:
+        assert "article" not in o and "cadeau" not in o
+
+
+def test_le_panier_minimum_decide_de_la_viabilite():
+    # 120 € de planches a 59,90 : 2 unites, 119,80 sous le seuil, donc 3 unites.
+    # 179,70 encaisses moins 10 de remise pour 3 x 28,99 de cout : x1,95.
+    cat = {"planche": {"prix": 59.90, "cout": 28.99, "plafond": None}}
+    o = {"type": "panier", "montant": 10, "seuil": 120}
+    ok, x = viabilite_panier(o, cat, ["planche"])
+    assert ok is False
+    assert round(x, 2) == 1.95
+
+
+def test_le_panier_minimum_tient_sur_un_produit_bien_marge():
+    # 120 € de hamacs a 49,90 pour 22,21 : 3 unites, 149,70 moins 10 pour
+    # 66,63 de cout, soit x2,10.
+    cat = {"hamac": {"prix": 49.90, "cout": 22.21, "plafond": 10}}
+    o = {"type": "panier", "montant": 10, "seuil": 120}
+    ok, x = viabilite_panier(o, cat, ["hamac"])
+    assert ok is True
+    assert round(x, 2) == 2.10

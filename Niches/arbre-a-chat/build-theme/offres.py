@@ -19,14 +19,27 @@ sys.path.insert(0, ".")
 
 PLANCHER = 2.0
 
+# Trois offres de COMMANDE, jamais de produit.
+#
+# Decision Raji du 2026-09-30, apres la relecture : Shopify n'applique qu'une
+# remise produit par commande, et les quatre CH-REMISE-* occupent deja cette
+# place pour faire vivre les formules. Une offre produit qui tournerait ici
+# entrerait en collision avec elles, et la perdante serait silencieuse : c'est
+# l'incident du 13/09 consigne dans creer_remises.py. Une remise de commande,
+# elle, se cumule proprement.
+#
+# Corollaire licite : une offre conditionnelle sur le total n'annonce aucune
+# baisse sur le prix d'un produit, donc elle ne consomme pas la reference des
+# 30 jours et peut revenir tous les trois jours sans rien abimer.
 ROTATION = [
     {
-        "cle": "herbe-offerte",
-        "type": "cadeau",
-        "titre": "L'herbe à chat offerte avec tout arbre",
-        "bandeau": "L'HERBE À CHAT OFFERTE AVEC TOUT ARBRE",
-        "cible": "arbres-a-chat",
-        "cadeau": "herbe-a-chat-sechee",
+        "cle": "dix-des-cent-vingt",
+        "type": "panier",
+        "titre": "10 € de remise dès 120 € d'achat",
+        "bandeau": "10 € DE REMISE DÈS 120 € D'ACHAT",
+        "cible": "tout",
+        "montant": 10,
+        "seuil": 120,
     },
     {
         "cle": "vingt-des-deux-cents",
@@ -38,13 +51,13 @@ ROTATION = [
         "seuil": 200,
     },
     {
-        "cle": "griffoir-moitie-prix",
-        "type": "second_article",
-        "titre": "Le griffoir vertical à -50 % avec tout arbre",
-        "bandeau": "LE GRIFFOIR VERTICAL À -50 % AVEC TOUT ARBRE",
-        "cible": "arbres-a-chat",
-        "article": "griffoir-vertical-42-cm-base-stable",
-        "remise_pct": 50,
+        "cle": "trente-cinq-des-trois-cents",
+        "type": "panier",
+        "titre": "35 € de remise dès 300 € d'achat",
+        "bandeau": "35 € DE REMISE DÈS 300 € D'ACHAT",
+        "cible": "tout",
+        "montant": 35,
+        "seuil": 300,
     },
 ]
 
@@ -127,6 +140,44 @@ def fin_de_journee(maintenant=None):
     return maintenant.replace(hour=23, minute=59, second=0, microsecond=0)
 
 
+def handles_sains(cat):
+    """Les produits qui tiennent le plancher AVANT toute remise.
+
+    Un produit deja sous le plancher n'est pas un verdict sur l'offre : c'est un
+    probleme de prix, traite a part. L'inclure ferait echouer toute offre, pour
+    toujours, et le controle ne dirait plus rien.
+    """
+    return [h for h, d in cat.items() if d.get("plafond")]
+
+
+def viabilite_panier(offre, cat, handles, plancher=PLANCHER):
+    """La marge du panier MINIMUM qui declenche le seuil, pour chaque handle.
+
+    Une offre de commande ne se juge pas sur un produit mais sur le plus petit
+    panier qui y donne droit : c'est lui qui encaisse la remise avec le moins
+    de marge derriere. On prend le nombre entier d'unites qui atteint le seuil,
+    jamais une fraction, parce qu'un client n'achete pas 2,4 hamacs.
+
+    Rend le pire des handles. Un handle sans cout est ignore : il sort deja du
+    perimetre par plancher.catalogue().
+    """
+    import math
+
+    pires = []
+    for h in handles:
+        d = cat.get(h)
+        if not d or not d.get("cout") or not d.get("prix"):
+            continue
+        unites = math.ceil(offre["seuil"] / d["prix"])
+        encaisse = unites * d["prix"] - offre["montant"]
+        cout = unites * d["cout"]
+        pires.append(encaisse / cout)
+    if not pires:
+        return False, None
+    x = min(pires)
+    return x >= plancher, x
+
+
 def viabilite_pire(offre, cat, handles, plancher=PLANCHER):
     """La viabilite du PIRE panier parmi les handles vises, pas celle d'un heros.
 
@@ -178,7 +229,7 @@ def etat_du_jour():
 
     cat = catalogue()
     o = offre_du_jour()
-    ok, x = viabilite(o, cat, HERO)
+    ok, x = viabilite_panier(o, cat, handles_sains(cat))
     return {
         **o,
         "fin": fin_de_journee().isoformat(),
@@ -195,8 +246,12 @@ if __name__ == "__main__":
         from plancher import catalogue
 
         cat = catalogue()
+        handles = handles_sains(cat)
+        casses = [h for h, d in cat.items() if d["cout"] and not d["plafond"]]
+        if casses:
+            print(f"hors controle, deja sous le plancher sans aucune remise : {', '.join(casses)}")
         for o in ROTATION:
-            ok, x = viabilite(o, cat, HERO)
+            ok, x = viabilite_panier(o, cat, handles)
             marge = f"x{x:.2f}" if x else "x?"
             print(f"{'OK ' if ok else 'KO '} {marge:>6}  {badge(o, cat):<22}  {o['titre']}")
     else:
