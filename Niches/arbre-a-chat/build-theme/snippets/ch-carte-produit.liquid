@@ -34,7 +34,7 @@
     {%- render 'ch-etoiles', product: product, variante: 'carte' -%}
     <div style="font-size: {{ ch_fd }}px; line-height: 1.45; color: #8A7860; flex-grow: 1;">{{ product.description | strip_html | truncate: ch_coupe }}</div>
     <div style="display: flex; align-items: baseline; gap: 9px; padding-top: 4px;">
-      <span style="font-size: {{ ch_fp }}px; font-weight: 700; color: #2B1F14;">{{ product.price | money_without_currency }} €</span>
+      {%- render 'ch-prix', product: product, px: ch_fp, carte: true -%}
     </div>
   </div>
 </div>
