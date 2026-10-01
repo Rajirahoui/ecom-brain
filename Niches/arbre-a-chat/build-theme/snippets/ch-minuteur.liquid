@@ -10,7 +10,8 @@
   encore serait un controle qui ne controle rien.
 
   Parametres :
-    libelle  le texte devant le decompte, par defaut « Offre du jour »
+    libelle        le texte complet devant le decompte
+    libelle_court  sa version mobile, par defaut « Fin dans »
     clair    true sur fond sombre (bandeau) : pastilles claires sur fond brun
 {% endcomment %}
 {%- assign ch_offre = shop.metafields.offre.courante.value -%}
@@ -24,7 +25,7 @@
     {%- assign ch_fond = '#2B1F14' -%}{%- assign ch_encre = '#FDFBF7' -%}{%- assign ch_texte = '#6E5D48' -%}
   {%- endif -%}
 <span class="ch-minuteur" data-ch-fin="{{ ch_fin }}" style="display: inline-flex; align-items: center; gap: 9px;">
-  <span style="font-size: 13px; color: {{ ch_texte }};">{{ libelle | default: 'Offre du jour' }}, fin dans</span>
+  <span class="ch-minuteur-libelle" style="font-size: 13px; color: {{ ch_texte }};"><span class="ch-txt-long">{{ libelle | default: 'Offre du jour, fin dans' }}</span><span class="ch-txt-court">{{ libelle_court | default: 'Fin dans' }}</span></span>
   <span class="ch-minuteur-chiffres" style="display: flex; gap: 6px;" data-ch-fond="{{ ch_fond }}" data-ch-encre="{{ ch_encre }}"></span>
 </span>
 {%- endif -%}

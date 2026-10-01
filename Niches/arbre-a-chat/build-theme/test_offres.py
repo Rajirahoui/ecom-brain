@@ -82,6 +82,15 @@ def test_chaque_offre_porte_son_texte_de_bandeau():
         assert o["bandeau"] == o["bandeau"].upper()
 
 
+def test_chaque_offre_porte_un_texte_court_pour_mobile():
+    # 80 % du trafic est mobile. A 390 px le texte long et le minuteur ne
+    # tiennent pas ensemble sur une ligne : le bandeau passerait de 42 a 68 px.
+    for o in ROTATION:
+        assert o["bandeau_court"].strip()
+        assert len(o["bandeau_court"]) < len(o["bandeau"])
+        assert o["bandeau_court"] == o["bandeau_court"].upper()
+
+
 def test_aucune_offre_ne_porte_de_montant_en_dur():
     # un montant fige ment des que le prix bouge : il se calcule au moment
     # de poser la remise, sur le prix reellement affiche.
