@@ -34,7 +34,7 @@
       <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1;">
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px;">
           <h2 style="font-size: 16px; font-weight: 700; margin: 0;"><a href="{{ product.url }}" style="color: inherit;">{{ product.title | escape }}</a></h2>
-          {%- render 'ch-prix', product: product, px: 16, carte: true -%}
+          <span style="font-size: 16px; font-weight: 700; color: #2B1F14; white-space: nowrap;">{{ product.price | money_without_currency }} €</span>
         </div>
         {%- render 'ch-etoiles', product: product, variante: 'carte' -%}
         <div style="font-size: 13px; color: #8A7860;">{{ product.description | strip_html | truncate: 90 }}</div>
@@ -79,7 +79,7 @@
         <div style="font-size: 15.5px; font-weight: 700; line-height: 1.25;" role="heading" aria-level="3"><a href="{{ product.url }}" style="color: inherit;">{{ product.title | escape }}</a></div>
         {%- render 'ch-etoiles', product: product, variante: 'carte' -%}
         <div style="font-size: 13px; line-height: 1.4; color: #5C4B3A; flex-grow: 1;">{{ product.description | strip_html | truncate: 70 }}</div>
-        {%- render 'ch-prix', product: product, px: 18, carte: true -%}
+        <div style="font-size: 18px; font-weight: 700; color: #2B1F14;">{{ product.price | money_without_currency }} €</div>
       </div>
     </div>
     {% endfor %}

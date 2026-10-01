@@ -83,7 +83,7 @@
       <div class="ch-chapo" style="font-size: 15px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
 
       <div data-ch-bloc="prix" style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        {%- render 'ch-prix', product: product, variant: variant, px: 21, serif: true -%}
+        <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
         <span style="font-size: 13px; color: #8A7860;">TTC</span>
         {%- if variant.available -%}<span style="font-size: 13px; color: #2B7A3F; font-weight: 600;">· Disponible, livraison offerte en France</span>{%- else -%}<span style="font-size: 13px; color: #8A7860; font-weight: 600;">· Indisponible pour le moment</span>{%- endif -%}
       </div>
@@ -218,7 +218,7 @@
     <div class="ch-chapo" style="font-size: 16px; line-height: 1.6; color: #5C4B3A;">{{ desc_intro_html }}</div>
 
     <div data-ch-bloc="prix" style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-      {%- render 'ch-prix', product: product, variant: variant, px: 19, serif: true -%}
+      <span style="font-family: 'Young Serif', Georgia, serif; font-size: 19px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
       <span style="font-size: 14px; color: #8A7860;">TTC</span>
       {%- if variant.available -%}<span style="font-size: 12.5px; color: #2B7A3F; font-weight: 600;">· Disponible, livraison offerte</span>{%- else -%}<span style="font-size: 12.5px; color: #8A7860; font-weight: 600;">· Indisponible pour le moment</span>{%- endif -%}
     </div>

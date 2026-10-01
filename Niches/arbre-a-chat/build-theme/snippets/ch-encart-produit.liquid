@@ -43,7 +43,7 @@
       </span>
       {%- endif -%}
       <span class="ch-encart-prod-pied">
-        {%- render 'ch-prix', product: p, px: 16, carte: true -%}
+        <span class="ch-encart-prod-prix">{{ p.price | money_without_currency }} €</span>
         <span class="ch-encart-prod-cta">Voir la fiche <span aria-hidden="true">→</span></span>
       </span>
     </span>
