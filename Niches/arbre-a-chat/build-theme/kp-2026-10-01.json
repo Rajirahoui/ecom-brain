@@ -1,0 +1,291 @@
+{
+ "source": "Google Ads, Outil de planification des mots clés, compte 132-037-2327, plan 1441347980",
+ "releve": "2026-10-01 23:01 (heure de Paris)",
+ "lieu": "France",
+ "langue": "toutes les langues",
+ "reseau": "Google",
+ "periode": "septembre 2025 a aout 2026",
+ "note": "volumes en fourchettes (compte sans diffusion) ; encheres = enchere de haut de page, fourchette basse et haute, HT",
+ "colonnes": [
+  "requete",
+  "volume_mensuel",
+  "concurrence",
+  "enchere_haut_basse",
+  "enchere_haut_haute"
+ ],
+ "lignes": [
+  [
+   "aire de jeux murale chat",
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "arbre a chat",
+   "10 k – 100 k",
+   "Élevé",
+   0.08,
+   0.43
+  ],
+  [
+   "arbre a chat 170 cm",
+   "10 – 100",
+   "Élevé",
+   0.1,
+   0.48
+  ],
+  [
+   "arbre a chat appartement",
+   "10 – 100",
+   "Élevé",
+   0.09,
+   0.57
+  ],
+  [
+   "arbre a chat avec hamac",
+   "100 – 1 k",
+   "Élevé",
+   0.09,
+   0.54
+  ],
+  [
+   "arbre a chat bois",
+   "1 k – 10 k",
+   "Élevé",
+   0.1,
+   0.53
+  ],
+  [
+   "arbre a chat bois massif",
+   "100 – 1 k",
+   "Élevé",
+   0.14,
+   0.75
+  ],
+  [
+   "arbre a chat compact",
+   "10 – 100",
+   "Élevé",
+   0.08,
+   0.4
+  ],
+  [
+   "arbre a chat design",
+   "1 k – 10 k",
+   "Élevé",
+   0.14,
+   0.74
+  ],
+  [
+   "arbre a chat grand chat",
+   "100 – 1 k",
+   "Élevé",
+   0.1,
+   0.88
+  ],
+  [
+   "arbre a chat gros chat",
+   "100 – 1 k",
+   "Élevé",
+   0.1,
+   0.69
+  ],
+  [
+   "arbre a chat haut",
+   "100 – 1 k",
+   "Élevé",
+   0.09,
+   0.6
+  ],
+  [
+   "arbre a chat haut de gamme",
+   "10 – 100",
+   "Élevé",
+   0.2,
+   0.85
+  ],
+  [
+   "arbre a chat maine coon",
+   "1 k – 10 k",
+   "Élevé",
+   0.11,
+   1.14
+  ],
+  [
+   "arbre a chat moderne",
+   "100 – 1 k",
+   "Élevé",
+   0.11,
+   0.52
+  ],
+  [
+   "arbre a chat mur",
+   "1 k – 10 k",
+   "Élevé",
+   0.1,
+   0.8
+  ],
+  [
+   "arbre a chat mural",
+   "1 k – 10 k",
+   "Élevé",
+   0.1,
+   0.8
+  ],
+  [
+   "arbre a chat mural bois",
+   "100 – 1 k",
+   "Élevé",
+   0.1,
+   0.56
+  ],
+  [
+   "arbre a chat original",
+   "100 – 1 k",
+   "Élevé",
+   0.1,
+   0.65
+  ],
+  [
+   "arbre a chat pas cher",
+   "1 k – 10 k",
+   "Élevé",
+   0.06,
+   0.38
+  ],
+  [
+   "arbre a chat solide",
+   "100 – 1 k",
+   "Élevé",
+   0.11,
+   0.86
+  ],
+  [
+   "arbre a chat stable",
+   "10 – 100",
+   "Élevé",
+   0.12,
+   0.83
+  ],
+  [
+   "arbre a chat xxl",
+   "1 k – 10 k",
+   "Élevé",
+   0.14,
+   1.25
+  ],
+  [
+   "arbre à chat",
+   "10 k – 100 k",
+   "Élevé",
+   0.08,
+   0.46
+  ],
+  [
+   "arbre à chat mural",
+   "1 k – 10 k",
+   "Élevé",
+   0.12,
+   0.84
+  ],
+  [
+   "escalier mural chat",
+   "100 – 1 k",
+   "Élevé",
+   0.06,
+   0.42
+  ],
+  [
+   "etagere murale chat",
+   "100 – 1 k",
+   "Élevé",
+   0.1,
+   0.46
+  ],
+  [
+   "grand arbre a chat",
+   "100 – 1 k",
+   "Élevé",
+   0.12,
+   0.95
+  ],
+  [
+   "griffoir chat",
+   "10 k – 100 k",
+   "Élevé",
+   0.08,
+   0.42
+  ],
+  [
+   "hamac chat mural",
+   "100 – 1 k",
+   "Élevé",
+   0.09,
+   0.37
+  ],
+  [
+   "kit mural chat",
+   "10 – 100",
+   "Élevé",
+   0.1,
+   0.47
+  ],
+  [
+   "meuble mural chat",
+   "10 – 100",
+   "Élevé",
+   0.08,
+   0.43
+  ],
+  [
+   "mur d escalade chat",
+   "100 – 1 k",
+   "Élevé",
+   0.08,
+   0.67
+  ],
+  [
+   "parcours chat mural",
+   "100 – 1 k",
+   "Élevé",
+   0.07,
+   0.53
+  ],
+  [
+   "parcours mural chat",
+   "1 k – 10 k",
+   "Élevé",
+   0.08,
+   0.55
+  ],
+  [
+   "petit arbre a chat",
+   "1 k – 10 k",
+   "Élevé",
+   0.06,
+   0.25
+  ],
+  [
+   "pont suspendu chat",
+   "100 – 1 k",
+   "Élevé",
+   0.09,
+   0.48
+  ],
+  [
+   "poteau griffoir chat",
+   "100 – 1 k",
+   "Élevé",
+   0.07,
+   0.28
+  ],
+  [
+   "étagère chat mur",
+   null,
+   null,
+   null,
+   null
+  ]
+ ]
+}

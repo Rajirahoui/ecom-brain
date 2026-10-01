@@ -112,8 +112,10 @@ L'identifiant d'offre Merchant Center (forme `shopify_<pays>_<produit>_<variante
 
 | Relevé de l'outil de planification (à remplir le jour J) | Bas | Haut | Moyenne retenue |
 |---|---|---|---|
-| Muraux | | | |
-| Arbres | | | |
+| Muraux (relevé du 01/10) | 0,095 | 0,65 | **0,37** |
+| Arbres (relevé du 01/10) | 0,096 | 0,73 | **0,41** |
+
+Relevé brut, 39 requêtes, France, réseau Google, sept. 2025 à août 2026 : `build-theme/kp-2026-10-01.json`. Enchères de départ qui en découlent, toutes sous leur plafond : **0,37 €** sur les quatre muraux, **0,41 €** sur Le Massif, l'arbre 170 cm et le compact. Sous réserve de la réanalyse demandée par Raji le 01/10, avant la création de la campagne.
 
 ### Groupes de produits
 
