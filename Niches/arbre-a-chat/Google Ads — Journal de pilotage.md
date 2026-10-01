@@ -29,6 +29,9 @@ Règles de décision : [[Google Ads — Structure compte]] § 5. Une ligne par d
 | 01/10/2026 | Budget | 20 € par jour en moyenne, confirmé par Raji (pics jusqu'à deux fois le budget d'un jour acceptés, plafond mensuel 30,4 fois) | décision de Raji |
 | 01/10/2026 | TVA | franchise en base confirmée par Raji ; la TVA de 20 % sur la pub ne se récupère pas : 20 € HT par jour = 24 € payés, seuils de la spec § 3 divisés par 1,2 | décision de Raji, aide Google Ads « Taxes dans votre pays » |
 | 01/10/2026 | Enveloppe | 400 € HT de dépense, soit 480 € payés, pour débloquer le crédit de bienvenue A (400 €) | décision de Raji |
+| 01/10/2026 | Facturation | configurée par Raji : profil Organisation « Raji Rahoui », Visa •••• 9227, post-paiement (paiements automatiques). Aucun mode de paiement secondaire (alerte Google). Paiement de vérification de 10 € en attente | Facturation, récapitulatif et paramètres |
+| 01/10/2026 | Crédit de bienvenue | **aucune offre disponible** pour ce compte (Promotions, état OFFERED vide). Lecture : compte créé le 17/09 par l'app Shopify sans facturation à l'inscription. Conséquence : le test s'arrête à 400 € HT (480 € payés), environ 20 jours, sans prolongation | Facturation, Promotions |
+| 01/10/2026 | Démarches du compte | 3 recommandées, à faire par Raji : annonces politiques UE (Non), source de financement (Raji Rahoui), validation de l'annonceur (détails de l'organisation) | Admin, récapitulatif des règles |
 
 ## Pilotage
 
