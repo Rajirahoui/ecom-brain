@@ -197,6 +197,118 @@ def viabilite_pire(offre, cat, handles, plancher=PLANCHER):
     return min(resultats, key=lambda r: r[1])
 
 
+PREFIXE = "CH-OFFRE-"
+
+
+def payload_remise(offre, debut, fin):
+    """La remise automatique de COMMANDE qui porte l'offre du jour.
+
+    De commande, pas de produit : Shopify n'applique qu'une remise produit par
+    commande, et les quatre CH-REMISE-* occupent deja cette place pour faire
+    vivre les formules. Une remise produit posee ici les eteindrait, en silence.
+
+    Son prefixe est CH-OFFRE-, jamais CH-REMISE- : creer_remises.py est
+    proprietaire exclusif de cet espace de noms et supprime comme orpheline
+    toute regle de ce prefixe absente de sa table.
+
+    Elle se cumule explicitement avec les remises produit et de livraison,
+    sinon elle exclurait les formules au lieu de s'y ajouter.
+    """
+    return {
+        "title": f"{PREFIXE}{offre['cle']}",
+        "startsAt": debut,
+        "endsAt": fin,
+        "combinesWith": {
+            "productDiscounts": True,
+            "shippingDiscounts": True,
+            "orderDiscounts": False,
+        },
+        "minimumRequirement": {
+            "subtotal": {"greaterThanOrEqualToSubtotal": f"{offre['seuil']}.00"}
+        },
+        "customerGets": {
+            "value": {"discountAmount": {"amount": f"{offre['montant']}.00", "appliesOnEachItem": False}},
+            "items": {"all": True},
+        },
+    }
+
+
+def offres_posees():
+    """Les remises CH-OFFRE-* actuellement en base, avec leur gid."""
+    from shopify import gql
+
+    r = gql("{discountNodes(first:50){nodes{id discount{"
+            "... on DiscountAutomaticBasic{title endsAt}}}}}")
+    return [
+        (n["id"], n["discount"]["title"], n["discount"].get("endsAt"))
+        for n in r["data"]["discountNodes"]["nodes"]
+        if (n["discount"] or {}).get("title", "").startswith(PREFIXE)
+    ]
+
+
+def appliquer(offre=None, fin=None, sec=True):
+    """Pose l'offre du jour : une remise de commande datee, et le metachamp.
+
+    Idempotent : toute remise CH-OFFRE-* existante est retiree avant la pose,
+    donc deux lancements le meme jour laissent exactement une remise. Les
+    CH-REMISE-* ne sont jamais touchees.
+
+    Le metachamp porte la MEME date de fin que la remise. C'est ce qui empeche
+    le minuteur de mentir, et verif_offres.py --api le controle.
+    """
+    from shopify import gql
+
+    offre = offre or offre_du_jour()
+    fin = fin or fin_de_journee().isoformat()
+    debut = dt.datetime.now().astimezone().isoformat()
+    p = payload_remise(offre, debut, fin)
+    valeur = json.dumps(
+        {
+            "cle": offre["cle"],
+            "titre": offre["titre"],
+            "bandeau": offre["bandeau"],
+            "badge": f"{offre['montant']} € DE REMISE",
+            "cible": offre["cible"],
+            "fin": fin,
+        },
+        ensure_ascii=False,
+    )
+
+    anciennes = offres_posees()
+    print(f"offre du jour : {offre['titre']}")
+    print(f"  fin         : {fin}")
+    print(f"  a retirer   : {[t for _, t, _ in anciennes] or 'aucune'}")
+    if sec:
+        print("\na blanc. Relancer avec --ecrire pour poser la remise et le metachamp.")
+        return None
+
+    for gid, titre, _ in anciennes:
+        gql("mutation($id:ID!){discountAutomaticDelete(id:$id){userErrors{message}}}", {"id": gid})
+        print(f"  retiree {titre}")
+
+    r = gql(
+        "mutation($d:DiscountAutomaticBasicInput!){discountAutomaticBasicCreate(automaticBasicDiscount:$d)"
+        "{automaticDiscountNode{id}userErrors{field message}}}",
+        {"d": p},
+    )
+    noeud = r.get("data", {}).get("discountAutomaticBasicCreate") or {}
+    if r.get("errors") or noeud.get("userErrors"):
+        raise SystemExit(f"pose refusee : {r.get('errors') or noeud.get('userErrors')}")
+    print(f"  posee {p['title']}")
+
+    boutique = gql("{shop{id}}")["data"]["shop"]["id"]
+    m = gql(
+        "mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m)"
+        "{userErrors{field message}}}",
+        {"m": [{"ownerId": boutique, "namespace": "ch", "key": "offre_courante",
+                "type": "json", "value": valeur}]},
+    )["data"]["metafieldsSet"]
+    if m["userErrors"]:
+        raise SystemExit(f"metachamp refuse : {m['userErrors']}")
+    print("  metachamp ch.offre_courante ecrit")
+    return p
+
+
 def snapshot(chemin=None):
     """L'etat d'avant, pour que retour_offres.py puisse tout remettre."""
     from shopify import gql
@@ -242,6 +354,8 @@ def etat_du_jour():
 if __name__ == "__main__":
     if sys.argv[1:2] == ["snapshot"]:
         snapshot()
+    elif sys.argv[1:2] == ["appliquer"]:
+        appliquer(sec="--ecrire" not in sys.argv)
     elif sys.argv[1:2] == ["controle"]:
         from plancher import catalogue
 

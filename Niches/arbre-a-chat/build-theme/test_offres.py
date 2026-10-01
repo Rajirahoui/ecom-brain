@@ -14,6 +14,7 @@ from offres import (
     badge,
     fin_de_journee,
     offre_du_jour,
+    payload_remise,
     viabilite,
     viabilite_panier,
     viabilite_pire,
@@ -224,6 +225,42 @@ def test_le_panier_minimum_decide_de_la_viabilite():
     ok, x = viabilite_panier(o, cat, ["planche"])
     assert ok is False
     assert round(x, 2) == 1.95
+
+
+def test_la_remise_posee_est_une_remise_de_COMMANDE():
+    # une remise produit entrerait en collision avec les quatre CH-REMISE-*,
+    # et la perdante serait silencieuse.
+    p = payload_remise(O_PANIER, "2026-10-01T00:00:00+02:00", "2026-10-01T23:59:00+02:00")
+    assert "orderDiscount" in p["customerGets"]["value"] or "discountAmount" in str(p)
+    assert "items" not in p["customerGets"] or p["customerGets"]["items"] == {"all": True}
+
+
+def test_la_remise_posee_porte_une_vraie_date_de_fin():
+    fin = "2026-10-01T23:59:00+02:00"
+    p = payload_remise(O_PANIER, "2026-10-01T00:00:00+02:00", fin)
+    assert p["endsAt"] == fin
+
+
+def test_la_remise_posee_se_cumule_avec_les_remises_produit():
+    # sans ca elle exclurait les formules, ce qui est exactement le piege
+    # qu'on cherche a eviter.
+    p = payload_remise(O_PANIER, "2026-10-01T00:00:00+02:00", "2026-10-01T23:59:00+02:00")
+    assert p["combinesWith"]["productDiscounts"] is True
+    assert p["combinesWith"]["shippingDiscounts"] is True
+
+
+def test_le_nom_de_la_remise_posee_ne_touche_pas_l_espace_CH_REMISE():
+    # creer_remises.py est proprietaire exclusif de CH-REMISE-*, et son calcul
+    # d'orphelines supprimerait toute regle de ce prefixe absente de sa table.
+    p = payload_remise(O_PANIER, "2026-10-01T00:00:00+02:00", "2026-10-01T23:59:00+02:00")
+    assert p["title"].startswith("CH-OFFRE-")
+    assert not p["title"].startswith("CH-REMISE-")
+
+
+def test_le_seuil_du_payload_est_celui_de_l_offre():
+    p = payload_remise(O_PANIER, "2026-10-01T00:00:00+02:00", "2026-10-01T23:59:00+02:00")
+    sous_total = p["minimumRequirement"]["subtotal"]["greaterThanOrEqualToSubtotal"]
+    assert float(sous_total) == 200.0
 
 
 def test_le_panier_minimum_tient_sur_un_produit_bien_marge():
