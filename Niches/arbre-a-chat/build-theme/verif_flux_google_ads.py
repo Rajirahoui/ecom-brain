@@ -8,7 +8,7 @@ incoherent. Imprime l'URL de la premiere image (celle que Shopping affiche)
 pour le controle a l'oeil du gate HALAL.
 
 Controle negatif obligatoire : la meme evaluation sur une fiche ecartee et
-non publiee (256 cm vert) doit sortir "non publiee sur le canal Google".
+non publiee (256 cm beige) doit sortir "non publiee sur le canal Google".
 Sinon le script refuse de conclure : un controle qui ne voit pas un defaut
 connu ne prouve rien sur les autres.
 
@@ -19,7 +19,7 @@ import sys
 from google_ads_catalogue import FICHES
 from shopify import gql
 
-TEMOIN = "arbre-a-chat-sol-plafond-256-cm-vert"
+TEMOIN = "arbre-a-chat-sol-plafond-256-cm-beige"
 
 Q_PUBLICATIONS = "{ publications(first: 50) { nodes { id name } } }"
 

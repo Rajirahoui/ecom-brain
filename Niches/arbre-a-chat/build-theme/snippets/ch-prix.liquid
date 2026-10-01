@@ -8,6 +8,11 @@
   Le prix reste noir sur la fiche et passe en terracotta sur une carte quand un
   barre est affiche (decision Raji du 2026-09-21).
 
+  Sur une fiche (parametre variant fourni), le bloc porte les classes
+  ch-cta-prix et ch-cta-barre : le theme les met deja a jour au changement de
+  variante. Sans ca, un produit a plusieurs variantes afficherait eternellement
+  le prix de la premiere, et le barre des lots de poteaux resterait invisible.
+
   Parametres :
     product  le produit
     variant  optionnel, la variante retenue ; sans elle on prend product.price
@@ -17,9 +22,11 @@
 {% endcomment %}
 {%- assign ch_prix = product.price -%}
 {%- assign ch_barre = product.compare_at_price -%}
+{%- assign ch_suit = false -%}
 {%- if variant != blank -%}
   {%- assign ch_prix = variant.price -%}
   {%- assign ch_barre = variant.compare_at_price -%}
+  {%- assign ch_suit = true -%}
 {%- endif -%}
 {%- assign ch_px = px | default: 19 -%}
 {%- assign ch_px_barre = ch_px | times: 0.72 | round -%}
@@ -29,11 +36,45 @@
 {%- if ch_remise and carte -%}{%- assign ch_couleur = '#B4532A' -%}{%- endif -%}
 {%- if serif -%}{%- assign ch_police = "font-family: 'Young Serif', Georgia, serif;" -%}{%- assign ch_gras = '' -%}
 {%- else -%}{%- assign ch_police = '' -%}{%- assign ch_gras = 'font-weight: 700;' -%}{%- endif -%}
-<span style="display: inline-flex; align-items: baseline; gap: 9px; flex-wrap: wrap;">
-  <span style="{{ ch_police }}{{ ch_gras }}font-size: {{ ch_px }}px; color: {{ ch_couleur }};">{{ ch_prix | money_without_currency }} €</span>
-  {%- if ch_remise -%}
+<span class="ch-prix-bloc" style="display: inline-flex; align-items: baseline; gap: 9px; flex-wrap: wrap;">
+  <span {% if ch_suit %}class="ch-cta-prix" {% endif %}style="{{ ch_police }}{{ ch_gras }}font-size: {{ ch_px }}px; color: {{ ch_couleur }};">{{ ch_prix | money_without_currency }} €</span>
+  {%- if ch_suit -%}
+    {%- assign ch_eco = ch_barre | minus: ch_prix -%}
+    <s class="ch-cta-barre" {% unless ch_remise %}hidden {% endunless %}style="font-size: {{ ch_px_barre }}px; color: #6E5D48;">{% if ch_remise %}{{ ch_barre | money_without_currency }} €{% endif %}</s>
+    <span class="ch-prix-eco" {% unless ch_remise %}hidden {% endunless %}style="background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; padding: 5px 11px; border-radius: 999px; white-space: nowrap;">{% if ch_remise %}ÉCONOMISEZ {{ ch_eco | money_without_currency }} €{% endif %}</span>
+  {%- elsif ch_remise -%}
     {%- assign ch_eco = ch_barre | minus: ch_prix -%}
     <s style="font-size: {{ ch_px_barre }}px; color: #6E5D48;">{{ ch_barre | money_without_currency }} €</s>
     <span style="background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; padding: 5px 11px; border-radius: 999px; white-space: nowrap;">ÉCONOMISEZ {{ ch_eco | money_without_currency }} €</span>
   {%- endif -%}
 </span>
+{%- if ch_suit -%}
+<script>
+(function () {
+  // Le theme met a jour .ch-cta-prix et .ch-cta-barre au changement de
+  // variante, mais il ignore l'etiquette. On la recalcule depuis les deux
+  // textes qu'il vient d'ecrire, plutot que d'ajouter un second mecanisme qui
+  // pourrait diverger du premier.
+  function euros(t) { return parseFloat((t || '').replace(/[^0-9,]/g, '').replace(',', '.')); }
+  function maj(bloc) {
+    var p = bloc.querySelector('.ch-cta-prix');
+    var b = bloc.querySelector('.ch-cta-barre');
+    var e = bloc.querySelector('.ch-prix-eco');
+    if (!p || !b || !e) return;
+    var vb = euros(b.textContent), vp = euros(p.textContent);
+    if (b.hidden || !vb || !vp || vb <= vp) { e.hidden = true; e.textContent = ''; return; }
+    var eco = (vb - vp).toFixed(2).replace('.', ',').replace(/,00$/, '');
+    e.textContent = 'ÉCONOMISEZ ' + eco + ' €';
+    e.hidden = false;
+  }
+  document.querySelectorAll('.ch-prix-bloc').forEach(function (bloc) {
+    if (!bloc.querySelector('.ch-prix-eco')) return;
+    maj(bloc);
+    new MutationObserver(function () { maj(bloc); }).observe(bloc, {
+      subtree: true, childList: true, characterData: true, attributes: true,
+      attributeFilter: ['hidden']
+    });
+  });
+})();
+</script>
+{%- endif -%}
