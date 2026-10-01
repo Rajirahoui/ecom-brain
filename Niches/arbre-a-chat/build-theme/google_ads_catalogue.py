@@ -12,7 +12,16 @@ restes a 153 € depuis la passe a x2,25 (ea3d4f6). La marge se calcule au
 PIRE jour de la rotation des remises de commande (offres.py, ROTATION) : une
 commande d'une seule fiche perd 10 € des 120 €, 20 € des 200 €, 35 € des 300 €.
 Le plafond de CPC reste ainsi sur quel que soit le jour.
+
+Franchise en base de TVA (confirmee par Raji le 01/10/2026) : la TVA de 20 %
+sur la depense publicitaire ne se recupere pas, chaque euro de pub coute
+1,20 €. Les seuils se lisent donc en depense HT, celle que Google Ads affiche.
+Arrondis prudents : plafond et coupe vers le bas, ROAS de point mort vers le haut.
 """
+import math
+
+# TVA sur la depense publicitaire, non recuperable en franchise en base.
+TVA_PUB = 1.20
 
 # Remises de commande de la rotation (seuil, montant), de la plus forte a la plus faible.
 PALIERS_REMISE = ((300, 35), (200, 20), (120, 10))
@@ -49,19 +58,29 @@ def marge_nette(prix, cout, port_retour):
     return round(encaisse - cout - (0.015 * encaisse + 0.25) - 0.05 * (cout + port_retour), 2)
 
 
+def _vers_le_bas(x, decimales=2):
+    f = 10 ** decimales
+    return math.floor(x * f + 1e-9) / f
+
+
+def _vers_le_haut(x, decimales=2):
+    f = 10 ** decimales
+    return math.ceil(x * f - 1e-9) / f
+
+
 def cpc_plafond(marge):
-    """Le clic le plus cher qui laisse la vente a zero a 1 % de conversion."""
-    return round(marge / 100, 2)
+    """Le clic HT le plus cher qui laisse la vente a zero a 1 % de conversion, TVA de la pub comprise."""
+    return _vers_le_bas(marge / 100 / TVA_PUB)
 
 
 def coupe(marge):
-    """Troisieme verrou de coupe : 2 x la marge nette, a l'euro."""
-    return round(2 * marge)
+    """Troisieme verrou de coupe : 2 x la marge nette, exprime en depense HT, a l'euro."""
+    return int(_vers_le_bas(2 * marge / TVA_PUB, 0))
 
 
 def roas_point_mort(encaisse, marge):
-    """Sur l'encaisse : c'est la valeur de commande que Google Ads recoit."""
-    return round(encaisse / marge, 2)
+    """Valeur de commande recue par Google Ads / depense HT qui consomme toute la marge."""
+    return _vers_le_haut(encaisse / marge * TVA_PUB)
 
 
 def _fiche(h, g, p, v, s, prix, cout, port):

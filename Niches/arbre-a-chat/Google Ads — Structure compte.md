@@ -36,7 +36,7 @@ Si les arbres ne prennent pas de clics, la réponse porte sur le prix, pas sur l
 | 1 | **Shopping standard**, pas Search, pas Performance Max | Toutes les sources convergent. Décision de canal du 24/08 (« Shopping + SEO, pas Search générique »). PMax sans historique apprend sur du bruit et retire la main sur les produits et les requêtes |
 | 2 | **CPC manuel**, enchère par produit | La granularité : une enchère par fiche est la seule façon de rendre la segmentation effective (`Pilotage_Encheres_et_Coupe` § 2) |
 | 3 | **20 € par jour**, une seule campagne | Règle des 50 clics par jour × CPC de 0,45 € ≈ 22 €. Plancher des formations 15 € |
-| 4 | **Enveloppe : 400 € de dépense réelle**, offre de crédit Google A (400 € dépensés = 400 € offerts) si le compte y est éligible | Choix de Raji du 29/09. Avec le crédit : 40 jours de test pour 400 € sortis de poche. Sans crédit : 20 jours et arrêt à 400 € |
+| 4 | **Enveloppe : 400 € de dépense HT affichée par Google Ads, soit 480 € réellement payés** (TVA de 20 % non récupérable en franchise), offre de crédit Google A (400 € HT dépensés = 400 € offerts) si le compte y est éligible | Choix de Raji du 29/09, précisé le 01/10 après la découverte de la TVA sur la pub. Avec le crédit : 40 jours de test pour 480 € sortis de poche. Sans crédit : 20 jours et arrêt à 400 € HT |
 | 5 | **Sept fiches** : quatre muraux, trois arbres. Tout le reste du catalogue exclu | Choix de Raji du 29/09, fiches regardées une par une |
 | 6 | **Les sol-plafond (252 cm vert et brun, 256 cm beige) et le 184 cm hors lancement** | Même objet vendu par le fabricant sur Amazon FR à 106,99 € et 139,99 € (sol-plafond), 109,99 € (184 cm) : 80 à 100 € sous nos prix du 01/10. Repris en phase 2 si les arbres convertissent à notre prix. Choix de Raji du 30/09 |
 | 7 | **Lancement sans SHIP GATE 5/5**, risque assumé | Décision de Raji du 29/09, voir § 9 |
@@ -45,19 +45,19 @@ Si les arbres ne prennent pas de clics, la réponse porte sur le prix, pas sur l
 
 ## 3. Les sept fiches
 
-Marge nette = encaissé − coût fournisseur − frais de paiement mesurés (1,5 % + 0,25 €) − provision retours estimée (5 % du coût plus un port retour forfaitaire : 15 € mural, 30 € arbre). **Encaissé = prix − la plus forte remise de commande que la rotation du jour peut accorder à cette seule fiche** (10 € dès 120 €, 20 € dès 200 €, 35 € dès 300 €, `build-theme/offres.py`) : le plafond de CPC reste sûr quel que soit le jour. ROAS de point mort = encaissé ÷ marge, puisque c'est la valeur de commande que Google Ads reçoit. TVA 0 € : franchise en base, confirmée par la commande #1002 (taxe 0), encore notée « hypothèse à confirmer » dans `00_CERVEAU_MERE/01_Constantes_Operateur` § 1. Coûts = `unitCost` Shopify relevé le 29/09. Prix relevés le 01/10 à 14 h, après l'annulation de la hausse du matin : ceux du 29/09, sauf les deux ensembles muraux passés de 149 € à 153 €. Calcul et tests : `build-theme/google_ads_catalogue.py`.
+Marge nette = encaissé − coût fournisseur − frais de paiement mesurés (1,5 % + 0,25 €) − provision retours estimée (5 % du coût plus un port retour forfaitaire : 15 € mural, 30 € arbre). **Encaissé = prix − la plus forte remise de commande que la rotation du jour peut accorder à cette seule fiche** (10 € dès 120 €, 20 € dès 200 €, 35 € dès 300 €, `build-theme/offres.py`) : le plafond de CPC reste sûr quel que soit le jour. TVA : franchise en base, confirmée par Raji le 01/10 (aucune TVA sur les ventes, la commande #1002 le montre). Conséquence côté publicité : **la TVA de 20 % sur la dépense Google Ads ne se récupère pas**, chaque euro de pub coûte 1,20 €. Les seuils ci-dessous sont donc exprimés en **dépense HT, celle qu'affiche Google Ads** : plafond de CPC = marge × 1 % ÷ 1,2 ; coupe = 2 × marge ÷ 1,2 ; ROAS de point mort = encaissé ÷ marge × 1,2 (valeur de commande reçue par Google rapportée à la dépense HT qui consomme toute la marge). Arrondis prudents : plafond et coupe vers le bas, ROAS vers le haut. Coûts = `unitCost` Shopify relevé le 29/09. Prix relevés le 01/10 à 14 h, après l'annulation de la hausse du matin : ceux du 29/09, sauf les deux ensembles muraux passés de 149 € à 153 €. Calcul et tests : `build-theme/google_ads_catalogue.py`.
 
-| Groupe | Fiche | Prix | Remise max | Coût | **Marge nette** | ROAS point mort | CPC plafond | Coupe (2× marge) |
+| Groupe | Fiche | Prix | Remise max | Coût | **Marge nette** | ROAS point mort (HT) | CPC plafond (HT) | Coupe (dépense HT) |
 |---|---|---|---|---|---|---|---|---|
-| Muraux | [Parcours mural pin 5 éléments](https://chateliers.com/products/parcours-mural-5-elements) | 149,00 | 10 | 31,30 | **103,05** | 1,35 | 1,03 | 206 € |
-| Muraux | [Parcours mural 3 éléments](https://chateliers.com/products/parcours-mural-3-elements) | 119,00 | 0 | 32,11 | **82,50** | 1,44 | 0,82 | 165 € |
-| Muraux | [Ensemble mural 5 pièces, noir](https://chateliers.com/products/ensemble-mural-chat-5-pieces-noir) | 153,00 | 10 | 67,69 | **68,78** | 2,08 | 0,69 | 138 € |
-| Muraux | [Ensemble mural 5 pièces, bois clair](https://chateliers.com/products/ensemble-mural-chat-5-pieces-bois-clair) | 153,00 | 10 | 67,69 | **68,78** | 2,08 | 0,69 | 138 € |
-| Arbres | [Le Massif](https://chateliers.com/products/le-massif) | 229,00 | 20 | 97,33 | **101,92** | 2,05 | 1,02 | 204 € |
-| Arbres | [Arbre 170 cm multi-niveaux](https://chateliers.com/products/arbre-a-chat-170-cm-multi-niveaux) | 199,00 | 10 | 65,60 | **115,54** | 1,64 | 1,16 | 231 € |
-| Arbres | [Petit arbre compact](https://chateliers.com/products/arbre-a-chat-compact-2-configurations) | 129,00 | 10 | 40,84 | **72,58** | 1,64 | 0,73 | 145 € |
+| Muraux | [Parcours mural pin 5 éléments](https://chateliers.com/products/parcours-mural-5-elements) | 149,00 | 10 | 31,30 | **103,05** | 1,62 | 0,85 | 171 € |
+| Muraux | [Parcours mural 3 éléments](https://chateliers.com/products/parcours-mural-3-elements) | 119,00 | 0 | 32,11 | **82,50** | 1,74 | 0,68 | 137 € |
+| Muraux | [Ensemble mural 5 pièces, noir](https://chateliers.com/products/ensemble-mural-chat-5-pieces-noir) | 153,00 | 10 | 67,69 | **68,78** | 2,50 | 0,57 | 114 € |
+| Muraux | [Ensemble mural 5 pièces, bois clair](https://chateliers.com/products/ensemble-mural-chat-5-pieces-bois-clair) | 153,00 | 10 | 67,69 | **68,78** | 2,50 | 0,57 | 114 € |
+| Arbres | [Le Massif](https://chateliers.com/products/le-massif) | 229,00 | 20 | 97,33 | **101,92** | 2,47 | 0,84 | 169 € |
+| Arbres | [Arbre 170 cm multi-niveaux](https://chateliers.com/products/arbre-a-chat-170-cm-multi-niveaux) | 199,00 | 10 | 65,60 | **115,54** | 1,97 | 0,96 | 192 € |
+| Arbres | [Petit arbre compact](https://chateliers.com/products/arbre-a-chat-compact-2-configurations) | 129,00 | 10 | 40,84 | **72,58** | 1,97 | 0,60 | 120 € |
 
-- **CPC plafond** = marge × 1 % : le clic le plus cher qui laisse la vente à zéro si une visite sur cent achète. On n'enchérit jamais au-dessus.
+- **CPC plafond** = marge × 1 % ÷ 1,2 : le clic HT le plus cher qui laisse la vente à zéro si une visite sur cent achète, TVA de la pub comprise. On n'enchérit jamais au-dessus.
 - Les marges sont calculées sur **le produit seul**, remise de commande du pire jour déduite. La remise automatique (2e article à −50 %) et le jouet ajouté à la main dans les formules pack (1,92 €) ne sont pas dedans.
 - Aucun jumeau Amazon identifié pour ces sept fiches. Pour Le Massif, le jumeau n'a pas été trouvé, sans preuve qu'il n'existe pas (`Sourcing — tableau produits` l. 283). Le parcours 3 éléments est assemblé par nous.
 
@@ -119,13 +119,13 @@ L'identifiant d'offre Merchant Center (forme `shopify_<pays>_<produit>_<variante
 
 ```
 Tous les produits
-├── ID parcours pin 5 éléments        départ · plafond 1,03
-├── ID parcours 3 éléments            départ · plafond 0,82
-├── ID ensemble noir                  départ · plafond 0,69
-├── ID ensemble bois clair            départ · plafond 0,69
-├── ID Le Massif                      départ · plafond 1,02
-├── ID arbre 170 cm                   départ · plafond 1,16
-├── ID compact                        départ · plafond 0,73
+├── ID parcours pin 5 éléments        départ · plafond 0,85
+├── ID parcours 3 éléments            départ · plafond 0,68
+├── ID ensemble noir                  départ · plafond 0,57
+├── ID ensemble bois clair            départ · plafond 0,57
+├── ID Le Massif                      départ · plafond 0,84
+├── ID arbre 170 cm                   départ · plafond 0,96
+├── ID compact                        départ · plafond 0,60
 └── Tout le reste                     EXCLU
 ```
 
@@ -157,7 +157,7 @@ Toutes les valeurs sont des **valeurs de passage** au sens du vault : elles se r
 
 - **J0** = jour d'activation par Raji. Il s'écrit au journal avec la date de fin.
 - **J0 à J7 : on ne touche à rien.** Ni budget, ni exclusion de produit, ni annonce. Une seule intervention ouverte : si une fiche n'a **aucune impression à J3**, son enchère monte de **0,10 €** (sans dépasser son plafond).
-- **Fin de fenêtre : 400 € dépensés** (≈ J20 à 20 € par jour). Si le crédit Google est versé, prolongation jusqu'à 800 € de dépense totale (≈ J40), sans rien sortir de plus.
+- **Fin de fenêtre : 400 € HT dépensés**, soit 480 € payés (≈ J20 à 20 € HT par jour, 24 € payés). Si le crédit Google est versé, prolongation jusqu'à 800 € de dépense totale (≈ J40), sans rien sortir de plus.
 - Toute modification structurelle (budget, mode d'enchère, ciblage) rouvre la fenêtre et se redate au journal.
 
 ### Les trois verrous avant de couper une fiche
@@ -166,7 +166,7 @@ Les trois doivent être ouverts (`Pilotage_Encheres_et_Coupe` § 4, règle arbit
 
 1. 7 jours de diffusion au moins.
 2. 100 clics au moins sur la fiche.
-3. **Dépense ≥ 2× sa marge nette, zéro vente** (colonne « Coupe » du § 3).
+3. **Dépense ≥ 2× sa marge nette, zéro vente** (colonne « Coupe » du § 3, déjà convertie en dépense HT affichée : 2 × marge ÷ 1,2).
 
 Avant toute lecture : trier les fiches par clics décroissants. Une fiche sous 100 clics ne se juge pas.
 
@@ -180,7 +180,7 @@ Avant toute lecture : trier les fiches par clics décroissants. Une fiche sous 1
 | Fenêtre pas close, rendement sous le point mort | **Laisser tourner**, c'était prévu au budget |
 | 3 ventes au moins et ROAS ≥ 1,5× son point mort | **Isoler** : campagne dédiée, et exclusion de la mère **le même jour**. Aucune hausse de budget avant cet isolement |
 
-Règle globale : **400 € dépensés, zéro vente sur les sept fiches → arrêt de la campagne.** À ce stade (≈ 880 clics), le défaut se cherche dans l'offre, le prix ou la page, pas dans la campagne. L'écart s'impute par écrit, avant ou après le clic (`Structures_Campagnes_Google` § 8), et part aux cerveaux concernés.
+Règle globale : **400 € HT dépensés, zéro vente sur les sept fiches → arrêt de la campagne.** À ce stade (≈ 880 clics), le défaut se cherche dans l'offre, le prix ou la page, pas dans la campagne. L'écart s'impute par écrit, avant ou après le clic (`Structures_Campagnes_Google` § 8), et part aux cerveaux concernés.
 
 ### Ce qu'on ne fait pas pendant le test
 
@@ -253,7 +253,7 @@ Exigences, toutes vérifiées **avant** l'activation :
 | Compte neuf bridé (« Limited Ads Serving ») tant que la validation n'est pas faite | préalable 4 fait avant l'activation |
 | Crédit Google non applicable (conditions : premier compte, au plus tard 14 jours après la première impression) | le test s'arrête alors à 400 € et 20 jours |
 | Double comptage des achats (l'app crée ses conversions, et d'autres remontées existent) | § 6, exigence 1 |
-| Franchise de TVA non confirmée | si la TVA s'applique, chaque marge perd environ un sixième du prix (≈ 38 € sur Le Massif), et les plafonds du § 3 se recalculent avant l'activation |
+| TVA sur la dépense publicitaire | franchise confirmée par Raji le 01/10 : la TVA de 20 % sur la pub ne se récupère pas ; elle est intégrée aux seuils du § 3 (÷ 1,2). Si l'entreprise sort un jour de la franchise, tout le § 3 se recalcule |
 | Stock réel du fournisseur | les quantités Shopify viennent de DSERS ; une rupture fournisseur sur une fiche en campagne se traite en l'excluant du groupe |
 
 ## Sources

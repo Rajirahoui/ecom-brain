@@ -24,7 +24,7 @@ tags: [ecom, google-ads, shopping, plan, arbre-a-chat]
 - Campagne : Shopping standard, objectif Ventes, **CPC manuel**, **20 € par jour**, priorité faible, France en **Présence**, partenaires du Réseau de Recherche **décochés**, produits locaux désactivés.
 - Nom : `Shopping FR · Test 1 · Muraux et Arbres`.
 - Sept fiches exactement (spec § 3). Le 184 cm et les trois 256 cm n'entrent jamais. « Tout le reste » : **Exclu**.
-- Enchère de départ = CPC moyen de l'outil de planification, ramenée sous le plafond de la fiche (1,03 · 0,82 · 0,69 · 0,69 · 1,02 · 1,16 · 0,73 €, prix du 01/10).
+- Enchère de départ = CPC moyen de l'outil de planification, ramenée sous le plafond de la fiche (0,85 · 0,68 · 0,57 · 0,57 · 0,84 · 0,96 · 0,60 € HT, prix du 01/10, TVA de la pub comprise).
 - Une seule conversion principale : Achat de l'app (`AW-18457515678/YIlYCI_Y8_ocEJ6tneFE`).
 - Enveloppe : 400 € de dépense réelle ; crédit Google offre A (400 € / 400 €) si le compte est éligible.
 - **Aucun enregistrement dans Google Ads ou Merchant Center sans OK de Raji** (AskUserQuestion). La campagne se crée **en pause**. Seul Raji donne le GO d'activation.

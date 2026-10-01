@@ -27,6 +27,8 @@ Règles de décision : [[Google Ads — Structure compte]] § 5. Une ligne par d
 | 01/10/2026 | Consent Mode v2 | prouvé sur le site : aucune requête Google ni cookie avant le choix, 11 requêtes `G111` avec `gcd` après Accepter, aucune après Refuser | `build-theme/verif_consent_google.py` |
 | 01/10/2026 | Flux des 7 fiches | 7 sur 7 conformes ; les deux ensembles muraux publiés sur le canal Google le 01/10 ; premières images contrôlées (produit seul, aucune personne) | `build-theme/verif_flux_google_ads.py` |
 | 01/10/2026 | Budget | 20 € par jour en moyenne, confirmé par Raji (pics jusqu'à deux fois le budget d'un jour acceptés, plafond mensuel 30,4 fois) | décision de Raji |
+| 01/10/2026 | TVA | franchise en base confirmée par Raji ; la TVA de 20 % sur la pub ne se récupère pas : 20 € HT par jour = 24 € payés, seuils de la spec § 3 divisés par 1,2 | décision de Raji, aide Google Ads « Taxes dans votre pays » |
+| 01/10/2026 | Enveloppe | 400 € HT de dépense, soit 480 € payés, pour débloquer le crédit de bienvenue A (400 €) | décision de Raji |
 
 ## Pilotage
 
