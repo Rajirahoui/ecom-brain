@@ -13,7 +13,7 @@
     libelle  le texte devant le decompte, par defaut « Offre du jour »
     clair    true sur fond sombre (bandeau) : pastilles claires sur fond brun
 {% endcomment %}
-{%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
+{%- assign ch_offre = shop.metafields.offre.courante.value -%}
 {%- assign ch_fin = ch_offre.fin -%}
 {%- assign ch_fin_ts = ch_fin | date: '%s' | plus: 0 -%}
 {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}

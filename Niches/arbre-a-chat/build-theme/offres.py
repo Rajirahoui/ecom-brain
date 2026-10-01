@@ -300,12 +300,12 @@ def appliquer(offre=None, fin=None, sec=True):
     m = gql(
         "mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m)"
         "{userErrors{field message}}}",
-        {"m": [{"ownerId": boutique, "namespace": "ch", "key": "offre_courante",
+        {"m": [{"ownerId": boutique, "namespace": "offre", "key": "courante",
                 "type": "json", "value": valeur}]},
     )["data"]["metafieldsSet"]
     if m["userErrors"]:
         raise SystemExit(f"metachamp refuse : {m['userErrors']}")
-    print("  metachamp ch.offre_courante ecrit")
+    print("  metachamp offre.courante ecrit")
     return p
 
 

@@ -5,7 +5,7 @@
 Deux modes, parce que les deux mensonges possibles ne vivent pas au meme
 endroit.
 
-  --api   compare la date annoncee (metachamp ch.offre_courante) a la date de
+  --api   compare la date annoncee (metachamp offre.courante) a la date de
           fin de la remise Shopify reelle. C'est le controle qui empeche le
           minuteur de mentir, et il ne demande aucune page servie.
 
@@ -29,7 +29,7 @@ sys.path.insert(0, ".")
 def offre_en_base():
     from shopify import gql
 
-    m = gql('{shop{metafield(namespace:"ch",key:"offre_courante"){value type}}}')
+    m = gql('{shop{metafield(namespace:"offre",key:"courante"){value type}}}')
     return (m["data"]["shop"] or {}).get("metafield")
 
 
@@ -62,11 +62,18 @@ def controles_api():
     yield "la date annoncee porte un decalage horaire", bool(
         re.search(r"[+-]\d{2}:\d{2}$", fin_annoncee)
     )
-    dates = {d["title"]: d.get("endsAt") for d in remises if d.get("endsAt")}
-    yield "au moins une remise porte cette echeance", any(
-        e and e[:16] == fin_annoncee[:16] for e in dates.values()
-    )
+    # Shopify normalise les dates en UTC : la remise rend 21:59:00Z la ou le
+    # metachamp porte 23:59:00+02:00. Comparer les chaines ferait echouer un
+    # controle sur deux ecritures du MEME instant.
     fin = dt.datetime.fromisoformat(fin_annoncee)
+    instants = []
+    for d in remises:
+        e = d.get("endsAt")
+        if e:
+            instants.append(dt.datetime.fromisoformat(e.replace("Z", "+00:00")))
+    yield "au moins une remise porte cette echeance", any(
+        abs((i - fin).total_seconds()) < 60 for i in instants
+    )
     maintenant = dt.datetime.now(fin.tzinfo)
     yield "l'echeance annoncee n'est pas deja passee", fin > maintenant
 

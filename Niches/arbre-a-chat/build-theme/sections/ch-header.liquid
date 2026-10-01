@@ -1,7 +1,7 @@
 {% comment %} CHATELIERS header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
 <div class="ch-hd{% if request.page_type == 'index' %} ch-hd--overlay{% endif %}">
 
-  {%- assign ch_offre = shop.metafields.ch.offre_courante.value -%}
+  {%- assign ch_offre = shop.metafields.offre.courante.value -%}
   <style>
     .ch-hd-bandeau { min-height: 42px; }
     .ch-bandeau-msg { display: none; align-items: center; gap: 12px; font-weight: 700; color: #FDFBF7; text-align: center; }
