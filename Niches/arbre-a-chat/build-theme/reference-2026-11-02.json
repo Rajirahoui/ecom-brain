@@ -1,0 +1,670 @@
+{
+ "ecrit_le": "2026-10-01T15:30:16.008268+02:00",
+ "redescendre_le": "2026-11-02",
+ "lignes": [
+  {
+   "produit": "gid://shopify/Product/15867385610623",
+   "handle": "le-massif",
+   "variante": "gid://shopify/ProductVariant/58302018912639",
+   "titre": "Default Title",
+   "prix_retour": 229.0,
+   "prix_reference": 259.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867446755711",
+   "handle": "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+   "variante": "gid://shopify/ProductVariant/58302477140351",
+   "titre": "Default Title",
+   "prix_retour": 199.0,
+   "prix_reference": 229.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867446821247",
+   "handle": "arbre-a-chat-170-cm-multi-niveaux",
+   "variante": "gid://shopify/ProductVariant/58302477205887",
+   "titre": "Default Title",
+   "prix_retour": 199.0,
+   "prix_reference": 229.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867446952319",
+   "handle": "arbre-a-chat-du-sol-au-plafond-5-niveaux",
+   "variante": "gid://shopify/ProductVariant/58302477402495",
+   "titre": "Default Title",
+   "prix_retour": 149.0,
+   "prix_reference": 169.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867447017855",
+   "handle": "arbre-a-chat-compact-2-configurations",
+   "variante": "gid://shopify/ProductVariant/58302477664639",
+   "titre": "Default Title",
+   "prix_retour": 129.0,
+   "prix_reference": 149.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867447083391",
+   "handle": "arbre-a-chat-multi-niveaux-double-niche",
+   "variante": "gid://shopify/ProductVariant/58302477730175",
+   "titre": "Default Title",
+   "prix_retour": 139.0,
+   "prix_reference": 159.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867447181695",
+   "handle": "arbre-a-chat-nid-ferme-entree-de-gamme",
+   "variante": "gid://shopify/ProductVariant/58302477828479",
+   "titre": "Default Title",
+   "prix_retour": 99.0,
+   "prix_reference": 119.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867447247231",
+   "handle": "griffoir-vertical-42-cm-base-stable",
+   "variante": "gid://shopify/ProductVariant/58302477894015",
+   "titre": "Default Title",
+   "prix_retour": 68.9,
+   "prix_reference": 78.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867447345535",
+   "handle": "griffoir-mural-sisal-forme-feuille",
+   "variante": "gid://shopify/ProductVariant/58302477992319",
+   "titre": "Default Title",
+   "prix_retour": 44.9,
+   "prix_reference": 54.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867447411071",
+   "handle": "griffoir-mural-sisal-forme-souris",
+   "variante": "gid://shopify/ProductVariant/58302478057855",
+   "titre": "Default Title",
+   "prix_retour": 34.9,
+   "prix_reference": 44.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867447542143",
+   "handle": "planche-murale-sisal-lot-de-2",
+   "variante": "gid://shopify/ProductVariant/58302478582143",
+   "titre": "Default Title",
+   "prix_retour": 65.9,
+   "prix_reference": 75.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867447640447",
+   "handle": "parcours-mural-3-elements",
+   "variante": "gid://shopify/ProductVariant/58302478680447",
+   "titre": "Default Title",
+   "prix_retour": 119.0,
+   "prix_reference": 139.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867447705983",
+   "handle": "parcours-mural-5-elements",
+   "variante": "gid://shopify/ProductVariant/58302478745983",
+   "titre": "Default Title",
+   "prix_retour": 149.0,
+   "prix_reference": 169.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867447804287",
+   "handle": "hamac-mural",
+   "variante": "gid://shopify/ProductVariant/58302478844287",
+   "titre": "Default Title",
+   "prix_retour": 50.9,
+   "prix_reference": 60.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867447869823",
+   "handle": "herbe-a-chat-sechee",
+   "variante": "gid://shopify/ProductVariant/58302478909823",
+   "titre": "Default Title",
+   "prix_retour": 9.9,
+   "prix_reference": 13.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867837088127",
+   "handle": "jouet-a-macher-a-lherbe-a-chat",
+   "variante": "gid://shopify/ProductVariant/58312466825599",
+   "titre": "Default Title",
+   "prix_retour": 9.9,
+   "prix_reference": 13.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58313181954431",
+   "titre": "À l'unité / 10 cm",
+   "prix_retour": 19.9,
+   "prix_reference": 27.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456080255",
+   "titre": "À l'unité / 20 cm",
+   "prix_retour": 26.9,
+   "prix_reference": 36.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456113023",
+   "titre": "À l'unité / 30 cm",
+   "prix_retour": 29.9,
+   "prix_reference": 39.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456145791",
+   "titre": "À l'unité / 40 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456178559",
+   "titre": "À l'unité / 50 cm",
+   "prix_retour": 64.9,
+   "prix_reference": 74.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58313181987199",
+   "titre": "Lot de 2 / 10 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456211327",
+   "titre": "Lot de 2 / 20 cm",
+   "prix_retour": 44.9,
+   "prix_reference": 54.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456244095",
+   "titre": "Lot de 2 / 30 cm",
+   "prix_retour": 49.9,
+   "prix_reference": 59.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456276863",
+   "titre": "Lot de 2 / 40 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456309631",
+   "titre": "Lot de 2 / 50 cm",
+   "prix_retour": 106.9,
+   "prix_reference": 127.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58313182019967",
+   "titre": "Lot de 4 / 10 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456342399",
+   "titre": "Lot de 4 / 20 cm",
+   "prix_retour": 74.9,
+   "prix_reference": 84.9
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456375167",
+   "titre": "Lot de 4 / 30 cm",
+   "prix_retour": 82.9,
+   "prix_reference": 103.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456407935",
+   "titre": "Lot de 4 / 40 cm",
+   "prix_retour": 90.9,
+   "prix_reference": 111.0
+  },
+  {
+   "produit": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535456440703",
+   "titre": "Lot de 4 / 50 cm",
+   "prix_retour": 180.0,
+   "prix_reference": 210.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58415694610815",
+   "titre": "À l'unité / 10 cm",
+   "prix_retour": 19.9,
+   "prix_reference": 27.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456604543",
+   "titre": "À l'unité / 20 cm",
+   "prix_retour": 26.9,
+   "prix_reference": 36.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456637311",
+   "titre": "À l'unité / 30 cm",
+   "prix_retour": 29.9,
+   "prix_reference": 39.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456670079",
+   "titre": "À l'unité / 40 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456702847",
+   "titre": "À l'unité / 50 cm",
+   "prix_retour": 64.9,
+   "prix_reference": 74.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58415694643583",
+   "titre": "Lot de 2 / 10 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456735615",
+   "titre": "Lot de 2 / 20 cm",
+   "prix_retour": 44.9,
+   "prix_reference": 54.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456768383",
+   "titre": "Lot de 2 / 30 cm",
+   "prix_retour": 49.9,
+   "prix_reference": 59.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456801151",
+   "titre": "Lot de 2 / 40 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456833919",
+   "titre": "Lot de 2 / 50 cm",
+   "prix_retour": 106.9,
+   "prix_reference": 127.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58415694676351",
+   "titre": "Lot de 4 / 10 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456866687",
+   "titre": "Lot de 4 / 20 cm",
+   "prix_retour": 74.9,
+   "prix_reference": 84.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456899455",
+   "titre": "Lot de 4 / 30 cm",
+   "prix_retour": 82.9,
+   "prix_reference": 103.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456932223",
+   "titre": "Lot de 4 / 40 cm",
+   "prix_retour": 90.9,
+   "prix_reference": 111.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "variante": "gid://shopify/ProductVariant/58535456964991",
+   "titre": "Lot de 4 / 50 cm",
+   "prix_retour": 180.0,
+   "prix_reference": 210.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58415694741887",
+   "titre": "À l'unité / 10 cm",
+   "prix_retour": 19.9,
+   "prix_reference": 27.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535456997759",
+   "titre": "À l'unité / 20 cm",
+   "prix_retour": 26.9,
+   "prix_reference": 36.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457030527",
+   "titre": "À l'unité / 30 cm",
+   "prix_retour": 29.9,
+   "prix_reference": 39.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457063295",
+   "titre": "À l'unité / 40 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457096063",
+   "titre": "À l'unité / 50 cm",
+   "prix_retour": 64.9,
+   "prix_reference": 74.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58415694774655",
+   "titre": "Lot de 2 / 10 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457128831",
+   "titre": "Lot de 2 / 20 cm",
+   "prix_retour": 44.9,
+   "prix_reference": 54.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457161599",
+   "titre": "Lot de 2 / 30 cm",
+   "prix_retour": 49.9,
+   "prix_reference": 59.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457194367",
+   "titre": "Lot de 2 / 40 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457227135",
+   "titre": "Lot de 2 / 50 cm",
+   "prix_retour": 106.9,
+   "prix_reference": 127.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58415694807423",
+   "titre": "Lot de 4 / 10 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457259903",
+   "titre": "Lot de 4 / 20 cm",
+   "prix_retour": 74.9,
+   "prix_reference": 84.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457292671",
+   "titre": "Lot de 4 / 30 cm",
+   "prix_retour": 82.9,
+   "prix_reference": 103.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457325439",
+   "titre": "Lot de 4 / 40 cm",
+   "prix_retour": 90.9,
+   "prix_reference": 111.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "variante": "gid://shopify/ProductVariant/58535457358207",
+   "titre": "Lot de 4 / 50 cm",
+   "prix_retour": 180.0,
+   "prix_reference": 210.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58415694840191",
+   "titre": "À l'unité / 10 cm",
+   "prix_retour": 19.9,
+   "prix_reference": 27.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535460929919",
+   "titre": "À l'unité / 20 cm",
+   "prix_retour": 26.9,
+   "prix_reference": 36.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535460962687",
+   "titre": "À l'unité / 30 cm",
+   "prix_retour": 29.9,
+   "prix_reference": 39.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535460995455",
+   "titre": "À l'unité / 40 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461028223",
+   "titre": "À l'unité / 50 cm",
+   "prix_retour": 64.9,
+   "prix_reference": 74.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58415694872959",
+   "titre": "Lot de 2 / 10 cm",
+   "prix_retour": 32.9,
+   "prix_reference": 42.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461060991",
+   "titre": "Lot de 2 / 20 cm",
+   "prix_retour": 44.9,
+   "prix_reference": 54.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461093759",
+   "titre": "Lot de 2 / 30 cm",
+   "prix_retour": 49.9,
+   "prix_reference": 59.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461126527",
+   "titre": "Lot de 2 / 40 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461159295",
+   "titre": "Lot de 2 / 50 cm",
+   "prix_retour": 106.9,
+   "prix_reference": 127.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58415694905727",
+   "titre": "Lot de 4 / 10 cm",
+   "prix_retour": 54.9,
+   "prix_reference": 64.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461192063",
+   "titre": "Lot de 4 / 20 cm",
+   "prix_retour": 74.9,
+   "prix_reference": 84.9
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461224831",
+   "titre": "Lot de 4 / 30 cm",
+   "prix_retour": 82.9,
+   "prix_reference": 103.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461257599",
+   "titre": "Lot de 4 / 40 cm",
+   "prix_retour": 90.9,
+   "prix_reference": 111.0
+  },
+  {
+   "produit": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "variante": "gid://shopify/ProductVariant/58535461290367",
+   "titre": "Lot de 4 / 50 cm",
+   "prix_retour": 180.0,
+   "prix_reference": 210.0
+  },
+  {
+   "produit": "gid://shopify/Product/15902294475135",
+   "handle": "arbre-a-chat-sol-plafond-252-cm-vert",
+   "variante": "gid://shopify/ProductVariant/58491314602367",
+   "titre": "Default Title",
+   "prix_retour": 187.0,
+   "prix_reference": 217.0
+  },
+  {
+   "produit": "gid://shopify/Product/15902294507903",
+   "handle": "arbre-a-chat-sol-plafond-256-cm-beige",
+   "variante": "gid://shopify/ProductVariant/58491314635135",
+   "titre": "Default Title",
+   "prix_retour": 240.0,
+   "prix_reference": 270.0
+  },
+  {
+   "produit": "gid://shopify/Product/15902294606207",
+   "handle": "arbre-a-chat-sol-plafond-252-cm-brun",
+   "variante": "gid://shopify/ProductVariant/58491314700671",
+   "titre": "Default Title",
+   "prix_retour": 187.0,
+   "prix_reference": 217.0
+  },
+  {
+   "produit": "gid://shopify/Product/15907249258879",
+   "handle": "griffoir-cactus-chat-83-cm-base-verte",
+   "variante": "gid://shopify/ProductVariant/58527761236351",
+   "titre": "Default Title",
+   "prix_retour": 89.9,
+   "prix_reference": 110.0
+  },
+  {
+   "produit": "gid://shopify/Product/15909358961023",
+   "handle": "griffoir-cactus-chat-83-cm-base-jute",
+   "variante": "gid://shopify/ProductVariant/58527661425023",
+   "titre": "Default Title",
+   "prix_retour": 89.9,
+   "prix_reference": 110.0
+  },
+  {
+   "produit": "gid://shopify/Product/15913805152639",
+   "handle": "ensemble-mural-chat-5-pieces-bois-clair",
+   "variante": "gid://shopify/ProductVariant/58553757598079",
+   "titre": "Default Title",
+   "prix_retour": 153.0,
+   "prix_reference": 183.0
+  },
+  {
+   "produit": "gid://shopify/Product/15913806037375",
+   "handle": "ensemble-mural-chat-5-pieces-noir",
+   "variante": "gid://shopify/ProductVariant/58553762251135",
+   "titre": "Default Title",
+   "prix_retour": 153.0,
+   "prix_reference": 183.0
+  }
+ ]
+}
