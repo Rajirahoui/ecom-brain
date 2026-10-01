@@ -7,15 +7,15 @@ import sys
 from google_ads_catalogue import ECARTES, FICHES, marge_nette, remise_max
 
 # handle : (plafond CPC, coupe, ROAS point mort), recopie de la spec § 3
-# (prix du 01/10/2026, marge au pire jour de la rotation des remises de commande)
+# (prix du 01/10/2026 apres annulation de la hausse, marge au pire jour de la rotation des remises de commande)
 SPEC = {
-    "parcours-mural-5-elements": (1.23, 246, 1.30),
-    "parcours-mural-3-elements": (0.92, 185, 1.40),
+    "parcours-mural-5-elements": (1.03, 206, 1.35),
+    "parcours-mural-3-elements": (0.82, 165, 1.44),
     "ensemble-mural-chat-5-pieces-noir": (0.69, 138, 2.08),
     "ensemble-mural-chat-5-pieces-bois-clair": (0.69, 138, 2.08),
-    "le-massif": (1.31, 263, 1.82),
-    "arbre-a-chat-170-cm-multi-niveaux": (1.35, 270, 1.55),
-    "arbre-a-chat-compact-2-configurations": (0.92, 185, 1.51),
+    "le-massif": (1.02, 204, 2.05),
+    "arbre-a-chat-170-cm-multi-niveaux": (1.16, 231, 1.64),
+    "arbre-a-chat-compact-2-configurations": (0.73, 145, 1.64),
 }
 
 
@@ -40,8 +40,9 @@ def test_remise_au_pire_jour_de_la_rotation():
 
 def test_marge_nette_formule():
     """Encaisse - cout - paiement (1,5 % + 0,25) - provision retours (5 % de cout + port)."""
-    assert marge_nette(169.0, 31.30, 15) == 122.75
-    assert marge_nette(259.0, 97.33, 30) == 131.47
+    assert marge_nette(149.0, 31.30, 15) == 103.05
+    assert marge_nette(229.0, 97.33, 30) == 101.92
+    assert marge_nette(119.0, 32.11, 15) == 82.5  # sous 120 € : aucune remise
 
 
 def test_aucune_fiche_ecartee():

@@ -4,7 +4,7 @@ title: "Google Ads : structure du compte et première campagne Shopping"
 niche: arbre-a-chat
 etape: 9 (lancement, acquisition Google payante)
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-10-01
 tags: [ecom, google-ads, shopping, lancement, arbre-a-chat]
 ---
 
@@ -38,27 +38,27 @@ Si les arbres ne prennent pas de clics, la réponse porte sur le prix, pas sur l
 | 3 | **20 € par jour**, une seule campagne | Règle des 50 clics par jour × CPC de 0,45 € ≈ 22 €. Plancher des formations 15 € |
 | 4 | **Enveloppe : 400 € de dépense réelle**, offre de crédit Google A (400 € dépensés = 400 € offerts) si le compte y est éligible | Choix de Raji du 29/09. Avec le crédit : 40 jours de test pour 400 € sortis de poche. Sans crédit : 20 jours et arrêt à 400 € |
 | 5 | **Sept fiches** : quatre muraux, trois arbres. Tout le reste du catalogue exclu | Choix de Raji du 29/09, fiches regardées une par une |
-| 6 | **Les 256 cm et le 184 cm hors lancement** | Même objet vendu par le fabricant sur Amazon FR à 106,99 € et 139,99 € (256 cm, nous 179-190 €), 109,99 € (184 cm, nous 169 €). Repris en phase 2 si les arbres convertissent à notre prix. Choix de Raji du 30/09 |
+| 6 | **Les sol-plafond (252 cm vert et brun, 256 cm beige) et le 184 cm hors lancement** | Même objet vendu par le fabricant sur Amazon FR à 106,99 € et 139,99 € (sol-plafond), 109,99 € (184 cm) : 80 à 100 € sous nos prix du 01/10. Repris en phase 2 si les arbres convertissent à notre prix. Choix de Raji du 30/09 |
 | 7 | **Lancement sans SHIP GATE 5/5**, risque assumé | Décision de Raji du 29/09, voir § 9 |
 | 8 | **Pilotage dans la session Google de Raji** : extension Playwright de son Chrome habituel, Chrome debug sur profil dédié en secours | Je règle, Raji valide avant chaque enregistrement. La campagne se crée **en pause**, Raji l'active. Chrome refuse le port de debug sur le profil par défaut : le debug imposerait de se reconnecter à Google dans un profil neuf, l'extension non |
 | 9 | La campagne se monte **dans Google Ads**, pas dans l'app Shopify | L'app Google & YouTube ne sait créer que du Performance Max |
 
 ## 3. Les sept fiches
 
-Marge nette = prix − coût fournisseur − frais de paiement mesurés (1,5 % + 0,25 €) − provision retours estimée (5 %). TVA 0 € : franchise en base, confirmée par la commande #1002 (taxe 0), encore notée « hypothèse à confirmer » dans `00_CERVEAU_MERE/01_Constantes_Operateur` § 1. Coûts = `unitCost` Shopify relevé le 29/09.
+Marge nette = encaissé − coût fournisseur − frais de paiement mesurés (1,5 % + 0,25 €) − provision retours estimée (5 % du coût plus un port retour forfaitaire : 15 € mural, 30 € arbre). **Encaissé = prix − la plus forte remise de commande que la rotation du jour peut accorder à cette seule fiche** (10 € dès 120 €, 20 € dès 200 €, 35 € dès 300 €, `build-theme/offres.py`) : le plafond de CPC reste sûr quel que soit le jour. ROAS de point mort = encaissé ÷ marge, puisque c'est la valeur de commande que Google Ads reçoit. TVA 0 € : franchise en base, confirmée par la commande #1002 (taxe 0), encore notée « hypothèse à confirmer » dans `00_CERVEAU_MERE/01_Constantes_Operateur` § 1. Coûts = `unitCost` Shopify relevé le 29/09. Prix relevés le 01/10 à 14 h, après l'annulation de la hausse du matin : ceux du 29/09, sauf les deux ensembles muraux passés de 149 € à 153 €. Calcul et tests : `build-theme/google_ads_catalogue.py`.
 
-| Groupe | Fiche | Prix | Coût | **Marge nette** | ROAS point mort | CPC plafond | Coupe (2× marge) |
-|---|---|---|---|---|---|---|---|
-| Muraux | [Parcours mural pin 5 éléments](https://chateliers.com/products/parcours-mural-5-elements) | 149,00 | 31,30 | **112,91** | 1,32 | 1,13 | 226 € |
-| Muraux | [Parcours mural 3 éléments](https://chateliers.com/products/parcours-mural-3-elements) | 119,00 | 32,11 | **82,49** | 1,44 | 0,82 | 165 € |
-| Muraux | [Ensemble mural 5 pièces, noir](https://chateliers.com/products/ensemble-mural-chat-5-pieces-noir) | 149,00 | 67,69 | **74,70** | 1,99 | 0,75 | 149 € |
-| Muraux | [Ensemble mural 5 pièces, bois clair](https://chateliers.com/products/ensemble-mural-chat-5-pieces-bois-clair) | 149,00 | 67,69 | **74,70** | 1,99 | 0,75 | 149 € |
-| Arbres | [Le Massif](https://chateliers.com/products/le-massif) | 229,00 | 97,33 | **121,61** | 1,88 | 1,22 | 243 € |
-| Arbres | [Arbre 170 cm multi-niveaux](https://chateliers.com/products/arbre-a-chat-170-cm-multi-niveaux) | 199,00 | 65,60 | **125,39** | 1,59 | 1,25 | 251 € |
-| Arbres | [Petit arbre compact](https://chateliers.com/products/arbre-a-chat-compact-2-configurations) | 129,00 | 40,84 | **82,44** | 1,56 | 0,82 | 165 € |
+| Groupe | Fiche | Prix | Remise max | Coût | **Marge nette** | ROAS point mort | CPC plafond | Coupe (2× marge) |
+|---|---|---|---|---|---|---|---|---|
+| Muraux | [Parcours mural pin 5 éléments](https://chateliers.com/products/parcours-mural-5-elements) | 149,00 | 10 | 31,30 | **103,05** | 1,35 | 1,03 | 206 € |
+| Muraux | [Parcours mural 3 éléments](https://chateliers.com/products/parcours-mural-3-elements) | 119,00 | 0 | 32,11 | **82,50** | 1,44 | 0,82 | 165 € |
+| Muraux | [Ensemble mural 5 pièces, noir](https://chateliers.com/products/ensemble-mural-chat-5-pieces-noir) | 153,00 | 10 | 67,69 | **68,78** | 2,08 | 0,69 | 138 € |
+| Muraux | [Ensemble mural 5 pièces, bois clair](https://chateliers.com/products/ensemble-mural-chat-5-pieces-bois-clair) | 153,00 | 10 | 67,69 | **68,78** | 2,08 | 0,69 | 138 € |
+| Arbres | [Le Massif](https://chateliers.com/products/le-massif) | 229,00 | 20 | 97,33 | **101,92** | 2,05 | 1,02 | 204 € |
+| Arbres | [Arbre 170 cm multi-niveaux](https://chateliers.com/products/arbre-a-chat-170-cm-multi-niveaux) | 199,00 | 10 | 65,60 | **115,54** | 1,64 | 1,16 | 231 € |
+| Arbres | [Petit arbre compact](https://chateliers.com/products/arbre-a-chat-compact-2-configurations) | 129,00 | 10 | 40,84 | **72,58** | 1,64 | 0,73 | 145 € |
 
 - **CPC plafond** = marge × 1 % : le clic le plus cher qui laisse la vente à zéro si une visite sur cent achète. On n'enchérit jamais au-dessus.
-- Les marges sont calculées sur **le produit seul**. La remise automatique (2e article à −50 %) et le jouet ajouté à la main dans les formules pack (1,92 €) ne sont pas dedans.
+- Les marges sont calculées sur **le produit seul**, remise de commande du pire jour déduite. La remise automatique (2e article à −50 %) et le jouet ajouté à la main dans les formules pack (1,92 €) ne sont pas dedans.
 - Aucun jumeau Amazon identifié pour ces sept fiches. Pour Le Massif, le jumeau n'a pas été trouvé, sans preuve qu'il n'existe pas (`Sourcing — tableau produits` l. 283). Le parcours 3 éléments est assemblé par nous.
 
 ### Identifiants
@@ -82,7 +82,7 @@ L'identifiant d'offre Merchant Center (forme `shopify_<pays>_<produit>_<variante
 | Griffoirs, hamac, planches, cactus, poteaux, herbe, jouet | marge de 7 à 46 € : le CPC du marché (0,29 à 0,89 €) mange la vente |
 | Nid fermé 99 € | +11 € seulement à 51 € de coût d'acquisition |
 | Sol-plafond 5 niveaux | 2 unités en stock |
-| 184 cm, trois 256 cm | jumeau fabricant sur Amazon FR, 40 à 70 € moins cher (décision 6) |
+| 184 cm, sol-plafond 252 et 256 cm | jumeau fabricant sur Amazon FR, 80 à 100 € moins cher (décision 6) |
 
 ## 4. Réglages de la campagne
 
@@ -119,13 +119,13 @@ L'identifiant d'offre Merchant Center (forme `shopify_<pays>_<produit>_<variante
 
 ```
 Tous les produits
-├── ID parcours pin 5 éléments        départ · plafond 1,13
+├── ID parcours pin 5 éléments        départ · plafond 1,03
 ├── ID parcours 3 éléments            départ · plafond 0,82
-├── ID ensemble noir                  départ · plafond 0,75
-├── ID ensemble bois clair            départ · plafond 0,75
-├── ID Le Massif                      départ · plafond 1,22
-├── ID arbre 170 cm                   départ · plafond 1,25
-├── ID compact                        départ · plafond 0,82
+├── ID ensemble noir                  départ · plafond 0,69
+├── ID ensemble bois clair            départ · plafond 0,69
+├── ID Le Massif                      départ · plafond 1,02
+├── ID arbre 170 cm                   départ · plafond 1,16
+├── ID compact                        départ · plafond 0,73
 └── Tout le reste                     EXCLU
 ```
 
@@ -235,7 +235,7 @@ Exigences, toutes vérifiées **avant** l'activation :
 | Search générique `arbre a chat` | non : acheteurs au prix, et chezchat a coupé après 19 mois |
 | Search sur la marque | quand « chateliers » aura son propre volume |
 | Performance Max | 15 conversions en 30 jours au minimum (plancher de la régie pour un ROAS cible), et un taux d'impression Search de 80 à 95 % selon le vault |
-| 184 cm, trois 256 cm | phase 2, si les arbres convertissent à notre prix |
+| 184 cm, sol-plafond 252 et 256 cm | phase 2, si les arbres convertissent à notre prix |
 | Réécriture des titres de flux (le libellé recherché en tête : « Le Massif · arbre à chat ») | hors test, jamais pendant une diffusion |
 | Prix barré du cactus base verte (= son coût d'achat, lisible dans le code public) | à corriger à part, avec l'accord de Raji |
 

@@ -6,7 +6,9 @@ Recopie de `Google Ads — Structure compte` § 3. Si la spec change, ce fichier
 change dans le meme commit, et test_google_ads_catalogue.py le confronte aux
 valeurs publiees dans la spec.
 
-Prix du 01/10/2026 (passe a x2,25, commit ea3d4f6). La marge se calcule au
+Prix du 01/10/2026 a 14 h, apres l'annulation de la hausse de reference
+(commits f6f1708, 12b51c5) : ceux du 29/09, sauf les deux ensembles muraux
+restes a 153 € depuis la passe a x2,25 (ea3d4f6). La marge se calcule au
 PIRE jour de la rotation des remises de commande (offres.py, ROTATION) : une
 commande d'une seule fiche perd 10 € des 120 €, 20 € des 200 €, 35 € des 300 €.
 Le plafond de CPC reste ainsi sur quel que soit le jour.
@@ -17,13 +19,13 @@ PALIERS_REMISE = ((300, 35), (200, 20), (120, 10))
 
 # handle, groupe, produit, variante, sku, prix, cout, port retour forfaitaire
 _LIGNES = [
-    ("parcours-mural-5-elements", "Muraux", 15867447705983, 58302478745983, "CHAT-M2-PARCOURS5", 169.00, 31.30, 15),
-    ("parcours-mural-3-elements", "Muraux", 15867447640447, 58302478680447, "CHAT-M1-PARCOURS3", 139.00, 32.11, 15),
+    ("parcours-mural-5-elements", "Muraux", 15867447705983, 58302478745983, "CHAT-M2-PARCOURS5", 149.00, 31.30, 15),
+    ("parcours-mural-3-elements", "Muraux", 15867447640447, 58302478680447, "CHAT-M1-PARCOURS3", 119.00, 32.11, 15),
     ("ensemble-mural-chat-5-pieces-noir", "Muraux", 15913806037375, 58553762251135, "CHAT-M4-MURAL5-NOIR", 153.00, 67.69, 15),
     ("ensemble-mural-chat-5-pieces-bois-clair", "Muraux", 15913805152639, 58553757598079, "CHAT-M4-MURAL5-CLAIR", 153.00, 67.69, 15),
-    ("le-massif", "Arbres", 15867385610623, 58302018912639, "CHAT-MASSIF-01", 259.00, 97.33, 30),
-    ("arbre-a-chat-170-cm-multi-niveaux", "Arbres", 15867446821247, 58302477205887, "CHAT-A2-170", 229.00, 65.60, 30),
-    ("arbre-a-chat-compact-2-configurations", "Arbres", 15867447017855, 58302477664639, "CHAT-A4-COMPACT", 149.00, 40.84, 30),
+    ("le-massif", "Arbres", 15867385610623, 58302018912639, "CHAT-MASSIF-01", 229.00, 97.33, 30),
+    ("arbre-a-chat-170-cm-multi-niveaux", "Arbres", 15867446821247, 58302477205887, "CHAT-A2-170", 199.00, 65.60, 30),
+    ("arbre-a-chat-compact-2-configurations", "Arbres", 15867447017855, 58302477664639, "CHAT-A4-COMPACT", 129.00, 40.84, 30),
 ]
 
 # Ecartes par decision (spec § 2, decision 6) : jamais dans le test 1.
