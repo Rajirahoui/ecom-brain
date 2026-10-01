@@ -64,11 +64,11 @@
         var s = Math.floor(reste / 1000);
         var j = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600);
         var m = Math.floor(s % 3600 / 60), sec = s % 60;
-        // Les secondes valent une pastille entiere. Sous 480 px elles sautent :
-        // le decompte reste lisible et le bandeau tient sur une seule ligne.
-        var etroit = window.innerWidth <= 480;
+        // Les secondes restent affichees en mobile : un decompte sans elles
+        // parait fige. Elles tiennent depuis que le texte du bandeau a sa
+        // version courte, qui a libere 133 px a 390 px.
         boite.innerHTML = (j > 0 ? pastille(j, 'j') : '') + pastille(h, 'h')
-          + pastille(m, 'm') + ((j > 0 || etroit) ? '' : pastille(sec, 's'));
+          + pastille(m, 'm') + (j > 0 ? '' : pastille(sec, 's'));
       }
       battre();
       setInterval(battre, 1000);
