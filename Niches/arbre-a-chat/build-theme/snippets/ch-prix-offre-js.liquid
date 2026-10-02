@@ -1,0 +1,50 @@
+{% comment %}
+  CHATELIERS - le JS du prix barre. Rendu une fois par section, APRES le script
+  qui definit window.chSetBase.
+
+  Bouton : barre de l'offre seulement quand le produit seul est selectionne
+  (chBaseCents egal au prix de la variante). ch-formules appelle chSetBase PUIS
+  reecrit .ch-cta-barre : on differe d'un tick, sinon la formule efface le barre
+  du produit seul. Le bump herbe a chat s'ajoute au total, barre comme remise.
+
+  Echeance : passee page ouverte ou servie depuis le cache, on retire barre,
+  ligne minuteur et barre du bouton, et le prix redevient le prix produit.
+{% endcomment %}
+<script>
+(function(){
+  var b = document.querySelector('.ch-prix-barre');
+  if (!b) return;
+  var seul = parseInt(b.getAttribute('data-ch-seul'), 10);
+  var montant = parseInt(b.getAttribute('data-ch-montant'), 10);
+  function fmt(c){ return (c / 100).toFixed(2).replace('.', ','); }
+  function vivant(){ var fin = Date.parse(b.getAttribute('data-ch-fin')); return !isNaN(fin) && fin > Date.now(); }
+  function bump(){
+    var x = document.querySelector('.ch-bump:checked');
+    return x ? parseInt(x.getAttribute('data-cents'), 10) : 0;
+  }
+  function majCta(){
+    if (!vivant() || (window.chBaseCents || 0) !== seul) return;
+    var total = seul + bump();
+    document.querySelectorAll('.ch-cta-barre').forEach(function(x){ x.textContent = fmt(total); x.hidden = false; });
+    document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = fmt(total - montant) + ' €'; });
+  }
+  function expirer(){
+    if (vivant()) return;
+    document.querySelectorAll('.ch-prix-barre, .ch-prix-offre-minuteur').forEach(function(e){ e.hidden = true; });
+    document.querySelectorAll('.ch-prix-actuel').forEach(function(e){ e.textContent = fmt(seul) + ' €'; });
+    if ((window.chBaseCents || 0) === seul) {
+      document.querySelectorAll('.ch-cta-barre').forEach(function(x){ x.hidden = true; });
+      document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = fmt(seul + bump()) + ' €'; });
+    }
+  }
+  var avant = window.chSetBase;
+  window.chSetBase = function(c){
+    if (avant) { avant(c); } else { window.chBaseCents = c; }
+    setTimeout(majCta, 0);
+  };
+  document.querySelectorAll('.ch-bump').forEach(function(x){ x.addEventListener('change', function(){ setTimeout(majCta, 0); }); });
+  window.chPrixOffre = { maj: function(){ majCta(); expirer(); } };
+  majCta();
+  setInterval(expirer, 15000);
+})();
+</script>

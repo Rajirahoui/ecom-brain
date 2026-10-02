@@ -1,0 +1,37 @@
+{% comment %}
+  CHATELIERS - le prix de la fiche, barre pendant l'offre du jour quand c'est permis.
+
+  Le barre doit etre le plus bas prix des 30 jours (code de la consommation,
+  art. L112-1-1). Le registre de barre.py en decide produit par produit : il
+  pose offre.barre_fin sur un produit eligible pour l'offre en cours. Ici on
+  ne fait que lire ce registre, jamais le deviner.
+
+  Barre si : interrupteur offre.barre_actif allume, offre en cours avec montant,
+  seuil et fin, fin future, barre_fin du produit egale a cette fin, variante
+  disponible et au moins egale au seuil. Sinon : le prix d'aujourd'hui, au
+  caractere pres.
+
+  Parametres :
+    product, variant
+    partie   'prix' (la ligne de prix) ou 'minuteur' (la ligne sous le prix)
+    taille   21 (ordinateur) ou 19 (mobile), taille du prix en px
+{% endcomment %}
+{%- assign ch_offre = shop.metafields.offre.courante.value -%}
+{%- assign ch_barre = false -%}
+{%- if shop.metafields.offre.barre_actif.value == true and ch_offre != blank and ch_offre.fin != blank and ch_offre.montant != blank and ch_offre.seuil != blank -%}
+  {%- assign ch_fin_ts = ch_offre.fin | date: '%s' | plus: 0 -%}
+  {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
+  {%- assign ch_seuil = ch_offre.seuil | times: 100 -%}
+  {%- assign ch_montant = ch_offre.montant | times: 100 -%}
+  {%- if ch_fin_ts > ch_now_ts and product.metafields.offre.barre_fin.value == ch_offre.fin and variant.available and variant.price >= ch_seuil -%}
+    {%- assign ch_barre = true -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if partie == 'minuteur' -%}
+  {%- if ch_barre -%}<div class="ch-prix-offre-minuteur">{%- render 'ch-minuteur', libelle: 'Offre du jour, fin dans', libelle_court: 'Fin dans' -%}</div>{%- endif -%}
+{%- elsif ch_barre -%}
+  {%- assign ch_apres = variant.price | minus: ch_montant -%}
+<s class="ch-prix-barre" data-ch-seuil="{{ ch_seuil }}" data-ch-montant="{{ ch_montant }}" data-ch-fin="{{ ch_offre.fin }}" data-ch-seul="{{ variant.price }}" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille | minus: 4 }}px; color: #8A7860; text-decoration-thickness: 1.5px;">{{ variant.price | money_without_currency }} €</s><span class="ch-prix-actuel" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ ch_apres | money_without_currency }} €</span>
+{%- else -%}
+<span style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
+{%- endif -%}

@@ -74,11 +74,12 @@
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
           
-          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 21px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
+          {%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'prix', taille: 21 -%}
           <span style="font-size: 14px; color: #8A7860;">TTC</span>
           <span style="font-size: 13px; color: #2B7A3F; font-weight: 600;">· {% if product.selected_or_first_available_variant.available %}Disponible{% else %}Bientôt de retour{% endif %}, livraison offerte en France</span>
           
         </div>
+        {%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'minuteur', taille: 21 -%}
         
       </div>
 
@@ -434,11 +435,12 @@ summary::-webkit-details-marker{display:none}
       <!-- Prix -->
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-          <span style="font-family: 'Young Serif', Georgia, serif; font-size: 19px; color: #2B1F14;">{{ product.selected_or_first_available_variant.price | money_without_currency }} €</span>
+          {%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'prix', taille: 19 -%}
           <span style="font-size: 14px; color: #8A7860;">TTC</span>
           
           <span style="font-size: 12.5px; color: #2B7A3F; font-weight: 600;">· {% if product.selected_or_first_available_variant.available %}Disponible{% else %}Bientôt de retour{% endif %}, livraison offerte</span>
         </div>
+        {%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'minuteur', taille: 21 -%}
         <div></div>
         
       </div>
@@ -851,6 +853,7 @@ summary::-webkit-details-marker{display:none}
 // sections/ch-header.liquid : un seul ecouteur submit pour toutes les fiches. Un second
 // ecouteur ici ajoutait le produit deux fois quand le bump etait coche.
 </script>
+{%- render 'ch-prix-offre-js' -%}
 
 {% schema %}
 { "name": "CH Fiche Le Massif", "settings": [
