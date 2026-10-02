@@ -65,6 +65,11 @@ Règles de décision : [[Google Ads — Structure compte]] § 5. Une ligne par d
 | 02/10/2026 | Page Confidentialité (RGPD) | rubrique « Cookies, mesure d'audience et publicité » publiée (ancre `#cookies`), date au 2 octobre 2026, texte validé par Raji. Coquille du gabarit restante : « France Aux fins » sans point (correction prête dans le script) | `politique_cookies.py` ; page servie |
 | 02/10/2026 | Politique Shopify du bandeau et du paiement | **gestion automatique conservée, décision de Raji** : texte générique, ni Google ni Clarity nommés, e-mail recollé « adressecontact ». Écart résiduel assumé | admin, Politiques |
 | 02/10/2026 | Non-régression consentement | harnais Google relancé après les changements : avant choix, après Accepter, après Refuser conformes | `verif_consent_google.py` |
+| 02/10/2026 | **Campagne créée, en veille** | « Shopping FR · Test 1 · Muraux et Arbres », **ID 24319157485**, Shopping standard, objectif Ventes (Achats par défaut du compte), CPC manuel, 20 € par jour, priorité faible, France en Présence, Réseau de Recherche Google seul (partenaires exclus), début le 3 octobre 2026 sans fin, AI Max désactivé, annonces politiques UE : non. Publiée par Raji, mise en veille aussitôt, relue « En veille » côté serveur | Google Ads, synthèse puis paramètres de la campagne ; `screenshots/google-ads-1` à `5` |
+| 02/10/2026 | Suffixe d'URL finale | `utm_source=google&utm_medium=cpc&utm_campaign=shopping_fr_test_1`, relu dans les paramètres | paramètres, options d'URL |
+| 02/10/2026 | Groupe d'annonces et arborescence | groupe « Muraux et Arbres », enchère par défaut 0,45 €. Sept nœuds par ID d'article : Le Massif, arbre 170 cm, compact **0,41 €** ; parcours 3 éléments, parcours pin, ensembles bois clair et bois foncé et noir **0,37 €**. **« Tout le reste » Exclu** : la création l'avait laissé inclus à 0,45 € (70 autres produits), corrigé avant toute diffusion | groupes de produits, relus ; `screenshots/google-ads-arborescence-2026-10-02.png` |
+| 02/10/2026 | Mots-clés exclus | **70** termes de la spec § 4, niveau campagne (« 1 à 10 sur 70 ») | mots-clés à exclure |
+| 02/10/2026 | Produits de la campagne | nos fiches : seuls motifs « Campagne en attente » et « Campagne mise en veille » ; produit hors test : « Groupe de produits ou de fiches exclu » en plus | onglet Produits |
 
 ## Pilotage
 
