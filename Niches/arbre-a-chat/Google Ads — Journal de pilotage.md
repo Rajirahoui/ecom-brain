@@ -3,7 +3,7 @@ type: journal
 title: "Google Ads : journal de pilotage"
 niche: arbre-a-chat
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-10-02
 tags: [ecom, google-ads, pilotage, arbre-a-chat]
 ---
 
@@ -37,6 +37,17 @@ Règles de décision : [[Google Ads — Structure compte]] § 5. Une ligne par d
 | 01/10/2026 | Titres du flux | parcours pin « Parcours mural pour chat en pin massif » ; parcours 3 « Parcours mural pour chat en bois, 3 éléments » ; ensembles « Ensemble mural chat 5 pièces, bois foncé et noir / bois clair » ; Massif « Le Massif : arbre à chat, 144 à 180 cm » ; 170 cm « Arbre à chat 170 cm multi-niveaux, sisal » ; compact « Petit arbre à chat compact, 2 configurations » | Merchant Center, fiches produit |
 | 01/10/2026 | Qualité de la boutique | « Bonne » ; images et frais de port « Exceptionnels » ; délai de livraison, fenêtre de retour et coût de retour **non renseignés** dans Merchant Center (services d'expédition et de retour sans délais ni politique) | Merchant Center, qualité de la boutique |
 | 01/10/2026 | CPC du marché | outil de planification, 39 requêtes : Muraux 0,37 €, Arbres 0,41 € (moyenne des fourchettes) ; requêtes bon marché : petit arbre a chat 0,06 à 0,25 €, escalier mural chat 0,06 à 0,42 €, poteau griffoir chat 0,07 à 0,28 € | `build-theme/kp-2026-10-01.json` |
+| 02/10/2026 | Démarches du compte | validation de l'annonceur : détails de l'organisation **vérifiés** ; annonces politiques UE : confirmé ; vérification Dun & Bradstreet : **recommandée, non obligatoire** (la voie classique, déjà faite, suffit), non lancée | Admin, récapitulatif des règles ; aide Google Ads « Tasks required for Advertiser verification » |
+| 02/10/2026 | Statut des 7 actions | Achat (principale) « Mauvaise configuration », info-bulle : aucune conversion sur 7 jours, jamais reçu de ping de balise. Ajout au panier « En attente de conversions ». Les 5 autres « Mauvaise configuration ». Lecture : sans campagne ni achat consenti, aucun statut ne peut passer au vert ; il ne prouve ni panne ni marche | Objectifs, Conversions, toutes les actions |
+| 02/10/2026 | Pings reçus | Page vue et Fiche produit : dernier ping le 30/09 ; Ajout au panier : actif et optimisé. **L'Achat n'a jamais émis un seul ping** | Diagnostic, suivi avancé des conversions |
+| 02/10/2026 | Commandes depuis la pose de l'app (17/09) | une seule : #1002 du 24/09, 49,90 €, sans parcours enregistré par Shopify. Lecture : cliente sans consentement, balise retenue, silence attendu. La preuve reste à faire par la commande test (spec § 6, point 4) | Admin API, `customerJourneySummary` |
+| 02/10/2026 | Suivi avancé des conversions | **actif**, posé par l'app : 4 actions diagnostiquées, 1 excellente (Ajout au panier), Début de paiement sans donnée récente, Page vue et Fiche produit sans donnée client (normal à ces étapes). Ciblage par liste de clients désactivé | Diagnostic ; app Google & YouTube, paramètres |
+| 02/10/2026 | Consentement côté Google Ads | données de balise sans signal marquées « non consenties » par défaut ; traitement restreint des données désactivé | Gestionnaire de données, paramètres de consentement |
+| 02/10/2026 | Produits associés | Merchant Center et Business Manager. **GA4 et Search Console non associés** | Gestionnaire de données |
+| 02/10/2026 | GA4 | **absent** : aucun compte Analytics sur le compte Google de l'app (écran « Commencer à mesurer »), aucune balise `G-` sur la page servie, aucun service Analytics dans l'app | analytics.google.com ; HTML de l'accueil ; app, Balises Google |
+| 02/10/2026 | Balises de l'app | `AW-18457515678` vers Google Ads 1320372327 ; `GT-TX2CHMQS` vers Merchant Center 5853117380 ; achat câblé sur `AW-18457515678/YIlYCI_Y8_ocEJ6tneFE` et `MC-1X64B1CEF2` ; aucune balise ajoutée à la main | HTML de l'accueil, `webPixelsConfigList` ; app, Balises Google |
+| 02/10/2026 | Politique de confidentialité | gabarit Shopify : ne nomme ni Google Ads, ni le suivi avancé (e-mail et téléphone hachés transmis à Google), ni Clarity. Écart avec le cerveau 01 § 6 tant que le suivi avancé reste actif | page servie `/policies/privacy-policy` |
+| 02/10/2026 | Lecture côté Shopify | sans UTM, un clic Shopping et un clic organique arrivent tous deux de google.com : Shopify ne les distingue pas. Suffixe d'URL finale à poser à la création de la campagne (tâche 9) | aide Shopify et Google Ads |
 
 ## Pilotage
 
