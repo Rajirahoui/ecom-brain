@@ -1,11 +1,11 @@
-# Encart offre du jour et relance panier abandonné, plan d'implémentation
+# Prix barré pendant l'offre du jour et relance panier abandonné, plan d'implémentation
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** sur chaque fiche dont le prix atteint le seuil de l'offre du jour, un encart dit le prix réel au panier avec le minuteur réel ; et un checkout abandonné reçoit un rappel à 10 minutes puis un code de 10 % à 24 heures.
+**Goal:** pendant l'offre du jour, chaque fiche éligible montre le prix habituel barré et le prix avec l'offre, avec le minuteur réel ; et un checkout abandonné reçoit un rappel à 10 minutes puis un code de 10 % à 24 heures.
 
 **Architecture:**
-- **Partie A, l'encart.** Le métachamp `offre.courante` gagne `montant` et `seuil`. Un snippet unique `ch-offre-fiche.liquid` le lit et rend l'encart, sans jamais barrer le prix. Un snippet JS unique le recalcule sur `window.chBaseCents`, le prix de ce que le bouton principal ajoute. Le tout est posé par substitution sur les fichiers tirés d'un thème dupliqué.
+- **Partie A, le barré.** Le métachamp `offre.courante` porte `montant` et `seuil`. Un registre produit par produit (`barre.py`) décide qui peut être barré : jamais dans les 30 jours d'une hausse ni d'un précédent passage, et rien si l'interrupteur boutique est coupé. Le moteur d'offres marque les produits éligibles à chaque pose. Un snippet unique `ch-prix-offre.liquid` lit ce registre et rend le barré ; hors barré, il rend le prix d'aujourd'hui au caractère près. Tout est posé par substitution sur les fichiers tirés d'un thème dupliqué.
 - **Partie B, la relance.** `code_relance.py` crée le code du mois (`OCTOBRE10`), non cumulable, avec une vraie date de fin. Un harnais Storefront prouve son comportement sur de vrais paniers. L'automatisation se configure dans l'admin Messaging (aucune API).
 
 **Tech Stack:** Python 3 (`shopify.py`, `pytest`), Liquid, JS vanilla, API Storefront (`cartCreate`), Playwright MCP pour l'admin et les tests navigateur, Artifact pour les maquettes.
@@ -17,9 +17,9 @@ Toutes les commandes se lancent depuis `Niches/arbre-a-chat/build-theme/`, sauf 
 ## Global Constraints
 
 - **Zéro tiret cadratin** dans tout fichier écrit : code, copy, vault, messages. `grep -c '—' <fichier>` rend 0 sur chaque fichier touché.
-- **Gate HALAL, veto absolu.** Le prix de la fiche n'est jamais barré par l'offre du jour. Minuteur et encart ne lisent que la date de fin réelle et disparaissent quand elle est passée. La seule date citée dans les emails est la fin réelle du code. Aucune rareté.
+- **Gate HALAL, veto absolu.** Un barré ne s'affiche que sur un produit marqué par le registre pour l'offre en cours : sa référence est toujours le plus bas prix des 30 jours. Minuteur et barré ne lisent que la date de fin réelle et disparaissent quand elle est passée. La seule date citée dans les emails est la fin réelle du code. Aucune rareté.
 - **Plancher de marge x2** après remise, sur le coût réel. Le code 10 % ne se cumule avec rien. Les produits sous x2,2222 (soit 2 / 0,9) sont exclus du code.
-- **Maquettes validées par Raji avant tout push** de l'encart sur un thème (tâche 3).
+- **Maquettes validées par Raji avant tout push** sur un thème : version 2 (barré + ligne minuteur), validée le 02/10, `https://claude.ai/artifact/Vw3ATZoxXxcFJcJtbm2i3A`.
 - **Cible des pushes : le thème dupliqué**, jamais MAIN, jusqu'au GO explicite de Raji.
 - **Ne jamais régénérer une section par un générateur** (`build_*.py`). On tire le fichier du thème, on le patche par substitution, on le repousse.
 - `themeDuplicate` est asynchrone : `dupliquer_theme.py` attend la fin de la copie et compare la liste des fichiers.
@@ -27,15 +27,16 @@ Toutes les commandes se lancent depuis `Niches/arbre-a-chat/build-theme/`, sauf 
 - Si un push ne se voit pas sur le storefront, **repousser le même fichier**.
 - Seuls `cart.js`, l'API Storefront et le checkout font foi pour une remise, jamais le schéma ni l'affichage.
 - `test_offres.py` et `verif_offres.py` portent des modifications non commitées d'une session précédente : **ce plan ne les touche pas**. Les nouveaux tests vont dans des fichiers neufs.
-- Tests : `python3 -m pytest <fichier> -q`.
+- Tests : `$V/bin/python -m pytest <fichier> -q`, `$V` étant le venv du scratchpad (pytest absent du Python 3.14 de Homebrew).
+- **Les offres, c'est Raji qui les relance** : aucune pose d'offre sans son ordre.
 
 ## Review Focus
 
-1. **Page servie depuis le cache après l'échéance**, ou restée ouverte au passage de l'heure : l'encart doit disparaître côté navigateur. Test Playwright dans la tâche 5, étape 9.
-2. **Poteau de rechange dont la variante franchit le seuil** (19,90 € à 180 €) : l'encart apparaît, son prix suit, puis disparaît au retour. Test Playwright dans la tâche 5, étape 9.
-3. **Métachamp à l'ancien format**, sans `montant` ni `seuil` (rotation relancée par un script plus ancien) : aucun encart, aucune erreur Liquid. Test de fixture dans la tâche 4.
-4. **Code 10 % avec un panier qui déclenche l'offre du jour** : Shopify ne doit pas appliquer les deux, et aucun panier ne doit descendre sous x2. Test Storefront dans la tâche 7.
-5. **Email 2 envoyé à quelqu'un qui a commandé entre-temps** : chaque email doit être précédé de la condition « checkout non complété ». Contrôle de lecture du workflow dans la tâche 9, étape 6.
+1. **Page servie depuis le cache après l'échéance**, ou restée ouverte au passage de l'heure : barré, ligne minuteur et barré du bouton doivent disparaître côté navigateur, et le prix redevenir le prix produit. Test Playwright dans la tâche 6, étape 9.
+2. **Formule choisie puis retour au produit seul** : `ch-formules` réécrit le bouton après `chSetBase`, le barré de l'offre ne doit ni rester sur la formule ni manquer au retour. Test Playwright dans la tâche 6, étape 9.
+3. **Produit monté le 01/10, au-dessus du seuil** : aucun barré avant le 31/10. Test unitaire dans la tâche 4 et témoin négatif sur page servie dans la tâche 6, étape 8.
+4. **Code 10 % avec un panier qui déclenche l'offre du jour** : Shopify ne doit pas appliquer les deux, et aucun panier ne doit descendre sous x2. Test Storefront dans la tâche 8.
+5. **Email 2 envoyé à quelqu'un qui a commandé entre-temps** : chaque email doit être précédé de la condition « checkout non complété ». Contrôle de lecture du workflow dans la tâche 10, étape 6.
 
 ---
 
@@ -46,18 +47,21 @@ Toutes les commandes se lancent depuis `Niches/arbre-a-chat/build-theme/`, sauf 
 | Fichier | Responsabilité |
 |---|---|
 | `test_metachamp_offre.py` | tests de `valeur_metachamp` et `completer_metachamp` |
-| `verif_encart.py` | harnais de l'encart sur page servie (live ou aperçu) |
-| `test_verif_encart.py` | tests du harnais sur fixtures HTML |
-| `poser_offre_fiche.py` | patch par substitution des deux sections fiche |
+| `barre.py` | registre du prix barré : éligibilité, initialisation, marquage, interrupteur |
+| `test_barre.py` | tests du registre |
+| `verif_barre.py` | harnais du barré sur page servie (live ou aperçu) |
+| `test_verif_barre.py` | tests du harnais sur fixtures HTML |
+| `poser_prix_offre.py` | patch par substitution des deux sections fiche |
 | `code_relance.py` | création idempotente du code du mois |
 | `test_code_relance.py` | tests du code (nom, date de fin, exclusions, payload) |
 | `verif_relance_panier.py` | paniers Storefront réels avec et sans code |
 | `test_verif_relance_panier.py` | tests de la lecture d'un panier Storefront |
 
-**Créés dans le thème dupliqué :** `snippets/ch-offre-fiche.liquid`, `snippets/ch-offre-fiche-js.liquid`.
+**Créés dans le thème dupliqué :** `snippets/ch-prix-offre.liquid`, `snippets/ch-prix-offre-js.liquid`.
 
 **Modifiés :**
-- `offres.py` : extraction de `valeur_metachamp`, ajout de `completer_metachamp` et de la commande `metachamp`.
+- `offres.py` : extraction de `valeur_metachamp`, ajout de `completer_metachamp` et de la commande `metachamp` ; `appliquer` appelle le marquage du registre.
+- `prix_marge.py` : pose `offre.libre_des` sur chaque produit monté.
 - `sections/ch-fiche-produit.liquid` et `sections/ch-fiche.liquid` : tirés du thème dupliqué, patchés.
 
 **Créés dans le vault :** `Niches/arbre-a-chat/Relance panier, emails (2026-10-02).md`.
@@ -287,7 +291,7 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
   - le choix de Raji entre les variantes de couleur ;
   - le libellé exact retenu.
 
-  La tâche 5 code exactement ce qui est validé ici.
+  La tâche 6 code exactement ce qui est validé ici.
 
 - [ ] **Étape 1 : charger le skill `artifact-design`**, puis relever les vrais tokens du store dans `sections/ch-fiche-produit.liquid` :
   - fond `#FDFBF7` ;
@@ -334,151 +338,498 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 
 ---
 
-### Task 4 : le harnais de l'encart
+### Task 4 : le registre du prix barré
 
 **Files:**
-- Create: `verif_encart.py`
-- Test: `test_verif_encart.py`
+- Create: `barre.py`
+- Test: `test_barre.py`
+- Modify: `offres.py` (fonction `appliquer`), `prix_marge.py` (fonction `ecrire`)
 
 **Interfaces:**
-- Consumes: `verif_gmc_prix.ouvreur()`, `charger(ouvre, url)`, `theme_rendu(html)`, `BASE` ; `verif_offres.offre_en_base()`.
+- Consumes: `offres.valeur_metachamp`, `verif_offres.offre_en_base()`, `snapshot-offres-2026-09-30.json`.
 - Produces:
-  - `encarts(html) -> list[dict]`, chaque dict portant `cache: bool`, `seuil: int`, `montant: int`, `fin: str` et `prix: str` (centimes et texte tels que rendus) ;
-  - `controles_encart(html, meta, prix_cents) -> generator[(str, bool)]` ;
-  - CLI `python3 verif_encart.py <handle> [--theme <id>]`.
+  - `libre(libre_des: str | None, aujourd_hui: date) -> bool` ;
+  - `a_marquer(produits: list[dict], seuil: int, fin: str, aujourd_hui: date, fin_remplacee: str | None = None) -> list[tuple[str, str, str]]`, qui rend `(product_id, barre_fin, libre_des)`. Chaque produit est un dict `{"id", "handle", "prix_max", "libre_des", "barre_fin"}` ;
+  - `montes(avant: dict, apres: dict) -> list[str]`, sur des dicts `{handle: {variant_id: prix}}` ;
+  - `libre_apres_hausse(jour: date) -> str` ;
+  - `marquer(offre: dict, fin: str, fin_remplacee: str | None = None, sec: bool = False) -> list` (ne fait rien si l'interrupteur est coupé) ;
+  - `interrupteur() -> bool` ;
+  - CLI `python3 barre.py etat | initialiser [--ecrire] | marquer [--ecrire] | --allumer | --couper`.
 
-  Contrat HTML que la tâche 5 doit respecter :
-  - racine `<div class="ch-offre-fiche" data-ch-seuil="12000" data-ch-montant="1000" data-ch-fin="..." [hidden]>` ;
-  - prix dans `<strong class="ch-offre-prix">189,00 €</strong>` ;
-  - fermeture balisée `<!-- /ch-offre-fiche -->`.
+  Métachamps, tous en `single_line_text_field` pour une égalité de chaîne exacte côté Liquid :
+  - produit `offre.libre_des` (AAAA-MM-JJ) ;
+  - produit `offre.barre_fin` (la chaîne `fin` de l'offre, mot pour mot) ;
+  - boutique `offre.barre_actif` (type `boolean`).
 
 - [ ] **Étape 1 : écrire les tests qui échouent**
 
-`test_verif_encart.py` :
+`test_barre.py` :
 ```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Le harnais de l'encart offre du jour, sur fixtures.
+"""Le registre du prix barre.
 
-L'encart dit un prix au panier. S'il se montre sous le seuil, apres l'echeance,
-ou avec un montant faux, il ment : chaque test ci-dessous fixe un de ces cas.
+Le prix barre doit etre le plus bas prix des 30 jours precedents (code de la
+consommation, art. L112-1-1). Chaque test fixe une facon de le violer : barrer
+un produit monte depuis moins de 30 jours, ou barrer deux fois de suite le meme
+produit alors que le prix remise du premier passage est devenu la reference.
 """
 import datetime as dt
-import json
 
-from verif_encart import controles_encart, encarts
+from barre import a_marquer, libre, libre_apres_hausse, montes
 
-
-def _fin(heures):
-    return (dt.datetime.now().astimezone() + dt.timedelta(hours=heures)).isoformat(timespec="seconds")
+FIN = "2026-10-03T22:14:00+02:00"
+AUJ = dt.date(2026, 10, 2)
 
 
-def _meta(fin, montant=10, seuil=120):
-    v = {"cle": "dix-des-cent-vingt", "fin": fin, "bandeau": "10 € DE REMISE DÈS 120 € D'ACHAT"}
-    if montant is not None:
-        v["montant"] = montant
-    if seuil is not None:
-        v["seuil"] = seuil
-    return {"type": "json", "value": json.dumps(v, ensure_ascii=False)}
+def _p(handle, prix_max, libre_des=None, barre_fin=None):
+    return {"id": f"gid://shopify/Product/{handle}", "handle": handle,
+            "prix_max": prix_max, "libre_des": libre_des, "barre_fin": barre_fin}
 
 
-def _encart(fin, prix="189,00 €", cache=False):
-    h = " hidden" if cache else ""
-    return (
-        f'<div class="ch-offre-fiche" data-ch-seuil="12000" data-ch-montant="1000" '
-        f'data-ch-fin="{fin}"{h}><div>Avec l\'offre du jour : '
-        f'<strong class="ch-offre-prix">{prix}</strong></div></div><!-- /ch-offre-fiche -->'
-    )
+def test_sans_date_le_produit_est_libre():
+    assert libre(None, AUJ) is True
 
 
-def test_lit_un_encart_visible_et_ses_donnees():
-    fin = _fin(3)
-    e = encarts("<p>x</p>" + _encart(fin))
-    assert e == [{"cache": False, "seuil": 12000, "montant": 1000, "fin": fin, "prix": "189,00 €"}]
+def test_avant_la_date_le_produit_n_est_pas_libre():
+    assert libre("2026-10-31", AUJ) is False
 
 
-def test_lit_un_encart_cache():
-    assert encarts(_encart(_fin(3), cache=True))[0]["cache"] is True
+def test_le_jour_meme_le_produit_est_libre():
+    assert libre("2026-10-31", dt.date(2026, 10, 31)) is True
 
 
-def test_prix_au_dessus_du_seuil_encart_visible_et_juste():
-    fin = _fin(3)
-    res = dict(controles_encart(_encart(fin) * 2, _meta(fin), 19900))
-    assert all(res.values()), res
+def test_un_produit_libre_au_dessus_du_seuil_est_marque_pour_30_jours():
+    m = a_marquer([_p("le-massif", 229)], 200, FIN, AUJ)
+    assert m == [("gid://shopify/Product/le-massif", FIN, "2026-11-02")]
 
 
-def test_un_montant_faux_est_vu():
-    fin = _fin(3)
-    res = dict(controles_encart(_encart(fin, prix="179,00 €"), _meta(fin), 19900))
-    assert res["le prix de chaque encart visible vaut le prix moins le montant"] is False
+def test_sous_le_seuil_rien():
+    assert a_marquer([_p("arbre-170", 199)], 200, FIN, AUJ) == []
 
 
-def test_sous_le_seuil_un_encart_visible_est_une_faute():
-    fin = _fin(3)
-    res = dict(controles_encart(_encart(fin, prix="89,00 €"), _meta(fin), 9900))
-    assert res["sous le seuil, aucun encart visible"] is False
+def test_egal_au_seuil_marque():
+    assert len(a_marquer([_p("x", 200)], 200, FIN, AUJ)) == 1
 
 
-def test_sous_le_seuil_un_encart_cache_est_permis():
-    fin = _fin(3)
-    res = dict(controles_encart(_encart(fin, cache=True), _meta(fin), 9900))
-    assert res["sous le seuil, aucun encart visible"] is True
+def test_un_produit_monte_il_y_a_moins_de_30_jours_n_est_pas_marque():
+    assert a_marquer([_p("arbre-184", 199, libre_des="2026-10-31")], 120, FIN, AUJ) == []
 
 
-def test_prix_egal_au_seuil_l_encart_se_montre():
-    fin = _fin(3)
-    res = dict(controles_encart(_encart(fin, prix="110,00 €"), _meta(fin), 12000))
-    assert res["au moins un encart visible"] is True
+def test_un_produit_barre_il_y_a_moins_de_30_jours_n_est_pas_remarque():
+    deja = _p("le-massif", 229, libre_des="2026-11-01", barre_fin="2026-10-02T22:14:00+02:00")
+    assert a_marquer([deja], 200, FIN, AUJ) == []
 
 
-def test_echeance_passee_aucun_encart_meme_cache():
-    fin = _fin(-1)
-    res = dict(controles_encart(_encart(fin, cache=True), _meta(fin), 19900))
-    assert res["echeance passee, aucun encart rendu"] is False
+def test_la_repose_de_la_meme_offre_reporte_la_marque():
+    # Relance le meme jour : l'offre remplacee avait marque ce produit. Il garde
+    # son barre sur la nouvelle fin, sans consommer un second passage.
+    ancienne = "2026-10-03T21:00:00+02:00"
+    deja = _p("le-massif", 229, libre_des="2026-11-02", barre_fin=ancienne)
+    m = a_marquer([deja], 200, FIN, AUJ, fin_remplacee=ancienne)
+    assert m == [("gid://shopify/Product/le-massif", FIN, "2026-11-02")]
 
 
-def test_metachamp_ancien_format_aucun_encart():
-    # Review Focus 3 : rotation relancee par un script sans montant ni seuil.
-    fin = _fin(3)
-    res = dict(controles_encart(_encart(fin), _meta(fin, montant=None, seuil=None), 19900))
-    assert res["metachamp sans montant ou seuil, aucun encart rendu"] is False
-    res = dict(controles_encart("<p>rien</p>", _meta(fin, montant=None, seuil=None), 19900))
-    assert res["metachamp sans montant ou seuil, aucun encart rendu"] is True
+def test_montes_compare_variante_par_variante():
+    avant = {"a": {"v1": 169.0}, "b": {"v2": 89.9, "v3": 19.9}, "c": {"v4": 229.0}}
+    apres = {"a": {"v1": 199.0}, "b": {"v2": 90.9, "v3": 19.9}, "c": {"v4": 229.0}}
+    assert montes(avant, apres) == ["a", "b"]
 
 
-def test_metachamp_absent_aucun_encart():
-    res = dict(controles_encart("<p>rien</p>", None, 19900))
-    assert res == {"metachamp absent, aucun encart rendu": True}
+def test_une_baisse_n_est_pas_une_hausse():
+    assert montes({"m": {"v": 249.0}}, {"m": {"v": 229.0}}) == []
 
 
-def test_la_date_de_l_encart_est_celle_du_metachamp():
-    fin, autre = _fin(3), _fin(5)
-    res = dict(controles_encart(_encart(autre), _meta(fin), 19900))
-    assert res["la date de chaque encart est celle du metachamp"] is False
+def test_un_produit_absent_du_releve_n_est_pas_compte_monte():
+    assert montes({}, {"neuf": {"v": 50.0}}) == []
+
+
+def test_apres_une_hausse_le_barre_attend_30_jours():
+    assert libre_apres_hausse(dt.date(2026, 10, 1)) == "2026-10-31"
 ```
 
 - [ ] **Étape 2 : lancer, ils échouent**
 
-Run: `python3 -m pytest test_verif_encart.py -q`
-Expected: FAIL, `ModuleNotFoundError: No module named 'verif_encart'`.
+Run: `$V/bin/python -m pytest test_barre.py -q` (`$V` = le venv du scratchpad, voir le journal)
+Expected: FAIL, `ModuleNotFoundError: No module named 'barre'`.
 
-- [ ] **Étape 3 : écrire `verif_encart.py`**
+- [ ] **Étape 3 : écrire `barre.py`**
 
 ```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Harnais de l'encart offre du jour sur la fiche.
+"""Le registre du prix barre, produit par produit.
 
-L'encart dit le prix au panier quand le produit seul atteint le seuil. Il ment
-s'il se montre sous le seuil, apres l'echeance, avec un montant faux, ou si le
-metachamp ne porte pas de quoi le calculer.
+Le prix barre doit etre le plus bas prix pratique pendant les 30 jours
+precedents (code de la consommation, art. L112-1-1). Deux facons de le violer,
+et ce registre ferme les deux :
+  1. barrer un produit dont le prix a monte depuis moins de 30 jours ;
+  2. barrer un produit deja barre il y a moins de 30 jours : le prix remise du
+     premier passage est devenu sa reference.
 
-Apercu : le porte-cookies pose le cookie sur la racine avec ?preview_theme_id=,
-puis la fiche est lue avec le meme porte-cookies et doit declarer cet id dans
-Shopify.theme, sinon on lit le theme en ligne sans le savoir.
+Metachamps produit (texte, egalite exacte cote Liquid) :
+  offre.libre_des   AAAA-MM-JJ, le barre ne peut pas commencer avant
+  offre.barre_fin   la fin de l'offre pendant laquelle le produit est barre
+Metachamp boutique :
+  offre.barre_actif booleen, l'interrupteur. Coupe : aucun barre, aucun marquage.
 
-Usage : python3 verif_encart.py arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac
-        python3 verif_encart.py <handle> --theme 200899985791
+Usage : python3 barre.py etat
+        python3 barre.py initialiser [--ecrire]   produits montes depuis le 30/09
+        python3 barre.py marquer [--ecrire]       marque pour l'offre en cours
+        python3 barre.py --allumer | --couper
+"""
+import datetime as dt
+import json
+import sys
+
+sys.path.insert(0, ".")
+
+DELAI = 30
+RELEVE = "snapshot-offres-2026-09-30.json"
+LIBRE_INITIAL = "2026-10-31"  # 30 jours apres la hausse du 01/10
+
+
+def libre(libre_des, aujourd_hui):
+    if not libre_des:
+        return True
+    return dt.date.fromisoformat(libre_des) <= aujourd_hui
+
+
+def libre_apres_hausse(jour):
+    return (jour + dt.timedelta(days=DELAI)).isoformat()
+
+
+def a_marquer(produits, seuil, fin, aujourd_hui, fin_remplacee=None):
+    nouveau = (dt.datetime.fromisoformat(fin).date() + dt.timedelta(days=DELAI)).isoformat()
+    out = []
+    for p in produits:
+        if p["prix_max"] < seuil:
+            continue
+        reporte = fin_remplacee is not None and p.get("barre_fin") == fin_remplacee
+        if reporte or libre(p.get("libre_des"), aujourd_hui):
+            out.append((p["id"], fin, nouveau))
+    return out
+
+
+def montes(avant, apres):
+    return sorted(
+        h for h, variantes in apres.items()
+        if h in avant and any(prix > avant[h].get(vid, prix) for vid, prix in variantes.items())
+    )
+
+
+# ---- lecture et ecriture chez Shopify ----
+
+def produits_actifs():
+    from shopify import gql
+
+    r = gql('{products(first:100,query:"status:active"){nodes{id handle '
+            'priceRangeV2{maxVariantPrice{amount}} '
+            'libre:metafield(namespace:"offre",key:"libre_des"){value} '
+            'fin:metafield(namespace:"offre",key:"barre_fin"){value} '
+            'variants(first:50){nodes{id price}}}}}')
+    out = []
+    for n in r["data"]["products"]["nodes"]:
+        out.append({
+            "id": n["id"], "handle": n["handle"],
+            "prix_max": float(n["priceRangeV2"]["maxVariantPrice"]["amount"]),
+            "libre_des": (n["libre"] or {}).get("value"),
+            "barre_fin": (n["fin"] or {}).get("value"),
+            "variantes": {v["id"]: float(v["price"]) for v in n["variants"]["nodes"]},
+        })
+    return out
+
+
+def ecrire(champs):
+    """champs : liste de (owner_id, cle, type, valeur). Par lots de 25 (limite Shopify)."""
+    from shopify import gql
+
+    for i in range(0, len(champs), 25):
+        lot = [{"ownerId": o, "namespace": "offre", "key": k, "type": t, "value": v}
+               for o, k, t, v in champs[i:i + 25]]
+        r = gql("mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m)"
+                "{userErrors{field message}}}", {"m": lot})["data"]["metafieldsSet"]
+        if r["userErrors"]:
+            raise SystemExit(f"metachamps refuses : {r['userErrors']}")
+
+
+def interrupteur():
+    from shopify import gql
+
+    m = gql('{shop{metafield(namespace:"offre",key:"barre_actif"){value}}}')["data"]["shop"]["metafield"]
+    return bool(m) and m["value"] == "true"
+
+
+def basculer(etat):
+    from shopify import gql
+
+    boutique = gql("{shop{id}}")["data"]["shop"]["id"]
+    ecrire([(boutique, "barre_actif", "boolean", "true" if etat else "false")])
+    print(f"interrupteur du barre : {'ALLUME' if etat else 'COUPE'}")
+
+
+def marquer(offre, fin, fin_remplacee=None, sec=False):
+    """Marque les produits eligibles pour l'offre posee. Rien si l'interrupteur est coupe :
+    un barre qui ne s'affiche pas ne doit pas consommer la fenetre de 30 jours."""
+    if not interrupteur():
+        print("  interrupteur coupe : aucun produit marque")
+        return []
+    produits = produits_actifs()
+    marques = a_marquer(produits, offre["seuil"], fin, dt.date.today(), fin_remplacee)
+    noms = {p["id"]: p["handle"] for p in produits}
+    for pid, _, libre_des in marques:
+        print(f"  barre : {noms[pid]} (libre de nouveau le {libre_des})")
+    if not marques:
+        print("  aucun produit eligible au barre pour cette offre")
+    if sec or not marques:
+        return marques
+    champs = []
+    for pid, barre_fin, libre_des in marques:
+        champs += [(pid, "barre_fin", "single_line_text_field", barre_fin),
+                   (pid, "libre_des", "single_line_text_field", libre_des)]
+    ecrire(champs)
+    return marques
+
+
+def initialiser(sec=True):
+    avant = {}
+    for p in json.load(open(RELEVE))["produits"]:
+        avant[p["handle"]] = {v["id"]: float(v["price"]) for v in p["variants"]["nodes"]}
+    produits = produits_actifs()
+    apres = {p["handle"]: p["variantes"] for p in produits}
+    liste = montes(avant, apres)
+    print(f"{len(liste)} produits montes depuis le releve du 30/09, barre libre le {LIBRE_INITIAL} :")
+    for h in liste:
+        print(f"  {h}")
+    if sec:
+        print("\na blanc. Relancer avec --ecrire.")
+        return liste
+    ids = {p["handle"]: p["id"] for p in produits}
+    ecrire([(ids[h], "libre_des", "single_line_text_field", LIBRE_INITIAL) for h in liste])
+    print("ecrit")
+    return liste
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if "--allumer" in a:
+        basculer(True)
+    elif "--couper" in a:
+        basculer(False)
+    elif a[:1] == ["initialiser"]:
+        initialiser(sec="--ecrire" not in a)
+    elif a[:1] == ["marquer"]:
+        from offres import ROTATION
+        from verif_offres import offre_en_base
+
+        val = json.loads(offre_en_base()["value"])
+        offre = next(o for o in ROTATION if o["cle"] == val["cle"])
+        marquer(offre, val["fin"], fin_remplacee=val["fin"], sec="--ecrire" not in a)
+    elif a[:1] == ["etat"]:
+        print(f"interrupteur : {'allume' if interrupteur() else 'coupe'}")
+        for p in produits_actifs():
+            if p["libre_des"] or p["barre_fin"]:
+                print(f"  {p['handle']:55} libre_des {p['libre_des']}  barre_fin {p['barre_fin']}")
+    else:
+        raise SystemExit(__doc__)
+```
+
+`marquer` en CLI passe `fin_remplacee=val["fin"]` : relancer `marquer` sur l'offre en cours est idempotent, les produits déjà marqués pour cette fin le restent.
+
+- [ ] **Étape 4 : lancer, ils passent**
+
+Run: `$V/bin/python -m pytest test_barre.py -q`
+Expected: 13 passed.
+
+- [ ] **Étape 5 : brancher le marquage dans `appliquer` et la date de hausse dans `prix_marge.py`**
+
+Dans `offres.py`, fonction `appliquer` :
+- juste après `anciennes = offres_posees()`, ajouter :
+```python
+    from verif_offres import offre_en_base
+
+    meta_avant = offre_en_base()
+    fin_remplacee = json.loads(meta_avant["value"]).get("fin") if meta_avant else None
+```
+- juste après `ecrire_metachamp(valeur)`, ajouter :
+```python
+    from barre import marquer
+
+    marquer(offre, fin, fin_remplacee=fin_remplacee)
+```
+
+Dans `prix_marge.py`, fonction `ecrire`, dans la branche `else:` qui imprime la réussite, ajouter après le `print` :
+```python
+            from barre import libre_apres_hausse
+            import datetime as dt
+
+            gql("mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}",
+                {"m": [{"ownerId": p["id"], "namespace": "offre", "key": "libre_des",
+                        "type": "single_line_text_field",
+                        "value": libre_apres_hausse(dt.date.today())}]})
+```
+
+Run: `$V/bin/python -m pytest test_barre.py test_metachamp_offre.py test_offres.py test_prix_marge.py -q`
+Expected: tout passe.
+
+- [ ] **Étape 6 : initialiser le registre, interrupteur coupé**
+
+Run: `python3 barre.py initialiser`
+Expected : 10 produits.
+- l'arbre 184 cm ;
+- les 3 sol-plafond (252 vert, 252 brun, 256 beige) ;
+- les 2 ensembles muraux 5 pièces ;
+- les 4 poteaux de rechange ;
+- plus d'éventuels produits sous 120 € montés le 01/10 (griffoir vertical, planche lot de 2…). Ceux-là sont légitimes : ils montent aussi.
+
+Puis `python3 barre.py initialiser --ecrire` et `python3 barre.py etat`.
+Expected: `interrupteur : coupe` (absent vaut coupé), chaque produit monté avec `libre_des 2026-10-31`.
+
+- [ ] **Étape 7 : commit**
+
+```bash
+grep -c '—' barre.py test_barre.py offres.py prix_marge.py
+git add barre.py test_barre.py offres.py prix_marge.py
+git commit -m "feat(arbre-a-chat): registre du prix barre, 30 jours apres une hausse ou un passage
+
+Le barre doit etre le plus bas prix des 30 jours. Le registre bloque les
+produits montes le 01/10 jusqu'au 31/10, et un produit deja barre pendant
+30 jours. Interrupteur boutique : coupe, rien ne s'affiche ni ne se consomme.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
+```
+
+---
+
+### Task 5 : le harnais du barré
+
+**Files:**
+- Create: `verif_barre.py`
+- Test: `test_verif_barre.py`
+
+**Interfaces:**
+- Consumes: `verif_gmc_prix.ouvreur`, `charger`, `theme_rendu`, `BASE` ; `verif_offres.offre_en_base` ; `barre.interrupteur`.
+- Produces:
+  - `barres(html) -> list[dict]`, chaque dict portant `barre: str`, `actuel: str`, `fin: str`, `seuil: int` et `montant: int` ;
+  - `prix_jsonld(html) -> list[str]` ;
+  - `controles_barre(html, attendu: bool, prix_cents: int, montant_cents: int, fin: str | None) -> generator[(str, bool)]` ;
+  - CLI `python3 verif_barre.py <handle> [--theme <id>]`.
+
+  Contrat HTML que la tâche 6 doit respecter :
+  - barré `<s class="ch-prix-barre" data-ch-seuil="20000" data-ch-montant="2000" data-ch-fin="..." data-ch-seul="22900" ...>229,00 €</s>` ;
+  - immédiatement suivi de `<span class="ch-prix-actuel" ...>209,00 €</span>` ;
+  - ligne minuteur `<div class="ch-prix-offre-minuteur" ...>`.
+
+- [ ] **Étape 1 : écrire les tests qui échouent**
+
+`test_verif_barre.py` :
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Le harnais du prix barre, sur fixtures.
+
+Un barre ment s'il apparait sur un produit non eligible, s'il annonce un
+montant faux, s'il survit a l'echeance, ou si les donnees structurees suivent
+le prix remise au lieu du prix produit que le flux Google porte.
+"""
+import datetime as dt
+
+from verif_barre import barres, controles_barre, prix_jsonld
+
+
+def _fin(h):
+    return (dt.datetime.now().astimezone() + dt.timedelta(hours=h)).isoformat(timespec="seconds")
+
+
+def _page(fin, barre="229,00 €", actuel="209,00 €", ld="229.00", avec_barre=True):
+    b = (f'<s class="ch-prix-barre" data-ch-seuil="20000" data-ch-montant="2000" '
+         f'data-ch-fin="{fin}" data-ch-seul="22900" style="x">{barre}</s>'
+         f'<span class="ch-prix-actuel" style="y">{actuel}</span>') if avec_barre else (
+         '<span style="font-size: 21px;">229,00 €</span>')
+    return (f'<div data-ch-bloc="prix">{b}</div>'
+            f'<script type="application/ld+json">{{"@type":"Product","offers":{{"price":"{ld}"}}}}</script>')
+
+
+def test_lit_le_barre_et_le_prix_d_a_cote():
+    fin = _fin(3)
+    assert barres(_page(fin)) == [{"barre": "229,00 €", "actuel": "209,00 €", "fin": fin,
+                                   "seuil": 20000, "montant": 2000}]
+
+
+def test_lit_le_prix_des_donnees_structurees():
+    assert prix_jsonld(_page(_fin(3))) == ["229.00"]
+
+
+def test_produit_eligible_barre_juste():
+    fin = _fin(3)
+    res = dict(controles_barre(_page(fin), True, 22900, 2000, fin))
+    assert all(res.values()), res
+
+
+def test_montant_faux_vu():
+    fin = _fin(3)
+    res = dict(controles_barre(_page(fin, actuel="219,00 €"), True, 22900, 2000, fin))
+    assert res["le prix a cote du barre vaut le prix moins le montant"] is False
+
+
+def test_barre_qui_n_est_pas_le_prix_produit_vu():
+    fin = _fin(3)
+    res = dict(controles_barre(_page(fin, barre="249,00 €"), True, 22900, 2000, fin))
+    assert res["le barre est le prix produit"] is False
+
+
+def test_donnees_structurees_au_prix_remise_vues():
+    fin = _fin(3)
+    res = dict(controles_barre(_page(fin, ld="209.00"), True, 22900, 2000, fin))
+    assert res["les donnees structurees gardent le prix produit"] is False
+
+
+def test_produit_non_eligible_ne_doit_pas_etre_barre():
+    fin = _fin(3)
+    res = dict(controles_barre(_page(fin), False, 22900, 2000, fin))
+    assert res["produit non eligible, aucun barre"] is False
+
+
+def test_produit_non_eligible_sans_barre_vert():
+    res = dict(controles_barre(_page(_fin(3), avec_barre=False), False, 22900, 2000, None))
+    assert all(res.values()), res
+
+
+def test_eligible_mais_barre_absent_vu():
+    fin = _fin(3)
+    res = dict(controles_barre(_page(fin, avec_barre=False), True, 22900, 2000, fin))
+    assert res["un barre est rendu"] is False
+
+
+def test_date_du_barre_differente_de_l_offre_vue():
+    fin, autre = _fin(3), _fin(5)
+    res = dict(controles_barre(_page(autre), True, 22900, 2000, fin))
+    assert res["la date du barre est celle de l'offre"] is False
+```
+
+- [ ] **Étape 2 : lancer, ils échouent**
+
+Run: `$V/bin/python -m pytest test_verif_barre.py -q`
+Expected: FAIL, `ModuleNotFoundError: No module named 'verif_barre'`.
+
+- [ ] **Étape 3 : écrire `verif_barre.py`**
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Harnais du prix barre sur la fiche.
+
+Un barre ment s'il apparait sur un produit non eligible (le registre de
+barre.py en decide), s'il annonce un montant faux, s'il survit a l'echeance, ou
+si les donnees structurees suivent le prix remise au lieu du prix produit que
+le flux Google porte : ce dernier cas ferait suspendre le produit en Shopping.
+
+Eligible = interrupteur allume, offre en cours non echue, offre.barre_fin du
+produit egale a la fin de l'offre, prix de la variante servie au moins egal au
+seuil.
+
+Usage : python3 verif_barre.py le-massif
+        python3 verif_barre.py le-massif --theme 200899985791
 """
 import datetime as dt
 import json
@@ -487,8 +838,8 @@ import sys
 
 sys.path.insert(0, ".")
 
-RACINE_ENCART = re.compile(
-    r'<div class="ch-offre-fiche"([^>]*)>(.*?)<!-- /ch-offre-fiche -->', re.S
+BARRE = re.compile(
+    r'<s class="ch-prix-barre"([^>]*)>([^<]*)</s>\s*<span class="ch-prix-actuel"[^>]*>([^<]*)</span>'
 )
 
 
@@ -497,18 +848,18 @@ def _attr(attrs, nom):
     return m.group(1) if m else None
 
 
-def encarts(html):
+def barres(html):
+    return [{
+        "barre": b.strip(), "actuel": a.strip(), "fin": _attr(attrs, "data-ch-fin"),
+        "seuil": int(_attr(attrs, "data-ch-seuil") or 0),
+        "montant": int(_attr(attrs, "data-ch-montant") or 0),
+    } for attrs, b, a in BARRE.findall(html)]
+
+
+def prix_jsonld(html):
     out = []
-    for m in RACINE_ENCART.finditer(html):
-        attrs, corps = m.group(1), m.group(2)
-        prix = re.search(r'class="ch-offre-prix"[^>]*>([^<]*)<', corps)
-        out.append({
-            "cache": bool(re.search(r"\bhidden\b", attrs)),
-            "seuil": int(_attr(attrs, "data-ch-seuil") or 0),
-            "montant": int(_attr(attrs, "data-ch-montant") or 0),
-            "fin": _attr(attrs, "data-ch-fin"),
-            "prix": prix.group(1).strip() if prix else None,
-        })
+    for bloc in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+        out += re.findall(r'"price"\s*:\s*"?([0-9.]+)', bloc)
     return out
 
 
@@ -516,47 +867,48 @@ def euros(cents):
     return f"{cents / 100:.2f}".replace(".", ",") + " €"
 
 
-def controles_encart(html, meta, prix_cents):
-    rendus = encarts(html)
-    visibles = [e for e in rendus if not e["cache"]]
-    if meta is None:
-        yield "metachamp absent, aucun encart rendu", not rendus
+def controles_barre(html, attendu, prix_cents, montant_cents, fin):
+    rendus = barres(html)
+    ld = prix_jsonld(html)
+    yield "les donnees structurees gardent le prix produit", bool(ld) and all(
+        abs(float(p) * 100 - prix_cents) < 1 for p in ld[:1]
+    )
+    if not attendu:
+        yield "produit non eligible, aucun barre", not rendus
         return
+    yield "un barre est rendu", len(rendus) >= 1
+    yield "le barre est le prix produit", all(r["barre"] == euros(prix_cents) for r in rendus)
+    yield "le prix a cote du barre vaut le prix moins le montant", all(
+        r["actuel"] == euros(prix_cents - montant_cents) for r in rendus
+    )
+    yield "la date du barre est celle de l'offre", all(
+        (r["fin"] or "")[:16] == (fin or "")[:16] for r in rendus
+    )
+
+
+def attendu_pour(handle, prix_cents):
+    """Ce que le registre et l'offre en cours imposent pour ce produit."""
+    from barre import interrupteur
+    from shopify import gql
+    from verif_offres import offre_en_base
+
+    meta = offre_en_base()
+    if not meta or not interrupteur():
+        return False, 0, None
     val = json.loads(meta["value"])
     if val.get("montant") is None or val.get("seuil") is None:
-        yield "metachamp sans montant ou seuil, aucun encart rendu", not rendus
-        return
+        return False, 0, None
     fin = dt.datetime.fromisoformat(val["fin"])
     if fin <= dt.datetime.now(fin.tzinfo):
-        yield "echeance passee, aucun encart rendu", not rendus
-        return
-    seuil, montant = int(val["seuil"]) * 100, int(val["montant"]) * 100
-    yield "la date de chaque encart est celle du metachamp", all(
-        (e["fin"] or "")[:16] == val["fin"][:16] for e in rendus
-    )
-    yield "seuil et montant de chaque encart sont ceux du metachamp", all(
-        e["seuil"] == seuil and e["montant"] == montant for e in rendus
-    )
-    if prix_cents >= seuil:
-        yield "au moins un encart visible", len(visibles) >= 1
-        yield "le prix de chaque encart visible vaut le prix moins le montant", all(
-            e["prix"] == euros(prix_cents - montant) for e in visibles
-        )
-    else:
-        yield "sous le seuil, aucun encart visible", not visibles
-
-
-def prix_premiere_variante_dispo(ouvre, base, handle):
-    from verif_gmc_prix import charger
-
-    p = json.loads(charger(ouvre, f"{base}/products/{handle}.js"))
-    dispo = [v for v in p["variants"] if v["available"]] or p["variants"]
-    return int(dispo[0]["price"])
+        return False, 0, None
+    m = gql('query($h:String!){productByHandle(handle:$h){metafield(namespace:"offre",key:"barre_fin"){value}}}',
+            {"h": handle})["data"]["productByHandle"]["metafield"]
+    marque = bool(m) and m["value"] == val["fin"]
+    return marque and prix_cents >= int(val["seuil"]) * 100, int(val["montant"]) * 100, val["fin"]
 
 
 def main(argv):
     from verif_gmc_prix import BASE, charger, ouvreur, theme_rendu
-    from verif_offres import offre_en_base
 
     if not argv:
         print(__doc__)
@@ -577,10 +929,13 @@ def main(argv):
     if theme_rendu(html) != cible:
         print(f"ARRET : la page rend le theme {theme_rendu(html)}, pas {cible}")
         return 1
-    prix = prix_premiere_variante_dispo(ouvre, BASE, handle)
-    print(f"{handle} : theme {cible}, prix {euros(prix)}")
+    p = json.loads(charger(ouvre, f"{BASE}/products/{handle}.js"))
+    dispo = [v for v in p["variants"] if v["available"]] or p["variants"]
+    prix = int(dispo[0]["price"])
+    attendu, montant, fin = attendu_pour(handle, prix)
+    print(f"{handle} : theme {cible}, prix {euros(prix)}, barre attendu : {'oui' if attendu else 'non'}")
     ko = 0
-    for nom, ok in controles_encart(html, offre_en_base(), prix):
+    for nom, ok in controles_barre(html, attendu, prix, montant, fin):
         print(f"  {'OK ' if ok else 'KO '} {nom}")
         ko += 0 if ok else 1
     print("tout vert" if ko == 0 else f"{ko} controles en echec")
@@ -591,247 +946,252 @@ if __name__ == "__main__":
     raise SystemExit(main(sys.argv[1:]))
 ```
 
-- [ ] **Étape 4 : lancer les tests, ils passent**
+- [ ] **Étape 4 : lancer, ils passent**
 
-Run: `python3 -m pytest test_verif_encart.py -q`
-Expected: 11 passed.
+Run: `$V/bin/python -m pytest test_verif_barre.py -q`
+Expected: 10 passed.
 
-- [ ] **Étape 5 : témoin sur le site en ligne, avant toute pose**
+- [ ] **Étape 5 : témoin sur le site en ligne**
 
-Run: `python3 verif_encart.py arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac`
-Expected, si l'offre est en cours : KO sur « au moins un encart visible ». C'est le témoin négatif : le harnais voit bien qu'il n'y a pas encore d'encart. S'il rend vert, le harnais ne contrôle rien, ARRÊT.
+Run: `python3 verif_barre.py le-massif`
+Expected: interrupteur coupé, donc « barre attendu : non », vert. Les données structurées sont lues (si `prix_jsonld` rend une liste vide, le contrôle JSON-LD est rouge : relever le vrai format du bloc dans la page et corriger la regex avant d'aller plus loin).
 
 - [ ] **Étape 6 : commit**
 
 ```bash
-grep -c '—' verif_encart.py test_verif_encart.py
-git add verif_encart.py test_verif_encart.py
-git commit -m "test(arbre-a-chat): harnais de l'encart offre du jour sur la fiche
+grep -c '—' verif_barre.py test_verif_barre.py
+git add verif_barre.py test_verif_barre.py
+git commit -m "test(arbre-a-chat): harnais du prix barre, registre et donnees structurees
 
 Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
 
-### Task 5 : l'encart dans le thème dupliqué
+### Task 6 : le prix barré dans le thème dupliqué
 
-**Prérequis :** tâche 3 validée par Raji. Les couleurs ci-dessous sont celles de la variante A. Si Raji a choisi B, remplacer `#F6EEE4` par `#F3EFE7`, retirer `border-left`, et passer la couleur de `.ch-offre-prix` à `#2B1F14`. Si Raji veut l'encart sur le produit seul uniquement, appliquer la variante de JS donnée à l'étape 4.
+**Prérequis :** maquettes version 2 validées (barré + ligne minuteur).
 
 **Files:**
-- Create (thème): `snippets/ch-offre-fiche.liquid`, `snippets/ch-offre-fiche-js.liquid`
-- Create: `poser_offre_fiche.py`
-- Modify (tirés du thème, puis patchés): `sections/ch-fiche-produit.liquid`, `sections/ch-fiche.liquid`
+- Create (thème) : `snippets/ch-prix-offre.liquid`, `snippets/ch-prix-offre-js.liquid`
+- Create : `poser_prix_offre.py`
+- Modify (tirés du thème, puis patchés) : `sections/ch-fiche-produit.liquid`, `sections/ch-fiche.liquid`
 
 **Interfaces:**
-- Consumes: le métachamp à `montant` et `seuil` (tâche 2), le contrat HTML de la tâche 4, `window.chBaseCents` et `window.chSetBase` définis par les deux sections.
-- Produces: `window.chOffreFiche.maj()`, appelée par le test navigateur.
+- Consumes:
+  - le registre et l'interrupteur (tâche 4) ;
+  - le contrat HTML (tâche 5) ;
+  - `window.chBaseCents` et `window.chSetBase` (définis par les sections) ;
+  - `majBouton` de `ch-formules`, qui appelle `chSetBase` **puis** réécrit `.ch-cta-barre`.
+- Produces: `window.chPrixOffre.maj()`.
 
-- [ ] **Étape 1 : dupliquer MAIN**
-
-Run: `python3 dupliquer_theme.py "Offre fiche 2026-10-02"`
-Expected: `copie complete : <id>`. Puis `export CH_THEME=<id>`.
-
-- [ ] **Étape 2 : tirer les deux sections dans le dossier local**
+- [ ] **Étape 1 : dupliquer MAIN et tirer les deux sections**
 
 ```bash
+python3 dupliquer_theme.py "Prix barre 2026-10-02"
+export CH_THEME=<id rendu>
 python3 tirer_theme.py $CH_THEME sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
 cp .theme/$CH_THEME/sections__ch-fiche-produit.liquid sections/ch-fiche-produit.liquid
 cp .theme/$CH_THEME/sections__ch-fiche.liquid sections/ch-fiche.liquid
-git diff --stat -- sections/
 ```
-Expected: le diff montre l'écart entre l'ancien local et le thème réel. On travaille désormais sur la version réelle.
+Expected: `copie complete : <id>`, deux fichiers tirés.
 
-- [ ] **Étape 3 : écrire `snippets/ch-offre-fiche.liquid`**
+- [ ] **Étape 2 : écrire `snippets/ch-prix-offre.liquid`**
 
 ```liquid
 {% comment %}
-  CHATELIERS - l'encart offre du jour sur la fiche.
+  CHATELIERS - le prix de la fiche, barre pendant l'offre du jour quand c'est permis.
 
-  Il dit le prix au panier quand ce que le bouton ajoute atteint le seuil de
-  l'offre en cours. Il ne barre JAMAIS le prix : l'offre revient tous les trois
-  jours, et un barre a chaque passage ferait du prix remise la reference des
-  30 jours (code de la consommation, art. L112-1-1).
+  Le barre doit etre le plus bas prix des 30 jours (code de la consommation,
+  art. L112-1-1). Le registre de barre.py en decide produit par produit : il
+  pose offre.barre_fin sur un produit eligible pour l'offre en cours. Ici on
+  ne fait que lire ce registre, jamais le deviner.
 
-  Rendu serveur seulement si : offre presente avec montant, seuil et fin, fin
-  future, produit dans la cible, produit disponible, et au moins une variante
-  au-dessus du seuil. Il sort cache (hidden) quand la variante choisie est sous
-  le seuil, pour que le JS puisse le montrer si le client choisit une variante
-  plus chere. Pas de display en style sur la racine : un display en ligne
-  l'emporterait sur hidden.
+  Barre si : interrupteur offre.barre_actif allume, offre en cours avec montant,
+  seuil et fin, fin future, barre_fin du produit egale a cette fin, variante
+  disponible et au moins egale au seuil. Sinon : le prix d'aujourd'hui, au
+  caractere pres.
 
-  Parametres : product, variant
+  Parametres :
+    product, variant
+    partie   'prix' (la ligne de prix) ou 'minuteur' (la ligne sous le prix)
+    taille   21 (ordinateur) ou 19 (mobile), taille du prix en px
 {% endcomment %}
 {%- assign ch_offre = shop.metafields.offre.courante.value -%}
-{%- assign ch_fin = ch_offre.fin -%}
-{%- assign ch_fin_ts = ch_fin | date: '%s' | plus: 0 -%}
-{%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
-{%- if ch_offre != blank and ch_fin != blank and ch_offre.montant != blank and ch_offre.seuil != blank and ch_fin_ts > ch_now_ts and product.available -%}
+{%- assign ch_barre = false -%}
+{%- if shop.metafields.offre.barre_actif.value == true and ch_offre != blank and ch_offre.fin != blank and ch_offre.montant != blank and ch_offre.seuil != blank -%}
+  {%- assign ch_fin_ts = ch_offre.fin | date: '%s' | plus: 0 -%}
+  {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
   {%- assign ch_seuil = ch_offre.seuil | times: 100 -%}
   {%- assign ch_montant = ch_offre.montant | times: 100 -%}
-  {%- assign ch_vise = false -%}
-  {%- if ch_offre.cible == 'tout' -%}
-    {%- assign ch_vise = true -%}
-  {%- else -%}
-    {%- for ch_c in product.collections -%}
-      {%- if ch_c.handle == ch_offre.cible -%}{%- assign ch_vise = true -%}{%- endif -%}
-    {%- endfor -%}
+  {%- if ch_fin_ts > ch_now_ts and product.metafields.offre.barre_fin.value == ch_offre.fin and variant.available and variant.price >= ch_seuil -%}
+    {%- assign ch_barre = true -%}
   {%- endif -%}
-  {%- if ch_vise and product.price_max >= ch_seuil -%}
-    {%- assign ch_apres = variant.price | minus: ch_montant -%}
-<div class="ch-offre-fiche" data-ch-seuil="{{ ch_seuil }}" data-ch-montant="{{ ch_montant }}" data-ch-fin="{{ ch_fin }}"{% if variant.price < ch_seuil %} hidden{% endif %}>
-  <div style="display: flex; flex-direction: column; gap: 6px; background: #F6EEE4; border-left: 3px solid #B4532A; border-radius: 10px; padding: 12px 14px; margin-top: 4px;">
-    <div style="font-size: 15px; color: #2B1F14;">Avec l'offre du jour : <strong class="ch-offre-prix" style="font-family: 'Young Serif', Georgia, serif; font-weight: 400; font-size: 19px; color: #B4532A;">{{ ch_apres | money_without_currency }} €</strong></div>
-    <div style="font-size: 13px; line-height: 1.45; color: #5C4B3A;">{{ ch_offre.montant }} € de remise dès {{ ch_offre.seuil }} € d'achat, appliquée automatiquement au panier</div>
-    {%- render 'ch-minuteur', libelle: 'Fin dans', libelle_court: 'Fin dans' -%}
-  </div>
-</div><!-- /ch-offre-fiche -->
-  {%- endif -%}
+{%- endif -%}
+{%- if partie == 'minuteur' -%}
+  {%- if ch_barre -%}<div class="ch-prix-offre-minuteur">{%- render 'ch-minuteur', libelle: 'Offre du jour, fin dans', libelle_court: 'Fin dans' -%}</div>{%- endif -%}
+{%- elsif ch_barre -%}
+  {%- assign ch_apres = variant.price | minus: ch_montant -%}
+<s class="ch-prix-barre" data-ch-seuil="{{ ch_seuil }}" data-ch-montant="{{ ch_montant }}" data-ch-fin="{{ ch_offre.fin }}" data-ch-seul="{{ variant.price }}" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille | minus: 4 }}px; color: #8A7860; text-decoration-thickness: 1.5px;">{{ variant.price | money_without_currency }} €</s><span class="ch-prix-actuel" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ ch_apres | money_without_currency }} €</span>
+{%- else -%}
+<span style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
 {%- endif -%}
 ```
 
-- [ ] **Étape 4 : écrire `snippets/ch-offre-fiche-js.liquid`**
+La branche `else` rend exactement le span d'aujourd'hui (`font-size: 21px` ou `19px`). Les harnais GMC (`verif_gmc_theme.py`, `prix_cta`) le lisent sans changement quand aucun barré n'est affiché.
 
-Rendu **une seule fois** par section, après le `<script>` qui définit `window.chSetBase`.
+- [ ] **Étape 3 : écrire `snippets/ch-prix-offre-js.liquid`**
+
 ```liquid
 {% comment %}
-  CHATELIERS - le JS de l'encart offre du jour. Rendu une fois par section,
-  APRES le script qui definit window.chSetBase.
+  CHATELIERS - le JS du prix barre. Rendu une fois par section, APRES le script
+  qui definit window.chSetBase.
 
-  Le prix suit window.chBaseCents, c'est-a-dire ce que le bouton principal
-  ajoute : le produit seul, ou la formule choisie. Le bump herbe a chat n'y
-  entre pas. L'encart se cache aussi quand l'echeance passe, page ouverte ou
-  servie depuis le cache : la garde Liquid ne joue qu'au rendu.
+  Bouton : barre de l'offre seulement quand le produit seul est selectionne
+  (chBaseCents egal au prix de la variante). ch-formules appelle chSetBase PUIS
+  reecrit .ch-cta-barre : on differe d'un tick, sinon la formule efface le barre
+  du produit seul. Le bump herbe a chat s'ajoute au total, barre comme remise.
+
+  Echeance : passee page ouverte ou servie depuis le cache, on retire barre,
+  ligne minuteur et barre du bouton, et le prix redevient le prix produit.
 {% endcomment %}
 <script>
 (function(){
-  var encarts = document.querySelectorAll('.ch-offre-fiche');
-  if (!encarts.length) return;
-  function fmt(c){ return (c / 100).toFixed(2).replace('.', ',') + ' €'; }
-  function maj(){
-    var base = window.chBaseCents || 0;
-    encarts.forEach(function(e){
-      var seuil = parseInt(e.getAttribute('data-ch-seuil'), 10);
-      var montant = parseInt(e.getAttribute('data-ch-montant'), 10);
-      var fin = Date.parse(e.getAttribute('data-ch-fin'));
-      var vivant = !isNaN(fin) && fin > Date.now() && base >= seuil;
-      e.hidden = !vivant;
-      if (vivant) { e.querySelector('.ch-offre-prix').textContent = fmt(base - montant); }
-    });
+  var b = document.querySelector('.ch-prix-barre');
+  if (!b) return;
+  var seul = parseInt(b.getAttribute('data-ch-seul'), 10);
+  var montant = parseInt(b.getAttribute('data-ch-montant'), 10);
+  var fin = Date.parse(b.getAttribute('data-ch-fin'));
+  function fmt(c){ return (c / 100).toFixed(2).replace('.', ','); }
+  function vivant(){ return !isNaN(fin) && fin > Date.now(); }
+  function bump(){
+    var x = document.querySelector('.ch-bump:checked');
+    return x ? parseInt(x.getAttribute('data-cents'), 10) : 0;
+  }
+  function majCta(){
+    if (!vivant() || (window.chBaseCents || 0) !== seul) return;
+    var total = seul + bump();
+    document.querySelectorAll('.ch-cta-barre').forEach(function(x){ x.textContent = fmt(total); x.hidden = false; });
+    document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = fmt(total - montant) + ' €'; });
+  }
+  function expirer(){
+    if (vivant()) return;
+    document.querySelectorAll('.ch-prix-barre, .ch-prix-offre-minuteur').forEach(function(e){ e.hidden = true; });
+    document.querySelectorAll('.ch-prix-actuel').forEach(function(e){ e.textContent = fmt(seul) + ' €'; });
+    if ((window.chBaseCents || 0) === seul) {
+      document.querySelectorAll('.ch-cta-barre').forEach(function(x){ x.hidden = true; });
+      document.querySelectorAll('.ch-cta-prix').forEach(function(x){ x.textContent = fmt(seul + bump()) + ' €'; });
+    }
   }
   var avant = window.chSetBase;
-  window.chSetBase = function(c){ if (avant) { avant(c); } else { window.chBaseCents = c; } maj(); };
-  window.chOffreFiche = { maj: maj };
-  maj();
-  setInterval(maj, 15000);
+  window.chSetBase = function(c){
+    if (avant) { avant(c); } else { window.chBaseCents = c; }
+    setTimeout(majCta, 0);
+  };
+  document.querySelectorAll('.ch-bump').forEach(function(x){ x.addEventListener('change', function(){ setTimeout(majCta, 0); }); });
+  window.chPrixOffre = { maj: function(){ majCta(); expirer(); } };
+  majCta();
+  setInterval(expirer, 15000);
 })();
 </script>
 ```
 
-Variante « produit seul uniquement » (seulement si Raji l'a choisie à la tâche 3) :
-- ajouter `data-ch-seul="{{ variant.price }}"` sur la racine de l'encart dans `ch-offre-fiche.liquid` ;
-- dans `maj()`, remplacer `base >= seuil` par `base >= seuil && base === parseInt(e.getAttribute('data-ch-seul'), 10)`.
+- [ ] **Étape 4 : écrire `poser_prix_offre.py`**
 
-- [ ] **Étape 5 : écrire `poser_offre_fiche.py`**
-
-Avant d'écrire, ouvrir les deux sections locales et vérifier que chaque motif ci-dessous y figure **mot pour mot** (`grep -c`). Les motifs ont été relevés sur MAIN le 02/10. S'ils ont bougé, reprendre le motif exact du fichier tiré.
-
+Les huit motifs ont été comptés sur MAIN le 02/10, une occurrence chacun.
 ```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Pose l'encart offre du jour sous le prix des deux fiches, et son JS.
+"""Fait passer le prix des deux fiches par ch-prix-offre, et pose son JS.
 
-Fiches generiques (ch-fiche-produit) et Massif (ch-fiche), desktop et mobile.
-Le JS est rendu une fois par section, juste apres le script qui definit
-window.chSetBase, qu'il enveloppe.
+Fiches generiques (ch-fiche-produit) et Massif (ch-fiche), ordinateur et
+mobile : le span de prix devient un appel au snippet (partie prix), la ligne
+minuteur se pose sous la ligne de prix (partie minuteur), et le JS se rend une
+fois par section apres le script qui definit window.chSetBase.
 
-Idempotent, et refuse d'ecrire si un motif attendu a change.
+Idempotent, et refuse d'ecrire si un motif n'est pas trouve exactement une fois.
 
-Usage : python3 poser_offre_fiche.py [--dry-run]
+Usage : python3 poser_prix_offre.py [--dry-run]
 """
 import io
 import sys
 
 FP = "sections/ch-fiche-produit.liquid"
 FM = "sections/ch-fiche.liquid"
-APPEL = "{%- render 'ch-offre-fiche', product: product, variant: variant -%}\n"
-APPEL_M = ("{%- render 'ch-offre-fiche', product: product, "
-           "variant: product.selected_or_first_available_variant -%}\n")
-JS = "{%- render 'ch-offre-fiche-js' -%}\n"
+V_FP = "variant"
+V_FM = "product.selected_or_first_available_variant"
+JS = "{%- render 'ch-prix-offre-js' -%}\n"
 
-# (fichier, motif, remplacement, occurrences attendues du motif)
+
+def span(var, taille):
+    return (f"<span style=\"font-family: 'Young Serif', Georgia, serif; font-size: {taille}px; "
+            f"color: #2B1F14;\">{{{{ {var}.price | money_without_currency }}}} €</span>")
+
+
+def appel(var, partie, taille=21):
+    return (f"{{%- render 'ch-prix-offre', product: product, variant: {var}, "
+            f"partie: '{partie}', taille: {taille} -%}}")
+
+
 REMPLACEMENTS = [
+    (FP, span(V_FP, 21), appel(V_FP, "prix", 21)),
+    (FP, span(V_FP, 19), appel(V_FP, "prix", 19)),
     (
         FP,
-        "<span style=\"font-size: 13px; color: #2B7A3F; font-weight: 600;\">· Disponible, livraison offerte en France</span>"
-        "{%- else -%}<span style=\"font-size: 13px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n"
-        "      </div>\n",
-        "<span style=\"font-size: 13px; color: #2B7A3F; font-weight: 600;\">· Disponible, livraison offerte en France</span>"
-        "{%- else -%}<span style=\"font-size: 13px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n"
-        "      </div>\n      " + APPEL,
-        1,
+        "<span style=\"font-size: 13px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n      </div>\n",
+        "<span style=\"font-size: 13px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n      </div>\n      "
+        + appel(V_FP, "minuteur") + "\n",
     ),
     (
         FP,
-        "<span style=\"font-size: 12.5px; color: #2B7A3F; font-weight: 600;\">· Disponible, livraison offerte</span>"
-        "{%- else -%}<span style=\"font-size: 12.5px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n"
-        "    </div>\n",
-        "<span style=\"font-size: 12.5px; color: #2B7A3F; font-weight: 600;\">· Disponible, livraison offerte</span>"
-        "{%- else -%}<span style=\"font-size: 12.5px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n"
-        "    </div>\n    " + APPEL,
-        1,
+        "<span style=\"font-size: 12.5px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n    </div>\n",
+        "<span style=\"font-size: 12.5px; color: #8A7860; font-weight: 600;\">· Indisponible pour le moment</span>{%- endif -%}\n    </div>\n    "
+        + appel(V_FP, "minuteur") + "\n",
     ),
     (
         FP,
         "})();\n</script>\n\n{%- render 'ch-avis', product: product -%}",
         "})();\n</script>\n" + JS + "\n{%- render 'ch-avis', product: product -%}",
-        1,
     ),
-]
-
-# ch-fiche (Massif) : la ligne de prix desktop et mobile se ferme sur la mention
-# de livraison. Le script qui definit window.chSetBase se termine sur le
-# commentaire du bump, juste avant le schema. Motifs releves sur MAIN le 02/10,
-# chacun present une seule fois.
-REMPLACEMENTS_MASSIF = [
+    (FM, span(V_FM, 21), appel(V_FM, "prix", 21)),
+    (FM, span(V_FM, 19), appel(V_FM, "prix", 19)),
     (
         FM,
         "{% endif %}, livraison offerte en France</span>\n          \n        </div>\n",
-        "{% endif %}, livraison offerte en France</span>\n          \n        </div>\n        " + APPEL_M,
-        1,
+        "{% endif %}, livraison offerte en France</span>\n          \n        </div>\n        "
+        + appel(V_FM, "minuteur") + "\n",
     ),
     (
         FM,
         "{% endif %}, livraison offerte</span>\n        </div>\n",
-        "{% endif %}, livraison offerte</span>\n        </div>\n        " + APPEL_M,
-        1,
+        "{% endif %}, livraison offerte</span>\n        </div>\n        " + appel(V_FM, "minuteur") + "\n",
     ),
     (
         FM,
         "quand le bump etait coche.\n</script>\n\n{% schema %}",
         "quand le bump etait coche.\n</script>\n" + JS + "\n{% schema %}",
-        1,
     ),
 ]
 
 
 def poser(sec=False):
-    textes, absents = {}, []
-    for chemin, motif, remplacement, attendu in REMPLACEMENTS + REMPLACEMENTS_MASSIF:
+    textes, fautes = {}, []
+    for chemin, motif, remplacement in REMPLACEMENTS:
         texte = textes.get(chemin) or io.open(chemin, encoding="utf-8").read()
         if remplacement in texte:
-            print(f"  deja  {chemin}")
+            print(f"  deja  {chemin} : {remplacement[:50]!r}")
             textes[chemin] = texte
             continue
         n = texte.count(motif)
-        if n != attendu:
-            absents.append((chemin, n, motif))
+        if n != 1:
+            fautes.append((chemin, n, motif))
             continue
         textes[chemin] = texte.replace(motif, remplacement, 1)
-        print(f"  pose  {chemin}")
-    if absents:
-        for chemin, n, motif in absents:
+        print(f"  pose  {chemin} : {remplacement[:50]!r}")
+    if fautes:
+        for chemin, n, motif in fautes:
             print(f"MOTIF trouve {n} fois (1 attendu) dans {chemin} : {motif[:90]!r}")
-        raise SystemExit(f"{len(absents)} motifs non conformes, rien n'est ecrit.")
+        raise SystemExit(f"{len(fautes)} motifs non conformes, rien n'est ecrit.")
     if sec:
         print(f"a blanc : {len(textes)} fichiers seraient ecrits")
         return textes
@@ -845,97 +1205,113 @@ if __name__ == "__main__":
     poser(sec="--dry-run" in sys.argv)
 ```
 
-Les six motifs ont été comptés sur les fichiers de MAIN le 02/10 : une occurrence chacun. Si le thème a bougé depuis, le script refuse d'écrire et nomme le motif fautif. Il faut alors reprendre le texte exact dans le fichier tiré, jamais forcer.
+Le motif « Indisponible pour le moment… </div> » de la fiche générique termine la ligne de prix : la ligne minuteur se pose donc juste sous elle.
 
-- [ ] **Étape 6 : à blanc, puis pose**
+- [ ] **Étape 5 : à blanc, pose, idempotence**
 
-Run: `python3 poser_offre_fiche.py --dry-run`
-Expected: `pose` sur chaque entrée, puis « a blanc : 2 fichiers seraient ecrits ». Ensuite `python3 poser_offre_fiche.py`, et le relancer : chaque ligne doit dire `deja` (idempotence).
+Run: `python3 poser_prix_offre.py --dry-run`, puis `python3 poser_prix_offre.py`, puis une troisième fois.
+Expected: dix lignes `pose` et « a blanc : 2 fichiers seraient ecrits », puis l'écriture, puis dix lignes `deja`.
 
-- [ ] **Étape 7 : pousser sur le thème dupliqué**
+- [ ] **Étape 6 : pousser sur le thème dupliqué, snippets d'abord**
 
-Les deux snippets des étapes 3 et 4 sont écrits dans `build-theme/snippets/` (le dossier existe déjà).
 ```bash
-python3 pousser_sections.py --theme $CH_THEME --creer snippets/ch-offre-fiche.liquid snippets/ch-offre-fiche-js.liquid
+python3 pousser_sections.py --theme $CH_THEME --creer snippets/ch-prix-offre.liquid snippets/ch-prix-offre-js.liquid
 python3 pousser_sections.py --theme $CH_THEME sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
 ```
-Expected: `pousses sur gid://shopify/OnlineStoreTheme/<id>` deux fois. Les snippets passent avant les sections, sinon les sections appellent un snippet absent.
+Expected: deux fois `pousses sur gid://shopify/OnlineStoreTheme/<id>`.
 
-- [ ] **Étape 8 : harnais sur l'aperçu, trois fiches et un témoin**
+- [ ] **Étape 7 : interrupteur coupé, l'aperçu ne change rien**
 
 ```bash
-python3 verif_encart.py arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac --theme $CH_THEME
-python3 verif_encart.py le-massif --theme $CH_THEME
-python3 verif_encart.py arbre-a-chat-nid-ferme-entree-de-gamme --theme $CH_THEME
-python3 verif_offres.py --api
+python3 verif_barre.py le-massif --theme $CH_THEME
+python3 verif_gmc_theme.py --theme $CH_THEME
 ```
-Expected, jour 1 (10 € dès 120 €) :
-- arbre 184 cm et Massif : tout vert, encart visible ;
-- nid fermé à 99 € : vert sur « sous le seuil, aucun encart visible » (témoin négatif) ;
-- `--api` : vert.
+Expected:
+- `verif_barre` : « barre attendu : non », vert ;
+- `verif_gmc_theme` : 100 %, comme avant le patch.
 
-Un autre jour, adapter les attentes à l'offre en cours (jour 2 : seuls Massif et sol-plafond 256 au-dessus ; jour 3 : aucun). Si la page ne change pas, repousser le même fichier une fois.
+C'est la preuve que la branche `else` rend le prix d'aujourd'hui au caractère près.
 
-- [ ] **Étape 9 : tests navigateur, Review Focus 1 et 2**
+- [ ] **Étape 8 : allumer, marquer, contrôler (offre en cours : 20 € dès 200 €)**
 
-Avec Playwright MCP, profil neuf. D'abord `browser_navigate` sur `https://chateliers.com/?preview_theme_id=<CH_THEME>`, puis sur la fiche `poteau-sisal-de-rechange`. Lire `Shopify.theme.id` par `browser_evaluate` : il doit égaler `CH_THEME`.
+```bash
+python3 barre.py --allumer
+python3 barre.py marquer          # a blanc : doit lister le Massif seul
+python3 barre.py marquer --ecrire
+python3 verif_barre.py le-massif --theme $CH_THEME
+python3 verif_barre.py arbre-a-chat-sol-plafond-256-cm-beige --theme $CH_THEME
+python3 verif_barre.py arbre-a-chat-170-cm-multi-niveaux --theme $CH_THEME
+```
+Expected:
+- Massif : barré attendu et rendu, « ~~229,00 €~~ 209,00 € », JSON-LD à 229, vert ;
+- sol-plafond 256 (240 €, au-dessus du seuil mais `libre_des` au 31/10) : « barre attendu : non », vert (témoin négatif du registre) ;
+- 170 cm (199 €, sous 200) : non, vert.
+
+Le site en ligne ne change pas : MAIN n'a pas le snippet. L'interrupteur allumé n'agit que sur le thème dupliqué tant qu'il n'est pas publié. Le marquage du Massif consomme sa fenêtre de 30 jours pour cette offre : c'est voulu, il sera barré dès la publication.
+
+Si la date de l'offre est passée à ce moment, poser l'offre suivante par `python3 offres.py appliquer --ecrire` **seulement sur ordre de Raji** (il relance lui-même les offres), et adapter les attendus.
+
+- [ ] **Étape 9 : tests navigateur**
+
+Playwright MCP. Ouvrir `https://chateliers.com/?preview_theme_id=<CH_THEME>`, puis `/products/le-massif`. Vérifier que `Shopify.theme.id` vaut `CH_THEME`.
 
 Puis, par `browser_evaluate` :
 ```js
-() => {
-  const e = document.querySelector('.ch-offre-fiche');
-  if (!e) return 'aucun encart rendu';
-  const seuil = +e.dataset.chSeuil, montant = +e.dataset.chMontant;
-  const out = {};
-  window.chSetBase(1990);   out.court = e.hidden;
-  window.chSetBase(18000);  out.long = e.hidden;
-  out.prixLong = e.querySelector('.ch-offre-prix').textContent;
-  window.chSetBase(1990);   out.retour = e.hidden;
-  window.chSetBase(18000);
-  e.setAttribute('data-ch-fin', new Date(Date.now() - 60000).toISOString());
-  window.chOffreFiche.maj(); out.expire = e.hidden;
-  return {seuil, montant, ...out};
+async () => {
+  const pause = () => new Promise(r => setTimeout(r, 30));
+  const cta = () => [...document.querySelectorAll('.ch-cta-barre')].map(x => (x.hidden ? '' : x.textContent) + '|' + x.nextElementSibling?.textContent);
+  const out = { depart: cta() };
+  const formule = document.querySelector('[data-ch-prix]:not(:checked)');
+  if (formule) { formule.click(); await pause(); out.formule = cta(); }
+  const seul = document.querySelector('[data-ch-prix]');
+  if (seul) { seul.click(); await pause(); out.retourSeul = cta(); }
+  const b = document.querySelector('.ch-prix-barre');
+  b.setAttribute('data-ch-fin', new Date(Date.now() - 60000).toISOString());
+  window.chPrixOffre.maj();
+  out.expire = { barreCache: b.hidden, actuel: document.querySelector('.ch-prix-actuel').textContent, cta: cta() };
+  return out;
 }
 ```
-Expected, jour 1 : `court: true`, `long: false`, `prixLong: "170,00 €"`, `retour: true`, `expire: true`.
+Expected:
+- `depart` : barré « 229,00 » et prix « 209,00 € » ;
+- `formule` : l'affichage de la formule (son propre barré ou aucun), jamais « 229,00 » ;
+- `retourSeul` : de nouveau 229,00 / 209,00 € ;
+- `expire` : `barreCache: true`, `actuel: "229,00 €"`, bouton sans barré.
 
-Captures à 1280 px et 390 px de l'arbre 184 cm, comparées à la maquette validée. Écart visible : corriger avant d'aller plus loin.
+Captures à 1280 px et 390 px du Massif, comparées à la maquette version 2. Écart visible : corriger avant d'aller plus loin.
 
-- [ ] **Étape 10 : vrai panier, le total égale l'encart**
+- [ ] **Étape 10 : vrai panier, le total égale le prix d'à côté**
 
-Run, en reprenant `storefront()` de `verif_panier_storefront.py` (jeton `SHOPIFY_STOREFRONT_TOKEN`) :
 ```bash
 set -a; source ~/.shopify-ecombrain.env; set +a
 python3 - <<'EOF'
 import sys; sys.path.insert(0, ".")
 from verif_panier_storefront import storefront
 q = """mutation($l:[CartLineInput!]!){cartCreate(input:{lines:$l}){cart{
-  cost{subtotalAmount{amount} totalAmount{amount}}
-  discountAllocations{discountedAmount{amount}}}userErrors{message}}}"""
-p = storefront('{product(handle:"arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac"){variants(first:1){nodes{id}}}}')
-vid = p["data"]["product"]["variants"]["nodes"][0]["id"]
-r = storefront(q, {"l": [{"merchandiseId": vid, "quantity": 1}]})
-print(r["data"]["cartCreate"])
+  cost{subtotalAmount{amount} totalAmount{amount}}}userErrors{message}}}"""
+vid = storefront('{product(handle:"le-massif"){variants(first:1){nodes{id}}}}')["data"]["product"]["variants"]["nodes"][0]["id"]
+print(storefront(q, {"l": [{"merchandiseId": vid, "quantity": 1}]})["data"]["cartCreate"])
 EOF
 ```
-Expected: `totalAmount` = `189.0` (jour 1), le même montant que l'encart.
+Expected: `totalAmount` = `209.0`, le prix affiché à côté du barré.
 
 - [ ] **Étape 11 : commit**
 
 ```bash
-grep -c '—' snippets/ch-offre-fiche.liquid snippets/ch-offre-fiche-js.liquid poser_offre_fiche.py sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
-git add snippets/ch-offre-fiche.liquid snippets/ch-offre-fiche-js.liquid poser_offre_fiche.py sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
-git commit -m "feat(arbre-a-chat): encart offre du jour sous le prix des fiches, theme duplique
+grep -c '—' snippets/ch-prix-offre.liquid snippets/ch-prix-offre-js.liquid poser_prix_offre.py sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
+git add snippets/ch-prix-offre.liquid snippets/ch-prix-offre-js.liquid poser_prix_offre.py sections/ch-fiche-produit.liquid sections/ch-fiche.liquid
+git commit -m "feat(arbre-a-chat): prix barre pendant l'offre du jour, theme duplique
 
-Prix au panier, jamais barre : l'offre revient tous les trois jours. Le JS
-suit chBaseCents et retire l'encart a l'echeance.
+Barre seulement sur un produit marque par le registre pour l'offre en cours.
+Branche sans barre identique au prix d'aujourd'hui. JS differe d'un tick
+apres ch-formules, et retire le barre a l'echeance.
 
 Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
 
-### Task 6 : le code du mois
+### Task 7 : le code du mois
 
 **Files:**
 - Create: `code_relance.py`
@@ -1197,7 +1573,7 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 
 ---
 
-### Task 7 : le code sur de vrais paniers
+### Task 8 : le code sur de vrais paniers
 
 **Files:**
 - Create: `verif_relance_panier.py`
@@ -1207,7 +1583,7 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 - Consumes:
   - `verif_panier_storefront.storefront(query, variables)` ;
   - `plancher.catalogue()` ;
-  - le code `OCTOBRE10` (tâche 6).
+  - le code `OCTOBRE10` (tâche 7).
 - Produces: `lire_panier(cart: dict) -> dict` qui rend `sous_total`, `total`, `code_applique: bool` et `remises: list[str]`, plus la CLI `python3 verif_relance_panier.py OCTOBRE10`.
 
 - [ ] **Étape 1 : écrire les tests qui échouent**
@@ -1369,7 +1745,7 @@ Expected :
 - paniers 2 et 3 : jamais le code **et** une autre remise ensemble ;
 - marge ≥ x2 partout.
 
-Consigner, pour chacun des paniers 2 et 3, quelle remise Shopify a retenue : c'est ce que le client verra au checkout. Si Shopify garde l'offre et refuse le code sur le panier 2, c'est conforme, mais l'email 2 doit le dire (« non cumulable avec les autres offres en cours »). Le transmettre à la tâche 8.
+Consigner, pour chacun des paniers 2 et 3, quelle remise Shopify a retenue : c'est ce que le client verra au checkout. Si Shopify garde l'offre et refuse le code sur le panier 2, c'est conforme, mais l'email 2 doit le dire (« non cumulable avec les autres offres en cours »). Le transmettre à la tâche 9.
 
 - [ ] **Étape 6 : commit**
 
@@ -1383,7 +1759,7 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 
 ---
 
-### Task 8 : les deux emails, validation de Raji (GATE)
+### Task 9 : les deux emails, validation de Raji (GATE)
 
 **Files:**
 - Create: `Niches/arbre-a-chat/Relance panier, emails (2026-10-02).md`
@@ -1391,9 +1767,9 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 **Interfaces:**
 - Consumes:
   - BRIEF §0 (voix) et §1 (vocabulaire) de `Niches/arbre-a-chat/BRIEF NICHE.md` ;
-  - le constat de la tâche 7 sur le cumul ;
+  - le constat de la tâche 8 sur le cumul ;
   - `OCTOBRE10` et sa date de fin.
-- Produces: objet, pré-en-tête et corps des deux emails, validés par Raji, que la tâche 9 colle tels quels.
+- Produces: objet, pré-en-tête et corps des deux emails, validés par Raji, que la tâche 10 colle tels quels.
 
 - [ ] **Étape 1 : lire le BRIEF §0 et §1**, puis invoquer `marketing-skills:copywriting` avec ce contexte : relance panier abandonné, deux emails, marque Chateliers, persona du BRIEF, contraintes HALAL (aucune rareté, aucune urgence sauf la date de fin réelle du code), zéro tiret cadratin.
 
@@ -1445,12 +1821,12 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 
 ---
 
-### Task 9 : l'automatisation Messaging
+### Task 10 : l'automatisation Messaging
 
 **Files:** aucun dans le dépôt. Configuration dans l'admin Shopify, par Playwright MCP.
 
 **Interfaces:**
-- Consumes: les textes validés (tâche 8), `OCTOBRE10`.
+- Consumes: les textes validés (tâche 9), `OCTOBRE10`.
 - Produces:
   - une automatisation « panier abandonné » à deux emails, champ « À » sur Tous les clients ;
   - le délai d'abandon réel mesuré ;
@@ -1488,7 +1864,7 @@ Lire avant de commencer les mémoires :
 - [ ] **Étape 7 : STOP, GO de Raji pour activer.** Lui donner :
   - la capture du workflow ;
   - le délai réel ;
-  - les résultats de la tâche 7.
+  - les résultats de la tâche 8.
 
   Poser par `AskUserQuestion` : « Activer maintenant / Ne pas activer ».
 
@@ -1500,17 +1876,17 @@ Lire avant de commencer les mémoires :
 
 ---
 
-### Task 10 : publication de l'encart, et consignation
+### Task 11 : publication du barré, et consignation
 
 **Files:**
 - Modify: `🗂️ DASHBOARD.md`, `📜 Journal sessions.md`, `Niches/arbre-a-chat/Plan — moteur d'offres (2026-09-30).md` (décision 8), `Niches/arbre-a-chat/_index.md` si une ligne d'état change.
 
 **Interfaces:**
-- Consumes: tâches 5, 7 et 9 vertes.
+- Consumes: tâches 6, 8 et 10 vertes.
 
-- [ ] **Étape 1 : STOP, GO de Raji pour publier l'encart.** Lui donner :
+- [ ] **Étape 1 : STOP, GO de Raji pour publier le barré.** Lui donner :
   - le lien d'aperçu `https://chateliers.com/?preview_theme_id=<CH_THEME>` ;
-  - les captures de la tâche 5.
+  - les captures de la tâche 6.
 
   Poser par `AskUserQuestion` : « Publier / Pas encore ».
 
@@ -1519,22 +1895,24 @@ Lire avant de commencer les mémoires :
 ```bash
 echo '{ themes(first:1, roles:[MAIN]) { nodes { id name updatedAt } } }' | python3 shopify.py -
 ```
-Expected: MAIN est toujours `Offres 2026-09-30` (`200899985791`), avec un `updatedAt` antérieur à la duplication. Sinon, ARRÊT : une autre session a modifié le thème en ligne. Reporter les patchs sur un nouveau duplicata de MAIN (refaire la tâche 5 à partir de l'étape 1) plutôt que d'écraser son travail.
+Expected: MAIN est toujours `Offres 2026-09-30` (`200899985791`), avec un `updatedAt` antérieur à la duplication. Sinon, ARRÊT : une autre session a modifié le thème en ligne. Reporter les patchs sur un nouveau duplicata de MAIN (refaire la tâche 6 à partir de l'étape 1) plutôt que d'écraser son travail.
 
 - [ ] **Étape 3 : publier, puis rejouer les harnais en ligne**
 
 ```bash
 python3 publier_theme.py $CH_THEME
-python3 verif_encart.py arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac
-python3 verif_encart.py arbre-a-chat-nid-ferme-entree-de-gamme
+python3 verif_barre.py le-massif
+python3 verif_barre.py arbre-a-chat-sol-plafond-256-cm-beige
+python3 verif_gmc_theme.py --live
 python3 verif_offres.py --api
 ```
-Avant de lancer, lire l'usage de `publier_theme.py` (`python3 publier_theme.py` sans argument), et suivre la syntaxe qu'il imprime. Expected: harnais verts sur le thème en ligne.
+Avant de lancer, lire l'usage de `publier_theme.py` (`python3 publier_theme.py` sans argument), et suivre la syntaxe qu'il imprime. Expected: harnais verts sur le thème en ligne. Le lendemain : lire les diagnostics Merchant Center (prix non concordant ?) sur le Massif, le 170 cm, le compact et le parcours 5 éléments ; au moindre signalement, `python3 barre.py --couper` et prévenir Raji.
 
 - [ ] **Étape 4 : consigner**
   - DASHBOARD : une ligne « le 1er de chaque mois, `code_relance.py --mois <AAAA-MM> --ecrire`, puis changer code et date dans l'email 2 de Messaging ».
-  - Plan offres, décision 8 : « amendée le 02/10 : minuteur aussi dans l'encart de la fiche, sous le prix ».
-  - Journal de session : encart publié, `OCTOBRE10` créé, automatisation activée, délai réel mesuré, remise retenue par Shopify sur les paniers 2 et 3.
+  - Plan offres, décisions 1 et 8 : « amendées le 02/10 : prix barré sur la fiche pendant l'offre, sous registre de 30 jours (`barre.py`), et ligne minuteur sous le prix ».
+  - DASHBOARD : « le 31/10, les 10 produits montés le 01/10 deviennent éligibles au barré, sans action ».
+  - Journal de session : barré publié, `OCTOBRE10` créé, automatisation activée, délai réel mesuré, remise retenue par Shopify sur les paniers 2 et 3.
   - Mémoire : le délai d'abandon réel de Messaging et le comportement code contre offre automatique, s'ils sont nouveaux. Une mémoire par fait, et l'index `MEMORY.md` mis à jour.
 
 - [ ] **Étape 5 : commit**
@@ -1542,7 +1920,7 @@ Avant de lancer, lire l'usage de `publier_theme.py` (`python3 publier_theme.py` 
 ```bash
 grep -c '—' "🗂️ DASHBOARD.md" "📜 Journal sessions.md"
 git add "🗂️ DASHBOARD.md" "📜 Journal sessions.md" "Niches/arbre-a-chat/Plan — moteur d'offres (2026-09-30).md"
-git commit -m "docs(arbre-a-chat): encart offre publie, relance panier active, entretien mensuel au tableau de bord
+git commit -m "docs(arbre-a-chat): prix barre publie, relance panier active, entretien mensuel au tableau de bord
 
 Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 ```

@@ -1,20 +1,20 @@
 ---
 type: spec
-title: Encart offre du jour sur la fiche, et relance panier abandonné, store Chateliers
+title: Prix barré pendant l'offre du jour, et relance panier abandonné, store Chateliers
 niche: arbre-a-chat
 etape: 3 (offre) puis 6 (build) et 9 (lancement)
 created: 2026-10-02
 tags: [ecom, offres, promo, email, relance, shopify, halal, arbre-a-chat]
 ---
 
-# Spec : encart « offre du jour » sur la fiche, et relance panier abandonné
+# Spec : prix barré pendant l'offre du jour, et relance panier abandonné
 
-Deux chantiers indépendants, validés par Raji le 2026-10-02 en brainstorming.
+Deux chantiers indépendants, validés par Raji le 2026-10-02 en brainstorming. Partie A révisée le même soir sur maquettes : l'encart sans barré est remplacé par le prix barré.
 
 - **A.** Sur la fiche produit, le client voit dès l'arrivée le prix qu'il paiera vraiment avec l'offre du jour, quand le produit seul suffit à la déclencher.
 - **B.** Quelqu'un saisit son email au checkout et n'achète pas : il reçoit un rappel à 10 minutes, puis un code de 10 % à 24 heures.
 
-> **La règle qui tient la partie A.** Le prix de la fiche n'est jamais barré par l'offre du jour. L'offre est une remise de commande conditionnée à un seuil, qui revient tous les trois jours. Un barré à chaque passage ferait du prix le plus bas des 30 derniers jours le prix remisé, et barrer le prix normal deviendrait illégal dès le deuxième passage (code de la consommation, art. L112-1-1). L'encart dit donc le prix au panier, sans barrer : c'est vrai tous les jours, et le barré à pleine taille reste disponible pour un vrai événement daté.
+> **La règle qui tient la partie A.** Le prix barré doit être le prix le plus bas pratiqué sur le produit pendant les 30 jours précédents (code de la consommation, art. L112-1-1). Le barré ne s'affiche donc que sur un produit dont le prix n'a pas monté depuis 30 jours, et qui n'a pas déjà été barré dans les 30 derniers jours : le prix remisé d'un passage devient sinon la référence du suivant. C'est le code qui tient ce registre, produit par produit, jamais une décision à la main.
 
 ---
 
@@ -22,8 +22,10 @@ Deux chantiers indépendants, validés par Raji le 2026-10-02 en brainstorming.
 
 | Sujet | Décision |
 |---|---|
-| Fiche | Encart « Avec l'offre du jour : 189,00 € » sous le prix, sans barré, minuteur réel. Rien sur les produits sous le seuil. |
-| Maquettes | Les maquettes de l'encart sont validées par Raji **avant tout push** sur un thème. |
+| Fiche | Prix habituel barré, prix avec l'offre juste à côté, une ligne « Offre du jour, fin dans » avec le minuteur réel (version 2 des maquettes, validée le 02/10). Rien sur les produits sous le seuil. |
+| Produits montés le 01/10 | Aucun barré jusqu'au 31/10, puis barré automatique, sans intervention. La remise reste appliquée au panier entre-temps. |
+| Formules | Le barré de la ligne de prix vaut pour le produit seul. Le bouton porte le barré seulement quand le produit seul est sélectionné ; une formule garde son propre affichage. |
+| Maquettes | Validées par Raji **avant tout push** sur un thème : `https://claude.ai/artifact/Vw3ATZoxXxcFJcJtbm2i3A`, version 2. |
 | Séquence email | Email 1 à 10 minutes, rappel sans code. Email 2 à 24 heures, code 10 %. |
 | Code | Un code commun par mois, une utilisation par client, vraie date de fin. Passe par Messaging (Shopify Email), déjà installé. |
 | Destinataires | **Tous les clients** qui ont saisi leur email, abonnés ou non. Risque CNIL signalé (prospection sans accord préalable, art. L34-5 du code des postes et des communications électroniques), assumé par Raji. |
@@ -51,70 +53,77 @@ Décidé sans question, parce qu'une règle écrite le tranche : le code 10 % ne
   - Filtre les non-abonnés par défaut, mais le champ « À » accepte « Tous les clients ».
   - Pas d'API publique : la configuration se fait dans l'admin.
 
-## 3. Partie A : l'encart sur la fiche
+## 3. Partie A : le prix barré sur la fiche
 
 ### 3.1 Règle d'affichage
 
-L'encart se rend si et seulement si **toutes** ces conditions tiennent :
+Le barré se rend si et seulement si **toutes** ces conditions tiennent :
 
-1. `offre.courante` existe, avec `fin`, `montant` et `seuil` renseignés ;
-2. `fin` est dans le futur, côté serveur **et** côté navigateur (la page peut être servie depuis le cache après l'échéance) ;
-3. le produit est dans la cible (`cible == 'tout'`, ou une collection du produit porte ce handle) ;
-4. la variante sélectionnée est disponible et son prix est **supérieur ou égal** au seuil (même règle que `greaterThanOrEqualToSubtotal` de la remise).
+1. l'interrupteur `shop.metafields.offre.barre_actif` vaut `true` ;
+2. `offre.courante` existe, avec `fin`, `montant` et `seuil` renseignés, et `fin` est dans le futur, côté serveur **et** côté navigateur ;
+3. le produit porte `product.metafields.offre.barre_fin` égal à la `fin` de l'offre en cours : c'est la marque posée par le moteur d'offres quand le produit est éligible (§ 3.2) ;
+4. la variante sélectionnée est disponible et son prix est **supérieur ou égal** au seuil.
 
-Une seule condition manque : rien ne s'affiche, sans erreur Liquid et sans espace vide.
+Une seule condition manque : la ligne de prix reste celle d'aujourd'hui, sans erreur Liquid.
 
-### 3.2 Rendu
+### 3.2 Le registre d'éligibilité, produit par produit
+
+Deux métachamps produit, écrits seulement par script :
+
+| Métachamp | Sens |
+|---|---|
+| `offre.libre_des` (date) | le barré ne peut pas commencer avant cette date. Absent : libre. |
+| `offre.barre_fin` (date et heure) | la fin de l'offre pendant laquelle ce produit est barré. Le thème la compare à la fin de l'offre en cours. |
+
+Qui les écrit :
+
+- **Initialisation, une fois** : les produits dont un prix a monté depuis le relevé du 30/09 reçoivent `libre_des = 2026-10-31` (30 jours après la hausse du 01/10). Liste au § 2.
+- **À chaque pose d'offre** (`offres.py appliquer`) : chaque produit actif dont une variante atteint le seuil, et dont `libre_des` est absent ou passé, reçoit `barre_fin = fin de l'offre` et `libre_des = fin + 30 jours`. Les autres ne sont pas touchés. Une repose de la même offre (relance le même jour) reporte la marque des produits déjà marqués pour l'offre remplacée.
+- **À chaque hausse de prix** (`prix_marge.py`) : le produit monté reçoit `libre_des = jour de la hausse + 30 jours`.
+
+### 3.3 Rendu
 
 ```
-199,00 €                               prix inchangé, noir, jamais barré
-+-------------------------------------+
-| Avec l'offre du jour : 189,00 €     |
-| 10 € de remise dès 120 € d'achat,   |
-| appliquée automatiquement au panier |
-| Fin dans 05:12:33                   |  minuteur existant, date réelle
-+-------------------------------------+
+~~229,00 €~~  209,00 €  TTC · Disponible, livraison offerte en France
+Offre du jour, fin dans [04 h] [52 m] [26 s]
+[ Ajouter au panier · ~~229,00~~ 209,00 € ]
 ```
 
-- Le prix affiché vaut `variant.price` moins `montant`. Les deux sont TTC.
-- Le texte de la condition reprend le montant et le seuil, lus dans le métachamp, jamais écrits en dur.
-- Les couleurs et la taille du chiffre se choisissent sur les maquettes. La décision 6 du plan offres (« le prix reste noir sur la fiche ») vaut pour le prix produit. Le chiffre de l'encart peut être terracotta si Raji le retient sur maquette.
-- Pas d'encart dans la barre collante.
+- Barré en gris `#8A7860`, barré d'un trait ; prix avec l'offre en encre `#2B1F14`, à la taille du prix actuel (décision 6 du plan offres : le prix reste noir sur la fiche).
+- Ligne minuteur : `ch-minuteur` existant, libellé « Offre du jour, fin dans ».
+- Bouton : le créneau `<s class="ch-cta-barre">` déjà présent porte le prix habituel, `.ch-cta-prix` le prix avec l'offre, **seulement quand le produit seul est sélectionné**. Une formule choisie garde son propre affichage.
+- Les données structurées (JSON-LD) gardent le prix produit réel : la remise est une remise de commande, et le flux Google porte ce même prix.
 
-### 3.3 Pièces
+### 3.4 Pièces
 
 | Pièce | Rôle |
 |---|---|
-| `offres.py` | écrit en plus `montant` et `seuil` dans le métachamp. Tests dans `test_offres.py`. |
-| `snippets/ch-offre-fiche.liquid` (nouveau) | seul rendu de l'encart. Paramètres : `product`, `variant`. Porte `data-ch-seuil`, `data-ch-montant`, `data-ch-fin`. Réutilise `ch-minuteur` pour le décompte. |
-| `sections/ch-fiche-produit.liquid` | appel du snippet sous la ligne de prix, en desktop et en mobile |
-| `sections/ch-fiche.liquid` | idem pour le Massif |
-| JS de variante (dans les deux sections) | au changement de variante, recalcule le prix de l'encart et le montre ou le cache selon le seuil ; le cache aussi quand le décompte atteint zéro |
+| `barre.py` (nouveau) | fonctions pures de l'éligibilité ; initialisation du registre ; marquage à la pose d'une offre ; interrupteur `--couper` / `--allumer` |
+| `offres.py` | `appliquer` appelle le marquage après la pose de la remise |
+| `prix_marge.py` | pose `libre_des` sur chaque produit qu'il monte |
+| `snippets/ch-prix-offre.liquid` (nouveau) | seul rendu du barré et de la ligne minuteur, sous les mêmes conditions |
+| `snippets/ch-prix-offre-js.liquid` (nouveau) | bouton et échéance côté navigateur, rendu une fois par section |
+| `sections/ch-fiche-produit.liquid`, `sections/ch-fiche.liquid` | le prix desktop et mobile passe par `ch-prix-offre` |
 
-Le plan offres du 30/09 disait (décision 8) : minuteur dans le bandeau, l'en-tête des formules et le tiroir, « nulle part ailleurs ». La demande du 02/10 ajoute la fiche, à consigner dans le plan offres.
+### 3.5 Cas limites, chacun avec son test
 
-### 3.4 Cas limites, chacun avec son test
+1. Interrupteur coupé : aucun barré nulle part.
+2. Métachamp d'offre absent, ou sans `montant` ou `seuil` : aucun barré.
+3. `fin` passée côté serveur : aucun barré. Passée page ouverte ou servie depuis le cache : le JS retire barré, ligne minuteur et barré du bouton.
+4. Produit monté le 01/10 (`libre_des` au 31/10) : aucun barré avant cette date, même au-dessus du seuil.
+5. Produit déjà barré il y a moins de 30 jours : la pose d'une nouvelle offre ne le marque pas.
+6. Pose répétée de la même offre le même jour : les produits marqués le restent, rien ne s'empile.
+7. Variante sous le seuil : prix normal. Prix exactement égal au seuil : barré.
+8. Formule choisie : le bouton n'affiche pas le barré de l'offre.
 
-1. Métachamp absent, ou sans `montant` ou `seuil` : rien.
-2. `fin` passée côté serveur : rien.
-3. `fin` passée pendant que la page est ouverte, ou page servie depuis le cache : le JS retire l'encart.
-4. Produit hors cible : rien.
-5. Poteau de rechange : variante courte sous le seuil, puis variante longue au-dessus. L'encart apparaît, le prix suit, retour en arrière : il disparaît.
-6. Prix exactement égal au seuil : l'encart s'affiche.
-7. Variante indisponible : rien.
-8. Jour 3 (35 € dès 300 €) : aucun encart sur aucune fiche.
+### 3.6 Contrôle et déploiement
 
-### 3.5 Contrôle et déploiement
-
-1. Maquettes (artifact), desktop et mobile, sur deux fiches réelles (l'arbre 184 cm et un poteau), avec au moins deux variantes de couleur pour le chiffre. **Validation de Raji.**
-2. Duplication de MAIN (`dupliquer_theme.py`), contrôle de la liste des fichiers, patch par substitution sur les fichiers tirés du thème. Jamais de régénération par un générateur.
-3. `verif_offres.py` étendu, sur les pages servies du thème dupliqué :
-   - l'encart est présent si et seulement si le prix est au moins égal au seuil ;
-   - le chiffre affiché égale le prix moins le montant ;
-   - l'encart est absent quand l'échéance est passée ;
-   - témoin négatif : une fiche sous le seuil.
-4. Vrai panier en session navigateur (Playwright), produit seul au-dessus du seuil : le total après remise égale le chiffre de l'encart.
-5. GO de Raji, puis publication.
+1. Maquettes validées (version 2).
+2. Registre initialisé, interrupteur allumé, marquage vérifié par lecture des métachamps.
+3. Duplication de MAIN, patch par substitution sur les fichiers tirés, jamais de régénération.
+4. Harnais `verif_barre.py` sur les pages servies du thème dupliqué : barré présent si et seulement si le produit est marqué pour l'offre en cours et le prix atteint le seuil ; montants justes ; JSON-LD inchangé ; témoins négatifs (produit monté le 01/10, produit sous le seuil).
+5. Vrai panier Storefront : le total du produit seul égale le prix affiché à côté du barré.
+6. GO de Raji, publication, puis lecture des diagnostics Merchant Center le lendemain du premier barré (§ 7).
 
 ## 4. Partie B : la relance panier abandonné
 
@@ -171,7 +180,7 @@ Le chevauchement d'une semaine garantit qu'un email parti le dernier jour du moi
 
 ## 5. Gates
 
-- **HALAL** : aucun barré sur la fiche. Le minuteur ne lit que la date de fin réelle. La date du code est réelle. Aucune rareté.
+- **HALAL** : un barré ne s'affiche que sur un produit éligible au registre (§ 3.2), la référence est toujours le plus bas prix des 30 jours. Le minuteur ne lit que la date de fin réelle. La date du code est réelle. Aucune rareté.
 - **Plancher x2** après remise, sur le coût réel : le code ne se cumule pas, et les produits sous x2,23 sont exclus.
 - **Pushes** : thème dupliqué seulement jusqu'au GO de Raji. `garde_gmc.py` reste actif. On repousse le même fichier si le storefront ne change pas.
 - **Zéro tiret cadratin** sur chaque fichier touché.
@@ -183,6 +192,8 @@ Le chevauchement d'une semaine garantit qu'un email parti le dernier jour du moi
 - Le code `JULIANN20` (20 % sur les arbres, sans date de fin, créé le 02/10 à 17 h 27). Il met les arbres à x1,80, sous le plancher. Signalé à Raji, non traité ici.
 
 ## 7. Risques
+
+- **Prix non concordant chez Google** : le Massif, l'arbre 170 cm, le compact et le parcours 5 éléments sont dans la campagne Shopping active. Google peut lire « 229 € barré, 209 € » sur la page alors que le flux dit 229 €, et suspendre le produit. Parade : JSON-LD au prix réel, lecture des diagnostics Merchant Center le lendemain du premier barré, et `barre.py --couper` qui éteint le barré partout en une commande.
 
 - **Session parallèle** : `test_offres.py` et `verif_offres.py` portent des modifications non commitées le 02/10 (lecture du texte imbriqué du bandeau). Relire l'état de ces fichiers avant toute écriture, et bâtir dessus sans les écraser.
 - **Délai d'abandon** : si Shopify impose plus de 10 minutes avant de déclarer l'abandon, on prend son minimum et on rapporte le chiffre mesuré.
