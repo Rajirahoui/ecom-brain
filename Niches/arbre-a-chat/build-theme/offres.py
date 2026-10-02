@@ -249,6 +249,57 @@ def offres_posees():
     ]
 
 
+def valeur_metachamp(offre, fin):
+    """Ce que le theme lit dans offre.courante.
+
+    Montant et seuil y sont en nombres : l'encart de la fiche calcule le prix
+    au panier avec eux. Les deviner dans le texte ferait mentir le prix le jour
+    ou le texte change.
+    """
+    return {
+        "cle": offre["cle"],
+        "titre": offre["titre"],
+        "bandeau": offre["bandeau"],
+        "bandeau_court": offre["bandeau_court"],
+        "badge": f"{offre['montant']} € DE REMISE",
+        "cible": offre["cible"],
+        "montant": offre["montant"],
+        "seuil": offre["seuil"],
+        "fin": fin,
+    }
+
+
+def completer_metachamp(existant):
+    """Le metachamp en place, complete de montant et seuil, meme date de fin.
+
+    Sert a mettre a niveau l'offre deja posee sans toucher a sa remise : la
+    date de fin reste celle que la remise porte. Cle inconnue ou fin absente :
+    None, on n'invente rien.
+    """
+    if not existant.get("fin"):
+        return None
+    for offre in ROTATION:
+        if offre["cle"] == existant.get("cle"):
+            return valeur_metachamp(offre, existant["fin"])
+    return None
+
+
+def ecrire_metachamp(valeur):
+    """Ecrit offre.courante sur la boutique."""
+    from shopify import gql
+
+    boutique = gql("{shop{id}}")["data"]["shop"]["id"]
+    m = gql(
+        "mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m)"
+        "{userErrors{field message}}}",
+        {"m": [{"ownerId": boutique, "namespace": "offre", "key": "courante",
+                "type": "json", "value": json.dumps(valeur, ensure_ascii=False)}]},
+    )["data"]["metafieldsSet"]
+    if m["userErrors"]:
+        raise SystemExit(f"metachamp refuse : {m['userErrors']}")
+    print("  metachamp offre.courante ecrit")
+
+
 def appliquer(offre=None, fin=None, sec=True):
     """Pose l'offre du jour : une remise de commande datee, et le metachamp.
 
@@ -265,18 +316,7 @@ def appliquer(offre=None, fin=None, sec=True):
     fin = fin or fin_de_journee().isoformat()
     debut = dt.datetime.now().astimezone().isoformat()
     p = payload_remise(offre, debut, fin)
-    valeur = json.dumps(
-        {
-            "cle": offre["cle"],
-            "titre": offre["titre"],
-            "bandeau": offre["bandeau"],
-            "bandeau_court": offre["bandeau_court"],
-            "badge": f"{offre['montant']} € DE REMISE",
-            "cible": offre["cible"],
-            "fin": fin,
-        },
-        ensure_ascii=False,
-    )
+    valeur = valeur_metachamp(offre, fin)
 
     anciennes = offres_posees()
     print(f"offre du jour : {offre['titre']}")
@@ -300,16 +340,7 @@ def appliquer(offre=None, fin=None, sec=True):
         raise SystemExit(f"pose refusee : {r.get('errors') or noeud.get('userErrors')}")
     print(f"  posee {p['title']}")
 
-    boutique = gql("{shop{id}}")["data"]["shop"]["id"]
-    m = gql(
-        "mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m)"
-        "{userErrors{field message}}}",
-        {"m": [{"ownerId": boutique, "namespace": "offre", "key": "courante",
-                "type": "json", "value": valeur}]},
-    )["data"]["metafieldsSet"]
-    if m["userErrors"]:
-        raise SystemExit(f"metachamp refuse : {m['userErrors']}")
-    print("  metachamp offre.courante ecrit")
+    ecrire_metachamp(valeur)
     return p
 
 
@@ -372,5 +403,19 @@ if __name__ == "__main__":
             ok, x = viabilite_panier(o, cat, handles)
             marge = f"x{x:.2f}" if x else "x?"
             print(f"{'OK ' if ok else 'KO '} {marge:>6}  {badge(o, cat):<22}  {o['titre']}")
+    elif sys.argv[1:2] == ["metachamp"]:
+        from verif_offres import offre_en_base
+
+        meta = offre_en_base()
+        if meta is None:
+            raise SystemExit("aucun metachamp offre.courante en place, rien a completer")
+        nouveau = completer_metachamp(json.loads(meta["value"]))
+        if nouveau is None:
+            raise SystemExit(f"cle inconnue ou fin absente : {meta['value']}")
+        print(json.dumps(nouveau, ensure_ascii=False, indent=1))
+        if "--ecrire" in sys.argv:
+            ecrire_metachamp(nouveau)
+        else:
+            print("a blanc. Relancer avec --ecrire.")
     else:
         print(json.dumps(etat_du_jour(), ensure_ascii=False, indent=1))
