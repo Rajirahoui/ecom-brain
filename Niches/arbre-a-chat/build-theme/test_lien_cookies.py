@@ -71,7 +71,12 @@ def test_le_lien_ouvre_les_preferences_et_retombe_sur_la_politique():
 
 
 ETAT_OK = {"theme_servi": "200899985791", "theme_attendu": "200899985791",
-           "lien_present": True, "clic": True, "dialogue_visible": True}
+           "lien_present": True, "dialogue_avant": False, "clic": True, "dialogue_visible": True}
+
+
+def test_verdict_fenetre_deja_ouverte_avant_le_clic():
+    e = dict(ETAT_OK, dialogue_avant=True)
+    assert any("avant le clic" in x for x in verdict(e))
 
 
 def test_verdict_conforme():

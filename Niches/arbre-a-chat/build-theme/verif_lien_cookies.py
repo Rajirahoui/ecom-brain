@@ -29,12 +29,14 @@ DIALOGUE = "#shopify-pc__prefs__dialog"
 
 
 def verdict(etat):
-    """etat : theme_servi, theme_attendu, lien_present, clic, dialogue_visible.
+    """etat : theme_servi, theme_attendu, lien_present, dialogue_avant, clic, dialogue_visible.
     Rend la liste des ecarts, vide si conforme. S'arrete au premier ecart bloquant."""
     if etat["theme_servi"] != etat["theme_attendu"]:
         return [f"theme servi {etat['theme_servi']} au lieu de {etat['theme_attendu']}"]
     if not etat["lien_present"]:
         return ["lien « Gérer les cookies » absent du pied de page"]
+    if etat.get("dialogue_avant", True):
+        return ["fenetre des preferences deja ouverte avant le clic : le clic ne prouverait rien"]
     if not etat["clic"]:
         return ["clic impossible sur le lien (masque ou recouvert)"]
     if not etat["dialogue_visible"]:
@@ -68,16 +70,18 @@ def mesurer(attendu, apercu, largeur, port):
             const v = [...document.querySelectorAll('{SEL_LIEN}')].find(a => a.offsetParent);
             if (v) v.setAttribute('data-verif-cible', '1');
             return !!v; }})()"""))
+        visible = f"""(() => {{ const d = document.querySelector('{DIALOGUE}');
+            return !!(d && getComputedStyle(d).display !== 'none' && d.getBoundingClientRect().height > 0); }})()"""
+        avant = bool(n.js(visible))
         clic = ouvert = False
-        if present:
+        if present and not avant:
             n.js(f"document.querySelector('{CIBLE}').scrollIntoView({{block: 'center'}})")
             n.attendre(2)
             clic = n.cliquer(CIBLE)
             n.attendre(2)
-            ouvert = bool(n.js(f"""(() => {{ const d = document.querySelector('{DIALOGUE}');
-                return !!(d && getComputedStyle(d).display !== 'none' && d.getBoundingClientRect().height > 0); }})()"""))
+            ouvert = bool(n.js(visible))
         return {"theme_servi": servi, "theme_attendu": attendu, "lien_present": present,
-                "clic": clic, "dialogue_visible": ouvert}
+                "dialogue_avant": avant, "clic": clic, "dialogue_visible": ouvert}
     finally:
         n.close()
 

@@ -20,6 +20,9 @@ La politique du paiement portait en plus « l’adressecontact@chateliers.com »
 Usage :
     python3 politique_cookies.py            essai a blanc
     python3 politique_cookies.py --ecrire   ecrit les deux documents et les relit
+    python3 politique_cookies.py --ecrire --page   la page du pied de page seule
+        (la politique du paiement reste en gestion automatique Shopify, decision
+        de Raji du 02/10 : l'API la refuse tant que l'automatique est actif)
 """
 import sys
 from pathlib import Path
@@ -123,6 +126,8 @@ def main():
 
     ecrire = "--ecrire" in sys.argv
     docs = lire_docs(gql)
+    if "--page" in sys.argv:
+        docs = {nom: html for nom, html in docs.items() if nom.startswith("page")}
     neufs = {}
     for nom, html in docs.items():
         html_corrige, n = corriger_contact(html)
