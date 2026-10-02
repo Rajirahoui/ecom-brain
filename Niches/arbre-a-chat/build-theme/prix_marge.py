@@ -106,6 +106,13 @@ def ecrire(lignes):
             print(f"  ECHEC {handle} : {r['userErrors']}")
         else:
             print(f"  {handle} : {avant:.2f} -> {apres:.2f} ({len(lot)} variantes)")
+            from barre import libre_apres_hausse
+            import datetime as dt
+
+            gql("mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}",
+                {"m": [{"ownerId": p["id"], "namespace": "offre", "key": "libre_des",
+                        "type": "single_line_text_field",
+                        "value": libre_apres_hausse(dt.date.today())}]})
 
 
 if __name__ == "__main__":

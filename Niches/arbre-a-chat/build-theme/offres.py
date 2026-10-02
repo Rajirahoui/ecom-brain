@@ -319,6 +319,10 @@ def appliquer(offre=None, fin=None, sec=True):
     valeur = valeur_metachamp(offre, fin)
 
     anciennes = offres_posees()
+    from verif_offres import offre_en_base
+
+    meta_avant = offre_en_base()
+    fin_remplacee = json.loads(meta_avant["value"]).get("fin") if meta_avant else None
     print(f"offre du jour : {offre['titre']}")
     print(f"  fin         : {fin}")
     print(f"  a retirer   : {[t for _, t, _ in anciennes] or 'aucune'}")
@@ -341,6 +345,9 @@ def appliquer(offre=None, fin=None, sec=True):
     print(f"  posee {p['title']}")
 
     ecrire_metachamp(valeur)
+    from barre import marquer
+
+    marquer(offre, fin, fin_remplacee=fin_remplacee)
     return p
 
 
