@@ -4,7 +4,7 @@ title: "Google Ads : structure du compte et première campagne Shopping"
 niche: arbre-a-chat
 etape: 9 (lancement, acquisition Google payante)
 created: 2026-09-30
-updated: 2026-10-01
+updated: 2026-10-02
 tags: [ecom, google-ads, shopping, lancement, arbre-a-chat]
 ---
 
@@ -202,7 +202,7 @@ Règle globale : **400 € HT dépensés, zéro vente sur les sept fiches → ar
 
 ## 6. Mesure
 
-État relevé sur la page servie le 29/09 : l'app Google & YouTube a posé la balise `AW-18457515678` (et `GT-TX2CHMQS`) par les événements client Shopify, avec **sept** conversions câblées : `purchase`, `add_to_cart`, `begin_checkout`, `add_payment_info`, `view_item`, `page_view`, `search`. Bandeau de consentement : celui de Shopify (API Customer Privacy), pas l'application prévue par le cerveau.
+État relevé sur la page servie le 29/09 : l'app Google & YouTube a posé la balise `AW-18457515678` (et `GT-TX2CHMQS`) par les événements client Shopify, avec **sept** conversions câblées : `purchase`, `add_to_cart`, `begin_checkout`, `add_payment_info`, `view_item`, `page_view`, `search`. Bandeau de consentement : celui de Shopify (API Customer Privacy), retenu le 02/10 à la place de l'application Consentic prévue par le cerveau (décision de Raji).
 
 Exigences, toutes vérifiées **avant** l'activation :
 
