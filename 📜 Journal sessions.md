@@ -1,12 +1,28 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-20
+updated: 2026-10-02
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-10-02] : mesure complète, GA4 créé, campagne Shopping test 1 active au 3 octobre
+
+**Demande de Raji.** Vérifier que tout est activé pour suivre les stats, les conversions et le trafic avant la campagne Shopping, savoir si la vérification Dun & Bradstreet est obligatoire, puis créer la campagne.
+
+**Ce qui était déjà en place.** Balise Google Ads posée par l'app Google & YouTube (7 événements, achat câblé), Consent Mode v2 prouvé le 01/10, taggage automatique, Merchant Center associé, suivi avancé des conversions actif. D&B : recommandée, pas obligatoire, la validation de l'annonceur est faite.
+
+**Ce qui manquait, et ce qui a été fait.** L'achat n'avait jamais été prouvé : commande test #1003 en mode test Shopify Payments après « Accepter », un seul événement purchase à 9,90 € EUR, les quatre signaux v2 accordés, commande annulée ensuite. GA4 n'existait pas : propriété Chateliers `G-YCNWELWQ92` créée, branchée par l'app (7 événements, achat compris), liée à Google Ads, conservation 14 mois, cookies Google ramenés à 13 mois. Lien « Gérer les cookies » posé dans le pied de page en ligne, rubrique cookies publiée sur la page Confidentialité (RGPD).
+
+**Décisions de Raji.** Bandeau de cookies Shopify gardé à la place de Consentic (écrit au cerveau 01, section 6). Clarity gardé tel quel, en mode sans consentement de Microsoft avant le choix. Politique de confidentialité automatique de Shopify gardée. Départ de la campagne le 3 octobre à minuit pour un J0 complet.
+
+**Écarts trouvés en route.** Le Chrome de Raji servait un ancien thème en aperçu. Clarity collecte sans cookie avant le choix et après un refus. La politique automatique porte un e-mail recollé (« adressecontact »). Surtout : la création Shopping en mode « sélection de produits » laissait « Tout le reste » inclus à 0,45 €, soit les 70 autres produits du catalogue ; corrigé en Exclu avant toute diffusion, grâce à la relecture prévue au plan.
+
+**Campagne.** Shopping FR Test 1, ID 24319157485 : Shopping standard, CPC manuel, 20 € par jour, France en Présence, Recherche Google seule, 7 fiches (0,41 € pour les 3 arbres, 0,37 € pour les 4 muraux), 70 mots-clés exclus, suffixe UTM. Enveloppe 400 € HT, environ 20 jours.
+
+**Prochaine étape.** Lecture J1 le 04/10 (impressions par fiche), J3 le 06/10, J7 le 10/10. Contrôle à J+1 qu'aucun achat GA4 n'est importé comme conversion principale dans Google Ads.
 
 ## [2026-09-20] : les accordeons de specs deviennent une grille, et ce qu'on n'a pas copie au concurrent
 

@@ -75,3 +75,4 @@ Règles de décision : [[Google Ads — Structure compte]] § 5. Une ligne par d
 
 | Date | Jour | Fiche ou campagne | Chiffre déclencheur | Issue | Détail |
 |---|---|---|---|---|---|
+| 02/10/2026 | J0 = 03/10 | Shopping FR · Test 1 (24319157485) | activation validée par Raji | **campagne activée**, départ programmé le 03/10/2026 à 0 h | Fenêtre : 400 € HT (480 € payés) à 20 € par jour, fin prévue vers le 22/10/2026 (20 jours pleins), sans prolongation (aucun crédit de bienvenue). Rien ne se touche avant J7 (10/10), sauf +0,10 € sur une fiche sans aucune impression à J3 (06/10). Lectures : J1 le 04/10, J3 le 06/10, J7 le 10/10 |
