@@ -27,11 +27,13 @@
     {%- assign ch_barre = true -%}
   {%- endif -%}
 {%- endif -%}
-{%- if partie == 'minuteur' -%}
+{%- if partie == 'eligible' -%}
+  {%- if ch_barre -%}1{%- endif -%}
+{%- elsif partie == 'minuteur' -%}
   {%- if ch_barre -%}<div class="ch-prix-offre-minuteur">{%- render 'ch-minuteur', libelle: 'Offre du jour, fin dans', libelle_court: 'Fin dans' -%}</div>{%- endif -%}
 {%- elsif ch_barre -%}
   {%- assign ch_apres = variant.price | minus: ch_montant -%}
-<s class="ch-prix-barre" data-ch-seuil="{{ ch_seuil }}" data-ch-montant="{{ ch_montant }}" data-ch-fin="{{ ch_offre.fin }}" data-ch-seul="{{ variant.price }}" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille | minus: 4 }}px; color: #8A7860; text-decoration-thickness: 1.5px;">{{ variant.price | money_without_currency }} €</s><span class="ch-prix-actuel" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ ch_apres | money_without_currency }} €</span>
+<s class="ch-prix-barre" data-ch-seuil="{{ ch_seuil }}" data-ch-montant="{{ ch_montant }}" data-ch-fin="{{ ch_offre.fin }}" data-ch-seul="{{ variant.price }}" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille | minus: 4 }}px; color: #8A7860; text-decoration-thickness: 1.5px;">{{ variant.price | money_without_currency }} €</s><span class="ch-prix-actuel{% if taille == 19 %} ch-prix-mob{% endif %}" style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ ch_apres | money_without_currency }} €</span>{%- if taille == 19 -%}<span class="ch-prix-livraison" style="font-size: 12.5px; color: #2B7A3F; font-weight: 600;">· Livraison offerte</span><style>.ch-prix-mob ~ span:not(.ch-prix-livraison){display:none}</style>{%- endif -%}
 {%- else -%}
 <span style="font-family: 'Young Serif', Georgia, serif; font-size: {{ taille }}px; color: #2B1F14;">{{ variant.price | money_without_currency }} €</span>
 {%- endif -%}

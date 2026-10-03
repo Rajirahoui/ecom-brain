@@ -30,7 +30,8 @@
   }
   function expirer(){
     if (vivant()) return;
-    document.querySelectorAll('.ch-prix-barre, .ch-prix-offre-minuteur').forEach(function(e){ e.hidden = true; });
+    document.querySelectorAll('.ch-prix-barre, .ch-prix-offre-minuteur, .ch-offre-formule').forEach(function(e){ e.hidden = true; });
+    document.querySelectorAll('.ch-offre-formule').forEach(function(e){ var p = e.nextElementSibling; if (p) { p.textContent = fmt(parseInt(e.getAttribute('data-ch-seul'), 10)) + ' \u20ac'; } });
     document.querySelectorAll('.ch-prix-actuel').forEach(function(e){ e.textContent = fmt(seul) + ' €'; });
     if ((window.chBaseCents || 0) === seul) {
       document.querySelectorAll('.ch-cta-barre').forEach(function(x){ x.hidden = true; });

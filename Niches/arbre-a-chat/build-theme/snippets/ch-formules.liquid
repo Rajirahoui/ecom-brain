@@ -194,8 +194,13 @@
         {%- if ch_p.sous_titre != blank -%}<span style="font-size: 12.5px; color: #5C4B3A;">{{ ch_p.sous_titre | escape }}</span>{%- endif -%}
       </span>
       <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex-shrink: 0;">
-        {%- if ch_barre_calc_cents -%}<s class="ch-formule-barre" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_barre_calc_cents | money_without_currency }} €</s>{%- endif -%}
-        <span class="ch-formule-prix" style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{{ ch_prix_calc_cents | money_without_currency }} €</span>
+        {%- assign ch_offre_px = nil -%}
+        {%- if ch_barre_calc_cents == blank and ch_prix_calc_cents == product.selected_or_first_available_variant.price -%}
+          {%- capture ch_offre_ok -%}{%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'eligible' -%}{%- endcapture -%}
+          {%- if ch_offre_ok contains '1' -%}{%- assign ch_offre_montant = shop.metafields.offre.courante.value.montant | times: 100 -%}{%- assign ch_offre_px = ch_prix_calc_cents | minus: ch_offre_montant -%}{%- endif -%}
+        {%- endif -%}
+        {%- if ch_barre_calc_cents -%}<s class="ch-formule-barre" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_barre_calc_cents | money_without_currency }} €</s>{%- elsif ch_offre_px -%}<s class="ch-formule-barre ch-offre-formule" data-ch-seul="{{ ch_prix_calc_cents }}" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_prix_calc_cents | money_without_currency }} €</s>{%- endif -%}
+        <span class="ch-formule-prix" style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{% if ch_offre_px %}{{ ch_offre_px | money_without_currency }}{% else %}{{ ch_prix_calc_cents | money_without_currency }}{% endif %} €</span>
         {%- if ch_p.economie and ch_p.economie > 0 -%}<span style="background: #E8F3EA; color: #2B7A3F; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">ÉCONOMISEZ {{ ch_p.economie | times: 100 | round | money_without_currency }} €</span>{%- endif -%}
       </span>
     </span>
