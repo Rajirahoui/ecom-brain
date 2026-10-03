@@ -1,12 +1,22 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-10-02
+updated: 2026-10-03
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-10-03] : lot 6 de huit guides, la veine marque passe au griffoir
+
+- Demande de Raji : 7 ou 8 articles sur des mots-clés de concurrents, année dans les titres, cannibalisation vérifiée. `arbre-a-chat-gifi` et `arbre-a-chat-ikea` existaient déjà : le lot croise les enseignes avec le griffoir, l'herbe à chat et le jouet, plus deux saisonniers.
+- Premier relevé Search Console lu avant de choisir (03/09 au 02/10) : les pages de marque sortent en première page en deux à trois semaines (Gifi 8,4, B&M 7,7), les pages de comportement restent au delà de la position 50. Aucune requête de comportement dans ce lot.
+- Huit guides créés et programmés du 10 au 17 octobre : Black Friday 2026, cadeau de Noël, griffoir Gifi, griffoir Action, herbe à chat Action, Zolux, jouet Action, Botanic. Harnais 8/8, 41 FAQ sans doublon, 42 liens vérifiés, 404 en HEAD sur les huit. Blog Conseils : 45 articles dont 15 programmés.
+- Décisions de Raji : les huit sujets proposés ; « en 2026 » dans les titres, bascule 2027 en janvier après relecture des prix (un 2027 posé en octobre serait une date fausse) ; création et programmation directes.
+- Écartées : `griffoir chat carton` 1 300 et `arbre a chat soldes` 590 (SERP 100 % marchandes), `arbre a chat leroy merlin` 320 (enseigne sur dix positions), `calendrier de l avent chat` 2 400 (aucun produit au catalogue).
+- Outil : `build-theme/lier_lot6.py` et son test (5 verts). Il pose le lien de l'ancien guide vers le nouveau, seulement quand la cible répond 200.
+- **Prochaine étape** : `python3 lier_lot6.py --ecrire` après le 14/10 ; relevé Search Console du lot vers le 17/11 ; bascule des titres en 2027 en janvier. Détail : `Niches/arbre-a-chat/SEO — Carte mots-clés` § 18.
 
 ## [2026-10-03] : prix barré pendant l'offre, et relance panier abandonné
 

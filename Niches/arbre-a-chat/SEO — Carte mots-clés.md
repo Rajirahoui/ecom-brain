@@ -7,7 +7,7 @@ outil_reference: ubersuggest
 locId: 2250
 releve: 2026-08-30
 releve_corpus_etendu: 2026-09-03
-updated: 2026-09-03
+updated: 2026-10-03
 tags: [ecom, seo, mots-cles, cannibalisation, arbre-a-chat]
 ---
 
@@ -1049,3 +1049,150 @@ Deux constats tirés de cette passe, et ils valent au delà de ce lot.
 - [x] 51 PAA verbatim récoltées, FAQ posées par `build-theme/poser_faq.py` depuis une source unique
 - [x] Créés et programmés du 30 septembre au 9 octobre, **404 vérifiés en HEAD sur les dix**
 - [ ] Relevé Search Console à 30 jours, vers le 2026-11-08, pour savoir lesquelles captent
+
+---
+
+## 18. Le lot 6 de huit guides : la veine marque sur le griffoir et l'herbe à chat, deux saisonniers (2026-10-03)
+
+Demande de Raji le 2026-10-03 : sept ou huit articles, des mots-clés de concurrents à gros volume (Gifi, IKEA cités en exemple), l'année dans les titres (2026, 2027), cannibalisation vérifiée. Trois arbitrages rendus par Raji sur proposition : **les huit sujets ci-dessous**, **« en 2026 » maintenant puis bascule 2027 en janvier**, **création et programmation à la suite du lot 5**.
+
+> [!important] Ce que le relevé Search Console a tranché avant de choisir
+> Premier relevé GSC lisible (API, du 03/09 au 02/10) : 1 266 impressions, 17 clics. **Les pages de marque sortent en première page en deux à trois semaines** : `arbre-a-chat-gifi` position 8,4 (283 impressions, 7 clics), `arbre-a-chat-b-m` 7,7, `arbre-a-chat-lidl` 8,1, `arbre-a-chat-animalis` 7,9, `arbre-a-chat-zooplus` 9,6. **Les pages de comportement sont invisibles** : `chat-qui-miaule-la-nuit` position 95, `combien-de-temps-dort-un-chat` 53. Le § 17.1 annonçait « la suite passe par les requêtes de comportement » : la donnée dit l'inverse. Le lot 6 ne contient aucune requête de comportement.
+
+### 18.1 Volumes relevés le 2026-10-03, Ubersuggest FR locId 2250, sans accents
+
+`arbre a chat gifi` et `arbre a chat ikea` sont déjà portés (§ 15 et § 17). La veine neuve est la marque croisée avec **un autre produit du catalogue**.
+
+| Requête tête | Volume | SD | Grappe mesurée | Verdict |
+|---|---|---|---|---|
+| `cadeau pour chat` | **1 600** | 14 | + `idée cadeau pour chat` 320, `cadeau noel chat` 260, `le meilleur cadeau pour chat` 90, `cadeau pour chat noël` 70 : ~2 300 | **retenu**, article 2, saisonnier |
+| `griffoir chat gifi` | **590** | 20 | + `maison griffoir chat gifi` 90, `tapis griffoir chat gifi` 70 | **retenu**, article 3 |
+| `griffoir chat action` | **590** | 21 | + `griffoir chat carton action` 90, `tapis griffoir chat action` 70 | **retenu**, article 4 |
+| `herbe a chat action` | **390** | 23 | | **retenu**, article 5 |
+| `jouet chat action` | **320** | 21 | | **retenu**, article 7 |
+| `arbre a chat zolux` | **260** | 16 | | **retenu**, article 6 |
+| `arbre a chat botanic` | **210** | 17 | | **retenu**, article 8 |
+| `arbre a chat black friday` | **170** | 19 | pic en novembre | **retenu**, article 1, saisonnier |
+| `calendrier de l avent chat` | 2 400 | 15 | + `lidl` 260, `scrapbooking` 110 | **écarté** : aucun calendrier au catalogue, la page promettrait un produit qu'on n'a pas (même règle que le filet de balcon au § 15.1) |
+| `griffoir chat carton` | 1 300 | 15 | | **écarté** : SERP 100 % marchands (amazon, leroymerlin, mr-bricolage, cdiscount, idealo), zéro éditorial, et aucun carton au catalogue |
+| `arbre a chat soldes` / `promo` | 590 / 260 | 30 / 32 | | **écartés** : SERP 100 % collections marchandes, même lecture que `pas cher` au § 16.1 |
+| `griffoir chat amazon` | 390 | 25 | | écarté sans relevé : règle Amazon du § 15.1 |
+| `arbre a chat leroy merlin` | 320 | 21 | | **écarté** : leroymerlin.fr sur 10 positions, les deux seuls tiers sont ses propres vidéos |
+| `arbre a chat manomano` | 260 | 19 | | écarté : place de marché |
+| `arbre a chat sol plafond` | 260 | 20 | | écarté : territoire des trois fiches produit |
+| `arbre a chat gamm vert` / `carrefour` / `pour 2 chats` | 170 / 170 / 170 | | | réserve, SERP non lues |
+| `griffoir chat maxi zoo` / `leclerc` / `ikea` | 140 / 110 / 70 | | | écartés : volume |
+| `hamac chat gifi` / `action` | 110 / 90 | | | écartés : volume |
+| `arbre a chat mural ikea` / `etagere murale chat ikea` | 0 / 0 | | | écartés : aucun volume. **IKEA n'a plus rien à donner** au delà de l'article du lot 5 |
+
+### 18.2 Les SERP lues avant de choisir
+
+Règle inchangée : une requête de marque n'est jouable que si une page tierce y figure déjà.
+
+| Requête | Occupants du top 16 | Place pour nous |
+|---|---|---|
+| `cadeau pour chat` (fraîche, 03/10) | amazon ×2, chiensetchatsnaturellement DA 30, medoretcie 38, **jardiland « 14 idées de cadeaux »**, bagane DA 20, **zooplus magazine**, **ziggyfamily blog DA 37**, **catisfactions DA 26**, **patoun.com DA 15 « 10 idées cadeaux »**, thewouf DA 16 | **oui, largement** : la liste éditoriale est le format récompensé |
+| `griffoir chat gifi` (fraîche, 03/10) | gifi.fr, gifi-guadeloupe DA 21, **journaldesseniors.20minutes DA 93**, **promoalert blog DA 35**, instagram, facebook ×2, **bienchien.fr DA 17 « Guide 2026 »**, **animalaxy DA 40**, tiktok ×2, coursesmalin DA 11 | **oui** : quatre pages éditoriales tierces |
+| `griffoir chat action` (cache du 11/09) | action.com ×5 (DA 76), facebook ×2, **maison.20minutes DA 93**, tiktok, **mariefrance DA 72**, **animalaxy DA 40** | **oui**, mais Action tient cinq positions : terrain plus dur que Gifi, cf. `arbre-a-chat-action` en position 18 à 24 |
+| `herbe a chat action` (cache du 14/09) | action.com ×3, **santevet.be DA 37 en 3**, instagram, facebook ×3, tiktok ×2, amazon, **catisfactions DA 26** | **oui** |
+| `jouet chat action` (cache du 16/09) | action.com ×7, cdiscount, **pause-maison.ouest-france DA 93**, **leparisien DA 93**, youtube | **oui** : deux pages de presse |
+| `arbre a chat zolux` (cache du 18/09) | zolux.com ×4 (DA 42), truffaut, **doetka DA 21**, zoomalia, amazon, youtube, idealo, animalis, **placedesvetos DA 20** | moyen : terrain de revendeurs, même profil que Trixie |
+| `arbre a chat botanic` (cache du 19/08) | botanic.com ×6 (DA 57), facebook ×2, instagram, puis **animalis, truffaut, jardiland** | moyen : la SERP dégénère en collections d'autres enseignes après la position 10, même signe que `animalis` au § 16.2 |
+| `arbre a chat black friday` (cache du 22/08) | **griffedamour DA 21 en position 1** avec une page dédiée, animalis, cdiscount, gammvert, e.leclerc, **polytrans « Black Friday 2022 »**, but, idealo, **leparisien 2023**, bagane DA 20 | **oui** : un concurrent direct à DA 21 tient la tête, deux articles datés tiennent encore |
+| `arbre a chat leroy merlin` (fraîche) | leroymerlin.fr ×10 | **non** |
+| `griffoir chat carton` (fraîche) | amazon ×2, leroymerlin ×2, mr-bricolage, cdiscount, lacompagniedesanimaux, idealo | **non** |
+| `arbre a chat soldes` (cache du 12/09) | maxizoo, animalis, cdiscount, zoomalia, jardiland, gifi, idealo, truffaut, maisonsdumonde, but, zooplus | **non** |
+
+### 18.3 Contrôle de cannibalisation
+
+**Un, normalisation.** Les huit requêtes tête, sans accents et au singulier, ne se confondent avec aucune ligne du § 1, aucune page produit, ni aucune des 37 URL déjà créées.
+
+**Deux, ce que le domaine consomme.** Sans effet.
+
+**Trois, recouvrement mesuré.** Les paires de même enseigne ont été comparées **à l'URL**, pas au domaine : le domaine de la marque est par construction commun aux deux SERP, il ne dit rien de l'intention.
+
+| Paire testée | Communs | Verdict |
+|---|---|---|
+| `griffoir chat gifi` × `arbre a chat gifi` (en ligne) | **0 URL commune** ; 4 domaines sur 10 (gifi.fr, instagram, facebook, tiktok), **0 page tierce commune** | deux pages, lien de désambiguïsation prévu |
+| `griffoir chat action` × `arbre a chat action` (en ligne) | action.com et facebook en domaines ; deux fiches arbre d'action.com apparaissent sur la SERP griffoir | deux pages, lien de désambiguïsation prévu |
+| `griffoir chat action` × `herbe a chat action` | 1 URL commune (la catégorie chat d'action.com) | deux pages |
+| `herbe a chat action` × `herbe-a-chat-a-quoi-ca-sert` (en ligne) | santevet et catisfactions, pages « effets », figurent sur la SERP Action | deux pages, séparées par le contenu : la nouvelle ne traite que ce que l'enseigne vend, et renvoie à l'ancienne pour les effets |
+| `arbre a chat zolux` × `arbre a chat trixie` (en ligne) | amazon, idealo, truffaut, animalis : 40 %, tous revendeurs | deux pages |
+| `arbre a chat black friday` × `arbre a chat` (accueil) | griffedamour, animalis, idealo, facebook : 40 % | pas de conflit, l'intention est datée |
+| `arbre a chat botanic` × `arbre a chat animalis` (en ligne) | animalis.com : 10 % | deux pages |
+| `cadeau pour chat` × `chat-et-sapin-de-noel` (programmé le 18/11) | aucun | deux pages |
+
+Aucune paire n'approche les seuils du corpus (6/10, ou environ 8/10). **Signal réel relevé en GSC** : `arbre-a-chat-gifi` sort déjà en position 15 sur `griffoir chat gifi` et 17 sur `maison griffoir chat gifi`, `arbre-a-chat-action` en 28 sur `action griffoir chat`. C'est la raison du lien de désambiguïsation : l'ancienne page pointe la nouvelle avec l'ancre exacte.
+
+> [!todo] À faire après le 14/10 : `python3 lier_lot6.py --ecrire`
+> Les trois liens (Gifi, Action, herbe à chat) ne se posent que quand la cible répond 200. Le script relit le corps **en ligne**, pose une phrase avant la dernière H2, refuse d'écrire si le lien existe déjà. Tests : `test_lier_lot6.py`, 5 verts. État au 03/10 : les trois cibles sont en 404, rien n'est posé.
+
+### 18.4 Ce qui empêche les huit pages de se ressembler
+
+Données relevées le **2026-10-03** sur la source du vendeur. Aucun chiffre n'est estimé.
+
+| Page | Donnée d'ancrage relevée | Question propre | Source |
+|---|---|---|---|
+| Black Friday | vendredi 27 novembre 2026 ; article L112-1-1 du Code de la consommation lu sur Légifrance (prix le plus bas des trente derniers jours) ; quatre affichages réels : prix antérieur 59,99 → 41,99 €, prix conseillé 189,95 € face à 174,99 €, prix Club à moins 15 % du 28/09 au 04/10, balle griffoir 9,95 € le 12/09 puis 6,99 € le 03/10 | un prix conseillé n'est pas un prix antérieur | legifrance, animalis, zoomalia, botanic, action |
+| Cadeau | douze idées rangées par besoin, dont trois gratuites ; grattoir sapin Gifi 6,90 €, tente sapin Action 4,99 € « ne pas laver » | on offre un usage, pas un objet | gifi.fr, action.com |
+| Griffoir Gifi | 47 produits dans la catégorie, **23 griffoirs**, 22 entre 1,90 et 14,99 € ; carton 45 × 20 × 6 cm 4,95 € avec **charge maximale conseillée 10 kg** ; protège-canapé sisal 45 × 130 cm 9,95 € ; poteaux de 34 à 62,5 cm | trois familles sous vingt-trois noms, et la hauteur du poteau contre le chat dressé | gifi.fr |
+| Griffoir Action | recherche « griffoir » : **un seul résultat** ; balle Ø 35 × 20 cm 6,99 € (4,5/5, 8 avis), maison-grattoir carton 4,99 €, petit arbre 39 × 43 cm 6,99 € ; la fiche du griffoir carton rectangulaire **ne se sert plus** | un rayon qui tourne, et un prix qui dépend de la date | action.com |
+| Herbe à chat Action | spray Beasty 100 ml 0,99 €, soit 9,90 €/l, **aucune composition publiée** ; la fiche du kit de culture ne se sert plus | deux plantes sous un seul nom, et trois formats qui ne font pas le même travail | action.com |
+| Zolux | Boreal MDF mélaminé 8 mm FSC, 70/95/105 cm ; Wonderful Cat 92/114/158 cm, **colonnes Ø 17 cm** ; Montana chanvre et contreplaqué ; Boreal 105 cm : 59 × 59,5 × 106 cm, **8,5 kg**, 109,99 € ; Wonderful Cat 3 : 174,99 € pour 189,95 € conseillés | une marque qui ne vend pas en direct : le poids se lit chez le revendeur | zolux.com, doetka, zoomalia, animalis |
+| Jouet Action | 9 références ; canne 45 cm 0,82 €, lot de 6 à 0,99 €, canne à pêche 1,29 €, labyrinthe carton 2,99 €, lot à 4,99 € **annoncé 7 pièces au titre et 6 aux caractéristiques** | jouer à deux ou s'occuper seul | action.com |
+| Botanic | 98 références, relevé de 8,99 à 439 € ; **ligne « Origine » sur chaque fiche** (Chine à 99,99 €, Asie sur un Petrebels à 319 €) ; délai écrit (6 jours ouvrés plus 10) ; prix au centimètre de 0,39 à 2,54 € | trois étages de prix dans le même rayon | botanic.com |
+
+**Le gate HALAL sur ce lot.** Aucune page n'invente un défaut, un avis ou un test. Ce que la marque fait mieux que nous est écrit : la charge publiée sur un carton Gifi à 4,95 €, l'origine affichée par Botanic, le diamètre de colonne et la fabrication européenne de Zolux, le prix d'Action sur une canne. Les observations de SERP sont datées (« à la mi-septembre »), parce que les SERP lues sortaient du cache. La page Black Friday **n'annonce aucune remise** : elle écrit la règle des trente jours, dit que nous n'affichons ni compte à rebours ni faux stock, et qu'une offre éventuelle sera visible sur les fiches le jour venu. Une phrase a été retirée avant création : « nos arbres ne sont pas fabriqués en Europe », vraie mais qui engage la communication d'origine, décision qui appartient à Raji.
+
+### 18.5 L'année dans les titres : règle arrêtée le 2026-10-03
+
+Raji demandait 2026 **et 2027**. Un titre « 2027 » publié en octobre 2026 sur des prix relevés en octobre 2026 est une date fausse : le gate le refuse. Règle retenue par Raji :
+
+- **« en 2026 » maintenant**, sur les huit titres et leurs balises title ;
+- **bascule en janvier 2027** : relire les prix sur les sites des enseignes, corriger les corps, passer les titres en 2027. Les handles ne portent pas l'année et ne changent pas (`arbre-a-chat-black-friday`, pas `...-2026`) ;
+- les deux saisonniers gardent leur millésime réel jusqu'à leur prochaine édition ;
+- 2027 apparaît une fois, à sa place : la FAQ Black Friday donne le début des soldes d'hiver, le **mercredi 6 janvier 2027** (deuxième mercredi le 13, donc après le 12, la règle avance au premier).
+
+### 18.6 Le lot, tel que créé le 2026-10-03
+
+Huit `articleCreate` sans erreur, `isPublished: false` avec `publishDate` futur. Un par jour à la suite du lot 5, heure tirée entre 9 h et 18 h Paris. Les saisonniers partent en premier : il leur faut plusieurs semaines d'indexation avant novembre. Le blog Conseils passe de 37 à **45 articles**, dont 15 programmés.
+
+| # | Handle | Requête portée | Mise en ligne (Paris) | Mots | Collection | Produit en carte | Kicker |
+|---|---|---|---|---|---|---|---|
+| 1 | `arbre-a-chat-black-friday` | `arbre a chat black friday` | sam. 10 oct. 10 h 23 | 2 064 | arbres-a-chat | 184 cm | BLACK FRIDAY |
+| 2 | `cadeau-pour-chat` | `cadeau pour chat` | dim. 11 oct. 15 h 41 | 2 036 | accessoires | griffoir mural souris | CADEAU |
+| 3 | `griffoir-chat-gifi` | `griffoir chat gifi` | lun. 12 oct. 9 h 52 | 2 017 | griffoirs | griffoir cactus 83 cm | GIFI |
+| 4 | `griffoir-chat-action` | `griffoir chat action` | mar. 13 oct. 16 h 17 | 2 013 | griffoirs | griffoir mural feuille | ACTION |
+| 5 | `herbe-a-chat-action` | `herbe a chat action` | mer. 14 oct. 11 h 34 | 2 048 | accessoires | herbe séchée | HERBE À CHAT |
+| 6 | `arbre-a-chat-zolux` | `arbre a chat zolux` | jeu. 15 oct. 14 h 08 | 2 002 | arbres-a-chat | 170 cm | FABRICATION |
+| 7 | `jouet-chat-action` | `jouet chat action` | ven. 16 oct. 17 h 26 | 2 004 | accessoires | jouet à mâcher | JOUETS |
+| 8 | `arbre-a-chat-botanic` | `arbre a chat botanic` | sam. 17 oct. 12 h 49 | 2 020 | arbres-a-chat | Le Massif | BOTANIC |
+
+**Contrôles passés avant création** : harnais `verif_articles_lot2.py` sur `articles/lot6.json` **8/8** · **41 questions de FAQ, zéro doublon** contre les 196 déjà posées ni entre elles (`poser_faq.py`, source unique `faq_lot6.json`) · les huit `produit_encart` sont en ligne · **42 liens internes vérifiés, zéro mort**, et chaque guide cité est publié avant l'article qui le cite · zéro mot banni, zéro tiret cadratin ou demi-cadratin · premier paragraphe sans aucun chiffre sur les huit.
+
+**Contrôles passés après création** : relecture par l'API sur les huit, titre, résumé, image et alt, cinq métachamps, `publishedAt` conforme · **les huit URL rendent 404 en HEAD**. Le corps relu diffère du fichier local de 16 à 24 caractères par article : Shopify insère des sauts de ligne dans le `<table>`, le texte débarrassé des balises est identique sur les huit. **Un contrôle de corps se fait donc sur le texte, pas sur les octets.**
+
+### 18.7 Les PAA : le vivier des requêtes de marque est à sec
+
+Deux sessions, 29 requêtes, une fenêtre Chrome par session, aucun captcha. `griffoir chat gifi`, `arbre à chat zolux`, `zolux avis` et `arbre à chat black friday` **ne portent aucun bloc**. Les requêtes en `arbre à chat …` ne rendent plus que des questions déjà posées : sur six requêtes de ce type, **deux questions libres sur vingt-sept**. Les FAQ de Zolux et de Botanic viennent donc de secondaires de sens voisin (couchage, sisal, jardinerie, plantes), et celles des griffoirs de `griffoir en carton`, `protège canapé`, `griffoir chat sisal`.
+
+Bruit écarté : le « 0.5 » du filtre interactif, le salaire d'un vendeur en animalerie, les questions de marketing ramenées par `prix barré promotion` (les 4 P, les stratégies de prix), les fruits toxiques, et **toute question portant le mot « indispensable »**, banni par le BRIEF même quand Google le formule.
+
+### 18.8 Images : huit photos Pexels, gate halal passé à l'œil
+
+Huit recherches, 95 candidates sur planches de contrôle, huit retenues et **revues une seconde fois en grand** : chats, objets et plantes, aucune personne. Cinq candidates écartées parce qu'elles étaient déjà à la une d'un article (les planches des lots 4 et 5 ont été remontées depuis le CDN pour comparer). Converties en webp 1 600 × 900, de 69 à 216 Ko, téléversées sous le préfixe `ch-l6-`. Les figures internes reprennent des images de section existantes, avec leur légende écrite pour le guide.
+
+### 18.9 Definition of done du lot 6
+
+- [x] Relevé Search Console lu avant de choisir : la veine marque capte, la veine comportement non
+- [x] 8 requêtes tête relevées Ubersuggest FR locId 2250, sans accents, le 2026-10-03
+- [x] 18 requêtes écartées ou mises en réserve avec leur raison, dont 3 sur lecture de SERP
+- [x] 11 SERP lues, règle « une page tierce doit déjà y figurer » appliquée
+- [x] Cannibalisation : normalisation, domaine, 8 paires mesurées, les paires de même enseigne comparées à l'URL
+- [x] Gate HALAL : ce que chaque enseigne fait mieux que nous est écrit, aucune remise annoncée, aucune date fausse
+- [x] Harnais 8/8, 41 FAQ sans doublon, 42 liens vérifiés
+- [x] 8 images à la une téléversées, gate halal passé à l'œil sur 95 candidates
+- [x] Créés et programmés du 10 au 17 octobre, relus par l'API, **404 vérifiés en HEAD sur les huit**
+- [ ] Liens de désambiguïsation : `python3 lier_lot6.py --ecrire` après le 14/10
+- [ ] Bascule des titres en 2027, avec relecture des prix : janvier 2027
+- [ ] Relevé Search Console à 30 jours, vers le 2026-11-17

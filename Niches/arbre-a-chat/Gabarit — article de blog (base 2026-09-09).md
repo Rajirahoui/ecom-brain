@@ -3,7 +3,7 @@ type: gabarit
 niche: "Arbre à chat"
 title: "Gabarit article de blog Chateliers : la base à reprendre pour chaque nouveau guide"
 created: 2026-09-09
-updated: 2026-09-11
+updated: 2026-10-03
 tags: [ecom, niche, blog, gabarit, seo]
 ---
 
@@ -148,8 +148,8 @@ Ordre depuis le 2026-09-11 : intro (3 p) → Réponse rapide → À retenir → 
 | Champ | Valeur attendue | Pourquoi |
 |---|---|---|
 | `blog` | `conseils` | seul blog rendu en accueil |
-| `title` | question ou promesse concrète, mot-clé dedans, sans « Guide 2026 » | c'est aussi le titre de la carte (2 lignes max) |
-| `handle` | le mot-clé sans accents, tirets | fixé une fois, jamais renommé |
+| `title` | question ou promesse concrète, mot-clé dedans, sans « Guide 2026 ». Depuis le lot 4, `en 2026` après le mot-clé ; **règle de Raji du 2026-10-03 : jamais l'année suivante avant janvier**, les titres basculent en 2027 après relecture des prix | c'est aussi le titre de la carte (2 lignes max). Une année posée en avance sur des prix relevés l'année d'avant est une date fausse |
+| `handle` | le mot-clé sans accents, tirets, **sans l'année** | fixé une fois, jamais renommé : c'est le titre qui change de millésime, pas l'URL |
 | `author` | `Raji R.` | prénom + initiale, jamais « Chateliers » ni « l'équipe » |
 | `tags` | 3 tags en minuscules ; **Shopify les trie par ordre alphabétique**, et le kicker est le premier dans cet ordre | ex. `canapé, comportement, griffoir` affiche CANAPÉ ; `ennui, occupation, stimulation` affiche ENNUI. Choisir les deux autres tags pour qu'ils passent après |
 | `summary` (excerpt) | 140 à 160 caractères, phrase complète, sans point de suspension | rendu sur les trois cartes, tronqué à 170 |
