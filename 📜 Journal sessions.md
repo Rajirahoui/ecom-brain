@@ -8,6 +8,14 @@ updated: 2026-10-02
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-03] : prix barré pendant l'offre, et relance panier abandonné
+
+- Barré « prix habituel / prix avec l'offre » sur la fiche, la carte « L'arbre seul » et la barre collante, pendant l'offre du jour. Registre produit par produit (`barre.py`) : pas de barré dans les 30 jours d'une hausse ni d'un précédent passage. Les 13 produits montés le 01/10 : éligibles le 31/10.
+- Formules périmées depuis la hausse du 01/10 (griffoir compté 59 € au lieu de 68,90 €, client facturé 4,95 € de plus) : `ecrire_paliers.py` relancé, 17 formules justes au panier réel.
+- Relance Messaging : modèle Shopify en anglais remplacé, attente 10 min, condition de stock neutralisée (elle bloquait un vrai abandon), email 2 avec `OCTOBRE10` (10 %, une fois, fin 07/11 23 h 59, non cumulable), envoi à tous les clients (décision Raji, risque CNIL assumé). Shopify Flow installé.
+- Rotation des offres : aucun planificateur, Raji relance à la main. Offre « 20 € dès 200 € » posée le 02/10 à 22 h 14 pour 24 h.
+- Spec et plan : `docs/superpowers/specs/2026-10-02-offre-fiche-et-relance-panier-design.md`, `docs/superpowers/plans/2026-10-02-offre-fiche-et-relance-panier.md`.
+
 ## [2026-10-02] : mesure complète, GA4 créé, campagne Shopping test 1 active au 3 octobre
 
 **Demande de Raji.** Vérifier que tout est activé pour suivre les stats, les conversions et le trafic avant la campagne Shopping, savoir si la vérification Dun & Bradstreet est obligatoire, puis créer la campagne.
