@@ -14,10 +14,16 @@ endroit.
           apres l'echeance ment tout autant qu'un decompte qui tourne encore,
           et il le fait en silence puisque le decompte, lui, a disparu.
 
+Depuis le calendrier d'offres (calendrier.py), l'offre a afficher est la
+fenetre qui court, et offre.courante seulement quand aucune ne court : les deux
+modes lisent la meme source que le theme.
+
 Usage : python3 verif_offres.py --api
         python3 verif_offres.py https://chateliers.com/products/le-massif
+        python3 verif_offres.py https://chateliers.com/ --theme 201028895103   un apercu
 """
 import datetime as dt
+import http.cookiejar
 import json
 import re
 import sys
@@ -78,9 +84,25 @@ def controles_api():
     yield "l'echeance annoncee n'est pas deja passee", fin > maintenant
 
 
+def textes_bandeau(html):
+    """Le texte de chaque message du bandeau, balises imbriquees comprises.
+
+    Depuis la passe mobile du 01/10, le texte de l'offre vit dans deux spans
+    (long et court). Lire seulement le texte colle a la balise rendait du vide,
+    et la branche echeance passee etait verte sur du vide.
+    """
+    textes = []
+    for m in re.split(r'class="ch-bandeau-msg[^"]*"', html)[1:]:
+        m = re.split(r"</div>|<script", m, maxsplit=1)[0]
+        m = m.split(">", 1)[1] if ">" in m else m
+        textes.append(" ".join(re.sub(r"<[^>]+>", " ", m).split()))
+    return textes
+
+
 def controles_page(html, meta):
-    minuteurs = re.findall(r'data-ch-fin="([^"]+)"', html)
-    bandeaux = re.findall(r'class="ch-bandeau-msg"[^>]*>([^<]{3,80})', html)
+    # Seules les dates : ch-fiche-produit ferme sa fiche par data-ch-fin="fiche".
+    minuteurs = re.findall(r'data-ch-fin="(\d{4}-\d{2}-\d{2}T[^"]+)"', html)
+    bandeaux = textes_bandeau(html)
     if meta is None:
         yield "metachamp absent, aucun minuteur rendu", len(minuteurs) == 0
         yield "metachamp absent, le bandeau garde ses deux messages fixes", len(bandeaux) == 2
@@ -105,9 +127,34 @@ def controles_page(html, meta):
         )
 
 
-def page(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+def offre_a_afficher(cal, courante, maintenant):
+    """Ce que le theme doit afficher : la fenetre du calendrier qui court,
+    sinon l'offre posee a la main, sinon rien. Meme ordre que ch-offre-index."""
+    from calendrier import fenetre_en_cours
+
+    return fenetre_en_cours((cal or {}).get("fenetres"), maintenant) or courante or None
+
+
+def exiger_theme(html, attendu):
+    """Refuse une page servie par un autre theme que celui demande.
+
+    preview_theme_id en URL ne suffit pas : sans cookie Shopify sert le theme
+    en ligne, et le harnais serait vert ou rouge sur la mauvaise cible.
+    """
+    if attendu is None:
+        return
+    m = re.search(r'Shopify\.theme\s*=\s*\{[^}]*"id":(\d+)', html)
+    servi = m.group(1) if m else None
+    if servi != str(attendu):
+        raise SystemExit(f"theme servi {servi}, attendu {attendu} : ne rien conclure de cette page")
+
+
+def page(url, theme=None):
+    bocal = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    bocal.addheaders = [("User-Agent", "Mozilla/5.0")]
+    if theme:
+        url += ("&" if "?" in url else "?") + f"preview_theme_id={theme}"
+    with bocal.open(url, timeout=60) as r:
         if r.status != 200:
             raise SystemExit(f"HTTP {r.status} sur {url}, lire le code avant de conclure")
         html = r.read().decode("utf-8", "replace")
@@ -116,16 +163,28 @@ def page(url):
             f"{len(html)} octets seulement : page de verification ou throttle, pas un rendu. "
             "Ne rien conclure de ce contenu."
         )
+    exiger_theme(html, theme)
     return html
 
 
 if __name__ == "__main__":
     if not sys.argv[1:]:
         raise SystemExit(__doc__)
+    from calendrier import controles as controles_calendrier, lire, remises_offre
+
+    maintenant = dt.datetime.now().astimezone()
+    cal = lire()
     if sys.argv[1] == "--api":
-        resultats = list(controles_api())
+        if cal:
+            resultats = list(controles_calendrier(cal, remises_offre(), maintenant))
+        else:
+            resultats = list(controles_api())
     else:
-        resultats = list(controles_page(page(sys.argv[1]), offre_en_base()))
+        theme = sys.argv[sys.argv.index("--theme") + 1] if "--theme" in sys.argv else None
+        meta = offre_en_base()
+        attendue = offre_a_afficher(cal, json.loads(meta["value"]) if meta else None, maintenant)
+        resultats = list(controles_page(
+            page(sys.argv[1], theme), {"value": json.dumps(attendue)} if attendue else None))
     ko = 0
     for nom, ok in resultats:
         print(f"  {'OK ' if ok else 'KO '} {nom}")

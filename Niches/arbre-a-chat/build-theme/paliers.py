@@ -65,7 +65,12 @@ Trois pieges a respecter dans `remise_du_panier()` :
      prend les N moins chers parmi les eligibles, pas seulement le premier.
 """
 TAUX = 0.50
-PLANCHER = 2.0
+# 2,0 jusqu'au 2026-10-09. Baisse de prix decidee par Raji (« tant que je fais
+# du benefice ») : a 2,0 la formule arbre + griffoir disparaissait de cinq
+# arbres alors qu'elle garde 44 a 95 EUR de marge nette au pire jour de la
+# rotation. Le plus mince des packs affiches est a x1,752 (le-massif duo) ;
+# a 1,75 le pack 184 cm + griffoir (x1,71) reste hors fiche, comme decide.
+PLANCHER = 1.75
 
 GRIFFOIR = "griffoir-vertical-42-cm-base-stable"
 FEUILLE = "griffoir-mural-sisal-forme-feuille"

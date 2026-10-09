@@ -197,7 +197,7 @@
         {%- assign ch_offre_px = nil -%}
         {%- if ch_barre_calc_cents == blank and ch_prix_calc_cents == product.selected_or_first_available_variant.price -%}
           {%- capture ch_offre_ok -%}{%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'eligible' -%}{%- endcapture -%}
-          {%- if ch_offre_ok contains '1' -%}{%- assign ch_offre_montant = shop.metafields.offre.courante.value.montant | times: 100 -%}{%- assign ch_offre_px = ch_prix_calc_cents | minus: ch_offre_montant -%}{%- endif -%}
+          {%- if ch_offre_ok contains '1' -%}{%- capture ch_offre_m -%}{%- render 'ch-prix-offre', product: product, variant: product.selected_or_first_available_variant, partie: 'montant' -%}{%- endcapture -%}{%- assign ch_offre_montant = ch_offre_m | plus: 0 -%}{%- assign ch_offre_px = ch_prix_calc_cents | minus: ch_offre_montant -%}{%- endif -%}
         {%- endif -%}
         {%- if ch_barre_calc_cents -%}<s class="ch-formule-barre" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_barre_calc_cents | money_without_currency }} €</s>{%- elsif ch_offre_px -%}<s class="ch-formule-barre ch-offre-formule" data-ch-seul="{{ ch_prix_calc_cents }}" style="font-size: 12.5px; color: #8A7860; font-weight: 400;">{{ ch_prix_calc_cents | money_without_currency }} €</s>{%- endif -%}
         <span class="ch-formule-prix" style="font-size: {% if ch_reco %}17px{% else %}16px{% endif %}; font-weight: 700; {% if ch_reco %}color: #B4532A;{% endif %} white-space: nowrap;">{% if ch_offre_px %}{{ ch_offre_px | money_without_currency }}{% else %}{{ ch_prix_calc_cents | money_without_currency }}{% endif %} €</span>

@@ -280,3 +280,178 @@ def test_le_panier_minimum_tient_sur_un_produit_bien_marge():
     ok, x = viabilite_panier(o, cat, ["hamac"])
     assert ok is True
     assert round(x, 2) == 2.10
+
+
+# Le bandeau tel que le theme le sert depuis la passe mobile du 01/10 : le texte
+# de l'offre vit dans deux spans imbriques, long et court. Un harnais qui ne lit
+# que le texte colle a la balise capte du vide, et sa branche « echeance passee »
+# devient verte sur du vide.
+BANDEAU_IMBRIQUE = (
+    '<span class="ch-bandeau-msg ch-on">LIVRAISON OFFERTE EN FRANCE MÉTROPOLITAINE</span>'
+    '<span class="ch-bandeau-msg"><span class="ch-txt-long">10 € DE REMISE DÈS 120 € D\'ACHAT</span>'
+    '<span class="ch-txt-court">10 € DÈS 120 €</span>\n'
+    '<span class="ch-minuteur" data-ch-fin="{fin}"></span></span>'
+    '<span class="ch-bandeau-msg">RETOURS SOUS 30 JOURS, TRANSPORT OFFERT</span>'
+)
+
+
+def _meta(fin):
+    import json
+    return {"value": json.dumps({"bandeau": "10 € DE REMISE DÈS 120 € D'ACHAT", "fin": fin,
+                                 "badge": "10 € DE REMISE"})}
+
+
+def test_le_harnais_lit_le_texte_imbrique_du_bandeau():
+    from verif_offres import controles_page
+    fin = (dt.datetime.now().astimezone() + dt.timedelta(hours=3)).isoformat()
+    res = dict(controles_page(BANDEAU_IMBRIQUE.format(fin=fin), _meta(fin)))
+    assert res["le texte de l'offre est dans le bandeau"] is True
+
+
+def test_le_harnais_voit_un_texte_d_offre_reste_apres_l_echeance():
+    from verif_offres import controles_page
+    fin = (dt.datetime.now().astimezone() - dt.timedelta(hours=1)).isoformat()
+    res = dict(controles_page(BANDEAU_IMBRIQUE.format(fin=fin), _meta(fin)))
+    assert res["echeance passee, le texte de l'offre a disparu du bandeau"] is False
+
+
+# Pose a la main d'une offre nommee, pour une duree donnee. La rotation par
+# jour ne sert plus depuis le 03/10 : Raji choisit l'offre et sa duree.
+
+def test_une_offre_se_retrouve_par_sa_cle():
+    from offres import offre_par_cle
+    assert offre_par_cle("vingt-des-deux-cents")["montant"] == 20
+    assert offre_par_cle("vingt-des-deux-cents")["seuil"] == 200
+
+
+def test_une_cle_inconnue_est_refusee():
+    import pytest
+    from offres import offre_par_cle
+    with pytest.raises(SystemExit):
+        offre_par_cle("cinquante-des-dix")
+
+
+def test_la_fin_dans_48_heures_est_a_48_heures_et_porte_son_decalage():
+    from offres import fin_dans
+    depart = dt.datetime(2026, 10, 5, 9, 40, 27).astimezone()
+    fin = fin_dans(48, depart)
+    assert fin.tzinfo is not None
+    assert fin - depart.replace(second=0, microsecond=0) == dt.timedelta(hours=48)
+    assert fin.second == 0 and fin.microsecond == 0
+
+
+def test_une_duree_nulle_ou_negative_est_refusee():
+    import pytest
+    from offres import fin_dans
+    for h in (0, -3):
+        with pytest.raises(SystemExit):
+            fin_dans(h)
+
+
+# Le report du barre ne vaut que si l'offre remplacee COURT ENCORE. Une offre
+# morte depuis la veille a laisse le produit revenir a son prix : le rebarrer
+# serait un second passage dans les 30 jours, et le prix remise du premier est
+# devenu sa reference (art. L112-1-1). Le 05/10 le Massif serait reparti barre.
+
+def test_une_offre_qui_court_encore_reporte_sa_fin():
+    from offres import fin_a_reporter
+    maintenant = dt.datetime(2026, 10, 3, 21, 0).astimezone()
+    fin = (maintenant + dt.timedelta(hours=2)).isoformat()
+    assert fin_a_reporter({"cle": "dix-des-cent-vingt", "fin": fin}, maintenant) == fin
+
+
+def test_une_offre_deja_morte_ne_reporte_rien():
+    from offres import fin_a_reporter
+    maintenant = dt.datetime(2026, 10, 5, 9, 40).astimezone()
+    morte = (maintenant - dt.timedelta(hours=31)).isoformat()
+    assert fin_a_reporter({"cle": "dix-des-cent-vingt", "fin": morte}, maintenant) is None
+
+
+def test_sans_offre_precedente_rien_a_reporter():
+    from offres import fin_a_reporter
+    assert fin_a_reporter(None) is None
+    assert fin_a_reporter({"cle": "dix-des-cent-vingt"}) is None
+
+
+def test_le_harnais_ne_prend_pas_le_repere_de_fin_de_fiche_pour_un_minuteur():
+    # ch-fiche-produit ferme sa fiche par <div data-ch-fin="fiche"> : meme nom
+    # d'attribut, aucune date. Le 05/10 il faisait echouer deux controles sur
+    # une page saine.
+    from verif_offres import controles_page
+    fin = (dt.datetime.now().astimezone() + dt.timedelta(hours=3)).isoformat()
+    html = BANDEAU_IMBRIQUE.format(fin=fin) + '<div data-ch-fin="fiche"></div>'
+    res = dict(controles_page(html, _meta(fin)))
+    assert res["toutes les dates rendues sont la meme"] is True
+    assert res["la date rendue est celle du metachamp"] is True
+
+
+# Une pose a la main retire TOUTES les remises CH-OFFRE-*. Pendant qu'un
+# calendrier court, elle effacerait ses remises programmees et le laisserait
+# annoncer des offres que rien n'applique.
+
+def test_la_pose_a_la_main_est_refusee_quand_un_calendrier_court():
+    import pytest
+    from offres import garde_calendrier
+    maintenant = dt.datetime(2026, 10, 5, 10, 30).astimezone()
+    cal = {"fenetres": [{"cle": "dix-des-cent-vingt", "debut": (maintenant + dt.timedelta(days=2)).isoformat(),
+                         "fin": (maintenant + dt.timedelta(days=4)).isoformat()}]}
+    with pytest.raises(SystemExit) as e:
+        garde_calendrier(cal, maintenant)
+    assert "calendrier.py retirer" in str(e.value)
+
+
+def test_la_pose_a_la_main_passe_sans_calendrier_ou_calendrier_epuise():
+    from offres import garde_calendrier
+    maintenant = dt.datetime(2026, 10, 5, 10, 30).astimezone()
+    epuise = {"fenetres": [{"cle": "dix-des-cent-vingt", "debut": (maintenant - dt.timedelta(days=4)).isoformat(),
+                            "fin": (maintenant - dt.timedelta(days=2)).isoformat()}]}
+    assert garde_calendrier(None, maintenant) is None
+    assert garde_calendrier(epuise, maintenant) is None
+
+
+# Depuis le calendrier, l'offre que le theme doit afficher n'est plus toujours
+# offre.courante : c'est la fenetre qui court, et la pose a la main seulement
+# quand aucune ne court. Le harnais doit comparer la page a la meme source.
+
+def _fenetre(cle, debut_h, fin_h, maintenant):
+    from offres import offre_par_cle, valeur_metachamp
+    fin = (maintenant + dt.timedelta(hours=fin_h)).isoformat()
+    return {**valeur_metachamp(offre_par_cle(cle), fin),
+            "debut": (maintenant + dt.timedelta(hours=debut_h)).isoformat()}
+
+
+def test_le_harnais_compare_a_la_fenetre_en_cours_du_calendrier():
+    from verif_offres import offre_a_afficher
+    maintenant = dt.datetime.now().astimezone()
+    passee = _fenetre("vingt-des-deux-cents", -96, -48, maintenant)
+    courante = _fenetre("dix-des-cent-vingt", -48, 3, maintenant)
+    a_la_main = {"cle": "vingt-des-deux-cents", "fin": passee["fin"]}
+    assert offre_a_afficher({"fenetres": [passee, courante]}, a_la_main, maintenant) == courante
+
+
+def test_sans_fenetre_en_cours_le_harnais_compare_a_l_offre_a_la_main():
+    from verif_offres import offre_a_afficher
+    maintenant = dt.datetime.now().astimezone()
+    passee = _fenetre("vingt-des-deux-cents", -96, -48, maintenant)
+    a_la_main = {"cle": "dix-des-cent-vingt", "fin": (maintenant + dt.timedelta(hours=5)).isoformat()}
+    assert offre_a_afficher({"fenetres": [passee]}, a_la_main, maintenant) == a_la_main
+    assert offre_a_afficher(None, a_la_main, maintenant) == a_la_main
+
+
+def test_sans_calendrier_ni_offre_a_la_main_rien_a_afficher():
+    from verif_offres import offre_a_afficher
+    assert offre_a_afficher(None, None, dt.datetime.now().astimezone()) is None
+
+
+def test_un_apercu_servi_par_un_autre_theme_est_refuse():
+    # preview_theme_id en URL ne suffit pas : sans cookie Shopify sert le theme
+    # en ligne. Le harnais lit l'id ecrit dans la page et refuse le mauvais.
+    import pytest
+    from verif_offres import exiger_theme
+    page = '<script>Shopify.theme = {"name":"Barre formules","id":201028895103,"role":"main"};</script>'
+    assert exiger_theme(page, "201028895103") is None
+    assert exiger_theme(page, None) is None
+    with pytest.raises(SystemExit):
+        exiger_theme(page, "201099999999")
+    with pytest.raises(SystemExit):
+        exiger_theme("<html>sans marqueur</html>", "201028895103")

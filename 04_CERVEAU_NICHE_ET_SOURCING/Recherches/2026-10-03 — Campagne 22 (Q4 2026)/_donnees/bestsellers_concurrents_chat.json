@@ -1,0 +1,1880 @@
+{
+ "releve": "2026-10-03",
+ "methode": "/collections/all?sort_by=best-selling + /products.json",
+ "boutiques": {
+  "catium.fr": {
+   "status_best_selling": 200,
+   "catalogue": 219,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "arbre-a-chat-avec-panier-osier",
+     "title": "Arbre à Chat avec Panier Osier | Néora",
+     "type": "",
+     "min": 196.9,
+     "max": 196.9,
+     "published_at": "2025-12-04T13:33:45+01:00"
+    },
+    {
+     "rang": 2,
+     "handle": "arbre-a-chat-beige-104-cm-avec-condos-spacieux-et-griffoirs-en-sisal",
+     "title": "Arbre à Chat Beige 104 cm avec Condos Spacieux et Griffoirs en Sisal | Beigeline",
+     "type": "",
+     "min": 128.9,
+     "max": 128.9,
+     "published_at": "2025-12-18T15:20:33+01:00"
+    },
+    {
+     "rang": 3,
+     "handle": "fontaine-a-eau-pour-chat-en-inox-2-l-silencieuse",
+     "title": "Fontaine à Eau pour Chat en Inox 2 L Silencieuse | Nériva",
+     "type": "Fontaine à eau pour chat",
+     "min": 96.9,
+     "max": 96.9,
+     "published_at": "2026-09-06T16:17:53+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "maison-chat-exterieur-bois-avec-terrasse-et-echelle",
+     "title": "Maison Chat Extérieur Bois avec Terrasse et Échelle | Velarya",
+     "type": "",
+     "min": 191.9,
+     "max": 191.9,
+     "published_at": "2026-03-27T22:53:37+01:00"
+    },
+    {
+     "rang": 5,
+     "handle": "maison-arbre-a-chat-exterieur-en-bois-116-cm",
+     "title": "Maison Arbre à Chat Extérieur en Bois 116 cm | Sylvéria",
+     "type": "",
+     "min": 279.9,
+     "max": 279.9,
+     "published_at": "2026-03-24T18:22:53+01:00"
+    },
+    {
+     "rang": 6,
+     "handle": "arbre-a-chat-gris-186-cm-avec-plateformes-et-griffoirs-en-sisal",
+     "title": "Arbre à Chat Gris 186 cm avec Plateformes et Griffoirs en Sisal | Élégara",
+     "type": "",
+     "min": 166.9,
+     "max": 166.9,
+     "published_at": "2025-12-17T22:14:24+01:00"
+    },
+    {
+     "rang": 7,
+     "handle": "arbre-a-chat-gris-140-cm-avec-condos-hamac-et-griffoirs-en-sisal",
+     "title": "Arbre à Chat Gris 140 cm avec Condos, Hamac et Griffoirs en Sisal | Grisoline",
+     "type": "",
+     "min": 130.9,
+     "max": 130.9,
+     "published_at": "2025-12-18T15:28:06+01:00"
+    },
+    {
+     "rang": 8,
+     "handle": "arbre-a-chat-gris-fonce-140-cm-avec-condos-hamac-et-griffoirs-en-sisal",
+     "title": "Arbre à Chat Gris Foncé 140 cm avec Condos, Hamac et Griffoirs en Sisal | Sombrelle",
+     "type": "",
+     "min": 130.9,
+     "max": 130.9,
+     "published_at": "2025-12-18T15:36:11+01:00"
+    },
+    {
+     "rang": 9,
+     "handle": "fontaine-a-eau-pour-chat-transparente-2-5-l-capteur",
+     "title": "Fontaine à Eau pour Chat Transparente 2,5 L avec Capteur | Vigéria",
+     "type": "Fontaine à eau pour chat",
+     "min": 102.9,
+     "max": 102.9,
+     "published_at": "2026-09-21T06:37:21+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "fontaine-a-eau-pour-chat-inox-2-l-diffusion-360",
+     "title": "Fontaine à Eau pour Chat en Inox 2 L à Diffusion 360° | Circuléa",
+     "type": "Fontaine à eau pour chat",
+     "min": 79.9,
+     "max": 79.9,
+     "published_at": "2026-09-21T06:37:20+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "fontaine-a-eau-pour-chat-sans-fil-inox-3-5-l-3-modes",
+     "title": "Fontaine à Eau pour Chat Sans Fil en Inox 3,5 L à 3 Modes | Mobiléa",
+     "type": "Fontaine à eau pour chat",
+     "min": 128.9,
+     "max": 128.9,
+     "published_at": "2026-09-21T06:37:19+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "fontaine-a-eau-pour-chat-bleue-hexagonale-1-2-l",
+     "title": "Fontaine à Eau pour Chat Bleue Hexagonale 1,2 L | Cyanéa",
+     "type": "Fontaine à eau pour chat",
+     "min": 59.9,
+     "max": 59.9,
+     "published_at": "2026-09-19T22:58:30+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "fontaine-a-eau-pour-chat-blanche-hexagonale-1-2-l",
+     "title": "Fontaine à Eau pour Chat Blanche Hexagonale 1,2 L | Perléa",
+     "type": "Fontaine à eau pour chat",
+     "min": 59.9,
+     "max": 59.9,
+     "published_at": "2026-09-19T22:58:30+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "fontaine-a-eau-pour-chat-grise-hexagonale-1-2-l",
+     "title": "Fontaine à Eau pour Chat Grise Hexagonale 1,2 L | Fumélia",
+     "type": "Fontaine à eau pour chat",
+     "min": 59.9,
+     "max": 59.9,
+     "published_at": "2026-09-19T22:58:29+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "fontaine-a-eau-pour-chat-noire-carree-2-l",
+     "title": "Fontaine à Eau pour Chat Noire Carrée 2 L | Ébénia",
+     "type": "Fontaine à eau pour chat",
+     "min": 63.9,
+     "max": 63.9,
+     "published_at": "2026-09-18T22:59:00+02:00"
+    },
+    {
+     "rang": 16,
+     "handle": "fontaine-a-eau-pour-chat-blanche-silencieuse-2-l",
+     "title": "Fontaine à Eau pour Chat Blanche Silencieuse 2 L | Albésia",
+     "type": "Fontaine à eau pour chat",
+     "min": 63.9,
+     "max": 63.9,
+     "published_at": "2026-09-18T22:58:59+02:00"
+    },
+    {
+     "rang": 17,
+     "handle": "fontaine-a-eau-pour-chat-verte-compacte-2-l",
+     "title": "Fontaine à Eau pour Chat Verte Compacte 2 L | Jadélia",
+     "type": "Fontaine à eau pour chat",
+     "min": 63.9,
+     "max": 63.9,
+     "published_at": "2026-09-18T22:58:58+02:00"
+    },
+    {
+     "rang": 18,
+     "handle": "fontaine-a-eau-pour-chat-blanche-3-5-l-a-3-modes",
+     "title": "Fontaine à Eau pour Chat Blanche 3,5 L à 3 Modes | Trioméa",
+     "type": "Fontaine à eau pour chat",
+     "min": 114.9,
+     "max": 114.9,
+     "published_at": "2026-09-14T01:04:08+02:00"
+    },
+    {
+     "rang": 19,
+     "handle": "fontaine-a-eau-pour-chat-inox-3-2-l-col-de-cygne",
+     "title": "Fontaine à Eau pour Chat en Inox 3,2 L avec Col de Cygne | Courbéa",
+     "type": "Fontaine à eau pour chat",
+     "min": 79.9,
+     "max": 79.9,
+     "published_at": "2026-09-14T01:04:07+02:00"
+    },
+    {
+     "rang": 20,
+     "handle": "fontaine-a-eau-pour-chat-sans-fil-jusqu-a-45-jours-autonomie",
+     "title": "Fontaine à Eau pour Chat Sans Fil jusqu’à 45 Jours d’Autonomie | Enduréa",
+     "type": "Fontaine à eau pour chat",
+     "min": 106.9,
+     "max": 106.9,
+     "published_at": "2026-09-14T01:04:07+02:00"
+    }
+   ]
+  },
+  "chezchat.fr": {
+   "status_best_selling": 200,
+   "catalogue": 76,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "couchage-donut-douillet",
+     "title": "Couchage Donut Douillet",
+     "type": "",
+     "min": 12.99,
+     "max": 25.99,
+     "published_at": "2024-04-21T16:39:20+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "bac-a-litiere-pour-chat-cachette-propre",
+     "title": "Bac à litière pour chat - Cachette Propre",
+     "type": "",
+     "min": 59.9,
+     "max": 59.9,
+     "published_at": "2024-04-21T11:18:59+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "pack-litiere-naturelle-et-ecologique-mousse-minou",
+     "title": "[PACK 20KG] Litière naturelle et écologique Mousse Minou",
+     "type": "",
+     "min": 39.9,
+     "max": 39.9,
+     "published_at": "2024-12-04T10:42:13+01:00"
+    },
+    {
+     "rang": 4,
+     "handle": "arbre-a-chat-refuge-ronron",
+     "title": "Arbre à Chat - Refuge Ronron",
+     "type": "",
+     "min": 129.0,
+     "max": 129.0,
+     "published_at": "2024-04-19T04:47:09+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "bac-a-litiere-pour-chatc-12-bac-pur",
+     "title": "Bac à litière pour chat Bac Pur",
+     "type": "",
+     "min": 39.99,
+     "max": 39.99,
+     "published_at": "2024-04-21T10:42:30+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "arbre-a-chat-douce-demeure",
+     "title": "Arbre à Chat - Douce Demeure",
+     "type": "",
+     "min": 129.0,
+     "max": 129.0,
+     "published_at": "2024-04-19T12:25:13+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "arbre-a-chat-merveille-moustachue",
+     "title": "Arbre à Chat - Merveille Moustachue",
+     "type": "",
+     "min": 125.0,
+     "max": 125.0,
+     "published_at": "2024-04-19T05:15:34+02:00"
+    },
+    {
+     "rang": 8,
+     "handle": "couchage-confort-cocon",
+     "title": "Couchage Confort Cocon",
+     "type": "",
+     "min": 19.99,
+     "max": 29.99,
+     "published_at": "2024-04-20T19:33:58+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "griffoir-bois-massif",
+     "title": "Griffoir Bois Massif",
+     "type": "",
+     "min": 65.99,
+     "max": 69.99,
+     "published_at": "2024-04-17T18:51:05+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "fontaine-a-eau-cascade",
+     "title": "Fontaine à eau Cascade pour chat",
+     "type": "",
+     "min": 79.99,
+     "max": 79.99,
+     "published_at": "2024-04-24T00:38:47+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "arbre-a-chat-nid-noble",
+     "title": "Arbre à Chat - Nid Noble",
+     "type": "",
+     "min": 129.0,
+     "max": 129.0,
+     "published_at": "2024-04-18T05:19:05+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "arbre-a-chat-chatoyant-chateau",
+     "title": "Arbre à Chat - Chatoyant Château",
+     "type": "",
+     "min": 159.0,
+     "max": 159.0,
+     "published_at": "2024-04-19T13:01:35+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "harmonie-heureuse",
+     "title": "Arbre à Chat - Harmonie Heureuse",
+     "type": "",
+     "min": 99.0,
+     "max": 99.0,
+     "published_at": "2024-04-17T10:28:18+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "arbre-a-chat-evasion-elegante",
+     "title": "Arbre à Chat - Évasion Élégante",
+     "type": "",
+     "min": 109.0,
+     "max": 109.0,
+     "published_at": "2024-04-17T11:53:47+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "arbre-a-chat-pavillon-pattes",
+     "title": "Arbre à Chat - Pavillon Pattes",
+     "type": "",
+     "min": 135.0,
+     "max": 135.0,
+     "published_at": "2024-04-18T05:45:12+02:00"
+    },
+    {
+     "rang": 16,
+     "handle": "bol-de-chat-bon-ap",
+     "title": "Bol de chat Bon’Ap",
+     "type": "",
+     "min": 19.99,
+     "max": 19.99,
+     "published_at": "2024-04-21T11:56:48+02:00"
+    }
+   ]
+  },
+  "griffedamour.com": {
+   "status_best_selling": 200,
+   "catalogue": 400,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "cartes-cadeaux",
+     "title": "Cartes cadeaux – Le cadeau sans se tromper",
+     "type": "",
+     "min": 45.0,
+     "max": 220.0,
+     "published_at": "2026-09-05T13:24:08+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "tondeuse-silencieuse-chat",
+     "title": "Tondeuse silencieuse pour chat - Moins de stress | Nelya",
+     "type": "",
+     "min": 39.9,
+     "max": 39.9,
+     "published_at": "2026-09-16T20:41:11+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "fontaine-a-eau-chat-ceramique-sans-filtre",
+     "title": "Fontaine à eau chat céramique sans filtre - Éco et zen | ClayFlow",
+     "type": "",
+     "min": 65.9,
+     "max": 65.9,
+     "published_at": "2025-04-25T19:19:00+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "arbre-chat-du-sol-au-plafond",
+     "title": "Arbre à chat du sol au plafond - Stable | CatVera",
+     "type": "",
+     "min": 179.0,
+     "max": 179.0,
+     "published_at": "2026-07-20T11:54:05+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "sac-transport-avion-chat",
+     "title": "Sac de transport avion pour chat - Approuvé cabine IATA | GoCat",
+     "type": "",
+     "min": 24.9,
+     "max": 47.9,
+     "published_at": "2024-08-20T16:31:55+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "balle-magique-pour-chat",
+     "title": "Balle magique pour chat - Lumières & mouvement | FéliMagic",
+     "type": "",
+     "min": 29.9,
+     "max": 29.9,
+     "published_at": "2024-09-09T21:19:21+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "filtre-fontaine-eau-chat",
+     "title": "Filtre fontaine à eau chat - Eau pure & fraîche 24/7",
+     "type": "",
+     "min": 25.0,
+     "max": 30.0,
+     "published_at": "2025-01-08T20:20:33+01:00"
+    },
+    {
+     "rang": 8,
+     "handle": "collier-gps-chat-sans-abonnement",
+     "title": "Collier GPS chat sans abonnement - Zéro frais | Trakino",
+     "type": "",
+     "min": 49.9,
+     "max": 49.9,
+     "published_at": "2025-05-21T13:17:33+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "harnais-duomm",
+     "title": "Harnais chat Duomm - Ajustable et anti-fugue",
+     "type": "",
+     "min": 24.9,
+     "max": 34.9,
+     "published_at": "2024-07-11T14:15:22+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "harnais-chat-en-y",
+     "title": "Harnais chat en Y - Anti-fugue sécurisé | CatSafe",
+     "type": "",
+     "min": 24.9,
+     "max": 29.9,
+     "published_at": "2024-10-17T15:06:48+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "fontaine-chat-anti-bacterienne",
+     "title": "Fontaine chat anti-bactérienne - Barrière anti-germes | DownyPaws",
+     "type": "",
+     "min": 74.9,
+     "max": 74.9,
+     "published_at": "2025-05-30T14:43:04+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "harnais-chat-anti-fugue",
+     "title": "Harnais chat anti-fugue - Sécurité renforcée | FeliWay",
+     "type": "",
+     "min": 24.9,
+     "max": 39.9,
+     "published_at": "2024-09-07T14:09:14+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "sac-a-dos-pour-chat-randonnee",
+     "title": "Sac à dos pour chat randonnée – ultra respirant | TrekCat",
+     "type": "",
+     "min": 59.9,
+     "max": 59.9,
+     "published_at": "2025-01-20T14:24:16+01:00"
+    },
+    {
+     "rang": 14,
+     "handle": "litiere-autonettoyante",
+     "title": "Litière autonettoyante - Pratique et sans odeur | Cleany",
+     "type": "",
+     "min": 299.0,
+     "max": 299.0,
+     "published_at": "2024-08-11T10:31:57+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "fontaine-a-eau-chat-design",
+     "title": "Fontaine à eau chat design - Céramique durable | Lunoa",
+     "type": "",
+     "min": 59.9,
+     "max": 59.9,
+     "published_at": "2025-03-19T21:12:10+01:00"
+    },
+    {
+     "rang": 16,
+     "handle": "harnais-tactique-chat",
+     "title": "Harnais tactique chat - Anti-fugue et confort | CatArmor",
+     "type": "",
+     "min": 35.9,
+     "max": 35.9,
+     "published_at": "2025-06-14T22:29:57+02:00"
+    },
+    {
+     "rang": 17,
+     "handle": "laisse-pour-chat",
+     "title": "Laisse pour chat rétractable - Liberté et sécurité",
+     "type": "",
+     "min": 24.9,
+     "max": 24.9,
+     "published_at": "2025-04-23T09:46:05+02:00"
+    },
+    {
+     "rang": 18,
+     "handle": "collier-chat-airtag",
+     "title": "Collier chat AirTag - Suivi GPS en temps réel | FéliTrack",
+     "type": "",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2024-08-17T09:39:24+02:00"
+    },
+    {
+     "rang": 19,
+     "handle": "bac-litiere-largeur-cm",
+     "title": "Bac à litière largeur 30 cm - Gain de place | MiniClean",
+     "type": "",
+     "min": 29.9,
+     "max": 29.9,
+     "published_at": "2024-08-23T22:39:38+02:00"
+    },
+    {
+     "rang": 20,
+     "handle": "mini-traceur-gps-chat",
+     "title": "Mini traceur Bluetooth chat - Léger & précis | Feliyo",
+     "type": "",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2025-03-27T14:59:44+01:00"
+    }
+   ]
+  },
+  "arbresauxchats.com": {
+   "status_best_selling": 200,
+   "catalogue": 459,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "carte-cadeau-les-arbres-aux-chats",
+     "title": "Carte-cadeau 🎁 - Les arbres aux chats",
+     "type": "",
+     "min": 25.0,
+     "max": 1510.0,
+     "published_at": "2025-09-04T14:26:48+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "gant-anti-poils-reutilisable-retire-les-poils-d-animaux-chiens-chats-sur-tapis-tissus-et-animaux-velustop",
+     "title": "Gant Anti‑Poils Réutilisable – Retire les poils d’animaux (Chiens, chats) sur tapis, tissus et animaux – “VeluStop”",
+     "type": "",
+     "min": 19.0,
+     "max": 29.0,
+     "published_at": "2025-11-02T14:04:34+01:00"
+    },
+    {
+     "rang": 3,
+     "handle": "arbre-a-chat-mural-bois-nidmurale",
+     "title": "Arbre à chat mural - Bois, Hamac, échelle - NidMurale",
+     "type": "",
+     "min": 30.0,
+     "max": 64.0,
+     "published_at": "2024-06-19T09:59:57+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "cat-tree-house-tower-adjustable-pet-condo-flannel-hammock-bed-cat-tree-floor-to-ceiling-wooden-house-multifunction-tower-soft",
+     "title": "Arbre a chat XXL en bois naturel du sol au plafond avec hamac, Adapté gros chats, Maine Coon - Modèle : \"SkyCat\"",
+     "type": "",
+     "min": 310.0,
+     "max": 340.0,
+     "published_at": "2024-10-02T20:21:37+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "arbre-a-chat-mural-pont-suspendu-acrochat",
+     "title": "Collection arbre à chat Mural - Pont suspendu et gamelle murale - AcroChat",
+     "type": "",
+     "min": 38.0,
+     "max": 89.0,
+     "published_at": "2024-06-19T10:28:16+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "height-130cm-modern-cat-tree-tower-condo-indoor-sisal-scratching-post-for-kitten-wooden-climb-large-plush-perch-hanging-balls",
+     "title": "Arbre à chat moderne avec condo et perchoir - Modèle : \"MajesticTower\"",
+     "type": "",
+     "min": 140.0,
+     "max": 140.0,
+     "published_at": "2024-06-19T16:00:11+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "maison-pour-chat-climatisee-pour-lete-frostycat",
+     "title": "Maison pour chat climatisée pour l'été \"FrostyCat\" !",
+     "type": "",
+     "min": 53.0,
+     "max": 80.0,
+     "published_at": "2024-06-27T14:30:21+02:00"
+    },
+    {
+     "rang": 8,
+     "handle": "large-cat-tree-for-indoor-multi-level-cat-tower-with-scratching-posts-hammock-cats-condo-house-tall-cat-scratcher-pet-cat-toys",
+     "title": "Arbre a chat maine coon multi-niveaux avec poteaux griffoir et hamac - Modèle : \"FelineKingdom\"",
+     "type": "",
+     "min": 110.0,
+     "max": 170.0,
+     "published_at": "2024-06-19T15:59:54+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "arbre-a-chat-mural-en-bois-escalier-de-chat",
+     "title": "Arbre a chat Mural en Bois - Escalier de chat",
+     "type": "",
+     "min": 64.0,
+     "max": 82.0,
+     "published_at": "2024-06-19T10:50:06+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "arbre-a-chat-mural-bois-cheminfelin",
+     "title": "Arbre a chat pas cher mural bois - CheminFélin",
+     "type": "",
+     "min": 23.0,
+     "max": 84.0,
+     "published_at": "2024-06-19T10:40:14+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "griffoir-protection-canape",
+     "title": "Griffoir chat - Protection canapé",
+     "type": "",
+     "min": 19.0,
+     "max": 40.0,
+     "published_at": "2024-06-19T15:04:19+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "arbre-a-chat-design-en-bois-modele-cozywood",
+     "title": "Arbre a chat design en bois - Modèle CozyWood",
+     "type": "",
+     "min": 185.0,
+     "max": 199.0,
+     "published_at": "2025-06-11T20:11:32+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "nid-douillet-suspendu-pour-chat-modele-nidsuspendu",
+     "title": "Nid Douillet suspendu pour Chat - Modèle \"NidSuspendu\"",
+     "type": "",
+     "min": 21.0,
+     "max": 35.0,
+     "published_at": "2024-06-27T17:02:37+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "cat-tree-tower-for-large-cats-multi-level-sturdy-cat-house-with-hammock-11-sisal-posts-large-perch-cave-baskets-169-cm-black",
+     "title": "Arbre à chat Maine Coon pour grands chats - Modèle : \"MaxiPlaisir\"",
+     "type": "",
+     "min": 259.0,
+     "max": 259.0,
+     "published_at": "2024-06-19T15:59:55+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "blocs-de-glace-pour-maison-pour-chat-climatisee-frostycat-1",
+     "title": "Blocs de glace pour maison pour chat climatisée FrostyCat",
+     "type": "",
+     "min": 10.0,
+     "max": 62.0,
+     "published_at": "2024-06-27T16:18:38+02:00"
+    },
+    {
+     "rang": 16,
+     "handle": "arbre-a-chat-mural-pour-fenetre-ventouse",
+     "title": "Arbre a chat fenêtre - Ventouse",
+     "type": "",
+     "min": 39.0,
+     "max": 139.0,
+     "published_at": "2024-06-19T13:57:39+02:00"
+    },
+    {
+     "rang": 17,
+     "handle": "arbre-a-chat-bois-et-douceur-hamac-modele-foret-douce",
+     "title": "Arbre à chat bois et douceur, hamac - Modèle : \"Forêt douce\"",
+     "type": "",
+     "min": 170.0,
+     "max": 170.0,
+     "published_at": "2025-06-16T10:18:43+02:00"
+    },
+    {
+     "rang": 18,
+     "handle": "maison-pour-chat-avec-griffoir-et-cactus-modele-cactusconfort-copy",
+     "title": "Maison pour chat avec griffoir et cactus - Modèle : \"CactusCat\"",
+     "type": "",
+     "min": 91.0,
+     "max": 216.0,
+     "published_at": "2024-06-22T10:24:48+02:00"
+    },
+    {
+     "rang": 19,
+     "handle": "arbre-a-chat-mural-maison-hamac-pont-suspendu-perchoir-collection-ciel-de-chat",
+     "title": "Arbre a chat mural - Maison, hamac, pont suspendu, perchoir - Collection : Ciel de Chat",
+     "type": "",
+     "min": 36.0,
+     "max": 84.0,
+     "published_at": "2024-06-19T10:23:31+02:00"
+    },
+    {
+     "rang": 20,
+     "handle": "arbre-a-chat-ajustable-du-sol-au-plafond-en-forme-de-cactus-modele-cactusescapade-copie",
+     "title": "Arbre à chat ajustable du sol au plafond en forme de cactus - Modèle : \"CactusCozy\"",
+     "type": "",
+     "min": 150.0,
+     "max": 150.0,
+     "published_at": "2025-09-12T09:31:08+02:00"
+    }
+   ]
+  },
+  "mongrosmatou.com": {
+   "status_best_selling": 200,
+   "catalogue": 30,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "fontaine-eau-filaire-chat-inox-grosmatou",
+     "title": "Fontaine Inox GrosMatou — L'eau fraîche et saine, 24h/24.",
+     "type": "",
+     "min": 54.9,
+     "max": 77.9,
+     "published_at": "2025-10-17T21:39:03+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "tondeuse-chat-grosmatou-silence-confort",
+     "title": "Tondeuse de toilettage GrosMatou — Douceur & Sécurité",
+     "type": "",
+     "min": 36.9,
+     "max": 49.9,
+     "published_at": "2025-06-24T18:43:23+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "fontaine-sans-fil-4l-acier-inox-premium",
+     "title": "Fontaine Sans Fil 4L Acier Inox Premium",
+     "type": "",
+     "min": 76.9,
+     "max": 114.9,
+     "published_at": "2026-05-20T14:55:25+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "siege-auto-confort-chat-grosmatou",
+     "title": "Le Siège Confort GrosMatou — Voyagez en toute sécurité et sans stress",
+     "type": "",
+     "min": 44.9,
+     "max": 49.9,
+     "published_at": "2025-07-05T15:05:26+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "le-nid-du-matou-lit-apaisant-et-griffoir-naturel",
+     "title": "Le Nid du Matou — Lit apaisant et griffoir naturel",
+     "type": "",
+     "min": 44.9,
+     "max": 52.9,
+     "published_at": "2026-04-03T06:53:10+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "brosse-anti-poils-chat",
+     "title": "Brosse Anti-Poils Réutilisable pour Chat — Canapé, Vêtements & Sols",
+     "type": "Brosse anti-poils",
+     "min": 24.9,
+     "max": 54.9,
+     "published_at": "2026-06-25T00:19:01+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "fontaine-a-eau-chat-filtres-grosmatou",
+     "title": "Filtres : Fontaine Filaire",
+     "type": "",
+     "min": 24.9,
+     "max": 49.9,
+     "published_at": "2025-03-28T14:27:07+01:00"
+    },
+    {
+     "rang": 8,
+     "handle": "filtres-fontaine-sans-fil",
+     "title": "Filtres : Fontaine Sans Fil",
+     "type": "",
+     "min": 24.9,
+     "max": 69.9,
+     "published_at": "2025-06-21T00:49:52+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "filtres-fontaine-fil-v2",
+     "title": "Filtres : Fontaine Fil 2.0",
+     "type": "",
+     "min": 19.9,
+     "max": 54.9,
+     "published_at": "2025-11-16T15:59:14+01:00"
+    },
+    {
+     "rang": 10,
+     "handle": "le-griffoir-modulable-grosmatou",
+     "title": "Le Griffoir GrosMatou",
+     "type": "",
+     "min": 19.9,
+     "max": 75.9,
+     "published_at": "2025-07-28T13:30:34+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "batonnet-dentaire-matatabi-chat-grosmatou",
+     "title": "Bâtonnet GrosMatou — Le soin dentaire 100% naturel pour votre chat",
+     "type": "",
+     "min": 9.9,
+     "max": 44.9,
+     "published_at": "2025-10-01T17:51:58+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "la-grotte-du-matou-lit-tunnel-griffoir",
+     "title": "La Grotte du Matou — Lit, Tunnel et Griffoir tout-en-un.",
+     "type": "",
+     "min": 74.9,
+     "max": 94.9,
+     "published_at": "2026-02-02T18:41:06+01:00"
+    },
+    {
+     "rang": 13,
+     "handle": "gamelle-anti-vomissement-chat-royal-matou",
+     "title": "Royal Matou — La fin des vomis post-repas.",
+     "type": "",
+     "min": 29.9,
+     "max": 39.9,
+     "published_at": "2025-10-04T10:50:18+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "harnais-laisse-chat-anti-fugue",
+     "title": "Harnais Anti-Fugue & Laisse — Pour Chat d'Intérieur & Aventurier",
+     "type": "Harnais",
+     "min": 29.9,
+     "max": 34.9,
+     "published_at": "2026-06-09T07:51:38+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "tapis-rafraichissant-chat",
+     "title": "Tapis Rafraîchissant Chat — Confort Été Sans Gel & Antidérapant",
+     "type": "Tapis rafraîchissant",
+     "min": 19.9,
+     "max": 39.9,
+     "published_at": "2026-04-30T11:33:18+02:00"
+    },
+    {
+     "rang": 16,
+     "handle": "tondeuse-chien-silencieuse",
+     "title": "Tondeuse Chien Silencieuse Sans Fil GrosMatou",
+     "type": "",
+     "min": 36.9,
+     "max": 49.9,
+     "published_at": "2026-04-29T09:55:39+02:00"
+    },
+    {
+     "rang": 17,
+     "handle": "lame-de-rechange-tondeuse-grosmatou",
+     "title": "Lame de Rechange - Tondeuse GrosMatou",
+     "type": "",
+     "min": 6.5,
+     "max": 19.9,
+     "published_at": "2026-03-17T11:19:12+01:00"
+    },
+    {
+     "rang": 18,
+     "handle": "brosse-a-vapeur-3-en-1-grosmatou-demelage-nettoyage",
+     "title": "Brosse à Vapeur 3-en-1 GrosMatou - Démêlage & Nettoyage",
+     "type": "",
+     "min": 6.9,
+     "max": 24.9,
+     "published_at": "2025-09-30T21:41:07+02:00"
+    },
+    {
+     "rang": 19,
+     "handle": "tapis-antiderapant-et-anti-eclaboussures-grosmatou%"
+    },
+    {
+     "rang": 20,
+     "handle": "garantie-a-vie-tondeuse-grosmatou",
+     "title": "Garantie à vie Tondeuse GrosMatou",
+     "type": "Kaching Cart Upsell Toggle",
+     "min": 4.9,
+     "max": 6.9,
+     "published_at": "2026-03-17T11:19:11+01:00"
+    }
+   ]
+  },
+  "happyminet.com": {
+   "status_best_selling": 200,
+   "catalogue": 503,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "fontaine-a-eau-ceramique-chat-aquaceramique",
+     "title": "FONTAINE A EAU CERAMIQUE CHAT | AquaCéramique",
+     "type": "",
+     "min": 64.9,
+     "max": 84.9,
+     "published_at": "2025-05-13T18:12:45+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "filtre-fontaine-chat-aquaceramique",
+     "title": "filtre fontaine chat AquaCéramique",
+     "type": "",
+     "min": 9.9,
+     "max": 14.9,
+     "published_at": "2025-07-21T18:59:35+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "tapis-rafraichissant-chat-sublime-rafraichissant",
+     "title": "Tapis Rafraichissant Chat | Sublime Rafraîchissant",
+     "type": "",
+     "min": 34.9,
+     "max": 34.9,
+     "published_at": "2025-10-28T15:33:48+01:00"
+    },
+    {
+     "rang": 4,
+     "handle": "tapis-rafraichissant-pour-chat-cocon-fraicheur",
+     "title": "Tapis rafraîchissant pour chat | Cocon Fraîcheur",
+     "type": "",
+     "min": 34.9,
+     "max": 37.9,
+     "published_at": "2025-10-24T17:12:32+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "filtres-fontaine-chat-ceramique-rosee-de-porcelaine",
+     "title": "Filtres fontaine chat céramique Rosée de Porcelaine",
+     "type": "",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2025-10-20T13:39:53+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "gamelle-oreilles-gourmandes",
+     "title": "Gamelle | Oreilles Gourmandes",
+     "type": "",
+     "min": 24.9,
+     "max": 24.9,
+     "published_at": "2025-05-29T12:00:55+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "jouet-chat-interactif-speedy-ball-cat",
+     "title": "jouet chat interactif |SPEEDY BALL CAT",
+     "type": "",
+     "min": 24.9,
+     "max": 24.9,
+     "published_at": "2024-09-10T18:09:41+02:00"
+    },
+    {
+     "rang": 8,
+     "handle": "fontaine-a-eau-chat-ceramique-rosee-de-porcelaine",
+     "title": "FONTAINE A EAU CHAT CERAMIQUE | Rosée de Porcelaine",
+     "type": "",
+     "min": 49.9,
+     "max": 49.9,
+     "published_at": "2025-10-14T16:33:15+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "filtre-fontaine-chat-ceramoasis",
+     "title": "Filtre fontaine chat Céram'Oasis",
+     "type": "",
+     "min": 24.9,
+     "max": 24.9,
+     "published_at": "2025-11-04T15:32:39+01:00"
+    },
+    {
+     "rang": 10,
+     "handle": "jouet-chat-interactif-balle-folle-chenille",
+     "title": "jouet chat interactif | Balle folle Chenille",
+     "type": "",
+     "min": 9.9,
+     "max": 9.9,
+     "published_at": "2025-08-13T10:11:29+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "niche-exterieur-chat-spacieuse",
+     "title": "NICHE EXTERIEUR CHAT SPACIEUSE",
+     "type": "",
+     "min": 54.9,
+     "max": 59.9,
+     "published_at": "2025-03-17T10:47:53+01:00"
+    },
+    {
+     "rang": 12,
+     "handle": "jouet-chat-interactif-plume-enchantee",
+     "title": "jouet chat interactif | Plume Enchantée",
+     "type": "",
+     "min": 24.9,
+     "max": 24.9,
+     "published_at": "2025-08-03T22:55:21+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "poisson-pour-chat-poissonmignon",
+     "title": "Poisson pour chat | Poisson'Mignon",
+     "type": "",
+     "min": 14.9,
+     "max": 14.9,
+     "published_at": "2025-07-14T14:14:38+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "fontaine-eau-chat-ceramique-cerasource",
+     "title": "FONTAINE EAU CHAT CERAMIQUE |  CéraSource",
+     "type": "",
+     "min": 54.9,
+     "max": 54.9,
+     "published_at": "2025-11-02T18:00:13+01:00"
+    },
+    {
+     "rang": 15,
+     "handle": "tapis-rafraichissant-pour-chat-minou-rafraichi",
+     "title": "Tapis rafraichissant pour chat | Minou Rafraîchi",
+     "type": "",
+     "min": 29.9,
+     "max": 29.9,
+     "published_at": "2025-10-26T11:35:12+01:00"
+    },
+    {
+     "rang": 16,
+     "handle": "fontaine-a-eau-ceramique-chat-loasis-du-chat",
+     "title": "FONTAINE A EAU CERAMIQUE CHAT | L'Oasis du Chat",
+     "type": "",
+     "min": 49.9,
+     "max": 49.9,
+     "published_at": "2025-11-09T16:34:09+01:00"
+    },
+    {
+     "rang": 17,
+     "handle": "pompe-fontaine-a-eau-chat-aquaceramique",
+     "title": "pompe fontaine a eau chat AquaCéramique",
+     "type": "",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2025-08-13T16:50:11+02:00"
+    },
+    {
+     "rang": 18,
+     "handle": "jouet-pour-chat-jousnake",
+     "title": "jouet pour chat | JOUSNAKE",
+     "type": "",
+     "min": 27.9,
+     "max": 27.9,
+     "published_at": "2024-11-07T14:57:59+01:00"
+    },
+    {
+     "rang": 19,
+     "handle": "couverture-pour-chat-doudodo",
+     "title": "couverture pour chat | DOU'DODO",
+     "type": "",
+     "min": 29.9,
+     "max": 29.9,
+     "published_at": "2024-10-17T07:27:38+02:00"
+    },
+    {
+     "rang": 20,
+     "handle": "fontaine-ceramique-chat-cascade",
+     "title": "Fontaine Céramique Chat Cascade",
+     "type": "",
+     "min": 69.9,
+     "max": 69.9,
+     "published_at": "2025-11-03T13:26:33+01:00"
+    }
+   ]
+  },
+  "mrfluffyfriend.fr": {
+   "status_best_selling": 200,
+   "catalogue": 44,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "coussin-chien",
+     "title": "MrFluffyFriend® - Coussin Anti-Stress Pour Chien",
+     "type": "Panier apaisant pour chien",
+     "min": 34.0,
+     "max": 139.0,
+     "published_at": "2024-04-08T09:47:16+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "tapis-refroidissant",
+     "title": "MrFluffyFriend® - Tapis rafraîchissant pour chien",
+     "type": "Tapis rafraîchissant pour animaux",
+     "min": 24.0,
+     "max": 47.0,
+     "published_at": "2024-07-23T11:55:22+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "coussin-orthopedique",
+     "title": "MrFluffyFriend® - Coussin orthopédique pour chien",
+     "type": "Coussin orthopédique pour chien",
+     "min": 30.0,
+     "max": 90.0,
+     "published_at": "2024-04-07T13:05:52+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "coussin-chat",
+     "title": "MrFluffyFriend® - Coussin Anti-Stress Pour Chat",
+     "type": "Lit pour chat",
+     "min": 34.0,
+     "max": 139.0,
+     "published_at": "2024-04-08T09:46:15+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "canape-chien-ol",
+     "title": "MrFluffyFriend® - Canapé orthopédique lavable pour chien",
+     "type": "Panier pour chien > Canapé pour chien > Déhoussable > Orthopédique",
+     "min": 59.0,
+     "max": 129.0,
+     "published_at": "2026-09-22T15:51:02+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "couverture",
+     "title": "MrFluffyFriend® - Couverture Apaisante pour Animaux de Compagnie",
+     "type": "Couverture pour animaux",
+     "min": 30.0,
+     "max": 48.0,
+     "published_at": "2024-04-07T13:16:40+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "house-de-siege",
+     "title": "MrFluffyFriend® - Housse de Siège pour Chiens",
+     "type": "Housse de Siège pour Chiens Car Seat Cover",
+     "min": 69.0,
+     "max": 69.0,
+     "published_at": "2023-10-11T09:36:46+02:00"
+    },
+    {
+     "rang": 8,
+     "handle": "coussin-chien-vii1",
+     "title": "MrFluffyFriend® - Coussin Anti-Stress Pour Chien",
+     "type": "*dogbed-vii1* Panier apaisant pour chien",
+     "min": 34.0,
+     "max": 139.0,
+     "published_at": "2026-07-02T09:13:52+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "siege-auto-chien",
+     "title": "MrFluffyFriend® - Siège Auto Douillet & Sécurisé pour Chien",
+     "type": "Chiens > Transport pour chien > Siège auto pour chien",
+     "min": 89.0,
+     "max": 89.0,
+     "published_at": "2026-03-04T10:50:07+01:00"
+    },
+    {
+     "rang": 10,
+     "handle": "coussin-chien-sf",
+     "title": "MrFluffyFriend® - Coussin Anti-Stress Pour Chien",
+     "type": "*SHORT FORM* Coussin Anti-Stress Pour Chien",
+     "min": 34.0,
+     "max": 139.0,
+     "published_at": "2025-12-10T16:30:09+01:00"
+    },
+    {
+     "rang": 11,
+     "handle": "protege-canape",
+     "title": "MrFluffyFriend® - Protège-canapé moelleux anti-stress pour chiens et chats",
+     "type": "Housse de canapé pour animaux",
+     "min": 69.0,
+     "max": 89.0,
+     "published_at": "2024-04-07T13:12:36+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "canape-chien",
+     "title": "MrFluffyFriend® - Canapé orthopédique lavable pour chien",
+     "type": "Panier pour chien > Canapé pour chien > Déhoussable > Orthopédique",
+     "min": 59.0,
+     "max": 129.0,
+     "published_at": "2026-06-12T16:45:46+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "coussin-apaisant-sf",
+     "title": "MrFluffyFriend® - Coussin Apaisant pour Chien",
+     "type": "*SHORT FORM* Coussin Apaisant pour Chien",
+     "min": 79.0,
+     "max": 119.0,
+     "published_at": "2025-12-19T17:42:54+01:00"
+    },
+    {
+     "rang": 14,
+     "handle": "coussin-apaisant",
+     "title": "MrFluffyFriend® - Coussin Apaisant pour Chien",
+     "type": "panier pour chien > lit pour chien > matelas > déhoussable",
+     "min": 79.0,
+     "max": 119.0,
+     "published_at": "2026-06-12T16:45:36+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "tapis-refroidissant-bn",
+     "title": "MrFluffyFriend® - Tapis rafraîchissant pour chien",
+     "type": "*BUNDLE* Tapis rafraîchissant pour animaux",
+     "min": 24.0,
+     "max": 47.0,
+     "published_at": "2026-06-24T13:58:21+02:00"
+    },
+    {
+     "rang": 16,
+     "handle": "canape-chien-vii",
+     "title": "MrFluffyFriend® - Canapé orthopédique lavable pour chien",
+     "type": "*dogsofa-vii* Panier pour chien > Canapé pour chien > Déhoussable > Orthopédique",
+     "min": 59.0,
+     "max": 129.0,
+     "published_at": "2026-07-08T09:57:58+02:00"
+    }
+   ]
+  },
+  "pourtoimonchat.com": {
+   "status_best_selling": 200,
+   "catalogue": 653,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "fontaine-a-eau-sans-electricite-chat",
+     "title": "Fontaine à Eau Chat Sans Electricité - Escarg'eau™",
+     "type": "ALIMENTATION",
+     "min": 24.9,
+     "max": 49.9,
+     "published_at": "2022-05-31T20:09:12+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "balle-interactive-pour-chat",
+     "title": "Balle Interactive pour Chat - RollChat™",
+     "type": "JOUET",
+     "min": 34.9,
+     "max": 34.9,
+     "published_at": "2021-10-13T19:32:52+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "bac-litiere-semi-ferme-grande-capacite-chat",
+     "title": "Bac à litière semi-fermé de grande capacité pour chat",
+     "type": "TOILETTE",
+     "min": 84.9,
+     "max": 89.9,
+     "published_at": "2023-05-23T11:05:22+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "sacs-transport-coupe-vent-chat",
+     "title": "Sac de transport coupe-vent pour chat",
+     "type": "Transport",
+     "min": 99.9,
+     "max": 99.9,
+     "published_at": "2023-03-27T16:19:34+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "jouet-simulation-oiseau-pour-chat-ventouse-animaux-attrapbird",
+     "title": "Jouet pour Chat Interactif à Ventouse - Simulation d’Oiseau et Plumes Amovibles",
+     "type": "JOUET",
+     "min": 14.9,
+     "max": 29.9,
+     "published_at": "2022-05-27T13:34:08+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "coussin-moelleux-doux-confortable-pour-chat",
+     "title": "Coussin Douillet pour Chat - CoussinooRelax™",
+     "type": "REPOS",
+     "min": 29.9,
+     "max": 94.9,
+     "published_at": "2021-06-22T10:41:41+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "jouet-distributeur-de-friandises-chat",
+     "title": "Jouet Distributeur de Friandises pour Chat - Chat’Culbuto™",
+     "type": "JOUET",
+     "min": 34.9,
+     "max": 34.9,
+     "published_at": "2021-10-20T16:13:03+02:00"
+    },
+    {
+     "rang": 8,
+     "handle": "gamelle-inclinee-chat",
+     "title": "Gamelle Inclinée pour Chat - KittyBowl™",
+     "type": "ALIMENTATION",
+     "min": 19.9,
+     "max": 34.9,
+     "published_at": "2021-10-27T15:05:18+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "fontaine-eau-pour-chat-avec-capteur-de-mouvementfontaine-a-eau-pour-chat-avec-capteur-de-mouvement",
+     "title": "Fontaine à eau pour chat avec capteur de mouvement",
+     "type": "ALIMENTATION",
+     "min": 29.9,
+     "max": 79.9,
+     "published_at": "2022-10-03T20:44:06+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "dispositif-gps-anti-perte-rond-chat",
+     "title": "Dispositif GPS anti-perte rond pour chat",
+     "type": "Transport",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2023-05-26T10:05:55+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "papillon-fluorescent-pour-chat",
+     "title": "Jouet Papillon Volant pour Chat - Attrap'Papillon™",
+     "type": "JOUET",
+     "min": 14.9,
+     "max": 39.9,
+     "published_at": "2021-09-01T10:41:21+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "balle-interactive-intelligente-chats",
+     "title": "Balle interactive intelligente pour chats",
+     "type": "JOUET",
+     "min": 14.9,
+     "max": 14.9,
+     "published_at": "2023-03-23T09:47:59+01:00"
+    },
+    {
+     "rang": 13,
+     "handle": "collerette-chat-confortable-protection-plaies",
+     "title": "Collerette Chat Confortable pour la Protection des Plaies",
+     "type": "",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2023-12-06T18:46:57+01:00"
+    },
+    {
+     "rang": 14,
+     "handle": "griffoir-jouet-boule-a-gratter-chat",
+     "title": "Griffoir brosse boule pour chat - Grif'Ball'Cat™",
+     "type": "GRIFFOIRS et JEU",
+     "min": 49.9,
+     "max": 74.9,
+     "published_at": "2022-04-07T20:32:14+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "brosse-chat-poil-long-professionnelle-demeler",
+     "title": "Brosse Chat Poil Long Professionnelle pour Démêler",
+     "type": "",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2025-02-27T08:30:01+01:00"
+    },
+    {
+     "rang": 16,
+     "handle": "coussin-moelleux-pour-chat",
+     "title": "Coussin Moelleux - Niddouillet™",
+     "type": "REPOS",
+     "min": 39.9,
+     "max": 69.9,
+     "published_at": "2021-12-17T14:08:24+01:00"
+    },
+    {
+     "rang": 17,
+     "handle": "griffoir-chat-carton-ondule-balle",
+     "title": "Griffoir Chat - Jouet pour Chat en Carton Ondulé avec Balle",
+     "type": "GRIFFOIRS et JEU",
+     "min": 19.9,
+     "max": 19.9,
+     "published_at": "2022-10-31T18:37:25+01:00"
+    },
+    {
+     "rang": 18,
+     "handle": "chatiere-moderne-controle-sorties",
+     "title": "Chatière Moderne avec Contrôle des Sorties",
+     "type": "Accessoires pour chats",
+     "min": 44.9,
+     "max": 44.9,
+     "published_at": "2025-02-26T21:40:18+01:00"
+    },
+    {
+     "rang": 19,
+     "handle": "bol-eau-nourriture-ceramique-style-nordique-chats",
+     "title": "Bol d'eau et de nourriture en céramique style nordique pour chats",
+     "type": "ALIMENTATION",
+     "min": 44.9,
+     "max": 44.9,
+     "published_at": "2023-03-23T10:23:52+01:00"
+    },
+    {
+     "rang": 20,
+     "handle": "fontaine-eau-chat-capteur-automatique",
+     "title": "Fontaine à eau pour chat avec capteur automatique",
+     "type": "ALIMENTATION",
+     "min": 24.9,
+     "max": 84.9,
+     "published_at": "2022-09-20T20:39:23+02:00"
+    }
+   ]
+  },
+  "homycat.com": {
+   "status_best_selling": 200,
+   "catalogue": 244,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "carte-cadeau-de-20-a-200",
+     "title": "Les Cartes cadeaux - de 20 à 200€",
+     "type": "CARTE CADEAU",
+     "min": 20.0,
+     "max": 200.0,
+     "published_at": "2020-12-07T15:30:49+01:00"
+    },
+    {
+     "rang": 2,
+     "handle": "jouet-pour-chat-mini-souris-cataire-naturelle-france",
+     "title": "Souris - Jouet pour chat - catnip",
+     "type": "JOUETS",
+     "min": 15.9,
+     "max": 15.9,
+     "published_at": "2020-04-28T18:50:25+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "jouet-qualite-pour-chat-mini-berlingot-cataire-naturelle-france",
+     "title": "Mini-berlingot - Jouet pour chat - catnip",
+     "type": "JOUETS",
+     "min": 9.9,
+     "max": 9.9,
+     "published_at": "2020-04-28T18:48:22+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "jouet-pour-chat-mini-coussin-nepeta-cataria-herbe-a-chat-france",
+     "title": "Mini-coussin - Jouet pour chat - catnip",
+     "type": "JOUETS",
+     "min": 8.9,
+     "max": 8.9,
+     "published_at": "2020-04-28T18:48:25+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "jouet-pour-chat-mini-poisson-herbe-a-chat-naturelle-france",
+     "title": "Poisson - Jouet pour chat - catnip",
+     "type": "JOUETS",
+     "min": 11.9,
+     "max": 11.9,
+     "published_at": "2020-04-28T18:50:13+02:00"
+    },
+    {
+     "rang": 6,
+     "handle": "cube-homycat-griffoir-chat-cabane-chat-nouveaute-griffoir-design",
+     "title": "Griffoir Design Cube XL",
+     "type": "GRIFFOIRS XL",
+     "min": 149.0,
+     "max": 169.0,
+     "published_at": "2020-04-21T10:56:14+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "recharge-lettre-alphabet-carton-rechange",
+     "title": "Recharges en carton pour Griffoirs Lettre de l'alphabet A à Z - Homycat",
+     "type": "RECHARGES",
+     "min": 32.0,
+     "max": 103.0,
+     "published_at": "2020-04-28T18:50:27+02:00"
+    },
+    {
+     "rang": 8,
+     "handle": "recharges-demi-rond-homycustom",
+     "title": "Recharge en carton - Griffoir demi-rond à personnaliser ou griffoir humoristique",
+     "type": "RECHARGES",
+     "min": 32.0,
+     "max": 32.0,
+     "published_at": "2020-04-21T10:56:20+02:00"
+    },
+    {
+     "rang": 9,
+     "handle": "cataire-naturelle-france-en-fiole-herbe-a-chat",
+     "title": "Cataire naturelle stimulante en fiole - catnip - herbe à chat française",
+     "type": "CATAIRE",
+     "min": 9.9,
+     "max": 9.9,
+     "published_at": "2020-04-21T10:56:16+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "oiseau-jouet-pour-chat",
+     "title": "Oiseau - Jouet pour chat - catnip",
+     "type": "JOUETS",
+     "min": 18.9,
+     "max": 18.9,
+     "published_at": "2020-09-24T17:52:52+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "assise-griffoir-lettre-c-xl-cabane-niche-pour-chat-design-maison-arbre-chat",
+     "title": "Griffoir Lettre C XL",
+     "type": "GRIFFOIRS XL",
+     "min": 133.0,
+     "max": 153.0,
+     "published_at": "2020-04-28T18:35:55+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "canape-chat-design-grand-griffoir",
+     "title": "Canapé griffoir Grand Divan pour chat",
+     "type": "GRIFFOIRS XL",
+     "min": 109.0,
+     "max": 153.0,
+     "published_at": "2023-10-25T11:42:10+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "symbole-griffoir-carton-esperluette-et-commercial-objet-original-deco-chat",
+     "title": "Griffoir chat Symbole esperluette &",
+     "type": "GRIFFOIRS S",
+     "min": 119.0,
+     "max": 159.0,
+     "published_at": "2020-04-21T10:56:13+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "petit-griffoirs-chat-chaton-rechargeables-griffoir-a-personnaliser",
+     "title": "Griffoir demi-rond à personnaliser",
+     "type": "GRIFFOIRS DEMI-ROND",
+     "min": 65.0,
+     "max": 95.0,
+     "published_at": "2021-02-09T15:36:58+01:00"
+    },
+    {
+     "rang": 15,
+     "handle": "objet-deco-original-nuage-griffoir-carton-chat-idee-cadeau-nouveau",
+     "title": "Griffoir Nuage",
+     "type": "GRIFFOIRS S",
+     "min": 128.0,
+     "max": 183.0,
+     "published_at": "2020-04-21T10:56:12+02:00"
+    },
+    {
+     "rang": 16,
+     "handle": "recharge-en-carton-griffoir-cube-chat",
+     "title": "Recharge en carton - Cube",
+     "type": "RECHARGES",
+     "min": 55.0,
+     "max": 104.5,
+     "published_at": "2021-04-06T11:25:10+02:00"
+    },
+    {
+     "rang": 17,
+     "handle": "griffoir-bois-carton-rechargeable-cadre-pour-chat-design-homycat",
+     "title": "Griffoir Cadre",
+     "type": "GRIFFOIRS S-XL",
+     "min": 136.0,
+     "max": 223.0,
+     "published_at": "2020-04-21T10:56:11+02:00"
+    },
+    {
+     "rang": 18,
+     "handle": "absorbeur-de-mauvaises-odeurs-pour-litiere-chat-chatbon",
+     "title": "Absorbeur de mauvaises odeurs pour litière chat - Chat'bon",
+     "type": "MAISON DE TOILETTE",
+     "min": 9.9,
+     "max": 99.0,
+     "published_at": "2022-02-14T11:41:50+01:00"
+    },
+    {
+     "rang": 19,
+     "handle": "lettre-xl-griffoir-r-grattoir-chaton-lettre-2020-cachette-chats-deco-siege-arbre-chat",
+     "title": "Griffoir Lettre R XL",
+     "type": "GRIFFOIRS XL",
+     "min": 109.0,
+     "max": 153.0,
+     "published_at": "2020-04-28T18:43:24+02:00"
+    },
+    {
+     "rang": 20,
+     "handle": "griffoir-rechargeable-infini-double-vague-cabane-grand-chat-forme-huit",
+     "title": "Griffoir Infini Homycat – 8 - Double vague - NOUVEAU",
+     "type": "GRIFFOIRS S-XL",
+     "min": 132.0,
+     "max": 229.0,
+     "published_at": "2025-06-02T09:37:15+02:00"
+    }
+   ]
+  },
+  "les-toilettes-de-minette.com": {
+   "status_best_selling": 200,
+   "catalogue": 31,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "litiere-automatique-connectee-pour-chat",
+     "title": "Litière Automatique Connectée Pour Chat",
+     "type": "Litière Automatique Connectée",
+     "min": 349.99,
+     "max": 349.99,
+     "published_at": "2023-08-22T02:07:31+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "litiere-automatique-pour-les-grands-chats",
+     "title": "Litière Automatique PetPivot - Grands Chats",
+     "type": "Litière Automatique Pour Grands Chats",
+     "min": 299.99,
+     "max": 299.99,
+     "published_at": "2024-11-20T19:02:19+01:00"
+    },
+    {
+     "rang": 3,
+     "handle": "litiere-automatique-connectee-neakasa-m1-special-grands-chats",
+     "title": "Litière Automatique Connectée - Neakasa M1 - Spécial Grands Chats",
+     "type": "Litière Automatique Pour Chats",
+     "min": 499.99,
+     "max": 499.99,
+     "published_at": "2024-10-03T01:58:17+02:00"
+    },
+    {
+     "rang": 4,
+     "handle": "la-pochette-surprise-pour-chats",
+     "title": "Pochette Surprise pour Chat",
+     "type": "jouet pour chat",
+     "min": 29.99,
+     "max": 29.99,
+     "published_at": "2025-06-25T01:02:08+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "jouet-interactif-pour-chat",
+     "title": "Jouet interactif intelligent pour chats",
+     "type": "jouet pour chat",
+     "min": 19.99,
+     "max": 19.99,
+     "published_at": "2025-01-13T21:27:50+01:00"
+    },
+    {
+     "rang": 6,
+     "handle": "fond-en-silicone-pour-litiere-automatique-connectee-les-toilettes-de-minette",
+     "title": "Fond en Silicone",
+     "type": "",
+     "min": 29.99,
+     "max": 29.99,
+     "published_at": "2024-09-10T23:26:47+02:00"
+    },
+    {
+     "rang": 7,
+     "handle": "sacs-poubelle-pour-litiere-automatique-petpivot",
+     "title": "Sacs Poubelle PetPivot",
+     "type": "",
+     "min": 15.9,
+     "max": 39.9,
+     "published_at": "2025-02-11T18:10:39+01:00"
+    },
+    {
+     "rang": 8,
+     "handle": "sacs-poubelle-avec-cordon-20-litre",
+     "title": "Sacs Poubelle 20L avec cordon (x10 Sacs)",
+     "type": "",
+     "min": 4.99,
+     "max": 4.99,
+     "published_at": "2025-01-04T20:31:40+01:00"
+    },
+    {
+     "rang": 9,
+     "handle": "sacs-poubelles-officiels-neakasa-pour-litiere-automatique-m1-pack-de-recharges",
+     "title": "Sacs Poubelles Neakasa (20 sacs)",
+     "type": "accessoire",
+     "min": 9.99,
+     "max": 16.99,
+     "published_at": "2025-04-04T00:06:32+02:00"
+    },
+    {
+     "rang": 10,
+     "handle": "trappe-anti-odeurs",
+     "title": "Trappe Anti-Odeurs",
+     "type": "",
+     "min": 24.99,
+     "max": 24.99,
+     "published_at": "2024-09-14T04:29:38+02:00"
+    },
+    {
+     "rang": 11,
+     "handle": "marche-pour-litiere-automatique-neakasa-m1",
+     "title": "Marche d’accès pour litière automatique Neakasa M1",
+     "type": "accesoire",
+     "min": 69.99,
+     "max": 69.99,
+     "published_at": "2025-04-02T21:23:57+02:00"
+    },
+    {
+     "rang": 12,
+     "handle": "autocollants-neakasa-pack-de-six-pieces",
+     "title": "Autocollants Neakasa – Pack de 6 pièces",
+     "type": "accesoire",
+     "min": 14.99,
+     "max": 14.99,
+     "published_at": "2025-04-03T23:58:13+02:00"
+    },
+    {
+     "rang": 13,
+     "handle": "pelote-de-laine-avec-grelot-rose-et-blanche-jouet-pour-chat",
+     "title": "Pelote de Laine Avec Grelot Rose et Blanche - Jouet pour chat",
+     "type": "jouet pour chat",
+     "min": 6.99,
+     "max": 6.99,
+     "published_at": "2025-04-22T18:43:05+02:00"
+    },
+    {
+     "rang": 14,
+     "handle": "grille-de-filtration",
+     "title": "Grille de Filtration",
+     "type": "",
+     "min": 19.99,
+     "max": 19.99,
+     "published_at": "2024-10-08T23:59:14+02:00"
+    },
+    {
+     "rang": 15,
+     "handle": "autocollant-cat-inside-securite-incendie-pour-sauver-nos-chats",
+     "title": "Autocollant “CAT INSIDE” de sécurité incendie pour sauver nos chats",
+     "type": "accessoire",
+     "min": 2.99,
+     "max": 9.99,
+     "published_at": "2026-02-04T16:49:00+01:00"
+    },
+    {
+     "rang": 16,
+     "handle": "alimentation-secteur",
+     "title": "Alimentation Secteur",
+     "type": "",
+     "min": 24.99,
+     "max": 24.99,
+     "published_at": "2024-09-14T04:48:01+02:00"
+    },
+    {
+     "rang": 17,
+     "handle": "fond-en-tissu-cire-pour-litiere-automatique-petpivot",
+     "title": "Fond en Tissu Ciré PetPivot",
+     "type": "accesoire",
+     "min": 49.99,
+     "max": 49.99,
+     "published_at": "2025-02-11T18:45:17+01:00"
+    },
+    {
+     "rang": 18,
+     "handle": "bouclier-blanc-accessoire-anti-dispersion",
+     "title": "Bouclier Blanc - Accessoire Anti-Dispersion",
+     "type": "",
+     "min": 29.99,
+     "max": 29.99,
+     "published_at": "2025-01-04T20:40:58+01:00"
+    },
+    {
+     "rang": 19,
+     "handle": "coque-evacuation-petpivot",
+     "title": "Coque d'evacuation Petpivot",
+     "type": "accessoire",
+     "min": 9.99,
+     "max": 9.99,
+     "published_at": "2025-04-17T19:28:10+02:00"
+    },
+    {
+     "rang": 20,
+     "handle": "fond-silicone-neakasa-m1-remplacement",
+     "title": "Fond en silicone pour litière Neakasa M1 – Pièce de remplacement officielle",
+     "type": "accessoire",
+     "min": 64.99,
+     "max": 64.99,
+     "published_at": "2025-12-01T15:10:14+01:00"
+    }
+   ]
+  },
+  "animalux.fr": {
+   "status_best_selling": 200,
+   "catalogue": 30,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "relaxation",
+     "title": "Complément Relaxation",
+     "type": "",
+     "min": 34.99,
+     "max": 99.66,
+     "published_at": "2025-06-25T23:46:36+02:00"
+    },
+    {
+     "rang": 2,
+     "handle": "bouchees-relaxation",
+     "title": "Bouchées Relaxation",
+     "type": "",
+     "min": 33.32,
+     "max": 132.88,
+     "published_at": "2026-05-25T18:57:59+02:00"
+    },
+    {
+     "rang": 3,
+     "handle": "xyz"
+    },
+    {
+     "rang": 4,
+     "handle": "bouchees-immunite",
+     "title": "Bouchées Immunité",
+     "type": "",
+     "min": 33.22,
+     "max": 66.44,
+     "published_at": "2026-06-09T21:57:28+02:00"
+    },
+    {
+     "rang": 5,
+     "handle": "flooro",
+     "title": "Tapis Flooro",
+     "type": "",
+     "min": 22.5,
+     "max": 22.5,
+     "published_at": "2023-02-21T00:05:24+01:00"
+    },
+    {
+     "rang": 6,
+     "handle": "feedo",
+     "title": "Gamelle Feedo",
+     "type": "",
+     "min": 29.9,
+     "max": 29.9,
+     "published_at": "2023-02-21T00:05:16+01:00"
+    },
+    {
+     "rang": 7,
+     "handle": "aquafons",
+     "title": "Fontaine AquaFons",
+     "type": "200003781",
+     "min": 39.95,
+     "max": 64.4,
+     "published_at": "2024-11-24T10:11:03+01:00"
+    },
+    {
+     "rang": 8,
+     "handle": "pack-filtres-puva",
+     "title": "6 Filtres Puva",
+     "type": "200003695",
+     "min": 24.5,
+     "max": 24.5,
+     "published_at": "2022-12-23T14:26:14+01:00"
+    },
+    {
+     "rang": 9,
+     "handle": "aquaflow",
+     "title": "Fontaine AquaFlow",
+     "type": "",
+     "min": 59.9,
+     "max": 66.5,
+     "published_at": "2023-11-27T20:06:30+01:00"
+    },
+    {
+     "rang": 10,
+     "handle": "filtres-puriflow",
+     "title": "Pack Filtres Puriflow",
+     "type": "",
+     "min": 19.6,
+     "max": 19.6,
+     "published_at": "2023-10-18T09:04:48+02:00"
+    }
+   ]
+  }
+ }
+}

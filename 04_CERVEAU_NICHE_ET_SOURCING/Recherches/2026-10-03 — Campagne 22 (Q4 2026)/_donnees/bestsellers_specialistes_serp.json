@@ -1,0 +1,444 @@
+{
+ "releve": "2026-10-03",
+ "boutiques": {
+  "lamaisondupeignoir.com": {
+   "status": 200,
+   "catalogue": 356,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "peignoir-polaire-chaud-femme",
+     "title": "Peignoir Femme | Polaire Chaud",
+     "vendor": "La Maison du Peignoir",
+     "min": 62.9,
+     "created": "2024-06-30"
+    },
+    {
+     "rang": 2,
+     "handle": "peignoir-de-bain-couple",
+     "title": "Peignoir de Bain | Couple",
+     "vendor": "La Maison du Peignoir",
+     "min": 57.9,
+     "created": "2024-09-26"
+    },
+    {
+     "rang": 3,
+     "handle": "peignoir-xxl-homme",
+     "title": "Peignoir Homme |  XXL",
+     "vendor": "La Maison du Peignoir",
+     "min": 60.9,
+     "created": "2024-09-26"
+    },
+    {
+     "rang": 4,
+     "handle": "peignoir-moelleux",
+     "title": "Peignoir | Moelleux",
+     "vendor": "La Maison du Peignoir",
+     "min": 47.9,
+     "created": "2024-10-14"
+    },
+    {
+     "rang": 5,
+     "handle": "peignoir-nid-dabeille",
+     "title": "Peignoir | Nid d'Abeille",
+     "vendor": "La Maison du Peignoir",
+     "min": 45.9,
+     "created": "2024-07-10"
+    },
+    {
+     "rang": 6,
+     "handle": "kimono-satine",
+     "title": "Kimono | Satiné",
+     "vendor": "La Maison du Peignoir",
+     "min": 20.9,
+     "created": "2024-07-31"
+    },
+    {
+     "rang": 7,
+     "handle": "kimono-en-satin-pour-femme",
+     "title": "Kimono Femme | Satin",
+     "vendor": "La Maison du Peignoir",
+     "min": 31.9,
+     "created": "2024-08-07"
+    },
+    {
+     "rang": 8,
+     "handle": "deshabille-kimono-femme-soie",
+     "title": "Kimono Femme | Déshabillé Soie",
+     "vendor": "La Maison du Peignoir",
+     "min": 28.9,
+     "created": "2024-08-12"
+    },
+    {
+     "rang": 9,
+     "handle": "chaussons-confort-beige",
+     "title": "Chaussons Confort | Beige",
+     "vendor": "La Maison du Peignoir",
+     "min": 22.9,
+     "created": "2025-01-29"
+    },
+    {
+     "rang": 10,
+     "handle": "peignoir-femme-mariage",
+     "title": "Peignoir Femme | Mariage",
+     "vendor": "La Maison du Peignoir",
+     "min": 39.9,
+     "created": "2024-07-18"
+    },
+    {
+     "rang": 11,
+     "handle": "chaussons-confort",
+     "title": "Chaussons Confort | Bleu",
+     "vendor": "La Maison du Peignoir",
+     "min": 23.9,
+     "created": "2025-01-28"
+    },
+    {
+     "rang": 12,
+     "handle": "peignoir-satin-long",
+     "title": "Peignoir Satin | Long",
+     "vendor": "La Maison du Peignoir",
+     "min": 36.9,
+     "created": "2024-10-08"
+    },
+    {
+     "rang": 13,
+     "handle": "peignoir-chaud-long-femme",
+     "title": "Peignoir Femme | Chaud Long",
+     "vendor": "La Maison du Peignoir",
+     "min": 73.9,
+     "created": "2024-07-01"
+    },
+    {
+     "rang": 14,
+     "handle": "peignoir-de-bain-homme-coton",
+     "title": "Peignoir de Bain Homme | Coton",
+     "vendor": "La Maison du Peignoir",
+     "min": 49.9,
+     "created": "2024-09-26"
+    },
+    {
+     "rang": 15,
+     "handle": "peignoir-chic-femme",
+     "title": "Peignoir Femme | Chic",
+     "vendor": "La Maison du Peignoir",
+     "min": 72.9,
+     "created": "2024-06-30"
+    },
+    {
+     "rang": 16,
+     "handle": "peignoir-femme-eponge-epais",
+     "title": "Peignoir Femme | Eponge Epais",
+     "vendor": "La Maison du Peignoir",
+     "min": 63.9,
+     "created": "2024-07-29"
+    },
+    {
+     "rang": 17,
+     "handle": "peignoir-de-bain-femme-moelleux-avec-capuche",
+     "title": "Peignoir de Bain Femme | Moelleux avec Capuche",
+     "vendor": "La Maison du Peignoir",
+     "min": 44.9,
+     "created": "2024-07-10"
+    },
+    {
+     "rang": 18,
+     "handle": "peignoir-serviette-femme",
+     "title": "Peignoir Femme | Serviette",
+     "vendor": "La Maison du Peignoir",
+     "min": 65.9,
+     "created": "2024-07-01"
+    },
+    {
+     "rang": 19,
+     "handle": "chaussons-confort-rose",
+     "title": "Chaussons Confort | Rose",
+     "vendor": "La Maison du Peignoir",
+     "min": 22.9,
+     "created": "2025-01-29"
+    },
+    {
+     "rang": 20,
+     "handle": "peignoir-chat-femme",
+     "title": "Peignoir Femme | Chat",
+     "vendor": "La Maison du Peignoir",
+     "min": 56.9,
+     "created": "2024-10-14"
+    }
+   ]
+  },
+  "www.lamaisondupeignoir.com": {
+   "status": 200,
+   "catalogue": 356,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "peignoir-polaire-chaud-femme",
+     "title": "Peignoir Femme | Polaire Chaud",
+     "vendor": "La Maison du Peignoir",
+     "min": 62.9,
+     "created": "2024-06-30"
+    },
+    {
+     "rang": 2,
+     "handle": "peignoir-de-bain-couple",
+     "title": "Peignoir de Bain | Couple",
+     "vendor": "La Maison du Peignoir",
+     "min": 57.9,
+     "created": "2024-09-26"
+    },
+    {
+     "rang": 3,
+     "handle": "peignoir-xxl-homme",
+     "title": "Peignoir Homme |  XXL",
+     "vendor": "La Maison du Peignoir",
+     "min": 60.9,
+     "created": "2024-09-26"
+    },
+    {
+     "rang": 4,
+     "handle": "peignoir-moelleux",
+     "title": "Peignoir | Moelleux",
+     "vendor": "La Maison du Peignoir",
+     "min": 47.9,
+     "created": "2024-10-14"
+    },
+    {
+     "rang": 5,
+     "handle": "peignoir-nid-dabeille",
+     "title": "Peignoir | Nid d'Abeille",
+     "vendor": "La Maison du Peignoir",
+     "min": 45.9,
+     "created": "2024-07-10"
+    },
+    {
+     "rang": 6,
+     "handle": "kimono-satine",
+     "title": "Kimono | Satiné",
+     "vendor": "La Maison du Peignoir",
+     "min": 20.9,
+     "created": "2024-07-31"
+    },
+    {
+     "rang": 7,
+     "handle": "kimono-en-satin-pour-femme",
+     "title": "Kimono Femme | Satin",
+     "vendor": "La Maison du Peignoir",
+     "min": 31.9,
+     "created": "2024-08-07"
+    },
+    {
+     "rang": 8,
+     "handle": "deshabille-kimono-femme-soie",
+     "title": "Kimono Femme | Déshabillé Soie",
+     "vendor": "La Maison du Peignoir",
+     "min": 28.9,
+     "created": "2024-08-12"
+    },
+    {
+     "rang": 9,
+     "handle": "chaussons-confort-beige",
+     "title": "Chaussons Confort | Beige",
+     "vendor": "La Maison du Peignoir",
+     "min": 22.9,
+     "created": "2025-01-29"
+    },
+    {
+     "rang": 10,
+     "handle": "peignoir-femme-mariage",
+     "title": "Peignoir Femme | Mariage",
+     "vendor": "La Maison du Peignoir",
+     "min": 39.9,
+     "created": "2024-07-18"
+    },
+    {
+     "rang": 11,
+     "handle": "chaussons-confort",
+     "title": "Chaussons Confort | Bleu",
+     "vendor": "La Maison du Peignoir",
+     "min": 23.9,
+     "created": "2025-01-28"
+    },
+    {
+     "rang": 12,
+     "handle": "peignoir-satin-long",
+     "title": "Peignoir Satin | Long",
+     "vendor": "La Maison du Peignoir",
+     "min": 36.9,
+     "created": "2024-10-08"
+    },
+    {
+     "rang": 13,
+     "handle": "peignoir-chaud-long-femme",
+     "title": "Peignoir Femme | Chaud Long",
+     "vendor": "La Maison du Peignoir",
+     "min": 73.9,
+     "created": "2024-07-01"
+    },
+    {
+     "rang": 14,
+     "handle": "peignoir-de-bain-homme-coton",
+     "title": "Peignoir de Bain Homme | Coton",
+     "vendor": "La Maison du Peignoir",
+     "min": 49.9,
+     "created": "2024-09-26"
+    },
+    {
+     "rang": 15,
+     "handle": "peignoir-chic-femme",
+     "title": "Peignoir Femme | Chic",
+     "vendor": "La Maison du Peignoir",
+     "min": 72.9,
+     "created": "2024-06-30"
+    },
+    {
+     "rang": 16,
+     "handle": "peignoir-femme-eponge-epais",
+     "title": "Peignoir Femme | Eponge Epais",
+     "vendor": "La Maison du Peignoir",
+     "min": 63.9,
+     "created": "2024-07-29"
+    },
+    {
+     "rang": 17,
+     "handle": "peignoir-de-bain-femme-moelleux-avec-capuche",
+     "title": "Peignoir de Bain Femme | Moelleux avec Capuche",
+     "vendor": "La Maison du Peignoir",
+     "min": 44.9,
+     "created": "2024-07-10"
+    },
+    {
+     "rang": 18,
+     "handle": "peignoir-serviette-femme",
+     "title": "Peignoir Femme | Serviette",
+     "vendor": "La Maison du Peignoir",
+     "min": 65.9,
+     "created": "2024-07-01"
+    },
+    {
+     "rang": 19,
+     "handle": "chaussons-confort-rose",
+     "title": "Chaussons Confort | Rose",
+     "vendor": "La Maison du Peignoir",
+     "min": 22.9,
+     "created": "2025-01-29"
+    },
+    {
+     "rang": 20,
+     "handle": "peignoir-chat-femme",
+     "title": "Peignoir Femme | Chat",
+     "vendor": "La Maison du Peignoir",
+     "min": 56.9,
+     "created": "2024-10-14"
+    }
+   ]
+  },
+  "tiffany-home.fr": {
+   "status": 404,
+   "catalogue": 0,
+   "top": []
+  },
+  "maison-polar.com": {
+   "status": 200,
+   "catalogue": 25,
+   "top": [
+    {
+     "rang": 1,
+     "handle": "gilet-chauffant",
+     "title": "Gilet Chauffant Maison Polar®",
+     "vendor": "Maison Polar®",
+     "min": 109.9,
+     "created": "2022-11-27"
+    },
+    {
+     "rang": 2,
+     "handle": "veste-chauffante-sans-manche",
+     "title": "Gilet Chauffant pour Homme",
+     "vendor": "Maison Polar®",
+     "min": 99.9,
+     "created": "2022-11-28"
+    },
+    {
+     "rang": 3,
+     "handle": "gilet-gris-11_800x"
+    },
+    {
+     "rang": 4,
+     "handle": "gilet-polaire-chauffant",
+     "title": "Gilet Chauffant Polaire",
+     "vendor": "Maison Polar®",
+     "min": 109.9,
+     "created": "2023-10-08"
+    },
+    {
+     "rang": 5,
+     "handle": "veste-chauffante",
+     "title": "Veste Chauffante",
+     "vendor": "Maison Polar®",
+     "min": 129.9,
+     "created": "2022-11-27"
+    },
+    {
+     "rang": 6,
+     "handle": "veste-chauffante-profil_50x"
+    },
+    {
+     "rang": 7,
+     "handle": "veste-chauffante-profil_1600x"
+    },
+    {
+     "rang": 8,
+     "handle": "veste-chauffante-profil_5000x"
+    },
+    {
+     "rang": 9,
+     "handle": "veste-chauffante-profil_4500x"
+    },
+    {
+     "rang": 10,
+     "handle": "veste-chauffante-profil_4000x"
+    },
+    {
+     "rang": 11,
+     "handle": "veste-chauffante-profil_3500x"
+    },
+    {
+     "rang": 12,
+     "handle": "veste-chauffante-profil_3000x"
+    },
+    {
+     "rang": 13,
+     "handle": "veste-chauffante-profil_2500x"
+    },
+    {
+     "rang": 14,
+     "handle": "veste-chauffante-profil_2000x"
+    },
+    {
+     "rang": 15,
+     "handle": "veste-chauffante-profil_1800x"
+    },
+    {
+     "rang": 16,
+     "handle": "veste-chauffante-profil_1400x"
+    },
+    {
+     "rang": 17,
+     "handle": "veste-chauffante-profil_1200x"
+    },
+    {
+     "rang": 18,
+     "handle": "veste-chauffante-profil_1000x"
+    },
+    {
+     "rang": 19,
+     "handle": "veste-chauffante-profil_800x"
+    },
+    {
+     "rang": 20,
+     "handle": "veste-chauffante-profil_600x"
+    }
+   ]
+  }
+ }
+}

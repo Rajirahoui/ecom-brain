@@ -58,6 +58,13 @@ Tuée par **V7** : 3 600 recherches en juin contre 74 000 en novembre, creux nor
 du plancher de 25. Profil de chauffage d'hiver, veto sec, l'assouplissement ne s'applique pas — il vise
 les plateaux en expansion, pas les pics de saison.
 
+> [!warning] Correction du 2026-10-03 (campagne 22) : cette ligne ne passait pas la marge
+> Le vendeur de la fiche AliExpress est « Aosom ES (EU) Store », et Aosom vend la même gamme HOMCOM en France :
+> 97,90 € (Maisons du Monde Marketplace) et 101,90 € (Aosom.fr). Contre un achat relevé à 80,46 €, le
+> coefficient réel est de ×1,16 à ×1,42. Le calcul ci-dessus opposait le prix du fabricant à la médiane d'un
+> rayon qu'il n'occupe pas. Même motif que la table extensible de la campagne 18.
+> Relevés : dossier de la campagne 22, `_donnees/aliexpress_fiches_produit.json` et `_donnees/plancher_fr_google_shopping.json`.
+
 ## 4. Arbitrage du seuil de marge — décision de Raji du 2026-09-16
 
 Le vault portait **deux seuils contradictoires** : le **×4** de la note du TOP 10 de la campagne 17, et les

@@ -10,6 +10,8 @@ peuvent revenir tous les trois jours sans rien abimer.
 
 Usage : python3 offres.py            affiche l'offre du jour
         python3 offres.py snapshot   ecrit l'etat d'avant, filet de retour arriere
+        python3 offres.py appliquer --cle vingt-des-deux-cents --heures 48 [--ecrire]
+                                     pose l'offre nommee pour la duree donnee
 """
 import datetime as dt
 import json
@@ -141,6 +143,46 @@ def fin_de_journee(maintenant=None):
     if maintenant.tzinfo is None:
         maintenant = maintenant.astimezone()
     return maintenant.replace(hour=23, minute=59, second=0, microsecond=0)
+
+
+def fin_dans(heures, maintenant=None):
+    """L'echeance d'une offre posee a la main pour un nombre d'heures donne.
+
+    A la minute, avec son decalage horaire, pour la meme raison que
+    fin_de_journee : la remise et le minuteur lisent le MEME instant.
+    """
+    if heures <= 0:
+        raise SystemExit(f"duree refusee : {heures} h, une offre dure au moins une heure")
+    maintenant = maintenant or dt.datetime.now()
+    if maintenant.tzinfo is None:
+        maintenant = maintenant.astimezone()
+    return maintenant.replace(second=0, microsecond=0) + dt.timedelta(hours=heures)
+
+
+def offre_par_cle(cle):
+    """L'offre de la table qui porte cette cle. Cle inconnue : on n'invente rien."""
+    for offre in ROTATION:
+        if offre["cle"] == cle:
+            return offre
+    raise SystemExit(f"cle inconnue : {cle}. Connues : {', '.join(o['cle'] for o in ROTATION)}")
+
+
+def fin_a_reporter(valeur_avant, maintenant=None):
+    """La fin de l'offre remplacee, seulement si cette offre court encore.
+
+    barre.marquer reporte la marque des produits barres sous l'offre remplacee.
+    Ca ne vaut que pour une offre remplacee en cours de route. Une offre deja
+    morte a laisse le produit revenir a son prix : le rebarrer serait un second
+    passage dans les 30 jours, et le registre l'interdit.
+    """
+    fin = (valeur_avant or {}).get("fin")
+    if not fin:
+        return None
+    echeance = dt.datetime.fromisoformat(fin)
+    maintenant = maintenant or dt.datetime.now(echeance.tzinfo)
+    if maintenant.tzinfo is None:
+        maintenant = maintenant.astimezone()
+    return fin if echeance > maintenant else None
 
 
 def handles_sains(cat):
@@ -300,6 +342,22 @@ def ecrire_metachamp(valeur):
     print("  metachamp offre.courante ecrit")
 
 
+def garde_calendrier(cal, maintenant=None):
+    """Refuse la pose a la main tant qu'un calendrier court.
+
+    appliquer retire TOUTES les remises CH-OFFRE-* avant de poser la sienne :
+    il effacerait les remises programmees du calendrier, qui continuerait
+    d'annoncer des offres que plus rien n'applique.
+    """
+    from calendrier import court_encore
+
+    if court_encore(cal, maintenant or dt.datetime.now().astimezone()):
+        raise SystemExit(
+            "un calendrier d'offres court : la pose a la main effacerait ses remises programmees. "
+            "D'abord `python3 calendrier.py retirer --ecrire`."
+        )
+
+
 def appliquer(offre=None, fin=None, sec=True):
     """Pose l'offre du jour : une remise de commande datee, et le metachamp.
 
@@ -311,7 +369,9 @@ def appliquer(offre=None, fin=None, sec=True):
     le minuteur de mentir, et verif_offres.py --api le controle.
     """
     from shopify import gql
+    from calendrier import lire
 
+    garde_calendrier(lire())
     offre = offre or offre_du_jour()
     fin = fin or fin_de_journee().isoformat()
     debut = dt.datetime.now().astimezone().isoformat()
@@ -322,7 +382,7 @@ def appliquer(offre=None, fin=None, sec=True):
     from verif_offres import offre_en_base
 
     meta_avant = offre_en_base()
-    fin_remplacee = json.loads(meta_avant["value"]).get("fin") if meta_avant else None
+    fin_remplacee = fin_a_reporter(json.loads(meta_avant["value"]) if meta_avant else None)
     print(f"offre du jour : {offre['titre']}")
     print(f"  fin         : {fin}")
     print(f"  a retirer   : {[t for _, t, _ in anciennes] or 'aucune'}")
@@ -397,7 +457,16 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["snapshot"]:
         snapshot()
     elif sys.argv[1:2] == ["appliquer"]:
-        appliquer(sec="--ecrire" not in sys.argv)
+        # Sans --cle : le creneau du jour, fin a minuit. Avec : l'offre nommee,
+        # pour --heures (24 par defaut).
+        offre = fin = None
+        if "--cle" in sys.argv:
+            offre = offre_par_cle(sys.argv[sys.argv.index("--cle") + 1])
+            heures = int(sys.argv[sys.argv.index("--heures") + 1]) if "--heures" in sys.argv else 24
+            fin = fin_dans(heures).isoformat()
+        elif "--heures" in sys.argv:
+            raise SystemExit("--heures demande --cle : la duree se pose sur une offre nommee")
+        appliquer(offre, fin, sec="--ecrire" not in sys.argv)
     elif sys.argv[1:2] == ["controle"]:
         from plancher import catalogue
 

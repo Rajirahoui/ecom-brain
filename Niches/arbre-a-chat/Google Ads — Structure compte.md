@@ -4,7 +4,7 @@ title: "Google Ads : structure du compte et première campagne Shopping"
 niche: arbre-a-chat
 etape: 9 (lancement, acquisition Google payante)
 created: 2026-09-30
-updated: 2026-10-02
+updated: 2026-10-04
 tags: [ecom, google-ads, shopping, lancement, arbre-a-chat]
 ---
 
@@ -189,7 +189,7 @@ Règle globale : **400 € HT dépensés, zéro vente sur les sept fiches → ar
 - **Aucune modification des sept fiches** (première image, titre, prix) pendant la diffusion : un changement brusque côté Merchant Center est un motif de suspension (`Pilotage_Encheres_et_Coupe` § 5, règle trois).
 - Aucune hausse de budget tant qu'aucune fiche n'est isolée.
 - Aucune recommandation de la régie appliquée, et **l'application automatique des recommandations désactivée** dans le compte.
-- Aucune campagne Search ni Performance Max en parallèle.
+- Aucune campagne Performance Max en parallèle. Le Search mural tourne à côté du Shopping depuis la dérogation de Raji du 04/10/2026 (§ 8), avec son propre suffixe d'URL.
 
 ### Rythme de lecture
 
@@ -233,8 +233,8 @@ Exigences, toutes vérifiées **avant** l'activation :
 
 | Sujet | Quand on y revient |
 |---|---|
-| Search sur le mural, en exact (`[parcours mural chat]`, `[arbre a chat mural]`, `[etagere murale chat]`) | après 30 jours de Shopping, si les termes de recherche le confirment |
-| Search générique `arbre a chat` | non : acheteurs au prix, et chezchat a coupé après 19 mois |
+| Search sur le mural, en exact (`[parcours mural chat]`, `[arbre a chat mural]`, `[etagere murale chat]`) | **avancé au 04/10/2026 (J1) par décision de Raji** : le flux Shopping ne capte pas `arbre a chat mural`. Campagne `Search FR · Test 1 · Muraux`, 5 € par jour dans la même enveloppe de 400 € HT, trois groupes en exact : [[Annonces Google Ads]] |
+| Search générique `arbre a chat` | prévu « non » (acheteurs au prix, chezchat a coupé après 19 mois). **Décision contraire de Raji le 04/10/2026** : ajouté en exact dans la campagne Search, avec `design`, `bois`, `grand`, pour lire si le marché clique à nos prix ; `xxl` et `geant` restent exclus. Détail : [[Annonces Google Ads]] |
 | Search sur la marque | quand « chateliers » aura son propre volume |
 | Performance Max | 15 conversions en 30 jours au minimum (plancher de la régie pour un ROAS cible), et un taux d'impression Search de 80 à 95 % selon le vault |
 | 184 cm, sol-plafond 252 et 256 cm | phase 2, si les arbres convertissent à notre prix |

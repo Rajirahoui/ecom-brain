@@ -14,7 +14,8 @@
     libelle_court  sa version mobile, par defaut « Fin dans »
     clair    true sur fond sombre (bandeau) : pastilles claires sur fond brun
 {% endcomment %}
-{%- assign ch_offre = shop.metafields.offre.courante.value -%}
+{%- capture ch_i -%}{%- render 'ch-offre-index' -%}{%- endcapture -%}{%- assign ch_i = ch_i | strip -%}
+{%- if ch_i != blank -%}{%- assign ch_i = ch_i | plus: 0 -%}{%- assign ch_offre = shop.metafields.offre.calendrier.value.fenetres[ch_i] -%}{%- else -%}{%- assign ch_offre = shop.metafields.offre.courante.value -%}{%- endif -%}
 {%- assign ch_fin = ch_offre.fin -%}
 {%- assign ch_fin_ts = ch_fin | date: '%s' | plus: 0 -%}
 {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}

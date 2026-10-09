@@ -1,0 +1,4 @@
+{"mainMarketCountries":["FR"],"minBestSellerPrice":150,"maxBestSellerPrice":600,
+ "minProductsCount":8,"maxProductsCount":400,"minMonthlyVisits":3000,
+ "categoryIds":[231,232,230,133,140,135,138,1177,1186,1185,1182,1199,755,754,756,1153],
+ "sortBy":"monthlyVisits","order":"desc","limit":50}

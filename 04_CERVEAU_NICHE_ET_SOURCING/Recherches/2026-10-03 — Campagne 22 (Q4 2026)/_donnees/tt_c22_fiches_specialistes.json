@@ -1,0 +1,703 @@
+{
+ "releve": "2026-10-03",
+ "methode": "POST /v1/shops/query, searchType domain, limit 1, 4 crédits par fiche",
+ "fiches": {
+  "catium.fr": {
+   "requestId": "5ba9da0c-2d3a-43ae-b0cb-807dbb77efec",
+   "data": [
+    {
+     "id": "63bef17f-eea8-4ed4-acda-e176ece7eb37",
+     "domain": "catium.fr",
+     "name": "CATIUM",
+     "screenshotUrl": "https://medias.trendtrack.io/domain/63bef17f-eea8-4ed4-acda-e176ece7eb37/18052026/head.jpg",
+     "createdAt": "2025-10-11T20:18:48.000Z",
+     "profile": {
+      "countryCode": "FR",
+      "currency": "EUR",
+      "isShopifyPlus": null
+     },
+     "catalog": {
+      "productsCount": 221,
+      "mainCategory": "Pets & Animals",
+      "bestSellers": [
+       {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0926/6587/2712/files/Arbre_a_Chat_avec_Panier_Osier.webp?v=1777552692",
+        "title": "Arbre à Chat avec Panier Osier | Néora",
+        "price": 196.9,
+        "currency": "EUR"
+       },
+       {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0926/6587/2712/files/Arbre_a_Chat_Beige_104_cm_avec_Condos_Spacieux_et_Griffoirs_en_Sisal_1774682922.webp?v=1774683149",
+        "title": "Arbre à Chat Beige 104 cm avec Condos Spacieux et Griffoirs en Sisal | Beigeline",
+        "price": 128.9,
+        "currency": "EUR"
+       },
+       {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0926/6587/2712/files/Maison_Chat_Ext_rieur_Bois_avec_Terrasse_et_chelle_Velarya.webp?v=1774648417",
+        "title": "Maison Chat Extérieur Bois avec Terrasse et Échelle | Velarya",
+        "price": 191.9,
+        "currency": "EUR"
+       }
+      ]
+     },
+     "traffic": {
+      "monthlyVisits": 5847,
+      "growth30d": -0.5903741067675494,
+      "history": [
+       {
+        "period": "2026-03-01",
+        "value": 22409
+       },
+       {
+        "period": "2026-04-01",
+        "value": 12108
+       },
+       {
+        "period": "2026-05-01",
+        "value": 12061
+       },
+       {
+        "period": "2026-06-01",
+        "value": 15756
+       },
+       {
+        "period": "2026-07-01",
+        "value": 14274
+       },
+       {
+        "period": "2026-08-01",
+        "value": 5847
+       }
+      ],
+      "topCountries": [
+       {
+        "countryCode": "FR",
+        "share": 1.0000000000000002
+       }
+      ]
+     },
+     "sales": null,
+     "advertising": {
+      "activeAds": 0,
+      "linkedAdvertisersCount": 0,
+      "history": [],
+      "topCountries": []
+     },
+     "tiktok": {
+      "hasTikTok": false,
+      "pageId": null,
+      "handle": null,
+      "profileMetrics": {
+       "followers": null,
+       "totalPosts": null,
+       "newPosts": null,
+       "totalViews": null,
+       "totalLikes": null
+      },
+      "activity": {
+       "activeAds": null,
+       "totalAds": null,
+       "avgActiveAds7d": null,
+       "avgActiveAds30d": null
+      },
+      "lastUpdatedAt": null
+     },
+     "googleAds": {
+      "status": "available",
+      "liveAds": 0,
+      "adsLaunched30d": 0,
+      "reach": {
+       "value": null,
+       "label": "Google reported reach",
+       "euUkOnly": false
+      },
+      "topCountries": [],
+      "platformMix": []
+     },
+     "latestAds": []
+    }
+   ],
+   "pagination": {
+    "limit": 1,
+    "offset": 0,
+    "total": 1
+   }
+  },
+  "lamaisondupeignoir.com": {
+   "requestId": "7d66997c-5dbd-4aaf-a3ae-a1be196554c5",
+   "data": [
+    {
+     "id": "1955e6a4-e1fc-4f15-8d42-f6b5599048ab",
+     "domain": "lamaisondupeignoir.com",
+     "name": "La Maison du Peignoir",
+     "screenshotUrl": "https://medias.trendtrack.io/domain/1955e6a4-e1fc-4f15-8d42-f6b5599048ab/15062026/head.jpg",
+     "createdAt": "2024-06-30T08:47:26.000Z",
+     "profile": {
+      "countryCode": "FR",
+      "currency": "EUR",
+      "isShopifyPlus": null
+     },
+     "catalog": {
+      "productsCount": 356,
+      "mainCategory": "Apparel",
+      "bestSellers": [
+       {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0857/8786/9515/files/1_f858c6ba-b95e-4e9a-bf77-d8b8cdf8934b.png?v=1738933003",
+        "title": "Peignoir Femme | Polaire Chaud",
+        "price": 62.01,
+        "currency": "EUR"
+       },
+       {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0857/8786/9515/files/5_2048x_7e3ba40d-0cf1-4430-a7f5-07ba1de1172e.png?v=1788419988",
+        "title": "Peignoir de Bain | Couple",
+        "price": 57.51,
+        "currency": "EUR"
+       },
+       {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0857/8786/9515/files/1_cf3bbf88-3d1e-466c-b042-082f6a5b27b3.png?v=1738921707",
+        "title": "Peignoir Homme |  XXL",
+        "price": 60.21,
+        "currency": "EUR"
+       }
+      ]
+     },
+     "traffic": {
+      "monthlyVisits": 4848,
+      "growth30d": 0.34107883817427387,
+      "history": [
+       {
+        "period": "2026-03-01",
+        "value": 8071
+       },
+       {
+        "period": "2026-04-01",
+        "value": 10306
+       },
+       {
+        "period": "2026-05-01",
+        "value": 5450
+       },
+       {
+        "period": "2026-06-01",
+        "value": 5659
+       },
+       {
+        "period": "2026-07-01",
+        "value": 3615
+       },
+       {
+        "period": "2026-08-01",
+        "value": 4848
+       }
+      ],
+      "topCountries": [
+       {
+        "countryCode": "FR",
+        "share": 0.9224623624514519
+       },
+       {
+        "countryCode": "MA",
+        "share": 0.0775376375485479
+       }
+      ]
+     },
+     "sales": null,
+     "advertising": {
+      "activeAds": 0,
+      "linkedAdvertisersCount": 0,
+      "history": [],
+      "topCountries": []
+     },
+     "tiktok": {
+      "hasTikTok": false,
+      "pageId": null,
+      "handle": null,
+      "profileMetrics": {
+       "followers": null,
+       "totalPosts": null,
+       "newPosts": null,
+       "totalViews": null,
+       "totalLikes": null
+      },
+      "activity": {
+       "activeAds": null,
+       "totalAds": null,
+       "avgActiveAds7d": null,
+       "avgActiveAds30d": null
+      },
+      "lastUpdatedAt": null
+     },
+     "googleAds": {
+      "status": "available",
+      "liveAds": 5,
+      "adsLaunched30d": 0,
+      "reach": {
+       "value": 3241500,
+       "label": "Google reported reach",
+       "euUkOnly": false
+      },
+      "topCountries": [
+       {
+        "code": "FR",
+        "ads": 20,
+        "reach": 3240980
+       },
+       {
+        "code": "LU",
+        "ads": 1,
+        "reach": 520
+       }
+      ],
+      "platformMix": [
+       {
+        "platform": "Search",
+        "ads": 13
+       },
+       {
+        "platform": "Youtube",
+        "ads": 2
+       },
+       {
+        "platform": "Shopping",
+        "ads": 2
+       },
+       {
+        "platform": "Other",
+        "ads": 1
+       }
+      ]
+     },
+     "latestAds": []
+    }
+   ],
+   "pagination": {
+    "limit": 1,
+    "offset": 0,
+    "total": 1
+   }
+  },
+  "tiffany-home.fr": {
+   "requestId": "6f34bb9b-789b-4b94-ba88-784258124be0",
+   "data": [
+    {
+     "id": "ebb8a274-c193-44dd-b650-4c09807e61a6",
+     "domain": "tiffany-home.fr",
+     "name": null,
+     "screenshotUrl": "https://medias.trendtrack.io/domain/ebb8a274-c193-44dd-b650-4c09807e61a6/14062026/head.jpg",
+     "createdAt": null,
+     "profile": {
+      "countryCode": null,
+      "currency": null,
+      "isShopifyPlus": null
+     },
+     "catalog": {
+      "productsCount": null,
+      "mainCategory": "Antiques & Collectibles",
+      "bestSellers": []
+     },
+     "traffic": {
+      "monthlyVisits": 4659,
+      "growth30d": 0.3109172763083849,
+      "history": [
+       {
+        "period": "2026-03-01",
+        "value": 5842
+       },
+       {
+        "period": "2026-04-01",
+        "value": 5313
+       },
+       {
+        "period": "2026-05-01",
+        "value": 2368
+       },
+       {
+        "period": "2026-06-01",
+        "value": 2602
+       },
+       {
+        "period": "2026-07-01",
+        "value": 3554
+       },
+       {
+        "period": "2026-08-01",
+        "value": 4659
+       }
+      ],
+      "topCountries": [
+       {
+        "countryCode": "FR",
+        "share": 0.9999999999999996
+       }
+      ]
+     },
+     "sales": null,
+     "advertising": {
+      "activeAds": 25,
+      "linkedAdvertisersCount": 2,
+      "history": [
+       {
+        "period": "2026-04-06",
+        "value": 7
+       },
+       {
+        "period": "2026-04-13",
+        "value": 8
+       },
+       {
+        "period": "2026-04-20",
+        "value": 8
+       },
+       {
+        "period": "2026-04-27",
+        "value": 8
+       },
+       {
+        "period": "2026-05-04",
+        "value": 11
+       },
+       {
+        "period": "2026-05-11",
+        "value": 12
+       },
+       {
+        "period": "2026-05-18",
+        "value": 10
+       },
+       {
+        "period": "2026-05-25",
+        "value": 10
+       },
+       {
+        "period": "2026-06-01",
+        "value": 13
+       },
+       {
+        "period": "2026-06-08",
+        "value": 14
+       },
+       {
+        "period": "2026-06-15",
+        "value": 16
+       },
+       {
+        "period": "2026-06-22",
+        "value": 18
+       },
+       {
+        "period": "2026-06-29",
+        "value": 19
+       },
+       {
+        "period": "2026-07-06",
+        "value": 20
+       },
+       {
+        "period": "2026-07-13",
+        "value": 20
+       },
+       {
+        "period": "2026-07-20",
+        "value": 22
+       },
+       {
+        "period": "2026-07-27",
+        "value": 22
+       },
+       {
+        "period": "2026-08-03",
+        "value": 23
+       },
+       {
+        "period": "2026-08-10",
+        "value": 23
+       },
+       {
+        "period": "2026-08-17",
+        "value": 23
+       },
+       {
+        "period": "2026-08-24",
+        "value": 23
+       },
+       {
+        "period": "2026-08-31",
+        "value": 23
+       },
+       {
+        "period": "2026-09-07",
+        "value": 24
+       },
+       {
+        "period": "2026-09-14",
+        "value": 25
+       },
+       {
+        "period": "2026-09-21",
+        "value": 25
+       },
+       {
+        "period": "2026-09-28",
+        "value": 25
+       }
+      ],
+      "topCountries": [
+       {
+        "countryCode": "FR",
+        "share": 0.875
+       },
+       {
+        "countryCode": "ES",
+        "share": 0.125
+       }
+      ]
+     },
+     "tiktok": {
+      "hasTikTok": false,
+      "pageId": null,
+      "handle": null,
+      "profileMetrics": {
+       "followers": null,
+       "totalPosts": null,
+       "newPosts": null,
+       "totalViews": null,
+       "totalLikes": null
+      },
+      "activity": {
+       "activeAds": null,
+       "totalAds": null,
+       "avgActiveAds7d": null,
+       "avgActiveAds30d": null
+      },
+      "lastUpdatedAt": null
+     },
+     "googleAds": {
+      "status": "available",
+      "liveAds": 11,
+      "adsLaunched30d": 0,
+      "reach": {
+       "value": 9064500,
+       "label": "Google reported reach",
+       "euUkOnly": false
+      },
+      "topCountries": [
+       {
+        "code": "FR",
+        "ads": 44,
+        "reach": 9023820.5
+       },
+       {
+        "code": "BE",
+        "ads": 26,
+        "reach": 38559.5
+       },
+       {
+        "code": "LU",
+        "ads": 3,
+        "reach": 1415
+       },
+       {
+        "code": "DE",
+        "ads": 2,
+        "reach": 965
+       },
+       {
+        "code": "ES",
+        "ads": 2,
+        "reach": 965
+       }
+      ],
+      "platformMix": [
+       {
+        "platform": "Search",
+        "ads": 35
+       },
+       {
+        "platform": "Other",
+        "ads": 3
+       },
+       {
+        "platform": "Youtube",
+        "ads": 1
+       },
+       {
+        "platform": "Shopping",
+        "ads": 1
+       }
+      ]
+     },
+     "latestAds": [
+      {
+       "id": "facebook_1429973179032562",
+       "mediaType": "image",
+       "mediaUrl": "https://medias.trendtrack.io/facebook/image/9bf74e8a8e9b5d7f562d4b755b1f7164aee616a6f3fd28683481e677517749fd.jpg",
+       "thumbnailUrl": null
+      },
+      {
+       "id": "facebook_1090360990311754",
+       "mediaType": "image",
+       "mediaUrl": "https://medias.trendtrack.io/facebook/image/286f4afdf7a44148c8c1d6842893663dc3013f557151071e87fc758e209a7861.jpg",
+       "thumbnailUrl": null
+      },
+      {
+       "id": "facebook_1573515637564222",
+       "mediaType": "image",
+       "mediaUrl": "https://medias.trendtrack.io/facebook/image/37a026ca6819d1ce01498242ac45489db9f7a8745386a3845577a29386244004.jpg",
+       "thumbnailUrl": null
+      }
+     ]
+    }
+   ],
+   "pagination": {
+    "limit": 1,
+    "offset": 0,
+    "total": 1
+   }
+  },
+  "chauffageandco.com": {
+   "requestId": "093b5f8e-7586-4296-9291-795068207dc0",
+   "data": [
+    {
+     "id": "a6012e27-9fad-4e84-a343-24bbe055c642",
+     "domain": "chauffageandco.com",
+     "name": "ChauffageAndCo",
+     "screenshotUrl": "https://medias.trendtrack.io/domain/a6012e27-9fad-4e84-a343-24bbe055c642/11062026/head.jpg",
+     "createdAt": null,
+     "profile": {
+      "countryCode": null,
+      "currency": null,
+      "isShopifyPlus": null
+     },
+     "catalog": {
+      "productsCount": null,
+      "mainCategory": null,
+      "bestSellers": []
+     },
+     "traffic": {
+      "monthlyVisits": 1754,
+      "growth30d": 0.48518204911092294,
+      "history": [
+       {
+        "period": "2026-03-01",
+        "value": 2116
+       },
+       {
+        "period": "2026-04-01",
+        "value": 1580
+       },
+       {
+        "period": "2026-05-01",
+        "value": 1661
+       },
+       {
+        "period": "2026-06-01",
+        "value": 1058
+       },
+       {
+        "period": "2026-07-01",
+        "value": 1181
+       },
+       {
+        "period": "2026-08-01",
+        "value": 1754
+       }
+      ],
+      "topCountries": [
+       {
+        "countryCode": "FR",
+        "share": 0.9999999999999997
+       }
+      ]
+     },
+     "sales": null,
+     "advertising": {
+      "activeAds": 0,
+      "linkedAdvertisersCount": 0,
+      "history": [],
+      "topCountries": []
+     },
+     "tiktok": {
+      "hasTikTok": false,
+      "pageId": null,
+      "handle": null,
+      "profileMetrics": {
+       "followers": null,
+       "totalPosts": null,
+       "newPosts": null,
+       "totalViews": null,
+       "totalLikes": null
+      },
+      "activity": {
+       "activeAds": null,
+       "totalAds": null,
+       "avgActiveAds7d": null,
+       "avgActiveAds30d": null
+      },
+      "lastUpdatedAt": null
+     },
+     "googleAds": {
+      "status": "available",
+      "liveAds": 9,
+      "adsLaunched30d": 0,
+      "reach": {
+       "value": 6545000,
+       "label": "Google reported reach",
+       "euUkOnly": false
+      },
+      "topCountries": [
+       {
+        "code": "FR",
+        "ads": 43,
+        "reach": 6446135.5
+       },
+       {
+        "code": "BE",
+        "ads": 20,
+        "reach": 15639.5
+       },
+       {
+        "code": "LU",
+        "ads": 15,
+        "reach": 7609.5
+       },
+       {
+        "code": "ES",
+        "ads": 11,
+        "reach": 4892.5
+       },
+       {
+        "code": "DE",
+        "ads": 9,
+        "reach": 4042.5
+       }
+      ],
+      "platformMix": [
+       {
+        "platform": "Search",
+        "ads": 40
+       },
+       {
+        "platform": "Shopping",
+        "ads": 2
+       },
+       {
+        "platform": "Other",
+        "ads": 1
+       },
+       {
+        "platform": "Youtube",
+        "ads": 1
+       }
+      ]
+     },
+     "latestAds": []
+    }
+   ],
+   "pagination": {
+    "limit": 1,
+    "offset": 0,
+    "total": 1
+   }
+  }
+ }
+}

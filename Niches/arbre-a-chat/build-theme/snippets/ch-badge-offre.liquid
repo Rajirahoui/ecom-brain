@@ -11,7 +11,8 @@
 
   Parametre : product
 {% endcomment %}
-{%- assign ch_offre = shop.metafields.offre.courante.value -%}
+{%- capture ch_i -%}{%- render 'ch-offre-index' -%}{%- endcapture -%}{%- assign ch_i = ch_i | strip -%}
+{%- if ch_i != blank -%}{%- assign ch_i = ch_i | plus: 0 -%}{%- assign ch_offre = shop.metafields.offre.calendrier.value.fenetres[ch_i] -%}{%- else -%}{%- assign ch_offre = shop.metafields.offre.courante.value -%}{%- endif -%}
 {%- assign ch_fin = ch_offre.fin -%}
 {%- assign ch_fin_ts = ch_fin | date: '%s' | plus: 0 -%}
 {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
@@ -25,6 +26,9 @@
     {%- endfor -%}
   {%- endif -%}
   {%- if ch_vise and ch_offre.badge != blank -%}
-    <span style="position: absolute; top: 12px; left: 12px; z-index: 2; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; padding: 5px 11px; border-radius: 999px;">{{ ch_offre.badge }}</span>
+    {%- assign ch_pastille = ch_offre.badge -%}
+    {%- assign ch_seuil = ch_offre.seuil | times: 100 -%}
+    {%- if ch_offre.seuil != blank and product.price < ch_seuil -%}{%- assign ch_pastille = ch_offre.bandeau_court | default: ch_offre.badge -%}{%- endif -%}
+    <span data-ch-offre style="position: absolute; top: 12px; left: 12px; z-index: 2; background: #B4532A; color: #FDFBF7; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; padding: 5px 11px; border-radius: 999px;">{{ ch_pastille }}</span>
   {%- endif -%}
 {%- endif -%}

@@ -13,10 +13,13 @@
 
   Parametres :
     product, variant
-    partie   'prix' (la ligne de prix) ou 'minuteur' (la ligne sous le prix)
+    partie   'prix' (la ligne de prix) ou 'minuteur' (la ligne sous le prix),
+             'eligible' (1 si le produit est barre) ou 'montant' (la
+             remise en centimes s'il est barre, lue par ch-formules)
     taille   21 (ordinateur) ou 19 (mobile), taille du prix en px
 {% endcomment %}
-{%- assign ch_offre = shop.metafields.offre.courante.value -%}
+{%- capture ch_i -%}{%- render 'ch-offre-index' -%}{%- endcapture -%}{%- assign ch_i = ch_i | strip -%}
+{%- if ch_i != blank -%}{%- assign ch_i = ch_i | plus: 0 -%}{%- assign ch_offre = shop.metafields.offre.calendrier.value.fenetres[ch_i] -%}{%- else -%}{%- assign ch_offre = shop.metafields.offre.courante.value -%}{%- endif -%}
 {%- assign ch_barre = false -%}
 {%- if shop.metafields.offre.barre_actif.value == true and ch_offre != blank and ch_offre.fin != blank and ch_offre.montant != blank and ch_offre.seuil != blank -%}
   {%- assign ch_fin_ts = ch_offre.fin | date: '%s' | plus: 0 -%}
@@ -29,6 +32,8 @@
 {%- endif -%}
 {%- if partie == 'eligible' -%}
   {%- if ch_barre -%}1{%- endif -%}
+{%- elsif partie == 'montant' -%}
+  {%- if ch_barre -%}{{ ch_montant }}{%- endif -%}
 {%- elsif partie == 'minuteur' -%}
   {%- if ch_barre -%}<div class="ch-prix-offre-minuteur">{%- render 'ch-minuteur', libelle: 'Offre du jour, fin dans', libelle_court: 'Fin dans' -%}</div>{%- endif -%}
 {%- elsif ch_barre -%}

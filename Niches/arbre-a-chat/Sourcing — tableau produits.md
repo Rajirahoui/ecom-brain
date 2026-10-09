@@ -592,3 +592,52 @@ que du montage et du type de mur.
 sur Amazon FR, avec un haut de gamme isolé à 205 et 218 €. Le coût d'achat, 67,69 €, se place dans le haut
 de cette fourchette, à huit euros de son plafond : l'écart de prix est structurel, et la fiche
 doit le porter.
+
+## AMT0204, l'arbre 184 cm en sept coloris (relevé le 2026-10-04)
+
+Annonce transmise par Raji : [AliExpress 1005009302510727](https://fr.aliexpress.com/item/1005009302510727.html),
+vendeur PEQULTI Store, 4,8 sur 40 avis, 231 vendus, taille unique XL. Source brute :
+`source/1005009302510727.json`. Photos fabricant par coloris : `refs/chat-a1-184-<coloris>/produit/`.
+
+**C'est le modèle de notre A1.** Les photos de référence du A1 (`refs/chat-a1-184/produit/`) et
+celles de cette annonce sortent de la même série du fabricant, et le visuel de cotes donne les
+mêmes valeurs : 184 cm, base 53 × 43, grande niche 53 × 30 × 25, hamac 51 × 41. Le A1 en ligne
+est donc le **AMT0204BG**, code qui n'était consigné nulle part. Le rose écarté le 30/08
+(`refs/chat-a1-184/produit-rose-ecarte/`) est le AMT0204PK.
+
+| Code | Coloris | Coût relevé | Livrable France au 04/10 | En boutique | × à 199 € |
+|---|---|---|---|---|---|
+| AMT0204BG | beige | 85,39 € | oui, expédié de France, 06 au 10/10 | `CHAT-A1-184`, en ligne | 2,33 |
+| AMT0204GY | gris clair | 85,39 € | oui, expédié de France, 06 au 10/10 | `CHAT-A1-184-GY`, brouillon | 2,33 |
+| AMT0204PK | rose et vert anis, perchoirs en fleur | 89,69 € | **non** | `CHAT-A1-184-PK`, brouillon | 2,22 |
+| AMT0204DGY | gris anthracite | 93,39 € | **non** | `CHAT-A1-184-DGY`, brouillon | 2,13 |
+| AMT0204GN | vert, plateaux camel, sisal teinté vert | 97,69 € | **non** | `CHAT-A1-184-GN`, brouillon | 2,04 |
+| AMT0204BK | noir et rouge, motif toile d'araignée | 97,69 € | **non** | `CHAT-A1-184-BK`, brouillon | 2,04 |
+| AMT0204BU | rose et bleu ciel, perchoirs en fleur | 97,69 € | **non** | `CHAT-A1-184-BU`, brouillon | 2,04 |
+
+« Non » veut dire que la fiche répond, coloris sélectionné : *Cet article ne peut pas être livré
+à cette adresse.* Un brouillon non livrable ne passe pas en ligne tant que ce message tient.
+
+Les six brouillons sont écrits par `build-theme/fiches_a1_coloris.py`, gardés par
+`build-theme/test_fiches_a1_coloris.py` (16 contrôles). Chacun porte prix, coût, description,
+SEO, grille de caractéristiques, bénéfices, `sourcing.variante_ref`, le croisement des sept
+pastilles et le packshot du fabricant comme image d'attente.
+
+> [!warning] Trois constats qui touchent la fiche beige EN LIGNE
+> 1. **Son annonce d'origine est morte.** `1005009660693142` répond « indisponible dans votre
+>    région » (lu deux fois le 04/10, session non connectée). Le beige se source désormais sur
+>    `1005009302510727` à 85,39 €, soit ×2,33 au lieu de ×2,40. Le métachamp
+>    `sourcing.aliexpress_ref` du A1 et son mapping DSERS pointent encore l'ancienne.
+> 2. **Le poids.** La fiche beige publie 10 kg (fiche Amazon du fabricant), cette annonce dit
+>    17,2 / 18,1 kg pour le même code modèle. Deux slides du carrousel le gravent.
+> 3. **L'entretien.** La fiche beige dit que les housses ne se retirent pas, un visuel de cette
+>    annonce montre une housse de perchoir amovible et lavable en machine.
+>
+> Poids et entretien ne sont écrits sur aucun des six brouillons : champ en conflit, champ vide.
+> Au passage, le diamètre des poteaux est enfin publié par le fabricant : 8,6 cm.
+
+**Ce qui manque à un brouillon pour passer en ligne** : la livraison France du coloris, le
+carrousel (le packshot posé est celui du fabricant), les bandes, les avis, le bloc formules,
+la collection Arbres à chat, le canal Google, et les métachamps de couleur sur la fiche beige
+(`fiche.couleurs`, `couleur_nom`, `couleur_hex`) pour que la rangée de pastilles rende des deux
+côtés.

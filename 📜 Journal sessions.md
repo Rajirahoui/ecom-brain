@@ -1,12 +1,61 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-10-03
+updated: 2026-10-05
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-10-09] : baisse de prix de 20 à 41 € sur 16 fiches (des clics, aucune vente)
+
+- Demande de Raji : baisser tous les prix de 20 à 40 € tant que chaque vente reste en bénéfice. Grille recommandée validée par Raji (AskUserQuestion).
+- Posé par `build-theme/baisse_prix.py --ecrire` (snapshot `snapshot-baisse-2026-10-09.json`, retour : `--retour --ecrire`) : Massif 229 → 189, 170 cm et 184 cm 199 → 159, sol-plafond beige 240 → 199, vert et brun 187 → 147, sol-plafond 5 niveaux 149 → 119, double niche 139 → 109, compact 129 → 99, nid fermé 99 → 79, parcours 5 éléments 149 → 109, parcours 3 éléments 119 → 89, deux ensembles muraux 153 → 119, deux cactus 89,90 → 69,90. Accessoires sous 70 € inchangés (-20 € les mettait entre 0 et 15 € de marge).
+- Marge nette au pire jour de la rotation, avant pub : 27 € (cactus) à 76 € (170 cm). Aucun prix barré : le registre bloque la plupart des fiches jusqu'au 31/10 ou au 03/11.
+- Formules : `paliers.PLANCHER` passé de 2,0 à 1,75, sinon la formule arbre + griffoir disparaissait de cinq arbres alors qu'elle garde 44 à 95 € de marge nette. 20 métachamps réécrits ; `aligner_paliers_mural5.py` couvre aussi les deux cactus (ils affichaient 89,90 €).
+- Textes corrigés : bandes des deux parcours (prix croisés), nid fermé (« griffoir pour 59 € », déjà faux avant : 34,45 € dans la formule), articles gifi, petrebels (Massif 229, 184 cm à 169 déjà faux), lidl (compact 129). Sauvegarde : `backup-articles-baisse-2026-10-09.json`.
+- Preuves : relecture API 16/16 ; « Votre formule » = prix encaissé sur toutes les fiches ; `verif_prix_formules.py` 0 écart ; `calendrier.py etat` tout vert (plancher des offres ×2,06 et ×2,10) ; accueil, collections et 6 fiches servies sans ancien prix. `verif_paliers.py` : échecs « reference spec » attendus, plus un échec planche + feuille préexistant.
+- **Piège** : `prix_marge.py` remonte tout produit sous ×2,25. Le relancer annulerait la baisse sur Massif, 184 cm, sol-plafond, ensembles et cactus.
+- **Prochaine étape** : Raji baisse les enchères Shopping aux nouveaux plafonds (journal de pilotage Google Ads, 09/10). Relire la conversion à 7 jours. Rien n'est commité.
+
+## [2026-10-05] : le minuteur avait disparu, offre reposée, puis minuteur en continu par calendrier
+
+- Demande de Raji : pourquoi le minuteur n'est plus affiché, il veut un minuteur d'offre en continu, et en attendant l'offre à 20 € avec 48 h.
+- Cause, prouvée : aucune panne de thème. L'offre « 10 € dès 120 € » est morte le 04/10 à 02 h 41 (remise `EXPIRED`, `offre.courante.fin` passée), et `ch-minuteur` ne rend rien après l'échéance, comme prévu. L'étape « programmer la rotation » du `Plan — moteur d'offres (2026-09-30)`, tâche 11, n'a jamais été faite : rien ne repose une offre tout seul.
+- Posé : `CH-OFFRE-vingt-des-deux-cents`, fin le **07/10 à 09 h 43**, plancher ×2,06. Les deux anciennes remises `CH-OFFRE-*` expirées ont été retirées par le moteur, comme à chaque pose.
+- Preuves : `verif_offres.py --api` vert ; accueil, Massif et ensemble mural verts ; quatre paniers Storefront réels (229 € rend 209 €, 199 € et 153 € inchangés, 2 × 153 € rend 286 €) ; Chrome mobile sur le thème en ligne `201028895103`, minuteur à « 01 j 23 h 55 m ».
+- Trou du registre fermé avant la pose : `offres.py appliquer` reportait le barré des produits marqués sous l'offre précédente même quand elle était morte depuis la veille. Le Massif serait reparti barré, second passage en moins de 30 jours. `fin_a_reporter` ne reporte plus que si l'offre remplacée court encore. Aucun barré affiché sous cette offre : tous les produits au-dessus du seuil sont tenus par le registre jusqu'au 31/10 ou au 03/11.
+- Outil : `python3 offres.py appliquer --cle <clé> --heures <n> [--ecrire]` pose une offre nommée pour une durée donnée. `verif_offres.py` ne prend plus le repère `data-ch-fin="fiche"` de `ch-fiche-produit` pour un minuteur (deux faux échecs sur une page saine). 68 tests verts, lancés par `uv run --no-project --with pytest python -m pytest` : le `python3` du poste est passé en 3.14 sans pytest.
+- **Minuteur en continu, fait le même jour.** Choix de Raji : 20 € dès 200 € puis 10 € dès 120 €, 48 h chacune. Un compteur qui repart sur la même offre serait une fausse urgence : `calendrier.py` refuse deux fenêtres voisines de même clé.
+- Montage : 16 fenêtres jusqu'au 06/11 à 08 h 43 dans le métachamp `offre.calendrier`, et une remise automatique programmée par fenêtre (15 `SCHEDULED`, une `ACTIVE`). Shopify les allume et les éteint seul. L'offre posée le matin reste première fenêtre, échéance inchangée. Le thème choisit la fenêtre en cours par `snippets/ch-offre-index` et retombe sur `offre.courante` si aucune ne court.
+- Thème `201137324415` « Minuteur continu 2026-10-05 » publié sur GO de Raji (retour : `201028895103`). Six fichiers changés, rien d'autre. Une page restée ouverte au changement retire seule le message de l'offre et ses pastilles.
+- Pastille des cartes, décision de Raji : « 20 € DE REMISE » s'affichait aussi sur les produits à 129 €, qui seuls n'y ont pas droit. Sous le seuil elle dit maintenant « 20 € DÈS 200 € ».
+- Preuves : aperçu lu avec contrôle de l'id du thème servi ; espace insécable posée dans le seul calendrier, rendue par l'aperçu et pas par l'ancien thème ; fenêtre coupée 3 minutes avant puis 3 minutes après l'instant présent, Shopify rend la bonne moitié les deux fois ; échéance simulée en Chrome sans tête ; après publication, quatre pages vertes, bandeau qui tourne, zéro erreur JS, panier Massif à 209 €, panier à 199 € inchangé. 120 tests verts sur le moteur d'offres.
+- Piège d'outil : le filtre `date` de python-liquid lit une date ISO à décalage avec une heure d'écart. Le harnais local le remplace, Shopify lit juste.
+- Non lié, vu en passant : dix tests en échec et cinq en erreur dans `build-theme` (`test_televerser`, `test_patcher_conseils`, `test_verif_gmc_theme`), aucun ne touche aux offres. Deux erreurs JS de `/collections/all` (`@theme/paginated-list`), déjà là sur l'ancien thème.
+- **Prochaine étape** : contrôler le premier changement de fenêtre le 07/10 après 09 h 43 (`python3 calendrier.py etat`, `python3 verif_offres.py https://chateliers.com/`). Le 1er novembre : `python3 calendrier.py poser --ecrire`. Rien n'est commité.
+
+## [2026-10-03] : top 10 du vault relu aux règles du 16/09, et campagne 22 sur le Q4
+
+- Demandes de Raji : produits déco lançables avec concurrents sur la SERP, puis top 10 des produits lançables, puis recherche Q4 en parallèle.
+- Déco : aucune campagne dédiée, aucune ligne verte. Le luminaire (porte abat-jour) est la seule ligne dont le motif de veille est tombé avec la règle anti-roi du 24/08 ; le panneau acoustique reste mort sur deux jaunes.
+- Top 10 rendu par distance au lancement : poêle inox seule à passer la grille entière ; surmatelas, couteau japonais, luminaire à une ou deux colonnes ; lit cabane, veilleuse, futon, housses, kit moulure, moteur volet à instruire.
+- Campagne 22 (sous-agent, 508 crédits TrendTrack, 48 rapports Ubersuggest) : 31 têtes neuves, 31 mortes, pic d'hiver compris au payant. Trois satellites lançables sur chateliers.com : jouets pour chat, carte cadeau, coffret composé du catalogue.
+- Correction de fond : la cheminée éthanol ne passait la marge qu'en apparence. Son vendeur AliExpress est la boutique Aosom, qui vend HOMCOM en France à 97,90 et 101,90 €. Note posée dans la Synthèse de la campagne 19.
+- Contrôlé après le sous-agent : classeur à 44 lignes de données sans case vide, chiffres décisifs retrouvés dans `_donnees/`, refus du filtre de prix TrendTrack rejoué (400 `unsupported_filter`, 0 crédit).
+- Limites : SERP lues en cache (1 à 66 jours), Trends en 429, une partie du vivier saisonnier hors spy (baromètre Amazon vide), prix d'achat de six lignes lus sur des annonces Shopping et non sur la liste triée.
+- **Prochaine étape** : Raji tranche les trois satellites Chateliers ; délai fournisseur réel du set poêle inox avant le BRIEF. Détail : dossier « Campagne 22 (Q4 2026) » dans `04_CERVEAU_NICHE_ET_SOURCING/Recherches/`.
+
+## [2026-10-03] : le guide « Les 7 premiers jours » part avec chaque commande d'arbre
+
+- Demande de Raji : envoyer l'e-book automatiquement dès qu'une commande est passée. Jusqu'ici rien ne partait, le site disait « Guide, en ligne ».
+- Montage retenu : un bloc dans l'e-mail natif « Confirmation de commande » (transactionnel, tous les acheteurs, aucune app), affiché seulement si une ligne a un type de produit contenant « Arbre ». Écarté : e-mail séparé par Flow et Messaging, canal marketing soumis au consentement.
+- PDF : l'export Canva du 13/09 pesait 12,67 Mo, avait quatre liens sans cible page 12 et une page 11 cassée (deux libellés collés, encadré hors marges). `build-theme/guide_pdf.py` produit `assets/guide-7-premiers-jours.pdf` : 1,79 Mo, cinq liens, page 11 refaite au gabarit de la page 3. Original intact à la racine. **Les corrections ne sont pas dans Canva : un nouvel export les perd.**
+- Hébergement : `build-theme/guide_heberger.py` dépose le fichier et pose la redirection `chateliers.com/guide-pdf`. L'e-mail pointe sur ce lien, jamais sur le CDN.
+- E-mail : `build-theme/guide_email.py` insère le bloc entre deux marqueurs, avant « Résumé de la commande ». Aucune API pour ces gabarits, écriture par l'éditeur de l'admin. Avant et après gardés dans `build-theme/backup-notifications/`.
+- Preuve : deux commandes test par `orderCreate` (`test: true`, `sendReceipt: true`). #1006 Le Massif, bloc reçu, lien du mail suivi jusqu'au PDF (200, fichier identique). #1007 poteau de rechange, dont le titre contient « arbre à chat » mais pas le type : bloc absent. Les deux annulées.
+- Reste à trancher par Raji : repasser le site de « Guide, en ligne » à « envoyé par e-mail avec votre commande », vrai depuis ce soir. La commande #1005 (Le Massif, 02/10, non test) est partie avant le bloc et n'a pas reçu le guide.
 
 ## [2026-10-03] : lot 6 de huit guides, la veine marque passe au griffoir
 

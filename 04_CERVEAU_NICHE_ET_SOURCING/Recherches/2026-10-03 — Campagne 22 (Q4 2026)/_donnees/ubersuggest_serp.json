@@ -1,0 +1,771 @@
+{
+ "outil": "MCP Ubersuggest serp_analysis",
+ "locId": 2250,
+ "releve": "2026-10-03",
+ "note": "newData false partout : SERP en cache, date dans le champ cache",
+ "serps": {
+  "cheminee ethanol": {
+   "cache": "2026-09-09",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "organic",
+     "domaine": "artfire.fr",
+     "autorite": 18,
+     "clics": 7425
+    },
+    {
+     "position": 2,
+     "type": "people_also_ask",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 3,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 4,
+     "type": "compare_sites",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "chauffageandco.com",
+     "autorite": 16,
+     "clics": 1963
+    },
+    {
+     "position": 6,
+     "type": "organic",
+     "domaine": "quelleenergie.fr",
+     "autorite": 60,
+     "clics": 2180
+    },
+    {
+     "position": 7,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "purline.fr",
+     "autorite": 10,
+     "clics": 584
+    },
+    {
+     "position": 9,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 10,
+     "type": "organic",
+     "domaine": "bio-cheminee.fr",
+     "autorite": 29,
+     "clics": 283
+    },
+    {
+     "position": 12,
+     "type": "organic",
+     "domaine": "kratki.com",
+     "autorite": 44,
+     "clics": 165
+    },
+    {
+     "position": 13,
+     "type": "organic",
+     "domaine": "meubles.fr",
+     "autorite": 32,
+     "clics": 130
+    },
+    {
+     "position": 14,
+     "type": "organic",
+     "domaine": "calculeo.fr",
+     "autorite": 48,
+     "clics": 136
+    },
+    {
+     "position": 15,
+     "type": "organic",
+     "domaine": "youtube.com",
+     "autorite": 100,
+     "clics": 121
+    },
+    {
+     "position": 17,
+     "type": "organic",
+     "domaine": "bioartconcept.com",
+     "autorite": 18,
+     "clics": 65
+    },
+    {
+     "position": 18,
+     "type": "organic",
+     "domaine": "cdiscount.com",
+     "autorite": 91,
+     "clics": 6
+    },
+    {
+     "position": 20,
+     "type": "organic",
+     "domaine": "wikao.fr",
+     "autorite": 16,
+     "clics": 6
+    },
+    {
+     "position": 22,
+     "type": "organic",
+     "domaine": "amazon.fr",
+     "autorite": 93,
+     "clics": 6
+    },
+    {
+     "position": 23,
+     "type": "organic",
+     "domaine": "leroymerlin.fr",
+     "autorite": 82,
+     "clics": 8
+    },
+    {
+     "position": 25,
+     "type": "organic",
+     "domaine": "idealo.fr",
+     "autorite": 67,
+     "clics": 8
+    }
+   ]
+  },
+  "lampe tiffany": {
+   "cache": "2026-08-10",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "organic",
+     "domaine": "tiffany-home.fr",
+     "autorite": 10,
+     "clics": 3733
+    },
+    {
+     "position": 2,
+     "type": "people_also_ask",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 3,
+     "type": "organic",
+     "domaine": "tiffany-home.fr",
+     "autorite": 10,
+     "clics": 417
+    },
+    {
+     "position": 4,
+     "type": "organic",
+     "domaine": "leboncoin.fr",
+     "autorite": 86,
+     "clics": 177
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "magazine.interencheres.com",
+     "autorite": 68,
+     "clics": 32
+    },
+    {
+     "position": 6,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 7,
+     "type": "organic",
+     "domaine": "lampestiffany.fr",
+     "autorite": 19,
+     "clics": 168
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "fr.wikipedia.org",
+     "autorite": 95,
+     "clics": 92
+    },
+    {
+     "position": 9,
+     "type": "organic",
+     "domaine": "boutica-design.fr",
+     "autorite": 25,
+     "clics": 83
+    },
+    {
+     "position": 11,
+     "type": "organic",
+     "domaine": "tiffanydeco.be",
+     "autorite": 16,
+     "clics": 79
+    },
+    {
+     "position": 12,
+     "type": "organic",
+     "domaine": "lustria.fr",
+     "autorite": 30,
+     "clics": 89
+    },
+    {
+     "position": 14,
+     "type": "organic",
+     "domaine": "casa-padrino.de",
+     "autorite": 22,
+     "clics": 60
+    },
+    {
+     "position": 15,
+     "type": "organic",
+     "domaine": "cdiscount.com",
+     "autorite": 91,
+     "clics": 7
+    },
+    {
+     "position": 16,
+     "type": "organic",
+     "domaine": "etsy.com",
+     "autorite": 92,
+     "clics": 7
+    },
+    {
+     "position": 17,
+     "type": "organic",
+     "domaine": "maison-artisans.com",
+     "autorite": 34,
+     "clics": 6
+    },
+    {
+     "position": 18,
+     "type": "organic",
+     "domaine": "amazon.fr",
+     "autorite": 93,
+     "clics": 7
+    },
+    {
+     "position": 19,
+     "type": "organic",
+     "domaine": "cristallerie-pierre-de-lune.com",
+     "autorite": 14,
+     "clics": 8
+    }
+   ]
+  },
+  "lampadaire": {
+   "cache": "2026-08-07",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "organic",
+     "domaine": "atmosphera.com",
+     "autorite": 43,
+     "clics": 12914
+    },
+    {
+     "position": 2,
+     "type": "organic",
+     "domaine": "ikea.com",
+     "autorite": 93,
+     "clics": 1025
+    },
+    {
+     "position": 3,
+     "type": "organic",
+     "domaine": "laredoute.com",
+     "autorite": 66,
+     "clics": 1872
+    },
+    {
+     "position": 4,
+     "type": "organic",
+     "domaine": "conforama.fr",
+     "autorite": 80,
+     "clics": 647
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "lampe-avenue.fr",
+     "autorite": 23,
+     "clics": 376
+    },
+    {
+     "position": 6,
+     "type": "compare_sites",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 7,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "leroymerlin.fr",
+     "autorite": 82,
+     "clics": 160
+    },
+    {
+     "position": 9,
+     "type": "organic",
+     "domaine": "facebook.com",
+     "autorite": 96,
+     "clics": 96
+    },
+    {
+     "position": 11,
+     "type": "organic",
+     "domaine": "maisonsdumonde.com",
+     "autorite": 78,
+     "clics": 124
+    },
+    {
+     "position": 12,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 13,
+     "type": "organic",
+     "domaine": "luminaire.fr",
+     "autorite": 50,
+     "clics": 117
+    },
+    {
+     "position": 14,
+     "type": "organic",
+     "domaine": "4murs.com",
+     "autorite": 52,
+     "clics": 59
+    },
+    {
+     "position": 17,
+     "type": "organic",
+     "domaine": "heth.fr",
+     "autorite": 35,
+     "clics": 28
+    },
+    {
+     "position": 18,
+     "type": "organic",
+     "domaine": "lustria.fr",
+     "autorite": 30,
+     "clics": 10
+    }
+   ]
+  },
+  "veste chauffante": {
+   "cache": "2026-10-01",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "organic",
+     "domaine": "decathlon.fr",
+     "autorite": 75,
+     "clics": 4966
+    },
+    {
+     "position": 2,
+     "type": "people_also_ask",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 3,
+     "type": "organic",
+     "domaine": "amazon.fr",
+     "autorite": 93,
+     "clics": 1189
+    },
+    {
+     "position": 4,
+     "type": "organic",
+     "domaine": "manomano.fr",
+     "autorite": 66,
+     "clics": 836
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "maveste-homme.fr",
+     "autorite": 2,
+     "clics": 312
+    },
+    {
+     "position": 6,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 7,
+     "type": "organic",
+     "domaine": "decathlon.fr",
+     "autorite": 75,
+     "clics": 213
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "amazon.fr",
+     "autorite": 93,
+     "clics": 85
+    },
+    {
+     "position": 9,
+     "type": "organic",
+     "domaine": "climb-winter.com",
+     "autorite": 19,
+     "clics": 70
+    },
+    {
+     "position": 10,
+     "type": "organic",
+     "domaine": "leroymerlin.fr",
+     "autorite": 82,
+     "clics": 61
+    },
+    {
+     "position": 11,
+     "type": "organic",
+     "domaine": "vetements-chauffant.com",
+     "autorite": 26,
+     "clics": 41
+    },
+    {
+     "position": 12,
+     "type": "organic",
+     "domaine": "cdiscount.com",
+     "autorite": 91,
+     "clics": 58
+    },
+    {
+     "position": 14,
+     "type": "organic",
+     "domaine": "fr.ororo.eu",
+     "autorite": 5,
+     "clics": 6
+    },
+    {
+     "position": 15,
+     "type": "organic",
+     "domaine": "fr.shopping.rakuten.com",
+     "autorite": 91,
+     "clics": 8
+    }
+   ]
+  },
+  "sapin de noel artificiel": {
+   "cache": "2026-10-02",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "organic",
+     "domaine": "amazon.fr",
+     "autorite": 93,
+     "clics": 7498
+    },
+    {
+     "position": 2,
+     "type": "people_also_ask",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 3,
+     "type": "organic",
+     "domaine": "leroymerlin.fr",
+     "autorite": 82,
+     "clics": 2036
+    },
+    {
+     "position": 4,
+     "type": "ai_overview",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "castorama.fr",
+     "autorite": 80,
+     "clics": 2253
+    },
+    {
+     "position": 6,
+     "type": "organic",
+     "domaine": "ledenicheur.fr",
+     "autorite": 48,
+     "clics": 657
+    },
+    {
+     "position": 7,
+     "type": "organic",
+     "domaine": "truffaut.com",
+     "autorite": 67,
+     "clics": 233
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "jardiland.com",
+     "autorite": 59,
+     "clics": 115
+    },
+    {
+     "position": 9,
+     "type": "organic",
+     "domaine": "auchan.fr",
+     "autorite": 84,
+     "clics": 80
+    },
+    {
+     "position": 11,
+     "type": "organic",
+     "domaine": "maisonsdumonde.com",
+     "autorite": 78,
+     "clics": 89
+    }
+   ]
+  },
+  "couverture chauffante": {
+   "cache": "2026-07-29",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "compare_sites",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 2,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 3,
+     "type": "people_also_ask",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 4,
+     "type": "organic",
+     "domaine": "beurer.com",
+     "autorite": 60,
+     "clics": 7807
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "boulanger.com",
+     "autorite": 80,
+     "clics": 1930
+    },
+    {
+     "position": 6,
+     "type": "organic",
+     "domaine": "identites.eu",
+     "autorite": 29,
+     "clics": 2147
+    },
+    {
+     "position": 7,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "manomano.fr",
+     "autorite": 66,
+     "clics": 551
+    },
+    {
+     "position": 9,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 11,
+     "type": "organic",
+     "domaine": "amazon.fr",
+     "autorite": 93,
+     "clics": 275
+    },
+    {
+     "position": 12,
+     "type": "organic",
+     "domaine": "fackelmann.fr",
+     "autorite": 25,
+     "clics": 150
+    },
+    {
+     "position": 13,
+     "type": "organic",
+     "domaine": "idealo.fr",
+     "autorite": 67,
+     "clics": 111
+    },
+    {
+     "position": 15,
+     "type": "organic",
+     "domaine": "leroymerlin.fr",
+     "autorite": 82,
+     "clics": 117
+    },
+    {
+     "position": 18,
+     "type": "organic",
+     "domaine": "laredoute.fr",
+     "autorite": 79,
+     "clics": 62
+    }
+   ]
+  },
+  "peignoir homme": {
+   "cache": "2026-07-31",
+   "entrees": [
+    {
+     "position": 1,
+     "type": "organic",
+     "domaine": "carreblanc.com",
+     "autorite": 48,
+     "clics": 7777
+    },
+    {
+     "position": 2,
+     "type": "compare_sites",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 3,
+     "type": "popular_products",
+     "domaine": "",
+     "autorite": null,
+     "clics": null
+    },
+    {
+     "position": 4,
+     "type": "organic",
+     "domaine": "senseimaison.com",
+     "autorite": 37,
+     "clics": 1966
+    },
+    {
+     "position": 5,
+     "type": "organic",
+     "domaine": "lamaisondupeignoir.com",
+     "autorite": 15,
+     "clics": 2183
+    },
+    {
+     "position": 7,
+     "type": "organic",
+     "domaine": "mariner-underwear.com",
+     "autorite": 27,
+     "clics": 676
+    },
+    {
+     "position": 8,
+     "type": "organic",
+     "domaine": "laredoute.fr",
+     "autorite": 79,
+     "clics": 373
+    },
+    {
+     "position": 9,
+     "type": "organic",
+     "domaine": "linvosges.com",
+     "autorite": 50,
+     "clics": 180
+    },
+    {
+     "position": 10,
+     "type": "organic",
+     "domaine": "bonsoirs.com",
+     "autorite": 44,
+     "clics": 156
+    },
+    {
+     "position": 11,
+     "type": "organic",
+     "domaine": "cottonco.fr",
+     "autorite": 20,
+     "clics": 153
+    },
+    {
+     "position": 12,
+     "type": "organic",
+     "domaine": "traditiondesvosges.com",
+     "autorite": 35,
+     "clics": 128
+    },
+    {
+     "position": 14,
+     "type": "organic",
+     "domaine": "decathlon.fr",
+     "autorite": 75,
+     "clics": 67
+    },
+    {
+     "position": 17,
+     "type": "organic",
+     "domaine": "arthur.fr",
+     "autorite": 40,
+     "clics": 11
+    },
+    {
+     "position": 18,
+     "type": "organic",
+     "domaine": "francoisesaget.com",
+     "autorite": 46,
+     "clics": 12
+    }
+   ]
+  }
+ }
+}

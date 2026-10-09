@@ -1,0 +1,66 @@
+{
+  "ref": "1005009302510727",
+  "url": "https://fr.aliexpress.com/item/1005009302510727.html",
+  "releve_le": "2026-10-04",
+  "methode": "Chrome visible sur profil neuf, port de debogage 9341, non connecte, region FR, EUR. Description longue lue sur le CDN pdp.aliexpress-media.com.",
+  "vivante": true,
+  "titre_fournisseur": "Tour d'arbre a chat multi-niveaux avec postes et planche a gratter, hamac, condote pour chat, perche superieure spacieuse, boules suspendues pour chats d'interieur",
+  "vendeur": "PEQULTI Store",
+  "vendeur_id": "6000715387",
+  "marque_fabricant": "PAWZ Road (logo sur les photos d'ambiance)",
+  "modele": "AMT0204",
+  "note": 4.8,
+  "avis": 40,
+  "ventes_produit": 231,
+  "taille": "XL, seule taille proposee",
+  "coloris": {
+    "AMT0204BG": {"nom": "beige", "prix_eur": 85.39, "livrable_fr": true, "expedie_depuis": "France", "fenetre_affichee": "2026-10-06 -> 2026-10-10", "en_boutique": "CHAT-A1-184, en ligne depuis le 30/08"},
+    "AMT0204GY": {"nom": "gris clair", "prix_eur": 85.39, "livrable_fr": true, "expedie_depuis": "France", "fenetre_affichee": "2026-10-06 -> 2026-10-10", "en_boutique": "CHAT-A1-184-GY, brouillon du 04/10"},
+    "AMT0204PK": {"nom": "rose et vert anis, perchoirs en fleur", "prix_eur": 89.69, "livrable_fr": false, "en_boutique": "CHAT-A1-184-PK, brouillon du 04/10"},
+    "AMT0204DGY": {"nom": "gris anthracite", "prix_eur": 93.39, "livrable_fr": false, "en_boutique": "CHAT-A1-184-DGY, brouillon du 04/10"},
+    "AMT0204GN": {"nom": "vert, plateaux camel, sisal teinte vert", "prix_eur": 97.69, "livrable_fr": false, "en_boutique": "CHAT-A1-184-GN, brouillon du 04/10"},
+    "AMT0204BK": {"nom": "noir et rouge, motif toile d'araignee", "prix_eur": 97.69, "livrable_fr": false, "en_boutique": "CHAT-A1-184-BK, brouillon du 04/10"},
+    "AMT0204BU": {"nom": "rose et bleu ciel, perchoirs en fleur", "prix_eur": 97.69, "livrable_fr": false, "en_boutique": "CHAT-A1-184-BU, brouillon du 04/10"}
+  },
+  "non_livrable_message": "Cet article ne peut pas etre livre a cette adresse. Selectionnez un autre article ou une autre adresse.",
+  "livraison": {
+    "cout_eur": 0,
+    "retour": "gratuit dans les 90 jours (affichage AliExpress)"
+  },
+  "cotes_visuel_fabricant": {
+    "source": "refs/chat-a1-184-anthracite/produit/fabricant-cotes-AMT0204.jpg",
+    "hauteur_cm": 184,
+    "base_cm": "53 x 43",
+    "perchoirs_cm": "30 x 30 (perchoirs carres ; aucune cote publiee pour les perchoirs en fleur)",
+    "niche_haute_cm": "34 x 30 x 30",
+    "grande_niche_cm": "53 x 30 x 25",
+    "hamac_cm": "51 x 41",
+    "tolerance": "2 a 3 cm, annoncee par le fabricant"
+  },
+  "description_fabricant": {
+    "sku": "AMT0204",
+    "niveaux": 8,
+    "poteaux_sisal": 7,
+    "griffoir_bas_pouces": "10,2 x 6,7",
+    "matieres": "panneaux de particules, peluche, sisal 100 % naturel sur les poteaux",
+    "poids_kg": "17,2 / 18,1 (deux valeurs, sans dire laquelle est nette)",
+    "colis_cm": "57 x 45 x 29",
+    "diametre_poteau": "8,6 cm (3,4 pouces), lu sur les visuels vert, rose et bleu",
+    "hamac_charge": "45 lb annonces, armature acier",
+    "sangle_anti_bascule": "annoncee (Anti-Tip Kit)",
+    "pompons": "4, plus 1 de rechange annonce",
+    "usage_annonce": "3 a 5 chats sur les visuels, 4 a 5 grands chats dans le texte"
+  },
+  "contradictions_avec_la_fiche_beige_en_ligne": [
+    "Poids : la fiche beige publie 10 kg (fiche Amazon B0CQXKC4FD), cette annonce dit 17,2 / 18,1 kg. Non tranche : aucun poids ecrit sur les six brouillons.",
+    "Entretien : la fiche beige dit que les housses ne se retirent pas (Amazon, Spot Clean Only), un visuel de cette annonce montre une housse de perchoir amovible et lavable en machine. Non tranche : aucun entretien ecrit sur les six brouillons."
+  ],
+  "annonce_d_origine_du_beige": {
+    "ref": "1005009660693142",
+    "etat_au_2026-10-04": "Desole, cet article est actuellement indisponible dans votre region (lu deux fois, session non connectee)"
+  },
+  "non_releve": [
+    "stock par coloris (la fiche n'affiche pas de compteur)",
+    "delai constate (aucune commande)"
+  ]
+}

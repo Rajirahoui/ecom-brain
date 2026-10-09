@@ -1,7 +1,8 @@
 {% comment %} CHATELIERS header : bandeau, nav, méga panneau, drawer mobile. Généré depuis MegaMenu/MobileMenu (artifact 70276f14), purgé gate/GMC. La maquette fait foi. {% endcomment %}
 <div class="ch-hd{% if request.page_type == 'index' %} ch-hd--overlay{% endif %}">
 
-  {%- assign ch_offre = shop.metafields.offre.courante.value -%}
+  {%- capture ch_i -%}{%- render 'ch-offre-index' -%}{%- endcapture -%}{%- assign ch_i = ch_i | strip -%}
+{%- if ch_i != blank -%}{%- assign ch_i = ch_i | plus: 0 -%}{%- assign ch_offre = shop.metafields.offre.calendrier.value.fenetres[ch_i] -%}{%- else -%}{%- assign ch_offre = shop.metafields.offre.courante.value -%}{%- endif -%}
   <style>
     .ch-hd-bandeau { min-height: 42px; font-size: 13px; }
     .ch-bandeau-msg { display: none; align-items: center; gap: 12px; font-weight: 700; color: #FDFBF7; text-align: center; }
@@ -27,21 +28,22 @@
     {%- assign ch_fin_ts = ch_offre.fin | date: '%s' | plus: 0 -%}
     {%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
     {%- if ch_offre != blank and ch_offre.fin != blank and ch_fin_ts > ch_now_ts -%}
-    <span class="ch-bandeau-msg"><span class="ch-txt-long">{{ ch_offre.bandeau }}</span><span class="ch-txt-court">{{ ch_offre.bandeau_court | default: ch_offre.bandeau }}</span>{%- render 'ch-minuteur', libelle: 'Fin dans', clair: true -%}</span>
+    <span class="ch-bandeau-msg" data-ch-offre><span class="ch-txt-long">{{ ch_offre.bandeau }}</span><span class="ch-txt-court">{{ ch_offre.bandeau_court | default: ch_offre.bandeau }}</span>{%- render 'ch-minuteur', libelle: 'Fin dans', clair: true -%}</span>
     {%- endif -%}
     <span class="ch-bandeau-msg">RETOURS SOUS 30 JOURS, TRANSPORT OFFERT</span>
   </div>
   <script>
   (function () {
-    var msgs = document.querySelectorAll('.ch-hd-bandeau .ch-bandeau-msg');
-    if (msgs.length > 1) {
-      var i = 0;
-      setInterval(function () {
-        msgs[i].classList.remove('ch-on');
-        i = (i + 1) % msgs.length;
-        msgs[i].classList.add('ch-on');
-      }, 5000);
-    }
+    var i = 0;
+    setInterval(function () {
+      // La liste se relit a chaque tour : le message de l'offre se retire a
+      // son echeance, et un message retire ne doit pas garder son tour.
+      var msgs = document.querySelectorAll('.ch-hd-bandeau .ch-bandeau-msg');
+      if (msgs.length < 2) { if (msgs[0]) { msgs[0].classList.add('ch-on'); } return; }
+      msgs.forEach(function (m) { m.classList.remove('ch-on'); });
+      i = (i + 1) % msgs.length;
+      msgs[i].classList.add('ch-on');
+    }, 5000);
     // Le minuteur vise une date unique, la meme pour tous, lue sur la remise.
     // A l'echeance il se retire au lieu de repartir : une horloge qui redemarre
     // est une fausse urgence.
@@ -60,7 +62,14 @@
       }
       function battre() {
         var reste = fin - Date.now();
-        if (reste <= 0) { racine.remove(); return; }
+        if (reste <= 0) {
+          // L'offre est finie : son message et ses pastilles partent avec le
+          // decompte. Une page restee ouverte au changement de fenetre
+          // annoncerait sinon l'offre d'avant.
+          document.querySelectorAll('[data-ch-offre]').forEach(function (e) { e.remove(); });
+          racine.remove();
+          return;
+        }
         var s = Math.floor(reste / 1000);
         var j = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600);
         var m = Math.floor(s % 3600 / 60), sec = s % 60;

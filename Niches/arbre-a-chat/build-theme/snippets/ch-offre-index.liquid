@@ -1,0 +1,19 @@
+{%- comment -%}
+  CHATELIERS - quelle fenetre du calendrier d'offres court en ce moment.
+
+  Rend l'INDICE de la fenetre en cours dans shop.metafields.offre.calendrier
+  (fenetres), ou rien si aucune ne court. Un snippet appele par render ne peut
+  rendre que du texte, pas un objet : l'appelant relit la fenetre par cet
+  indice, et retombe sur offre.courante (la pose a la main) s'il est vide.
+
+  Chaque fenetre a sa remise Shopify programmee aux memes dates : c'est Shopify
+  qui l'allume et l'eteint, ici on ne fait que lire l'heure. Aucune offre ne
+  s'y succede a elle-meme (calendrier.py le refuse), donc chaque decompte
+  finit vraiment. C'est le seul endroit ou la selection est ecrite.
+{%- endcomment -%}
+{%- assign ch_now_ts = 'now' | date: '%s' | plus: 0 -%}
+{%- for ch_f in shop.metafields.offre.calendrier.value.fenetres -%}
+  {%- assign ch_d = ch_f.debut | date: '%s' | plus: 0 -%}
+  {%- assign ch_e = ch_f.fin | date: '%s' | plus: 0 -%}
+  {%- if ch_d <= ch_now_ts and ch_e > ch_now_ts -%}{{ forloop.index0 }}{%- break -%}{%- endif -%}
+{%- endfor -%}

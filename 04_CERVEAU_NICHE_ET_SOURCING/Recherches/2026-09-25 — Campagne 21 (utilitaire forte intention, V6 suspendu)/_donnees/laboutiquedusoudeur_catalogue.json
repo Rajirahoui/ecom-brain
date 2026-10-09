@@ -1,0 +1,706 @@
+{
+ "source": "laboutiquedusoudeur.com/products.json?limit=250, 5 pages, releve 2026-09-25",
+ "total_catalogue": 1250,
+ "postes": [
+  {
+   "titre": "Poste à souder EASYLINE ARC 130 - EASYWELD",
+   "prix_min": 118.8,
+   "handle": "poste-a-souder-easyline-arc-130-easyweld"
+  },
+  {
+   "titre": "Poste à souder MMA - EASYLINE RAFALE 140 - EASYWELD \"NEW 2026\"",
+   "prix_min": 142.8,
+   "handle": "poste-souder-easyline-arc-rafale-140-easyweld-8ew300"
+  },
+  {
+   "titre": "Mini poste de soudure CASTOLIN 2500 Flex  - NEW",
+   "prix_min": 143.76,
+   "handle": "poste-soudure-castolin-2500-flex-bigas-flamme"
+  },
+  {
+   "titre": "Poste à souder EASYLINE ARC 130 - EASYWELD - avec équipements - PROMO",
+   "prix_min": 174.0,
+   "handle": "poste-a-souder-easyline-arc-130-easyweld-avec-equipements-promo"
+  },
+  {
+   "titre": "Poste à souder EASYLINE ARC 162 - EASYWELD",
+   "prix_min": 179.0,
+   "handle": "poste-a-souder-easyline-arc-162-easyweld"
+  },
+  {
+   "titre": "Poste à souder FORCE 145 - TELWIN",
+   "prix_min": 201.0,
+   "handle": "poste-a-souder-force-145-telwin"
+  },
+  {
+   "titre": "Mini poste de soudure CASTOLIN 3000 Flex",
+   "prix_min": 205.0,
+   "handle": "mini-poste-de-soudure-castolin-3000-flex"
+  },
+  {
+   "titre": "Poste à souder ARC 130 -  Livré en mallette - CASTOLIN",
+   "prix_min": 214.0,
+   "handle": "poste-a-souder-arc-130-livre-en-mallette-castolin"
+  },
+  {
+   "titre": "Poste à souder SUPER PLUS 160 GE K - Livré en malette- STAYER",
+   "prix_min": 216.0,
+   "handle": "poste-soudure-super-plus-160gek-malette-stayer"
+  },
+  {
+   "titre": "Poste à souder GYSMI 130P + Masque TECHNO 11  - TRUE COLOR - GYS - DESTOCKAGE",
+   "prix_min": 222.0,
+   "handle": "poste-a-souder-gysmi-130p-masque-techno-11-true-color-gys"
+  },
+  {
+   "titre": "Poste à souder GYSTEC 160 LA - Livré en boite carton - GYS",
+   "prix_min": 225.0,
+   "handle": "poste-a-souder-gystec-160-la-livre-en-boite-carton-gys"
+  },
+  {
+   "titre": "Mini poste de soudure CASTOLIN 4000 Flex CLIM - NEW",
+   "prix_min": 232.0,
+   "handle": "mini-poste-de-soudure-castolin-4000-flex-clim"
+  },
+  {
+   "titre": "Poste à souder MMA BESTER S171 - LINCOLN - Boite carton",
+   "prix_min": 232.2,
+   "handle": "poste-a-souder-mma-bester-s171-lincoln-boite-carton"
+  },
+  {
+   "titre": "Poste à souder MMA - EASYLINE RAFALE 160 - EASYWELD \"NEW 2026\"",
+   "prix_min": 235.2,
+   "handle": "poste-souder-easyline-arc-rafale-160-easyweld-8ew301"
+  },
+  {
+   "titre": "Poste à souder FORCE 165 - TELWIN",
+   "prix_min": 236.0,
+   "handle": "poste-souder-force-165-telwin-815857"
+  },
+  {
+   "titre": "Poste à souder FUSION 160 - Livré en boite carton - DRAKKAR",
+   "prix_min": 244.0,
+   "handle": "poste-soudure-fusion160-drakkar-05155"
+  },
+  {
+   "titre": "Poste à souder ARC 160 -  Livré en mallette - CASTOLIN",
+   "prix_min": 244.0,
+   "handle": "poste-a-souder-arc-160-livre-en-mallette-castolin"
+  },
+  {
+   "titre": "Poste à souder W' line MIG 200 - EASYWELD  - DESTOCKAGE",
+   "prix_min": 250.2,
+   "handle": "poste-a-souder-w-line-mig-200-easyweld-destockage"
+  },
+  {
+   "titre": "Poste à souder GYSMI 160P - Livré avec masque réglable LCD TECHNO 9/13 - TRUE COLOR - GYS",
+   "prix_min": 267.0,
+   "handle": "poste-a-souder-gysmi-160p-livre-avec-masque-reglable-lcd-techno-9-13-true-color-gys"
+  },
+  {
+   "titre": "Poste à souder INFINITY 170 - TELWIN",
+   "prix_min": 274.0,
+   "handle": "poste-a-souder-infinity-170-telwin"
+  },
+  {
+   "titre": "Poste à souder GYSMI E163  avec valise et accessoires",
+   "prix_min": 275.0,
+   "handle": "poste-a-souder-gysmi-e163-avec-valise-et-accessoires"
+  },
+  {
+   "titre": "Poste à souder GYSMI 200P - Livré en mallette - GYS",
+   "prix_min": 292.0,
+   "handle": "poste-a-souder-gysmi-200p-livre-en-mallette-gys"
+  },
+  {
+   "titre": "Poste à souder GYSMI 200A - Livré en boite carton - GYS",
+   "prix_min": 296.45,
+   "handle": "poste-soudure-mma-gysmi-200-gys-083653"
+  },
+  {
+   "titre": "Poste à souder TECNICA 171/S - TELWIN",
+   "prix_min": 297.0,
+   "handle": "poste-souder-tecnica-171s-telwin-816235"
+  },
+  {
+   "titre": "Poste à souder PROARC 160 - EASYWELD - DESTOCKAGE",
+   "prix_min": 297.6,
+   "handle": "poste-a-souder-proarc-160-easyweld-destockage"
+  },
+  {
+   "titre": "Poste à souder PRO MAX ADVANCED 185 HF - Livré en mallette- STAYER",
+   "prix_min": 299.0,
+   "handle": "poste-souder-progress-2021-gek-stayer-1-2669"
+  },
+  {
+   "titre": "Poste à souder EASYLINE MIG 203 - EASYWELD",
+   "prix_min": 299.0,
+   "handle": "poste-a-souder-easyline-mig-203-easyweld"
+  },
+  {
+   "titre": "Poste à souder MMA BESTER S211 - LINCOLN - Boite carton",
+   "prix_min": 304.2,
+   "handle": "poste-a-souder-mma-bester-s211-lincoln-boite-carton"
+  },
+  {
+   "titre": "Poste à souder PROGYS 180A - Livré en mallette - GYS",
+   "prix_min": 308.0,
+   "handle": "poste-a-souder-progys-180a-livre-en-mallette-gys"
+  },
+  {
+   "titre": "Poste à souder INFINITY 180 - TELWIN",
+   "prix_min": 313.0,
+   "handle": "poste-a-souder-infinity-180-telwin"
+  },
+  {
+   "titre": "Poste à souder GYSTEC 180 LA - Livré en mallette - GYS",
+   "prix_min": 315.0,
+   "handle": "poste-a-souder-gystec-180-la-livre-en-mallette-gys"
+  },
+  {
+   "titre": "Poste à souder GYSMI 200P + masque LCD TECHNO 9/13 TRUE COLOR - GYS",
+   "prix_min": 342.0,
+   "handle": "poste-a-souder-gysmi-200p-masque-lcd-techno-9-13-true-color-gys"
+  },
+  {
+   "titre": "Poste à souder GYSTEC 180 LA  + Masque lcd Techno 11 -  GYS",
+   "prix_min": 345.0,
+   "handle": "poste-a-souder-gystec-180-la-masque-lcd-techno-11-gys"
+  },
+  {
+   "titre": "Poste à souder PROGRESS 2021 KIT - Livré en malette- STAYER",
+   "prix_min": 349.0,
+   "handle": "poste-souder-progress-2021-gek-stayer-1-2668"
+  },
+  {
+   "titre": "Poste à souder CASTOARC 160 - CASTOLIN -  Livré en mallette",
+   "prix_min": 352.0,
+   "handle": "poste-a-souder-castoarc-160-castolin-livre-en-mallette"
+  },
+  {
+   "titre": "Poste à souder GYSTEC 200 LA - Livré en mallette - GYS",
+   "prix_min": 358.0,
+   "handle": "poste-a-souder-gystec-200-la-livre-en-mallette-gys"
+  },
+  {
+   "titre": "Poste à souder PROGYS 183 E - GYS -",
+   "prix_min": 360.0,
+   "handle": "poste-a-souder-progys-183-e-gys"
+  },
+  {
+   "titre": "Poste à souder INFINITY 220 - TELWIN",
+   "prix_min": 380.0,
+   "handle": "poste-a-souder-infinity-220-telwin"
+  },
+  {
+   "titre": "Poste à souder GYSTEC 180E - Livré en mallette - GYS",
+   "prix_min": 383.99,
+   "handle": "poste-a-souder-gystec-180e-livre-en-mallette-gys"
+  },
+  {
+   "titre": "Poste à souder SynARC 180 - Livré en mallette - CASTOLIN",
+   "prix_min": 399.0,
+   "handle": "poste-a-souder-synarc-180-livre-en-mallette-castolin-new-2026"
+  },
+  {
+   "titre": "Poste à souder GYSMI E160 - Livré avec masque réglable LCD TECHNO 11 - TRUE COLOR - GYS",
+   "prix_min": 399.0,
+   "handle": "poste-a-souder-gysmi-e160-livre-avec-masque-reglable-lcd-techno-11-true-color-gys"
+  },
+  {
+   "titre": "Servante pour poste de soudure",
+   "prix_min": 420.0,
+   "handle": "servante-pour-poste-de-soudure-promo"
+  },
+  {
+   "titre": "Poste de soudure MIG EASYMIG 130 -120A 230V - 3 EN1  - GYS",
+   "prix_min": 421.99,
+   "handle": "poste-soudure-mig-easymig-130-120a-230v-3-en1-gys"
+  },
+  {
+   "titre": "Poste à souder GYSMI E163  + masque LCD TECHNO 9/13 - TRUE COLOR - GYS",
+   "prix_min": 423.36,
+   "handle": "poste-a-souder-gysmi-e163-masque-lcd-techno-9-13-true-color-gys"
+  },
+  {
+   "titre": "Poste à souder INFINITY 228 CE - TELWIN",
+   "prix_min": 430.0,
+   "handle": "poste-a-souder-infinity-228-ce-telwin"
+  },
+  {
+   "titre": "Poste à souder GYSTEC E180 PFC - Livré en mallette - GYS",
+   "prix_min": 435.0,
+   "handle": "poste-soudure-gystec-e180-pfc-gys-083608"
+  },
+  {
+   "titre": "Poste à souder PROARC 201 - EASYWELD",
+   "prix_min": 441.6,
+   "handle": "poste-a-souder-proarc-201-easyweld"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 180 DC - EASYWELD",
+   "prix_min": 449.0,
+   "handle": "poste-de-soudure-protig-180-dc-easyweld-destockage"
+  },
+  {
+   "titre": "Poste de soudure 230V 150A SAXO - SAF - mallette avec accessoires -  DESTOCKAGE",
+   "prix_min": 463.0,
+   "handle": "poste-de-soudure-230v-150a-saxo-saf-mallette-avec-accessoires-destockage"
+  },
+  {
+   "titre": "Poste de soudure MIG EASYMIG 150 -140A 230V - 3 EN1  - GYS",
+   "prix_min": 470.0,
+   "handle": "poste-soudure-mig-easymig-150-140a-230v-3-en1-gys"
+  },
+  {
+   "titre": "Poste à souder PROGYS 200A PFC  - Livré en mallette - GYS",
+   "prix_min": 470.0,
+   "handle": "poste-a-souder-progys-200a-pfc-livre-en-mallette-gys"
+  },
+  {
+   "titre": "Poste à souder PROGYS 200 CEL - Livré en mallette - GYS",
+   "prix_min": 470.82,
+   "handle": "poste-souder-progys-200-cel-mallette-gys-082052"
+  },
+  {
+   "titre": "Poste à souder CASTOARC 180 - Livré en mallette - CASTOLIN",
+   "prix_min": 472.0,
+   "handle": "poste-a-souder-castoarc-180-livre-en-mallette-castolin"
+  },
+  {
+   "titre": "Poste de soudure GYS PROTIG 160 DC LIFT - avec accessoires",
+   "prix_min": 536.0,
+   "handle": "poste-souder-gys-protig-160-dc-lift-077287-1"
+  },
+  {
+   "titre": "Poste de soudure MIG EASYMIG 140 -140A 230V - 3 EN1  - GYS",
+   "prix_min": 555.66,
+   "handle": "poste-soudure-mig-easymig-140-140a-230v-2-en1-gys-032262"
+  },
+  {
+   "titre": "Poste à souder PROGYS 200 FV - GYS - NEW 2026 -",
+   "prix_min": 570.0,
+   "handle": "poste-souder-progys-200-fv-mallette-gys-083615"
+  },
+  {
+   "titre": "Poste de soudure FUSION 200LC-S MULTI - SCHNEIDER - PROMOTION",
+   "prix_min": 589.99,
+   "handle": "poste-de-soudure-fusion-200lc-s-multi-schneider-promotion"
+  },
+  {
+   "titre": "Poste à souder EASYLINE  MIG 204 - EASYWELD - DESTOCKAGE",
+   "prix_min": 646.8,
+   "handle": "poste-a-souder-easyline-mig-204-easyweld"
+  },
+  {
+   "titre": "Poste de soudure TECHNOMIG 180 DUAL SYNERGIC - TELWIN",
+   "prix_min": 661.97,
+   "handle": "poste-soudure-technomig-180-dual-synergic-telwin-816051"
+  },
+  {
+   "titre": "Poste à souder PROARC 250 - EASYWELD",
+   "prix_min": 662.4,
+   "handle": "poste-a-souder-proarc-250-easyweld-1"
+  },
+  {
+   "titre": "Poste de soudure MIG EASYMIG 160 -160A 230V - 3 EN1  - GYS",
+   "prix_min": 666.0,
+   "handle": "poste-soudure-mig-easymig-160-160a-230v-3-en1-gys"
+  },
+  {
+   "titre": "Poste de soudure BESTER 200-S - LINCOLN - avec accessoires -",
+   "prix_min": 675.0,
+   "handle": "poste-de-soudure-bester-200-s-lincoln"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 161 DC avec accessoires - GYS",
+   "prix_min": 739.0,
+   "handle": "poste-de-soudure-protig-161-dc-avec-accessoires-gys"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - EASYLINE MISTRAL 200 - EASYWELD - \"NEW 2026\"",
+   "prix_min": 742.8,
+   "handle": "poste-a-souder-mig-mag-easyline-mistral-200-easyweld"
+  },
+  {
+   "titre": "Poste de soudure OXYFLAM 500  - AIR LIQUIDE - 1",
+   "prix_min": 759.0,
+   "handle": "poste-soudure-oxyflam-500-complet-air-liquide"
+  },
+  {
+   "titre": "Poste de soudure MIG DERBY 182 - 180A 230V - CASTOLIN",
+   "prix_min": 797.0,
+   "handle": "poste-de-soudure-derby-182-180a-230v-castolin"
+  },
+  {
+   "titre": "Poste de soudure TECHNOMIG 210 DUAL SYNERGIC - TELWIN",
+   "prix_min": 828.96,
+   "handle": "poste-soudure-technomig-210-dual-synergic-telwin-816052"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 180M -C - GYS",
+   "prix_min": 829.0,
+   "handle": "poste-soudure-multiweld-180m-c-gys-078727"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 200 DC - EASYWELD",
+   "prix_min": 864.0,
+   "handle": "poste-souder-protig-200-dc-easyweld-1ew012x"
+  },
+  {
+   "titre": "Poste de soudure BESTER 215-S - LINCOLN - avec accessoires -",
+   "prix_min": 878.4,
+   "handle": "poste-de-soudure-bester-215-s-lincoln"
+  },
+  {
+   "titre": "Poste de soudure MIG EASYMIG 160XL - 160A 230V - 3 EN 1 - GYS",
+   "prix_min": 900.0,
+   "handle": "poste-de-soudure-mig-easymig-160xl-160a-230v-3-en-1-gys"
+  },
+  {
+   "titre": "Poste de soudure TECHNOMIG 215 DUAL SYNERGIC ATC - TELWIN",
+   "prix_min": 936.0,
+   "handle": "poste-soudure-technomig-215-dual-synergic-telwin-816232"
+  },
+  {
+   "titre": "Poste à souder POWERMAX 4.0 - 150A - 230 V - CASTOLIN",
+   "prix_min": 941.72,
+   "handle": "poste-a-souder-powermax-4-0-150a-230-v-castolin"
+  },
+  {
+   "titre": "Poste à souder EASYMIG 300 IMPACT - EASYWELD - DESTOCKAGE",
+   "prix_min": 946.8,
+   "handle": "poste-a-souder-easymig-300-impact-easyweld"
+  },
+  {
+   "titre": "Poste à souder MIG - MONOMIG 195 - WUITHOM  - DESTOCKAGE -",
+   "prix_min": 969.0,
+   "handle": "poste-a-souder-mig-monomig-195-wuithom-destockage-1"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 200 DC avec accessoires - GYS",
+   "prix_min": 994.0,
+   "handle": "poste-de-soudure-protig-200-dc-avec-accessoires-gys"
+  },
+  {
+   "titre": "Poste de soudure POWERTEC 161C - LINCOLN",
+   "prix_min": 1034.21,
+   "handle": "poste-de-soudure-powertec-161c-lincoln"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 250 DC avec accessoires - GYS",
+   "prix_min": 1068.0,
+   "handle": "poste-soudure-protig-231-dc-fv-gys-079311-2"
+  },
+  {
+   "titre": "Poste à souder PROGYS 300 TRI - sans accessoires - GYS",
+   "prix_min": 1089.0,
+   "handle": "poste-a-souder-progys-300-tri-sans-accessoires-gys"
+  },
+  {
+   "titre": "Poste de soudure MINITOP 1M3 complet  - AIR LIQUIDE -",
+   "prix_min": 1100.0,
+   "handle": "poste-de-soudure-minitop-1m3-complet-air-liquide"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 250 DC - EASYWELD",
+   "prix_min": 1108.8,
+   "handle": "poste-de-soudure-protig-250-dc-easyweld"
+  },
+  {
+   "titre": "Poste de soudure MINI ARTIGAZ complet",
+   "prix_min": 1108.88,
+   "handle": "poste-de-soudure-mini-artigaz-complet"
+  },
+  {
+   "titre": "Poste de soudure TIG - EASYLINE ZEPHYR 200  AC/DC - EASYWELD \"NEW 2026\"",
+   "prix_min": 1111.2,
+   "handle": "poste-de-soudure-tig-easyline-zephyr-200-ac-dc-easyweld"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 200M avec accessoires - GYS",
+   "prix_min": 1117.99,
+   "handle": "poste-soudure-multiweld-200m-gys-066595"
+  },
+  {
+   "titre": "Poste de soudure TIG CASTOTIG 1611 DC - CASTOLIN",
+   "prix_min": 1140.0,
+   "handle": "poste-de-soudure-tig-castotig-1611-dc-castolin"
+  },
+  {
+   "titre": "Poste à souder MIG - E.MULTIWELD 220-4 XL - GYS - NEW 2026",
+   "prix_min": 1189.9,
+   "handle": "poste-souder-mig-e-multiweld-220-4-xl-multipearl-200-4-xl-gys-089945"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD FV 220M - GYS - (avec accessoires)",
+   "prix_min": 1195.0,
+   "handle": "poste-soudure-multiweld-fv220m-gys-065482"
+  },
+  {
+   "titre": "Poste de soudure SPEEDTEC 180C - LINCOLN - avec accessoires -",
+   "prix_min": 1195.0,
+   "handle": "poste-de-soudure-speedtec-180c-lincoln-avec-accessoires"
+  },
+  {
+   "titre": "Poste de soudure POWERTEC 191C - LINCOLN",
+   "prix_min": 1197.6,
+   "handle": "poste-de-soudure-powertec-191c-lincoln"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 231 DC FV avec accessoires - GYS",
+   "prix_min": 1220.0,
+   "handle": "poste-de-soudure-protig-231-dc-fv-avec-accessoires-gys"
+  },
+  {
+   "titre": "Poste à souder PROTECH 200 DOUBLE PULSE - EASYWELD - DISPONIBLE 09/2026",
+   "prix_min": 1224.0,
+   "handle": "poste-a-souder-protech-200-easyweld"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD FV 220M-C- GYS",
+   "prix_min": 1229.0,
+   "handle": "poste-soudure-multiweld-220t-c-gys-065499"
+  },
+  {
+   "titre": "Poste à souder MIG - MULTIPEARL 210-2 - GYS -",
+   "prix_min": 1240.0,
+   "handle": "poste-a-souder-mig-multipearl-210-2-gys"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 250T-C - avec accessoires - GYS",
+   "prix_min": 1250.0,
+   "handle": "poste-soudure-multiweld-250t-c-gys-014572"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 200 AC/DC avec accessoires - GYS",
+   "prix_min": 1289.0,
+   "handle": "poste-soudure-tig-200-ac-dc-avec-accessoires-gys-068742"
+  },
+  {
+   "titre": "Poste de soudure TIG 221 DC FV sans accessoires - GYS",
+   "prix_min": 1299.0,
+   "handle": "poste-de-soudure-tig-221-dc-fv-sans-accessoires-gys-070905"
+  },
+  {
+   "titre": "Poste de soudure ROLLERFLAM 2,3M3 complet  - AIR LIQUIDE -",
+   "prix_min": 1330.0,
+   "handle": "poste-de-soudure-rollerflam-2-3m3-complet-air-liquide"
+  },
+  {
+   "titre": "Poste de soudure MIG  DERBY 202 - 200A 230V - CASTOLIN",
+   "prix_min": 1360.01,
+   "handle": "poste-de-soudure-mig-derby-202-200a-230v-castolin"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - MASTERLINE MX 200 P - EASYWELD",
+   "prix_min": 1399.0,
+   "handle": "poste-souder-mx-250p-easyweld-1ew761-1"
+  },
+  {
+   "titre": "Poste de soudure POWERTEC 231C - LINCOLN",
+   "prix_min": 1428.0,
+   "handle": "poste-de-soudure-powertec-231c-lincoln"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 250T - GYS (avec accessoires)",
+   "prix_min": 1460.0,
+   "handle": "poste-soudure-multiweld-250t-gys"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - MULTIPEARL 211-4  - GYS",
+   "prix_min": 1495.0,
+   "handle": "poste-a-souder-mig-multipearl-211-4-gys"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - EASYLINE MISTRAL 250 - EASYWELD \"NEW 2026\"",
+   "prix_min": 1499.0,
+   "handle": "poste-a-souder-mig-mag-easyline-mistral-250-easywled"
+  },
+  {
+   "titre": "Poste à souder PROTECH 201 - EASYWELD",
+   "prix_min": 1512.0,
+   "handle": "poste-a-souder-protech-201-easyweld"
+  },
+  {
+   "titre": "Poste de soudure  MOBILFLAM - soudure & découpe OXYGENE/ACETYLENE",
+   "prix_min": 1513.32,
+   "handle": "poste-soudure-mobilflam-soudure-decoupe-oxygene-acetylene-linde-flamme-7020552"
+  },
+  {
+   "titre": "Poste à souder EASYMIG 350 S - EASYWELD - DESTOCKAGE",
+   "prix_min": 1546.79,
+   "handle": "poste-a-souder-easymig-350-s-easyweld"
+  },
+  {
+   "titre": "Poste de soudure PRESTOMIG 210MP - SAF",
+   "prix_min": 1560.0,
+   "handle": "poste-de-soudure-prestomig-210mp-saf-w000403576"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 320T-C- GYS (avec accessoires)",
+   "prix_min": 1579.0,
+   "handle": "poste-de-soudure-multiweld-320t-c-gys-avec-accessoires"
+  },
+  {
+   "titre": "Poste de soudure QUICKMIG 250 - LINCOLN - sans accessoires",
+   "prix_min": 1583.8,
+   "handle": "poste-de-soudure-quickmig-250-lincoln-sans-accessoires"
+  },
+  {
+   "titre": "Poste de soudure SPEEDTEC 215C  - LINCOLN - sans accessoires -",
+   "prix_min": 1590.97,
+   "handle": "poste-de-soudure-speedtec-215c-lincoln-sans-accessoires"
+  },
+  {
+   "titre": "Poste de soudure MIG - TRIMIG 300-4S - GYS (sans accessoires)",
+   "prix_min": 1630.0,
+   "handle": "poste-soudure-mig-trimig-300-4s-gys"
+  },
+  {
+   "titre": "Poste de soudure SPEEDTEC 200C - LINCOLN - sans accessoires -",
+   "prix_min": 1686.0,
+   "handle": "poste-de-soudure-speedtec-200c-lincoln"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 230 AC/DC FV avec accessoires - GYS - NEW",
+   "prix_min": 1695.0,
+   "handle": "poste-soudure-tig-201-ac-dc-avec-accessoires-gys-63946"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 320T- GYS (avec accessoires)",
+   "prix_min": 1699.0,
+   "handle": "poste-de-soudure-multiweld-320t-gys-avec-accessoires"
+  },
+  {
+   "titre": "Poste de soudure QUICKMIG 300 - LINCOLN - sans accessoires",
+   "prix_min": 1750.0,
+   "handle": "poste-de-soudure-quickmig-300-lincoln-sans-accessoires"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 201 AC/DC avec accessoires - GYS",
+   "prix_min": 1779.0,
+   "handle": "poste-soudure-tig-201-ac-dc-avec-accessoires-gys-063945"
+  },
+  {
+   "titre": "Poste à souder MIG MAG - E1 GYS AUTO - GYS",
+   "prix_min": 1920.0,
+   "handle": "poste-soudure-mig-mag-e1-gys-auto-gys-075122"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - MASTERLINE MX 250 P - EASYWELD - DISPO SEMAINE 52",
+   "prix_min": 1939.0,
+   "handle": "poste-souder-mx-250p-easyweld-1ew761"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 231L DC PFC avec accessoires - GYS",
+   "prix_min": 1939.0,
+   "handle": "poste-de-soudure-protig-231l-dc-pfc-avec-accessoires-gys"
+  },
+  {
+   "titre": "Poste à souder PROTECH 221 PULSE IMPACT- EASYWELD",
+   "prix_min": 2001.6,
+   "handle": "poste-souder-protech-221-pulse-impact-easyweld-1ew701"
+  },
+  {
+   "titre": "Poste de soudure TIG - MASTERLINE TX 200 Alu  - AC/DC - EASYWELD",
+   "prix_min": 2010.0,
+   "handle": "poste-souder-tig-tx-200-easyweld-1ew751"
+  },
+  {
+   "titre": "Poste à souder PROTECH 221 PULSE - EASYWELD",
+   "prix_min": 2088.0,
+   "handle": "poste-souder-protech-221-pulse-easyweld-1ew156x"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 400T- GYS (avec accessoires)",
+   "prix_min": 2090.0,
+   "handle": "poste-de-soudure-multiweld-400t-gys-avec-accessoires"
+  },
+  {
+   "titre": "Poste de soudure MIG MAG - KRONOS 250T - GYS",
+   "prix_min": 2182.8,
+   "handle": "poste-de-soudure-mig-mag-kronos-250t-gys"
+  },
+  {
+   "titre": "Poste à souder COMBI 220 PULSE et accessoires - EASYWELD",
+   "prix_min": 2199.0,
+   "handle": "poste-souder-combi-220-pulse-easyweld-1ew156"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG -TIG - MASTERLINE MTX 200 P ALU - EASYWELD",
+   "prix_min": 2268.0,
+   "handle": "poste-souder-multiprocede-mma-mig-mag-tig-ac-dc-mtx-200p-alu-easyweld-1ew770-1"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - MASTERLINE MX 300  - EASYWELD",
+   "prix_min": 2269.0,
+   "handle": "poste-souder-mx-300-easyweld-1ew762"
+  },
+  {
+   "titre": "Poste à souder EASYMIG 300 - EASYWELD",
+   "prix_min": 2366.4,
+   "handle": "poste-a-souder-easymig-300-easyweld"
+  },
+  {
+   "titre": "Poste de soudure MIG MAG - KRONOS 250M - GYS",
+   "prix_min": 2550.0,
+   "handle": "poste-de-soudure-mig-mag-kronos-250m-gys"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 201 Alu  W - AC/DC - EASYWELD",
+   "prix_min": 2577.6,
+   "handle": "poste-de-soudure-protig-201-alu-w-ac-dc-easyweld"
+  },
+  {
+   "titre": "Poste de soudure PROTIG 201 L AC/DC à REFROIDISSEMENT LIQUIDE - GYS",
+   "prix_min": 2599.0,
+   "handle": "poste-de-soudure-protig-201-l-ac-dc-a-refroidissement-liquide-gys"
+  },
+  {
+   "titre": "Poste à souder MIG/MAG - MASTERLINE MX 350 P  - EASYWELD",
+   "prix_min": 2769.0,
+   "handle": "poste-souder-mx-350p-easyweld-1ew764"
+  },
+  {
+   "titre": "Poste de soudure MIG MAG - KRONOS 320T- Sans accessoires - GYS",
+   "prix_min": 2813.76,
+   "handle": "poste-de-soudure-mig-mag-kronos-320t-sans-accessoires-gys"
+  },
+  {
+   "titre": "Poste de soudure TECHNOMIG 233 TREO SYNERGIC - X3 TORCHES -  TELWIN",
+   "prix_min": 2999.0,
+   "handle": "poste-de-soudure-technomig-223-treo-synergic-816120-telwin"
+  },
+  {
+   "titre": "Poste de soudure MULTIWELD 400T G- + DEVIDOIR SEPARE ET FAISCEAU 10M - GYS (avec accessoires)",
+   "prix_min": 3308.95,
+   "handle": "poste-de-soudure-multiweld-400t-g-gys-sans-accessoires"
+  },
+  {
+   "titre": "Poste de soudure EASYTIG 321 W AC/DC - EASYWELD",
+   "prix_min": 3369.6,
+   "handle": "poste-de-soudure-easytig-321-w-ac-dc-easyweld"
+  },
+  {
+   "titre": "Poste à souder EASYTECH 501 SW - EASYWELD - DESTOCKAGE",
+   "prix_min": 3598.8,
+   "handle": "poste-a-souder-easytech-501-sw-easyweld-destockage"
+  },
+  {
+   "titre": "Poste à souder EASYTECH 502 SW - EASYWELD",
+   "prix_min": 5062.8,
+   "handle": "poste-a-souder-easytech-502-sw-easyweld"
+  },
+  {
+   "titre": "Poste de soudure TIG - MASTERLINE TX 320 ALU W- EASYWELD",
+   "prix_min": 5908.8,
+   "handle": "poste-souder-inverter-tig-tx-320-alu-w-easyweld-1ew753-1"
+  },
+  {
+   "titre": "Poste de soudure LASER manuel MA1-45 - MAX PHOTONICS",
+   "prix_min": 20388.0,
+   "handle": "poste-de-soudure-lazer-manuel-ma1-45-max-photonics"
+  }
+ ]
+}

@@ -94,7 +94,7 @@
   "centerStrength": 0,
   "repelStrength": 0,
   "linkStrength": 0,
-  "linkDistance": 500,
-  "scale": 0.29488779313444585,
-  "close": true
+  "linkDistance": 116,
+  "scale": 0.39103570731995213,
+  "close": false
 }
