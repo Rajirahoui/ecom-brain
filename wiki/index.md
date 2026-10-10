@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-08-27
+updated: 2026-10-10
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,10 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+**Motion design par code** (ingest du 2026-10-10) : premier outillage vidéo du vault.
+
+- [[wiki/sources/2026-10-07-motion-design-claude-opus-hyperframes|Motion design avec Claude Opus 5.5 (Maxence Tison)]] : Claude écrit le code, **HyperFrames** ou **Remotion** rendent le MP4, voix Google via **Flora MCP** · 3 méthodes (prompt, captures, vidéo de référence) · Opus 5.5 devant Fable 5.1 sur un essai · ⚠️ le script généré invente des chiffres, gate HALAL à appliquer.
 
 **Guide Annonces Astra** (ingest du 2026-09-17) : la rédaction d'une annonce Search traitée comme un artisanat, seule source du corpus à le faire.
 
