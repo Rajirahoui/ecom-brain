@@ -3,3 +3,4 @@ snapshots/
 .hyperframes/
 __pycache__/
 .pytest_cache/
+.waveform-cache/
