@@ -1,13 +1,18 @@
 """Génère le projet HyperFrames TikTok « le meuble qu'il ne quitte plus » (V2 dynamique).
 
-Usage : python generer_projet.py <dossier du projet>
+Usage : python generer_projet.py <dossier du projet> [accroches.json]
 Le minutage vient de audio/transcript.json (voix réelle, blancs coupés).
+Les débuts de plans sont écrits pour CETTE voix : si elle change, les
+garde-fous ci-dessous arrêtent la génération au lieu de produire un montage
+décalé.
 """
-import json, os, sys
+import html, json, os, sys, wave
 
 P = sys.argv[1]
 os.chdir(P)
-SEG = json.load(open("audio/transcript.json"))["segments"]
+SEG = json.load(open("audio/transcript.json", encoding="utf-8"))["segments"]
+with wave.open("audio/voix.wav") as w:
+    DUREE_VOIX = round(w.getnframes() / w.getframerate(), 2)
 J = "plans/v1/"  # plans déjà payés de la V1, copiés depuis a1-184-journee
 
 FONTS = """
@@ -20,6 +25,8 @@ ACCROCHES = {
     "B": "Ton chat mérite mieux que la moquette grise",
     "C": "184 cm. Et ton salon reste beau",
 }
+if len(sys.argv) > 2:
+    ACCROCHES = json.load(open(sys.argv[2], encoding="utf-8"))
 
 # Plans : (fichier, début global, durée, début dans la source, vitesse, cadrage, volume du son Kling)
 PLANS = [
@@ -42,6 +49,20 @@ PLANS = [
 ]
 FIN = 17.30
 TOTAL = 20.0
+
+def arret(msg):
+    sys.exit(f"generer_projet : {msg}. Revoir le découpage (PLANS, FIN, BLOCS) pour cette voix.")
+
+if len(SEG) != 9:
+    arret(f"{len(SEG)} segments de voix au lieu de 9")
+if "184" not in SEG[1]["text"] or "10" not in SEG[5]["text"]:
+    arret("les segments 1 et 5 ne portent plus « 184 » et « 10 »")
+if SEG[1]["start"] < 2.68:
+    arret(f"le segment 1 commence à {SEG[1]['start']} s, avant la fin de l'accroche (2,68 s)")
+if SEG[7]["end"] > FIN:
+    arret(f"le segment 7 finit à {SEG[7]['end']} s, après le début de la carte de fin ({FIN} s)")
+if DUREE_VOIX > TOTAL:
+    arret(f"voix de {DUREE_VOIX} s plus longue que la vidéo ({TOTAL} s)")
 
 def seg_t(i, frac):
     s = SEG[i]
@@ -152,7 +173,7 @@ fin = ("fn-fin", FIN, TOTAL - FIN, """
         tl.fromTo("#fn-fin-cta", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 0.75);
         tl.fromTo("#fn-fin-fleche", { y: 0 }, { y: 18, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 4 }, 1.1);""")
 
-def sub(cid, dur, css, html, js):
+def sub(cid, dur, css, contenu, js):
     return f"""<!doctype html>
 <html lang="fr">
   <head><meta charset="UTF-8" /></head>
@@ -163,7 +184,7 @@ def sub(cid, dur, css, html, js):
 {css}
       </style>
       <div id="{cid}" data-composition-id="{cid}" data-width="1080" data-height="1920" data-duration="{round(dur, 2)}">
-{html}
+{contenu}
       </div>
       <script>
         const tl = gsap.timeline({{ paused: true }});
@@ -177,8 +198,8 @@ def sub(cid, dur, css, html, js):
 
 scenes = [montage, chiffres, captions, fin]
 os.makedirs("compositions", exist_ok=True)
-for cid, t0, dur, css, html, js in scenes:
-    open(f"compositions/{cid}.html", "w").write(sub(cid, dur, css, html, js))
+for cid, t0, dur, css, contenu, js in scenes:
+    open(f"compositions/{cid}.html", "w", encoding="utf-8").write(sub(cid, dur, css, contenu, js))
 
 pistes = {"mt-montage": 1, "ch-chiffres": 3, "st-sous-titres": 4, "fn-fin": 2}
 slots = "\n".join(
@@ -186,16 +207,16 @@ slots = "\n".join(
     for cid, t0, dur, *_ in scenes)
 
 # sons : voix, un souffle à chaque coupe, un pop sur les chiffres
-sons = ['      <audio id="voix" src="audio/voix.wav" data-start="0" data-duration="19.2" data-track-index="30" data-volume="1"></audio>']
+sons = [f'      <audio id="voix" src="audio/voix.wav" data-start="0" data-duration="{DUREE_VOIX}" data-track-index="30" data-volume="1"></audio>']
 for k, (_, t0, *_r) in enumerate(PLANS[1:], start=1):
     sons.append(f'      <audio id="souffle{k}" src="audio/souffle.wav" data-start="{round(t0 - 0.12, 2)}" data-duration="0.4" data-track-index="{40 + k}" data-volume="0.28"></audio>')
 sons.append(f'      <audio id="souffle-fin" src="audio/souffle-long.wav" data-start="{round(FIN - 0.2, 2)}" data-duration="0.7" data-track-index="60" data-volume="0.4"></audio>')
 for n, t in (("pop184", t184), ("pop10", t10)):
     sons.append(f'      <audio id="{n}" src="audio/pop.wav" data-start="{t}" data-duration="0.12" data-track-index="{61 if n == "pop184" else 62}" data-volume="0.5"></audio>')
 
-variables = json.dumps([{"id": "accroche", "type": "string", "label": "Texte de l accroche", "default": ACCROCHES["A"]}], ensure_ascii=False)
+variables = json.dumps([{"id": "accroche", "type": "string", "label": "Texte de l'accroche", "default": ACCROCHES["A"]}], ensure_ascii=False)
 host = f"""<!doctype html>
-<html lang="fr" data-composition-variables='{variables}'>
+<html lang="fr" data-composition-variables="{html.escape(variables, quote=True)}">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1080, height=1920" />
@@ -213,7 +234,7 @@ host = f"""<!doctype html>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
 {slots}
-      <div id="accroche" class="clip" data-start="0" data-duration="2.72" data-track-index="5"><span id="accroche-txt">{ACCROCHES["A"]}</span></div>
+      <div id="accroche" class="clip" data-start="0" data-duration="2.72" data-track-index="5"><span id="accroche-txt">{html.escape(ACCROCHES["A"])}</span></div>
 {chr(10).join(sons)}
     </div>
     <script>
