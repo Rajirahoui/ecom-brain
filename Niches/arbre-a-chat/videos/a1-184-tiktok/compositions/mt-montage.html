@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template id="mt-montage-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#mt-montage { position: absolute; inset: 0; overflow: hidden; }
+
+#mt-montage { background: #2b1f14; }
+#mt-montage .kb { position: absolute; inset: 0; }
+#mt-montage .kb video { display: block; width: 100%; height: 100%; object-fit: cover; }
+#mt-montage .voile { position: absolute; left: 0; right: 0; top: 0; height: 620px; background: linear-gradient(180deg, rgba(43,31,20,0.45) 0%, rgba(43,31,20,0) 100%); }
+
+      </style>
+      <div id="mt-montage" data-composition-id="mt-montage" data-width="1080" data-height="1920" data-duration="17.35">
+        <div class="kb" id="mt-kb0" data-layout-allow-overflow>
+          <video id="mt-v0" class="clip" src="plans/00-bond-inverse.mp4" playsinline muted data-start="0.0" data-duration="1.1" data-media-start="0.5" data-track-index="0" style="object-position: 100% 40%;"></video>
+        </div>
+        <div class="kb" id="mt-kb1" data-layout-allow-overflow>
+          <video id="mt-v1" class="clip" src="plans/10-poussee-sommet.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="1.1" data-duration="0.85" data-media-start="1.0" data-track-index="1" style="object-position: 100% 30%;"></video>
+        </div>
+        <div class="kb" id="mt-kb2" data-layout-allow-overflow>
+          <video id="mt-v2" class="clip" src="plans/v1/06-soir.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="1.95" data-duration="0.9" data-media-start="3.0" data-track-index="2" style="object-position: 100% 45%;"></video>
+        </div>
+        <div class="kb" id="mt-kb3" data-layout-allow-overflow>
+          <video id="mt-v3" class="clip" src="plans/14-montee.mp4" playsinline data-has-audio="true" data-volume="0.4" data-start="2.85" data-duration="1.6" data-media-start="1.2" data-track-index="3" style="object-position: 100% 45%;"></video>
+        </div>
+        <div class="kb" id="mt-kb4" data-layout-allow-overflow>
+          <video id="mt-v4" class="clip" src="plans/14-montee.mp4" playsinline data-has-audio="true" data-volume="0.4" data-start="4.45" data-duration="0.7" data-media-start="3.0" data-track-index="4" style="object-position: 100% 30%;"></video>
+        </div>
+        <div class="kb" id="mt-kb5" data-layout-allow-overflow>
+          <video id="mt-v5" class="clip" src="plans/v1/01-matin.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="5.15" data-duration="0.7" data-media-start="1.8" data-track-index="5" style="object-position: 100% 40%;"></video>
+        </div>
+        <div class="kb" id="mt-kb6" data-layout-allow-overflow>
+          <video id="mt-v6" class="clip" src="plans/10-poussee-sommet.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="5.85" data-duration="1.0" data-media-start="3.6" data-track-index="6" style="object-position: 100% 30%;"></video>
+        </div>
+        <div class="kb" id="mt-kb7" data-layout-allow-overflow>
+          <video id="mt-v7" class="clip" src="plans/11-macro-griffes.mp4" playsinline data-has-audio="true" data-volume="0.6" data-start="6.85" data-duration="1.2" data-media-start="0.4" data-track-index="7" style="object-position: 60% 50%;"></video>
+        </div>
+        <div class="kb" id="mt-kb8" data-layout-allow-overflow>
+          <video id="mt-v8" class="clip" src="plans/v1/02-sisal.mp4" playsinline data-has-audio="true" data-volume="0.45" data-start="8.05" data-duration="0.8" data-media-start="1.0" data-track-index="8" style="object-position: 68% 50%;"></video>
+        </div>
+        <div class="kb" id="mt-kb9" data-layout-allow-overflow>
+          <video id="mt-v9" class="clip" src="plans/11-macro-griffes.mp4" playsinline data-has-audio="true" data-volume="0.6" data-start="8.85" data-duration="0.8" data-media-start="3.6" data-track-index="9" style="object-position: 60% 50%;"></video>
+        </div>
+        <div class="kb" id="mt-kb10" data-layout-allow-overflow>
+          <video id="mt-v10" class="clip" src="plans/12-pompon.mp4" playsinline data-has-audio="true" data-volume="0.5" data-start="9.65" data-duration="1.35" data-media-start="1.5" data-track-index="10" style="object-position: 70% 50%;"></video>
+        </div>
+        <div class="kb" id="mt-kb11" data-layout-allow-overflow>
+          <video id="mt-v11" class="clip" src="plans/v1/04-niche.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="11.0" data-duration="1.3" data-media-start="0.5" data-track-index="11" style="object-position: 77% 50%;"></video>
+        </div>
+        <div class="kb" id="mt-kb12" data-layout-allow-overflow>
+          <video id="mt-v12" class="clip" src="plans/v1/03-etage.mp4" playsinline data-has-audio="true" data-volume="0.4" data-start="12.3" data-duration="1.2" data-media-start="2.4" data-track-index="12" style="object-position: 100% 40%;"></video>
+        </div>
+        <div class="kb" id="mt-kb13" data-layout-allow-overflow>
+          <video id="mt-v13" class="clip" src="plans/v1/03-etage.mp4" playsinline data-has-audio="true" data-volume="0.4" data-playback-rate="0.8" data-start="13.5" data-duration="1.2" data-media-start="3.55" data-track-index="13" style="object-position: 100% 40%;"></video>
+        </div>
+        <div class="kb" id="mt-kb14" data-layout-allow-overflow>
+          <video id="mt-v14" class="clip" src="plans/13-regard.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="14.7" data-duration="1.3" data-media-start="3.2" data-track-index="14" style="object-position: 62% 45%;"></video>
+        </div>
+        <div class="kb" id="mt-kb15" data-layout-allow-overflow>
+          <video id="mt-v15" class="clip" src="plans/v1/06-soir.mp4" playsinline data-has-audio="true" data-volume="0.3" data-start="16.0" data-duration="1.3" data-media-start="1.0" data-track-index="15" style="object-position: 100% 45%;"></video>
+        </div>
+        <div class="voile"></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#mt-kb0", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "expo.out" }, 0.0);
+        tl.to("#mt-kb0", { scale: 1.04, duration: 0.75, ease: "none" }, 0.35);
+        tl.fromTo("#mt-kb1", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "power3.out" }, 1.1);
+        tl.to("#mt-kb1", { scale: 1.04, duration: 0.5, ease: "none" }, 1.45);
+        tl.fromTo("#mt-kb2", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "back.out(1.4)" }, 1.95);
+        tl.to("#mt-kb2", { scale: 1.04, duration: 0.55, ease: "none" }, 2.3);
+        tl.fromTo("#mt-kb3", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "circ.out" }, 2.85);
+        tl.to("#mt-kb3", { scale: 1.04, duration: 1.25, ease: "none" }, 3.2);
+        tl.fromTo("#mt-kb4", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "expo.out" }, 4.45);
+        tl.to("#mt-kb4", { scale: 1.04, duration: 0.35, ease: "none" }, 4.8);
+        tl.fromTo("#mt-kb5", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "power3.out" }, 5.15);
+        tl.to("#mt-kb5", { scale: 1.04, duration: 0.35, ease: "none" }, 5.5);
+        tl.fromTo("#mt-kb6", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "back.out(1.4)" }, 5.85);
+        tl.to("#mt-kb6", { scale: 1.04, duration: 0.65, ease: "none" }, 6.2);
+        tl.fromTo("#mt-kb7", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "circ.out" }, 6.85);
+        tl.to("#mt-kb7", { scale: 1.04, duration: 0.85, ease: "none" }, 7.2);
+        tl.fromTo("#mt-kb8", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "expo.out" }, 8.05);
+        tl.to("#mt-kb8", { scale: 1.04, duration: 0.45, ease: "none" }, 8.4);
+        tl.fromTo("#mt-kb9", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "power3.out" }, 8.85);
+        tl.to("#mt-kb9", { scale: 1.04, duration: 0.45, ease: "none" }, 9.2);
+        tl.fromTo("#mt-kb10", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "back.out(1.4)" }, 9.65);
+        tl.to("#mt-kb10", { scale: 1.04, duration: 1.0, ease: "none" }, 10.0);
+        tl.fromTo("#mt-kb11", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "circ.out" }, 11.0);
+        tl.to("#mt-kb11", { scale: 1.04, duration: 0.95, ease: "none" }, 11.35);
+        tl.fromTo("#mt-kb12", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "expo.out" }, 12.3);
+        tl.to("#mt-kb12", { scale: 1.04, duration: 0.85, ease: "none" }, 12.65);
+        tl.fromTo("#mt-kb13", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "power3.out" }, 13.5);
+        tl.to("#mt-kb13", { scale: 1.04, duration: 0.85, ease: "none" }, 13.85);
+        tl.fromTo("#mt-kb14", { scale: 1.14 }, { scale: 1.0, duration: 0.35, ease: "back.out(1.4)" }, 14.7);
+        tl.to("#mt-kb14", { scale: 1.04, duration: 0.95, ease: "none" }, 15.05);
+        tl.fromTo("#mt-kb15", { scale: 1.1 }, { scale: 1.0, duration: 0.35, ease: "circ.out" }, 16.0);
+        tl.to("#mt-kb15", { scale: 1.04, duration: 0.95, ease: "none" }, 16.35);
+        window.__timelines["mt-montage"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template id="st-sous-titres-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#st-sous-titres { position: absolute; inset: 0; overflow: hidden; }
+
+#st-sous-titres { background: transparent; }
+#st-sous-titres .bloc { position: absolute; left: 60px; right: 60px; top: 1060px; display: flex; flex-direction: column; align-items: center; gap: 4px; opacity: 0; }
+#st-sous-titres .ligne { display: block; padding: 6px 26px; border-radius: 18px; background: rgba(43,31,20,0.82); color: #fdfbf7;
+  font-family: "Figtree", sans-serif; font-size: 70px; font-weight: 800; line-height: 1.12; text-align: center; letter-spacing: -0.01em; }
+
+      </style>
+      <div id="st-sous-titres" data-composition-id="st-sous-titres" data-width="1080" data-height="1920" data-duration="17.3">
+        <div class="bloc" id="st-b0"><span class="ligne"><span class="mot" id="st-b0-m0">8</span> <span class="mot" id="st-b0-m1">niveaux</span></span></div>
+        <div class="bloc" id="st-b1"><span class="ligne"><span class="mot" id="st-b1-m0">Il</span> <span class="mot" id="st-b1-m1">grimpe,</span></span></div>
+        <div class="bloc" id="st-b2"><span class="ligne"><span class="mot" id="st-b2-m0">il</span> <span class="mot" id="st-b2-m1">guette,</span></span></div>
+        <div class="bloc" id="st-b3"><span class="ligne"><span class="mot" id="st-b3-m0">il</span> <span class="mot" id="st-b3-m1">règne.</span></span></div>
+        <div class="bloc" id="st-b4"><span class="ligne"><span class="mot" id="st-b4-m0">7</span> <span class="mot" id="st-b4-m1">poteaux</span></span><span class="ligne"><span class="mot" id="st-b4-m2">en</span> <span class="mot" id="st-b4-m3">sisal</span></span></div>
+        <div class="bloc" id="st-b5"><span class="ligne"><span class="mot" id="st-b5-m0">ses</span> <span class="mot" id="st-b5-m1">griffes</span> <span class="mot" id="st-b5-m2">ont</span></span><span class="ligne"><span class="mot" id="st-b5-m3">enfin</span> <span class="mot" id="st-b5-m4">leur</span> <span class="mot" id="st-b5-m5">place</span></span></div>
+        <div class="bloc" id="st-b6"><span class="ligne"><span class="mot" id="st-b6-m0">Un</span> <span class="mot" id="st-b6-m1">pompon</span></span><span class="ligne"><span class="mot" id="st-b6-m2">pour</span> <span class="mot" id="st-b6-m3">jouer,</span></span></div>
+        <div class="bloc" id="st-b7"><span class="ligne"><span class="mot" id="st-b7-m0">2</span> <span class="mot" id="st-b7-m1">niches</span> <span class="mot" id="st-b7-m2">pour</span></span><span class="ligne"><span class="mot" id="st-b7-m3">disparaître.</span></span></div>
+        <div class="bloc" id="st-b8"><span class="ligne"><span class="mot" id="st-b8-m0">une</span> <span class="mot" id="st-b8-m1">fois</span> <span class="mot" id="st-b8-m2">monté</span> <span class="mot" id="st-b8-m3">:</span></span></div>
+        <div class="bloc" id="st-b9"><span class="ligne"><span class="mot" id="st-b9-m0">il</span> <span class="mot" id="st-b9-m1">ose</span></span><span class="ligne"><span class="mot" id="st-b9-m2">tous</span> <span class="mot" id="st-b9-m3">ses</span> <span class="mot" id="st-b9-m4">sauts.</span></span></div>
+        <div class="bloc" id="st-b10"><span class="ligne"><span class="mot" id="st-b10-m0">Lui,</span> <span class="mot" id="st-b10-m1">il</span> <span class="mot" id="st-b10-m2">est</span></span><span class="ligne"><span class="mot" id="st-b10-m3">chez</span> <span class="mot" id="st-b10-m4">lui.</span></span></div>
+        <div class="bloc" id="st-b11"><span class="ligne"><span class="mot" id="st-b11-m0">Et</span> <span class="mot" id="st-b11-m1">ton</span> <span class="mot" id="st-b11-m2">salon</span></span><span class="ligne"><span class="mot" id="st-b11-m3">reste</span> <span class="mot" id="st-b11-m4">beau.</span></span></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#st-b0", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 3.64);
+        tl.set("#st-b0", { opacity: 0 }, 4.6);
+        tl.fromTo("#st-b0-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 3.64);
+        tl.fromTo("#st-b0-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 4.07);
+        tl.fromTo("#st-b1", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 4.6);
+        tl.set("#st-b1", { opacity: 0 }, 5.33);
+        tl.fromTo("#st-b1-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 4.6);
+        tl.fromTo("#st-b1-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 4.92);
+        tl.fromTo("#st-b2", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 5.33);
+        tl.set("#st-b2", { opacity: 0 }, 6.03);
+        tl.fromTo("#st-b2-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 5.33);
+        tl.fromTo("#st-b2-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 5.63);
+        tl.fromTo("#st-b3", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 6.03);
+        tl.set("#st-b3", { opacity: 0 }, 6.89);
+        tl.fromTo("#st-b3-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 6.03);
+        tl.fromTo("#st-b3-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 6.41);
+        tl.fromTo("#st-b4", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 7.02);
+        tl.set("#st-b4", { opacity: 0 }, 8.07);
+        tl.fromTo("#st-b4-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 7.02);
+        tl.fromTo("#st-b4-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 7.26);
+        tl.fromTo("#st-b4-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 7.5);
+        tl.fromTo("#st-b4-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 7.73);
+        tl.fromTo("#st-b5", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 8.07);
+        tl.set("#st-b5", { opacity: 0 }, 9.77);
+        tl.fromTo("#st-b5-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 8.07);
+        tl.fromTo("#st-b5-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 8.34);
+        tl.fromTo("#st-b5-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 8.6);
+        tl.fromTo("#st-b5-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 8.87);
+        tl.fromTo("#st-b5-m4", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 9.14);
+        tl.fromTo("#st-b5-m5", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 9.4);
+        tl.fromTo("#st-b6", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 9.9);
+        tl.set("#st-b6", { opacity: 0 }, 10.92);
+        tl.fromTo("#st-b6-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 9.9);
+        tl.fromTo("#st-b6-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 10.13);
+        tl.fromTo("#st-b6-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 10.36);
+        tl.fromTo("#st-b6-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 10.59);
+        tl.fromTo("#st-b7", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 10.92);
+        tl.set("#st-b7", { opacity: 0 }, 12.27);
+        tl.fromTo("#st-b7-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 10.92);
+        tl.fromTo("#st-b7-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 11.23);
+        tl.fromTo("#st-b7-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 11.54);
+        tl.fromTo("#st-b7-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 11.86);
+        tl.fromTo("#st-b8", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 13.1);
+        tl.set("#st-b8", { opacity: 0 }, 13.63);
+        tl.fromTo("#st-b8-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 13.1);
+        tl.fromTo("#st-b8-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 13.21);
+        tl.fromTo("#st-b8-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 13.31);
+        tl.fromTo("#st-b8-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 13.42);
+        tl.fromTo("#st-b9", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 13.63);
+        tl.set("#st-b9", { opacity: 0 }, 14.82);
+        tl.fromTo("#st-b9-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 13.63);
+        tl.fromTo("#st-b9-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 13.85);
+        tl.fromTo("#st-b9-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 14.07);
+        tl.fromTo("#st-b9-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 14.28);
+        tl.fromTo("#st-b9-m4", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 14.5);
+        tl.fromTo("#st-b10", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 14.82);
+        tl.set("#st-b10", { opacity: 0 }, 16.1);
+        tl.fromTo("#st-b10-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 14.82);
+        tl.fromTo("#st-b10-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 15.06);
+        tl.fromTo("#st-b10-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 15.29);
+        tl.fromTo("#st-b10-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 15.53);
+        tl.fromTo("#st-b10-m4", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 15.76);
+        tl.fromTo("#st-b11", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, 16.1);
+        tl.set("#st-b11", { opacity: 0 }, 17.29);
+        tl.fromTo("#st-b11-m0", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 16.1);
+        tl.fromTo("#st-b11-m1", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 16.32);
+        tl.fromTo("#st-b11-m2", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 16.54);
+        tl.fromTo("#st-b11-m3", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 16.75);
+        tl.fromTo("#st-b11-m4", { color: "#fdfbf7" }, { color: "#f2c9a4", duration: 0.05, ease: "none" }, 16.97);
+        window.__timelines["st-sous-titres"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

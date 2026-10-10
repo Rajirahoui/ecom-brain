@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template id="ch-chiffres-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#ch-chiffres { position: absolute; inset: 0; overflow: hidden; }
+
+#ch-chiffres { background: transparent; }
+#ch-chiffres .tampon { position: absolute; left: 0; right: 0; top: 620px; display: flex; justify-content: center; align-items: baseline; opacity: 0;
+  font-family: "Young Serif", serif; color: #fdfbf7; text-shadow: 0 6px 28px rgba(43,31,20,0.55), 0 2px 4px rgba(43,31,20,0.6); }
+#ch-chiffres .tampon .n { font-size: 250px; line-height: 1; }
+#ch-chiffres .tampon .u { font-size: 110px; margin-left: 14px; color: #f2c9a4; }
+
+      </style>
+      <div id="ch-chiffres" data-composition-id="ch-chiffres" data-width="1080" data-height="1920" data-duration="17.3">
+        <div class="tampon" id="ch-184"><span class="n" id="ch-184-n">184</span><span class="u">cm</span></div>
+        <div class="tampon" id="ch-10"><span class="n">10</span><span class="u">kg</span></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#ch-184", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 2.7);
+        const c = { v: 120 };
+        tl.fromTo(c, { v: 120 }, { v: 184, duration: 0.6, ease: "power2.out", onUpdate: () => { document.getElementById("ch-184-n").textContent = Math.round(c.v); } }, 2.7);
+        tl.to("#ch-184", { opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }, 4.45);
+        tl.fromTo("#ch-10", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 12.46);
+        tl.to("#ch-10", { opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }, 13.52);
+        window.__timelines["ch-chiffres"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

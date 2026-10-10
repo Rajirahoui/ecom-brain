@@ -1,0 +1,5 @@
+snapshots/
+.thumbnails/
+.hyperframes/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template id="fn-fin-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#fn-fin { position: absolute; inset: 0; overflow: hidden; }
+
+#fn-fin { background: #f5efe6; }
+#fn-fin-volet { position: absolute; inset: 0; background: #b4532a; transform-origin: center bottom; }
+#fn-fin-lock { position: absolute; left: 0; right: 0; top: 560px; display: flex; flex-direction: column; align-items: center; }
+#fn-fin-word { font-family: "Young Serif", serif; font-size: 112px; letter-spacing: 0.12em; line-height: 1; display: flex; color: #2b1f14; }
+#fn-fin-word .ch { display: inline-block; }
+#fn-fin-filet { display: block; width: 520px; height: 5px; background: #b4532a; margin: 34px 0 28px; transform-origin: center; }
+#fn-fin-sub { display: block; font-family: "Figtree", sans-serif; font-size: 44px; font-weight: 600; color: #2b1f14; }
+#fn-fin-cta { display: flex; flex-direction: column; align-items: center; margin-top: 90px; }
+#fn-fin-cta .txt { display: block; padding: 26px 56px; border-radius: 999px; background: #2b1f14; color: #fdfbf7; font-family: "Figtree", sans-serif; font-size: 50px; font-weight: 800; }
+#fn-fin-fleche { display: block; width: 70px; height: 70px; margin-top: 26px; }
+
+      </style>
+      <div id="fn-fin" data-composition-id="fn-fin" data-width="1080" data-height="1920" data-duration="2.7">
+        <div id="fn-fin-volet"></div>
+        <div id="fn-fin-lock">
+          <div id="fn-fin-word"><span class="ch">C</span><span class="ch">H</span><span class="ch">A</span><span class="ch">T</span><span class="ch">E</span><span class="ch">L</span><span class="ch">I</span><span class="ch">E</span><span class="ch">R</span><span class="ch">S</span></div>
+          <span id="fn-fin-filet"></span>
+          <span id="fn-fin-sub">L'arbre à chat 184 cm</span>
+          <div id="fn-fin-cta"><span class="txt">Clique juste en dessous</span>
+            <svg id="fn-fin-fleche" viewBox="0 0 24 24" fill="none" stroke="#b4532a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15"/><path d="M5 12l7 7 7-7"/></svg></div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#fn-fin-volet", { scaleY: 1 }, { scaleY: 0, duration: 0.45, ease: "expo.inOut" }, 0);
+        const chs = gsap.utils.toArray("#fn-fin-word .ch");
+        chs.forEach((el, i) => {
+          const m = (chs.length - 1) / 2;
+          tl.fromTo(el, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 0.2 + i * 0.03);
+        });
+        tl.fromTo("#fn-fin-filet", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power3.out" }, 0.5);
+        tl.fromTo("#fn-fin-sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "circ.out" }, 0.6);
+        tl.fromTo("#fn-fin-cta", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 0.75);
+        tl.fromTo("#fn-fin-fleche", { y: 0 }, { y: 18, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 4 }, 1.1);
+        window.__timelines["fn-fin"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

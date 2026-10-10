@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr" data-composition-variables='[{"id": "accroche", "type": "string", "label": "Texte de l accroche", "default": "Un arbre à chat qui ne gâche pas ton salon"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+      body { margin: 0; background: #2b1f14; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #2b1f14; }
+      [data-composition-id="main"] > div[data-composition-src] { position: absolute; inset: 0; }
+      #accroche { position: absolute; left: 70px; right: 70px; top: 600px; display: flex; justify-content: center; opacity: 0; }
+      #accroche span { display: block; max-width: 940px; padding: 22px 34px; border-radius: 24px; background: #fdfbf7; color: #2b1f14;
+        font-family: "Figtree", sans-serif; font-size: 66px; font-weight: 800; line-height: 1.1; text-align: center; letter-spacing: -0.015em;
+        box-shadow: 0 10px 40px rgba(43,31,20,0.35); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20.0" data-width="1080" data-height="1920">
+      <div id="el-mt-montage" data-composition-id="mt-montage" data-composition-src="compositions/mt-montage.html" data-start="0" data-duration="17.35" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="el-ch-chiffres" data-composition-id="ch-chiffres" data-composition-src="compositions/ch-chiffres.html" data-start="0" data-duration="17.3" data-track-index="3" data-width="1080" data-height="1920"></div>
+      <div id="el-st-sous-titres" data-composition-id="st-sous-titres" data-composition-src="compositions/st-sous-titres.html" data-start="0" data-duration="17.3" data-track-index="4" data-width="1080" data-height="1920"></div>
+      <div id="el-fn-fin" data-composition-id="fn-fin" data-composition-src="compositions/fn-fin.html" data-start="17.3" data-duration="2.7" data-track-index="2" data-width="1080" data-height="1920"></div>
+      <div id="accroche" class="clip" data-start="0" data-duration="2.72" data-track-index="5"><span id="accroche-txt">Un arbre à chat qui ne gâche pas ton salon</span></div>
+      <audio id="voix" src="audio/voix.wav" data-start="0" data-duration="19.2" data-track-index="30" data-volume="1"></audio>
+      <audio id="souffle1" src="audio/souffle.wav" data-start="0.98" data-duration="0.4" data-track-index="41" data-volume="0.28"></audio>
+      <audio id="souffle2" src="audio/souffle.wav" data-start="1.83" data-duration="0.4" data-track-index="42" data-volume="0.28"></audio>
+      <audio id="souffle3" src="audio/souffle.wav" data-start="2.73" data-duration="0.4" data-track-index="43" data-volume="0.28"></audio>
+      <audio id="souffle4" src="audio/souffle.wav" data-start="4.33" data-duration="0.4" data-track-index="44" data-volume="0.28"></audio>
+      <audio id="souffle5" src="audio/souffle.wav" data-start="5.03" data-duration="0.4" data-track-index="45" data-volume="0.28"></audio>
+      <audio id="souffle6" src="audio/souffle.wav" data-start="5.73" data-duration="0.4" data-track-index="46" data-volume="0.28"></audio>
+      <audio id="souffle7" src="audio/souffle.wav" data-start="6.73" data-duration="0.4" data-track-index="47" data-volume="0.28"></audio>
+      <audio id="souffle8" src="audio/souffle.wav" data-start="7.93" data-duration="0.4" data-track-index="48" data-volume="0.28"></audio>
+      <audio id="souffle9" src="audio/souffle.wav" data-start="8.73" data-duration="0.4" data-track-index="49" data-volume="0.28"></audio>
+      <audio id="souffle10" src="audio/souffle.wav" data-start="9.53" data-duration="0.4" data-track-index="50" data-volume="0.28"></audio>
+      <audio id="souffle11" src="audio/souffle.wav" data-start="10.88" data-duration="0.4" data-track-index="51" data-volume="0.28"></audio>
+      <audio id="souffle12" src="audio/souffle.wav" data-start="12.18" data-duration="0.4" data-track-index="52" data-volume="0.28"></audio>
+      <audio id="souffle13" src="audio/souffle.wav" data-start="13.38" data-duration="0.4" data-track-index="53" data-volume="0.28"></audio>
+      <audio id="souffle14" src="audio/souffle.wav" data-start="14.58" data-duration="0.4" data-track-index="54" data-volume="0.28"></audio>
+      <audio id="souffle15" src="audio/souffle.wav" data-start="15.88" data-duration="0.4" data-track-index="55" data-volume="0.28"></audio>
+      <audio id="souffle-fin" src="audio/souffle-long.wav" data-start="17.1" data-duration="0.7" data-track-index="60" data-volume="0.4"></audio>
+      <audio id="pop184" src="audio/pop.wav" data-start="2.7" data-duration="0.12" data-track-index="61" data-volume="0.5"></audio>
+      <audio id="pop10" src="audio/pop.wav" data-start="12.46" data-duration="0.12" data-track-index="62" data-volume="0.5"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const v = (window.__hyperframes && window.__hyperframes.getVariables) ? window.__hyperframes.getVariables() : {};
+      if (v.accroche) document.getElementById("accroche-txt").textContent = v.accroche;
+      tl.fromTo("#accroche-txt", { scale: 0.7, rotation: -3 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.5)" }, 0.05);
+      tl.fromTo("#accroche", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.05);
+      tl.to("#accroche", { opacity: 0, duration: 0.12, ease: "power2.in" }, 2.56);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
