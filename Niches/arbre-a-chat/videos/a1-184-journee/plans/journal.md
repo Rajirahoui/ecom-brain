@@ -2,8 +2,12 @@
 
 | Plan | Modèle | Coût | Fidélité (min) | Défauts vus | Verdict |
 |---|---|---|---|---|---|
-| 02-sisal | i2v-kling-v3-pro, 5 s, 1080p | 0,706 $ | 0,802 sur 121 images | bout de queue noire en bas à gauche à partir de 2 s, hors du cadre 9:16 ; caméra qui glisse un peu malgré « static camera » ; son de griffes ajouté par Kling (-27 dB en moyenne) | en attente de Raji |
+| 02-sisal | i2v-kling-v3-pro, 5 s, 1080p | 0,706 $ | 0,771 (recalé) | bout de queue noire en bas à gauche à partir de 2 s, hors du cadre 9:16 ; caméra qui glisse un peu malgré « static camera » ; son de griffes ajouté par Kling (-27 dB en moyenne) | retenu par Raji le 10/10 |
 
-Prompt 02-sisal : « The tabby cat keeps scratching the sisal post with both front paws, natural feline motion, claws gripping the rope, ears and whiskers moving, soft warm morning light, static camera, shallow depth of field, photorealistic. No people, no hands. The cat tree, the sisal post and the platform stay exactly the same shape. »
+| 01-matin | i2v-kling-v3-pro, 5 s | 0,706 $ | 0,902 (recalé ; 0,522 avant recalage, à cause de l'avancée de caméra) | aucun | retenu |
+| 03-etage | i2v-kling-v3-pro, 5 s | 0,706 $ | 0,827 | le chat plonge tête la première vers un étage plus bas, corps sombre par le flou de mouvement ; geste crédible | retenu |
+| 04-niche | i2v-kling-v3-pro, 5 s | 0,706 $ | 0,916 | aucun ; clignement et tête vers la fenêtre | retenu |
+| 06-soir | i2v-kling-v3-pro, 5 s | 0,706 $ | 0,956 (recalé ; 0,519 avant, à cause du recul de caméra) | taches de lumière dorée sur le mur, voulues | retenu |
 
-Sortie : 1440 × 1440, 24 i/s, 5,04 s, avec une piste audio.
+Total vidéo : 3,53 $ pour 5 plans. Sorties : 1440 × 1440, 24 i/s, 5 s, avec une piste son générée par Kling.
+Les prompts complets sont dans l'historique Flora du projet « Chateliers, Reels journée en hauteur ».
