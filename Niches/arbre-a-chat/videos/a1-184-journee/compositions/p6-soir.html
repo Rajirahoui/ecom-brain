@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template id="p6-soir-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#p6-soir { position: absolute; inset: 0; overflow: hidden; background: #f5efe6; color: #2b1f14; font-family: "Figtree", sans-serif; }
+#p6-soir .serif { font-family: "Young Serif", serif; font-weight: 400; }
+#p6-soir .cadre { position: absolute; inset: 0; overflow: hidden; }
+#p6-soir .kb { position: absolute; inset: 0; width: 100%; height: 100%; }
+#p6-soir .kb video { display: block; width: 100%; height: 100%; object-fit: cover; }
+#p6-soir .grain { position: absolute; inset: -40px; opacity: 0.12; background-image: radial-gradient(rgba(43,31,20,0.5) 1px, transparent 1px); background-size: 5px 5px; mix-blend-mode: multiply; }
+#p6-soir .voile { position: absolute; left: 0; right: 0; bottom: 0; height: 760px; background: linear-gradient(0deg, rgba(43,31,20,0.55) 0%, rgba(43,31,20,0) 100%); }
+#p6-soir .kb video { object-position: 100% 45%; }
+      </style>
+      <div id="p6-soir" data-composition-id="p6-soir" data-width="1080" data-height="1920" data-duration="4.6">
+        <div class="cadre"><div class="kb" id="p6-soir-kb" data-layout-allow-overflow>
+          <video id="p6-soir-video" class="clip" src="plans/06-soir.mp4" playsinline data-has-audio="true" data-start="0" data-duration="4.6" data-media-start="0.4" data-volume="0.9" data-track-index="4"></video>
+        </div></div>
+        <div class="voile"></div>
+        <div class="grain"></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        window.__timelines["p6-soir"] = tl;
+      </script>
+    </template>
+  </body>
+</html>
