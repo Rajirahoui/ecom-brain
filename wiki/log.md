@@ -120,3 +120,5 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 
 
 ## [2026-10-10] ingest | Motion design avec Claude Opus 5.5, Maxence Tison (vidéo YouTube 23 min, 1 page source, 5 claims) | Claude écrit le code, HyperFrames (HeyGen) ou Remotion rendent le MP4, voix Google via Flora MCP. Trois méthodes : prompt seul, captures à animer, vidéo de référence. Opus 5.5 jugé devant Fable 5.1 et GPT-6 Astra sur un essai unique. Contradiction avec le gate HALAL : le script généré invente des chiffres. Hook : créas vidéo arbre-a-chat. Outils installés le même jour (Flora plugin, Node 22). `/concept-extract` non lancé.
+
+## [2026-10-10] ingest | Méthode e-com en 4 étapes, Khalil @princedebali (TikTok 5 min 32 s, 1 page source, 9 claims) | TrendTrack 40-50 pubs actives depuis 2-3 semaines, page produit 80/20, créas concurrentes clonées et traduites, test CBO broad 80-100 €/j, diagnostic 2×2 campagne × Shopify. Contradictions consignées avec Règle de coupe (1,5× vs 3-4×), Qamar 062 (ABO vs CBO) et Critères produit winner (trafic zéro). Transcript passé par le format h264 : les formats h265 TikTok n'ont pas d'audio.

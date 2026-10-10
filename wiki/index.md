@@ -15,6 +15,10 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**Méthode e-com TikTok** (ingest du 2026-10-10) : une méthode dropshipping complète en 5 min, lue contre le corpus Qamar et le gate HALAL.
+
+- [[wiki/sources/2026-10-10-princedebali-methode-ecom-4-etapes|Méthode e-com en 4 étapes (Khalil, @princedebali)]] : produit validé à **40-50 pubs actives depuis 2-3 semaines** sur TrendTrack · page produit = 80/20, carrousel une image un argument · pubs et fiche alignées · test **CBO broad 80-100 €/j, 6-10 créas**, verdict à 3-4× le prix · ⭐ **diagnostic 2×2 campagne × ventes Shopify** · ⚠️ clonage des pubs concurrentes contraire au gate HALAL.
+
 **Motion design par code** (ingest du 2026-10-10) : premier outillage vidéo du vault.
 
 - [[wiki/sources/2026-10-07-motion-design-claude-opus-hyperframes|Motion design avec Claude Opus 5.5 (Maxence Tison)]] : Claude écrit le code, **HyperFrames** ou **Remotion** rendent le MP4, voix Google via **Flora MCP** · 3 méthodes (prompt, captures, vidéo de référence) · Opus 5.5 devant Fable 5.1 sur un essai · ⚠️ le script généré invente des chiffres, gate HALAL à appliquer.
