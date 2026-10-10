@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template id="s1-salon-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#s1-salon { position: absolute; inset: 0; overflow: hidden; background: #f5efe6; color: #2b1f14; font-family: "Figtree", sans-serif; }
+#s1-salon .serif { font-family: "Young Serif", serif; font-weight: 400; }
+#s1-salon .photo { position: absolute; inset: 0; overflow: hidden; }
+#s1-salon .photo-inner { position: absolute; inset: 0; width: 100%; height: 100%; }
+#s1-salon .photo-inner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#s1-salon .grain { position: absolute; inset: -40px; opacity: 0.16; background-image: radial-gradient(rgba(43,31,20,0.5) 1px, transparent 1px); background-size: 5px 5px; mix-blend-mode: multiply; }
+#s1-salon .kicker { display: block; font-weight: 600; font-size: 28px; letter-spacing: 0.22em; text-transform: uppercase; color: #b4532a; }
+
+#s1-salon-photo img { object-position: 100% 50%; }
+#s1-salon-kb { transform-origin: 70% 30%; }
+#s1-salon-veil { position: absolute; left: 0; right: 0; bottom: 0; height: 1300px; background: linear-gradient(0deg, rgba(245,239,230,0.96) 0%, rgba(245,239,230,0.9) 52%, rgba(245,239,230,0) 100%); }
+#s1-salon-copy { position: absolute; left: 84px; right: 84px; top: 1010px; }
+#s1-salon-kicker { margin-bottom: 34px; }
+#s1-salon-title { font-size: 104px; line-height: 1.04; letter-spacing: -0.01em; }
+#s1-salon .line { display: block; overflow: hidden; padding-bottom: 16px; }
+#s1-salon .line-in { display: block; }
+#s1-salon-rule { display: block; width: 180px; height: 6px; margin-top: 44px; background: #b4532a; transform-origin: left center; }
+
+      </style>
+      <div data-hf-id="hf-gjpo" id="s1-salon" data-composition-id="s1-salon" data-width="1080" data-height="1920" data-duration="3.2">
+
+        <div data-hf-id="hf-i0i9" id="s1-salon-photo" class="photo"><div data-hf-id="hf-p1ny" class="photo-inner" data-layout-allow-overflow="" id="s1-salon-kb"><img data-hf-id="hf-m8k9" src="assets/img/02-salon.jpg" alt="Arbre à chat beige dans un salon, chat couché au sommet"></div></div>
+        <div data-hf-id="hf-mdrm" id="s1-salon-veil"></div>
+        <div data-hf-id="hf-y98l" id="s1-salon-copy">
+          <span data-hf-id="hf-ha30" class="kicker" id="s1-salon-kicker">Arbre à chat · 184 cm</span>
+          <h1 data-hf-id="hf-nlw6" id="s1-salon-title" class="serif">
+            <span data-hf-id="hf-6c9z" class="line"><span data-hf-id="hf-sjhq" class="line-in">Assez beau pour</span></span>
+            <span data-hf-id="hf-tvt3" class="line"><span data-hf-id="hf-8dmk" class="line-in">rester dans</span></span>
+            <span data-hf-id="hf-thi2" class="line"><span data-hf-id="hf-6lmf" class="line-in">le salon.</span></span>
+          </h1>
+          <span data-hf-id="hf-zf4l" id="s1-salon-rule"></span>
+        </div>
+        <div data-hf-id="hf-h60x" class="grain"></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#s1-salon-kb", { scale: 1.0 }, { scale: 1.09, duration: 3.2, ease: "none" }, 0);
+        tl.fromTo("#s1-salon-kicker", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.7, ease: "expo.out" }, 0.15);
+        tl.fromTo("#s1-salon .line-in", { yPercent: 110 }, { yPercent: 0, duration: 0.75, ease: "power4.out", stagger: 0.12 }, 0.3);
+        tl.fromTo("#s1-salon-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 1.0);
+        tl.to("#s1-salon-copy", { y: 30, opacity: 0, duration: 0.3, ease: "power2.in" }, 2.85);
+        window.__timelines["s1-salon"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

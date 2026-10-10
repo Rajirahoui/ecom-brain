@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template id="s4-fin-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#s4-fin { position: absolute; inset: 0; overflow: hidden; background: #f5efe6; color: #2b1f14; font-family: "Figtree", sans-serif; }
+#s4-fin .serif { font-family: "Young Serif", serif; font-weight: 400; }
+#s4-fin .photo { position: absolute; inset: 0; overflow: hidden; }
+#s4-fin .photo-inner { position: absolute; inset: 0; width: 100%; height: 100%; }
+#s4-fin .photo-inner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#s4-fin .grain { position: absolute; inset: -40px; opacity: 0.16; background-image: radial-gradient(rgba(43,31,20,0.5) 1px, transparent 1px); background-size: 5px 5px; mix-blend-mode: multiply; }
+#s4-fin .kicker { display: block; font-weight: 600; font-size: 28px; letter-spacing: 0.22em; text-transform: uppercase; color: #b4532a; }
+
+#s4-fin { background: #fdfbf7; }
+#s4-fin-pack { position: absolute; left: 140px; top: 200px; width: 800px; height: 900px; mix-blend-mode: multiply; }
+#s4-fin-pack img { display: block; width: 100%; height: 100%; object-fit: contain; }
+#s4-fin-lock { position: absolute; left: 0; right: 0; top: 1130px; display: flex; flex-direction: column; align-items: center; }
+#s4-fin-word { font-size: 112px; letter-spacing: 0.12em; line-height: 1; display: flex; }
+#s4-fin-word .ch { display: inline-block; }
+#s4-fin-rule { display: block; width: 520px; height: 5px; background: #b4532a; margin: 34px 0 30px; transform-origin: center; }
+#s4-fin-sub { display: block; font-size: 40px; font-weight: 500; }
+#s4-fin-cta { display: block; margin-top: 54px; padding: 28px 64px; border-radius: 999px; background: #2b1f14; color: #fdfbf7; font-size: 40px; font-weight: 600; letter-spacing: 0.02em; }
+
+      </style>
+      <div data-hf-id="hf-k988" id="s4-fin" data-composition-id="s4-fin" data-width="1080" data-height="1920" data-duration="3.4">
+
+        <div data-hf-id="hf-0qha" id="s4-fin-pack"><img data-hf-id="hf-905h" src="assets/img/01-packshot.jpg" alt="Arbre à chat 184 cm"></div>
+        <div data-hf-id="hf-nfw8" id="s4-fin-lock">
+          <div data-hf-id="hf-dtk5" id="s4-fin-word" class="serif"><span data-hf-id="hf-yx6t" class="ch">C</span><span data-hf-id="hf-wxno" class="ch">H</span><span data-hf-id="hf-zpsv" class="ch">A</span><span data-hf-id="hf-vcfk" class="ch">T</span><span data-hf-id="hf-1b0z" class="ch">E</span><span data-hf-id="hf-yivs" class="ch">L</span><span data-hf-id="hf-wjcn" class="ch">I</span><span data-hf-id="hf-dg8j" class="ch">E</span><span data-hf-id="hf-syle" class="ch">R</span><span data-hf-id="hf-skad" class="ch">S</span></div>
+          <span data-hf-id="hf-byo2" id="s4-fin-rule"></span>
+          <span data-hf-id="hf-8d3c" id="s4-fin-sub">L'arbre à chat 184 cm</span>
+          <span data-hf-id="hf-hbyf" id="s4-fin-cta">chateliers.com</span>
+        </div>
+        <div data-hf-id="hf-h60x" class="grain"></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#s4-fin-pack", { opacity: 0, y: 60, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.9, ease: "expo.out" }, 0.1);
+        const chs = gsap.utils.toArray("#s4-fin-word .ch");
+        chs.forEach((el, i) => {
+          const spread = (i - (chs.length - 1) / 2) * 14;
+          tl.fromTo(el, { opacity: 0, x: spread }, { opacity: 1, x: 0, duration: 0.9, ease: "power3.out" }, 0.4 + Math.abs(i - (chs.length - 1) / 2) * 0.03);
+        });
+        tl.fromTo("#s4-fin-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 0.9);
+        tl.fromTo("#s4-fin-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "circ.out" }, 1.15);
+        tl.fromTo("#s4-fin-cta", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.8)" }, 1.45);
+        tl.to("#s4-fin-pack", { y: -14, duration: 2.2, ease: "sine.inOut" }, 1.0);
+        window.__timelines["s4-fin"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

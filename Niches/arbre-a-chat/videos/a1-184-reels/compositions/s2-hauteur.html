@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template id="s2-hauteur-template">
+      <style>
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+
+#s2-hauteur { position: absolute; inset: 0; overflow: hidden; background: #f5efe6; color: #2b1f14; font-family: "Figtree", sans-serif; }
+#s2-hauteur .serif { font-family: "Young Serif", serif; font-weight: 400; }
+#s2-hauteur .photo { position: absolute; inset: 0; overflow: hidden; }
+#s2-hauteur .photo-inner { position: absolute; inset: 0; width: 100%; height: 100%; }
+#s2-hauteur .photo-inner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#s2-hauteur .grain { position: absolute; inset: -40px; opacity: 0.16; background-image: radial-gradient(rgba(43,31,20,0.5) 1px, transparent 1px); background-size: 5px 5px; mix-blend-mode: multiply; }
+#s2-hauteur .kicker { display: block; font-weight: 600; font-size: 28px; letter-spacing: 0.22em; text-transform: uppercase; color: #b4532a; }
+
+#s2-hauteur-ghost { position: absolute; left: -40px; bottom: 300px; font-size: 640px; line-height: 1; color: #ede4d3; white-space: nowrap; }
+#s2-hauteur-pack { position: absolute; right: -40px; top: 640px; width: 820px; height: 900px; mix-blend-mode: multiply; }
+#s2-hauteur-pack img { display: block; width: 100%; height: 100%; object-fit: contain; }
+#s2-hauteur-ruler { position: absolute; left: 96px; top: 330px; width: 6px; height: 1180px; background: #2b1f14; transform-origin: center bottom; }
+#s2-hauteur .tick { position: absolute; left: 96px; width: 40px; height: 4px; background: #2b1f14; transform-origin: left center; }
+#s2-hauteur-copy { position: absolute; left: 170px; top: 300px; }
+#s2-hauteur-num { font-size: 270px; line-height: 0.9; letter-spacing: -0.02em; display: flex; align-items: baseline; }
+#s2-hauteur-num .unit { font-size: 96px; margin-left: 18px; color: #b4532a; }
+#s2-hauteur-label { display: block; margin-top: 26px; font-size: 40px; font-weight: 500; }
+
+      </style>
+      <div data-hf-id="hf-f29m" id="s2-hauteur" data-composition-id="s2-hauteur" data-width="1080" data-height="1920" data-duration="3.8">
+
+        <div data-hf-id="hf-lrof" id="s2-hauteur-ghost" class="serif" aria-hidden="true" data-layout-allow-occlusion="" data-layout-allow-overflow="" data-contrast-ignore="">184</div>
+        <div data-hf-id="hf-hcp4" id="s2-hauteur-pack" data-layout-allow-overflow=""><img data-hf-id="hf-x39w" src="assets/img/01-packshot.jpg" alt="Arbre à chat 184 cm, vue produit"></div>
+        <div data-hf-id="hf-fux0" id="s2-hauteur-ruler"></div>
+        <div data-hf-id="hf-9fhy" class="tick" style="top: 330px"></div>
+        <div data-hf-id="hf-t47p" class="tick" style="top: 625px"></div>
+        <div data-hf-id="hf-s5vn" class="tick" style="top: 920px"></div>
+        <div data-hf-id="hf-4kyj" class="tick" style="top: 1215px"></div>
+        <div data-hf-id="hf-k3tc" class="tick" style="top: 1506px"></div>
+        <div data-hf-id="hf-zqw7" id="s2-hauteur-copy">
+          <div data-hf-id="hf-qj9g" id="s2-hauteur-num" class="serif"><span data-hf-id="hf-y0dq" id="s2-hauteur-count">0</span><span data-hf-id="hf-8hf7" class="unit">cm</span></div>
+          <span data-hf-id="hf-m9tk" id="s2-hauteur-label">de hauteur, huit niveaux</span>
+        </div>
+        <div data-hf-id="hf-h60x" class="grain"></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#s2-hauteur-ruler", { scaleY: 0 }, { scaleY: 1, duration: 1.3, ease: "power3.inOut" }, 0.15);
+        tl.fromTo("#s2-hauteur .tick", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "back.out(2)", stagger: { each: 0.18, from: "end" } }, 0.3);
+        tl.fromTo("#s2-hauteur-pack", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.9, ease: "expo.out" }, 0.1);
+        tl.fromTo("#s2-hauteur-ghost", { x: 0 }, { x: -90, duration: 3.8, ease: "sine.inOut" }, 0);
+        const counter = { v: 0 };
+        tl.fromTo(counter, { v: 0 }, { v: 184, duration: 1.3, ease: "power2.out",
+          onUpdate: () => { document.getElementById("s2-hauteur-count").textContent = Math.round(counter.v); } }, 0.2);
+        tl.fromTo("#s2-hauteur-num", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.15);
+        tl.fromTo("#s2-hauteur-label", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "circ.out" }, 1.4);
+        tl.to("#s2-hauteur-pack", { scale: 1.04, duration: 2.0, ease: "sine.inOut" }, 1.7);
+        window.__timelines["s2-hauteur"] = tl;
+      </script>
+    </template>
+  </body>
+</html>
