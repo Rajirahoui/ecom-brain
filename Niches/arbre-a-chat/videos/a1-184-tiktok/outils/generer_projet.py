@@ -206,7 +206,7 @@ host = f"""<!doctype html>
       [data-composition-id="main"] > div[data-composition-src] {{ position: absolute; inset: 0; }}
       #accroche {{ position: absolute; left: 70px; right: 70px; top: 600px; display: flex; justify-content: center; opacity: 0; }}
       #accroche span {{ display: block; max-width: 940px; padding: 22px 34px; border-radius: 24px; background: #fdfbf7; color: #2b1f14;
-        font-family: "Figtree", sans-serif; font-size: 66px; font-weight: 800; line-height: 1.1; text-align: center; letter-spacing: -0.015em;
+        font-family: "Figtree", sans-serif; font-size: 66px; font-weight: 800; line-height: 1.1; text-align: center; letter-spacing: -0.015em; text-wrap: balance;
         box-shadow: 0 10px 40px rgba(43,31,20,0.35); }}
     </style>
   </head>

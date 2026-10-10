@@ -39,6 +39,8 @@ tags: [ecom, niche]
 - [[Carrousel AMT0279BG]] — 12 slides générées le 29/08, gate passé
 - [[Carrousel A1 184 cm]] — 10 slides générées le 30/08, gate passé, en ligne
 - Vidéo Reels A1 184 cm (`videos/a1-184-reels/renders/a1-184-reels-15s.mp4`) : 15 s, 9:16, muette, HyperFrames, rendue le 2026-10-10. Premier test motion design, pas encore diffusée.
+- Reels « une journée en hauteur » (`videos/a1-184-journee/renders/a1-184-journee.mp4`) : 28 s, chat animé par Kling via Flora, voix posée, rendu le 2026-10-10 ; jugé trop lent pour TikTok, gardé.
+- Reels TikTok V2 (`videos/a1-184-tiktok/renders/a1-184-tiktok-A|B|C.mp4`) : 20 s, 16 plans, voix énergique, 3 accroches à tester, rendu le 2026-10-10. Pas encore diffusé.
 - `assets/chat-g4-souris/` — 5 slides le 30/08, en ligne
 - `assets/chat-m2-parcours5/` — 6 slides le 30/08, en ligne
 - `assets/chat-b1-herbe/` — 4 slides le 30/08, en ligne
