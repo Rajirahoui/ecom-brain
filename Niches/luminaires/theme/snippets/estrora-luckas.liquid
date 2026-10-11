@@ -1,0 +1,86 @@
+{%- comment -%}
+  Luckas, l'assistant du chat (2026-10-11), sur les fiches produit seulement : theme.liquid ne le rend que si
+  template.name == 'product'. Le moteur (assets/luckas.js) et la base (assets/luckas-base.json) se chargent
+  au premier clic. Aucun cookie, aucun appel extérieur, historique en sessionStorage pour la visite.
+  Le bouton « Envoyer » reprend le style de .estrora-buy__cta : un seul style de bouton plein sur le store.
+  L'onglet se cache sous le bandeau cookies (.e-ck[data-ouvert]) et monte au-dessus de la barre d'achat
+  collante (.estrora-barre, 80 px, visible jusqu'à 1000 px de large).
+  Spec : docs/superpowers/specs/2026-10-11-luckas-assistant-estrora-design.md
+{%- endcomment -%}
+{%- if template.name == 'product' -%}
+  <script type="application/json" data-lk-page>{"handle":{{ product.handle | json }}{%- if product.selected_or_first_available_variant.price > 0 -%},"prix":{{ product.selected_or_first_available_variant.price | money | json }}{%- endif -%}}</script>
+{%- endif -%}
+<style>
+  .e-lk-onglet { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40;
+    padding: 12px 16px; border: 1px solid var(--e-texte, #241F19); border-radius: 0; cursor: pointer;
+    background: #FAF6EF; color: var(--e-texte, #241F19); font-family: var(--e-sans, sans-serif); font-size: 14px; letter-spacing: .04em; }
+  @media (max-width: 1000px) {
+    html:has(.estrora-barre:not([hidden])) .e-lk-onglet { bottom: calc(80px + 12px + env(safe-area-inset-bottom)); }
+  }
+  .e-lk { position: fixed; right: 16px; bottom: 16px; z-index: 70; width: min(380px, calc(100vw - 32px)); height: min(560px, calc(100dvh - 32px));
+    display: flex; flex-direction: column; background: #FAF6EF; color: var(--e-texte, #241F19);
+    border: 1px solid var(--e-trait, #E6DED1); border-radius: 0; font-family: var(--e-sans, sans-serif); }
+  .e-lk[hidden], .e-lk-onglet[hidden] { display: none; }
+  .e-lk__tete { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--e-trait, #E6DED1); }
+  .e-lk__nom { margin: 0; font-family: var(--e-serif, serif); font-size: 18px; }
+  .e-lk__statut { margin: 2px 0 0; font-size: 12px; opacity: .6; }
+  .e-lk__fermer { margin-left: auto; padding: 4px 8px; background: none; border: 0; font-size: 22px; line-height: 1; cursor: pointer; color: inherit; }
+  .e-lk__fil { flex: 1; overflow-y: auto; list-style: none; margin: 0; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .e-lk__msg { max-width: 85%; padding: 10px 12px; font-size: 14.5px; line-height: 1.5; border: 1px solid var(--e-trait, #E6DED1); border-radius: 0; overflow-wrap: anywhere; }
+  .e-lk__msg--client { align-self: flex-end; background: rgba(36, 31, 25, .05); }
+  .e-lk__msg--luckas { align-self: flex-start; background: #fff; }
+  .e-lk__msg a { color: inherit; text-decoration: underline; }
+  .e-lk__frappe { margin: 0 16px 10px; font-size: 13px; opacity: .6; }
+  .e-lk__saisie { display: flex; border-top: 1px solid var(--e-trait, #E6DED1); }
+  .e-lk__saisie input { flex: 1; min-width: 0; border: 0; border-radius: 0; padding: 0 16px; height: 52px; font: inherit; font-size: 16px; background: #fff; color: inherit; }
+  .e-lk__envoyer { height: 52px; padding: 0 18px; border: none; border-radius: 0; cursor: pointer; background: var(--e-texte, #241F19); color: #FAF6EF;
+    font-family: var(--e-sans, sans-serif); font-size: 14.5px; letter-spacing: .05em; transition: background .25s ease; }
+  .e-lk__envoyer:hover { background: #3E362B; }
+  @media (max-width: 749px) {
+    .e-lk { right: 0; bottom: 0; width: 100vw; height: 100dvh; border: 0; }
+  }
+</style>
+<button type="button" class="e-lk-onglet" data-lk-ouvrir aria-haspopup="dialog" hidden>Une question ?</button>
+<div class="e-lk" role="dialog" aria-modal="false" aria-labelledby="e-lk-nom" data-lk hidden>
+  <div class="e-lk__tete">
+    <div><p class="e-lk__nom" id="e-lk-nom">Luckas</p><p class="e-lk__statut">assistant virtuel</p></div>
+    <button type="button" class="e-lk__fermer" data-lk-fermer aria-label="Fermer la conversation">×</button>
+  </div>
+  <ol class="e-lk__fil" data-lk-fil aria-live="polite"></ol>
+  <p class="e-lk__frappe" data-lk-frappe hidden>Luckas écrit…</p>
+  <form class="e-lk__saisie" data-lk-form>
+    <label class="visually-hidden" for="e-lk-champ">Votre message</label>
+    <input id="e-lk-champ" data-lk-champ autocomplete="off" maxlength="500" placeholder="Écrivez votre message">
+    <button type="submit" class="e-lk__envoyer">Envoyer</button>
+  </form>
+</div>
+<script>
+  (function () {
+    var onglet = document.querySelector('[data-lk-ouvrir]');
+    var boite = document.querySelector('[data-lk]');
+    if (!onglet || !boite) return;
+    var pret = null;
+    function majOnglet() { onglet.hidden = !!document.querySelector('.e-ck[data-ouvert]') || !boite.hidden; }
+    new MutationObserver(majOnglet).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['data-ouvert'] });
+    majOnglet();
+    function charger() {
+      if (pret) return pret;
+      var page = document.querySelector('[data-lk-page]');
+      pret = Promise.all([
+        new Promise(function (ok, ko) {
+          var s = document.createElement('script');
+          s.src = {{ 'luckas.js' | asset_url | json }}; s.onload = ok; s.onerror = ko; document.head.appendChild(s);
+        }),
+        fetch({{ 'luckas-base.json' | asset_url | json }}).then(function (r) { return r.json(); })
+      ]).then(function (res) {
+        window.Luckas.demarrer({ racine: boite, base: res[1], produitPage: page ? JSON.parse(page.textContent) : null });
+      });
+      return pret;
+    }
+    function ouvrir() { boite.hidden = false; majOnglet(); charger(); boite.querySelector('[data-lk-champ]').focus(); }
+    function fermer() { boite.hidden = true; majOnglet(); onglet.focus(); }
+    onglet.addEventListener('click', ouvrir);
+    boite.querySelector('[data-lk-fermer]').addEventListener('click', fermer);
+    boite.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
+  })();
+</script>
