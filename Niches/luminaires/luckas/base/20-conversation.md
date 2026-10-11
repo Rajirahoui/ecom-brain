@@ -32,7 +32,7 @@ tags: [luckas]
 - comment allez vous
 - la forme ?
 - quoi de neuf
-- bien et toi ?
+- et vous ça va
 > Très bien, merci. Que puis-je faire pour vous ?
 > Tout va bien, merci de demander. Quelle est votre question ?
 
@@ -66,6 +66,8 @@ tags: [luckas]
 - bonne fin de journée
 - bon weekend
 - c'est tout merci au revoir
+- à une prochaine fois
+- on se reparle plus tard
 > Au revoir, et bonne journée.
 > À bientôt sur Estrora.
 > Bonne journée à vous.
@@ -107,13 +109,16 @@ tags: [luckas]
 - je parle à une IA ?
 - t'es une intelligence artificielle
 - vous êtes humain ?
-- c'est une vraie personne
 - il y a quelqu'un derrière ?
 - t'es une machine
 - c'est automatique ?
 - tu es réel
 - c'est un programme qui répond
 - vous êtes une personne ou un robot
+- derrière l'écran c'est une personne ?
+- une personne réelle me répond ?
+- je discute avec un programme ?
+- qui me répond, un robot ?
 > Je suis Luckas, l'assistant virtuel d'Estrora. Je réponds tout de suite aux questions courantes, et l'équipe prend le relais à contact@estrora.com, sous 24 h ouvrées.
 > Je suis l'assistant virtuel d'Estrora. Pour parler à quelqu'un de l'équipe, écrivez à contact@estrora.com : nous répondons sous 24 h ouvrées.
 
@@ -126,9 +131,9 @@ tags: [luckas]
 - je peux avoir quelqu'un au téléphone
 - mettez moi en contact avec le service client
 - un conseiller s'il vous plaît
-- je veux un vendeur
 - quelqu'un de l'équipe peut me répondre ?
 - parler à une vraie personne
+- je veux discuter avec quelqu'un de l'équipe
 > Bien sûr. Écrivez à l'équipe à contact@estrora.com, nous répondons sous 24 h ouvrées. Par téléphone, c'est le 0467 07 95 75, du lundi au vendredi de 9 h à 18 h.
 > L'équipe vous répond à contact@estrora.com sous 24 h ouvrées, ou au 0467 07 95 75 du lundi au vendredi, de 9 h à 18 h.
 
@@ -137,9 +142,11 @@ tags: [luckas]
 - c'est quoi ton nom
 - vous vous appelez comment
 - t'es qui
-- qui me répond
 - à qui je parle
 - ton prénom
+- qui est en train de me parler
+- qui répond
+- vous êtes qui exactement
 > Je m'appelle Luckas, l'assistant virtuel d'Estrora.
 > Luckas. Je suis l'assistant virtuel d'Estrora, ici pour répondre à vos questions.
 
@@ -147,7 +154,6 @@ tags: [luckas]
 - super
 - génial
 - top
-- trop bien
 - c'est clair merci
 - vous êtes efficace
 - très bonne réponse
@@ -156,6 +162,7 @@ tags: [luckas]
 - elle est trop belle
 - j'adore
 - canon
+- trop beau
 > Merci beaucoup. Une autre question ?
 > Ça me fait plaisir. Je reste là si besoin.
 
@@ -170,6 +177,10 @@ tags: [luckas]
 - réponse inutile
 - t'as pas compris
 - relis ma question
+- ça n'a rien à voir
+- rien à voir avec ma question
+- hors sujet ta réponse
+- tu réponds à côté
 > Désolé de ne pas vous avoir aidé. Écrivez-nous à contact@estrora.com : l'équipe lira votre question et vous répondra sous 24 h ouvrées.
 > Pardon pour cette réponse. Pour une réponse précise, écrivez à contact@estrora.com, nous répondons sous 24 h ouvrées.
 
@@ -193,5 +204,9 @@ tags: [luckas]
 - un instant
 - je regarde et je reviens
 - deux secondes
+- deux minutes
+- attendez une minute
+- je reviens dans deux minutes
+- patiente un peu
 > Bien sûr, prenez votre temps.
 > Pas de souci, je vous attends.

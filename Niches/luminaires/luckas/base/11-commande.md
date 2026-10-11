@@ -10,7 +10,6 @@ tags: [luckas]
 - je n'ai pas reçu le mail de confirmation
 - pas reçu de confirmation de commande
 - j'ai pas eu de mail après ma commande
-- comment savoir si ma commande est passée
 - ma commande est bien enregistrée ?
 - je ne trouve pas le mail de confirmation
 - vous avez bien reçu ma commande ?
@@ -22,6 +21,9 @@ tags: [luckas]
 - recap de commande pas reçu
 - commande validée ?
 - j'ai pas de mail
+- ma commande est bien passée ?
+- est ce que ma commande a bien été prise en compte
+- comment vérifier que ma commande est bien enregistrée
 > À chaque commande, vous recevez un mail de confirmation. S'il n'est pas arrivé, regardez dans vos courriers indésirables. Toujours rien ? Écrivez-nous à contact@estrora.com, nous vérifions votre commande.
 > Le mail de confirmation part à chaque commande. Pensez à vérifier vos indésirables, puis écrivez-nous à contact@estrora.com si vous ne le trouvez pas : nous regardons tout de suite si elle est bien enregistrée.
 
@@ -42,6 +44,11 @@ tags: [luckas]
 - changer de variante après paiement
 - modif de commande possible ?
 - je voulais une autre finition
+- je me suis trompé de couleur, je peux changer
+- corriger ma commande
+- je veux corriger une erreur de couleur
+- rectifier ma commande
+- rajouter une lampe à la commande
 > Écrivez-nous à contact@estrora.com avant l'expédition : nous modifions votre commande si c'est encore possible. Si ce n'est pas possible, vous êtes remboursé sous 14 jours au plus, ou vous choisissez un avoir ou un échange.
 > Envoyez la modification à contact@estrora.com le plus tôt possible, avant que le colis parte. Nous l'appliquons dans la mesure du possible, et sinon nous vous remboursons sous 14 jours au plus.
 
@@ -53,7 +60,6 @@ tags: [luckas]
 - annulation de commande
 - je peux annuler ma commande
 - j'ai changé d'avis avant l'envoi
-- je ne veux plus ma commande
 - annuler avant l'expédition
 - il y a des frais pour annuler ?
 - annuler c'est gratuit ?
@@ -61,6 +67,10 @@ tags: [luckas]
 - je souhaite annuler mon achat
 - annulez ma commande svp
 - commande passée par erreur
+- annuler c'est payant ?
+- des frais d'annulation ?
+- annulation gratuite ?
+- je ne veux plus de cette commande, j'annule
 > Écrivez-nous à contact@estrora.com avant l'expédition : l'annulation est sans frais. Si le colis est déjà parti, vous gardez 14 jours après la réception pour vous rétracter.
 > Vous pouvez annuler sans frais tant que la commande n'est pas expédiée : écrivez-nous à contact@estrora.com. Une fois le colis reçu, le droit de rétractation de 14 jours prend le relais.
 
@@ -86,6 +96,10 @@ tags: [luckas]
 - mode de paiement
 - je n'ai pas de carte bancaire
 - paypal ou carte
+- vous prenez PayPal
+- je peux payer avec Apple Pay
+- paiement mobile possible ?
+- je peux régler par carte bleue
 > Le paiement se fait par carte bancaire : Carte Bancaire, Visa, MasterCard, American Express et Maestro. Les moyens disponibles pour votre commande s'affichent au moment du règlement.
 > Vous pouvez payer par carte (Carte Bancaire, Visa, MasterCard, American Express, Maestro). La liste exacte des moyens de paiement est affichée à l'étape du règlement.
 
@@ -103,6 +117,10 @@ tags: [luckas]
 - crédit possible ?
 - Klarna ?
 - échelonner le paiement
+- payer en trois fois
+- régler en plusieurs fois sans frais
+- règlement échelonné
+- je peux étaler le paiement
 > Le paiement se fait en une seule fois, au moment de la commande.
 > Nous ne proposons pas de paiement en plusieurs fois : le montant se règle en totalité à la commande.
 
@@ -120,6 +138,9 @@ tags: [luckas]
 - paiement en ligne sûr
 - j'ai peur de payer en ligne
 - site sérieux ?
+- mes données bancaires sont en sécurité
+- ma carte est protégée ?
+- c'est sécurisé de payer chez vous
 > Le paiement est sécurisé et se fait au moment de la commande, par carte bancaire. Estrora est basée à Liège, en Belgique, et vous pouvez nous écrire à tout moment à contact@estrora.com.
 > Oui, le paiement passe par une page sécurisée. Pour toute question avant d'acheter, l'équipe vous répond à contact@estrora.com sous 24 h ouvrées.
 
@@ -136,6 +157,12 @@ tags: [luckas]
 - taxes incluses ?
 - y aura un supplément au paiement
 - tout est compris dans le prix ?
+- y a t il des frais de douane
+- il y aura de la douane
+- le prix inclut la TVA
+- TVA incluse dans le prix ?
+- droits et taxes de douane
+- des taxes d'importation ?
 > Nos prix sont en euros, TTC, et comprennent les frais de traitement et de livraison. Le montant affiché est celui que vous payez.
 > Les prix sont TTC, frais de livraison compris : rien ne s'ajoute au moment du paiement.
 
@@ -153,6 +180,11 @@ tags: [luckas]
 - stock disponible ?
 - article épuisé ?
 - réassort prévu ?
+- vous en avez encore en stock
+- il en reste ?
+- ce coloris est épuisé ?
+- cette couleur est encore disponible ?
+- le modèle est encore dispo
 > Si le bouton d'ajout au panier est actif sur la fiche, le produit est disponible. S'il affiche « Indisponible », écrivez-nous à contact@estrora.com et nous vous tenons au courant.
 > Tant que vous pouvez l'ajouter au panier, le produit est disponible. Une variante marquée « Indisponible » ne peut pas être commandée pour le moment.
 
@@ -168,6 +200,10 @@ tags: [luckas]
 - où est le bouton pour acheter
 - comment ajouter au panier
 - comment je paie ma commande
+- comment se passe un achat sur le site
+- comment j'achète
+- procédure d'achat
+- acheter en ligne comment ça marche
 > Choisissez votre variante sur la fiche, ajoutez le produit au panier, puis réglez par carte bancaire. Vous recevez ensuite un mail de confirmation.
 > Sélectionnez la couleur ou la taille voulue, cliquez sur « Ajouter au panier », puis suivez le paiement. Un mail de confirmation vous arrive juste après.
 
@@ -184,5 +220,11 @@ tags: [luckas]
 - devis pour un restaurant
 - je suis décorateur, vous avez un tarif
 - achat en gros possible
+- j'en voudrais une vingtaine pour mon hôtel
+- commande pour un restaurant
+- prix pour une entreprise
+- remise pour les professionnels
+- une dizaine de lampes pour un restaurant
+- grosse quantité pour un hôtel
 > Estrora vend aux particuliers, pour un usage personnel. Pour une demande particulière, écrivez-nous à contact@estrora.com.
 > Notre boutique s'adresse aux particuliers. Si vous avez un projet précis, décrivez-le à contact@estrora.com : nous vous répondons sous 24 h ouvrées.

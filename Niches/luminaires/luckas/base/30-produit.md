@@ -26,6 +26,11 @@ tags: [luckas]
 - c'est de la bonne qualité ?
 - quels sont ses avantages
 - je veux en savoir plus
+- qu'est ce qu'elle a de particulier
+- quelles sont ses particularités
+- ce qui la rend spéciale
+- vous la conseilleriez à un ami
+- elle vaut le coup cette lampe
 > {resume}
 >? Je préfère vous laisser la fiche de {designation} sous les yeux : tout y est décrit. Pour une question précise, écrivez-nous à contact@estrora.com, nous répondons sous 24 h ouvrées.
 
@@ -47,6 +52,10 @@ tags: [luckas]
 - c'est un lampadaire ?
 - ça pend du plafond ?
 - c'est une suspension complète ?
+- c'est vendu avec la suspension
+- c'est seulement l'abat-jour
+- il y a la suspension avec ou juste l'abat-jour
+- elle se fixe sur un mur ?
 > {type}
 >? Je n'ai pas cette précision pour {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -75,6 +84,12 @@ tags: [luckas]
 - taille ?
 - dimention
 - cb de cm
+- quelles longueurs existent
+- elle existe en plusieurs longueurs ?
+- la longueur de la lampe
+- elle avance de combien
+- profondeur par rapport au mur
+- longueurs disponibles
 > {dimensions}
 >? Je n'ai pas les mesures exactes de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -109,7 +124,6 @@ tags: [luckas]
 - elle existe en noir ?
 - elle existe en blanc ?
 - elle existe en doré ?
-- quels coloris disponibles
 - vous l'avez dans une autre couleur
 - choix de couleurs
 - c'est quelle couleur exactement
@@ -117,6 +131,7 @@ tags: [luckas]
 - finitions disponibles
 - il y a combien de couleurs
 - teinte ?
+- quels coloris existent
 > {coloris}
 >? Je n'ai pas le détail des coloris de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -124,7 +139,6 @@ tags: [luckas]
 @sujet du contenu du colis
 @champ contenu
 - qu'est ce qu'il y a dans le colis
-- c'est livré avec quoi
 - c'est complet ?
 - tout est fourni ?
 - qu'est ce qui est inclus
@@ -132,13 +146,21 @@ tags: [luckas]
 - la télécommande est fournie ?
 - la rosace est fournie ?
 - la douille est incluse ?
-- il faut acheter quelque chose en plus ?
 - contenu du carton
 - livré avec les vis ?
 - le kit de fixation est fourni ?
 - il manque quelque chose pour l'utiliser ?
 - c'est vendu avec le fil ?
 - je reçois quoi exactement
+- qu'est ce qu'on trouve dans la boîte
+- la télécommande est dans le colis ?
+- le câble de charge est inclus ?
+- le chargeur est fourni ?
+- ça arrive avec quels accessoires
+- il faut un accessoire en plus ?
+- que contient le paquet
+- que contient la boîte
+- il y a une télécommande ?
 > {contenu}
 >? Je n'ai pas le détail du colis de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -165,6 +187,9 @@ tags: [luckas]
 - livrée avec ampoule
 - sans ampoule ?
 - je peux mettre une ampoule connectée
+- je dois acheter l'ampoule séparément
+- je dois prévoir une ampoule ?
+- l'ampoule est à acheter à part
 > {ampoule}
 >? Je n'ai pas l'information sur l'ampoule de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -187,6 +212,12 @@ tags: [luckas]
 - comment l'accrocher
 - elle se monte comment
 - instructions d'installation
+- le montage prend combien de temps
+- temps d'installation
+- comment on assemble
+- l'assemblage est simple ?
+- comment on la fixe au plafond
+- comment monter l'abat-jour
 > {installation}
 >? Je n'ai pas le détail de la pose de {designation}. Écrivez-nous à contact@estrora.com : nous vous guidons, réponse sous 24 h ouvrées.
 
@@ -232,6 +263,9 @@ tags: [luckas]
 - éclairage direct ou indirect
 - elle éclaire assez pour lire ?
 - rendu de la lumière
+- elle éblouit ?
+- la lumière gêne les yeux ?
+- la couleur de lumière est réglable
 > {lumiere}
 >? Je n'ai pas le détail de la lumière de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -286,6 +320,10 @@ tags: [luckas]
 - intérieur ou extérieur
 - sur le balcon
 - à côté de la porte d'entrée dehors
+- elle résiste à la pluie
+- elle tient dehors sous la pluie
+- seulement pour l'intérieur ?
+- réservée à l'intérieur ?
 > {exterieur}
 >? Aucun indice de protection n'est annoncé pour {designation}, je ne peux donc pas vous conseiller ce luminaire dehors. Écrivez-nous à contact@estrora.com, nous vérifions avec vous.
 
@@ -318,6 +356,9 @@ tags: [luckas]
 - on peut la monter ou la descendre
 - le fil est de quelle couleur
 - câble trop court ?
+- le câble est assez long
+- le fil est assez long pour un plafond haut
+- longueur de câble suffisante ?
 > {cable}
 >? Je n'ai pas la longueur du câble de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -340,6 +381,9 @@ tags: [luckas]
 - au-dessus d'un miroir ?
 - dans un escalier ?
 - usage conseillé
+- elle conviendrait dans un hall d'entrée
+- elle irait dans mon entrée
+- elle conviendrait à une chambre ?
 > {piece}
 >? Je n'ai pas de conseil précis pour {designation}. Décrivez votre pièce à contact@estrora.com : nous vous répondons sous 24 h ouvrées.
 
@@ -353,9 +397,9 @@ tags: [luckas]
 - fabriqué en Europe ?
 - origine du produit
 - pays de fabrication
-- c'est fait où
 - production européenne ?
 - c'est chinois ?
+- pays d'origine
 > {origine}
 >? Je n'ai pas l'origine de fabrication de {designation} sous la main. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
@@ -367,11 +411,11 @@ tags: [luckas]
 - ça consomme beaucoup ?
 - consommation électrique
 - combien de lumens
-- elle fait combien de W
 - c'est puissant ?
 - watt ?
 - elle consomme combien
 - flux lumineux
+- puissance en watts
 > {puissance}
 >? Je n'ai pas la puissance de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 

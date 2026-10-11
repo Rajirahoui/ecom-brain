@@ -143,3 +143,41 @@ test('accueil : nomme le produit de la page', () => {
 });
 
 test('accueil sans produit de page : texte sans gabarit', () => assert.equal(creerLuckas(BASE).accueil(), 'Bonjour, je suis Luckas.'));
+
+test('un seul mot connu au milieu de mots inconnus : repli', () => {
+  const base = structuredClone(BASE);
+  base.seuils.couverture = 0.55;
+  assert.equal(creerLuckas(base).repondre('payante instagram').type, 'repli');
+});
+
+test('réponse nette : pas de question de précision au-dessus du seuil de certitude', () => {
+  const base = structuredClone(BASE);
+  base.seuils.certitude = 0.75;
+  assert.equal(creerLuckas(base).repondre('livraison').type, 'reponse');
+});
+
+test('score fort : la couverture ne bloque pas la réponse', () => {
+  const base = structuredClone(BASE);
+  base.seuils.couverture = 0.9;
+  base.seuils.fort = 0.75;
+  const r = creerLuckas(base).repondre('quel est le délai de livraison ampoule');
+  assert.equal(r.intention, 'livraison-delai');
+});
+
+test('les répliques de conversation demandent un score plus élevé', () => {
+  const base = structuredClone(BASE);
+  base.intentions.push(intention('merci', 'conversation', null, null, ['merci', 'merci beaucoup', 'merci bien'], ['Avec plaisir.']));
+  assert.equal(creerLuckas(base).repondre('merci pour la lampe').intention, 'merci');
+  base.seuils.conversation = 0.9;
+  assert.notEqual(creerLuckas(base).repondre('merci pour la lampe').intention, 'merci');
+});
+
+test('un mot seul sans formulation proche ne suffit pas : repli', () => {
+  const base = structuredClone(BASE);
+  const page = { produitPage: { handle: 'atelier-27' } };
+  assert.equal(creerLuckas(base, page).repondre('haut').type, 'reponse');
+  base.seuils.motSeul = 0.9;
+  assert.equal(creerLuckas(base, page).repondre('haut').type, 'repli');
+  assert.equal(creerLuckas(base, page).repondre('prix').type, 'reponse');
+  assert.equal(creerLuckas(base, page).repondre('livraison').type, 'precision');
+});

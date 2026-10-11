@@ -10,9 +10,9 @@ test('une lettre en trop, en moins, changée', () => {
 });
 test('transposition = 1', () => assert.equal(distance('lviraison', 'livraison'), 1));
 test('coupe au-delà de max', () => assert.equal(distance('abc', 'xyz', 1), 2));
-test('tolérance selon la longueur', () => {
-  assert.equal(tolerance(3), 0);
-  assert.equal(tolerance(4), 1);
-  assert.equal(tolerance(7), 1);
-  assert.equal(tolerance(8), 2);
+test('tolérance selon la longueur : aucune correction sous 6 lettres', () => {
+  assert.equal(tolerance(5), 0);
+  assert.equal(tolerance(6), 1);
+  assert.equal(tolerance(8), 1);
+  assert.equal(tolerance(9), 2);
 });

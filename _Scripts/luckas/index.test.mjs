@@ -26,3 +26,16 @@ test('un mot inconnu fait baisser le score', () => {
   assert.ok(b < a);
 });
 test('aucun terme commun : liste vide', () => assert.deepEqual(idx.noter(['zzz']), []));
+
+test('couverture : part de la question comprise par la meilleure formulation', () => {
+  const [a] = idx.noter(['frais', 'livraison']);
+  assert.ok(Math.abs(a.couverture - 1) < 1e-9);
+  const [b] = idx.noter(['frais', 'zzz']);
+  assert.ok(b.couverture < 0.5, String(b.couverture));
+});
+
+test('couverture : un mot connu de la base, même absent de la formulation gagnante, compte comme compris', () => {
+  const [a] = idx.noter(['frais', 'livraison', 'retour']);
+  assert.equal(a.id, 'livraison-frais');
+  assert.ok(Math.abs(a.couverture - 1) < 1e-9, String(a.couverture));
+});

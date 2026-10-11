@@ -20,10 +20,19 @@ const VIDES = new Set((
   'a ai aie aient ais ait as au aux avais avait avec avez avoir avons ' +
   'c ca ce ceci cela celle celles celui ces cet cette ceux d de des du ' +
   'elle elles en es est et etais etait etes etre eu eux il ils j je l la le les leur leurs lui ' +
-  'm ma me mes moi mon n ne nos notre nous on ont qu que quel quelle quelles quels qui quoi ' +
+  'm ma me mes moi mon n ne nos notre nous on ont qu que quel quelle quelles quels quoi ' +
   's sa se ses si son sont suis t ta te tes toi ton tu un une vos votre vous y ' +
   'pour par sur dans chez vers svp please alors donc bah euh ben genre puis ' +
-  'voudrais voudrait voulais veux veut souhaite souhaiterais aimerais savoir dire pourriez pouvez peux'
+  'voudrais voudrait voulais veux veut souhaite souhaiterais aimerais savoir dire pourriez pouvez peux ' +
+  // Mots de liaison, auxiliaires et tournures orales : ils ne portent pas le sujet de la question,
+  // et un mot inconnu fait baisser la couverture (voir index.mjs).
+  'aurai aura aurais aurait aurez auront serai sera serais serait serez seront etre ete fut ' +
+  'faudra faudrait faut fasse fassent dois doit devez devrais ' +
+  'hier demain aujourd hui soir matin lendemain maintenant train beaucoup infiniment quelque chose ' +
+  'propose proposes proposee proposees proposez fais fait faire faites font plus aller ' +
+  'peut puis pourrai pourrais pourra possible bout aussi encore deja tres trop juste vraiment exactement ' +
+  'moi meme toi lui eux leur ceux ici mais car ni or comme cela ceci voila ' +
+  'estce ah oh bon ben hein'
 ).split(' '));
 
 const SUFFIXES = [

@@ -1,7 +1,8 @@
 // Distance d'édition (insertion, suppression, substitution, transposition de deux lettres voisines).
 // S'arrête dès que la meilleure ligne dépasse `max` : la correction des fautes reste rapide.
 
-export const tolerance = n => (n >= 8 ? 2 : n >= 4 ? 1 : 0);
+// Pas de correction sous 6 lettres : « liege » devenait « siege », « venir » devenait « tenir ».
+export const tolerance = n => (n >= 9 ? 2 : n >= 6 ? 1 : 0);
 
 export function distance(a, b, max = Infinity) {
   if (a === b) return 0;

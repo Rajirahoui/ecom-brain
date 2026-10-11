@@ -4,7 +4,8 @@ tags: [luckas]
 # Familles de mots
 
 ## @familles
-- livraison: livr*, expedi*, envoi*, envoy*, acheminement
+- livraison: livr*, acheminement
+- expedition: expedi*, envoi*, envoy*, poste, postez, poster
 - transporteur: transporteur*, livreur*, coursier*
 - suivi: suivi*, suivr*, track*, tracking
 - colis: colis, paquet*, carton*
@@ -23,14 +24,38 @@ tags: [luckas]
 - largeur: largeur*, large*, diametre*
 - couleur: couleur*, coloris, teinte*
 - matiere: matiere*, matériau*, materiau*, fabrique en
-- installation: install*, monte*, montage*, monter, pose*, poser, fix*
+- installation: install*, monte*, montage*, monter, pose*, poser, fix*, assembl*
 - electricien: electricien*, electricite, electrique*
-- branchement: branch*, raccord*, prise, prises, secteur
+- branchement: branch*, raccord*, prise, prises, secteur, aliment*
 - prix: prix, tarif*, cout*, coute*, couter, cher, chere, chers, cheres
-- stock: stock*, disponib*, rupture*
-- contact: contact*, joindre, appeler, telephon*, mail, ecrire
-- humain: humain*, conseill*, vendeur*, personne*, quelqu
+- stock: stock*, disponib*, rupture*, epuise*
+- contact: contact*, joindre, appeler, telephon*, mail, ecrire, sav
+- humain: humain*, conseiller, conseillers, conseillere, vendeur*, personne*, quelqu
 - robot: robot*, bot, ia, automat*, machine*, programme*
 - salle: sdb
 - variateur: variat*, dimm*, intensit*
-- lumiere: lumiere*, lumineu*, eclair*, lumens
+- lumiere: lumiere*, lumineu*, eclair*, ebloui*, aveugl*
+- couleur_nom: noir, noire, noirs, noires, blanc, blanche, blancs, blanches, rose, roses, vert, verte, verts, jaune, jaunes, bleu, bleue, bleus, rouge, rouges, dore, doree, dores, gris, grise, marine, moutarde, anthracite, ambre, fume
+- pays: pays, suisse, luxembourg, quebec, canada, guadeloupe, martinique, reunion, guyane, mayotte, dom, tom, corse, espagne, allemagne, italie, portugal, maroc, algerie, tunisie, angleterre, etranger*, international*
+- pro: pro, pros, professionnel*, entreprise*, restaurant*, hotel*, architecte*, decorat*, gros
+- fois: fois, 3x, 4x, echeance*, mensualit*, fractionn*, differe*
+- securite: secur*, fiable*, confiance, arnaque*
+- horaire: horaire*, heure*, ouvre, ouvrez, ouvert*, ferme, fermez, fermeture
+- compliment: superbe*, magnifique*, genial*, geniale*, super, top, canon, belle, beau, jolie, joli, adore, sublime*
+- mur: mur, murs, mural, murale, murales, muraux
+- profondeur: profondeur*, avance, avancee, deport*, depasse*, saillie
+- longueur: longueur*
+- materiau: plastique*, metal*, metallique*, verre, bois, laiton, fer, pierre, tissu, papier, acrylique, aluminium, alu, abs, travertin, noyer, materiau*
+- cable: cable*, cordon*, fil, fils, filaire
+- batterie: batterie*, autonomie, recharg*, pile, piles, accu*
+- exterieur: dehors, exterieur*, terrasse*, jardin*, facade*, balcon*, pluie
+- interieur: interieur*
+- puissance: puissan*, watt*, lumens, consomm*
+- kelvin: kelvin*, 2700*, 3000*, 3500*, 4000*, 6500*
+- locataire: loue, louer, locataire*, location*, appart*, proprio*
+- percer: percer, percage*, perce, trou, trous
+- origine: origine*, provenance*, fabrique, fabriquee, fabriques, fabriquees, fabrication, chine, chinois*, made
+- contenu: contenu, contient, contiennent, accessoire*
+- douane: douane*, importation*
+- quantite: dizaine*, vingtaine*, trentaine*, cinquantaine*, centaine*, trente, cinquante, cent
+- cogner: cogn*, taper, tape, heurt*

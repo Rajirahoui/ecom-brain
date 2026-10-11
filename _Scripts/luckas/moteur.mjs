@@ -8,16 +8,32 @@ import { remplir } from './gabarit.mjs';
 
 const SALUTS = new Set(['bonjour', 'bonsoir', 'salut', 'coucou', 'hello', 'hey']);
 
-export function creerLuckas(base, { produitPage = null, alea = Math.random } = {}) {
+// L'index ne dépend que des intentions, des familles et des produits : on le prépare une fois par base
+// (le banc crée un Luckas neuf pour chaque question).
+const preparations = new WeakMap();
+function preparer(base) {
+  const deja = preparations.get(base.intentions);
+  if (deja && deja.familles === base.familles && deja.produitsSource === base.produits) return deja;
   const mots = new Set();
   for (const i of base.intentions) for (const f of i.formulations) for (const m of jetons(f)) mots.add(m);
   const voc = creerVocabulaire({ familles: base.familles, mots });
-  const parId = new Map(base.intentions.map(i => [i.id, i]));
   const docs = [];
   for (const i of base.intentions) for (const f of i.formulations) docs.push({ id: i.id, termes: jetons(f).map(voc.canon) });
-  const index = creerIndex(docs);
-  const produits = new Map(base.produits.map(p => [p.handle, p]));
-  const detecter = creerDetecteur(base.produits);
+  const prep = {
+    familles: base.familles,
+    produitsSource: base.produits,
+    voc,
+    index: creerIndex(docs),
+    parId: new Map(base.intentions.map(i => [i.id, i])),
+    produits: new Map(base.produits.map(p => [p.handle, p])),
+    detecter: creerDetecteur(base.produits)
+  };
+  preparations.set(base.intentions, prep);
+  return prep;
+}
+
+export function creerLuckas(base, { produitPage = null, alea = Math.random } = {}) {
+  const { voc, index, parId, produits, detecter } = preparer(base);
 
   const derniers = new Map();
   let dernierProduit = null;
@@ -110,8 +126,18 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
     }
 
     const [a, b] = scores;
-    if (!a || a.score < base.seuils.reponse) return repli(salueContenu);
-    if (b && b.score >= base.seuils.reponse && a.score - b.score < base.seuils.ecart) {
+    // La couverture ne filtre que les scores moyens : un score fort dit déjà que la question est comprise.
+    const comprise = a && (a.score >= (base.seuils.fort ?? Infinity) || a.couverture >= (base.seuils.couverture ?? 0));
+    // Une réplique de conversation (« merci », « je m'appelle Luckas ») ne part que sur un score élevé :
+    // un mot isolé (« facture au nom de ma société ») ne doit pas la déclencher.
+    const minimum = parId.get(a?.id)?.type === 'conversation' ? (base.seuils.conversation ?? base.seuils.reponse) : base.seuils.reponse;
+    if (!a || a.score < minimum || !comprise) return repli(salueContenu);
+    const net = a.score >= (base.seuils.certitude ?? Infinity);
+    const egalite = !net && b && b.score >= base.seuils.reponse && a.score - b.score < base.seuils.ecart;
+    // Un mot seul (« temps », « quand ») ne répond que s'il colle à une formulation ; sinon, une question de
+    // précision s'il hésite entre deux sujets, ou le repli.
+    if (new Set(termes).size === 1 && a.score < (base.seuils.motSeul ?? 0) && !egalite) return repli(salueContenu);
+    if (egalite) {
       const ia = parId.get(a.id);
       const ib = parId.get(b.id);
       if (ia.sujet && ib.sujet) {

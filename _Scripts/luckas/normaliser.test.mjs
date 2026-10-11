@@ -41,3 +41,8 @@ test('racine ne touche ni aux mots courts ni aux nombres', () => {
 });
 
 test('sansAccents', () => assert.equal(sansAccents('électricité'), 'electricite'));
+
+test('les mots de liaison, auxiliaires et verbes de politesse sont vides', () => {
+  assert.deepEqual(jetons('Est-ce qu’il faudra aussi que je fasse ça moi-même, c’est possible ?'), []);
+  assert.deepEqual(jetons('Au bout de combien de jours j’aurai le colis chez moi ?'), ['combien', 'jours', 'colis']);
+});

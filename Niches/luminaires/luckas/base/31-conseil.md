@@ -19,6 +19,9 @@ tags: [luckas]
 - combien d'espace entre la lampe et la table
 - à quelle distance du plateau
 - elle doit descendre jusqu'où au dessus de la table
+- à quelle hauteur suspendre la lampe
+- combien de centimètres au dessus de la table
+- pour ne pas se cogner la tête je la mets où
 > Au-dessus d'une table ou d'un îlot, on laisse en général 60 à 80 cm entre le plateau et le bas de la suspension : la table est bien éclairée et personne ne se cogne en se levant.
 > Le repère courant est de 60 à 80 cm entre le plateau et le bas de la suspension. Plus bas, elle gêne la vue d'un convive à l'autre ; plus haut, la lumière se disperse.
 
@@ -35,6 +38,9 @@ tags: [luckas]
 - quelle taille pour une petite table ronde
 - comment choisir la bonne taille
 - ça ne va pas être trop gros au dessus de la table
+- quel diamètre pour ma table
+- ma table fait 1m80 quelle suspension
+- table de deux mètres quel diamètre
 > Un repère courant : un diamètre égal à la moitié, voire aux deux tiers, de la largeur de la table. Pour une longue table, deux ou trois suspensions alignées font souvent mieux qu'une seule très grande.
 > On vise en général une suspension de la moitié aux deux tiers de la largeur de la table. Au-delà de 1,80 m de long, on en aligne souvent deux ou trois.
 
@@ -51,6 +57,9 @@ tags: [luckas]
 - quelle ampoule pour une ambiance chaleureuse
 - 3000 K ou 4000 K
 - blanc neutre ou chaud
+- ampoule chaude ou froide pour la chambre
+- quelle teinte pour une chambre
+- 2700 K ou 4000 K
 > Pour un salon ou une chambre, on choisit souvent un blanc chaud, entre 2 700 et 3 000 K. Pour une cuisine ou un bureau, un blanc plus neutre, autour de 3 500 à 4 000 K, aide à bien voir.
 > Plus le chiffre en kelvins est bas, plus la lumière est chaude : 2 700 K donne une ambiance douce de soirée, 4 000 K une lumière nette de travail.
 
@@ -64,7 +73,9 @@ tags: [luckas]
 - gros culot ou petit culot
 - différence entre les culots
 - ampoule à vis ou à broches
-- c'est quoi un culot
+- différence entre E14 et E27
+- comparer culot E14 et E27
+- que signifie le mot culot
 > Le culot E27 est le gros culot à vis standard, de 27 mm. Le E14 est le petit culot à vis, de 14 mm. Le G9 est un petit culot à deux broches recourbées, fréquent sur les appliques.
 > E27 et E14 sont des culots à vis, le gros et le petit. G9 est un culot à deux broches, plus compact. Le bon culot est indiqué sur la fiche de chaque luminaire.
 
@@ -77,9 +88,13 @@ tags: [luckas]
 - il faut des compétences en électricité
 - je ne suis pas bricoleur
 - je n'y connais rien en électricité
-- qui peut me l'installer
-- vous faites l'installation ?
-- vous proposez la pose ?
+- un installateur peut passer ?
+- vous faites la pose à domicile
+- proposez vous un service de pose
+- intervention à domicile pour l'installation
+- pose à domicile possible
+- quelqu'un peut venir poser la lampe
+- vous venez faire la pose ?
 > Un luminaire à raccorder au plafond ou au mur se branche en 230 V : coupez toujours le courant au disjoncteur avant d'intervenir. Si vous n'êtes pas à l'aise, faites appel à un électricien. Nous ne proposons pas la pose.
 > Le raccordement se fait courant coupé au disjoncteur. Au moindre doute, confiez-le à un électricien. Les modèles sur prise ou sur batterie, eux, ne demandent aucun raccordement.
 
@@ -94,12 +109,14 @@ tags: [luckas]
 - distance entre chaque lampe
 - combien de lampes pour un îlot de 2 mètres
 - je veux en mettre plusieurs en ligne
+- j'en mets combien au dessus de l'îlot
+- combien de suspensions pour un îlot de deux mètres
+- aligner des suspensions sur un îlot
 > Au-dessus d'un îlot, on aligne souvent deux ou trois suspensions à espacement régulier, en gardant en général 60 à 80 cm entre leurs centres selon leur diamètre. Chacune se raccorde à son propre point lumineux.
 > Pour un îlot, deux ou trois suspensions espacées régulièrement font un bel ensemble. Comptez souvent 60 à 80 cm entre les centres, selon la taille des luminaires.
 
 ## conseil-choisir
 @sujet du choix d'un luminaire
-- vous me conseillez quoi
 - quel luminaire choisir
 - j'hésite entre plusieurs modèles
 - aidez moi à choisir
@@ -108,6 +125,10 @@ tags: [luckas]
 - quelle lampe pour ma chambre
 - je cherche une lampe pour mon entrée
 - que choisir pour une cuisine
+- aidez moi à choisir un luminaire
+- quoi choisir pour éclairer un salon
+- que me conseillez vous comme luminaire
+- vous me conseillez quel modèle
 > Tout dépend de la pièce et de l'usage : une suspension au-dessus d'une table, une applique pour un couloir ou une tête de lit, une lampe à poser pour un chevet. Décrivez votre pièce à contact@estrora.com et nous vous conseillons sous 24 h ouvrées.
 > Dites-moi ce que vous voulez éclairer, ou décrivez votre pièce à contact@estrora.com : l'équipe vous répond sous 24 h ouvrées avec un conseil adapté.
 
@@ -137,5 +158,7 @@ tags: [luckas]
 - comment entretenir
 - elle se salit vite ?
 - on nettoie avec quoi
+- comment la nettoyer sans l'abîmer
+- nettoyer sans abîmer
 > Coupez le courant et laissez refroidir le luminaire, puis passez un chiffon doux et sec. Évitez l'eau et les produits abrasifs.
 > Un chiffon doux et sec suffit, courant coupé et luminaire froid. Pas d'eau ni de produit abrasif.

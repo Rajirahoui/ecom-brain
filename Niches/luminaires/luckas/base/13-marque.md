@@ -16,7 +16,7 @@ tags: [luckas]
 - c'est quel genre de boutique
 - vous vendez quoi
 - parlez moi de votre boutique
-- vous faites quoi comme produits
+- quels produits vendez vous
 > Estrora est une boutique en ligne de luminaires, basée à Liège, en Belgique. Nous livrons la France et la Belgique.
 > Estrora vend des luminaires en ligne : suspensions, appliques, abat-jour, lampes et lampadaires. La boutique est basée à Liège, en Belgique.
 
@@ -32,6 +32,11 @@ tags: [luckas]
 - vous êtes situés où
 - c'est une boutique française ?
 - où est votre siège
+- où êtes vous installés
+- votre entreprise est installée où
+- dans quelle ville êtes vous
+- où se trouve votre société
+- votre siège social est où
 > Estrora est basée à Liège, en Belgique, et livre la France et la Belgique.
 > Nous sommes à Liège, en Belgique. Nous livrons partout en France et en Belgique.
 
@@ -58,12 +63,12 @@ tags: [luckas]
 - vos horaires
 - vous êtes ouverts quand
 - horaires du service client
-- vous travaillez le weekend
 - vous répondez le samedi ?
 - vous êtes ouverts le dimanche
 - jusqu'à quelle heure je peux appeler
 - le service client est ouvert quand
 - heures d'ouverture
 - vous êtes dispo quand
+- ouvert le weekend ?
 > Le service client est ouvert du lundi au vendredi, de 9 h à 18 h. Un mail envoyé le week-end reçoit sa réponse le lundi.
 > L'équipe répond du lundi au vendredi, de 9 h à 18 h. Vous pouvez écrire à contact@estrora.com à tout moment.

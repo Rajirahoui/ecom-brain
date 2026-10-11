@@ -11,7 +11,6 @@ tags: [luckas]
 @champ delaiLivraison
 - quel est le délai de livraison
 - délai de livraison ?
-- délai ?
 - combien de temps pour la livraison
 - combien de temps pour être livré
 - en combien de temps je suis livré
@@ -39,6 +38,17 @@ tags: [luckas]
 - la livraison prend combien de temps
 - ça arrive en combien de jours ouvrés
 - vous expédiez et livrez sous combien de temps
+- livrée sous combien de jours
+- je l'aurai chez moi dans combien de jours
+- au bout de combien de temps elle arrive
+- elle met combien de jours pour arriver
+- si je la commande là je la reçois quand
+- la livraison prend combien de jours
+- d'ici combien de jours je suis livré
+- elle arrive dans combien de temps
+- délai pour recevoir le colis
+- je passe commande, je reçois quand
+- une fois commandée elle arrive quand
 > {delaiLivraison}
 >? Pour {designation}, comptez 2 à 9 jours ouvrés en France et en Belgique : 1 à 2 jours de préparation, puis 1 à 7 jours d'acheminement.
 >? Votre commande arrive en 2 à 9 jours ouvrés : nous la préparons sous 1 à 2 jours ouvrés, puis le transporteur l'achemine en 1 à 7 jours ouvrés.
@@ -68,6 +78,11 @@ tags: [luckas]
 - vous postez quand
 - la préparation prend combien de temps
 - délai de traitement de la commande
+- vous la postez combien de jours après la commande
+- le colis quitte l'entrepôt quand
+- il part le jour de la commande ?
+- combien de temps entre la commande et l'expédition
+- l'expédition se fait le lendemain ?
 > {delaiLivraison}
 >? Nous préparons et expédions votre commande sous 1 à 2 jours ouvrés, hors week-ends et jours fériés.
 >? Votre commande part sous 1 à 2 jours ouvrés, hors week-ends et jours fériés. Vous recevez alors un mail avec le numéro de suivi.
@@ -97,6 +112,13 @@ tags: [luckas]
 - port gratuit ?
 - ca coute cmb la livraison
 - livraison gratos ?
+- supplément pour la livraison
+- l'envoi est payant ?
+- je dois payer l'expédition
+- combien je paie pour l'envoi
+- le transport est offert ?
+- l'envoi coûte un supplément
+- des frais d'envoi en plus ?
 > La livraison est offerte en France et en Belgique, sans minimum d'achat.
 > Aucun frais de port : la livraison est offerte vers la France et la Belgique, quel que soit le montant.
 > La livraison est gratuite en France et en Belgique, sans condition de montant. Rien ne s'ajoute au paiement.
@@ -129,6 +151,9 @@ tags: [luckas]
 - vous livrez partout ?
 - zone de livraison
 - pays de livraison
+- vous expédiez à l'étranger
+- envoi possible hors de France et de Belgique
+- vous envoyez dans les DOM
 > Nous livrons la France et la Belgique. Pour le moment, nous ne livrons pas d'autres pays.
 > Estrora livre en France et en Belgique uniquement, pour le moment.
 
@@ -156,6 +181,10 @@ tags: [luckas]
 - num de suivi svp
 - suivi colis
 - elle en est où ma commande
+- comment savoir où est mon paquet
+- où se trouve mon colis en ce moment
+- je veux savoir où en est mon paquet
+- localiser mon colis
 > Dès l'expédition, vous recevez un mail avec votre numéro de suivi. Vous pouvez aussi suivre votre commande sur le site, à la rubrique « Suivi de commande ».
 > Votre numéro de suivi arrive par mail au moment de l'expédition. Le site a aussi une page « Suivi de commande ». Si vous ne trouvez rien, écrivez-nous à contact@estrora.com avec votre numéro de commande.
 
@@ -179,6 +208,13 @@ tags: [luckas]
 - vous passez par quel livreur
 - livré en boîte aux lettres ?
 - livraison en point retrait possible
+- vous passez par quel transporteur
+- c'est quel livreur
+- quelle entreprise livre
+- vous bossez avec la poste ?
+- vous utilisez quel transporteur
+- quelle société livre les colis
+- le transporteur c'est qui
 > Le transporteur varie selon le poids, la quantité, le montant du panier et le pays de livraison. Vous recevez votre numéro de suivi par mail dès l'expédition.
 > Nous choisissons le transporteur selon le colis et le pays de livraison. Le numéro de suivi vous arrive par mail au moment de l'expédition.
 
@@ -221,6 +257,13 @@ tags: [luckas]
 - ma commande est perdue
 - c'est normal que ce soit si long
 - vous avez oublié ma commande ?
+- je n'ai rien reçu
+- le colis n'est toujours pas là
+- ça fait des semaines que j'attends
+- le suivi dit livré mais je n'ai rien
+- toujours pas livré
+- le colis devait être là il y a longtemps
+- l'attente est trop longue pour mon colis
 > Regardez d'abord le suivi indiqué dans le mail d'expédition. Si le délai annoncé est dépassé, écrivez-nous à contact@estrora.com avec votre numéro de commande : nous faisons le point avec vous sous 24 h ouvrées.
 > Je suis désolé pour l'attente. Écrivez-nous à contact@estrora.com avec votre numéro de commande : nous vérifions où en est votre colis et nous vous répondons sous 24 h ouvrées.
 
@@ -241,5 +284,9 @@ tags: [luckas]
 - reçu cassé que faire
 - c arrivé tout cassé
 - l'abat-jour est cabossé à l'arrivée
+- c'est arrivé brisé
+- le verre est arrivé cassé
+- reçu en mauvais état
+- la lampe est cassée à l'ouverture du colis
 > Si votre colis arrive endommagé, écrivez-nous à contact@estrora.com avec des photos du problème : nous vous proposons un échange ou un remboursement.
 > Je suis désolé. Envoyez-nous des photos du colis et du produit à contact@estrora.com : vous aurez le choix entre un échange et un remboursement.
