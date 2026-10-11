@@ -93,6 +93,16 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
   verifier('1 onglet caché tant que le bandeau cookies est ouvert', sous && await p.isVisible('[data-lk-ouvrir]'), { sous });
 }
 
+// 1 bis. Onglet noir, icône de message, sans texte visible, nommé pour les lecteurs d'écran.
+{
+  const o = await p.evaluate(() => {
+    const e = document.querySelector('[data-lk-ouvrir]');
+    return { texte: e.textContent.trim(), label: e.getAttribute('aria-label') ?? '', fond: getComputedStyle(e).backgroundColor, svg: !!e.querySelector('svg') };
+  });
+  verifier('1 bis onglet noir avec icône de message, sans texte, avec un nom accessible',
+    o.texte === '' && o.svg && /Luckas/.test(o.label) && o.fond === 'rgb(36, 31, 25)', o);
+}
+
 // 2. Sur mobile, l'onglet ne couvre pas la barre d'achat.
 {
   const a = await p.locator('[data-lk-ouvrir]').boundingBox();
