@@ -73,6 +73,19 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
     return sortie('repli', choisir(base.textes.repli, '_repli'), null, null, salue);
   }
 
+  // Filet de sécurité : la question est mal comprise, mais elle parle d'un sujet connu (retour, livraison,
+  // garantie…) ; Luckas répond sur ce sujet plutôt que de renvoyer au mail (Raji, 2026-10-11).
+  function secours(termes, produit, salue) {
+    const carte = base.sujetsParDefaut ?? {};
+    // … seulement si Luckas comprend presque tous les mots : « abonnement Netflix » ne déclenche pas le prix.
+    if (index.couverture(termes) < (base.seuils.secours ?? 0)) return repli(salue);
+    for (const t of termes) {
+      const id = carte[t];
+      if (id && parId.has(id)) return repondreA(parId.get(id), produit, salue);
+    }
+    return repli(salue);
+  }
+
   function repondreA(intention, produit, salue) {
     if (intention.type === 'produit') {
       const p = produit ?? dernierProduit ?? (produitPage ? produits.get(produitPage.handle) : null) ?? null;
@@ -137,12 +150,12 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
     // Une réplique de conversation (« merci », « je m'appelle Luckas ») ne part que sur un score élevé :
     // un mot isolé (« facture au nom de ma société ») ne doit pas la déclencher.
     const minimum = parId.get(a?.id)?.type === 'conversation' ? (base.seuils.conversation ?? base.seuils.reponse) : base.seuils.reponse;
-    if (!a || a.score < minimum || !comprise) return repli(salueContenu);
+    if (!a || a.score < minimum || !comprise) return secours(termes, produit, salueContenu);
     const net = a.score >= (base.seuils.certitude ?? Infinity);
     const egalite = !net && b && b.score >= base.seuils.reponse && a.score - b.score < base.seuils.ecart;
     // Un mot seul (« temps », « quand ») ne répond que s'il colle à une formulation ; sinon, une question de
     // précision s'il hésite entre deux sujets, ou le repli.
-    if (new Set(termes).size === 1 && a.score < (base.seuils.motSeul ?? 0) && !egalite) return repli(salueContenu);
+    if (new Set(termes).size === 1 && a.score < (base.seuils.motSeul ?? 0) && !egalite) return secours(termes, produit, salueContenu);
     if (egalite) {
       const ia = parId.get(a.id);
       const ib = parId.get(b.id);

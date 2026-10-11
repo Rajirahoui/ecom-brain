@@ -57,7 +57,7 @@ tags: [luckas]
 - il y a la suspension avec ou juste l'abat-jour
 - elle se fixe sur un mur ?
 > {type}
->? Je n'ai pas cette précision pour {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? La fiche de {designation} ne le précise pas : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-dimensions
 @sujet des dimensions
@@ -91,7 +91,7 @@ tags: [luckas]
 - profondeur par rapport au mur
 - longueurs disponibles
 > {dimensions}
->? Je n'ai pas les mesures exactes de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Les mesures exactes de {designation} ne sont pas indiquées : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-matiere
 @sujet de la matière
@@ -113,7 +113,7 @@ tags: [luckas]
 - c'est en fer ?
 - la finition est en quoi
 > {matiere}
->? Je n'ai pas le détail des matières de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Le détail des matières de {designation} n'est pas indiqué : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-coloris
 @sujet des coloris
@@ -133,7 +133,7 @@ tags: [luckas]
 - teinte ?
 - quels coloris existent
 > {coloris}
->? Je n'ai pas le détail des coloris de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Les coloris de {designation} sont ceux proposés sur la fiche. Pour une question précise, écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-contenu
 @sujet du contenu du colis
@@ -162,7 +162,7 @@ tags: [luckas]
 - que contient la boîte
 - il y a une télécommande ?
 > {contenu}
->? Je n'ai pas le détail du colis de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Le détail du colis de {designation} n'est pas indiqué : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-ampoule
 @sujet de l'ampoule
@@ -190,8 +190,11 @@ tags: [luckas]
 - je dois acheter l'ampoule séparément
 - je dois prévoir une ampoule ?
 - l'ampoule est à acheter à part
+- on peut y mettre une ampoule LED
+- ampoule LED compatible
+- elle accepte une ampoule LED
 > {ampoule}
->? Je n'ai pas l'information sur l'ampoule de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? L'ampoule de {designation} n'est pas précisée sur la fiche : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-installation
 @sujet de l'installation
@@ -219,7 +222,7 @@ tags: [luckas]
 - comment on la fixe au plafond
 - comment monter l'abat-jour
 > {installation}
->? Je n'ai pas le détail de la pose de {designation}. Écrivez-nous à contact@estrora.com : nous vous guidons, réponse sous 24 h ouvrées.
+>? Pour la pose de {designation}, l'équipe vous guide : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-branchement
 @sujet du branchement
@@ -242,7 +245,7 @@ tags: [luckas]
 - raccordement au secteur
 - ça marche en USB ?
 > {branchement}
->? Je n'ai pas le détail du branchement de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Le branchement de {designation} n'est pas précisé sur la fiche : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-lumiere
 @sujet de la lumière
@@ -266,8 +269,11 @@ tags: [luckas]
 - elle éblouit ?
 - la lumière gêne les yeux ?
 - la couleur de lumière est réglable
+- elle éclaire assez
+- assez de lumière pour une cuisine
+- elle éclaire suffisamment
 > {lumiere}
->? Je n'ai pas le détail de la lumière de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Le rendu de la lumière de {designation} n'est pas détaillé : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-variateur
 @sujet du variateur
@@ -284,7 +290,7 @@ tags: [luckas]
 - ça marche avec un variateur
 - dimmer ?
 > {variateur}
->? Je n'ai pas l'information sur la variation de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? La compatibilité de {designation} avec un variateur n'est pas indiquée : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-salle-de-bain
 @sujet d'une pose en salle de bain
@@ -339,7 +345,7 @@ tags: [luckas]
 - le plafond va tenir ?
 - poids ?
 > {poids}
->? Je n'ai pas le poids de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? Le poids de {designation} n'est pas indiqué : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-cable
 @sujet du câble
@@ -360,7 +366,7 @@ tags: [luckas]
 - le fil est assez long pour un plafond haut
 - longueur de câble suffisante ?
 > {cable}
->? Je n'ai pas la longueur du câble de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? La longueur de câble de {designation} n'est pas indiquée : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-piece
 @sujet des pièces où le poser
@@ -385,7 +391,7 @@ tags: [luckas]
 - elle irait dans mon entrée
 - elle conviendrait à une chambre ?
 > {piece}
->? Je n'ai pas de conseil précis pour {designation}. Décrivez votre pièce à contact@estrora.com : nous vous répondons sous 24 h ouvrées.
+>? Décrivez votre pièce à contact@estrora.com : l'équipe vous dit si {designation} y trouve sa place, sous 24 h ouvrées.
 
 ## produit-origine
 @sujet de l'origine
@@ -401,7 +407,7 @@ tags: [luckas]
 - c'est chinois ?
 - pays d'origine
 > {origine}
->? Je n'ai pas l'origine de fabrication de {designation} sous la main. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? L'origine de fabrication de {designation} n'est pas indiquée sur la fiche : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-puissance
 @sujet de la puissance
@@ -417,7 +423,7 @@ tags: [luckas]
 - flux lumineux
 - puissance en watts
 > {puissance}
->? Je n'ai pas la puissance de {designation}. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+>? La puissance de {designation} n'est pas indiquée : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## produit-prix
 @sujet du prix

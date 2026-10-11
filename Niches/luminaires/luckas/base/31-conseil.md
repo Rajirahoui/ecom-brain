@@ -123,12 +123,12 @@ tags: [luckas]
 - quel modèle me conseillez vous
 - c'est quoi le mieux pour mon salon
 - quelle lampe pour ma chambre
-- je cherche une lampe pour mon entrée
 - que choisir pour une cuisine
 - aidez moi à choisir un luminaire
 - quoi choisir pour éclairer un salon
 - que me conseillez vous comme luminaire
 - vous me conseillez quel modèle
+- je veux une lampe pour mon entrée
 > Tout dépend de la pièce et de l'usage : une suspension au-dessus d'une table, une applique pour un couloir ou une tête de lit, une lampe à poser pour un chevet. Décrivez votre pièce à contact@estrora.com et nous vous conseillons sous 24 h ouvrées.
 > Dites-moi ce que vous voulez éclairer, ou décrivez votre pièce à contact@estrora.com : l'équipe vous répond sous 24 h ouvrées avec un conseil adapté.
 

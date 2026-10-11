@@ -50,9 +50,9 @@ tags: [luckas]
 - je passe commande, je reçois quand
 - une fois commandée elle arrive quand
 > {delaiLivraison}
->? Pour {designation}, comptez 2 à 9 jours ouvrés en France et en Belgique : 1 à 2 jours de préparation, puis 1 à 7 jours d'acheminement.
->? Votre commande arrive en 2 à 9 jours ouvrés : nous la préparons sous 1 à 2 jours ouvrés, puis le transporteur l'achemine en 1 à 7 jours ouvrés.
->? Comptez 2 à 9 jours ouvrés au total pour {designation}. Le numéro de suivi vous est envoyé par mail dès l'expédition.
+>? Votre commande arrive en 2 à 9 jours ouvrés, et la livraison est offerte.
+>? Comptez 2 à 9 jours ouvrés pour recevoir {designation}, livraison offerte en France et en Belgique.
+>? {Designation} arrive chez vous en 2 à 9 jours ouvrés. Le numéro de suivi vous est envoyé par mail dès l'envoi.
 
 ## livraison-preparation
 @type produit
@@ -84,8 +84,8 @@ tags: [luckas]
 - combien de temps entre la commande et l'expédition
 - l'expédition se fait le lendemain ?
 > {delaiLivraison}
->? Nous préparons et expédions votre commande sous 1 à 2 jours ouvrés, hors week-ends et jours fériés.
->? Votre commande part sous 1 à 2 jours ouvrés, hors week-ends et jours fériés. Vous recevez alors un mail avec le numéro de suivi.
+>? Nous expédions votre commande sous 1 à 2 jours ouvrés, et elle arrive en 2 à 9 jours ouvrés au total.
+>? Votre commande part sous 1 à 2 jours ouvrés. Vous recevez alors un mail avec le numéro de suivi.
 
 ## livraison-frais
 @sujet des frais de livraison
@@ -124,8 +124,8 @@ tags: [luckas]
 - la livraison coûte combien
 - combien pour la livraison
 > La livraison est offerte en France et en Belgique, sans minimum d'achat.
-> Aucun frais de port : la livraison est offerte vers la France et la Belgique, quel que soit le montant.
-> La livraison est gratuite en France et en Belgique, sans condition de montant. Rien ne s'ajoute au paiement.
+> Rien à payer pour la livraison : elle est offerte en France et en Belgique, quel que soit le montant.
+> La livraison est gratuite en France et en Belgique, et rien ne s'ajoute au paiement.
 
 ## livraison-pays
 @sujet des pays livrés
@@ -158,8 +158,8 @@ tags: [luckas]
 - vous expédiez à l'étranger
 - envoi possible hors de France et de Belgique
 - vous envoyez dans les DOM
-> Nous livrons la France et la Belgique. Pour le moment, nous ne livrons pas d'autres pays.
-> Estrora livre en France et en Belgique uniquement, pour le moment.
+> Nous livrons la France et la Belgique, avec la livraison offerte. Pour le moment, nous ne livrons pas d'autres pays.
+> Estrora livre en France et en Belgique, livraison offerte. Les autres pays ne sont pas encore desservis.
 
 ## livraison-suivi
 @sujet du suivi de votre colis
@@ -239,8 +239,8 @@ tags: [luckas]
 - l'adresse est fausse
 - adresse incomplète sur la commande
 - oubli du numéro de rue
-> Écrivez-nous au plus vite à contact@estrora.com, avant l'expédition : nous modifions l'adresse si c'est encore possible.
-> Envoyez la bonne adresse à contact@estrora.com le plus tôt possible. Tant que le colis n'est pas parti, nous la corrigeons dans la mesure du possible.
+> Pas de souci : envoyez la bonne adresse à contact@estrora.com, nous la corrigeons tant que le colis n'est pas parti.
+> Écrivez-nous vite à contact@estrora.com avec la bonne adresse : tant que le colis n'est pas expédié, nous la modifions.
 
 ## livraison-retard
 @sujet d'un colis en retard
@@ -268,8 +268,8 @@ tags: [luckas]
 - toujours pas livré
 - le colis devait être là il y a longtemps
 - l'attente est trop longue pour mon colis
-> Regardez d'abord le suivi indiqué dans le mail d'expédition. Si le délai annoncé est dépassé, écrivez-nous à contact@estrora.com avec votre numéro de commande : nous faisons le point avec vous sous 24 h ouvrées.
-> Je suis désolé pour l'attente. Écrivez-nous à contact@estrora.com avec votre numéro de commande : nous vérifions où en est votre colis et nous vous répondons sous 24 h ouvrées.
+> Écrivez-nous à contact@estrora.com avec votre numéro de commande : nous vérifions où en est votre colis et vous répondons sous 24 h ouvrées.
+> Envoyez-nous votre numéro de commande à contact@estrora.com : nous faisons le point sur votre colis et revenons vers vous sous 24 h ouvrées.
 
 ## livraison-abime
 @sujet d'un colis abîmé
@@ -292,5 +292,17 @@ tags: [luckas]
 - le verre est arrivé cassé
 - reçu en mauvais état
 - la lampe est cassée à l'ouverture du colis
-> Si votre colis arrive endommagé, écrivez-nous à contact@estrora.com avec des photos du problème : nous vous proposons un échange ou un remboursement.
-> Je suis désolé. Envoyez-nous des photos du colis et du produit à contact@estrora.com : vous aurez le choix entre un échange et un remboursement.
+> Écrivez-nous à contact@estrora.com avec une photo : vous choisissez entre un échange et un remboursement.
+> Envoyez une photo du colis et du produit à contact@estrora.com : nous vous proposons un échange ou un remboursement.
+
+## livraison-emballage
+@sujet de l'emballage
+- elle est bien emballée
+- c'est bien protégé dans le colis
+- l'emballage est solide
+- elle risque de se casser pendant le transport
+- le colis est bien protégé ?
+- emballage soigné ?
+> Chaque commande part avec un numéro de suivi, et si le colis arrive abîmé, vous choisissez entre un échange et un remboursement.
+> Le colis voyage avec un numéro de suivi. Au moindre dégât à l'arrivée, vous avez le choix entre un échange et un remboursement.
+

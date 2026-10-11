@@ -24,16 +24,21 @@ export function creerIndex(docs) {
 
   const vecteurs = docs.map(d => ({ id: d.id, v: vecteur(d.termes) }));
 
+  function couverture(termes) {
+    let total = 0;
+    let connu = 0;
+    for (const t of new Set(termes)) { total += idf(t); if (df.has(t)) connu += idf(t); }
+    return total ? connu / total : 0;
+  }
+
   return {
     // couverture : part du poids de la question (idf) faite de mots que la base connaît. Un seul mot connu
     // au milieu de mots inconnus (« compte Instagram ») ne suffit pas à répondre ; un mot connu ailleurs
     // dans la base (« ou », « retour ») ne compte pas comme incompris.
+    couverture,
     noter(termes) {
       const q = vecteur(termes);
-      let total = 0;
-      let connu = 0;
-      for (const t of new Set(termes)) { total += idf(t); if (df.has(t)) connu += idf(t); }
-      const couverture = total ? connu / total : 0;
+      const couv = couverture(termes);
       const meilleurs = new Map();
       for (const d of vecteurs) {
         let s = 0;
@@ -41,7 +46,7 @@ export function creerIndex(docs) {
           const x = d.v.get(t);
           if (x) s += w * x;
         }
-        if (s > (meilleurs.get(d.id)?.score ?? 0)) meilleurs.set(d.id, { score: s, couverture });
+        if (s > (meilleurs.get(d.id)?.score ?? 0)) meilleurs.set(d.id, { score: s, couverture: couv });
       }
       return [...meilleurs].map(([id, m]) => ({ id, ...m })).sort((a, b) => b.score - a.score);
     }

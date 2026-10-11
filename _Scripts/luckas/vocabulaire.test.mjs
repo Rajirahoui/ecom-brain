@@ -38,3 +38,8 @@ test('un mot vide mal écrit (« vodrais », « souhate ») est reconnu comme vi
   assert.equal(v.canon('commet'), null);
   assert.equal(v.canon('comande'), racine('commande'));
 });
+
+test('jamais de correction vers un mot de 3 lettres (« fera » ne devient pas « fer »)', () => {
+  const v = creerVocabulaire({ familles: [], mots: ['fer', 'verre'] });
+  assert.equal(v.corriger('fera'), null);
+});

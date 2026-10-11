@@ -32,7 +32,7 @@ export const VIDES = new Set((
   'propose proposes proposee proposees proposez fais fait faire faites font plus aller ' +
   'peut puis pourrai pourrais pourra possible bout aussi encore deja tres trop juste vraiment exactement ' +
   'moi meme toi lui eux leur ceux ici mais car ni or comme cela ceci voila ' +
-  'estce ah oh bon ben hein'
+  'estce ah oh bon ben hein til tils ti'
 ).split(' '));
 
 const SUFFIXES = [

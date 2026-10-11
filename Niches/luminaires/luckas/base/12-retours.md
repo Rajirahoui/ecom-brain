@@ -28,9 +28,20 @@ tags: [luckas]
 - combien de jours pour changer d'avis
 - jusqu'à quand je peux renvoyer
 - c possible de renvoyer dans les 14 jours
-> Vous avez 14 jours à compter de la réception du colis pour changer d'avis, sans avoir à vous justifier.
-> Le droit de rétractation est de 14 jours après la réception. Vous n'avez pas à donner de raison.
-> Vous disposez de 14 jours après la livraison pour nous renvoyer l'article, sans motif à fournir.
+- les retours sont possibles ?
+- retour disponible ?
+- on peut faire un retour ?
+- vous acceptez les retours ?
+- le retour est possible ?
+- c'est possible de la retourner
+- les retours sont acceptés
+- je pourrai la retourner si besoin
+- retours possibles chez vous ?
+- combien de temps pour la rendre
+- j'ai combien de jours pour la rendre
+- délai pour la rendre
+> Bien sûr ! Vous avez 14 jours après réception pour nous la retourner, sans avoir à vous justifier, et le retour est gratuit.
+> Oui, sans souci : vous avez 14 jours après réception pour changer d'avis, et le retour est gratuit.
 
 ## retour-frais
 @sujet des frais de retour
@@ -45,8 +56,8 @@ tags: [luckas]
 - vous payez le retour ?
 - étiquette de retour fournie ?
 - c'est à moi de payer l'envoi du retour
-> Les frais d'expédition du retour sont à notre charge, sans condition de montant.
-> Le retour ne vous coûte rien : nous prenons les frais d'expédition en charge.
+> Le retour est gratuit : nous prenons les frais d'expédition en charge.
+> Rien à payer : les frais de retour sont pour nous.
 
 ## retour-conditions
 @sujet des conditions de retour
@@ -69,8 +80,8 @@ tags: [luckas]
 - le carton d'origine est exigé pour renvoyer
 - une lampe installée peut être retournée ?
 - retour possible après installation
-> Pour être accepté, l'article revient dans son état d'origine et complet (emballage, accessoires, notice), à l'état neuf, avec la facture d'achat jointe au colis.
-> Le produit doit revenir complet, neuf, dans son emballage d'origine avec ses accessoires et sa notice, et la facture d'achat dans le colis.
+> Il suffit que l'article revienne complet, dans son emballage d'origine et à l'état neuf, avec la facture.
+> Renvoyez-le simplement complet, à l'état neuf, dans son emballage d'origine et avec la facture.
 
 ## retour-procedure
 @sujet de la démarche de retour
@@ -90,8 +101,8 @@ tags: [luckas]
 - la marche à suivre pour un retour
 - comment ça se passe pour renvoyer
 - quelles sont les démarches de retour
-> Écrivez-nous à contact@estrora.com. Une fois votre demande validée, vous renvoyez le produit à notre adresse de Liège, en Belgique, avec la facture d'achat.
-> Envoyez votre demande à contact@estrora.com. Après validation, nous vous indiquons comment renvoyer le colis à notre adresse de Liège.
+> C'est simple : écrivez-nous à contact@estrora.com, nous validons le retour et vous indiquons l'adresse. Les frais de retour sont pour nous.
+> Un mail à contact@estrora.com suffit : nous validons votre retour et vous donnons l'adresse, frais de retour à notre charge.
 
 ## retour-formulaire
 @sujet du formulaire de rétractation
@@ -122,8 +133,8 @@ tags: [luckas]
 - quand est ce que je récupère l'argent
 - je serai remboursé dans combien de temps
 - quand je récupère mon argent après le retour
-> Une fois l'article reçu et vérifié, vous êtes remboursé sous 14 jours au plus.
-> Le remboursement part dans un délai de 14 jours au plus, dès que nous avons reçu et vérifié l'article.
+> Dès que l'article nous revient, vous êtes remboursé sous 14 jours au plus, sur votre moyen de paiement.
+> Vous êtes remboursé sous 14 jours au plus après réception de l'article, sur la carte utilisée pour la commande.
 
 ## remboursement-moyen
 @sujet du mode de remboursement
@@ -154,8 +165,8 @@ tags: [luckas]
 - échanger le produit
 - vous faites les échanges
 - changer contre un autre luminaire
-> Oui, dans les 14 jours après la réception, vous pouvez demander un échange. Écrivez-nous à contact@estrora.com en indiquant le modèle ou la variante souhaitée.
-> Un échange est possible dans les 14 jours suivant la réception. Envoyez votre demande à contact@estrora.com, avec la variante que vous voulez à la place.
+> Oui, vous pouvez l'échanger dans les 14 jours après réception : écrivez-nous à contact@estrora.com avec le modèle souhaité.
+> Bien sûr, un échange est possible dans les 14 jours : indiquez-nous à contact@estrora.com la variante que vous préférez.
 
 ## produit-defectueux
 @sujet d'un produit défectueux
@@ -181,8 +192,8 @@ tags: [luckas]
 - une pièce manquait dans le colis
 - il manquait quelque chose dans le carton
 - elle est en panne
-> Je suis désolé. Écrivez-nous à contact@estrora.com avec des photos ou une courte vidéo du problème : nous vous proposons un échange ou un remboursement.
-> Envoyez-nous une photo ou une vidéo du défaut à contact@estrora.com. Vous aurez le choix entre un échange et un remboursement.
+> Désolé pour ce souci. Écrivez-nous à contact@estrora.com avec une photo ou une courte vidéo : vous choisissez entre un échange et un remboursement.
+> Envoyez une photo ou une vidéo du problème à contact@estrora.com : nous vous proposons un échange ou un remboursement.
 
 ## garantie-legale
 @sujet de la garantie
@@ -199,5 +210,9 @@ tags: [luckas]
 - elle est couverte si elle tombe en panne
 - une panne après quelques mois c'est couvert
 - garantie en cas de panne
-> Vos luminaires sont couverts par la garantie légale de conformité de 2 ans, à compter de la livraison.
-> Garantie légale de conformité de 2 ans à partir de la livraison. En cas de souci, écrivez-nous à contact@estrora.com.
+- il y a une garantie
+- garantie de combien
+- c'est garanti combien
+> Oui, vos luminaires sont garantis 2 ans.
+> Oui : garantie 2 ans à partir de la livraison. En cas de souci, écrivez-nous à contact@estrora.com.
+

@@ -19,3 +19,7 @@ test('idempotent', () => {
   assert.equal(typographier(t), t);
 });
 test('ne touche pas au mail', () => assert.equal(typographier('Écrivez à contact@estrora.com.'), 'Écrivez à contact@estrora.com.'));
+
+test('insécable entre nombre et ans, mois', () => {
+  assert.equal(typographier('garantis 2 ans et 6 mois.'), 'garantis 2 ans et 6 mois.');
+});

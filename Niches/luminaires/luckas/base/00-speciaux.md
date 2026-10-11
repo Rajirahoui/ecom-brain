@@ -13,8 +13,8 @@ tags: [luckas]
 > Bonjour à vous !
 
 ## _repli
-> Je n'ai pas la réponse à cette question. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
-> Là, je préfère ne pas vous répondre au hasard. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+> Cette question mérite une réponse précise de l'équipe : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+> Pour vous répondre avec certitude, l'équipe s'en charge : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
 
 ## _precision
 > Vous parlez {sujetA} ou {sujetB} ?

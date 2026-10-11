@@ -71,8 +71,8 @@ tags: [luckas]
 - des frais d'annulation ?
 - annulation gratuite ?
 - je ne veux plus de cette commande, j'annule
-> Écrivez-nous à contact@estrora.com avant l'expédition : l'annulation est sans frais. Si le colis est déjà parti, vous gardez 14 jours après la réception pour vous rétracter.
-> Vous pouvez annuler sans frais tant que la commande n'est pas expédiée : écrivez-nous à contact@estrora.com. Une fois le colis reçu, le droit de rétractation de 14 jours prend le relais.
+> Bien sûr. Écrivez-nous à contact@estrora.com avant l'expédition : l'annulation est sans frais. Une fois le colis reçu, vous avez encore 14 jours pour changer d'avis.
+> Pas de souci : tant que la commande n'est pas expédiée, l'annulation est sans frais, il suffit d'écrire à contact@estrora.com.
 
 ## commande-paiement-moyens
 @sujet des moyens de paiement
@@ -141,8 +141,8 @@ tags: [luckas]
 - mes données bancaires sont en sécurité
 - ma carte est protégée ?
 - c'est sécurisé de payer chez vous
-> Le paiement est sécurisé et se fait au moment de la commande, par carte bancaire. Estrora est basée à Liège, en Belgique, et vous pouvez nous écrire à tout moment à contact@estrora.com.
-> Oui, le paiement passe par une page sécurisée. Pour toute question avant d'acheter, l'équipe vous répond à contact@estrora.com sous 24 h ouvrées.
+> Le paiement est sécurisé, par carte bancaire, et vous gardez 14 jours après réception pour changer d'avis, avec le retour gratuit. Estrora est basée à Liège, en Belgique.
+> Vous payez sur une page sécurisée, livraison offerte, et le retour est gratuit pendant 14 jours. L'équipe vous répond à contact@estrora.com sous 24 h ouvrées.
 
 ## commande-prix-ttc
 @sujet des taxes
@@ -228,3 +228,17 @@ tags: [luckas]
 - grosse quantité pour un hôtel
 > Estrora vend aux particuliers, pour un usage personnel. Pour une demande particulière, écrivez-nous à contact@estrora.com.
 > Notre boutique s'adresse aux particuliers. Si vous avez un projet précis, décrivez-le à contact@estrora.com : nous vous répondons sous 24 h ouvrées.
+
+## commande-go
+@sujet de votre commande
+- ok je commande
+- je vais commander
+- je la prends
+- c'est parti je commande
+- je vais la commander
+- je passe commande maintenant
+- je vais l'acheter
+- banco je la prends
+> Parfait ! Choisissez votre variante sur la fiche, puis « Ajouter au panier ». La livraison est offerte et vous avez 14 jours pour changer d'avis.
+> Très bon choix. Il ne reste qu'à l'ajouter au panier : livraison offerte, et 14 jours pour changer d'avis si besoin.
+

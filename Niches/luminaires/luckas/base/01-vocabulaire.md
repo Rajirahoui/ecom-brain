@@ -59,3 +59,4 @@ tags: [luckas]
 - douane: douane*, importation*
 - quantite: dizaine*, vingtaine*, trentaine*, cinquantaine*, centaine*, trente, cinquante, cent
 - cogner: cogn*, taper, tape, heurt*
+- emballage: emball*, protege*, protection

@@ -44,3 +44,30 @@ test('le conseil sur les culots ne prétend pas que chaque fiche l’indique', (
   const culot = base.intentions.find(i => i.id === 'conseil-culot');
   for (const t of culot.reponses) assert.doesNotMatch(t, /chaque luminaire/, t);
 });
+
+test('retours : la question de Raji reçoit une réponse claire et rassurante', () => {
+  const r = sur(ATELIER).repondre('et le retour sont til disponible ?');
+  assert.equal(r.intention, 'retour-delai');
+  assert.match(r.texte, /^(Bien sûr|Oui)/);
+  assert.match(r.texte, /14 jours/);
+  assert.match(r.texte, /gratuit/);
+});
+
+test('livraison : réponse simple, « 2 à 9 jours ouvrés », livraison offerte', () => {
+  for (const q of ['la livraison prend combien de temps', 'délai de livraison ?', 'je la reçois quand ?']) {
+    const r = sur('galet-applique-murale-verre-aluminium').repondre(q);
+    assert.match(r.texte, /2 à 9 jours ouvrés/, q);
+  }
+});
+
+test('garantie : « garantis 2 ans » sans détour', () => {
+  const r = sur(ATELIER).repondre('il y a une garantie ?');
+  assert.equal(r.intention, 'garantie-legale');
+  assert.match(r.texte, /2 ans/);
+  assert.match(r.texte, /^(Oui|Bien sûr)/);
+});
+
+test('aucune réponse ne commence par « Je n’ai pas »', () => {
+  const tout = [...base.textes.repli, ...base.intentions.flatMap(i => [...i.reponses, ...i.sinon])];
+  for (const t of tout) assert.doesNotMatch(t, /^Je n’ai pas/, t);
+});

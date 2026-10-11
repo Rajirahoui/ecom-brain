@@ -18,7 +18,7 @@ function valeursPossibles(p) {
 
 export function assembler({ fichiers, produits, config, handlesEnLigne = [] }) {
   const erreurs = [];
-  const base = { mail: config.mail, seuils: config.seuils, preambules: config.preambules ?? [], familles: [], textes: {}, intentions: [], produits: [] };
+  const base = { mail: config.mail, seuils: config.seuils, preambules: config.preambules ?? [], sujetsParDefaut: config.sujetsParDefaut ?? {}, familles: [], textes: {}, intentions: [], produits: [] };
   const vus = new Map();
 
   for (const f of fichiers) {

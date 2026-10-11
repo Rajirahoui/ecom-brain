@@ -17,8 +17,8 @@ tags: [luckas]
 - vous vendez quoi
 - parlez moi de votre boutique
 - quels produits vendez vous
-> Estrora est une boutique en ligne de luminaires, basée à Liège, en Belgique. Nous livrons la France et la Belgique.
-> Estrora vend des luminaires en ligne : suspensions, appliques, abat-jour, lampes et lampadaires. La boutique est basée à Liège, en Belgique.
+> Estrora est une boutique de luminaires basée à Liège, en Belgique. Livraison offerte en France et en Belgique, et 14 jours pour changer d'avis.
+> Estrora vend des luminaires en ligne depuis Liège, en Belgique : suspensions, appliques, abat-jour, lampes et lampadaires.
 
 ## marque-ou
 @sujet de notre adresse

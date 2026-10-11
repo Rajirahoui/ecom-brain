@@ -207,3 +207,22 @@ test('estPreambule : une salutation ou « j’ai une question » seuls sont des 
   assert.equal(l.estPreambule('bonjour, quel est le délai de livraison ?'), false);
   assert.equal(l.estPreambule('quel est le délai de livraison ?'), false);
 });
+
+test('filet de sécurité : un sujet connu dans une question mal comprise donne la réponse de ce sujet', () => {
+  const base = structuredClone(BASE);
+  base.seuils.couverture = 0.95;
+  const question = 'et le retour il est faisable chez vous trucmuche';
+  assert.equal(creerLuckas(base).repondre(question).type, 'repli');
+  base.sujetsParDefaut = { retour: 'retour-delai' };
+  const r = creerLuckas(base).repondre(question);
+  assert.equal(r.intention, 'retour-delai');
+  assert.equal(r.texte, 'Vous avez 14 jours.');
+});
+
+test('filet de sécurité : seulement si presque tous les mots sont compris (seuil secours)', () => {
+  const base = structuredClone(BASE);
+  base.seuils.couverture = 0.95;
+  base.seuils.secours = 0.8;
+  base.sujetsParDefaut = { retour: 'retour-delai' };
+  assert.equal(creerLuckas(base).repondre('retour trucmuche machinchose').type, 'repli');
+});

@@ -1,7 +1,7 @@
 // Typographie française appliquée à la compilation : l'auteur tape au clavier, le client lit propre.
 const FINE = ' ';
 const INSEC = ' ';
-const UNITES = 'cm|mm|m|kg|g|W|V|h|K|lm|jours?|€|%';
+const UNITES = 'cm|mm|m|kg|g|W|V|h|K|lm|jours?|ans?|mois|€|%';
 
 export function typographier(texte) {
   return String(texte)

@@ -30,7 +30,7 @@ export function creerVocabulaire({ familles = [], mots = [], vides = new Set() }
     let meilleur = null;
     let dMin = tol + 1;
     for (const w of liste) {
-      if (Math.abs(w.length - m.length) > tol) continue;
+      if (w.length < 4 || Math.abs(w.length - m.length) > tol) continue;
       const d = distance(m, w, tol);
       const memeInitiale = w[0] === m[0];
       if ((m.length < 6 || d === 2) && !memeInitiale) continue;
