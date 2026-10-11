@@ -22,6 +22,7 @@
 - Rythme : délai = (1,5 à 2,5 s) + 20 ms par caractère, variation ±15 %, plafond 9 s. Au-delà de deux phrases, deux messages ; le second avec 60 % du délai.
 - Chiffres : uniquement ceux des sources (fiches en ligne, `products.*.mjs`, pages légales). Une donnée absente part sur la réponse « sinon », jamais au jugé.
 - Un seul style de bouton plein sur le store : celui de `.estrora-buy__cta`. Angles vifs, filets fins, aucune carte arrondie.
+- Luckas n'existe que sur les fiches produit. Le produit de la page est toujours le contexte par défaut : le client n'a pas à le nommer.
 - Écriture du thème : seulement après « je t'autorise » de Raji dans la conversation, d'abord sur une copie du thème.
 
 ## Review Focus
@@ -832,7 +833,7 @@ const BASE = {
     modele: ['Vous parlez de quel modèle ?'],
     produitSeul: ['Que voulez-vous savoir sur {designation} ?'],
     bonjour: ['Bonjour !'],
-    accueil: ['Bonjour, je suis Luckas.']
+    accueil: ['Bonjour, je suis Luckas.', 'Bonjour, une question sur {designation} ?']
   },
   intentions: [
     intention('salut', 'conversation', null, null, ['bonjour', 'salut', 'bonsoir'], ['Bonjour, que puis-je pour vous ?']),
@@ -955,7 +956,11 @@ test('un gabarit cassé ne fait jamais planter : repli', () => {
   assert.equal(creerLuckas(BASE).repondre('test gabarit cassé').type, 'repli');
 });
 
-test('accueil', () => assert.equal(creerLuckas(BASE).accueil(), 'Bonjour, je suis Luckas.'));
+test('accueil : nomme le produit de la page', () => {
+  assert.equal(creerLuckas(BASE, { produitPage: { handle: 'atelier-27' } }).accueil(), 'Bonjour, une question sur l’abat-jour Atelier 27 ?');
+});
+
+test('accueil sans produit de page : texte sans gabarit', () => assert.equal(creerLuckas(BASE).accueil(), 'Bonjour, je suis Luckas.'));
 ```
 
 - [ ] **Step 2: Vérifier l'échec**
@@ -1102,7 +1107,12 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
         return repli(false);
       }
     },
-    accueil: () => choisir(base.textes.accueil, '_accueil')
+    accueil() {
+      const p = produitPage ? produits.get(produitPage.handle) : null;
+      const avecProduit = base.textes.accueil.filter(t => t.includes('{'));
+      const liste = p && avecProduit.length ? avecProduit : base.textes.accueil.filter(t => !t.includes('{'));
+      return remplir(choisir(liste.length ? liste : ['Bonjour.'], '_accueil'), p ? valeurs(p) : {});
+    }
   };
 }
 ```
@@ -1110,7 +1120,7 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
 - [ ] **Step 4: Vérifier le succès**
 
 Run: `node --test "_Scripts/luckas/moteur.test.mjs"`
-Expected: PASS (17 tests). Si « deux intentions à égalité » ou « hors sujet » échoue, imprimer `index.noter(...)` pour la question en cause et corriger la logique, pas les seuils du test.
+Expected: PASS (18 tests). Si « deux intentions à égalité » ou « hors sujet » échoue, imprimer `index.noter(...)` pour la question en cause et corriger la logique, pas les seuils du test.
 
 - [ ] **Step 5: Lancer toute la suite**
 
@@ -1314,6 +1324,7 @@ test('textesAVerifier remplit les réponses produit pour chaque produit', () => 
   const t = textesAVerifier(base);
   assert.ok(t.includes('L’abat-jour Atelier 27 mesure 27 cm de diamètre.'));
   assert.ok(t.includes('Je n’ai pas les mesures de la lampe Colonne 183.'));
+  assert.ok(t.every(x => !x.includes('{')));
 });
 ```
 
@@ -1466,8 +1477,10 @@ export function assembler({ fichiers, produits, config }) {
   return { base, erreurs, stats };
 }
 
+const EXEMPLES = { designation: 'la lampe Atelier', nom: 'Atelier', sujetA: 'du délai de livraison', sujetB: 'des frais de livraison' };
+
 export function textesAVerifier(base) {
-  const out = new Set(Object.values(base.textes).flat());
+  const out = new Set(Object.values(base.textes).flat().map(t => remplir(t, EXEMPLES)));
   for (const i of base.intentions) {
     if (i.type !== 'produit') { i.reponses.forEach(t => out.add(t)); continue; }
     for (const p of base.produits) {
@@ -1897,8 +1910,9 @@ tags: [luckas]
 # Textes spéciaux de Luckas
 
 ## _accueil
+> Bonjour, je suis Luckas. Une question sur {designation}, sa livraison ou son installation ?
+> Bonjour, ici Luckas. Je vous renseigne volontiers sur {designation}. Que voulez-vous savoir ?
 > Bonjour, je suis Luckas. Je peux vous renseigner sur nos luminaires, la livraison ou une commande.
-> Bonjour, ici Luckas. Une question sur un luminaire, une livraison ou une commande ? Je vous écoute.
 
 ## _bonjour
 > Bonjour !
@@ -2195,6 +2209,7 @@ git commit -m "feat(luckas): réponses produit et conseils d'éclairage"
 2. sur mobile (390 × 844), le rectangle de l'onglet ne chevauche pas celui de `.estrora-barre` ;
 3. clic sur l'onglet : la fenêtre s'ouvre, le focus est dans le champ, l'en-tête contient « Luckas » et « assistant virtuel » ;
 4. l'accueil n'apparaît pas avant 1,5 s, « Luckas écrit… » est visible pendant l'attente, l'accueil est affiché à 9 s au plus ;
+4 bis. l'accueil nomme le produit de la page (« l’abat-jour Atelier 27 ») ;
 5. « elle fait quelle taille ? » → réponse « L’abat-jour Atelier 27 mesure 27 cm de diamètre. » (produit de la page) ;
 6. deux questions envoyées coup sur coup pendant que Luckas tape → deux réponses, dans l'ordre ;
 7. une question hors base → la réponse contient un lien `mailto:contact@estrora.com?subject=…&body=…` dont le corps contient la question ;
@@ -2227,6 +2242,7 @@ export function demarrer({ racine, base, produitPage = null, alea = Math.random,
   const file = [];
   let occupe = false;
   let historique = [];
+  const nomPage = produitPage ? base.produits.find(p => p.handle === produitPage.handle)?.nom ?? '' : '';
 
   const lire = () => { try { return JSON.parse(sessionStorage.getItem(CLE) || '[]'); } catch { return []; } };
   const sauver = () => { try { sessionStorage.setItem(CLE, JSON.stringify(historique.slice(-60))); } catch { /* navigation privée */ } };
@@ -2271,7 +2287,7 @@ export function demarrer({ racine, base, produitPage = null, alea = Math.random,
     while (file.length) {
       const question = file.shift();
       const r = luckas.repondre(question);
-      const produit = r.produit ? base.produits.find(p => p.handle === r.produit)?.nom ?? '' : '';
+      const produit = (r.produit ? base.produits.find(p => p.handle === r.produit)?.nom : null) ?? nomPage;
       await dire(r.texte, { question, produit });
     }
     occupe = false;
@@ -2400,16 +2416,16 @@ Expected: `Écrit : …/luckas.js`, moins de 30 Ko.
 </script>
 ```
 
-Ajouter dans `Niches/luminaires/theme/layout/theme.liquid`, juste après `{% render 'estrora-cookies' %}` :
+Ajouter dans `Niches/luminaires/theme/layout/theme.liquid`, juste après `{% render 'estrora-cookies' %}` (Luckas n'existe que sur les fiches produit) :
 
 ```liquid
-    {%- render 'estrora-luckas' -%}
+    {%- if template.name == 'product' -%}{%- render 'estrora-luckas' -%}{%- endif -%}
 ```
 
 - [ ] **Step 5: Vérifier le succès**
 
 Run: `node _Scripts/luckas/widget/construire.mjs Niches/luminaires/theme/assets/luckas.js && node Niches/luminaires/build-theme/test_luckas.mjs`
-Expected: 11 lignes `✓`, code de sortie 0.
+Expected: 12 lignes `✓`, code de sortie 0.
 
 - [ ] **Step 6: Commit**
 

@@ -20,6 +20,7 @@ Succès mesuré :
 - Il répond comme un humain : phrases naturelles, logiques, chaleureuses.
 - Il doit couvrir « absolument toutes » les questions possibles.
 - Quand il ne trouve pas : « Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées. »
+- **Luckas n'apparaît que sur les fiches produit** et connaît le produit de la page : le client n'a jamais à le nommer (Raji, 2026-10-11).
 - Le client doit avoir l'impression de parler à une personne : **aucun menu, aucun choix cliquable**, **zéro faute d'orthographe**, et un **temps de réponse humain** (Raji, 2026-10-11, après relecture de la première version).
 
 ## Règles non négociables
@@ -79,7 +80,7 @@ Environ 40 intentions générales, 12 intentions produit (dimensions, ampoule, e
 ## Le moteur
 
 1. **Normaliser** la question : minuscules, accents retirés, ponctuation retirée, abréviations SMS dépliées (« c » → « c'est », « koi » → « quoi »), mots vides retirés, racines françaises simples.
-2. **Repérer le produit** : un nom ou un surnom de produit cité dans la question gagne. Sinon, le produit de la page en cours. Sinon, le dernier produit de la conversation.
+2. **Repérer le produit** : le produit de la page est le contexte par défaut. Un autre produit cité par son nom l'emporte pour cette question, puis la conversation revient au dernier produit dont on a parlé.
 3. **Noter chaque intention** par BM25 sur ses formulations, avec synonymes (« lampe », « luminaire », « suspension ») et tolérance aux fautes (1 lettre d'écart à partir de 4 lettres, 2 à partir de 8).
 4. **Décider** :
    - score au-dessus du seuil et net écart avec la deuxième intention : la réponse ;
@@ -102,10 +103,10 @@ Le seuil se règle sur le banc de test, pas au jugé.
 ## L'interface
 
 - Charte Estrora : angles vifs, filets fins, aucune carte arrondie, aucune bulle ronde.
-- Bouton d'ouverture : un onglet rectangulaire « Une question ? » en bas à droite. Sur mobile, il se place au-dessus de la barre d'ajout au panier collante et ne la couvre jamais. Il reste caché tant que le bandeau cookies est affiché.
+- Le chat n'existe que sur les fiches produit (`template.name == 'product'`). Bouton d'ouverture : un onglet rectangulaire « Une question ? » en bas à droite. Sur mobile, il se place au-dessus de la barre d'ajout au panier collante et ne la couvre jamais. Il reste caché tant que le bandeau cookies est affiché.
 - Aucun menu, aucun sujet cliquable, aucune proposition de questions. Le seul élément cliquable dans une réponse est l'adresse mail. Le seul bouton plein du store reste l'ajout au panier.
 - En-tête : « Luckas » en titre, « assistant virtuel » en petit dessous (voir règle 1).
-- À l'ouverture, après un court délai : « Bonjour, je suis Luckas. Je peux vous renseigner sur nos luminaires, la livraison ou une commande. »
+- À l'ouverture, après un court délai, l'accueil nomme le produit de la page : « Bonjour, je suis Luckas. Une question sur l’abat-jour Atelier 27, sa livraison ou son installation ? »
 - Accessibilité : la fenêtre est un `dialog` non modal avec titre (le visiteur continue de naviguer), le focus va au champ de saisie à l'ouverture et revient à l'onglet à la fermeture, Échap ferme, les nouvelles réponses sont annoncées (`aria-live`).
 - La conversation est gardée pendant la visite (`sessionStorage`), effacée à la fermeture de l'onglet.
 
