@@ -20,13 +20,14 @@ Succès mesuré :
 - Il répond comme un humain : phrases naturelles, logiques, chaleureuses.
 - Il doit couvrir « absolument toutes » les questions possibles.
 - Quand il ne trouve pas : « Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h. »
+- Le client doit avoir l'impression de parler à une personne : **aucun menu, aucun choix cliquable**, **zéro faute d'orthographe**, et un **temps de réponse humain** (Raji, 2026-10-11, après relecture de la première version).
 
 ## Règles non négociables
 
-1. **Luckas ne se fait pas passer pour un humain.** L'en-tête du chat affiche « Luckas · assistant virtuel d'Estrora ». À « tu es un robot ? », il répond oui et donne le contact mail. Raison : gate HALAL (faire croire à un humain = tromper). Le ton humain reste permis.
+1. **Luckas a tout d'une conversation humaine, sauf le mensonge.** Ton, rythme, absence de menus : tout est humain. Deux garde-fous restent, au titre du gate HALAL : une mention discrète « assistant virtuel » en petit sous le prénom dans l'en-tête, et une réponse vraie à « tu es un robot ? » (il dit qu'il est l'assistant virtuel d'Estrora et donne le contact mail). Luckas ne dit jamais qu'il est humain et ne s'invente aucune vie (« je suis au bureau », « je reviens de pause »). La mention en en-tête est un seul texte de configuration : Raji tranche s'il veut la retirer.
 2. **Luckas n'invente rien.** Il ne peut renvoyer qu'une réponse écrite dans la base. Une information « non communiquée » sur la fiche reste non communiquée dans le chat.
 3. **Le délai de 24 h est un engagement.** Raji répond aux mails de contact@estrora.com sous 24 h. Sinon la phrase est fausse et doit changer.
-4. **Textes client** : aucun « — », aucune tournure « pas X, c'est Y », aucun mot qui trahit la revente (« fournisseur », « AliExpress », « Temu », « dropshipping »), aucune phrase qui nomme une déception pour rassurer ensuite. La compilation de la base échoue si un de ces motifs apparaît.
+4. **Textes client** : aucun « — », aucune tournure « pas X, c'est Y », aucun mot qui trahit la revente (« fournisseur », « AliExpress », « Temu », « dropshipping »), aucune phrase qui nomme une déception pour rassurer ensuite. Zéro faute d'orthographe, typographie française (espaces insécables avant « : ? ! », apostrophe typographique). La compilation de la base échoue si un de ces motifs apparaît ou si le correcteur signale un mot inconnu.
 5. **Aucune donnée ne quitte le navigateur.** Pas de cookie, pas d'envoi de la conversation. Rien à ajouter au bandeau cookies.
 
 ## Architecture
@@ -82,27 +83,38 @@ Environ 40 intentions générales, 12 intentions produit (dimensions, ampoule, e
 3. **Noter chaque intention** par BM25 sur ses formulations, avec synonymes (« lampe », « luminaire », « suspension ») et tolérance aux fautes (1 lettre d'écart à partir de 4 lettres, 2 à partir de 8).
 4. **Décider** :
    - score au-dessus du seuil et net écart avec la deuxième intention : la réponse ;
-   - deux intentions proches : « Vous voulez dire : A ou B ? » avec deux choix cliquables ;
-   - intention produit sans produit connu : « De quel modèle parlez-vous ? » avec la liste ;
+   - deux intentions proches : une question de précision écrite, comme le ferait un vendeur (« Vous parlez du délai de livraison ou du retour d'un article ? ») ; la réponse suivante du client est lue dans ce contexte ;
+   - intention produit sans produit connu : « Vous parlez de quel modèle ? » en texte ; le client tape le nom, même approximatif (« l'atelier », « la colonne »), et Luckas répond à la question de départ ;
    - score sous le seuil : la réponse de repli avec le lien mail.
 5. **Repli** : « Je n'ai pas la réponse à cette question. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h. » Le lien `mailto:` pré-remplit l'objet avec le nom du produit et le corps avec la question du visiteur.
 
 Le seuil se règle sur le banc de test, pas au jugé.
 
+## Le rythme humain
+
+- Pendant que Luckas « écrit », l'indicateur « Luckas écrit… » s'affiche.
+- Délai avant réponse : 1,5 à 2,5 s de lecture, plus environ 30 ms par caractère de la réponse, plafonné à 9 s, avec une variation aléatoire de 15 %. Une réponse courte arrive en 2 à 3 s, une longue en 6 à 9 s.
+- Une réponse de plus de deux phrases part en deux messages, avec un second délai plus court, comme une personne qui tape en deux fois.
+- Si le client écrit pendant que Luckas tape, Luckas termine puis traite le nouveau message.
+- Chaque intention porte deux à quatre formulations de réponse, tirées au hasard, pour que deux clients qui posent la même question ne reçoivent pas un texte identique mot pour mot. Les formulations disent toutes la même chose.
+- Pas d'émoji, pas de point d'exclamation en série, pas de formule de centre d'appel (« N'hésitez pas à… », « Je reste à votre disposition »).
+
 ## L'interface
 
 - Charte Estrora : angles vifs, filets fins, aucune carte arrondie, aucune bulle ronde.
 - Bouton d'ouverture : un onglet rectangulaire « Une question ? » en bas à droite. Sur mobile, il se place au-dessus de la barre d'ajout au panier collante et ne la couvre jamais. Il reste caché tant que le bandeau cookies est affiché.
-- Les choix cliquables et le lien mail sont des liens soulignés. Le seul bouton plein du store reste l'ajout au panier.
-- À l'ouverture : « Bonjour, je suis Luckas, l'assistant virtuel d'Estrora. Posez-moi votre question. » et quatre sujets cliquables : Livraison, Retours, Ampoule, Dimensions.
+- Aucun menu, aucun sujet cliquable, aucune proposition de questions. Le seul élément cliquable dans une réponse est l'adresse mail. Le seul bouton plein du store reste l'ajout au panier.
+- En-tête : « Luckas » en titre, « assistant virtuel » en petit dessous (voir règle 1).
+- À l'ouverture, après un court délai : « Bonjour, je suis Luckas. Je peux vous renseigner sur nos luminaires, la livraison ou une commande. »
 - Accessibilité : la fenêtre est un `dialog` avec titre, focus piégé, fermeture par Échap, nouvelles réponses annoncées (`aria-live`).
 - La conversation est gardée pendant la visite (`sessionStorage`), effacée à la fermeture de l'onglet.
 
 ## Tests
 
-- **Moteur (TDD, `node --test`)** : normalisation, repérage du produit, tolérance aux fautes, décision (réponse, choix, repli).
+- **Moteur (TDD, `node --test`)** : normalisation, repérage du produit, tolérance aux fautes, décision (réponse, question de précision, repli), contexte sur deux tours.
 - **Banc de questions** : un fichier de questions écrites **à part** des formulations de la base, avec la réponse attendue. Le compilateur affiche le taux de bonnes réponses. Seuil : 90 %, et 100 % de repli sur les questions hors base.
-- **Compilateur** : refuse une réponse vide, un produit en ligne sans données, un motif interdit du § 4.
+- **Compilateur** : refuse une réponse vide, un produit en ligne sans données, un motif interdit de la règle 4, un mot inconnu du correcteur (`nspell` + dictionnaire français, liste blanche pour les noms de produits).
+- **Rythme** : le calcul du délai et le découpage en deux messages sont testés (bornes, plafond, phrases courtes jamais coupées).
 - **Interface** : banc Playwright hors ligne, sur le modèle de `Niches/luminaires/build-theme/test_popup_cookies.mjs`. Aucune requête vers la boutique.
 
 ## Déploiement
