@@ -14,15 +14,15 @@
 <style>
   /* Direction artistique Estrora : Marcellus et Jost, encre #241F19 sur crème, touches de laiton, angles vifs,
      filets fins. Le seul bouton plein reste celui de l'achat (ici « Envoyer » en reprend le style). */
-  /* Onglet : carré noir, icône de bulle de message (pas de figure humaine : gate HALAL, et Luckas n'est pas un humain),
-     petit carré laiton en signe de présence. */
+  /* Onglet : carré brun laiton foncé, icône de casque-micro au trait (un objet, aucune figure humaine : gate HALAL),
+     petit carré laiton clair en signe de présence. */
   .e-lk-onglet { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40;
     width: 56px; height: 56px; padding: 0; display: grid; place-items: center;
-    border: 1px solid var(--e-texte, #241F19); border-radius: 0; cursor: pointer;
-    background: var(--e-texte, #241F19); color: #FAF6EF; box-shadow: 0 10px 30px rgba(36, 31, 25, .22);
+    border: 1px solid var(--e-laiton-fonce, #5E4214); border-radius: 0; cursor: pointer;
+    background: var(--e-laiton-fonce, #5E4214); color: #FAF6EF; box-shadow: 0 10px 30px rgba(36, 31, 25, .22);
     transition: opacity .2s ease, visibility .2s ease, background .2s ease; }
-  .e-lk-onglet::after { content: ''; position: absolute; top: 9px; right: 9px; width: 7px; height: 7px; background: var(--e-laiton, #8A6220); }
-  .e-lk-onglet:hover, .e-lk-onglet:focus-visible { background: #3E362B; }
+  .e-lk-onglet::after { content: ''; position: absolute; top: 9px; right: 9px; width: 7px; height: 7px; background: #E2C48A; }
+  .e-lk-onglet:hover, .e-lk-onglet:focus-visible { background: #4A3410; border-color: #4A3410; }
   .e-lk-onglet svg { width: 24px; height: 24px; display: block; }
   @media (max-width: 1000px) {
     html:has(.estrora-barre:not([hidden])) .e-lk-onglet { bottom: calc(80px + 12px + env(safe-area-inset-bottom)); }
@@ -74,7 +74,7 @@
   }
 </style>
 <button type="button" class="e-lk-onglet" data-lk-ouvrir aria-haspopup="dialog" aria-label="Une question ? Écrire à Luckas, l’assistant virtuel" title="Une question ?" hidden>
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M3.5 4.5h17v11.5h-9.5l-4.5 4v-4h-3z"/><path d="M7.5 9h9M7.5 12h6"/></svg>
+  <svg data-icone="casque" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4.5 13.5V12a7.5 7.5 0 0 1 15 0v1.5"/><path d="M3.5 13.5h3.5v5.5H3.5z"/><path d="M17 13.5h3.5v5.5H17z"/><path d="M19.5 19v.5a2.5 2.5 0 0 1-2.5 2.5h-3.5"/><path d="M11 22h2.5"/></svg>
 </button>
 <div class="e-lk" role="dialog" aria-modal="false" aria-labelledby="e-lk-nom" data-lk hidden>
   <div class="e-lk__tete">

@@ -97,10 +97,10 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
 {
   const o = await p.evaluate(() => {
     const e = document.querySelector('[data-lk-ouvrir]');
-    return { texte: e.textContent.trim(), label: e.getAttribute('aria-label') ?? '', fond: getComputedStyle(e).backgroundColor, svg: !!e.querySelector('svg') };
+    return { texte: e.textContent.trim(), label: e.getAttribute('aria-label') ?? '', fond: getComputedStyle(e).backgroundColor, icone: e.querySelector('svg')?.dataset.icone };
   });
-  verifier('1 bis onglet noir avec icône de message, sans texte, avec un nom accessible',
-    o.texte === '' && o.svg && /Luckas/.test(o.label) && o.fond === 'rgb(36, 31, 25)', o);
+  verifier('1 bis onglet brun avec icône de casque, sans texte, avec un nom accessible',
+    o.texte === '' && o.icone === 'casque' && /Luckas/.test(o.label) && o.fond === 'rgb(94, 66, 20)', o);
 }
 
 // 2. Sur mobile, l'onglet ne couvre pas la barre d'achat.
