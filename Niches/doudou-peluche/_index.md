@@ -2,7 +2,7 @@
 type: niche
 niche: "Doudou et peluche"
 statut: design
-etape_suivante: "MARQUE CHOISIE LE 11/10 : Calinuage (calinuage.fr et .com libres au RDAP). A FAIRE : antériorité INPI et EUIPO au navigateur avant achat du domaine ; persona § 1-3 ; maquette accueil + fiche produit en trois palettes (crème et bleu ciel en tête). Points bloquants avant build : certificats CE et EN 71 du fournisseur, plancher Amazon FR, panier ≥ 100 € par coffret naissance. Analyse : 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-11 — Doudou-nounours et plaid."
+etape_suivante: "EN ATTENTE DE RAJI (11/10) : envoyer le message de « Sourcing — message certificats » depuis son compte AliExpress (CE + EN 71, âge, composition, doudou plat). Store créé APRÈS le verdict (choix de Raji). FAIT : plancher FR (marques 11-20 € sur Amazon, fenêtre unitaire 20-30 €), économie (coffret B 102,90 € x4,19), persona BRIEF 1-8 (angle « prévu en double »), garde-fou boutique et sections Liquid tirées de la maquette (tests verts). Plan : Plan — lancement Calinuage (2026-10-11)."
 store_url: ""
 produit_live: ""
 live_depuis: ""
