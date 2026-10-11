@@ -37,11 +37,19 @@ const pageCta = page
 <div style="display:flex;justify-content:flex-end;padding:0 16px"><button type="button" class="estrora-buy__cta" style="width:min(100%,420px);height:56px">Ajouter au panier</button></div>
 <div style="height:1600px"></div>`);
 // Variante : bouton d'achat large et centré (il occupe les deux côtés de l'écran).
+// Variante : bloc d'achat haut (prix, offre, coloris) avec le bouton tout en bas, comme sur ordinateur.
+const pageBloc = page
+  .replace('<div class="estrora-barre" data-barre>', '<div class="estrora-barre" data-barre hidden>')
+  .replace('<body>', `<body><div style="height:1200px"></div>
+<form class="estrora-buy__form" style="width:420px;margin-left:auto;margin-right:16px;padding-top:500px;background:#eee">
+<button type="button" class="estrora-buy__cta" style="width:100%;height:56px">Ajouter au panier</button></form>
+<div style="height:1600px"></div>`);
 const pageCtaLarge = pageCta.replace('justify-content:flex-end', 'justify-content:center').replace('width:min(100%,420px)', 'width:min(100%,1100px)');
 const fichiers = {
   '/': ['text/html; charset=utf-8', page],
   '/cta': ['text/html; charset=utf-8', pageCta],
   '/cta-large': ['text/html; charset=utf-8', pageCtaLarge],
+  '/bloc': ['text/html; charset=utf-8', pageBloc],
   '/luckas.js': ['text/javascript', lire('../theme/assets/luckas.js')],
   '/base.json': ['application/json', lire('../theme/assets/luckas-base.json')]
 };
@@ -258,36 +266,68 @@ const ongletMasque = pg => pg.evaluate(() => {
   return document.querySelector('[data-lk-ouvrir]').hidden || s.visibility === 'hidden' || s.opacity === '0' || s.pointerEvents === 'none';
 });
 for (const [num, l, h] of [[19, 390, 844], [20, 1440, 900]]) {
+  // Le bouton d'achat traverse tout l'écran au défilement : à aucune position l'onglet ne doit le couvrir.
   const { c, pg } = await pageCtaOuverte(l, h);
-  const loin = !(await ongletMasque(pg)) && (await pg.evaluate(() => document.querySelector('.estrora-buy__cta').getBoundingClientRect().top)) > 0;
-  // Le bouton d'achat descend tout en bas de l'écran, là où se trouve l'onglet.
-  await pg.evaluate(hh => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - (hh - 70)); }, h);
-  await pg.waitForTimeout(200);
-  const dessous = await ongletMasque(pg);
+  const resultats = [];
+  for (const y of [h - 70, h - 130, h - 220, Math.round(h / 2), 120]) {
+    await pg.evaluate(yy => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - yy); }, y);
+    await pg.waitForTimeout(250);
+    const o = await pg.locator('[data-lk-ouvrir]').boundingBox();
+    const cta = await pg.locator('.estrora-buy__cta').boundingBox();
+    resultats.push({ y, ok: (await ongletMasque(pg)) || !croise(o, cta), masque: await ongletMasque(pg) });
+  }
   await pg.evaluate(() => window.scrollTo(0, 0));
-  await pg.waitForTimeout(200);
+  await pg.waitForTimeout(250);
   const revenu = !(await ongletMasque(pg));
-  verifier(`${num} onglet effacé quand il passerait sur le bouton d’achat (${l} px), puis revenu`, loin && dessous && revenu, { loin, dessous, revenu });
+  verifier(`${num} onglet jamais sur le bouton d’achat (${l} px), et visible quand le bouton est loin`, resultats.every(r => r.ok) && revenu, { resultats, revenu });
   await c.close();
 }
 {
   const { c, pg } = await pageCtaOuverte(1440, 900);
-  // Le bouton d'achat à mi-hauteur de l'écran, dans la zone où s'ouvre la fenêtre.
-  await pg.evaluate(() => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - 600); });
-  await pg.waitForTimeout(200);
+  // Chat ouvert, puis le bouton d'achat arrive à mi-hauteur de l'écran, dans la zone de la fenêtre.
   await pg.click('[data-lk-ouvrir]');
-  await pg.waitForTimeout(300);
+  await pg.waitForTimeout(200);
+  await pg.evaluate(() => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - 600); });
+  await pg.waitForTimeout(400);
   const fen = await pg.locator('[data-lk]').boundingBox();
   const cta = await pg.locator('.estrora-buy__cta').boundingBox();
   verifier('21 ordinateur : la fenêtre ouverte ne couvre pas le bouton d’achat', !croise(fen, cta), { fen, cta });
   await c.close();
 }
+{
+  // Ordinateur : l'onglet fermé ne recouvre jamais le bloc d'achat (prix, offre, coloris).
+  const { c, pg } = await pageCtaOuverte(1440, 900, '/bloc');
+  const resultats = [];
+  for (const y of [700, 450, 200]) {
+    await pg.evaluate(yy => { const r = document.querySelector('.estrora-buy__form').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - yy); }, y);
+    await pg.waitForTimeout(250);
+    const o = await pg.locator('[data-lk-ouvrir]').boundingBox();
+    const bloc = await pg.locator('.estrora-buy__form').boundingBox();
+    resultats.push({ y, ok: (await ongletMasque(pg)) || !croise(o, bloc) });
+  }
+  verifier('20 bis ordinateur : l’onglet fermé ne recouvre pas le bloc d’achat', resultats.every(r => r.ok), resultats);
+  await c.close();
+}
+{
+  // Le bloc d'achat (prix, offre) entre dans la zone de la fenêtre, le bouton est encore sous l'écran.
+  const { c, pg } = await pageCtaOuverte(1440, 900, '/bloc');
+  // Le client ouvre le chat en haut de page, puis fait défiler jusqu'au bloc d'achat.
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForTimeout(200);
+  await pg.evaluate(() => { const r = document.querySelector('.estrora-buy__form').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - 450); });
+  await pg.waitForTimeout(400);
+  const fen = await pg.locator('[data-lk]').boundingBox();
+  const bloc = await pg.locator('.estrora-buy__form').boundingBox();
+  const ongletAvant = true;
+  verifier('21 ter ordinateur : la fenêtre ne couvre pas le bloc d’achat (prix, offre), même bouton hors écran', !croise(fen, bloc), { fen, bloc });
+  await c.close();
+}
 for (const position of [600, 250]) {
   const { c, pg } = await pageCtaOuverte(1440, 900, '/cta-large');
-  await pg.evaluate(y => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - y); }, position);
-  await pg.waitForTimeout(200);
   await pg.click('[data-lk-ouvrir]');
-  await pg.waitForTimeout(300);
+  await pg.waitForTimeout(200);
+  await pg.evaluate(y => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - y); }, position);
+  await pg.waitForTimeout(400);
   const fen = await pg.locator('[data-lk]').boundingBox();
   const cta = await pg.locator('.estrora-buy__cta').boundingBox();
   verifier(`21 bis bouton large et centré à ${position} px : la fenêtre se loge au-dessus ou au-dessous, sans le couvrir`,

@@ -25,6 +25,12 @@
   @media (max-width: 1000px) {
     html:has(.estrora-barre:not([hidden])) .e-lk-onglet { bottom: calc(80px + 12px + env(safe-area-inset-bottom)); }
   }
+  /* Ordinateur : onglet vertical collé au bord droit, dans la marge, loin du bloc d'achat. */
+  @media (min-width: 1001px) {
+    .e-lk-onglet { right: 0; bottom: 140px; padding: 18px 12px 16px; border-right: 0; writing-mode: vertical-rl; transform: rotate(180deg);
+      box-shadow: 0 10px 30px rgba(36, 31, 25, .12); }
+    .e-lk-onglet::before { margin-bottom: 2px; }
+  }
   .e-lk { position: fixed; right: 16px; bottom: 16px; z-index: 70; width: min(392px, calc(100vw - 32px)); height: min(580px, calc(100dvh - 32px));
     display: flex; flex-direction: column; background: #FAF6EF; color: var(--e-texte, #241F19);
     border: 1px solid var(--e-trait, rgba(36, 31, 25, .18)); border-radius: 0; box-shadow: 0 24px 64px rgba(36, 31, 25, .2);
@@ -125,18 +131,23 @@
     // Boutons d'achat visibles à l'écran : le bouton de la fiche et celui de la barre collante.
     var ACHAT = '.estrora-buy__cta, .estrora-barre:not([hidden]) .estrora-barre__cta';
     function croise(a, b) { return a.left < b.right + 8 && b.left < a.right + 8 && a.top < b.bottom + 8 && b.top < a.bottom + 8; }
-    function achats() {
-      return [].slice.call(document.querySelectorAll(ACHAT)).map(function (e) { return e.getBoundingClientRect(); })
+    // La fenêtre ouverte évite tout le bloc d'achat (prix, offre, coloris, bouton), pas seulement le bouton.
+    var BLOC = ACHAT + ', .estrora-buy__prix, .estrora-buy__form';
+    function visibles(selecteur) {
+      return [].slice.call(document.querySelectorAll(selecteur)).map(function (e) { return e.getBoundingClientRect(); })
         .filter(function (r) { return r.width && r.height && r.bottom > 0 && r.top < window.innerHeight; });
     }
     function placer() {
-      var boutons = achats();
+      var boutons = visibles(ACHAT);
       var ro = onglet.getBoundingClientRect();
-      onglet.classList.toggle('e-lk-onglet--masque', boutons.some(function (r) { return croise(ro, r); }));
+      // Sur ordinateur, l'onglet évite tout le bloc d'achat ; sur mobile, où le bloc prend toute la largeur, seulement le bouton.
+      var aEviter = window.innerWidth > 1000 ? visibles(BLOC) : boutons;
+      onglet.classList.toggle('e-lk-onglet--masque', aEviter.some(function (r) { return croise(ro, r); }));
       if (!boite.hidden && window.innerWidth >= 750) {
         boite.classList.remove('e-lk--gauche');
         boite.style.top = boite.style.bottom = boite.style.height = '';
-        var gene = function () { var rb = boite.getBoundingClientRect(); return boutons.filter(function (r) { return croise(rb, r); })[0]; };
+        var zones = visibles(BLOC);
+        var gene = function () { var rb = boite.getBoundingClientRect(); return zones.filter(function (r) { return croise(rb, r); })[0]; };
         if (gene()) boite.classList.add('e-lk--gauche');
         // Le bouton occupe les deux côtés : la fenêtre se loge au-dessus ou au-dessous de lui.
         var r = gene();
