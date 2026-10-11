@@ -4,7 +4,7 @@ tags: [luckas]
 # Textes spéciaux de Luckas
 
 ## _accueil
-> Que voulez-vous savoir ?
+> Bonjour et bienvenue chez Estrora ! Que voulez-vous savoir ?
 
 ## _bonjour
 > Bonjour !

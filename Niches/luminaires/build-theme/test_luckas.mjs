@@ -127,8 +127,8 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
   const ecrit = await p.isVisible('[data-lk-frappe]');
   await p.clock.runFor(1600);
   const l = await luckas();
-  verifier('4 accueil « Que voulez-vous savoir ? » en moins de 1,6 s, après « Luckas écrit »',
-    ecrit && l.length === 1 && /^Que voulez-vous savoir\u202F\?$/.test((l[0]?.texte ?? '').trim()), { ecrit, l });
+  verifier('4 accueil « Bonjour et bienvenue chez Estrora ! Que voulez-vous savoir ? » en moins de 1,6 s, après « Luckas écrit »',
+    ecrit && l.length === 1 && /^Bonjour et bienvenue chez Estrora\u202F! Que voulez-vous savoir\u202F\?$/.test((l[0]?.texte ?? '').trim()), { ecrit, l });
 }
 
 // 5. Question sans nommer le produit : réponse sur le produit de la page.
