@@ -113,8 +113,18 @@
       onglet.classList.toggle('e-lk-onglet--masque', boutons.some(function (r) { return croise(ro, r); }));
       if (!boite.hidden && window.innerWidth >= 750) {
         boite.classList.remove('e-lk--gauche');
-        var rb = boite.getBoundingClientRect();
-        if (boutons.some(function (r) { return croise(rb, r); })) boite.classList.add('e-lk--gauche');
+        boite.style.top = boite.style.bottom = boite.style.height = '';
+        var gene = function () { var rb = boite.getBoundingClientRect(); return boutons.filter(function (r) { return croise(rb, r); })[0]; };
+        if (gene()) boite.classList.add('e-lk--gauche');
+        // Le bouton occupe les deux côtés : la fenêtre se loge au-dessus ou au-dessous de lui.
+        var r = gene();
+        if (r) {
+          var dessous = window.innerHeight - r.bottom - 24;
+          var dessus = r.top - 24;
+          if (dessous >= dessus) { boite.style.top = (r.bottom + 8) + 'px'; boite.style.bottom = '16px'; }
+          else { boite.style.top = '16px'; boite.style.bottom = (window.innerHeight - r.top + 8) + 'px'; }
+          boite.style.height = 'auto';
+        }
       }
     }
     var demande = false;

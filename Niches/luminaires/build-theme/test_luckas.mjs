@@ -36,9 +36,12 @@ const pageCta = page
   .replace('<body>', `<body><div style="height:1200px"></div>
 <div style="display:flex;justify-content:flex-end;padding:0 16px"><button type="button" class="estrora-buy__cta" style="width:min(100%,420px);height:56px">Ajouter au panier</button></div>
 <div style="height:1600px"></div>`);
+// Variante : bouton d'achat large et centré (il occupe les deux côtés de l'écran).
+const pageCtaLarge = pageCta.replace('justify-content:flex-end', 'justify-content:center').replace('width:min(100%,420px)', 'width:min(100%,1100px)');
 const fichiers = {
   '/': ['text/html; charset=utf-8', page],
   '/cta': ['text/html; charset=utf-8', pageCta],
+  '/cta-large': ['text/html; charset=utf-8', pageCtaLarge],
   '/luckas.js': ['text/javascript', lire('../theme/assets/luckas.js')],
   '/base.json': ['application/json', lire('../theme/assets/luckas-base.json')]
 };
@@ -242,10 +245,10 @@ for (const [num, ecart] of [[17, 300], [18, 1800]]) {
 
 // 19 à 22. Le chat ne gêne jamais le bouton d'achat.
 const croise = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
-async function pageCtaOuverte(largeur, hauteur) {
+async function pageCtaOuverte(largeur, hauteur, chemin = '/cta') {
   const c = await browser.newContext({ viewport: { width: largeur, height: hauteur } });
   const pg = await c.newPage();
-  await pg.goto(base + '/cta');
+  await pg.goto(base + chemin);
   await pg.evaluate(() => document.getElementById('e-ck').removeAttribute('data-ouvert'));
   await pg.waitForTimeout(100);
   return { c, pg };
@@ -277,6 +280,18 @@ for (const [num, l, h] of [[19, 390, 844], [20, 1440, 900]]) {
   const fen = await pg.locator('[data-lk]').boundingBox();
   const cta = await pg.locator('.estrora-buy__cta').boundingBox();
   verifier('21 ordinateur : la fenêtre ouverte ne couvre pas le bouton d’achat', !croise(fen, cta), { fen, cta });
+  await c.close();
+}
+for (const position of [600, 250]) {
+  const { c, pg } = await pageCtaOuverte(1440, 900, '/cta-large');
+  await pg.evaluate(y => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - y); }, position);
+  await pg.waitForTimeout(200);
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForTimeout(300);
+  const fen = await pg.locator('[data-lk]').boundingBox();
+  const cta = await pg.locator('.estrora-buy__cta').boundingBox();
+  verifier(`21 bis bouton large et centré à ${position} px : la fenêtre se loge au-dessus ou au-dessous, sans le couvrir`,
+    !croise(fen, cta) && fen.height >= 280, { fen, cta });
   await c.close();
 }
 {
