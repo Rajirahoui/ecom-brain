@@ -47,7 +47,7 @@
   .e-lk__fermer { margin-left: auto; width: 40px; height: 40px; display: grid; place-items: center; padding: 0; background: none; border: 0;
     font-size: 24px; font-weight: 300; line-height: 1; cursor: pointer; color: inherit; }
   .e-lk__fermer:hover { color: var(--e-laiton, #8A6220); }
-  .e-lk__fil { flex: 1; overflow-y: auto; list-style: none; margin: 0; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+  .e-lk__fil { flex: 1; overflow-y: auto; overscroll-behavior: contain; list-style: none; margin: 0; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
   .e-lk__msg { max-width: 86%; padding: 11px 14px; font-size: 14.5px; line-height: 1.55; border-radius: 0; overflow-wrap: anywhere; }
   .e-lk__msg--client { align-self: flex-end; background: var(--e-fond, #E9E3D8); }
   .e-lk__msg--luckas { align-self: flex-start; background: #FFFDF9; border: 1px solid var(--e-trait, rgba(36, 31, 25, .18)); border-left: 2px solid var(--e-laiton, #8A6220); }
@@ -160,6 +160,24 @@
           boite.style.height = 'auto';
         }
       }
+    }
+    // Mobile : quand le clavier s'ouvre (iPhone), la fenêtre se cale sur la zone visible au-dessus de lui,
+    // pour que les messages restent à l'écran sans faire défiler (Raji, 2026-10-11).
+    function caler() {
+      var vv = window.visualViewport;
+      var clavier = vv && !boite.hidden && window.innerWidth < 750 && vv.height < window.innerHeight - 80;
+      if (clavier) {
+        boite.style.top = vv.offsetTop + 'px';
+        boite.style.height = vv.height + 'px';
+        boite.style.bottom = 'auto';
+        fil.scrollTop = fil.scrollHeight;
+      } else if (window.innerWidth < 750) {
+        boite.style.top = boite.style.height = boite.style.bottom = '';
+      }
+    }
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', caler);
+      window.visualViewport.addEventListener('scroll', caler);
     }
     var demande = false;
     function placerBientot() { if (demande) return; demande = true; requestAnimationFrame(function () { demande = false; placer(); }); }

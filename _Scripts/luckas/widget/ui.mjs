@@ -41,7 +41,9 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
       li.append(texte.slice(pos));
     }
     fil.append(li);
-    fil.scrollTop = fil.scrollHeight;
+    // Le nouveau message vient à l'écran : en entier s'il tient, sinon depuis son début.
+    const debut = li.offsetTop - fil.offsetTop - 12;
+    fil.scrollTop = li.offsetHeight > fil.clientHeight - 24 ? debut : fil.scrollHeight;
   }
 
   function ajouter(msg) { historique.push(msg); sauver(); afficher(msg); }

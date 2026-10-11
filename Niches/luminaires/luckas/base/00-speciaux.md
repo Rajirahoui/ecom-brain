@@ -4,9 +4,7 @@ tags: [luckas]
 # Textes spéciaux de Luckas
 
 ## _accueil
-> Bonjour, je suis Luckas. Que voulez-vous savoir sur {designation} ?
-> Bonjour, ici Luckas, l'assistant d'Estrora. Une question sur {designation} ?
-> Bonjour, je suis Luckas. Que voulez-vous savoir ?
+> Que voulez-vous savoir ?
 
 ## _bonjour
 > Bonjour !

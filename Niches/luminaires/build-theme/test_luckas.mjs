@@ -127,8 +127,8 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
   const ecrit = await p.isVisible('[data-lk-frappe]');
   await p.clock.runFor(1600);
   const l = await luckas();
-  verifier('4 accueil en moins de 1,6 s, après « Luckas écrit »', ecrit && l.length === 1 && /Luckas/.test(l[0]?.texte ?? ''), { ecrit, l });
-  verifier('4 bis l’accueil nomme le produit de la page et invite à poser la question', /suspension Atelier 27/.test(l[0]?.texte ?? '') && /\?$/.test((l[0]?.texte ?? '').trim()), l);
+  verifier('4 accueil « Que voulez-vous savoir ? » en moins de 1,6 s, après « Luckas écrit »',
+    ecrit && l.length === 1 && /^Que voulez-vous savoir\u202F\?$/.test((l[0]?.texte ?? '').trim()), { ecrit, l });
 }
 
 // 5. Question sans nommer le produit : réponse sur le produit de la page.
@@ -239,7 +239,46 @@ const attendreReel = ms => new Promise(r => setTimeout(r, ms));
   await pg.clock.runFor(40000);
   const l = await textesLuckas(pg);
   verifier('14 question juste après l’ouverture : accueil, puis une seule réponse',
-    l.length === 2 && /Luckas/.test(l[0]) && /plaisir|De rien|Je vous en prie/.test(l[1]) && await pg.isHidden('[data-lk-frappe]'), l);
+    l.length === 2 && /Que voulez-vous savoir/.test(l[0]) && /plaisir|De rien|Je vous en prie/.test(l[1]) && await pg.isHidden('[data-lk-frappe]'), l);
+  await c.close();
+}
+
+// 23. Mobile, clavier ouvert (iPhone) : la fenêtre se cale au-dessus du clavier, et chaque réponse arrive à l'écran
+// sans que le client ait à faire défiler.
+{
+  const c = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  await c.addInitScript(() => {
+    const vv = new EventTarget();
+    Object.assign(vv, { width: 390, height: 844, offsetTop: 0, offsetLeft: 0, scale: 1 });
+    Object.defineProperty(window, 'visualViewport', { configurable: true, value: vv });
+    window.__clavier = (h, haut) => { vv.height = h; vv.offsetTop = haut; vv.dispatchEvent(new Event('resize')); };
+  });
+  const pg = await c.newPage();
+  await pg.clock.install({ time: new Date('2026-10-11T10:00:00Z') });
+  await pg.goto(base + '/');
+  await pg.evaluate(() => document.getElementById('e-ck').removeAttribute('data-ouvert'));
+  await pg.clock.runFor(100);
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForFunction(() => !!window.Luckas);
+  await pg.clock.runFor(2000);
+  await pg.evaluate(() => window.__clavier(450, 120));
+  await pg.clock.runFor(100);
+  const fen = await pg.locator('[data-lk]').boundingBox();
+  for (const q of ['quelle matière ?', 'quels coloris ?', 'elle se branche comment ?', 'c’est quoi le délai de livraison ?']) {
+    await pg.fill('[data-lk-champ]', q); await pg.press('[data-lk-champ]', 'Enter');
+    await pg.clock.runFor(20000);
+  }
+  const vu = await pg.evaluate(() => {
+    const fil = document.querySelector('[data-lk-fil]').getBoundingClientRect();
+    const dernier = [...document.querySelectorAll('li.e-lk__msg--luckas')].at(-1).getBoundingClientRect();
+    return { haut: dernier.top >= fil.top - 1 && dernier.top < fil.bottom, bas: dernier.bottom <= fil.bottom + 1 || dernier.height > fil.height };
+  });
+  await pg.evaluate(() => window.__clavier(844, 0));
+  await pg.clock.runFor(100);
+  const apres = await pg.locator('[data-lk]').boundingBox();
+  const barre = await pg.locator('.estrora-barre').boundingBox();
+  verifier('23 clavier ouvert : fenêtre calée sur la zone visible, dernière réponse entièrement à l’écran, puis retour au-dessus de la barre',
+    Math.abs(fen.y - 120) <= 1 && Math.abs(fen.height - 450) <= 1 && vu.haut && vu.bas && apres.y + apres.height <= barre.y + 1, { fen, vu, apres, barre });
   await c.close();
 }
 
@@ -256,7 +295,7 @@ for (const [num, ecart] of [[17, 300], [18, 1800]]) {
   await pg.press('[data-lk-champ]', 'Enter');
   await pg.clock.runFor(40000);
   const l = await textesLuckas(pg);
-  const reponses = l.filter(x => !/Luckas/.test(x));
+  const reponses = l.filter(x => !/Que voulez-vous savoir/.test(x));
   verifier(`${num} « bonjour » puis la question (${ecart} ms) : « Bonjour ! » + la réponse, rien d’autre`,
     /^Bonjour/.test(reponses[0] ?? '') && reponses.join(' ').includes('jours ouvrés') && !l.some(x => /que puis-je|je vous écoute|Dites-moi/.test(x)), l);
   await c.close();
