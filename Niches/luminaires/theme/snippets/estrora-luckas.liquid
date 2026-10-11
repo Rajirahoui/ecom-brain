@@ -22,6 +22,11 @@
     display: flex; flex-direction: column; background: #FAF6EF; color: var(--e-texte, #241F19);
     border: 1px solid var(--e-trait, #E6DED1); border-radius: 0; font-family: var(--e-sans, sans-serif); }
   .e-lk[hidden], .e-lk-onglet[hidden] { display: none; }
+  /* Le chat ne passe jamais devant le bouton d'achat (Raji, 2026-10-11) : l'onglet s'efface quand il le croiserait,
+     la fenêtre passe à gauche sur ordinateur, et s'arrête au-dessus de la barre collante sur mobile. */
+  .e-lk-onglet { transition: opacity .2s ease, visibility .2s ease; }
+  .e-lk-onglet--masque { opacity: 0; visibility: hidden; pointer-events: none; }
+  .e-lk--gauche { right: auto; left: 16px; }
   .e-lk__tete { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--e-trait, #E6DED1); }
   .e-lk__nom { margin: 0; font-family: var(--e-serif, serif); font-size: 18px; }
   .e-lk__statut { margin: 2px 0 0; font-size: 12px; color: #5E554A; }
@@ -39,6 +44,7 @@
   .e-lk__envoyer:hover { background: #3E362B; }
   @media (max-width: 749px) {
     .e-lk { right: 0; bottom: 0; width: 100vw; height: 100dvh; border: 0; }
+    html:has(.estrora-barre:not([hidden])) .e-lk { bottom: calc(80px + env(safe-area-inset-bottom)); height: calc(100dvh - 80px - env(safe-area-inset-bottom)); border-bottom: 1px solid var(--e-trait, #E6DED1); }
   }
 </style>
 <button type="button" class="e-lk-onglet" data-lk-ouvrir aria-haspopup="dialog" hidden>Une question ?</button>
@@ -94,8 +100,33 @@
       li.appendChild(a);
       li.appendChild(document.createTextNode(', nous vous répondons sous 24\u00A0h ouvrées.'));
     }
-    function majOnglet() { onglet.hidden = !!document.querySelector('.e-ck[data-ouvert]') || !boite.hidden; }
-    new MutationObserver(majOnglet).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['data-ouvert'] });
+    // Boutons d'achat visibles à l'écran : le bouton de la fiche et celui de la barre collante.
+    var ACHAT = '.estrora-buy__cta, .estrora-barre:not([hidden]) .estrora-barre__cta';
+    function croise(a, b) { return a.left < b.right + 8 && b.left < a.right + 8 && a.top < b.bottom + 8 && b.top < a.bottom + 8; }
+    function achats() {
+      return [].slice.call(document.querySelectorAll(ACHAT)).map(function (e) { return e.getBoundingClientRect(); })
+        .filter(function (r) { return r.width && r.height && r.bottom > 0 && r.top < window.innerHeight; });
+    }
+    function placer() {
+      var boutons = achats();
+      var ro = onglet.getBoundingClientRect();
+      onglet.classList.toggle('e-lk-onglet--masque', boutons.some(function (r) { return croise(ro, r); }));
+      if (!boite.hidden && window.innerWidth >= 750) {
+        boite.classList.remove('e-lk--gauche');
+        var rb = boite.getBoundingClientRect();
+        if (boutons.some(function (r) { return croise(rb, r); })) boite.classList.add('e-lk--gauche');
+      }
+    }
+    var demande = false;
+    function placerBientot() { if (demande) return; demande = true; requestAnimationFrame(function () { demande = false; placer(); }); }
+    function majOnglet() {
+      var cache = !!document.querySelector('.e-ck[data-ouvert]') || !boite.hidden;
+      if (onglet.hidden !== cache) onglet.hidden = cache;
+      placerBientot();
+    }
+    new MutationObserver(majOnglet).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['data-ouvert', 'hidden'] });
+    window.addEventListener('scroll', placerBientot, { passive: true });
+    window.addEventListener('resize', placerBientot);
     majOnglet();
     function charger() {
       if (pret) return pret;

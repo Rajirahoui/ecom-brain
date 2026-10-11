@@ -36,6 +36,11 @@ function page(handle) {
   .essai h1 { font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 30px; margin: 28px 0 8px; }
   .essai p { line-height: 1.5; }
   .essai button.essai__raz { margin-top: 12px; padding: 8px 12px; font: inherit; background: none; border: 1px solid #241F19; border-radius: 0; cursor: pointer; }
+  .estrora-buy__cta, .estrora-barre__cta { width: 100%; height: 56px; border: none; border-radius: 0; background: #241F19; color: #FAF6EF; font: inherit; font-size: 15px; letter-spacing: .06em; cursor: pointer; }
+  .essai__espace { height: 700px; border-left: 1px dashed rgba(36,31,25,.2); margin: 24px 0; padding-left: 12px; font-size: 13px; opacity: .6; }
+  .estrora-barre { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: 12px 16px; background: rgba(250,246,239,.94); border-top: 1px solid #E6DED1; }
+  .estrora-barre[hidden] { display: none; }
+  @media (min-width: 1001px) { .estrora-barre { display: none !important; } }
   .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 </style></head><body>
 <div class="essai__bandeau">Page d'essai locale de Luckas, rien n'est en ligne.</div>
@@ -46,7 +51,16 @@ function page(handle) {
   <p>${echapper(produit.champs?.resume ?? '')}</p>
   <p>Ouvrez « Une question ? » en bas à droite et parlez à Luckas comme un client.</p>
   <button type="button" class="essai__raz" onclick="sessionStorage.clear(); location.reload()">Recommencer une conversation</button>
+  <div class="essai__espace">Faites défiler : le bouton d'achat arrive plus bas. L'onglet du chat s'efface quand il passerait dessus.</div>
+  <button type="button" class="estrora-buy__cta" data-essai-cta>Ajouter au panier</button>
+  <div class="essai__espace">Sur mobile, la barre d'achat collante apparaît quand le bouton n'est plus à l'écran.</div>
 </main>
+<div class="estrora-barre" data-barre hidden><button type="button" class="estrora-barre__cta">Ajouter au panier</button></div>
+<script>
+  // Comme sur la vraie fiche : la barre collante s'affiche quand le bouton d'achat n'est plus visible.
+  new IntersectionObserver(function (e) { document.querySelector('[data-barre]').hidden = e[0].isIntersecting; })
+    .observe(document.querySelector('[data-essai-cta]'));
+</script>
 ${snippet}
 </body></html>`;
 }

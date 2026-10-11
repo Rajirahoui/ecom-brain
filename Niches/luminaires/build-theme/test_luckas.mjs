@@ -30,8 +30,15 @@ const page = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta n
 ${snippet}
 </body></html>`;
 
+// Variante avec le bouton d'achat de la fiche dans la page (colonne de droite sur ordinateur), barre collante masquée.
+const pageCta = page
+  .replace('<div class="estrora-barre" data-barre>', '<div class="estrora-barre" data-barre hidden>')
+  .replace('<body>', `<body><div style="height:1200px"></div>
+<div style="display:flex;justify-content:flex-end;padding:0 16px"><button type="button" class="estrora-buy__cta" style="width:min(100%,420px);height:56px">Ajouter au panier</button></div>
+<div style="height:1600px"></div>`);
 const fichiers = {
   '/': ['text/html; charset=utf-8', page],
+  '/cta': ['text/html; charset=utf-8', pageCta],
   '/luckas.js': ['text/javascript', lire('../theme/assets/luckas.js')],
   '/base.json': ['application/json', lire('../theme/assets/luckas-base.json')]
 };
@@ -230,6 +237,59 @@ for (const [num, ecart] of [[17, 300], [18, 1800]]) {
   const l = await textesLuckas(pg);
   verifier(`${num} « bonjour » puis la question (${ecart} ms) : « Bonjour ! » + la réponse, rien d’autre`,
     /^Bonjour/.test(l[0] ?? '') && l.join(' ').includes('jours ouvrés') && !l.some(x => /que puis-je|je vous écoute|Dites-moi/.test(x)), l);
+  await c.close();
+}
+
+// 19 à 22. Le chat ne gêne jamais le bouton d'achat.
+const croise = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+async function pageCtaOuverte(largeur, hauteur) {
+  const c = await browser.newContext({ viewport: { width: largeur, height: hauteur } });
+  const pg = await c.newPage();
+  await pg.goto(base + '/cta');
+  await pg.evaluate(() => document.getElementById('e-ck').removeAttribute('data-ouvert'));
+  await pg.waitForTimeout(100);
+  return { c, pg };
+}
+const ongletMasque = pg => pg.evaluate(() => {
+  const s = getComputedStyle(document.querySelector('[data-lk-ouvrir]'));
+  return document.querySelector('[data-lk-ouvrir]').hidden || s.visibility === 'hidden' || s.opacity === '0' || s.pointerEvents === 'none';
+});
+for (const [num, l, h] of [[19, 390, 844], [20, 1440, 900]]) {
+  const { c, pg } = await pageCtaOuverte(l, h);
+  const loin = !(await ongletMasque(pg)) && (await pg.evaluate(() => document.querySelector('.estrora-buy__cta').getBoundingClientRect().top)) > 0;
+  // Le bouton d'achat descend tout en bas de l'écran, là où se trouve l'onglet.
+  await pg.evaluate(hh => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - (hh - 70)); }, h);
+  await pg.waitForTimeout(200);
+  const dessous = await ongletMasque(pg);
+  await pg.evaluate(() => window.scrollTo(0, 0));
+  await pg.waitForTimeout(200);
+  const revenu = !(await ongletMasque(pg));
+  verifier(`${num} onglet effacé quand il passerait sur le bouton d’achat (${l} px), puis revenu`, loin && dessous && revenu, { loin, dessous, revenu });
+  await c.close();
+}
+{
+  const { c, pg } = await pageCtaOuverte(1440, 900);
+  // Le bouton d'achat à mi-hauteur de l'écran, dans la zone où s'ouvre la fenêtre.
+  await pg.evaluate(() => { const r = document.querySelector('.estrora-buy__cta').getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top - 600); });
+  await pg.waitForTimeout(200);
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForTimeout(300);
+  const fen = await pg.locator('[data-lk]').boundingBox();
+  const cta = await pg.locator('.estrora-buy__cta').boundingBox();
+  verifier('21 ordinateur : la fenêtre ouverte ne couvre pas le bouton d’achat', !croise(fen, cta), { fen, cta });
+  await c.close();
+}
+{
+  const c = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const pg = await c.newPage();
+  await pg.goto(base + '/');
+  await pg.evaluate(() => document.getElementById('e-ck').removeAttribute('data-ouvert'));
+  await pg.waitForTimeout(100);
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForTimeout(300);
+  const fen = await pg.locator('[data-lk]').boundingBox();
+  const barre = await pg.locator('.estrora-barre').boundingBox();
+  verifier('22 mobile : la fenêtre s’arrête au-dessus de la barre d’achat', fen.y + fen.height <= barre.y + 1, { fen, barre });
   await c.close();
 }
 
