@@ -106,7 +106,7 @@ Le seuil se règle sur le banc de test, pas au jugé.
 - Le chat n'existe que sur les fiches produit (`template.name == 'product'`). Bouton d'ouverture : un onglet rectangulaire « Une question ? » en bas à droite. Sur mobile, il se place au-dessus de la barre d'ajout au panier collante et ne la couvre jamais. Il reste caché tant que le bandeau cookies est affiché.
 - Aucun menu, aucun sujet cliquable, aucune proposition de questions. Le seul élément cliquable dans une réponse est l'adresse mail. Le seul bouton plein du store reste l'ajout au panier.
 - En-tête : « Luckas » en titre, « assistant virtuel » en petit dessous (voir règle 1).
-- Luckas ne parle jamais en premier (Raji, 2026-10-11) : à l'ouverture, aucun message ; le champ de saisie invite « Votre question sur la suspension Atelier 27 ».
+- À l'ouverture, Luckas se présente en moins d'une seconde et nomme le produit de la page : « Bonjour, je suis Luckas. Que voulez-vous savoir sur la suspension Atelier 27 ? » (Raji, 2026-10-11, après essai : le client doit savoir où il est). Le champ de saisie invite aussi « Votre question sur … ».
 - Accessibilité : la fenêtre est un `dialog` non modal avec titre (le visiteur continue de naviguer), le focus va au champ de saisie à l'ouverture et revient à l'onglet à la fermeture, Échap ferme, les nouvelles réponses sont annoncées (`aria-live`).
 - La conversation est gardée pendant la visite (`sessionStorage`), effacée à la fermeture de l'onglet.
 

@@ -21,7 +21,14 @@ export async function fautesMacOS(mots, listeBlanche = []) {
     const { stdout } = await exec('osascript', ['-l', 'JavaScript', SCRIPT, ...liste.slice(i, i + 300)]);
     fautes.push(...JSON.parse(stdout));
   }
-  return fautes;
+  // Le correcteur de macOS signale parfois un mot juste (« cliquez », vu le 2026-10-11) : chaque mot signalé est
+  // revérifié seul, et seule une faute confirmée compte.
+  const confirmees = [];
+  for (const mot of fautes) {
+    const { stdout } = await exec('osascript', ['-l', 'JavaScript', SCRIPT, mot]);
+    if (JSON.parse(stdout).length) confirmees.push(mot);
+  }
+  return confirmees;
 }
 
 // En français, LanguageTool range presque toute la grammaire en issueType « uncategorized » (CAT_GRAMMAIRE, MISC…) :

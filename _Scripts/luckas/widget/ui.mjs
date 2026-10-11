@@ -11,13 +11,13 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
   const frappe = racine.querySelector('[data-lk-frappe]');
   const form = racine.querySelector('[data-lk-form]');
   const champ = racine.querySelector('[data-lk-champ]');
-  // File des messages du client : Luckas répond dans l'ordre, une réponse à la fois, sans se croiser.
+  // File de ce que Luckas doit dire, dans l'ordre : l'accueil ({ accueil: true }) puis les questions ({ question }).
   const file = [];
   let actif = false;
   let historique = [];
   const produitDeLaPage = produitPage ? base.produits.find(p => p.handle === produitPage.handle) : null;
   const nomPage = produitDeLaPage?.nom ?? '';
-  // Luckas ne parle jamais en premier (Raji, 2026-10-11) : le champ invite à poser la question sur le produit.
+  // Le champ invite à poser la question sur le produit de la page.
   if (produitDeLaPage) champ.placeholder = `Votre question sur ${produitDeLaPage.designation}`;
 
   const lire = () => { try { return JSON.parse(sessionStorage.getItem(CLE) || '[]'); } catch { return []; } };
@@ -48,11 +48,11 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
 
   // `abandonner` est vérifié après le temps de frappe, avant d'afficher : si la réponse n'est plus d'actualité,
   // rien ne s'affiche et dire() renvoie false.
-  async function dire(texte, contexte = {}, abandonner = () => false) {
+  async function dire(texte, contexte = {}, abandonner = () => false, delaiImpose = null) {
     const morceaux = decouper(texte);
     for (let k = 0; k < morceaux.length; k++) {
       frappe.hidden = false;
-      const d = delaiFrappe(morceaux[k], alea);
+      const d = k === 0 && delaiImpose != null ? delaiImpose : delaiFrappe(morceaux[k], alea);
       await attendre(k === 0 ? d : Math.round(d * 0.6));
       frappe.hidden = true;
       if (k === 0 && abandonner()) return false;
@@ -65,23 +65,26 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
     if (actif) return;
     actif = true;
     while (file.length) {
-      let question = file.shift();
+      const element = file.shift();
+      // À l'ouverture, Luckas se présente vite, pour que le client sache où il est (Raji, 2026-10-11).
+      if (element.accueil) { await dire(luckas.accueil(), {}, () => false, 900); continue; }
+      let question = element.question;
       // « bonjour » suivi d'une question déjà envoyée : une seule réponse, qui salue et répond (Raji, 2026-10-11).
-      while (file.length && luckas.estPreambule(question)) question = `${question} ${file.shift()}`;
+      while (file.length && luckas.estPreambule(question)) question = `${question} ${file.shift().question}`;
       const preambule = luckas.estPreambule(question);
       const r = luckas.repondre(question);
       const produit = (r.produit ? base.produits.find(p => p.handle === r.produit)?.nom : null) ?? nomPage;
       // Si le client écrit pendant que Luckas tape sa réponse au « bonjour », cette réponse tombe :
       // Luckas répond à l'ensemble.
       const dit = await dire(r.texte, { question, produit }, () => preambule && file.length > 0);
-      if (!dit) file.unshift(`${question} ${file.shift()}`);
+      if (!dit) file.unshift({ question: `${question} ${file.shift().question}` });
     }
     actif = false;
   }
 
   function poser(question) {
     ajouter({ qui: 'client', texte: question });
-    file.push(question);
+    file.push({ question });
     vider();
   }
 
@@ -97,5 +100,6 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
   racine.querySelectorAll('[data-lk-attente]').forEach(li => li.remove());
   historique = lire();
   historique.forEach(afficher);
+  if (!historique.length) { file.push({ accueil: true }); vider(); }
   enAttente.forEach(poser);
 }

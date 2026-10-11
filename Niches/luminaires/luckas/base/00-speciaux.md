@@ -4,9 +4,9 @@ tags: [luckas]
 # Textes spéciaux de Luckas
 
 ## _accueil
-> Bonjour, je suis Luckas. Une question sur {designation}, sa livraison ou son installation ?
-> Bonjour, ici Luckas. Je vous renseigne volontiers sur {designation}. Que voulez-vous savoir ?
-> Bonjour, je suis Luckas. Je peux vous renseigner sur nos luminaires, la livraison ou une commande.
+> Bonjour, je suis Luckas. Que voulez-vous savoir sur {designation} ?
+> Bonjour, ici Luckas, l'assistant d'Estrora. Une question sur {designation} ?
+> Bonjour, je suis Luckas. Que voulez-vous savoir ?
 
 ## _bonjour
 > Bonjour !

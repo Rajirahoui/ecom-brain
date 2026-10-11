@@ -122,13 +122,13 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
     await p.isVisible('[data-lk]') && focus && /Luckas/.test(tete) && /assistant virtuel/.test(tete), { tete, focus });
 }
 
-// 4. Luckas attend la question : aucun message à l'ouverture, le champ nomme le produit de la page.
+// 4. À l'ouverture, Luckas se présente vite et nomme le produit de la page (Raji, 2026-10-11).
 {
-  await p.clock.runFor(15000);
-  const rien = (await luckas()).length === 0;
-  const invite = await p.getAttribute('[data-lk-champ]', 'placeholder');
-  verifier('4 Luckas ne parle pas en premier', rien && await p.isHidden('[data-lk-frappe]'), { rien });
-  verifier('4 bis le champ nomme le produit de la page', /suspension Atelier 27/.test(invite ?? ''), invite);
+  const ecrit = await p.isVisible('[data-lk-frappe]');
+  await p.clock.runFor(1600);
+  const l = await luckas();
+  verifier('4 accueil en moins de 1,6 s, après « Luckas écrit »', ecrit && l.length === 1 && /Luckas/.test(l[0]?.texte ?? ''), { ecrit, l });
+  verifier('4 bis l’accueil nomme le produit de la page et invite à poser la question', /suspension Atelier 27/.test(l[0]?.texte ?? '') && /\?$/.test((l[0]?.texte ?? '').trim()), l);
 }
 
 // 5. Question sans nommer le produit : réponse sur le produit de la page.
@@ -228,7 +228,7 @@ async function visiteur() {
 const textesLuckas = pg => pg.$$eval('[data-lk-fil] li.e-lk__msg--luckas', l => l.map(x => x.textContent));
 const attendreReel = ms => new Promise(r => setTimeout(r, ms));
 
-// 14. Question posée juste après l'ouverture : seule la réponse arrive, rien avant.
+// 14. Question posée juste après l'ouverture : l'accueil d'abord, puis la réponse, sans se croiser.
 {
   const { c, pg } = await visiteur();
   await pg.click('[data-lk-ouvrir]');
@@ -238,8 +238,8 @@ const attendreReel = ms => new Promise(r => setTimeout(r, ms));
   await pg.press('[data-lk-champ]', 'Enter');
   await pg.clock.runFor(40000);
   const l = await textesLuckas(pg);
-  verifier('14 question juste après l’ouverture : une seule réponse, aucun message spontané',
-    l.length === 1 && /plaisir|De rien|Je vous en prie/.test(l[0]) && await pg.isHidden('[data-lk-frappe]'), l);
+  verifier('14 question juste après l’ouverture : accueil, puis une seule réponse',
+    l.length === 2 && /Luckas/.test(l[0]) && /plaisir|De rien|Je vous en prie/.test(l[1]) && await pg.isHidden('[data-lk-frappe]'), l);
   await c.close();
 }
 
@@ -256,8 +256,9 @@ for (const [num, ecart] of [[17, 300], [18, 1800]]) {
   await pg.press('[data-lk-champ]', 'Enter');
   await pg.clock.runFor(40000);
   const l = await textesLuckas(pg);
+  const reponses = l.filter(x => !/Luckas/.test(x));
   verifier(`${num} « bonjour » puis la question (${ecart} ms) : « Bonjour ! » + la réponse, rien d’autre`,
-    /^Bonjour/.test(l[0] ?? '') && l.join(' ').includes('jours ouvrés') && !l.some(x => /que puis-je|je vous écoute|Dites-moi/.test(x)), l);
+    /^Bonjour/.test(reponses[0] ?? '') && reponses.join(' ').includes('jours ouvrés') && !l.some(x => /que puis-je|je vous écoute|Dites-moi/.test(x)), l);
   await c.close();
 }
 
