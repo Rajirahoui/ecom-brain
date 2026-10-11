@@ -27,3 +27,14 @@ test('fautesLanguageTool rattache chaque erreur à son texte', async () => {
   const r = await fautesLanguageTool(['Bonjour.', 'Ils est là.'], { fetch: faux });
   assert.deepEqual(r, [{ texte: 'Ils est là.', message: 'Accord', extrait: 'Il' }]);
 });
+
+test('fautesLanguageTool garde les règles françaises « uncategorized » et ignore le style', async () => {
+  const faux = async () => ({ ok: true, json: async () => ({ matches: [
+    { offset: 0, length: 3, message: 'Accord', rule: { id: 'ETRE_VPPA_OU_ADJ', issueType: 'uncategorized', category: { id: 'CAT_GRAMMAIRE' } } },
+    { offset: 4, length: 3, message: 'Répétition', rule: { id: 'FR_REPEATEDWORDS_X', issueType: 'style', category: { id: 'REPETITIONS_STYLE' } } },
+    { offset: 4, length: 3, message: 'Virgule', rule: { id: 'PAS_DE_VIRGULE_STYLE', issueType: 'uncategorized', category: { id: 'PONCTUATION_STYLE_OS' } } },
+    { offset: 0, length: 3, message: 'Ignorée', rule: { id: 'REGLE_IGNOREE', issueType: 'uncategorized', category: { id: 'MISC' } } }
+  ] }) });
+  const r = await fautesLanguageTool(['Ils est là.'], { fetch: faux, ignorer: ['REGLE_IGNOREE'] });
+  assert.deepEqual(r, [{ texte: 'Ils est là.', message: 'Accord', extrait: 'Ils' }]);
+});

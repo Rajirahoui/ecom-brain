@@ -35,7 +35,7 @@ tags: [luckas]
 - quelle taille pour une petite table ronde
 - comment choisir la bonne taille
 - ça ne va pas être trop gros au dessus de la table
-> Un repère courant : un diamètre égal à la moitié, voire aux deux tiers, de la largeur de la table. Pour une table longue, deux ou trois suspensions alignées font souvent mieux qu'une seule très grande.
+> Un repère courant : un diamètre égal à la moitié, voire aux deux tiers, de la largeur de la table. Pour une longue table, deux ou trois suspensions alignées font souvent mieux qu'une seule très grande.
 > On vise en général une suspension de la moitié aux deux tiers de la largeur de la table. Au-delà de 1,80 m de long, on en aligne souvent deux ou trois.
 
 ## conseil-temperature

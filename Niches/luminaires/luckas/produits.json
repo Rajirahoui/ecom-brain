@@ -39,11 +39,11 @@
       "coloris": "L'applique Trait est noir mat, avec un diffuseur blanc.",
       "contenu": null,
       "ampoule": null,
-      "installation": "En salle de bain, l'emplacement d'un luminaire suit la norme NF C 15-100. Écrivez-nous à contact@estrora.com avant de commander : nous vous indiquons où poser votre applique Trait.",
+      "installation": "En salle de bain, l'emplacement d'un luminaire suit la norme NF C 15‑100. Écrivez-nous à contact@estrora.com avant de commander : nous vous indiquons où poser votre applique Trait.",
       "branchement": null,
       "lumiere": "Le diffuseur de l'applique Trait court sur toute la longueur de la barre : la lumière se répartit sur le miroir, sans point lumineux qui accroche l'œil.",
       "variateur": null,
-      "salleDeBain": "L'applique Trait est faite pour la salle de bain. Son emplacement suit la norme NF C 15-100 : écrivez-nous à contact@estrora.com avant de commander, nous vous indiquons où la poser.",
+      "salleDeBain": "L'applique Trait est faite pour la salle de bain. Son emplacement suit la norme NF C 15‑100 : écrivez-nous à contact@estrora.com avant de commander, nous vous indiquons où la poser.",
       "exterieur": null,
       "poids": null,
       "cable": null,
@@ -57,7 +57,9 @@
     "handle": "pivot-350-applique-murale-led-orientable",
     "nom": "Pivot 350",
     "designation": "l'applique Pivot 350",
-    "surnoms": ["pivot"],
+    "surnoms": [
+      "pivot"
+    ],
     "champs": {
       "resume": "L'applique Pivot 350 est une applique murale extérieure à LED intégrée, en aluminium, dont la tête pivote sur 350°. Elle existe en quatre longueurs, avec ou sans détecteur de mouvement.",
       "type": "L'applique Pivot 350 est une applique murale d'extérieur, qui se fixe au mur.",
@@ -87,7 +89,9 @@
     "handle": "atelier-27-abat-jour-metal",
     "nom": "Atelier 27",
     "designation": "la suspension Atelier 27",
-    "surnoms": ["atelier"],
+    "surnoms": [
+      "atelier"
+    ],
     "champs": {
       "resume": "La suspension Atelier 27 a un abat-jour en métal coloré, évasé, au charme industriel. Elle arrive complète, ampoule LED comprise, et existe en six coloris.",
       "type": "La suspension Atelier 27 est un luminaire suspendu complet, à raccorder à un point lumineux au plafond.",
@@ -117,7 +121,9 @@
     "handle": "nebuleuse-32-abat-jour-sculptural-blanc",
     "nom": "Nébuleuse 32",
     "designation": "l'abat-jour Nébuleuse 32",
-    "surnoms": ["nebuleuse"],
+    "surnoms": [
+      "nebuleuse"
+    ],
     "champs": {
       "resume": "L'abat-jour Nébuleuse 32 est un abat-jour sculptural blanc fait de lames courbes qui se croisent autour de l'ampoule. Il mesure 32 × 19,5 cm et se monte sur votre suspension.",
       "type": "L'abat-jour Nébuleuse 32 est un abat-jour vendu seul, à monter sur votre suspension ou sur le kit de votre choix.",
@@ -128,7 +134,7 @@
       "ampoule": "L'ampoule n'est pas fournie avec l'abat-jour Nébuleuse 32. Vous la choisissez, et donc la teinte de votre lumière.",
       "installation": "L'abat-jour Nébuleuse 32 se monte sur votre suspension ou sur le kit de votre choix. Écrivez-nous à contact@estrora.com : nous vérifions avec vous qu'il s'adapte à votre fixation.",
       "branchement": "L'abat-jour Nébuleuse 32 n'a pas de partie électrique : c'est votre suspension ou votre kit qui se raccorde au plafond.",
-      "lumiere": "Les lames de l'abat-jour Nébuleuse 32 laissent filtrer la lumière entre elles : de loin, une forme pleine et douce ; de près, un jeu de couches.",
+      "lumiere": "L'abat-jour Nébuleuse 32 laisse filtrer la lumière entre ses lames : de loin, une forme pleine et douce ; de près, un jeu de couches.",
       "variateur": null,
       "salleDeBain": null,
       "exterieur": null,
@@ -210,7 +216,7 @@
       "installation": "La veilleuse Bille n'a rien à installer : vous la branchez en USB et vous l'allumez d'une pression sur le dessus.",
       "branchement": "La veilleuse Bille fonctionne en USB 5 V : un câble, et c'est tout. Aucune pile à racheter.",
       "lumiere": "La veilleuse Bille propose trois teintes : blanc chaud, blanc et blanc naturel.",
-      "variateur": "Oui : une pression longue sur la veilleuse Bille fait varier l'intensité de 10 à 100 %.",
+      "variateur": "Oui : une longue pression sur la veilleuse Bille fait varier l'intensité de 10 à 100 %.",
       "salleDeBain": null,
       "exterieur": null,
       "poids": null,
@@ -252,7 +258,9 @@
     "handle": "silex-30-applique-murale-pierre-noyer",
     "nom": "Silex 30",
     "designation": "l'applique Silex 30",
-    "surnoms": ["silex"],
+    "surnoms": [
+      "silex"
+    ],
     "champs": {
       "resume": "L'applique Silex 30 associe deux disques décalés, l'un en travertin, l'autre en noyer, et un globe opale posé à leur rencontre. Chaque pièce est unique, car la pierre change d'une applique à l'autre.",
       "type": "L'applique Silex 30 est une applique murale, qui se fixe au mur.",
@@ -309,7 +317,9 @@
     "handle": "colonne-183-lampadaire-led-variation",
     "nom": "Colonne 183",
     "designation": "le lampadaire Colonne 183",
-    "surnoms": ["colonne"],
+    "surnoms": [
+      "colonne"
+    ],
     "champs": {
       "resume": "Le lampadaire Colonne 183 est un lampadaire LED de 183 cm, avec un mât noir, une tête orientable et une télécommande qui règle l'intensité et la teinte. Il se branche sur une prise.",
       "type": "Le lampadaire Colonne 183 est un lampadaire LED sur pied, pour l'intérieur.",
@@ -348,7 +358,7 @@
       "type": "La lampe Halo est une lampe à poser sans fil, rechargeable.",
       "dimensions": "La lampe Halo mesure 15,5 cm de large et 15,9 cm de haut, sur une base de 10 cm.",
       "matiere": "La lampe Halo a un corps en métal, finition rouge laqué.",
-      "coloris": "La lampe Halo est rouge laqué.",
+      "coloris": "La lampe Halo est d'un rouge laqué.",
       "contenu": "La lampe Halo est livrée avec son câble de recharge USB-C.",
       "ampoule": "La lampe Halo a une LED intégrée : aucune ampoule à acheter.",
       "installation": "La lampe Halo n'a rien à installer : vous la rechargez, vous la posez, et une pression sur le dôme l'allume.",
@@ -375,7 +385,7 @@
       "type": "La lampe Fuseau est une lampe à poser sans fil, rechargeable.",
       "dimensions": "La lampe Fuseau mesure 33 cm de haut et 5 cm de diamètre à la base.",
       "matiere": "La lampe Fuseau a un corps en ABS, finition noir laqué.",
-      "coloris": "La lampe Fuseau est noir laqué.",
+      "coloris": "La lampe Fuseau est d'un noir laqué.",
       "contenu": "La lampe Fuseau est livrée avec son câble de recharge USB-C.",
       "ampoule": "La lampe Fuseau a une LED intégrée : aucune ampoule à acheter.",
       "installation": "La lampe Fuseau n'a rien à installer : vous la rechargez, vous la posez, et une pression l'allume.",
@@ -399,13 +409,15 @@
     "handle": "epingle-55-applique-murale-double-tube-55-cm",
     "nom": "Épingle 55",
     "designation": "l'applique Épingle 55",
-    "surnoms": ["epingle"],
+    "surnoms": [
+      "epingle"
+    ],
     "champs": {
       "resume": "L'applique Épingle 55 est une tige fine en fer doré, repliée en épingle, avec deux tubes dépolis posés à deux hauteurs. Ses deux ampoules G9 sont incluses.",
       "type": "L'applique Épingle 55 est une applique murale verticale de 55 cm, à deux points lumineux.",
       "dimensions": "L'applique Épingle 55 mesure 55 cm de haut et 10 cm de large vue de face. Ses tubes font 7 cm de haut et 3 cm de diamètre, et le bras court mesure 34,5 cm de la platine au bout de son tube.",
-      "matiere": "L'applique Épingle 55 a une structure en métal (fer) à finition dorée et des tubes dépolis.",
-      "coloris": "L'applique Épingle 55 a une finition dorée.",
+      "matiere": "La structure de l'applique Épingle 55 est en métal (fer) à finition dorée, et ses tubes sont dépolis.",
+      "coloris": "La finition de l'applique Épingle 55 est dorée.",
       "contenu": "L'applique Épingle 55 est livrée avec ses deux ampoules G9 : elle s'allume dès la pose.",
       "ampoule": [
         "Les ampoules sont incluses avec l'applique Épingle 55 : deux ampoules à culot G9, une par tube.",
@@ -434,7 +446,7 @@
       "resume": "La suspension Macaron est faite de deux coques de couleur séparées par un disque clair qui s'illumine. Elle existe en six duos de couleurs et trois tailles, ampoule E27 incluse.",
       "type": "La suspension Macaron est une lampe suspendue à une ampoule, à raccorder au plafond.",
       "dimensions": "La suspension Macaron a trois tailles selon le modèle (coque basse et hauteur, hors câble) : 18,5 × 24 cm pour moutarde et rose ou rose et marine, 22 × 22 cm pour anthracite et marine ou rose et vert menthe, 29 × 28 cm pour bleu ciel et jaune ou bleu ciel et orange.",
-      "matiere": "La suspension Macaron a des coques en fer peint, finition mate au grain fin, et un disque en acrylique translucide (données constructeur).",
+      "matiere": "La suspension Macaron a des coques en fer peint, finition mate au grain fin et un disque en acrylique translucide (données constructeur).",
       "coloris": "La suspension Macaron existe en six duos : moutarde et rose, rose et marine, anthracite et marine, rose et vert menthe, bleu ciel et jaune, bleu ciel et orange.",
       "contenu": "La suspension Macaron est vendue avec son ampoule E27 et un câble noir de 150 cm.",
       "ampoule": [

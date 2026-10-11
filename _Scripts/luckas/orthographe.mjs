@@ -24,7 +24,12 @@ export async function fautesMacOS(mots, listeBlanche = []) {
   return fautes;
 }
 
-export async function fautesLanguageTool(textes, { fetch: f = globalThis.fetch } = {}) {
+// En français, LanguageTool range presque toute la grammaire en issueType « uncategorized » (CAT_GRAMMAIRE, MISC…) :
+// on garde tout, sauf le style et la typographie, et sauf les règles listées comme fausses alertes connues.
+const STYLE = /STYLE|TYPOGRAPH|REDUNDANCY/;
+const garder = (m, ignorer) => m.rule?.issueType !== 'style' && !STYLE.test(m.rule?.category?.id ?? '') && !ignorer.includes(m.rule?.id);
+
+export async function fautesLanguageTool(textes, { fetch: f = globalThis.fetch, ignorer = [] } = {}) {
   const resultats = [];
   let lot = [];
   let taille = 0;
@@ -48,7 +53,7 @@ export async function fautesLanguageTool(textes, { fetch: f = globalThis.fetch }
     if (!rep.ok) throw new Error(`LanguageTool : HTTP ${rep.status}`);
     const { matches } = await rep.json();
     for (const m of matches) {
-      if (!['misspelling', 'grammar'].includes(m.rule?.issueType)) continue;
+      if (!garder(m, ignorer)) continue;
       let k = debuts.length - 1;
       while (k > 0 && debuts[k] > m.offset) k--;
       resultats.push({ texte: l[k], message: m.message, extrait: texte.slice(m.offset, m.offset + m.length) });

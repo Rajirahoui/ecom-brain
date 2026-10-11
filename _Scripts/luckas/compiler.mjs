@@ -25,7 +25,7 @@ for (const f of fautes) erreurs.push(`orthographe : « ${f} » (dans « ${textes
 
 if (!sansGrammaire) {
   try {
-    for (const g of await fautesLanguageTool(textes)) {
+    for (const g of await fautesLanguageTool(textes, { ignorer: config.reglesIgnorees ?? [] })) {
       if (blanche.some(b => b.toLowerCase() === g.extrait.toLowerCase())) continue;
       erreurs.push(`grammaire : ${g.message} « ${g.extrait} » dans « ${g.texte} »`);
     }
