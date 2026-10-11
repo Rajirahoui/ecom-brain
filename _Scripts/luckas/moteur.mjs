@@ -10,7 +10,9 @@ import { distance } from './distance.mjs';
 const SALUTS = new Set(['bonjour', 'bonsoir', 'salut', 'coucou', 'hello', 'hey']);
 // « bonjours », « saluts » : la salutation se reconnaît à sa racine.
 const estSalut = m => SALUTS.has(m) || SALUTS.has(racine(m)) ||
-  (m.length >= 5 && [...SALUTS].some(s => s.length >= 5 && s[0] === m[0] && distance(m, s, 2) <= 2));
+  // Faute de frappe sur une salutation : 1 lettre jusqu'à 7 lettres, 2 à partir de 8 (« bonjourrs »), même initiale.
+  // « salon » n'est pas « salut ».
+  (m.length >= 5 && [...SALUTS].some(s => s.length >= 5 && s[0] === m[0] && distance(m, s, 2) <= (m.length >= 8 ? 2 : 1)));
 
 // L'index ne dépend que des intentions, des familles et des produits : on le prépare une fois par base
 // (le banc crée un Luckas neuf pour chaque question).
@@ -51,8 +53,16 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
     return liste[i];
   }
 
+  // La pièce que le client vient de citer (« mon salon ») : Luckas la reprend dans sa réponse.
+  let brutsCourants = [];
+  function pieceClient() {
+    const presents = new Set(brutsCourants.flatMap(m => [m, racine(m)]));
+    const cle = Object.keys(base.pieces ?? {}).find(k => presents.has(k));
+    return cle ? base.pieces[cle] : 'pièce';
+  }
+
   function valeurs(p) {
-    const v = { nom: p.nom, designation: p.designation };
+    const v = { nom: p.nom, designation: p.designation, pieceClient: pieceClient() };
     for (const [cle, val] of Object.entries(p.champs ?? {})) {
       if (val == null) continue;
       v[cle] = Array.isArray(val) ? choisir(val, `${p.handle}.${cle}`) : val;
@@ -110,6 +120,7 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
 
   function decider(texte) {
     const bruts = jetons(texte);
+    brutsCourants = bruts;
     const trouve = detecter(bruts);
     const produit = trouve ? produits.get(trouve.handle) : null;
     const salue = bruts.some(estSalut);
@@ -136,12 +147,17 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
 
     const scores = index.noter(termes);
 
+    // Après une réponse double, la mémoire des deux sujets ne sert qu'à une relance courte (« et les frais ? »).
+    // Une vraie nouvelle question, comprise pour elle-même, garde sa propre réponse (Raji, 2026-10-11).
     if (attente?.type === 'precision') {
+      const [g] = scores;
+      const nouvelle = g && g.score >= base.seuils.reponse && !attente.candidats.includes(g.id);
       const parmi = scores.filter(s => attente.candidats.includes(s.id));
       const [x, y] = parmi;
-      if (x && x.score >= base.seuils.precision && (!y || x.score - y.score >= base.seuils.ecart)) {
+      if (!nouvelle && x && x.score >= base.seuils.precision && (!y || x.score - y.score >= base.seuils.ecart)) {
         return repondreA(parId.get(x.id), produit, salueContenu);
       }
+      attente = null;
     }
 
     const [a, b] = scores;

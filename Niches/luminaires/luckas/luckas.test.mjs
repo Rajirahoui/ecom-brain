@@ -84,3 +84,32 @@ test('Luckas ne dit jamais un nom interne absent du titre que le client lit sur 
     assert.ok(!tout.includes(nom), `« ${nom} » apparaît dans ce que dit Luckas, alors que la fiche s’appelle « ${titre} »`);
   }
 });
+
+test('« ça irait dans mon salon ? » : oui, et la pièce citée ; salle de bain : toujours la vérité', () => {
+  for (const [h, q, piece] of [['macaron-suspension-deux-coques', 'ça irait dans mon salon ?', 'salon'],
+    ['galet-applique-murale-verre-aluminium', 'elle conviendrait pour ma chambre ?', 'chambre'],
+    ['atelier-27-abat-jour-metal', 'est ce qu elle irait bien dans ma cuisine', 'cuisine']]) {
+    const r = sur(h).repondre(q);
+    assert.match(r.texte, /^Oui/, `${q} → ${r.texte}`);
+    assert.ok(r.texte.includes(piece), `${q} → ${r.texte}`);
+  }
+  const sdb = sur('epingle-55-applique-murale-double-tube-55-cm').repondre('elle irait dans ma salle de bain ?');
+  assert.doesNotMatch(sdb.texte, /^Oui/, sdb.texte);
+  assert.match(sdb.texte, /pièces sèches/);
+});
+
+test('chaque message est lu pour lui-même : la 2e question reçoit sa propre réponse', () => {
+  const suites = [
+    ['c’est gratuit ?', 'en combien de temp le colis arrivé til', 'livraison-delai'],
+    ['délai ?', 'il y a une garantie ?', 'garantie-legale'],
+    ['c’est gratuit ?', 'l’ampoule est fournie ?', 'produit-ampoule'],
+    ['elle vient d’où ?', 'en combien de temps le colis arrive ?', 'livraison-delai'],
+    ['quelle taille ?', 'je peux la renvoyer si elle me plait pas', 'retour-delai']
+  ];
+  for (const [a, b, attendu] of suites) {
+    const l = sur('macaron-suspension-deux-coques');
+    l.repondre(a);
+    const r = l.repondre(b);
+    assert.ok(r.intention === attendu || r.intentions?.includes(attendu), `« ${a} » puis « ${b} » → ${r.intention} : ${r.texte}`);
+  }
+});

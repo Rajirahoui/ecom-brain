@@ -71,6 +71,28 @@
     "horaire": "marque-horaires",
     "robot": "robot",
     "humain": "humain",
-    "emballage": "livraison-emballage"
+    "emballage": "livraison-emballage",
+    "piece": "produit-piece"
+  },
+  "pieces": {
+    "manger": "salle à manger",
+    "enfant": "chambre d’enfant",
+    "salon": "salon",
+    "sejour": "séjour",
+    "living": "salon",
+    "chambre": "chambre",
+    "cuisine": "cuisine",
+    "ilot": "cuisine",
+    "entree": "entrée",
+    "hall": "entrée",
+    "couloir": "couloir",
+    "bureau": "bureau",
+    "escalier": "escalier",
+    "palier": "palier",
+    "veranda": "véranda",
+    "mezzanine": "mezzanine",
+    "studio": "studio",
+    "appartement": "appartement",
+    "maison": "maison"
   }
 }

@@ -370,7 +370,6 @@ tags: [luckas]
 
 ## produit-piece
 @sujet des pièces où le poser
-@champ piece
 - pour quelle pièce
 - ça irait dans une chambre ?
 - ça irait dans un salon ?
@@ -390,8 +389,16 @@ tags: [luckas]
 - elle conviendrait dans un hall d'entrée
 - elle irait dans mon entrée
 - elle conviendrait à une chambre ?
-> {piece}
->? Décrivez votre pièce à contact@estrora.com : l'équipe vous dit si {designation} y trouve sa place, sous 24 h ouvrées.
+- elle irait bien dans mon salon
+- ça rendrait bien dans ma cuisine
+- c'est adapté à mon séjour
+- elle ira dans ma pièce
+- ça va aller avec mon intérieur
+- elle convient pour ma salle à manger
+- je peux la mettre dans mon bureau
+- ça passe dans mon couloir
+> Oui, {designation} ira très bien dans votre {pieceClient}.
+> Oui, sans souci : {designation} trouvera parfaitement sa place dans votre {pieceClient}.
 
 ## produit-origine
 @sujet de l'origine

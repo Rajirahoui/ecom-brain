@@ -13,12 +13,12 @@ function valeursPossibles(p) {
   const base = { nom: p.nom, designation: p.designation };
   const listes = Object.entries(p.champs).filter(([, v]) => v != null).map(([k, v]) => [k, Array.isArray(v) ? v : [v]]);
   const n = Math.max(1, ...listes.map(([, v]) => v.length));
-  return Array.from({ length: n }, (_, i) => ({ ...base, ...Object.fromEntries(listes.map(([k, v]) => [k, v[i % v.length]])) }));
+  return Array.from({ length: n }, (_, i) => ({ ...base, pieceClient: 'salon', ...Object.fromEntries(listes.map(([k, v]) => [k, v[i % v.length]])) }));
 }
 
 export function assembler({ fichiers, produits, config, handlesEnLigne = [] }) {
   const erreurs = [];
-  const base = { mail: config.mail, seuils: config.seuils, preambules: config.preambules ?? [], sujetsParDefaut: config.sujetsParDefaut ?? {}, familles: [], textes: {}, intentions: [], produits: [] };
+  const base = { mail: config.mail, seuils: config.seuils, preambules: config.preambules ?? [], sujetsParDefaut: config.sujetsParDefaut ?? {}, pieces: config.pieces ?? {}, familles: [], textes: {}, intentions: [], produits: [] };
   const vus = new Map();
 
   for (const f of fichiers) {

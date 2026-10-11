@@ -60,3 +60,4 @@ tags: [luckas]
 - quantite: dizaine*, vingtaine*, trentaine*, cinquantaine*, centaine*, trente, cinquante, cent
 - cogner: cogn*, taper, tape, heurt*
 - emballage: emball*, protege*, protection
+- piece: salon, salons, sejour, living, chambre*, cuisine*, manger, entree, couloir*, bureau*, escalier*, veranda, mezzanine, studio, palier

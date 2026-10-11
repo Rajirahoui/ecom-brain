@@ -226,3 +226,33 @@ test('filet de sécurité : seulement si presque tous les mots sont compris (seu
   base.sujetsParDefaut = { retour: 'retour-delai' };
   assert.equal(creerLuckas(base).repondre('retour trucmuche machinchose').type, 'repli');
 });
+
+test('la pièce citée par le client remplit {pieceClient} ; sans pièce citée : « pièce »', () => {
+  const base = structuredClone(BASE);
+  base.pieces = { manger: 'salle à manger', salon: 'salon', chambre: 'chambre', cuisine: 'cuisine' };
+  base.familles.push({ canon: 'piece', motifs: ['salon', 'chambre*', 'cuisine*', 'manger'] });
+  base.intentions.push(intention('produit-piece', 'produit', 'de la pièce', null,
+    ['elle irait dans mon salon', 'ça irait dans ma chambre', 'elle conviendrait chez moi'], ['Oui, {designation} ira très bien dans votre {pieceClient}.']));
+  const l = () => creerLuckas(base, { produitPage: { handle: 'atelier-27' }, alea: () => 0 });
+  assert.equal(l().repondre('ça irait dans mon salon ?').texte, 'Oui, l’abat-jour Atelier 27 ira très bien dans votre salon.');
+  assert.equal(l().repondre('elle irait dans ma salle à manger ?').texte, 'Oui, l’abat-jour Atelier 27 ira très bien dans votre salle à manger.');
+  assert.equal(l().repondre('elle conviendrait chez moi ?').texte, 'Oui, l’abat-jour Atelier 27 ira très bien dans votre pièce.');
+});
+
+test('« salon » n’est pas une salutation mal écrite', () => {
+  const l = creerLuckas(BASE);
+  assert.doesNotMatch(l.repondre('le délai de livraison pour mon salon').texte, /^Bonjour/);
+  assert.equal(creerLuckas(BASE).estPreambule('salon'), false);
+});
+
+test('après une réponse double, une vraie nouvelle question est traitée pour elle-même', () => {
+  const l = creerLuckas(BASE);
+  assert.equal(l.repondre('livraison ?').type, 'double');
+  assert.equal(l.repondre('délai de retour').intention, 'retour-delai');
+});
+
+test('après une réponse double, une relance courte choisit encore parmi les deux sujets', () => {
+  const l = creerLuckas(BASE);
+  l.repondre('livraison ?');
+  assert.equal(l.repondre('les frais').intention, 'livraison-frais');
+});
