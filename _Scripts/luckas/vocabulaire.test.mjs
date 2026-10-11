@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { creerVocabulaire } from './vocabulaire.mjs';
+import { racine } from './normaliser.mjs';
+
+const voc = creerVocabulaire({
+  familles: [{ canon: 'livraison', motifs: ['livr*', 'expédi*', 'envoi'] }],
+  mots: ['ampoule', 'livraison', 'dimensions', 'commande']
+});
+
+test('famille par préfixe et par mot exact', () => {
+  assert.equal(voc.canon('livrer'), 'livraison');
+  assert.equal(voc.canon('expedie'), 'livraison');
+  assert.equal(voc.canon('envoi'), 'livraison');
+});
+test('mot connu : sa racine', () => assert.equal(voc.canon('ampoule'), racine('ampoule')));
+test('faute corrigée vers le mot connu', () => {
+  assert.equal(voc.canon('ampoul'), racine('ampoule'));
+  assert.equal(voc.canon('dimentions'), racine('dimensions'));
+});
+test('faute corrigée puis rangée dans sa famille', () => assert.equal(voc.canon('lviraison'), 'livraison'));
+test('mot inconnu sans voisin : sa racine', () => assert.equal(voc.canon('zebres'), racine('zebres')));
+test('un nombre n’est jamais corrigé', () => assert.equal(voc.canon('28'), '28'));
