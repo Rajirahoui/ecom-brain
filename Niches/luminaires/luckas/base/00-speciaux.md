@@ -11,8 +11,8 @@ tags: [luckas]
 > Bonjour à vous !
 
 ## _repli
-> Cette question mérite une réponse précise de l'équipe : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
-> Pour vous répondre avec certitude, l'équipe s'en charge : écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées.
+> Cette question mérite une réponse précise de l'équipe : écrivez-nous depuis notre [page contact](/pages/contact), nous vous répondons sous 24 h ouvrées.
+> Pour vous répondre avec certitude, l'équipe s'en charge : passez par notre [page contact](/pages/contact), réponse sous 24 h ouvrées.
 
 ## _precision
 > Vous parlez {sujetA} ou {sujetB} ?

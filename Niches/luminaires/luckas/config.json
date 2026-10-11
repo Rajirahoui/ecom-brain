@@ -94,5 +94,6 @@
     "studio": "studio",
     "appartement": "appartement",
     "maison": "maison"
-  }
+  },
+  "contact": "/pages/contact"
 }

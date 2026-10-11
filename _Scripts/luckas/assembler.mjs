@@ -18,7 +18,7 @@ function valeursPossibles(p) {
 
 export function assembler({ fichiers, produits, config, handlesEnLigne = [] }) {
   const erreurs = [];
-  const base = { mail: config.mail, seuils: config.seuils, preambules: config.preambules ?? [], sujetsParDefaut: config.sujetsParDefaut ?? {}, pieces: config.pieces ?? {}, familles: [], textes: {}, intentions: [], produits: [] };
+  const base = { mail: config.mail, contact: config.contact ?? null, seuils: config.seuils, preambules: config.preambules ?? [], sujetsParDefaut: config.sujetsParDefaut ?? {}, pieces: config.pieces ?? {}, familles: [], textes: {}, intentions: [], produits: [] };
   const vus = new Map();
 
   for (const f of fichiers) {
@@ -38,7 +38,15 @@ export function assembler({ fichiers, produits, config, handlesEnLigne = [] }) {
   for (const h of handlesEnLigne) if (!connus.has(h)) erreurs.push(`produit en ligne absent de produits.json : ${h}`);
 
   for (const k of REQUIS) if (!base.textes[k]?.length) erreurs.push(`texte spécial manquant : _${k === 'produitSeul' ? 'produit-seul' : k}`);
-  for (const t of base.textes.repli ?? []) if (!t.includes(config.mail)) erreurs.push(`_repli : le mail ${config.mail} manque dans « ${t} »`);
+  for (const t of base.textes.repli ?? []) {
+    const lienContact = config.contact && t.includes(`](${config.contact})`);
+    if (!t.includes(config.mail) && !lienContact) erreurs.push(`_repli : ni le mail ${config.mail} ni le lien vers la page contact dans « ${t} »`);
+  }
+  // Liens « [texte](/chemin) » : seulement vers une page du site, jamais vers une adresse extérieure.
+  const toutTexte = [...Object.values(base.textes).flat(), ...base.intentions.flatMap(i => [...i.reponses, ...i.sinon])];
+  for (const t of toutTexte) for (const m of t.matchAll(/\[[^\]]*\]\(([^)]*)\)/g)) {
+    if (!/^\/[a-z0-9/_-]*$/i.test(m[1])) erreurs.push(`lien interdit (seulement une page du site, « /… ») : « ${m[0]} »`);
+  }
 
   for (const i of base.intentions) {
     if (i.formulations.length < 3) erreurs.push(`${i.source} : « ${i.id} » a ${i.formulations.length} formulations (minimum 3)`);
@@ -81,14 +89,17 @@ export function assembler({ fichiers, produits, config, handlesEnLigne = [] }) {
 
 const EXEMPLES = { designation: 'la lampe Atelier', nom: 'Atelier', sujetA: 'du délai de livraison', sujetB: 'des frais de livraison' };
 
+// Un lien « [texte](/page) » se vérifie comme son seul texte.
+const sansLiens = t => t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
+
 export function textesAVerifier(base) {
-  const out = new Set(Object.values(base.textes).flat().map(t => remplir(t, EXEMPLES)));
+  const out = new Set(Object.values(base.textes).flat().map(t => sansLiens(remplir(t, EXEMPLES))));
   for (const i of base.intentions) {
-    if (i.type !== 'produit') { i.reponses.forEach(t => out.add(t)); continue; }
+    if (i.type !== 'produit') { i.reponses.forEach(t => out.add(sansLiens(t))); continue; }
     for (const p of base.produits) {
       for (const v of valeursPossibles(p)) {
         const manque = i.champ && v[i.champ] == null;
-        for (const t of manque ? i.sinon : i.reponses) { try { out.add(remplir(t, v)); } catch { /* signalé par assembler */ } }
+        for (const t of manque ? i.sinon : i.reponses) { try { out.add(sansLiens(remplir(t, v))); } catch { /* signalé par assembler */ } }
       }
     }
   }

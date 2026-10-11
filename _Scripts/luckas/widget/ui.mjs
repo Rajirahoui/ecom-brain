@@ -2,7 +2,7 @@
 import { creerLuckas } from '../moteur.mjs';
 import { delaiFrappe, decouper } from '../rythme.mjs';
 
-const MAIL = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g;
+const LIENS = /\[([^\]]+)\]\((\/[a-z0-9/_-]*)\)|[\w.+-]+@[\w-]+(?:\.[\w-]+)+/gi;
 const CLE = 'luckas-fil';
 
 export function demarrer({ racine, base, produitPage = null, enAttente = [], alea = Math.random, attendre = ms => new Promise(r => setTimeout(r, ms)) }) {
@@ -28,13 +28,19 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
     li.className = `e-lk__msg e-lk__msg--${qui}`;
     if (qui === 'client') li.textContent = texte;
     else {
+      // Deux sortes de liens : l'adresse mail (mailto pré-rempli) et « [texte](/page) » vers une page du site.
       let pos = 0;
-      for (const m of texte.matchAll(MAIL)) {
+      for (const m of texte.matchAll(LIENS)) {
         li.append(texte.slice(pos, m.index));
         const a = document.createElement('a');
-        const sujet = produit ? `Question sur ${produit}` : 'Question pour Estrora';
-        a.href = `mailto:${m[0]}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(question ? `${question}\n\n` : '')}`;
-        a.textContent = m[0];
+        if (m[1] !== undefined) {
+          a.href = m[2];
+          a.textContent = m[1];
+        } else {
+          const sujet = produit ? `Question sur ${produit}` : 'Question pour Estrora';
+          a.href = `mailto:${m[0]}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(question ? `${question}\n\n` : '')}`;
+          a.textContent = m[0];
+        }
         li.append(a);
         pos = m.index + m[0].length;
       }

@@ -153,13 +153,12 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
   verifier('6 deux questions rapides : deux réponses dans l’ordre', iDelai >= 0 && iFrais > iDelai, l);
 }
 
-// 7. Hors base : repli avec un lien mail qui reprend la question.
+// 7. Hors base : le repli renvoie vers la page contact du site (lien cliquable).
 {
   await envoyer('quel temps fait il demain');
   await p.clock.runFor(20000);
-  const href = await p.$$eval('[data-lk-fil] a[href^="mailto:"]', a => a.at(-1)?.getAttribute('href') ?? '');
-  verifier('7 repli : lien mailto vers contact@estrora.com avec la question',
-    href.startsWith('mailto:contact@estrora.com?subject=') && decodeURIComponent(href).includes('temps fait il demain'), href);
+  const lien = await p.$$eval('[data-lk-fil] li.e-lk__msg--luckas a', a => ({ href: a.at(-1)?.getAttribute('href') ?? '', texte: a.at(-1)?.textContent ?? '' }));
+  verifier('7 repli : lien vers la page contact du site', lien.href === '/pages/contact' && /contact/i.test(lien.texte), lien);
 }
 
 // 8. Aucun bouton dans le fil.

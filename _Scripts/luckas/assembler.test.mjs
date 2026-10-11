@@ -89,3 +89,23 @@ test('un produit en ligne absent de produits.json bloque la compilation', () => 
   const { erreurs } = assembler({ fichiers: ok(), produits: PRODUITS, config: CONFIG, handlesEnLigne: ['a', 'b', 'nouveau-produit'] });
   assert.ok(erreurs.some(e => /nouveau-produit/.test(e)), erreurs.join('\n'));
 });
+
+test('repli : le lien vers la page contact suffit (sans le mail)', () => {
+  const avecLien = SPECIAUX.replace("Écrivez-nous à contact@estrora.com", "Écrivez-nous via notre [page contact](/pages/contact)");
+  const { erreurs } = assembler({ fichiers: [{ nom: 's.md', texte: avecLien }, { nom: 'p.md', texte: PRODUIT }], produits: PRODUITS, config: { ...CONFIG, contact: '/pages/contact' } });
+  assert.deepEqual(erreurs.filter(e => /_repli/.test(e)), []);
+});
+
+test('lien vers une adresse extérieure : refusé', () => {
+  const lienExterieur = SPECIAUX.replace("Écrivez-nous à contact@estrora.com", "Écrivez-nous à contact@estrora.com ou [ici](https://exemple.com)");
+  const { erreurs } = assembler({ fichiers: [{ nom: 's.md', texte: lienExterieur }, { nom: 'p.md', texte: PRODUIT }], produits: PRODUITS, config: CONFIG });
+  assert.ok(erreurs.some(e => /lien/.test(e)), erreurs.join('\n'));
+});
+
+test('textesAVerifier : un lien est vérifié comme son seul texte', () => {
+  const avecLien = SPECIAUX.replace("Écrivez-nous à contact@estrora.com", "Écrivez-nous via notre [page contact](/pages/contact)");
+  const { base } = assembler({ fichiers: [{ nom: 's.md', texte: avecLien }, { nom: 'p.md', texte: PRODUIT }], produits: PRODUITS, config: { ...CONFIG, contact: '/pages/contact' } });
+  const t = textesAVerifier(base);
+  assert.ok(t.some(x => x.includes('notre page contact')));
+  assert.ok(t.every(x => !x.includes('](')));
+});
