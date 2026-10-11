@@ -16,14 +16,76 @@
       body { margin: 0; background: #2b1f14; }
       #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #2b1f14; }
       #scene3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+      @font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+      @font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+      .txt { position: absolute; left: 70px; right: 70px; display: flex; justify-content: center; }
+      .pastille { display: block; padding: 22px 38px; border-radius: 26px; background: #fdfbf7; color: #2b1f14; font-family: "Figtree", sans-serif;
+        font-weight: 800; font-size: 66px; line-height: 1.08; text-align: center; letter-spacing: -0.015em; text-wrap: balance; box-shadow: 0 12px 40px rgba(43,31,20,0.28); }
+      .grand { display: flex; align-items: baseline; gap: 18px; padding: 18px 40px; border-radius: 28px; background: rgba(253,251,247,0.94); color: #2b1f14; box-shadow: 0 12px 40px rgba(43,31,20,0.25); }
+      .grand .n { font-family: "Young Serif", serif; font-size: 170px; line-height: 1; }
+      .grand .u { font-family: "Figtree", sans-serif; font-weight: 800; font-size: 60px; color: #b4532a; }
+      #fin { position: absolute; inset: 0; background: #f5efe6; }
+      #fin img { position: absolute; left: 0; top: 0; width: 100%; height: 1300px; object-fit: cover; object-position: 100% 50%; }
+      #fin-degrade { position: absolute; left: 0; right: 0; top: 900px; height: 420px; background: linear-gradient(180deg, rgba(245,239,230,0) 0%, #f5efe6 100%); }
+      #fin-envrai { position: absolute; left: 60px; top: 250px; padding: 14px 28px; border-radius: 999px; background: #2b1f14; color: #fdfbf7; font-family: "Figtree", sans-serif; font-weight: 800; font-size: 40px; }
+      #fin-lock { position: absolute; left: 0; right: 0; top: 1240px; display: flex; flex-direction: column; align-items: center; }
+      #fin-mot { font-family: "Young Serif", serif; font-size: 104px; letter-spacing: 0.12em; color: #2b1f14; line-height: 1; }
+      #fin-filet { display: block; width: 480px; height: 5px; background: #b4532a; margin: 26px 0 22px; transform-origin: center; }
+      #fin-sous { display: block; font-family: "Figtree", sans-serif; font-weight: 600; font-size: 42px; color: #2b1f14; }
+      #fin-cta { display: block; margin-top: 40px; padding: 24px 54px; border-radius: 999px; background: #2b1f14; color: #fdfbf7; font-family: "Figtree", sans-serif; font-weight: 800; font-size: 48px; }
     </style>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1080" data-height="1920">
       <canvas id="scene3d"></canvas>
+      <div id="t-accroche" class="txt clip" data-start="0" data-duration="2.0" data-track-index="2" style="top: 240px;"><span class="pastille">Son royaume l'attendait</span></div>
+      <div id="t-compteur" class="txt clip" data-start="2.85" data-duration="1.65" data-track-index="3" style="top: 240px;"><div class="grand"><span class="n" id="t-compteur-n">1</span><span class="u" id="t-compteur-u">niveau</span></div></div>
+      <div id="t-sisal" class="txt clip" data-start="4.55" data-duration="1.45" data-track-index="4" style="top: 240px;"><span class="pastille">7 poteaux en sisal</span></div>
+      <div id="t-hauteur" class="txt clip" data-start="7.6" data-duration="1.85" data-track-index="5" style="top: 1180px;"><div class="grand"><span class="n">184</span><span class="u">cm</span></div></div>
+      <div id="t-prefere" class="txt clip" data-start="9.8" data-duration="1.65" data-track-index="6" style="top: 240px;"><span class="pastille">Son endroit préféré</span></div>
+      <div id="fin" class="clip" data-start="11.5" data-duration="1.5" data-track-index="7">
+        <img id="fin-photo" src="assets/img/02-salon.jpg" alt="L'arbre à chat A1 184 cm dans un salon, chat au sommet" />
+        <div id="fin-degrade"></div>
+        <span id="fin-envrai">En vrai</span>
+        <div id="fin-lock"><div id="fin-mot">CHATELIERS</div><span id="fin-filet"></span><span id="fin-sous">L'arbre à chat A1, 184 cm</span><span id="fin-cta">Clique juste en dessous</span></div>
+      </div>
+      <audio id="souffle0" src="audio/souffle.wav" data-start="0.9" data-duration="0.4" data-track-index="20" data-volume="0.25"></audio>
+      <audio id="souffle1" src="audio/souffle.wav" data-start="1.9" data-duration="0.4" data-track-index="21" data-volume="0.25"></audio>
+      <audio id="souffle2" src="audio/souffle.wav" data-start="2.9" data-duration="0.4" data-track-index="22" data-volume="0.25"></audio>
+      <audio id="souffle3" src="audio/souffle.wav" data-start="4.4" data-duration="0.4" data-track-index="23" data-volume="0.25"></audio>
+      <audio id="souffle4" src="audio/souffle.wav" data-start="5.9" data-duration="0.4" data-track-index="24" data-volume="0.25"></audio>
+      <audio id="souffle5" src="audio/souffle.wav" data-start="7.4" data-duration="0.4" data-track-index="25" data-volume="0.25"></audio>
+      <audio id="souffle6" src="audio/souffle.wav" data-start="9.4" data-duration="0.4" data-track-index="26" data-volume="0.25"></audio>
+      <audio id="pop0" src="audio/pop.wav" data-start="0.1" data-duration="0.12" data-track-index="30" data-volume="0.45"></audio>
+      <audio id="pop1" src="audio/pop.wav" data-start="2.9" data-duration="0.12" data-track-index="31" data-volume="0.45"></audio>
+      <audio id="pop2" src="audio/pop.wav" data-start="4.55" data-duration="0.12" data-track-index="32" data-volume="0.45"></audio>
+      <audio id="pop3" src="audio/pop.wav" data-start="7.6" data-duration="0.12" data-track-index="33" data-volume="0.45"></audio>
+      <audio id="pop4" src="audio/pop.wav" data-start="9.8" data-duration="0.12" data-track-index="34" data-volume="0.45"></audio>
+      <audio id="pop5" src="audio/pop.wav" data-start="11.6" data-duration="0.12" data-track-index="35" data-volume="0.45"></audio>
+      <audio id="plink" src="audio/plink.wav" data-start="4.8" data-duration="0.4" data-track-index="40" data-volume="0.55"></audio>
+      <audio id="ronron" src="audio/ronron.wav" data-start="9.4" data-duration="3.6" data-track-index="41" data-volume="0.6"></audio>
     </div>
     <script>
-      window.__timelines["main"] = gsap.timeline({ paused: true });
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#t-accroche .pastille", { scale: 0.6, rotation: -4, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.35, ease: "back.out(2.4)" }, 0.1);
+      tl.to("#t-accroche .pastille", { opacity: 0, y: -20, duration: 0.15, ease: "power2.in" }, 1.85);
+      tl.fromTo("#t-compteur .grand", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 2.85);
+      const c = { v: 1 };
+      tl.fromTo(c, { v: 1 }, { v: 8, duration: 1.2, ease: "power1.in", onUpdate: () => {
+        const n = Math.round(c.v); document.getElementById("t-compteur-n").textContent = n;
+        document.getElementById("t-compteur-u").textContent = n > 1 ? "niveaux" : "niveau"; } }, 2.95);
+      tl.to("#t-compteur .grand", { scale: 1.12, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 4.15);
+      tl.fromTo("#t-sisal .pastille", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 4.55);
+      tl.fromTo("#t-hauteur .grand", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, 7.6);
+      tl.fromTo("#t-prefere .pastille", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "sine.out" }, 9.8);
+      tl.fromTo("#fin", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "sine.inOut" }, 11.5);
+      tl.fromTo("#fin-photo", { scale: 1.08 }, { scale: 1.0, duration: 1.5, ease: "power1.out" }, 11.5);
+      tl.fromTo("#fin-envrai", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 11.65);
+      tl.fromTo("#fin-mot", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 11.75);
+      tl.fromTo("#fin-filet", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, 11.9);
+      tl.fromTo("#fin-sous", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "sine.out" }, 12.0);
+      tl.fromTo("#fin-cta", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 12.1);
+      window.__timelines["main"] = tl;
     </script>
     <script type="module">
       import * as THREE from "three";
@@ -349,7 +411,8 @@
         const eveil = 1 + 0.28 * ease((t - 0.15) / 0.5) * (t < 2 ? 1 : 0);
         for (const o of yeux) o.scale.setScalar(eveil);
         const dort = t >= 10.3;
-        const cligne = dort || ((t % 2.7) > 2.55);
+        const CLIGNEMENTS = [1.55, 3.95, 6.9, 8.75, 9.6];  // hors des temps forts (yeux qui s'ouvrent, pompon, niche)
+        const cligne = dort || CLIGNEMENTS.some((c) => t >= c && t < c + 0.13);
         for (const o of yeux) { o.userData.paupiere.visible = false; o.visible = !cligne; o.userData.ferme.visible = cligne; }
         oreilles[0].rotation.x = Math.sin(t * 2.1) * 0.1; oreilles[1].rotation.x = -Math.sin(t * 2.5) * 0.1;
         // 0 à 2 s : lève la tête vers le haut de l'arbre
@@ -392,7 +455,7 @@
         const i = plan(t), k = (t - COUPES[i]) / (COUPES[i + 1] - COUPES[i]);
         let pos, cible;
         if (i === 0) { const h = tete3(), r = chat.rotation.y; const av = V(Math.sin(r), 0, Math.cos(r)), cote = V(Math.cos(r), 0, -Math.sin(r));
-          pos = h.clone().add(av.multiplyScalar(0.78 - 0.12 * k)).add(cote.multiplyScalar(0.18)).add(V(0, 0.06, 0)); cible = h.clone().add(V(0, 0.0, 0)); }
+          pos = h.clone().add(av.multiplyScalar(0.78 - 0.12 * k)).add(cote.multiplyScalar(0.18)).add(V(0, 0.16, 0)); cible = h.clone().add(V(0, -0.02, 0)); }
         else if (i === 1) { pos = V(0.05, 0.14 + 0.05 * k, 0.15); cible = V(-0.8, 1.45 + 0.1 * k, -1.25); }
         else if (i === 2) { pos = V(0.55 - 0.1 * k, 0.45, 0.45); cible = chat.position.clone().add(V(-0.1, 0.25, -0.2)); }
         else if (i === 3) { pos = V(0.75, 0.75 + 0.25 * k, 1.05); cible = chat.position.clone().add(V(0, 0.18, 0)); }

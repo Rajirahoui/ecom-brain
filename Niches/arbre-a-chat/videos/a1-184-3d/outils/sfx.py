@@ -1,8 +1,10 @@
 """Bruits de montage synthétisés en code, sans service payant.
 
-Usage : python sfx.py souffle|pop <sortie.wav> <durée_s>
+Usage : python sfx.py souffle|pop|ronron|plink <sortie.wav> <durée_s>
 souffle : bruit filtré dont la fréquence balaie de bas en haut puis retombe (passage de coupe).
 pop     : petit claquement tonal bref (apparition d'un texte).
+ronron  : ronronnement, bruit grave modulé à environ 26 Hz, fondus d'entrée et de sortie.
+plink   : note claire et brève (pompon frappé).
 """
 import sys, wave, numpy as np
 
@@ -37,6 +39,28 @@ def pop(d):
     phase = 2 * np.pi * np.cumsum(freq) / SR
     return np.sin(phase) * np.exp(-t * 35) * np.minimum(1, t * SR / 40)
 
+def ronron(d):
+    n = int(SR * d)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(3)
+    bruit = rng.standard_normal(n)
+    spectre = np.fft.rfft(bruit)
+    spectre[np.fft.rfftfreq(n, 1 / SR) > 260] = 0     # ne garder que le grave
+    grave = np.fft.irfft(spectre, n)
+    # vibration à 26 Hz, respiration lente (inspire / expire)
+    vibr = 0.55 + 0.45 * np.sin(2 * np.pi * 26 * t) ** 2
+    souffle = 0.6 + 0.4 * np.abs(np.sin(np.pi * t / 1.4))
+    fondu = np.minimum(1, np.minimum(t / 0.3, (d - t) / 0.3))
+    return grave * vibr * souffle * np.clip(fondu, 0, 1)
+
+def plink(d):
+    n = int(SR * d)
+    t = np.arange(n) / SR
+    x = np.sin(2 * np.pi * 1320 * t) + 0.4 * np.sin(2 * np.pi * 2640 * t) + 0.2 * np.sin(2 * np.pi * 1980 * t)
+    env = np.exp(-t * 14) * np.minimum(1, t * SR / 30)
+    fin = np.clip((d - t) / 0.03, 0, 1)
+    return x * env * fin
+
 def ecrire(chemin, x):
     x = x / (np.abs(x).max() + 1e-9) * 0.8
     with wave.open(chemin, "wb") as w:
@@ -45,4 +69,4 @@ def ecrire(chemin, x):
 
 if __name__ == "__main__":
     genre, chemin, d = sys.argv[1], sys.argv[2], float(sys.argv[3])
-    ecrire(chemin, {"souffle": souffle, "pop": pop}[genre](d))
+    ecrire(chemin, {"souffle": souffle, "pop": pop, "ronron": ronron, "plink": plink}[genre](d))
