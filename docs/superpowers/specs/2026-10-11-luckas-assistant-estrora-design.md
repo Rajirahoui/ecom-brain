@@ -19,14 +19,14 @@ Succès mesuré :
 - Son cerveau est **gratuit et local** : aucune IA payante, aucun serveur. Il tourne dans le navigateur du visiteur (option A).
 - Il répond comme un humain : phrases naturelles, logiques, chaleureuses.
 - Il doit couvrir « absolument toutes » les questions possibles.
-- Quand il ne trouve pas : « Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h. »
+- Quand il ne trouve pas : « Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées. »
 - Le client doit avoir l'impression de parler à une personne : **aucun menu, aucun choix cliquable**, **zéro faute d'orthographe**, et un **temps de réponse humain** (Raji, 2026-10-11, après relecture de la première version).
 
 ## Règles non négociables
 
 1. **Luckas a tout d'une conversation humaine, sauf le mensonge.** Ton, rythme, absence de menus : tout est humain. Deux garde-fous restent, au titre du gate HALAL : une mention discrète « assistant virtuel » en petit sous le prénom dans l'en-tête, et une réponse vraie à « tu es un robot ? » (il dit qu'il est l'assistant virtuel d'Estrora et donne le contact mail). Luckas ne dit jamais qu'il est humain et ne s'invente aucune vie (« je suis au bureau », « je reviens de pause »). La mention en en-tête est un seul texte de configuration : Raji tranche s'il veut la retirer.
 2. **Luckas n'invente rien.** Il ne peut renvoyer qu'une réponse écrite dans la base. Une information « non communiquée » sur la fiche reste non communiquée dans le chat.
-3. **Le délai de 24 h est un engagement.** Raji répond aux mails de contact@estrora.com sous 24 h. Sinon la phrase est fausse et doit changer.
+3. **Le délai de 24 h est un engagement.** Le service client est ouvert du lundi au vendredi (page Coordonnées). La phrase devient donc « sous 24 h ouvrées » : un mail du samedi reçoit sa réponse le lundi, et la promesse reste vraie.
 4. **Textes client** : aucun « — », aucune tournure « pas X, c'est Y », aucun mot qui trahit la revente (« fournisseur », « AliExpress », « Temu », « dropshipping »), aucune phrase qui nomme une déception pour rassurer ensuite. Zéro faute d'orthographe, typographie française (espaces insécables avant « : ? ! », apostrophe typographique). La compilation de la base échoue si un de ces motifs apparaît ou si le correcteur signale un mot inconnu.
 5. **Aucune donnée ne quitte le navigateur.** Pas de cookie, pas d'envoi de la conversation. Rien à ajouter au bandeau cookies.
 
@@ -86,14 +86,14 @@ Environ 40 intentions générales, 12 intentions produit (dimensions, ampoule, e
    - deux intentions proches : une question de précision écrite, comme le ferait un vendeur (« Vous parlez du délai de livraison ou du retour d'un article ? ») ; la réponse suivante du client est lue dans ce contexte ;
    - intention produit sans produit connu : « Vous parlez de quel modèle ? » en texte ; le client tape le nom, même approximatif (« l'atelier », « la colonne »), et Luckas répond à la question de départ ;
    - score sous le seuil : la réponse de repli avec le lien mail.
-5. **Repli** : « Je n'ai pas la réponse à cette question. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h. » Le lien `mailto:` pré-remplit l'objet avec le nom du produit et le corps avec la question du visiteur.
+5. **Repli** : « Je n'ai pas la réponse à cette question. Écrivez-nous à contact@estrora.com, nous vous répondons sous 24 h ouvrées. » Le lien `mailto:` pré-remplit l'objet avec le nom du produit et le corps avec la question du visiteur.
 
 Le seuil se règle sur le banc de test, pas au jugé.
 
 ## Le rythme humain
 
 - Pendant que Luckas « écrit », l'indicateur « Luckas écrit… » s'affiche.
-- Délai avant réponse : 1,5 à 2,5 s de lecture, plus environ 30 ms par caractère de la réponse, plafonné à 9 s, avec une variation aléatoire de 15 %. Une réponse courte arrive en 2 à 3 s, une longue en 6 à 9 s.
+- Délai avant réponse : 1,5 à 2,5 s de lecture, plus environ 20 ms par caractère de la réponse, plafonné à 9 s, avec une variation aléatoire de 15 %. Une réponse courte arrive en 2 à 3 s, une longue en 6 à 9 s.
 - Une réponse de plus de deux phrases part en deux messages, avec un second délai plus court, comme une personne qui tape en deux fois.
 - Si le client écrit pendant que Luckas tape, Luckas termine puis traite le nouveau message.
 - Chaque intention porte deux à quatre formulations de réponse, tirées au hasard, pour que deux clients qui posent la même question ne reçoivent pas un texte identique mot pour mot. Les formulations disent toutes la même chose.
@@ -106,7 +106,7 @@ Le seuil se règle sur le banc de test, pas au jugé.
 - Aucun menu, aucun sujet cliquable, aucune proposition de questions. Le seul élément cliquable dans une réponse est l'adresse mail. Le seul bouton plein du store reste l'ajout au panier.
 - En-tête : « Luckas » en titre, « assistant virtuel » en petit dessous (voir règle 1).
 - À l'ouverture, après un court délai : « Bonjour, je suis Luckas. Je peux vous renseigner sur nos luminaires, la livraison ou une commande. »
-- Accessibilité : la fenêtre est un `dialog` avec titre, focus piégé, fermeture par Échap, nouvelles réponses annoncées (`aria-live`).
+- Accessibilité : la fenêtre est un `dialog` non modal avec titre (le visiteur continue de naviguer), le focus va au champ de saisie à l'ouverture et revient à l'onglet à la fermeture, Échap ferme, les nouvelles réponses sont annoncées (`aria-live`).
 - La conversation est gardée pendant la visite (`sessionStorage`), effacée à la fermeture de l'onglet.
 
 ## Tests
