@@ -1,0 +1,33 @@
+<div class="cn" style="background: var(--cl-bg); color: var(--cl-ink)">
+{{ 'calinuage.css' | asset_url | stylesheet_tag }}
+<div style="background: var(--cl-deep); color: #ffffff; font-size: 14px; font-weight: 700; text-align: center; padding: 10px 16px">Retours sous 14 jours · Paiement sécurisé · Norme CE et EN 71 indiquée sur chaque fiche</div>
+
+<header style="background: var(--cl-bg)">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; height: 84px; gap: 16px">
+<a href="{{ routes.root_url }}" style="display: flex; align-items: center; gap: 10px" aria-label="Calinuage, accueil">
+<svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="var(--cl-sky)" stroke="var(--cl-deep)" stroke-width="2"></path></svg>
+<span class="serif" style="font-size: 28px; font-weight: 600; color: var(--cl-ink)">Calinuage</span>
+</a>
+<nav class="nav" aria-label="Menu principal">
+<a href="{{ routes.collections_url }}/doudous">Doudous</a>
+<a href="{{ routes.collections_url }}/peluches">Peluches</a>
+<a href="{{ routes.collections_url }}/coffrets-naissance">Coffrets naissance</a>
+<a href="{{ routes.root_url }}pages/securite-de-nos-doudous">Sécurité</a>
+<a href="{{ routes.root_url }}pages/contact">Aide</a>
+</nav>
+<div style="display: flex; gap: 6px; align-items: center">
+<a href="{{ routes.search_url }}" aria-label="Rechercher" style="width: 44px; height: 44px; border: 0; background: transparent; color: var(--cl-ink); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></a>
+<a href="{{ routes.cart_url }}" aria-label="Panier" style="width: 44px; height: 44px; border: 0; background: transparent; color: var(--cl-ink); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg></a>
+<details class="burger" style="position: relative">
+<summary aria-label="Ouvrir le menu" style="width: 44px; height: 44px; list-style: none; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
+<nav aria-label="Menu mobile" style="position: absolute; right: 0; top: 52px; background: #ffffff; border-radius: 20px; padding: 16px 22px; display: flex; flex-direction: column; gap: 12px; font-weight: 700; box-shadow: 0 20px 50px rgba(0,0,0,.12); z-index: 20; min-width: 220px">
+<a href="{{ routes.collections_url }}/doudous">Doudous</a><a href="{{ routes.collections_url }}/peluches">Peluches</a><a href="{{ routes.collections_url }}/coffrets-naissance">Coffrets naissance</a><a href="{{ routes.root_url }}pages/securite-de-nos-doudous">Sécurité</a><a href="{{ routes.root_url }}pages/contact">Aide</a>
+</nav>
+</details>
+</div>
+</div>
+</header>
+</div>
+{% schema %}
+{"name": "Calinuage en-tête", "settings": []}
+{% endschema %}

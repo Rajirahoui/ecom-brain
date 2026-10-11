@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Calinuage, accueil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.85}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.nav{display:flex;gap:28px;align-items:center;font-weight:700;font-size:15px}
+.burger{display:none}
+.h1{font-size:64px;line-height:1.05;margin:0}
+.h2{font-size:42px;line-height:1.1;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:800;font-size:16px;box-sizing:border-box}
+.card{border-radius:28px;overflow:hidden}
+@keyframes drift{0%{transform:translateX(-36px)}50%{transform:translateX(36px)}100%{transform:translateX(-36px)}}
+@keyframes drift2{0%{transform:translateX(30px)}50%{transform:translateX(-30px)}100%{transform:translateX(30px)}}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.cloud{animation:drift 22s ease-in-out infinite}
+.cloud2{animation:drift2 30s ease-in-out infinite}
+.star{animation:twinkle 3.4s ease-in-out infinite;transform-origin:center}
+.star.d1{animation-delay:-1.1s}.star.d2{animation-delay:-2.2s}.star.d3{animation-delay:-.6s}
+.floaty{animation:float 6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.cloud,.cloud2,.star,.floaty{animation:none}}
+@media (max-width:820px){
+.cn{font-size:16px}
+.wrap{padding:0 20px}
+.hero,.split{grid-template-columns:minmax(0,1fr);gap:32px}
+.g3{grid-template-columns:minmax(0,1fr);gap:20px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.nav{display:none}
+.burger{display:inline-flex}
+.h1{font-size:40px}
+.h2{font-size:30px}
+.hide-m{display:none}
+.btn{width:100%}
+}
+</style>
+</helmet>
+<div class="cn" style="background: {{t.bg}}; color: {{t.ink}}">
+
+<div style="background: {{t.deep}}; color: #ffffff; font-size: 14px; font-weight: 700; text-align: center; padding: 10px 16px">Retours sous 14 jours · Paiement sécurisé · Norme CE et EN 71 indiquée sur chaque fiche</div>
+
+<header style="background: {{t.bg}}">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; height: 84px; gap: 16px">
+<a href="#" style="display: flex; align-items: center; gap: 10px" aria-label="Calinuage, accueil">
+<svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="{{t.sky}}" stroke="{{t.deep}}" stroke-width="2"></path></svg>
+<span class="serif" style="font-size: 28px; font-weight: 600; color: {{t.ink}}">Calinuage</span>
+</a>
+<nav class="nav" aria-label="Menu principal">
+<a href="#">Doudous</a>
+<a href="#">Peluches</a>
+<a href="#">Coffrets naissance</a>
+<a href="#">Sécurité</a>
+<a href="#">Aide</a>
+</nav>
+<div style="display: flex; gap: 6px; align-items: center">
+<button aria-label="Rechercher" style="width: 44px; height: 44px; border: 0; background: transparent; color: {{t.ink}}; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+<button aria-label="Panier" style="width: 44px; height: 44px; border: 0; background: transparent; color: {{t.ink}}; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg></button>
+<button class="burger" aria-label="Ouvrir le menu" style="width: 44px; height: 44px; border: 0; background: transparent; color: {{t.ink}}; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+</div>
+</header>
+
+<section style="position: relative; overflow: hidden; background: {{t.soft}}">
+<svg class="cloud" style="position: absolute; top: 40px; left: 6%; opacity: .9" width="180" height="70" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<svg class="cloud2" style="position: absolute; top: 120px; right: 4%; opacity: .85" width="230" height="88" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<svg class="cloud" style="position: absolute; bottom: 30px; left: 38%; opacity: .7" width="140" height="54" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<svg class="star" style="position: absolute; top: 70px; left: 46%" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="{{t.star}}"></path></svg>
+<svg class="star d1" style="position: absolute; top: 200px; left: 3%" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="{{t.star}}"></path></svg>
+<svg class="star d2" style="position: absolute; top: 60px; right: 22%" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="{{t.star}}"></path></svg>
+<svg class="star d3" style="position: absolute; bottom: 90px; right: 8%" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="{{t.star}}"></path></svg>
+<div class="wrap hero" style="position: relative; padding-top: 88px; padding-bottom: 96px">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<span style="align-self: flex-start; background: #ffffff; color: {{t.deep}}; font-weight: 800; font-size: 14px; padding: 8px 16px; border-radius: 999px">Doudous et peluches, de la naissance à 6 ans</span>
+<h1 class="serif h1" style="color: {{t.ink}}; font-weight: 600">Le tout premier ami de votre enfant.</h1>
+<p style="margin: 0; font-size: 20px; max-width: 520px">Des doudous tout doux, choisis un par un, avec leur preuve de sécurité écrite sur chaque fiche.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap">
+<a class="btn" href="#" style="background: {{t.cta}}; color: #ffffff">Découvrir les doudous</a>
+<a class="btn" href="#" style="background: #ffffff; color: {{t.ink}}; border: 2px solid {{t.line}}">Composer un coffret</a>
+</div>
+</div>
+<div style="display: flex; justify-content: center">
+<div style="position: relative; width: 440px; max-width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px {{t.shadow}}">
+<svg class="floaty" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Illustration d'un ourson en peluche">
+<circle cx="58" cy="52" r="22" fill="{{t.bear}}"></circle><circle cx="142" cy="52" r="22" fill="{{t.bear}}"></circle>
+<circle cx="58" cy="52" r="11" fill="{{t.bearIn}}"></circle><circle cx="142" cy="52" r="11" fill="{{t.bearIn}}"></circle>
+<ellipse cx="100" cy="150" rx="56" ry="44" fill="{{t.bear}}"></ellipse>
+<ellipse cx="100" cy="156" rx="30" ry="26" fill="{{t.bearIn}}"></ellipse>
+<circle cx="100" cy="88" r="52" fill="{{t.bear}}"></circle>
+<ellipse cx="100" cy="104" rx="22" ry="17" fill="{{t.bearIn}}"></ellipse>
+<circle cx="82" cy="82" r="5" fill="{{t.ink}}"></circle><circle cx="118" cy="82" r="5" fill="{{t.ink}}"></circle>
+<ellipse cx="100" cy="98" rx="7" ry="5" fill="{{t.ink}}"></ellipse>
+<path d="M93 108q7 6 14 0" stroke="{{t.ink}}" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<circle cx="72" cy="98" r="7" fill="{{t.blush}}"></circle><circle cx="128" cy="98" r="7" fill="{{t.blush}}"></circle>
+<path d="M78 138q22 14 44 0" stroke="{{t.sky}}" stroke-width="8" fill="none" stroke-linecap="round"></path>
+</svg>
+<span style="position: absolute; bottom: 26px; right: 10px; background: {{t.deep}}; color: #ffffff; font-size: 13px; font-weight: 800; padding: 8px 14px; border-radius: 999px">Visuel produit à venir</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff; border-top: 1px solid {{t.line}}; border-bottom: 1px solid {{t.line}}">
+<div class="wrap g4" style="padding-top: 28px; padding-bottom: 28px">
+<sc-for list="{{reassure}}" as="r" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 16px; background: {{t.soft}}; color: {{t.deep}}; display: flex; align-items: center; justify-content: center">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{r.icon}}"></path></svg>
+</span>
+<div style="display: flex; flex-direction: column"><strong style="font-size: 15px">{{r.title}}</strong><span style="font-size: 14px; opacity: .75">{{r.sub}}</span></div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 96px; padding-bottom: 40px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 36px">
+<div><p style="margin: 0 0 8px; font-weight: 800; color: {{t.deep}}; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Par âge</p><h2 class="serif h2" style="font-weight: 600">Un doudou pour chaque étape</h2></div>
+<a href="#" style="font-weight: 800; color: {{t.deep}}">Tout voir</a>
+</div>
+<div class="g3">
+<sc-for list="{{ages}}" as="a" hint-placeholder-count="3">
+<a href="#" class="card" style="display: flex; flex-direction: column; background: {{a.bg}}; padding: 32px; gap: 10px; min-height: 220px; justify-content: flex-end; position: relative">
+<svg style="position: absolute; top: 24px; right: 24px" width="90" height="36" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff" opacity=".8"></path></svg>
+<span class="serif" style="font-size: 34px; font-weight: 600">{{a.label}}</span>
+<span style="font-size: 16px">{{a.sub}}</span>
+<span style="font-weight: 800; color: {{t.deep}}">Découvrir</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 40px">
+<div style="margin-bottom: 36px"><p style="margin: 0 0 8px; font-weight: 800; color: {{t.deep}}; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">À la une</p><h2 class="serif h2" style="font-weight: 600">Les doudous qu'on serre fort</h2></div>
+<div class="g4">
+<sc-for list="{{products}}" as="p" hint-placeholder-count="4">
+<a href="Fiche.dc.html" style="display: flex; flex-direction: column; gap: 12px">
+<div class="card" style="aspect-ratio: 4 / 5; background: {{p.bg}}; display: flex; align-items: center; justify-content: center; position: relative">
+<sc-if value="{{p.isBear}}" hint-placeholder-val="{{ true }}">
+<svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="{{p.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{p.fill}}"></circle><circle cx="58" cy="52" r="11" fill="{{t.bearIn}}"></circle><circle cx="142" cy="52" r="11" fill="{{t.bearIn}}"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="{{p.fill}}"></ellipse><circle cx="100" cy="88" r="52" fill="{{p.fill}}"></circle><ellipse cx="100" cy="104" rx="22" ry="17" fill="{{t.bearIn}}"></ellipse><circle cx="82" cy="82" r="5" fill="{{t.ink}}"></circle><circle cx="118" cy="82" r="5" fill="{{t.ink}}"></circle><ellipse cx="100" cy="98" rx="7" ry="5" fill="{{t.ink}}"></ellipse></svg>
+</sc-if>
+<sc-if value="{{p.isBunny}}" hint-placeholder-val="{{ false }}">
+<svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="76" cy="44" rx="16" ry="40" fill="{{p.fill}}"></ellipse><ellipse cx="124" cy="44" rx="16" ry="40" fill="{{p.fill}}"></ellipse><ellipse cx="76" cy="46" rx="7" ry="28" fill="{{t.blush}}"></ellipse><ellipse cx="124" cy="46" rx="7" ry="28" fill="{{t.blush}}"></ellipse><ellipse cx="100" cy="152" rx="54" ry="42" fill="{{p.fill}}"></ellipse><circle cx="100" cy="100" r="48" fill="{{p.fill}}"></circle><circle cx="84" cy="96" r="5" fill="{{t.ink}}"></circle><circle cx="116" cy="96" r="5" fill="{{t.ink}}"></circle><path d="M95 110l5 5 5-5" stroke="{{t.ink}}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</sc-if>
+<sc-if value="{{p.isCloud}}" hint-placeholder-val="{{ false }}">
+<svg width="70%" viewBox="0 0 180 120" aria-hidden="true"><path d="M30 104h118a24 24 0 0 0 2-47.9A38 38 0 0 0 82 40a30 30 0 0 0-52 16A24 24 0 0 0 30 104z" fill="{{p.fill}}"></path><circle cx="74" cy="78" r="5" fill="{{t.ink}}"></circle><circle cx="106" cy="78" r="5" fill="{{t.ink}}"></circle><path d="M84 90q6 6 12 0" stroke="{{t.ink}}" stroke-width="3" fill="none" stroke-linecap="round"></path><circle cx="62" cy="88" r="6" fill="{{t.blush}}"></circle><circle cx="118" cy="88" r="6" fill="{{t.blush}}"></circle></svg>
+</sc-if>
+<span style="position: absolute; top: 14px; left: 14px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 999px; color: {{t.deep}}">[âge du certificat]</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><strong style="font-size: 17px">{{p.name}}</strong><span style="font-weight: 800">[PRIX] €</span></div>
+<span style="font-size: 14px; opacity: .75; margin-top: -8px">{{p.sub}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 40px">
+<div class="card split" style="background: {{t.sky}}; padding: 56px; box-sizing: border-box; position: relative">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-weight: 800; color: {{t.ink}}; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; opacity: .8">Cadeau de naissance</p>
+<h2 class="serif h2" style="font-weight: 600">Le coffret naissance, prêt à offrir</h2>
+<p style="margin: 0; font-size: 18px">Un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 700">
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 26px; height: 26px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; color: {{t.deep}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Le doudou de votre choix</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 26px; height: 26px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; color: {{t.deep}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Un plaid bébé assorti</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 26px; height: 26px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; color: {{t.deep}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Votre message sur une jolie carte</li>
+</ul>
+<div style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 6px">
+<a class="btn" href="#" style="background: {{t.cta}}; color: #ffffff">Composer mon coffret</a>
+<span style="font-weight: 800; font-size: 18px">à partir de [PRIX] €</span>
+</div>
+</div>
+<div style="display: flex; justify-content: center">
+<div style="width: 380px; max-width: 100%; aspect-ratio: 5 / 4; background: #ffffff; border-radius: 28px; display: flex; align-items: center; justify-content: center; position: relative">
+<svg width="78%" viewBox="0 0 260 200" role="img" aria-label="Illustration d'un coffret naissance ouvert">
+<rect x="20" y="96" width="220" height="92" rx="14" fill="{{t.soft}}"></rect>
+<rect x="20" y="96" width="220" height="22" rx="10" fill="{{t.line}}"></rect>
+<rect x="44" y="70" width="90" height="70" rx="12" fill="{{t.sky}}" transform="rotate(-6 89 105)"></rect>
+<circle cx="168" cy="58" r="14" fill="{{t.bear}}"></circle><circle cx="206" cy="58" r="14" fill="{{t.bear}}"></circle>
+<circle cx="187" cy="86" r="34" fill="{{t.bear}}"></circle>
+<ellipse cx="187" cy="96" rx="14" ry="10" fill="{{t.bearIn}}"></ellipse>
+<circle cx="176" cy="82" r="3.5" fill="{{t.ink}}"></circle><circle cx="198" cy="82" r="3.5" fill="{{t.ink}}"></circle>
+<rect x="110" y="128" width="64" height="40" rx="6" fill="#ffffff" stroke="{{t.line}}" stroke-width="2"></rect>
+<path d="M120 142h44M120 152h30" stroke="{{t.deep}}" stroke-width="3" stroke-linecap="round"></path>
+</svg>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 40px">
+<div style="text-align: center; max-width: 680px; margin: 0 auto 40px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-weight: 800; color: {{t.deep}}; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Notre engagement</p>
+<h2 class="serif h2" style="font-weight: 600">Chaque doudou porte sa preuve</h2>
+<p style="margin: 0; font-size: 18px">Avant d'être en ligne, chaque doudou doit avoir ses papiers. Vous les retrouvez sur sa fiche.</p>
+</div>
+<div class="g4">
+<sc-for list="{{proofs}}" as="q" hint-placeholder-count="4">
+<div class="card" style="background: #ffffff; border: 1px solid {{t.line}}; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 18px; background: {{t.soft}}; color: {{t.deep}}; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{q.icon}}"></path></svg></span>
+<strong class="serif" style="font-size: 22px; font-weight: 600">{{q.title}}</strong>
+<span style="font-size: 15px">{{q.sub}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 40px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 36px">
+<div><p style="margin: 0 0 8px; font-weight: 800; color: {{t.deep}}; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Conseils de parents</p><h2 class="serif h2" style="font-weight: 600">Nos guides tout doux</h2></div>
+<a href="#" style="font-weight: 800; color: {{t.deep}}">Tous les guides</a>
+</div>
+<div class="g3">
+<sc-for list="{{guides}}" as="g" hint-placeholder-count="3">
+<a href="#" class="card" style="background: #ffffff; border: 1px solid {{t.line}}; display: flex; flex-direction: column">
+<div style="height: 180px; background: {{g.bg}}; display: flex; align-items: center; justify-content: center"><svg width="120" height="46" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 800; color: {{t.deep}}">{{g.tag}}</span><strong class="serif" style="font-size: 22px; font-weight: 600; line-height: 1.25">{{g.title}}</strong></div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 96px">
+<div class="split" style="align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px"><p style="margin: 0; font-weight: 800; color: {{t.deep}}; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Questions fréquentes</p><h2 class="serif h2" style="font-weight: 600">On vous répond</h2><p style="margin: 0; font-size: 18px">Une autre question ? Écrivez-nous, une vraie personne vous répond.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{faq}}" as="f" hint-placeholder-count="4">
+<div class="card" style="background: #ffffff; border: 1px solid {{t.line}}; border-radius: 20px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 17px">{{f.q}}</strong><span style="font-size: 15px; opacity: .8">{{f.a}}</span></div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<footer style="background: {{t.ink}}; color: #ffffff">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 12px"><span class="serif" style="font-size: 28px; font-weight: 600">Calinuage</span><span style="font-size: 15px; opacity: .8">Doudous et peluches tout doux, de la naissance à 6 ans.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Boutique</strong><a href="#">Doudous</a><a href="#">Peluches</a><a href="#">Coffrets naissance</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Aide</strong><a href="#">Livraison</a><a href="#">Retours</a><a href="#">Sécurité de nos doudous</a><a href="#">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Informations</strong><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a></div>
+</div>
+<span style="font-size: 13px; opacity: .65">© Calinuage. Prix TTC. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"palette":{"editor":"enum","options":["ciel","sauge","rose"],"default":"ciel"},"$preview":{"width":1440,"height":5600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const P = {
+      ciel:  { bg: '#FBF8F2', soft: '#EAF3FA', sky: '#CFE3F2', deep: '#3D6A8E', cta: '#3D6A8E', ink: '#273444', line: '#E3DDD2', star: '#F2C14E', bear: '#EADBC6', bearIn: '#F8F0E4', blush: '#F6CFC6', shadow: 'rgba(61,106,142,.18)', c1: '#EAF3FA', c2: '#F4EEE4', c3: '#E2EEF7', c4: '#F7EBE7' },
+      sauge: { bg: '#FAF6EF', soft: '#EDF1E7', sky: '#DCE5D3', deep: '#566F50', cta: '#566F50', ink: '#2F362C', line: '#E6DFD2', star: '#E9B949', bear: '#E7D6BD', bearIn: '#F6EEE1', blush: '#F2CFC2', shadow: 'rgba(86,111,80,.18)', c1: '#EDF1E7', c2: '#F3EBDD', c3: '#E4EBDC', c4: '#F5EAE2' },
+      rose:  { bg: '#FCF7F3', soft: '#F8EAE6', sky: '#F3D9D2', deep: '#94584F', cta: '#94584F', ink: '#3E2E2C', line: '#EEE1DA', star: '#EDB95A', bear: '#EBD9C7', bearIn: '#F9F0E7', blush: '#F2C3BA', shadow: 'rgba(148,88,79,.18)', c1: '#F8EAE6', c2: '#F5EDE3', c3: '#F3E1DC', c4: '#EEF0EA' }
+    };
+    const t = P[this.props.palette] || P.ciel;
+    return {
+      t,
+      reassure: [
+        { title: 'Norme CE et EN 71', sub: 'indiquée sur chaque fiche', icon: 'M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z' },
+        { title: 'Retours 14 jours', sub: 'simples et sans justification', icon: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4' },
+        { title: 'Paiement sécurisé', sub: 'carte bancaire', icon: 'M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z' },
+        { title: 'Une vraie personne', sub: 'répond à vos messages', icon: 'M4 6h16v10H8l-4 4z' }
+      ],
+      ages: [
+        { label: '0 à 12 mois', sub: 'Les premiers câlins', bg: t.c1 },
+        { label: '1 à 3 ans', sub: 'Le compagnon de sieste', bg: t.c2 },
+        { label: '3 à 6 ans', sub: 'L’ami des aventures', bg: t.c3 }
+      ],
+      products: [
+        { name: 'Nuage, l’ourson', sub: 'Doudou ourson tout doux', bg: t.c1, fill: t.bear, isBear: true, isBunny: false, isCloud: false },
+        { name: 'Plume, le lapin', sub: 'Doudou lapin aux longues oreilles', bg: t.c2, fill: '#F1E9DE', isBear: false, isBunny: true, isCloud: false },
+        { name: 'Céleste, le nuage', sub: 'Petit doudou nuage', bg: t.c3, fill: '#ffffff', isBear: false, isBunny: false, isCloud: true },
+        { name: 'Cacao, l’ourson', sub: 'Ourson câlin chocolat', bg: t.c4, fill: '#C9A98A', isBear: true, isBunny: false, isCloud: false }
+      ],
+      proofs: [
+        { title: 'Sa norme', sub: 'Certificat CE et EN 71 du fabricant, consultable.', icon: 'M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3zM9 12l2 2 4-4' },
+        { title: 'Son âge', sub: 'L’âge minimum écrit sur le certificat, rien de plus bas.', icon: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z' },
+        { title: 'Sa matière', sub: 'La composition donnée par le fabricant, mot pour mot.', icon: 'M4 7h16M4 12h16M4 17h10' },
+        { title: 'Son entretien', sub: 'Comment le laver pour qu’il reste doux.', icon: 'M5 8h14l-1.5 11h-11zM9 8V5h6v3' }
+      ],
+      guides: [
+        { tag: 'Bien choisir', title: 'Comment choisir le premier doudou de bébé', bg: t.c1 },
+        { tag: 'Sommeil', title: 'Le doudou et l’endormissement, ce qui aide vraiment', bg: t.c2 },
+        { tag: 'Entretien', title: 'Laver un doudou sans l’abîmer', bg: t.c3 }
+      ],
+      faq: [
+        { q: 'À partir de quel âge ?', a: 'Chaque fiche indique l’âge minimum écrit sur le certificat du doudou.' },
+        { q: 'Le doudou est-il lavable ?', a: 'L’entretien exact est précisé sur chaque fiche, d’après le fabricant.' },
+        { q: 'Sous quel délai est-il livré ?', a: '[Délai constaté sur commande test, décomposé : préparation + acheminement]' },
+        { q: 'Puis-je le retourner ?', a: 'Oui, vous avez 14 jours pour changer d’avis.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

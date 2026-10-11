@@ -1,0 +1,81 @@
+<div class="cn" style="background: var(--cl-bg); color: var(--cl-ink)">
+<div class="wrap" style="padding-top: 12px; padding-bottom: 20px; font-size: 14px; opacity: .75"><a href="{{ routes.root_url }}">Accueil</a> / <a href="{{ routes.collections_url }}/doudous">Doudous</a> / {{ product.title }}</div>
+
+<section class="wrap pdp" style="padding-bottom: 72px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="card" style="position: relative; aspect-ratio: 1 / 1; background: var(--cl-soft); display: flex; align-items: center; justify-content: center; overflow: hidden">{%- if product.featured_image -%}{%- else -%}<svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="var(--cl-bear)"></circle><circle cx="142" cy="52" r="22" fill="var(--cl-bear)"></circle><circle cx="58" cy="52" r="11" fill="var(--cl-bearIn)"></circle><circle cx="142" cy="52" r="11" fill="var(--cl-bearIn)"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="var(--cl-bear)"></ellipse><circle cx="100" cy="88" r="52" fill="var(--cl-bear)"></circle><ellipse cx="100" cy="104" rx="22" ry="17" fill="var(--cl-bearIn)"></ellipse><circle cx="82" cy="82" r="5" fill="var(--cl-ink)"></circle><circle cx="118" cy="82" r="5" fill="var(--cl-ink)"></circle><ellipse cx="100" cy="98" rx="7" ry="5" fill="var(--cl-ink)"></ellipse></svg>{%- endif -%}</div>
+<div class="thumbs">{%- for image in product.images offset: 1 limit: 4 -%}{%- endfor -%}</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 20px">
+<span style="align-self: flex-start; background: var(--cl-soft); color: var(--cl-deep); font-weight: 800; font-size: 13px; padding: 7px 14px; border-radius: 999px">{% if product.metafields.cl.age_certificat != blank %}{{ product.metafields.cl.age_certificat }} · {% endif %}Norme CE et EN 71</span>
+<h1 class="serif title" style="margin: 0; font-size: 46px; line-height: 1.1; font-weight: 600">{{ product.title }}</h1>
+<p style="margin: 0; font-size: 18px">{{ product.description | strip_html | truncatewords: 40 }}</p>
+<div style="display: flex; align-items: baseline; gap: 12px"><span class="serif" style="font-size: 36px; font-weight: 600">{{ product.selected_or_first_available_variant.price | money }}</span><span style="font-size: 14px; opacity: .7">TTC</span></div>
+
+{%- form 'product', product -%}
+{%- assign v = product.selected_or_first_available_variant -%}
+{%- unless product.has_only_default_variant -%}
+<div style="display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 15px">Coloris : {{ v.title }}</strong>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+{%- for variante in product.variants -%}
+<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--cl-line); background: #ffffff; cursor: pointer; font-weight: 700"><input type="radio" name="id" value="{{ variante.id }}" {% if variante.id == v.id %}checked{% endif %} {% unless variante.available %}disabled{% endunless %}>{{ variante.title }}</label>
+{%- endfor -%}
+</div>
+</div>
+{%- else -%}<input type="hidden" name="id" value="{{ v.id }}">{%- endunless -%}
+<div style="display: flex; gap: 12px; align-items: stretch; flex-wrap: wrap; margin-top: 20px" class="sticky-m">
+<div style="display: flex; align-items: center; border: 2px solid var(--cl-line); border-radius: 999px; background: #ffffff; height: 56px">
+<button type="button" aria-label="Retirer un" onclick="this.parentNode.querySelector('input').stepDown()" style="width: 48px; height: 52px; border: 0; background: transparent; font-size: 22px; cursor: pointer; color: var(--cl-ink)">−</button>
+<label class="visually-hidden" for="cl-qte" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Quantité</label>
+<input id="cl-qte" type="number" name="quantity" value="1" min="1" style="width: 40px; border: 0; text-align: center; font-weight: 800; font-size: 16px; background: transparent; font-family: inherit">
+<button type="button" aria-label="Ajouter un" onclick="this.parentNode.querySelector('input').stepUp()" style="width: 48px; height: 52px; border: 0; background: transparent; font-size: 22px; cursor: pointer; color: var(--cl-ink)">+</button>
+</div>
+<button type="submit" name="add" class="btn" style="flex: 1 1 220px; background: var(--cl-cta); color: #ffffff" {% unless v.available %}disabled{% endunless %}>Ajouter au panier</button>
+</div>
+{%- endform -%}
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--cl-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison : {%- if shop.metafields.cl.delai_constate != blank -%}{{ shop.metafields.cl.delai_constate }}{%- else -%}Le délai exact s'affiche dès qu'il est constaté sur une commande reçue.{%- endif -%}</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--cl-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--cl-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
+</div>
+
+<div class="card" style="background: var(--cl-sky); border-radius: 22px; padding: 20px 22px; display: flex; gap: 16px; align-items: center">
+<svg width="64" height="48" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="var(--cl-soft)"></rect><circle cx="46" cy="18" r="10" fill="var(--cl-bear)"></circle></svg>
+<div style="flex: 1; display: flex; flex-direction: column"><strong>Offrez-le en coffret naissance</strong><span style="font-size: 14px">Avec le plaid bébé assorti et votre carte, + {{ product.selected_or_first_available_variant.price | money }}</span></div>
+<a href="{{ routes.collections_url }}/coffrets-naissance" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--cl-ink); background: #ffffff; color: var(--cl-ink); font-weight: 800; display: inline-flex; align-items: center">Voir le coffret</a>
+</div>
+
+<div style="display: flex; flex-direction: column; border-top: 1px solid var(--cl-line)">{%- assign mf = product.metafields.cl -%}
+<details open style="border-bottom: 1px solid var(--cl-line)"><summary style="min-height: 60px; display: flex; justify-content: space-between; align-items: center; font-size: 17px; font-weight: 800; cursor: pointer; list-style: none">Sa preuve de sécurité<span style="font-size: 22px; color: var(--cl-deep)">+</span></summary><p style="margin: 0 0 18px; font-size: 15px">Norme CE et EN 71, certificat du fabricant {{ mf.certificat_reference }}. Âge minimum : {{ mf.age_certificat }}.</p></details>
+<details style="border-bottom: 1px solid var(--cl-line)"><summary style="min-height: 60px; display: flex; justify-content: space-between; align-items: center; font-size: 17px; font-weight: 800; cursor: pointer; list-style: none">Matière et dimensions<span style="font-size: 22px; color: var(--cl-deep)">+</span></summary><p style="margin: 0 0 18px; font-size: 15px">{{ mf.matiere }}{% if mf.dimensions != blank %}. {{ mf.dimensions }}{% endif %}</p></details>
+<details style="border-bottom: 1px solid var(--cl-line)"><summary style="min-height: 60px; display: flex; justify-content: space-between; align-items: center; font-size: 17px; font-weight: 800; cursor: pointer; list-style: none">Entretien<span style="font-size: 22px; color: var(--cl-deep)">+</span></summary><p style="margin: 0 0 18px; font-size: 15px">{{ mf.entretien }}</p></details>
+<details style="border-bottom: 1px solid var(--cl-line)"><summary style="min-height: 60px; display: flex; justify-content: space-between; align-items: center; font-size: 17px; font-weight: 800; cursor: pointer; list-style: none">Livraison et retours<span style="font-size: 22px; color: var(--cl-deep)">+</span></summary><p style="margin: 0 0 18px; font-size: 15px">{%- if shop.metafields.cl.delai_constate != blank -%}{{ shop.metafields.cl.delai_constate }}{%- else -%}Le délai exact s'affiche dès qu'il est constaté sur une commande reçue.{%- endif -%} Retours sous 14 jours.</p></details></div>
+</div>
+</section>
+
+<section style="background: #ffffff; border-top: 1px solid var(--cl-line)">
+<div class="wrap" style="padding-top: 72px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 800; color: var(--cl-deep); font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Sa preuve</p>
+<h2 class="serif" style="margin: 0; font-size: 38px; font-weight: 600">Ce que nous avons vérifié avant de le vendre</h2>
+</div>
+<div class="g3">
+<div class="card" style="background: var(--cl-soft); padding: 28px; display: flex; flex-direction: column; gap: 8px"><strong class="serif" style="font-size: 22px; font-weight: 600">Norme CE et EN 71</strong><span style="font-size: 15px">Certificat du fabricant : {{ product.metafields.cl.certificat_reference }}. Consultable sur demande.</span></div>
+<div class="card" style="background: var(--cl-soft); padding: 28px; display: flex; flex-direction: column; gap: 8px"><strong class="serif" style="font-size: 22px; font-weight: 600">Âge minimum</strong><span style="font-size: 15px">{{ product.metafields.cl.age_certificat }}. Nous n'affichons jamais un âge plus bas.</span></div>
+<div class="card" style="background: var(--cl-soft); padding: 28px; display: flex; flex-direction: column; gap: 8px"><strong class="serif" style="font-size: 22px; font-weight: 600">Matière et taille</strong><span style="font-size: 15px">{{ product.metafields.cl.matiere }}{% if product.metafields.cl.dimensions != blank %}. {{ product.metafields.cl.dimensions }}{% endif %}</span></div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 72px">
+<div class="card" style="background: #ffffff; border: 1px dashed var(--cl-line); padding: 40px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center">
+<h2 class="serif" style="margin: 0; font-size: 30px; font-weight: 600">Avis des parents</h2>
+<p style="margin: 0; font-size: 16px; max-width: 560px">{{ product.title | split: ',' | first }} vient d'arriver chez nous. Les premiers avis apparaîtront ici après les premières livraisons, tels qu'ils nous sont envoyés.</p>
+</div>
+</section>
+</div>
+{% schema %}
+{"name": "Calinuage fiche produit", "settings": []}
+{% endschema %}
