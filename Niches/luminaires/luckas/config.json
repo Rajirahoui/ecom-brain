@@ -1,0 +1,6 @@
+{
+  "mail": "contact@estrora.com",
+  "seuils": { "reponse": 0.45, "ecart": 0.1, "precision": 0.25 },
+  "listeBlanche": ["Estrora", "Luckas", "E27", "E14", "GU10", "LED", "IP44", "IP65", "USB", "Liège"],
+  "sortie": "../theme/assets/luckas-base.json"
+}
