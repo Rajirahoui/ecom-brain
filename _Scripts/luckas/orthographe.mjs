@@ -7,9 +7,10 @@ import { fileURLToPath } from 'node:url';
 const exec = promisify(execFile);
 const SCRIPT = fileURLToPath(new URL('./orthographe-macos.js', import.meta.url));
 
+// Un mot garde ses apostrophes internes (« quelqu’un », « aujourd’hui ») ; seule l'élision de tête tombe (« l’ », « jusqu’ »).
 export function motsDe(texte) {
-  const sans = String(texte).replace(/\b(?:jusqu|lorsqu|puisqu|quoiqu|qu|[cdjlmnst])[’']/gi, ' ');
-  return [...new Set(sans.match(/\p{L}+(?:-\p{L}+)*/gu) ?? [])];
+  const mots = String(texte).match(/\p{L}+(?:[’'-]\p{L}+)*/gu) ?? [];
+  return [...new Set(mots.map(m => m.replace(/^(?:jusqu|lorsqu|puisqu|quoiqu|qu|[cdjlmnst])[’']/i, '')))];
 }
 
 export async function fautesMacOS(mots, listeBlanche = []) {

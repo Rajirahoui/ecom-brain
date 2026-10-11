@@ -6,6 +6,14 @@ test('motsDe retire les élisions et garde les mots composés', () => {
   assert.deepEqual(motsDe('L’abat-jour n’est pas fourni, jusqu’à 9 jours.'), ['abat-jour', 'est', 'pas', 'fourni', 'à', 'jours']);
 });
 
+test('motsDe garde entiers les mots à apostrophe interne', () => {
+  assert.deepEqual(motsDe('Parler à quelqu’un aujourd’hui'), ['Parler', 'à', 'quelqu’un', 'aujourd’hui']);
+});
+
+test('fautesMacOS accepte les apostrophes typographiques', { skip: process.platform !== 'darwin' }, async () => {
+  assert.deepEqual(await fautesMacOS(['quelqu’un', 'aujourd’hui']), []);
+});
+
 test('fautesMacOS repère les fautes et respecte la liste blanche', { skip: process.platform !== 'darwin' }, async () => {
   const f = await fautesMacOS(['livraizon', 'ampoule', 'Estrora', 'suspention'], ['Estrora']);
   assert.deepEqual(f.sort(), ['livraizon', 'suspention']);
