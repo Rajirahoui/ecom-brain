@@ -77,7 +77,7 @@ tags: [luckas]
 - comparer culot E14 et E27
 - que signifie le mot culot
 > Le culot E27 est le gros culot à vis standard, de 27 mm. Le E14 est le petit culot à vis, de 14 mm. Le G9 est un petit culot à deux broches recourbées, fréquent sur les appliques.
-> E27 et E14 sont des culots à vis, le gros et le petit. G9 est un culot à deux broches, plus compact. Le bon culot est indiqué sur la fiche de chaque luminaire.
+> E27 et E14 sont des culots à vis, le gros et le petit. G9 est un culot à deux broches, plus compact. Quand il est connu, le culot est indiqué sur la fiche du luminaire.
 
 ## conseil-electricien
 @sujet de l'intervention d'un électricien

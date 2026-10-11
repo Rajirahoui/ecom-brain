@@ -5,14 +5,15 @@ import { delaiFrappe, decouper } from '../rythme.mjs';
 const MAIL = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g;
 const CLE = 'luckas-fil';
 
-export function demarrer({ racine, base, produitPage = null, alea = Math.random, attendre = ms => new Promise(r => setTimeout(r, ms)) }) {
+export function demarrer({ racine, base, produitPage = null, enAttente = [], alea = Math.random, attendre = ms => new Promise(r => setTimeout(r, ms)) }) {
   const luckas = creerLuckas(base, { produitPage, alea });
   const fil = racine.querySelector('[data-lk-fil]');
   const frappe = racine.querySelector('[data-lk-frappe]');
   const form = racine.querySelector('[data-lk-form]');
   const champ = racine.querySelector('[data-lk-champ]');
-  const file = [];
-  let occupe = false;
+  // Une seule chaîne pour tout ce que Luckas dit : l'accueil puis chaque réponse, dans l'ordre, sans se croiser.
+  let chaine = Promise.resolve();
+  const enFile = fn => (chaine = chaine.then(fn, fn));
   let historique = [];
   const nomPage = produitPage ? base.produits.find(p => p.handle === produitPage.handle)?.nom ?? '' : '';
 
@@ -53,16 +54,13 @@ export function demarrer({ racine, base, produitPage = null, alea = Math.random,
     }
   }
 
-  async function traiter() {
-    if (occupe) return;
-    occupe = true;
-    while (file.length) {
-      const question = file.shift();
+  function poser(question) {
+    ajouter({ qui: 'client', texte: question });
+    enFile(async () => {
       const r = luckas.repondre(question);
       const produit = (r.produit ? base.produits.find(p => p.handle === r.produit)?.nom : null) ?? nomPage;
       await dire(r.texte, { question, produit });
-    }
-    occupe = false;
+    });
   }
 
   form.addEventListener('submit', e => {
@@ -70,12 +68,13 @@ export function demarrer({ racine, base, produitPage = null, alea = Math.random,
     const q = champ.value.trim();
     if (!q) return;
     champ.value = '';
-    ajouter({ qui: 'client', texte: q });
-    file.push(q);
-    traiter();
+    poser(q);
   });
 
+  // Les questions tapées pendant le chargement ont été affichées par le snippet : on les reprend ici.
+  racine.querySelectorAll('[data-lk-attente]').forEach(li => li.remove());
   historique = lire();
   if (historique.length) historique.forEach(afficher);
-  else dire(luckas.accueil());
+  else enFile(() => dire(luckas.accueil()));
+  enAttente.forEach(poser);
 }

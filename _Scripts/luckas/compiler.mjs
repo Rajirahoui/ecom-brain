@@ -16,7 +16,10 @@ const dossierBase = path.join(dossier, 'base');
 const fichiers = fs.readdirSync(dossierBase).filter(f => f.endsWith('.md')).sort()
   .map(nom => ({ nom, texte: fs.readFileSync(path.join(dossierBase, nom), 'utf8') }));
 
-const { base, erreurs, stats } = assembler({ fichiers, produits, config });
+// produits-live.json (extraire_produits.py) : la liste des produits en ligne, pour n'en oublier aucun.
+const cheminLive = path.join(dossier, 'produits-live.json');
+const handlesEnLigne = fs.existsSync(cheminLive) ? JSON.parse(fs.readFileSync(cheminLive, 'utf8')).map(p => p.handle) : [];
+const { base, erreurs, stats } = assembler({ fichiers, produits, config, handlesEnLigne });
 
 const textes = textesAVerifier(base);
 const blanche = [...config.listeBlanche, ...produits.flatMap(p => motsDe(`${p.nom} ${(p.surnoms ?? []).join(' ')}`))];

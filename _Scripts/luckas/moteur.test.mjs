@@ -181,3 +181,8 @@ test('un mot seul sans formulation proche ne suffit pas : repli', () => {
   assert.equal(creerLuckas(base, page).repondre('prix').type, 'reponse');
   assert.equal(creerLuckas(base, page).repondre('livraison').type, 'precision');
 });
+
+test('fiche d’un produit absent de la base : question produit → repli, jamais « quel modèle ? »', () => {
+  const r = creerLuckas(BASE, { produitPage: { handle: 'produit-ajoute-apres-compilation' } }).repondre('quelles sont les dimensions ?');
+  assert.equal(r.type, 'repli');
+});

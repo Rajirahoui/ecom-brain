@@ -84,3 +84,8 @@ test('textesAVerifier remplit les réponses produit pour chaque produit', () => 
   assert.ok(t.includes('Je n’ai pas les mesures de la lampe Colonne 183.'));
   assert.ok(t.every(x => !x.includes('{')));
 });
+
+test('un produit en ligne absent de produits.json bloque la compilation', () => {
+  const { erreurs } = assembler({ fichiers: ok(), produits: PRODUITS, config: CONFIG, handlesEnLigne: ['a', 'b', 'nouveau-produit'] });
+  assert.ok(erreurs.some(e => /nouveau-produit/.test(e)), erreurs.join('\n'));
+});

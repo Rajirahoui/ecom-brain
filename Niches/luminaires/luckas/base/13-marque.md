@@ -2,7 +2,7 @@
 tags: [luckas]
 ---
 # La marque et le contact
-%% Source : page Coordonnées en ligne (Liège, Belgique ; service client du lundi au vendredi de 9 h à 18 h ; contact@estrora.com ; 0467 07 95 75) et politique d'expédition (France et Belgique). Le § 0 du BRIEF n'est pas encore écrit : rien sur la mission ou les valeurs. %%
+%% Source : page Coordonnées en ligne (Liège, Belgique ; service client du lundi au vendredi de 9 h à 18 h ; contact@estrora.com ; +32 467 07 95 75) et politique d'expédition (France et Belgique). Le § 0 du BRIEF n'est pas encore écrit : rien sur la mission ou les valeurs. %%
 @type general
 
 ## marque-qui
@@ -55,8 +55,8 @@ tags: [luckas]
 - tel du service client
 - je peux vous envoyer un message
 - service après vente contact
-> Vous pouvez nous écrire à contact@estrora.com, nous répondons sous 24 h ouvrées. Par téléphone, c'est le 0467 07 95 75, du lundi au vendredi de 9 h à 18 h.
-> Écrivez à contact@estrora.com ou appelez le 0467 07 95 75, du lundi au vendredi de 9 h à 18 h.
+> Vous pouvez nous écrire à contact@estrora.com, nous répondons sous 24 h ouvrées. Par téléphone, c'est le +32 467 07 95 75, du lundi au vendredi de 9 h à 18 h.
+> Écrivez à contact@estrora.com ou appelez-nous au +32 467 07 95 75, du lundi au vendredi de 9 h à 18 h.
 
 ## marque-horaires
 @sujet de nos horaires

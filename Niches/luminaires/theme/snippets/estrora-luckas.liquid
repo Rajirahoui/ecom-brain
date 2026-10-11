@@ -8,7 +8,8 @@
   Spec : docs/superpowers/specs/2026-10-11-luckas-assistant-estrora-design.md
 {%- endcomment -%}
 {%- if template.name == 'product' -%}
-  <script type="application/json" data-lk-page>{"handle":{{ product.handle | json }}{%- if product.selected_or_first_available_variant.price > 0 -%},"prix":{{ product.selected_or_first_available_variant.price | money | json }}{%- endif -%}}</script>
+  {%- comment -%} Prix transmis seulement s'il est le même pour toutes les variantes : sinon Luckas renvoie à la fiche. {%- endcomment -%}
+  <script type="application/json" data-lk-page>{"handle":{{ product.handle | json }}{%- if product.price_varies == false and product.price > 0 -%},"prix":{{ product.price | money | json }}{%- endif -%}}</script>
 {%- endif -%}
 <style>
   .e-lk-onglet { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40;
@@ -23,7 +24,7 @@
   .e-lk[hidden], .e-lk-onglet[hidden] { display: none; }
   .e-lk__tete { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--e-trait, #E6DED1); }
   .e-lk__nom { margin: 0; font-family: var(--e-serif, serif); font-size: 18px; }
-  .e-lk__statut { margin: 2px 0 0; font-size: 12px; opacity: .6; }
+  .e-lk__statut { margin: 2px 0 0; font-size: 12px; color: #5E554A; }
   .e-lk__fermer { margin-left: auto; padding: 4px 8px; background: none; border: 0; font-size: 22px; line-height: 1; cursor: pointer; color: inherit; }
   .e-lk__fil { flex: 1; overflow-y: auto; list-style: none; margin: 0; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
   .e-lk__msg { max-width: 85%; padding: 10px 12px; font-size: 14.5px; line-height: 1.5; border: 1px solid var(--e-trait, #E6DED1); border-radius: 0; overflow-wrap: anywhere; }
@@ -60,6 +61,39 @@
     var boite = document.querySelector('[data-lk]');
     if (!onglet || !boite) return;
     var pret = null;
+    var demarre = false;
+    var attente = [];
+    var fil = boite.querySelector('[data-lk-fil]');
+    var champ = boite.querySelector('[data-lk-champ]');
+    function ligne(classe, texte, attr) {
+      var li = document.createElement('li');
+      li.className = 'e-lk__msg ' + classe;
+      li.setAttribute(attr, '');
+      li.textContent = texte;
+      fil.appendChild(li);
+      return li;
+    }
+    // Avant le chargement du moteur, Entrée ne doit jamais envoyer le formulaire (rechargement de la page) :
+    // la question est affichée et gardée, puis transmise au moteur.
+    boite.querySelector('[data-lk-form]').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (demarre) return;
+      var q = champ.value.trim();
+      if (!q) return;
+      champ.value = '';
+      attente.push(q);
+      ligne('e-lk__msg--client', q, 'data-lk-attente');
+    });
+    function panne() {
+      pret = null;
+      if (fil.querySelector('[data-lk-erreur]')) return;
+      var li = ligne('e-lk__msg--luckas', 'Je ne peux pas vous répondre pour le moment. Écrivez-nous à ', 'data-lk-erreur');
+      var a = document.createElement('a');
+      a.href = 'mailto:contact@estrora.com';
+      a.textContent = 'contact@estrora.com';
+      li.appendChild(a);
+      li.appendChild(document.createTextNode(', nous vous répondons sous 24\u00A0h ouvrées.'));
+    }
     function majOnglet() { onglet.hidden = !!document.querySelector('.e-ck[data-ouvert]') || !boite.hidden; }
     new MutationObserver(majOnglet).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['data-ouvert'] });
     majOnglet();
@@ -71,10 +105,13 @@
           var s = document.createElement('script');
           s.src = {{ 'luckas.js' | asset_url | json }}; s.onload = ok; s.onerror = ko; document.head.appendChild(s);
         }),
-        fetch({{ 'luckas-base.json' | asset_url | json }}).then(function (r) { return r.json(); })
+        fetch({{ 'luckas-base.json' | asset_url | json }}).then(function (r) { if (!r.ok) throw new Error('base ' + r.status); return r.json(); })
       ]).then(function (res) {
-        window.Luckas.demarrer({ racine: boite, base: res[1], produitPage: page ? JSON.parse(page.textContent) : null });
-      });
+        var erreur = fil.querySelector('[data-lk-erreur]');
+        if (erreur) erreur.remove();
+        demarre = true;
+        window.Luckas.demarrer({ racine: boite, base: res[1], produitPage: page ? JSON.parse(page.textContent) : null, enAttente: attente.splice(0) });
+      }).catch(panne);
       return pret;
     }
     function ouvrir() { boite.hidden = false; majOnglet(); charger(); boite.querySelector('[data-lk-champ]').focus(); }

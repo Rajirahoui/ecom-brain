@@ -35,9 +35,14 @@ const fichiers = {
   '/luckas.js': ['text/javascript', lire('../theme/assets/luckas.js')],
   '/base.json': ['application/json', lire('../theme/assets/luckas-base.json')]
 };
-const serveur = http.createServer((req, res) => {
-  const f = fichiers[req.url.split('?')[0]];
+// etat : retard (ms, temps réel) sur les deux fichiers de Luckas, et panne de la base, pour les scénarios de chargement.
+const etat = { retard: 0, panneBase: false };
+const serveur = http.createServer(async (req, res) => {
+  const chemin = req.url.split('?')[0];
+  const f = fichiers[chemin];
   if (!f) { res.statusCode = 404; return res.end(); }
+  if (chemin !== '/' && etat.retard) await new Promise(r => setTimeout(r, etat.retard));
+  if (chemin === '/base.json' && etat.panneBase) { res.statusCode = 500; return res.end('panne'); }
   res.setHeader('content-type', f[0]);
   res.end(f[1]);
 }).listen(0);
@@ -161,6 +166,101 @@ verifier('8 aucun bouton dans le fil de messages', (await p.$$('[data-lk-fil] bu
 
 // 11. Aucune requête hors du serveur local.
 verifier('11 aucune requête extérieure', exterieures.length === 0, exterieures);
+
+// 12. Prix : seulement si toutes les variantes ont le même prix, et jamais 0 €.
+verifier('12 prix transmis seulement si le prix ne varie pas et n’est pas nul',
+  /product\.price_varies == false and product\.price > 0/.test(lire('../theme/snippets/estrora-luckas.liquid')), null);
+
+// 13. La mention « assistant virtuel » est lisible (contraste WCAG AA ≥ 4,5).
+{
+  const contraste = await p.evaluate(() => {
+    const rgb = s => s.match(/[\d.]+/g).map(Number);
+    const el = document.querySelector('.e-lk__statut');
+    const [r, g, b, a = 1] = rgb(getComputedStyle(el).color);
+    const op = Number(getComputedStyle(el).opacity) * a;
+    const [R, G, B] = rgb(getComputedStyle(document.querySelector('.e-lk')).backgroundColor);
+    const mix = [r * op + R * (1 - op), g * op + G * (1 - op), b * op + B * (1 - op)];
+    const lum = c => { const v = c.map(x => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+    const l1 = lum([R, G, B]), l2 = lum(mix);
+    return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  });
+  verifier('13 « assistant virtuel » lisible (contraste ≥ 4,5)', contraste >= 4.5, contraste);
+}
+await ctx.close();
+
+// Un visiteur neuf, pour les scénarios suivants.
+async function visiteur() {
+  const c = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const pg = await c.newPage();
+  const navigations = [];
+  pg.on('framenavigated', f => { if (f === pg.mainFrame()) navigations.push(f.url()); });
+  await pg.clock.install({ time: new Date('2026-10-11T10:00:00Z') });
+  await pg.goto(base + '/');
+  await pg.evaluate(() => document.getElementById('e-ck').removeAttribute('data-ouvert'));
+  await pg.clock.runFor(100);
+  return { c, pg, navigations };
+}
+const textesLuckas = pg => pg.$$eval('[data-lk-fil] li.e-lk__msg--luckas', l => l.map(x => x.textContent));
+const attendreReel = ms => new Promise(r => setTimeout(r, ms));
+
+// 14. Une question envoyée pendant l'accueil : l'accueil d'abord, la réponse ensuite, jamais mêlés.
+{
+  const { c, pg } = await visiteur();
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForFunction(() => !!window.Luckas);
+  await pg.clock.runFor(300);
+  await pg.fill('[data-lk-champ]', 'merci');
+  await pg.press('[data-lk-champ]', 'Enter');
+  await pg.clock.runFor(40000);
+  const l = await textesLuckas(pg);
+  const iMerci = l.findIndex(x => /plaisir|De rien|Je vous en prie/.test(x));
+  const accueil = l.slice(0, iMerci).join(' ');
+  verifier('14 question pendant l’accueil : accueil complet d’abord, puis la réponse',
+    iMerci > 0 && /Luckas/.test(accueil) && !l.slice(iMerci + 1).some(x => /Luckas/.test(x)) && await pg.isHidden('[data-lk-frappe]'), l);
+  await c.close();
+}
+
+// 15. Entrée avant la fin du chargement : pas de rechargement, la question est gardée puis traitée.
+{
+  etat.retard = 1500;
+  const { c, pg, navigations } = await visiteur();
+  const avant = navigations.length;
+  await pg.click('[data-lk-ouvrir]');
+  await pg.fill('[data-lk-champ]', 'elle fait quelle taille ?');
+  await pg.press('[data-lk-champ]', 'Enter');
+  await attendreReel(2500);
+  await pg.waitForFunction(() => !!window.Luckas);
+  await pg.clock.runFor(40000);
+  const l = await textesLuckas(pg);
+  verifier('15 Entrée avant chargement : aucune navigation, question traitée après le chargement',
+    navigations.length === avant && l.some(x => /26\u00A0cm de diamètre/.test(x)), { navigations, l });
+  etat.retard = 0;
+  await c.close();
+}
+
+// 16. Base en panne : une ligne qui donne le mail, pas de rechargement, et nouvel essai à la réouverture.
+{
+  etat.panneBase = true;
+  const { c, pg, navigations } = await visiteur();
+  const avant = navigations.length;
+  await pg.click('[data-lk-ouvrir]');
+  await attendreReel(500);
+  await pg.clock.runFor(100);
+  const ligne = await pg.$$eval('[data-lk-fil] li', l => l.map(x => x.textContent).join(' '));
+  await pg.fill('[data-lk-champ]', 'bonjour');
+  await pg.press('[data-lk-champ]', 'Enter');
+  await pg.clock.runFor(100);
+  etat.panneBase = false;
+  await pg.press('[data-lk-champ]', 'Escape');
+  await pg.click('[data-lk-ouvrir]');
+  await attendreReel(500);
+  await pg.waitForFunction(() => !!window.Luckas);
+  await pg.clock.runFor(40000);
+  const l = await textesLuckas(pg);
+  verifier('16 panne de la base : ligne avec le mail, pas de rechargement, réessai réussi à la réouverture',
+    /contact@estrora\.com/.test(ligne) && navigations.length === avant && l.some(x => /Luckas/.test(x)), { ligne, navigations, l });
+  await c.close();
+}
 
 await browser.close();
 serveur.close();

@@ -16,7 +16,7 @@ function valeursPossibles(p) {
   return Array.from({ length: n }, (_, i) => ({ ...base, ...Object.fromEntries(listes.map(([k, v]) => [k, v[i % v.length]])) }));
 }
 
-export function assembler({ fichiers, produits, config }) {
+export function assembler({ fichiers, produits, config, handlesEnLigne = [] }) {
   const erreurs = [];
   const base = { mail: config.mail, seuils: config.seuils, familles: [], textes: {}, intentions: [], produits: [] };
   const vus = new Map();
@@ -34,6 +34,8 @@ export function assembler({ fichiers, produits, config }) {
   }
 
   base.produits = produits.map(p => ({ ...p, designation: typographier(p.designation), champs: typoChamps(p.champs) }));
+  const connus = new Set(produits.map(p => p.handle));
+  for (const h of handlesEnLigne) if (!connus.has(h)) erreurs.push(`produit en ligne absent de produits.json : ${h}`);
 
   for (const k of REQUIS) if (!base.textes[k]?.length) erreurs.push(`texte spécial manquant : _${k === 'produitSeul' ? 'produit-seul' : k}`);
   for (const t of base.textes.repli ?? []) if (!t.includes(config.mail)) erreurs.push(`_repli : le mail ${config.mail} manque dans « ${t} »`);

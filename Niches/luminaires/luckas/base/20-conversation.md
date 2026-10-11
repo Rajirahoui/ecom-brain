@@ -118,6 +118,12 @@ tags: [luckas]
 - derrière l'écran c'est une personne ?
 - une personne réelle me répond ?
 - je discute avec un programme ?
+- tu es une vraie personne
+- c'est un vrai humain qui écrit
+- je parle à un vrai conseiller
+- vous êtes une personne réelle
+- y a un vrai humain derrière
+- t'es un vrai
 - qui me répond, un robot ?
 > Je suis Luckas, l'assistant virtuel d'Estrora. Je réponds tout de suite aux questions courantes, et l'équipe prend le relais à contact@estrora.com, sous 24 h ouvrées.
 > Je suis l'assistant virtuel d'Estrora. Pour parler à quelqu'un de l'équipe, écrivez à contact@estrora.com : nous répondons sous 24 h ouvrées.
@@ -126,16 +132,16 @@ tags: [luckas]
 - je veux parler à quelqu'un
 - je veux parler à un humain
 - passez moi un conseiller
-- un vrai vendeur svp
 - je préfère parler à une personne
 - je peux avoir quelqu'un au téléphone
 - mettez moi en contact avec le service client
 - un conseiller s'il vous plaît
 - quelqu'un de l'équipe peut me répondre ?
-- parler à une vraie personne
 - je veux discuter avec quelqu'un de l'équipe
-> Bien sûr. Écrivez à l'équipe à contact@estrora.com, nous répondons sous 24 h ouvrées. Par téléphone, c'est le 0467 07 95 75, du lundi au vendredi de 9 h à 18 h.
-> L'équipe vous répond à contact@estrora.com sous 24 h ouvrées, ou au 0467 07 95 75 du lundi au vendredi, de 9 h à 18 h.
+- mettez moi en relation avec l'équipe
+- je voudrais joindre quelqu'un du service client
+> Je suis l'assistant virtuel d'Estrora. Pour parler à quelqu'un de l'équipe, écrivez à contact@estrora.com : nous répondons sous 24 h ouvrées. Par téléphone, appelez-nous au +32 467 07 95 75, du lundi au vendredi de 9 h à 18 h.
+> Je suis l'assistant virtuel d'Estrora : l'équipe vous répond à contact@estrora.com sous 24 h ouvrées, ou au +32 467 07 95 75 du lundi au vendredi, de 9 h à 18 h.
 
 ## nom
 - comment tu t'appelles

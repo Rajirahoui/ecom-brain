@@ -72,6 +72,8 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
   function repondreA(intention, produit, salue) {
     if (intention.type === 'produit') {
       const p = produit ?? dernierProduit ?? (produitPage ? produits.get(produitPage.handle) : null) ?? null;
+      // Sur la fiche d'un produit que la base ne connaît pas encore, demander « quel modèle ? » serait absurde.
+      if (!p && produitPage && !produits.has(produitPage.handle)) return repli(salue);
       if (!p) {
         attente = { type: 'modele', intention: intention.id };
         return sortie('modele', choisir(base.textes.modele, '_modele'), intention.id, null, salue);

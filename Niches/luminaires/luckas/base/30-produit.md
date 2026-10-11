@@ -436,4 +436,4 @@ tags: [luckas]
 - cb ça coute
 > {Designation} est à {prix}, livraison offerte en France et en Belgique.
 > Le prix de {designation} est de {prix}, livraison comprise.
->? Le prix de {designation} s'affiche sur le bouton d'ajout au panier de la fiche, livraison offerte en France et en Belgique.
+>? Le prix est indiqué sur la fiche de {designation}, livraison offerte en France et en Belgique.
