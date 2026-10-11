@@ -31,7 +31,7 @@ test('prix d’un autre produit : renvoie à sa fiche, jamais au bouton de la pa
   const r = sur(ATELIER).repondre('c’est combien la macaron ?');
   assert.equal(r.intention, 'produit-prix');
   assert.doesNotMatch(r.texte, /bouton/);
-  assert.match(r.texte, /fiche de la suspension Macaron/);
+  assert.match(r.texte, /fiche de la suspension géométrique colorée/);
 });
 
 test('le téléphone est au format international', () => {
@@ -70,4 +70,17 @@ test('garantie : « garantis 2 ans » sans détour', () => {
 test('aucune réponse ne commence par « Je n’ai pas »', () => {
   const tout = [...base.textes.repli, ...base.intentions.flatMap(i => [...i.reponses, ...i.sinon])];
   for (const t of tout) assert.doesNotMatch(t, /^Je n’ai pas/, t);
+});
+
+test('Luckas ne dit jamais un nom interne absent du titre que le client lit sur la fiche', () => {
+  const live = JSON.parse(fs.readFileSync(new URL('./produits-live.json', import.meta.url), 'utf8'));
+  const INTERNES = { 'galet-applique-murale-verre-aluminium': 'Galet', 'atelier-27-abat-jour-metal': 'Atelier 27',
+    'colonne-183-lampadaire-led-variation': 'Colonne 183', 'epingle-55-applique-murale-double-tube-55-cm': 'Épingle 55',
+    'macaron-suspension-deux-coques': 'Macaron' };
+  const tout = JSON.stringify({ intentions: base.intentions, textes: base.textes, produits: base.produits.map(p => ({ designation: p.designation, champs: p.champs })) });
+  for (const [handle, nom] of Object.entries(INTERNES)) {
+    const titre = live.find(p => p.handle === handle).title;
+    assert.ok(!titre.includes(nom), `${nom} est dans le titre : ce test ne s’applique plus`);
+    assert.ok(!tout.includes(nom), `« ${nom} » apparaît dans ce que dit Luckas, alors que la fiche s’appelle « ${titre} »`);
+  }
 });

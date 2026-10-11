@@ -2,7 +2,7 @@
 tags: [luckas]
 ---
 # Conseils d'éclairage
-%% Repères d'éclairage courants, dits avec prudence. Aucun ne promet quoi que ce soit sur un produit. Le catalogue cité dans conseil-sans-percer vient des fiches en ligne (Colonne 183 sur prise, Halo et Fuseau sur batterie, Bille en USB). %%
+%% Repères d'éclairage courants, dits avec prudence. Aucun ne promet quoi que ce soit sur un produit. Le catalogue cité dans conseil-sans-percer vient des fiches en ligne (lampadaire sur pied, ex-Colonne 183, sur prise, Halo et Fuseau sur batterie, Bille en USB). %%
 @type general
 
 ## conseil-hauteur-suspension
@@ -144,8 +144,8 @@ tags: [luckas]
 - pas de fil au plafond que faire
 - éclairage sans installation
 - lampe sans fil
-> Sans percer ni raccorder, regardez le lampadaire Colonne 183, qui se branche sur une prise, les lampes sans fil Halo et Fuseau, rechargeables, et la veilleuse Bille, en USB.
-> Si vous ne pouvez pas raccorder de luminaire, le lampadaire Colonne 183 se branche sur une prise, et les lampes Halo et Fuseau fonctionnent sur batterie.
+> Sans percer ni raccorder, regardez le lampadaire sur pied LED, qui se branche sur une prise, les lampes sans fil Halo et Fuseau, rechargeables, et la veilleuse Bille, en USB.
+> Si vous ne pouvez pas raccorder de luminaire, le lampadaire sur pied LED se branche sur une prise, et les lampes Halo et Fuseau fonctionnent sur batterie.
 
 ## conseil-entretien
 @sujet de l'entretien
