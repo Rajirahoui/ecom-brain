@@ -15,7 +15,10 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
   let chaine = Promise.resolve();
   const enFile = fn => (chaine = chaine.then(fn, fn));
   let historique = [];
-  const nomPage = produitPage ? base.produits.find(p => p.handle === produitPage.handle)?.nom ?? '' : '';
+  const produitDeLaPage = produitPage ? base.produits.find(p => p.handle === produitPage.handle) : null;
+  const nomPage = produitDeLaPage?.nom ?? '';
+  // Luckas ne parle jamais en premier (Raji, 2026-10-11) : le champ invite à poser la question sur le produit.
+  if (produitDeLaPage) champ.placeholder = `Votre question sur ${produitDeLaPage.designation}`;
 
   const lire = () => { try { return JSON.parse(sessionStorage.getItem(CLE) || '[]'); } catch { return []; } };
   const sauver = () => { try { sessionStorage.setItem(CLE, JSON.stringify(historique.slice(-60))); } catch { /* navigation privée */ } };
@@ -74,7 +77,6 @@ export function demarrer({ racine, base, produitPage = null, enAttente = [], ale
   // Les questions tapées pendant le chargement ont été affichées par le snippet : on les reprend ici.
   racine.querySelectorAll('[data-lk-attente]').forEach(li => li.remove());
   historique = lire();
-  if (historique.length) historique.forEach(afficher);
-  else enFile(() => dire(luckas.accueil()));
+  historique.forEach(afficher);
   enAttente.forEach(poser);
 }
