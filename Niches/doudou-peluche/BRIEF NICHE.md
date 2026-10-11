@@ -27,7 +27,7 @@ date: 2026-10-11
 
 Hors mission, même si rentable : peluches de licence, peluches géantes de fête foraine, jouets sans certificat, tout ce qui vise l'adulte collectionneur.
 
-**Valeurs** (4 sur 5 ; la 5e attend le persona, un champ vide vaut mieux qu'une valeur décorative) :
+**Valeurs** (5 ; la 5e arrêtée le 11/10 depuis le relevé terrain) :
 
 | Valeur | Ce qu'elle interdit concrètement | Où ça se voit sur le store |
 |---|---|---|
@@ -35,9 +35,9 @@ Hors mission, même si rentable : peluches de licence, peluches géantes de fêt
 | Refus de la pression fabriquée | compte à rebours, « plus que X en stock » non vérifié, prix barré fictif | aucune urgence artificielle ; promotions à date de fin réelle |
 | Transparence sur la transaction | masquer le dropshipping, annoncer un délai non tenable, dissimuler des frais | délai réel avant achat, préparation expliquée en page Livraison et FAQ |
 | **Sécurité jouet prouvée** | lister un doudou sans certificat CE + EN 71 transmis par le fournisseur ; afficher un âge plus bas que celui du certificat | âge minimum, norme et matière sur chaque fiche ; page « Sécurité de nos doudous » |
-| `<valeur 5, à arrêter avec le persona>` | | |
+| **Le double prévu** | vendre un modèle que le fournisseur ne peut pas réassortir à l'identique ; laisser une famille sans solution le jour où le doudou se perd | chaque doudou proposé seul ou en double identique (maison et crèche) ; le même modèle reste commandable |
 
-Test de coût de la valeur 4 : elle écarte les fournisseurs AliExpress les moins chers qui ne fournissent pas de certificat, et elle peut retarder un lancement.
+Tests de la valeur 5 : refus (écarte les modèles sans réassort), inverse (un vendeur de modèles uniques peut revendiquer le contraire), coût (stock ou fournisseur stable, deux unités à préparer), trace (choix « en double » sur chaque fiche). Test de coût de la valeur 4 : elle écarte les fournisseurs AliExpress les moins chers qui ne fournissent pas de certificat, et elle peut retarder un lancement.
 
 **Positionnement** :
 
@@ -57,7 +57,7 @@ Test de substitution : « Doudou et Compagnie » ou « Kaloo » ne publient pas 
 | Phrases | courtes, mobile d'abord |
 | Humour | discret, tendre, jamais aux dépens de l'enfant ni du parent |
 | Emoji | interdits dans la copy client |
-| Mots signature | `<à relever dans le vocabulaire exact des mères : forums, avis, commentaires>` |
+| Mots signature | tout doux, câlin, dodo, sieste, petit bout, loulou, en double, en cas de perte, la crèche, la nounou (relevés le 11/10, voir `Persona — relevé terrain`) |
 | Mots bannis | révolutionnaire, incroyable, n°1, fait main, made in France, bio, hypoallergénique (sans preuve écrite), « le meilleur doudou » |
 | Tiret cadratin | interdit partout (règle anti-IA de Raji) |
 
@@ -72,8 +72,73 @@ Test de substitution : « Doudou et Compagnie » ou « Kaloo » ne publient pas 
 
 ---
 
-## 7. Direction artistique (amorce pour la maquette, à compléter au persona)
+## 1. Persona
+
+Relevé terrain du 11/10 : `Persona — relevé terrain.md` (10 fils de forums et pages d'avis, verbatims sourcés).
+
+**Démographie** : mère de 25 à 38 ans, premier ou deuxième enfant de 0 à 3 ans, en couple, active, enfant à la crèche ou chez une assistante maternelle. Deuxième profil : proche (grand-mère, tante, amie) qui offre un cadeau de naissance.
+
+**Psychographie** : veut bien faire dès le premier objet (« le choix du 1er doudou de notre petit bout est important »), se renseigne beaucoup, fait confiance aux marques connues de puériculture, se méfie du « pas cher » et des photos qui mentent.
+
+**Journée type** : le doudou fait la navette entre la maison et la crèche ; il part à la machine ; il se perd au parc, en voiture ou chez la nounou ; le soir, l'enfant ne s'endort pas sans lui.
+
+**Douleurs** (par intensité) :
+1. **Le doudou perdu** : « un vrai calvaire », recherches sur des sites spécialisés, enfant inconsolable.
+2. **La peur au coucher** : doudou sur le visage, « ça me stresse », à quel âge le laisser dans le lit.
+3. **La déception d'achat** : taille plus petite qu'annoncée, coloris différent de la photo, colis en vrac.
+
+**Désirs** : un enfant qui s'endort apaisé ; avoir toujours un doudou identique sous la main ; offrir un cadeau de naissance qui sera vraiment adopté.
+
+**Objections** :
+
+| Objection | Réponse prévue |
+|---|---|
+| Est-ce que c'est sûr pour un bébé ? | bloc « Sa preuve » : norme CE et EN 71, âge du certificat, conseils de couchage (maquette, déjà en place) |
+| Et s'il le perd ? | proposer le même doudou en double (valeur 5), réassort du modèle |
+| Pourquoi pas une marque connue ? | preuve écrite sur chaque fiche, photos et dimensions exactes, lot double à prix juste |
+| Il sera comme sur la photo ? | dimensions mesurées et photos du produit réel, pas de rendu embelli |
+| Il arrivera à temps pour la naissance ? | délai réel décomposé, affiché seulement après commande test |
+| Il passe en machine ? | entretien du fabricant sur la fiche (maquette, en place) |
+
+**Vocabulaire exact** : tout doux, câlin, dodo, sieste, petit bout, loulou, doudou plat, doublure, en double, en cas de perte, la crèche, la nounou, l'odeur, le coup de foudre.
+
+**Où elle traîne** : forums parents (aufeminin, LLL France, Journal des Femmes), groupes Facebook de mamans, Instagram de puériculture, Google au moment du cadeau de naissance.
+
+## 2. Awareness
+
+Niveau 3, **solution aware** : elle sait ce qu'est un doudou et le cherche ; marché très sophistiqué (Doudou et Compagnie, Kaloo, Moulin Roty, Histoire d'Ours connus). La différenciation passe par la preuve et le double, pas par la nouveauté du produit.
+
+## 3. Angle
+
+**« Un doudou tout doux, prouvé sûr, et prévu en double. »** Le gros mécanisme : la preuve de sécurité écrite sur chaque fiche (déjà le cœur de la maquette) plus le double identique qui désamorce la peur du doudou perdu. L'accroche de la maquette reste la porte d'entrée : « Le tout premier ami de votre enfant. »
+
+## 4. Offre (entrée pour `offres.md`, non arrêtée ici)
+
+Pistes issues du terrain : doudou seul ; **lot de deux identiques** (maison et crèche) ; coffret naissance B à 102,90 € (doudou, plaid bébé, lange, carte), coefficient ×4,19 (voir `Sourcing — tableau produits`). Aucune urgence ni rareté.
+
+## 5. Preuve
+
+Ce qui crée la confiance dans cette niche : certificat CE + EN 71 visible, âge écrit, dimensions mesurées, photos du produit réel, colis soigné. Pas d'avis au lancement (aucun avis inventé).
+
+## 6. SEO
+
+| Mot-clé | Volume | Rôle |
+|---|---|---|
+| `peluche` | 33 100 | tête (Transactional) |
+| `doudou` | 33 100 | tête |
+| `doudou bebe` | 14 800 | collection |
+| `nounours` / `ours en peluche` | 9 900 | collection |
+| `cadeau naissance` | 8 100 | collection coffrets |
+| `doudou personnalise` | 8 100 | collection (si personnalisation sourcée) |
+| `doudou perdu` | 1 000 | guide + page « en double » |
+
+## 7. Direction artistique
 
 - Ambiance : chambre d'enfant douce, nuages, ciel, coton ; très familial, moderne et professionnel.
 - Palettes à tester en maquette : **crème et bleu ciel** (en tête), crème sable sauge, crème rose poudré.
 - Images : produit seul, enfant, chambre ; aucune femme à l'image (gate).
+- Maquette figée le 11/10 : https://claude.ai/artifact/3tRAzJQiDX6joAobhzTzpb (palette crème et bleu ciel en tête).
+
+## 8. Copy
+
+La copy de la maquette est **validée par Raji le 11/10** et reprise mot pour mot. Le relevé terrain n'ajoute que ce qui manque : le choix « en double » sur la fiche et un guide « doudou perdu ».
