@@ -120,7 +120,8 @@ const envoyer = async texte => { await p.fill('[data-lk-champ]', texte); await p
   await p.clock.runFor(40000);
   const l = (await luckas()).slice(avant).map(m => m.texte);
   const iDelai = l.findIndex(t => /jours ouvrés/.test(t));
-  const iFrais = l.findIndex(t => /offerte|gratuite|Aucun frais/.test(t));
+  // La réponse sur les frais est celle qui parle de gratuité sans donner de délai (le délai cite aussi la livraison offerte).
+  const iFrais = l.findIndex(t => /offerte|gratuite|Aucun frais/.test(t) && !/jours ouvrés/.test(t));
   verifier('6 deux questions rapides : deux réponses dans l’ordre', iDelai >= 0 && iFrais > iDelai, l);
 }
 
