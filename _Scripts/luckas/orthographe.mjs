@@ -1,0 +1,58 @@
+// Deux filets : le correcteur de macOS (hors ligne, mot par mot) et LanguageTool (accords, grammaire).
+// Seuls nos propres textes partent vers LanguageTool, jamais un message de client.
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { fileURLToPath } from 'node:url';
+
+const exec = promisify(execFile);
+const SCRIPT = fileURLToPath(new URL('./orthographe-macos.js', import.meta.url));
+
+export function motsDe(texte) {
+  const sans = String(texte).replace(/\b(?:jusqu|lorsqu|puisqu|quoiqu|qu|[cdjlmnst])[’']/gi, ' ');
+  return [...new Set(sans.match(/\p{L}+(?:-\p{L}+)*/gu) ?? [])];
+}
+
+export async function fautesMacOS(mots, listeBlanche = []) {
+  const blanc = new Set(listeBlanche.map(m => m.toLowerCase()));
+  const liste = [...new Set(mots)].filter(m => !blanc.has(m.toLowerCase()));
+  const fautes = [];
+  for (let i = 0; i < liste.length; i += 300) {
+    const { stdout } = await exec('osascript', ['-l', 'JavaScript', SCRIPT, ...liste.slice(i, i + 300)]);
+    fautes.push(...JSON.parse(stdout));
+  }
+  return fautes;
+}
+
+export async function fautesLanguageTool(textes, { fetch: f = globalThis.fetch } = {}) {
+  const resultats = [];
+  let lot = [];
+  let taille = 0;
+  const lots = [];
+  for (const t of textes) {
+    if (taille + t.length > 15000 && lot.length) { lots.push(lot); lot = []; taille = 0; }
+    lot.push(t);
+    taille += t.length + 2;
+  }
+  if (lot.length) lots.push(lot);
+  for (const l of lots) {
+    const texte = l.join('\n\n');
+    const debuts = [];
+    let pos = 0;
+    for (const t of l) { debuts.push(pos); pos += t.length + 2; }
+    const rep = await f('https://api.languagetool.org/v2/check', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ text: texte, language: 'fr' }).toString()
+    });
+    if (!rep.ok) throw new Error(`LanguageTool : HTTP ${rep.status}`);
+    const { matches } = await rep.json();
+    for (const m of matches) {
+      if (!['misspelling', 'grammar'].includes(m.rule?.issueType)) continue;
+      let k = debuts.length - 1;
+      while (k > 0 && debuts[k] > m.offset) k--;
+      resultats.push({ texte: l[k], message: m.message, extrait: texte.slice(m.offset, m.offset + m.length) });
+    }
+    if (lots.length > 1) await new Promise(r => setTimeout(r, 3500));
+  }
+  return resultats;
+}
