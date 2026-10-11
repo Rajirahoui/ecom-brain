@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr-FR" itemscope itemtype="https://schema.org/WebPage">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <meta name='robots' content='noindex, follow' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v26.3 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Page not found - Finoptim</title>
+	<meta property="og:locale" content="fr_FR" />
+	<meta property="og:title" content="Page not found - Finoptim" />
+	<meta property="og:site_name" content="Finoptim" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://finoptim.eu/#website","url":"https://finoptim.eu/","name":"Finoptim","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://finoptim.eu/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"fr-FR"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//code.jquery.com' />
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel="alternate" type="application/rss+xml" title="Finoptim &raquo; Flux" href="https://finoptim.eu/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Finoptim &raquo; Flux des commentaires" href="https://finoptim.eu/comments/feed/" />
+		<style>
+			.lazyload,
+			.lazyloading {
+				max-width: 100%;
+			}
+		</style>
+		<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/finoptim.eu\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.11"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+
+<link rel='stylesheet' id='alma-widget-block-frontend-css' href='https://finoptim.eu/wp-content/plugins/alma-gateway-for-woocommerce//build/alma-widget-block/alma-widget-block-view.css?ver=5.16.1' type='text/css' media='all' />
+<link rel='stylesheet' id='alma-widget-block-frontend-cdn-css' href='https://cdn.jsdelivr.net/npm/@alma/widgets@4.X.X/dist/widgets.min.css?ver=4.x.x' type='text/css' media='all' />
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://finoptim.eu/wp-includes/css/dist/block-library/style.min.css?ver=6.8.11' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='filebird-block-filebird-gallery-style-inline-css' type='text/css'>
+ul.filebird-block-filebird-gallery{margin:auto!important;padding:0!important;width:100%}ul.filebird-block-filebird-gallery.layout-grid{display:grid;grid-gap:20px;align-items:stretch;grid-template-columns:repeat(var(--columns),1fr);justify-items:stretch}ul.filebird-block-filebird-gallery.layout-grid li img{border:1px solid #ccc;box-shadow:2px 2px 6px 0 rgba(0,0,0,.3);height:100%;max-width:100%;-o-object-fit:cover;object-fit:cover;width:100%}ul.filebird-block-filebird-gallery.layout-masonry{-moz-column-count:var(--columns);-moz-column-gap:var(--space);column-gap:var(--space);-moz-column-width:var(--min-width);columns:var(--min-width) var(--columns);display:block;overflow:auto}ul.filebird-block-filebird-gallery.layout-masonry li{margin-bottom:var(--space)}ul.filebird-block-filebird-gallery li{list-style:none}ul.filebird-block-filebird-gallery li figure{height:100%;margin:0;padding:0;position:relative;width:100%}ul.filebird-block-filebird-gallery li figure figcaption{background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,.3) 70%,transparent);bottom:0;box-sizing:border-box;color:#fff;font-size:.8em;margin:0;max-height:100%;overflow:auto;padding:3em .77em .7em;position:absolute;text-align:center;width:100%;z-index:2}ul.filebird-block-filebird-gallery li figure figcaption a{color:inherit}
+
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://finoptim.eu/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=10.3.8' type='text/css' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://finoptim.eu/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=10.3.8' type='text/css' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://finoptim.eu/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=10.3.8' type='text/css' media='all' />
+<style id='woocommerce-inline-inline-css' type='text/css'>
+.woocommerce form .form-row .required { visibility: visible; }
+</style>
+<link rel='stylesheet' id='brands-styles-css' href='https://finoptim.eu/wp-content/plugins/woocommerce/assets/css/brands.css?ver=10.3.8' type='text/css' media='all' />
+<link rel='stylesheet' id='style-css' href='https://finoptim.eu/wp-content/themes/finoptim/style.css?ver=1.0' type='text/css' media='all' />
+<link rel='stylesheet' id='scss-style-css' href='https://finoptim.eu/wp-content/themes/finoptim/dist/app.css?ver=1.0' type='text/css' media='all' />
+<link rel='stylesheet' id='fontagon-css' href='https://finoptim.eu/wp-content/themes/finoptim/dist/css/fontagon/fontagon-icons.css?ver=6.8.11' type='text/css' media='all' />
+<link rel='stylesheet' id='fontagon-rs-css' href='https://finoptim.eu/wp-content/themes/finoptim/dist/css/fontagon/rs/fontagon-icons-rs.css?ver=6.8.11' type='text/css' media='all' />
+<link rel='stylesheet' id='blankslate-style-css' href='https://finoptim.eu/wp-content/themes/finoptim/style.css?ver=6.8.11' type='text/css' media='all' />
+<script type="text/javascript" src="https://code.jquery.com/jquery-2.0.0.min.js?ver=2.0.0" id="jquery-js"></script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.3.8" id="wc-jquery-blockui-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" id="wc-add-to-cart-js-extra">
+/* <![CDATA[ */
+var wc_add_to_cart_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/products.json?limit=250&wc-ajax=%%endpoint%%","i18n_view_cart":"Voir le panier","cart_url":"https:\/\/finoptim.eu\/panier\/","is_cart":"","cart_redirect_after_add":"yes"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.3.8" id="wc-add-to-cart-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.10.3.8" id="wc-js-cookie-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" id="woocommerce-js-extra">
+/* <![CDATA[ */
+var woocommerce_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/products.json?limit=250&wc-ajax=%%endpoint%%","i18n_password_show":"Afficher le mot de passe","i18n_password_hide":"Masquer le mot de passe"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.3.8" id="woocommerce-js" defer="defer" data-wp-strategy="defer"></script>
+<link rel="https://api.w.org/" href="https://finoptim.eu/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://finoptim.eu/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.11" />
+<meta name="generator" content="WooCommerce 10.3.8" />
+<!-- Start of  Zendesk Widget script -->
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=069599dd-511c-4b68-9545-bccf81961259"> </script>
+<!-- End of  Zendesk Widget script -->		<script>
+			document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+		</script>
+				<style>
+			.no-js img.lazyload {
+				display: none;
+			}
+
+			figure.wp-block-image img.lazyloading {
+				min-width: 150px;
+			}
+
+			.lazyload,
+			.lazyloading {
+				--smush-placeholder-width: 100px;
+				--smush-placeholder-aspect-ratio: 1/1;
+				width: var(--smush-image-width, var(--smush-placeholder-width)) !important;
+				aspect-ratio: var(--smush-image-aspect-ratio, var(--smush-placeholder-aspect-ratio)) !important;
+			}
+
+						.lazyload, .lazyloading {
+				opacity: 0;
+			}
+
+			.lazyloaded {
+				opacity: 1;
+				transition: opacity 400ms;
+				transition-delay: 0ms;
+			}
+
+					</style>
+			<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	    <link rel="icon" type="image/png" href="https://finoptim.eu/wp-content/themes/finoptim/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="https://finoptim.eu/wp-content/themes/finoptim/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="https://finoptim.eu/wp-content/themes/finoptim/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://finoptim.eu/wp-content/themes/finoptim/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Finoptim" />
+    <link rel="manifest" href="https://finoptim.eu/wp-content/themes/finoptim/favicon/site.webmanifest" />
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer', 'GTM-KFNCR5T');</script>
+    <!-- End Google Tag Manager -->
+</head>
+<body data-rsssl=1 class="error404 wp-embed-responsive wp-theme-blankslate wp-child-theme-finoptim theme-blankslate woocommerce-no-js">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KFNCR5T"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <a href="#content" class="skip-link screen-reader-text">Skip to the content</a>    <header role="banner" class="main-header bg-white bg-opacity-0  hover:bg-opacity-100 absolute top-0 left-0 transition-all">
+        <section class="bg-grey-std w-full text-center text-white">
+    <div class="js--splide-preheader splide w-screen relative overflow-hidden">
+        <div class="splide__track w-full md:w-2/3 mx-auto">
+            <div class="splide__list flex flex-row justify-start md:justify-center items-center relative">
+                                    <div class="splide__slide font-satoshi text-sm px-4 relative h-12 w-auto whitespace-nowrap
+                    after:hidden after:md:block after:h-3.5 after:w-0 after:border-r after:border-r-white last:after:hidden after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2">
+                        <a href="/" class="leading-[3rem]">Du 5 au 11 octobre, 1 grille de cuisson et 1 sur-pare-bûches offerts à l'achat d'un insert ouvert</a>
+                    </div>
+                            </div>
+        </div>
+        <div class="splide__arrows">
+            <div class="js--preheader-prev splide__arrow splide__arrow--prev fontagon-icons ft-left md:hidden w-4 h-4 text-base bg-transparent text-white cursor-pointer absolute top-1/2 left-6 -translate-y-1/2 z-10"></div>
+            <div class="js--preheader-next splide__arrow splide__arrow--next fontagon-icons ft-left md:hidden origin-center rotate-180 w-4 h-4 text-base bg-transparent text-white cursor-pointer absolute top-1/2 right-6 -translate-y-1/2 z-10"></div>
+        </div>
+    </div>
+</section>
+        <nav role="navigation" itemscope itemtype="https://schema.org/SiteNavigationElement" class="nav-wrapper mx-auto relative container-screen ">
+            <a href="https://finoptim.eu" class="logo_wrapper inline-block">
+                <img width="300" height="51" src="https://finoptim.eu/wp-content/uploads/2025/08/logo.png" class="w-48 h-auto" alt="logo Finoptim" decoding="async" />            </a>
+            <div class="menu-wrapper mx-auto flex flex-col lg:flex-row justify-between">
+                <ul id="menu-fr-main" class="js--main-menu main-menu menu-inner flex flex-col lg:flex-row items-center lg:mt-0 lg:mr-auto text-grey-std font-satoshi font-bold text-sm lg:text-xxs"><li id="menu-item-58" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-58 menu-item-level-1 menu-item-has-dropdown"><a  itemprop="url" class=""><span class="fontagon-icons ft-chevron-left fontagon-icons--md-hidden text-tiny"></span>Produits</a><div class='menu-dropdown menu-dropdown--prod-cat'><strong class="small-title">Nos catégories</strong>
+<ul class="sub-menu">
+<li id="menu-item-69" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-69 text-black"><a  href="/fr/gamme-insert-ouvert/" itemprop="url" class="trigger-l2">Insert ouvert</a><img class="sub-menu__illu" src="https://finoptim.eu/wp-content/uploads/2025/04/vignette-categorie-gamme-insert.jpg"><ul class="prod-submenu block"><li><a href="https://finoptim.eu/product/insert-ouvert/" class="tiny-text font-normal leading-[2.71]"><span>Insert ouvert</span></a></li><li class=""><a href="https://finoptim.eu/fr/accessoires-insert-ouvert/" class="tiny-text font-normal leading-[2.71]"><span>Accessoires</span></a></li><li class=""><a href="https://finoptim.eu/fr/gamme-insert-ouvert/" class="tiny-text font-medium leading-[2.71]"><span class="underline underline-offset-2">Voir tout</span></a></li></ul></li>
+<li id="menu-item-80" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-80 text-black"><a  href="/fr/gamme-cheminees-flama/" itemprop="url" class="trigger-l2">Cheminées</a><img class="sub-menu__illu" src="https://finoptim.eu/wp-content/uploads/2025/04/vignette-categorie-gamme-flama.jpg"><ul class="prod-submenu block"><li><a href="https://finoptim.eu/product/cheminee-flamaquartz/" class="tiny-text font-normal leading-[2.71]"><span>Cheminée Flamaquartz</span></a></li><li><a href="https://finoptim.eu/product/cheminee-flamanova/" class="tiny-text font-normal leading-[2.71]"><span>Cheminée Flamanova</span></a></li><li><a href="https://finoptim.eu/product/cheminee-flamalpes/" class="tiny-text font-normal leading-[2.71]"><span>Cheminée Flamalpes</span></a></li><li class=""><a href="https://finoptim.eu/fr/gamme-cheminees-flama/" class="tiny-text font-medium leading-[2.71]"><span class="underline underline-offset-2">Voir tout</span></a></li></ul></li>
+<li id="menu-item-4606" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4606 text-black"><a  href="/fr/gamme-poeles-strato/" itemprop="url" class="trigger-l2">Poêles</a><img class="sub-menu__illu" src="https://finoptim.eu/wp-content/uploads/2026/03/SITE-vignette-categorie-360-x-200-px-STRATO.jpg"><ul class="prod-submenu block"><li><a href="https://finoptim.eu/product/poele-strato/" class="tiny-text font-normal leading-[2.71]"><span>Poêle Strato</span></a></li><li class=""><a href="https://finoptim.eu/fr/gamme-poeles-strato/" class="tiny-text font-medium leading-[2.71]"><span class="underline underline-offset-2">Voir tout</span></a></li></ul></li>
+<li id="menu-item-134" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-134 text-black"><a  href="/fr/gamme-brasero/" itemprop="url" class="trigger-l2">Braseros</a><img class="sub-menu__illu" src="https://finoptim.eu/wp-content/uploads/2026/03/SITE-vignette-categorie-360-x-200-px.jpg"><ul class="prod-submenu block"><li><a href="https://finoptim.eu/product/brasero-faro/" class="tiny-text font-normal leading-[2.71]"><span>Brasero Faro</span></a></li><li><a href="https://finoptim.eu/product/brasero-plancha-origine/" class="tiny-text font-normal leading-[2.71]"><span>Brasero plancha Origine</span></a></li><li><a href="https://finoptim.eu/product/desserte-exterieure/" class="tiny-text font-normal leading-[2.71]"><span>Desserte extérieure</span></a></li><li><a href="https://finoptim.eu/product/duo-cuisine-dexterieur/" class="tiny-text font-normal leading-[2.71]"><span>Duo cuisine d'extérieur</span></a></li><li class=""><a href="https://finoptim.eu/fr/accessoires-brasero/" class="tiny-text font-normal leading-[2.71]"><span>Accessoires brasero</span></a></li><li class=""><a href="https://finoptim.eu/fr/gamme-brasero/" class="tiny-text font-medium leading-[2.71]"><span class="underline underline-offset-2">Voir tout</span></a></li></ul></li>
+</ul>
+</div></li>
+<li id="menu-item-59" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-59 menu-item-level-1 menu-item-has-dropdown menu-item-has-dropdown-list-and-focus"><a  itemprop="url" class=""><span class="fontagon-icons ft-chevron-left fontagon-icons--md-hidden text-tiny"></span>Inspirations</a><div class='menu-dropdown menu-dropdown--list-and-focus'><strong class="small-title">Projets</strong><div class="submenus-wrapper"><div class="focus-list"><div><a class="flex flex-row lg:flex-col" href="https://finoptim.eu/fr/inspirations-cheminees-flama/" title="Inspirations cheminées Flama"><img width="360" height="200" src="https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspiration-Flama.jpg" class="" alt="inspirations cheminées" decoding="async" fetchpriority="high" srcset="https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspiration-Flama.jpg 360w, https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspiration-Flama-300x167.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" /><strong class="small-title mt-4">Inspirations cheminées Flama</strong></a></div><div><a class="flex flex-row lg:flex-col" href="https://finoptim.eu/fr/inspirations-insert-ouvert/" title="Inspirations insert ouvert"><img width="360" height="200" src="https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspirations-insert-ouvert.jpg" class="" alt="inspirations insert ouvert" decoding="async" srcset="https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspirations-insert-ouvert.jpg 360w, https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspirations-insert-ouvert-300x167.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" /><strong class="small-title mt-4">Inspirations insert ouvert</strong></a></div><div><a class="flex flex-row lg:flex-col" href="https://finoptim.eu/fr/inspirations-gamme-brasero/" title="Inspirations gamme Brasero"><img width="360" height="200" src="https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspiration-Brasero.jpg" class="" alt="" decoding="async" srcset="https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspiration-Brasero.jpg 360w, https://finoptim.eu/wp-content/uploads/2025/06/Vignette-inspiration-Brasero-300x167.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" /><strong class="small-title mt-4">Inspirations gamme Brasero</strong></a></div></div></div></div></li>
+<li id="menu-item-60" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-60 menu-item-level-1 menu-item-has-dropdown menu-item-has-dropdown-plain-links"><a  itemprop="url" class=""><span class="fontagon-icons ft-chevron-left fontagon-icons--md-hidden text-tiny"></span>Votre projet</a><div class='menu-dropdown menu-dropdown--plain-links'>
+<ul class="sub-menu">
+<li id="menu-item-4617" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4617 text-black"><a  href="https://finoptim.eu/nos-catalogues/" itemprop="url" class="">Nos catalogues</a></li>
+<li id="menu-item-4095" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4095 text-black"><a  href="https://finoptim.eu/rendez-vous-au-showroom-finoptim/" itemprop="url" class="">Prendre rendez-vous</a></li>
+</ul>
+</div></li>
+<li id="menu-item-2449" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2449 menu-item-level-1 menu-item-has-dropdown menu-item-has-dropdown-plain-links"><a  itemprop="url" class=""><span class="fontagon-icons ft-chevron-left fontagon-icons--md-hidden text-tiny"></span>Fabriqué dans nos Alpes</a><div class='menu-dropdown menu-dropdown--plain-links'>
+<ul class="sub-menu">
+<li id="menu-item-2519" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2519 text-black"><a  href="https://finoptim.eu/qui-sommes-nous/" itemprop="url" class="">Qui sommes-nous ?</a></li>
+<li id="menu-item-3486" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3486 text-black"><a  href="https://finoptim.eu/fabrication-francaise/" itemprop="url" class="">Fabrication française</a></li>
+<li id="menu-item-12778" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12778 text-black"><a  href="https://finoptim.eu/les-etoiles-du-feu/" itemprop="url" class="">Les étoiles du Feu</a></li>
+<li id="menu-item-2496" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2496 text-black"><a  href="https://finoptim.eu/innovation-et-design/" itemprop="url" class="">Innovation et design</a></li>
+<li id="menu-item-2676" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2676 text-black"><a  href="https://finoptim.eu/distinctions-et-labels/" itemprop="url" class="">Distinctions et labels</a></li>
+<li id="menu-item-2677" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2677 text-black"><a  href="https://finoptim.eu/engages-pour-demain/" itemprop="url" class="">Engagés pour demain</a></li>
+</ul>
+</div></li>
+</ul>                <ul id="menu-fr-secondary" class="js--secondary-menu secondary-menu menu-inner font-satochi flex flex-col lg:flex-row items-center text-grey-std font-satoshi font-bold text-sm lg:text-xxs"><li id="menu-item-128" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-128 menu-item-level-1 menu-item-has-button"><a  href="/fr/rendez-vous-au-showroom-finoptim/" itemprop="url" class="button button--std">Prendre RDV</a></li>
+<li id="menu-item-5721" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5721 menu-item-level-1 menu-item-has-button"><a  href="tel:0458001955" itemprop="url" class="button button--black">04 58 00 19 55</a></li>
+<li id="menu-item-126" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-126 menu-item-level-1"><a  href="https://pro.finoptim.eu/" itemprop="url" class="std">Espace Pro</a></li>
+<li id="menu-item-121" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-121 menu-item-level-1 menu-item-is-icon"><a  href="https://finoptim.eu/mon-compte" itemprop="url" class="icon"><span class="relative fontagon-icons ft-user"></span></a></li>
+<li id="menu-item-4299" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4299 menu-item-level-1 menu-item-is-icon"><a  href="https://finoptim.eu/panier/" itemprop="url" class="icon"><span class="relative fontagon-icons ft-cart"></span></a></li>
+</ul>            </div>
+            <button x-data="{ open: false }"
+              x-on:click="open = !open"
+              class="js--menu-toggle group absolute top-4 right-4 lg:hidden z-50 ml-4 w-6 h-6 flex items-center space-x-2 focus:outline-none">
+
+                <div class="w-6 flex items-center justify-center relative">
+                    <span x-bind:class="open ? 'translate-y-0 rotate-45' : '-translate-y-2'"
+                          class="transform transition w-full h-px bg-current group-hover:bg-charte-main absolute"></span>
+
+                    <span x-bind:class="open ? 'opacity-0 translate-x-3' : 'opacity-100'"
+                          class="transform transition w-full h-px bg-current group-hover:bg-charte-main absolute"></span>
+
+                    <span x-bind:class="open ? 'translate-y-0 -rotate-45' : 'translate-y-2'"
+                          class="transform transition w-full h-px bg-current group-hover:bg-charte-main absolute"></span>
+                </div>
+            </button>
+        </nav>
+    </header>
+    <div class="extra-page-padding">
+<main id="content" role="main" style="background-color:rgb(245,239,232);">
+    
+<section   class="relative overflow-hidden pt-24 pb-24 lg:pb-40 ">
+    <div class="fontagon-icons ft-moutain opacity-50  text-[14rem] lg:text-[20rem] text-beige-dark absolute left-1/2 bottom-0 lg:bottom-8 -translate-x-1/2" ></div>    <div class="container mx-auto relative">
+        <div class="relative lg:w-5/6 mx-auto">
+            <div class=" flex flex-col lg:flex-row gap-10 lg:gap-8">
+                <div class="lg:w-1/2 flex flex-col ">
+                    <h1 class="font-sentient text-4xl- lg:text-[4.5rem] leading-[128%] lg:leading-[113%] font-light mb-4 lg:mb-6 pr-10">Cette page n&rsquo;existe pas</h1>
+                    <span class="wysiwyg wysiwyg--med-strong text-base lg:text-xl leading-5 lg:leading-6 font-medium mb-6">Nous sommes navrés de ne plus proposer le contenu que vous cherchez, mais profitez-en pour découvrir nos produits !</span>
+                    <span class="wysiwyg wysiwyg--med-strong text-base leading-normal"></span>
+                </div>
+                <div class="lg:w-1/2 flex flex-col justify-center gap-2 lg:gap-4">
+                                            <a href="https://finoptim.eu/fr/gamme-insert-ouvert/" class="group py-0 lg:py-2 flex flex-row gap-4 items-center bg-white hover:bg-grey-std">
+                            <div class="flex flex-col px-6 lg:px-10 py-5 lg:py-6">
+                                <span class="leading-none pb-1.5 italic font-sentient text-lg :lg:text-2xl font-light text-grey-std group-hover:text-white">Insert ouvert</span>
+                                <span class="leading-normal text-grey-std group-hover:text-white">Notre solution qui optimise les cheminées ouvertes</span>
+                            </div>
+                            <div class="fontagon-icons ft-very-long-arrow-right text-2xl transition-all ml-auto mr-6 text-orange group-hover:mr-4" ></div>                        </a>
+                                            <a href="https://finoptim.eu/fr/gamme-cheminees-flama/" class="group py-0 lg:py-2 flex flex-row gap-4 items-center bg-white hover:bg-grey-std">
+                            <div class="flex flex-col px-6 lg:px-10 py-5 lg:py-6">
+                                <span class="leading-none pb-1.5 italic font-sentient text-lg :lg:text-2xl font-light text-grey-std group-hover:text-white">Cheminées Flama</span>
+                                <span class="leading-normal text-grey-std group-hover:text-white">Notre gamme de cheminées à bois modernes</span>
+                            </div>
+                            <div class="fontagon-icons ft-very-long-arrow-right text-2xl transition-all ml-auto mr-6 text-orange group-hover:mr-4" ></div>                        </a>
+                                            <a href="https://finoptim.eu/fr/gamme-poeles-strato/" class="group py-0 lg:py-2 flex flex-row gap-4 items-center bg-white hover:bg-grey-std">
+                            <div class="flex flex-col px-6 lg:px-10 py-5 lg:py-6">
+                                <span class="leading-none pb-1.5 italic font-sentient text-lg :lg:text-2xl font-light text-grey-std group-hover:text-white">Poêle à bois Strato</span>
+                                <span class="leading-normal text-grey-std group-hover:text-white">Le poêle à bois qui sculpte vos envies</span>
+                            </div>
+                            <div class="fontagon-icons ft-very-long-arrow-right text-2xl transition-all ml-auto mr-6 text-orange group-hover:mr-4" ></div>                        </a>
+                                            <a href="https://finoptim.eu/fr/gamme-brasero/" class="group py-0 lg:py-2 flex flex-row gap-4 items-center bg-white hover:bg-grey-std">
+                            <div class="flex flex-col px-6 lg:px-10 py-5 lg:py-6">
+                                <span class="leading-none pb-1.5 italic font-sentient text-lg :lg:text-2xl font-light text-grey-std group-hover:text-white">Braseros</span>
+                                <span class="leading-normal text-grey-std group-hover:text-white">Notre collection dédiée à l&rsquo;extérieur</span>
+                            </div>
+                            <div class="fontagon-icons ft-very-long-arrow-right text-2xl transition-all ml-auto mr-6 text-orange group-hover:mr-4" ></div>                        </a>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section   class="relative w-full overflow-hidden pt-10 lg:pt-24 pb-10 lg:pb-20">
+        <div class="container mx-auto flex flex-row justify-between items-stretch gap-y-10 md:gap-y-0 flex-wrap">
+                            <div class="w-1/2 md:w-1/4 flex flex-col items-center px-2 md:px-4">
+                    <div class="h-8 md:h-12 w-12 mb-2 md:mb-3.5 flex justify-center items-center">
+                                                    <span class="fontagon-icons ft-tel text-2xl md:text-2rem"></span>
+                                            </div>
+                    <strong class="font-satoshi text-orange md:text-xl font-medium mb-2 min-h-[3rem] flex justify-center items-center text-center">Accompagnement personnalisé</strong>
+                    <div class="font-satoshi text-xs md:text-sm text-[#7A7A7A] text-center mb-2 md:mb-6 mob-nobr">Contactez notre équipe<br />
+au 04 58 00 19 55</div>
+                                            <div class="md:mt-auto text-grey-std font-medium text-[.75rem] md:text-sm underline text-center">
+                                    <a href="tel:+33458001955" class="group no-underline" target="">
+            Appeler
+            <span class="relative -top-1 block w-full transition-all h-px text-grey-std "></span>
+            <span class="relative -top-1 -translate-y-px block max-w-0 group-hover:max-w-full transition-all duration-250 h-px bg-orange"></span>
+        </a>                        </div>
+                                    </div>
+                            <div class="w-1/2 md:w-1/4 flex flex-col items-center px-2 md:px-4">
+                    <div class="h-8 md:h-12 w-12 mb-2 md:mb-3.5 flex justify-center items-center">
+                                                    <span class="fontagon-icons ft-pin text-2xl md:text-2rem"></span>
+                                            </div>
+                    <strong class="font-satoshi text-orange md:text-xl font-medium mb-2 min-h-[3rem] flex justify-center items-center text-center">Réseau de distribution</strong>
+                    <div class="font-satoshi text-xs md:text-sm text-[#7A7A7A] text-center mb-2 md:mb-6 mob-nobr">Plus de 50 partenaires agréés.<br />
+Trouvez un partenaire près de chez vous</div>
+                                            <div class="md:mt-auto text-grey-std font-medium text-[.75rem] md:text-sm underline text-center">
+                                    <a href="https://finoptim.eu/fr/nos-revendeurs/" class="group no-underline" target="">
+            Trouver un distributeur
+            <span class="relative -top-1 block w-full transition-all h-px text-grey-std "></span>
+            <span class="relative -top-1 -translate-y-px block max-w-0 group-hover:max-w-full transition-all duration-250 h-px bg-orange"></span>
+        </a>                        </div>
+                                    </div>
+                            <div class="w-1/2 md:w-1/4 flex flex-col items-center px-2 md:px-4">
+                    <div class="h-8 md:h-12 w-12 mb-2 md:mb-3.5 flex justify-center items-center">
+                                                    <span class="fontagon-icons ft-cal text-2xl md:text-2rem"></span>
+                                            </div>
+                    <strong class="font-satoshi text-orange md:text-xl font-medium mb-2 min-h-[3rem] flex justify-center items-center text-center">Showroom Finoptim</strong>
+                    <div class="font-satoshi text-xs md:text-sm text-[#7A7A7A] text-center mb-2 md:mb-6 mob-nobr">13 impasse de Charvet, 38600 Fontaine<br />
+Lundi au vendredi de 09h00 à 17h00<br />
+Prenez rendez-vous au 04 58 00 19 55</div>
+                                            <div class="md:mt-auto text-grey-std font-medium text-[.75rem] md:text-sm underline text-center">
+                                    <a href="https://finoptim.eu/fr/rendez-vous-au-showroom-finoptim/" class="group no-underline" target="">
+            Prendre rendez-vous
+            <span class="relative -top-1 block w-full transition-all h-px text-grey-std "></span>
+            <span class="relative -top-1 -translate-y-px block max-w-0 group-hover:max-w-full transition-all duration-250 h-px bg-orange"></span>
+        </a>                        </div>
+                                    </div>
+                            <div class="w-1/2 md:w-1/4 flex flex-col items-center px-2 md:px-4">
+                    <div class="h-8 md:h-12 w-12 mb-2 md:mb-3.5 flex justify-center items-center">
+                                                    <img decoding="async" width="88" height="98" src="https://finoptim.eu/wp-content/uploads/2024/10/logo-icotype-madeinalpes-ss-txt@2x.png" class="text-center w-auto h-8 md:h-12" alt="fabriqué dans nos Alpes" />                                            </div>
+                    <strong class="font-satoshi text-orange md:text-xl font-medium mb-2 min-h-[3rem] flex justify-center items-center text-center">Fabriqué dans nos Alpes</strong>
+                    <div class="font-satoshi text-xs md:text-sm text-[#7A7A7A] text-center mb-2 md:mb-6 mob-nobr">Toutes nos créations voient le jour <br />
+dans notre atelier implanté au cœur des Alpes,<br />
+près de Grenoble.</div>
+                                            <div class="md:mt-auto text-grey-std font-medium text-[.75rem] md:text-sm underline text-center">
+                                    <a href="https://finoptim.eu/fr/fabrication-francaise/" class="group no-underline" target="">
+            Nos engagements
+            <span class="relative -top-1 block w-full transition-all h-px text-grey-std "></span>
+            <span class="relative -top-1 -translate-y-px block max-w-0 group-hover:max-w-full transition-all duration-250 h-px bg-orange"></span>
+        </a>                        </div>
+                                    </div>
+                    </div>
+    </section>
+</main>
+
+<footer id="footer" role="contentinfo" class="main-footer bg-grey-std pt-20 pb-6">
+    <div class="container mx-auto relative pb-28 lg:pb-24 mb-6">
+        <div class="flex flex-col lg:flex-row items-stretch">
+            <div class="flex flex-col lg:w-1/4 mb-8 lg:mb-0">
+                <div style="max-width:228px" class="footer_logo mb-12 mx-auto lg:mx-0"><img width="456" height="77" src="https://finoptim.eu/wp-content/uploads/2025/06/Logo-Sans-baseline-Blanc-site-footer-BD.png" class="" alt="logo Finoptim" decoding="async" srcset="https://finoptim.eu/wp-content/uploads/2025/06/Logo-Sans-baseline-Blanc-site-footer-BD.png 456w, https://finoptim.eu/wp-content/uploads/2025/06/Logo-Sans-baseline-Blanc-site-footer-BD-300x51.png 300w" sizes="(max-width: 456px) 100vw, 456px" /></div>                <div class="flex flex-row w-full justify-around lg:justify-start mb-8 lg:gap-9">
+                                            <a href="https://www.facebook.com/finoptim" target="_blank" class="block fontagon-icons-rs ft-rs-fb text-white text-base">
+                        </a>
+                                            <a href="https://www.instagram.com/finoptim" target="_blank" class="block fontagon-icons-rs ft-rs-insta text-white text-base">
+                        </a>
+                                            <a href="https://fr.pinterest.com/finoptim/" target="_blank" class="block fontagon-icons-rs ft-rs-pinterest text-white text-base">
+                        </a>
+                                            <a href="https://www.youtube.com/@finoptim8338" target="_blank" class="block fontagon-icons-rs ft-rs-youtube text-white text-base">
+                        </a>
+                                            <a href="https://fr.linkedin.com/company/finoptim" target="_blank" class="block fontagon-icons-rs ft-rs-linkedin text-white text-base">
+                        </a>
+                                    </div>
+                <a target="_blank" href="https://www.societe-des-avis-garantis.fr/finoptim/" class="star-review star-review--footer w-3/4 h-32 mx-auto lg:mx-0 p-6 rounded-lg bg-white flex flex-row justify-between items-center">
+                    <div style="max-width:90px" class="footer__avis-logo grow-0"><img width="180" height="165" src="https://finoptim.eu/wp-content/uploads/2024/10/avis-garantis@2x.png" class="" alt="" decoding="async" /></div>                    <div class="grow flex flex-col justify-center items-center">
+                        <div class="font-satoshi text-orange text-base leading-snug mb-0.5 ">
+                            <span class="star-review__average text-2xl font-bold"></span> / 5
+                        </div>
+                        <div class=" relative inline-flex grow mb-1.5">
+                            <div class="fontagon-icons ft-star text-orange text-sm" ></div>                            <div class="fontagon-icons ft-star text-orange text-sm" ></div>                            <div class="fontagon-icons ft-star text-orange text-sm" ></div>                            <div class="fontagon-icons ft-star text-orange text-sm" ></div>                            <div class="fontagon-icons ft-star text-orange text-sm" ></div>                            <div class="star-review__overlay absolute top-0 bottom-0 right-0 bg-grey-pinky mix-blend-lighten"></div>
+                        </div>
+                        <div class="font-satoshi text-orange text-xxs">Note globale sur <span class="star-review__nb-reviews font-medium"></span> avis.</div>
+                    </div>
+                </a>
+                <div class="lang-switch  self-start lg:mt-8 absolute bottom-0 left-1/2 -translate-x-1/2 lg:relative lg:left-0 lg:translate-x-0">
+                    <div class="lang-switch relative leading-none border-white border-2 bg-grey-std rounded-full py-5 px-6" :class="[openlang && 'openlang']" x-data="{ openlang: false }" ><div class="languages flex flex-col relative"><a :href="openlang && 'https://finoptim.eu/en/home/'" class="transition-all  font-satoshi text-sm font-bold text-white max-h-0 box-border py-0  uppercase flex flex-row items-center relative overflow-hidden"
+                        :class="[openlang && 'opacity-100 max-h-16  pb-2.5', 
+                        !openlang && 'opacity-0 max-h-0 py-0 ']">en / &euro;</a></div><button class=" font-satoshi text-sm font-bold relative z-10 py-0 flex flex-row justify-between items-start" @click="openlang = !openlang" ><span class="pr-6 text-white text-sm font-semibold uppercase">fr / &euro;</span><div class="w-1.5 h-1.5 border-t border-l border-t-white border-l-white origin-center transition-transform duration-150"
+              :class="[!openlang && 'rotate-[225deg] translate-y-1.5', openlang && 'rotate-45 translate-y-2']"></div></button></div>                </div>
+            </div>
+
+                                            <div class="js--soufflet--mobile flex flex-col lg:w-1/6 relative
+                                 after:block after:lg:hidden after:absolute after:right-1/2 after:bottom-0 after:h-px after:w-screen after:bg-grey-border after:translate-x-1/2">
+                    <div class="js--soufflet--trigger hover:pointer font-satoshi text-white lg:text-xl leading-loose lg:leading-normal font-medium lg:mb-3 py-2 lg:py-0 relative">
+                        Finoptim
+                        <div class="js--soufflet--picto absolute top-1/2 -translate-y-1/2 rotate-[225deg] right-0 w-1.5 h-1.5 border-t border-l border-t-white border-l-white origin-center transition-transform duration-150 lg:hidden "></div>
+                    </div>
+                    <div class="js--soufflet--target soufflet-target flex flex-col">
+                                                                                    <a href="https://finoptim.eu/fr/la-presse-en-parle/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">La presse en parle</a>                                                                                                                <a href="https://finoptim.eu/fr/nos-revendeurs/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Nos revendeurs</a>                                                                                                                <a href="https://finoptim.eu/fr/devenez-revendeur-finoptim/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Devenir revendeur</a>                                                                                                                <a href="https://finoptim.eu/fr/espace-presse/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Espace Presse</a>                                                                                                                <a href="https://finoptim.eu/fr/qui-sommes-nous/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Notre histoire</a>                                                                                                                <a href="https://finoptim.eu/fr/fabrication-francaise/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Fabrication française</a>                                                                                                                <a href="https://finoptim.eu/les-etoiles-du-feu/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Les étoiles du Feu</a>                                                                                                                <a href="https://finoptim.eu/fr/engages-pour-demain/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Nos engagements</a>                                                                                                                <a href="https://finoptim.eu/fr/distinctions-et-labels/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Labels et récompenses</a>                                                                                                                <a href="https://finoptim.eu/fr/blog/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Le journal</a>                                                                                                                <a href="https://finoptim.eu/fr/nous-ecrire/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Nous rejoindre</a>                                                                        </div>
+                                    </div>
+                                            <div class="js--soufflet--mobile flex flex-col lg:w-1/6 relative
+                                 after:block after:lg:hidden after:absolute after:right-1/2 after:bottom-0 after:h-px after:w-screen after:bg-grey-border after:translate-x-1/2">
+                    <div class="js--soufflet--trigger hover:pointer font-satoshi text-white lg:text-xl leading-loose lg:leading-normal font-medium lg:mb-3 py-2 lg:py-0 relative">
+                        Nos créations
+                        <div class="js--soufflet--picto absolute top-1/2 -translate-y-1/2 rotate-[225deg] right-0 w-1.5 h-1.5 border-t border-l border-t-white border-l-white origin-center transition-transform duration-150 lg:hidden "></div>
+                    </div>
+                    <div class="js--soufflet--target soufflet-target flex flex-col">
+                                                                                    <a href="https://finoptim.eu/fr/boutique-2/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Boutique</a>                                                                                                                <a href="https://finoptim.eu/fr/product/insert-ouvert/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Insert Ouvert</a>                                                                                                                <a href="https://finoptim.eu/fr/product/cheminee-flamanova/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Cheminées Flamanova</a>                                                                                                                <a href="https://finoptim.eu/fr/product/cheminee-flamaquartz/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Cheminées Flamaquartz</a>                                                                                                                <a href="https://finoptim.eu/fr/product/cheminee-flamalpes/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Cheminées Flamalpes</a>                                                                                                                <a href="https://finoptim.eu/fr/product/poele-strato/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Poêles Strato</a>                                                                                                                <a href="https://finoptim.eu/fr/product/brasero-faro/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Brasero</a>                                                                                                                <a href="https://finoptim.eu/fr/product/brasero-plancha-origine/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Brasero Plancha</a>                                                                                                                <a href="https://finoptim.eu/fr/inspirations-cheminees-flama/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Inspirations cheminées Flama</a>                                                                                                                <a href="https://finoptim.eu/inspirations-poeles-a-bois-strato/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Inspirations poêles à bois Strato</a>                                                                                                                <a href="https://finoptim.eu/finoptim-votre-projet-cheminee-etape-par-etape/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Etapes d'un projet cheminée Flama</a>                                                                                                                <a href="https://finoptim.eu/fr/nos-catalogues/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Nos catalogues</a>                                                                        </div>
+                                    </div>
+                                            <div class="js--soufflet--mobile flex flex-col lg:w-1/6 relative
+                                 after:block after:lg:hidden after:absolute after:right-1/2 after:bottom-0 after:h-px after:w-screen after:bg-grey-border after:translate-x-1/2">
+                    <div class="js--soufflet--trigger hover:pointer font-satoshi text-white lg:text-xl leading-loose lg:leading-normal font-medium lg:mb-3 py-2 lg:py-0 relative">
+                        Aide
+                        <div class="js--soufflet--picto absolute top-1/2 -translate-y-1/2 rotate-[225deg] right-0 w-1.5 h-1.5 border-t border-l border-t-white border-l-white origin-center transition-transform duration-150 lg:hidden "></div>
+                    </div>
+                    <div class="js--soufflet--target soufflet-target flex flex-col">
+                                                                                    <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Garanties et réparation</a>                                                                                                                <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Livraison sécurisée</a>                                                                                                                <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Paiement sécurisé</a>                                                                                                                <a href="/fr/faq"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">FAQ</a>                                                                                                                <a href="https://finoptim.eu/parrainage-finoptim/"  class=" font-satoshi text-grey-silver text-sm lg:text-base leading-loose mb-1 hover:text-white">Offre de parrainage</a>                                                                        </div>
+                                            <img src="https://finoptim.eu/wp-content/themes/finoptim/src/img/origine-france.png" class="w-28 mt-4">
+                                    </div>
+                        <div class="grow flex flex-col items-center lg:items-stretch mt-8 lg:mt-0">
+                                <div class="text-white font-satoshi lg:text-xl font-medium leading-none mb-1 lg:mb-3">Service client</div>
+                <a href="mailto:contact@finoptim.eu" class="font-satoshi underline text-sm lg:text-base text-grey-silver leading-loose mb-6 lg:mb-7 hover:text-white">contact@finoptim.eu</a>
+                <div class="text-white font-satoshi lg:text-xl font-medium leading-none mb-1 lg:mb-3">Téléphone</div>
+                <a href="tel:0033458001955" class="font-satoshi underline text-sm lg:text-base text-grey-silver leading-loose mb-6 lg:mb-0 hover:text-white">+33 (0)4 58 00 19 55</a>
+                <a href="https://finoptim.eu/fr/nous-ecrire/"  class="button button--big button--ghost button--white button--mob-full text-center mt-auto ">Nous écrire</a>            </div>
+        </div>
+
+    </div>
+    <div class="container mx-auto flex lg:flex-row flex-col justify-between font-satoshi text-white text-xs"">
+        <div class="text-center lg:text-left">
+            ©Finoptim France - tous droits réservés        </div>
+        <div class="flex flex-row lg:justify-end lg:flex-nowrap flex-wrap justify-center gap-x-4 lg:gap-4 mb-12 lg:mb-0">
+                            <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class="">Mentions légales</a>                            <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class="">Conditions générales de vente</a>                            <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class="">Cookies</a>                            <a href="https://finoptim.eu/fr/cgv-mentions-legales/"  class="">Privacy policy</a>                    </div>
+    </div>
+</footer>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/finoptim\/*","\/wp-content\/themes\/blankslate\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script>
+jQuery(document).ready(function($) {
+var deviceAgent = navigator.userAgent.toLowerCase();
+if (deviceAgent.match(/(iphone|ipod|ipad)/)) {
+$("html").addClass("ios");
+$("html").addClass("mobile");
+}
+if (deviceAgent.match(/(Android)/)) {
+$("html").addClass("android");
+$("html").addClass("mobile");
+}
+if (navigator.userAgent.search("MSIE") >= 0) {
+$("html").addClass("ie");
+}
+else if (navigator.userAgent.search("Chrome") >= 0) {
+$("html").addClass("chrome");
+}
+else if (navigator.userAgent.search("Firefox") >= 0) {
+$("html").addClass("firefox");
+}
+else if (navigator.userAgent.search("Safari") >= 0 && navigator.userAgent.search("Chrome") < 0) {
+$("html").addClass("safari");
+}
+else if (navigator.userAgent.search("Opera") >= 0) {
+$("html").addClass("opera");
+}
+});
+</script>
+	<script type='text/javascript'>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<link rel='stylesheet' id='wc-blocks-style-css' href='https://finoptim.eu/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.3.8' type='text/css' media='all' />
+<script type="text/javascript" id="pll_cookie_script-js-after">
+/* <![CDATA[ */
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=fr; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/themes/finoptim/src/js/library/waypoints/jquery.waypoints.js?ver=6.8.11" id="waypoints-js-js"></script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/themes/finoptim/src/js/components/standalones/waypoints-finoptim.js?ver=6.8.11" id="waypoints-finoptim-js"></script>
+<script type="text/javascript" id="main-js-js-extra">
+/* <![CDATA[ */
+var main_params = {"ajaxurl":"https:\/\/finoptim.eu\/wp-admin\/admin-ajax.php"};
+var recaptcha_params = {"site_key":"6Ldmo0ItAAAAAPf1BwrZ6YNAAHi7H2VP37Yax2FP","ajaxurl":"https:\/\/finoptim.eu\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="module" src="https://finoptim.eu/wp-content/themes/finoptim/dist/js/main.js?ver=1783583278" data-cookieconsent="ignore"></script><script type="text/javascript" src="https://finoptim.eu/wp-content/themes/finoptim/src/js/components/standalones/catalogue.js?ver=6.8.11" id="catalogue-js"></script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=10.3.8" id="sourcebuster-js-js"></script>
+<script type="text/javascript" id="wc-order-attribution-js-extra">
+/* <![CDATA[ */
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https:\/\/finoptim.eu\/wp-admin\/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=10.3.8" id="wc-order-attribution-js"></script>
+<script type="text/javascript" id="smush-lazy-load-js-before">
+/* <![CDATA[ */
+var smushLazyLoadOptions = {"autoResizingEnabled":false,"autoResizeOptions":{"precision":5,"skipAutoWidth":true}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://finoptim.eu/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=3.22.1" id="smush-lazy-load-js"></script>
+</body>
+</html>
+
+<!-- Page uncached by LiteSpeed Cache 7.8.1 on 2026-10-09 21:39:54 -->
