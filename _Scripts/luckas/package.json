@@ -1,0 +1,7 @@
+{
+  "name": "luckas",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test \"*.test.mjs\"" },
+  "devDependencies": { "esbuild": "0.24.0" }
+}
