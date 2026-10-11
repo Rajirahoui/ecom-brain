@@ -27,7 +27,9 @@ function page(handle) {
     `<option value="${echapper(p.handle)}"${p.handle === produit.handle ? ' selected' : ''}>${echapper(p.nom)}</option>`).join('');
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Essai Luckas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Marcellus&display=swap" rel="stylesheet">
 <style>
+  :root { --e-fond:#E9E3D8; --e-texte:#241F19; --e-laiton:#8A6220; --e-laiton-fonce:#5E4214; --e-serif:Marcellus,Georgia,serif; --e-sans:Jost,'Helvetica Neue',sans-serif; --e-trait:rgba(36,31,25,.18); }
   body { margin: 0; font-family: Jost, 'Helvetica Neue', sans-serif; background: #FAF6EF; color: #241F19; }
   .essai { max-width: 720px; margin: 0 auto; padding: 24px 16px 140px; }
   .essai__bandeau { padding: 10px 16px; background: #241F19; color: #FAF6EF; font-size: 14px; }
