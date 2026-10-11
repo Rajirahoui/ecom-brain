@@ -270,10 +270,10 @@ tags: [luckas]
 - Et la prouydit est il de qualité => produit-resume @atelier-27-abat-jour-metal
 - l'empoule est bine inclu ? => produit-ampoule @atelier-27-abat-jour-metal
 
-## Ambiguës : Luckas doit demander
-- Bonjours de combien est la livraison => precision @atelier-27-abat-jour-metal
-- c'est gratuit ? => precision @atelier-27-abat-jour-metal
-- délai ? => precision @galet-applique-murale-verre-aluminium
+## Ambiguës : Luckas donne les deux réponses
+- Bonjours de combien est la livraison => livraison-frais @atelier-27-abat-jour-metal
+- c'est gratuit ? => double @atelier-27-abat-jour-metal
+- délai ? => double @galet-applique-murale-verre-aluminium
 
 ## Hors base : Luckas doit renvoyer vers le mail
 - Quel temps fera-t-il demain à Liège ? => repli @atelier-27-abat-jour-metal

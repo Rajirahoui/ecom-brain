@@ -23,3 +23,31 @@ test('evaluer compte les bons et liste les échecs', () => {
   assert.equal(r.echecs.length, 1);
   assert.equal(r.echecs[0].obtenu, 'retour');
 });
+
+test('evaluer : « double » se juge comme un type', () => {
+  const base = {
+    mail: 'm@x.fr', seuils: { reponse: 0.45, ecart: 0.1, precision: 0.25 }, familles: [],
+    textes: { repli: ['Écrivez à m@x.fr.'], precision: ['{sujetA} ou {sujetB} ?'], modele: ['Quel modèle ?'], produitSeul: ['{designation} ?'], bonjour: ['Bonjour !'], accueil: ['Bonjour.'] },
+    intentions: [
+      { id: 'a', type: 'general', sujet: 'du a', champ: null, formulations: ['frais', 'frais de port', 'port payant'], reponses: ['A.'], sinon: [] },
+      { id: 'b', type: 'general', sujet: 'du b', champ: null, formulations: ['frais', 'frais de retour', 'retour payant'], reponses: ['B.'], sinon: [] }
+    ],
+    produits: []
+  };
+  assert.equal(evaluer(base, lireBanc('- frais => double')).bons, 1);
+});
+
+test('evaluer : une réponse double qui contient l’intention attendue est bonne, et comptée à part', () => {
+  const base = {
+    mail: 'm@x.fr', seuils: { reponse: 0.45, ecart: 0.1, precision: 0.25 }, familles: [],
+    textes: { repli: ['Écrivez à m@x.fr.'], precision: ['{sujetA} ou {sujetB} ?'], modele: ['Quel modèle ?'], produitSeul: ['{designation} ?'], bonjour: ['Bonjour !'], accueil: ['Bonjour.'] },
+    intentions: [
+      { id: 'a', type: 'general', sujet: 'du a', champ: null, formulations: ['frais', 'frais de port', 'port payant'], reponses: ['A.'], sinon: [] },
+      { id: 'b', type: 'general', sujet: 'du b', champ: null, formulations: ['frais', 'frais de retour', 'retour payant'], reponses: ['B.'], sinon: [] }
+    ],
+    produits: []
+  };
+  const r = evaluer(base, lireBanc('- frais => b'));
+  assert.equal(r.bons, 1);
+  assert.equal(r.doubles, 1);
+});

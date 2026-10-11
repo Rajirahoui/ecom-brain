@@ -214,6 +214,24 @@ const attendreReel = ms => new Promise(r => setTimeout(r, ms));
   await c.close();
 }
 
+// 17. « bonjour » puis la question aussitôt : une seule réponse, qui salue et répond, sans « que puis-je pour vous ».
+// 18. Même chose, mais la question arrive pendant que Luckas tape sa réponse au « bonjour ».
+for (const [num, ecart] of [[17, 300], [18, 1800]]) {
+  const { c, pg } = await visiteur();
+  await pg.click('[data-lk-ouvrir]');
+  await pg.waitForFunction(() => !!window.Luckas);
+  await pg.fill('[data-lk-champ]', 'bonjour');
+  await pg.press('[data-lk-champ]', 'Enter');
+  await pg.clock.runFor(ecart);
+  await pg.fill('[data-lk-champ]', 'quel est le délai de livraison ?');
+  await pg.press('[data-lk-champ]', 'Enter');
+  await pg.clock.runFor(40000);
+  const l = await textesLuckas(pg);
+  verifier(`${num} « bonjour » puis la question (${ecart} ms) : « Bonjour ! » + la réponse, rien d’autre`,
+    /^Bonjour/.test(l[0] ?? '') && l.join(' ').includes('jours ouvrés') && !l.some(x => /que puis-je|je vous écoute|Dites-moi/.test(x)), l);
+  await c.close();
+}
+
 // 15. Entrée avant la fin du chargement : pas de rechargement, la question est gardée puis traitée.
 {
   etat.retard = 1500;

@@ -22,17 +22,23 @@ export function lireBanc(texte) {
   return cas;
 }
 
+// Une réponse double (deux sujets à égalité, les deux réponses données) est bonne si l'une des deux
+// est l'intention attendue : le client a son information. Elle est comptée à part dans `doubles`.
 export function evaluer(base, cas) {
   const echecs = [];
+  let doubles = 0;
   for (const c of cas) {
     const l = creerLuckas(base, { produitPage: c.page ? { handle: c.page } : null, alea: () => 0 });
     let r;
     for (const t of c.tours) r = l.repondre(t);
-    const obtenu = ['repli', 'precision', 'modele'].includes(r.type) ? r.type : r.intention;
-    const bon = obtenu === c.attendu && (!c.produit || r.produit === c.produit);
+    const obtenu = ['repli', 'precision', 'modele', 'double'].includes(r.type) ? r.type : r.intention;
+    const produitOk = !c.produit || r.produit === c.produit;
+    const doubleOk = r.type === 'double' && r.intentions?.includes(c.attendu) && produitOk;
+    if (doubleOk) doubles++;
+    const bon = (obtenu === c.attendu && produitOk) || doubleOk;
     if (!bon) echecs.push({ ...c, obtenu, produitObtenu: r.produit, texte: r.texte });
   }
-  return { total: cas.length, bons: cas.length - echecs.length, echecs };
+  return { total: cas.length, bons: cas.length - echecs.length, doubles, echecs };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -44,6 +50,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const e of r.echecs) console.log(`✗ ${e.tours.join(' || ')}\n   attendu ${e.attendu}${e.produit ? ' #' + e.produit : ''}, obtenu ${e.obtenu}${e.produitObtenu ? ' #' + e.produitObtenu : ''} : « ${e.texte} »`);
   const taux = r.bons / r.total;
   const repliRate = r.echecs.filter(e => e.attendu === 'repli').length;
-  console.log(`\n${r.bons}/${r.total} bonnes réponses (${(taux * 100).toFixed(1)} %), ${repliRate} question(s) hors base qui ont reçu une réponse.`);
+  const strict = (r.bons - r.doubles) / r.total;
+  console.log(`\n${r.bons}/${r.total} bonnes réponses (${(taux * 100).toFixed(1)} %), dont ${r.doubles} réponse(s) double(s) qui contiennent la bonne ; strict : ${(strict * 100).toFixed(1)} %. ${repliRate} question(s) hors base qui ont reçu une réponse.`);
   if (taux < 0.9 || repliRate > 0) process.exit(1);
 }

@@ -22,5 +22,11 @@
     "USB",
     "Liège"
   ],
-  "sortie": "../theme/assets/luckas-base.json"
+  "sortie": "../theme/assets/luckas-base.json",
+  "preambules": [
+    "salut",
+    "question",
+    "ca-va",
+    "attente"
+  ]
 }

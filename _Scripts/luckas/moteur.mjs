@@ -147,10 +147,13 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
       const ia = parId.get(a.id);
       const ib = parId.get(b.id);
       if (ia.sujet && ib.sujet) {
+        // Deux sujets à égalité : un vendeur donne les deux réponses plutôt que de redemander (Raji, 2026-10-11).
+        // La conversation garde les deux candidats : « et les frais ? » tranche ensuite.
+        const ra = repondreA(ia, produit, salueContenu);
+        const rb = repondreA(ib, produit, false);
         attente = { type: 'precision', candidats: [a.id, b.id] };
-        if (produit) dernierProduit = produit;
-        const t = remplir(choisir(base.textes.precision, '_precision'), { sujetA: ia.sujet, sujetB: ib.sujet });
-        return sortie('precision', t, null, produit?.handle ?? null, false);
+        if (ra.type !== 'reponse' || rb.type !== 'reponse') return ra.type === 'reponse' ? ra : rb;
+        return { type: 'double', texte: `${ra.texte} ${rb.texte}`, intention: a.id, intentions: [a.id, b.id], produit: ra.produit ?? rb.produit };
       }
     }
     return repondreA(parId.get(a.id), produit, salueContenu);
@@ -163,6 +166,16 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
       } catch {
         return repli(false);
       }
+    },
+    // Préambule : un message qui n'appelle pas de vraie réponse s'il est suivi d'une question
+    // (« bonjour », « j'ai une question »). Calcul pur : l'état de la conversation n'est pas touché.
+    estPreambule(texte) {
+      const bruts = jetons(texte);
+      if (!bruts.length) return false;
+      const termes = bruts.filter(m => !estSalut(m)).map(voc.canon).filter(Boolean);
+      if (!termes.length) return true;
+      const [a] = index.noter(termes);
+      return !!a && (base.preambules ?? []).includes(a.id) && a.score >= (base.seuils.conversation ?? base.seuils.reponse);
     },
     accueil() {
       const p = produitPage ? produits.get(produitPage.handle) : null;

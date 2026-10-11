@@ -119,6 +119,10 @@ tags: [luckas]
 - le transport est offert ?
 - l'envoi coûte un supplément
 - des frais d'envoi en plus ?
+- c'est combien la livraison
+- la livraison c'est combien
+- la livraison coûte combien
+- combien pour la livraison
 > La livraison est offerte en France et en Belgique, sans minimum d'achat.
 > Aucun frais de port : la livraison est offerte vers la France et la Belgique, quel que soit le montant.
 > La livraison est gratuite en France et en Belgique, sans condition de montant. Rien ne s'ajoute au paiement.

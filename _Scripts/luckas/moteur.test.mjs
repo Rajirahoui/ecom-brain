@@ -107,11 +107,13 @@ test('prix fourni par la page', () => {
   assert.equal(l.repondre('ça coûte combien ?').texte, 'L’abat-jour Atelier 27 est à 39,00 €.');
 });
 
-test('deux intentions à égalité : question de précision, puis réponse', () => {
+test('deux intentions à égalité : les deux réponses, sans redemander, puis la précision reste possible', () => {
   const l = creerLuckas(BASE);
   const r1 = l.repondre('livraison ?');
-  assert.equal(r1.type, 'precision');
-  assert.match(r1.texte, /^Vous parlez (du délai de livraison|des frais de livraison) ou (du délai de livraison|des frais de livraison) \?$/);
+  assert.equal(r1.type, 'double');
+  assert.match(r1.texte, /Comptez 2 à 9 jours ouvrés\./);
+  assert.match(r1.texte, /La livraison est offerte\./);
+  assert.doesNotMatch(r1.texte, /Vous parlez/);
   assert.equal(l.repondre('les frais').texte, 'La livraison est offerte.');
 });
 
@@ -179,7 +181,7 @@ test('un mot seul sans formulation proche ne suffit pas : repli', () => {
   base.seuils.motSeul = 0.9;
   assert.equal(creerLuckas(base, page).repondre('haut').type, 'repli');
   assert.equal(creerLuckas(base, page).repondre('prix').type, 'reponse');
-  assert.equal(creerLuckas(base, page).repondre('livraison').type, 'precision');
+  assert.equal(creerLuckas(base, page).repondre('livraison').type, 'double');
 });
 
 test('fiche d’un produit absent de la base : question produit → repli, jamais « quel modèle ? »', () => {
@@ -193,4 +195,15 @@ test('salutation mal orthographiée suivie d’une question : la question est tr
 
 test('salutation avec une faute (« Bonjourrs ») : reconnue comme salutation', () => {
   assert.equal(creerLuckas(BASE).repondre('Bonjourrs, quel est le délai de livraison ?').texte, 'Bonjour ! Comptez 2 à 9 jours ouvrés.');
+});
+
+test('estPreambule : une salutation ou « j’ai une question » seuls sont des préambules, pas une vraie question', () => {
+  const base = structuredClone(BASE);
+  base.preambules = ['salut'];
+  const l = creerLuckas(base);
+  assert.equal(l.estPreambule('bonjour'), true);
+  assert.equal(l.estPreambule('Bonjours'), true);
+  assert.equal(l.estPreambule('salut'), true);
+  assert.equal(l.estPreambule('bonjour, quel est le délai de livraison ?'), false);
+  assert.equal(l.estPreambule('quel est le délai de livraison ?'), false);
 });
