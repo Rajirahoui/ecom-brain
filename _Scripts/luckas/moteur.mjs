@@ -1,0 +1,142 @@
+// Le moteur de Luckas : comprend une question et choisit une réponse écrite dans la base.
+// Il ne fabrique aucun texte : il choisit, puis remplit un gabarit avec des données vérifiées.
+import { jetons } from './normaliser.mjs';
+import { creerVocabulaire } from './vocabulaire.mjs';
+import { creerIndex } from './index.mjs';
+import { creerDetecteur } from './produits.mjs';
+import { remplir } from './gabarit.mjs';
+
+const SALUTS = new Set(['bonjour', 'bonsoir', 'salut', 'coucou', 'hello', 'hey']);
+
+export function creerLuckas(base, { produitPage = null, alea = Math.random } = {}) {
+  const mots = new Set();
+  for (const i of base.intentions) for (const f of i.formulations) for (const m of jetons(f)) mots.add(m);
+  const voc = creerVocabulaire({ familles: base.familles, mots });
+  const parId = new Map(base.intentions.map(i => [i.id, i]));
+  const docs = [];
+  for (const i of base.intentions) for (const f of i.formulations) docs.push({ id: i.id, termes: jetons(f).map(voc.canon) });
+  const index = creerIndex(docs);
+  const produits = new Map(base.produits.map(p => [p.handle, p]));
+  const detecter = creerDetecteur(base.produits);
+
+  const derniers = new Map();
+  let dernierProduit = null;
+  let attente = null;
+
+  function choisir(liste, cle) {
+    if (liste.length === 1) return liste[0];
+    let i = Math.floor(alea() * liste.length) % liste.length;
+    if (derniers.get(cle) === i) i = (i + 1) % liste.length;
+    derniers.set(cle, i);
+    return liste[i];
+  }
+
+  function valeurs(p) {
+    const v = { nom: p.nom, designation: p.designation };
+    for (const [cle, val] of Object.entries(p.champs ?? {})) {
+      if (val == null) continue;
+      v[cle] = Array.isArray(val) ? choisir(val, `${p.handle}.${cle}`) : val;
+    }
+    if (produitPage?.handle === p.handle && produitPage.prix) v.prix = produitPage.prix;
+    return v;
+  }
+
+  const sortie = (type, texte, intention, produit, salue) => ({
+    type,
+    texte: salue ? `${choisir(base.textes.bonjour, '_bonjour')} ${texte}` : texte,
+    intention,
+    produit
+  });
+
+  function repli(salue) {
+    attente = null;
+    return sortie('repli', choisir(base.textes.repli, '_repli'), null, null, salue);
+  }
+
+  function repondreA(intention, produit, salue) {
+    if (intention.type === 'produit') {
+      const p = produit ?? dernierProduit ?? (produitPage ? produits.get(produitPage.handle) : null) ?? null;
+      if (!p) {
+        attente = { type: 'modele', intention: intention.id };
+        return sortie('modele', choisir(base.textes.modele, '_modele'), intention.id, null, salue);
+      }
+      dernierProduit = p;
+      attente = null;
+      const v = valeurs(p);
+      const manque = intention.champ && v[intention.champ] == null;
+      const liste = manque ? intention.sinon : intention.reponses;
+      return sortie('reponse', remplir(choisir(liste, intention.id + (manque ? '?' : '')), v), intention.id, p.handle, salue);
+    }
+    attente = null;
+    if (produit) dernierProduit = produit;
+    const texte = remplir(choisir(intention.reponses, intention.id), {});
+    return sortie('reponse', texte, intention.id, null, salue && intention.type !== 'conversation');
+  }
+
+  function decider(texte) {
+    const bruts = jetons(texte);
+    const trouve = detecter(bruts);
+    const produit = trouve ? produits.get(trouve.handle) : null;
+    const salue = bruts.some(m => SALUTS.has(m));
+    let reste = bruts.filter((_, i) => !trouve?.indices.has(i));
+    const sansSalut = reste.filter(m => !SALUTS.has(m));
+    if (sansSalut.length) reste = sansSalut;
+    const salueContenu = salue && sansSalut.length > 0;
+    const termes = reste.map(voc.canon);
+
+    if (attente?.type === 'modele' && produit) {
+      const s = termes.length ? index.noter(termes)[0] : null;
+      const cible = s && s.score >= base.seuils.reponse ? parId.get(s.id) : parId.get(attente.intention);
+      return repondreA(cible, produit, salueContenu);
+    }
+
+    if (!termes.length) {
+      if (produit) {
+        dernierProduit = produit;
+        attente = null;
+        return sortie('produit-seul', remplir(choisir(base.textes.produitSeul, '_ps'), valeurs(produit)), null, produit.handle, false);
+      }
+      return repli(false);
+    }
+
+    const scores = index.noter(termes);
+
+    if (attente?.type === 'precision') {
+      const parmi = scores.filter(s => attente.candidats.includes(s.id));
+      const [x, y] = parmi;
+      if (x && x.score >= base.seuils.precision && (!y || x.score - y.score >= base.seuils.ecart)) {
+        return repondreA(parId.get(x.id), produit, salueContenu);
+      }
+    }
+
+    const [a, b] = scores;
+    if (!a || a.score < base.seuils.reponse) return repli(salueContenu);
+    if (b && b.score >= base.seuils.reponse && a.score - b.score < base.seuils.ecart) {
+      const ia = parId.get(a.id);
+      const ib = parId.get(b.id);
+      if (ia.sujet && ib.sujet) {
+        attente = { type: 'precision', candidats: [a.id, b.id] };
+        if (produit) dernierProduit = produit;
+        const t = remplir(choisir(base.textes.precision, '_precision'), { sujetA: ia.sujet, sujetB: ib.sujet });
+        return sortie('precision', t, null, produit?.handle ?? null, false);
+      }
+    }
+    return repondreA(parId.get(a.id), produit, salueContenu);
+  }
+
+  return {
+    repondre(texte) {
+      try {
+        return decider(texte);
+      } catch {
+        return repli(false);
+      }
+    },
+    accueil() {
+      const p = produitPage ? produits.get(produitPage.handle) : null;
+      const avecProduit = base.textes.accueil.filter(t => t.includes('{'));
+      const liste = p && avecProduit.length ? avecProduit : base.textes.accueil.filter(t => !t.includes('{'));
+      return remplir(choisir(liste.length ? liste : ['Bonjour.'], '_accueil'), p ? valeurs(p) : {});
+    }
+  };
+}
