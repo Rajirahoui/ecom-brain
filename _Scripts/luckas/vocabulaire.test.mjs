@@ -21,3 +21,20 @@ test('faute corrigée vers le mot connu', () => {
 test('faute corrigée puis rangée dans sa famille', () => assert.equal(voc.canon('lviraison'), 'livraison'));
 test('mot inconnu sans voisin : sa racine', () => assert.equal(voc.canon('zebres'), racine('zebres')));
 test('un nombre n’est jamais corrigé', () => assert.equal(voc.canon('28'), '28'));
+
+test('fautes de frappe d’un vrai client : mots courts et doubles fautes, même première lettre', () => {
+  const v = creerVocabulaire({ familles: [], mots: ['bien', 'produit', 'ampoule', 'siege', 'tenir'] });
+  assert.equal(v.canon('bine'), racine('bien'));
+  assert.equal(v.canon('prouydit'), racine('produit'));
+  assert.equal(v.canon('empoule'), racine('ampoule'));
+  assert.notEqual(v.canon('liege'), racine('siege'));
+  assert.notEqual(v.canon('venir'), racine('tenir'));
+});
+
+test('un mot vide mal écrit (« vodrais », « souhate ») est reconnu comme vide : canon null', () => {
+  const v = creerVocabulaire({ familles: [], mots: ['produit', 'commande'], vides: new Set(['voudrais', 'souhaite', 'comment']) });
+  assert.equal(v.canon('vodrais'), null);
+  assert.equal(v.canon('souhate'), null);
+  assert.equal(v.canon('commet'), null);
+  assert.equal(v.canon('comande'), racine('commande'));
+});

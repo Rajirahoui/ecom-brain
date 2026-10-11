@@ -8,7 +8,7 @@ const SMS = {
   vs: 'vous', ac: 'avec', avc: 'avec', tjs: 'toujours', dsl: 'desole',
   slt: 'salut', wsh: 'salut', bjr: 'bonjour', bsr: 'bonsoir', cc: 'coucou',
   mrc: 'merci', mci: 'merci', thx: 'merci', stp: 'svp',
-  cmd: 'commande', cde: 'commande', ya: 'y a', jsp: 'je sais pas',
+  cmd: 'commande', cde: 'commande', ya: 'y a', jsp: 'je sais pas', cest: 'c est', ces: 'c est', jsuis: 'je suis',
   chui: 'je suis', chuis: 'je suis', jai: 'j ai', jveux: 'je veux', jvoudrais: 'je voudrais',
   pb: 'probleme', pbm: 'probleme', prob: 'probleme', qqch: 'quelque chose', qqn: 'quelqu un',
   oki: 'ok', okay: 'ok', dac: 'ok', daccord: 'ok', rep: 'reponse', dispo: 'disponible',
@@ -16,7 +16,7 @@ const SMS = {
   email: 'mail', emails: 'mail', courriel: 'mail', mails: 'mail'
 };
 
-const VIDES = new Set((
+export const VIDES = new Set((
   'a ai aie aient ais ait as au aux avais avait avec avez avoir avons ' +
   'c ca ce ceci cela celle celles celui ces cet cette ceux d de des du ' +
   'elle elles en es est et etais etait etes etre eu eux il ils j je l la le les leur leurs lui ' +

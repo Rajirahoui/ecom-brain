@@ -265,7 +265,13 @@ tags: [luckas]
 - quelle matière ? || et les couleurs ? => produit-coloris @macaron-suspension-deux-coques
 - merci || au revoir => au-revoir @galet-applique-murale-verre-aluminium
 
+## Questions réelles de Raji (essai du 2026-10-11, telles quelles)
+- le temp de livraison => livraison-delai @atelier-27-abat-jour-metal
+- Et la prouydit est il de qualité => produit-resume @atelier-27-abat-jour-metal
+- l'empoule est bine inclu ? => produit-ampoule @atelier-27-abat-jour-metal
+
 ## Ambiguës : Luckas doit demander
+- Bonjours de combien est la livraison => precision @atelier-27-abat-jour-metal
 - c'est gratuit ? => precision @atelier-27-abat-jour-metal
 - délai ? => precision @galet-applique-murale-verre-aluminium
 

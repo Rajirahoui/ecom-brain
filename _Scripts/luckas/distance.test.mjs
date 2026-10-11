@@ -16,3 +16,9 @@ test('tolérance selon la longueur : aucune correction sous 6 lettres', () => {
   assert.equal(tolerance(8), 1);
   assert.equal(tolerance(9), 2);
 });
+
+test('lettre en trop et inversion au même endroit : 2 (Damerau complet)', () => {
+  assert.equal(distance('prouydit', 'produit'), 2);
+  assert.equal(distance('prouydit', 'produit', 2), 2);
+  assert.equal(distance('ca', 'abc'), 2);
+});

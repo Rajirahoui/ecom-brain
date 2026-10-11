@@ -186,3 +186,11 @@ test('fiche d’un produit absent de la base : question produit → repli, jamai
   const r = creerLuckas(BASE, { produitPage: { handle: 'produit-ajoute-apres-compilation' } }).repondre('quelles sont les dimensions ?');
   assert.equal(r.type, 'repli');
 });
+
+test('salutation mal orthographiée suivie d’une question : la question est traitée', () => {
+  assert.equal(creerLuckas(BASE).repondre('Bonjours, quel est le délai de livraison ?').texte, 'Bonjour ! Comptez 2 à 9 jours ouvrés.');
+});
+
+test('salutation avec une faute (« Bonjourrs ») : reconnue comme salutation', () => {
+  assert.equal(creerLuckas(BASE).repondre('Bonjourrs, quel est le délai de livraison ?').texte, 'Bonjour ! Comptez 2 à 9 jours ouvrés.');
+});

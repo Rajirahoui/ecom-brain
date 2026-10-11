@@ -1,12 +1,16 @@
 // Le moteur de Luckas : comprend une question et choisit une réponse écrite dans la base.
 // Il ne fabrique aucun texte : il choisit, puis remplit un gabarit avec des données vérifiées.
-import { jetons } from './normaliser.mjs';
+import { jetons, racine, VIDES } from './normaliser.mjs';
 import { creerVocabulaire } from './vocabulaire.mjs';
 import { creerIndex } from './index.mjs';
 import { creerDetecteur } from './produits.mjs';
 import { remplir } from './gabarit.mjs';
+import { distance } from './distance.mjs';
 
 const SALUTS = new Set(['bonjour', 'bonsoir', 'salut', 'coucou', 'hello', 'hey']);
+// « bonjours », « saluts » : la salutation se reconnaît à sa racine.
+const estSalut = m => SALUTS.has(m) || SALUTS.has(racine(m)) ||
+  (m.length >= 5 && [...SALUTS].some(s => s.length >= 5 && s[0] === m[0] && distance(m, s, 2) <= 2));
 
 // L'index ne dépend que des intentions, des familles et des produits : on le prépare une fois par base
 // (le banc crée un Luckas neuf pour chaque question).
@@ -16,7 +20,7 @@ function preparer(base) {
   if (deja && deja.familles === base.familles && deja.produitsSource === base.produits) return deja;
   const mots = new Set();
   for (const i of base.intentions) for (const f of i.formulations) for (const m of jetons(f)) mots.add(m);
-  const voc = creerVocabulaire({ familles: base.familles, mots });
+  const voc = creerVocabulaire({ familles: base.familles, mots, vides: VIDES });
   const docs = [];
   for (const i of base.intentions) for (const f of i.formulations) docs.push({ id: i.id, termes: jetons(f).map(voc.canon) });
   const prep = {
@@ -95,12 +99,12 @@ export function creerLuckas(base, { produitPage = null, alea = Math.random } = {
     const bruts = jetons(texte);
     const trouve = detecter(bruts);
     const produit = trouve ? produits.get(trouve.handle) : null;
-    const salue = bruts.some(m => SALUTS.has(m));
+    const salue = bruts.some(estSalut);
     let reste = bruts.filter((_, i) => !trouve?.indices.has(i));
-    const sansSalut = reste.filter(m => !SALUTS.has(m));
+    const sansSalut = reste.filter(m => !estSalut(m));
     if (sansSalut.length) reste = sansSalut;
     const salueContenu = salue && sansSalut.length > 0;
-    const termes = reste.map(voc.canon);
+    const termes = reste.map(voc.canon).filter(Boolean);
 
     if (attente?.type === 'modele' && produit) {
       const s = termes.length ? index.noter(termes)[0] : null;
