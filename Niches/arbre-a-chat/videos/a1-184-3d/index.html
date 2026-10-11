@@ -1,8 +1,8 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080, height=1920" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1920">
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
     <script type="importmap">
       {
@@ -36,34 +36,34 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1080" data-height="1920">
-      <canvas id="scene3d"></canvas>
-      <div id="t-accroche" class="txt clip" data-start="0" data-duration="2.0" data-track-index="2" style="top: 240px;"><span class="pastille">Son royaume l'attendait</span></div>
-      <div id="t-compteur" class="txt clip" data-start="2.85" data-duration="1.65" data-track-index="3" style="top: 240px;"><div class="grand"><span class="n" id="t-compteur-n">1</span><span class="u" id="t-compteur-u">niveau</span></div></div>
-      <div id="t-sisal" class="txt clip" data-start="4.55" data-duration="1.45" data-track-index="4" style="top: 240px;"><span class="pastille">7 poteaux en sisal</span></div>
-      <div id="t-hauteur" class="txt clip" data-start="7.6" data-duration="1.85" data-track-index="5" style="top: 1180px;"><div class="grand"><span class="n">184</span><span class="u">cm</span></div></div>
-      <div id="t-prefere" class="txt clip" data-start="9.8" data-duration="1.65" data-track-index="6" style="top: 240px;"><span class="pastille">Son endroit préféré</span></div>
-      <div id="fin" class="clip" data-start="11.5" data-duration="1.5" data-track-index="7">
-        <img id="fin-photo" src="assets/img/02-salon.jpg" alt="L'arbre à chat A1 184 cm dans un salon, chat au sommet" />
-        <div id="fin-degrade"></div>
-        <span id="fin-envrai">En vrai</span>
-        <div id="fin-lock"><div id="fin-mot">CHATELIERS</div><span id="fin-filet"></span><span id="fin-sous">L'arbre à chat A1, 184 cm</span><span id="fin-cta">Clique juste en dessous</span></div>
+    <div data-hf-id="hf-frlg" id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-79q7" id="scene3d"></canvas>
+      <div data-hf-id="hf-1cel" id="t-accroche" class="txt clip" data-start="0" data-duration="2.0" data-track-index="2" style="top: 240px;"><span data-hf-id="hf-4qoi" class="pastille">Son royaume l'attendait</span></div>
+      <div data-hf-id="hf-27ow" id="t-compteur" class="txt clip" data-start="2.85" data-duration="1.65" data-track-index="3" style="top: 240px;"><div data-hf-id="hf-teu2" class="grand"><span data-hf-id="hf-vp1x" class="n" id="t-compteur-n">1</span><span data-hf-id="hf-4vdo" class="u" id="t-compteur-u">niveau</span></div></div>
+      <div data-hf-id="hf-ramt" id="t-sisal" class="txt clip" data-start="4.55" data-duration="1.45" data-track-index="4" style="top: 240px;"><span data-hf-id="hf-inev" class="pastille">7 poteaux en sisal</span></div>
+      <div data-hf-id="hf-boaz" id="t-hauteur" class="txt clip" data-start="7.6" data-duration="1.85" data-track-index="5" style="top: 1180px;"><div data-hf-id="hf-xfum" class="grand"><span data-hf-id="hf-9xjw" class="n">184</span><span data-hf-id="hf-5bqi" class="u">cm</span></div></div>
+      <div data-hf-id="hf-4nm5" id="t-prefere" class="txt clip" data-start="9.8" data-duration="1.65" data-track-index="6" style="top: 240px;"><span data-hf-id="hf-syef" class="pastille">Son endroit préféré</span></div>
+      <div data-hf-id="hf-d1ch" id="fin" class="clip" data-start="11.5" data-duration="1.5" data-track-index="7">
+        <img data-hf-id="hf-mrkc" id="fin-photo" src="assets/img/02-salon.jpg" alt="L'arbre à chat A1 184 cm dans un salon, chat au sommet">
+        <div data-hf-id="hf-38q1" id="fin-degrade"></div>
+        <span data-hf-id="hf-v5ys" id="fin-envrai">En vrai</span>
+        <div data-hf-id="hf-i9bc" id="fin-lock"><div data-hf-id="hf-gr1t" id="fin-mot">CHATELIERS</div><span data-hf-id="hf-w7ig" id="fin-filet"></span><span data-hf-id="hf-zyaw" id="fin-sous">L'arbre à chat A1, 184 cm</span><span data-hf-id="hf-gqjf" id="fin-cta">Clique juste en dessous</span></div>
       </div>
-      <audio id="souffle0" src="audio/souffle.wav" data-start="0.9" data-duration="0.4" data-track-index="20" data-volume="0.25"></audio>
-      <audio id="souffle1" src="audio/souffle.wav" data-start="1.9" data-duration="0.4" data-track-index="21" data-volume="0.25"></audio>
-      <audio id="souffle2" src="audio/souffle.wav" data-start="2.9" data-duration="0.4" data-track-index="22" data-volume="0.25"></audio>
-      <audio id="souffle3" src="audio/souffle.wav" data-start="4.4" data-duration="0.4" data-track-index="23" data-volume="0.25"></audio>
-      <audio id="souffle4" src="audio/souffle.wav" data-start="5.9" data-duration="0.4" data-track-index="24" data-volume="0.25"></audio>
-      <audio id="souffle5" src="audio/souffle.wav" data-start="7.4" data-duration="0.4" data-track-index="25" data-volume="0.25"></audio>
-      <audio id="souffle6" src="audio/souffle.wav" data-start="9.4" data-duration="0.4" data-track-index="26" data-volume="0.25"></audio>
-      <audio id="pop0" src="audio/pop.wav" data-start="0.1" data-duration="0.12" data-track-index="30" data-volume="0.45"></audio>
-      <audio id="pop1" src="audio/pop.wav" data-start="2.9" data-duration="0.12" data-track-index="31" data-volume="0.45"></audio>
-      <audio id="pop2" src="audio/pop.wav" data-start="4.55" data-duration="0.12" data-track-index="32" data-volume="0.45"></audio>
-      <audio id="pop3" src="audio/pop.wav" data-start="7.6" data-duration="0.12" data-track-index="33" data-volume="0.45"></audio>
-      <audio id="pop4" src="audio/pop.wav" data-start="9.8" data-duration="0.12" data-track-index="34" data-volume="0.45"></audio>
-      <audio id="pop5" src="audio/pop.wav" data-start="11.6" data-duration="0.12" data-track-index="35" data-volume="0.45"></audio>
-      <audio id="plink" src="audio/plink.wav" data-start="4.8" data-duration="0.4" data-track-index="40" data-volume="0.55"></audio>
-      <audio id="ronron" src="audio/ronron.wav" data-start="9.4" data-duration="3.6" data-track-index="41" data-volume="0.6"></audio>
+      <audio data-hf-id="hf-klnc" id="souffle0" src="audio/souffle.wav" data-start="0.9" data-duration="0.4" data-track-index="20" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-jr4p" id="souffle1" src="audio/souffle.wav" data-start="1.9" data-duration="0.4" data-track-index="21" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-wgm2" id="souffle2" src="audio/souffle.wav" data-start="2.9" data-duration="0.4" data-track-index="22" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-6lt1" id="souffle3" src="audio/souffle.wav" data-start="4.4" data-duration="0.4" data-track-index="23" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-yhdn" id="souffle4" src="audio/souffle.wav" data-start="5.9" data-duration="0.4" data-track-index="24" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-c3j8" id="souffle5" src="audio/souffle.wav" data-start="7.4" data-duration="0.4" data-track-index="25" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-3qqo" id="souffle6" src="audio/souffle.wav" data-start="9.4" data-duration="0.4" data-track-index="26" data-volume="0.25"></audio>
+      <audio data-hf-id="hf-z468" id="pop0" src="audio/pop.wav" data-start="0.1" data-duration="0.12" data-track-index="30" data-volume="0.45"></audio>
+      <audio data-hf-id="hf-32j0" id="pop1" src="audio/pop.wav" data-start="2.9" data-duration="0.12" data-track-index="31" data-volume="0.45"></audio>
+      <audio data-hf-id="hf-n5yv" id="pop2" src="audio/pop.wav" data-start="4.55" data-duration="0.12" data-track-index="32" data-volume="0.45"></audio>
+      <audio data-hf-id="hf-yod2" id="pop3" src="audio/pop.wav" data-start="7.6" data-duration="0.12" data-track-index="33" data-volume="0.45"></audio>
+      <audio data-hf-id="hf-tacc" id="pop4" src="audio/pop.wav" data-start="9.8" data-duration="0.12" data-track-index="34" data-volume="0.45"></audio>
+      <audio data-hf-id="hf-dx0r" id="pop5" src="audio/pop.wav" data-start="11.6" data-duration="0.12" data-track-index="35" data-volume="0.45"></audio>
+      <audio data-hf-id="hf-xzm0" id="plink" src="audio/plink.wav" data-start="4.8" data-duration="0.4" data-track-index="40" data-volume="0.55"></audio>
+      <audio data-hf-id="hf-zfqt" id="ronron" src="audio/ronron.wav" data-start="9.4" data-duration="3.6" data-track-index="41" data-volume="0.6"></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });
