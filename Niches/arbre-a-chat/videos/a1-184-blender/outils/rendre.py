@@ -1,6 +1,6 @@
 """Rend un plan du film « Votre canapé ne mérite pas ça ».
 
-Lancer : Blender -b -P outils/rendre.py -- <dossier projet> <plan s1..s7> fixe|seq [échantillons] [dernière image]
+Lancer : [MOTEUR=eevee] Blender -b -P outils/rendre.py -- <dossier projet> <plan s1..s7> fixe|seq [échantillons] [dernière image]
   fixe : rendus/fixes/<plan>.png, image du milieu du plan
   seq  : rendus/seq/<plan>/0001.png ... une image par image du plan (30 i/s)
 
@@ -20,11 +20,19 @@ FIN = int(argv[4]) if len(argv) > 4 else None   # seq : s'arrêter à cette imag
 A1_POS = Vector((-0.75, -0.95, 0)); CANAPE_POS = Vector((0.75, -0.45, 0))
 
 
+MOTEUR = os.environ.get("MOTEUR", "cycles")   # eevee : temps réel, ~1 s par image, fourrure plus simple
+
+
 def reglages(sc, n, flou):
-    sc.render.engine = "CYCLES"; sc.cycles.device = "GPU"
-    pr = bpy.context.preferences.addons["cycles"].preferences; pr.compute_device_type = "METAL"; pr.get_devices()
-    for d in pr.devices: d.use = True
-    sc.cycles.samples = ECH; sc.cycles.use_denoising = True
+    if MOTEUR == "eevee":
+        sc.render.engine = "BLENDER_EEVEE"
+        sc.eevee.taa_render_samples = ECH; sc.eevee.use_raytracing = True
+        sc.eevee.use_shadows = True
+    else:
+        sc.render.engine = "CYCLES"; sc.cycles.device = "GPU"
+        pr = bpy.context.preferences.addons["cycles"].preferences; pr.compute_device_type = "METAL"; pr.get_devices()
+        for d in pr.devices: d.use = True
+        sc.cycles.samples = ECH; sc.cycles.use_denoising = True
     sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
     sc.render.fps = 30; sc.frame_start, sc.frame_end = 1, n
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = -0.4
@@ -133,6 +141,31 @@ def s7(sc, d, n):
 
 
 # flou de mouvement seulement sur le bond : ailleurs Blender le coupe sur le chat (topologie des poils variable)
+def poils_eevee():
+    """EEVEE ne sait pas rendre le Principled Hair (mélanine) : le chat sortait noir.
+    Chaque Hair BSDF devient un Principled classique ; la mélanine (0 clair, 1 noir) passe par une rampe de couleurs."""
+    from commun import lin
+    for m in bpy.data.materials:
+        if not m.use_nodes: continue
+        nt = m.node_tree
+        for hb in [n for n in nt.nodes if n.bl_idname == "ShaderNodeBsdfHairPrincipled"]:
+            pb = nt.nodes.new("ShaderNodeBsdfPrincipled")
+            pb.inputs["Roughness"].default_value = 0.5; pb.inputs["Sheen Weight"].default_value = 0.6
+            if hb.parametrization == "MELANIN":
+                rampe = nt.nodes.new("ShaderNodeValToRGB"); e = rampe.color_ramp.elements
+                e[0].position, e[0].color = 0.1, (*lin("e3b780"), 1); e[1].position, e[1].color = 0.92, (*lin("2b1a10"), 1)
+                mi = e.new(0.62); mi.color = (*lin("6e4428"), 1)
+                lien = hb.inputs["Melanin"].links
+                if lien: nt.links.new(lien[0].from_socket, rampe.inputs["Fac"])
+                else: rampe.inputs["Fac"].default_value = hb.inputs["Melanin"].default_value
+                nt.links.new(rampe.outputs["Color"], pb.inputs["Base Color"])
+            else:
+                pb.inputs["Base Color"].default_value = hb.inputs["Color"].default_value
+            for l in list(hb.outputs[0].links):
+                nt.links.new(pb.outputs[0], l.to_socket)
+            nt.nodes.remove(hb)
+
+
 PLANS_FN = {"s1": (s1, False), "s2": (s2, False), "s3": (s3, True), "s4": (s4, False),
             "s5": (s5, False), "s6": (s6, False), "s7": (s7, False)}
 
@@ -144,6 +177,8 @@ if __name__ == "__main__":
     reglages(sc, n, flou)
     d = {"salon": decor.construire_salon(sc), "a1": decor.construire_a1(sc, A1_POS), "canape": decor.construire_canape(sc, CANAPE_POS)}
     fn(sc, d, n)
+    if MOTEUR == "eevee":
+        poils_eevee()
     if flou:   # le flou de déformation des poils fait planter Metal (erreur 5) : on garde le flou de déplacement
         for o in sc.objects:
             if o.type in ("MESH", "CURVE"): o.cycles.use_deform_motion = False
