@@ -7,11 +7,11 @@ PLANS = [
     {"id": "s1", "debut": 0, "fin": 1, "texte": None, "son": "gratte_tissu"},
     {"id": "s2", "debut": 1, "fin": 2, "texte": None, "son": None},
     {"id": "s3", "debut": 2, "fin": 3, "texte": None, "son": "souffle"},
-    {"id": "s4", "debut": 3, "fin": 6, "texte": "184 cm · 8 niveaux", "son": "pop"},
+    {"id": "s4", "debut": 3, "fin": 6, "texte": "184 cm\u00a0· 8 niveaux", "son": "pop"},
     {"id": "s5", "debut": 6, "fin": 8.5, "texte": "7 poteaux sisal. Ses griffes ont leur place.", "son": "gratte_sisal"},
     {"id": "s6", "debut": 8.5, "fin": 11, "texte": "Il choisit son étage.", "son": "ronron"},
     {"id": "s7", "debut": 11, "fin": 13, "texte": "Il n'y monte pas ? Retour sous 14 jours.", "son": "pop"},
-    {"id": "s8", "debut": 13, "fin": 15, "texte": "Chateliers · arbre à chat A1", "son": "plink"},
+    {"id": "s8", "debut": 13, "fin": 15, "texte": "Chateliers\narbre à chat A1", "son": "plink"},
 ]
 VOIX = [
     {"id": "v1", "debut": 3.1, "fin": 5.9, "texte": "Cent quatre-vingt-quatre centimètres de haut."},

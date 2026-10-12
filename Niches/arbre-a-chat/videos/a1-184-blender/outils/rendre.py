@@ -179,6 +179,9 @@ if __name__ == "__main__":
     fn(sc, d, n)
     if MOTEUR == "eevee":
         poils_eevee()
+        # le temps d'une image part dans le recalcul des poils (~1 million de brins) : 4 fois moins, un peu plus épais
+        for ps in bpy.data.particles:
+            ps.rendered_child_count = max(3, ps.rendered_child_count // 4); ps.root_radius *= 1.6
     if flou:   # le flou de déformation des poils fait planter Metal (erreur 5) : on garde le flou de déplacement
         for o in sc.objects:
             if o.type in ("MESH", "CURVE"): o.cycles.use_deform_motion = False

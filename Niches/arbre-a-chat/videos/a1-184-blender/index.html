@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-composition-variables="[{&quot;id&quot;: &quot;accroche&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Accroche&quot;, &quot;default&quot;: &quot;Votre canapé ne mérite pas ça.&quot;}, {&quot;id&quot;: &quot;s4&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s4&quot;, &quot;default&quot;: &quot;184 cm · 8 niveaux&quot;}, {&quot;id&quot;: &quot;s5&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s5&quot;, &quot;default&quot;: &quot;7 poteaux sisal. Ses griffes ont leur place.&quot;}, {&quot;id&quot;: &quot;s6&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s6&quot;, &quot;default&quot;: &quot;Il choisit son étage.&quot;}, {&quot;id&quot;: &quot;s7&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s7&quot;, &quot;default&quot;: &quot;Il n&amp;#x27;y monte pas ? Retour sous 14 jours.&quot;}, {&quot;id&quot;: &quot;s8&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s8&quot;, &quot;default&quot;: &quot;Chateliers · arbre à chat A1&quot;}]">
+<html lang="fr" data-composition-variables="[{&quot;id&quot;: &quot;accroche&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Accroche&quot;, &quot;default&quot;: &quot;Votre canapé ne mérite pas ça.&quot;}, {&quot;id&quot;: &quot;s4&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s4&quot;, &quot;default&quot;: &quot;184 cm · 8 niveaux&quot;}, {&quot;id&quot;: &quot;s5&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s5&quot;, &quot;default&quot;: &quot;7 poteaux sisal. Ses griffes ont leur place.&quot;}, {&quot;id&quot;: &quot;s6&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s6&quot;, &quot;default&quot;: &quot;Il choisit son étage.&quot;}, {&quot;id&quot;: &quot;s7&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s7&quot;, &quot;default&quot;: &quot;Il n&amp;#x27;y monte pas ? Retour sous 14 jours.&quot;}, {&quot;id&quot;: &quot;s8&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s8&quot;, &quot;default&quot;: &quot;Chateliers\narbre à chat A1&quot;}]">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1080, height=1920" />
@@ -13,7 +13,7 @@
       .plan { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
       /* zone sûre TikTok : y 250 à 1450, x jusqu'à 900 */
       .haut { position: absolute; left: 60px; width: 840px; top: 300px; display: flex; justify-content: center; }
-      .haut span { display: block; padding: 22px 34px; border-radius: 26px; background: #fdfbf7; color: #2b1f14;
+      .haut span { display: block; white-space: pre-line; padding: 22px 34px; border-radius: 26px; background: #fdfbf7; color: #2b1f14;
         font-family: "Figtree", sans-serif; font-size: 64px; font-weight: 800; line-height: 1.1; text-align: center;
         letter-spacing: -0.015em; text-wrap: balance; box-shadow: 0 10px 40px rgba(43,31,20,0.35); }
       /* le « 1 » de Young Serif se lit comme un I ; et sur la vraie photo le chat est en haut : le texte descend */
@@ -38,11 +38,12 @@
 
       <!-- textes du haut -->
       <div id="t-accroche" class="clip haut" data-start="0" data-duration="3" data-track-index="10"><span id="x-accroche">Votre canapé ne mérite pas ça.</span></div>
-      <div id="t-s4" class="clip haut" data-start="3.05" data-duration="2.95" data-track-index="11"><span id="x-s4">184 cm · 8 niveaux</span></div>
+      <div id="t-s4" class="clip haut" data-start="3.05" data-duration="2.95" data-track-index="11"><span id="x-s4">184 cm&nbsp;· 8 niveaux</span></div>
       <div id="t-s5" class="clip haut" data-start="6.05" data-duration="2.45" data-track-index="12"><span id="x-s5">7 poteaux sisal. Ses griffes ont leur place.</span></div>
       <div id="t-s6" class="clip haut" data-start="8.55" data-duration="2.45" data-track-index="13"><span id="x-s6">Il choisit son étage.</span></div>
       <div id="t-s7" class="clip haut" data-start="11.05" data-duration="1.95" data-track-index="14"><span id="x-s7">Il n'y monte pas ? Retour sous 14 jours.</span></div>
-      <div id="t-s8" class="clip haut" data-start="13.05" data-duration="1.95" data-track-index="15"><span id="x-s8">Chateliers · arbre à chat A1</span></div>
+      <div id="t-s8" class="clip haut" data-start="13.05" data-duration="1.95" data-track-index="15"><span id="x-s8">Chateliers
+arbre à chat A1</span></div>
 
       <!-- sous-titres de la voix, 3 mots au plus ; v0 et v3 n'en ont pas, le texte du haut dit déjà la même phrase -->
       <div id="st1" class="clip st" data-start="3.1" data-duration="1.8" data-track-index="20"><span>184 centimètres</span></div>
@@ -54,15 +55,18 @@
       <audio id="a-v0" src="audio/v0.wav" data-start="0.1" data-duration="2.8" data-track-index="30" data-volume="1"></audio>
       <audio id="a-v1" src="audio/voix-A/v1.wav" data-start="3.1" data-duration="2.8" data-track-index="31" data-volume="1"></audio>
       <audio id="a-v2" src="audio/voix-A/v2.wav" data-start="6.1" data-duration="2.3" data-track-index="32" data-volume="1"></audio>
-      <audio id="a-v3" src="audio/voix-A/v3.wav" data-start="10.3" data-duration="2.6" data-track-index="33" data-volume="1"></audio>
+      <audio id="a-v3" src="audio/voix-A/v3.wav" data-start="10.3" data-duration="2.7" data-track-index="33" data-volume="1"></audio>
       <audio id="a-tissu" src="audio/gratte_tissu.wav" data-start="0" data-duration="1" data-track-index="40" data-volume="0.45"></audio>
-      <audio id="a-souffle1" src="audio/souffle.wav" data-start="2.2" data-duration="0.45" data-track-index="41" data-volume="0.35"></audio>
+      <audio id="a-souffle1" src="audio/souffle.wav" data-start="1.95" data-duration="0.45" data-track-index="41" data-volume="0.35"></audio>
+      <audio id="a-souffle2" src="audio/souffle.wav" data-start="2.6" data-duration="0.45" data-track-index="48" data-volume="0.3"></audio>
       <audio id="a-pop1" src="audio/pop.wav" data-start="3.05" data-duration="0.12" data-track-index="42" data-volume="0.5"></audio>
       <audio id="a-sisal" src="audio/gratte_sisal.wav" data-start="6.0" data-duration="2.4" data-track-index="43" data-volume="0.4"></audio>
       <audio id="a-ronron" src="audio/ronron.wav" data-start="8.5" data-duration="2.5" data-track-index="44" data-volume="0.55"></audio>
       <audio id="a-plink1" src="audio/plink.wav" data-start="9.2" data-duration="0.35" data-track-index="45" data-volume="0.3"></audio>
       <audio id="a-pop2" src="audio/pop.wav" data-start="11.05" data-duration="0.12" data-track-index="46" data-volume="0.5"></audio>
       <audio id="a-plink2" src="audio/plink.wav" data-start="13.05" data-duration="0.35" data-track-index="47" data-volume="0.4"></audio>
+      <!-- le ronron porte la vraie photo jusqu'au bout : pas de silence sur le CTA -->
+      <audio id="a-ronron-fin" src="audio/ronron-fin.wav" data-start="13.0" data-duration="2.0" data-track-index="49" data-volume="0.4"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};

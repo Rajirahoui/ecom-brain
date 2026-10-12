@@ -28,3 +28,14 @@ def test_chiffres_autorises_seulement():
 def test_voix_dans_les_temps():
     for v in VOIX:
         assert 0 <= v["debut"] < v["fin"] <= 15
+
+def test_point_median_jamais_en_bout_de_ligne():
+    # « Chateliers · arbre » se coupait après le point : une espace insécable le colle au mot qui précède
+    for p in PLANS:
+        if p["texte"] and "·" in p["texte"]:
+            assert " ·" not in p["texte"] and " ·" in p["texte"], p["id"]
+
+def test_cta_sur_deux_lignes_voulues():
+    # en 2 lignes, le point médian pendait au bout de la première : le retour à la ligne est écrit, sans point
+    s8 = next(p for p in PLANS if p["id"] == "s8")["texte"]
+    assert s8 == "Chateliers\narbre à chat A1"

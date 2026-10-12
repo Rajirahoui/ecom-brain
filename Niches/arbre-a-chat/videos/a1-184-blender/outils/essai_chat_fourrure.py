@@ -1,6 +1,6 @@
 """Test Blender : une image du chat à fourrure dans le salon, pour juger le saut de qualité.
 
-Lancer : Blender -b -P outils/test_chat_fourrure.py -- <dossier projet> <sortie.png> [échantillons]
+Lancer : Blender -b -P outils/essai_chat_fourrure.py -- <dossier projet> <sortie.png> [échantillons]
 """
 import bpy, math, sys, os
 from mathutils import Vector
