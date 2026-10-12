@@ -74,7 +74,7 @@ Projet : `videos/a1-184-blender/`.
 - B : « Il a encore choisi le canapé ? »
 - C : « Le canapé ou le sisal ? »
 
-**Voix off**, une par accroche, puis le même corps : « 184 centimètres, huit niveaux. Sept poteaux en sisal, pour ses griffes. Il n'y monte pas ? Vous avez quatorze jours pour le retourner. »
+**Voix off**, une par accroche, puis le même corps : « 184 centimètres, huit niveaux. Sept poteaux en sisal, pour ses griffes. Il n'y monte pas ? Retour sous quatorze jours. » (la phrase déborde de 0,4 s sur la fin de s6 pour tenir dans le temps)
 
 **Son** : grattement sur le tissu (s1), souffle de coupe (s3), grattement sur le sisal (s5), ronron (s6), pop des textes, plink du pompon.
 
