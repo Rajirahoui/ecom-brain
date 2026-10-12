@@ -1,3 +1,5 @@
 assets/
 rendus/*
 !rendus/chat-skin-v5.png
+__pycache__/
+.pytest_cache/
