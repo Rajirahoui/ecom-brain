@@ -301,8 +301,9 @@ def cligner(ch, f, lent=False):
             oe.delta_scale = (1, 1, h); oe.keyframe_insert("delta_scale", frame=f + df)
 
 
-def griffer(ch, f0, f1, cible):
-    """Les deux pattes avant tirent tour à tour vers `cible` (point du monde), un aller tous les 8 images."""
+def griffer(ch, f0, f1, cible, course=0.08):
+    """Les deux pattes avant tirent tour à tour vers `cible` (point du monde), un aller tous les 8 images.
+    `course` : hauteur parcourue par la patte à chaque coup de griffe."""
     for pied in ("piedAvG", "piedAvD"):
         c = _pb(ch, pied).constraints["IK"]
         for f, v in ((f0 - 3, 0.0), (f0, 1.0), (f1, 1.0), (f1 + 3, 0.0)):
@@ -312,7 +313,7 @@ def griffer(ch, f0, f1, cible):
         s = -1 if k == 0 else 1
         for f in range(f0, f1 + 1, 4):
             haut = ((f - f0) // 4 + k) % 2 == 0
-            e.location = inv @ (Vector(cible) + Vector((s * 0.03, 0, 0.05 if haut else -0.03)))
+            e.location = inv @ (Vector(cible) + Vector((s * 0.03, 0, course * 0.6 if haut else -course * 0.4)))
             e.keyframe_insert("location", frame=f)
 
 

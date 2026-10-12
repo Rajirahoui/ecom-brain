@@ -245,7 +245,7 @@ def construire_canape(sc, origine):
     patch.data.materials.append(m)
     fil = mat("FilBoucle", lin("ece2d0"), 0.9, sheen=0.6); patch.data.materials.append(fil)
     ps = patch.modifiers.new("Fils", "PARTICLE_SYSTEM").particle_system.settings
-    ps.type = "HAIR"; ps.count = 420; ps.hair_length = 0.05; ps.material = 2
+    ps.type = "HAIR"; ps.count = 700; ps.hair_length = 0.07; ps.material = 2
     ps.root_radius = 0.0013; ps.tip_radius = 0.0006; ps.radius_scale = 1.0; ps.length_random = 0.75
     ps.child_type = "SIMPLE"; ps.rendered_child_count = 3; ps.child_radius = 0.004
     ps.kink = "CURL"; ps.kink_amplitude = 0.007; ps.kink_frequency = 5; ps.roughness_endpoint = 0.012; ps.roughness_2 = 0.006

@@ -69,8 +69,9 @@ def s1(sc, d, n):
     """Gros plan de profil : assis devant l'accoudoir, il y plante ses griffes, les fils se tirent."""
     ch = un_chat(sc, Vector((ZONE.x, ZONE.y + 0.25, 0.0)), 180)
     chat.assis(ch, 1); chat.queue(ch, 1, n)
-    chat.griffer(ch, 4, n, ZONE + Vector((0, 0.01, -0.02)))
-    camera(sc, ZONE + Vector((-0.75, 0.05, 0.02)), ZONE + Vector((0.0, 0.1, -0.02)), 50, 2.8, ZONE + Vector((0, 0.04, 0)))
+    chat.griffer(ch, 2, n, ZONE + Vector((0, 0.01, 0.0)), course=0.12)
+    # sur le côté, devant la tête : la patte sur le patch griffé, le museau en amorce
+    camera(sc, ZONE + Vector((-0.4, 0.13, 0.06)), ZONE + Vector((0.0, 0.03, 0.0)), 50, 2.8, ZONE + Vector((0, 0.03, 0)))
 
 
 def s2(sc, d, n):
