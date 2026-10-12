@@ -1,6 +1,6 @@
 """Rend un plan du film « Votre canapé ne mérite pas ça ».
 
-Lancer : Blender -b -P outils/rendre.py -- <dossier projet> <plan s1..s7> fixe|seq [échantillons]
+Lancer : Blender -b -P outils/rendre.py -- <dossier projet> <plan s1..s7> fixe|seq [échantillons] [dernière image]
   fixe : rendus/fixes/<plan>.png, image du milieu du plan
   seq  : rendus/seq/<plan>/0001.png ... une image par image du plan (30 i/s)
 
@@ -16,6 +16,7 @@ from plans_table import PLANS, images
 argv = sys.argv[sys.argv.index("--") + 1:]
 PROJET, PLAN, MODE = argv[0], argv[1], argv[2]
 ECH = int(argv[3]) if len(argv) > 3 else 24
+FIN = int(argv[4]) if len(argv) > 4 else None   # seq : s'arrêter à cette image (mesure de cadence)
 A1_POS = Vector((-0.75, -0.95, 0)); CANAPE_POS = Vector((0.75, -0.45, 0))
 
 
@@ -28,6 +29,7 @@ def reglages(sc, n, flou):
     sc.render.fps = 30; sc.frame_start, sc.frame_end = 1, n
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = -0.4
     sc.render.use_motion_blur = flou; sc.render.motion_blur_shutter = 0.5
+    sc.render.use_persistent_data = True   # le décor fixe (et ses poils) n'est pas reconstruit à chaque image
     w = bpy.data.worlds.new("Monde"); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]
     bg.inputs["Color"].default_value = (0.9, 0.8, 0.7, 1); bg.inputs["Strength"].default_value = 0.25
 
@@ -129,8 +131,9 @@ def s7(sc, d, n):
     cle_camera(cam, n, Vector((1.25, 1.95, 0.8)), Vector((-0.6, -0.9, 1.2)))
 
 
-PLANS_FN = {"s1": (s1, True), "s2": (s2, False), "s3": (s3, True), "s4": (s4, False),
-            "s5": (s5, True), "s6": (s6, False), "s7": (s7, False)}
+# flou de mouvement seulement sur le bond : ailleurs Blender le coupe sur le chat (topologie des poils variable)
+PLANS_FN = {"s1": (s1, False), "s2": (s2, False), "s3": (s3, True), "s4": (s4, False),
+            "s5": (s5, False), "s6": (s6, False), "s7": (s7, False)}
 
 if __name__ == "__main__":
     plan = next(p for p in PLANS if p["id"] == PLAN)
@@ -150,5 +153,6 @@ if __name__ == "__main__":
     else:
         sc.render.filepath = os.path.join(PROJET, "rendus", "seq", PLAN, "####")
         sc.render.image_settings.file_format = "PNG"
+        if FIN: sc.frame_end = FIN
         bpy.ops.render.render(animation=True)
     print("RENDU_OK", PLAN, MODE, n, flush=True)
