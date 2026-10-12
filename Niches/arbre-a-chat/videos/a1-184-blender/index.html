@@ -16,7 +16,9 @@
       .haut span { display: block; padding: 22px 34px; border-radius: 26px; background: #fdfbf7; color: #2b1f14;
         font-family: "Figtree", sans-serif; font-size: 64px; font-weight: 800; line-height: 1.1; text-align: center;
         letter-spacing: -0.015em; text-wrap: balance; box-shadow: 0 10px 40px rgba(43,31,20,0.35); }
-      #t-s8 span { font-family: "Young Serif", serif; font-weight: 400; font-size: 66px; }
+      /* le « 1 » de Young Serif se lit comme un I ; et sur la vraie photo le chat est en haut : le texte descend */
+      #t-s8 { top: 1150px; }   /* au-dessus de « En vrai » (y 1380), même sur deux lignes */
+      #t-s8 span { font-size: 66px; }
       .st { position: absolute; left: 60px; width: 840px; top: 1240px; display: flex; justify-content: center; }
       .st span { display: block; padding: 8px 28px; border-radius: 18px; background: rgba(43,31,20,0.82); color: #fdfbf7;
         font-family: "Figtree", sans-serif; font-size: 70px; font-weight: 800; line-height: 1.12; text-align: center; }
