@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr" data-composition-variables="[{&quot;id&quot;: &quot;accroche&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Accroche&quot;, &quot;default&quot;: &quot;Votre canapé ne mérite pas ça.&quot;}, {&quot;id&quot;: &quot;s4&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s4&quot;, &quot;default&quot;: &quot;184 cm · 8 niveaux&quot;}, {&quot;id&quot;: &quot;s5&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s5&quot;, &quot;default&quot;: &quot;7 poteaux sisal. Ses griffes ont leur place.&quot;}, {&quot;id&quot;: &quot;s6&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s6&quot;, &quot;default&quot;: &quot;Il choisit son étage.&quot;}, {&quot;id&quot;: &quot;s7&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s7&quot;, &quot;default&quot;: &quot;Il n&amp;#x27;y monte pas ? Retour sous 14 jours.&quot;}, {&quot;id&quot;: &quot;s8&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Texte s8&quot;, &quot;default&quot;: &quot;Chateliers · arbre à chat A1&quot;}]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Figtree"; src: url("assets/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+      @font-face { font-family: "Young Serif"; src: url("assets/fonts/youngserif-latin.woff2") format("woff2"); font-weight: 400; font-display: block; }
+      body { margin: 0; background: #2b1f14; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #2b1f14; }
+      [data-composition-id="main"] > div[data-composition-src] { position: absolute; inset: 0; }
+      .plan { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      /* zone sûre TikTok : y 250 à 1450, x jusqu'à 900 */
+      .haut { position: absolute; left: 60px; width: 840px; top: 300px; display: flex; justify-content: center; }
+      .haut span { display: block; padding: 22px 34px; border-radius: 26px; background: #fdfbf7; color: #2b1f14;
+        font-family: "Figtree", sans-serif; font-size: 64px; font-weight: 800; line-height: 1.1; text-align: center;
+        letter-spacing: -0.015em; text-wrap: balance; box-shadow: 0 10px 40px rgba(43,31,20,0.35); }
+      #t-s8 span { font-family: "Young Serif", serif; font-weight: 400; font-size: 66px; }
+      .st { position: absolute; left: 60px; width: 840px; top: 1240px; display: flex; justify-content: center; }
+      .st span { display: block; padding: 8px 28px; border-radius: 18px; background: rgba(43,31,20,0.82); color: #fdfbf7;
+        font-family: "Figtree", sans-serif; font-size: 70px; font-weight: 800; line-height: 1.12; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+      <!-- images : les 7 plans Blender aux temps de plans_table, puis la vraie photo -->
+      <video id="v-s1" class="clip plan" src="renders/plans/s1.mp4" playsinline muted data-start="0" data-duration="1" data-track-index="0"></video>
+      <video id="v-s2" class="clip plan" src="renders/plans/s2.mp4" playsinline muted data-start="1" data-duration="1" data-track-index="1"></video>
+      <video id="v-s3" class="clip plan" src="renders/plans/s3.mp4" playsinline muted data-start="2" data-duration="1" data-track-index="2"></video>
+      <video id="v-s4" class="clip plan" src="renders/plans/s4.mp4" playsinline muted data-start="3" data-duration="3" data-track-index="3"></video>
+      <video id="v-s5" class="clip plan" src="renders/plans/s5.mp4" playsinline muted data-start="6" data-duration="2.5" data-track-index="4"></video>
+      <video id="v-s6" class="clip plan" src="renders/plans/s6.mp4" playsinline muted data-start="8.5" data-duration="2.5" data-track-index="5"></video>
+      <video id="v-s7" class="clip plan" src="renders/plans/s7.mp4" playsinline muted data-start="11" data-duration="2" data-track-index="6"></video>
+      <div id="el-fin" data-composition-id="fin" data-composition-src="compositions/fin.html" data-start="13" data-duration="2" data-track-index="7" data-width="1080" data-height="1920"></div>
+
+      <!-- textes du haut -->
+      <div id="t-accroche" class="clip haut" data-start="0" data-duration="3" data-track-index="10"><span id="x-accroche">Votre canapé ne mérite pas ça.</span></div>
+      <div id="t-s4" class="clip haut" data-start="3.05" data-duration="2.95" data-track-index="11"><span id="x-s4">184 cm · 8 niveaux</span></div>
+      <div id="t-s5" class="clip haut" data-start="6.05" data-duration="2.45" data-track-index="12"><span id="x-s5">7 poteaux sisal. Ses griffes ont leur place.</span></div>
+      <div id="t-s6" class="clip haut" data-start="8.55" data-duration="2.45" data-track-index="13"><span id="x-s6">Il choisit son étage.</span></div>
+      <div id="t-s7" class="clip haut" data-start="11.05" data-duration="1.95" data-track-index="14"><span id="x-s7">Il n'y monte pas ? Retour sous 14 jours.</span></div>
+      <div id="t-s8" class="clip haut" data-start="13.05" data-duration="1.95" data-track-index="15"><span id="x-s8">Chateliers · arbre à chat A1</span></div>
+
+      <!-- sous-titres de la voix, 3 mots au plus ; v0 et v3 n'en ont pas, le texte du haut dit déjà la même phrase -->
+      <div id="st1" class="clip st" data-start="3.1" data-duration="1.8" data-track-index="20"><span>184 centimètres</span></div>
+      <div id="st2" class="clip st" data-start="4.9" data-duration="1.0" data-track-index="21"><span>de haut.</span></div>
+      <div id="st3" class="clip st" data-start="6.1" data-duration="0.9" data-track-index="22"><span>Sept poteaux</span></div>
+      <div id="st4" class="clip st" data-start="7.0" data-duration="1.4" data-track-index="23"><span>en sisal.</span></div>
+
+      <!-- son : voix Piper (v0 recopiée par variante), sons synthétisés -->
+      <audio id="a-v0" src="audio/v0.wav" data-start="0.1" data-duration="2.8" data-track-index="30" data-volume="1"></audio>
+      <audio id="a-v1" src="audio/voix-A/v1.wav" data-start="3.1" data-duration="2.8" data-track-index="31" data-volume="1"></audio>
+      <audio id="a-v2" src="audio/voix-A/v2.wav" data-start="6.1" data-duration="2.3" data-track-index="32" data-volume="1"></audio>
+      <audio id="a-v3" src="audio/voix-A/v3.wav" data-start="10.3" data-duration="2.6" data-track-index="33" data-volume="1"></audio>
+      <audio id="a-tissu" src="audio/gratte_tissu.wav" data-start="0" data-duration="1" data-track-index="40" data-volume="0.45"></audio>
+      <audio id="a-souffle1" src="audio/souffle.wav" data-start="2.2" data-duration="0.45" data-track-index="41" data-volume="0.35"></audio>
+      <audio id="a-pop1" src="audio/pop.wav" data-start="3.05" data-duration="0.12" data-track-index="42" data-volume="0.5"></audio>
+      <audio id="a-sisal" src="audio/gratte_sisal.wav" data-start="6.0" data-duration="2.4" data-track-index="43" data-volume="0.4"></audio>
+      <audio id="a-ronron" src="audio/ronron.wav" data-start="8.5" data-duration="2.5" data-track-index="44" data-volume="0.55"></audio>
+      <audio id="a-plink1" src="audio/plink.wav" data-start="9.2" data-duration="0.35" data-track-index="45" data-volume="0.3"></audio>
+      <audio id="a-pop2" src="audio/pop.wav" data-start="11.05" data-duration="0.12" data-track-index="46" data-volume="0.5"></audio>
+      <audio id="a-plink2" src="audio/plink.wav" data-start="13.05" data-duration="0.35" data-track-index="47" data-volume="0.4"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const v = (window.__hyperframes && window.__hyperframes.getVariables) ? window.__hyperframes.getVariables() : {};
+      // les textes arrivent échappés (generer_montage.py) : innerHTML les décode, ils viennent de plans_table
+      for (const k of ["accroche", "s4", "s5", "s6", "s7", "s8"]) if (v[k]) document.getElementById("x-" + k).innerHTML = v[k];
+      const entree = (sel, t) => tl.fromTo(sel, { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, t);
+      entree("#x-accroche", 0.0); entree("#x-s4", 3.05); entree("#x-s5", 6.05); entree("#x-s6", 8.55); entree("#x-s7", 11.05); entree("#x-s8", 13.05);
+      for (const [id, t] of [["#st1", 3.1], ["#st2", 4.9], ["#st3", 6.1], ["#st4", 7.0]])
+        tl.fromTo(id + " span", { scale: 0.86, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.14, ease: "back.out(2.2)" }, t);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

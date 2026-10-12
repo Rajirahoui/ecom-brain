@@ -1,4 +1,4 @@
-assets/
+assets/*.hdr
 rendus/*
 !rendus/chat-skin-v5.png
 __pycache__/
