@@ -124,10 +124,11 @@ def niche(nom, centre, taille, mp, coll, cote=1):
 def cuvette(nom, centre, rx, ry, mp, coll):
     """Perchoir : fond rembourré et bourrelet tout autour, sommet du bourrelet en centre.z."""
     fond = boite(nom, centre - Vector((0, 0, 0.045)), [2 * rx, 2 * ry, 0.04], mp, biseau=0.018, coll=coll)
-    bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.03, major_segments=64, minor_segments=16,
+    # le tore est construit à la largeur, puis seulement tassé en profondeur : le boudin reste rond
+    bpy.ops.mesh.primitive_torus_add(major_radius=rx - 0.03, minor_radius=0.032, major_segments=64, minor_segments=16,
                                      location=centre - Vector((0, 0, 0.03)))
     t = bpy.context.object; t.name = nom + "Bord"; _lier(t, coll)
-    t.data.transform(Matrix.Diagonal((rx - 0.03, ry - 0.03, 1, 1)))
+    t.data.transform(Matrix.Diagonal((1, (ry - 0.03) / (rx - 0.03), 1, 1)))
     t.data.materials.append(mp)
     for p in t.data.polygons: p.use_smooth = True
     return fond, t
@@ -223,35 +224,33 @@ def construire_canape(sc, origine):
     plaid = boite("Plaid", O + Vector((0.86, 0.12, 0.47)), (0.36, 0.5, 0.05), mat("Plaid", lin("d9a463"), 0.9, sheen=0.6), biseau=0.02, coll=coll)
     plaid.rotation_euler = (0, math.radians(-4), 0)
     pl = plaid.modifiers.new("Tombe", "SIMPLE_DEFORM"); pl.deform_method = "BEND"; pl.angle = math.radians(140); pl.deform_axis = "Y"
-    # griffures : fils tirés sur l'avant de l'accoudoir gauche (groupe de sommets près de la face avant)
-    g = acc[-1]
-    vg = g.vertex_groups.new(name="griffe")
-    for v in g.data.vertices:
-        w = (g.matrix_world @ v.co)
-        poids = max(0.0, 1 - ((w - (O + Vector((-0.86, 0.44, 0.5)))).length / 0.16))
-        if poids > 0: vg.add([v.index], poids, "REPLACE")
-    fil = mat("FilBoucle", lin("e9dfcd"), 0.9, sheen=0.6); g.data.materials.append(fil)
-    ps_ = g.modifiers.new("Fils", "PARTICLE_SYSTEM").particle_system
-    ps_.vertex_group_density = "griffe"; ps = ps_.settings
-    ps.type = "HAIR"; ps.count = 260; ps.hair_length = 0.045; ps.material = 2; ps.use_modifier_stack = True
-    ps.root_radius = 0.0012; ps.tip_radius = 0.0006; ps.length_random = 0.7
+    # griffures : un patch devant le bloc d'accoudoir gauche porte les entailles sombres et les fils tirés
+    zone = O + Vector((-0.86, 0.442, 0.30))
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=24, y_subdivisions=24, size=1.0, location=zone, rotation=(math.radians(90), 0, 0))
+    patch = bpy.context.object; patch.name = "Griffures"; _lier(patch, coll); patch.scale = (0.2, 0.26, 1)
+    m = bpy.data.materials.new("Entailles"); m.use_nodes = True; nt = m.node_tree; L = nt.links
+    b = nt.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value = (*lin("8f7a5f"), 1); b.inputs["Roughness"].default_value = 1.0
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent"); mix = nt.nodes.new("ShaderNodeMixShader")
+    uv = nt.nodes.new("ShaderNodeTexCoord"); sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    onde = nt.nodes.new("ShaderNodeTexWave"); onde.bands_direction = "X"; onde.inputs["Scale"].default_value = 9; onde.inputs["Distortion"].default_value = 3
+    seuil = nt.nodes.new("ShaderNodeMath"); seuil.operation = "GREATER_THAN"; seuil.inputs[1].default_value = 0.8
+    centre = nt.nodes.new("ShaderNodeVectorMath"); centre.operation = "DISTANCE"; centre.inputs[1].default_value = (0.5, 0.5, 0)
+    bord = nt.nodes.new("ShaderNodeMapRange"); bord.inputs["From Min"].default_value = 0.5; bord.inputs["From Max"].default_value = 0.25
+    fois = nt.nodes.new("ShaderNodeMath"); fois.operation = "MULTIPLY"
+    L.new(uv.outputs["UV"], onde.inputs["Vector"]); L.new(onde.outputs["Fac"], seuil.inputs[0])
+    L.new(uv.outputs["UV"], centre.inputs[0]); L.new(centre.outputs["Value"], bord.inputs["Value"])
+    L.new(seuil.outputs[0], fois.inputs[0]); L.new(bord.outputs[0], fois.inputs[1])
+    L.new(fois.outputs[0], mix.inputs["Fac"]); L.new(tr.outputs[0], mix.inputs[1]); L.new(b.outputs[0], mix.inputs[2])
+    L.new(mix.outputs[0], nt.nodes["Material Output"].inputs["Surface"])
+    patch.data.materials.append(m)
+    fil = mat("FilBoucle", lin("ece2d0"), 0.9, sheen=0.6); patch.data.materials.append(fil)
+    ps = patch.modifiers.new("Fils", "PARTICLE_SYSTEM").particle_system.settings
+    ps.type = "HAIR"; ps.count = 420; ps.hair_length = 0.05; ps.material = 2
+    ps.root_radius = 0.0013; ps.tip_radius = 0.0006; ps.radius_scale = 1.0; ps.length_random = 0.75
     ps.child_type = "SIMPLE"; ps.rendered_child_count = 3; ps.child_radius = 0.004
-    ps.kink = "CURL"; ps.kink_amplitude = 0.006; ps.kink_frequency = 6
-    ps.roughness_endpoint = 0.01; ps.hair_step = 6; ps.render_step = 5
-    # entailles sombres sur la même zone : la matière creusée par les griffes
-    nt = mb.node_tree; b = nt.nodes["Principled BSDF"]; L = nt.links
-    tc = nt.nodes.new("ShaderNodeTexCoord"); sep = nt.nodes.new("ShaderNodeSeparateXYZ")
-    onde = nt.nodes.new("ShaderNodeTexWave"); onde.bands_direction = "X"; onde.inputs["Scale"].default_value = 40; onde.inputs["Distortion"].default_value = 2
-    dist = nt.nodes.new("ShaderNodeVectorMath"); dist.operation = "DISTANCE"; dist.inputs[1].default_value = tuple(O + Vector((-0.86, 0.44, 0.5)))
-    masque = nt.nodes.new("ShaderNodeMapRange"); masque.inputs["From Min"].default_value = 0.14; masque.inputs["From Max"].default_value = 0.05
-    raie = nt.nodes.new("ShaderNodeMath"); raie.operation = "MULTIPLY"
-    seuil = nt.nodes.new("ShaderNodeMath"); seuil.operation = "GREATER_THAN"; seuil.inputs[1].default_value = 0.72
-    mel = nt.nodes.new("ShaderNodeMix"); mel.data_type = "RGBA"; mel.inputs["B"].default_value = (*lin("a8957a"), 1); mel.inputs["A"].default_value = (*lin(CREME), 1)
-    L.new(tc.outputs["Object"], onde.inputs["Vector"]); L.new(onde.outputs["Fac"], seuil.inputs[0])
-    tw = nt.nodes.new("ShaderNodeNewGeometry"); L.new(tw.outputs["Position"], dist.inputs[0]); L.new(dist.outputs["Value"], masque.inputs["Value"])
-    L.new(seuil.outputs[0], raie.inputs[0]); L.new(masque.outputs[0], raie.inputs[1])
-    L.new(raie.outputs[0], mel.inputs["Factor"]); L.new(mel.outputs["Result"], b.inputs["Base Color"])
-    return {"collection": coll, "accoudoir_g": O + Vector((-0.86, 0.36, 0.64)), "assise": O + Vector((-0.45, 0.1, 0.48))}
+    ps.kink = "CURL"; ps.kink_amplitude = 0.007; ps.kink_frequency = 5; ps.roughness_endpoint = 0.012; ps.roughness_2 = 0.006
+    ps.hair_step = 6; ps.render_step = 5
+    return {"collection": coll, "accoudoir_g": O + Vector((-0.86, 0.45, 0.32)), "assise": O + Vector((-0.45, 0.1, 0.48))}
 
 
 # ---------- le salon ----------

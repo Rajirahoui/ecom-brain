@@ -26,7 +26,7 @@ P = {
     "cuisseG":  ((-0.075, -0.04, 0.07), 0.055, 0.06), "cuisseD": ((0.075, -0.04, 0.07), 0.055, 0.06),
     "piedArG":  ((-0.07, 0.04, 0.018), 0.03, 0.028), "piedArD": ((0.07, 0.04, 0.018), 0.03, 0.028),
 }
-QUEUE = [(math.sin(k * 0.9) * 0.15 + 0.02, -0.14 - math.cos(k * 0.9) * 0.02 + k * 0.06, 0.02 + 0.004 * k) for k in range(1, 7)]
+QUEUE = [(math.sin(k * 0.9) * 0.15 + 0.02, -0.14 - math.cos(k * 0.9) * 0.02 + k * 0.035, 0.02 + 0.004 * k) for k in range(1, 7)]   # finit sur le côté, pas devant les pattes
 ARETES = [("bassin", "dos"), ("dos", "torse"), ("torse", "cou"),
           ("torse", "epauleG"), ("torse", "epauleD"), ("epauleG", "coudeG"), ("epauleD", "coudeD"),
           ("coudeG", "piedAvG"), ("coudeD", "piedAvD"), ("bassin", "cuisseG"), ("bassin", "cuisseD"),
@@ -277,6 +277,8 @@ def couche(ch, f):
     _repos(ch, f)
     _tourner(ch, "dos", f, ((1, 0, 0), -70))
     _tourner(ch, "cou", f, ((1, 0, 0), 62))
+    for c in ("coudeG", "coudeD"): _tourner(ch, c, f, ((1, 0, 0), 70))      # bras de nouveau vertical
+    for p in ("piedAvG", "piedAvD"): _tourner(ch, p, f, ((1, 0, 0), -90))  # avant-bras replié vers l'arrière
     _au_sol(ch, f)
 
 

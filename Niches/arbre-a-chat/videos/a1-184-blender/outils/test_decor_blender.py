@@ -10,5 +10,5 @@ assert abs(max(a1["niveaux"]) - 1.84) < 0.01
 haut = max((o.matrix_world @ Vector(c)).z for o in sc.objects if o.type == "MESH" for c in o.bound_box)
 assert abs(haut - 1.84) < 0.02, haut
 ca = decor.construire_canape(sc, Vector((1.2, 0.4, 0)))
-assert ca["accoudoir_g"].z > 0.4
+assert 0.2 < ca["accoudoir_g"].z < 0.45, ca["accoudoir_g"]   # zone griffée à hauteur de patte d'un chat assis
 print("TEST_DECOR_OK")
