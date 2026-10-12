@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 !rendus/chat-skin-v6.png
 !rendus/fixes/
+assets/voix/

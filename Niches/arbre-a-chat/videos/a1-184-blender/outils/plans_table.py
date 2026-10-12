@@ -14,9 +14,9 @@ PLANS = [
     {"id": "s8", "debut": 13, "fin": 15, "texte": "Chateliers · arbre à chat A1", "son": "plink"},
 ]
 VOIX = [
-    {"id": "v1", "debut": 3.1, "fin": 5.9, "texte": "Cent quatre-vingt-quatre centimètres, huit niveaux."},
-    {"id": "v2", "debut": 6.1, "fin": 8.4, "texte": "Sept poteaux en sisal, pour ses griffes."},
-    {"id": "v3", "debut": 10.6, "fin": 13.0, "texte": "Il n'y monte pas ? Retour sous quatorze jours."},
+    {"id": "v1", "debut": 3.1, "fin": 5.9, "texte": "Cent quatre-vingt-quatre centimètres de haut."},
+    {"id": "v2", "debut": 6.1, "fin": 8.4, "texte": "Sept poteaux en sisal."},
+    {"id": "v3", "debut": 10.3, "fin": 13.0, "texte": "Il n'y monte pas ? Retour sous quatorze jours."},
 ]
 
 def images(plan):
