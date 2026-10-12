@@ -125,10 +125,10 @@ def cuvette(nom, centre, rx, ry, mp, coll):
     """Perchoir : fond rembourré et bourrelet tout autour, sommet du bourrelet en centre.z."""
     fond = boite(nom, centre - Vector((0, 0, 0.045)), [2 * rx, 2 * ry, 0.04], mp, biseau=0.018, coll=coll)
     # le tore est construit à la largeur, puis seulement tassé en profondeur : le boudin reste rond
-    bpy.ops.mesh.primitive_torus_add(major_radius=rx - 0.03, minor_radius=0.032, major_segments=64, minor_segments=16,
-                                     location=centre - Vector((0, 0, 0.03)))
+    bpy.ops.mesh.primitive_torus_add(major_radius=rx - 0.035, minor_radius=0.042, major_segments=64, minor_segments=16,
+                                     location=centre - Vector((0, 0, 0.042)))   # haut du bourrelet = centre.z
     t = bpy.context.object; t.name = nom + "Bord"; _lier(t, coll)
-    t.data.transform(Matrix.Diagonal((1, (ry - 0.03) / (rx - 0.03), 1, 1)))
+    t.data.transform(Matrix.Diagonal((1, (ry - 0.035) / (rx - 0.035), 1, 1)))
     t.data.materials.append(mp)
     for p in t.data.polygons: p.use_smooth = True
     return fond, t

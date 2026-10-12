@@ -101,10 +101,11 @@ def s4(sc, d, n):
 def s5(sc, d, n):
     """Gros plan : il griffe le poteau sisal, à deux pattes."""
     p = d["a1"]["poteau_griffe"]
-    ch = un_chat(sc, Vector((p.x, p.y + 0.15, 0.0)), 180)
-    chat.assis(ch, 1); chat.queue(ch, 1, n)
-    chat.griffer(ch, 4, n - 4, Vector((p.x, p.y, 0.3)))
-    camera(sc, Vector((p.x - 0.5, p.y - 0.02, 0.2)), Vector((p.x, p.y + 0.13, 0.26)), 40, 3.2, Vector((p.x, p.y + 0.12, 0.3)))
+    ch = un_chat(sc, Vector((p.x, p.y + 0.24, 0.0)), 180)    # assez loin pour que les pattes se tendent
+    chat.assis(ch, 1); chat.queue(ch, 1, n); chat.tete_vers(ch, 1, 0, 12)
+    chat.griffer(ch, 4, n - 4, Vector((p.x, p.y + 0.01, 0.32)))
+    # profil, assez loin pour voir pattes et poteau ; à cette profondeur, les marches de l'A1 ne passent pas devant
+    camera(sc, Vector((p.x - 0.9, p.y + 0.08, 0.28)), Vector((p.x, p.y + 0.14, 0.27)), 35, 3.2, Vector((p.x, p.y + 0.1, 0.3)))
 
 
 def s6(sc, d, n):
