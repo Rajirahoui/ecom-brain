@@ -37,6 +37,13 @@ s = post()["slides"]; s[1] = {"type": "inconnu", "titre": "B"}
 check("type inconnu", any("inconnu" in e for e in valider.valider_post(post(slides=s), tmp)))
 s = post()["slides"]; s[1] = {"type": "benefice", "titre": "x" * 90}
 check("titre trop long", any("long" in e for e in valider.valider_post(post(slides=s), tmp)))
+for txt in ["Aujourd’hui seulement", "Il n'en reste que 3", "Derniers exemplaires", "Dernière chance",
+            "Quantités limitées", "Offre limitée", "Ne tardez pas", "Jusqu'à épuisement des stocks", "Dépêche-toi"]:
+    check(f"urgence : {txt}", any("urgence" in e for e in valider.valider_post(post(legende=txt), tmp)))
+for txt in ["−20 % sur tout", "20 % de remise", "Économisez 30 €", "Au lieu de 199 €", "Soldes d'hiver", "Moitié prix"]:
+    check(f"remise : {txt}", any("promo" in e for e in valider.valider_post(post(legende=txt), tmp)))
+for txt in ["Expédié dans 48 h", "Il pèse plus que 10 kg", "Réduit l'usure de 30-40 %"]:
+    check(f"légitime : {txt}", valider.valider_post(post(legende=txt), tmp) == [])
 lot = [post(jour="J01", angle="a"), post(jour="J02", angle="a")]
 check("angle répété", any("angle" in e for e in valider.valider_lot(lot, tmp)))
 check("jour en double", any("J01" in e for e in valider.valider_lot([post(), post(angle="b")], tmp)))

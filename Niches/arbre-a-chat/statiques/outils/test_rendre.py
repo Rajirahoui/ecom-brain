@@ -32,4 +32,11 @@ check("légende + hashtags", "Une légende." in lg and "#arbreachat #chat" in lg
 long = dict(post, jour="J98", slides=[dict(post["slides"][0], titre="Anticonstitutionnellement " * 8)] + post["slides"][1:])
 pb = rendre.rendre_post(long, racine, sortie)
 check("débord détecté", any("déborde" in p for p in pb))
+court = dict(post, jour="J97", slides=post["slides"][:4])
+(sortie / "J97").mkdir(exist_ok=True); (sortie / "J97" / "tiktok-08.jpg").write_bytes(b"x")
+rendre.rendre_post(court, racine, sortie)
+check("JPEG périmé supprimé", not (sortie / "J97" / "tiktok-08.jpg").exists())
+ecrase = dict(post, jour="J96", slides=post["slides"][:3] + [{"type": "cta", "titre": "x" * 75, "sous_titre": "y " * 70,
+              "points": ["un", "deux", "trois", "quatre", "cinq"], "image": "assets/chat-a8-beige256/01-packshot.png"}])
+check("photo écrasée signalée", any("déborde" in p and "slide 4" in p for p in rendre.rendre_post(ecrase, racine, sortie)))
 sys.exit(1 if FAILED else 0)

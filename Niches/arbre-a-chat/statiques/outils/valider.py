@@ -5,10 +5,13 @@ from pathlib import Path
 TYPES = {"accroche", "benefice", "preuve", "comparatif", "cta"}
 CHAMPS = ("jour", "angle", "source", "produit", "brief", "legende", "slides")
 MAX_TITRE, MAX_SOUS = 80, 160
-URGENCE = [r"plus que \d+", r"derni[eè]res? (pi[eè]ces|places|unit)", r"stock limit",
-           r"d[ée]p[êe]chez", r"aujourd'?hui seulement", r"offre (expire|se termine)",
-           r"dans \d+ ?h\b", r"bient[ôo]t en rupture"]
-REMISE = r"-\s?\d+\s?%|\d+\s?%\s?de r[ée]duction|prix barr"
+URGENCE = [r"plus que \d+ ?(en stock|pi[eè]ces?|exemplaires?|places?|unit)", r"n['’]en reste (que )?\d+",
+           r"reste (plus )?que \d+", r"derni(er|[eè]re)s? (pi[eè]ces?|places?|unit|exemplaires?|chance|stocks?)",
+           r"stocks? limit", r"quantit[ée]s? limit", r"(offre|[ée]dition|s[ée]rie) limit", r"d[ée]p[êe]ch",
+           r"ne tardez", r"[ée]puisement", r"aujourd['’]?hui seulement", r"offre (expire|se termine|valable)",
+           r"bient[ôo]t (en rupture|[ée]puis)", r"(plus que|encore|seulement) \d+ ?h(eures?)?\b"]
+REMISE = (r"(^|[\s(])[-−–]\s?\d+\s?%|\d+\s?%\s?(de )?(r[ée]duction|remise)|\bremise\b|\bsoldes?\b|\bpromo"
+          r"|au lieu de|[ée]conomis|moiti[ée] prix|prix barr")
 
 
 def _textes(post):

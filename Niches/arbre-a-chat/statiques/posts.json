@@ -79,8 +79,8 @@
       },
       {
         "type": "preuve",
-        "titre": "Une base qui ne bascule pas",
-        "sous_titre": "40 cm de diamètre, trois troncs gainés de sisal.",
+        "titre": "Une base de 40 cm de diamètre",
+        "sous_titre": "Pour 83 cm de haut, trois troncs gainés de sisal.",
         "image": "assets/chat-g6-cactus-jute/01-packshot-jute.png"
       },
       {
@@ -258,7 +258,7 @@
         "type": "benefice",
         "titre": "3. Il bouge quand il saute",
         "sous_titre": "Un arbre qui tangue, il ne le reprend pas.",
-        "image": "videos/a1-184-reels/assets/img/04-stabilite.jpg",
+        "image": "assets/chat-a8-beige256/organique/04-calage.png",
         "plein": true
       },
       {
@@ -373,7 +373,7 @@
     "slides": [
       {
         "type": "accroche",
-        "titre": "Il ne bouge pas. Voici pourquoi.",
+        "titre": "Calé entre sol et plafond. Voici comment.",
         "image": "assets/chat-a8-beige256/organique/04-calage.png",
         "plein": true
       },
@@ -615,7 +615,7 @@
       {
         "type": "benefice",
         "titre": "Un arbre qui bouge, il ne le reprend pas",
-        "image": "videos/a1-184-reels/assets/img/04-stabilite.jpg",
+        "image": "assets/chat-a8-beige256/organique/04-calage.png",
         "plein": true
       },
       {

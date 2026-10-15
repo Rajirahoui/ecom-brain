@@ -1,5 +1,5 @@
 """Gabarit des carrousels statiques : une slide -> une page HTML autonome."""
-import base64
+import base64, re
 from html import escape
 from pathlib import Path
 
@@ -22,6 +22,7 @@ html,body{width:%(w)spx;height:%(h)spx;overflow:hidden;background:#F5EFE6;color:
 .cadre{position:relative;width:%(w)spx;height:%(h)spx;display:flex;flex-direction:column;padding:90px 80px 80px 80px;%(sure)s}
 .photo{flex:1 1 auto;min-height:0;border-radius:28px;overflow:hidden;border:2px solid #E2D7C3;background:#FDFBF7}
 .photo img{width:100%%;height:100%%;object-fit:cover;object-position:%(cadrage)s;display:block}
+.cadre:not(.plein) .photo img{object-fit:contain}
 .txt{overflow:hidden;flex:0 0 auto}
 .titre{font-family:'Young Serif',Georgia,serif;font-size:%(tt)spx;line-height:1.12;margin:0 0 22px;max-height:%(mt)spx;text-wrap:balance}
 .sous{font-family:'Figtree',sans-serif;font-size:42px;line-height:1.3;max-height:180px;color:#4a3a2a}
@@ -43,7 +44,13 @@ html,body{width:%(w)spx;height:%(h)spx;overflow:hidden;background:#F5EFE6;color:
 .comparatif .points{font-size:60px;line-height:1.6}
 """
 
-JS = """<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('.txt,.titre,.sous,.points')){const m=parseFloat(getComputedStyle(e).fontSize)*0.3;if(e.scrollHeight>e.clientHeight+m||e.scrollWidth>e.clientWidth+m){document.body.setAttribute('data-debord','1')}}document.body.setAttribute('data-pret','1')})</script>"""
+JS = """<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('.txt,.titre,.sous,.points')){const m=parseFloat(getComputedStyle(e).fontSize)*0.3;if(e.scrollHeight>e.clientHeight+m||e.scrollWidth>e.clientWidth+m){document.body.setAttribute('data-debord','1')}}const ph=document.querySelector('.cadre:not(.plein) .photo');if(ph&&ph.offsetHeight<document.querySelector('.cadre').clientHeight*0.35){document.body.setAttribute('data-debord','1')}document.body.setAttribute('data-pret','1')})</script>"""
+
+
+def _txt(s):
+    """Échappe, puis colle « : ? ! ; » au mot précédent par une espace fine insécable."""
+    s = re.sub(r"(\d) (cm|mm|kg|m|h|€|%)(?=\W|$)", "\\1\u00a0\\2", escape(s, quote=False))
+    return re.sub(r" ([:?!;])", "\u202f\\1", s)
 
 
 def slide_html(slide, fmt, n, total, racine):
@@ -58,11 +65,11 @@ def slide_html(slide, fmt, n, total, racine):
     if slide.get("image"):
         uri = (Path(racine) / slide["image"]).resolve().as_uri()
         photo = f'<div class="photo"><img src="{uri}" alt=""></div>'
-    titre = f'<h1 class="titre">{escape(slide["titre"], quote=False)}</h1>' if slide.get("titre") else ""
-    sous = f'<p class="sous">{escape(slide["sous_titre"], quote=False)}</p>' if slide.get("sous_titre") else ""
+    titre = f'<h1 class="titre">{_txt(slide["titre"])}</h1>' if slide.get("titre") else ""
+    sous = f'<p class="sous">{_txt(slide["sous_titre"])}</p>' if slide.get("sous_titre") else ""
     points = ""
     if slide.get("points"):
-        points = '<ul class="points">' + "".join(f"<li>{escape(p, quote=False)}</li>" for p in slide["points"]) + "</ul>"
+        points = '<ul class="points">' + "".join(f"<li>{_txt(p)}</li>" for p in slide["points"]) + "</ul>"
     marque = '<p class="marque">chateliers.com</p>' if t == "cta" else ""
     texte = f'<div class="txt">{titre}{sous}{points}{marque}</div>'
     if slide.get("plein"):

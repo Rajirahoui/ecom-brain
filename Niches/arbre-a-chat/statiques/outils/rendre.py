@@ -20,6 +20,8 @@ def rendre_post(post, racine, sortie):
     pb = []
     d = Path(sortie) / post["jour"]
     d.mkdir(parents=True, exist_ok=True)
+    for vieux in [*d.glob("tiktok-*.jpg"), *d.glob("insta-*.jpg"), d / "planche.jpg"]:
+        vieux.unlink(missing_ok=True)
     tmp = Path(tempfile.mkdtemp())
     slides = post["slides"]
     for fmt, (w, h) in gabarit.FORMATS.items():
