@@ -124,3 +124,5 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 ## [2026-10-10] ingest | Méthode e-com en 4 étapes, Khalil @princedebali (TikTok 5 min 32 s, 1 page source, 9 claims) | TrendTrack 40-50 pubs actives depuis 2-3 semaines, page produit 80/20, créas concurrentes clonées et traduites, test CBO broad 80-100 €/j, diagnostic 2×2 campagne × Shopify. Contradictions consignées avec Règle de coupe (1,5× vs 3-4×), Qamar 062 (ABO vs CBO) et Critères produit winner (trafic zéro). Transcript passé par le format h264 : les formats h265 TikTok n'ont pas d'audio.
 
 ## [2026-10-15] synthesis | Carrousels statiques organiques TikTok (dépôt passif, étape 9 Chateliers) | 41 créas relevées (Meta, TrendTrack, TikTok mode photo) ; patterns chiffrés et non-transposables ; hypothèses à confirmer par les 14 carrousels postés à partir du 15/10.
+
+## [2026-10-15] synthesis | Statique gagnante e-commerce (recherche web + X) | Motion 2026 (550 000 pubs), cas Obvi, posts X (Adam Taylor, Pawliw, Epstein, Cooper, Denney), Barry Hott, Statiq. Distinction statique Meta / carrousel organique ; formats et règles ; filtre HALAL.
