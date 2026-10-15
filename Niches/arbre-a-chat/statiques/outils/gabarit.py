@@ -31,6 +31,13 @@ html,body{width:%(w)spx;height:%(h)spx;overflow:hidden;background:#F5EFE6;color:
 .accroche .titre{font-size:%(ta)spx}
 .accroche .photo{order:2;margin-top:36px}
 .photo + .txt{margin-top:36px}
+.plein .photo{position:absolute;inset:0;border:0;border-radius:0;margin:0}
+.plein::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(24,16,9,.62) 0%%,rgba(24,16,9,.25) 34%%,rgba(24,16,9,0) 52%%)}
+.plein .txt,.plein .page{position:relative;z-index:2}
+.plein .page{position:absolute;color:#FDFBF7}
+.plein .titre{font-family:'Figtree',sans-serif;font-weight:800;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45);font-size:%(tp)spx;line-height:1.15}
+.plein .sous,.plein .points{color:#fff;font-weight:600;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.plein .marque{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
 .comparatif,.preuve:not(:has(.photo)){justify-content:center}
 .comparatif .titre{font-size:%(ta)spx}
 .comparatif .points{font-size:60px;line-height:1.6}
@@ -44,19 +51,24 @@ def slide_html(slide, fmt, n, total, racine):
     sure = "padding-bottom:420px;padding-right:140px;" if fmt == "tiktok" else ""
     css = CSS % {"ys": _police("youngserif-latin.woff2"), "ft": _police("figtree-latin.woff2"),
                  "w": w, "h": h, "sure": sure, "cadrage": slide.get("cadrage", "50% 50%"),
-                 "tt": 64, "ta": 84 if fmt == "tiktok" else 74, "mt": 300}
+                 "tt": 64, "ta": 84 if fmt == "tiktok" else 74, "mt": 300,
+                 "tp": 76 if fmt == "tiktok" else 68}
     t = slide.get("type")
     photo = ""
     if slide.get("image"):
         uri = (Path(racine) / slide["image"]).resolve().as_uri()
         photo = f'<div class="photo"><img src="{uri}" alt=""></div>'
-    titre = f'<h1 class="titre">{escape(slide.get("titre", ""), quote=False)}</h1>'
+    titre = f'<h1 class="titre">{escape(slide["titre"], quote=False)}</h1>' if slide.get("titre") else ""
     sous = f'<p class="sous">{escape(slide["sous_titre"], quote=False)}</p>' if slide.get("sous_titre") else ""
     points = ""
     if slide.get("points"):
         points = '<ul class="points">' + "".join(f"<li>{escape(p, quote=False)}</li>" for p in slide["points"]) + "</ul>"
     marque = '<p class="marque">chateliers.com</p>' if t == "cta" else ""
     texte = f'<div class="txt">{titre}{sous}{points}{marque}</div>'
-    corps = (texte + photo) if t == "accroche" else (photo + texte)
+    if slide.get("plein"):
+        corps = photo + texte
+        t += " plein"
+    else:
+        corps = (texte + photo) if t == "accroche" else (photo + texte)
     return (f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>{css}</style></head>'
             f'<body><div class="cadre {t}"><span class="page">{n}/{total}</span>{corps}</div>{JS}</body></html>')
