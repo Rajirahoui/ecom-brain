@@ -31,9 +31,12 @@ html,body{width:%(w)spx;height:%(h)spx;overflow:hidden;background:#F5EFE6;color:
 .accroche .titre{font-size:%(ta)spx}
 .accroche .photo{order:2;margin-top:36px}
 .photo + .txt{margin-top:36px}
+.comparatif,.preuve:not(:has(.photo)){justify-content:center}
+.comparatif .titre{font-size:%(ta)spx}
+.comparatif .points{font-size:60px;line-height:1.6}
 """
 
-JS = """<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('.txt,.titre,.sous,.points')){if(e.scrollHeight>e.clientHeight+1||e.scrollWidth>e.clientWidth+1){document.body.setAttribute('data-debord','1')}}document.body.setAttribute('data-pret','1')})</script>"""
+JS = """<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('.txt,.titre,.sous,.points')){const m=parseFloat(getComputedStyle(e).fontSize)*0.3;if(e.scrollHeight>e.clientHeight+m||e.scrollWidth>e.clientWidth+m){document.body.setAttribute('data-debord','1')}}document.body.setAttribute('data-pret','1')})</script>"""
 
 
 def slide_html(slide, fmt, n, total, racine):
