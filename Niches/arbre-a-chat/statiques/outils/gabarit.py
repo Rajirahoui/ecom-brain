@@ -27,7 +27,7 @@ html,body{width:%(w)spx;height:%(h)spx;overflow:hidden;background:#F5EFE6;color:
 .titre{font-family:'Young Serif',Georgia,serif;font-size:%(tt)spx;line-height:1.12;margin:0 0 22px;max-height:%(mt)spx;text-wrap:balance}
 .sous{font-family:'Figtree',sans-serif;font-size:42px;line-height:1.3;max-height:180px;color:#4a3a2a}
 .points{font-family:'Figtree',sans-serif;font-size:52px;line-height:1.5;list-style:none;padding:0;max-height:640px}
-.page{position:absolute;top:36px;left:80px;font-family:'Figtree',sans-serif;font-size:28px;color:#B4532A;letter-spacing:.08em}
+.page{position:absolute;top:%(haut)spx;left:80px;font-family:'Figtree',sans-serif;font-size:28px;color:#B4532A;letter-spacing:.08em}
 .marque{font-family:'Figtree',sans-serif;font-size:40px;font-weight:600;color:#B4532A;margin-top:18px}
 .accroche .titre{font-size:%(ta)spx}
 .accroche .photo{order:2;margin-top:36px}
@@ -55,11 +55,11 @@ def _txt(s):
 
 def slide_html(slide, fmt, n, total, racine):
     w, h = FORMATS[fmt]
-    sure = "padding-bottom:420px;padding-right:140px;" if fmt == "tiktok" else ""
+    sure = "padding-top:250px;padding-bottom:420px;padding-right:140px;" if fmt == "tiktok" else ""
     css = CSS % {"ys": _police("youngserif-latin.woff2"), "ft": _police("figtree-latin.woff2"),
                  "w": w, "h": h, "sure": sure, "cadrage": slide.get("cadrage", "50% 50%"),
                  "tt": 64, "ta": 84 if fmt == "tiktok" else 74, "mt": 300,
-                 "tp": 76 if fmt == "tiktok" else 68}
+                 "tp": 76 if fmt == "tiktok" else 68, "haut": 200 if fmt == "tiktok" else 36}
     t = slide.get("type")
     photo = ""
     if slide.get("image"):
