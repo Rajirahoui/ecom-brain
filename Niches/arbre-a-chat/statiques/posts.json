@@ -1,0 +1,257 @@
+[
+  {
+    "jour": "J01",
+    "angle": "révélation sans texte",
+    "source": "@tofurfect, posts 22 et 23 du teardown (155 200 et 62 100 likes)",
+    "produit": "Arbre à chat 184 cm, beige",
+    "brief": "§ 3 angle, « le salon est à lui aussi »",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "pov : votre chat a enfin un meuble qui va avec le salon", "image": "videos/a1-184-reels/assets/img/02-salon.jpg", "cadrage": "78% 50%", "plein": true},
+      {"type": "benefice", "image": "videos/a1-184-reels/assets/img/05-hauteur.jpg", "cadrage": "70% 50%", "plein": true},
+      {"type": "benefice", "image": "videos/a1-184-reels/assets/img/07-sisal.jpg", "cadrage": "40% 50%", "plein": true},
+      {"type": "benefice", "image": "videos/a1-184-reels/assets/img/04-stabilite.jpg", "plein": true}
+    ],
+    "legende": "Il a choisi sa place. Arbre à chat 184 cm, 53 × 43 cm au sol.",
+    "hashtags": ["#arbreachat", "#chat", "#decosalon", "#chatdappartement"]
+  },
+  {
+    "jour": "J02",
+    "angle": "le canapé sauvé",
+    "source": "Le Coin des Matous, pubs 02 à 05 (114 à 122 jours) ; structure question puis explication de @relaxicatsandharmony (39)",
+    "produit": "Griffoir cactus 83 cm, base jute",
+    "brief": "§ 1 douleurs (canapé griffé)",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Votre chat a choisi le canapé comme griffoir ?", "image": "assets/chat-g6-cactus-jute/organique/07-chat.png", "cadrage": "45% 50%", "plein": true},
+      {"type": "benefice", "titre": "Il ne griffe pas pour vous embêter", "sous_titre": "Il marque son territoire, entretient ses griffes et s'étire.", "image": "assets/chat-g6-cactus-jute/organique/03-salon.png", "cadrage": "62% 50%", "plein": true},
+      {"type": "benefice", "titre": "Il griffe là où il passe", "sous_titre": "Posez le griffoir à côté du canapé, pas au fond du couloir.", "image": "assets/chat-g6-cactus-jute/organique/04-base.png", "plein": true},
+      {"type": "benefice", "titre": "Il griffe debout", "sous_titre": "Le grand tronc monte à 83 cm : il s'étire de tout son long.", "image": "assets/chat-g6-cactus-jute/organique/05-sisal.png", "plein": true},
+      {"type": "preuve", "titre": "Une base qui ne bascule pas", "sous_titre": "40 cm de diamètre, trois troncs gainés de sisal.", "image": "assets/chat-g6-cactus-jute/01-packshot-jute.png"},
+      {"type": "cta", "titre": "Griffoir cactus 83 cm", "sous_titre": "69,90 €", "image": "assets/chat-g6-cactus-jute/organique/03-salon.png", "cadrage": "62% 50%", "plein": true}
+    ],
+    "legende": "Le canapé n'est pas une fatalité. Où griffe le vôtre ?",
+    "hashtags": ["#griffoirchat", "#chat", "#canape", "#astucechat"]
+  },
+  {
+    "jour": "J03",
+    "angle": "trouvailles qu'on laisse au salon",
+    "source": "@itspolinaaa, post 26 (19 900 likes, 4 574 sauvegardes)",
+    "produit": "Cabane bois, hamac fenêtre, hamac radiateur, perchoir mural, griffoir cactus",
+    "brief": "§ 3 angle, catégorie « meuble »",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "5 trouvailles pour chat qu'on n'a pas envie de cacher", "image": "assets/chat-n4-perchoir-mural/organique/04-saut.png", "cadrage": "35% 50%", "plein": true},
+      {"type": "benefice", "titre": "La cabane en bois au toit en sisal", "sous_titre": "Il dort dedans, il griffe dessus. 67,90 €", "image": "refs/cabane/produit/galerie-06.jpg", "plein": true},
+      {"type": "benefice", "titre": "Le hamac qui se colle à la vitre", "sous_titre": "Quatre ventouses, rien à percer. 34,90 €", "image": "refs/hamac-fenetre/produit/galerie-01.jpg", "plein": true},
+      {"type": "benefice", "titre": "Le hamac qui s'accroche au radiateur", "sous_titre": "Housse en peluche lavable en machine. 20,90 €", "image": "refs/hamac-radiateur/produit/beige-galerie-03.jpg", "plein": true},
+      {"type": "benefice", "titre": "Le perchoir en bois cintré", "sous_titre": "Un poste en hauteur, le sol reste libre. 42,90 €", "image": "assets/chat-n4-perchoir-mural/organique/03-courbe.png", "plein": true},
+      {"type": "benefice", "titre": "Le griffoir qui ressemble à une plante", "sous_titre": "Trois troncs de sisal, 83 cm. 69,90 €", "image": "assets/chat-g6-cactus-jute/organique/03-salon.png", "cadrage": "62% 50%", "plein": true},
+      {"type": "cta", "titre": "Laquelle irait chez vous ?", "image": "assets/chat-g6-cactus-jute/organique/07-chat.png", "cadrage": "45% 50%", "plein": true}
+    ],
+    "legende": "Des objets pour chat qu'on peut laisser dans le salon. Lequel vous tente ?",
+    "hashtags": ["#chat", "#decointerieur", "#trouvailles", "#accessoireschat"]
+  },
+  {
+    "jour": "J04",
+    "angle": "gain de place au mur",
+    "source": "@thecozycatio, post 28 (64 % de sauvegardes) ; @mishmish.honey 31 « vertical space »",
+    "produit": "Ensemble mural 5 pièces, bois clair",
+    "brief": "§ 1 persona (petite surface)",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Plus de place au sol ? Il reste le mur", "image": "assets/chat-m4-mural5-clair/02-mur-habite-nu.png", "plein": true},
+      {"type": "benefice", "titre": "Une plateforme de 84 cm", "sous_titre": "Coussin amovible.", "image": "assets/chat-m4-mural5-clair/organique/03-plateforme.png", "plein": true},
+      {"type": "benefice", "titre": "Un poteau de sisal et sa corde de 45 cm", "sous_titre": "Plus un tapis à griffer de 42 cm.", "image": "assets/chat-m4-mural5-clair/organique/05-sisal.png", "plein": true},
+      {"type": "benefice", "titre": "Il monte marche après marche", "sous_titre": "Escalier à deux marches, perchoir de 42 cm.", "image": "assets/chat-m4-mural5-clair/organique/06-chat.png", "plein": true},
+      {"type": "preuve", "titre": "Vis et chevilles fournies", "sous_titre": "Pour cloison sèche, notice illustrée.", "image": "assets/chat-m4-mural5-clair/04-fixation-nu.png", "plein": true},
+      {"type": "cta", "titre": "Ensemble mural 5 pièces", "sous_titre": "119 €", "image": "assets/chat-m4-mural5-clair/01-packshot.png"}
+    ],
+    "legende": "Cinq pièces, dans l'ordre que vous voulez. Le sol reste à vous.",
+    "hashtags": ["#etagerechat", "#petitappartement", "#chat", "#gaindeplace"]
+  },
+  {
+    "jour": "J05",
+    "angle": "pourquoi il boude son arbre",
+    "source": "Griffe d'Amour, pub 12 (122 jours) ; format liste de @minouchat.fr (38)",
+    "produit": "Arbre à chat 184 cm et sol-plafond 256 cm",
+    "brief": "§ 1 objections (« il ne va pas l'utiliser »)",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "5 raisons pour lesquelles votre chat boude son arbre", "image": "videos/a1-184-reels/assets/img/05-hauteur.jpg", "cadrage": "70% 50%", "plein": true},
+      {"type": "benefice", "titre": "1. Il est trop bas", "sous_titre": "Un chat cherche le point le plus haut de la pièce.", "image": "assets/chat-a8-beige256/organique/08-hamac.png", "plein": true},
+      {"type": "benefice", "titre": "2. Il est loin de la fenêtre", "sous_titre": "Il veut voir dehors.", "image": "assets/chat-a8-beige256/organique/02-salon.png", "cadrage": "62% 50%", "plein": true},
+      {"type": "benefice", "titre": "3. Il bouge quand il saute", "sous_titre": "Un arbre qui tangue, il ne le reprend pas.", "image": "videos/a1-184-reels/assets/img/04-stabilite.jpg", "plein": true},
+      {"type": "benefice", "titre": "4. Il est dans une pièce vide", "sous_titre": "Il veut être là où vous vivez.", "image": "videos/a1-184-reels/assets/img/02-salon.jpg", "cadrage": "78% 50%", "plein": true},
+      {"type": "benefice", "titre": "5. Le poteau est trop court", "sous_titre": "Il doit pouvoir griffer debout, étiré.", "image": "videos/a1-184-reels/assets/img/07-sisal.jpg", "cadrage": "40% 50%", "plein": true},
+      {"type": "cta", "titre": "Enregistrez pour le jour où vous le placez", "image": "assets/chat-a8-beige256/organique/07-griffes.png", "cadrage": "40% 50%", "plein": true}
+    ],
+    "legende": "Le bon arbre au mauvais endroit, c'est un arbre ignoré. Le vôtre est où ?",
+    "hashtags": ["#arbreachat", "#comportementchat", "#chat", "#astucechat"]
+  },
+  {
+    "jour": "J06",
+    "angle": "planche d'inspiration",
+    "source": "@mariedoesgossip, post 24 (40 200 likes, un modèle par slide)",
+    "produit": "Catalogue Chateliers, sept pièces",
+    "brief": "§ 7 direction artistique",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Un coin chat pour chaque pièce", "image": "assets/chat-a8-beige256/organique/02-salon.png", "cadrage": "62% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Arbre à chat 184 cm", "image": "videos/a1-184-reels/assets/img/02-salon.jpg", "cadrage": "78% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Parcours mural en pin massif", "image": "assets/chat-m2-parcours5/organique/02-mur-habite.png", "cadrage": "40% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Griffoir cactus 83 cm", "image": "assets/chat-g6-cactus-jute/organique/03-salon.png", "cadrage": "62% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Hamac de fenêtre", "image": "refs/hamac-fenetre/produit/galerie-01.jpg", "plein": true},
+      {"type": "benefice", "sous_titre": "Ensemble mural 5 pièces", "image": "assets/chat-m4-mural5-clair/organique/06-chat.png", "plein": true},
+      {"type": "benefice", "sous_titre": "Cabane en bois, toit en sisal", "image": "refs/cabane/produit/galerie-08.jpg", "plein": true},
+      {"type": "benefice", "sous_titre": "Arbre à chat sol-plafond 256 cm", "image": "assets/chat-a8-beige256/organique/05-hauteur.png", "cadrage": "60% 50%", "plein": true}
+    ],
+    "legende": "Lequel pour votre salon ?",
+    "hashtags": ["#chat", "#decointerieur", "#inspirationdeco", "#arbreachat"]
+  },
+  {
+    "jour": "J07",
+    "angle": "stabilité prouvée par les cotes",
+    "source": "Cat Tree King, pubs 10 et 11 (98 et 70 jours) ; petrebels 13 (182 jours, cote en titre)",
+    "produit": "Arbre à chat sol-plafond 256 cm, beige",
+    "brief": "§ 0 valeur « dire la dimension vraie »",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Il ne bouge pas. Voici pourquoi.", "image": "assets/chat-a8-beige256/organique/04-calage.png", "plein": true},
+      {"type": "benefice", "titre": "Il se cale entre sol et plafond", "sous_titre": "Rien à percer, pas une vis dans le mur.", "image": "assets/chat-a8-beige256/organique/05-hauteur.png", "cadrage": "60% 50%", "plein": true},
+      {"type": "benefice", "titre": "Réglable de 237 à 256 cm", "sous_titre": "Il se desserre et se remonte ailleurs.", "image": "assets/chat-a8-beige256/organique/02-salon.png", "cadrage": "62% 50%", "plein": true},
+      {"type": "preuve", "titre": "Base de 48 × 40 cm", "sous_titre": "Charge statique de 20,5 kg annoncée par le fabricant.", "image": "assets/chat-a8-beige256/01-packshot.png"},
+      {"type": "benefice", "titre": "Du sisal là où il griffe", "sous_titre": "Deux poteaux en sisal naturel.", "image": "assets/chat-a8-beige256/03-sisal-nu.png", "plein": true},
+      {"type": "cta", "titre": "Sol-plafond 256 cm, beige", "sous_titre": "199 €", "image": "assets/chat-a8-beige256/organique/08-hamac.png", "plein": true}
+    ],
+    "legende": "Les cotes, rien que les cotes. Une question sur la pose ? Posez-la ici.",
+    "hashtags": ["#arbreachat", "#chat", "#solplafond", "#decosalon"]
+  },
+  {
+    "jour": "J08",
+    "angle": "révélation sans texte",
+    "source": "@itsmariahmeow, post 34 (POV, 56 % de sauvegardes)",
+    "produit": "Arbre à chat sol-plafond 256 cm, beige",
+    "brief": "§ 3 angle, « le salon est à lui aussi »",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "pov : le plafond devient son terrain", "image": "assets/chat-a8-beige256/organique/05-hauteur.png", "cadrage": "60% 50%", "plein": true},
+      {"type": "benefice", "image": "assets/chat-a8-beige256/organique/08-hamac.png", "plein": true},
+      {"type": "benefice", "image": "assets/chat-a8-beige256/organique/07-griffes.png", "cadrage": "40% 50%", "plein": true},
+      {"type": "benefice", "image": "assets/chat-a8-beige256/organique/06-niche.png", "cadrage": "55% 50%", "plein": true}
+    ],
+    "legende": "Du sol au plafond, 256 cm.",
+    "hashtags": ["#arbreachat", "#chat", "#decointerieur", "#chatdappartement"]
+  },
+  {
+    "jour": "J09",
+    "angle": "breakdown chiffré",
+    "source": "@thecozycatio, post 28 (tout ce que j'ai acheté, prix compris) ; @solene.nmn 25 (9 484 sauvegardes)",
+    "produit": "Hamac fenêtre, perchoir mural, hamac radiateur",
+    "brief": "§ 4 offre (prix en clair)",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Trois postes en hauteur pour moins de 100 €", "image": "refs/hamac-fenetre/produit/galerie-01.jpg", "plein": true},
+      {"type": "benefice", "titre": "À la fenêtre : 34,90 €", "sous_titre": "Hamac à ventouses, ovale 50 × 36 cm.", "image": "refs/hamac-fenetre/produit/ovale-galerie-02.jpg", "plein": true},
+      {"type": "benefice", "titre": "Au mur : 42,90 €", "sous_titre": "Perchoir en bois cintré, 50 × 25 cm.", "image": "assets/chat-n4-perchoir-mural/organique/04-saut.png", "cadrage": "35% 50%", "plein": true},
+      {"type": "benefice", "titre": "Sur le radiateur : 20,90 €", "sous_titre": "Hamac en peluche, chats jusqu'à 5 kg.", "image": "refs/hamac-radiateur/produit/beige-galerie-03.jpg", "plein": true},
+      {"type": "comparatif", "titre": "Le total", "points": ["Hamac de fenêtre : 34,90 €", "Perchoir mural : 42,90 €", "Hamac de radiateur : 20,90 €", "Total : 98,70 €"]},
+      {"type": "cta", "titre": "Des questions ? Posez-les en commentaire", "image": "assets/chat-n4-perchoir-mural/organique/03-courbe.png", "plein": true}
+    ],
+    "legende": "Trois endroits où il voit tout, sans prendre de place au sol. Prix du site au 15 octobre.",
+    "hashtags": ["#chat", "#petitbudget", "#hamacchat", "#chatdappartement"]
+  },
+  {
+    "jour": "J10",
+    "angle": "sélection éditoriale design",
+    "source": "@cleo_haus 27 et @indoorcatkiwi 29 (70 et 78 % de sauvegardes)",
+    "produit": "Cinq pièces du catalogue",
+    "brief": "§ 7 direction artistique",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "5 pièces pensées pour rester dans le salon", "image": "assets/chat-m2-parcours5/organique/05-maisonnette.png"},
+      {"type": "benefice", "titre": "Le parcours mural en pin massif", "sous_titre": "Maisonnette, poteau en sisal, échelle. 109 €", "image": "assets/chat-m2-parcours5/01-packshot.png"},
+      {"type": "benefice", "titre": "La cabane en bois", "sous_titre": "50 × 40 × 40 cm, toit en sisal. 67,90 €", "image": "refs/cabane/produit/galerie-08.jpg"},
+      {"type": "benefice", "titre": "Le perchoir cintré", "sous_titre": "Bois et coussin gris. 42,90 €", "image": "assets/chat-n4-perchoir-mural/01-packshot.png"},
+      {"type": "benefice", "titre": "Le griffoir cactus", "sous_titre": "83 cm, base jute. 69,90 €", "image": "assets/chat-g6-cactus-jute/01-packshot-jute.png"},
+      {"type": "benefice", "titre": "Le sol-plafond crème", "sous_titre": "237 à 256 cm, rien à percer. 199 €", "image": "assets/chat-a8-beige256/01-packshot.png"},
+      {"type": "cta", "titre": "Laquelle garderiez-vous ?"}
+    ],
+    "legende": "Des meubles pour chat qu'on choisit aussi pour soi.",
+    "hashtags": ["#decointerieur", "#chat", "#design", "#meublechat"]
+  },
+  {
+    "jour": "J11",
+    "angle": "avis tranchés",
+    "source": "@mishmish.honey, post 31 (« my cat furniture hot takes ») ; @yuminah__ 33 (88 % de sauvegardes)",
+    "produit": "Catalogue Chateliers",
+    "brief": "§ 1 objections et § 3 angle",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Nos avis tranchés sur les meubles pour chat", "image": "assets/chat-m4-mural5-clair/organique/06-chat.png", "plein": true},
+      {"type": "benefice", "titre": "La hauteur compte plus que la surface au sol", "image": "assets/chat-a8-beige256/organique/08-hamac.png", "plein": true},
+      {"type": "benefice", "titre": "Un griffoir trop court ne sert à rien", "sous_titre": "Il doit pouvoir s'étirer debout.", "image": "assets/chat-g6-cactus-jute/organique/07-chat.png", "cadrage": "45% 50%", "plein": true},
+      {"type": "benefice", "titre": "Un arbre qui bouge, il ne le reprend pas", "image": "videos/a1-184-reels/assets/img/04-stabilite.jpg", "plein": true},
+      {"type": "benefice", "titre": "Sa place est là où vous vivez", "sous_titre": "Pas au fond du cellier.", "image": "videos/a1-184-reels/assets/img/02-salon.jpg", "cadrage": "78% 50%", "plein": true},
+      {"type": "benefice", "titre": "Un meuble pour chat doit aller avec votre salon", "image": "assets/chat-m2-parcours5/organique/02-mur-habite.png", "cadrage": "40% 50%", "plein": true},
+      {"type": "cta", "titre": "D'accord ou pas ? Dites-le en commentaire", "image": "assets/chat-a8-beige256/organique/07-griffes.png", "cadrage": "40% 50%", "plein": true}
+    ],
+    "legende": "Cinq avis qu'on assume. Lequel vous fait réagir ?",
+    "hashtags": ["#chat", "#avis", "#arbreachat", "#chatdappartement"]
+  },
+  {
+    "jour": "J12",
+    "angle": "le canapé sauvé",
+    "source": "Zoomalia, pub 21 (328 539 de couverture) ; Mongrosmatou 01 (88 jours)",
+    "produit": "Planches murales sisal, lot de 2",
+    "brief": "§ 1 douleurs (murs et meubles griffés)",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Il griffe le mur du couloir ? Donnez-lui le mur", "image": "refs/chat-g5-planche2/produit/06.jpg", "plein": true},
+      {"type": "benefice", "titre": "Il griffe à la verticale", "sous_titre": "Une surface fixée au mur, à sa hauteur.", "image": "refs/chat-g5-planche2/produit/07.jpg", "plein": true},
+      {"type": "benefice", "titre": "Deux planches, une zone couverte", "sous_titre": "Côte à côte ou l'une au-dessus de l'autre.", "image": "assets/chat-m4-mural5-clair/organique/05-sisal.png", "plein": true},
+      {"type": "cta", "titre": "Planches murales sisal, lot de 2", "sous_titre": "65,90 €", "image": "refs/chat-g5-planche2/produit/06.jpg", "plein": true}
+    ],
+    "legende": "C'est votre chat qui choisit la zone. Vous, vous choisissez la surface.",
+    "hashtags": ["#griffoirchat", "#chat", "#astucechat", "#sisal"]
+  },
+  {
+    "jour": "J13",
+    "angle": "breakdown pièce par pièce",
+    "source": "@thecozycatio, post 28 (breakdown d'un mur d'escalade)",
+    "produit": "Parcours mural 5 éléments, pin massif",
+    "brief": "§ 3 angle (seul produit où « bois » est vrai)",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Un parcours mural en pin massif, pièce par pièce", "image": "assets/chat-m2-parcours5/organique/02-mur-habite.png", "cadrage": "40% 50%", "plein": true},
+      {"type": "benefice", "titre": "Une maisonnette fermée", "image": "assets/chat-m2-parcours5/organique/05-maisonnette.png", "plein": true},
+      {"type": "benefice", "titre": "Une passerelle entre deux niveaux", "image": "assets/chat-m2-parcours5/organique/06-passerelle.png", "cadrage": "55% 50%", "plein": true},
+      {"type": "benefice", "titre": "Un poteau à griffer gainé de sisal", "image": "assets/chat-m2-parcours5/organique/04-matiere.png", "cadrage": "65% 50%", "plein": true},
+      {"type": "benefice", "titre": "Des supports qui se vissent au mur", "image": "assets/chat-m2-parcours5/organique/03-fixation.png", "cadrage": "55% 50%", "plein": true},
+      {"type": "preuve", "titre": "Tout arrive en un seul colis", "sous_titre": "Préparé à la commande, monté par vos soins.", "image": "assets/chat-m2-parcours5/01-packshot.png"},
+      {"type": "cta", "titre": "Parcours mural 5 éléments", "sous_titre": "109 €", "image": "assets/chat-m2-parcours5/organique/02-mur-habite.png", "cadrage": "40% 50%", "plein": true}
+    ],
+    "legende": "Votre chat gagne de la hauteur, vous ne perdez pas un centimètre au sol.",
+    "hashtags": ["#etagerechat", "#pinmassif", "#chat", "#gaindeplace"]
+  },
+  {
+    "jour": "J14",
+    "angle": "planche d'inspiration coloris",
+    "source": "@mariedoesgossip, post 24 (un modèle par slide) ; Homycat 06 (choix de coloris)",
+    "produit": "Arbre à chat 184 cm, sept coloris",
+    "brief": "§ 7 direction artistique",
+    "promo_reelle": null,
+    "slides": [
+      {"type": "accroche", "titre": "Le même arbre, sept salons", "image": "videos/a1-184-reels/assets/img/02-salon.jpg", "cadrage": "78% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Gris clair", "image": "assets/chat-a1-184-gris/organique/02-salon.png", "cadrage": "68% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Gris anthracite", "image": "assets/chat-a1-184-anthracite/organique/02-salon.png", "cadrage": "68% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Vert", "image": "assets/chat-a1-184-vert/organique/02-salon.png", "cadrage": "68% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Noir et rouge", "image": "assets/chat-a1-184-noir/organique/02-salon.png", "cadrage": "68% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Rose et bleu", "image": "assets/chat-a1-184-rose-bleu/organique/02-salon.png", "cadrage": "68% 50%", "plein": true},
+      {"type": "benefice", "sous_titre": "Rose et vert", "image": "assets/chat-a1-184-rose-vert/organique/02-salon.png", "cadrage": "68% 50%", "plein": true},
+      {"type": "cta", "titre": "Lequel pour votre salon ?", "sous_titre": "Arbre à chat 184 cm, 159 €", "image": "videos/a1-184-reels/assets/img/05-hauteur.jpg", "cadrage": "70% 50%", "plein": true}
+    ],
+    "legende": "184 cm, 53 × 43 cm au sol, sept coloris. Votre préféré ?",
+    "hashtags": ["#arbreachat", "#chat", "#decointerieur", "#couleurs"]
+  }
+]
