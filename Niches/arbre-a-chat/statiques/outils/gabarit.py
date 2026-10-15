@@ -1,0 +1,59 @@
+"""Gabarit des carrousels statiques : une slide -> une page HTML autonome."""
+import base64
+from html import escape
+from pathlib import Path
+
+FORMATS = {"tiktok": (1080, 1920), "insta": (1080, 1350)}
+POLICES = Path(__file__).resolve().parents[2] / "videos/a1-184-journee/assets/fonts"
+_cache = {}
+
+
+def _police(nom):
+    if nom not in _cache:
+        _cache[nom] = base64.b64encode((POLICES / nom).read_bytes()).decode()
+    return _cache[nom]
+
+
+CSS = """
+@font-face{font-family:'Young Serif';src:url(data:font/woff2;base64,%(ys)s) format('woff2')}
+@font-face{font-family:'Figtree';src:url(data:font/woff2;base64,%(ft)s) format('woff2')}
+*{margin:0;box-sizing:border-box}
+html,body{width:%(w)spx;height:%(h)spx;overflow:hidden;background:#F5EFE6;color:#2B1F14}
+.cadre{position:relative;width:%(w)spx;height:%(h)spx;display:flex;flex-direction:column;padding:90px 80px 80px 80px;%(sure)s}
+.photo{flex:1 1 auto;min-height:0;border-radius:28px;overflow:hidden;border:2px solid #E2D7C3;background:#FDFBF7}
+.photo img{width:100%%;height:100%%;object-fit:cover;object-position:%(cadrage)s;display:block}
+.txt{overflow:hidden;flex:0 0 auto}
+.titre{font-family:'Young Serif',Georgia,serif;font-size:%(tt)spx;line-height:1.12;margin:0 0 22px;max-height:%(mt)spx;text-wrap:balance}
+.sous{font-family:'Figtree',sans-serif;font-size:42px;line-height:1.3;max-height:180px;color:#4a3a2a}
+.points{font-family:'Figtree',sans-serif;font-size:52px;line-height:1.5;list-style:none;padding:0;max-height:640px}
+.page{position:absolute;top:36px;left:80px;font-family:'Figtree',sans-serif;font-size:28px;color:#B4532A;letter-spacing:.08em}
+.marque{font-family:'Figtree',sans-serif;font-size:40px;font-weight:600;color:#B4532A;margin-top:18px}
+.accroche .titre{font-size:%(ta)spx}
+.accroche .photo{order:2;margin-top:36px}
+.photo + .txt{margin-top:36px}
+"""
+
+JS = """<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('.txt,.titre,.sous,.points')){if(e.scrollHeight>e.clientHeight+1||e.scrollWidth>e.clientWidth+1){document.body.setAttribute('data-debord','1')}}document.body.setAttribute('data-pret','1')})</script>"""
+
+
+def slide_html(slide, fmt, n, total, racine):
+    w, h = FORMATS[fmt]
+    sure = "padding-bottom:420px;padding-right:140px;" if fmt == "tiktok" else ""
+    css = CSS % {"ys": _police("youngserif-latin.woff2"), "ft": _police("figtree-latin.woff2"),
+                 "w": w, "h": h, "sure": sure, "cadrage": slide.get("cadrage", "50% 50%"),
+                 "tt": 64, "ta": 84 if fmt == "tiktok" else 74, "mt": 300}
+    t = slide.get("type")
+    photo = ""
+    if slide.get("image"):
+        uri = (Path(racine) / slide["image"]).resolve().as_uri()
+        photo = f'<div class="photo"><img src="{uri}" alt=""></div>'
+    titre = f'<h1 class="titre">{escape(slide.get("titre", ""), quote=False)}</h1>'
+    sous = f'<p class="sous">{escape(slide["sous_titre"], quote=False)}</p>' if slide.get("sous_titre") else ""
+    points = ""
+    if slide.get("points"):
+        points = '<ul class="points">' + "".join(f"<li>{escape(p, quote=False)}</li>" for p in slide["points"]) + "</ul>"
+    marque = '<p class="marque">chateliers.com</p>' if t == "cta" else ""
+    texte = f'<div class="txt">{titre}{sous}{points}{marque}</div>'
+    corps = (texte + photo) if t == "accroche" else (photo + texte)
+    return (f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>{css}</style></head>'
+            f'<body><div class="cadre {t}"><span class="page">{n}/{total}</span>{corps}</div>{JS}</body></html>')
