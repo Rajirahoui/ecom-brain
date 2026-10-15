@@ -423,6 +423,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 ## Syntheses
 
 - [[Recherche produit Meta vs Google]] — le croisement des trois corpus : les 8 variables Meta qui s'ajoutent à la grille Google, les 6 divergences à respecter, les 8 obligations pré-analyse, l'ordre de marche pour la prochaine niche Google Ads.
+- [[Carrousels statiques organiques TikTok]] — relevé de 41 créas meuble pour chat : photo de salon réelle, accroche dans l'image, 8 slides en médiane, révélation partagée contre liste sauvegardée, organique FR quasi vide ; hypothèses à mesurer sur les 14 posts Chateliers.
 
 ## Queries
 
