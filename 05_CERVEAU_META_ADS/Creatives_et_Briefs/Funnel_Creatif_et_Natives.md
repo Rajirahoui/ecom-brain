@@ -98,7 +98,7 @@ Désaccord à connaître : le module Qamar 054 range la statique surtout en **re
 |---|---|---|
 | **Offre en premier** | l'offre en gros, le produit dessous | n°1 Motion 2026 (8,6 % de réussite). Chez nous : offre **réelle** seulement |
 | **Témoignage** | un avis réel mis en avant | 6,5 % de réussite (Motion). Avis fournisseur verbatim, origine affichée |
-| **Bénéfices annotés** | le produit au centre, 3 étiquettes fléchées | Qamar 055 « features/bénéfices » ; exemple Grüns |
+| **Bénéfices annotés** | le produit au centre, 3 étiquettes fléchées | Qamar 055 ; exemple Grüns. Bénéfices vécus, jamais des cotes |
 | **Nous contre eux** | deux objets côte à côte, deux phrases | Motion top 10 ; exemple Ridge. Contre la catégorie, jamais une marque nommée |
 | **Avant / après** | deux états | Motion top 10 ; Qamar 055. Situation réelle, sans personne visible |
 | **Listicle** | « 5 raisons… » | mini page produit (Motion, Inno Supps) |
@@ -106,6 +106,9 @@ Désaccord à connaître : le module Qamar 054 range la statique surtout en **re
 | **Texte seul, post-it, note iPhone** | ne ressemble pas à une pub | texte seul 11,6 % de réussite (Motion) ; « ugly ads » de Barry Hott |
 
 ### 4.3 Les règles de construction
+
+> [!important] Règle n° 1 : on vend une émotion, pas une fiche technique (correction de Raji, 2026-10-15)
+> Une statique gagnante ne liste pas « 184 cm, 7 poteaux » : ça n'aide personne à acheter. Elle montre **une situation vécue** (le canapé griffé à 7 h du matin, le chat qui attend à la fenêtre), **lève une objection** (« et s'il ne s'en sert pas ? »), fait **une promesse** et pose **une offre à forte valeur perçue** (livraison offerte, 30 jours pour changer d'avis, ce qui est compris). Les cotes vont sur la fiche produit, pas dans la pub. Références vues sur X : séries Plenny (« Snapping at the kids after pickup? You last ate at one »), Grüns (offre empilée, « We're so sorry »), et l'anti-modèle « aesthetic brandslop » (@heyitsalexP) : un beau visuel qui n'illustre pas le texte.
 
 1. **Un message par pub.** Un titre dominant, lu en premier, de 2 à 3 mots ou une ligne au plus : « il faut qu'on réussisse à lire sans lire » (064).
 2. **Pyramide inversée** : titre en haut, bénéfices dessous, appel à l'action en bas. **Trois polices et trois tailles maximum** (055), **trois bénéfices maximum** (Motion).
