@@ -1,0 +1,4107 @@
+{
+  "source": "Ubersuggest MCP serp_analysis, language fr, locId 2250 (France), limit 10",
+  "requete_le": "2026-10-12",
+  "methode": {
+    "top10": "résultats de type organic renvoyés (limit 10 = 10 lignes organiques ; les blocs local_pack, images, people_also_ask, related_searches, ai_overview, video sont exclus). Ubersuggest liste parfois la même URL deux fois (double positionnement) : comptée une seule fois, les comptes portent donc sur les URL uniques (8 à 10 selon le mot-clé).",
+    "positions_1_3": "les trois premières URL organiques uniques, dans l'ordre",
+    "verdict": "type majoritaire parmi les 5 premières URL organiques uniques ; égalité tranchée par le type de la position 1 puis le total top 10",
+    "accueil": "les pages d'accueil sont classées COLLECTION avec le drapeau accueil=true (catégorie absente de la grille demandée)",
+    "normalisation_recoupement": "URL sans http(s), sans www., sans slash final, en minuscules ; query string conservée",
+    "lecture_recoupement": ">=4 URL communes = même intention, une seule page ; 3 = à trancher ; 0 à 2 = pages séparées",
+    "volumes": "serp_analysis ne renvoie pas de volume : non relevé ici"
+  },
+  "alertes": [
+    "Caches d'âges différents : peluche 2026-07-19, doudou 2026-08-05, cadeau naissance 2026-08-10 ; les autres entre 2026-09-10 et 2026-10-12 (newData true pour peluche en ours, ours doudou, lapin doudou, lapin peluche : SERP rafraîchie le jour de la requête).",
+    "lapin doudou (2026-10-12) : les valeurs clicks reprennent exactement celles de doudou lapin (5105, 1209, 856, 249, 194...) alors que les URL diffèrent ; anomalie Ubersuggest sur les clics, les URL elles-mêmes sont cohérentes.",
+    "Le champ domaines_communs du recoupement est un signal secondaire : deux SERP peuvent partager les mêmes marques (histoiredours, doudouetcompagnie, kaloo) sur des pages différentes, ce qui prouve que ces marques ont une page dédiée par intention."
+  ],
+  "serps": {
+    "doudou": {
+      "updated_at": "2026-08-05",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "people_also_ask",
+        "popular_products x2"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 9,
+        "PRODUIT": 0,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/doudou",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/doudou",
+          "titre": "Doudous",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+          "titre": "Les doudous & peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.kaloo.com/fr/110-doudou",
+          "url_normalisee": "kaloo.com/fr/110-doudou",
+          "titre": "Doudou pour bébé et doudou naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.vertbaudet.fr/jouet/premier-age/doudous.htm",
+          "url_normalisee": "vertbaudet.fr/jouet/premier-age/doudous.htm",
+          "titre": "Doudou bébé - Doudou enfant fille & garçon sur vertbaudet.fr",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.doudoumalin.com/categorie-14325-doudous.html",
+          "url_normalisee": "doudoumalin.com/categorie-14325-doudous.html",
+          "titre": "Découvrez notre boutique et trouvez le doudou idéal",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://doudouetcompagnie.com/",
+          "url_normalisee": "doudouetcompagnie.com",
+          "titre": "Bienvenue sur le site officiel de Doudou et Compagnie",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 6
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.youtube.com/watch?v=XqNye-uSZbg",
+          "url_normalisee": "youtube.com/watch?v=xqnye-uszbg",
+          "titre": "Bien choisir son doudou - La Maison des maternelles #LMDM",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo",
+          "rang_organique": 7
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.noukies.com/fr/cadeaux/type/doudous-peluches/",
+          "url_normalisee": "noukies.com/fr/cadeaux/type/doudous-peluches",
+          "titre": "La sélection de doudous et peluches pour un cadeau",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/les-doudous-r-1",
+          "url_normalisee": "histoiredours.com/fr/catalogue/les-doudous-r-1",
+          "titre": "Les Doudous®",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://lilinappy.fr/collections/doudous",
+          "url_normalisee": "lilinappy.fr/collections/doudous",
+          "titre": "Doudous & peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "doudou bebe": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": false,
+      "autres_blocs": [
+        "ai_overview",
+        "people_also_ask"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 9,
+        "PRODUIT": 0,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://www.kaloo.com/fr/110-doudou",
+          "url_normalisee": "kaloo.com/fr/110-doudou",
+          "titre": "Doudou pour bébé et doudou naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/doudou-plat",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/doudou-plat",
+          "titre": "Doudou Plat Bébé : Odeur Maman Réconfort",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+          "titre": "Les doudous & peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.berceaumagique.com/doudou-bebe.html",
+          "url_normalisee": "berceaumagique.com/doudou-bebe.html",
+          "titre": "Doudou bébé et enfant (347 produits)",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://little-dutch.com/fr-fr/collections/doudous",
+          "url_normalisee": "little-dutch.com/fr-fr/collections/doudous",
+          "titre": "Doudou bébé : doudous doux et lavables",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/les-doudous-r",
+          "url_normalisee": "histoiredours.com/fr/catalogue/les-doudous-r",
+          "titre": "Les Doudous",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://doudouetcompagnie.com/",
+          "url_normalisee": "doudouetcompagnie.com",
+          "titre": "Bienvenue sur le site officiel de Doudou et Compagnie",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 7
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.vertbaudet.fr/jouet/premier-age/doudous.htm",
+          "url_normalisee": "vertbaudet.fr/jouet/premier-age/doudous.htm",
+          "titre": "Doudou bébé - Doudou enfant fille & garçon sur vertbaudet.fr",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.youtube.com/watch?v=CvRER2UWLAk",
+          "url_normalisee": "youtube.com/watch?v=cvrer2uwlak",
+          "titre": "Doudou de Bébé - Comptines 2024",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo",
+          "rang_organique": 9
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.bebe9.com/eveil/peluches/doudou.html",
+          "url_normalisee": "bebe9.com/eveil/peluches/doudou.html",
+          "titre": "Doudou bébé : le premier compagnon rassurant ...",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "doudou naissance": {
+      "updated_at": "2026-09-12",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "people_also_ask",
+        "compare_sites",
+        "popular_products x2"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 10,
+        "PRODUIT": 0,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://www.kaloo.com/fr/110-doudou",
+          "url_normalisee": "kaloo.com/fr/110-doudou",
+          "titre": "Doudou pour bébé et doudou naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/doudou-plat",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/doudou-plat",
+          "titre": "Doudou Plat Bébé : Odeur Maman Réconfort",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+          "titre": "Les doudous & peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.vertbaudet.fr/jouet/premier-age/doudous.htm",
+          "url_normalisee": "vertbaudet.fr/jouet/premier-age/doudous.htm",
+          "titre": "Doudou bébé - Doudou enfant fille & garçon sur vertbaudet.fr",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://www.bebe9.com/eveil/peluches/doudou.html",
+          "url_normalisee": "bebe9.com/eveil/peluches/doudou.html",
+          "titre": "Doudou bébé : le premier compagnon rassurant ...",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.troiskilossept.com/fr/166-doudou",
+          "url_normalisee": "troiskilossept.com/fr/166-doudou",
+          "titre": "Doudou pour bébé / enfant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.sucredorge.com/doudous-jouets.html",
+          "url_normalisee": "sucredorge.com/doudous-jouets.html",
+          "titre": "Doudous et jouets pour bébés de 0 à 2 ans",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://doudouetcompagnie.com/",
+          "url_normalisee": "doudouetcompagnie.com",
+          "titre": "Bienvenue sur le site officiel de Doudou et Compagnie",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 8
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.bonpoint.com/collections/peluches-doudous-naissance-1",
+          "url_normalisee": "bonpoint.com/collections/peluches-doudous-naissance-1",
+          "titre": "Peluches, Doudous - Naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 16,
+          "positions_brutes": [
+            16
+          ],
+          "url": "http://www.autourdebebe.com/c/16020100/produits/eveil-et-jeux/doudou-et-peluche/doudou-plat",
+          "url_normalisee": "autourdebebe.com/c/16020100/produits/eveil-et-jeux/doudou-et-peluche/doudou-plat",
+          "titre": "Doudou plat, Doudou et peluche pour bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "doudou bebe garcon": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products en position 1",
+        "people_also_ask",
+        "images"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 2,
+        "PRODUIT": 4,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "PRODUIT",
+        "PRODUIT",
+        "MARKETPLACE"
+      ],
+      "types_top5": [
+        "PRODUIT",
+        "PRODUIT",
+        "MARKETPLACE",
+        "PRODUIT",
+        "MARKETPLACE"
+      ],
+      "verdict_type_page": "PRODUIT",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 2,
+          "positions_brutes": [
+            2,
+            4
+          ],
+          "url": "http://bebepoupon.com/products/doudou-bebe-garcon-nuit-zen",
+          "url_normalisee": "bebepoupon.com/products/doudou-bebe-garcon-nuit-zen",
+          "titre": "doudou bébé garçon – Peluche qui Respire | Bébé Poupon",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "aussi en position 4",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3,
+            6
+          ],
+          "url": "http://www.vertbaudet.fr/doudou-naissance-marron.htm?FiltreCouleur=HGCH&ProductId=A0000FR5G",
+          "url_normalisee": "vertbaudet.fr/doudou-naissance-marron.htm?filtrecouleur=hgch&productid=a0000fr5g",
+          "titre": "Doudou naissance marron - Trois Kilos Sept",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "aussi en position 6",
+          "rang_organique": 2
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.amazon.fr/Peluches-doudou-Lavage-%C3%A0-main/s?c=ts&keywords=Peluches doudou&rh=n:5124615031,p_n_g-1003404099111:29676655031&ts_id=5124615031",
+          "url_normalisee": "amazon.fr/peluches-doudou-lavage-%c3%a0-main/s?c=ts&keywords=peluches doudou&rh=n:5124615031,p_n_g-1003404099111:29676655031&ts_id=5124615031",
+          "titre": "Lavage À La Main Seulement / Peluches Doudou / Jouets ...",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://creationbebe-maman.com/products/doudou-bebe-garcon-tete-dours",
+          "url_normalisee": "creationbebe-maman.com/products/doudou-bebe-garcon-tete-dours",
+          "titre": "Doudou bébé Garçon | Tête d'ours",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://fr.ankorstore.com/wholesale/doudou-bebe-garcon",
+          "url_normalisee": "fr.ankorstore.com/wholesale/doudou-bebe-garcon",
+          "titre": "Vente en gros de doudous pour bébé garcon",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "grossiste B2B",
+          "rang_organique": 5
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://monpremiernid.fr/produit/doudou-bebe-garcon/",
+          "url_normalisee": "monpremiernid.fr/produit/doudou-bebe-garcon",
+          "titre": "Doudou bebe garcon",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.bonpoint.com/fr-be/collections/peluches-doudous-bebe-garcon",
+          "url_normalisee": "bonpoint.com/fr-be/collections/peluches-doudous-bebe-garcon",
+          "titre": "Peluches, Doudous - Bébé Garçon",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://mellipou.com/collections/doudou-pour-bebe-attache-sucette/garcon",
+          "url_normalisee": "mellipou.com/collections/doudou-pour-bebe-attache-sucette/garcon",
+          "titre": "Doudou attache-sucette pour bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "ours en peluche": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "local_pack x3",
+        "compare_sites",
+        "popular_products",
+        "images",
+        "people_also_search"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 6,
+        "PRODUIT": 0,
+        "ARTICLE": 1,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "AUTRE",
+        "ARTICLE"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 5,
+          "positions_brutes": [
+            5,
+            7
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/la-famille-des-ours",
+          "url_normalisee": "histoiredours.com/fr/catalogue/la-famille-des-ours",
+          "titre": "La famille des ours - Peluche ours",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 7",
+          "rang_organique": 1
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8,
+            11
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/les-ours-en-peluche",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/les-ours-en-peluche",
+          "titre": "Les Ours en peluche",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 11",
+          "rang_organique": 2
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/ours-en-peluche/",
+          "url_normalisee": "mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/ours-en-peluche",
+          "titre": "Ours en peluche made in france - Mailou Tradition",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.pinterest.com/peluche_boutiques/ours-en-peluche/",
+          "url_normalisee": "pinterest.com/peluche_boutiques/ours-en-peluche",
+          "titre": "32 idées de Ours en peluche",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "réseau social",
+          "rang_organique": 4
+        },
+        {
+          "position": 15,
+          "positions_brutes": [
+            15
+          ],
+          "url": "http://la-pelucherie.com/blogs/journal/ours-en-peluche-geants",
+          "url_normalisee": "la-pelucherie.com/blogs/journal/ours-en-peluche-geants",
+          "titre": "Ours en Peluche Géants : Découvrez Les XXL de La ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 5
+        },
+        {
+          "position": 16,
+          "positions_brutes": [
+            16
+          ],
+          "url": "http://www.teddymix.com/5-teddy-bears",
+          "url_normalisee": "teddymix.com/5-teddy-bears",
+          "titre": "Teddy Bears et Ours Traditionnels",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 18,
+          "positions_brutes": [
+            18
+          ],
+          "url": "http://www.king-jouet.com/jeux-jouets/peluches/ours-peluche/page1.htm",
+          "url_normalisee": "king-jouet.com/jeux-jouets/peluches/ours-peluche/page1.htm",
+          "titre": "Ours en peluche",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 19,
+          "positions_brutes": [
+            19
+          ],
+          "url": "http://peluche.fr/nounours",
+          "url_normalisee": "peluche.fr/nounours",
+          "titre": "Ours en Peluche & Nounours 🧸 | Qualité Premium",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "peluche en ours": {
+      "updated_at": "2026-10-12",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "images",
+        "popular_products",
+        "related_searches"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 6,
+        "PRODUIT": 1,
+        "ARTICLE": 1,
+        "MARKETPLACE": 1,
+        "AUTRE": 1
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "MARKETPLACE",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "MARKETPLACE",
+        "COLLECTION",
+        "AUTRE",
+        "ARTICLE"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.zepelucheclub.com/10-l-ourson-en-peluche-ou-nounours",
+          "url_normalisee": "zepelucheclub.com/10-l-ourson-en-peluche-ou-nounours",
+          "titre": "Notre collection d'ours en peluche : du doudou au collector",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.cdiscount.com/juniors/peluches/peluches-animaux/ours-en-peluche/l-120650501.html",
+          "url_normalisee": "cdiscount.com/juniors/peluches/peluches-animaux/ours-en-peluche/l-120650501.html",
+          "titre": "Peluche ours",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://millepeluches.fr/collections/ours",
+          "url_normalisee": "millepeluches.fr/collections/ours",
+          "titre": "Ours en peluche : du doudou au géant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.pinterest.com/peluche_boutiques/ours-en-peluche/",
+          "url_normalisee": "pinterest.com/peluche_boutiques/ours-en-peluche",
+          "titre": "32 idées de Ours en peluche",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "réseau social",
+          "rang_organique": 4
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://la-pelucherie.com/blogs/journal/ours-en-peluche",
+          "url_normalisee": "la-pelucherie.com/blogs/journal/ours-en-peluche",
+          "titre": "Les Ours En Peluche de La Pelucherie : Une Collection ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 5
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.maisonsdumonde.com/FR/fr/p/peluche-ours-les-ours-M25045539.htm",
+          "url_normalisee": "maisonsdumonde.com/fr/fr/p/peluche-ours-les-ours-m25045539.htm",
+          "titre": "Les ours - Peluche ours",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.ma-peluche.fr/peluche-animaux/peluche-ours/peluche-ours-geant/",
+          "url_normalisee": "ma-peluche.fr/peluche-animaux/peluche-ours/peluche-ours-geant",
+          "titre": "Peluche ours géant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://pelucheanimaux.fr/collections/ours-en-peluche",
+          "url_normalisee": "pelucheanimaux.fr/collections/ours-en-peluche",
+          "titre": "Ours en peluche, sélection de nounours & doudous ours",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://lacompagniedelapeluche.com/collections/ours-en-peluche",
+          "url_normalisee": "lacompagniedelapeluche.com/collections/ours-en-peluche",
+          "titre": "Ours en peluche",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.laredoute.fr/lndng/ctlg.aspx?artcl=grosse-peluche-ours",
+          "url_normalisee": "laredoute.fr/lndng/ctlg.aspx?artcl=grosse-peluche-ours",
+          "titre": "Grosse peluche ours",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "landing catalogue",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "nounours": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": false,
+      "autres_blocs": [
+        "video",
+        "people_also_ask",
+        "images",
+        "local_pack x3",
+        "compare_sites"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 7,
+        "PRODUIT": 0,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 2
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "AUTRE"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "AUTRE",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/le-nounours",
+          "url_normalisee": "histoiredours.com/fr/catalogue/le-nounours",
+          "titre": "Le Nounours",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "vérifié : listing avec 19 boutons panier",
+          "rang_organique": 1
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.unecuillerepourdoudou.com/130-peluche-ours-nounours",
+          "url_normalisee": "unecuillerepourdoudou.com/130-peluche-ours-nounours",
+          "titre": "Ours en peluche et nounours doux pour bébé et enfant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://fr.wikipedia.org/wiki/Nounours",
+          "url_normalisee": "fr.wikipedia.org/wiki/nounours",
+          "titre": "Nounours — Wikipédia",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "encyclopédie",
+          "rang_organique": 3
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://bananair.fr/collections/peluches-nounours",
+          "url_normalisee": "bananair.fr/collections/peluches-nounours",
+          "titre": "Ours en peluche géant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://loursfrancais.com/",
+          "url_normalisee": "loursfrancais.com",
+          "titre": "l'Ours Français : Articulé, Musical, Fabriqué en France",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 5
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.istockphoto.com/fr/photos/nounours",
+          "url_normalisee": "istockphoto.com/fr/photos/nounours",
+          "titre": "223 600+ Nounours photos libres de droits",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "banque d'images",
+          "rang_organique": 6
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.idealo.fr/cat/17135F1294854/peluches.html",
+          "url_normalisee": "idealo.fr/cat/17135f1294854/peluches.html",
+          "titre": "▷▷ Nounours 2026 au meilleur prix",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "comparateur",
+          "rang_organique": 7
+        },
+        {
+          "position": 15,
+          "positions_brutes": [
+            15
+          ],
+          "url": "http://oursement-votre.com/nounours.mv",
+          "url_normalisee": "oursement-votre.com/nounours.mv",
+          "titre": "Nounours - Bonne nuit les petits",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "doute : rayon du personnage TV, page non lisible (anti-bot)",
+          "rang_organique": 8
+        },
+        {
+          "position": 17,
+          "positions_brutes": [
+            17
+          ],
+          "url": "http://www.pamplemoussepeluches.com/collections/ours-en-peluche",
+          "url_normalisee": "pamplemoussepeluches.com/collections/ours-en-peluche",
+          "titre": "Nounours, Ours en peluche Made in France",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 18,
+          "positions_brutes": [
+            18
+          ],
+          "url": "http://www.milledoudou.com/99-doudou-sos-nounours",
+          "url_normalisee": "milledoudou.com/99-doudou-sos-nounours",
+          "titre": "Doudou nounours",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "ours doudou": {
+      "updated_at": "2026-10-12",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products (Comparateurs)",
+        "ai_overview",
+        "images",
+        "related_searches"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 7,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 2,
+          "positions_brutes": [
+            2,
+            4
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/les-doudous-r-1",
+          "url_normalisee": "histoiredours.com/fr/catalogue/les-doudous-r-1",
+          "titre": "Les Doudous®",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 4",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3,
+            5
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/ours",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/ours",
+          "titre": "Ours",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 5",
+          "rang_organique": 2
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.kaloo.com/fr/82-ours-en-peluche",
+          "url_normalisee": "kaloo.com/fr/82-ours-en-peluche",
+          "titre": "Ours en peluche",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.doudoumalin.com/d_35_ours.html",
+          "url_normalisee": "doudoumalin.com/d_35_ours.html",
+          "titre": "Découvrez notre boutique et trouvez le doudou idéal",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://histoiredours.com/",
+          "url_normalisee": "histoiredours.com",
+          "titre": "Histoire d'Ours - Un large choix de peluches à la vente, aux ...",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 5
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.teddymix.com/19-ours-et-nounours-bebe",
+          "url_normalisee": "teddymix.com/19-ours-et-nounours-bebe",
+          "titre": "Ours et Nounours en Peluche pour Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.bcd-jeux.fr/peluche-traditionnelle/25011-l-ours-doudou-ours-en-peluche-blanc-25-cm-doudou-et-compagnie-doudou-et-compagnie-3700335241600.html",
+          "url_normalisee": "bcd-jeux.fr/peluche-traditionnelle/25011-l-ours-doudou-ours-en-peluche-blanc-25-cm-doudou-et-compagnie-doudou-et-compagnie-3700335241600.html",
+          "titre": "L'Ours Doudou : Ours en peluche blanc 25 cm",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 15,
+          "positions_brutes": [
+            15
+          ],
+          "url": "http://millepeluches.fr/collections/ours",
+          "url_normalisee": "millepeluches.fr/collections/ours",
+          "titre": "Ours en peluche : du doudou au géant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "doudou lapin": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products",
+        "images",
+        "related_searches"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 4,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 1
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "MARKETPLACE",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1,
+            4
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/lapin",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/lapin",
+          "titre": "Lapin",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 4",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2,
+            5
+          ],
+          "url": "http://www.kaloo.com/fr/92-doudou-lapin",
+          "url_normalisee": "kaloo.com/fr/92-doudou-lapin",
+          "titre": "Doudou lapin",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 5",
+          "rang_organique": 2
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/les-lapins",
+          "url_normalisee": "histoiredours.com/fr/catalogue/les-lapins",
+          "titre": "Les Lapins",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.amazon.fr/doudou-lapin/s?k=doudou lapin",
+          "url_normalisee": "amazon.fr/doudou-lapin/s?k=doudou lapin",
+          "titre": "Amazon.fr : Doudou Lapin",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.vertbaudet.fr/lnd/doudou-lapin.htm",
+          "url_normalisee": "vertbaudet.fr/lnd/doudou-lapin.htm",
+          "titre": "Doudou Lapin pour bébé et enfant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "landing /lnd/",
+          "rang_organique": 5
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.youtube.com/watch?v=EtgolLOZAsM",
+          "url_normalisee": "youtube.com/watch?v=etgollozasm",
+          "titre": "\"La vie secrète de Doudou Lapin\" de Julien Blanc-Gras - Oli",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo (livre)",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.cherchons.com/dossier/doudou-lapin.html",
+          "url_normalisee": "cherchons.com/dossier/doudou-lapin.html",
+          "titre": "Doudou lapin - Doudou - Comparer les prix avec ...",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "comparateur",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.moulinroty-maboutique.com/doudou-lapin-ocre-trois-petits-lapins-moulin-roty.html",
+          "url_normalisee": "moulinroty-maboutique.com/doudou-lapin-ocre-trois-petits-lapins-moulin-roty.html",
+          "titre": "Doudou Lapin ocre",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "lapin doudou": {
+      "updated_at": "2026-10-12",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "images",
+        "popular_products x2",
+        "short_videos"
+      ],
+      "nb_url_organiques_uniques": 9,
+      "comptes": {
+        "COLLECTION": 3,
+        "PRODUIT": 5,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "PRODUIT",
+        "PRODUIT"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "PRODUIT",
+        "PRODUIT",
+        "MARKETPLACE",
+        "PRODUIT"
+      ],
+      "verdict_type_page": "PRODUIT",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.kaloo.com/fr/61-lapinoo",
+          "url_normalisee": "kaloo.com/fr/61-lapinoo",
+          "titre": "Lapinoo",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "collection d'une gamme (Lapinoo), vérifiée : listing",
+          "rang_organique": 1
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.doudoumalin.com/produit-298710-doudou_et_compagnie_mon_doudou.html",
+          "url_normalisee": "doudoumalin.com/produit-298710-doudou_et_compagnie_mon_doudou.html",
+          "titre": "Doudou et compagnie - Mon doudou lapin - Blanc",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://www.doudoumalin.com/produit-110796-doudou_et_compagnie_lapin_bonb.html",
+          "url_normalisee": "doudoumalin.com/produit-110796-doudou_et_compagnie_lapin_bonb.html",
+          "titre": "Lapin bonbon doudou mouchoir bleu blanc",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.cherchons.com/dossier/doudou-lapin.html",
+          "url_normalisee": "cherchons.com/dossier/doudou-lapin.html",
+          "titre": "Doudou lapin - Doudou - Comparer les prix avec ...",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "comparateur",
+          "rang_organique": 4
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.bebe9.com/lapin-avec-doudou-10cm-vert.html",
+          "url_normalisee": "bebe9.com/lapin-avec-doudou-10cm-vert.html",
+          "titre": "Doudou lapin mouchoir 10cm Vert",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.maisonsdumonde.com/FR/fr/vc/peluche-lapin",
+          "url_normalisee": "maisonsdumonde.com/fr/fr/vc/peluche-lapin",
+          "titre": "Peluche lapin",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.doudoumalin.com/produit-294709-doudou_et_compagnie_lapin_etoi.html",
+          "url_normalisee": "doudoumalin.com/produit-294709-doudou_et_compagnie_lapin_etoi.html",
+          "titre": "lapin étoile rose - mouchoir rose blanc",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12,
+            18
+          ],
+          "url": "http://allobebe.fr/peluche-pantin-lapin-avec-doudou-10-cm-G13177-1.html",
+          "url_normalisee": "allobebe.fr/peluche-pantin-lapin-avec-doudou-10-cm-g13177-1.html",
+          "titre": "Peluche pantin lapin avec doudou 10 cm",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "aussi en position 18",
+          "rang_organique": 8
+        },
+        {
+          "position": 20,
+          "positions_brutes": [
+            20
+          ],
+          "url": "http://www.kiabi.com/v/doudou-lapin",
+          "url_normalisee": "kiabi.com/v/doudou-lapin",
+          "titre": "Doudou lapin : découvrez nos modèles",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        }
+      ]
+    },
+    "lapin peluche": {
+      "updated_at": "2026-10-12",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products (Peluches)",
+        "images",
+        "related_searches"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 5,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 1
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "PRODUIT"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 2,
+          "positions_brutes": [
+            2,
+            4
+          ],
+          "url": "http://histoiredours.com/fr/catalogue/les-lapins",
+          "url_normalisee": "histoiredours.com/fr/catalogue/les-lapins",
+          "titre": "Les Lapins",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 4",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3,
+            5
+          ],
+          "url": "http://mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/peluche-lapin/",
+          "url_normalisee": "mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/peluche-lapin",
+          "titre": "Peluche lapin made in France I Mailou Tradition",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 5",
+          "rang_organique": 2
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://peluche.fr/peluche-lapin",
+          "url_normalisee": "peluche.fr/peluche-lapin",
+          "titre": "Peluche Lapin",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/lapin",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/lapin",
+          "titre": "Lapin",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.action.com/fr-fr/p/3015258/lapin-en-peluche-mini-matters/",
+          "url_normalisee": "action.com/fr-fr/p/3015258/lapin-en-peluche-mini-matters",
+          "titre": "Lapin en peluche Mini Matters",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.larmoiredebebe.com/peluche-doudou/peluche/c7141/+fv1567-8744.html",
+          "url_normalisee": "larmoiredebebe.com/peluche-doudou/peluche/c7141/+fv1567-8744.html",
+          "titre": "Peluche lapin - Achat, guide & conseil",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.youtube.com/watch?v=zqKlg5Bv8WE",
+          "url_normalisee": "youtube.com/watch?v=zqklg5bv8we",
+          "titre": "TOP 3 MEILLEUR PELUCHE LAPIN 2025",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.idealo.fr/cat/17135F1636924/peluches.html",
+          "url_normalisee": "idealo.fr/cat/17135f1636924/peluches.html",
+          "titre": "▷▷ Peluches - Lapin 2026 au meilleur prix",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "comparateur",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "doudou lapin rose": {
+      "updated_at": "2026-10-05",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products en position 1",
+        "images",
+        "related_searches"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 2,
+        "PRODUIT": 5,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "PRODUIT",
+        "COLLECTION",
+        "PRODUIT"
+      ],
+      "types_top5": [
+        "PRODUIT",
+        "COLLECTION",
+        "PRODUIT",
+        "MARKETPLACE",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "PRODUIT",
+      "verdict_egalite_top5": true,
+      "resultats": [
+        {
+          "position": 2,
+          "positions_brutes": [
+            2,
+            4
+          ],
+          "url": "http://doudouetcompagnie.com/fr/produit/lapin-doudou-r-doudou-lapin-rose-poudre-29-cm",
+          "url_normalisee": "doudouetcompagnie.com/fr/produit/lapin-doudou-r-doudou-lapin-rose-poudre-29-cm",
+          "titre": "Doudou lapin Rose poudré - 29 cm",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "aussi en position 4",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3,
+            5
+          ],
+          "url": "http://www.kaloo.com/fr/99-doudou-rose",
+          "url_normalisee": "kaloo.com/fr/99-doudou-rose",
+          "titre": "Doudou lapin et ours roses",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 5",
+          "rang_organique": 2
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://mailou-tradition.com/boutique-mailou-tradition/doudou-fabrique-en-france/doudou-plat/doudou-lapin-bois-de-rose-dorlotin-3/",
+          "url_normalisee": "mailou-tradition.com/boutique-mailou-tradition/doudou-fabrique-en-france/doudou-plat/doudou-lapin-bois-de-rose-dorlotin-3",
+          "titre": "Doudou Lapin bois de rose tout doux - Collection Dorlotin",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.amazon.fr/doudou-lapin-rose/s?k=doudou lapin rose",
+          "url_normalisee": "amazon.fr/doudou-lapin-rose/s?k=doudou lapin rose",
+          "titre": "Amazon.fr : Doudou Lapin Rose",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.okaidi.fr/v/lapin-doudou-rose",
+          "url_normalisee": "okaidi.fr/v/lapin-doudou-rose",
+          "titre": "Lapin Doudou Rose - Okaïdi+",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "landing /v/",
+          "rang_organique": 5
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.doudoumalin.com/produit-294709-doudou_et_compagnie_lapin_etoi.html",
+          "url_normalisee": "doudoumalin.com/produit-294709-doudou_et_compagnie_lapin_etoi.html",
+          "titre": "lapin étoile rose - mouchoir rose blanc",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.madeinbebe.com/boutique/fr/doudou-rose-lapin-bonbon-3377/a3377",
+          "url_normalisee": "madeinbebe.com/boutique/fr/doudou-rose-lapin-bonbon-3377/a3377",
+          "titre": "Doudou Lapin Bonbon rose",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.sosdoudoubebe.com/boutique/doudous/doudous-divers/doudous-marques-diverses-de-m-a-z/doudou-lapin-mouchoir-rose-blanc-gris-vib-very-important-baby/",
+          "url_normalisee": "sosdoudoubebe.com/boutique/doudous/doudous-divers/doudous-marques-diverses-de-m-a-z/doudou-lapin-mouchoir-rose-blanc-gris-vib-very-important-baby",
+          "titre": "Doudou Lapin mouchoir rose blanc gris VIB VERY ...",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "doudou plat": {
+      "updated_at": "2026-10-05",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products",
+        "images"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 6,
+        "PRODUIT": 1,
+        "ARTICLE": 1,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "PRODUIT"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "PRODUIT",
+        "ARTICLE",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1,
+            8
+          ],
+          "url": "http://www.okaidi.fr/v/doudou-plat-bebe",
+          "url_normalisee": "okaidi.fr/v/doudou-plat-bebe",
+          "titre": "Doudou Plat Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "landing /v/, aussi en position 8",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3,
+            9
+          ],
+          "url": "http://chabadabada.eu/produits/dans-la-chambre/les-doudous-plats/",
+          "url_normalisee": "chabadabada.eu/produits/dans-la-chambre/les-doudous-plats",
+          "titre": "Doudous plats et doux en velours de coton biologique pour bébés",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 9",
+          "rang_organique": 2
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.matenuepersonnalisee.com/produit/doudou-plat-animal/",
+          "url_normalisee": "matenuepersonnalisee.com/produit/doudou-plat-animal",
+          "titre": "Doudou plat animal",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://www.touslesdoudous.com/blogs/infos/le-doudou-plat",
+          "url_normalisee": "touslesdoudous.com/blogs/infos/le-doudou-plat",
+          "titre": "Le doudou plat",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 4
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.okaidi.fr/vetements-naissance-3/doudous-peluches",
+          "url_normalisee": "okaidi.fr/vetements-naissance-3/doudous-peluches",
+          "titre": "Doudous bébé dès la naissance | Okaïdi+",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.malojouets.com/450-doudou-plat",
+          "url_normalisee": "malojouets.com/450-doudou-plat",
+          "titre": "Doudou Plat de Qualité pour les enfants",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.maisonsdumonde.com/FR/fr/vc/doudou-plat",
+          "url_normalisee": "maisonsdumonde.com/fr/fr/vc/doudou-plat",
+          "titre": "Doudou plat",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://chtitdoudou.com/collections/doudous-plats-lapin",
+          "url_normalisee": "chtitdoudou.com/collections/doudous-plats-lapin",
+          "titre": "Doudous Plats Lapin",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "doudou lange": {
+      "updated_at": "2026-10-06",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "images",
+        "video",
+        "people_also_ask",
+        "popular_products"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 2,
+        "PRODUIT": 3,
+        "ARTICLE": 1,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "PRODUIT",
+        "PRODUIT",
+        "ARTICLE"
+      ],
+      "types_top5": [
+        "PRODUIT",
+        "PRODUIT",
+        "ARTICLE",
+        "MARKETPLACE",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "PRODUIT",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1,
+            10
+          ],
+          "url": "http://www.mainsauvage.com/fr/doudous-jouets/9659-doudou-lange-lapin-5604892042800.html",
+          "url_normalisee": "mainsauvage.com/fr/doudous-jouets/9659-doudou-lange-lapin-5604892042800.html",
+          "titre": "Doudou lange | lapin sable",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "aussi en position 10",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://www.lafabriquederomy.fr/mon-doudou-lange",
+          "url_normalisee": "lafabriquederomy.fr/mon-doudou-lange",
+          "titre": "Mon doudou lange",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "page Wix d'un modèle unique, sans prix lisible",
+          "rang_organique": 2
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.little-crevette.fr/blog/faire-un-doudou-avec-un-lange-diy/",
+          "url_normalisee": "little-crevette.fr/blog/faire-un-doudou-avec-un-lange-diy",
+          "titre": "Faire un doudou soi-même avec un lange",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog DIY",
+          "rang_organique": 3
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7,
+            11
+          ],
+          "url": "http://www.etsy.com/fr/market/doudou_lange",
+          "url_normalisee": "etsy.com/fr/market/doudou_lange",
+          "titre": "Doudou lange",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "aussi en position 11",
+          "rang_organique": 4
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance/doudous/en-lange.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance/doudous/en-lange.html",
+          "titre": "En lange - Les doudous & peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://12avril.com/collections/doudous-lange-personnalises",
+          "url_normalisee": "12avril.com/collections/doudous-lange-personnalises",
+          "titre": "Doudous lange",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.vertbaudet.fr/doudou-lange-en-coton-bio-vert.htm?FiltreCouleur=HGCG&ProductId=A0000H1OS",
+          "url_normalisee": "vertbaudet.fr/doudou-lange-en-coton-bio-vert.htm?filtrecouleur=hgcg&productid=a0000h1os",
+          "titre": "Doudou lange en coton bio vert - Papate",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 15,
+          "positions_brutes": [
+            15
+          ],
+          "url": "http://www.amazon.com.be/doudou-lange/s?k=doudou lange",
+          "url_normalisee": "amazon.com.be/doudou-lange/s?k=doudou lange",
+          "titre": "Doudou Lange",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "peluche bebe": {
+      "updated_at": "2026-10-05",
+      "bloc_shopping_popular_products": false,
+      "autres_blocs": [
+        "people_also_ask"
+      ],
+      "nb_url_organiques_uniques": 9,
+      "comptes": {
+        "COLLECTION": 0,
+        "PRODUIT": 4,
+        "ARTICLE": 1,
+        "MARKETPLACE": 4,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "PRODUIT",
+        "PRODUIT",
+        "PRODUIT"
+      ],
+      "types_top5": [
+        "PRODUIT",
+        "PRODUIT",
+        "PRODUIT",
+        "ARTICLE",
+        "MARKETPLACE"
+      ],
+      "verdict_type_page": "PRODUIT",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://www.bebe9.com/doudou-grand-modele-petit-coeur-rose.html",
+          "url_normalisee": "bebe9.com/doudou-grand-modele-petit-coeur-rose.html",
+          "titre": "Peluche Petit Coeur - sauthon baby deco",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://www.natureetdecouvertes.com/enfant/jouets-eveil/doudous-peluches/peluche-chat-miaou-maman-et-son-bebe-98490420",
+          "url_normalisee": "natureetdecouvertes.com/enfant/jouets-eveil/doudous-peluches/peluche-chat-miaou-maman-et-son-bebe-98490420",
+          "titre": "Peluche chat miaou maman et son bébé",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.kiabi.com/peluche-bebe-sophie-la-girafe-14-cm-multicolore_P778255C2798889",
+          "url_normalisee": "kiabi.com/peluche-bebe-sophie-la-girafe-14-cm-multicolore_p778255c2798889",
+          "titre": "Peluche bébé Sophie la girafe 14 cm Multicolore - Kiabi",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.methodesola.com/peluche-bebe-musicale-eveil-des-tout-petits/",
+          "url_normalisee": "methodesola.com/peluche-bebe-musicale-eveil-des-tout-petits",
+          "titre": "Peluche musicale pour bébé : un outil ludique et éducatif ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://fr.shopping.rakuten.com/s/doudou+peluche+bebe+noukies",
+          "url_normalisee": "fr.shopping.rakuten.com/s/doudou+peluche+bebe+noukies",
+          "titre": "Doudou Peluche Bebe Noukies pas cher",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.ebay.fr/b/Peluches-et-doudous-Doudou-avec-lutins-pour-bebe/148373/bn_60244506",
+          "url_normalisee": "ebay.fr/b/peluches-et-doudous-doudou-avec-lutins-pour-bebe/148373/bn_60244506",
+          "titre": "Peluches et doudous Doudou avec lutins pour bébé",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.cdiscount.com/juniors/r-peluche+marsupilami+bebe.html",
+          "url_normalisee": "cdiscount.com/juniors/r-peluche+marsupilami+bebe.html",
+          "titre": "Peluche Marsupilami bébé",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "page de recherche",
+          "rang_organique": 7
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.carrefour.fr/p/peluche-bebe-musicale-baby-nat-3760011937364",
+          "url_normalisee": "carrefour.fr/p/peluche-bebe-musicale-baby-nat-3760011937364",
+          "titre": "Peluche bébé musicale BABY NAT",
+          "type": "PRODUIT",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.amazon.com/peluche-bebe/s?k=peluche bebe",
+          "url_normalisee": "amazon.com/peluche-bebe/s?k=peluche bebe",
+          "titre": "Peluche Bebe",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "amazon.com (US)",
+          "rang_organique": 9
+        }
+      ]
+    },
+    "coffret naissance": {
+      "updated_at": "2026-09-10",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products x2",
+        "people_also_ask"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 7,
+        "PRODUIT": 0,
+        "ARTICLE": 1,
+        "MARKETPLACE": 0,
+        "AUTRE": 2
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "AUTRE"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://www.vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "url_normalisee": "vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "titre": "Coffrets cadeaux enfant et bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.laperlerevee.com/collections/cadeaux-coffret-bebe-naissance-a-24-mois",
+          "url_normalisee": "laperlerevee.com/collections/cadeaux-coffret-bebe-naissance-a-24-mois",
+          "titre": "Coffret Cadeau de Naissance Personnalisé pour Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.sophielagirafe.fr/fr/29-coffrets-cadeaux",
+          "url_normalisee": "sophielagirafe.fr/fr/29-coffrets-cadeaux",
+          "titre": "Coffrets cadeaux Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.tartine-et-chocolat.com/collections/nos-coffrets-naissance",
+          "url_normalisee": "tartine-et-chocolat.com/collections/nos-coffrets-naissance",
+          "titre": "Nos Coffrets Naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.facebook.com/Kiabi.france/videos/box-de-naissance-le-cadeau-de-naissance-id%C3%A9al-/1855885254890523/",
+          "url_normalisee": "facebook.com/kiabi.france/videos/box-de-naissance-le-cadeau-de-naissance-id%c3%a9al-/1855885254890523",
+          "titre": "Découvrez nos box naissance pour bébé, le cadeau de ...",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo Facebook",
+          "rang_organique": 5
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.bebedeparis.fr/",
+          "url_normalisee": "bebedeparis.fr",
+          "titre": "Bebé de Paris | Paniers bébé et cadeaux de naissance",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 6
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.mustela.fr/collections/coffrets-cadeaux-bebe",
+          "url_normalisee": "mustela.fr/collections/coffrets-cadeaux-bebe",
+          "titre": "Coffrets cadeaux soins bébé et enfant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://victoiredavril.com/coffret-cadeau-naissance/",
+          "url_normalisee": "victoiredavril.com/coffret-cadeau-naissance",
+          "titre": "Coffret cadeau naissance à personnaliser bébé",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "vérifié : landing éditoriale Elementor, 10 H2, aucun prix",
+          "rang_organique": 8
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.atmosphera.com/fr/enfant/univers-bebe/cadeaux-de-naissance.html",
+          "url_normalisee": "atmosphera.com/fr/enfant/univers-bebe/cadeaux-de-naissance.html",
+          "titre": "Cadeaux de naissance bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 15,
+          "positions_brutes": [
+            15
+          ],
+          "url": "http://www.laboiterose.fr/fr/votre-programme-daccompagnement/coffrets-gratuits",
+          "url_normalisee": "laboiterose.fr/fr/votre-programme-daccompagnement/coffrets-gratuits",
+          "titre": "Coffrets gratuits",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "programme de coffrets gratuits",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "coffret cadeau naissance": {
+      "updated_at": "2026-09-10",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products x3",
+        "images",
+        "people_also_ask"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 7,
+        "PRODUIT": 0,
+        "ARTICLE": 1,
+        "MARKETPLACE": 0,
+        "AUTRE": 2
+      },
+      "nb_accueil": 1,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://www.vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "url_normalisee": "vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "titre": "Coffrets cadeaux enfant et bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://www.laperlerevee.com/collections/cadeaux-coffret-bebe-naissance-a-24-mois",
+          "url_normalisee": "laperlerevee.com/collections/cadeaux-coffret-bebe-naissance-a-24-mois",
+          "titre": "Coffret Cadeau de Naissance Personnalisé pour Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.sophielagirafe.fr/fr/29-coffrets-cadeaux",
+          "url_normalisee": "sophielagirafe.fr/fr/29-coffrets-cadeaux",
+          "titre": "Coffrets cadeaux Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.mustela.fr/collections/coffrets-cadeaux-bebe",
+          "url_normalisee": "mustela.fr/collections/coffrets-cadeaux-bebe",
+          "titre": "Coffrets cadeaux soins bébé et enfant",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.bebedeparis.fr/",
+          "url_normalisee": "bebedeparis.fr",
+          "titre": "Bebé de Paris | Paniers bébé et cadeaux de naissance",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 5
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://timouny.fr/categorie-produit/accessoires-et-deco/coffret-cadeau-naissance/",
+          "url_normalisee": "timouny.fr/categorie-produit/accessoires-et-deco/coffret-cadeau-naissance",
+          "titre": "Coffret de naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.facebook.com/Kiabi.france/videos/box-de-naissance-le-cadeau-de-naissance-id%C3%A9al-/1855885254890523/",
+          "url_normalisee": "facebook.com/kiabi.france/videos/box-de-naissance-le-cadeau-de-naissance-id%c3%a9al-/1855885254890523",
+          "titre": "Découvrez nos box naissance pour bébé, le cadeau de ...",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo Facebook",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://victoiredavril.com/coffret-cadeau-naissance/",
+          "url_normalisee": "victoiredavril.com/coffret-cadeau-naissance",
+          "titre": "Coffret cadeau naissance à personnaliser bébé",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "landing éditoriale, aucun prix",
+          "rang_organique": 8
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://lelivrebleu.fr/11-coffret-future-maman",
+          "url_normalisee": "lelivrebleu.fr/11-coffret-future-maman",
+          "titre": "Coffret Future Maman",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 16,
+          "positions_brutes": [
+            16
+          ],
+          "url": "http://fr.pinterest.com/ideas/coffret-bebe/917957762989/",
+          "url_normalisee": "fr.pinterest.com/ideas/coffret-bebe/917957762989",
+          "titre": "Coffret Bebe",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "réseau social",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "cadeau naissance": {
+      "updated_at": "2026-08-10",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products",
+        "people_also_ask"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 6,
+        "PRODUIT": 0,
+        "ARTICLE": 2,
+        "MARKETPLACE": 0,
+        "AUTRE": 2
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "ARTICLE",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "ARTICLE",
+        "COLLECTION",
+        "COLLECTION",
+        "ARTICLE"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://doudouetcompagnie.com/fr/idees-cadeaux-naissance",
+          "url_normalisee": "doudouetcompagnie.com/fr/idees-cadeaux-naissance",
+          "titre": "Idées Cadeaux Naissance : Préparer l'Arrivée de Bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "vérifié : landing hybride, 9 H2 éditoriaux + 42 prix (guide-collection)",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://www.petitpicotin.com/fr/content/94-cadeaux-de-naissance-personnalises",
+          "url_normalisee": "petitpicotin.com/fr/content/94-cadeaux-de-naissance-personnalises",
+          "titre": "Cadeaux de naissance personnalisés. Des idées utiles ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "vérifié : page CMS /content/, aucun prix, guide d'idées",
+          "rang_organique": 2
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance.html",
+          "titre": "Cadeaux de naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.jacadi.fr/idees-cadeaux/naissance",
+          "url_normalisee": "jacadi.fr/idees-cadeaux/naissance",
+          "titre": "Cadeau de Naissance, idées pour fille & garçon",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.rose-et-balthazar.fr/blogs/news/les-10-meilleures-idees-de-cadeaux-de-naissance-originaux-et-ethiques-pour-bebe",
+          "url_normalisee": "rose-et-balthazar.fr/blogs/news/les-10-meilleures-idees-de-cadeaux-de-naissance-originaux-et-ethiques-pour-bebe",
+          "titre": "Le TOP 10 des meilleures idées de cadeaux de naissance ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog top 10",
+          "rang_organique": 5
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "url_normalisee": "vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "titre": "Coffrets cadeaux enfant et bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.facebook.com/LaMaisonDesMaternelles/videos/vous-navez-pas-did%C3%A9es-de-cadeaux-de-naissance-pour-le-petit-dernier-de-vos-amis-/1141675171394046/",
+          "url_normalisee": "facebook.com/lamaisondesmaternelles/videos/vous-navez-pas-did%c3%a9es-de-cadeaux-de-naissance-pour-le-petit-dernier-de-vos-amis-/1141675171394046",
+          "titre": "Vous n'avez pas d'idées de cadeaux de naissance pour le petit ...",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo Facebook",
+          "rang_organique": 7
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.youtube.com/watch?v=d0JuTjzlbRw",
+          "url_normalisee": "youtube.com/watch?v=d0jutjzlbrw",
+          "titre": "The best baby gift ideas - Les Maternelles XXL",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo",
+          "rang_organique": 8
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.larmoiredebebe.com/fr-be/n5786/idee-cadeau-de-naissance-l-armoire-de-bebe/",
+          "url_normalisee": "larmoiredebebe.com/fr-be/n5786/idee-cadeau-de-naissance-l-armoire-de-bebe",
+          "titre": "Idée cadeau de naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "vérifié : listing, 51 boutons panier",
+          "rang_organique": 9
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.kaloo.com/fr/103-cadeau-de-naissance",
+          "url_normalisee": "kaloo.com/fr/103-cadeau-de-naissance",
+          "titre": "Cadeau de naissance pour bébé (fille ou garçon)",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "idee cadeau naissance": {
+      "updated_at": "2026-09-10",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "people_also_ask",
+        "popular_products"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 5,
+        "PRODUIT": 0,
+        "ARTICLE": 3,
+        "MARKETPLACE": 0,
+        "AUTRE": 2
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "ARTICLE"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "ARTICLE",
+        "ARTICLE",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance.html",
+          "titre": "Cadeaux de naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://www.lepetitsouk.fr/c/bebe/cadeaux-de-naissance.html",
+          "url_normalisee": "lepetitsouk.fr/c/bebe/cadeaux-de-naissance.html",
+          "titre": "Idées cadeaux de naissance originaux",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 2
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.petitpicotin.com/fr/content/94-cadeaux-de-naissance-personnalises",
+          "url_normalisee": "petitpicotin.com/fr/content/94-cadeaux-de-naissance-personnalises",
+          "titre": "Cadeaux de naissance personnalisés. Des idées utiles ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "page CMS guide",
+          "rang_organique": 3
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://www.rose-et-balthazar.fr/blogs/news/les-10-meilleures-idees-de-cadeaux-de-naissance-originaux-et-ethiques-pour-bebe",
+          "url_normalisee": "rose-et-balthazar.fr/blogs/news/les-10-meilleures-idees-de-cadeaux-de-naissance-originaux-et-ethiques-pour-bebe",
+          "titre": "Le TOP 10 des meilleures idées de cadeaux de naissance ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog top 10",
+          "rang_organique": 4
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.mapetitechaise.com/269-idees-cadeaux-bebe-personnalises",
+          "url_normalisee": "mapetitechaise.com/269-idees-cadeaux-bebe-personnalises",
+          "titre": "Cadeau bébé : cadeau de naissance personnalisé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.youtube.com/watch?v=d0JuTjzlbRw",
+          "url_normalisee": "youtube.com/watch?v=d0jutjzlbrw",
+          "titre": "The best baby gift ideas - Les Maternelles XXL",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo",
+          "rang_organique": 6
+        },
+        {
+          "position": 9,
+          "positions_brutes": [
+            9
+          ],
+          "url": "http://www.berceaumagique.com/cadeau-bebe.html",
+          "url_normalisee": "berceaumagique.com/cadeau-bebe.html",
+          "titre": "Idées cadeaux bébé : les indispensables naissance, Noël ...",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://tazmarquebordelaise.fr/blogs/infos/10-idees-de-cadeaux-utiles-pour-une-naissance-et-que-les-parents-vont-vraiment-utiliser",
+          "url_normalisee": "tazmarquebordelaise.fr/blogs/infos/10-idees-de-cadeaux-utiles-pour-une-naissance-et-que-les-parents-vont-vraiment-utiliser",
+          "titre": "10 idées de cadeaux naissance utiles (et vraiment utilisés)",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 8
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.taokids.com/cat/bebe/naissance/idees-cadeaux-naissance/zbbnaissidkdo.html",
+          "url_normalisee": "taokids.com/cat/bebe/naissance/idees-cadeaux-naissance/zbbnaissidkdo.html",
+          "titre": "Idées cadeaux naissance pour bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.facebook.com/LaMaisonDesMaternelles/videos/vous-navez-pas-did%C3%A9es-de-cadeaux-de-naissance-pour-le-petit-dernier-de-vos-amis-/1141675171394046/",
+          "url_normalisee": "facebook.com/lamaisondesmaternelles/videos/vous-navez-pas-did%c3%a9es-de-cadeaux-de-naissance-pour-le-petit-dernier-de-vos-amis-/1141675171394046",
+          "titre": "Vous n'avez pas d'idées de cadeaux de naissance pour le petit ...",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo Facebook",
+          "rang_organique": 10
+        }
+      ]
+    },
+    "cadeau naissance garcon": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "people_also_ask",
+        "popular_products",
+        "images"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 6,
+        "PRODUIT": 0,
+        "ARTICLE": 1,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "ARTICLE"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1,
+            5
+          ],
+          "url": "http://www.moulinroty-maboutique.com/cadeaux-de-naissance.html",
+          "url_normalisee": "moulinroty-maboutique.com/cadeaux-de-naissance.html",
+          "titre": "Cadeaux de naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 5",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2,
+            6
+          ],
+          "url": "http://www.little-crevette.fr/130-cadeau-de-naissance-original-garcon",
+          "url_normalisee": "little-crevette.fr/130-cadeau-de-naissance-original-garcon",
+          "titre": "Idée cadeau bébé garçon n°3 : un coffret cadeau naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "vérifié : listing PrestaShop, 66 vignettes produit",
+          "rang_organique": 2
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.petit-bateau.fr/cadeau/nos-selections-cadeaux/idee-cadeau-naissance/",
+          "url_normalisee": "petit-bateau.fr/cadeau/nos-selections-cadeaux/idee-cadeau-naissance",
+          "titre": "Cadeau naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 3
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "url_normalisee": "vertbaudet.com/fr/shop/coffrets-cadeaux",
+          "titre": "Coffrets cadeaux enfant et bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://topette-creation.com/blogs/idees-cadeaux-bebe-1/idee-cadeaux-de-naissance-garcon",
+          "url_normalisee": "topette-creation.com/blogs/idees-cadeaux-bebe-1/idee-cadeaux-de-naissance-garcon",
+          "titre": "Idées cadeaux de naissance garçon",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 5
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://www.cadomaestro.com/54-cadeau-naissance",
+          "url_normalisee": "cadomaestro.com/54-cadeau-naissance",
+          "titre": "Des idées de cadeaux de naissance vraiment originales",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.jacadi.fr/idees-cadeaux/naissance",
+          "url_normalisee": "jacadi.fr/idees-cadeaux/naissance",
+          "titre": "Cadeau de Naissance, idées pour fille & garçon",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.youtube.com/watch?v=ChYIfSx-v0c",
+          "url_normalisee": "youtube.com/watch?v=chyifsx-v0c",
+          "titre": "Cadeaux de Naissance : TOP 10 idées UTILES et originales ...",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "vidéo",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "cadeau naissance filleule": {
+      "updated_at": "2026-10-04",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "people_also_ask",
+        "popular_products",
+        "related_searches"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 0,
+        "PRODUIT": 0,
+        "ARTICLE": 7,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "ARTICLE",
+        "ARTICLE",
+        "ARTICLE"
+      ],
+      "types_top5": [
+        "ARTICLE",
+        "ARTICLE",
+        "ARTICLE",
+        "MARKETPLACE",
+        "ARTICLE"
+      ],
+      "verdict_type_page": "ARTICLE",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://revedeveilleuse.com/blogs/carnet-de-nuit/cadeau-naissance-filleule",
+          "url_normalisee": "revedeveilleuse.com/blogs/carnet-de-nuit/cadeau-naissance-filleule",
+          "titre": "Cadeau naissance filleule : les idées qui marquent vraiment",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 1
+        },
+        {
+          "position": 4,
+          "positions_brutes": [
+            4
+          ],
+          "url": "http://www.corolle.com/fr_FR/cadeau-dun-parrain-pour-une-naissance-offrez-la-tendresse-dun-doudou-corolle.html",
+          "url_normalisee": "corolle.com/fr_fr/cadeau-dun-parrain-pour-une-naissance-offrez-la-tendresse-dun-doudou-corolle.html",
+          "titre": "Cadeau parrain naissance pour filleule et filleul",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "slug éditorial, page derrière anti-bot (non vérifiée)",
+          "rang_organique": 2
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5,
+            8
+          ],
+          "url": "http://www.okaidi.fr/guides/naissance-5/cadeaux-de-naissance-4/cadeau-de-naissance-marraine-le-guide-pour-gater-votre-filleule",
+          "url_normalisee": "okaidi.fr/guides/naissance-5/cadeaux-de-naissance-4/cadeau-de-naissance-marraine-le-guide-pour-gater-votre-filleule",
+          "titre": "Cadeau de Naissance Marraine : Offrez un Souvenir ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "guide, aussi en position 8",
+          "rang_organique": 3
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6,
+            9
+          ],
+          "url": "http://www.amazon.fr/cadeau-filleule/s?k=cadeau filleule",
+          "url_normalisee": "amazon.fr/cadeau-filleule/s?k=cadeau filleule",
+          "titre": "Amazon.fr : Cadeau Filleule",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "aussi en position 9",
+          "rang_organique": 4
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://lepetitpousse.fr/blog/quel-cadeau-offrir-a-son-filleul-idees-cadeaux-naissance-1-an-a-10-ans/",
+          "url_normalisee": "lepetitpousse.fr/blog/quel-cadeau-offrir-a-son-filleul-idees-cadeaux-naissance-1-an-a-10-ans",
+          "titre": "Cadeau filleul : idées pour sa naissance et de 1 an à 10 ans",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 5
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://tadaaz.fr/blog/fr/bapteme/top-10-idees-de-cadeaux-pour-une-filleule/",
+          "url_normalisee": "tadaaz.fr/blog/fr/bapteme/top-10-idees-de-cadeaux-pour-une-filleule",
+          "titre": "Top 10 idées de cadeaux pour un(e) filleul(e) !",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://tendreveilleuse.com/blogs/conseil-veilleuse-sommeil/cadeau-filleule",
+          "url_normalisee": "tendreveilleuse.com/blogs/conseil-veilleuse-sommeil/cadeau-filleule",
+          "titre": "Cadeau filleule : 20 idées par âge, de la naissance à 18 ans",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 7
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://mamanvogue.fr/famille/famille-famille-2/cadeau-naissance-filleule/",
+          "url_normalisee": "mamanvogue.fr/famille/famille-famille-2/cadeau-naissance-filleule",
+          "titre": "Cadeau naissance filleule : idées pour marraine et parrain",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "magazine",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "cadeau naissance original": {
+      "updated_at": "2026-10-06",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products",
+        "people_also_ask"
+      ],
+      "nb_url_organiques_uniques": 8,
+      "comptes": {
+        "COLLECTION": 1,
+        "PRODUIT": 0,
+        "ARTICLE": 5,
+        "MARKETPLACE": 1,
+        "AUTRE": 1
+      },
+      "nb_accueil": 0,
+      "types_positions_1_3": [
+        "ARTICLE",
+        "ARTICLE",
+        "ARTICLE"
+      ],
+      "types_top5": [
+        "ARTICLE",
+        "ARTICLE",
+        "ARTICLE",
+        "COLLECTION",
+        "MARKETPLACE"
+      ],
+      "verdict_type_page": "ARTICLE",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 1,
+          "positions_brutes": [
+            1
+          ],
+          "url": "http://baby-crea.fr/blogs/cadeau-naissance/cadeaux-de-naissance-personnalises-le-guide-ultime-2026",
+          "url_normalisee": "baby-crea.fr/blogs/cadeau-naissance/cadeaux-de-naissance-personnalises-le-guide-ultime-2026",
+          "titre": "cadeau naissance personnalisé 2026 - Baby-crea",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 1
+        },
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://box-originale.com/blog/cadeau-de-naissance-personnalise/",
+          "url_normalisee": "box-originale.com/blog/cadeau-de-naissance-personnalise",
+          "titre": "Cadeau de naissance personnalisé : 10 idées originales pour ...",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 2
+        },
+        {
+          "position": 3,
+          "positions_brutes": [
+            3
+          ],
+          "url": "http://tinidoo.fr/cadeau/cadeau-naissance/cadeau-naissance-original-utile-guide/",
+          "url_normalisee": "tinidoo.fr/cadeau/cadeau-naissance/cadeau-naissance-original-utile-guide",
+          "titre": "Cadeau de Naissance Original & Utile: Le Guide Ultime",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "guide",
+          "rang_organique": 3
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5,
+            9
+          ],
+          "url": "http://www.aubert.com/c/idees-cadeaux-originaux/bons-plans/idees-cadeaux-originaux",
+          "url_normalisee": "aubert.com/c/idees-cadeaux-originaux/bons-plans/idees-cadeaux-originaux",
+          "titre": "Idées cadeaux originaux",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "aussi en position 9",
+          "rang_organique": 4
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6,
+            10
+          ],
+          "url": "http://www.etsy.com/fr/market/cadeau_personnalis%C3%A9_naissance",
+          "url_normalisee": "etsy.com/fr/market/cadeau_personnalis%c3%a9_naissance",
+          "titre": "Cadeau personnalisé naissance",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "aussi en position 10",
+          "rang_organique": 5
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://fr.pinterest.com/ideas/cadeau-de-naissance-original/895246999035/",
+          "url_normalisee": "fr.pinterest.com/ideas/cadeau-de-naissance-original/895246999035",
+          "titre": "Cadeau De Naissance Original",
+          "type": "AUTRE",
+          "accueil": false,
+          "note": "réseau social",
+          "rang_organique": 6
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://trottino.fr/blog/cadeau-naissance-original-et-utile/",
+          "url_normalisee": "trottino.fr/blog/cadeau-naissance-original-et-utile",
+          "titre": "Un cadeau de naissance original et utile pour bébé comblé",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog",
+          "rang_organique": 7
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.bibalou.com/blog/guides-d-achat/cadeau-naissance-original-top-10-des-meilleures-idees.html",
+          "url_normalisee": "bibalou.com/blog/guides-d-achat/cadeau-naissance-original-top-10-des-meilleures-idees.html",
+          "titre": "10 idées de cadeaux de naissance originales et utiles",
+          "type": "ARTICLE",
+          "accueil": false,
+          "note": "blog guide d'achat",
+          "rang_organique": 8
+        }
+      ]
+    },
+    "peluche": {
+      "updated_at": "2026-07-19",
+      "bloc_shopping_popular_products": true,
+      "autres_blocs": [
+        "popular_products x2",
+        "people_also_ask",
+        "images"
+      ],
+      "nb_url_organiques_uniques": 10,
+      "comptes": {
+        "COLLECTION": 9,
+        "PRODUIT": 0,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "nb_accueil": 3,
+      "types_positions_1_3": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION"
+      ],
+      "types_top5": [
+        "COLLECTION",
+        "COLLECTION",
+        "COLLECTION",
+        "MARKETPLACE",
+        "COLLECTION"
+      ],
+      "verdict_type_page": "COLLECTION",
+      "verdict_egalite_top5": false,
+      "resultats": [
+        {
+          "position": 2,
+          "positions_brutes": [
+            2
+          ],
+          "url": "http://doudouetcompagnie.com/fr/catalogue/peluches",
+          "url_normalisee": "doudouetcompagnie.com/fr/catalogue/peluches",
+          "titre": "Peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 1
+        },
+        {
+          "position": 5,
+          "positions_brutes": [
+            5
+          ],
+          "url": "http://peluche.fr/",
+          "url_normalisee": "peluche.fr",
+          "titre": "Peluche.fr: Peluche bébé et enfant des plus grandes marques",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 2
+        },
+        {
+          "position": 6,
+          "positions_brutes": [
+            6
+          ],
+          "url": "http://histoiredours.com/",
+          "url_normalisee": "histoiredours.com",
+          "titre": "Histoire d'Ours - Un large choix de peluches à la vente, aux ...",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 3
+        },
+        {
+          "position": 7,
+          "positions_brutes": [
+            7
+          ],
+          "url": "http://www.amazon.fr/peluche/s?k=peluche",
+          "url_normalisee": "amazon.fr/peluche/s?k=peluche",
+          "titre": "Amazon.fr : Peluche",
+          "type": "MARKETPLACE",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 4
+        },
+        {
+          "position": 8,
+          "positions_brutes": [
+            8
+          ],
+          "url": "http://www.moulinroty-maboutique.com/pour-les-plus-grands/les-compagnons/peluches.html",
+          "url_normalisee": "moulinroty-maboutique.com/pour-les-plus-grands/les-compagnons/peluches.html",
+          "titre": "Peluches",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 5
+        },
+        {
+          "position": 10,
+          "positions_brutes": [
+            10
+          ],
+          "url": "http://www.bonpoint.com/collections/peluches-doudous-naissance-1",
+          "url_normalisee": "bonpoint.com/collections/peluches-doudous-naissance-1",
+          "titre": "Peluches, Doudous - Naissance",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 6
+        },
+        {
+          "position": 11,
+          "positions_brutes": [
+            11
+          ],
+          "url": "http://doudouetcompagnie.com/",
+          "url_normalisee": "doudouetcompagnie.com",
+          "titre": "Bienvenue sur le site officiel de Doudou et Compagnie",
+          "type": "COLLECTION",
+          "accueil": true,
+          "note": "page d'accueil",
+          "rang_organique": 7
+        },
+        {
+          "position": 12,
+          "positions_brutes": [
+            12
+          ],
+          "url": "http://www.joueclub.fr/nos-univers/peluche.html",
+          "url_normalisee": "joueclub.fr/nos-univers/peluche.html",
+          "titre": "PELUCHE - JouéClub, spécialiste des jeux et jouets pour ...",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 8
+        },
+        {
+          "position": 13,
+          "positions_brutes": [
+            13
+          ],
+          "url": "http://www.aubert.com/c/2908/produits/eveil/peluches/peluches",
+          "url_normalisee": "aubert.com/c/2908/produits/eveil/peluches/peluches",
+          "titre": "Peluches pour bébé",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 9
+        },
+        {
+          "position": 14,
+          "positions_brutes": [
+            14
+          ],
+          "url": "http://www.vertbaudet.fr/jouet/premier-age/peluches.htm",
+          "url_normalisee": "vertbaudet.fr/jouet/premier-age/peluches.htm",
+          "titre": "Peluche bébé - Peluche enfant fille & garçon sur vertbaudet.fr",
+          "type": "COLLECTION",
+          "accueil": false,
+          "note": "",
+          "rang_organique": 10
+        }
+      ]
+    }
+  },
+  "recoupement": {
+    "G1": {
+      "mots_cles": [
+        "doudou",
+        "doudou bebe",
+        "doudou naissance",
+        "doudou bebe garcon"
+      ],
+      "paires": [
+        {
+          "a": "doudou",
+          "b": "doudou bebe",
+          "urls_communes": 4,
+          "lecture": "même intention, une seule page",
+          "liste": [
+            "doudouetcompagnie.com",
+            "kaloo.com/fr/110-doudou",
+            "moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+            "vertbaudet.fr/jouet/premier-age/doudous.htm"
+          ],
+          "domaines_communs": 6,
+          "liste_domaines": [
+            "doudouetcompagnie.com",
+            "histoiredours.com",
+            "kaloo.com",
+            "moulinroty-maboutique.com",
+            "vertbaudet.fr",
+            "youtube.com"
+          ]
+        },
+        {
+          "a": "doudou",
+          "b": "doudou naissance",
+          "urls_communes": 4,
+          "lecture": "même intention, une seule page",
+          "liste": [
+            "doudouetcompagnie.com",
+            "kaloo.com/fr/110-doudou",
+            "moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+            "vertbaudet.fr/jouet/premier-age/doudous.htm"
+          ],
+          "domaines_communs": 4,
+          "liste_domaines": [
+            "doudouetcompagnie.com",
+            "kaloo.com",
+            "moulinroty-maboutique.com",
+            "vertbaudet.fr"
+          ]
+        },
+        {
+          "a": "doudou",
+          "b": "doudou bebe garcon",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "vertbaudet.fr"
+          ]
+        },
+        {
+          "a": "doudou bebe",
+          "b": "doudou naissance",
+          "urls_communes": 6,
+          "lecture": "même intention, une seule page",
+          "liste": [
+            "bebe9.com/eveil/peluches/doudou.html",
+            "doudouetcompagnie.com",
+            "doudouetcompagnie.com/fr/catalogue/doudou-plat",
+            "kaloo.com/fr/110-doudou",
+            "moulinroty-maboutique.com/cadeaux-de-naissance/doudous.html",
+            "vertbaudet.fr/jouet/premier-age/doudous.htm"
+          ],
+          "domaines_communs": 5,
+          "liste_domaines": [
+            "bebe9.com",
+            "doudouetcompagnie.com",
+            "kaloo.com",
+            "moulinroty-maboutique.com",
+            "vertbaudet.fr"
+          ]
+        },
+        {
+          "a": "doudou bebe",
+          "b": "doudou bebe garcon",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "vertbaudet.fr"
+          ]
+        },
+        {
+          "a": "doudou naissance",
+          "b": "doudou bebe garcon",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "bonpoint.com",
+            "vertbaudet.fr"
+          ]
+        }
+      ]
+    },
+    "G2": {
+      "mots_cles": [
+        "ours en peluche",
+        "peluche en ours",
+        "nounours",
+        "ours doudou"
+      ],
+      "paires": [
+        {
+          "a": "ours en peluche",
+          "b": "peluche en ours",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "pinterest.com/peluche_boutiques/ours-en-peluche"
+          ],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "la-pelucherie.com",
+            "pinterest.com"
+          ]
+        },
+        {
+          "a": "ours en peluche",
+          "b": "nounours",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "histoiredours.com"
+          ]
+        },
+        {
+          "a": "ours en peluche",
+          "b": "ours doudou",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 3,
+          "liste_domaines": [
+            "doudouetcompagnie.com",
+            "histoiredours.com",
+            "teddymix.com"
+          ]
+        },
+        {
+          "a": "peluche en ours",
+          "b": "nounours",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "peluche en ours",
+          "b": "ours doudou",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "millepeluches.fr/collections/ours"
+          ],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "millepeluches.fr"
+          ]
+        },
+        {
+          "a": "nounours",
+          "b": "ours doudou",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "histoiredours.com"
+          ]
+        }
+      ]
+    },
+    "G3": {
+      "mots_cles": [
+        "doudou lapin",
+        "lapin doudou",
+        "lapin peluche",
+        "doudou lapin rose"
+      ],
+      "paires": [
+        {
+          "a": "doudou lapin",
+          "b": "lapin doudou",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "cherchons.com/dossier/doudou-lapin.html"
+          ],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "cherchons.com",
+            "kaloo.com"
+          ]
+        },
+        {
+          "a": "doudou lapin",
+          "b": "lapin peluche",
+          "urls_communes": 2,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "doudouetcompagnie.com/fr/catalogue/lapin",
+            "histoiredours.com/fr/catalogue/les-lapins"
+          ],
+          "domaines_communs": 3,
+          "liste_domaines": [
+            "doudouetcompagnie.com",
+            "histoiredours.com",
+            "youtube.com"
+          ]
+        },
+        {
+          "a": "doudou lapin",
+          "b": "doudou lapin rose",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 3,
+          "liste_domaines": [
+            "amazon.fr",
+            "doudouetcompagnie.com",
+            "kaloo.com"
+          ]
+        },
+        {
+          "a": "lapin doudou",
+          "b": "lapin peluche",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "lapin doudou",
+          "b": "doudou lapin rose",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "doudoumalin.com/produit-294709-doudou_et_compagnie_lapin_etoi.html"
+          ],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "doudoumalin.com",
+            "kaloo.com"
+          ]
+        },
+        {
+          "a": "lapin peluche",
+          "b": "doudou lapin rose",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "doudouetcompagnie.com",
+            "mailou-tradition.com"
+          ]
+        }
+      ]
+    },
+    "G4": {
+      "mots_cles": [
+        "doudou plat",
+        "doudou lange"
+      ],
+      "paires": [
+        {
+          "a": "doudou plat",
+          "b": "doudou lange",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        }
+      ]
+    },
+    "G5": {
+      "mots_cles": [
+        "coffret naissance",
+        "coffret cadeau naissance",
+        "cadeau naissance",
+        "idee cadeau naissance",
+        "cadeau naissance garcon",
+        "cadeau naissance filleule",
+        "cadeau naissance original"
+      ],
+      "paires": [
+        {
+          "a": "coffret naissance",
+          "b": "coffret cadeau naissance",
+          "urls_communes": 7,
+          "lecture": "même intention, une seule page",
+          "liste": [
+            "bebedeparis.fr",
+            "facebook.com/kiabi.france/videos/box-de-naissance-le-cadeau-de-naissance-id%c3%a9al-/1855885254890523",
+            "laperlerevee.com/collections/cadeaux-coffret-bebe-naissance-a-24-mois",
+            "mustela.fr/collections/coffrets-cadeaux-bebe",
+            "sophielagirafe.fr/fr/29-coffrets-cadeaux",
+            "vertbaudet.com/fr/shop/coffrets-cadeaux",
+            "victoiredavril.com/coffret-cadeau-naissance"
+          ],
+          "domaines_communs": 7,
+          "liste_domaines": [
+            "bebedeparis.fr",
+            "facebook.com",
+            "laperlerevee.com",
+            "mustela.fr",
+            "sophielagirafe.fr",
+            "vertbaudet.com",
+            "victoiredavril.com"
+          ]
+        },
+        {
+          "a": "coffret naissance",
+          "b": "cadeau naissance",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "vertbaudet.com/fr/shop/coffrets-cadeaux"
+          ],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "facebook.com",
+            "vertbaudet.com"
+          ]
+        },
+        {
+          "a": "coffret naissance",
+          "b": "idee cadeau naissance",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "facebook.com"
+          ]
+        },
+        {
+          "a": "coffret naissance",
+          "b": "cadeau naissance garcon",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "vertbaudet.com/fr/shop/coffrets-cadeaux"
+          ],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "vertbaudet.com"
+          ]
+        },
+        {
+          "a": "coffret naissance",
+          "b": "cadeau naissance filleule",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "coffret naissance",
+          "b": "cadeau naissance original",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "coffret cadeau naissance",
+          "b": "cadeau naissance",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "vertbaudet.com/fr/shop/coffrets-cadeaux"
+          ],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "facebook.com",
+            "vertbaudet.com"
+          ]
+        },
+        {
+          "a": "coffret cadeau naissance",
+          "b": "idee cadeau naissance",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "facebook.com"
+          ]
+        },
+        {
+          "a": "coffret cadeau naissance",
+          "b": "cadeau naissance garcon",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "vertbaudet.com/fr/shop/coffrets-cadeaux"
+          ],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "vertbaudet.com"
+          ]
+        },
+        {
+          "a": "coffret cadeau naissance",
+          "b": "cadeau naissance filleule",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "coffret cadeau naissance",
+          "b": "cadeau naissance original",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "fr.pinterest.com"
+          ]
+        },
+        {
+          "a": "cadeau naissance",
+          "b": "idee cadeau naissance",
+          "urls_communes": 5,
+          "lecture": "même intention, une seule page",
+          "liste": [
+            "facebook.com/lamaisondesmaternelles/videos/vous-navez-pas-did%c3%a9es-de-cadeaux-de-naissance-pour-le-petit-dernier-de-vos-amis-/1141675171394046",
+            "moulinroty-maboutique.com/cadeaux-de-naissance.html",
+            "petitpicotin.com/fr/content/94-cadeaux-de-naissance-personnalises",
+            "rose-et-balthazar.fr/blogs/news/les-10-meilleures-idees-de-cadeaux-de-naissance-originaux-et-ethiques-pour-bebe",
+            "youtube.com/watch?v=d0jutjzlbrw"
+          ],
+          "domaines_communs": 5,
+          "liste_domaines": [
+            "facebook.com",
+            "moulinroty-maboutique.com",
+            "petitpicotin.com",
+            "rose-et-balthazar.fr",
+            "youtube.com"
+          ]
+        },
+        {
+          "a": "cadeau naissance",
+          "b": "cadeau naissance garcon",
+          "urls_communes": 3,
+          "lecture": "à trancher",
+          "liste": [
+            "jacadi.fr/idees-cadeaux/naissance",
+            "moulinroty-maboutique.com/cadeaux-de-naissance.html",
+            "vertbaudet.com/fr/shop/coffrets-cadeaux"
+          ],
+          "domaines_communs": 4,
+          "liste_domaines": [
+            "jacadi.fr",
+            "moulinroty-maboutique.com",
+            "vertbaudet.com",
+            "youtube.com"
+          ]
+        },
+        {
+          "a": "cadeau naissance",
+          "b": "cadeau naissance filleule",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "cadeau naissance",
+          "b": "cadeau naissance original",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "idee cadeau naissance",
+          "b": "cadeau naissance garcon",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "moulinroty-maboutique.com/cadeaux-de-naissance.html"
+          ],
+          "domaines_communs": 2,
+          "liste_domaines": [
+            "moulinroty-maboutique.com",
+            "youtube.com"
+          ]
+        },
+        {
+          "a": "idee cadeau naissance",
+          "b": "cadeau naissance filleule",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "idee cadeau naissance",
+          "b": "cadeau naissance original",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "cadeau naissance garcon",
+          "b": "cadeau naissance filleule",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "cadeau naissance garcon",
+          "b": "cadeau naissance original",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "cadeau naissance filleule",
+          "b": "cadeau naissance original",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        }
+      ]
+    },
+    "G6": {
+      "mots_cles": [
+        "peluche bebe",
+        "peluche",
+        "doudou bebe"
+      ],
+      "paires": [
+        {
+          "a": "peluche bebe",
+          "b": "peluche",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 0,
+          "liste_domaines": []
+        },
+        {
+          "a": "peluche bebe",
+          "b": "doudou bebe",
+          "urls_communes": 0,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [],
+          "domaines_communs": 1,
+          "liste_domaines": [
+            "bebe9.com"
+          ]
+        },
+        {
+          "a": "peluche",
+          "b": "doudou bebe",
+          "urls_communes": 1,
+          "lecture": "intentions différentes, pages séparées",
+          "liste": [
+            "doudouetcompagnie.com"
+          ],
+          "domaines_communs": 4,
+          "liste_domaines": [
+            "doudouetcompagnie.com",
+            "histoiredours.com",
+            "moulinroty-maboutique.com",
+            "vertbaudet.fr"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -34,7 +34,7 @@ Hors mission, même si rentable : peluches de licence, peluches géantes de fêt
 | Vérité de l'information | avis, notes ou témoignages inventés ; matière ou origine embellies ; superlatif non prouvé | fiches alignées sur les données fournisseur ; absence d'avis assumée au lancement |
 | Refus de la pression fabriquée | compte à rebours, « plus que X en stock » non vérifié, prix barré fictif | aucune urgence artificielle ; promotions à date de fin réelle |
 | Transparence sur la transaction | masquer le dropshipping, annoncer un délai non tenable, dissimuler des frais | délai réel avant achat, préparation expliquée en page Livraison et FAQ |
-| **Sécurité jouet prouvée** | lister un doudou sans certificat CE + EN 71 transmis par le fournisseur ; afficher un âge plus bas que celui du certificat | âge minimum, norme et matière sur chaque fiche ; page « Sécurité de nos doudous » |
+| **Sécurité jouet prouvée** | lister un doudou sans certificat CE + EN 71 transmis par le fournisseur ; lister un modèle marqué « 3+ » ou « ne convient pas aux moins de 36 mois » ; afficher toute restriction ou recommandation d'âge (DGCCRF, fiche peluches du 27/10/2025 : une peluche se fait pour tous les âges) | « Dès la naissance », norme et matière sur chaque fiche ; page « Sécurité de nos doudous » |
 | **Le double prévu** | vendre un modèle que le fournisseur ne peut pas réassortir à l'identique ; laisser une famille sans solution le jour où le doudou se perd | chaque doudou proposé seul ou en double identique (maison et crèche) ; le même modèle reste commandable |
 
 Tests de la valeur 5 : refus (écarte les modèles sans réassort), inverse (un vendeur de modèles uniques peut revendiquer le contraire), coût (stock ou fournisseur stable, deux unités à préparer), trace (choix « en double » sur chaque fiche). Test de coût de la valeur 4 : elle écarte les fournisseurs AliExpress les moins chers qui ne fournissent pas de certificat, et elle peut retarder un lancement.
@@ -93,7 +93,7 @@ Relevé terrain du 11/10 : `Persona — relevé terrain.md` (10 fils de forums e
 
 | Objection | Réponse prévue |
 |---|---|
-| Est-ce que c'est sûr pour un bébé ? | bloc « Sa preuve » : norme CE et EN 71, âge du certificat, conseils de couchage (maquette, déjà en place) |
+| Est-ce que c'est sûr pour un bébé ? | bloc « Sa preuve » : norme CE et EN 71, « testé dès la naissance », conseils de couchage (maquette, déjà en place) |
 | Et s'il le perd ? | proposer le même doudou en double (valeur 5), réassort du modèle |
 | Pourquoi pas une marque connue ? | preuve écrite sur chaque fiche, photos et dimensions exactes, lot double à prix juste |
 | Il sera comme sur la photo ? | dimensions mesurées et photos du produit réel, pas de rendu embelli |
@@ -114,11 +114,18 @@ Niveau 3, **solution aware** : elle sait ce qu'est un doudou et le cherche ; mar
 
 ## 4. Offre (entrée pour `offres.md`, non arrêtée ici)
 
+> [!note] Décision de Raji du 16/10
+> Doudous plats en gaze vendus **29,90 €** ; ligne **doudou personnalisé au prénom** (lapin, lion, panda, oie), non retournable (art. L221-28, affiché avant l'achat). Ours, éléphant, renard, koala reportés : rien de conforme sur AliExpress au prix. Détail : `Sourcing SEO, relevé du 15-10.md`.
+
 Pistes issues du terrain : doudou seul ; **lot de deux identiques** (maison et crèche) ; coffret naissance B à 102,90 € (doudou, plaid bébé, lange, carte), coefficient ×4,19 (voir `Sourcing — tableau produits`). Aucune urgence ni rareté.
+
+**Décisions de Raji du 11/10 (maquette v2)** :
+- **Livraison toujours offerte** : affichée comme telle, sans seuil ni barre de progression.
+- **« En double »** : le deuxième doudou identique avec un **petit avantage réel et permanent** (montant à fixer au prix final, par exemple 5 € de moins sur le second), jamais de prix barré fictif.
 
 ## 5. Preuve
 
-Ce qui crée la confiance dans cette niche : certificat CE + EN 71 visible, âge écrit, dimensions mesurées, photos du produit réel, colis soigné. Pas d'avis au lancement (aucun avis inventé).
+Ce qui crée la confiance dans cette niche : certificat CE + EN 71 visible, « dès la naissance » écrit, dimensions mesurées, photos du produit réel, colis soigné. Pas d'avis au lancement (aucun avis inventé).
 
 ## 6. SEO
 

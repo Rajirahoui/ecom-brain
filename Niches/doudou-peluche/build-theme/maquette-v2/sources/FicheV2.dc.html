@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Calinuage v2, fiche</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+@view-transition{navigation:auto}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.pdp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.nav{display:flex;gap:28px;align-items:center;font-weight:700;font-size:15px}
+.burger{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:999px;font-weight:800;font-size:17px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(39,52,68,.16)}
+.btn:active{transform:scale(.97)}
+.card{border-radius:28px;overflow:hidden}
+.photo{width:100%;height:100%;object-fit:cover;display:block}
+.stage{view-transition-name:doudou-photo}
+.fade{animation:fadein .45s ease both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes drift{0%{transform:translateX(-24px)}50%{transform:translateX(24px)}100%{transform:translateX(-24px)}}
+@keyframes fly{0%{opacity:1;transform:translate(0,0) scale(1)}70%{opacity:1;transform:translate(30vw,-70vh) scale(.5)}100%{opacity:0;transform:translate(32vw,-74vh) scale(.2)}}
+@keyframes bump{0%,100%{transform:scale(1)}40%{transform:scale(1.35)}70%{transform:scale(.9)}}
+@keyframes slidein{from{transform:translateX(100%)}to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.floaty{animation:float 6s ease-in-out infinite}
+.cloud{animation:drift 20s ease-in-out infinite}
+.flyer{position:fixed;left:30%;bottom:30%;z-index:60;animation:fly .9s cubic-bezier(.5,0,.3,1) forwards;pointer-events:none}
+.bump{animation:bump .6s ease .75s}
+.drawer{animation:slidein .45s cubic-bezier(.2,.8,.2,1) .7s both}
+.veil{animation:fadein .4s ease .7s both}
+.reveal{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+.acc-body{display:grid;transition:grid-template-rows .35s ease}
+.opt{transition:border-color .2s ease,background .2s ease}
+.sticky-m{display:none}
+@media (prefers-reduced-motion: reduce){.floaty,.cloud,.flyer,.bump,.drawer,.veil,.reveal,.fade{animation:none}.btn,.acc-body,.opt{transition:none}}
+@media (max-width:820px){
+.cn{font-size:16px}.wrap{padding:0 20px}
+.pdp,.split{grid-template-columns:minmax(0,1fr);gap:28px}
+.g3{grid-template-columns:minmax(0,1fr)}
+.nav{display:none}.burger{display:inline-flex}
+.title{font-size:34px !important}
+.sticky-m{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50}
+.cn{padding-bottom:84px}
+}
+</style>
+</helmet>
+<div class="cn" style="background: #FBF8F2; color: #273444">
+
+<div style="background: #3D6A8E; color: #ffffff; font-size: 14px; font-weight: 700; text-align: center; padding: 10px 16px">Livraison offerte · Retours sous 14 jours · Norme CE et EN 71 indiquée sur chaque fiche</div>
+
+<header style="background: #FBF8F2; position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #E3DDD2">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 16px">
+<a href="AccueilV2.dc.html" style="display: flex; align-items: center; gap: 10px" aria-label="Calinuage, accueil">
+<svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="#CFE3F2" stroke="#3D6A8E" stroke-width="2"></path></svg>
+<span class="serif" style="font-size: 28px; font-weight: 600">Calinuage</span>
+</a>
+<nav class="nav" aria-label="Menu principal"><a href="CollectionV2.dc.html">Doudous</a><a href="CollectionV2.dc.html">Peluches</a><a href="CoffretV2.dc.html">Coffrets naissance</a><a href="SecuriteV2.dc.html">Sécurité</a><a href="AideV2.dc.html">Aide</a></nav>
+<div style="display: flex; gap: 6px; align-items: center">
+<button aria-label="Panier, {{cartCount}} article" onClick="{{openCart}}" style="position: relative; width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+<sc-if value="{{hasCart}}" hint-placeholder-val="{{ false }}"><span class="bump" style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 999px; background: #3D6A8E; color: #ffffff; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center">{{cartCount}}</span></sc-if>
+</button>
+<button class="burger" aria-label="Ouvrir le menu" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+</div>
+</header>
+
+<div class="wrap" style="padding-top: 20px; font-size: 14px; opacity: .75"><a href="AccueilV2.dc.html">Accueil</a> / <a href="CollectionV2.dc.html">Doudous</a> / Nuage, l'ourson</div>
+
+<section class="wrap pdp" style="padding-top: 24px; padding-bottom: 72px">
+<div style="display: flex; flex-direction: column; gap: 14px; position: sticky; top: 100px">
+<div class="card stage" style="position: relative; aspect-ratio: 1 / 1; background: #EAF3FA; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{viewIllu}}" hint-placeholder-val="{{ true }}">
+<svg class="cloud" style="position: absolute; top: 34px; left: 30px; opacity: .9" width="150" height="58" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<svg class="floaty fade" width="64%" viewBox="0 0 200 200" role="img" aria-label="Illustration de Nuage, l'ourson, coloris {{color.name}}">
+<circle cx="58" cy="52" r="22" fill="{{color.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{color.fill}}"></circle>
+<circle cx="58" cy="52" r="11" fill="#F8F0E4"></circle><circle cx="142" cy="52" r="11" fill="#F8F0E4"></circle>
+<ellipse cx="100" cy="150" rx="56" ry="44" fill="{{color.fill}}"></ellipse>
+<ellipse cx="100" cy="156" rx="30" ry="26" fill="#F8F0E4"></ellipse>
+<circle cx="100" cy="88" r="52" fill="{{color.fill}}"></circle>
+<ellipse cx="100" cy="104" rx="22" ry="17" fill="#F8F0E4"></ellipse>
+<circle cx="82" cy="82" r="5" fill="#273444"></circle><circle cx="118" cy="82" r="5" fill="#273444"></circle>
+<ellipse cx="100" cy="98" rx="7" ry="5" fill="#273444"></ellipse>
+<path d="M93 108q7 6 14 0" stroke="#273444" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<circle cx="72" cy="98" r="7" fill="#F6CFC6"></circle><circle cx="128" cy="98" r="7" fill="#F6CFC6"></circle>
+<path d="M78 138q22 14 44 0" stroke="#CFE3F2" stroke-width="8" fill="none" stroke-linecap="round"></path>
+</svg>
+</sc-if>
+<sc-if value="{{viewPhoto}}" hint-placeholder-val="{{ false }}"><img class="photo fade" src="{{viewImg}}" alt="{{viewAlt}}"></sc-if>
+<sc-if value="{{viewSize}}" hint-placeholder-val="{{ false }}">
+<div class="fade" style="display: flex; flex-direction: column; align-items: center; gap: 18px; width: 80%">
+<div style="display: flex; align-items: flex-end; gap: 22px">
+<svg width="170" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="{{color.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{color.fill}}"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="{{color.fill}}"></ellipse><circle cx="100" cy="88" r="52" fill="{{color.fill}}"></circle><circle cx="82" cy="82" r="5" fill="#273444"></circle><circle cx="118" cy="82" r="5" fill="#273444"></circle></svg>
+<svg width="34" height="200" viewBox="0 0 34 200" aria-hidden="true"><rect x="10" y="0" width="14" height="200" rx="4" fill="#ffffff" stroke="#3D6A8E" stroke-width="2"></rect><path d="M10 20h8M10 60h8M10 100h8M10 140h8M10 180h8" stroke="#3D6A8E" stroke-width="2"></path></svg>
+</div>
+<strong style="font-size: 18px">[hauteur fabricant] cm de haut</strong>
+<span style="font-size: 15px; text-align: center">Assez petit pour tenir dans un sac de crèche, assez grand pour un vrai câlin.</span>
+</div>
+</sc-if>
+<span style="position: absolute; bottom: 16px; left: 16px; background: #ffffff; font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px">{{view.label}}</span>
+</div>
+<div class="thumbs">
+<sc-for list="{{views}}" as="v" hint-placeholder-count="4">
+<button aria-label="Voir : {{v.label}}" aria-pressed="{{v.on}}" onClick="{{v.pick}}" class="opt" style="aspect-ratio: 1 / 1; border-radius: 18px; border: 3px solid {{v.ring}}; background: {{v.bg}}; cursor: pointer; font-family: inherit; font-size: 12px; font-weight: 800; color: #273444; padding: 6px">{{v.label}}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 22px">
+<span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px">Dès la naissance · Norme CE et EN 71</span>
+<h1 class="serif title" style="font-size: 46px; line-height: 1.08; margin: 0; font-weight: 600">Nuage, l'ourson tout doux</h1>
+<p style="margin: 0; font-size: 18px">Un petit ourson à serrer fort pour s'endormir, avec une frimousse qui rassure dès le premier câlin.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 700">
+<sc-for list="{{benefits}}" as="b" hint-placeholder-count="3"><li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{{b}}</li></sc-for>
+</ul>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 15px">Coloris : {{color.name}}</strong>
+<div style="display: flex; gap: 12px">
+<sc-for list="{{colors}}" as="c" hint-placeholder-count="3">
+<button aria-label="Coloris {{c.name}}" aria-pressed="{{c.on}}" onClick="{{c.pick}}" class="opt" style="width: 46px; height: 46px; border-radius: 50%; background: {{c.fill}}; border: 3px solid #ffffff; box-shadow: 0 0 0 2px {{c.ring}}; cursor: pointer"></button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px" role="radiogroup" aria-label="Formule">
+<strong style="font-size: 15px">Formule</strong>
+<sc-for list="{{packs}}" as="k" hint-placeholder-count="2">
+<button role="radio" aria-checked="{{k.on}}" onClick="{{k.pick}}" class="opt" style="display: flex; align-items: center; gap: 14px; text-align: left; background: {{k.bg}}; border: 2px solid {{k.ring}}; border-radius: 20px; padding: 16px 18px; cursor: pointer; font-family: inherit; color: #273444">
+<span style="flex: none; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #3D6A8E; display: flex; align-items: center; justify-content: center"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{k.dot}}"></span></span>
+<span style="flex: 1; display: flex; flex-direction: column"><strong style="font-size: 16px">{{k.title}}</strong><span style="font-size: 14px; opacity: .8">{{k.sub}}</span></span>
+<strong style="font-size: 17px">{{k.price}}</strong>
+</button>
+</sc-for>
+</div>
+
+<p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px"><strong>Attention :</strong> dès la naissance. [Avertissements du fabricant, recopiés de l'étiquette.] Fabricant et responsable dans l'UE indiqués ci-dessous.</p>
+<div style="display: flex; gap: 12px; align-items: stretch">
+<div style="display: flex; align-items: center; border: 2px solid #E3DDD2; border-radius: 999px; background: #ffffff">
+<button aria-label="Retirer un" onClick="{{minus}}" style="width: 48px; height: 52px; border: 0; background: transparent; font-size: 22px; cursor: pointer; color: #273444">−</button>
+<span style="min-width: 26px; text-align: center; font-weight: 800" aria-live="polite">{{qty}}</span>
+<button aria-label="Ajouter un" onClick="{{plus}}" style="width: 48px; height: 52px; border: 0; background: transparent; font-size: 22px; cursor: pointer; color: #273444">+</button>
+</div>
+<button class="btn" onClick="{{add}}" style="flex: 1; background: #3D6A8E; color: #ffffff">Ajouter au panier · {{packPrice}}</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
+<span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte : [délai constaté, préparation + acheminement]</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
+</div>
+
+<div class="card" style="background: #CFE3F2; padding: 18px 20px; display: flex; gap: 16px; align-items: center">
+<svg width="64" height="48" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="#EAF3FA"></rect><circle cx="46" cy="18" r="10" fill="#EADBC6"></circle></svg>
+<div style="flex: 1; display: flex; flex-direction: column"><strong>Offrez-le en coffret naissance</strong><span style="font-size: 14px">Avec le plaid bébé assorti et votre carte, + [PRIX] €</span></div>
+<button onClick="{{toggleGift}}" aria-pressed="{{gift}}" class="opt" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #273444; background: {{giftBg}}; color: {{giftInk}}; font-family: inherit; font-weight: 800; cursor: pointer">{{giftLabel}}</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{acc}}" as="a" hint-placeholder-count="4">
+<div style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+<button onClick="{{a.toggle}}" aria-expanded="{{a.open}}" style="width: 100%; min-height: 56px; display: flex; justify-content: space-between; align-items: center; background: transparent; border: 0; font-family: inherit; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer; padding: 0; text-align: left">{{a.title}}<span style="font-size: 22px; color: #3D6A8E">{{a.sign}}</span></button>
+<div class="acc-body" style="grid-template-rows: {{a.rows}}"><div style="overflow: hidden"><p style="margin: 0 0 16px; font-size: 15px">{{a.body}}</p></div></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #EAF3FA">
+<div class="wrap split" style="padding-top: 72px; padding-bottom: 72px; align-items: center">
+<div class="card reveal" style="aspect-ratio: 1 / 1"><img class="photo" src="{{img.double}}" alt="Deux doudous ourson identiques, l'un sur l'oreiller du lit, l'autre dans un petit sac à dos" loading="lazy"></div>
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-weight: 800; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: #3D6A8E">Prévu en double</p>
+<h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">Un pour la maison, son jumeau pour la crèche</h2>
+<p style="margin: 0; font-size: 18px">Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais.</p>
+<button class="btn" onClick="{{pickDouble}}" style="align-self: flex-start; background: #3D6A8E; color: #ffffff">Le prendre en double</button>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff">
+<div class="wrap" style="padding-top: 72px; padding-bottom: 72px">
+<div class="reveal" style="margin-bottom: 32px">
+<p style="margin: 0 0 8px; font-weight: 800; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: #3D6A8E">Sa preuve</p>
+<h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">Ce que nous avons vérifié avant de le vendre</h2>
+</div>
+<div class="g3">
+<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Norme CE et EN 71</strong><span>Certificat du fabricant : [référence du certificat]. Consultable sur demande.</span></div>
+<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Dès la naissance</strong><span>Testé pour tous les âges. Un modèle marqué 3 ans et plus n'entre pas chez nous.</span></div>
+<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Matière et taille</strong><span>[composition et dimensions du fabricant, mot pour mot].</span></div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 32px">
+<div class="split">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 800; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: #3D6A8E">Questions fréquentes</p><h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">On vous répond</h2></div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{faq}}" as="f" hint-placeholder-count="4">
+<div style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+<button onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: transparent; border: 0; font-family: inherit; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer; padding: 0; text-align: left">{{f.q}}<span style="flex: none; font-size: 22px; color: #3D6A8E">{{f.sign}}</span></button>
+<div class="acc-body" style="grid-template-rows: {{f.rows}}"><div style="overflow: hidden"><p style="margin: 0 0 16px; font-size: 15px">{{f.a}}</p></div></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 56px; padding-bottom: 96px">
+<div class="card reveal" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 40px; display: flex; flex-direction: column; gap: 12px">
+<h2 class="serif" style="font-size: 32px; margin: 0; font-weight: 600">Avis des parents</h2>
+<p style="margin: 0; font-size: 17px">Nuage vient d'arriver chez nous. Les premiers avis apparaîtront ici après les premières livraisons, tels qu'ils nous sont envoyés.</p>
+</div>
+</section>
+
+<footer style="background: #273444; color: #ffffff">
+<div class="wrap" style="padding-top: 48px; padding-bottom: 40px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center">
+<span class="serif" style="font-size: 26px; font-weight: 600">Calinuage</span>
+<span style="font-size: 13px; opacity: .7">© Calinuage. Prix TTC. Livraison offerte. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<div class="sticky-m" style="background: #FBF8F2; border-top: 1px solid #E3DDD2; padding: 12px 16px; gap: 12px; align-items: center; box-shadow: 0 -10px 30px rgba(39,52,68,.08)">
+<div style="display: flex; flex-direction: column; line-height: 1.2"><strong style="font-size: 14px">Nuage · {{packShort}}</strong><span style="font-weight: 800">{{packPrice}}</span></div>
+<button class="btn" onClick="{{add}}" style="flex: 1; min-height: 52px; background: #3D6A8E; color: #ffffff">Ajouter au panier</button>
+</div>
+
+<sc-if value="{{flying}}" hint-placeholder-val="{{ false }}">
+<span class="flyer" aria-hidden="true"><svg width="90" height="90" viewBox="0 0 200 200"><circle cx="58" cy="52" r="22" fill="{{color.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{color.fill}}"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="{{color.fill}}"></ellipse><circle cx="100" cy="88" r="52" fill="{{color.fill}}"></circle><circle cx="82" cy="82" r="5" fill="#273444"></circle><circle cx="118" cy="82" r="5" fill="#273444"></circle></svg></span>
+</sc-if>
+
+<sc-if value="{{drawerOpen}}" hint-placeholder-val="{{ false }}">
+<div class="veil" onClick="{{closeCart}}" style="position: fixed; inset: 0; background: rgba(39,52,68,.35); z-index: 70"></div>
+<aside class="drawer" aria-label="Panier" style="position: fixed; top: 0; right: 0; bottom: 0; width: 400px; max-width: 92vw; background: #FBF8F2; z-index: 80; box-shadow: -20px 0 50px rgba(0,0,0,.15); display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; border-bottom: 1px solid #E3DDD2"><strong class="serif" style="font-size: 24px; font-weight: 600">Votre panier</strong><button aria-label="Fermer le panier" onClick="{{closeCart}}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 26px; cursor: pointer; color: #273444">×</button></div>
+<div style="padding: 20px 24px; display: flex; flex-direction: column; gap: 18px; flex: 1; overflow: auto">
+<div style="background: #EAF3FA; border-radius: 16px; padding: 12px 16px; font-weight: 800; font-size: 14px; color: #3D6A8E">Livraison offerte sur toute la commande</div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="width: 64px; height: 64px; border-radius: 16px; background: #EAF3FA; display: flex; align-items: center; justify-content: center"><svg width="44" height="44" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="{{color.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{color.fill}}"></circle><circle cx="100" cy="88" r="52" fill="{{color.fill}}"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="{{color.fill}}"></ellipse></svg></span><div style="flex: 1; display: flex; flex-direction: column"><strong>Nuage, l'ourson · {{packShort}}</strong><span style="font-size: 14px; opacity: .75">Coloris {{color.name}} · Quantité : {{qty}}</span></div><strong>{{packPrice}}</strong></div>
+<sc-if value="{{showGiftUpsell}}" hint-placeholder-val="{{ true }}">
+<div style="border: 2px dashed #CFE3F2; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 15px">Pour aller avec</strong>
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 52px; height: 52px; border-radius: 12px; background: #CFE3F2"></span><div style="flex: 1; display: flex; flex-direction: column; font-size: 14px"><strong>Plaid bébé assorti</strong><span>[PRIX] €</span></div><button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #273444; background: #ffffff; font-family: inherit; font-weight: 800; cursor: pointer">Ajouter</button></div>
+</div>
+</sc-if>
+</div>
+<div style="padding: 20px 24px; border-top: 1px solid #E3DDD2; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-weight: 800"><span>Sous-total</span><span>{{packPrice}}</span></div>
+<a class="btn" href="PanierV2.dc.html" style="background: #3D6A8E; color: #ffffff; width: 100%">Commander</a>
+<span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 14 jours</span>
+</div>
+</aside>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4200}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { color: 0, view: 0, qty: 1, pack: 0, gift: false, open: 'preuve', faq: 0, cart: 0, flying: false, drawer: false }; }
+  componentWillUnmount() { clearTimeout(this._t); }
+  renderVals() {
+    const s = this.state;
+    const IMG = { hero: '/_blob/7e89892572cda02fddcfeae03013bb27', a1: '/_blob/634e6f15bf10cd5d4d5de2080c8425a5', coffret: '/_blob/61a1d1980bc078c37390988bcf69606a', double: '/_blob/1e1a2237f248728e50ec9e39fac1a3f6' };
+    const palette = [ { name: 'Crème', fill: '#EADBC6' }, { name: 'Nuage', fill: '#E4EEF6' }, { name: 'Cacao', fill: '#C9A98A' } ];
+    const colors = palette.map((c, i) => ({ ...c, on: s.color === i, ring: s.color === i ? '#273444' : 'transparent', pick: () => this.setState({ color: i }) }));
+    const viewList = [
+      { label: 'Vue de face', kind: 'illu' },
+      { label: 'Dans sa chambre', kind: 'photo', img: IMG.hero, alt: 'Le doudou ourson crème posé dans un berceau blanc' },
+      { label: 'Dans le coffret', kind: 'photo', img: IMG.coffret, alt: 'Coffret ouvert avec le doudou ourson, un plaid bébé et une carte' },
+      { label: 'À la bonne taille', kind: 'size' }
+    ];
+    const v = viewList[s.view];
+    const views = viewList.map((x, i) => ({ label: x.label, on: i === s.view, bg: i === s.view ? '#CFE3F2' : '#EAF3FA', ring: i === s.view ? '#3D6A8E' : 'transparent', pick: () => this.setState({ view: i }) }));
+    const packData = [
+      { title: 'Seul', short: 'Seul', sub: 'Un doudou', price: '[PRIX] €' },
+      { title: 'En double', short: 'En double', sub: 'Deux doudous identiques, [AVANTAGE] € de moins sur le second', price: '[PRIX DOUBLE] €' }
+    ];
+    const packs = packData.map((k, i) => ({ ...k, on: s.pack === i, bg: s.pack === i ? '#EAF3FA' : '#ffffff', ring: s.pack === i ? '#3D6A8E' : '#E3DDD2', dot: s.pack === i ? '#3D6A8E' : 'transparent', pick: () => this.setState({ pack: i }) }));
+    const accData = [
+      { id: 'preuve', title: 'Sa preuve de sécurité', body: 'Norme CE et EN 71, certificat du fabricant [référence]. Testé pour tous les âges, dès la naissance.' },
+      { id: 'matiere', title: 'Matière et dimensions', body: '[Composition et dimensions données par le fabricant, recopiées telles quelles.]' },
+      { id: 'entretien', title: 'Entretien', body: '[Consignes de lavage du fabricant.]' },
+      { id: 'fabricant', title: 'Fabricant et responsable dans l\u2019UE', body: 'Fabricant : [nom, adresse postale, e-mail du fabricant]. Responsable dans l\u2019UE : Calinuage, [adresse postale], [e-mail]. Référence du modèle : [référence].' },
+      { id: 'livraison', title: 'Livraison et retours', body: 'Délai : [préparation + acheminement, constatés sur commande test]. Retours sous 14 jours.' }
+    ];
+    const faqs = [
+      { q: 'À partir de quel âge peut-il dormir avec son doudou ?', a: 'Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre.' },
+      { q: 'Et s’il se perd ?', a: 'Choisissez-le « En double » : le même doudou, à l’identique, un pour la maison et un pour la crèche. Le second vous coûte [AVANTAGE] € de moins.' },
+      { q: 'Le doudou est-il lavable ?', a: 'L’entretien exact est précisé sur chaque fiche, d’après le fabricant.' },
+      { q: 'Sous quel délai est-il livré ?', a: '[Délai constaté sur commande test, décomposé : préparation + acheminement]' }
+    ];
+    const pk = packData[s.pack];
+    return {
+      img: IMG, colors, views, packs,
+      color: palette[s.color], view: { label: v.label },
+      viewIllu: v.kind === 'illu', viewPhoto: v.kind === 'photo', viewSize: v.kind === 'size', viewImg: v.img || '', viewAlt: v.alt || '',
+      benefits: ['Sa norme CE et EN 71 écrite sur la fiche', 'Prévu en double, pour la maison et la crèche', 'Livraison offerte, retours sous 14 jours'],
+      packPrice: pk.price, packShort: pk.short,
+      pickDouble: () => this.setState({ pack: 1 }),
+      qty: s.qty,
+      minus: () => this.setState({ qty: Math.max(1, s.qty - 1) }),
+      plus: () => this.setState({ qty: s.qty + 1 }),
+      add: () => { this.setState({ cart: s.cart + s.qty, flying: true, drawer: true }); clearTimeout(this._t); this._t = setTimeout(() => this.setState({ flying: false }), 950); },
+      cartCount: s.cart, hasCart: s.cart > 0, flying: s.flying, drawerOpen: s.drawer, showGiftUpsell: !s.gift,
+      openCart: () => this.setState({ drawer: true }), closeCart: () => this.setState({ drawer: false }),
+      gift: s.gift,
+      giftLabel: s.gift ? 'Ajouté' : 'Ajouter',
+      giftBg: s.gift ? '#273444' : '#ffffff',
+      giftInk: s.gift ? '#ffffff' : '#273444',
+      toggleGift: () => this.setState({ gift: !s.gift }),
+      acc: accData.map((a) => ({ ...a, open: s.open === a.id, sign: s.open === a.id ? '−' : '+', rows: s.open === a.id ? '1fr' : '0fr', toggle: () => this.setState({ open: s.open === a.id ? '' : a.id }) })),
+      faq: faqs.map((f, i) => ({ ...f, open: s.faq === i, sign: s.faq === i ? '−' : '+', rows: s.faq === i ? '1fr' : '0fr', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

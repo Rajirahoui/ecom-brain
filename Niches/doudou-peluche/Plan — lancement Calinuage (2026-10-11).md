@@ -15,7 +15,7 @@
 - Copy de la maquette reprise **mot pour mot** (validée par Raji le 11/10) ; on ne comble que ce qui manque.
 - Zéro tiret cadratin dans tout texte écrit (store, vault, messages).
 - Gate HALAL : aucune femme à l'image ; zéro avis, note ou chiffre inventé ; zéro urgence ou rareté fausse ; prix barré seulement s'il est vrai et daté.
-- Doudou = jouet : aucun produit en ligne sans certificat CE + EN 71 transmis par le fournisseur ; l'âge affiché est celui du certificat, jamais plus bas.
+- Doudou = jouet : aucun produit en ligne sans certificat CE + EN 71 transmis par le fournisseur ; aucune restriction ni recommandation d'âge (DGCCRF) : uniquement des modèles testés tous âges (0+), affichés « Dès la naissance » ; tout modèle marqué 3+ est refusé (règle du 12/10).
 - Aucun délai affiché avant une commande test reçue ; délai décomposé (préparation + acheminement), identique site et flux.
 - Produits en `DRAFT`, store sous mot de passe ; passage en `ACTIVE` seulement après SHIP GATE 5/5 et GO de Raji.
 - Une niche = un store : aucune écriture Admin API sans vérification du domaine de la boutique Calinuage.

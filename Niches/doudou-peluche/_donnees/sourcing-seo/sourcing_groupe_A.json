@@ -1,0 +1,648 @@
+{
+ "date": "2026-10-15",
+ "groupe": "A",
+ "methode": "fr.aliexpress.com, Chrome headless CDP port 9371, profil neuf /tmp/cdp-sourcing-a-20261015220759. 55 recherches lancées dont 51 abouties (tri par commandes puis pertinence), 6 fiches produit, 3 pages de recommandations, 4 boutiques minées. Pause 20 à 25 s entre recherches.",
+ "arret": "Soft-ban : à partir de la 52e recherche, CAPTCHA « Faites glisser le curseur » ; requête de contrôle « phone case » 7 min plus tard : CAPTCHA aussi. Arrêt des appels AliExpress, les champs « à relever » viennent de là.",
+ "constat": "L'index de recherche AliExpress FR remonte mal ce rayon : les requêtes doudou, comforter, lovey, appease towel ramènent surtout langes, serviettes de bain et peluches sous licence. Les doudous plats en gaze existent presque tous en version prénom brodé, vendus 10 à 13 €.",
+ "emplacements": {
+  "L1": {
+   "cible": "doudou plat lapin crème",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "prix_achat": 11.79,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 11.79,
+     "ventes": "185",
+     "note": "4.8 (8 avis)",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "livraison_fr": "gratuite, livraison annoncée 23 au 29 oct. pour un relevé le 15 oct. (8 à 14 j)",
+     "yeux": "brodés (visage au fil)",
+     "petites_pieces": "aucune : quatre nœuds en tissu, pas de grelot ni de perle",
+     "mention_age": "nouveau-né (aucune mention 3+)",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S891baddcccc84522b4e278c25204e1a6R.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 1.94,
+     "remarque": "Coloris A5 beige = crème. Gaze de coton gaufrée, tête de lapin, quatre coins noués : c'est l'archétype GERMAIN de Mon ami doudou. Le prix comprend un prénom brodé : chercher la même pièce sans broderie, sinon le coefficient reste sous 2."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005011734897934.html",
+     "titre": "Doudou personnalisé pour nouveau-né, broderie lapin mignon, nom brodé, en tissu doux, pour apaiser et réconforter bébé, idéal comme cadeau pour bébé",
+     "prix_achat": 13.29,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 13.29,
+     "ventes": "14",
+     "note": "4.0 (1 avis)",
+     "boutique": "LuckyHui Dropshipping Store",
+     "url_boutique": "https://fr.aliexpress.com/store/912617276",
+     "livraison_fr": "gratuite, 23 au 29 oct. (8 à 14 j)",
+     "yeux": "indéterminable (tête unie, aucun trait lisible sur la vignette)",
+     "petites_pieces": "aucune : nœuds en tissu",
+     "mention_age": "0 à 1 an",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S4966b246a9884ec490560b80969bfdabe.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 1.72,
+     "remarque": "Même format gaze et nœuds, coloris White pour le crème. Revendeur dropshipping, pas fabricant : prix gonflé et pas de certificat à attendre de lui. Sert de témoin de prix."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005013171218878.html",
+     "titre": "Couverture de sécurité en mousseline de coton pour bébé, couverture douce à motifs de dessins animés, linge à ramper pour nouveau-né, double gaze, serviette de réconfort mignonne, cadeau de naissance",
+     "prix_achat": 5.09,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 5.09,
+     "ventes": "1",
+     "note": "aucune",
+     "boutique": "à relever (fiche non ouverte avant le blocage)",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "sans visage (tête réduite aux oreilles)",
+     "petites_pieces": "aucune : nœuds en tissu",
+     "mention_age": "nouveau-né",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Saf51044c1f0a4d64890190144ddb890fs.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 4.5,
+     "remarque": "Seul prix sous 8 € du format. Mais imprimé citrons ou fraises, pas d'uni crème vu, et une seule vente : à rouvrir pour lister les coloris unis et la boutique."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+    "raison": "Seul fabricant à gamme du format exact (gaze, tête brodée, nœuds) avec des ventes (185) et une note (4.8) ; coloris A5 beige. Coefficient 1,94 : à valider seulement si une version sans prénom sort sous 8 €."
+   }
+  },
+  "L2": {
+   "cible": "doudou plat lapin rose",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "prix_achat": 11.79,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 11.79,
+     "ventes": "185",
+     "note": "4.8 (8 avis)",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "livraison_fr": "gratuite, livraison annoncée 23 au 29 oct. pour un relevé le 15 oct. (8 à 14 j)",
+     "yeux": "brodés (visage au fil)",
+     "petites_pieces": "aucune : quatre nœuds en tissu, pas de grelot ni de perle",
+     "mention_age": "nouveau-né (aucune mention 3+)",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S2c1528a3869b496ba4d28b2ce766aec19.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 1.94,
+     "remarque": "Coloris A7 rose poudré (A4 = rose saumon plus soutenu). Même fiche que L1 : le doudou en double et les certificats se groupent sur une seule commande. Prix avec prénom brodé, coefficient sous 2 tant qu'aucune version nue n'est trouvée."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005011734897934.html",
+     "titre": "Doudou personnalisé pour nouveau-né, broderie lapin mignon, nom brodé, en tissu doux, pour apaiser et réconforter bébé, idéal comme cadeau pour bébé",
+     "prix_achat": 13.29,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 13.29,
+     "ventes": "14",
+     "note": "4.0 (1 avis)",
+     "boutique": "LuckyHui Dropshipping Store",
+     "url_boutique": "https://fr.aliexpress.com/store/912617276",
+     "livraison_fr": "gratuite, 23 au 29 oct. (8 à 14 j)",
+     "yeux": "indéterminable (tête unie, aucun trait lisible sur la vignette)",
+     "petites_pieces": "aucune : nœuds en tissu",
+     "mention_age": "0 à 1 an",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S4966b246a9884ec490560b80969bfdabe.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 1.72,
+     "remarque": "Coloris Light Pink. Revendeur dropshipping, témoin de prix seulement."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005013171218878.html",
+     "titre": "Couverture de sécurité en mousseline de coton pour bébé, couverture douce à motifs de dessins animés, linge à ramper pour nouveau-né, double gaze, serviette de réconfort mignonne, cadeau de naissance",
+     "prix_achat": 5.09,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 5.09,
+     "ventes": "1",
+     "note": "aucune",
+     "boutique": "à relever (fiche non ouverte avant le blocage)",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "sans visage (tête réduite aux oreilles)",
+     "petites_pieces": "aucune : nœuds en tissu",
+     "mention_age": "nouveau-né",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Saf51044c1f0a4d64890190144ddb890fs.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 4.5,
+     "remarque": "Variante imprimé fraises, oreilles et coins rose : seule option rose sous 8 €. Imprimé chargé pour la marque, une seule vente, boutique à relever."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+    "raison": "Même fiche que L1, coloris A7 rose poudré : un seul fournisseur pour la paire crème et rose. Même réserve de coefficient."
+   }
+  },
+  "L3": {
+   "cible": "doudou lange lapin crème ou blanc",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005006600781996.html",
+     "titre": "Couverture de sécurité personnalisée en mousseline de coton pour bébé fille/garçon, tissu câlin avec broderie de nom de bébé, apaiser et apaiser",
+     "prix_achat": 11.59,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 11.59,
+     "ventes": "21",
+     "note": "aucune",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "brodés (visage au fil sur la tête de lapin)",
+     "petites_pieces": "aucune sur le modèle lapin ; le modèle éléphant voisin porte des étiquettes",
+     "mention_age": "nouveau-né",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S6648571249e0404d878a0934dfc2b93cw.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.58,
+     "remarque": "Format lange en gaze avec tête de lapin et coins noués, imprimés oursons ou fleurs sur fond crème : le plus proche de Llooni. Prénom brodé compris dans le prix. Taille du carré à relever (la vignette éléphant dit 25 cm, trop petit pour un lange)."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005008583417010.html",
+     "titre": "Ensemble de couverture pour bébé personnalisé-Doudou Swaddle poussette et berceau housse de couchage cadeau de douche pour nouveau-né cadeau de naissance",
+     "prix_achat": 12.19,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 12.19,
+     "ventes": "17",
+     "note": "aucune",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "brodés (yeux fermés au fil)",
+     "petites_pieces": "oui : anneau de dentition plastique et étiquettes de rubans",
+     "mention_age": "nouveau-né",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S2a64d3295f1045aba90d3ba184305a96X.png",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.45,
+     "remarque": "Lapin rose en minky avec anneau de dentition accroché et étiquettes : style éloigné de la gaze, pièce rigide à certifier. À écarter sauf faute de mieux."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005011862092722.html",
+     "titre": "Ensemble de couverture personnalisée pour bébé avec doudou lapin, Couverture initiale avec prénom pour cadeau de naissance",
+     "prix_achat": 24.79,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 24.79,
+     "ventes": "13",
+     "note": "aucune",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "indéterminable (photo principale montre un éléphant)",
+     "petites_pieces": "oui : anneau de dentition étoile et étiquettes",
+     "mention_age": "nouveau-né",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S2c4cc083ad8e49489172c484a8099a889.png",
+     "prix_vente_vise": 29.9,
+     "coefficient": 1.21,
+     "remarque": "Coffret couverture minky + doudou, prix d'achat trop haut (coefficient 1,2). Noté pour mémoire, à refuser."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005006600781996.html",
+    "raison": "Seul lange en gaze à tête de lapin brodée sans pièce rigide ; coefficient 2,58 à 29,90 €. Taille et boutique à relever."
+   }
+  },
+  "L4": {
+   "cible": "peluche lapin crème",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+     "titre": "Poupée lapin en peluche de dessin animé mignon, jouets pour enfants, cadeau d'anniversaire, poussette pour bébé, partenaires de couchage, décoration de tente de berceau, ornements",
+     "prix_achat": 5.89,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 5.89,
+     "ventes": "+1 000",
+     "note": "4.9 (93 avis)",
+     "boutique": "Smart Toy Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1103846260",
+     "livraison_fr": "gratuite dès 10 € d'achat, 20 au 24 oct. (5 à 9 j), Colissimo, Colis Privé, Mondial Relay : stock local probable",
+     "yeux": "brodés (yeux et nez au fil)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "bébé ; avertissements nourrisson (ne pas laisser dans le lit), pas de 3+",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/A0ea137a8d92b433eb0f0b2770c41a997F.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 5.08,
+     "remarque": "Coloris White Rabbit = crème. Velours doux, longues jambes, croix brodée sur le ventre. Meilleur dossier du groupe : ventes, note, stock local. Risque à lever avant achat : la silhouette rappelle un lapin de marque européenne (type Mamas & Papas), vérifier qu'il ne s'agit pas d'une copie de design."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005010556429117.html",
+     "titre": "Adorable peluche lapin aux longues oreilles pour filles, cadeau de vacances, jouet apaisant pour bébé, compagnon de sommeil, forme animale traditionnelle",
+     "prix_achat": 24.79,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 24.79,
+     "ventes": "4",
+     "note": "aucune",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique probable (yeux noirs brillants), à refuser sauf certificat",
+     "petites_pieces": "oui : ruban noué au cou",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Sed80202830fc46729c480ffcfd0319447.png",
+     "prix_vente_vise": 29.9,
+     "coefficient": 1.21,
+     "remarque": "Lapin oreilles tombantes crème et taupe, style Jellycat très proche de la cible, mais achat trop cher (coefficient 1,2) et ruban détachable."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005009168260502.html",
+     "titre": "Jouets en peluche lapin doux pour apaiser, poupée lapin réaliste et confortable, écharpe chaude et délicate, pull lapin, joli cadeau, offre spéciale",
+     "prix_achat": 13.59,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 13.59,
+     "ventes": "223",
+     "note": "aucune",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique (yeux brillants), à refuser sauf certificat",
+     "petites_pieces": "oui : pull et écharpe amovibles",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Sf367d374d47946c88013e6d593bdb6db2.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.2,
+     "remarque": "Lapins habillés de pulls tricotés : accessoires détachables, style réaliste loin du pastel. À refuser."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+    "raison": "+1 000 ventes, 4.9 sur 93 avis, yeux brodés, stock local en 5 à 9 j, coefficient 5,08. Lever le doute de copie de design avant d'acheter."
+   }
+  },
+  "L5": {
+   "cible": "peluche lapin rose",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+     "titre": "Poupée lapin en peluche de dessin animé mignon, jouets pour enfants, cadeau d'anniversaire, poussette pour bébé, partenaires de couchage, décoration de tente de berceau, ornements",
+     "prix_achat": 5.89,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 5.89,
+     "ventes": "+1 000",
+     "note": "4.9 (93 avis)",
+     "boutique": "Smart Toy Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1103846260",
+     "livraison_fr": "gratuite dès 10 € d'achat, 20 au 24 oct. (5 à 9 j), Colissimo, Colis Privé, Mondial Relay : stock local probable",
+     "yeux": "brodés (yeux et nez au fil)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "bébé ; avertissements nourrisson (ne pas laisser dans le lit), pas de 3+",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/A0ea137a8d92b433eb0f0b2770c41a997F.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 5.08,
+     "remarque": "Coloris Pink Rabbit (le coloris par défaut de la fiche). Même modèle que L4 : deux coloris d'un même fournisseur, certificats groupés. Même réserve sur la ressemblance avec un lapin de marque."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005009168260502.html",
+     "titre": "Jouets en peluche lapin doux pour apaiser, poupée lapin réaliste et confortable, écharpe chaude et délicate, pull lapin, joli cadeau, offre spéciale",
+     "prix_achat": 13.59,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 13.59,
+     "ventes": "223",
+     "note": "aucune",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique (yeux brillants), à refuser sauf certificat",
+     "petites_pieces": "oui : pull et écharpe amovibles",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Sf367d374d47946c88013e6d593bdb6db2.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.2,
+     "remarque": "Lapins habillés de pulls tricotés : accessoires détachables, style réaliste loin du pastel. À refuser."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+    "raison": "Coloris Pink Rabbit du choix L4 : même fournisseur, mêmes certificats, coefficient 5,08."
+   }
+  },
+  "L6": {
+   "cible": "peluche lapin bleu ciel",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+     "titre": "Poupée lapin en peluche de dessin animé mignon, jouets pour enfants, cadeau d'anniversaire, poussette pour bébé, partenaires de couchage, décoration de tente de berceau, ornements",
+     "prix_achat": 5.89,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 5.89,
+     "ventes": "+1 000",
+     "note": "4.9 (93 avis)",
+     "boutique": "Smart Toy Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1103846260",
+     "livraison_fr": "gratuite dès 10 € d'achat, 20 au 24 oct. (5 à 9 j), Colissimo, Colis Privé, Mondial Relay : stock local probable",
+     "yeux": "brodés (yeux et nez au fil)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "bébé ; avertissements nourrisson (ne pas laisser dans le lit), pas de 3+",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/A0ea137a8d92b433eb0f0b2770c41a997F.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 5.08,
+     "remarque": "Aucun coloris bleu lu sur la fiche (seuls Pink Rabbit et White Rabbit vus). À rouvrir pour vérifier la liste complète des coloris ; à défaut, pas de lapin bleu ciel conforme trouvé dans ce relevé."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "prix_achat": 11.79,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 11.79,
+     "ventes": "185",
+     "note": "4.8 (8 avis)",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "livraison_fr": "gratuite, livraison annoncée 23 au 29 oct. pour un relevé le 15 oct. (8 à 14 j)",
+     "yeux": "brodés (visage au fil)",
+     "petites_pieces": "aucune : quatre nœuds en tissu, pas de grelot ni de perle",
+     "mention_age": "nouveau-né (aucune mention 3+)",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S3cc670da257d47d1b04a59ae90009e0ff.jpg",
+     "prix_vente_vise": 22.9,
+     "coefficient": 1.94,
+     "remarque": "Repli doudou plat : coloris A6 vert d'eau et A3 gris perle, les plus proches d'un « garçon » dans cette gamme. Ce n'est pas une peluche, à garder seulement si L6 accepte le format plat."
+    }
+   ],
+   "choix": {
+    "url": null,
+    "raison": "Aucun lapin peluche bleu ciel conforme trouvé. Piste 1 : rouvrir la fiche L4 pour un coloris bleu. Piste 2 : doudou plat A6 ou A3 de la gamme L1."
+   }
+  },
+  "O1": {
+   "cible": "peluche ours crème",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005007536564387.html",
+     "titre": "5 pièces ours animaux en peluche jouets en peluche cadeau pour petite amie enfant, ours en peluche de 13,5 pouces pour noël saint valentin anniversaire",
+     "prix_achat": 31.99,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 31.99,
+     "ventes": "2 000",
+     "note": "4.9",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique (yeux noirs brillants), à refuser sauf certificat",
+     "petites_pieces": "oui : nœud en ruban satin au cou",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Se6ec1bb82ab349109e915771120550335.png",
+     "prix_vente_vise": 29.9,
+     "coefficient": 0.93,
+     "remarque": "Ours 34 cm beige clair, museau crème : le style ours en peluche classique visé. Prix lu pour un lot de 5, soit 6,40 € la pièce (coefficient 4,67 à la pièce, 0,93 sur le lot) : vérifier si la pièce seule existe. Ruban à retirer ou à coudre, yeux à certifier.",
+     "coefficient_a_la_piece": 4.67
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005011992390309.html",
+     "titre": "Ours en peluche de 30 cm, animaux en peluche, ours mignons, compagnons de sommeil, jouets doux pour bébé, cadeaux",
+     "prix_achat": 11.99,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 11.99,
+     "ventes": "35",
+     "note": "5.0 (5 avis)",
+     "boutique": "Squizzyb Toys Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1105386516",
+     "livraison_fr": "gratuite, 22 au 25 oct. (7 à 10 j), Colissimo, Colis Privé, Mondial Relay : stock local",
+     "yeux": "plastique (yeux noirs brillants)",
+     "petites_pieces": "fiche : « Petites pièces. Risque d'étouffement »",
+     "mention_age": "3+ : « Ne convient pas aux enfants de moins de 3 ans »",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S46d02ffbdce44feea6fd27d784a990fdx.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.49,
+     "remarque": "Ours bouclé 30 cm, coloris khaki (crème) et brown (cacao). Joli et livré vite, mais la fiche elle-même l'interdit aux moins de 3 ans : refusé pour un doudou bébé."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005006494229884.html",
+     "titre": "Jouets en peluche ours américain de grande taille, Animal en peluche doux, poupée ours mignon, oreiller de câlin pour bébé, cadeau d'anniversaire pour",
+     "prix_achat": 29.19,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 29.19,
+     "ventes": "278",
+     "note": "4.3",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique",
+     "petites_pieces": "oui : nœud papillon",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "une femme sur la photo principale",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S8d295f2126004921844c9db3d8a0cf43T.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 1.02,
+     "remarque": "Refusé : femme sur l'image, format géant, achat au prix de vente."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005007536564387.html",
+    "raison": "Seul ours classique sans mention 3+ et sans personne sur la photo, 2 000 ventes. Conditionnel : pièce seule à confirmer, ruban à retirer, yeux plastique à certifier."
+   }
+  },
+  "O2": {
+   "cible": "peluche ours bleu ciel",
+   "candidats": [],
+   "choix": {
+    "url": null,
+    "raison": "Aucun ours bleu ciel repéré dans les résultats lus avant le blocage. À reprendre après levée du soft-ban (requêtes « ours peluche bleu bébé », « blue teddy bear baby »)."
+   }
+  },
+  "O3": {
+   "cible": "peluche ours marron cacao",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005011992390309.html",
+     "titre": "Ours en peluche de 30 cm, animaux en peluche, ours mignons, compagnons de sommeil, jouets doux pour bébé, cadeaux",
+     "prix_achat": 11.99,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 11.99,
+     "ventes": "35",
+     "note": "5.0 (5 avis)",
+     "boutique": "Squizzyb Toys Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1105386516",
+     "livraison_fr": "gratuite, 22 au 25 oct. (7 à 10 j), Colissimo, Colis Privé, Mondial Relay : stock local",
+     "yeux": "plastique (yeux noirs brillants)",
+     "petites_pieces": "fiche : « Petites pièces. Risque d'étouffement »",
+     "mention_age": "3+ : « Ne convient pas aux enfants de moins de 3 ans »",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S46d02ffbdce44feea6fd27d784a990fdx.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.49,
+     "remarque": "Coloris brown = cacao. Refusé pour la même raison : mention 3+ et petites pièces sur la fiche."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005007536564387.html",
+     "titre": "5 pièces ours animaux en peluche jouets en peluche cadeau pour petite amie enfant, ours en peluche de 13,5 pouces pour noël saint valentin anniversaire",
+     "prix_achat": 31.99,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 31.99,
+     "ventes": "2 000",
+     "note": "4.9",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique (yeux noirs brillants), à refuser sauf certificat",
+     "petites_pieces": "oui : nœud en ruban satin au cou",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Se6ec1bb82ab349109e915771120550335.png",
+     "prix_vente_vise": 29.9,
+     "coefficient": 0.93,
+     "remarque": "Ours 34 cm beige clair, museau crème : le style ours en peluche classique visé. Prix lu pour un lot de 5, soit 6,40 € la pièce (coefficient 4,67 à la pièce, 0,93 sur le lot) : vérifier si la pièce seule existe. Ruban à retirer ou à coudre, yeux à certifier.",
+     "coefficient_a_la_piece": 4.67
+    }
+   ],
+   "choix": {
+    "url": null,
+    "raison": "Le seul cacao trouvé (Squizzyb, brown) porte la mention « moins de 3 ans » : refusé. L'ours du lot de 5 n'existe qu'en beige clair sur la photo lue."
+   }
+  },
+  "O4": {
+   "cible": "doudou plat ours crème",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005010643961610.html",
+     "titre": "Couverture de sécurité personnalisée pour bébé cygne, nom personnalisé brodé, couverture confortable en coton doux pour nouveau-nés, cadeau de réception-cadeau pour bébé",
+     "prix_achat": 9.79,
+     "port": 2.15,
+     "prix_achat_rendu": 11.94,
+     "ventes": "12",
+     "note": "aucune",
+     "boutique": "Fdinghui LuckyBabyFans Store",
+     "url_boutique": "https://fr.aliexpress.com/store/5434156",
+     "livraison_fr": "2,15 € de port, 23 au 29 oct. (8 à 14 j)",
+     "yeux": "indéterminable (tête sans visage visible, bec et pattes en tissu)",
+     "petites_pieces": "aucune : coins noués en tissu",
+     "mention_age": "nouveau-nés",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "à relever (vignette « Gray Bear » non téléchargée avant le blocage)",
+     "prix_vente_vise": 22.9,
+     "coefficient": 1.92,
+     "remarque": "Variante libellée « Gray Bear » de la fiche cygne : seul doudou plat ours repéré. Coloris gris, pas crème ; vignette non vue, yeux et forme à vérifier."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005010643961610.html",
+    "raison": "Seule variante doudou plat ours vue (libellé « Gray Bear » de la fiche cygne). Gris et non vue : provisoire."
+   }
+  },
+  "A1": {
+   "cible": "doudou plat oie blanc ou crème",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005010643961610.html",
+     "titre": "Couverture de sécurité personnalisée pour bébé cygne, nom personnalisé brodé, couverture confortable en coton doux pour nouveau-nés, cadeau de réception-cadeau pour bébé",
+     "prix_achat": 9.79,
+     "port": 2.15,
+     "prix_achat_rendu": 11.94,
+     "ventes": "12",
+     "note": "aucune",
+     "boutique": "Fdinghui LuckyBabyFans Store",
+     "url_boutique": "https://fr.aliexpress.com/store/5434156",
+     "livraison_fr": "2,15 € de port, 23 au 29 oct. (8 à 14 j)",
+     "yeux": "indéterminable (tête sans visage visible, bec et pattes en tissu)",
+     "petites_pieces": "aucune : coins noués en tissu",
+     "mention_age": "nouveau-nés",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Sf8631b3b6cd04c848fc1fc0dd8c49c584.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 2.09,
+     "remarque": "Doudou plat en gaze à tête d'oie, coloris beige, kaki, rose : la réplique du format GEORGIA. Achat 11,94 € port compris avec prénom brodé : coefficient 2,09, juste sous la cible. Fiche à rouvrir pour lister les variantes (Gray Rabbit, Gray Bear, White dinosaur vues en libellé)."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005009053205357.html",
+     "titre": "16/35/50cm nouvelle Simulation grand canard jaune et oie blanche poupée en peluche jouet dessin animé mignon cadeau d'anniversaire pour enfants",
+     "prix_achat": 6.19,
+     "port": "inclus ou gratuit dès 10 €",
+     "prix_achat_rendu": 6.19,
+     "ventes": "198",
+     "note": "4.4",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "à relever",
+     "yeux": "plastique (yeux noirs brillants), à refuser sauf certificat",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S3291f25c038c4251bc21bf721111eae2c.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 4.02,
+     "remarque": "Peluche debout, pas un doudou plat ; photo principale = canard jaune, l'oie blanche est une variante non vue. Repli si l'oie plate n'aboutit pas."
+    }
+   ],
+   "choix": {
+    "url": "https://fr.aliexpress.com/item/1005010643961610.html",
+    "raison": "Format GEORGIA exact (gaze, tête d'oie, bec et pattes en tissu), coloris beige crème, coefficient 2,09 port compris avec prénom brodé."
+   }
+  }
+ },
+ "boutiques_gamme": [
+  {
+   "nom": "Personalized Baby Store",
+   "url": "https://fr.aliexpress.com/store/4919113",
+   "animaux": [
+    "lapin (7 coloris : A1 à A7)",
+    "lion (6 coloris : L1 à L6)",
+    "panda (4 coloris : P1 à P4)"
+   ],
+   "matieres": "gaze de coton gaufrée (doudous), mousseline coton et bambou (langes, couvertures)",
+   "ventes_cumulees_visibles": 2660,
+   "remarque": "40 fiches lues : doudous plats sur une seule fiche, le reste en langes et couvertures, presque tout personnalisé au prénom. Gamme visuelle la plus cohérente du relevé, pastels compatibles avec la marque."
+  },
+  {
+   "nom": "Fdinghui LuckyBabyFans Store",
+   "url": "https://fr.aliexpress.com/store/5434156",
+   "animaux": [
+    "oie ou cygne (beige, kaki, rose)",
+    "lapin gris",
+    "ours gris",
+    "dinosaure blanc"
+   ],
+   "matieres": "coton (doudous plats), tricot coton (couvertures)",
+   "ventes_cumulees_visibles": 4059,
+   "remarque": "Les 4 059 ventes viennent surtout d'attaches-tétine (+3 000) ; les doudous animaux sont des variantes d'une même fiche à 12 ventes. Boutique de personnalisation, pas un fabricant de peluches."
+  },
+  {
+   "nom": "Smart Toy Store",
+   "url": "https://fr.aliexpress.com/store/1103846260",
+   "animaux": [
+    "lapin (rose, blanc)",
+    "lapin suspendu d'activité"
+   ],
+   "matieres": "velours polyester",
+   "ventes_cumulees_visibles": 5044,
+   "remarque": "Seulement 4 fiches, dont un hochet et une peluche sous licence de jeu : pas une gamme, mais le lapin L4/L5 part d'un stock local."
+  },
+  {
+   "nom": "Squizzyb Toys Store",
+   "url": "https://fr.aliexpress.com/store/1105386516",
+   "animaux": [
+    "ours",
+    "pingouin",
+    "raton laveur",
+    "vache Highland",
+    "coussins animaux"
+   ],
+   "matieres": "peluche polyester",
+   "ventes_cumulees_visibles": 763,
+   "remarque": "Stock local (Colissimo, 7 à 10 j) mais coussins déco et peluches marquées 3+ : hors cible bébé."
+  }
+ ],
+ "a_reprendre_apres_soft_ban": [
+  "Rouvrir 1005013171218878 et 1005006600781996 : boutique, coloris unis, taille, livraison",
+  "Rouvrir 1005010643961610 : vignettes des variantes oie, lapin gris, ours gris",
+  "Chercher une version sans prénom brodé du doudou gaze lapin de Personalized Baby Store (achat cible 8 € ou moins)",
+  "Coloris bleu de 1005007892428372 ; pièce seule de 1005007536564387",
+  "Ours bleu ciel et ours cacao sans mention 3+"
+ ]
+}

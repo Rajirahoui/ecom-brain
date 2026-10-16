@@ -2,8 +2,8 @@
 type: niche
 niche: "Doudou et peluche"
 statut: design
-etape_suivante: "EN ATTENTE DE RAJI (11/10) : envoyer le message de « Sourcing — message certificats » depuis son compte AliExpress (CE + EN 71, âge, composition, doudou plat). Store créé APRÈS le verdict (choix de Raji). FAIT : plancher FR (marques 11-20 € sur Amazon, fenêtre unitaire 20-30 €), économie (coffret B 102,90 € x4,19), persona BRIEF 1-8 (angle « prévu en double »), garde-fou boutique et sections Liquid tirées de la maquette (tests verts). Plan : Plan — lancement Calinuage (2026-10-11)."
-store_url: ""
+etape_suivante: "BOUTIQUE BRANCHÉE (16/10) : 016bth-kb.myshopify.com, accès Admin API par ~/.shopify-calinuage.env (client_credentials 24 h). Prochain : plan du thème Liquid depuis la maquette v2. EN ATTENTE DE RAJI : messages vendeurs (Sourcing, message doudous personnalisés + certificats du doudou plat lapin 1005005829547122) ; nom de boutique « Ma boutique » à changer dans l'admin."
+store_url: "016bth-kb.myshopify.com"
 produit_live: ""
 live_depuis: ""
 conv_pct: ""

@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Renouvelle le token Admin API de la boutique (client credentials, valide 24 h).
-# Les identifiants vivent dans ~/.shopify-ecombrain.env, jamais dans le vault.
+# Renouvelle le token Admin API d'une boutique (client credentials, valide 24 h).
+# Une boutique = un fichier : ~/.shopify-<niche>.env, jamais dans le vault.
+# Usage : shopify_token.sh [niche]   (sans argument : ecombrain = Chateliers)
 set -euo pipefail
 
-ENV_FILE="${SHOPIFY_ENV_FILE:-$HOME/.shopify-ecombrain.env}"
+ENV_FILE="${SHOPIFY_ENV_FILE:-$HOME/.shopify-${1:-ecombrain}.env}"
 [ -f "$ENV_FILE" ] || { echo "Absent : $ENV_FILE" >&2; exit 1; }
 # shellcheck disable=SC1090
 source "$ENV_FILE"

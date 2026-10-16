@@ -1,0 +1,671 @@
+{
+ "date": "2026-10-15",
+ "groupe": "B",
+ "source": "fr.aliexpress.com, Chrome CDP port 9372, profil neuf, livraison FR",
+ "constat_principal": "AliExpress FR masque les doudous bébé: 4 fiches connues (comforter animal 4001309283696, lovey éléphant 1005006010767873, koala tricot 1005010287275185, loutre 1005009767584752) affichent « Désolé, cet article est actuellement indisponible dans votre région » ; la recherche ne remonte que des peluches enfant conformes CE (souvent 6-12 ans ou 14 ans et plus). Conséquence: sur 24 emplacements, aucun n'a de vrai doudou bébé (yeux brodés, 0+) sourçable sur AliExpress FR; seules des peluches enfant génériques passent.",
+ "soft_ban": "Après environ 45 recherches, la requête de contrôle « phone case » a rendu 0 résultat avec le captcha « Faites glisser le curseur pour vérifier »: arrêt. Boutiques, délais et prix par taille non relevés pour la plupart des candidats.",
+ "methode": "Recherches en tri commandes puis pertinence (le tri commandes noie les requêtes rares sous les best-sellers globaux: cils, gants), 20 s minimum entre deux requêtes; images principales en 1600 px regardées une à une.",
+ "piste": "Pour les doudous bébé, un autre canal que AliExpress FR est nécessaire (agent 1688 ou CJ avec dossier EN 71, ou grossiste UE), décision à prendre par Raji.",
+ "emplacements": [
+  {
+   "id": "R1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucun doudou plat renard visible depuis la France (requêtes doudou renard, doudou plat renard, fox baby comforter, security blanket fox, fox appease towel). AliExpress FR masque les doudous bébé: 4 fiches connues (comforter animal 4001309283696, lovey éléphant 1005006010767873, koala tricot 1005010287275185, loutre 1005009767584752) affichent « Désolé, cet article est actuellement indisponible dans votre région » ; la recherche ne remonte que des peluches enfant conformes CE (souvent 6-12 ans ou 14 ans et plus)."
+   }
+  },
+  {
+   "id": "R2",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme",
+     "prix_achat": 10.89,
+     "ventes": "3 vendus",
+     "note": null,
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique (perles noires brillantes)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée sur la carte",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S06cd2674c86e4d9293076c775c0dab9aL.jpg",
+     "image_locale": "images_B/1005013212584456.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.75,
+     "remarque": "Renard allongé orange et crème, style doux compatible; annonce récente à 3 ventes et boutique non relevée (soft-ban avant ouverture de la fiche). Taille 25 ou 35 cm, prix d'entrée probablement la 25 cm."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+    "raison": "Seule peluche renard bébé-compatible visible depuis la France; coefficient 2,75 à 29,90 €; à confirmer: boutique, prix par taille, yeux plastique (certificat EN 71 exigé), aucune mention d'âge."
+   }
+  },
+  {
+   "id": "R3",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucun doudou lange renard visible depuis la France. AliExpress FR masque les doudous bébé: 4 fiches connues (comforter animal 4001309283696, lovey éléphant 1005006010767873, koala tricot 1005010287275185, loutre 1005009767584752) affichent « Désolé, cet article est actuellement indisponible dans votre région » ; la recherche ne remonte que des peluches enfant conformes CE (souvent 6-12 ans ou 14 ans et plus)."
+   }
+  },
+  {
+   "id": "R4",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Pas de second coloris renard trouvé (crème ou gris); vérifier sur la fiche 1005013212584456 si d'autres coloris existent."
+   }
+  },
+  {
+   "id": "E1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005012620599362.html",
+     "titre": "Couverture de sécurité Abeille et Papillon, double face, avec hochet en silicone détachable, sonore, ruban texturé, cadeau sensoriel pour nouveau-né",
+     "prix_achat": 3.99,
+     "ventes": "168 vendus",
+     "note": "5",
+     "boutique": "Naughty Bubble Official Store (même famille d'annonces, à confirmer sur fiche)",
+     "url_boutique": "https://fr.aliexpress.com/store/1102515681",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "brodés/appliqués (motifs tissu)",
+     "petites_pieces": "hochet silicone détachable + anneau, étiquettes rubans",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S051e79cb7bcf463e8a792a693f7e2cd49.jpg",
+     "image_locale": "images_B/1005012620599362.jpg",
+     "prix_vente_vise": 19.9,
+     "coefficient": 4.99,
+     "remarque": "Annonce multi-modèles (abeille, papillon, ours, éléphant avec anneau): la variante éléphant porte un anneau silicone détachable, refus en l'état. Même vendeur que 1005012625400399."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005012625400399.html",
+     "titre": "Doudou Éléphant pour Bébé avec Anneau de Dentition en Silicone Amovible, Ruban Texturé Sonore, Jouet Sensoriel Double Face pour Bébé, Cadeau",
+     "prix_achat": 4.89,
+     "ventes": "13 vendus",
+     "note": "5.0 (2 avis)",
+     "boutique": "Naughty Bubble Official Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102515681",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "sans objet (lange minky, l'éléphant est l'anneau silicone)",
+     "petites_pieces": "anneau de dentition silicone AMOVIBLE + étiquettes rubans",
+     "mention_age": "aucune; fiche: usage sous surveillance d'un adulte",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd6eb186890f4d969b10fa084058d4a0C.jpg",
+     "image_locale": "images_B/1005012625400399.jpg",
+     "prix_vente_vise": 19.9,
+     "coefficient": 4.07,
+     "remarque": "Lange bleu ciel minky à étiquettes; l'éléphant n'est pas une tête de peluche mais l'anneau détachable: échoue au critère accessoire détachable."
+    }
+   ],
+   "choix": {
+    "statut": "introuvable proprement",
+    "raison": "Les deux seuls doudous plats éléphant visibles portent un anneau de dentition silicone détachable (critère accessoire détachable). Utilisable seulement si le vendeur fournit une version sans anneau."
+   }
+  },
+  {
+   "id": "E2",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucune peluche éléphant gris bébé visible (peluche elephant, elephant plush toy, peluche elephant bebe, doudou elephant): seulement crochet, porte-clés, jouets pour chien. AliExpress FR masque les doudous bébé: 4 fiches connues (comforter animal 4001309283696, lovey éléphant 1005006010767873, koala tricot 1005010287275185, loutre 1005009767584752) affichent « Désolé, cet article est actuellement indisponible dans votre région » ; la recherche ne remonte que des peluches enfant conformes CE (souvent 6-12 ans ou 14 ans et plus)."
+   }
+  },
+  {
+   "id": "E3",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucun doudou lange éléphant bleu ciel visible depuis la France. AliExpress FR masque les doudous bébé: 4 fiches connues (comforter animal 4001309283696, lovey éléphant 1005006010767873, koala tricot 1005010287275185, loutre 1005009767584752) affichent « Désolé, cet article est actuellement indisponible dans votre région » ; la recherche ne remonte que des peluches enfant conformes CE (souvent 6-12 ans ou 14 ans et plus)."
+   }
+  },
+  {
+   "id": "E4",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005013110549200.html",
+     "titre": "Jouets en peluche d'animaux doux 36-45cm | Peluches Éléphant Écureuil Pingouin Lapin pour Enfants, Cadeau pour Enfants",
+     "prix_achat": 18.35,
+     "ventes": "0 (offre lève-tôt)",
+     "note": null,
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique (grands yeux brillants)",
+     "petites_pieces": "casquette et bavoir cousus en apparence, à vérifier",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Aa01ee79dc24b445c80e4b53cd73ef0b0a.png",
+     "image_locale": "images_B/1005013110549200.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 1.63,
+     "remarque": "Éléphant rose avec casquette et bavoir; coefficient 1,63, hors cible."
+    }
+   ],
+   "choix": {
+    "statut": "introuvable proprement",
+    "raison": "Seule peluche éléphant rose visible à 18,35 €, coefficient 1,63 sous le plancher de 2,5."
+   }
+  },
+  {
+   "id": "K1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucune peluche koala visible depuis la France (peluche koala, koala plush toy, doudou koala): uniquement pinces à cheveux et décos de voiture. La fiche koala tricot 1005010287275185 est « indisponible dans votre région »."
+   }
+  },
+  {
+   "id": "S1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Peluches singe visibles: George le petit singe (licence, exclu), orang-outan 63 cm à 19,59 € (copie du design IKEA Djungelskog, contrefaçon, exclu, coefficient 1,53), crochet. Rien de compatible."
+   }
+  },
+  {
+   "id": "T1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme",
+     "prix_achat": 10.89,
+     "ventes": "3 vendus",
+     "note": null,
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique (perles noires brillantes)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée sur la carte",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S06cd2674c86e4d9293076c775c0dab9aL.jpg",
+     "image_locale": "images_B/1005013212584456.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.75,
+     "remarque": "Variante loutre (marron et crème) de la même annonce allongée que le renard R2; même réserves."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+    "raison": "Seule loutre peluche visible; la fiche loutre connue 1005009767584752 est indisponible en France. Coefficient 2,75."
+   }
+  },
+  {
+   "id": "C1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005007265576842.html",
+     "titre": "Jouet en peluche chat mignon, Long, rose, marron, gris, chats endormis, oreiller de jambe, petit Animal Squishy, poupée apaisant, cadeau en peluche",
+     "prix_achat": 7.09,
+     "ventes": "+ 3 000 vendus",
+     "note": "4.7",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "brodés en apparence (yeux plats sans reflet)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "à relever",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Scbe268a81a8c429683b35e9940e6f9a8Q.jpg",
+     "image_locale": "images_B/1005007265576842.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 3.51,
+     "remarque": "Chat coussin long (format traversin, tailles à relever), coloris gris disponible; format coussin plus que doudou bébé."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005011997461599.html",
+     "titre": "Peluche chat couché doux et mignon de 25 cm, chat siamois noir et blanc, chaton 3 couleurs, coussin animal de dessin animé, compagnon de sommeil",
+     "prix_achat": 14.29,
+     "ventes": "49 vendus",
+     "note": "4.9",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "brodés (grands yeux bleus)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "à relever",
+     "personnes_sur_photo": "bras et buste d'une personne en pull (sexe indéterminable)",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S25e7b614151149438c4de364b65b8eaeY.jpg",
+     "image_locale": "images_B/1005011997461599.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.09,
+     "remarque": "Siamois crème et gris, beau rendu brodé; coefficient 2,09 sous la cible; photo à refaire."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme",
+     "prix_achat": 10.89,
+     "ventes": "3 vendus",
+     "note": null,
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique (perles noires brillantes)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée sur la carte",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S06cd2674c86e4d9293076c775c0dab9aL.jpg",
+     "image_locale": "images_B/1005013212584456.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.75,
+     "remarque": "Variante chat annoncée dans le titre de la même annonce allongée; coloris non visible sur l'image principale."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005007265576842.html",
+    "raison": "Yeux brodés, 3 000+ ventes, coefficient 3,51 à 24,90 €; réserve: format traversin long, à valider comme doudou."
+   }
+  },
+  {
+   "id": "D1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme",
+     "prix_achat": 10.89,
+     "ventes": "3 vendus",
+     "note": null,
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique (perles noires brillantes)",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée sur la carte",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S06cd2674c86e4d9293076c775c0dab9aL.jpg",
+     "image_locale": "images_B/1005013212584456.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.75,
+     "remarque": "Variante chien crème et marron, style doux; même réserves que R2."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005010493983982.html",
+     "titre": "42 cm Kawaii cheveux moelleux West Highland chien blanc Terrier peluche doux chiot en peluche peluche réaliste Animal apaiser poupée oreiller",
+     "prix_achat": 10.39,
+     "ventes": "770 vendus",
+     "note": "4.6",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "indéterminable (image non relevée)",
+     "petites_pieces": "à relever",
+     "mention_age": "à relever",
+     "personnes_sur_photo": "à relever",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S135d2af8d57840b28092ceba069bdb6c4/110x42.png",
+     "image_locale": "non téléchargée",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.88,
+     "remarque": "Chiot blanc réaliste 42 cm; image principale non capturée (badge à la place)."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005005766292718.html",
+     "titre": "Jouet en peluche chien Akita réaliste, Simulation mignonne de chiot Shiba Inu, poupée bébé apaisante moelleuse, cadeaux d'anniversaire pour enfants",
+     "prix_achat": 11.19,
+     "ventes": "326 vendus",
+     "note": "4.8",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "GRELOT métallique sur collier",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S373659f4bf674670999adf5829a4ccc1I.jpg",
+     "image_locale": "images_B/1005005766292718.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.67,
+     "remarque": "Refus: grelot détachable au cou, style réaliste."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+    "raison": "Même annonce que R2 et T1, ce qui regroupe 4 emplacements chez un seul vendeur; coefficient 2,75."
+   }
+  },
+  {
+   "id": "M1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucun doudou plat mouton visible depuis la France."
+   }
+  },
+  {
+   "id": "M2",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005013087043243.html",
+     "titre": "Peluches mouton super mignonnes de 25 cm, jouets en peluche kawaii lapin et alpaga, oreiller animal doux",
+     "prix_achat": 6.29,
+     "ventes": "20 vendus",
+     "note": "5",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "aucune visible",
+     "mention_age": "14 ans et plus",
+     "personnes_sur_photo": "main aux ongles vernis (femme)",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Sc605d548252348ceb3dd9e6eb78ea514z.jpg",
+     "image_locale": "images_B/1005013087043243.jpg",
+     "prix_vente_vise": 19.9,
+     "coefficient": 3.16,
+     "remarque": "Mouton crème à capuche, style compatible mais marqué 14 ans et plus et photo avec main féminine."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005013323132554.html",
+     "titre": "Joli jouet en peluche représentant un agneau, une mouton habillée, un animal en peluche doux et moelleux",
+     "prix_achat": 8.29,
+     "ventes": "0",
+     "note": null,
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "vêtement et nœud (amovibles?)",
+     "mention_age": "14 ans et plus",
+     "personnes_sur_photo": "mains",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Saaf869c1cfa447fd8043f1975e30dda95.jpg",
+     "image_locale": "images_B/1005013323132554.jpg",
+     "prix_vente_vise": 19.9,
+     "coefficient": 2.4,
+     "remarque": "Habits et nœud potentiellement détachables, 14 ans et plus."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005012507542593.html",
+     "titre": "Peluche Agneau Doux et Moelleux à Câliner, Jouet en Peluche Mouton avec Sachet de Lavande Intégré Non Amovible, Cadeau Apaisant",
+     "prix_achat": 21.99,
+     "ventes": "17 vendus",
+     "note": "4",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "brodés (yeux fermés)",
+     "petites_pieces": "sachet lavande intégré non amovible",
+     "mention_age": "à relever",
+     "personnes_sur_photo": "bras d'une personne en pull",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S69ffc22dfe9e4176bcfca3bb85e9047dW.jpg",
+     "image_locale": "images_B/1005012507542593.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 1.36,
+     "remarque": "Meilleur rendu bébé (yeux brodés fermés) mais coefficient 1,36."
+    }
+   ],
+   "choix": {
+    "statut": "introuvable proprement",
+    "raison": "Les moutons abordables sont marqués 14 ans et plus; le seul style bébé (agneau lavande) coûte 21,99 €."
+   }
+  },
+  {
+   "id": "G1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucun doudou girafe visible: uniquement crochet décoratif et girafe électronique parlante."
+   }
+  },
+  {
+   "id": "G2",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucune peluche girafe bébé visible depuis la France."
+   }
+  },
+  {
+   "id": "Y1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005004268406271.html",
+     "titre": "Triceratops mignon peluche Animal jouet Adorable doux dinosaure jouet peluches et cadeaux cadeau parfait pour les enfants et les tout-petits",
+     "prix_achat": 7.79,
+     "ventes": "391 vendus",
+     "note": "4.7",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S68b1b14e76624fed89e297c61262e281J.jpg",
+     "image_locale": "images_B/1005004268406271.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 3.2,
+     "remarque": "Tricératops vert d'eau pastel, cornes en tissu; yeux plastique."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005004268406271.html",
+    "raison": "Couleur douce, 391 ventes, coefficient 3,2 à 24,90 €; yeux plastique: certificat exigé."
+   }
+  },
+  {
+   "id": "Y2",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005010515800064.html",
+     "titre": "Jouets en peluche dinosaure 40-100CM, tyrannosaure de dessin animé, poupées mignonnes pour enfants, cadeau d'anniversaire pour garçons",
+     "prix_achat": 13.69,
+     "ventes": "800 vendus",
+     "note": "4.7",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "brodés ou feutrine en apparence",
+     "petites_pieces": "aucune visible",
+     "mention_age": "à relever",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S827091b1fd7a41898edcb310cc95d9d0u.jpg",
+     "image_locale": "images_B/1005010515800064.jpg",
+     "prix_vente_vise": 29.9,
+     "coefficient": 2.18,
+     "remarque": "T-rex vert ou gris; prix d'entrée pour la 40 cm; coefficient 2,18."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005010515800064.html",
+    "raison": "Seul second dinosaure crédible; coefficient 2,18 sous la cible, à réserver à 34,90 € ou à écarter."
+   }
+  },
+  {
+   "id": "P1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Pandas visibles: Bubu Dudu (personnages sous licence Yier, exclus) et panda roux réaliste (ce n'est pas un panda noir et blanc)."
+   }
+  },
+  {
+   "id": "U1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005010698692219.html",
+     "titre": "Poupée tortue verte mignonne de quatre tailles, peluche d'un vrai Animal aquatique, cadeau compagnon de couchage",
+     "prix_achat": 6.49,
+     "ventes": "147 vendus",
+     "note": "5",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S02e475b036004ef19ed834330d4e6cd3r.jpg",
+     "image_locale": "images_B/1005010698692219.jpg",
+     "prix_vente_vise": 19.9,
+     "coefficient": 3.07,
+     "remarque": "Tortue verte réaliste, 4 tailles."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005009868105124.html",
+     "titre": "Peluche tortue marine aux grands yeux, jouet en peluche animal marin coloré simulé, petite peluche mignonne avec boucle pour décoration de sac",
+     "prix_achat": 5.69,
+     "ventes": "136 vendus",
+     "note": "4",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique (grands yeux imprimés plastifiés)",
+     "petites_pieces": "boucle de suspension",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "FEMME visible",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/Se865bbc9582a476eb04bba6f78996eaeH.png",
+     "image_locale": "images_B/1005009868105124.jpg",
+     "prix_vente_vise": 19.9,
+     "coefficient": 3.5,
+     "remarque": "Refus: femme sur la photo, boucle, style criard."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005010698692219.html",
+    "raison": "Coefficient 3,07 à 19,90 €, 147 ventes, aucune personne; yeux plastique."
+   }
+  },
+  {
+   "id": "X1",
+   "candidats": [],
+   "choix": {
+    "statut": "introuvable",
+    "raison": "Aucune peluche souris bébé visible depuis la France (souris = étuis à crayons, personnages)."
+   }
+  },
+  {
+   "id": "N1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005008710094533.html",
+     "titre": "Jouet en peluche Lion Super doux et mignon, 17cm/25cm/30cm, Animal en peluche moelleux pour enfants, oreiller de câlin, dessin animé",
+     "prix_achat": 8.04,
+     "ventes": "293 vendus",
+     "note": "4.6",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "aucune visible",
+     "mention_age": "non affichée",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S6e9a4035678f46a893550fc0e8e6c0f5F.jpg",
+     "image_locale": "images_B/1005008710094533.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 3.1,
+     "remarque": "Lion beige assis, crinière douce, 3 tailles; prix d'entrée = 17 cm probablement."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005008710094533.html",
+    "raison": "Coefficient 3,10 à 24,90 €; relever le prix de la 25 cm avant de trancher."
+   }
+  },
+  {
+   "id": "V1",
+   "candidats": [
+    {
+     "url": "https://fr.aliexpress.com/item/1005009844046112.html",
+     "titre": "25 cm Simulation Kyloe crème Highland vache Animal en peluche jouet doux en peluche Highland vache Cattlle peluche cadeau d'anniversaire pour enfants",
+     "prix_achat": 7.69,
+     "ventes": "912 vendus",
+     "note": "4.8",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "cornes en tissu",
+     "mention_age": "à relever (l'annonce sœur dit 6-12 ans)",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S016993cdbf73405fa8fadd9391928d910.jpg",
+     "image_locale": "images_B/1005009844046112.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 3.24,
+     "remarque": "4 coloris dont blanc et bleu; style hirsute réaliste, pas noir et blanc doux."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005010285398837.html",
+     "titre": "25 cm Simulation Kyloe crème Highland vache Animal en peluche jouet doux en peluche Highland vache Cattlle peluche",
+     "prix_achat": 8.49,
+     "ventes": "+ 1 000 vendus",
+     "note": "4.9",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "cornes en tissu",
+     "mention_age": "6-12 ans",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S016993cdbf73405fa8fadd9391928d910.jpg",
+     "image_locale": "images_B/1005010285398837.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 2.93,
+     "remarque": "Même photo que 1005009844046112, autre vendeur probable."
+    },
+    {
+     "url": "https://fr.aliexpress.com/item/1005007098830020.html",
+     "titre": "25 cm Simulation Highland vache en peluche poupée animale doux en peluche Highland vache en peluche jouet Kawaii enfants bébé cadeaux",
+     "prix_achat": 10.59,
+     "ventes": "+ 3 000 vendus",
+     "note": "4.8 (310 avis)",
+     "boutique": "à relever",
+     "url_boutique": "à relever",
+     "livraison_fr": "gratuite dès 10 € d'achat (carte de recherche), délai à relever",
+     "yeux": "plastique",
+     "petites_pieces": "cornes en tissu",
+     "mention_age": "non affichée; fiche annonce conformité CE",
+     "personnes_sur_photo": "aucune",
+     "image_pleine_resolution": "https://ae-pic-a1.aliexpress-media.com/kf/S16c572a3e6a349b796b1049bc90f7561G.jpg",
+     "image_locale": "images_B/1005007098830020.jpg",
+     "prix_vente_vise": 24.9,
+     "coefficient": 2.35,
+     "remarque": "Fiche ouverte: coton, rembourrage PP, mention normes CE."
+    }
+   ],
+   "choix": {
+    "statut": "retenu sous réserve",
+    "url": "https://fr.aliexpress.com/item/1005009844046112.html",
+    "raison": "Coefficient 3,24 à 24,90 €; réserve de style: vache des Highlands hirsute, pas la vache noir et blanc demandée."
+   }
+  }
+ ],
+ "boutiques_gamme": [
+  {
+   "url": "https://fr.aliexpress.com/store/1102515681",
+   "nom": "Naughty Bubble Official Store",
+   "animaux_couverts": [
+    "éléphant (anneau silicone)",
+    "abeille",
+    "papillon",
+    "ours",
+    "oiseau (livres tissu)"
+   ],
+   "matieres": "minky à pois, coton, silicone",
+   "ventes_cumulees_visibles": "environ 1 460 sur 19 articles (dont livre tissu 800+, couverture de sécurité 168)",
+   "verdict": "Pas une gamme de doudous animaux: une seule annonce lovey, avec anneau détachable."
+  },
+  {
+   "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+   "nom": "boutique à relever (soft-ban)",
+   "animaux_couverts": [
+    "renard",
+    "loutre",
+    "chat",
+    "chien"
+   ],
+   "matieres": "peluche longue, rembourrage à relever",
+   "ventes_cumulees_visibles": "3 vendus",
+   "verdict": "Gamme dans une seule annonce, même style allongé et doux: couvrirait R2, T1, C1, D1; à ouvrir en priorité à la levée du soft-ban."
+  }
+ ]
+}

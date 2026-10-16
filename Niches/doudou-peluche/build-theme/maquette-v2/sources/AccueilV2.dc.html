@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Calinuage v2, accueil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.nav{display:flex;gap:28px;align-items:center;font-weight:700;font-size:15px}
+.burger{display:none}
+.h1{font-size:64px;line-height:1.05;margin:0}
+.h2{font-size:42px;line-height:1.1;margin:0}
+.kick{margin:0 0 8px;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:16px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(39,52,68,.16)}
+.card{border-radius:28px;overflow:hidden}
+.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease}
+.lift:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(61,106,142,.16)}
+.photo{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes drift{0%{transform:translateX(-36px)}50%{transform:translateX(36px)}100%{transform:translateX(-36px)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes fly{0%{opacity:1;transform:translate(0,0) scale(1)}70%{opacity:1;transform:translate(38vw,-62vh) scale(.5)}100%{opacity:0;transform:translate(40vw,-66vh) scale(.2)}}
+@keyframes bump{0%,100%{transform:scale(1)}40%{transform:scale(1.35)}70%{transform:scale(.9)}}
+@keyframes slidein{from{transform:translateX(100%)}to{transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.cloud{animation:drift 24s ease-in-out infinite}
+.star{animation:twinkle 3.4s ease-in-out infinite}
+.star.d1{animation-delay:-1.2s}.star.d2{animation-delay:-2.3s}
+.breathe{animation:breathe 9s ease-in-out infinite}
+.reveal{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+.flyer{position:fixed;left:46%;bottom:18%;z-index:60;animation:fly .9s cubic-bezier(.5,0,.3,1) forwards;pointer-events:none}
+.bump{animation:bump .6s ease .75s}
+.drawer{animation:slidein .45s cubic-bezier(.2,.8,.2,1) .7s both}
+.veil{animation:fadein .4s ease .7s both}
+.acc-body{display:grid;transition:grid-template-rows .35s ease}
+@media (prefers-reduced-motion: reduce){.cloud,.star,.breathe,.reveal,.flyer,.bump,.drawer,.veil{animation:none}.lift,.btn{transition:none}}
+@media (max-width:820px){
+.cn{font-size:16px}.wrap{padding:0 20px}
+.hero,.split{grid-template-columns:minmax(0,1fr);gap:28px}
+.g3{grid-template-columns:minmax(0,1fr);gap:20px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.nav{display:none}.burger{display:inline-flex}
+.h1{font-size:40px}.h2{font-size:30px}
+.btn{width:100%}
+.hide-m{display:none}
+}
+</style>
+</helmet>
+<div class="cn" style="background: #FBF8F2; color: #273444">
+
+<div style="background: #3D6A8E; color: #ffffff; font-size: 14px; font-weight: 700; text-align: center; padding: 10px 16px">Livraison offerte · Retours sous 14 jours · Norme CE et EN 71 indiquée sur chaque fiche</div>
+
+<header style="background: #FBF8F2; position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #E3DDD2">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 16px">
+<a href="AccueilV2.dc.html" style="display: flex; align-items: center; gap: 10px" aria-label="Calinuage, accueil">
+<svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="#CFE3F2" stroke="#3D6A8E" stroke-width="2"></path></svg>
+<span class="serif" style="font-size: 28px; font-weight: 600">Calinuage</span>
+</a>
+<nav class="nav" aria-label="Menu principal"><a href="CollectionV2.dc.html">Doudous</a><a href="CollectionV2.dc.html">Peluches</a><a href="CoffretV2.dc.html">Coffrets naissance</a><a href="SecuriteV2.dc.html">Sécurité</a><a href="AideV2.dc.html">Aide</a></nav>
+<div style="display: flex; gap: 6px; align-items: center">
+<button aria-label="Rechercher" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+<button aria-label="Panier, {{cartCount}} article" onClick="{{openCart}}" style="position: relative; width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+<sc-if value="{{hasCart}}" hint-placeholder-val="{{ false }}"><span class="{{bumpClass}}" style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 999px; background: #3D6A8E; color: #ffffff; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center">{{cartCount}}</span></sc-if>
+</button>
+<button class="burger" aria-label="Ouvrir le menu" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+</div>
+</header>
+
+<section style="position: relative; overflow: hidden; background: #EAF3FA">
+<svg class="cloud" style="position: absolute; top: 36px; left: 4%; opacity: .9" width="180" height="70" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<svg class="cloud" style="position: absolute; bottom: 40px; left: 36%; opacity: .75; animation-duration: 32s" width="140" height="54" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<svg class="star" style="position: absolute; top: 70px; left: 44%" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="#F2C14E"></path></svg>
+<svg class="star d1" style="position: absolute; top: 190px; left: 2%" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="#F2C14E"></path></svg>
+<div class="wrap hero" style="position: relative; padding-top: 72px; padding-bottom: 80px">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<span style="align-self: flex-start; background: #ffffff; color: #3D6A8E; font-weight: 800; font-size: 14px; padding: 8px 16px; border-radius: 999px">Doudous et peluches dès la naissance</span>
+<h1 class="serif h1" style="font-weight: 600">Le tout premier ami de votre enfant.</h1>
+<p style="margin: 0; font-size: 20px; max-width: 520px">Des doudous tout doux, choisis un par un, avec leur preuve de sécurité écrite sur chaque fiche.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap">
+<a class="btn" href="FicheV2.dc.html" style="background: #3D6A8E; color: #ffffff">Découvrir les doudous</a>
+<a class="btn" href="#coffret" style="background: #ffffff; color: #273444; border: 2px solid #E3DDD2">Composer un coffret</a>
+</div>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; font-weight: 700">
+<li style="display: flex; gap: 6px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"></path></svg>Norme CE et EN 71</li>
+<li style="display: flex; gap: 6px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path></svg>Livraison offerte</li>
+<li style="display: flex; gap: 6px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</li>
+</ul>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<div class="breathe" style="width: 500px; max-width: 100%; aspect-ratio: 1 / 1; border-radius: 46% 54% 50% 50% / 52% 48% 52% 48%; overflow: hidden; box-shadow: 0 34px 80px rgba(61,106,142,.22); border: 10px solid #ffffff">
+<img class="photo" src="{{img.hero}}" alt="Un doudou ourson crème posé dans un berceau blanc, devant un mur bleu ciel">
+</div>
+<span style="position: absolute; bottom: 30px; left: 8px; background: #ffffff; border-radius: 18px; padding: 12px 16px; display: flex; gap: 10px; align-items: center; box-shadow: 0 14px 30px rgba(39,52,68,.12); font-size: 14px; font-weight: 800"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3zM9 12l2 2 4-4"></path></svg>Chaque doudou porte sa preuve</span>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff; border-bottom: 1px solid #E3DDD2">
+<div class="wrap g4" style="padding-top: 26px; padding-bottom: 26px">
+<sc-for list="{{reassure}}" as="r" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 16px; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{r.icon}}"></path></svg></span>
+<div style="display: flex; flex-direction: column"><strong style="font-size: 15px">{{r.title}}</strong><span style="font-size: 14px; opacity: .75">{{r.sub}}</span></div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 88px; padding-bottom: 32px">
+<div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 32px">
+<div><p class="kick" style="color: #3D6A8E">Par moment</p><h2 class="serif h2" style="font-weight: 600">Un doudou pour chaque étape</h2></div>
+<a href="CollectionV2.dc.html" style="font-weight: 800; color: #3D6A8E">Tout voir</a>
+</div>
+<div class="g3">
+<sc-for list="{{ages}}" as="a" hint-placeholder-count="3">
+<a href="CollectionV2.dc.html" class="card lift reveal" style="display: flex; flex-direction: column; background: #ffffff; border: 1px solid #E3DDD2">
+<div style="aspect-ratio: 4 / 3; overflow: hidden"><img class="photo" src="{{a.img}}" alt="{{a.alt}}" loading="lazy"></div>
+<div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 4px">
+<span class="serif" style="font-size: 30px; font-weight: 600">{{a.label}}</span>
+<span style="font-size: 16px">{{a.sub}}</span>
+<span style="font-weight: 800; color: #3D6A8E; margin-top: 6px">Découvrir</span>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 64px; padding-bottom: 32px">
+<div class="reveal" style="margin-bottom: 32px"><p class="kick" style="color: #3D6A8E">À la une</p><h2 class="serif h2" style="font-weight: 600">Les doudous qu'on serre fort</h2></div>
+<div class="g4">
+<sc-for list="{{products}}" as="p" hint-placeholder-count="4">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<a href="FicheV2.dc.html" class="card lift" style="aspect-ratio: 4 / 5; background: {{p.bg}}; display: flex; align-items: center; justify-content: center; position: relative">
+<sc-if value="{{p.isBear}}" hint-placeholder-val="{{ true }}"><svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="{{p.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{p.fill}}"></circle><circle cx="58" cy="52" r="11" fill="#F8F0E4"></circle><circle cx="142" cy="52" r="11" fill="#F8F0E4"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="{{p.fill}}"></ellipse><circle cx="100" cy="88" r="52" fill="{{p.fill}}"></circle><ellipse cx="100" cy="104" rx="22" ry="17" fill="#F8F0E4"></ellipse><circle cx="82" cy="82" r="5" fill="#273444"></circle><circle cx="118" cy="82" r="5" fill="#273444"></circle><ellipse cx="100" cy="98" rx="7" ry="5" fill="#273444"></ellipse></svg></sc-if>
+<sc-if value="{{p.isBunny}}" hint-placeholder-val="{{ false }}"><svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="76" cy="44" rx="16" ry="40" fill="{{p.fill}}"></ellipse><ellipse cx="124" cy="44" rx="16" ry="40" fill="{{p.fill}}"></ellipse><ellipse cx="76" cy="46" rx="7" ry="28" fill="#F6CFC6"></ellipse><ellipse cx="124" cy="46" rx="7" ry="28" fill="#F6CFC6"></ellipse><ellipse cx="100" cy="152" rx="54" ry="42" fill="{{p.fill}}"></ellipse><circle cx="100" cy="100" r="48" fill="{{p.fill}}"></circle><circle cx="84" cy="96" r="5" fill="#273444"></circle><circle cx="116" cy="96" r="5" fill="#273444"></circle></svg></sc-if>
+<sc-if value="{{p.isCloud}}" hint-placeholder-val="{{ false }}"><svg width="70%" viewBox="0 0 180 120" aria-hidden="true"><path d="M30 104h118a24 24 0 0 0 2-47.9A38 38 0 0 0 82 40a30 30 0 0 0-52 16A24 24 0 0 0 30 104z" fill="{{p.fill}}"></path><circle cx="74" cy="78" r="5" fill="#273444"></circle><circle cx="106" cy="78" r="5" fill="#273444"></circle><path d="M84 90q6 6 12 0" stroke="#273444" stroke-width="3" fill="none" stroke-linecap="round"></path></svg></sc-if>
+<span style="position: absolute; top: 14px; left: 14px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 999px; color: #3D6A8E">Dès la naissance</span>
+</a>
+<div style="display: flex; justify-content: space-between; gap: 8px; align-items: center">
+<div style="display: flex; flex-direction: column"><strong style="font-size: 17px">{{p.name}}</strong><span style="font-weight: 800">[PRIX] €</span></div>
+<button aria-label="Ajouter {{p.name}} au panier" onClick="{{p.add}}" style="flex: none; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #3D6A8E; color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+</div>
+<div style="display: flex; gap: 6px" aria-hidden="true"><span style="width: 14px; height: 14px; border-radius: 50%; background: #EADBC6; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #E3DDD2"></span><span style="width: 14px; height: 14px; border-radius: 50%; background: #E4EEF6; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #E3DDD2"></span><span style="width: 14px; height: 14px; border-radius: 50%; background: #C9A98A; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #E3DDD2"></span></div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 32px">
+<div class="card split reveal" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 48px; box-sizing: border-box">
+<div style="aspect-ratio: 1 / 1; border-radius: 24px; overflow: hidden"><img class="photo" src="{{img.double}}" alt="Deux doudous ourson identiques, l'un sur l'oreiller du lit, l'autre dans un petit sac à dos" loading="lazy"></div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p class="kick" style="color: #3D6A8E; margin: 0">Prévu en double</p>
+<h2 class="serif h2" style="font-weight: 600">Un pour la maison, son jumeau pour la crèche</h2>
+<p style="margin: 0; font-size: 18px">Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais. Choisissez « En double » sur la fiche : le second vous coûte [AVANTAGE] € de moins.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 700">
+<sc-for list="{{doubleList}}" as="d" hint-placeholder-count="3"><li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #EAF3FA; display: flex; align-items: center; justify-content: center; color: #3D6A8E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{{d}}</li></sc-for>
+</ul>
+<a class="btn" href="FicheV2.dc.html" style="align-self: flex-start; background: #3D6A8E; color: #ffffff">Choisir son doudou en double</a>
+</div>
+</div>
+</section>
+
+<section id="coffret" class="wrap" style="padding-top: 72px; padding-bottom: 32px">
+<div class="card reveal" style="background: #CFE3F2; padding: 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<p class="kick" style="margin: 0; opacity: .8">Cadeau de naissance</p>
+<h2 class="serif h2" style="font-weight: 600">Le coffret naissance, prêt à offrir</h2>
+<p style="margin: 0; font-size: 18px">Un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.</p>
+</div>
+<div class="split" style="align-items: start; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap" role="tablist" aria-label="Étapes du coffret">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="3"><button role="tab" aria-selected="{{s.on}}" onClick="{{s.pick}}" style="min-height: 46px; padding: 0 18px; border-radius: 999px; border: 0; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; background: {{s.bg}}; color: {{s.ink}}">{{s.label}}</button></sc-for>
+</div>
+<sc-if value="{{stepDoudou}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{giftDoudous}}" as="g" hint-placeholder-count="3"><button onClick="{{g.pick}}" aria-pressed="{{g.on}}" style="background: #ffffff; border: 3px solid {{g.ring}}; border-radius: 20px; padding: 14px; cursor: pointer; font-family: inherit; display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 56px; height: 56px; border-radius: 50%; background: {{g.fill}}"></span><strong style="font-size: 14px">{{g.name}}</strong></button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{stepPlaid}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{giftPlaids}}" as="g" hint-placeholder-count="2"><button onClick="{{g.pick}}" aria-pressed="{{g.on}}" style="background: #ffffff; border: 3px solid {{g.ring}}; border-radius: 20px; padding: 14px; cursor: pointer; font-family: inherit; display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 80px; height: 52px; border-radius: 12px; background: {{g.fill}}"></span><strong style="font-size: 14px">{{g.name}}</strong></button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{stepCarte}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="msg" style="font-weight: 800; font-size: 15px">Votre message (120 caractères)</label>
+<textarea id="msg" maxlength="120" rows="3" placeholder="Bienvenue au monde, petit nuage." style="font-family: inherit; font-size: 16px; padding: 14px 16px; border-radius: 18px; border: 2px solid #ffffff; resize: none"></textarea>
+</div>
+</sc-if>
+<div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap">
+<button class="btn" onClick="{{addGift}}" style="background: #3D6A8E; color: #ffffff">Ajouter le coffret au panier</button>
+<span style="font-weight: 800">Total : [PRIX] €</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 4 / 3; border-radius: 24px; overflow: hidden; border: 8px solid #ffffff"><img class="photo" src="{{img.coffret}}" alt="Coffret ouvert avec un doudou ourson, un plaid bébé bleu ciel plié et une carte" loading="lazy"></div>
+<div style="background: #ffffff; border-radius: 20px; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+<strong>Dans votre coffret</strong>
+<span>Doudou : {{giftDoudou.name}}</span>
+<span>Plaid bébé : {{giftPlaid.name}}</span>
+<span>Carte avec votre message</span>
+<span style="font-weight: 800; color: #3D6A8E">Livraison offerte</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 32px">
+<div class="reveal" style="text-align: center; max-width: 680px; margin: 0 auto 36px; display: flex; flex-direction: column; gap: 12px">
+<p class="kick" style="color: #3D6A8E; margin: 0">Notre engagement</p>
+<h2 class="serif h2" style="font-weight: 600">Chaque doudou porte sa preuve</h2>
+<p style="margin: 0; font-size: 18px">Avant d'être en ligne, chaque doudou doit avoir ses papiers. Vous les retrouvez sur sa fiche.</p>
+</div>
+<div class="g4">
+<sc-for list="{{proofs}}" as="q" hint-placeholder-count="4">
+<div class="card lift reveal" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 18px; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{q.icon}}"></path></svg></span>
+<strong class="serif" style="font-size: 22px; font-weight: 600">{{q.title}}</strong>
+<span style="font-size: 15px">{{q.sub}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 32px">
+<div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 32px">
+<div><p class="kick" style="color: #3D6A8E">Conseils de parents</p><h2 class="serif h2" style="font-weight: 600">Nos guides tout doux</h2></div>
+<a href="GuideV2.dc.html" style="font-weight: 800; color: #3D6A8E">Tous les guides</a>
+</div>
+<div class="g3">
+<sc-for list="{{guides}}" as="g" hint-placeholder-count="3">
+<a href="GuideV2.dc.html" class="card lift reveal" style="background: #ffffff; border: 1px solid #E3DDD2; display: flex; flex-direction: column">
+<div style="aspect-ratio: 16 / 10; overflow: hidden"><img class="photo" src="{{g.img}}" alt="{{g.alt}}" loading="lazy"></div>
+<div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 800; color: #3D6A8E">{{g.tag}}</span><strong class="serif" style="font-size: 22px; font-weight: 600; line-height: 1.25">{{g.title}}</strong></div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 96px">
+<div class="split" style="align-items: start">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px"><p class="kick" style="color: #3D6A8E; margin: 0">Questions fréquentes</p><h2 class="serif h2" style="font-weight: 600">On vous répond</h2><p style="margin: 0; font-size: 18px">Une autre question ? Écrivez-nous, une vraie personne vous répond.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{faq}}" as="f" hint-placeholder-count="6">
+<div style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 20px; padding: 4px 24px">
+<button onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; min-height: 60px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: transparent; border: 0; font-family: inherit; font-size: 17px; font-weight: 800; color: #273444; cursor: pointer; padding: 0; text-align: left">{{f.q}}<span style="flex: none; font-size: 22px; color: #3D6A8E">{{f.sign}}</span></button>
+<div class="acc-body" style="grid-template-rows: {{f.rows}}"><div style="overflow: hidden"><p style="margin: 0 0 18px; font-size: 15px; opacity: .85">{{f.a}}</p></div></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<footer style="background: #273444; color: #ffffff">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 12px"><span class="serif" style="font-size: 28px; font-weight: 600">Calinuage</span><span style="font-size: 15px; opacity: .8">Doudous et peluches tout doux, dès la naissance.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Boutique</strong><a href="CollectionV2.dc.html">Doudous</a><a href="CollectionV2.dc.html">Peluches</a><a href="CoffretV2.dc.html">Coffrets naissance</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Aide</strong><a href="AideV2.dc.html">Livraison</a><a href="AideV2.dc.html">Retours</a><a href="SecuriteV2.dc.html">Sécurité de nos doudous</a><a href="AideV2.dc.html">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Informations</strong><a href="LegalV2.dc.html">Mentions légales</a><a href="LegalV2.dc.html">CGV</a><a href="LegalV2.dc.html">Confidentialité</a></div>
+</div>
+<span style="font-size: 13px; opacity: .65">© Calinuage. Prix TTC. Livraison offerte. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<sc-if value="{{flying}}" hint-placeholder-val="{{ false }}">
+<span class="flyer" aria-hidden="true"><svg width="90" height="90" viewBox="0 0 200 200"><circle cx="58" cy="52" r="22" fill="#EADBC6"></circle><circle cx="142" cy="52" r="22" fill="#EADBC6"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="#EADBC6"></ellipse><circle cx="100" cy="88" r="52" fill="#EADBC6"></circle><circle cx="82" cy="82" r="5" fill="#273444"></circle><circle cx="118" cy="82" r="5" fill="#273444"></circle></svg></span>
+</sc-if>
+
+<sc-if value="{{drawerOpen}}" hint-placeholder-val="{{ false }}">
+<div class="veil" onClick="{{closeCart}}" style="position: fixed; inset: 0; background: rgba(39,52,68,.35); z-index: 70"></div>
+<aside class="drawer" aria-label="Panier" style="position: fixed; top: 0; right: 0; bottom: 0; width: 400px; max-width: 92vw; background: #FBF8F2; z-index: 80; box-shadow: -20px 0 50px rgba(0,0,0,.15); display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; border-bottom: 1px solid #E3DDD2"><strong class="serif" style="font-size: 24px; font-weight: 600">Votre panier</strong><button aria-label="Fermer le panier" onClick="{{closeCart}}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 26px; cursor: pointer; color: #273444">×</button></div>
+<div style="padding: 20px 24px; display: flex; flex-direction: column; gap: 18px; flex: 1; overflow: auto">
+<div style="background: #EAF3FA; border-radius: 16px; padding: 12px 16px; font-weight: 800; font-size: 14px; color: #3D6A8E">Livraison offerte sur toute la commande</div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="width: 64px; height: 64px; border-radius: 16px; background: #EAF3FA; display: flex; align-items: center; justify-content: center"><svg width="44" height="44" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="#EADBC6"></circle><circle cx="142" cy="52" r="22" fill="#EADBC6"></circle><circle cx="100" cy="88" r="52" fill="#EADBC6"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="#EADBC6"></ellipse></svg></span><div style="flex: 1; display: flex; flex-direction: column"><strong>{{lastAdded}}</strong><span style="font-size: 14px; opacity: .75">Quantité : 1</span></div><strong>[PRIX] €</strong></div>
+<div style="border: 2px dashed #CFE3F2; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 15px">Pour aller avec</strong>
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 52px; height: 52px; border-radius: 12px; background: #CFE3F2"></span><div style="flex: 1; display: flex; flex-direction: column; font-size: 14px"><strong>Plaid bébé assorti</strong><span>[PRIX] €</span></div><button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #273444; background: #ffffff; font-family: inherit; font-weight: 800; cursor: pointer">Ajouter</button></div>
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 52px; height: 52px; border-radius: 12px; background: #EADBC6"></span><div style="flex: 1; display: flex; flex-direction: column; font-size: 14px"><strong>Le même, en double</strong><span>[AVANTAGE] € de moins sur le second</span></div><button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #273444; background: #ffffff; font-family: inherit; font-weight: 800; cursor: pointer">Ajouter</button></div>
+</div>
+</div>
+<div style="padding: 20px 24px; border-top: 1px solid #E3DDD2; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-weight: 800"><span>Sous-total</span><span>[PRIX] €</span></div>
+<a class="btn" href="PanierV2.dc.html" style="background: #3D6A8E; color: #ffffff; width: 100%">Commander</a>
+<span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 14 jours</span>
+</div>
+</aside>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6600}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { cart: 0, flying: false, drawer: false, bump: 0, last: '', step: 0, gd: 0, gp: 0, faq: 0 }; }
+  add(name) {
+    this.setState({ cart: this.state.cart + 1, flying: true, drawer: true, bump: this.state.bump + 1, last: name });
+    clearTimeout(this._t); this._t = setTimeout(() => this.setState({ flying: false }), 950);
+  }
+  componentWillUnmount() { clearTimeout(this._t); }
+  renderVals() {
+    const s = this.state;
+    const IMG = { hero: '/_blob/d38b315544b71dc5dd4b53ab599f262e', a0: '/_blob/81ae7ef845044bb918dfe47464ac165e', a1: '/_blob/634e6f15bf10cd5d4d5de2080c8425a5', a2: '/_blob/783d416cdffc3493cbcd77f1d34c8642', coffret: '/_blob/61a1d1980bc078c37390988bcf69606a', double: '/_blob/1e1a2237f248728e50ec9e39fac1a3f6' };
+    const prods = [
+      { name: 'Nuage, l’ourson', bg: '#EAF3FA', fill: '#EADBC6', isBear: true, isBunny: false, isCloud: false },
+      { name: 'Plume, le lapin', bg: '#F4EEE4', fill: '#F1E9DE', isBear: false, isBunny: true, isCloud: false },
+      { name: 'Céleste, le nuage', bg: '#E2EEF7', fill: '#ffffff', isBear: false, isBunny: false, isCloud: true },
+      { name: 'Cacao, l’ourson', bg: '#F7EBE7', fill: '#C9A98A', isBear: true, isBunny: false, isCloud: false }
+    ];
+    const stepNames = ['1. Le doudou', '2. Le plaid bébé', '3. Votre carte'];
+    const gds = [{ name: 'Nuage, l’ourson', fill: '#EADBC6' }, { name: 'Plume, le lapin', fill: '#F1E9DE' }, { name: 'Céleste, le nuage', fill: '#E4EEF6' }];
+    const gps = [{ name: 'Bleu ciel', fill: '#CFE3F2' }, { name: 'Crème', fill: '#F4EEE4' }];
+    const faqs = [
+      { q: 'À partir de quel âge peut-il dormir avec son doudou ?', a: 'Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre.' },
+      { q: 'Et s’il se perd ?', a: 'Choisissez-le « En double » : le même doudou, à l’identique, un pour la maison et un pour la crèche. Le second vous coûte [AVANTAGE] € de moins.' },
+      { q: 'Le doudou est-il lavable ?', a: 'L’entretien exact est précisé sur chaque fiche, d’après le fabricant.' },
+      { q: 'Sous quel délai est-il livré ?', a: '[Délai constaté sur commande test, décomposé : préparation + acheminement]' },
+      { q: 'La livraison est-elle payante ?', a: 'Non, la livraison est offerte sur toutes les commandes.' },
+      { q: 'Puis-je le retourner ?', a: 'Oui, vous avez 14 jours pour changer d’avis.' }
+    ];
+    return {
+      img: IMG,
+      cartCount: s.cart, hasCart: s.cart > 0, bumpClass: s.bump % 2 ? 'bump' : 'bump ', flying: s.flying, drawerOpen: s.drawer, lastAdded: s.last,
+      openCart: () => this.setState({ drawer: true }), closeCart: () => this.setState({ drawer: false }),
+      reassure: [
+        { title: 'Norme CE et EN 71', sub: 'indiquée sur chaque fiche', icon: 'M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z' },
+        { title: 'Livraison offerte', sub: 'sur toutes les commandes', icon: 'M3 7h11v9H3zM14 10h4l3 3v3h-7' },
+        { title: 'Retours 14 jours', sub: 'simples et sans justification', icon: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4' },
+        { title: 'Une vraie personne', sub: 'répond à vos messages', icon: 'M4 6h16v10H8l-4 4z' }
+      ],
+      ages: [
+        { label: 'Premiers câlins', sub: 'Le doudou plat, léger, facile à attraper', img: IMG.a0, alt: 'Un doudou plat lapin posé sur une couverture tricotée blanche' },
+        { label: 'Compagnon de sieste', sub: 'L’ourson qu’on serre pour s’endormir', img: IMG.a1, alt: 'Un doudou ourson sur un petit oreiller à l’heure de la sieste' },
+        { label: 'Ami des aventures', sub: 'La peluche qui part partout', img: IMG.a2, alt: 'Un ourson en peluche à l’entrée d’une petite tente de jeu, avec des livres' }
+      ],
+      products: prods.map((p) => ({ ...p, add: () => this.add(p.name) })),
+      doubleList: ['Le même doudou, à l’identique', 'Un pour la maison, un pour la crèche ou chez la nounou', 'Les deux arrivent ensemble, dans le même colis'],
+      steps: stepNames.map((label, i) => ({ label, on: s.step === i, bg: s.step === i ? '#273444' : '#ffffff', ink: s.step === i ? '#ffffff' : '#273444', pick: () => this.setState({ step: i }) })),
+      stepDoudou: s.step === 0, stepPlaid: s.step === 1, stepCarte: s.step === 2,
+      giftDoudous: gds.map((g, i) => ({ ...g, on: s.gd === i, ring: s.gd === i ? '#3D6A8E' : 'transparent', pick: () => this.setState({ gd: i, step: 1 }) })),
+      giftPlaids: gps.map((g, i) => ({ ...g, on: s.gp === i, ring: s.gp === i ? '#3D6A8E' : 'transparent', pick: () => this.setState({ gp: i, step: 2 }) })),
+      giftDoudou: gds[s.gd], giftPlaid: gps[s.gp],
+      addGift: () => this.add('Coffret naissance'),
+      proofs: [
+        { title: 'Sa norme', sub: 'Certificat CE et EN 71 du fabricant, consultable.', icon: 'M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3zM9 12l2 2 4-4' },
+        { title: 'Tous les âges', sub: 'Testé dès la naissance : un doudou marqué 3 ans et plus n’entre pas chez nous.', icon: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z' },
+        { title: 'Sa matière', sub: 'La composition donnée par le fabricant, mot pour mot.', icon: 'M4 7h16M4 12h16M4 17h10' },
+        { title: 'Son entretien', sub: 'Comment le laver pour qu’il reste doux.', icon: 'M5 8h14l-1.5 11h-11zM9 8V5h6v3' }
+      ],
+      guides: [
+        { tag: 'Bien choisir', title: 'Comment choisir le premier doudou de bébé', img: IMG.a0, alt: 'Doudou plat lapin sur une couverture' },
+        { tag: 'Sommeil', title: 'Le doudou et l’endormissement, ce qui aide vraiment', img: IMG.a1, alt: 'Doudou ourson à l’heure de la sieste' },
+        { tag: 'Entretien', title: 'Laver un doudou sans l’abîmer', img: IMG.double, alt: 'Deux doudous identiques' }
+      ],
+      faq: faqs.map((f, i) => ({ ...f, open: s.faq === i, sign: s.faq === i ? '−' : '+', rows: s.faq === i ? '1fr' : '0fr', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

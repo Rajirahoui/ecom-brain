@@ -1,0 +1,1855 @@
+{
+  "source": "Ubersuggest MCP serp_analysis + match_keywords, language fr, locId 2250",
+  "date_releve": "2026-10-15",
+  "regles": {
+    "top5": "5 premieres URL organiques distinctes (doublons Ubersuggest retires)",
+    "verdict": "FICHE si PRODUIT > COLLECTION+MARKETPLACE(listing) dans le top 5, COLLECTION si l'inverse, egalite = type du 1er organique",
+    "marketplace": "pages de liste d'une place de marche ou d'un comparateur (amazon /s?k=, cdiscount /r- /l-, ebay /b/, rakuten, aliexpress, idealo, cherchons). Une fiche amazon /dp/, fnac, etsy listing = PRODUIT"
+  },
+  "requetes": [
+    {
+      "requete": "doudou loutre",
+      "requete_serp": "doudou loutre",
+      "volume": 3600,
+      "sd": 23,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-04",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 0,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 0,
+        "PRODUIT": 5,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 1
+      },
+      "da_mini_top5": 82,
+      "domaine_da_mini": "cultura.com",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://www.cdiscount.com/juniors/r-peluche+loutre+qui+respire.html",
+          "domaine": "cdiscount.com",
+          "da": 91,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 3,
+          "url": "http://www.cultura.com/p-peluche-loutre-40-cm-12731490.html",
+          "domaine": "cultura.com",
+          "da": 82,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://www.etsy.com/fr/listing/1739748965/doudou-loutre-lange-au-crochet-doudou",
+          "domaine": "etsy.com",
+          "da": 92,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.amazon.fr/G%C3%A9n%C3%A9rique-Peluche-Animale-Doudou-Douillet/dp/B0GPDBNR51",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://www.ebay.fr/b/Peluche-loutre-dans-autres-peluches-et-doudous/33338/bn_7006176944",
+          "domaine": "ebay.fr",
+          "da": 90,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 12,
+          "url": "http://www.darty.com/nav/achat/ref/MC346508635.html",
+          "domaine": "darty.com",
+          "da": 88,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.fnac.com/mp41596275/Aurora-peluche-loutre-20-5-cm-marron/w-4",
+          "domaine": "fnac.com",
+          "da": 91,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 15,
+          "url": "http://www.youtube.com/shorts/lJ0Cf5tmC3k",
+          "domaine": "youtube.com",
+          "da": 100,
+          "classe": "AUTRE"
+        }
+      ]
+    },
+    {
+      "requete": "doudou renard",
+      "requete_serp": "doudou renard",
+      "volume": 2900,
+      "sd": 16,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-04",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 4,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 5,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "da_mini_top5": 11,
+      "domaine_da_mini": "maisonsyann.fr",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/renard",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 2,
+          "url": "http://mailou-tradition.com/tag/renard/",
+          "domaine": "mailou-tradition.com",
+          "da": 29,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://www.kaloo.com/fr/95-doudou-renard",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 8,
+          "url": "http://maisonsyann.fr/products/edgard-doudou-renard-ultradoux-animaux-foret",
+          "domaine": "maisonsyann.fr",
+          "da": 11,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.vertbaudet.fr/lnd/doudou-renard.htm",
+          "domaine": "vertbaudet.fr",
+          "da": 68,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://histoiredours.com/fr/recherche?search=renard",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 13,
+          "url": "http://www.youtube.com/watch?v=zeHdYyLvNU0",
+          "domaine": "youtube.com",
+          "da": 100,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 14,
+          "url": "http://www.e.leclerc/fp/doudou-bebe-renard-bio-3700335238419",
+          "domaine": "e.leclerc",
+          "da": 76,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "doudou chat",
+      "requete_serp": "doudou chat",
+      "volume": 2400,
+      "sd": 14,
+      "intention": "Transactional",
+      "cache_updated_at": "2026-10-05",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 2,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 4,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "da_mini_top5": 11,
+      "domaine_da_mini": "maisonsyann.fr",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://www.kaloo.com/fr/doudou/doudou-animal/788-doudou-chat-carre-douceur-jaune.html",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 3,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/chat",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 7,
+          "url": "http://maisonsyann.fr/products/sasha-le-chat-ecru-doux-feuillage",
+          "domaine": "maisonsyann.fr",
+          "da": 11,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://peluche.fr/doudou-chat",
+          "domaine": "peluche.fr",
+          "da": 26,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 10,
+          "url": "http://www.jacadi.fr/puericulture/eveil/doudous-et-hochets/Doudou-chat-en-velours-bouclette/p/2034590_970",
+          "domaine": "jacadi.fr",
+          "da": 54,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 12,
+          "url": "http://www.unecuillerepourdoudou.com/143-peluche-chat",
+          "domaine": "unecuillerepourdoudou.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 13,
+          "url": "http://www.istockphoto.com/fr/photos/doudou-chat",
+          "domaine": "istockphoto.com",
+          "da": 96,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 14,
+          "url": "http://histoiredours.com/fr/catalogue/les-chiens-les-chats",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "COLLECTION"
+        }
+      ]
+    },
+    {
+      "requete": "vache doudou",
+      "requete_serp": "vache doudou",
+      "volume": 2400,
+      "sd": 15,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-15",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 2,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 3,
+        "PRODUIT": 5,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 1
+      },
+      "da_mini_top5": 11,
+      "domaine_da_mini": "maisonsyann.fr",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 4,
+          "url": "http://www.doudoumalin.com/d_53_vache.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 5,
+          "url": "http://maisonsyann.fr/products/eva-la-vache-doudou-ultradoux-minky-peche-vichy-petits-carreaux",
+          "domaine": "maisonsyann.fr",
+          "da": 11,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 6,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/vache",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 7,
+          "url": "http://nattou.eu/fr/products/doudou-vache-mila-30x30-cm",
+          "domaine": "nattou.eu",
+          "da": 32,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 9,
+          "url": "http://www.amazon.fr/Doudou-Vache/s?k=Doudou Vache",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 10,
+          "url": "http://www.tiktok.com/@jfagri68/video/7662749637765319968",
+          "domaine": "tiktok.com",
+          "da": 97,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 11,
+          "url": "http://jf-agri.fr/produit/doudou-vache-claas/",
+          "domaine": "jf-agri.fr",
+          "da": 19,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.lecomptoirdesauthentics.com/product-page/doudou-peluche-b%C3%A9b%C3%A9-vache-26-cm-ultra-doux",
+          "domaine": "lecomptoirdesauthentics.com",
+          "da": 16,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 14,
+          "url": "http://www.milledoudou.com/s/90/doudou-vache-doudou-et-compagnie",
+          "domaine": "milledoudou.com",
+          "da": 28,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 15,
+          "url": "http://www.retourdaubrac.fr/doudou-tout-doux-vache-aubrac",
+          "domaine": "retourdaubrac.fr",
+          "da": 6,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "doudou chien",
+      "requete_serp": "doudou chien",
+      "volume": 2400,
+      "sd": 23,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-05",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 0,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 0,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 59,
+      "domaine_da_mini": "fr.shop-orchestra.com",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://www.laredoute.fr/ppdp/prod-552383798.aspx",
+          "domaine": "laredoute.fr",
+          "da": 79,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 3,
+          "url": "http://fr.shop-orchestra.com/fr/puericulture/sommeil/aide-au-sommeil/doudous/doudou-chien-charlie---caramel-PJQC15.html",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 7,
+          "url": "http://fr.aliexpress.com/w/wholesale-doudou-pour-chien.html",
+          "domaine": "fr.aliexpress.com",
+          "da": 94,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 8,
+          "url": "http://fr.shopping.rakuten.com/s/peluche+doudou+chien+beige+blanc",
+          "domaine": "fr.shopping.rakuten.com",
+          "da": 91,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 9,
+          "url": "http://www.amazon.fr/Nattou-Doudou-Chien-Fixation-t%C3%A9tine/dp/B0FLG9DS3T",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "elephant doudou",
+      "requete_serp": "elephant doudou",
+      "volume": 1900,
+      "sd": 16,
+      "intention": "Informational",
+      "cache_updated_at": "2026-09-27",
+      "shopping": false,
+      "top5": {
+        "COLLECTION": 3,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 4,
+        "PRODUIT": 4,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 21,
+      "domaine_da_mini": "peluche-suteki.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://histoiredours.com/fr/recherche?search=elephant",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/elephant",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 4,
+          "url": "http://www.doudoumalin.com/d_18_elephant.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 5,
+          "url": "http://www.amazon.fr/doudou-elephant/s?k=doudou elephant",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 6,
+          "url": "http://peluche-suteki.com/products/peluche-elephant-bebe",
+          "domaine": "peluche-suteki.com",
+          "da": 21,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 9,
+          "url": "http://www.bebe9.com/doudou-elephant-gris.html",
+          "domaine": "bebe9.com",
+          "da": 51,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.cdiscount.com/pret-a-porter/bebe-puericulture/eveil-jouets-1er-age/doudou-et-hochet/doudou-elephant/l-11317250107.html",
+          "domaine": "cdiscount.com",
+          "da": 91,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 11,
+          "url": "http://cyrillus.fr/products/m-peluche-peluche-elephan-1242-bleu-moyen-bicolore-multic-3_9942",
+          "domaine": "cyrillus.fr",
+          "da": 58,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.moulinroty-maboutique.com/peluche-petit-elephant-tout-autour-du-monde-moulin-roty.html",
+          "domaine": "moulinroty-maboutique.com",
+          "da": 28,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 14,
+          "url": "http://www.ma-peluche.fr/peluche-animaux/peluche-elephant/",
+          "domaine": "ma-peluche.fr",
+          "da": 25,
+          "classe": "COLLECTION"
+        }
+      ]
+    },
+    {
+      "requete": "souris doudou",
+      "requete_serp": "souris doudou",
+      "volume": 1900,
+      "sd": 15,
+      "intention": "Commercial",
+      "cache_updated_at": "2026-10-15",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 3,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 5,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 1
+      },
+      "da_mini_top5": 28,
+      "domaine_da_mini": "moulinroty-maboutique.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 3,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/souris",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 4,
+          "url": "http://www.moulinroty-maboutique.com/doudou-souris-rose-la-petite-ecole-de-danse.html",
+          "domaine": "moulinroty-maboutique.com",
+          "da": 28,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 5,
+          "url": "http://www.kaloo.com/fr/94-doudou-souris",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 6,
+          "url": "http://mailou-tradition.com/tag/souris/",
+          "domaine": "mailou-tradition.com",
+          "da": 29,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 7,
+          "url": "http://www.amazon.fr/doudou-souris/s?k=doudou souris",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 9,
+          "url": "http://histoiredours.com/fr/recherche?search=souris",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 10,
+          "url": "http://www.doudoumalin.com/d_48_souris.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 11,
+          "url": "http://www.cherchons.com/dossier/doudou-souris.html",
+          "domaine": "cherchons.com",
+          "da": 50,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 13,
+          "url": "http://www.youtube.com/watch?v=tqKHt3G-hn4",
+          "domaine": "youtube.com",
+          "da": 100,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 14,
+          "url": "http://fr.shop-orchestra.com/fr/puericulture/sommeil/aide-au-sommeil/doudous/doudou-amusette---souris-PJQ9DM.html",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "mouton doudou",
+      "requete_serp": "mouton doudou",
+      "volume": 1900,
+      "sd": 15,
+      "intention": "Commercial",
+      "cache_updated_at": "2026-10-15",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 2,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 3,
+        "PRODUIT": 3,
+        "ARTICLE": 1,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 17,
+      "domaine_da_mini": "sosdoudoubebe.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 3,
+          "url": "http://doudouetcompagnie.com/fr/produit/mini-doudou-mouton-plat-orange-19-cm",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 4,
+          "url": "http://www.sosdoudoubebe.com/etiquette-produit/mouton/",
+          "domaine": "sosdoudoubebe.com",
+          "da": 17,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 8,
+          "url": "http://www.amazon.fr/doudou-mouton/s?k=doudou le mouton",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 9,
+          "url": "http://pitigaia.fr/produit/doudou-mouton-coton-bio/",
+          "domaine": "pitigaia.fr",
+          "da": 19,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.littlecheris.fr/fr/cadeau-naissance/doudou-mouton",
+          "domaine": "littlecheris.fr",
+          "da": 20,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 11,
+          "url": "http://www.bcd-jeux.fr/mini-peluche-20cm/31250-peluche-mouton-17-cm-doudou-de-la-ferme-avec-boite-sonore-doudou-et-compagnie.html",
+          "domaine": "bcd-jeux.fr",
+          "da": 32,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 12,
+          "url": "http://www.zepelucheclub.com/blog/la-peluche-mouton-c16.html",
+          "domaine": "zepelucheclub.com",
+          "da": 19,
+          "classe": "ARTICLE"
+        },
+        {
+          "position": 13,
+          "url": "http://www.pamplemoussepeluches.com/collections/doudou-peluche-mouton",
+          "domaine": "pamplemoussepeluches.com",
+          "da": 21,
+          "classe": "COLLECTION"
+        }
+      ]
+    },
+    {
+      "requete": "koala doudou",
+      "requete_serp": "koala doudou",
+      "volume": 1600,
+      "sd": 15,
+      "intention": "Commercial",
+      "cache_updated_at": "2026-10-15",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 1,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 3,
+        "PRODUIT": 6,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 9,
+      "domaine_da_mini": "millepeluches.fr",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 3,
+          "url": "http://www.districenter.fr/14919-2709107-doudou-plat-koala.html",
+          "domaine": "districenter.fr",
+          "da": 38,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 4,
+          "url": "http://www.unecuillerepourdoudou.com/les-petits-doudous/2866-doudou-hochet-yoca-koala-doudou-compagnie.html",
+          "domaine": "unecuillerepourdoudou.com",
+          "da": 34,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 5,
+          "url": "http://www.natureetdecouvertes.com/v/doudou-koala",
+          "domaine": "natureetdecouvertes.com",
+          "da": 69,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 6,
+          "url": "http://millepeluches.fr/products/peluche-doudou-koala-bleu-gaze-coton",
+          "domaine": "millepeluches.fr",
+          "da": 9,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 7,
+          "url": "http://www.idealo.fr/liste/117092517/doudou-koala.html",
+          "domaine": "idealo.fr",
+          "da": 67,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 9,
+          "url": "http://www.fnac.com/Doudou-plat-Doudou-et-Compagnie-Yoca-le-Koala/a15789300/avis",
+          "domaine": "fnac.com",
+          "da": 91,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.ileoudoudou.fr/doudou/9070/Doudou-petit-koala-UNICEF-DC3787-Doudou-et-compagnie",
+          "domaine": "ileoudoudou.fr",
+          "da": 27,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://zepelucheclub.com/87-peluche-koala-et-doudou-koala",
+          "domaine": "zepelucheclub.com",
+          "da": 19,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://www.fnac.com/mp46620669/Doudou-et-compagnie-DOUDOU-BOULE-Koala/w-4",
+          "domaine": "fnac.com",
+          "da": 91,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.okaidi.fr/v/doudou-koala",
+          "domaine": "okaidi.fr",
+          "da": 52,
+          "classe": "COLLECTION"
+        }
+      ]
+    },
+    {
+      "requete": "doudou singe",
+      "requete_serp": "doudou singe",
+      "volume": 1600,
+      "sd": 14,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-15",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 1,
+        "PRODUIT": 4,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 1,
+        "PRODUIT": 7,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 8,
+      "domaine_da_mini": "sublimtout.com",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://carotteetcie.com/products/doudou-plat-singe-rouge",
+          "domaine": "carotteetcie.com",
+          "da": 22,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 5,
+          "url": "http://www.ma-peluche.fr/peluche-animaux/peluche-singe/peluche-singe-tout-doux/",
+          "domaine": "ma-peluche.fr",
+          "da": 25,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://peluche.fr/doudou-singe",
+          "domaine": "peluche.fr",
+          "da": 26,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 9,
+          "url": "http://la-pelucherie.com/products/peluche-singe",
+          "domaine": "la-pelucherie.com",
+          "da": 31,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://sublimtout.com/doudous/144-doudou-singe-personnalisable.html",
+          "domaine": "sublimtout.com",
+          "da": 8,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 12,
+          "url": "http://pelucheanimaux.fr/products/doudou-singe-orange",
+          "domaine": "pelucheanimaux.fr",
+          "da": 11,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.zepelucheclub.com/92-peluche-singe-patchwork-25-cm-sigikid.html",
+          "domaine": "zepelucheclub.com",
+          "da": 19,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 14,
+          "url": "http://www.j-media.fr/peluche-singe-a-personnaliser.html",
+          "domaine": "j-media.fr",
+          "da": 27,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "doudou oie",
+      "requete_serp": "doudou oie",
+      "volume": 1600,
+      "sd": 15,
+      "intention": "Informational",
+      "cache_updated_at": "2026-09-11",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 0,
+        "PRODUIT": 5,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 0,
+        "PRODUIT": 8,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 11,
+      "domaine_da_mini": "maisonsyann.fr",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://www.petitpicotin.com/fr/doudous-oie/4871-alba-l-oie.html",
+          "domaine": "petitpicotin.com",
+          "da": 33,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 5,
+          "url": "http://maisonsyann.fr/products/bertille-l-oie-minky-beige-arc-en-ciel-doudou-personnalisable",
+          "domaine": "maisonsyann.fr",
+          "da": 11,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 6,
+          "url": "http://little-dutch.com/fr-fr/products/doudou-blanc-petite-oie",
+          "domaine": "little-dutch.com",
+          "da": 36,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 7,
+          "url": "http://monlitcabane.com/fr/doudous/8736-doudou-oie.html",
+          "domaine": "monlitcabane.com",
+          "da": 39,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.etsy.com/fr/listing/1670788482/peluche-oie-eva",
+          "domaine": "etsy.com",
+          "da": 92,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://www.bebe9.com/doudou-carre-oie-newborn-naturals-blanc.html",
+          "domaine": "bebe9.com",
+          "da": 51,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 12,
+          "url": "http://www.lesraffineurs.com/peluches-doudous/4387-peluche-bruit-blanc-oie.html",
+          "domaine": "lesraffineurs.com",
+          "da": 50,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.idealo.fr/liste/122288576/doudou-oie.html",
+          "domaine": "idealo.fr",
+          "da": 67,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 15,
+          "url": "http://12avril.com/products/doudou-prenom-personnalise-mme-oie",
+          "domaine": "12avril.com",
+          "da": 16,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 17,
+          "url": "http://www.amazon.fr/doudou-oie/s?k=doudou oie",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        }
+      ]
+    },
+    {
+      "requete": "doudou lion",
+      "requete_serp": "doudou lion",
+      "volume": 1600,
+      "sd": 17,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-05",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 3,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 3,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 2,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 34,
+      "domaine_da_mini": "doudoumalin.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/lion",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://www.kaloo.com/fr/doudou/doudou-animal/784-doudou-lion-nougat.html",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 7,
+          "url": "http://www.doudoumalin.com/d_28_lion.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 8,
+          "url": "http://www.vertbaudet.fr/lnd/doudou-lion.htm",
+          "domaine": "vertbaudet.fr",
+          "da": 68,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 9,
+          "url": "http://www.idealo.fr/liste/122495255/doudou-et-compagnie-lion.html",
+          "domaine": "idealo.fr",
+          "da": 67,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 10,
+          "url": "http://fr.shop-orchestra.com/fr/puericulture/jouets/jouets-0-2-ans/doudous/doudou-lion-jaune-plat-avec-petales-boh39aime-27cm-PJQFFA.html",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://www.lesjeuxdemma.fr/jouet/doudou-lion-leon-vert-deau-leobulle/",
+          "domaine": "lesjeuxdemma.fr",
+          "da": 18,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.amazon.fr/Doudou-Lion/s?k=Doudou Lion",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        }
+      ]
+    },
+    {
+      "requete": "doudou dinosaure",
+      "requete_serp": "doudou dinosaure",
+      "volume": 1600,
+      "sd": 14,
+      "intention": "Informational",
+      "cache_updated_at": "2026-09-11",
+      "shopping": false,
+      "top5": {
+        "COLLECTION": 4,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 5,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 1
+      },
+      "da_mini_top5": 19,
+      "domaine_da_mini": "manufacturedesbebesfrancais.fr",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/dinosaures",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 2,
+          "url": "http://www.noukies.com/fr/douceur/dinosaure-bebe",
+          "domaine": "noukies.com",
+          "da": 49,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://www.doudoumalin.com/d_15_dinosaure.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 4,
+          "url": "http://www.milledoudou.com/s/19/doudou-dinosaure",
+          "domaine": "milledoudou.com",
+          "da": 28,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 5,
+          "url": "http://www.manufacturedesbebesfrancais.fr/produit/doudou-dinosaure-vert-eucalyptus/",
+          "domaine": "manufacturedesbebesfrancais.fr",
+          "da": 19,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 7,
+          "url": "http://fr.shop-orchestra.com/fr/lp/doudou-dino",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 8,
+          "url": "http://histoiredours.com/fr/produit/peluche-dinosaure-bleu-40-cm",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 9,
+          "url": "http://www.troiskilossept.com/fr/doudou/2281-doudou-dinosaure-diplododo.html",
+          "domaine": "troiskilossept.com",
+          "da": 27,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://www.amazon.fr/doudou-dinosaure/s?k=doudou dinosaure",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 12,
+          "url": "http://www.facebook.com/gaelatelierscouture/videos/1692361888574338/",
+          "domaine": "facebook.com",
+          "da": 96,
+          "classe": "AUTRE"
+        }
+      ]
+    },
+    {
+      "requete": "doudou panda",
+      "requete_serp": "doudou panda",
+      "volume": 1300,
+      "sd": 14,
+      "intention": "Informational",
+      "cache_updated_at": "2026-09-12",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 3,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 5,
+        "PRODUIT": 4,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 17,
+      "domaine_da_mini": "babynat.fr",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/panda",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://boutique.zoobeauval.com/produit-107-doudou-plat-panda-yuan-meng",
+          "domaine": "boutique.zoobeauval.com",
+          "da": 60,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 4,
+          "url": "http://www.doudoumalin.com/d_36_panda.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 5,
+          "url": "http://www.babynat.fr/fr/mon-p-tit-panda/1015/doudou-mon-p-tit-panda/11690.html",
+          "domaine": "babynat.fr",
+          "da": 17,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://www.vertbaudet.fr/lnd/doudou-panda.htm",
+          "domaine": "vertbaudet.fr",
+          "da": 68,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 10,
+          "url": "http://histoiredours.com/fr/recherche?search=panda",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://www.amazon.fr/doudou-panda/s?k=doudou panda",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 14,
+          "url": "http://www.bcd-jeux.fr/doudou-et-peluche/18885-doudou-plat-panda-vert-avec-marionnette-a-doigt-30-cm-doudou-et-compagnie-3700335240566.html",
+          "domaine": "bcd-jeux.fr",
+          "da": 32,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 15,
+          "url": "http://www.bbi-kermesse.com/peluches-traditionnelles/8552-PELUCHE-PANDA-AVEC-DOUDOU-25-CM-3701384540492.html",
+          "domaine": "bbi-kermesse.com",
+          "da": 27,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 17,
+          "url": "http://bananair.fr/collections/peluches-panda",
+          "domaine": "bananair.fr",
+          "da": 27,
+          "classe": "COLLECTION"
+        }
+      ]
+    },
+    {
+      "requete": "tortue doudou",
+      "requete_serp": "tortue doudou",
+      "volume": 1300,
+      "sd": 13,
+      "intention": "Commercial",
+      "cache_updated_at": "2026-10-15",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 3,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 3,
+        "PRODUIT": 3,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 19,
+      "domaine_da_mini": "univers-tortue.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://www.doudoumalin.com/d_52_tortue.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://www.deglingos.com/products/peluche-ptipotos-tortue-maman-bebe-rose",
+          "domaine": "deglingos.com",
+          "da": 32,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://www.idealo.fr/liste/119210947/doudou-tortue.html",
+          "domaine": "idealo.fr",
+          "da": 67,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 10,
+          "url": "http://www.milledoudou.com/s/57/doudou-tortue",
+          "domaine": "milledoudou.com",
+          "da": 28,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 11,
+          "url": "http://www.univers-tortue.com/peluches-tortue/",
+          "domaine": "univers-tortue.com",
+          "da": 19,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://mallaucrochet.com/products/doudou-tortue-spring-flowers-copie",
+          "domaine": "mallaucrochet.com",
+          "da": 12,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 14,
+          "url": "http://www.maisonsdumonde.com/FR/fr/p/peluche-tortue-100-cotton-M21074640.htm",
+          "domaine": "maisonsdumonde.com",
+          "da": 78,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "doudou girafe",
+      "requete_serp": "doudou girafe",
+      "volume": 1900,
+      "sd": 17,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-05",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 3,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 4,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 2
+      },
+      "da_mini_top5": 17,
+      "domaine_da_mini": "babynat.fr",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://www.babynat.fr/fr/tikou-la-girafe/1128/doudou-tikou-la-girafe/12619.html",
+          "domaine": "babynat.fr",
+          "da": 17,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 3,
+          "url": "http://www.sophielagirafe.fr/fr/45-peluches-doudous",
+          "domaine": "sophielagirafe.fr",
+          "da": 49,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 8,
+          "url": "http://www.doudoumalin.com/d_19_girafe.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 9,
+          "url": "http://www.amazon.fr/doudou-girafe/s?k=doudou girafe",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 10,
+          "url": "http://fr.shop-orchestra.com/fr/lp/doudou-girafe",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://fr.pinterest.com/ideas/doudou-girafe/915837257819/",
+          "domaine": "fr.pinterest.com",
+          "da": 94,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 13,
+          "url": "http://www.youtube.com/watch?v=-nRVpgeavY0",
+          "domaine": "youtube.com",
+          "da": 100,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 15,
+          "url": "http://www.noukies.com/fr/douceur/peluche-girafe-bebe",
+          "domaine": "noukies.com",
+          "da": 49,
+          "classe": "COLLECTION"
+        }
+      ]
+    },
+    {
+      "requete": "doudou rose lapin",
+      "requete_serp": "doudou lapin rose",
+      "volume": 2400,
+      "sd": 17,
+      "intention": "Commercial",
+      "cache_updated_at": "2026-10-05",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 2,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 2,
+        "PRODUIT": 5,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 29,
+      "domaine_da_mini": "mailou-tradition.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 2,
+          "url": "http://doudouetcompagnie.com/fr/produit/lapin-doudou-r-doudou-lapin-rose-poudre-29-cm",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 3,
+          "url": "http://www.kaloo.com/fr/99-doudou-rose",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 7,
+          "url": "http://mailou-tradition.com/boutique-mailou-tradition/doudou-fabrique-en-france/doudou-plat/doudou-lapin-bois-de-rose-dorlotin-3/",
+          "domaine": "mailou-tradition.com",
+          "da": 29,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://www.amazon.fr/doudou-lapin-rose/s?k=doudou lapin rose",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 9,
+          "url": "http://www.okaidi.fr/v/lapin-doudou-rose",
+          "domaine": "okaidi.fr",
+          "da": 52,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://www.doudoumalin.com/produit-294709-doudou_et_compagnie_lapin_etoi.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.madeinbebe.com/boutique/fr/doudou-rose-lapin-bonbon-3377/a3377",
+          "domaine": "madeinbebe.com",
+          "da": 37,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 14,
+          "url": "http://www.sosdoudoubebe.com/boutique/doudous/doudous-divers/doudous-marques-diverses-de-m-a-z/doudou-lapin-mouchoir-rose-blanc-gris-vib-very-important-baby/",
+          "domaine": "sosdoudoubebe.com",
+          "da": 17,
+          "classe": "PRODUIT"
+        }
+      ]
+    },
+    {
+      "requete": "doudou ours",
+      "requete_serp": "doudou ours",
+      "volume": 2900,
+      "sd": 21,
+      "intention": "Informational",
+      "cache_updated_at": "2026-10-04",
+      "shopping": false,
+      "top5": {
+        "COLLECTION": 1,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 3,
+        "AUTRE": 0
+      },
+      "top10": {
+        "COLLECTION": 1,
+        "PRODUIT": 1,
+        "ARTICLE": 0,
+        "MARKETPLACE": 3,
+        "AUTRE": 0
+      },
+      "da_mini_top5": 59,
+      "domaine_da_mini": "fr.shop-orchestra.com",
+      "verdict": "COLLECTION",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://fr.shop-orchestra.com/fr/lp/doudou-ours-marron",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 3,
+          "url": "http://www.idealo.fr/liste/124173621/doudou-ours-plat.html",
+          "domaine": "idealo.fr",
+          "da": 67,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 4,
+          "url": "http://www.cultura.com/p-doudou-collector-ours-taupe-10258050.html",
+          "domaine": "cultura.com",
+          "da": 82,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 5,
+          "url": "http://www.cdiscount.com/pret-a-porter/r-doudou+plat+ours+gemo.html",
+          "domaine": "cdiscount.com",
+          "da": 91,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 6,
+          "url": "http://fr.shopping.rakuten.com/nav/Enfant_jouets_doudou/f8/Ours",
+          "domaine": "fr.shopping.rakuten.com",
+          "da": 91,
+          "classe": "MARKETPLACE"
+        }
+      ]
+    },
+    {
+      "requete": "doudou plat lapin",
+      "requete_serp": "doudou lapin plat",
+      "volume": 720,
+      "sd": 20,
+      "intention": "Transactional",
+      "cache_updated_at": "2026-09-10",
+      "shopping": true,
+      "top5": {
+        "COLLECTION": 2,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 0,
+        "AUTRE": 1
+      },
+      "top10": {
+        "COLLECTION": 5,
+        "PRODUIT": 2,
+        "ARTICLE": 0,
+        "MARKETPLACE": 1,
+        "AUTRE": 2
+      },
+      "da_mini_top5": 29,
+      "domaine_da_mini": "mailou-tradition.com",
+      "verdict": "FICHE",
+      "resultats": [
+        {
+          "position": 1,
+          "url": "http://doudouetcompagnie.com/fr/produit/doudou-r-lapin-blanc-doudou-plat-18-cm",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 5,
+          "url": "http://mailou-tradition.com/boutique-mailou-tradition/doudou-fabrique-en-france/doudou-plat/doudou-plat-lapin-ivoire-dorlotin/",
+          "domaine": "mailou-tradition.com",
+          "da": 29,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 6,
+          "url": "http://www.kaloo.com/fr/92-doudou-lapin",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 7,
+          "url": "http://www.doudoumalin.com/d_26_lapin.html",
+          "domaine": "doudoumalin.com",
+          "da": 34,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 8,
+          "url": "http://fr.pinterest.com/ideas/doudou-lapin-couture-patron/951600327630/",
+          "domaine": "fr.pinterest.com",
+          "da": 94,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 12,
+          "url": "http://www.autourdebebe.com/c/16020100/produits/eveil-et-jeux/doudou-et-peluche/doudou-plat",
+          "domaine": "autourdebebe.com",
+          "da": 55,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 13,
+          "url": "http://fr.shop-orchestra.com/fr/lp/doudou-plat-lapin",
+          "domaine": "fr.shop-orchestra.com",
+          "da": 59,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 14,
+          "url": "http://www.berceaumagique.com/doudou-plat.html",
+          "domaine": "berceaumagique.com",
+          "da": 50,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 15,
+          "url": "http://www.instagram.com/reel/C7Hg171MvKm/",
+          "domaine": "instagram.com",
+          "da": 94,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 18,
+          "url": "http://www.cherchons.com/dossier/doudou-lapin.html",
+          "domaine": "cherchons.com",
+          "da": 50,
+          "classe": "MARKETPLACE"
+        }
+      ]
+    },
+    {
+      "requete": "doudou nuage",
+      "volume": 140,
+      "sd": 16,
+      "intention": "Transactional",
+      "serp": "indisponible (MCP: erreur de schema x3 puis 504)"
+    }
+  ],
+  "recoupement": [
+    {
+      "paire": [
+        "doudou loutre",
+        "peluche loutre"
+      ],
+      "cache_peluche": "2026-10-04",
+      "shopping_peluche": false,
+      "urls_communes": [
+        "http://www.cdiscount.com/juniors/r-peluche+loutre+qui+respire.html"
+      ],
+      "nb_urls_communes": 1,
+      "domaines_communs": [
+        "amazon.fr",
+        "cdiscount.com",
+        "cultura.com",
+        "darty.com"
+      ],
+      "verdict": "pages separees",
+      "resultats_peluche": [
+        {
+          "position": 1,
+          "url": "http://www.cdiscount.com/juniors/r-peluche+loutre+qui+respire.html",
+          "domaine": "cdiscount.com",
+          "da": 91,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 3,
+          "url": "http://www.laredoute.fr/lndng/ctlg.aspx?artcl=peluche-loutre",
+          "domaine": "laredoute.fr",
+          "da": 79,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 4,
+          "url": "http://www.amazon.fr/EPRHAY-36-Peluche-Adorable-compagnon/dp/B0FRMDFHP3",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 6,
+          "url": "http://www.darty.com/nav/achat/ref/MC351161100.html",
+          "domaine": "darty.com",
+          "da": 88,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 7,
+          "url": "http://www.amazon.fr/NICI-Sleeping-Peluches-Animaux-dormants/dp/B0HD6WLJVQ",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 8,
+          "url": "http://www.e.leclerc/fp/peluche-loutre-couche-25-cm-3760092656819",
+          "domaine": "e.leclerc",
+          "da": 76,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 9,
+          "url": "http://www.cultura.com/p-peluche-loutre-de-mer-40-cm-wild-planet-k7976-12713202.html",
+          "domaine": "cultura.com",
+          "da": 82,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 10,
+          "url": "http://www.carrefour.fr/p/peluche-loutre-de-mer-40-cm-wild-planet-k7976-3701267515913",
+          "domaine": "carrefour.fr",
+          "da": 80,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://www.leboncoin.fr/ad/jeux_jouets/3249605769",
+          "domaine": "leboncoin.fr",
+          "da": 86,
+          "classe": "MARKETPLACE"
+        }
+      ]
+    },
+    {
+      "paire": [
+        "doudou renard",
+        "peluche renard"
+      ],
+      "cache_peluche": "2026-09-05",
+      "shopping_peluche": true,
+      "urls_communes": [
+        "http://doudouetcompagnie.com/fr/catalogue/renard",
+        "http://histoiredours.com/fr/recherche?search=renard"
+      ],
+      "nb_urls_communes": 2,
+      "domaines_communs": [
+        "doudouetcompagnie.com",
+        "histoiredours.com",
+        "kaloo.com",
+        "youtube.com"
+      ],
+      "verdict": "pages separees",
+      "resultats_peluche": [
+        {
+          "position": 3,
+          "url": "http://histoiredours.com/fr/recherche?search=renard",
+          "domaine": "histoiredours.com",
+          "da": 24,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 4,
+          "url": "http://www.kaloo.com/fr/84-peluche-renard",
+          "domaine": "kaloo.com",
+          "da": 40,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 6,
+          "url": "http://www.amazon.fr/peluche-renard/s?k=peluche renard",
+          "domaine": "amazon.fr",
+          "da": 93,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 10,
+          "url": "http://www.gipsytoys.com/fr/1200-renard-80-cm.html",
+          "domaine": "gipsytoys.com",
+          "da": 28,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 11,
+          "url": "http://doudouetcompagnie.com/fr/catalogue/renard",
+          "domaine": "doudouetcompagnie.com",
+          "da": 45,
+          "classe": "COLLECTION"
+        },
+        {
+          "position": 12,
+          "url": "http://www.madeinbebe.com/boutique/fr/unicef-bebe-moi--renard-doudou-et-compagnie/a234241",
+          "domaine": "madeinbebe.com",
+          "da": 37,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 13,
+          "url": "http://www.lepetitsouk.fr/p/peluche-renard.html",
+          "domaine": "lepetitsouk.fr",
+          "da": 41,
+          "classe": "PRODUIT"
+        },
+        {
+          "position": 14,
+          "url": "http://www.youtube.com/watch?v=OqHtfZofbSk",
+          "domaine": "youtube.com",
+          "da": 100,
+          "classe": "AUTRE"
+        },
+        {
+          "position": 15,
+          "url": "http://www.idealo.fr/liste/119236653/peluche-renard.html",
+          "domaine": "idealo.fr",
+          "da": 67,
+          "classe": "MARKETPLACE"
+        },
+        {
+          "position": 18,
+          "url": "http://www.zepelucheclub.com/786-peluche-renard-27-cm-unitoys.html",
+          "domaine": "zepelucheclub.com",
+          "da": 19,
+          "classe": "PRODUIT"
+        }
+      ]
+    }
+  ]
+}

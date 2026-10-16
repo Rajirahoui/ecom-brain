@@ -1,0 +1,2887 @@
+{
+ "date": "2026-10-12",
+ "credits": {
+  "avant": 7747,
+  "apres": 7566,
+  "consommes": 181,
+  "budget": 200,
+  "source": "GET /v1/usage avant, header x-credits-remaining apres"
+ },
+ "requetes": [
+  {
+   "nom": "meta_doudou",
+   "endpoint": "POST /v1/ads/query",
+   "corps": {
+    "search": [
+     "doudou"
+    ],
+    "searchType": "adCopy",
+    "platforms": [
+     "facebook"
+    ],
+    "adCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "status": "active",
+    "sortBy": "longestRunning",
+    "order": "desc",
+    "limit": 30,
+    "maxAdsPerBrand": 1,
+    "spendPeriod": "total"
+   },
+   "credits": 45,
+   "total_marche": 374,
+   "annonces": [
+    {
+     "id": "facebook_615838064288385",
+     "annonceur": "MERA éditions",
+     "domaine": "instagram.com",
+     "landing": "http://instagram.com/meraeditions",
+     "jours": 647,
+     "premiere_vue": "2025-01-03",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 243010,
+     "spend_estime_eur_cpm9": 2187,
+     "texte": "EN LIBRAIRIE LE 14 FEVRIER 2025\n\nSI DIEU AVAIT VOULU QUE LES HOMMES JOUENT AUX ÉCHECS, IL LES AURAIT FAITS NOIRS OU BLANCS\n\nUN CORPS COUVERT DE PEINTURE BLANCHE\nUn soir de novembre, le corps d’une jeune femme est retrouvé sur l’île finlandaise de Seurasaari, recouvert de peinture blanche. Après autopsie, la brigade criminelle d’Helsinki découvre avec horreur une pièce d’échecs coincée dans son œsophage.\n\nUNE PARTIE D’ÉCHECS GLAÇANTE\nLorsque l’inspecteur en charge de l’affaire reçoit une lettre anonyme, il s’aperçoit que le code qu’elle contient indique un coup d’échecs et, pire encore, l’endroit exact où se situe la scène de crime. La piste d’un maniaque obsédé par ce jeu se dessine alors.\n\nLA PIÈCE MAÎTRESSE\nTandis que la rumeur d’un tueur en série enfle, Milo Perho, galeriste d’art et profileur, est appelé en renfort. Afin de résoudre l’enquête, il n’aura d’autre choix que d’affronter les fantômes de son passé, car le seul à pouvoir l’aider est Stanislav. Un redoutable champion d’échecs, et son ancien beau-père…\nUne partie angoissante débute alors, où chaque coup peut se révéler fatal.\n\nÉchec et mat est le premier volet de la série « Milo Perho », au suspense envoûtant, signée Max Seeck, un écrivain de renommée mondiale.\n\nNous tenons à remercier tout particulièrement Doudou Masta pour avoir prêté sa voix. Il a également doublé Vin Diesel et vous pourrez le voir dans la série @hpitf1 au coté de @audrey.fleurot et @mehdi_nebbou_oh_fit_ciel \n\n@doudoumasta_off @adrienlhommedieu @maxseeck @elinaahlbackliteraryagency \n\n#livre #lire #lectureterminee #livreaddict #lecteurcompulsif #lectricecompulsive #passionlecture #lectureplaisir #booklover #bookstagramfrance #bookstagram #bookstagramfrançais #avislecture #avislectures #critiqueslitteraires #chroniqueslittéraires #avislivre\n#polaraddict #romanpolar #passionpolar #thrilleraddict",
+     "cta": "VIEW INSTAGRAM PROFILE",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 30
+    },
+    {
+     "id": "facebook_1269179517486792",
+     "annonceur": "Kaloo",
+     "domaine": "kaloo.com",
+     "landing": "https://www.kaloo.com/fr/133-prix-doux",
+     "jours": 615,
+     "premiere_vue": "2025-02-04",
+     "derniere_vue": "2026-10-10",
+     "statut": "active",
+     "media": "image",
+     "reach": 24223,
+     "spend_estime_eur_cpm9": 218,
+     "texte": "Votre prochain compagnon de câlins vous attend. Revenez vite pour trouver le doudou parfait !",
+     "cta": "SHOP NOW",
+     "cta_description": "€34.99  | Peluche Ours Gris Prestige 38 cm",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 8
+    },
+    {
+     "id": "facebook_1380531513316898",
+     "annonceur": "Kaloo",
+     "domaine": "kaloo.com",
+     "landing": "https://www.kaloo.com/fr/133-prix-doux",
+     "jours": 614,
+     "premiere_vue": "2025-02-05",
+     "derniere_vue": "2026-10-10",
+     "statut": "active",
+     "media": "image",
+     "reach": 18503,
+     "spend_estime_eur_cpm9": 167,
+     "texte": "Une expérience d'achat aussi douce que nos peluches. Laissez-vous séduire par Kaloo, approuvé par nos clients ! ⭐",
+     "cta": "SHOP NOW",
+     "cta_description": "Plus qu'un simple doudou",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 8
+    },
+    {
+     "id": "facebook_1068490355087168",
+     "annonceur": "A-qui-S",
+     "domaine": "a-qui-s.fr",
+     "landing": "https://www.a-qui-s.fr/sacs-personnalises/",
+     "jours": 396,
+     "premiere_vue": "2025-09-11",
+     "derniere_vue": "2026-08-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 209405,
+     "spend_estime_eur_cpm9": 1885,
+     "texte": "Visite de voisinage 🥰\nÀ la crèche La Ronde des Oussons, nos Pockets sont en action  🎬\nSac de rechange, sac à doudou, sac de sieste…ils sont tous personnalisés \n\nPersonnalisé avec soin par A‑qui‑S ⛰️\n3 tailles S, M, L ( le taille M sur la vidéo )\n\n#sacpersonalisé #madeinfrance #fabriqueenfrance🇫🇷 #saccreche #saccrechepersonnalise",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR",
+      "GF",
+      "GP",
+      "LU",
+      "MQ",
+      "MU",
+      "NC",
+      "PF",
+      "RE",
+      "YT"
+     ],
+     "annonceur_ads_live": 108
+    },
+    {
+     "id": "facebook_786316610787132",
+     "annonceur": "Adorable France",
+     "domaine": "adorable-france.com",
+     "landing": "https://www.adorable-france.com/products/sac-a-langer-bebe-loulou-xl?utm_source={{ad.id}}",
+     "jours": 386,
+     "premiere_vue": "2025-09-21",
+     "derniere_vue": "2025-11-20",
+     "statut": "active",
+     "media": "video",
+     "reach": 18588,
+     "spend_estime_eur_cpm9": 167,
+     "texte": "@kris_decofun ⭐⭐⭐⭐⭐\n\n\"🍼✨ On est en 2025, et soyons honnêtes : ce n’est plus possible de se trimballer avec un sac à langer où tu fouilles pendant 2 heures pour trouver un bavoir, une lingette ou le doudou de bébé 😅. Sérieusement, on mérite mieux, non ? Heureusement, j’ai découvert Adorable France et leur sac à langer Loulou XL 💜\n\nCe que j’adore en premier ? Son style. Fini le sac qui fait “bébé” et que tu veux cacher au fond de la poussette. Là, on a un vrai accessoire mode avec son tissu polyester effet denim : le look du jean, mais en version légère, résistante et déperlante\n\nMais surtout… parlons organisation 🙌\nAvec ses 40 litres de capacité, il y a une place de folie pour tout : les couches, les biberons, le change, les affaires perso… et même les trucs plus encombrants.\n\nChaque chose a sa place grâce à des compartiments ultra malins :\n• une pochette spéciale pour la tétine (adieu la chasse au trésor 🕵️‍♀️)\n• une poche latérale pour les chaussures ou les indispensables\n• des pochettes isothermes qui gardent les biberons et petits pots à la bonne température 🍼\n• le tapis à langer intégré se transforme en compartiment pour… l’ordi portable 💻\n\nEt côté confort, rien à dire : les bretelles réglables sont super agréables à porter, adaptées à toutes les morphologies, que ce soit maman ou papa. Si j’ai envie de changer de style, je le mets à l’épaule et hop, les bretelles disparaissent pour un look plus épuré. Et le petit bonus qui change tout : le sac se fixe directement à la poussette donc j’ai les mains totalement libres 💜",
+     "cta": "LEARN MORE",
+     "cta_description": "Sac à langer Loulou XL",
+     "pays": [
+      "BE",
+      "CA",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 89
+    },
+    {
+     "id": "facebook_1130647935937563",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": null,
+     "landing": null,
+     "jours": 339,
+     "premiere_vue": "2025-11-07",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 591099,
+     "spend_estime_eur_cpm9": 5320,
+     "texte": "Marsala et teddy cœur 🤎\nPouf et tapis fleur écru, range doudou et couverture en teddy galet à cœurs écru, ciel de lit marsala, tapis tressés nid d'abeille marsala, et tour de lit tressé en nid d'abeille blanc et marsala, doudou blanc et galet.\nFait main 🥰\n#tressedelit #litcabane #matelastressé #montessori #deco #inspiration #pourenfants #madeinfrance",
+     "cta": "NO BUTTON",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_1839954636640758",
+     "annonceur": "Okaïdi",
+     "domaine": "okaidi.fr",
+     "landing": "https://www.okaidi.fr/doudou-plat-etoiles-et-chat-blanc-lait-37026",
+     "jours": 323,
+     "premiere_vue": "2025-11-23",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 85408,
+     "spend_estime_eur_cpm9": 769,
+     "texte": "🚨 BLACK FRIDAY : -20%* sur TOUT et -50%* sur une sélection pour vos tout-petits 🔥",
+     "cta": "SHOP NOW",
+     "cta_description": "OBAIBI - Doudou plat étoiles et chat blanc naissance - Blanc€14.99",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 104
+    },
+    {
+     "id": "facebook_1375105837301005",
+     "annonceur": "Sauthon",
+     "domaine": "sauthon.com",
+     "landing": "https://www.sauthon.com/fr/recherche?controller=search&s=petit+chou",
+     "jours": 321,
+     "premiere_vue": "2025-11-25",
+     "derniere_vue": "2026-06-22",
+     "statut": "active",
+     "media": "video",
+     "reach": 81218,
+     "spend_estime_eur_cpm9": 731,
+     "texte": "Sauthon présente sa nouvelle collection Léopard ! 🐆\n\nGigoteuse, tour de lit, doudou... tout est coordonné pour un résultat harmonieux, sans effort.\n\nDécouvrez ses adorables motifs léopard, pensés pour créer un univers chaleureux qui traverse les modes. \n\n✅ Textile de qualité\n✅ Idéal pour votre liste de naissance\n✅ Design élégant qui ne se démode pas\n\nOffrez-lui le meilleur dès maintenant 💛",
+     "cta": "SHOP NOW",
+     "cta_description": "Nouveauté : Collection Léopard",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 169
+    },
+    {
+     "id": "facebook_2027430668012097",
+     "annonceur": "Sauthon",
+     "domaine": "sauthon.com",
+     "landing": "https://www.sauthon.com/fr/recherche?controller=search&s=petit+chou",
+     "jours": 321,
+     "premiere_vue": "2025-11-25",
+     "derniere_vue": "2026-06-22",
+     "statut": "active",
+     "media": "video",
+     "reach": 8695,
+     "spend_estime_eur_cpm9": 78,
+     "texte": "Sauthon présente sa nouvelle collection Léopard ! 🐆\n\nGigoteuse, tour de lit, doudou... tout est coordonné pour un résultat harmonieux, sans effort.\n\nDécouvrez ses adorables motifs léopard, pensés pour créer un univers chaleureux qui traverse les modes. \n\n✅ Textile de qualité\n✅ Idéal pour votre liste de naissance\n✅ Design élégant qui ne se démode pas\n\nOffrez-lui le meilleur dès maintenant 💛",
+     "cta": "SHOP NOW",
+     "cta_description": "Nouveauté : Collection Léopard",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 169
+    },
+    {
+     "id": "facebook_1210572321143690",
+     "annonceur": "Sauthon",
+     "domaine": "sauthon.com",
+     "landing": "https://www.sauthon.com/fr/recherche?controller=search&s=l%C3%A9opard",
+     "jours": 273,
+     "premiere_vue": "2026-01-12",
+     "derniere_vue": "2026-04-02",
+     "statut": "active",
+     "media": "video",
+     "reach": 14252,
+     "spend_estime_eur_cpm9": 128,
+     "texte": "Sauthon présente sa nouvelle collection Léopard ! 🐆\n\nGigoteuse, tour de lit, doudou... tout est coordonné pour un résultat harmonieux, sans effort.\n\nDécouvrez ses adorables motifs léopard, pensés pour créer un univers chaleureux qui traverse les modes. \n\n✅ Textile de qualité\n✅ Idéal pour votre liste de naissance\n✅ Design élégant qui ne se démode pas\n\nOffrez-lui le meilleur dès maintenant 💛",
+     "cta": "SHOP NOW",
+     "cta_description": "Nouveauté : Collection Léopard",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 169
+    },
+    {
+     "id": "facebook_1310319427783370",
+     "annonceur": "Sauthon",
+     "domaine": "sauthon.com",
+     "landing": "https://www.sauthon.com/fr/recherche?controller=search&s=l%C3%A9opard",
+     "jours": 273,
+     "premiere_vue": "2026-01-12",
+     "derniere_vue": "2026-04-02",
+     "statut": "active",
+     "media": "video",
+     "reach": 14994,
+     "spend_estime_eur_cpm9": 135,
+     "texte": "Sauthon présente sa nouvelle collection Léopard ! 🐆\n\nGigoteuse, tour de lit, doudou... tout est coordonné pour un résultat harmonieux, sans effort.\n\nDécouvrez ses adorables motifs léopard, pensés pour créer un univers chaleureux qui traverse les modes. \n\n✅ Textile de qualité\n✅ Idéal pour votre liste de naissance\n✅ Design élégant qui ne se démode pas\n\nOffrez-lui le meilleur dès maintenant 💛",
+     "cta": "SHOP NOW",
+     "cta_description": "Nouveauté : Collection Léopard",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 169
+    },
+    {
+     "id": "facebook_1338515834974809",
+     "annonceur": "Adorable France",
+     "domaine": "adorable-france.com",
+     "landing": "https://www.adorable-france.com/products/sac-a-langer-mimi-xl",
+     "jours": 259,
+     "premiere_vue": "2026-01-26",
+     "derniere_vue": "2026-03-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 155737,
+     "spend_estime_eur_cpm9": 1402,
+     "texte": "\"Je ne me passe plus de mon sac à langer MIMI XL de la marque adorable.france 😍.\n\nAvec ses multiples compartiments, son design élégant et sa grande capacité, ce sac est votre allié indispensable pour toutes vos sorties avec bébé.\n\nLa pochette et le matelas à langer sont inclus à l'intérieur ! En cadeau, vous avez un lange doudou lapin trop chou ! et le gros + : le sac se transforme aussi en sac à dos. 😍\"\n\n@mims_interior",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "CA",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 89
+    },
+    {
+     "id": "facebook_922785227095352",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": "instagram.com",
+     "landing": "http://instagram.com/les_tresses_a_sissou",
+     "jours": 259,
+     "premiere_vue": "2026-01-26",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 106033,
+     "spend_estime_eur_cpm9": 954,
+     "texte": "Full rose avec le nouveau doudou poudré 😍\n\nMon petit coup de cœur avec le motif 12 🩷\n \nLe ciel de lit et le range doudou sont eux en gaze de coton bonbon pois dorés, le tapis marguerite et les coussins en bouclette poudré, et le pouf XXL, pour une chambre ultra girly 💖\n\nDéco faite main sur lestressesasissou.fr et lit cabane @housswood 👌\n\n#tressedelit #tourdelittressé #tourdelit #cieldelit #cieldelitcabane #voiledelit #litausol #litmontessori #litcabane #tapistressé #matelastressé #tapisbebe #tapisfleurs #chambredenfant #madeco #pochettedoudou #sacdecouvhage #accessoirebebe",
+     "cta": "VIEW INSTAGRAM PROFILE",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_871180802578153",
+     "annonceur": "Un petit oiseau dans la cuisine, photographe culinaire",
+     "domaine": "instagram.com",
+     "landing": "http://instagram.com/unpetitoiseaudanslacuisine",
+     "jours": 257,
+     "premiere_vue": "2026-01-28",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 35537,
+     "spend_estime_eur_cpm9": 320,
+     "texte": "Riz au lait vanille, crémeux et réconfortant 🍚🤍 \nUn dessert simple, doux, parfait pour un dimanche doudou 🧸.\nLa recette complète est disponible sur le blog. \n💬 Commente « riz au lait » et je t’envoie le lien directement.\n\n#rizaulait #cuisinefacile #faitmaison #caramelbeurresalé",
+     "cta": "VIEW INSTAGRAM PROFILE",
+     "cta_description": null,
+     "pays": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FO",
+      "FR",
+      "GG",
+      "GI",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IM",
+      "IT",
+      "JE",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SJ",
+      "SK"
+     ],
+     "annonceur_ads_live": 5
+    },
+    {
+     "id": "facebook_765714506095183",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": "lestressesasissou.fr",
+     "landing": "https://www.lestressesasissou.fr/ciel-de-lit-cabane-sur-mesure-xsl-396_399.html",
+     "jours": 250,
+     "premiere_vue": "2026-02-04",
+     "derniere_vue": "2026-08-24",
+     "statut": "active",
+     "media": "video",
+     "reach": 290497,
+     "spend_estime_eur_cpm9": 2614,
+     "texte": "Je suis tellement fan de ces froufrous 😍😍😍\nÇa fait tellement coquet et délicat !\nLe ciel de lit cabane modèle A froufrous est écru, comme la pochette range doudou, le tapis tressé 140.70cm en doudou vanille, la tresse de lit 4 brins en nid d'abeille blanc écru beige et café, la parrure en gaze de coton café.\n\nOn repart sur nos délais classiques de 4 semaines grand max pour le sur mesure 🧵\n\n#tourdelit #matelastressé #chambredenfant #boutiqueenligne #montessori",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_1452867516438893",
+     "annonceur": "Beke-Bobo",
+     "domaine": "bekebobo.fr",
+     "landing": "https://bekebobo.fr/",
+     "jours": 215,
+     "premiere_vue": "2026-03-11",
+     "derniere_vue": "2026-03-14",
+     "statut": "active",
+     "media": "image",
+     "reach": 304588,
+     "spend_estime_eur_cpm9": 2741,
+     "texte": "Le doudou qui soulage vraiment 🤍\nBéké-bobo, c'est l'ourson qui apaise et réconforte. Coliques, fièvre, poussées dentaires… Il est là pour bébé 🧸",
+     "cta": "SHOP NOW",
+     "cta_description": "Découvrez Béké-bobo 🤍",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 13
+    },
+    {
+     "id": "facebook_945657691169937",
+     "annonceur": "Leyadoll",
+     "domaine": "leyadoll.com",
+     "landing": "https://leyadoll.com/fr-fr/products/leyadoll-personalized-doll-collection",
+     "jours": 206,
+     "premiere_vue": "2026-03-20",
+     "derniere_vue": "2026-03-30",
+     "statut": "active",
+     "media": "image",
+     "reach": 24517,
+     "spend_estime_eur_cpm9": 221,
+     "texte": "Pour les petites mains curieuses et les petites bouches !\nLes bébés découvrent le monde en touchant, en câlinant et, oui, en portant les choses à la bouche.\nC’est pourquoi Leyadoll est fabriquée avec des matériaux sûrs et non toxiques, adaptés aux bébés – pour chaque câlin et chaque étape.\nDouce, sûre et lavable en machine, c’est bien plus qu’un jouet.\nUn doudou qui grandit avec elle, du premier sourire aux premiers pas. 💕",
+     "cta": "SHOP NOW",
+     "cta_description": "Sûre pour petites bouches",
+     "pays": [
+      "BE",
+      "CA",
+      "FR"
+     ],
+     "annonceur_ads_live": 718
+    },
+    {
+     "id": "facebook_3612481712239176",
+     "annonceur": "My Little Deen",
+     "domaine": "mylittledeen.com",
+     "landing": "https://mylittledeen.com/products/little-deen-peluche-veilleuse-coranique",
+     "jours": 201,
+     "premiere_vue": "2026-03-25",
+     "derniere_vue": "2026-07-31",
+     "statut": "active",
+     "media": "video",
+     "reach": 102425,
+     "spend_estime_eur_cpm9": 922,
+     "texte": "Mon fils avait 4 mois quand j'ai compris que je pouvais pas continuer comme ça.\nChaque nuit la même chose. Il pleure. Je me lève. Je le berce. Il se calme. Je le repose. Il repleure.\nJe fais ce que font toutes les mamans à bout. Je sors le téléphone. YouTube. « Sourate bébé dort. » Écran allumé dans sa chambre. Il finit par s'endormir. Moi je culpabilise.\nUn soir ma sœur m'envoie un lien. « Regarde. » Un doudou qui récite le Coran quand bébé pleure. My Little Deen. Je me dis encore un gadget.\nPuis je lis les avis. « Mon petit ne faisait pas ses nuits, avec la veilleuse il s'endort et je peux enfin dormir. » 14 000 familles. 1 097 avis.\nJe commande. Reçu en 48h.\nLa première nuit. Il pleure à 3h. Le doudou détecte. Al-Fatiha se lance. Il se rendort. J'ai pas bougé du lit.\nÇa fait 3 mois. Mon téléphone reste dans le salon. Mon fils s'endort avec le Coran au lieu d'un écran.",
+     "cta": "ORDER NOW",
+     "cta_description": "Livraison 48h",
+     "pays": [
+      "BE",
+      "CA",
+      "FR"
+     ],
+     "annonceur_ads_live": 165
+    },
+    {
+     "id": "facebook_1459251325797065",
+     "annonceur": "My Little Deen",
+     "domaine": "mylittledeen.com",
+     "landing": "https://mylittledeen.com/products/little-deen-peluche-veilleuse-coranique",
+     "jours": 201,
+     "premiere_vue": "2026-03-25",
+     "derniere_vue": "2026-05-04",
+     "statut": "active",
+     "media": "video",
+     "reach": 36126,
+     "spend_estime_eur_cpm9": 325,
+     "texte": "Mon fils avait 4 mois quand j'ai compris que je pouvais pas continuer comme ça.\nChaque nuit la même chose. Il pleure. Je me lève. Je le berce. Il se calme. Je le repose. Il repleure.\nJe fais ce que font toutes les mamans à bout. Je sors le téléphone. YouTube. « Sourate bébé dort. » Écran allumé dans sa chambre. Il finit par s'endormir. Moi je culpabilise.\nUn soir ma sœur m'envoie un lien. « Regarde. » Un doudou qui récite le Coran quand bébé pleure. My Little Deen. Je me dis encore un gadget.\nPuis je lis les avis. « Mon petit ne faisait pas ses nuits, avec la veilleuse il s'endort et je peux enfin dormir. » 14 000 familles. 1 097 avis.\nJe commande. Reçu en 48h.\nLa première nuit. Il pleure à 3h. Le doudou détecte. Al-Fatiha se lance. Il se rendort. J'ai pas bougé du lit.\nÇa fait 3 mois. Mon téléphone reste dans le salon. Mon fils s'endort avec le Coran au lieu d'un écran.",
+     "cta": "ORDER NOW",
+     "cta_description": "Livraison 48h",
+     "pays": [
+      "BE",
+      "CA",
+      "FR"
+     ],
+     "annonceur_ads_live": 165
+    },
+    {
+     "id": "facebook_1128880729364626",
+     "annonceur": "My Little Deen",
+     "domaine": "mylittledeen.com",
+     "landing": "https://mylittledeen.com/products/little-deen-peluche-veilleuse-coranique",
+     "jours": 201,
+     "premiere_vue": "2026-03-25",
+     "derniere_vue": "2026-09-26",
+     "statut": "active",
+     "media": "video",
+     "reach": 82392,
+     "spend_estime_eur_cpm9": 742,
+     "texte": "Mon fils avait 4 mois quand j'ai compris que je pouvais pas continuer comme ça.\nChaque nuit la même chose. Il pleure. Je me lève. Je le berce. Il se calme. Je le repose. Il repleure.\nJe fais ce que font toutes les mamans à bout. Je sors le téléphone. YouTube. « Sourate bébé dort. » Écran allumé dans sa chambre. Il finit par s'endormir. Moi je culpabilise.\nUn soir ma sœur m'envoie un lien. « Regarde. » Un doudou qui récite le Coran quand bébé pleure. My Little Deen. Je me dis encore un gadget.\nPuis je lis les avis. « Mon petit ne faisait pas ses nuits, avec la veilleuse il s'endort et je peux enfin dormir. » 14 000 familles. 1 097 avis.\nJe commande. Reçu en 48h.\nLa première nuit. Il pleure à 3h. Le doudou détecte. Al-Fatiha se lance. Il se rendort. J'ai pas bougé du lit.\nÇa fait 3 mois. Mon téléphone reste dans le salon. Mon fils s'endort avec le Coran au lieu d'un écran.",
+     "cta": "ORDER NOW",
+     "cta_description": "Livraison 48h",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 165
+    },
+    {
+     "id": "facebook_957193816842277",
+     "annonceur": "My Little Deen",
+     "domaine": "mylittledeen.com",
+     "landing": "https://mylittledeen.com/products/little-deen-peluche-veilleuse-coranique",
+     "jours": 201,
+     "premiere_vue": "2026-03-25",
+     "derniere_vue": "2026-09-26",
+     "statut": "active",
+     "media": "video",
+     "reach": 14787,
+     "spend_estime_eur_cpm9": 133,
+     "texte": "Mon fils avait 4 mois quand j'ai compris que je pouvais pas continuer comme ça.\nChaque nuit la même chose. Il pleure. Je me lève. Je le berce. Il se calme. Je le repose. Il repleure.\nJe fais ce que font toutes les mamans à bout. Je sors le téléphone. YouTube. « Sourate bébé dort. » Écran allumé dans sa chambre. Il finit par s'endormir. Moi je culpabilise.\nUn soir ma sœur m'envoie un lien. « Regarde. » Un doudou qui récite le Coran quand bébé pleure. My Little Deen. Je me dis encore un gadget.\nPuis je lis les avis. « Mon petit ne faisait pas ses nuits, avec la veilleuse il s'endort et je peux enfin dormir. » 14 000 familles. 1 097 avis.\nJe commande. Reçu en 48h.\nLa première nuit. Il pleure à 3h. Le doudou détecte. Al-Fatiha se lance. Il se rendort. J'ai pas bougé du lit.\nÇa fait 3 mois. Mon téléphone reste dans le salon. Mon fils s'endort avec le Coran au lieu d'un écran.",
+     "cta": "ORDER NOW",
+     "cta_description": "Livraison 48h",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 165
+    },
+    {
+     "id": "facebook_1252983010365876",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": null,
+     "landing": null,
+     "jours": 196,
+     "premiere_vue": "2026-03-30",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 554706,
+     "spend_estime_eur_cpm9": 4992,
+     "texte": "Il y avait longtemps que je n'avais pas tenté le full marron, et j'adore 😍\nIci avec la tresse de lit XL et le tapis noeud en doudou marron, et le ciel de lit cabane modèle A en galet. Avec quelques coussins beige et écru pour adoucir la déco, on arrive une chambre d'enfant super douce 🤍\n\n#tapistressé #matelastressé #litausol #montessori #tendance",
+     "cta": "NO BUTTON",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_2115820859262912",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 192,
+     "premiere_vue": "2026-04-03",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 3121,
+     "spend_estime_eur_cpm9": 28,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_1485932999846714",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 192,
+     "premiere_vue": "2026-04-03",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 2520,
+     "spend_estime_eur_cpm9": 23,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_1472497721076283",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 1927,
+     "spend_estime_eur_cpm9": 17,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_1452739973173078",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 1522,
+     "spend_estime_eur_cpm9": 14,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_634002329808282",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 903,
+     "spend_estime_eur_cpm9": 8,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_1737285277254806",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 786,
+     "spend_estime_eur_cpm9": 7,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_922070937464386",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 158040,
+     "spend_estime_eur_cpm9": 1422,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_1625557945225307",
+     "annonceur": "Cover Edition",
+     "domaine": "coveredition.com",
+     "landing": "https://www.coveredition.com/",
+     "jours": 188,
+     "premiere_vue": "2026-04-07",
+     "derniere_vue": "2026-09-12",
+     "statut": "active",
+     "media": "video",
+     "reach": 29246,
+     "spend_estime_eur_cpm9": 263,
+     "texte": "Une cadeau singulier pour vos moments de douceur ✨\nChoisissez la taille, la matière et tricotez votre message sur votre plaid, foulard ou doudou.",
+     "cta": "SHOP NOW",
+     "cta_description": "Personnalisez votre Cover",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 52
+    }
+   ]
+  },
+  {
+   "nom": "meta_coffret",
+   "endpoint": "POST /v1/ads/query",
+   "corps": {
+    "search": [
+     "coffret naissance"
+    ],
+    "searchType": "adCopy",
+    "platforms": [
+     "facebook"
+    ],
+    "adCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "status": "active",
+    "sortBy": "reach",
+    "order": "desc",
+    "limit": 20,
+    "maxAdsPerBrand": 1,
+    "spendPeriod": "total"
+   },
+   "credits": 26,
+   "total_marche": 17,
+   "annonces": [
+    {
+     "id": "facebook_990848264029090",
+     "annonceur": "Cdiscount",
+     "domaine": "cdiscount.com",
+     "landing": "https://www.cdiscount.com/pret-a-porter/bebe-puericulture/sophie-la-girafe-coffret-naissance-creation-tendre/f-11317390902-000003.html?o=130739864&p=22.99&corpo=true",
+     "jours": 6,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 666895,
+     "spend_estime_eur_cpm9": 6002,
+     "texte": "Vous cherchez quelque chose ? Trouvez-le sur Cdiscount !\n1ère commande ? -10€ dès 50€ d'achat avec HELLO10 ✨",
+     "cta": "SHOP NOW",
+     "cta_description": "SOPHIE LA GIRAFE Coffret Naissance Création Tendresse 1 Soph...",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 126
+    },
+    {
+     "id": "facebook_1890062995293358",
+     "annonceur": "Cdiscount",
+     "domaine": "cdiscount.com",
+     "landing": "https://www.cdiscount.com/pret-a-porter/bebe-puericulture/sophie-la-girafe-coffret-naissance-creation-tendre/f-11317390902-000003.html?o=130739864&p=22.99&corpo=true",
+     "jours": 6,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 610380,
+     "spend_estime_eur_cpm9": 5493,
+     "texte": "Vous cherchez quelque chose ? Trouvez-le sur Cdiscount !\n1ère commande ? -10€ dès 50€ d'achat avec HELLO10 ✨",
+     "cta": "SHOP NOW",
+     "cta_description": "SOPHIE LA GIRAFE Coffret Naissance Création Tendresse 1 Soph...",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 126
+    },
+    {
+     "id": "facebook_1391592833040466",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/products/ensemble-en-maille-personnalise",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 48990,
+     "spend_estime_eur_cpm9": 441,
+     "texte": "Son prénom, brodé sur sa première tenue 🤍\n\nUne tenue de naissance en maille toute douce, personnalisée au prénom de bébé. Parfaite pour la sortie de maternité, les premières photos ou comme cadeau de naissance.\n\n– Brodée dans notre atelier à Carvin\n– Tissu certifié Oeko-Tex, doux pour sa peau\n– Disponible en taille naissance et 3-6 mois\n– Un souvenir qu'on garde toute sa vie\n\nCommandez sur brodepersonnalise.fr\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_28177450571949192",
+     "annonceur": "Élhée",
+     "domaine": "elhee.com",
+     "landing": "https://elhee.com/products/mon-premier-coffret-naissance-biberon-sucette-boite-doseuse",
+     "jours": 34,
+     "premiere_vue": "2026-09-08",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 42205,
+     "spend_estime_eur_cpm9": 380,
+     "texte": "Découvrez les coffrets de biberons Élhée, conçus pour répondre aux besoins de votre bébé et de vos envies. Choisissez les coloris qui vous ressemblent ❤️",
+     "cta": "SHOP NOW",
+     "cta_description": "Mon premier coffret naissance",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 207
+    },
+    {
+     "id": "facebook_3458726020979207",
+     "annonceur": "Inéessance Baby Shop",
+     "domaine": "ineessance.fr",
+     "landing": "https://www.ineessance.fr/collections/decoration-chambre-bebe-cerceau-de-naissance-pronom-brode",
+     "jours": 25,
+     "premiere_vue": "2026-09-17",
+     "derniere_vue": "2026-09-19",
+     "statut": "active",
+     "media": "image",
+     "reach": 20525,
+     "spend_estime_eur_cpm9": 185,
+     "texte": "Des prénoms, des couleurs, des matières… et surtout, de précieux souvenirs à garder pour toujours. 🤍\n\nJ’adore voir toutes vos créations réunies avant qu’elles ne rejoignent les chambres de vos petits. 🥹✨\n\nChaque modèle est personnalisé et brodé avec soin dans notre atelier, pour créer une décoration unique, pensée spécialement pour votre bébé.\n\nUn petit détail aujourd’hui, un joli souvenir pour demain. 🤍\n\nMerci pour votre confiance et pour nous permettre de donner vie à toutes vos idées. C’est toujours un bonheur de voir vos prénoms prendre vie dans l’atelier. 🫶🏼\n\nLequel est votre préféré ? 🌿\n\n🧵 cadeau de naissance personnalisé • coffret naissance • broderie prénom • accessoires bébé • idée cadeau bébé • liste de naissance • baby shower • future maman • jeunes parents • naissance • souvenir bébé • cadeau original naissance",
+     "cta": "SHOP NOW",
+     "cta_description": "Objets de décoration pour chambre de bébé",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 10
+    },
+    {
+     "id": "facebook_3289712764568726",
+     "annonceur": "Maison Môme Paris",
+     "domaine": "maisonmome-paris.com",
+     "landing": "https://maisonmome-paris.com/",
+     "jours": 15,
+     "premiere_vue": "2026-09-27",
+     "derniere_vue": "2026-10-10",
+     "statut": "active",
+     "media": "image",
+     "reach": 12608,
+     "spend_estime_eur_cpm9": 113,
+     "texte": "Cinq essentiels assortis, leur boîte cadeau et son prénom brodé en option. Découvrez le nouveau coffret naissance Nuage de douceur.",
+     "cta": "SHOP NOW",
+     "cta_description": "Un joli début à offrir — 69,90 €",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 36
+    },
+    {
+     "id": "facebook_1579954750546587",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-essentiel",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 7452,
+     "spend_estime_eur_cpm9": 67,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture, la tenue et la cape de bain personnalisées au prénom de bébé.\n\n– Brodé dans notre atelier à Carvin\n– Tissus certifiés Oeko-Tex, doux pour sa peau\n– Livré dans un joli coffret, prêt à offrir\n– Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1650942619717831",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/products/coffret-naissance",
+     "jours": 5,
+     "premiere_vue": "2026-10-07",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 5534,
+     "spend_estime_eur_cpm9": 50,
+     "texte": "Le coffret naissance prêt à offrir 🎁",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance qu'ils vont garder",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1734107877643820",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/products/ensemble-en-maille-personnalise",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 4231,
+     "spend_estime_eur_cpm9": 38,
+     "texte": "Son prénom, brodé sur sa première tenue 🤍\n\nUne tenue de naissance en maille toute douce, personnalisée au prénom de bébé. Parfaite pour la sortie de maternité, les premières photos ou comme cadeau de naissance.\n\n– Brodée dans notre atelier à Carvin\n– Tissu certifié Oeko-Tex, doux pour sa peau\n– Disponible en taille naissance et 3-6 mois\n– Un souvenir qu'on garde toute sa vie\n\nCommandez sur brodepersonnalise.fr\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1079631854703966",
+     "annonceur": "Inéessance Baby Shop",
+     "domaine": "ineessance.fr",
+     "landing": "https://www.ineessance.fr/",
+     "jours": 3,
+     "premiere_vue": "2026-10-09",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 3006,
+     "spend_estime_eur_cpm9": 27,
+     "texte": "🎁 3 idées cadeaux de naissance pour faire plaisir à coup sûr 👶🏻🤍\n\nVous cherchez une idée cadeau de naissance mais vous ne savez pas quoi choisir ? Voici 3 idées, pour 3 budgets différents ✨\n\n🤍 La couverture personnalisée\nUn cadeau doux et utile, à personnaliser avec le prénom de bébé.\n\n🌸 L’attache-tétine personnalisée\nLe petit cadeau pratique et adorable à offrir pour une naissance.\n\n🎁 Le coffret de naissance personnalisé\nPour un cadeau plus complet, avec plusieurs essentiels bébé soigneusement personnalisés et emballés.\n\nQue vous cherchiez un cadeau naissance personnalisé, un cadeau pour bébé, une idée cadeau pour une future maman ou un coffret naissance, il y en a pour tous les budgets 🥰\n\n💌 Quel serait votre choix ?\n\n🧵 cadeau de naissance personnalisé • coffret naissance • broderie prénom • accessoires bébé • idée cadeau bébé • liste de naissance • baby shower • future maman e• jeunes parents • naissance • souvenir bébé • cadeau original naissance",
+     "cta": "SHOP NOW",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 10
+    },
+    {
+     "id": "facebook_1667269150932098",
+     "annonceur": "ADADE",
+     "domaine": "adadeparis.com",
+     "landing": "https://adadeparis.com/collections/boxes-evolutives/products/coffret-3-box-de-4-a-36-mois-copie",
+     "jours": 224,
+     "premiere_vue": "2026-03-02",
+     "derniere_vue": "2026-03-16",
+     "statut": "active",
+     "media": "carousel",
+     "reach": 1423,
+     "spend_estime_eur_cpm9": 13,
+     "texte": "Box diversification",
+     "cta": "SHOP NOW",
+     "cta_description": "Coffret naissance - de 4 à 12 mois",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 15
+    },
+    {
+     "id": "facebook_2012592182782745",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-naissance-copie?fbclid=fbclid",
+     "jours": 13,
+     "premiere_vue": "2026-09-29",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 940,
+     "spend_estime_eur_cpm9": 8,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture en gaze de coton et son doudou assorti, personnalisés au prénom de bébé.\n\n✨ Brodé dans notre atelier à Carvin\n🎁 Livré dans un joli coffret, prêt à offrir\n👶 Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_2106398159998397",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-essentiel",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 843,
+     "spend_estime_eur_cpm9": 8,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture, la tenue et la cape de bain personnalisées au prénom de bébé.\n\n– Brodé dans notre atelier à Carvin\n– Tissus certifiés Oeko-Tex, doux pour sa peau\n– Livré dans un joli coffret, prêt à offrir\n– Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1111027728357140",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-essentiel",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 608,
+     "spend_estime_eur_cpm9": 5,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture, la tenue et la cape de bain personnalisées au prénom de bébé.\n\n– Brodé dans notre atelier à Carvin\n– Tissus certifiés Oeko-Tex, doux pour sa peau\n– Livré dans un joli coffret, prêt à offrir\n– Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1117151720776639",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-essentiel",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 526,
+     "spend_estime_eur_cpm9": 5,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture, la tenue et la cape de bain personnalisées au prénom de bébé.\n\n– Brodé dans notre atelier à Carvin\n– Tissus certifiés Oeko-Tex, doux pour sa peau\n– Livré dans un joli coffret, prêt à offrir\n– Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1042525562164508",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-naissance-copie",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 474,
+     "spend_estime_eur_cpm9": 4,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture, la tenue et la cape de bain personnalisées au prénom de bébé.\n\n– Brodé dans notre atelier à Carvin\n– Tissus certifiés Oeko-Tex, doux pour sa peau\n– Livré dans un joli coffret, prêt à offrir\n– Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1081569871532169",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/collections/les-coffrets/products/coffret-essentiel",
+     "jours": 7,
+     "premiere_vue": "2026-10-05",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 68,
+     "spend_estime_eur_cpm9": 1,
+     "texte": "Son prénom, brodé pour toujours 🤍\n\nOffrez un cadeau de naissance unique : la couverture, la tenue et la cape de bain personnalisées au prénom de bébé.\n\n– Brodé dans notre atelier à Carvin\n– Tissus certifiés Oeko-Tex, doux pour sa peau\n– Livré dans un joli coffret, prêt à offrir\n– Un souvenir qu'on garde toute sa vie\n\nCommandez dès maintenant sur brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": "Le coffret naissance personnalisé 🎁",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    }
+   ]
+  },
+  {
+   "nom": "meta_cadeau",
+   "endpoint": "POST /v1/ads/query",
+   "corps": {
+    "search": [
+     "cadeau de naissance",
+     "cadeau naissance"
+    ],
+    "searchType": "adCopy",
+    "keywordMode": "any",
+    "platforms": [
+     "facebook"
+    ],
+    "adCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "status": "active",
+    "sortBy": "reach",
+    "order": "desc",
+    "limit": 20,
+    "maxAdsPerBrand": 1,
+    "spendPeriod": "total"
+   },
+   "credits": 30,
+   "total_marche": 275,
+   "annonces": [
+    {
+     "id": "facebook_2977036435823548",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/livre-de-naissance",
+     "jours": 212,
+     "premiere_vue": "2026-03-14",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 1867224,
+     "spend_estime_eur_cpm9": 16805,
+     "texte": "Vous cherchez un vrai cadeau de naissance ?\n\nPas un vêtement qui sera trop petit dans 3 mois.\n\nMais un cadeau que les parents garderont toute leur vie.\n\nCe livre de naissance permet de raconter toute l’histoire de bébé :\nla grossesse, la naissance et toutes ses premières fois.\n\nPlus de 110 pages pour garder chaque souvenir précieux.\n\nLe genre de cadeau qu’on ouvre…\net qu’on relira ensemble dans quelques années.",
+     "cta": "SHOP NOW",
+     "cta_description": "Un cadeau pour la vie 🤍",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_895131080145022",
+     "annonceur": "Gravure Events",
+     "domaine": "gravure-events.fr",
+     "landing": "https://gravure-events.fr/categorie/937-couverts-enfants-personnalises",
+     "jours": 41,
+     "premiere_vue": "2026-09-01",
+     "derniere_vue": "2026-10-10",
+     "statut": "active",
+     "media": "carousel",
+     "reach": 677976,
+     "spend_estime_eur_cpm9": 6102,
+     "texte": "Dès  23€",
+     "cta": "ORDER NOW",
+     "cta_description": "Cadeau de Naissance, Anniversaire...",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 3
+    },
+    {
+     "id": "facebook_1030187055899575",
+     "annonceur": "Cocoeko",
+     "domaine": "cocoeko.fr",
+     "landing": "https://cocoeko.fr/products/tablier-de-bain-blanc",
+     "jours": 338,
+     "premiere_vue": "2025-11-08",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 594335,
+     "spend_estime_eur_cpm9": 5349,
+     "texte": "Sortez bébé du bain sans vous mouiller et gardez les mains libres pour le câliner 💧🤍",
+     "cta": "LEARN MORE",
+     "cta_description": "Offrez-vous le confort et la sécurité du tablier de bain Cocoeko : s’attache autour du cou, garde les mains libres et protège vos vêtements des éclaboussures 💧",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 3
+    },
+    {
+     "id": "facebook_967208618689119",
+     "annonceur": "izybaby.fr",
+     "domaine": "izybaby.fr",
+     "landing": "https://izybaby.fr/products/le-chauffe-biberon-nomad",
+     "jours": 599,
+     "premiere_vue": "2025-02-20",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 376160,
+     "spend_estime_eur_cpm9": 3385,
+     "texte": "Le cadeau de naissance idéal ?\n-15% sur le chauffe-biberon + chauffe petit pot Izybaby. �\nSoyez indépendants dans vos mouvements avec bébé 👶\n\nFacilitez-vous la vie !",
+     "cta": "SHOP NOW",
+     "cta_description": "-15% sur le Izypack 😍",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 69
+    },
+    {
+     "id": "facebook_1682902189433278",
+     "annonceur": "Sergent Major Officiel",
+     "domaine": "sergent-major.com",
+     "landing": "https://www.sergent-major.com/collections/collection-naissance-h26?filter.v.availability=1",
+     "jours": 74,
+     "premiere_vue": "2026-07-30",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 336153,
+     "spend_estime_eur_cpm9": 3025,
+     "texte": "💯 À la recherche du Cadeau de Naissance idéal ? \n\nGarance vous partage ses 4 bonnes raisons de choisir Sergent Major. 🎁\n\n#SergentMajor #universcadeaux #cadeau #naissance",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 122
+    },
+    {
+     "id": "facebook_2255638205187700",
+     "annonceur": "Sergent Major Officiel",
+     "domaine": "sergent-major.com",
+     "landing": "https://www.sergent-major.com/collections/collection-naissance-h26?filter.v.availability=1",
+     "jours": 74,
+     "premiere_vue": "2026-07-30",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 336153,
+     "spend_estime_eur_cpm9": 3025,
+     "texte": "💯 À la recherche du Cadeau de Naissance idéal ? \n\nGarance vous partage ses 4 bonnes raisons de choisir Sergent Major. 🎁\n\n#SergentMajor #universcadeaux #cadeau #naissance",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 122
+    },
+    {
+     "id": "facebook_1651160922218848",
+     "annonceur": "Najell",
+     "domaine": "najell.com",
+     "landing": "https://najell.com/fr/urban-dreamers/Les-avantages-d-une-gigoteuse",
+     "jours": 465,
+     "premiere_vue": "2025-07-04",
+     "derniere_vue": "2026-08-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 335006,
+     "spend_estime_eur_cpm9": 3015,
+     "texte": "La gigoteuse, ou turbulette, assure confort et praticité au sommeil du bébé. Un cadeau de naissance parfait, découvrez pourquoi. 🎁 ✨",
+     "cta": "LEARN MORE",
+     "cta_description": "Les avantages d'une gigoteuse",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 443
+    },
+    {
+     "id": "facebook_907363205257224",
+     "annonceur": "MELLI POU",
+     "domaine": "mellipou.com",
+     "landing": "https://mellipou.com/collections/boites-musique-bebe-originales-mecaniques",
+     "jours": 217,
+     "premiere_vue": "2026-03-09",
+     "derniere_vue": "2026-05-20",
+     "statut": "active",
+     "media": "video",
+     "reach": 265793,
+     "spend_estime_eur_cpm9": 2392,
+     "texte": "Harry Potter, Dirty Dancing, Got… endorment désormais les bébés… ! 🎵\n\nRésultat ?\n✍🏼 Un objet design et personnalisable avec le prénom de bébé\n🎶 Une berceuse fun et originale\n🎁 Le cadeau de naissance qui fait vraiment plaisir !",
+     "cta": "SHOP NOW",
+     "cta_description": "⭐️⭐️⭐️⭐️⭐️",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 39
+    },
+    {
+     "id": "facebook_1132184522829878",
+     "annonceur": "DOUDOU ET COMPAGNIE",
+     "domaine": "doudouetcompagnie.com",
+     "landing": "https://doudouetcompagnie.com/fr/catalogue/doudou",
+     "jours": 13,
+     "premiere_vue": "2026-09-29",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 206102,
+     "spend_estime_eur_cpm9": 1855,
+     "texte": "Le cadeau de naissance qui devient souvent son compagnon préféré 💛\nDoudous plats, lapins, animaux tendres, hochets et créations pleines de douceur : trouvez celui qui accompagnera bébé au quotidien.\nImaginés en France et adaptés dès la naissance selon les références.",
+     "cta": "ORDER NOW",
+     "cta_description": "Des compagnons doux à offrir dès la naissance.",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 11
+    },
+    {
+     "id": "facebook_1488819042470650",
+     "annonceur": "Mustela France",
+     "domaine": "ad.doubleclick.net",
+     "landing": "https://ad.doubleclick.net/ddm/trackclk/N2507900.3899076META/B33899997.449975329;dc_trk_aid=643836857;dc_trk_cid=258320647;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+     "jours": 112,
+     "premiere_vue": "2026-06-22",
+     "derniere_vue": "2026-07-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 199806,
+     "spend_estime_eur_cpm9": 1798,
+     "texte": "Nouveau ! Découvrez le Sac à langer Baby Shower de Mustela 👶 Une idée cadeau de naissance pleine de douceur  💙",
+     "cta": "SHOP NOW",
+     "cta_description": "Sac à langer Baby Shower 👶",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 51
+    },
+    {
+     "id": "facebook_1799053191471624",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "http://www.brodepersonnalise.fr/",
+     "jours": 90,
+     "premiere_vue": "2026-07-14",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 192128,
+     "spend_estime_eur_cpm9": 1729,
+     "texte": "🎀 Un cadeau unique pour une petite fille unique. 💕\n\nVous cherchez LE cadeau de naissance qui fera vraiment la différence ? ✨\n\nOffrir un cadeau brodé et personnalisé, c’est offrir un souvenir qui restera gravé pour toujours. Contrairement à un simple vêtement que l’on oublie, une création brodée accompagne les premiers instants de bébé et devient un précieux souvenir que les parents garderont pendant des années. 💖\n\nAvec ce cadeau, impossible de vous tromper : émotion garantie à l’ouverture ! 🥹🎁\n\n✨ Faites plaisir avec un cadeau aussi unique que le bébé qui le recevra.\n\n💗 Commandez dès maintenant sur www.brodepersonnalise.fr.\n🔗 Le lien est disponible dans notre bio.\n\n#broderie #naissance #personnalisation #bebe #brodepersonnalise",
+     "cta": "SHOP NOW",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1493920935724103",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/livre-de-naissance",
+     "jours": 182,
+     "premiere_vue": "2026-04-13",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 162503,
+     "spend_estime_eur_cpm9": 1463,
+     "texte": "Vous cherchez un vrai cadeau de naissance ?\n\nPas un vêtement qui sera trop petit dans 3 mois.\n\nMais un cadeau que les parents garderont toute leur vie.\n\nCe livre de naissance permet de raconter toute l’histoire de bébé :\nla grossesse, la naissance et toutes ses premières fois.\n\nPlus de 110 pages pour garder chaque souvenir précieux.\n\nLe genre de cadeau qu’on ouvre…\net qu’on relira ensemble dans quelques années.",
+     "cta": "SHOP NOW",
+     "cta_description": "Un cadeau pour la vie 🤍",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_922070937464386",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 158040,
+     "spend_estime_eur_cpm9": 1422,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_2075260036366526",
+     "annonceur": "Minois Paris",
+     "domaine": "minoisparis.com",
+     "landing": "https://www.minoisparis.com/products/valisette-naissance-minois-x-cyrillus",
+     "jours": 180,
+     "premiere_vue": "2026-04-15",
+     "derniere_vue": "2026-04-17",
+     "statut": "active",
+     "media": "video",
+     "reach": 146008,
+     "spend_estime_eur_cpm9": 1314,
+     "texte": "Le parfait cadeau de naissance. Une rencontre évidente entre deux maisons françaises, réunies par un même amour du beau, du bien fait et de la douceur de l'enfance.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le parfait cadeau de naissance.",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 13
+    },
+    {
+     "id": "facebook_2061400217951925",
+     "annonceur": "Atelier Paulin",
+     "domaine": "atelierpaulin.com",
+     "landing": "https://atelierpaulin.com/collections/birth-gifts",
+     "jours": 293,
+     "premiere_vue": "2025-12-23",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 145443,
+     "spend_estime_eur_cpm9": 1309,
+     "texte": "Un bijou qui raconte votre plus belle histoire. Façonné à la main en fil d’or, personnalisable avec le prénom ou l’initiale de votre bébé. Le cadeau de naissance qui accompagne toute une vie.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le prénom de votre bébé, façonné en fil d’or.",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 112
+    },
+    {
+     "id": "facebook_853672517170171",
+     "annonceur": "Babycrabe",
+     "domaine": "babycrabe.com",
+     "landing": "https://babycrabe.com/products/set-repas-assiette-couverts-pour-enfant-personnalise-cadeau-de-naissance-cadeau-enfant-et-bebe-assiette-crabe-en-silicone-ventouse?utm_content=Facebook_UA&utm_source=facebook&variant=44766761124121",
+     "jours": 146,
+     "premiere_vue": "2026-05-19",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 125485,
+     "spend_estime_eur_cpm9": 1129,
+     "texte": "✨ Un souvenir unique pour les premiers instants de vie ✨\nPersonnalisez la tour à empiler de bébé avec :\n🤍 son prénom\n🤍 sa date de naissance\n🤍 son heure\n🤍 son poids\n🤍 sa taille\nUn cadeau de naissance original, utile et rempli d’émotion 🧸\n🎁 Gravure personnalisée\n🌿 Bois naturel\n🤍 Création unique BabyCrabe",
+     "cta": "ORDER NOW",
+     "cta_description": "Babycrabe",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 25
+    },
+    {
+     "id": "facebook_1662624605157791",
+     "annonceur": "Câlin Câline",
+     "domaine": "calincaline.be",
+     "landing": "https://www.calincaline.be/products/creez-votre-coussin-a-dents-de-lait-personnalise-modele-mixte-21cm-x-16cm?utm_content=Facebook_UA&utm_source=facebook&variant=42975439651075",
+     "jours": 200,
+     "premiere_vue": "2026-03-26",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 114693,
+     "spend_estime_eur_cpm9": 1032,
+     "texte": "🎁 Vous cherchez une idée originale de cadeau pour bébé ?\nIl y a un nouveau venu dans votre entourage ? Vous souhaitez lui offrir un cadeau original qui sorte de l’ordinaire ? Rassurez-vous car nos créations chez CalinCaline raviront aussi bien ce petit bout de chou que ses parents.",
+     "cta": "SHOP NOW",
+     "cta_description": "Créez Votre Coussin à dents de lait personnalisé | Modèle mixte | 21cm x 16cm",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 5
+    },
+    {
+     "id": "facebook_1730533814519088",
+     "annonceur": "Brode et personnalise",
+     "domaine": "brodepersonnalise.fr",
+     "landing": "https://www.brodepersonnalise.fr/products/parrure-lit-bebe",
+     "jours": 76,
+     "premiere_vue": "2026-07-28",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 110906,
+     "spend_estime_eur_cpm9": 998,
+     "texte": "✨ Merci pour ce magnifique retour !\n\nChez Brode Personnalisé, chaque couverture est brodée avec soin pour créer un souvenir unique pour bébé. \nUn cadeau de naissance doux, personnalisé et prêt à offrir 💛\n\nDes milliers de mamans nous font déjà confiance.\n\nPersonnalisez le vôtre dès maintenant sur \n🌐 brodepersonnalise.fr",
+     "cta": "SHOP NOW",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 43
+    },
+    {
+     "id": "facebook_1681241013304618",
+     "annonceur": "MELLI POU",
+     "domaine": "mellipou.com",
+     "landing": "https://mellipou.com/collections/coussin-allaitement-sans-perturbateur-endocrinien-made-in-france",
+     "jours": 138,
+     "premiere_vue": "2026-05-27",
+     "derniere_vue": "2026-08-13",
+     "statut": "active",
+     "media": "video",
+     "reach": 110700,
+     "spend_estime_eur_cpm9": 996,
+     "texte": "🥇Le seul coussin de grossesse sans perturbateur endocrinien pour bébé et made in France 🇫🇷\nNotre coussin d’allaitement, se décline désormais en 6 nouveaux coloris pour s’adapter à votre intérieur et à votre style.\n\n🌿 Garnissage kapok : fibre sans perturbateur endocrinien\n♻️ Certifié Oeko-Tex\n🎨 Disponible en 6 coloris élégants\n🧺 Déhoussable et lavable en machine\n🚛 Livraison gratuite avec le sourire",
+     "cta": "SHOP NOW",
+     "cta_description": "⭐️⭐️⭐️⭐️⭐️",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 39
+    },
+    {
+     "id": "facebook_1436822584644295",
+     "annonceur": "Charlie Crane",
+     "domaine": "charliecraneparis.com",
+     "landing": "https://www.charliecraneparis.com/collections/collection-recueil",
+     "jours": 259,
+     "premiere_vue": "2026-01-26",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 105730,
+     "spend_estime_eur_cpm9": 952,
+     "texte": "À toi qui es là, c'est le premier recueil de poésie pour les nouveau-nés et leurs parents.\n\n30 poèmes inédits, écrits spécialement pour eux par 21 poètes et poétesses contemporains, qui racontent la grossesse, l'accouchement, la naissance et le monde à venir.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance idéal",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 112
+    }
+   ]
+  },
+  {
+   "nom": "meta_doudou_reach",
+   "endpoint": "POST /v1/ads/query",
+   "corps": {
+    "search": [
+     "doudou"
+    ],
+    "searchType": "adCopy",
+    "platforms": [
+     "facebook"
+    ],
+    "adCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "status": "active",
+    "sortBy": "reach",
+    "order": "desc",
+    "limit": 20,
+    "maxAdsPerBrand": 1,
+    "spendPeriod": "total"
+   },
+   "credits": 30,
+   "total_marche": 374,
+   "annonces": [
+    {
+     "id": "facebook_27952623787665803",
+     "annonceur": "Claudia Lemaire",
+     "domaine": "lapetitenuit.com",
+     "landing": "https://www.lapetitenuit.com/decouverte",
+     "jours": 83,
+     "premiere_vue": "2026-07-21",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 763971,
+     "spend_estime_eur_cpm9": 6876,
+     "texte": "La nuit où j’ai crié sur mon fils de 6 ans, à 4 heures du matin, j’ai su qu’on ne pouvait plus continuer comme ça.\n\nIl était debout à côté de mon lit, pour la troisième fois de la nuit, son doudou à la main, à me secouer l’épaule. Et moi, épuisée, à bout, je lui ai crié dessus. « Mais retourne te coucher, Gabin, à la fin ! » Il a fondu en larmes. Et moi aussi, juste après, dans le noir, de honte.\n\nÇa me gêne d’écrire ça, parce qu’une mère qui hurle sur son petit de 6 ans en pleine nuit, ce n’est pas glorieux. Mais si ça peut aider une famille qui vit ce qu’on a vécu, alors je le raconte.\n\nJe m’appelle Claudia, j’ai 39 ans, et j’habite à Villeneuve-d’Ascq, à côté de Lille. Mon fils Gabin a 6 ans, il vient de rentrer au CP, il est fou de dinosaures et il fait le plus beau des câlins. Mon mari s’appelle Julien. On était une famille normale, heureuse. Sauf qu’on ne dormait plus.\n\nÇa faisait presque un an que Gabin se réveillait la nuit. Pas une fois. Deux, trois fois. Il ne faisait pas de cauchemars, il ne réclamait pas d’eau, il ne parlait pas d’un monstre sous le lit. Il se réveillait, comme ça, et il rappliquait dans notre chambre, se glissait dans notre lit, en travers, un pied dans mes reins, un coude dans la joue de Julien.\n\nAu début, on trouvait ça touchant. Un petit qui vient se blottir. Et puis, nuit après nuit, ça a rongé tout le monde.\n\nJulien a commencé à finir ses nuits sur le canapé du salon, parce qu’à trois dans le lit, personne ne dormait. Moi, je me levais le matin avec l’impression d’avoir été passée à la machine. Au travail, je bâillais à m’en décrocher la mâchoire. Un après-midi, sur la rocade en rentrant, je me suis surprise à fermer les yeux au volant pendant une seconde de trop. Ça m’a glacée.\n\nEt le couple, dans tout ça, s’est éteint doucement. On ne dormait plus dans la même pièce. On ne se parlait plus, on se croisait, on se répartissait la fatigue comme deux gardiens de nuit qui se relaient. Un soir, Julien a dit, sans méchanceté, juste vidé : « On n’a plus de vie, Claudia. » Il avait raison, et ça m’a fait mal.\n\nOn a fait ce qu’on fait tous. On est allés voir le pédiatre. Il a écouté, gentil, et il a dit ce qu’on entend partout. « Les réveils nocturnes à cet âge, c’est fréquent. Souvent ce sont des petites terreurs nocturnes, ou une phase. Ça passe. Cadrez bien le coucher, un rituel rassurant, et patience. » On a hoché la tête. On avait déjà un rituel en béton. Ça ne passait pas.\n\nOn a tout essayé. La veilleuse qui projette des étoiles. Le rituel du soir chronométré, bain, histoire, câlin, chanson. Le retour au lit en silence, sans allumer, sans parler, comme le conseillent tous les articles. Le laisser pleurer un peu, ce que je n’ai jamais supporté. La récompense avec un tableau d’étoiles s’il restait dans son lit. Il gagnait ses étoiles la journée, tout content, et la nuit, il était de nouveau là, à 3 heures, à me secouer l’épaule. Rien ne tenait, parce que rien ne touchait à ce qui, chez lui, le réveillait vraiment.\n\nC’est une collègue, Sabrina, qui m’a mis la puce à l’oreille, à la machine à café, en me voyant la tête dans les mains. Je lui ai raconté nos nuits. Elle m’a demandé un truc bête : « Il dort comment, ta Gabin, la bouche ouverte ? » J’ai dit oui, machinalement. Toujours la bouche ouverte. Elle m’a expliqué que chez son fils, c’était pareil, et que ce n’était pas anodin.\n\nLe soir, j’ai cherché, et j’ai fini par comprendre une chose toute simple. On est fait pour respirer par le nez, la nuit comme le jour. Quand un enfant dort la bouche ouverte, il respire moins bien, et son sommeil est plus léger, plus fragile. Il descend moins dans le sommeil profond, celui qui répare. Il flotte à la surface, il se réveille pour un rien, encore et encore. Et à cet âge, un enfant qui se réveille pour de bon, il ne se rendort pas tout seul dans son lit. Il vient chercher le seul endroit qui le rassure. Le nôtre.\n\nGabin ne se réveillait pas parce qu’il était capricieux, ou mal câliné, ou angoissé. Il se réveillait parce qu’il ne dormait jamais vraiment profondément.\n\nRestait à comprendre pourquoi il dormait la bouche ouverte. Un soir, au lieu de le remettre dans son lit en pilote automatique, je me suis assise par terre, à côté, et je l’ai regardé dormir. Vraiment regardé. Sa tête était enfoncée dans un vieil oreiller d’adulte qu’on lui avait donné, beaucoup trop haut, beaucoup trop mou. Son menton touchait sa poitrine. Sa nuque était pliée en avant. Et dans cette position, la gorge se referme, l’air passe mal par le nez, alors la bouche s’ouvre. Haaa. Haaa.\n\nIl dormait plié en deux sur un oreiller qui n’était pas fait pour lui. Et depuis un an, on s’occupait du rituel, de la veilleuse, des étoiles. De tout. Sauf du seul endroit qui comptait, juste sous sa tête.\n\nC’est Sabrina, encore, qui m’a donné le nom. Chez elle, ce qui avait tout changé, c’était d’arrêter l’oreiller d’adulte et d’en prendre un vrai, pensé pour la nuque des enfants. Une marque française, La P’tite Nuit. Je suis allée voir leur site le soir même.\n\nCe n’était pas un gadget. Un oreiller postural pour enfant, conçu avec des médecins du sommeil et une kiné spécialisée pour la nuque des petits. Une hauteur différente selon l’âge, parce qu’une nuque de 6 ans, ce n’est pas une nuque d’adulte. Testé aux normes européennes EN 71, marquage CE, certificat consultable direct sur la page. Un creux au milieu qui cale la tête, un appui ferme qui soutient la nuque et relève très légèrement le menton, juste ce qu’il faut pour rouvrir l’angle et laisser l’air repasser par le nez. Pas un oreiller d’adulte en plus petit. Un oreiller pensé pour un enfant.\n\nJ’ai montré la page à Julien, qui somnolait sur le canapé. Il a lu, il a haussé les épaules, à moitié dans le vague. « Vas-y, essaie, on n’a plus rien à perdre de toute façon. » On avait touché le fond, on aurait essayé n’importe quoi.\n\nHonnêtement, la première nuit, il s’est encore levé deux fois. Les premiers jours, il cherchait ses repères sur ce nouvel oreiller.\n\nEt puis, au bout d’une bonne dizaine de nuits, il y a eu un matin où je me suis réveillée en sursaut, paniquée, en regardant le réveil. 6h50. J’avais dormi d’une traite. Personne n’était venu me secouer l’épaule. J’ai couru dans sa chambre, le cœur battant, persuadée qu’il s’était passé quelque chose. Il dormait, paisible, la bouche fermée, la nuque droite dans son petit creux. Il respirait par le nez, tout doucement.\n\nIl avait passé la nuit entière dans son lit. Pour la première fois depuis presque un an.\n\nÇa ne s’est pas arrêté là. Nuit après nuit, il est resté dans son lit. Les réveils se sont espacés, puis ont quasiment disparu. Il se réveillait le matin de bonne humeur, reposé, plein d’énergie pour parler de ses dinosaures dès le petit-déjeuner. Et nous, on a récupéré nos nuits. Julien est revenu dormir dans notre chambre. On s’est remis à se parler le soir, au lieu de compter les heures de sommeil qu’il nous restait.\n\nMa sœur, à qui j’avais raconté nos galères pendant des mois, en a pris un pour ma nièce. Sabrina, elle, jubilait à la machine à café de m’avoir sauvée. C’est devenu, entre mamans épuisées, le truc qu’on se recommande à voix basse, presque comme un secret.\n\nSi j’avais su qu’un oreiller à sa taille nous rendrait nos nuits, à lui comme à nous, je l’aurais fait un an plus tôt. Je me serais épargné ce cri, à 4 heures du matin, sur mon petit garçon qui n’y était pour rien. C’est mon seul regret : avoir cherché partout, sauf sous sa tête.\n\nSi vous voulez essayer, deux conseils, parce que je ne voudrais pas que vous vous fassiez avoir.\n\nUn. Prenez-le sur le site officiel, www.lapetitenuit.com/decouverte. Sur Amazon, vous verrez des dizaines de copies « oreiller ergonomique enfant » qui recopient juste la forme. Du plastique bon marché, plat au bout d’une semaine, sans la bonne hauteur ni les tests de sécurité. Le vrai, celui pensé avec des médecins du sommeil et testé EN 71 et CE, se prend sur le site de la marque. Regardez deux choses : le certificat de conformité affiché, et la taille qui correspond à l’âge de votre enfant.\n\nDeux. Ils le laissent essayer 30 nuits. Si votre enfant ne dort pas mieux, vous êtes remboursé, sans discuter. Autrement dit, vous ne risquez rien. Lui, il a tout à y gagner, et vous, vos nuits.\n\nL’oreiller s’appelle La P’tite Nuit. Le lien est juste en dessous. J’aurais juste aimé comprendre pourquoi mon fils se réveillait, bien avant cette nuit où je lui ai crié dessus.\n\nP.S. Si une seule famille retrouve des nuits entières grâce à ce texte, et qu’un seul petit garçon dort enfin dans son lit sans se réveiller, alors ça valait la peine que je raconte ma pire nuit de maman.",
+     "cta": "LEARN MORE",
+     "cta_description": "Des nuits entières, dans son lit.",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 3
+    },
+    {
+     "id": "facebook_1934328023877590",
+     "annonceur": "Orchestra",
+     "domaine": "fr.shop-orchestra.com",
+     "landing": "https://fr.shop-orchestra.com/fr/puericulture/sommeil/aide-au-sommeil/doudous/doudou-plat-lapin-en-sherpa-avec-inscriptions-brodees-0PPE5Q.html",
+     "jours": 175,
+     "premiere_vue": "2026-04-20",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 728070,
+     "spend_estime_eur_cpm9": 6553,
+     "texte": "🧸 Envie de remplir votre coffre à jouets ? Pas de soucis, on a tout ce dont vous avez besoin",
+     "cta": "SHOP NOW",
+     "cta_description": "Doudou plat lapin en sherpa avec inscriptions brodées",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 258
+    },
+    {
+     "id": "facebook_1390246419903324",
+     "annonceur": "Christelle Evelyne",
+     "domaine": "lapetitenuit.com",
+     "landing": "https://www.lapetitenuit.com/decouverte",
+     "jours": 34,
+     "premiere_vue": "2026-09-08",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 640674,
+     "spend_estime_eur_cpm9": 5766,
+     "texte": "Le jour où la maîtresse de mon fils de 7 ans m’a dit, en cherchant ses mots, qu’il faudrait peut-être faire évaluer son attention, j’ai senti le sol se dérober sous mes pieds.\n\nOn était assises toutes les deux sur ces petites chaises d’écolier, après la classe. Elle a ouvert son cahier, elle a été très douce, mais les mots sont tombés quand même. « Il est ailleurs, il n’arrive pas à rester en place, il ne finit rien, je me demande s’il ne faudrait pas consulter, pour l’attention. » Et moi, je hochais la tête en souriant pour faire bonne figure, alors qu’à l’intérieur tout s’écroulait. Mon petit garçon si vif, si curieux, on me parlait de trouble, d’évaluation, de bilan.\n\nJe ne suis pas quelqu’un qui déballe sa vie sur internet. Si je le fais aujourd’hui, c’est parce que j’aurais tellement aimé lire ce texte cette année-là, quand je m’endormais le soir la peur au ventre pour l’avenir de mon fils.\n\nJe m’appelle Christelle, j’ai 40 ans, j’habite à Dijon. Mon mari s’appelle Fabien. Et notre fils, Sacha, a 7 ans.\n\nIl faut que je vous parle de Sacha avant tout le reste, parce que c’est lui, toute l’histoire.\n\nSacha, c’était une petite machine à questions. Pourquoi le ciel est bleu, pourquoi les fusées décollent, comment ça marche un moteur. Une éponge, une curiosité de tous les instants. Et surtout, avec son père, il y avait les fusées. Fabien et lui construisaient des fusées en Lego, des trucs immenses, des heures durant, penchés tous les deux sur la table de la cuisine, à chercher la bonne pièce sans voir le temps passer. La grande fusée posée sur l’étagère de sa chambre, c’était leur fierté à tous les deux.\n\nVoilà Sacha. Un petit curieux qui voulait tout comprendre. Enfin, il l’était.\n\nParce que cette année-là, tout doucement, mon petit curieux s’est mis à décrocher. Il n’arrivait plus à se poser. Et personne, autour de nous, n’avait l’air d’y voir autre chose qu’un caprice.\n\n« Il fait pas d’efforts, c’est un rêveur. » Voilà la phrase que j’ai entendue toute l’année. La maîtresse l’écrivait, à sa façon, dans le cahier. Ma mère le disait. Certains le pensaient tout haut. « C’est un rêveur, il est dans la lune, il fait pas d’efforts. » Je sais pas combien de parents ont entendu ça pendant que leur enfant, lui, se noyait sans qu’on comprenne pourquoi.\n\nParce que voilà à quoi ressemblaient nos journées.\n\nLes devoirs, le soir, c’était devenu une bataille. Il se levait dix fois de sa chaise, il regardait par la fenêtre, il n’entendait même pas quand je lui parlais. Une simple ligne d’écriture prenait une heure et se finissait en larmes, les siennes et parfois les miennes.\n\nLe cahier de liaison, je l’ouvrais chaque soir la boule au ventre. « Sacha rêve. Sacha n’a pas terminé. Sacha dérange ses voisins. » Presque tous les jours, un petit mot rouge.\n\nEt les fusées, sur la table de la cuisine, il les commençait et il les laissait en plan, à moitié montées, incapable de rester assez longtemps pour aller au bout. L’étagère de sa chambre se remplissait de fusées inachevées, comme autant de petits abandons.\n\nPetit à petit, ce garçon qui adorait comprendre a commencé à se croire nul. Un soir, au moment du coucher, il m’a dit une phrase que je n’oublierai jamais. Il a baissé la tête, il a serré son doudou, et il a lâché tout bas : « Maman, je crois que je suis bête. La maîtresse dit que je fais pas d’efforts, mais j’essaye, je te promets que j’essaye. » Je l’ai serré fort contre moi pour qu’il ne voie pas mon visage, et je suis restée comme ça longtemps, à ravaler mes larmes. Mon fils de 7 ans, celui qui voulait comprendre l’univers entier, se croyait bête. Ça, ça m’a démolie.\n\nMoi aussi, j’étais rongée. Je m’endormais le soir avec la peur de l’avenir, la culpabilité de ne pas savoir l’aider, la honte, parfois, quand les autres parents parlaient des bonnes notes de leurs enfants. Fabien et moi, on ne se disputait pas, mais toutes nos soirées tournaient autour de ça, de comment sauver notre petit.\n\nOn a fait ce qu’il fallait, sérieusement, parce qu’on ne plaisante pas avec ça. On est allés voir le pédiatre, dès l’automne. Il a été mesuré, il a dit qu’à 7 ans l’attention est encore en construction, qu’il ne fallait pas coller une étiquette trop vite, mais qu’on pouvait demander un bilan pour être au clair. On a pris rendez-vous dans un centre pour une évaluation, avec des mois d’attente devant nous. Et j’ai passé ces mois-là à osciller entre la culpabilité et la peur.\n\nIl m’avait quand même posé une question, le pédiatre, à laquelle je n’ai pas prêté attention. Il m’a demandé si Sacha dormait bien, si son sommeil était calme, s’il ronflait, s’il dormait la bouche ouverte. J’ai répondu un peu au hasard, la tête ailleurs. Il a dit tranquillement qu’un enfant qui dort mal a beaucoup plus de mal à se concentrer le lendemain, que c’est même une des premières choses à regarder. Sur le moment, ça ne m’a pas marquée. On a même vu un ORL cet hiver-là, parce que Sacha respirait souvent par la bouche, qui a trouvé des végétations un peu grosses mais rien à opérer, on surveille.\n\nEt pendant tout ce temps, on a tout essayé. Vraiment tout.\n\nOn a coupé les écrans en semaine, complètement. On s’est dit que c’était ça. Ça n’a rien changé.\n\nOn a fractionné les devoirs en tout petits morceaux, avec des pauses, un minuteur, des récompenses. On a fait des tableaux de progrès collés au frigo, des gommettes pour chaque effort. On lui a promis des sorties s’il tenait en place.\n\nOn l’a inscrit à des séances de relaxation, de sophrologie pour enfants. On a demandé s’il fallait un orthophoniste. Une amie nous a conseillé des compléments, des oméga-3, en disant que ça aidait la concentration.\n\nAdditionnez tout ça. Les écrans coupés, la sophrologie, les tableaux, les compléments, les rendez-vous, des mois entiers à se battre chaque soir sur une ligne d’écriture.\n\nRien. Rien ne débloquait quoi que ce soit.\n\nC’est ma sœur Hélène, venue passer quelques jours à la maison, qui a mis le doigt dessus sans le savoir. Un matin, en voyant Sacha traîner, vaseux, elle m’a dit : « Il dort vraiment mal, ton Sacha, il a une tête de petit vieux fatigué au réveil. » Et une amie, Priscille, dont le fils avait connu la même galère d’attention à l’école, m’a expliqué la suite, tout simplement. Un enfant qui dort la bouche ouverte toute la nuit ne descend jamais vraiment dans le sommeil profond, celui qui répare et qui range le cerveau pour le lendemain. Il se réveille déjà fatigué, et un cerveau fatigué ne tient pas en place et n’apprend pas bien. La phrase du pédiatre m’est revenue d’un coup. Le sommeil. La façon dont il dort.\n\nParce que c’est vrai, Sacha dormait mal. Le soir, quand j’allais l’embrasser, il était déjà tout tordu, la couette repoussée, la bouche grande ouverte. Le matin, il fallait l’appeler trois fois, il émergeait vaseux, cerné, jamais reposé. Un enfant qui commence sa journée déjà épuisé, comment voulez-vous qu’il tienne assis à écouter jusqu’à seize heures.\n\nLe soir même, au lieu de juste l’embrasser, je me suis penchée pour de bon sur la façon dont Sacha était couché. Sa tête était perchée beaucoup trop haut, enfoncée dans un gros oreiller d’adulte, un de nos vieux oreillers qu’on lui avait passé sans réfléchir. Son menton lui rentrait dans la poitrine, sa nuque était pliée, et dans cette position, forcément, sa bouche s’ouvrait, et son sommeil restait lourd, brouillé, au lieu de le reposer vraiment.\n\nIl dormait plié en deux sur un oreiller qui n’était pas fait pour lui. On avait couru chez le pédiatre, chez l’ORL, pris rendez-vous pour un bilan, coupé les écrans, testé la sophrologie, imaginé mille choses graves, et personne n’avait regardé sous sa tête.\n\nC’est Priscille qui m’a donné le nom. Chez son fils, ce qui avait aidé, c’était d’arrêter l’oreiller d’adulte pour un vrai, pensé pour les enfants. Je vous avoue que j’étais partagée, un oreiller alors qu’on me parlait de l’attention de mon fils, ça paraissait dérisoire, presque insultant. Mais je suis allée voir, et c’était du sérieux. Un oreiller conçu pour les enfants, avec une hauteur qui change selon l’âge, mis au point avec des médecins du sommeil, testé, le certificat qu’on peut consulter, un creux au milieu qui cale la tête à la bonne hauteur pour garder la nuque droite et laisser respirer par le nez. La marque, c’est La P’tite Nuit. On l’a commandé le soir même.\n\nJe vais être très honnête, parce que sur un sujet pareil je refuse de raconter n’importe quoi. Je ne vous dis pas qu’un oreiller règle un trouble de l’attention, ce serait faux et irresponsable, et si votre enfant est en difficulté, ce bilan, il faut le faire, comme on l’a fait nous. Je vous raconte seulement ce qui s’est passé chez nous, avec Sacha.\n\nLes premières nuits, rien de spectaculaire. Puis, au bout de deux, trois semaines, Sacha a commencé à mieux dormir. La bouche fermée, la nuque droite, moins agité dans son lit. Le matin, il se réveillait plus facilement, les traits reposés, de meilleure humeur. Et à mesure qu’il s’est reposé, en journée quelque chose s’est remis en place, tout doucement. Il tenait assis plus longtemps. Il finissait ce qu’il commençait. Madame Roux, qui ne savait rien de tout ça, a écrit un mot dans le cahier au bout d’un mois : « Sacha est beaucoup plus posé et concentré en ce moment, bravo à lui. » J’ai relu ce mot dix fois.\n\nLe bilan, on l’a passé quand même, parce qu’on tenait à être au clair sur tout. Il s’est très bien passé. La professionnelle nous a dit, elle aussi, combien un sommeil réparateur change la donne, à cet âge, pour l’attention.\n\nEt mon petit curieux est revenu. Un dimanche de printemps, Sacha et son père se sont installés à la table de la cuisine, et ils ont construit une fusée, la plus grande de toutes, sans se lever, pendant tout l’après-midi. À la fin, Sacha l’a brandie au-dessus de sa tête, rayonnant, et il l’a posée tout en haut de l’étagère, au-dessus de toutes celles qu’il n’avait jamais finies. Je les ai regardés depuis la porte, et j’ai dû aller me moucher dans la cuisine.\n\nHélène en a pris un pour son fils. Priscille en a reparlé à deux mamans de l’école. Ça se transmet comme ça, entre parents, à la sortie de l’école, à voix basse.\n\nQuand j’y repense, ça me met presque en colère. On avait dépensé en sophrologie, en compléments, en tableaux, en rendez-vous, passé une année entière à se battre chaque soir, et ce qui a tout changé, chez nous, c’était un oreiller à une soixantaine d’euros. On passe un tiers de notre vie à dormir, nos enfants encore plus, et on les laisse sur de vieux oreillers d’adultes qui ne sont pas faits pour eux, sans que personne ne nous dise jamais que ça peut peser à ce point sur leurs journées.\n\nAlors si votre enfant a du mal à se concentrer, s’endort épuisé et dort la bouche ouverte, un conseil de maman à maman. Faites le point avec le médecin, faites le bilan s’il le faut, pour être tranquille sur tout. Et en parallèle, allez juste regarder, ce soir, comment il dort, et sur quoi.\n\nEt si vous voulez essayer le leur, prenez-le sur leur site, www.lapetitenuit.com/decouverte, et nulle part ailleurs. Sur internet il y a des tas de copies qui reprennent juste la forme, du plastique qui s’aplatit en huit jours. Le vrai est sur le site de la marque, avec le certificat et la taille selon l’âge, et ils le reprennent sous 30 nuits si ça ne change rien. Vous ne risquez rien.\n\nJ’aurais juste tellement aimé regarder sous la tête de mon fils bien avant de l’entendre me dire, un soir, qu’il se croyait bête.\n\nP.S. La grande fusée est toujours en haut de l’étagère. Et hier, Sacha m’a expliqué pendant tout le trajet de l’école comment fonctionne un moteur de fusée, sans reprendre son souffle. Si un seul enfant retrouve l’envie de finir ce qu’il commence grâce à ce texte, alors ça valait la peine que je le raconte.",
+     "cta": "LEARN MORE",
+     "cta_description": "Bien reposé, bien plus attentif.",
+     "pays": [
+      "BE",
+      "FR",
+      "LU"
+     ],
+     "annonceur_ads_live": 2
+    },
+    {
+     "id": "facebook_1130647935937563",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": null,
+     "landing": null,
+     "jours": 339,
+     "premiere_vue": "2025-11-07",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 591099,
+     "spend_estime_eur_cpm9": 5320,
+     "texte": "Marsala et teddy cœur 🤎\nPouf et tapis fleur écru, range doudou et couverture en teddy galet à cœurs écru, ciel de lit marsala, tapis tressés nid d'abeille marsala, et tour de lit tressé en nid d'abeille blanc et marsala, doudou blanc et galet.\nFait main 🥰\n#tressedelit #litcabane #matelastressé #montessori #deco #inspiration #pourenfants #madeinfrance",
+     "cta": "NO BUTTON",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_1252983010365876",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": null,
+     "landing": null,
+     "jours": 196,
+     "premiere_vue": "2026-03-30",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 554706,
+     "spend_estime_eur_cpm9": 4992,
+     "texte": "Il y avait longtemps que je n'avais pas tenté le full marron, et j'adore 😍\nIci avec la tresse de lit XL et le tapis noeud en doudou marron, et le ciel de lit cabane modèle A en galet. Avec quelques coussins beige et écru pour adoucir la déco, on arrive une chambre d'enfant super douce 🤍\n\n#tapistressé #matelastressé #litausol #montessori #tendance",
+     "cta": "NO BUTTON",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_1276898377925968",
+     "annonceur": "Corolle",
+     "domaine": "corolle.com",
+     "landing": "https://www.corolle.com/",
+     "jours": 153,
+     "premiere_vue": "2026-05-12",
+     "derniere_vue": "2026-09-16",
+     "statut": "active",
+     "media": "image",
+     "reach": 458551,
+     "spend_estime_eur_cpm9": 4127,
+     "texte": "Un look \"Ciel d'Étoiles\" et des oreilles craquantes. \nOffrez un premier doudou Corolle aussi doux qu'un câlin. 💖",
+     "cta": "SHOP NOW",
+     "cta_description": "La tendresse Corolle 🌸",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 79
+    },
+    {
+     "id": "facebook_948121554765848",
+     "annonceur": "Corolle",
+     "domaine": "corolle.com",
+     "landing": "https://www.corolle.com/",
+     "jours": 153,
+     "premiere_vue": "2026-05-12",
+     "derniere_vue": "2026-09-30",
+     "statut": "active",
+     "media": "image",
+     "reach": 458551,
+     "spend_estime_eur_cpm9": 4127,
+     "texte": "Un look \"Ciel d'Étoiles\" et des oreilles craquantes. \nOffrez un premier doudou Corolle aussi doux qu'un câlin. 💖",
+     "cta": "SHOP NOW",
+     "cta_description": "La tendresse Corolle 🌸",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 79
+    },
+    {
+     "id": "facebook_1499579295481136",
+     "annonceur": "Cadeauplus",
+     "domaine": "cadeauplus.com",
+     "landing": "https://cadeauplus.com/products/doudou-animal-personnalise-cadeau-pour-bebe-avec-prenom-15277tbtefk",
+     "jours": 13,
+     "premiere_vue": "2026-09-29",
+     "derniere_vue": "2026-10-08",
+     "statut": "active",
+     "media": "video",
+     "reach": 327894,
+     "spend_estime_eur_cpm9": 2951,
+     "texte": "🧸❤️ Le petit compagnon de bébé\n\n✨ Un doudou animal personnalisé avec prénom, tout doux et parfait pour accompagner bébé au quotidien 🥰\n\n🛒 Commandez ici ➡️cadeauplus.com/15277tbtefk",
+     "cta": "SHOP NOW",
+     "cta_description": "Doudou animal personnalisé",
+     "pays": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "annonceur_ads_live": 297
+    },
+    {
+     "id": "facebook_1452867516438893",
+     "annonceur": "Beke-Bobo",
+     "domaine": "bekebobo.fr",
+     "landing": "https://bekebobo.fr/",
+     "jours": 215,
+     "premiere_vue": "2026-03-11",
+     "derniere_vue": "2026-03-14",
+     "statut": "active",
+     "media": "image",
+     "reach": 304588,
+     "spend_estime_eur_cpm9": 2741,
+     "texte": "Le doudou qui soulage vraiment 🤍\nBéké-bobo, c'est l'ourson qui apaise et réconforte. Coliques, fièvre, poussées dentaires… Il est là pour bébé 🧸",
+     "cta": "SHOP NOW",
+     "cta_description": "Découvrez Béké-bobo 🤍",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 13
+    },
+    {
+     "id": "facebook_765714506095183",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": "lestressesasissou.fr",
+     "landing": "https://www.lestressesasissou.fr/ciel-de-lit-cabane-sur-mesure-xsl-396_399.html",
+     "jours": 250,
+     "premiere_vue": "2026-02-04",
+     "derniere_vue": "2026-08-24",
+     "statut": "active",
+     "media": "video",
+     "reach": 290497,
+     "spend_estime_eur_cpm9": 2614,
+     "texte": "Je suis tellement fan de ces froufrous 😍😍😍\nÇa fait tellement coquet et délicat !\nLe ciel de lit cabane modèle A froufrous est écru, comme la pochette range doudou, le tapis tressé 140.70cm en doudou vanille, la tresse de lit 4 brins en nid d'abeille blanc écru beige et café, la parrure en gaze de coton café.\n\nOn repart sur nos délais classiques de 4 semaines grand max pour le sur mesure 🧵\n\n#tourdelit #matelastressé #chambredenfant #boutiqueenligne #montessori",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_1313835834027460",
+     "annonceur": "Oxybul",
+     "domaine": "oxybul.com",
+     "landing": "https://www.oxybul.com/jeux-et-jouets/jeux-et-jouets-d-eveil?at_medium=socialnetworks&at_custom1=facebook&at_campaign=permanent&at_custom2=parents0_2&at_custom3=reel",
+     "jours": 28,
+     "premiere_vue": "2026-09-14",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 250890,
+     "spend_estime_eur_cpm9": 2258,
+     "texte": "Faire « comme les grands », prendre soin, habiller et inventer ses premières histoires... Le jeu d'imitation est une étape clé dans le développement des tout-petits ! 🧸✨\n\nRencontrez Lisette, la poupée pensée pour développer l'autonomie et la motricité fine dès 1 an !\n\nVotre enfant a-t-il déjà adopté son doudou ou sa poupée fétiche pour imiter vos gestes ? Racontez-nous en commentaire ! 👇\n\n#Oxybul #JeuDimitation #PremierAxe #MotriciteFine #AutonomieEnfant #PoupéeEnTissu #JouetEcoResponsable #GrandirEnsemble #EveilEnfant #IdeeCadeauEnfant",
+     "cta": "SHOP NOW",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 77
+    },
+    {
+     "id": "facebook_1110133511445379",
+     "annonceur": "Page Turners",
+     "domaine": "amazon.fr",
+     "landing": "https://www.amazon.fr/dp/B0GTV54LMP/?bestFormat=true&k=qui+a+vol%C3%A9+doudoulapin&crid=2UQD1ENLHOV0G&sprefix=qui+a+vol%C3%A9+doudou",
+     "jours": 25,
+     "premiere_vue": "2026-09-17",
+     "derniere_vue": "2026-09-25",
+     "statut": "active",
+     "media": "video",
+     "reach": 248962,
+     "spend_estime_eur_cpm9": 2241,
+     "texte": "Alerte générale chez les tout-petits : Doudoulapin a disparu ! 🐰🔎\n\nEt quand un doudou disparaît, c’est toute une petite famille qui peut se retrouver sens dessus dessous. Heureusement, l’inspectrice Fortetête est sur le coup !\n\nDans QUI A VOLÉ DOUDOULAPIN ?, Manu Causse et Audrey Dufer nous embarquent dans une enquête pas comme les autres, au milieu de dix bébés suspects… qui ont tous un alibi en béton.\n\nAu fil des pages, les expressions des bébés donnent autant d’indices que leurs réponses : joie, colère, surprise, doute… De quoi s’amuser à reconnaître les émotions tout en essayant de résoudre le mystère avec nos petits enquêteurs.\n\nUn album tout carton drôle et tendre, à partager avec nos tout-petits, surtout les jours où leur propre doudou joue à cache-cache 🥰",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 4
+    },
+    {
+     "id": "facebook_615838064288385",
+     "annonceur": "MERA éditions",
+     "domaine": "instagram.com",
+     "landing": "http://instagram.com/meraeditions",
+     "jours": 647,
+     "premiere_vue": "2025-01-03",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 243010,
+     "spend_estime_eur_cpm9": 2187,
+     "texte": "EN LIBRAIRIE LE 14 FEVRIER 2025\n\nSI DIEU AVAIT VOULU QUE LES HOMMES JOUENT AUX ÉCHECS, IL LES AURAIT FAITS NOIRS OU BLANCS\n\nUN CORPS COUVERT DE PEINTURE BLANCHE\nUn soir de novembre, le corps d’une jeune femme est retrouvé sur l’île finlandaise de Seurasaari, recouvert de peinture blanche. Après autopsie, la brigade criminelle d’Helsinki découvre avec horreur une pièce d’échecs coincée dans son œsophage.\n\nUNE PARTIE D’ÉCHECS GLAÇANTE\nLorsque l’inspecteur en charge de l’affaire reçoit une lettre anonyme, il s’aperçoit que le code qu’elle contient indique un coup d’échecs et, pire encore, l’endroit exact où se situe la scène de crime. La piste d’un maniaque obsédé par ce jeu se dessine alors.\n\nLA PIÈCE MAÎTRESSE\nTandis que la rumeur d’un tueur en série enfle, Milo Perho, galeriste d’art et profileur, est appelé en renfort. Afin de résoudre l’enquête, il n’aura d’autre choix que d’affronter les fantômes de son passé, car le seul à pouvoir l’aider est Stanislav. Un redoutable champion d’échecs, et son ancien beau-père…\nUne partie angoissante débute alors, où chaque coup peut se révéler fatal.\n\nÉchec et mat est le premier volet de la série « Milo Perho », au suspense envoûtant, signée Max Seeck, un écrivain de renommée mondiale.\n\nNous tenons à remercier tout particulièrement Doudou Masta pour avoir prêté sa voix. Il a également doublé Vin Diesel et vous pourrez le voir dans la série @hpitf1 au coté de @audrey.fleurot et @mehdi_nebbou_oh_fit_ciel \n\n@doudoumasta_off @adrienlhommedieu @maxseeck @elinaahlbackliteraryagency \n\n#livre #lire #lectureterminee #livreaddict #lecteurcompulsif #lectricecompulsive #passionlecture #lectureplaisir #booklover #bookstagramfrance #bookstagram #bookstagramfrançais #avislecture #avislectures #critiqueslitteraires #chroniqueslittéraires #avislivre\n#polaraddict #romanpolar #passionpolar #thrilleraddict",
+     "cta": "VIEW INSTAGRAM PROFILE",
+     "cta_description": null,
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 30
+    },
+    {
+     "id": "facebook_1068490355087168",
+     "annonceur": "A-qui-S",
+     "domaine": "a-qui-s.fr",
+     "landing": "https://www.a-qui-s.fr/sacs-personnalises/",
+     "jours": 396,
+     "premiere_vue": "2025-09-11",
+     "derniere_vue": "2026-08-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 209405,
+     "spend_estime_eur_cpm9": 1885,
+     "texte": "Visite de voisinage 🥰\nÀ la crèche La Ronde des Oussons, nos Pockets sont en action  🎬\nSac de rechange, sac à doudou, sac de sieste…ils sont tous personnalisés \n\nPersonnalisé avec soin par A‑qui‑S ⛰️\n3 tailles S, M, L ( le taille M sur la vidéo )\n\n#sacpersonalisé #madeinfrance #fabriqueenfrance🇫🇷 #saccreche #saccrechepersonnalise",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR",
+      "GF",
+      "GP",
+      "LU",
+      "MQ",
+      "MU",
+      "NC",
+      "PF",
+      "RE",
+      "YT"
+     ],
+     "annonceur_ads_live": 108
+    },
+    {
+     "id": "facebook_1132184522829878",
+     "annonceur": "DOUDOU ET COMPAGNIE",
+     "domaine": "doudouetcompagnie.com",
+     "landing": "https://doudouetcompagnie.com/fr/catalogue/doudou",
+     "jours": 13,
+     "premiere_vue": "2026-09-29",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 206102,
+     "spend_estime_eur_cpm9": 1855,
+     "texte": "Le cadeau de naissance qui devient souvent son compagnon préféré 💛\nDoudous plats, lapins, animaux tendres, hochets et créations pleines de douceur : trouvez celui qui accompagnera bébé au quotidien.\nImaginés en France et adaptés dès la naissance selon les références.",
+     "cta": "ORDER NOW",
+     "cta_description": "Des compagnons doux à offrir dès la naissance.",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 11
+    },
+    {
+     "id": "facebook_1276166744708021",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/livre-de-naissance",
+     "jours": 166,
+     "premiere_vue": "2026-04-29",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 198534,
+     "spend_estime_eur_cpm9": 1787,
+     "texte": "Je vais être mamie… 🥹\n\nEt je me suis posée une seule question :\nqu’est-ce que je peux vraiment offrir d’important ?\n\nPas un doudou.\nPas un vêtement.\n\nQuelque chose qui restera quand tout le reste aura disparu.\n\nCe livre… c’est toute son histoire.\nDe la grossesse jusqu’à ses 5 ans.\n\nUn jour, elle le lira.\nEt elle comprendra à quel point elle était aimée.",
+     "cta": "SHOP NOW",
+     "cta_description": "Un cadeau qui a du sens",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    },
+    {
+     "id": "facebook_1347404867244199",
+     "annonceur": "Twistshake",
+     "domaine": "twistshake.com",
+     "landing": "https://twistshake.com/fr/p/comfort-blanket-elephant",
+     "jours": 147,
+     "premiere_vue": "2026-05-18",
+     "derniere_vue": "2026-10-10",
+     "statut": "active",
+     "media": "image",
+     "reach": 185365,
+     "spend_estime_eur_cpm9": 1668,
+     "texte": "Smart solutions for modern parents. Discover TWISTSHAKE’s range of innovative, safe, and stylish baby products designed to simplify your everyday life. Scandinavian design meets ultimate functionality. Find your new favorites today!",
+     "cta": "SHOP NOW",
+     "cta_description": "Doudou Couverture Éléphant",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 1269
+    },
+    {
+     "id": "facebook_1620546135654772",
+     "annonceur": "Charlie Noxae",
+     "domaine": "biblibooks.com",
+     "landing": "https://biblibooks.com/campagnes/une-pincee-decailles-et-de-cannelle-baf55f3b",
+     "jours": 6,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 172807,
+     "spend_estime_eur_cpm9": 1555,
+     "texte": "Soigner un dragon ? Facile. Soigner son cavalier sans tomber amoureuse ? Impossible.\nSi tu cherches ta prochaine lecture doudou pour cet hiver, Une pincée d'Écailles et de Cannelle est fait pour toi :\n☕ Un dragon trop mignon à retaper\n🌲 Un cavalier mystérieux et beaucoup trop attachant\n🍪 De la magie, de la cannelle et une vraie ambiance cocooning\n📖 Un roman feel-good à dévorer sous un plaid !\n\nUne Pincée d'Écailles et de Cannelle, ta prochaine cosy romantasy à lire au coin du feu",
+     "cta": "SEE DETAILS",
+     "cta_description": "Bienvenue à Woodisper !",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 3
+    },
+    {
+     "id": "facebook_872186821898097",
+     "annonceur": "Les tresses à Sissou",
+     "domaine": "lestressesasissou.com",
+     "landing": "https://lestressesasissou.com/collections/les-ciels-de-lit-avec-froufrous",
+     "jours": 134,
+     "premiere_vue": "2026-05-31",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 161688,
+     "spend_estime_eur_cpm9": 1455,
+     "texte": "Je suis tellement fan de ces froufrous 😍😍😍\nÇa fait tellement coquet et délicat !\nLe ciel de lit cabane modèle A froufrous est écru, comme la pochette range doudou, le tapis tressé 140.70cm en doudou vanille, la tresse de lit 4 brins en nid d'abeille blanc écru beige et café, la parrure en gaze de coton café.\n\nOn repart sur nos délais classiques de 4 semaines grand max pour le sur mesure 🧵\n\n#tourdelit #matelastressé #chambredenfant #boutiqueenligne #montessori",
+     "cta": "LEARN MORE",
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 27
+    },
+    {
+     "id": "facebook_922070937464386",
+     "annonceur": "Keep'Love",
+     "domaine": "keeplove.fr",
+     "landing": "https://www.keeplove.fr/products/affiche-mes-premieres-fois-a-tamponner-ourson",
+     "jours": 191,
+     "premiere_vue": "2026-04-04",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "video",
+     "reach": 158040,
+     "spend_estime_eur_cpm9": 1422,
+     "texte": "Tu cherches un cadeau de naissance utile et vraiment touchant ?\n\nPas un doudou de plus.\nUn souvenir à créer.\n\nCette affiche permet aux parents de noter toutes les premières fois de bébé… au moment où elles arrivent.\n\nSimple. Émotionnel. Inoubliable.",
+     "cta": "SHOP NOW",
+     "cta_description": "Le cadeau de naissance parfait",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 559
+    }
+   ]
+  },
+  {
+   "nom": "meta_secours",
+   "endpoint": "POST /v1/ads/query",
+   "corps": {
+    "search": [
+     "doudou de secours",
+     "deux doudous",
+     "doudou en double"
+    ],
+    "searchType": "adCopy",
+    "keywordMode": "any",
+    "platforms": [
+     "facebook"
+    ],
+    "adCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "status": "all",
+    "sortBy": "reach",
+    "order": "desc",
+    "limit": 10,
+    "maxAdsPerBrand": 1,
+    "spendPeriod": "total"
+   },
+   "credits": 15,
+   "total_marche": 20,
+   "annonces": [
+    {
+     "id": "facebook_1316873953318176",
+     "annonceur": "CraftElle",
+     "domaine": "craft-elle.fr",
+     "landing": "https://craft-elle.fr/products/stitch-angel",
+     "jours": 236,
+     "premiere_vue": "2025-09-02",
+     "derniere_vue": "2026-04-26",
+     "statut": "inactive",
+     "media": "video",
+     "reach": 118443,
+     "spend_estime_eur_cpm9": 1066,
+     "texte": "🧸💖 Stitch & Angel – deux doudous, deux fois plus d’amour !\n\nAvec ce patron, vous crochetez non pas un, mais deux personnages iconiques : Stitch & Angel. Un rendu doux façon peluche, des détails tendres et parfaits à câliner ou à offrir en cadeau.\n\n✨ 2-en-1 : deux doudous dans un seul patron\n📖 Explications claires & simples – pas à pas\n🧵 Fil pelucheux & matériaux faciles à trouver\n📏 Taille idéale : 23–25 cm (sans oreilles)\n🎁 Un cadeau unique ou une déco pleine de charme\n📩 Téléchargement immédiat en PDF – commencez tout de suite\n\n👉 Crochetez dès aujourd’hui vos propres Stitch & Angel – maille après maille, un peu de magie ! ✨🧸 : http://bit.ly/4g50MYg",
+     "cta": "DOWNLOAD",
+     "cta_description": "✨😍 Patron de crochet clair… pas à pas, sans complication !",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 0
+    },
+    {
+     "id": "facebook_1094459866303624",
+     "annonceur": "Le Cercle des Mamans",
+     "domaine": "viveaprotect.com",
+     "landing": "https://viveaprotect.com/products/dispositif-anti-etouffement-kit-complet",
+     "jours": 31,
+     "premiere_vue": "2026-09-11",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 115414,
+     "spend_estime_eur_cpm9": 1039,
+     "texte": "Il y a trois semaines, j'ai failli perdre mon fils. Au parc. À cause d'une madeleine. Ce n'est pas moi qui l'ai sauvé.\n\nC'est une maman que je croisais tous les mercredis, à qui je n'avais jamais dit plus que bonjour. Avec ce qu'elle avait au fond de son sac.\n\nJe vous raconte, parce que j'aurais voulu qu'on me le raconte avant. \n\nArthur a quatre ans.\n⠀\nC'était un mercredi. Le mercredi, il n'a école que le matin, alors l'après-midi, c'est parc. Celui avec le grand toboggan rouge et le bac à sable. Il faisait beau. Des mamans sur les bancs, des papas au téléphone, des enfants partout.\n\nÀ quatre heures, je lui ai donné son goûter. Une madeleine. Celle en sachet, qu'on a toutes au fond du sac.\n\nJe ne l'ai pas coupée. Qui coupe une madeleine ?\n\nJe coupe les raisins en quatre depuis qu'il a un an. Mais une madeleine, c'est mou. C'est le goûter de notre enfance.\n\nIl a croqué un gros morceau et il est reparti en courant vers le toboggan, la bouche pleine, en riant. Je lui ai crié « on ne court pas en mangeant ! », comme je le dis cent fois par semaine.\n\nIl s'est pris le pied dans le rebord du bac à sable. Il est tombé à plat ventre.\n⠀\nJe me suis levée du banc sans me presser. Un enfant qui tombe, on connaît toutes : une seconde de silence, puis les pleurs, le genou écorché, le câlin, et on repart.\n\nJ'ai attendu les pleurs.\n\nIls ne sont pas venus.\n\nArthur s'est relevé tout seul et il m'a regardée. La bouche grande ouverte, les deux mains sur la gorge. Pas une toux. Pas un cri. Pas un souffle.\n\nJuste ses yeux plantés dans les miens. Des yeux que je ne lui avais jamais vus.\n⠀\nVoilà ce que personne ne m'avait jamais dit : un enfant qui s'étouffe vraiment ne fait aucun bruit. Il ne pleure pas, il ne tousse pas. Il ne peut pas. Ce silence qu'on attend toutes en comptant dans sa tête après une chute, ce jour-là, il ne s'arrêtait plus.\n⠀\nJ'ai couru. Je l'ai penché en avant sur mon bras et je lui ai donné les tapes dans le dos, entre les omoplates, comme on me l'avait montré à la maternité. Une. Deux. Trois. Quatre. Cinq.\n\nRien.\n\nUn papa est arrivé en courant. « Laissez-moi faire, je connais. » À genoux derrière Arthur, les bras autour de son ventre, il a fait la manœuvre de Heimlich. Une fois. Deux fois. Trois fois.\n\nRien ne sortait.\n\nUne dame me tendait sa bouteille d'eau en criant « faites-le boire ! ». Quelqu'un d'autre disait de le mettre la tête en bas. Une maman hurlait l'adresse du parc au 15.\n\nMoi, je ne faisais plus rien. J'étais debout, les bras ballants, et je regardais.\n\nSes lèvres sont devenues violettes. Puis tout son visage. Puis bleu. Tout bleu.\n\nEt j'ai pensé une phrase que je n'aurais jamais cru penser un jour : « C'est donc comme ça que ça arrive. Un mercredi. Au parc. Avec une madeleine. »\n⠀\nEt puis une femme a traversé l'aire de jeux en courant, son sac encore sur l'épaule.\n\nLa maman de la petite à la trottinette rose. Je ne connaissais même pas son prénom.\n\nElle s'est jetée à genoux dans le sable. Elle a ouvert son sac, poussé les lingettes, la gourde, le paquet de mouchoirs, et elle en a sorti un petit étui. Comme on sort un pansement.\n\nElle a posé un masque sur le visage d'Arthur. Elle a appuyé. Elle a tiré.\n⠀\nPop.\n⠀\nLe morceau de madeleine est sorti d'un coup. Une boule toute collée.\n\nArthur a pris une inspiration énorme, rauque, qui a fait taire tout le parc. Puis il a toussé. Puis il a pleuré.\n\nCes pleurs que j'attendais depuis une éternité. De ma vie, je n'ai jamais rien entendu d'aussi beau.\n\nJe me suis effondrée dans le sable avec lui contre moi. Je sentais son cœur taper contre le mien, trop vite. Il était vivant. Il était vivant.\n\nElle, elle a posé sa main sur mon épaule. Elle n'a rien dit. Elle est juste restée là.\n⠀\nLes pompiers sont arrivés onze minutes plus tard. Onze minutes. Arthur était déjà sur mes genoux, les joues pleines de larmes, à réclamer le reste de sa madeleine.\n\nLe pompier a regardé le petit appareil posé dans le sable, puis la maman. « Vous avez bien fait de l'avoir sur vous. »\n\nPuis il m'a expliqué ce que je ne savais pas. Un enfant qui tombe la bouche pleine inspire d'un coup, par réflexe, et le morceau part avec l'air. Et une madeleine, avec la salive, ça fait une pâte qui colle. « Tout le monde se méfie des cacahuètes. Personne ne se méfie d'une madeleine. » Et surtout : ne jamais faire boire un enfant qui s'étouffe.\n⠀\nCette nuit-là, je n'ai pas dormi. Une chose me revenait sans arrêt.\n\nMon sac.\n\nCe mercredi-là, dans mon sac, il y avait des lingettes, des mouchoirs, sa gourde, un pull de rechange, des pansements, l'arnica pour les bosses, un doudou de secours et trois madeleines. J'avais tout. Tout ce qu'une maman emporte « au cas où ».\n\nSauf la seule chose qui aurait servi.\n\nJe me croyais prévoyante. Je l'étais pour les genoux écorchés et les goûters oubliés. Pas pour ça.\n\nLes gestes, je les connaissais. Le papa aussi. On les a faits. Ce jour-là, ils n'ont pas suffi. Elle, elle n'avait rien à se rappeler : poser, appuyer, tirer. Avec des mains qui tremblaient. Je les ai vues.\n\nVers deux heures du matin, j'ai cherché ce qu'elle avait sorti de son sac. Je l'ai trouvé. Je l'ai commandé.\n⠀\nJe l'ai revue le mercredi suivant. Elle s'appelle Caroline. Je lui ai demandé pourquoi elle avait ça sur elle.\n\nElle a haussé les épaules. « Ma sœur est auxiliaire de puériculture. Un jour, elle m'a dit : tu as bien des pansements dans ton sac ? Alors tu peux avoir ça aussi. Je ne l'avais jamais sorti. »\n\nLe mien est arrivé deux jours après. Il est dans mon sac maintenant, entre les lingettes et la gourde. Un deuxième à la maison. Un troisième chez ma mère, qui garde Arthur le vendredi.\n\nJe vous le mets ici 👉 https://viveaprotect.com/products/dispositif-anti-etouffement-kit-complet\n\nLes gestes, apprenez-les, vraiment. Appelez toujours le 15 ou le 112. Ce petit appareil ne remplace ni l'un ni l'autre. Il sert pour le moment où ça ne suffit pas.\n⠀\nJe sais ce que vous pensez. Je l'aurais pensé aussi : au parc, il y a toujours quelqu'un. Ce mercredi-là, il y avait une vingtaine d'adultes autour de nous. Une seule avait ce qu'il fallait.\n\nSi vous êtes la maman qui a toujours tout dans son sac, il vous manque peut-être une seule chose. Mettez-la à côté des pansements.\n\nEt si vous connaissez une maman qui passe ses mercredis au parc, envoyez-lui ce post.\n\nJ'espère de tout mon cœur que vous n'aurez jamais à l'ouvrir. ❤️",
+     "cta": "LEARN MORE",
+     "cta_description": "J'attendais qu'il pleure. Il n'a pas pleuré.",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 6
+    },
+    {
+     "id": "facebook_1398908314541220",
+     "annonceur": "CraftElle",
+     "domaine": "craft-elle.fr",
+     "landing": "https://craft-elle.fr/products/stitch-angel",
+     "jours": 129,
+     "premiere_vue": "2025-09-02",
+     "derniere_vue": "2026-01-09",
+     "statut": "inactive",
+     "media": "image",
+     "reach": 45433,
+     "spend_estime_eur_cpm9": 409,
+     "texte": "🧸💖 Stitch & Angel – deux doudous, deux fois plus d’amour !\n\nAvec ce patron, vous crochetez non pas un, mais deux personnages iconiques : Stitch & Angel. Un rendu doux façon peluche, des détails tendres et parfaits à câliner ou à offrir en cadeau.\n\n✨ 2-en-1 : deux doudous dans un seul patron\n📖 Explications claires & simples – pas à pas\n🧵 Fil pelucheux & matériaux faciles à trouver\n📏 Taille idéale : 23–25 cm (sans oreilles)\n🎁 Un cadeau unique ou une déco pleine de charme\n📩 Téléchargement immédiat en PDF – commencez tout de suite\n\n👉 Crochetez dès aujourd’hui vos propres Stitch & Angel – maille après maille, un peu de magie ! ✨🧸 : http://bit.ly/4g50MYg",
+     "cta": "DOWNLOAD",
+     "cta_description": "✨😍 Patron de crochet clair… pas à pas, sans complication !",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 0
+    },
+    {
+     "id": "facebook_906366075660822",
+     "annonceur": "Le Cercle des Mamans",
+     "domaine": "viveaprotect.com",
+     "landing": "https://viveaprotect.com/products/dispositif-anti-etouffement-kit-complet",
+     "jours": 25,
+     "premiere_vue": "2026-09-17",
+     "derniere_vue": "2026-10-11",
+     "statut": "active",
+     "media": "image",
+     "reach": 38579,
+     "spend_estime_eur_cpm9": 347,
+     "texte": "Il y a trois semaines, j'ai failli perdre mon fils. Au parc. À cause d'une madeleine. Ce n'est pas moi qui l'ai sauvé.\n\nC'est une maman que je croisais tous les mercredis, à qui je n'avais jamais dit plus que bonjour. Avec ce qu'elle avait au fond de son sac.\n\nJe vous raconte, parce que j'aurais voulu qu'on me le raconte avant. \n\nArthur a quatre ans.\n⠀\nC'était un mercredi. Le mercredi, il n'a école que le matin, alors l'après-midi, c'est parc. Celui avec le grand toboggan rouge et le bac à sable. Il faisait beau. Des mamans sur les bancs, des papas au téléphone, des enfants partout.\n\nÀ quatre heures, je lui ai donné son goûter. Une madeleine. Celle en sachet, qu'on a toutes au fond du sac.\n\nJe ne l'ai pas coupée. Qui coupe une madeleine ?\n\nJe coupe les raisins en quatre depuis qu'il a un an. Mais une madeleine, c'est mou. C'est le goûter de notre enfance.\n\nIl a croqué un gros morceau et il est reparti en courant vers le toboggan, la bouche pleine, en riant. Je lui ai crié « on ne court pas en mangeant ! », comme je le dis cent fois par semaine.\n\nIl s'est pris le pied dans le rebord du bac à sable. Il est tombé à plat ventre.\n⠀\nJe me suis levée du banc sans me presser. Un enfant qui tombe, on connaît toutes : une seconde de silence, puis les pleurs, le genou écorché, le câlin, et on repart.\n\nJ'ai attendu les pleurs.\n\nIls ne sont pas venus.\n\nArthur s'est relevé tout seul et il m'a regardée. La bouche grande ouverte, les deux mains sur la gorge. Pas une toux. Pas un cri. Pas un souffle.\n\nJuste ses yeux plantés dans les miens. Des yeux que je ne lui avais jamais vus.\n⠀\nVoilà ce que personne ne m'avait jamais dit : un enfant qui s'étouffe vraiment ne fait aucun bruit. Il ne pleure pas, il ne tousse pas. Il ne peut pas. Ce silence qu'on attend toutes en comptant dans sa tête après une chute, ce jour-là, il ne s'arrêtait plus.\n⠀\nJ'ai couru. Je l'ai penché en avant sur mon bras et je lui ai donné les tapes dans le dos, entre les omoplates, comme on me l'avait montré à la maternité. Une. Deux. Trois. Quatre. Cinq.\n\nRien.\n\nUn papa est arrivé en courant. « Laissez-moi faire, je connais. » À genoux derrière Arthur, les bras autour de son ventre, il a fait la manœuvre de Heimlich. Une fois. Deux fois. Trois fois.\n\nRien ne sortait.\n\nUne dame me tendait sa bouteille d'eau en criant « faites-le boire ! ». Quelqu'un d'autre disait de le mettre la tête en bas. Une maman hurlait l'adresse du parc au 15.\n\nMoi, je ne faisais plus rien. J'étais debout, les bras ballants, et je regardais.\n\nSes lèvres sont devenues violettes. Puis tout son visage. Puis bleu. Tout bleu.\n\nEt j'ai pensé une phrase que je n'aurais jamais cru penser un jour : « C'est donc comme ça que ça arrive. Un mercredi. Au parc. Avec une madeleine. »\n⠀\nEt puis une femme a traversé l'aire de jeux en courant, son sac encore sur l'épaule.\n\nLa maman de la petite à la trottinette rose. Je ne connaissais même pas son prénom.\n\nElle s'est jetée à genoux dans le sable. Elle a ouvert son sac, poussé les lingettes, la gourde, le paquet de mouchoirs, et elle en a sorti un petit étui. Comme on sort un pansement.\n\nElle a posé un masque sur le visage d'Arthur. Elle a appuyé. Elle a tiré.\n⠀\nPop.\n⠀\nLe morceau de madeleine est sorti d'un coup. Une boule toute collée.\n\nArthur a pris une inspiration énorme, rauque, qui a fait taire tout le parc. Puis il a toussé. Puis il a pleuré.\n\nCes pleurs que j'attendais depuis une éternité. De ma vie, je n'ai jamais rien entendu d'aussi beau.\n\nJe me suis effondrée dans le sable avec lui contre moi. Je sentais son cœur taper contre le mien, trop vite. Il était vivant. Il était vivant.\n\nElle, elle a posé sa main sur mon épaule. Elle n'a rien dit. Elle est juste restée là.\n⠀\nLes pompiers sont arrivés onze minutes plus tard. Onze minutes. Arthur était déjà sur mes genoux, les joues pleines de larmes, à réclamer le reste de sa madeleine.\n\nLe pompier a regardé le petit appareil posé dans le sable, puis la maman. « Vous avez bien fait de l'avoir sur vous. »\n\nPuis il m'a expliqué ce que je ne savais pas. Un enfant qui tombe la bouche pleine inspire d'un coup, par réflexe, et le morceau part avec l'air. Et une madeleine, avec la salive, ça fait une pâte qui colle. « Tout le monde se méfie des cacahuètes. Personne ne se méfie d'une madeleine. » Et surtout : ne jamais faire boire un enfant qui s'étouffe.\n⠀\nCette nuit-là, je n'ai pas dormi. Une chose me revenait sans arrêt.\n\nMon sac.\n\nCe mercredi-là, dans mon sac, il y avait des lingettes, des mouchoirs, sa gourde, un pull de rechange, des pansements, l'arnica pour les bosses, un doudou de secours et trois madeleines. J'avais tout. Tout ce qu'une maman emporte « au cas où ».\n\nSauf la seule chose qui aurait servi.\n\nJe me croyais prévoyante. Je l'étais pour les genoux écorchés et les goûters oubliés. Pas pour ça.\n\nLes gestes, je les connaissais. Le papa aussi. On les a faits. Ce jour-là, ils n'ont pas suffi. Elle, elle n'avait rien à se rappeler : poser, appuyer, tirer. Avec des mains qui tremblaient. Je les ai vues.\n\nVers deux heures du matin, j'ai cherché ce qu'elle avait sorti de son sac. Je l'ai trouvé. Je l'ai commandé.\n⠀\nJe l'ai revue le mercredi suivant. Elle s'appelle Caroline. Je lui ai demandé pourquoi elle avait ça sur elle.\n\nElle a haussé les épaules. « Ma sœur est auxiliaire de puériculture. Un jour, elle m'a dit : tu as bien des pansements dans ton sac ? Alors tu peux avoir ça aussi. Je ne l'avais jamais sorti. »\n\nLe mien est arrivé deux jours après. Il est dans mon sac maintenant, entre les lingettes et la gourde. Un deuxième à la maison. Un troisième chez ma mère, qui garde Arthur le vendredi.\n\nJe vous le mets ici 👉 https://viveaprotect.com/products/dispositif-anti-etouffement-kit-complet\n\nLes gestes, apprenez-les, vraiment. Appelez toujours le 15 ou le 112. Ce petit appareil ne remplace ni l'un ni l'autre. Il sert pour le moment où ça ne suffit pas.\n⠀\nJe sais ce que vous pensez. Je l'aurais pensé aussi : au parc, il y a toujours quelqu'un. Ce mercredi-là, il y avait une vingtaine d'adultes autour de nous. Une seule avait ce qu'il fallait.\n\nSi vous êtes la maman qui a toujours tout dans son sac, il vous manque peut-être une seule chose. Mettez-la à côté des pansements.\n\nEt si vous connaissez une maman qui passe ses mercredis au parc, envoyez-lui ce post.\n\nJ'espère de tout mon cœur que vous n'aurez jamais à l'ouvrir. ❤️",
+     "cta": "LEARN MORE",
+     "cta_description": "J'attendais qu'il pleure. Il n'a pas pleuré.",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 6
+    },
+    {
+     "id": "facebook_1842323989698204",
+     "annonceur": "CraftElle",
+     "domaine": "craft-elle.fr",
+     "landing": "https://craft-elle.fr/products/stitch-angel",
+     "jours": 129,
+     "premiere_vue": "2025-09-02",
+     "derniere_vue": "2026-01-09",
+     "statut": "inactive",
+     "media": "video",
+     "reach": 32392,
+     "spend_estime_eur_cpm9": 292,
+     "texte": "🧸💖 Stitch & Angel – deux doudous, deux fois plus d’amour !\n\nAvec ce patron, vous crochetez non pas un, mais deux personnages iconiques : Stitch & Angel. Un rendu doux façon peluche, des détails tendres et parfaits à câliner ou à offrir en cadeau.\n\n✨ 2-en-1 : deux doudous dans un seul patron\n📖 Explications claires & simples – pas à pas\n🧵 Fil pelucheux & matériaux faciles à trouver\n📏 Taille idéale : 23–25 cm (sans oreilles)\n🎁 Un cadeau unique ou une déco pleine de charme\n📩 Téléchargement immédiat en PDF – commencez tout de suite\n\n👉 Crochetez dès aujourd’hui vos propres Stitch & Angel – maille après maille, un peu de magie ! ✨🧸 : http://bit.ly/4g50MYg",
+     "cta": "DOWNLOAD",
+     "cta_description": "✨😍 Patron de crochet clair… pas à pas, sans complication !",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 0
+    },
+    {
+     "id": "facebook_674402645005150",
+     "annonceur": "CraftElle",
+     "domaine": "craft-elle.fr",
+     "landing": "https://craft-elle.fr/products/stitch-angel",
+     "jours": 14,
+     "premiere_vue": "2025-09-02",
+     "derniere_vue": "2025-09-16",
+     "statut": "inactive",
+     "media": "image",
+     "reach": 18557,
+     "spend_estime_eur_cpm9": 167,
+     "texte": "🧸💖 Stitch & Angel – deux doudous, deux fois plus d’amour !\n\nAvec ce patron, vous crochetez non pas un, mais deux personnages iconiques : Stitch & Angel. Un rendu doux façon peluche, des détails tendres et parfaits à câliner ou à offrir en cadeau.\n\n✨ 2-en-1 : deux doudous dans un seul patron\n📖 Explications claires & simples – pas à pas\n🧵 Fil pelucheux & matériaux faciles à trouver\n📏 Taille idéale : 23–25 cm (sans oreilles)\n🎁 Un cadeau unique ou une déco pleine de charme\n📩 Téléchargement immédiat en PDF – commencez tout de suite\n\n👉 Crochetez dès aujourd’hui vos propres Stitch & Angel – maille après maille, un peu de magie ! ✨🧸 : http://bit.ly/4g50MYg",
+     "cta": "DOWNLOAD",
+     "cta_description": "✨😍 Patron de crochet clair… pas à pas, sans complication !",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 0
+    },
+    {
+     "id": "facebook_1486088186150561",
+     "annonceur": "CraftElle",
+     "domaine": "craft-elle.fr",
+     "landing": "https://craft-elle.fr/products/stitch-angel",
+     "jours": 14,
+     "premiere_vue": "2025-09-02",
+     "derniere_vue": "2025-09-16",
+     "statut": "inactive",
+     "media": "video",
+     "reach": 10352,
+     "spend_estime_eur_cpm9": 93,
+     "texte": "🧸💖 Stitch & Angel – deux doudous, deux fois plus d’amour !\n\nAvec ce patron, vous crochetez non pas un, mais deux personnages iconiques : Stitch & Angel. Un rendu doux façon peluche, des détails tendres et parfaits à câliner ou à offrir en cadeau.\n\n✨ 2-en-1 : deux doudous dans un seul patron\n📖 Explications claires & simples – pas à pas\n🧵 Fil pelucheux & matériaux faciles à trouver\n📏 Taille idéale : 23–25 cm (sans oreilles)\n🎁 Un cadeau unique ou une déco pleine de charme\n📩 Téléchargement immédiat en PDF – commencez tout de suite\n\n👉 Crochetez dès aujourd’hui vos propres Stitch & Angel – maille après maille, un peu de magie ! ✨🧸 : http://bit.ly/4g50MYg",
+     "cta": "DOWNLOAD",
+     "cta_description": "✨😍 Patron de crochet clair… pas à pas, sans complication !",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 0
+    },
+    {
+     "id": "facebook_1529856595503088",
+     "annonceur": "Momcozy_fr",
+     "domaine": "instagram.com",
+     "landing": "http://instagram.com/momcozy_fr",
+     "jours": 6,
+     "premiere_vue": "2026-07-08",
+     "derniere_vue": "2026-07-14",
+     "statut": "inactive",
+     "media": "image",
+     "reach": 7956,
+     "spend_estime_eur_cpm9": 72,
+     "texte": "Le départ en vacances avec bébé commence toujours pareil :\n“On prend le minimum.”\n\nEt puis, 10 minutes plus tard…\nle sac à langer contient des couches pour trois jours, deux tenues “au cas où”, un doudou de secours, des lingettes, un biberon, de l’eau… et encore quelques trucs qu’on ne sait même plus pourquoi on a pris. 😅\n\nParce qu’avec un bébé, partir léger reste un très beau concept.\nEn théorie.\n\nQuel est le “au cas où” que tu mets toujours dans le sac, même si tu ne l’utilises jamais ?\n\n#Momozy #MomcozyFR #vacancesavecbébé #sacàlanger #viedemaman #jeunemaman #mamanfrançaise #bébéenvacances #départenvacances #sortieavecbébé #mamandété",
+     "cta": "VIEW INSTAGRAM PROFILE",
+     "cta_description": "instagram.com",
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 288
+    },
+    {
+     "id": "facebook_983385057227640",
+     "annonceur": "CraftElle",
+     "domaine": "craft-elle.fr",
+     "landing": "https://craft-elle.fr/products/stitch-angel",
+     "jours": 12,
+     "premiere_vue": "2025-09-02",
+     "derniere_vue": "2025-09-14",
+     "statut": "inactive",
+     "media": "video",
+     "reach": 7231,
+     "spend_estime_eur_cpm9": 65,
+     "texte": "🧸💖 Stitch & Angel – deux doudous, deux fois plus d’amour !\n\nAvec ce patron, vous crochetez non pas un, mais deux personnages iconiques : Stitch & Angel. Un rendu doux façon peluche, des détails tendres et parfaits à câliner ou à offrir en cadeau.\n\n✨ 2-en-1 : deux doudous dans un seul patron\n📖 Explications claires & simples – pas à pas\n🧵 Fil pelucheux & matériaux faciles à trouver\n📏 Taille idéale : 23–25 cm (sans oreilles)\n🎁 Un cadeau unique ou une déco pleine de charme\n📩 Téléchargement immédiat en PDF – commencez tout de suite\n\n👉 Crochetez dès aujourd’hui vos propres Stitch & Angel – maille après maille, un peu de magie ! ✨🧸 : http://bit.ly/4g50MYg",
+     "cta": "DOWNLOAD",
+     "cta_description": "✨😍 Patron de crochet clair… pas à pas, sans complication !",
+     "pays": [
+      "FR"
+     ],
+     "annonceur_ads_live": 0
+    },
+    {
+     "id": "facebook_1540471777527472",
+     "annonceur": "Momcozy_fr",
+     "domaine": null,
+     "landing": null,
+     "jours": 2,
+     "premiere_vue": "2026-07-08",
+     "derniere_vue": "2026-07-10",
+     "statut": "inactive",
+     "media": "image",
+     "reach": 5411,
+     "spend_estime_eur_cpm9": 49,
+     "texte": "Le départ en vacances avec bébé commence toujours pareil :\n“On prend le minimum.”\n\nEt puis, 10 minutes plus tard…\nle sac à langer contient des couches pour trois jours, deux tenues “au cas où”, un doudou de secours, des lingettes, un biberon, de l’eau… et encore quelques trucs qu’on ne sait même plus pourquoi on a pris. 😅\n\nParce qu’avec un bébé, partir léger reste un très beau concept.\nEn théorie.\n\nQuel est le “au cas où” que tu mets toujours dans le sac, même si tu ne l’utilises jamais ?\n\n#Momozy #MomcozyFR #vacancesavecbébé #sacàlanger #viedemaman #jeunemaman #mamanfrançaise #bébéenvacances #départenvacances #sortieavecbébé #mamandété",
+     "cta": null,
+     "cta_description": null,
+     "pays": [
+      "BE",
+      "FR"
+     ],
+     "annonceur_ads_live": 288
+    }
+   ]
+  },
+  {
+   "nom": "g_doudou",
+   "endpoint": "POST /v1/google-ads/query",
+   "corps": {
+    "search": [
+     "doudou"
+    ],
+    "status": "active",
+    "audienceCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "sortBy": "longestRunning",
+    "order": "desc",
+    "limit": 25
+   },
+   "credits": 25,
+   "total_marche": 34,
+   "annonces": [
+    {
+     "id": "google_CR02162685573075042305",
+     "annonceur": "Wonder Mini",
+     "raison_sociale": "EI CLERC MAVET LAURA ALINE FRANCOISE",
+     "domaine": "doudou-fait-main.fr",
+     "reseau": "shopping",
+     "jours": 66,
+     "premiere_vue": "2026-05-20",
+     "derniere_vue": "2026-07-19",
+     "statut": "active",
+     "ads_live": {
+      "google": 1,
+      "all": 1
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR02162685573075042305.png"
+    },
+    {
+     "id": "google_CR06986702645629026305",
+     "annonceur": "Mon Doudou Enchanté",
+     "raison_sociale": "ginette paris",
+     "domaine": "mondoudouenchante.com",
+     "reseau": "shopping",
+     "jours": 15,
+     "premiere_vue": "2026-09-25",
+     "derniere_vue": "2026-09-26",
+     "statut": "active",
+     "ads_live": {
+      "google": 3,
+      "all": 5
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR06986702645629026305.png"
+    },
+    {
+     "id": "google_CR16963900953998655489",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "other",
+     "jours": 39,
+     "premiere_vue": "2026-08-22",
+     "derniere_vue": "2026-09-23",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR16963900953998655489.png"
+    },
+    {
+     "id": "google_CR07566544945943674881",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR07566544945943674881.png"
+    },
+    {
+     "id": "google_CR00075369915766276097",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR00075369915766276097.png"
+    },
+    {
+     "id": "google_CR10616088824092033025",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR10616088824092033025.png"
+    },
+    {
+     "id": "google_CR07285632919186440193",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR07285632919186440193.png"
+    },
+    {
+     "id": "google_CR05480477268692172801",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-09-25",
+     "derniere_vue": "2026-09-26",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR05480477268692172801.png"
+    },
+    {
+     "id": "google_CR02268151278167130113",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Emir lallouche",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 118,
+     "premiere_vue": "2026-06-04",
+     "derniere_vue": "2026-06-08",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR02268151278167130113.png"
+    },
+    {
+     "id": "google_CR08107325343334924289",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "search",
+     "jours": 101,
+     "premiere_vue": "2026-06-21",
+     "derniere_vue": "2026-08-26",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR08107325343334924289.png"
+    },
+    {
+     "id": "google_CR04072219923978387457",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "search",
+     "jours": 38,
+     "premiere_vue": "2026-08-23",
+     "derniere_vue": "2026-08-26",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR04072219923978387457.png"
+    },
+    {
+     "id": "google_CR06977526121583607809",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Victor Emilien Philippe",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 9,
+     "premiere_vue": "2026-10-02",
+     "derniere_vue": "2026-10-02",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR06977526121583607809.png"
+    },
+    {
+     "id": "google_CR17946779137079246849",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR17946779137079246849.png"
+    },
+    {
+     "id": "google_CR05639426517894168577",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR05639426517894168577.png"
+    },
+    {
+     "id": "google_CR01742686940311846913",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR01742686940311846913.png"
+    },
+    {
+     "id": "google_CR01245039181487407105",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "shopping",
+     "jours": 5,
+     "premiere_vue": "2026-10-06",
+     "derniere_vue": "2026-10-07",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR01245039181487407105.png"
+    },
+    {
+     "id": "google_CR04350187527315914753",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Emir lallouche",
+     "domaine": "monamidoudou.com",
+     "reseau": "search",
+     "jours": 300,
+     "premiere_vue": "2025-12-04",
+     "derniere_vue": "2026-02-04",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR04350187527315914753.png"
+    },
+    {
+     "id": "google_CR14489687401351348225",
+     "annonceur": "Mon Doudou Enchanté",
+     "raison_sociale": "ginette paris",
+     "domaine": "mondoudouenchante.com",
+     "reseau": "search",
+     "jours": 422,
+     "premiere_vue": "2025-08-14",
+     "derniere_vue": "2026-05-22",
+     "statut": "active",
+     "ads_live": {
+      "google": 3,
+      "all": 5
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR14489687401351348225.png"
+    },
+    {
+     "id": "google_CR04047617801551085569",
+     "annonceur": "Mon ami doudou",
+     "raison_sociale": "Fortuna Callida OÜ",
+     "domaine": "monamidoudou.com",
+     "reseau": "search",
+     "jours": 106,
+     "premiere_vue": "2026-06-16",
+     "derniere_vue": "2026-09-09",
+     "statut": "active",
+     "ads_live": {
+      "google": 36,
+      "all": 38
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR04047617801551085569.png"
+    },
+    {
+     "id": "google_CR00627686621084385281",
+     "annonceur": "mOn livre doudou",
+     "raison_sociale": "Celine FURET",
+     "domaine": "monlivredoudou.com",
+     "reseau": "search",
+     "jours": 1046,
+     "premiere_vue": "2023-11-24",
+     "derniere_vue": "2026-05-14",
+     "statut": "active",
+     "ads_live": {
+      "google": 2,
+      "all": 2
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR00627686621084385281.png"
+    },
+    {
+     "id": "google_CR06114124720267853825",
+     "annonceur": "Poupée Corolle - Boutique de jouets Corolle : poupée, doudou, poupon et accessoires",
+     "raison_sociale": "Converteo S.A.S.",
+     "domaine": "corolle.com",
+     "reseau": "youtube",
+     "jours": 19,
+     "premiere_vue": "2026-09-21",
+     "derniere_vue": "2026-09-22",
+     "statut": "active",
+     "ads_live": {
+      "google": 16,
+      "all": 95
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR06114124720267853825.jpg"
+    },
+    {
+     "id": "google_CR02106061789396467713",
+     "annonceur": "Poupée Corolle - Boutique de jouets Corolle : poupée, doudou, poupon et accessoires",
+     "raison_sociale": "Converteo S.A.S.",
+     "domaine": "corolle.com",
+     "reseau": "youtube",
+     "jours": 19,
+     "premiere_vue": "2026-09-21",
+     "derniere_vue": "2026-09-22",
+     "statut": "active",
+     "ads_live": {
+      "google": 16,
+      "all": 95
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR02106061789396467713.jpg"
+    },
+    {
+     "id": "google_CR15582239249372545025",
+     "annonceur": "Poupée Corolle - Boutique de jouets Corolle : poupée, doudou, poupon et accessoires",
+     "raison_sociale": "Converteo S.A.S.",
+     "domaine": "corolle.com",
+     "reseau": "youtube",
+     "jours": 19,
+     "premiere_vue": "2026-09-21",
+     "derniere_vue": "2026-09-22",
+     "statut": "active",
+     "ads_live": {
+      "google": 16,
+      "all": 95
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR15582239249372545025.jpg"
+    },
+    {
+     "id": "google_CR11326759813972492289",
+     "annonceur": "Poupée Corolle - Boutique de jouets Corolle : poupée, doudou, poupon et accessoires",
+     "raison_sociale": "Converteo S.A.S.",
+     "domaine": "corolle.com",
+     "reseau": "youtube",
+     "jours": 19,
+     "premiere_vue": "2026-09-21",
+     "derniere_vue": "2026-09-22",
+     "statut": "active",
+     "ads_live": {
+      "google": 16,
+      "all": 95
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR11326759813972492289.jpg"
+    },
+    {
+     "id": "google_CR00807195509365145601",
+     "annonceur": "Poupée Corolle - Boutique de jouets Corolle : poupée, doudou, poupon et accessoires",
+     "raison_sociale": "Converteo S.A.S.",
+     "domaine": "corolle.com",
+     "reseau": "youtube",
+     "jours": 19,
+     "premiere_vue": "2026-09-21",
+     "derniere_vue": "2026-09-22",
+     "statut": "active",
+     "ads_live": {
+      "google": 16,
+      "all": 95
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR00807195509365145601.jpg"
+    }
+   ]
+  },
+  {
+   "nom": "g_marques",
+   "endpoint": "POST /v1/google-ads/query",
+   "corps": {
+    "search": [
+     "kaloo",
+     "jellycat",
+     "moulin roty",
+     "doudou et compagnie"
+    ],
+    "status": "active",
+    "audienceCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "sortBy": "longestRunning",
+    "order": "desc",
+    "limit": 20
+   },
+   "credits": 0,
+   "total_marche": 0,
+   "annonces": []
+  },
+  {
+   "nom": "g_kaloo",
+   "endpoint": "POST /v1/google-ads/query",
+   "corps": {
+    "search": [
+     "kaloo"
+    ],
+    "status": "active",
+    "audienceCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "sortBy": "longestRunning",
+    "order": "desc",
+    "limit": 10
+   },
+   "credits": 0,
+   "total_marche": 0,
+   "annonces": []
+  },
+  {
+   "nom": "g_jellycat",
+   "endpoint": "POST /v1/google-ads/query",
+   "corps": {
+    "search": [
+     "jellycat"
+    ],
+    "status": "active",
+    "audienceCountries": {
+     "include": [
+      "FR"
+     ]
+    },
+    "sortBy": "longestRunning",
+    "order": "desc",
+    "limit": 10
+   },
+   "credits": 10,
+   "total_marche": 108,
+   "annonces": [
+    {
+     "id": "google_CR09463726670256013313",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "shopping",
+     "jours": 699,
+     "premiere_vue": "2024-11-07",
+     "derniere_vue": "2026-06-28",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR09463726670256013313.png"
+    },
+    {
+     "id": "google_CR14099576312129650689",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 543,
+     "premiere_vue": "2025-04-12",
+     "derniere_vue": "2026-05-16",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR14099576312129650689.png"
+    },
+    {
+     "id": "google_CR13263785846810607617",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 543,
+     "premiere_vue": "2025-04-12",
+     "derniere_vue": "2026-05-16",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR13263785846810607617.png"
+    },
+    {
+     "id": "google_CR04618283139733651457",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 543,
+     "premiere_vue": "2025-04-12",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR04618283139733651457.png"
+    },
+    {
+     "id": "google_CR13108705332350156801",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 533,
+     "premiere_vue": "2025-04-22",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR13108705332350156801.png"
+    },
+    {
+     "id": "google_CR17030030196087980033",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 351,
+     "premiere_vue": "2025-10-21",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR17030030196087980033.png"
+    },
+    {
+     "id": "google_CR12863970742840066049",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 351,
+     "premiere_vue": "2025-10-21",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR12863970742840066049.png"
+    },
+    {
+     "id": "google_CR10246036855640293377",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 351,
+     "premiere_vue": "2025-10-21",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR10246036855640293377.png"
+    },
+    {
+     "id": "google_CR09949601923722117121",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 351,
+     "premiere_vue": "2025-10-21",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR09949601923722117121.png"
+    },
+    {
+     "id": "google_CR09198551919067398145",
+     "annonceur": "jellycat.com",
+     "raison_sociale": "Jellycat Limited",
+     "domaine": "jellycat.com",
+     "reseau": "search",
+     "jours": 351,
+     "premiere_vue": "2025-10-21",
+     "derniere_vue": "2026-05-15",
+     "statut": "active",
+     "ads_live": {
+      "google": 1332,
+      "all": 1648
+     },
+     "media_url": "https://medias.trendtrack.io/google/CR09198551919067398145.png"
+    }
+   ]
+  }
+ ]
+}

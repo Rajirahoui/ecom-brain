@@ -149,7 +149,6 @@ class Chat:
         On essaie donc chaque champ candidat, et on exige une vignette.
         """
         chemins = [str(Path(p).resolve()) for p in chemins]
-        doc = self.cmd("DOM.getDocument")["root"]["nodeId"]
         candidats = self.js("""(() => {
           const es = [...document.querySelectorAll('input[type=file]')];
           es.forEach((e, i) => { if (!e.id) e.id = 'ch-file-' + i; });
@@ -161,6 +160,10 @@ class Chat:
         if not ordre:
             raise SystemExit("aucun input[type=file] dans la page : selecteur a recapturer")
         for c in ordre:
+            # Racine relue a chaque essai : un autre client CDP (ou un rendu
+            # React qui remplace le document) invalide les nodeId deja servis,
+            # et querySelector repond alors "Could not find node with given id".
+            doc = self.cmd("DOM.getDocument")["root"]["nodeId"]
             noeud = self.cmd("DOM.querySelector", nodeId=doc,
                              selector=f"#{c['id']}")["nodeId"]
             if not noeud:
@@ -217,8 +220,15 @@ class Chat:
                 f"consigne tronquee : {pose} caracteres poses sur {len(plat)} attendus")
         return pose
 
-    def envoyer(self):
+    def envoyer(self, attendues=None):
         """Clique le bouton d'envoi, et verifie qu'un message utilisateur est parti.
+
+        `attendues` : nombre de pieces jointes qui DOIVENT etre presentes au moment
+        du clic. Le 14/10 a 8 h 38, le reseau a coupe pendant l'import : la vignette
+        etait apparue (joindre avait rendu la main), puis l'import a echoue
+        (« Impossible d'importer … »), la vignette a disparu, le bouton s'est active
+        sur le texte seul et le prompt est parti SANS references. On recompte donc
+        juste avant de cliquer, et on refuse toute erreur d'import affichee.
 
         La touche Entree ne declenche rien ici : le 2026-09-12, un envoi par
         `Input.dispatchKeyEvent` a laisse le fil vide, sans erreur, et le script a
@@ -230,6 +240,15 @@ class Chat:
         # d'oeil jetait une generation entiere (constate le 2026-09-25).
         clic = "introuvable"
         for _ in range(60):
+            if attendues is not None:
+                n = self.compte_jointes()
+                erreur = self.js("document.body.innerText.includes(\"Impossible d'importer\")"
+                                 " || /upload failed|failed to upload/i.test(document.body.innerText)")
+                if erreur:
+                    raise SystemExit("import d'une piece jointe en echec : rien n'est envoye")
+                if n < attendues:
+                    raise SystemExit(f"{n} piece(s) jointe(s) sur {attendues} au moment d'envoyer : "
+                                     "rien n'est envoye")
             clic = self.js("""(() => {
               const b = document.querySelector('[data-testid="send-button"]')
                      || document.querySelector('#composer-submit-button')
@@ -281,10 +300,18 @@ class Chat:
         """
         debut = time.time()
         while time.time() - debut < ATTENTE_MAX:
-            if self.compte_rendus() > avant:
+            # Une connexion courte par sondage, jamais l'attente sur la connexion
+            # d'envoi (voir la memoire websocket CDP). Et on la FERME : sans close, des centaines de sockets restaient
+            # ouvertes et la suivante restait pendue a la poignee de main.
+            sonde = Chat()
+            try:
+                n = sonde.compte_rendus()
+            finally:
+                sonde.ws.s.close()
+            if n > avant:
                 time.sleep(3)
                 return True
-            time.sleep(4)
+            time.sleep(10)
         raise SystemExit(
             f"aucun rendu neuf au bout de {ATTENTE_MAX} s. Generation refusee, ou quota "
             "journalier atteint : il arrive comme un message texte ordinaire, pas comme "
@@ -311,13 +338,16 @@ class Chat:
             for (let i = 0; i < 60 && !im.naturalWidth; i++) {
               await new Promise(r => setTimeout(r, 500));
             }
-            if (!im.naturalWidth) return JSON.stringify({w: 0, h: 0, alt: im.alt, d: null});
-            const c = document.createElement('canvas');
-            c.width = im.naturalWidth; c.height = im.naturalHeight;
-            c.getContext('2d').drawImage(im, 0, 0);
+            if (!im.naturalWidth) return JSON.stringify({w: 0, h: 0, alt: im.alt, n: 0});
+            // Le PNG (~2 Mo, ~2,5 Mo en base64) ne passe pas en un seul message :
+            // le 12/10 la connexion tombait sur ce retour. On le garde dans la
+            // page et on le tire par tranches.
+            const b = await (await fetch(im.src)).blob();
+            const r = new FileReader();
+            const d = await new Promise(ok => { r.onload = () => ok(r.result); r.readAsDataURL(b); });
+            window.__rendu = d.split(',')[1];
             return JSON.stringify({w: im.naturalWidth, h: im.naturalHeight,
-                                   alt: (im.alt||'').slice(0, 60),
-                                   d: c.toDataURL('image/png').split(',')[1]});
+                                   alt: (im.alt||'').slice(0, 60), n: window.__rendu.length});
           })()
         """ % self.JS_RENDUS)
         if not data:
@@ -326,11 +356,13 @@ class Chat:
                 "soit le quota journalier est atteint : il arrive comme un message texte "
                 "ordinaire, pas comme une erreur.")
         d = json.loads(data)
-        if not d.get("d"):
+        if not d.get("n"):
             raise SystemExit(
                 f"rendu present ({d.get('alt')!r}) mais jamais decode : la fenetre est "
                 "peut-etre reduite ou masquee. La garder visible.")
-        Path(sortie).write_bytes(base64.b64decode(d["d"]))
+        tranches = [self.js(f"window.__rendu.slice({i}, {i + 400000})")
+                    for i in range(0, d["n"], 400000)]
+        Path(sortie).write_bytes(base64.b64decode("".join(tranches)))
         return d["w"], d["h"], d["alt"]
 
 
@@ -346,11 +378,18 @@ def main():
     if not chat.connecte():
         raise SystemExit("session ChatGPT fermee sur le profil de debug : se connecter a la main")
     chat.fil_neuf()
-    avant = chat.compte_rendus()
+    # Un fil neuf n'a aucun rendu. Le compter ici lisait parfois encore la page
+    # du fil precedent (navigation pas finie) : avant valait 1, le rendu neuf
+    # faisait 1 aussi, et l'attente tournait 30 min sur une image deja faite.
+    avant = 0
     chat.joindre([ref_scene, ref_produit])
     chat.ecrire(CONSIGNE.format(extra=extra))
     chat.envoyer()
     chat.attendre(avant)
+    # Connexion neuve pour telecharger : le 12/10, la longue attente avait
+    # use la premiere, et le toDataURL est mort en ConnectionResetError avec
+    # l'image deja generee dans le fil.
+    chat = Chat()
     w, h, alt = chat.dernier_rendu(sortie)
     print(f"{sortie}  {w}x{h}  alt={alt!r}")
 

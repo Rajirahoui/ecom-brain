@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Doudou bébé : doudous tout doux testés dès la naissance | Calinuage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+@view-transition{navigation:auto}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.pdp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.side{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.cartg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:start}
+.h1{font-size:64px;line-height:1.05;margin:0}
+.h1s{font-size:50px}
+.h2{font-size:42px;line-height:1.1;margin:0}
+.kick{margin:0 0 8px;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:16px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease;text-align:center}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(39,52,68,.16)}
+.btn:active{transform:scale(.97)}
+.card{border-radius:28px;overflow:hidden}
+.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease}
+.lift:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(61,106,142,.16)}
+.photo{width:100%;height:100%;object-fit:cover;display:block}
+.stage{view-transition-name:doudou-photo}
+.castelet{width:480px;max-width:100%;background:#ffffff;border-radius:240px 240px 30px 30px;padding:14px 14px 0;box-shadow:0 34px 80px rgba(61,106,142,.22);box-sizing:border-box}
+.cast-scene{position:relative;aspect-ratio:1 / 1.02;border-radius:226px 226px 0 0;overflow:hidden;background:#CFE3F2}
+.cast-cur{position:absolute;top:0;bottom:0;width:52%;z-index:2;background:repeating-linear-gradient(90deg,#3D6A8E 0 18px,#4F7CA1 18px 30px,#36607F 30px 40px);box-shadow:inset 0 -24px 30px rgba(0,0,0,.14)}
+.cast-cur.l{left:0;border-bottom-right-radius:70% 40%;animation:castL 1.5s cubic-bezier(.6,0,.2,1) .5s forwards}
+.cast-cur.r{right:0;border-bottom-left-radius:70% 40%;animation:castR 1.5s cubic-bezier(.6,0,.2,1) .5s forwards}
+@keyframes castL{to{transform:translateX(-84%)}}
+@keyframes castR{to{transform:translateX(84%)}}
+.cast-val{position:absolute;top:0;left:0;width:100%;height:56px;z-index:3;display:block}
+.cast-board{position:relative;height:58px;margin:0 -14px;border-radius:0 0 30px 30px;background:#EAF3FA}
+.cast-board::after{content:"";position:absolute;left:22px;right:22px;top:14px;bottom:14px;border:2px dashed rgba(61,106,142,.3);border-radius:14px}
+.cloud-edge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:34px;display:block;z-index:1}
+.trait{font-size:14px;line-height:1.4;font-style:italic;opacity:.8}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #E3DDD2;background:#ffffff;font-family:inherit;font-weight:800;font-size:15px;color:#273444;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease;display:inline-flex;align-items:center;white-space:nowrap}
+.chip[aria-pressed="true"]{background:#273444;border-color:#273444;color:#ffffff}
+.chiprow{display:flex;gap:10px;flex-wrap:wrap}
+.prose{max-width:720px;margin:0 auto}
+.prose h2{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:600;font-size:30px;line-height:1.2;margin:44px 0 12px}
+.prose p,.prose li{font-size:18px;line-height:1.75}
+.field{display:flex;flex-direction:column;gap:6px;font-weight:800;font-size:15px}
+.field input,.field textarea,.field select{font-family:inherit;font-size:16px;padding:14px 16px;border-radius:16px;border:2px solid #E3DDD2;background:#ffffff;color:#273444}
+.opt{transition:border-color .2s ease,background .2s ease}
+.acc-body{display:grid;transition:grid-template-rows .35s ease}
+@keyframes drift{0%{transform:translateX(-30px)}50%{transform:translateX(30px)}100%{transform:translateX(-30px)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes fly{0%{opacity:1;transform:translate(0,0) scale(1)}70%{opacity:1;transform:translate(34vw,-66vh) scale(.5)}100%{opacity:0;transform:translate(36vw,-70vh) scale(.2)}}
+@keyframes bump{0%,100%{transform:scale(1)}40%{transform:scale(1.35)}70%{transform:scale(.9)}}
+@keyframes slidein{from{transform:translateX(100%)}to{transform:none}}
+@keyframes slideL{from{transform:translateX(-100%)}to{transform:none}}
+@keyframes slideup{from{transform:translateY(100%)}to{transform:none}}
+@keyframes megain{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,20px)}12%,85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,10px)}}
+.cloud{animation:drift 24s ease-in-out infinite}
+.star{animation:twinkle 3.4s ease-in-out infinite}
+.star.d1{animation-delay:-1.2s}
+.breathe{animation:breathe 9s ease-in-out infinite}
+.floaty{animation:float 6s ease-in-out infinite}
+.fade{animation:fadein .45s ease both}
+.reveal{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+.flyer{position:fixed;left:40%;bottom:24%;z-index:60;animation:fly .9s cubic-bezier(.5,0,.3,1) forwards;pointer-events:none}
+.bump{animation:bump .6s ease .75s}
+.drawer{animation:slidein .45s cubic-bezier(.2,.8,.2,1) .7s both}
+.veil{animation:fadein .4s ease .7s both}
+.toast{position:fixed;left:50%;bottom:28px;z-index:95;background:#273444;color:#ffffff;font-weight:800;font-size:15px;padding:14px 20px;border-radius:999px;box-shadow:0 14px 30px rgba(39,52,68,.25);animation:toast 2.4s ease both;white-space:nowrap}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;height:78px;gap:12px}
+.navd{display:flex;gap:26px;align-items:center;font-weight:700;font-size:15px}
+.navd button{background:none;border:0;font:inherit;font-weight:700;color:#273444;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:8px 0}
+.navl{display:flex;gap:26px;align-items:center;list-style:none;margin:0;padding:0}
+.navdd{display:flex;align-items:center;gap:2px}
+.navchev{background:none;border:0;color:#273444;cursor:pointer;width:28px;height:36px;display:flex;align-items:center;justify-content:center;padding:0}
+.navchev[aria-expanded="true"] svg{transform:rotate(180deg)}
+.navchev svg{transition:transform .25s ease}
+.mega{display:none;position:absolute;left:0;right:0;top:100%;background:#FBF8F2;border-bottom:1px solid #E3DDD2;box-shadow:0 30px 60px rgba(39,52,68,.12)}
+.mega.on{display:block;animation:megain .25s ease both}
+.megag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:32px;padding-top:30px;padding-bottom:34px;align-items:start}
+.mtitle{margin:0 0 10px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#3D6A8E}
+.mlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.mlist a{display:block;padding:6px 0;font-weight:700}
+.mlist a:hover{color:#3D6A8E}
+.mul,.msubl{list-style:none;margin:0;padding:0}
+.msubl{display:none;background:#ffffff}
+.msubl.on{display:block}
+.spanel{position:absolute;left:0;right:0;top:100%;background:#FBF8F2;border-bottom:1px solid #E3DDD2;box-shadow:0 30px 60px rgba(39,52,68,.12);animation:megain .25s ease both}
+.mveil{display:none;position:fixed;inset:0;background:rgba(39,52,68,.4);z-index:85}
+.mveil.on{display:block;animation:fadein .3s ease both}
+.mdrawer{display:none;position:fixed;top:0;left:0;bottom:0;width:86vw;max-width:380px;background:#FBF8F2;z-index:90;flex-direction:column;overflow-y:auto}
+.mdrawer.on{display:flex;animation:slideL .35s cubic-bezier(.2,.8,.2,1) both}
+.mdrawer>*,.sheet>*{flex-shrink:0}
+.mlink{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 22px;border-bottom:1px solid #E3DDD2;font-weight:800;font-size:18px;background:none;border-left:0;border-right:0;border-top:0;width:100%;font-family:inherit;color:#273444;cursor:pointer;text-align:left;box-sizing:border-box}
+.msub{display:flex;align-items:center;min-height:48px;padding:0 22px 0 38px;font-weight:700;font-size:16px;border-bottom:1px solid #EFEAE1}
+.burger{display:none !important}
+.bar-m{display:none}
+.fcols{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:32px}
+.fcol-h{background:none;border:0;color:#ffffff;font:inherit;font-weight:800;padding:0;text-align:left;cursor:default;display:flex;justify-content:space-between;width:100%;margin-bottom:12px}
+.fcol-sign{display:none}
+.fcol-body{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.mfilter{display:none}
+.sortbtn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 16px 0 20px;border-radius:999px;border:2px solid #E3DDD2;background:#ffffff;font-family:inherit;font-size:15px;color:#273444;cursor:pointer;transition:border-color .2s ease,box-shadow .2s ease}
+.sortbtn:hover,.sortbtn[aria-expanded="true"]{border-color:#3D6A8E}
+.sortbtn:focus{outline:none}
+.sortbtn:focus-visible{box-shadow:0 0 0 4px #CFE3F2}
+.sortbtn svg{transition:transform .25s ease}
+.sortbtn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.sortpop{position:absolute;right:0;top:calc(100% + 8px);min-width:250px;background:#ffffff;border:1px solid #E3DDD2;border-radius:20px;box-shadow:0 20px 44px rgba(39,52,68,.14);padding:8px;z-index:20;animation:megain .2s ease both}
+.sortopt{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:46px;padding:0 14px;border:0;border-radius:14px;background:transparent;font-family:inherit;font-size:15px;font-weight:700;color:#273444;cursor:pointer;text-align:left}
+.sortopt:hover{background:#EAF3FA}
+.sortopt[aria-selected="true"]{color:#3D6A8E;background:#F4F8FC}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:86vh;overflow-y:auto;background:#FBF8F2;z-index:90;border-radius:28px 28px 0 0;animation:slideup .35s cubic-bezier(.2,.8,.2,1) both;box-shadow:0 -20px 50px rgba(0,0,0,.18)}
+.sticky-m{display:none}
+.show-m{display:none}
+.pcard{flex-wrap:nowrap}
+@media (prefers-reduced-motion: reduce){.cast-cur.l{animation:none;transform:translateX(-84%)}.cast-cur.r{animation:none;transform:translateX(84%)}.cloud,.star,.breathe,.floaty,.fade,.reveal,.flyer,.bump,.drawer,.veil,.mdrawer,.mveil,.mega,.spanel,.sheet,.toast{animation:none}.lift,.btn,.acc-body,.opt,.chip{transition:none}}
+@media (max-width:820px){
+.cn{font-size:16px}
+.wrap{padding:0 20px}
+.hero,.split,.pdp,.side,.cartg{grid-template-columns:minmax(0,1fr);gap:24px}
+.g3{grid-template-columns:minmax(0,1fr);gap:18px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.navd{display:none}
+.burger{display:flex !important}
+.bar-d{display:none}
+.bar-m{display:inline}
+.hdr-in{height:62px}
+.logo-t{font-size:24px !important}
+.logo-c{width:36px}
+.h1{font-size:38px}
+.h1s{font-size:34px}
+.h2{font-size:28px}
+.title{font-size:32px !important}
+.prose h2{font-size:24px}
+.prose p,.prose li{font-size:17px}
+.btn{width:100%}
+.rail-m{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin:0 -20px;padding:0 20px 12px;scrollbar-width:none}
+.rail-m::-webkit-scrollbar{display:none}
+.rail-m>*{flex:0 0 78%;scroll-snap-align:start;min-width:0}
+.rail-m.sm>*{flex-basis:64%}
+.chiprow{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}
+.chiprow::-webkit-scrollbar{display:none}
+.cn [style*="padding-top: 96px"],.cn [style*="padding-top: 88px"],.cn [style*="padding-top: 80px"],.cn [style*="padding-top: 72px"],.cn [style*="padding-top: 64px"]{padding-top:44px !important}
+.cn [style*="padding-bottom: 112px"],.cn [style*="padding-bottom: 96px"],.cn [style*="padding-bottom: 88px"],.cn [style*="padding-bottom: 80px"],.cn [style*="padding-bottom: 72px"]{padding-bottom:44px !important}
+.cn .card[style*="padding: 56px"],.cn .card[style*="padding: 48px"],.cn .card[style*="padding: 44px"],.cn .card[style*="padding: 40px"]{padding:22px !important}
+.cn .hero{padding-top:24px !important;padding-bottom:36px !important}
+.cn .hero .breathe{width:290px !important;max-width:100%;margin:0 auto}
+.cn .hero .castelet{width:310px;margin:0 auto;border-radius:155px 155px 24px 24px;padding:10px 10px 0}
+.cn .hero .cast-scene{border-radius:145px 145px 0 0}
+.cn .hero .cast-board{height:46px;margin:0 -10px}
+.cloud-edge{height:22px}
+.fcols{grid-template-columns:minmax(0,1fr);gap:0}
+.fcol{border-bottom:1px solid rgba(255,255,255,.15)}
+.fcol-h{cursor:pointer;min-height:54px;align-items:center;margin:0}
+.fcol-sign{display:inline;font-size:22px}
+.fcol-body{display:none;padding-bottom:14px}
+.fcol-body.on{display:flex}
+.side nav{position:static !important;flex-direction:row !important;overflow-x:auto;gap:8px !important;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}
+.side nav button{white-space:nowrap;flex:none;border:2px solid #E3DDD2 !important}
+.dfilter{display:none !important}
+.mfilter{display:flex}
+.sticky-m{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50}
+.has-sticky{padding-bottom:84px}
+.hide-m{display:none !important}
+.gal{position:static !important}
+.show-m{display:inline !important}
+.steps-m>*{display:grid !important;grid-template-columns:auto minmax(0,1fr);column-gap:16px;row-gap:2px !important;padding:18px !important;align-items:center}
+.steps-m>*>span:first-child{grid-row:span 2;font-size:34px !important}
+.pcard{flex-wrap:wrap !important}
+.pcard>a{flex:1 1 100%}
+.cartg aside{position:static !important}
+.cimg{width:68px !important;height:68px !important}
+}
+</style>
+</helmet>
+<div class="cn " style="background: #FBF8F2; color: #273444">
+
+<div style="background: #3D6A8E; color: #ffffff; font-size: 14px; font-weight: 700; text-align: center; padding: 10px 16px"><span class="bar-d">Livraison offerte · Retours sous 14 jours · Norme CE et EN 71 indiquée sur chaque fiche</span><span class="bar-m">Livraison offerte · Retours sous 14 jours</span></div>
+
+<header style="background: #FBF8F2; position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #E3DDD2" onMouseLeave="{{closeMega}}">
+<div class="wrap hdr-in">
+<div style="display: flex; align-items: center; gap: 4px">
+<button class="burger" aria-label="Ouvrir le menu" aria-controls="menu-mobile" aria-expanded="{{navMenuOpen}}" onClick="{{openMenu}}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer; position: relative"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<a href="AccueilV2.dc.html" data-url="/" style="display: flex; align-items: center; gap: 10px" aria-label="Calinuage, accueil"><svg class="logo-c" width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="#CFE3F2" stroke="#3D6A8E" stroke-width="2"></path></svg><span class="serif logo-t" style="font-size: 28px; font-weight: 600">Calinuage</span></a>
+</div>
+<nav class="navd" aria-label="Menu principal">
+<ul class="navl">
+<li class="navdd"><a href="CollectionV2.dc.html" data-url="/collections/doudou" onMouseEnter="{{openMega}}">Doudous</a><button class="navchev" aria-label="Afficher le menu Doudous" aria-controls="mega-doudous" aria-expanded="{{navMegaOpen}}" onClick="{{toggleMega}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button></li>
+<li><a href="CollectionLapinV2.dc.html" data-url="/collections/doudou-lapin">Doudou lapin</a></li>
+<li><a href="CollectionOursV2.dc.html" data-url="/collections/ours-en-peluche">Ours en peluche</a></li>
+<li><a href="CollectionCadeauV2.dc.html" data-url="/collections/cadeau-naissance">Cadeau de naissance</a></li>
+<li><a href="CollectionPersoV2.dc.html" data-url="/collections/doudou-personnalise">Doudou personnalisé</a></li>
+<li><a href="BlogV2.dc.html" data-url="/blogs/conseils">Conseils</a></li>
+</ul>
+</nav>
+<div style="display: flex; gap: 2px; align-items: center">
+<button aria-label="Rechercher" aria-expanded="{{navSearchOpen}}" onClick="{{toggleSearch}}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer; position: relative"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+<button aria-label="Panier, {{cartCount}} article" onClick="{{openCart}}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer; position: relative"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+<sc-if value="{{hasCart}}" hint-placeholder-val="{{ false }}"><span class="{{bumpClass}}" style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 999px; background: #3D6A8E; color: #ffffff; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center">{{cartCount}}</span></sc-if>
+</button>
+</div>
+</div>
+<div id="mega-doudous" class="mega {{megaCls}}">
+<div class="wrap megag">
+<div><p class="mtitle">Doudous et peluches</p><ul class="mlist"><li><a href="CollectionV2.dc.html" data-url="/collections/doudou">Doudou bébé</a></li><li><a href="CollectionPersoV2.dc.html" data-url="/collections/doudou-personnalise">Doudou personnalisé</a></li><li><a href="CollectionLapinV2.dc.html" data-url="/collections/doudou-lapin">Doudou lapin</a></li><li><a href="CollectionOursV2.dc.html" data-url="/collections/ours-en-peluche">Ours en peluche</a></li><li><a href="CollectionPlatsV2.dc.html" data-url="/collections/doudou-plat">Doudou plat</a></li></ul></div>
+<div><p class="mtitle">Cadeau de naissance</p><ul class="mlist"><li><a href="CollectionCadeauV2.dc.html" data-url="/collections/cadeau-naissance">Idées de cadeau de naissance</a></li><li><a href="CollectionGarconV2.dc.html" data-url="/collections/cadeau-naissance-garcon">Cadeau de naissance garçon</a></li><li><a href="CoffretV2.dc.html" data-url="/collections/coffret-naissance">Coffret naissance</a></li></ul></div>
+<div><p class="mtitle">Conseils</p><ul class="mlist"><li><a href="GuideV2.dc.html" data-url="/blogs/conseils/choisir-premier-doudou">Choisir le premier doudou</a></li><li><a href="GuideV2.dc.html" data-url="/blogs/conseils/laver-un-doudou">Laver un doudou</a></li><li><a href="SecuriteV2.dc.html" data-url="/pages/securite-doudou">Sécurité de nos doudous</a></li></ul></div>
+<a href="CoffretV2.dc.html" data-url="/collections/coffret-naissance" class="card lift" style="display: flex; gap: 16px; align-items: center; background: #CFE3F2; padding: 14px"><span style="flex: none; width: 112px; height: 112px; border-radius: 18px; overflow: hidden"><img class="photo" src="/_blob/61a1d1980bc078c37390988bcf69606a" alt="Coffret naissance avec un doudou ours, un plaid bébé bleu ciel et une carte" loading="lazy" width="112" height="112"></span><span style="display: flex; flex-direction: column; gap: 6px"><span class="serif" style="font-size: 19px; font-weight: 600; line-height: 1.2">Le coffret naissance, prêt à offrir</span><span style="font-weight: 800; color: #3D6A8E">Composer un coffret</span></span></a>
+</div>
+</div>
+<sc-if value="{{navSearchOpen}}" hint-placeholder-val="{{ false }}">
+<div class="spanel">
+<div class="wrap" style="padding-top: 18px; padding-bottom: 24px; display: flex; flex-direction: column; gap: 16px">
+<form role="search" action="#" style="display: flex; align-items: center; gap: 10px; background: #ffffff; border: 2px solid #E3DDD2; border-radius: 999px; padding: 0 18px; min-height: 52px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" name="q" aria-label="Rechercher" placeholder="Un doudou, un coffret…" style="border: 0; outline: 0; font-family: inherit; font-size: 16px; flex: 1; background: transparent; color: #273444"></form>
+<div style="display: flex; flex-direction: column; gap: 8px"><strong style="font-size: 14px">Recherches fréquentes</strong>
+<a href="RechercheV2.dc.html" data-url="/search" style="font-weight: 800; color: #3D6A8E">Voir tous les résultats</a>
+<div class="chiprow"><a class="chip" href="CollectionLapinV2.dc.html">Doudou lapin</a><a class="chip" href="CollectionOursV2.dc.html">Ours en peluche</a><a class="chip" href="CollectionCadeauV2.dc.html">Cadeau de naissance</a><a class="chip" href="CoffretV2.dc.html">Coffret naissance</a></div></div>
+</div>
+</div>
+</sc-if>
+</header>
+
+<div class="mveil {{menuCls}}" onClick="{{closeMenu}}"></div>
+<nav id="menu-mobile" class="mdrawer {{menuCls}}" aria-label="Menu">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 12px 10px 22px; border-bottom: 1px solid #E3DDD2">
+<span style="display: flex; align-items: center; gap: 8px"><svg class="logo-c" width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="#CFE3F2" stroke="#3D6A8E" stroke-width="2"></path></svg><span class="serif" style="font-size: 24px; font-weight: 600">Calinuage</span></span>
+<button aria-label="Fermer le menu" onClick="{{closeMenu}}" style="width: 48px; height: 48px; border: 0; background: transparent; font-size: 30px; color: #273444; cursor: pointer">×</button>
+</div>
+<ul class="mul">
+<li><button class="mlink" aria-controls="sous-doudous" aria-expanded="{{navSubOpen}}" onClick="{{toggleSub}}">Doudous et peluches<span style="font-size: 24px; color: #3D6A8E">{{navSubSign}}</span></button>
+<ul id="sous-doudous" class="msubl {{subCls}}">
+<li><a class="msub" href="CollectionV2.dc.html" data-url="/collections/doudou">Doudou bébé</a></li>
+<li><a class="msub" href="CollectionPersoV2.dc.html" data-url="/collections/doudou-personnalise">Doudou personnalisé</a></li>
+<li><a class="msub" href="CollectionLapinV2.dc.html" data-url="/collections/doudou-lapin">Doudou lapin</a></li>
+<li><a class="msub" href="CollectionOursV2.dc.html" data-url="/collections/ours-en-peluche">Ours en peluche</a></li>
+<li><a class="msub" href="CollectionPlatsV2.dc.html" data-url="/collections/doudou-plat">Doudou plat</a></li>
+</ul></li>
+<li><a class="mlink" href="CollectionCadeauV2.dc.html" data-url="/collections/cadeau-naissance">Cadeau de naissance</a></li>
+<li><a class="mlink" href="CollectionGarconV2.dc.html" data-url="/collections/cadeau-naissance-garcon">Cadeau de naissance garçon</a></li>
+<li><a class="mlink" href="CoffretV2.dc.html" data-url="/collections/coffret-naissance">Coffret naissance</a></li>
+<li><a class="mlink" href="SecuriteV2.dc.html" data-url="/pages/securite-doudou">Sécurité de nos doudous</a></li>
+<li><a class="mlink" href="BlogV2.dc.html" data-url="/blogs/conseils">Conseils</a></li>
+<li><a class="mlink" href="AideV2.dc.html" data-url="/pages/aide">Aide et contact</a></li>
+</ul>
+<a href="CoffretV2.dc.html" data-url="/collections/coffret-naissance" style="margin: 20px 22px 0; border-radius: 22px; overflow: hidden; background: #CFE3F2; display: flex; flex-direction: column">
+<span style="display: block; aspect-ratio: 16 / 9; overflow: hidden"><img class="photo" src="/_blob/61a1d1980bc078c37390988bcf69606a" alt="Coffret naissance avec un doudou ours, un plaid bébé bleu ciel et une carte" loading="lazy" width="336" height="189"></span>
+<span style="padding: 14px 16px; display: flex; flex-direction: column; gap: 4px"><span class="serif" style="font-size: 19px; font-weight: 600">Le coffret naissance, prêt à offrir</span><span style="font-weight: 800; color: #3D6A8E">Composer un coffret</span></span>
+</a>
+<div style="padding: 20px 22px 28px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700">
+<span>Livraison offerte</span><span>Retours sous 14 jours</span><span>Norme CE et EN 71 sur chaque fiche</span>
+</div>
+</nav>
+
+<section style="background: #EAF3FA; position: relative; overflow: hidden">
+<svg class="cloud" style="position: absolute; top: 26px; right: 6%; opacity: .9" width="160" height="62" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+<div class="wrap" style="position: relative; padding-top: 56px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 12px; max-width: 1200px">
+<nav aria-label="Fil d'Ariane" style="font-size: 14px; font-weight: 700; color: #3D6A8E"><a href="AccueilV2.dc.html" data-url="/">Accueil</a> / Doudou bébé</nav>
+<h1 class="serif h1 h1s" style="font-weight: 600">Doudou bébé, tous nos doudous</h1>
+<p style="margin: 0; font-size: 19px; max-width: 640px">Doudous plats et peluches, tous testés dès la naissance, chacun avec sa preuve de sécurité écrite sur sa fiche.</p>
+</div>
+<svg class="cloud-edge" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 V18 Q30.0 0 60 18 Q90.0 0 120 18 Q150.0 0 180 18 Q210.0 0 240 18 Q270.0 0 300 18 Q330.0 0 360 18 Q390.0 0 420 18 Q450.0 0 480 18 Q510.0 0 540 18 Q570.0 0 600 18 Q630.0 0 660 18 Q690.0 0 720 18 Q750.0 0 780 18 Q810.0 0 840 18 Q870.0 0 900 18 Q930.0 0 960 18 Q990.0 0 1020 18 Q1050.0 0 1080 18 Q1110.0 0 1140 18 Q1170.0 0 1200 18 Q1230.0 0 1260 18 Q1290.0 0 1320 18 Q1350.0 0 1380 18 Q1410.0 0 1440 18 V34Z" fill="#FBF8F2"></path></svg>
+</section>
+<section class="wrap" style="padding-top: 24px; display: flex; flex-direction: column; gap: 18px">
+<nav class="chiprow" aria-label="Catégories"><a class="chip" aria-pressed="true" href="CollectionV2.dc.html" data-url="/collections/doudou">Tous les doudous</a><a class="chip" aria-pressed="false" href="CollectionPersoV2.dc.html" data-url="/collections/doudou-personnalise">Doudou personnalisé</a><a class="chip" aria-pressed="false" href="CollectionLapinV2.dc.html" data-url="/collections/doudou-lapin">Doudou lapin</a><a class="chip" aria-pressed="false" href="CollectionOursV2.dc.html" data-url="/collections/ours-en-peluche">Ours en peluche</a><a class="chip" aria-pressed="false" href="CollectionPlatsV2.dc.html" data-url="/collections/doudou-plat">Doudou plat</a><a class="chip" aria-pressed="false" href="CollectionCadeauV2.dc.html" data-url="/collections/cadeau-naissance">Cadeau de naissance</a><a class="chip" aria-pressed="false" href="CollectionGarconV2.dc.html" data-url="/collections/cadeau-naissance-garcon">Cadeau garçon</a><a class="chip" aria-pressed="false" href="CoffretV2.dc.html" data-url="/collections/coffret-naissance">Coffret naissance</a></nav>
+<div class="dfilter" style="display: flex; flex-direction: column; gap: 16px"><div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">Animal</strong>
+<div class="chiprow"><sc-for list="{{animalChips}}" as="c" hint-placeholder-count="4"><button class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">Coloris</strong>
+<div class="chiprow"><sc-for list="{{colorChips}}" as="c" hint-placeholder-count="4"><button class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}"><span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: {{c.dot}}; margin-right: 8px; border: 1px solid #E3DDD2"></span>{{c.label}}</button></sc-for></div></div></div>
+<div class="mfilter" style="position: sticky; top: 62px; z-index: 30; background: #FBF8F2; margin: 0 -20px; padding: 10px 20px; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #E3DDD2">
+<button onClick="{{openSheet}}" style="min-height: 46px; padding: 0 18px; border-radius: 999px; border: 2px solid #273444; background: #ffffff; font-family: inherit; font-weight: 800; font-size: 15px; color: #273444; cursor: pointer; display: inline-flex; gap: 8px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>{{filterLabel}}</button>
+<span style="font-weight: 800; font-size: 15px" aria-live="polite">{{countLabel}}</span>
+</div>
+<div class="dfilter" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid #E3DDD2; padding-top: 16px">
+<span style="font-weight: 800" aria-live="polite">{{countLabel}}</span>
+<div style="position: relative">
+<button class="sortbtn" onClick="{{toggleSortMenu}}" aria-haspopup="listbox" aria-expanded="{{sortMenuOpen}}"><span style="font-weight: 700; opacity: .7">Trier par</span><strong>{{sortLabel}}</strong><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+<sc-if value="{{sortMenuOpen}}" hint-placeholder-val="{{ false }}"><div class="sortpop" role="listbox" aria-label="Trier par"><sc-for list="{{sorts}}" as="o" hint-placeholder-count="3"><button class="sortopt" role="option" aria-selected="{{o.on}}" onClick="{{o.pick}}">{{o.label}}<sc-if value="{{o.on}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></sc-if></button></sc-for></div></sc-if>
+</div>
+</div>
+</section>
+<section class="wrap" style="padding-top: 20px; padding-bottom: 40px">
+<div class="g4">
+<sc-for list="{{shown}}" as="p" hint-placeholder-count="6">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 10px">
+<a href="{{p.href}}" class="card lift" style="aspect-ratio: 4 / 5; background: {{p.bg}}; display: flex; align-items: center; justify-content: center; position: relative">
+<sc-if value="{{p.isBear}}" hint-placeholder-val="{{ true }}"><svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="{{p.fill}}"></circle><circle cx="142" cy="52" r="22" fill="{{p.fill}}"></circle><circle cx="58" cy="52" r="11" fill="#F8F0E4"></circle><circle cx="142" cy="52" r="11" fill="#F8F0E4"></circle><ellipse cx="100" cy="150" rx="56" ry="44" fill="{{p.fill}}"></ellipse><circle cx="100" cy="88" r="52" fill="{{p.fill}}"></circle><ellipse cx="100" cy="104" rx="22" ry="17" fill="#F8F0E4"></ellipse><circle cx="82" cy="82" r="5" fill="#273444"></circle><circle cx="118" cy="82" r="5" fill="#273444"></circle><ellipse cx="100" cy="98" rx="7" ry="5" fill="#273444"></ellipse></svg></sc-if><sc-if value="{{p.isBunny}}" hint-placeholder-val="{{ false }}"><svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="76" cy="44" rx="16" ry="40" fill="{{p.fill}}"></ellipse><ellipse cx="124" cy="44" rx="16" ry="40" fill="{{p.fill}}"></ellipse><ellipse cx="76" cy="46" rx="7" ry="28" fill="#F6CFC6"></ellipse><ellipse cx="124" cy="46" rx="7" ry="28" fill="#F6CFC6"></ellipse><ellipse cx="100" cy="152" rx="54" ry="42" fill="{{p.fill}}"></ellipse><circle cx="100" cy="100" r="48" fill="{{p.fill}}"></circle><circle cx="84" cy="96" r="5" fill="#273444"></circle><circle cx="116" cy="96" r="5" fill="#273444"></circle></svg></sc-if><sc-if value="{{p.isCloud}}" hint-placeholder-val="{{ false }}"><svg width="70%" viewBox="0 0 180 120" aria-hidden="true"><path d="M30 104h118a24 24 0 0 0 2-47.9A38 38 0 0 0 82 40a30 30 0 0 0-52 16A24 24 0 0 0 30 104z" fill="{{p.fill}}"></path><circle cx="74" cy="78" r="5" fill="#273444"></circle><circle cx="106" cy="78" r="5" fill="#273444"></circle><path d="M84 90q6 6 12 0" stroke="#273444" stroke-width="3" fill="none" stroke-linecap="round"></path></svg></sc-if><sc-if value="{{p.isFlatLapin}}" hint-placeholder-val="{{ false }}"><svg width="62%" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 92 L176 150 L100 206 L24 150 Z" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></path><circle cx="24" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="176" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="100" cy="206" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><path d="M44 150 L100 108 L156 150 L100 192 Z" fill="none" stroke="rgba(39,52,68,.12)" stroke-width="2" stroke-dasharray="5 5"></path><ellipse cx="86" cy="34" rx="11" ry="30" fill="{{p.fill}}"></ellipse><ellipse cx="114" cy="34" rx="11" ry="30" fill="{{p.fill}}"></ellipse><ellipse cx="86" cy="36" rx="5" ry="21" fill="#F6CFC6"></ellipse><ellipse cx="114" cy="36" rx="5" ry="21" fill="#F6CFC6"></ellipse><circle cx="100" cy="74" r="30" fill="{{p.fill}}"></circle><circle cx="89" cy="72" r="3.5" fill="#273444"></circle><circle cx="111" cy="72" r="3.5" fill="#273444"></circle><path d="M96 82 L104 82 L100 86 Z" fill="#E88F8A"></path></svg></sc-if><sc-if value="{{p.isFlatLion}}" hint-placeholder-val="{{ false }}"><svg width="62%" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 92 L176 150 L100 206 L24 150 Z" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></path><circle cx="24" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="176" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="100" cy="206" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><path d="M44 150 L100 108 L156 150 L100 192 Z" fill="none" stroke="rgba(39,52,68,.12)" stroke-width="2" stroke-dasharray="5 5"></path><circle cx="100" cy="70" r="40" fill="#D9A66B"></circle><circle cx="100" cy="72" r="28" fill="{{p.fill}}"></circle><circle cx="90" cy="68" r="3.5" fill="#273444"></circle><circle cx="110" cy="68" r="3.5" fill="#273444"></circle><ellipse cx="100" cy="80" rx="6" ry="4" fill="#273444"></ellipse></svg></sc-if><sc-if value="{{p.isFlatPanda}}" hint-placeholder-val="{{ false }}"><svg width="62%" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 92 L176 150 L100 206 L24 150 Z" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></path><circle cx="24" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="176" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="100" cy="206" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><path d="M44 150 L100 108 L156 150 L100 192 Z" fill="none" stroke="rgba(39,52,68,.12)" stroke-width="2" stroke-dasharray="5 5"></path><circle cx="76" cy="48" r="12" fill="#273444"></circle><circle cx="124" cy="48" r="12" fill="#273444"></circle><circle cx="100" cy="74" r="32" fill="#ffffff"></circle><ellipse cx="88" cy="72" rx="8" ry="10" fill="#273444"></ellipse><ellipse cx="112" cy="72" rx="8" ry="10" fill="#273444"></ellipse><circle cx="88" cy="71" r="2.5" fill="#ffffff"></circle><circle cx="112" cy="71" r="2.5" fill="#ffffff"></circle><ellipse cx="100" cy="86" rx="5" ry="3.5" fill="#273444"></ellipse></svg></sc-if><sc-if value="{{p.isFlatOie}}" hint-placeholder-val="{{ false }}"><svg width="62%" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 92 L176 150 L100 206 L24 150 Z" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></path><circle cx="24" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="176" cy="150" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><circle cx="100" cy="206" r="9" fill="{{p.fill}}" stroke="rgba(39,52,68,.22)" stroke-width="2"></circle><path d="M44 150 L100 108 L156 150 L100 192 Z" fill="none" stroke="rgba(39,52,68,.12)" stroke-width="2" stroke-dasharray="5 5"></path><path d="M92 104 Q86 60 96 30 Q100 18 110 22 Q118 26 112 40 Q104 62 110 104 Z" fill="{{p.fill}}"></path><path d="M110 24 L128 28 L112 34 Z" fill="#F2A541"></path><circle cx="106" cy="30" r="3" fill="#273444"></circle></svg></sc-if>
+<span style="position: absolute; top: 12px; left: 12px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; color: #3D6A8E">{{p.typeLabel}}</span>
+</a>
+<div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start">
+<div style="display: flex; flex-direction: column; min-width: 0"><strong style="font-size: 16px; line-height: 1.3">{{p.name}}</strong><span class="trait" style="font-size: 13px">{{p.trait}}</span><span style="font-size: 13px; opacity: .75">{{p.color}}</span><span style="font-weight: 800">{{p.prix}}</span></div>
+<button aria-label="Ajouter {{p.name}} au panier" onClick="{{p.add}}" style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #3D6A8E; color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+</div>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{empty}}" hint-placeholder-val="{{ false }}"><div class="card" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 40px; text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center"><strong class="serif" style="font-size: 26px; font-weight: 600">Aucun doudou pour ce choix</strong><button class="btn" onClick="{{reset}}" style="background: #3D6A8E; color: #ffffff">Voir tous les doudous</button></div></sc-if>
+</section>
+<section class="wrap" style="padding-top: 48px; padding-bottom: 24px">
+<div class="split" style="align-items: start">
+<div class="reveal" style="display: flex; flex-direction: column"><h2 class="serif h2" style="font-weight: 600; font-size: 32px; margin-bottom: 16px">Bien choisir un doudou pour bébé</h2><p style="margin: 0 0 14px; font-size: 17px; line-height: 1.75">Un doudou accompagne bébé dès les premiers mois : il se serre, se traîne, se mâchouille et passe à la machine. Chez Calinuage, chaque doudou est testé dès la naissance, et sa fiche donne sa norme CE et EN 71, sa matière et sa consigne de lavage.</p><p style="margin: 0 0 14px; font-size: 17px; line-height: 1.75">Doudou plat léger pour les premiers câlins, doudou lapin ou ourson à serrer pour s'endormir : choisissez celui qui tient bien dans ses mains. Et pensez à son jumeau : le même doudou en double, un pour la maison, un pour la crèche.</p>
+<p style="margin: 6px 0 10px; font-weight: 800; font-size: 15px">À découvrir aussi</p><nav class="chiprow" aria-label="Collections liées"><a class="chip" href="CollectionPersoV2.dc.html" data-url="/collections/doudou-personnalise">Doudou personnalisé</a><a class="chip" href="CollectionLapinV2.dc.html" data-url="/collections/doudou-lapin">Doudou lapin</a><a class="chip" href="CollectionOursV2.dc.html" data-url="/collections/ours-en-peluche">Ours en peluche</a><a class="chip" href="CollectionPlatsV2.dc.html" data-url="/collections/doudou-plat">Doudou plat</a><a class="chip" href="CollectionCadeauV2.dc.html" data-url="/collections/cadeau-naissance">Cadeau de naissance</a><a class="chip" href="CollectionGarconV2.dc.html" data-url="/collections/cadeau-naissance-garcon">Cadeau de naissance garçon</a></nav></div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{faqC}}" as="f" hint-placeholder-count="3">
+<div style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+<button onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: transparent; border: 0; font-family: inherit; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer; padding: 0; text-align: left">{{f.q}}<span style="flex: none; font-size: 22px; color: #3D6A8E">{{f.sign}}</span></button>
+<div class="acc-body" style="grid-template-rows: {{f.rows}}"><div style="overflow: hidden"><p style="margin: 0 0 16px; font-size: 15px">{{f.a}}</p></div></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+<section class="wrap" style="padding-top: 24px; padding-bottom: 88px">
+<div class="card split reveal" style="background: #CFE3F2; padding: 40px; box-sizing: border-box">
+<div style="aspect-ratio: 4 / 3; border-radius: 24px; overflow: hidden; border: 8px solid #ffffff"><img class="photo" src="/_blob/61a1d1980bc078c37390988bcf69606a" alt="Coffret ouvert avec un doudou ourson, un plaid bébé bleu ciel plié et une carte" loading="lazy"></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p class="kick" style="margin: 0; opacity: .8">Cadeau de naissance</p>
+<h2 class="serif h2" style="font-weight: 600">Le coffret naissance, prêt à offrir</h2>
+<p style="margin: 0; font-size: 18px">Un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.</p>
+<a class="btn" href="CoffretV2.dc.html" style="align-self: flex-start; background: #3D6A8E; color: #ffffff">Composer un coffret</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #273444; color: #ffffff">
+<div class="wrap" style="padding-top: 56px; padding-bottom: 36px; display: flex; flex-direction: column; gap: 28px">
+<div class="fcols">
+<div style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px"><span class="serif" style="font-size: 28px; font-weight: 600">Calinuage</span><span style="font-size: 15px; opacity: .8">Doudous et peluches tout doux, dès la naissance.</span></div>
+<sc-for list="{{footCols}}" as="f" hint-placeholder-count="3">
+<div class="fcol">
+<button class="fcol-h" onClick="{{f.toggle}}" aria-expanded="{{f.open}}">{{f.title}}<span class="fcol-sign">{{f.sign}}</span></button>
+<div class="fcol-body {{f.cls}}"><sc-for list="{{f.links}}" as="l" hint-placeholder-count="3"><a href="{{l.href}}" style="min-height: 34px; display: flex; align-items: center; opacity: .9">{{l.label}}</a></sc-for></div>
+</div>
+</sc-for>
+</div>
+<span style="font-size: 13px; opacity: .65">© Calinuage. Prix TTC. Livraison offerte. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<sc-if value="{{sheetOpen}}" hint-placeholder-val="{{ false }}">
+<div class="mveil" onClick="{{closeSheet}}"></div>
+<div class="sheet" role="dialog" aria-label="Filtrer et trier">
+<div style="display: flex; justify-content: center; padding-top: 10px"><span style="width: 44px; height: 5px; border-radius: 99px; background: #E3DDD2"></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 12px 8px 20px"><strong class="serif" style="font-size: 24px; font-weight: 600">Filtrer et trier</strong><button aria-label="Fermer" onClick="{{closeSheet}}" style="width: 48px; height: 48px; border: 0; background: transparent; font-size: 28px; cursor: pointer; color: #273444">×</button></div>
+<div style="padding: 4px 20px 20px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">Animal</strong>
+<div class="chiprow"><sc-for list="{{animalChips}}" as="c" hint-placeholder-count="4"><button class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">Coloris</strong>
+<div class="chiprow"><sc-for list="{{colorChips}}" as="c" hint-placeholder-count="4"><button class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}"><span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: {{c.dot}}; margin-right: 8px; border: 1px solid #E3DDD2"></span>{{c.label}}</button></sc-for></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">Trier par</strong>
+<sc-for list="{{sorts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" role="radio" aria-checked="{{o.on}}" style="display: flex; align-items: center; gap: 12px; min-height: 48px; background: transparent; border: 0; font-family: inherit; font-size: 16px; font-weight: 700; color: #273444; cursor: pointer; padding: 0; text-align: left"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid #3D6A8E; display: flex; align-items: center; justify-content: center"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{o.dot}}"></span></span>{{o.label}}</button></sc-for>
+</div>
+</div>
+<div style="position: sticky; bottom: 0; background: #FBF8F2; border-top: 1px solid #E3DDD2; padding: 14px 20px; display: flex; gap: 12px">
+<button onClick="{{reset}}" style="min-height: 52px; padding: 0 18px; border-radius: 999px; border: 2px solid #E3DDD2; background: #ffffff; font-family: inherit; font-weight: 800; cursor: pointer; color: #273444">Effacer</button>
+<button class="btn" onClick="{{closeSheet}}" style="flex: 1; background: #3D6A8E; color: #ffffff">{{viewLabel}}</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{toastOn}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{toastText}}</div></sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { navMenu: false, navMega: false, navSearch: false, navSub: true, navFoot: -1,  animal: '', color: '', sort: 0, sortMenu: false, faq: 0, sheet: false, cart: 0, toast: '', tk: 0 }; }
+  componentWillUnmount() { clearTimeout(this._t); }
+  renderVals() {
+    const s = this.state;
+    const CAT = 'tous';
+    const PRODS = [
+      { name: 'Nuage, l\u2019ourson', trait: 'Il adore les siestes au soleil et les câlins du soir.', type: 'peluche', animal: 'Ourson', color: 'Crème', bg: '#EAF3FA', fill: '#EADBC6', isBear: true, isBunny: false, isCloud: false },
+      { name: 'Plume, le lapin', trait: 'Elle écoute tout avec ses grandes oreilles, surtout les berceuses.', type: 'plat', animal: 'Lapin', color: 'Crème', bg: '#F4EEE4', fill: '#F1E9DE', isBear: false, isBunny: true, isCloud: false },
+      { name: 'Céleste, le nuage', trait: 'Il flotte d\u2019un rêve à l\u2019autre sans jamais se presser.', type: 'plat', animal: 'Nuage', color: 'Bleu ciel', bg: '#E2EEF7', fill: '#ffffff', isBear: false, isBunny: false, isCloud: true },
+      { name: 'Cacao, l\u2019ourson', trait: 'Toujours partant pour les aventures du dimanche.', type: 'peluche', animal: 'Ourson', color: 'Cacao', bg: '#F7EBE7', fill: '#C9A98A', isBear: true, isBunny: false, isCloud: false },
+      { name: 'Nuage, l\u2019ourson', trait: 'Il adore les siestes au soleil et les câlins du soir.', type: 'peluche', animal: 'Ourson', color: 'Bleu ciel', bg: '#EAF3FA', fill: '#E4EEF6', isBear: true, isBunny: false, isCloud: false },
+      { name: 'Plume, le lapin', trait: 'Elle écoute tout avec ses grandes oreilles, surtout les berceuses.', type: 'plat', animal: 'Lapin', color: 'Cacao', bg: '#F4EEE4', fill: '#C9A98A', isBear: false, isBunny: true, isCloud: false },
+      { name: 'Plume, doudou lapin brodé', trait: 'Elle écoute tout avec ses grandes oreilles, surtout les berceuses.', type: 'perso', animal: 'Lapin', color: 'Crème', bg: '#F4EEE4', fill: '#F1E9DE', isBear: false, isBunny: false, isCloud: false, isFlatLapin: true, isFlatLion: false, isFlatPanda: false, isFlatOie: false, href: 'PersoV2.dc.html' },
+      { name: 'Sacha, doudou lion brodé', trait: 'Il rugit tout bas pour ne réveiller personne.', type: 'perso', animal: 'Lion', color: 'Crème', bg: '#F7EEDF', fill: '#F2DDB8', isBear: false, isBunny: false, isCloud: false, isFlatLapin: false, isFlatLion: true, isFlatPanda: false, isFlatOie: false, href: 'PersoV2.dc.html' },
+      { name: 'Bambou, doudou panda brodé', trait: 'Il fait la sieste n\u2019importe où, surtout dans les bras.', type: 'perso', animal: 'Panda', color: 'Bleu ciel', bg: '#E2EEF7', fill: '#ffffff', isBear: false, isBunny: false, isCloud: false, isFlatLapin: false, isFlatLion: false, isFlatPanda: true, isFlatOie: false, href: 'PersoV2.dc.html' },
+      { name: 'Georgette, doudou oie brodée', trait: 'Elle se dandine du berceau au parc, sans jamais se perdre.', type: 'perso', animal: 'Oie', color: 'Crème', bg: '#EEF2EA', fill: '#ffffff', isBear: false, isBunny: false, isCloud: false, isFlatLapin: false, isFlatLion: false, isFlatPanda: false, isFlatOie: true, href: 'PersoV2.dc.html' }
+    ];
+    const TYPES = { plat: 'Doudou plat', peluche: 'Peluche', perso: 'Brodé au prénom' };
+    const ANIMAUX = ['Ourson', 'Lapin', 'Nuage'];
+    const COLORS = [{ label: 'Crème', dot: '#EADBC6' }, { label: 'Bleu ciel', dot: '#E4EEF6' }, { label: 'Cacao', dot: '#C9A98A' }];
+    const SORTS = ['Nouveautés', 'Prix croissant', 'Prix décroissant'];
+    const base = PRODS.filter((p) => true);
+    const FAQ = [{"q": "Un doudou convient-il à un nouveau-né ?", "a": "Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre."}, {"q": "Pourquoi prendre son doudou en double ?", "a": "Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais. Les deux arrivent ensemble, dans le même colis."}, {"q": "Comment laver un doudou ?", "a": "Suivez la consigne de lavage du fabricant, indiquée sur la fiche de chaque doudou."}];
+    const shown = base.filter((p) => (!s.animal || p.animal === s.animal) && (!s.color || p.color === s.color)).map((p) => ({ ...p, typeLabel: TYPES[p.type], href: p.href || 'FicheV2.dc.html', prix: p.type === 'perso' ? '29,90 €' : '[PRIX] €', add: () => { this.setState({ cart: s.cart + 1, toast: p.name, tk: s.tk + 1 }); clearTimeout(this._t); this._t = setTimeout(() => this.setState({ toast: '' }), 2400); } }));
+    const n = (s.animal ? 1 : 0) + (s.color ? 1 : 0);
+    return { ...this.navVals(), 
+      cartCount: s.cart, hasCart: s.cart > 0, bumpClass: s.tk % 2 ? 'bump' : 'bump ', openCart: () => {},
+      animalChips: [{ label: 'Tous', on: !s.animal, pick: () => this.setState({ animal: '' }) }].concat(ANIMAUX.filter((a) => base.some((p) => p.animal === a)).map((a) => ({ label: a, on: s.animal === a, pick: () => this.setState({ animal: a }) }))),
+      colorChips: [{ label: 'Tous', dot: '#ffffff', on: !s.color, pick: () => this.setState({ color: '' }) }].concat(COLORS.map((c) => ({ ...c, on: s.color === c.label, pick: () => this.setState({ color: c.label }) }))),
+      sorts: SORTS.map((label, i) => ({ label, on: s.sort === i, dot: s.sort === i ? '#3D6A8E' : 'transparent', pick: () => this.setState({ sort: i, sortMenu: false }) })),
+      sortLabel: SORTS[s.sort], sortMenuOpen: s.sortMenu, toggleSortMenu: () => this.setState({ sortMenu: !s.sortMenu }),
+      shown, empty: shown.length === 0,
+      countLabel: shown.length + (shown.length > 1 ? ' doudous' : ' doudou'),
+      filterLabel: 'Filtrer et trier' + (n ? ' (' + n + ')' : ''),
+      viewLabel: 'Voir ' + shown.length + (shown.length > 1 ? ' doudous' : ' doudou'),
+      sheetOpen: s.sheet, openSheet: () => this.setState({ sheet: true }), closeSheet: () => this.setState({ sheet: false }),
+      reset: () => this.setState({ animal: '', color: '', sort: 0 }),
+      toastOn: !!s.toast, toastText: s.toast ? s.toast + ' ajouté au panier' : '',
+      faqC: FAQ.map((f, i) => ({ ...f, open: s.faq === i, sign: s.faq === i ? '\u2212' : '+', rows: s.faq === i ? '1fr' : '0fr', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }))
+    };
+  }
+  navVals() {
+    const s = this.state;
+    const F = [
+      { title: 'Boutique', links: [{ label: 'Doudou bébé', href: 'CollectionV2.dc.html' }, { label: 'Doudou personnalisé', href: 'CollectionPersoV2.dc.html' }, { label: 'Doudou lapin', href: 'CollectionLapinV2.dc.html' }, { label: 'Ours en peluche', href: 'CollectionOursV2.dc.html' }, { label: 'Doudou plat', href: 'CollectionPlatsV2.dc.html' }, { label: 'Cadeau de naissance', href: 'CollectionCadeauV2.dc.html' }, { label: 'Cadeau de naissance garçon', href: 'CollectionGarconV2.dc.html' }, { label: 'Coffret naissance', href: 'CoffretV2.dc.html' }] },
+      { title: 'Aide', links: [{ label: 'Livraison', href: 'AideV2.dc.html' }, { label: 'Retours', href: 'AideV2.dc.html' }, { label: 'Sécurité de nos doudous', href: 'SecuriteV2.dc.html' }, { label: 'Conseils', href: 'BlogV2.dc.html' }, { label: 'Contact', href: 'AideV2.dc.html' }] },
+      { title: 'Informations', links: [{ label: 'Mentions légales', href: 'LegalV2.dc.html' }, { label: 'CGV', href: 'LegalV2.dc.html' }, { label: 'Confidentialité', href: 'LegalV2.dc.html' }, { label: 'Droit de rétractation', href: 'LegalV2.dc.html' }] }
+    ];
+    return {
+      navMenuOpen: s.navMenu, menuCls: s.navMenu ? 'on' : '', openMenu: () => this.setState({ navMenu: true, navSearch: false, navMega: false }), closeMenu: () => this.setState({ navMenu: false }),
+      navMegaOpen: s.navMega, megaCls: s.navMega ? 'on' : '', openMega: () => this.setState({ navMega: true, navSearch: false }), closeMega: () => this.setState({ navMega: false }), toggleMega: () => this.setState({ navMega: !s.navMega, navSearch: false }),
+      navSearchOpen: s.navSearch, toggleSearch: () => this.setState({ navSearch: !s.navSearch, navMega: false }),
+      navSubOpen: s.navSub, subCls: s.navSub ? 'on' : '', navSubSign: s.navSub ? '\u2212' : '+', toggleSub: () => this.setState({ navSub: !s.navSub }),
+      footCols: F.map((f, i) => ({ ...f, open: s.navFoot === i, sign: s.navFoot === i ? '\u2212' : '+', cls: s.navFoot === i ? 'on' : '', toggle: () => this.setState({ navFoot: s.navFoot === i ? -1 : i }) })),
+      cartCount: 0, hasCart: false, bumpClass: '', openCart: () => {}
+    };
+  }
+}
+</script>
+</body>
+</html>

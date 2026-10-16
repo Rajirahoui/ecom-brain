@@ -1,0 +1,1264 @@
+{
+ "source": "MCP Ubersuggest keyword_overview, locId 2250 (France), langue fr, releve du 2026-10-12",
+ "regle": "La serie brute rend 13 points ; le 13e est egal au volume moyen affiche et n'est pas un mois reel. Seuls les 12 premiers points sont analyses (champ mois_reels).",
+ "mots_cles": {
+  "doudou": {
+   "volume_moyen_affiche": 33100,
+   "cpc_eur": 0.43,
+   "seo_difficulty": 25,
+   "intention": "Informational",
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 49500
+    },
+    {
+     "period": "202510",
+     "search_volume": 33100
+    },
+    {
+     "period": "202511",
+     "search_volume": 40500
+    },
+    {
+     "period": "202512",
+     "search_volume": 40500
+    },
+    {
+     "period": "202601",
+     "search_volume": 33100
+    },
+    {
+     "period": "202602",
+     "search_volume": 27100
+    },
+    {
+     "period": "202603",
+     "search_volume": 27100
+    },
+    {
+     "period": "202604",
+     "search_volume": 33100
+    },
+    {
+     "period": "202605",
+     "search_volume": 27100
+    },
+    {
+     "period": "202606",
+     "search_volume": 22200
+    },
+    {
+     "period": "202607",
+     "search_volume": 27100
+    },
+    {
+     "period": "202608",
+     "search_volume": 27100
+    },
+    {
+     "period": "202609",
+     "search_volume": 33100
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 49500
+    },
+    {
+     "period": "202510",
+     "search_volume": 33100
+    },
+    {
+     "period": "202511",
+     "search_volume": 40500
+    },
+    {
+     "period": "202512",
+     "search_volume": 40500
+    },
+    {
+     "period": "202601",
+     "search_volume": 33100
+    },
+    {
+     "period": "202602",
+     "search_volume": 27100
+    },
+    {
+     "period": "202603",
+     "search_volume": 27100
+    },
+    {
+     "period": "202604",
+     "search_volume": 33100
+    },
+    {
+     "period": "202605",
+     "search_volume": 27100
+    },
+    {
+     "period": "202606",
+     "search_volume": 22200
+    },
+    {
+     "period": "202607",
+     "search_volume": 27100
+    },
+    {
+     "period": "202608",
+     "search_volume": 27100
+    }
+   ],
+   "moyenne_12_mois": 32292,
+   "max": 49500,
+   "mois_max": [
+    "sept 2025"
+   ],
+   "min": 22200,
+   "mois_min": [
+    "juin 2026"
+   ],
+   "ratio_max_min": 2.23,
+   "indice_nov_dec_vs_moyenne": 1.25,
+   "total_12_mois": 387500
+  },
+  "doudou bebe": {
+   "volume_moyen_affiche": 14800,
+   "cpc_eur": 0.37,
+   "seo_difficulty": 23,
+   "intention": "Transactional",
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 14800
+    },
+    {
+     "period": "202510",
+     "search_volume": 14800
+    },
+    {
+     "period": "202511",
+     "search_volume": 14800
+    },
+    {
+     "period": "202512",
+     "search_volume": 12100
+    },
+    {
+     "period": "202601",
+     "search_volume": 14800
+    },
+    {
+     "period": "202602",
+     "search_volume": 14800
+    },
+    {
+     "period": "202603",
+     "search_volume": 14800
+    },
+    {
+     "period": "202604",
+     "search_volume": 12100
+    },
+    {
+     "period": "202605",
+     "search_volume": 12100
+    },
+    {
+     "period": "202606",
+     "search_volume": 12100
+    },
+    {
+     "period": "202607",
+     "search_volume": 14800
+    },
+    {
+     "period": "202608",
+     "search_volume": 14800
+    },
+    {
+     "period": "202609",
+     "search_volume": 14800
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 14800
+    },
+    {
+     "period": "202510",
+     "search_volume": 14800
+    },
+    {
+     "period": "202511",
+     "search_volume": 14800
+    },
+    {
+     "period": "202512",
+     "search_volume": 12100
+    },
+    {
+     "period": "202601",
+     "search_volume": 14800
+    },
+    {
+     "period": "202602",
+     "search_volume": 14800
+    },
+    {
+     "period": "202603",
+     "search_volume": 14800
+    },
+    {
+     "period": "202604",
+     "search_volume": 12100
+    },
+    {
+     "period": "202605",
+     "search_volume": 12100
+    },
+    {
+     "period": "202606",
+     "search_volume": 12100
+    },
+    {
+     "period": "202607",
+     "search_volume": 14800
+    },
+    {
+     "period": "202608",
+     "search_volume": 14800
+    }
+   ],
+   "moyenne_12_mois": 13900,
+   "max": 14800,
+   "mois_max": [
+    "sept 2025",
+    "oct 2025",
+    "nov 2025",
+    "janv 2026",
+    "fevr 2026",
+    "mars 2026",
+    "juil 2026",
+    "aout 2026"
+   ],
+   "min": 12100,
+   "mois_min": [
+    "dec 2025",
+    "avr 2026",
+    "mai 2026",
+    "juin 2026"
+   ],
+   "ratio_max_min": 1.22,
+   "indice_nov_dec_vs_moyenne": 0.97,
+   "total_12_mois": 166800
+  },
+  "doudou personnalise": {
+   "volume_moyen_affiche": 8100,
+   "cpc_eur": 0.48,
+   "seo_difficulty": 51,
+   "intention": null,
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 8100
+    },
+    {
+     "period": "202510",
+     "search_volume": 8100
+    },
+    {
+     "period": "202511",
+     "search_volume": 9900
+    },
+    {
+     "period": "202512",
+     "search_volume": 12100
+    },
+    {
+     "period": "202601",
+     "search_volume": 9900
+    },
+    {
+     "period": "202602",
+     "search_volume": 8100
+    },
+    {
+     "period": "202603",
+     "search_volume": 6600
+    },
+    {
+     "period": "202604",
+     "search_volume": 6600
+    },
+    {
+     "period": "202605",
+     "search_volume": 6600
+    },
+    {
+     "period": "202606",
+     "search_volume": 6600
+    },
+    {
+     "period": "202607",
+     "search_volume": 8100
+    },
+    {
+     "period": "202608",
+     "search_volume": 9900
+    },
+    {
+     "period": "202609",
+     "search_volume": 8100
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 8100
+    },
+    {
+     "period": "202510",
+     "search_volume": 8100
+    },
+    {
+     "period": "202511",
+     "search_volume": 9900
+    },
+    {
+     "period": "202512",
+     "search_volume": 12100
+    },
+    {
+     "period": "202601",
+     "search_volume": 9900
+    },
+    {
+     "period": "202602",
+     "search_volume": 8100
+    },
+    {
+     "period": "202603",
+     "search_volume": 6600
+    },
+    {
+     "period": "202604",
+     "search_volume": 6600
+    },
+    {
+     "period": "202605",
+     "search_volume": 6600
+    },
+    {
+     "period": "202606",
+     "search_volume": 6600
+    },
+    {
+     "period": "202607",
+     "search_volume": 8100
+    },
+    {
+     "period": "202608",
+     "search_volume": 9900
+    }
+   ],
+   "moyenne_12_mois": 8383,
+   "max": 12100,
+   "mois_max": [
+    "dec 2025"
+   ],
+   "min": 6600,
+   "mois_min": [
+    "mars 2026",
+    "avr 2026",
+    "mai 2026",
+    "juin 2026"
+   ],
+   "ratio_max_min": 1.83,
+   "indice_nov_dec_vs_moyenne": 1.31,
+   "total_12_mois": 100600
+  },
+  "peluche": {
+   "volume_moyen_affiche": 33100,
+   "cpc_eur": 0.47,
+   "seo_difficulty": 36,
+   "intention": "Transactional",
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 27100
+    },
+    {
+     "period": "202510",
+     "search_volume": 33100
+    },
+    {
+     "period": "202511",
+     "search_volume": 49500
+    },
+    {
+     "period": "202512",
+     "search_volume": 49500
+    },
+    {
+     "period": "202601",
+     "search_volume": 33100
+    },
+    {
+     "period": "202602",
+     "search_volume": 27100
+    },
+    {
+     "period": "202603",
+     "search_volume": 27100
+    },
+    {
+     "period": "202604",
+     "search_volume": 22200
+    },
+    {
+     "period": "202605",
+     "search_volume": 27100
+    },
+    {
+     "period": "202606",
+     "search_volume": 40500
+    },
+    {
+     "period": "202607",
+     "search_volume": 27100
+    },
+    {
+     "period": "202608",
+     "search_volume": 27100
+    },
+    {
+     "period": "202609",
+     "search_volume": 33100
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 27100
+    },
+    {
+     "period": "202510",
+     "search_volume": 33100
+    },
+    {
+     "period": "202511",
+     "search_volume": 49500
+    },
+    {
+     "period": "202512",
+     "search_volume": 49500
+    },
+    {
+     "period": "202601",
+     "search_volume": 33100
+    },
+    {
+     "period": "202602",
+     "search_volume": 27100
+    },
+    {
+     "period": "202603",
+     "search_volume": 27100
+    },
+    {
+     "period": "202604",
+     "search_volume": 22200
+    },
+    {
+     "period": "202605",
+     "search_volume": 27100
+    },
+    {
+     "period": "202606",
+     "search_volume": 40500
+    },
+    {
+     "period": "202607",
+     "search_volume": 27100
+    },
+    {
+     "period": "202608",
+     "search_volume": 27100
+    }
+   ],
+   "moyenne_12_mois": 32542,
+   "max": 49500,
+   "mois_max": [
+    "nov 2025",
+    "dec 2025"
+   ],
+   "min": 22200,
+   "mois_min": [
+    "avr 2026"
+   ],
+   "ratio_max_min": 2.23,
+   "indice_nov_dec_vs_moyenne": 1.52,
+   "total_12_mois": 390500
+  },
+  "cadeau naissance": {
+   "volume_moyen_affiche": 8100,
+   "cpc_eur": 0.77,
+   "seo_difficulty": 28,
+   "intention": "Commercial",
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 9900
+    },
+    {
+     "period": "202510",
+     "search_volume": 9900
+    },
+    {
+     "period": "202511",
+     "search_volume": 8100
+    },
+    {
+     "period": "202512",
+     "search_volume": 6600
+    },
+    {
+     "period": "202601",
+     "search_volume": 8100
+    },
+    {
+     "period": "202602",
+     "search_volume": 8100
+    },
+    {
+     "period": "202603",
+     "search_volume": 8100
+    },
+    {
+     "period": "202604",
+     "search_volume": 6600
+    },
+    {
+     "period": "202605",
+     "search_volume": 8100
+    },
+    {
+     "period": "202606",
+     "search_volume": 8100
+    },
+    {
+     "period": "202607",
+     "search_volume": 8100
+    },
+    {
+     "period": "202608",
+     "search_volume": 8100
+    },
+    {
+     "period": "202609",
+     "search_volume": 8100
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 9900
+    },
+    {
+     "period": "202510",
+     "search_volume": 9900
+    },
+    {
+     "period": "202511",
+     "search_volume": 8100
+    },
+    {
+     "period": "202512",
+     "search_volume": 6600
+    },
+    {
+     "period": "202601",
+     "search_volume": 8100
+    },
+    {
+     "period": "202602",
+     "search_volume": 8100
+    },
+    {
+     "period": "202603",
+     "search_volume": 8100
+    },
+    {
+     "period": "202604",
+     "search_volume": 6600
+    },
+    {
+     "period": "202605",
+     "search_volume": 8100
+    },
+    {
+     "period": "202606",
+     "search_volume": 8100
+    },
+    {
+     "period": "202607",
+     "search_volume": 8100
+    },
+    {
+     "period": "202608",
+     "search_volume": 8100
+    }
+   ],
+   "moyenne_12_mois": 8150,
+   "max": 9900,
+   "mois_max": [
+    "sept 2025",
+    "oct 2025"
+   ],
+   "min": 6600,
+   "mois_min": [
+    "dec 2025",
+    "avr 2026"
+   ],
+   "ratio_max_min": 1.5,
+   "indice_nov_dec_vs_moyenne": 0.9,
+   "total_12_mois": 97800
+  },
+  "idee cadeau naissance": {
+   "volume_moyen_affiche": 3600,
+   "cpc_eur": 0.58,
+   "seo_difficulty": 21,
+   "intention": "Commercial",
+   "serie_brute_13_points": [
+    {
+     "period": "202508",
+     "search_volume": 4400
+    },
+    {
+     "period": "202509",
+     "search_volume": 4400
+    },
+    {
+     "period": "202510",
+     "search_volume": 4400
+    },
+    {
+     "period": "202511",
+     "search_volume": 3600
+    },
+    {
+     "period": "202512",
+     "search_volume": 2400
+    },
+    {
+     "period": "202601",
+     "search_volume": 3600
+    },
+    {
+     "period": "202602",
+     "search_volume": 3600
+    },
+    {
+     "period": "202603",
+     "search_volume": 3600
+    },
+    {
+     "period": "202604",
+     "search_volume": 2900
+    },
+    {
+     "period": "202605",
+     "search_volume": 2900
+    },
+    {
+     "period": "202606",
+     "search_volume": 2400
+    },
+    {
+     "period": "202607",
+     "search_volume": 2900
+    },
+    {
+     "period": "202608",
+     "search_volume": 3600
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202508",
+     "search_volume": 4400
+    },
+    {
+     "period": "202509",
+     "search_volume": 4400
+    },
+    {
+     "period": "202510",
+     "search_volume": 4400
+    },
+    {
+     "period": "202511",
+     "search_volume": 3600
+    },
+    {
+     "period": "202512",
+     "search_volume": 2400
+    },
+    {
+     "period": "202601",
+     "search_volume": 3600
+    },
+    {
+     "period": "202602",
+     "search_volume": 3600
+    },
+    {
+     "period": "202603",
+     "search_volume": 3600
+    },
+    {
+     "period": "202604",
+     "search_volume": 2900
+    },
+    {
+     "period": "202605",
+     "search_volume": 2900
+    },
+    {
+     "period": "202606",
+     "search_volume": 2400
+    },
+    {
+     "period": "202607",
+     "search_volume": 2900
+    }
+   ],
+   "moyenne_12_mois": 3425,
+   "max": 4400,
+   "mois_max": [
+    "aout 2025",
+    "sept 2025",
+    "oct 2025"
+   ],
+   "min": 2400,
+   "mois_min": [
+    "dec 2025",
+    "juin 2026"
+   ],
+   "ratio_max_min": 1.83,
+   "indice_nov_dec_vs_moyenne": 0.88,
+   "total_12_mois": 41100
+  },
+  "cadeau naissance original": {
+   "volume_moyen_affiche": 1300,
+   "cpc_eur": 0.7,
+   "seo_difficulty": 12,
+   "intention": "Commercial",
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 2400
+    },
+    {
+     "period": "202510",
+     "search_volume": 1600
+    },
+    {
+     "period": "202511",
+     "search_volume": 1300
+    },
+    {
+     "period": "202512",
+     "search_volume": 1000
+    },
+    {
+     "period": "202601",
+     "search_volume": 1300
+    },
+    {
+     "period": "202602",
+     "search_volume": 1300
+    },
+    {
+     "period": "202603",
+     "search_volume": 1300
+    },
+    {
+     "period": "202604",
+     "search_volume": 1300
+    },
+    {
+     "period": "202605",
+     "search_volume": 1300
+    },
+    {
+     "period": "202606",
+     "search_volume": 1000
+    },
+    {
+     "period": "202607",
+     "search_volume": 1000
+    },
+    {
+     "period": "202608",
+     "search_volume": 1000
+    },
+    {
+     "period": "202609",
+     "search_volume": 1300
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 2400
+    },
+    {
+     "period": "202510",
+     "search_volume": 1600
+    },
+    {
+     "period": "202511",
+     "search_volume": 1300
+    },
+    {
+     "period": "202512",
+     "search_volume": 1000
+    },
+    {
+     "period": "202601",
+     "search_volume": 1300
+    },
+    {
+     "period": "202602",
+     "search_volume": 1300
+    },
+    {
+     "period": "202603",
+     "search_volume": 1300
+    },
+    {
+     "period": "202604",
+     "search_volume": 1300
+    },
+    {
+     "period": "202605",
+     "search_volume": 1300
+    },
+    {
+     "period": "202606",
+     "search_volume": 1000
+    },
+    {
+     "period": "202607",
+     "search_volume": 1000
+    },
+    {
+     "period": "202608",
+     "search_volume": 1000
+    }
+   ],
+   "moyenne_12_mois": 1317,
+   "max": 2400,
+   "mois_max": [
+    "sept 2025"
+   ],
+   "min": 1000,
+   "mois_min": [
+    "dec 2025",
+    "juin 2026",
+    "juil 2026",
+    "aout 2026"
+   ],
+   "ratio_max_min": 2.4,
+   "indice_nov_dec_vs_moyenne": 0.87,
+   "total_12_mois": 15800
+  },
+  "coffret naissance": {
+   "volume_moyen_affiche": 2900,
+   "cpc_eur": 0.48,
+   "seo_difficulty": 17,
+   "intention": "Transactional",
+   "serie_brute_13_points": [
+    {
+     "period": "202508",
+     "search_volume": 2900
+    },
+    {
+     "period": "202509",
+     "search_volume": 2900
+    },
+    {
+     "period": "202510",
+     "search_volume": 3600
+    },
+    {
+     "period": "202511",
+     "search_volume": 3600
+    },
+    {
+     "period": "202512",
+     "search_volume": 2900
+    },
+    {
+     "period": "202601",
+     "search_volume": 3600
+    },
+    {
+     "period": "202602",
+     "search_volume": 2900
+    },
+    {
+     "period": "202603",
+     "search_volume": 3600
+    },
+    {
+     "period": "202604",
+     "search_volume": 2900
+    },
+    {
+     "period": "202605",
+     "search_volume": 2900
+    },
+    {
+     "period": "202606",
+     "search_volume": 2900
+    },
+    {
+     "period": "202607",
+     "search_volume": 2900
+    },
+    {
+     "period": "202608",
+     "search_volume": 2900
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202508",
+     "search_volume": 2900
+    },
+    {
+     "period": "202509",
+     "search_volume": 2900
+    },
+    {
+     "period": "202510",
+     "search_volume": 3600
+    },
+    {
+     "period": "202511",
+     "search_volume": 3600
+    },
+    {
+     "period": "202512",
+     "search_volume": 2900
+    },
+    {
+     "period": "202601",
+     "search_volume": 3600
+    },
+    {
+     "period": "202602",
+     "search_volume": 2900
+    },
+    {
+     "period": "202603",
+     "search_volume": 3600
+    },
+    {
+     "period": "202604",
+     "search_volume": 2900
+    },
+    {
+     "period": "202605",
+     "search_volume": 2900
+    },
+    {
+     "period": "202606",
+     "search_volume": 2900
+    },
+    {
+     "period": "202607",
+     "search_volume": 2900
+    }
+   ],
+   "moyenne_12_mois": 3133,
+   "max": 3600,
+   "mois_max": [
+    "oct 2025",
+    "nov 2025",
+    "janv 2026",
+    "mars 2026"
+   ],
+   "min": 2900,
+   "mois_min": [
+    "aout 2025",
+    "sept 2025",
+    "dec 2025",
+    "fevr 2026",
+    "avr 2026",
+    "mai 2026",
+    "juin 2026",
+    "juil 2026"
+   ],
+   "ratio_max_min": 1.24,
+   "indice_nov_dec_vs_moyenne": 1.04,
+   "total_12_mois": 37600
+  },
+  "coffret cadeau naissance": {
+   "volume_moyen_affiche": 720,
+   "cpc_eur": 0.49,
+   "seo_difficulty": 16,
+   "intention": "Transactional",
+   "serie_brute_13_points": [
+    {
+     "period": "202508",
+     "search_volume": 720
+    },
+    {
+     "period": "202509",
+     "search_volume": 720
+    },
+    {
+     "period": "202510",
+     "search_volume": 720
+    },
+    {
+     "period": "202511",
+     "search_volume": 720
+    },
+    {
+     "period": "202512",
+     "search_volume": 590
+    },
+    {
+     "period": "202601",
+     "search_volume": 590
+    },
+    {
+     "period": "202602",
+     "search_volume": 880
+    },
+    {
+     "period": "202603",
+     "search_volume": 880
+    },
+    {
+     "period": "202604",
+     "search_volume": 720
+    },
+    {
+     "period": "202605",
+     "search_volume": 720
+    },
+    {
+     "period": "202606",
+     "search_volume": 720
+    },
+    {
+     "period": "202607",
+     "search_volume": 590
+    },
+    {
+     "period": "202608",
+     "search_volume": 720
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202508",
+     "search_volume": 720
+    },
+    {
+     "period": "202509",
+     "search_volume": 720
+    },
+    {
+     "period": "202510",
+     "search_volume": 720
+    },
+    {
+     "period": "202511",
+     "search_volume": 720
+    },
+    {
+     "period": "202512",
+     "search_volume": 590
+    },
+    {
+     "period": "202601",
+     "search_volume": 590
+    },
+    {
+     "period": "202602",
+     "search_volume": 880
+    },
+    {
+     "period": "202603",
+     "search_volume": 880
+    },
+    {
+     "period": "202604",
+     "search_volume": 720
+    },
+    {
+     "period": "202605",
+     "search_volume": 720
+    },
+    {
+     "period": "202606",
+     "search_volume": 720
+    },
+    {
+     "period": "202607",
+     "search_volume": 590
+    }
+   ],
+   "moyenne_12_mois": 714,
+   "max": 880,
+   "mois_max": [
+    "fevr 2026",
+    "mars 2026"
+   ],
+   "min": 590,
+   "mois_min": [
+    "dec 2025",
+    "janv 2026",
+    "juil 2026"
+   ],
+   "ratio_max_min": 1.49,
+   "indice_nov_dec_vs_moyenne": 0.92,
+   "total_12_mois": 8570
+  },
+  "plaid bebe": {
+   "volume_moyen_affiche": 1600,
+   "cpc_eur": 0.32,
+   "seo_difficulty": 20,
+   "intention": "Transactional",
+   "serie_brute_13_points": [
+    {
+     "period": "202509",
+     "search_volume": 1600
+    },
+    {
+     "period": "202510",
+     "search_volume": 1600
+    },
+    {
+     "period": "202511",
+     "search_volume": 1900
+    },
+    {
+     "period": "202512",
+     "search_volume": 1300
+    },
+    {
+     "period": "202601",
+     "search_volume": 1900
+    },
+    {
+     "period": "202602",
+     "search_volume": 1600
+    },
+    {
+     "period": "202603",
+     "search_volume": 1900
+    },
+    {
+     "period": "202604",
+     "search_volume": 1600
+    },
+    {
+     "period": "202605",
+     "search_volume": 1600
+    },
+    {
+     "period": "202606",
+     "search_volume": 1300
+    },
+    {
+     "period": "202607",
+     "search_volume": 1600
+    },
+    {
+     "period": "202608",
+     "search_volume": 1600
+    },
+    {
+     "period": "202609",
+     "search_volume": 1600
+    }
+   ],
+   "mois_reels": [
+    {
+     "period": "202509",
+     "search_volume": 1600
+    },
+    {
+     "period": "202510",
+     "search_volume": 1600
+    },
+    {
+     "period": "202511",
+     "search_volume": 1900
+    },
+    {
+     "period": "202512",
+     "search_volume": 1300
+    },
+    {
+     "period": "202601",
+     "search_volume": 1900
+    },
+    {
+     "period": "202602",
+     "search_volume": 1600
+    },
+    {
+     "period": "202603",
+     "search_volume": 1900
+    },
+    {
+     "period": "202604",
+     "search_volume": 1600
+    },
+    {
+     "period": "202605",
+     "search_volume": 1600
+    },
+    {
+     "period": "202606",
+     "search_volume": 1300
+    },
+    {
+     "period": "202607",
+     "search_volume": 1600
+    },
+    {
+     "period": "202608",
+     "search_volume": 1600
+    }
+   ],
+   "moyenne_12_mois": 1625,
+   "max": 1900,
+   "mois_max": [
+    "nov 2025",
+    "janv 2026",
+    "mars 2026"
+   ],
+   "min": 1300,
+   "mois_min": [
+    "dec 2025",
+    "juin 2026"
+   ],
+   "ratio_max_min": 1.46,
+   "indice_nov_dec_vs_moyenne": 0.98,
+   "total_12_mois": 19500
+  }
+ }
+}

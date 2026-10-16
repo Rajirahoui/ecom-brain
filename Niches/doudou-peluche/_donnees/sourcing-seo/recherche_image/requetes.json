@@ -1,0 +1,302 @@
+[
+ {
+  "animal": "chat",
+  "format": "doudou plat",
+  "titre": "Doudou plat chat - GABIN",
+  "boutique": "monamidoudou.com",
+  "rang": 4,
+  "url": "https://monamidoudou.com/products/doudou-plat-chat-gabin",
+  "image": "https://cdn.shopify.com/s/files/1/0789/7094/5880/files/S8cda217a80e44a14bc69dd95b0f22748c.webp?v=1762963585",
+  "id": "q01"
+ },
+ {
+  "animal": "chat",
+  "format": "peluche",
+  "titre": "Peluche chat squishmallow bicolore content",
+  "boutique": "lacompagniedelapeluche.com",
+  "rang": 6,
+  "url": "https://lacompagniedelapeluche.com/products/peluche-chat-squishmallow-bicolore-content",
+  "image": "https://cdn.shopify.com/s/files/1/0654/5879/8823/files/peluche-chat-squishmallow-bicolore-content.png?v=1780740130",
+  "id": "q02"
+ },
+ {
+  "animal": "chien",
+  "format": "peluche",
+  "titre": "Ma peluche Chien Hector",
+  "boutique": "la-pelucherie.com",
+  "rang": 3,
+  "url": "https://la-pelucherie.com/products/peluche-chien-shar-pei",
+  "image": "https://cdn.shopify.com/s/files/1/1200/9826/files/8252265287.png?v=1785878542",
+  "id": "q03"
+ },
+ {
+  "animal": "dinosaure",
+  "format": "doudou plat",
+  "titre": "Doudou dinosaure plat violet jaune - Nicotoy",
+  "boutique": "touslesdoudous.com",
+  "rang": 8,
+  "url": "https://touslesdoudous.com/products/doudou-dinosaure-plat-violet-jaune-nicotoy",
+  "image": "https://cdn.shopify.com/s/files/1/0944/6712/9683/files/1255280bis.jpg?v=1748002088",
+  "id": "q04"
+ },
+ {
+  "animal": "dinosaure",
+  "format": "peluche",
+  "titre": "Peluche dinosaure mignon et coloré",
+  "boutique": "lacompagniedelapeluche.com",
+  "rang": 14,
+  "url": "https://lacompagniedelapeluche.com/products/peluche-dinosaure-mignon-et-colore",
+  "image": "https://cdn.shopify.com/s/files/1/0654/5879/8823/files/peluche-dinosaure-mignon-et-colore-52242041602394.jpg?v=1730261151",
+  "id": "q05"
+ },
+ {
+  "animal": "koala",
+  "format": "peluche",
+  "titre": "Peluche koala respirante et lumineuse pour apaiser bébé",
+  "boutique": "millepeluches.fr",
+  "rang": 2,
+  "url": "https://millepeluches.fr/products/peluche-koala-respirante-lumineuse-apaiser-bebe",
+  "image": "https://cdn.shopify.com/s/files/1/0984/4093/7811/files/IMG_1100x1100_280925_peluche_koala_respirante_lumineuse_apaiser_bebe6.jpg?v=1759083176",
+  "id": "q06"
+ },
+ {
+  "animal": "lapin",
+  "format": "doudou (forme non dite)",
+  "titre": "Doudou lapin gaze de coton bleu",
+  "boutique": "creafabrik.fr",
+  "rang": 1,
+  "url": "https://creafabrik.fr/products/doudou-lapin-gaze-de-coton",
+  "image": "https://cdn.shopify.com/s/files/1/0949/2466/9253/files/74B535BD-F0CF-410E-879D-2761AB8095FC.png?v=1783776016",
+  "id": "q07"
+ },
+ {
+  "animal": "lapin",
+  "format": "peluche",
+  "titre": "Ma peluche Lapin Léon",
+  "boutique": "la-pelucherie.com",
+  "rang": 1,
+  "url": "https://la-pelucherie.com/products/peluche-lapin",
+  "image": "https://cdn.shopify.com/s/files/1/1200/9826/files/8729794695.png?v=1785878560",
+  "id": "q08"
+ },
+ {
+  "animal": "lapin",
+  "format": "doudou lange",
+  "titre": "Doudou lapin Personnalisable · Lange biches et renards",
+  "boutique": "llooni.fr",
+  "rang": 1,
+  "url": "https://llooni.fr/products/doudou-lange-lapin-personnalise-blanc-imprime-biches-renards",
+  "image": "https://cdn.shopify.com/s/files/1/0618/4543/8661/files/LLOONI_LANGE_BICHES.png?v=1764163998",
+  "id": "q09"
+ },
+ {
+  "animal": "lion",
+  "format": "doudou plat",
+  "titre": "Doudou Lion Personnalisé Fait Main",
+  "boutique": "doudou-fait-main.fr",
+  "rang": 16,
+  "url": "https://doudou-fait-main.fr/products/doudou-lion",
+  "image": "https://cdn.shopify.com/s/files/1/0956/9111/2772/files/Doudoulion2.jpg?v=1774809592",
+  "id": "q10"
+ },
+ {
+  "animal": "loutre",
+  "format": "doudou plat",
+  "titre": "Lola la Loutre - Doudou loutre Personnalisable",
+  "boutique": "maisonsyann.fr",
+  "rang": 2,
+  "url": "https://maisonsyann.fr/products/lola-la-loutre-minky-cafe-p-tit-coeur-doudou-ultradoux-personnalisable",
+  "image": "https://cdn.shopify.com/s/files/1/0863/2654/2685/files/Gemini_Generated_Image_qvu0aqvu0aqvu0aq.png?v=1775579162",
+  "id": "q11"
+ },
+ {
+  "animal": "mouton",
+  "format": "peluche",
+  "titre": "Peluche Melchior Le Mouton à Nez Noir",
+  "boutique": "pamplemoussepeluches.com",
+  "rang": 12,
+  "url": "https://pamplemoussepeluches.com/products/nez-noir-mouton",
+  "image": "https://cdn.shopify.com/s/files/1/0565/1395/3979/files/mouton_face.jpg?v=1762934167",
+  "id": "q12"
+ },
+ {
+  "animal": "mouton",
+  "format": "doudou (forme non dite)",
+  "titre": "Doudou Mouton teddy beige",
+  "boutique": "carotteetcie.com",
+  "rang": 17,
+  "url": "https://carotteetcie.com/products/doudou-mouton-teddy-beige-coton-bio",
+  "image": "https://cdn.shopify.com/s/files/1/0656/1972/2505/files/doudou-mouton-blanc-teddy-beige-carotteetcie.png?v=1774356209",
+  "id": "q13"
+ },
+ {
+  "animal": "oie",
+  "format": "doudou plat",
+  "titre": "Doudou oie bébé - GEORGIA",
+  "boutique": "monamidoudou.com",
+  "rang": 1,
+  "url": "https://monamidoudou.com/products/doudou-oie-georgia-doudou-plat-doudou-attache-tetine",
+  "image": "https://cdn.shopify.com/s/files/1/0789/7094/5880/files/WhatsApp_Image_2026-05-19_at_12.32.08.jpg?v=1779186803",
+  "id": "q14"
+ },
+ {
+  "animal": "oie",
+  "format": "doudou (forme non dite)",
+  "titre": "Doudou Astrid l'Oie",
+  "boutique": "pamplemoussepeluches.com",
+  "rang": 1,
+  "url": "https://pamplemoussepeluches.com/products/doudou-astrid-oie",
+  "image": "https://cdn.shopify.com/s/files/1/0565/1395/3979/products/doudou-oie-blanc-fausse-fourrure-Astrid-pamplemousse-peluches-vue-01.jpg?v=1634217725",
+  "id": "q15"
+ },
+ {
+  "animal": "ours",
+  "format": "peluche",
+  "titre": "Petit ourson thérapeutique - Béké-Moka- E",
+  "boutique": "bekebobo.fr",
+  "rang": 1,
+  "url": "https://bekebobo.fr/products/petit-ourson-therapeutique-beke-moka",
+  "image": "https://cdn.shopify.com/s/files/1/0737/0139/2641/files/bekebobo_beke-moka_ee176668-9228-42f0-94bf-b15ac2b7af6d.jpg?v=1736889669",
+  "id": "q16"
+ },
+ {
+  "animal": "ours",
+  "format": "doudou plat",
+  "titre": "Doudou ours plat jaune pâle - Tex Baby",
+  "boutique": "touslesdoudous.com",
+  "rang": 5,
+  "url": "https://touslesdoudous.com/products/doudou-ours-plat-jaune-pale-tex-baby",
+  "image": "https://cdn.shopify.com/s/files/1/0944/6712/9683/files/Image_HEIF_12.jpg?v=1766749448",
+  "id": "q17"
+ },
+ {
+  "animal": "panda",
+  "format": "doudou (forme non dite)",
+  "titre": "Doudou Panda en double gaze vert eucalyptus personnalisable",
+  "boutique": "carotteetcie.com",
+  "rang": 1,
+  "url": "https://carotteetcie.com/products/doudou-panda-double-gaze-coton-bio-vert-eucalyptus-personnalisable",
+  "image": "https://cdn.shopify.com/s/files/1/0656/1972/2505/files/doudou-panda-gaze-coton-vert-eucalyptus-carotteetcie.png?v=1774355944",
+  "id": "q18"
+ },
+ {
+  "animal": "panda",
+  "format": "peluche",
+  "titre": "Peluche Panda Roux Réaliste",
+  "boutique": "pelucheanimaux.fr",
+  "rang": 6,
+  "url": "https://pelucheanimaux.fr/products/peluche-panda-roux-realiste",
+  "image": "https://cdn.shopify.com/s/files/1/1002/2109/2188/files/peluche_panda_roux_r_aliste.png?v=1775143809",
+  "id": "q19"
+ },
+ {
+  "animal": "renard",
+  "format": "doudou lange",
+  "titre": "Doudou Renard Roux Personnalisable",
+  "boutique": "doudou-fait-main.fr",
+  "rang": 2,
+  "url": "https://doudou-fait-main.fr/products/doudou-renard-personnalisable-lange",
+  "image": "https://cdn.shopify.com/s/files/1/0956/9111/2772/files/Doudous_renards.jpg?v=1778691082",
+  "id": "q20"
+ },
+ {
+  "animal": "renard",
+  "format": "doudou plat",
+  "titre": "Edgard - Doudou renard personnalisé",
+  "boutique": "maisonsyann.fr",
+  "rang": 6,
+  "url": "https://maisonsyann.fr/products/edgard-doudou-renard-ultradoux-animaux-foret",
+  "image": "https://cdn.shopify.com/s/files/1/0863/2654/2685/files/doudou-plat-renard-bebe-camel.jpg?v=1760116024",
+  "id": "q21"
+ },
+ {
+  "animal": "singe",
+  "format": "peluche",
+  "titre": "Peluche Singe Grand Bras",
+  "boutique": "pelucheanimaux.fr",
+  "rang": 7,
+  "url": "https://pelucheanimaux.fr/products/peluche-singe-grand-bras",
+  "image": "https://cdn.shopify.com/s/files/1/1002/2109/2188/files/peluche_singe_grand_bras.png?v=1774724498",
+  "id": "q22"
+ },
+ {
+  "animal": "singe",
+  "format": "doudou plat",
+  "titre": "Doudou Singe en double gaze de coton rouge terracotta personnalisable",
+  "boutique": "carotteetcie.com",
+  "rang": 18,
+  "url": "https://carotteetcie.com/products/doudou-plat-singe-rouge",
+  "image": "https://cdn.shopify.com/s/files/1/0656/1972/2505/files/doudou-singe-gaze-coton-rouge-terracottta-carotteetcie.png?v=1781007212",
+  "id": "q23"
+ },
+ {
+  "animal": "souris",
+  "format": "doudou plat",
+  "titre": "Doudou souris plat rose - Tex Baby",
+  "boutique": "touslesdoudous.com",
+  "rang": 4,
+  "url": "https://touslesdoudous.com/products/doudou-souris-plat-rose-tex-baby",
+  "image": "https://cdn.shopify.com/s/files/1/0944/6712/9683/files/ImageHEIF_4.jpg?v=1763483702",
+  "id": "q24"
+ },
+ {
+  "animal": "tortue",
+  "format": "peluche",
+  "titre": "Ma peluche Tortue Rosalie",
+  "boutique": "la-pelucherie.com",
+  "rang": 10,
+  "url": "https://la-pelucherie.com/products/peluche-tortue",
+  "image": "https://cdn.shopify.com/s/files/1/1200/9826/files/1431119855719.png?v=1785878582",
+  "id": "q25"
+ },
+ {
+  "animal": "vache",
+  "format": "doudou plat",
+  "titre": "Eva la vache - Doudou vache personnalisable",
+  "boutique": "maisonsyann.fr",
+  "rang": 12,
+  "url": "https://maisonsyann.fr/products/eva-la-vache-doudou-ultradoux-minky-peche-vichy-petits-carreaux",
+  "image": "https://cdn.shopify.com/s/files/1/0863/2654/2685/files/doudou-plat-vache-peche.jpg?v=1760168548",
+  "id": "q26"
+ },
+ {
+  "animal": "vache",
+  "format": "peluche",
+  "titre": "Peluche vache Lola - Noukie's - 16 cm",
+  "boutique": "touslesdoudous.com",
+  "rang": 18,
+  "url": "https://touslesdoudous.com/products/peluche-vache-lola-noukies-16-cm",
+  "image": "https://cdn.shopify.com/s/files/1/0944/6712/9683/files/ImageHEIF_20bdec83-e099-4f01-a528-6691dd63217b.heic?v=1763317341",
+  "id": "q27"
+ },
+ {
+  "animal": "éléphant",
+  "format": "peluche",
+  "titre": "Peluche| Éléphant Cache-Cache",
+  "boutique": "creationbebe-maman.com",
+  "rang": 1,
+  "url": "https://creationbebe-maman.com/products/peluche-elephant-cache-cache",
+  "image": "https://cdn.shopify.com/s/files/1/0699/6705/3044/files/peluche-_l_phant-cache-cache-rigolo.jpg?v=1791493483",
+  "id": "q28"
+ },
+ {
+  "animal": "autre",
+  "format": "doudou plat",
+  "titre": "Mon doudou personnalisé",
+  "boutique": "doudou-fait-main.fr",
+  "rang": 1,
+  "url": "https://doudou-fait-main.fr/products/doudou-personnalise",
+  "image": "https://cdn.shopify.com/s/files/1/0956/9111/2772/files/image_doudou_personnalisable.png?v=1768296145",
+  "id": "q29"
+ },
+ {
+  "animal": "autre",
+  "format": "doudou plat",
+  "titre": "Doudou Plat Grenouille vert menthe – Doudou Naissance Motif Petites Grenouilles",
+  "boutique": "chtitdoudou.com",
+  "rang": 3,
+  "url": "https://chtitdoudou.com/products/doudou-plat-grenouille-vert-menthe-bebe",
+  "image": "https://cdn.shopify.com/s/files/1/0804/4524/3720/files/doudou-plat-grenouille-vert-menthe-bebe-motif-grenouilles.jpg?v=1787647678",
+  "id": "q30"
+ }
+]

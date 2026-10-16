@@ -1,0 +1,475 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Accueil-mobile.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "title": "Accueil mobile · bleu ciel",
+      "w": 390,
+      "x": 4560,
+      "y": 0
+    },
+    "Accueil-rose.dc.html": {
+      "expand": "fill",
+      "h": 5600,
+      "title": "Accueil · crème rose poudré",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "Accueil-sauge.dc.html": {
+      "expand": "fill",
+      "h": 5600,
+      "title": "Accueil · crème sable sauge",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "Fiche-mobile.dc.html": {
+      "expand": "fill",
+      "h": 5600,
+      "is_interactive": true,
+      "title": "Fiche produit mobile · bleu ciel",
+      "w": 390,
+      "x": 1520,
+      "y": 5720
+    },
+    "Fiche.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Fiche produit · bleu ciel",
+      "w": 1440,
+      "x": 0,
+      "y": 5720
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 5600,
+      "title": "Accueil · crème et bleu ciel",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "AccueilV2Mobile.dc.html": {
+      "x": 0,
+      "y": 11500,
+      "w": 390,
+      "h": 7189,
+      "title": "v2 mobile · Accueil",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "FicheV2Mobile.dc.html": {
+      "x": 450,
+      "y": 11500,
+      "w": 390,
+      "h": 5512,
+      "title": "v2 mobile · Fiche produit",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionV2Mobile.dc.html": {
+      "x": 900,
+      "y": 11500,
+      "w": 390,
+      "h": 4655,
+      "title": "v2 mobile · Collection : doudou bébé",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionPersoV2Mobile.dc.html": {
+      "x": 1350,
+      "y": 11500,
+      "w": 390,
+      "h": 3394,
+      "title": "v2 mobile · Collection : doudou personnalisé",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionLapinV2Mobile.dc.html": {
+      "x": 1800,
+      "y": 11500,
+      "w": 390,
+      "h": 3369,
+      "title": "v2 mobile · Collection : doudou lapin",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionOursV2Mobile.dc.html": {
+      "x": 2250,
+      "y": 11500,
+      "w": 390,
+      "h": 3197,
+      "title": "v2 mobile · Collection : ours en peluche",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionPlatsV2Mobile.dc.html": {
+      "x": 2700,
+      "y": 11500,
+      "w": 390,
+      "h": 3135,
+      "title": "v2 mobile · Collection : doudou plat",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionCadeauV2Mobile.dc.html": {
+      "x": 3150,
+      "y": 11500,
+      "w": 390,
+      "h": 3953,
+      "title": "v2 mobile · Collection : cadeau de naissance",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionGarconV2Mobile.dc.html": {
+      "x": 3600,
+      "y": 11500,
+      "w": 390,
+      "h": 3242,
+      "title": "v2 mobile · Collection : cadeau naissance garçon",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CoffretV2Mobile.dc.html": {
+      "x": 4050,
+      "y": 11500,
+      "w": 390,
+      "h": 3931,
+      "title": "v2 mobile · Coffret naissance",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "SecuriteV2Mobile.dc.html": {
+      "x": 4500,
+      "y": 11500,
+      "w": 390,
+      "h": 3403,
+      "title": "v2 mobile · Sécurité",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AideV2Mobile.dc.html": {
+      "x": 4950,
+      "y": 11500,
+      "w": 390,
+      "h": 2257,
+      "title": "v2 mobile · Aide",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "GuideV2Mobile.dc.html": {
+      "x": 5400,
+      "y": 11500,
+      "w": 390,
+      "h": 3071,
+      "title": "v2 mobile · Guide",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PanierV2Mobile.dc.html": {
+      "x": 5850,
+      "y": 11500,
+      "w": 390,
+      "h": 1880,
+      "title": "v2 mobile · Panier",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PersoV2Mobile.dc.html": {
+      "x": 6300,
+      "y": 11500,
+      "w": 390,
+      "h": 2993,
+      "title": "v2 mobile · Fiche personnalisée",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogV2Mobile.dc.html": {
+      "x": 6750,
+      "y": 11500,
+      "w": 390,
+      "h": 3351,
+      "title": "v2 mobile · Conseils",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "RechercheV2Mobile.dc.html": {
+      "x": 7200,
+      "y": 11500,
+      "w": 390,
+      "h": 1480,
+      "title": "v2 mobile · Recherche",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "LegalV2Mobile.dc.html": {
+      "x": 7650,
+      "y": 11500,
+      "w": 390,
+      "h": 1411,
+      "title": "v2 mobile · Pages légales",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Page404V2Mobile.dc.html": {
+      "x": 8100,
+      "y": 11500,
+      "w": 390,
+      "h": 1129,
+      "title": "v2 mobile · 404",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "MotDePasseV2Mobile.dc.html": {
+      "x": 8550,
+      "y": 11500,
+      "w": 390,
+      "h": 1007,
+      "title": "v2 mobile · Mot de passe",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AccueilV2.dc.html": {
+      "x": 0,
+      "y": 18949,
+      "w": 1440,
+      "h": 6159,
+      "title": "v2 ordinateur · Accueil",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "FicheV2.dc.html": {
+      "x": 1520,
+      "y": 18949,
+      "w": 1440,
+      "h": 4279,
+      "title": "v2 ordinateur · Fiche produit",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionV2.dc.html": {
+      "x": 3040,
+      "y": 18949,
+      "w": 1440,
+      "h": 3950,
+      "title": "v2 ordinateur · Collection : doudou bébé",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionPersoV2.dc.html": {
+      "x": 4560,
+      "y": 18949,
+      "w": 1440,
+      "h": 2917,
+      "title": "v2 ordinateur · Collection : doudou personnalisé",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionLapinV2.dc.html": {
+      "x": 0,
+      "y": 25308,
+      "w": 1440,
+      "h": 2962,
+      "title": "v2 ordinateur · Collection : doudou lapin",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionOursV2.dc.html": {
+      "x": 1520,
+      "y": 25308,
+      "w": 1440,
+      "h": 2859,
+      "title": "v2 ordinateur · Collection : ours en peluche",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionPlatsV2.dc.html": {
+      "x": 3040,
+      "y": 25308,
+      "w": 1440,
+      "h": 2706,
+      "title": "v2 ordinateur · Collection : doudou plat",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionCadeauV2.dc.html": {
+      "x": 4560,
+      "y": 25308,
+      "w": 1440,
+      "h": 3658,
+      "title": "v2 ordinateur · Collection : cadeau de naissance",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CollectionGarconV2.dc.html": {
+      "x": 0,
+      "y": 29166,
+      "w": 1440,
+      "h": 2829,
+      "title": "v2 ordinateur · Collection : cadeau naissance garçon",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CoffretV2.dc.html": {
+      "x": 1520,
+      "y": 29166,
+      "w": 1440,
+      "h": 3393,
+      "title": "v2 ordinateur · Coffret naissance",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "SecuriteV2.dc.html": {
+      "x": 3040,
+      "y": 29166,
+      "w": 1440,
+      "h": 2890,
+      "title": "v2 ordinateur · Sécurité",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AideV2.dc.html": {
+      "x": 4560,
+      "y": 29166,
+      "w": 1440,
+      "h": 2373,
+      "title": "v2 ordinateur · Aide",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "GuideV2.dc.html": {
+      "x": 0,
+      "y": 32759,
+      "w": 1440,
+      "h": 3148,
+      "title": "v2 ordinateur · Guide",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PanierV2.dc.html": {
+      "x": 1520,
+      "y": 32759,
+      "w": 1440,
+      "h": 1320,
+      "title": "v2 ordinateur · Panier",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PersoV2.dc.html": {
+      "x": 3040,
+      "y": 32759,
+      "w": 1440,
+      "h": 2411,
+      "title": "v2 ordinateur · Fiche personnalisée",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogV2.dc.html": {
+      "x": 4560,
+      "y": 32759,
+      "w": 1440,
+      "h": 1911,
+      "title": "v2 ordinateur · Conseils",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "RechercheV2.dc.html": {
+      "x": 0,
+      "y": 36107,
+      "w": 1440,
+      "h": 1385,
+      "title": "v2 ordinateur · Recherche",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "LegalV2.dc.html": {
+      "x": 1520,
+      "y": 36107,
+      "w": 1440,
+      "h": 1377,
+      "title": "v2 ordinateur · Pages légales",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Page404V2.dc.html": {
+      "x": 3040,
+      "y": 36107,
+      "w": 1440,
+      "h": 1202,
+      "title": "v2 ordinateur · 404",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "MotDePasseV2.dc.html": {
+      "x": 4560,
+      "y": 36107,
+      "w": 1440,
+      "h": 940,
+      "title": "v2 ordinateur · Mot de passe",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-10-11T12:00:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "AccueilV2Mobile.dc.html",
+    "FicheV2Mobile.dc.html",
+    "CollectionV2Mobile.dc.html",
+    "CollectionPersoV2Mobile.dc.html",
+    "CollectionLapinV2Mobile.dc.html",
+    "CollectionOursV2Mobile.dc.html",
+    "CollectionPlatsV2Mobile.dc.html",
+    "CollectionCadeauV2Mobile.dc.html",
+    "CollectionGarconV2Mobile.dc.html",
+    "CoffretV2Mobile.dc.html",
+    "SecuriteV2Mobile.dc.html",
+    "AideV2Mobile.dc.html",
+    "GuideV2Mobile.dc.html",
+    "PanierV2Mobile.dc.html",
+    "PersoV2Mobile.dc.html",
+    "BlogV2Mobile.dc.html",
+    "RechercheV2Mobile.dc.html",
+    "LegalV2Mobile.dc.html",
+    "Page404V2Mobile.dc.html",
+    "MotDePasseV2Mobile.dc.html",
+    "AccueilV2.dc.html",
+    "FicheV2.dc.html",
+    "CollectionV2.dc.html",
+    "CollectionPersoV2.dc.html",
+    "CollectionLapinV2.dc.html",
+    "CollectionOursV2.dc.html",
+    "CollectionPlatsV2.dc.html",
+    "CollectionCadeauV2.dc.html",
+    "CollectionGarconV2.dc.html",
+    "CoffretV2.dc.html",
+    "SecuriteV2.dc.html",
+    "AideV2.dc.html",
+    "GuideV2.dc.html",
+    "PanierV2.dc.html",
+    "PersoV2.dc.html",
+    "BlogV2.dc.html",
+    "RechercheV2.dc.html",
+    "LegalV2.dc.html",
+    "Page404V2.dc.html",
+    "MotDePasseV2.dc.html",
+    "Main.dc.html",
+    "Accueil-sauge.dc.html",
+    "Accueil-rose.dc.html",
+    "Accueil-mobile.dc.html",
+    "Fiche.dc.html",
+    "Fiche-mobile.dc.html"
+  ],
+  "pages": [],
+  "title": "Calinuage maquette"
+}

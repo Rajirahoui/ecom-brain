@@ -1,0 +1,3070 @@
+{
+ "date": "2026-10-16",
+ "methode": "Tri à l'œil des vignettes des 25 requêtes par image (q01 à q25), puis lecture des fiches dans le Chrome du port 9223, une fiche à la fois, au moins 35 s d'écart, données lues dans window._d_c_ (prix par variante, stock, port, délai) et description longue sur pdp.aliexpress-media.com. Aucun captcha rencontré. Port : montant affiché par AliExpress pour une commande seule, compté à 0 quand l'article dépasse seul le seuil de gratuité de 10 €.",
+ "prix_vente_vises": {
+  "doudou plat": 19.9,
+  "peluche": 24.9,
+  "doudou lange": 29.9
+ },
+ "seuil_coefficient": 2.5,
+ "emplacements": {
+  "L1": {
+   "animal": "lapin",
+   "format": "doudou plat",
+   "couleur": "crème",
+   "requete": "lapin doudou / doudou plat lapin",
+   "candidats": [
+    {
+     "id": "1005005829547122",
+     "url": "https://fr.aliexpress.com/item/1005005829547122.html",
+     "titre": "Nouveau Design de mode nouveau-né bébé couverture coton mousseline impression chat visage salive serviette pour enfants enfants sommeil réconfortant écharpe",
+     "disponible_fr": "oui",
+     "boutique": "Shop1102539083 Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102839440",
+     "boutique_avis_positifs_pct": "97.4",
+     "boutique_ventes_180j": "8,000+",
+     "note": "4.9",
+     "avis": 19,
+     "ventes": "429 vendus",
+     "variante_retenue": "White",
+     "prix_achat": 4.49,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 6.48,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 3.07,
+     "variantes": [
+      {
+       "variante": "Couleur=Floral",
+       "prix": "4,29€",
+       "stock": 997
+      },
+      {
+       "variante": "Couleur=Dandelion",
+       "prix": "4,59€",
+       "stock": 998
+      },
+      {
+       "variante": "Couleur=Multifloral",
+       "prix": "4,69€",
+       "stock": 999
+      },
+      {
+       "variante": "Couleur=Grey rainbow",
+       "prix": "4,59€",
+       "stock": 996
+      },
+      {
+       "variante": "Couleur=Yellow flower",
+       "prix": "4,69€",
+       "stock": 999
+      },
+      {
+       "variante": "Couleur=White",
+       "prix": "4,49€",
+       "stock": 994
+      },
+      {
+       "variante": "Couleur=White rainbow",
+       "prix": "4,59€",
+       "stock": 999
+      },
+      {
+       "variante": "Couleur=Double bear",
+       "prix": "4,59€",
+       "stock": 998
+      },
+      {
+       "variante": "Couleur=Single bear",
+       "prix": "4,59€",
+       "stock": 998
+      },
+      {
+       "variante": "Couleur=Leopard",
+       "prix": "4,49€",
+       "stock": 997
+      },
+      {
+       "variante": "Couleur=Bear head",
+       "prix": "4,59€",
+       "stock": 998
+      }
+     ],
+     "coloris": [
+      "Leopard",
+      "Floral",
+      "Grey rainbow",
+      "White rainbow",
+      "Bear head",
+      "Double bear",
+      "White",
+      "Yellow flower",
+      "Multifloral",
+      "Dandelion",
+      "Single bear"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-10 j (23 oct. - 26 oct.), depuis China",
+     "taille": "30 x 30 cm (description)",
+     "matiere": "coton mousseline (gaze)",
+     "mentions_age": "Tranche d'âge : 0-1 ans; Usage : Baby comforting scarf",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés (yeux fermés en fil)",
+     "personnes_sur_photos": "aucune",
+     "statut": "retenu",
+     "raison": "Archétype doudou plat lapin (tête brodée, quatre coins noués), gaze de coton, 0-1 an, 11 imprimés sur la même fiche. Coefficient 3,07 port compris. Réserve logistique : la vitrine de la boutique affiche « 0 article » depuis la France, la fiche reste achetable."
+    },
+    {
+     "id": "1005005249841617",
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "disponible_fr": "oui",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "boutique_avis_positifs_pct": "98.4",
+     "boutique_ventes_180j": "2,000+",
+     "note": "4.8",
+     "avis": 8,
+     "ventes": "185 vendus",
+     "variante_retenue": "A5",
+     "prix_achat": 11.79,
+     "port": 0.0,
+     "port_detail": "livraison gratuite",
+     "achat_plus_port": 11.79,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 1.69,
+     "variantes": [
+      {
+       "variante": "Couleur=A6",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A5",
+       "prix": "11,79€",
+       "stock": 50
+      },
+      {
+       "variante": "Couleur=A4",
+       "prix": "11,79€",
+       "stock": 46
+      },
+      {
+       "variante": "Couleur=A3",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L3",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=L2",
+       "prix": "11,79€",
+       "stock": 69
+      },
+      {
+       "variante": "Couleur=L1",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A7",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=P1",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L6",
+       "prix": "11,79€",
+       "stock": 63
+      },
+      {
+       "variante": "Couleur=L5",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=L4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P3",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=P2",
+       "prix": "11,79€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=A2",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=A1",
+       "prix": "11,79€",
+       "stock": 75
+      }
+     ],
+     "coloris": [
+      "A4",
+      "A5",
+      "A7",
+      "A6",
+      "A2",
+      "A3",
+      "A1",
+      "P3",
+      "L3",
+      "P4",
+      "L4",
+      "L1",
+      "L5",
+      "L6",
+      "L2",
+      "P2",
+      "P1"
+     ],
+     "livraison_fr": "Expédition standard AliExpress, 8-14 j (24 oct. - 30 oct.), depuis China",
+     "taille": "30 x 30 cm",
+     "matiere": "coton",
+     "mentions_age": "Tranche d'âge : 0-1 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Même archétype en 7 coloris unis (A5 beige = crème) mais prénom brodé inclus, aucune option sans nom : 11,79 € port gratuit, coefficient 1,69 à 19,90 € (passerait à 2,54 à 29,90 €)."
+    },
+    {
+     "id": "1005012679077210",
+     "url": "https://fr.aliexpress.com/item/1005012679077210.html",
+     "titre": "Couverture de confort en coton pour bébé toute l'année, respirante, avec coins noués, double couche, pour le voyage et la réconfortation",
+     "disponible_fr": "oui",
+     "boutique": "Oh Lovely Baby 79 Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1104115170",
+     "boutique_avis_positifs_pct": "83.7",
+     "boutique_ventes_180j": "1,000+",
+     "note": null,
+     "avis": 0,
+     "ventes": "1 vendus",
+     "variante_retenue": "Style6",
+     "prix_achat": 6.09,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 8.08,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 2.46,
+     "variantes": [
+      {
+       "variante": "Couleur=Style1",
+       "prix": "6,09€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Style10",
+       "prix": "6,09€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Style6",
+       "prix": "6,09€",
+       "stock": 1
+      },
+      {
+       "variante": "Couleur=Style7",
+       "prix": "6,19€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Style8",
+       "prix": "6,19€",
+       "stock": 2
+      },
+      {
+       "variante": "Couleur=Style9",
+       "prix": "6,19€",
+       "stock": 1
+      },
+      {
+       "variante": "Couleur=Style2",
+       "prix": "6,09€",
+       "stock": 2
+      },
+      {
+       "variante": "Couleur=Style3",
+       "prix": "6,09€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Style4",
+       "prix": "6,09€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Style5",
+       "prix": "6,19€",
+       "stock": 0
+      }
+     ],
+     "coloris": [
+      "Style2",
+      "Style1",
+      "Style3",
+      "Style4",
+      "Style5",
+      "Style6",
+      "Style7",
+      "Style8",
+      "Style9",
+      "Style10"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-10 j (23 oct. - 26 oct.), depuis China",
+     "taille": null,
+     "matiere": null,
+     "mentions_age": "Tranche d'âge : 0-1 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Copie du lapin imprimé de Shop1102539083 : stocks 0 à 2 par imprimé, boutique à 83,7 % d'avis positifs, 1 vente."
+    },
+    {
+     "id": "1005012666691731",
+     "url": "https://fr.aliexpress.com/item/1005012666691731.html",
+     "disponible_fr": "non : page « introuvable » depuis la France (relevé du 16/10/2026)",
+     "statut": "rejeté",
+     "raison": "Lapin imprimé en gaze vu en recherche : fiche introuvable depuis la France."
+    }
+   ]
+  },
+  "L2": {
+   "animal": "lapin",
+   "format": "doudou plat",
+   "couleur": "rose",
+   "requete": "doudou rose lapin",
+   "candidats": [
+    {
+     "id": "1005005249841617",
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "disponible_fr": "oui",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "boutique_avis_positifs_pct": "98.4",
+     "boutique_ventes_180j": "2,000+",
+     "note": "4.8",
+     "avis": 8,
+     "ventes": "185 vendus",
+     "variante_retenue": "A4",
+     "prix_achat": 11.79,
+     "port": 0.0,
+     "port_detail": "livraison gratuite",
+     "achat_plus_port": 11.79,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 1.69,
+     "variantes": [
+      {
+       "variante": "Couleur=A6",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A5",
+       "prix": "11,79€",
+       "stock": 50
+      },
+      {
+       "variante": "Couleur=A4",
+       "prix": "11,79€",
+       "stock": 46
+      },
+      {
+       "variante": "Couleur=A3",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L3",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=L2",
+       "prix": "11,79€",
+       "stock": 69
+      },
+      {
+       "variante": "Couleur=L1",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A7",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=P1",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L6",
+       "prix": "11,79€",
+       "stock": 63
+      },
+      {
+       "variante": "Couleur=L5",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=L4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P3",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=P2",
+       "prix": "11,79€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=A2",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=A1",
+       "prix": "11,79€",
+       "stock": 75
+      }
+     ],
+     "coloris": [
+      "A4",
+      "A5",
+      "A7",
+      "A6",
+      "A2",
+      "A3",
+      "A1",
+      "P3",
+      "L3",
+      "P4",
+      "L4",
+      "L1",
+      "L5",
+      "L6",
+      "L2",
+      "P2",
+      "P1"
+     ],
+     "livraison_fr": "Expédition standard AliExpress, 8-14 j (24 oct. - 30 oct.), depuis China",
+     "taille": "30 x 30 cm",
+     "matiere": "coton",
+     "mentions_age": "Tranche d'âge : 0-1 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Le seul lapin plat rose propre (A4 vieux rose, A7 rose poudré) : prénom brodé obligatoire, 11,79 € port gratuit, coefficient 1,69. Viable seulement à 29,90 € (2,54)."
+    },
+    {
+     "id": "1005013265385167",
+     "url": "https://fr.aliexpress.com/item/1005013265385167.html",
+     "disponible_fr": "non : page « introuvable » depuis la France (relevé du 16/10/2026)",
+     "statut": "rejeté",
+     "raison": "Lapin plat rose en gaze (11,89 €) : fiche introuvable depuis la France."
+    },
+    {
+     "id": "1005013171218878",
+     "url": "https://fr.aliexpress.com/item/1005013171218878.html",
+     "titre": "Couverture de sécurité en mousseline de coton pour bébé, couverture douce à motifs de dessins animés, linge à ramper pour nouveau-né, double gaze, serviette de réconfort mignonne, cadeau de naissance",
+     "disponible_fr": "oui",
+     "boutique": "Love Sweet Dream Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102126489",
+     "boutique_avis_positifs_pct": "93.0",
+     "boutique_ventes_180j": "300+",
+     "note": null,
+     "avis": 0,
+     "ventes": "1 vendus",
+     "variante_retenue": "Pink",
+     "prix_achat": 5.09,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 7.08,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 2.81,
+     "variantes": [
+      {
+       "variante": "Couleur=Cactus Bear",
+       "prix": "9,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Strawberry Flower",
+       "prix": "9,89€",
+       "stock": 4
+      },
+      {
+       "variante": "Couleur=Bear Dinosaur",
+       "prix": "9,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Cactus GLove",
+       "prix": "9,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Cactus",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Bear",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Balloon",
+       "prix": "5,09€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Strawberry",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Flower",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Pink",
+       "prix": "5,09€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Green Love",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Dinosaur",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Orange",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Pink Love",
+       "prix": "5,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Balloon Pink",
+       "prix": "9,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Orange Strawberry",
+       "prix": "9,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Pink Strawberry",
+       "prix": "9,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Orange PLove",
+       "prix": "9,69€",
+       "stock": 5
+      }
+     ],
+     "coloris": [
+      "Strawberry Flower",
+      "Bear",
+      "Cactus",
+      "Strawberry",
+      "Balloon",
+      "Pink",
+      "Flower",
+      "Dinosaur",
+      "Green Love",
+      "Pink Love",
+      "Orange",
+      "Orange Strawberry",
+      "Balloon Pink",
+      "Orange PLove",
+      "Pink Strawberry",
+      "Cactus Bear",
+      "Cactus GLove",
+      "Bear Dinosaur"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-10 j (23 oct. - 26 oct.), depuis China",
+     "taille": null,
+     "matiere": "Tissu",
+     "mentions_age": "Tranche d'âge : 1-3 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "aucun visage",
+     "personnes_sur_photos": "femme portant un bébé (photo principale 4), bébé (photo 3)",
+     "statut": "rejeté",
+     "raison": "Lange découpé en lapin sans tête ni visage (pas un doudou plat), femme sur une photo principale, 1 vente, stock 5 par coloris."
+    }
+   ]
+  },
+  "L3": {
+   "animal": "lapin",
+   "format": "doudou lange",
+   "couleur": "crème ou blanc",
+   "requete": "doudou lange",
+   "candidats": [
+    {
+     "id": "4001262967119",
+     "url": "https://fr.aliexpress.com/item/4001262967119.html",
+     "titre": "Honeyzone – serviette pour bébé, Couverture blanche pour nouveau-né, motif mouton",
+     "disponible_fr": "oui",
+     "boutique": "TinyTogs Store",
+     "url_boutique": "https://fr.aliexpress.com/store/5507101",
+     "boutique_avis_positifs_pct": "97.5",
+     "boutique_ventes_180j": "900+",
+     "note": null,
+     "avis": 0,
+     "ventes": "5 vendus",
+     "variante_retenue": "1layer brown rabbit",
+     "prix_achat": 13.49,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 13.49,
+     "format_vente": "doudou lange",
+     "prix_vente": 29.9,
+     "coefficient": 2.22,
+     "variantes": [
+      {
+       "variante": "Color=1layer brown rabbit ; Ships From=China Mainland",
+       "prix": "13,49€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer white sheep ; Ships From=China Mainland",
+       "prix": "13,19€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=2layer pink elephant ; Ships From=China Mainland",
+       "prix": "22,59€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer brown ; Ships From=China Mainland",
+       "prix": "13,29€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer pink elephant ; Ships From=China Mainland",
+       "prix": "13,49€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer brown bear ; Ships From=China Mainland",
+       "prix": "21,59€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer white sheep ; Ships From=China Mainland",
+       "prix": "22,19€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer blue bear ; Ships From=China Mainland",
+       "prix": "13,19€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer brown rabbit ; Ships From=China Mainland",
+       "prix": "21,99€",
+       "stock": 50
+      }
+     ],
+     "coloris": [
+      "1layer blue bear",
+      "1layer pink elephant",
+      "2layer white sheep",
+      "2layer brown bear",
+      "2layer brown rabbit",
+      "2layer pink elephant",
+      "1layer white sheep",
+      "1layer brown",
+      "1layer brown rabbit"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "non affichée",
+     "matiere": "polyester (velours)",
+     "mentions_age": "Tranche d'âge : 1-3 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés (petits yeux fermés en fil, à confirmer à réception)",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Bon format (couverture 1 couche avec tête de lapin) mais 13,49 €, coefficient 2,22 sous 2,5 ; coloris taupe, pas crème ; polyester, marqué 1-3 ans. La version 2 couches coûte 21,99 €."
+    },
+    {
+     "id": "1005012850389903",
+     "url": "https://fr.aliexpress.com/item/1005012850389903.html",
+     "statut": "rejeté",
+     "raison": "tri à la vignette : lapins en gaze multicolores 16,99 € : fiche introuvable depuis la France",
+     "prix_carte": 16.99
+    }
+   ]
+  },
+  "L4": {
+   "animal": "lapin",
+   "format": "peluche",
+   "couleur": "crème",
+   "requete": "doudou lapin",
+   "candidats": [
+    {
+     "id": "1005007892428372",
+     "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+     "titre": "Poupée lapin en peluche de dessin animé mignon, jouets pour enfants, cadeau d'anniversaire, poussette pour bébé, partenaires de couchage, décoration de tente de berceau, ornements",
+     "disponible_fr": "oui",
+     "boutique": "Smart Toy Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1103846260",
+     "boutique_avis_positifs_pct": "97.7",
+     "boutique_ventes_180j": "10,000+",
+     "note": "4.9",
+     "avis": 93,
+     "ventes": "+ 1 000 vendus",
+     "variante_retenue": "Pink Rabbit",
+     "prix_achat": 5.89,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 7.88,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 3.16,
+     "variantes": [
+      {
+       "variante": "14:29",
+       "prix": "10,79€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Pink Rabbit",
+       "prix": "5,89€",
+       "stock": 0
+      }
+     ],
+     "coloris": [
+      "Pink Rabbit"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 5-9 j (21 oct. - 25 oct.), depuis China",
+     "taille": "non affichée",
+     "matiere": "tissu, rembourrage coton",
+     "mentions_age": "Âge recommandé : 13-24 mois,25-36 millions,4-6 ans",
+     "ce_en71": "description : « Certifié CE », sans certificat joint",
+     "yeux": "brodés",
+     "personnes_sur_photos": "enfant sur une photo (visage masqué)",
+     "statut": "rejeté",
+     "raison": "Seule variante visible (lapin rose) en rupture de stock (0) ; la variante crème n'est plus sélectionnable ; silhouette copiée sur le lapin Millie de Mamas & Papas."
+    }
+   ]
+  },
+  "L5": {
+   "animal": "lapin",
+   "format": "peluche",
+   "couleur": "rose",
+   "requete": "doudou lapin rose",
+   "candidats": [
+    {
+     "id": "1005007892428372",
+     "url": "https://fr.aliexpress.com/item/1005007892428372.html",
+     "statut": "rejeté",
+     "raison": "Lapin rose 5,89 € en rupture (stock 0) le 16/10, voir L4."
+    }
+   ]
+  },
+  "L6": {
+   "animal": "lapin",
+   "format": "peluche",
+   "couleur": "bleu ciel",
+   "requete": "cadeau naissance garcon",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "Aucune peluche lapin bleu ciel parmi les résultats de q07, q08, q09 ; q08 ne renvoie que des lapins réalistes ou miniatures tenus à la main."
+    }
+   ]
+  },
+  "O1": {
+   "animal": "ours",
+   "format": "peluche",
+   "couleur": "crème",
+   "requete": "ours en peluche",
+   "candidats": [
+    {
+     "id": "1005011992390309",
+     "url": "https://fr.aliexpress.com/item/1005011992390309.html",
+     "titre": "Ours en peluche de 30 cm, animaux en peluche, ours mignons, compagnons de sommeil, jouets doux pour bébé, cadeaux",
+     "disponible_fr": "oui",
+     "boutique": "Squizzyb Toys Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1105386516",
+     "boutique_avis_positifs_pct": "97.2",
+     "boutique_ventes_180j": "1,000+",
+     "note": "5.0",
+     "avis": 5,
+     "ventes": "35 vendus",
+     "variante_retenue": "brown ; Hauteur=30cm",
+     "prix_achat": 11.99,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 11.99,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.08,
+     "variantes": [
+      {
+       "variante": "Couleur=brown ; Hauteur=30cm",
+       "prix": "11,99€",
+       "stock": 662
+      },
+      {
+       "variante": "14:29 ; Hauteur=30cm",
+       "prix": "24,99€",
+       "stock": 8
+      }
+     ],
+     "coloris": [
+      "brown"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "30 cm",
+     "matiere": "peluche",
+     "mentions_age": "Âge recommandé : 0-3 ans,3-6 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Ours teddy 30 cm, fourrure bouclée douce, mais seule la version brune est à 11,99 € (coefficient 2,08) ; la crème est masquée à 24,99 €. Yeux plastique."
+    }
+   ]
+  },
+  "O2": {
+   "animal": "ours",
+   "format": "peluche",
+   "couleur": "bleu ciel",
+   "requete": "doudou bebe garcon",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "q16 ne renvoie que coussins photo, bouillottes et ours en tricot ; aucun ours bleu ciel. Seul bleu vu : couverture-ours Honeyzone (4001262967119, « 1layer blue bear » 13,19 €), format lange et coefficient 1,89 à 24,90 €."
+    }
+   ]
+  },
+  "O3": {
+   "animal": "ours",
+   "format": "peluche",
+   "couleur": "marron cacao",
+   "requete": "ours en peluche",
+   "candidats": [
+    {
+     "id": "1005011992390309",
+     "url": "https://fr.aliexpress.com/item/1005011992390309.html",
+     "titre": "Ours en peluche de 30 cm, animaux en peluche, ours mignons, compagnons de sommeil, jouets doux pour bébé, cadeaux",
+     "disponible_fr": "oui",
+     "boutique": "Squizzyb Toys Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1105386516",
+     "boutique_avis_positifs_pct": "97.2",
+     "boutique_ventes_180j": "1,000+",
+     "note": "5.0",
+     "avis": 5,
+     "ventes": "35 vendus",
+     "variante_retenue": "brown ; Hauteur=30cm",
+     "prix_achat": 11.99,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 11.99,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.08,
+     "variantes": [
+      {
+       "variante": "Couleur=brown ; Hauteur=30cm",
+       "prix": "11,99€",
+       "stock": 662
+      },
+      {
+       "variante": "14:29 ; Hauteur=30cm",
+       "prix": "24,99€",
+       "stock": 8
+      }
+     ],
+     "coloris": [
+      "brown"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "30 cm",
+     "matiere": "peluche",
+     "mentions_age": "Âge recommandé : 0-3 ans,3-6 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Bon coloris cacao (brown 30 cm) mais coefficient 2,08 (11,99 € port gratuit)."
+    }
+   ]
+  },
+  "O4": {
+   "animal": "ours",
+   "format": "doudou plat",
+   "couleur": "crème",
+   "requete": "doudou ours",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "Aucun doudou plat ours : q17 renvoie oies, lapins et couvertures. Le « Gray Bear » de 1005010643961610 est une oie à motif ours."
+    }
+   ]
+  },
+  "A1": {
+   "animal": "oie",
+   "format": "doudou plat",
+   "couleur": "blanc ou crème",
+   "requete": "doudou oie",
+   "candidats": [
+    {
+     "id": "1005010643961610",
+     "url": "https://fr.aliexpress.com/item/1005010643961610.html",
+     "titre": "Couverture de sécurité personnalisée pour bébé cygne, nom personnalisé brodé, couverture confortable en coton doux pour nouveau-nés, cadeau de réception-cadeau pour bébé",
+     "disponible_fr": "oui",
+     "boutique": "Fdinghui LuckyBabyFans Store",
+     "url_boutique": "https://fr.aliexpress.com/store/5434156",
+     "boutique_avis_positifs_pct": "95.3",
+     "boutique_ventes_180j": "6,000+",
+     "note": null,
+     "avis": 0,
+     "ventes": "12 vendus",
+     "variante_retenue": "Beige",
+     "prix_achat": 9.79,
+     "port": 2.15,
+     "port_detail": "2.15 €",
+     "achat_plus_port": 11.94,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 1.67,
+     "variantes": [
+      {
+       "variante": "Couleur=Pink Bow",
+       "prix": "9,79€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=Gray Bear",
+       "prix": "9,79€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=White dinosaur",
+       "prix": "9,79€",
+       "stock": 493
+      },
+      {
+       "variante": "Couleur=Gray Rabbit",
+       "prix": "9,79€",
+       "stock": 488
+      },
+      {
+       "variante": "Couleur=Khaki Star",
+       "prix": "9,79€",
+       "stock": 483
+      },
+      {
+       "variante": "Couleur=Khaki Umbrella",
+       "prix": "9,79€",
+       "stock": 494
+      },
+      {
+       "variante": "Couleur=Green Cherry",
+       "prix": "9,79€",
+       "stock": 481
+      },
+      {
+       "variante": "Couleur=Green Square",
+       "prix": "9,79€",
+       "stock": 478
+      },
+      {
+       "variante": "Couleur=Khaki Flower",
+       "prix": "9,79€",
+       "stock": 484
+      },
+      {
+       "variante": "Couleur=Khaki",
+       "prix": "9,79€",
+       "stock": 264
+      },
+      {
+       "variante": "Couleur=Gray",
+       "prix": "9,79€",
+       "stock": 546
+      },
+      {
+       "variante": "Couleur=Black Green",
+       "prix": "9,79€",
+       "stock": 375
+      },
+      {
+       "variante": "Couleur=Pink",
+       "prix": "9,79€",
+       "stock": 492
+      },
+      {
+       "variante": "Couleur=Wine Red",
+       "prix": "9,79€",
+       "stock": 244
+      },
+      {
+       "variante": "Couleur=Blue",
+       "prix": "9,79€",
+       "stock": 312
+      },
+      {
+       "variante": "Couleur=Beige",
+       "prix": "9,79€",
+       "stock": 520
+      }
+     ],
+     "coloris": [
+      "Khaki",
+      "Blue",
+      "Wine Red",
+      "Gray",
+      "Beige",
+      "Green Square",
+      "Black Green",
+      "Green Cherry",
+      "Khaki Star",
+      "Gray Rabbit",
+      "Gray Bear",
+      "White dinosaur",
+      "Pink",
+      "Khaki Umbrella",
+      "Pink Bow",
+      "Khaki Flower"
+     ],
+     "livraison_fr": "Expédition standard AliExpress, 8-14 j (24 oct. - 30 oct.), depuis China",
+     "taille": "non affichée",
+     "matiere": "tissu (gaze de coton en apparence)",
+     "mentions_age": "Tranche d'âge : 0-1 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "sans yeux (tête unie)",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Exactement le doudou oie GEORGIA (gaze, bec et pattes orange, 16 coloris dont Beige crème) mais 9,79 € + 2,15 € de port, coefficient 1,67 à 19,90 € (2,50 à 29,90 €). Personnalisation prénom proposée, prix identique sans."
+    },
+    {
+     "id": "1005006280627103",
+     "url": "https://fr.aliexpress.com/item/1005006280627103.html",
+     "titre": "Couverture personnalisée avec nom de bébé, mousseline, coton, accessoires pour nouveau-nés, poupée bébé pour dormir, apaiser",
+     "disponible_fr": "oui",
+     "boutique": "Boutique officielle NanBeiCat",
+     "url_boutique": "https://fr.aliexpress.com/store/1103314178",
+     "boutique_avis_positifs_pct": "98.3",
+     "boutique_ventes_180j": "900+",
+     "note": "5.0",
+     "avis": 1,
+     "ventes": "3 vendus",
+     "variante_retenue": "Beige",
+     "prix_achat": 11.89,
+     "port": 1.25,
+     "port_detail": "1.25 €",
+     "achat_plus_port": 13.14,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 1.51,
+     "variantes": [
+      {
+       "variante": "Couleur=Khaki ; Taille=Name customized",
+       "prix": "11,89€",
+       "stock": 1056
+      },
+      {
+       "variante": "Couleur=Grey ; Taille=Name customized",
+       "prix": "11,89€",
+       "stock": 1060
+      },
+      {
+       "variante": "Couleur=Pink ; Taille=Name customized",
+       "prix": "11,89€",
+       "stock": 1054
+      },
+      {
+       "variante": "Couleur=Blue ; Taille=Name customized",
+       "prix": "11,89€",
+       "stock": 1052
+      },
+      {
+       "variante": "Couleur=Carmine ; Taille=Name customized",
+       "prix": "11,89€",
+       "stock": 1060
+      },
+      {
+       "variante": "Couleur=Beige ; Taille=Name customized",
+       "prix": "11,89€",
+       "stock": 1029
+      }
+     ],
+     "coloris": [
+      "Beige",
+      "Carmine",
+      "Blue",
+      "Pink",
+      "Grey",
+      "Khaki"
+     ],
+     "livraison_fr": "Expédition standard AliExpress, 8-14 j (24 oct. - 30 oct.), depuis China",
+     "taille": null,
+     "matiere": "coton",
+     "mentions_age": "Tranche d'âge : 0-1 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "sans yeux",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Même oie chez NanBeiCat, 6 coloris, uniquement en version prénom : 11,89 € + 1,25 €, coefficient 1,51."
+    }
+   ]
+  },
+  "R1": {
+   "animal": "renard",
+   "format": "doudou plat",
+   "couleur": "orange doux",
+   "requete": "doudou renard",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "q21 ne renvoie que langes imprimés forêt et lapins ; aucun doudou plat renard."
+    }
+   ]
+  },
+  "R2": {
+   "animal": "renard",
+   "format": "peluche",
+   "couleur": "orange doux",
+   "requete": "doudou renard",
+   "candidats": [
+    {
+     "id": "1005013212584456",
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme d'animal, cadeau d'anniversaire charmant",
+     "disponible_fr": "oui",
+     "boutique": "MIAOOWA Store",
+     "url_boutique": "https://fr.aliexpress.com/store/2918095",
+     "boutique_avis_positifs_pct": "97.4",
+     "boutique_ventes_180j": "10,000+",
+     "note": null,
+     "avis": 0,
+     "ventes": "4 vendus",
+     "variante_retenue": "fox ; Hauteur=25cm",
+     "prix_achat": 10.89,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 10.89,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.29,
+     "variantes": [
+      {
+       "variante": "Couleur=fox ; Hauteur=35cm",
+       "prix": "17,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=fox ; Hauteur=25cm",
+       "prix": "10,89€",
+       "stock": 498
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=35cm",
+       "prix": "17,29€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      }
+     ],
+     "coloris": [
+      "fox",
+      "otter",
+      "cat",
+      "dog"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "25 cm (35 cm à 17,49 €)",
+     "matiere": "coton, rembourrage coton PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique (perles noires)",
+     "personnes_sur_photos": "femme (photo principale 3)",
+     "statut": "rejeté",
+     "raison": "Renard couché très doux, mais 25 cm à 10,89 € port gratuit, coefficient 2,29 ; marqué 14 ans et plus ; une photo principale montre une femme."
+    }
+   ]
+  },
+  "R3": {
+   "animal": "renard",
+   "format": "doudou lange",
+   "couleur": "orange doux",
+   "requete": "doudou renard",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "q20 ne renvoie que vêtements de poupée renard et bandeaux ; le renard « avec lange » (1005012725074759) est un sac de sable anti-stress."
+    }
+   ]
+  },
+  "R4": {
+   "animal": "renard",
+   "format": "peluche",
+   "couleur": "autre coloris (crème, gris)",
+   "requete": "doudou renard",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "1005013212584456 n'a qu'un coloris renard ; aucun autre renard crème ou gris vu."
+    }
+   ]
+  },
+  "E1": {
+   "animal": "éléphant",
+   "format": "doudou plat",
+   "couleur": "gris ou bleu ciel",
+   "requete": "elephant doudou",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "q28 (éléphant) non faite ; seuls éléphants vus : couverture + doudou minky prénom (1005012054811921, 2 pièces 28,59 €) et couverture Honeyzone (format lange)."
+    }
+   ]
+  },
+  "E2": {
+   "animal": "éléphant",
+   "format": "peluche",
+   "couleur": "gris",
+   "requete": "elephant doudou",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "Aucune peluche éléphant grise dans les 25 requêtes faites (q28 non faite)."
+    }
+   ]
+  },
+  "E3": {
+   "animal": "éléphant",
+   "format": "doudou lange",
+   "couleur": "bleu ciel",
+   "requete": "elephant doudou",
+   "candidats": [
+    {
+     "id": "4001262967119",
+     "url": "https://fr.aliexpress.com/item/4001262967119.html",
+     "titre": "Honeyzone – serviette pour bébé, Couverture blanche pour nouveau-né, motif mouton",
+     "disponible_fr": "oui",
+     "boutique": "TinyTogs Store",
+     "url_boutique": "https://fr.aliexpress.com/store/5507101",
+     "boutique_avis_positifs_pct": "97.5",
+     "boutique_ventes_180j": "900+",
+     "note": null,
+     "avis": 0,
+     "ventes": "5 vendus",
+     "variante_retenue": "1layer pink elephant",
+     "prix_achat": 13.49,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 13.49,
+     "format_vente": "doudou lange",
+     "prix_vente": 29.9,
+     "coefficient": 2.22,
+     "variantes": [
+      {
+       "variante": "Color=1layer brown rabbit ; Ships From=China Mainland",
+       "prix": "13,49€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer white sheep ; Ships From=China Mainland",
+       "prix": "13,19€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=2layer pink elephant ; Ships From=China Mainland",
+       "prix": "22,59€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer brown ; Ships From=China Mainland",
+       "prix": "13,29€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer pink elephant ; Ships From=China Mainland",
+       "prix": "13,49€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer brown bear ; Ships From=China Mainland",
+       "prix": "21,59€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer white sheep ; Ships From=China Mainland",
+       "prix": "22,19€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer blue bear ; Ships From=China Mainland",
+       "prix": "13,19€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer brown rabbit ; Ships From=China Mainland",
+       "prix": "21,99€",
+       "stock": 50
+      }
+     ],
+     "coloris": [
+      "1layer blue bear",
+      "1layer pink elephant",
+      "2layer white sheep",
+      "2layer brown bear",
+      "2layer brown rabbit",
+      "2layer pink elephant",
+      "1layer white sheep",
+      "1layer brown",
+      "1layer brown rabbit"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "non affichée",
+     "matiere": "polyester",
+     "mentions_age": "Tranche d'âge : 1-3 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés (à confirmer)",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Bon format (couverture avec tête d'éléphant) mais rose ou taupe, pas bleu ciel ; 13,49 €, coefficient 2,22 ; polyester, 1-3 ans."
+    },
+    {
+     "id": "1005012054811921",
+     "url": "https://fr.aliexpress.com/item/1005012054811921.html",
+     "titre": "Couverture personnalisée pour nouveau-né avec nom, ensemble de couverture pour poussette en minky à pois, serviette de sécurité, cadeau de naissance pour bébé garçon",
+     "disponible_fr": "oui",
+     "boutique": "Tiny Gift Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1105318471",
+     "boutique_avis_positifs_pct": "96.2",
+     "boutique_ventes_180j": "300+",
+     "note": "5.0",
+     "avis": 1,
+     "ventes": "9 vendus",
+     "variante_retenue": null,
+     "prix_achat": null,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": null,
+     "format_vente": "doudou lange",
+     "prix_vente": 29.9,
+     "coefficient": null,
+     "variantes": [
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,99€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,79€",
+       "stock": 19
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,19€",
+       "stock": 19
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 18
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,39€",
+       "stock": 19
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "29,19€",
+       "stock": 17
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,99€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "29,19€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,59€",
+       "stock": 20
+      },
+      {
+       "variante": "Couleur=2pcs ; Taille=2 pcs Customized",
+       "prix": "28,99€",
+       "stock": 20
+      }
+     ],
+     "coloris": [
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs",
+      "2pcs"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 9-13 j (25 oct. - 29 oct.), depuis China",
+     "taille": null,
+     "matiere": "POLYESTER",
+     "mentions_age": "Tranche d'âge : 1-3 ans; Âge : BÉBÉS; Information sur la sécurité du produit/Avertissement : This bag is not a toy.",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Lot couverture minky à bulles + doudou éléphant avec prénom, 28,19 à 29,19 € : coefficient inférieur à 1,1 ; hochet intégré."
+    }
+   ]
+  },
+  "E4": {
+   "animal": "éléphant",
+   "format": "peluche",
+   "couleur": "rose ou crème",
+   "requete": "elephant doudou",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "Aucune peluche éléphant rose ou crème ; seul éléphant rose vu : couverture Honeyzone, format lange."
+    }
+   ]
+  },
+  "K1": {
+   "animal": "koala",
+   "format": "doudou plat ou peluche",
+   "couleur": "gris",
+   "requete": "koala doudou",
+   "candidats": [
+    {
+     "id": "1005009817869451",
+     "url": "https://fr.aliexpress.com/item/1005009817869451.html",
+     "titre": "Super mignon petit ours Koala jouets en peluche Animal en peluche aventure Koala poupée anniversaire cadeau de noël pour enfants enfants",
+     "disponible_fr": "oui",
+     "boutique": "Shop1105025028 Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1105025028",
+     "boutique_avis_positifs_pct": "98.4",
+     "boutique_ventes_180j": "9,000+",
+     "note": "4.9",
+     "avis": 20,
+     "ventes": "183 vendus",
+     "variante_retenue": "14cm",
+     "prix_achat": 5.49,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 7.48,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 3.33,
+     "variantes": [
+      {
+       "variante": "14:29",
+       "prix": "11,19€",
+       "stock": 2
+      },
+      {
+       "variante": "Couleur=14cm",
+       "prix": "5,49€",
+       "stock": 32
+      }
+     ],
+     "coloris": [
+      "14cm"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "14 cm",
+     "matiere": "peluche, coton PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 18+,14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "La seule variante sélectionnable est un koala BLANC de 14 cm (5,49 €, coefficient 3,33) : trop petit pour 24,90 € et pas gris ; le gris est masqué à 11,19 € (stock 2). Marqué 14 ans et plus."
+    }
+   ]
+  },
+  "S1": {
+   "animal": "singe",
+   "format": "doudou plat ou peluche",
+   "couleur": "brun doux",
+   "requete": "doudou singe",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "q22 et q23 : orang-outan copie IKEA Djungelskog (contrefaçon) et langes unis ; aucun singe compatible."
+    }
+   ]
+  },
+  "T1": {
+   "animal": "loutre",
+   "format": "peluche",
+   "couleur": "brun",
+   "requete": "doudou loutre",
+   "candidats": [
+    {
+     "id": "1005013212584456",
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme d'animal, cadeau d'anniversaire charmant",
+     "disponible_fr": "oui",
+     "boutique": "MIAOOWA Store",
+     "url_boutique": "https://fr.aliexpress.com/store/2918095",
+     "boutique_avis_positifs_pct": "97.4",
+     "boutique_ventes_180j": "10,000+",
+     "note": null,
+     "avis": 0,
+     "ventes": "4 vendus",
+     "variante_retenue": "otter ; Hauteur=25cm",
+     "prix_achat": 11.49,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 11.49,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.17,
+     "variantes": [
+      {
+       "variante": "Couleur=fox ; Hauteur=35cm",
+       "prix": "17,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=fox ; Hauteur=25cm",
+       "prix": "10,89€",
+       "stock": 498
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=35cm",
+       "prix": "17,29€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      }
+     ],
+     "coloris": [
+      "fox",
+      "otter",
+      "cat",
+      "dog"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "25 cm",
+     "matiere": "coton, PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "femme (photo principale 3)",
+     "statut": "rejeté",
+     "raison": "Loutre couchée douce mais 25 cm à 11,49 €, coefficient 2,17 ; 14 ans et plus ; femme sur une photo principale."
+    }
+   ]
+  },
+  "C1": {
+   "animal": "chat",
+   "format": "doudou plat ou peluche",
+   "couleur": "gris ou crème",
+   "requete": "doudou chat",
+   "candidats": [
+    {
+     "id": "1005007265576842",
+     "url": "https://fr.aliexpress.com/item/1005007265576842.html",
+     "titre": "Jouet en peluche chat mignon, Long, rose, marron, gris, chats endormis, oreiller de jambe, petit Animal Squishy, poupée apaisant, cadeau en peluche",
+     "disponible_fr": "oui",
+     "boutique": "My Cute Toy Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102861044",
+     "boutique_avis_positifs_pct": "98.3",
+     "boutique_ventes_180j": "20,000+",
+     "note": "4.7",
+     "avis": 396,
+     "ventes": "+ 3 000 vendus",
+     "variante_retenue": "Grey ; Hauteur=50cm",
+     "prix_achat": 7.49,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 9.48,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.63,
+     "variantes": [
+      {
+       "variante": "Couleur=Rose ; Hauteur=50cm",
+       "prix": "14,29€",
+       "stock": 3
+      },
+      {
+       "variante": "Couleur=Grey ; Hauteur=50cm",
+       "prix": "7,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Brun ; Hauteur=50cm",
+       "prix": "7,49€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=noir ; Hauteur=50cm",
+       "prix": "7,09€",
+       "stock": 282
+      },
+      {
+       "variante": "Couleur=White new ; Hauteur=50cm",
+       "prix": "7,69€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Grey new ; Hauteur=50cm",
+       "prix": "7,99€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Yellow new ; Hauteur=50cm",
+       "prix": "8,04€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Rose ; Hauteur=70cm",
+       "prix": "10,59€",
+       "stock": 2
+      },
+      {
+       "variante": "Couleur=Rose ; Hauteur=90cm",
+       "prix": "18,59€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Rose ; Hauteur=110cm",
+       "prix": "26,59€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Grey ; Hauteur=70cm",
+       "prix": "11,19€",
+       "stock": 9
+      },
+      {
+       "variante": "Couleur=Grey ; Hauteur=90cm",
+       "prix": "18,29€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Grey ; Hauteur=110cm",
+       "prix": "29,39€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Brun ; Hauteur=70cm",
+       "prix": "10,39€",
+       "stock": 15
+      },
+      {
+       "variante": "Couleur=Brun ; Hauteur=90cm",
+       "prix": "33,79€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Brun ; Hauteur=110cm",
+       "prix": "47,19€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=noir ; Hauteur=70cm",
+       "prix": "11,19€",
+       "stock": 1
+      },
+      {
+       "variante": "Couleur=noir ; Hauteur=90cm",
+       "prix": "32,39€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=noir ; Hauteur=110cm",
+       "prix": "25,99€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=White new ; Hauteur=70cm",
+       "prix": "12,19€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=White new ; Hauteur=90cm",
+       "prix": "19,99€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=White new ; Hauteur=110cm",
+       "prix": "26,39€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Grey new ; Hauteur=70cm",
+       "prix": "11,79€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Grey new ; Hauteur=90cm",
+       "prix": "19,59€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Grey new ; Hauteur=110cm",
+       "prix": "27,19€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Yellow new ; Hauteur=70cm",
+       "prix": "14,39€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Yellow new ; Hauteur=90cm",
+       "prix": "19,59€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=Yellow new ; Hauteur=110cm",
+       "prix": "26,19€",
+       "stock": 0
+      }
+     ],
+     "coloris": [
+      "noir",
+      "Grey",
+      "Brun",
+      "Rose",
+      "White new",
+      "Grey new",
+      "Yellow new"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "50 cm",
+     "matiere": "peluche, rembourrage coton PP, housse zippée",
+     "mentions_age": "Avertissement : 3 years and up; Remplissage : Coton PP; Âge recommandé : 18+,14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "femmes (photos principales 3 et 4)",
+     "statut": "retenu sous réserve",
+     "raison": "Coefficient 2,63 sur le gris 50 cm (7,49 €), yeux brodés, 3 000+ ventes. Réserves : format traversin long (pas un doudou), stock 5 en gris, fiche marquée « 14 ans et plus » et « 3 ans et plus », femmes sur deux photos principales (photos du vendeur inutilisables)."
+    },
+    {
+     "id": "1005013212584456",
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme d'animal, cadeau d'anniversaire charmant",
+     "disponible_fr": "oui",
+     "boutique": "MIAOOWA Store",
+     "url_boutique": "https://fr.aliexpress.com/store/2918095",
+     "boutique_avis_positifs_pct": "97.4",
+     "boutique_ventes_180j": "10,000+",
+     "note": null,
+     "avis": 0,
+     "ventes": "4 vendus",
+     "variante_retenue": "cat ; Hauteur=25cm",
+     "prix_achat": 11.49,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 11.49,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.17,
+     "variantes": [
+      {
+       "variante": "Couleur=fox ; Hauteur=35cm",
+       "prix": "17,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=fox ; Hauteur=25cm",
+       "prix": "10,89€",
+       "stock": 498
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=35cm",
+       "prix": "17,29€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      }
+     ],
+     "coloris": [
+      "fox",
+      "otter",
+      "cat",
+      "dog"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "25 cm",
+     "matiere": "Coton",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "femme (photo principale 3)",
+     "statut": "rejeté",
+     "raison": "Chat couché 25 cm à 11,49 €, coefficient 2,17."
+    }
+   ]
+  },
+  "D1": {
+   "animal": "chien",
+   "format": "doudou plat ou peluche",
+   "couleur": "crème ou brun",
+   "requete": "doudou chien",
+   "candidats": [
+    {
+     "id": "1005013212584456",
+     "url": "https://fr.aliexpress.com/item/1005013212584456.html",
+     "titre": "Poupées en peluche de 25/35 cm, motifs de renard, de loutre, de chat et de chien, adorables poupées capybara allongées, coussin en peluche doux en forme d'animal, cadeau d'anniversaire charmant",
+     "disponible_fr": "oui",
+     "boutique": "MIAOOWA Store",
+     "url_boutique": "https://fr.aliexpress.com/store/2918095",
+     "boutique_avis_positifs_pct": "97.4",
+     "boutique_ventes_180j": "10,000+",
+     "note": null,
+     "avis": 0,
+     "ventes": "4 vendus",
+     "variante_retenue": "dog ; Hauteur=25cm",
+     "prix_achat": 11.49,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 11.49,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.17,
+     "variantes": [
+      {
+       "variante": "Couleur=fox ; Hauteur=35cm",
+       "prix": "17,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=fox ; Hauteur=25cm",
+       "prix": "10,89€",
+       "stock": 498
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=dog ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=35cm",
+       "prix": "17,29€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=otter ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 499
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=35cm",
+       "prix": "17,99€",
+       "stock": 500
+      },
+      {
+       "variante": "Couleur=cat ; Hauteur=25cm",
+       "prix": "11,49€",
+       "stock": 500
+      }
+     ],
+     "coloris": [
+      "fox",
+      "otter",
+      "cat",
+      "dog"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "25 cm",
+     "matiere": "Coton",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "femme (photo principale 3)",
+     "statut": "rejeté",
+     "raison": "Chien couché crème et brun, 25 cm à 11,49 €, coefficient 2,17 ; 14 ans et plus. Le reste de q03 : peluches « battement de cœur » pour chiens."
+    }
+   ]
+  },
+  "M1": {
+   "animal": "mouton",
+   "format": "doudou plat",
+   "couleur": "blanc",
+   "requete": "mouton doudou",
+   "candidats": [
+    {
+     "id": "4001262967119",
+     "url": "https://fr.aliexpress.com/item/4001262967119.html",
+     "titre": "Honeyzone – serviette pour bébé, Couverture blanche pour nouveau-né, motif mouton",
+     "disponible_fr": "oui",
+     "boutique": "TinyTogs Store",
+     "url_boutique": "https://fr.aliexpress.com/store/5507101",
+     "boutique_avis_positifs_pct": "97.5",
+     "boutique_ventes_180j": "900+",
+     "note": null,
+     "avis": 0,
+     "ventes": "5 vendus",
+     "variante_retenue": "1layer white sheep",
+     "prix_achat": 13.19,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 13.19,
+     "format_vente": "doudou lange",
+     "prix_vente": 29.9,
+     "coefficient": 2.27,
+     "variantes": [
+      {
+       "variante": "Color=1layer brown rabbit ; Ships From=China Mainland",
+       "prix": "13,49€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer white sheep ; Ships From=China Mainland",
+       "prix": "13,19€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=2layer pink elephant ; Ships From=China Mainland",
+       "prix": "22,59€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer brown ; Ships From=China Mainland",
+       "prix": "13,29€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer pink elephant ; Ships From=China Mainland",
+       "prix": "13,49€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer brown bear ; Ships From=China Mainland",
+       "prix": "21,59€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer white sheep ; Ships From=China Mainland",
+       "prix": "22,19€",
+       "stock": 50
+      },
+      {
+       "variante": "Color=1layer blue bear ; Ships From=China Mainland",
+       "prix": "13,19€",
+       "stock": 49
+      },
+      {
+       "variante": "Color=2layer brown rabbit ; Ships From=China Mainland",
+       "prix": "21,99€",
+       "stock": 50
+      }
+     ],
+     "coloris": [
+      "1layer blue bear",
+      "1layer pink elephant",
+      "2layer white sheep",
+      "2layer brown bear",
+      "2layer brown rabbit",
+      "2layer pink elephant",
+      "1layer white sheep",
+      "1layer brown",
+      "1layer brown rabbit"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "non affichée",
+     "matiere": "polyester",
+     "mentions_age": "Tranche d'âge : 1-3 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés (à confirmer)",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Mouton blanc en couverture 1 couche (pas un doudou plat) : 13,19 €, coefficient 2,27 même vendu en lange à 29,90 € (1,51 à 19,90 €)."
+    }
+   ]
+  },
+  "M2": {
+   "animal": "mouton",
+   "format": "peluche",
+   "couleur": "blanc",
+   "requete": "mouton doudou",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "q12 et q13 : moutons tenus par des femmes, porte-mouchoirs de voiture (1005013142002460, 1005008300285231), agneau 22,19 € ; rien de propre sous 10 €."
+    }
+   ]
+  },
+  "G1": {
+   "animal": "girafe",
+   "format": "doudou plat",
+   "couleur": "jaune doux",
+   "requete": "doudou girafe",
+   "candidats": [
+    {
+     "statut": "introuvable",
+     "raison": "Aucun doudou plat girafe ; seule marionnette girafe (q17, 5,39 €)."
+    }
+   ]
+  },
+  "G2": {
+   "animal": "girafe",
+   "format": "peluche",
+   "couleur": "jaune doux",
+   "requete": "doudou girafe",
+   "candidats": [
+    {
+     "id": "1005006586652515",
+     "url": "https://fr.aliexpress.com/item/1005006586652515.html",
+     "titre": "20/30 cm Lovelyl girafe en peluche jouet en peluche doux bébé doigt girafe poupées beaux jouets décor de chambre enfants cadeau",
+     "disponible_fr": "oui",
+     "boutique": "WOHUU Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1100222715",
+     "boutique_avis_positifs_pct": "97.0",
+     "boutique_ventes_180j": "5,000+",
+     "note": "4.7",
+     "avis": 52,
+     "ventes": "+ 500 vendus",
+     "variante_retenue": "brown ; Hauteur=20cm",
+     "prix_achat": 5.59,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 7.58,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 3.28,
+     "variantes": [
+      {
+       "variante": "Couleur=brown ; Hauteur=20cm",
+       "prix": "5,59€",
+       "stock": 1474
+      },
+      {
+       "variante": "Couleur=brown ; Hauteur=30cm",
+       "prix": "9,39€",
+       "stock": 2
+      }
+     ],
+     "coloris": [
+      "brown"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "20 cm",
+     "matiere": "peluche, coton PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 18+,14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "retenu sous réserve",
+     "raison": "Coefficient 3,28 (20 cm à 5,59 € + 1,99 €), 500+ ventes, aucune personne. Réserves : style dessin animé à tâches marron, pas jaune doux ; yeux plastique ; marqué « 14 ans et plus » sans EN 71 ; la 30 cm (9,39 €) n'a que 2 en stock."
+    }
+   ]
+  },
+  "Y1": {
+   "animal": "dinosaure",
+   "format": "doudou plat ou peluche",
+   "couleur": "vert ou bleu doux",
+   "requete": "doudou dinosaure",
+   "candidats": [
+    {
+     "id": "1005004268406271",
+     "url": "https://fr.aliexpress.com/item/1005004268406271.html",
+     "titre": "Triceratops mignon peluche Animal jouet Adorable doux dinosaure jouet peluches et cadeaux cadeau parfait pour les enfants et les tout-petits",
+     "disponible_fr": "oui",
+     "boutique": "Biscuit ppuppy Store",
+     "url_boutique": "https://fr.aliexpress.com/store/912258698",
+     "boutique_avis_positifs_pct": "95.8",
+     "boutique_ventes_180j": "5,000+",
+     "note": "4.7",
+     "avis": 25,
+     "ventes": "391 vendus",
+     "variante_retenue": "2 ; Hauteur=30cm",
+     "prix_achat": 7.79,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 9.78,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.55,
+     "variantes": [
+      {
+       "variante": "Couleur=1 ; Hauteur=50cm",
+       "prix": "18,99€",
+       "stock": 992
+      },
+      {
+       "variante": "Couleur=2 ; Hauteur=30cm",
+       "prix": "7,79€",
+       "stock": 890
+      },
+      {
+       "variante": "Couleur=1 ; Hauteur=30cm",
+       "prix": "9,69€",
+       "stock": 1
+      },
+      {
+       "variante": "Couleur=3 ; Hauteur=50cm",
+       "prix": "19,39€",
+       "stock": 1060
+      },
+      {
+       "variante": "Couleur=4 ; Hauteur=30cm",
+       "prix": "10,49€",
+       "stock": 756
+      },
+      {
+       "variante": "Couleur=2 ; Hauteur=50cm",
+       "prix": "15,39€",
+       "stock": 1024
+      },
+      {
+       "variante": "Couleur=3 ; Hauteur=30cm",
+       "prix": "8,39€",
+       "stock": 989
+      },
+      {
+       "variante": "Couleur=5 ; Hauteur=50cm",
+       "prix": "16,59€",
+       "stock": 1038
+      },
+      {
+       "variante": "Couleur=4 ; Hauteur=50cm",
+       "prix": "21,79€",
+       "stock": 1040
+      },
+      {
+       "variante": "Couleur=5 ; Hauteur=30cm",
+       "prix": "8,01€",
+       "stock": 923
+      }
+     ],
+     "coloris": [
+      "1",
+      "2",
+      "5",
+      "4",
+      "3"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "30 cm (50 cm en option)",
+     "matiere": "coton, rembourrage coton PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 18+,14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "femme (photo principale 3)",
+     "statut": "retenu sous réserve",
+     "raison": "Brontosaure vert tendre 30 cm, coefficient 2,55, 391 ventes, gamme de 5 dinosaures pastel. Réserves : yeux plastique, « 14 ans et plus », une photo de la fiche montre une femme."
+    },
+    {
+     "id": "1005006991766794",
+     "url": "https://fr.aliexpress.com/item/1005006991766794.html",
+     "titre": "Joli jouet en peluche dinosaure Triceratops, Animal en peluche, tyrannosaure mignon, poupée en coton, oreiller doux pour bébé, cadeau pour enfants garçons",
+     "disponible_fr": "oui",
+     "boutique": "Whitebeard' Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102527446",
+     "boutique_avis_positifs_pct": "97.9",
+     "boutique_ventes_180j": "20,000+",
+     "note": "4.8",
+     "avis": 45,
+     "ventes": "318 vendus",
+     "variante_retenue": "D",
+     "prix_achat": 6.99,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 8.98,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.77,
+     "variantes": [
+      {
+       "variante": "Couleur=C",
+       "prix": "7,09€",
+       "stock": 6
+      },
+      {
+       "variante": "Couleur=D",
+       "prix": "6,99€",
+       "stock": 835
+      },
+      {
+       "variante": "Couleur=A",
+       "prix": "7,39€",
+       "stock": 833
+      },
+      {
+       "variante": "Couleur=B",
+       "prix": "7,19€",
+       "stock": 829
+      }
+     ],
+     "coloris": [
+      "A",
+      "C",
+      "D",
+      "B"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "30 cm",
+     "matiere": "coton, PP",
+     "mentions_age": "Remplissage : Coton PP; Avertissement : Warning; Âge recommandé : 14 ans et plus,3-6 ans,6-12 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "retenu sous réserve",
+     "raison": "T-rex vert 30 cm, coefficient 2,77, 318 ventes ; vert vif plus que doux ; yeux plastique ; « 14 ans et plus »."
+    }
+   ]
+  },
+  "Y2": {
+   "animal": "dinosaure",
+   "format": "peluche",
+   "couleur": "autre coloris",
+   "requete": "doudou dinosaure",
+   "candidats": [
+    {
+     "id": "1005006991766794",
+     "url": "https://fr.aliexpress.com/item/1005006991766794.html",
+     "titre": "Joli jouet en peluche dinosaure Triceratops, Animal en peluche, tyrannosaure mignon, poupée en coton, oreiller doux pour bébé, cadeau pour enfants garçons",
+     "disponible_fr": "oui",
+     "boutique": "Whitebeard' Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102527446",
+     "boutique_avis_positifs_pct": "97.9",
+     "boutique_ventes_180j": "20,000+",
+     "note": "4.8",
+     "avis": 45,
+     "ventes": "318 vendus",
+     "variante_retenue": "C",
+     "prix_achat": 7.09,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 9.08,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.74,
+     "variantes": [
+      {
+       "variante": "Couleur=C",
+       "prix": "7,09€",
+       "stock": 6
+      },
+      {
+       "variante": "Couleur=D",
+       "prix": "6,99€",
+       "stock": 835
+      },
+      {
+       "variante": "Couleur=A",
+       "prix": "7,39€",
+       "stock": 833
+      },
+      {
+       "variante": "Couleur=B",
+       "prix": "7,19€",
+       "stock": 829
+      }
+     ],
+     "coloris": [
+      "A",
+      "C",
+      "D",
+      "B"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 7-11 j (23 oct. - 27 oct.), depuis China",
+     "taille": "30 cm",
+     "matiere": "coton, PP",
+     "mentions_age": "Remplissage : Coton PP; Avertissement : Warning; Âge recommandé : 14 ans et plus,3-6 ans,6-12 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "retenu sous réserve",
+     "raison": "Brachiosaure turquoise 30 cm (autre coloris), coefficient 2,74, 318 ventes, aucune personne. Réserves : stock 6 seulement (tricératops vert « A » en repli, 7,39 €, coefficient 2,65, stock 833) ; yeux plastique ; « 14 ans et plus »."
+    }
+   ]
+  },
+  "P1": {
+   "animal": "panda",
+   "format": "doudou plat ou peluche",
+   "couleur": "noir et blanc",
+   "requete": "doudou panda",
+   "candidats": [
+    {
+     "id": "1005005249841617",
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "disponible_fr": "oui",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "boutique_avis_positifs_pct": "98.4",
+     "boutique_ventes_180j": "2,000+",
+     "note": "4.8",
+     "avis": 8,
+     "ventes": "185 vendus",
+     "variante_retenue": "P3",
+     "prix_achat": 11.79,
+     "port": 0.0,
+     "port_detail": "livraison gratuite",
+     "achat_plus_port": 11.79,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 1.69,
+     "variantes": [
+      {
+       "variante": "Couleur=A6",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A5",
+       "prix": "11,79€",
+       "stock": 50
+      },
+      {
+       "variante": "Couleur=A4",
+       "prix": "11,79€",
+       "stock": 46
+      },
+      {
+       "variante": "Couleur=A3",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L3",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=L2",
+       "prix": "11,79€",
+       "stock": 69
+      },
+      {
+       "variante": "Couleur=L1",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A7",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=P1",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L6",
+       "prix": "11,79€",
+       "stock": 63
+      },
+      {
+       "variante": "Couleur=L5",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=L4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P3",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=P2",
+       "prix": "11,79€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=A2",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=A1",
+       "prix": "11,79€",
+       "stock": 75
+      }
+     ],
+     "coloris": [
+      "A4",
+      "A5",
+      "A7",
+      "A6",
+      "A2",
+      "A3",
+      "A1",
+      "P3",
+      "L3",
+      "P4",
+      "L4",
+      "L1",
+      "L5",
+      "L6",
+      "L2",
+      "P2",
+      "P1"
+     ],
+     "livraison_fr": "Expédition standard AliExpress, 8-14 j (24 oct. - 30 oct.), depuis China",
+     "taille": "30 x 30 cm",
+     "matiere": "coton",
+     "mentions_age": "Tranche d'âge : 0-1 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Doudou plat panda en gaze (P1 à P4) chez Personalized Baby Store : prénom brodé inclus, 11,79 €, coefficient 1,69 ; P2 en rupture."
+    }
+   ]
+  },
+  "U1": {
+   "animal": "tortue",
+   "format": "doudou plat ou peluche",
+   "couleur": "vert doux",
+   "requete": "tortue doudou",
+   "candidats": [
+    {
+     "id": "1005010698692219",
+     "url": "https://fr.aliexpress.com/item/1005010698692219.html",
+     "titre": "Poupée tortue verte mignonne de quatre tailles, peluche d'un vrai Animal aquatique, cadeau compagnon de couchage",
+     "disponible_fr": "oui",
+     "boutique": "Hanmolf Official Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4056047",
+     "boutique_avis_positifs_pct": "98.4",
+     "boutique_ventes_180j": "2,000+",
+     "note": "5.0",
+     "avis": 10,
+     "ventes": "147 vendus",
+     "variante_retenue": "Green tortoise ; Hauteur=22cm",
+     "prix_achat": 6.49,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 8.48,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.94,
+     "variantes": [
+      {
+       "variante": "Couleur=Green tortoise ; 152:201336177",
+       "prix": "10,49€",
+       "stock": 1000
+      },
+      {
+       "variante": "Couleur=Green tortoise ; Hauteur=22cm",
+       "prix": "6,49€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Green tortoise ; 152:201336175",
+       "prix": "5,79€",
+       "stock": 3
+      },
+      {
+       "variante": "Couleur=Green tortoise ; 152:201336174",
+       "prix": "4,89€",
+       "stock": 2
+      }
+     ],
+     "coloris": [
+      "Green tortoise"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 5-9 j (21 oct. - 25 oct.), depuis China",
+     "taille": "22 cm",
+     "matiere": "peluche, coton PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 18+,14 ans et plus",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "enfant (photos principales 2 et 3)",
+     "statut": "retenu sous réserve",
+     "raison": "Tortue marine 22 cm, coefficient 2,94 vendue en peluche (2,35 à 19,90 €), 147 ventes, boutique officielle 98,4 %. Réserves : style réaliste vert vif, yeux plastique, « 14 ans et plus », stock 5 sur la 22 cm, une enfant sur deux photos de la fiche."
+    }
+   ]
+  },
+  "X1": {
+   "animal": "souris",
+   "format": "doudou plat ou peluche",
+   "couleur": "gris ou rose",
+   "requete": "souris doudou",
+   "candidats": [
+    {
+     "id": "1005012284717647",
+     "url": "https://fr.aliexpress.com/item/1005012284717647.html",
+     "titre": "Poupée souris en tissu style nordique, petite peluche, marionnette de pouce, jouet mignon avec ailes d'ange, petite décoration",
+     "disponible_fr": "oui",
+     "boutique": "Boutique officielle mumamuying",
+     "url_boutique": "https://fr.aliexpress.com/store/1102627110",
+     "boutique_avis_positifs_pct": "95.9",
+     "boutique_ventes_180j": "8,000+",
+     "note": "4.8",
+     "avis": 13,
+     "ventes": "184 vendus",
+     "variante_retenue": "Blue Mouse",
+     "prix_achat": 4.49,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 6.48,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 3.84,
+     "variantes": [
+      {
+       "variante": "Couleur=Wingless ; Hauteur=Autre",
+       "prix": "3,99€",
+       "stock": 1
+      },
+      {
+       "variante": "Couleur=Golden Wings ; Hauteur=Autre",
+       "prix": "4,19€",
+       "stock": 41
+      },
+      {
+       "variante": "Couleur=Pink wings ; Hauteur=Autre",
+       "prix": "4,39€",
+       "stock": 3
+      },
+      {
+       "variante": "Couleur=Golden Wings ; Hauteur=Autre",
+       "prix": "4,09€",
+       "stock": 40
+      },
+      {
+       "variante": "Couleur=Blue Mouse ; Hauteur=Autre",
+       "prix": "4,49€",
+       "stock": 42
+      },
+      {
+       "variante": "Couleur=Blue little basket ; Hauteur=Autre",
+       "prix": "5,19€",
+       "stock": 47
+      },
+      {
+       "variante": "Couleur=Green wings ; Hauteur=Autre",
+       "prix": "4,09€",
+       "stock": 43
+      },
+      {
+       "variante": "Couleur=Pink little basket ; Hauteur=Autre",
+       "prix": "5,19€",
+       "stock": 37
+      },
+      {
+       "variante": "Couleur=Brown rat ; Hauteur=Autre",
+       "prix": "4,59€",
+       "stock": 40
+      },
+      {
+       "variante": "Couleur=yellow basket ; Hauteur=Autre",
+       "prix": "5,39€",
+       "stock": 43
+      },
+      {
+       "variante": "Couleur=Green little basket ; Hauteur=Autre",
+       "prix": "5,29€",
+       "stock": 45
+      },
+      {
+       "variante": "Couleur=Wingless ; Hauteur=Autre",
+       "prix": "3,99€",
+       "stock": 7
+      }
+     ],
+     "coloris": [
+      "Wingless",
+      "Pink little basket",
+      "Brown rat",
+      "Pink wings",
+      "Wingless",
+      "Blue Mouse",
+      "Golden Wings",
+      "yellow basket",
+      "Green wings",
+      "Golden Wings",
+      "Green little basket",
+      "Blue little basket"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 5-9 j (21 oct. - 25 oct.), depuis China",
+     "taille": "7,5 x 10 cm",
+     "matiere": "polyester",
+     "mentions_age": "Âge recommandé : 0-3 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Souris nordique en tissu, mais marionnette de doigt de 7,5 x 10 cm : format et prix de vente incompatibles."
+    }
+   ]
+  },
+  "N1": {
+   "animal": "lion",
+   "format": "doudou plat ou peluche",
+   "couleur": "jaune doux",
+   "requete": "doudou lion",
+   "candidats": [
+    {
+     "id": "1005012849468726",
+     "url": "https://fr.aliexpress.com/item/1005012849468726.html",
+     "disponible_fr": "non : page « introuvable » depuis la France (relevé du 16/10/2026)",
+     "statut": "rejeté",
+     "raison": "Doudou plat lion en gaze taupe (11,39 €) : fiche introuvable depuis la France."
+    },
+    {
+     "id": "1005008710094533",
+     "url": "https://fr.aliexpress.com/item/1005008710094533.html",
+     "titre": "Jouet en peluche Lion Super doux et mignon, 17cm/25cm/30cm, Animal en peluche moelleux pour enfants, oreiller de câlin, dessin animé, cadeaux d'anniversaire, décoration de maison",
+     "disponible_fr": "oui",
+     "boutique": "BOOKFONG Official Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102515989",
+     "boutique_avis_positifs_pct": "98.7",
+     "boutique_ventes_180j": "20,000+",
+     "note": "4.6",
+     "avis": 12,
+     "ventes": "293 vendus",
+     "variante_retenue": "Orange ; Hauteur=25cm",
+     "prix_achat": 12.69,
+     "port": 0.0,
+     "port_detail": "gratuit (seuil 10,00€ atteint par l'article seul), sinon 1.99 €",
+     "achat_plus_port": 12.69,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 1.96,
+     "variantes": [
+      {
+       "variante": "Couleur=Orange ; Hauteur=17cm",
+       "prix": "7,89€",
+       "stock": 1
+      },
+      {
+       "variante": "Couleur=Orange ; Hauteur=25cm",
+       "prix": "12,69€",
+       "stock": 5
+      },
+      {
+       "variante": "Couleur=Orange ; Hauteur=30cm",
+       "prix": "17,69€",
+       "stock": 303
+      }
+     ],
+     "coloris": [
+      "Orange"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 5-8 j (21 oct. - 24 oct.), depuis China",
+     "taille": "17/25/30 cm",
+     "matiere": "POLYESTER",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 18+,14 ans et plus,3-6 ans,6-12 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Lion 25 cm à 12,69 €, coefficient 1,96 ; la 17 cm n'a qu'un exemplaire en stock."
+    },
+    {
+     "id": "1005005249841617",
+     "url": "https://fr.aliexpress.com/item/1005005249841617.html",
+     "titre": "Nom personnalisé brodé bébé sucette apaiser serviette dormir bébé couette couverture de sécurité cadeau pour nouveau-né bébé nouveau-né",
+     "disponible_fr": "oui",
+     "boutique": "Personalized Baby Store",
+     "url_boutique": "https://fr.aliexpress.com/store/4919113",
+     "boutique_avis_positifs_pct": "98.4",
+     "boutique_ventes_180j": "2,000+",
+     "note": "4.8",
+     "avis": 8,
+     "ventes": "185 vendus",
+     "variante_retenue": "L5",
+     "prix_achat": 11.79,
+     "port": 0.0,
+     "port_detail": "livraison gratuite",
+     "achat_plus_port": 11.79,
+     "format_vente": "doudou plat",
+     "prix_vente": 19.9,
+     "coefficient": 1.69,
+     "variantes": [
+      {
+       "variante": "Couleur=A6",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A5",
+       "prix": "11,79€",
+       "stock": 50
+      },
+      {
+       "variante": "Couleur=A4",
+       "prix": "11,79€",
+       "stock": 46
+      },
+      {
+       "variante": "Couleur=A3",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L3",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=L2",
+       "prix": "11,79€",
+       "stock": 69
+      },
+      {
+       "variante": "Couleur=L1",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=A7",
+       "prix": "11,79€",
+       "stock": 57
+      },
+      {
+       "variante": "Couleur=P1",
+       "prix": "11,79€",
+       "stock": 68
+      },
+      {
+       "variante": "Couleur=L6",
+       "prix": "11,79€",
+       "stock": 63
+      },
+      {
+       "variante": "Couleur=L5",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=L4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P4",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=P3",
+       "prix": "11,79€",
+       "stock": 61
+      },
+      {
+       "variante": "Couleur=P2",
+       "prix": "11,79€",
+       "stock": 0
+      },
+      {
+       "variante": "Couleur=A2",
+       "prix": "11,79€",
+       "stock": 66
+      },
+      {
+       "variante": "Couleur=A1",
+       "prix": "11,79€",
+       "stock": 75
+      }
+     ],
+     "coloris": [
+      "A4",
+      "A5",
+      "A7",
+      "A6",
+      "A2",
+      "A3",
+      "A1",
+      "P3",
+      "L3",
+      "P4",
+      "L4",
+      "L1",
+      "L5",
+      "L6",
+      "L2",
+      "P2",
+      "P1"
+     ],
+     "livraison_fr": "Expédition standard AliExpress, 8-14 j (24 oct. - 30 oct.), depuis China",
+     "taille": "30 x 30 cm",
+     "matiere": "coton",
+     "mentions_age": "Tranche d'âge : 0-1 ans; Âge : BÉBÉS",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "brodés",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Lion en gaze 6 coloris (L1 à L6) chez Personalized Baby Store, prénom inclus, coefficient 1,69."
+    }
+   ]
+  },
+  "V1": {
+   "animal": "vache",
+   "format": "doudou plat ou peluche",
+   "couleur": "blanc et noir doux",
+   "requete": "vache doudou",
+   "candidats": [
+    {
+     "id": "1005009844046112",
+     "url": "https://fr.aliexpress.com/item/1005009844046112.html",
+     "titre": "25 cm Simulation Kyloe crème Highland vache Animal en peluche jouet doux en peluche Highland vache Cattlle peluche cadeau d'anniversaire pour enfants filles",
+     "disponible_fr": "oui",
+     "boutique": "Whitebeard' Store",
+     "url_boutique": "https://fr.aliexpress.com/store/1102527446",
+     "boutique_avis_positifs_pct": "97.9",
+     "boutique_ventes_180j": "20,000+",
+     "note": "4.8",
+     "avis": 46,
+     "ventes": "+ 900 vendus",
+     "variante_retenue": "B",
+     "prix_achat": 8.59,
+     "port": 1.99,
+     "port_detail": "1.99 € (gratuit dès 10,00€ d'achat)",
+     "achat_plus_port": 10.58,
+     "format_vente": "peluche",
+     "prix_vente": 24.9,
+     "coefficient": 2.35,
+     "variantes": [
+      {
+       "variante": "Couleur=C ; Hauteur=25cm",
+       "prix": "9,69€",
+       "stock": 162
+      },
+      {
+       "variante": "Couleur=B ; Hauteur=25cm",
+       "prix": "8,59€",
+       "stock": 12
+      },
+      {
+       "variante": "Couleur=A ; Hauteur=25cm",
+       "prix": "9,89€",
+       "stock": 10
+      },
+      {
+       "variante": "Couleur=D ; Hauteur=25cm",
+       "prix": "9,79€",
+       "stock": 9
+      }
+     ],
+     "coloris": [
+      "A",
+      "B",
+      "D",
+      "C"
+     ],
+     "livraison_fr": "AliExpress Selection Standard, 5-9 j (21 oct. - 25 oct.), depuis China",
+     "taille": "25 cm",
+     "matiere": "peluche courte, coton PP",
+     "mentions_age": "Remplissage : Coton PP; Âge recommandé : 3-6 ans,6-12 ans",
+     "ce_en71": "aucune mention CE ni EN 71 sur la fiche",
+     "yeux": "plastique",
+     "personnes_sur_photos": "aucune",
+     "statut": "rejeté",
+     "raison": "Vache des Highlands (pas noir et blanc) 25 cm, 8,59 € + 1,99 €, coefficient 2,35 ; les autres coloris à 9,69-9,89 €."
+    }
+   ]
+  }
+ }
+}
