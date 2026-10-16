@@ -1,0 +1,89 @@
+{%- liquid
+  assign menu = linklists[section.settings.menu]
+  assign liens = menu.links
+  assign coffret = section.blocks | where: 'type', 'coffret' | first
+  assign puces = section.settings.puce_1 | append: '||' | append: section.settings.puce_2 | append: '||' | append: section.settings.puce_3 | append: '||' | append: section.settings.puce_4 | split: '||'
+-%}
+
+{%- capture carte_mega -%}
+  {%- if coffret -%}
+    <a href="{{ coffret.settings.lien | default: routes.all_products_collection_url }}" class="card lift" {{ coffret.shopify_attributes }} style="display: flex; gap: 16px; align-items: center; background: #CFE3F2; padding: 14px">
+      <span style="flex: none; width: 112px; height: 112px; border-radius: 18px; overflow: hidden; background: #EAF3FA">
+        {%- if coffret.settings.image -%}{{ coffret.settings.image | image_url: width: 224 | image_tag: class: 'photo', loading: 'lazy', width: 112, height: 112, alt: coffret.settings.image.alt }}{%- endif -%}
+      </span>
+      <span style="display: flex; flex-direction: column; gap: 6px"><span class="serif" style="font-size: 19px; font-weight: 600; line-height: 1.2">{{ coffret.settings.titre | escape }}</span><span style="font-weight: 800; color: #3D6A8E">{{ coffret.settings.texte_lien | escape }}</span></span>
+    </a>
+  {%- endif -%}
+{%- endcapture -%}
+
+{%- capture carte_tiroir -%}
+  {%- if coffret -%}
+    <a href="{{ coffret.settings.lien | default: routes.all_products_collection_url }}" style="margin: 20px 22px 0; border-radius: 22px; overflow: hidden; background: #CFE3F2; display: flex; flex-direction: column">
+      <span style="display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #EAF3FA">
+        {%- if coffret.settings.image -%}{{ coffret.settings.image | image_url: width: 672 | image_tag: class: 'photo', loading: 'lazy', width: 336, height: 189, alt: coffret.settings.image.alt }}{%- endif -%}
+      </span>
+      <span style="padding: 14px 16px; display: flex; flex-direction: column; gap: 4px"><span class="serif" style="font-size: 19px; font-weight: 600">{{ coffret.settings.titre | escape }}</span><span style="font-weight: 800; color: #3D6A8E">{{ coffret.settings.texte_lien | escape }}</span></span>
+    </a>
+  {%- endif -%}
+{%- endcapture -%}
+
+<header data-cl="entete" style="background: #FBF8F2; position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #E3DDD2">
+  <div class="wrap hdr-in">
+    <div style="display: flex; align-items: center; gap: 4px">
+      <button type="button" class="burger" aria-label="Ouvrir le menu" aria-controls="menu-mobile" aria-expanded="false" data-cl="burger" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'burger' %}</button>
+      <a href="{{ routes.root_url }}" style="display: flex; align-items: center; gap: 10px" aria-label="{{ shop.name | escape }}, accueil">{% render 'cl-icone', nom: 'logo' %}<span class="serif logo-t" style="font-size: 28px; font-weight: 600">{{ shop.name }}</span></a>
+    </div>
+    <nav class="navd" aria-label="Menu principal">
+      <ul class="navl">
+        {%- for link in liens -%}
+          {%- if forloop.first and link.links.size > 0 -%}
+            <li class="navdd"><a href="{{ link.url }}" data-cl="lien-mega">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="Afficher le menu {{ link.title | escape }}" aria-controls="mega-doudous" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
+          {%- else -%}
+            <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </nav>
+    <div style="display: flex; gap: 2px; align-items: center">
+      <button type="button" aria-label="Rechercher" aria-controls="panneau-recherche" aria-expanded="false" data-cl="loupe" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'recherche' %}</button>
+      <a href="{{ routes.cart_url }}" aria-label="Panier, {{ cart.item_count }} article" data-cl="panier-ouvrir" style="width: 44px; height: 44px; color: #273444; display: flex; align-items: center; justify-content: center; position: relative">{% render 'cl-icone', nom: 'panier' %}
+        <span data-cl="compteur" style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 999px; background: #3D6A8E; color: #ffffff; font-size: 11px; font-weight: 800; align-items: center; justify-content: center; display: {% if cart.item_count > 0 %}flex{% else %}none{% endif %}">{{ cart.item_count }}</span>
+      </a>
+    </div>
+  </div>
+  {% render 'cl-mega-menu', liens: liens, titre_doudous: section.settings.titre_doudous, carte: carte_mega %}
+  {% render 'cl-panneau-recherche', puces: puces %}
+</header>
+
+{% render 'cl-tiroir-menu', liens: liens, titre_doudous: section.settings.titre_doudous, lien_aide: section.settings.lien_aide, carte: carte_tiroir %}
+
+{% schema %}
+{
+  "name": "En-tête",
+  "tag": "div",
+  "class": "cl-entete",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu" },
+    { "type": "text", "id": "titre_doudous", "label": "Titre de la première colonne", "default": "Doudous et peluches" },
+    { "type": "text", "id": "lien_aide", "label": "Lien Aide et contact (tiroir mobile)", "default": "/pages/aide" },
+    { "type": "header", "content": "Recherches fréquentes (libellé::url)" },
+    { "type": "text", "id": "puce_1", "label": "Puce 1", "default": "Doudou lapin::/collections/doudou-lapin" },
+    { "type": "text", "id": "puce_2", "label": "Puce 2", "default": "Ours en peluche::/collections/ours-en-peluche" },
+    { "type": "text", "id": "puce_3", "label": "Puce 3", "default": "Cadeau de naissance::/collections/cadeau-naissance" },
+    { "type": "text", "id": "puce_4", "label": "Puce 4", "default": "Coffret naissance::/collections/coffret-naissance" }
+  ],
+  "blocks": [
+    {
+      "type": "coffret",
+      "name": "Carte coffret",
+      "limit": 1,
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "titre", "label": "Titre", "default": "Le coffret naissance, prêt à offrir" },
+        { "type": "text", "id": "texte_lien", "label": "Texte du lien", "default": "Composer un coffret" },
+        { "type": "url", "id": "lien", "label": "Lien" }
+      ]
+    }
+  ]
+}
+{% endschema %}

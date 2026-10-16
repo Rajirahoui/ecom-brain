@@ -1,6 +1,8 @@
 {
   "type": "footer",
   "name": "Pied de page",
-  "sections": {},
-  "order": []
+  "sections": {
+    "pied": { "type": "cl-pied", "settings": { "menu": "footer" } }
+  },
+  "order": ["pied"]
 }

@@ -1,0 +1,30 @@
+<footer style="background: #273444; color: #ffffff">
+  <div class="wrap" style="padding-top: 56px; padding-bottom: 36px; display: flex; flex-direction: column; gap: 28px">
+    <div class="fcols">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px"><span class="serif" style="font-size: 28px; font-weight: 600">{{ shop.name }}</span><span style="font-size: 15px; opacity: .8">{{ section.settings.accroche | escape }}</span></div>
+      {%- for link in linklists[section.settings.menu].links -%}
+        <div class="fcol">
+          <button type="button" class="fcol-h" aria-expanded="false" aria-controls="pied-{{ forloop.index }}" data-cl="pied">{{ link.title | escape }}<span class="fcol-sign" data-cl="signe">+</span></button>
+          <div id="pied-{{ forloop.index }}" class="fcol-body">
+            {%- for sous_link in link.links -%}
+              <a href="{{ sous_link.url }}" style="min-height: 34px; display: flex; align-items: center; opacity: .9">{{ sous_link.title | escape }}</a>
+            {%- endfor -%}
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+    <span style="font-size: 13px; opacity: .65">© {{ shop.name }}. {{ section.settings.mentions | escape }}</span>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Pied de page",
+  "tag": "div",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" },
+    { "type": "text", "id": "accroche", "label": "Accroche", "default": "Doudous et peluches tout doux, dès la naissance." },
+    { "type": "text", "id": "mentions", "label": "Mentions", "default": "Prix TTC. Livraison offerte. Rétractation 14 jours." }
+  ]
+}
+{% endschema %}

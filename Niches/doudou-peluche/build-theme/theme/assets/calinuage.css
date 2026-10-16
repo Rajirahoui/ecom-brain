@@ -184,3 +184,6 @@ a{color:inherit;text-decoration:none}
 .cartg aside{position:static !important}
 .cimg{width:68px !important;height:68px !important}
 }
+.spanel:not(.on){display:none}
+body.cl-fige{overflow:hidden}
+.cl-entete{display:contents}

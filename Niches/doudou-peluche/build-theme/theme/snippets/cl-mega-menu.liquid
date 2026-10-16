@@ -1,0 +1,22 @@
+{%- comment -%}
+  Méga-menu Doudous, rendu en HTML au chargement et masqué en CSS (.mega sans .on).
+  Une colonne par lien de niveau 1 qui a des enfants ; titres de colonnes en <p>.
+  Paramètres : liens (linklist.links), titre_doudous, carte (HTML de la carte coffret).
+{%- endcomment -%}
+<div id="mega-doudous" class="mega" data-cl="mega">
+  <div class="wrap megag">
+    {%- for link in liens -%}
+      {%- if link.links.size > 0 -%}
+        <div>
+          <p class="mtitle">{% if forloop.first %}{{ titre_doudous | escape }}{% else %}{{ link.title | escape }}{% endif %}</p>
+          <ul class="mlist">
+            {%- for sous_link in link.links -%}
+              <li><a href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+    {{ carte }}
+  </div>
+</div>

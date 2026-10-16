@@ -12,7 +12,11 @@ if [ "${1:-}" = "--nouveau" ] || [ ! -f "$ICI/theme/.theme_id" ]; then
     --unpublished --theme "Calinuage v2" --json > "$SORTIE"
   python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["theme"]["id"])' "$SORTIE" > "$ICI/theme/.theme_id"
 else
+  ID="$(cat "$ICI/theme/.theme_id")"
+  ROLE="$(shopify theme list --store "$SHOPIFY_SHOP" --password "$SHOPIFY_ACCESS_TOKEN" --json \
+    | python3 -c 'import json,sys;print(next((t["role"] for t in json.load(sys.stdin) if str(t["id"])==sys.argv[1]),"absent"))' "$ID")"
+  [ "$ROLE" = "unpublished" ] || { echo "Refus : le thème $ID est '$ROLE', pas 'unpublished'. Rien n'est poussé." >&2; exit 1; }
   shopify theme push --path "$ICI/theme" --store "$SHOPIFY_SHOP" --password "$SHOPIFY_ACCESS_TOKEN" \
-    --theme "$(cat "$ICI/theme/.theme_id")"
+    --theme "$ID"
 fi
 echo "Aperçu : https://$SHOPIFY_SHOP/?preview_theme_id=$(cat "$ICI/theme/.theme_id")"

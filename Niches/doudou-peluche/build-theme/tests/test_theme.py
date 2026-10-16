@@ -34,6 +34,18 @@ def test_theme_check_sans_erreur():
     assert r.returncode == 0, (r.stdout + r.stderr)[-2000:]
 
 
+def test_menus_rendus_sans_condition_js():
+    """Les liens du menu sont dans le HTML : aucun {% if %} ne conditionne le panneau a un etat JS."""
+    mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
+    tiroir = (THEME / "snippets/cl-tiroir-menu.liquid").read_text()
+    for s in (mega, tiroir):
+        assert "for link in" in s and "link.url" in s
+    assert 'hidden' not in mega.split("for link in")[0], "le panneau ne doit pas porter l'attribut hidden"
+
+def test_titres_de_colonnes_en_p():
+    mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
+    assert not re.search(r"<h[1-6]", mega)
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

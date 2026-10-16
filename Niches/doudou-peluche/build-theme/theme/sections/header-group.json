@@ -2,10 +2,15 @@
   "type": "header",
   "name": "En-tête",
   "sections": {
-    "annonce": {
-      "type": "cl-annonce",
-      "settings": {}
+    "annonce": { "type": "cl-annonce", "settings": {} },
+    "entete": {
+      "type": "cl-entete",
+      "settings": { "menu": "main-menu" },
+      "blocks": {
+        "coffret": { "type": "coffret", "settings": { "lien": "shopify://collections/coffret-naissance" } }
+      },
+      "block_order": ["coffret"]
     }
   },
-  "order": ["annonce"]
+  "order": ["annonce", "entete"]
 }
