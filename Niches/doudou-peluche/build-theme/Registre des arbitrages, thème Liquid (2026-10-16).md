@@ -1,0 +1,89 @@
+---
+type: registre
+niche: doudou-peluche
+date: 2026-10-16
+---
+
+# Registre des arbitrages du thème Liquid Calinuage
+
+Décisions prises en cours d'exécution du plan `Niches/doudou-peluche/Plan, thème Liquid Calinuage (2026-10-16).md`, avec leur coût si elles sont fausses. Revue finale et mineurs reportés en fin de liste.
+
+- - T6 « événement cl:ajout » contre T7 « un seul écouteur submit délégué » : Ruling: T6 ne pose ni écouteur ni événement ; le formulaire porte data-cl-ajout et seul le module panier de T7 l'intercepte par délégation : le plan décrit deux mécanismes pour un même clic, la mémoire « un seul propriétaire du clic » tranche ; coût si faux : un événement à rajouter.
+- Ruling: boutique sans mot de passe depuis le 16/10 (décision de Raji : « elle est en ligne, plus besoin de mdp ») : la contrainte « sous mot de passe » du plan tombe ; T10 lit l'aperçu sans étape /password ; Horizon reste le thème actif, produits DRAFT ; coût si faux : rien de visible tant qu'aucun produit n'est actif.
+- Task 1: Ruling: page d'attente sans castelet (CASTELET_ICI) : le castelet arrive en Task 5, la page d'attente est hors trafic (mot de passe retiré par Raji) ; coût si faux : un render à ajouter
+- Task 1: Ruling: bouton mot de passe en <details> au lieu d'un état JS : zéro JS sur la page d'attente ; coût si faux : aucun
+- Task 1: Ruling: preload_tag au lieu de <link rel=preload> : theme check AssetPreload ; coût si faux : aucun
+- Task 2: Ruling: méga = une colonne par lien de niveau 1 ayant des enfants (Doudous, Cadeau de naissance, Conseils) ; brief disait colonnes = enfants de Doudous, contradictoire avec test_donnees : test et carte SEO font foi ; coût si faux : réordonner le menu
+- Task 2: Ruling: tiroir = Doudous en sous-liste puis niveaux 1 restants et leurs enfants à plat, sans doublon, plus Aide et contact en réglage ; coût si faux : ordre du tiroir différent de la maquette
+- Task 2: Ruling: wrapper de section cl-entete en display:contents : sinon le sticky du header est borné à sa section ; coût si faux : aucun
+- Task 2: Ruling: pousser.sh refuse un thème non 'unpublished' : Calinuage v2 s'est retrouvé live le 16/10 sans action de ma part, Raji a remis Horizon ; coût si faux : aucun
+- Task 2: Ruling: tests/tous.py lance tous les fichiers de test (commande unique pour task-done) ; coût si faux : aucun
+- Task 3: Ruling: espace de métachamps 'cal' au lieu de 'cl' : Shopify exige 3 caractères minimum (TOO_SHORT) ; toutes les tâches suivantes lisent product.metafields.cal.* et collection.metafields.cal.* ; coût si faux : aucun
+- Task 3: Ruling: collections publiées sur Online Store dans catalogue.poser (publishablePublish) : sinon 404 sur l'aperçu ; coût si faux : aucun
+- Task 3: Ruling: coffret-naissance sans h2/texte/FAQ SEO (cats_seo n'en a pas) ; title, intro et meta écrits depuis la page Coffret de la maquette ; coût si faux : bloc SEO à écrire plus tard
+- Task 4: Ruling: pastille de carte = « Brodé au prénom » (perso) sinon « Dès la naissance » si cal.tous_ages, au lieu du typeLabel de la maquette : suit le brief ; coût si faux : une ligne
+- Task 4: Ruling: carte perso sans ajout rapide (lien vers la fiche) : le prénom est obligatoire ; coût si faux : aucun
+- Task 4: Ruling: ajout rapide en formulaire natif sans écouteur JS en Task 4 ; le module panier (Task 7) sera l'unique propriétaire du submit : pré-vol T7 ; coût si faux : redirection vers /cart d'ici là
+- Task 4: Ruling: filtres = liens url_to_add/url_to_remove sur collection.filters de type list ; Raji doit activer dans Search & Discovery le filtre métachamp cal.animal et l'option Coloris ; coût si faux : aucun filtre affiché tant que non activé
+- Task 4: Ruling: tri en <details> + liens ?sort_by= qui reprennent les filtres actifs ; 3 tris de la maquette ; coût si faux : aucun
+- Task 4: Ruling: ajout cl-liste-collections, cl-chips-filtres, cl-bord-nuage (snippets/sections non listés au brief) : nécessaires aux gabarits ; coût si faux : aucun
+- Task 4: Ruling: idée « doudou en double » pointe /collections/doudou (la fiche nuage-ourson n'existe pas encore) ; coût si faux : lien à repointer en Task 9
+- Task 4: Ruling: cl-meta n'ajoute plus le nom de boutique quand le title contient déjà « | » : title SEO doublé « | Calinuage | Ma boutique » vu sur l'aperçu ; coût si faux : aucun
+- Task 5: Ruling: coffret d'accueil statique (contenu + bouton vers /collections/coffret-naissance) au lieu du composeur en 3 étapes de la maquette ; le brief disait /pages/coffret-naissance mais la carte SEO met le coffret en collection ; coût si faux : composeur à réintroduire
+- Task 5: Ruling: copy à crochets retirée du client : « le second vous coûte [AVANTAGE] € de moins » coupé dans Double et FAQ, question délai omise (revient quand le délai décomposé existe), « Total : [PRIX] € » supprimé : gate HALAL ; coût si faux : deux phrases à remettre
+- Task 5: Ruling: test anti-crochets ignore le code Liquid (collections[...]) : le test visait la copy ; coût si faux : aucun
+- Task 5: Ruling: cl-une et cl-guides se masquent quand la collection ou le blog est vide (pas de grille fantôme) ; coût si faux : aucun
+- Task 5: Ruling: cl-faq émet un FAQPage JSON-LD : copy existante, aucune donnée inventée ; coût si faux : aucun
+- Task 5: Note: pousser templates/*.json écrase les réglages faits par Raji dans l'éditeur de thème ; à traiter avant que Raji édite (pull ou --ignore) ; coût si faux : réglages perdus
+- Task 5: Note: title de l'accueil = « Ma boutique » tant que Raji n'a pas renommé la boutique (admin, non modifiable par API)
+- Task 6: Ruling: snippets partagés cl-galerie, cl-options, cl-accordeons-produit, cl-teinte (non listés au brief) : fiche simple et brodée partagent galerie, variantes et accordéons ; coût si faux : aucun
+- Task 6: Ruling: variantes en boutons radio natifs (form=) + JSON des variantes ; module variantes met à jour id, prix, média, URL ; aucun écouteur submit (réservé au module panier, Task 7) ; coût si faux : aucun
+- Task 6: Ruling: fiche brodée = un produit par animal (gabarit product.perso) ; « 1. L'animal » = liens vers les autres produits de la collection doudou-personnalise : la maquette changeait d'animal dans une page unique ; coût si faux : aller-retour de page au changement d'animal
+- Task 6: Ruling: bouton brodé disabled en HTML, activé par JS quand le prénom est saisi ; sans JS la fiche brodée ne s'achète pas : exigence du brief (vrai disabled) ; coût si faux : achat impossible sans JS
+- Task 6: Ruling: prénom nettoyé côté client (lettres, accents, espace, trait d'union, apostrophe) et coupé à lettres_max ; emoji et HTML retirés de la valeur envoyée ; coût si faux : aucun
+- Task 6: Ruling: réglage global responsable_ue ajouté (RSGP art. 19) ; Fabricant + responsable UE + référence affichés avant le bouton, masqués si vides ; coût si faux : Raji doit remplir le réglage avant SHIP GATE
+- Task 6: Ruling: copy à crochets retirée (« [Avertissements du fabricant] », « + [PRIX] € » de l'encart coffret, délai) ; encart coffret = lien vers la collection : gate HALAL ; coût si faux : phrases à remettre quand la donnée existe
+- Task 6: Ruling: contrôle comportemental (prénom vide, 30 caractères, emoji) reporté en Task 9/10 : un produit DRAFT ne s'affiche pas sur la vitrine et la boutique n'a plus de mot de passe ; nettoyer() vérifié sous node ; coût si faux : défaut découvert en Task 10
+- Task 7: Ruling: ajouts mis en file (promesses chaînées) au lieu d'ignorer le second clic : le brief demandait à la fois « ignoré tant que la requête court » et « double clic = 1 ligne qty 2 » ; la file donne qty 2, une ligne, tiroir ouvert une fois ; coût si faux : un double clic accidentel ajoute 2 doudous
+- Task 7: Ruling: section cl-tiroir-panier (rendu SRA) + snippet cl-tiroir-panier (contenu_seul) + snippet cl-panier-ligne partagé tiroir/page ; test des propriétés suit le render ; coût si faux : aucun
+- Task 7: Ruling: compteur reste [data-cl="compteur"] (posé en Task 2) au lieu de [data-cl-compteur] ; coût si faux : aucun
+- Task 7: Ruling: 422 relu par /?sections : si le compte a monté, tiroir ouvert + description du 422 en note ; jamais err.message : mémoire ajout-panier ; coût si faux : aucun
+- Task 7: Ruling: carte cadeau = attribut de panier « Carte cadeau » + note 120 caractères, au lieu de la case seule de la maquette ; suggestion plaid = réglage global panier_suggestion, masqué si vide ; coût si faux : aucun
+- Task 7: Note: format monétaire boutique « €0,00 » ; Raji doit régler « {{amount_with_comma_separator}} € » dans Paramètres > Devises (non modifiable par API)
+- Task 7: Ruling: contrôle double clic reporté en Task 9/10 (aucun produit visible sur la vitrine) ; coût si faux : défaut découvert en Task 10
+- Task 8: Ruling: pas de page /pages/coffret-naissance ni de composer : la carte SEO met « coffret naissance » sur la collection (7 collections sur 10 en SERP) ; une page doublerait l'URL ; coût si faux : composer à construire plus tard sur la collection
+- Task 8: Ruling: textes des pages sécurité et aide en réglages de section (corps de page vide) : copy maquette éditable dans l'éditeur ; coût si faux : aucun
+- Task 8: Ruling: questions à crochets retirées de l'aide (délai, pays d'expédition, délai de remboursement) ; « moyens de paiement » rendu par shop.enabled_payment_types ; e-mail = shop.email ; délai de réponse retiré : gate HALAL ; coût si faux : trois réponses à écrire quand la donnée existe
+- Task 8: Ruling: guide « choisir le premier doudou » publié sans la carte produit « [PRIX] € » de la maquette ; 5 articles en brouillon (corps provisoire) : le plan le prévoyait ; la boutique est sans mot de passe donc l'article est public ; coût si faux : dépublier
+- Task 8: Ruling: politiques (CGV, confidentialité, remboursement) stylées par CSS .shopify-policy__* ; contenu posé à la SHIP GATE (hors plan) ; /policies/* en 404 d'ici là ; coût si faux : aucun
+- Task 8: Ruling: pousser.sh échoue sur « pushed with errors » + test de non-régression ; test statique interdit les filtres dans les arguments de render : trois pages en Liquid error passées inaperçues ; coût si faux : aucun
+- Task 8: Ruling: .rail-m{scroll-padding-inline:20px} : le scroll-snap collait la 1re carte au bord à 390 px (aide, et rails de l'accueil) ; coût si faux : aucun
+- Task 9: Ruling: pas d'option « Formule / En double » sur Plume : l'avantage du second n'est pas fixé (BRIEF §4) ; la section « Prévu en double » de la fiche reste masquée ; coût si faux : une option à ajouter
+- Task 9: Ruling: pas de coffret de travail : aucun prix décidé ; la collection coffret-naissance affiche son état vide ; coût si faux : un produit à créer
+- Task 9: Ruling: métachamps de preuve (certificat, fabricant, tous_ages, dimensions, entretien, référence) laissés vides + test qui l'interdit : certificats fournisseur en attente ; coût si faux : aucun
+- Task 9: Ruling: images renommées sans âge (cal-premiers-calins, cal-compagnon-sieste, cal-ami-aventures) et branchées en shopify://shop_images dans index, en-tête, collection, produit, sécurité ; coût si faux : aucun
+- Task 9: Ruling: produits_dev ne touche pas un produit que Raji a passé hors DRAFT ; coût si faux : aucun
+- Task 10: Ruling: pas d'étape mot de passe dans le harnais : Raji a retiré le mot de passe boutique le 16/10 ; coût si faux : une étape à remettre
+- Task 10: Ruling: /pages/coffret-naissance retiré de la liste (pas de page, Task 8) ; coût si faux : aucun
+- Task 10: Ruling: fiches testées dans une fenêtre accordée par Raji (15 min max) : 2 produits ACTIVE sans tag ni type, publiés le temps du test, puis DRAFT + tags restaurés ; cumul environ 9 min 30 ; une fermeture a échoué en silence (sortie avalée par grep -c), relancée et vérifiée par requête ; coût si faux : produit visible quelques minutes de plus
+- Task 10: Ruling: « ne convient pas » autorisé sur /blogs/conseils/* seulement : le guide cite la mention à fuir, copy validée ; coût si faux : aucun
+- Task 10: Ruling: barre d'aperçu Shopify (#PBarNextFrameWrapper, plein écran) retirée avant les clics : absente chez le client ; coût si faux : aucun
+- Task 10: Ruling: Lighthouse local mobile (devtools) : accueil LCP 4,0 s dont TTFB 2,6 s d'aperçu non caché, part du thème environ 1,4 s, CLS 0,03 ; fiche score 98, LCP 1,9 s, CLS 0,001 ; aucun correctif, à remesurer après publication ; coût si faux : LCP accueil au-dessus de 2,5 s en réel
+- Task 10: Note: avec bandeau cookies Shopify, le LCP de l'accueil devient le texte du bandeau (4,6 s) ; à voir avec Raji (bandeau compact) avant lancement
+- Final review: comprehensive-review:code-reviewer (opus), 0 Critical, 4 Important, 10 Minor
+- Final: fixed I-1 prénom accentué cassé par les touches mortes : test_prenom_ne_casse_pas_les_touches_mortes RED→GREEN, suite 28/28
+- Final: fixed I-2 « dès la naissance » / « ci-dessous » affichés sans donnée : test_age_et_fabricant_seulement_si_renseignes RED→GREEN, suite 28/28
+- Final: fixed I-3 liens coffret vers une collection vide : test_liens_coffret_masques_tant_que_la_collection_est_vide RED→GREEN, suite 28/28
+- Final: fixed I-4 fermeture de fenêtre silencieuse : test_fermeture_de_fenetre_echoue_bruyamment RED→GREEN, suite 28/28
+- Final: Ruling: M-8 « Norme CE et EN 71 sur chaque fiche » (bandeau, tiroir, accueil) gardé : promesse de marque tenue par la SHIP GATE (pas de certificat, pas de mise en ligne) ; à cocher au passage HALAL ; coût si faux : allégation fausse si un produit sort sans certificat
+- Final: Ruling: FAQ « testés pour tous les âges » gardée : règle de sélection de la boutique (refus des modèles 3+), même logique que M-8 ; coût si faux : idem
+- Final: Ruling: liens de menu « Coffret naissance » gardés malgré la collection vide : données de menu, règle SEO 4 (4 produits avant d'entrer au menu) à appliquer quand le catalogue arrive ; coût si faux : un lien vers une page vide
+- Final: minor (deferred): M-1 outils de tri/filtre visibles sur collection vide ; texte SEO dépendant du H2
+- Final: minor (deferred): M-2 carte cadeau non retirable une fois cochée
+- Final: minor (deferred): M-3 aperçu brodé sans texte pour ours/nuage
+- Final: minor (deferred): M-4 erreur panier non effacée après un ajout réussi ; erreur perdue sur la page panier
+- Final: minor (deferred): M-5 « Épuisé » pour une combinaison inexistante
+- Final: minor (deferred): M-6 recherche par handle à la traîne de l'index (relance juste après création)
+- Final: minor (deferred): M-7 premier push --nouveau sans contrôle « pushed with errors »
+- Final: minor (deferred): M-9 tiroir panier sans piège de focus ni retour du focus
+- Final: minor (deferred): M-10 JSON-LD produit sans image quand le produit n'a pas de média
