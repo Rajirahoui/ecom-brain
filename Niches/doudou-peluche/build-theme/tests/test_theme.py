@@ -38,9 +38,9 @@ def test_menus_rendus_sans_condition_js():
     """Les liens du menu sont dans le HTML : aucun {% if %} ne conditionne le panneau a un etat JS."""
     mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
     tiroir = (THEME / "snippets/cl-tiroir-menu.liquid").read_text()
-    for s in (mega, tiroir):
-        assert "for link in" in s and "link.url" in s
-    assert 'hidden' not in mega.split("for link in")[0], "le panneau ne doit pas porter l'attribut hidden"
+    assert "for sous_link in link.links" in mega and "petit_link.url" in mega
+    assert "for link in" in tiroir and "link.url" in tiroir
+    assert 'hidden' not in mega.split("for sous_link in")[0], "le panneau ne doit pas porter l'attribut hidden"
 
 def test_titres_de_colonnes_en_p():
     mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
@@ -185,6 +185,26 @@ def test_liens_coffret_masques_tant_que_la_collection_est_vide():
     for f in ("sections/cl-produit.liquid", "sections/cl-collection.liquid", "sections/cl-entete.liquid",
               "sections/cl-coffret.liquid", "sections/cl-castelet.liquid"):
         assert "collections['coffret-naissance'].products_count" in (THEME / f).read_text(), f
+
+def test_un_mega_menu_par_entree_a_enfants():
+    """Doudous, Peluches et Cadeau de naissance ont chacun leur panneau, à colonnes sur 3 niveaux."""
+    entete = (THEME / "sections/cl-entete.liquid").read_text()
+    mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
+    tiroir = (THEME / "snippets/cl-tiroir-menu.liquid").read_text()
+    js = (THEME / "assets/calinuage.js").read_text()
+    assert "mega-{{ link.handle }}" in mega and 'aria-controls="mega-{{ link.handle }}"' in entete
+    i = entete.find("for link in liens"); j = entete.find("render 'cl-mega-menu'")
+    assert 0 <= i < j and "endfor" in entete[i:j + 200], "le méga-menu doit être rendu dans la boucle des entrées"
+    for f, nom in ((mega, "mega"), (tiroir, "tiroir")):
+        assert "sous_link.links" in f, f"{nom} : 3e niveau non rendu"
+    assert "querySelectorAll('[data-cl=\"mega\"]')" in js or "toutes('[data-cl=\"mega\"]')" in js
+
+def test_apercu_lit_le_menu_complet():
+    import json
+    g = json.loads((THEME / "sections/header-group.json").read_text())
+    assert g["sections"]["entete"]["settings"]["menu"] == "menu-apercu"
+    f = json.loads((THEME / "sections/footer-group.json").read_text())
+    assert f["sections"]["pied"]["settings"]["menu"] == "pied-apercu"
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

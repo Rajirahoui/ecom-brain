@@ -9,7 +9,7 @@
     "entete": {
       "type": "cl-entete",
       "settings": {
-        "menu": "main-menu"
+        "menu": "menu-apercu"
       },
       "blocks": {
         "coffret": {

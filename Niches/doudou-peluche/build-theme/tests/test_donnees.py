@@ -6,25 +6,59 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "donnees"))
 import navigation
 
 
+def _feuilles(liens):
+    """Ancres réellement rendues : niveau 1, et tout lien sans enfants (les titres de colonne sont des <p>)."""
+    out = []
+    for t, u, enfants in liens:
+        out.append((t, u))
+        for tt, uu, petits in enfants:
+            if petits:
+                out += [(ttt, uuu) for ttt, uuu, _ in petits]
+            else:
+                out.append((tt, uu))
+    return out
+
+
 def test_menu_principal_suit_la_carte_seo():
-    titres = [t for t, _, _ in navigation.menus_attendus()["main-menu"]]
-    assert titres == ["Doudous", "Doudou lapin", "Ours en peluche", "Cadeau de naissance",
-                      "Doudou personnalisé", "Conseils"]
-    doudous = navigation.menus_attendus()["main-menu"][0]
+    m = navigation.menus_attendus()["main-menu"]
+    assert [t for t, _, _ in m] == ["Doudous", "Peluches", "Doudou personnalisé", "Cadeau de naissance", "Conseils"]
+    doudous, peluches = m[0], m[1]
     assert doudous[1] == "/collections/doudou"
-    assert [e[0] for e in doudous[2]] == ["Doudou bébé", "Doudou personnalisé", "Doudou lapin",
-                                          "Ours en peluche", "Doudou plat"]
+    assert [c[0] for c in doudous[2]] == ["Doudous", "Par animal"]
+    assert [c[0] for c in peluches[2]] == ["Forêt", "Ferme", "Savane et banquise", "Fantastiques", "Domestiques", "Pour dormir"]
+    assert ("Ours en peluche", "/collections/ours-en-peluche") in [(t, u) for t, u, _ in peluches[2][0][2]]
+
+
+def test_trois_niveaux_au_plus():
+    for t, u, enfants in navigation.menus_attendus()["main-menu"]:
+        for tt, uu, petits in enfants:
+            assert all(not p[2] for p in petits), (t, tt)
 
 
 def test_une_url_par_ancre():
     vu = {}
-    for t, u, enfants in navigation.menus_attendus()["main-menu"]:
-        for tt, uu, _ in [(t, u, None)] + list(enfants):
-            vu.setdefault(uu, set()).add(tt)
+    for t, u in _feuilles(navigation.menus_attendus()["main-menu"]):
+        vu.setdefault(u, set()).add(t)
     variantes_permises = {"/collections/cadeau-naissance": {"Cadeau de naissance", "Idées de cadeau de naissance"},
                           "/collections/doudou": {"Doudous", "Doudou bébé"}}
     for u, t in vu.items():
         assert len(t) == 1 or t <= variantes_permises.get(u, set()), (u, t)
+
+
+def test_elagage_a_quatre_produits_actifs():
+    arbre = [("Doudous", "/collections/doudou", [
+                ("Par animal", "/collections/doudou", [("Doudou lapin", "/collections/doudou-lapin", []),
+                                                       ("Doudou ours", "/collections/doudou-ours", [])])]),
+             ("Peluches", "/collections/peluche", [
+                ("Ferme", "/collections/peluche", [("Peluche cheval", "/collections/peluche-cheval", [])])]),
+             ("Conseils", "/blogs/conseils", [("Laver un doudou", "/blogs/conseils/laver-un-doudou", []),
+                                              ("Choisir", "/blogs/conseils/choisir-premier-doudou", []),
+                                              ("Sécurité", "/pages/securite-doudou", [])])]
+    comptes = {"doudou": 6, "doudou-lapin": 4, "doudou-ours": 3, "peluche": 2, "peluche-cheval": 1}
+    out = navigation.elaguer(arbre, comptes, articles_publies={"choisir-premier-doudou"})
+    assert [t for t, _, _ in out] == ["Doudous", "Conseils"]
+    assert [p[0] for p in out[0][2][0][2]] == ["Doudou lapin"]
+    assert [c[0] for c in out[1][2]] == ["Choisir", "Sécurité"]
 
 
 def test_ecriture_refuse_une_autre_boutique():
@@ -85,6 +119,12 @@ def test_namespace_au_moins_trois_caracteres():
     for x in catalogue.collections_attendues().values():
         espaces |= {m["namespace"] for m in catalogue._metachamps(x)}
     assert all(len(e) >= 3 for e in espaces), espaces
+
+
+def test_elagage_verifie_aussi_l_entree_de_niveau_1():
+    arbre = [("Cadeau de naissance", "/collections/cadeau-naissance", [
+                ("Conseils", "/blogs/conseils", [("Sécurité", "/pages/securite-doudou", [])])])]
+    assert navigation.elaguer(arbre, {"cadeau-naissance": 0}, set()) == []
 
 
 def test_pages_attendues():

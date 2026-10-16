@@ -1,12 +1,21 @@
 {%- comment -%}
   Tiroir mobile. Toujours rendu (liens dans le HTML), ouvert par la classe .on.
-  Le premier lien de niveau 1 (Doudous) devient une sous-liste dépliée ; les autres liens
-  de niveau 1 et leurs enfants sont listés à plat, sans répéter ce qui est déjà sous Doudous.
-  Paramètres : liens, titre_doudous, lien_aide, carte.
+  Chaque entrée de niveau 1 qui a des enfants devient une sous-liste dépliable (la première est ouverte) ;
+  les titres de colonne (niveau 2 avec enfants) y sont des intertitres, leurs liens dessous.
+  Une entrée de niveau 1 sans enfant dont l'URL figure déjà dans une sous-liste n'est pas répétée.
+  Paramètres : liens, lien_aide, carte.
 {%- endcomment -%}
 {%- liquid
-  assign urls_doudous = liens.first.links | map: 'url' | join: '|'
-  assign urls_doudous = '|' | append: urls_doudous | append: '|'
+  assign deja = '|'
+  for link in liens
+    for sous_link in link.links
+      assign deja = deja | append: sous_link.url | append: '|'
+      for petit_link in sous_link.links
+        assign deja = deja | append: petit_link.url | append: '|'
+      endfor
+    endfor
+  endfor
+  assign premier_deplie = true
 -%}
 <div class="mveil" data-cl="voile"></div>
 <nav id="menu-mobile" class="mdrawer" data-cl="tiroir" aria-label="Menu">
@@ -16,23 +25,26 @@
   </div>
   <ul class="mul">
     {%- for link in liens -%}
-      {%- assign cle = '|' | append: link.url | append: '|' -%}
-      {%- if forloop.first -%}
-        <li><button type="button" class="mlink" aria-controls="sous-doudous" aria-expanded="true" data-cl="sous">{{ titre_doudous | escape }}<span data-cl="signe" style="font-size: 24px; color: #3D6A8E">−</span></button>
-          <ul id="sous-doudous" class="msubl on">
+      {%- if link.links.size > 0 -%}
+        <li><button type="button" class="mlink" aria-controls="sous-{{ link.handle }}" aria-expanded="{{ premier_deplie }}" data-cl="sous">{{ link.title | escape }}<span data-cl="signe" style="font-size: 24px; color: #3D6A8E">{% if premier_deplie %}−{% else %}+{% endif %}</span></button>
+          <ul id="sous-{{ link.handle }}" class="msubl{% if premier_deplie %} on{% endif %}">
+            <li><a class="msub" href="{{ link.url }}">Voir tout : {{ link.title | escape }}</a></li>
             {%- for sous_link in link.links -%}
-              <li><a class="msub" href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li>
+              {%- if sous_link.links.size > 0 -%}
+                <li><p class="msubt">{{ sous_link.title | escape }}</p></li>
+                {%- for petit_link in sous_link.links -%}
+                  <li><a class="msub" href="{{ petit_link.url }}">{{ petit_link.title | escape }}</a></li>
+                {%- endfor -%}
+              {%- else -%}
+                <li><a class="msub" href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li>
+              {%- endif -%}
             {%- endfor -%}
           </ul>
         </li>
-      {%- elsif urls_doudous contains cle -%}
+        {%- assign premier_deplie = false -%}
       {%- else -%}
-        <li><a class="mlink" href="{{ link.url }}">{{ link.title | escape }}</a></li>
-        {%- for sous_link in link.links -%}
-          {%- unless sous_link.url == link.url -%}
-            <li><a class="mlink" href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li>
-          {%- endunless -%}
-        {%- endfor -%}
+        {%- assign cle = '|' | append: link.url | append: '|' -%}
+        {%- unless deja contains cle -%}<li><a class="mlink" href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endunless -%}
       {%- endif -%}
     {%- endfor -%}
     {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ lien_aide }}">Aide et contact</a></li>{%- endif -%}

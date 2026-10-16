@@ -58,7 +58,10 @@ def controler_html(chemin, html):
             i = propre.index(chaine)
             echecs.append(f"{chemin} : chaîne interdite {chaine!r} : …{propre[max(0, i - 60):i + 40]!r}")
     for titre, url, enfants in navigation.menus_attendus()["main-menu"]:
-        for t, u, _ in [(titre, url, None)] + list(enfants):
+        liens = [(titre, url)]
+        for t, u, petits in enfants:
+            liens += [(tt, uu) for tt, uu, _ in petits] if petits else [(t, u)]
+        for t, u in liens:
             if f'href="{u}"' not in propre:
                 echecs.append(f"{chemin} : lien de menu absent du HTML initial : {t} ({u})")
     return echecs

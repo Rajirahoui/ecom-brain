@@ -114,6 +114,22 @@ Le méga-menu reçoit une colonne « Par animal » quand au moins deux animaux o
 
 Côté thème, rien à coder : la colonne vient du menu Shopify (`build-theme/donnees/navigation.py`).
 
+## Menu par thèmes (validé par Raji le 16/10)
+
+Modèle repris de peluche.fr (`_donnees/marche/peluche-fr.md`) : tout rangé par animal sous des thèmes, des pages catégorie simples classées 1er à 3e sur 31 requêtes « peluche X ». Les thèmes sont des **titres de colonne en `<p>`, sans page** : aucun risque de cannibalisation.
+
+- **Barre :** Doudous ▾ · Peluches ▾ · Doudou personnalisé · Cadeau de naissance ▾ · Conseils.
+- **Doudous ▾ :** Doudous (bébé, plat, personnalisé) · Par animal (lapin, ours, renard, vache, girafe, éléphant, souris, mouton, lion, dinosaure, hippopotame, panda, tortue) · carte coffret.
+- **Peluches ▾ :** Forêt (ours en peluche, lapin, renard, hérisson) · Ferme (cheval, mouton, cochon, poule) · Savane et banquise (koala, singe, panda, girafe, hippopotame) · Fantastiques (dinosaure, licorne) · Domestiques (chien) · Pour dormir (peluche musicale bébé, peluche veilleuse).
+- **Cadeau de naissance ▾ :** idées, garçon, coffret · Conseils.
+
+Ajouts de peluche.fr, tous de type collection : peluche cheval 1 900, cochon 1 600, mouton 1 600, poule 1 300, hérisson 1 300 (doudou hérisson 1 000 à part), hippopotame 1 300 (doudou hippopotame 1 600 à part), peluche musicale bébé 1 300, peluche veilleuse 880 ; « peluche ourson » 9 900 et « nounours en peluche » 1 600 vont sur `ours-en-peluche`. Non ciblés : bouillotte peluche (chauffant), chaton peluche (animaleries), peluche en crochet (tutoriels), sos doudou (article).
+
+**Deux menus Shopify, posés par `build-theme/donnees/navigation.py` :**
+- `menu-apercu` et `pied-apercu` : la structure complète, lue par le thème Calinuage tant qu'il est en aperçu.
+- `main-menu` et `footer` : la même structure **élaguée** (règle 4 : un lien de collection n'apparaît qu'à 4 produits actifs, un article seulement s'il est publié). C'est ce que voit le public, et le menu grandit tout seul en relançant le script.
+- **À la SHIP GATE :** repasser les réglages « Menu » de l'en-tête et du pied du thème sur `main-menu` et `footer` avant publication.
+
 ## Règles de build (thème Shopify)
 
 1. Méga-menu et tiroir mobile rendus en HTML dès le chargement, masqués en CSS, jamais injectés en JavaScript. Contrôle : `curl` de la page, compter les `<a href="/collections/`.

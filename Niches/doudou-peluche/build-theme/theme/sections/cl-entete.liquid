@@ -36,8 +36,8 @@
     <nav class="navd" aria-label="Menu principal">
       <ul class="navl">
         {%- for link in liens -%}
-          {%- if forloop.first and link.links.size > 0 -%}
-            <li class="navdd"><a href="{{ link.url }}" data-cl="lien-mega">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="Afficher le menu {{ link.title | escape }}" aria-controls="mega-doudous" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
+          {%- if link.links.size > 0 -%}
+            <li class="navdd"><a href="{{ link.url }}" data-cl="lien-mega" data-mega="mega-{{ link.handle }}">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="Afficher le menu {{ link.title | escape }}" aria-controls="mega-{{ link.handle }}" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
           {%- else -%}
             <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
           {%- endif -%}
@@ -51,11 +51,19 @@
       </a>
     </div>
   </div>
-  {% render 'cl-mega-menu', liens: liens, titre_doudous: section.settings.titre_doudous, carte: carte_mega %}
+  {%- for link in liens -%}
+    {%- if link.links.size > 0 -%}
+      {%- if forloop.first -%}
+        {% render 'cl-mega-menu', link: link, carte: carte_mega %}
+      {%- else -%}
+        {% render 'cl-mega-menu', link: link %}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
   {% render 'cl-panneau-recherche', puces: puces %}
 </header>
 
-{% render 'cl-tiroir-menu', liens: liens, titre_doudous: section.settings.titre_doudous, lien_aide: section.settings.lien_aide, carte: carte_tiroir %}
+{% render 'cl-tiroir-menu', liens: liens, lien_aide: section.settings.lien_aide, carte: carte_tiroir %}
 
 {%- unless template.name == 'cart' -%}{% render 'cl-tiroir-panier' %}{%- endunless -%}
 
@@ -66,7 +74,6 @@
   "class": "cl-entete",
   "settings": [
     { "type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu" },
-    { "type": "text", "id": "titre_doudous", "label": "Titre de la première colonne", "default": "Doudous et peluches" },
     { "type": "text", "id": "lien_aide", "label": "Lien Aide et contact (tiroir mobile)", "default": "/pages/aide" },
     { "type": "header", "content": "Recherches fréquentes (libellé::url)" },
     { "type": "text", "id": "puce_1", "label": "Puce 1", "default": "Doudou lapin::/collections/doudou-lapin" },

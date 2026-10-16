@@ -9,23 +9,25 @@
   /* Navigation : méga-menu, tiroir mobile, panneau de recherche, accordéons du pied. */
   Cl.nav = {
     init: function () {
-      var mega = Cl.une('[data-cl="mega"]'), chevron = Cl.une('[data-cl="chevron"]'),
+      var megas = Cl.toutes('[data-cl="mega"]'),
           tiroir = Cl.une('[data-cl="tiroir"]'), voile = Cl.une('[data-cl="voile"]'),
           burger = Cl.une('[data-cl="burger"]'), recherche = Cl.une('[data-cl="recherche"]'),
           loupe = Cl.une('[data-cl="loupe"]'), entete = Cl.une('[data-cl="entete"]');
 
-      function megaOuvert(oui) {
-        if (!mega) return;
-        mega.classList.toggle('on', oui);
-        if (chevron) chevron.setAttribute('aria-expanded', oui ? 'true' : 'false');
-        if (oui) rechercheOuverte(false);
+      /* Ouvre le méga-menu d'id donné et ferme les autres ; id vide = tout fermer. */
+      function megaOuvert(id) {
+        megas.forEach(function (m) { m.classList.toggle('on', m.id === id); });
+        Cl.toutes('[data-cl="chevron"]').forEach(function (c) {
+          c.setAttribute('aria-expanded', c.getAttribute('aria-controls') === id ? 'true' : 'false');
+        });
+        if (id) rechercheOuverte(false);
       }
       function rechercheOuverte(oui) {
         if (!recherche) return;
         recherche.classList.toggle('on', oui);
         if (loupe) loupe.setAttribute('aria-expanded', oui ? 'true' : 'false');
         if (oui) {
-          megaOuvert(false);
+          megaOuvert('');
           var champ = Cl.une('input[name="q"]', recherche);
           if (champ) champ.focus();
         }
@@ -37,7 +39,7 @@
         document.body.classList.toggle('cl-fige', oui);
         if (burger) burger.setAttribute('aria-expanded', oui ? 'true' : 'false');
         if (oui) {
-          megaOuvert(false); rechercheOuverte(false);
+          megaOuvert(''); rechercheOuverte(false);
           var fermer = Cl.une('[data-cl="fermer"]', tiroir);
           if (fermer) fermer.focus();
         } else if (burger) {
@@ -45,11 +47,18 @@
         }
       }
 
-      if (chevron) chevron.addEventListener('click', function () { megaOuvert(!mega.classList.contains('on')); });
-      var lienMega = Cl.une('[data-cl="lien-mega"]');
-      if (lienMega && window.matchMedia('(hover: hover)').matches) {
-        lienMega.addEventListener('mouseenter', function () { megaOuvert(true); });
-        if (entete) entete.addEventListener('mouseleave', function () { megaOuvert(false); });
+      Cl.toutes('[data-cl="chevron"]').forEach(function (c) {
+        c.addEventListener('click', function () {
+          var id = c.getAttribute('aria-controls');
+          var m = document.getElementById(id);
+          megaOuvert(m && m.classList.contains('on') ? '' : id);
+        });
+      });
+      if (window.matchMedia('(hover: hover)').matches) {
+        Cl.toutes('[data-cl="lien-mega"]').forEach(function (l) {
+          l.addEventListener('mouseenter', function () { megaOuvert(l.dataset.mega); });
+        });
+        if (entete) entete.addEventListener('mouseleave', function () { megaOuvert(''); });
       }
       if (loupe) loupe.addEventListener('click', function () { rechercheOuverte(!recherche.classList.contains('on')); });
       if (burger) burger.addEventListener('click', function () { tiroirOuvert(true); });
@@ -89,7 +98,7 @@
       document.addEventListener('keydown', function (e) {
         if (e.key !== 'Escape') return;
         if (tiroir && tiroir.classList.contains('on')) tiroirOuvert(false);
-        megaOuvert(false); rechercheOuverte(false);
+        megaOuvert(''); rechercheOuverte(false);
       });
     }
   };

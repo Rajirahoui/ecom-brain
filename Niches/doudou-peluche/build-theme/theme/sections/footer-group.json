@@ -2,7 +2,14 @@
   "type": "footer",
   "name": "Pied de page",
   "sections": {
-    "pied": { "type": "cl-pied", "settings": { "menu": "footer" } }
+    "pied": {
+      "type": "cl-pied",
+      "settings": {
+        "menu": "pied-apercu"
+      }
+    }
   },
-  "order": ["pied"]
+  "order": [
+    "pied"
+  ]
 }

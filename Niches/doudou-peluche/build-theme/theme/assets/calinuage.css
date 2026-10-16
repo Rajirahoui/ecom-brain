@@ -224,3 +224,4 @@ form:has(.cl-cadeau input:checked) .cl-message{display:flex}
 .shopify-policy__body{font-size:17px;line-height:1.75}
 .shopify-policy__body h2,.shopify-policy__body h3{font-family:'Fraunces',Georgia,serif;font-weight:600}
 .rail-m{scroll-padding-inline:20px}
+.msubt{margin:0;padding:16px 22px 4px 38px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#3D6A8E}

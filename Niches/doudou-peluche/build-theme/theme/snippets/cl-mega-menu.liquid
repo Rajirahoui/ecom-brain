@@ -1,21 +1,26 @@
 {%- comment -%}
-  Méga-menu Doudous, rendu en HTML au chargement et masqué en CSS (.mega sans .on).
-  Une colonne par lien de niveau 1 qui a des enfants ; titres de colonnes en <p>.
-  Paramètres : liens (linklist.links), titre_doudous, carte (HTML de la carte coffret).
+  Méga-menu d'une entrée de niveau 1, rendu en HTML au chargement et masqué en CSS (.mega sans .on).
+  Une colonne par lien de niveau 2 : son titre en <p>, ses liens de niveau 3 dessous.
+  Un lien de niveau 2 sans enfant devient une colonne d'un seul lien.
+  Paramètres : link (entrée de niveau 1), carte (HTML de la carte coffret, facultatif).
 {%- endcomment -%}
-<div id="mega-doudous" class="mega" data-cl="mega">
-  <div class="wrap megag">
-    {%- for link in liens -%}
-      {%- if link.links.size > 0 -%}
-        <div>
-          <p class="mtitle">{% if forloop.first %}{{ titre_doudous | escape }}{% else %}{{ link.title | escape }}{% endif %}</p>
+{%- assign nb_colonnes = link.links.size -%}
+{%- if carte != blank -%}{%- assign nb_colonnes = nb_colonnes | plus: 1 -%}{%- endif -%}
+<div id="mega-{{ link.handle }}" class="mega" data-cl="mega">
+  <div class="wrap megag" style="grid-template-columns: repeat({{ nb_colonnes | at_most: 6 }}, minmax(0, 1fr))">
+    {%- for sous_link in link.links -%}
+      <div>
+        {%- if sous_link.links.size > 0 -%}
+          <p class="mtitle">{{ sous_link.title | escape }}</p>
           <ul class="mlist">
-            {%- for sous_link in link.links -%}
-              <li><a href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li>
+            {%- for petit_link in sous_link.links -%}
+              <li><a href="{{ petit_link.url }}">{{ petit_link.title | escape }}</a></li>
             {%- endfor -%}
           </ul>
-        </div>
-      {%- endif -%}
+        {%- else -%}
+          <ul class="mlist"><li><a href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li></ul>
+        {%- endif -%}
+      </div>
     {%- endfor -%}
     {{ carte }}
   </div>
