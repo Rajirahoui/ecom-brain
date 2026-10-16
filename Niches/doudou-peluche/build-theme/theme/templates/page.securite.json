@@ -1,0 +1,74 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-page-securite",
+      "settings": {
+        "lien_contact": "/pages/aide#contact"
+      },
+      "blocks": {
+        "norme-1": {
+          "type": "norme",
+          "settings": {
+            "code": "CE",
+            "titre": "Le marquage CE",
+            "texte": "Le fabricant déclare que le jouet respecte la réglementation européenne sur la sécurité des jouets."
+          }
+        },
+        "norme-2": {
+          "type": "norme",
+          "settings": {
+            "code": "EN 71-1",
+            "titre": "Solidité",
+            "texte": "Coutures, yeux et petites pièces : le jouet est testé pour ne pas se défaire en petits morceaux."
+          }
+        },
+        "norme-3": {
+          "type": "norme",
+          "settings": {
+            "code": "EN 71-2",
+            "titre": "Inflammabilité",
+            "texte": "Le tissu et le rembourrage sont testés face à une flamme."
+          }
+        },
+        "norme-4": {
+          "type": "norme",
+          "settings": {
+            "code": "EN 71-3",
+            "titre": "Matières",
+            "texte": "Le laboratoire mesure ce qui pourrait migrer des matières, par exemple certains métaux."
+          }
+        }
+      },
+      "block_order": [
+        "norme-1",
+        "norme-2",
+        "norme-3",
+        "norme-4"
+      ]
+    },
+    "faq": {
+      "type": "cl-faq",
+      "settings": {
+        "kick": "Questions fréquentes",
+        "titre": "On vous répond",
+        "texte": ""
+      },
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Puis-je voir le certificat ?",
+            "reponse": "Oui, demandez-le avec le nom du doudou : nous vous envoyons le document du fabricant."
+          }
+        }
+      },
+      "block_order": [
+        "q1"
+      ]
+    }
+  },
+  "order": [
+    "principal",
+    "faq"
+  ]
+}

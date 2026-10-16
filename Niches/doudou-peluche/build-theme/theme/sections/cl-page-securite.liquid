@@ -1,0 +1,77 @@
+{%- capture coche -%}<span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #EAF3FA; display: flex; align-items: center; justify-content: center; color: #3D6A8E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{%- endcapture -%}
+{% render 'cl-bandeau-titre', kick: section.settings.kick, titre: section.settings.titre, sous: section.settings.sous %}
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 24px">
+  <div class="split">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+      <p class="kick" style="color: #3D6A8E; margin: 0">Notre règle</p>
+      <h2 class="serif h2" style="font-weight: 600">{{ section.settings.regle_titre | escape }}</h2>
+      <p style="margin: 0; font-size: 18px">{{ section.settings.regle_texte | escape }}</p>
+      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 700">
+        {%- assign lignes = section.settings.regles | newline_to_br | split: '<br />' -%}
+        {%- for l in lignes -%}{%- assign t = l | strip -%}{%- if t != blank -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}{{ t | escape }}</li>{%- endif -%}{%- endfor -%}
+      </ul>
+    </div>
+    <div class="card reveal" style="aspect-ratio: 1 / 1; background: #EAF3FA">
+      {%- if section.settings.image -%}{{ section.settings.image | image_url: width: 1000 | image_tag: class: 'photo', loading: 'lazy', widths: '500, 1000', sizes: '(max-width: 820px) 90vw, 45vw' }}{%- endif -%}
+    </div>
+  </div>
+</section>
+
+<section style="background: #ffffff; margin-top: 64px">
+  <div class="wrap" style="padding-top: 72px; padding-bottom: 72px">
+    <div class="reveal" style="margin-bottom: 32px"><p class="kick" style="color: #3D6A8E">Ce que veulent dire les normes</p><h2 class="serif h2" style="font-weight: 600">CE et EN 71, en clair</h2></div>
+    <div class="g4">
+      {%- for b in section.blocks -%}
+        <div class="card lift reveal" {{ b.shopify_attributes }} style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 12px; border-radius: 999px">{{ b.settings.code | escape }}</span><strong class="serif" style="font-size: 22px; font-weight: 600">{{ b.settings.titre | escape }}</strong><span style="font-size: 15px">{{ b.settings.texte | escape }}</span></div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 24px">
+  <div class="card split reveal" style="background: #EAF3FA; padding: 44px; box-sizing: border-box; align-items: center">
+    <div style="display: flex; flex-direction: column; gap: 14px">
+      <p class="kick" style="color: #3D6A8E; margin: 0">Le sommeil des tout-petits</p>
+      <h2 class="serif h2" style="font-weight: 600">{{ section.settings.sommeil_titre | escape }}</h2>
+      <p style="margin: 0; font-size: 18px">{{ section.settings.sommeil_texte | escape }}</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px; font-weight: 700">
+      {%- assign lignes = section.settings.conseils | newline_to_br | split: '<br />' -%}
+      {%- for l in lignes -%}{%- assign t = l | strip -%}{%- if t != blank -%}<div style="background: #ffffff; border-radius: 18px; padding: 16px 20px; display: flex; gap: 12px; align-items: center">{{ coche }}{{ t | escape }}</div>{%- endif -%}{%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top: 72px; padding-bottom: 96px">
+  <div class="card reveal" style="background: #273444; color: #ffffff; padding: 48px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap">
+    <div style="display: flex; flex-direction: column; gap: 8px; max-width: 640px"><strong class="serif" style="font-size: 32px; font-weight: 600">Vous voulez voir un certificat ?</strong><span style="font-size: 18px; opacity: .85">Donnez-nous le nom du doudou : nous vous envoyons le document du fabricant.</span></div>
+    <a class="btn" href="{{ section.settings.lien_contact | default: '/pages/aide#contact' }}" style="background: #ffffff; color: #273444">Demander un certificat</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page sécurité",
+  "settings": [
+    { "type": "text", "id": "kick", "label": "Surtitre", "default": "Notre engagement" },
+    { "type": "text", "id": "titre", "label": "Titre (H1)", "default": "Chaque doudou porte sa preuve" },
+    { "type": "textarea", "id": "sous", "label": "Phrase", "default": "Avant d'être en ligne, chaque doudou doit avoir ses papiers. Vous les retrouvez sur sa fiche." },
+    { "type": "text", "id": "regle_titre", "label": "Règle : titre", "default": "Pas de certificat, pas de mise en ligne" },
+    { "type": "textarea", "id": "regle_texte", "label": "Règle : texte", "default": "Un doudou entre chez Calinuage seulement si son fabricant nous a transmis un rapport de test lisible : nom du laboratoire, numéro et date. Une promesse ne suffit pas." },
+    { "type": "textarea", "id": "regles", "label": "Règle : points (un par ligne)", "default": "Un rapport de test par modèle, pas un certificat général\nTesté pour tous les âges, dès la naissance\nLa matière et l'entretien donnés par le fabricant, mot pour mot" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "sommeil_titre", "label": "Sommeil : titre", "default": "Dès la naissance, et l'avis de votre pédiatre" },
+    { "type": "textarea", "id": "sommeil_texte", "label": "Sommeil : texte", "default": "Une peluche se fait pour tous les âges : nous refusons tout doudou marqué « 3 ans et plus » ou « dès 10 mois ». Pour le coucher des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre." },
+    { "type": "textarea", "id": "conseils", "label": "Sommeil : conseils (un par ligne)", "default": "Gardez son étiquette cousue : elle porte la référence du fabricant\nLavez-le selon la consigne du fabricant\nContrôlez les coutures de temps en temps" },
+    { "type": "url", "id": "lien_contact", "label": "Lien « Demander un certificat »" }
+  ],
+  "blocks": [
+    { "type": "norme", "name": "Norme", "settings": [
+      { "type": "text", "id": "code", "label": "Code" },
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "textarea", "id": "texte", "label": "Texte" }
+    ] }
+  ]
+}
+{% endschema %}

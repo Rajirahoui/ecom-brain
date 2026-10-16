@@ -1,0 +1,20 @@
+<section style="background: #EAF3FA; position: relative; overflow: hidden">
+  <svg class="cloud" style="position: absolute; top: 40px; left: 8%; opacity: .9" width="180" height="70" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+  <svg class="star" style="position: absolute; top: 120px; right: 18%" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.3H22l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z" fill="#F2C14E"></path></svg>
+  <div class="wrap" style="position: relative; padding-top: 96px; padding-bottom: 112px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+    <div class="breathe" style="width: 220px">{% render 'cl-illus', animal: 'nuage', teinte: '#ffffff' %}</div>
+    <h1 class="serif h1" style="font-weight: 600">{{ section.settings.titre | escape }}</h1>
+    <p style="margin: 0; font-size: 19px; max-width: 520px">{{ section.settings.texte | escape }}</p>
+    <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center"><a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">Voir les doudous</a><a class="btn" href="{{ routes.root_url }}" style="background: #ffffff; color: #273444; border: 2px solid #E3DDD2">Retour à l'accueil</a></div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page introuvable",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Cette page s'est envolée" },
+    { "type": "textarea", "id": "texte", "label": "Texte", "default": "Elle n'existe plus, ou l'adresse a changé. Les doudous, eux, sont toujours là." }
+  ]
+}
+{% endschema %}

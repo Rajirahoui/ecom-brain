@@ -86,6 +86,31 @@ def test_namespace_au_moins_trois_caracteres():
     assert all(len(e) >= 3 for e in espaces), espaces
 
 
+def test_pages_attendues():
+    import pages
+    handles = {p["handle"] for p in pages.pages_attendues()}
+    assert handles >= {"securite-doudou", "aide"}
+    assert "coffret-naissance" not in handles, "le coffret vit sur /collections/coffret-naissance (carte SEO)"
+    assert all("\u2014" not in p["body"] and "[" not in p["body"] for p in pages.pages_attendues())
+
+def test_articles_sans_crochet_et_un_seul_publie():
+    import pages
+    arts = pages.articles_attendus()
+    assert [a["handle"] for a in arts if a["publie"]] == ["choisir-premier-doudou"]
+    assert all("[" not in a["body"] and "\u2014" not in a["body"] for a in arts)
+
+def test_pages_refuse_une_autre_boutique():
+    import pages
+    from boutique import MauvaiseBoutique
+    def faux(env, q, v):
+        return {"data": {"shop": {"myshopifyDomain": "vzfbgt-k0.myshopify.com"}}}
+    try:
+        pages.poser({"SHOPIFY_SHOP": "x"}, transport=faux)
+    except MauvaiseBoutique:
+        return
+    raise AssertionError("pages.poser a écrit sans vérifier la boutique")
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

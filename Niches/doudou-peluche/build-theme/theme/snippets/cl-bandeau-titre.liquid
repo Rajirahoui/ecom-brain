@@ -1,0 +1,11 @@
+{%- comment -%} Bandeau-titre des pages (nuage, surtitre ou fil d'Ariane, H1, phrase). Paramètres : kick, titre, sous, fil (vrai = fil d'Ariane), fond, suite (couleur du bord). {%- endcomment -%}
+<section style="background: {{ fond | default: '#EAF3FA' }}; position: relative; overflow: hidden">
+  <svg class="cloud" style="position: absolute; top: 26px; right: 6%; opacity: .9" width="160" height="62" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+  <div class="wrap" style="position: relative; padding-top: 56px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 12px; max-width: 1200px">
+    {%- if fil -%}{% render 'cl-fil-ariane', courant: titre %}{%- elsif kick != blank -%}<p class="kick" style="color: #3D6A8E; margin: 0">{{ kick | escape }}</p>{%- endif -%}
+    <h1 class="serif h1 h1s" style="font-weight: 600">{{ titre | escape }}</h1>
+    {%- if sous != blank -%}<p style="margin: 0; font-size: 19px; max-width: 640px">{{ sous | escape }}</p>{%- endif -%}
+  </div>
+  {%- assign couleur_suite = suite | default: '#FBF8F2' -%}
+  {% render 'cl-bord-nuage', couleur: couleur_suite %}
+</section>

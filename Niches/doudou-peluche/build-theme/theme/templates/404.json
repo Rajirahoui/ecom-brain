@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-404",
+      "settings": {}
+    }
+  },
+  "order": [
+    "principal"
+  ]
+}

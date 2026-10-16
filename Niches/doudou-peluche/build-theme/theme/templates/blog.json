@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-blog",
+      "settings": {}
+    }
+  },
+  "order": [
+    "principal"
+  ]
+}

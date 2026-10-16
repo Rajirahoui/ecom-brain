@@ -1,0 +1,45 @@
+{%- assign mots = article.content | strip_html | split: ' ' | size -%}
+{%- assign minutes = mots | divided_by: 200 | at_least: 1 -%}
+<div class="wrap" style="padding-top: 20px">{% render 'cl-fil-ariane', courant: article.title, parent_titre: blog.title, parent_url: blog.url %}</div>
+<article style="padding-bottom: 72px">
+  <header class="prose" style="padding: 32px 20px 0; display: flex; flex-direction: column; gap: 14px">
+    {%- if article.tags.size > 0 -%}<span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px">{{ article.tags.first | escape }}</span>{%- endif -%}
+    <h1 class="serif h1 h1s" style="font-weight: 600">{{ article.title | escape }}</h1>
+    <span style="font-size: 15px; opacity: .75"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d/%m/%Y' }}</time> · {{ minutes }} min de lecture</span>
+  </header>
+  {%- if article.image -%}
+    <div class="wrap" style="padding-top: 32px"><div class="card" style="aspect-ratio: 16 / 7">{{ article.image | image_url: width: 1600 | image_tag: class: 'photo', loading: 'eager', fetchpriority: 'high', widths: '600, 1000, 1600', sizes: '100vw', alt: article.image.alt | default: article.title }}</div></div>
+  {%- endif -%}
+  <div class="prose cl-texte-seo" style="padding: 0 20px">{{ article.content }}</div>
+</article>
+
+<section class="wrap" style="padding-top: 24px; padding-bottom: 96px">
+  {%- assign n = 0 -%}
+  {%- capture cartes -%}
+    {%- for a in blog.articles -%}
+      {%- if a.id != article.id and n < 3 -%}{% render 'cl-carte-article', article: a %}{%- assign n = n | plus: 1 -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if n > 0 -%}
+    <h2 class="serif h2" style="font-weight: 600; margin-bottom: 28px">À lire aussi</h2>
+    <div class="g3">{{ cartes }}</div>
+  {%- endif -%}
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ article.title | json }},
+  "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
+  "dateModified": {{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
+  {%- if article.image %}"image": [{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}],{%- endif %}
+  "author": { "@type": "Organization", "name": {{ shop.name | json }} },
+  "publisher": { "@type": "Organization", "name": {{ shop.name | json }} },
+  "mainEntityOfPage": {{ shop.url | append: article.url | json }}
+}
+</script>
+
+{% schema %}
+{ "name": "Article" }
+{% endschema %}

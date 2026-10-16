@@ -1,0 +1,77 @@
+{%- liquid
+  assign rubriques = 'livraison|Livraison|Offerte, sur toutes les commandes|M3 7h11v9H3zM14 10h4l3 3v3h-7~~retours|Retours|14 jours pour changer d’avis|M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4~~paiement|Paiement|Sécurisé, en une fois|M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z~~doudous|Nos doudous|Sécurité, lavage, double|M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z' | split: '~~'
+-%}
+{% render 'cl-bandeau-titre', kick: 'Aide', titre: section.settings.titre, sous: section.settings.sous %}
+
+<section class="wrap" style="padding-top: 48px; padding-bottom: 24px">
+  <nav class="g4 rail-m sm" aria-label="Rubriques d'aide">
+    {%- for r in rubriques -%}
+      {%- assign rp = r | split: '|' -%}
+      <a href="#{{ rp[0] }}" class="card lift" style="background: #ffffff; border: 2px solid #E3DDD2; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+        <span style="width: 48px; height: 48px; border-radius: 16px; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ rp[3] }}"></path></svg></span>
+        <strong class="serif" style="font-size: 21px; font-weight: 600">{{ rp[1] }}</strong><span style="font-size: 14px">{{ rp[2] }}</span>
+      </a>
+    {%- endfor -%}
+  </nav>
+</section>
+
+<section class="wrap" style="padding-top: 32px; padding-bottom: 24px; display: flex; flex-direction: column; gap: 40px; max-width: 900px">
+  {%- for r in rubriques -%}
+    {%- assign rp = r | split: '|' -%}
+    {%- assign questions = section.blocks | where: 'type', 'question' | where: 'settings.rubrique', rp[0] -%}
+    {%- if questions.size > 0 -%}
+      <div id="{{ rp[0] }}" style="display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 100px">
+        <h2 class="serif h2" style="font-weight: 600">{{ rp[1] }}</h2>
+        {%- for b in questions -%}
+          <details class="cl-faq" {{ b.shopify_attributes }} style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 20px; padding: 4px 24px">
+            <summary style="min-height: 60px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 17px; font-weight: 800; color: #273444; cursor: pointer">{{ b.settings.question | escape }}<span class="cl-plus" aria-hidden="true">+</span></summary>
+            <p style="margin: 0 0 18px; font-size: 15px; opacity: .85">{{ b.settings.reponse | escape }}</p>
+            {%- if b.settings.paiements and shop.enabled_payment_types.size > 0 -%}
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'cl-paiement' }}{%- endfor -%}</div>
+            {%- endif -%}
+          </details>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
+</section>
+
+<section id="contact" class="wrap" style="padding-top: 72px; padding-bottom: 96px; scroll-margin-top: 100px">
+  <div class="card split" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 44px; box-sizing: border-box; align-items: start">
+    <div style="display: flex; flex-direction: column; gap: 12px"><p class="kick" style="color: #3D6A8E; margin: 0">Contact</p><h2 class="serif h2" style="font-weight: 600">Écrivez-nous</h2><p style="margin: 0; font-size: 18px">Une vraie personne vous répond par e-mail.</p>{%- if shop.email != blank -%}<a href="mailto:{{ shop.email }}" style="font-weight: 800">{{ shop.email }}</a>{%- endif -%}</div>
+    {%- form 'contact' -%}
+      {%- if form.posted_successfully? -%}
+        <div role="status" style="background: #EAF3FA; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 8px"><strong class="serif" style="font-size: 24px; font-weight: 600">Message envoyé</strong><span>Merci, nous vous répondons par e-mail.</span></div>
+      {%- else -%}
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          {%- if form.errors -%}<p role="alert" style="margin: 0; font-weight: 800">{{ form.errors | default_errors }}</p>{%- endif -%}
+          <div class="field"><label for="c-nom">Votre prénom</label><input id="c-nom" name="contact[Prénom]" autocomplete="given-name" value="{{ form['Prénom'] }}"></div>
+          <div class="field"><label for="c-mail">Votre e-mail</label><input id="c-mail" type="email" name="contact[email]" required autocomplete="email" value="{{ form.email }}"></div>
+          <div class="field"><label for="c-cmd">Numéro de commande (si vous en avez un)</label><input id="c-cmd" name="contact[Commande]" placeholder="#1001" value="{{ form['Commande'] }}"></div>
+          <div class="field"><label for="c-msg">Votre message</label><textarea id="c-msg" name="contact[body]" rows="4" required>{{ form.body }}</textarea></div>
+          <button type="submit" class="btn" style="align-self: flex-start; background: #3D6A8E; color: #ffffff">Envoyer</button>
+        </div>
+      {%- endif -%}
+    {%- endform -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page aide",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre (H1)", "default": "On vous répond" },
+    { "type": "textarea", "id": "sous", "label": "Phrase", "default": "Livraison, retours, paiement : tout est ici. Une autre question ? Écrivez-nous, une vraie personne vous répond." }
+  ],
+  "blocks": [
+    { "type": "question", "name": "Question", "settings": [
+      { "type": "select", "id": "rubrique", "label": "Rubrique", "default": "livraison", "options": [
+        { "value": "livraison", "label": "Livraison" }, { "value": "retours", "label": "Retours" },
+        { "value": "paiement", "label": "Paiement" }, { "value": "doudous", "label": "Nos doudous" } ] },
+      { "type": "text", "id": "question", "label": "Question" },
+      { "type": "textarea", "id": "reponse", "label": "Réponse" },
+      { "type": "checkbox", "id": "paiements", "label": "Afficher les moyens de paiement actifs", "default": false }
+    ] }
+  ]
+}
+{% endschema %}

@@ -218,3 +218,9 @@ form:has(.cl-cadeau input:checked) .cl-message{display:flex}
 [aria-busy="true"]{opacity:.7;cursor:progress}
 @keyframes slideR{from{transform:translateX(100%)}to{transform:none}}
 @media (prefers-reduced-motion: reduce){.cl-tiroir.on{animation:none}}
+.cl-paiement{width:42px;height:auto}
+.shopify-policy__container{max-width:720px;margin:0 auto;padding:48px 20px 96px}
+.shopify-policy__title h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:42px;line-height:1.1;margin:0 0 24px}
+.shopify-policy__body{font-size:17px;line-height:1.75}
+.shopify-policy__body h2,.shopify-policy__body h3{font-family:'Fraunces',Georgia,serif;font-weight:600}
+.rail-m{scroll-padding-inline:20px}

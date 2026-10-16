@@ -138,6 +138,31 @@ def test_erreur_panier_jamais_brute():
     js = (THEME / "assets/calinuage.js").read_text()
     assert "err.message" not in js and "e.message" not in js and "description" in js
 
+def test_contact_par_formulaire_shopify():
+    s = (THEME / "sections/cl-page-aide.liquid").read_text()
+    assert "{% form 'contact' %}" in s or "{%- form 'contact' -%}" in s
+
+def test_recherche_etat_vide():
+    s = (THEME / "sections/cl-recherche.liquid").read_text()
+    assert "search.results_count == 0" in s and "routes.search_url" in s
+
+def test_gabarits_de_contenu_presents():
+    for t in ("page.json", "page.securite.json", "page.aide.json", "blog.json", "article.json", "search.json", "404.json"):
+        assert (THEME / "templates" / t).exists(), t
+
+def test_render_sans_filtre_dans_les_arguments():
+    """Shopify refuse « render 'x', a: b | filtre » au push (theme check local ne le voit pas)."""
+    fautifs = []
+    for f in fichiers_theme():
+        for m in re.finditer(r"render\s+'[^']+'[^%]*?%\}", f.read_text()):
+            if "|" in m.group(0):
+                fautifs.append(f"{f.relative_to(THEME)}: {m.group(0)[:80]}")
+    assert fautifs == [], fautifs
+
+def test_pousser_echoue_si_shopify_signale_des_erreurs():
+    s = (THEME.parent / "outils/pousser.sh").read_text()
+    assert "pushed with errors" in s
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

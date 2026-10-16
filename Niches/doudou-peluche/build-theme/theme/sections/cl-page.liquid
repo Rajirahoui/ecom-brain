@@ -1,0 +1,8 @@
+{% render 'cl-bandeau-titre', titre: page.title, fil: true %}
+<section style="padding: 40px 20px 96px">
+  <div class="prose cl-texte-seo">{{ page.content }}</div>
+</section>
+
+{% schema %}
+{ "name": "Page" }
+{% endschema %}

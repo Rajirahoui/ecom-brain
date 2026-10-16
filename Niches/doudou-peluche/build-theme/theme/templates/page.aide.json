@@ -1,0 +1,115 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-page-aide",
+      "settings": {},
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "rubrique": "livraison",
+            "question": "La livraison est-elle payante ?",
+            "reponse": "Non, la livraison est offerte sur toutes les commandes.",
+            "paiements": false
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "rubrique": "livraison",
+            "question": "Comment suivre ma commande ?",
+            "reponse": "Vous recevez un lien de suivi par e-mail dès l’expédition.",
+            "paiements": false
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "rubrique": "retours",
+            "question": "Puis-je le retourner ?",
+            "reponse": "Oui, vous avez 14 jours pour changer d’avis.",
+            "paiements": false
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "rubrique": "retours",
+            "question": "Comment faire un retour ?",
+            "reponse": "Écrivez-nous avec votre numéro de commande : nous vous envoyons la marche à suivre.",
+            "paiements": false
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "rubrique": "paiement",
+            "question": "Quels moyens de paiement acceptez-vous ?",
+            "reponse": "Les moyens de paiement actifs sur la boutique :",
+            "paiements": true
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "rubrique": "paiement",
+            "question": "Le paiement est-il sécurisé ?",
+            "reponse": "Oui, le paiement passe par la plateforme sécurisée de la boutique : nous ne voyons jamais votre numéro de carte.",
+            "paiements": false
+          }
+        },
+        "q7": {
+          "type": "question",
+          "settings": {
+            "rubrique": "doudous",
+            "question": "À partir de quel âge peut-il dormir avec son doudou ?",
+            "reponse": "Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre.",
+            "paiements": false
+          }
+        },
+        "q8": {
+          "type": "question",
+          "settings": {
+            "rubrique": "doudous",
+            "question": "Et s’il se perd ?",
+            "reponse": "Choisissez-le « En double » : le même doudou, à l’identique, un pour la maison et un pour la crèche.",
+            "paiements": false
+          }
+        },
+        "q9": {
+          "type": "question",
+          "settings": {
+            "rubrique": "doudous",
+            "question": "Le doudou est-il lavable ?",
+            "reponse": "L’entretien exact est précisé sur chaque fiche, d’après le fabricant.",
+            "paiements": false
+          }
+        },
+        "q10": {
+          "type": "question",
+          "settings": {
+            "rubrique": "doudous",
+            "question": "Puis-je voir le certificat ?",
+            "reponse": "Oui, demandez-le avec le nom du doudou : nous vous envoyons le document du fabricant.",
+            "paiements": false
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8",
+        "q9",
+        "q10"
+      ]
+    }
+  },
+  "order": [
+    "principal"
+  ]
+}
