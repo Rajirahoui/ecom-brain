@@ -1,0 +1,47 @@
+<section style="background: #EAF3FA; position: relative; overflow: hidden; min-height: 100vh; display: flex; align-items: center">
+  <svg class="cloud" style="position: absolute; top: 40px; left: 6%; opacity: .9" width="170" height="66" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
+  <div class="wrap" style="position: relative; padding-top: 56px; padding-bottom: 56px">
+    <div style="display: flex; flex-direction: column; gap: 18px">
+      <span style="display: flex; align-items: center; gap: 10px"><svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M11 28h22a9 9 0 0 0 1.5-17.9A11 11 0 0 0 13.6 8.4 8 8 0 0 0 11 28z" fill="#CFE3F2" stroke="#3D6A8E" stroke-width="2"></path></svg><span class="serif" style="font-size: 30px; font-weight: 600">{{ shop.name }}</span></span>
+      <h1 class="serif h1" style="font-weight: 600">{{ section.settings.titre | escape }}</h1>
+      <p style="margin: 0; font-size: 19px; max-width: 520px">{{ section.settings.texte | escape }}</p>
+
+      {%- form 'customer', id: 'cl-inscription' -%}
+        <input type="hidden" name="contact[tags]" value="ouverture">
+        {%- if form.posted_successfully? -%}
+          <div style="background: #ffffff; border-radius: 20px; padding: 18px 22px; font-weight: 800">{{ 'password_page.merci' | t }}</div>
+        {%- else -%}
+          {%- if form.errors -%}<p role="alert" style="margin: 0 0 10px; font-weight: 800">{{ form.errors | default_errors }}</p>{%- endif -%}
+          <div style="display: flex; gap: 10px; flex-wrap: wrap; max-width: 520px">
+            <label for="mail" class="visually-hidden">Votre e-mail</label>
+            <input id="mail" type="email" name="contact[email]" required autocomplete="email" placeholder="Votre e-mail" style="flex: 1 1 240px; font-family: inherit; font-size: 16px; padding: 0 18px; min-height: 54px; border-radius: 999px; border: 2px solid #ffffff; background: #ffffff">
+            <button class="btn" type="submit" style="background: #3D6A8E; color: #ffffff">Me prévenir</button>
+          </div>
+          <span style="display: block; margin-top: 8px; font-size: 13px; opacity: .7">Un seul e-mail à l'ouverture. Désinscription en un clic.</span>
+        {%- endif -%}
+      {%- endform -%}
+
+      <details>
+        <summary style="font-size: 14px; font-weight: 800; color: #3D6A8E; text-decoration: underline; cursor: pointer">Vous êtes la boutique ? Entrer avec le mot de passe</summary>
+        {%- form 'storefront_password' -%}
+          {%- if form.errors -%}<p role="alert" style="margin: 10px 0 0; font-weight: 800">{{ form.errors | default_errors }}</p>{%- endif -%}
+          <div style="display: flex; gap: 10px; max-width: 420px; margin-top: 12px">
+            <label for="mdp" class="visually-hidden">Mot de passe</label>
+            <input id="mdp" type="password" name="password" autocomplete="current-password" placeholder="Mot de passe" style="flex: 1; font-family: inherit; font-size: 16px; padding: 0 18px; min-height: 48px; border-radius: 999px; border: 2px solid #E3DDD2">
+            <button class="btn" type="submit" style="background: #273444; color: #ffffff; min-height: 48px">Entrer</button>
+          </div>
+        {%- endform -%}
+      </details>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page d'attente",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Calinuage ouvre bientôt." },
+    { "type": "textarea", "id": "texte", "label": "Texte", "default": "Des doudous tout doux, testés dès la naissance, avec leur preuve de sécurité écrite sur chaque fiche. Laissez votre e-mail : nous vous écrivons le jour de l'ouverture." }
+  ]
+}
+{% endschema %}

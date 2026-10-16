@@ -1,0 +1,11 @@
+{
+  "type": "header",
+  "name": "En-tête",
+  "sections": {
+    "annonce": {
+      "type": "cl-annonce",
+      "settings": {}
+    }
+  },
+  "order": ["annonce"]
+}

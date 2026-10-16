@@ -1,0 +1,31 @@
+{%- comment -%} Title, description et Open Graph de chaque page. {%- endcomment -%}
+{%- liquid
+  assign titre = page_title
+  if current_tags
+    assign etiquettes = current_tags | join: ', '
+    assign titre = titre | append: ' : ' | append: etiquettes
+  endif
+  if current_page != 1
+    assign titre = titre | append: ', page ' | append: current_page
+  endif
+  unless page_title contains shop.name
+    assign titre = titre | append: ' | ' | append: shop.name
+  endunless
+  assign description = page_description | default: shop.description | strip_html | strip_newlines | truncate: 160
+  assign og_image = page_image | default: settings.og_image
+-%}
+<title>{{ titre }}</title>
+{%- if description != blank -%}
+  <meta name="description" content="{{ description | escape }}">
+{%- endif -%}
+<meta property="og:site_name" content="{{ shop.name }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:title" content="{{ titre | escape }}">
+<meta property="og:type" content="{% if request.page_type == 'product' %}product{% else %}website{% endif %}">
+{%- if description != blank -%}
+  <meta property="og:description" content="{{ description | escape }}">
+{%- endif -%}
+{%- if og_image != blank -%}
+  <meta property="og:image" content="https:{{ og_image | image_url: width: 1200 }}">
+{%- endif -%}
+<meta name="twitter:card" content="summary_large_image">

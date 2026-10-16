@@ -1,0 +1,20 @@
+{
+  "password_page": {
+    "merci": "Merci, à très vite."
+  },
+  "panier": {
+    "titre": "Votre panier",
+    "vide": "Votre panier est vide",
+    "livraison_offerte": "Livraison offerte sur toute la commande",
+    "commander": "Commander",
+    "sous_total": "Sous-total",
+    "retirer": "Retirer"
+  },
+  "gift_cards": {
+    "titre": "Votre carte cadeau",
+    "solde": "Solde disponible",
+    "code": "Votre code",
+    "expiree": "Cette carte cadeau a expiré.",
+    "boutique": "Aller sur la boutique"
+  }
+}
