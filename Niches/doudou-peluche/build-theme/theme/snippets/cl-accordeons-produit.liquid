@@ -1,0 +1,49 @@
+{%- comment -%}
+  Accordéons de fiche, chacun masqué quand sa donnée manque (jamais de crochet ni de section vide).
+  Paramètres : produit, perso (vrai pour un article brodé).
+{%- endcomment -%}
+{%- liquid
+  assign m = produit.metafields.cal
+  assign certificat = m.certificat_reference.value
+  assign matiere = m.matiere.value
+  assign dimensions = m.dimensions.value
+  assign entretien = m.entretien.value
+  assign fabricant = m.fabricant.value
+  assign reference = m.reference_modele.value
+-%}
+<div style="display: flex; flex-direction: column; gap: 10px">
+  {%- if produit.description != blank -%}
+    <details class="cl-faq" open style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Description<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <div class="cl-texte-seo" style="font-size: 15px">{{ produit.description }}</div>
+    </details>
+  {%- endif -%}
+  {%- if produit.metafields.cal.certificat_reference != blank -%}
+    <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Sa preuve de sécurité<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <p style="margin: 0 0 16px; font-size: 15px">Norme CE et EN 71, certificat du fabricant {{ certificat | escape }}.{% if m.tous_ages.value %} Testé pour tous les âges, dès la naissance.{% endif %}</p>
+    </details>
+  {%- endif -%}
+  {%- if produit.metafields.cal.matiere != blank or produit.metafields.cal.dimensions != blank -%}
+    <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Matière et dimensions<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <p style="margin: 0 0 16px; font-size: 15px">{% if matiere != blank %}{{ matiere | escape }}{% endif %}{% if matiere != blank and dimensions != blank %}<br>{% endif %}{% if dimensions != blank %}{{ dimensions | escape }}{% endif %}</p>
+    </details>
+  {%- endif -%}
+  {%- if produit.metafields.cal.entretien != blank -%}
+    <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Entretien<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <p style="margin: 0 0 16px; font-size: 15px">{{ entretien | escape }}</p>
+    </details>
+  {%- endif -%}
+  {%- if produit.metafields.cal.fabricant != blank -%}
+    <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Fabricant et responsable dans l'UE<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <p style="margin: 0 0 16px; font-size: 15px">Fabricant : {{ fabricant | escape }}.{% if settings.responsable_ue != blank %} Responsable dans l'UE : {{ settings.responsable_ue | escape }}.{% endif %}{% if reference != blank %} Référence du modèle : {{ reference | escape }}.{% endif %}</p>
+    </details>
+  {%- endif -%}
+  <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+    <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{% if perso %}Broderie, livraison et retours{% else %}Livraison et retours{% endif %}<span class="cl-plus" aria-hidden="true">+</span></summary>
+    <p style="margin: 0 0 16px; font-size: 15px">{% if settings.delai_livraison != blank %}Délai : {{ settings.delai_livraison | escape }}. {% endif %}Livraison offerte. {% if perso %}Article personnalisé : ni repris ni échangé (art. L221-28) ; un défaut de fabrication reste pris en charge.{% else %}Retours sous 14 jours.{% endif %}</p>
+  </details>
+</div>

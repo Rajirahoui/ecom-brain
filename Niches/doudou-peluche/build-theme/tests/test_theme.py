@@ -89,6 +89,33 @@ def test_accueil_sans_crochet_ni_tiret():
     tout = re.sub(r"\{%.*?%\}|\{\{.*?\}\}", "", tout, flags=re.S)
     assert not re.search(r"\[[A-ZÉa-zé]", tout), re.findall(r"\[[^\]]*\]", tout)[:5]
 
+def test_fiche_affiche_fabricant_avant_achat():
+    s = (THEME / "sections/cl-produit.liquid").read_text()
+    i_fab = s.find("cal.fabricant"); i_btn = s.find("data-cl-ajout")
+    assert 0 <= i_fab < i_btn, (i_fab, i_btn)
+    assert "Attention" in s and "dès la naissance" in s.lower()
+
+def test_perso_proprietes_et_mention_L221_28():
+    s = (THEME / "sections/cl-produit-perso.liquid").read_text()
+    for prop in ('name="properties[Prénom]"', 'name="properties[Écriture]"', 'name="properties[Fil]"'):
+        assert prop in s, prop
+    assert "L221-28" in s and s.find("L221-28") < s.find("data-cl-ajout")
+    assert 'maxlength="{{ section.settings.lettres_max }}"' in s
+    bouton = s[s.find('type="submit"', s.find("data-cl-ajout")) - 200: s.find('type="submit"', s.find("data-cl-ajout")) + 200]
+    assert "disabled" in bouton, "le bouton doit porter un vrai disabled tant que le prénom est vide"
+
+def test_jsonld_sans_avis():
+    s = (THEME / "snippets/cl-jsonld-produit.liquid").read_text()
+    assert "aggregateRating" not in s and "review" not in s.lower()
+    assert '"@type": "Product"' in s and "Offer" in s
+
+def test_accordeons_masques_si_vides():
+    """Chaque accordéon de métachamp est conditionné : jamais de section vide ni de crochet au client."""
+    s = (THEME / "snippets/cl-accordeons-produit.liquid").read_text()
+    for k in ("certificat_reference", "matiere", "entretien", "fabricant"):
+        assert re.search(r"if [^%]*" + k + r"[^%]*!= blank", s), k
+    assert "[" not in re.sub(r"\{%.*?%\}|\{\{.*?\}\}", "", s, flags=re.S)
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

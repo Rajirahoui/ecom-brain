@@ -1,0 +1,166 @@
+{%- liquid
+  assign m = product.metafields.cal
+  assign v = product.selected_or_first_available_variant
+  assign format = m.format.value | downcase
+  assign forme = 'peluche'
+  if format == 'plat'
+    assign forme = 'plat'
+  endif
+  assign prenom_doudou = product.title | split: ',' | first | strip
+  assign formulaire = 'cl-form-' | append: section.id
+  assign a_formule = false
+  for option in product.options
+    if option == 'Formule'
+      assign a_formule = true
+    endif
+  endfor
+  assign parent_titre = 'Doudous'
+  assign parent_url = '/collections/doudou'
+  if collection
+    assign parent_titre = collection.title
+    assign parent_url = collection.url
+  endif
+-%}
+
+<div class="wrap" style="padding-top: 20px">{% render 'cl-fil-ariane', courant: product.title, parent_titre: parent_titre, parent_url: parent_url %}</div>
+
+<section class="wrap pdp" style="padding-top: 24px; padding-bottom: 72px" data-cl="fiche" data-formulaire="{{ formulaire }}">
+  {% render 'cl-galerie', produit: product, animal: m.animal.value, forme: forme %}
+
+  <div style="display: flex; flex-direction: column; gap: 22px">
+    {%- if m.tous_ages.value or m.certificat_reference != blank -%}
+      <span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px">{% if m.tous_ages.value %}Dès la naissance{% endif %}{% if m.tous_ages.value and m.certificat_reference != blank %} · {% endif %}{% if m.certificat_reference != blank %}Norme CE et EN 71{% endif %}</span>
+    {%- endif -%}
+    <h1 class="serif title" style="font-size: 42px; line-height: 1.08; margin: 0; font-weight: 600">{{ product.title | escape }}</h1>
+    <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif" style="font-size: 32px; font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
+
+    {%- if m.trait != blank -%}
+      <div style="display: flex; gap: 14px; align-items: center; background: #EAF3FA; border-radius: 20px; padding: 14px 18px">
+        <span style="display: flex; flex-direction: column; line-height: 1.4"><strong class="serif" style="font-size: 18px; font-weight: 600">Qui est {{ prenom_doudou | escape }} ?</strong><span style="font-size: 15px">{{ m.trait.value | escape }}</span></span>
+      </div>
+    {%- endif -%}
+
+    <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 700">
+      {%- capture coche -%}<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{%- endcapture -%}
+      {%- if m.certificat_reference != blank -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}Sa norme CE et EN 71 écrite sur la fiche</li>{%- endif -%}
+      {%- if a_formule -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}Prévu en double, pour la maison et la crèche</li>{%- endif -%}
+      <li style="display: flex; gap: 10px; align-items: center">{{ coche }}Livraison offerte, retours sous 14 jours</li>
+    </ul>
+
+    {% render 'cl-options', produit: product, variante: v, formulaire: formulaire %}
+
+    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px"><strong>Attention :</strong> dès la naissance. Fabricant et responsable dans l'UE indiqués ci-dessous.</p>
+    {%- if product.metafields.cal.fabricant != blank -%}
+      <p style="margin: 0; font-size: 14px; line-height: 1.5"><strong>Fabricant :</strong> {{ product.metafields.cal.fabricant.value | escape }}.{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
+    {%- endif -%}
+
+    <form id="{{ formulaire }}" method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; gap: 12px; align-items: stretch">
+      <input type="hidden" name="id" value="{{ v.id }}" data-cl="variante-id">
+      <div style="display: flex; align-items: center; border: 2px solid #E3DDD2; border-radius: 999px; background: #ffffff">
+        <button type="button" aria-label="Retirer un" data-cl="moins" style="width: 48px; height: 52px; border: 0; background: transparent; font-size: 22px; cursor: pointer; color: #273444">−</button>
+        <label for="qte-{{ section.id }}" class="visually-hidden">Quantité</label>
+        <input id="qte-{{ section.id }}" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric" data-cl="quantite" style="width: 36px; border: 0; background: transparent; text-align: center; font: inherit; font-weight: 800; -moz-appearance: textfield">
+        <button type="button" aria-label="Ajouter un" data-cl="plus" style="width: 48px; height: 52px; border: 0; background: transparent; font-size: 22px; cursor: pointer; color: #273444">+</button>
+      </div>
+      <button type="submit" class="btn" data-cl="ajouter" style="flex: 1; background: #3D6A8E; color: #ffffff" {% unless v.available %}disabled{% endunless %}>{% if v.available %}Ajouter au panier{% else %}Épuisé{% endif %}</button>
+    </form>
+
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
+      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte{% if settings.delai_livraison != blank %} : {{ settings.delai_livraison | escape }}{% endif %}</span>
+      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>
+      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
+    </div>
+
+    <a href="{{ section.settings.coffret_lien | default: '/collections/coffret-naissance' }}" class="card" style="background: #CFE3F2; padding: 18px 20px; display: flex; gap: 16px; align-items: center">
+      <svg width="64" height="48" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="#EAF3FA"></rect><circle cx="46" cy="18" r="10" fill="#EADBC6"></circle></svg>
+      <span style="flex: 1; display: flex; flex-direction: column"><strong>{{ section.settings.coffret_titre | escape }}</strong><span style="font-size: 14px">{{ section.settings.coffret_texte | escape }}</span></span>
+      <span style="font-weight: 800; color: #3D6A8E">Voir</span>
+    </a>
+
+    {% render 'cl-accordeons-produit', produit: product, perso: false %}
+  </div>
+</section>
+
+{%- if a_formule -%}
+  <section style="background: #EAF3FA">
+    <div class="wrap split" style="padding-top: 72px; padding-bottom: 72px; align-items: center">
+      <div class="card reveal" style="aspect-ratio: 1 / 1; background: #CFE3F2">
+        {%- if section.settings.double_image -%}{{ section.settings.double_image | image_url: width: 1000 | image_tag: class: 'photo', loading: 'lazy', widths: '500, 1000', sizes: '(max-width: 820px) 90vw, 45vw' }}{%- endif -%}
+      </div>
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 16px">
+        <p class="kick" style="margin: 0; color: #3D6A8E">Prévu en double</p>
+        <h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">Un pour la maison, son jumeau pour la crèche</h2>
+        <p style="margin: 0; font-size: 18px">Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais.</p>
+        <button type="button" class="btn" data-cl="choisir-double" style="align-self: flex-start; background: #3D6A8E; color: #ffffff">Le prendre en double</button>
+      </div>
+    </div>
+  </section>
+{%- endif -%}
+
+{%- if m.certificat_reference != blank or m.tous_ages.value or m.matiere != blank -%}
+  <section style="background: #ffffff">
+    <div class="wrap" style="padding-top: 72px; padding-bottom: 72px">
+      <div class="reveal" style="margin-bottom: 32px">
+        <p class="kick" style="color: #3D6A8E">Sa preuve</p>
+        <h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">Ce que nous avons vérifié avant de le vendre</h2>
+      </div>
+      <div class="g3">
+        {%- if m.certificat_reference != blank -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Norme CE et EN 71</strong><span>Certificat du fabricant : {{ m.certificat_reference.value | escape }}. Consultable sur demande.</span></div>{%- endif -%}
+        {%- if m.tous_ages.value -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Dès la naissance</strong><span>Testé pour tous les âges. Un modèle marqué 3 ans et plus n'entre pas chez nous.</span></div>{%- endif -%}
+        {%- if m.matiere != blank -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Matière et taille</strong><span>{{ m.matiere.value | escape }}{% if m.dimensions != blank %}. {{ m.dimensions.value | escape }}{% endif %}.</span></div>{%- endif -%}
+      </div>
+    </div>
+  </section>
+{%- endif -%}
+
+{%- if section.blocks.size > 0 -%}
+  <section class="wrap" style="padding-top: 72px; padding-bottom: 32px">
+    <div class="split" style="align-items: start">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 12px"><p class="kick" style="margin: 0; color: #3D6A8E">Questions fréquentes</p><h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">On vous répond</h2></div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        {%- for b in section.blocks -%}
+          <details class="cl-faq" {{ b.shopify_attributes }} style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
+            <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{{ b.settings.question | escape }}<span class="cl-plus" aria-hidden="true">+</span></summary>
+            <p style="margin: 0 0 16px; font-size: 15px">{{ b.settings.reponse | escape }}</p>
+          </details>
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+{%- endif -%}
+
+<section class="wrap" style="padding-top: 56px; padding-bottom: 96px">
+  <div class="card reveal" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 40px; display: flex; flex-direction: column; gap: 12px">
+    <h2 class="serif" style="font-size: 32px; margin: 0; font-weight: 600">Avis des parents</h2>
+    <p style="margin: 0; font-size: 17px">{{ prenom_doudou | escape }} vient d'arriver chez nous. Les premiers avis apparaîtront ici après les premières livraisons, tels qu'ils nous sont envoyés.</p>
+  </div>
+</section>
+
+<div class="sticky-m" style="background: #FBF8F2; border-top: 1px solid #E3DDD2; padding: 12px 16px; gap: 12px; align-items: center; box-shadow: 0 -10px 30px rgba(39,52,68,.08)">
+  <div style="display: flex; flex-direction: column; line-height: 1.2; min-width: 0"><strong style="font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{ prenom_doudou | escape }}</strong><span style="font-weight: 800" data-cl="prix">{{ v.price | money }}</span></div>
+  <button type="submit" form="{{ formulaire }}" class="btn" data-cl="ajouter" style="flex: 1; min-height: 52px; background: #3D6A8E; color: #ffffff" {% unless v.available %}disabled{% endunless %}>{% if v.available %}Ajouter au panier{% else %}Épuisé{% endif %}</button>
+</div>
+
+{% render 'cl-jsonld-produit', produit: product %}
+
+{% schema %}
+{
+  "name": "Fiche produit",
+  "settings": [
+    { "type": "text", "id": "coffret_titre", "label": "Encart coffret : titre", "default": "Offrez-le en coffret naissance" },
+    { "type": "text", "id": "coffret_texte", "label": "Encart coffret : texte", "default": "Avec le plaid bébé assorti et votre carte" },
+    { "type": "url", "id": "coffret_lien", "label": "Encart coffret : lien" },
+    { "type": "image_picker", "id": "double_image", "label": "Image « Prévu en double »" }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question" },
+        { "type": "textarea", "id": "reponse", "label": "Réponse" }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,14 @@
+{%- comment -%} Couleur de pastille d'un coloris. Paramètre : nom. Rend un code hexadécimal. {%- endcomment -%}
+{%- assign n = nom | downcase | strip -%}
+{%- case n -%}
+  {%- when 'crème', 'creme' -%}#EADBC6
+  {%- when 'bleu ciel', 'nuage' -%}#D5E6F3
+  {%- when 'cacao', 'marron' -%}#C9A98A
+  {%- when 'rose poudré', 'rose' -%}#F3D2CF
+  {%- when 'sauge', 'vert' -%}#D3DDCB
+  {%- when 'moutarde', 'jaune' -%}#EBC77A
+  {%- when 'blanc' -%}#FFFFFF
+  {%- when 'terracotta' -%}#E2B39B
+  {%- when 'gris' -%}#D9D9D9
+  {%- else -%}#EAF3FA
+{%- endcase -%}

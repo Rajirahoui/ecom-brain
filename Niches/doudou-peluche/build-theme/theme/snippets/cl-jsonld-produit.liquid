@@ -1,0 +1,31 @@
+{%- comment -%} Données structurées Product + Offer. Aucune note, aucun avis. Paramètre : produit. {%- endcomment -%}
+{%- assign v = produit.selected_or_first_available_variant -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ produit.title | json }},
+  "url": {{ shop.url | append: produit.url | json }},
+  {%- if produit.featured_media %}
+  "image": [{{ produit.featured_media | image_url: width: 1200 | prepend: 'https:' | json }}],
+  {%- endif %}
+  "description": {{ produit.description | strip_html | strip_newlines | truncate: 500 | json }},
+  {%- if produit.metafields.cal.reference_modele != blank %}
+  "mpn": {{ produit.metafields.cal.reference_modele.value | json }},
+  {%- endif %}
+  "sku": {{ v.sku | default: v.id | json }},
+  "brand": { "@type": "Brand", "name": {{ shop.name | json }} },
+  "offers": [
+    {%- for variante in produit.variants -%}
+    {
+      "@type": "Offer",
+      "url": {{ shop.url | append: variante.url | json }},
+      "price": {{ variante.price | divided_by: 100.0 | json }},
+      "priceCurrency": {{ cart.currency.iso_code | json }},
+      "availability": "https://schema.org/{% if variante.available %}InStock{% else %}OutOfStock{% endif %}",
+      "itemCondition": "https://schema.org/NewCondition"
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>

@@ -1,0 +1,41 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-produit",
+      "settings": {
+        "coffret_lien": "shopify://collections/coffret-naissance"
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "À partir de quel âge peut-il dormir avec son doudou ?",
+            "reponse": "Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre."
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "Et s’il se perd ?",
+            "reponse": "Choisissez-le « En double » : le même doudou, à l’identique, un pour la maison et un pour la crèche."
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "Le doudou est-il lavable ?",
+            "reponse": "L’entretien exact est précisé sur chaque fiche, d’après le fabricant."
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3"
+      ]
+    }
+  },
+  "order": [
+    "principal"
+  ]
+}

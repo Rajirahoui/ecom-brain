@@ -1,0 +1,51 @@
+{%- comment -%}
+  Choix de variante en boutons radio natifs (lisibles sans JS) + données des variantes pour le module variantes.
+  « Coloris » en pastilles, « Formule » en cartes avec prix, toute autre option en puces.
+  Paramètres : produit, variante (sélectionnée), formulaire (id du formulaire d'ajout).
+{%- endcomment -%}
+{%- for option in produit.options_with_values -%}
+  {%- if option.values.size > 1 or option.name == 'Formule' -%}
+    {%- assign nom_option = option.name | downcase -%}
+    <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px" data-cl-option-groupe="{{ forloop.index0 }}">
+      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ option.name | escape }}{% if nom_option == 'coloris' %} : <span data-cl-option-libelle>{{ option.selected_value | escape }}</span>{% endif %}</legend>
+      {%- if nom_option == 'coloris' -%}
+        <div style="display: flex; gap: 12px; flex-wrap: wrap">
+          {%- for valeur in option.values -%}
+            {%- capture teinte -%}{% render 'cl-teinte', nom: valeur %}{%- endcapture -%}
+            <label class="cl-pastille" title="{{ valeur | escape }}" style="--teinte: {{ teinte | strip }}">
+              <input type="radio" class="visually-hidden" form="{{ formulaire }}" name="option-{{ option.position }}" value="{{ valeur | escape }}" data-cl-option="{{ forloop.parentloop.index0 }}" {% if valeur == option.selected_value %}checked{% endif %}>
+              <span class="visually-hidden">Coloris {{ valeur | escape }}</span>
+            </label>
+          {%- endfor -%}
+        </div>
+      {%- elsif nom_option == 'formule' -%}
+        {%- for valeur in option.values -%}
+          {%- liquid
+            assign prix_formule = ''
+            for v in produit.variants
+              if v.options contains valeur
+                assign prix_formule = v.price | money
+                break
+              endif
+            endfor
+          -%}
+          <label class="cl-formule opt">
+            <input type="radio" class="visually-hidden" form="{{ formulaire }}" name="option-{{ option.position }}" value="{{ valeur | escape }}" data-cl-option="{{ forloop.parentloop.index0 }}" {% if valeur == option.selected_value %}checked{% endif %}>
+            <span class="cl-rond" aria-hidden="true"></span>
+            <span style="flex: 1; display: flex; flex-direction: column"><strong style="font-size: 16px">{{ valeur | escape }}</strong>{% if valeur contains 'double' %}<span style="font-size: 14px; opacity: .8">Deux doudous identiques</span>{% else %}<span style="font-size: 14px; opacity: .8">Un doudou</span>{% endif %}</span>
+            <strong style="font-size: 17px" data-cl-prix-formule="{{ valeur | escape }}">{{ prix_formule }}</strong>
+          </label>
+        {%- endfor -%}
+      {%- else -%}
+        <div class="chiprow">
+          {%- for valeur in option.values -%}
+            <label class="chip cl-puce"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="option-{{ option.position }}" value="{{ valeur | escape }}" data-cl-option="{{ forloop.parentloop.index0 }}" {% if valeur == option.selected_value %}checked{% endif %}>{{ valeur | escape }}</label>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </fieldset>
+  {%- endif -%}
+{%- endfor -%}
+<script type="application/json" data-cl="variantes">
+  [{%- for v in produit.variants -%}{"id": {{ v.id }}, "options": {{ v.options | json }}, "prix": {{ v.price | money | json }}, "dispo": {{ v.available | json }}, "media": {{ v.featured_media.id | default: 0 }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]
+</script>

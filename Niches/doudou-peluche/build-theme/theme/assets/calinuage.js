@@ -122,6 +122,148 @@
     }
   };
 
+  /* Fiche : état du bouton d'ajout. Bloqué si la variante est épuisée, ou si le prénom manque (fiche brodée). */
+  Cl.majBouton = function (fiche) {
+    var form = document.getElementById(fiche.dataset.formulaire);
+    if (!form) return;
+    var dispo = form.dataset.dispo !== '0';
+    var champ = Cl.une('[data-cl="prenom"]', fiche);
+    var prenomOk = !champ || champ.value.trim() !== '';
+    Cl.toutes('[data-cl="ajouter"]', fiche.parentNode).forEach(function (b) {
+      b.disabled = !(dispo && prenomOk);
+      if (!dispo) b.textContent = 'Épuisé';
+      else if (champ) b.textContent = prenomOk ? (b.dataset.textePret || 'Ajouter au panier') : (b.dataset.texteVide || 'Ajouter au panier');
+      else b.textContent = 'Ajouter au panier';
+    });
+  };
+
+  /* Fiche : choix de variante par boutons radio, galerie, quantité. */
+  Cl.variantes = {
+    init: function () {
+      Cl.toutes('[data-cl="fiche"]').forEach(function (fiche) {
+        var form = document.getElementById(fiche.dataset.formulaire);
+        var donnees = Cl.une('script[data-cl="variantes"]', fiche);
+        if (!form || !donnees) return;
+        var variantes = JSON.parse(donnees.textContent);
+        var champId = Cl.une('[data-cl="variante-id"]', form);
+
+        function choisies() {
+          var sel = [];
+          Cl.toutes('[data-cl-option]:checked', fiche).forEach(function (r) { sel[+r.dataset.clOption] = r.value; });
+          return sel;
+        }
+        function trouver(sel) {
+          return variantes.find(function (v) {
+            return sel.every(function (val, i) { return val === undefined || v.options[i] === val; });
+          });
+        }
+        function montrerMedia(id) {
+          if (!id) return;
+          var vue = Cl.une('[data-cl-media="' + id + '"]', fiche);
+          if (!vue) return;
+          Cl.toutes('.cl-vue', fiche).forEach(function (x) { x.classList.toggle('on', x === vue); });
+          Cl.toutes('[data-cl-vignette]', fiche).forEach(function (b) {
+            var on = b.dataset.clVignette === String(id);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            b.style.borderColor = on ? '#3D6A8E' : 'transparent';
+          });
+        }
+        function appliquer() {
+          var sel = choisies();
+          var v = trouver(sel);
+          if (!v) { form.dataset.dispo = '0'; Cl.majBouton(fiche); return; }
+          champId.value = v.id;
+          form.dataset.dispo = v.dispo ? '1' : '0';
+          Cl.toutes('[data-cl="prix"]').forEach(function (e) { e.textContent = v.prix; });
+          Cl.toutes('[data-cl-option-libelle]', fiche).forEach(function (e) {
+            var g = e.closest('[data-cl-option-groupe]');
+            e.textContent = sel[+g.dataset.clOptionGroupe] || '';
+          });
+          Cl.toutes('[data-cl-prix-formule]', fiche).forEach(function (e) {
+            var groupe = e.closest('[data-cl-option-groupe]');
+            var i = +groupe.dataset.clOptionGroupe;
+            var essai = sel.slice(); essai[i] = e.dataset.clPrixFormule;
+            var w = trouver(essai);
+            if (w) e.textContent = w.prix;
+          });
+          montrerMedia(v.media);
+          var url = new URL(window.location.href);
+          url.searchParams.set('variant', v.id);
+          window.history.replaceState({}, '', url.toString());
+          Cl.majBouton(fiche);
+          fiche.dispatchEvent(new CustomEvent('cl:variante', { detail: v }));
+        }
+
+        Cl.toutes('[data-cl-option]', fiche).forEach(function (r) { r.addEventListener('change', appliquer); });
+        Cl.toutes('[data-cl-vignette]', fiche).forEach(function (b) {
+          b.addEventListener('click', function () { montrerMedia(b.dataset.clVignette); });
+        });
+        var qte = Cl.une('[data-cl="quantite"]', form);
+        var moins = Cl.une('[data-cl="moins"]', form), plus = Cl.une('[data-cl="plus"]', form);
+        if (qte && moins) moins.addEventListener('click', function () { qte.value = Math.max(1, (+qte.value || 1) - 1); });
+        if (qte && plus) plus.addEventListener('click', function () { qte.value = Math.min(20, (+qte.value || 1) + 1); });
+        var double = Cl.une('[data-cl="choisir-double"]');
+        if (double) double.addEventListener('click', function () {
+          var r = Cl.toutes('[data-cl-option]', fiche).find(function (x) { return /double/i.test(x.value); });
+          if (r) { r.checked = true; appliquer(); r.closest('fieldset').scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        });
+        form.dataset.dispo = (trouver(choisies()) || { dispo: true }).dispo ? '1' : '0';
+        Cl.majBouton(fiche);
+      });
+    }
+  };
+
+  /* Fiche brodée : prénom nettoyé (lettres, espace, trait d'union, apostrophe), aperçu en direct. */
+  Cl.perso = {
+    nettoyer: function (texte, max) {
+      return texte.replace(/[^\p{L}\p{M} '’-]/gu, '').replace(/\s{2,}/g, ' ').slice(0, max);
+    },
+    init: function () {
+      Cl.toutes('[data-cl-perso]').forEach(function (fiche) {
+        var champ = Cl.une('[data-cl="prenom"]', fiche);
+        var texte = Cl.une('[data-cl="apercu-texte"]', fiche);
+        var svg = Cl.une('[data-cl="apercu-svg"] svg', fiche);
+        var vide = texte ? texte.textContent : '';
+        var max = champ ? (+champ.getAttribute('maxlength') || 12) : 12;
+        var teinte = null;
+        if (champ) champ.addEventListener('input', function () {
+          var propre = Cl.perso.nettoyer(champ.value, max);
+          if (propre !== champ.value) champ.value = propre;
+          if (texte) texte.textContent = propre.trim() || vide;
+          Cl.majBouton(fiche);
+        });
+        Cl.toutes('[data-cl-police]', fiche).forEach(function (r) {
+          r.addEventListener('change', function () {
+            if (!texte) return;
+            texte.style.fontFamily = r.dataset.clPolice;
+            texte.style.textTransform = r.dataset.clCasse;
+          });
+        });
+        Cl.toutes('[data-cl-fil]', fiche).forEach(function (r) {
+          r.addEventListener('change', function () {
+            if (texte) texte.setAttribute('fill', r.dataset.clFil);
+            var lib = Cl.une('[data-cl="fil-libelle"]', fiche);
+            if (lib) lib.textContent = r.value;
+          });
+        });
+        if (svg) {
+          var corps = Cl.une('path', svg);
+          teinte = corps ? corps.getAttribute('fill') : null;
+        }
+        fiche.addEventListener('cl:variante', function () {
+          var coche = Cl.une('.cl-pastille input[data-cl-option]:checked', fiche);
+          if (!coche || !svg || !teinte) return;
+          var nouvelle = getComputedStyle(coche.parentNode).getPropertyValue('--teinte').trim();
+          if (!nouvelle) return;
+          Cl.toutes('[fill]', svg).forEach(function (e) {
+            if (e.getAttribute('fill').toLowerCase() === teinte.toLowerCase()) e.setAttribute('fill', nouvelle);
+          });
+          teinte = nouvelle;
+        });
+      });
+    }
+  };
+
   document.addEventListener('DOMContentLoaded', function () {
     Object.keys(Cl).forEach(function (nom) {
       if (Cl[nom] && typeof Cl[nom].init === 'function') Cl[nom].init();

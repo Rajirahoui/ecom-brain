@@ -10,9 +10,28 @@
   {
     "name": "Marque",
     "settings": [
-      { "type": "image_picker", "id": "favicon", "label": "Favicon" },
-      { "type": "image_picker", "id": "og_image", "label": "Image de partage par défaut" },
-      { "type": "text", "id": "delai_livraison", "label": "Délai de livraison constaté (broderie comprise pour le personnalisé)", "info": "Laisser vide tant qu'aucune commande test ne l'a mesuré : la phrase n'apparaît pas." }
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      },
+      {
+        "type": "image_picker",
+        "id": "og_image",
+        "label": "Image de partage par défaut"
+      },
+      {
+        "type": "text",
+        "id": "delai_livraison",
+        "label": "Délai de livraison constaté (broderie comprise pour le personnalisé)",
+        "info": "Laisser vide tant qu'aucune commande test ne l'a mesuré : la phrase n'apparaît pas."
+      },
+      {
+        "type": "text",
+        "id": "responsable_ue",
+        "label": "Responsable dans l'UE (nom, adresse postale, e-mail)",
+        "info": "Affiché sur chaque fiche avant l'achat (RSGP art. 19). Vide = ligne masquée."
+      }
     ]
   }
 ]
