@@ -77,7 +77,9 @@
 
     <div style="background: #FFF7E8; border: 2px solid #F2C14E; border-radius: 18px; padding: 14px 18px; font-size: 14px; line-height: 1.5"><strong>Brodé pour votre enfant :</strong> ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.</div>
 
-    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px"><strong>Attention :</strong> dès la naissance.{% if m.fabricant != blank %} <strong>Fabricant :</strong> {{ m.fabricant.value | escape }}.{% endif %}{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
+    {%- if m.tous_ages.value or m.fabricant != blank or settings.responsable_ue != blank or m.reference_modele != blank -%}
+    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px">{% if m.tous_ages.value %}<strong>Attention :</strong> dès la naissance.{% endif %}{% if m.fabricant != blank %} <strong>Fabricant :</strong> {{ m.fabricant.value | escape }}.{% endif %}{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
+    {%- endif -%}
 
     <form id="{{ formulaire }}" method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; flex-direction: column">
       <input type="hidden" name="id" value="{{ v.id }}" data-cl="variante-id">

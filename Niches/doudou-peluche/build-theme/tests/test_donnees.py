@@ -152,6 +152,29 @@ def test_produits_refuse_une_autre_boutique():
     raise AssertionError("produits_dev.poser a écrit sans vérifier la boutique")
 
 
+def test_fermeture_de_fenetre_echoue_bruyamment():
+    """I-4 : si le retour en DRAFT échoue, fermer() lève au lieu de laisser un produit actif en silence."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
+    import fenetre_test
+    def faux(env, q, v):
+        if "myshopifyDomain" in q:
+            return {"data": {"shop": {"myshopifyDomain": "016bth-kb.myshopify.com"}}}
+        if "publications" in q:
+            return {"data": {"publications": {"nodes": [{"id": "gid://p/1", "name": "Online Store"}]}}}
+        if "products(first: 1" in q:
+            return {"data": {"products": {"nodes": [{"id": "gid://P/1", "handle": v["q"].split(":", 1)[1], "status": "ACTIVE"}]}}}
+        if "publishableUnpublish" in q:
+            return {"data": {"publishableUnpublish": {"userErrors": []}}}
+        if "productUpdate" in q:
+            return {"data": {"productUpdate": {"product": {"status": "ACTIVE"}, "userErrors": [{"message": "refus"}]}}}
+        raise AssertionError("appel inattendu : " + q[:60])
+    try:
+        fenetre_test.fermer({"SHOPIFY_SHOP": "x"}, transport=faux)
+    except RuntimeError:
+        return
+    raise AssertionError("fermer() a avalé un échec de retour en DRAFT")
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

@@ -226,12 +226,18 @@
         var vide = texte ? texte.textContent : '';
         var max = champ ? (+champ.getAttribute('maxlength') || 12) : 12;
         var teinte = null;
-        if (champ) champ.addEventListener('input', function () {
+        function traiter() {
           var propre = Cl.perso.nettoyer(champ.value, max);
           if (propre !== champ.value) champ.value = propre;
           if (texte) texte.textContent = propre.trim() || vide;
           Cl.majBouton(fiche);
-        });
+        }
+        if (champ) {
+          /* Touches mortes (¨, ^ sur AZERTY Mac et Linux) : ne rien réécrire pendant la composition,
+             sinon « Anaïs » devient « Anais ». On nettoie quand la lettre est composée. */
+          champ.addEventListener('input', function (e) { if (!e.isComposing) traiter(); });
+          champ.addEventListener('compositionend', traiter);
+        }
         Cl.toutes('[data-cl-police]', fiche).forEach(function (r) {
           r.addEventListener('change', function () {
             if (!texte) return;
@@ -311,6 +317,10 @@
       var boutons = Cl.toutes('button[type="submit"]', form);
       if (form.id) boutons = boutons.concat(Cl.toutes('button[type="submit"][form="' + form.id + '"]'));
       boutons.forEach(function (b) { b.setAttribute('aria-busy', 'true'); });
+      /* Prénom brodé : pas d'espace en trop (suggestion du clavier de téléphone « Léa »). */
+      Array.prototype.forEach.call(form.elements, function (el) {
+        if (el.name && el.name.indexOf('properties[') === 0 && typeof el.value === 'string' && el.type !== 'radio') el.value = el.value.trim();
+      });
       var donnees = new FormData(form);
       var surPagePanier = !!Cl.une('[data-cl="page-panier"]');
       Cl.panier.file = Cl.panier.file.then(function () {

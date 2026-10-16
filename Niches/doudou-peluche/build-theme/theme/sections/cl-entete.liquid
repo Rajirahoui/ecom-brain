@@ -6,7 +6,7 @@
 -%}
 
 {%- capture carte_mega -%}
-  {%- if coffret -%}
+  {%- if coffret and collections['coffret-naissance'].products_count > 0 -%}
     <a href="{{ coffret.settings.lien | default: routes.all_products_collection_url }}" class="card lift" {{ coffret.shopify_attributes }} style="display: flex; gap: 16px; align-items: center; background: #CFE3F2; padding: 14px">
       <span style="flex: none; width: 112px; height: 112px; border-radius: 18px; overflow: hidden; background: #EAF3FA">
         {%- if coffret.settings.image -%}{{ coffret.settings.image | image_url: width: 224 | image_tag: class: 'photo', loading: 'lazy', width: 112, height: 112, alt: coffret.settings.image.alt }}{%- endif -%}
@@ -17,7 +17,7 @@
 {%- endcapture -%}
 
 {%- capture carte_tiroir -%}
-  {%- if coffret -%}
+  {%- if coffret and collections['coffret-naissance'].products_count > 0 -%}
     <a href="{{ coffret.settings.lien | default: routes.all_products_collection_url }}" style="margin: 20px 22px 0; border-radius: 22px; overflow: hidden; background: #CFE3F2; display: flex; flex-direction: column">
       <span style="display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #EAF3FA">
         {%- if coffret.settings.image -%}{{ coffret.settings.image | image_url: width: 672 | image_tag: class: 'photo', loading: 'lazy', width: 336, height: 189, alt: coffret.settings.image.alt }}{%- endif -%}

@@ -11,7 +11,7 @@
       <p style="margin: 0; font-size: 20px; max-width: 520px">{{ section.settings.texte | escape }}</p>
       <div style="display: flex; gap: 14px; flex-wrap: wrap">
         <a class="btn" href="{{ section.settings.lien_1 | default: '/collections/doudou' }}" style="background: #3D6A8E; color: #ffffff">{{ section.settings.bouton_1 | escape }}</a>
-        {%- if section.settings.bouton_2 != blank -%}<a class="btn" href="{{ section.settings.lien_2 | default: '/collections/coffret-naissance' }}" style="background: #ffffff; color: #273444; border: 2px solid #E3DDD2">{{ section.settings.bouton_2 | escape }}</a>{%- endif -%}
+        {%- if section.settings.bouton_2 != blank and collections['coffret-naissance'].products_count > 0 -%}<a class="btn" href="{{ section.settings.lien_2 | default: '/collections/coffret-naissance' }}" style="background: #ffffff; color: #273444; border: 2px solid #E3DDD2">{{ section.settings.bouton_2 | escape }}</a>{%- endif -%}
       </div>
       <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; font-weight: 700">
         <li style="display: flex; gap: 6px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"></path></svg>{{ section.settings.atout_1 | escape }}</li>

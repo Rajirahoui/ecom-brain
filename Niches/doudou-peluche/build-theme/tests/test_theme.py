@@ -163,6 +163,29 @@ def test_pousser_echoue_si_shopify_signale_des_erreurs():
     s = (THEME.parent / "outils/pousser.sh").read_text()
     assert "pushed with errors" in s
 
+def test_prenom_ne_casse_pas_les_touches_mortes():
+    """I-1 : sur Mac/Linux AZERTY, ¨ et ^ se composent ; nettoyer pendant la composition donne « Anais » au lieu de « Anaïs »."""
+    js = (THEME / "assets/calinuage.js").read_text()
+    assert "isComposing" in js and "compositionend" in js
+    assert re.search(r"properties\[.*?trim\(\)", js, flags=re.S), "le prénom doit être nettoyé de ses espaces au moment de l'ajout"
+
+def test_age_et_fabricant_seulement_si_renseignes():
+    """I-2 : « dès la naissance » et « indiqués ci-dessous » ne s'affichent que si la donnée existe."""
+    for f in ("sections/cl-produit.liquid", "sections/cl-produit-perso.liquid"):
+        s = (THEME / f).read_text()
+        i = s.find("<strong>Attention :</strong>")
+        avant = s[:i]
+        assert avant.rfind("tous_ages") > avant.rfind("endif"), f
+    s = (THEME / "sections/cl-produit.liquid").read_text()
+    i = s.find("indiqués ci-dessous")
+    assert i == -1 or s[:i].rfind("fabricant != blank") > s[:i].rfind("endif"), "phrase « ci-dessous » sans fabricant"
+
+def test_liens_coffret_masques_tant_que_la_collection_est_vide():
+    """I-3 : aucun bouton « coffret » ne mène à une collection vide."""
+    for f in ("sections/cl-produit.liquid", "sections/cl-collection.liquid", "sections/cl-entete.liquid",
+              "sections/cl-coffret.liquid", "sections/cl-castelet.liquid"):
+        assert "collections['coffret-naissance'].products_count" in (THEME / f).read_text(), f
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
