@@ -1,4 +1,257 @@
 {
-  "sections": {},
-  "order": []
+  "sections": {
+    "castelet": {
+      "type": "cl-castelet",
+      "settings": {
+        "badge": "Doudous et peluches dès la naissance",
+        "titre": "Le tout premier ami de votre enfant.",
+        "texte": "Des doudous tout doux, choisis un par un, avec leur preuve de sécurité écrite sur chaque fiche.",
+        "bouton_1": "Découvrir les doudous",
+        "bouton_2": "Composer un coffret",
+        "atout_1": "Norme CE et EN 71",
+        "atout_2": "Livraison offerte",
+        "atout_3": "Retours sous 14 jours",
+        "alt": "Un doudou ourson crème posé dans un berceau blanc, devant un mur bleu ciel",
+        "preuve": "Chaque doudou porte sa preuve",
+        "lien_1": "shopify://collections/doudou",
+        "lien_2": "shopify://collections/coffret-naissance"
+      }
+    },
+    "garanties": {
+      "type": "cl-garanties",
+      "blocks": {
+        "garantie-1": {
+          "type": "garantie",
+          "settings": {
+            "titre": "Norme CE et EN 71",
+            "texte": "indiquée sur chaque fiche",
+            "icone": "M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"
+          }
+        },
+        "garantie-2": {
+          "type": "garantie",
+          "settings": {
+            "titre": "Livraison offerte",
+            "texte": "sur toutes les commandes",
+            "icone": "M3 7h11v9H3zM14 10h4l3 3v3h-7"
+          }
+        },
+        "garantie-3": {
+          "type": "garantie",
+          "settings": {
+            "titre": "Retours 14 jours",
+            "texte": "simples et sans justification",
+            "icone": "M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"
+          }
+        },
+        "garantie-4": {
+          "type": "garantie",
+          "settings": {
+            "titre": "Une vraie personne",
+            "texte": "répond à vos messages",
+            "icone": "M4 6h16v10H8l-4 4z"
+          }
+        }
+      },
+      "block_order": [
+        "garantie-1",
+        "garantie-2",
+        "garantie-3",
+        "garantie-4"
+      ]
+    },
+    "moments": {
+      "type": "cl-moments",
+      "settings": {
+        "kick": "Par moment",
+        "titre": "Un doudou pour chaque étape",
+        "lien_texte": "Tout voir",
+        "lien": "shopify://collections/doudou"
+      },
+      "blocks": {
+        "moment-1": {
+          "type": "moment",
+          "settings": {
+            "titre": "Premiers câlins",
+            "texte": "Le doudou plat, léger, facile à attraper",
+            "lien": "shopify://collections/doudou-plat"
+          }
+        },
+        "moment-2": {
+          "type": "moment",
+          "settings": {
+            "titre": "Compagnon de sieste",
+            "texte": "L’ourson qu’on serre pour s’endormir",
+            "lien": "shopify://collections/ours-en-peluche"
+          }
+        },
+        "moment-3": {
+          "type": "moment",
+          "settings": {
+            "titre": "Ami des aventures",
+            "texte": "La peluche qui part partout",
+            "lien": "shopify://collections/doudou"
+          }
+        }
+      },
+      "block_order": [
+        "moment-1",
+        "moment-2",
+        "moment-3"
+      ]
+    },
+    "une": {
+      "type": "cl-une",
+      "settings": {
+        "kick": "À la une",
+        "titre": "Les doudous qu'on serre fort",
+        "nombre": 4,
+        "collection": "doudou"
+      }
+    },
+    "double": {
+      "type": "cl-double",
+      "settings": {
+        "alt": "Deux doudous ourson identiques, l'un sur l'oreiller du lit, l'autre dans un petit sac à dos",
+        "kick": "Prévu en double",
+        "titre": "Un pour la maison, son jumeau pour la crèche",
+        "texte": "Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais. Choisissez « En double » sur la fiche.",
+        "points": "Le même doudou, à l'identique\nUn pour la maison, un pour la crèche ou chez la nounou\nLes deux arrivent ensemble, dans le même colis",
+        "bouton": "Choisir son doudou en double",
+        "lien": "shopify://collections/doudou"
+      }
+    },
+    "coffret": {
+      "type": "cl-coffret",
+      "settings": {
+        "kick": "Cadeau de naissance",
+        "titre": "Le coffret naissance, prêt à offrir",
+        "texte": "Un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.",
+        "contenu": "Un doudou au choix\nUn plaid bébé\nUne carte avec votre message",
+        "bouton": "Composer un coffret",
+        "alt": "Coffret ouvert avec un doudou ourson, un plaid bébé bleu ciel plié et une carte",
+        "lien": "shopify://collections/coffret-naissance"
+      }
+    },
+    "preuves": {
+      "type": "cl-preuves",
+      "settings": {
+        "kick": "Notre engagement",
+        "titre": "Chaque doudou porte sa preuve",
+        "texte": "Avant d'être en ligne, chaque doudou doit avoir ses papiers. Vous les retrouvez sur sa fiche."
+      },
+      "blocks": {
+        "preuve-1": {
+          "type": "preuve",
+          "settings": {
+            "titre": "Sa norme",
+            "texte": "Certificat CE et EN 71 du fabricant, consultable.",
+            "icone": "M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3zM9 12l2 2 4-4"
+          }
+        },
+        "preuve-2": {
+          "type": "preuve",
+          "settings": {
+            "titre": "Tous les âges",
+            "texte": "Testé dès la naissance : un doudou marqué 3 ans et plus n’entre pas chez nous.",
+            "icone": "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"
+          }
+        },
+        "preuve-3": {
+          "type": "preuve",
+          "settings": {
+            "titre": "Sa matière",
+            "texte": "La composition donnée par le fabricant, mot pour mot.",
+            "icone": "M4 7h16M4 12h16M4 17h10"
+          }
+        },
+        "preuve-4": {
+          "type": "preuve",
+          "settings": {
+            "titre": "Son entretien",
+            "texte": "Comment le laver pour qu’il reste doux.",
+            "icone": "M5 8h14l-1.5 11h-11zM9 8V5h6v3"
+          }
+        }
+      },
+      "block_order": [
+        "preuve-1",
+        "preuve-2",
+        "preuve-3",
+        "preuve-4"
+      ]
+    },
+    "guides": {
+      "type": "cl-guides",
+      "settings": {
+        "kick": "Conseils de parents",
+        "titre": "Nos guides tout doux",
+        "lien_texte": "Tous les guides",
+        "blog": "conseils"
+      }
+    },
+    "faq": {
+      "type": "cl-faq",
+      "settings": {
+        "kick": "Questions fréquentes",
+        "titre": "On vous répond",
+        "texte": "Une autre question ? Écrivez-nous, une vraie personne vous répond."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "À partir de quel âge peut-il dormir avec son doudou ?",
+            "reponse": "Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre."
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "Et s’il se perd ?",
+            "reponse": "Choisissez-le « En double » : le même doudou, à l’identique, un pour la maison et un pour la crèche."
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "Le doudou est-il lavable ?",
+            "reponse": "L’entretien exact est précisé sur chaque fiche, d’après le fabricant."
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "La livraison est-elle payante ?",
+            "reponse": "Non, la livraison est offerte sur toutes les commandes."
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Puis-je le retourner ?",
+            "reponse": "Oui, vous avez 14 jours pour changer d’avis."
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5"
+      ]
+    }
+  },
+  "order": [
+    "castelet",
+    "garanties",
+    "moments",
+    "une",
+    "double",
+    "coffret",
+    "preuves",
+    "guides",
+    "faq"
+  ]
 }

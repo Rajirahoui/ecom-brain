@@ -1,0 +1,53 @@
+{%- comment -%} FAQ en <details> (lisible sans JS) et FAQPage JSON-LD. Réutilisable sur toute page. {%- endcomment -%}
+<section class="wrap" style="padding-top: 72px; padding-bottom: 96px">
+  <div class="split" style="align-items: start">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+      <p class="kick" style="color: #3D6A8E; margin: 0">{{ section.settings.kick | escape }}</p>
+      <h2 class="serif h2" style="font-weight: 600">{{ section.settings.titre | escape }}</h2>
+      {%- if section.settings.texte != blank -%}<p style="margin: 0; font-size: 18px">{{ section.settings.texte | escape }}</p>{%- endif -%}
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      {%- for b in section.blocks -%}
+        <details class="cl-faq" {{ b.shopify_attributes }} style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 20px; padding: 4px 24px">
+          <summary style="min-height: 60px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 17px; font-weight: 800; color: #273444; cursor: pointer">{{ b.settings.question | escape }}<span class="cl-plus" aria-hidden="true">+</span></summary>
+          <p style="margin: 0 0 18px; font-size: 15px; opacity: .85">{{ b.settings.reponse | escape }}</p>
+        </details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- if section.blocks.size > 0 -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for b in section.blocks -%}
+    { "@type": "Question", "name": {{ b.settings.question | json }}, "acceptedAnswer": { "@type": "Answer", "text": {{ b.settings.reponse | json }} } }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Questions fréquentes",
+  "settings": [
+    { "type": "text", "id": "kick", "label": "Surtitre", "default": "Questions fréquentes" },
+    { "type": "text", "id": "titre", "label": "Titre", "default": "On vous répond" },
+    { "type": "textarea", "id": "texte", "label": "Texte", "default": "Une autre question ? Écrivez-nous, une vraie personne vous répond." }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question" },
+        { "type": "textarea", "id": "reponse", "label": "Réponse" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Questions fréquentes" }]
+}
+{% endschema %}

@@ -68,6 +68,27 @@ def test_title_sans_double_marque():
     s = (THEME / "snippets/cl-meta.liquid").read_text()
     assert "page_title contains ' | '" in s
 
+COPY_ACCUEIL = ["Le tout premier ami de votre enfant.",
+                "Des doudous tout doux, choisis un par un, avec leur preuve de sécurité écrite sur chaque fiche.",
+                "Un doudou pour chaque étape", "Les doudous qu'on serre fort",
+                "Un pour la maison, son jumeau pour la crèche", "Le coffret naissance, prêt à offrir",
+                "Chaque doudou porte sa preuve"]
+SECTIONS_ACCUEIL = ["cl-castelet", "cl-garanties", "cl-moments", "cl-une", "cl-double", "cl-coffret",
+                    "cl-preuves", "cl-guides", "cl-faq"]
+
+def test_copy_accueil_reprise():
+    tout = (THEME / "templates/index.json").read_text() + "".join(
+        (THEME / f"sections/{n}.liquid").read_text() for n in SECTIONS_ACCUEIL)
+    manquantes = [p for p in COPY_ACCUEIL if p not in tout and p.replace("'", "\\u0027") not in tout]
+    assert manquantes == [], manquantes
+
+def test_accueil_sans_crochet_ni_tiret():
+    """Aucun [PRIX], [AVANTAGE] ou [Délai] ne doit atteindre le client."""
+    tout = (THEME / "templates/index.json").read_text() + "".join(
+        (THEME / f"sections/{n}.liquid").read_text().split("{% schema %}")[0] for n in SECTIONS_ACCUEIL)
+    tout = re.sub(r"\{%.*?%\}|\{\{.*?\}\}", "", tout, flags=re.S)
+    assert not re.search(r"\[[A-ZÉa-zé]", tout), re.findall(r"\[[^\]]*\]", tout)[:5]
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

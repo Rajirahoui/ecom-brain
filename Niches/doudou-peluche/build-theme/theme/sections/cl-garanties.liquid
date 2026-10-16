@@ -1,0 +1,28 @@
+<section style="background: #ffffff; border-bottom: 1px solid #E3DDD2">
+  <div class="wrap" style="padding-top: 22px; padding-bottom: 22px"><div class="g4 rail-m sm">
+    {%- for b in section.blocks -%}
+      <div style="display: flex; gap: 14px; align-items: center" {{ b.shopify_attributes }}>
+        <span style="flex: none; width: 48px; height: 48px; border-radius: 16px; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ b.settings.icone | escape }}"></path></svg></span>
+        <div style="display: flex; flex-direction: column"><strong style="font-size: 15px">{{ b.settings.titre | escape }}</strong><span style="font-size: 14px; opacity: .75">{{ b.settings.texte | escape }}</span></div>
+      </div>
+    {%- endfor -%}
+  </div></div>
+</section>
+
+{% schema %}
+{
+  "name": "Garanties",
+  "blocks": [
+    {
+      "type": "garantie",
+      "name": "Garantie",
+      "settings": [
+        { "type": "text", "id": "titre", "label": "Titre" },
+        { "type": "text", "id": "texte", "label": "Texte" },
+        { "type": "text", "id": "icone", "label": "Tracé SVG de l'icône (24 x 24)" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Garanties" }]
+}
+{% endschema %}

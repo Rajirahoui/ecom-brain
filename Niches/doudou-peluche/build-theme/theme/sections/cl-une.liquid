@@ -1,0 +1,27 @@
+{%- liquid
+  assign source = collections[section.settings.collection]
+  assign produits = source.products | default: collections['doudou'].products
+-%}
+{%- if produits.size > 0 -%}
+  <section class="wrap" style="padding-top: 64px; padding-bottom: 32px">
+    <div class="reveal" style="margin-bottom: 32px"><p class="kick" style="color: #3D6A8E">{{ section.settings.kick | escape }}</p><h2 class="serif h2" style="font-weight: 600">{{ section.settings.titre | escape }}</h2></div>
+    <div class="g4">
+      {%- for produit in produits limit: section.settings.nombre -%}
+        {% render 'cl-carte-produit', produit: produit %}
+      {%- endfor -%}
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "À la une",
+  "settings": [
+    { "type": "text", "id": "kick", "label": "Surtitre", "default": "À la une" },
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Les doudous qu'on serre fort" },
+    { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "range", "id": "nombre", "label": "Nombre de doudous", "min": 2, "max": 8, "step": 2, "default": 4 }
+  ],
+  "presets": [{ "name": "À la une" }]
+}
+{% endschema %}
