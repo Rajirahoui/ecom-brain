@@ -2,7 +2,7 @@
 type: niche
 niche: "Doudou et peluche"
 statut: design
-etape_suivante: "BOUTIQUE BRANCHÉE (16/10) : 016bth-kb.myshopify.com, accès Admin API par ~/.shopify-calinuage.env (client_credentials 24 h). Prochain : plan du thème Liquid depuis la maquette v2. EN ATTENTE DE RAJI : messages vendeurs (Sourcing, message doudous personnalisés + certificats du doudou plat lapin 1005005829547122) ; nom de boutique « Ma boutique » à changer dans l'admin."
+etape_suivante: "THÈME LIQUID CODÉ (16/10) : thème maison « Calinuage v2 » non publié #210212127051, aperçu https://016bth-kb.myshopify.com/?preview_theme_id=210212127051 ; harnais outils/verif_calinuage.py 11 pages 0 échec, fiches testées en fenêtre. EN ATTENTE DE RAJI : messages vendeurs (certificats, doudous personnalisés), nom de boutique « Ma boutique », format monétaire « {{amount_with_comma_separator}} € », réglage « Responsable dans l'UE », filtres Search & Discovery (cal.animal, Coloris). Ensuite : vrais produits puis SHIP GATE."
 store_url: "016bth-kb.myshopify.com"
 produit_live: ""
 live_depuis: ""
