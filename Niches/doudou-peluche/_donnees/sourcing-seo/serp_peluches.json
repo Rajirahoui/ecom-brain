@@ -1,0 +1,2569 @@
+{
+ "source": "Ubersuggest MCP serp_analysis + match_keywords, language fr, locId 2250",
+ "date_releve": "2026-10-16",
+ "regles": {
+  "top5": "5 premieres URL organiques distinctes (doublons Ubersuggest retires)",
+  "top10": "10 premieres URL organiques distinctes de la reponse serp_analysis (limite 20 par defaut)",
+  "verdict": "FICHE si PRODUIT > COLLECTION+MARKETPLACE(listing) dans le top 5, COLLECTION si l'inverse, egalite = type du 1er organique (MIXTE si ce 1er est un ARTICLE ou AUTRE)",
+  "marketplace": "pages de liste d'une place de marche ou d'un comparateur (amazon /s?k=, cdiscount /r- /l-, ebay /b/, rakuten, aliexpress, idealo, cherchons, meilleurvendeur, etsy /market/, fnac /q, ungrandmarche). Une fiche amazon /dp/, fnac, etsy listing = PRODUIT",
+  "shopping": "true si la reponse contient un bloc popular_products",
+  "recoupement": "URL organiques du top 10 normalisees (sans protocole, sans www, sans parametres ni slash final). 4 URL communes ou plus = meme page, moins = pages separees. Les requetes 'doudou X' deja relevees le 2026-10-15 sont reprises de serp_animaux.json sans relance"
+ },
+ "requetes": [
+  {
+   "requete": "peluche ours",
+   "requete_serp": "peluche ours",
+   "volume": 9900,
+   "sd": 15,
+   "intention": "Commercial",
+   "cache_updated_at": "2026-09-12",
+   "shopping": false,
+   "top5": {
+    "COLLECTION": 4,
+    "PRODUIT": 0,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 8,
+    "PRODUIT": 0,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 1
+   },
+   "da_mini_top5": 20,
+   "domaine_da_mini": "teddymix.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://histoiredours.com/fr/catalogue/la-famille-des-ours",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 2,
+     "url": "http://doudouetcompagnie.com/fr/catalogue/les-ours-en-peluche",
+     "domaine": "doudouetcompagnie.com",
+     "da": 45,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 4,
+     "url": "http://mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/ours-en-peluche/",
+     "domaine": "mailou-tradition.com",
+     "da": 29,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 9,
+     "url": "http://www.teddymix.com/5-teddy-bears",
+     "domaine": "teddymix.com",
+     "da": 20,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 10,
+     "url": "http://la-pelucherie.com/blogs/journal/ours-en-peluche-geants",
+     "domaine": "la-pelucherie.com",
+     "da": 31,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 11,
+     "url": "http://www.pinterest.com/peluche_boutiques/ours-en-peluche/",
+     "domaine": "pinterest.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 13,
+     "url": "http://www.vertbaudet.fr/lnd/ours-en-peluche.htm",
+     "domaine": "vertbaudet.fr",
+     "da": 68,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 14,
+     "url": "http://www.stocketik.com/ours-en-peluche-2162/",
+     "domaine": "stocketik.com",
+     "da": 22,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 15,
+     "url": "http://www.unecuillerepourdoudou.com/130-peluche-ours-nounours",
+     "domaine": "unecuillerepourdoudou.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 19,
+     "url": "http://www.zepelucheclub.com/10-l-ourson-en-peluche-ou-nounours",
+     "domaine": "zepelucheclub.com",
+     "da": 19,
+     "classe": "COLLECTION"
+    }
+   ],
+   "note": "recoupe à 7 URL sur 10 avec « ours en peluche » : une seule page pour les deux formes (19 800 recherches cumulées)."
+  },
+  {
+   "requete": "ours en peluche",
+   "requete_serp": "ours en peluche",
+   "volume": 9900,
+   "sd": 22,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 3,
+    "PRODUIT": 0,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 1
+   },
+   "top10": {
+    "COLLECTION": 7,
+    "PRODUIT": 0,
+    "ARTICLE": 1,
+    "MARKETPLACE": 1,
+    "AUTRE": 1
+   },
+   "da_mini_top5": 24,
+   "domaine_da_mini": "histoiredours.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 5,
+     "url": "http://histoiredours.com/fr/catalogue/la-famille-des-ours",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 8,
+     "url": "http://doudouetcompagnie.com/fr/catalogue/les-ours-en-peluche",
+     "domaine": "doudouetcompagnie.com",
+     "da": 45,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 12,
+     "url": "http://mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/ours-en-peluche/",
+     "domaine": "mailou-tradition.com",
+     "da": 29,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 14,
+     "url": "http://www.pinterest.com/peluche_boutiques/ours-en-peluche/",
+     "domaine": "pinterest.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 15,
+     "url": "http://la-pelucherie.com/blogs/journal/ours-en-peluche-geants",
+     "domaine": "la-pelucherie.com",
+     "da": 31,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 16,
+     "url": "http://www.teddymix.com/5-teddy-bears",
+     "domaine": "teddymix.com",
+     "da": 20,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 18,
+     "url": "http://www.king-jouet.com/jeux-jouets/peluches/ours-peluche/page1.htm",
+     "domaine": "king-jouet.com",
+     "da": 65,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 19,
+     "url": "http://peluche.fr/nounours",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 20,
+     "url": "http://www.amazon.fr/ours-peluche/s?k=ours en peluche",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 21,
+     "url": "http://www.stocketik.com/ours-en-peluche-2162/",
+     "domaine": "stocketik.com",
+     "da": 22,
+     "classe": "COLLECTION"
+    }
+   ]
+  },
+  {
+   "requete": "doudou ourson",
+   "requete_serp": "doudou ourson",
+   "volume": 2900,
+   "sd": 15,
+   "intention": "Informational",
+   "cache_updated_at": "2026-10-04",
+   "shopping": false,
+   "top5": {
+    "COLLECTION": 1,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 4,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 4,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 1,
+   "domaine_da_mini": "les-bulles-dorees.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://www.ungrandmarche.fr/boutiques/l/ours-peluche",
+     "domaine": "ungrandmarche.fr",
+     "da": 44,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 2,
+     "url": "http://www.les-bulles-dorees.fr/product/20995289/ourson-doudou",
+     "domaine": "les-bulles-dorees.fr",
+     "da": 1,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://fr.shopping.rakuten.com/s/peluche+doudou+ours+compagnie",
+     "domaine": "fr.shopping.rakuten.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 5,
+     "url": "http://www.destockbaby.com/connexion?back=https://www.destockbaby.com/18020-doudou-ours-marron-mouchoir-ourson-avec-doudou-bn3520.html",
+     "domaine": "destockbaby.com",
+     "da": 25,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 6,
+     "url": "http://www.laredoute.fr/lndng/ctlg.aspx?artcl=petite-peluche-ourson",
+     "domaine": "laredoute.fr",
+     "da": 79,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://www.etsy.com/fr/market/ours_en_peluche_personnalisable",
+     "domaine": "etsy.com",
+     "da": 92,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 9,
+     "url": "http://www.plush-boutiques.com/ours-en-peluche/ours-en-peluche-pas-cher/",
+     "domaine": "plush-boutiques.com",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 10,
+     "url": "http://fr.shopping.rakuten.com/nav/Enfant_jouets_doudou/f8/Ours/f9/Nounours",
+     "domaine": "fr.shopping.rakuten.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 11,
+     "url": "http://www.plush-boutiques.com/ours-en-peluche/ours-en-peluche-americain/",
+     "domaine": "plush-boutiques.com",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 12,
+     "url": "http://www.doudouplanet.com/Ours-peluche-Doudou.c14z12.html",
+     "domaine": "doudouplanet.com",
+     "da": 38,
+     "classe": "COLLECTION"
+    }
+   ],
+   "note": "SERP éclatée : Google y sert des pages « ours en peluche » (plush-boutiques x2, rakuten x2, etsy market) ; la page destockbaby est une page de connexion qui renvoie vers une fiche, classée PRODUIT. Le recoupement avec « doudou ours » se fait sur 5 URL seulement (relevé du 15/10)."
+  },
+  {
+   "requete": "doudou lapin",
+   "requete_serp": "doudou lapin",
+   "volume": 9900,
+   "sd": 17,
+   "intention": "Informational",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 4,
+    "PRODUIT": 0,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 5,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 1
+   },
+   "da_mini_top5": 24,
+   "domaine_da_mini": "histoiredours.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://doudouetcompagnie.com/fr/catalogue/lapin",
+     "domaine": "doudouetcompagnie.com",
+     "da": 45,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 2,
+     "url": "http://www.kaloo.com/fr/92-doudou-lapin",
+     "domaine": "kaloo.com",
+     "da": 40,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 6,
+     "url": "http://histoiredours.com/fr/catalogue/les-lapins",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 8,
+     "url": "http://www.amazon.fr/doudou-lapin/s?k=doudou lapin",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 10,
+     "url": "http://www.vertbaudet.fr/lnd/doudou-lapin.htm",
+     "domaine": "vertbaudet.fr",
+     "da": 68,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 11,
+     "url": "http://www.youtube.com/watch?v=EtgolLOZAsM",
+     "domaine": "youtube.com",
+     "da": 100,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 12,
+     "url": "http://www.cherchons.com/dossier/doudou-lapin.html",
+     "domaine": "cherchons.com",
+     "da": 50,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 13,
+     "url": "http://www.moulinroty-maboutique.com/doudou-lapin-ocre-trois-petits-lapins-moulin-roty.html",
+     "domaine": "moulinroty-maboutique.com",
+     "da": 28,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 14,
+     "url": "http://www.lesjeuxdemma.fr/jouet/doudou-botanic-peluche-lapin-blanc-25cm-2/",
+     "domaine": "lesjeuxdemma.fr",
+     "da": 18,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 16,
+     "url": "http://www.okaidi.fr/v/lapin-doudou",
+     "domaine": "okaidi.fr",
+     "da": 52,
+     "classe": "COLLECTION"
+    }
+   ]
+  },
+  {
+   "requete": "peluche lapin",
+   "requete_serp": "peluche lapin",
+   "volume": 6600,
+   "sd": 15,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 3,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 5,
+    "PRODUIT": 4,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 24,
+   "domaine_da_mini": "histoiredours.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://histoiredours.com/fr/catalogue/les-lapins",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 2,
+     "url": "http://mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/peluche-lapin/",
+     "domaine": "mailou-tradition.com",
+     "da": 29,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://doudouetcompagnie.com/fr/produit/lapin-doudou-r-peluche-lapin-bleu-25-cm",
+     "domaine": "doudouetcompagnie.com",
+     "da": 45,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://www.action.com/fr-fr/p/3015258/lapin-en-peluche-mini-matters/",
+     "domaine": "action.com",
+     "da": 76,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 10,
+     "url": "http://la-pelucherie.com/collections/v2-lapins",
+     "domaine": "la-pelucherie.com",
+     "da": 31,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 11,
+     "url": "http://www.atmosphera.com/fr/p/peluche--lapin--4608.html",
+     "domaine": "atmosphera.com",
+     "da": 43,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 13,
+     "url": "http://www.larmoiredebebe.com/peluche-doudou/peluche/c7141/+fv1567-8744.html",
+     "domaine": "larmoiredebebe.com",
+     "da": 41,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 14,
+     "url": "http://www.fnac.com/jouet/peluche-lapin/q",
+     "domaine": "fnac.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 15,
+     "url": "http://www.bonhommedebois.com/nos-univers-de-jouets/poupees-et-peluches/peluches/peluche-lapin.html",
+     "domaine": "bonhommedebois.com",
+     "da": 47,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 16,
+     "url": "http://www.lesjeuxdemma.fr/jouet/doudou-botanic-peluche-lapin-blanc-25cm-2/",
+     "domaine": "lesjeuxdemma.fr",
+     "da": 18,
+     "classe": "PRODUIT"
+    }
+   ]
+  },
+  {
+   "requete": "peluche personnalisee",
+   "requete_serp": "peluche personnalisee",
+   "volume": 5400,
+   "sd": 50,
+   "intention": null,
+   "cache_updated_at": "2026-10-16",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 3,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 6,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 2
+   },
+   "da_mini_top5": 21,
+   "domaine_da_mini": "dimo.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://oursoncalin.com/185-grande-peluche",
+     "domaine": "oursoncalin.com",
+     "da": 27,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://www.smartphoto.fr/cadeaux-photo/peluche-photo",
+     "domaine": "smartphoto.fr",
+     "da": 53,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://www.yoursurprise.fr/jeux-et-fete/peluches/peluche-photo/itsieme",
+     "domaine": "yoursurprise.fr",
+     "da": 41,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 5,
+     "url": "http://dimo.fr/240-peluches",
+     "domaine": "dimo.fr",
+     "da": 21,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://www.doudoumalin.com/categorie-18752-doudous_personnalises.html",
+     "domaine": "doudoumalin.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 8,
+     "url": "http://www.monlabophoto.fr/peluche-photo-personnaliser-pxl-106.html",
+     "domaine": "monlabophoto.fr",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 9,
+     "url": "http://www.instagram.com/popular/peluche-personnalis%C3%A9/",
+     "domaine": "instagram.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 10,
+     "url": "http://www.j-media.fr/peluche-personnalisee.html",
+     "domaine": "j-media.fr",
+     "da": 27,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 11,
+     "url": "http://www.mapeluchepersonnalisee.com/",
+     "domaine": "mapeluchepersonnalisee.com",
+     "da": 42,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 13,
+     "url": "http://lachouettemauve.com/doudou-et-peluche-personnalises-brodes-ou-imprimes-175",
+     "domaine": "lachouettemauve.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    }
+   ],
+   "note": "SERP mélangée : impression photo (smartphoto, yoursurprise, monlabophoto), objets publicitaires B2B (dimo, mapeluchepersonnalisee), doudou au prénom. Cache rafraîchi le jour du relevé."
+  },
+  {
+   "requete": "doudou personnalise",
+   "requete_serp": "doudou personnalise",
+   "volume": 8100,
+   "sd": 51,
+   "intention": null,
+   "cache_updated_at": "2026-10-16",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 4,
+    "PRODUIT": 0,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 7,
+    "PRODUIT": 2,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 4,
+   "domaine_da_mini": "imaginoms.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://maisonsyann.fr/collections/les-doudous-plats",
+     "domaine": "maisonsyann.fr",
+     "da": 11,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://www.doudoumalin.com/categorie-18752-doudous_personnalises.html",
+     "domaine": "doudoumalin.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 5,
+     "url": "http://poupepoupi.com/231-doudou-personnalise",
+     "domaine": "poupepoupi.com",
+     "da": 33,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 9,
+     "url": "http://www.vertbaudet.fr/lnd/doudou-personnalise.htm",
+     "domaine": "vertbaudet.fr",
+     "da": 68,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 11,
+     "url": "http://www.imaginoms.fr/nos-realisations-de-doudous-personnalises/",
+     "domaine": "imaginoms.fr",
+     "da": 4,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 12,
+     "url": "http://louisetjules.fr/products/doudou-personnalise",
+     "domaine": "louisetjules.fr",
+     "da": 13,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 13,
+     "url": "http://www.yoursurprise.fr/jeux-et-fete/peluches",
+     "domaine": "yoursurprise.fr",
+     "da": 41,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 14,
+     "url": "http://www.nin-nin.fr/70-doudou-personnalise",
+     "domaine": "nin-nin.fr",
+     "da": 34,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 16,
+     "url": "http://oursoncalin.com/24-doudou-personnalise-prenom",
+     "domaine": "oursoncalin.com",
+     "da": 27,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 17,
+     "url": "http://fee-des-cadeaux.com/doudou-personnalise-brode/",
+     "domaine": "fee-des-cadeaux.com",
+     "da": 15,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "volume lu dans Ubersuggest (8 100), non fourni par la commande ; sd 51, le plus dur du lot avec « peluche personnalisee » (50). Bloc AI Overview en tête de SERP."
+  },
+  {
+   "requete": "peluche loup",
+   "requete_serp": "peluche loup",
+   "volume": 6600,
+   "sd": 23,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 3,
+    "PRODUIT": 1,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 3,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 3
+   },
+   "da_mini_top5": 26,
+   "domaine_da_mini": "peluche.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://www.auzou.fr/7-peluches-loup",
+     "domaine": "auzou.fr",
+     "da": 49,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 2,
+     "url": "http://www.moulinroty-maboutique.com/peluche-loup-ecole-des-loisirs-moulin-roty.html",
+     "domaine": "moulinroty-maboutique.com",
+     "da": 28,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 3,
+     "url": "http://peluche.fr/peluche-loup",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 4,
+     "url": "http://www.cultura.com/c/loup-peluche",
+     "domaine": "cultura.com",
+     "da": 82,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 5,
+     "url": "http://www.amazon.fr/peluche-loup/s?k=peluche loup",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 8,
+     "url": "http://www.facebook.com/francebleubesancon/videos/-vid%C3%A9o-une-peluche-de-loup-au-crochet-inspir%C3%A9e-de-la-pub-dintermarch%C3%A9-cartonne-e/880925294438329/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 12,
+     "url": "http://www.dailymotion.com/video/x9vuybw",
+     "domaine": "dailymotion.com",
+     "da": 95,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 13,
+     "url": "http://www.youtube.com/shorts/zLv6_gcxDRs",
+     "domaine": "youtube.com",
+     "da": 100,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 15,
+     "url": "http://www.cdiscount.com/juniors/peluches/peluches-animaux/peluche-loup/l-120650518.html",
+     "domaine": "cdiscount.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 17,
+     "url": "http://www.joueclub.fr/peluche/loup-peluche-moyenne-nue-9782733887400.html",
+     "domaine": "joueclub.fr",
+     "da": 63,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "requête de marque déguisée : « peluche loup intermarche » pèse 18 100 à elle seule (plus 3 600 et 2 900 en variantes « prix » et « pub »). Le top 10 porte 3 vidéos sur la peluche de la pub Intermarché."
+  },
+  {
+   "requete": "peluche capybara",
+   "requete_serp": "peluche capybara",
+   "volume": 4400,
+   "sd": 18,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-09-09",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 1,
+    "PRODUIT": 3,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 2,
+    "PRODUIT": 4,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 3
+   },
+   "da_mini_top5": 12,
+   "domaine_da_mini": "moncapybara.com",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 3,
+     "url": "http://histoiredours.com/fr/produit/peluche-lestee-capybara-50-cm-podcoll",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://moncapybara.com/peluches/",
+     "domaine": "moncapybara.com",
+     "da": 12,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://www.amazon.fr/peluche-capybara/s?k=peluche capybara",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 9,
+     "url": "http://dearbear.eu/fr/nounours-geant/kapibara/",
+     "domaine": "dearbear.eu",
+     "da": 18,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 11,
+     "url": "http://www.king-jouet.com/jeu-jouet/peluches/ref-991588-peluche-capybara-25-cm.htm",
+     "domaine": "king-jouet.com",
+     "da": 65,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 12,
+     "url": "http://www.facebook.com/minisofrance/videos/capybayaaa-les-peluches-capybara-d%C3%A9barquent-chez-miniso-douces-chill-et-impossib/1566618137576546/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 13,
+     "url": "http://fr.aliexpress.com/s/video-ssr/detail/5000137088096",
+     "domaine": "fr.aliexpress.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 14,
+     "url": "http://peluche-suteki.com/collections/peluche-capybara",
+     "domaine": "peluche-suteki.com",
+     "da": 21,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 15,
+     "url": "http://www.facebook.com/minisofrance/posts/capybayaaa-les-peluches-capybara-d%C3%A9barquent-chez-miniso-douces-chill-et-impossib/1480456677414876/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 17,
+     "url": "http://www.hema.com/fr-fr/jouets/peluches/peluche-capybara-20-cm-15100250.html",
+     "domaine": "hema.com",
+     "da": 65,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "requête tendance (Miniso) : 3 résultats sociaux dans le top 10."
+  },
+  {
+   "requete": "peluche chat",
+   "requete_serp": "peluche chat",
+   "volume": 4400,
+   "sd": 23,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": false,
+   "top5": {
+    "COLLECTION": 0,
+    "PRODUIT": 3,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 0,
+    "PRODUIT": 5,
+    "ARTICLE": 0,
+    "MARKETPLACE": 4,
+    "AUTRE": 1
+   },
+   "da_mini_top5": 68,
+   "domaine_da_mini": "vertbaudet.fr",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://www.vertbaudet.fr/peluche-peluche-chat-mimiz-gris-28-cm-gris.htm?FiltreCouleur=HG77&ProductId=A0000GAE0",
+     "domaine": "vertbaudet.fr",
+     "da": 68,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 3,
+     "url": "http://www.kiabi.com/peluche-chat-polyester-collection-lucky-blanc_P3384333C3386644",
+     "domaine": "kiabi.com",
+     "da": 69,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://www.cdiscount.com/juniors/r-peluche+chat+mignon.html",
+     "domaine": "cdiscount.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 5,
+     "url": "http://www.fnac.com/mp45188606/Chat-en-peluche-33cm-qui-respire-Marron-Blanc/w-4",
+     "domaine": "fnac.com",
+     "da": 91,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 6,
+     "url": "http://www.etsy.com/fr/market/peluche_chat_noir",
+     "domaine": "etsy.com",
+     "da": 92,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 7,
+     "url": "http://www.cdiscount.com/juniors/peluches/peluches-animaux/chat-en-peluche/l-120650513-12.html",
+     "domaine": "cdiscount.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 8,
+     "url": "http://www.amazon.fr/Sollee-Simulation-v%C3%A9ritable-Mignonne-Amoureux/dp/B0CP8X664V",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://fr.shopping.rakuten.com/s/chat+noir+peluche",
+     "domaine": "fr.shopping.rakuten.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 10,
+     "url": "http://www.carrefour.fr/p/peluche-chat-interactif-miaule-et-bouge-la-tete-et-la-queue-5905214977313",
+     "domaine": "carrefour.fr",
+     "da": 80,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 11,
+     "url": "http://www.shutterstock.com/fr/search/peluche-chat",
+     "domaine": "shutterstock.com",
+     "da": 93,
+     "classe": "AUTRE"
+    }
+   ]
+  },
+  {
+   "requete": "peluche chien",
+   "requete_serp": "peluche chien",
+   "volume": 3600,
+   "sd": 12,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 4,
+    "PRODUIT": 0,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 5,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 3,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 28,
+   "domaine_da_mini": "chadog.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://www.medoretcie.com/c/chien/jouets-pour-chien/peluches-pour-chien.html",
+     "domaine": "medoretcie.com",
+     "da": 38,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/peluche-chien/",
+     "domaine": "mailou-tradition.com",
+     "da": 29,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 5,
+     "url": "http://la-pelucherie.com/collections/v2-chiens",
+     "domaine": "la-pelucherie.com",
+     "da": 31,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 6,
+     "url": "http://www.cdiscount.com/juniors/r-peluche+chien+realiste+qui+marche.html",
+     "domaine": "cdiscount.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 7,
+     "url": "http://www.chadog.fr/fr/c/979-peluches-pour-chien",
+     "domaine": "chadog.fr",
+     "da": 28,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 8,
+     "url": "http://www.chezlechien.com/product-page/peluche-chien",
+     "domaine": "chezlechien.com",
+     "da": 19,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://www.cherchons.com/dossier/peluche-pour-chien.html",
+     "domaine": "cherchons.com",
+     "da": 50,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 11,
+     "url": "http://happyzoo.fr/collections/peluches-pour-chien",
+     "domaine": "happyzoo.fr",
+     "da": 15,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 12,
+     "url": "http://www.meilleurvendeur.com/comparer/peluches-chiens-chats/peluche-chien/",
+     "domaine": "meilleurvendeur.com",
+     "da": 28,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 14,
+     "url": "http://copybeauxarts.com/shop/produit/peluche-chien/",
+     "domaine": "copybeauxarts.com",
+     "da": 17,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "intention partagée : 5 URL du top 10 vendent des jouets POUR chien (medoretcie, chadog, happyzoo, cherchons, meilleurvendeur)."
+  },
+  {
+   "requete": "peluche dinosaure",
+   "requete_serp": "peluche dinosaure",
+   "volume": 3600,
+   "sd": 16,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-07-19",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 2,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 3,
+    "PRODUIT": 4,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 1
+   },
+   "da_mini_top5": 24,
+   "domaine_da_mini": "histoiredours.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://histoiredours.com/fr/produit/peluche-dinosaure-bleu-40-cm",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 3,
+     "url": "http://www.amazon.fr/Dinosaures-Peluches-Jeux-Jouets/s?k=Dinosaures&rh=n:363682031",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 4,
+     "url": "http://www.atmosphera.com/fr/p/peluche-xl--dinosaure--64602.html",
+     "domaine": "atmosphera.com",
+     "da": 43,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 5,
+     "url": "http://choo-familystore.com/peluche-dinosaure",
+     "domaine": "choo-familystore.com",
+     "da": 40,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 6,
+     "url": "http://www.morinfrance.com/c-jouets-de-types-peluches/dinosaure-en-peluche",
+     "domaine": "morinfrance.com",
+     "da": 39,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://www.king-jouet.com/jeu-jouet/peluches/peluches-animaux/ref-817348-peluche-dinosaure-45-cm.htm",
+     "domaine": "king-jouet.com",
+     "da": 65,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://www.idealo.fr/cat/17135F1636906/peluches.html",
+     "domaine": "idealo.fr",
+     "da": 67,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 12,
+     "url": "http://lacompagniedelapeluche.com/collections/peluche-dinosaure",
+     "domaine": "lacompagniedelapeluche.com",
+     "da": 16,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 13,
+     "url": "http://www.youtube.com/shorts/VsGlA0Ix1g0",
+     "domaine": "youtube.com",
+     "da": 100,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 15,
+     "url": "http://www.lemondedesdinosaures.com/products/peluche-dinosaure-6-ans",
+     "domaine": "lemondedesdinosaures.com",
+     "da": 10,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "cache le plus ancien du lot (2026-07-19, près de 3 mois). morinfrance (pos. 6) vend des jouets pour chien."
+  },
+  {
+   "requete": "peluche koala",
+   "requete_serp": "peluche koala",
+   "volume": 2900,
+   "sd": 18,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-09-10",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 2,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 3,
+    "PRODUIT": 3,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 2
+   },
+   "da_mini_top5": 24,
+   "domaine_da_mini": "histoiredours.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 4,
+     "url": "http://histoiredours.com/fr/recherche?search=koala",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 6,
+     "url": "http://peluche.fr/peluche-koala",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://boutique.zoobeauval.com/produit-91-peluche-koala-hanya",
+     "domaine": "boutique.zoobeauval.com",
+     "da": 60,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://www.ma-peluche.fr/peluche-animaux/peluche-koala-avec-bebe/",
+     "domaine": "ma-peluche.fr",
+     "da": 25,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 12,
+     "url": "http://www.amazon.fr/peluche-koala/s?k=peluche koala",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 13,
+     "url": "http://www.facebook.com/clubparents.tqc/videos/sous-ses-airs-mignons-dours-en-peluche-adorable-le-koala-cache-des-habitudes-dou/994246179601630/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 14,
+     "url": "http://www.idealo.fr/cat/17135F1636923/peluches.html",
+     "domaine": "idealo.fr",
+     "da": 67,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 15,
+     "url": "http://www.kaloo.com/fr/eveil/peluches-musicales/870-peluche-musicale-koala.html",
+     "domaine": "kaloo.com",
+     "da": 40,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 16,
+     "url": "http://www.facebook.com/61577989350450/videos/-koaly-r%C3%A9confort-%C3%A9motionnel-instantan%C3%A9/653024330504058/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 17,
+     "url": "http://www.natureetdecouvertes.com/v/peluche-koala",
+     "domaine": "natureetdecouvertes.com",
+     "da": 69,
+     "classe": "COLLECTION"
+    }
+   ]
+  },
+  {
+   "requete": "peluche licorne",
+   "requete_serp": "peluche licorne",
+   "volume": 2900,
+   "sd": 12,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 3,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 6,
+    "PRODUIT": 4,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 9,
+   "domaine_da_mini": "licorne-shop.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://www.doudoumalin.com/categorie-18562-selection_licornes.html",
+     "domaine": "doudoumalin.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://www.lesjouetsfrancais.fr/peluches-poupees/3141-peluche-licorne-80cm.html",
+     "domaine": "lesjouetsfrancais.fr",
+     "da": 27,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 5,
+     "url": "http://www.j-media.fr/peluche-licorne-personnalisable.html",
+     "domaine": "j-media.fr",
+     "da": 27,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 6,
+     "url": "http://licorne-shop.com/collections/peluche-licorne/",
+     "domaine": "licorne-shop.com",
+     "da": 9,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://peluche-geante.com/collections/peluche-licorne-geante/licorne",
+     "domaine": "peluche-geante.com",
+     "da": 32,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 8,
+     "url": "http://doudou-timelio.fr/fr/107-peluche-licorne-or.html",
+     "domaine": "doudou-timelio.fr",
+     "da": 11,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 10,
+     "url": "http://www.e.leclerc/fp/licorne-peluche-activites-3298060237253",
+     "domaine": "e.leclerc",
+     "da": 76,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 11,
+     "url": "http://peluche-suteki.com/collections/peluche-licorne",
+     "domaine": "peluche-suteki.com",
+     "da": 21,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 12,
+     "url": "http://www.plush-boutiques.com/peluche-licorne/peluche-licorne-100-cm/",
+     "domaine": "plush-boutiques.com",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 13,
+     "url": "http://www.laredoute.fr/lndng/ctlg.aspx?artcl=peluche-licorne",
+     "domaine": "laredoute.fr",
+     "da": 79,
+     "classe": "COLLECTION"
+    }
+   ]
+  },
+  {
+   "requete": "doudou licorne",
+   "requete_serp": "doudou licorne",
+   "volume": 1300,
+   "sd": 19,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-06",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 0,
+    "PRODUIT": 4,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 0,
+    "PRODUIT": 8,
+    "ARTICLE": 1,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 13,
+   "domaine_da_mini": "popelup.com",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://www.amazon.fr/LICORNE-personnalis%C3%A9-velours-naissance-bapt%C3%AAme/dp/B0CKRXSS6Y",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://www.laredoute.fr/ppdp/prod-600996598.aspx",
+     "domaine": "laredoute.fr",
+     "da": 79,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 5,
+     "url": "http://www.popelup.com/naissance/392-doudou-licorne.html",
+     "domaine": "popelup.com",
+     "da": 13,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 6,
+     "url": "http://www.doudouplanet.com/Jemini/Doudou-licorne.40155.html",
+     "domaine": "doudouplanet.com",
+     "da": 38,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://www.doctissimo.fr/bebe/puericulture/selection-doudous-bebe/doudou-licorne-doudou-et-compagnie",
+     "domaine": "doctissimo.fr",
+     "da": 82,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 10,
+     "url": "http://fr.shop-orchestra.com/fr/eveil-et-jeux/peluche-doudou/doudou-licorne-22cm---rose-PJP4OM.html",
+     "domaine": "fr.shop-orchestra.com",
+     "da": 59,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 11,
+     "url": "http://www.fnac.com/Animal-en-peluche-Doudou-et-Compagnie-Pantin-Licorne-30-cm/a14760326/w-4",
+     "domaine": "fnac.com",
+     "da": 91,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 12,
+     "url": "http://www.cadostyl.fr/doudous/302-doudou-personnalise-licorne.html",
+     "domaine": "cadostyl.fr",
+     "da": 15,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 13,
+     "url": "http://www.e.leclerc/fp/doudou-marionnette-licorne-lucie-3700335233209",
+     "domaine": "e.leclerc",
+     "da": 76,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 14,
+     "url": "http://fr.shopping.rakuten.com/nav/Enfant_jouets_doudou/f8/Licorne/f9/Tex",
+     "domaine": "fr.shopping.rakuten.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    }
+   ]
+  },
+  {
+   "requete": "peluche singe",
+   "requete_serp": "peluche singe",
+   "volume": 2900,
+   "sd": 19,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-09-10",
+   "shopping": false,
+   "top5": {
+    "COLLECTION": 2,
+    "PRODUIT": 1,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 1
+   },
+   "top10": {
+    "COLLECTION": 2,
+    "PRODUIT": 4,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 2
+   },
+   "da_mini_top5": 26,
+   "domaine_da_mini": "peluche.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://peluche.fr/peluche-singe",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 2,
+     "url": "http://www.amazon.fr/singes-peluche/s?k=singes en peluche",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 5,
+     "url": "http://boutique.wwf.fr/peluche-mago-le-singe-jaune-29-cm/",
+     "domaine": "boutique.wwf.fr",
+     "da": 72,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 7,
+     "url": "http://www.steiff.com/fr/peluches-jouets/tous-les-peluches/peluches/animaux-sauvages/singes",
+     "domaine": "steiff.com",
+     "da": 56,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 8,
+     "url": "http://www.youtube.com/shorts/r-J4w9j4ksQ",
+     "domaine": "youtube.com",
+     "da": 100,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 9,
+     "url": "http://www.action.com/fr-fr/p/3219934/singe-en-peluche/",
+     "domaine": "action.com",
+     "da": 76,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 10,
+     "url": "http://www.ma-peluche.fr/peluche-animaux/peluche-singe/peluche-singe-tout-doux/",
+     "domaine": "ma-peluche.fr",
+     "da": 25,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 12,
+     "url": "http://www.idealo.fr/liste/122218215/peluches-singe.html",
+     "domaine": "idealo.fr",
+     "da": 67,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 14,
+     "url": "http://www.facebook.com/leparisien/videos/un-b%C3%A9b%C3%A9-singe-abandonn%C3%A9-trouve-du-r%C3%A9confort-aupr%C3%A8s-dune-peluche/761855100328629/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 15,
+     "url": "http://www.lepetitsouk.fr/p/petite-peluche-singe-marron.html",
+     "domaine": "lepetitsouk.fr",
+     "da": 41,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "top 10 pollué par l'actualité « Punch » (bébé macaque et sa peluche Ikea) : YouTube, Facebook Le Parisien. Pas de bloc Shopping."
+  },
+  {
+   "requete": "peluche lion",
+   "requete_serp": "peluche lion",
+   "volume": 1900,
+   "sd": 15,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-09-10",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 2,
+    "PRODUIT": 3,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 4,
+    "PRODUIT": 5,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 26,
+   "domaine_da_mini": "peluche.fr",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 3,
+     "url": "http://peluche.fr/peluche-lion",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 5,
+     "url": "http://doudouetcompagnie.com/fr/catalogue/lion",
+     "domaine": "doudouetcompagnie.com",
+     "da": 45,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 7,
+     "url": "http://boutique.zoobeauval.com/produit-1416-peluche-lion-",
+     "domaine": "boutique.zoobeauval.com",
+     "da": 60,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 10,
+     "url": "http://www.kaloo.com/fr/peluche/peluche-animaux/774-peluche-lion-nougat-17-cm.html",
+     "domaine": "kaloo.com",
+     "da": 40,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 12,
+     "url": "http://www.moulinroty-maboutique.com/moulin-roty-petite-peluche-lion-baba-bou.html",
+     "domaine": "moulinroty-maboutique.com",
+     "da": 28,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 13,
+     "url": "http://histoiredours.com/fr/recherche?search=lion",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 14,
+     "url": "http://boutique.unicef.fr/products/peluche-lion",
+     "domaine": "boutique.unicef.fr",
+     "da": 66,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 15,
+     "url": "http://www.ikea.com/fr/fr/p/djungelskog-peluche-lion-20402807/",
+     "domaine": "ikea.com",
+     "da": 93,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 16,
+     "url": "http://www.amazon.fr/peluche-lion/s?k=peluche lion",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 22,
+     "url": "http://www.doudoumalin.com/d_28_lion.html",
+     "domaine": "doudoumalin.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    }
+   ]
+  },
+  {
+   "requete": "peluche panda",
+   "requete_serp": "peluche panda",
+   "volume": 1900,
+   "sd": 15,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-09-10",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 2,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 4,
+    "PRODUIT": 3,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 2
+   },
+   "da_mini_top5": 24,
+   "domaine_da_mini": "histoiredours.com",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://histoiredours.com/fr/recherche?search=panda",
+     "domaine": "histoiredours.com",
+     "da": 24,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://doudouetcompagnie.com/fr/produit/peluche-geante-panda-roux-100-cm",
+     "domaine": "doudouetcompagnie.com",
+     "da": 45,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 5,
+     "url": "http://www.amazon.fr/panda-peluche/s?k=panda peluche",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 8,
+     "url": "http://boutique.wwf.fr/peluche-panda-artisanale/",
+     "domaine": "boutique.wwf.fr",
+     "da": 72,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://bananair.fr/collections/peluches-panda",
+     "domaine": "bananair.fr",
+     "da": 27,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 11,
+     "url": "http://www.youtube.com/shorts/YHmHReFEcq4",
+     "domaine": "youtube.com",
+     "da": 100,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 12,
+     "url": "http://peluche.fr/peluche-panda",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 13,
+     "url": "http://la-pelucherie.com/products/peluche-panda",
+     "domaine": "la-pelucherie.com",
+     "da": 31,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 14,
+     "url": "http://www.facebook.com/SmythsToysFR/videos/-2623381499-cest-lheure-du-snack-avec-little-pa-chef-httpstinyurlcom3wtps6r4d%C3%A9co/1085097794052098/",
+     "domaine": "facebook.com",
+     "da": 96,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 18,
+     "url": "http://www.doudoumalin.com/d_36_panda.html",
+     "domaine": "doudoumalin.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    }
+   ],
+   "note": "la 1re URL commune avec « doudou panda » est histoiredours `recherche?search=panda` des deux côtés (même terme, la normalisation coupe le paramètre)."
+  },
+  {
+   "requete": "peluche vache",
+   "requete_serp": "peluche vache",
+   "volume": 1900,
+   "sd": 21,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-05",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 0,
+    "PRODUIT": 5,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 1,
+    "PRODUIT": 7,
+    "ARTICLE": 0,
+    "MARKETPLACE": 2,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 76,
+   "domaine_da_mini": "e.leclerc",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://www.amazon.fr/IKASA-Peluche-Highland-Moelleux-Animaux/dp/B0C6XKDYCX",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 2,
+     "url": "http://www.maisonsdumonde.com/FR/fr/p/peluche-vache-16-cm-M26023243.htm",
+     "domaine": "maisonsdumonde.com",
+     "da": 78,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://www.carrefour.fr/p/peluche-betty-vache-ecossaise-h23cm-atmosphera-createur-d-interieur-3560231122300",
+     "domaine": "carrefour.fr",
+     "da": 80,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 9,
+     "url": "http://www.cultura.com/p-peluche-vache-highland-blanche-34-cm-living-nature-an694-12712094.html",
+     "domaine": "cultura.com",
+     "da": 82,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 10,
+     "url": "http://www.e.leclerc/fp/peluche-vache-cloony-40-cm-8711811079940",
+     "domaine": "e.leclerc",
+     "da": 76,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 11,
+     "url": "http://fr.shopping.rakuten.com/s/doudou+peluche+vache",
+     "domaine": "fr.shopping.rakuten.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 12,
+     "url": "http://www.laredoute.fr/lndng/ctlg.aspx?artcl=peluche-vache",
+     "domaine": "laredoute.fr",
+     "da": 79,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 13,
+     "url": "http://www.cdiscount.com/juniors/peluches/peluches-animaux/vache-en-peluche/l-120650514-3.html",
+     "domaine": "cdiscount.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 14,
+     "url": "http://www.truffaut.com/aime-mini-jouet-peluche-vache-pour-chien.html",
+     "domaine": "truffaut.com",
+     "da": 67,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 15,
+     "url": "http://www.coursesu.com/p/mini-jouet-peluche-vache-16cm-aime/5576691.html",
+     "domaine": "coursesu.com",
+     "da": 56,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "top 5 100 % fiches de grandes enseignes (DA mini 76), surtout vache Highland. truffaut et coursesu vendent un jouet pour chien."
+  },
+  {
+   "requete": "peluche girafe",
+   "requete_serp": "peluche girafe",
+   "volume": 1900,
+   "sd": 15,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-05",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 3,
+    "PRODUIT": 2,
+    "ARTICLE": 0,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 3,
+    "PRODUIT": 6,
+    "ARTICLE": 0,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 26,
+   "domaine_da_mini": "peluche.fr",
+   "verdict": "COLLECTION",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://peluche.fr/peluche-girafe",
+     "domaine": "peluche.fr",
+     "da": 26,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://boutique.parczoologiquedeparis.fr/fr/petites-peluches-0-15cm/peluche-doudou-girafe/78.html",
+     "domaine": "boutique.parczoologiquedeparis.fr",
+     "da": 60,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 4,
+     "url": "http://fr.shop-orchestra.com/fr/lp/girafe-en-peluche",
+     "domaine": "fr.shop-orchestra.com",
+     "da": 59,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 5,
+     "url": "http://www.doudoumalin.com/d_19_girafe.html",
+     "domaine": "doudoumalin.com",
+     "da": 34,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 6,
+     "url": "http://www.lepetitsouk.fr/p/peluche-girafe.html",
+     "domaine": "lepetitsouk.fr",
+     "da": 41,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 10,
+     "url": "http://www.rajdujouet.fr/barrado-girafe-peluche-15cm-p464909",
+     "domaine": "rajdujouet.fr",
+     "da": 20,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 11,
+     "url": "http://www.cherchons.com/dossier/girafe-en-peluche.html",
+     "domaine": "cherchons.com",
+     "da": 50,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 12,
+     "url": "http://peluche-suteki.com/products/girafe-peluche",
+     "domaine": "peluche-suteki.com",
+     "da": 21,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 13,
+     "url": "http://www.atmosphera.com/fr/p/peluche--girafe--14584.html",
+     "domaine": "atmosphera.com",
+     "da": 43,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 14,
+     "url": "http://www.noukies.com/fr/douceur/peluche-girafe-bebe",
+     "domaine": "noukies.com",
+     "da": 49,
+     "classe": "PRODUIT"
+    }
+   ]
+  },
+  {
+   "requete": "doudou gaze de coton",
+   "requete_serp": "doudou gaze de coton",
+   "volume": 880,
+   "sd": 17,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-07",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 1,
+    "PRODUIT": 2,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 1
+   },
+   "top10": {
+    "COLLECTION": 2,
+    "PRODUIT": 4,
+    "ARTICLE": 1,
+    "MARKETPLACE": 1,
+    "AUTRE": 2
+   },
+   "da_mini_top5": 8,
+   "domaine_da_mini": "lesetoilesdinea.com",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://www.cofia-creations.com/product-page/doudou-lapin-personnalis%C3%A9-doudou-plat-en-gaze-de-coton-personnalisable-cadea",
+     "domaine": "cofia-creations.com",
+     "da": 15,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 2,
+     "url": "http://www.natureetdecouvertes.com/v/doudou-coton",
+     "domaine": "natureetdecouvertes.com",
+     "da": 69,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 4,
+     "url": "http://little-boudoir.com/blogs/cadeau-personnalise/pourquoi-choisir-la-gaze-de-coton-pour-un-doudou-de-bebe",
+     "domaine": "little-boudoir.com",
+     "da": 33,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 5,
+     "url": "http://lesetoilesdinea.com/products/copie-de-doudou-doudou-etoile-et-lune-en-gaze-de-coton",
+     "domaine": "lesetoilesdinea.com",
+     "da": 8,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 6,
+     "url": "http://www.instagram.com/p/DTnXWKtiHjO/",
+     "domaine": "instagram.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 7,
+     "url": "http://www.natureetdecouvertes.com/v/doudou-lapin-en-gaze-de-coton",
+     "domaine": "natureetdecouvertes.com",
+     "da": 69,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 11,
+     "url": "http://monmini.fr/products/doudou-gaze-de-coton-personnalisable",
+     "domaine": "monmini.fr",
+     "da": 8,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 12,
+     "url": "http://www.instagram.com/p/C33fLUKI9wW/",
+     "domaine": "instagram.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 13,
+     "url": "http://www.etsy.com/fr/market/doudou_double_gaze",
+     "domaine": "etsy.com",
+     "da": 92,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 14,
+     "url": "http://choupinoo.com/products/doudou-lapin-en-double-gaze-de-coton-doudou-mouchoir-bebe",
+     "domaine": "choupinoo.com",
+     "da": 8,
+     "classe": "PRODUIT"
+    }
+   ],
+   "note": "les fiches du top viennent de micro-créateurs (DA 8 à 15), presque toutes personnalisées au prénom."
+  },
+  {
+   "requete": "doudou etiquette",
+   "requete_serp": "doudou etiquette",
+   "volume": 1000,
+   "sd": 13,
+   "intention": "Informational",
+   "cache_updated_at": "2026-09-14",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 0,
+    "PRODUIT": 1,
+    "ARTICLE": 1,
+    "MARKETPLACE": 1,
+    "AUTRE": 2
+   },
+   "top10": {
+    "COLLECTION": 1,
+    "PRODUIT": 2,
+    "ARTICLE": 3,
+    "MARKETPLACE": 1,
+    "AUTRE": 3
+   },
+   "da_mini_top5": 1,
+   "domaine_da_mini": "mamitacreations.fr",
+   "verdict": "MIXTE",
+   "resultats": [
+    {
+     "position": 1,
+     "url": "http://mamitacreations.fr/blogs/infos/le-doudou-etiquettes-une-histoire-de-famillle-avant-tout",
+     "domaine": "mamitacreations.fr",
+     "da": 1,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 2,
+     "url": "http://www.bulledecreateurs.fr/produit/doudou-etiquette/",
+     "domaine": "bulledecreateurs.fr",
+     "da": 15,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 3,
+     "url": "http://www.amazon.fr/doudou-%C3%A9tiquette/s?k=doudou étiquette",
+     "domaine": "amazon.fr",
+     "da": 93,
+     "classe": "MARKETPLACE"
+    },
+    {
+     "position": 6,
+     "url": "http://www.pinterest.com/pin/144678206751733005/",
+     "domaine": "pinterest.com",
+     "da": 94,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 7,
+     "url": "http://www.youtube.com/watch?v=TlH07tI91BQ",
+     "domaine": "youtube.com",
+     "da": 100,
+     "classe": "AUTRE"
+    },
+    {
+     "position": 8,
+     "url": "http://www.lpcacreations.com/category/le-doudou-%C3%A9tiquettes",
+     "domaine": "lpcacreations.com",
+     "da": 8,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 9,
+     "url": "http://aufildeleontine.com/blog/tuto-couture-coudre-un-doudou-etiquettes-b51.html",
+     "domaine": "aufildeleontine.com",
+     "da": 27,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 10,
+     "url": "http://marcabi.fr/blog/etiquette-doudou-n13",
+     "domaine": "marcabi.fr",
+     "da": 18,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 12,
+     "url": "http://lespetitstitous.com/products/doudou-etiquettes",
+     "domaine": "lespetitstitous.com",
+     "da": 14,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 14,
+     "url": "http://www.instagram.com/reel/DLxFSkyImrF/",
+     "domaine": "instagram.com",
+     "da": 94,
+     "classe": "AUTRE"
+    }
+   ],
+   "volume_ubersuggest": 390,
+   "note": "Ubersuggest donne 390, pas 1 000. SERP mixte : histoire de marque, tuto couture, étiquettes nominatives à coudre ; un seul produit dans le top 5, pas de verdict."
+  },
+  {
+   "requete": "peluche bruit blanc",
+   "requete_serp": "peluche bruit blanc",
+   "volume": 2400,
+   "sd": 21,
+   "intention": "Transactional",
+   "cache_updated_at": "2026-10-04",
+   "shopping": true,
+   "top5": {
+    "COLLECTION": 1,
+    "PRODUIT": 3,
+    "ARTICLE": 1,
+    "MARKETPLACE": 0,
+    "AUTRE": 0
+   },
+   "top10": {
+    "COLLECTION": 1,
+    "PRODUIT": 3,
+    "ARTICLE": 1,
+    "MARKETPLACE": 1,
+    "AUTRE": 0
+   },
+   "da_mini_top5": 19,
+   "domaine_da_mini": "today-is-sunday.com",
+   "verdict": "FICHE",
+   "resultats": [
+    {
+     "position": 2,
+     "url": "http://www.kiabi.com/v/peluche-bruit-blanc",
+     "domaine": "kiabi.com",
+     "da": 69,
+     "classe": "COLLECTION"
+    },
+    {
+     "position": 3,
+     "url": "http://www.cultura.com/p-peluche-bruit-blanc-cloud-b-13200872.html",
+     "domaine": "cultura.com",
+     "da": 82,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 6,
+     "url": "http://www.laredoute.fr/ppdp/prod-602074765.aspx",
+     "domaine": "laredoute.fr",
+     "da": 79,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 7,
+     "url": "http://www.galerieslafayette.com/p/peluche+bruit+blanc-flow/2013260494667/60",
+     "domaine": "galerieslafayette.com",
+     "da": 75,
+     "classe": "PRODUIT"
+    },
+    {
+     "position": 8,
+     "url": "http://today-is-sunday.com/actualites/a-quoi-sert-une-peluche-bruit-blanc/",
+     "domaine": "today-is-sunday.com",
+     "da": 19,
+     "classe": "ARTICLE"
+    },
+    {
+     "position": 11,
+     "url": "http://fr.shopping.rakuten.com/s/peluche+bruit+blanc",
+     "domaine": "fr.shopping.rakuten.com",
+     "da": 91,
+     "classe": "MARKETPLACE"
+    }
+   ],
+   "note": "seulement 6 URL organiques distinctes renvoyées. La marque Flow tient 2 fiches (La Redoute, Galeries Lafayette)."
+  }
+ ],
+ "recoupement": [
+  {
+   "paire": [
+    "peluche ours",
+    "ours en peluche"
+   ],
+   "source_b": "serp_peluches.json",
+   "cache": [
+    "2026-09-12",
+    "2026-10-04"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [
+    "histoiredours.com/fr/catalogue/la-famille-des-ours",
+    "doudouetcompagnie.com/fr/catalogue/les-ours-en-peluche",
+    "mailou-tradition.com/categorie/peluche-fabriquee-en-france-mailou-tradition/ours-en-peluche",
+    "teddymix.com/5-teddy-bears",
+    "la-pelucherie.com/blogs/journal/ours-en-peluche-geants",
+    "pinterest.com/peluche_boutiques/ours-en-peluche",
+    "stocketik.com/ours-en-peluche-2162"
+   ],
+   "nb_urls_communes": 7,
+   "domaines_communs": [
+    "doudouetcompagnie.com",
+    "histoiredours.com",
+    "la-pelucherie.com",
+    "mailou-tradition.com",
+    "pinterest.com",
+    "stocketik.com",
+    "teddymix.com"
+   ],
+   "verdict": "meme page"
+  },
+  {
+   "paire": [
+    "doudou ourson",
+    "doudou ours"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-10-04",
+    "2026-10-04"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 5,
+   "urls_communes": [],
+   "nb_urls_communes": 0,
+   "domaines_communs": [
+    "fr.shopping.rakuten.com"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche lapin",
+    "doudou lapin"
+   ],
+   "source_b": "serp_peluches.json",
+   "cache": [
+    "2026-10-04",
+    "2026-10-04"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [
+    "histoiredours.com/fr/catalogue/les-lapins",
+    "lesjeuxdemma.fr/jouet/doudou-botanic-peluche-lapin-blanc-25cm-2"
+   ],
+   "nb_urls_communes": 2,
+   "domaines_communs": [
+    "doudouetcompagnie.com",
+    "histoiredours.com",
+    "lesjeuxdemma.fr"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche personnalisee",
+    "doudou personnalise"
+   ],
+   "source_b": "serp_peluches.json",
+   "cache": [
+    "2026-10-16",
+    "2026-10-16"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [
+    "doudoumalin.com/categorie-18752-doudous_personnalises.html"
+   ],
+   "nb_urls_communes": 1,
+   "domaines_communs": [
+    "doudoumalin.com",
+    "oursoncalin.com",
+    "yoursurprise.fr"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche chat",
+    "doudou chat"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-10-04",
+    "2026-10-05"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 8,
+   "urls_communes": [],
+   "nb_urls_communes": 0,
+   "domaines_communs": [],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche chien",
+    "doudou chien"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-10-04",
+    "2026-10-05"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 5,
+   "urls_communes": [],
+   "nb_urls_communes": 0,
+   "domaines_communs": [],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche dinosaure",
+    "doudou dinosaure"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-07-19",
+    "2026-09-11"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [
+    "histoiredours.com/fr/produit/peluche-dinosaure-bleu-40-cm"
+   ],
+   "nb_urls_communes": 1,
+   "domaines_communs": [
+    "amazon.fr",
+    "histoiredours.com"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche koala",
+    "koala doudou"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-09-10",
+    "2026-10-15"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [],
+   "nb_urls_communes": 0,
+   "domaines_communs": [
+    "idealo.fr",
+    "natureetdecouvertes.com"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche singe",
+    "doudou singe"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-09-10",
+    "2026-10-15"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 8,
+   "urls_communes": [
+    "ma-peluche.fr/peluche-animaux/peluche-singe/peluche-singe-tout-doux"
+   ],
+   "nb_urls_communes": 1,
+   "domaines_communs": [
+    "ma-peluche.fr",
+    "peluche.fr"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche lion",
+    "doudou lion"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-09-10",
+    "2026-10-05"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 8,
+   "urls_communes": [
+    "doudouetcompagnie.com/fr/catalogue/lion",
+    "doudoumalin.com/d_28_lion.html"
+   ],
+   "nb_urls_communes": 2,
+   "domaines_communs": [
+    "amazon.fr",
+    "doudouetcompagnie.com",
+    "doudoumalin.com",
+    "kaloo.com"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche panda",
+    "doudou panda"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-09-10",
+    "2026-09-12"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [
+    "histoiredours.com/fr/recherche",
+    "bananair.fr/collections/peluches-panda",
+    "doudoumalin.com/d_36_panda.html"
+   ],
+   "nb_urls_communes": 3,
+   "domaines_communs": [
+    "amazon.fr",
+    "bananair.fr",
+    "doudouetcompagnie.com",
+    "doudoumalin.com",
+    "histoiredours.com"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche licorne",
+    "doudou licorne"
+   ],
+   "source_b": "serp_peluches.json",
+   "cache": [
+    "2026-10-04",
+    "2026-10-06"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [],
+   "nb_urls_communes": 0,
+   "domaines_communs": [
+    "e.leclerc",
+    "laredoute.fr"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche vache",
+    "vache doudou"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-10-05",
+    "2026-10-15"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 10,
+   "urls_communes": [],
+   "nb_urls_communes": 0,
+   "domaines_communs": [
+    "amazon.fr"
+   ],
+   "verdict": "pages separees"
+  },
+  {
+   "paire": [
+    "peluche girafe",
+    "doudou girafe"
+   ],
+   "source_b": "serp_animaux.json",
+   "cache": [
+    "2026-10-05",
+    "2026-10-05"
+   ],
+   "nb_urls_a": 10,
+   "nb_urls_b": 8,
+   "urls_communes": [
+    "doudoumalin.com/d_19_girafe.html",
+    "noukies.com/fr/douceur/peluche-girafe-bebe"
+   ],
+   "nb_urls_communes": 2,
+   "domaines_communs": [
+    "doudoumalin.com",
+    "fr.shop-orchestra.com",
+    "noukies.com"
+   ],
+   "verdict": "pages separees"
+  }
+ ]
+}

@@ -71,6 +71,49 @@ Caches Ubersuggest : septembre-octobre pour la plupart ; « doudou » (05/08), �
   - **2 articles** : cadeau naissance filleule et cadeau naissance original.
 - **Collection coffret naissance :** Google y classe des collections. Il faut donc plusieurs coffrets (par exemple ourson, lapin, bleu ciel) plutôt qu'un seul produit à composer.
 
+## Vague 2 : les requêtes « peluche X » (relevé du 16/10)
+
+Source : `_donnees/sourcing-seo/serp_peluches.json` (23 SERP, 14 recoupements) et `serp_animaux.json` (15/10) pour les « doudou X ». Marques et personnages écartés d'office (Kiki, Stitch, Jellycat, Kaloo, Disney, Pokémon, Ikea…), comme les requêtes hors cible bébé (lestée, géante, XXL, kawaii, interactive).
+
+**Une seule paire se regroupe : peluche ours / ours en peluche (7 URL communes).** Toutes les autres paires peluche / doudou demandent deux pages distinctes (0 à 3 URL communes).
+
+| Requête | Volume | Type visé | Décision |
+|---|---|---|---|
+| peluche ours | 9 900 | Collection | même page que `/collections/ours-en-peluche`, en requête secondaire (texte, H2) |
+| doudou ourson | 2 900 | Collection, serré, SERP faite de pages « ours en peluche » | à rattacher à `ours-en-peluche` après un recoupement avec cette requête ; 0 URL commune avec « doudou ours » |
+| peluche lapin | 6 600 | Collection | `/collections/peluche-lapin` (déjà prévue), avec 4 lapins en peluche |
+| peluche personnalisée | 5 400 | Collection, sd 50, SERP mêlée (photo, objets B2B) | **non ciblée** : 1 URL commune avec « doudou personnalisé » (8 100, sd 51), qui garde sa collection |
+| peluche loup | 6 600 | Collection | **prudence** : la demande est tirée par la peluche de la pub Intermarché (18 100) ; à sourcer seulement si le modèle n'y ressemble pas |
+| peluche chien | 3 600 | Collection | collection possible, SERP polluée par les jouets pour chien |
+| peluche dinosaure | 3 600 | Collection (cache du 19/07) | collection, séparée de « doudou dinosaure » |
+| peluche koala | 2 900 | Collection, serré | collection |
+| peluche licorne | 2 900 | Collection | collection ; « doudou licorne » 1 300 vise une **fiche** |
+| peluche singe | 2 900 | Collection | SERP polluée par l'actualité « Punch » (Ikea) ; plus tard |
+| peluche panda | 1 900 | Collection | séparée de « doudou panda » (3 communes) |
+| peluche girafe | 1 900 | Collection | séparée de « doudou girafe » (2 communes) |
+| peluche capybara | 4 400 | **Fiche** | un produit au titre « peluche capybara » |
+| peluche chat | 4 400 | **Fiche** | un produit au titre « peluche chat » |
+| peluche lion | 1 900 | **Fiche** | titre de fiche ; « doudou lion » 1 600 reste une collection |
+| peluche vache | 1 900 | Fiche | **non ciblée** : top 5 tenu par les grandes enseignes (DA mini 76) |
+| doudou gaze de coton | 880 | **Fiche** | titre de Plume quand la matière est confirmée par le fournisseur |
+| peluche bruit blanc | 2 400 | **Fiche** | produit électronique : CE et EN 71 plus la conformité électrique, à sourcer à part |
+| doudou étiquette | 390 réel | Mixte | non ciblée |
+
+### Colonne « Par animal » du méga-menu
+
+Le méga-menu reçoit une colonne « Par animal » quand au moins deux animaux ont leur collection (4 produits et un texte, règle 4). Ordre d'entrée, par volume cumulé des requêtes de type collection :
+
+1. **Lapin** : doudou lapin 9 900 (en ligne) + peluche lapin 6 600 ; il manque des lapins en peluche.
+2. **Ours** : ours en peluche + peluche ours 9 900 (en ligne) + doudou ours 2 900 ; rien de sourcé.
+3. **Dinosaure** : peluche 3 600 + doudou 1 600.
+4. **Renard** : doudou renard 2 900 (peluche renard 3 600, pages séparées).
+5. **Girafe** : peluche 1 900 + doudou 1 900.
+6. **Panda** : peluche 1 900 + doudou 1 300 ; Bambou brodé compte déjà pour « doudou panda ».
+7. **Chien, koala, licorne** : 2 900 à 3 600 chacun, une collection « peluche ».
+8. **Vache, éléphant, souris, mouton** (doudou, 1 900 à 2 400) : collections « doudou ».
+
+Côté thème, rien à coder : la colonne vient du menu Shopify (`build-theme/donnees/navigation.py`).
+
 ## Règles de build (thème Shopify)
 
 1. Méga-menu et tiroir mobile rendus en HTML dès le chargement, masqués en CSS, jamais injectés en JavaScript. Contrôle : `curl` de la page, compter les `<a href="/collections/`.
