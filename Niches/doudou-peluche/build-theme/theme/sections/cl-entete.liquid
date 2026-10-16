@@ -57,6 +57,8 @@
 
 {% render 'cl-tiroir-menu', liens: liens, titre_doudous: section.settings.titre_doudous, lien_aide: section.settings.lien_aide, carte: carte_tiroir %}
 
+{%- unless template.name == 'cart' -%}{% render 'cl-tiroir-panier' %}{%- endunless -%}
+
 {% schema %}
 {
   "name": "En-tête",

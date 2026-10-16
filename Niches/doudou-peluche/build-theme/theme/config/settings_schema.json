@@ -31,6 +31,12 @@
         "id": "responsable_ue",
         "label": "Responsable dans l'UE (nom, adresse postale, e-mail)",
         "info": "Affiché sur chaque fiche avant l'achat (RSGP art. 19). Vide = ligne masquée."
+      },
+      {
+        "type": "product",
+        "id": "panier_suggestion",
+        "label": "Suggestion dans le panier (plaid bébé assorti)",
+        "info": "Masquée si vide, épuisée ou déjà au panier."
       }
     ]
   }

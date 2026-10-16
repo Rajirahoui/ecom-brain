@@ -116,6 +116,28 @@ def test_accordeons_masques_si_vides():
         assert re.search(r"if [^%]*" + k + r"[^%]*!= blank", s), k
     assert "[" not in re.sub(r"\{%.*?%\}|\{\{.*?\}\}", "", s, flags=re.S)
 
+def test_un_seul_ecouteur_d_ajout():
+    js = (THEME / "assets/calinuage.js").read_text()
+    assert js.count("addEventListener('submit'") + js.count('addEventListener("submit"') == 1
+    for f in (THEME / "sections").glob("*.liquid"):
+        assert "addEventListener('submit'" not in f.read_text(), f.name
+
+def test_commander_desactive_si_vide():
+    for f in ("snippets/cl-tiroir-panier.liquid", "sections/cl-panier.liquid"):
+        s = (THEME / f).read_text()
+        assert "cart.item_count == 0" in s and "disabled" in s, f
+
+def test_proprietes_affichees_dans_le_panier():
+    s = (THEME / "snippets/cl-tiroir-panier.liquid").read_text()
+    if "render 'cl-panier-ligne'" in s:
+        s = (THEME / "snippets/cl-panier-ligne.liquid").read_text()
+    assert "item.properties" in s and "item.product.title" in s
+
+def test_erreur_panier_jamais_brute():
+    """Seule la description d'un 422 atteint le client, jamais err.message (anglais, technique)."""
+    js = (THEME / "assets/calinuage.js").read_text()
+    assert "err.message" not in js and "e.message" not in js and "description" in js
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

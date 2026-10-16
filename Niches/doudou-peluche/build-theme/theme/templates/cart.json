@@ -1,0 +1,4 @@
+{
+  "sections": { "principal": { "type": "cl-panier", "settings": {} } },
+  "order": ["principal"]
+}

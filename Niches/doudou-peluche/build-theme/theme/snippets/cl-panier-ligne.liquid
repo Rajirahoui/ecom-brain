@@ -1,0 +1,24 @@
+{%- comment -%} Une ligne de panier (tiroir et page). Paramètres : item, taille (côté de la vignette en px). {%- endcomment -%}
+{%- assign t = taille | default: 64 -%}
+<div style="display: flex; gap: 14px; align-items: flex-start" data-cl-ligne="{{ item.key }}">
+  <a href="{{ item.url }}" style="flex: none; width: {{ t }}px; height: {{ t }}px; border-radius: 16px; overflow: hidden; background: #EAF3FA; display: flex; align-items: center; justify-content: center">
+    {%- if item.image -%}{{ item.image | image_url: width: 200 | image_tag: class: 'photo', loading: 'lazy', alt: item.product.title }}{%- else -%}{% render 'cl-illus', animal: item.product.metafields.cal.animal.value, forme: item.product.metafields.cal.format.value %}{%- endif -%}
+  </a>
+  <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+    <a href="{{ item.url }}"><strong>{{ item.product.title | escape }}</strong></a>
+    {%- unless item.product.has_only_default_variant -%}<span style="font-size: 14px; opacity: .75">{{ item.variant.title | escape }}</span>{%- endunless -%}
+    {%- for p in item.properties -%}
+      {%- assign premier = p.first | slice: 0 -%}
+      {%- if p.last != blank and premier != '_' -%}<span style="font-size: 14px; opacity: .75">{{ p.first | escape }} : {{ p.last | escape }}</span>{%- endif -%}
+    {%- endfor -%}
+    <div style="display: flex; gap: 14px; align-items: center; margin-top: 6px">
+      <div style="display: flex; align-items: center; border: 2px solid #E3DDD2; border-radius: 999px; background: #ffffff">
+        <button type="button" aria-label="Retirer un" data-cl-qte="{{ item.quantity | minus: 1 }}" style="width: 38px; height: 38px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #273444">−</button>
+        <span style="min-width: 22px; text-align: center; font-weight: 800">{{ item.quantity }}</span>
+        <button type="button" aria-label="Ajouter un" data-cl-qte="{{ item.quantity | plus: 1 }}" style="width: 38px; height: 38px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #273444">+</button>
+      </div>
+      <button type="button" data-cl-qte="0" style="background: transparent; border: 0; font-family: inherit; font-size: 14px; font-weight: 800; color: #3D6A8E; cursor: pointer; text-decoration: underline; padding: 0">{{ 'panier.retirer' | t }}</button>
+    </div>
+  </div>
+  <strong style="white-space: nowrap">{{ item.final_line_price | money }}</strong>
+</div>

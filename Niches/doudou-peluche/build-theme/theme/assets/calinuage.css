@@ -210,3 +210,11 @@ summary::-webkit-details-marker{display:none}
 .cl-formule:has(input:checked) .cl-rond::after{background:#3D6A8E}
 .btn[disabled]{background:#9AAFC2 !important;cursor:not-allowed;transform:none;box-shadow:none}
 input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.cl-tiroir{display:none;position:fixed;top:0;right:0;bottom:0;width:400px;max-width:92vw;background:#FBF8F2;z-index:90;box-shadow:-20px 0 50px rgba(0,0,0,.15);flex-direction:column}
+.cl-tiroir.on{display:flex;animation:slideR .35s cubic-bezier(.2,.8,.2,1) both}
+[data-cl="panier-erreur"]:empty{display:none}
+.cl-message{display:none}
+form:has(.cl-cadeau input:checked) .cl-message{display:flex}
+[aria-busy="true"]{opacity:.7;cursor:progress}
+@keyframes slideR{from{transform:translateX(100%)}to{transform:none}}
+@media (prefers-reduced-motion: reduce){.cl-tiroir.on{animation:none}}

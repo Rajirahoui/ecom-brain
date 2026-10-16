@@ -1,0 +1,43 @@
+<section class="wrap" style="padding-top: 48px; padding-bottom: 96px" data-cl="page-panier">
+  <h1 class="serif h1 h1s" style="font-weight: 600; margin-bottom: 28px">{{ 'panier.titre' | t }}</h1>
+  <p role="alert" data-cl="panier-erreur" style="margin: 0 0 16px; padding: 12px 16px; border-radius: 14px; background: #FFF7E8; border: 2px solid #F2C14E; font-size: 14px; font-weight: 700"></p>
+  {%- if cart.item_count == 0 -%}
+    <div class="card" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 56px; text-align: center; display: flex; flex-direction: column; gap: 16px; align-items: center">
+      <svg width="120" viewBox="0 0 180 120" aria-hidden="true"><path d="M30 104h118a24 24 0 0 0 2-47.9A38 38 0 0 0 82 40a30 30 0 0 0-52 16A24 24 0 0 0 30 104z" fill="#EAF3FA"></path><circle cx="74" cy="78" r="5" fill="#273444"></circle><circle cx="106" cy="78" r="5" fill="#273444"></circle></svg>
+      <strong class="serif" style="font-size: 28px; font-weight: 600">{{ 'panier.vide' | t }}</strong>
+      <a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">Découvrir les doudous</a>
+    </div>
+  {%- else -%}
+    <div class="cartg">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="background: #EAF3FA; border-radius: 16px; padding: 14px 18px; font-weight: 800; color: #3D6A8E">{{ 'panier.livraison_offerte' | t }}</div>
+        {%- for item in cart.items -%}
+          <div class="card" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 18px">{% render 'cl-panier-ligne', item: item, taille: 96 %}</div>
+        {%- endfor -%}
+      </div>
+      <aside class="card" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 28px; display: flex; flex-direction: column; gap: 14px; position: sticky; top: 100px">
+        <strong class="serif" style="font-size: 24px; font-weight: 600">Récapitulatif</strong>
+        <div style="display: flex; justify-content: space-between"><span>{{ 'panier.sous_total' | t }}</span><span>{{ cart.items_subtotal_price | money }}</span></div>
+        {%- if cart.total_discount > 0 -%}<div style="display: flex; justify-content: space-between"><span>Remise</span><span>- {{ cart.total_discount | money }}</span></div>{%- endif -%}
+        <div style="display: flex; justify-content: space-between"><span>Livraison</span><strong style="color: #3D6A8E">Offerte</strong></div>
+        <div style="display: flex; justify-content: space-between; font-weight: 800; font-size: 19px; border-top: 1px solid #E3DDD2; padding-top: 14px"><span>Total TTC</span><span>{{ cart.total_price | money }}</span></div>
+        <form id="cl-commande" action="{{ routes.cart_url }}" method="post" style="display: flex; flex-direction: column; gap: 14px">
+          <label class="cl-cadeau" style="display: flex; gap: 10px; align-items: center; font-size: 15px; font-weight: 700"><input type="checkbox" name="attributes[Carte cadeau]" value="Oui" {% if cart.attributes['Carte cadeau'] == 'Oui' %}checked{% endif %} style="width: 22px; height: 22px; accent-color: #3D6A8E">C'est un cadeau : ajouter une carte avec mon message</label>
+          <div class="field cl-message"><label for="cl-note">Votre message (120 caractères)</label><textarea id="cl-note" name="note" maxlength="120" rows="3" placeholder="Bienvenue au monde, petit nuage.">{{ cart.note }}</textarea></div>
+          <button type="submit" name="checkout" class="btn" style="background: #3D6A8E; color: #ffffff; width: 100%" {% if cart.item_count == 0 %}disabled{% endif %}>{{ 'panier.commander' | t }}</button>
+        </form>
+        <span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 14 jours{% if settings.delai_livraison != blank %} · Livraison : {{ settings.delai_livraison | escape }}{% endif %}</span>
+      </aside>
+    </div>
+    <div class="sticky-m" style="background: #FBF8F2; border-top: 1px solid #E3DDD2; padding: 12px 16px; gap: 12px; align-items: center; box-shadow: 0 -10px 30px rgba(39,52,68,.08)">
+      <div style="display: flex; flex-direction: column; line-height: 1.2"><strong style="font-size: 14px">Total TTC</strong><span style="font-weight: 800">{{ cart.total_price | money }}</span></div>
+      <button type="submit" form="cl-commande" name="checkout" class="btn" style="flex: 1; min-height: 52px; background: #3D6A8E; color: #ffffff">{{ 'panier.commander' | t }}</button>
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Panier"
+}
+{% endschema %}

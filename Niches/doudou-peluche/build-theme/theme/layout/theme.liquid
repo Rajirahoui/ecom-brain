@@ -14,7 +14,7 @@
     {{ 'calinuage.css' | asset_url | stylesheet_tag }}
     {{ content_for_header }}
   </head>
-  <body class="cn{% if template.name == 'product' %} has-sticky{% endif %}">
+  <body class="cn{% if template.name == 'product' or template.name == 'cart' %} has-sticky{% endif %}">
     <a class="visually-hidden" href="#contenu">Aller au contenu</a>
     {% sections 'header-group' %}
     <main id="contenu" role="main">

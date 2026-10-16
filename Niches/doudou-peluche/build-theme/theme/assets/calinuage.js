@@ -264,6 +264,122 @@
     }
   };
 
+  /* Panier : SEUL propriétaire du submit des formulaires d'ajout (fiches, cartes, suggestion).
+     Les ajouts sont mis en file : deux clics rapides sur le même doudou donnent une ligne en quantité 2. */
+  Cl.panier = {
+    file: Promise.resolve(),
+    compte: function () {
+      var c = Cl.une('[data-cl="panier-contenu"]');
+      return c ? (+c.dataset.compte || 0) : 0;
+    },
+    erreur: function (texte) {
+      Cl.toutes('[data-cl="panier-erreur"]').forEach(function (e) { e.textContent = texte || ''; });
+    },
+    majCompteur: function (n) {
+      Cl.toutes('[data-cl="compteur"]').forEach(function (b) {
+        b.textContent = n;
+        b.style.display = n > 0 ? 'flex' : 'none';
+        b.classList.remove('bump'); void b.offsetWidth; if (n > 0) b.classList.add('bump');
+      });
+      var lien = Cl.une('[data-cl="panier-ouvrir"]');
+      if (lien) lien.setAttribute('aria-label', 'Panier, ' + n + ' article' + (n > 1 ? 's' : ''));
+    },
+    rafraichir: function () {
+      return fetch(window.Shopify && Shopify.routes ? Shopify.routes.root + '?sections=cl-tiroir-panier' : '/?sections=cl-tiroir-panier', { headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.json(); })
+        .then(function (json) {
+          var doc = new DOMParser().parseFromString(json['cl-tiroir-panier'], 'text/html');
+          var neuf = Cl.une('[data-cl="panier-contenu"]', doc);
+          var ancien = Cl.une('[data-cl="panier-contenu"]');
+          if (neuf && ancien) ancien.replaceWith(neuf);
+          var n = neuf ? (+neuf.dataset.compte || 0) : 0;
+          Cl.panier.majCompteur(n);
+          return n;
+        });
+    },
+    ouvert: function (oui) {
+      var t = Cl.une('[data-cl="panier-tiroir"]'), v = Cl.une('[data-cl="panier-voile"]');
+      if (!t) return;
+      var deja = t.classList.contains('on');
+      t.classList.toggle('on', oui);
+      if (v) v.classList.toggle('on', oui);
+      document.body.classList.toggle('cl-fige', oui);
+      if (oui && !deja) { var f = Cl.une('[data-cl="panier-fermer"]', t); if (f) f.focus(); }
+      if (!oui) Cl.panier.erreur('');
+    },
+    ajouter: function (form) {
+      var boutons = Cl.toutes('button[type="submit"]', form);
+      if (form.id) boutons = boutons.concat(Cl.toutes('button[type="submit"][form="' + form.id + '"]'));
+      boutons.forEach(function (b) { b.setAttribute('aria-busy', 'true'); });
+      var donnees = new FormData(form);
+      var surPagePanier = !!Cl.une('[data-cl="page-panier"]');
+      Cl.panier.file = Cl.panier.file.then(function () {
+        var avant = Cl.panier.compte();
+        return fetch('/cart/add.js', { method: 'POST', headers: { Accept: 'application/json' }, body: donnees })
+          .then(function (r) {
+            if (r.ok) return { ok: true };
+            return r.json().catch(function () { return {}; }).then(function (j) {
+              return { ok: false, texte: (r.status === 422 && j.description) ? j.description : 'Ce doudou n’a pas pu être ajouté. Réessayez dans un instant.' };
+            });
+          })
+          .then(function (res) {
+            if (surPagePanier) { window.location.reload(); return; }
+            return Cl.panier.rafraichir().then(function (n) {
+              if (res.ok || n > avant) Cl.panier.ouvert(true);
+              if (!res.ok) { Cl.panier.ouvert(true); Cl.panier.erreur(res.texte); }
+            });
+          })
+          .catch(function () {
+            Cl.panier.ouvert(true);
+            Cl.panier.erreur('Le panier ne répond pas. Réessayez dans un instant.');
+          })
+          .then(function () { boutons.forEach(function (b) { b.removeAttribute('aria-busy'); }); });
+      });
+      return Cl.panier.file;
+    },
+    changer: function (cle, quantite) {
+      Cl.panier.file = Cl.panier.file.then(function () {
+        return fetch('/cart/change.js', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ id: cle, quantity: quantite }) })
+          .then(function (r) {
+            if (Cl.une('[data-cl="page-panier"]')) { window.location.reload(); return; }
+            if (!r.ok) return r.json().catch(function () { return {}; }).then(function (j) {
+              Cl.panier.erreur(j.description || 'La quantité n’a pas pu être modifiée.');
+              return Cl.panier.rafraichir();
+            });
+            Cl.panier.erreur('');
+            return Cl.panier.rafraichir();
+          })
+          .catch(function () { Cl.panier.erreur('Le panier ne répond pas. Réessayez dans un instant.'); });
+      });
+    },
+    init: function () {
+      document.addEventListener('submit', function (e) {
+        var form = e.target;
+        if (!form.matches || !form.matches('form[data-cl-ajout], form[action$="/cart/add"]')) return;
+        e.preventDefault();
+        Cl.panier.ajouter(form);
+      });
+      document.addEventListener('click', function (e) {
+        var ouvrir = e.target.closest('[data-cl="panier-ouvrir"]');
+        if (ouvrir && Cl.une('[data-cl="panier-tiroir"]')) {
+          e.preventDefault();
+          Cl.panier.rafraichir().then(function () { Cl.panier.ouvert(true); }, function () { window.location.href = ouvrir.href; });
+          return;
+        }
+        if (e.target.closest('[data-cl="panier-fermer"], [data-cl="panier-voile"]')) { Cl.panier.ouvert(false); return; }
+        var qte = e.target.closest('[data-cl-qte]');
+        if (qte) {
+          var ligne = qte.closest('[data-cl-ligne]');
+          if (ligne) { qte.setAttribute('aria-busy', 'true'); Cl.panier.changer(ligne.dataset.clLigne, Math.max(0, +qte.dataset.clQte)); }
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        var t = Cl.une('[data-cl="panier-tiroir"]');
+        if (e.key === 'Escape' && t && t.classList.contains('on')) Cl.panier.ouvert(false);
+      });
+    }
+  };
+
   document.addEventListener('DOMContentLoaded', function () {
     Object.keys(Cl).forEach(function (nom) {
       if (Cl[nom] && typeof Cl[nom].init === 'function') Cl[nom].init();
