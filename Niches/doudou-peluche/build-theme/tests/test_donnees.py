@@ -1,3 +1,4 @@
+import re
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -109,6 +110,46 @@ def test_pages_refuse_une_autre_boutique():
     except MauvaiseBoutique:
         return
     raise AssertionError("pages.poser a écrit sans vérifier la boutique")
+
+
+def test_produits_restent_en_brouillon():
+    import produits_dev
+    assert all(p["status"] == "DRAFT" for p in produits_dev.produits_attendus())
+
+def test_perso_au_bon_gabarit_et_prix():
+    import produits_dev
+    perso = [p for p in produits_dev.produits_attendus() if "format:perso" in p["tags"]]
+    assert len(perso) == 4
+    assert all(p["templateSuffix"] == "perso" and p["prix"] == "29.90" for p in perso)
+
+def test_aucune_mention_d_age():
+    import produits_dev, re
+    for p in produits_dev.produits_attendus():
+        assert not re.search(r"\b\d+\s*(mois|ans)\b|\b3\+|0-3", p["descriptionHtml"] + p["title"]), p["title"]
+
+def test_aucune_preuve_inventee():
+    """Certificat, fabricant, matière, tous âges : vides tant que le fournisseur ne les a pas transmis."""
+    import produits_dev
+    for p in produits_dev.produits_attendus():
+        cles = {m["key"] for m in p["metafields"]}
+        assert not cles & {"certificat_reference", "fabricant", "tous_ages", "dimensions", "entretien", "reference_modele"}, (p["title"], cles)
+
+def test_images_jamais_webp_ni_age_dans_le_nom():
+    import images
+    for src, nom, alt in images.images_attendues():
+        assert not nom.endswith(".webp") and not re.search(r"\d+-\d+|ans|mois", nom), nom
+        assert alt and "\u2014" not in alt
+
+def test_produits_refuse_une_autre_boutique():
+    import produits_dev
+    from boutique import MauvaiseBoutique
+    def faux(env, q, v):
+        return {"data": {"shop": {"myshopifyDomain": "vzfbgt-k0.myshopify.com"}}}
+    try:
+        produits_dev.poser({"SHOPIFY_SHOP": "x"}, transport=faux)
+    except MauvaiseBoutique:
+        return
+    raise AssertionError("produits_dev.poser a écrit sans vérifier la boutique")
 
 
 if __name__ == "__main__":

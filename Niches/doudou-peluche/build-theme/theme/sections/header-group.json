@@ -2,15 +2,31 @@
   "type": "header",
   "name": "En-tête",
   "sections": {
-    "annonce": { "type": "cl-annonce", "settings": {} },
+    "annonce": {
+      "type": "cl-annonce",
+      "settings": {}
+    },
     "entete": {
       "type": "cl-entete",
-      "settings": { "menu": "main-menu" },
-      "blocks": {
-        "coffret": { "type": "coffret", "settings": { "lien": "shopify://collections/coffret-naissance" } }
+      "settings": {
+        "menu": "main-menu"
       },
-      "block_order": ["coffret"]
+      "blocks": {
+        "coffret": {
+          "type": "coffret",
+          "settings": {
+            "lien": "shopify://collections/coffret-naissance",
+            "image": "shopify://shop_images/cal-coffret.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "coffret"
+      ]
     }
   },
-  "order": ["annonce", "entete"]
+  "order": [
+    "annonce",
+    "entete"
+  ]
 }

@@ -14,7 +14,8 @@
         "alt": "Un doudou ourson crème posé dans un berceau blanc, devant un mur bleu ciel",
         "preuve": "Chaque doudou porte sa preuve",
         "lien_1": "shopify://collections/doudou",
-        "lien_2": "shopify://collections/coffret-naissance"
+        "lien_2": "shopify://collections/coffret-naissance",
+        "image": "shopify://shop_images/cal-castelet.jpg"
       }
     },
     "garanties": {
@@ -74,7 +75,8 @@
           "settings": {
             "titre": "Premiers câlins",
             "texte": "Le doudou plat, léger, facile à attraper",
-            "lien": "shopify://collections/doudou-plat"
+            "lien": "shopify://collections/doudou-plat",
+            "image": "shopify://shop_images/cal-premiers-calins.jpg"
           }
         },
         "moment-2": {
@@ -82,7 +84,8 @@
           "settings": {
             "titre": "Compagnon de sieste",
             "texte": "L’ourson qu’on serre pour s’endormir",
-            "lien": "shopify://collections/ours-en-peluche"
+            "lien": "shopify://collections/ours-en-peluche",
+            "image": "shopify://shop_images/cal-compagnon-sieste.jpg"
           }
         },
         "moment-3": {
@@ -90,7 +93,8 @@
           "settings": {
             "titre": "Ami des aventures",
             "texte": "La peluche qui part partout",
-            "lien": "shopify://collections/doudou"
+            "lien": "shopify://collections/doudou",
+            "image": "shopify://shop_images/cal-ami-aventures.jpg"
           }
         }
       },
@@ -118,7 +122,8 @@
         "texte": "Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais. Choisissez « En double » sur la fiche.",
         "points": "Le même doudou, à l'identique\nUn pour la maison, un pour la crèche ou chez la nounou\nLes deux arrivent ensemble, dans le même colis",
         "bouton": "Choisir son doudou en double",
-        "lien": "shopify://collections/doudou"
+        "lien": "shopify://collections/doudou",
+        "image": "shopify://shop_images/cal-double.jpg"
       }
     },
     "coffret": {
@@ -130,7 +135,8 @@
         "contenu": "Un doudou au choix\nUn plaid bébé\nUne carte avec votre message",
         "bouton": "Composer un coffret",
         "alt": "Coffret ouvert avec un doudou ourson, un plaid bébé bleu ciel plié et une carte",
-        "lien": "shopify://collections/coffret-naissance"
+        "lien": "shopify://collections/coffret-naissance",
+        "image": "shopify://shop_images/cal-coffret.jpg"
       }
     },
     "preuves": {

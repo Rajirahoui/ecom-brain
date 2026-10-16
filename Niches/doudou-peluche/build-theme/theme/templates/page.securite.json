@@ -3,7 +3,8 @@
     "principal": {
       "type": "cl-page-securite",
       "settings": {
-        "lien_contact": "/pages/aide#contact"
+        "lien_contact": "/pages/aide#contact",
+        "image": "shopify://shop_images/cal-chambre.jpg"
       },
       "blocks": {
         "norme-1": {

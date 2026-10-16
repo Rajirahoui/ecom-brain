@@ -3,7 +3,8 @@
     "principal": {
       "type": "cl-produit",
       "settings": {
-        "coffret_lien": "shopify://collections/coffret-naissance"
+        "coffret_lien": "shopify://collections/coffret-naissance",
+        "double_image": "shopify://shop_images/cal-double.jpg"
       },
       "blocks": {
         "question-1": {
