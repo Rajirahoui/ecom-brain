@@ -46,6 +46,28 @@ def test_titres_de_colonnes_en_p():
     mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
     assert not re.search(r"<h[1-6]", mega)
 
+def test_collection_h1_et_bloc_seo():
+    s = (THEME / "sections/cl-collection.liquid").read_text()
+    assert "<h1" in s and "collection.title" in s
+    assert "collection.metafields.cal.seo_h2" in s and "collection.metafields.cal.faq" in s
+    assert "collection.products_count == 0" in s or "paginate.items == 0" in s, "état vide attendu"
+
+def test_carte_sans_prix_barre_ni_compteur():
+    s = (THEME / "snippets/cl-carte-produit.liquid").read_text()
+    assert "compare_at_price" not in s
+    assert not re.search(r"(?i)vendus|en stock|plus que", s)
+
+def test_carte_perso_sans_ajout_rapide():
+    """Un doudou personnalisé exige un prénom : la carte renvoie vers la fiche, jamais vers /cart/add."""
+    s = (THEME / "snippets/cl-carte-produit.liquid").read_text()
+    i = s.index("perso")
+    assert "cart_add_url" in s and s.index("cart_add_url") > i, "le formulaire d'ajout doit être dans la branche non perso"
+
+def test_title_sans_double_marque():
+    """Un title SEO qui porte deja « | Calinuage » ne recoit pas le nom de boutique en plus."""
+    s = (THEME / "snippets/cl-meta.liquid").read_text()
+    assert "page_title contains ' | '" in s
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

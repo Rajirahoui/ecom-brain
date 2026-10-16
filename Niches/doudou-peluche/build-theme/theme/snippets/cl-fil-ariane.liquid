@@ -1,0 +1,20 @@
+{%- comment -%} Fil d'Ariane visible + BreadcrumbList. Paramètres : courant (libellé), parent_titre et parent_url (facultatifs). {%- endcomment -%}
+<nav aria-label="Fil d'Ariane" style="font-size: 14px; font-weight: 700; color: #3D6A8E">
+  <a href="{{ routes.root_url }}">Accueil</a>
+  {%- if parent_url != blank %} / <a href="{{ parent_url }}">{{ parent_titre | escape }}</a>{%- endif %} / {{ courant | escape }}
+</nav>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ shop.url | json }} }
+    {%- if parent_url != blank -%}
+    , { "@type": "ListItem", "position": 2, "name": {{ parent_titre | json }}, "item": {{ shop.url | append: parent_url | json }} }
+    , { "@type": "ListItem", "position": 3, "name": {{ courant | json }}, "item": {{ shop.url | append: request.path | json }} }
+    {%- else -%}
+    , { "@type": "ListItem", "position": 2, "name": {{ courant | json }}, "item": {{ shop.url | append: request.path | json }} }
+    {%- endif -%}
+  ]
+}
+</script>

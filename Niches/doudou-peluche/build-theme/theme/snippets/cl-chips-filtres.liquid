@@ -1,0 +1,19 @@
+{%- comment -%} Puces des filtres natifs Shopify (type liste). Liens, aucun JS. Paramètre : filtres (collection.filters). {%- endcomment -%}
+{%- for filtre in filtres -%}
+  {%- if filtre.type == 'list' -%}
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <strong style="font-size: 15px">{{ filtre.label | escape }}</strong>
+      <div class="chiprow">
+        <a class="chip" href="{{ filtre.url_to_remove }}" aria-pressed="{% if filtre.active_values.size == 0 %}true{% else %}false{% endif %}">Tous</a>
+        {%- for valeur in filtre.values -%}
+          {%- if valeur.count > 0 or valeur.active -%}
+            <a class="chip" href="{% if valeur.active %}{{ valeur.url_to_remove }}{% else %}{{ valeur.url_to_add }}{% endif %}" aria-pressed="{{ valeur.active }}">
+              {%- if valeur.swatch.color -%}<span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: {{ valeur.swatch.color }}; margin-right: 8px; border: 1px solid #E3DDD2"></span>{%- endif -%}
+              {{ valeur.label | escape }}
+            </a>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+{%- endfor -%}

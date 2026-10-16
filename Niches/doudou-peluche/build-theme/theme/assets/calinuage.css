@@ -187,3 +187,13 @@ a{color:inherit;text-decoration:none}
 .spanel:not(.on){display:none}
 body.cl-fige{overflow:hidden}
 .cl-entete{display:contents}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+.cl-tri .sortbtn svg{transition:transform .25s ease}
+.cl-tri[open] .sortbtn{border-color:#3D6A8E}
+.cl-tri[open] .sortbtn svg{transform:rotate(180deg)}
+.sheet:not(.on){display:none}
+.cl-plus{flex:none;font-size:22px;color:#3D6A8E;transition:transform .25s ease}
+.cl-faq[open] .cl-plus{transform:rotate(45deg)}
+.cl-texte-seo p{margin:0 0 14px;font-size:17px;line-height:1.75}
+.chip[aria-pressed="true"]{background:#273444;border-color:#273444;color:#ffffff}

@@ -1,0 +1,4 @@
+{
+  "sections": { "liste": { "type": "cl-liste-collections", "settings": {} } },
+  "order": ["liste"]
+}

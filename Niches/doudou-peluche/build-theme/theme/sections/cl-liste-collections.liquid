@@ -1,0 +1,28 @@
+<section style="background: #EAF3FA; position: relative; overflow: hidden">
+  <div class="wrap" style="position: relative; padding-top: 56px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 12px">
+    {% render 'cl-fil-ariane', courant: section.settings.titre %}
+    <h1 class="serif h1 h1s" style="font-weight: 600">{{ section.settings.titre | escape }}</h1>
+  </div>
+  {% render 'cl-bord-nuage', couleur: '#FBF8F2' %}
+</section>
+<section class="wrap" style="padding-top: 32px; padding-bottom: 88px">
+  <div class="g4">
+    {%- for c in collections -%}
+      {%- if c.handle != 'frontpage' and c.all_products_count > 0 -%}
+        <a href="{{ c.url }}" class="card lift" style="background: #ffffff; border: 1px solid #E3DDD2; display: flex; flex-direction: column">
+          <span style="display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #EAF3FA">{%- if c.featured_image -%}{{ c.featured_image | image_url: width: 600 | image_tag: class: 'photo', loading: 'lazy', widths: '300, 600', sizes: '(max-width: 820px) 50vw, 25vw' }}{%- endif -%}</span>
+          <span style="padding: 16px 18px"><strong class="serif" style="font-size: 20px; font-weight: 600">{{ c.title | escape }}</strong></span>
+        </a>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Liste des collections",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Toutes nos collections" }
+  ]
+}
+{% endschema %}

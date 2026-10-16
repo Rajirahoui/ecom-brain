@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-collection",
+      "settings": { "coffret_lien": "shopify://collections/coffret-naissance" },
+      "blocks": {
+        "idee-coffret": { "type": "idee", "settings": { "titre": "Le coffret naissance", "texte": "Un doudou, un plaid bébé et votre carte, prêts à offrir.", "lien": "shopify://collections/coffret-naissance" } },
+        "idee-double": { "type": "idee", "settings": { "titre": "Le doudou en double", "texte": "Le même doudou, un pour la maison, un pour la crèche.", "lien": "shopify://collections/doudou" } },
+        "idee-lapin": { "type": "idee", "settings": { "titre": "Un doudou lapin", "texte": "Le grand classique aux longues oreilles.", "lien": "shopify://collections/doudou-lapin" } },
+        "idee-ours": { "type": "idee", "settings": { "titre": "Un ours en peluche", "texte": "Le premier nounours, à serrer pour s'endormir.", "lien": "shopify://collections/ours-en-peluche" } }
+      },
+      "block_order": ["idee-coffret", "idee-double", "idee-lapin", "idee-ours"]
+    }
+  },
+  "order": ["principal"]
+}

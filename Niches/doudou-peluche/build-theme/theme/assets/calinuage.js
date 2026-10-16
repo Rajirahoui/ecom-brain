@@ -94,6 +94,34 @@
     }
   };
 
+  /* Feuille du bas mobile « Filtrer et trier » et fermeture du menu de tri. */
+  Cl.filtres = {
+    init: function () {
+      var feuille = Cl.une('[data-cl="feuille"]'), voile = Cl.une('[data-cl="feuille-voile"]'),
+          ouvrir = Cl.une('[data-cl="feuille-ouvrir"]');
+      function ouverte(oui) {
+        if (!feuille) return;
+        feuille.classList.toggle('on', oui);
+        if (voile) voile.classList.toggle('on', oui);
+        document.body.classList.toggle('cl-fige', oui);
+        if (ouvrir) {
+          ouvrir.setAttribute('aria-expanded', oui ? 'true' : 'false');
+          if (!oui) ouvrir.focus();
+        }
+        if (oui) { var f = Cl.une('[data-cl="feuille-fermer"]', feuille); if (f) f.focus(); }
+      }
+      if (ouvrir) ouvrir.addEventListener('click', function () { ouverte(true); });
+      if (voile) voile.addEventListener('click', function () { ouverte(false); });
+      Cl.toutes('[data-cl="feuille-fermer"]').forEach(function (b) { b.addEventListener('click', function () { ouverte(false); }); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && feuille && feuille.classList.contains('on')) ouverte(false);
+      });
+      document.addEventListener('click', function (e) {
+        Cl.toutes('details.cl-tri[open]').forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); });
+      });
+    }
+  };
+
   document.addEventListener('DOMContentLoaded', function () {
     Object.keys(Cl).forEach(function (nom) {
       if (Cl[nom] && typeof Cl[nom].init === 'function') Cl[nom].init();

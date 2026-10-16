@@ -8,7 +8,7 @@
   if current_page != 1
     assign titre = titre | append: ', page ' | append: current_page
   endif
-  unless page_title contains shop.name
+  unless page_title contains shop.name or page_title contains ' | '
     assign titre = titre | append: ' | ' | append: shop.name
   endunless
   assign description = page_description | default: shop.description | strip_html | strip_newlines | truncate: 160
