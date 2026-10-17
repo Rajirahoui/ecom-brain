@@ -641,3 +641,67 @@ carrousel (le packshot posé est celui du fabricant), les bandes, les avis, le b
 la collection Arbres à chat, le canal Google, et les métachamps de couleur sur la fiche beige
 (`fiche.couleurs`, `couleur_nom`, `couleur_hex`) pour que la rangée de pastilles rende des deux
 côtés.
+
+## Coloris A1 184 cm : relevé de livraison du 2026-10-13
+
+Relevé en Chrome visible piloté par CDP (port 9223, profil sourcing, session non connectée),
+adresse de livraison lue sur la page : France. Deux passages sur `1005009302510727`, le 13/10
+vers 23 h 55 puis le 14/10 à 00 h 16 : les prix ont baissé à minuit, la livraison n'a pas bougé.
+Le port est gratuit sur toutes les lignes retenues, le coût affiché est donc le coût port compris.
+
+**Pourquoi cinq coloris ne passent pas sur l'annonce du 04/10.** Elle cache une seconde
+dimension, « Expédié depuis » (États-Unis, Allemagne, Espagne, France), masquée dans l'interface
+(`hideShipFrom`). Le stock de l'entrepôt France n'existe que pour le beige (16) et le gris clair
+(23) ; il est à **zéro pour les cinq autres**. Leur stock allemand (DGY 15, GN 5, PK 2, BU 1,
+BK 2) ne dessert pas la France : l'API de la fiche (`pdp.pc.adjust`) répond `unreachable` pour
+les quatre entrepôts du coloris. Rien à attendre de cette annonce tant que le vendeur ne remet
+pas de stock en France.
+
+**Les deux annonces qui débloquent les cinq :**
+
+- [1005012423037712](https://fr.aliexpress.com/item/1005012423037712.html) : **même vendeur
+  (PEQULTI Store)**, seconde annonce, 4,9 sur 7 avis, 19 vendus. Les sept coloris, **tous expédiés
+  d'Allemagne vers la France**, livraison du 17 au 21/10 (3 à 7 jours, DHL ou DPD Pan-European,
+  délai garanti 15 à 20 jours). Même objet prouvé deux fois : ligne `SKU AMT0204`, 184 cm,
+  17,2 / 18,1 kg, et les sept vignettes de couleur sont **les mêmes fichiers image** que sur
+  `1005009302510727` (hash `kf/S…` identiques, coloris par coloris). Le prix affiché varie d'un
+  chargement à l'autre entre 90,99 et 98,99 € ; la donnée de base de l'API est 98,99 € pour les
+  sept, c'est le chiffre retenu comme plafond.
+- Aiwang Pet Products Store (le canal AliExpress de PAWZ Road, voir le relevé du 29/08) :
+  [1005007494317024](https://fr.aliexpress.com/item/1005007494317024.html) (vert, 4,8 sur 6 avis,
+  22 vendus) et [1005007493946960](https://fr.aliexpress.com/item/1005007493946960.html) (bleu,
+  4,8 sur 19 avis, 80 vendus), « Grande tour d'arbre à chat de 184cm », **expédiés de France**,
+  livraison du 16 au 21/10. Ces annonces n'impriment pas le code AMT (marque déclarée PETEPELA) :
+  l'identité est établie **à l'image**, structure identique pièce par pièce (deux perchoirs
+  hauts, niche cube, hamac, niche basse), coloris identiques (vert à plateaux camel ; rose à
+  perchoirs fleur bleu ciel), et la scène du vert porte le logo PAWZ Road.
+
+Amazon FR : une seule fiche parent PAWZ Road « Grand Arbre à Chat Hauteur 184 cm », vendeur
+Johnson SY, taille L. Le code exact de chaque coloris est dans le HTML de son ASIN. Le noir et
+rouge et le rose et bleu n'y figurent pas.
+
+| SKU | Code AMT | Annonce retenue | Variante | Livrable FR | Coût port compris | Entrepôt | Délai | Stock | Prix Amazon FR |
+|---|---|---|---|---|---|---|---|---|---|
+| `CHAT-A1-184-GY` | AMT0204GY | `1005009302510727` | AMT0204GY, XL | oui | 83,99 € (91,39 € la veille au soir) | France | 16 au 21/10, 2 à 7 j | 23 | 89,99 € (B0CQXKC4FD) |
+| `CHAT-A1-184-DGY` | AMT0204DGY | `1005012423037712` | AMT0204DGY, XL | oui | 98,99 € | Allemagne | 17 au 21/10, 3 à 7 j | 27 | 109,99 € (B0CWTK5K56) |
+| `CHAT-A1-184-GN` | AMT0204GN | `1005007494317024` (Aiwang) | Green, 184cm | oui | 90,99 € | France | 16 au 21/10, 2 à 7 j | 6 (France), 50 (États-Unis) | 99,99 € (B0D3PMTT72) |
+| `CHAT-A1-184-PK` | AMT0204PK | `1005012423037712` | AMT0204PK, XL | oui | 98,99 € (90,99 € vu une fois) | Allemagne | 17 au 21/10, 3 à 7 j | 11 | 109,99 € (B0D3PNGKTV) |
+| `CHAT-A1-184-BU` | AMT0204BU | `1005007493946960` (Aiwang) | Blue, 184cm | oui | 86,99 € (93,99 € vu en liste) | France | 16 au 21/10, 2 à 7 j | 13 (France), 32 (Allemagne) | absent |
+| `CHAT-A1-184-BK` | AMT0204BK | `1005012423037712` | AMT0204BK, XL | oui | 98,99 € (90,99 € affiché deux fois) | Allemagne | 17 au 21/10, 3 à 7 j | 15 | absent |
+
+Sur l'annonce du 04/10, même soirée : DGY 92,69 €, GN 96,69 €, PK 88,99 €, BU 96,69 €,
+BK 96,69 €, tous « ne peut pas être livré à cette adresse ». Le beige y est à 83,99 € depuis la
+France, 16 en stock.
+
+**Verdict par coloris :**
+
+- **Gris clair** : livrable, on garde `1005009302510727`, coût en baisse (83,99 € contre 85,39 €). Secours : `1005012423037712`, 27 en stock en Allemagne.
+- **Gris anthracite** : livrable par `1005012423037712` à 98,99 €, 5,60 € au-dessus du coût posé ; Amazon FR le vend 109,99 €.
+- **Vert** : livrable depuis la France chez Aiwang à 90,99 €, sous le coût posé (97,69 €) ; 6 en stock seulement, secours PEQULTI Allemagne (26 en stock, 98,99 €).
+- **Rose et vert** : livrable par `1005012423037712` à 98,99 €, 9,30 € au-dessus du coût posé ; Amazon FR à 109,99 €.
+- **Rose et bleu** : livrable depuis la France chez Aiwang à 86,99 €, sous le coût posé (97,69 €) ; le secours PEQULTI n'a que 3 pièces.
+- **Noir et rouge** : livrable par `1005012423037712` seulement, 98,99 €, 15 en stock ; aucune seconde source trouvée, aucune fiche Amazon FR.
+
+Ce qui reste à faire avant la bascule : reporter le coût et `sourcing.aliexpress_ref` de chaque
+brouillon sur l'annonce retenue, et mapper DSERS coloris par coloris (deux vendeurs, trois
+annonces). Le stock Aiwang du vert (6) se relit avant chaque commande.

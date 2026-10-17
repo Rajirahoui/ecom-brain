@@ -1,0 +1,277 @@
+{
+ "_date": "2026-10-13",
+ "_boutique": "vzfbgt-k0.myshopify.com",
+ "_note": "Etat des champs seo des fiches ACTIVE avant la passe titles du 13/10. title null = champ vide, Shopify rend alors le titre produit.",
+ "produits": [
+  {
+   "id": "gid://shopify/Product/15867385610623",
+   "handle": "le-massif",
+   "status": "ACTIVE",
+   "title": "Le Massif · arbre à chat",
+   "seo": {
+    "title": "Le Massif : arbre à chat, 144 à 180 cm",
+    "description": "Un arbre à chat construit comme un meuble : poteaux gainés de sisal naturel, niche fermée et perchoirs. Hauteur réglable de 144 à 180 cm."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867446755711",
+   "handle": "arbre-a-chat-184-cm-7-poteaux-sisal-2-condos-hamac",
+   "status": "ACTIVE",
+   "title": "Arbre à chat 184 cm avec hamac, 7 poteaux sisal, 2 niches",
+   "seo": {
+    "title": "Arbre à chat 184 cm : 7 poteaux sisal, 2 niches",
+    "description": "Un arbre à chat de 184 cm qui tient la hauteur sans occuper le salon : 53 sur 43 cm au sol, huit niveaux, deux niches fermées, un hamac et sept poteaux sisal."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867446821247",
+   "handle": "arbre-a-chat-170-cm-multi-niveaux",
+   "status": "ACTIVE",
+   "title": "Arbre à chat 170 cm multi-niveaux, poteaux sisal",
+   "seo": {
+    "title": "Arbre à chat 170 cm multi-niveaux, sisal",
+    "description": "Un arbre à chat de 170 cm pour un chat qui veut dominer la pièce sans prendre la place d'un meuble. Plusieurs niveaux, poteaux habillés de sisal naturel."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867446952319",
+   "handle": "arbre-a-chat-du-sol-au-plafond-5-niveaux",
+   "status": "ACTIVE",
+   "title": "Arbre à chat du sol au plafond, 5 niveaux",
+   "seo": {
+    "title": null,
+    "description": "Un arbre à chat qui se cale entre le sol et le plafond : votre chat monte, votre surface au sol ne bouge pas. Hauteur réglable, se démonte sans percer le mur."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447017855",
+   "handle": "arbre-a-chat-compact-2-configurations",
+   "status": "ACTIVE",
+   "title": "Petit arbre à chat compact, 2 configurations",
+   "seo": {
+    "title": null,
+    "description": "Un arbre à chat compact qui passe partout : assez d'espace pour un chat adulte, assez discret pour un salon. Deux configurations selon la place disponible."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447083391",
+   "handle": "arbre-a-chat-multi-niveaux-double-niche",
+   "status": "ACTIVE",
+   "title": "Arbre à chat pour 2 chats",
+   "seo": {
+    "title": "Arbre à chat pour 2 chats ",
+    "description": "La structure multi-niveaux étage les positions, donc deux chats qui ne se disputent pas la même cachette. Poteaux à gratter en sisal et perchoir supérieur."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447181695",
+   "handle": "arbre-a-chat-nid-ferme-entree-de-gamme",
+   "status": "ACTIVE",
+   "title": "Arbre à chat pour chaton, nid fermé",
+   "seo": {
+    "title": "Arbre à chat avec nid fermé, premier prix",
+    "description": "Un premier arbre à chat pour un chaton ou un petit espace : nid fermé, cadre d'escalade et surface à gratter. Il fait le travail sans faire l'événement."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447247231",
+   "handle": "griffoir-vertical-42-cm-base-stable",
+   "status": "ACTIVE",
+   "title": "Griffoir chat vertical 42 cm, poteau sisal",
+   "seo": {
+    "title": "Griffoir vertical 42 cm, base large et stable",
+    "description": "Un griffoir vertical de 42 cm à poser là où le chat griffe déjà, à côté du canapé. Corde de sisal naturel, base large pour qu'il ne bascule pas quand il tire."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447345535",
+   "handle": "griffoir-mural-sisal-forme-feuille",
+   "status": "ACTIVE",
+   "title": "Griffoir mural chat en sisal, forme feuille",
+   "seo": {
+    "title": null,
+    "description": "Un griffoir mural en sisal naturel, forme feuille, qui se pose à la verticale là où le chat griffe debout. Il ressemble à un objet, pas à un accessoire."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447411071",
+   "handle": "griffoir-mural-sisal-forme-souris",
+   "status": "ACTIVE",
+   "title": "Griffoir mural chat en sisal, forme souris",
+   "seo": {
+    "title": null,
+    "description": "Un griffoir mural en sisal naturel, forme souris, à fixer à la hauteur où le chat s'étire. Il protège la cloison et se combine aux autres motifs de la gamme."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447542143",
+   "handle": "planche-murale-sisal-lot-de-2",
+   "status": "ACTIVE",
+   "title": "Planche murale sisal pour chat, lot de 2",
+   "seo": {
+    "title": "Planches murales en sisal pour chat, lot de 2",
+    "description": "Deux planches murales en sisal à poser côte à côte ou l'une au-dessus de l'autre, pour couvrir la zone que votre chat a choisie pour faire ses griffes."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447640447",
+   "handle": "parcours-mural-3-elements",
+   "status": "ACTIVE",
+   "title": "Parcours mural chat 3 éléments, pont suspendu",
+   "seo": {
+    "title": "Parcours mural pour chat en bois, 3 éléments",
+    "description": "Un parcours mural en bois qui relie deux murs : pont suspendu, échelle, cachette fermée et lit mural, pour un chat qui tourne en rond dans un appartement."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447705983",
+   "handle": "parcours-mural-5-elements",
+   "status": "ACTIVE",
+   "title": "Parcours mural chat en pin massif, 5 éléments",
+   "seo": {
+    "title": "Parcours mural pour chat en pin massif",
+    "description": "Un parcours mural en pin massif : maisonnette fermée, poteau sisal, échelle et étagères. Votre chat gagne de la hauteur, vous ne perdez rien au sol du tout."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447804287",
+   "handle": "hamac-mural",
+   "status": "ACTIVE",
+   "title": "Hamac mural pour chat",
+   "seo": {
+    "title": "Hamac mural pour chat, près de la fenêtre",
+    "description": "Un hamac mural en bois et textile, à fixer à hauteur de fenêtre si vous le pouvez. C'est la place que les chats choisissent d'eux-mêmes dans une pièce."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867447869823",
+   "handle": "herbe-a-chat-sechee",
+   "status": "ACTIVE",
+   "title": "Herbe à chat séchée en sachet",
+   "seo": {
+    "title": "Herbe à chat séchée pour griffoir et arbre",
+    "description": "De l'herbe à chat séchée à saupoudrer sur un griffoir ou sur un arbre neuf. C'est ce qui décide un chat à s'y intéresser pendant les tout premiers jours."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867837088127",
+   "handle": "jouet-a-macher-a-lherbe-a-chat",
+   "status": "ACTIVE",
+   "title": "Jouet à mâcher à l'herbe à chat",
+   "seo": {
+    "title": null,
+    "description": "Un petit jouet à mâcher garni d'herbe à chat, qui émet un son quand le chat le mord, et qui l'occupe seul. 9,90 €, à ajouter à n'importe quelle commande."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15867957969279",
+   "handle": "poteau-sisal-de-rechange",
+   "status": "ACTIVE",
+   "title": "Poteau pour arbre à chat, sisal de rechange",
+   "seo": {
+    "title": "Poteau sisal de rechange pour arbre à chat",
+    "description": "Le sisal s'use, l'arbre reste. Le poteau de rechange se remplace en deux vis et cinq minutes, au lieu de jeter un arbre à chat entier tous les deux ans."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15887565554047",
+   "handle": "poteau-sisal-de-rechange-vert",
+   "status": "ACTIVE",
+   "title": "Poteau pour arbre à chat, sisal vert de rechange",
+   "seo": {
+    "title": "Poteau sisal vert de rechange pour arbre à chat",
+    "description": "Le poteau de rechange en sisal vert : mêmes cotes, même insert M8, une corde qui se voit. Deux vis, cinq minutes, et l'arbre repart pour un tour."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15887565619583",
+   "handle": "poteau-sisal-de-rechange-brun",
+   "status": "ACTIVE",
+   "title": "Poteau pour arbre à chat, sisal brun de rechange",
+   "seo": {
+    "title": "Poteau sisal brun de rechange pour arbre à chat",
+    "description": "Le poteau de rechange en sisal brun : mêmes cotes, même insert M8, une corde qui se fond dans un arbre foncé. Deux vis, cinq minutes."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15887565652351",
+   "handle": "poteau-jute-de-rechange",
+   "status": "ACTIVE",
+   "title": "Poteau pour arbre à chat, jute de rechange",
+   "seo": {
+    "title": "Poteau de rechange en jute pour arbre à chat",
+    "description": "Le poteau de rechange en corde de jute : un toron plus gros, mêmes cotes, même insert M8. Deux vis, cinq minutes, et l'arbre repart pour un tour."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15902294475135",
+   "handle": "arbre-a-chat-sol-plafond-252-cm-vert",
+   "status": "ACTIVE",
+   "title": "Arbre à chat sol-plafond 252 cm, colonne verte et hamac",
+   "seo": {
+    "title": null,
+    "description": "Arbre à chat vert sauge qui se cale du sol au plafond, réglable de 230 à 252 cm, avec feuillage, niche fermée, deux hamacs et sisal teinté vert."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15902294507903",
+   "handle": "arbre-a-chat-sol-plafond-256-cm-beige",
+   "status": "ACTIVE",
+   "title": "Arbre à chat sol-plafond 256 cm, beige et hamac",
+   "seo": {
+    "title": null,
+    "description": "Arbre à chat beige qui se cale du sol au plafond, réglable de 237 à 256 cm : niche fermée, trois hamacs, deux poteaux en sisal naturel."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15902294606207",
+   "handle": "arbre-a-chat-sol-plafond-252-cm-brun",
+   "status": "ACTIVE",
+   "title": "Arbre à chat sol-plafond 252 cm, brun et champignons",
+   "seo": {
+    "title": null,
+    "description": "Arbre à chat sol-plafond brun, plateaux vert sauge et champignons rouges, réglable de 230 à 252 cm, avec deux hamacs, niche et sisal naturel."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15907249258879",
+   "handle": "griffoir-cactus-chat-83-cm-base-verte",
+   "status": "ACTIVE",
+   "title": "Griffoir cactus pour chat, 83 cm, base verte",
+   "seo": {
+    "title": "Griffoir cactus 83 cm pour chat, base verte",
+    "description": "Un griffoir cactus de 83 cm à trois troncs de sisal, base verte de 40 cm. Il se pose au milieu des plantes et le chat s'y étire debout."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15909358961023",
+   "handle": "griffoir-cactus-chat-83-cm-base-jute",
+   "status": "ACTIVE",
+   "title": "Griffoir cactus pour chat, 83 cm, base jute",
+   "seo": {
+    "title": "Griffoir cactus 83 cm pour chat, base jute",
+    "description": "Le griffoir cactus de 83 cm avec sa base jute de 40 cm. La teinte naturelle s'accorde au parquet et aux paniers, le chat s'y étire debout."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15913805152639",
+   "handle": "ensemble-mural-chat-5-pieces-bois-clair",
+   "status": "ACTIVE",
+   "title": "Ensemble mural pour chat, 5 pièces, bois clair",
+   "seo": {
+    "title": "Ensemble mural chat 5 pièces, bois clair",
+    "description": "Cinq pièces à fixer au mur : deux couchages, un poteau de sisal, un escalier et un tapis à griffer. Contreplaqué clair et peluche écrue, le sol reste libre."
+   }
+  },
+  {
+   "id": "gid://shopify/Product/15913806037375",
+   "handle": "ensemble-mural-chat-5-pieces-noir",
+   "status": "ACTIVE",
+   "title": "Ensemble mural pour chat, 5 pièces, noir",
+   "seo": {
+    "title": "Ensemble mural chat 5 pièces, bois foncé et noir",
+    "description": "Le même ensemble de cinq pièces murales, en bois teinté brun foncé et garnitures noires. Il dessine une ligne nette sur un mur clair et libère tout le sol."
+   }
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Douce Veillée v2, informations légales</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.9}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.h1{font-size:52px;line-height:1.05;margin:0;font-weight:600}
+.kick{margin:0;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:16px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(46,38,32,.18)}
+.ph{position:relative;overflow:hidden;border-radius:26px;background:#E9DCCB}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.toc-desk{display:flex}
+.toc-mob{display:none}
+.tocbtn{width:100%;min-height:48px;display:flex;align-items:center;gap:12px;padding:8px 14px;border-radius:16px;border:0;font-family:inherit;font-size:15px;font-weight:700;color:#2E2620;cursor:pointer;text-align:left;transition:background .2s ease}
+.tocbtn:hover{background:#F3E9DC}
+.doc{animation:rise .4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.art p{margin:0;font-size:16px;line-height:1.7;max-width:760px}
+.rows{display:flex;flex-direction:column;border-top:1px solid #EFE6DA}
+.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid #EFE6DA;font-size:15px}
+.t3head,.t3row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:18px}
+.t3lab{display:none}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.delai{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center}
+.sw{position:relative;flex:none;width:52px;height:30px;border-radius:999px;border:0;cursor:pointer;transition:background .2s ease}
+.sw span{position:absolute;top:3px;width:24px;height:24px;border-radius:50%;background:#ffffff;box-shadow:0 1px 4px rgba(0,0,0,.2);transition:left .2s ease}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:50;animation:rise .35s ease both}
+@media (prefers-reduced-motion: reduce){.doc,.toast{animation:none}}
+@media print{.noprint,footer{display:none !important}}
+@media (max-width:820px){
+.cn{font-size:16px}
+.wrap{padding:0 20px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.h1{font-size:36px}
+.btn{width:100%}
+.toc-desk{display:none}
+.toc-mob{display:flex}
+.docpad{padding:22px !important;border-radius:24px !important}
+.doctitle{font-size:30px !important}
+.row{grid-template-columns:minmax(0,1fr);gap:2px}
+.t3head{display:none}
+.t3row{grid-template-columns:minmax(0,1fr);gap:4px}
+.t3lab{display:inline;font-weight:800}
+.steps{grid-template-columns:minmax(0,1fr)}
+.delai{grid-template-columns:minmax(0,1fr)}
+.delai .op{display:none}
+}
+</style>
+</helmet>
+<div class="cn" style="background: #FBF7F1; color: #2E2620">
+
+<div class="noprint" style="position: sticky; top: 0; z-index: 40"><dc-import name="EnteteV2" actif="" panier="0" hint-size="100%,118px"></dc-import></div>
+
+<div class="wrap noprint" style="padding-top: 14px; padding-bottom: 6px; font-size: 14px; opacity: .72"><a href="AccueilV2.dc.html">Accueil</a> / Informations légales / {{doc.title}}</div>
+
+<section class="wrap" style="padding-top: 22px; padding-bottom: 30px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p class="kick" style="color: #7E5130">Informations légales</p>
+<h1 class="serif h1">Tout ce qui nous engage, écrit clairement</h1>
+<p style="margin: 0; font-size: 18px">Qui nous sommes, comment se passe une commande, vos droits de retour et ce que nous faisons de vos données. Choisissez une page dans le sommaire.</p>
+</div>
+</section>
+
+<section id="doc" class="wrap" style="padding-bottom: 96px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+
+<aside class="toc-desk noprint" aria-label="Sommaire des pages légales" style="flex: 1 1 260px; max-width: 290px; flex-direction: column; gap: 18px">
+<div style="background: #ffffff; border: 1px solid #EFE6DA; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 4px">
+<strong style="font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: #7E5130; padding: 8px 14px 6px">Sommaire</strong>
+<sc-for list="{{toc}}" as="t" hint-placeholder-count="7">
+<button class="tocbtn" onClick="{{t.pick}}" aria-current="{{t.current}}" style="background: {{t.bg}}; color: {{t.ink}}">
+<span style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: {{t.numBg}}; color: {{t.numInk}}; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center">{{t.n}}</span>
+<span style="flex: 1">{{t.label}}</span>
+</button>
+</sc-for>
+</div>
+<a href="AideV2.dc.html#contact" style="display: flex; gap: 14px; align-items: center; background: #F3E9DC; border-radius: 22px; padding: 16px 18px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #ffffff; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H8l-4 4z"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.35"><strong style="font-size: 15px">Une question ?</strong><span style="font-size: 14px; opacity: .8">Aide et contact</span></span>
+</a>
+</aside>
+
+<label class="toc-mob noprint" style="flex: 1 1 100%; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #7E5130">Choisir une page</span>
+<span style="position: relative; display: block">
+<select value="{{sec}}" onChange="{{onSelect}}" aria-label="Choisir une page légale" style="width: 100%; min-height: 56px; border-radius: 18px; border: 2px solid #2E2620; background: #ffffff; padding: 0 48px 0 18px; font-family: inherit; font-size: 16px; font-weight: 800; color: #2E2620; appearance: none; -webkit-appearance: none; box-sizing: border-box; cursor: pointer">
+<option value="mentions">1. Mentions légales</option>
+<option value="cgv">2. Conditions générales de vente</option>
+<option value="livraison">3. Livraison</option>
+<option value="retours">4. Retours et remboursements</option>
+<option value="confidentialite">5. Politique de confidentialité</option>
+<option value="cookies">6. Cookies</option>
+<option value="coordonnees">7. Coordonnées</option>
+</select>
+<span style="position: absolute; right: 18px; top: 50%; transform: translateY(-50%); pointer-events: none; display: flex; color: #7E5130"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></span>
+</span>
+</label>
+
+<article class="doc docpad" style="flex: 999 1 560px; min-width: 0; background: #ffffff; border: 1px solid #EFE6DA; border-radius: 32px; padding: 48px 52px; box-sizing: border-box; display: flex; flex-direction: column; gap: 30px">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid #EFE6DA">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<span style="align-self: flex-start; background: #F3E9DC; color: #7E5130; font-weight: 800; font-size: 13px; padding: 6px 13px; border-radius: 999px">Page {{doc.n}} sur 7</span>
+<h2 class="serif doctitle" style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600">{{doc.title}}</h2>
+<span style="font-size: 14px; opacity: .7">Dernière mise à jour : [DATE_MAJ]</span>
+</div>
+<button class="noprint" onClick="{{print}}" style="flex: none; min-height: 46px; padding: 0 18px; border-radius: 999px; border: 2px solid #2E2620; background: transparent; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"></path></svg>Imprimer</button>
+</div>
+
+<p style="margin: 0; font-size: 17px; line-height: 1.7; max-width: 760px">{{doc.intro}}</p>
+
+<sc-for list="{{doc.arts}}" as="a" hint-placeholder-count="5">
+<section class="art" style="display: flex; flex-direction: column; gap: 12px">
+<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 600">{{a.h}}</h3>
+
+<sc-if value="{{a.hasDelai}}" hint-placeholder-val="{{ false }}">
+<div class="delai" style="background: #F3E9DC; border-radius: 22px; padding: 18px">
+<div style="background: #ffffff; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column"><span style="font-size: 13px; font-weight: 800; color: #7E5130">Préparation</span><strong style="font-size: 17px">[DELAI_PREPARATION] jours ouvrés</strong></div>
+<span class="op" style="font-weight: 800; font-size: 22px; color: #7E5130; text-align: center">+</span>
+<div style="background: #ffffff; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column"><span style="font-size: 13px; font-weight: 800; color: #7E5130">Acheminement</span><strong style="font-size: 17px">[DELAI_ACHEMINEMENT] jours ouvrés</strong></div>
+<span class="op" style="font-weight: 800; font-size: 22px; color: #7E5130; text-align: center">=</span>
+<div style="background: #2E2620; color: #F7EFE4; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column"><span style="font-size: 13px; font-weight: 800; color: #F2D3A6">Total</span><strong style="font-size: 17px">[DELAI_TOTAL] jours ouvrés</strong></div>
+</div>
+</sc-if>
+
+<sc-for list="{{a.p}}" as="p" hint-placeholder-count="1"><p>{{p}}</p></sc-for>
+
+<sc-if value="{{a.hasRows}}" hint-placeholder-val="{{ false }}">
+<div class="rows">
+<sc-for list="{{a.rows}}" as="r" hint-placeholder-count="4">
+<div class="row"><strong>{{r.k}}</strong>
+<sc-if value="{{r.hasHref}}" hint-placeholder-val="{{ false }}"><a href="{{r.href}}" style="color: #7E5130; font-weight: 800; text-decoration: underline; text-underline-offset: 3px">{{r.v}}</a></sc-if>
+<sc-if value="{{r.noHref}}" hint-placeholder-val="{{ true }}"><span>{{r.v}}</span></sc-if>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{a.hasItems}}" hint-placeholder-val="{{ false }}">
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; max-width: 760px">
+<sc-for list="{{a.items}}" as="it" hint-placeholder-count="3">
+<li style="display: flex; gap: 12px; font-size: 16px; line-height: 1.6"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: #B9784A; margin-top: 10px"></span><span>{{it}}</span></li>
+</sc-for>
+</ul>
+</sc-if>
+
+<sc-if value="{{a.hasSteps}}" hint-placeholder-val="{{ false }}">
+<div class="steps">
+<sc-for list="{{a.steps}}" as="s" hint-placeholder-count="4">
+<div style="background: #FBF7F1; border: 1px solid #EFE6DA; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 32px; height: 32px; border-radius: 50%; background: #2E2620; color: #F2D3A6; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center">{{s.n}}</span>
+<strong style="font-size: 16px; line-height: 1.3">{{s.t}}</strong>
+<span style="font-size: 14px; line-height: 1.5; opacity: .8">{{s.s}}</span>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{a.hasT3}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; border: 1px solid #EFE6DA; border-radius: 20px; overflow: hidden">
+<div class="t3head" style="background: #F3E9DC; padding: 12px 18px; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7E5130"><span>{{a.t3h1}}</span><span>{{a.t3h2}}</span><span>{{a.t3h3}}</span></div>
+<sc-for list="{{a.t3}}" as="r" hint-placeholder-count="4">
+<div class="t3row" style="padding: 14px 18px; border-top: 1px solid #EFE6DA; font-size: 15px; line-height: 1.5">
+<strong>{{r.a}}</strong>
+<span><span class="t3lab">{{a.t3h2}} : </span>{{r.b}}</span>
+<span><span class="t3lab">{{a.t3h3}} : </span>{{r.c}}</span>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{a.hasBox}}" hint-placeholder-val="{{ false }}">
+<div style="border: 2px solid #2E2620; border-radius: 22px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; background: #FBF7F1">
+<strong class="serif" style="font-size: 19px; font-weight: 600">{{a.boxTitle}}</strong>
+<span style="font-size: 15px; line-height: 1.65; white-space: pre-line">{{a.box}}</span>
+</div>
+</sc-if>
+
+<sc-if value="{{a.hasConsent}}" hint-placeholder-val="{{ false }}">
+<div style="background: #F3E9DC; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<strong class="serif" style="font-size: 20px; font-weight: 600">Gérer mes cookies</strong>
+<sc-for list="{{ck}}" as="c" hint-placeholder-count="3">
+<div style="background: #ffffff; border-radius: 18px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; gap: 14px">
+<span style="display: flex; flex-direction: column; line-height: 1.4"><strong style="font-size: 15px">{{c.label}}</strong><span style="font-size: 13px; opacity: .75">{{c.sub}}</span></span>
+<button class="sw" role="switch" aria-checked="{{c.on}}" aria-label="{{c.label}}" onClick="{{c.toggle}}" style="background: {{c.bg}}; opacity: {{c.op}}; cursor: {{c.cursor}}"><span style="left: {{c.knob}}"></span></button>
+</div>
+</sc-for>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<button class="btn" onClick="{{ckNone}}" style="min-height: 46px; font-size: 15px; padding: 0 18px; background: #ffffff; color: #2E2620; border: 2px solid #2E2620">Tout refuser</button>
+<button class="btn" onClick="{{ckAll}}" style="min-height: 46px; font-size: 15px; padding: 0 18px; background: #ffffff; color: #2E2620; border: 2px solid #2E2620">Tout accepter</button>
+<button class="btn" onClick="{{ckSave}}" style="min-height: 46px; font-size: 15px; padding: 0 18px; background: #7E5130; color: #ffffff">Enregistrer mes choix</button>
+</div>
+<sc-if value="{{ckSaved}}" hint-placeholder-val="{{ false }}"><span role="status" style="font-size: 14px; font-weight: 800; color: #3F6B4E">Vos choix sont enregistrés. Vous pouvez les modifier à tout moment.</span></sc-if>
+</div>
+</sc-if>
+
+<sc-for list="{{a.after}}" as="p" hint-placeholder-count="0"><p>{{p}}</p></sc-for>
+
+<sc-if value="{{a.hasJumpTo}}" hint-placeholder-val="{{ false }}">
+<button onClick="{{a.jumpGo}}" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: #F3E9DC; color: #7E5130; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px">{{a.jumpLabel}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+</sc-if>
+<sc-if value="{{a.hasJumpHref}}" hint-placeholder-val="{{ false }}">
+<a class="btn" href="{{a.jumpHref}}" style="align-self: flex-start; min-height: 48px; padding: 0 22px; font-size: 15px; background: #7E5130; color: #ffffff">{{a.jumpLabel}}</a>
+</sc-if>
+</section>
+</sc-for>
+
+<div style="background: #2E2620; color: #F7EFE4; border-radius: 24px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px">
+<strong class="serif" style="font-size: 20px; font-weight: 600">Nous joindre</strong>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 15px; line-height: 1.5">
+<span style="display: flex; flex-direction: column"><span style="font-size: 13px; opacity: .7">Éditeur</span><strong>Raji Rahoui, entrepreneur individuel (EI)</strong><span>178 Chemin des Postes, 59120 Loos, France</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 13px; opacity: .7">E-mail</span><a href="mailto:contact@douceveillee.fr" style="font-weight: 800; color: #F2D3A6">contact@douceveillee.fr</a></span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 13px; opacity: .7">Téléphone</span><a href="tel:+33781233628" style="font-weight: 800; color: #F2D3A6">+33 7 81 23 36 28</a></span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 13px; opacity: .7">Horaires</span><span>du lundi au vendredi, de 9 h à 18 h (heure de Paris)</span></span>
+</div>
+</div>
+
+<div class="noprint" style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+<sc-if value="{{hasPrev}}" hint-placeholder-val="{{ false }}"><button onClick="{{goPrev}}" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid #E7DDCF; background: #ffffff; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{prevLabel}}</button></sc-if>
+<span style="flex: 1"></span>
+<sc-if value="{{hasNext}}" hint-placeholder-val="{{ true }}"><button onClick="{{goNext}}" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid #E7DDCF; background: #ffffff; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px">{{nextLabel}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></sc-if>
+</div>
+
+</article>
+</div>
+</section>
+
+<footer style="background: #2E2620; color: #F7EFE4">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 12px"><span class="serif" style="font-size: 27px; font-weight: 600">Douce Veillée</span><span style="font-size: 15px; opacity: .8">Des plaids tout doux pour les soirées d'hiver en famille.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Boutique</strong><a href="CollectionCanapeV2.dc.html">Plaid pour canapé</a><a href="CollectionLitV2.dc.html">Plaid pour lit et grands formats</a><a href="FichePetitNuageV2.dc.html">Plaid enfant</a><a href="CoffretV2.dc.html">Coffrets</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Aide</strong><a href="GuideV2.dc.html">Guide des tailles</a><a href="AideV2.dc.html#faq">Livraison</a><a href="AideV2.dc.html#faq">Retours</a><a href="AideV2.dc.html#contact">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Informations</strong><a href="#doc" onClick="{{go.mentions}}">Mentions légales</a><a href="#doc" onClick="{{go.cgv}}">CGV</a><a href="#doc" onClick="{{go.confidentialite}}">Confidentialité</a></div>
+</div>
+<span style="font-size: 13px; opacity: .65">© Douce Veillée. Prix TTC. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}">
+<div class="toast noprint" role="status" style="background: #2E2620; color: #ffffff; border-radius: 999px; padding: 14px 22px; font-weight: 800; font-size: 15px; display: flex; gap: 10px; align-items: center; box-shadow: 0 14px 40px rgba(0,0,0,.25)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2D3A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"></path></svg>{{toastText}}</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2700}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.KEYS = ['mentions', 'cgv', 'livraison', 'retours', 'confidentialite', 'cookies', 'coordonnees'];
+    let sec = 'mentions';
+    try { const h = String(window.location.hash || '').replace('#', ''); if (this.KEYS.indexOf(h) >= 0) sec = h; } catch (e) {}
+    this.state = { sec, ck: { aud: false, pub: false }, ckSaved: false, toast: '' };
+    this.onHash = () => { try { const h = String(window.location.hash || '').replace('#', ''); if (this.KEYS.indexOf(h) >= 0) this.setState({ sec: h }); } catch (e) {} };
+  }
+  componentDidMount() { try { window.addEventListener('hashchange', this.onHash); } catch (e) {} }
+  componentWillUnmount() { clearTimeout(this.tt); try { window.removeEventListener('hashchange', this.onHash); } catch (e) {} }
+  renderVals() {
+    const s = this.state;
+    const MAIL = 'contact@douceveillee.fr';
+    const EDITEUR = 'Raji Rahoui, entrepreneur individuel (EI)';
+    const ADRESSE = '178 Chemin des Postes, 59120 Loos, France';
+    const TEL = '+33 7 81 23 36 28';
+    const HORAIRES = 'du lundi au vendredi, de 9 h à 18 h (heure de Paris)';
+    const TVA = 'TVA non applicable, article 293 B du CGI';
+    const HEBERGEUR = "Shopify Inc., 151 O'Connor Street, Ground Floor, Ottawa, Ontario K2P 2L8, Canada, +1 888 746 7439";
+    const ID_ROWS = [
+      { k: 'Éditeur', v: EDITEUR },
+      { k: 'Boutique en ligne', v: 'Douce Veillée' },
+      { k: 'Adresse', v: ADRESSE },
+      { k: 'SIREN', v: '109 561 860' },
+      { k: 'SIRET', v: '109 561 860 00015' },
+      { k: 'Code APE', v: '47.91A' },
+      { k: 'Immatriculation', v: 'RNE (Registre national des entreprises)' },
+      { k: 'TVA', v: TVA },
+      { k: 'E-mail', v: MAIL, href: 'mailto:' + MAIL },
+      { k: 'Téléphone', v: TEL, href: 'tel:+33781233628' },
+      { k: 'Horaires', v: HORAIRES }
+    ];
+
+    const DOCS = {
+      mentions: {
+        title: 'Mentions légales',
+        intro: 'Conformément à l’article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique (LCEN), voici l’identité de l’éditeur du site Douce Veillée, de son directeur de la publication et de son hébergeur.',
+        arts: [
+          { h: '1. Éditeur du site', p: ['Le site et la boutique en ligne Douce Veillée sont édités par :'], rows: ID_ROWS },
+          { h: '2. Directeur de la publication', p: ['Le directeur de la publication est Raji Rahoui, joignable à ' + MAIL + '.'] },
+          { h: '3. Hébergeur', p: ['Le site est hébergé par ' + HEBERGEUR + '.'] },
+          { h: '4. Propriété intellectuelle', p: ['Les textes, photographies, logos et éléments graphiques du site sont protégés par le Code de la propriété intellectuelle. Toute reproduction ou réutilisation, totale ou partielle, sans autorisation écrite préalable de l’éditeur est interdite.'] },
+          { h: '5. Données personnelles et cookies', p: ['Le traitement de vos données personnelles est décrit dans notre politique de confidentialité, et l’usage des cookies dans la page Cookies. Le responsable des traitements est Raji Rahoui.'], jumpTo: 'confidentialite', jumpLabel: 'Lire la politique de confidentialité' },
+          { h: '6. Signaler un contenu', p: ['Pour signaler un contenu illicite présent sur le site, écrivez à ' + MAIL + ' en précisant l’adresse de la page concernée et le motif de votre signalement. Nous vous répondons dans les meilleurs délais.'] }
+        ]
+      },
+      cgv: {
+        title: 'Conditions générales de vente',
+        intro: 'Les présentes conditions générales de vente (CGV) s’appliquent à toute commande passée sur la boutique en ligne Douce Veillée par un consommateur. Elles sont rédigées en français et peuvent être imprimées ou enregistrées à tout moment.',
+        arts: [
+          { h: 'Article 1. Objet et champ d’application', p: ['Les CGV régissent les ventes conclues à distance entre ' + EDITEUR + ' (ci-après « le Vendeur ») et toute personne physique agissant à des fins qui n’entrent pas dans le cadre de son activité professionnelle (ci-après « le Client »).', 'Le Client déclare avoir pris connaissance des CGV et les accepter avant de valider sa commande. Les CGV applicables sont celles en vigueur à la date de la commande.'] },
+          { h: 'Article 2. Identité du Vendeur', p: [], rows: ID_ROWS },
+          { h: 'Article 3. Produits', p: ['Le Vendeur propose des plaids (Veillée, Flocon, Cocon, Petit Nuage) et deux coffrets cadeaux : le Coffret Soirée et le Coffret Veillée en famille. Les caractéristiques essentielles de chaque produit (composition, dimensions, poids, consignes d’entretien) figurent sur sa fiche, telles que les communique le fabricant : [donnée fabricant].', 'Les photographies sont aussi fidèles que possible. Le rendu des couleurs peut varier légèrement selon l’écran utilisé.', 'Les produits sont proposés dans la limite des stocks disponibles chez notre partenaire. Si un produit se révèle indisponible après la commande, le Client en est informé par e-mail et remboursé de la totalité des sommes versées, au plus tard dans les 14 jours suivant le paiement.'] },
+          { h: 'Article 4. Prix', p: ['Les prix sont indiqués en euros, toutes taxes comprises (TTC). ' + TVA + '.', 'Les frais de livraison, [FRAIS_PORT], s’ajoutent au prix des produits. Leur montant est indiqué au Client avant la validation de la commande.', 'Le prix applicable est celui affiché au moment de la validation de la commande. Le Vendeur peut modifier ses prix à tout moment, sans effet sur les commandes déjà validées.'] },
+          { h: 'Article 5. Commande', p: ['Le Client passe commande en suivant ces étapes :'], items: ['choix des produits, du coloris et de la taille, puis ajout au panier ;', 'saisie des coordonnées et de l’adresse de livraison ;', 'vérification du récapitulatif, avec la possibilité de corriger toute erreur ;', 'acceptation des CGV, puis validation par le bouton de paiement, qui vaut commande avec obligation de paiement ;', 'paiement de la totalité du prix.'], after: ['Le contrat est conclu à la confirmation du paiement. Un e-mail de confirmation reprenant le détail de la commande est envoyé au Client sur un support durable.', 'Pour toute commande d’un montant égal ou supérieur à 120 euros, le Vendeur conserve le contrat pendant dix ans et en garantit l’accès au Client sur simple demande (articles L213-1 et D213-1 du Code de la consommation).'] },
+          { h: 'Article 6. Paiement', p: ['Le prix est exigible en totalité à la commande. Le paiement s’effectue sur la page de paiement sécurisée de la boutique, par les moyens proposés à cette étape : [MOYENS_PAIEMENT]. Le Vendeur n’a jamais accès au numéro complet de la carte du Client.', 'Aucun paiement différé ni paiement fractionné n’est proposé. La commande n’est traitée qu’après confirmation du paiement.'] },
+          { h: 'Article 7. Livraison', delai: true, p: ['Les produits sont livrés en [PAYS_LIVRES], à l’adresse indiquée par le Client. Le délai court à compter de la confirmation du paiement et se décompose comme indiqué ci-dessus.', 'Le Vendeur ne stocke pas les produits : chaque commande est préparée et expédiée directement par son partenaire fournisseur, depuis [ORIGINE_EXPEDITION]. Le Vendeur reste seul responsable envers le Client de la bonne exécution de la commande (article L221-15 du Code de la consommation).', 'Les risques de perte ou d’endommagement sont transférés au Client au moment où il prend physiquement possession des produits (article L216-4 du Code de la consommation).', 'En cas de retard, le Client peut enjoindre le Vendeur, par lettre recommandée avec avis de réception ou par écrit sur un autre support durable, de livrer dans un délai supplémentaire raisonnable. À défaut de livraison dans ce délai, il peut résoudre le contrat ; le Vendeur lui rembourse alors la totalité des sommes versées, au plus tard dans les 14 jours (articles L216-6 et suivants du Code de la consommation).'] },
+          { h: 'Article 8. Droit de rétractation', p: ['Conformément aux articles L221-18 et suivants du Code de la consommation, le Client dispose de 14 jours à compter de la réception des produits pour se rétracter, sans avoir à se justifier ni à payer de pénalité. Si une même commande est livrée en plusieurs colis, le délai court à compter de la réception du dernier.', 'Pour exercer ce droit, le Client informe le Vendeur de sa décision par une déclaration dénuée d’ambiguïté, envoyée par e-mail à ' + MAIL + ' ou par courrier à l’adresse du Vendeur. Il peut utiliser le formulaire type ci-dessous, sans que ce soit obligatoire.', 'Le Client renvoie les produits sans retard excessif, et au plus tard 14 jours après avoir communiqué sa décision, à l’adresse de retour que le Vendeur lui indique par e-mail : [ADRESSE_RETOUR]. Prise en charge des frais directs de renvoi : [PRISE_EN_CHARGE_RETOUR]. À défaut de prise en charge par le Vendeur, ces frais restent à la charge du Client.', 'Le Vendeur rembourse la totalité des sommes versées, frais de livraison initiaux compris (dans la limite du tarif de livraison standard), au plus tard 14 jours après avoir été informé de la décision du Client. Il peut différer le remboursement jusqu’à la récupération des produits ou jusqu’à la preuve de leur expédition, la date retenue étant celle du premier de ces faits. Le remboursement est effectué avec le moyen de paiement utilisé lors de la commande, sauf accord exprès du Client pour un autre moyen.', 'La responsabilité du Client n’est engagée qu’en cas de dépréciation des produits résultant de manipulations autres que celles nécessaires pour établir leur nature, leurs caractéristiques et leur bon fonctionnement. Aucun produit vendu sur la boutique ne relève des exceptions prévues par l’article L221-28 du Code de la consommation.'], boxTitle: 'Formulaire type de rétractation', box: '(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)\n\nÀ l’attention de ' + EDITEUR + ', ' + ADRESSE + ', ' + MAIL + ' :\n\nJe/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/pour la prestation de services (*) ci-dessous :\n\nCommandé le (*)/reçu le (*) :\nNuméro de commande :\nNom du (des) consommateur(s) :\nAdresse du (des) consommateur(s) :\nSignature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier) :\nDate :\n\n(*) Rayez la mention inutile.' },
+          { h: 'Article 9. Garanties légales', p: ['Tous les produits bénéficient de plein droit, et sans paiement complémentaire, de la garantie légale de conformité (articles L217-3 et suivants du Code de la consommation) et de la garantie des vices cachés (articles 1641 et suivants du Code civil). Pour les mettre en œuvre, le Client écrit à ' + MAIL + ' en précisant son numéro de commande et le défaut constaté, photos à l’appui si possible.'], boxTitle: 'Garantie légale de conformité et garantie des vices cachés', box: 'Le consommateur dispose d’un délai de deux ans à compter de la délivrance du bien pour obtenir la mise en œuvre de la garantie légale de conformité en cas d’apparition d’un défaut de conformité. Durant ce délai, le consommateur n’est tenu d’établir que l’existence du défaut de conformité et non la date d’apparition de celui-ci.\n\nLorsque le contrat de vente du bien prévoit la fourniture d’un contenu numérique ou d’un service numérique de manière continue pendant une durée supérieure à deux ans, la garantie légale est applicable à ce contenu numérique ou ce service numérique tout au long de la période de fourniture prévue. Durant ce délai, le consommateur n’est tenu d’établir que l’existence du défaut de conformité affectant le contenu numérique ou le service numérique et non la date d’apparition de celui-ci.\n\nLa garantie légale de conformité emporte obligation pour le professionnel, le cas échéant, de fournir toutes les mises à jour nécessaires au maintien de la conformité du bien.\n\nLa garantie légale de conformité donne au consommateur droit à la réparation ou au remplacement du bien dans un délai de trente jours suivant sa demande, sans frais et sans inconvénient majeur pour lui.\n\nSi le bien est réparé dans le cadre de la garantie légale de conformité, le consommateur bénéficie d’une extension de six mois de la garantie initiale.\n\nSi le consommateur demande la réparation du bien, mais que le vendeur impose le remplacement, la garantie légale de conformité est renouvelée pour une période de deux ans à compter de la date de remplacement du bien.\n\nLe consommateur peut obtenir une réduction du prix d’achat en conservant le bien ou mettre fin au contrat en se faisant rembourser intégralement contre restitution du bien, si :\n1° Le professionnel refuse de réparer ou de remplacer le bien ;\n2° La réparation ou le remplacement du bien intervient après un délai de trente jours ;\n3° La réparation ou le remplacement du bien occasionne un inconvénient majeur pour le consommateur, notamment lorsque le consommateur supporte définitivement les frais de reprise ou d’enlèvement du bien non conforme, ou s’il supporte les frais d’installation du bien réparé ou de remplacement ;\n4° La non-conformité du bien persiste en dépit de la tentative de mise en conformité du vendeur restée infructueuse.\n\nLe consommateur a également droit à une réduction du prix du bien ou à la résolution du contrat lorsque le défaut de conformité est si grave qu’il justifie que la réduction du prix ou la résolution du contrat soit immédiate. Le consommateur n’est alors pas tenu de demander la réparation ou le remplacement du bien au préalable.\n\nLe consommateur n’a pas droit à la résolution de la vente si le défaut de conformité est mineur.\n\nToute période d’immobilisation du bien en vue de sa réparation ou de son remplacement suspend la garantie qui restait à courir jusqu’à la délivrance du bien remis en état.\n\nLes droits mentionnés ci-dessus résultent de l’application des articles L. 217-1 à L. 217-32 du code de la consommation.\n\nLe vendeur qui fait obstacle de mauvaise foi à la mise en œuvre de la garantie légale de conformité encourt une amende civile d’un montant maximal de 300 000 euros, qui peut être porté jusqu’à 10 % du chiffre d’affaires moyen annuel (article L. 242-18-1 du code de la consommation).\n\nLe consommateur bénéficie également de la garantie légale des vices cachés en application des articles 1641 à 1649 du code civil, pour une durée de deux ans à compter de la découverte du défaut. Cette garantie donne droit à une réduction de prix si le bien est conservé ou à un remboursement intégral contre restitution du bien.' },
+          { h: 'Article 10. Service client et réclamations', p: ['Pour toute question ou réclamation, le Client contacte le Vendeur par e-mail à ' + MAIL + ', par téléphone au ' + TEL + ' (' + HORAIRES + ') ou par courrier à l’adresse du Vendeur. Le Vendeur répond sous [DELAI_REPONSE].'] },
+          { h: 'Article 11. Médiation de la consommation', p: ['Conformément aux articles L611-1 et suivants du Code de la consommation, le Client peut recourir gratuitement au médiateur de la consommation dont relève le Vendeur : [MEDIATEUR_NOM_ET_SITE].', 'Le médiateur ne peut être saisi qu’après une réclamation écrite adressée au Vendeur et restée sans solution satisfaisante, et au plus tard un an après cette réclamation.'] },
+          { h: 'Article 12. Données personnelles', p: ['Les données collectées lors de la commande sont traitées conformément à notre politique de confidentialité.'], jumpTo: 'confidentialite', jumpLabel: 'Lire la politique de confidentialité' },
+          { h: 'Article 13. Droit applicable et litiges', p: ['Les présentes CGV sont soumises au droit français. En cas de litige, le Client s’adresse d’abord au Vendeur pour rechercher une solution amiable, puis, s’il le souhaite, au médiateur mentionné à l’article 11.', 'À défaut d’accord, le litige est porté devant les tribunaux de Lille, sous réserve des règles d’ordre public qui permettent au consommateur de saisir la juridiction du lieu où il demeurait au moment de la conclusion du contrat ou de la survenance du fait dommageable (article R631-3 du Code de la consommation).'] }
+        ]
+      },
+      livraison: {
+        title: 'Livraison',
+        intro: 'Voici comment votre plaid voyage jusqu’à vous : le délai décomposé, les frais, les pays desservis et ce que nous faisons si quelque chose se passe mal.',
+        arts: [
+          { h: 'Le délai, décomposé', delai: true, p: ['Le délai court à compter de la confirmation de votre paiement. Les samedis, dimanches et jours fériés ne comptent pas comme jours ouvrés. Le même délai figure sur chaque fiche produit, dans le panier et dans nos conditions générales de vente.'] },
+          { h: '1. Où nous livrons', p: ['Nous livrons en [PAYS_LIVRES], à l’adresse que vous indiquez lors de la commande.'] },
+          { h: '2. Frais de livraison', p: ['Frais de livraison : [FRAIS_PORT]. Le montant exact s’affiche dans le panier, avant tout paiement.'] },
+          { h: '3. D’où part votre colis', p: ['Douce Veillée ne stocke pas les plaids. Chaque commande est préparée et expédiée directement par notre partenaire fournisseur, depuis [ORIGINE_EXPEDITION]. C’est ce trajet qui explique le délai d’acheminement indiqué plus haut.', 'Nous restons votre seul interlocuteur : nous suivons chaque commande et répondons de sa bonne exécution, jusqu’à la livraison.'] },
+          { h: '4. Suivi de votre colis', p: ['Un numéro de suivi vous est envoyé par e-mail le jour de l’expédition. Vous pouvez aussi consulter l’état de votre commande depuis la page Aide et contact, avec votre numéro de commande et l’e-mail utilisé.'], jumpHref: 'AideV2.dc.html#suivi', jumpLabel: 'Suivre ma commande' },
+          { h: '5. À la réception', p: ['Vérifiez l’état du colis en présence du livreur si possible. Si le colis ou un article est abîmé, gardez l’emballage, prenez des photos et écrivez-nous à ' + MAIL + ' avec votre numéro de commande. Un article abîmé relève de la garantie légale de conformité : nous le remplaçons ou le remboursons, sans frais pour vous.'] },
+          { h: '6. En cas de retard', p: ['Si le délai annoncé devait être dépassé, nous vous prévenons dès que nous le savons. Vous pouvez nous demander par écrit de livrer dans un délai supplémentaire raisonnable et, faute de livraison dans ce délai, annuler la commande : vous êtes alors remboursé de la totalité des sommes versées, au plus tard dans les 14 jours (articles L216-6 et suivants du Code de la consommation).'] }
+        ]
+      },
+      retours: {
+        title: 'Retours et remboursements',
+        intro: 'Vous avez 14 jours à compter de la réception pour changer d’avis, sans avoir à vous justifier. Voici comment faire, étape par étape.',
+        arts: [
+          { h: 'Le retour en quatre étapes', p: [], steps: [
+            { n: '1', t: 'Écrivez-nous', s: 'Sous 14 jours après réception, par e-mail ou avec le formulaire type de rétractation.' },
+            { n: '2', t: 'Recevez l’adresse', s: 'Nous vous indiquons par e-mail l’adresse de retour à utiliser.' },
+            { n: '3', t: 'Renvoyez l’article', s: 'Au plus tard 14 jours après nous avoir prévenus, complet et dans son état d’origine.' },
+            { n: '4', t: 'Soyez remboursé', s: 'Au plus tard 14 jours après votre demande, sur votre moyen de paiement.' }
+          ] },
+          { h: '1. Votre droit de rétractation', p: ['Conformément aux articles L221-18 et suivants du Code de la consommation, vous disposez de 14 jours à compter de la réception de votre commande pour vous rétracter. Si votre commande arrive en plusieurs colis, le délai court à compter de la réception du dernier. Ce droit s’applique à tous nos plaids et à nos deux coffrets.'] },
+          { h: '2. Comment nous prévenir', p: ['Envoyez une déclaration claire à ' + MAIL + ', avec votre numéro de commande, ou par courrier à ' + EDITEUR + ', ' + ADRESSE + '. Vous pouvez utiliser le formulaire type de rétractation, sans que ce soit obligatoire.', 'N’envoyez aucun colis avant notre réponse : l’adresse de retour vous est communiquée par e-mail, [ADRESSE_RETOUR].'], jumpTo: 'cgv', jumpLabel: 'Voir le formulaire type dans les CGV, article 8' },
+          { h: '3. Frais de renvoi', p: ['Prise en charge des frais directs de renvoi : [PRISE_EN_CHARGE_RETOUR]. À défaut de prise en charge par Douce Veillée, ils restent à votre charge. Si l’article est abîmé ou non conforme, le retour ne vous coûte rien.'] },
+          { h: '4. État de l’article', p: ['Renvoyez l’article complet, dans son emballage si possible. Vous pouvez le déplier et l’examiner comme en magasin. Seule une dépréciation due à d’autres manipulations, par exemple un usage prolongé ou un lavage, peut être retenue sur le remboursement. Un coffret se renvoie avec tous ses éléments : plaid, bougie et chaussettes dans leur état d’origine.'] },
+          { h: '5. Votre remboursement', p: ['Nous remboursons la totalité des sommes versées, frais de livraison initiaux compris (au tarif standard), au plus tard 14 jours après avoir été informés de votre décision. Nous pouvons attendre d’avoir reçu l’article, ou la preuve de son envoi. Le remboursement se fait sur le moyen de paiement utilisé lors de la commande.'] },
+          { h: '6. Changer de taille ou de coloris', p: ['Pour un autre format ou un autre coloris, retournez l’article selon la procédure ci-dessus et passez une nouvelle commande. Vous recevez ainsi le bon plaid sans attendre le traitement du retour.'] },
+          { h: '7. Article abîmé ou non conforme', p: ['Indépendamment du droit de rétractation, vous bénéficiez de la garantie légale de conformité pendant deux ans à compter de la livraison, et de la garantie des vices cachés. Écrivez-nous avec votre numéro de commande et des photos : nous remplaçons ou remboursons l’article, sans frais pour vous.'], jumpTo: 'cgv', jumpLabel: 'Lire les garanties légales, CGV article 9' }
+        ]
+      },
+      confidentialite: {
+        title: 'Politique de confidentialité',
+        intro: 'Nous ne collectons que les données nécessaires pour traiter votre commande et vous répondre. Cette page explique lesquelles, pourquoi, combien de temps nous les gardons et comment exercer vos droits, conformément au règlement (UE) 2016/679 (RGPD) et à la loi Informatique et Libertés.',
+        arts: [
+          { h: '1. Responsable du traitement', p: ['Le responsable du traitement est ' + EDITEUR + ', ' + ADRESSE + '. Pour toute question sur vos données, écrivez à ' + MAIL + '. Le référent pour les données personnelles est Raji Rahoui.'] },
+          { h: '2. Données collectées', p: ['Selon votre usage du site, nous traitons :'], items: ['votre identité : nom et prénom ;', 'vos coordonnées : e-mail, adresse de livraison et de facturation, téléphone ;', 'vos commandes : articles, montants, historique, échanges avec le service client ;', 'vos paiements : traités par le prestataire de paiement, nous ne voyons jamais votre numéro de carte complet ;', 'vos messages envoyés par le formulaire de contact ;', 'vos données de navigation (cookies, adresse IP, type d’appareil), selon les choix que vous faites dans le bandeau cookies.'] },
+          { h: '3. Finalités, bases légales et durées', p: [], t3h1: 'Finalité', t3h2: 'Base légale', t3h3: 'Durée de conservation', t3: [
+            { a: 'Traiter votre commande, la livrer, gérer le service après-vente', b: 'Exécution du contrat', c: 'Durée de la relation commerciale, puis 5 ans (prescription civile)' },
+            { a: 'Tenir la comptabilité et les factures', b: 'Obligation légale', c: '10 ans (article L123-22 du Code de commerce)' },
+            { a: 'Répondre à vos messages', b: 'Votre consentement, donné par la case à cocher du formulaire', c: '3 ans à compter du dernier échange' },
+            { a: 'Vous envoyer nos e-mails, si vous vous y inscrivez', b: 'Votre consentement', c: '3 ans à compter du dernier contact, ou jusqu’à votre désinscription' },
+            { a: 'Prévenir la fraude au paiement', b: 'Intérêt légitime', c: 'Durée nécessaire à la vérification de la transaction' },
+            { a: 'Mesurer l’audience et personnaliser les publicités', b: 'Votre consentement (bandeau cookies)', c: '13 mois pour les traceurs, 25 mois pour les données d’audience' }
+          ] },
+          { h: '4. Destinataires et sous-traitants', p: ['Vos données ne sont jamais vendues. Elles sont transmises uniquement aux prestataires qui en ont besoin pour exécuter votre commande :'], items: ['Shopify, hébergeur de la boutique, pour la gestion des commandes et du paiement : ' + HEBERGEUR + ' ;', 'notre partenaire fournisseur, qui prépare et expédie votre commande depuis [ORIGINE_EXPEDITION] : nom, adresse de livraison et téléphone uniquement ;', 'les transporteurs chargés de la livraison : [TRANSPORTEURS] ;', 'le prestataire de paiement : [PRESTATAIRE_PAIEMENT] ;', 'les outils de mesure d’audience et de publicité, uniquement si vous les acceptez : [OUTILS_AUDIENCE].'] },
+          { h: '5. Transferts hors de l’Union européenne', p: ['Shopify Inc. est établie au Canada, pays reconnu par la Commission européenne comme offrant un niveau de protection adéquat. Les transferts éventuels vers d’autres pays sont encadrés par les clauses contractuelles types de la Commission européenne.', 'Si notre partenaire expéditeur est situé hors de l’Union européenne ([ORIGINE_EXPEDITION]), seules les données strictement nécessaires à l’expédition lui sont transmises, pour l’exécution de votre commande (article 49, paragraphe 1, point b, du RGPD).'] },
+          { h: '6. Vos droits', p: ['Vous disposez des droits suivants sur vos données :'], items: ['droit d’accès et de rectification ;', 'droit à l’effacement et à la limitation du traitement ;', 'droit d’opposition, notamment à la prospection ;', 'droit à la portabilité de vos données ;', 'droit de retirer votre consentement à tout moment ;', 'droit de définir des directives sur le sort de vos données après votre décès.'], after: ['Pour les exercer, écrivez à ' + MAIL + ' ou par courrier à l’adresse ci-dessus. Nous répondons dans un délai d’un mois. Une pièce d’identité ne vous est demandée qu’en cas de doute raisonnable sur votre identité.', 'Si vous nous communiquez votre numéro de téléphone, vous pouvez vous inscrire gratuitement sur la liste d’opposition au démarchage téléphonique Bloctel (bloctel.gouv.fr).'] },
+          { h: '7. Réclamation auprès de la CNIL', p: ['Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la Commission nationale de l’informatique et des libertés (CNIL), 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, ou en ligne sur cnil.fr.'] },
+          { h: '8. Sécurité', p: ['Le site est servi en connexion chiffrée (HTTPS). L’accès aux données est limité aux seules personnes qui en ont besoin pour traiter votre commande.'] }
+        ]
+      },
+      cookies: {
+        title: 'Cookies',
+        intro: 'Un cookie est un petit fichier déposé sur votre appareil quand vous visitez un site. Certains sont indispensables au fonctionnement de la boutique, les autres ne sont déposés qu’avec votre accord.',
+        arts: [
+          { h: '1. Les catégories de cookies', p: [], t3h1: 'Catégorie', t3h2: 'À quoi ils servent', t3h3: 'Votre accord', t3: [
+            { a: 'Strictement nécessaires', b: 'Panier, session, sécurité du paiement, mémorisation de vos choix de cookies', c: 'Non requis, ils sont indispensables' },
+            { a: 'Mesure d’audience', b: 'Compter les visites et comprendre comment le site est utilisé, pour l’améliorer', c: 'Requis' },
+            { a: 'Personnalisation et publicité', b: 'Mesurer l’efficacité de nos publicités et vous proposer des annonces adaptées', c: 'Requis' }
+          ], after: ['La liste détaillée des cookies (nom, émetteur, finalité, durée) : [LISTE_COOKIES].'] },
+          { h: '2. Votre consentement', p: ['À votre première visite, un bandeau vous permet d’accepter, de refuser ou de choisir par catégorie. Refuser est aussi simple qu’accepter, et poursuivre la navigation ne vaut pas accord. Les traceurs soumis à votre accord ont une durée de vie de 13 mois au maximum, puis votre choix vous est redemandé.'] },
+          { h: '3. Modifier ou retirer votre choix', p: ['Vous pouvez changer d’avis à tout moment, avec le panneau ci-dessous ou en rouvrant le bandeau cookies. Le retrait de votre accord vaut pour l’avenir.'], consent: true, after: ['Vous pouvez aussi bloquer ou supprimer les cookies dans les réglages de votre navigateur. Sans les cookies strictement nécessaires, le panier et le paiement ne peuvent pas fonctionner.'] }
+        ]
+      },
+      coordonnees: {
+        title: 'Coordonnées',
+        intro: 'Toutes les façons de nous joindre, et les informations légales de l’entreprise.',
+        arts: [
+          { h: 'Nous contacter', p: [], rows: [
+            { k: 'E-mail', v: MAIL, href: 'mailto:' + MAIL },
+            { k: 'Téléphone', v: TEL, href: 'tel:+33781233628' },
+            { k: 'Horaires', v: HORAIRES },
+            { k: 'Délai de réponse', v: '[DELAI_REPONSE]' },
+            { k: 'Adresse postale', v: ADRESSE }
+          ], after: ['Pour un retour, écrivez-nous d’abord : l’adresse de retour vous est indiquée par e-mail et peut différer de l’adresse postale.'], jumpHref: 'AideV2.dc.html#contact', jumpLabel: 'Nous écrire depuis la page Aide' },
+          { h: 'L’entreprise', p: [], rows: [
+            { k: 'Éditeur', v: EDITEUR },
+            { k: 'SIREN', v: '109 561 860' },
+            { k: 'SIRET', v: '109 561 860 00015' },
+            { k: 'Code APE', v: '47.91A' },
+            { k: 'Immatriculation', v: 'RNE (Registre national des entreprises)' },
+            { k: 'TVA', v: TVA },
+            { k: 'Directeur de la publication', v: 'Raji Rahoui' },
+            { k: 'Médiateur de la consommation', v: '[MEDIATEUR_NOM_ET_SITE]' }
+          ] },
+          { h: 'Hébergeur', p: [HEBERGEUR + '.'] }
+        ]
+      }
+    };
+
+    const LABELS = { mentions: 'Mentions légales', cgv: 'Conditions générales de vente', livraison: 'Livraison', retours: 'Retours et remboursements', confidentialite: 'Politique de confidentialité', cookies: 'Cookies', coordonnees: 'Coordonnées' };
+    const idx = Math.max(0, this.KEYS.indexOf(s.sec));
+    const goTo = (k) => () => { this.setState({ sec: k }); try { const el = document.getElementById('doc'); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} };
+    const raw = DOCS[this.KEYS[idx]];
+    const arts = raw.arts.map((a) => ({
+      h: a.h,
+      p: a.p || [],
+      after: a.after || [],
+      hasDelai: !!a.delai,
+      hasRows: !!(a.rows && a.rows.length),
+      rows: (a.rows || []).map((r) => ({ k: r.k, v: r.v, href: r.href || '', hasHref: !!r.href, noHref: !r.href })),
+      hasItems: !!(a.items && a.items.length),
+      items: a.items || [],
+      hasSteps: !!(a.steps && a.steps.length),
+      steps: a.steps || [],
+      hasT3: !!(a.t3 && a.t3.length),
+      t3: a.t3 || [], t3h1: a.t3h1 || '', t3h2: a.t3h2 || '', t3h3: a.t3h3 || '',
+      hasBox: !!a.box,
+      box: a.box || '', boxTitle: a.boxTitle || '',
+      hasConsent: !!a.consent,
+      hasJumpTo: !!a.jumpTo,
+      jumpGo: a.jumpTo ? goTo(a.jumpTo) : null,
+      hasJumpHref: !!a.jumpHref,
+      jumpHref: a.jumpHref || '',
+      jumpLabel: a.jumpLabel || ''
+    }));
+    const toc = this.KEYS.map((k, i) => {
+      const on = i === idx;
+      return { n: String(i + 1), label: LABELS[k], current: on ? 'page' : 'false', bg: on ? '#2E2620' : 'transparent', ink: on ? '#ffffff' : '#2E2620', numBg: on ? '#F2D3A6' : '#F3E9DC', numInk: on ? '#2E2620' : '#7E5130', pick: goTo(k) };
+    });
+    const go = {};
+    this.KEYS.forEach((k) => { go[k] = goTo(k); });
+    const ckDef = [
+      { id: 'nec', label: 'Strictement nécessaires', sub: 'Toujours actifs, indispensables au panier et au paiement', locked: true },
+      { id: 'aud', label: 'Mesure d’audience', sub: 'Comprendre comment le site est utilisé' },
+      { id: 'pub', label: 'Personnalisation et publicité', sub: 'Mesurer nos publicités et les adapter' }
+    ];
+    const ck = ckDef.map((c) => {
+      const on = c.locked ? true : !!s.ck[c.id];
+      return { label: c.label, sub: c.sub, on, bg: on ? '#3F6B4E' : '#CFC3B4', knob: on ? '25px' : '3px', op: c.locked ? 0.6 : 1, cursor: c.locked ? 'not-allowed' : 'pointer',
+        toggle: c.locked ? () => {} : () => this.setState({ ck: { ...this.state.ck, [c.id]: !this.state.ck[c.id] }, ckSaved: false }) };
+    });
+    return {
+      sec: this.KEYS[idx],
+      onSelect: (e) => this.setState({ sec: e.target.value }),
+      doc: { n: String(idx + 1), title: raw.title, intro: raw.intro, arts },
+      toc, go,
+      hasPrev: idx > 0,
+      hasNext: idx < this.KEYS.length - 1,
+      prevLabel: idx > 0 ? LABELS[this.KEYS[idx - 1]] : '',
+      nextLabel: idx < this.KEYS.length - 1 ? LABELS[this.KEYS[idx + 1]] : '',
+      goPrev: idx > 0 ? goTo(this.KEYS[idx - 1]) : null,
+      goNext: idx < this.KEYS.length - 1 ? goTo(this.KEYS[idx + 1]) : null,
+      ck,
+      ckSaved: s.ckSaved,
+      ckAll: () => this.setState({ ck: { aud: true, pub: true }, ckSaved: true }),
+      ckNone: () => this.setState({ ck: { aud: false, pub: false }, ckSaved: true }),
+      ckSave: () => this.setState({ ckSaved: true }),
+      toast: !!s.toast,
+      toastText: s.toast,
+      print: () => {
+        let ok = false;
+        try { if (window.print) { window.print(); ok = true; } } catch (e) {}
+        clearTimeout(this.tt);
+        this.setState({ toast: ok ? 'Impression de « ' + raw.title + ' »' : 'Impression indisponible dans cet aperçu' });
+        this.tt = setTimeout(() => this.setState({ toast: '' }), 2400);
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

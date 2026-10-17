@@ -1,0 +1,32 @@
+{
+ "gris": {
+  "handle": "arbre-a-chat-184-cm-gris-clair",
+  "id": "gid://shopify/MediaImage/72807239614847",
+  "alt": "Arbre à chat 184 cm gris clair, vue d'ensemble sur fond blanc",
+  "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-184-gris-packshot.webp?v=1791136067"
+ },
+ "anthracite": {
+  "handle": "arbre-a-chat-184-cm-gris-anthracite",
+  "id": "gid://shopify/MediaImage/72807241253247",
+  "alt": "Arbre à chat 184 cm gris anthracite, vue d'ensemble sur fond blanc",
+  "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-184-anthracite-packshot.webp?v=1791136076"
+ },
+ "vert": {
+  "handle": "arbre-a-chat-184-cm-vert",
+  "id": "gid://shopify/MediaImage/72807242006911",
+  "alt": "Arbre à chat 184 cm vert aux plateaux camel, vue d'ensemble sur fond blanc",
+  "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-184-vert-packshot.webp?v=1791136080"
+ },
+ "rose-vert": {
+  "handle": "arbre-a-chat-184-cm-rose-et-vert",
+  "id": "gid://shopify/MediaImage/72807242793343",
+  "alt": "Arbre à chat 184 cm rose et vert anis aux perchoirs en fleur, vue d'ensemble sur fond blanc",
+  "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-184-rose-vert-packshot.webp?v=1791136086"
+ },
+ "rose-bleu": {
+  "handle": "arbre-a-chat-184-cm-rose-et-bleu",
+  "id": "gid://shopify/MediaImage/72807243776383",
+  "alt": "Arbre à chat 184 cm rose et bleu ciel aux perchoirs en fleur, vue d'ensemble sur fond blanc",
+  "url": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-184-rose-bleu-packshot.webp?v=1791136091"
+ }
+}

@@ -23,10 +23,17 @@ import sys
 # Les deux cactus (fiches_cactus.py) ont le meme palier seul hors de paliers.py :
 # ajoutes le 09/10 apres la baisse, ils affichaient 89,90 EUR pour 69,90 encaisses.
 HANDLES = ("ensemble-mural-chat-5-pieces-noir", "ensemble-mural-chat-5-pieces-bois-clair",
-           "griffoir-cactus-chat-83-cm-base-verte", "griffoir-cactus-chat-83-cm-base-jute")
+           "griffoir-cactus-chat-83-cm-base-verte", "griffoir-cactus-chat-83-cm-base-jute",
+           # Les cinq fiches du 13/10 (fiches_nouveaux.py), meme palier seul hors de paliers.py.
+           "hamac-radiateur-chat-beige", "hamac-fenetre-chat-ventouses", "cabane-chat-bois-toit-sisal",
+           "perchoir-mural-chat-incurve", "arbre-a-chat-cactus-143-cm",
+           # Les six coloris A1 184 cm (fiches_a1_coloris.py), passes de 199 a 159 EUR le 14/10.
+           "arbre-a-chat-184-cm-gris-clair", "arbre-a-chat-184-cm-gris-anthracite",
+           "arbre-a-chat-184-cm-vert", "arbre-a-chat-184-cm-rose-et-vert",
+           "arbre-a-chat-184-cm-rose-et-bleu", "arbre-a-chat-184-cm-noir-et-rouge")
 
 Q = """
-query($q: String!) { products(first: 10, query: $q) { nodes {
+query($q: String!) { products(first: 20, query: $q) { nodes {
   id handle variants(first: 2) { nodes { price } }
   paliers: metafield(namespace: "fiche", key: "paliers") { value } } } }"""
 

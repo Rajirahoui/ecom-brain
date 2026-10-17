@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Douce Veillée v2, coffret cocooning</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.9}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.pdp{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:start}
+.gal{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;position:sticky;top:136px}
+.thumbs{display:flex;flex-direction:column;gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.h2{font-size:44px;line-height:1.08;margin:0;font-weight:600}
+.kick{margin:0;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border-radius:999px;font-weight:800;font-size:17px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(46,38,32,.18)}
+.ph{position:relative;overflow:hidden;border-radius:26px;background:#E9DCCB}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.main img{animation:fade .45s ease both;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.main:hover img{transform:scale(1.4)}
+@keyframes fade{from{opacity:0;transform:scale(1.02)}to{opacity:1;transform:none}}
+.acc-body{animation:fade .3s ease both}
+.fmts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.fmt{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:22px;align-items:center;padding:14px;border-radius:30px;text-align:left;color:#2E2620;font-family:inherit;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease}
+.fmt:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(46,38,32,.10)}
+.fmtph{aspect-ratio:4/5;border-radius:20px}
+.pair{display:grid;grid-template-columns:72px repeat(3,minmax(0,1fr));gap:8px;align-items:center}
+.step{display:flex;flex-direction:column;gap:14px;padding-top:22px;border-top:1px solid #E7DDCF}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:#7E5130;color:#fff;font-weight:800;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+.note{width:100%;box-sizing:border-box;min-height:110px;resize:vertical;border:2px solid #E7DDCF;border-radius:18px;padding:14px 16px;font-family:inherit;font-size:16px;line-height:1.5;color:#2E2620;background:#ffffff}
+.note:focus{outline:none;border-color:#7E5130}
+.sticky{display:none}
+@media (prefers-reduced-motion: reduce){.main img,.acc-body{animation:none}.main:hover img{transform:none}.fmt:hover{transform:none}}
+@media (max-width:820px){
+.cn{font-size:16px}
+.wrap{padding:0 20px}
+.pdp{grid-template-columns:minmax(0,1fr);gap:24px}
+.gal{grid-template-columns:minmax(0,1fr);position:static}
+.thumbs{flex-direction:row;order:2;overflow-x:auto}
+.thumbs button{flex:none;width:72px}
+.g2,.g3,.split{grid-template-columns:minmax(0,1fr);gap:22px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.h2{font-size:31px}
+.title{font-size:34px !important}
+.btn{width:100%}
+.main:hover img{transform:none}
+.pad56{padding:28px !important}
+.fmts{grid-template-columns:minmax(0,1fr);gap:16px}
+.fmt{grid-template-columns:minmax(0,1fr);gap:14px;padding:12px;border-radius:26px}
+.fmt:hover{transform:none}
+.fmtph{aspect-ratio:16/11}
+.pair{grid-template-columns:60px repeat(3,minmax(0,1fr));gap:6px}
+.sticky{display:flex;position:sticky;bottom:0;z-index:30}
+}
+</style>
+</helmet>
+<div class="cn" style="background: #FBF7F1; color: #2E2620">
+
+<div style="position: sticky; top: 0; z-index: 40"><dc-import name="EnteteV2" actif="coffrets" panier="{{cart}}" hint-size="100%,118px"></dc-import></div>
+
+<div class="wrap" style="padding-top: 14px; padding-bottom: 18px; font-size: 14px; opacity: .72"><a href="AccueilV2.dc.html">Accueil</a> / Coffrets / {{fmtName}}</div>
+
+<section class="wrap" style="padding-bottom: 64px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="align-self: flex-start; background: #F3E9DC; color: #7E5130; font-weight: 800; font-size: 13px; padding: 7px 14px; border-radius: 999px">Coffrets à composer · Prêts à offrir</span>
+<h1 class="serif title" style="margin: 0; font-size: 52px; line-height: 1.06; font-weight: 600">Les coffrets cocooning</h1>
+<p style="margin: 0; font-size: 18px">Un plaid, une bougie parfumée et des chaussettes douillettes, dans une boîte prête à offrir. Choisissez d'abord le format, puis composez-le en dessous.</p>
+</div>
+<div class="fmts" role="radiogroup" aria-label="Format du coffret">
+<sc-for list="{{formats}}" as="f" hint-placeholder-count="2">
+<button role="radio" aria-checked="{{f.on}}" onClick="{{f.pick}}" class="fmt" style="border: 2px solid {{f.ring}}; background: {{f.bg}}">
+<span class="ph fmtph" style="display: block"><img src="{{f.img}}" alt="{{f.alt}}"><span style="position: absolute; top: 12px; left: 12px; background: rgba(255,255,255,.94); color: #7E5130; font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px">{{f.tag}}</span></span>
+<span style="display: flex; flex-direction: column; gap: 14px; padding: 4px 6px 6px; min-width: 0">
+<span style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px"><strong class="serif" style="font-size: 27px; line-height: 1.12; font-weight: 600">{{f.name}}</strong><span style="flex: none; margin-top: 4px; width: 24px; height: 24px; border-radius: 50%; border: 2px solid #7E5130; box-sizing: border-box; background: {{f.dotBg}}; box-shadow: inset 0 0 0 4px {{f.dotRing}}"></span></span>
+<span style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{f.lines}}" as="l" hint-placeholder-count="3">
+<span style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><span style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #F3E9DC; color: #7E5130; display: inline-flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{{l}}</span>
+</sc-for>
+</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid #EFE6DA"><span style="display: flex; align-items: baseline; gap: 8px"><span class="serif" style="font-size: 26px; font-weight: 600">{{f.price}}</span><span style="font-size: 13px; opacity: .7">TTC</span></span><span style="font-size: 14px; font-weight: 800; padding: 8px 16px; border-radius: 999px; background: {{f.ctaBg}}; color: {{f.ctaInk}}">{{f.cta}}</span></span>
+</span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<section id="composer" class="wrap pdp" style="padding-bottom: 88px">
+<div class="gal">
+<div class="thumbs">
+<sc-for list="{{views}}" as="v" hint-placeholder-count="4">
+<button aria-label="Voir : {{v.label}}" aria-pressed="{{v.on}}" onClick="{{v.pick}}" class="ph" style="aspect-ratio: 1 / 1; border-radius: 16px; border: 0; padding: 0; cursor: pointer; box-shadow: 0 0 0 2px {{v.ring}}; opacity: {{v.op}}; transition: opacity .2s ease"><img src="{{v.img}}" alt=""></button>
+</sc-for>
+</div>
+<div class="ph main" style="aspect-ratio: 4 / 5; cursor: zoom-in">
+<img src="{{mainImg}}" alt="{{mainAlt}}">
+<span style="position: absolute; bottom: 16px; left: 16px; right: 16px; display: flex"><span style="background: rgba(255,255,255,.94); font-size: 13px; font-weight: 800; padding: 8px 14px; border-radius: 999px; color: #7E5130">{{badge}}</span></span>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p class="kick" style="color: #7E5130">Composer votre coffret</p>
+<h2 class="serif" style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 600">{{fmtName}}</h2>
+<div role="radiogroup" aria-label="Format du coffret" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 6px; background: #F3E9DC; border-radius: 999px">
+<sc-for list="{{formats}}" as="f" hint-placeholder-count="2">
+<button role="radio" aria-checked="{{f.on}}" onClick="{{f.pick}}" style="min-height: 46px; border-radius: 999px; border: 0; background: {{f.segBg}}; box-shadow: {{f.segShadow}}; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; transition: background .2s ease">{{f.short}}</button>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 16px; opacity: .85">{{fmtIntro}}</p>
+</div>
+
+<div class="step">
+<strong style="display: flex; align-items: center; gap: 12px; font-size: 18px"><span class="num">1</span>Le plaid</strong>
+<sc-if value="{{isSolo}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 10px" role="radiogroup" aria-label="Plaid du coffret">
+<sc-for list="{{plaids}}" as="p" hint-placeholder-count="3">
+<button role="radio" aria-checked="{{p.on}}" onClick="{{p.pick}}" style="text-align: left; padding: 10px; border-radius: 20px; border: 2px solid {{p.ring}}; background: {{p.bg}}; color: #2E2620; font-family: inherit; cursor: pointer; display: flex; gap: 12px; align-items: center; transition: background .2s ease, border-color .2s ease">
+<span class="ph" style="flex: none; width: 60px; height: 60px; border-radius: 14px"><img src="{{p.thumb}}" alt=""></span>
+<span style="flex: 1; display: flex; flex-direction: column; line-height: 1.3; min-width: 0"><strong style="font-size: 16px">{{p.name}}</strong><span style="font-size: 13px; opacity: .75">{{p.sub}}</span></span>
+<span style="flex: none; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #7E5130; box-sizing: border-box; background: {{p.dotBg}}; box-shadow: inset 0 0 0 4px {{p.dotRing}}"></span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{isFam}}" hint-placeholder-val="{{ false }}">
+<div style="padding: 10px; border-radius: 20px; border: 2px solid #7E5130; background: #ffffff; display: flex; gap: 12px; align-items: center">
+<span class="ph" style="flex: none; width: 60px; height: 60px; border-radius: 14px"><img src="{{img.famille}}" alt=""></span>
+<span style="flex: 1; display: flex; flex-direction: column; line-height: 1.3; min-width: 0"><strong style="font-size: 16px">Un grand plaid</strong><span style="font-size: 13px; opacity: .75">[à définir après sourcing] : le plaid du coffret famille, pour se glisser à plusieurs dessous.</span></span>
+</div>
+</sc-if>
+</div>
+
+<div class="step">
+<strong style="display: flex; align-items: center; gap: 12px; font-size: 18px"><span class="num">2</span>Coloris : <span style="font-weight: 600">{{color.name}}</span></strong>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<sc-for list="{{colors}}" as="c" hint-placeholder-count="4">
+<button aria-label="Coloris {{c.name}}" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="width: 50px; height: 50px; border-radius: 50%; background: {{c.fill}}; border: 2px solid {{c.ring}}; box-shadow: inset 0 0 0 4px #FBF7F1; cursor: pointer; transition: transform .15s ease; transform: {{c.scale}}"></button>
+</sc-for>
+</div>
+</div>
+
+<div class="step">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><strong style="display: flex; align-items: center; gap: 12px; font-size: 18px"><span class="num">3</span>Taille : <span style="font-weight: 600">{{sizeLabel}}</span></strong><a href="GuideV2.dc.html" style="font-size: 14px; font-weight: 800; color: #7E5130; text-decoration: underline; text-underline-offset: 3px">Guide des tailles</a></div>
+<sc-if value="{{hasSizes}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<sc-for list="{{sizes}}" as="z" hint-placeholder-count="2">
+<button onClick="{{z.pick}}" aria-pressed="{{z.on}}" style="min-height: 72px; padding: 10px 14px; border-radius: 18px; border: 2px solid {{z.ring}}; background: {{z.bg}}; color: #2E2620; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: left; transition: background .2s ease, border-color .2s ease"><strong style="font-size: 15px">{{z.dim}}</strong><span style="font-size: 12px; opacity: .75">{{z.use}}</span></button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{fixedSize}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; min-height: 64px; padding: 10px 16px; border-radius: 18px; border: 2px solid #2E2620; background: #F3E9DC; box-sizing: border-box"><strong style="font-size: 15px">{{sizeLabel}}</strong><span style="font-size: 13px; opacity: .75">{{fixedSub}}</span></div>
+</sc-if>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: center; background: #ffffff; border: 1px solid #EFE6DA; border-radius: 18px; padding: 14px 16px">
+<span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #F3E9DC; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h10v9a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z"></path><path d="M12 11V9"></path><path d="M12 3c1.4 1.8 2 2.8 2 3.8a2 2 0 0 1-4 0c0-1 .6-2 2-3.8z"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column; line-height: 1.35; min-width: 0"><strong style="font-size: 15px">Bougie parfumée en verre épais, avec couvercle</strong><span style="font-size: 13px; opacity: .75">Parfum : [parfum : donnée fabricant] · Poids : [poids fabricant]</span></span>
+<span style="flex: none; background: #E4EFE6; color: #3F6B4E; font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px">Incluse</span>
+</div>
+
+<div class="step">
+<strong style="display: flex; align-items: center; gap: 12px; font-size: 18px"><span class="num">4</span>{{sockTitle}}</strong>
+<sc-if value="{{isSolo}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div role="radiogroup" aria-label="Pointure des chaussettes" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{socks}}" as="k" hint-placeholder-count="2">
+<button role="radio" aria-checked="{{k.on}}" onClick="{{k.pick}}" style="min-height: 48px; border-radius: 999px; border: 2px solid {{k.ring}}; background: {{k.bg}}; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; transition: background .2s ease, border-color .2s ease">{{k.label}}</button>
+</sc-for>
+</div>
+<span style="font-size: 13px; opacity: .75">Une paire antidérapante, incluse. Matière : [donnée fabricant]</span>
+</div>
+</sc-if>
+<sc-if value="{{isFam}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{pairs}}" as="pr" hint-placeholder-count="4">
+<div class="pair" role="radiogroup" aria-label="{{pr.label}}">
+<span style="font-size: 14px; font-weight: 800">{{pr.label}}</span>
+<sc-for list="{{pr.opts}}" as="o" hint-placeholder-count="3">
+<button role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="min-height: 46px; padding: 0 4px; border-radius: 999px; border: 2px solid {{o.ring}}; background: {{o.bg}}; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 14px; cursor: pointer; transition: background .2s ease, border-color .2s ease">{{o.label}}</button>
+</sc-for>
+</div>
+</sc-for>
+<span style="font-size: 13px; opacity: .75">Quatre paires antidérapantes, incluses. Pointures enfant : [pointures enfant fournisseur]. Matière : [donnée fabricant]</span>
+</div>
+</sc-if>
+</div>
+
+<div class="step">
+<button onClick="{{toggleWord}}" aria-pressed="{{word}}" style="display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; min-height: 58px; padding: 0; background: transparent; border: 0; font-family: inherit; color: #2E2620; cursor: pointer; text-align: left">
+<span style="display: flex; align-items: center; gap: 12px"><span class="num">5</span><span style="display: flex; flex-direction: column; line-height: 1.3"><strong style="font-size: 17px">Ajouter une carte message</strong><span style="font-size: 13px; opacity: .75">En option, glissée dans la boîte. [à confirmer fournisseur]</span></span></span>
+<span style="flex: none; width: 52px; height: 30px; border-radius: 999px; background: {{switchBg}}; position: relative; transition: background .2s ease"><span style="position: absolute; top: 3px; left: {{knobLeft}}; width: 24px; height: 24px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,.2); transition: left .2s ease"></span></span>
+</button>
+<sc-if value="{{word}}" hint-placeholder-val="{{ false }}">
+<div class="acc-body" style="display: flex; flex-direction: column; gap: 6px">
+<label for="petit-mot" style="font-size: 14px; font-weight: 700">Votre message</label>
+<textarea id="petit-mot" class="note" maxLength="200" value="{{note}}" onChange="{{onNote}}" onInput="{{onNote}}" placeholder="Pour de longues soirées au chaud. Bon hiver !"></textarea>
+<span aria-live="polite" style="align-self: flex-end; font-size: 13px; font-weight: 700; color: {{countInk}}">{{noteCount}} / 200</span>
+</div>
+</sc-if>
+</div>
+
+<div style="background: #F3E9DC; border-radius: 26px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<strong class="serif" style="font-size: 22px; font-weight: 600">Votre coffret</strong>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{recap}}" as="r" hint-placeholder-count="5">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #E7DDCF; font-size: 15px"><span style="opacity: .75">{{r.label}}</span><strong style="text-align: right">{{r.value}}</strong></div>
+</sc-for>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap"><span style="display: flex; align-items: baseline; gap: 10px"><span class="serif" style="font-size: 36px; font-weight: 600">{{price}}</span><span style="font-size: 14px; opacity: .7">TTC</span></span><span style="font-size: 13px; opacity: .75">Le prix suit le format choisi.</span></div>
+<button class="btn" onClick="{{addCart}}" style="width: 100%; background: {{atcBg}}; color: #ffffff">
+<sc-if value="{{added}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></sc-if>{{atcLabel}}</button>
+<span style="font-size: 13px; opacity: .8; text-align: center">Livraison en [DELAI_TOTAL] jours ouvrés · Retours sous 14 jours</span>
+</div>
+</div>
+</section>
+
+<section style="background: #F3E9DC">
+<div class="wrap" style="padding-top: 80px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="kick" style="color: #7E5130">Le contenu · {{fmtName}}</p><h2 class="serif h2">Ce qu'il y a dans la boîte</h2></div>
+<div class="g3">
+<div style="background: #ffffff; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 14px">
+<div class="ph" style="aspect-ratio: 4 / 3; border-radius: 18px"><img src="{{plaidImg}}" alt="{{plaidAlt}}"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 8px 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Le plaid</strong><span style="font-size: 15px">{{plaidLine}}</span><span style="font-size: 14px; opacity: .75">Matière : [donnée fabricant]</span></div>
+</div>
+<div style="background: #ffffff; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 4 / 3; border-radius: 18px; background: #FBF7F1; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h10v9a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z"></path><path d="M7 15h10"></path><path d="M12 11V9"></path><path d="M12 3c1.4 1.8 2 2.8 2 3.8a2 2 0 0 1-4 0c0-1 .6-2 2-3.8z"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 8px 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">La bougie parfumée</strong><span style="font-size: 15px">En verre épais, avec son couvercle.</span><span style="font-size: 14px; opacity: .75">Parfum : [parfum : donnée fabricant] · Poids : [poids fabricant]</span></div>
+</div>
+<div style="background: #ffffff; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 4 / 3; border-radius: 18px; background: #FBF7F1; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v9l3.5 3.5a2.5 2.5 0 0 1-3.5 3.5L9 13.5z"></path><path d="M9 7h6M9 10h6"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 8px 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">{{sockBoxTitle}}</strong><span style="font-size: 15px">{{sockBoxLine}}</span><span style="font-size: 14px; opacity: .75">Antidérapantes. Matière : [donnée fabricant]</span></div>
+</div>
+</div>
+<div style="display: flex; gap: 14px; align-items: center; background: rgba(255,255,255,.6); border: 1px dashed #D9CBB8; border-radius: 20px; padding: 14px 18px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #ffffff; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M14 6l4 4"></path></svg></span>
+<span style="font-size: 15px; line-height: 1.45"><strong>Et une carte message, si disponible.</strong> Votre mot, glissé dans la boîte. [à confirmer fournisseur]</span>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 88px; padding-bottom: 24px">
+<div class="split" style="align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p class="kick" style="color: #7E5130">Notre choix</p>
+<h2 class="serif h2">Pourquoi pas de gadget</h2>
+<p style="margin: 0; font-size: 18px; max-width: 520px">Nous avons choisi trois pièces utiles plutôt que dix objets de remplissage. Pas de bibelot glissé pour faire nombre : chaque pièce de la boîte sert, soir après soir.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{why}}" as="w" hint-placeholder-count="3">
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #EFE6DA; border-radius: 22px; padding: 16px 18px">
+<span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #F3E9DC; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{w.icon}}"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.4"><strong style="font-size: 17px">{{w.title}}</strong><span style="font-size: 15px; opacity: .82">{{w.sub}}</span></span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 88px; padding-bottom: 24px">
+<div class="split" style="background: #2E2620; color: #F7EFE4; border-radius: 34px; overflow: hidden; gap: 0">
+<div class="ph" style="border-radius: 0; min-height: 520px; height: 100%">
+<img src="{{fmtImg}}" alt="{{fmtAlt}}">
+</div>
+<div class="pad56" style="padding: 56px; display: flex; flex-direction: column; gap: 20px">
+<p class="kick" style="color: #F2D3A6">Bien emballé</p>
+<h2 class="serif h2">Une boîte cadeau unie, protégée pour le voyage</h2>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{gift}}" as="g" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<span style="flex: none; width: 42px; height: 42px; border-radius: 14px; background: rgba(242,211,166,.16); color: #F2D3A6; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{g.icon}}"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.4"><strong style="font-size: 17px">{{g.title}}</strong><span style="font-size: 15px; opacity: .82">{{g.sub}}</span></span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 88px; padding-bottom: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 32px"><p class="kick" style="color: #7E5130">Livraison</p><h2 class="serif h2">Quand arrive-t-il ?</h2><p style="margin: 0; font-size: 18px; max-width: 640px">Le délai se lit en deux temps : la préparation chez nous, puis le transport jusqu'à la porte.</p></div>
+<div class="g3">
+<div style="background: #ffffff; border: 1px solid #EFE6DA; border-radius: 26px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 16px; background: #F3E9DC; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg></span>
+<span style="font-size: 13px; font-weight: 800; color: #7E5130">Étape 1</span>
+<strong class="serif" style="font-size: 23px; font-weight: 600; margin-top: -6px">Préparation</strong>
+<span style="font-size: 15px">[DELAI_PREPARATION] jours ouvrés pour composer et emballer le coffret.</span>
+</div>
+<div style="background: #ffffff; border: 1px solid #EFE6DA; border-radius: 26px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 16px; background: #F3E9DC; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg></span>
+<span style="font-size: 13px; font-weight: 800; color: #7E5130">Étape 2</span>
+<strong class="serif" style="font-size: 23px; font-weight: 600; margin-top: -6px">Acheminement</strong>
+<span style="font-size: 15px">[DELAI_ACHEMINEMENT] jours ouvrés de transport. Frais de port : [FRAIS_PORT].</span>
+</div>
+<div style="background: #2E2620; color: #F7EFE4; border-radius: 26px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 16px; background: rgba(242,211,166,.16); color: #F2D3A6; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg></span>
+<span style="font-size: 13px; font-weight: 800; color: #F2D3A6">Au total</span>
+<strong class="serif" style="font-size: 23px; font-weight: 600; margin-top: -6px">[DELAI_TOTAL] jours ouvrés</strong>
+<span style="font-size: 15px; opacity: .85">De la commande à la livraison. Pays livrés : [PAYS_LIVRES].</span>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 88px; padding-bottom: 96px">
+<div class="split" style="align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px"><p class="kick" style="color: #7E5130">Questions sur le coffret</p><h2 class="serif h2">On vous répond</h2><p style="margin: 0; font-size: 18px">Une autre question ? Écrivez-nous, une vraie personne vous répond.</p><a class="btn" href="AideV2.dc.html" style="align-self: flex-start; background: transparent; color: #2E2620; border: 2px solid #2E2620; margin-top: 6px">Nous écrire</a></div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #E7DDCF">
+<sc-for list="{{faq}}" as="f" hint-placeholder-count="8">
+<div style="border-bottom: 1px solid #E7DDCF">
+<button onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; min-height: 64px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: transparent; border: 0; font-family: inherit; font-size: 17px; font-weight: 800; color: #2E2620; cursor: pointer; padding: 0; text-align: left">{{f.q}}<span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: {{f.signBg}}; color: {{f.signInk}}; display: flex; align-items: center; justify-content: center; font-size: 20px; transition: background .2s ease">{{f.sign}}</span></button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><p class="acc-body" style="margin: 0 0 20px; font-size: 16px; opacity: .85; max-width: 560px">{{f.a}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<footer style="background: #2E2620; color: #F7EFE4">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 12px"><span class="serif" style="font-size: 27px; font-weight: 600">Douce Veillée</span><span style="font-size: 15px; opacity: .8">Des plaids tout doux pour les soirées d'hiver en famille.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Boutique</strong><a href="CollectionCanapeV2.dc.html">Plaid pour canapé</a><a href="CollectionLitV2.dc.html">Plaid pour lit et grands formats</a><a href="FichePetitNuageV2.dc.html">Plaid enfant</a><a href="CoffretV2.dc.html">Coffrets</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Aide</strong><a href="GuideV2.dc.html">Guide des tailles</a><a href="AideV2.dc.html">Livraison</a><a href="AideV2.dc.html">Retours</a><a href="AideV2.dc.html">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Informations</strong><a href="LegalV2.dc.html">Mentions légales</a><a href="LegalV2.dc.html">CGV</a><a href="LegalV2.dc.html">Confidentialité</a></div>
+</div>
+<span style="font-size: 13px; opacity: .65">© Douce Veillée. Prix TTC. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<div class="sticky" style="background: rgba(251,247,241,.96); border-top: 1px solid #E7DDCF; padding: 10px 14px; gap: 10px; align-items: center; backdrop-filter: blur(10px)">
+<div class="ph" style="flex: none; width: 48px; height: 48px; border-radius: 12px"><img src="{{fmtImg}}" alt=""></div>
+<div style="flex: 1; display: flex; flex-direction: column; line-height: 1.25; min-width: 0"><strong style="font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{fmtName}}</strong><span style="font-size: 13px; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{price}} · {{plaidShort}}</span></div>
+<button class="btn" onClick="{{addCart}}" style="width: auto; min-height: 48px; padding: 0 18px; font-size: 15px; background: {{atcBg}}; color: #fff">{{atcShort}}</button>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6330}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { fmt: 'solo', plaid: 0, color: 0, size: 1, sock: 0, fam: [0, 1, 2, 2], word: false, note: '', view: 0, cart: 0, added: false, open: 'difference' }; }
+  componentWillUnmount() { clearTimeout(this.tt); }
+  renderVals() {
+    const IMG = { gm: '/_blob/187a762f3c8d9c540a1144fb3772fad5', creme: '/_blob/4257cd29b1ee9a1c61e7fd6de24d2d5d', gris: '/_blob/0afdd21eef87640a29dceeae8c174772', sapin: '/_blob/2b74dbef293a18d767122ef152573e82', macro: '/_blob/650f6076a1ce1575ac0a2dff5d4c5d85', plie: '/_blob/1ce6c56839a32c75f9415f53a5ec35fd', coffret: '/_blob/2a58fe472517a103f2ffc0cfd4146fea', famille: '/_blob/44770ef5d5ca0d5706664888cf12029b', fourrure: '/_blob/9611adaad1f539efae89973ea2d72875', sherpa: '/_blob/3d535f5deb2f94a9664396a2fb1d631a' };
+    const s = this.state;
+    const isFam = s.fmt === 'famille';
+    const FORMATS = [
+      { id: 'solo', name: 'Coffret Soirée', short: 'Soirée', tag: 'Pour une personne', img: IMG.coffret,
+        alt: 'Coffret kraft ouvert avec un plaid grosse maille caramel, une bougie en verre et des chaussettes tricotées',
+        intro: 'Un plaid au choix, une bougie parfumée et une paire de chaussettes douillettes.',
+        lines: ['Un plaid au choix : Veillée, Flocon ou Cocon', 'Une bougie parfumée en verre, avec couvercle', 'Une paire de chaussettes douillettes antidérapantes'], price: '79 €' },
+      { id: 'famille', name: 'Coffret Veillée en famille', short: 'Famille', tag: 'Pour toute la famille', img: IMG.famille,
+        alt: 'Coffret kraft ouvert avec un grand plaid, une bougie en verre et quatre paires de chaussettes tricotées',
+        intro: 'Un grand plaid [à définir après sourcing], une bougie parfumée et quatre paires de chaussettes, une pointure par paire.',
+        lines: ['Un grand plaid : [à définir après sourcing]', 'Une bougie parfumée en verre, avec couvercle', 'Quatre paires de chaussettes, pointure au choix'], price: '[PRIX] €' }
+    ];
+    const F = isFam ? FORMATS[1] : FORMATS[0];
+    const VEILLEE_COLORS = [
+      { name: 'Caramel', fill: '#B9784A', img: IMG.gm, shot: 'Caramel' },
+      { name: 'Crème', fill: '#F1E8DA', img: IMG.creme, shot: 'Crème' },
+      { name: 'Gris perle', fill: '#C8CCD2', img: IMG.gris, shot: 'Gris perle' },
+      { name: 'Vert sapin', fill: '#2F5544', img: IMG.sapin, shot: 'Vert sapin' }
+    ];
+    const PLAIDS = [
+      { name: 'Plaid grosse maille Veillée', full: 'Plaid grosse maille Veillée', sub: 'Tricot épais, 127 × 172 cm', thumb: IMG.gm, scene: 'drapé sur un canapé en lin',
+        colors: VEILLEE_COLORS, dim: '127 × 172 cm', sizes: null },
+      { name: 'Plaid fausse fourrure Flocon', full: 'Plaid fausse fourrure Flocon', sub: 'Poils longs, 150 × 200 cm', thumb: IMG.fourrure, scene: 'posé sur un fauteuil', dim: '150 × 200 cm',
+        colors: [
+          { name: 'Crème', fill: '#F1E8DA', img: IMG.fourrure, shot: 'Crème' },
+          { name: 'Gris perle', fill: '#C8CCD2', img: IMG.fourrure, shot: 'Crème' }
+        ], sizes: null },
+      { name: 'Plaid sherpa Cocon', full: 'Plaid sherpa Cocon', sub: 'Double face bouclette, 100 × 120 cm', thumb: IMG.sherpa, scene: 'au pied du lit', dim: '100 × 120 cm',
+        colors: [
+          { name: 'Camel', fill: '#C9A27C', img: IMG.sherpa, shot: 'Camel' },
+          { name: 'Crème', fill: '#F1E8DA', img: IMG.sherpa, shot: 'Camel' }
+        ], sizes: null }
+    ];
+    // Veillée n'existe pas en grand format livrable : le grand plaid du coffret famille reste à sourcer.
+    const FAM_PLAID = { name: 'Grand plaid', full: 'Grand plaid', thumb: IMG.famille, scene: 'dans le coffret famille', colors: [{ name: '[à définir après sourcing]', fill: '#E7DDCF', img: IMG.famille, shot: '[à définir après sourcing]' }], dim: '[à définir après sourcing]', sizes: null };
+    const P = isFam ? FAM_PLAID : PLAIDS[Math.min(s.plaid, PLAIDS.length - 1)];
+    const c = P.colors[Math.min(s.color, P.colors.length - 1)];
+    const hasSizes = !isFam && !!P.sizes;
+    const sizeLabel = P.sizes ? P.sizes[Math.min(s.size, P.sizes.length - 1)].dim : P.dim;
+    const fixedSub = isFam ? 'Le grand plaid du coffret famille' : 'Taille unique de ce plaid';
+    const plaidLine = isFam ? 'Grand plaid : [à définir après sourcing]' : P.full + ', ' + c.name + ', ' + sizeLabel;
+    const plaidAlt = isFam ? F.alt : P.full + ' coloris ' + c.shot + ', ' + P.scene;
+    const SOCKS = ['36-40', '41-45'];
+    const FAM_SOCKS = ['36-40', '41-45', 'Enfant'];
+    const famLabels = s.fam.map((k) => FAM_SOCKS[k]);
+    const viewList = [
+      { label: 'Le coffret', img: F.img, alt: F.alt, badge: F.name + ', ouvert' },
+      { label: 'Le plaid choisi', img: c.img, alt: plaidAlt, badge: isFam ? F.name + ' · grand plaid [à définir après sourcing]' : P.name + ' · photo du coloris ' + c.shot },
+      { label: 'Les mailles de près', img: IMG.macro, alt: 'Gros plan sur les mailles épaisses du plaid grosse maille Veillée', badge: 'Mailles du plaid Veillée, de près' },
+      { label: 'Plaids pliés', img: IMG.plie, alt: 'Pile de plaids Veillée pliés dans plusieurs coloris', badge: 'Plaids Veillée, pliés' }
+    ];
+    const v = viewList[Math.min(s.view, viewList.length - 1)];
+    const views = viewList.map((x, i) => ({ ...x, on: s.view === i, ring: s.view === i ? '#2E2620' : 'transparent', op: s.view === i ? 1 : 0.7, pick: () => this.setState({ view: i }) }));
+    const formats = FORMATS.map((f) => {
+      const on = f.id === F.id;
+      return { ...f, on,
+        ring: on ? '#7E5130' : '#E7DDCF', bg: on ? '#ffffff' : 'rgba(255,255,255,.55)',
+        dotBg: on ? '#7E5130' : 'transparent', dotRing: on ? '#ffffff' : 'transparent',
+        cta: on ? 'Format choisi' : 'Choisir ce format', ctaBg: on ? '#2E2620' : '#F3E9DC', ctaInk: on ? '#ffffff' : '#7E5130',
+        segBg: on ? '#ffffff' : 'transparent', segShadow: on ? '0 2px 8px rgba(46,38,32,.12)' : 'none',
+        pick: () => this.setState({ fmt: f.id, plaid: 0, view: 0 }) };
+    });
+    const plaids = PLAIDS.map((p, i) => ({ name: p.name, sub: p.sub, thumb: p.thumb, on: s.plaid === i, ring: s.plaid === i ? '#7E5130' : '#E7DDCF', bg: s.plaid === i ? '#ffffff' : 'rgba(255,255,255,.55)', dotBg: s.plaid === i ? '#7E5130' : 'transparent', dotRing: s.plaid === i ? '#ffffff' : 'transparent', pick: () => this.setState({ plaid: i, color: 0, size: 1, view: 1 }) }));
+    const colors = P.colors.map((x, i) => ({ ...x, on: c === x, ring: c === x ? '#2E2620' : 'rgba(46,38,32,.15)', scale: c === x ? 'scale(1.08)' : 'none', pick: () => this.setState({ color: i, view: 1 }) }));
+    const sizes = (hasSizes ? P.sizes : []).map((z, i) => ({ ...z, on: s.size === i, ring: s.size === i ? '#2E2620' : '#E7DDCF', bg: s.size === i ? '#F3E9DC' : '#ffffff', pick: () => this.setState({ size: i }) }));
+    const socks = SOCKS.map((k, i) => ({ label: k, on: s.sock === i, ring: s.sock === i ? '#2E2620' : '#E7DDCF', bg: s.sock === i ? '#F3E9DC' : '#ffffff', pick: () => this.setState({ sock: i }) }));
+    const pairs = s.fam.map((sel, pi) => ({
+      label: 'Paire ' + (pi + 1),
+      opts: FAM_SOCKS.map((k, oi) => ({ label: k, on: sel === oi, ring: sel === oi ? '#2E2620' : '#E7DDCF', bg: sel === oi ? '#F3E9DC' : '#ffffff',
+        pick: () => { const fam = this.state.fam.slice(); fam[pi] = oi; this.setState({ fam }); } }))
+    }));
+    const sockValue = isFam ? famLabels.join(', ') : 'Pointure ' + SOCKS[Math.min(s.sock, SOCKS.length - 1)];
+    const note = s.note;
+    const excerpt = note.length > 36 ? note.slice(0, 36).trim() + '…' : note;
+    const recap = [
+      { label: 'Format', value: F.name },
+      { label: 'Plaid', value: plaidLine },
+      { label: 'Bougie parfumée', value: 'Incluse' },
+      { label: isFam ? 'Chaussettes, 4 paires' : 'Chaussettes, 1 paire', value: sockValue },
+      { label: 'Carte message', value: s.word ? (note ? '« ' + excerpt + ' »' : 'À écrire ci-dessus') : 'Sans' }
+    ];
+    const faqData = [
+      { id: 'difference', q: 'Quelle différence entre Soirée et Famille ?', a: 'Le Coffret Soirée, à 79 €, réunit un plaid au choix (Veillée en 127 × 172 cm, Flocon en 150 × 200 cm ou Cocon en 100 × 120 cm), une bougie parfumée et une paire de chaussettes douillettes. Le Coffret Veillée en famille réunit un grand plaid [à définir après sourcing], la même bougie et quatre paires de chaussettes, avec une pointure au choix pour chaque paire. Son prix : [PRIX] €.' },
+      { id: 'idees', q: 'Quel cadeau cocooning offrir à une femme ?', a: 'Pensez à ses soirées : un film sous un plaid, un livre au lit, une bougie allumée sur la table basse. Le Coffret Soirée réunit ces trois gestes : un plaid tout doux à choisir en grosse maille, en fausse fourrure ou en sherpa, une bougie parfumée et une paire de chaussettes antidérapantes, dans une boîte prête à offrir.' },
+      { id: 'choisir', q: 'Quel plaid choisir pour l’offrir ?', a: 'Le plaid grosse maille Veillée pour qui aime un plaid qui se voit sur le canapé, le plaid fausse fourrure Flocon pour se pelotonner dans un fauteuil, le plaid sherpa Cocon pour lire au lit. En cas de doute sur la couleur, le crème se marie avec presque tous les intérieurs.' },
+      { id: 'parfum', q: 'Quel est le parfum de la bougie ?', a: 'Parfum : [parfum : donnée fabricant]. Poids : [poids fabricant]. Les allergènes et les précautions d’usage figurent sur l’étiquette de la bougie : [donnée fabricant].' },
+      { id: 'direct', q: 'Puis-je l’envoyer directement à la personne ?', a: 'Oui : à la commande, indiquez son nom et son adresse comme adresse de livraison. Le coffret part emballé, avec votre carte message si vous en avez écrit une et si l’option est disponible. [à confirmer : facture sans prix dans le colis]' },
+      { id: 'changer', q: 'Puis-je changer un élément ?', a: 'Le format, le plaid, son coloris et les pointures des chaussettes se choisissent ci-dessus. La bougie est la même dans les deux formats. Pour un autre changement, écrivez-nous avant l’expédition : [à confirmer : remplacements possibles avec le fournisseur].' },
+      { id: 'delai', q: 'Quand le coffret arrive-t-il ?', a: 'Préparation : [DELAI_PREPARATION] jours ouvrés. Acheminement : [DELAI_ACHEMINEMENT] jours ouvrés. Soit [DELAI_TOTAL] jours ouvrés au total. Pour un cadeau à date fixe, commandez en tenant compte de ce délai.' },
+      { id: 'retour', q: 'Et si le coffret ne convient pas ?', a: 'Vous avez 14 jours après réception pour nous le retourner, avec le plaid, la bougie et les chaussettes dans leur état d’origine. Les conditions de retour du coffret sont détaillées dans nos CGV : [à préciser : retour du coffret complet ou d’un seul élément].' }
+    ];
+    const faq = faqData.map((f) => {
+      const open = s.open === f.id;
+      return { ...f, open, sign: open ? '−' : '+', signBg: open ? '#2E2620' : '#F3E9DC', signInk: open ? '#fff' : '#7E5130', toggle: () => this.setState({ open: open ? '' : f.id }) };
+    });
+    const addCart = () => {
+      clearTimeout(this.tt);
+      this.setState({ cart: this.state.cart + 1, added: true });
+      this.tt = setTimeout(() => this.setState({ added: false }), 2200);
+    };
+    return {
+      img: IMG, views, formats, plaids, colors, sizes, socks, pairs, recap, faq,
+      isSolo: !isFam, isFam,
+      fmtName: F.name, fmtIntro: F.intro, fmtImg: F.img, fmtAlt: F.alt,
+      mainImg: v.img, mainAlt: v.alt, badge: v.badge,
+      color: c, sizeLabel, hasSizes, fixedSize: !hasSizes, fixedSub, price: F.price,
+      sockTitle: isFam ? 'Les chaussettes : quatre paires' : 'Les chaussettes : pointure',
+      sockBoxTitle: isFam ? 'Quatre paires de chaussettes' : 'Les chaussettes douillettes',
+      sockBoxLine: isFam ? 'Pointures : ' + famLabels.join(', ') + '.' : 'Une paire, pointure ' + SOCKS[Math.min(s.sock, SOCKS.length - 1)] + '.',
+      plaidImg: c.img, plaidAlt, plaidLine, plaidShort: isFam ? 'Grand plaid [à définir après sourcing]' : P.name + ', ' + c.name,
+      word: s.word,
+      toggleWord: () => this.setState({ word: !s.word }),
+      switchBg: s.word ? '#7E5130' : '#D9CBB8', knobLeft: s.word ? '25px' : '3px',
+      note, noteCount: note.length, countInk: note.length >= 190 ? '#7E5130' : 'rgba(46,38,32,.6)',
+      onNote: (e) => this.setState({ note: String(e.target.value || '').slice(0, 200) }),
+      cart: s.cart, hasCart: s.cart > 0,
+      added: s.added, addCart,
+      atcLabel: s.added ? 'Ajouté au panier' : 'Ajouter le coffret au panier',
+      atcShort: s.added ? 'Ajouté' : 'Ajouter',
+      atcBg: s.added ? '#3F6B4E' : '#7E5130',
+      why: [
+        { title: 'Le plaid, la pièce principale', sub: 'Vous choisissez le modèle et le coloris. Chaque plaid existe dans une seule taille.', icon: 'M3 8c3-2 6 2 9 0s6-2 9 0M3 13c3-2 6 2 9 0s6-2 9 0M3 18c3-2 6 2 9 0s6-2 9 0' },
+        { title: 'Une bougie en verre épais', sub: 'Avec son couvercle, pour les soirées au calme.', icon: 'M7 11h10v9a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1zM12 11V9M12 3c1.4 1.8 2 2.8 2 3.8a2 2 0 0 1-4 0c0-1 .6-2 2-3.8z' },
+        { title: 'Des chaussettes antidérapantes', sub: 'Pour marcher dans la maison sans glisser, à la bonne pointure.', icon: 'M9 3h6v9l3.5 3.5a2.5 2.5 0 0 1-3.5 3.5L9 13.5zM9 7h6' }
+      ],
+      gift: [
+        { title: 'Une boîte cadeau unie', sub: 'Prête à offrir, sans étiquette collée dessus. [à confirmer fournisseur]', icon: 'M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0' },
+        { title: 'Dans un carton d’expédition', sub: 'La boîte cadeau voyage protégée dans un carton. L’étiquette de transport se pose sur le carton. [à confirmer fournisseur]', icon: 'M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8' },
+        { title: 'Le verre de la bougie calé', sub: 'Protégé pour le transport. [à confirmer fournisseur]', icon: 'M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z' },
+        { title: 'Un colis sans prix', sub: '[à confirmer : facture sans prix dans le colis]', icon: 'M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Douce Veillée v2, collection</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.9}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.h1c{font-size:58px;line-height:1.04;margin:0;font-weight:600}
+.h2{font-size:44px;line-height:1.08;margin:0;font-weight:600}
+.kick{margin:0;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:16px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(46,38,32,.18)}
+.ph{position:relative;overflow:hidden;border-radius:26px;background:#E9DCCB}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .5s ease}
+.lift:hover .ph img.a{transform:scale(1.05)}
+.swap{animation:fade .45s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.sisters{display:flex;gap:8px;flex-wrap:wrap}
+.sis{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #E7DDCF;background:#ffffff;font-weight:700;font-size:14px;white-space:nowrap;transition:background .2s ease,border-color .2s ease}
+.sis:hover{background:#F3E9DC;border-color:#EAD7BF;opacity:1}
+.chips{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.chipsep{flex:none;width:1px;height:28px;background:#E7DDCF;margin:0 4px}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.sortbox{display:flex;align-items:center;gap:18px;justify-content:space-between}
+.band{height:340px}
+.fbar{display:none}
+.menu{position:absolute;right:0;top:calc(100% + 8px);z-index:15;min-width:240px;background:#ffffff;border:1px solid #EFE6DA;border-radius:20px;padding:8px;box-shadow:0 18px 40px rgba(46,38,32,.14);animation:rise .25s ease both}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.card{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:50;animation:rise .35s ease both}
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(46,38,32,.45);animation:fade .25s ease both}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:88vh;display:flex;flex-direction:column;background:#FBF7F1;color:#2E2620;border-radius:26px 26px 0 0;box-shadow:0 -18px 50px rgba(46,38,32,.22);animation:sheetUp .32s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sheetUp{from{transform:translateY(100%)}to{transform:none}}
+.sheetbody{flex:1;overflow-y:auto;padding:4px 20px 18px;display:flex;flex-direction:column;gap:22px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 16px;border-radius:999px;font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.sheetfoot{display:flex;gap:10px;padding:12px 20px 18px;border-top:1px solid #E7DDCF;background:#FBF7F1}
+.seo p{margin:0;font-size:17px;max-width:720px}
+.seo h3{margin:10px 0 0;font-size:24px;line-height:1.2;font-weight:600}
+.seo ul{margin:0;padding:0 0 0 22px;display:flex;flex-direction:column;gap:6px;max-width:720px}
+.seo li{font-size:17px;padding-left:2px}
+.seo li::marker{color:#7E5130}
+.sisdot{flex:none;width:14px;height:14px;border-radius:50%;margin-right:8px;box-shadow:inset 0 0 0 1px rgba(46,38,32,.16)}
+.chipdot{flex:none;width:16px;height:16px;border-radius:50%}
+.serp{font-family:Arial,Helvetica,sans-serif;max-width:620px;display:flex;flex-direction:column;gap:4px;overflow-wrap:anywhere}
+.acc-body{animation:rise .35s ease both}
+@media (prefers-reduced-motion: reduce){.rise,.card,.menu,.toast,.swap,.scrim,.sheet,.acc-body{animation:none}.ph img{transition:none}}
+@media (max-width:820px){
+.cn{font-size:16px}
+.wrap{padding:0 16px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g3{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.split{grid-template-columns:minmax(0,1fr);gap:22px}
+.h1c{font-size:31px}
+.h2{font-size:27px}
+.btn{width:100%}
+.crumb{padding-top:10px !important;padding-bottom:10px !important;font-size:13px !important}
+.colhead{gap:8px !important;margin-bottom:14px !important}
+.intro{font-size:15px !important}
+.howsize{display:none !important}
+.sisters{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}
+.sisters::-webkit-scrollbar{display:none}
+.sis{flex:none}
+.band{height:180px;border-radius:22px !important}
+.bandtxt{display:none !important}
+.toolsec{padding-bottom:6px !important}
+.tools{border-bottom:0 !important;padding:12px 0 6px !important}
+.chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 14px;font-size:14px}
+.sortbox{display:none}
+.fbar{display:flex;position:sticky;top:100px;z-index:30;align-items:center;justify-content:space-between;gap:12px;background:rgba(251,247,241,.97);border-bottom:1px solid #E7DDCF;padding:10px 16px;margin-bottom:14px}
+.gridsec{padding-bottom:48px !important}
+.pname{font-size:15px !important;line-height:1.3}
+.psub{font-size:13px !important;line-height:1.4}
+.ptag{top:10px !important;left:10px !important;font-size:11px !important;padding:4px 9px !important}
+.price{font-size:15px}
+.cname{display:none !important}
+.addbtn{width:100%}
+.cardfoot{flex-direction:column;align-items:stretch !important;gap:6px !important}
+.card{gap:8px !important}
+.pad56{padding:24px !important}
+.secpad{padding-bottom:48px !important}
+.seo p{font-size:16px}
+.seo li{font-size:16px}
+.seo h3{font-size:21px}
+.seogrid{gap:36px !important}
+.serpt{font-size:18px !important}
+}
+</style>
+</helmet>
+<div class="cn" style="background: #FBF7F1; color: #2E2620">
+<div style="position: sticky; top: 0; z-index: 40"><dc-import name="EnteteV2" actif="plaids" panier="{{cart}}" hint-size="100%,118px"></dc-import></div>
+
+<nav class="wrap crumb" aria-label="Fil d'Ariane" style="padding-top: 14px; padding-bottom: 18px; font-size: 14px; opacity: .72"><a href="AccueilV2.dc.html">Accueil</a> / <sc-if value="{{notTous}}" hint-placeholder-val="{{ true }}"><a href="CollectionV2.dc.html">Tous les plaids</a> / </sc-if><span aria-current="page">{{col.crumb}}</span></nav>
+
+<section class="wrap" style="padding-bottom: 28px">
+<div class="colhead" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 22px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px; min-width: 0">
+<p class="kick rise" style="color: #7E5130">{{col.kick}}</p>
+<h1 class="serif h1c rise d2">{{col.title}}</h1>
+<p class="rise d3 intro" style="margin: 0; font-size: 18px">{{col.intro}}</p>
+</div>
+<a class="howsize" href="GuideV2.dc.html" style="font-weight: 800; color: #7E5130; display: inline-flex; align-items: center; gap: 8px">Quelle taille choisir ?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<nav class="sisters" aria-label="Autres collections" style="margin-bottom: 24px">
+<sc-for list="{{sisters}}" as="k" hint-placeholder-count="10">
+<a class="sis" href="{{k.href}}"><sc-if value="{{k.hasDot}}" hint-placeholder-val="{{ false }}"><span class="sisdot" style="background: {{k.fill}}" aria-hidden="true"></span></sc-if>{{k.label}}</a>
+</sc-for>
+</nav>
+<div class="ph band" style="border-radius: 30px">
+<img class="a swap" src="{{col.img}}" alt="{{col.alt}}" style="object-position: {{col.pos}}">
+<span style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(30,20,12,.5) 0%, rgba(30,20,12,0) 55%)"></span>
+<span class="bandtxt" style="position: absolute; left: 28px; bottom: 24px; color: #fff; font-weight: 800; font-size: 15px; display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2D3A6" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"></path></svg>{{col.band}}</span>
+</div>
+</section>
+
+<section class="wrap toolsec" style="padding-bottom: 28px">
+<div class="tools" style="border-top: 1px solid #E7DDCF; border-bottom: 1px solid #E7DDCF; padding: 18px 0">
+<div class="chips" role="group" aria-label="Filtrer les plaids">
+<sc-for list="{{useChips}}" as="c" hint-placeholder-count="5">
+<button class="chip" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="border: 2px solid {{c.ring}}; background: {{c.bg}}; color: {{c.ink}}">{{c.label}}<span style="font-size: 12px; font-weight: 800; opacity: .7">{{c.n}}</span></button>
+</sc-for>
+<span class="chipsep" aria-hidden="true"></span>
+<sc-for list="{{matChips}}" as="c" hint-placeholder-count="4">
+<button class="chip" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="border: 2px solid {{c.ring}}; background: {{c.bg}}; color: {{c.ink}}">{{c.label}}<span style="font-size: 12px; font-weight: 800; opacity: .7">{{c.n}}</span></button>
+</sc-for>
+<span class="chipsep" aria-hidden="true"></span>
+<sc-for list="{{motifChips}}" as="c" hint-placeholder-count="2">
+<button class="chip" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="border: 2px solid {{c.ring}}; background: {{c.bg}}; color: {{c.ink}}">{{c.label}}<span style="font-size: 12px; font-weight: 800; opacity: .7">{{c.n}}</span></button>
+</sc-for>
+<span class="chipsep" aria-hidden="true"></span>
+<sc-for list="{{colChips}}" as="c" hint-placeholder-count="4">
+<button class="chip" onClick="{{c.pick}}" aria-pressed="{{c.on}}" aria-label="Couleur {{c.full}}" style="border: 2px solid {{c.ring}}; background: {{c.bg}}; color: {{c.ink}}"><span class="chipdot" style="background: {{c.fill}}; box-shadow: 0 0 0 2px {{c.dotRing}}" aria-hidden="true"></span>{{c.label}}<span style="font-size: 12px; font-weight: 800; opacity: .7">{{c.n}}</span></button>
+</sc-for>
+</div>
+<div class="sortbox">
+<span style="font-weight: 800; font-size: 15px" aria-live="polite">{{countLabel}}</span>
+<div style="position: relative">
+<button onClick="{{toggleSort}}" aria-expanded="{{sortOpen}}" aria-haspopup="listbox" style="min-height: 44px; padding: 0 16px 0 18px; border-radius: 999px; border: 2px solid #E7DDCF; background: #ffffff; color: #2E2620; font-family: inherit; font-weight: 700; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px">Trier : <strong>{{sortLabel}}</strong><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform: {{sortChevron}}; transition: transform .2s ease"><path d="M6 9l6 6 6-6"></path></svg></button>
+<sc-if value="{{sortOpen}}" hint-placeholder-val="{{ false }}">
+<div class="menu" role="listbox" aria-label="Trier les produits">
+<sc-for list="{{sorts}}" as="o" hint-placeholder-count="3">
+<button role="option" aria-selected="{{o.on}}" onClick="{{o.pick}}" style="width: 100%; min-height: 44px; padding: 0 14px; border-radius: 14px; border: 0; background: {{o.bg}}; color: #2E2620; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left">{{o.label}}<sc-if value="{{o.on}}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7E5130" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></sc-if></button>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</section>
+
+<div class="fbar">
+<button onClick="{{openSheet}}" aria-haspopup="dialog" aria-expanded="{{sheetOpen}}" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: #2E2620; color: #ffffff; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>Filtrer et trier<sc-if value="{{hasActive}}" hint-placeholder-val="{{ false }}"><span style="min-width: 20px; height: 20px; border-radius: 10px; background: #F2D3A6; color: #2E2620; font-size: 12px; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; box-sizing: border-box">{{nActive}}</span></sc-if></button>
+<span style="font-weight: 800; font-size: 14px; text-align: right" aria-live="polite">{{countLabel}}</span>
+</div>
+
+<section class="wrap gridsec" style="padding-bottom: 72px">
+<sc-if value="{{isEmpty}}" hint-placeholder-val="{{ false }}">
+<div style="background: #F3E9DC; border-radius: 26px; padding: 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<strong class="serif" style="font-size: 24px; font-weight: 600">Aucun plaid ne correspond à ces filtres.</strong>
+<span style="font-size: 16px">Retirez un filtre, ou revenez à toute la collection.</span>
+<button class="btn" onClick="{{reset}}" style="background: #2E2620; color: #ffffff">Voir tous les plaids</button>
+</div>
+</sc-if>
+<div class="g3">
+<sc-for list="{{shown}}" as="p" hint-placeholder-count="3">
+<div class="lift card" style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<a href="{{p.href}}" class="ph" style="display: block; aspect-ratio: 4 / 5">
+<img class="a swap" src="{{p.img}}" alt="{{p.alt}}">
+<span class="ptag" style="position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.94); font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 999px; color: #7E5130">{{p.tag}}</span>
+</a>
+<div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap"><a href="{{p.href}}"><strong class="pname" style="font-size: 18px">{{p.name}}</strong></a><span class="price" style="font-weight: 800; white-space: nowrap">{{p.price}}</span></div>
+<span class="psub" style="font-size: 14px; opacity: .72; margin-top: -10px">{{p.sub}}</span>
+<div class="cardfoot" style="display: flex; justify-content: space-between; align-items: center; gap: 10px">
+<div style="display: flex; gap: 8px; align-items: center; min-height: 44px; flex-wrap: wrap" role="group" aria-label="Coloris disponibles">
+<sc-for list="{{p.dots}}" as="d" hint-placeholder-count="3">
+<sc-if value="{{d.live}}" hint-placeholder-val="{{ false }}"><button onClick="{{d.pick}}" aria-pressed="{{d.on}}" aria-label="Coloris {{d.name}}" title="{{d.name}}" style="width: 26px; height: 26px; border-radius: 50%; background: {{d.fill}}; border: 2px solid {{d.ring}}; box-shadow: inset 0 0 0 3px #FBF7F1; cursor: pointer; padding: 0; transition: transform .15s ease; transform: {{d.scale}}"></button></sc-if>
+<sc-if value="{{d.still}}" hint-placeholder-val="{{ true }}"><span title="{{d.name}}" style="width: 20px; height: 20px; border-radius: 50%; background: {{d.fill}}; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12)"></span></sc-if>
+</sc-for>
+<sc-if value="{{p.hasColor}}" hint-placeholder-val="{{ false }}"><span class="cname" style="font-size: 13px; font-weight: 700; opacity: .8">{{p.colorName}}</span></sc-if>
+</div>
+<button class="addbtn" onClick="{{p.add}}" aria-label="Ajouter {{p.name}} au panier" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: #2E2620; color: #fff; font-family: inherit; font-weight: 800; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Ajouter</button>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<sc-if value="{{hasOthers}}" hint-placeholder-val="{{ false }}">
+<section class="wrap secpad" style="padding-bottom: 72px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="kick" style="color: #7E5130">À découvrir aussi</p><h2 class="serif h2">Les autres plaids de la maison</h2></div>
+<a href="CollectionV2.dc.html" style="font-weight: 800; color: #7E5130">Tous les plaids</a>
+</div>
+<div class="g3">
+<sc-for list="{{others}}" as="p" hint-placeholder-count="3">
+<div class="lift card" style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<a href="{{p.href}}" class="ph" style="display: block; aspect-ratio: 4 / 5">
+<img class="a swap" src="{{p.img}}" alt="{{p.alt}}">
+<span class="ptag" style="position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.94); font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 999px; color: #7E5130">{{p.tag}}</span>
+</a>
+<div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap"><a href="{{p.href}}"><strong class="pname" style="font-size: 18px">{{p.name}}</strong></a><span class="price" style="font-weight: 800; white-space: nowrap">{{p.price}}</span></div>
+<span class="psub" style="font-size: 14px; opacity: .72; margin-top: -10px">{{p.sub}}</span>
+<div class="cardfoot" style="display: flex; justify-content: space-between; align-items: center; gap: 10px">
+<div style="display: flex; gap: 8px; align-items: center; min-height: 44px; flex-wrap: wrap" role="group" aria-label="Coloris disponibles">
+<sc-for list="{{p.dots}}" as="d" hint-placeholder-count="3">
+<sc-if value="{{d.live}}" hint-placeholder-val="{{ false }}"><button onClick="{{d.pick}}" aria-pressed="{{d.on}}" aria-label="Coloris {{d.name}}" title="{{d.name}}" style="width: 26px; height: 26px; border-radius: 50%; background: {{d.fill}}; border: 2px solid {{d.ring}}; box-shadow: inset 0 0 0 3px #FBF7F1; cursor: pointer; padding: 0; transition: transform .15s ease; transform: {{d.scale}}"></button></sc-if>
+<sc-if value="{{d.still}}" hint-placeholder-val="{{ true }}"><span title="{{d.name}}" style="width: 20px; height: 20px; border-radius: 50%; background: {{d.fill}}; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12)"></span></sc-if>
+</sc-for>
+<sc-if value="{{p.hasColor}}" hint-placeholder-val="{{ false }}"><span class="cname" style="font-size: 13px; font-weight: 700; opacity: .8">{{p.colorName}}</span></sc-if>
+</div>
+<button class="addbtn" onClick="{{p.add}}" aria-label="Ajouter {{p.name}} au panier" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: #2E2620; color: #fff; font-family: inherit; font-weight: 800; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Ajouter</button>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<section class="wrap secpad" style="padding-bottom: 72px">
+<div class="split pad56" style="background: #F3E9DC; border-radius: 34px; padding: 48px 56px; box-sizing: border-box; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr)">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p class="kick" style="color: #7E5130">Guide des tailles</p>
+<h2 class="serif h2">Besoin d'aide pour la taille ?</h2>
+<p style="margin: 0; font-size: 18px">Nos plaids vont du 100 × 120 cm, pour les genoux, au 150 × 200 cm, pour le canapé à deux. Notre guide pose chaque format à l'échelle sur votre meuble.</p>
+<a class="btn" href="GuideV2.dc.html" style="align-self: flex-start; background: #7E5130; color: #ffffff; margin-top: 6px">Voir le guide des tailles<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="ph" style="aspect-ratio: 1 / 1; max-height: 340px; width: 100%; justify-self: end">
+<img class="a" src="{{img.plie}}" alt="Pile de quatre plaids pliés : caramel, crème, gris perle et vert sapin">
+</div>
+</div>
+</section>
+
+<section class="wrap secpad" style="padding-bottom: 72px">
+<div class="g4" style="border-top: 1px solid #E7DDCF; padding-top: 36px">
+<sc-for list="{{reassure}}" as="r" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 16px; background: #F3E9DC; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{r.icon}}"></path></svg></span>
+<div style="display: flex; flex-direction: column; line-height: 1.35"><strong style="font-size: 15px">{{r.title}}</strong><span style="font-size: 14px; opacity: .72">{{r.sub}}</span></div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap secpad" style="padding-bottom: 88px">
+<div class="split seogrid" style="align-items: start; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr)">
+<div class="seo" style="display: flex; flex-direction: column; gap: 14px">
+<p class="kick" style="color: #7E5130">Conseils</p>
+<h2 class="serif h2">{{col.seoTitle}}</h2>
+<sc-for list="{{seoSecs}}" as="sec" hint-placeholder-count="4">
+<sc-if value="{{sec.hasH}}" hint-placeholder-val="{{ true }}"><h3 class="serif">{{sec.h}}</h3></sc-if>
+<sc-if value="{{sec.hasLi}}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{sec.lis}}" as="l" hint-placeholder-count="3"><li>{{l.t}}</li></sc-for></ul></sc-if>
+<sc-for list="{{sec.ps}}" as="t" hint-placeholder-count="1"><p>{{t.t}}</p></sc-for>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<strong class="serif" style="font-size: 24px; font-weight: 600">Vos questions</strong>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #E7DDCF">
+<sc-for list="{{faq}}" as="f" hint-placeholder-count="3">
+<div style="border-bottom: 1px solid #E7DDCF">
+<button onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; min-height: 64px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: transparent; border: 0; font-family: inherit; font-size: 17px; font-weight: 800; color: #2E2620; cursor: pointer; padding: 8px 0; text-align: left">{{f.q}}<span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: {{f.signBg}}; color: {{f.signInk}}; display: flex; align-items: center; justify-content: center; font-size: 20px; transition: background .2s ease">{{f.sign}}</span></button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><p class="acc-body" style="margin: 0 0 20px; font-size: 16px; opacity: .85; max-width: 560px">{{f.a}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom: 56px">
+<div style="border: 2px dashed #D9CBB8; border-radius: 22px; background: #ffffff; overflow: hidden">
+<button onClick="{{toggleSerp}}" aria-expanded="{{serpOpen}}" style="width: 100%; min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 20px; border: 0; background: transparent; font-family: inherit; font-weight: 800; font-size: 15px; color: #2E2620; cursor: pointer; text-align: left">
+<span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7E5130" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>Aperçu Google<span style="font-weight: 700; font-size: 13px; opacity: .6">Maquette seulement : balises à valider, absent du site en ligne</span></span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; transform: {{serpChev}}; transition: transform .2s ease"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<sc-if value="{{serpOpen}}" hint-placeholder-val="{{ true }}">
+<div class="acc-body" style="padding: 4px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+<div class="serp">
+<span style="font-size: 14px; color: #202124">{{serp.url}}</span>
+<span class="serpt" style="font-size: 20px; line-height: 1.3; color: #1a0dab">{{serp.title}}</span>
+<span style="font-size: 14px; line-height: 1.58; color: #4d5156">{{serp.meta}}</span>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; font-weight: 700">
+<span style="background: #F3E9DC; border-radius: 999px; padding: 6px 12px">Title : {{serp.tLen}} caractères, 60 au plus</span>
+<span style="background: #F3E9DC; border-radius: 999px; padding: 6px 12px">Meta : {{serp.mLen}} caractères, de 140 à 155</span>
+<span style="background: #F3E9DC; border-radius: 999px; padding: 6px 12px">H1 : {{col.title}}</span>
+</div>
+</div>
+</sc-if>
+</div>
+</section>
+
+<footer style="background: #2E2620; color: #F7EFE4">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 12px"><span class="serif" style="font-size: 27px; font-weight: 600">Douce Veillée</span><span style="font-size: 15px; opacity: .8">Des plaids tout doux pour les soirées d'hiver en famille.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Boutique</strong><a href="CollectionCanapeV2.dc.html">Plaid pour canapé</a><a href="CollectionLitV2.dc.html">Plaid pour lit et grands formats</a><a href="FichePetitNuageV2.dc.html">Plaid enfant</a><a href="CoffretV2.dc.html">Coffrets</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Aide</strong><a href="GuideV2.dc.html">Guide des tailles</a><a href="AideV2.dc.html">Livraison</a><a href="AideV2.dc.html">Retours</a><a href="AideV2.dc.html">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Informations</strong><a href="LegalV2.dc.html">Mentions légales</a><a href="LegalV2.dc.html">CGV</a><a href="LegalV2.dc.html">Confidentialité</a></div>
+</div>
+<span style="font-size: 13px; opacity: .65">© Douce Veillée. Prix TTC. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<sc-if value="{{sheetOpen}}" hint-placeholder-val="{{ false }}">
+<div class="scrim" onClick="{{closeSheet}}" aria-hidden="true"></div>
+<div class="sheet" role="dialog" aria-modal="true" aria-label="Filtrer et trier" onKeyDown="{{sheetKey}}">
+<div style="display: flex; justify-content: center; padding-top: 10px"><span style="width: 44px; height: 5px; border-radius: 3px; background: #D9CBB8"></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 12px 6px 20px">
+<strong class="serif" style="font-size: 24px; font-weight: 600">Filtrer et trier</strong>
+<button onClick="{{closeSheet}}" aria-label="Fermer" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #F3E9DC; color: #2E2620; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div class="sheetbody">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="kick" style="color: #7E5130">Matière</p>
+<div class="opts" role="radiogroup" aria-label="Matière">
+<sc-for list="{{matOpts}}" as="o" hint-placeholder-count="5">
+<button class="opt" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="border: 2px solid {{o.ring}}; background: {{o.bg}}; color: {{o.ink}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="kick" style="color: #7E5130">Motif</p>
+<div class="opts" role="radiogroup" aria-label="Motif">
+<sc-for list="{{motifOpts}}" as="o" hint-placeholder-count="3">
+<button class="opt" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="border: 2px solid {{o.ring}}; background: {{o.bg}}; color: {{o.ink}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="kick" style="color: #7E5130">Couleur</p>
+<div class="opts" role="radiogroup" aria-label="Couleur">
+<sc-for list="{{colOpts}}" as="o" hint-placeholder-count="5">
+<button class="opt" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="border: 2px solid {{o.ring}}; background: {{o.bg}}; color: {{o.ink}}"><sc-if value="{{o.hasDot}}" hint-placeholder-val="{{ true }}"><span class="chipdot" style="background: {{o.fill}}; box-shadow: 0 0 0 2px {{o.dotRing}}" aria-hidden="true"></span></sc-if>{{o.full}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="kick" style="color: #7E5130">Usage</p>
+<div class="opts" role="radiogroup" aria-label="Usage">
+<sc-for list="{{useOpts}}" as="o" hint-placeholder-count="5">
+<button class="opt" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="border: 2px solid {{o.ring}}; background: {{o.bg}}; color: {{o.ink}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="kick" style="color: #7E5130">Trier par</p>
+<div class="opts" role="radiogroup" aria-label="Trier par">
+<sc-for list="{{sortOpts}}" as="o" hint-placeholder-count="3">
+<button class="opt" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="border: 2px solid {{o.ring}}; background: {{o.bg}}; color: {{o.ink}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+</div>
+<div class="sheetfoot">
+<button onClick="{{reset}}" style="flex: none; min-height: 52px; padding: 0 18px; border-radius: 999px; border: 2px solid #2E2620; background: transparent; color: #2E2620; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer">Effacer</button>
+<button onClick="{{closeSheet}}" style="flex: 1; min-height: 52px; padding: 0 18px; border-radius: 999px; border: 0; background: #7E5130; color: #ffffff; font-family: inherit; font-weight: 800; font-size: 16px; cursor: pointer">{{seeLabel}}</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}">
+<div class="toast" role="status" style="background: #2E2620; color: #fff; border-radius: 999px; padding: 14px 22px; font-weight: 800; font-size: 15px; display: flex; gap: 10px; align-items: center; box-shadow: 0 14px 40px rgba(0,0,0,.25)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2D3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>{{toastText}}</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"cat":{"editor":"enum","options":["tous","canape","lit"],"default":"tous"},"matiere":{"editor":"enum","options":["aucune","fourrure","polaire"],"default":"aucune"},"couleur":{"editor":"enum","options":["aucune","beige"],"default":"aucune"},"$preview":{"width":1440,"height":5800}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { ...this.fromProps(props), veillee: this.veilleeFor(props), sort: 0, sortOpen: false, sheet: false, open: 0, cart: 0, toast: '', serp: true };
+  }
+  fromProps(p) {
+    // Une collection indexée par planche ; les autres puces de la grille sont des filtres non indexés.
+    const cat = ['tous', 'canape', 'lit'].indexOf(p.cat) !== -1 ? p.cat : 'tous';
+    const mat = ['fourrure', 'polaire'].indexOf(p.matiere) !== -1 ? p.matiere : 'toutes';
+    const teinte = p.couleur === 'beige' ? 'beige' : 'toutes';
+    return { use: cat, mat, teinte, motif: 'tous' };
+  }
+  // Sur une collection couleur, la carte Veillée montre d'emblée la photo du bon coloris.
+  veilleeFor(p) {
+    return p.couleur === 'beige' ? 1 : 0;
+  }
+  componentDidUpdate(prev) {
+    if (prev.cat !== this.props.cat || prev.matiere !== this.props.matiere || prev.couleur !== this.props.couleur) this.setState({ ...this.fromProps(this.props), veillee: this.veilleeFor(this.props), open: 0 });
+  }
+  componentWillUnmount() { clearTimeout(this.tt); }
+  renderVals() {
+    // Balises des six collections portées par cette page (décision SEO du 2026-10-12, § 3). Title 60 caractères max, meta 140 à 155.
+    // La septième collection indexée, Coffret cadeau cocooning, est portée par CoffretV2.
+    const SEO = {
+      tous: { handle: "plaids", title: "Plaid tout doux et chaud, tous nos modèles · Douce Veillée", meta: "Plaid cocooning tout doux pour avoir chaud sur le canapé ou au lit : grosse maille, fausse fourrure, sherpa, polaire, tartan, Noël. Retours 14 jours." },
+      canape: { handle: "plaid-canape", title: "Plaid pour canapé, plaid canapé tout doux · Douce Veillée", meta: "Plaid pour canapé ou jeté de canapé tout doux : grosse maille, fausse fourrure, polaire, tartan ou Noël, à draper sur le dossier. Retours 14 jours." },
+      lit: { handle: "plaid-lit", title: "Plaid pour lit tout doux pour la chambre · Douce Veillée", meta: "Plaid pour lit : la fausse fourrure Flocon en 150 × 200 cm, la grosse maille Veillée et le sherpa Cocon, à poser au pied du lit. Retours 14 jours." },
+      fourrure: { handle: "plaid-fausse-fourrure", title: "Plaid fourrure synthétique à poils longs · Douce Veillée", meta: "Plaid fourrure à poils longs, en fausse fourrure toute douce : le plaid Flocon en crème ou gris perle, 150 × 200 cm, pour le canapé. Retours 14 jours." },
+      polaire: { handle: "plaid-polaire", title: "Plaid polaire et plaid en polaire tout doux · Douce Veillée", meta: "Plaid polaire au toucher lisse et doux : le plaid Brume, en vert sauge ou en crème, 100 × 150 cm, pour avoir chaud sur le canapé le soir. Retours 14 jours." },
+      beige: { handle: "plaid-beige", title: "Plaid beige et crème tout doux · Douce Veillée", meta: "Plaid beige et crème en grosse maille, fausse fourrure, sherpa, polaire ou petit format enfant : une teinte claire qui va avec tout. Retours 14 jours." }
+    };
+    const s = this.state;
+    const IMG = { hero: '/_blob/2b25549f877da1c28069f3c1e7027e20', gm: '/_blob/187a762f3c8d9c540a1144fb3772fad5', creme: '/_blob/4257cd29b1ee9a1c61e7fd6de24d2d5d', gris: '/_blob/0afdd21eef87640a29dceeae8c174772', sapin: '/_blob/2b74dbef293a18d767122ef152573e82', fourrure: '/_blob/9611adaad1f539efae89973ea2d72875', sherpa: '/_blob/3d535f5deb2f94a9664396a2fb1d631a', enfant: '/_blob/309dcc2a059e147a2aadb92f83ab60ab', macro: '/_blob/650f6076a1ce1575ac0a2dff5d4c5d85', plie: '/_blob/1ce6c56839a32c75f9415f53a5ec35fd', coffret: '/_blob/2a58fe472517a103f2ffc0cfd4146fea', famille: '/_blob/44770ef5d5ca0d5706664888cf12029b', polaire: '/_blob/de9dc8552dcd2caff1bdf0034e47773b', tartan: '/_blob/34085084fb0a5963d1287ea071316989', noel: '/_blob/933d09092e411069a1fd2e110a259fd4' };
+
+    // Les six collections indexées de cette page. Grosse maille, sherpa, tartan, Noël, enfant, marron, gris et vert ne sont plus des collections :
+    // le menu pointe la fiche du produit, ou un filtre de la grille (non indexé).
+    const COLS = {
+      tous: {
+        label: "Tous les plaids", crumb: "Tous les plaids", kick: "La collection", title: "Plaid", href: "CollectionV2.dc.html",
+        intro: "Un plaid tout doux pour le canapé, le lit ou la chambre des enfants : grosse maille, fausse fourrure, sherpa, polaire, tartan et plaid de Noël sont réunis ici. Chaque fiche donne les dimensions exactes et la composition indiquée par le fabricant.",
+        img: IMG.plie, pos: "center 55%", alt: "Pile de quatre plaids cocooning pliés : caramel, crème, gris perle et vert sapin", band: "Pour les soirées d’hiver en famille",
+        seoTitle: "Comment choisir un plaid",
+        seo: [
+          { p: ["Un plaid cocooning, c’est celui que l’on attrape sans y penser quand la soirée fraîchit : sur le canapé devant un film, au pied du lit pour une couche en plus, sur les épaules pour lire. Pour bien choisir un plaid chaud et doux, quatre questions suffisent : où va-t-il servir, à quelle taille, quel toucher vous fait envie, et uni ou à motif."] },
+          { h: "La pièce d’abord", p: ["Sur le canapé, on cherche un plaid qui se drape sur le dossier et couvre les genoux à deux. Au lit, il se plie proprement au pied ou se glisse sur les épaules pour lire. Pour un enfant, un petit format se manie plus facilement."] },
+          { h: "La taille ensuite", li: ["100 × 120 cm : le plaid sherpa Cocon, sur les genoux ou les épaules.", "100 × 150 cm : le plaid Brume, pour une personne sur le canapé.", "127 × 172 cm : le plaid grosse maille Veillée, pour un fauteuil ou deux places.", "130 × 150 cm : le plaid de Noël Sapinière, sur les genoux à deux.", "150 × 200 cm : le plaid fausse fourrure Flocon, notre plus grand format."], p: ["Les dimensions du plaid tartan Chalet et du plaid enfant Petit Nuage figurent sur leur fiche : [taille fournisseur]."] },
+          { h: "Le toucher", p: ["Un plaid épais, avec du relief ? La grosse maille. Un plaid dans lequel la main s’enfonce ? La fausse fourrure à poils longs. Un plaid cocoon à glisser sur les épaules ? Le sherpa double face. Un plaid lisse et doux, facile à plier ? La polaire. Tout dépend de ce que vous aimez sentir sous les doigts."] },
+          { h: "Uni ou à motif", p: ["Un plaid uni se marie avec tout. Le tartan, motif écossais à carreaux, donne un air de chalet au salon. Le plaid de Noël, à motif nordique, se sort avec les décorations et se garde tout l’hiver."] },
+          { h: "L’entretien", p: ["Avant de laver un plaid, lisez son étiquette : les consignes du fabricant sont recopiées sur chaque fiche, sans rien ajouter."] }
+        ],
+        faq: [
+          { q: "Quelle taille de plaid choisir ?", a: "Nos plaids vont du 100 × 120 cm, pour les genoux, au 150 × 200 cm, pour un canapé à deux. Chaque fiche donne les dimensions exactes, et notre guide des tailles pose chaque format à l’échelle sur votre meuble." },
+          { q: "Quelle différence entre grosse maille, fausse fourrure, sherpa et polaire ?", a: "La grosse maille est un tricot épais aux mailles bien visibles, la fausse fourrure a des poils longs et doux, le sherpa double face a un aspect bouclette, la polaire a un toucher lisse. La composition exacte de chacun figure sur sa fiche." },
+          { q: "Puis-je retourner un plaid ?", a: "Oui, vous disposez de 14 jours après la réception pour changer d’avis, sans avoir à vous justifier." }
+        ]
+      },
+      canape: {
+        label: "Plaid pour canapé", crumb: "Plaid pour canapé", kick: "Par pièce", title: "Plaid pour canapé", href: "CollectionCanapeV2.dc.html",
+        intro: "Un plaid pour canapé se garde à portée de main, plié sur l’accoudoir ou drapé sur le dossier, pour les soirées film et la lecture. Mesurez votre assise avant de choisir : chaque fiche indique les dimensions exactes.",
+        img: IMG.gm, pos: "center 45%", alt: "Plaid pour canapé en grosse maille caramel drapé sur un canapé en lin", band: "Pour les soirées film sous le plaid",
+        seoTitle: "Bien choisir un plaid pour canapé",
+        seo: [
+          { p: ["Un plaid pour canapé a deux rôles : vous couvrir quand la soirée fraîchit, et habiller le salon le reste du temps. Il se choisit donc à la fois pour sa taille, pour sa matière et pour sa couleur."] },
+          { h: "Quelle taille selon votre canapé", li: ["100 × 150 cm : une personne, les genoux et les épaules couverts.", "127 × 172 cm : un fauteuil, ou deux places côte à côte.", "150 × 200 cm : un canapé à deux, avec de la marge pour s’envelopper."], p: ["Pour un canapé d’angle, mesurez le côté le plus long de l’assise et comparez-le avec la longueur du plaid : notre guide des tailles fait la comparaison à l’échelle."] },
+          { h: "Plaid ou jeté de canapé ?", p: ["Un jeté de canapé est souvent plus grand : il se pose sur l’assise et le dossier pour les habiller et les protéger. Un plaid, lui, se déplie sur les genoux. Le plaid Flocon, en 150 × 200 cm, peut faire les deux sur un petit canapé : étalé sur le dossier en journée, déplié sur les genoux le soir."] },
+          { h: "Quelle matière pour le salon", p: ["La grosse maille du plaid Veillée a du relief et se voit sur un dossier clair comme foncé. La fausse fourrure du plaid Flocon est toute douce sous la main. La polaire du plaid Brume se plie facilement et sert tous les soirs. Pour un motif, le tartan Chalet et le plaid de Noël Sapinière habillent le canapé tout l’hiver."] },
+          { h: "L’entretien", p: ["Un plaid de canapé sert tous les soirs. Secouez-le de temps en temps et suivez les consignes de lavage indiquées sur la fiche, d’après le fabricant."] }
+        ],
+        faq: [
+          { q: "Quelle taille pour un grand canapé ou un canapé d’angle ?", a: "Notre plus grand plaid est le Flocon, en 150 × 200 cm : posé dans la longueur, il couvre un canapé 3 places de 200 cm à peu près bord à bord. Sur un canapé d’angle, il habille un côté. Mesurez votre canapé et comparez avec les dimensions de chaque fiche." },
+          { q: "Grosse maille ou fausse fourrure pour le canapé ?", a: "C’est une question de toucher : la grosse maille a du relief et se voit sur le dossier, la fausse fourrure est toute douce sous la main. Les deux se posent sur un canapé." },
+          { q: "Le plaid passe-t-il en machine ?", a: "L’entretien exact est précisé sur chaque fiche, d’après le fabricant : [donnée fabricant]." }
+        ]
+      },
+      lit: {
+        label: "Plaid pour lit et grands formats", crumb: "Plaid pour lit et grands formats", kick: "Par pièce", title: "Plaid pour lit", href: "CollectionLitV2.dc.html",
+        intro: "Un plaid pour lit ajoute une couche douce les soirs froids et habille la chambre, plié au pied du lit ou glissé sur les épaules pour lire. Notre plus grand format, le plaid Flocon en 150 × 200 cm, couvre un lit d’une personne.",
+        img: IMG.sherpa, pos: "center 55%", alt: "Plaid pour lit en sherpa camel plié au pied d’un lit", band: "Pour une couche douce en plus",
+        seoTitle: "Bien choisir un plaid pour le lit",
+        seo: [
+          { p: ["Au lit, un plaid joue deux rôles. Plié au pied du lit, il sert de couche en plus quand la nuit fraîchit et donne de la couleur à la chambre. Déplié, il couvre une partie de la couette ou se pose sur les épaules pour lire."] },
+          { h: "Quelle taille pour quel lit", li: ["150 × 200 cm, le plaid Flocon : en jeté sur un lit d’une personne, ou plié au pied d’un lit double.", "127 × 172 cm, le plaid Veillée : plié en travers au pied du lit.", "100 × 120 cm, le plaid Cocon : sur les épaules, pour lire au lit."], p: ["Mesurez la largeur de votre matelas et ajoutez ce qui doit retomber de chaque côté : vous obtenez la largeur de plaid qu’il vous faut."] },
+          { h: "Plaid ou couverture ?", p: ["Un plaid ne remplace pas une couette : il s’ajoute à votre linge de lit. On parle parfois de couverture plaid pour un grand modèle que l’on pose sur le lit en plus. Au pied d’un lit double, un plaid plié en deux suffit à donner de la chaleur et de la matière."] },
+          { h: "Fourrure, grosse maille ou sherpa dans la chambre", p: ["La fausse fourrure du plaid Flocon apporte un aspect gonflé et douillet. La grosse maille habille le lit avec ses mailles épaisses. Le sherpa double face du plaid Cocon, à l’aspect bouclette, se glisse facilement sur les épaules. La composition et l’entretien exacts de chacun figurent sur sa fiche, d’après le fabricant."] },
+          { h: "Laver un plaid de lit", p: ["Un plaid de 150 × 200 cm prend de la place dans un tambour : vérifiez la capacité de votre machine et les consignes de l’étiquette avant le premier lavage."] }
+        ],
+        faq: [
+          { q: "Quelle taille pour un lit double ?", a: "Pour un lit double, nos plaids se posent pliés au pied du lit, en travers : le plaid Flocon en 150 × 200 cm couvre toute la largeur d’un matelas de 140 cm. En jeté sur tout le lit, il couvre un lit d’une personne." },
+          { q: "Un plaid peut-il remplacer une couette ?", a: "Non, un plaid s’ajoute à votre linge de lit. Il sert de couche en plus ou de jeté décoratif." },
+          { q: "Fourrure, sherpa ou grosse maille pour la chambre ?", a: "La fausse fourrure a des poils longs et un aspect gonflé, le sherpa double face un aspect bouclette qui se glisse facilement sur les épaules, la grosse maille des mailles épaisses qui habillent le lit. Choisissez selon le toucher que vous aimez." }
+        ]
+      },
+      fourrure: {
+        label: "Fausse fourrure", crumb: "Plaid fourrure", kick: "Par matière", title: "Plaid fourrure", href: "CollectionFourrureV2.dc.html",
+        intro: "Un plaid fourrure à poils longs, tout doux sous la main, pour habiller un fauteuil ou un canapé. Ici, c’est toujours de la fausse fourrure : notre plaid Flocon, en crème et en gris perle, mesure 150 × 200 cm.",
+        img: IMG.fourrure, pos: "center", alt: "Plaid fourrure crème à poils longs posé sur un fauteuil", band: "Tout doux sous la main",
+        seoTitle: "Bien choisir un plaid fourrure",
+        seo: [
+          { p: ["On choisit un plaid fourrure pour son toucher : des poils longs dans lesquels la main s’enfonce, un aspect gonflé qui donne envie de s’y pelotonner. Ici, il s’agit toujours de fourrure synthétique, et la composition exacte du fabricant est recopiée sur la fiche : [donnée fabricant]."] },
+          { h: "Où poser un plaid en fourrure", p: ["Sur un fauteuil de lecture, plié sur l’accoudoir d’un canapé, au pied d’un lit : un plaid en fourrure habille une pièce même quand il ne sert pas. Il apporte de la matière à côté d’un canapé en lin ou en velours."] },
+          { h: "Crème ou gris perle", p: ["Le crème éclaire un intérieur et adoucit un canapé sombre. Le gris perle va avec les tissus clairs comme foncés, et calme un canapé de couleur vive."] },
+          { h: "Plaid fourrure ou plaid sherpa ?", p: ["Les deux sont doux, mais pas de la même façon. La fourrure a des poils longs et lisses, qui donnent un aspect gonflé. Le sherpa a de petites boucles serrées, plus discrètes. Pour un fauteuil qui se voit, la fourrure ; pour se couvrir les épaules au lit, le sherpa."] },
+          { h: "Quelle taille", p: ["Le plaid Flocon mesure 150 × 200 cm : posé dans la longueur, il couvre un canapé 3 places de 200 cm à peu près bord à bord, et déborde largement d’un fauteuil. Notre guide des tailles le pose à l’échelle sur votre meuble."] },
+          { h: "Garder les poils doux", p: ["Secouez votre plaid de temps en temps pour redonner du volume aux poils. Avant tout lavage, lisez l’étiquette et les consignes du fabricant recopiées sur la fiche. Tenez-le loin de la chaleur directe d’un radiateur, et ne le passez au sèche-linge que si l’étiquette l’autorise."] }
+        ],
+        faq: [
+          { q: "Est-ce de la vraie fourrure ?", a: "Non, c’est une fourrure synthétique. La composition exacte du fabricant figure sur la fiche : [donnée fabricant]." },
+          { q: "Quels coloris et quelle taille pour Flocon ?", a: "Crème et gris perle, en 150 × 200 cm." },
+          { q: "Comment entretenir un plaid fourrure ?", a: "Secouez-le régulièrement et suivez l’entretien précisé sur la fiche, d’après le fabricant : [donnée fabricant]." }
+        ]
+      },
+      polaire: {
+        label: "Polaire", crumb: "Plaid polaire", kick: "Par matière", title: "Plaid polaire", href: "CollectionPolaireV2.dc.html",
+        intro: "Un plaid polaire se reconnaît à son toucher lisse et doux, et se glisse sur les genoux dès que la soirée fraîchit. Notre plaid Brume existe en vert sauge et en crème.",
+        img: IMG.polaire, pos: "center", alt: "Plaid polaire vert sauge drapé sur un canapé en lin, un second en crème plié à côté", band: "Lisse et doux sous la main",
+        seoTitle: "Bien choisir un plaid polaire",
+        seo: [
+          { p: ["Le plaid polaire est souvent celui de tous les jours : on l’attrape sans y penser, on le secoue, on le replie. Son tissu a un toucher lisse et doux, sans mailles ouvertes qui accrochent. La composition exacte du plaid Brume est recopiée sur sa fiche, telle que le fabricant la donne : [donnée fabricant]."] },
+          { h: "Plaid en polaire ou plaid tricot ?", p: ["La grosse maille se voit : elle a du relief et décore un canapé. La polaire est plus discrète et se manie facilement : elle se plie petit, se pose sur les genoux, se range dans un panier. Les deux se complètent, l’un pour le décor, l’autre pour tous les soirs."] },
+          { h: "Pour avoir chaud", p: ["Un plaid chaud, c’est d’abord un plaid à la bonne taille : il doit couvrir les genoux et remonter sur les épaules. Le plaid Brume mesure 100 × 150 cm, un format pour une personne. Comparez-le avec votre canapé grâce à notre guide des tailles."] },
+          { h: "Vert sauge ou crème", p: ["Le vert sauge est un vert doux et grisé, qui s’accorde avec le bois, le lin et les plantes. Le crème éclaire un canapé sombre et se marie avec toutes les couleurs. C’est le même plaid dans les deux coloris."] },
+          { h: "Où le poser", p: ["Sur le canapé pour les soirées film, sur un fauteuil de lecture, au pied d’un lit d’amis ou dans la voiture pour les longs trajets : un plaid polaire tout doux trouve vite sa place."] },
+          { h: "L’entretien", p: ["Lisez l’étiquette avant le premier lavage et suivez les consignes du fabricant recopiées sur la fiche : [donnée fabricant]. Évitez la chaleur forte si l’étiquette ne l’autorise pas, pour garder le toucher doux."] }
+        ],
+        faq: [
+          { q: "Quels coloris pour le plaid Brume ?", a: "Vert sauge et crème." },
+          { q: "Quelles sont ses dimensions ?", a: "Le plaid Brume mesure 100 × 150 cm." },
+          { q: "Comment entretenir un plaid polaire ?", a: "L’entretien exact est précisé sur la fiche, d’après le fabricant : [donnée fabricant]." }
+        ]
+      },
+      beige: {
+        label: "Beige et crème", crumb: "Plaid beige et crème", kick: "Par couleur", title: "Plaid beige et crème", href: "CollectionBeigeV2.dc.html",
+        intro: "Un plaid beige ou crème éclaire un canapé sombre, adoucit une chambre et se marie avec presque tout. Le coloris crème existe en grosse maille, en fausse fourrure, en sherpa, en polaire et en petit format pour enfant.",
+        img: IMG.creme, pos: "center 45%", alt: "Plaid crème en grosse maille posé sur un canapé", band: "Une teinte claire qui va avec tout",
+        seoTitle: "Bien choisir un plaid beige ou crème",
+        seo: [
+          { p: ["Le plaid beige est la valeur sûre d’un intérieur : il ne lutte avec aucune couleur, éclaire un canapé gris ou brun et donne de la douceur à une chambre. Chez nous, cette teinte s’appelle crème, un beige très clair et chaud."] },
+          { h: "Une même teinte, cinq plaids", li: ["Plaid grosse maille Veillée crème : un tricot épais, 127 × 172 cm.", "Plaid fausse fourrure Flocon crème : des poils longs, 150 × 200 cm.", "Plaid sherpa Cocon crème : double face, 100 × 120 cm.", "Plaid Brume crème : une polaire lisse, 100 × 150 cm.", "Plaid enfant Petit Nuage crème : un petit format pour la chambre."] },
+          { h: "Beige, crème ou écru ?", p: ["Les noms changent d’une marque à l’autre. Notre crème est un beige très clair et chaud, proche de l’écru. Il se marie aussi bien avec le bois qu’avec le lin, et adoucit une pièce aux murs clairs."] },
+          { h: "Avec quelles couleurs", p: ["Sur un canapé gris anthracite, brun ou vert foncé, un plaid crème crée un contraste doux. Sur un canapé clair, il joue plutôt la matière : la grosse maille ou la fausse fourrure se voient alors par leur relief plus que par leur couleur."] },
+          { h: "Pour quelle pièce", p: ["Au salon, un plaid crème plié sur l’accoudoir éclaire un coin sombre. Dans la chambre, il se pose sur un linge de lit clair pour une ambiance douce, ou sur un linge foncé pour un contraste net. Dans la chambre d’un enfant, le plaid Petit Nuage en crème suivra les changements de décoration."] },
+          { h: "Garder un plaid clair", p: ["Secouez-le régulièrement et suivez les consignes de lavage indiquées sur chaque fiche, d’après le fabricant. Pour un plaid enfant, prévoyez qu’il passera souvent en machine si l’étiquette l’autorise."] }
+        ],
+        faq: [
+          { q: "Quels plaids existent en crème ?", a: "Le plaid grosse maille Veillée, le plaid fausse fourrure Flocon, le plaid sherpa Cocon, le plaid Brume et le plaid enfant Petit Nuage." },
+          { q: "Le crème est-il un beige ?", a: "Oui : c’est un beige très clair et chaud, proche de l’écru." },
+          { q: "Le crème est-il le même d’un plaid à l’autre ?", a: "Le nom est le même, mais chaque matière prend la lumière à sa façon : la teinte peut varier légèrement d’un plaid à l’autre." }
+        ]
+      }
+    };
+    const ORDER = ['tous', 'canape', 'lit', 'fourrure', 'polaire', 'beige'];
+    const COFFRET = { label: "Coffret cadeau cocooning", href: "CoffretV2.dc.html" };
+    const base = this.fromProps(this.props);
+    const key = base.teinte !== 'toutes' ? base.teinte : base.mat !== 'toutes' ? base.mat : base.use;
+    const col = COLS[key];
+    const TEINTES = [
+      { id: 'beige', label: 'Beige', full: 'Beige et crème', fill: '#E8DCC8' },
+      { id: 'marron', label: 'Marron', full: 'Marron et caramel', fill: '#B9784A' },
+      { id: 'gris', label: 'Gris', full: 'Gris', fill: '#C8CCD2' },
+      { id: 'vert', label: 'Vert', full: 'Vert', fill: '#2F5544' }
+    ];
+    const fillOf = (id) => { const t = TEINTES.find((x) => x.id === id); return t ? t.fill : ''; };
+    const sisters = ORDER.filter((k) => k !== key).map((k) => ({ label: COLS[k].label, href: COLS[k].href, fill: fillOf(k), hasDot: !!fillOf(k) }))
+      .concat([{ label: COFFRET.label, href: COFFRET.href, fill: '', hasDot: false }]);
+    const seoSecs = col.seo.map((sec) => ({
+      h: sec.h || '', hasH: !!sec.h,
+      ps: (sec.p || []).map((t) => ({ t })),
+      lis: (sec.li || []).map((t) => ({ t })), hasLi: !!sec.li
+    }));
+    const tag = SEO[key];
+    const serp = { url: 'douceveillee.fr/collections/' + tag.handle, title: tag.title, meta: tag.meta, tLen: tag.title.length, mLen: tag.meta.length };
+
+    const add = (label) => () => {
+      clearTimeout(this.tt);
+      this.setState({ cart: this.state.cart + 1, toast: label + ' ajouté au panier' });
+      this.tt = setTimeout(() => this.setState({ toast: '' }), 2400);
+    };
+    const still = (list) => list.map((d) => ({ ...d, live: false, still: true }));
+    const veilleeColors = [
+      { name: 'Caramel', fill: '#B9784A', img: IMG.gm, alt: 'Plaid grosse maille Veillée caramel drapé sur un canapé en lin' },
+      { name: 'Crème', fill: '#F1E8DA', img: IMG.creme, alt: 'Plaid grosse maille Veillée crème sur un canapé' },
+      { name: 'Gris perle', fill: '#C8CCD2', img: IMG.gris, alt: 'Plaid grosse maille Veillée gris perle sur un canapé' },
+      { name: 'Vert sapin', fill: '#2F5544', img: IMG.sapin, alt: 'Plaid grosse maille Veillée vert sapin sur un canapé' }
+    ];
+    const vc = veilleeColors[s.veillee];
+    const vDots = veilleeColors.map((c, i) => ({
+      name: c.name, fill: c.fill, live: true, still: false, on: s.veillee === i,
+      ring: s.veillee === i ? '#2E2620' : 'rgba(46,38,32,.15)',
+      scale: s.veillee === i ? 'scale(1.1)' : 'none',
+      pick: () => this.setState({ veillee: i })
+    }));
+    // fams : familles de couleur du produit, avec le nom du coloris ; photo : famille du coloris photographié.
+    // price : grille validée par Raji le 2026-10-12 (sourcing § 5) ; pv : valeur pour le tri, null si le prix n'est pas encore fixé.
+    const catalog = [
+      { id: 'veillee', cats: ['canape', 'lit'], mat: 'maille', motif: '', fams: { marron: 'caramel', beige: 'crème', gris: 'gris perle', vert: 'vert sapin' }, photo: 'toutes', name: 'Plaid grosse maille Veillée', sub: 'Tricot épais, 127 × 172 cm', tag: 'Canapé · Lit', href: 'FicheV2.dc.html', price: '49 €', pv: 49, img: vc.img, alt: vc.alt, dots: vDots, hasColor: true, colorName: vc.name, add: add('Plaid grosse maille Veillée ' + vc.name.toLowerCase()) },
+      { id: 'flocon', cats: ['canape', 'lit'], mat: 'fourrure', motif: '', fams: { beige: 'crème', gris: 'gris perle' }, photo: 'beige', name: 'Plaid fausse fourrure Flocon', sub: 'Poils longs, 150 × 200 cm', tag: 'Canapé · Lit', href: 'FicheFloconV2.dc.html', price: '59 €', pv: 59, img: IMG.fourrure, alt: 'Plaid fausse fourrure Flocon crème sur un fauteuil', dots: still([{ name: 'Crème', fill: '#F1E8DA' }, { name: 'Gris perle', fill: '#C8CCD2' }]), hasColor: false, colorName: '', add: add('Plaid fausse fourrure Flocon') },
+      { id: 'cocon', cats: ['lit'], mat: 'sherpa', motif: '', fams: { marron: 'camel', beige: 'crème' }, photo: 'marron', name: 'Plaid sherpa Cocon', sub: 'Double face bouclette, 100 × 120 cm', tag: 'Lit', href: 'FicheCoconV2.dc.html', price: '35 €', pv: 35, img: IMG.sherpa, alt: 'Plaid sherpa Cocon camel plié au pied d’un lit', dots: still([{ name: 'Camel', fill: '#C9A27C' }, { name: 'Crème', fill: '#F1E8DA' }]), hasColor: false, colorName: '', add: add('Plaid sherpa Cocon') },
+      { id: 'brume', cats: ['canape'], mat: 'polaire', motif: '', fams: { vert: 'vert sauge', beige: 'crème' }, photo: '', name: 'Plaid Brume', sub: 'Polaire lisse, 100 × 150 cm', tag: 'Canapé', href: 'FicheBrumeV2.dc.html', price: '29 €', pv: 29, img: IMG.polaire, alt: 'Plaid Brume vert sauge drapé sur un canapé en lin, un second en crème plié à côté', dots: still([{ name: 'Vert sauge', fill: '#A3B19B' }, { name: 'Crème', fill: '#F1E8DA' }]), hasColor: false, colorName: '', add: add('Plaid Brume') },
+      { id: 'chalet', cats: ['canape'], mat: '', motif: 'tartan', fams: {}, photo: '', name: 'Plaid tartan Chalet', sub: 'Carreaux écossais, rouge et vert sapin', tag: 'Canapé', href: 'FicheChaletV2.dc.html', price: '[PRIX] €', pv: null, img: IMG.tartan, alt: 'Plaid tartan Chalet à carreaux rouge et vert sapin', dots: still([{ name: 'Rouge et vert sapin', fill: 'linear-gradient(90deg, #A3312A 50%, #2F5544 50%)' }]), hasColor: false, colorName: '', add: add('Plaid tartan Chalet') },
+      { id: 'sapiniere', cats: ['canape'], mat: '', motif: 'noel', fams: {}, photo: '', name: 'Plaid de Noël Sapinière', sub: 'Motif nordique, 130 × 150 cm', tag: 'Canapé · Noël', href: 'FicheSapiniereV2.dc.html', price: '29,90 €', pv: 29.9, img: IMG.noel, alt: 'Plaid de Noël Sapinière à motif nordique rouge et crème', dots: still([{ name: 'Rouge et crème', fill: 'linear-gradient(90deg, #A3312A 50%, #F1E8DA 50%)' }]), hasColor: false, colorName: '', add: add('Plaid de Noël Sapinière') },
+      { id: 'nuage', cats: ['enfant'], mat: '', motif: '', fams: { beige: 'crème' }, photo: 'bleu', name: 'Plaid enfant Petit Nuage', sub: 'Petit format tout doux', tag: 'Enfant', href: 'FichePetitNuageV2.dc.html', price: '[PRIX] €', pv: null, img: IMG.enfant, alt: 'Plaid enfant Petit Nuage bleu ciel sur un lit d’enfant', dots: still([{ name: 'Bleu ciel', fill: '#DCE6EE' }, { name: 'Crème', fill: '#F1E8DA' }]), hasColor: false, colorName: '', add: add('Plaid enfant Petit Nuage') },
+      { id: 'coffret', cats: ['coffrets'], mat: '', motif: '', fams: {}, photo: '', name: 'Coffret Soirée', sub: 'Un plaid Veillée, Flocon ou Cocon, une bougie parfumée, une paire de chaussettes douillettes', tag: 'À offrir', href: 'CoffretV2.dc.html', price: '79 €', pv: 79, img: IMG.coffret, alt: 'Coffret kraft ouvert avec un plaid grosse maille caramel, une bougie en verre et des chaussettes tricotées', dots: [], hasColor: false, colorName: '', add: add('Coffret Soirée') },
+      { id: 'coffret-famille', cats: ['coffrets'], mat: '', motif: '', fams: {}, photo: '', name: 'Coffret Veillée en famille', sub: 'Un grand plaid [à définir après sourcing], une bougie parfumée, quatre paires de chaussettes', tag: 'À offrir · Famille', href: 'CoffretV2.dc.html', price: '[PRIX] €', pv: null, img: IMG.famille, alt: 'Coffret kraft ouvert avec un grand plaid, une bougie en verre et quatre paires de chaussettes tricotées', dots: [], hasColor: false, colorName: '', add: add('Coffret Veillée en famille') }
+    ];
+    const inUse = (p, id) => id === 'tous' || p.cats.indexOf(id) !== -1;
+    const inMat = (p, id) => id === 'toutes' || p.mat === id;
+    const inTeinte = (p, id) => id === 'toutes' || !!p.fams[id];
+    const inMotif = (p, id) => id === 'tous' || p.motif === id;
+    // Sous un filtre couleur, un produit dont la photo montre un autre coloris le dit sous son nom.
+    const picked = catalog.filter((p) => inUse(p, s.use) && inMat(p, s.mat) && inTeinte(p, s.teinte) && inMotif(p, s.motif)).map((p) => (
+      s.teinte !== 'toutes' && p.photo !== 'toutes' && p.photo !== s.teinte ? { ...p, sub: p.sub + ', existe en ' + p.fams[s.teinte] } : p
+    ));
+    const dir = s.sort === 1 ? 1 : s.sort === 2 ? -1 : 0;
+    const shown = dir ? picked.slice().sort((a, b) => ((a.pv === null) - (b.pv === null)) || (a.pv === null ? 0 : dir * (a.pv - b.pv))) : picked;
+    const isCoffret = (p) => p.cats.indexOf('coffrets') !== -1;
+    const nPlaids = shown.filter((p) => !isCoffret(p)).length;
+    const nCoffrets = shown.length - nPlaids;
+    const parts = [];
+    if (nPlaids) parts.push(nPlaids + (nPlaids > 1 ? ' plaids' : ' plaid'));
+    if (nCoffrets) parts.push(nCoffrets + (nCoffrets > 1 ? ' coffrets' : ' coffret'));
+    const countLabel = parts.length ? parts.join(', ') : 'Aucun résultat';
+    let seeLabel = 'Aucun plaid pour ces filtres';
+    if (shown.length) {
+      const noun = nPlaids === 0 ? (nCoffrets > 1 ? 'coffrets' : 'coffret') : nCoffrets ? 'articles' : (shown.length > 1 ? 'plaids' : 'plaid');
+      seeLabel = 'Voir ' + shown.length + ' ' + noun;
+    }
+    // Quand la sélection est courte, trois autres plaids sont proposés en dessous : ceux qui la suivent dans le catalogue.
+    const shownIds = shown.map((p) => p.id);
+    const plaids = catalog.filter((p) => !isCoffret(p));
+    const last = shown.length ? plaids.findIndex((p) => p.id === shown[shown.length - 1].id) : -1;
+    const ring = plaids.slice(last + 1).concat(plaids.slice(0, last + 1));
+    const others = shown.length < 3 ? ring.filter((p) => shownIds.indexOf(p.id) === -1).slice(0, 3) : [];
+
+    const look = (on) => ({ ring: on ? '#2E2620' : '#E7DDCF', bg: on ? '#2E2620' : '#ffffff', ink: on ? '#ffffff' : '#2E2620' });
+    const USES = [{ id: 'tous', label: 'Tous' }, { id: 'canape', label: 'Canapé' }, { id: 'lit', label: 'Lit' }, { id: 'enfant', label: 'Enfant' }, { id: 'coffrets', label: 'Coffrets' }];
+    const MATS = [{ id: 'fourrure', label: 'Fausse fourrure' }, { id: 'maille', label: 'Grosse maille' }, { id: 'sherpa', label: 'Sherpa' }, { id: 'polaire', label: 'Polaire' }];
+    const MOTIFS = [{ id: 'tartan', label: 'Tartan' }, { id: 'noel', label: 'Noël' }];
+    const VIDX = { marron: 0, beige: 1, gris: 2, vert: 3 };
+    const pickTeinte = (id) => this.setState(id === 'toutes' ? { teinte: 'toutes' } : { teinte: id, veillee: VIDX[id] });
+    const useChips = USES.map((c) => {
+      const on = c.id === 'tous' ? (s.use === 'tous' && s.mat === 'toutes' && s.teinte === 'toutes' && s.motif === 'tous') : s.use === c.id;
+      return { ...c, ...look(on), on, n: catalog.filter((p) => inUse(p, c.id)).length, pick: () => this.setState(c.id === 'tous' ? { use: 'tous', mat: 'toutes', teinte: 'toutes', motif: 'tous' } : { use: c.id }) };
+    });
+    const matChips = MATS.map((c) => {
+      const on = s.mat === c.id;
+      return { ...c, ...look(on), on, n: catalog.filter((p) => p.mat === c.id).length, pick: () => this.setState({ mat: on ? 'toutes' : c.id }) };
+    });
+    const motifChips = MOTIFS.map((c) => {
+      const on = s.motif === c.id;
+      return { ...c, ...look(on), on, n: catalog.filter((p) => p.motif === c.id).length, pick: () => this.setState({ motif: on ? 'tous' : c.id }) };
+    });
+    const colChips = TEINTES.map((c) => {
+      const on = s.teinte === c.id;
+      return { ...c, ...look(on), on, n: catalog.filter((p) => inTeinte(p, c.id)).length, dotRing: on ? '#ffffff' : 'rgba(46,38,32,.18)', pick: () => pickTeinte(on ? 'toutes' : c.id) };
+    });
+    const matOpts = [{ id: 'toutes', label: 'Toutes' }].concat(MATS).map((o) => {
+      const on = s.mat === o.id;
+      return { ...o, ...look(on), on, pick: () => this.setState({ mat: o.id }) };
+    });
+    const motifOpts = [{ id: 'tous', label: 'Tous' }].concat(MOTIFS).map((o) => {
+      const on = s.motif === o.id;
+      return { ...o, ...look(on), on, pick: () => this.setState({ motif: o.id }) };
+    });
+    const useOpts = USES.map((o) => {
+      const on = s.use === o.id;
+      return { ...o, ...look(on), on, pick: () => this.setState({ use: o.id }) };
+    });
+    const colOpts = [{ id: 'toutes', label: 'Toutes', full: 'Toutes', fill: '' }].concat(TEINTES).map((o) => {
+      const on = s.teinte === o.id;
+      return { ...o, ...look(on), on, hasDot: !!o.fill, dotRing: on ? '#ffffff' : 'rgba(46,38,32,.18)', pick: () => pickTeinte(o.id) };
+    });
+    const sortList = ['Pertinence', 'Prix croissant', 'Prix décroissant'];
+    const sorts = sortList.map((label, i) => ({ label, on: s.sort === i, bg: s.sort === i ? '#F3E9DC' : 'transparent', pick: () => this.setState({ sort: i, sortOpen: false }) }));
+    const sortOpts = sortList.map((label, i) => ({ label, ...look(s.sort === i), on: s.sort === i, pick: () => this.setState({ sort: i }) }));
+    const nActive = (s.use !== 'tous' ? 1 : 0) + (s.mat !== 'toutes' ? 1 : 0) + (s.teinte !== 'toutes' ? 1 : 0) + (s.motif !== 'tous' ? 1 : 0);
+    const faq = col.faq.map((f, i) => {
+      const open = s.open === i;
+      return { ...f, open, sign: open ? '−' : '+', signBg: open ? '#2E2620' : '#F3E9DC', signInk: open ? '#fff' : '#7E5130', toggle: () => this.setState({ open: open ? -1 : i }) };
+    });
+    return {
+      img: IMG, col, sisters, useChips, matChips, motifChips, colChips, shown, others, hasOthers: others.length > 0, isEmpty: shown.length === 0,
+      sorts, sortOpts, matOpts, motifOpts, useOpts, colOpts, faq, seoSecs, serp,
+      notTous: key !== 'tous',
+      serpOpen: s.serp, serpChev: s.serp ? 'rotate(180deg)' : 'none',
+      toggleSerp: () => this.setState({ serp: !this.state.serp }),
+      countLabel, seeLabel, nActive, hasActive: nActive > 0,
+      sortLabel: sortList[s.sort], sortOpen: s.sortOpen,
+      sortChevron: s.sortOpen ? 'rotate(180deg)' : 'none',
+      toggleSort: () => this.setState({ sortOpen: !this.state.sortOpen }),
+      sheetOpen: s.sheet,
+      openSheet: () => this.setState({ sheet: true, sortOpen: false }),
+      closeSheet: () => this.setState({ sheet: false }),
+      sheetKey: (e) => { if (e.key === 'Escape') this.setState({ sheet: false }); },
+      reset: () => this.setState({ use: 'tous', mat: 'toutes', teinte: 'toutes', motif: 'tous', sort: 0 }),
+      cart: s.cart, hasCart: s.cart > 0, toast: !!s.toast, toastText: s.toast,
+      reassure: [
+        { title: 'Dimensions exactes', sub: 'sur chaque fiche', icon: 'M3 7h18M3 7v4M21 7v4M7 7v2M11 7v2M15 7v2M19 7v2M4 17h16' },
+        { title: 'Retours 14 jours', sub: 'simples et sans justification', icon: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4' },
+        { title: 'Paiement sécurisé', sub: 'carte bancaire', icon: 'M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z' },
+        { title: 'Une vraie personne', sub: 'répond à vos messages', icon: 'M4 6h16v10H8l-4 4z' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

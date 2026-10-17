@@ -1,0 +1,101 @@
+[
+ {
+  "type": "colonnes",
+  "kicker": "Deux chats, deux territoires",
+  "titre": "À deux, le problème n'est pas la place. C'est qui dort au-dessus de l'autre.",
+  "chapo": "Deux chats dans un appartement se partagent mal un seul perchoir. Celui-ci en propose deux, plus un hamac et deux niches fermées : chacun peut se retirer sans négocier avec l'autre.",
+  "colonnes": [
+   [
+    "Tout en haut",
+    "Le plateau du sommet, à 184 cm annoncés. Le poste que personne ne partage."
+   ],
+   [
+    "Le hamac",
+    "Suspendu sous un plateau. Dormir en hauteur sans occuper le perchoir."
+   ],
+   [
+    "Les deux niches",
+    "Fermées, l'une au-dessus de l'autre. Deux endroits où disparaître."
+   ],
+   [
+    "Les sept poteaux",
+    "Gainés de sisal, plus un griffoir au pied. La griffade sur toute la hauteur."
+   ]
+  ],
+  "image": 1,
+  "src": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-deux-chats.webp?v=1788381570",
+  "alt": "Deux chats installes a deux niveaux differents de l'arbre de 184 cm, dans un salon"
+ },
+ {
+  "type": "texte_image",
+  "kicker": "Les matières",
+  "titre": "Du sisal naturel sur les poteaux, de la peluche sur les plateaux",
+  "chapo": "On dit ce qu'il y a. La structure est en panneau de particules habillé de peluche, pas en bois massif : c'est ce qui tient ce prix. Les poteaux, eux, sont gainés de sisal 100 % naturel, et c'est là que tout se joue pour vos meubles.",
+  "specs": [
+   [
+    "Hauteur",
+    "184 cm annoncés"
+   ],
+   [
+    "Empreinte au sol",
+    "53 × 43 cm"
+   ],
+   [
+    "Poids une fois monté",
+    "10 kg"
+   ],
+   [
+    "Poteaux",
+    "sisal 100 % naturel"
+   ],
+   [
+    "Structure",
+    "panneau de particules, peluche"
+   ],
+   [
+    "Entretien",
+    "nettoyage localisé, housses non amovibles"
+   ]
+  ],
+  "image": 2,
+  "src": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-matieres.webp?v=1788381573",
+  "alt": "Poteau gaine de sisal naturel contre un plateau en peluche beige, vus de pres"
+ },
+ {
+  "type": "image_texte",
+  "kicker": "L'emprise au sol",
+  "titre": "53 × 43 cm. C'est la place qu'il vous prend, et c'est écrit.",
+  "paras": [
+   "Un arbre haut fait peur au petit salon. Celui-ci monte à 184 cm annoncés en ne posant que 53 cm sur 43 par terre, soit à peu près l'empreinte d'un fauteuil de bureau.",
+   "Sortez un mètre avant de commander. C'est la seule façon honnête de savoir s'il passe chez vous, et c'est pour ça qu'on affiche la cote au lieu de dire « compact »."
+  ],
+  "note": "Ces trois cotes viennent de la fiche technique du fournisseur.",
+  "image": 4,
+  "src": "https://cdn.shopify.com/s/files/1/1028/6730/4831/files/ch-a1-emprise.webp?v=1788381577",
+  "alt": "Base de l'arbre de 184 cm posee au sol entre un canape et un mur"
+ },
+ {
+  "type": "faq",
+  "kicker": "Questions fréquentes",
+  "titre": "Trois questions sur cet arbre de 184 cm",
+  "questions": [
+   [
+    "Il convient vraiment à deux chats ?",
+    "C'est ce pour quoi il est dessiné : deux niches fermées, deux perchoirs et un hamac. Trois couchages séparés plus un quatrième en hauteur, ça suffit à éviter la plupart des conflits de territoire."
+   ],
+   [
+    "Et si mon chat ne l'adopte pas ?",
+    "Neuf fois sur dix, c'est l'emplacement : le guide « Les 7 premiers jours », à lire en ligne, est là justement pour ça. Si vous changez d'avis avant de le monter, trente jours pour nous le renvoyer, port compris."
+   ],
+   [
+    "Qu'est-ce qui arrive dans le carton ?",
+    "Toutes les pièces à plat, la visserie et la notice. Le montage se fait par vos soins, il n'y a rien d'autre à acheter."
+   ]
+  ]
+ },
+ {
+  "type": "signature",
+  "titre": "Ce qui est écrit est ce qui est constaté.",
+  "texte": "Votre chat passe sa vie entière dans votre salon, et vous méritez de savoir ce que vous lui achetez. Chaque chiffre de cette page vient du fabricant ou de nos mesures. Sa source est dite en clair, ou le chiffre n'est pas affiché."
+ }
+]

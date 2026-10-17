@@ -43,6 +43,7 @@ tags: [ecom, niche]
 - Reels TikTok V2 (`videos/a1-184-tiktok/renders/a1-184-tiktok-A|B|C.mp4`) : 20 s, 16 plans, voix énergique, 3 accroches à tester, rendu le 2026-10-10. Pas encore diffusé.
 - Vidéo 3D « Son royaume » (`videos/a1-184-3d/renders/a1-184-3d.mp4`) : 13 s, salon et chat modélisés en code (Three.js dans HyperFrames), fin sur la vraie photo, 0 $ dépensé, rendue le 2026-10-11. Pas encore diffusée.
 - Vidéo Blender « Votre canapé ne mérite pas ça » (`videos/a1-184-blender/renders/a1-184-canape-A|B|C.mp4`) : 15 s, 8 plans, chaton peluche et salon modélisés dans Blender (rendu EEVEE), voix Piper locale, 3 accroches, fin sur la vraie photo, 0 $ dépensé, rendue le 2026-10-12. Pas encore diffusée.
+- Comptes sociaux créés le 2026-10-11 : Instagram https://www.instagram.com/chatelierss/ · TikTok https://www.tiktok.com/@chatelierss · Pinterest https://www.pinterest.com/Chatelierss/. Laissés vivre à la main 2 à 3 jours, publication automatique pas avant le 13/10. Liens en ligne dans le footer depuis le 11/10 ; `sameAs` du JSON-LD écarté par Raji.
 - `assets/chat-g4-souris/` — 5 slides le 30/08, en ligne
 - `assets/chat-m2-parcours5/` — 6 slides le 30/08, en ligne
 - `assets/chat-b1-herbe/` — 4 slides le 30/08, en ligne

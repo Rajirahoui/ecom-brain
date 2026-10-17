@@ -8,6 +8,26 @@ updated: 2026-10-05
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-15] : Flora résilié, lancement de l'organique TikTok et Insta, 14 carrousels prêts
+
+- **Flora Starter résilié par Raji**, actif jusqu'au 10/11, solde de 15,89 $ à dépenser avant (environ 22 plans Kling de 5 s).
+- **Teardown de 41 créas statiques** (15 pubs Meta, 6 TrendTrack, 20 carrousels TikTok organiques) : l'angle « un meuble qui va avec le salon » sur 22 créas sur 41, carrousels TikTok à 8 slides en médiane, l'organique FR en mode photo plafonne à 1 310 likes. Détail : `Niches/arbre-a-chat/Teardown — créas statiques TikTok (2026-10-15)`.
+- **Décision : angles et structures repris, jamais les phrases** des concurrents (parasitisme, et leur texte décrit leur produit).
+- **Outil de rendu** `Niches/arbre-a-chat/statiques/outils/` (validateur copy et HALAL, gabarit HTML, rendu Chrome headless en 1080 × 1920 et 1080 × 1350), 34 tests verts. Slide photo pleine page au style natif TikTok.
+- **30 images sans légende** produites par inpainting OpenCV dans `assets/<produit>/organique/`, chacune contrôlée à l'œil.
+- **14 carrousels J01 à J14** dans `Niches/arbre-a-chat/statiques/sortie/`, légende et hashtags par jour. Aucune femme, aucun chiffre ni avis inventé, aucune fausse urgence, matières vraies (le « bois » réservé au parcours mural pin massif, à la cabane et au perchoir).
+- **Prochaine étape : Raji relit les planches et poste J01.**
+
+## [2026-10-13 → 14] : chute GSC expliquée, passe SEO collections et fiches, 5 produits et 6 coloris en DRAFT
+
+- **Chute des impressions (140 → 60/jour)** : fin du pic des articles « arbre à chat + enseigne », qui tiennent 3 à 7 jours en top 10 puis tombent à 0. Pages saines. Plus aucun article d'enseigne à écrire ; les 4 déjà programmés sortent. Détail : `Niches/arbre-a-chat/Audit GSC — chute des impressions (2026-10-13).md`.
+- **SEO live, validé par Raji** : métachamp `custom.texte_seo` + rendu dans `ch-collection-generique`, textes de 525 à 616 mots sur 5 collections ; collection `arbre-a-chat-sol-plafond` créée et publiée ; title de `griffoirs` ; seo.title de 24 fiches réécrits sur des requêtes d'attribut (méthode chezneko.com). Collection `hamac-chat` créée NON publiée.
+- **Refusé par Raji le 13/10** : sortir `arbres-a-chat` du « bois », ancres et pied de page.
+- **5 nouveaux produits en DRAFT avec carrousel de 6 images** : hamac radiateur 20,90 €, hamac fenêtre 34,90 €, cabane 57,90 €, perchoir mural 42,90 €, arbre cactus 143 cm 103,90 €. Règle de prix de Raji : Amazon FR + 30 %. Marges nettes 2,31 à 30,62 € ; les deux hamacs sont presque à zéro, signalé.
+- **6 coloris 184 cm** : tous livrables en France au 14/10 (trois annonces), prix alignés sur le beige à 159 €, bandes adaptées (sans poids, sisal teinté sur vert et noir). Carrousels en génération.
+- **Pièges consignés en mémoire** : bloc `seo` remplacé en entier ; accessoire de photo d'ambiance absent du colis (coussin de la cabane) ; onglet ChatGPT caché ; limite d'envoi de fichiers ChatGPT.
+- **Prochaine étape** : contrôler et attacher les galeries des 6 coloris (`a1_coloris_medias.py --ecrire`), poser les images de bandes en `src`, puis GO de Raji pour passer les 11 fiches en ACTIVE (SHIP GATE) et mapper DSERS.
+
 ## [2026-10-09] : baisse de prix de 20 à 41 € sur 16 fiches (des clics, aucune vente)
 
 - Demande de Raji : baisser tous les prix de 20 à 40 € tant que chaque vente reste en bénéfice. Grille recommandée validée par Raji (AskUserQuestion).

@@ -11,7 +11,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-10-11
-updated: 2026-10-11
+updated: 2026-10-12
 tags: [ecom, niche]
 ---
 
@@ -25,3 +25,4 @@ tags: [ecom, niche]
 - [[BRIEF NICHE]] : racine. § 0 écrit le 2026-10-11 (Douce Veillée).
 - Analyse : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-11 — Doudou-nounours et plaid/Synthèse.md`
 - Maquette Douce Veillée v1 (11/10) : https://claude.ai/artifact/Uc5yUWtHdcbR2Epog1Skp5 (accueil en trois palettes + mobile, neige animée, fiche produit interactive coloris et taille + mobile). Illustrations dessinées ; prix, matière, poids et délai en emplacements.
+- Maquette v2 (12/10), même canvas : accueil et fiche en photos d'ambiance générées, hero animé (feu, vapeur, neige). Photos : `visuels/ambiance/` (11 JPEG).

@@ -102,6 +102,7 @@
       <div class="ch-hd-item ch-hd-item--mega" data-mega-trigger="griffoirs">
         <a href="/collections/griffoirs" style="color: inherit; display: flex; align-items: center; gap: 6px;"><span>Griffoirs pour chat</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
       </div>
+      {%- if collections['hamac-chat'].products_count >= 2 -%}<a href="/collections/hamac-chat" style="color: inherit;">Hamacs</a>{%- endif -%}
       <a href="/blogs/conseils" style="color: inherit;">Conseils</a>
       <a href="/pages/notre-histoire" style="color: inherit;">Notre histoire</a>
     </nav>
@@ -128,8 +129,8 @@
   {% render 'ch-mega-panneau',
      cle: 'griffoirs', handle_col: 'griffoirs',
      lab: 'Tous les griffoirs', mot: 'griffoirs',
-     handle_reco: 'composition-feuille-souris',
-     reco_note: 'Les deux motifs posés ensemble sur la zone que le chat a choisie' %}
+     handle_reco: 'griffoir-cactus-chat-83-cm-base-jute',
+     reco_note: 'Trois troncs de 83, 58 et 33 cm gainés de sisal, sur une base ronde de 40 cm' %}
 
   <div class="ch-mega-backdrop"></div>
 
@@ -211,6 +212,9 @@
     {% render 'ch-drawer-famille', handle_col: 'arbres-a-chat', titre: 'Arbres à chat', mot: 'arbres' %}
     {% render 'ch-drawer-famille', handle_col: 'arbres-muraux', titre: 'Arbres à chat muraux', mot: 'parcours' %}
     {% render 'ch-drawer-famille', handle_col: 'griffoirs', titre: 'Griffoirs pour chat', mot: 'griffoirs' %}
+    {%- if collections['hamac-chat'].products_count >= 2 -%}
+    {% render 'ch-drawer-famille', handle_col: 'hamac-chat', titre: 'Hamacs pour chat', mot: 'hamacs' %}
+    {%- endif -%}
 
     <a href="/blogs/conseils" style="color: inherit; text-decoration: none;"><div data-ch-row style="display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid #E2D7C3;">
       <span style="font-size: 18px; font-weight: 700;">Conseils</span>

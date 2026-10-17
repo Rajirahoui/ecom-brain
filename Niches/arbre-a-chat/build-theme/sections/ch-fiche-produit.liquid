@@ -15,7 +15,9 @@
 {% assign matieres = product.metafields.specs.matieres %}
 
 {%- comment -%} Famille, deduite de la collection. Elle porte le fil d'ariane, la garantie et la copy du bump. {%- endcomment -%}
-{% assign famille = 'arbre' %}
+{%- comment -%} hamac-chat et niche-pour-chat sont secondaires : le hamac mural est aussi dans arbres-muraux et doit le rester. {%- endcomment -%}
+{% assign famille = '' %}
+{% assign famille_sec = '' %}
 {% for c in product.collections %}
   {% case c.handle %}
     {% when 'arbres-a-chat' %}{% assign famille = 'arbre' %}
@@ -23,8 +25,12 @@
     {% when 'griffoirs' %}{% assign famille = 'griffoir' %}
     {% when 'pieces-de-rechange' %}{% assign famille = 'piece' %}
     {% when 'accessoires' %}{% assign famille = 'accessoire' %}
+    {% when 'hamac-chat' %}{% assign famille_sec = 'hamac' %}
+    {% when 'niche-pour-chat' %}{% assign famille_sec = 'niche' %}
   {% endcase %}
 {% endfor %}
+{% if famille == '' %}{% assign famille = famille_sec %}{% endif %}
+{% if famille == '' %}{% assign famille = 'arbre' %}{% endif %}
 {% case famille %}
   {% when 'arbre' %}
     {% assign fil_url = '/collections/arbres-a-chat' %}{% assign fil_nom = 'Arbres à chat' %}
@@ -51,6 +57,16 @@
     {% assign gar_titre = "Il n'y touche pas ? On le reprend, port compris." %}
     {% assign gar_texte = "Trente jours pour changer d'avis. On organise le retour et on rembourse. Le transport est pour nous." %}
     {% assign bump_vers = "son coin" %}{% assign seul_label = "À l'unité" %}
+  {% when 'hamac' %}
+    {% assign fil_url = '/collections/hamac-chat' %}{% assign fil_nom = 'Hamacs pour chat' %}
+    {% assign gar_titre = "Il ne s'y couche pas ? On le reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous." %}
+    {% assign bump_vers = "le hamac" %}{% assign seul_label = "Le hamac seul" %}
+  {% when 'niche' %}
+    {% assign fil_url = '/collections/niche-pour-chat' %}{% assign fil_nom = 'Niches pour chat' %}
+    {% assign gar_titre = "Il n'y entre pas ? On la reprend, port compris." %}
+    {% assign gar_texte = "Trente jours pour qu'il l'adopte. Sinon, on organise le retour et on rembourse. Le transport est pour nous." %}
+    {% assign bump_vers = "son abri" %}{% assign seul_label = "À l'unité" %}
 {% endcase %}
 
 <div class="ch-root">

@@ -1,0 +1,542 @@
+{
+  "hamac-radiateur": {
+    "handle": "hamac-radiateur-chat-beige",
+    "titre": "Hamac de radiateur pour chat, beige, jusqu'à 5 kg",
+    "h1": "Hamac de radiateur pour chat, beige, jusqu'à 5 kg",
+    "seo_titre": "Hamac radiateur pour chat, peluche beige, jusqu'à 5 kg",
+    "seo_description": "Un hamac en peluche beige qui s'accroche au radiateur sans outil. 46 × 30 × 25 cm, housse lavable en machine, pour un chat de 5 kg au plus.",
+    "sku": "CHAT-N1-HAMAC-RAD",
+    "benefices": [
+      "Sa sieste au chaud, rien au sol",
+      "S'accroche au radiateur sans outil",
+      "Housse lavable en machine",
+      "Pour un chat de 5 kg au plus",
+      "Peluche beige, cadre en acier"
+    ],
+    "description": "<p>Un <strong>hamac de radiateur</strong> en peluche beige. Il s'accroche au radiateur, et votre chat dort juste au-dessus, au chaud.</p><h3>Ce que vous recevez</h3><ul><li>Un cadre en acier antirouille, avec ses crochets</li><li>Une housse en peluche beige, amovible</li><li>46 × 30 × 25 cm, charge annoncée de 5 kg</li></ul><h2>Le hamac pour chat qui se pose sur le radiateur</h2><p>Le cadre passe par-dessus le radiateur et tient sur deux crochets de 6 et 8 cm. Rien à visser, rien à percer : on l'accroche à la main, on le retire de la même façon. Le fabricant cite aussi le garde-corps et le cadre de porte comme appuis.</p><h2>5 kg au plus</h2><p>Le fabricant annonce une charge de 5 kg et nous nous en tenons à ce chiffre. Pesez votre chat avant de choisir : au-dessus de 5 kg, ce hamac n'est pas pour lui, et un couchage posé au sol lui ira mieux.</p><h2>Une housse qui part en machine</h2><p>La housse en peluche se retire du cadre et passe en machine. Le cadre est en acier antirouille.</p>",
+    "bandes": [
+      {
+        "type": "colonnes",
+        "kicker": "Où le poser",
+        "titre": "Sur le radiateur, là où il cherche déjà la chaleur.",
+        "chapo": "L'hiver, un chat se colle au radiateur. Ce hamac lui donne une place juste au-dessus, sans rien ajouter au sol.",
+        "colonnes": [
+          [
+            "Sur le radiateur",
+            "Le cadre passe par-dessus, le couchage pend devant."
+          ],
+          [
+            "Sous la fenêtre",
+            "Souvent le même radiateur : la chaleur et la rue."
+          ],
+          [
+            "Sur un garde-corps",
+            "Un appui que le fabricant cite aussi."
+          ],
+          [
+            "Sur un cadre de porte",
+            "Autre appui cité par le fabricant."
+          ]
+        ],
+        "image": "02-salon.png"
+      },
+      {
+        "type": "texte_image",
+        "kicker": "Les cotes",
+        "titre": "46 cm de long, 30 de large, 5 kg au plus.",
+        "chapo": "Un couchage pour un seul chat. C'est la charge annoncée par le fabricant, 5 kg, qui dit si ce hamac convient au vôtre.",
+        "specs": [
+          [
+            "Longueur",
+            "46 cm"
+          ],
+          [
+            "Largeur du couchage",
+            "30 cm"
+          ],
+          [
+            "Hauteur",
+            "25 cm"
+          ],
+          [
+            "Crochets",
+            "6 et 8 cm"
+          ],
+          [
+            "Charge annoncée",
+            "5 kg"
+          ]
+        ],
+        "image": "01-packshot.png"
+      },
+      {
+        "type": "image_texte",
+        "kicker": "La housse",
+        "titre": "Une peluche qui se retire et passe en machine",
+        "paras": [
+          "Un couchage de chat finit plein de poils, c'est inévitable. Ici la housse se retire du cadre et se lave en machine.",
+          "Le cadre, lui, est en acier antirouille. Il reste accroché pendant que la housse tourne."
+        ],
+        "note": "Cotes et charge de 5 kg annoncées par le fabricant.",
+        "image": "03-peluche.png"
+      },
+      {
+        "type": "faq",
+        "kicker": "Questions fréquentes",
+        "titre": "Trois questions sur ce hamac de radiateur",
+        "questions": [
+          [
+            "Mon chat pèse 6 kg, ça passe ?",
+            "Non. Le fabricant annonce 5 kg et nous nous en tenons à ce chiffre. Au-delà, prenez un couchage posé au sol ou un arbre à chat."
+          ],
+          [
+            "Comment il tient sur le radiateur ?",
+            "Par deux crochets de 6 et 8 cm qui passent par-dessus. Rien à visser ni à percer : il s'accroche et se décroche à la main."
+          ],
+          [
+            "La housse se lave ?",
+            "Oui. Elle se retire du cadre et passe en machine."
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "titre": "Un couchage se choisit au poids du chat.",
+        "texte": "Un hamac de radiateur porte un chat au-dessus d'une source de chaleur. On le choisit d'abord à sa charge, ensuite à sa couleur. Et chaque chiffre affiché ici vient de la fiche du fabricant."
+      }
+    ]
+  },
+  "hamac-fenetre": {
+    "handle": "hamac-fenetre-chat-ventouses",
+    "titre": "Hamac de fenêtre pour chat à ventouses, ovale 50 × 36 cm",
+    "h1": "Hamac de fenêtre pour chat à ventouses, ovale 50 × 36 cm",
+    "seo_titre": "Hamac fenêtre pour chat, 4 ventouses, ovale 50 × 36 cm",
+    "seo_description": "Un hamac de fenêtre ovale de 50 × 36 cm, tenu à la vitre par quatre ventouses de 85 mm. Coussin épais à bord boudiné, charge annoncée de 13,6 kg.",
+    "sku": "CHAT-N2-HAMAC-FEN",
+    "benefices": [
+      "Il regarde dehors, au soleil",
+      "Quatre ventouses de 85 mm",
+      "Charge annoncée : 13,6 kg",
+      "Coussin épais, bord boudiné",
+      "Rien à percer, rien au sol"
+    ],
+    "description": "<p>Un <strong>hamac de fenêtre</strong> qui se colle à la vitre. Votre chat s'installe à hauteur de rue, au soleil, et le rebord reste libre.</p><h3>Ce que vous recevez</h3><ul><li>Un couchage ovale de 50 × 36 cm, coussin épais à bord boudiné</li><li>Deux supports, chacun avec deux ventouses de 85 mm</li><li>Une charge annoncée de 13,6 kg</li></ul><h2>Le hamac fenêtre qui se pose sans percer</h2><p>Les quatre ventouses de 85 mm sont réparties sur deux supports verticaux. Elles tiennent le couchage contre la vitre, sans vis ni trou, et il change de fenêtre quand vous voulez. Le fabricant cite aussi le marbre, le métal, l'acrylique, le carrelage et le panneau peint.</p><h2>13,6 kg annoncés</h2><p>Le fabricant annonce 30 livres, soit 13,6 kg, et montre un test de charge sur sa fiche. Une ventouse tient sur une surface lisse, propre et sèche : nettoyez la vitre avant de poser le hamac.</p>",
+    "bandes": [
+      {
+        "type": "colonnes",
+        "kicker": "Où le poser",
+        "titre": "Sur la vitre, là où il passe ses journées.",
+        "chapo": "Un chat d'appartement surveille la rue depuis la fenêtre. Ce hamac lui donne un vrai couchage à cet endroit, sans meuble à pousser.",
+        "colonnes": [
+          [
+            "Une fenêtre au soleil",
+            "La chaleur, et la rue à surveiller."
+          ],
+          [
+            "Une porte-fenêtre",
+            "Une grande vitre, de la place pour les supports."
+          ],
+          [
+            "Un carrelage lisse",
+            "Le fabricant le cite parmi les surfaces."
+          ],
+          [
+            "Un panneau peint",
+            "Lisse et propre, il convient aussi."
+          ]
+        ],
+        "image": "02-fenetre.png"
+      },
+      {
+        "type": "texte_image",
+        "kicker": "Les cotes",
+        "titre": "50 × 36 cm, quatre ventouses de 85 mm.",
+        "chapo": "Un couchage ovale pour un chat. Les ventouses vont par deux, sur deux supports verticaux.",
+        "specs": [
+          [
+            "Couchage",
+            "ovale, 50 × 36 cm"
+          ],
+          [
+            "Ventouses",
+            "quatre, de 85 mm"
+          ],
+          [
+            "Supports",
+            "deux, nylon et fibre"
+          ],
+          [
+            "Charge annoncée",
+            "13,6 kg"
+          ]
+        ],
+        "image": "01-packshot.png"
+      },
+      {
+        "type": "image_texte",
+        "kicker": "La fixation",
+        "titre": "Quatre ventouses, et pas un trou dans le mur",
+        "paras": [
+          "Chaque support porte deux ventouses de 85 mm. Le fabricant les donne pour le verre, le marbre, le métal, l'acrylique, le carrelage et le panneau peint.",
+          "Une ventouse tient sur une surface lisse, propre et sèche. Nettoyez la vitre, appuyez chaque ventouse à fond, puis posez le chat."
+        ],
+        "note": "La charge de 13,6 kg est celle annoncée par le fabricant, qui l'exprime en 30 livres.",
+        "image": "03-ventouses.png"
+      },
+      {
+        "type": "faq",
+        "kicker": "Questions fréquentes",
+        "titre": "Trois questions sur ce hamac de fenêtre",
+        "questions": [
+          [
+            "Ça tient vraiment sur une vitre ?",
+            "Le fabricant annonce 13,6 kg et montre un test de charge. La tenue dépend de la surface : posez-le sur une vitre lisse, propre et sèche, et appuyez chaque ventouse à fond."
+          ],
+          [
+            "Sur quelles surfaces ?",
+            "Verre, marbre, métal, acrylique, carrelage et panneau peint, selon la liste du fabricant."
+          ],
+          [
+            "Quelle différence avec le hamac mural ?",
+            "Le hamac mural se visse au mur. Celui-ci se colle à la vitre par ventouses : aucun trou, et il change de fenêtre quand vous voulez."
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "titre": "Au soleil, et sans percer.",
+        "texte": "Un hamac de fenêtre porte un animal vivant contre une vitre. Il se choisit à sa fixation avant sa photo. Et chaque chiffre affiché ici vient de la fiche du fabricant."
+      }
+    ]
+  },
+  "cabane": {
+    "handle": "cabane-chat-bois-toit-sisal",
+    "titre": "Cabane pour chat en bois, toit en sisal, 50 × 40 × 40 cm",
+    "h1": "Cabane pour chat en bois, toit en sisal, 50 × 40 × 40 cm",
+    "seo_titre": "Cabane pour chat en bois, toit en sisal à griffer",
+    "seo_description": "Une cabane pour chat en bois, au toit couvert de sisal à griffer, avec un tapis de 35 cm devant l'entrée. 50 × 40 × 40 cm, à assembler soi-même.",
+    "sku": "CHAT-N3-CABANE",
+    "benefices": [
+      "Il dort dedans, il griffe dessus",
+      "Toit couvert de sisal",
+      "Tapis à griffer devant l'entrée",
+      "Cadre en bois, 50 × 40 × 40 cm",
+      "Une cabane qu'on garde au salon"
+    ],
+    "description": "<p>Une <strong>cabane pour chat</strong> en bois, au toit couvert de sisal. Il dort dedans, il griffe dessus, et elle a sa place au salon.</p><h3>Ce que vous recevez</h3><ul><li>Un cadre en bois à assembler, vis fournies</li><li>Un toit couvert de sisal, qui se griffe</li><li>Un tapis à griffer en sisal de 35 cm devant l'entrée</li></ul><h2>Une cabane pour chat qui se griffe aussi</h2><p>Le fabricant la vend comme un deux-en-un : une tente pour dormir et une zone à griffer. Le toit en pente est couvert de sisal, et un tapis de 35 cm attend devant l'entrée, là où le chat s'étire en sortant.</p><h2>Bois clair et sisal</h2><p>Un cadre en bois clair, du sisal naturel, une entrée à rideaux : elle tient sa place à côté du canapé. Elle mesure 50 × 40 × 40 cm et arrive en pièces, à assembler avec les vis du colis.</p>",
+    "bandes": [
+      {
+        "type": "colonnes",
+        "kicker": "Où la poser",
+        "titre": "Au salon, près de l'endroit où il dort déjà.",
+        "chapo": "Un chat cherche un abri pour dormir et une surface rugueuse pour griffer. Cette cabane fait les deux, et on peut la laisser en vue.",
+        "colonnes": [
+          [
+            "Près du canapé",
+            "Un toit à griffer juste à côté de l'accoudoir."
+          ],
+          [
+            "Dans un coin calme",
+            "Un abri fermé pour les longues siestes."
+          ],
+          [
+            "Près d'une fenêtre",
+            "La lumière sur le tapis de l'entrée."
+          ],
+          [
+            "Dans la chambre",
+            "Pour le chat qui dort près de vous."
+          ]
+        ],
+        "image": "02-salon.png"
+      },
+      {
+        "type": "texte_image",
+        "kicker": "Les cotes",
+        "titre": "50 × 40 × 40 cm, et un tapis de 35 cm devant.",
+        "chapo": "Les cotes viennent du visuel coté du fabricant. La cabane arrive en pièces, avec ses vis.",
+        "specs": [
+          [
+            "Longueur",
+            "50 cm"
+          ],
+          [
+            "Largeur",
+            "40 cm"
+          ],
+          [
+            "Hauteur",
+            "40 cm"
+          ],
+          [
+            "Tapis devant l'entrée",
+            "35 cm"
+          ],
+          [
+            "Montage",
+            "à assembler, vis fournies"
+          ]
+        ],
+        "image": "01-packshot.png"
+      },
+      {
+        "type": "image_texte",
+        "kicker": "Le toit",
+        "titre": "Un toit en pente, couvert de sisal",
+        "paras": [
+          "Le fabricant présente cette cabane comme un deux-en-un : une tente pour dormir, une zone à griffer. Le sisal couvre le toit, et le chat s'y dresse pour faire ses griffes.",
+          "Devant l'entrée, le tapis de 35 cm prend le relais pour ceux qui griffent à plat."
+        ],
+        "note": "Cotes publiées par le fabricant sur son visuel coté.",
+        "image": "03-toit.png"
+      },
+      {
+        "type": "faq",
+        "kicker": "Questions fréquentes",
+        "titre": "Trois questions sur cette cabane pour chat",
+        "questions": [
+          [
+            "Elle se monte comment ?",
+            "Elle arrive en pièces : panneaux avant et arrière, tiges rondes et carrées, deux panneaux courbés, le sisal et un sachet de vis. Il faut l'assembler, les vis sont dans le colis."
+          ],
+          [
+            "Il va vraiment griffer le toit ?",
+            "Un chat griffe ce qui est rugueux et sur son passage. Posez la cabane près de l'endroit qu'il griffe aujourd'hui, et laissez-lui quelques jours."
+          ],
+          [
+            "Niche ou cabane, c'est pareil ?",
+            "Les deux mots désignent un abri où le chat dort. Celle-ci a en plus un toit en sisal et un tapis à griffer devant l'entrée."
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "titre": "Un abri qui reste au salon.",
+        "texte": "Une cabane reste sous vos yeux toute l'année, elle doit avoir la tête d'un objet de la maison. Et chaque chiffre affiché ici vient de la fiche du fabricant."
+      }
+    ]
+  },
+  "perchoir-mural": {
+    "handle": "perchoir-mural-chat-incurve",
+    "titre": "Perchoir mural incurvé pour chat, 50 cm, vendu seul",
+    "h1": "Perchoir mural incurvé pour chat, 50 cm, vendu seul",
+    "seo_titre": "Perchoir chat mural incurvé en bois, coussin gris",
+    "seo_description": "Un perchoir mural incurvé de 50 × 25 × 17 cm, en bois avec un coussin gris. Il est vendu seul : une seule pièce à fixer au mur, sans autre module.",
+    "sku": "CHAT-N4-PERCHOIR",
+    "benefices": [
+      "Un poste en hauteur, au mur",
+      "Planche incurvée, coussin gris",
+      "50 cm de long, 25 de profondeur",
+      "Rien au sol, tout passe par le mur",
+      "Vendu seul : une seule pièce"
+    ],
+    "description": "<p>Un <strong>perchoir mural</strong> incurvé en bois, avec son coussin gris. Votre chat a un poste en hauteur, le sol reste libre. Il est vendu seul.</p><h3>Ce que vous recevez</h3><ul><li>Un perchoir incurvé en bois de 50 × 25 × 17 cm</li><li>Son coussin gris, posé sur la courbe</li><li>Son support en bois et ses deux pattes métalliques</li></ul><h2>Un perchoir mural pour chat, vendu à l'unité</h2><p>Ce perchoir est vendu seul : vous ne recevez ni marche, ni nid, ni poteau. Il se fixe seul sur un mur nu, ou il complète un parcours déjà en place.</p><h2>La courbe fait le couchage</h2><p>La planche de bois est cintrée comme un hamac rigide, et le coussin gris en suit la forme. Le chat s'y couche en rond, calé par les bords relevés, à la hauteur où vous l'avez fixé.</p>",
+    "bandes": [
+      {
+        "type": "colonnes",
+        "kicker": "Où le poser",
+        "titre": "Sur un mur nu, à la hauteur qu'il préfère.",
+        "chapo": "Un chat qui a le choix se couche en hauteur, là d'où il voit la pièce. Un seul perchoir suffit à lui donner ce poste, sans rien poser au sol.",
+        "colonnes": [
+          [
+            "Au-dessus du canapé",
+            "Il vous surveille de haut, le canapé reste à vous."
+          ],
+          [
+            "Près d'une fenêtre",
+            "La lumière et la rue, depuis le mur."
+          ],
+          [
+            "En bout de parcours",
+            "Il complète un mur déjà équipé."
+          ],
+          [
+            "À portée de saut",
+            "Près d'un meuble d'où il peut monter."
+          ]
+        ],
+        "image": "02-mur.png"
+      },
+      {
+        "type": "texte_image",
+        "kicker": "Les cotes",
+        "titre": "50 cm de long, 25 de profondeur, 17 de haut.",
+        "chapo": "Une seule pièce, cotée par le fabricant sur son visuel. Elle se fixe au mur par son support en bois.",
+        "specs": [
+          [
+            "Longueur",
+            "50 cm"
+          ],
+          [
+            "Profondeur",
+            "25 cm"
+          ],
+          [
+            "Hauteur",
+            "17 cm"
+          ],
+          [
+            "Vendu",
+            "seul, sans autre module"
+          ]
+        ],
+        "image": "01-packshot.png"
+      },
+      {
+        "type": "image_texte",
+        "kicker": "La fixation",
+        "titre": "Un support en bois et deux pattes métalliques",
+        "paras": [
+          "Sous la planche incurvée, un support en bois se fixe contre le mur. Deux pattes métalliques noires y tiennent la planche.",
+          "Choisissez des chevilles adaptées à votre mur, placo, brique ou béton, et visez un montant quand vous le pouvez. Un perchoir reçoit un chat qui saute dessus."
+        ],
+        "note": "Cotes publiées par le fabricant sur son visuel coté.",
+        "image": "05-fixation.png"
+      },
+      {
+        "type": "faq",
+        "kicker": "Questions fréquentes",
+        "titre": "Trois questions sur ce perchoir mural",
+        "questions": [
+          [
+            "Il est vendu avec d'autres pièces ?",
+            "Non. Vous recevez le perchoir seul : la planche incurvée, son coussin et son support. Ni marche, ni nid, ni poteau."
+          ],
+          [
+            "À quelle hauteur le fixer ?",
+            "Là où votre chat l'atteint d'un saut, depuis un meuble ou le dossier du canapé. Plus haut, ajoutez une marche pour qu'il puisse y monter."
+          ],
+          [
+            "Et sur du placo ?",
+            "Adaptez les chevilles à votre mur et visez un montant quand c'est possible : le perchoir reçoit un chat qui saute dessus."
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "titre": "Au mur, ça reste un meuble.",
+        "texte": "Un perchoir mural porte un animal vivant en hauteur : il se fixe comme un meuble, pas comme un cadre. Et chaque chiffre affiché ici vient de la fiche du fabricant."
+      }
+    ]
+  },
+  "arbre-cactus": {
+    "handle": "arbre-a-chat-cactus-143-cm",
+    "titre": "Arbre à chat cactus 143 cm, niche, hamac et perchoir",
+    "h1": "Arbre à chat cactus 143 cm, niche, hamac et perchoir",
+    "seo_titre": "Arbre à chat cactus 143 cm avec niche, hamac et perchoir",
+    "seo_description": "Un arbre à chat cactus vert de 143 cm : niche à deux ouvertures, hamac de 51 × 41 cm, perchoir à rebord au sommet, poteaux de sisal. Base de 55 × 45 cm.",
+    "sku": "CHAT-N5-ARBRE-CACTUS",
+    "benefices": [
+      "143 cm de haut, 55 × 45 au sol",
+      "Niche, hamac et perchoir à rebord",
+      "Poteaux à sections de sisal",
+      "Le vert de nos griffoirs cactus",
+      "Un canapé neuf ? 249 € minimum"
+    ],
+    "description": "<p>Un <strong>arbre à chat cactus</strong> de 143 cm, en fausse fourrure verte, avec un bras de cactus sur le poteau avant. Il porte une niche, un hamac et un grand perchoir à rebord.</p><h3>Ce que vous recevez</h3><ul><li>Un arbre de 143 cm sur une base de 55 × 45 cm</li><li>Une niche de 30 × 30 × 25 cm à deux ouvertures</li><li>Un hamac de 51 × 41 cm sur cadre métallique</li><li>Un perchoir de 45 × 30 cm à rebord, coussin lavable</li><li>La notice et les outils pour l'assembler</li></ul><h2>L'arbre à chat cactus, du sol au perchoir</h2><p>En bas, le hamac tendu sur son cadre métallique. Au-dessus, une plateforme ronde de 25 cm, puis la niche à deux ouvertures, posée sur un plateau. Tout en haut, un perchoir de 45 × 30 cm avec un rebord de 10 cm : le chat s'y allonge et garde la pièce à l'œil. Une balle pend sous le perchoir.</p><h2>Panneau, fausse fourrure et sisal</h2><p>La structure est en panneau de particules, habillée de fausse fourrure verte. Les poteaux portent des sections de sisal pour les griffes. Le coussin du perchoir se retire et passe en machine.</p>",
+    "bandes": [
+      {
+        "type": "colonnes",
+        "kicker": "Étage par étage",
+        "titre": "Quatre postes sur 143 cm.",
+        "chapo": "Un chat ne dort pas toujours au même endroit. Ici il choisit entre le hamac, la niche et le perchoir du sommet, avec du sisal sur le trajet.",
+        "colonnes": [
+          [
+            "Le perchoir du haut",
+            "45 × 30 cm, et un rebord de 10 cm pour s'y caler."
+          ],
+          [
+            "La niche",
+            "30 × 30 × 25 cm, deux ouvertures pour entrer et sortir."
+          ],
+          [
+            "Le hamac",
+            "51 × 41 cm, tendu sur un cadre métallique."
+          ],
+          [
+            "La plateforme ronde",
+            "25 cm, une marche entre le hamac et la niche."
+          ]
+        ],
+        "image": "02-salon.png"
+      },
+      {
+        "type": "texte_image",
+        "kicker": "Les cotes",
+        "titre": "143 cm de haut sur 55 × 45 cm au sol.",
+        "chapo": "Les cotes viennent du visuel coté du fabricant pour ce modèle de 143 cm. L'arbre arrive en pièces, avec sa notice.",
+        "specs": [
+          [
+            "Hauteur",
+            "143 cm"
+          ],
+          [
+            "Base",
+            "55 × 45 cm"
+          ],
+          [
+            "Perchoir du haut",
+            "45 × 30 cm, rebord de 10 cm"
+          ],
+          [
+            "Niche",
+            "30 × 30 × 25 cm"
+          ],
+          [
+            "Hamac",
+            "51 × 41 cm"
+          ],
+          [
+            "Plateforme ronde",
+            "25 cm de diamètre"
+          ]
+        ],
+        "image": "01-packshot.png"
+      },
+      {
+        "type": "image_texte",
+        "kicker": "Les matières",
+        "titre": "Panneau de particules, fausse fourrure verte et sisal",
+        "paras": [
+          "La structure est en panneau de particules, habillée de fausse fourrure verte. Nous l'écrivons tel que le fabricant l'annonce.",
+          "Les poteaux portent des sections de sisal, là où le chat griffe. Le coussin du perchoir se retire et passe en machine."
+        ],
+        "note": "Matières et cotes annoncées par le fabricant.",
+        "image": "03-sisal.png"
+      },
+      {
+        "type": "faq",
+        "kicker": "Questions fréquentes",
+        "titre": "Trois questions sur cet arbre à chat cactus",
+        "questions": [
+          [
+            "C'est le même vert que les griffoirs cactus ?",
+            "Oui, même fabricant et même vert. Les griffoirs ont des têtes de cactus en peluche ; l'arbre a des poteaux lisses et un seul bras de cactus, sur le poteau avant."
+          ],
+          [
+            "Il faut le monter ?",
+            "Oui. Il arrive en pièces, avec la notice et les outils pour l'assembler."
+          ],
+          [
+            "Le perchoir se lave ?",
+            "Son coussin se retire et passe en machine."
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "titre": "Un cactus qu'on garde au salon.",
+        "texte": "Un arbre à chat reste des années dans la pièce où vous vivez. Celui-ci a une forme qu'on accepte de voir tous les jours. Et chaque chiffre affiché ici vient de la fiche du fabricant."
+      }
+    ],
+    "grille": {
+      "dimensions_grille": "55 × 45 × 143 cm",
+      "matiere": "Panneau de particules, fausse fourrure, sisal",
+      "nb_chats": "Deux chats, chacun son couchage",
+      "profil_chat": "Grimpeur qui dort en hauteur",
+      "entretien_grille": "Coussin du perchoir lavable en machine",
+      "montage": "Notice et outils fournis",
+      "grille_note": "Cotes et matières annoncées par le fabricant. Le nombre de chats et le profil sont notre conseil."
+    }
+  }
+}

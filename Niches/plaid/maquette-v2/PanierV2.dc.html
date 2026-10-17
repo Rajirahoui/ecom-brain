@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Douce Veillée v2, panier</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.9}
+.cn{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.h1c{font-size:52px;line-height:1.05;margin:0;font-weight:600}
+.kick{margin:0;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border-radius:999px;font-weight:800;font-size:17px;box-sizing:border-box;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(46,38,32,.18)}
+.ph{position:relative;overflow:hidden;border-radius:26px;background:#E9DCCB}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cart{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:48px;align-items:start}
+.recap{position:sticky;top:138px}
+.line{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:22px;align-items:center}
+.lineside{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.rise{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:50;animation:rise .35s ease both}
+.mbar{display:none}
+@media (prefers-reduced-motion: reduce){.rise,.toast{animation:none}.btn{transition:none}}
+@media (max-width:820px){
+.cn{font-size:16px}
+.wrap{padding:0 20px}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.h1c{font-size:36px}
+.btn{width:100%}
+.cart{grid-template-columns:minmax(0,1fr);gap:28px}
+.recap{position:static}
+.line{grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start}
+.lineside{grid-column:1 / -1;flex-direction:row;justify-content:space-between;align-items:center}
+.upsell{flex-wrap:wrap}
+.upsell .ph{width:84px !important;height:84px !important}
+.upsell button{width:100%}
+.toast{bottom:96px}
+.mbar{display:flex;position:sticky;bottom:0;z-index:30}
+}
+</style>
+</helmet>
+<div class="cn" style="background: #FBF7F1; color: #2E2620">
+
+<div style="position: sticky; top: 0; z-index: 40"><dc-import name="EnteteV2" actif="" panier="{{count}}" hint-size="100%,118px"></dc-import></div>
+
+<div class="wrap" style="padding-top: 14px; padding-bottom: 18px; font-size: 14px; opacity: .72"><a href="AccueilV2.dc.html">Accueil</a> / Panier</div>
+
+<sc-if value="{{hasLines}}" hint-placeholder-val="{{ true }}">
+<section class="wrap" style="padding-bottom: 88px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 30px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="kick" style="color: #7E5130">Votre commande</p><h1 class="serif h1c">Votre panier</h1></div>
+<span style="font-weight: 800; font-size: 15px" aria-live="polite">{{countLabel}}</span>
+</div>
+
+<div class="cart">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; border-top: 1px solid #E7DDCF">
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="2">
+<div class="line rise" style="padding: 22px 0; border-bottom: 1px solid #E7DDCF">
+<a href="{{l.href}}" class="ph" style="display: block; aspect-ratio: 4 / 5; border-radius: 20px"><img src="{{l.img}}" alt="{{l.alt}}"></a>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<a href="{{l.href}}"><strong class="serif" style="font-size: 22px; font-weight: 600; line-height: 1.2">{{l.name}}</strong></a>
+<span style="font-size: 15px">Coloris : <strong>{{l.color}}</strong></span>
+<span style="font-size: 15px">Taille : <strong>{{l.size}}</strong></span>
+<span style="font-size: 14px; opacity: .72">{{l.note}}</span>
+</div>
+<div class="lineside">
+<span style="font-weight: 800; font-size: 18px; white-space: nowrap">{{l.lineTotal}}</span>
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="display: flex; align-items: center; border: 2px solid #E7DDCF; border-radius: 999px; background: #ffffff; height: 48px">
+<button aria-label="Retirer un {{l.name}}" onClick="{{l.minus}}" disabled="{{l.atMin}}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #2E2620; opacity: {{l.minusOp}}">−</button>
+<span style="min-width: 26px; text-align: center; font-weight: 800" aria-live="polite">{{l.qty}}</span>
+<button aria-label="Ajouter un {{l.name}}" onClick="{{l.plus}}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #2E2620">+</button>
+</div>
+<button onClick="{{l.remove}}" style="min-height: 44px; border: 0; background: transparent; padding: 0 4px; font-family: inherit; font-size: 14px; font-weight: 800; color: #7E5130; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Retirer</button>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+
+<sc-if value="{{showUpsell}}" hint-placeholder-val="{{ true }}">
+<div class="upsell rise" style="background: #2E2620; color: #F7EFE4; border-radius: 26px; padding: 16px; display: flex; gap: 18px; align-items: center">
+<div class="ph" style="flex: none; width: 112px; height: 112px; border-radius: 18px"><img src="{{img.coffret}}" alt="Coffret kraft ouvert avec un plaid grosse maille caramel, une bougie en verre et des chaussettes tricotées"></div>
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 4px; line-height: 1.4">
+<strong class="serif" style="font-size: 21px; font-weight: 600">Passez au Coffret Soirée</strong>
+<span style="font-size: 15px; opacity: .85">Un plaid au choix, une bougie parfumée et une paire de chaussettes douillettes, dans une boîte prête à offrir. 79 €</span>
+<a href="CoffretV2.dc.html" style="align-self: flex-start; font-size: 14px; font-weight: 800; color: #F2D3A6; text-decoration: underline; text-underline-offset: 3px">Pour toute la famille : le Coffret Veillée en famille</a>
+</div>
+<button onClick="{{addCoffret}}" style="flex: none; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 2px solid #F2D3A6; background: #F2D3A6; color: #2E2620; font-weight: 800; font-family: inherit; font-size: 15px; cursor: pointer">Ajouter</button>
+</div>
+</sc-if>
+
+<a href="CollectionV2.dc.html" style="align-self: flex-start; font-weight: 800; color: #7E5130; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Continuer mes achats</a>
+</div>
+
+<aside class="recap" aria-label="Récapitulatif">
+<div style="background: #ffffff; border: 1px solid #EFE6DA; border-radius: 30px; padding: 30px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 18px 50px rgba(46,38,32,.06)">
+<h2 class="serif" style="margin: 0; font-size: 28px; font-weight: 600">Récapitulatif</h2>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>Sous-total ({{countLabel}})</span><strong>{{subtotal}}</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>Livraison</span><strong>[FRAIS_PORT]</strong></div>
+</div>
+<div style="background: #F3E9DC; border-radius: 20px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<strong style="display: flex; align-items: center; gap: 8px; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7E5130" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Délai de livraison</strong>
+<div style="display: flex; justify-content: space-between; gap: 10px"><span>Préparation</span><span>[DELAI_PREPARATION] jours ouvrés</span></div>
+<div style="display: flex; justify-content: space-between; gap: 10px"><span>Acheminement</span><span>[DELAI_ACHEMINEMENT] jours ouvrés</span></div>
+<div style="display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid #EAD7BF; padding-top: 8px; font-weight: 800"><span>Total</span><span>[DELAI_TOTAL] jours ouvrés</span></div>
+<span style="opacity: .75">Livraison en [PAYS_LIVRES].</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="promo" style="font-size: 14px; font-weight: 800">Code promo</label>
+<div style="display: flex; gap: 8px">
+<input id="promo" type="text" placeholder="Votre code" autocomplete="off" style="flex: 1; min-width: 0; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 2px solid #E7DDCF; background: #FBF7F1; font-family: inherit; font-size: 15px; color: #2E2620; box-sizing: border-box">
+<button style="flex: none; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid #2E2620; background: transparent; font-family: inherit; font-weight: 800; font-size: 15px; color: #2E2620; cursor: pointer">Appliquer</button>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid #E7DDCF; padding-top: 16px">
+<strong style="font-size: 18px">Total</strong>
+<span style="text-align: right"><strong class="serif" style="font-size: 32px; font-weight: 600">{{subtotal}}</strong> <span style="font-size: 14px; opacity: .75">TTC, livraison [FRAIS_PORT] en plus</span></span>
+</div>
+<span style="font-size: 13px; opacity: .75; margin-top: -10px">TVA non applicable, article 293 B du CGI</span>
+<button class="btn" style="width: 100%; background: #7E5130; color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Passer la commande</button>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<span style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7E5130" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé par carte bancaire</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7E5130" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours, sans justification</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7E5130" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H8l-4 4z"></path></svg><span>Une question ? Une vraie personne répond au <a href="tel:+33781233628" style="font-weight: 800; text-decoration: underline; text-underline-offset: 3px">+33 7 81 23 36 28</a></span></span>
+</div>
+</div>
+</aside>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{isEmpty}}" hint-placeholder-val="{{ false }}">
+<section class="wrap" style="padding-top: 40px; padding-bottom: 110px">
+<div class="rise" style="background: #F3E9DC; border-radius: 34px; padding: 64px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span style="width: 88px; height: 88px; border-radius: 50%; background: #ffffff; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg></span>
+<h1 class="serif h1c" style="font-size: 44px">Votre panier est vide</h1>
+<p style="margin: 0; font-size: 18px; max-width: 460px">Il attend son plaid. Canapé, lit ou chambre d'enfant : trouvez celui qui vous tiendra chaud cet hiver.</p>
+<a class="btn" href="CollectionV2.dc.html" style="background: #7E5130; color: #ffffff; margin-top: 8px">Découvrir nos plaids<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="GuideV2.dc.html" style="font-weight: 800; color: #7E5130; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center">Voir le guide des tailles</a>
+</div>
+</section>
+</sc-if>
+
+<section class="wrap" style="padding-bottom: 80px">
+<div class="g4" style="border-top: 1px solid #E7DDCF; padding-top: 36px">
+<sc-for list="{{reassure}}" as="r" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 16px; background: #F3E9DC; color: #7E5130; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{r.icon}}"></path></svg></span>
+<div style="display: flex; flex-direction: column; line-height: 1.35"><strong style="font-size: 15px">{{r.title}}</strong><span style="font-size: 14px; opacity: .72">{{r.sub}}</span></div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<footer style="background: #2E2620; color: #F7EFE4">
+<div class="wrap" style="padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 12px"><span class="serif" style="font-size: 27px; font-weight: 600">Douce Veillée</span><span style="font-size: 15px; opacity: .8">Des plaids tout doux pour les soirées d'hiver en famille.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Boutique</strong><a href="CollectionCanapeV2.dc.html">Plaid pour canapé</a><a href="CollectionLitV2.dc.html">Plaid pour lit et grands formats</a><a href="FichePetitNuageV2.dc.html">Plaid enfant</a><a href="CoffretV2.dc.html">Coffrets</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Aide</strong><a href="GuideV2.dc.html">Guide des tailles</a><a href="AideV2.dc.html">Livraison</a><a href="AideV2.dc.html">Retours</a><a href="AideV2.dc.html">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong>Informations</strong><a href="LegalV2.dc.html">Mentions légales</a><a href="LegalV2.dc.html">CGV</a><a href="LegalV2.dc.html">Confidentialité</a></div>
+</div>
+<span style="font-size: 13px; opacity: .65">© Douce Veillée. Prix TTC. Rétractation 14 jours.</span>
+</div>
+</footer>
+
+<sc-if value="{{hasLines}}" hint-placeholder-val="{{ true }}">
+<div class="mbar" style="background: rgba(251,247,241,.96); border-top: 1px solid #E7DDCF; padding: 10px 14px; gap: 12px; align-items: center; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px)">
+<div style="flex: 1; display: flex; flex-direction: column; line-height: 1.25; min-width: 0"><strong style="font-size: 14px">Sous-total {{subtotal}} TTC</strong><span style="font-size: 12px; opacity: .75">{{countLabel}} · livraison [FRAIS_PORT]</span></div>
+<button class="btn" style="width: auto; min-height: 48px; padding: 0 20px; font-size: 15px; background: #7E5130; color: #ffffff">Passer la commande</button>
+</div>
+</sc-if>
+
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}">
+<div class="toast" role="status" style="background: #2E2620; color: #fff; border-radius: 999px; padding: 14px 22px; font-weight: 800; font-size: 15px; display: flex; gap: 10px; align-items: center; box-shadow: 0 14px 40px rgba(0,0,0,.25)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2D3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>{{toastText}}</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {
+      lines: [
+        { id: 'veillee', qty: 1 },
+        { id: 'cocon', qty: 1 }
+      ],
+      toast: ''
+    };
+  }
+  componentWillUnmount() { clearTimeout(this.tt); }
+  renderVals() {
+    const s = this.state;
+    const IMG = { gm: '/_blob/187a762f3c8d9c540a1144fb3772fad5', sherpa: '/_blob/3d535f5deb2f94a9664396a2fb1d631a', coffret: '/_blob/2a58fe472517a103f2ffc0cfd4146fea' };
+    const CAT = {
+      veillee: { price: 49, name: 'Plaid grosse maille Veillée', color: 'Caramel', size: '127 × 172 cm', note: 'Tricot épais', img: IMG.gm, alt: 'Plaid grosse maille Veillée caramel drapé sur un canapé', href: 'FicheV2.dc.html' },
+      cocon: { price: 35, name: 'Plaid sherpa Cocon', color: 'Camel', size: '100 × 120 cm', note: 'Double face bouclette', img: IMG.sherpa, alt: 'Plaid sherpa Cocon camel plié au pied d’un lit', href: 'FicheCoconV2.dc.html' },
+      coffret: { price: 79, name: 'Coffret Soirée', color: 'Plaid grosse maille Veillée caramel', size: '127 × 172 cm', note: 'Avec une bougie parfumée et une paire de chaussettes douillettes', img: IMG.coffret, alt: 'Coffret kraft ouvert avec un plaid grosse maille caramel, une bougie en verre et des chaussettes tricotées', href: 'CoffretV2.dc.html' }
+    };
+    // Prix de la grille validée par Raji le 2026-10-12 (sourcing § 5). Format français : 49 €, 29,90 €.
+    const euro = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ',')) + ' €';
+    const flash = (msg) => {
+      clearTimeout(this.tt);
+      this.tt = setTimeout(() => this.setState({ toast: '' }), 2400);
+      return msg;
+    };
+    const update = (id, fn) => this.setState({ lines: this.state.lines.map((x) => (x.id === id ? fn(x) : x)) });
+    const lines = s.lines.map((x) => {
+      const p = CAT[x.id];
+      return {
+        ...p, qty: x.qty, lineTotal: euro(Math.round(p.price * x.qty * 100) / 100),
+        atMin: x.qty <= 1, minusOp: x.qty <= 1 ? 0.35 : 1,
+        minus: () => update(x.id, (y) => ({ ...y, qty: Math.max(1, y.qty - 1) })),
+        plus: () => update(x.id, (y) => ({ ...y, qty: y.qty + 1 })),
+        remove: () => this.setState({ lines: this.state.lines.filter((y) => y.id !== x.id), toast: flash(p.name + ' retiré du panier') })
+      };
+    });
+    const count = s.lines.reduce((n, x) => n + x.qty, 0);
+    const subtotal = euro(Math.round(s.lines.reduce((n, x) => n + CAT[x.id].price * x.qty, 0) * 100) / 100);
+    const hasCoffret = s.lines.some((x) => x.id === 'coffret');
+    return {
+      img: IMG, lines, subtotal,
+      count, hasLines: s.lines.length > 0, isEmpty: s.lines.length === 0,
+      countLabel: count + (count > 1 ? ' articles' : ' article'),
+      showUpsell: !hasCoffret,
+      addCoffret: () => {
+        if (this.state.lines.some((x) => x.id === 'coffret')) return;
+        this.setState({ lines: this.state.lines.concat([{ id: 'coffret', qty: 1 }]), toast: flash('Coffret Soirée ajouté au panier') });
+      },
+      toast: !!s.toast, toastText: s.toast,
+      reassure: [
+        { title: 'Dimensions exactes', sub: 'sur chaque fiche', icon: 'M3 7h18M3 7v4M21 7v4M7 7v2M11 7v2M15 7v2M19 7v2M4 17h16' },
+        { title: 'Retours 14 jours', sub: 'simples et sans justification', icon: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4' },
+        { title: 'Paiement sécurisé', sub: 'carte bancaire', icon: 'M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z' },
+        { title: 'Une vraie personne', sub: 'répond à vos messages', icon: 'M4 6h16v10H8l-4 4z' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
