@@ -1,0 +1,105 @@
+{
+ "id": "gid://shopify/DeliveryProfile/150307963211",
+ "default": true,
+ "profileLocationGroups": [
+  {
+   "locationGroup": {
+    "id": "gid://shopify/DeliveryLocationGroup/161021952331"
+   },
+   "locationGroupZones": {
+    "nodes": [
+     {
+      "zone": {
+       "id": "gid://shopify/DeliveryZone/732611248459",
+       "name": "France"
+      },
+      "methodDefinitions": {
+       "nodes": [
+        {
+         "id": "gid://shopify/DeliveryMethodDefinition/1490171986251",
+         "name": "Standard",
+         "active": true,
+         "rateProvider": {
+          "price": {
+           "amount": "7.99"
+          }
+         },
+         "methodConditions": []
+        },
+        {
+         "id": "gid://shopify/DeliveryMethodDefinition/1490171986251?source=RateRangeCondition&source_id=552641298763",
+         "name": "Standard",
+         "active": true,
+         "rateProvider": {
+          "price": {
+           "amount": "0.0"
+          }
+         },
+         "methodConditions": [
+          {
+           "id": "gid://shopify/DeliveryCondition/552641298763?operator=greater_than_or_equal_to",
+           "field": "TOTAL_PRICE"
+          }
+         ]
+        },
+        {
+         "id": "gid://shopify/DeliveryMethodDefinition/1490172019019",
+         "name": "Express",
+         "active": true,
+         "rateProvider": {
+          "price": {
+           "amount": "10.99"
+          }
+         },
+         "methodConditions": []
+        }
+       ]
+      }
+     },
+     {
+      "zone": {
+       "id": "gid://shopify/DeliveryZone/732611313995",
+       "name": "International"
+      },
+      "methodDefinitions": {
+       "nodes": [
+        {
+         "id": "gid://shopify/DeliveryMethodDefinition/1490172084555",
+         "name": "Standard International",
+         "active": true,
+         "rateProvider": {
+          "price": {
+           "amount": "29.0"
+          }
+         },
+         "methodConditions": []
+        }
+       ]
+      }
+     },
+     {
+      "zone": {
+       "id": "gid://shopify/DeliveryZone/732611281227",
+       "name": "UE (Union Européenne)"
+      },
+      "methodDefinitions": {
+       "nodes": [
+        {
+         "id": "gid://shopify/DeliveryMethodDefinition/1490172051787",
+         "name": "Standard International",
+         "active": true,
+         "rateProvider": {
+          "price": {
+           "amount": "22.0"
+          }
+         },
+         "methodConditions": []
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
