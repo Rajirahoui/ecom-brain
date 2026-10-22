@@ -9,8 +9,8 @@
  */
 {
   "sections": {
-    "castelet": {
-      "type": "cl-castelet",
+    "hero": {
+      "type": "cl-hero-plein",
       "settings": {
         "badge": "Peluches toutes douces à offrir",
         "titre": "Le tout premier ami de votre enfant.",
@@ -22,9 +22,8 @@
         "atout_1": "Choisies une à une",
         "atout_2": "Livraison offerte",
         "atout_3": "Retours sous 14 jours",
-        "image": "shopify://shop_images/cal-castelet.jpg",
-        "alt": "Un bébé serre contre sa joue un doudou ourson crème, dans un berceau blanc devant un mur bleu ciel",
-        "preuve": "Un câlin, et c'est l'amour"
+        "image": "shopify://shop_images/cal-hero-papa.jpg",
+        "alt": "Un père assis contre un berceau blanc tient son bébé qui serre un doudou ourson crème"
       }
     },
     "garanties": {
@@ -240,7 +239,7 @@
     }
   },
   "order": [
-    "castelet",
+    "hero",
     "garanties",
     "moments",
     "une",

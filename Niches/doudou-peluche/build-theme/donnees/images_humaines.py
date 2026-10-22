@@ -29,6 +29,7 @@ REMPLACEMENTS = [
 ]
 NOUVEAUX = [
     ("cal-emotion-rire.png", "cal-preuves-rire.jpg", "Un petit garçon rit debout dans son lit, un doudou ourson crème sous le bras"),
+    ("cal-emotion-papa.png", "cal-hero-papa.jpg", "Un père assis contre un berceau blanc tient son bébé qui serre un doudou ourson crème"),
 ]
 GUIDE = ("cal-emotion-papa.png", "cal-guide-premier-doudou.jpg",
          "Un père assis contre un berceau tient son bébé qui serre un doudou ourson crème",
