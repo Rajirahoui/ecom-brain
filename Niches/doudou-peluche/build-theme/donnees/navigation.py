@@ -18,7 +18,8 @@ def _l(titre, url, enfants=()):
 
 def _pied():
     return [
-        _l("Boutique", "/collections/doudou", [
+        _l("Boutique", "/collections/peluche", [
+            _l("Toutes les peluches", "/collections/peluche"),
             _l("Doudou bébé", "/collections/doudou"),
             _l("Doudou personnalisé", "/collections/doudou-personnalise"),
             _l("Doudou lapin", "/collections/doudou-lapin"),
@@ -29,17 +30,19 @@ def _pied():
             _l("Coffret naissance", "/collections/coffret-naissance"),
         ]),
         _l("Aide", "/pages/aide", [
-            _l("Livraison", "/pages/aide#livraison"),
-            _l("Retours", "/pages/aide#retours"),
-            _l("Sécurité de nos doudous", "/pages/securite-doudou"),
-            _l("Conseils", "/blogs/conseils"),
+            _l("Livraison", "/pages/livraison"),
+            _l("Retours", "/pages/retours"),
+            _l("Suivi de commande", "/pages/suivi-de-commande"),
+            _l("Questions fréquentes", "/pages/aide"),
             _l("Contact", "/pages/aide#contact"),
+            _l("Conseils", "/blogs/conseils"),
         ]),
-        _l("Informations", "/policies/legal-notice", [
-            _l("Mentions légales", "/policies/legal-notice"),
-            _l("CGV", "/policies/terms-of-service"),
-            _l("Confidentialité", "/policies/privacy-policy"),
-            _l("Droit de rétractation", "/policies/refund-policy"),
+        _l("Informations", "/pages/mentions-legales", [
+            _l("Mentions légales", "/pages/mentions-legales"),
+            _l("CGV", "/pages/cgv"),
+            _l("CGU", "/pages/cgu"),
+            _l("Confidentialité", "/pages/confidentialite"),
+            _l("Plan du site", "/pages/plan-du-site"),
         ]),
     ]
 
@@ -49,50 +52,28 @@ def _c(titre, handle):
 
 
 def menus_attendus():
-    """Structure cible complète. Le menu en ligne (main-menu) en est la version élaguée : voir elaguer()."""
+    """Structure complete, derivee de arborescence.py (source unique de l'arbre, 21/10)."""
+    import arborescence as ar
+    noeuds = ar.arbre()
+
+    def colonnes(racine):
+        familles = []
+        for n in noeuds:
+            if n["racine"] == racine and n["parent"]:
+                if not familles or familles[-1][0] != n["famille"]:
+                    familles.append((n["famille"], []))
+                familles[-1][1].append(_c(n["menu"], n["handle"]))
+        return [_l(f, f"/collections/{racine}", liens) for f, liens in familles]
+
+    cadeau = colonnes("cadeau-naissance")
+    cadeau.append(_l("Conseils", "/blogs/conseils", [
+        _l("Choisir le premier doudou", "/blogs/conseils/choisir-premier-doudou"),
+        _l("Laver un doudou", "/blogs/conseils/laver-un-doudou")]))
     return {
         "main-menu": [
-            _l("Doudous", "/collections/doudou", [
-                _l("Doudous", "/collections/doudou", [
-                    _c("Doudou bébé", "doudou"), _c("Doudou plat", "doudou-plat"),
-                    _c("Doudou personnalisé", "doudou-personnalise")]),
-                _l("Par animal", "/collections/doudou", [
-                    _c("Doudou lapin", "doudou-lapin"), _c("Doudou ours", "doudou-ours"),
-                    _c("Doudou renard", "doudou-renard"), _c("Doudou vache", "doudou-vache"),
-                    _c("Doudou girafe", "doudou-girafe"), _c("Doudou éléphant", "doudou-elephant"),
-                    _c("Doudou souris", "doudou-souris"), _c("Doudou mouton", "doudou-mouton"),
-                    _c("Doudou lion", "doudou-lion"), _c("Doudou dinosaure", "doudou-dinosaure"),
-                    _c("Doudou hippopotame", "doudou-hippopotame"), _c("Doudou panda", "doudou-panda"),
-                    _c("Doudou tortue", "doudou-tortue")]),
-            ]),
-            _l("Peluches", "/collections/peluche", [
-                _l("Forêt", "/collections/peluche", [
-                    _c("Ours en peluche", "ours-en-peluche"), _c("Peluche lapin", "peluche-lapin"),
-                    _c("Peluche renard", "peluche-renard"), _c("Peluche hérisson", "peluche-herisson")]),
-                _l("Ferme", "/collections/peluche", [
-                    _c("Peluche cheval", "peluche-cheval"), _c("Peluche mouton", "peluche-mouton"),
-                    _c("Peluche cochon", "peluche-cochon"), _c("Peluche poule", "peluche-poule")]),
-                _l("Savane et banquise", "/collections/peluche", [
-                    _c("Peluche koala", "peluche-koala"), _c("Peluche singe", "peluche-singe"),
-                    _c("Peluche panda", "peluche-panda"), _c("Peluche girafe", "peluche-girafe"),
-                    _c("Peluche hippopotame", "peluche-hippopotame")]),
-                _l("Fantastiques", "/collections/peluche", [
-                    _c("Peluche dinosaure", "peluche-dinosaure"), _c("Peluche licorne", "peluche-licorne")]),
-                _l("Domestiques", "/collections/peluche", [_c("Peluche chien", "peluche-chien")]),
-                _l("Pour dormir", "/collections/peluche", [
-                    _c("Peluche musicale bébé", "peluche-musicale-bebe"), _c("Peluche veilleuse", "peluche-veilleuse")]),
-            ]),
-            _c("Doudou personnalisé", "doudou-personnalise"),
-            _l("Cadeau de naissance", "/collections/cadeau-naissance", [
-                _l("Cadeau de naissance", "/collections/cadeau-naissance", [
-                    _c("Idées de cadeau de naissance", "cadeau-naissance"),
-                    _c("Cadeau de naissance garçon", "cadeau-naissance-garcon"),
-                    _c("Coffret naissance", "coffret-naissance")]),
-                _l("Conseils", "/blogs/conseils", [
-                    _l("Choisir le premier doudou", "/blogs/conseils/choisir-premier-doudou"),
-                    _l("Laver un doudou", "/blogs/conseils/laver-un-doudou"),
-                    _l("Sécurité de nos doudous", "/pages/securite-doudou")]),
-            ]),
+            _l("Peluches", "/collections/peluche", colonnes("peluche")),
+            _l("Doudous", "/collections/doudou", colonnes("doudou")),
+            _l("Cadeau de naissance", "/collections/cadeau-naissance", cadeau),
             _l("Conseils", "/blogs/conseils"),
         ],
         "footer": _pied(),
@@ -112,7 +93,7 @@ def _garder(url, comptes, articles_publies):
 
 def elaguer(arbre, comptes, articles_publies):
     """Retire les liens vers une collection de moins de SEUIL produits actifs ou un article non publié,
-    puis les colonnes et les entrées de niveau 1 restées vides."""
+    puis les colonnes restées vides ; une entrée de niveau 1 reste tant que sa propre page passe le seuil."""
     sortie = []
     for t, u, enfants in arbre:
         if not enfants:
@@ -127,7 +108,8 @@ def elaguer(arbre, comptes, articles_publies):
                     cols.append((tt, uu, gardes))
             elif _garder(uu, comptes, articles_publies):
                 cols.append((tt, uu, []))
-        if cols and _garder(u, comptes, articles_publies):
+        if _garder(u, comptes, articles_publies):
+            # sans colonne restante, l'entrée reste un lien simple vers sa propre page
             sortie.append((t, u, cols))
     return sortie
 
@@ -178,7 +160,8 @@ def poser(env, transport=None):
     cible = menus_attendus()
     _poser_menu(env, "menu-apercu", cible["main-menu"], par_handle, transport)
     _poser_menu(env, "pied-apercu", cible["footer"], par_handle, transport)
-    _poser_menu(env, "main-menu", elaguer(cible["main-menu"], comptes, publies), par_handle, transport)
+    # Raji, 21/10 : le menu public montre toute l'arborescence, meme vide (les collections vides sont en noindex).
+    _poser_menu(env, "main-menu", cible["main-menu"], par_handle, transport)
     _poser_menu(env, "footer", elaguer(cible["footer"], comptes, publies), par_handle, transport)
 
 

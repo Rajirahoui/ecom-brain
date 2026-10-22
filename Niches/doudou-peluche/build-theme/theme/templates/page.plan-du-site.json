@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "principal": {
+      "type": "cl-plan-du-site",
+      "settings": {}
+    }
+  },
+  "order": [
+    "principal"
+  ]
+}

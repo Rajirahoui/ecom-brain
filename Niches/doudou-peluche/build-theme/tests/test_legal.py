@@ -7,6 +7,7 @@ from verif_legal import controler_page, liens_footer  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "donnees"))
 import livraison  # noqa: E402
 import legal  # noqa: E402
+import upsert  # noqa: E402
 
 PROPRE = "<main><p>Écrivez à contact@calinuage.com, retours sous 30 jours.</p></main>"
 
@@ -100,6 +101,15 @@ def test_cible_absente_arrete_tout():
     except KeyError:
         return
     raise AssertionError("une cible absente doit lever KeyError")
+
+
+def test_upsert_refuse_un_live_ecrit_ailleurs():
+    assert upsert.verdict("L", "L", "C") == "identique"
+    assert upsert.verdict("L", None, None) == "pousser"
+    assert upsert.verdict("L", "C", "C") == "pousser"
+    assert upsert.verdict("L", "AUTRE", "C") == "refus"
+    assert upsert.verdict('{"a": 1}', '/* auto */\n{\n  "a": 1\n}', None) == "identique"
+    assert upsert.verdict('{"a": 1}', '/* auto */\n{"a": 2}', '{"a": 2}') == "pousser"
 
 
 if __name__ == "__main__":

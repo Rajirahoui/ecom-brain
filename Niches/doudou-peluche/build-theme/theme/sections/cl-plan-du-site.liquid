@@ -1,0 +1,64 @@
+{%- comment -%}
+  Plan du site HTML, porté de Chateliers (ch-plan-du-site). Distinct du sitemap XML de Shopify :
+  c'est une page pour le visiteur, et un second chemin vers les collections hors méga-menu.
+  Tout est calculé : collections avec produits publiés, articles du blog Conseils, pages d'aide.
+{%- endcomment -%}
+{% render 'cl-bandeau-titre', titre: page.title, fil: true, sous: "Toutes les pages de la boutique : collections, peluches, conseils et informations." %}
+<section class="wrap" style="padding-top: 32px; padding-bottom: 88px">
+  <div class="cl-ps">
+    {%- for c in collections -%}
+      {%- if c.handle != 'frontpage' and c.handle != 'all' and c.products_count > 0 -%}
+      <div class="cl-ps-bloc">
+        <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px"><a href="{{ c.url }}">{{ c.title | escape }}</a></h2>
+        <ul>
+          {%- for p in c.products -%}<li><a href="{{ p.url }}">{{ p.title | escape }}</a></li>{%- endfor -%}
+        </ul>
+      </div>
+      {%- endif -%}
+    {%- endfor -%}
+
+    {%- assign conseils = blogs.conseils -%}
+    {%- if conseils and conseils.articles_count > 0 -%}
+    <div class="cl-ps-bloc">
+      <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px"><a href="{{ conseils.url }}">Conseils</a></h2>
+      <ul>
+        {%- for a in conseils.articles -%}<li><a href="{{ a.url }}">{{ a.title | escape }}</a></li>{%- endfor -%}
+      </ul>
+    </div>
+    {%- endif -%}
+
+    <div class="cl-ps-bloc">
+      <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px">Aide et commande</h2>
+      <ul>
+        <li><a href="/pages/aide">Questions fréquentes</a></li>
+        <li><a href="/pages/livraison">Livraison</a></li>
+        <li><a href="/pages/retours">Retours et remboursements</a></li>
+        <li><a href="/pages/suivi-de-commande">Suivi de commande</a></li>
+        <li><a href="/pages/aide#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="cl-ps-bloc">
+      <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px">Informations</h2>
+      <ul>
+        <li><a href="/pages/mentions-legales">Mentions légales</a></li>
+        <li><a href="/pages/cgv">Conditions générales de vente</a></li>
+        <li><a href="/pages/cgu">Conditions générales d'utilisation</a></li>
+        <li><a href="/pages/confidentialite">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.cl-ps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 44px; }
+.cl-ps-bloc { border-top: 1px solid #E3DDD2; padding-top: 16px; min-width: 0; }
+.cl-ps-bloc ul { list-style: none; margin: 0; padding: 0; font-size: 16px; line-height: 1.5; }
+.cl-ps-bloc li a { display: flex; align-items: center; min-height: 40px; color: #273444; overflow-wrap: anywhere; }
+.cl-ps-bloc a:hover { color: #3D6A8E; }
+@media (max-width: 820px) { .cl-ps { grid-template-columns: minmax(0, 1fr); gap: 22px; } }
+</style>
+
+{% schema %}
+{ "name": "Plan du site" }
+{% endschema %}
