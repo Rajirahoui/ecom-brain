@@ -31,7 +31,7 @@
   <div class="wrap hdr-in">
     <div style="display: flex; align-items: center; gap: 4px">
       <button type="button" class="burger" aria-label="Ouvrir le menu" aria-controls="menu-mobile" aria-expanded="false" data-cl="burger" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'burger' %}</button>
-      <a href="{{ routes.root_url }}" style="display: flex; align-items: center; gap: 10px" aria-label="{{ shop.name | escape }}, accueil">{% render 'cl-icone', nom: 'logo' %}<span class="serif logo-t" style="font-size: 28px; font-weight: 600">{{ shop.name }}</span></a>
+      <a href="{{ routes.root_url }}" class="hdr-logo" style="display: flex; align-items: center; gap: 10px" aria-label="{{ shop.name | escape }}, accueil">{% render 'cl-icone', nom: 'logo' %}<span class="serif logo-t" style="font-size: 28px; font-weight: 600">{{ shop.name }}</span></a>
     </div>
     <nav class="navd" aria-label="Menu principal">
       <ul class="navl">
@@ -66,6 +66,23 @@
 {% render 'cl-tiroir-menu', liens: liens, lien_aide: section.settings.lien_aide, carte: carte_tiroir %}
 
 {%- unless template.name == 'cart' -%}{% render 'cl-tiroir-panier' %}{%- endunless -%}
+
+<style>
+  /* Logo centré sur téléphone (22/10) : menu à gauche, recherche et panier à droite. */
+  @media (max-width:820px){
+    .hdr-in{position:relative}
+    .hdr-logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);gap:8px !important}
+    .hdr-logo .logo-t{font-size:22px !important}
+  }
+  @media (max-width:370px){
+    .hdr-logo .logo-t{font-size:19px !important}
+    .hdr-logo .logo-c{width:30px}
+  }
+  @media (max-width:340px){
+    .hdr-logo .logo-t{font-size:15px !important}
+    .hdr-logo .logo-c{width:24px}
+  }
+</style>
 
 {% schema %}
 {
