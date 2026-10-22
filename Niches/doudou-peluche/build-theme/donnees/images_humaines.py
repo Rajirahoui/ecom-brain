@@ -24,7 +24,7 @@ REMPLACEMENTS = [
     ("cal-humain-poche.png", "cal-premiers-calins.jpg", "Un bébé serre un doudou plat lapin contre sa joue, sur une couverture tricotée blanche"),
     ("cal-humain-aventures.png", "cal-ami-aventures.jpg", "Un petit garçon lit une histoire à son ourson en peluche, à l’entrée d’une tente de jeu"),
     ("cal-humain-coffret.png", "cal-coffret.jpg", "Un bébé pose la main sur le doudou ourson d’un coffret ouvert, avec un plaid bébé bleu ciel et une carte"),
-    ("cal-humain-double.png", "cal-double.jpg", "Un petit garçon, un doudou ourson dans son sac à dos, tend la main vers l’ourson posé dans son lit"),
+    ("cal-humain-double.png", "cal-double.jpg", "Un petit garçon serre un doudou ourson crème, son jumeau identique posé dans son lit"),
     ("cal-humain-securite.png", "cal-chambre.jpg", "Un petit garçon serre un ourson en peluche sur le tapis de sa chambre, son père à côté de lui"),
 ]
 NOUVEAUX = [
