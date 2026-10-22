@@ -2,7 +2,7 @@
 type: niche
 niche: "Doudou et peluche"
 statut: design
-etape_suivante: "THÈME LIQUID CODÉ (16/10) : thème maison « Calinuage v2 » non publié #210212127051, aperçu https://016bth-kb.myshopify.com/?preview_theme_id=210212127051 ; harnais outils/verif_calinuage.py 11 pages 0 échec, fiches testées en fenêtre. EN ATTENTE DE RAJI : messages vendeurs (certificats, doudous personnalisés), nom de boutique « Ma boutique », format monétaire « {{amount_with_comma_separator}} € », réglage « Responsable dans l'UE », filtres Search & Discovery (cal.animal, Coloris). Ensuite : vrais produits puis SHIP GATE."
+etape_suivante: "GMC (22/10) : 5 politiques + 9 pages légales, footer complet avec plan du site, livraison France seule offerte, retours 30 jours partout ; juge = build-theme/outils/verif_legal.py (2 échecs restants = e-mail boutique). RAJI : créer contact@calinuage.com chez OVH, puis Paramètres > Général e-mail et téléphone (+33 7 81 23 36 28), puis saisie Merchant Center. STRUCTURE SEO (21/10) : 40 fiches peluche (une couleur ou un animal = une fiche, H1 mot-clé, pastilles sœurs) par build-theme/donnees/fiches_couleurs.py ; arborescence complète 48 collections + maillage en boucle + noindex auto si vide par donnees/arborescence.py ; méga-menu complet ; fil d'Ariane masqué sur téléphone. CARROUSELS PAR COULEUR : 10 fiches publiées le 21/10, quota ChatGPT épuisé ; reprise = relancer la boucle des déclinaisons de carrousel_peluches.py (saute ce qui existe), puis rattraper kawaii-16-renard 04. RAJI : relier les 28 nouvelles fiches dans DSERS (DSERS, 28 fiches à relier (2026-10-21).md) ; activer Shopify Payments (produits « Épuisé » sinon). ENSUITE : SHIP GATE."
 store_url: "016bth-kb.myshopify.com"
 produit_live: ""
 live_depuis: ""
@@ -11,7 +11,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-10-11
-updated: 2026-10-11
+updated: 2026-10-22
 tags: [ecom, niche]
 ---
 
