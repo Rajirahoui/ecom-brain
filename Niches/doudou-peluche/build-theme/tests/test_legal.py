@@ -6,6 +6,7 @@ from verif_legal import controler_page, liens_footer  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "donnees"))
 import livraison  # noqa: E402
+import legal  # noqa: E402
 
 PROPRE = "<main><p>Écrivez à contact@calinuage.com, retours sous 30 jours.</p></main>"
 
@@ -62,6 +63,43 @@ def test_livraison_paliers_remplaces_par_methode_offerte():
 
 def test_livraison_conforme_ne_change_rien():
     assert livraison.changements(_profil([("France", [_m("M9", "0.0")])])) is None
+
+
+def test_textes_sans_trace_chateliers():
+    import re
+    for cle, t in legal.textes().items():
+        for interdit in ["hateliers", "Nos meubles", "votre arbre", "Arbres à chat", "Maine", "/apps/track123", "—", "loris09890"]:
+            assert interdit not in t, (cle, interdit)
+        assert not re.search(r"\b(chats?|arbres?|griffoirs?)\b", t, re.I), (cle, re.search(r"\b(chats?|arbres?|griffoirs?)\b", t, re.I))
+
+
+def test_textes_portent_les_valeurs_de_raji():
+    t = legal.textes()
+    for cle in ["SHIPPING_POLICY", "livraison"]:
+        for d in ["1 à 3 jours ouvrés", "3 à 17 jours ouvrés", "4 à 20 jours ouvrés"]:
+            assert d in t[cle], (cle, d)
+    for cle in ["REFUND_POLICY", "retours"]:
+        assert "trente (30) jours" in t[cle] and "L221-28" in t[cle], cle
+    assert "L221-28" in t["TERMS_OF_SERVICE"]
+    for cle in ["LEGAL_NOTICE", "TERMS_OF_SERVICE", "PRIVACY_POLICY", "REFUND_POLICY", "CONTACT_INFORMATION", "contact", "suivi-de-commande"]:
+        assert "contact@calinuage.com" in t[cle], cle
+    assert "+33 7 81 23 36 28" in t["PRIVACY_POLICY"]
+    assert "<p>Peluches</p>" in t["TERMS_OF_SERVICE"]
+
+
+def test_pages_et_politiques_completes():
+    t = legal.textes()
+    assert set(t) >= {"LEGAL_NOTICE", "TERMS_OF_SERVICE", "PRIVACY_POLICY", "REFUND_POLICY", "SHIPPING_POLICY",
+                      "CONTACT_INFORMATION", "livraison", "retours", "cgv", "cgu", "mentions-legales",
+                      "confidentialite", "contact", "suivi-de-commande"}
+
+
+def test_cible_absente_arrete_tout():
+    try:
+        legal.remplacer("texte", [("introuvable", "x")])
+    except KeyError:
+        return
+    raise AssertionError("une cible absente doit lever KeyError")
 
 
 if __name__ == "__main__":

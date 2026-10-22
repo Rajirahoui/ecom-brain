@@ -1,0 +1,148 @@
+"""Politiques Shopify et pages légales de Calinuage, posées par l'Admin API (plan du 22/10).
+
+Source : instantané des textes Chateliers (legal_source_chateliers.json, même entité EI), transformé
+par remplacements contrôlés : une cible absente lève KeyError et rien n'est publié à moitié converti.
+La confidentialité part de la politique Shopify générée pour Calinuage (instantané « calinuage_privacy ») :
+le bloc cookies de Chateliers décrirait Clarity et Google Ads, absents de ce store.
+Usage : python3 donnees/legal.py
+"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
+
+BOUTIQUE = "016bth-kb.myshopify.com"
+SOURCE = Path(__file__).with_name("legal_source_chateliers.json")
+SAUVEGARDE = Path(__file__).resolve().parents[1] / "backup-legal-2026-10-22"
+EMAIL = "contact@calinuage.com"
+
+GLOBAL = [("chateliers.com", "calinuage.com"), ("Chateliers", "Calinuage")]
+
+PRODUITS = [(
+    "<p>Arbres à chat</p>\n<p>Griffoirs et pièces de rechange</p>\n<p>Arbres muraux</p>\n<p>Accessoires (herbe à chat, jouet)</p>",
+    "<p>Peluches</p>\n<p>Doudous</p>\n<p>Doudous personnalisés, brodés d'un prénom</p>")]
+
+L221_28_CGV = [(
+    "retour pris en charge par le Vendeur.</p>",
+    "retour pris en charge par le Vendeur.</p><p>Conformément à l'article L221-28 du Code de la consommation, le droit de "
+    "rétractation ne s'applique pas aux Produits confectionnés selon les spécifications du Client ou nettement personnalisés, "
+    "notamment les doudous brodés d'un prénom. Ces Produits restent couverts par les garanties légales.</p>")]
+
+L221_28_RETOURS = [(
+    "<p>Pour que le retour soit accepté :</p>",
+    "<h2>Doudous personnalisés</h2><p>Un doudou brodé d'un prénom est confectionné selon vos indications : conformément à "
+    "l'article L221-28 du Code de la consommation, il n'ouvre pas droit à rétractation et n'est ni repris ni échangé. "
+    "Un défaut de fabrication ou un article endommagé reste pris en charge, comme indiqué ci-dessous.</p>\n"
+    "<p>Pour que le retour soit accepté :</p>")]
+
+PREPARATION = [(
+    "<p>Nos meubles sont préparés à la commande : votre arbre est commandé auprès de notre fabricant partenaire",
+    "<p>Nos peluches sont préparées à la commande : votre peluche est commandée auprès de notre fournisseur partenaire"),
+    ("au moment de votre achat, puis expédié directement.", "au moment de votre achat, puis expédiée directement.")]
+
+# Pas de Track123 sur Calinuage (/apps/track123 rend 404) : le suivi passe par l'e-mail d'expédition et l'espace client.
+BOUTON_SUIVI = ('<a href="/apps/track123" style="display:inline-block;background:#B4532A;color:#FDFBF7;padding:14px 24px;'
+                'border-radius:12px;font-weight:700;text-decoration:none;">Suivre ma commande</a>')
+BOUTON_COMPTE = ('<a href="/account" style="display:inline-block;background:#3D6A8E;color:#FFFFFF;padding:14px 24px;'
+                 'border-radius:12px;font-weight:700;text-decoration:none;">Voir mes commandes</a>')
+SUIVI_LIVRAISON = [
+    ("Le suivi affiche la position du colis et l'historique du transporteur. Votre numéro de commande et l'e-mail utilisé "
+     "à l'achat suffisent, et le numéro de suivi reçu par e-mail fonctionne aussi.",
+     "Dès l'expédition, vous recevez un e-mail avec votre numéro de suivi et le lien vers la page du transporteur. "
+     "Vos commandes et leur suivi sont aussi dans votre espace client."),
+    (BOUTON_SUIVI, BOUTON_COMPTE)]
+SUIVI_PAGE = [
+    ("Le suivi affiche les étapes de votre colis, de la préparation à la livraison. Votre numéro de commande et l'e-mail "
+     "utilisé à l'achat suffisent, et le numéro de suivi reçu par e-mail fonctionne aussi.",
+     "Vos commandes et leur suivi sont dans votre espace client : connectez-vous avec l'e-mail utilisé à l'achat."),
+    (BOUTON_SUIVI, BOUTON_COMPTE),
+    ("vous recevez un e-mail contenant votre numéro de suivi et le lien vers cette page.",
+     "vous recevez un e-mail contenant votre numéro de suivi et le lien vers la page du transporteur.")]
+
+PRIVACY = [
+    ("Dernière mise à jour\xa0: 16 octobre 2026", "Dernière mise à jour\xa0: 22 octobre 2026"),
+    ("veuillez nous appeler au , nous envoyer un e-mail à l’adresseloris09890@gmail.com",
+     f"veuillez nous appeler au +33 7 81 23 36 28, nous envoyer un e-mail à l’adresse {EMAIL}")]
+
+TITRES = {"livraison": "Livraison", "retours": "Retours et remboursements", "cgv": "Conditions générales de vente",
+          "cgu": "Conditions générales d'utilisation", "mentions-legales": "Mentions légales",
+          "confidentialite": "Politique de confidentialité", "contact": "Contact",
+          "suivi-de-commande": "Suivi de commande", "plan-du-site": "Plan du site"}
+SUFFIXES = {"plan-du-site": "plan-du-site"}
+
+
+def remplacer(texte, paires):
+    for avant, apres in paires:
+        if avant not in texte:
+            raise KeyError(f"cible absente : {avant[:80]!r}")
+        texte = texte.replace(avant, apres)
+    return texte
+
+
+def _global(texte):
+    for avant, apres in GLOBAL:
+        texte = texte.replace(avant, apres)
+    return texte
+
+
+def textes():
+    """Corps HTML par type de politique Shopify et par handle de page."""
+    src = json.loads(SOURCE.read_text())
+    pol, pg = src["policies"], src["pages"]
+    t = {
+        "CONTACT_INFORMATION": _global(pol["CONTACT_INFORMATION"]),
+        "LEGAL_NOTICE": _global(pol["LEGAL_NOTICE"]),
+        "TERMS_OF_SERVICE": remplacer(_global(pol["TERMS_OF_SERVICE"]), PRODUITS + L221_28_CGV),
+        "REFUND_POLICY": remplacer(_global(pol["REFUND_POLICY"]), L221_28_RETOURS),
+        "SHIPPING_POLICY": remplacer(_global(pol["SHIPPING_POLICY"]), PREPARATION),
+        "PRIVACY_POLICY": remplacer(src["calinuage_privacy"], PRIVACY),
+        "cgu": _global(pg["cgu"]),
+        "livraison": remplacer(_global(pg["livraison"]), PREPARATION + SUIVI_LIVRAISON),
+        "suivi-de-commande": remplacer(_global(pg["suivi-de-commande"]), SUIVI_PAGE),
+        "plan-du-site": "",
+    }
+    t.update({"cgv": t["TERMS_OF_SERVICE"], "mentions-legales": t["LEGAL_NOTICE"], "retours": t["REFUND_POLICY"],
+              "confidentialite": t["PRIVACY_POLICY"], "contact": t["CONTACT_INFORMATION"]})
+    return t
+
+
+def _ok(rep, quoi):
+    err = rep.get("errors") or next(iter((rep.get("data") or {}).values()), {}).get("userErrors")
+    if err:
+        raise RuntimeError(f"{quoi} : {err}")
+
+
+def poser(env, transport=None):
+    verifier_boutique(env, BOUTIQUE, transport=transport)
+    q = lambda req, var=None: graphql(env, req, var, transport=transport)  # noqa: E731
+    t = textes()
+    if not (SAUVEGARDE / "pages_politiques.json").exists():
+        SAUVEGARDE.mkdir(exist_ok=True)
+        avant = q("{ shop { shopPolicies { type body } } pages(first: 100) { nodes { id handle title body templateSuffix } } }")
+        (SAUVEGARDE / "pages_politiques.json").write_text(json.dumps(avant["data"], ensure_ascii=False, indent=1))
+    # PRIVACY_POLICY reste en gestion automatique Shopify (l'API refuse l'écriture tant qu'elle est active) :
+    # elle tire e-mail et téléphone de Paramètres > Général, à régler par Raji. La page confidentialite porte le texte corrigé.
+    for typ in ["CONTACT_INFORMATION", "LEGAL_NOTICE", "TERMS_OF_SERVICE", "REFUND_POLICY", "SHIPPING_POLICY"]:
+        _ok(q("""mutation($p: ShopPolicyInput!) { shopPolicyUpdate(shopPolicy: $p) {
+                 shopPolicy { type } userErrors { field message } } }""", {"p": {"type": typ, "body": t[typ]}}), typ)
+        print("politique posée :", typ)
+    for handle, titre in TITRES.items():
+        entree = {"title": titre, "handle": handle, "body": t[handle], "isPublished": True,
+                  "templateSuffix": SUFFIXES.get(handle, "")}
+        trouve = q("query($q: String!) { pages(first: 5, query: $q) { nodes { id handle } } }",
+                   {"q": f"handle:{handle}"})["data"]["pages"]["nodes"]
+        page = next((p for p in trouve if p["handle"] == handle), None)
+        if page:
+            _ok(q("""mutation($id: ID!, $p: PageUpdateInput!) { pageUpdate(id: $id, page: $p) {
+                     page { id } userErrors { field message } } }""", {"id": page["id"], "p": entree}), handle)
+            print("page mise à jour :", handle)
+        else:
+            _ok(q("""mutation($p: PageCreateInput!) { pageCreate(page: $p) {
+                     page { id } userErrors { field message } } }""", {"p": entree}), handle)
+            print("page créée :", handle)
+
+
+if __name__ == "__main__":
+    poser(charger_env("~/.shopify-calinuage.env"))
