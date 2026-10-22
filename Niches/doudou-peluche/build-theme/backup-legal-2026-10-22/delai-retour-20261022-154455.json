@@ -1,0 +1,386 @@
+{
+ "faq": [
+  {
+   "ownerId": "gid://shopify/Collection/707648979275",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Puis-je la retourner ?\",\"a\":\"Oui, vous avez 14 jours pour changer d'avis.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Puis-je la retourner ?\",\"a\":\"Oui, vous avez 30 jours pour changer d'avis.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680665931",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680698699",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680764235",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680797003",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680829771",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680862539",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680895307",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680928075",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680960843",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707680993611",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681026379",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681059147",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681091915",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681124683",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681157451",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681190219",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681222987",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681288523",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681321291",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681354059",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681386827",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681419595",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681452363",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681550667",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681583435",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681616203",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681648971",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Comment choisir la bonne taille ?\",\"a\":\"Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.\"},{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681714507",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681747275",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681780043",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681812811",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681845579",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681911115",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681943883",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707681976651",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707682009419",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707682042187",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707682074955",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  },
+  {
+   "ownerId": "gid://shopify/Collection/707682107723",
+   "namespace": "cal",
+   "key": "faq",
+   "type": "json",
+   "value": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]",
+   "_avant": "[{\"q\":\"Puis-je l'envoyer directement à la personne qui la reçoit ?\",\"a\":\"Oui : indiquez simplement son adresse de livraison au moment de la commande.\"},{\"q\":\"Et si elle ne plaît pas ?\",\"a\":\"Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.\"}]"
+  }
+ ],
+ "alts": [
+  {
+   "id": "gid://shopify/MediaImage/74908046524747",
+   "alt": "Peluche chat siamois couché : livraison offerte, retours 14 jours, grands yeux bleus, 25 cm",
+   "_avant": "Peluche chat siamois couché : livraison offerte, retours 30 jours, grands yeux bleus, 25 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74861003243851",
+   "alt": "Peluche lapin grognon : livraison offerte, retours 14 jours, poil bouclé, 30 ou 38 cm",
+   "_avant": "Peluche lapin grognon : livraison offerte, retours 30 jours, poil bouclé, 30 ou 38 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908049899851",
+   "alt": "Peluche chat noir : livraison offerte, retours 14 jours, yeux dorés brodés, 9 à 25 cm",
+   "_avant": "Peluche chat noir : livraison offerte, retours 30 jours, yeux dorés brodés, 9 à 25 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908055798091",
+   "alt": "Peluche phoque bleue : livraison offerte, retours 14 jours, poil duveteux, 40 cm",
+   "_avant": "Peluche phoque bleue : livraison offerte, retours 30 jours, poil duveteux, 40 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908042133835",
+   "alt": "Peluche ours kawaii : livraison offerte, retours 14 jours, poil long et doux, 16 cm",
+   "_avant": "Peluche ours kawaii : livraison offerte, retours 30 jours, poil long et doux, 16 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74860031115595",
+   "alt": "Peluche westie sur un tapis : livraison offerte, retours 14 jours, poil bouclé, 42 cm",
+   "_avant": "Peluche westie sur un tapis : livraison offerte, retours 30 jours, poil bouclé, 42 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908077850955",
+   "alt": "Peluche vache highland rousse : livraison offerte, retours 14 jours, longue frange, 25 cm",
+   "_avant": "Peluche vache highland rousse : livraison offerte, retours 30 jours, longue frange, 25 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908083224907",
+   "alt": "Peluche vache noire et blanche : livraison offerte, retours 14 jours, sourire brodé, sabots moelleux",
+   "_avant": "Peluche vache noire et blanche : livraison offerte, retours 30 jours, sourire brodé, sabots moelleux"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74862063092043",
+   "alt": "Peluche requin : livraison offerte, retours 14 jours, seul ou par 2, 40 ou 58 cm",
+   "_avant": "Peluche requin : livraison offerte, retours 30 jours, seul ou par 2, 40 ou 58 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74862464041291",
+   "alt": "Peluche loup : livraison offerte, retours 14 jours, poil frisé, 17 cm",
+   "_avant": "Peluche loup : livraison offerte, retours 30 jours, poil frisé, 17 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908065661259",
+   "alt": "Peluche T-rex vert : livraison offerte, retours 14 jours, dents en tissu, 40 à 100 cm",
+   "_avant": "Peluche T-rex vert : livraison offerte, retours 30 jours, dents en tissu, 40 à 100 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/74908068348235",
+   "alt": "Peluche lion allongée : livraison offerte, retours 14 jours, toute molle, 35 cm",
+   "_avant": "Peluche lion allongée : livraison offerte, retours 30 jours, toute molle, 35 cm"
+  }
+ ]
+}

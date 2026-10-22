@@ -27,7 +27,7 @@
           "settings": {
             "rubrique": "retours",
             "question": "Puis-je le retourner ?",
-            "reponse": "Oui, vous avez 30 jours pour changer d’avis.",
+            "reponse": "Oui, vous avez 14 jours pour changer d’avis.",
             "paiements": false
           }
         },

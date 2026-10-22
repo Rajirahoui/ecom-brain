@@ -53,7 +53,7 @@
       {%- capture coche -%}<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{%- endcapture -%}
       {%- for b in m.benefices.value -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}{{ b | escape }}</li>{%- endfor -%}
       {%- if a_formule -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}Prévu en double, pour la maison et la crèche</li>{%- endif -%}
-      <li style="display: flex; gap: 10px; align-items: center">{{ coche }}Livraison offerte, retours sous 30 jours</li>
+      <li style="display: flex; gap: 10px; align-items: center">{{ coche }}Livraison offerte, retours sous 14 jours</li>
     </ul>
 
     {%- comment -%} Une couleur = une fiche (21/10) : les fiches soeurs, en vrais liens crawlables. {%- endcomment -%}
@@ -62,8 +62,8 @@
         <p style="margin: 0; font-size: 15px; font-weight: 800">{{ m.fratrie_titre | default: 'Coloris' | escape }} : <span style="font-weight: 600">{{ m.pastille | escape }}</span></p>
         <div style="display: flex; gap: 10px; flex-wrap: wrap">
           {%- for s in m.fratrie.value -%}
-            {%- comment -%} cal.vignette : tête recadrée à la même échelle sur toute la fratrie (donnees/vignettes.py), sinon la couverture. {%- endcomment -%}
-            {%- assign vignette = s.metafields.cal.vignette.value | default: s.selected_or_first_available_variant.featured_image | default: s.featured_image -%}
+            {%- comment -%} La couverture de la fiche, pas l'image de variante (restée sur une ancienne photo). {%- endcomment -%}
+            {%- assign vignette = s.featured_image -%}
             {%- assign courant = false -%}{%- if s.id == product.id -%}{%- assign courant = true -%}{%- endif -%}
             <a href="{{ s.url }}" {% if courant %}aria-current="page"{% endif %} style="width: 64px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #273444; font-size: 12px; line-height: 1.2; text-align: center">
               <span style="width: 56px; height: 56px; border-radius: 50%; overflow: hidden; display: block; background: #EAF3FA; border: 2px solid {% if courant %}#3D6A8E{% else %}#E3DDD2{% endif %}">
@@ -99,7 +99,7 @@
 
     <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte{% if settings.delai_livraison != blank %} : {{ settings.delai_livraison | escape }}{% endif %}</span>
-      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 30 jours</span>
+      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
     </div>
 

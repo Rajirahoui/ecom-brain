@@ -8,8 +8,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "donnees"))
 import livraison  # noqa: E402
 import legal  # noqa: E402
 import upsert  # noqa: E402
+import delai_retour  # noqa: E402
 
-PROPRE = "<main><p>Écrivez à contact@calinuage.com, retours sous 30 jours.</p></main>"
+PROPRE = f"<main><p>Écrivez à contact@calinuage.com, retours sous {delai_retour.JOURS} jours.</p></main>"
+AUTRE = 30 if delai_retour.JOURS == 14 else 14
 
 
 def test_page_propre():
@@ -25,13 +27,13 @@ def test_refuse_tiret_cadratin():
 
 
 def test_refuse_ancien_delai_de_retour():
-    assert controler_page("/", "<span>Livraison offerte · Retours sous 14 jours</span>")
-    assert controler_page("/", "<p>Vous avez 14 jours pour changer d'avis.</p>")
+    assert controler_page("/", f"<span>Livraison offerte · Retours sous {AUTRE} jours</span>")
+    assert controler_page("/", f"<p>Vous avez {AUTRE} jours pour changer d'avis.</p>")
 
 
 def test_refuse_ancien_delai_quelle_que_soit_la_casse():
-    assert controler_page("/products/x", '<img alt="Peluche : livraison offerte, retours 14 jours, 42 cm">')
-    assert controler_page("/", "<p>RETOURS SOUS 14 JOURS</p>")
+    assert controler_page("/products/x", f'<img alt="Peluche : livraison offerte, retours {AUTRE} jours, 42 cm">')
+    assert controler_page("/", f"<p>RETOURS SOUS {AUTRE} JOURS</p>")
 
 
 def test_garde_les_quatorze_jours_legaux():
@@ -72,6 +74,26 @@ def test_upsert_refuse_un_local_non_commite():
 
 def test_upsert_rapatrie_un_seul_fichier():
     assert upsert.main(["--rapatrie", "base", "a.liquid", "b.liquid"]) == 2
+
+
+def test_delai_retour_bascule_les_phrases_de_confort():
+    t = "Retours sous 30 jours · retours 30 jours · Rétractation 30 jours · 30 jours pour changer d'avis"
+    assert delai_retour.remplacer(t, 14) == "Retours sous 14 jours · retours 14 jours · Rétractation 14 jours · 14 jours pour changer d'avis"
+    assert delai_retour.remplacer(delai_retour.remplacer(t, 14), 30) == t
+
+
+def test_delai_retour_ne_touche_pas_le_texte_legal():
+    legal_txt = "vous disposez de quatorze (14) jours ; dans les quatorze jours (14 jours au plus suivant la décision)"
+    assert delai_retour.remplacer(legal_txt, 30) == legal_txt
+
+
+def test_textes_suivent_le_delai_de_retour():
+    t = legal.textes()
+    if delai_retour.JOURS == 14:
+        assert "trente" not in t["REFUND_POLICY"] and "trente" not in t["TERMS_OF_SERVICE"]
+        assert "pris en charge par Calinuage" in t["REFUND_POLICY"]
+    else:
+        assert "trente (30) jours" in t["REFUND_POLICY"]
 
 
 def _profil(zones):
@@ -131,7 +153,7 @@ def test_textes_portent_les_valeurs_de_raji():
         for d in ["1 à 3 jours ouvrés", "3 à 17 jours ouvrés", "4 à 20 jours ouvrés"]:
             assert d in t[cle], (cle, d)
     for cle in ["REFUND_POLICY", "retours"]:
-        assert "trente (30) jours" in t[cle] and "L221-28" in t[cle], cle
+        assert "L221-28" in t[cle], cle
     assert "L221-28" in t["TERMS_OF_SERVICE"]
     for cle in ["LEGAL_NOTICE", "TERMS_OF_SERVICE", "PRIVACY_POLICY", "REFUND_POLICY", "CONTACT_INFORMATION", "contact", "suivi-de-commande"]:
         assert "contact@calinuage.com" in t[cle], cle

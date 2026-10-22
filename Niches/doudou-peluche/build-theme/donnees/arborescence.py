@@ -69,7 +69,7 @@ TAILLE = ("Comment choisir la bonne taille ?",
           "sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.")
 OFFRIR = ("Puis-je l'envoyer directement à la personne qui la reçoit ?",
           "Oui : indiquez simplement son adresse de livraison au moment de la commande.")
-RETOUR = ("Et si elle ne plaît pas ?", "Vous avez 30 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.")
+RETOUR = ("Et si elle ne plaît pas ?", "Vous avez 14 jours pour changer d'avis : écrivez-nous, nous vous expliquons la marche à suivre.")
 
 
 def slug(t):

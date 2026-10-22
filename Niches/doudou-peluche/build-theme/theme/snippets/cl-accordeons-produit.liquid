@@ -37,6 +37,6 @@
   {%- endif -%}
   <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
     <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{% if perso %}Broderie, livraison et retours{% else %}Livraison et retours{% endif %}<span class="cl-plus" aria-hidden="true">+</span></summary>
-    <p style="margin: 0 0 16px; font-size: 15px">{% if settings.delai_livraison != blank %}Délai : {{ settings.delai_livraison | escape }}. {% endif %}Livraison offerte. {% if perso %}Article personnalisé : ni repris ni échangé (art. L221-28) ; un défaut de fabrication reste pris en charge.{% else %}Retours sous 30 jours.{% endif %}</p>
+    <p style="margin: 0 0 16px; font-size: 15px">{% if settings.delai_livraison != blank %}Délai : {{ settings.delai_livraison | escape }}. {% endif %}Livraison offerte. {% if perso %}Article personnalisé : ni repris ni échangé (art. L221-28) ; un défaut de fabrication reste pris en charge.{% else %}Retours sous 14 jours.{% endif %}</p>
   </details>
 </div>

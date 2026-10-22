@@ -13,18 +13,21 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ICI))
+sys.path.insert(0, str(ICI / "donnees"))
+from delai_retour import JOURS, ecarts  # noqa: E402
 
 BASE = "https://calinuage.com"
 EMAIL = "contact@calinuage.com"
 DELAIS = ["1 à 3 jours ouvrés", "3 à 17 jours ouvrés", "4 à 20 jours ouvrés"]
-RETOUR_30 = "trente (30) jours"
+# À 14 jours seul le délai légal s'affiche ; à 30, l'extension commerciale doit être écrite.
+RETOUR_ATTENDU = "trente (30) jours" if JOURS == 30 else "quatorze (14) jours"
 
 PAGES = ["/pages/livraison", "/pages/retours", "/pages/cgv", "/pages/cgu", "/pages/mentions-legales",
          "/pages/confidentialite", "/pages/contact", "/pages/suivi-de-commande", "/pages/plan-du-site"]
 POLITIQUES = ["/policies/legal-notice", "/policies/terms-of-service", "/policies/privacy-policy",
               "/policies/refund-policy", "/policies/shipping-policy", "/policies/contact-information"]
 AVEC_DELAI = ["/pages/livraison", "/policies/shipping-policy"]
-AVEC_30_JOURS = ["/pages/retours", "/policies/refund-policy"]
+AVEC_DELAI_RETOUR = ["/pages/retours", "/policies/refund-policy"]
 AVEC_EMAIL = ["/pages/mentions-legales", "/pages/cgv", "/pages/contact", "/pages/retours", "/pages/confidentialite"]
 
 # Bloc identité du pied de page, au caractère près (00_CERVEAU_MERE/01_Constantes_Operateur § 1), comme Chateliers.
@@ -34,8 +37,6 @@ IDENTITE_PIED = ["Raji Rahoui, entrepreneur individuel (EI)", "SIREN : 109 561 8
 
 INTERDITS = ["Chateliers", "chateliers", "Nos meubles", "votre arbre", "Arbres à chat", "Maine", "—",
              "loris09890", "/apps/track123"]
-# L'ancien délai de confort, toutes casses, alts compris ; les « quatorze (14) jours » légaux ne matchent pas.
-ANCIEN_RETOUR = re.compile(r"(?i)(retours?|rétractation)\s+(sous\s+)?14\s+jours|14\s+jours\s+pour\s+changer")
 
 
 def texte_client(html):
@@ -50,8 +51,8 @@ def controler_page(chemin, html):
         if chaine in propre:
             i = propre.index(chaine)
             echecs.append(f"{chemin} : chaîne interdite {chaine!r} : …{propre[max(0, i - 60):i + 40]!r}")
-    for m in ANCIEN_RETOUR.finditer(propre):
-        echecs.append(f"{chemin} : ancien délai de retour : …{propre[max(0, m.start() - 60):m.end() + 20]!r}")
+    # délai de confort différent de JOURS, toutes casses, alts compris
+    echecs += [f"{chemin} : délai de retour {e!r}, attendu {JOURS} jours" for e in ecarts(propre, JOURS)]
     return echecs
 
 
@@ -137,9 +138,11 @@ def main():
         echecs += controler_page(chemin, html)
     for chemin in AVEC_DELAI:
         echecs += [f"{chemin} : délai absent {d!r}" for d in DELAIS if d not in lire(chemin)[1]]
-    for chemin in AVEC_30_JOURS:
-        if RETOUR_30 not in lire(chemin)[1]:
-            echecs.append(f"{chemin} : {RETOUR_30!r} absent")
+    for chemin in AVEC_DELAI_RETOUR:
+        if RETOUR_ATTENDU not in lire(chemin)[1]:
+            echecs.append(f"{chemin} : {RETOUR_ATTENDU!r} absent")
+        if JOURS == 14 and "trente (30) jours" in lire(chemin)[1]:
+            echecs.append(f"{chemin} : extension 30 jours encore écrite alors que le site affiche 14")
     for chemin in AVEC_EMAIL:
         if EMAIL not in lire(chemin)[1]:
             echecs.append(f"{chemin} : {EMAIL} absent")

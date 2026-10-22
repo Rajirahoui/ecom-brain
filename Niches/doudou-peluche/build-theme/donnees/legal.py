@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
+from delai_retour import JOURS  # noqa: E402
 
 BOUTIQUE = "016bth-kb.myshopify.com"
 SOURCE = Path(__file__).with_name("legal_source_chateliers.json")
@@ -25,10 +26,18 @@ PRODUITS = [(
     "<p>Peluches</p>\n<p>Doudous</p>\n<p>Doudous personnalisés, brodés d'un prénom</p>")]
 
 L221_28_CGV = [(
-    "retour pris en charge par le Vendeur.</p>",
-    "retour pris en charge par le Vendeur.</p><p>Conformément à l'article L221-28 du Code de la consommation, le droit de "
+    "<p>Les retours sont à effectuer dans leur état d'origine",
+    "<p>Conformément à l'article L221-28 du Code de la consommation, le droit de "
     "rétractation ne s'applique pas aux Produits confectionnés selon les spécifications du Client ou nettement personnalisés, "
-    "notamment les doudous brodés d'un prénom. Ces Produits restent couverts par les garanties légales.</p>")]
+    "notamment les doudous brodés d'un prénom. Ces Produits restent couverts par les garanties légales.</p>\n"
+    "<p>Les retours sont à effectuer dans leur état d'origine")]
+
+# Délai de retour réglé dans delai_retour.py : à 14 jours, l'extension commerciale à 30 jours disparaît
+# (le retour reste gratuit : article 10 des CGV et politique de retour le disent déjà).
+SANS_EXTENSION_CGV = [("<p>Le Vendeur étend commercialement ce délai à trente jours à compter de la réception du Produit, "
+                       "aux mêmes conditions : satisfait ou remboursé, retour pris en charge par le Vendeur.</p>", "")]
+SANS_EXTENSION_RETOURS = [("<p>Calinuage étend ce délai à trente (30) jours à compter de la réception : satisfait ou "
+                           "remboursé, aux mêmes conditions.</p>", "")]
 
 L221_28_RETOURS = [(
     "<p>Pour que le retour soit accepté :</p>",
@@ -94,8 +103,10 @@ def textes():
     t = {
         "CONTACT_INFORMATION": _global(pol["CONTACT_INFORMATION"]),
         "LEGAL_NOTICE": _global(pol["LEGAL_NOTICE"]),
-        "TERMS_OF_SERVICE": remplacer(_global(pol["TERMS_OF_SERVICE"]), PRODUITS + L221_28_CGV),
-        "REFUND_POLICY": remplacer(_global(pol["REFUND_POLICY"]), L221_28_RETOURS),
+        "TERMS_OF_SERVICE": remplacer(_global(pol["TERMS_OF_SERVICE"]),
+                                      PRODUITS + L221_28_CGV + (SANS_EXTENSION_CGV if JOURS == 14 else [])),
+        "REFUND_POLICY": remplacer(_global(pol["REFUND_POLICY"]),
+                                   L221_28_RETOURS + (SANS_EXTENSION_RETOURS if JOURS == 14 else [])),
         "SHIPPING_POLICY": remplacer(_global(pol["SHIPPING_POLICY"]), PREPARATION),
         "PRIVACY_POLICY": remplacer(src["calinuage_privacy"], PRIVACY),
         "cgu": _global(pg["cgu"]),

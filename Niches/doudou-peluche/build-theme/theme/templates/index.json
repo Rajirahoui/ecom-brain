@@ -21,7 +21,7 @@
         "lien_2": "shopify://collections/coffret-naissance",
         "atout_1": "Choisies une à une",
         "atout_2": "Livraison offerte",
-        "atout_3": "Retours sous 30 jours",
+        "atout_3": "Retours sous 14 jours",
         "image": "shopify://shop_images/cal-castelet.jpg",
         "alt": "Un doudou ourson crème posé dans un berceau blanc, devant un mur bleu ciel",
         "preuve": "Un câlin, et c'est l'amour"
@@ -49,7 +49,7 @@
         "garantie-3": {
           "type": "garantie",
           "settings": {
-            "titre": "Retours 30 jours",
+            "titre": "Retours 14 jours",
             "texte": "simples et sans justification",
             "icone": "M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"
           }
@@ -167,7 +167,7 @@
           "type": "preuve",
           "settings": {
             "titre": "Offrir l'esprit léger",
-            "texte": "Livraison offerte et 30 jours pour changer d'avis.",
+            "texte": "Livraison offerte et 14 jours pour changer d'avis.",
             "icone": "M4 10h16v10H4zM4 7h16v3H4zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"
           }
         }
@@ -221,7 +221,7 @@
           "type": "question",
           "settings": {
             "question": "Puis-je la retourner ?",
-            "reponse": "Oui, vous avez 30 jours pour changer d'avis."
+            "reponse": "Oui, vous avez 14 jours pour changer d'avis."
           }
         }
       },

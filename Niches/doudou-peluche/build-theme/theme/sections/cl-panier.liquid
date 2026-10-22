@@ -26,7 +26,7 @@
           <div class="field cl-message"><label for="cl-note">Votre message (120 caractères)</label><textarea id="cl-note" name="note" maxlength="120" rows="3" placeholder="Bienvenue au monde, petit nuage.">{{ cart.note }}</textarea></div>
           <button type="submit" name="checkout" class="btn" style="background: #3D6A8E; color: #ffffff; width: 100%" {% if cart.item_count == 0 %}disabled{% endif %}>{{ 'panier.commander' | t }}</button>
         </form>
-        <span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 30 jours{% if settings.delai_livraison != blank %} · Livraison : {{ settings.delai_livraison | escape }}{% endif %}</span>
+        <span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 14 jours{% if settings.delai_livraison != blank %} · Livraison : {{ settings.delai_livraison | escape }}{% endif %}</span>
       </aside>
     </div>
     <div class="sticky-m" style="background: #FBF8F2; border-top: 1px solid #E3DDD2; padding: 12px 16px; gap: 12px; align-items: center; box-shadow: 0 -10px 30px rgba(39,52,68,.08)">

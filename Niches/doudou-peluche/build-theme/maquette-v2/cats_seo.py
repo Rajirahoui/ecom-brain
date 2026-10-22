@@ -16,7 +16,7 @@ CATS = {
         "faq": [
             ("Comment choisir la bonne taille ?", "Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre."),
             ("Puis-je l'envoyer directement à la personne qui la reçoit ?", "Oui : indiquez simplement son adresse de livraison au moment de la commande."),
-            ("Puis-je la retourner ?", "Oui, vous avez 30 jours pour changer d'avis."),
+            ("Puis-je la retourner ?", "Oui, vous avez 14 jours pour changer d'avis."),
         ],
     },
     "tous": {
