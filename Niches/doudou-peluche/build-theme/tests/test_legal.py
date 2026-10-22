@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
-from verif_legal import controler_page, liens_footer  # noqa: E402
+from verif_legal import controler_footer, controler_page, liens_footer  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "donnees"))
 import livraison  # noqa: E402
@@ -41,6 +41,13 @@ def test_ignore_les_scripts_shopify():
 def test_liens_footer():
     html = '<a href="/hors">x</a><footer style="a"><a href="/pages/cgv">CGV</a><a href="/pages/plan-du-site">Plan</a></footer>'
     assert liens_footer(html) == ["/pages/cgv", "/pages/plan-du-site"]
+
+
+def test_footer_porte_l_identite_complete():
+    import verif_legal
+    complet = "<footer>" + " ".join(verif_legal.IDENTITE_PIED) + "</footer>"
+    assert controler_footer(complet) == []
+    assert len(controler_footer("<footer>Calinuage</footer>")) == len(verif_legal.IDENTITE_PIED)
 
 
 def _profil(zones):

@@ -28,6 +28,11 @@ AVEC_DELAI = ["/pages/livraison", "/policies/shipping-policy"]
 AVEC_30_JOURS = ["/pages/retours", "/policies/refund-policy"]
 AVEC_EMAIL = ["/pages/mentions-legales", "/pages/cgv", "/pages/contact", "/pages/retours", "/pages/confidentialite"]
 
+# Bloc identité du pied de page, au caractère près (00_CERVEAU_MERE/01_Constantes_Operateur § 1), comme Chateliers.
+IDENTITE_PIED = ["Raji Rahoui, entrepreneur individuel (EI)", "SIREN : 109 561 860", "178 Chemin des Postes, 59120 Loos, France",
+                 'href="tel:+33781233628"', "+33 7 81 23 36 28", f'href="mailto:{EMAIL}"',
+                 "du lundi au vendredi, de 9 h à 18 h (heure de Paris)"]
+
 INTERDITS = ["Chateliers", "chateliers", "Nos meubles", "votre arbre", "Arbres à chat", "Maine", "—",
              "loris09890", "sous 14 jours", "14 jours pour changer", "Rétractation 14 jours", "Retours 14 jours"]
 
@@ -45,6 +50,12 @@ def controler_page(chemin, html):
             i = propre.index(chaine)
             echecs.append(f"{chemin} : chaîne interdite {chaine!r} : …{propre[max(0, i - 60):i + 40]!r}")
     return echecs
+
+
+def controler_footer(html):
+    m = re.search(r"<footer[^>]*>(.*?)</footer>", html, flags=re.S)
+    pied = m.group(1) if m else ""
+    return [f"footer : identité absente {x!r}" for x in IDENTITE_PIED if x not in pied]
 
 
 def liens_footer(html):
@@ -120,6 +131,7 @@ def main():
     for chemin in AVEC_EMAIL:
         if EMAIL not in lire(chemin)[1]:
             echecs.append(f"{chemin} : {EMAIL} absent")
+    echecs += controler_footer(lire("/")[1])
     liens = liens_footer(lire("/")[1])
     if "/pages/plan-du-site" not in liens:
         echecs.append("footer : lien Plan du site absent")
