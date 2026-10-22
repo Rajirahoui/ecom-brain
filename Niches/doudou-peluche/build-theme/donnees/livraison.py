@@ -6,6 +6,7 @@ Usage : python3 donnees/livraison.py
 """
 import json
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -15,7 +16,7 @@ BOUTIQUE = "016bth-kb.myshopify.com"
 SAUVEGARDE = Path(__file__).resolve().parents[1] / "backup-legal-2026-10-22" / "livraison.json"
 
 Q = """{ deliveryProfiles(first: 5) { nodes { id default profileLocationGroups { locationGroup { id }
-  locationGroupZones(first: 20) { nodes { zone { id name } methodDefinitions(first: 20) { nodes { id name active
+  locationGroupZones(first: 20) { nodes { zone { id name countries { code { countryCode } } } methodDefinitions(first: 20) { nodes { id name active
     rateProvider { ... on DeliveryRateDefinition { price { amount } } } methodConditions { id field } } } } } } } } }"""
 
 
@@ -29,17 +30,19 @@ def changements(profil):
     Une méthode à paliers (7,99 € sous 65 €, 0 € au-dessus) remonte en deux lignes au même id de base :
     elle compte comme payante et se remplace par une méthode à prix fixe nul.
     """
-    zones, methodes, groupes = [], set(), []
+    zones, methodes, groupes, france = [], set(), [], 0
     for g in profil["profileLocationGroups"]:
         a_creer = []
         for z in g["locationGroupZones"]["nodes"]:
-            if z["zone"]["name"] != "France":
+            # par code pays, pas par nom : une zone renommée dans l'admin reste la zone France
+            if [c["code"]["countryCode"] for c in z["zone"]["countries"]] != ["FR"]:
                 zones.append(z["zone"]["id"])
                 continue
+            france += 1
             par_base = {}
             for m in z["methodDefinitions"]["nodes"]:
                 par_base.setdefault(_base(m["id"]), []).append(m)
-            gardee = next((b for b, ms in par_base.items() if len(ms) == 1 and not ms[0]["methodConditions"]
+            gardee = next((b for b, ms in par_base.items() if len(ms) == 1 and ms[0]["active"] and not ms[0]["methodConditions"]
                            and float(((ms[0]["rateProvider"] or {}).get("price") or {}).get("amount", -1)) == 0), None)
             methodes |= {b for b in par_base if b != gardee}
             if gardee is None:
@@ -47,6 +50,8 @@ def changements(profil):
                     {"name": "Standard", "active": True, "rateDefinition": {"price": {"amount": 0, "currencyCode": "EUR"}}}]})
         if a_creer:
             groupes.append({"id": g["locationGroup"]["id"], "zonesToUpdate": a_creer})
+    if france == 0:
+        raise RuntimeError("Aucune zone limitée à FR dans le profil : on n'écrit rien, la boutique resterait sans livraison.")
     if not (zones or methodes or groupes):
         return None
     return {"zonesToDelete": zones, "methodDefinitionsToDelete": sorted(methodes), "locationGroupsToUpdate": groupes}
@@ -60,8 +65,8 @@ def poser(env, transport=None):
         print("livraison déjà conforme")
         return
     SAUVEGARDE.parent.mkdir(exist_ok=True)
-    if not SAUVEGARDE.exists():
-        SAUVEGARDE.write_text(json.dumps(profil, ensure_ascii=False, indent=1))
+    SAUVEGARDE.with_name(f"livraison-{time.strftime('%Y%m%d-%H%M%S')}.json").write_text(
+        json.dumps(profil, ensure_ascii=False, indent=1))
     rep = graphql(env, """mutation($id: ID!, $p: DeliveryProfileInput!) { deliveryProfileUpdate(id: $id, profile: $p) {
       profile { id } userErrors { field message } } }""",
                   {"id": profil["id"], "p": entree}, transport=transport)

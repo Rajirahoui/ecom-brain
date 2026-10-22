@@ -4,7 +4,6 @@
 le footer et la livraison ne sont pas posés. Seul juge de fin de chantier.
 Usage : python3 outils/verif_legal.py     Code de sortie 0 si tout passe.
 """
-import json
 import re
 import sys
 import time
@@ -34,7 +33,9 @@ IDENTITE_PIED = ["Raji Rahoui, entrepreneur individuel (EI)", "SIREN : 109 561 8
                  "du lundi au vendredi, de 9 h à 18 h (heure de Paris)"]
 
 INTERDITS = ["Chateliers", "chateliers", "Nos meubles", "votre arbre", "Arbres à chat", "Maine", "—",
-             "loris09890", "sous 14 jours", "14 jours pour changer", "Rétractation 14 jours", "Retours 14 jours"]
+             "loris09890", "/apps/track123"]
+# L'ancien délai de confort, toutes casses, alts compris ; les « quatorze (14) jours » légaux ne matchent pas.
+ANCIEN_RETOUR = re.compile(r"(?i)(retours?|rétractation)\s+(sous\s+)?14\s+jours|14\s+jours\s+pour\s+changer")
 
 
 def texte_client(html):
@@ -49,6 +50,8 @@ def controler_page(chemin, html):
         if chaine in propre:
             i = propre.index(chaine)
             echecs.append(f"{chemin} : chaîne interdite {chaine!r} : …{propre[max(0, i - 60):i + 40]!r}")
+    for m in ANCIEN_RETOUR.finditer(propre):
+        echecs.append(f"{chemin} : ancien délai de retour : …{propre[max(0, m.start() - 60):m.end() + 20]!r}")
     return echecs
 
 
@@ -89,6 +92,16 @@ def lire(chemin, mini=20000):
     return code, corps
 
 
+def fiches():
+    """Toutes les fiches publiées, lues dans le sitemap produits (le délai de confort vit aussi dans les alts)."""
+    index = lire("/sitemap.xml", mini=0)[1]
+    chemins = []
+    for carte in re.findall(r"<loc>(https://[^<]*sitemap_products[^<]*)</loc>", index):
+        xml = lire(carte.replace(BASE, "").replace("&amp;", "&"), mini=0)[1]
+        chemins += [u.replace(BASE, "") for u in re.findall(r"<loc>(https://[^<]*/products/[^<]*)</loc>", xml)]
+    return chemins
+
+
 def controles_api():
     from boutique import charger_env, graphql
     env = charger_env("~/.shopify-calinuage.env")
@@ -115,8 +128,7 @@ def controles_api():
 
 def main():
     echecs = []
-    fiche = json.loads(lire("/products.json?limit=1", mini=0)[1] or "{}").get("products", [{}])
-    chemins = PAGES + POLITIQUES + ["/", "/collections/peluche", "/pages/aide", "/cart"] + ([f"/products/{fiche[0]['handle']}"] if fiche and fiche[0] else [])
+    chemins = PAGES + POLITIQUES + ["/", "/collections/peluche", "/pages/aide", "/cart"] + fiches()
     for chemin in chemins:
         code, html = lire(chemin)
         if code != 200:

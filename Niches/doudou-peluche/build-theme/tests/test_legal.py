@@ -29,6 +29,20 @@ def test_refuse_ancien_delai_de_retour():
     assert controler_page("/", "<p>Vous avez 14 jours pour changer d'avis.</p>")
 
 
+def test_refuse_ancien_delai_quelle_que_soit_la_casse():
+    assert controler_page("/products/x", '<img alt="Peluche : livraison offerte, retours 14 jours, 42 cm">')
+    assert controler_page("/", "<p>RETOURS SOUS 14 JOURS</p>")
+
+
+def test_garde_les_quatorze_jours_legaux():
+    legal_ok = "<p>vous disposez de quatorze (14) jours ... (14 jours au plus suivant la communication)</p>"
+    assert controler_page("/pages/cgv", legal_ok) == []
+
+
+def test_refuse_lien_track123():
+    assert controler_page("/pages/livraison", '<a href="/apps/track123">Suivre</a>')
+
+
 def test_refuse_gmail_boutique():
     assert controler_page("/pages/contact", "<a>loris09890@gmail.com</a>")
 
@@ -50,13 +64,26 @@ def test_footer_porte_l_identite_complete():
     assert len(controler_footer("<footer>Calinuage</footer>")) == len(verif_legal.IDENTITE_PIED)
 
 
+def test_upsert_refuse_un_local_non_commite():
+    assert upsert.local_publiable("L", "L")
+    assert not upsert.local_publiable("L modifié ailleurs", "L")
+    assert not upsert.local_publiable("nouveau", None)
+
+
+def test_upsert_rapatrie_un_seul_fichier():
+    assert upsert.main(["--rapatrie", "base", "a.liquid", "b.liquid"]) == 2
+
+
 def _profil(zones):
+    pays = {"France": "FR", "France métropolitaine": "FR", "UE": "DE"}
     return {"profileLocationGroups": [{"locationGroup": {"id": "G"}, "locationGroupZones": {"nodes": [
-        {"zone": {"id": n, "name": n}, "methodDefinitions": {"nodes": ms}} for n, ms in zones]}}]}
+        {"zone": {"id": n, "name": n, "countries": [{"code": {"countryCode": pays[n]}}]}, "methodDefinitions": {"nodes": ms}}
+        for n, ms in zones]}}]}
 
 
-def _m(gid, prix, cond=False):
-    return {"id": gid, "rateProvider": {"price": {"amount": prix}}, "methodConditions": [{"id": "c"}] if cond else []}
+def _m(gid, prix, cond=False, actif=True):
+    return {"id": gid, "active": actif, "rateProvider": {"price": {"amount": prix}},
+            "methodConditions": [{"id": "c"}] if cond else []}
 
 
 def test_livraison_paliers_remplaces_par_methode_offerte():
@@ -67,6 +94,23 @@ def test_livraison_paliers_remplaces_par_methode_offerte():
     assert e["methodDefinitionsToDelete"] == ["M1", "M2"]
     cree = e["locationGroupsToUpdate"][0]["zonesToUpdate"][0]["methodDefinitionsToCreate"][0]
     assert cree["rateDefinition"]["price"]["amount"] == 0
+
+
+def test_livraison_zone_renommee_reste_la_zone_france():
+    assert livraison.changements(_profil([("France métropolitaine", [_m("M9", "0.0")])])) is None
+
+
+def test_livraison_refuse_sans_zone_france():
+    try:
+        livraison.changements(_profil([("UE", [_m("M3", "22.0")])]))
+    except RuntimeError:
+        return
+    raise AssertionError("sans zone FR, aucune écriture")
+
+
+def test_livraison_ignore_une_methode_offerte_inactive():
+    e = livraison.changements(_profil([("France", [_m("M1", "0.0", actif=False), _m("M2", "7.99")])]))
+    assert e["methodDefinitionsToDelete"] == ["M1", "M2"] and e["locationGroupsToUpdate"]
 
 
 def test_livraison_conforme_ne_change_rien():
