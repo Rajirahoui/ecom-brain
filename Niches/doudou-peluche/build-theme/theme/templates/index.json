@@ -181,7 +181,8 @@
       "settings": {
         "kick": "Pourquoi ils les adorent",
         "titre": "Choisies pour l'envie de les serrer fort",
-        "texte": "Nous ne gardons que les peluches qui donnent envie de câliner, avec une bouille qui fait sourire."
+        "texte": "Nous ne gardons que les peluches qui donnent envie de câliner, avec une bouille qui fait sourire.",
+        "image": "shopify://shop_images/cal-preuves-rire.jpg"
       }
     },
     "guides": {

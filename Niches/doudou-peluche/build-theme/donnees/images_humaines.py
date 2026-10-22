@@ -3,7 +3,8 @@
 fileUpdate + originalSource garde le nom du fichier, donc toutes les references shopify://shop_images/<nom>
 (accueil, collection, fiche, page securite, menu) basculent sans toucher au theme.
 La photo papa devient l'image a la une du guide « Comment choisir le premier doudou de bebe ».
-Usage : python3 donnees/images_humaines.py
+La photo rire est un fichier neuf, pour la section Preuves de l'accueil.
+Usage : python3 donnees/images_humaines.py [--nouveaux]
 """
 import subprocess
 import sys
@@ -25,6 +26,9 @@ REMPLACEMENTS = [
     ("cal-humain-coffret.png", "cal-coffret.jpg", "Un bébé pose la main sur le doudou ourson d’un coffret ouvert, avec un plaid bébé bleu ciel et une carte"),
     ("cal-humain-double.png", "cal-double.jpg", "Un petit garçon, un doudou ourson dans son sac à dos, tend la main vers l’ourson posé dans son lit"),
     ("cal-humain-securite.png", "cal-chambre.jpg", "Un petit garçon serre un ourson en peluche sur le tapis de sa chambre, son père à côté de lui"),
+]
+NOUVEAUX = [
+    ("cal-emotion-rire.png", "cal-preuves-rire.jpg", "Un petit garçon rit debout dans son lit, un doudou ourson crème sous le bras"),
 ]
 GUIDE = ("cal-emotion-papa.png", "cal-guide-premier-doudou.jpg",
          "Un père assis contre un berceau tient son bébé qui serre un doudou ourson crème",
@@ -67,9 +71,21 @@ def attendre_pret(env, nom):
     raise RuntimeError(f"{nom} jamais READY")
 
 
-def poser(env):
+def creer(env, src, nom, alt):
+    """Cree le fichier s'il manque (idempotent), rend son URL CDN."""
+    if not fichier(env, nom):
+        source = deposer(env, nom, en_jpeg(AMBIANCE / src))
+        rep = graphql(env, """mutation($f: [FileCreateInput!]!) { fileCreate(files: $f) {
+          files { id } userErrors { field message } } }""",
+                      {"f": [{"originalSource": source, "alt": alt, "contentType": "IMAGE", "filename": nom}]})["data"]["fileCreate"]
+        if rep["userErrors"]:
+            raise RuntimeError(f"{nom} : {rep['userErrors']}")
+    return attendre_pret(env, nom)["image"]["url"]
+
+
+def poser(env, remplacer=True):
     verifier_boutique(env, BOUTIQUE)
-    for src, nom, alt in REMPLACEMENTS:
+    for src, nom, alt in REMPLACEMENTS if remplacer else []:
         f = fichier(env, nom)
         if not f:
             raise RuntimeError(f"{nom} absent des Fichiers : rien remplace")
@@ -81,16 +97,14 @@ def poser(env):
             raise RuntimeError(f"{nom} : {rep['userErrors']}")
         print("remplacee :", nom, attendre_pret(env, nom)["image"]["url"])
 
+    for src, nom, alt in NOUVEAUX:
+        print("nouvelle :", creer(env, src, nom, alt))
+
     src, nom, alt, article = GUIDE
-    f = fichier(env, nom)
-    if not f:
-        source = deposer(env, nom, en_jpeg(AMBIANCE / src))
-        rep = graphql(env, """mutation($f: [FileCreateInput!]!) { fileCreate(files: $f) {
-          files { id } userErrors { field message } } }""",
-                      {"f": [{"originalSource": source, "alt": alt, "contentType": "IMAGE", "filename": nom}]})["data"]["fileCreate"]
-        if rep["userErrors"]:
-            raise RuntimeError(f"{nom} : {rep['userErrors']}")
-    url = attendre_pret(env, nom)["image"]["url"]
+    deja = graphql(env, "query($id: ID!) { article(id: $id) { image { altText } } }", {"id": article})["data"]["article"]["image"]
+    if deja and deja["altText"] == alt:
+        return  # l'article re-televerse l'image a chaque articleUpdate : on ne le refait pas
+    url = creer(env, src, nom, alt)
     rep = graphql(env, """mutation($id: ID!, $a: ArticleUpdateInput!) { articleUpdate(id: $id, article: $a) {
       article { image { url altText } } userErrors { field message } } }""",
                   {"id": article, "a": {"image": {"url": url, "altText": alt}}})["data"]["articleUpdate"]
@@ -100,4 +114,5 @@ def poser(env):
 
 
 if __name__ == "__main__":
-    poser(charger_env("~/.shopify-calinuage.env"))
+    # --nouveaux : ne cree que les fichiers manquants, sans retéléverser les remplacements deja poses.
+    poser(charger_env("~/.shopify-calinuage.env"), remplacer="--nouveaux" not in sys.argv)
