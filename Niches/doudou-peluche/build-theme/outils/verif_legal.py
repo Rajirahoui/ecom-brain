@@ -1,0 +1,139 @@
+"""Harnais GMC de Calinuage : pages légales, politiques, livraison et footer, lus sur le live.
+
+Écrit avant les corrections (plan du 22/10) : il doit échouer tant que les politiques,
+le footer et la livraison ne sont pas posés. Seul juge de fin de chantier.
+Usage : python3 outils/verif_legal.py     Code de sortie 0 si tout passe.
+"""
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ICI))
+
+BASE = "https://calinuage.com"
+EMAIL = "contact@calinuage.com"
+DELAIS = ["1 à 3 jours ouvrés", "3 à 17 jours ouvrés", "4 à 20 jours ouvrés"]
+RETOUR_30 = "trente (30) jours"
+
+PAGES = ["/pages/livraison", "/pages/retours", "/pages/cgv", "/pages/cgu", "/pages/mentions-legales",
+         "/pages/confidentialite", "/pages/contact", "/pages/suivi-de-commande", "/pages/plan-du-site"]
+POLITIQUES = ["/policies/legal-notice", "/policies/terms-of-service", "/policies/privacy-policy",
+              "/policies/refund-policy", "/policies/shipping-policy", "/policies/contact-information"]
+AVEC_DELAI = ["/pages/livraison", "/policies/shipping-policy"]
+AVEC_30_JOURS = ["/pages/retours", "/policies/refund-policy"]
+AVEC_EMAIL = ["/pages/mentions-legales", "/pages/cgv", "/pages/contact", "/pages/retours", "/pages/confidentialite"]
+
+INTERDITS = ["Chateliers", "chateliers", "Nos meubles", "votre arbre", "Arbres à chat", "Maine", "—",
+             "loris09890", "sous 14 jours", "14 jours pour changer", "Rétractation 14 jours", "Retours 14 jours"]
+
+
+def texte_client(html):
+    """Le HTML sans scripts ni styles : ce que lit le client et ce que lit Google."""
+    return re.sub(r"<(script|style)[^>]*>.*?</\1>", "", html, flags=re.S | re.I)
+
+
+def controler_page(chemin, html):
+    propre = texte_client(html)
+    echecs = []
+    for chaine in INTERDITS:
+        if chaine in propre:
+            i = propre.index(chaine)
+            echecs.append(f"{chemin} : chaîne interdite {chaine!r} : …{propre[max(0, i - 60):i + 40]!r}")
+    return echecs
+
+
+def liens_footer(html):
+    m = re.search(r"<footer[^>]*>(.*?)</footer>", html, flags=re.S)
+    return re.findall(r'href="([^"]+)"', m.group(1)) if m else []
+
+
+_cache = {}
+
+
+def lire(chemin, mini=20000):
+    """Une requête par URL ; un 429 ou une page minuscule = storefront bridé, on échoue bruyamment."""
+    if chemin in _cache:
+        return _cache[chemin]
+    req = urllib.request.Request(BASE + chemin, headers={"User-Agent": "Mozilla/5.0 (verif_legal)"})
+    for essai in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                code, corps = r.status, r.read().decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and essai < 3:
+                time.sleep(8 * (essai + 1))
+                continue
+            code, corps = e.code, ""
+            break
+    if code == 200 and len(corps) < mini:
+        raise RuntimeError(f"{chemin} rend {len(corps)} octets : storefront probablement bridé")
+    _cache[chemin] = (code, corps)
+    time.sleep(1)
+    return code, corps
+
+
+def controles_api():
+    from boutique import charger_env, graphql
+    env = charger_env("~/.shopify-calinuage.env")
+    d = graphql(env, """{ shop { shopPolicies { type body } }
+      deliveryProfiles(first: 5) { nodes { profileLocationGroups { locationGroupZones(first: 20) { nodes {
+        zone { name } methodDefinitions(first: 20) { nodes { name active
+          rateProvider { ... on DeliveryRateDefinition { price { amount } } } methodConditions { field } } } } } } } } }""")["data"]
+    echecs = []
+    types = {p["type"] for p in d["shop"]["shopPolicies"] if (p["body"] or "").strip()}
+    for t in ["LEGAL_NOTICE", "TERMS_OF_SERVICE", "PRIVACY_POLICY", "REFUND_POLICY", "SHIPPING_POLICY", "CONTACT_INFORMATION"]:
+        if t not in types:
+            echecs.append(f"API : politique {t} absente ou vide")
+    zones = [z for p in d["deliveryProfiles"]["nodes"] for g in p["profileLocationGroups"]
+             for z in g["locationGroupZones"]["nodes"]]
+    if [z["zone"]["name"] for z in zones] != ["France"]:
+        echecs.append(f"API : zones de livraison {[z['zone']['name'] for z in zones]}, attendu ['France']")
+    for z in zones:
+        methodes = [m for m in z["methodDefinitions"]["nodes"] if m["active"]]
+        prix = [(m["name"], (m["rateProvider"] or {}).get("price", {}).get("amount"), bool(m["methodConditions"])) for m in methodes]
+        if len(methodes) != 1 or float(prix[0][1] or -1) != 0 or prix[0][2]:
+            echecs.append(f"API : zone {z['zone']['name']} : méthodes {prix}, attendu une seule à 0 € sans condition")
+    return echecs
+
+
+def main():
+    echecs = []
+    fiche = json.loads(lire("/products.json?limit=1", mini=0)[1] or "{}").get("products", [{}])
+    chemins = PAGES + POLITIQUES + ["/"] + ([f"/products/{fiche[0]['handle']}"] if fiche and fiche[0] else [])
+    for chemin in chemins:
+        code, html = lire(chemin)
+        if code != 200:
+            echecs.append(f"{chemin} : HTTP {code}")
+            continue
+        echecs += controler_page(chemin, html)
+    for chemin in AVEC_DELAI:
+        echecs += [f"{chemin} : délai absent {d!r}" for d in DELAIS if d not in lire(chemin)[1]]
+    for chemin in AVEC_30_JOURS:
+        if RETOUR_30 not in lire(chemin)[1]:
+            echecs.append(f"{chemin} : {RETOUR_30!r} absent")
+    for chemin in AVEC_EMAIL:
+        if EMAIL not in lire(chemin)[1]:
+            echecs.append(f"{chemin} : {EMAIL} absent")
+    liens = liens_footer(lire("/")[1])
+    if "/pages/plan-du-site" not in liens:
+        echecs.append("footer : lien Plan du site absent")
+    for lien in liens:
+        if lien.startswith("/") and lien.split("#")[0] not in _cache:
+            code, _ = lire(lien.split("#")[0])
+            if code != 200:
+                echecs.append(f"footer : {lien} rend HTTP {code}")
+    echecs += controles_api()
+    for e in echecs:
+        print("ECHEC", e)
+    print(f"{len(echecs)} échec(s)" if echecs else "OK : pages légales, politiques, livraison et footer conformes")
+    return 1 if echecs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
