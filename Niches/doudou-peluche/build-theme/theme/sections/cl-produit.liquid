@@ -37,7 +37,7 @@
 
   <div style="display: flex; flex-direction: column; gap: 22px">
     <h1 class="serif clp-titre" style="line-height: 1.12; margin: 0; font-weight: 600">{{ product.title | escape }}</h1>
-    <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif" style="font-size: 32px; font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
+    <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif clp-prix" style="font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
 
     {%- if m.accroche != blank -%}
       <p class="serif" style="margin: 0; font-size: 21px; line-height: 1.35; font-weight: 600; color: #3D6A8E">{{ m.accroche.value | escape }}</p>
@@ -183,10 +183,13 @@
 <style>
   /* Titre de fiche ramené de 42 à 32 px (24 px sur téléphone) le 22/10 : homogène avec la page, comme Chateliers. */
   .clp-titre{font-size:32px}
+  /* Prix sous le titre : 32 -> 24 px (20 px sur téléphone), plus petit que le titre. */
+  .clp-prix{font-size:24px}
   .clp-puce{display:flex;gap:10px;align-items:center}
   .clp-puce>span:last-child{min-width:0}
   @media (max-width:820px){
     .clp-titre{font-size:24px}
+    .clp-prix{font-size:20px}
     /* Une puce = une ligne sur téléphone ; les textes font 38 caractères au plus, l'ellipse n'est qu'un filet. */
     .clp-puce{font-size:15px;gap:8px}
     .clp-puce>span:first-child{width:24px !important;height:24px !important}
