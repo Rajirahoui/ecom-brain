@@ -13,7 +13,7 @@
       "type": "cl-castelet",
       "settings": {
         "badge": "Peluches toutes douces à offrir",
-        "titre": "Le câlin qui fait fondre son cœur.",
+        "titre": "Le tout premier ami de votre enfant.",
         "texte": "Des peluches si douces qu'on ne peut plus les lâcher. Chat, vache, phoque ou dinosaure : trouvez celle qui va illuminer ses yeux.",
         "bouton_1": "Découvrir les peluches",
         "lien_1": "shopify://collections/peluche",
@@ -23,7 +23,7 @@
         "atout_2": "Livraison offerte",
         "atout_3": "Retours sous 14 jours",
         "image": "shopify://shop_images/cal-castelet.jpg",
-        "alt": "Un doudou ourson crème posé dans un berceau blanc, devant un mur bleu ciel",
+        "alt": "Un bébé serre contre sa joue un doudou ourson crème, dans un berceau blanc devant un mur bleu ciel",
         "preuve": "Un câlin, et c'est l'amour"
       }
     },
