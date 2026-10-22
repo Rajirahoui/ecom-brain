@@ -105,7 +105,7 @@ def controles_api():
 def main():
     echecs = []
     fiche = json.loads(lire("/products.json?limit=1", mini=0)[1] or "{}").get("products", [{}])
-    chemins = PAGES + POLITIQUES + ["/"] + ([f"/products/{fiche[0]['handle']}"] if fiche and fiche[0] else [])
+    chemins = PAGES + POLITIQUES + ["/", "/collections/peluche", "/pages/aide", "/cart"] + ([f"/products/{fiche[0]['handle']}"] if fiche and fiche[0] else [])
     for chemin in chemins:
         code, html = lire(chemin)
         if code != 200:

@@ -1,5 +1,16 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
-    "delai_livraison": ""
+    "favicon": "shopify://shop_images/Lapin_Icone_60.png",
+    "delai_livraison": "4 à 20 jours ouvrés",
+    "content_for_index": []
   }
 }

@@ -16,6 +16,14 @@
   endfor
   assign parent_titre = 'Doudous'
   assign parent_url = '/collections/doudou'
+  if product.type == 'Peluche'
+    assign parent_titre = 'Peluches'
+    assign parent_url = '/collections/peluche'
+  endif
+  if m.collection != blank
+    assign parent_titre = m.collection.value.title | split: ',' | first | split: ' :' | first
+    assign parent_url = m.collection.value.url
+  endif
   if collection
     assign parent_titre = collection.title
     assign parent_url = collection.url
@@ -28,11 +36,12 @@
   {% render 'cl-galerie', produit: product, animal: m.animal.value, forme: forme %}
 
   <div style="display: flex; flex-direction: column; gap: 22px">
-    {%- if m.tous_ages.value or m.certificat_reference != blank -%}
-      <span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px">{% if m.tous_ages.value %}Dès la naissance{% endif %}{% if m.tous_ages.value and m.certificat_reference != blank %} · {% endif %}{% if m.certificat_reference != blank %}Norme CE et EN 71{% endif %}</span>
-    {%- endif -%}
     <h1 class="serif title" style="font-size: 42px; line-height: 1.08; margin: 0; font-weight: 600">{{ product.title | escape }}</h1>
     <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif" style="font-size: 32px; font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
+
+    {%- if m.accroche != blank -%}
+      <p class="serif" style="margin: 0; font-size: 21px; line-height: 1.35; font-weight: 600; color: #3D6A8E">{{ m.accroche.value | escape }}</p>
+    {%- endif -%}
 
     {%- if m.trait != blank -%}
       <div style="display: flex; gap: 14px; align-items: center; background: #EAF3FA; border-radius: 20px; padding: 14px 18px">
@@ -42,15 +51,36 @@
 
     <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 700">
       {%- capture coche -%}<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{%- endcapture -%}
-      {%- if m.certificat_reference != blank -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}Sa norme CE et EN 71 écrite sur la fiche</li>{%- endif -%}
+      {%- for b in m.benefices.value -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}{{ b | escape }}</li>{%- endfor -%}
       {%- if a_formule -%}<li style="display: flex; gap: 10px; align-items: center">{{ coche }}Prévu en double, pour la maison et la crèche</li>{%- endif -%}
-      <li style="display: flex; gap: 10px; align-items: center">{{ coche }}Livraison offerte, retours sous 14 jours</li>
+      <li style="display: flex; gap: 10px; align-items: center">{{ coche }}Livraison offerte, retours sous 30 jours</li>
     </ul>
+
+    {%- comment -%} Une couleur = une fiche (21/10) : les fiches soeurs, en vrais liens crawlables. {%- endcomment -%}
+    {%- if m.fratrie != blank -%}
+      <nav aria-label="{{ m.fratrie_titre | default: 'Coloris' | escape }}" style="display: flex; flex-direction: column; gap: 10px">
+        <p style="margin: 0; font-size: 15px; font-weight: 800">{{ m.fratrie_titre | default: 'Coloris' | escape }} : <span style="font-weight: 600">{{ m.pastille | escape }}</span></p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          {%- for s in m.fratrie.value -%}
+            {%- comment -%} cal.vignette : tête recadrée à la même échelle sur toute la fratrie (donnees/vignettes.py), sinon la couverture. {%- endcomment -%}
+            {%- assign vignette = s.metafields.cal.vignette.value | default: s.selected_or_first_available_variant.featured_image | default: s.featured_image -%}
+            {%- assign courant = false -%}{%- if s.id == product.id -%}{%- assign courant = true -%}{%- endif -%}
+            <a href="{{ s.url }}" {% if courant %}aria-current="page"{% endif %} style="width: 64px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #273444; font-size: 12px; line-height: 1.2; text-align: center">
+              <span style="width: 56px; height: 56px; border-radius: 50%; overflow: hidden; display: block; background: #EAF3FA; border: 2px solid {% if courant %}#3D6A8E{% else %}#E3DDD2{% endif %}">
+                {%- if vignette -%}{{ vignette | image_url: width: 168, height: 168, crop: 'center' | image_tag: width: 56, height: 56, loading: 'lazy', alt: '', style: 'width: 100%; height: 100%; object-fit: cover' }}{%- endif -%}
+              </span>
+              <span{% if courant %} style="font-weight: 800"{% endif %}>{{ s.metafields.cal.pastille | default: s.title | escape }}</span>
+            </a>
+          {%- endfor -%}
+        </div>
+      </nav>
+    {%- endif -%}
 
     {% render 'cl-options', produit: product, variante: v, formulaire: formulaire %}
 
-    {%- if m.tous_ages.value -%}
-      <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px"><strong>Attention :</strong> dès la naissance.{% if product.metafields.cal.fabricant != blank %} Fabricant et responsable dans l'UE indiqués ci-dessous.{% endif %}</p>
+    {%- comment -%} Obligations légales avant l'achat (directive jouets, GPSR) : avertissement du fabricant, puis fabricant et responsable UE. {%- endcomment -%}
+    {%- if m.avertissement != blank -%}
+      <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px"><strong>Attention :</strong> {{ m.avertissement.value | escape }}</p>
     {%- endif -%}
     {%- if product.metafields.cal.fabricant != blank -%}
       <p style="margin: 0; font-size: 14px; line-height: 1.5"><strong>Fabricant :</strong> {{ product.metafields.cal.fabricant.value | escape }}.{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
@@ -69,7 +99,7 @@
 
     <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte{% if settings.delai_livraison != blank %} : {{ settings.delai_livraison | escape }}{% endif %}</span>
-      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>
+      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 30 jours</span>
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
     </div>
 
@@ -82,6 +112,9 @@
     {%- endif -%}
 
     {% render 'cl-accordeons-produit', produit: product, perso: false %}
+    {%- if m.collection != blank -%}
+      <a href="{{ m.collection.value.url }}" style="font-weight: 800; color: #3D6A8E">Voir toutes nos {{ m.collection.value.title | split: ',' | first | split: ' :' | first | downcase | escape }} →</a>
+    {%- endif -%}
   </div>
 </section>
 
@@ -101,17 +134,15 @@
   </section>
 {%- endif -%}
 
-{%- if m.certificat_reference != blank or m.tous_ages.value or m.matiere != blank -%}
+{%- if m.pourquoi != blank -%}
   <section style="background: #ffffff">
     <div class="wrap" style="padding-top: 72px; padding-bottom: 72px">
       <div class="reveal" style="margin-bottom: 32px">
-        <p class="kick" style="color: #3D6A8E">Sa preuve</p>
-        <h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">Ce que nous avons vérifié avant de le vendre</h2>
+        <p class="kick" style="color: #3D6A8E">Pourquoi il va l'adorer</p>
+        <h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">{{ m.pourquoi.value.titre | escape }}</h2>
       </div>
       <div class="g3">
-        {%- if m.certificat_reference != blank -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Norme CE et EN 71</strong><span>Certificat du fabricant : {{ m.certificat_reference.value | escape }}. Consultable sur demande.</span></div>{%- endif -%}
-        {%- if m.tous_ages.value -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Dès la naissance</strong><span>Testé pour tous les âges. Un modèle marqué 3 ans et plus n'entre pas chez nous.</span></div>{%- endif -%}
-        {%- if m.matiere != blank -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">Matière et taille</strong><span>{{ m.matiere.value | escape }}{% if m.dimensions != blank %}. {{ m.dimensions.value | escape }}{% endif %}.</span></div>{%- endif -%}
+        {%- for c in m.pourquoi.value.cartes -%}<div class="card reveal" style="background: #FBF8F2; padding: 28px; display: flex; flex-direction: column; gap: 10px"><strong class="serif" style="font-size: 22px; font-weight: 600">{{ c.titre | escape }}</strong><span>{{ c.texte | escape }}</span></div>{%- endfor -%}
       </div>
     </div>
   </section>

@@ -27,7 +27,7 @@
           "settings": {
             "rubrique": "retours",
             "question": "Puis-je le retourner ?",
-            "reponse": "Oui, vous avez 14 jours pour changer d’avis.",
+            "reponse": "Oui, vous avez 30 jours pour changer d’avis.",
             "paiements": false
           }
         },
@@ -62,8 +62,8 @@
           "type": "question",
           "settings": {
             "rubrique": "doudous",
-            "question": "À partir de quel âge peut-il dormir avec son doudou ?",
-            "reponse": "Nos doudous sont testés pour tous les âges, dès la naissance. Pour le sommeil des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre.",
+            "question": "Comment choisir la bonne taille ?",
+            "reponse": "Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, sont parfaites pour les câlins du soir. Les grandes, jusqu'à 100 cm, deviennent les reines de la chambre.",
             "paiements": false
           }
         },
@@ -71,26 +71,8 @@
           "type": "question",
           "settings": {
             "rubrique": "doudous",
-            "question": "Et s’il se perd ?",
-            "reponse": "Choisissez-le « En double » : le même doudou, à l’identique, un pour la maison et un pour la crèche.",
-            "paiements": false
-          }
-        },
-        "q9": {
-          "type": "question",
-          "settings": {
-            "rubrique": "doudous",
-            "question": "Le doudou est-il lavable ?",
-            "reponse": "L’entretien exact est précisé sur chaque fiche, d’après le fabricant.",
-            "paiements": false
-          }
-        },
-        "q10": {
-          "type": "question",
-          "settings": {
-            "rubrique": "doudous",
-            "question": "Puis-je voir le certificat ?",
-            "reponse": "Oui, demandez-le avec le nom du doudou : nous vous envoyons le document du fabricant.",
+            "question": "Puis-je l'envoyer directement à la personne qui la reçoit ?",
+            "reponse": "Oui : indiquez simplement son adresse de livraison au moment de la commande.",
             "paiements": false
           }
         }
@@ -103,9 +85,7 @@
         "q5",
         "q6",
         "q7",
-        "q8",
-        "q9",
-        "q10"
+        "q8"
       ]
     }
   },

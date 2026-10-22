@@ -4,6 +4,8 @@ pousser.sh refuse un thème publié ; depuis le 22/10 « Calinuage v2 » est MAI
 live == local : rien à faire ; live absent ou == version du dernier commit : on pousse ;
 sinon quelqu'un a écrit le live hors du dépôt : refus, rapatrier d'abord.
 Usage : python3 outils/upsert.py sections/cl-pied.liquid templates/index.json ...
+        python3 outils/upsert.py --rapatrie BASE.json templates/index.json
+          (le fichier a été rapatrié du live puis modifié : on pousse si le live est encore BASE.json)
 """
 import json
 import re
@@ -49,13 +51,13 @@ def version_commit(nom):
     return r.stdout if r.returncode == 0 else None
 
 
-def main(noms):
+def main(noms, base=None):
     env = charger_env("~/.shopify-calinuage.env")
     verifier_boutique(env, "016bth-kb.myshopify.com")
     code = 0
     for nom in noms:
         local = (ICI / "theme" / nom).read_text()
-        v = verdict(local, lire_live(env, nom), version_commit(nom))
+        v = verdict(local, lire_live(env, nom), Path(base).read_text() if base else version_commit(nom))
         if v == "refus":
             print(f"REFUS {nom} : le live diffère du local et du dernier commit, rapatrier d'abord")
             code = 1
@@ -74,4 +76,7 @@ def main(noms):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    args = sys.argv[1:]
+    if args[:1] == ["--rapatrie"]:
+        sys.exit(main(args[2:3], base=args[1]))
+    sys.exit(main(args))

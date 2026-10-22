@@ -38,7 +38,7 @@
       <form action="{{ routes.cart_url }}" method="post">
         <button type="submit" name="checkout" class="btn" style="background: #3D6A8E; color: #ffffff; width: 100%" {% if cart.item_count == 0 %}disabled{% endif %}>{{ 'panier.commander' | t }}</button>
       </form>
-      <span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 14 jours</span>
+      <span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 30 jours</span>
     </div>
   </div>
 {%- endcapture -%}
