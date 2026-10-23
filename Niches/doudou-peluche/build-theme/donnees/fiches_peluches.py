@@ -485,7 +485,7 @@ def metachamps(f):
     return [_mf("format", f.get("format", "peluche")), _mf("accroche", f["accroche"]),
             _mf("benefices", json.dumps(f["benefices"], ensure_ascii=False), "list.single_line_text_field"),
             _mf("pourquoi", json.dumps(f["pourquoi"], ensure_ascii=False), "json"),
-            _mf("dimensions", f["dimensions"]), _mf("matiere", f["matiere"])]
+            *[_mf(k, f[k]) for k in ("dimensions", "matiere") if f[k]]]  # vide = refuse par Shopify
 
 
 def prix_variante(f, options):
@@ -527,6 +527,17 @@ def poser_fiche(env, cle, transport=None, fiches=None):
         _ok(graphql(env, """mutation($pid: ID!, $ids: [ID!]!) { productVariantsBulkDelete(productId: $pid, variantsIds: $ids) {
           product { id } userErrors { field message } } }""", {"pid": f["id"], "ids": a_retirer}, transport=transport), f"{cle} variantes")
         p = graphql(env, LIRE, {"id": f["id"]}, transport=transport)["data"]["product"]
+    # Options sans choix reel (« Ships From » = China Mainland) : retirees, pas traduites.
+    retirees = set(f.get("options_retirees", []))
+    if retirees:
+        ids = [o["id"] for o in p["options"] if o["name"] in retirees]
+        if ids:
+            _ok(graphql(env, """mutation($pid: ID!, $ids: [ID!]!) { productOptionsDelete(productId: $pid, options: $ids, strategy: DEFAULT) {
+              product { id } userErrors { field message } } }""", {"pid": f["id"], "ids": ids}, transport=transport), f"{cle} options retirees")
+            p = graphql(env, LIRE, {"id": f["id"]}, transport=transport)["data"]["product"]
+        p["options"] = [o for o in p["options"] if o["name"] not in retirees]
+        for v in p["variants"]["nodes"]:
+            v["selectedOptions"] = [so for so in v["selectedOptions"] if so["name"] not in retirees]
     maj = {"id": f["id"], "title": f["titre"], "handle": f["handle"], "redirectNewHandle": True,
            "descriptionHtml": _description(f), "productType": f.get("type", "Peluche"), "vendor": "Calinuage",
            "tags": f["tags"], "seo": {"title": f["seo_titre"], "description": f["seo_desc"]}, "metafields": metachamps(f)}

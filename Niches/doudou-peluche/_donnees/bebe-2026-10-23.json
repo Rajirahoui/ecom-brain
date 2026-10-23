@@ -1,0 +1,100 @@
+{
+ "_source": "Admin API 23/10 (descriptionHtml, variantes, coût DSERS) + photos lues une à une ; port du relevé 16/10 sinon 1,99",
+ "B1": {
+  "id": "16108589449547",
+  "nature": "doudou plat lapin, tête et oreilles, quatre coins noués",
+  "dimensions": "30 x 30 cm",
+  "poids": "38 g",
+  "matiere": "gaze de coton",
+  "fiches": 1,
+  "imprimes": {
+   "Floral": "Petites fleurs",
+   "Dandelion": "Pissenlits",
+   "Multifloral": "Bouquet",
+   "Grey rainbow": "Arc-en-ciel gris",
+   "Yellow flower": "Fleurs jaunes",
+   "White": "Blanc uni",
+   "White rainbow": "Arc-en-ciel",
+   "Double bear": "Oursons câlins",
+   "Single bear": "Oursons",
+   "Leopard": "Léopard",
+   "Bear head": "Têtes d'ours"
+  },
+  "cout_max": 4.66,
+  "port": 1.99,
+  "prix": "19.90",
+  "coef": 2.99,
+  "photos_refus": {
+   "74926453555531": "texte anglais (cotes)"
+  }
+ },
+ "B3": {
+  "id": "16108597018955",
+  "nature": "doudou plat oie, prénom brodé",
+  "matiere": "gaze (tissu non précisé par le fournisseur : ne pas écrire coton)",
+  "fiches": 1,
+  "coloris": 16,
+  "cout_max": 9.3,
+  "port": 2.15,
+  "prix": "29.90",
+  "coef": 2.61,
+  "photos_refus": {
+   "74926482850123": "texte anglais (polices)",
+   "74926482981195": "prénoms d'exemple brodés"
+  }
+ },
+ "B4": {
+  "id": "16108589482315",
+  "nature": "couverture doudou à tête d'animal",
+  "dimensions": "76 x 76 cm",
+  "matiere": "polyester tout doux",
+  "fiches": 5,
+  "animaux_1_couche": {
+   "1layer brown rabbit": "Lapin gris",
+   "1layer white sheep": "Agneau blanc",
+   "1layer brown": "Éléphant taupe",
+   "1layer pink elephant": "Éléphant rose",
+   "1layer blue bear": "Ours bleu"
+  },
+  "supprimer": [
+   "2layer pink elephant",
+   "2layer brown bear",
+   "2layer white sheep",
+   "2layer brown rabbit"
+  ],
+  "raison_suppression": "2 couches 20,43 à 21,42 € : 54,90 € requis",
+  "cout_max": 12.84,
+  "port": 0.0,
+  "prix": "34.90",
+  "coef": 2.72
+ },
+ "B5": {
+  "id": "16108589515083",
+  "nature": "plaid bébé tricoté, petits jours ajourés, bord picot",
+  "dimensions": "90 x 70 cm",
+  "matiere": "100 % coton",
+  "fiches": 5,
+  "couleurs": {
+   "82W1641": "Beige",
+   "82W1641 1": "Rose",
+   "82W1641 2": "Crème",
+   "82W1641 3": "Vert sauge",
+   "82W1641 4": "Bleu"
+  },
+  "cout_max": 13.73,
+  "port": 1.99,
+  "prix": "39.90",
+  "coef": 2.54
+ },
+ "B6": {
+  "id": "16108589547851",
+  "nature": "lange mousseline imprimé oursons, franges",
+  "dimensions": "80 x 65 cm",
+  "matiere": "mousseline coton et polyester",
+  "fiches": 1,
+  "cout_max": 6.19,
+  "port": 1.99,
+  "prix": "24.90",
+  "coef": 3.04
+ }
+}

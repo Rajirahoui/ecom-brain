@@ -33,6 +33,79 @@ def test_poser_fiche_pose_le_statut_et_le_type():
     assert {"namespace": "cal", "key": "format", "type": "single_line_text_field", "value": "lange"} in maj["metafields"]
 
 
+def test_poser_fiche_retire_une_option_sans_choix():
+    """« Ships From » (une seule valeur, China Mainland) disparaît au lieu d'exiger une traduction."""
+    import fiches_peluches as fp
+    appels = []
+    p = _faux_produit()
+    p["options"].append({"id": "o2", "name": "Ships From", "optionValues": [{"id": "v2", "name": "China Mainland"}]})
+    p["variants"]["nodes"][0]["selectedOptions"].append({"name": "Ships From", "value": "China Mainland"})
+
+    def transport(env, q, v):
+        appels.append((q, v))
+        if "product(id:" in q:
+            return {"data": {"product": p}}
+        return {"data": {"x": {"userErrors": []}}}
+
+    fiche = {"id": "gid://shopify/Product/1", "titre": "t", "handle": "h", "seo_titre": "t", "seo_desc": "d", "tags": [],
+             "accroche": "a", "benefices": [], "pourquoi": {"titre": "p", "cartes": []}, "histoire": [], "details": [],
+             "dimensions": "", "matiere": "", "options": {"Color": ("Modèle", {"White": "Blanc"})}, "prix": {"*": "19.90"},
+             "photos": [("9", "alt")], "options_retirees": ["Ships From"]}
+    fp.poser_fiche({}, "l", transport=transport, fiches={"l": fiche})
+    suppr = [v for q, v in appels if "productOptionsDelete" in q]
+    assert suppr and suppr[0]["ids"] == ["o2"], suppr
+
+
+def test_metachamps_omet_une_valeur_vide():
+    """Dimensions inconnues (oie B3) : métachamp absent, jamais une chaîne vide (refusée par Shopify)."""
+    import fiches_peluches as fp
+    f = {"accroche": "a", "benefices": [], "pourquoi": {}, "dimensions": "", "matiere": "Gaze"}
+    cles = [m["key"] for m in fp.metachamps(f)]
+    assert "dimensions" not in cles and "matiere" in cles, cles
+
+
+def _texte(f):
+    return " ".join([f["titre"], f["accroche"], *f["benefices"], f["pourquoi"]["titre"],
+                     *[c["titre"] + " " + c["texte"] for c in f["pourquoi"]["cartes"]], *f["histoire"], *f["details"],
+                     f["seo_titre"], f["seo_desc"], *[a for _, a in f["photos"]]])
+
+
+def test_fiches_bebe_copy_conforme():
+    import re
+    import fiches_bebe as fb
+    assert set(fb.FICHES_BEBE) == {"doudou-plat-lapin", "doudou-oie-prenom", "couverture-doudou", "plaid-bebe", "lange-oursons"}
+    for cle, f in fb.FICHES_BEBE.items():
+        t = _texte(f)
+        assert "—" not in t, cle
+        assert not re.search(r"certific|EN ?71|norme|dès la naissance|\b\d+\s*(mois|ans)\b|3\+|0-3", t, re.I), cle
+        # Pas de promesse de sommeil : rien de mou dans le lit de bébé (recommandation couchage).
+        assert not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir)\b", t, re.I), cle
+        assert len(f["benefices"]) == 3 and len(f["pourquoi"]["cartes"]) == 3, cle
+        assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (cle, len(f["seo_titre"]), len(f["seo_desc"]))
+        assert f["statut"] == "DRAFT", cle
+        assert len({i for i, _ in f["photos"]}) == len(f["photos"]), cle
+
+
+def test_fiches_bebe_coefficient():
+    """Prix affiché / (coût le plus haut + port) >= 2,5, valeurs du relevé du 23/10."""
+    import json
+    import fiches_bebe as fb
+    rel = json.load(open(Path(__file__).resolve().parents[2] / "_donnees" / "bebe-2026-10-23.json"))
+    for cle, f in fb.FICHES_BEBE.items():
+        r = rel[f["releve"]]
+        for prix in f["prix"].values():
+            assert float(prix) / (r["cout_max"] + r["port"]) >= 2.5, (cle, prix)
+
+
+def test_photos_refusees_jamais_gardees():
+    import json
+    import fiches_bebe as fb
+    rel = json.load(open(Path(__file__).resolve().parents[2] / "_donnees" / "bebe-2026-10-23.json"))
+    for cle, f in fb.FICHES_BEBE.items():
+        refus = set(rel[f["releve"]].get("photos_refus", {}))
+        assert not refus & {i for i, _ in f["photos"]}, cle
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
