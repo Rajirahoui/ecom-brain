@@ -78,7 +78,7 @@
 
     {% render 'cl-options', produit: product, variante: v, formulaire: formulaire %}
 
-    {%- if section.settings.formule_double -%}{% render 'cl-formule', produit: product, variante: v, formulaire: formulaire %}{%- endif -%}
+    {%- if section.settings.formule_double and product.type != 'Coffret' -%}{% render 'cl-formule', produit: product, variante: v, formulaire: formulaire %}{%- endif -%}
 
     {%- comment -%} Obligations légales avant l'achat (directive jouets, GPSR) : avertissement du fabricant, puis fabricant et responsable UE. {%- endcomment -%}
     {%- if m.avertissement != blank -%}
@@ -105,7 +105,7 @@
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
     </div>
 
-    {%- if collections['coffret-naissance'].products_count > 0 -%}
+    {%- if collections['coffret-naissance'].products_count > 0 and product.type != 'Coffret' -%}
     <a href="{{ section.settings.coffret_lien | default: '/collections/coffret-naissance' }}" class="card" style="background: #CFE3F2; padding: 18px 20px; display: flex; gap: 16px; align-items: center">
       <svg width="64" height="48" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="#EAF3FA"></rect><circle cx="46" cy="18" r="10" fill="#EADBC6"></circle></svg>
       <span style="flex: 1; display: flex; flex-direction: column"><strong>{{ section.settings.coffret_titre | escape }}</strong><span style="font-size: 14px">{{ section.settings.coffret_texte | escape }}</span></span>

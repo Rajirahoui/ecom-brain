@@ -240,6 +240,39 @@ def test_fiches_peluches_23_copy_et_coefficient():
         assert len(handles) == len(vals), fam
 
 
+def test_trio_copy_conforme():
+    import re
+    import trio_naissance as tn
+    f = tn.FICHE
+    t = _texte(f)
+    assert "—" not in t
+    assert not re.search(r"certific|EN ?71|norme|dès la naissance|\b\d+\s*(mois|ans)\b|3\+|0-3", t, re.I)
+    assert not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir|coffret|boîte cadeau incluse)\b", t, re.I)
+    # trois fournisseurs : la fiche le dit, pas de boîte promise (Raji, 23/10)
+    assert "trois colis" in t and "sans boîte cadeau" in t
+    assert len(f["benefices"]) == 3 and len(f["pourquoi"]["cartes"]) == 3
+    assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (len(f["seo_titre"]), len(f["seo_desc"]))
+
+
+def test_trio_coefficient():
+    import json
+    import trio_naissance as tn
+    rel = json.load(open(Path(__file__).resolve().parents[2] / "_donnees" / "bebe-2026-10-23.json"))
+    cout = tn.COUT_KAWAII_MAX + tn.PORT + sum(rel[k]["cout_max"] + rel[k]["port"] for k in ("B1", "B6"))
+    assert float(tn.PRIX) / cout >= 2.5, round(float(tn.PRIX) / cout, 2)
+
+
+def test_trio_entree_productset():
+    import trio_naissance as tn
+    couts = {a: 5.0 for a in tn.ANIMAUX}
+    e = tn.entree(couts, 4.59 + 6.19)
+    assert e["status"] == "DRAFT" and e["productType"] == "Coffret" and "id" not in e
+    assert [v["name"] for v in e["productOptions"][0]["values"]] == tn.ANIMAUX and len(tn.ANIMAUX) == 14
+    assert len(e["variants"]) == 14 and {v["price"] for v in e["variants"]} == {tn.PRIX}
+    assert all(v["inventoryItem"]["cost"] == 15.78 for v in e["variants"])
+    assert tn.entree(couts, 10.78, "gid://shopify/Product/9")["id"] == "gid://shopify/Product/9"  # productSet sans id = doublon
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

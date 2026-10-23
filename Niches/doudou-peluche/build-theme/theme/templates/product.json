@@ -4,7 +4,10 @@
       "type": "cl-produit",
       "settings": {
         "coffret_lien": "shopify://collections/coffret-naissance",
-        "double_image": "shopify://shop_images/cal-double.jpg"
+        "double_image": "shopify://shop_images/cal-double.jpg",
+        "formule_double": true,
+        "coffret_titre": "Le trio naissance",
+        "coffret_texte": "Peluche kawaii au choix, doudou plat et lange assortis"
       },
       "blocks": {
         "question-1": {

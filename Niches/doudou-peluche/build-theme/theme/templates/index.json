@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "hero": {
@@ -17,7 +8,7 @@
         "texte": "Des peluches si douces qu'on ne peut plus les lâcher. Chat, vache, phoque ou dinosaure : trouvez celle qui va illuminer ses yeux.",
         "bouton_1": "Découvrir les peluches",
         "lien_1": "shopify://collections/peluche",
-        "bouton_2": "Composer un coffret",
+        "bouton_2": "Voir le trio naissance",
         "lien_2": "shopify://collections/coffret-naissance",
         "atout_1": "Choisies une à une",
         "atout_2": "Livraison offerte",
@@ -126,13 +117,13 @@
       "type": "cl-coffret",
       "settings": {
         "kick": "Cadeau de naissance",
-        "titre": "Le coffret naissance, prêt à offrir",
-        "texte": "Un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.",
-        "contenu": "Un doudou au choix\nUn plaid bébé\nUne carte avec votre message",
-        "bouton": "Composer un coffret",
+        "titre": "Le trio naissance, à offrir",
+        "texte": "Une peluche kawaii au choix, un doudou plat lapin et un lange, tous deux imprimés d'ours. Livré en trois colis, sans boîte cadeau.",
+        "contenu": "Une peluche kawaii 16 cm au choix\nUn doudou plat lapin en gaze de coton\nUn lange en mousseline imprimé oursons",
+        "bouton": "Voir le trio naissance",
         "lien": "shopify://collections/coffret-naissance",
-        "image": "shopify://shop_images/cal-coffret.jpg",
-        "alt": "Coffret ouvert avec un doudou ourson, un plaid bébé bleu ciel plié et une carte"
+        "image": "shopify://shop_images/cal-trio-naissance.png",
+        "alt": "Trio naissance : une petite peluche ours kawaii, un doudou plat lapin imprimé têtes d'ours et un lange imprimé oursons"
       }
     },
     "preuves": {
@@ -236,6 +227,19 @@
         "titre": "On vous répond",
         "texte": "Une autre question ? Écrivez-nous, une vraie personne vous répond."
       }
+    },
+    "double": {
+      "type": "cl-double",
+      "settings": {
+        "image": "shopify://shop_images/cal-double.jpg",
+        "alt": "Un petit garçon, un doudou ourson dans son sac à dos, tend la main vers l'ourson posé dans son lit",
+        "kick": "Prévu en double",
+        "titre": "Un pour la maison, son jumeau pour la crèche",
+        "texte": "Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais. Choisissez « En double » sur la fiche : le second vous coûte 5 € de moins.",
+        "points": "Le même doudou, à l'identique\nUn pour la maison, un pour la crèche ou chez la nounou\nLes deux arrivent ensemble, dans le même colis",
+        "bouton": "Choisir son doudou en double",
+        "lien": "shopify://collections/doudou"
+      }
     }
   },
   "order": [
@@ -243,6 +247,7 @@
     "garanties",
     "moments",
     "une",
+    "double",
     "coffret",
     "preuves",
     "guides",

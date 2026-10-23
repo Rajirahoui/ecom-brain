@@ -4,16 +4,19 @@
       "type": "cl-collection",
       "settings": {
         "coffret_lien": "shopify://collections/coffret-naissance",
-        "coffret_image": "shopify://shop_images/cal-coffret.jpg"
+        "coffret_image": "shopify://shop_images/cal-trio-naissance.png",
+        "coffret_titre": "Le trio naissance, à offrir",
+        "coffret_texte": "Une peluche kawaii au choix, un doudou plat lapin et un lange, tous deux imprimés d'ours. Livré en trois colis, sans boîte cadeau.",
+        "coffret_bouton": "Voir le trio naissance"
       },
       "blocks": {
         "idee-coffret": {
           "type": "idee",
           "settings": {
-            "titre": "Le coffret naissance",
-            "texte": "Un doudou, un plaid bébé et votre carte, prêts à offrir.",
+            "titre": "Le trio naissance",
+            "texte": "Une peluche kawaii au choix, un doudou plat et un lange assortis.",
             "lien": "shopify://collections/coffret-naissance",
-            "image": "shopify://shop_images/cal-coffret.jpg"
+            "image": "shopify://shop_images/cal-trio-naissance.png"
           }
         },
         "idee-double": {

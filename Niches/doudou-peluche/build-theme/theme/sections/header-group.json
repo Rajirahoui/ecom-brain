@@ -9,14 +9,16 @@
     "entete": {
       "type": "cl-entete",
       "settings": {
-        "menu": "menu-apercu"
+        "menu": "main-menu"
       },
       "blocks": {
         "coffret": {
           "type": "coffret",
           "settings": {
             "lien": "shopify://collections/coffret-naissance",
-            "image": "shopify://shop_images/cal-coffret.jpg"
+            "image": "shopify://shop_images/cal-trio-naissance.png",
+            "titre": "Le trio naissance, à offrir",
+            "texte_lien": "Voir le trio"
           }
         }
       },
