@@ -139,6 +139,39 @@ def test_galeries_bebe_alignees_sur_les_slides():
             assert "—" not in alt and not re.search(r"\b\d+\s*(mois|ans)\b|\blit\b", alt), (cle, alt)
 
 
+def test_scission_bebe_reste_en_brouillon_et_hors_ligne():
+    """Couverture : une fiche par animal, en DRAFT, type Couverture, jamais publiée en ligne."""
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    import carrousel_peluches as cp
+    alts = dict(cp.GALERIES["couverture-doudou"]["ordre"])
+    def var(i, animal):
+        return {"id": f"pv{i}", "price": "34.90", "sku": f"s{i}", "selectedOptions": [{"name": "Animal", "value": animal}],
+                "inventoryItem": {"unitCost": {"amount": "12.84"}}, "media": {"nodes": [{"id": f"m{i}"}]}}
+    produit = {"id": fb.FICHES_BEBE["couverture-doudou"]["id"], "handle": "couverture-doudou-lapin-gris",
+               "options": [{"name": "Animal"}],
+               "media": {"nodes": [{"id": "s1", "alt": alts["01-couverture.png"]}, {"id": "s7", "alt": alts["07-synthese.png"]}]},
+               "variants": {"nodes": [var(1, "Lapin gris"), var(2, "Ours bleu")]}}
+    appels = []
+    def transport(env, q, v):
+        appels.append((q, v))
+        if "product(id:" in q:
+            return {"data": {"product": produit}}
+        if "productByIdentifier" in q:
+            return {"data": {"productByIdentifier": None}}
+        if "productSet" in q:
+            return {"data": {"productSet": {"product": {"id": "gid://shopify/Product/2", "handle": v["p"]["handle"]}, "userErrors": []}}}
+        if "publications" in q:
+            return {"data": {"publications": {"nodes": [{"id": "pub", "name": "Online Store"}]}}}
+        return {"data": {"x": {"userErrors": []}}}
+    fc.poser_famille({}, "couverture-doudou", transport=transport, familles=fb.FAMILLES_BEBE, valeurs=fb.VALEURS_BEBE)
+    cree = next(v["p"] for q, v in appels if "productSet" in q)
+    assert cree["status"] == "DRAFT" and cree["productType"] == "Couverture", cree
+    assert cree["handle"] == "couverture-doudou-ours-bleu" and cree["title"].startswith("Couverture doudou ours bleu")
+    assert {"namespace": "cal", "key": "format", "type": "single_line_text_field", "value": "plat"} in cree["metafields"]
+    assert not [q for q, _ in appels if "publishablePublish" in q]
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

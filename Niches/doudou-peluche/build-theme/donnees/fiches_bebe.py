@@ -195,6 +195,16 @@ FICHES_BEBE = {
     },
 }
 
+# Scission (une couleur ou un animal = une fiche) par fiches_couleurs.poser_famille, apres le carrousel.
+# Aucune slide de famille partagee : la couverture « lapin » sur la fiche « ours bleu » serait fausse.
+FAMILLES_BEBE = {
+    "couverture-doudou": dict(option="Animal", vedette="Lapin gris", pastilles="Animal", gabarit=couverture, slides=[],
+                              fiches=FICHES_BEBE, statut="DRAFT", type="Couverture", format="plat"),
+    "plaid-bebe": dict(option="Coloris", vedette="Crème", pastilles="Coloris", gabarit=plaid, slides=[],
+                       fiches=FICHES_BEBE, statut="DRAFT", type="Plaid", format="textile"),
+}
+VALEURS_BEBE = {"couverture-doudou": list(COUVERTURE_ANIMAUX.values()), "plaid-bebe": list(PLAID_COULEURS.values())}
+
 
 def poser(env, cles=None, transport=None):
     verifier_boutique(env, fp.BOUTIQUE, transport=transport)
