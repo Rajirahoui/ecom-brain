@@ -197,7 +197,7 @@ def test_doublon_de_slide_detecte():
 def test_fiches_peluches_23_copy_et_coefficient():
     import re
     import fiches_nouvelles as fn
-    assert set(fn.FICHES_NOUV) == {"girafe", "dino-pastel", "dino-doux", "tortue", "herisson"}
+    assert set(fn.FICHES_NOUV) == {"girafe", "dino-pastel", "dino-doux", "tortue", "herisson", "oie-50", "ours-boucle", "singe", "avocat", "ours-coeur"}
     for cle, f in fn.FICHES_NOUV.items():
         t = _texte(f)
         assert f["titre"].startswith("Peluche ") and f["statut"] == "DRAFT", cle
@@ -207,6 +207,9 @@ def test_fiches_peluches_23_copy_et_coefficient():
         for k, prix in f["prix"].items():
             assert float(prix) / (f["couts"][k] + 1.99) >= 2.5 and float(prix) >= 19.90, (cle, k, prix)
     for fam, vals in fn.VALEURS_NOUV.items():
+        for v in vals:
+            f = fn.fc.fiche(fam, v, fn.FAMILLES_NOUV)
+            assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (fam, v, len(f["seo_desc"]))
         handles = {fn.fc.fiche(fam, v, fn.FAMILLES_NOUV)["handle"] for v in vals}
         assert len(handles) == len(vals), fam
 

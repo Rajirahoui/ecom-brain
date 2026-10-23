@@ -158,13 +158,148 @@ FICHES_NOUV = {
         "photos": _photos(["74926451589451"], "Peluche hérisson assis, ventre beige")},
 }
 
+
+# --- Produits importés en plus le 23/10 (N1, N2, N4, N8, N9), gardés après contrôle ---------------
+
+def oie(v):
+    c = v.lower()
+    return dict(
+        titre=f"Peluche oie {c}, 50 cm, toute molle",
+        seo_titre=f"Peluche oie {c} 50 cm, toute molle | Calinuage",
+        seo_desc=(f"Une grande peluche oie {c} de 50 cm, toute molle, aux longues pattes orange. Elle se serre "
+                  "comme un coussin et fait rire. Livraison offerte."),
+        tags=["peluche:oie", "serie:oie-50"],
+        accroche="Une grande oie toute molle, qui se laisse serrer.",
+        benefices=["50 cm de câlins tout mous", "Longues pattes et bec orange", "Sept coloris au choix"],
+        pourquoi=_pourquoi("La grande oie qu'on serre fort", [
+            ("Toute molle", "Son corps se laisse aller dans les bras, ses ailes se plient : on la serre comme un gros coussin."),
+            ("Une vraie dégaine", "Un long cou, un bec orange et deux grandes pattes qui pendent : impossible de ne pas sourire."),
+            ("Sept coloris", "Blanche, grise, beige, jaune, rose, bleue ou arc-en-ciel : chacun choisit la sienne.")]),
+        histoire=[f"Elle s'étale de tout son long, ailes ouvertes et pattes en arrière : cette oie {c} de 50 cm est une invitation au câlin.",
+                  "Son poil est doux, son corps tout mou. Elle se pose sur le canapé, se serre devant un dessin animé et suit partout."],
+        details=["Taille : 50 cm", "Toucher : peluche douce, corps tout mou", f"Coloris : {c}"],
+        dimensions="50 cm", matiere="Peluche douce, rembourrage en fibre")
+
+
+def ours_boucle(v):
+    c = v.lower()
+    return dict(
+        titre=f"Peluche ours {c} tout bouclé, 29 cm",
+        seo_titre=f"Peluche ours {c} tout bouclé, 29 cm | Calinuage",
+        seo_desc=(f"Un ours en peluche {c} au poil tout bouclé, assis, 29 cm. Le nounours classique, doux et "
+                  "rassurant, à offrir ou à garder. Livraison offerte."),
+        tags=["peluche:ours", "serie:ours-boucle"],
+        accroche="Le nounours d'autrefois, tout bouclé.",
+        benefices=["Un poil bouclé si doux", "29 cm, assis, la bonne taille", "Beige ou brun, au choix"],
+        pourquoi=_pourquoi("Le nounours qu'on garde toute sa vie", [
+            ("Un vrai classique", "Ses oreilles rondes, son museau et ses petits yeux noirs : c'est l'ours en peluche tel qu'on l'imagine."),
+            ("Tout bouclé", "Son poil frisé est doux sous les doigts. On le caresse, on le serre, il ne se lasse jamais."),
+            ("À offrir", "Un cadeau qui traverse les années, et qu'on retrouve un jour sur l'étagère de sa chambre d'adulte.")]),
+        histoire=[f"Assis, les pattes en avant, cet ours {c} a le poil tout bouclé et un museau tout doux.",
+                  "Avec ses 29 cm, il se prend dans les bras et trouve sa place partout. Il existe en beige et en brun."],
+        details=["Taille : 29 cm, assis", "Toucher : poil bouclé très doux", f"Coloris : {c}"],
+        dimensions="29 cm", matiere="Peluche bouclée, rembourrage en fibre")
+
+
+def singe(v):
+    c = v.lower()
+    return dict(
+        titre=f"Peluche singe {c} à longs bras, 70 cm",
+        seo_titre=f"Peluche singe {c} à longs bras, 70 cm | Calinuage",
+        seo_desc=(f"Une peluche singe {c} de 70 cm aux très longs bras, qui s'accroche partout grâce à ses "
+                  "mains à scratch. Le copain des jeux. Livraison offerte."),
+        tags=["peluche:singe", "serie:singe-70"],
+        accroche="Il s'accroche à tout, surtout à vous.",
+        benefices=["Des bras de 70 cm qui s'enroulent", "Mains à scratch, il s'accroche", "Quatre coloris rigolos"],
+        pourquoi=_pourquoi("Le singe qui s'accroche partout", [
+            ("Des bras immenses", "Ses longs bras s'enroulent autour du cou pour un câlin, ou autour du bras pour une promenade."),
+            ("Il s'accroche", "Ses mains se ferment par un scratch : il se suspend au lit, à la poussette, au portemanteau."),
+            ("Quatre couleurs", "Rose, rouge, orange ou brun : un singe plein de gaieté pour la chambre.")]),
+        histoire=[f"Ce singe {c} a une bouille rieuse, une longue queue et surtout des bras immenses.",
+                  "Ses mains se referment par un scratch : il s'accroche, se suspend et fait le clown. 70 cm de bonne humeur."],
+        details=["Longueur : 70 cm, bras compris", "Mains à scratch", f"Coloris : {c}"],
+        dimensions="70 cm", matiere="Peluche douce, rembourrage en fibre")
+
+
+OIE = {"White": "Blanche", "Grey": "Grise", "Brown": "Beige", "Yellow": "Jaune", "Pink": "Rose", "Blue": "Bleue", "Color": "Arc-en-ciel"}
+OURS_BOUCLE = {"A": "Beige", "B": "Brun"}
+SINGE = {"01": "Rose", "02": "Rouge", "03": "Orange", "04": "Brun"}
+
+FICHES_NOUV.update({
+    "oie-50": {**BASE, "id": GID + "16108589678923", **oie("Blanche"), "handle": "peluche-oie-blanche",
+        "options": {"Color": ("Coloris", OIE)}, "options_retirees": ["Height"],
+        "prix": {"*": "24.90"}, "couts": {"*": 7.50},
+        "photos": _photos(["74926456176971", "74926456209739", "74926456242507", "74926456275275", "74926456340811",
+                           "74926456373579", "74926456406347", "74926456439115", "74926456471883", "74926456504651",
+                           "74926456537419", "74926456570187"], "Grande peluche oie toute molle")},
+    "ours-boucle": {**BASE, "id": GID + "16108589646155", **ours_boucle("Beige"), "handle": "peluche-ours-beige-tout-boucle",
+        "options": {"Color": ("Coloris", OURS_BOUCLE)}, "options_retirees": ["Height"],
+        "prix": {"*": "34.90"}, "couts": {"*": 11.09},
+        "photos": _photos(["74926455914827", "74926455947595", "74926455980363", "74926456013131", "74926456045899",
+                           "74926456078667", "74926456111435", "74926456144203"], "Peluche ours tout bouclé assis")},
+    "singe": {**BASE, "id": GID + "16108589121867", **singe("Rose"), "handle": "peluche-singe-rose-a-longs-bras",
+        "options": {"Color": ("Coloris", SINGE)},
+        "prix": {"*": "24.90"}, "couts": {"*": 6.48},
+        "photos": _photos(["74926449262923", "74926449361227", "74926449393995", "74926449426763", "74926449459531"],
+                          "Peluche singe à longs bras")},
+    "avocat": {**BASE, "id": GID + "16108588990795",
+        "titre": "Peluche avocat 45 ou 60 cm, toute ronde",
+        "handle": "peluche-avocat",
+        "seo_titre": "Peluche avocat tout rond, 45 ou 60 cm | Calinuage",
+        "seo_desc": "Une peluche avocat toute ronde, avec son gros noyau, ses petites jambes et un clin d'œil. En 45 "
+                    "ou 60 cm, le coussin qui fait sourire. Livraison offerte.",
+        "tags": ["peluche:avocat"],
+        "accroche": "Un avocat qui fait un clin d'œil, forcément, on craque.",
+        "benefices": ["Un gros noyau tout doux", "Un clin d'œil et des jambes", "45 ou 60 cm, comme un coussin"],
+        "pourquoi": _pourquoi("Le fruit le plus câlin", [
+            ("Une bouille rigolote", "Un clin d'œil, des joues roses et deux petites jambes : il a l'air de bien s'amuser."),
+            ("Comme un coussin", "Tout rond et moelleux, il se cale dans le dos sur le canapé ou se serre devant un film."),
+            ("Un cadeau qui étonne", "Pour ceux qui ont déjà toutes les peluches animaux : celui-là, ils ne l'attendent pas.")]),
+        "histoire": ["Vert tendre, un gros noyau marron au milieu, un clin d'œil et deux petites jambes : cet avocat a tout "
+                     "pour plaire.",
+                     "Tout rond et moelleux, il sert de coussin autant que de peluche. En 45 ou 60 cm."],
+        "details": ["Tailles : 45 ou 60 cm", "Toucher : peluche douce, rembourrage en fibre", "Noyau et jambes en peluche marron"],
+        "dimensions": "45 ou 60 cm", "matiere": "Peluche douce, rembourrage en fibre",
+        "options": {"Height": ("Taille", {"45cm": "45 cm", "60cm": "60 cm"})}, "options_retirees": ["Color"],
+        "supprimer": [{"Height": "85cm"}],
+        "prix": {"45 cm": "34.90", "60 cm": "74.90"}, "couts": {"45 cm": 10.16, "60 cm": 26.66},
+        "photos": _photos(["74926448017739", "74926448050507", "74926448083275", "74926448116043", "74926448148811",
+                           "74926448181579", "74926448214347"], "Peluche avocat tout rond avec son noyau")},
+    "ours-coeur": {**BASE, "id": GID + "16108588958027",
+        "titre": "Peluche ours cœur « Love », 25 cm",
+        "handle": "peluche-ours-coeur-love",
+        "seo_titre": "Peluche ours avec cœur « Love », 25 cm | Calinuage",
+        "seo_desc": "Un ours en peluche beige de 25 cm qui tient un grand cœur rouge brodé « Love ». Pour dire je "
+                    "t'aime sans un mot, à offrir à tout âge. Livraison offerte.",
+        "tags": ["peluche:ours"],
+        "accroche": "Il tient son cœur dans ses pattes.",
+        "benefices": ["Un grand cœur rouge brodé", "25 cm, assis, tout doux", "Le cadeau qui dit je t'aime"],
+        "pourquoi": _pourquoi("Un je t'aime en peluche", [
+            ("Un message tout simple", "Son cœur rouge porte le mot « Love » brodé : pas besoin d'en dire plus."),
+            ("Tout doux", "Un poil beige soyeux, un museau crème, de petits yeux noirs : un nounours qu'on a envie de serrer."),
+            ("Pour toutes les occasions", "Une naissance, un anniversaire, une Saint-Valentin ou juste un mot doux.")]),
+        "histoire": ["Assis, il serre contre lui un grand cœur rouge brodé du mot « Love ».",
+                     "Son poil beige est soyeux, son museau tout doux. 25 cm de tendresse à offrir sans attendre d'occasion."],
+        "details": ["Taille : 25 cm, assis", "Toucher : poil soyeux", "Cœur rouge brodé « Love »"],
+        "dimensions": "25 cm", "matiere": "Peluche douce, rembourrage en fibre",
+        "options": {"Height": ("Taille", {"25cm": "25 cm"})}, "options_retirees": ["Color"],
+        "prix": {"*": "24.90"}, "couts": {"*": 6.05},
+        "photos": _photos(["74926447821131", "74926447853899", "74926447952203"], "Peluche ours beige avec cœur rouge Love")},
+})
+
 FAMILLES_NOUV = {
     "dino-pastel": dict(option="Dinosaure", vedette="Tricératops turquoise", pastilles="Dinosaure", gabarit=dino_pastel,
                         slides=[], fiches=FICHES_NOUV, **{k: v for k, v in BASE.items()}),
     "dino-doux": dict(option="Dinosaure", vedette="Tricératops vert", pastilles="Dinosaure", gabarit=dino_doux,
                       slides=[], fiches=FICHES_NOUV, **{k: v for k, v in BASE.items()}),
 }
-VALEURS_NOUV = {"dino-pastel": list(DINO_PASTEL.values()), "dino-doux": list(DINO_DOUX.values())}
+FAMILLES_NOUV.update({
+    "oie-50": dict(option="Coloris", vedette="Blanche", pastilles="Coloris", gabarit=oie, slides=[], fiches=FICHES_NOUV, **BASE),
+    "ours-boucle": dict(option="Coloris", vedette="Beige", pastilles="Coloris", gabarit=ours_boucle, slides=[], fiches=FICHES_NOUV, **BASE),
+    "singe": dict(option="Coloris", vedette="Rose", pastilles="Coloris", gabarit=singe, slides=[], fiches=FICHES_NOUV, **BASE),
+})
+VALEURS_NOUV = {"dino-pastel": list(DINO_PASTEL.values()), "dino-doux": list(DINO_DOUX.values()),
+                "oie-50": list(OIE.values()), "ours-boucle": list(OURS_BOUCLE.values()), "singe": list(SINGE.values())}
 
 
 def poser(env, cles=None, transport=None):
