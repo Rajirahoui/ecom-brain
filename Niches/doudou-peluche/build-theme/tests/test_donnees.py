@@ -22,7 +22,7 @@ def _feuilles(liens):
 def test_menu_principal_suit_l_arborescence():
     """Raji, 21/10 : arborescence complète, Peluches en tête, familles en colonnes, une sous-collection par animal."""
     m = navigation.menus_attendus()["main-menu"]
-    assert [t for t, _, _ in m] == ["Peluches", "Doudous", "Cadeau de naissance", "Conseils"]
+    assert [t for t, _, _ in m] == ["Peluches", "Doudous", "Bébé", "Cadeau de naissance", "Conseils"]  # Bébé : 23/10 soir
     peluches = m[0]
     assert peluches[1] == "/collections/peluche"
     assert [c[0] for c in peluches[2]] == ["Forêt", "Ferme", "Savane et banquise", "Mer et rivière", "Domestiques", "Fantastiques"]
@@ -288,20 +288,26 @@ def test_menu_v2_sans_collection_vide():
 
 
 def test_menu_v2_colonne_bebe():
+    """Raji, 23/10 soir : 80 % du trafic sur téléphone, Bébé en entrée de premier niveau (un seul geste)."""
     import navigation as nav
     import arborescence as ar
     menu = nav.menu_v2({n["handle"]: 3 for n in ar.arbre()}, set())
+    assert [t for t, _, _ in menu][:4] == ["Peluches", "Doudous", "Bébé", "Cadeau de naissance"]
+    bebe = next(cols for t, _, cols in menu if t == "Bébé")
+    assert [u for _, _, liens in bebe for _, u, _ in liens] == [
+        "/collections/plaid-bebe", "/collections/lange-bebe", "/collections/couverture-doudou", "/collections/coffret-naissance"]
     doudous = dict((t, liens) for t, _, cols in menu if t == "Doudous" for t, _, liens in cols)
-    assert [u for _, u, _ in doudous["Bébé"]] == ["/collections/plaid-bebe", "/collections/lange-bebe"]
-    assert {"/collections/doudou-plat", "/collections/couverture-doudou"} <= {u for _, u, _ in doudous["Doudous"]}
-    assert list(doudous)[:2] == ["Doudous", "Bébé"]
-
+    assert "Bébé" not in doudous and "/collections/doudou-plat" in {u for _, u, _ in doudous["Doudous"]}
+    racine = next(n for n in ar.arbre() if n["handle"] == "bebe")
+    assert racine["copy"]["title"].split(",")[0] == "Bébé" and racine["disjonctif"]
+    assert {r[2] for r in racine["regle"]} == {"Plaid", "Lange", "Couverture"}
 
 def test_collections_bebe_et_coffret_disent_vrai():
     import re
     import arborescence as ar
     import catalogue
     bebe = {n["handle"]: n for n in ar.arbre() if n["handle"] in ("couverture-doudou", "plaid-bebe", "lange-bebe")}
+    assert len(bebe) == 3
     assert {h: n["regle"] for h, n in bebe.items()} == {
         "couverture-doudou": [("TYPE", "EQUALS", "Couverture")], "plaid-bebe": [("TYPE", "EQUALS", "Plaid")],
         "lange-bebe": [("TYPE", "EQUALS", "Lange")]}

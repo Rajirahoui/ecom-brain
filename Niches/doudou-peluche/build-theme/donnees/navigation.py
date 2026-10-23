@@ -73,6 +73,8 @@ def menus_attendus():
         "main-menu": [
             _l("Peluches", "/collections/peluche", colonnes("peluche")),
             _l("Doudous", "/collections/doudou", colonnes("doudou")),
+            _l("Bébé", "/collections/bebe", [(t, u, liens + [_c("Coffret naissance", "coffret-naissance")])
+                                             for t, u, liens in colonnes("bebe")]),
             _l("Cadeau de naissance", "/collections/cadeau-naissance", cadeau),
             _l("Conseils", "/blogs/conseils"),
         ],

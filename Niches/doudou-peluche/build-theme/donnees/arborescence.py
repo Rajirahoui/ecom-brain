@@ -50,16 +50,26 @@ PELUCHES = [
                       ("licorne", None, "magique, à la crinière toute douce")]),
 ]
 DOUDOUS = [
-    ("Doudous", [("plat", "doudou-plat", None), ("personnalisé", "doudou-personnalise", None),
-                 ("couverture", "couverture-doudou", None)]),
-    ("Bébé", [("plaid bébé", "plaid-bebe", None), ("lange", "lange-bebe", None)]),
+    ("Doudous", [("plat", "doudou-plat", None), ("personnalisé", "doudou-personnalise", None)]),
     ("Par animal", [(a, "doudou-lapin" if a == "lapin" else None, None) for a in
                     ["lapin", "ours", "renard", "vache", "girafe", "éléphant", "souris", "mouton", "lion",
                      "dinosaure", "hippopotame", "panda", "tortue"]]),
 ]
+# Bébé en entrée de premier niveau (Raji, 23/10 soir : 80 % du trafic sur téléphone, un seul geste).
+BEBES = [("Pour bébé", [("plaid bébé", "plaid-bebe", None), ("lange", "lange-bebe", None),
+                        ("couverture", "couverture-doudou", None)])]
+RACINE_BEBE = {
+    "title": "Bébé, plaid, lange et couverture doudou",
+    "seo": {"title": "Cadeau bébé : plaid, lange et couverture doudou | Calinuage",
+            "description": "Plaid bébé tricoté en coton, lange en mousseline et couverture doudou : des douceurs pour bébé, "
+                           "à offrir ou à garder. Livraison offerte."},
+    "intro": "Plaid tricoté en coton, lange en mousseline, couverture doudou : tout ce qui est doux pour bébé.",
+    "seo_h2": "", "seo_texte": [], "faq": [],
+}
 CADEAUX = [("Cadeau de naissance", [("garçon", "cadeau-naissance-garcon", None), ("coffret", "coffret-naissance", None)])]
 
 RACINES = [("Peluches", "peluche", "peluche", PELUCHES), ("Doudous", "doudou", "doudou", DOUDOUS),
+           ("Bébé", "bebe", "bebe", BEBES),
            ("Cadeau de naissance", "cadeau-naissance", None, CADEAUX)]
 
 # Collections dont la copy vit deja dans maquette-v2/cats_seo.py (catalogue.py) : ici, seulement le maillage.
@@ -159,8 +169,10 @@ def arbre():
     """Liste ordonnee des collections : dict(handle, racine, famille, parent, regle, copy|None, libelle_menu)."""
     sortie = []
     for nom_racine, h_racine, prefixe, familles in RACINES:
+        bebe = h_racine == "bebe"
         sortie.append({"handle": h_racine, "racine": h_racine, "famille": None, "parent": None,
-                       "regle": None, "copy": None, "menu": nom_racine})
+                       "regle": [("TYPE", "EQUALS", t) for t in ("Plaid", "Lange", "Couverture")] if bebe else None,
+                       "copy": RACINE_BEBE if bebe else None, "menu": nom_racine, "disjonctif": bebe})
         for famille, membres in familles:
             for a, handle, trait in membres:
                 h = handle or f"{prefixe}-{slug(a)}"
@@ -187,7 +199,7 @@ def arbre():
                             "cadeau-naissance-garcon": "Cadeau de naissance garçon",
                             "coffret-naissance": "Coffret naissance"}[h]
                 sortie.append({"handle": h, "racine": h_racine, "famille": famille, "parent": h_racine,
-                               "regle": regle, "copy": copy, "menu": menu})
+                               "regle": regle, "copy": copy, "menu": menu, "disjonctif": False})
     return sortie
 
 
@@ -231,7 +243,7 @@ def poser(env, transport=None):
         c = n["copy"]
         rep = _ok(graphql(env, """mutation($c: CollectionInput!) { collectionCreate(input: $c) { collection { id } userErrors { field message } } }""",
                           {"c": {"title": c["title"], "handle": n["handle"], "seo": c["seo"], "descriptionHtml": f"<p>{c['intro']}</p>",
-                                 "ruleSet": {"appliedDisjunctively": False, "rules": [
+                                 "ruleSet": {"appliedDisjunctively": n["disjonctif"], "rules": [
                                      {"column": a, "relation": b, "condition": d} for a, b, d in n["regle"]]}}}, transport=transport), n["handle"])
         ids[n["handle"]] = rep["collection"]["id"]
         _ok(graphql(env, """mutation($id: ID!, $p: [PublicationInput!]!) { publishablePublish(id: $id, input: $p) { userErrors { field message } } }""",
@@ -246,7 +258,8 @@ def poser(env, transport=None):
     for racine in {n["racine"] for n in noeuds}:
         feuilles = [n for n in noeuds if n["racine"] == racine and n["parent"]]
         mfs = [{"ownerId": ids[racine], **_mf("enfants", json.dumps([ids[f["handle"]] for f in feuilles]), "list.collection_reference")},
-               {"ownerId": ids[racine], **_mf("enfants_titre", "Par animal" if racine != "cadeau-naissance" else "Nos idées")}]
+               {"ownerId": ids[racine], **_mf("enfants_titre", {"cadeau-naissance": "Nos idées", "bebe": "Pour bébé",
+                                                                "doudou": "Nos doudous"}.get(racine, "Par animal"))}]
         for i, f in enumerate(feuilles):
             soeurs = [ids[x["handle"]] for x in feuilles if x["famille"] == f["famille"]]
             prec, suiv = feuilles[i - 1], feuilles[(i + 1) % len(feuilles)]
