@@ -291,7 +291,30 @@ LIRE = """query($id: ID!) { product(id: $id) { id handle options { name } media(
 
 
 def poser_famille(env, famille, transport=None, familles=None, valeurs=None):
-    """familles / valeurs : tables d'un autre catalogue (bebe) ; statut, type et format y sont portes."""
+    """familles / valeurs : tables d'un autre catalogue (bebe) ; statut, type et format y sont portes.
+    Famille ACTIVE : creation puis bascule d'un coup. Sinon : creation seule, bascule plus tard."""
+    membres = creer_famille(env, famille, transport, familles, valeurs)
+    if (familles or FAMILLES)[famille].get("statut", "ACTIVE") == "ACTIVE":
+        basculer_famille(env, famille, membres, transport, familles)
+    else:
+        print(f"famille {famille} : {len(membres)} fiches, en brouillon, origine intacte", flush=True)
+    return membres
+
+
+def _lire_origine(env, famille, transport=None, familles=None):
+    import fiches_peluches
+    conf = (familles or FAMILLES)[famille]
+    src = conf.get("fiches", fiches_peluches.FICHES)[famille]["id"]
+    p = graphql(env, LIRE, {"id": src}, transport=transport)["data"]["product"]
+    par_valeur = {}
+    for v in p["variants"]["nodes"]:
+        par_valeur.setdefault(next(s["value"] for s in v["selectedOptions"] if s["name"] == conf["option"]), []).append(v)
+    return src, p, par_valeur
+
+
+def creer_famille(env, famille, transport=None, familles=None, valeurs=None):
+    """Pages neuves des valeurs non vedettes, au statut de la famille ; l'origine n'est pas touchee.
+    Rend {valeur: id produit}, dans l'ordre des variantes d'origine (l'origine pour la vedette)."""
     import fiches_peluches
     import carrousel_peluches as cp
     conf = (familles or FAMILLES)[famille]
@@ -327,6 +350,8 @@ def poser_famille(env, famille, transport=None, familles=None, valeurs=None):
             "seo": {"title": f["seo_titre"], "description": f["seo_desc"]}, "metafields": metachamps(f, famille, familles),
             "files": [{"id": i} for i in photo + slides_famille],
         }
+        if conf.get("gabarit_theme"):
+            entree["templateSuffix"] = conf["gabarit_theme"]
         if autres_opts:
             entree["productOptions"] = [{"name": o, "values": [{"name": n} for n in dict.fromkeys(
                 s["value"] for v in variantes for s in v["selectedOptions"] if s["name"] == o)]} for o in autres_opts]
@@ -345,13 +370,22 @@ def poser_famille(env, famille, transport=None, familles=None, valeurs=None):
           product { id handle } userErrors { field message } } }""", {"p": entree}, transport=transport), f"{famille} {valeur}")
         membres[valeur] = rep["product"]["id"]
         print(f"  {'mise a jour' if existant else 'creee'} : {rep['product']['handle']}", flush=True)
+    return membres
+
+
+def basculer_famille(env, famille, membres, transport=None, familles=None):
+    """Origine : copy de la vedette, variantes des autres valeurs retirees ; fratrie ; pages neuves ACTIVE et publiees."""
+    conf = (familles or FAMILLES)[famille]
+    src, p, par_valeur = _lire_origine(env, famille, transport, familles)
     # Fiche vedette : copy et H1 du gabarit, variantes des autres valeurs retirees.
     f = fiche(famille, conf["vedette"], familles)
     _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
                 {"p": {"id": src, "title": f["titre"], "handle": f["handle"], "redirectNewHandle": True,
                        "descriptionHtml": _description(f), "tags": f["tags"],
                        "seo": {"title": f["seo_titre"], "description": f["seo_desc"]},
-                       "metafields": metachamps(f, famille, familles)}}, transport=transport), f"{famille} vedette")
+                       "metafields": metachamps(f, famille, familles),
+                       **({"templateSuffix": conf["gabarit_theme"]} if conf.get("gabarit_theme") else {})}},
+                transport=transport), f"{famille} vedette")
     a_retirer = [v["id"] for val, vs in par_valeur.items() if val != conf["vedette"] for v in vs]
     if a_retirer:
         _ok(graphql(env, """mutation($pid: ID!, $ids: [ID!]!) { productVariantsBulkDelete(productId: $pid, variantsIds: $ids) {
@@ -363,23 +397,23 @@ def poser_famille(env, famille, transport=None, familles=None, valeurs=None):
             _ok(graphql(env, """mutation($f: [FileUpdateInput!]!) { fileUpdate(files: $f) { files { id } userErrors { field message } } }""",
                         {"f": [{"id": i, "referencesToRemove": [src]} for i in dict.fromkeys(parties)]}, transport=transport), f"{famille} photos")
     # Fratrie : chaque fiche liste toute la famille, dans l'ordre des valeurs d'origine.
-    ordre = [membres[v] for v in par_valeur]
+    ordre = list(membres.values())
     for pid in ordre:
         _ok(graphql(env, """mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { metafields { id } userErrors { field message } } }""",
                     {"m": [{"ownerId": pid, "namespace": "cal", "key": "fratrie", "type": "list.product_reference",
                             "value": json.dumps(ordre)}]}, transport=transport), f"{famille} fratrie")
-    # Publication boutique en ligne des nouvelles fiches (jamais un brouillon).
-    if statut != "ACTIVE":
-        print(f"famille {famille} : {len(ordre)} fiches, en {statut}, non publiees", flush=True)
-        return membres
+    # Pages neuves en ligne : ACTIVE puis canal Boutique en ligne.
+    for pid in ordre:
+        if pid != src:
+            _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
+                        {"p": {"id": pid, "status": "ACTIVE"}}, transport=transport), f"{famille} activation")
     pubs = graphql(env, "{ publications(first: 20) { nodes { id name } } }", transport=transport)["data"]["publications"]["nodes"]
     en_ligne = next(x["id"] for x in pubs if x["name"] == "Online Store")
     for pid in ordre:
         if pid != src:
             _ok(graphql(env, """mutation($id: ID!, $p: [PublicationInput!]!) { publishablePublish(id: $id, input: $p) { userErrors { field message } } }""",
                         {"id": pid, "p": [{"publicationId": en_ligne}]}, transport=transport), f"{famille} publication")
-    print(f"famille {famille} : {len(ordre)} fiches", flush=True)
-    return membres
+    print(f"famille {famille} : {len(ordre)} fiches en ligne", flush=True)
 
 
 def plan(familles):

@@ -172,6 +172,60 @@ def test_scission_bebe_reste_en_brouillon_et_hors_ligne():
     assert not [q for q, _ in appels if "publishablePublish" in q]
 
 
+def _famille_couverture():
+    """Faux transport sur la famille couverture (deux animaux), partagé par les tests de scission."""
+    import fiches_bebe as fb
+    import carrousel_peluches as cp
+    alts = dict(cp.GALERIES["couverture-doudou"]["ordre"])
+    def var(i, animal):
+        return {"id": f"pv{i}", "price": "34.90", "sku": f"s{i}", "selectedOptions": [{"name": "Animal", "value": animal}],
+                "inventoryItem": {"unitCost": {"amount": "12.84"}}, "media": {"nodes": [{"id": f"m{i}"}]}}
+    produit = {"id": fb.FICHES_BEBE["couverture-doudou"]["id"], "handle": "couverture-doudou-lapin-gris",
+               "options": [{"name": "Animal"}],
+               "media": {"nodes": [{"id": "s1", "alt": alts["01-couverture.png"]}, {"id": "s7", "alt": alts["07-synthese.png"]}]},
+               "variants": {"nodes": [var(1, "Lapin gris"), var(2, "Ours bleu")]}}
+    appels = []
+    def transport(env, q, v):
+        appels.append((q, v))
+        if "product(id:" in q:
+            return {"data": {"product": produit}}
+        if "productByIdentifier" in q:
+            return {"data": {"productByIdentifier": None}}
+        if "productSet" in q:
+            return {"data": {"productSet": {"product": {"id": "gid://shopify/Product/2", "handle": v["p"]["handle"]}, "userErrors": []}}}
+        if "publications" in q:
+            return {"data": {"publications": {"nodes": [{"id": "pub", "name": "Online Store"}]}}}
+        return {"data": {"x": {"userErrors": []}}}
+    return produit, transport, appels
+
+
+def test_creer_famille_ne_touche_pas_l_origine():
+    """Bascule au moment de la publication du thème (Raji, 23/10) : la création ne modifie rien d'en ligne."""
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    produit, transport, appels = _famille_couverture()
+    membres = fc.creer_famille({}, "couverture-doudou", transport=transport, familles=fb.FAMILLES_BEBE, valeurs=fb.VALEURS_BEBE)
+    assert membres == {"Lapin gris": produit["id"], "Ours bleu": "gid://shopify/Product/2"}
+    assert not [q for q, _ in appels if "productUpdate" in q or "productVariantsBulkDelete" in q or "metafieldsSet" in q
+                or "publishablePublish" in q]
+    assert all(v["p"]["status"] == "DRAFT" for q, v in appels if "productSet" in q)
+
+
+def test_basculer_famille_pose_fratrie_apres_activation():
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    produit, transport, appels = _famille_couverture()
+    membres = {"Lapin gris": produit["id"], "Ours bleu": "gid://shopify/Product/2"}
+    fc.basculer_famille({}, "couverture-doudou", membres, transport=transport, familles=fb.FAMILLES_BEBE)
+    ordre = [q for q, _ in appels]
+    i = lambda mot: next(k for k, q in enumerate(ordre) if mot in q)
+    assert i("productVariantsBulkDelete") < i("metafieldsSet") < i("publishablePublish")
+    actives = [v["p"] for q, v in appels if "productUpdate" in q and v["p"].get("status") == "ACTIVE"]
+    assert [a["id"] for a in actives] == ["gid://shopify/Product/2"]
+    supprimees = next(v for q, v in appels if "productVariantsBulkDelete" in q)
+    assert supprimees["ids"] == ["pv2"]
+
+
 def test_carrousels_peluches_23_alignes_et_references_presentes():
     import carrousel_peluches as cp
     for cle in ("girafe", "dino-pastel", "dino-doux", "tortue", "herisson", "oie-50", "ours-boucle", "singe", "avocat", "ours-coeur"):
