@@ -161,7 +161,7 @@ FICHES_BEBE = {
     },
     "plaid-bebe": {
         "id": GID + "16108589515083", "releve": "B5", "statut": "DRAFT", "type": "Plaid", "format": "textile",
-        **plaid("Crème"), "handle": "plaid-bebe-tricote-creme",
+        **plaid("Rose"), "handle": "plaid-bebe-tricote-rose",
         "options": {"Color": ("Coloris", PLAID_COULEURS)},
         "prix": {"*": "39.90"},
         "photos": _photos(["74926454047051", "74926454079819", "74926454112587", "74926454145355", "74926454178123",
@@ -200,7 +200,7 @@ FICHES_BEBE = {
 FAMILLES_BEBE = {
     "couverture-doudou": dict(option="Animal", vedette="Lapin gris", pastilles="Animal", gabarit=couverture, slides=[],
                               fiches=FICHES_BEBE, statut="DRAFT", type="Couverture", format="plat"),
-    "plaid-bebe": dict(option="Coloris", vedette="Crème", pastilles="Coloris", gabarit=plaid, slides=[],
+    "plaid-bebe": dict(option="Coloris", vedette="Rose", pastilles="Coloris", gabarit=plaid, slides=[],
                        fiches=FICHES_BEBE, statut="DRAFT", type="Plaid", format="textile"),
 }
 VALEURS_BEBE = {"couverture-doudou": list(COUVERTURE_ANIMAUX.values()), "plaid-bebe": list(PLAID_COULEURS.values())}

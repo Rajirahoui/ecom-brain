@@ -181,6 +181,15 @@ def test_carrousels_peluches_23_alignes_et_references_presentes():
         assert all("—" not in a for _, a in g["ordre"]), cle
 
 
+def test_ligne_de_commande_connait_toutes_les_series():
+    """Le 23/10, des séries ajoutées après le bloc __main__ étaient inconnues en ligne de commande."""
+    import subprocess
+    ici = Path(__file__).resolve().parents[1]
+    for cle in ("girafe", "oie-50", "doudou-plat-lapin"):
+        r = subprocess.run([sys.executable, str(ici / "carrousel_peluches.py"), "--plan", cle], capture_output=True, text=True)
+        assert r.returncode == 0 and "01-couverture.png" in r.stdout, (cle, r.stderr[-300:])
+
+
 def test_doublon_de_slide_detecte():
     """Le 23/10, la slide 03 a été tirée identique octet pour octet à la 02 : on doit le voir."""
     import tempfile

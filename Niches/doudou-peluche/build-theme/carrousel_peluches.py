@@ -816,8 +816,8 @@ SERIES_BEBE = {
 
     "plaid-bebe": dict(
         dossier="plaid-bebe", fiche="16108589515083",
-        locks=["plaid-bebe/produit/creme.jpg", "plaid-bebe/produit/maille.jpg"],
-        decrit=("a baby blanket knitted in cream cotton, 90 x 70 cm: fine smooth knit with small openwork eyelet "
+        locks=["plaid-bebe/produit/rose.jpg", "plaid-bebe/produit/maille.jpg"],
+        decrit=("a baby blanket knitted in soft dusty pink cotton, 90 x 70 cm: fine smooth knit with small openwork eyelet "
                 "motifs (three tiny holes in a little triangle) scattered in a regular grid, and a small "
                 "scalloped picot edge all around"),
         image3="Image 3 = a close-up of the same knit, for the eyelets and the picot edge only.",
@@ -831,7 +831,7 @@ SERIES_BEBE = {
         taille="The blanket unfolded flat on the cream rug, seen from above. " + _cote("horizontal", "its left edge", "its right edge", "90 cm"),
         synthese="The blanket neatly folded on the cream rug, three quarter view.",
         bandeau=("100 % coton", "90 x 70 cm"),
-        alts=["Plaid bébé tricoté crème plié sur un tapis",
+        alts=["Plaid bébé tricoté rose plié sur un tapis",
               "Un papa assis sur le tapis avec son bébé, le plaid tricoté sur ses genoux",
               "Plaid bébé tricoté posé sur une poussette",
               "Gros plan sur les petits jours ajourés et le bord picot du plaid",
@@ -987,15 +987,6 @@ def generer(produit, cles=None):
         time.sleep(5)
 
 
-if __name__ == "__main__":
-    if len(sys.argv) >= 3 and sys.argv[1] == "--plan":
-        plan(sys.argv[2])
-    elif len(sys.argv) >= 3 and sys.argv[1] == "--publier":
-        publier(sys.argv[2])
-    elif len(sys.argv) >= 3 and sys.argv[1] == "--generer":
-        generer(sys.argv[2], sys.argv[3:] or None)
-    else:
-        sys.exit(__doc__)
 
 
 # --- Peluches du 23/10 (E2 a E6) : grammaire peluche (enfant, lit, comme les fiches en ligne) ---------
@@ -1248,3 +1239,13 @@ for _cle, _d in SERIES_PLUS.items():
     PRODUITS[_cle] = serie(_d)
     GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": True,
                       "ordre": list(zip([s[1] for s in PRODUITS[_cle]["slides"]], _d["alts"]))}
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 3 and sys.argv[1] == "--plan":
+        plan(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "--publier":
+        publier(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "--generer":
+        generer(sys.argv[2], sys.argv[3:] or None)
+    else:
+        sys.exit(__doc__)
