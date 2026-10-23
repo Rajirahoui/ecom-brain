@@ -1,0 +1,986 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Carrousels des peluches Calinuage, img2img ChatGPT (recette du vault, § 6 et § 7).
+
+  python3 carrousel_peluches.py --plan <produit>              ce qui sera produit
+  python3 carrousel_peluches.py --generer <produit> [cles]    les slides manquantes
+  python3 carrousel_peluches.py --publier <produit>           la galerie validee sur la fiche
+
+Meme pilote que Chateliers (fil neuf par slide, references verifiees a l'envoi, rendu
+tire par son alt). Image 1 = une image d'ambiance deja validee du site (reference de
+rendu, memoire « toujours avec une reference »), images 2 et 3 = verrous produit
+(photos fournisseur, jamais publiees). Aucune personne a l'image : ni femme, ni enfant.
+Seules les valeurs de la fiche fournisseur se gravent (taille), rien d'autre.
+"""
+import sys
+import time
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parent
+NICHE = ICI.parent
+sys.path.insert(0, str(NICHE.parents[1] / "_Scripts"))
+sys.path.insert(0, str(NICHE.parent / "arbre-a-chat" / "build-theme"))
+from carrousel_solplafond import _chat, _ferme, ATTENTE_MAX, PAS  # noqa: E402  pilote eprouve
+from carrousel_nouveaux import envoyer_avec_references, tirer_rendu, compte  # noqa: E402
+
+sys.path.insert(0, str(ICI / "donnees"))  # fiches_couleurs, fiches_peluches
+AMBIANCE = NICHE / "visuels" / "ambiance"
+REFS = NICHE / "refs"
+
+DECOR = ("a sunlit child's bedroom in the same style as image 1: soft sky blue walls #CFE3F2, "
+         "cream and white furniture #FBF8F2, white cotton bedding, a pale blue knitted blanket "
+         "#EAF3FA, light oak floor, a fluffy cream rug, soft morning light from a window, gentle "
+         "shadows, shallow depth of field, real photographic grain")
+
+GRAVURE = ('Engrave the line "{texte}" directly into the photograph, in a soft rounded serif in '
+           "the style of Fraunces, regular weight, each line about 9% of the image height, two "
+           "lines maximum, left aligned, at least 6% margin, no frame, no banner, no shadow, deep "
+           "blue #3D6A8E on a light zone or cream #FBF8F2 on a dark zone, with every French accent "
+           "and a typographic apostrophe, placed by you in the calmest zone of this photograph.")
+
+PRODUITS = {
+    "westie-42": {
+        "dossier": "westie-42",
+        "locks": ["westie/produit/westie-allonge-profil.jpg", "westie/produit/westie-tete-face.jpg"],
+        "decrit": ("a plush toy of a West Highland white terrier lying flat on its belly, about "
+                   "42 cm long: curly off-white fur, small upright pink felt ears lined with white "
+                   "fur, round shiny black bead eyes, a big round black nose, short legs stretched "
+                   "forward, a small upright tail. It is a soft toy, not a real dog: keep the plush "
+                   "look, the felt ears and the bead eyes"),
+        # (cle, fichier, ambiance, texte grave ou None, scene[, photo reelle d'un enfant])
+        "slides": [
+            ("01", "01-couverture.png", "cal-age-3-6.jpg", None,
+             "Cover photo for an online shop: the plush lying on the fluffy cream rug, three "
+             "quarter front view at its eye level, the whole plush in frame and large (about 70% "
+             "of the image width), the bedroom softly blurred behind. No other toy."),
+            ("02", "02-lit.png", "cal-age-1-3.jpg", "Le chiot dont il rêvait.",
+             "The plush lying on a child's bed, on the pale blue duvet against a soft pillow, "
+             "morning light, as if it was waiting for the child to come back. Product on the "
+             "lower two thirds of the image."),
+            ("03", "03-detail.png", "cal-age-0-12.jpg", None,
+             "Close-up macro of the plush's face and front paws filling the frame, showing the "
+             "curly fur texture, one pink ear and the shiny black nose. Add exactly two small "
+             "annotations in the same soft serif, deep blue #3D6A8E, each one a small dot on the "
+             "plush joined by a thin straight line to its label: \"Poil tout bouclé\" pointing at "
+             "the curly fur of the head, and \"Oreilles toutes douces\" pointing at the pink ear. "
+             "Labels about 5% of the image height, every French accent, nothing else written."),
+            ("04", "04-tente.png", "cal-age-3-6.jpg", None,
+             "The plush lying on the rug at the entrance of a white play tent, two closed picture "
+             "books with plain covers nearby, seen from a low angle, calm and tender."),
+            ("05", "05-taille.png", "cal-chambre.jpg", None,
+             "Side view of the plush lying on a white bed next to a plain white pillow for scale. "
+             "Draw one thin deep blue #3D6A8E horizontal dimension line with small end ticks, "
+             "running from the tip of its nose to the end of its body, and engrave the label "
+             "\"42 cm\" centred just above the line, in the same soft serif, about 7% of the "
+             "image height. Nothing else written."),
+            ("06", "06-nuit.png", "cal-hero.jpg", "Il veille sur ses nuits.",
+             "Evening in the same bedroom: the plush lying on the pillow of a child's bed, a pale "
+             "blue blanket, warm light from a small cloud-shaped night light, the window deep "
+             "blue outside, cosy and calm."),
+            ("07", "07-synthese.png", "cal-chambre.jpg", None,
+             "The plush lying on the cream rug, front three quarter view, on the upper two thirds "
+             "of the image. Along the bottom edge, on the plain rug, engrave four short entries "
+             "side by side, evenly spaced, each with a tiny thin line icon above it, deep blue "
+             "#3D6A8E, same soft serif, about 4% of the image height: \"Livraison offerte\", "
+             "\"Retours 14 jours\", \"Poil tout bouclé\", \"42 cm\". No banner, no frame, nothing "
+             "else written."),
+            # Demande de Raji (20/10) : un enfant qui s'en sert, pour que le parent se projette.
+            ("08", "08-enfant.png", "cal-age-1-3.jpg", "Son nouveau meilleur ami.",
+             "A little boy about five years old sits on his bed in this bedroom and hugs the plush "
+             "tightly against his cheek with both arms, eyes closed, a happy peaceful smile, in "
+             "simple light blue pyjamas. The plush is clearly visible, its face and pink ears "
+             "turned towards the camera. Natural soft morning light, candid family photo feeling.",
+             "vivants/garcon-calin-pexels-27176097.jpg"),
+        ],
+    },
+}
+
+
+# Galerie publiee : ordre valide par Raji le 20/10 (l'enfant juste apres la couverture), alt par slide.
+GALERIES = {
+    "westie-42": {
+        "fiche": "gid://shopify/Product/16100436017483",
+        "ordre": [
+            ("01-couverture.png", "Peluche chien westie blanc allongée sur un tapis crème, dans une chambre d'enfant"),
+            ("08-enfant.png", "Un petit garçon serre contre sa joue la peluche westie, les yeux fermés"),
+            ("02-lit.png", "Peluche westie allongée sur un lit d'enfant, couette bleu ciel"),
+            ("03-detail.png", "Gros plan sur le poil tout bouclé et les oreilles roses de la peluche westie"),
+            ("04-tente.png", "Peluche westie allongée devant une tente de jeu, à côté de livres"),
+            ("05-taille.png", "Peluche westie de profil sur un lit, longueur de 42 cm"),
+            ("06-nuit.png", "Peluche westie sur l'oreiller, le soir, éclairée par une veilleuse nuage"),
+            ("07-synthese.png", "Peluche westie sur un tapis : livraison offerte, retours 14 jours, poil bouclé, 42 cm"),
+        ],
+    },
+}
+
+
+def publier(produit):
+    """Remplace la galerie de la fiche par les slides validees : televerse, rattache, detache
+    l'ancienne (sans la supprimer des Fichiers), PUIS reordonne et relit (memoire « ordonner apres »)."""
+    sys.path.insert(0, str(ICI / "donnees"))
+    from boutique import charger_env, graphql, verifier_boutique
+    from images import _multipart
+    import urllib.request
+    env = charger_env("~/.shopify-calinuage.env")
+    verifier_boutique(env, "016bth-kb.myshopify.com")
+    g = dict(GALERIES[produit])
+    if not g["fiche"]:  # fiche declinee : retrouvee par son handle
+        g["fiche"] = graphql(env, "query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id } }",
+                             {"h": g["handle"]})["data"]["productByIdentifier"]["id"]
+    lire = lambda: graphql(env, "query($id: ID!) { product(id: $id) { media(first: 50) { nodes { id alt status } } } }",
+                           {"id": g["fiche"]})["data"]["product"]["media"]["nodes"]
+    avant = lire()
+    attendus = [alt for _, alt in g["ordre"]]
+    # Un alt de carrousel identique a celui d'une photo fournisseur ferait prendre la photo pour la slide.
+    import fiches_peluches
+    fournisseur = {a for f in fiches_peluches.FICHES.values() for _, a in f["photos"]}
+    collisions = set(attendus) & fournisseur
+    if collisions:
+        raise SystemExit(f"alt deja porte par une photo fournisseur : {collisions}")
+    nouveaux = {}
+    for fichier, alt in g["ordre"]:
+        deja = next((m for m in avant if m["alt"] == alt), None)
+        if deja:
+            nouveaux[alt] = deja["id"]
+            continue
+        cible = graphql(env, """mutation($i: [StagedUploadInput!]!) { stagedUploadsCreate(input: $i) {
+          stagedTargets { url resourceUrl parameters { name value } } userErrors { message } } }""",
+                        {"i": [{"filename": f"{produit}-{fichier}", "mimeType": "image/png", "resource": "IMAGE",
+                                "httpMethod": "POST"}]})["data"]["stagedUploadsCreate"]["stagedTargets"][0]
+        corps, ctype = _multipart([(p["name"], p["value"]) for p in cible["parameters"]], fichier,
+                                  (dossier_de(produit) / fichier).read_bytes(), "image/png")
+        urllib.request.urlopen(urllib.request.Request(cible["url"], data=corps, headers={"Content-Type": ctype}), timeout=120).read()
+        rep = graphql(env, """mutation($f: [FileCreateInput!]!) { fileCreate(files: $f) { files { id } userErrors { message } } }""",
+                      {"f": [{"originalSource": cible["resourceUrl"], "alt": alt, "contentType": "IMAGE"}]})["data"]["fileCreate"]
+        if rep["userErrors"]:
+            raise SystemExit(f"{fichier} : {rep['userErrors']}")
+        fid = rep["files"][0]["id"]
+        for _ in range(30):  # le fichier doit etre pret avant d'etre rattache
+            st = graphql(env, "query($id: ID!) { node(id: $id) { ... on MediaImage { fileStatus } } }", {"id": fid})["data"]["node"]
+            if st and st["fileStatus"] == "READY":
+                break
+            time.sleep(2)
+        rep = graphql(env, """mutation($f: [FileUpdateInput!]!) { fileUpdate(files: $f) { files { id } userErrors { message } } }""",
+                      {"f": [{"id": fid, "referencesToAdd": [g["fiche"]]}]})["data"]["fileUpdate"]
+        if rep["userErrors"]:
+            raise SystemExit(f"{fichier} rattachement : {rep['userErrors']}")
+        nouveaux[alt] = fid
+        print("  rattachee :", fichier, flush=True)
+    anciennes = [m["id"] for m in lire() if m["alt"] not in attendus]
+    if g.get("garder") == "tout":  # fiche declinee : la photo de variante reste derriere
+        anciennes = []
+    elif g.get("garder"):  # on ne garde que les photos liees a une variante (clic sur « Panda » = le panda)
+        de_variante = {m["id"] for v in graphql(env, """query($id: ID!) { product(id: $id) { variants(first: 100) {
+          nodes { media(first: 1) { nodes { id } } } } } }""", {"id": g["fiche"]})["data"]["product"]["variants"]["nodes"]
+                       for m in v["media"]["nodes"]}
+        print("  gardees apres le carrousel (photos de variantes) :", len([a for a in anciennes if a in de_variante]), flush=True)
+        anciennes = [a for a in anciennes if a not in de_variante]
+    anciennes += [m["id"] for m in lire() if m["alt"] in FAMILLE and m["id"] not in anciennes]  # une fiche = un produit
+    if anciennes:
+        rep = graphql(env, """mutation($f: [FileUpdateInput!]!) { fileUpdate(files: $f) { files { id } userErrors { message } } }""",
+                      {"f": [{"id": i, "referencesToRemove": [g["fiche"]]} for i in anciennes]})["data"]["fileUpdate"]
+        if rep["userErrors"]:
+            raise SystemExit(f"detachement : {rep['userErrors']}")
+        print("  detachees (gardees dans Fichiers) :", len(anciennes), flush=True)
+    for _ in range(5):
+        graphql(env, """mutation($id: ID!, $m: [MoveInput!]!) { productReorderMedia(id: $id, moves: $m) { mediaUserErrors { message } } }""",
+                {"id": g["fiche"], "m": [{"id": nouveaux[a], "newPosition": str(i)} for i, a in enumerate(attendus)]})
+        time.sleep(4)
+        lu = [m["alt"] for m in lire()]
+        if lu[:len(attendus)] == attendus and (g.get("garder") or len(lu) == len(attendus)):
+            print("  galerie conforme :", len(lu), "photos", flush=True)
+            return
+    raise SystemExit(f"ordre lu different de l'ordre attendu : {lu}")
+
+
+# --- Series des autres peluches (Raji, 20/10 : « continue tous les produits ») --------------------
+# Grammaire validee sur le westie : couverture nue, enfant, vie + titre, detail annote, scene nue,
+# taille, synthese. Seules les tailles de la fiche se gravent ; vache : taille contradictoire
+# (30 cm fiche, 25 cm photo fournisseur), remplacee par une scene du soir.
+
+ENFANT = "vivants/garcon-calin-pexels-27176097.jpg"
+PAPA = "cal-emotion-papa.png"  # photo papa et bebe du site : reference de rendu ET des personnes
+
+
+def _annot(a, b):
+    return ("Add exactly two small annotations in the same soft serif, deep blue #3D6A8E, each one a "
+            "small dot on the plush joined by a thin straight line to its label, labels about 6% of "
+            f"the image height and at least 6% from the edges: \"{a[0]}\" pointing at {a[1]}, and "
+            f"\"{b[0]}\" pointing at {b[1]}. Every French accent, nothing else written.")
+
+
+def _bandeau(x, y):
+    return ("Along the bottom edge, on a plain calm zone, engrave four short entries side by side, evenly "
+            "spaced, each with a tiny thin line icon above it, deep blue #3D6A8E, same soft serif, about "
+            f"5% of the image height: \"Livraison offerte\", \"Retours 14 jours\", \"{x}\", \"{y}\". No "
+            "banner, no frame, nothing else written.")
+
+
+def serie(d):
+    """d : locks, decrit, image3, court (nom anglais court), couverture, titres (enfant, vie), vie,
+    annotations (2 x (libelle, cible)), nu, taille (scene complete), bandeau (2 entrees), alts."""
+    t_enfant, t_vie = d["titres"]
+    return {
+        "dossier": d["dossier"], "locks": d["locks"], "decrit": d["decrit"], "image3": d["image3"],
+        "slides": [
+            ("01", "01-couverture.png", "cal-age-3-6.jpg", None,
+             d["couverture"] + " Cover photo for an online shop, the product large and sharp, the "
+             "bedroom softly blurred behind. No other toy."),
+            ("02", "02-enfant.png", "cal-age-1-3.jpg", t_enfant,
+             f"A little boy about five years old sits on his bed in this bedroom and {d['calin']}, eyes "
+             "closed, a happy peaceful smile, in simple light blue pyjamas. The plush is clearly "
+             "visible, its face turned towards the camera. Natural soft morning light, candid family "
+             "photo feeling. No other toy.", ENFANT),
+            ("03", "03-vie.png", d.get("amb_vie", "cal-chambre.jpg"), t_vie,
+             d["vie"] + " Product on the lower two thirds of the image. No other toy."),
+            ("04", "04-detail.png", "cal-age-0-12.jpg", None,
+             d["detail"] + " Seen from a different angle than a front view, a true close-up. " + _annot(*d["annotations"])),
+            ("05", "05-scene.png", "cal-age-3-6.jpg", None, d["nu"] + " No other toy."),
+            ("06", "06-taille.png", d.get("amb_taille", "cal-chambre.jpg"), d.get("t_taille"),
+             d["taille"] + " No other toy, no decorative figurine."),
+            ("07", "07-synthese.png", "cal-chambre.jpg", None,
+             d["synthese"] + " On the upper two thirds of the image. " + _bandeau(*d["bandeau"])),
+        ],
+    }
+
+
+SERIES = {
+    "kawaii-16": dict(
+        dossier="kawaii-16", fiche="16100435984715", nom="petite peluche kawaii",
+        locks=["kawaii/produit/ours.jpg", "kawaii/produit/famille.jpg", "kawaii/produit/lapin.jpg"],
+        decrit=("a small round kawaii plush bear, 16 cm tall: light caramel brown fur with a cream "
+                "belly patch, small round ears with cream inside, tiny shiny black bead eyes, a small "
+                "brown nose, soft long pile, stubby arms and feet, sitting upright"),
+        image3=("Image 3 = the same series of 16 cm plushies in other animals (bear, sheep, penguin, "
+                "otter, pig, fox, elephant, rabbit): use it ONLY when the scene asks for several of "
+                "them, and keep each one exactly as shown. Image 4 = the cream rabbit of the series."),
+        couverture="Six plushies of image 3 sitting together in a tidy row on the fluffy cream rug, "
+                   "front view at their eye level, all of them sharp.",
+        calin=("holds the small bear plush in both hands against his cheek; it is only 16 cm tall, about "
+               "the size of his two hands together and clearly much smaller than his head"),
+        titres=("Il ne la quitte plus.", "Toute ronde, toute douce."),
+        vie="The bear plush sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the bear plush's face and belly filling the frame, showing its long soft pile.",
+        annotations=(("Poil long et doux", "the fur of the head"), ("Petites oreilles rondes", "an ear")),
+        nu="The cream rabbit plush of image 4 and the bear plush sitting side by side on a white shelf "
+           "next to two picture books with plain covers, soft light.",
+        taille="The bear plush sitting on a white bedside table next to a plain white mug for scale. "
+               "Draw one thin deep blue #3D6A8E vertical dimension line with small end ticks from the "
+               "table to the top of its ears, and engrave the label \"16 cm\" beside it in the same soft "
+               "serif, about 7% of the image height. Nothing else written.",
+        synthese="Four plushies of image 3 sitting on the cream rug, front view.",
+        bandeau=("14 animaux", "16 cm"),
+        alts=["Petites peluches kawaii ours, lapin, pingouin, mouton assises sur un tapis",
+              "Un petit garçon tient contre sa joue la petite peluche ours kawaii de 16 cm",
+              "Petite peluche ours kawaii sur un lit d'enfant",
+              "Gros plan sur le poil long et les petites oreilles rondes de la peluche kawaii",
+              "Petites peluches lapin et ours kawaii sur une étagère",
+              "Petite peluche ours kawaii de 16 cm de haut",
+              "Peluches kawaii : livraison offerte, retours 14 jours, 14 animaux, 16 cm"]),
+
+    "chat-couche-25": dict(
+        dossier="chat-couche-25", fiche="16100435722571", nom="peluche chat couché",
+        locks=["chat-couche/produit/siamois-livre.jpg", "chat-couche/produit/trio.jpg"],
+        decrit=("a plush siamese kitten lying flat on its belly, about 25 cm long: cream body, dark "
+                "chocolate brown face mask, ears, paws and tail, very big round glossy blue eyes, short "
+                "velvety fur, tail curled up"),
+        image3=("Image 3 = the same kitten plush in its three versions (calico, siamese, dark grey): "
+                "use it ONLY when the scene asks for the three, and keep each one exactly as shown."),
+        couverture="The siamese kitten plush lying on the fluffy cream rug, three quarter front view at its eye level.",
+        calin="hugs the siamese kitten plush against his cheek with both arms",
+        titres=("Le chaton qu'il attendait.", "La sieste a son gardien."),
+        vie="The siamese kitten plush lying on a pale blue pillow of a child's bed, afternoon light.",
+        detail="Close-up of the kitten plush's face and front paws.",
+        annotations=(("Grands yeux brillants", "an eye"), ("Poil tout velouté", "the fur of the back")),
+        nu="The three kitten plushies of image 3 lying side by side on a white window seat, soft light.",
+        taille="Side view of the siamese kitten plush lying on a white bed. Draw one thin deep blue "
+               "#3D6A8E horizontal dimension line with small end ticks from its nose to the end of its "
+               "body, and engrave the label \"25 cm\" centred just below the line, same soft serif, about "
+               "7% of the image height. Nothing else written.",
+        synthese="The three kitten plushies of image 3 lying on the cream rug.",
+        bandeau=("3 chatons", "25 cm"),
+        alts=["Peluche chat siamois couché sur un tapis crème", "Un petit garçon serre la peluche chat siamois contre sa joue",
+              "Peluche chat siamois couché sur un oreiller bleu", "Gros plan sur les grands yeux bleus de la peluche chat",
+              "Trois peluches chat couché côte à côte sur une banquette de fenêtre", "Peluche chat couché de 25 cm de long",
+              "Peluches chat couché : livraison offerte, retours 14 jours, 3 chatons, 25 cm"]),
+
+    "lapin-grognon": dict(
+        dossier="lapin-grognon", fiche="16100435820875", nom="peluche lapin grognon",
+        locks=["lapin-grognon/produit/face-lunettes.jpg", "lapin-grognon/produit/corps-entier.jpg"],
+        decrit=("a plush rabbit with a grumpy face: frowning embroidered brows, half closed sulky eyes, "
+                "a small brown nose and a downturned mouth, very long floppy ears, curly beige fur with a "
+                "white curly muzzle and belly, sitting. It wears NO glasses, NO sunglasses and NO "
+                "accessory: the glasses in the attached photos are not part of the product"),
+        image3="Image 3 = the same rabbit seen in full, for its body and ear shape only; ignore the motorbike, the glasses and any logo.",
+        couverture="The grumpy rabbit plush sitting on the fluffy cream rug, front view, its long ears falling on the rug.",
+        calin="hugs the grumpy rabbit plush tightly against his cheek, laughing",
+        titres=("Il boude, mais il adore ça.", "Grognon, mais si câlin."),
+        vie="The grumpy rabbit plush sitting on a child's bed among pale blue pillows, morning light.",
+        detail="Close-up of the grumpy rabbit plush's face.",
+        annotations=(("Sourcils froncés", "a frowning brow"), ("Poil tout bouclé", "the curly fur of the head")),
+        nu="The grumpy rabbit plush sitting in a small white armchair next to a window, soft light.",
+        taille="The grumpy rabbit plush sitting on a white bed, front view, plenty of calm space around.",
+        t_taille="En 30 cm ou 38 cm.",
+        synthese="The grumpy rabbit plush sitting on the cream rug, front view.",
+        bandeau=("Poil bouclé", "30 ou 38 cm"),
+        alts=["Peluche lapin grognon beige assise sur un tapis", "Un petit garçon rit en serrant la peluche lapin grognon",
+              "Peluche lapin grognon sur un lit d'enfant", "Gros plan sur les sourcils froncés du lapin grognon",
+              "Peluche lapin grognon dans un petit fauteuil", "Peluche lapin grognon, en 30 cm ou 38 cm",
+              "Peluche lapin grognon : livraison offerte, retours 14 jours, poil bouclé, 30 ou 38 cm"]),
+
+    "chat-noir-rond": dict(
+        dossier="chat-noir-rond", fiche="16100435853643", nom="peluche chat noir tout rond",
+        locks=["chat-noir/produit/noir-grand.jpg", "chat-noir/produit/paire.jpg", "chat-noir/produit/petit-sur-grand.jpg"],
+        decrit=("a round black cat plush shaped like a soft ball: short velvety jet black fabric, two big "
+                "round eyes embroidered as golden yellow rings, tiny embroidered whiskers, small pointed "
+                "black ears, a small upright tail"),
+        image3=("Image 3 = the same cat with violet ears next to the black one: use the violet ear "
+                "version ONLY when the scene asks for it. Image 4 = the small 9 cm size sitting on a big one."),
+        couverture="The round black cat plush sitting on the fluffy cream rug, front view at its eye level.",
+        calin="hugs the round black cat plush against his cheek with both arms",
+        titres=("Une boule de douceur.", "Ses yeux dorés font fondre."),
+        vie="The round black cat plush sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the round black cat plush's face.",
+        annotations=(("Grands yeux dorés", "an eye"), ("Tout rond, tout doux", "its round body")),
+        nu="The black cat plush and the violet eared one of image 3 sitting side by side on a white shelf, soft light.",
+        taille="Three round black cat plushies in three sizes standing in a row on a white bed, small, "
+               "medium and large like image 4, with the label \"9 cm\" under the small one, \"15 cm\" under "
+               "the medium one and \"25 cm\" under the large one, same soft serif, deep blue #3D6A8E, "
+               "about 6% of the image height. Nothing else written.",
+        synthese="The black cat plush and the violet eared one of image 3 sitting on the cream rug.",
+        bandeau=("Oreilles au choix", "9 à 25 cm"),
+        alts=["Peluche chat noir tout rond assise sur un tapis", "Un petit garçon serre la peluche chat noir tout rond",
+              "Peluche chat noir tout rond sur un lit d'enfant", "Gros plan sur les grands yeux dorés de la peluche chat noir",
+              "Peluches chat noir, oreilles noires et oreilles violettes", "Peluche chat noir tout rond en 9, 15 et 25 cm",
+              "Peluche chat noir : livraison offerte, retours 14 jours, oreilles au choix, 9 à 25 cm"]),
+
+    "phoque-40": dict(
+        dossier="phoque-40", fiche="16100435886411", nom="peluche phoque",
+        locks=["phoque/produit/bleu-tenu.jpg", "phoque/produit/trio.jpg"],
+        decrit=("a very round plush seal, 40 cm, shaped like a soft cushion: light sky blue long fluffy "
+                "fur with small dark blue spots on the back, white fluffy belly, closed sleepy eyes drawn "
+                "as two small curved lines, a soft grey blue muzzle, tiny flippers"),
+        image3=("Image 3 = the same seal in its three colours (white, blue spotted, chocolate brown) "
+                "sleeping together: use it ONLY when the scene asks for the three. Ignore the hands in image 2."),
+        couverture="The three seal plushies of image 3 sleeping piled together on the fluffy cream rug.",
+        calin="hugs the blue seal plush like a big pillow, his cheek resting on it",
+        titres=("Son oreiller préféré.", "Il dort déjà."),
+        vie="The blue seal plush lying on a child's bed against a pillow, eyes closed, soft afternoon light.",
+        detail="Close-up of the blue seal plush's sleeping face and fur.",
+        annotations=(("Petits yeux endormis", "a closed eye"), ("Poil long et duveteux", "the fluffy fur")),
+        nu="The blue seal plush lying on a pale blue knitted blanket in a reading nook, soft light.",
+        taille="Side view of the blue seal plush lying on a white bed. Draw one thin deep blue #3D6A8E "
+               "horizontal dimension line with small end ticks from the tip of its muzzle to the end of "
+               "its body, and engrave the label \"40 cm\" centred just below the line, same soft serif, "
+               "about 7% of the image height. Nothing else written.",
+        synthese="The three seal plushies of image 3 lying side by side on the cream rug.",
+        bandeau=("3 coloris", "40 cm"),
+        alts=["Trois peluches phoque endormies sur un tapis crème", "Un petit garçon pose sa joue sur la peluche phoque bleue",
+              "Peluche phoque bleue endormie sur un lit d'enfant", "Gros plan sur les yeux endormis de la peluche phoque",
+              "Peluche phoque bleue sur un plaid tricoté", "Peluche phoque de 40 cm",
+              "Peluches phoque : livraison offerte, retours 14 jours, 3 coloris, 40 cm"]),
+
+    "highland-25": dict(
+        dossier="highland-25", fiche="16100436050251", nom="peluche vache highland",
+        locks=["highland/produit/roux-face.jpg", "highland/produit/roux-dos.jpg"],
+        decrit=("a plush highland cow sitting, 25 cm tall: long shaggy ginger fur, a long fringe falling "
+                "over the eyes, short curved horns cream with dark tips, a soft light brown muzzle, "
+                "light brown hooves"),
+        image3="Image 3 = the same cow seen from the back, for its shape only.",
+        couverture="The highland cow plush sitting on the fluffy cream rug, front view at its eye level.",
+        calin="hugs the highland cow plush against his cheek with both arms",
+        titres=("Sa petite vache adorée.", "Un petit bout d'Écosse."),
+        vie="The highland cow plush sitting on a white shelf above a child's bed, morning light.",
+        detail="Close-up of the highland cow plush's head.",
+        annotations=(("Longue frange", "the fringe"), ("Petites cornes douces", "a horn")),
+        nu="The highland cow plush sitting on a pale blue knitted blanket on a window seat, soft light.",
+        taille="The highland cow plush sitting on a white bedside table, front view. Draw one thin deep "
+               "blue #3D6A8E vertical dimension line with small end ticks from the table to the top of its "
+               "horns, and engrave the label \"25 cm\" beside it, same soft serif, about 7% of the image "
+               "height. Nothing else written.",
+        synthese="The highland cow plush sitting on the cream rug, front view.",
+        bandeau=("3 coloris", "25 cm"),
+        alts=["Peluche vache highland rousse assise sur un tapis", "Un petit garçon serre la peluche vache highland",
+              "Peluche vache highland sur une étagère de chambre d'enfant", "Gros plan sur la frange et les cornes de la vache highland",
+              "Peluche vache highland sur un plaid bleu", "Peluche vache highland de 25 cm de haut",
+              "Peluche vache highland : livraison offerte, retours 14 jours, 3 coloris, 25 cm"]),
+
+    "vache-30": dict(
+        dossier="vache-30", fiche="16100436083019", nom="peluche vache",
+        locks=["vache/produit/noire-face.jpg", "vache/produit/noire-herbe.jpg"],
+        decrit=("a plush cow sitting: white shaggy fur with black patches, black ears, black shaggy hooves, "
+                "a big light brown muzzle with a wide embroidered smile and two nostrils, small cream horns, "
+                "tiny black bead eyes"),
+        image3="Image 3 = the same cow in another setting, for its shape only; ignore the garden.",
+        couverture="The cow plush sitting on the fluffy cream rug, front view at its eye level.",
+        calin="hugs the cow plush against his cheek with both arms, laughing",
+        titres=("Son sourire est contagieux.", "La bonne humeur en peluche."),
+        vie="The cow plush sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the cow plush's smiling face.",
+        annotations=(("Grand sourire brodé", "the smile"), ("Sabots tout moelleux", "a hoof")),
+        nu="The cow plush sitting on a white window seat with a pale blue cushion, soft light.",
+        amb_taille="cal-hero.jpg",
+        taille="Evening in the bedroom: the cow plush sitting on the pillow of a child's bed, warm light "
+               "from a small cloud-shaped night light, the window deep blue outside.",
+        t_taille="Douce nuit, petite vache.",
+        synthese="The cow plush sitting on the cream rug, front view.",
+        bandeau=("4 coloris", "Sourire brodé"),
+        alts=["Peluche vache noire et blanche assise sur un tapis", "Un petit garçon rit en serrant la peluche vache",
+              "Peluche vache sur un lit d'enfant", "Gros plan sur le grand sourire brodé de la peluche vache",
+              "Peluche vache assise près d'une fenêtre", "Peluche vache sur l'oreiller, le soir",
+              "Peluche vache : livraison offerte, retours 14 jours, 4 coloris, sourire brodé"]),
+
+    "requin": dict(
+        dossier="requin", fiche="16100436115787", nom="grande peluche requin",
+        locks=["requin/produit/requin-profil.jpg", "requin/produit/detail-dents.jpg"],
+        decrit=("a long plush shark: slate blue back, white belly, a pink mouth with a row of small white "
+                "fabric teeth, small black eyes, big dorsal fin, side fins and tail fin, soft and floppy"),
+        image3="Image 3 = details of the same shark (teeth, fabric): for its details only; ignore every word and circle in it.",
+        couverture="The shark plush lying on the fluffy cream rug, three quarter side view at its eye level, the whole shark in frame.",
+        calin="hugs the shark plush along his body like a bolster, his cheek on its head",
+        titres=("Le plus gentil des requins.", "Prêt pour l'aventure."),
+        vie="The shark plush lying across a child's bed, its head on the pillow, morning light.",
+        detail="Close-up of the shark plush's open mouth and eye.",
+        annotations=(("Dents en tissu", "the teeth"), ("Ventre blanc moelleux", "the white belly")),
+        nu="The shark plush peeking out of a white play tent onto the cream rug, soft light.",
+        taille="Side view of the shark plush lying full length on a white bed, plenty of calm space above it.",
+        t_taille="En 40 cm ou 58 cm.",
+        synthese="The shark plush lying on the cream rug, side view.",
+        bandeau=("Seul ou par 2", "40 ou 58 cm"),
+        alts=["Grande peluche requin bleu allongée sur un tapis", "Un petit garçon serre la peluche requin comme un traversin",
+              "Peluche requin sur un lit d'enfant, la tête sur l'oreiller", "Gros plan sur les dents en tissu de la peluche requin",
+              "Peluche requin qui sort d'une tente de jeu", "Peluche requin, en 40 cm ou 58 cm",
+              "Peluche requin : livraison offerte, retours 14 jours, seul ou par 2, 40 ou 58 cm"]),
+
+    "loup-17": dict(
+        dossier="loup-17", fiche="16100436181323", nom="peluche loup gris",
+        locks=["loup/produit/loup-face.jpg", "loup/produit/loup-assis.jpg"],
+        decrit=("a small plush wolf sitting, 17 cm: curly grey and white fur, white muzzle and chest, a "
+                "big brown nose, small brown bead eyes with a gentle look, pointed grey ears, big white "
+                "paws with stitched pads"),
+        image3="Image 3 = the same wolf indoors, for its shape only.",
+        couverture="The wolf plush sitting on the fluffy cream rug, front view at its eye level.",
+        calin=("holds the small wolf plush in both hands against his cheek; it is only 17 cm tall, about "
+               "the size of his two hands together and clearly smaller than his head"),
+        titres=("Le gentil loup du soir.", "Il veille sur l'oreiller."),
+        vie="The wolf plush sitting on the pillow of a child's bed, soft evening light from a cloud night light.",
+        amb_vie="cal-hero.jpg",
+        detail="Close-up of the wolf plush's face and paws.",
+        annotations=(("Poil frisé", "the curly fur of the head"), ("Grosses pattes douces", "a paw")),
+        nu="The wolf plush sitting on an open picture book with plain pages on the cream rug, soft light.",
+        taille="The wolf plush sitting on a white bedside table next to a plain white mug for scale. Draw "
+               "one thin deep blue #3D6A8E vertical dimension line with small end ticks from the table to "
+               "the tip of its ears, and engrave the label \"17 cm\" beside it, same soft serif, about 7% "
+               "of the image height. Nothing else written.",
+        synthese="The wolf plush sitting on the cream rug, front view.",
+        bandeau=("Poil frisé", "17 cm"),
+        alts=["Peluche loup gris assise sur un tapis", "Un petit garçon tient la peluche loup contre sa joue",
+              "Peluche loup gris sur l'oreiller, le soir", "Gros plan sur le poil frisé de la peluche loup",
+              "Peluche loup gris assise sur un livre ouvert", "Peluche loup gris de 17 cm de haut",
+              "Peluche loup : livraison offerte, retours 14 jours, poil frisé, 17 cm"]),
+
+    "dinosaure": dict(
+        dossier="dinosaure", fiche="16100436312395", nom="peluche dinosaure T-rex",
+        locks=["dinosaure/produit/vert-profil.jpg", "dinosaure/produit/paire.jpg"],
+        decrit=("a plush T-rex dinosaur standing on its two legs: bright green fabric with darker green "
+                "stripes on the back, big head with a wide smile full of small white fabric teeth, round "
+                "eyes with red brown irises, small arms, long tail"),
+        image3="Image 3 = the same T-rex in green and in dark grey: use the grey one ONLY when the scene asks for it.",
+        couverture="The green T-rex plush standing on the fluffy cream rug, three quarter side view, the whole dinosaur in frame.",
+        calin=("hugs the green T-rex plush around its neck, laughing. In the engraved line, the word "
+               "\"rêve\" carries ONE single circumflex accent on the e, nothing else on that letter"),
+        titres=("Le rêve des fans de dinos.", "Un T-rex tout tendre."),
+        vie="The green T-rex plush standing at the foot of a child's bed as if guarding the room, morning light.",
+        detail="Close-up of the T-rex plush's smiling head.",
+        annotations=(("Dents en tissu", "the teeth"), ("Ventre tout moelleux", "the belly")),
+        nu="The green and the grey T-rex plushies of image 3 standing face to face on the cream rug, soft light.",
+        taille="A big green T-rex plush standing next to a child's bed, almost as tall as the mattress, plenty of calm space above.",
+        t_taille="De 40 cm à 100 cm.",
+        synthese="The green and the grey T-rex plushies of image 3 standing on the cream rug.",
+        bandeau=("Vert ou gris", "40 à 100 cm"),
+        alts=["Peluche dinosaure T-rex vert sur un tapis", "Un petit garçon rit en serrant la peluche T-rex",
+              "Peluche T-rex au pied d'un lit d'enfant", "Gros plan sur les dents en tissu du T-rex",
+              "Peluches T-rex vert et gris face à face", "Grande peluche T-rex, de 40 cm à 100 cm",
+              "Peluche T-rex : livraison offerte, retours 14 jours, vert ou gris, 40 à 100 cm"]),
+
+    "allongee-35": dict(
+        dossier="allongee-35", fiche="16100436377931", nom="peluche allongée",
+        locks=["allongee/produit/lion.jpg", "allongee/produit/famille.jpg"],
+        decrit=("a floppy plush lion lying flat on its belly, 35 cm long: golden brown silky fur, a big "
+                "darker brown mane, a cream white muzzle with a dark brown nose, small brown bead eyes, "
+                "front paws stretched forward, a tail with a tuft"),
+        image3=("Image 3 = the same floppy lying series (lion, elephant, rabbit, pig, cow) piled together: "
+                "use it ONLY when the scene asks for several of them; ignore the word \"hello\" and the heart."),
+        couverture="The five floppy plushies of image 3 lying piled together on the fluffy cream rug.",
+        calin="lies on his bed hugging the floppy lion plush against his cheek",
+        titres=("Le câlin qui s'étire.", "Prête pour la sieste."),
+        vie="The floppy lion plush lying stretched out on a child's bed, its chin on the duvet, afternoon light.",
+        detail="Close-up of the floppy lion plush's face and mane.",
+        annotations=(("Belle crinière douce", "the mane"), ("Corps tout mou", "the floppy body")),
+        nu="The floppy lion plush lying on a pale blue knitted blanket on a window seat, soft light.",
+        taille="Side view of the floppy lion plush lying on a white bed. Draw one thin deep blue #3D6A8E "
+               "horizontal dimension line with small end ticks from its nose to the end of its body, and "
+               "engrave the label \"35 cm\" centred just below the line, same soft serif, about 7% of the "
+               "image height. Nothing else written.",
+        synthese="The five floppy plushies of image 3 lying side by side on the cream rug.",
+        bandeau=("5 animaux", "35 cm"),
+        alts=["Cinq peluches allongées réunies sur un tapis", "Un petit garçon serre la peluche lion allongée",
+              "Peluche lion allongée sur un lit d'enfant", "Gros plan sur la crinière de la peluche lion",
+              "Peluche lion allongée sur un plaid bleu", "Peluche allongée de 35 cm de long",
+              "Peluches allongées : livraison offerte, retours 14 jours, 5 animaux, 35 cm"]),
+}
+
+# --- Une fiche = un seul produit a l'image (22/10) ------------------------------------------------
+# Les slides de groupe (plusieurs animaux ou coloris) laissaient croire a un lot sur une fiche qui vend
+# une seule peluche. La fiche vedette les remplace par une version solo (alt neuf, sinon publier()
+# reprendrait l'ancienne image) ; les fiches declinees les detachent. Fichiers d'origine : assets/_famille/.
+SOLO = {
+    "kawaii-16": dict(
+        couverture="The bear plush sitting alone on the fluffy cream rug, front view at its eye level.",
+        nu="The bear plush sitting on a white shelf next to two picture books with plain covers, soft light.",
+        synthese="The bear plush sitting on the cream rug, front view.", bandeau=("Poil long et doux", "16 cm"),
+        alts={0: "Petite peluche ours kawaii assise sur un tapis crème",
+              4: "Petite peluche ours kawaii sur une étagère, à côté de livres",
+              6: "Peluche ours kawaii : livraison offerte, retours 14 jours, poil long et doux, 16 cm"}),
+    "chat-couche-25": dict(
+        nu="The siamese kitten plush lying on a white window seat with a pale blue cushion, soft light.",
+        synthese="The siamese kitten plush lying on the cream rug, three quarter front view.",
+        bandeau=("Grands yeux bleus", "25 cm"),
+        alts={4: "Peluche chat siamois couché sur une banquette de fenêtre",
+              6: "Peluche chat siamois couché : livraison offerte, retours 14 jours, grands yeux bleus, 25 cm"}),
+    "chat-noir-rond": dict(
+        nu="The round black cat plush sitting on a white shelf next to two picture books with plain covers, soft light.",
+        synthese="The round black cat plush sitting on the cream rug, front view.", bandeau=("Yeux dorés brodés", "9 à 25 cm"),
+        alts={4: "Peluche chat noir tout rond sur une étagère",
+              6: "Peluche chat noir : livraison offerte, retours 14 jours, yeux dorés brodés, 9 à 25 cm"}),
+    "phoque-40": dict(
+        couverture="The blue seal plush lying alone on the fluffy cream rug, front view at its eye level, eyes closed.",
+        synthese="The blue seal plush lying on the cream rug, front view.", bandeau=("Poil duveteux", "40 cm"),
+        alts={0: "Peluche phoque bleue endormie sur un tapis crème",
+              6: "Peluche phoque bleue : livraison offerte, retours 14 jours, poil duveteux, 40 cm"}),
+    "dinosaure": dict(
+        nu="The green T-rex plush standing on the cream rug next to a white play tent, soft light.",
+        synthese="The green T-rex plush standing on the cream rug, three quarter side view.",
+        bandeau=("Dents en tissu", "40 à 100 cm"),
+        alts={4: "Peluche T-rex vert devant une tente de jeu",
+              6: "Peluche T-rex vert : livraison offerte, retours 14 jours, dents en tissu, 40 à 100 cm"}),
+    "allongee-35": dict(
+        couverture="The floppy lion plush lying alone on the fluffy cream rug, front view at its eye level.",
+        synthese="The floppy lion plush lying on the cream rug, front view.", bandeau=("Toute molle", "35 cm"),
+        alts={0: "Peluche lion allongée sur un tapis crème",
+              6: "Peluche lion allongée : livraison offerte, retours 14 jours, toute molle, 35 cm"}),
+    "highland-25": dict(bandeau=("Longue frange", "25 cm"),
+                        alts={6: "Peluche vache highland rousse : livraison offerte, retours 14 jours, longue frange, 25 cm"}),
+    "vache-30": dict(bandeau=("Sourire brodé", "Sabots moelleux"),
+                     alts={6: "Peluche vache noire et blanche : livraison offerte, retours 14 jours, sourire brodé, sabots moelleux"}),
+}
+# alts des slides de groupe d'origine + photo fournisseur ou le siamois pose avec le chat gris
+FAMILLE = {SERIES[f]["alts"][i] for f, s in SOLO.items() for i in s["alts"]} | {"Peluches chat siamois et chat gris côte à côte"}
+for _f, _s in SOLO.items():
+    _base = SERIES[_f]
+    _alts = list(_base["alts"])
+    for _i, _a in _s["alts"].items():
+        _alts[_i] = _a
+    SERIES[_f] = dict(_base, **{k: v for k, v in _s.items() if k != "alts"}, alts=_alts)
+
+for _cle, _d in SERIES.items():
+    PRODUITS[_cle] = serie(_d)
+    _sl = PRODUITS[_cle]["slides"]
+    GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": _cle not in ("lapin-grognon", "loup-17"),
+                      "ordre": [(s[1], a) for s, a in zip(_sl, _d["alts"])]}
+
+
+# --- Declinaisons (21/10) : une couleur = une fiche, chacune son carrousel a sa couleur ----------------
+# 5 slides par fiche (couverture, enfant, vie, detail, taille) ; les slides « famille » deja publiees
+# restent derriere. Chaque valeur : nom anglais, description fidele (photo de variante = verrou), et
+# l'annotation 2 propre a l'animal quand celle de la famille ne colle pas.
+KAWAII = "a small round kawaii plush {}, 16 cm tall, soft long pile, tiny shiny black bead eyes, stubby arms and feet, sitting upright"
+ALLONGEE = "a floppy plush {} lying flat on its belly, 35 cm long, silky fur, front paws stretched forward"
+DECLI = {
+    "kawaii-16": dict(heros="bear", refs="kawaii", valeurs={
+        "Éléphant": ("elephant", KAWAII.format("elephant: soft blue grey fur, big round ears with cream inside, a short trunk, pink cheeks"), ("Petite trompe toute douce", "the trunk")),
+        "Lapin": ("rabbit", KAWAII.format("rabbit: cream white fur, very long floppy ears, a tiny pink nose, pink cheeks"), ("Longues oreilles douces", "an ear")),
+        "Pingouin": ("penguin", KAWAII.format("penguin: grey fur with a cream white face and belly, a small yellow beak, yellow feet, pink cheeks"), ("Petit bec tout doux", "the beak")),
+        "Panda": ("panda", KAWAII.format("panda: white fur, black round ears, black eye patches, black arms and legs, pink cheeks"), ("Petites oreilles rondes", "an ear")),
+        "Loutre": ("otter", KAWAII.format("otter: chocolate brown fur, cream face and belly, small dark brown round ears and feet, a brown nose, pink cheeks"), ("Petites oreilles rondes", "an ear")),
+        "Tigre": ("tiger cub", KAWAII.format("tiger cub: rust orange fur with darker stripes on the forehead, cream face and belly, small pointed ears, pink cheeks"), ("Petites rayures douces", "the stripes of the forehead")),
+        "Mouton": ("sheep", KAWAII.format("sheep: white fleece hood with small brown curled horns, a cream face, pink cheeks"), ("Petites cornes douces", "a horn")),
+        "Cochon": ("pig", KAWAII.format("pig: soft pink fur, a round pink snout, small folded ears, pink cheeks"), ("Petit groin tout rose", "the snout")),
+        "Chien": ("puppy", KAWAII.format("white puppy: white fur, pointed ears pink inside, a big black nose, pink cheeks"), ("Grosse truffe noire", "the nose")),
+        "Renard": ("fox", KAWAII.format("fox: orange fur, big pointed ears white inside, a white face and belly, a small brown nose, pink cheeks"), ("Grandes oreilles pointues", "an ear")),
+        "Panda roux": ("red panda", KAWAII.format("red panda: rust red head with white face markings and white ear edges, dark brown body, arms and legs, pink cheeks"), ("Petites oreilles blanches", "an ear")),
+        "Poussin": ("chick", KAWAII.format("chick: soft yellow fur, a small orange beak, orange feet, pink cheeks"), ("Petit bec tout doux", "the beak")),
+        "Chat": ("cat", KAWAII.format("cat: cream fur with a dark brown face mask, dark brown ears and paws, round turquoise eyes"), ("Petites oreilles pointues", "an ear")),
+    }),
+    "chat-couche-25": dict(heros="siamese kitten", refs="chat-couche", valeurs={
+        "Tricolore": ("calico kitten", "a plush calico kitten lying flat on its belly, about 25 cm long: white body with orange and black patches on the head and back, very big round glossy amber eyes, short velvety fur, tail curled up", None),
+        "Gris": ("dark grey kitten", "a plush dark grey kitten lying flat on its belly, about 25 cm long: charcoal grey velvety fur all over, very big round glossy amber eyes, tail curled up", None),
+    }),
+    "chat-noir-rond": dict(heros="round black cat plush", refs="chat-noir", valeurs={
+        "Violettes": ("round black cat plush with violet ears", "a round black cat plush shaped like a soft ball: short velvety jet black fabric, two big round eyes embroidered as golden yellow rings, tiny embroidered whiskers, small pointed ears lined in bright VIOLET fabric, a small upright tail", None),
+    }),
+    "phoque-40": dict(heros="blue seal", refs="phoque", valeurs={
+        "Brun": ("chocolate brown seal", "a very round plush seal, 40 cm, shaped like a soft cushion: chocolate brown long fluffy fur on the back and head, cream white muzzle and belly, closed sleepy eyes drawn as two small curved lines, a small dark nose, tiny flippers (the brown one of image 2)", None),
+        "Blanc": ("white seal", "a very round plush seal, 40 cm, shaped like a soft cushion: snow white long fluffy fur all over, closed sleepy eyes drawn as two small curved lines, a big black nose, tiny flippers (the white one of image 2)", None),
+    }),
+    "highland-25": dict(heros="highland cow", refs="highland", valeurs={
+        "Noir": ("black highland cow", "a plush highland cow sitting, 25 cm tall: long shaggy jet black fur, a long fringe falling over the eyes, short curved horns cream with dark tips, a black muzzle", None),
+        "Blanc": ("white highland cow", "a plush highland cow sitting, 25 cm tall: long shaggy snow white fur, a long fringe falling over the eyes, short curved cream horns, a light grey muzzle", None),
+    }),
+    "vache-30": dict(heros="cow", refs="vache", valeurs={
+        "Rose": ("pink cow", "a plush cow sitting: white shaggy fur with soft pink patches, pink ears, pink shaggy hooves, a big cream muzzle with a wide embroidered smile, small cream horns, tiny black bead eyes", None),
+        "Bleu": ("blue cow", "a plush cow sitting: white shaggy fur with sky blue patches, blue ears, blue shaggy hooves, a big cream muzzle with a wide embroidered smile, small cream horns, tiny black bead eyes", None),
+        "Violet": ("purple cow", "a plush cow sitting: white shaggy fur with lilac purple patches, purple ears, purple shaggy hooves, a big light brown muzzle with a wide embroidered smile, small cream horns, tiny black bead eyes", None),
+    }),
+    "dinosaure": dict(heros="green T-rex", refs="dinosaure", valeurs={
+        "Gris": ("dark grey T-rex", "a plush T-rex dinosaur standing on its two legs: dark charcoal grey fabric with slightly darker stripes on the back, big head with a wide smile full of small white fabric teeth, round eyes with red brown irises, small arms, long tail", None),
+    }),
+    "allongee-35": dict(heros="lion", refs="allongee", valeurs={
+        "Lapin": ("rabbit", ALLONGEE.format("rabbit: cream silky fur, long floppy ears, a small pink nose, a white tail tuft"), ("Longues oreilles tombantes", "an ear")),
+        "Cochon": ("pig", ALLONGEE.format("pig: soft pink silky fur, a round pink snout, small floppy ears"), ("Petit groin tout rose", "the snout")),
+        "Éléphant": ("elephant", ALLONGEE.format("elephant: soft taupe grey silky fur, big floppy ears, a long soft trunk"), ("Trompe toute douce", "the trunk")),
+        "Vache": ("cow", ALLONGEE.format("cow: white silky fur with black patches, black ears, a pink snout, small cream horns"), ("Petites cornes douces", "a horn")),
+    }),
+}
+GARDEES = ("01", "02", "03", "04", "06")
+
+
+def _declinaison(fam, valeur, en, decrit, annot2):
+    import fiches_couleurs as fc
+    base = dict(SERIES[fam])
+    heros = DECLI[fam]["heros"]
+    remplace = lambda t: t.replace(heros, en).replace("face and mane", "face")
+    photo = REFS / DECLI[fam]["refs"] / "produit" / f"{fc.slug(valeur)}.jpg"
+    famille = base["locks"][1] if fam != "kawaii-16" else "kawaii/produit/famille.jpg"
+    base.update(
+        dossier=f"{fam}-{fc.slug(valeur)}",
+        locks=([str(photo.relative_to(REFS))] if photo.exists() else []) + [famille],
+        decrit=decrit,
+        image3=("Image 3 = the whole family of this product in its other versions, for reference only: never "
+                "show another version than the one of image 2 unless the scene asks for several."),
+        couverture=remplace(base["couverture"]) if fam not in ("kawaii-16", "phoque-40", "allongee-35")
+        else f"The {en} plush alone on the fluffy cream rug, front view at its eye level.",
+        calin=remplace(base["calin"]), vie=remplace(base["vie"]), detail=remplace(base["detail"]),
+        taille=remplace(base["taille"]),
+        # la 1re annotation de la famille allongee est la criniere du lion : fausse sur les autres animaux
+        annotations=((base["annotations"][1] if fam == "allongee-35" else base["annotations"][0]), annot2)
+        if annot2 else base["annotations"],
+    )
+    if not photo.exists():  # pas de photo de variante (retiree au tri) : la famille est le seul verrou
+        base["image3"] = ""
+    return base
+
+
+def _alts(titre, vache_soir=False):
+    b = titre.split(",")[0]
+    return [f"{b} dans une chambre d'enfant", f"Un petit garçon serre contre lui la {b[0].lower() + b[1:]}",
+            f"{b} sur un lit d'enfant", f"Gros plan sur la {b[0].lower() + b[1:]}",
+            f"{b} sur l'oreiller, le soir" if vache_soir else f"{b}, à sa taille réelle"]
+
+
+def _poser_declinaisons():
+    import fiches_couleurs as fc
+    for fam, conf in DECLI.items():
+        for valeur, (en, decrit, annot2) in conf["valeurs"].items():
+            d = _declinaison(fam, valeur, en, decrit, annot2)
+            cle = d["dossier"]
+            serie_ = serie(d)
+            serie_["slides"] = [s for s in serie_["slides"] if s[0] in GARDEES]
+            if not d["image3"]:
+                serie_["image3"] = None
+            PRODUITS[cle] = serie_
+            f = fc.fiche(fam, valeur)
+            GALERIES[cle] = {"fiche": None, "handle": f["handle"], "garder": "tout",
+                             "ordre": list(zip([s[1] for s in serie_["slides"]], _alts(f["titre"], fam == "vache-30")))}
+
+
+_poser_declinaisons()
+
+
+# --- Series bebe (23/10) : doudous plats et textiles. Jamais dans un lit, un berceau ou la nuit
+# (recommandation couchage) ; la scene a personnes est un pere et son bebe, sur le tapis, d'apres
+# la photo papa du site.
+
+def serie_bebe(d):
+    """d : dossier, locks, decrit, image3, couverture, papa, titres (papa, vie), vie, detail,
+    annotations, nu, taille, synthese, bandeau."""
+    t_papa, t_vie = d["titres"]
+    return {
+        "dossier": d["dossier"], "locks": d["locks"], "decrit": d["decrit"], "image3": d["image3"],
+        "slides": [
+            ("01", "01-couverture.png", "cal-age-0-12.jpg", None,
+             d["couverture"] + " Cover photo for an online shop, the product large and sharp, the room "
+             "softly blurred behind. No toy other than the product."),
+            ("02", "02-papa.png", PAPA, t_papa,
+             "The father sits cross-legged on the fluffy cream rug, his baby boy on his lap, both smiling, "
+             "awake, in daylight. " + d["papa"] + " The product is clearly visible. Candid family photo feeling."),
+            ("03", "03-vie.png", "cal-chambre.jpg", t_vie, d["vie"] + " Product on the lower two thirds of the image."),
+            ("04", "04-detail.png", "cal-age-0-12.jpg", None,
+             d["detail"] + " A true close-up, seen from an angle. " + _annot(*d["annotations"])),
+            ("05", "05-scene.png", "cal-age-1-3.jpg", None, d["nu"]),
+            ("06", "06-taille.png", "cal-chambre.jpg", None, d["taille"] + " Nothing else in front of it."),
+            ("07", "07-synthese.png", "cal-chambre.jpg", None,
+             d["synthese"] + " On the upper two thirds of the image. " + _bandeau(*d["bandeau"])),
+        ],
+    }
+
+
+def _cote(sens, de, a, label):
+    return (f"Draw one thin deep blue #3D6A8E {sens} dimension line with small end ticks from {de} to {a}, "
+            f"and engrave the label \"{label}\" beside it in the same soft serif, about 7% of the image height. "
+            "Nothing else written.")
+
+
+SERIES_BEBE = {
+    "doudou-plat-lapin": dict(
+        dossier="doudou-plat-lapin", fiche="16108589449547",
+        locks=["doudou-plat-lapin/produit/tete.jpg", "doudou-plat-lapin/produit/famille.jpg"],
+        decrit=("a flat baby comforter: a 30 x 30 cm square of soft crinkled cream double cotton gauze printed "
+                "with small brown teddy bear heads, each of the four corners tied in a small knot, and at one "
+                "corner a small stuffed rabbit head in the same gauze, with two long upright ears, tiny "
+                "embroidered black eyes and whiskers and a brown printed nose patch"),
+        image3=("Image 3 = the same comforter in its other prints (flowers, rainbows, leopard, bears): use it "
+                "ONLY when the scene asks for several prints, and keep each print exactly as shown."),
+        couverture="The comforter lying flat on the fluffy cream rug, its rabbit head at the top, seen from slightly above.",
+        papa="The baby holds the comforter by one of its knotted corners against his cheek, the rabbit head visible.",
+        titres=("Le premier doudou de bébé.", "Il le suit partout."),
+        vie="The comforter peeking out of an open cream canvas changing bag placed on a light oak bench, daylight.",
+        detail="Close-up of the rabbit head and one knotted corner of the comforter, showing the crinkled gauze.",
+        annotations=(("Gaze de coton", "the gauze"), ("Coins noués", "a knotted corner")),
+        nu="Five comforters of image 3 in different prints, neatly fanned out on a white wooden shelf, soft light. No people in frame.",
+        taille="The comforter lying flat on a white table, seen from above. " + _cote("horizontal", "its left edge", "its right edge", "30 cm"),
+        synthese="Four comforters of image 3 in different prints lying side by side on the cream rug, seen from above.",
+        bandeau=("11 imprimés", "30 x 30 cm"),
+        alts=["Doudou plat lapin en gaze de coton imprimé têtes d'ours, posé sur un tapis crème",
+              "Un papa assis sur le tapis tient son bébé, qui serre le doudou plat lapin contre sa joue",
+              "Doudou plat lapin qui dépasse d'un sac à langer",
+              "Gros plan sur la tête de lapin et un coin noué du doudou plat en gaze",
+              "Doudous plats lapin en cinq imprimés sur une étagère",
+              "Doudou plat lapin à plat, 30 cm de côté",
+              "Doudous plats lapin : livraison offerte, retours 14 jours, 11 imprimés, 30 x 30 cm"]),
+
+    "doudou-oie-prenom": dict(
+        dossier="doudou-oie-prenom", fiche="16108597018955",
+        locks=["doudou-oie-prenom/produit/creme.jpg", "doudou-oie-prenom/produit/brode.jpg"],
+        decrit=("a flat baby comforter shaped like a goose: a large triangle of soft crinkled cream double gauze "
+                "with knotted side corners, a stuffed goose head and long neck in plain cream gauze with an "
+                "orange yellow beak, two little stuffed orange yellow feet and two small fabric tabs, one "
+                "mustard and one blue, at the bottom"),
+        image3=("Image 3 = the same goose comforter with a first name embroidered on the gauze in blue thread: "
+                "use it ONLY for the embroidery style."),
+        couverture="The goose comforter lying flat on the fluffy cream rug, its neck and head at the top, seen from slightly above.",
+        papa="The baby holds the goose comforter by its long neck against his chest.",
+        titres=("Son prénom, son doudou.", "Le cadeau qu'on garde."),
+        vie="The goose comforter lying on a light oak bench next to a small gift box with a cream ribbon, daylight.",
+        detail=("Close-up of the gauze with the first name \"Léo\" embroidered in deep blue thread, in the "
+                "embroidery style of image 3, the goose head at the edge of the frame."),
+        annotations=(("Prénom brodé", "the embroidered name"), ("Gaze toute douce", "the gauze")),
+        nu="The goose comforter draped over the edge of a small white wicker basket, soft light. No people in frame.",
+        taille="The goose comforter lying flat on a white table, seen from above, plenty of calm space around.",
+        synthese="The goose comforter lying flat on the cream rug, seen from above.",
+        bandeau=("Prénom brodé", "16 coloris"),
+        alts=["Doudou plat oie crème en gaze, posé sur un tapis",
+              "Un papa assis sur le tapis tient son bébé, qui serre le doudou oie contre lui",
+              "Doudou oie posé sur un banc à côté d'un paquet cadeau",
+              "Exemple de prénom brodé sur la gaze du doudou oie",
+              "Doudou oie posé sur le bord d'un panier en osier",
+              "Doudou oie à plat vu de dessus",
+              "Doudou oie personnalisé : livraison offerte, retours 14 jours, prénom brodé, 16 coloris"]),
+
+    "couverture-doudou": dict(
+        dossier="couverture-doudou", fiche="16108589482315",
+        locks=["couverture-doudou/produit/lapin-roulee.jpg", "couverture-doudou/produit/depliee.jpg"],
+        decrit=("a baby security blanket: a 76 cm square of very soft taupe grey minky plush fabric with a stuffed "
+                "rabbit head attached at the middle of one edge: long floppy ears grey outside and pale pink "
+                "inside, small shiny black eyes, a pink nose. It can be rolled up and tied with a white satin "
+                "ribbon so the rabbit head sits on top"),
+        image3="Image 3 = the same blanket unfolded flat, for its size and shape only.",
+        couverture="The blanket rolled up and tied with its white satin ribbon, standing on the fluffy cream rug, rabbit head on top, front view.",
+        papa="The blanket is unfolded over the father's knees and the baby's legs; the baby touches the rabbit's ear.",
+        titres=("Un doudou qui se déplie.", "Pour les balades."),
+        vie="The blanket unfolded over the seat of a cream baby stroller standing in a bright hallway, rabbit head visible at the top.",
+        detail="Close-up of the rabbit head and the soft minky fabric of the blanket.",
+        annotations=(("Toucher velours", "the fabric"), ("Longues oreilles", "an ear")),
+        nu="The blanket rolled up with its ribbon, standing on a light oak bench next to a woven basket. No people in frame.",
+        taille="The blanket unfolded flat on the cream rug, seen from above. " + _cote("horizontal", "its left edge", "its right edge", "76 cm"),
+        synthese="The blanket rolled up with its ribbon, standing on the cream rug, front view.",
+        bandeau=("2 en 1", "76 x 76 cm"),
+        alts=["Couverture doudou lapin gris roulée et nouée d'un ruban, sur un tapis crème",
+              "Un papa assis sur le tapis avec son bébé, la couverture doudou lapin dépliée sur leurs genoux",
+              "Couverture doudou lapin dépliée sur une poussette",
+              "Gros plan sur la tête de lapin et le tissu velours de la couverture doudou",
+              "Couverture doudou lapin roulée sur un banc",
+              "Couverture doudou dépliée, 76 cm de côté",
+              "Couverture doudou lapin : livraison offerte, retours 14 jours, 2 en 1, 76 x 76 cm"]),
+
+    "plaid-bebe": dict(
+        dossier="plaid-bebe", fiche="16108589515083",
+        locks=["plaid-bebe/produit/creme.jpg", "plaid-bebe/produit/maille.jpg"],
+        decrit=("a baby blanket knitted in cream cotton, 90 x 70 cm: fine smooth knit with small openwork eyelet "
+                "motifs (three tiny holes in a little triangle) scattered in a regular grid, and a small "
+                "scalloped picot edge all around"),
+        image3="Image 3 = a close-up of the same knit, for the eyelets and the picot edge only.",
+        couverture="The blanket neatly folded in four on the fluffy cream rug, one corner turned to show the picot edge, three quarter view.",
+        papa="The blanket is laid over the father's lap; the baby sits on it, holding its picot edge.",
+        titres=("Une maille toute douce.", "Pour la poussette."),
+        vie="The blanket draped over the seat of a cream baby stroller standing in a bright hallway.",
+        detail="Close-up of the knit showing the openwork eyelets and the picot edge.",
+        annotations=(("Petits jours ajourés", "an eyelet motif"), ("Bord picot", "the edge")),
+        nu="The blanket folded and hanging over the arm of a light oak rocking chair, soft light. No people in frame.",
+        taille="The blanket unfolded flat on the cream rug, seen from above. " + _cote("horizontal", "its left edge", "its right edge", "90 cm"),
+        synthese="The blanket neatly folded on the cream rug, three quarter view.",
+        bandeau=("100 % coton", "90 x 70 cm"),
+        alts=["Plaid bébé tricoté crème plié sur un tapis",
+              "Un papa assis sur le tapis avec son bébé, le plaid tricoté sur ses genoux",
+              "Plaid bébé tricoté posé sur une poussette",
+              "Gros plan sur les petits jours ajourés et le bord picot du plaid",
+              "Plaid bébé tricoté sur le bras d'un fauteuil à bascule",
+              "Plaid bébé déplié, 90 cm de large",
+              "Plaid bébé tricoté : livraison offerte, retours 14 jours, 100 % coton, 90 x 70 cm"]),
+
+    "lange-oursons": dict(
+        dossier="lange-oursons", fiche="16108589547851",
+        locks=["lange-oursons/produit/plie.jpg", "lange-oursons/produit/oursons.jpg"],
+        decrit=("a baby muslin swaddle, 80 x 65 cm, in soft crinkled cream gauze printed with brown teddy bears "
+                "(sitting bears and pairs of hugging bears), with cream cotton fringes along two edges"),
+        image3="Image 3 = a close-up of the same print, for the bears and the fringes only.",
+        couverture="The swaddle neatly folded on the fluffy cream rug, its fringes visible, three quarter view.",
+        papa="The swaddle is draped over the father's shoulder; the baby, held upright against him, touches its fringes.",
+        titres=("Léger comme un voile.", "Il sert à tout."),
+        vie="The swaddle folded on top of an open cream canvas changing bag on a light oak bench, daylight.",
+        detail="Close-up of the gauze showing a pair of hugging bears and the fringes.",
+        annotations=(("Mousseline légère", "the gauze"), ("Franges douces", "the fringes")),
+        nu="The swaddle hanging over the edge of a small white wicker basket, soft light. No people in frame.",
+        taille="The swaddle unfolded flat on the cream rug, seen from above. " + _cote("horizontal", "its left edge", "its right edge", "80 cm"),
+        synthese="The swaddle neatly folded on the cream rug, three quarter view.",
+        bandeau=("Mousseline", "80 x 65 cm"),
+        alts=["Lange bébé en mousseline imprimé oursons, plié sur un tapis",
+              "Un papa tient son bébé contre lui, le lange oursons sur l'épaule",
+              "Lange oursons plié sur un sac à langer",
+              "Gros plan sur les oursons et les franges du lange en mousseline",
+              "Lange oursons sur le bord d'un panier en osier",
+              "Lange oursons déplié, 80 cm de large",
+              "Lange bébé oursons : livraison offerte, retours 14 jours, mousseline, 80 x 65 cm"]),
+}
+
+for _cle, _d in SERIES_BEBE.items():
+    PRODUITS[_cle] = serie_bebe(_d)
+    GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": True,
+                      "ordre": list(zip([s[1] for s in PRODUITS[_cle]["slides"]], _d["alts"]))}
+
+
+def dossier_de(produit):
+    return NICHE / "assets" / PRODUITS[produit]["dossier"]
+
+
+def consigne(conf, slide):
+    _cle, _f, _amb, texte, scene = slide[:5]
+    vivant = len(slide) > 5
+    papa = slide[2] == PAPA
+    lignes = [
+        "Use ONLY the attached images.",
+        "Image 1 = rendering reference from my own website: reproduce its light, palette, "
+        "photographic style and mood. It shows a DIFFERENT toy: copy the room and the light, "
+        "never its shapes.",
+        "Image 2 = the product, the only toy that may appear: " + conf["decrit"] + ". Keep it "
+        "EXACTLY identical, shape, colour, proportions, material and finish. Do not redesign it "
+        "and never borrow a part from image 1.",
+    ]
+    if len(conf["locks"]) > 1:
+        lignes.append(conf.get("image3", "Image 3 = a second view of the same product, for its face "
+                                         "only; ignore everything around it."))
+    if vivant:
+        lignes.append(f"Image {len(conf['locks']) + 2} = a real photograph of a boy hugging a toy: copy "
+                      "his natural pose, his real emotion, his skin texture, his hair and the "
+                      "photographic grain. The boy in the final image is a different boy who does not "
+                      "exist, and the toy he hugs is ONLY the product of image 2.")
+    if papa:
+        lignes.append("Image 1 also shows the only people allowed: a father and his baby boy. The father and "
+                      "the baby of the final image are a different man and a different baby who do not exist, "
+                      "with the same natural emotion, real skin texture and photographic grain.")
+    lignes += [f"Scene: {DECOR}.", scene]
+    if texte:
+        lignes.append(GRAVURE.format(texte=texte))
+    elif "engrave" not in scene.lower() and "annotation" not in scene.lower():
+        lignes.append("No text at all in the image.")
+    lignes += [
+        "Remove any brand name, logo, watermark or printed text coming from the attached images.",
+        ("One single boy and nobody else: no adult, no woman, no girl, no other hand or silhouette."
+         if vivant else "Only one father and one baby boy: no woman, no girl, no other adult, no other hand or silhouette."
+         if papa else "No people in frame: no man, no woman, no child, no hand, no arm, no silhouette."),
+        "Photorealistic, 4K, square 1:1.",
+    ]
+    return " ".join(lignes)
+
+
+def refs_de(conf, slide):
+    return [AMBIANCE / slide[2]] + [REFS / l for l in conf["locks"]] + ([REFS / slide[5]] if len(slide) > 5 else [])
+
+
+def plan(produit):
+    conf = PRODUITS[produit]
+    for slide in conf["slides"]:
+        print(slide[0], slide[1], "|", slide[2], "|", slide[3] or "(sans titre)")
+
+
+def generer(produit, cles=None):
+    conf = PRODUITS[produit]
+    dossier = dossier_de(produit)
+    dossier.mkdir(parents=True, exist_ok=True)
+    for slide in conf["slides"]:
+        cle, fichier = slide[0], slide[1]
+        if cles and cle not in cles:
+            continue
+        sortie = dossier / fichier
+        if sortie.exists():
+            print(f"  {produit} {cle} deja la, passe", flush=True)
+            continue
+        refs = refs_de(conf, slide)
+        manquantes = [r for r in refs if not r.exists()]
+        if manquantes:
+            raise SystemExit(f"reference absente : {manquantes}")
+        texte = consigne(conf, slide)
+        print(f"  {produit} {cle} -> {sortie.name}", flush=True)
+        for essai in range(3):  # coupure AVANT envoi : rien n'est parti, on peut reprendre
+            c = _chat()
+            try:
+                c.fil_neuf()
+                avant = c.compte_rendus()
+                c.joindre([str(r) for r in refs])
+                c.ecrire(texte)
+            except (ConnectionResetError, BrokenPipeError, OSError, SystemExit) as e:
+                _ferme(c)
+                print(f"    coupure avant envoi ({e}), essai {essai + 2}/3", flush=True)
+                time.sleep(15)
+                continue
+            envoyer_avec_references(c, len(refs))
+            break
+        else:
+            raise SystemExit(f"{produit} {cle} : trois coupures avant envoi")
+        debut = time.time()
+        while time.time() - debut < ATTENTE_MAX:
+            time.sleep(PAS)
+            n = compte()
+            if n is not None and n > avant:
+                break
+        else:
+            raise SystemExit(f"aucun rendu neuf au bout de {ATTENTE_MAX} s sur {produit} {cle} : "
+                             "lire la fin du fil, le quota arrive comme un message texte")
+        time.sleep(4)
+        try:
+            print("    ", tirer_rendu(sortie, texte[-120:]), flush=True)
+        except SystemExit:  # rendu A/B : le compteur bouge avant que l'image soit chargee
+            time.sleep(30)
+            print("    ", tirer_rendu(sortie, texte[-120:]), flush=True)
+        time.sleep(5)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 3 and sys.argv[1] == "--plan":
+        plan(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "--publier":
+        publier(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "--generer":
+        generer(sys.argv[2], sys.argv[3:] or None)
+    else:
+        sys.exit(__doc__)

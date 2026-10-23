@@ -106,6 +106,39 @@ def test_photos_refusees_jamais_gardees():
         assert not refus & {i for i, _ in f["photos"]}, cle
 
 
+BEBE = ("doudou-plat-lapin", "doudou-oie-prenom", "couverture-doudou", "plaid-bebe", "lange-oursons")
+
+
+def test_carrousels_bebe_sans_scene_de_lit():
+    """Aucun produit bébé posé dans un lit, un berceau ou la nuit (recommandation couchage)."""
+    import re
+    import carrousel_peluches as cp
+    for cle in BEBE:
+        for s in cp.PRODUITS[cle]["slides"]:
+            assert not re.search(r"\b(bed|crib|cot|cradle|sleep\w*|asleep|pillow|night|duvet)\b", s[4], re.I), (cle, s[0], s[4])
+
+
+def test_consigne_papa_autorise_le_pere_et_le_bebe_seulement():
+    import carrousel_peluches as cp
+    conf = cp.PRODUITS["doudou-plat-lapin"]
+    papa = next(s for s in conf["slides"] if s[2] == cp.PAPA)
+    texte = cp.consigne(conf, papa)
+    assert "father" in texte and "baby" in texte and "no woman" in texte.lower(), texte
+    assert "No people in frame" not in texte
+    nu = next(s for s in conf["slides"] if s[2] != cp.PAPA)
+    assert "No people in frame" in cp.consigne(conf, nu)
+
+
+def test_galeries_bebe_alignees_sur_les_slides():
+    import re
+    import carrousel_peluches as cp
+    for cle in BEBE:
+        g = cp.GALERIES[cle]
+        assert [f for f, _ in g["ordre"]] == [s[1] for s in cp.PRODUITS[cle]["slides"]], cle
+        for _, alt in g["ordre"]:
+            assert "—" not in alt and not re.search(r"\b\d+\s*(mois|ans)\b|\blit\b", alt), (cle, alt)
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
