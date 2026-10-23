@@ -18,6 +18,7 @@ FICHE = {"id": "P", "status": "ACTIVE",
 
 def test_repere_la_photo_aliexpress():
     assert pf.est_fournisseur("https://cdn.shopify.com/s/files/1/x/files/Sd0f286eac91c41698f1710b3f416d6a9s.webp?v=1")
+    assert pf.est_fournisseur("https://cdn.shopify.com/s/files/1/x/files/H5c0f0cf99dfd45af8211f5d9850a0376b.webp?v=1")
     assert not pf.est_fournisseur("https://cdn.shopify.com/s/files/1/x/files/chat-noir-rond-07-synthese_d3bde8a0.png")
 
 
@@ -29,6 +30,14 @@ def test_plan_variante_vers_couverture_puis_detache():
 def test_fiche_propre_rien_a_faire():
     propre = dict(FICHE, media={"nodes": FICHE["media"]["nodes"][:2]}, variants={"nodes": []})
     assert pf.plan(propre) is None
+
+
+def test_photo_propre_a_chaque_variante_est_gardee():
+    # imprimés ou coloris : chaque variante a SA photo, la remplacer par la couverture fausserait le choix
+    coloris = dict(FICHE, media={"nodes": FICHE["media"]["nodes"] + [_img("M4", "Sa0f286eac91c41698f1710b3f416d6a9s.webp")]},
+                   variants={"nodes": [{"id": "V1", "media": {"nodes": [{"id": "M3"}]}},
+                                       {"id": "V2", "media": {"nodes": [{"id": "M4"}]}}]})
+    assert pf.plan(coloris) is None
 
 
 def test_refuse_une_fiche_sans_autre_photo():

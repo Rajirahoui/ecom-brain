@@ -1,6 +1,6 @@
 """Retire les photos AliExpress restées en fin de carrousel sur les fiches en ligne (Raji, 22/10).
 
-Une photo fournisseur se reconnaît à son nom de CDN AliExpress (S + 32 hex). Souvent elle est aussi
+Une photo fournisseur se reconnaît à son nom de CDN AliExpress (S ou H + 32 hex). Souvent elle est aussi
 l'image d'une variante : la variante passe d'abord sur la couverture, puis la photo est détachée de
 la fiche (referencesToRemove : elle reste dans Fichiers). Fiches ACTIVE seulement ; les brouillons
 n'ont que des photos fournisseur et ne sont pas en ligne.
@@ -16,7 +16,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ICI))
 
-FOURNISSEUR = re.compile(r"/S[0-9a-f]{32}[A-Za-z0-9]?\.(webp|jpe?g|png)(\?|$)")
+FOURNISSEUR = re.compile(r"/[SH][0-9a-f]{32}[A-Za-z0-9]?\.(webp|jpe?g|png)(\?|$)")
 
 Q = """query($c: String) { products(first: 50, after: $c, query: "status:active") { pageInfo { hasNextPage endCursor }
   nodes { id handle status media(first: 50) { nodes { id ... on MediaImage { image { url } } } }
@@ -32,6 +32,9 @@ def plan(fiche):
     medias = fiche["media"]["nodes"]
     retirer = [m["id"] for m in medias if est_fournisseur((m.get("image") or {}).get("url"))]
     if not retirer:
+        return None
+    # une photo fournisseur par variante = imprimés ou coloris : c'est la seule vue du choix, on la garde
+    if len({m["id"] for v in fiche["variants"]["nodes"] for m in v["media"]["nodes"] if m["id"] in retirer}) > 1:
         return None
     gardees = [m["id"] for m in medias if m["id"] not in retirer]
     if not gardees:
