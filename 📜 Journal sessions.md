@@ -8,6 +8,16 @@ updated: 2026-10-05
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-22 → 23] : Calinuage, Épuisé expliqué, livraison réalignée, 40 fiches bébé et peluches en DRAFT
+
+- **« Épuisé » sur 12 fiches** : l'expédition de la boutique est passée sous Marchés, et l'emplacement DSERS n'était origine d'aucune option du marché France. Ajouté par `marketUpdate`, vérifié par la Storefront API. Le profil d'expédition classique n'est plus lu.
+- **Livraison** : la caisse facturait 7,99 € sous 65 € alors que le site disait « offerte » (le script du 22/10 écrivait dans l'ancien profil). Standard à 0 € sans seuil, Express désactivé, vérifié par un vrai panier.
+- **Bébé (validé par Raji)** : doudou plat lapin 19,90, oie au prénom 29,90, couverture doudou 34,90 (5 animaux), plaid tricoté 39,90 (5 couleurs), lange oursons 24,90. Grammaire de carrousel bébé : papa et bébé sur le tapis, jamais au lit.
+- **Peluches (validées par Raji)** : girafe, 9 dinosaures, tortue, hérisson ; plus oie 50 cm (7), ours bouclé (2), singe (4), avocat, ours cœur. 15 carrousels de 7 images, relus et posés.
+- **Archivés** : Pochita, Barbapapa (licences), tortue réaliste (copie Jellycat), jungle (style NICI), poulet (Stardew Valley), étoile LED.
+- **Coffret décidé** : peluche + doudou plat lapin + lange, trois articles avec remise auto de 15 % sur doudou et lange. Pas encore construit.
+- **Prochaine étape** : mapper les 25 fiches neuves dans DSERS (`Niches/doudou-peluche/DSERS, fiches du 23-10 à relier.md`), carrousels des fiches déclinées, champ prénom de l'oie, coffret, puis GO de Raji.
+
 ## [2026-10-15] : Flora résilié, lancement de l'organique TikTok et Insta, 14 carrousels prêts
 
 - **Flora Starter résilié par Raji**, actif jusqu'au 10/11, solde de 15,89 $ à dépenser avant (environ 22 plans Kling de 5 s).
