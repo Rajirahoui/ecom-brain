@@ -172,6 +172,15 @@ def test_scission_bebe_reste_en_brouillon_et_hors_ligne():
     assert not [q for q, _ in appels if "publishablePublish" in q]
 
 
+def test_carrousels_peluches_23_alignes_et_references_presentes():
+    import carrousel_peluches as cp
+    for cle in ("girafe", "dino-pastel", "dino-doux", "tortue", "herisson"):
+        g, p = cp.GALERIES[cle], cp.PRODUITS[cle]
+        assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]] and len(g["ordre"]) == 7, cle
+        assert all((cp.REFS / l).exists() for l in p["locks"]), cle
+        assert all("—" not in a for _, a in g["ordre"]), cle
+
+
 def test_doublon_de_slide_detecte():
     """Le 23/10, la slide 03 a été tirée identique octet pour octet à la 02 : on doit le voir."""
     import tempfile

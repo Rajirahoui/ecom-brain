@@ -996,3 +996,133 @@ if __name__ == "__main__":
         generer(sys.argv[2], sys.argv[3:] or None)
     else:
         sys.exit(__doc__)
+
+
+# --- Peluches du 23/10 (E2 a E6) : grammaire peluche (enfant, lit, comme les fiches en ligne) ---------
+SERIES_NOUV = {
+    "girafe": dict(
+        dossier="girafe", fiche="16108589351243",
+        locks=["girafe/produit/face.jpg", "girafe/produit/profil.jpg"],
+        decrit=("a standing giraffe plush, 30 cm tall: cream fabric covered with irregular orange brown patches, "
+                "a cream muzzle with a small embroidered smile and two pink nostrils, big round eyes with white "
+                "and black embroidery, two small brown horns, cream ears, a short dark brown mane, four dark "
+                "brown hooves, a small tail with a brown tuft"),
+        image3="Image 3 = the same giraffe seen from the side, for its body and tail only.",
+        couverture="The giraffe plush standing on the fluffy cream rug, three quarter front view at its eye level.",
+        calin="hugs the giraffe plush against his cheek with both arms, its long neck resting on his shoulder",
+        titres=("Sa girafe à lui.", "Toute tachetée, toute douce."),
+        vie="The giraffe plush standing on a child's bed among pale blue pillows, morning light.",
+        detail="Close-up of the giraffe plush's head: the big embroidered eyes, the horns and the mane.",
+        annotations=(("Grands yeux brodés", "an eye"), ("Petite crinière", "the mane")),
+        nu="The giraffe plush standing on a white shelf next to two picture books with plain covers, soft light.",
+        taille="Side view of the giraffe plush standing on a white bedside table. Draw one thin deep blue #3D6A8E "
+               "vertical dimension line with small end ticks from the table to the top of its horns, and engrave "
+               "the label \"30 cm\" beside it in the same soft serif, about 7% of the image height. Nothing else written.",
+        synthese="The giraffe plush standing on the cream rug, front view.",
+        bandeau=("Toute tachetée", "20 ou 30 cm"),
+        alts=["Peluche girafe tachetée debout sur un tapis crème", "Un petit garçon serre la peluche girafe contre sa joue",
+              "Peluche girafe debout sur un lit d'enfant", "Gros plan sur les grands yeux brodés et la crinière de la girafe",
+              "Peluche girafe sur une étagère, à côté de livres", "Peluche girafe de 30 cm de haut",
+              "Peluche girafe : livraison offerte, retours 14 jours, toute tachetée, 20 ou 30 cm"]),
+
+    "dino-pastel": dict(
+        dossier="dino-pastel", fiche="16108589384011",
+        locks=["dino-pastel/produit/triceratops.jpg"],
+        decrit=("a round triceratops plush, 30 cm long: soft pastel turquoise fabric, a pale cream belly, a big "
+                "frill behind the head, three short cream horns, small round black eyes, grey round spots on the "
+                "back, short stubby legs"),
+        image3="",
+        couverture="The turquoise triceratops plush standing on the fluffy cream rug, three quarter front view at its eye level.",
+        calin="hugs the turquoise triceratops plush against his chest with both arms, laughing",
+        titres=("Son dinosaure préféré.", "Tout rond, tout doux."),
+        vie="The turquoise triceratops plush on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the triceratops plush's head: the frill, the three cream horns and the small eyes.",
+        annotations=(("Trois petites cornes", "a horn"), ("Ventre tout rond", "the belly")),
+        nu="The turquoise triceratops plush standing on the cream rug next to a white play tent, soft light.",
+        taille="Side view of the triceratops plush on a white bed. Draw one thin deep blue #3D6A8E horizontal "
+               "dimension line with small end ticks from its nose to the end of its tail, and engrave the label "
+               "\"30 cm\" centred just below the line, same soft serif, about 7% of the image height. Nothing else written.",
+        synthese="The turquoise triceratops plush standing on the cream rug, three quarter view.",
+        bandeau=("Couleurs pastel", "30 ou 50 cm"),
+        alts=["Peluche tricératops turquoise toute ronde sur un tapis crème", "Un petit garçon serre la peluche tricératops turquoise en riant",
+              "Peluche tricératops turquoise sur un lit d'enfant", "Gros plan sur les cornes et la collerette du tricératops turquoise",
+              "Peluche tricératops turquoise devant une tente de jeu", "Peluche tricératops turquoise de 30 cm de long",
+              "Peluche tricératops turquoise : livraison offerte, retours 14 jours, couleurs pastel, 30 ou 50 cm"]),
+
+    "dino-doux": dict(
+        dossier="dino-doux", fiche="16108589416779",
+        locks=["dino-doux/produit/triceratops.jpg", "dino-doux/produit/famille.jpg"],
+        decrit=("a fluffy triceratops plush, 30 cm long: long soft fur in bright grass green, a pale lime belly, a "
+                "large frill behind the head, three small horns, small black bead eyes, and a short word embroidered "
+                "in darker green thread on its side (keep this embroidery exactly as it is, do not change its letters)"),
+        image3=("Image 3 = the same series of fluffy dinosaurs (stegosaurus, brachiosaurus, T-rex): use it ONLY when "
+                "the scene asks for several of them, and keep each one exactly as shown; ignore any printed text."),
+        couverture="The green triceratops plush standing on the fluffy cream rug, three quarter front view at its eye level.",
+        calin="hugs the fluffy green triceratops plush against his cheek with both arms",
+        titres=("Doux comme un nuage.", "Le copain des histoires."),
+        vie="The green triceratops plush on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the triceratops plush's long soft fur and its frill.",
+        annotations=(("Poil long et doux", "the fur of the back"), ("Petites cornes", "a horn")),
+        nu="The four fluffy dinosaurs of image 3 standing side by side on a white shelf, soft light.",
+        taille="Side view of the green triceratops plush on a white bed. Draw one thin deep blue #3D6A8E horizontal "
+               "dimension line with small end ticks from its nose to the end of its tail, and engrave the label "
+               "\"30 cm\" centred just below the line, same soft serif, about 7% of the image height. Nothing else written.",
+        synthese="The four fluffy dinosaurs of image 3 standing on the cream rug, front view.",
+        bandeau=("Poil long et doux", "30 cm"),
+        alts=["Peluche tricératops vert tout doux sur un tapis crème", "Un petit garçon serre contre sa joue la peluche tricératops vert",
+              "Peluche tricératops vert sur un lit d'enfant", "Gros plan sur le poil long et la collerette du tricératops vert",
+              "Quatre peluches dinosaures toutes douces sur une étagère", "Peluche tricératops vert de 30 cm de long",
+              "Peluches dinosaures tout doux : livraison offerte, retours 14 jours, poil long et doux, 30 cm"]),
+
+    "tortue": dict(
+        dossier="tortue", fiche="16108589285707",
+        locks=["tortue/produit/fond-blanc.jpg", "tortue/produit/tapis.jpg"],
+        decrit=("a sea turtle plush: bright green soft fabric, a round head with big shiny black eyes, a domed shell "
+                "patterned with dark green and light green scutes, four long flat flippers"),
+        image3="Image 3 = the same turtle lying on a rug, for its shell pattern only.",
+        couverture="The sea turtle plush lying on the fluffy cream rug, three quarter front view at its eye level.",
+        calin="holds the sea turtle plush up in front of him with both hands, smiling at it",
+        titres=("Elle arrive de l'océan.", "Le soir, elle veille."),
+        vie="The sea turtle plush lying on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the sea turtle plush's head and the pattern of its shell.",
+        annotations=(("Carapace à motifs", "the shell"), ("Grandes nageoires", "a flipper")),
+        nu="The sea turtle plush lying on a white shelf next to two picture books with plain covers, soft light.",
+        taille="The sea turtle plush lying on a white table, seen from slightly above, plenty of calm space around.",
+        t_taille="En 22 cm ou 28 cm.",
+        synthese="The sea turtle plush lying on the cream rug, front view.",
+        bandeau=("Carapace à motifs", "22 ou 28 cm"),
+        alts=["Peluche tortue de mer verte sur un tapis crème", "Un petit garçon tient la peluche tortue de mer devant lui",
+              "Peluche tortue de mer sur un lit d'enfant", "Gros plan sur la tête et la carapace de la peluche tortue",
+              "Peluche tortue de mer sur une étagère, à côté de livres", "Peluche tortue de mer, en 22 ou 28 cm",
+              "Peluche tortue de mer : livraison offerte, retours 14 jours, carapace à motifs, 22 ou 28 cm"]),
+
+    "herisson": dict(
+        dossier="herisson", fiche="16108589252939",
+        locks=["herisson/produit/face.jpg"],
+        decrit=("a sitting hedgehog plush: a soft beige face, belly and paws, small round pink lined ears, small black "
+                "bead eyes, a black nose, its back and head covered with long fluffy grey brown fur imitating "
+                "spines, front paws held forward, feet stretched out"),
+        image3="",
+        couverture="The hedgehog plush sitting on the fluffy cream rug, front view at its eye level.",
+        calin="holds the hedgehog plush against his cheek with both hands, eyes closed",
+        titres=("Il ne pique pas.", "Le petit gardien du soir."),
+        vie="The hedgehog plush sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the hedgehog plush showing its long fluffy back fur and its beige face.",
+        annotations=(("Piquants tout doux", "the back fur"), ("Petites oreilles", "an ear")),
+        nu="The hedgehog plush sitting on a white shelf next to two picture books with plain covers, soft light.",
+        taille="The hedgehog plush sitting on a white bedside table next to a plain white mug for scale, front view.",
+        t_taille="De 11 à 22 cm.",
+        synthese="The hedgehog plush sitting on the cream rug, front view.",
+        bandeau=("Piquants tout doux", "11 à 22 cm"),
+        alts=["Peluche hérisson assis sur un tapis crème", "Un petit garçon serre la peluche hérisson contre sa joue",
+              "Peluche hérisson assis sur un lit d'enfant", "Gros plan sur les piquants tout doux de la peluche hérisson",
+              "Peluche hérisson sur une étagère, à côté de livres", "Peluche hérisson, de 11 à 22 cm",
+              "Peluche hérisson : livraison offerte, retours 14 jours, piquants tout doux, 11 à 22 cm"]),
+}
+
+for _cle, _d in SERIES_NOUV.items():
+    PRODUITS[_cle] = serie(_d)
+    if not _d["image3"]:
+        PRODUITS[_cle]["image3"] = None
+    GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": True,
+                      "ordre": list(zip([s[1] for s in PRODUITS[_cle]["slides"]], _d["alts"]))}
