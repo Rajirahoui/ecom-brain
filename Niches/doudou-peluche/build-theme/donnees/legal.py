@@ -90,10 +90,16 @@ def remplacer(texte, paires):
     return texte
 
 
+def titres_avales(texte):
+    """La source fond « 5-1 . Passation de la commande » et sa première phrase dans un seul titre (23/10)."""
+    import re
+    return re.sub(r"<h2>(\d+-\d+ \. [^<]*?la commande) ([A-ZÉ][^<]*)</h2>", r"<h2>\1</h2>\n<p>\2</p>", texte)
+
+
 def _global(texte):
     for avant, apres in GLOBAL:
         texte = texte.replace(avant, apres)
-    return texte
+    return titres_avales(texte)
 
 
 def textes():

@@ -185,6 +185,15 @@ def test_upsert_refuse_un_live_ecrit_ailleurs():
     assert upsert.verdict('{"a": 1}', '/* auto */\n{"a": 2}', '{"a": 2}') == "pousser"
 
 
+def test_titres_cgv_n_avalent_pas_leur_paragraphe():
+    """23/10 : « 5-1 . Passation de la commande Il appartient... » s'affichait tout entier en titre."""
+    import re
+    t = legal.textes()["TERMS_OF_SERVICE"]
+    longs = [h for h in re.findall(r"<h[1-6]>(.*?)</h[1-6]>", t) if len(h) > 70]
+    assert not longs, longs
+    assert "<h2>5-1 . Passation de la commande</h2>" in t and "<p>Il appartient au Client" in t
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

@@ -28,10 +28,7 @@
   </div>
 
   <div style="display: flex; flex-direction: column; gap: 20px">
-    {%- if m.tous_ages.value or m.certificat_reference != blank -%}
-      <span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px">{% if m.tous_ages.value %}Dès la naissance{% endif %}{% if m.tous_ages.value and m.certificat_reference != blank %} · {% endif %}{% if m.certificat_reference != blank %}Norme CE et EN 71{% endif %}</span>
-    {%- endif -%}
-    <h1 class="serif title" style="font-size: 44px; line-height: 1.08; margin: 0; font-weight: 600">{{ product.title | escape }}</h1>
+    <h1 class="serif clp-titre" style="line-height: 1.12; margin: 0; font-weight: 600">{{ product.title | escape | replace: ' cm', '&nbsp;cm' | replace: ' x ', '&nbsp;x&nbsp;' }}</h1>
     <p style="margin: 0; font-size: 18px">{{ section.settings.accroche | escape }}</p>
     <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif" style="font-size: 32px; font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
     {%- if m.trait != blank -%}
@@ -77,8 +74,8 @@
 
     <div style="background: #FFF7E8; border: 2px solid #F2C14E; border-radius: 18px; padding: 14px 18px; font-size: 14px; line-height: 1.5"><strong>Brodé pour votre enfant :</strong> ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.</div>
 
-    {%- if m.tous_ages.value or m.fabricant != blank or settings.responsable_ue != blank or m.reference_modele != blank -%}
-    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px">{% if m.tous_ages.value %}<strong>Attention :</strong> dès la naissance.{% endif %}{% if m.fabricant != blank %} <strong>Fabricant :</strong> {{ m.fabricant.value | escape }}.{% endif %}{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
+    {%- if m.avertissement != blank or m.fabricant != blank or settings.responsable_ue != blank or m.reference_modele != blank -%}
+    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px">{% if m.avertissement != blank %}<strong>Attention :</strong> {{ m.avertissement.value | escape }}{% endif %}{% if m.fabricant != blank %} <strong>Fabricant :</strong> {{ m.fabricant.value | escape }}.{% endif %}{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
     {%- endif -%}
 
     <form id="{{ formulaire }}" method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; flex-direction: column">
@@ -97,6 +94,12 @@
 </section>
 
 {% render 'cl-jsonld-produit', produit: product %}
+
+<style>
+  /* Même titre que la fiche standard (32 px, 24 px sur téléphone) : les titres des pages par coloris sont longs (23/10). */
+  .clp-titre{font-size:32px}
+  @media (max-width:820px){.clp-titre{font-size:24px}}
+</style>
 
 {% schema %}
 {

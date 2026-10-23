@@ -23,13 +23,11 @@
     {%- endif -%}
     {%- if perso -%}
       <span style="position: absolute; top: 12px; left: 12px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; color: #3D6A8E">Brodé au prénom</span>
-    {%- elsif m.tous_ages.value -%}
-      <span style="position: absolute; top: 12px; left: 12px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; color: #3D6A8E">Dès la naissance</span>
     {%- endif -%}
   </a>
   <div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start">
     <div style="display: flex; flex-direction: column; min-width: 0">
-      <a href="{{ produit.url }}"><strong style="font-size: 16px; line-height: 1.3">{{ produit.title | escape }}</strong></a>
+      <a href="{{ produit.url }}"><strong style="font-size: 16px; line-height: 1.3">{{ produit.title | escape | replace: ' cm', '&nbsp;cm' | replace: ' x ', '&nbsp;x&nbsp;' }}</strong></a>
       {%- if m.trait != blank -%}<span class="trait" style="font-size: 13px">{{ m.trait.value | escape }}</span>{%- endif -%}
       {%- if coloris != blank -%}<span style="font-size: 13px; opacity: .75">{{ coloris }}</span>{%- endif -%}
       <span style="font-weight: 800">{% if produit.price_varies %}Dès {% endif %}{{ produit.price_min | money }}</span>

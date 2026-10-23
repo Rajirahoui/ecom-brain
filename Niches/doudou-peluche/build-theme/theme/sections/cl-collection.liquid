@@ -76,7 +76,11 @@
 
 {%- paginate collection.products by 24 -%}
   {%- liquid
-    if collection.handle contains 'doudou'
+    if collection.handle == 'plaid-bebe'
+      assign mot = 'plaid'
+    elsif collection.handle == 'lange-bebe'
+      assign mot = 'lange'
+    elsif collection.handle contains 'doudou'
       assign mot = 'doudou'
     elsif collection.handle contains 'cadeau' or collection.handle contains 'coffret'
       assign mot = 'cadeau'
@@ -190,7 +194,7 @@
       <div style="display: flex; flex-direction: column">
         {%- if collection.metafields.cal.seo_h2 != blank -%}<h2 class="serif h2" style="font-weight: 600; font-size: 32px; margin-bottom: 16px">{{ collection.metafields.cal.seo_h2.value | escape }}</h2>{%- endif -%}
         {%- if m.seo_texte != blank -%}<div class="cl-texte-seo">{{ m.seo_texte | metafield_tag }}</div>{%- endif -%}
-        <p style="margin: 6px 0 10px; font-weight: 800; font-size: 15px">À découvrir aussi</p>
+        <p style="margin: 6px 0 10px; font-weight: 800; font-size: 15px">Nos univers</p>
         <nav class="chiprow" aria-label="Collections liées">
           {%- for o in onglets -%}
             {%- assign op = o | split: '::' -%}

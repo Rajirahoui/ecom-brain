@@ -36,7 +36,7 @@
   {% render 'cl-galerie', produit: product, animal: m.animal.value, forme: forme %}
 
   <div style="display: flex; flex-direction: column; gap: 22px">
-    <h1 class="serif clp-titre" style="line-height: 1.12; margin: 0; font-weight: 600">{{ product.title | escape }}</h1>
+    <h1 class="serif clp-titre" style="line-height: 1.12; margin: 0; font-weight: 600">{{ product.title | escape | replace: ' cm', '&nbsp;cm' | replace: ' x ', '&nbsp;x&nbsp;' }}</h1>
     <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif clp-prix" style="font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
 
     {%- if m.accroche != blank -%}
@@ -115,7 +115,7 @@
 
     {% render 'cl-accordeons-produit', produit: product, perso: false %}
     {%- if m.collection != blank -%}
-      <a href="{{ m.collection.value.url }}" style="font-weight: 800; color: #3D6A8E">Voir toutes nos {{ m.collection.value.title | split: ',' | first | split: ' :' | first | downcase | escape }} →</a>
+      <a href="{{ m.collection.value.url }}" style="font-weight: 800; color: #3D6A8E">Voir la collection {{ m.collection.value.title | split: ',' | first | split: ' :' | first | escape }} →</a>
     {%- endif -%}
   </div>
 </section>
