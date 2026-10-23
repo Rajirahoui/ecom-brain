@@ -22,6 +22,9 @@
         {%- endif -%}
       </div>
     {%- endfor -%}
-    {{ carte }}
+    {%- if carte != blank -%}
+      {%- comment -%} 6 colonnes et plus : la carte aurait une 7e case trop étroite (163 px), elle prend sa ligne sur deux colonnes (23/10). {%- endcomment -%}
+      {%- if link.links.size >= 6 -%}<div style="grid-column: 1 / span 2; min-width: 0">{{ carte }}</div>{%- else -%}{{ carte }}{%- endif -%}
+    {%- endif -%}
   </div>
 </div>

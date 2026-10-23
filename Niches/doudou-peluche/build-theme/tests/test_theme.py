@@ -264,6 +264,12 @@ def test_doudou_brode_jamais_au_panier_sans_prenom_ni_promesse_de_retour():
     assert re.search(r'name="properties\[Prénom\]"[^>]*pattern="', prod)
 
 
+def test_carte_trio_du_mega_menu_jamais_dans_une_colonne_trop_etroite():
+    """23/10 soir : 6 familles de peluches = 6 colonnes, la carte tombait dans une 7e case de 163 px et se coupait."""
+    mega = (THEME / "snippets/cl-mega-menu.liquid").read_text()
+    assert "link.links.size >= 6" in mega and "grid-column: 1 / span 2" in mega
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
