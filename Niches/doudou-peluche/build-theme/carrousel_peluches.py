@@ -716,8 +716,9 @@ def serie_bebe(d):
              "awake, in daylight. " + d["papa"] + " The product is clearly visible. Candid family photo feeling."),
             ("03", "03-vie.png", "cal-chambre.jpg", t_vie, d["vie"] + " Product on the lower two thirds of the image."),
             ("04", "04-detail.png", "cal-age-0-12.jpg", None,
-             d["detail"] + " A true close-up, seen from an angle. " + _annot(*d["annotations"])),
-            ("05", "05-scene.png", "cal-age-1-3.jpg", None, d["nu"]),
+             d["detail"] + " The product lies on the fluffy cream rug, nowhere near a bed or a crib. A true "
+             "close-up, seen from an angle. " + _annot(*d["annotations"])),
+            ("05", "05-scene.png", "cal-age-1-3.jpg", None, d["nu"] + " No toy other than the product."),
             ("06", "06-taille.png", "cal-chambre.jpg", None, d["taille"] + " Nothing else in front of it."),
             ("07", "07-synthese.png", "cal-chambre.jpg", None,
              d["synthese"] + " On the upper two thirds of the image. " + _bandeau(*d["bandeau"])),
