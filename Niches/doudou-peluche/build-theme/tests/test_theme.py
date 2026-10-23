@@ -68,13 +68,18 @@ def test_title_sans_double_marque():
     s = (THEME / "snippets/cl-meta.liquid").read_text()
     assert "page_title contains ' | '" in s
 
-COPY_ACCUEIL = ["Le tout premier ami de votre enfant.",
-                "Des doudous tout doux, choisis un par un, avec leur preuve de sécurité écrite sur chaque fiche.",
-                "Un doudou pour chaque étape", "Les doudous qu'on serre fort",
-                "Un pour la maison, son jumeau pour la crèche", "Le coffret naissance, prêt à offrir",
-                "Chaque doudou porte sa preuve"]
+# Copy validée par Raji le 20/10 : peluches cadeau, émotion, plus aucune preuve de sécurité affichée.
+COPY_ACCUEIL = ["Le câlin qui fait fondre son cœur.",
+                "Des peluches si douces qu'on ne peut plus les lâcher.",
+                "Une peluche pour chaque câlin", "Les peluches qu'on serre fort",
+                "Le coffret naissance, prêt à offrir", "Choisies pour l'envie de les serrer fort"]
 SECTIONS_ACCUEIL = ["cl-castelet", "cl-garanties", "cl-moments", "cl-une", "cl-double", "cl-coffret",
                     "cl-preuves", "cl-guides", "cl-faq"]
+
+def test_accueil_sans_certificat_ni_age():
+    tout = (THEME / "templates/index.json").read_text() + "".join(
+        (THEME / f"sections/{n}.liquid").read_text() for n in SECTIONS_ACCUEIL if (THEME / f"sections/{n}.liquid").exists())
+    assert not re.search(r"certific|EN 71|dès la naissance|testés? pour tous", tout, re.I)
 
 def test_copy_accueil_reprise():
     tout = (THEME / "templates/index.json").read_text() + "".join(
@@ -93,7 +98,9 @@ def test_fiche_affiche_fabricant_avant_achat():
     s = (THEME / "sections/cl-produit.liquid").read_text()
     i_fab = s.find("cal.fabricant"); i_btn = s.find("data-cl-ajout")
     assert 0 <= i_fab < i_btn, (i_fab, i_btn)
-    assert "Attention" in s and "dès la naissance" in s.lower()
+    i_avert = s.find("m.avertissement")
+    assert 0 <= i_avert < i_btn, "avertissement légal après le bouton"
+    assert not re.search(r"certific|EN 71|dès la naissance", s, re.I)
 
 def test_perso_proprietes_et_mention_L221_28():
     s = (THEME / "sections/cl-produit-perso.liquid").read_text()
@@ -112,7 +119,7 @@ def test_jsonld_sans_avis():
 def test_accordeons_masques_si_vides():
     """Chaque accordéon de métachamp est conditionné : jamais de section vide ni de crochet au client."""
     s = (THEME / "snippets/cl-accordeons-produit.liquid").read_text()
-    for k in ("certificat_reference", "matiere", "entretien", "fabricant"):
+    for k in ("matiere", "entretien", "fabricant"):
         assert re.search(r"if [^%]*" + k + r"[^%]*!= blank", s), k
     assert "[" not in re.sub(r"\{%.*?%\}|\{\{.*?\}\}", "", s, flags=re.S)
 
@@ -170,12 +177,15 @@ def test_prenom_ne_casse_pas_les_touches_mortes():
     assert re.search(r"properties\[.*?trim\(\)", js, flags=re.S), "le prénom doit être nettoyé de ses espaces au moment de l'ajout"
 
 def test_age_et_fabricant_seulement_si_renseignes():
-    """I-2 : « dès la naissance » et « indiqués ci-dessous » ne s'affichent que si la donnée existe."""
-    for f in ("sections/cl-produit.liquid", "sections/cl-produit-perso.liquid"):
+    """I-2 : l'encart « Attention » et « indiqués ci-dessous » ne s'affichent que si la donnée existe."""
+    s = (THEME / "sections/cl-produit.liquid").read_text()
+    avant = s[:s.find("<strong>Attention :</strong>")]
+    assert avant.rfind("m.avertissement != blank") > avant.rfind("endif"), "cl-produit"
+    for f in ("sections/cl-produit-perso.liquid",):
         s = (THEME / f).read_text()
         i = s.find("<strong>Attention :</strong>")
         avant = s[:i]
-        assert avant.rfind("tous_ages") > avant.rfind("endif"), f
+        assert avant.rfind("m.avertissement != blank") > avant.rfind("endif"), f
     s = (THEME / "sections/cl-produit.liquid").read_text()
     i = s.find("indiqués ci-dessous")
     assert i == -1 or s[:i].rfind("fabricant != blank") > s[:i].rfind("endif"), "phrase « ci-dessous » sans fabricant"
@@ -199,12 +209,38 @@ def test_un_mega_menu_par_entree_a_enfants():
         assert "sous_link.links" in f, f"{nom} : 3e niveau non rendu"
     assert "querySelectorAll('[data-cl=\"mega\"]')" in js or "toutes('[data-cl=\"mega\"]')" in js
 
-def test_apercu_lit_le_menu_complet():
+def test_fil_ariane_masque_sur_telephone_mais_jsonld_garde():
+    s = (THEME / "snippets/cl-fil-ariane.liquid").read_text()
+    assert 'class="cl-ariane"' in s and "BreadcrumbList" in s
+    css = (THEME / "assets/calinuage.css").read_text()
+    assert re.search(r"@media \(max-width:820px\)\{\.cl-ariane[^}]*display:none", css)
+
+def test_galerie_telephone_en_rail_plein_ecran():
+    """Raji, 21/10 : sur téléphone la photo touche les bords et le haut, rail à balayer + compteur 1 / N."""
+    g = (THEME / "snippets/cl-galerie.liquid").read_text()
+    assert 'class="cl-compteur"' in g and 'data-cl="galerie-compteur"' in g and "images.size > 1" in g
+    css = (THEME / "assets/calinuage.css").read_text()
+    bloc = css[css.find("Galerie de fiche sur telephone"):]
+    for attendu in ("scroll-snap-type:x mandatory", "margin:0 -20px", "border-radius:0", "padding-top:0 !important", "top:auto !important", ".wrap:has(+ .pdp > [data-cl=\"galerie\"]){display:none}",
+                    "justify-content:flex-start !important", ".thumbs{display:none}"):
+        assert attendu in bloc, attendu
+    js = (THEME / "assets/calinuage.js").read_text()
+    assert "scrollTo" in js and "'scroll'" in js
+
+def test_fiche_lie_ses_soeurs_par_de_vrais_liens():
+    s = (THEME / "sections/cl-produit.liquid").read_text()
+    i = s.find("m.fratrie != blank")
+    assert 0 <= i < s.find("render 'cl-options'"), "pastilles de fratrie avant les options"
+    assert '<a href="{{ s.url }}"' in s and 'aria-current="page"' in s
+
+def test_theme_live_lit_les_menus_publics():
+    """Thème publié (20/10) : header et pied lisent les menus élagués, jamais le menu complet d'aperçu.
+    Thème v3 (23/10) : l'en-tête lit menu-v2, l'arbre élagué sans collection vide."""
     import json
     g = json.loads((THEME / "sections/header-group.json").read_text())
-    assert g["sections"]["entete"]["settings"]["menu"] == "menu-apercu"
+    assert g["sections"]["entete"]["settings"]["menu"] == "menu-v2"
     f = json.loads((THEME / "sections/footer-group.json").read_text())
-    assert f["sections"]["pied"]["settings"]["menu"] == "pied-apercu"
+    assert f["sections"]["pied"]["settings"]["menu"] == "footer"
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

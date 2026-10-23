@@ -21,20 +21,14 @@
   endfor
 
   comment
-    Onglets : enfants des liens de niveau 1 du menu principal qui pointent une collection, sans doublon.
+    Onglets : liens de niveau 1 du menu principal qui pointent une collection (Peluches, Doudous, Cadeau).
+    Le niveau 2 est fait de titres de colonnes (« Forêt ») qui pointent la collection parente : 22/10.
   endcomment
-  assign vus = '|'
   assign onglets = ''
   for link in linklists['main-menu'].links
-    for sous_link in link.links
-      assign cle = '|' | append: sous_link.url | append: '|'
-      if sous_link.url contains '/collections/'
-        unless vus contains cle
-          assign vus = vus | append: sous_link.url | append: '|'
-          assign onglets = onglets | append: sous_link.url | append: '::' | append: sous_link.title | append: '%%'
-        endunless
-      endif
-    endfor
+    if link.url contains '/collections/'
+      assign onglets = onglets | append: link.url | append: '::' | append: link.title | append: '%%'
+    endif
   endfor
   assign onglets = onglets | split: '%%'
 -%}
@@ -49,6 +43,18 @@
   </div>
   {% render 'cl-bord-nuage', couleur: '#FBF8F2' %}
 </section>
+
+{%- if m.enfants != blank -%}
+  {%- comment -%} Déroulant fermé (Raji, 22/10 : les pastilles prenaient tout l'écran mobile) ; les liens restent dans le DOM pour Google. {%- endcomment -%}
+  <nav class="wrap" aria-label="{{ m.enfants_titre | default: 'Sous-collections' | escape }}" style="padding-top: 32px">
+    <details class="cl-anim">
+      <summary><span class="serif" style="font-size: 22px; font-weight: 600">{{ m.enfants_titre | default: 'Sous-collections' | escape }}</span><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; color: #3D6A8E">{{ m.enfants.value.size }} choix<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></span></summary>
+      <div class="cl-anim-g">
+        {%- for c in m.enfants.value -%}<a href="{{ c.url }}">{{ c.title | split: ',' | first | split: ' :' | first | escape }}</a>{%- endfor -%}
+      </div>
+    </details>
+  </nav>
+{%- endif -%}
 
 {%- assign idees = section.blocks | where: 'type', 'idee' -%}
 {%- if collection.handle == section.settings.idees_collection and idees.size > 0 -%}
@@ -69,7 +75,16 @@
 {%- endif -%}
 
 {%- paginate collection.products by 24 -%}
-  {%- capture compte -%}{{ paginate.items }} {% if paginate.items > 1 %}doudous{% else %}doudou{% endif %}{%- endcapture -%}
+  {%- liquid
+    if collection.handle contains 'doudou'
+      assign mot = 'doudou'
+    elsif collection.handle contains 'cadeau' or collection.handle contains 'coffret'
+      assign mot = 'cadeau'
+    else
+      assign mot = 'peluche'
+    endif
+  -%}
+  {%- capture compte -%}{{ paginate.items }} {{ mot }}{% if paginate.items > 1 %}{% if mot == 'cadeau' %}x{% else %}s{% endif %}{% endif %}{%- endcapture -%}
   {%- capture liens_tri -%}
     {%- for t in tris -%}
       {%- assign tp = t | split: '|' -%}
@@ -105,8 +120,13 @@
           <strong class="serif" style="font-size: 26px; font-weight: 600">Aucun doudou pour ce choix</strong>
           <a class="btn" href="{{ collection.url }}" style="background: #3D6A8E; color: #ffffff">Voir tous les doudous</a>
         {%- else -%}
-          <strong class="serif" style="font-size: 26px; font-weight: 600">{% if collection.handle == 'coffret-naissance' %}Nos coffrets arrivent bientôt{% else %}Aucun doudou ici pour le moment{% endif %}</strong>
-          <a class="btn" href="{% if collection.handle == 'doudou' %}{{ routes.root_url }}{% else %}/collections/doudou{% endif %}" style="background: #3D6A8E; color: #ffffff">Voir tous les doudous</a>
+          {%- assign retour = m.parent.value -%}
+          <strong class="serif" style="font-size: 26px; font-weight: 600">{% if collection.handle == 'coffret-naissance' %}Nos coffrets arrivent bientôt{% else %}Elles arrivent bientôt{% endif %}</strong>
+          {%- if retour -%}
+            <a class="btn" href="{{ retour.url }}" style="background: #3D6A8E; color: #ffffff">Voir {{ retour.title | split: ',' | first | split: ' :' | first | downcase | escape }}</a>
+          {%- else -%}
+            <a class="btn" href="{{ collections['peluche'].url }}" style="background: #3D6A8E; color: #ffffff">Voir toutes les peluches</a>
+          {%- endif -%}
         {%- endif -%}
       </div>
     {%- else -%}
@@ -139,6 +159,30 @@
     </div>
   </div>
 {%- endpaginate -%}
+
+{%- comment -%} Maillage en boucle (Raji, 21/10) : parente, precedente, suivante, soeurs de la meme famille. {%- endcomment -%}
+{%- liquid
+  # Une boucle de deux collections donne la même en précédente et en suivante ; une collection vide ne se propose pas (23/10).
+  assign prec = nil
+  assign suiv = nil
+  if m.precedente != blank and m.precedente.value.products_count > 0
+    assign prec = m.precedente.value
+  endif
+  if m.suivante != blank and m.suivante.value.products_count > 0 and m.suivante.value.id != prec.id
+    assign suiv = m.suivante.value
+  endif
+-%}
+{%- if m.parent != blank or prec or suiv -%}
+  <nav class="wrap" aria-label="À découvrir aussi" style="padding-top: 40px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 14px">
+    <h2 class="serif h2" style="font-weight: 600; font-size: 28px; margin: 0">À découvrir aussi</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px">
+      {%- if prec -%}<a class="chip" href="{{ prec.url }}" rel="prev">← {{ prec.title | split: ',' | first | split: ' :' | first | escape }}</a>{%- endif -%}
+      {%- if suiv -%}<a class="chip" href="{{ suiv.url }}" rel="next">{{ suiv.title | split: ',' | first | split: ' :' | first | escape }} →</a>{%- endif -%}
+      {%- for c in m.soeurs.value -%}{%- if c.id != collection.id and c.id != prec.id and c.id != suiv.id and c.products_count > 0 -%}<a class="chip" href="{{ c.url }}">{{ c.title | split: ',' | first | split: ' :' | first | escape }}</a>{%- endif -%}{%- endfor -%}
+      {%- if m.parent != blank -%}<a class="chip" href="{{ m.parent.value.url }}" style="font-weight: 800">{{ m.parent.value.title | split: ',' | first | split: ' :' | first | escape }}</a>{%- endif -%}
+    </div>
+  </nav>
+{%- endif -%}
 
 {%- if collection.metafields.cal.seo_h2 != blank or collection.metafields.cal.faq != blank -%}
   <section class="wrap" style="padding-top: 48px; padding-bottom: 24px">
