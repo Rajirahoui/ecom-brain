@@ -219,7 +219,8 @@ def test_basculer_famille_pose_fratrie_apres_activation():
     fc.basculer_famille({}, "couverture-doudou", membres, transport=transport, familles=fb.FAMILLES_BEBE)
     ordre = [q for q, _ in appels]
     i = lambda mot: next(k for k, q in enumerate(ordre) if mot in q)
-    assert i("productVariantsBulkDelete") < i("metafieldsSet") < i("publishablePublish")
+    # revue finale 23/10 : pages neuves en ligne d'abord, fratrie ensuite, variantes retirées en dernier
+    assert i("publishablePublish") < i("metafieldsSet") < i("productVariantsBulkDelete")
     actives = [v["p"] for q, v in appels if "productUpdate" in q and v["p"].get("status") == "ACTIVE"]
     assert [a["id"] for a in actives] == ["gid://shopify/Product/2"]
     supprimees = next(v for q, v in appels if "productVariantsBulkDelete" in q)
@@ -247,6 +248,9 @@ def test_familles_doudou_plat_et_oie_conformes():
                 assert v.lower() in f[champ].lower(), (champ, v, f[champ])
             assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (v, len(f["seo_titre"]), len(f["seo_desc"]))
             assert re.fullmatch(r"[a-z0-9-]+", f["handle"]) and "nuds" not in f["handle"], f["handle"]
+            # revue finale 23/10 : « une gaze gris uni », « gaze semé de... » : la gaze est féminine
+            assert not re.search(r"\bgaze(?: de coton)? (semé|couvert|imprimé|gris|blanc|kaki uni|rose semé|rose poudré uni|"
+                                 r"brique uni|bleu uni|crème uni|moutarde imprimé|vert d'eau semé|vert sapin uni)\b", t), (v, t)
     assert fc.slug("Rose à nœuds") == "rose-a-noeuds"
 
 
@@ -256,6 +260,36 @@ def test_oie_gabarit_standard():
     import fiches_bebe as fb
     assert "gabarit_theme" not in fb.FAMILLES_BEBE["doudou-oie-prenom"]
     assert fb.FAMILLES_BEBE["doudou-oie-prenom"]["slides"] == []  # toutes les slides montrent le coloris crème
+
+
+def test_basculer_refuse_une_fratrie_d_un_seul_membre():
+    """I2 : après bascule, une relance de --creer rend {vedette: origine} ; basculer ne doit pas vider les pastilles."""
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    produit, transport, appels = _famille_couverture()
+    try:
+        fc.basculer_famille({}, "couverture-doudou", {"Lapin gris": produit["id"]}, transport=transport, familles=fb.FAMILLES_BEBE)
+    except SystemExit:
+        assert not [q for q, _ in appels if "metafieldsSet" in q or "productVariantsBulkDelete" in q]
+        return
+    raise AssertionError("une fratrie d'un seul membre doit être refusée")
+
+
+def test_membres_fusionnes_a_la_relance():
+    import pages_variantes as pv
+    ancien = {"doudou-plat-lapin": {"A": "1", "B": "2"}, "doudou-oie-prenom": {"C": "3", "D": "4"}}
+    assert pv.fusionner(ancien, {"doudou-plat-lapin": {"A": "1"}, "doudou-oie-prenom": {"C": "3"}}) == ancien
+
+
+def test_actualiser_famille_ne_touche_que_le_texte():
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    produit, transport, appels = _famille_couverture()
+    fc.actualiser_famille({}, "couverture-doudou", {"Lapin gris": produit["id"], "Ours bleu": "gid://shopify/Product/2"},
+                          transport=transport, familles=fb.FAMILLES_BEBE)
+    maj = [v["p"] for q, v in appels if "productUpdate" in q]
+    assert [m["id"] for m in maj] == [produit["id"], "gid://shopify/Product/2"]
+    assert all(set(m) == {"id", "title", "descriptionHtml", "seo", "metafields"} for m in maj), maj
 
 
 def test_carrousels_peluches_23_alignes_et_references_presentes():

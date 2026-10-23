@@ -84,13 +84,13 @@ COUVERTURE_ANIMAUX = {"1layer brown rabbit": "Lapin gris", "1layer white sheep":
 PLAID_COULEURS = {"82W1641": "Beige", "82W1641 1": "Rose", "82W1641 2": "Crème", "82W1641 3": "Vert sauge", "82W1641 4": "Bleu"}
 
 # --- Une page par imprimé (doudou plat) et par coloris (oie), Raji 23/10 : SEO, une requête par page ---
-DOUDOU_PLAT_MOTIFS = {
-    "Petites fleurs": "semé de petits brins de fleurs des champs", "Pissenlits": "semé d'aigrettes de pissenlit",
-    "Bouquet": "couvert de bouquets de fleurs ocre et jaunes", "Arc-en-ciel gris": "semé de petits arcs-en-ciel bruns sur fond grège",
-    "Fleurs jaunes": "semé de petites fleurs jaunes", "Blanc uni": "tout blanc, sans motif",
-    "Arc-en-ciel": "semé d'arcs-en-ciel aux tons doux", "Oursons câlins": "semé d'oursons qui se font un câlin",
-    "Oursons": "semé de petits oursons bruns", "Léopard": "imprimé de taches léopard brun chocolat",
-    "Têtes d'ours": "semé de petites têtes d'ours brunes",
+DOUDOU_PLAT_MOTIFS = {  # au féminin : la phrase suit toujours « gaze »
+    "Petites fleurs": "semée de petits brins de fleurs des champs", "Pissenlits": "semée d'aigrettes de pissenlit",
+    "Bouquet": "couverte de bouquets de fleurs ocre et jaunes", "Arc-en-ciel gris": "semée de petits arcs-en-ciel bruns sur fond grège",
+    "Fleurs jaunes": "semée de petites fleurs jaunes", "Blanc uni": "toute blanche, sans motif",
+    "Arc-en-ciel": "semée d'arcs-en-ciel aux tons doux", "Oursons câlins": "semée d'oursons qui se font un câlin",
+    "Oursons": "semée de petits oursons bruns", "Léopard": "imprimée de taches léopard brun chocolat",
+    "Têtes d'ours": "semée de petites têtes d'ours brunes",
 }
 
 
@@ -117,13 +117,13 @@ def doudou_plat(v):
         dimensions="30 x 30 cm", matiere="Gaze de coton")
 
 
-OIE_COLORIS = {
-    "Rose à nœuds": "rose semé de petits nœuds", "Gris oursons": "gris imprimé de têtes d'ours colorées",
-    "Blanc dinosaures": "blanc imprimé de petits dinosaures", "Gris lapins": "gris imprimé de petits lapins",
-    "Kaki étoiles": "crème semé de petites étoiles kaki", "Moutarde imprimé": "moutarde imprimé de feuillages",
-    "Vert cerises": "vert d'eau semé de petites cerises", "Vichy vert": "en vichy vert et blanc",
-    "Fleuri": "crème à petites fleurs brunes", "Kaki": "kaki uni", "Gris": "gris uni", "Vert sapin": "vert sapin uni",
-    "Rose": "rose poudré uni", "Brique": "brique uni", "Bleu": "bleu uni", "Crème": "crème uni, bec et pattes moutarde",
+OIE_COLORIS = {  # au féminin : la phrase suit toujours « gaze »
+    "Rose à nœuds": "rose semée de petits nœuds", "Gris oursons": "grise imprimée de têtes d'ours colorées",
+    "Blanc dinosaures": "blanche imprimée de petits dinosaures", "Gris lapins": "grise imprimée de petits lapins",
+    "Kaki étoiles": "crème semée de petites étoiles kaki", "Moutarde imprimé": "moutarde imprimée de feuillages",
+    "Vert cerises": "vert d'eau semée de petites cerises", "Vichy vert": "en vichy vert et blanc",
+    "Fleuri": "crème à petites fleurs brunes", "Kaki": "kaki unie", "Gris": "grise unie", "Vert sapin": "vert sapin unie",
+    "Rose": "rose poudré unie", "Brique": "brique unie", "Bleu": "bleue unie", "Crème": "crème unie, bec et pattes moutarde",
 }
 
 
@@ -133,7 +133,7 @@ def oie(v):
     return dict(
         titre=f"Doudou oie personnalisé {a}, prénom brodé",
         seo_titre=f"Doudou personnalisé oie {a} | Calinuage",
-        seo_desc=(f"Un doudou plat oie {c}, en gaze, avec le prénom de l'enfant brodé. Un cadeau de naissance qui se "
+        seo_desc=(f"Un doudou plat oie en gaze {c}, avec le prénom de l'enfant brodé. Un cadeau de naissance qui se "
                   "garde. Livraison offerte."),
         tags=["format:plat", "format:perso", "animal:oie", "cadeau", f"coloris:{slug(v)}"],
         accroche=f"Son prénom, brodé sur l'oie {a}.",

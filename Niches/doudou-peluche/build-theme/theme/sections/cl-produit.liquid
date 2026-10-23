@@ -1,6 +1,11 @@
 {%- liquid
   assign m = product.metafields.cal
   assign v = product.selected_or_first_available_variant
+  # Article brodé (23/10) : pas de promesse de retour ni de 1 + 1, l'encadré L221-28 fait foi.
+  assign brode = false
+  if product.tags contains 'format:perso'
+    assign brode = true
+  endif
   assign format = m.format.value | downcase
   assign forme = 'peluche'
   if format == 'plat'
@@ -53,7 +58,7 @@
       {%- capture coche -%}<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{%- endcapture -%}
       {%- for b in m.benefices.value -%}<li class="clp-puce">{{ coche }}<span>{{ b | escape }}</span></li>{%- endfor -%}
       {%- if a_formule -%}<li class="clp-puce">{{ coche }}<span>Prévu en double, maison et crèche</span></li>{%- endif -%}
-      <li class="clp-puce">{{ coche }}<span>Livraison offerte, retours 14 jours</span></li>
+      {%- unless brode -%}<li class="clp-puce">{{ coche }}<span>Livraison offerte, retours 14 jours</span></li>{%- endunless -%}
     </ul>
 
     {%- comment -%} Une couleur = une fiche (21/10) : les fiches soeurs, en vrais liens crawlables. {%- endcomment -%}
@@ -92,7 +97,7 @@
       {%- comment -%} Doudou brodé (23/10) : le prénom part avec la ligne de panier ; ni écriture ni fil à choisir, rien de garanti chez le fournisseur. {%- endcomment -%}
       <div style="display: flex; flex-direction: column; gap: 8px">
         <label for="prenom-{{ section.id }}" style="font-size: 15px; font-weight: 800">Prénom à broder</label>
-        <input id="prenom-{{ section.id }}" form="{{ formulaire }}" name="properties[Prénom]" maxlength="12" required autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Par exemple : Léa" style="min-height: 52px; padding: 0 18px; border: 2px solid #E3DDD2; border-radius: 16px; font: inherit; font-size: 17px; background: #ffffff; color: #273444">
+        <input id="prenom-{{ section.id }}" form="{{ formulaire }}" name="properties[Prénom]" maxlength="12" required pattern=".*[A-Za-zÀ-ÿ].*" title="Écrivez le prénom à broder" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Par exemple : Léa" style="min-height: 52px; padding: 0 18px; border: 2px solid #E3DDD2; border-radius: 16px; font: inherit; font-size: 17px; background: #ffffff; color: #273444">
         <span style="font-size: 14px; opacity: .75">Jusqu'à 12 lettres. Nous brodons exactement ce que vous écrivez : vérifiez l'orthographe.</span>
       </div>
       <p style="margin: 0; padding: 14px 18px; border: 2px solid #F2C14E; border-radius: 18px; background: #FFF8E6; font-size: 15px"><strong>Brodé pour votre enfant :</strong> ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.</p>
@@ -110,7 +115,7 @@
 
     <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte{% if settings.delai_livraison != blank %} : {{ settings.delai_livraison | escape }}{% endif %}</span>
-      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>
+{%- unless brode -%}      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>{%- endunless -%}
       <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
     </div>
 
@@ -122,7 +127,7 @@
     </a>
     {%- endif -%}
 
-    {% render 'cl-accordeons-produit', produit: product, perso: false %}
+    {% render 'cl-accordeons-produit', produit: product, perso: brode %}
     {%- if m.collection != blank -%}
       <a href="{{ m.collection.value.url }}" style="font-weight: 800; color: #3D6A8E">Voir la collection {{ m.collection.value.title | split: ',' | first | split: ' :' | first | escape }} →</a>
     {%- endif -%}

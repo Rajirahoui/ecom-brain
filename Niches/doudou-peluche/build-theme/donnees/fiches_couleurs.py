@@ -377,6 +377,25 @@ def basculer_famille(env, famille, membres, transport=None, familles=None):
     """Origine : copy de la vedette, variantes des autres valeurs retirees ; fratrie ; pages neuves ACTIVE et publiees."""
     conf = (familles or FAMILLES)[famille]
     src, p, par_valeur = _lire_origine(env, famille, transport, familles)
+    ordre = list(membres.values())
+    if len(ordre) < 2:  # relance de --creer après bascule : on viderait les pastilles de l'origine
+        raise SystemExit(f"{famille} : fratrie d'un seul membre, bascule refusee")
+    # Ordre sûr (revue du 23/10) : pages neuves en ligne, puis fratrie, puis seulement l'origine réduite.
+    for pid in ordre:
+        if pid != src:
+            _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
+                        {"p": {"id": pid, "status": "ACTIVE"}}, transport=transport), f"{famille} activation")
+    pubs = graphql(env, "{ publications(first: 20) { nodes { id name } } }", transport=transport)["data"]["publications"]["nodes"]
+    en_ligne = next(x["id"] for x in pubs if x["name"] == "Online Store")
+    for pid in ordre:
+        if pid != src:
+            _ok(graphql(env, """mutation($id: ID!, $p: [PublicationInput!]!) { publishablePublish(id: $id, input: $p) { userErrors { field message } } }""",
+                        {"id": pid, "p": [{"publicationId": en_ligne}]}, transport=transport), f"{famille} publication")
+    # Fratrie : chaque fiche liste toute la famille, dans l'ordre des valeurs d'origine.
+    for pid in ordre:
+        _ok(graphql(env, """mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { metafields { id } userErrors { field message } } }""",
+                    {"m": [{"ownerId": pid, "namespace": "cal", "key": "fratrie", "type": "list.product_reference",
+                            "value": json.dumps(ordre)}]}, transport=transport), f"{famille} fratrie")
     # Fiche vedette : copy et H1 du gabarit, variantes des autres valeurs retirees.
     f = fiche(famille, conf["vedette"], familles)
     _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
@@ -396,24 +415,18 @@ def basculer_famille(env, famille, membres, transport=None, familles=None):
         if parties:
             _ok(graphql(env, """mutation($f: [FileUpdateInput!]!) { fileUpdate(files: $f) { files { id } userErrors { field message } } }""",
                         {"f": [{"id": i, "referencesToRemove": [src]} for i in dict.fromkeys(parties)]}, transport=transport), f"{famille} photos")
-    # Fratrie : chaque fiche liste toute la famille, dans l'ordre des valeurs d'origine.
-    ordre = list(membres.values())
-    for pid in ordre:
-        _ok(graphql(env, """mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { metafields { id } userErrors { field message } } }""",
-                    {"m": [{"ownerId": pid, "namespace": "cal", "key": "fratrie", "type": "list.product_reference",
-                            "value": json.dumps(ordre)}]}, transport=transport), f"{famille} fratrie")
-    # Pages neuves en ligne : ACTIVE puis canal Boutique en ligne.
-    for pid in ordre:
-        if pid != src:
-            _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
-                        {"p": {"id": pid, "status": "ACTIVE"}}, transport=transport), f"{famille} activation")
-    pubs = graphql(env, "{ publications(first: 20) { nodes { id name } } }", transport=transport)["data"]["publications"]["nodes"]
-    en_ligne = next(x["id"] for x in pubs if x["name"] == "Online Store")
-    for pid in ordre:
-        if pid != src:
-            _ok(graphql(env, """mutation($id: ID!, $p: [PublicationInput!]!) { publishablePublish(id: $id, input: $p) { userErrors { field message } } }""",
-                        {"id": pid, "p": [{"publicationId": en_ligne}]}, transport=transport), f"{famille} publication")
     print(f"famille {famille} : {len(ordre)} fiches en ligne", flush=True)
+
+
+def actualiser_famille(env, famille, membres, transport=None, familles=None):
+    """Réécrit titre, texte, SEO et métachamps de toutes les pages d'une famille déjà basculée (handles inchangés)."""
+    for valeur, pid in membres.items():
+        f = fiche(famille, valeur, familles)
+        _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
+                    {"p": {"id": pid, "title": f["titre"], "descriptionHtml": _description(f),
+                           "seo": {"title": f["seo_titre"], "description": f["seo_desc"]},
+                           "metafields": metachamps(f, famille, familles)}}, transport=transport), f"{famille} {valeur}")
+    print(f"famille {famille} : {len(membres)} pages actualisees", flush=True)
 
 
 def plan(familles):

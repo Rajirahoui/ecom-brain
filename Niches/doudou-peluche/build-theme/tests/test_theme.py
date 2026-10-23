@@ -244,10 +244,24 @@ def test_theme_live_lit_les_menus_publics():
 
 def test_fiche_standard_porte_le_prenom_des_doudous_brodes():
     prod = (THEME / "sections/cl-produit.liquid").read_text()
-    i = prod.index("product.tags contains 'format:perso'")
+    i = prod.index('name="properties[Prénom]"') - 800
     assert 'name="properties[Prénom]"' in prod[i:i + 1500] and "required" in prod[i:i + 1500] and "L221-28" in prod[i:i + 2500]
     formule = (THEME / "snippets/cl-formule.liquid").read_text()
     assert "format:perso" in formule and "produit_brode != true" in formule
+
+
+def test_doudou_brode_jamais_au_panier_sans_prenom_ni_promesse_de_retour():
+    """Revue finale du 23/10 : C1 (« + » des cartes), C2 (retours 14 jours sur un article personnalisé), prénom vide."""
+    import re
+    carte = (THEME / "snippets/cl-carte-produit.liquid").read_text()
+    assert "produit.tags contains 'format:perso'" in carte
+    prod = (THEME / "sections/cl-produit.liquid").read_text()
+    assert "assign brode = true" in prod and "perso: brode" in prod
+    for promesse in ("retours 14 jours", "Retours sous 14 jours"):
+        for m in re.finditer(promesse, prod):
+            avant = prod[max(0, m.start() - 400):m.start()]
+            assert "unless brode" in avant, promesse
+    assert re.search(r'name="properties\[Prénom\]"[^>]*pattern="', prod)
 
 
 if __name__ == "__main__":

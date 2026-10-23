@@ -7,7 +7,7 @@
   assign m = produit.metafields.cal
   assign format = m.format.value | downcase
   assign perso = false
-  if format == 'perso'
+  if format == 'perso' or produit.tags contains 'format:perso'
     assign perso = true
   endif
   assign variante = produit.selected_or_first_available_variant
