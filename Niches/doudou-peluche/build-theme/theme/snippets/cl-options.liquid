@@ -6,15 +6,42 @@
 {%- for option in produit.options_with_values -%}
   {%- if option.values.size > 1 or option.name == 'Formule' -%}
     {%- assign nom_option = option.name | downcase -%}
+    {%- liquid
+      # Coloris ou imprimé : la photo de la variante dans la pastille, si chaque valeur a la sienne (23/10).
+      assign en_pastilles = false
+      if nom_option == 'coloris' or nom_option == 'imprimé'
+        assign en_pastilles = true
+      endif
+      assign avec_photos = en_pastilles
+      assign ids = ','
+      if en_pastilles
+        for valeur in option.values
+          assign mid = ''
+          for v in produit.variants
+            if v.options contains valeur and v.featured_media
+              assign mid = v.featured_media.id | append: ''
+              break
+            endif
+          endfor
+          assign cle = ',' | append: mid | append: ','
+          if mid == '' or ids contains cle
+            assign avec_photos = false
+          endif
+          assign ids = ids | append: mid | append: ','
+        endfor
+      endif
+    -%}
     <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px" data-cl-option-groupe="{{ forloop.index0 }}">
-      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ option.name | escape }}{% if nom_option == 'coloris' %} : <span data-cl-option-libelle>{{ option.selected_value | escape }}</span>{% endif %}</legend>
-      {%- if nom_option == 'coloris' -%}
+      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ option.name | escape }}{% if en_pastilles %} : <span data-cl-option-libelle>{{ option.selected_value | escape }}</span>{% endif %}</legend>
+      {%- if en_pastilles and avec_photos or nom_option == 'coloris' -%}
         <div style="display: flex; gap: 12px; flex-wrap: wrap">
           {%- for valeur in option.values -%}
             {%- capture teinte -%}{% render 'cl-teinte', nom: valeur %}{%- endcapture -%}
-            <label class="cl-pastille" title="{{ valeur | escape }}" style="--teinte: {{ teinte | strip }}">
+            {%- assign photo = nil -%}
+            {%- if avec_photos -%}{%- for v in produit.variants -%}{%- if v.options contains valeur -%}{%- assign photo = v.featured_media -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+            <label class="cl-pastille" title="{{ valeur | escape }}" style="--teinte: {{ teinte | strip }}{% if photo %}; width: 58px; height: 58px; background: var(--teinte) url('{{ photo | image_url: width: 240 }}') 50% 58% / 190% no-repeat{% endif %}">
               <input type="radio" class="visually-hidden" form="{{ formulaire }}" name="option-{{ option.position }}" value="{{ valeur | escape }}" data-cl-option="{{ forloop.parentloop.index0 }}" {% if valeur == option.selected_value %}checked{% endif %}>
-              <span class="visually-hidden">Coloris {{ valeur | escape }}</span>
+              <span class="visually-hidden">{{ option.name | escape }} {{ valeur | escape }}</span>
             </label>
           {%- endfor -%}
         </div>
