@@ -172,6 +172,19 @@ def test_scission_bebe_reste_en_brouillon_et_hors_ligne():
     assert not [q for q, _ in appels if "publishablePublish" in q]
 
 
+def test_doublon_de_slide_detecte():
+    """Le 23/10, la slide 03 a été tirée identique octet pour octet à la 02 : on doit le voir."""
+    import tempfile
+    import carrousel_peluches as cp
+    with tempfile.TemporaryDirectory() as d:
+        d = Path(d)
+        (d / "02-papa.png").write_bytes(b"meme image")
+        (d / "03-vie.png").write_bytes(b"meme image")
+        (d / "01-couverture.png").write_bytes(b"autre")
+        assert cp.doublon(d / "03-vie.png") == "02-papa.png"
+        assert cp.doublon(d / "01-couverture.png") is None
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

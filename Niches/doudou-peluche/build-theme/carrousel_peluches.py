@@ -923,6 +923,13 @@ def plan(produit):
         print(slide[0], slide[1], "|", slide[2], "|", slide[3] or "(sans titre)")
 
 
+def doublon(sortie):
+    """Nom d'une autre slide du dossier identique octet pour octet, ou None (23/10 : 03 = copie de 02)."""
+    octets = Path(sortie).read_bytes()
+    return next((f.name for f in sorted(Path(sortie).parent.glob("*.png"))
+                 if f.name != Path(sortie).name and f.read_bytes() == octets), None)
+
+
 def generer(produit, cles=None):
     conf = PRODUITS[produit]
     dossier = dossier_de(produit)
@@ -972,6 +979,10 @@ def generer(produit, cles=None):
         except SystemExit:  # rendu A/B : le compteur bouge avant que l'image soit chargee
             time.sleep(30)
             print("    ", tirer_rendu(sortie, texte[-120:]), flush=True)
+        copie = doublon(sortie)
+        if copie:
+            sortie.unlink()
+            raise SystemExit(f"{produit} {cle} : rendu identique a {copie}, fil ou image d'un autre envoi ; serie arretee")
         time.sleep(5)
 
 
