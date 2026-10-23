@@ -25,7 +25,12 @@
     Le niveau 2 est fait de titres de colonnes (« Forêt ») qui pointent la collection parente : 22/10.
   endcomment
   assign onglets = ''
-  for link in linklists['main-menu'].links
+  # Univers = menu de l'en-tête (menu-v2 depuis le 23/10, avec Bébé) ; repli sur main-menu.
+  assign univers = linklists['menu-v2'].links
+  if univers.size == 0
+    assign univers = linklists['main-menu'].links
+  endif
+  for link in univers
     if link.url contains '/collections/'
       assign onglets = onglets | append: link.url | append: '::' | append: link.title | append: '%%'
     endif

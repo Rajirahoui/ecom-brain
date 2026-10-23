@@ -322,6 +322,24 @@ def test_collections_bebe_et_coffret_disent_vrai():
     assert "trois colis" in t and len(co["seo"]["title"]) <= 60 and 120 <= len(co["seo"]["description"]) <= 160
 
 
+def test_cadeau_et_bebe_se_proposent_dans_a_decouvrir_aussi():
+    """Raji, 23/10 soir : sur les pages Cadeau de naissance, proposer aussi plaids, langes et couvertures (et l'inverse)."""
+    import arborescence as ar
+    noeuds = ar.arbre()
+    coffret = next(n for n in noeuds if n["handle"] == "coffret-naissance")
+    assert {"plaid-bebe", "lange-bebe", "couverture-doudou", "cadeau-naissance-garcon"} <= set(ar.soeurs(noeuds, coffret))
+    plaid = next(n for n in noeuds if n["handle"] == "plaid-bebe")
+    assert "coffret-naissance" in ar.soeurs(noeuds, plaid)
+    chat = next(n for n in noeuds if n["handle"] == "peluche-chat")
+    assert all(h.startswith("peluche-") for h in ar.soeurs(noeuds, chat))
+
+
+def test_univers_lus_dans_menu_v2():
+    theme = Path(__file__).resolve().parents[1] / "theme"
+    col = (theme / "sections/cl-collection.liquid").read_text()
+    assert "linklists['menu-v2']" in col
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

@@ -203,6 +203,17 @@ def arbre():
     return sortie
 
 
+# Racines qui se proposent l'une l'autre dans « À découvrir aussi » (Raji, 23/10 soir).
+LIENS_CROISES = {"cadeau-naissance": "bebe", "bebe": "cadeau-naissance"}
+
+
+def soeurs(noeuds, f):
+    """Handles proposés sur la feuille f : sa famille, puis les feuilles de la racine croisée."""
+    croisee = LIENS_CROISES.get(f["racine"])
+    return ([x["handle"] for x in noeuds if x["parent"] and x["racine"] == f["racine"] and x["famille"] == f["famille"]]
+            + [x["handle"] for x in noeuds if x["parent"] and x["racine"] == croisee])
+
+
 def _rich(paragraphes):
     return json.dumps({"type": "root", "children": [
         {"type": "paragraph", "children": [{"type": "text", "value": p}]} for p in paragraphes]}, ensure_ascii=False)
@@ -261,13 +272,13 @@ def poser(env, transport=None):
                {"ownerId": ids[racine], **_mf("enfants_titre", {"cadeau-naissance": "Nos idées", "bebe": "Pour bébé",
                                                                 "doudou": "Nos doudous"}.get(racine, "Par animal"))}]
         for i, f in enumerate(feuilles):
-            soeurs = [ids[x["handle"]] for x in feuilles if x["famille"] == f["famille"]]
+            liees = [ids[h] for h in soeurs(noeuds, f)]
             prec, suiv = feuilles[i - 1], feuilles[(i + 1) % len(feuilles)]
             o = ids[f["handle"]]
             mfs += [{"ownerId": o, **_mf("parent", ids[racine], "collection_reference")},
                     {"ownerId": o, **_mf("precedente", ids[prec["handle"]], "collection_reference")},
                     {"ownerId": o, **_mf("suivante", ids[suiv["handle"]], "collection_reference")},
-                    {"ownerId": o, **_mf("soeurs", json.dumps(soeurs), "list.collection_reference")}]
+                    {"ownerId": o, **_mf("soeurs", json.dumps(liees), "list.collection_reference")}]
             c = f["copy"]
             if c:
                 mfs += [{"ownerId": o, **_mf("intro", c["intro"])}, {"ownerId": o, **_mf("seo_h2", c["seo_h2"])},
