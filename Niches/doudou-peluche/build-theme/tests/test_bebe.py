@@ -190,6 +190,23 @@ def test_ligne_de_commande_connait_toutes_les_series():
         assert r.returncode == 0 and "01-couverture.png" in r.stdout, (cle, r.stderr[-300:])
 
 
+def test_declinaisons_23_une_serie_par_fiche_scindee():
+    import re
+    import carrousel_peluches as cp
+    cles = [k for k in cp.PRODUITS if k.startswith(tuple(f + "-" for f in cp.DECLI_23))]
+    assert len(cles) == 25, len(cles)
+    for k in cles:
+        p, g = cp.PRODUITS[k], cp.GALERIES[k]
+        assert [s[0] for s in p["slides"]] == ["01", "02", "03", "04", "06"], k
+        assert all((cp.REFS / l).exists() for l in p["locks"]), k
+        assert g["fiche"] is None and g["handle"] and g["garder"] == "tout", k
+        assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]], k
+        assert all("\u2014" not in a and not re.search(r"\b\d+\s*(mois|ans)\b", a) for _, a in g["ordre"]), k
+    for k in [k for k in cles if k.startswith(("couverture-doudou-", "plaid-bebe-"))]:
+        for s in cp.PRODUITS[k]["slides"]:
+            assert not re.search(r"\b(bed|crib|cot|sleep\w*|pillow|night|duvet)\b", s[4], re.I), (k, s[0])
+
+
 def test_doublon_de_slide_detecte():
     """Le 23/10, la slide 03 a été tirée identique octet pour octet à la 02 : on doit le voir."""
     import tempfile

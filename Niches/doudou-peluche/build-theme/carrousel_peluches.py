@@ -1240,6 +1240,113 @@ for _cle, _d in SERIES_PLUS.items():
     GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": True,
                       "ordre": list(zip([s[1] for s in PRODUITS[_cle]["slides"]], _d["alts"]))}
 
+# --- Declinaisons du 23/10 : chaque fiche scindee a 5 slides a sa couleur (couverture, papa ou enfant,
+# vie, gros plan, taille). Verrou = photo de sa variante ; image 3 = la vedette de la famille, a ne pas montrer.
+_COUV = ("a baby security blanket: a 76 cm square of very soft {tissu} minky plush fabric with a stuffed {tete} "
+         "attached at the middle of one edge. It can be rolled up and tied with a white satin ribbon so the head sits on top")
+_PLAID = ("a baby blanket knitted in soft {c} cotton, 90 x 70 cm: fine smooth knit with small openwork eyelet motifs "
+          "(three tiny holes in a little triangle) scattered in a regular grid, and a small scalloped picot edge all around")
+_OIE = ("a big floppy goose plush, 50 cm long, lying flat: fluffy {c} fur, a long neck, a flat orange beak, small black "
+        "eyes, two soft wings, two long dangling orange legs with webbed feet")
+_SINGE = ("a {c} monkey plush, 70 cm with its arms: soft {c} fur, a cream face with big round cartoon eyes, a smiling "
+          "mouth and round ears, a small tuft of hair, very long thin arms and legs ending in cream hands and feet that "
+          "close with hook and loop, a long curled tail")
+_DOUX = ("a fluffy {a} plush, 30 cm: long soft fur in {c}, {corps}, small black bead eyes, and a short word "
+         "embroidered in darker thread on its side (keep this embroidery exactly as it is)")
+_PASTEL = "a round {a} plush, 30 cm: soft {c} fabric, {corps}, small round black eyes, short stubby legs"
+
+DECLI_23 = {
+    "couverture-doudou": dict(base="SERIES_BEBE", heros=("rabbit",), valeurs={
+        "Agneau blanc": ("lamb", _COUV.format(tissu="snow white", tete="lamb head: a cream white fleece face, small floppy taupe grey ears, small black eyes, a tiny pink nose"), None, (("Toucher velours", "the fabric"), ("Petites oreilles", "an ear"))),
+        "Éléphant taupe": ("elephant", _COUV.format(tissu="taupe grey", tete="elephant head: big floppy ears white inside, a short soft trunk, small black eyes"), None, (("Toucher velours", "the fabric"), ("Petite trompe", "the trunk"))),
+        "Éléphant rose": ("elephant", _COUV.format(tissu="soft pink", tete="pink elephant head: big floppy ears pale pink inside, a short soft trunk, small black eyes"), None, (("Toucher velours", "the fabric"), ("Petite trompe", "the trunk"))),
+        "Ours bleu": ("bear", _COUV.format(tissu="sky blue", tete="sky blue bear head: small round ears, a cream muzzle, a brown nose, small black eyes"), None, (("Toucher velours", "the fabric"), ("Petites oreilles rondes", "an ear"))),
+    }),
+    "plaid-bebe": dict(base="SERIES_BEBE", heros=(), valeurs={
+        "Beige": ("", _PLAID.format(c="sand beige"), None, None),
+        "Crème": ("", _PLAID.format(c="ivory cream"), None, None),
+        "Vert sauge": ("", _PLAID.format(c="sage green"), None, None),
+        "Bleu": ("", _PLAID.format(c="powder blue"), None, None),
+    }),
+    "dino-pastel": dict(base="SERIES_NOUV", heros=("turquoise triceratops", "triceratops"), valeurs={
+        "Brontosaure vert": ("light green brontosaurus", _PASTEL.format(a="brontosaurus", c="pale mint green", corps="a cream belly, a long neck with a small round head, soft grey plates along the back and grey round spots"),
+                             "Close-up of the brontosaurus plush's small head and long neck.", (("Long cou tout doux", "the neck"), ("Ventre tout rond", "the belly"))),
+        "Ptérodactyle violet": ("purple pterodactyl", "a standing pterodactyl plush, 30 cm: soft lilac purple fabric, a white belly, a long crest on the head, darker purple soft wings, small black eyes",
+                                "Close-up of the pterodactyl plush's head crest and wings.", (("Petites ailes", "a wing"), ("Ventre tout blanc", "the belly"))),
+        "T-rex corail": ("coral T-rex", "a standing T-rex plush, 30 cm: soft coral red fabric, a white belly, small black eyes, short arms, soft grey spikes along the back and a grey spot on the side",
+                         "Close-up of the T-rex plush's head and small arms.", (("Petits bras", "an arm"), ("Crête toute douce", "the back spikes"))),
+        "Stégosaure beige": ("beige stegosaurus", _PASTEL.format(a="stegosaurus", c="camel beige", corps="a cream belly, soft grey plates along the back and grey round spots"),
+                             "Close-up of the stegosaurus plush's head and soft back plates.", (("Plaques toutes douces", "a back plate"), ("Ventre tout rond", "the belly"))),
+    }),
+    "dino-doux": dict(base="SERIES_NOUV", heros=("green triceratops", "triceratops"), valeurs={
+        "Stégosaure vert": ("green stegosaurus", _DOUX.format(a="stegosaurus", c="lime green", corps="a pale belly, darker green soft plates along the back"),
+                            "Close-up of the stegosaurus plush's long soft fur and back plates.", (("Poil long et doux", "the fur of the back"), ("Plaques toutes douces", "a back plate"))),
+        "Brachiosaure turquoise": ("turquoise brachiosaurus", _DOUX.format(a="brachiosaurus", c="turquoise", corps="a white belly, a very long neck and a small head"),
+                                   "Close-up of the brachiosaurus plush's long neck and small head.", (("Poil long et doux", "the fur"), ("Long cou", "the neck"))),
+        "T-rex vert": ("green T-rex", _DOUX.format(a="T-rex standing on its two legs", c="grass green", corps="a pale belly, short arms, a big round head"),
+                       "Close-up of the T-rex plush's head and short arms.", (("Poil long et doux", "the fur"), ("Petits bras", "an arm"))),
+    }),
+    "oie-50": dict(base="SERIES_PLUS", heros=("white goose",), valeurs={
+        "Grise": ("grey goose", _OIE.format(c="light grey"), None, None),
+        "Beige": ("beige goose", _OIE.format(c="warm beige"), None, None),
+        "Jaune": ("yellow goose", _OIE.format(c="sunny yellow"), None, None),
+        "Rose": ("pink goose", _OIE.format(c="tie-dye pink"), None, None),
+        "Bleue": ("blue goose", _OIE.format(c="tie-dye sky blue"), None, None),
+        "Arc-en-ciel": ("rainbow goose", _OIE.format(c="pastel rainbow tie-dye (pink, blue and yellow)"), None, None),
+    }),
+    "ours-boucle": dict(base="SERIES_PLUS", heros=("beige curly teddy bear", "beige teddy bear"), valeurs={
+        "Brun": ("brown curly teddy bear", "a classic sitting teddy bear, 29 cm: curly chocolate brown fur with tight rosette curls all over, round ears, a short lighter muzzle with a dark brown stitched nose, small shiny black eyes, soft round paws", None, None),
+    }),
+    "singe": dict(base="SERIES_PLUS", heros=("pink monkey",), valeurs={
+        "Rouge": ("red monkey", _SINGE.format(c="deep red"), None, None),
+        "Orange": ("orange monkey", _SINGE.format(c="bright orange"), None, None),
+        "Brun": ("brown monkey", _SINGE.format(c="chocolate brown"), None, None),
+    }),
+}
+GARDEES_23 = ("01", "02", "03", "04", "06")
+
+
+def _alts23(titre, bebe):
+    b = titre.split(",")[0]
+    art = "le" if b.startswith("Plaid") else "la"
+    bas = b[0].lower() + b[1:]
+    return [f"{b} dans une chambre d'enfant",
+            f"Un papa et son bébé avec {art} {bas}" if bebe else f"Un petit garçon serre contre lui {art} {bas}",
+            f"{b} au quotidien", f"Gros plan sur {art} {bas}", f"{b}, à sa taille réelle"]
+
+
+def _poser_declinaisons_23():
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    import fiches_nouvelles as fn
+    for fam, conf in DECLI_23.items():
+        base_d = globals()[conf["base"]][fam]
+        bebe = conf["base"] == "SERIES_BEBE"
+        familles = fb.FAMILLES_BEBE if bebe else fn.FAMILLES_NOUV
+        for valeur, (en, decrit, detail, annots) in conf["valeurs"].items():
+            d = dict(base_d)
+            for champ in ("couverture", "papa", "calin", "vie", "detail", "taille"):
+                if champ in d:
+                    for h in conf["heros"]:
+                        d[champ] = d[champ].replace(h, en)
+            d.update(dossier=f"{fam}-{fc.slug(valeur)}", decrit=decrit,
+                     locks=[f"{fam}/produit/{fc.slug(valeur)}.jpg", base_d["locks"][-1]],
+                     image3=("Image 3 = another version of the same product line, for reference only: never show it, "
+                             "the only product in the image is the one of image 2."))
+            if detail:
+                d["detail"] = detail
+            if annots:
+                d["annotations"] = annots
+            serie_ = (serie_bebe if bebe else serie)(d)
+            serie_["slides"] = [x for x in serie_["slides"] if x[0] in GARDEES_23]
+            PRODUITS[d["dossier"]] = serie_
+            f = fc.fiche(fam, valeur, familles)
+            GALERIES[d["dossier"]] = {"fiche": None, "handle": f["handle"], "garder": "tout",
+                                      "ordre": list(zip([x[1] for x in serie_["slides"]], _alts23(f["titre"], bebe)))}
+
+
+_poser_declinaisons_23()
+
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "--plan":
         plan(sys.argv[2])
