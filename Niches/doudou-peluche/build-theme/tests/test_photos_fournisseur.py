@@ -49,6 +49,19 @@ def test_refuse_une_fiche_sans_autre_photo():
     raise AssertionError("une fiche ne doit pas finir sans photo")
 
 
+def test_variantes_photos_vedette_sur_couverture_et_photos_maison_ignorees():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import variantes_photos as vp
+    conf = {"vedette": "Crème"}
+    fiche = {"variants": {"nodes": [
+        {"id": "V1", "title": "Crème", "media": {"nodes": [_img("M1", "Sd0f286eac91c41698f1710b3f416d6a9s.webp")]}},
+        {"id": "V2", "title": "Vert sapin", "media": {"nodes": [_img("M2", "Sa0f286eac91c41698f1710b3f416d6a9s.webp")]}},
+        {"id": "V3", "title": "Rose", "media": {"nodes": [_img("M3", "oie-rose.png")]}}]}}
+    lignes = vp.plan(fiche, "doudou-oie", conf)
+    assert [(v, t, m) for v, t, m, _ in lignes] == [("V1", "Crème", "M1"), ("V2", "Vert sapin", "M2")]
+    assert lignes[0][3] is None and lignes[1][3].name == "vert-sapin.png"
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
