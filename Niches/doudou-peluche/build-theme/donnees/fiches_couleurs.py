@@ -21,7 +21,7 @@ GID = "gid://shopify/Product/"
 
 
 def slug(t):
-    t = unicodedata.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode()
+    t = unicodedata.normalize("NFKD", t.lower().replace("œ", "oe").replace("æ", "ae")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
@@ -271,7 +271,7 @@ def metachamps(f, famille, familles=None):
     return [_mf("format", conf.get("format", "peluche")), _mf("accroche", f["accroche"]),
             _mf("benefices", json.dumps(f["benefices"], ensure_ascii=False), "list.single_line_text_field"),
             _mf("pourquoi", json.dumps(f["pourquoi"], ensure_ascii=False), "json"),
-            _mf("dimensions", f["dimensions"]), _mf("matiere", f["matiere"]),
+            *[_mf(k, f[k]) for k in ("dimensions", "matiere") if f[k]],  # vide = refuse par Shopify
             _mf("pastille", f["pastille"]), _mf("fratrie_titre", conf["pastilles"])]
 
 

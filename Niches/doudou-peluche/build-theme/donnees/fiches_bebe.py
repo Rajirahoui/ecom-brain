@@ -20,7 +20,7 @@ GID = "gid://shopify/Product/"
 def slug(t):
     import re
     import unicodedata
-    t = unicodedata.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode()
+    t = unicodedata.normalize("NFKD", t.lower().replace("œ", "oe")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
@@ -82,6 +82,72 @@ def plaid(v):
 COUVERTURE_ANIMAUX = {"1layer brown rabbit": "Lapin gris", "1layer white sheep": "Agneau blanc", "1layer brown": "Éléphant taupe",
                       "1layer pink elephant": "Éléphant rose", "1layer blue bear": "Ours bleu"}
 PLAID_COULEURS = {"82W1641": "Beige", "82W1641 1": "Rose", "82W1641 2": "Crème", "82W1641 3": "Vert sauge", "82W1641 4": "Bleu"}
+
+# --- Une page par imprimé (doudou plat) et par coloris (oie), Raji 23/10 : SEO, une requête par page ---
+DOUDOU_PLAT_MOTIFS = {
+    "Petites fleurs": "semé de petits brins de fleurs des champs", "Pissenlits": "semé d'aigrettes de pissenlit",
+    "Bouquet": "couvert de bouquets de fleurs ocre et jaunes", "Arc-en-ciel gris": "semé de petits arcs-en-ciel bruns sur fond grège",
+    "Fleurs jaunes": "semé de petites fleurs jaunes", "Blanc uni": "tout blanc, sans motif",
+    "Arc-en-ciel": "semé d'arcs-en-ciel aux tons doux", "Oursons câlins": "semé d'oursons qui se font un câlin",
+    "Oursons": "semé de petits oursons bruns", "Léopard": "imprimé de taches léopard brun chocolat",
+    "Têtes d'ours": "semé de petites têtes d'ours brunes",
+}
+
+
+def doudou_plat(v):
+    m = DOUDOU_PLAT_MOTIFS[v]
+    a = v.lower()
+    return dict(
+        titre=f"Doudou plat lapin {a}, gaze de coton",
+        seo_titre=f"Doudou plat lapin {a} en gaze | Calinuage",
+        seo_desc=f"Doudou plat lapin en gaze de coton {m}, 30 x 30 cm, aux quatre coins noués."
+                 + (" Doux et léger, à offrir." if len(m) < 30 else "") + " Livraison offerte.",
+        tags=["format:plat", "animal:lapin", "cadeau", f"motif:{slug(v)}"],
+        accroche=f"{v}, sur un carré de gaze tout doux.",
+        benefices=[f"Imprimé {a}, gaze de coton", "30 x 30 cm, se glisse partout", "Quatre coins noués à attraper"],
+        pourquoi=_pourquoi("Le doudou qu'on attrape d'une main", [
+            ("Doux comme un lange", f"Sa gaze de coton {m} est fine et souple. Elle se froisse dans la main et se pose contre la joue."),
+            ("Des coins à attraper", "Quatre coins noués, deux longues oreilles : de quoi tenir, tirer, serrer. Les petites mains adorent."),
+            ("Léger, il suit partout", "38 g à peine : il tient dans le sac à langer, la poussette, la poche du manteau.")]),
+        histoire=[f"Une petite tête de lapin aux oreilles souples, un carré de gaze {m} : c'est le doudou plat {a}, "
+                  "celui que l'on garde contre soi.",
+                  "Sa gaze de coton est légère et respirante, ses quatre coins noués se tiennent bien en main. "
+                  "Le même doudou existe en dix autres imprimés, à voir juste au-dessus."],
+        details=["Taille : 30 x 30 cm", "Poids : 38 g", "Matière : gaze de coton", f"Imprimé : {a}"],
+        dimensions="30 x 30 cm", matiere="Gaze de coton")
+
+
+OIE_COLORIS = {
+    "Rose à nœuds": "rose semé de petits nœuds", "Gris oursons": "gris imprimé de têtes d'ours colorées",
+    "Blanc dinosaures": "blanc imprimé de petits dinosaures", "Gris lapins": "gris imprimé de petits lapins",
+    "Kaki étoiles": "crème semé de petites étoiles kaki", "Moutarde imprimé": "moutarde imprimé de feuillages",
+    "Vert cerises": "vert d'eau semé de petites cerises", "Vichy vert": "en vichy vert et blanc",
+    "Fleuri": "crème à petites fleurs brunes", "Kaki": "kaki uni", "Gris": "gris uni", "Vert sapin": "vert sapin uni",
+    "Rose": "rose poudré uni", "Brique": "brique uni", "Bleu": "bleu uni", "Crème": "crème uni, bec et pattes moutarde",
+}
+
+
+def oie(v):
+    c = OIE_COLORIS[v]
+    a = v.lower()
+    return dict(
+        titre=f"Doudou oie personnalisé {a}, prénom brodé",
+        seo_titre=f"Doudou personnalisé oie {a} | Calinuage",
+        seo_desc=(f"Un doudou plat oie {c}, en gaze, avec le prénom de l'enfant brodé. Un cadeau de naissance qui se "
+                  "garde. Livraison offerte."),
+        tags=["format:plat", "format:perso", "animal:oie", "cadeau", f"coloris:{slug(v)}"],
+        accroche=f"Son prénom, brodé sur l'oie {a}.",
+        benefices=["Le prénom brodé sur la gaze", f"Coloris {a}", "Bec, pattes et coins à attraper"],
+        pourquoi=_pourquoi("Un doudou qui n'est qu'à lui", [
+            ("Son prénom, rien qu'à lui", "Le prénom de l'enfant est brodé sur la gaze. On reconnaît son doudou entre mille, chez la nounou comme chez mamie."),
+            ("Une oie pleine de caractère", f"Un long cou, un bec, deux pattes qui dépassent, une gaze {c} : l'oie a une vraie bouille."),
+            ("Le cadeau qu'on garde", "Un doudou brodé ne se perd pas dans la pile des cadeaux. Il se garde, longtemps après.")]),
+        histoire=[f"Une tête d'oie toute ronde, un grand triangle de gaze {c}, deux petites pattes : ce doudou plat se tient "
+                  "d'une main et se serre contre soi.",
+                  "Le prénom de votre enfant est brodé sur la gaze. La même oie existe en quinze autres coloris, à voir juste au-dessus."],
+        details=["Prénom brodé sur la gaze", "Matière : gaze", f"Coloris : {a}"],
+        dimensions="", matiere="Gaze")
+
 
 FICHES_BEBE = {
     "doudou-plat-lapin": {
@@ -203,7 +269,13 @@ FAMILLES_BEBE = {
     "plaid-bebe": dict(option="Coloris", vedette="Rose", pastilles="Coloris", gabarit=plaid, slides=[],
                        fiches=FICHES_BEBE, statut="DRAFT", type="Plaid", format="textile"),
 }
-VALEURS_BEBE = {"couverture-doudou": list(COUVERTURE_ANIMAUX.values()), "plaid-bebe": list(PLAID_COULEURS.values())}
+FAMILLES_BEBE["doudou-plat-lapin"] = dict(option="Imprimé", vedette="Têtes d'ours", pastilles="Imprimé", gabarit=doudou_plat,
+                                         slides=["05", "07"], fiches=FICHES_BEBE, statut="DRAFT", type="Doudou", format="plat")
+# Toutes les slides de l'oie montrent le coloris crème : aucune ne va sur une autre page.
+FAMILLES_BEBE["doudou-oie-prenom"] = dict(option="Coloris", vedette="Crème", pastilles="Coloris", gabarit=oie, slides=[],
+                                         fiches=FICHES_BEBE, statut="DRAFT", type="Doudou", format="plat", gabarit_theme="perso")
+VALEURS_BEBE = {"couverture-doudou": list(COUVERTURE_ANIMAUX.values()), "plaid-bebe": list(PLAID_COULEURS.values()),
+                "doudou-plat-lapin": list(DOUDOU_PLAT_MOTIFS), "doudou-oie-prenom": list(OIE_COLORIS)}
 
 
 def poser(env, cles=None, transport=None):

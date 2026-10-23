@@ -55,3 +55,37 @@ Après le mapping, recompter les produits ACTIVE dans Shopify : DSERS a déjà r
 Tant que ce n'est pas fait, une commande du trio ne part pas toute seule : la passer à la main dans DSERS.
 
 Coché quand c'est fait : [ ] tout mappé · [ ] trio en lot · [ ] ACTIVE recomptés
+
+## Pages par variante (créées le 23/10, en ligne à la bascule du thème v3)
+
+Même produit fournisseur que la fiche d'origine ; variante fournisseur = celle de la colonne SKU.
+
+| Nouvelle fiche | Fiche d'origine | SKU fournisseur |
+|---|---|---|
+| `/products/doudou-plat-lapin-petites-fleurs` | Doudou plat lapin (têtes d'ours) | `14:200002130#Floral` |
+| `/products/doudou-plat-lapin-pissenlits` | Doudou plat lapin (têtes d'ours) | `14:29#Dandelion` |
+| `/products/doudou-plat-lapin-bouquet` | Doudou plat lapin (têtes d'ours) | `14:771#Multifloral` |
+| `/products/doudou-plat-lapin-arc-en-ciel-gris` | Doudou plat lapin (têtes d'ours) | `14:691#Grey rainbow` |
+| `/products/doudou-plat-lapin-fleurs-jaunes` | Doudou plat lapin (têtes d'ours) | `14:366#Yellow flower` |
+| `/products/doudou-plat-lapin-blanc-uni` | Doudou plat lapin (têtes d'ours) | `14:618#White` |
+| `/products/doudou-plat-lapin-arc-en-ciel` | Doudou plat lapin (têtes d'ours) | `14:200003699#White rainbow` |
+| `/products/doudou-plat-lapin-oursons-calins` | Doudou plat lapin (têtes d'ours) | `14:201782807#Double bear` |
+| `/products/doudou-plat-lapin-oursons` | Doudou plat lapin (têtes d'ours) | `14:365458#Single bear` |
+| `/products/doudou-plat-lapin-leopard` | Doudou plat lapin (têtes d'ours) | `14:193#Leopard` |
+| `/products/doudou-oie-personnalise-rose-a-noeuds` | Doudou oie personnalisé (crème) | `14:200003699#Pink Bow` |
+| `/products/doudou-oie-personnalise-gris-oursons` | Doudou oie personnalisé (crème) | `14:350850#Gray Bear` |
+| `/products/doudou-oie-personnalise-blanc-dinosaures` | Doudou oie personnalisé (crème) | `14:1254#White dinosaur` |
+| `/products/doudou-oie-personnalise-gris-lapins` | Doudou oie personnalisé (crème) | `14:200004889#Gray Rabbit` |
+| `/products/doudou-oie-personnalise-kaki-etoiles` | Doudou oie personnalisé (crème) | `14:200004891#Khaki Star` |
+| `/products/doudou-oie-personnalise-moutarde-imprime` | Doudou oie personnalisé (crème) | `14:193#Khaki Umbrella` |
+| `/products/doudou-oie-personnalise-vert-cerises` | Doudou oie personnalisé (crème) | `14:1052#Green Cherry` |
+| `/products/doudou-oie-personnalise-vichy-vert` | Doudou oie personnalisé (crème) | `14:173#Green Square` |
+| `/products/doudou-oie-personnalise-fleuri` | Doudou oie personnalisé (crème) | `14:1063#Khaki Flower` |
+| `/products/doudou-oie-personnalise-kaki` | Doudou oie personnalisé (crème) | `14:691#Khaki` |
+| `/products/doudou-oie-personnalise-gris` | Doudou oie personnalisé (crème) | `14:175#Gray` |
+| `/products/doudou-oie-personnalise-vert-sapin` | Doudou oie personnalisé (crème) | `14:200004890#Black Green` |
+| `/products/doudou-oie-personnalise-rose` | Doudou oie personnalisé (crème) | `14:496#Pink` |
+| `/products/doudou-oie-personnalise-brique` | Doudou oie personnalisé (crème) | `14:366#Wine Red` |
+| `/products/doudou-oie-personnalise-bleu` | Doudou oie personnalisé (crème) | `14:10#Blue` |
+
+Coché quand c'est fait : [ ] 25 pages variantes mappées

@@ -226,6 +226,36 @@ def test_basculer_famille_pose_fratrie_apres_activation():
     assert supprimees["ids"] == ["pv2"]
 
 
+def test_familles_doudou_plat_et_oie_conformes():
+    import re
+    import fiches_couleurs as fc
+    import fiches_bebe as fb
+    for fam, n, debut in (("doudou-plat-lapin", 11, "Doudou plat lapin"), ("doudou-oie-prenom", 16, "Doudou oie")):
+        vals = fb.VALEURS_BEBE[fam]
+        assert len(vals) == n, fam
+        fiches = [fc.fiche(fam, v, fb.FAMILLES_BEBE) for v in vals]
+        assert len({f["handle"] for f in fiches}) == n, fam
+        for v, f in zip(vals, fiches):
+            t = " ".join([f["titre"], f["accroche"], *f["benefices"], f["pourquoi"]["titre"],
+                          *[c["titre"] + " " + c["texte"] for c in f["pourquoi"]["cartes"]], *f["histoire"], *f["details"],
+                          f["seo_titre"], f["seo_desc"]])
+            assert "—" not in t, v
+            assert not re.search(r"certific|EN ?71|norme|dès la naissance|\b\d+\s*(mois|ans)\b|3\+|0-3", t, re.I), v
+            assert not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir)\b", t, re.I), v
+            assert f["titre"].startswith(debut), f["titre"]
+            for champ in ("titre", "seo_titre", "accroche"):
+                assert v.lower() in f[champ].lower(), (champ, v, f[champ])
+            assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (v, len(f["seo_titre"]), len(f["seo_desc"]))
+            assert re.fullmatch(r"[a-z0-9-]+", f["handle"]) and "nuds" not in f["handle"], f["handle"]
+    assert fc.slug("Rose à nœuds") == "rose-a-noeuds"
+
+
+def test_oie_gabarit_perso():
+    import fiches_bebe as fb
+    assert fb.FAMILLES_BEBE["doudou-oie-prenom"]["gabarit_theme"] == "perso"
+    assert fb.FAMILLES_BEBE["doudou-oie-prenom"]["slides"] == []  # toutes les slides montrent le coloris crème
+
+
 def test_carrousels_peluches_23_alignes_et_references_presentes():
     import carrousel_peluches as cp
     for cle in ("girafe", "dino-pastel", "dino-doux", "tortue", "herisson", "oie-50", "ours-boucle", "singe", "avocat", "ours-coeur"):
