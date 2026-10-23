@@ -50,7 +50,9 @@ PELUCHES = [
                       ("licorne", None, "magique, à la crinière toute douce")]),
 ]
 DOUDOUS = [
-    ("Doudous", [("plat", "doudou-plat", None), ("personnalisé", "doudou-personnalise", None)]),
+    ("Doudous", [("plat", "doudou-plat", None), ("personnalisé", "doudou-personnalise", None),
+                 ("couverture", "couverture-doudou", None)]),
+    ("Bébé", [("plaid bébé", "plaid-bebe", None), ("lange", "lange-bebe", None)]),
     ("Par animal", [(a, "doudou-lapin" if a == "lapin" else None, None) for a in
                     ["lapin", "ours", "renard", "vache", "girafe", "éléphant", "souris", "mouton", "lion",
                      "dinosaure", "hippopotame", "panda", "tortue"]]),
@@ -63,6 +65,41 @@ RACINES = [("Peluches", "peluche", "peluche", PELUCHES), ("Doudous", "doudou", "
 # Collections dont la copy vit deja dans maquette-v2/cats_seo.py (catalogue.py) : ici, seulement le maillage.
 COPY_EXISTANTE = {"peluche", "doudou", "doudou-plat", "doudou-personnalise", "doudou-lapin", "ours-en-peluche",
                   "cadeau-naissance", "cadeau-naissance-garcon", "coffret-naissance"}
+
+# Couverture, plaid et lange (Raji, 23/10 : visibles dans le méga menu), par type produit.
+BEBE = {
+    "couverture-doudou": ("Couverture", "Couverture doudou", {
+        "title": "Couverture doudou, à rouler ou à déplier",
+        "seo": {"title": "Couverture doudou toute douce | Calinuage",
+                "description": "Couverture doudou avec une tête d'animal en peluche : roulée, c'est un doudou, dépliée, une "
+                               "couverture de 76 x 76 cm. Livraison offerte."},
+        "intro": "Une tête d'animal toute douce et un grand carré velours : roulée, c'est un doudou, dépliée, une couverture.",
+        "seo_h2": "Bien choisir sa couverture doudou",
+        "seo_texte": ["La couverture doudou réunit deux câlins en un : une tête d'animal en peluche à serrer, et un grand "
+                      "carré de 76 x 76 cm qui couvre les genoux dans la poussette ou sur le canapé.",
+                      "Lapin, agneau, éléphant ou ours : choisissez l'animal qui lui ressemble. Chaque couverture arrive "
+                      "roulée et nouée d'un ruban, prête à offrir."]}),
+    "plaid-bebe": ("Plaid", "Plaid bébé", {
+        "title": "Plaid bébé, tricoté en coton",
+        "seo": {"title": "Plaid bébé tricoté 100 % coton | Calinuage",
+                "description": "Plaid bébé tricoté en 100 % coton, 90 x 70 cm, avec ses petits jours ajourés et son bord "
+                               "picot. Cinq coloris doux. Livraison offerte."},
+        "intro": "Une maille 100 % coton, des petits jours ajourés et un bord picot : le plaid bébé en cinq coloris doux.",
+        "seo_h2": "Bien choisir son plaid bébé",
+        "seo_texte": ["Le plaid bébé tricoté se pose sur les jambes dans la poussette, habille le transat ou le canapé. "
+                      "Ses 90 x 70 cm en font un compagnon facile à emporter.",
+                      "Rose, crème, beige, vert sauge ou bleu : chaque coloris a sa page, avec ses photos."]}),
+    "lange-bebe": ("Lange", "Lange bébé", {
+        "title": "Lange bébé, en mousseline",
+        "seo": {"title": "Lange bébé en mousseline imprimé | Calinuage",
+                "description": "Lange bébé en mousseline de coton et polyester, 80 x 65 cm, imprimé oursons et bordé de "
+                               "franges. Léger, il sert du matin au soir. Livraison offerte."},
+        "intro": "Un grand carré de mousseline imprimé d'oursons et bordé de franges, léger et doux.",
+        "seo_h2": "À quoi sert un lange bébé",
+        "seo_texte": ["Protège-épaule au moment du rot, petite couverture des jours chauds, tapis à langer d'appoint : "
+                      "le lange en mousseline sert du matin au soir.",
+                      "Coton et polyester, 80 x 65 cm : il se plie dans le sac à langer et se lave facilement."]}),
+}
 
 TAILLE = ("Comment choisir la bonne taille ?",
           "Les petites peluches, de 9 à 17 cm, suivent partout : poche, sac, cartable. Les moyennes, de 25 à 42 cm, "
@@ -127,13 +164,18 @@ def arbre():
         for famille, membres in familles:
             for a, handle, trait in membres:
                 h = handle or f"{prefixe}-{slug(a)}"
-                if h in COPY_EXISTANTE:
+                if h in BEBE:
+                    copy = dict(BEBE[h][2], faq=[OFFRIR, RETOUR])
+                elif h in COPY_EXISTANTE:
                     copy = None
                 elif prefixe == "peluche":
                     copy = _copy_peluche(a, trait, famille)
                 else:
                     copy = _copy_doudou(a)
-                if prefixe == "peluche":
+                if h in BEBE:
+                    regle = [("TYPE", "EQUALS", BEBE[h][0])]
+                    menu = BEBE[h][1]
+                elif prefixe == "peluche":
                     regle = [("TAG", "EQUALS", f"peluche:{slug(a)}")]
                     menu = "Ours en peluche" if h == "ours-en-peluche" else f"Peluche {a}"
                 elif prefixe == "doudou" and famille == "Par animal":

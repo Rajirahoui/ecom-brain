@@ -17,6 +17,7 @@ import cats_seo  # noqa: E402
 BOUTIQUE = "016bth-kb.myshopify.com"
 
 REGLES = {
+    "peluche": [("TYPE", "EQUALS", "Peluche")],
     "doudou": [("TYPE", "CONTAINS", "Doudou")],
     "doudou-personnalise": [("TAG", "EQUALS", "format:perso")],
     "doudou-lapin": [("TAG", "EQUALS", "animal:lapin")],
@@ -29,9 +30,11 @@ REGLES = {
 
 COFFRET = {
     "title": "Coffret naissance",
-    "intro": "Un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.",
-    "seo": {"title": "Coffret naissance : doudou, plaid bébé et carte | Calinuage",
-            "description": "Coffret naissance prêt à offrir : un doudou testé dès la naissance, un plaid bébé tout doux et votre carte, dans une boîte qui se garde. Livraison offerte."},
+    "intro": "Le trio naissance : une peluche kawaii au choix, un doudou plat lapin et un lange, tous deux imprimés d'ours. "
+             "Livré en trois colis, sans boîte cadeau.",
+    "seo": {"title": "Coffret naissance : peluche, doudou et lange | Calinuage",
+            "description": "Cadeau de naissance : une peluche kawaii au choix, un doudou plat lapin et un lange assortis, "
+                           "livrés en trois colis. Livraison offerte."},
     "seo_h2": "", "seo_texte": [], "faq": [],
 }
 

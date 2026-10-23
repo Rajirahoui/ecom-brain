@@ -19,14 +19,15 @@ def _feuilles(liens):
     return out
 
 
-def test_menu_principal_suit_la_carte_seo():
+def test_menu_principal_suit_l_arborescence():
+    """Raji, 21/10 : arborescence complète, Peluches en tête, familles en colonnes, une sous-collection par animal."""
     m = navigation.menus_attendus()["main-menu"]
-    assert [t for t, _, _ in m] == ["Doudous", "Peluches", "Doudou personnalisé", "Cadeau de naissance", "Conseils"]
-    doudous, peluches = m[0], m[1]
-    assert doudous[1] == "/collections/doudou"
-    assert [c[0] for c in doudous[2]] == ["Doudous", "Par animal"]
-    assert [c[0] for c in peluches[2]] == ["Forêt", "Ferme", "Savane et banquise", "Fantastiques", "Domestiques", "Pour dormir"]
+    assert [t for t, _, _ in m] == ["Peluches", "Doudous", "Cadeau de naissance", "Conseils"]
+    peluches = m[0]
+    assert peluches[1] == "/collections/peluche"
+    assert [c[0] for c in peluches[2]] == ["Forêt", "Ferme", "Savane et banquise", "Mer et rivière", "Domestiques", "Fantastiques"]
     assert ("Ours en peluche", "/collections/ours-en-peluche") in [(t, u) for t, u, _ in peluches[2][0][2]]
+    assert ("Peluche chat", "/collections/peluche-chat") in [(t, u) for c in peluches[2] for t, u, _ in c[2]]
 
 
 def test_trois_niveaux_au_plus():
@@ -59,6 +60,9 @@ def test_elagage_a_quatre_produits_actifs():
     assert [t for t, _, _ in out] == ["Doudous", "Conseils"]
     assert [p[0] for p in out[0][2][0][2]] == ["Doudou lapin"]
     assert [c[0] for c in out[1][2]] == ["Choisir", "Sécurité"]
+    # une entrée dont la page passe le seuil reste, en lien simple, même sans colonne
+    out = navigation.elaguer(arbre, dict(comptes, peluche=12), articles_publies=set())
+    assert ("Peluches", "/collections/peluche", []) in out
 
 
 def test_ecriture_refuse_une_autre_boutique():
@@ -75,7 +79,7 @@ def test_ecriture_refuse_une_autre_boutique():
 def test_collections_depuis_cats_seo():
     import catalogue
     c = catalogue.collections_attendues()
-    assert set(c) == {"doudou", "doudou-personnalise", "doudou-lapin", "ours-en-peluche",
+    assert set(c) == {"peluche", "doudou", "doudou-personnalise", "doudou-lapin", "ours-en-peluche",
                       "doudou-plat", "cadeau-naissance", "cadeau-naissance-garcon", "coffret-naissance"}
     assert c["doudou"]["title"] == "Doudou bébé, tous nos doudous"
     assert c["doudou-lapin"]["seo"]["title"].endswith("| Calinuage")
@@ -192,6 +196,62 @@ def test_produits_refuse_une_autre_boutique():
     raise AssertionError("produits_dev.poser a écrit sans vérifier la boutique")
 
 
+def test_fiches_peluches_copy_conforme():
+    """Zéro tiret cadratin, zéro âge, zéro certificat ; 3 bénéfices, 3 cartes ; SEO dans les longueurs."""
+    import fiches_peluches as fp
+    for cle, f in fp.FICHES.items():
+        texte = " ".join([f["titre"], f["accroche"], *f["benefices"], f["pourquoi"]["titre"],
+                          *[c["titre"] + " " + c["texte"] for c in f["pourquoi"]["cartes"]], *f["histoire"], *f["details"],
+                          f["seo_titre"], f["seo_desc"], *[a for _, a in f["photos"]]])
+        assert "\u2014" not in texte, cle
+        assert not re.search(r"certific|EN ?71|norme|dès la naissance|\b\d+\s*(mois|ans)\b|3\+", texte, re.I), cle
+        assert len(f["benefices"]) == 3 and len(f["pourquoi"]["cartes"]) == 3, cle
+        assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (cle, len(f["seo_titre"]), len(f["seo_desc"]))
+        assert len({i for i, _ in f["photos"]}) == len(f["photos"]), cle
+
+def test_peluches_hors_collections_naissance():
+    """Peluches marquées 3 ans et plus : jamais dans « Cadeau de naissance » (règle TAG cadeau)."""
+    import fiches_peluches as fp
+    assert not [k for k, f in fp.FICHES.items() if {"cadeau", "cadeau-garcon"} & set(f["tags"])]
+
+def test_fiches_peluches_prix_au_dessus_du_plancher():
+    import fiches_peluches as fp
+    for cle, f in fp.FICHES.items():
+        assert all(float(p) >= 19.90 for p in f["prix"].values()), cle
+
+
+def test_fiches_couleurs_h1_seo_et_copy():
+    """Une couleur = une fiche : H1 commence par le mot-clé « Peluche », SEO dans les longueurs, handles uniques."""
+    import fiches_couleurs as fc
+    vus = set()
+    for fam, vals in fc.VALEURS.items():
+        assert fc.FAMILLES[fam]["vedette"] in vals, fam
+        for v in vals:
+            f = fc.fiche(fam, v)
+            texte = " ".join([f["titre"], f["accroche"], *f["benefices"], *f["histoire"], *f["details"], f["seo_titre"], f["seo_desc"],
+                              f["pourquoi"]["titre"], *[c["titre"] + c["texte"] for c in f["pourquoi"]["cartes"]]])
+            assert f["titre"].startswith("Peluche "), (fam, v)
+            assert "\u2014" not in texte and not re.search(r"certific|EN ?71|norme|dès la naissance|\b\d+\s*(mois|ans)\b", texte, re.I), (fam, v)
+            assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (fam, v, len(f["seo_titre"]), len(f["seo_desc"]))
+            assert f["handle"] not in vus, f["handle"]
+            vus.add(f["handle"])
+    assert len(vus) == 36
+
+
+def test_arborescence_h1_seo_et_boucle():
+    import arborescence as ar
+    noeuds = ar.arbre()
+    handles = [n["handle"] for n in noeuds]
+    assert len(handles) == len(set(handles))
+    for n in noeuds:
+        c = n["copy"]
+        if c:
+            assert c["title"].split(",")[0] == n["menu"], n["handle"]  # H1 = mot-cle du menu
+            assert len(c["seo"]["title"]) <= 60 and 110 <= len(c["seo"]["description"]) <= 160, (n["handle"], len(c["seo"]["description"]))
+            assert "\u2014" not in " ".join([c["title"], c["intro"], *c["seo_texte"], c["seo"]["description"]])
+    assert {n["handle"] for n in noeuds if n["copy"] is None} <= ar.COPY_EXISTANTE | {"peluche", "doudou", "cadeau-naissance"}
+
+
 def test_fermeture_de_fenetre_echoue_bruyamment():
     """I-4 : si le retour en DRAFT échoue, fermer() lève au lieu de laisser un produit actif en silence."""
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
@@ -215,6 +275,47 @@ def test_fermeture_de_fenetre_echoue_bruyamment():
     raise AssertionError("fermer() a avalé un échec de retour en DRAFT")
 
 
+def test_menu_v2_sans_collection_vide():
+    """Raji, 23/10 : les collections vides sortent du menu (remplace le choix du 21/10)."""
+    import navigation as nav
+    import arborescence as ar
+    comptes = {n["handle"]: 2 for n in ar.arbre()}
+    comptes.update({"peluche-cheval": 0, "doudou-souris": 0})
+    menu = nav.menu_v2(comptes, set())
+    urls = [u for _, u, cols in menu for _, uu, liens in cols for _, u2, _ in liens for u in (u2,)]
+    assert "/collections/peluche-cheval" not in urls and "/collections/doudou-souris" not in urls
+    assert "/collections/peluche-lion" in urls
+
+
+def test_menu_v2_colonne_bebe():
+    import navigation as nav
+    import arborescence as ar
+    menu = nav.menu_v2({n["handle"]: 3 for n in ar.arbre()}, set())
+    doudous = dict((t, liens) for t, _, cols in menu if t == "Doudous" for t, _, liens in cols)
+    assert [u for _, u, _ in doudous["Bébé"]] == ["/collections/plaid-bebe", "/collections/lange-bebe"]
+    assert {"/collections/doudou-plat", "/collections/couverture-doudou"} <= {u for _, u, _ in doudous["Doudous"]}
+    assert list(doudous)[:2] == ["Doudous", "Bébé"]
+
+
+def test_collections_bebe_et_coffret_disent_vrai():
+    import re
+    import arborescence as ar
+    import catalogue
+    bebe = {n["handle"]: n for n in ar.arbre() if n["handle"] in ("couverture-doudou", "plaid-bebe", "lange-bebe")}
+    assert {h: n["regle"] for h, n in bebe.items()} == {
+        "couverture-doudou": [("TYPE", "EQUALS", "Couverture")], "plaid-bebe": [("TYPE", "EQUALS", "Plaid")],
+        "lange-bebe": [("TYPE", "EQUALS", "Lange")]}
+    for h, n in bebe.items():
+        c = n["copy"]
+        assert len(c["seo"]["title"]) <= 60 and 120 <= len(c["seo"]["description"]) <= 160, h
+        t = " ".join([c["title"], c["intro"], c["seo"]["title"], c["seo"]["description"], *c["seo_texte"]])
+        assert "—" not in t and not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir)\b|dès la naissance", t, re.I), h
+    co = catalogue.COFFRET
+    t = " ".join([co["title"], co["intro"], co["seo"]["title"], co["seo"]["description"]])
+    assert not re.search(r"plaid|carte|boîte qui|dès la naissance|testé", t, re.I), t
+    assert "trois colis" in t and len(co["seo"]["title"]) <= 60 and 120 <= len(co["seo"]["description"]) <= 160
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
@@ -224,3 +325,4 @@ if __name__ == "__main__":
         except Exception as e:  # noqa: BLE001
             echecs += 1; print("FAIL", t.__name__, type(e).__name__, str(e)[:300])
     print(f"{len(tests) - echecs}/{len(tests)} verts"); sys.exit(1 if echecs else 0)
+

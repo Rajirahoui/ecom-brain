@@ -83,38 +83,38 @@ def menus_attendus():
 SEUIL = 4  # règle 4 de la carte SEO : une collection entre au menu à 4 produits actifs
 
 
-def _garder(url, comptes, articles_publies):
+def _garder(url, comptes, articles_publies, seuil=SEUIL):
     if url.startswith("/collections/"):
-        return comptes.get(url.split("/")[2], 0) >= SEUIL
+        return comptes.get(url.split("/")[2], 0) >= seuil
     if url.startswith("/blogs/conseils/"):
         return url.split("/")[3] in articles_publies
     return True
 
 
-def elaguer(arbre, comptes, articles_publies):
+def elaguer(arbre, comptes, articles_publies, seuil=SEUIL):
     """Retire les liens vers une collection de moins de SEUIL produits actifs ou un article non publié,
     puis les colonnes restées vides ; une entrée de niveau 1 reste tant que sa propre page passe le seuil."""
     sortie = []
     for t, u, enfants in arbre:
         if not enfants:
-            if _garder(u, comptes, articles_publies):
+            if _garder(u, comptes, articles_publies, seuil):
                 sortie.append((t, u, []))
             continue
         cols = []
         for tt, uu, petits in enfants:
             if petits:
-                gardes = [x for x in petits if _garder(x[1], comptes, articles_publies)]
+                gardes = [x for x in petits if _garder(x[1], comptes, articles_publies, seuil)]
                 if gardes:
                     cols.append((tt, uu, gardes))
-            elif _garder(uu, comptes, articles_publies):
+            elif _garder(uu, comptes, articles_publies, seuil):
                 cols.append((tt, uu, []))
-        if _garder(u, comptes, articles_publies):
+        if _garder(u, comptes, articles_publies, seuil):
             # sans colonne restante, l'entrée reste un lien simple vers sa propre page
             sortie.append((t, u, cols))
     return sortie
 
 
-TITRES = {"main-menu": "Menu principal", "footer": "Pied de page",
+TITRES = {"main-menu": "Menu principal", "menu-v2": "Menu principal (thème v3)", "footer": "Pied de page",
           "menu-apercu": "Menu complet (aperçu du thème)", "pied-apercu": "Pied de page complet (aperçu du thème)"}
 
 
@@ -150,6 +150,18 @@ def _poser_menu(env, handle, liens, par_handle, transport):
     print("menu pose :", handle, len(liens), "entrées de niveau 1")
 
 
+def menu_v2(comptes, articles_publies):
+    """Menu du thème v3 (Raji, 23/10) : arbre complet sans aucune collection vide ; main-menu reste intact jusqu'à la bascule."""
+    return elaguer(menus_attendus()["main-menu"], comptes, articles_publies, seuil=1)
+
+
+def poser_v2(env, transport=None):
+    verifier_boutique(env, BOUTIQUE, transport=transport)
+    par_handle = {m["handle"]: m["id"] for m in graphql(env, "{ menus(first: 50) { nodes { id handle } } }",
+                                                         transport=transport)["data"]["menus"]["nodes"]}
+    _poser_menu(env, "menu-v2", menu_v2(*etat_catalogue(env, transport)), par_handle, transport)
+
+
 def poser(env, transport=None):
     """main-menu et footer = version élaguée (ce que voit le public) ;
     menu-apercu et pied-apercu = structure complète, lue par le thème Calinuage tant qu'il est en aperçu."""
@@ -166,4 +178,4 @@ def poser(env, transport=None):
 
 
 if __name__ == "__main__":
-    poser(charger_env("~/.shopify-calinuage.env"))
+    (poser_v2 if sys.argv[1:] == ["--v2"] else poser)(charger_env("~/.shopify-calinuage.env"))
