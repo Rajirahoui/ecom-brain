@@ -41,4 +41,17 @@ Après le mapping, recompter les produits ACTIVE dans Shopify : DSERS a déjà r
 | Peluche oie bleue, 50 cm, toute molle (`/products/peluche-oie-bleue`) | Peluche oie blanche | `14:173#Blue;152:201336175#About 50cm` |
 | Peluche oie arc-en-ciel, 50 cm, toute molle (`/products/peluche-oie-arc-en-ciel`) | Peluche oie blanche | `14:100018786#Color;152:201336175#About 50cm` |
 
-Coché quand c'est fait : [ ] tout mappé · [ ] ACTIVE recomptés
+
+## Trio naissance (ACTIVE depuis le 23/10) : mapping en lot (« Bundle »)
+
+`/products/trio-naissance-peluche-doudou-plat-lange`, 14 variantes « Peluche ». Chaque variante = **3 articles** :
+
+| Article | Produit fournisseur (celui déjà mappé sur la fiche) | Variante |
+|---|---|---|
+| Peluche kawaii 16 cm | celui de `/products/peluche-<animal>-kawaii-16-cm` | l'animal de la variante du trio |
+| Doudou plat lapin | celui de `/products/doudou-plat-lapin-gaze-de-coton` | « Têtes d'ours » (Bear head) |
+| Lange mousseline | celui de `/products/lange-bebe-mousseline-oursons` | unique |
+
+Tant que ce n'est pas fait, une commande du trio ne part pas toute seule : la passer à la main dans DSERS.
+
+Coché quand c'est fait : [ ] tout mappé · [ ] trio en lot · [ ] ACTIVE recomptés
