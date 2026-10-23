@@ -1,0 +1,143 @@
+{
+ "_source": "Admin API 23/10 + photos lues ; port 1,99 (inconnu) ; palier = le plus bas qui passe x2,5",
+ "E2": {
+  "id": "16108589351243",
+  "nature": "girafe debout, taches orange, crinière brune",
+  "fiches": 1,
+  "matiere": "peluche douce, rembourrage fibre",
+  "tailles": {
+   "20cm": 5.42,
+   "30cm": 9.15
+  },
+  "prix": {
+   "20cm": 19.9,
+   "30cm": 29.9
+  }
+ },
+ "E3": {
+  "id": "16108589384011",
+  "nature": "dinosaures pastel tout ronds",
+  "fiches": 5,
+  "refus": {
+   "74926452539723": "femme",
+   "74926452605259": "femme",
+   "74926452638027": "femme"
+  },
+  "valeurs": {
+   "1": "Tricératops turquoise",
+   "2": "Brontosaure vert",
+   "3": "Ptérodactyle violet",
+   "4": "T-rex corail",
+   "5": "Stégosaure beige"
+  },
+  "couts": {
+   "1": {
+    "30cm": 9.14,
+    "50cm": 18.02
+   },
+   "2": {
+    "30cm": 7.35,
+    "50cm": 14.56
+   },
+   "3": {
+    "30cm": 7.95,
+    "50cm": 18.41
+   },
+   "4": {
+    "30cm": 9.92,
+    "50cm": 20.53
+   },
+   "5": {
+    "30cm": 7.61,
+    "50cm": 15.69
+   }
+  },
+  "prix": {
+   "1": {
+    "30cm": 29.9,
+    "50cm": 54.9
+   },
+   "2": {
+    "30cm": 24.9,
+    "50cm": 44.9
+   },
+   "3": {
+    "30cm": 24.9,
+    "50cm": 54.9
+   },
+   "4": {
+    "30cm": 29.9,
+    "50cm": 59.9
+   },
+   "5": {
+    "30cm": 24.9,
+    "50cm": 44.9
+   }
+  }
+ },
+ "E4": {
+  "id": "16108589416779",
+  "nature": "dinosaures à poil doux, mot « Goodsee » brodé sur le flanc",
+  "fiches": 4,
+  "refus": {
+   "74926452965707": "texte anglais",
+   "74926452998475": "texte anglais",
+   "74926453031243": "texte anglais",
+   "74926453064011": "main d'enfant"
+  },
+  "valeurs": {
+   "A": "Tricératops vert",
+   "B": "Stégosaure vert",
+   "C": "Brachiosaure turquoise",
+   "D": "T-rex vert"
+  },
+  "couts": {
+   "A": 7.33,
+   "B": 7.18,
+   "C": 7.1,
+   "D": 6.98
+  },
+  "taille": "30 cm",
+  "prix": {
+   "A": 24.9,
+   "B": 24.9,
+   "C": 24.9,
+   "D": 24.9
+  }
+ },
+ "E5": {
+  "id": "16108589285707",
+  "nature": "tortue de mer verte, carapace à motifs",
+  "fiches": 1,
+  "refus": {
+   "74926451753291": "fillette",
+   "74926451786059": "fillette",
+   "74926451884363": "fillette"
+  },
+  "tailles": {
+   "22cm": 6.44,
+   "28cm": 10.29
+  },
+  "prix": {
+   "22cm": 24.9,
+   "28cm": 34.9
+  }
+ },
+ "E6": {
+  "id": "16108589252939",
+  "nature": "hérisson assis, ventre beige, piquants gris bruns",
+  "fiches": 1,
+  "tailles": {
+   "11cm": 4.4,
+   "13cm": 7.68,
+   "17cm": 9.29,
+   "22cm": 12.5
+  },
+  "prix": {
+   "11cm": 19.9,
+   "13cm": 24.9,
+   "17cm": 29.9,
+   "22cm": 39.9
+  }
+ }
+}

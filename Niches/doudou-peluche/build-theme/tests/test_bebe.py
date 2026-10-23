@@ -185,6 +185,23 @@ def test_doublon_de_slide_detecte():
         assert cp.doublon(d / "01-couverture.png") is None
 
 
+def test_fiches_peluches_23_copy_et_coefficient():
+    import re
+    import fiches_nouvelles as fn
+    assert set(fn.FICHES_NOUV) == {"girafe", "dino-pastel", "dino-doux", "tortue", "herisson"}
+    for cle, f in fn.FICHES_NOUV.items():
+        t = _texte(f)
+        assert f["titre"].startswith("Peluche ") and f["statut"] == "DRAFT", cle
+        assert "—" not in t and not re.search(r"certific|EN ?71|norme|dès la naissance|\b\d+\s*(mois|ans)\b|3\+", t, re.I), cle
+        assert len(f["benefices"]) == 3 and len(f["pourquoi"]["cartes"]) == 3 and max(map(len, f["benefices"])) <= 38, cle
+        assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (cle, len(f["seo_titre"]), len(f["seo_desc"]))
+        for k, prix in f["prix"].items():
+            assert float(prix) / (f["couts"][k] + 1.99) >= 2.5 and float(prix) >= 19.90, (cle, k, prix)
+    for fam, vals in fn.VALEURS_NOUV.items():
+        handles = {fn.fc.fiche(fam, v, fn.FAMILLES_NOUV)["handle"] for v in vals}
+        assert len(handles) == len(vals), fam
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
