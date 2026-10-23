@@ -1126,3 +1126,125 @@ for _cle, _d in SERIES_NOUV.items():
         PRODUITS[_cle]["image3"] = None
     GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": True,
                       "ordre": list(zip([s[1] for s in PRODUITS[_cle]["slides"]], _d["alts"]))}
+
+
+SERIES_PLUS = {
+    "oie-50": dict(
+        dossier="oie-50", fiche="16108589678923",
+        locks=["oie-50/produit/blanche.jpg", "oie-50/produit/famille.jpg"],
+        decrit=("a big floppy goose plush, 50 cm long, lying flat: fluffy snow white fur, a long neck, a flat orange "
+                "beak, small black eyes, two soft wings, two long dangling orange legs with webbed feet"),
+        image3=("Image 3 = the same goose in its other colours (yellow, grey, beige, pink, blue, rainbow): use it ONLY "
+                "when the scene asks for several of them, and keep each one exactly as shown."),
+        couverture="The white goose plush lying flat on the fluffy cream rug, wings open, legs stretched back, seen from slightly above.",
+        calin="hugs the big white goose plush against him with both arms, its long legs dangling, laughing",
+        titres=("Une oie toute molle.", "Le meilleur coussin."),
+        vie="The white goose plush lying across a child's bed among pale blue pillows, morning light.",
+        detail="Close-up of the goose plush's head, beak and fluffy neck.",
+        annotations=(("Bec tout doux", "the beak"), ("Poil duveteux", "the fur of the neck")),
+        nu="Three geese of image 3 in different colours lying side by side on the cream rug, seen from above.",
+        taille="Side view of the white goose plush lying on a white bed. Draw one thin deep blue #3D6A8E horizontal "
+               "dimension line with small end ticks from its beak to the tip of its feet, and engrave the label "
+               "\"50 cm\" centred just below the line, same soft serif, about 7% of the image height. Nothing else written.",
+        synthese="The white goose plush lying flat on the cream rug, seen from slightly above.",
+        bandeau=("Toute molle", "50 cm"),
+        alts=["Grande peluche oie blanche toute molle sur un tapis crème", "Un petit garçon rit en serrant la grande peluche oie blanche",
+              "Peluche oie blanche allongée sur un lit d'enfant", "Gros plan sur le bec et le cou duveteux de la peluche oie",
+              "Trois peluches oie de couleurs différentes sur un tapis", "Peluche oie blanche de 50 cm de long",
+              "Peluche oie : livraison offerte, retours 14 jours, toute molle, 50 cm"]),
+    "ours-boucle": dict(
+        dossier="ours-boucle", fiche="16108589646155",
+        locks=["ours-boucle/produit/beige.jpg", "ours-boucle/produit/paire.jpg"],
+        decrit=("a classic sitting teddy bear, 29 cm: curly light beige fur with tight rosette curls all over, round "
+                "ears, a short lighter muzzle with a brown stitched nose, small shiny black eyes, soft round paws"),
+        image3="Image 3 = the same bear in brown next to the beige one: use the brown one ONLY when the scene asks for both.",
+        couverture="The beige curly teddy bear sitting on the fluffy cream rug, front view at its eye level.",
+        calin="hugs the beige curly teddy bear tightly against his cheek, eyes closed",
+        titres=("Son premier nounours.", "Il veille sur la chambre."),
+        vie="The beige curly teddy bear sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the teddy bear's face and curly fur.",
+        annotations=(("Poil tout bouclé", "the fur of the head"), ("Museau tout doux", "the muzzle")),
+        nu="The beige and the brown teddy bears of image 3 sitting side by side in a small white armchair, soft light.",
+        taille="The beige teddy bear sitting on a white bedside table next to a plain white mug for scale. Draw one thin "
+               "deep blue #3D6A8E vertical dimension line with small end ticks from the table to the top of its ears, and "
+               "engrave the label \"29 cm\" beside it in the same soft serif, about 7% of the image height. Nothing else written.",
+        synthese="The beige teddy bear sitting on the cream rug, front view.",
+        bandeau=("Poil bouclé", "29 cm"),
+        alts=["Peluche ours beige tout bouclé assis sur un tapis crème", "Un petit garçon serre l'ours beige tout bouclé contre sa joue",
+              "Peluche ours beige tout bouclé sur un lit d'enfant", "Gros plan sur le poil bouclé et le museau de l'ours beige",
+              "Peluches ours beige et ours brun dans un petit fauteuil", "Peluche ours beige de 29 cm, assis",
+              "Peluche ours tout bouclé : livraison offerte, retours 14 jours, poil bouclé, 29 cm"]),
+    "singe": dict(
+        dossier="singe", fiche="16108589121867",
+        locks=["singe/produit/rose.jpg", "singe/produit/famille.jpg"],
+        decrit=("a pink monkey plush, 70 cm with its arms: soft pink fur, a cream face with big round cartoon eyes, a "
+                "smiling mouth and round ears, very long thin arms and legs ending in cream hands and feet that close "
+                "with hook and loop, a long curled tail"),
+        image3=("Image 3 = the same monkey in its four colours (red, pink, brown, orange) hanging by their arms: use it "
+                "ONLY when the scene asks for several, and keep each one exactly as shown."),
+        couverture="The pink monkey plush hanging by its long arms from a white wooden coat rack, front view.",
+        calin="has the pink monkey plush's long arms wrapped around his neck, laughing",
+        titres=("Il s'accroche partout.", "Le clown de la chambre."),
+        vie="The pink monkey plush hanging by its hands from the rail of a child's bed, morning light.",
+        detail="Close-up of the monkey plush's face and one of its closed hands.",
+        annotations=(("Mains à scratch", "a hand"), ("Bouille rieuse", "the face")),
+        nu="The four monkeys of image 3 hanging side by side by their arms from a white shelf, soft light.",
+        taille="The pink monkey plush lying stretched out flat on a white bed, arms open, plenty of calm space around.",
+        t_taille="70 cm, bras compris.",
+        synthese="The four monkeys of image 3 hanging side by side from a white wooden rail, front view.",
+        bandeau=("Mains à scratch", "70 cm"),
+        alts=["Peluche singe rose suspendue par ses longs bras à un portemanteau", "Un petit garçon rit, les longs bras du singe rose autour du cou",
+              "Peluche singe rose accrochée au lit d'enfant", "Gros plan sur la bouille et la main à scratch du singe rose",
+              "Quatre peluches singe suspendues à une étagère", "Peluche singe rose de 70 cm, bras compris",
+              "Peluches singe à longs bras : livraison offerte, retours 14 jours, mains à scratch, 70 cm"]),
+    "avocat": dict(
+        dossier="avocat", fiche="16108588990795",
+        locks=["avocat/produit/face.jpg", "avocat/produit/visage.jpg"],
+        decrit=("an avocado plush shaped like half an avocado: light lime green front, a darker green edge, a big round "
+                "brown plush pit in the middle, a winking embroidered face with pink cheeks, two short brown plush legs "
+                "with round feet, a small loop on top"),
+        image3="Image 3 = a close-up of the same face, for the embroidery only.",
+        couverture="The avocado plush sitting on the fluffy cream rug, its little legs in front, front view at its eye level.",
+        calin="hugs the avocado plush against his chest with both arms, laughing",
+        titres=("Il fait un clin d'œil.", "Le coussin rigolo."),
+        vie="The avocado plush sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the avocado plush's winking face and the top of its brown pit.",
+        annotations=(("Clin d'œil brodé", "the winking eye"), ("Gros noyau doux", "the pit")),
+        nu="The avocado plush sitting in a small white armchair, soft light.",
+        taille="The avocado plush sitting on a white bed, front view, plenty of calm space around.",
+        t_taille="En 45 cm ou 60 cm.",
+        synthese="The avocado plush sitting on the cream rug, front view.",
+        bandeau=("Clin d'œil brodé", "45 ou 60 cm"),
+        alts=["Peluche avocat assise sur un tapis crème", "Un petit garçon rit en serrant la peluche avocat",
+              "Peluche avocat sur un lit d'enfant", "Gros plan sur le clin d'œil brodé de la peluche avocat",
+              "Peluche avocat dans un petit fauteuil blanc", "Peluche avocat, en 45 ou 60 cm",
+              "Peluche avocat : livraison offerte, retours 14 jours, clin d'œil brodé, 45 ou 60 cm"]),
+    "ours-coeur": dict(
+        dossier="ours-coeur", fiche="16108588958027",
+        locks=["ours-coeur/produit/face.jpg", "ours-coeur/produit/profil.jpg"],
+        decrit=("a sitting teddy bear, 25 cm: silky light beige fur, a cream muzzle with a brown stitched nose, small "
+                "black bead eyes, cream paw pads, holding against its belly a big red plush heart with the word "
+                "\"Love\" embroidered in white script (keep this word exactly)"),
+        image3="Image 3 = the same bear seen from the side, for its body shape only.",
+        couverture="The teddy bear with its red heart sitting on the fluffy cream rug, front view at its eye level.",
+        calin="holds the teddy bear with the red heart against his cheek with both hands, smiling",
+        titres=("Un je t'aime en peluche.", "Il garde son cœur pour vous."),
+        vie="The teddy bear with its red heart sitting on a child's bed against a pale blue pillow, morning light.",
+        detail="Close-up of the red heart with the embroidered word and the bear's paws holding it.",
+        annotations=(("Cœur brodé", "the heart"), ("Poil soyeux", "the fur of the head")),
+        nu="The teddy bear with its red heart sitting on a white shelf next to two picture books with plain covers, soft light.",
+        taille="The teddy bear sitting on a white bedside table next to a plain white mug for scale. Draw one thin deep "
+               "blue #3D6A8E vertical dimension line with small end ticks from the table to the top of its ears, and "
+               "engrave the label \"25 cm\" beside it in the same soft serif, about 7% of the image height. Nothing else written.",
+        synthese="The teddy bear with its red heart sitting on the cream rug, front view.",
+        bandeau=("Cœur brodé", "25 cm"),
+        alts=["Peluche ours beige avec son cœur rouge, assis sur un tapis crème", "Un petit garçon tient l'ours au cœur rouge contre sa joue",
+              "Peluche ours au cœur rouge sur un lit d'enfant", "Gros plan sur le cœur rouge brodé Love de la peluche ours",
+              "Peluche ours au cœur rouge sur une étagère, à côté de livres", "Peluche ours au cœur rouge de 25 cm, assis",
+              "Peluche ours cœur : livraison offerte, retours 14 jours, cœur brodé, 25 cm"]),
+}
+
+for _cle, _d in SERIES_PLUS.items():
+    PRODUITS[_cle] = serie(_d)
+    GALERIES[_cle] = {"fiche": "gid://shopify/Product/" + _d["fiche"], "garder": True,
+                      "ordre": list(zip([s[1] for s in PRODUITS[_cle]["slides"]], _d["alts"]))}

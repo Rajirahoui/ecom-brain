@@ -174,7 +174,7 @@ def test_scission_bebe_reste_en_brouillon_et_hors_ligne():
 
 def test_carrousels_peluches_23_alignes_et_references_presentes():
     import carrousel_peluches as cp
-    for cle in ("girafe", "dino-pastel", "dino-doux", "tortue", "herisson"):
+    for cle in ("girafe", "dino-pastel", "dino-doux", "tortue", "herisson", "oie-50", "ours-boucle", "singe", "avocat", "ours-coeur"):
         g, p = cp.GALERIES[cle], cp.PRODUITS[cle]
         assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]] and len(g["ordre"]) == 7, cle
         assert all((cp.REFS / l).exists() for l in p["locks"]), cle
