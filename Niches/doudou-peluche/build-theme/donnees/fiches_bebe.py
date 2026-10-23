@@ -271,9 +271,10 @@ FAMILLES_BEBE = {
 }
 FAMILLES_BEBE["doudou-plat-lapin"] = dict(option="Imprimé", vedette="Têtes d'ours", pastilles="Imprimé", gabarit=doudou_plat,
                                          slides=["05", "07"], fiches=FICHES_BEBE, statut="DRAFT", type="Doudou", format="plat")
-# Toutes les slides de l'oie montrent le coloris crème : aucune ne va sur une autre page.
+# Toutes les slides de l'oie montrent le coloris crème : aucune ne va sur une autre page. Fiche standard (pas de gabarit
+# perso, qui montrait un ours illustré) : elle porte le champ prénom des produits format:perso (23/10).
 FAMILLES_BEBE["doudou-oie-prenom"] = dict(option="Coloris", vedette="Crème", pastilles="Coloris", gabarit=oie, slides=[],
-                                         fiches=FICHES_BEBE, statut="DRAFT", type="Doudou", format="plat", gabarit_theme="perso")
+                                         fiches=FICHES_BEBE, statut="DRAFT", type="Doudou", format="plat")
 VALEURS_BEBE = {"couverture-doudou": list(COUVERTURE_ANIMAUX.values()), "plaid-bebe": list(PLAID_COULEURS.values()),
                 "doudou-plat-lapin": list(DOUDOU_PLAT_MOTIFS), "doudou-oie-prenom": list(OIE_COLORIS)}
 

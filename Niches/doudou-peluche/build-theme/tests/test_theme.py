@@ -242,6 +242,14 @@ def test_theme_live_lit_les_menus_publics():
     f = json.loads((THEME / "sections/footer-group.json").read_text())
     assert f["sections"]["pied"]["settings"]["menu"] == "footer"
 
+def test_fiche_standard_porte_le_prenom_des_doudous_brodes():
+    prod = (THEME / "sections/cl-produit.liquid").read_text()
+    i = prod.index("product.tags contains 'format:perso'")
+    assert 'name="properties[Prénom]"' in prod[i:i + 1500] and "required" in prod[i:i + 1500] and "L221-28" in prod[i:i + 2500]
+    formule = (THEME / "snippets/cl-formule.liquid").read_text()
+    assert "format:perso" in formule and "produit_brode != true" in formule
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

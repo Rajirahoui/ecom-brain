@@ -88,6 +88,15 @@
       <p style="margin: 0; font-size: 14px; line-height: 1.5"><strong>Fabricant :</strong> {{ product.metafields.cal.fabricant.value | escape }}.{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
     {%- endif -%}
 
+    {%- if product.tags contains 'format:perso' -%}
+      {%- comment -%} Doudou brodé (23/10) : le prénom part avec la ligne de panier ; ni écriture ni fil à choisir, rien de garanti chez le fournisseur. {%- endcomment -%}
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <label for="prenom-{{ section.id }}" style="font-size: 15px; font-weight: 800">Prénom à broder</label>
+        <input id="prenom-{{ section.id }}" form="{{ formulaire }}" name="properties[Prénom]" maxlength="12" required autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Par exemple : Léa" style="min-height: 52px; padding: 0 18px; border: 2px solid #E3DDD2; border-radius: 16px; font: inherit; font-size: 17px; background: #ffffff; color: #273444">
+        <span style="font-size: 14px; opacity: .75">Jusqu'à 12 lettres. Nous brodons exactement ce que vous écrivez : vérifiez l'orthographe.</span>
+      </div>
+      <p style="margin: 0; padding: 14px 18px; border: 2px solid #F2C14E; border-radius: 18px; background: #FFF8E6; font-size: 15px"><strong>Brodé pour votre enfant :</strong> ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.</p>
+    {%- endif -%}
     <form id="{{ formulaire }}" method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; gap: 12px; align-items: stretch">
       <input type="hidden" name="id" value="{{ v.id }}" data-cl="variante-id">
       <div style="display: flex; align-items: center; border: 2px solid #E3DDD2; border-radius: 999px; background: #ffffff">

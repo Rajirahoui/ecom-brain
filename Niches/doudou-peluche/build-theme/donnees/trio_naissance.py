@@ -22,7 +22,7 @@ PRIX = "59.90"
 PORT = 1.99               # port inconnu = 1,99 (règle du plan du 23/10)
 COUT_KAWAII_MAX = 5.63    # lapin, relevé Shopify du 23/10
 HANDLE = "trio-naissance-peluche-doudou-plat-lange"
-B1 = ("doudou-plat-lapin-gaze-de-coton", "Têtes d'ours")  # seul imprimé qui a sa propre photo (couverture du carrousel)
+B1 = ("doudou-plat-lapin-tetes-d-ours", "Têtes d'ours")  # seul imprimé qui a sa propre photo (couverture du carrousel)
 B6 = ("lange-bebe-mousseline-oursons", None)
 ALT = "Trio naissance : une petite peluche ours kawaii, un doudou plat lapin imprimé têtes d'ours et un lange imprimé oursons"
 

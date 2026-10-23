@@ -250,9 +250,11 @@ def test_familles_doudou_plat_et_oie_conformes():
     assert fc.slug("Rose à nœuds") == "rose-a-noeuds"
 
 
-def test_oie_gabarit_perso():
+def test_oie_gabarit_standard():
+    """23/10 : le gabarit perso montrait un ours illustré et un autre coloris ; l'oie reste sur la fiche standard,
+    qui porte le champ prénom des produits format:perso."""
     import fiches_bebe as fb
-    assert fb.FAMILLES_BEBE["doudou-oie-prenom"]["gabarit_theme"] == "perso"
+    assert "gabarit_theme" not in fb.FAMILLES_BEBE["doudou-oie-prenom"]
     assert fb.FAMILLES_BEBE["doudou-oie-prenom"]["slides"] == []  # toutes les slides montrent le coloris crème
 
 
