@@ -2,7 +2,7 @@
 type: niche
 niche: "Doudou et peluche"
 statut: design
-etape_suivante: "GMC (22/10) : 5 politiques + 9 pages légales, footer complet avec plan du site, livraison France seule offerte, retours 14 jours le temps de la validation GMC (après : JOURS = 30 dans build-theme/donnees/delai_retour.py, relancer, pousser, legal.py) ; photos AliExpress retirées des 30 carrousels en ligne ; juge = build-theme/outils/verif_legal.py (vert). RAJI : saisie Merchant Center. STRUCTURE SEO (21/10) : 40 fiches peluche (une couleur ou un animal = une fiche, H1 mot-clé, pastilles sœurs) par build-theme/donnees/fiches_couleurs.py ; arborescence complète 48 collections + maillage en boucle + noindex auto si vide par donnees/arborescence.py ; méga-menu complet ; fil d'Ariane masqué sur téléphone. CARROUSELS PAR COULEUR : 10 fiches publiées le 21/10, quota ChatGPT épuisé ; reprise = relancer la boucle des déclinaisons de carrousel_peluches.py (saute ce qui existe), puis rattraper kawaii-16-renard 04. RAJI : relier les 28 nouvelles fiches dans DSERS (DSERS, 28 fiches à relier (2026-10-21).md) ; activer Shopify Payments (produits « Épuisé » sinon). ENSUITE : SHIP GATE."
+etape_suivante: "GMC (22/10) : 5 politiques + 9 pages légales, footer complet avec plan du site, livraison France seule offerte, retours 14 jours le temps de la validation GMC (après : JOURS = 30 dans build-theme/donnees/delai_retour.py, relancer, pousser, legal.py) ; photos AliExpress retirées des 30 carrousels en ligne ; juge = build-theme/outils/verif_legal.py (vert). RAJI : saisie Merchant Center. STRUCTURE SEO (21/10) : 40 fiches peluche (une couleur ou un animal = une fiche, H1 mot-clé, pastilles sœurs) par build-theme/donnees/fiches_couleurs.py ; arborescence complète 48 collections + maillage en boucle + noindex auto si vide par donnees/arborescence.py ; méga-menu complet ; fil d'Ariane masqué sur téléphone. COPY (24/10) : puces et cartes émotionnelles sur les 105 pages (trois angles, BRIEF § 3), publieur outils/poser_copy.py ; 3 statiques Meta prêtes dans statiques/ (README : textes et pages de destination), à lancer par Raji. CARROUSELS (24/10) : toutes les déclinaisons ont leurs 5 photos maison, zéro photo AliExpress ; les 15 du 23/10 mises en ligne par Raji le 24/10 ; 8 licences archivées. Sans photo : doudous brodés prénom (lapin, lion, panda, oie) et plume doudou lapin plat, en DRAFT. RAJI : relier dans DSERS les fiches de « DSERS, 28 fiches à relier (2026-10-21).md » et « DSERS, fiches du 23-10 à relier.md » (les 15 déclinaisons du 23/10 sont en ligne sans mapping fournisseur) ; activer Shopify Payments (produits « Épuisé » sinon). ENSUITE : SHIP GATE."
 store_url: "016bth-kb.myshopify.com"
 produit_live: ""
 live_depuis: ""
@@ -11,7 +11,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-10-11
-updated: 2026-10-22
+updated: 2026-10-24
 tags: [ecom, niche]
 ---
 

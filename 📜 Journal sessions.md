@@ -8,6 +8,20 @@ updated: 2026-10-05
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-23] : Calinuage, trio naissance, photos maison des variantes, pages par variante, thème v3 en ligne
+
+- **Panier** : l'image du panier était la photo AliExpress de la variante sur 23 fiches. Variantes repointées sur la couverture du carrousel (`photos_fournisseur.py`, reconnaît aussi les noms en H).
+- **Trio naissance** (décision Raji : kawaii au choix + doudou plat têtes d'ours + lange, 59,90 €, ×2,67, « trois colis, sans boîte cadeau ») : en ligne, visuel ChatGPT, collection coffret-naissance au texte vrai (elle promettait plaid, carte et boîte). Mapping DSERS en lot à faire par Raji.
+- **27 photos maison** des imprimés du doudou plat et des coloris de l'oie (`variantes_photos.py`) : zéro photo AliExpress en ligne. Pastilles avec la photo de la variante, 1 + 1 avec choix du 2e parmi les variantes, carte 1 + 1 retirée hors remise (couvertures, plaids, lange).
+- **SEO, une page par variante** (décision Raji) : 25 pages neuves (doudou plat 11, oie 16), `creer_famille` puis `basculer_famille`. Collections couverture-doudou, plaid-bebe, lange-bebe ; `menu-v2` (colonne Bébé, aucune collection vide).
+- **Thème v3** 210815746379 publié après revue de 26 types de page à 390 et 1440 px (retour arrière : 210737529163). Corrigés : « À découvrir aussi » en double, compteurs, cm insécables, titres 5-1 à 5-3 des CGV.
+- **Oie** : le gabarit perso montrait un ours illustré et un autre coloris ; retour à la fiche standard avec champ « Prénom à broder » obligatoire et mention L221-28.
+- **Raji** : relier 25 pages + le trio dans DSERS ; format monétaire « 34,90 € » dans Paramètres > Général ; Chateliers a les mêmes titres de CGV avalés.
+- **Soir, carrousels des déclinaisons en brouillon** : 9 fiches sur 15 posées et propres (3 singes, oies grise, jaune, rose, bleue, arc-en-ciel, ours brun ; zéro photo AliExpress, variante sur la couverture, DRAFT). Quota ChatGPT atteint vers 22 h 30. **Reste** : oie beige (slide 03 refaite, la 1re montrait un berceau) et les 5 dinos (T-rex corail a 01-02). Reprise : `carrousel_peluches.py --generer <cle>` (passe les slides présentes), contrôle de la planche (`outils/planche_carrousel.py <cle>`), puis `outils/publier_declinaison.py <cle>` (publie, détache la photo fournisseur, vérifie DRAFT).
+- **24/10, fini** : oie beige (03 refaite) et les 5 dinos, 5 photos chacun, zéro photo AliExpress. Les 15 déclinaisons ont leur carrousel et Raji les a mises en ligne à la main le 24/10 ; leur mapping DSERS reste à faire. Restent sans photo, hors périmètre : doudous brodés prénom (lapin, lion, panda, oie) et plume doudou lapin plat.
+- **24/10, copy émotionnelle (plan `Plan, copy émotionnelle et statiques Meta (2026-10-24).md`)** : analyse de l'existant contre la formation (Qamar, La Meute) ; trois angles retenus par Raji (cadeau adopté, en double, rituel du soir) et méthode des trois pourquoi, écrits au BRIEF § 1, § 3, § 8. Puces et cartes « Pourquoi » réécrites sur 27 gabarits et publiées sur les 105 pages par `outils/poser_copy.py` (n'écrit que deux métachamps ; `poser_fiche` aurait supprimé les carrousels et repassé les fiches en DRAFT). Statuts, photos et 106 ACTIVE inchangés ; puces sur une ligne à 390 px. Trois statiques Meta 1080 × 1350 dans `Niches/doudou-peluche/statiques/`, aucune pub lancée. L'oie au prénom est hors remise 1 + 1 : pas d'argument « double » sur ses 16 pages.
+- **8 licences archivées** (décision Raji) : Totoro, Bubu Dudu, Pua (Vaiana), Garfield, Buzz, Waddles (Gravity Falls), Gary, « Pink world tour ». Contrefaçon, veto HALAL.
+
 ## [2026-10-22 → 23] : Calinuage, Épuisé expliqué, livraison réalignée, 40 fiches bébé et peluches en DRAFT
 
 - **« Épuisé » sur 12 fiches** : l'expédition de la boutique est passée sous Marchés, et l'emplacement DSERS n'était origine d'aucune option du marché France. Ajouté par `marketUpdate`, vérifié par la Storefront API. Le profil d'expédition classique n'est plus lu.
