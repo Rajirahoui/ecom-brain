@@ -340,6 +340,32 @@ def test_univers_lus_dans_menu_v2():
     assert "linklists['menu-v2']" in col
 
 
+
+BEBE = {"couverture-doudou", "plaid-bebe", "doudou-plat-lapin", "doudou-oie-prenom", "lange-oursons"}
+NAISSANCE = {"couverture-doudou", "plaid-bebe", "lange-oursons"}  # hors remise 1 + 1
+
+
+def test_copy_emotionnelle_toutes_pages():
+    """Raji, 24/10 : puces et cartes « Pourquoi » émotionnelles (trois pourquoi), jamais une spec, une ligne mobile."""
+    import fiches_couleurs as fc
+    pages = fc.pages_publiees()
+    assert len(pages) == 105 and len({h for h, _, _ in pages}) == 105, len(pages)
+    spec = re.compile(r"^\d|\d\s*cm|%|coloris|imprimés|au choix", re.I)
+    compte = re.compile(r"\b(quatre|cinq|sept|onze|seize|\d+)\s+(coloris|couleurs|animaux|imprimés|dinosaures)\b", re.I)
+    for h, cle, f in pages:
+        puces, cartes = f["benefices"], f["pourquoi"]["cartes"]
+        assert len(puces) == 3 and len(cartes) == 3, h
+        assert max(map(len, puces)) <= 38, (h, [p for p in puces if len(p) > 38])
+        titres = [*puces, f["pourquoi"]["titre"], *[c["titre"] for c in cartes]]
+        assert not [x for x in titres if spec.search(x) or compte.search(x)], (h, [x for x in titres if spec.search(x) or compte.search(x)])
+        texte = " ".join([*puces, f["pourquoi"]["titre"], *[c["titre"] + " " + c["texte"] for c in cartes]])
+        assert "\u2014" not in texte, h
+        assert not re.search(r"certific|EN ?71|norme|dès la naissance|sécurit|\b\d+\s*(mois|ans)\b|3\+", texte, re.I), h
+        if cle in BEBE:
+            assert not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir|soir)\b", texte, re.I), h
+        if cle in NAISSANCE:
+            assert not re.search(r"double|jumeau|jumelle|5 €", texte, re.I), h
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

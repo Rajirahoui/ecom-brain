@@ -257,6 +257,25 @@ def fiche(famille, valeur, familles=None):
     return f
 
 
+SEULES = {"fiches_peluches": ("FICHES", ["lapin-grognon", "westie-42", "requin", "loup-17"]),
+          "fiches_nouvelles": ("FICHES_NOUV", ["girafe", "tortue", "herisson", "avocat", "ours-coeur"]),
+          "fiches_bebe": ("FICHES_BEBE", ["lange-oursons"])}
+
+
+def pages_publiees():
+    """(handle, cle de famille ou de fiche, fiche) de chaque page produit en ligne : familles scindees + fiches seules."""
+    import importlib
+    import fiches_bebe as fb
+    import fiches_nouvelles as fn
+    pages = [(fiche(fam, v, fams)["handle"], fam, fiche(fam, v, fams))
+             for fams, valeurs in ((FAMILLES, VALEURS), (fn.FAMILLES_NOUV, fn.VALEURS_NOUV), (fb.FAMILLES_BEBE, fb.VALEURS_BEBE))
+             for fam, vals in valeurs.items() for v in vals]
+    for module, (catalogue, cles) in SEULES.items():
+        fiches = getattr(importlib.import_module(module), catalogue)
+        pages += [(fiches[c]["handle"], c, fiches[c]) for c in cles]
+    return pages
+
+
 def _description(f):
     return ("".join(f"<p>{p}</p>" for p in f["histoire"])
             + "<ul>" + "".join(f"<li>{d}</li>" for d in f["details"]) + "</ul>")
