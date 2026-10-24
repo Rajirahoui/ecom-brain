@@ -118,9 +118,7 @@ FICHES = {
                  'câlin en 30 ou 38 cm. Livraison offerte.',
      'tags': ['peluche:lapin'],
      'accroche': 'Il boude, mais il adore les câlins.',
-     'benefices': ['Une bouille boudeuse qui fait rire',
-                   'Poil bouclé et longues oreilles',
-                   '30 ou 38 cm : un vrai gros câlin'],
+     'benefices': ['Il boude, et toute la famille rit', 'Ses oreilles autour du cou, au coucher', 'Son jumeau chez mamie, même bouderie'],
      'pourquoi': {'titre': 'Le grognon le plus câlin de la maison',
                   'cartes': [{'titre': 'Il fait rire, même les jours gris',
                               'texte': 'Ses sourcils froncés et sa moue boudeuse ont un effet immédiat : on éclate de '
@@ -222,9 +220,7 @@ FICHES = {
                  'serre sans jamais le promener. Livraison offerte.',
      'tags': ['peluche:chien'],
      'accroche': 'Le chiot dont il rêvait, sans les promenades sous la pluie.',
-     'benefices': ['Poil blanc bouclé comme une toison',
-                   '42 cm allongé, il prend tout le lit',
-                   'Oreilles roses et truffe noire'],
+     'benefices': ["Le chiot qu'il réclamait, enfin à lui", 'Allongé contre lui, il veille la nuit', 'Son jumeau chez mamie, même chiot'],
      'pourquoi': {'titre': 'Le meilleur ami à quatre pattes',
                   'cartes': [{'titre': "Pour l'enfant qui réclame un chien",
                               'texte': "Il l'attendait depuis longtemps. Ce westie arrive avec sa bouille craquante, et "
@@ -331,9 +327,7 @@ FICHES = {
                  'ou 58 cm, seul ou en lot de 2. Livraison offerte.',
      'tags': ['peluche:requin'],
      'accroche': 'Le plus gentil requin des océans.',
-     'benefices': ["L'air féroce, mais un vrai nounours",
-                   '40 ou 58 cm : un traversin à câlins',
-                   'Ses petites dents sont en tissu'],
+     'benefices': ["L'air féroce, mais un vrai nounours", 'Son traversin des aventures du soir', 'Seul ou à deux, jamais de dispute'],
      'pourquoi': {'titre': 'Un grand requin au cœur tendre',
                   'cartes': [{'titre': 'Le copain des grandes aventures',
                               'texte': 'Il plonge sous la couette, traverse le salon et part en mission au fond du lit. '
@@ -366,9 +360,7 @@ FICHES = {
                  'pour les histoires du soir. Livraison offerte.',
      'tags': ['peluche:loup', 'taille:petite'],
      'accroche': 'Le seul loup qui fait des câlins.',
-     'benefices': ['Un regard tendre, rien de méchant',
-                   'Poil frisé gris et blanc, si doux',
-                   '17 cm, il tient dans les bras'],
+     'benefices': ['Le seul loup qui le rassure le soir', 'Un regard tendre, rien de méchant', 'Son jumeau chez mamie, même gardien'],
      'pourquoi': {'titre': 'Le gentil loup des histoires du soir',
                   'cartes': [{'titre': 'Le gardien du sommeil',
                               'texte': "Assis au bord de l'oreiller, il veille toute la nuit. Avec lui, le loup des "
