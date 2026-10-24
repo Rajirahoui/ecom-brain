@@ -366,6 +366,56 @@ def test_copy_emotionnelle_toutes_pages():
         if cle in SANS_DOUBLE:
             assert not re.search(r"double|jumeau|jumelle|5 €", texte, re.I), h
 
+
+def _pages_factices():
+    f = {"benefices": ["Un", "Deux", "Trois"], "pourquoi": {"titre": "T", "cartes": [{"titre": "a", "texte": "b"}] * 3}}
+    return [("page-une", "kawaii-16", f), ("page-deux", "lange-oursons", f)]
+
+
+def _faux_magasin(connus):
+    """Transport factice : produits par handle, métachamps écrits gardés pour la relecture."""
+    import json
+    appels, ecrits = [], {}
+    def faux(env, q, v):
+        appels.append((q, v))
+        if "shop {" in q:
+            return {"data": {"shop": {"name": "x", "myshopifyDomain": "016bth-kb.myshopify.com"}}}
+        if "metafieldsSet" in q:
+            for m in v["m"]:
+                ecrits[(m["ownerId"], m["key"])] = m["value"]
+            return {"data": {"metafieldsSet": {"userErrors": []}}}
+        h = v["h"]
+        if h not in connus:
+            return {"data": {"productByIdentifier": None}}
+        pid = "gid://shopify/Product/" + str(connus.index(h))
+        return {"data": {"productByIdentifier": {"id": pid, "status": "ACTIVE", "mediaCount": {"count": 5},
+                                                 "benefices": {"value": ecrits.get((pid, "benefices"), "[]")}}}}
+    return faux, appels, ecrits
+
+
+def test_poser_copy_ne_touche_que_deux_metachamps():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
+    import poser_copy
+    faux, appels, ecrits = _faux_magasin(["page-une", "page-deux"])
+    poser_copy.poser_copy({"SHOPIFY_SHOP": "x"}, pages=_pages_factices(), transport=faux, ecrire=True)
+    mutations = [q for q, _ in appels if q.lstrip().startswith("mutation")]
+    assert mutations and all("metafieldsSet" in q for q in mutations), mutations
+    assert not [q for q, _ in appels if re.search(r"productUpdate|productSet|fileDelete|fileUpdate", q)]
+    assert {k for _, k in ecrits} == {"benefices", "pourquoi"} and len(ecrits) == 4, ecrits
+
+
+def test_poser_copy_handle_introuvable_n_ecrit_rien():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
+    import poser_copy
+    faux, appels, ecrits = _faux_magasin(["page-une"])
+    try:
+        poser_copy.poser_copy({"SHOPIFY_SHOP": "x"}, pages=_pages_factices(), transport=faux, ecrire=True)
+    except SystemExit as e:
+        assert "page-deux" in str(e)
+    else:
+        raise AssertionError("handle introuvable accepte")
+    assert not ecrits and not [q for q, _ in appels if "metafieldsSet" in q]
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
