@@ -1,0 +1,14 @@
+"""Lot des photos humaines, usage : python3 outils/lot_humaines.py (Raji, 24/10) : genere puis publie chaque galerie ; s'arrete a la premiere erreur.
+Relancable : generer saute les slides deja la, publier est idempotent par alt."""
+import sys
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
+import carrousel_peluches as cp
+
+FAITES = {"ours-boucle", "doudou-plat-lapin"}
+cles = [k for k in cp.GALERIES if k not in FAITES]
+for i, k in enumerate(cles, 1):
+    hum = [s[0] for s in cp.PRODUITS[k]["slides"] if s[0] in ("21", "22", "23", "24")]
+    print(f"[{i}/{len(cles)}] {k} {hum}", flush=True)
+    cp.generer(k, hum)
+    cp.publier(k)
+print("LOT_FINI", flush=True)
