@@ -102,6 +102,15 @@ def test_fiche_affiche_fabricant_avant_achat():
     assert 0 <= i_avert < i_btn, "avertissement légal après le bouton"
     assert not re.search(r"certific|EN 71|dès la naissance", s, re.I)
 
+def test_puce_rassurance_remplace_livraison():
+    """Raji, 24/10 : la puce livraison/retours devient une puce émotion ; jamais « nuit » hors peluche (règle de couchage)."""
+    s = (THEME / "sections/cl-produit.liquid").read_text()
+    assert "Livraison offerte, retours 14 jours" not in s
+    assert "la nuit fait moins peur" in s and "Dans ses bras, tout fait moins peur" in s
+    assert "product.type == 'Peluche'" in s and "Sa jumelle" in s  # elle sur les fiches au féminin
+    assert "Retours sous 14 jours" in s  # la promesse reste dans le bandeau de réassurance
+
+
 def test_perso_proprietes_et_mention_L221_28():
     s = (THEME / "sections/cl-produit-perso.liquid").read_text()
     for prop in ('name="properties[Prénom]"', 'name="properties[Écriture]"', 'name="properties[Fil]"'):

@@ -58,7 +58,19 @@
       {%- capture coche -%}<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #EAF3FA; color: #3D6A8E; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{%- endcapture -%}
       {%- for b in m.benefices.value -%}<li class="clp-puce">{{ coche }}<span>{{ b | escape }}</span></li>{%- endfor -%}
       {%- if a_formule -%}<li class="clp-puce">{{ coche }}<span>Prévu en double, maison et crèche</span></li>{%- endif -%}
-      {%- unless brode -%}<li class="clp-puce">{{ coche }}<span>Livraison offerte, retours 14 jours</span></li>{%- endunless -%}
+      {%- comment -%} Raji, 24/10 : remplace l'ancienne puce livraison et retours (déjà au prix et au bandeau). Jamais « nuit » hors peluche, règle de couchage. {%- endcomment -%}
+      {%- liquid
+        assign rassure = 'Dans ses bras, tout fait moins peur'
+        if product.type == 'Peluche'
+          assign rassure = 'Contre lui, la nuit fait moins peur'
+          # shortcut: le genre se lit dans la copy (toutes les fiches au féminin ont « Sa jumelle »), un métachamp s'il en faut un jour sans
+          assign puces = m.benefices.value | join: '|'
+          if puces contains 'Sa jumelle'
+            assign rassure = 'Contre elle, la nuit fait moins peur'
+          endif
+        endif
+      -%}
+      {%- unless m.benefices.value contains rassure -%}<li class="clp-puce">{{ coche }}<span>{{ rassure }}</span></li>{%- endunless -%}
     </ul>
 
     {%- comment -%} Une couleur = une fiche (21/10) : les fiches soeurs, en vrais liens crawlables. {%- endcomment -%}
