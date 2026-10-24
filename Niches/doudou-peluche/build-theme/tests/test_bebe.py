@@ -331,11 +331,61 @@ def test_actualiser_famille_ne_touche_que_le_texte():
     assert all(set(m) == {"id", "title", "descriptionHtml", "seo", "metafields"} for m in maj), maj
 
 
+HUMAINES = ("21", "22", "23", "24")  # cadeau, jumeau, papa, nuit (Raji, 24/10)
+
+
+def _base(p):
+    return [s for s in p["slides"] if s[0] not in HUMAINES]
+
+
+def test_photos_humaines_par_ligne():
+    """Cadeau partout ; jumeau si la fiche a la formule 1 + 1 ; papa et nuit sur les peluches seulement (couchage)."""
+    import carrousel_peluches as cp
+    for k, g in cp.GALERIES.items():
+        p = cp.PRODUITS[k]
+        fam = cp.famille(k)
+        attendu = ["21"] if fam in cp.BEBE_SANS_DOUBLE else ["21", "22"] if fam in cp.LIGNE_BEBE else list(HUMAINES)
+        assert sorted(s[0] for s in p["slides"] if s[0] in HUMAINES) == attendu, (k, fam)
+        assert p["slides"][2][0] == "21", (k, "le cadeau suit la photo de l'enfant")
+        assert all("\n" not in (x[3] or "") + x[4] for x in p["slides"]), (k, "un retour ligne enverrait le prompt")
+        assert all((cp.AMBIANCE / x[2]).exists() for x in p["slides"]), k
+        assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]], k
+        for f, alt in g["ordre"]:
+            if f[:2] in HUMAINES:
+                assert "{nom}" in alt and "—" not in alt, (k, alt)
+
+
+def test_consignes_humaines_personnes_autorisees():
+    import carrousel_peluches as cp
+    conf = cp.PRODUITS["ours-boucle"]
+    s = {x[0]: x for x in conf["slides"]}
+    papa, nuit = cp.consigne(conf, s["23"]), cp.consigne(conf, s["24"])
+    for t in (papa, nuit):
+        assert "father" in t and "no woman" in t.lower() and "five years old" in t, t
+        assert "One single boy and nobody else" not in t and "baby boy: no woman" not in t, t
+    assert "asleep" in nuit
+    assert "One single boy and nobody else" in cp.consigne(conf, s["21"])
+    jumeau = cp.consigne(conf, s["22"])
+    assert "No people in frame" in jumeau and "Exactly two" in jumeau
+    bebe = cp.PRODUITS["doudou-plat-lapin"]
+    cadeau_bebe = cp.consigne(bebe, next(x for x in bebe["slides"] if x[0] == "21"))
+    assert "baby" in cadeau_bebe and "no woman" in cadeau_bebe.lower()
+
+
+def test_alt_resolu_au_nom_de_la_fiche():
+    import carrousel_peluches as cp
+    assert (cp.alt_resolu("Un petit garçon découvre {nom} en ouvrant son cadeau", "Peluche ours beige tout bouclé, 29 cm")
+            == "Un petit garçon découvre la peluche ours beige tout bouclé en ouvrant son cadeau")
+    assert cp.alt_resolu("Avec {nom}", "Lange bébé en mousseline, oursons, 80 x 65 cm") == "Avec le lange bébé en mousseline"
+    assert cp.alt_resolu("Avec {nom}", "Grande peluche requin 40 ou 58 cm, toute douce") == "Avec la grande peluche requin 40 ou 58 cm"
+    assert cp.alt_resolu("Sans gabarit", "Peluche x") == "Sans gabarit"
+
+
 def test_carrousels_peluches_23_alignes_et_references_presentes():
     import carrousel_peluches as cp
     for cle in ("girafe", "dino-pastel", "dino-doux", "tortue", "herisson", "oie-50", "ours-boucle", "singe", "avocat", "ours-coeur"):
         g, p = cp.GALERIES[cle], cp.PRODUITS[cle]
-        assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]] and len(g["ordre"]) == 7, cle
+        assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]] and len(_base(p)) == 7, cle
         assert all((cp.REFS / l).exists() for l in p["locks"]), cle
         assert all("—" not in a for _, a in g["ordre"]), cle
 
@@ -356,7 +406,7 @@ def test_declinaisons_23_une_serie_par_fiche_scindee():
     assert len(cles) == 25, len(cles)
     for k in cles:
         p, g = cp.PRODUITS[k], cp.GALERIES[k]
-        assert [s[0] for s in p["slides"]] == ["01", "02", "03", "04", "06"], k
+        assert [s[0] for s in _base(p)] == ["01", "02", "03", "04", "06"], k
         assert all((cp.REFS / l).exists() for l in p["locks"]), k
         assert g["fiche"] is None and g["handle"] and g["garder"] == "tout", k
         assert [f for f, _ in g["ordre"]] == [s[1] for s in p["slides"]], k

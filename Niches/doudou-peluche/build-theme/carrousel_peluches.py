@@ -127,6 +127,8 @@ def publier(produit):
     if not g["fiche"]:  # fiche declinee : retrouvee par son handle
         g["fiche"] = graphql(env, "query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id } }",
                              {"h": g["handle"]})["data"]["productByIdentifier"]["id"]
+    titre = graphql(env, "query($id: ID!) { product(id: $id) { title } }", {"id": g["fiche"]})["data"]["product"]["title"]
+    g["ordre"] = [(f, alt_resolu(a, titre)) for f, a in g["ordre"]]
     lire = lambda: graphql(env, "query($id: ID!) { product(id: $id) { media(first: 50) { nodes { id alt status } } } }",
                            {"id": g["fiche"]})["data"]["product"]["media"]["nodes"]
     avant = lire()
@@ -895,8 +897,10 @@ def consigne(conf, slide):
                       "his natural pose, his real emotion, his skin texture, his hair and the "
                       "photographic grain. The boy in the final image is a different boy who does not "
                       "exist, and the toy he hugs is ONLY the product of image 2.")
+    regle = PERSONNES.get(_f)
     if papa:
-        lignes.append("Image 1 also shows the only people allowed: a father and his baby boy. The father and "
+        lignes.append(regle[0] if regle else
+                      "Image 1 also shows the only people allowed: a father and his baby boy. The father and "
                       "the baby of the final image are a different man and a different baby who do not exist, "
                       "with the same natural emotion, real skin texture and photographic grain.")
     lignes += [f"Scene: {DECOR}.", scene]
@@ -906,6 +910,7 @@ def consigne(conf, slide):
         lignes.append("No text at all in the image.")
     lignes += [
         "Remove any brand name, logo, watermark or printed text coming from the attached images.",
+        regle[1] if regle else
         ("One single boy and nobody else: no adult, no woman, no girl, no other hand or silhouette."
          if vivant else "Only one father and one baby boy: no woman, no girl, no other adult, no other hand or silhouette."
          if papa else "No people in frame: no man, no woman, no child, no hand, no arm, no silhouette."),
@@ -1346,6 +1351,81 @@ def _poser_declinaisons_23():
 
 
 _poser_declinaisons_23()
+
+
+# --- Photos humaines du 24/10 (Raji) : le cadeau qu'on ouvre partout, le jumeau des fiches 1 + 1, papa et la
+# nuit sur les peluches seulement (ligne bebe : jamais de nuit, regle de couchage ; son papa existe deja).
+LIGNE_BEBE = {"doudou-plat-lapin", "doudou-oie-prenom", "couverture-doudou", "plaid-bebe", "lange-oursons"}
+BEBE_SANS_DOUBLE = LIGNE_BEBE - {"doudou-plat-lapin"}  # hors remise 1 + 1
+VISIBLE = " The product is clearly visible and sharp, facing the camera. Natural soft light, candid family photo feeling. No other toy."
+HUM = {
+    "cadeau": ("21", "21-cadeau.png", "cal-age-3-6.jpg", None,
+               "A little boy about five years old sits on the fluffy cream rug: he has just unwrapped his gift, torn "
+               "plain kraft paper and an open cream gift box beside him. He lifts the product of image 2 out of the box "
+               "with both hands and looks at it, amazed, a radiant open-mouthed smile." + VISIBLE, ENFANT),
+    "cadeau_bebe": ("21", "21-cadeau.png", PAPA, None,
+                    "The father sits on the fluffy cream rug with his baby boy on his lap, torn plain kraft paper and an "
+                    "open cream gift box in front of them. The father lifts the product of image 2 out of the box and the "
+                    "baby reaches for it with both hands, delighted." + VISIBLE),
+    "jumeau": ("22", "22-jumeau.png", "cal-chambre.jpg", "Un chez lui, un chez mamie.",
+               "Exactly two strictly identical copies of the product of image 2, same colour, same size, side by side, "
+               "seen from slightly above: one sitting on the fluffy cream rug, the other peeking out of a small open "
+               "light blue canvas backpack ready to leave. Daylight. Nothing else but these two copies."),
+    "jumeau_bebe": ("22", "22-jumeau.png", "cal-chambre.jpg", "Un à la maison, un à la crèche.",
+                    "Exactly two strictly identical copies of the product of image 2, same print, same size, side by "
+                    "side, seen from slightly above: one lying on the fluffy cream rug, the other peeking out of a small "
+                    "open light blue canvas backpack ready for daycare. Daylight. Nothing else but these two copies."),
+    "papa": ("23", "23-papa.png", PAPA, None,
+             "The father sits on the fluffy cream rug, his son about five years old on his knees: the boy holds the "
+             "product of image 2 up to show it to his dad, both laughing, the father's arm around him." + VISIBLE),
+    "nuit": ("24", "24-nuit.png", "cal-hero.jpg", None,
+             "Night in this bedroom: a boy about five years old is asleep in his bed under a pale blue blanket, "
+             "peacefully hugging the product of image 2 against his cheek. A small cloud-shaped night light glows warm. "
+             "In the open doorway in the background, his father, slightly out of focus, watches him with a soft, "
+             "relieved smile. Deep blue window, cosy warm light. No other toy.", ENFANT),
+}
+ALTS_HUM = {"cadeau": "Un petit garçon découvre {nom} en ouvrant son cadeau",
+            "cadeau_bebe": "Un papa et son bébé découvrent {nom} dans son paquet cadeau",
+            "jumeau": "Deux exemplaires de {nom} : un chez lui, un chez mamie",
+            "jumeau_bebe": "Deux exemplaires de {nom} : un à la maison, un à la crèche",
+            "papa": "Un papa et son fils jouent avec {nom}",
+            "nuit": "Un enfant dort contre {nom}, son papa le regarde"}
+# fichier -> (ligne qui remplace la description papa et bebe, regle des personnes)
+PERSONNES = {
+    "23-papa.png": ("Image 1 also shows real people: copy only the father's natural tenderness, his real skin texture "
+                    "and the photographic grain. The father of the final image is a different man who does not exist, "
+                    "and the child is a boy about five years old who does not exist, not a baby.",
+                    "Only one father and one boy about five years old: no woman, no girl, no other adult, no other hand or silhouette."),
+    "24-nuit.png": (None, "Only one boy about five years old, asleep, and his father in the doorway: no woman, no girl, "
+                          "no other adult, no other hand or silhouette."),
+}
+
+
+def famille(cle):
+    return next((f for f in LIGNE_BEBE if cle == f or cle.startswith(f + "-")), cle)
+
+
+def alt_resolu(alt, titre):
+    """« {nom} » des alts humains = le nom de la fiche, lu au moment de publier (17 fiches ne sont connues que par leur id)."""
+    if "{nom}" not in alt:
+        return alt
+    b = titre.split(",")[0]
+    art = "la" if b.split()[0] in ("Peluche", "Grande", "Couverture") else "le"
+    return alt.replace("{nom}", f"{art} {b[0].lower()}{b[1:]}")
+
+
+def _ajouter_humaines():
+    for cle, g in GALERIES.items():
+        fam, s = famille(cle), PRODUITS[cle]["slides"]
+        bebe = fam in LIGNE_BEBE
+        debut = ["cadeau_bebe" if bebe else "cadeau"] + ([] if bebe else ["papa", "nuit"])
+        fin = [] if fam in BEBE_SANS_DOUBLE else ["jumeau_bebe" if bebe else "jumeau"]
+        alts = dict(g["ordre"]) | {HUM[n][1]: ALTS_HUM[n] for n in debut + fin}
+        PRODUITS[cle]["slides"] = s[:2] + [HUM[n] for n in debut] + s[2:-1] + [HUM[n] for n in fin] + s[-1:]
+        g["ordre"] = [(x[1], alts[x[1]]) for x in PRODUITS[cle]["slides"]]
+
+
+_ajouter_humaines()
 
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "--plan":
