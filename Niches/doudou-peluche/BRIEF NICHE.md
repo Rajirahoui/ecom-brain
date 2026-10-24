@@ -17,6 +17,9 @@ date: 2026-10-11
 
 ## 0. Marque
 
+> [!warning] Pivot du 2026-10-20 (Raji) : catalogue de peluches DSERS marquées 3 ans et plus
+> Cible du texte : **le cadeau qui fait fondre**, proches qui offrent à un enfant de 3 à 12 ans. Plus aucune mention de certificat, de norme EN 71 ni de « dès la naissance » sur le site ; copy émotionnelle orientée conversion. Les valeurs « Sécurité jouet prouvée » et « Le double prévu » ne s'affichent plus tant qu'aucun certificat n'est reçu (Raji les demande lui-même). Licences toujours hors mission (8 produits en DRAFT) ; requin type BLÅHAJ gardé par décision de Raji. Le reste du § 0 décrit la version doudou de naissance, encore valable pour les brouillons brodés.
+
 **Nom & domaine** : **Calinuage** (câlin + nuage). Choisi par Raji le 11/10 parmi quatre candidats.
 - Domaine : `calinuage.fr` et `calinuage.com` **libres** au RDAP le 11/10 (contrôle négatif : `doudoulune.fr` rend bien « pris »).
 - Aucune promesse dans le nom. Branding pur, sans mot-clé (règle du 27/08 : choix sur le branding).
@@ -76,6 +79,9 @@ Test de substitution : « Doudou et Compagnie » ou « Kaloo » ne publient pas 
 
 Relevé terrain du 11/10 : `Persona — relevé terrain.md` (10 fils de forums et pages d'avis, verbatims sourcés).
 
+> [!important] Persona des peluches depuis le pivot du 20/10
+> **Celui qui offre** : parent, grand-parent, tante, parrain, qui offre une peluche à un enfant de 3 à 12 ans. Il achète une émotion : voir l'enfant ouvrir le paquet, l'adopter et ne plus le lâcher. Le persona ci-dessous (mère d'un tout-petit) reste celui de la ligne bébé : doudous plats, oie au prénom, couverture, plaid, lange.
+
 **Démographie** : mère de 25 à 38 ans, premier ou deuxième enfant de 0 à 3 ans, en couple, active, enfant à la crèche ou chez une assistante maternelle. Deuxième profil : proche (grand-mère, tante, amie) qui offre un cadeau de naissance.
 
 **Psychographie** : veut bien faire dès le premier objet (« le choix du 1er doudou de notre petit bout est important »), se renseigne beaucoup, fait confiance aux marques connues de puériculture, se méfie du « pas cher » et des photos qui mentent.
@@ -110,6 +116,17 @@ Niveau 3, **solution aware** : elle sait ce qu'est un doudou et le cherche ; mar
 
 ## 3. Angle
 
+> [!important] Trois angles depuis le 24/10 (Raji)
+> « Prouvé sûr » est tombé avec le pivot du 20/10 (aucun certificat). Trois angles le remplacent, un dominant par type de produit :
+>
+> | Angle | Formule | Porte la page | En soutien |
+> |---|---|---|---|
+> | **Le cadeau adopté** | « Le cadeau qu'il ne lâchera plus. » | toutes les peluches | doudous plats, oie au prénom |
+> | **En double** | « Jamais sans lui. » Un pour la maison, un pour la crèche ou chez mamie (remise 1 + 1 : 5 € de moins sur le 2e) | doudous plats, oie au prénom | peluches |
+> | **Le rituel du soir** | « Bonne nuit, loulou. » | aucune | peluches seulement, jamais la ligne bébé (règle de couchage) |
+>
+> Couverture, plaid et lange : cadeau de naissance seul (hors remise 1 + 1, hors soir). Les puces s'écrivent par la méthode des trois pourquoi (§ 8). Le texte ci-dessous est l'angle d'origine, conservé pour mémoire.
+
 **« Un doudou tout doux, prouvé sûr, et prévu en double. »** Le gros mécanisme : la preuve de sécurité écrite sur chaque fiche (déjà le cœur de la maquette) plus le double identique qui désamorce la peur du doudou perdu. L'accroche de la maquette reste la porte d'entrée : « Le tout premier ami de votre enfant. »
 
 ## 4. Offre (entrée pour `offres.md`, non arrêtée ici)
@@ -121,7 +138,7 @@ Pistes issues du terrain : doudou seul ; **lot de deux identiques** (maison et c
 
 **Décisions de Raji du 11/10 (maquette v2)** :
 - **Livraison toujours offerte** : affichée comme telle, sans seuil ni barre de progression.
-- **« En double »** : le deuxième doudou identique avec un **petit avantage réel et permanent** (montant à fixer au prix final, par exemple 5 € de moins sur le second), jamais de prix barré fictif.
+- **« En double »** : le deuxième doudou identique avec un **petit avantage réel et permanent** (**5 € de moins sur le second**, fixé par Raji le 2026-10-22), jamais de prix barré fictif.
 
 ## 5. Preuve
 
@@ -149,3 +166,5 @@ Ce qui crée la confiance dans cette niche : certificat CE + EN 71 visible, « d
 ## 8. Copy
 
 La copy de la maquette est **validée par Raji le 11/10** et reprise mot pour mot. Le relevé terrain n'ajoute que ce qui manque : le choix « en double » sur la fiche et un guide « doudou perdu ».
+
+**Puces et cartes « Pourquoi » des fiches (Raji, 24/10)** : jamais une spec (taille, coloris, matière : accordéon Détails). Méthode des trois pourquoi : on demande trois fois « pourquoi ? » et on écrit la réponse au troisième. On parle au parent qui offre et on montre la scène qu'il va vivre. Modèle validé, singe rouge : « Vous verrez ses yeux briller dès le papier déchiré », « Ses bras autour du cou, et votre loulou ne le lâche plus », « Son jumeau chez mamie : son meilleur ami n'est jamais loin ». Une puce tient sur une ligne mobile : 38 caractères. Plan : `Plan, copy émotionnelle et statiques Meta (2026-10-24).md`.

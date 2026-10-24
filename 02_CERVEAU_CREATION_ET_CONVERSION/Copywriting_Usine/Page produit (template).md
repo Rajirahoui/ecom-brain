@@ -61,6 +61,8 @@ Vocabulaire EXACT du persona (BRIEF §1 — jamais notre jargon). Chaque bénéf
 
 > [!important] Règle Raji du 2026-08-28 — bullets ÉMOTIONNELS, jamais des specs
 > Les bullets de la buy box sont **émotionnels, en structure problème → solution** (la douleur du persona → ce que le produit y change). **Interdit** d'y lister des caractéristiques sèches (« Hauteur 165 cm », « Ø 12 cm », « Charge 20 kg ») : les specs vivent dans l'accordéon Dimensions et le tableau dimensions — jamais dans les bullets. Un bullet qui commence par un chiffre est presque toujours une spec déguisée. Prérequis : persona §1 + angle §3 du BRIEF écrits — ces bullets ne s'écrivent pas avant.
+>
+> **Méthode des trois pourquoi (Raji, 2026-10-24).** Pour chaque bullet, demander « pourquoi ? » trois fois et écrire la réponse au troisième : c'est là qu'est l'émotion. Exemple, une peluche singe : longs bras → pourquoi ? il fait un câlin autour du cou → pourquoi ? l'enfant se sent tenu → pourquoi ? le parent voit son cadeau devenir le refuge de son enfant. Le bullet parle au parent qui offre et montre la scène qu'il va vivre. Une ligne sur mobile (38 caractères chez Calinuage).
 
 | Bénéfice (mots du persona) | Caractéristique preuve (réelle, vérifiée fournisseur) | Champ BRIEF |
 |---|---|---|
