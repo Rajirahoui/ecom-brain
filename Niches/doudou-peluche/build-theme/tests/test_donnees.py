@@ -342,7 +342,7 @@ def test_univers_lus_dans_menu_v2():
 
 
 BEBE = {"couverture-doudou", "plaid-bebe", "doudou-plat-lapin", "doudou-oie-prenom", "lange-oursons"}
-NAISSANCE = {"couverture-doudou", "plaid-bebe", "lange-oursons"}  # hors remise 1 + 1
+SANS_DOUBLE = {"couverture-doudou", "plaid-bebe", "lange-oursons", "doudou-oie-prenom"}  # hors remise 1 + 1 (brodé : le 2e partirait sans prénom)
 
 
 def test_copy_emotionnelle_toutes_pages():
@@ -363,7 +363,7 @@ def test_copy_emotionnelle_toutes_pages():
         assert not re.search(r"certific|EN ?71|norme|dès la naissance|sécurit|\b\d+\s*(mois|ans)\b|3\+", texte, re.I), h
         if cle in BEBE:
             assert not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir|soir)\b", texte, re.I), h
-        if cle in NAISSANCE:
+        if cle in SANS_DOUBLE:
             assert not re.search(r"double|jumeau|jumelle|5 €", texte, re.I), h
 
 if __name__ == "__main__":

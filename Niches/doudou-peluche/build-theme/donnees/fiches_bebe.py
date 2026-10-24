@@ -47,11 +47,13 @@ def couverture(v):
                   "en doudou et se déplie en plaid. Livraison offerte."),
         tags=["format:couverture", f"motif:{slug(v)}"],
         accroche="Roulée, c'est un doudou. Dépliée, une couverture.",
-        benefices=["Une tête d'animal toute douce", "76 x 76 cm, roulée ou dépliée", "Un toucher velours tout doux"],
-        pourquoi=_pourquoi("Deux en un, et tout en douceur", [
-            ("Un doudou à câliner", "Roulée sur elle-même, la couverture devient une peluche à serrer contre soi, avec sa petite tête toute douce."),
-            ("Une couverture à déplier", "Dépliée, elle couvre les genoux dans la poussette ou sur le canapé. Ses 76 cm sont à la bonne taille."),
-            ("Un cadeau prêt à offrir", "Livrée roulée et nouée d'un ruban, elle se glisse telle quelle dans le paquet cadeau.")]),
+        benefices=['Roulée, déroulée : toujours son refuge',
+                   'Sa petite tête se niche contre sa joue',
+                   'Le cadeau de naissance qui fait fondre'],
+        pourquoi=_pourquoi('Deux en un, et tout en douceur', [
+            ('Son refuge tout doux', 'Roulée sur elle-même, la couverture devient une peluche à serrer. Sa petite tête toute douce se niche contre la joue, et le calme revient.'),
+            ('Partout avec lui', "Dépliée, elle couvre les genoux en promenade, dans la poussette ou sur le canapé. Où qu'il soit, il retrouve sa douceur."),
+            ('Un cadeau qui fait fondre', "Livrée roulée et nouée d'un ruban, elle se glisse telle quelle dans le paquet. Les parents l'ouvrent, et fondent.")]),
         histoire=[f"Une tête {_de(a)} en peluche, un grand carré tout doux : cette couverture se roule en doudou ou se déplie en plaid.",
                   "Son polyester au toucher velours est très doux. Avec ses 76 x 76 cm, elle accompagne les promenades en "
                   "poussette et les câlins sur le canapé."],
@@ -68,11 +70,13 @@ def plaid(v):
                   "bord picot. Livraison offerte."),
         tags=["textile:plaid", "cadeau"],
         accroche="Une maille douce, des petits jours, et beaucoup de tendresse.",
-        benefices=["100 % coton, doux au toucher", "90 x 70 cm, pour la poussette", "Petits jours ajourés, bord picot"],
+        benefices=["Une maille d'antan pleine de tendresse",
+                   'Bien au chaud pour les balades',
+                   "Le cadeau qu'on garde des années"],
         pourquoi=_pourquoi("La douceur d'une maille d'antan", [
-            ("Tout en coton", "Une maille 100 % coton, douce contre la peau et facile à vivre au quotidien."),
-            ("La bonne taille", "90 x 70 cm : il couvre les jambes dans la poussette, habille le transat ou le canapé."),
-            ("Un joli cadeau", "Ses petits jours ajourés et son bord picot lui donnent un air de tricot d'autrefois. Il se plie joliment dans une boîte.")]),
+            ('Tricoté comme autrefois', "Ses petits jours ajourés et son bord picot rappellent le tricot de nos grand-mères. Une douceur qu'on reconnaît au premier toucher."),
+            ('Au chaud en promenade', 'Posé sur ses jambes dans la poussette ou sur le transat, il garde bébé bien au chaud, tout en coton.'),
+            ('Le cadeau qui se transmet', 'Il se plie joliment dans une boîte, se garde après les premiers mois, et se transmet parfois au petit frère ou à la petite sœur.')]),
         histoire=[f"Un plaid {c} tricoté en 100 % coton, avec de petits jours ajourés et un bord picot tout autour.",
                   "Il se pose sur les jambes dans la poussette, se plie dans le sac à langer, et apporte une touche douce à la chambre."],
         details=["Taille : 90 x 70 cm", "Matière : 100 % coton", "Maille ajourée, bord picot"],
@@ -104,11 +108,13 @@ def doudou_plat(v):
                  + (" Doux et léger, à offrir." if len(m) < 30 else "") + " Livraison offerte.",
         tags=["format:plat", "animal:lapin", "cadeau", f"motif:{slug(v)}"],
         accroche=f"{v}, sur un carré de gaze tout doux.",
-        benefices=[f"Imprimé {a}, gaze de coton", "30 x 30 cm, se glisse partout", "Quatre coins noués à attraper"],
-        pourquoi=_pourquoi("Le doudou qu'on attrape d'une main", [
-            ("Doux comme un lange", f"Sa gaze de coton {m} est fine et souple. Elle se froisse dans la main et se pose contre la joue."),
-            ("Des coins à attraper", "Quatre coins noués, deux longues oreilles : de quoi tenir, tirer, serrer. Les petites mains adorent."),
-            ("Léger, il suit partout", "38 g à peine : il tient dans le sac à langer, la poussette, la poche du manteau.")]),
+        benefices=["Doudou oublié ? Son jumeau l'attend",
+                   'Son odeur, sa douceur : son monde',
+                   "Le tout premier ami, celui qu'on garde"],
+        pourquoi=_pourquoi('Son doudou, et son jumeau', [
+            ('Le drame du doudou oublié', "Oublié à la crèche, perdu au parc : avec la formule 1 + 1, le second coûte 5 € de moins, et son jumeau l'attend à la maison."),
+            ('Son odeur, son petit monde', f'Sa gaze de coton {m} se froisse dans la main et se pose contre la joue. Il le serre, le respire, et tout redevient doux.'),
+            ('Le tout premier ami', 'Quatre coins noués, deux longues oreilles : de quoi tenir, tirer, serrer. Ce petit carré devient son tout premier compagnon.')]),
         histoire=[f"Une petite tête de lapin aux oreilles souples, un carré de gaze {m} : c'est le doudou plat {a}, "
                   "celui que l'on garde contre soi.",
                   "Sa gaze de coton est légère et respirante, ses quatre coins noués se tiennent bien en main. "
@@ -137,11 +143,13 @@ def oie(v):
                   "garde. Livraison offerte."),
         tags=["format:plat", "format:perso", "animal:oie", "cadeau", f"coloris:{slug(v)}"],
         accroche=f"Son prénom, brodé sur l'oie {a}.",
-        benefices=["Le prénom brodé sur la gaze", f"Coloris {a}", "Bec, pattes et coins à attraper"],
+        benefices=['Son prénom, brodé pour toujours',
+                   'On reconnaît son doudou entre mille',
+                   "Le cadeau de naissance qu'on garde"],
         pourquoi=_pourquoi("Un doudou qui n'est qu'à lui", [
-            ("Son prénom, rien qu'à lui", "Le prénom de l'enfant est brodé sur la gaze. On reconnaît son doudou entre mille, chez la nounou comme chez mamie."),
-            ("Une oie pleine de caractère", f"Un long cou, un bec, deux pattes qui dépassent, une gaze {c} : l'oie a une vraie bouille."),
-            ("Le cadeau qu'on garde", "Un doudou brodé ne se perd pas dans la pile des cadeaux. Il se garde, longtemps après.")]),
+            ("Son prénom, rien qu'à lui", 'Le prénom de votre enfant est brodé sur la gaze. Le jour où il saura le lire, il saura aussi que ce doudou a toujours été le sien.'),
+            ('Reconnu entre mille', 'Chez la nounou, à la crèche, chez mamie : son prénom brodé dit à tout le monde que ce doudou-là est le sien.'),
+            ("Le cadeau qu'on garde", 'Un doudou brodé ne se perd pas dans la pile des cadeaux. Il se garde, longtemps après.')]),
         histoire=[f"Une tête d'oie toute ronde, un grand triangle de gaze {c}, deux petites pattes : ce doudou plat se tient "
                   "d'une main et se serre contre soi.",
                   "Le prénom de votre enfant est brodé sur la gaze. La même oie existe en quinze autres coloris, à voir juste au-dessus."],
@@ -243,11 +251,11 @@ FICHES_BEBE = {
                     "matin au soir, à la maison comme en balade. Livraison offerte.",
         "tags": ["textile:lange", "cadeau"],
         "accroche": "Léger comme un voile, doux comme un câlin.",
-        "benefices": ["Mousseline légère et douce", "80 x 65 cm, mille usages", "Imprimé oursons, bord à franges"],
-        "pourquoi": _pourquoi("Le lange qui sert à tout", [
-            ("Léger et doux", "Sa mousseline est fine et souple. Elle se froisse joliment et reste agréable au toucher."),
-            ("Mille usages", "Protège-épaule au moment du rot, petite couverture des jours chauds, tapis à langer d'appoint : il sert du matin au soir."),
-            ("Joliment imprimé", "Ses oursons et ses franges lui donnent un charme tout doux, à offrir ou à garder.")]),
+        "benefices": ['Léger comme un voile sur sa peau', 'De la poussette au parc, toujours là', "Le cadeau de naissance plein d'oursons"],
+        "pourquoi": _pourquoi('Le lange qui sert à tout', [
+            ('Léger comme un voile', "Sa mousseline est fine et douce : posée sur l'épaule, sur la poussette ou contre la joue, elle ne pèse rien."),
+            ('Toujours sous la main', "Sur l'épaule pour le rot, sur la poussette contre le soleil, dans le sac pour le change : il est de tous les moments."),
+            ("Un cadeau plein d'oursons", "Ses oursons qui se font des câlins et ses franges douces attendrissent dès l'ouverture du paquet.")]),
         "histoire": ["Un grand carré de mousseline imprimé d'oursons, bordé de franges : le lange est l'accessoire qu'on attrape "
                      "tous les jours.",
                      "Coton et polyester, il est léger et doux. Ses 80 x 65 cm couvrent l'épaule au moment du rot ou servent de "
