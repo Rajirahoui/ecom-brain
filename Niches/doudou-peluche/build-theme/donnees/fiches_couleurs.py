@@ -163,7 +163,7 @@ def vache(v):
                    "Son premier bisou du matin, c'est elle",
                    'Sa jumelle chez mamie, même sourire'],
         pourquoi=_pourquoi('La vache la plus joyeuse du pré', [
-            ('Un sourire qui fait du bien', "Avec son museau tout rond et son large sourire, elle donne envie de sourire à son tour. Le matin, c'est la première qu'on embrasse."),
+            ('Un sourire qui fait du bien', "Avec son museau tout rond et son large sourire, elle donne envie de sourire à son tour."),
             ('Le premier bisou du matin', "Le matin, c'est la première qu'il embrasse ; le soir, la dernière qu'il serre. Ses gros sabots moelleux appellent les câlins."),
             ('Une chez vous, une chez mamie', "Avec la formule 1 + 1, la seconde coûte 5 € de moins : son grand sourire l'attend dans chaque maison.")]),
         histoire=[

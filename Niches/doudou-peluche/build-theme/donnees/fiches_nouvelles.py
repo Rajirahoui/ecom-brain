@@ -145,10 +145,10 @@ FICHES_NOUV = {
                     "le petit compagnon des câlins. Livraison offerte.",
         "tags": ["peluche:herisson"],
         "accroche": "Ses piquants ne piquent pas, promis.",
-        "benefices": ['Ses piquants ne piquent que le cœur', 'Tout petit, il tient dans sa main', 'Son jumeau chez mamie, jamais seul'],
+        "benefices": ['Ses piquants ne piquent que le cœur', 'Il le suit partout, du sac au lit', 'Son jumeau chez mamie, jamais seul'],
         "pourquoi": _pourquoi("Le hérisson qu'on peut serrer", [
             ('Des piquants qui fondent', 'Son dos imite les piquants du hérisson, mais en poil long et doux. Il le caresse dans tous les sens, et sourit.'),
-            ('Un ami au creux de la main', 'Un museau rond, de petites oreilles, des pattes en avant : il tient dans la main et suit partout.'),
+            ('Un ami qui suit partout', 'Un museau rond, de petites oreilles, des pattes en avant : du plus petit au plus grand, il se glisse dans le sac et le suit partout.'),
             ('Un chez vous, un chez mamie', "Avec la formule 1 + 1, le second coûte 5 € de moins : son hérisson l'attend dans chaque maison.")]),
         "histoire": ["Assis sur son derrière, les pattes en avant, ce petit hérisson a un ventre beige tout doux et un dos "
                      "de piquants... en peluche.",
@@ -223,7 +223,7 @@ def singe(v):
                    'Son jumeau chez mamie, jamais loin'],
         pourquoi=_pourquoi("Le copain qui s'accroche à lui", [
             ('Le cadeau qui fait rire', "Le paquet s'ouvre, les longs bras se déplient, et c'est l'éclat de rire. Vous le voyez : il a trouvé son clown."),
-            ('Le câlin qui ne finit pas', "Ses longs bras s'enroulent autour du cou, ses mains se ferment par un scratch : un câlin qui tient tout seul."),
+            ('Le câlin qui ne finit pas', "Ses longs bras l'enlacent pour un vrai câlin, et ses mains à scratch s'accrochent au sac ou à la poussette."),
             ('Un chez vous, un chez mamie', "Avec la formule 1 + 1, le second coûte 5 € de moins : son meilleur ami n'est jamais loin.")]),
         histoire=[f"Ce singe {c} a une bouille rieuse, une longue queue et surtout des bras immenses.",
                   "Ses mains se referment par un scratch : il s'accroche, se suspend et fait le clown. 70 cm de bonne humeur."],
@@ -287,7 +287,7 @@ FICHES_NOUV.update({
         "pourquoi": _pourquoi("Un je t'aime en peluche", [
             ('Un message tout simple', "Son cœur rouge porte le mot « Love » brodé : pas besoin d'en dire plus."),
             ("Un je t'aime qui dure", 'Son poil soyeux et son cœur rouge restent dans les bras longtemps après le jour de la fête. Chaque câlin redit ce mot.'),
-            ('Pour toutes les occasions', 'Une naissance, un anniversaire, une Saint-Valentin ou juste un mot doux.')]),
+            ('Pour toutes les occasions', 'Un anniversaire, une Saint-Valentin, une fête ou juste un mot doux.')]),
         "histoire": ["Assis, il serre contre lui un grand cœur rouge brodé du mot « Love ».",
                      "Son poil beige est soyeux, son museau tout doux. 25 cm de tendresse à offrir sans attendre d'occasion."],
         "details": ["Taille : 25 cm, assis", "Toucher : poil soyeux", "Cœur rouge brodé « Love »"],

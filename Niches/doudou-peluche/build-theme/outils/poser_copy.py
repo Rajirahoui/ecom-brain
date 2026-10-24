@@ -17,7 +17,8 @@ sys.path.insert(0, str(ICI / "donnees"))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
 
 LIRE = """query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id status mediaCount { count }
-  benefices: metafield(namespace: "cal", key: "benefices") { value } } }"""
+  benefices: metafield(namespace: "cal", key: "benefices") { value }
+  pourquoi: metafield(namespace: "cal", key: "pourquoi") { value } } }"""
 ECRIRE = """mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { userErrors { field message } } }"""
 LOT = 12  # 2 metachamps par page, metafieldsSet en accepte 25
 
@@ -48,16 +49,17 @@ def poser_copy(env, pages=None, transport=None, ecrire=False):
         return
     for i in range(0, len(pages), LOT):
         m = [e for h, _, f in pages[i:i + LOT] for e in entrees(avant[h]["id"], f)]
-        err = graphql(env, ECRIRE, {"m": m}, transport=transport)["data"]["metafieldsSet"]["userErrors"]
-        if err:
-            raise SystemExit(f"metafieldsSet : {err}")
+        rep = graphql(env, ECRIRE, {"m": m}, transport=transport)
+        err = rep.get("errors") or ((rep.get("data") or {}).get("metafieldsSet") or {}).get("userErrors")
+        if err or not rep.get("data"):
+            raise SystemExit(f"lot {i // LOT + 1} ({pages[i][0]} et suivantes), lots precedents ecrits : {err}")
     apres = _lire(env, pages, transport)
     for h, _, f in pages:
         a, b = avant[h], apres[h]
         if (a["status"], a["mediaCount"]["count"]) != (b["status"], b["mediaCount"]["count"]):
             raise SystemExit(f"{h} : statut ou medias changes {a} -> {b}")
-        if json.loads(b["benefices"]["value"]) != f["benefices"]:
-            raise SystemExit(f"{h} : puces relues differentes")
+        if any(not b[k] or json.loads(b[k]["value"]) != f[k] for k in ("benefices", "pourquoi")):
+            raise SystemExit(f"{h} : puces ou cartes relues differentes")
     print(f"{len(pages)} pages publiees, statuts et medias inchanges")
 
 

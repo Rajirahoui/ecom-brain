@@ -500,9 +500,9 @@ def _ok(rep, quoi):
     return corps
 
 
-LIRE = """query($id: ID!) { product(id: $id) { id handle
+LIRE = """query($id: ID!) { product(id: $id) { id handle status
   options { id name optionValues { id name } }
-  media(first: 50) { nodes { id } }
+  media(first: 50) { nodes { id ... on MediaImage { image { url } } } }
   variants(first: 100) { nodes { id selectedOptions { name value } } } } }"""
 
 
@@ -511,6 +511,15 @@ def poser_fiche(env, cle, transport=None, fiches=None):
     p = graphql(env, LIRE, {"id": f["id"]}, transport=transport)["data"]["product"]
     if not p:
         raise RuntimeError(f"{cle} : produit {f['id']} introuvable")
+    # Revue du 24/10 : la fiche date d'avant les carrousels maison et la mise en ligne ; la rejouer les effacerait.
+    import photos_fournisseur as pf
+    if p.get("status") == "ACTIVE" and f.get("statut", "ACTIVE") != "ACTIVE":
+        raise SystemExit(f"{cle} : produit ACTIVE, la fiche le repasserait en {f['statut']}")
+    gardees = {MEDIA + i for i, _ in f["photos"]}
+    maison = [m["id"] for m in p["media"]["nodes"]
+              if m["id"] not in gardees and not pf.est_fournisseur((m.get("image") or {}).get("url"))]
+    if maison:
+        raise SystemExit(f"{cle} : {len(maison)} photo(s) de carrousel seraient supprimees ; copy : outils/poser_copy.py")
     # Variantes a retirer (autre article, lot plus cher que deux unites) : motifs en noms d'origine ou finaux.
     a_retirer = [v["id"] for v in p["variants"]["nodes"]
                  if any(all({s["name"]: s["value"] for s in v["selectedOptions"]}.get(k) == val for k, val in motif.items())

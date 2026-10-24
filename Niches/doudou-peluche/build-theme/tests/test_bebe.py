@@ -33,6 +33,45 @@ def test_poser_fiche_pose_le_statut_et_le_type():
     assert {"namespace": "cal", "key": "format", "type": "single_line_text_field", "value": "lange"} in maj["metafields"]
 
 
+
+def _fiche_minimale(**extra):
+    return {"id": "gid://shopify/Product/1", "titre": "t", "handle": "h", "seo_titre": "t", "seo_desc": "d", "tags": [],
+            "accroche": "a", "benefices": [], "pourquoi": {"titre": "p", "cartes": []}, "histoire": [], "details": [],
+            "dimensions": "", "matiere": "", "options": {"Color": ("Modèle", {"White": "Blanc"})}, "prix": {"*": "19.90"},
+            "photos": [("9", "alt")], **extra}
+
+
+def _appels_poser(produit, fiche):
+    import fiches_peluches as fp
+    appels = []
+    def transport(env, q, v):
+        appels.append(q)
+        return {"data": {"product": produit}} if "product(id:" in q else {"data": {"x": {"userErrors": []}}}
+    try:
+        fp.poser_fiche({}, "l", transport=transport, fiches={"l": fiche})
+    except SystemExit as e:
+        return appels, str(e)
+    return appels, None
+
+
+def test_poser_fiche_refuse_de_supprimer_un_carrousel():
+    """24/10 : relancer fiches_bebe.py aurait supprimé les carrousels maison (médias absents de f["photos"])."""
+    p = _faux_produit()
+    p["media"]["nodes"].append({"id": "gid://shopify/MediaImage/50",
+                                "image": {"url": "https://cdn.shopify.com/s/files/1/0/files/singe-01-couverture.png"}})
+    appels, refus = _appels_poser(p, _fiche_minimale())
+    assert refus and "carrousel" in refus, refus
+    assert not [q for q in appels if "fileDelete" in q or "productUpdate" in q]
+
+
+def test_poser_fiche_refuse_de_repasser_en_brouillon():
+    p = _faux_produit()
+    p["status"] = "ACTIVE"
+    appels, refus = _appels_poser(p, _fiche_minimale(statut="DRAFT"))
+    assert refus and "ACTIVE" in refus, refus
+    assert not [q for q in appels if "productUpdate" in q]
+
+
 def test_poser_fiche_retire_une_option_sans_choix():
     """« Ships From » (une seule valeur, China Mainland) disparaît au lieu d'exiger une traduction."""
     import fiches_peluches as fp

@@ -113,7 +113,7 @@ def doudou_plat(v):
                    "Le tout premier ami, celui qu'on garde"],
         pourquoi=_pourquoi('Son doudou, et son jumeau', [
             ('Le drame du doudou oublié', "Oublié à la crèche, perdu au parc : avec la formule 1 + 1, le second coûte 5 € de moins, et son jumeau l'attend à la maison."),
-            ('Son odeur, son petit monde', f'Sa gaze de coton {m} se froisse dans la main et se pose contre la joue. Il le serre, le respire, et tout redevient doux.'),
+            ('Son odeur, son petit monde', f'Sa gaze de coton, {m}, se froisse dans la main et se pose contre la joue. Il le serre, le respire, et tout redevient doux.'),
             ('Le tout premier ami', 'Quatre coins noués, deux longues oreilles : de quoi tenir, tirer, serrer. Ce petit carré devient son tout premier compagnon.')]),
         histoire=[f"Une petite tête de lapin aux oreilles souples, un carré de gaze {m} : c'est le doudou plat {a}, "
                   "celui que l'on garde contre soi.",
@@ -253,8 +253,8 @@ FICHES_BEBE = {
         "accroche": "Léger comme un voile, doux comme un câlin.",
         "benefices": ['Léger comme un voile sur sa peau', 'De la poussette au parc, toujours là', "Le cadeau de naissance plein d'oursons"],
         "pourquoi": _pourquoi('Le lange qui sert à tout', [
-            ('Léger comme un voile', "Sa mousseline est fine et douce : posée sur l'épaule, sur la poussette ou contre la joue, elle ne pèse rien."),
-            ('Toujours sous la main', "Sur l'épaule pour le rot, sur la poussette contre le soleil, dans le sac pour le change : il est de tous les moments."),
+            ('Léger comme un voile', "Sa mousseline est fine et douce : posée sur l'épaule ou contre la joue, elle ne pèse rien."),
+            ('Toujours sous la main', "Sur l'épaule pour le rot, dans le sac pour le change, en petite couverture les jours chauds : il est de tous les moments."),
             ("Un cadeau plein d'oursons", "Ses oursons qui se font des câlins et ses franges douces attendrissent dès l'ouverture du paquet.")]),
         "histoire": ["Un grand carré de mousseline imprimé d'oursons, bordé de franges : le lange est l'accessoire qu'on attrape "
                      "tous les jours.",

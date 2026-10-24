@@ -364,7 +364,12 @@ def test_copy_emotionnelle_toutes_pages():
         if cle in BEBE:
             assert not re.search(r"\b(lit|berceau|nuit|dormir|dodo|endormir|soir)\b", texte, re.I), h
         if cle in SANS_DOUBLE:
-            assert not re.search(r"double|jumeau|jumelle|5 €", texte, re.I), h
+            assert not re.search(r"double|jumeau|jumelle|5 €|1 \+ 1", texte, re.I), h
+        if cle in BEBE:  # revue du 24/10 : un tissu sur la nacelle fait monter la chaleur
+            assert not re.search(r"sur la poussette|contre le soleil", texte, re.I), h
+        else:  # peluches marquées 3 ans et plus
+            assert not re.search(r"naissance", texte, re.I), h
+        assert not re.search(r"cou[^.]*scratch|scratch[^.]*cou", texte, re.I), h  # rien de fermé autour du cou
 
 
 def _pages_factices():
@@ -389,7 +394,8 @@ def _faux_magasin(connus):
             return {"data": {"productByIdentifier": None}}
         pid = "gid://shopify/Product/" + str(connus.index(h))
         return {"data": {"productByIdentifier": {"id": pid, "status": "ACTIVE", "mediaCount": {"count": 5},
-                                                 "benefices": {"value": ecrits.get((pid, "benefices"), "[]")}}}}
+                                                 "benefices": {"value": ecrits.get((pid, "benefices"), "[]")},
+                                                 "pourquoi": {"value": ecrits.get((pid, "pourquoi"), "{}")}}}}
     return faux, appels, ecrits
 
 
@@ -415,6 +421,20 @@ def test_poser_copy_handle_introuvable_n_ecrit_rien():
     else:
         raise AssertionError("handle introuvable accepte")
     assert not ecrits and not [q for q, _ in appels if "metafieldsSet" in q]
+
+
+def test_poser_copy_erreur_graphql_signale_le_lot():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
+    import poser_copy
+    faux, appels, ecrits = _faux_magasin(["page-une", "page-deux"])
+    def bride(env, q, v):
+        return {"errors": [{"message": "Throttled"}]} if "metafieldsSet" in q else faux(env, q, v)
+    try:
+        poser_copy.poser_copy({"SHOPIFY_SHOP": "x"}, pages=_pages_factices(), transport=bride, ecrire=True)
+    except SystemExit as e:
+        assert "lot 1" in str(e) and "Throttled" in str(e), e
+    else:
+        raise AssertionError("erreur GraphQL avalée")
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
