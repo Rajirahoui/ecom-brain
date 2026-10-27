@@ -42,6 +42,9 @@ def test_cycle_de_vie():
     check("rendu en passe 1", rg.deja_rendu(reg, "a.fr") and reg["domaines"]["a.fr"]["passe"] == 1)
     rg.noter_verification(reg, "a.fr", True, PREUVE, J + timedelta(days=40))
     check("revérifier ne fait pas oublier le rendu", rg.deja_rendu(reg, "a.fr"))
+    reg["domaines"]["a.fr"]["decision"] = {"garde": False, "raison": "marque", "passe": 1}
+    rg.noter_verification(reg, "a.fr", True, PREUVE, J + timedelta(days=41))
+    check("revérifier ne fait pas oublier la décision", reg["domaines"]["a.fr"].get("decision") == {"garde": False, "raison": "marque", "passe": 1})
     rg.noter_reponse(reg, "a.fr", "non, trop lourd")
     check("réponse de Raji notée", reg["domaines"]["a.fr"]["reponse"] == "non, trop lourd")
     rg.exclure_niche(reg, "Miroirs")

@@ -19,7 +19,8 @@ FAILED = []
 J = date(2026, 10, 27)
 ANNONCE_OK = {"lien": "L", "debut": "2026-07-23", "fin": "2026-10-27", "affMin": 200000, "affMax": "225000", "annonceur": "AR1", "nom": "W"}
 LIGNE_BASE_AR9 = {"annonceur": "AR9", "nom": "SYBILLE ACCESSOIRES", "localisation": "FR", "lien": "L9",
-                  "debut": "2025-01-01", "fin": "2026-10-26", "aff_min": 2000, "aff_max": 3000}
+                  "debut": "2025-01-01", "fin": "2026-10-26", "aff_min": 20000, "aff_max": 25000}
+LIGNE_BASE_AR10 = {**LIGNE_BASE_AR9, "annonceur": "AR10", "nom": "BOUTIQUE SANS SITE SAS", "lien": "L10"}
 
 
 def check(nom, condition, detail=""):
@@ -44,9 +45,11 @@ class FauxClient:
             raise ps.Frein([])
         if sous_commande == self.illisible_au:
             raise ps.Illisible([])
+        if sous_commande == "paires":
+            return [{"annonceur": p.split("=")[0], "domaine": p.split("=")[1], "correspond": p.endswith("=petitemendigote.fr")} for p in elements]
         if sous_commande == "suggestions":
-            if elements == ["sybille accessoires"]:
-                return [{"mot": elements[0], "domaines": ["petitemendigote.fr", "horloge.nl"], "annonceurs": []}]
+            if "sybille accessoires" in elements:
+                return [{"mot": m, "domaines": ["petitemendigote.fr", "horloge.nl"] if m == "sybille accessoires" else [], "annonceurs": []} for m in elements]
             return [{"mot": m, "domaines": ["beaumiroir.fr", "horloge.nl", "leroymerlin.fr"], "annonceurs": []} for m in elements]
         if sous_commande == "controle":
             return [{"domaine": d, "actives7j": 3, "annonces": [ANNONCE_OK]} for d in elements]
@@ -68,6 +71,9 @@ def test_mots_a_chercher():
     reg = {"mots": {"pouf": "2026-10-27"}, "niches_exclues": ["hamacs"]}
     obtenu = ps.mots_a_chercher(reg, ["miroir", "pouf", "hamac"])
     check("mot + pluriel, sans les déjà cherchés ni la niche exclue", obtenu == ["miroir", "miroirs", "poufs"], obtenu)
+    vide_ = {"mots": {}, "niches_exclues": ["bijoux"]}
+    obtenu = ps.mots_a_chercher(vide_, ["rideau", "tapis", "cheval", "bijou", "nez", "lampe"])
+    check("pluriels français, et « bijoux » exclu bloque « bijou »", obtenu == ["rideau", "rideaux", "tapis", "cheval", "chevaux", "nez", "lampe", "lampes"], obtenu)
 
 
 def test_dedoublonne():
@@ -109,10 +115,13 @@ def test_frein_et_reprise():
 def test_source_base():
     print("collecte, source base publique")
     reg = vide()
-    sites = ps.collecte(reg, [], 1, J, FauxClient(), lambda i, j: [LIGNE_BASE_AR9], faux_catalogue, sans_pause)
+    client = FauxClient()
+    sites = ps.collecte(reg, [], 1, J, client, lambda i, j: [LIGNE_BASE_AR9, LIGNE_BASE_AR10], faux_catalogue, sans_pause)
+    check("un seul appel « suggestions » et un seul « paires » par fichier", client.appels == ["suggestions", "paires"], client.appels)
     check("domaine trouvé et validé", [s["domaine"] for s in sites] == ["petitemendigote.fr"] and sites[0]["preuve"]["annonceur"] == "AR9", sites)
     check("fichier noté lu", reg["fichiers_base"] == [0])
     check("annonceur noté avec son domaine", reg["annonceurs"]["AR9"]["domaine"] == "petitemendigote.fr")
+    check("annonceur sans site noté « introuvable »", reg["annonceurs"]["AR10"]["domaine"] is None)
 
 
 def test_illisible():
@@ -124,6 +133,18 @@ def test_illisible():
     except ps.Illisible:
         check("illisible -> exception", True)
     check("illisible : rien marqué non validé", reg["domaines"] == {})
+
+
+def test_decisions_retenues():
+    print("décisions retenues")
+    reg = vide()
+    preuve = {"lien": "L", "debut": "2026-07-23", "fin": "2026-10-27", "aff_min": 30000, "aff_max": 40000, "annonceur": "AR1"}
+    for d in ("garde.fr", "ecarte.fr", "neuf.fr"):
+        rg.noter_verification(reg, d, True, preuve, J)
+    ps.noter_decisions(reg, [{"domaine": "garde.fr", "garde": True, "niche": "n", "vendeur": "v"},
+                             {"domaine": "ecarte.fr", "garde": False, "niche": "", "vendeur": "", "raison": "marque"}], 1)
+    check("décision notée sur le site écarté", reg["domaines"]["ecarte.fr"]["decision"] == {"garde": False, "raison": "marque", "passe": 1})
+    check("un site jugé ne revient pas en candidat", [c["domaine"] for c in ps.candidats(reg)] == ["neuf.fr"], ps.candidats(reg))
 
 
 def test_sites_pour_note():
@@ -145,6 +166,60 @@ def test_sites_pour_note():
     check("gardé mais plus validé -> pas rendu", [s["domaine"] for s in ps.sites_pour_note(reg, decisions)] == ["beaumiroir.fr"])
 
 
+STUB = """const [code, attente] = [process.argv[3], +(process.argv[4] || 0)];
+if (attente) await new Promise(r => setTimeout(r, attente));
+process.stdout.write(JSON.stringify({mot: 'fait'}) + '\\n');
+if (code !== '0') process.stdout.write(JSON.stringify({arret: 'x'}) + '\\n');
+process.exitCode = +code;
+"""
+
+
+def test_client_node():
+    print("client_node")
+    stub = Path(tempfile.mkdtemp()) / "stub.mjs"
+    stub.write_text(STUB, encoding="utf-8")
+    check("sortie 0 -> résultats", ps.client_node("suggestions", ["0"], script=stub) == [{"mot": "fait"}])
+    for code, classe in (("3", ps.Frein), ("4", ps.Illisible)):
+        try:
+            ps.client_node("suggestions", [code], script=stub)
+            check(f"sortie {code} -> {classe.__name__}", False)
+        except classe as e:
+            check(f"sortie {code} -> {classe.__name__}, résultat partiel gardé", e.partiels == [{"mot": "fait"}], e.partiels)
+    try:
+        ps.client_node("suggestions", ["1"], script=stub)
+        check("sortie 1 -> RuntimeError", False)
+    except RuntimeError:
+        check("sortie 1 -> RuntimeError", True)
+    try:
+        ps.client_node("suggestions", ["0", "3000"], script=stub, delai=1)
+        check("délai dépassé -> Frein", False)
+    except ps.Frein:
+        check("délai dépassé -> Frein", True)
+
+
+def test_cli():
+    print("CLI")
+    import os
+    dossier = Path(tempfile.mkdtemp())
+    reg_p, mots_p = dossier / "registre.json", dossier / "mots.txt"
+    mots_p.write_text("miroir\n", encoding="utf-8")
+    reg_p.with_suffix(".verrou").write_text(str(os.getpid()), encoding="utf-8")
+    code = ps.main(["collecte", "--mots", str(mots_p), "--fichiers-base", "0", "--dossier", str(dossier / "p"), "--registre", str(reg_p)])
+    check("une passe tourne déjà -> sortie 5", code == 5, code)
+    reg_p.with_suffix(".verrou").unlink()
+    vraie = ps.collecte
+    def plante(*a, **k):
+        raise RuntimeError("coupure réseau")
+    ps.collecte = plante
+    try:
+        code = ps.main(["collecte", "--mots", str(mots_p), "--fichiers-base", "0", "--dossier", str(dossier / "p"), "--registre", str(reg_p)])
+    finally:
+        ps.collecte = vraie
+    check("erreur inattendue -> sortie 1", code == 1, code)
+    check("erreur inattendue -> candidats.json écrit quand même", (dossier / "p" / "candidats.json").exists())
+    check("verrou libéré", not reg_p.with_suffix(".verrou").exists())
+
+
 def main():
     test_mots_a_chercher()
     test_dedoublonne()
@@ -153,6 +228,9 @@ def main():
     test_source_base()
     test_illisible()
     test_sites_pour_note()
+    test_decisions_retenues()
+    test_client_node()
+    test_cli()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")

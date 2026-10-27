@@ -22,6 +22,7 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
    - la niche est licite et se montre sans femme (gate HALAL) ;
+   - sa niche n'est pas dans `niches_exclues` du registre (au singulier comme au pluriel) ;
    - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.
 
    `vendeur` porte le nom de l'annonceur et les indices de dropshipping en quelques mots (« Timeora, entreprise individuelle », « WENCHENG ECOMMERCE EMPIRE LTD, société chinoise »). L'étape est finie quand chaque candidat a sa décision.

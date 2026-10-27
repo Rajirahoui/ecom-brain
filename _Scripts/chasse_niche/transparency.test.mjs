@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays } from './transparency.mjs';
+import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire } from './transparency.mjs';
 
 const fx = nom => readFileSync(new URL(`./fixtures/${nom}`, import.meta.url), 'utf8');
 
@@ -56,7 +56,40 @@ test('lireEntreePays : France lue dans le champ 17', () => {
   assert.deepEqual(e, { debut: '2026-07-23', fin: '2026-10-27', affMin: 200000, affMax: 225000 });
 });
 
-test('lireEntreePays : pays absent -> null', () => assert.equal(lireEntreePays(fx('detail-beaumiroir.json'), 2826), null));
+const sans = (nom, chemin) => { const j = JSON.parse(fx(nom)); const cles = chemin.split('.'); let o = j; for (const k of cles.slice(0, -1)) o = o[k]; delete o[cles.at(-1)]; return JSON.stringify(j); };
+const entreeFrSans = cle => { const j = JSON.parse(fx('detail-beaumiroir.json')); delete j['1']['17'].find(e => e['1'] === 2250)[cle]; return JSON.stringify(j); };
+
+test('lireEntreePays : pays absent de la réponse -> réponse illisible (la recherche était filtrée sur la France)', () =>
+  assert.throws(() => lireEntreePays(fx('detail-beaumiroir.json'), 2826), /réponse illisible/));
+test('lireEntreePays : champ 17 absent -> réponse illisible', () => assert.throws(() => lireEntreePays(sans('detail-beaumiroir.json', '1.17')), /réponse illisible/));
+test('lireEntreePays : début (7) ou fin (5) absents -> réponse illisible', () => {
+  assert.throws(() => lireEntreePays(entreeFrSans('7')), /réponse illisible/);
+  assert.throws(() => lireEntreePays(entreeFrSans('5')), /réponse illisible/);
+});
+test('lireEntreePays : affichages absents = vrai « aucun affichage »', () => {
+  const j = JSON.parse(fx('detail-beaumiroir.json')); const e = j['1']['17'].find(x => x['1'] === 2250); delete e['2']; delete e['3'];
+  assert.deepEqual(lireEntreePays(JSON.stringify(j)), { debut: '2026-07-23', fin: '2026-10-27', affMin: null, affMax: null });
+});
+test('lireAnnonces : {} = zéro annonce', () => assert.deepEqual(lireAnnonces('{}'), []));
+test('lireAnnonces : champ 1 qui n est pas une liste -> réponse illisible', () => assert.throws(() => lireAnnonces('{"1":"x"}'), /réponse illisible/));
+test('lireAnnonces : annonce sans date de début (6) -> réponse illisible', () => {
+  const j = JSON.parse(fx('annonces-beaumiroir.json')); delete j['1'][0]['6'];
+  assert.throws(() => lireAnnonces(JSON.stringify(j)), /réponse illisible/);
+});
+test('lireAnnonces : annonce sans annonceur (1) -> réponse illisible', () => {
+  const j = JSON.parse(fx('annonces-beaumiroir.json')); delete j['1'][0]['1'];
+  assert.throws(() => lireAnnonces(JSON.stringify(j)), /réponse illisible/);
+});
+test('codeSortie : 429 et 5xx = frein (3), autres 4xx = appel changé (4)', () => {
+  assert.equal(codeSortie('HTTP 429'), 3);
+  assert.equal(codeSortie('HTTP 503'), 3);
+  assert.equal(codeSortie('HTTP 400'), 4);
+  assert.equal(codeSortie('HTTP 404'), 4);
+  assert.equal(codeSortie('réponse illisible'), 4);
+  assert.equal(codeSortie('page.goto: Timeout 60000ms exceeded'), 1);
+});
+test('lireSuggestions : champ 1 qui n est pas une liste -> réponse illisible', () => assert.throws(() => lireSuggestions('{"1":"x"}'), /réponse illisible/));
+test('lirePaire', () => assert.deepEqual(lirePaire('AR12=beau-miroir.fr'), { annonceur: 'AR12', domaine: 'beau-miroir.fr' }));
 
 test('réponse HTML -> erreur « réponse illisible »', () => {
   assert.throws(() => lireAnnonces(fx('page-html.txt')), /réponse illisible/);

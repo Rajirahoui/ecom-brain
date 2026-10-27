@@ -71,6 +71,8 @@ def test_ligne_base():
                                  "debut": "2026-05-01", "fin": "2026-10-26", "aff_min": 20000, "aff_max": 25000}, ok)
     check("Shopping 0-1000 rejetée", r.ligne_base(LIGNE_1000, J) is None)
     check("Shopping 15 000-20 000 rejetée", r.ligne_base(ligne(shop=("15000", "20000")), J) is None)
+    haute = r.ligne_base(ligne(shop=("10000000", "")), J)
+    check("tranche haute « plus de 10 000 000 » gardée", haute is not None and haute["aff_min"] == 10000000 and haute["aff_max"] is None, haute)
     check("sans FR rejetée", r.ligne_base(LIGNE_DE, J) is None)
     check("trop récente rejetée", r.ligne_base(LIGNE_JEUNE, J) is None)
     check("sans surface Shopping rejetée", r.ligne_base({**LIGNE_OK, "region_stats": [{"region_code": "FR", "first_shown": "2026-05-01", "last_shown": "2026-10-26"}]}, J) is None)

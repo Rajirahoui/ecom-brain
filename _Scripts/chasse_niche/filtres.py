@@ -9,7 +9,25 @@ ETRANGERES = set("de nl be it es pl pt gr hu ro lt lv ee cz sk at ch uk ie dk se
 
 _MOTIFS = [l.strip() for l in Path(__file__).with_name("grandes_enseignes.txt").read_text(encoding="utf-8").splitlines()
            if l.strip() and not l.startswith("#")]
-_ENSEIGNE = re.compile("|".join(_MOTIFS), re.I)
+
+
+def _compiler(motifs: list[str]) -> re.Pattern:
+    # Un motif court (5 lettres ou moins) ne vaut que pour un mot entier : « otto » ne doit pas prendre pouf-ottoman.fr,
+    # ni « tati » Tatiana. Les motifs longs gardent la recherche dans le mot, pour leroymerlin.fr ou maisonsdumonde.com.
+    courts, longs = [], []
+    for m in motifs:
+        base = m[:-2] if m.endswith(r"\b") else m
+        if re.fullmatch(r"[\w &'-]+", base) and len(base) <= 5:
+            courts.append(re.escape(base))
+        elif r"\." in m:
+            longs.append(r"(?<![a-z0-9])" + m)  # « gre\. » vise gre.fr, pas tigre.fr
+        else:
+            longs.append(m)
+    morceaux = [r"(?<![a-z0-9])(?:" + "|".join(courts) + r")(?![a-z0-9])"] if courts else []
+    return re.compile("|".join(morceaux + longs), re.I)
+
+
+_ENSEIGNE = _compiler(_MOTIFS)
 
 # Formes juridiques retirées d'un nom d'annonceur, après passage en minuscules et ponctuation -> espaces.
 _FORMES_LONGUES = [["entreprise", "individuelle"], ["micro", "entreprise"], ["sp", "z", "o", "o"], ["s", "à", "r", "l"],

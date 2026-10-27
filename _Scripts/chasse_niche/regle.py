@@ -11,7 +11,6 @@ from datetime import date
 
 JOURS_MIN = 90
 JOURS_ACTIF = 7
-SEUIL_SHOPPING = 1000
 AFFICHAGES_MIN = 20000  # Raji, 2026-10-27 : « minimum 20000 »
 
 
@@ -39,9 +38,7 @@ def ligne_base(ligne: dict, aujourdhui: date, pays: str = "FR") -> dict | None:
         if not shopping:
             return None
         aff_min = _entier(shopping.get("times_shown_lower_bound"))
-        aff_max = _entier(shopping.get("times_shown_upper_bound"))
-        if (aff_max or 0) <= SEUIL_SHOPPING:
-            return None
+        aff_max = _entier(shopping.get("times_shown_upper_bound"))  # absent dans la tranche haute « plus de 10 000 000 »
         debut, fin = region.get("first_shown"), region.get("last_shown")
         if not annonce_valide(debut, fin, aff_min, aff_max, aujourdhui):
             return None

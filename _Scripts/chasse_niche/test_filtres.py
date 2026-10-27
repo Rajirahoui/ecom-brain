@@ -37,6 +37,12 @@ def test_enseignes():
     check("enseigne par nom", f.est_grande_enseigne("Amazon Europe Core S.à r.l."))
     check("petit site", not f.est_grande_enseigne("beaumiroir.fr"))
     check("petit annonceur", not f.est_grande_enseigne("WENCHENG ECOMMERCE EMPIRE LTD"))
+    for faux in ["papierpeint-shop.fr", "pierres-naturelles.fr", "bijoux-pierre.fr", "oeil-de-tigre.fr", "butterfly-deco.fr",
+                 "pouf-ottoman.fr", "jwebertapissier.com", "debut-deco.fr", "Pierre Martin EI", "Hugo Lefevre EI",
+                 "Tatiana Couture SAS", "RINALDI SARL"]:
+        check(f"pas une enseigne : {faux}", not f.est_grande_enseigne(faux))
+    for vrai in ["leroymerlin.fr", "ikea.com", "but.fr", "amazon.fr", "www.cdiscount.com", "maisonsdumonde.com", "hugoboss.com"]:
+        check(f"enseigne : {vrai}", f.est_grande_enseigne(vrai))
 
 
 def test_noms():

@@ -40,6 +40,8 @@ def noter_verification(reg: dict, domaine: str, valide: bool, preuve: dict | Non
     ancienne = reg["domaines"].get(d, {})
     reg["domaines"][d] = {"verifie": aujourdhui.isoformat(), "valide": valide, "preuve": preuve,
                           "rendu": ancienne.get("rendu"), "passe": ancienne.get("passe"), "reponse": ancienne.get("reponse")}
+    if "decision" in ancienne:
+        reg["domaines"][d]["decision"] = ancienne["decision"]
 
 
 def deja_rendu(reg: dict, domaine: str) -> bool:

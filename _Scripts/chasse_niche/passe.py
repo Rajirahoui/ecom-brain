@@ -13,6 +13,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import signal
 import subprocess
 import sys
 import time
@@ -30,7 +32,7 @@ from regle import annonce_valide  # noqa: E402
 
 TRANSPARENCY = Path(__file__).with_name("transparency.mjs")
 LOT = 20
-ESSAIS_DOMAINE = 3
+ESSAIS_DOMAINE = 3  # domaines proposés vérifiés au plus par annonceur de la base publique
 PAUSE_BOUTIQUE = 10
 
 
@@ -48,15 +50,25 @@ class Illisible(Arret):
     """Réponse de Transparency inattendue : on s'arrête sans rien conclure."""
 
 
-def client_node(sous_commande: str, elements: list[str]) -> list[dict]:
-    r = subprocess.run(["node", str(TRANSPARENCY), sous_commande, *elements], capture_output=True, text=True)
-    resultats = [ligne for ligne in (json.loads(l) for l in r.stdout.splitlines() if l.strip()) if "arret" not in ligne]
-    if r.returncode == 3:
+def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPARENCY, delai: float | None = None) -> list[dict]:
+    # Un Chrome figé ne doit pas bloquer une chasse de plusieurs jours : passé le délai, on tue tout le groupe
+    # (Node et son Chrome) et on traite l'arrêt comme un frein, la passe reprendra où elle en est.
+    delai = delai if delai is not None else 120 + 30 * len(elements)
+    proc = subprocess.Popen(["node", str(script), sous_commande, *elements], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                            text=True, start_new_session=True)
+    try:
+        sortie, erreurs = proc.communicate(timeout=delai)
+    except subprocess.TimeoutExpired:
+        os.killpg(proc.pid, signal.SIGKILL)
+        proc.communicate()
+        raise Frein([])
+    resultats = [ligne for ligne in (json.loads(l) for l in sortie.splitlines() if l.strip()) if "arret" not in ligne]
+    if proc.returncode == 3:
         raise Frein(resultats)
-    if r.returncode == 4:
+    if proc.returncode == 4:
         raise Illisible(resultats)
-    if r.returncode != 0:
-        raise RuntimeError(r.stderr.strip() or f"transparency.mjs : sortie {r.returncode}")
+    if proc.returncode != 0:
+        raise RuntimeError(erreurs.strip() or f"transparency.mjs : sortie {proc.returncode}")
     return resultats
 
 
@@ -68,13 +80,35 @@ def _entier(valeur) -> int | None:
     return None if valeur in (None, "") else int(valeur)
 
 
+_OUX = {"bijou", "caillou", "chou", "genou", "hibou", "joujou", "pou"}
+
+
+def pluriel(mot: str) -> str | None:
+    if mot.endswith(("s", "x", "z")):
+        return None
+    if mot.endswith(("au", "eu")) or mot in _OUX:
+        return mot + "x"
+    if mot.endswith("al"):
+        return mot[:-2] + "aux"
+    return mot + "s"
+
+
+def _formes(mot: str) -> set[str]:
+    formes = {mot, pluriel(mot) or mot}
+    if mot.endswith("aux"):
+        formes.add(mot[:-3] + "al")
+    if mot.endswith(("s", "x")):
+        formes.add(mot[:-1])
+    return formes
+
+
 def mots_a_chercher(reg: dict, mots: list[str]) -> list[str]:
     sortie = []
     for mot in (m.strip().lower() for m in mots):
-        if not mot or registre.niche_exclue(reg, mot) or registre.niche_exclue(reg, mot + "s"):
+        if not mot or any(registre.niche_exclue(reg, f) for f in _formes(mot)):
             continue
-        for requete in (mot, mot + "s"):
-            if requete not in reg["mots"] and requete not in sortie:
+        for requete in (mot, pluriel(mot)):
+            if requete and requete not in reg["mots"] and requete not in sortie:
                 sortie.append(requete)
     return sortie
 
@@ -132,20 +166,6 @@ def _appel(reg: dict, client, sous_commande: str, elements: list[str], traiter, 
     return resultats
 
 
-def _site_d_un_annonceur(client, ligne: dict) -> str | None:
-    nom = nom_nettoye(ligne.get("nom") or "")
-    if len(nom) < 3:
-        return None
-    proposes = [normalise_domaine(x) for s in client("suggestions", [nom]) for x in (s.get("domaines") or [])]
-    proposes = [d for d in dict.fromkeys(proposes) if d and not est_etranger(d) and not est_grande_enseigne(d)][:ESSAIS_DOMAINE]
-    if not proposes:
-        return None
-    for r in client("annonceur", [ligne["annonceur"], *proposes]):
-        if r.get("correspond"):
-            return normalise_domaine(r["domaine"])
-    return None
-
-
 def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fichier, sauver) -> None:
     for i in base_publique.prochains_fichiers(reg, n_fichiers) if n_fichiers else []:
         meilleures: dict[str, dict] = {}
@@ -154,14 +174,24 @@ def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fich
                 continue
             if ligne["annonceur"] not in meilleures or ligne["debut"] < meilleures[ligne["annonceur"]]["debut"]:
                 meilleures[ligne["annonceur"]] = ligne
+        noms = {a: nom_nettoye(l.get("nom") or "") for a, l in meilleures.items()}
+        a_chercher = sorted({n for n in noms.values() if len(n) >= 3})
+        proposes: dict[str, list[str]] = {}
+        for r in client("suggestions", a_chercher) if a_chercher else []:
+            doms = [normalise_domaine(x) for x in r.get("domaines") or []]
+            proposes[r["mot"]] = [d for d in dict.fromkeys(doms) if d and not est_etranger(d) and not est_grande_enseigne(d)][:ESSAIS_DOMAINE]
+        paires = [f"{a}={d}" for a, n in noms.items() for d in proposes.get(n, [])]
+        trouves: dict[str, str] = {}
+        for r in client("paires", paires) if paires else []:
+            if r.get("correspond") and r["annonceur"] not in trouves:
+                trouves[r["annonceur"]] = normalise_domaine(r["domaine"])
         for annonceur, ligne in meilleures.items():
-            domaine = _site_d_un_annonceur(client, ligne)
+            domaine = trouves.get(annonceur)
             reg["annonceurs"][annonceur] = {"vu": aujourdhui.isoformat(), "domaine": domaine}
             if domaine and registre.a_verifier(reg, domaine, aujourdhui):
                 preuve = {k: ligne[k] for k in ("lien", "debut", "fin", "aff_min", "aff_max", "annonceur")}
                 preuve["nom"] = ligne.get("nom")
                 registre.noter_verification(reg, domaine, True, preuve, aujourdhui)
-            sauver(reg)
         reg["fichiers_base"].append(i)
         sauver(reg)
 
@@ -169,7 +199,7 @@ def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fich
 def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
     premier = True
     for domaine, entree in reg["domaines"].items():
-        if not entree.get("valide") or entree.get("rendu") or "catalogue" in entree:
+        if not entree.get("valide") or entree.get("rendu") or "catalogue" in entree or "decision" in entree:
             continue
         if not premier:
             dormir(PAUSE_BOUTIQUE)
@@ -183,7 +213,14 @@ def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
 
 def candidats(reg: dict) -> list[dict]:
     return dedoublonne([{"domaine": d, "preuve": e["preuve"], "catalogue": e.get("catalogue")}
-                        for d, e in reg["domaines"].items() if e.get("valide") and not e.get("rendu")])
+                        for d, e in reg["domaines"].items() if e.get("valide") and not e.get("rendu") and "decision" not in e])
+
+
+def noter_decisions(reg: dict, decisions: list[dict], passe: int) -> None:
+    for decision in decisions:
+        entree = reg["domaines"].get(normalise_domaine(decision["domaine"]))
+        if entree is not None:
+            entree["decision"] = {"garde": bool(decision.get("garde")), "raison": decision.get("raison", ""), "passe": passe}
 
 
 def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, client, lire_fichier, lire_boutique, dormir,
@@ -240,6 +277,15 @@ def main(argv: list[str]) -> int:
     aujourdhui = date.today()
 
     if args.commande == "collecte":
+        verrou = chemin.with_suffix(".verrou")
+        if verrou.exists():
+            try:
+                os.kill(int(verrou.read_text().strip()), 0)
+                print(f"ARRÊT : une passe tourne déjà (PID {verrou.read_text().strip()}).")
+                return 5
+            except (ValueError, ProcessLookupError, PermissionError):
+                pass  # verrou laissé par une passe morte
+        verrou.write_text(str(os.getpid()), encoding="utf-8")
         mots = Path(args.mots).read_text(encoding="utf-8").split()
         code = 0
         try:
@@ -247,10 +293,15 @@ def main(argv: list[str]) -> int:
                      time.sleep, sauver=lambda r: registre.sauver(r, chemin))
         except Frein:
             code = 3
-            print("ARRÊT : Transparency freine (HTTP 429). Relancer plus tard, la passe reprendra où elle en est.")
+            print("ARRÊT : Transparency freine (HTTP 429 ou 5xx, ou délai dépassé). Relancer plus tard, la passe reprendra où elle en est.")
         except Illisible:
             code = 4
-            print("ARRÊT : réponse de Transparency illisible. Rien n'a été conclu sur le lot en cours.")
+            print("ARRÊT : réponse de Transparency illisible ou appel refusé. Rien n'a été conclu sur le lot en cours.")
+        except Exception as e:  # coupure réseau, page qui ne charge pas : on garde ce qui est fait
+            code = 1
+            print(f"ARRÊT : erreur inattendue ({e}). Relancer plus tard, la passe reprendra où elle en est.")
+        finally:
+            verrou.unlink(missing_ok=True)
         registre.sauver(reg, chemin)
         dossier = Path(args.dossier)
         dossier.mkdir(parents=True, exist_ok=True)
@@ -265,6 +316,7 @@ def main(argv: list[str]) -> int:
         passe = reg["derniere_passe"] + 1
         fichier = Path(args.sortie) / note.nom_fichier(passe, aujourdhui)
         fichier.write_text(note.rendre_note(sites, passe, aujourdhui), encoding="utf-8")
+        noter_decisions(reg, decisions, passe)
         registre.noter_rendu(reg, [s["domaine"] for s in sites if not s["deja_vu"]], passe, aujourdhui)
         reg["derniere_passe"] = passe
         registre.sauver(reg, chemin)
