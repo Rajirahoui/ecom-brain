@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-10-18
+updated: 2026-10-27
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -15,6 +15,7 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+- [[wiki/sources/2026-10-27-meliknakhla-boutique-monoproduit|Melik Nakhla (TikTok) — boutique mono-produit : multi-exemplaires et bloc d'achat en bas]] — 2 vidéos, 8 claims · ⭐ **choisir un produit qui s'achète en plusieurs exemplaires (paliers de quantité)** · bloc d'achat après tout le contenu (AIDA), contraire à la synthèse fiche produit du 2026-09-07 · « 80 % » = stat non vérifiée de l'auteur
 - [[wiki/sources/2026-10-18-meliknakhla-google-ads-search|Melik Nakhla (TikTok) — 4 astuces Google Ads Search]] — méthode Search complète en 7 min, gardée en entier sur demande de Raji · ⭐ **mots-clés : Keyword Planner → export → tri par ChatGPT, 10 à 15 retenus**, en exact `[ ]` · annonces en **Majuscule À Chaque Mot** (CTR « considérablement » meilleur, aucun chiffre) · **extension Promotion** avec un code de bienvenue (libère des caractères) · « Maximiser les conversions » dès le départ + 5 à 7 j d'apprentissage · ⚠️ contredit La Meute (Search seul vs 80 % Shopping, mono-produit vs 10-15 produits) et le cerveau 01 (enchère manuelle au lancement) · vendeur d'une formation CPF.
 - [[wiki/sources/2026-09-03-tom-boeglin-10-flows-emailing-klaviyo|Tom Boeglin — 10 flows emailing indispensables (Klaviyo)]] — les 10 automatisations d'une agence Klaviyo en 3 phases CRM (intention, post-achat, inactifs) · **aucune remise avant 24 h** dans l'abandon de checkout · popup à **≥ 3 %** de soumission · post-achat > 60 % d'ouverture · winback : enquête plutôt qu'offre. Stratégie de départ du montage Olyvor, rejoué dans la recette META.
 
