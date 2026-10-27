@@ -1,0 +1,125 @@
+// Client du Centre de transparence publicitaire Google (appels internes, région France, format Shopping).
+// Les appels passent par une page Chrome sans fenêtre : un appel direct hors page est refusé (429) après une quinzaine de requêtes.
+import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+
+export const FR = 2250;
+const SHOPPING = 4;
+const ECART_MS = 5000;
+const JOUR_MS = 864e5;
+
+export const ymd = date => +date.toISOString().slice(0, 10).replace(/-/g, '');
+
+export function ageJours(iso, aujourdhui = new Date()) {
+  const jour = Date.UTC(aujourdhui.getUTCFullYear(), aujourdhui.getUTCMonth(), aujourdhui.getUTCDate());
+  return Math.round((jour - Date.parse(`${iso}T00:00:00Z`)) / JOUR_MS);
+}
+
+export const reqSuggestions = mot => ({ '1': mot, '2': 50, '3': 50 });
+
+export function reqAnnonces({ domaine, annonceur, pays = FR, jours = 7, aujourdhui = new Date() }) {
+  const filtre = { '6': ymd(new Date(aujourdhui.getTime() - jours * JOUR_MS)), '7': ymd(aujourdhui), '8': [pays] };
+  if (domaine) filtre['12'] = { '1': domaine, '2': true };
+  if (annonceur) filtre['13'] = { '1': [annonceur] };
+  filtre['14'] = [SHOPPING];
+  return { '2': 100, '3': filtre, '7': { '1': 1, '2': 0, '3': pays } };
+}
+
+export const reqDetail = (annonceur, annonce, pays = FR) => ({ '1': annonceur, '2': annonce, '5': { '1': 1, '2': 0, '3': pays } });
+
+function lireJson(texte) {
+  let j;
+  try { j = JSON.parse(texte); } catch { throw new Error('réponse illisible'); }
+  if (!j || typeof j !== 'object' || Array.isArray(j)) throw new Error('réponse illisible');
+  return j;
+}
+
+const isoDeSecondes = s => (s ? new Date(Number(s) * 1000).toISOString().slice(0, 10) : null);
+const isoDeAaaammjj = n => (n ? `${String(n).slice(0, 4)}-${String(n).slice(4, 6)}-${String(n).slice(6, 8)}` : null);
+const nombreOuNull = v => (v === undefined || v === null || v === '' ? null : Number(v));
+
+export function lireSuggestions(texte) {
+  const liste = lireJson(texte)['1'] || [];
+  return {
+    domaines: liste.filter(x => x['2']?.['1']).map(x => x['2']['1'].toLowerCase()),
+    annonceurs: liste.filter(x => x['1']?.['1']).map(x => x['1']['1']),
+  };
+}
+
+export function lireAnnonces(texte) {
+  return (lireJson(texte)['1'] || [])
+    .map(c => ({ annonceur: c['1'], annonce: c['2'], debutGlobal: isoDeSecondes(c['6']?.['1']), finGlobal: isoDeSecondes(c['7']?.['1']), domaine: c['14'] ?? null, nom: c['12'] ?? null }))
+    .sort((a, b) => (a.debutGlobal || '9').localeCompare(b.debutGlobal || '9'));
+}
+
+export function lireEntreePays(texte, pays = FR) {
+  const detail = lireJson(texte)['1'];
+  if (!detail || typeof detail !== 'object') throw new Error('réponse illisible');
+  const entree = (detail['17'] || []).find(x => x['1'] === pays);
+  if (!entree) return null;
+  return { debut: isoDeAaaammjj(entree['7']), fin: isoDeAaaammjj(entree['5']), affMin: nombreOuNull(entree['2']), affMax: nombreOuNull(entree['3']) };
+}
+
+export async function ouvrirSession() {
+  const require = createRequire('/Users/redle/.claude/mcp-servers/playwright-google/node_modules/');
+  const { chromium } = require('playwright');
+  const navigateur = await chromium.launch({ channel: 'chrome', headless: true });
+  const page = await (await navigateur.newContext({ locale: 'fr-FR' })).newPage();
+  await page.goto('https://adstransparency.google.com/?region=FR&preset-date=Last+7+days&platform=SHOPPING', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForTimeout(6000);
+  let dernier = 0;
+  return {
+    async appel(service, requete) {
+      const attente = dernier + ECART_MS - Date.now();
+      if (attente > 0) await page.waitForTimeout(attente);
+      dernier = Date.now();
+      const r = await page.evaluate(async ([service, requete]) => {
+        const rep = await fetch(`/anji/_/rpc/${service}?authuser=0`, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: 'f.req=' + encodeURIComponent(JSON.stringify(requete)) });
+        return { statut: rep.status, texte: await rep.text() };
+      }, [service, requete]);
+      if (r.statut !== 200) throw new Error(`HTTP ${r.statut}`);
+      return r.texte;
+    },
+    fermer: () => navigateur.close(),
+  };
+}
+
+const lienAnnonce = (annonceur, annonce) => `https://adstransparency.google.com/advertiser/${annonceur}/creative/${annonce}?region=FR`;
+const ligne = objet => process.stdout.write(JSON.stringify(objet) + '\n');
+
+async function controle(session, domaine) {
+  const annonces = lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine })));
+  const sortie = { domaine, actives7j: annonces.length, annonces: [] };
+  const assezAncienne = annonces[0]?.debutGlobal && ageJours(annonces[0].debutGlobal) >= 90;
+  for (const a of assezAncienne ? annonces.slice(0, 2) : []) {
+    const pays = lireEntreePays(await session.appel('LookupService/GetCreativeById', reqDetail(a.annonceur, a.annonce)));
+    sortie.annonces.push({ lien: lienAnnonce(a.annonceur, a.annonce), debut: pays?.debut ?? null, fin: pays?.fin ?? null, affMin: pays?.affMin ?? null, affMax: pays?.affMax ?? null, annonceur: a.annonceur, nom: a.nom });
+  }
+  return sortie;
+}
+
+async function cli([commande, ...args]) {
+  const session = await ouvrirSession();
+  try {
+    if (commande === 'brut') process.stdout.write(await session.appel(args[0], JSON.parse(args[1])));
+    else if (commande === 'suggestions') for (const mot of args) ligne({ mot, ...lireSuggestions(await session.appel('SearchService/SearchSuggestions', reqSuggestions(mot))) });
+    else if (commande === 'controle') for (const domaine of args) ligne(await controle(session, domaine));
+    else if (commande === 'annonceur') {
+      const [annonceur, ...domaines] = args;
+      for (const domaine of domaines) {
+        const annonces = lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine })));
+        ligne({ annonceur, domaine, correspond: annonces.some(a => a.annonceur === annonceur) });
+      }
+    } else throw new Error(`commande inconnue : ${commande}`);
+  } finally {
+    await session.fermer();
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  cli(process.argv.slice(2)).catch(e => {
+    if (/^HTTP /.test(e.message)) { ligne({ arret: e.message }); process.exitCode = 3; }
+    else if (e.message === 'réponse illisible') { ligne({ arret: e.message }); process.exitCode = 4; }
+    else { console.error(e.message); process.exitCode = 1; }
+  });
+}
