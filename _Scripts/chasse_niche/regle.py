@@ -1,0 +1,49 @@
+"""La règle de Raji pour valider un site de niche (2026-10-27).
+
+Une même annonce, en France, format Shopping : début il y a au moins 90 jours,
+dernière diffusion il y a 7 jours au plus, affichages renseignés.
+"""
+
+from __future__ import annotations
+
+from datetime import date
+
+JOURS_MIN = 90
+JOURS_ACTIF = 7
+SEUIL_SHOPPING = 1000
+
+
+def _age(iso: str, aujourdhui: date) -> int:
+    return (aujourdhui - date.fromisoformat(iso)).days
+
+
+def _entier(valeur) -> int | None:
+    return None if valeur in (None, "") else int(valeur)
+
+
+def annonce_valide(debut: str | None, fin: str | None, aff_min, aff_max, aujourdhui: date) -> bool:
+    if not debut or not fin or (aff_min is None and aff_max is None):
+        return False
+    return _age(debut, aujourdhui) >= JOURS_MIN and _age(fin, aujourdhui) <= JOURS_ACTIF
+
+
+def ligne_base(ligne: dict, aujourdhui: date, pays: str = "FR") -> dict | None:
+    """Une ligne de la base publique Transparency -> la preuve, ou None si la règle ne passe pas."""
+    for region in ligne.get("region_stats") or []:
+        if region.get("region_code") != pays:
+            continue
+        surfaces = (region.get("surface_serving_stats") or {}).get("surface_serving_stats") or []
+        shopping = next((s for s in surfaces if s.get("surface") == "SHOPPING"), None)
+        if not shopping:
+            return None
+        aff_min = _entier(shopping.get("times_shown_lower_bound"))
+        aff_max = _entier(shopping.get("times_shown_upper_bound"))
+        if (aff_max or 0) <= SEUIL_SHOPPING:
+            return None
+        debut, fin = region.get("first_shown"), region.get("last_shown")
+        if not annonce_valide(debut, fin, aff_min, aff_max, aujourdhui):
+            return None
+        return {"annonceur": ligne["advertiser_id"], "nom": ligne.get("advertiser_disclosed_name"),
+                "localisation": ligne.get("advertiser_location"), "lien": ligne["creative_page_url"] + "?region=FR",
+                "debut": debut, "fin": fin, "aff_min": aff_min, "aff_max": aff_max}
+    return None
