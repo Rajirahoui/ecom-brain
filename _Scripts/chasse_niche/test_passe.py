@@ -190,6 +190,10 @@ def test_client_node():
         check("sortie 1 -> RuntimeError", False)
     except RuntimeError:
         check("sortie 1 -> RuntimeError", True)
+    stub_u2028 = Path(tempfile.mkdtemp()) / "u2028.mjs"
+    stub_u2028.write_text("process.stdout.write(JSON.stringify({mot: 'massage', annonceurs: ['MASSAGES TIME LLC\\u2028']}) + '\\n');", encoding="utf-8")
+    obtenu = ps.client_node("suggestions", ["massage"], script=stub_u2028)
+    check("nom d'annonceur avec U+2028 : la ligne JSON reste entière", obtenu == [{"mot": "massage", "annonceurs": ["MASSAGES TIME LLC\u2028"]}], obtenu)
     try:
         ps.client_node("suggestions", ["0", "3000"], script=stub, delai=1)
         check("délai dépassé -> Frein", False)

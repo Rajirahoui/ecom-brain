@@ -62,7 +62,8 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
         os.killpg(proc.pid, signal.SIGKILL)
         proc.communicate()
         raise Frein([])
-    resultats = [ligne for ligne in (json.loads(l) for l in sortie.splitlines() if l.strip()) if "arret" not in ligne]
+    # split("\n") et non splitlines() : un nom d'annonceur peut contenir U+2028, que splitlines() prend pour une fin de ligne.
+    resultats = [ligne for ligne in (json.loads(l) for l in sortie.split("\n") if l.strip()) if "arret" not in ligne]
     if proc.returncode == 3:
         raise Frein(resultats)
     if proc.returncode == 4:
