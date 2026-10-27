@@ -32,6 +32,7 @@ from regle import annonce_valide  # noqa: E402
 
 TRANSPARENCY = Path(__file__).with_name("transparency.mjs")
 LOT = 20
+LIMITE_SUGGESTIONS = 50  # résultats au plus par mot dans la barre de recherche (reqSuggestions)
 ESSAIS_DOMAINE = 3  # domaines proposés vérifiés au plus par annonceur de la base publique
 PAUSE_BOUTIQUE = 10
 
@@ -108,9 +109,8 @@ def mots_a_chercher(reg: dict, mots: list[str]) -> list[str]:
     for mot in (m.strip().lower() for m in mots):
         if not mot or any(registre.niche_exclue(reg, f) for f in _formes(mot)):
             continue
-        for requete in (mot, pluriel(mot)):
-            if requete and requete not in reg["mots"] and requete not in sortie:
-                sortie.append(requete)
+        if mot not in reg["mots"] and mot not in sortie:
+            sortie.append(mot)
     return sortie
 
 
@@ -227,8 +227,14 @@ def noter_decisions(reg: dict, decisions: list[dict], passe: int) -> None:
 def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, client, lire_fichier, lire_boutique, dormir,
              sauver=lambda reg: None) -> list[dict]:
     reg.setdefault("a_controler", [])
+    # La barre de recherche trouve les noms qui contiennent le mot : « lampe » trouve déjà les « lampes ». Le pluriel
+    # n'apporte quelque chose que si le singulier a atteint la limite de résultats (LIMITE_SUGGESTIONS).
     for lot in _lots(mots_a_chercher(reg, mots), LOT):
-        _appel(reg, client, "suggestions", lot, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
+        resultats = _appel(reg, client, "suggestions", lot, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
+        pleins = [pluriel(r["mot"]) for r in resultats if len(r.get("domaines") or []) >= LIMITE_SUGGESTIONS]
+        pleins = [p for p in dict.fromkeys(pleins) if p and p not in reg["mots"]]
+        if pleins:
+            _appel(reg, client, "suggestions", pleins, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
     _source_base(reg, n_fichiers, aujourdhui, client, lire_fichier, sauver)
     while reg["a_controler"]:
         lot = reg["a_controler"][:LOT]

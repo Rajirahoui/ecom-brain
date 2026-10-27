@@ -50,6 +50,10 @@ class FauxClient:
         if sous_commande == "suggestions":
             if "sybille accessoires" in elements:
                 return [{"mot": m, "domaines": ["petitemendigote.fr", "horloge.nl"] if m == "sybille accessoires" else [], "annonceurs": []} for m in elements]
+            if elements == ["table"]:
+                return [{"mot": "table", "domaines": [f"table{i}.fr" for i in range(50)], "annonceurs": []}]
+            if elements == ["tables"]:
+                return [{"mot": "tables", "domaines": ["tables-basses.fr"], "annonceurs": []}]
             return [{"mot": m, "domaines": ["beaumiroir.fr", "horloge.nl", "leroymerlin.fr"], "annonceurs": []} for m in elements]
         if sous_commande == "controle":
             return [{"domaine": d, "actives7j": 3, "annonces": [ANNONCE_OK]} for d in elements]
@@ -70,10 +74,11 @@ def test_mots_a_chercher():
     print("mots_a_chercher")
     reg = {"mots": {"pouf": "2026-10-27"}, "niches_exclues": ["hamacs"]}
     obtenu = ps.mots_a_chercher(reg, ["miroir", "pouf", "hamac"])
-    check("mot + pluriel, sans les déjà cherchés ni la niche exclue", obtenu == ["miroir", "miroirs", "poufs"], obtenu)
+    check("singuliers seulement, sans les déjà cherchés ni la niche exclue", obtenu == ["miroir"], obtenu)
     vide_ = {"mots": {}, "niches_exclues": ["bijoux"]}
     obtenu = ps.mots_a_chercher(vide_, ["rideau", "tapis", "cheval", "bijou", "nez", "lampe"])
-    check("pluriels français, et « bijoux » exclu bloque « bijou »", obtenu == ["rideau", "rideaux", "tapis", "cheval", "chevaux", "nez", "lampe", "lampes"], obtenu)
+    check("« bijoux » exclu bloque « bijou »", obtenu == ["rideau", "tapis", "cheval", "nez", "lampe"], obtenu)
+    check("pluriels français", [ps.pluriel(m) for m in ("rideau", "tapis", "cheval", "bijou", "nez", "lampe")] == ["rideaux", None, "chevaux", "bijoux", None, "lampes"])
 
 
 def test_dedoublonne():
@@ -89,10 +94,19 @@ def test_source_mots():
     check("étranger et enseigne écartés", [s["domaine"] for s in sites] == ["beaumiroir.fr"], sites)
     check("preuve en entiers", sites and sites[0]["preuve"]["aff_max"] == 225000, sites)
     check("catalogue joint", sites and sites[0]["catalogue"]["nb"] == 10)
-    check("mots notés cherchés", "miroir" in reg["mots"] and "miroirs" in reg["mots"])
+    check("mot noté cherché, pas de pluriel quand le singulier n'atteint pas 50 résultats", "miroir" in reg["mots"] and "miroirs" not in reg["mots"], list(reg["mots"]))
     check("domaine vérifié noté", reg["domaines"]["beaumiroir.fr"]["valide"] is True)
     encore = ps.collecte(reg, ["miroir"], 0, J, FauxClient(), None, faux_catalogue, sans_pause)
     check("relance : le site non rendu revient, sans nouvel appel", [s["domaine"] for s in encore] == ["beaumiroir.fr"])
+
+
+def test_pluriel_si_limite():
+    print("pluriel cherché seulement quand le singulier atteint 50 résultats")
+    reg = vide()
+    client = FauxClient()
+    ps.collecte(reg, ["table"], 0, J, client, None, faux_catalogue, sans_pause)
+    check("deux recherches : « table » puis « tables »", "table" in reg["mots"] and "tables" in reg["mots"], list(reg["mots"]))
+    check("le domaine du pluriel est contrôlé", "tables-basses.fr" in reg["domaines"])
 
 
 def test_frein_et_reprise():
@@ -103,7 +117,7 @@ def test_frein_et_reprise():
         check("frein -> exception", False)
     except ps.Frein:
         check("frein -> exception", True)
-    check("mots faits avant le frein gardés", "pendule" in reg["mots"] and "poufs" in reg["mots"])
+    check("mots faits avant le frein gardés", "pendule" in reg["mots"] and "pouf" in reg["mots"])
     check("domaines en attente gardés", reg.get("a_controler") == ["beaumiroir.fr"], reg.get("a_controler"))
     check("relance : ne recherche pas « pendule »", ps.mots_a_chercher(reg, ["pendule", "pouf"]) == [])
     client = FauxClient()
@@ -228,6 +242,7 @@ def main():
     test_mots_a_chercher()
     test_dedoublonne()
     test_source_mots()
+    test_pluriel_si_limite()
     test_frein_et_reprise()
     test_source_base()
     test_illisible()
