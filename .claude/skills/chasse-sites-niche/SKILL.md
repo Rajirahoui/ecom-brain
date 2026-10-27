@@ -1,0 +1,29 @@
+---
+name: chasse-sites-niche
+description: Chasse aux sites de niche qui vendent sur Google Shopping en France, prouvés annonce par annonce sur Transparency. Use when Raji asks for « sites de niche », « concurrents qui vendent », or the next « passe » of the hunt.
+---
+
+# Chasse aux sites de niche
+
+Raji veut des sites de niche français dont une annonce Shopping tourne depuis au moins 90 jours. Toi, tu rends la liste et sa preuve. Lui juge la demande en France et décide de relancer. La règle, les deux sources et les pièges sont dans `04_CERVEAU_NICHE_ET_SOURCING/Methode — Chasse sites de niche Google Shopping.md` : lis-la avant la première passe d'une session.
+
+Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transparency dans une page sans fenêtre, base publique de Google, Shopify). Le VPN reste tel que Raji l'a réglé. Garde-fou dur : aucune recherche Google, aucun clic sur une publicité.
+
+## Une passe
+
+1. **Pays.** Demande à Raji dans quel pays chercher : c'est sa règle, il règle son VPN en conséquence. L'outil ne couvre que la France pour l'instant. Si Raji en nomme un autre, dis-le et propose la France.
+2. **Dossier.** Lis `derniere_passe` dans `04_CERVEAU_NICHE_ET_SOURCING/Recherches/_registre-chasse-niche.json`. La passe N vaut cette valeur plus 1. Crée `04_CERVEAU_NICHE_ET_SOURCING/Recherches/<AAAA-MM-JJ> — Chasse sites de niche FR (passe N)/_donnees/`.
+3. **Mots.** Écris environ 100 mots d'un seul terme, des racines de produits (« miroir », « pouf », « hamac »). Couvre les familles demandées, sinon maison, jardin, mode et autres. Écarte les mots de `mots` et de `niches_exclues` du registre. Écris le tout dans `_donnees/mots.txt`. L'étape est finie quand aucun mot n'est déjà dans le registre.
+4. **Collecte.** Lance, en arrière-plan : `python3 _Scripts/chasse_niche/passe.py collecte --mots <_donnees>/mots.txt --fichiers-base 50 --dossier <_donnees>`. Une passe dure plusieurs heures. Les sorties possibles :
+   - **0** : la collecte est finie et `candidats.json` est écrit.
+   - **3** : Transparency freine. Relance la même commande plus tard, la passe reprend où elle s'est arrêtée.
+   - **4** : réponse illisible. Arrête-toi et préviens Raji.
+5. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue, le nom de l'annonceur et, au besoin, la page d'accueil. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
+   - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
+   - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
+   - la niche est licite et se montre sans femme (gate HALAL) ;
+   - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.
+
+   `vendeur` porte le nom de l'annonceur et les indices de dropshipping en quelques mots (« Timeora, entreprise individuelle », « WENCHENG ECOMMERCE EMPIRE LTD, société chinoise »). L'étape est finie quand chaque candidat a sa décision.
+6. **Note.** Lance `python3 _Scripts/chasse_niche/passe.py note --decisions <_donnees>/decisions.json`. Rends à Raji le tableau des sites gardés et le lien de la note qu'elle a écrite. Donne la liste et ses preuves, sans analyse de rentabilité : la rentabilité, c'est le travail de Raji.
+7. **Réponses de Raji.** Note chaque avis avec `passe.py reponse <domaine> "<texte>"`. Lance `passe.py exclure <mot>` seulement sur un ordre explicite comme « plus de miroirs ».

@@ -1,12 +1,24 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-09-15
+updated: 2026-10-27
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-10-27] — Chasse aux sites de niche Google Shopping : la méthode de Raji outillée, en appels API
+
+**Contexte.** Raji veut que Claude trouve seul les produits à lancer en Google Ads, « comme lui ». Sa méthode : des sites de niche dont une même annonce Shopping tourne en France depuis 3 à 4 mois avec des affichages, vérifiés sur Transparency (7 derniers jours, annonce par annonce). Claude rend la liste ; la demande en France et le choix restent à Raji.
+
+**Fait.** Essai au Royaume-Uni, invérifiable hors UE (ni date de début par pays ni affichages). Essai en France : les 87 sites de niche de la campagne 18 revérifiés, 45 passent la règle ; 4 validés par Raji (officieltimeora.com, casemira.com, beaumiroir.fr, italpouf.fr). Google a mis des captchas sur l'adresse du VPN et Raji a gardé son VPN : tout passe désormais par des appels API, la barre de recherche de Transparency et la base publique de Google (5 000 fichiers, mise à jour chaque jour). Outil construit en TDD : `_Scripts/chasse_niche/`, skill `chasse-sites-niche`, méthode dans `04_CERVEAU_NICHE_ET_SOURCING/Methode — Chasse sites de niche Google Shopping`, route en § 3A de l'Orchestrateur.
+
+**Incident.** En ajoutant cette entrée, un script a vidé ce journal (ouverture en écriture avant la lecture). Le journal a été reconstruit à partir de la version du 11-10 gardée par git et des modifications rejouées depuis les historiques des sessions : 1 911 lignes sur 1 918, toutes les entrées datées du 11-10 au 27-10 retrouvées. Quelques lignes peuvent manquer.
+
+**Décisions de Raji.** Gratuit seulement (DataForSEO refusé). Demander le pays avant chaque passe. France seule pour l'instant. Une liste avec ses preuves, sans analyse de rentabilité. « Fais des appels API. »
+
+**Prochaine étape.** Livrer la passe 1 (sites validés de l'essai), puis une passe à chaque demande de Raji (« cherche-moi des sites de niche »).
 
 ## [2026-09-26] — Montage mail Olyvor ancré dans le cerveau META
 
