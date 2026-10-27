@@ -90,10 +90,19 @@ def test_dedoublonne():
     check("un seul a.fr, preuve la plus ancienne", len(c) == 1 and c[0]["domaine"] == "a.fr" and c[0]["preuve"]["debut"] == "2025-01-01", c)
 
 
+def collecte_triee(reg, mots, n, client, lire_fichier=None):
+    """Collecte où Claude garde tous les domaines au tri sur le nom (le tri lui-même est testé à part)."""
+    try:
+        return ps.collecte(reg, mots, n, J, client, lire_fichier, faux_catalogue, sans_pause)
+    except ps.TriAttendu:
+        ps.trier(reg, [])
+        return ps.collecte(reg, mots, n, J, client, lire_fichier, faux_catalogue, sans_pause)
+
+
 def test_source_mots():
     print("collecte, source mots")
     reg = vide()
-    sites = ps.collecte(reg, ["miroir"], 0, J, FauxClient(), lire_fichier=None, lire_boutique=faux_catalogue, dormir=sans_pause)
+    sites = collecte_triee(reg, ["miroir"], 0, FauxClient())
     check("étranger et enseigne écartés", [s["domaine"] for s in sites] == ["beaumiroir.fr"], sites)
     check("preuve en entiers", sites and sites[0]["preuve"]["aff_max"] == 225000, sites)
     check("catalogue joint", sites and sites[0]["catalogue"]["nb"] == 10)
@@ -107,7 +116,7 @@ def test_pluriel_si_limite():
     print("pluriel cherché seulement quand le singulier atteint 50 résultats")
     reg = vide()
     client = FauxClient()
-    ps.collecte(reg, ["table"], 0, J, client, None, faux_catalogue, sans_pause)
+    collecte_triee(reg, ["table"], 0, client)
     check("deux recherches : « table » puis « tables »", "table" in reg["mots"] and "tables" in reg["mots"], list(reg["mots"]))
     check("le domaine du pluriel est contrôlé", "tables-basses.fr" in reg["domaines"])
 
@@ -116,7 +125,7 @@ def test_frein_et_reprise():
     print("frein puis reprise")
     reg = vide()
     try:
-        ps.collecte(reg, ["pendule", "pouf"], 0, J, FauxClient(freine_au="controle"), None, faux_catalogue, sans_pause)
+        collecte_triee(reg, ["pendule", "pouf"], 0, FauxClient(freine_au="controle"))
         check("frein -> exception", False)
     except ps.Frein:
         check("frein -> exception", True)
@@ -127,6 +136,42 @@ def test_frein_et_reprise():
     sites = ps.collecte(reg, ["pendule", "pouf"], 0, J, client, None, faux_catalogue, sans_pause)
     check("relance : contrôle les domaines en attente", [s["domaine"] for s in sites] == ["beaumiroir.fr"] and client.appels == ["controle"], client.appels)
     check("relance : file vidée", reg["a_controler"] == [])
+
+
+def test_tri_avant_controle():
+    print("tri sur le nom avant de regarder les campagnes (règle de Raji)")
+    reg = vide()
+    client = FauxClient()
+    try:
+        ps.collecte(reg, ["miroir"], 0, J, client, None, faux_catalogue, sans_pause)
+        check("domaines neufs -> arrêt pour tri", False)
+    except ps.TriAttendu as tri:
+        check("domaines neufs -> arrêt pour tri", tri.domaines == ["beaumiroir.fr"], tri.domaines)
+    check("aucune campagne regardée avant le tri", "controle" not in client.appels, client.appels)
+    bilan = ps.trier(reg, ["beaumiroir.fr", "inconnu.fr"])
+    check("bilan du tri : gardés, écartés, inconnus de la file", bilan == (0, 1, ["inconnu.fr"]), bilan)
+    check("écarté : sorti de la file", reg["a_controler"] == [], reg["a_controler"])
+    client = FauxClient()
+    sites = ps.collecte(reg, ["miroir"], 0, J, client, None, faux_catalogue, sans_pause)
+    check("écarté : jamais contrôlé", sites == [] and "controle" not in client.appels and "beaumiroir.fr" not in reg["domaines"], client.appels)
+    try:
+        ps.collecte(reg, ["glace"], 0, J, FauxClient(), None, faux_catalogue, sans_pause)
+        check("écarté : ne revient pas avec un autre mot", reg["a_controler"] == [], reg["a_controler"])
+    except ps.TriAttendu as tri:
+        check("écarté : ne revient pas avec un autre mot", False, tri.domaines)
+
+
+def test_tri_garde():
+    print("domaine gardé au tri : contrôlé, sans second tri")
+    reg = vide()
+    try:
+        ps.collecte(reg, ["miroir"], 0, J, FauxClient(), None, faux_catalogue, sans_pause)
+    except ps.TriAttendu:
+        pass
+    check("bilan : un gardé", ps.trier(reg, []) == (1, 0, []))
+    client = FauxClient()
+    sites = ps.collecte(reg, ["miroir"], 0, J, client, None, faux_catalogue, sans_pause)
+    check("gardé -> contrôlé", [s["domaine"] for s in sites] == ["beaumiroir.fr"] and client.appels == ["controle"], client.appels)
 
 
 def test_source_base():
@@ -145,7 +190,7 @@ def test_illisible():
     print("réponse illisible")
     reg = vide()
     try:
-        ps.collecte(reg, ["miroir"], 0, J, FauxClient(illisible_au="controle"), None, faux_catalogue, sans_pause)
+        collecte_triee(reg, ["miroir"], 0, FauxClient(illisible_au="controle"))
         check("illisible -> exception", False)
     except ps.Illisible:
         check("illisible -> exception", True)
@@ -241,18 +286,52 @@ def test_cli():
     check("verrou libéré", not reg_p.with_suffix(".verrou").exists())
 
 
+def test_cli_tri():
+    print("CLI : arrêt pour tri (sortie 6), puis commande tri")
+    import os
+    dossier = Path(tempfile.mkdtemp())
+    reg_p, mots_p = dossier / "registre.json", dossier / "mots.txt"
+    mots_p.write_text("miroir\n", encoding="utf-8")
+    vraie = ps.collecte
+    def tri_attendu(reg, *a, **k):
+        reg.setdefault("a_controler", []).extend(["a.fr", "b.fr"])
+        raise ps.TriAttendu(["a.fr", "b.fr"])
+    ps.collecte = tri_attendu
+    try:
+        code = ps.main(["collecte", "--mots", str(mots_p), "--fichiers-base", "0", "--dossier", str(dossier / "p"), "--registre", str(reg_p)])
+    finally:
+        ps.collecte = vraie
+    check("tri attendu -> sortie 6", code == 6, code)
+    a_trier = dossier / "p" / "a_trier.txt"
+    check("a_trier.txt : un domaine par ligne", a_trier.exists() and a_trier.read_text(encoding="utf-8") == "a.fr\nb.fr\n")
+    ecarter = dossier / "ecarter.txt"
+    ecarter.write_text("b.fr\n", encoding="utf-8")
+    reg_p.with_suffix(".verrou").write_text(str(os.getpid()), encoding="utf-8")
+    code = ps.main(["tri", "--ecarter", str(ecarter), "--registre", str(reg_p)])
+    check("tri pendant une passe qui tourne -> sortie 5", code == 5, code)
+    reg_p.with_suffix(".verrou").unlink()
+    code = ps.main(["tri", "--ecarter", str(ecarter), "--registre", str(reg_p)])
+    reg = rg.charger(reg_p)
+    check("tri -> sortie 0", code == 0, code)
+    check("tri noté dans le registre", reg.get("tri") == {"a.fr": "gardé", "b.fr": "écarté"} and reg.get("a_controler") == ["a.fr"],
+          (reg.get("tri"), reg.get("a_controler")))
+
+
 def main():
     test_mots_a_chercher()
     test_dedoublonne()
     test_source_mots()
     test_pluriel_si_limite()
     test_frein_et_reprise()
+    test_tri_avant_controle()
+    test_tri_garde()
     test_source_base()
     test_illisible()
     test_sites_pour_note()
     test_decisions_retenues()
     test_client_node()
     test_cli()
+    test_cli_tri()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")

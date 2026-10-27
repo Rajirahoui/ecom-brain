@@ -32,7 +32,7 @@ Un site de niche vend une seule famille de produits, qu'on dit en un mot : miroi
 
 ## Les deux sources, en appels API
 
-- **Barre de recherche de Transparency** : un mot (« miroir ») donne les sites dont le nom le contient (lumiroir.fr, decomiroirs.fr, beaumiroir.fr…). Chaque site passe ensuite la règle, annonce par annonce. Cette source trouve les boutiques qui portent le nom du produit.
+- **Barre de recherche de Transparency** : un mot (« miroir ») donne les sites dont le nom le contient (lumiroir.fr, decomiroirs.fr, beaumiroir.fr…). Avant de regarder ses campagnes, Claude regarde sur son nom si c'est un site de niche et écarte les autres : sites étrangers, services locaux, enseignes, mot pris dans un autre mot (« arrangement » pour « rangement »). C'est la règle de Raji du 2026-10-27, pour ne pas perdre de temps. Chaque site gardé passe ensuite la règle, annonce par annonce. Cette source trouve les boutiques qui portent le nom du produit.
 - **Base publique de Google** : 5 000 fichiers mis à jour chaque jour, où la règle est déjà lisible annonce par annonce (pays, dates, affichages Shopping). Elle donne les annonceurs, mais pas leur site. Le site se retrouve par le nom de l'annonceur, puis se vérifie : le domaine proposé doit porter des annonces de cet annonceur. Cette source trouve aussi les boutiques à nom de marque.
 
 Google Search n'est pas une source. Il demande un navigateur, et il a bloqué l'adresse du VPN de Raji après quelques recherches.

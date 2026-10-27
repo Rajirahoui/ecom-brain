@@ -19,7 +19,15 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - **3** : Transparency freine, ou la connexion a coupé plus d'une minute. Relance plus tard, la passe reprend où elle s'est arrêtée. Chaque lancement lit `--fichiers-base` fichiers neufs de la base publique : en reprise, passe seulement ceux qui manquent à la passe (0 si ses 50 fichiers sont lus).
    - **1** : erreur inattendue. Lis `collecte.log` avant de relancer.
    - **4** : réponse illisible. Arrête-toi et préviens Raji.
-5. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue, le nom de l'annonceur et, au besoin, la page d'accueil. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
+   - **6** : des domaines attendent le tri, passe à l'étape 5.
+5. **Tri.** Règle de Raji : avant de regarder les campagnes d'un site, regarde si c'est un site de niche, pour ne pas perdre de temps. Lis `_donnees/a_trier.txt` en entier. Écris dans un fichier de `_donnees/`, un par ligne, chaque domaine dont le nom montre que ce n'est pas une boutique française de niche :
+   - le mot cherché est pris dans un autre mot (« arrangement » pour « rangement ») ;
+   - le nom est dans une autre langue que le français ;
+   - c'est un service ou un commerce local : installateur, artisan, location, immobilier, nom de ville ;
+   - c'est un généraliste, une enseigne, une place de marché, une marque connue, un média ou un blog.
+
+   Dans le doute, garde-le : ses campagnes et son catalogue trancheront. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
+6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue, le nom de l'annonceur et, au besoin, la page d'accueil. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
    - la niche est licite et se montre sans femme (gate HALAL) ;
@@ -27,5 +35,5 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.
 
    `vendeur` porte le nom de l'annonceur et les indices de dropshipping en quelques mots (« Timeora, entreprise individuelle », « WENCHENG ECOMMERCE EMPIRE LTD, société chinoise »). L'étape est finie quand chaque candidat a sa décision.
-6. **Note.** Lance `python3 _Scripts/chasse_niche/passe.py note --decisions <_donnees>/decisions.json`. Rends à Raji le tableau des sites gardés et le lien de la note qu'elle a écrite. Donne la liste et ses preuves, sans analyse de rentabilité : la rentabilité, c'est le travail de Raji.
-7. **Réponses de Raji.** Note chaque avis avec `passe.py reponse <domaine> "<texte>"`. Lance `passe.py exclure <mot>` seulement sur un ordre explicite comme « plus de miroirs ».
+7. **Note.** Lance `python3 _Scripts/chasse_niche/passe.py note --decisions <_donnees>/decisions.json`. Rends à Raji le tableau des sites gardés et le lien de la note qu'elle a écrite. Donne la liste et ses preuves, sans analyse de rentabilité : la rentabilité, c'est le travail de Raji.
+8. **Réponses de Raji.** Note chaque avis avec `passe.py reponse <domaine> "<texte>"`. Lance `passe.py exclure <mot>` seulement sur un ordre explicite comme « plus de miroirs ».

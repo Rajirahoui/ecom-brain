@@ -1,12 +1,15 @@
 """Chef d'orchestre d'une passe de chasse aux sites de niche, en appels API seulement.
 
   python3 passe.py collecte --mots <fichier> --fichiers-base 50 --dossier <dossier> [--registre <chemin>]
+  python3 passe.py tri --ecarter <fichier> [--registre <chemin>]
   python3 passe.py note --decisions <fichier> [--registre <chemin>] [--sortie <dossier des notes>]
   python3 passe.py reponse <domaine> "<texte>" [--registre <chemin>]
   python3 passe.py exclure <mot> [--registre <chemin>]
 
 Sorties de `collecte` : 0 fini, 3 Transparency freine (relancer plus tard, la passe reprend où elle en est),
-4 réponse de Transparency illisible (s'arrêter et regarder).
+4 réponse de Transparency illisible (s'arrêter et regarder), 5 une passe tourne déjà,
+6 tri attendu : des domaines neufs sont listés dans <dossier>/a_trier.txt. Claude écrit dans un fichier ceux qui ne sont
+pas des sites de niche, lance `tri --ecarter <fichier>`, puis relance la collecte.
 """
 
 from __future__ import annotations
@@ -50,6 +53,15 @@ class Frein(Arret):
 
 class Illisible(Arret):
     """Réponse de Transparency inattendue : on s'arrête sans rien conclure."""
+
+
+class TriAttendu(Exception):
+    """Règle de Raji (2026-10-27) : avant de regarder les campagnes d'un site, regarder si c'est un site de niche.
+    Les domaines neufs de la file attendent que Claude écarte, sur leur nom, ceux qui n'en sont pas."""
+
+    def __init__(self, domaines: list[str]):
+        super().__init__(f"{len(domaines)} domaines à trier")
+        self.domaines = domaines
 
 
 def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPARENCY, delai: float | None = None) -> list[dict]:
@@ -134,7 +146,25 @@ def dedoublonne(candidats: list[dict]) -> list[dict]:
 
 
 def _a_garder(reg: dict, domaine: str, aujourdhui: date) -> bool:
-    return bool(domaine) and not est_etranger(domaine) and not est_grande_enseigne(domaine) and registre.a_verifier(reg, domaine, aujourdhui)
+    return (bool(domaine) and not est_etranger(domaine) and not est_grande_enseigne(domaine)
+            and reg.get("tri", {}).get(domaine) != "écarté" and registre.a_verifier(reg, domaine, aujourdhui))
+
+
+def a_trier(reg: dict) -> list[str]:
+    tri = reg.setdefault("tri", {})
+    return [d for d in reg.get("a_controler", []) if d not in tri]
+
+
+def trier(reg: dict, ecarter: list[str]) -> tuple[int, int, list[str]]:
+    """Tri sur le nom : les domaines listés sortent de la file pour de bon, les autres domaines en attente sont gardés.
+    Rend (gardés, écartés, domaines listés qui n'attendaient pas de tri)."""
+    attente = a_trier(reg)
+    ecartes = {normalise_domaine(d) for d in ecarter if d.strip()}
+    for d in attente:
+        reg["tri"][d] = "écarté" if d in ecartes else "gardé"
+    reg["a_controler"] = [d for d in reg["a_controler"] if reg["tri"].get(d) != "écarté"]
+    n_ecartes = len(ecartes & set(attente))
+    return len(attente) - n_ecartes, n_ecartes, sorted(ecartes - set(attente))
 
 
 def _preuve(controle: dict, aujourdhui: date) -> dict | None:
@@ -245,6 +275,10 @@ def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, clie
         if pleins:
             _appel(reg, client, "suggestions", pleins, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
     _source_base(reg, n_fichiers, aujourdhui, client, lire_fichier, sauver)
+    attente = a_trier(reg)
+    if attente:
+        sauver(reg)
+        raise TriAttendu(attente)
     while reg["a_controler"]:
         lot = reg["a_controler"][:LOT]
         _appel(reg, client, "controle", lot, lambda res: _noter_controles(reg, res, aujourdhui), sauver)
@@ -278,6 +312,8 @@ def main(argv: list[str]) -> int:
     p.add_argument("--mots", required=True)
     p.add_argument("--fichiers-base", type=int, default=50)
     p.add_argument("--dossier", required=True)
+    p = sous.add_parser("tri", parents=[commun])
+    p.add_argument("--ecarter", required=True)
     p = sous.add_parser("note", parents=[commun])
     p.add_argument("--decisions", required=True)
     p.add_argument("--sortie", default=str(registre.CHEMIN.parent))
@@ -292,21 +328,35 @@ def main(argv: list[str]) -> int:
     reg = registre.charger(chemin)
     aujourdhui = date.today()
 
+    verrou = chemin.with_suffix(".verrou")
+    if args.commande in ("collecte", "tri") and verrou.exists():
+        try:
+            os.kill(int(verrou.read_text().strip()), 0)
+            print(f"ARRÊT : une passe tourne déjà (PID {verrou.read_text().strip()}).")
+            return 5
+        except (ValueError, ProcessLookupError, PermissionError):
+            pass  # verrou laissé par une passe morte
+
+    if args.commande == "tri":
+        gardes, ecartes, inconnus = trier(reg, Path(args.ecarter).read_text(encoding="utf-8").split())
+        registre.sauver(reg, chemin)
+        print(f"Tri : {gardes} domaines gardés, {ecartes} écartés." + (f" Absents de la file, ignorés : {', '.join(inconnus)}." if inconnus else ""))
+        return 0
+
     if args.commande == "collecte":
-        verrou = chemin.with_suffix(".verrou")
-        if verrou.exists():
-            try:
-                os.kill(int(verrou.read_text().strip()), 0)
-                print(f"ARRÊT : une passe tourne déjà (PID {verrou.read_text().strip()}).")
-                return 5
-            except (ValueError, ProcessLookupError, PermissionError):
-                pass  # verrou laissé par une passe morte
+        dossier = Path(args.dossier)
+        dossier.mkdir(parents=True, exist_ok=True)
         verrou.write_text(str(os.getpid()), encoding="utf-8")
         mots = Path(args.mots).read_text(encoding="utf-8").split()
         code = 0
         try:
             collecte(reg, mots, args.fichiers_base, aujourdhui, client_node, base_publique.lire_fichier, catalogue.lire_boutique,
                      time.sleep, sauver=lambda r: registre.sauver(r, chemin))
+        except TriAttendu as tri:
+            code = 6
+            (dossier / "a_trier.txt").write_text("".join(d + "\n" for d in tri.domaines), encoding="utf-8")
+            print(f"TRI : {len(tri.domaines)} domaines à trier sur leur nom -> {dossier / 'a_trier.txt'}. Écris ceux qui ne sont pas "
+                  "des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.")
         except Frein:
             code = 3
             print("ARRÊT : Transparency freine (HTTP 429 ou 5xx, ou délai dépassé). Relancer plus tard, la passe reprendra où elle en est.")
@@ -319,8 +369,6 @@ def main(argv: list[str]) -> int:
         finally:
             verrou.unlink(missing_ok=True)
         registre.sauver(reg, chemin)
-        dossier = Path(args.dossier)
-        dossier.mkdir(parents=True, exist_ok=True)
         liste = candidats(reg)
         (dossier / "candidats.json").write_text(json.dumps(liste, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{len(liste)} candidats validés à juger -> {dossier / 'candidats.json'}")
