@@ -1,0 +1,3093 @@
+{
+ "domaines": {
+  "lamaisonconvertible.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03756027721591816193/creative/CR10159861102804992001?region=FR",
+    "debut": "2024-05-13",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "LA MAISON CONVERTIBLE - MISWA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chaisepro.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06543140439300505601/creative/CR12249570603085856769?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "Ilpack startup s.l"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "artapisserie.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12019390257582571521/creative/CR06911345717843853313?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 5000,
+    "aff_max": 6000,
+    "annonceur": "SAS ARTAPISSERIE"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "francecanape.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16202029238075785217/creative/CR11349893220793319425?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-25",
+    "aff_min": 300000,
+    "aff_max": 350000,
+    "annonceur": "2NC"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tabouret.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07823667775913590785/creative/CR05114213134977990657?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "CLP Trading GmbH"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "mousseetcoussins.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00491620038512476161/creative/CR12524109723009548289?region=FR",
+    "debut": "2023-05-15",
+    "fin": "2026-10-27",
+    "aff_min": 700000,
+    "aff_max": 800000,
+    "annonceur": "Coreme"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "terre-de-bougies.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12101192470990159873/creative/CR11409947412031078401?region=FR",
+    "debut": "2024-06-19",
+    "fin": "2026-10-26",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "LAB"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "miroirsdesign.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16399910072303484929/creative/CR17929741414132875265?region=FR",
+    "debut": "2026-06-27",
+    "fin": "2026-10-26",
+    "aff_min": null,
+    "aff_max": 1000,
+    "annonceur": "BENOIT MICRO ENTREPRISE"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rukemiroirs.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16686285512209596417/creative/CR18031914451266961409?region=FR",
+    "debut": "2023-10-23",
+    "fin": "2026-10-27",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "RUKE ZBIGNIEW RUS"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "mirovana.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "casemira.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15559337762195767297/creative/CR08103570923442929665?region=FR",
+    "debut": "2026-07-02",
+    "fin": "2026-10-26",
+    "aff_min": 350000,
+    "aff_max": 400000,
+    "annonceur": "RaphCorp"
+   },
+   "rendu": "2026-10-27",
+   "passe": 0,
+   "reponse": null
+  },
+  "murs-du-temps.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rosier.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-coussin.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "xn--coussins-tha-ugb.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "iconpouf.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "italpouf.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02876239198975688705/creative/CR10919114391915855873?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 6000000,
+    "aff_max": 7000000,
+    "annonceur": "Personeo Sp. z o.o."
+   },
+   "rendu": "2026-10-27",
+   "passe": 0,
+   "reponse": null
+  },
+  "officieltimeora.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01314856761101910017/creative/CR01810459290859732993?region=FR",
+    "debut": "2026-03-19",
+    "fin": "2026-10-27",
+    "aff_min": 900000,
+    "aff_max": 1000000,
+    "annonceur": "Timeora – Entreprise individuelle"
+   },
+   "rendu": "2026-10-27",
+   "passe": 0,
+   "reponse": null
+  },
+  "beaumiroir.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12797580744696266753/creative/CR02200660643114123265?region=FR",
+    "debut": "2026-07-23",
+    "fin": "2026-10-27",
+    "aff_min": 200000,
+    "aff_max": 225000,
+    "annonceur": "WENCHENG ECOMMERCE EMPIRE LTD"
+   },
+   "rendu": "2026-10-27",
+   "passe": 0,
+   "reponse": null
+  },
+  "dashiopro.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "elyrane.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cozelia.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonparavent.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nuvelio.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "royaumedeletagere.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "gaia-carillons.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14293858350310359041/creative/CR05042413221797953537?region=FR",
+    "debut": "2025-08-20",
+    "fin": "2026-10-27",
+    "aff_min": 1250000,
+    "aff_max": 1500000,
+    "annonceur": "Gaiachimes Limited"
+   },
+   "rendu": "2026-10-27",
+   "passe": 0,
+   "reponse": null
+  },
+  "carillonseoliens.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17094734754575548417/creative/CR03105025819001487361?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 350000,
+    "aff_max": 400000,
+    "annonceur": "The Wind Chime Shop Limited"
+   },
+   "rendu": "2026-10-27",
+   "passe": 0,
+   "reponse": null
+  },
+  "matabledechevet.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonduchevet.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tabouretdesign.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mondedutabouret.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12627679801335873537/creative/CR03746839240357445633?region=FR",
+    "debut": "2023-04-28",
+    "fin": "2026-10-27",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "V.N. & BRITANNIC WAREHOUSES LIMITED"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "lesfauteuilsdana.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonvase.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "loussweethome.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "greenzair.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rotins-nimois.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR18055001566930272257/creative/CR06570085363308560385?region=FR",
+    "debut": "2024-02-20",
+    "fin": "2026-10-25",
+    "aff_min": 2000,
+    "aff_max": 3000,
+    "annonceur": "LES ROTINS NIMOIS"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "la-boutique-du-paravent.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15972250480604610561/creative/CR04887510811041333249?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 10000,
+    "aff_max": 15000,
+    "annonceur": "STOREWEB"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "serres-et-jardinieres.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14922099262694096897/creative/CR02522900365611892737?region=FR",
+    "debut": "2024-10-01",
+    "fin": "2026-10-26",
+    "aff_min": 90000,
+    "aff_max": 100000,
+    "annonceur": "GFP Handels GesmbH"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "le-paravent.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10666231115573886977/creative/CR09959176385077444609?region=FR",
+    "debut": "2023-11-08",
+    "fin": "2026-10-26",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "Le Paravent"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "calabougies.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "serres-lams.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13233376086785523713/creative/CR03001830691320102913?region=FR",
+    "debut": "2025-08-29",
+    "fin": "2026-10-26",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "Doviris"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "eleo-tonnelle.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17434676133244174337/creative/CR03076584923524497409?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 8000000,
+    "aff_max": 9000000,
+    "annonceur": "ELEO GmbH"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "letapisdelaine.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09310847206275678209/creative/CR01159099505824497665?region=FR",
+    "debut": "2025-10-06",
+    "fin": "2026-10-27",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "Le Tapis de Laine"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "mesrideaux.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12323894015710724097/creative/CR07294779928216600577?region=FR",
+    "debut": "2026-03-23",
+    "fin": "2026-10-26",
+    "aff_min": null,
+    "aff_max": 1000,
+    "annonceur": "Mesrideaux.com"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "myhamac.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12713925940095221761/creative/CR17179244970633068545?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "Tropilex"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "fontaineo.eu": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08364739526706331649/creative/CR10393188654313897985?region=FR",
+    "debut": "2024-08-17",
+    "fin": "2026-10-26",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "Fontaineo"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "livedeco.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "balancelle-paradis.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03958654451731922945/creative/CR01024378356117798913?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 1250000,
+    "aff_max": 1500000,
+    "annonceur": "S&T Handels GmbH"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "1001pendules.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16886361014596009985/creative/CR11258034453131296769?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "1001 Pendules"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "moncadreprefere.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01860229303166304257/creative/CR04729500347200962561?region=FR",
+    "debut": "2026-01-19",
+    "fin": "2026-10-27",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "effect Bilderrahmen GmbH & Co. KG"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rideauxvoilages.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12790551077233623041/creative/CR00467468879061319681?region=FR",
+    "debut": "2024-06-23",
+    "fin": "2026-10-27",
+    "aff_min": 800000,
+    "aff_max": 900000,
+    "annonceur": "RV - RIDEAUX VOILAGES"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "parasols.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapison.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02926400302414299137/creative/CR17822175916709642241?region=FR",
+    "debut": "2026-05-29",
+    "fin": "2026-10-26",
+    "aff_min": 40000,
+    "aff_max": 45000,
+    "annonceur": "BV Rugsman"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "lavoiedupendule.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "fauteuils-hemicycle.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "fauteuils-everline.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10788211691473600513/creative/CR03263581211112505345?region=FR",
+    "debut": "2026-07-06",
+    "fin": "2026-10-27",
+    "aff_min": 200000,
+    "aff_max": 225000,
+    "annonceur": "Everstyl"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "somnalys.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "casakea.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03725792852635025409/creative/CR07230596804528570369?region=FR",
+    "debut": "2025-11-30",
+    "fin": "2026-10-26",
+    "aff_min": 9000,
+    "aff_max": 10000,
+    "annonceur": "Vista Elevate"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "montableaudeco.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17123243304377384961/creative/CR17757865610450042881?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "RUEDESTABLEAUX"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "maisondubougeoir.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09180088181079408641/creative/CR06269509052124889089?region=FR",
+    "debut": "2024-10-01",
+    "fin": "2026-10-26",
+    "aff_min": 6000,
+    "aff_max": 7000,
+    "annonceur": "Eric Bouloumié"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "toileparasol.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03682918384552378369/creative/CR01601107810165194753?region=FR",
+    "debut": "2026-05-22",
+    "fin": "2026-10-26",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "PEP Trade B.V."
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "symoparasols.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "hamac.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05268803026734284801/creative/CR04099274498501509121?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 300000,
+    "aff_max": 350000,
+    "annonceur": "Sas Hamac.fr"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "pergolashop.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16164623027865124865/creative/CR14501204493594525697?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 30000,
+    "aff_max": 35000,
+    "annonceur": "LINKEO.COM SA"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "touslescadres.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05900621423537291265/creative/CR08972145758895603713?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "Artvera GmbH & Co. KG"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rangementsympa.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07132594068969750529/creative/CR10679344037275631617?region=FR",
+    "debut": "2026-07-03",
+    "fin": "2026-10-26",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "Marc-Andre Boyer"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "votreportemanteau.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09666363330360508417/creative/CR10895038987097866241?region=FR",
+    "debut": "2025-10-20",
+    "fin": "2026-10-27",
+    "aff_min": 1250000,
+    "aff_max": 1500000,
+    "annonceur": "TANGUY YVES SCHWOB"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "leparavent.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sognato.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nvlook.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14430267001257590785/creative/CR05018689085175234561?region=FR",
+    "debut": "2026-03-23",
+    "fin": "2026-10-26",
+    "aff_min": 900000,
+    "aff_max": 1000000,
+    "annonceur": "NV LOOK"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "diterra.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bazalte.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kronadeco.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "labibliothequedarthur.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01930679677492396033/creative/CR12609350633263202305?region=FR",
+    "debut": "2024-03-20",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "SOTRACO"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rideauterie.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monrideauthermique.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "hamacsurpied.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "jardinieres.net": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08811732784839131137/creative/CR07963437573777391617?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 3000000,
+    "aff_max": 3500000,
+    "annonceur": "Sas Vogelzang"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "artetserres.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16891134965234794497/creative/CR01683423504092889089?region=FR",
+    "debut": "2026-02-20",
+    "fin": "2026-10-26",
+    "aff_min": 500000,
+    "aff_max": 600000,
+    "annonceur": "Art et Serres"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "sicagarden.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "my-fontaine.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lebraserofrancais.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "brasero.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07953453355362156545/creative/CR09747306490179354625?region=FR",
+    "debut": "2025-09-15",
+    "fin": "2026-10-26",
+    "aff_min": 800000,
+    "aff_max": 900000,
+    "annonceur": "France Diffusion"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "boutiquebrasero.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillons.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rosiersmarro.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monfauteuilclub.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06310346855305707521/creative/CR03148390969917833217?region=FR",
+    "debut": "2024-01-17",
+    "fin": "2026-10-26",
+    "aff_min": 5000000,
+    "aff_max": 6000000,
+    "annonceur": "2AL"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "alpinawatches.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15175440004592697345/creative/CR08419692018350948353?region=FR",
+    "debut": "2023-05-23",
+    "fin": "2026-10-27",
+    "aff_min": 125000,
+    "aff_max": 150000,
+    "annonceur": "Alpina Watch International SA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monting.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14512569767333724161/creative/CR11980576698258161665?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 2500000,
+    "aff_max": 3000000,
+    "annonceur": "Monting"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "trendhim.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00601476840858583041/creative/CR10672244207227240449?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 700000,
+    "aff_max": 800000,
+    "annonceur": "Trendhim ApS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "charlie-paris.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06835311465126166529/creative/CR14070250447231254529?region=FR",
+    "debut": "2025-10-23",
+    "fin": "2026-10-27",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "Charlie Watch Compagny SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonmontignac.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16573306208509755393/creative/CR14552326836483784705?region=FR",
+    "debut": "2023-10-20",
+    "fin": "2026-10-26",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "RED LUXURY"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "maisonduremontoir.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "reservedemarche.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "complicationsparis.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "halloway.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chronavel.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "montres-outlet.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08601594509085638657/creative/CR11064800721978261505?region=FR",
+    "debut": "2026-03-31",
+    "fin": "2026-10-26",
+    "aff_min": 700000,
+    "aff_max": 800000,
+    "annonceur": "MONTRES OUTLET"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonselance.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "poedagarparis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05627945108239286273/creative/CR00940325416638349313?region=FR",
+    "debut": "2025-12-06",
+    "fin": "2026-10-27",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "VARACIO"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "yema.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06958036272958930945/creative/CR02893667815485603841?region=FR",
+    "debut": "2025-05-21",
+    "fin": "2026-10-26",
+    "aff_min": 6000000,
+    "aff_max": 7000000,
+    "annonceur": "AMBRE FRANCE SA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "detomaso-watches.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17445135229013458945/creative/CR16263151433061236737?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "Temporex Lifestyle GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "farer.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16392972076622807041/creative/CR02602986559196102657?region=FR",
+    "debut": "2025-11-24",
+    "fin": "2026-10-26",
+    "aff_min": 350000,
+    "aff_max": 400000,
+    "annonceur": "Farer Limited"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "histoiredor.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01936243343767896065/creative/CR10034260831547424769?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 200000,
+    "aff_max": 225000,
+    "annonceur": "HISTOIRE D'OR SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "midowatches.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05227539248697049089/creative/CR10417252617339011073?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "MIDO AG"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "huguenin-horloger.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01087214560881934337/creative/CR16426293678445690881?region=FR",
+    "debut": "2026-05-18",
+    "fin": "2026-10-26",
+    "aff_min": 2000,
+    "aff_max": 3000,
+    "annonceur": "Noblaura Sàrl"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "ralphlauren.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11661562710948052993/creative/CR08661205631497142273?region=FR",
+    "debut": "2026-03-23",
+    "fin": "2026-10-27",
+    "aff_min": 5000,
+    "aff_max": 6000,
+    "annonceur": "Ralph Lauren Europe SARL"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "geay-joailliers.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16830404462676803585/creative/CR12271516477219143681?region=FR",
+    "debut": "2024-06-10",
+    "fin": "2026-10-26",
+    "aff_min": 900000,
+    "aff_max": 1000000,
+    "annonceur": "ROYER"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bijouterie-romagne.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "holzkern.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03028424699320205313/creative/CR07201817929485123585?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 900000,
+    "aff_max": 1000000,
+    "annonceur": "Time for Nature GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "woodwatch.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04880103212226445313/creative/CR05623676804100259841?region=FR",
+    "debut": "2026-01-29",
+    "fin": "2026-10-26",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "WoodWatch B.V."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nordicwoodstore.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04714445894122995713/creative/CR17506774898838601729?region=FR",
+    "debut": "2024-09-26",
+    "fin": "2026-10-26",
+    "aff_min": 2500000,
+    "aff_max": 3000000,
+    "annonceur": "Assf Nordicwood"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "kaufland.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10396660482537684993/creative/CR05148280798389993473?region=FR",
+    "debut": "2025-08-14",
+    "fin": "2026-10-26",
+    "aff_min": 3000,
+    "aff_max": 4000,
+    "annonceur": "Kaufland Marketplace GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "alibaba.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08725717131204755457/creative/CR07483032631177641985?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "WEREPO GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "belvans.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09403244614376226817/creative/CR16312669124629102593?region=FR",
+    "debut": "2024-10-30",
+    "fin": "2026-10-26",
+    "aff_min": 15000,
+    "aff_max": 20000,
+    "annonceur": "Belvans"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "montrelio.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "fioriscas-store.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "callie.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00190427313622482945/creative/CR00678920564403863553?region=FR",
+    "debut": "2023-11-09",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "BlueVision Interactive Limited"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "flibustierparis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04859974229518450689/creative/CR03642114417123917825?region=FR",
+    "debut": "2024-12-09",
+    "fin": "2026-10-26",
+    "aff_min": 4000000,
+    "aff_max": 4500000,
+    "annonceur": "SAS Flibustier Paris"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "momentici.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09316278999875321857/creative/CR18188321114189463553?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "Osoleil Limited"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "summertime-shop.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "elithos.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08404312238680178689/creative/CR10599057698215428097?region=FR",
+    "debut": "2026-07-01",
+    "fin": "2026-10-20",
+    "aff_min": 200000,
+    "aff_max": 225000,
+    "annonceur": "Elithos"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chopard.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15538611134788534273/creative/CR16671794498711322625?region=FR",
+    "debut": "2024-11-08",
+    "fin": "2026-10-27",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "K & K Promotions SA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "boucheron.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11219717108558462977/creative/CR05480796324632723457?region=FR",
+    "debut": "2024-05-18",
+    "fin": "2026-10-26",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "BOUCHERON"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thomassabo.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14372041392346103809/creative/CR06586756313227722753?region=FR",
+    "debut": "2024-07-30",
+    "fin": "2026-10-26",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "Thomas Sabo GmbH & Co. KG"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "fred.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00065742823881703425/creative/CR01875944511192956929?region=FR",
+    "debut": "2024-03-20",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "FRED PARIS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maty.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06045361838592360449/creative/CR14251127033487687681?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "Maty Sas"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "collierbebe.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17591678379281612801/creative/CR01567583082159013889?region=FR",
+    "debut": "2026-01-14",
+    "fin": "2026-10-27",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "STARSKI COLLIERBEBE"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "akillis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07325912728806096897/creative/CR05911668448789790721?region=FR",
+    "debut": "2026-03-23",
+    "fin": "2026-10-27",
+    "aff_min": 1750000,
+    "aff_max": 2000000,
+    "annonceur": "Akillis"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ambracelet.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04711663768927469569/creative/CR03962512921501630465?region=FR",
+    "debut": "2026-01-14",
+    "fin": "2026-10-27",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "STARSKI"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "laudate.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01687884832652132353/creative/CR06494844116172537857?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "Laudate"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ursul.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02459305454874918913/creative/CR04481369984747962369?region=FR",
+    "debut": "2026-02-04",
+    "fin": "2026-10-26",
+    "aff_min": 500000,
+    "aff_max": 600000,
+    "annonceur": "URSUL SARL"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "arthusbertrand.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11008245889704656897/creative/CR13269457522923667457?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 3000,
+    "aff_max": 4000,
+    "annonceur": "ARTHUS-BERTRAND"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "graazie.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14436282214624788481/creative/CR00963984381427318785?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "GRAAZIE"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "blackrockjewel.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bellroy.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05829574366584635393/creative/CR15438280904912404481?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 8000000,
+    "aff_max": 9000000,
+    "annonceur": "BELLROY PTY LTD"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "darksails.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02774818674471600129/creative/CR01867193815975067649?region=FR",
+    "debut": "2026-04-27",
+    "fin": "2026-10-27",
+    "aff_min": 10000,
+    "aff_max": 15000,
+    "annonceur": "jeremy dube"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "fantinipelletteria.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03397037999756673025/creative/CR11389335245502283777?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "Fantini Pelletteria S.r.l."
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rivawallet.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisoncorval.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11000763927826006017/creative/CR11208747547336114177?region=FR",
+    "debut": "2026-01-13",
+    "fin": "2026-10-20",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "Nova Brands Sàrl"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "lumiroir.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "omiroir.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lemiroir.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-miroir.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "decomiroirs.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "leffetmiroir.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horlogea.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horloge24.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horlogetv.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tophorloges.eu": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "xpouf.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "poufo.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bepouf.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillon.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillon.dev": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillonoaks.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillonrugs.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillonhotel.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "hotelcarillon.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "carillondental.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "hamac.club": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "hamaciel.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "miroirstudio.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "miroirsalledebain.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "verresetmiroirsenseine.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horloges-huchez.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horlogesdumonde.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horloges-murales.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sieraden-horloges.pro": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monpendule.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pendule-newton.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "roselinependule.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "horlogerie-pendulerie.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pendule-divin-oui-non.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "taxiovilloiscarillons78.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02209772923038728193/creative/CR10865277990472777729?region=FR",
+    "debut": "2024-11-22",
+    "fin": "2026-10-27",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "Tornado Trading GmbH"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapiso.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10817531758166147073/creative/CR11845395660633276417?region=FR",
+    "debut": "2024-03-15",
+    "fin": "2026-10-26",
+    "aff_min": 300000,
+    "aff_max": 350000,
+    "annonceur": "Tapiso Sp. z o.o"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapisgo.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "i-tapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13138989988567842817/creative/CR10689073589900017665?region=FR",
+    "debut": "2025-06-19",
+    "fin": "2026-10-27",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "SARL Infini Tapis"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisea.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "roitapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12896503659818385409/creative/CR02985417886115299329?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 400000,
+    "aff_max": 450000,
+    "annonceur": "El Rey de la Moqueta S.L."
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "toutapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00717428193207779329/creative/CR05161956755944505345?region=FR",
+    "debut": "2026-06-09",
+    "fin": "2026-10-26",
+    "aff_min": 150000,
+    "aff_max": 175000,
+    "annonceur": "SAS TOUTAPIS"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapisia.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapispub.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04976264575046385665/creative/CR06231606017277296641?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "HDC"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tontapis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15766866518899425281/creative/CR17793285278027218945?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "SARL LAURA"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "cc-tapis.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapishow.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisj2g.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "allotapis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15511961721710313473/creative/CR14508916502511484929?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "ShopForward B.V."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "amedutapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitapiste.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisnoir.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00953856779823874049/creative/CR13386175578474807297?region=FR",
+    "debut": "2024-07-09",
+    "fin": "2026-10-26",
+    "aff_min": 6000,
+    "aff_max": 7000,
+    "annonceur": "MK Agency v. Mads Lehn Kruse"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patretapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sos-tapis.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisrugs.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisrond.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "jolitapis.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapishop.shop": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisboeuf.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "decortapis.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "renovtapis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02032130618954874881/creative/CR15657595369703866369?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "SAS Rénov Tapis"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapis-isba.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16164623027865124865/creative/CR10867921096166866945?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 30000,
+    "aff_max": 35000,
+    "annonceur": "LINKEO.COM SA"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapisclean.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitapisler.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapis-chic.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07525433957073027073/creative/CR01403256164535238657?region=FR",
+    "debut": "2025-04-29",
+    "fin": "2026-10-26",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "Tapis Chic Media"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapisdeluxe.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13585680176628367361/creative/CR01568934115661578241?region=FR",
+    "debut": "2024-11-11",
+    "fin": "2026-10-26",
+    "aff_min": 1000000,
+    "aff_max": 1250000,
+    "annonceur": "Cited BVBA"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapismozart.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisbazar.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "botapisshop.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10743102216899395585/creative/CR01468858663245447169?region=FR",
+    "debut": "2025-07-04",
+    "fin": "2026-10-26",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "J.B.V"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapissatsjb.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-75.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nf-tapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kb-tapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-92.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kb-tapissier.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "decotapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "detapisserie.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierlyon.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02263166324375027713/creative/CR10518405178833502209?region=FR",
+    "debut": "2023-06-28",
+    "fin": "2026-10-26",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "Winterstein Joseph"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "artdutapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "capanotapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16164623027865124865/creative/CR04390477095101267969?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "LINKEO.COM SA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierparis8.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02348328877245333505/creative/CR11166899765415772161?region=FR",
+    "debut": "2025-06-23",
+    "fin": "2026-10-26",
+    "aff_min": 15000,
+    "aff_max": 20000,
+    "annonceur": "Le Chevalier"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-laurot.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-scheit.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierdugavot.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierducours.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lestapissauvages.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00123200449690992641/creative/CR03050949681073881089?region=FR",
+    "debut": "2026-05-27",
+    "fin": "2026-10-26",
+    "aff_min": 9000,
+    "aff_max": 10000,
+    "annonceur": "SAS SALAM SALAM"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "tapissier-fabulet.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisseriaeugeni.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierdespapes.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierdelattes.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-michelet.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lebaron-tapissier.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mon-tapissier-soly.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thirion-tapissier.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lafemmedutapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierartisanat.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bousigne-tapissier.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-artisanat.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissierdautrefois.fr": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17063537864484061185/creative/CR08905086269839638529?region=FR",
+    "debut": "2023-06-24",
+    "fin": "2026-10-27",
+    "aff_min": 10000,
+    "aff_max": 15000,
+    "annonceur": "ZIMMERMANN"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-tapissier-du-lux.lu": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "atelier-b-tapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisseriesgermans.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-annemasse.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissatsifundesjb.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapisserierayebois.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissier-jeff-soly.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kristinab-tapissier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tapissiermatelassier.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-rideau.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "545rideau.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "prideaura.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauexpert.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauxdair.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13145596266744381441/creative/CR15773112397780221953?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-27",
+    "aff_min": 6000,
+    "aff_max": 7000,
+    "annonceur": "MOTORS I VENTILADORS SL"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cinqrideaux.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaux-deco.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "artdurideau.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "prideautokc.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "roidurideau.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "crearideaux.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauxparis.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17614882730372235265/creative/CR15838020666566639617?region=FR",
+    "debut": "2026-05-04",
+    "fin": "2026-10-26",
+    "aff_min": 1500000,
+    "aff_max": 1750000,
+    "annonceur": "BP IMPERIAL SA"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rideauxreves.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaudesign.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaufrance.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideau-paris.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauxmaison.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maison-rideau.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "prideautocare.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "instantrideau.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04748410547039371265/creative/CR04134614777903185921?region=FR",
+    "debut": "2025-10-23",
+    "fin": "2026-10-27",
+    "aff_min": 1500000,
+    "aff_max": 1750000,
+    "annonceur": "IZ STORE"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "gustaverideau.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15628803867456569345/creative/CR16387682257462099969?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-26",
+    "aff_min": 800000,
+    "aff_max": 900000,
+    "annonceur": "SAS ALU RIDEAU"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaurollers.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaux-liege.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "picknrideauto.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaurempart.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "espacerideaux.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "latelierrideau.com": {
+   "verifie": "2026-10-27",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15396568079454437377/creative/CR11726323550687068161?region=FR",
+    "debut": "2025-01-03",
+    "fin": "2026-10-27",
+    "aff_min": 1250000,
+    "aff_max": 1500000,
+    "annonceur": "SUCCESS MENTORING SLU"
+   },
+   "rendu": "2026-10-27",
+   "passe": 1,
+   "reponse": null
+  },
+  "rideauregistry.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideaux-hotels.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "servicerideaux.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauprofilage.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nevolis-rideaux.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauxprestige.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauxsurmesure.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "trideaucharpente.fr": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rideauoptometric.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monuniversrideau.com": {
+   "verifie": "2026-10-27",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  }
+ },
+ "annonceurs": {},
+ "mots": {
+  "miroir": "2026-10-27",
+  "horloge": "2026-10-27",
+  "pouf": "2026-10-27",
+  "carillon": "2026-10-27",
+  "hamac": "2026-10-27",
+  "lemiroir": "2026-10-27",
+  "monmiroir": "2026-10-27",
+  "miroirs": "2026-10-27",
+  "horloges": "2026-10-27",
+  "pendule": "2026-10-27",
+  "pendules": "2026-10-27",
+  "poufs": "2026-10-27",
+  "carillons": "2026-10-27",
+  "hamacs": "2026-10-27",
+  "balancelle": "2026-10-27",
+  "balancelles": "2026-10-27",
+  "tapis": "2026-10-27",
+  "tapiss": "2026-10-27",
+  "rideau": "2026-10-27"
+ },
+ "fichiers_base": [],
+ "niches_exclues": [],
+ "derniere_passe": 1
+}

@@ -1,0 +1,1662 @@
+{
+ "alpinawatches.com": {
+  "actives7j": 10,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR15175440004592697345/creative/CR08419692018350948353?region=FR",
+    "debutFR": "2023-05-23",
+    "finFR": "2026-10-27",
+    "joursFR": 1254,
+    "affMin": "125000",
+    "affMax": "150000",
+    "annonceur": "Alpina Watch International SA"
+   }
+  ],
+  "passe": true
+ },
+ "monting.fr": {
+  "actives7j": 32,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR14512569767333724161/creative/CR11980576698258161665?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "2500000",
+    "affMax": "3000000",
+    "annonceur": "Monting"
+   }
+  ],
+  "passe": true
+ },
+ "trendhim.fr": {
+  "actives7j": 68,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR00601476840858583041/creative/CR10672244207227240449?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "700000",
+    "affMax": "800000",
+    "annonceur": "Trendhim ApS"
+   }
+  ],
+  "passe": true
+ },
+ "charlie-paris.com": {
+  "actives7j": 4,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR06835311465126166529/creative/CR14070250447231254529?region=FR",
+    "debutFR": "2025-10-23",
+    "finFR": "2026-10-27",
+    "joursFR": 370,
+    "affMin": "250000",
+    "affMax": "300000",
+    "annonceur": "Charlie Watch Compagny SAS"
+   }
+  ],
+  "passe": true
+ },
+ "maisonmontignac.com": {
+  "actives7j": 7,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR16573306208509755393/creative/CR14552326836483784705?region=FR",
+    "debutFR": "2023-10-20",
+    "finFR": "2026-10-26",
+    "joursFR": 1104,
+    "affMin": "450000",
+    "affMax": "500000",
+    "annonceur": "RED LUXURY"
+   }
+  ],
+  "passe": true
+ },
+ "maisonduremontoir.com": {
+  "actives7j": 2,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 39 j (tous pays)",
+  "passe": false
+ },
+ "reservedemarche.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 13 j (tous pays)",
+  "passe": false
+ },
+ "complicationsparis.com": {
+  "actives7j": 2,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 31 j (tous pays)",
+  "passe": false
+ },
+ "halloway.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 8 j (tous pays)",
+  "passe": false
+ },
+ "chronavel.com": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 38 j (tous pays)",
+  "passe": false
+ },
+ "montres-outlet.com": {
+  "actives7j": 24,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR08601594509085638657/creative/CR11064800721978261505?region=FR",
+    "debutFR": "2026-03-31",
+    "finFR": "2026-10-26",
+    "joursFR": 211,
+    "affMin": "700000",
+    "affMax": "800000",
+    "annonceur": "MONTRES OUTLET"
+   }
+  ],
+  "passe": true
+ },
+ "maisonselance.com": {
+  "actives7j": 2,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 19 j (tous pays)",
+  "passe": false
+ },
+ "poedagarparis.com": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR05627945108239286273/creative/CR00940325416638349313?region=FR",
+    "debutFR": "2025-12-06",
+    "finFR": "2026-10-27",
+    "joursFR": 326,
+    "affMin": "50000",
+    "affMax": "60000",
+    "annonceur": "VARACIO"
+   }
+  ],
+  "passe": true
+ },
+ "yema.com": {
+  "actives7j": 25,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR06958036272958930945/creative/CR02893667815485603841?region=FR",
+    "debutFR": "2025-05-21",
+    "finFR": "2026-10-26",
+    "joursFR": 525,
+    "affMin": "6000000",
+    "affMax": "7000000",
+    "annonceur": "AMBRE FRANCE SA"
+   }
+  ],
+  "passe": true
+ },
+ "detomaso-watches.com": {
+  "actives7j": 6,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR17445135229013458945/creative/CR16263151433061236737?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-26",
+    "joursFR": 1337,
+    "affMin": "100000",
+    "affMax": "125000",
+    "annonceur": "Temporex Lifestyle GmbH"
+   }
+  ],
+  "passe": true
+ },
+ "farer.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR16392972076622807041/creative/CR02602986559196102657?region=FR",
+    "debutFR": "2025-11-24",
+    "finFR": "2026-10-26",
+    "joursFR": 338,
+    "affMin": "350000",
+    "affMax": "400000",
+    "annonceur": "Farer Limited"
+   }
+  ],
+  "passe": true
+ },
+ "histoiredor.com": {
+  "actives7j": 100,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR01936243343767896065/creative/CR10034260831547424769?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "200000",
+    "affMax": "225000",
+    "annonceur": "HISTOIRE D'OR SAS"
+   }
+  ],
+  "passe": true
+ },
+ "midowatches.com": {
+  "actives7j": 33,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR05227539248697049089/creative/CR10417252617339011073?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "50000",
+    "affMax": "60000",
+    "annonceur": "MIDO AG"
+   }
+  ],
+  "passe": true
+ },
+ "huguenin-horloger.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR01087214560881934337/creative/CR16426293678445690881?region=FR",
+    "debutFR": "2026-05-18",
+    "finFR": "2026-10-26",
+    "joursFR": 163,
+    "affMin": "2000",
+    "affMax": "3000",
+    "annonceur": "Noblaura Sàrl"
+   }
+  ],
+  "passe": true
+ },
+ "ralphlauren.fr": {
+  "actives7j": 100,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR11661562710948052993/creative/CR08661205631497142273?region=FR",
+    "debutFR": "2026-03-23",
+    "finFR": "2026-10-27",
+    "joursFR": 219,
+    "affMin": "5000",
+    "affMax": "6000",
+    "annonceur": "Ralph Lauren Europe SARL"
+   }
+  ],
+  "passe": true
+ },
+ "geay-joailliers.fr": {
+  "actives7j": 5,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR16830404462676803585/creative/CR12271516477219143681?region=FR",
+    "debutFR": "2024-06-10",
+    "finFR": "2026-10-26",
+    "joursFR": 870,
+    "affMin": "900000",
+    "affMax": "1000000",
+    "annonceur": "ROYER"
+   }
+  ],
+  "passe": true
+ },
+ "bijouterie-romagne.fr": {
+  "actives7j": 4,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 7 j (tous pays)",
+  "passe": false
+ },
+ "holzkern.com": {
+  "actives7j": 77,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR03028424699320205313/creative/CR07201817929485123585?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "900000",
+    "affMax": "1000000",
+    "annonceur": "Time for Nature GmbH"
+   }
+  ],
+  "passe": true
+ },
+ "woodwatch.com": {
+  "actives7j": 8,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR04880103212226445313/creative/CR05623676804100259841?region=FR",
+    "debutFR": "2026-01-29",
+    "finFR": "2026-10-26",
+    "joursFR": 272,
+    "affMin": "50000",
+    "affMax": "60000",
+    "annonceur": "WoodWatch B.V."
+   }
+  ],
+  "passe": true
+ },
+ "nordicwoodstore.com": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR04714445894122995713/creative/CR17506774898838601729?region=FR",
+    "debutFR": "2024-09-26",
+    "finFR": "2026-10-26",
+    "joursFR": 762,
+    "affMin": "2500000",
+    "affMax": "3000000",
+    "annonceur": "Assf Nordicwood"
+   }
+  ],
+  "passe": true
+ },
+ "kaufland.fr": {
+  "actives7j": 8,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR10396660482537684993/creative/CR05148280798389993473?region=FR",
+    "debutFR": "2025-08-14",
+    "finFR": "2026-10-26",
+    "joursFR": 440,
+    "affMin": "3000",
+    "affMax": "4000",
+    "annonceur": "Kaufland Marketplace GmbH"
+   }
+  ],
+  "passe": true
+ },
+ "alibaba.com": {
+  "actives7j": 100,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR08725717131204755457/creative/CR07483032631177641985?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "WEREPO GmbH"
+   }
+  ],
+  "passe": true
+ },
+ "belvans.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR09403244614376226817/creative/CR16312669124629102593?region=FR",
+    "debutFR": "2024-10-30",
+    "finFR": "2026-10-26",
+    "joursFR": 728,
+    "affMin": "15000",
+    "affMax": "20000",
+    "annonceur": "Belvans"
+   }
+  ],
+  "passe": true
+ },
+ "montrelio.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "fioriscas-store.com": {
+  "actives7j": 4,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 60 j (tous pays)",
+  "passe": false
+ },
+ "callie.com": {
+  "actives7j": 100,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR00190427313622482945/creative/CR00678920564403863553?region=FR",
+    "debutFR": "2023-11-09",
+    "finFR": "2026-10-26",
+    "joursFR": 1084,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "BlueVision Interactive Limited"
+   }
+  ],
+  "passe": true
+ },
+ "flibustierparis.com": {
+  "actives7j": 7,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR04859974229518450689/creative/CR03642114417123917825?region=FR",
+    "debutFR": "2024-12-09",
+    "finFR": "2026-10-26",
+    "joursFR": 688,
+    "affMin": "4000000",
+    "affMax": "4500000",
+    "annonceur": "SAS Flibustier Paris"
+   }
+  ],
+  "passe": true
+ },
+ "momentici.com": {
+  "actives7j": 100,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR09316278999875321857/creative/CR18188321114189463553?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "Osoleil Limited"
+   }
+  ],
+  "passe": true
+ },
+ "summertime-shop.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "elithos.com": {
+  "actives7j": 4,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR08404312238680178689/creative/CR10599057698215428097?region=FR",
+    "debutFR": "2026-07-01",
+    "finFR": "2026-10-20",
+    "joursFR": 119,
+    "affMin": "200000",
+    "affMax": "225000",
+    "annonceur": "Elithos"
+   }
+  ],
+  "passe": false
+ },
+ "chopard.com": {
+  "actives7j": 24,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR15538611134788534273/creative/CR16671794498711322625?region=FR",
+    "debutFR": "2024-11-08",
+    "finFR": "2026-10-27",
+    "joursFR": 719,
+    "affMin": "50000",
+    "affMax": "60000",
+    "annonceur": "K & K Promotions SA"
+   }
+  ],
+  "passe": true
+ },
+ "boucheron.com": {
+  "actives7j": 12,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR11219717108558462977/creative/CR05480796324632723457?region=FR",
+    "debutFR": "2024-05-18",
+    "finFR": "2026-10-26",
+    "joursFR": 893,
+    "affMin": "250000",
+    "affMax": "300000",
+    "annonceur": "BOUCHERON"
+   }
+  ],
+  "passe": true
+ },
+ "thomassabo.com": {
+  "actives7j": 15,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR14372041392346103809/creative/CR06586756313227722753?region=FR",
+    "debutFR": "2024-07-30",
+    "finFR": "2026-10-26",
+    "joursFR": 820,
+    "affMin": "25000",
+    "affMax": "30000",
+    "annonceur": "Thomas Sabo GmbH & Co. KG"
+   }
+  ],
+  "passe": true
+ },
+ "fred.com": {
+  "actives7j": 8,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR00065742823881703425/creative/CR01875944511192956929?region=FR",
+    "debutFR": "2024-03-20",
+    "finFR": "2026-10-26",
+    "joursFR": 952,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "FRED PARIS"
+   }
+  ],
+  "passe": true
+ },
+ "maty.com": {
+  "actives7j": 64,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR06045361838592360449/creative/CR14251127033487687681?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-26",
+    "joursFR": 1337,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "Maty Sas"
+   }
+  ],
+  "passe": true
+ },
+ "collierbebe.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR17591678379281612801/creative/CR01567583082159013889?region=FR",
+    "debutFR": "2026-01-14",
+    "finFR": "2026-10-27",
+    "joursFR": 287,
+    "affMin": "600000",
+    "affMax": "700000",
+    "annonceur": "STARSKI COLLIERBEBE"
+   }
+  ],
+  "passe": true
+ },
+ "akillis.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR07325912728806096897/creative/CR05911668448789790721?region=FR",
+    "debutFR": "2026-03-23",
+    "finFR": "2026-10-27",
+    "joursFR": 219,
+    "affMin": "1750000",
+    "affMax": "2000000",
+    "annonceur": "Akillis"
+   }
+  ],
+  "passe": true
+ },
+ "ambracelet.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR04711663768927469569/creative/CR03962512921501630465?region=FR",
+    "debutFR": "2026-01-14",
+    "finFR": "2026-10-27",
+    "joursFR": 287,
+    "affMin": "450000",
+    "affMax": "500000",
+    "annonceur": "STARSKI"
+   }
+  ],
+  "passe": true
+ },
+ "laudate.fr": {
+  "actives7j": 11,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR01687884832652132353/creative/CR06494844116172537857?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-26",
+    "joursFR": 1337,
+    "affMin": "100000",
+    "affMax": "125000",
+    "annonceur": "Laudate"
+   }
+  ],
+  "passe": true
+ },
+ "ursul.fr": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR02459305454874918913/creative/CR04481369984747962369?region=FR",
+    "debutFR": "2026-02-04",
+    "finFR": "2026-10-26",
+    "joursFR": 266,
+    "affMin": "500000",
+    "affMax": "600000",
+    "annonceur": "URSUL SARL"
+   }
+  ],
+  "passe": true
+ },
+ "arthusbertrand.com": {
+  "actives7j": 32,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR11008245889704656897/creative/CR13269457522923667457?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "3000",
+    "affMax": "4000",
+    "annonceur": "ARTHUS-BERTRAND"
+   }
+  ],
+  "passe": true
+ },
+ "graazie.com": {
+  "actives7j": 6,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR14436282214624788481/creative/CR00963984381427318785?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-26",
+    "joursFR": 1337,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "GRAAZIE"
+   }
+  ],
+  "passe": true
+ },
+ "blackrockjewel.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "bellroy.com": {
+  "actives7j": 14,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR05829574366584635393/creative/CR15438280904912404481?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "8000000",
+    "affMax": "9000000",
+    "annonceur": "BELLROY PTY LTD"
+   }
+  ],
+  "passe": true
+ },
+ "darksails.fr": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR02774818674471600129/creative/CR01867193815975067649?region=FR",
+    "debutFR": "2026-04-27",
+    "finFR": "2026-10-27",
+    "joursFR": 184,
+    "affMin": "10000",
+    "affMax": "15000",
+    "annonceur": "jeremy dube"
+   }
+  ],
+  "passe": true
+ },
+ "fantinipelletteria.fr": {
+  "actives7j": 36,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR03397037999756673025/creative/CR11389335245502283777?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "50000",
+    "affMax": "60000",
+    "annonceur": "Fantini Pelletteria S.r.l."
+   }
+  ],
+  "passe": true
+ },
+ "rivawallet.com": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 42 j (tous pays)",
+  "passe": false
+ },
+ "maisoncorval.com": {
+  "actives7j": 8,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR11000763927826006017/creative/CR11208747547336114177?region=FR",
+    "debutFR": "2026-01-13",
+    "finFR": "2026-10-20",
+    "joursFR": 288,
+    "affMin": "80000",
+    "affMax": "90000",
+    "annonceur": "Nova Brands Sàrl"
+   }
+  ],
+  "passe": false
+ },
+ "lumiroir.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 1 j (tous pays)",
+  "passe": false
+ },
+ "omiroir.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "lemiroir.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "le-miroir.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "decomiroirs.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "leffetmiroir.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "horlogea.com": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 8 j (tous pays)",
+  "passe": false
+ },
+ "horloge24.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "horlogetv.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tophorloges.eu": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "xpouf.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "poufo.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "bepouf.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "carillon.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "carillon.dev": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "carillonoaks.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "carillonrugs.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "carillonhotel.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "hotelcarillon.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "carillondental.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "hamac.club": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "hamaciel.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 20 j (tous pays)",
+  "passe": false
+ },
+ "miroirstudio.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "miroirsalledebain.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "verresetmiroirsenseine.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "horloges-huchez.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "horlogesdumonde.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "horloges-murales.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "sieraden-horloges.pro": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "monpendule.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "pendule-newton.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "roselinependule.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "horlogerie-pendulerie.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "pendule-divin-oui-non.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "taxiovilloiscarillons78.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapis.fr": {
+  "actives7j": 4,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR02209772923038728193/creative/CR10865277990472777729?region=FR",
+    "debutFR": "2024-11-22",
+    "finFR": "2026-10-27",
+    "joursFR": 705,
+    "affMin": "600000",
+    "affMax": "700000",
+    "annonceur": "Tornado Trading GmbH"
+   }
+  ],
+  "passe": true
+ },
+ "tapiso.fr": {
+  "actives7j": 5,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR10817531758166147073/creative/CR11845395660633276417?region=FR",
+    "debutFR": "2024-03-15",
+    "finFR": "2026-10-26",
+    "joursFR": 957,
+    "affMin": "300000",
+    "affMax": "350000",
+    "annonceur": "Tapiso Sp. z o.o"
+   }
+  ],
+  "passe": true
+ },
+ "tapisgo.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "i-tapis.fr": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR13138989988567842817/creative/CR10689073589900017665?region=FR",
+    "debutFR": "2025-06-19",
+    "finFR": "2026-10-27",
+    "joursFR": 496,
+    "affMin": "35000",
+    "affMax": "40000",
+    "annonceur": "SARL Infini Tapis"
+   }
+  ],
+  "passe": true
+ },
+ "tapisea.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 29 j (tous pays)",
+  "passe": false
+ },
+ "roitapis.fr": {
+  "actives7j": 4,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR12896503659818385409/creative/CR02985417886115299329?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "400000",
+    "affMax": "450000",
+    "annonceur": "El Rey de la Moqueta S.L."
+   }
+  ],
+  "passe": true
+ },
+ "toutapis.fr": {
+  "actives7j": 5,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR00717428193207779329/creative/CR05161956755944505345?region=FR",
+    "debutFR": "2026-06-09",
+    "finFR": "2026-10-26",
+    "joursFR": 141,
+    "affMin": "150000",
+    "affMax": "175000",
+    "annonceur": "SAS TOUTAPIS"
+   }
+  ],
+  "passe": true
+ },
+ "tapisia.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapispub.com": {
+  "actives7j": 6,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR04976264575046385665/creative/CR06231606017277296641?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "80000",
+    "affMax": "90000",
+    "annonceur": "HDC"
+   }
+  ],
+  "passe": true
+ },
+ "tontapis.com": {
+  "actives7j": 4,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR15766866518899425281/creative/CR17793285278027218945?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "SARL LAURA"
+   }
+  ],
+  "passe": true
+ },
+ "cc-tapis.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapishow.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisj2g.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "allotapis.com": {
+  "actives7j": 6,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR15511961721710313473/creative/CR14508916502511484929?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "10000000",
+    "affMax": null,
+    "annonceur": "ShopForward B.V."
+   }
+  ],
+  "passe": true
+ },
+ "amedutapis.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 34 j (tous pays)",
+  "passe": false
+ },
+ "kitapiste.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisnoir.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR00953856779823874049/creative/CR13386175578474807297?region=FR",
+    "debutFR": "2024-07-09",
+    "finFR": "2026-10-26",
+    "joursFR": 841,
+    "affMin": "6000",
+    "affMax": "7000",
+    "annonceur": "MK Agency v. Mads Lehn Kruse"
+   }
+  ],
+  "passe": true
+ },
+ "patretapis.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "sos-tapis.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisrugs.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisrond.com": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 11 j (tous pays)",
+  "passe": false
+ },
+ "jolitapis.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapishop.shop": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisboeuf.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "decortapis.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "renovtapis.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR02032130618954874881/creative/CR15657595369703866369?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "25000",
+    "affMax": "30000",
+    "annonceur": "SAS Rénov Tapis"
+   }
+  ],
+  "passe": true
+ },
+ "tapis-isba.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR16164623027865124865/creative/CR10867921096166866945?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-26",
+    "joursFR": 1337,
+    "affMin": "30000",
+    "affMax": "35000",
+    "annonceur": "LINKEO.COM SA"
+   }
+  ],
+  "passe": true
+ },
+ "tapisclean.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "kitapisler.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapis-chic.com": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR07525433957073027073/creative/CR01403256164535238657?region=FR",
+    "debutFR": "2025-04-29",
+    "finFR": "2026-10-26",
+    "joursFR": 547,
+    "affMin": "600000",
+    "affMax": "700000",
+    "annonceur": "Tapis Chic Media"
+   }
+  ],
+  "passe": true
+ },
+ "tapisdeluxe.fr": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR13585680176628367361/creative/CR01568934115661578241?region=FR",
+    "debutFR": "2024-11-11",
+    "finFR": "2026-10-26",
+    "joursFR": 716,
+    "affMin": "1000000",
+    "affMax": "1250000",
+    "annonceur": "Cited BVBA"
+   }
+  ],
+  "passe": true
+ },
+ "tapismozart.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisbazar.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "botapisshop.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR10743102216899395585/creative/CR01468858663245447169?region=FR",
+    "debutFR": "2025-07-04",
+    "finFR": "2026-10-26",
+    "joursFR": 481,
+    "affMin": "600000",
+    "affMax": "700000",
+    "annonceur": "J.B.V"
+   }
+  ],
+  "passe": true
+ },
+ "tapissatsjb.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissier-75.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "nf-tapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "kb-tapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissier-92.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "kb-tapissier.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "decotapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "detapisserie.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierlyon.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR02263166324375027713/creative/CR10518405178833502209?region=FR",
+    "debutFR": "2023-06-28",
+    "finFR": "2026-10-26",
+    "joursFR": 1218,
+    "affMin": "50000",
+    "affMax": "60000",
+    "annonceur": "Winterstein Joseph"
+   }
+  ],
+  "passe": true
+ },
+ "artdutapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "capanotapissier.fr": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR16164623027865124865/creative/CR04390477095101267969?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "20000",
+    "affMax": "25000",
+    "annonceur": "LINKEO.COM SA"
+   }
+  ],
+  "passe": true
+ },
+ "tapissierparis8.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR02348328877245333505/creative/CR11166899765415772161?region=FR",
+    "debutFR": "2025-06-23",
+    "finFR": "2026-10-26",
+    "joursFR": 492,
+    "affMin": "15000",
+    "affMax": "20000",
+    "annonceur": "Le Chevalier"
+   }
+  ],
+  "passe": true
+ },
+ "tapissier-laurot.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissier-scheit.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierdugavot.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierducours.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "lestapissauvages.com": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR00123200449690992641/creative/CR03050949681073881089?region=FR",
+    "debutFR": "2026-05-27",
+    "finFR": "2026-10-26",
+    "joursFR": 154,
+    "affMin": "9000",
+    "affMax": "10000",
+    "annonceur": "SAS SALAM SALAM"
+   }
+  ],
+  "passe": true
+ },
+ "tapissier-fabulet.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisseriaeugeni.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierdespapes.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierdelattes.fr": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 88 j (tous pays)",
+  "passe": false
+ },
+ "tapissier-michelet.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "lebaron-tapissier.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "mon-tapissier-soly.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "thirion-tapissier.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "lafemmedutapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierartisanat.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "bousigne-tapissier.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissier-artisanat.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissierdautrefois.fr": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR17063537864484061185/creative/CR08905086269839638529?region=FR",
+    "debutFR": "2023-06-24",
+    "finFR": "2026-10-27",
+    "joursFR": 1222,
+    "affMin": "10000",
+    "affMax": "15000",
+    "annonceur": "ZIMMERMANN"
+   }
+  ],
+  "passe": true
+ },
+ "le-tapissier-du-lux.lu": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "atelier-b-tapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisseriesgermans.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissier-annemasse.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissatsifundesjb.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapisserierayebois.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissier-jeff-soly.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "kristinab-tapissier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "tapissiermatelassier.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "le-rideau.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "545rideau.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "prideaura.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideauexpert.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideauxdair.com": {
+  "actives7j": 1,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR13145596266744381441/creative/CR15773112397780221953?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-27",
+    "joursFR": 1337,
+    "affMin": "6000",
+    "affMax": "7000",
+    "annonceur": "MOTORS I VENTILADORS SL"
+   }
+  ],
+  "passe": true
+ },
+ "cinqrideaux.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideaux-deco.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "artdurideau.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "prideautokc.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "roidurideau.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "crearideaux.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideauxparis.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR17614882730372235265/creative/CR15838020666566639617?region=FR",
+    "debutFR": "2026-05-04",
+    "finFR": "2026-10-26",
+    "joursFR": 177,
+    "affMin": "1500000",
+    "affMax": "1750000",
+    "annonceur": "BP IMPERIAL SA"
+   }
+  ],
+  "passe": true
+ },
+ "rideauxreves.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideaudesign.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideaufrance.com": {
+  "actives7j": 2,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 15 j (tous pays)",
+  "passe": false
+ },
+ "rideau-paris.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideauxmaison.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "maison-rideau.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "prideautocare.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "instantrideau.com": {
+  "actives7j": 2,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR04748410547039371265/creative/CR04134614777903185921?region=FR",
+    "debutFR": "2025-10-23",
+    "finFR": "2026-10-27",
+    "joursFR": 370,
+    "affMin": "1500000",
+    "affMax": "1750000",
+    "annonceur": "IZ STORE"
+   }
+  ],
+  "passe": true
+ },
+ "gustaverideau.com": {
+  "actives7j": 17,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR15628803867456569345/creative/CR16387682257462099969?region=FR",
+    "debutFR": "2023-03-01",
+    "finFR": "2026-10-26",
+    "joursFR": 1337,
+    "affMin": "800000",
+    "affMax": "900000",
+    "annonceur": "SAS ALU RIDEAU"
+   }
+  ],
+  "passe": true
+ },
+ "rideaurollers.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideaux-liege.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "picknrideauto.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideaurempart.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "espacerideaux.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "latelierrideau.com": {
+  "actives7j": 3,
+  "annonces": [
+   {
+    "lien": "https://adstransparency.google.com/advertiser/AR15396568079454437377/creative/CR11726323550687068161?region=FR",
+    "debutFR": "2025-01-03",
+    "finFR": "2026-10-27",
+    "joursFR": 663,
+    "affMin": "1250000",
+    "affMax": "1500000",
+    "annonceur": "SUCCESS MENTORING SLU"
+   }
+  ],
+  "passe": true
+ },
+ "rideauregistry.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideaux-hotels.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "servicerideaux.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideauprofilage.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "nevolis-rideaux.com": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 25 j (tous pays)",
+  "passe": false
+ },
+ "rideauxprestige.com": {
+  "actives7j": 1,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 20 j (tous pays)",
+  "passe": false
+ },
+ "rideauxsurmesure.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "trideaucharpente.fr": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "rideauoptometric.com": {
+  "actives7j": 0,
+  "annonces": [],
+  "passe": false
+ },
+ "monuniversrideau.com": {
+  "actives7j": 4,
+  "annonces": [],
+  "note": "annonce la plus ancienne : 5 j (tous pays)",
+  "passe": false
+ }
+}
