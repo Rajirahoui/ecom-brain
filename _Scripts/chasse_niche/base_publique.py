@@ -1,0 +1,43 @@
+"""Base publique du Centre de transparence publicitaire (Espace économique européen, mise à jour chaque jour).
+
+5 000 fichiers JSON d'environ 171 Mo, une annonce par ligne. On les lit en flux, sans rien écrire sur le disque,
+et on ne garde que les annonces qui passent la règle de Raji pour un pays.
+"""
+
+from __future__ import annotations
+
+import json
+import urllib.request
+from datetime import date
+from typing import Iterable
+
+from regle import ligne_base
+
+URL = "https://storage.googleapis.com/ads-transparency-center/api-data/creative-stats/data-{:012d}.json"
+NB_FICHIERS = 5000
+
+
+def lire_lignes(lignes: Iterable, aujourdhui: date, pays: str = "FR") -> tuple[list[dict], int]:
+    gardees, illisibles = [], 0
+    for brut in lignes:
+        try:
+            ligne = json.loads(brut)
+            preuve = ligne_base(ligne, aujourdhui, pays) if isinstance(ligne, dict) else None
+        except (ValueError, TypeError, KeyError):
+            illisibles += 1
+            continue
+        if not isinstance(ligne, dict):
+            illisibles += 1
+        elif preuve:
+            gardees.append(preuve)
+    return gardees, illisibles
+
+
+def lire_fichier(i: int, aujourdhui: date, pays: str = "FR") -> list[dict]:
+    with urllib.request.urlopen(URL.format(i), timeout=300) as reponse:
+        return lire_lignes(reponse, aujourdhui, pays)[0]
+
+
+def prochains_fichiers(reg: dict, n: int) -> list[int]:
+    lus = set(reg.get("fichiers_base", []))
+    return [i for i in range(NB_FICHIERS) if i not in lus][:n]
