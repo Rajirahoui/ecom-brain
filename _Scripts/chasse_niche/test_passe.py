@@ -78,6 +78,9 @@ def test_mots_a_chercher():
     vide_ = {"mots": {}, "niches_exclues": ["bijoux"]}
     obtenu = ps.mots_a_chercher(vide_, ["rideau", "tapis", "cheval", "bijou", "nez", "lampe"])
     check("« bijoux » exclu bloque « bijou »", obtenu == ["rideau", "tapis", "cheval", "nez", "lampe"], obtenu)
+    deja = {"mots": {"etagere": "2026-10-27", "rideaux": "2026-10-27", "lampes": "2026-10-27"}, "niches_exclues": []}
+    obtenu = ps.mots_a_chercher(deja, ["Étagère", "rideau", "lampe", "LAMPE", "vase", "vases"])
+    check("jamais un mot déjà cherché : ni accent, ni majuscule, ni pluriel, ni doublon", obtenu == ["vase"], obtenu)
     check("pluriels français", [ps.pluriel(m) for m in ("rideau", "tapis", "cheval", "bijou", "nez", "lampe")] == ["rideaux", None, "chevaux", "bijoux", None, "lampes"])
 
 

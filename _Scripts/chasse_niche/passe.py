@@ -18,6 +18,7 @@ import signal
 import subprocess
 import sys
 import time
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -104,13 +105,21 @@ def _formes(mot: str) -> set[str]:
     return formes
 
 
+def _sans_accent(mot: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", mot) if unicodedata.category(c) != "Mn")
+
+
 def mots_a_chercher(reg: dict, mots: list[str]) -> list[str]:
+    # Règle de Raji (2026-10-27) : jamais deux fois le même mot. Un mot déjà cherché sous une autre forme
+    # (accent, majuscule, singulier ou pluriel) compte comme déjà cherché.
+    deja = {_sans_accent(m) for m in reg["mots"]}
     sortie = []
-    for mot in (m.strip().lower() for m in mots):
-        if not mot or any(registre.niche_exclue(reg, f) for f in _formes(mot)):
+    for mot in (_sans_accent(m.strip().lower()) for m in mots):
+        formes = _formes(mot)
+        if not mot or any(registre.niche_exclue(reg, f) for f in formes) or formes & deja:
             continue
-        if mot not in reg["mots"] and mot not in sortie:
-            sortie.append(mot)
+        deja |= formes
+        sortie.append(mot)
     return sortie
 
 
