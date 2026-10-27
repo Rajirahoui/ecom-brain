@@ -1,0 +1,281 @@
+"""Chef d'orchestre d'une passe de chasse aux sites de niche, en appels API seulement.
+
+  python3 passe.py collecte --mots <fichier> --fichiers-base 50 --dossier <dossier> [--registre <chemin>]
+  python3 passe.py note --decisions <fichier> [--registre <chemin>] [--sortie <dossier des notes>]
+  python3 passe.py reponse <domaine> "<texte>" [--registre <chemin>]
+  python3 passe.py exclure <mot> [--registre <chemin>]
+
+Sorties de `collecte` : 0 fini, 3 Transparency freine (relancer plus tard, la passe reprend où elle en est),
+4 réponse de Transparency illisible (s'arrêter et regarder).
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+import time
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import base_publique  # noqa: E402
+import catalogue  # noqa: E402
+import note  # noqa: E402
+import registre  # noqa: E402
+from filtres import est_etranger, est_grande_enseigne, nom_nettoye, normalise_domaine  # noqa: E402
+from regle import annonce_valide  # noqa: E402
+
+TRANSPARENCY = Path(__file__).with_name("transparency.mjs")
+LOT = 20
+ESSAIS_DOMAINE = 3
+PAUSE_BOUTIQUE = 10
+
+
+class Arret(Exception):
+    def __init__(self, partiels: list | None = None):
+        super().__init__(type(self).__name__)
+        self.partiels = partiels or []
+
+
+class Frein(Arret):
+    """Transparency répond 429 : la passe s'arrête et reprendra où elle en est."""
+
+
+class Illisible(Arret):
+    """Réponse de Transparency inattendue : on s'arrête sans rien conclure."""
+
+
+def client_node(sous_commande: str, elements: list[str]) -> list[dict]:
+    r = subprocess.run(["node", str(TRANSPARENCY), sous_commande, *elements], capture_output=True, text=True)
+    resultats = [ligne for ligne in (json.loads(l) for l in r.stdout.splitlines() if l.strip()) if "arret" not in ligne]
+    if r.returncode == 3:
+        raise Frein(resultats)
+    if r.returncode == 4:
+        raise Illisible(resultats)
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr.strip() or f"transparency.mjs : sortie {r.returncode}")
+    return resultats
+
+
+def _lots(liste: list, n: int) -> list[list]:
+    return [liste[i:i + n] for i in range(0, len(liste), n)]
+
+
+def _entier(valeur) -> int | None:
+    return None if valeur in (None, "") else int(valeur)
+
+
+def mots_a_chercher(reg: dict, mots: list[str]) -> list[str]:
+    sortie = []
+    for mot in (m.strip().lower() for m in mots):
+        if not mot or registre.niche_exclue(reg, mot) or registre.niche_exclue(reg, mot + "s"):
+            continue
+        for requete in (mot, mot + "s"):
+            if requete not in reg["mots"] and requete not in sortie:
+                sortie.append(requete)
+    return sortie
+
+
+def dedoublonne(candidats: list[dict]) -> list[dict]:
+    par_domaine: dict[str, dict] = {}
+    for c in candidats:
+        c = {**c, "domaine": normalise_domaine(c["domaine"])}
+        deja = par_domaine.get(c["domaine"])
+        if deja is None or (c["preuve"].get("debut") or "9") < (deja["preuve"].get("debut") or "9"):
+            par_domaine[c["domaine"]] = c
+    return list(par_domaine.values())
+
+
+def _a_garder(reg: dict, domaine: str, aujourdhui: date) -> bool:
+    return bool(domaine) and not est_etranger(domaine) and not est_grande_enseigne(domaine) and registre.a_verifier(reg, domaine, aujourdhui)
+
+
+def _preuve(controle: dict, aujourdhui: date) -> dict | None:
+    for a in controle.get("annonces") or []:
+        aff_min, aff_max = _entier(a.get("affMin")), _entier(a.get("affMax"))
+        if annonce_valide(a.get("debut"), a.get("fin"), aff_min, aff_max, aujourdhui):
+            return {"lien": a.get("lien"), "debut": a["debut"], "fin": a["fin"], "aff_min": aff_min, "aff_max": aff_max,
+                    "annonceur": a.get("annonceur"), "nom": a.get("nom")}
+    return None
+
+
+def _noter_suggestions(reg: dict, resultats: list[dict], aujourdhui: date) -> None:
+    for r in resultats:
+        reg["mots"][r["mot"]] = aujourdhui.isoformat()
+        for brut in r.get("domaines") or []:
+            d = normalise_domaine(brut)
+            if d not in reg["a_controler"] and _a_garder(reg, d, aujourdhui):
+                reg["a_controler"].append(d)
+
+
+def _noter_controles(reg: dict, resultats: list[dict], aujourdhui: date) -> None:
+    for r in resultats:
+        d = normalise_domaine(r["domaine"])
+        preuve = _preuve(r, aujourdhui)
+        registre.noter_verification(reg, d, preuve is not None, preuve, aujourdhui)
+        if d in reg["a_controler"]:
+            reg["a_controler"].remove(d)
+
+
+def _appel(reg: dict, client, sous_commande: str, elements: list[str], traiter, sauver) -> list[dict]:
+    try:
+        resultats = client(sous_commande, elements)
+    except Arret as arret:
+        traiter(arret.partiels)
+        sauver(reg)
+        raise
+    traiter(resultats)
+    sauver(reg)
+    return resultats
+
+
+def _site_d_un_annonceur(client, ligne: dict) -> str | None:
+    nom = nom_nettoye(ligne.get("nom") or "")
+    if len(nom) < 3:
+        return None
+    proposes = [normalise_domaine(x) for s in client("suggestions", [nom]) for x in (s.get("domaines") or [])]
+    proposes = [d for d in dict.fromkeys(proposes) if d and not est_etranger(d) and not est_grande_enseigne(d)][:ESSAIS_DOMAINE]
+    if not proposes:
+        return None
+    for r in client("annonceur", [ligne["annonceur"], *proposes]):
+        if r.get("correspond"):
+            return normalise_domaine(r["domaine"])
+    return None
+
+
+def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fichier, sauver) -> None:
+    for i in base_publique.prochains_fichiers(reg, n_fichiers) if n_fichiers else []:
+        meilleures: dict[str, dict] = {}
+        for ligne in lire_fichier(i, aujourdhui):
+            if ligne["annonceur"] in reg["annonceurs"] or est_grande_enseigne(ligne.get("nom") or ""):
+                continue
+            if ligne["annonceur"] not in meilleures or ligne["debut"] < meilleures[ligne["annonceur"]]["debut"]:
+                meilleures[ligne["annonceur"]] = ligne
+        for annonceur, ligne in meilleures.items():
+            domaine = _site_d_un_annonceur(client, ligne)
+            reg["annonceurs"][annonceur] = {"vu": aujourdhui.isoformat(), "domaine": domaine}
+            if domaine and registre.a_verifier(reg, domaine, aujourdhui):
+                preuve = {k: ligne[k] for k in ("lien", "debut", "fin", "aff_min", "aff_max", "annonceur")}
+                preuve["nom"] = ligne.get("nom")
+                registre.noter_verification(reg, domaine, True, preuve, aujourdhui)
+            sauver(reg)
+        reg["fichiers_base"].append(i)
+        sauver(reg)
+
+
+def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
+    premier = True
+    for domaine, entree in reg["domaines"].items():
+        if not entree.get("valide") or entree.get("rendu") or "catalogue" in entree:
+            continue
+        if not premier:
+            dormir(PAUSE_BOUTIQUE)
+        premier = False
+        try:
+            entree["catalogue"] = lire_boutique(domaine)
+        except catalogue.Frein:
+            return  # Shopify freine : les catalogues manquants seront lus à la prochaine passe
+        sauver(reg)
+
+
+def candidats(reg: dict) -> list[dict]:
+    return dedoublonne([{"domaine": d, "preuve": e["preuve"], "catalogue": e.get("catalogue")}
+                        for d, e in reg["domaines"].items() if e.get("valide") and not e.get("rendu")])
+
+
+def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, client, lire_fichier, lire_boutique, dormir,
+             sauver=lambda reg: None) -> list[dict]:
+    reg.setdefault("a_controler", [])
+    for lot in _lots(mots_a_chercher(reg, mots), LOT):
+        _appel(reg, client, "suggestions", lot, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
+    _source_base(reg, n_fichiers, aujourdhui, client, lire_fichier, sauver)
+    while reg["a_controler"]:
+        lot = reg["a_controler"][:LOT]
+        _appel(reg, client, "controle", lot, lambda res: _noter_controles(reg, res, aujourdhui), sauver)
+        reg["a_controler"] = [d for d in reg["a_controler"] if d not in lot]
+    _catalogues(reg, lire_boutique, dormir, sauver)
+    return candidats(reg)
+
+
+def sites_pour_note(reg: dict, decisions: list[dict]) -> list[dict]:
+    sites = []
+    for decision in decisions:
+        if not decision.get("garde"):
+            continue
+        domaine = normalise_domaine(decision["domaine"])
+        entree = reg["domaines"][domaine]
+        preuve = entree.get("preuve") or {}
+        sites.append({"domaine": domaine, "niche": decision["niche"], "vendeur": decision["vendeur"], "debut": preuve.get("debut"),
+                      "aff_min": preuve.get("aff_min"), "aff_max": preuve.get("aff_max"), "lien": preuve.get("lien"),
+                      "deja_vu": bool(entree.get("rendu"))})
+    return sites
+
+
+def main(argv: list[str]) -> int:
+    parseur = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    commun = argparse.ArgumentParser(add_help=False)
+    commun.add_argument("--registre", default=str(registre.CHEMIN))
+    sous = parseur.add_subparsers(dest="commande", required=True)
+    p = sous.add_parser("collecte", parents=[commun])
+    p.add_argument("--mots", required=True)
+    p.add_argument("--fichiers-base", type=int, default=50)
+    p.add_argument("--dossier", required=True)
+    p = sous.add_parser("note", parents=[commun])
+    p.add_argument("--decisions", required=True)
+    p.add_argument("--sortie", default=str(registre.CHEMIN.parent))
+    p = sous.add_parser("reponse", parents=[commun])
+    p.add_argument("domaine")
+    p.add_argument("texte")
+    p = sous.add_parser("exclure", parents=[commun])
+    p.add_argument("mot")
+    args = parseur.parse_args(argv)
+
+    chemin = Path(args.registre)
+    reg = registre.charger(chemin)
+    aujourdhui = date.today()
+
+    if args.commande == "collecte":
+        mots = Path(args.mots).read_text(encoding="utf-8").split()
+        code = 0
+        try:
+            collecte(reg, mots, args.fichiers_base, aujourdhui, client_node, base_publique.lire_fichier, catalogue.lire_boutique,
+                     time.sleep, sauver=lambda r: registre.sauver(r, chemin))
+        except Frein:
+            code = 3
+            print("ARRÊT : Transparency freine (HTTP 429). Relancer plus tard, la passe reprendra où elle en est.")
+        except Illisible:
+            code = 4
+            print("ARRÊT : réponse de Transparency illisible. Rien n'a été conclu sur le lot en cours.")
+        registre.sauver(reg, chemin)
+        dossier = Path(args.dossier)
+        dossier.mkdir(parents=True, exist_ok=True)
+        liste = candidats(reg)
+        (dossier / "candidats.json").write_text(json.dumps(liste, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"{len(liste)} candidats validés à juger -> {dossier / 'candidats.json'}")
+        return code
+
+    if args.commande == "note":
+        decisions = json.loads(Path(args.decisions).read_text(encoding="utf-8"))
+        sites = sites_pour_note(reg, decisions)
+        passe = reg["derniere_passe"] + 1
+        fichier = Path(args.sortie) / note.nom_fichier(passe, aujourdhui)
+        fichier.write_text(note.rendre_note(sites, passe, aujourdhui), encoding="utf-8")
+        registre.noter_rendu(reg, [s["domaine"] for s in sites if not s["deja_vu"]], passe, aujourdhui)
+        reg["derniere_passe"] = passe
+        registre.sauver(reg, chemin)
+        print(fichier)
+        return 0
+
+    if args.commande == "reponse":
+        registre.noter_reponse(reg, args.domaine, args.texte)
+    elif args.commande == "exclure":
+        registre.exclure_niche(reg, args.mot)
+    registre.sauver(reg, chemin)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
