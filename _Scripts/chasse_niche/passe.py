@@ -207,6 +207,8 @@ def sites_pour_note(reg: dict, decisions: list[dict]) -> list[dict]:
             continue
         domaine = normalise_domaine(decision["domaine"])
         entree = reg["domaines"][domaine]
+        if not entree.get("valide"):
+            continue
         preuve = entree.get("preuve") or {}
         sites.append({"domaine": domaine, "niche": decision["niche"], "vendeur": decision["vendeur"], "debut": preuve.get("debut"),
                       "aff_min": preuve.get("aff_min"), "aff_max": preuve.get("aff_max"), "lien": preuve.get("lien"),

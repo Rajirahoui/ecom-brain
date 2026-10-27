@@ -5,7 +5,7 @@ description: Chasse aux sites de niche qui vendent sur Google Shopping en France
 
 # Chasse aux sites de niche
 
-Raji veut des sites de niche français dont une annonce Shopping tourne depuis au moins 90 jours. Toi, tu rends la liste et sa preuve. Lui juge la demande en France et décide de relancer. La règle, les deux sources et les pièges sont dans `04_CERVEAU_NICHE_ET_SOURCING/Methode — Chasse sites de niche Google Shopping.md` : lis-la avant la première passe d'une session.
+Raji veut des sites de niche français dont une annonce Shopping tourne depuis au moins 90 jours, avec au moins 20 000 impressions en France. Toi, tu rends la liste et sa preuve. Lui juge la demande en France et décide de relancer. La règle, les deux sources et les pièges sont dans `04_CERVEAU_NICHE_ET_SOURCING/Methode — Chasse sites de niche Google Shopping.md` : lis-la avant la première passe d'une session.
 
 Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transparency dans une page sans fenêtre, base publique de Google, Shopify). Le VPN reste tel que Raji l'a réglé. Garde-fou dur : aucune recherche Google, aucun clic sur une publicité.
 

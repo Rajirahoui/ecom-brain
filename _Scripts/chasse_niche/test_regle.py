@@ -24,7 +24,7 @@ def check(nom, condition, detail=""):
         print(f"  ECHEC {nom} {detail}")
 
 
-def ligne(region="FR", debut="2026-05-01", fin="2026-10-26", shop=("5000", "6000")):
+def ligne(region="FR", debut="2026-05-01", fin="2026-10-26", shop=("20000", "25000")):
     return {
         "advertiser_id": "AR1", "creative_id": "CR1",
         "creative_page_url": "https://adstransparency.google.com/advertiser/AR1/creative/CR1",
@@ -52,7 +52,12 @@ def test_annonce_valide():
     check("89 j -> non", not r.annonce_valide("2026-07-30", "2026-10-26", 1, 2, J))
     check("fin il y a 8 j -> non", not r.annonce_valide("2026-01-01", "2026-10-19", 1, 2, J))
     check("aucun affichage -> non (le-coussin.fr)", not r.annonce_valide("2026-07-29", "2026-10-26", None, None, J))
-    check("plancher 2023-03-01 -> valide", r.annonce_valide("2023-03-01", "2026-10-27", None, 1000, J))
+    check("plancher 2023-03-01 -> valide", r.annonce_valide("2023-03-01", "2026-10-27", 25000, 30000, J))
+    check("20 000 pile -> valide (règle de Raji, minimum 20 000)", r.annonce_valide("2026-01-01", "2026-10-26", 20000, 25000, J))
+    check("19 999 au minimum -> non", not r.annonce_valide("2026-01-01", "2026-10-26", 19999, 20000, J))
+    check("« 15 000 à 20 000 » -> non : 20 000 n'est pas garanti", not r.annonce_valide("2026-01-01", "2026-10-26", 15000, 20000, J))
+    check("« jusqu'à 1 000 » -> non", not r.annonce_valide("2026-01-01", "2026-10-26", None, 1000, J))
+    check("« plus de 10 000 000 » -> valide", r.annonce_valide("2026-01-01", "2026-10-26", 10000000, None, J))
     check("début absent -> non", not r.annonce_valide(None, "2026-10-26", 1, 2, J))
     check("fin absente -> non", not r.annonce_valide("2026-01-01", None, 1, 2, J))
 
@@ -60,11 +65,12 @@ def test_annonce_valide():
 def test_ligne_base():
     print("ligne_base")
     ok = r.ligne_base(LIGNE_OK, J)
-    check("ligne FR Shopping > 1000 gardée", ok is not None and ok["aff_max"] == 6000, ok)
+    check("ligne FR Shopping >= 20 000 gardée", ok is not None and ok["aff_max"] == 25000, ok)
     check("forme rendue", ok == {"annonceur": "AR1", "nom": "Boutique Test", "localisation": "FR",
                                  "lien": "https://adstransparency.google.com/advertiser/AR1/creative/CR1?region=FR",
-                                 "debut": "2026-05-01", "fin": "2026-10-26", "aff_min": 5000, "aff_max": 6000}, ok)
+                                 "debut": "2026-05-01", "fin": "2026-10-26", "aff_min": 20000, "aff_max": 25000}, ok)
     check("Shopping 0-1000 rejetée", r.ligne_base(LIGNE_1000, J) is None)
+    check("Shopping 15 000-20 000 rejetée", r.ligne_base(ligne(shop=("15000", "20000")), J) is None)
     check("sans FR rejetée", r.ligne_base(LIGNE_DE, J) is None)
     check("trop récente rejetée", r.ligne_base(LIGNE_JEUNE, J) is None)
     check("sans surface Shopping rejetée", r.ligne_base({**LIGNE_OK, "region_stats": [{"region_code": "FR", "first_shown": "2026-05-01", "last_shown": "2026-10-26"}]}, J) is None)

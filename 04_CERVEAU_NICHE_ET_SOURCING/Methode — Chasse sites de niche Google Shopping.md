@@ -18,7 +18,7 @@ Un site est validé quand **une même annonce** :
 - est diffusée en France, au format Shopping ;
 - a commencé en France il y a au moins 90 jours (« 3 à 4 mois minimum ») ;
 - est encore diffusée cette semaine (dernière diffusion il y a 7 jours au plus) ;
-- a des affichages renseignés en France.
+- a au moins 20 000 affichages (impressions) en France. C'est la borne basse de la fourchette de Transparency qui compte : « 15 000 à 20 000 » ne passe pas. Raji a fixé ce minimum le 2026-10-27.
 
 La preuve tient sur une seule annonce. On ne combine jamais la date d'une annonce avec celle d'une autre. Le 2026-10-27, thomaskent.co.uk avait été validé à tort de cette façon : une vieille annonce arrêtée, plus une jeune annonce active.
 

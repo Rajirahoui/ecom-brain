@@ -32,17 +32,10 @@
   },
   "artapisserie.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR12019390257582571521/creative/CR06911345717843853313?region=FR",
-    "debut": "2023-03-01",
-    "fin": "2026-10-27",
-    "aff_min": 5000,
-    "aff_max": 6000,
-    "annonceur": "SAS ARTAPISSERIE"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "francecanape.com": {
@@ -107,17 +100,10 @@
   },
   "miroirsdesign.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR16399910072303484929/creative/CR17929741414132875265?region=FR",
-    "debut": "2026-06-27",
-    "fin": "2026-10-26",
-    "aff_min": null,
-    "aff_max": 1000,
-    "annonceur": "BENOIT MICRO ENTREPRISE"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "rukemiroirs.fr": {
@@ -394,32 +380,18 @@
   },
   "rotins-nimois.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR18055001566930272257/creative/CR06570085363308560385?region=FR",
-    "debut": "2024-02-20",
-    "fin": "2026-10-25",
-    "aff_min": 2000,
-    "aff_max": 3000,
-    "annonceur": "LES ROTINS NIMOIS"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "la-boutique-du-paravent.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR15972250480604610561/creative/CR04887510811041333249?region=FR",
-    "debut": "2023-03-01",
-    "fin": "2026-10-26",
-    "aff_min": 10000,
-    "aff_max": 15000,
-    "annonceur": "STOREWEB"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "serres-et-jardinieres.fr": {
@@ -507,17 +479,10 @@
   },
   "mesrideaux.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR12323894015710724097/creative/CR07294779928216600577?region=FR",
-    "debut": "2026-03-23",
-    "fin": "2026-10-26",
-    "aff_min": null,
-    "aff_max": 1000,
-    "annonceur": "Mesrideaux.com"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "myhamac.fr": {
@@ -682,17 +647,10 @@
   },
   "casakea.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR03725792852635025409/creative/CR07230596804528570369?region=FR",
-    "debut": "2025-11-30",
-    "fin": "2026-10-26",
-    "aff_min": 9000,
-    "aff_max": 10000,
-    "annonceur": "Vista Elevate"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "montableaudeco.com": {
@@ -712,17 +670,10 @@
   },
   "maisondubougeoir.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR09180088181079408641/creative/CR06269509052124889089?region=FR",
-    "debut": "2024-10-01",
-    "fin": "2026-10-26",
-    "aff_min": 6000,
-    "aff_max": 7000,
-    "annonceur": "Eric Bouloumié"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "toileparasol.fr": {
@@ -1255,30 +1206,16 @@
   },
   "huguenin-horloger.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR01087214560881934337/creative/CR16426293678445690881?region=FR",
-    "debut": "2026-05-18",
-    "fin": "2026-10-26",
-    "aff_min": 2000,
-    "aff_max": 3000,
-    "annonceur": "Noblaura Sàrl"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "ralphlauren.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR11661562710948052993/creative/CR08661205631497142273?region=FR",
-    "debut": "2026-03-23",
-    "fin": "2026-10-27",
-    "aff_min": 5000,
-    "aff_max": 6000,
-    "annonceur": "Ralph Lauren Europe SARL"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null
@@ -1353,15 +1290,8 @@
   },
   "kaufland.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR10396660482537684993/creative/CR05148280798389993473?region=FR",
-    "debut": "2025-08-14",
-    "fin": "2026-10-26",
-    "aff_min": 3000,
-    "aff_max": 4000,
-    "annonceur": "Kaufland Marketplace GmbH"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null
@@ -1383,17 +1313,10 @@
   },
   "belvans.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR09403244614376226817/creative/CR16312669124629102593?region=FR",
-    "debut": "2024-10-30",
-    "fin": "2026-10-26",
-    "aff_min": 15000,
-    "aff_max": 20000,
-    "annonceur": "Belvans"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "montrelio.com": {
@@ -1632,15 +1555,8 @@
   },
   "arthusbertrand.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR11008245889704656897/creative/CR13269457522923667457?region=FR",
-    "debut": "2023-03-01",
-    "fin": "2026-10-27",
-    "aff_min": 3000,
-    "aff_max": 4000,
-    "annonceur": "ARTHUS-BERTRAND"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null
@@ -1685,17 +1601,10 @@
   },
   "darksails.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR02774818674471600129/creative/CR01867193815975067649?region=FR",
-    "debut": "2026-04-27",
-    "fin": "2026-10-27",
-    "aff_min": 10000,
-    "aff_max": 15000,
-    "annonceur": "jeremy dube"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "fantinipelletteria.fr": {
@@ -2202,15 +2111,8 @@
   },
   "tapisnoir.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR00953856779823874049/creative/CR13386175578474807297?region=FR",
-    "debut": "2024-07-09",
-    "fin": "2026-10-26",
-    "aff_min": 6000,
-    "aff_max": 7000,
-    "annonceur": "MK Agency v. Mads Lehn Kruse"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null
@@ -2490,15 +2392,8 @@
   },
   "tapissierparis8.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR02348328877245333505/creative/CR11166899765415772161?region=FR",
-    "debut": "2025-06-23",
-    "fin": "2026-10-26",
-    "aff_min": 15000,
-    "aff_max": 20000,
-    "annonceur": "Le Chevalier"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null
@@ -2537,17 +2432,10 @@
   },
   "lestapissauvages.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR00123200449690992641/creative/CR03050949681073881089?region=FR",
-    "debut": "2026-05-27",
-    "fin": "2026-10-26",
-    "aff_min": 9000,
-    "aff_max": 10000,
-    "annonceur": "SAS SALAM SALAM"
-   },
-   "rendu": "2026-10-27",
-   "passe": 1,
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
    "reponse": null
   },
   "tapissier-fabulet.fr": {
@@ -2648,15 +2536,8 @@
   },
   "tapissierdautrefois.fr": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR17063537864484061185/creative/CR08905086269839638529?region=FR",
-    "debut": "2023-06-24",
-    "fin": "2026-10-27",
-    "aff_min": 10000,
-    "aff_max": 15000,
-    "annonceur": "ZIMMERMANN"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null
@@ -2767,15 +2648,8 @@
   },
   "rideauxdair.com": {
    "verifie": "2026-10-27",
-   "valide": true,
-   "preuve": {
-    "lien": "https://adstransparency.google.com/advertiser/AR13145596266744381441/creative/CR15773112397780221953?region=FR",
-    "debut": "2023-03-01",
-    "fin": "2026-10-27",
-    "aff_min": 6000,
-    "aff_max": 7000,
-    "annonceur": "MOTORS I VENTILADORS SL"
-   },
+   "valide": false,
+   "preuve": null,
    "rendu": null,
    "passe": null,
    "reponse": null

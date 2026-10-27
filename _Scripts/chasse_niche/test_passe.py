@@ -141,6 +141,8 @@ def test_sites_pour_note():
     vu = {s["domaine"]: s["deja_vu"] for s in sites}
     check("déjà vu = déjà rendu avant la passe", vu == {"beaumiroir.fr": True, "casemira.com": False}, vu)
     check("preuve recopiée", sites[0]["lien"] == "L" and sites[0]["aff_max"] == 2)
+    rg.noter_verification(reg, "casemira.com", False, None, J)
+    check("gardé mais plus validé -> pas rendu", [s["domaine"] for s in ps.sites_pour_note(reg, decisions)] == ["beaumiroir.fr"])
 
 
 def main():

@@ -1,7 +1,8 @@
 """La règle de Raji pour valider un site de niche (2026-10-27).
 
 Une même annonce, en France, format Shopping : début il y a au moins 90 jours,
-dernière diffusion il y a 7 jours au plus, affichages renseignés.
+dernière diffusion il y a 7 jours au plus, au moins 20 000 affichages (impressions) garantis,
+c'est-à-dire sur la borne basse de la fourchette de Transparency.
 """
 
 from __future__ import annotations
@@ -11,6 +12,7 @@ from datetime import date
 JOURS_MIN = 90
 JOURS_ACTIF = 7
 SEUIL_SHOPPING = 1000
+AFFICHAGES_MIN = 20000  # Raji, 2026-10-27 : « minimum 20000 »
 
 
 def _age(iso: str, aujourdhui: date) -> int:
@@ -22,7 +24,7 @@ def _entier(valeur) -> int | None:
 
 
 def annonce_valide(debut: str | None, fin: str | None, aff_min, aff_max, aujourdhui: date) -> bool:
-    if not debut or not fin or (aff_min is None and aff_max is None):
+    if not debut or not fin or aff_min is None or aff_min < AFFICHAGES_MIN:
         return False
     return _age(debut, aujourdhui) >= JOURS_MIN and _age(fin, aujourdhui) <= JOURS_ACTIF
 
