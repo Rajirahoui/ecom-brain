@@ -74,7 +74,22 @@ export function lireEntreePays(texte, pays = FR) {
 export function codeSortie(message) {
   const http = /^HTTP (\d{3})/.exec(message);
   if (http) return +http[1] === 429 || +http[1] >= 500 ? 3 : 4;
+  if (message === 'réseau coupé') return 3;
   return message === 'réponse illisible' ? 4 : 1;
+}
+
+// La connexion (VPN de Raji, wifi) lâche parfois quelques secondes : l'appel en cours échoue en « Failed to fetch ».
+// On attend et on réessaie ; si la coupure dure, la passe s'arrête comme sur un frein et reprendra plus tard.
+export async function avecReprises(appel, { essais = 3, pauseMs = 30000, attendre }) {
+  for (let essai = 1; ; essai++) {
+    try {
+      return await appel();
+    } catch (e) {
+      if (!/Failed to fetch/.test(e.message)) throw e;
+      if (essai >= essais) throw new Error('réseau coupé');
+      await attendre(pauseMs);
+    }
+  }
 }
 
 export function lirePaire(paire) {
@@ -95,10 +110,10 @@ export async function ouvrirSession() {
       const attente = dernier + ECART_MS - Date.now();
       if (attente > 0) await page.waitForTimeout(attente);
       dernier = Date.now();
-      const r = await page.evaluate(async ([service, requete]) => {
+      const r = await avecReprises(() => page.evaluate(async ([service, requete]) => {
         const rep = await fetch(`/anji/_/rpc/${service}?authuser=0`, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: 'f.req=' + encodeURIComponent(JSON.stringify(requete)) });
         return { statut: rep.status, texte: await rep.text() };
-      }, [service, requete]);
+      }, [service, requete]), { attendre: ms => page.waitForTimeout(ms) });
       if (r.statut !== 200) throw new Error(`HTTP ${r.statut}`);
       return r.texte;
     },

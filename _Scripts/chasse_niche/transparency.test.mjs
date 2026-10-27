@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire } from './transparency.mjs';
+import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire, avecReprises } from './transparency.mjs';
 
 const fx = nom => readFileSync(new URL(`./fixtures/${nom}`, import.meta.url), 'utf8');
 
@@ -88,6 +88,31 @@ test('codeSortie : 429 et 5xx = frein (3), autres 4xx = appel changé (4)', () =
   assert.equal(codeSortie('réponse illisible'), 4);
   assert.equal(codeSortie('page.goto: Timeout 60000ms exceeded'), 1);
 });
+const coupure = () => new Error('page.evaluate: TypeError: Failed to fetch');
+
+test('avecReprises : coupure réseau -> pause puis nouvel essai', async () => {
+  const pauses = [];
+  let essais = 0;
+  const r = await avecReprises(async () => { essais++; if (essais < 3) throw coupure(); return 'ok'; },
+    { essais: 3, pauseMs: 30000, attendre: async ms => { pauses.push(ms); } });
+  assert.equal(r, 'ok');
+  assert.equal(essais, 3);
+  assert.deepEqual(pauses, [30000, 30000]);
+});
+
+test('avecReprises : coupure qui dure -> « réseau coupé », qui sort en frein (3)', async () => {
+  let essais = 0;
+  await assert.rejects(avecReprises(async () => { essais++; throw coupure(); }, { essais: 3, pauseMs: 1, attendre: async () => {} }), /^Error: réseau coupé$/);
+  assert.equal(essais, 3);
+  assert.equal(codeSortie('réseau coupé'), 3);
+});
+
+test('avecReprises : autre erreur -> aucune reprise', async () => {
+  let essais = 0;
+  await assert.rejects(avecReprises(async () => { essais++; throw new Error('HTTP 429'); }, { essais: 3, pauseMs: 1, attendre: async () => {} }), /HTTP 429/);
+  assert.equal(essais, 1);
+});
+
 test('lireSuggestions : champ 1 qui n est pas une liste -> réponse illisible', () => assert.throws(() => lireSuggestions('{"1":"x"}'), /réponse illisible/));
 test('lirePaire', () => assert.deepEqual(lirePaire('AR12=beau-miroir.fr'), { annonceur: 'AR12', domaine: 'beau-miroir.fr' }));
 

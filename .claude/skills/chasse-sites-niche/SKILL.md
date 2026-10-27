@@ -16,7 +16,8 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
 3. **Mots.** Écris environ 100 mots de produits **neufs**, d'un seul terme (« miroir », « pouf », « hamac »). C'est la règle de Raji : à chaque passe, des mots jamais cherchés. Lis d'abord `mots` et `niches_exclues` dans le registre, puis cherche des produits que la liste n'a pas encore couverts, dans les familles demandées, sinon maison, jardin, mode et autres. Écris le tout dans `_donnees/mots.txt`. L'étape est finie quand aucun mot ne figure déjà dans le registre, sous aucune forme (accent, pluriel). Le script écarte de toute façon les déjà cherchés, mais un mot écarté est une place perdue dans la passe.
 4. **Collecte.** Lance, en arrière-plan : `python3 _Scripts/chasse_niche/passe.py collecte --mots <_donnees>/mots.txt --fichiers-base 50 --dossier <_donnees>`. Une passe dure plusieurs heures. Les sorties possibles :
    - **0** : la collecte est finie et `candidats.json` est écrit.
-   - **3** : Transparency freine. Relance la même commande plus tard, la passe reprend où elle s'est arrêtée.
+   - **3** : Transparency freine, ou la connexion a coupé plus d'une minute. Relance plus tard, la passe reprend où elle s'est arrêtée. Chaque lancement lit `--fichiers-base` fichiers neufs de la base publique : en reprise, passe seulement ceux qui manquent à la passe (0 si ses 50 fichiers sont lus).
+   - **1** : erreur inattendue. Lis `collecte.log` avant de relancer.
    - **4** : réponse illisible. Arrête-toi et préviens Raji.
 5. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue, le nom de l'annonceur et, au besoin, la page d'accueil. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;

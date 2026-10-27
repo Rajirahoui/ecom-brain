@@ -42,7 +42,7 @@ Google Search n'est pas une source. Il demande un navigateur, et il a bloqué l'
 - **Annonces mélangées** : c'est l'erreur thomaskent. La preuve vient d'une seule annonce.
 - **Extensions étrangères** : la barre de recherche renvoie aussi des .nl, .de ou .hu. Elles sont écartées.
 - **Marques** : les montres et les bijoux ramènent surtout des marques (Yema, Chopard, Fred). Claude juge au cas par cas, sur le nom de l'annonceur, le site et le volume d'affichages.
-- **Freins** : Transparency et Shopify répondent 429 si on va trop vite. Le rythme est de 5 s entre deux appels Transparency et de 10 s entre deux boutiques. Une passe arrêtée reprend là où elle s'était arrêtée.
+- **Freins** : Transparency et Shopify répondent 429 si on va trop vite. Le rythme est de 5 s entre deux appels Transparency et de 10 s entre deux boutiques. Une coupure de connexion est réessayée trois fois, à 30 s d'intervalle, puis la passe s'arrête comme sur un frein. Une passe arrêtée reprend là où elle s'était arrêtée.
 - **Aucun clic sur une publicité** : un clic fait payer le concurrent, et des clics automatiques comptent comme de la fraude.
 
 ## Ce que Claude rend, et ce qu'il ne fait pas
