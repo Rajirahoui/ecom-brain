@@ -1,0 +1,70 @@
+{
+ "market": {
+  "delivery": {
+   "shipping": {
+    "optionDefinitions": {
+     "nodes": [
+      {
+       "id": "gid://shopify/DeliveryFlatRateOptionDefinition/1490172117323",
+       "name": "Standard",
+       "isActive": true,
+       "freeDeliveryMinimumValue": {
+        "amount": "65.0"
+       },
+       "includedLocations": {
+        "nodes": [
+         {
+          "name": "178 Chemin des Postes"
+         },
+         {
+          "name": "dsers-fulfillment-service"
+         }
+        ]
+       },
+       "rateGroups": {
+        "nodes": [
+         {
+          "id": "gid://shopify/DeliveryFlatRateGroup/698086555979",
+          "rate": {
+           "price": {
+            "amount": "7.99"
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "gid://shopify/DeliveryFlatRateOptionDefinition/1490172150091",
+       "name": "Express",
+       "isActive": true,
+       "freeDeliveryMinimumValue": null,
+       "includedLocations": {
+        "nodes": [
+         {
+          "name": "178 Chemin des Postes"
+         },
+         {
+          "name": "dsers-fulfillment-service"
+         }
+        ]
+       },
+       "rateGroups": {
+        "nodes": [
+         {
+          "id": "gid://shopify/DeliveryFlatRateGroup/698086588747",
+          "rate": {
+           "price": {
+            "amount": "10.99"
+           }
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}

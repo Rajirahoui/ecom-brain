@@ -21,12 +21,26 @@ PRODUIT = [
     ("animal", "Animal", "single_line_text_field"),
     ("format", "Format", "single_line_text_field"),
     ("tous_ages", "Testé pour tous les âges", "boolean"),
+    ("accroche", "Accroche sous le prix", "single_line_text_field"),
+    ("benefices", "Bénéfices (3 puces)", "list.single_line_text_field"),
+    ("pourquoi", "Pourquoi il va l'adorer (titre, texte)", "json"),
+    ("avertissement", "Avertissement légal du fabricant", "single_line_text_field"),
+    ("pastille", "Libellé de la pastille (couleur ou animal)", "single_line_text_field"),
+    ("fratrie_titre", "Titre des pastilles (Coloris, Animal...)", "single_line_text_field"),
+    ("fratrie", "Fiches de la même famille", "list.product_reference"),
+    ("collection", "Sous-collection de la fiche (lien et fil d'Ariane)", "collection_reference"),
 ]
 COLLECTION = [
     ("intro", "Phrase d'introduction", "single_line_text_field"),
     ("seo_h2", "Titre du bloc SEO", "single_line_text_field"),
     ("seo_texte", "Texte du bloc SEO", "rich_text_field"),
     ("faq", "Questions fréquentes", "json"),
+    ("enfants", "Sous-collections", "list.collection_reference"),
+    ("enfants_titre", "Titre des sous-collections", "single_line_text_field"),
+    ("parent", "Collection parente", "collection_reference"),
+    ("precedente", "Collection précédente (boucle)", "collection_reference"),
+    ("suivante", "Collection suivante (boucle)", "collection_reference"),
+    ("soeurs", "Collections de la même famille", "list.collection_reference"),
 ]
 
 

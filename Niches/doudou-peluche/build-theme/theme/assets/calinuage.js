@@ -155,6 +155,10 @@
         if (!form || !donnees) return;
         var variantes = JSON.parse(donnees.textContent);
         var champId = Cl.une('[data-cl="variante-id"]', form);
+        var rail = Cl.une('[data-cl="galerie"] .stage', fiche), compteur = Cl.une('[data-cl="galerie-compteur"]', fiche);
+        if (rail && compteur) rail.addEventListener('scroll', function () {
+          compteur.textContent = Math.round(rail.scrollLeft / rail.clientWidth) + 1;
+        }, { passive: true });
 
         function choisies() {
           var sel = [];
@@ -171,6 +175,8 @@
           var vue = Cl.une('[data-cl-media="' + id + '"]', fiche);
           if (!vue) return;
           Cl.toutes('.cl-vue', fiche).forEach(function (x) { x.classList.toggle('on', x === vue); });
+          /* Sur téléphone la scène est un rail : on y fait glisser la photo de la variante. */
+          if (rail && rail.scrollWidth > rail.clientWidth) rail.scrollTo({ left: vue.offsetLeft, behavior: 'smooth' });
           Cl.toutes('[data-cl-vignette]', fiche).forEach(function (b) {
             var on = b.dataset.clVignette === String(id);
             b.setAttribute('aria-pressed', on ? 'true' : 'false');

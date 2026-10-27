@@ -3,6 +3,9 @@
 Supprime les zones hors France et toute méthode France payante ou à paliers (« offerte dès 65 € »),
 puis crée une méthode Standard à 0 €. Sauvegarde le profil avant écriture. Relancer ne change rien.
 Usage : python3 donnees/livraison.py
+
+PÉRIMÉ depuis le 23/10 : l'expédition de la boutique est passée sous Marchés, ce profil n'est plus lu.
+La livraison se règle par marketUpdate (delivery.shipping.optionDefinitionsToUpdate).
 """
 import json
 import sys

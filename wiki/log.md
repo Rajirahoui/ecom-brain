@@ -126,3 +126,5 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 ## [2026-10-15] synthesis | Carrousels statiques organiques TikTok (dépôt passif, étape 9 Chateliers) | 41 créas relevées (Meta, TrendTrack, TikTok mode photo) ; patterns chiffrés et non-transposables ; hypothèses à confirmer par les 14 carrousels postés à partir du 15/10.
 
 ## [2026-10-15] synthesis | Statique gagnante e-commerce (recherche web + X) | Motion 2026 (550 000 pubs), cas Obvi, posts X (Adam Taylor, Pawliw, Epstein, Cooper, Denney), Barry Hott, Statiq. Distinction statique Meta / carrousel organique ; formats et règles ; filtre HALAL.
+
+## [2026-10-25] synthesis | Teardown The Fleece Company (thefleececompany.com, demande de Raji pour Douce Veillée) | Firecrawl (accueil, 2 fiches, best-sellers, à propos ; storefront en 429 au curl) + TrendTrack (fiche boutique, 25 pubs Meta, 42 crédits) + Ubersuggest FR (4 mots-clés). Brut dans raw/web/2026-10-25-thefleececompany/.

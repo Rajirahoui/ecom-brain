@@ -120,7 +120,7 @@ class Chat:
                 time.sleep(2)
                 url = self.js("location.href") or ""
                 if "/c/" not in url and self.connecte() and not self.compte_rendus():
-                    return True
+                    return self.vider_composer()
             if essai == 0:
                 continue
             # Repli : le bouton de l'interface, qui lui vide toujours le composer.
@@ -133,8 +133,30 @@ class Chat:
             })()""")
             time.sleep(4)
             if not self.compte_rendus() and self.connecte():
-                return True
+                return self.vider_composer()
         raise SystemExit("le fil neuf ne se vide pas : page bloquee ou session perdue")
+
+    def vider_composer(self):
+        """Retire le brouillon que ChatGPT restaure dans un fil neuf : texte ET pieces jointes.
+
+        Le 2026-10-21, apres une coupure avant envoi, le fil neuf a rouvert le brouillon de
+        l'essai precedent avec ses images ; le nouvel essai a ajoute les siennes par-dessus (4 au
+        lieu de 3, dont un televersement reste « en attente ») et le bouton d'envoi est reste grise.
+        """
+        for _ in range(10):
+            n = self.js(f"""(() => {{
+              const ed = {SEL_COMPOSER};
+              const zone = ed && (ed.closest('form') || ed.parentElement.parentElement.parentElement);
+              const croix = zone ? [...zone.querySelectorAll('button')].filter(b =>
+                  /^(supprimer|remove)\\b/i.test(b.getAttribute('aria-label') || '')) : [];
+              croix.forEach(b => b.click());
+              if (ed && ed.innerText.trim()) {{ ed.focus(); document.execCommand('selectAll'); document.execCommand('delete'); }}
+              return croix.length + (ed && ed.innerText.trim() ? 1 : 0);
+            }})()""")
+            if not n:
+                return True
+            time.sleep(1)
+        raise SystemExit("le composer garde un brouillon (texte ou pieces jointes) : le vider a la main")
 
     def joindre(self, chemins):
         """Attache les fichiers au composer, et NE REND LA MAIN QUE SI c'est fait.
@@ -149,14 +171,20 @@ class Chat:
         On essaie donc chaque champ candidat, et on exige une vignette.
         """
         chemins = [str(Path(p).resolve()) for p in chemins]
+        # 21/10 : le brouillon d'un essai precedent revient parfois quelques secondes apres le fil neuf.
+        self.vider_composer()
+        time.sleep(3)
+        self.vider_composer()
         candidats = self.js("""(() => {
           const es = [...document.querySelectorAll('input[type=file]')];
           es.forEach((e, i) => { if (!e.id) e.id = 'ch-file-' + i; });
-          return JSON.stringify(es.map(e => ({id: e.id, accept: e.accept || ''})));
+          return JSON.stringify(es.map(e => ({id: e.id, accept: e.accept || '', multiple: e.multiple})));
         })()""")
         candidats = json.loads(candidats or "[]")
-        ordre = [c for c in candidats if "image" in c["accept"]] + \
-                [c for c in candidats if "image" not in c["accept"]]
+        # 21/10 : le premier champ « image/* » n'accepte plus qu'UN fichier (multiple: false) ; avec
+        # plusieurs references, on vise d'abord les champs qui acceptent plusieurs fichiers.
+        cle = lambda c: (len(chemins) > 1 and not c["multiple"], "image" not in c["accept"])
+        ordre = sorted(candidats, key=cle)
         if not ordre:
             raise SystemExit("aucun input[type=file] dans la page : selecteur a recapturer")
         for c in ordre:
@@ -169,13 +197,29 @@ class Chat:
             if not noeud:
                 continue
             self.cmd("DOM.setFileInputFiles", nodeId=noeud, files=chemins)
-            for _ in range(15):
-                time.sleep(2)
-                if self.compte_jointes() >= len(chemins):
+            time.sleep(3)
+            if self.compte_puces() < len(chemins):
+                self.vider_composer()  # champ absent du composer ou a fichier unique : on repart propre
+                continue
+            # Le champ a pris les fichiers. Le 21/10, avec 4 images, les vignettes ont mis plus de
+            # 30 s : on attend la fin des televersements, JAMAIS un second champ (doublons, 9 pieces
+            # jointes au lieu de 4, bouton d'envoi grise).
+            for _ in range(90):
+                if self.compte_puces() == len(chemins) and self.compte_jointes() >= len(chemins) \
+                        and not self.js("!!document.querySelector('button[aria-label*=\"attente\"], button[aria-label*=\"pending\"]')"):
                     return
+                time.sleep(2)
+            raise SystemExit(f"{self.compte_puces()} piece(s) jointe(s) au lieu de {len(chemins)}, "
+                             "ou televersement bloque : rien n'est envoye")
         raise SystemExit(
             f"les {len(chemins)} piece(s) jointe(s) ne sont jamais apparues. "
             "Champ de fichiers a recapturer.")
+
+    def compte_puces(self):
+        """Pieces jointes du composer, televersees ou non : une croix « Supprimer <fichier> » chacune."""
+        return self.js(
+            "[...document.querySelectorAll('form button')].filter(b => /^(supprimer|remove)\\b/i.test(b.getAttribute('aria-label') || '')).length"
+        ) or 0
 
     def compte_jointes(self):
         """Vignettes de pieces jointes dans le composer.

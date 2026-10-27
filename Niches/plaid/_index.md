@@ -2,7 +2,7 @@
 type: niche
 niche: "Plaid"
 statut: design
-etape_suivante: "MARQUE CHOISIE LE 11/10 : Douce Veillée (douceveillee.fr et .com libres au RDAP, aucun usage trouvé sur le web). Maquette en cours. AVERTI : plaid seul mort sur la grille (V7 creux 20 % du pic, Action et IKEA au top 3, panier 15-60 €) ; Raji maintient la maquette. A FAIRE : antériorité INPI et EUIPO au navigateur ; plancher ; panier ≥ 100 € par coffret. Analyse : 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-11 — Doudou-nounours et plaid."
+etape_suivante: "SOURCING BOUCLÉ LE 27/10 (§ 7) : chaussettes re-sourcées 5,89 € (×2,54) ; plancher plaid gaze par taille, aucun plaid seul à ×2 ; pyjama femme gris ou bleu ciel introuvable, Nuit à deux et Grand ensemble en marine vichy ; Grand ensemble 299 € ; Duo peignoirs = ensemble de tête. A FAIRE : visuels des ensembles (produit seul ou homme seul), page ensembles dans la maquette. MARQUE CHOISIE LE 11/10 : Douce Veillée (douceveillee.fr et .com libres au RDAP, aucun usage trouvé sur le web). Maquette en cours. AVERTI : plaid seul mort sur la grille (V7 creux 20 % du pic, Action et IKEA au top 3, panier 15-60 €) ; Raji maintient la maquette. A FAIRE : antériorité INPI et EUIPO au navigateur ; plancher ; panier ≥ 100 € par coffret. Analyse : 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-11 — Doudou-nounours et plaid."
 store_url: ""
 produit_live: ""
 live_depuis: ""
@@ -11,7 +11,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-10-11
-updated: 2026-10-12
+updated: 2026-10-27
 tags: [ecom, niche]
 ---
 

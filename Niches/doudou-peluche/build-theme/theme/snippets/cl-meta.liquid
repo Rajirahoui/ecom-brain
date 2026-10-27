@@ -18,6 +18,10 @@
 {%- if description != blank -%}
   <meta name="description" content="{{ description | escape }}">
 {%- endif -%}
+{%- comment -%} Collection encore vide : visible au menu, hors index tant qu'aucun produit n'y entre (Raji, 21/10). {%- endcomment -%}
+{%- if request.page_type == 'collection' and collection.products_count == 0 -%}
+  <meta name="robots" content="noindex, follow">
+{%- endif -%}
 <meta property="og:site_name" content="{{ shop.name }}">
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:title" content="{{ titre | escape }}">

@@ -425,6 +425,7 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[Recherche produit Meta vs Google]] — le croisement des trois corpus : les 8 variables Meta qui s'ajoutent à la grille Google, les 6 divergences à respecter, les 8 obligations pré-analyse, l'ordre de marche pour la prochaine niche Google Ads.
 - [[Carrousels statiques organiques TikTok]] : relevé de 41 créas meuble pour chat : photo de salon réelle, accroche dans l'image, 8 slides en médiane, révélation partagée contre liste sauvegardée, organique FR quasi vide ; hypothèses à mesurer sur les 14 posts Chateliers.
 - [[Statique gagnante e-commerce]] : la pub Meta en image unique : classement Motion 2026 (offre en premier, témoignage, avant/après, listicle, nous contre eux, texte seul), 10 règles relevées sur X, ce qui ne passe pas le gate HALAL, formats à tester pour Chateliers.
+- [[Teardown The Fleece Company]] : store plaid US à 5,9 M visites par mois, n°1 = plaid gaze de coton, B1G1 permanent, un hook Meta décliné 956 fois ; ce qui passe le gate et ce qui ne passe pas ; la gaze de coton pique en été en France, à contre-saison de la polaire.
 
 ## Queries
 
