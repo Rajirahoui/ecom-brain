@@ -1,12 +1,26 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-10-28] — Chasse aux sites de niche : passe 2 livrée (246 sites), la chasse ne cale plus sur un blocage Google
+
+**Contexte.** La passe 2 s'est arrêtée dans la nuit. Vers 2 h 48, Google a mis l'adresse belge de Raji sur sa page « sorry », après environ 220 appels espacés de 5 s ; l'adresse était rouverte à 13 h 27. À 7 h 32, le Mac s'est endormi capot fermé : une pause de 30 min a duré 6 h. Raji : « trouve un moyen pour que ça ne se reproduise plus du tout », puis « si ça rebloque, continue autre part ».
+
+**Fait.**
+- Règle corrigée : seule une annonce produit Shopping (format 2) prouve une vente. my-housse.fr avait été validé par une annonce texte. Les 455 sites validés ont été revérifiés : 78 sites de la passe 2 tombent, et 6 sites déjà rendus en passe 1 (fontaineo.eu, pergolashop.fr, jardinieres.net, poedagarparis.com, tapis-isba.com, botapisshop.com).
+- Note livrée : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-28 — Chasse sites de niche FR (passe 2)`, 246 sites (commit 31e35bb).
+- Anti-blocage (commits 08b9bba et 5acbb4b) : 15 s entre deux appels Transparency. Sur un blocage, la passe avance ce qui ne passe pas par Transparency (fichiers de la base publique, catalogues Shopify), puis réessaie toutes les 30 min pendant 12 h. Les attentes suivent l'horloge murale, et la passe tourne sous `caffeinate -i`.
+- Pas de changement d'adresse ni de captcha résolu : ce serait contourner la protection de Google.
+
+**Décisions de Raji.** Au moins 20 000 affichages en France. De nouveaux mots de produit à chaque passe, jamais les mêmes. Trier les sites sur leur nom avant de regarder leurs campagnes. Enchaîner les passes sans attendre.
+
+**Prochaine étape.** Passe 3 lancée à 15 h 32 sur 100 mots neufs : tri sur le nom, contrôle des campagnes, note, puis passe 4 avec d'autres mots. Le capot doit rester ouvert.
 
 ## [2026-10-27] — Chasse aux sites de niche Google Shopping : la méthode de Raji outillée, en appels API
 
