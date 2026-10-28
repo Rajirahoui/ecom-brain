@@ -1,0 +1,3935 @@
+[
+ {
+  "domaine": "ripaton.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00081135643073183745/creative/CR03286395072366510081?region=FR",
+   "debut": "2024-01-26",
+   "fin": "2026-10-27",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR00081135643073183745",
+   "nom": "Ripaton"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Fabricant français de pieds de table, de meuble en acier",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "spartoo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12756849740172230657/creative/CR15050340045485506561?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR12756849740172230657",
+   "nom": "Spartoo Sas"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "SPARTOO | Chaussures, sacs et vêtements | Livraison Gratuite",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "omotesandoplants.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14905325044581269505/creative/CR07327889753792053249?region=FR",
+   "debut": "2024-01-16",
+   "fin": "2026-10-27",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR14905325044581269505",
+   "nom": "Omotesando Plants S.L."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 198,
+   "types": [
+    [
+     "?",
+     195
+    ],
+    [
+     "PPLR_HIDDEN_PRODUCT",
+     1
+    ],
+    [
+     "SHOPSTORM_HIDDEN_PRODUCT",
+     1
+    ],
+    [
+     "Jardín en un bol",
+     1
+    ]
+   ],
+   "titres": [
+    "Olea Kokedama",
+    "Olivo kokedama",
+    "Taller de Jardín en un bol",
+    "Koke Bol",
+    "Hortensias",
+    "Magnolia y Erica",
+    "Sweet",
+    "Algodón",
+    "Pino",
+    "Eucalipto azul",
+    "Girasoles",
+    "Eucalipto y magnolia"
+   ]
+  }
+ },
+ {
+  "domaine": "rekt.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15703936795517386753/creative/CR07978806993987043329?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR15703936795517386753",
+   "nom": "REKT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "REKT® – Mobilier Gaming &amp; Ergonomique | Chaises &amp; Bureaux",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "allopneus.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08686239441087365121/creative/CR17541883679503024129?region=FR",
+   "debut": "2024-11-04",
+   "fin": "2026-10-23",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR08686239441087365121",
+   "nom": "ALLOPNEUS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Pneu pas cher ALLOPNEUS - Achat Pneus en Ligne - Allopneus.com",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "kidsrides.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13285637111404298241/creative/CR18002819208932491265?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR13285637111404298241",
+   "nom": "Kidsrides"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Voiture electrique enfànt - Kidsrides",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "tylko.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10984297083342684161/creative/CR10210469492727742465?region=FR",
+   "debut": "2024-02-12",
+   "fin": "2026-10-27",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR10984297083342684161",
+   "nom": "Tylko SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "photobox.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04294311145256255489/creative/CR05951201174618112001?region=FR",
+   "debut": "2023-06-13",
+   "fin": "2026-10-27",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR04294311145256255489",
+   "nom": "PHOTOBOX SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Photobox | Dès 35€ : -50% sur les livres photo et calendriers",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "networldsports.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03150682420869595137/creative/CR04912603315654623233?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03150682420869595137",
+   "nom": "NET WORLD SPORTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "bouyguestelecom.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16531166119705182209/creative/CR15203178552657707009?region=FR",
+   "debut": "2024-04-10",
+   "fin": "2026-10-27",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR16531166119705182209",
+   "nom": "BOUYGUES TELECOM SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Bouygues Telecom | téléphone, forfait mobile, offre internet | Bouygues Telecom",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "essenciagua.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07962512472181571585/creative/CR15133076354150432769?region=FR",
+   "debut": "2024-11-25",
+   "fin": "2026-10-27",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR07962512472181571585",
+   "nom": "Essenciagua"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 247,
+   "types": [
+    [
+     "Default",
+     126
+    ],
+    [
+     "?",
+     121
+    ]
+   ],
+   "titres": [
+    "Box Bouclier d'Hiver",
+    "Box Été Léger",
+    "Box Douceur en Famille",
+    "Box Rituel Féminin",
+    "Diffuseur Torelia (Huiles Essentielles)",
+    "Ne Plus Jamais Etre Malade?",
+    "KIT 1, 2, 3 Mal de gorge",
+    "KIT 1, 2, 3 Anti Poux",
+    "KIT 1, 2, 3 Stress",
+    "KIT 1, 2, 3 Jambes Lourdes",
+    "KIT 1, 2, 3 Circulation",
+    "Trousse huiles essentielles"
+   ]
+  }
+ },
+ {
+  "domaine": "sarenza.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17532879349286436865/creative/CR05827313427080544257?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR17532879349286436865",
+   "nom": "SARENZA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "maxiburo.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16518966557158670337/creative/CR17116454507270635521?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR16518966557158670337",
+   "nom": "Maxiburo"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Fournitures de bureau, mobilier, informatique",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "thomann.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07169010426657636353/creative/CR15120662610174803969?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR07169010426657636353",
+   "nom": "Thomann GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Acheter des instruments de musique en ligne chez le leader du marché – Thomann France",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "aventurenordique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07704290276612767745/creative/CR10206984075227430913?region=FR",
+   "debut": "2023-06-20",
+   "fin": "2026-10-27",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR07704290276612767745",
+   "nom": "Aventure Nordique"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Le spécialiste de l'itinérance - Magasin Outdoor sur Internet",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lamaisondelacloture.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10046695620862803969/creative/CR12081759702480846849?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR10046695620862803969",
+   "nom": "LA MAISON DE LA CLOTURE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Clôtures et Grillages pour Maison et Jardin : La Maison de la Clôture",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "omlet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16636209337454297089/creative/CR14632686705384095745?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR16636209337454297089",
+   "nom": "Omlet Limited"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Omlet | Des produits exceptionnels qui vous rapprochent de vos animaux de compagnie",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "tshirtstudio.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10741251481131810817/creative/CR12514169313260732417?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR10741251481131810817",
+   "nom": "TShirt Studio Ltd."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Impression sur T-shirt | sweats à capuche personnalisés | t-shirts personnalisés",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "fxmotors.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05669651705994674177/creative/CR01980267377027186689?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR05669651705994674177",
+   "nom": "FX MOTORS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Vente en ligne de pièces et accessoires motocross et enduro - FX MOTORS",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "pickawood.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00088399910239469569/creative/CR17687689933642268673?region=FR",
+   "debut": "2023-09-05",
+   "fin": "2026-10-27",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR00088399910239469569",
+   "nom": "Pickawood GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Meubels op maat | Maatwerk meubels van Pickawood",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "theancienthome.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01004396209751719937/creative/CR15569283695272525825?region=FR",
+   "debut": "2023-06-22",
+   "fin": "2026-10-27",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01004396209751719937",
+   "nom": "The Ancient Home Ltd."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Sculpture",
+     64
+    ],
+    [
+     "furniture",
+     47
+    ],
+    [
+     "Furniture",
+     40
+    ],
+    [
+     "Lamps",
+     37
+    ],
+    [
+     "Decor",
+     17
+    ],
+    [
+     "Paintings",
+     12
+    ]
+   ],
+   "titres": [
+    "Lampe de table décorative beige avec structure unique – Spac",
+    "Statue de l’Aurige de Delphes (Sculpture en laiton)",
+    "Statue du Cheval de Troie (Sculpture en laiton)",
+    "Statue d’Ulysse d’Ithaque (Sculpture en laiton)",
+    "Statue du Vainqueur olympique (Sculpture en laiton)",
+    "Statue des Coureurs (Sculpture en laiton)",
+    "Sculpture de navire de guerre grec (Trière antique)",
+    "Table d'appoint en métal doré avec 3 étagères – Leaf Decorat",
+    "Lampadaire argenté avec abat-jour en tissu gris – Slivery Mo",
+    "Lampe de table grise et rose avec abat-jour en tissu – Colle",
+    "Table de chevet crème avec pouf assorti et plateau en marbre",
+    "Porte-vase rond en rotin avec support – Panama Accent"
+   ]
+  }
+ },
+ {
+  "domaine": "decoplus-parquet.lu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15288840644584275969/creative/CR05770266812461613057?region=FR",
+   "debut": "2024-03-06",
+   "fin": "2026-10-27",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR15288840644584275969",
+   "nom": "DECOPLUS SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "DECOPLUS PARQUETS - Eshop LUXEMBOURG",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "fleurnabertcreations.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01074855010803646465/creative/CR00758881757259890689?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR01074855010803646465",
+   "nom": "Fleur Nabert creation"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 154,
+   "types": [
+    [
+     "Médaille",
+     43
+    ],
+    [
+     "Boucles d'oreilles",
+     21
+    ],
+    [
+     "Croix",
+     19
+    ],
+    [
+     "Bague",
+     13
+    ],
+    [
+     "Bracelet",
+     12
+    ],
+    [
+     "Collier",
+     10
+    ]
+   ],
+   "titres": [
+    "Icône Sainte Famille",
+    "Icône Viens Esprit-Saint",
+    "Chaînette d'extension",
+    "Bracelet Dizainier élastiqué",
+    "Bracelet Liberté",
+    "Bracelet grain de chapelet",
+    "Chaîne Sainte Claire",
+    "Chaîne Sainte Élisabeth",
+    "Chaîne Sainte Jeanne",
+    "Chaîne Sainte Madeleine",
+    "Boucles d'oreilles Sol Invictus - Vertes",
+    "Boucles d'oreilles Sol Invictus - Ivoire"
+   ]
+  }
+ },
+ {
+  "domaine": "promoshop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04707053843089719297/creative/CR09891822914100002817?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR04707053843089719297",
+   "nom": "PROMOSHOP"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "promoshop.fr - Matériel professionnels pour CHR",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "petitvadrouilleur.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02586697105452040193/creative/CR03719907785366831105?region=FR",
+   "debut": "2025-07-23",
+   "fin": "2026-10-27",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR02586697105452040193",
+   "nom": "Petit Vadrouilleur"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Veilleuse",
+     19
+    ],
+    [
+     "Sac à langer",
+     16
+    ],
+    [
+     "Combinaison bébé",
+     13
+    ],
+    [
+     "Combinaison hiver",
+     13
+    ],
+    [
+     "Maillot de bain",
+     7
+    ],
+    [
+     "Bavoir",
+     7
+    ]
+   ],
+   "titres": [
+    "Doudoune Bébé à Capuche Oreilles d'Ours – 6 mois-5 ans",
+    "Doudoune Bébé et Enfant à Capuche Doublée Effet Agneau – 18 ",
+    "Combinaison Bébé Polaire Doublée Sherpa à Capuche Ourson – 0",
+    "Combinaison Bébé Polaire à Motifs, Capuche Ourson et Moufles",
+    "Combinaison Bébé Polaire Peluche à Capuche Ourson – 0-12 moi",
+    "Combinaison Bébé Polaire Étoiles Dorées à Capuche Ourson – 0",
+    "Robe Barboteuse Bébé Mère Noël en Velours avec Bonnet – 1-18",
+    "Combinaison Bébé Premier Noël Rayée avec Bonnet – 0-18 mois",
+    "Chaussons Bébé de Noël Fourrés à Pressions – 0-18 mois",
+    "Robe de Noël Fille en Velours à Étoiles Dorées et Tulle – 1-",
+    "Robe Barboteuse Bébé Noël Tutu Fausse Fourrure et Bandeau – ",
+    "Combinaison Bébé Noël en Tricot Père Noël avec Bonnet – 3-18"
+   ]
+  }
+ },
+ {
+  "domaine": "philibertnet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16309915518016421889/creative/CR01302959864900747265?region=FR",
+   "debut": "2024-03-05",
+   "fin": "2026-10-27",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR16309915518016421889",
+   "nom": "PHILIBERT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Philibert | Le spécialiste du jeu de société",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "damart.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09720500001557184513/creative/CR05401512808896528385?region=FR",
+   "debut": "2023-09-27",
+   "fin": "2026-10-27",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR09720500001557184513",
+   "nom": "DAMART SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Damart - Vêtements femme, homme et enfant, linge de maison",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "laposte.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13277916031516409857/creative/CR03273734591109660673?region=FR",
+   "debut": "2024-10-29",
+   "fin": "2026-10-27",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR13277916031516409857",
+   "nom": "La Poste SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Achetez des Timbres, Envoyez Courrier, Colis - La Poste",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "sensaterra.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17860657165824425985/creative/CR13951198540811206657?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR17860657165824425985",
+   "nom": "SENSATERRA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "jeulin.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03992314831985180673/creative/CR06890785090922610689?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-26",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR03992314831985180673",
+   "nom": "Jeulin"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Jeulin | Matériel scientifique pour l&#039;enseignement",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "waterout.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05775828382793072641/creative/CR15419772653883359233?region=FR",
+   "debut": "2023-08-11",
+   "fin": "2026-10-27",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05775828382793072641",
+   "nom": "Waterout SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "?",
+     68
+    ],
+    [
+     "Outillage Plomberie",
+     28
+    ],
+    [
+     "Chauffage - Radiateur",
+     15
+    ],
+    [
+     "Plancher chauffant",
+     15
+    ],
+    [
+     "Chauffage",
+     12
+    ],
+    [
+     "Vidage lavabo",
+     11
+    ]
+   ],
+   "titres": [
+    "Furet déboucheur",
+    "Paire d'inserts profil V Ø22 pour pince à sertir manuelle tê",
+    "Paire d'inserts profil V Ø18 pour pince à sertir manuelle tê",
+    "Raccord de cuve PEHD S60 + robinet quart de tour",
+    "Adaptateur PEHD pour cuve grillagée S60",
+    "Déboucheur à tambour manuel ou sur perceuse",
+    "Pince multiprise",
+    "Scie cloche diamantée Ø35",
+    "Clé à sangle",
+    "Clé à chaîne",
+    "Sac à outils",
+    "10 Lames de rechange pour outil d'ébavurage"
+   ]
+  }
+ },
+ {
+  "domaine": "cosatto.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05889675390145789953/creative/CR04506353663479906305?region=FR",
+   "debut": "2023-10-02",
+   "fin": "2026-10-27",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR05889675390145789953",
+   "nom": "Cosatto Ltd"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "tapisseriesdeflandres.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07606951165040787457/creative/CR07546961097664757761?region=FR",
+   "debut": "2026-03-17",
+   "fin": "2026-10-27",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR07606951165040787457",
+   "nom": "Dynamexpo"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Accueil - Tapisseries de Flandres",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "veritable-macrame.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01092451594894573569/creative/CR06233850395387494401?region=FR",
+   "debut": "2024-02-01",
+   "fin": "2026-10-28",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR01092451594894573569",
+   "nom": "Broderies Cazé-Ducamp"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Rideaux, brise bise et voilage en macramé brodé.",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "decorations-macrame.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12705722526790057985/creative/CR10474827177927901185?region=FR",
+   "debut": "2026-07-13",
+   "fin": "2026-10-27",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR12705722526790057985",
+   "nom": "EI CHENA FAYCAL"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 86,
+   "types": [
+    [
+     "?",
+     86
+    ]
+   ],
+   "titres": [
+    "Attrape-rêve lune ou étoile, glands bleus dégradés | Azura",
+    "Attrape-rêve macramé lotus et perles de bois | Padma",
+    "Attrape-rêve macramé feuilles, cerceau en bois | Ophélie",
+    "Attrape-rêve macramé fait main, disques ajourés, 60 x 81 cm ",
+    "Étagère d'angle suspendue, corde et bois, 1 à 3 niveaux | Tr",
+    "Attrape-rêve fait main macramé ocre, fleur et glands, 87 cm ",
+    "Étagère suspendue en bois et corde, perles et glands | Cèdre",
+    "Étagère murale en corde et bois, 2 niveaux | Brenna",
+    "Étagère macramé mauvais œil, plateau en bois | Ocelle",
+    "Étagère murale avec filet de rangement pour peluches | Nidel",
+    "Étagère murale 2 niveaux, bois veiné et cordon écru | Ambrin",
+    "Étagère suspendue en corde, 2 niveaux, bois clair | Tavira"
+   ]
+  }
+ },
+ {
+  "domaine": "horlogerie4you.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01537561192040497153/creative/CR18141347374700691457?region=FR",
+   "debut": "2026-06-19",
+   "fin": "2026-10-28",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR01537561192040497153",
+   "nom": "iBizz GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Armbanduhr",
+     145
+    ],
+    [
+     "Wecker",
+     49
+    ],
+    [
+     "Wanduhr",
+     27
+    ],
+    [
+     "Tischuhr",
+     11
+    ],
+    [
+     "Bracelet",
+     11
+    ],
+    [
+     "Schmuck",
+     5
+    ]
+   ],
+   "titres": [
+    "Bering Anniversary 10X31-Anniversary2 Montre Femme Bleue • V",
+    "Seiko PROSPEX SPEEDTIMER HBJ008P1 Montre Homme Bleue • Verre",
+    "Casio Vintage A700WEMS-1BEF Montre Argentée • Cadran Métalli",
+    "Boccia Titanium 3613-02 Montre Homme • Boîtier en Titane • M",
+    "Withings Scanwatch Light HWA11-MODEL 2-ALL Smartwatch • Suiv",
+    "Mondaine Classic A660.30360.81SBM Montre Homme Gris Foncé • ",
+    "Mondaine Doppio MLE.33150.SM Montre Femme Argent • Verre Sap",
+    "Atlanta 9737/7 Smartwatch Noire • Verre Minéral • Tracker Fi",
+    "Atlanta 9737/4 Smartwatch Argent • Verre Minéral • Plus de 1",
+    "Atlanta 9737/17 Smartwatch Or Rosé • Verre Minéral • Tracker",
+    "Atlanta 9736/19 Smartwatch Argent • Bracelet Maille & Bracel",
+    "Atlanta Activité Tracker 9736/18 Montre Femme Dorée • Verre "
+   ]
+  }
+ },
+ {
+  "domaine": "pieces-horlogerie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02298611830475456513/creative/CR15162721953594212353?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR02298611830475456513",
+   "nom": "PHD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Pièces Horlogerie: Pièces détachées pendules, horlogerie, montres",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "thermometre.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11936605896823537665/creative/CR05584320816176168961?region=FR",
+   "debut": "2026-07-21",
+   "fin": "2026-10-27",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR11936605896823537665",
+   "nom": "Anais Sauvaget"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "xn--dshumidificateur-bqb.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16244581145524568065/creative/CR03951355421100343297?region=FR",
+   "debut": "2026-06-26",
+   "fin": "2026-10-27",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR16244581145524568065",
+   "nom": "Qlimatix B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "e-purificateur.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07345719056390946817/creative/CR15890329717509718017?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR07345719056390946817",
+   "nom": "Rosmmel, tratamientos de agua, SL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "ventilateurplafond.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18219245840793337857/creative/CR17537708026398507009?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR18219245840793337857",
+   "nom": "ONLINE LIGHTING SERVICES SL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Ventilateurs de plafond Faro et ventyly | Ventilateur Plafond",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "ventilateurs-plafond.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11009155598137688065/creative/CR10062178909245407233?region=FR",
+   "debut": "2023-12-18",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR11009155598137688065",
+   "nom": "Online B trust Sl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "radiateur-acier.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04802148439112548353/creative/CR02511799713397735425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR04802148439112548353",
+   "nom": "Matisere SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Votre expert en radiateur : sublimez votre intérieur avec notre collection design de radiateur acier et fonte",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "bio-cheminee.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05137651836664152065/creative/CR10624597008276520961?region=FR",
+   "debut": "2023-03-20",
+   "fin": "2026-10-28",
+   "aff_min": 7000000,
+   "aff_max": 8000000,
+   "annonceur": "AR05137651836664152065",
+   "nom": "Biopejs-shop.dk ApS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 169,
+   "types": [
+    [
+     "Extérieur",
+     46
+    ],
+    [
+     "Cheminée au bioéthanol",
+     36
+    ],
+    [
+     "Cheminée bioéthanol",
+     24
+    ],
+    [
+     "Cheminée électrique",
+     21
+    ],
+    [
+     "Cheminée à vapeur",
+     15
+    ],
+    [
+     "Cheminée à vapeur d’eau",
+     14
+    ]
+   ],
+   "titres": [
+    "Brasero au bioéthanol Gin 90 Bar",
+    "Housse de Protection Toutes Saisons Ark 40",
+    "Housse de Protection Toutes Saisons Gin 90 Chat",
+    "Housse de Protection Gin 90 Bar",
+    "Housse de Protection Toutes Saisons Martini 50",
+    "Cheminée à vapeur d'eau Mistero 500 Multicolore",
+    "Cheminée à vapeur d'eau encastrable Incanto 1000 WF multicol",
+    "Cheminée à vapeur d'eau traversante Incanto 2500 ST Multicol",
+    "Cheminée à vapeur d'eau traversante Incanto 2000 ST Multicol",
+    "Cheminée à vapeur d'eau traversante Incanto 1000 ST Multicol",
+    "Brûleur de cheminée à vapeur d’eau Mistero 1000",
+    "Brûleur de cheminée à vapeur d’eau Mistero 2000 Multicolore"
+   ]
+  }
+ },
+ {
+  "domaine": "direct-cheminee.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14798361839011889153/creative/CR01173070003646234625?region=FR",
+   "debut": "2025-04-07",
+   "fin": "2026-10-27",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR14798361839011889153",
+   "nom": "peintures et techniques appliquées"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Direct Cheminée - Fabricant Français de Cheminées à l&#039;Éthanol",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "poubelle-prosper.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02364592458106404865/creative/CR12604581750685827073?region=FR",
+   "debut": "2026-06-05",
+   "fin": "2026-10-27",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR02364592458106404865",
+   "nom": "SOCIETE NOUVELLE ROSSIGNOL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Prosper · La Poubelle Française",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "poubellesenligne.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09878891119759065089/creative/CR14524387120740564993?region=FR",
+   "debut": "2026-03-19",
+   "fin": "2026-10-28",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR09878891119759065089",
+   "nom": "One Pro Distribution SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 49,
+   "types": [
+    [
+     "?",
+     43
+    ],
+    [
+     "Essuyage & Papier Hygiénique",
+     6
+    ]
+   ],
+   "titres": [
+    "Papier toilette Mini Jumbo - Lot de 12",
+    "Essuie-mains pliage Z - Blanc - 2 plis - 3 000 feuilles",
+    "Papier toilette Maxi Jumbo - Lot de 6",
+    "Bobine d'essuyage - Bleu - 2 plis - 150 m - Lot de 6",
+    "Essuie-mains pliage C - Pure ouate - 2 plis - Blanc - Lot de",
+    "Bobine d'essuyage professionnelle - Lot de 6",
+    "Gant en PVC - Rouge",
+    "Bac Roulant 240L - Orange, Rouge, Bleu, Marron",
+    "Sacs poubelle transparents 455 mm x 725 mm x 975 mm - Lot de",
+    "Sacs poubelle noirs extra résistants - 80 litres - Lot de 10",
+    "Sacs pour poubelles noires à roulettes 30\" x 46\" x 53\" - Paq",
+    "Sacs poubelle compostables pour petits bacs à déchets - 10 l"
+   ]
+  }
+ },
+ {
+  "domaine": "ma-belle-poubelle.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08853457301198077953/creative/CR11801118756879466497?region=FR",
+   "debut": "2025-12-12",
+   "fin": "2026-10-28",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR08853457301198077953",
+   "nom": "SAS Mon Beau Produit"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 122,
+   "types": [
+    [
+     "Poubelle Design",
+     13
+    ],
+    [
+     "Mini Poubelle",
+     13
+    ],
+    [
+     "Poubelle en Bois",
+     12
+    ],
+    [
+     "Poubelle",
+     11
+    ],
+    [
+     "Composteur",
+     9
+    ],
+    [
+     "Poubelle de Cuisine",
+     9
+    ]
+   ],
+   "titres": [
+    "Poubelle murale 10L à bouton-poussoir design rectangulaire a",
+    "Poubelle 10L à capteur de mouvement murale et étanche",
+    "Composteur de jardin rotatif à double chambre 130L",
+    "Poubelle de compostage extérieure sans odeur 300L",
+    "Composteur poubelle extérieur à grande capacité modulable 10",
+    "Composteur poubelle extérieure réutilisable pour déchets ver",
+    "Composteur de jardin de 300L avec couvercle et trappe",
+    "Poubelle design à pédale en inox 6L",
+    "Poubelle rectangulaire en bois au design japonais",
+    "Poubelle intelligente ronde à ouverture automatique 14L",
+    "Poubelle de cuisine haute à couvercle coulissant",
+    "Poubelle en bois design rectangulaire finition frêne"
+   ]
+  }
+ },
+ {
+  "domaine": "cablereseau.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13646546649261015041/creative/CR01502964173909262337?region=FR",
+   "debut": "2025-04-15",
+   "fin": "2026-10-27",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR13646546649261015041",
+   "nom": "DS Internet Trading B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Câble Réseau RJ45 &amp; Câble Ethernet – Achat direct | Cablereseau.fr",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "ciseauxtech.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14163700362837491713/creative/CR08761420352522813441?region=FR",
+   "debut": "2025-02-17",
+   "fin": "2026-10-27",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR14163700362837491713",
+   "nom": "Scissor Tech Australia"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 92,
+   "types": [
+    [
+     "?",
+     54
+    ],
+    [
+     "Matsui",
+     29
+    ],
+    [
+     "Yasaka",
+     4
+    ],
+    [
+     "Hair Scissors Holster",
+     3
+    ],
+    [
+     "Hair Scissor Holster",
+     1
+    ],
+    [
+     "Kamisori Shears",
+     1
+    ]
+   ],
+   "titres": [
+    "The Buccaneer Brown",
+    "Ensemble Duo Rotatif Offset - Matsui Ergo - Silver",
+    "Trio Anneau Rotatif Offset - Matsui Ergo - Silver",
+    "Sacoche de Coiffeur - Cuir Rose Pêche",
+    "Sacoche de Coiffeur - Cuir Noire Matte",
+    "Sacoche de Coiffeur - Cuir Anthracite",
+    "Sacoche de Coiffeur - Cuir Taupe",
+    "Brosse Rectangulaire Céramique - Gold",
+    "Ciseaux Anneau Rotatif Sculpteurs 40 Dents Offset - Matsui E",
+    "Ciseaux Offset - Matsui Elegance - Swarovski Bleu",
+    "Ciseaux Offset 7\" - Matsui Samurai - Noir Mat",
+    "Ciseaux Offset 7\" - Matsui Samurai - Silver"
+   ]
+  }
+ },
+ {
+  "domaine": "balaischarbon.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02504037058226421761/creative/CR02684084732974596097?region=FR",
+   "debut": "2024-04-23",
+   "fin": "2026-10-27",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR02504037058226421761",
+   "nom": "The Knights of Buildalot"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "balayeuse-balaitou.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11458607639148101633/creative/CR01530888943166291969?region=FR",
+   "debut": "2026-04-22",
+   "fin": "2026-10-28",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR11458607639148101633",
+   "nom": "BALAITOU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Balai pousseur et balayeuse professionnelle | Fabricant français Balaitou - balayeuse balaitou",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "jolimug.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08361971403104190465/creative/CR15201156464874881025?region=FR",
+   "debut": "2024-11-14",
+   "fin": "2026-10-28",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR08361971403104190465",
+   "nom": "SAS ENJA - JOLIMUG"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Cadeau Collection de Mugs Personnalisés pour toutes occasions",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lustensile.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16343544012432474113/creative/CR04805321767109263361?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR16343544012432474113",
+   "nom": "Lustensile"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Ustensiles de cuisine made in France - Lustensile",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lacasserolerie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04529120735360188417/creative/CR14706385183087525889?region=FR",
+   "debut": "2024-01-04",
+   "fin": "2026-10-28",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR04529120735360188417",
+   "nom": "LA CASSEROLERIE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Magasin ustensiles de cuisine, pâtisserie et art de la table - Boutique en ligne. | La Casserolerie",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "tipi-cabane.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03969216643896180737/creative/CR05533318113895907329?region=FR",
+   "debut": "2026-01-25",
+   "fin": "2026-10-28",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR03969216643896180737",
+   "nom": "ARCANESEO LLP"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 15,
+   "types": [
+    [
+     "Motif",
+     8
+    ],
+    [
+     "Bohème",
+     3
+    ],
+    [
+     "Couleur unie",
+     3
+    ],
+    [
+     "Suspendue",
+     1
+    ]
+   ],
+   "titres": [
+    "Tipi Renard & Ours",
+    "Tipi Animaux",
+    "Tipi Étoiles",
+    "Tipi Bicolore",
+    "Tipi Noel",
+    "Tipi Vert",
+    "Tipi Anthracite",
+    "Tipi Nature",
+    "Tipi Original",
+    "Tipi Rose",
+    "Tipi Beige",
+    "Tipi Bleu"
+   ]
+  }
+ },
+ {
+  "domaine": "monlitcabane.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01700513445251645441/creative/CR00707008722806767617?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01700513445251645441",
+   "nom": "MON LIT CABANE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lacabanedesminis.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16425781933092372481/creative/CR02271254718456004609?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-28",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR16425781933092372481",
+   "nom": "ERWAN PACI"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 110,
+   "types": [
+    [
+     "?",
+     110
+    ]
+   ],
+   "titres": [
+    "Lunii - Coque de protection jaune Ma Fabrique à Histoires",
+    "Amulette - KIT CP-CE1 Si j'étais la maîtresse",
+    "Lunii – Ma Fabrique à Histoires",
+    "Milinane - Lot De 2 Langes GASPARD",
+    "Zakuw - Tétine grignoteuse",
+    "Elhée - Biberon anti-colique",
+    "Minois Paris - Baume Magique 50ml",
+    "Minois Paris - Lait Corps 500ml",
+    "Minois Paris - Crème Douce 100ml",
+    "Minois Paris - Pommade Fesses 50ml",
+    "Minois Paris - Eau Nettoyante Hydratante 250ml",
+    "Ouate - Ma Chantilly lavante® 250ml"
+   ]
+  }
+ },
+ {
+  "domaine": "leportailalu.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09325363216483614721/creative/CR00177006459945484289?region=FR",
+   "debut": "2023-05-01",
+   "fin": "2026-10-28",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR09325363216483614721",
+   "nom": "ALUMINIUM BERTHON SINTES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Portail Alu sur Mesure Couleur Au Choix 100% Français - Le portail alu",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "misterportail.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01470397000271790081/creative/CR16660603111018070017?region=FR",
+   "debut": "2026-02-03",
+   "fin": "2026-10-27",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR01470397000271790081",
+   "nom": "GMS ALU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "directportails.net",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11535981681143971841/creative/CR00138350594640314369?region=FR",
+   "debut": "2026-03-17",
+   "fin": "2026-10-27",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR11535981681143971841",
+   "nom": "DISTRICLOS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Portail fer, fabricant de portails en fer et de clôtures jardin",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "portail-cloture.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17318165412944281601/creative/CR18315724825034752001?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR17318165412944281601",
+   "nom": "Creative Commerce Partners"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Portail Clôture - Spécialiste des portails, clôtures et occultations",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "portails-jamwood.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11917461681397039105/creative/CR16984726631941668865?region=FR",
+   "debut": "2026-04-29",
+   "fin": "2026-10-28",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR11917461681397039105",
+   "nom": "SARL JAMWOOD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Jamwood Concepteur portails et portillons français",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "cote-cloture.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17966200661364178945/creative/CR11253130631271415809?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 4000000,
+   "aff_max": 4500000,
+   "annonceur": "AR17966200661364178945",
+   "nom": "Côté Clôture"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Côté Clôture | Grillage Rigide, Brise-Vue &amp; Portails",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "easycloture.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05629823683984883713/creative/CR01258703233392574465?region=FR",
+   "debut": "2025-08-20",
+   "fin": "2026-10-27",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR05629823683984883713",
+   "nom": "Côté Clôture"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Grillage, clôture et portail en ligne | Easycloture",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "greencloture.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17186422891776835585/creative/CR17417623884718407681?region=FR",
+   "debut": "2025-01-17",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR17186422891776835585",
+   "nom": "Coprometal SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Clôture, grillage rigide, portails et kits clôtures prêts à poser",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "clotureverre.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07650003298740600833/creative/CR03604397457439457281?region=FR",
+   "debut": "2025-02-07",
+   "fin": "2026-10-27",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR07650003298740600833",
+   "nom": "BRUGNIER"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Garde-corps verre sur-mesure à prix abordable",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "grillageprotect24.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00536994675777601537/creative/CR17384670301463248897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR00536994675777601537",
+   "nom": "SafetyFence Solutions GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Grillageprotect24",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "clotures-grillages.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05217359566320173057/creative/CR10707925730370519041?region=FR",
+   "debut": "2024-06-26",
+   "fin": "2026-10-27",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR05217359566320173057",
+   "nom": "GALAXY CLOTURES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Grillage Clôture [Prix] Grand Choix Pas Cher & Haute Qualité - BODEOR",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "ciseauxpremium.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07779043185967235073/creative/CR09306526658154463233?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR07779043185967235073",
+   "nom": "Ciseaux Premium"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Ciseaux de coupe",
+     134
+    ],
+    [
+     "?",
+     60
+    ],
+    [
+     "kit de ciseaux",
+     16
+    ],
+    [
+     "Ciseaux sculpteurs",
+     16
+    ],
+    [
+     "Tondeuse",
+     14
+    ],
+    [
+     "Ciseaux pour gaucher",
+     10
+    ]
+   ],
+   "titres": [
+    "Ciseaux Yogi Svelte",
+    "Ciseaux Yogi Cosmic",
+    "Ciseaux Yogi Infinite",
+    "Kit ciseaux Yogi Vortex + Azure Silver",
+    "Ciseaux Yogi Azure Silver",
+    "Ciseaux Yogi Vortex Silver",
+    "Differentiel #8494",
+    "Ciseaux Osaka GF",
+    "Ciseaux sculpteur Osaka CHX",
+    "Ciseaux Osaka Dome",
+    "Pack Barber Elite Full Black - Tondeuses JRL Onyx / Yogi Vor",
+    "Tondeuse JRL Fresh Fade Silver"
+   ]
+  }
+ },
+ {
+  "domaine": "nacelle-ciseaux.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09549472634303938561/creative/CR07789130775655350273?region=FR",
+   "debut": "2025-07-01",
+   "fin": "2026-10-28",
+   "aff_min": 800000,
+   "aff_max": 900000,
+   "annonceur": "AR09549472634303938561",
+   "nom": "Pierre Aurillac"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Nacelle ciseaux MNG SORARE | Achat - Location plateforme élévatrice électrique | Prix fabricant - fournisseur",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "boutique-oiseaux.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16348501847801069569/creative/CR07380971684100046849?region=FR",
+   "debut": "2025-01-21",
+   "fin": "2026-10-28",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR16348501847801069569",
+   "nom": "ADMA ANIMAUX SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Fabricant volières, chatterie, enclos reptile en aluminium sur mesure 100% français - Qualitybird - la boutique de vos oiseaux",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "bogazon.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14262896583908524033/creative/CR14643861763611688961?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR14262896583908524033",
+   "nom": "SAS BOGAZON"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "BoGazon® : gazon en rouleau naturel et gazon synthétique",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "bonsaishop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16678239896002887681/creative/CR02976094104821170177?region=FR",
+   "debut": "2026-07-07",
+   "fin": "2026-10-28",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR16678239896002887681",
+   "nom": "Bonsai Empire"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "?",
+     249
+    ],
+    [
+     "Cartes-cadeaux",
+     1
+    ]
+   ],
+   "titres": [
+    "Pot à bonsaï non émaillé ovale 31 cm",
+    "Pot à bonsaï blanc rond 13 cm",
+    "Pot à bonsaï blanc rond 13 cm",
+    "Pot à bonsaï semi-cascade rond vert 16 cm",
+    "Pot à bonsaï bleu foncé chrysanthèmes 12 cm",
+    "Pot à bonsaï vert chrysanthèmes 12 cm",
+    "Pot à bonsaï vert rectangulaire 19 cm",
+    "Pot à bonsaï vert rectangulaire 25 cm",
+    "Pot à bonsaï vert rectangulaire 36 cm",
+    "Pot à bonsaï vert rectangulaire 25 cm",
+    "Bonsai pot ongeglazuurd cascade 9cm",
+    "Bonsai pot ongeglazuurd bloem 10cm"
+   ]
+  }
+ },
+ {
+  "domaine": "bonsaiwonder.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05065246418994724865/creative/CR11819869140984791041?region=FR",
+   "debut": "2025-09-19",
+   "fin": "2026-10-28",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR05065246418994724865",
+   "nom": "jordidenhartogsales"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 128,
+   "types": [
+    [
+     "?",
+     13
+    ],
+    [
+     "Arbres & Plantes > Arbres bonsai > bonsai d'intérieur",
+     13
+    ],
+    [
+     "Arbres & Plantes > Arbres bonsai > bonsai d’intérieur",
+     12
+    ],
+    [
+     "Arbres & Plantes > Arbres bonsai > bonsai japonais",
+     12
+    ],
+    [
+     "Arbres et plantes > Arbres bonsai > bonsai d'intérieur",
+     9
+    ],
+    [
+     "Arbres & Plantes > Bonsaïs > Pots & plateaux pour bonsaï",
+     7
+    ]
+   ],
+   "titres": [
+    "Carmona katachi (Édition Halloween)",
+    "Bonsaï Zelkova n°49",
+    "Bonsaï Ligustrum n°50",
+    "Bonsaï Ligustrum n°47",
+    "Bonsaï Sesbania n°48",
+    "Bonsaï Sesbania n°46",
+    "Zanthoxylum (Édition limitée)",
+    "Terreau pour bonsaï avec sable Fuji",
+    "Substrat Kiryu",
+    "Zanthoxylum Katachi",
+    "Carmona Ōkii",
+    "Set de ciseaux et pinces"
+   ]
+  }
+ },
+ {
+  "domaine": "artsauna.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01414466235336228865/creative/CR03135639839081234433?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-28",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR01414466235336228865",
+   "nom": "Juskys Gruppe GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 64,
+   "types": [
+    [
+     "Cabine de sauna infrarouge",
+     16
+    ],
+    [
+     "Sauna extérieur",
+     10
+    ],
+    [
+     "Infrarotkabine",
+     9
+    ],
+    [
+     "Indoor Sauna",
+     9
+    ],
+    [
+     "Sauna intérieur",
+     5
+    ],
+    [
+     "Cabine infrarouge",
+     4
+    ]
+   ],
+   "titres": [
+    "Spa extérieur Oasis Max 5 places | 34 jets de massage | LED ",
+    "Spa extérieur Oasis Max 5 places avec escalier | 34 jets | L",
+    "Sauna extérieur Visby 300",
+    "Sauna extérieur Visby 180",
+    "Sauna infrarouge Trondheim 90",
+    "Sauna infrarouge Trondheim 120 noir",
+    "Sauna infrarouge Trondheim 120",
+    "Sauna infrarouge Trondheim 90 noir",
+    "Sauna finlandais Vantaa 160 noir",
+    "Sauna finlandais Vantaa 180",
+    "Sauna finlandais Vantaa 200",
+    "Sauna finlandais Vantaa 180 noir"
+   ]
+  }
+ },
+ {
+  "domaine": "poulailler-direct.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01157355353965330433/creative/CR04722678075119108097?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01157355353965330433",
+   "nom": "WEERIDE EUROPE SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Poulailler Direct - Le spécialiste du poulailler en bois",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "france-poulailler.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15675742104745672705/creative/CR01770244936541667329?region=FR",
+   "debut": "2025-02-10",
+   "fin": "2026-10-27",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR15675742104745672705",
+   "nom": "EMBALBOIS SERVICES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "France Poulailler : Poulaillers en Bois de qualité 100% Français",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "chemin-des-poulaillers.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01157355353965330433/creative/CR04002447381390950401?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01157355353965330433",
+   "nom": "WEERIDE EUROPE SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Poulailler : Chemin des poulaillers - Vendeur de poulailler en kit",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coteruche.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14629810932721647617/creative/CR16672714506475929601?region=FR",
+   "debut": "2026-01-20",
+   "fin": "2026-10-28",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR14629810932721647617",
+   "nom": "Cote ruche"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Côté ruche",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "esaunashop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06735781026880028673/creative/CR09506560379099021313?region=FR",
+   "debut": "2025-05-29",
+   "fin": "2026-10-27",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR06735781026880028673",
+   "nom": "UAB Poilsio Sprendimai"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Poêles, équipements et accessoires de sauna | eSaunaShop",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "sacsvoyage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12602280266690461697/creative/CR01979511239444791297?region=FR",
+   "debut": "2025-12-09",
+   "fin": "2026-10-28",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR12602280266690461697",
+   "nom": "Vanessa Magalie DARDEL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Accueil - SacsVoyage",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "brodart-sacs.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00754496844758777857/creative/CR08842042034039554049?region=FR",
+   "debut": "2026-04-14",
+   "fin": "2026-10-28",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR00754496844758777857",
+   "nom": "Brodart Packaging"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "monbeauberet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09515351043282567169/creative/CR08137682026154164225?region=FR",
+   "debut": "2023-03-20",
+   "fin": "2026-10-28",
+   "aff_min": 9000000,
+   "aff_max": 10000000,
+   "annonceur": "AR09515351043282567169",
+   "nom": "LLL Assets LTD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Mon Beau Béret : Bérets tendances",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "bretelles-shop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06260326394866171905/creative/CR00493102961870766081?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR06260326394866171905",
+   "nom": "E.L.Cravatte"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Commandez vos bretelles homme chez Bretelles-Shop.fr",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lesbretellesdeleon.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15470853215330762753/creative/CR14043088988152004609?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR15470853215330762753",
+   "nom": "E comme B"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Les Bretelles de Léon : Fabrication française",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "mon-pendentif.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02705879527338278913/creative/CR08915586468445945857?region=FR",
+   "debut": "2023-09-28",
+   "fin": "2026-10-27",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR02705879527338278913",
+   "nom": "Wide International LLC"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Mon Pendentif &bull; Grand choix de pendentifs",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "i-perles.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00430151935450939393/creative/CR10852220551158562817?region=FR",
+   "debut": "2024-02-28",
+   "fin": "2026-10-27",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR00430151935450939393",
+   "nom": "LMDC"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "?",
+     228
+    ],
+    [
+     "Perles D'eau Douce",
+     9
+    ],
+    [
+     "Cristal SWAROVSKI",
+     9
+    ],
+    [
+     "Apprets Bijoux et Accessoires",
+     1
+    ],
+    [
+     "Breloques et pendentifs",
+     1
+    ],
+    [
+     "Breloques & Pendentifs",
+     1
+    ]
+   ],
+   "titres": [
+    "Perles d'eau douce grain de riz white cream - 4mm - Trou: 0.",
+    "Crystal4You 6438 pendentif oval Light Amethyst 9mm (2)",
+    "Crystal4You 6438 pendentif oval Golden Shadow 9mm (2)",
+    "Crystal4You 6432 pendentif COEUR Siam 10mm (1)",
+    "Crystal4You 6432 pendentif coeur Light Colorado Topaz 8mm (2",
+    "Crystal4You 6432 pendentif COEUR Siam 8mm (2)",
+    "Crystal4You 6438 pendentif oval Crystal 9mm (2)",
+    "Perle d'eau douce bouton rondelle Tahitien irisé 8x5mm (1 fi",
+    "Perles d'eau douce rondes potatoe beige poudré 4.5-5mm sur f",
+    "Perle d'eau douce ronde potatoe rose soie 3.5-4mm (1 fil-37c",
+    "Perle d'eau douce ronde potatoe tahitien gris irisé 4mm (1 f",
+    "Coquilles1 en métal doré 8mm pour perles - Trou 1.2mm (2)"
+   ]
+  }
+ },
+ {
+  "domaine": "gemperles.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00068497993862479873/creative/CR00549365178022494209?region=FR",
+   "debut": "2024-06-17",
+   "fin": "2026-10-27",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR00068497993862479873",
+   "nom": "GEMPERLES LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "mes-boucles.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15947082968682463233/creative/CR06186985430240460801?region=FR",
+   "debut": "2024-07-21",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR15947082968682463233",
+   "nom": "RDB Agency"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "?",
+     250
+    ]
+   ],
+   "titres": [
+    "Boucles D'oreilles Cheval Argenté",
+    "Boucles D'oreilles Femme Attrape Rêve",
+    "Boucles D'oreilles Doré Attrape Rêve",
+    "Boucles D'oreilles Femme Cheval",
+    "Boucles D'oreilles Cheval Or",
+    "Boucles D'oreilles Fille Cheval",
+    "Boucles D'oreilles Tête de Cheval",
+    "Boucles D'oreilles Pendantes Cheval",
+    "Boucles d'oreilles Brillantes Fer à Cheval",
+    "Boucles D'oreilles Fer à Cheval",
+    "Boucles D'oreilles Nid D'abeille",
+    "Boucles D'oreilles Géométriques Abeille"
+   ]
+  }
+ },
+ {
+  "domaine": "labelleboucle.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10099656931309256705/creative/CR01495930615206248449?region=FR",
+   "debut": "2024-08-14",
+   "fin": "2026-10-27",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR10099656931309256705",
+   "nom": "La Belle Boucle"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 243,
+   "types": [
+    [
+     "Shampoings",
+     51
+    ],
+    [
+     "Masques capillaires",
+     29
+    ],
+    [
+     "Trousses et Coffrets",
+     26
+    ],
+    [
+     "Crèmes coiffantes",
+     22
+    ],
+    [
+     "Gelées coiffantes",
+     19
+    ],
+    [
+     "Après-shampoings",
+     16
+    ]
+   ],
+   "titres": [
+    "Après-Shampoing Cream Conditioner - 100 ml",
+    "Baume Overnight Repair",
+    "Pochon Hydration",
+    "Trousse Routine Boucles",
+    "Trousse Découverte Routine",
+    "Trousse de Voyage Cheveux Frisés",
+    "Trousse de Voyage Nomade Cheveux Ondulés/Bouclés",
+    "Brume Parfumée Cheveux & Corps",
+    "Shampoing Activateur de Boucles Acticurl",
+    "Gel Activateur de Boucles Acticurl",
+    "Masque Conditionneur Acticurl",
+    "Crème Fouettée Acticurl"
+   ]
+  }
+ },
+ {
+  "domaine": "ma-boucle-doreille.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08121585279002738689/creative/CR01605131541686517761?region=FR",
+   "debut": "2026-03-27",
+   "fin": "2026-10-28",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR08121585279002738689",
+   "nom": "Colledani Léa"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Boucle D'Oreille Chaine",
+     31
+    ],
+    [
+     "Boucle D'oreille Cartilage",
+     30
+    ],
+    [
+     "Boucle D'Oreille 3 Trous",
+     22
+    ],
+    [
+     "Boucle D'oreille 3 Trous",
+     21
+    ],
+    [
+     "Boucle D'oreille Cœur",
+     19
+    ],
+    [
+     "Monoboucle D'oreille",
+     18
+    ]
+   ],
+   "titres": [
+    "Boucle D’oreille Créole Originale Trois Pierres En Dégradé -",
+    "Boucle D’oreille Chaine Créole Cascade Trois Rangs - Acier I",
+    "Boucles D’oreilles Pendantes Originales Chaînes En V Et Perl",
+    "Boucle d’Oreille Anneau Femme Pampille Ronde Facettée - Acie",
+    "Boucle D’oreille Effet 3 Trous Créoles Chaîne Et Barrette Pa",
+    "Boucle d’Oreille Effet 3 Trous Pampilles Rondes Brillantes -",
+    "Boucle d’Oreille Effet 3 Trous 3 Créoles À Pampilles - Acier",
+    "Boucle D’oreille Effet 3 Créoles Pampilles Étoile Et Boule -",
+    "Boucle D’oreille Chaine 2 Trous Dorée À Cinq Pierres",
+    "Boucle D’oreille Chaine 2 Trous Argentée Guirlande De Pierre",
+    "Boucle D’oreille Anneau Femme Bombée Argentée À Étoiles",
+    "Boucle D’oreille Anneau Femme Bombée Semée D’étoiles"
+   ]
+  }
+ },
+ {
+  "domaine": "coconberceau.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18425939947912429569/creative/CR12510010487838081025?region=FR",
+   "debut": "2026-02-03",
+   "fin": "2026-10-28",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR18425939947912429569",
+   "nom": "Arend Tom"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 76,
+   "types": [
+    [
+     "Boutique (connexion Shopify)",
+     76
+    ]
+   ],
+   "titres": [
+    "Gigoteuse Chaude",
+    "Gigoteuse 6-12 mois",
+    "Gigoteuse Bébé Hiver",
+    "Turbulette Gigoteuse",
+    "Gigoteuse été bébé",
+    "Gigoteuse Hivernale",
+    "Gigoteuse Avec Pied",
+    "Gigoteuse Adulte",
+    "Gigoteuse Nouveau Né",
+    "Gigoteuse Animaux",
+    "Gigoteuse Fille",
+    "Gigoteuse Ouatinée"
+   ]
+  }
+ },
+ {
+  "domaine": "berceaumagique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14173140013759332353/creative/CR13572852243186581505?region=FR",
+   "debut": "2025-03-18",
+   "fin": "2026-10-27",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR14173140013759332353",
+   "nom": "Megara SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Berceau magique : Cadeaux bébé, puériculture et liste de naissance",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "tipichou.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09108926946716155905/creative/CR05977530475193827329?region=FR",
+   "debut": "2025-05-24",
+   "fin": "2026-10-28",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR09108926946716155905",
+   "nom": "MAISON VALMAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 8,
+   "types": [
+    [
+     "Lit enfant Montessori",
+     1
+    ],
+    [
+     "?",
+     1
+    ],
+    [
+     "Affiche Personnalisé",
+     1
+    ],
+    [
+     "Carte Cadeau",
+     1
+    ],
+    [
+     "Livre de Naissance",
+     1
+    ],
+    [
+     "Coffret d'éveil",
+     1
+    ]
+   ],
+   "titres": [
+    "Le Lit Cocon — Lit au sol enfant en mousse",
+    "Faux livres décoration d'intérieur en lin – Lot de 2 boîtes ",
+    "Affiche de naissance personnalisée (Digitale)",
+    "E-Carte Cadeau",
+    "Livre de naissance bébé",
+    "Mon premier coffret d’éveil",
+    "Affiche mes premières fois à tamponner",
+    "Le Canapé du Bonheur"
+   ]
+  }
+ },
+ {
+  "domaine": "doudoumalin.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15784752343267934209/creative/CR13269920829635821569?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR15784752343267934209",
+   "nom": "Doudou Malin"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "monamidoudou.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17630493519153987585/creative/CR02268151278167130113?region=FR",
+   "debut": "2026-06-04",
+   "fin": "2026-10-26",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR17630493519153987585",
+   "nom": "Fortuna Callida OÜ"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "PELUCHE",
+     52
+    ],
+    [
+     "Doudou",
+     42
+    ],
+    [
+     "JOUET D'EVEIL",
+     35
+    ],
+    [
+     "Veilleuse",
+     22
+    ],
+    [
+     "ATTACHE TETINE",
+     13
+    ],
+    [
+     "ANNEAU DE DENTITION",
+     9
+    ]
+   ],
+   "titres": [
+    "Peluche pingouin à bonnet et écharpe - BARNABÉ",
+    "Veilleuse licorne en silicone - ISALINE",
+    "Veilleuse pingouin bébé en silicone - BALTHAZAR",
+    "Crabe qui marche musical",
+    "Veilleuse murale bébé en bois - APOLLINE",
+    "Bruit blanc bébé nomade",
+    "Veilleuse bruit blanc bébé - ALBANE",
+    "Nid d'ange bébé pour siège auto",
+    "Nid d'ange bébé en flanelle à capuche",
+    "Boîtes souvenir naissance en bois",
+    "Pochette à couches bébé en coton",
+    "Trousse de toilette bébé brodée"
+   ]
+  }
+ },
+ {
+  "domaine": "doudouplanet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10340477293784203265/creative/CR15125752953874415617?region=FR",
+   "debut": "2025-06-24",
+   "fin": "2026-10-27",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR10340477293784203265",
+   "nom": "Hypatie"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "DOUDOUPLANET, Livraison Gratuite 24/48h, doudous, peluches, éveil, decobb, décoration chambre, poussettes, grandes peluches, puériculture",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "joliedoudoune.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10171459765067055105/creative/CR14487224770183036929?region=FR",
+   "debut": "2025-06-27",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR10171459765067055105",
+   "nom": "LLL Assets LTD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Jolie Doudoune : Collection Homme, Femme et Enfant !",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "doudouetcompagnie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18181413810345082881/creative/CR08305003214588084225?region=FR",
+   "debut": "2025-07-21",
+   "fin": "2026-10-28",
+   "aff_min": 9000000,
+   "aff_max": 10000000,
+   "annonceur": "AR18181413810345082881",
+   "nom": "D & C"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Bienvenue sur le site officiel de Doudou et Compagnie",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lamaisondudeguisement.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02705001550123630593/creative/CR07323167677768269825?region=FR",
+   "debut": "2025-03-14",
+   "fin": "2026-10-28",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR02705001550123630593",
+   "nom": "La Maison Du Deguisement"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "?",
+     250
+    ]
+   ],
+   "titres": [
+    "Gants Diablesse Diamants Noir Avec Griffe / Gants Gothique H",
+    "Boucles d’oreilles à Franges Argent / Boucles d’Oreilles Lon",
+    "Boucles d’oreilles à Franges Or / Boucles d’Oreilles Longues",
+    "Lentilles Sclera Eclipse / Paire Lentilles Sclera Mini Oeil ",
+    "Déguisement Combinaison Noir Adulte / Costume Maillot Noire ",
+    "Déguisement Teletubbies Dipsy Adulte / Costume Teletubbies V",
+    "Déguisement Teletubbies Po Adulte / Costume Teletubbies Roug",
+    "Déguisement Teletubbies Tinky Winky Adulte / Costume Teletub",
+    "Corset Rose Luxe / Costume Bustier Rose Adulte / Corset Bust",
+    "Echarpe Harry Potter Gryffindor Luxe / Echarpe Luxe Gryffond",
+    "Déguisement Shuri Black Panther Avengers Adulte / Costume Sh",
+    "Déguisement Set Cowboy Adulte / Kit Western / Gilet Motif Va"
+   ]
+  }
+ },
+ {
+  "domaine": "my-velo.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03981645583466102785/creative/CR02657543140755374081?region=FR",
+   "debut": "2024-01-02",
+   "fin": "2026-10-27",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR03981645583466102785",
+   "nom": "My Velo"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "My Velo : La meilleure offre de vélos électriques et musculaires",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "kelvelo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07875710478754775041/creative/CR13401241052438855681?region=FR",
+   "debut": "2025-11-14",
+   "fin": "2026-10-28",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR07875710478754775041",
+   "nom": "KELVELO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Kelvélo : votre vélo électrique ou musculaire au meilleur prix | Kelvélo",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "la-trottinette.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12742082508737216513/creative/CR00348440096745193473?region=FR",
+   "debut": "2025-07-18",
+   "fin": "2026-10-28",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR12742082508737216513",
+   "nom": "LB82"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "&#9655; Trottinette : Spcialiste depuis 2009 de la trottinette en France",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "trottinetteshop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16698446883906912257/creative/CR11726586419865452545?region=FR",
+   "debut": "2024-05-23",
+   "fin": "2026-10-27",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR16698446883906912257",
+   "nom": "Etrias Holding B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "gants-epi.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05060506974123196417/creative/CR12368064369915854849?region=FR",
+   "debut": "2024-09-16",
+   "fin": "2026-10-27",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR05060506974123196417",
+   "nom": "ANDRE MEDICAL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Gants médicaux : Gants Latex, Nitrile, Vinyle &amp; produits Anios",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "gantsdiscount.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07899219119688384513/creative/CR01255533573297930241?region=FR",
+   "debut": "2026-03-18",
+   "fin": "2026-10-27",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR07899219119688384513",
+   "nom": "Promodentaire"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Gants Discount - Spécialiste du gants à usage unique",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "perlesandco.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10443545926088785921/creative/CR14030053289962242049?region=FR",
+   "debut": "2026-03-19",
+   "fin": "2026-10-27",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR10443545926088785921",
+   "nom": "Internet & Ecommerce"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Perles&Co Tout le matériel pour créer vos bijoux fantaisie & Tutos DIY",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "franceperles.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05513933921466712065/creative/CR03994584773740724225?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR05513933921466712065",
+   "nom": "FRANCE PERLES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "perlesdivines.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15840015842084388865/creative/CR17736112683427561473?region=FR",
+   "debut": "2024-10-02",
+   "fin": "2026-10-28",
+   "aff_min": 7000000,
+   "aff_max": 8000000,
+   "annonceur": "AR15840015842084388865",
+   "nom": "Lemery Limited"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 115,
+   "types": [
+    [
+     "?",
+     115
+    ]
+   ],
+   "titres": [
+    "Bracelet Croix Homme Cuir Noir – Fermoir Magnétique Acier",
+    "Bracelet Croix Doré Chaîne – Médaille Religieuse",
+    "Bracelet Croix Religieux Céramique – Croix et Symboles Catho",
+    "Bracelet Pierre Naturelle Croix – Bracelet Perles",
+    "Bracelet Croix Ajustable – Manchette Classique",
+    "Bracelet Croix Acier Inoxydable Doré – Perles & Médaille Vie",
+    "Carte Cadeau - Perles Divines",
+    "Collier Croix Homme Multicouches en Métal Gris - Style Moder",
+    "Collier Croix Homme Argentée avec Christ - Détail Sculpté",
+    "Collier Croix Femme avec Strass Étincelants et Détail de Cou",
+    "Collier Croix Homme Dorée avec Christ - Intemporalité et Spi",
+    "Collier Croix Femme Dorée avec Strass et Cœur Central"
+   ]
+  }
+ },
+ {
+  "domaine": "perles-tahiti.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13412187085830356993/creative/CR10445229725067509761?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR13412187085830356993",
+   "nom": "MR GALDES XAVIER JEAN CLAUDE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Perle de tahiti - Bijouterie en ligne - Bijoux - Moea Perles",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "pechepromo.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05446516412526886913/creative/CR02293865075569590273?region=FR",
+   "debut": "2026-03-13",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR05446516412526886913",
+   "nom": "Tackle Group Europe B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Pechepromo - #1 Promotions Peche",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "delphinpeche.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05872967692486443009/creative/CR09768125021296787457?region=FR",
+   "debut": "2025-04-16",
+   "fin": "2026-10-28",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR05872967692486443009",
+   "nom": "Kelkoo SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Delphin, Delphinpeche.fr",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "trionixpeche.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00595753075382157313/creative/CR03240813976023465985?region=FR",
+   "debut": "2025-01-11",
+   "fin": "2026-10-28",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR00595753075382157313",
+   "nom": "SUPERLIION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Trionix - N°1 des kayaks de pêche modulables",
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "alciumpeche.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04458698905386745857/creative/CR13316096297913024513?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 9000000,
+   "aff_max": 10000000,
+   "annonceur": "AR04458698905386745857",
+   "nom": "SARL FRANELT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Alcium Pêche — Moules à plombs et fabrication de leurres",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "pacificpeche.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01885321730470182913/creative/CR12683432531287080961?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01885321730470182913",
+   "nom": "AFL Pêche"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Pacificpeche.com – Vente d&#x27;articles et de matériel de pêche",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "ms-petanque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05848189304601313281/creative/CR09321555796695187457?region=FR",
+   "debut": "2025-09-10",
+   "fin": "2026-10-27",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR05848189304601313281",
+   "nom": "VSM PLOT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "MS Pétanque - Boules &amp; Accessoires Fabriqués en France",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lbcpetanque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12993096495052881921/creative/CR00242000731157037057?region=FR",
+   "debut": "2026-04-11",
+   "fin": "2026-10-27",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR12993096495052881921",
+   "nom": "Frederic GENTEL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "LBC Petanque",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "petanqueshop.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18191139299930406913/creative/CR01831191192486805505?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR18191139299930406913",
+   "nom": "EDEALS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Boules de pétanque Obut, MS, La Boule Bleue | PétanqueShop",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "petanque-web.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04209150894488420353/creative/CR17598075337932013569?region=FR",
+   "debut": "2023-09-04",
+   "fin": "2026-10-28",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR04209150894488420353",
+   "nom": "COM-JULIEN"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Boules de pétanque compétition &amp; loisir - Pétanqueweb",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "petanquestock.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09746889998610726913/creative/CR10804154756105240577?region=FR",
+   "debut": "2026-01-21",
+   "fin": "2026-10-28",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR09746889998610726913",
+   "nom": "EDEALS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Boules Petanque Obut, Bleue, Noire, Okaro, MS, JB - P&eacute;tanque Stock",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "la-flechette.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09071386304029130753/creative/CR02854067495461978113?region=FR",
+   "debut": "2024-11-18",
+   "fin": "2026-10-27",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR09071386304029130753",
+   "nom": "LES BOUTIQUES DU NET"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "La Fléchette : boutique jeu de fléchettes, cibles et accessoires",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "tablebillard.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05675805792834420737/creative/CR14934737616279437313?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-28",
+   "aff_min": 800000,
+   "aff_max": 900000,
+   "annonceur": "AR05675805792834420737",
+   "nom": "MEYER WEB"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 24,
+   "types": [
+    [
+     "Billard",
+     20
+    ],
+    [
+     "?",
+     2
+    ],
+    [
+     "Table de ping-pong",
+     1
+    ],
+    [
+     "Plateau de ping-pong",
+     1
+    ]
+   ],
+   "titres": [
+    "TEST STOCK PARTAGÉ",
+    "Petite table de ping-pong pliable – 153 × 77 cm",
+    "Plateau de ping-pong pliable – 274 × 152 cm",
+    "Table multi-jeux billard air hockey ping pong bois",
+    "Table billard convertible en table à manger noir – Design 3 ",
+    "Table billard convertible en table à manger blanc – Design 3",
+    "Table multi-jeux billard air hockey ping pong blanc",
+    "Table Switch & Play 4-en-1 : Table à Manger, Billard, Ping-P",
+    "Table Switch & Play 4-en-1 : Table à Manger, Billard, Ping-P",
+    "Table à manger convertible en billard hêtre - 6FT",
+    "Table à manger convertible en billard blanc - 6FT",
+    "Table à manger convertible en billard noir - 6FT"
+   ]
+  }
+ },
+ {
+  "domaine": "eurobillards.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16061718428951511041/creative/CR04480289894962298881?region=FR",
+   "debut": "2025-08-20",
+   "fin": "2026-10-28",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR16061718428951511041",
+   "nom": "EUROBILLARDS SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Fabricant de billards, billard table, Babyfoot de salon et meubles assortis",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "billards-lissy.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10356281673921855489/creative/CR04026313758740578305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR10356281673921855489",
+   "nom": "Adrian Lissy"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Achat de billards et d'accessoires en ligne",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "misterbabyfoot.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00570459111032881153/creative/CR02409395890490966017?region=FR",
+   "debut": "2025-06-11",
+   "fin": "2026-10-28",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR00570459111032881153",
+   "nom": "MISTER BABYFOOT"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Babyfoot",
+     175
+    ],
+    [
+     "Fléchettes",
+     43
+    ],
+    [
+     "?",
+     31
+    ],
+    [
+     "Table multi-jeux",
+     1
+    ]
+   ],
+   "titres": [
+    "Pack Premium (balles + kit entretien + housse + maillots)",
+    "Pack Essentiel (balles + kit entretien)",
+    "Baby foot Bistrot Pro industriel",
+    "Baby Foot Onyx Bleu marine",
+    "Baby Foot Onyx Blanc mat",
+    "Baby Foot Onyx Vert",
+    "Baby Foot Onyx Noir mat",
+    "Baby Foot Duo",
+    "Baby Foot Tahiti 6 joueurs XL",
+    "Babyfoot LEADER Châtaignier",
+    "Baby Foot Color Rouge",
+    "Babyfoot Color Chêne sablé"
+   ]
+  }
+ },
+ {
+  "domaine": "babyfootvintage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09925818026924441601/creative/CR05583492514553266177?region=FR",
+   "debut": "2025-10-06",
+   "fin": "2026-10-27",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR09925818026924441601",
+   "nom": "BBFT SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Babyfoot Vintage : Baby foot Vintage &amp; Professionnel",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "babyfoot-catenaccio.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12618855602047680513/creative/CR02785535588537729025?region=FR",
+   "debut": "2025-10-15",
+   "fin": "2026-10-28",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR12618855602047680513",
+   "nom": "BBFT"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 19,
+   "types": [
+    [
+     "?",
+     17
+    ],
+    [
+     "Babyfoot",
+     2
+    ]
+   ],
+   "titres": [
+    "Babyfoot Prima Monnayeur",
+    "Babyfoot Acqua - Bois",
+    "Babyfoot Campo",
+    "Babyfoot Sportivo - chêne vieilli",
+    "Lot de 10 balles en liège jaune",
+    "Babyfoot Superiore",
+    "Babyfoot Prima",
+    "Babyfoot Acqua - Blanc",
+    "Babyfoot Sportivo - bois clair",
+    "Babyfoot de bar en bois foncé",
+    "Babyfoot Sportivo - Noir",
+    "Babyfoot Sportivo - Blanc"
+   ]
+  }
+ },
+ {
+  "domaine": "icasque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13069578197463465985/creative/CR17772501845382529025?region=FR",
+   "debut": "2024-10-31",
+   "fin": "2026-10-27",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR13069578197463465985",
+   "nom": "INTERNET CREATIVE COMPANY - I.C.C."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "?",
+     250
+    ]
+   ],
+   "titres": [
+    "Mangen Absoluteshell Pro Pants Woman Black",
+    "Belfast Evo Luxe Cream",
+    "Exo City II Riva Brown Silver",
+    "Super Sprint Air Tex Woman Black Pink Viola",
+    "N21 Visor 06 Borsalino 123",
+    "N21 Visor 06 Classico 303",
+    "Lithium Mips Plus Blip Silver",
+    "Câble d'alimentation adaptateur intelligent 12V vers USB",
+    "Boxer Alpha Yellow",
+    "Aeron Zarco GP De France Carbon Blue Chrom DBU",
+    "Ventilation Mentonniere RPHA 11 Toothless - Litt - Texen - M",
+    "Eclipse 2 Blue Long"
+   ]
+  }
+ },
+ {
+  "domaine": "elmo-casque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09122899969978662913/creative/CR00885199975250657281?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR09122899969978662913",
+   "nom": "ELMO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Casque de moto et de scooter chez Elmo - vente accessoires de moto.",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coffre-clim.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07523694667116838913/creative/CR09185477420143083521?region=FR",
+   "debut": "2025-05-06",
+   "fin": "2026-10-27",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR07523694667116838913",
+   "nom": "KBS TRADING"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "COFFRE CLIM - Cache Clim &amp; Cache Pompe à Chaleur - Boutique en ligne",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coffretelec.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14831949273540591617/creative/CR14281788427056709633?region=FR",
+   "debut": "2023-12-23",
+   "fin": "2026-10-28",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR14831949273540591617",
+   "nom": "ecga"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "coffretelec.fr &#8211; Retrait possible à Ecommoy (sarthe) de 16h à 20h 7j/7",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coffredetoit.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09268875944045576193/creative/CR09439936116259028993?region=FR",
+   "debut": "2026-05-04",
+   "fin": "2026-10-27",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR09268875944045576193",
+   "nom": "TRADEON SRLS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Porta Tutto",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "atout-coffrefort.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00241399461505400833/creative/CR02405347308288868353?region=FR",
+   "debut": "2026-03-26",
+   "fin": "2026-10-28",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR00241399461505400833",
+   "nom": "ASK DISTRIBUTION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Coffre-fort, armoire de sécurité et boîte à clés | ATOUT Coffre Fort",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coffretsdechantiers.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00450933667288580097/creative/CR12302711932791554049?region=FR",
+   "debut": "2026-06-18",
+   "fin": "2026-10-28",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR00450933667288580097",
+   "nom": "Fondochi patrice"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "&lt;title&gt;Coffrets de chantier ENEDIS &#8211; Alimentation provisoire | CELESTRIQUE&lt;/title&gt;",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "remorqueshop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10473948324539924481/creative/CR18085537667713335297?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR10473948324539924481",
+   "nom": "Remorqueshop"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Feux de gabarit",
+     16
+    ],
+    [
+     "Roues complètes",
+     12
+    ],
+    [
+     "Feu arrière de remorque",
+     12
+    ],
+    [
+     "Roues jockey et accessoires",
+     12
+    ],
+    [
+     "Filets et bâches",
+     11
+    ],
+    [
+     "Coffres de rangement",
+     10
+    ]
+   ],
+   "titres": [
+    "Winterhoff WS3000/3500 - 50 mm - trous de montage horizontau",
+    "Serrure à expansion pour frein de roue AL-KO type 2035",
+    "Plaque de montage - 170x80x6 mm",
+    "Barre de traction AL-KO 200V",
+    "Bague d’étanchéité AL-KO AKS - 77x63x27 mm - convient aux AK",
+    "Cache-moyeu AL-KO - 55 mm - étanche",
+    "Aspöck Superpoint 4 LED - gauche - rouge/blanc/orange - 12V-",
+    "Aspöck Superpoint 4 LED - droit - rouge/blanc/orange - 12V-2",
+    "Kit de montage complet Stabilo 500 - montage sous châssis - ",
+    "Roue complète pour remorque - 185/70R13C - profil tout-terra",
+    "Garniture de frein WAP d’origine - 200x50 - type de frein WA",
+    "Boîtes de dérivation de câbles Novio - 10 broches - remorque"
+   ]
+  }
+ },
+ {
+  "domaine": "stock-remorques.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15377161527425499137/creative/CR07121838663406714881?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR15377161527425499137",
+   "nom": "STOCK REMORQUES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Stock Remorques : Vente &amp; Location de Remorques à Bouy (Reims, Châlons)",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "escabeau-direct.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04802148439112548353/creative/CR02511799713397735425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR04802148439112548353",
+   "nom": "Matisere SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Escabeau Direct : vente d&#039;escabeaux alu, PIRL, telescopique, roulant...",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "echelledirect.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04802148439112548353/creative/CR02511799713397735425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR04802148439112548353",
+   "nom": "Matisere SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Echelle Direct : le spécialiste de l&#039;échelle aluminium ou bois",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "echellesenbois.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07676476343281778689/creative/CR05861234821086314497?region=FR",
+   "debut": "2024-09-11",
+   "fin": "2026-10-28",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR07676476343281778689",
+   "nom": "Houtenladders.nl B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Acheter une échelle en bois | #1 Échelles et escaliers | Échelles en bois",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "echelle-europeenne.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11294118500609556481/creative/CR05428681990326976513?region=FR",
+   "debut": "2026-01-23",
+   "fin": "2026-10-28",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR11294118500609556481",
+   "nom": "L'ECHELLE EUROPEENNE SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Echelle Européenne : magasins et vente en ligne d&#039;échelles | L&#039;Échelle Européenne",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "visseriefixations.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13633776302740733953/creative/CR00294423255136075777?region=FR",
+   "debut": "2025-02-06",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR13633776302740733953",
+   "nom": "CERGY-VIS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Visserie pas cher et Boulonnerie en ligne : Inox, Acier et Alu",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "mychargeur.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05027647553731035137/creative/CR04157698423232921601?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 7000000,
+   "aff_max": 8000000,
+   "annonceur": "AR05027647553731035137",
+   "nom": "贺燕"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Chargeurs, Adaptateurs et Batteries",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "chargeur-pc.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12491169866469867521/creative/CR11255287924624719873?region=FR",
+   "debut": "2025-11-04",
+   "fin": "2026-10-27",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR12491169866469867521",
+   "nom": "姚章秘"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Chargeurs, Adaptateurs et Batteries",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "30chargeurs.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17124655712962609153/creative/CR04105638420263469057?region=FR",
+   "debut": "2025-02-06",
+   "fin": "2026-10-27",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR17124655712962609153",
+   "nom": "刘建"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "30 Chargeurs",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "chargeurplus.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02708196490395779073/creative/CR02155133233862279169?region=FR",
+   "debut": "2026-02-03",
+   "fin": "2026-10-27",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR02708196490395779073",
+   "nom": "CHARGEUR PLUS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "autre"
+  }
+ },
+ {
+  "domaine": "francechargeur.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15133048883539607553/creative/CR09571629941087272961?region=FR",
+   "debut": "2024-06-09",
+   "fin": "2026-10-26",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR15133048883539607553",
+   "nom": "REVOTECH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "macoque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15604457381482725377/creative/CR02660972448802930689?region=FR",
+   "debut": "2024-04-04",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR15604457381482725377",
+   "nom": "SAS LAREVOLTE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Ma Coque : Coques et Accessoires pour smartphones et tablettes",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "1001coques.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08333636919736926209/creative/CR01776046011429421057?region=FR",
+   "debut": "2023-04-20",
+   "fin": "2026-10-28",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR08333636919736926209",
+   "nom": "Com1Visuel"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Accessoire > Grip et poignée",
+     114
+    ],
+    [
+     "Coque téléphone > Prestige",
+     113
+    ],
+    [
+     "Coque téléphone > Silicone transparente",
+     12
+    ],
+    [
+     "Accessoire > Verre trempé",
+     11
+    ]
+   ],
+   "titres": [
+    "Bague Téléphone Magnétique Prestige Sépia",
+    "Bague Téléphone Magnétique Prestige Patchwork",
+    "Bague Téléphone Magnétique Prestige Roseraie",
+    "Bague Téléphone Magnétique Prestige Ondine",
+    "Bague Téléphone Magnétique Prestige Magnolia Rose",
+    "Bague Téléphone Magnétique Prestige Ruban",
+    "Bague Téléphone Magnétique Prestige Sunset",
+    "Bague Téléphone Magnétique Prestige Wave Pop",
+    "Bague Téléphone Magnétique Prestige Agrumes",
+    "Bague Téléphone Magnétique Prestige Galet",
+    "Bague Téléphone Magnétique Prestige Azulejo",
+    "Bague Téléphone Magnétique Prestige Corail Bleu"
+   ]
+  }
+ },
+ {
+  "domaine": "teamcoques.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07332081229556088833/creative/CR18371166264346279937?region=FR",
+   "debut": "2026-04-14",
+   "fin": "2026-10-28",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR07332081229556088833",
+   "nom": "TEAMCOQUES"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Housses pour téléphones mobiles",
+     200
+    ],
+    [
+     "Porte-clés",
+     50
+    ]
+   ],
+   "titres": [
+    "Porte-clés métal maillot rugby amateur US MILLAS personnalis",
+    "Coque amateur foot LES DARONNES DE L'ASL LOUCHY-MONTFAND per",
+    "Coque joueur MICHAEL OLISE EQUIPE DE FRANCE 2026 VERT - TEAM",
+    "Porte-clés métal maillot foot FRANCE EDF 2026 EXTERIEUR n°2 ",
+    "Porte-clés métal maillot foot FRANCE EDF 2026 EXTERIEUR n°1 ",
+    "Porte-clés métal maillot foot FRANCE EDF 2026 DOMICILE n°2 p",
+    "Porte-clés métal maillot foot FRANCE EDF 2026 DOMICILE n°1 -",
+    "Coque foot EQUIPE DE FRANCE 2026 EXTERIEUR personnalisable -",
+    "Coque foot EQUIPE DE FRANCE 2026 DOMICILE personnalisable - ",
+    "Porte-clés métal maillot foot PARIS SG COLLECTOR 2026 - CHAM",
+    "Coque foot PARIS SG COLLECTOR 2026 - CHAMPIONS D'EUROPE - MA",
+    "Coque foot ANNECY personnalisable - TEAMCOQUES"
+   ]
+  }
+ },
+ {
+  "domaine": "coquedirect.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06586557404702310401/creative/CR03978554753201209345?region=FR",
+   "debut": "2024-07-18",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR06586557404702310401",
+   "nom": "RR Commerce Nederland B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "dealerdecoque.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09746778088942862337/creative/CR15571164117854060545?region=FR",
+   "debut": "2024-11-05",
+   "fin": "2026-10-28",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR09746778088942862337",
+   "nom": "HAINCOURT SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Coque personnalisée",
+     119
+    ],
+    [
+     "Coque design",
+     36
+    ],
+    [
+     "Coque antichocs",
+     30
+    ],
+    [
+     "Coque Premium",
+     28
+    ],
+    [
+     "Coque à Clapet",
+     11
+    ],
+    [
+     "Cordon",
+     6
+    ]
+   ],
+   "titres": [
+    "Coque personnalisée avec ta photo",
+    "Coque Léopard",
+    "Tour de cou en simili-cuir",
+    "Coque Premium Athéna",
+    "Coque Premium Vénus",
+    "Coque Premium Jupiter",
+    "Coque Premium Bacchus",
+    "Coque Premium Hélios",
+    "Coque Premium Apollon",
+    "Coque Premium Cupidon",
+    "Coque Premium Dolce Vita – Rose",
+    "Coque Premium Aperol Spritz - Vert"
+   ]
+  }
+ },
+ {
+  "domaine": "choisistacoque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04292816170219732993/creative/CR13656053920147963905?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-27",
+   "aff_min": 4500000,
+   "aff_max": 5000000,
+   "annonceur": "AR04292816170219732993",
+   "nom": "Phon-boutique.com"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Coques, Étuis et accessoires pour Smartphones - Société française",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coque-telephone.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16155098525569384449/creative/CR03820579362063777793?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR16155098525569384449",
+   "nom": "BWJ E-Commerce B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Coques et accessoires pour téléphones - Coque-telephone.fr",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "adopteunecoque.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01202624446704123905/creative/CR05800841585130209281?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR01202624446704123905",
+   "nom": "PHON-BOUTIQUE.COM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Coques et étuis personnalisés  – Imprimés en France",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coquedetelephone.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11023462941654515713/creative/CR12841384119715758081?region=FR",
+   "debut": "2026-07-01",
+   "fin": "2026-10-28",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR11023462941654515713",
+   "nom": "M&M e-commerce 2 B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "lacoquefrancaise.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00757650304236781569/creative/CR10506951085170622465?region=FR",
+   "debut": "2024-04-02",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR00757650304236781569",
+   "nom": "EVETANE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 250,
+   "types": [
+    [
+     "Personnalisation",
+     86
+    ],
+    [
+     "Plaque",
+     74
+    ],
+    [
+     "Coque",
+     64
+    ],
+    [
+     "Chaine",
+     15
+    ],
+    [
+     "Vitres",
+     7
+    ],
+    [
+     "Pack",
+     3
+    ]
+   ],
+   "titres": [
+    "Charms Z Strass Strass",
+    "Charms Y Strass Strass",
+    "Charms X Strass Strass",
+    "Charms W Strass Strass",
+    "Charms V Strass Strass",
+    "Charms U Strass Strass",
+    "Charms Trefle Dore",
+    "Charms Tour Eiffel Dore",
+    "Charms Tortue Dore",
+    "Charms T Strass Strass",
+    "Charms Serpent Multicolore",
+    "Charms S Strass Strass"
+   ]
+  }
+ },
+ {
+  "domaine": "lampeprojecteurpro.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10896176792654053377/creative/CR07682780358839894017?region=FR",
+   "debut": "2023-06-30",
+   "fin": "2026-10-27",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR10896176792654053377",
+   "nom": "Kicktek Limited"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Lampe Projecteur Pro| Lampes de projecteur de remplacement France",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "universprojecteur.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00907082850803646465/creative/CR02554108869294948353?region=FR",
+   "debut": "2025-11-20",
+   "fin": "2026-10-27",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR00907082850803646465",
+   "nom": "DIGNAC Jérémy"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 158,
+   "types": [
+    [
+     "Projecteur galaxie",
+     22
+    ],
+    [
+     "Projecteur LED exterieur",
+     18
+    ],
+    [
+     "Ecran projecteur",
+     18
+    ],
+    [
+     "Radio reveil projecteur",
+     17
+    ],
+    [
+     "Mini video projecteur",
+     15
+    ],
+    [
+     "Projecteur de chantier",
+     12
+    ]
+   ],
+   "titres": [
+    "Projecteur Mural LED Extérieur RVB – Éclairage Paysager Étan",
+    "Projecteur LED RGB Extérieur 220V – Étanche IP68, 20 à 100 W",
+    "Lampe Coucher de Soleil Connectée – Veilleuse USB RVB, Pilot",
+    "Lampe Coucher de Soleil Rechargeable – Mini Lampe de Table L",
+    "Lampe Coucher de Soleil avec Télécommande – 16 Couleurs RVB",
+    "Box Android TV 4K – Boîtier Multimédia Wi-Fi 6, Bluetooth 5,",
+    "Étui de Protection pour Mini Vidéoprojecteur – Boîte de Rang",
+    "Support Mural et Plafond pour Vidéoprojecteur – Rotatif 360°",
+    "Mini Trépied Flexible pour Projecteur – Support de Bureau 2 ",
+    "Trépied Universel pour Vidéoprojecteur – Support Extensible ",
+    "Lampe Coucher de Soleil Arc-en-Ciel USB – Projection Rotativ",
+    "Veilleuse Projecteur Arbre de Vie LED – Rotation 360°"
+   ]
+  }
+ },
+ {
+  "domaine": "videoprojecteur-shop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07233076959163449345/creative/CR07468195314466291713?region=FR",
+   "debut": "2026-05-12",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR07233076959163449345",
+   "nom": "Youssouf MAHI"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "VidéoProjecteur Shop | Boutique en ligne française",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "remorques-discount.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00493750196262404097/creative/CR17752176737287929857?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR00493750196262404097",
+   "nom": "IMEX DISTRIBUTION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Pièces Détachées pour Remorque | Remorques Discount",
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "coques-personnalisables.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11076052909228556289/creative/CR12046336736368787457?region=FR",
+   "debut": "2023-05-22",
+   "fin": "2026-10-27",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR11076052909228556289",
+   "nom": "Phon-boutique.com"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": "Coques Personnalisées pour Smartphones – Créez la Vôtre en Ligne",
+   "erreur": "pas-shopify"
+  }
+ }
+]
