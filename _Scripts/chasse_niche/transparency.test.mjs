@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire, avecReprises, controle } from './transparency.mjs';
+import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire, avecReprises, controle, pageBloquee } from './transparency.mjs';
 
 const fx = nom => readFileSync(new URL(`./fixtures/${nom}`, import.meta.url), 'utf8');
 
@@ -154,4 +154,12 @@ test('controle : que des annonces texte -> aucune preuve, aucun détail ouvert',
   const sortie = await controle(s, 'site.fr');
   assert.deepEqual([sortie.actives7j, sortie.annonces], [0, []]);
   assert.equal(s.appels.length, 1);
+});
+
+// Cas du 2026-10-28 : après une coupure, le VPN a pris une adresse que Google renvoie vers sa page « sorry ».
+// Les appels partaient alors vers www.google.com et revenaient en 404, lus comme un appel changé (4) au lieu d'un frein (3).
+test('pageBloquee : page « sorry » de Google = frein', () => {
+  assert.equal(pageBloquee('https://www.google.com/sorry/index?continue=https://adstransparency.google.com/'), true);
+  assert.equal(pageBloquee('https://adstransparency.google.com/?region=FR&platform=SHOPPING'), false);
+  assert.equal(codeSortie('page bloquée'), 3);
 });

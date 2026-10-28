@@ -74,7 +74,7 @@ export function lireEntreePays(texte, pays = FR) {
 export function codeSortie(message) {
   const http = /^HTTP (\d{3})/.exec(message);
   if (http) return +http[1] === 429 || +http[1] >= 500 ? 3 : 4;
-  if (message === 'réseau coupé') return 3;
+  if (message === 'réseau coupé' || message === 'page bloquée') return 3;
   return message === 'réponse illisible' ? 4 : 1;
 }
 
@@ -92,6 +92,9 @@ export async function avecReprises(appel, { essais = 3, pauseMs = 30000, attendr
   }
 }
 
+// Google renvoie une adresse qu'il juge suspecte vers sa page « sorry » : c'est un frein, la passe reprendra plus tard.
+export const pageBloquee = url => /^https:\/\/www\.google\.[a-z.]+\/sorry\//.test(url);
+
 export function lirePaire(paire) {
   const i = paire.indexOf('=');
   return { annonceur: paire.slice(0, i), domaine: paire.slice(i + 1) };
@@ -104,6 +107,10 @@ export async function ouvrirSession() {
   const page = await (await navigateur.newContext({ locale: 'fr-FR' })).newPage();
   await page.goto('https://adstransparency.google.com/?region=FR&preset-date=Last+7+days&platform=SHOPPING', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForTimeout(6000);
+  if (pageBloquee(page.url())) {
+    await navigateur.close();
+    throw new Error('page bloquée');
+  }
   let dernier = 0;
   return {
     async appel(service, requete) {
