@@ -56,7 +56,7 @@ export function lireAnnonces(texte) {
   return liste
     .map(c => {
       if (!c || typeof c['1'] !== 'string' || typeof c['2'] !== 'string' || !/^\d+$/.test(String(c['6']?.['1'] ?? ''))) illisible();
-      return { annonceur: c['1'], annonce: c['2'], debutGlobal: isoDeSecondes(c['6']['1']), finGlobal: isoDeSecondes(c['7']?.['1']), domaine: c['14'] ?? null, nom: c['12'] ?? null };
+      return { annonceur: c['1'], annonce: c['2'], format: c['4'] ?? null, debutGlobal: isoDeSecondes(c['6']['1']), finGlobal: isoDeSecondes(c['7']?.['1']), domaine: c['14'] ?? null, nom: c['12'] ?? null };
     })
     .sort((a, b) => a.debutGlobal.localeCompare(b.debutGlobal));
 }
@@ -124,8 +124,12 @@ export async function ouvrirSession() {
 const lienAnnonce = (annonceur, annonce) => `https://adstransparency.google.com/advertiser/${annonceur}/creative/${annonce}?region=FR`;
 const ligne = objet => process.stdout.write(JSON.stringify(objet) + '\n');
 
-async function controle(session, domaine) {
-  const annonces = lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine })));
+// Le filtre Shopping renvoie aussi les annonces texte qui ont débordé sur l'onglet Shopping (format 1).
+// Seule une annonce produit (format 2) prouve qu'un site vend sur Google Shopping.
+const PRODUIT = 2;
+
+export async function controle(session, domaine) {
+  const annonces = lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine }))).filter(a => a.format === PRODUIT);
   const sortie = { domaine, actives7j: annonces.length, annonces: [] };
   const assezAncienne = annonces.length > 0 && ageJours(annonces[0].debutGlobal) >= 90;
   for (const a of assezAncienne ? annonces.slice(0, 2) : []) {

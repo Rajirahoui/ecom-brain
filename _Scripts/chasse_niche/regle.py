@@ -30,6 +30,8 @@ def annonce_valide(debut: str | None, fin: str | None, aff_min, aff_max, aujourd
 
 def ligne_base(ligne: dict, aujourdhui: date, pays: str = "FR") -> dict | None:
     """Une ligne de la base publique Transparency -> la preuve, ou None si la règle ne passe pas."""
+    if ligne.get("ad_format_type") == "TEXT":
+        return None  # annonce texte qui a débordé sur l'onglet Shopping : elle ne prouve pas une vente sur Google Shopping
     for region in ligne.get("region_stats") or []:
         if region.get("region_code") != pays:
             continue

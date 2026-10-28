@@ -70,6 +70,8 @@ def test_ligne_base():
                                  "lien": "https://adstransparency.google.com/advertiser/AR1/creative/CR1?region=FR",
                                  "debut": "2026-05-01", "fin": "2026-10-26", "aff_min": 20000, "aff_max": 25000}, ok)
     check("Shopping 0-1000 rejetée", r.ligne_base(LIGNE_1000, J) is None)
+    texte = dict(LIGNE_OK, ad_format_type="TEXT")
+    check("annonce texte qui a débordé sur Shopping rejetée (cas my-housse.fr)", r.ligne_base(texte, J) is None)
     check("Shopping 15 000-20 000 rejetée", r.ligne_base(ligne(shop=("15000", "20000")), J) is None)
     haute = r.ligne_base(ligne(shop=("10000000", "")), J)
     check("tranche haute « plus de 10 000 000 » gardée", haute is not None and haute["aff_min"] == 10000000 and haute["aff_max"] is None, haute)

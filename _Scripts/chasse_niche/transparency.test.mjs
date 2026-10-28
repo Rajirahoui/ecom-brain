@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire, avecReprises } from './transparency.mjs';
+import { reqAnnonces, reqSuggestions, reqDetail, ageJours, lireSuggestions, lireAnnonces, lireEntreePays, codeSortie, lirePaire, avecReprises, controle } from './transparency.mjs';
 
 const fx = nom => readFileSync(new URL(`./fixtures/${nom}`, import.meta.url), 'utf8');
 
@@ -123,3 +123,35 @@ test('réponse HTML -> erreur « réponse illisible »', () => {
 });
 
 export { fx };
+
+// Cas de my-housse.fr (2026-10-28) : le filtre Shopping renvoie aussi les annonces texte qui ont débordé sur l'onglet
+// Shopping. La plus ancienne était une annonce texte de 2021 (environ 1 000 affichages sur Shopping) : elle a « prouvé » le site.
+const annonce = (creatif, format, debut) => ({ '1': 'AR1', '2': creatif, '4': format, '6': { '1': String(debut) }, '7': { '1': '1793131055' }, '12': 'Vendeur', '14': 'site.fr' });
+const recherche = (...annonces) => JSON.stringify({ '1': annonces });
+
+test('lireAnnonces : format lu dans le champ 4 (1 = texte, 2 = annonce produit)', () => {
+  const L = lireAnnonces(recherche(annonce('CR2', 2, 1700000000), annonce('CR1', 1, 1635145200)));
+  assert.deepEqual(L.map(a => [a.annonce, a.format]), [['CR1', 1], ['CR2', 2]]);
+});
+
+const sessionFactice = reponses => {
+  const appels = [];
+  return { appels, appel: async (service, requete) => { appels.push([service, requete['2']]); return reponses(service, requete); } };
+};
+
+test('controle : seules les annonces produit prouvent un site, jamais une annonce texte', async () => {
+  const s = sessionFactice(service => service === 'SearchService/SearchCreatives'
+    ? recherche(annonce('CR1', 1, 1635145200), annonce('CR2', 2, 1700000000))
+    : fx('detail-beaumiroir.json'));
+  const sortie = await controle(s, 'site.fr');
+  assert.equal(sortie.actives7j, 1);
+  assert.deepEqual(sortie.annonces.map(a => a.lien.match(/creative\/(CR\d+)/)[1]), ['CR2']);
+  assert.ok(!s.appels.some(([service, creatif]) => service === 'LookupService/GetCreativeById' && creatif === 'CR1'));
+});
+
+test('controle : que des annonces texte -> aucune preuve, aucun détail ouvert', async () => {
+  const s = sessionFactice(() => recherche(annonce('CR1', 1, 1635145200)));
+  const sortie = await controle(s, 'site.fr');
+  assert.deepEqual([sortie.actives7j, sortie.annonces], [0, []]);
+  assert.equal(s.appels.length, 1);
+});
