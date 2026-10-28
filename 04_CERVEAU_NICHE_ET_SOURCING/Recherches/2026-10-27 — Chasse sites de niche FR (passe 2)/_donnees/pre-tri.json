@@ -1,0 +1,1346 @@
+{
+ "usinebureau.com": {
+  "domaine": "usinebureau.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "USINE BUREAU",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "promodis.fr": {
+  "domaine": "promodis.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "PROMODIS",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "sanipod.fr": {
+  "domaine": "sanipod.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "SANIPOD",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "deubaxxl.fr": {
+  "domaine": "deubaxxl.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DEUBA GmbH & Co. KG",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "lecoindesbarons.com": {
+  "domaine": "lecoindesbarons.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Le Coin Des Barons",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "deporvillage.fr": {
+  "domaine": "deporvillage.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Deporvillage SL",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "mokee.fr": {
+  "domaine": "mokee.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Mokee Limited",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "nmmedical.fr": {
+  "domaine": "nmmedical.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Nm Medical Sa",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "jeanneetjean.fr": {
+  "domaine": "jeanneetjean.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Jeanne et Jean",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "woolovers.fr": {
+  "domaine": "woolovers.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Woolovers Limited",
+  "raison": "marque connue ou grande marque"
+ },
+ "belta.fr": {
+  "domaine": "belta.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "BELTA",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "alternate.fr": {
+  "domaine": "alternate.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "ALTERNATE GmbH",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "elec44.fr": {
+  "domaine": "elec44.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL ELEC44",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "snipes.com": {
+  "domaine": "snipes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Snipes SASU",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "topregal.fr": {
+  "domaine": "topregal.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "topregal GmbH",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "beautycoiffure.com": {
+  "domaine": "beautycoiffure.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Beauty Coiffure",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "tecnimodel.com": {
+  "domaine": "tecnimodel.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "SARL TECNIMODEL",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lightinthebox.com": {
+  "domaine": "lightinthebox.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Light In The Box Limited",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "keshop.com": {
+  "domaine": "keshop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "KESHOP, S.L.",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "goodact.fr": {
+  "domaine": "goodact.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "GOODACT",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "wattebled.eu": {
+  "domaine": "wattebled.eu",
+  "garde": null,
+  "niche": "",
+  "vendeur": "SARL WATTEBLED",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "blackstore.fr": {
+  "domaine": "blackstore.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BLACKSTORE",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "promod.fr": {
+  "domaine": "promod.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Promod Sas",
+  "raison": "marque connue ou grande marque"
+ },
+ "vistaprint.fr": {
+  "domaine": "vistaprint.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Vistaprint",
+  "raison": "marque connue ou grande marque"
+ },
+ "hardloop.fr": {
+  "domaine": "hardloop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "HARDLOOP SAS",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "plnts.com": {
+  "domaine": "plnts.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "PLNTS B.V.",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "neo10.com": {
+  "domaine": "neo10.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Neo10",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "yokodesign.fr": {
+  "domaine": "yokodesign.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "YOKO DESIGN SARL",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "trodo.fr": {
+  "domaine": "trodo.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Trodo GmbH",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "sesamepc.com": {
+  "domaine": "sesamepc.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Sesame PC",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "loopper.fr": {
+  "domaine": "loopper.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Loopper B.V.",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "reuter.com": {
+  "domaine": "reuter.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Reuter GmbH",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "stilord.fr": {
+  "domaine": "stilord.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "STILORD GmbH",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "celine.com": {
+  "domaine": "celine.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "CELINE sa",
+  "raison": "marque connue ou grande marque"
+ },
+ "lampe.fr": {
+  "domaine": "lampe.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "hofstein GmbH (groupe Lampenwelt)",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "lampephoto.fr": {
+  "domaine": "lampephoto.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "CS-LASER",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lampe-polux.fr": {
+  "domaine": "lampe-polux.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "POLUX SAS",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lampesdirect.fr": {
+  "domaine": "lampesdirect.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Any Lamp B.V",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lampesonline.fr": {
+  "domaine": "lampesonline.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Teqvion BV",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "euro-lampes.com": {
+  "domaine": "euro-lampes.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "BL DIFFUSION",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lampesenligne.fr": {
+  "domaine": "lampesenligne.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Paul Steinhauer Detail BV",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "francelampes.com": {
+  "domaine": "francelampes.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "FRANCE LAMPES",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lemaitredeslampes.fr": {
+  "domaine": "lemaitredeslampes.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "ShopForward B.V.",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lampes-projecteurs.fr": {
+  "domaine": "lampes-projecteurs.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Web Retail s.r.o.",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "accessoirespourlampes.fr": {
+  "domaine": "accessoirespourlampes.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "GRUPO ILUMINABLE SL",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lampespourvideoprojecteurs.fr": {
+  "domaine": "lampespourvideoprojecteurs.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Coxler",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "luminaire.fr": {
+  "domaine": "luminaire.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "WEREPO GmbH",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "my-luminaire.com": {
+  "domaine": "my-luminaire.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "Julien Charretoire, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "roiduluminaire.fr": {
+  "domaine": "roiduluminaire.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Lichtkoning, chaîne néerlandaise de magasins",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "luminairestotal.fr": {
+  "domaine": "luminairestotal.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "LampenTotaal B.V.",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "luminairemaison.fr": {
+  "domaine": "luminairemaison.fr",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "Dirk van der Ham, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "mon-luminaires.com": {
+  "domaine": "mon-luminaires.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "V&F COMPANY BUSINESS",
+  "raison": "petit site de niche"
+ },
+ "luminairesolaire.fr": {
+  "domaine": "luminairesolaire.fr",
+  "garde": true,
+  "niche": "luminaires solaires",
+  "vendeur": "Sébastien Debhi-Durand, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "luminairesenligne.fr": {
+  "domaine": "luminairesenligne.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "ONLINE LIGHTING SERVICES SL",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "maisonduluminaire.fr": {
+  "domaine": "maisonduluminaire.fr",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "SAS YLLENA",
+  "raison": "petit site de niche"
+ },
+ "luminaire-europe.com": {
+  "domaine": "luminaire-europe.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "INFINITE YDK LLC, société américaine",
+  "raison": "petit site de niche"
+ },
+ "luminaire-essenza.fr": {
+  "domaine": "luminaire-essenza.fr",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "Hakan Kenter, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "jeancel-luminaire.com": {
+  "domaine": "jeancel-luminaire.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "Luminaire 78 SAS",
+  "raison": "petit site de niche"
+ },
+ "milalouluminaires.com": {
+  "domaine": "milalouluminaires.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "Milalou Luminaires",
+  "raison": "petit site de niche"
+ },
+ "luminairestendance.com": {
+  "domaine": "luminairestendance.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "luminaire-lucciano.com": {
+  "domaine": "luminaire-lucciano.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "Adel Idjeraoui, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "appliquedesign.fr": {
+  "domaine": "appliquedesign.fr",
+  "garde": true,
+  "niche": "appliques murales",
+  "vendeur": "Fatih Zeyrek, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "jardinsappliques.fr": {
+  "domaine": "jardinsappliques.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Emilie KRUTEN",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "applique-tendance.com": {
+  "domaine": "applique-tendance.com",
+  "garde": true,
+  "niche": "appliques murales",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "lustre-design.fr": {
+  "domaine": "lustre-design.fr",
+  "garde": true,
+  "niche": "lustres",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "ma-suspension.com": {
+  "domaine": "ma-suspension.com",
+  "garde": true,
+  "niche": "suspensions (luminaires)",
+  "vendeur": "Thomas Seitz, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "vbairsuspension.com": {
+  "domaine": "vbairsuspension.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "VB-Airsuspension B.V., fabricant",
+  "raison": "marque connue ou grande marque"
+ },
+ "lampadaire-haus.com": {
+  "domaine": "lampadaire-haus.com",
+  "garde": true,
+  "niche": "lampadaires",
+  "vendeur": "Nassim Djouadi, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "veilleuse.fr": {
+  "domaine": "veilleuse.fr",
+  "garde": true,
+  "niche": "veilleuses",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "maveilleuse.com": {
+  "domaine": "maveilleuse.com",
+  "garde": true,
+  "niche": "veilleuses",
+  "vendeur": "Thibaut Schaub, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "veilleusedereve.com": {
+  "domaine": "veilleusedereve.com",
+  "garde": true,
+  "niche": "veilleuses",
+  "vendeur": "Ricardo Manuel Dos Santos Pinto, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "madouceveilleuse.com": {
+  "domaine": "madouceveilleuse.com",
+  "garde": true,
+  "niche": "veilleuses",
+  "vendeur": "MEINOVA",
+  "raison": "petit site de niche"
+ },
+ "lesmerveilleuses.com": {
+  "domaine": "lesmerveilleuses.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Bio Bougies",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "latelier-veilleuse.com": {
+  "domaine": "latelier-veilleuse.com",
+  "garde": true,
+  "niche": "veilleuses",
+  "vendeur": "Emir Sen, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "laveilleusecoranique.com": {
+  "domaine": "laveilleusecoranique.com",
+  "garde": true,
+  "niche": "veilleuses coraniques",
+  "vendeur": "IPSUM SHOP",
+  "raison": "petit site de niche"
+ },
+ "cadrea.info": {
+  "domaine": "cadrea.info",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Artediem",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "art-cadre.fr": {
+  "domaine": "art-cadre.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "WORTH SITE ECOM",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "rueducadre.fr": {
+  "domaine": "rueducadre.fr",
+  "garde": true,
+  "niche": "cadres",
+  "vendeur": "FranceShop SARL",
+  "raison": "petit site de niche"
+ },
+ "cadrephoto.fr": {
+  "domaine": "cadrephoto.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Import Trading BV",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "artisancadre.fr": {
+  "domaine": "artisancadre.fr",
+  "garde": true,
+  "niche": "cadres",
+  "vendeur": "Lombarda Cornici S.n.c., fabricant italien",
+  "raison": "petit site de niche"
+ },
+ "cadre-parfait.fr": {
+  "domaine": "cadre-parfait.fr",
+  "garde": true,
+  "niche": "cadres",
+  "vendeur": "Happyhsops GmbH, société allemande",
+  "raison": "petit site de niche"
+ },
+ "cadrepourmaillot.fr": {
+  "domaine": "cadrepourmaillot.fr",
+  "garde": true,
+  "niche": "cadres pour maillots",
+  "vendeur": "Björn Butz, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "larbre-a-cadres.com": {
+  "domaine": "larbre-a-cadres.com",
+  "garde": true,
+  "niche": "cadres",
+  "vendeur": "L'arbre à cadres (aussi cadres-photos.paris)",
+  "raison": "petit site de niche"
+ },
+ "ambiancecadres.fr": {
+  "domaine": "ambiancecadres.fr",
+  "garde": true,
+  "niche": "cadres",
+  "vendeur": "AMBIANCE CADRES (SARL LTLA)",
+  "raison": "petit site de niche"
+ },
+ "cadres-photos.paris": {
+  "domaine": "cadres-photos.paris",
+  "garde": true,
+  "niche": "cadres photo",
+  "vendeur": "L'arbre à cadres (aussi larbre-a-cadres.com)",
+  "raison": "petit site de niche"
+ },
+ "cadres-magnetiques.fr": {
+  "domaine": "cadres-magnetiques.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Mille et une coutures",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "tableaublanc24.fr": {
+  "domaine": "tableaublanc24.fr",
+  "garde": true,
+  "niche": "tableaux blancs",
+  "vendeur": "Van den Brink's High Tech Parts BV, société néerlandaise (aussi chaisebureau.fr et tableaublanc24.fr)",
+  "raison": "petit site de niche"
+ },
+ "repro-tableaux.com": {
+  "domaine": "repro-tableaux.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "ALATERE WEB SAS",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "reproductions-tableaux.fr": {
+  "domaine": "reproductions-tableaux.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "GEORGEON-COLIN PATRICK",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "affichely.com": {
+  "domaine": "affichely.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "P com Print",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "sportalaffiche.com": {
+  "domaine": "sportalaffiche.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Sport à l'affiche",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "hortense-affiches.com": {
+  "domaine": "hortense-affiches.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "FROM BREIZH",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lafficheur-francais.fr": {
+  "domaine": "lafficheur-francais.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Guiziou Cyril - L'Afficheur Français",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "affiches-et-posters.com": {
+  "domaine": "affiches-et-posters.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "D.M.P",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "bougierouge.com": {
+  "domaine": "bougierouge.com",
+  "garde": true,
+  "niche": "bougies",
+  "vendeur": "Bougierouge Sàrl, société suisse",
+  "raison": "petit site de niche"
+ },
+ "bougiegranule.fr": {
+  "domaine": "bougiegranule.fr",
+  "garde": true,
+  "niche": "bougies en granulés",
+  "vendeur": "Reby Holding ApS, société danoise",
+  "raison": "petit site de niche"
+ },
+ "candelabougie.shop": {
+  "domaine": "candelabougie.shop",
+  "garde": true,
+  "niche": "bougies",
+  "vendeur": "Laure Launay, entrepreneuse individuelle",
+  "raison": "petit site de niche"
+ },
+ "linstant-bougies.com": {
+  "domaine": "linstant-bougies.com",
+  "garde": true,
+  "niche": "bougies",
+  "vendeur": "HELANIE - L'Instant Bougies",
+  "raison": "petit site de niche"
+ },
+ "bougiescreatives.com": {
+  "domaine": "bougiescreatives.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Bougies Creatives",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lesbougiesdefrance.fr": {
+  "domaine": "lesbougiesdefrance.fr",
+  "garde": true,
+  "niche": "bougies",
+  "vendeur": "Les Bougies de France",
+  "raison": "petit site de niche"
+ },
+ "maisonplaid.com": {
+  "domaine": "maisonplaid.com",
+  "garde": true,
+  "niche": "plaids",
+  "vendeur": "Morgan Simon, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "plaid-addict.com": {
+  "domaine": "plaid-addict.com",
+  "garde": true,
+  "niche": "plaids",
+  "vendeur": "Optimiste Concept",
+  "raison": "petit site de niche"
+ },
+ "meilleurplaid.com": {
+  "domaine": "meilleurplaid.com",
+  "garde": true,
+  "niche": "plaids",
+  "vendeur": "Baptistor Consulting and Co",
+  "raison": "petit site de niche"
+ },
+ "plaid-douceur.com": {
+  "domaine": "plaid-douceur.com",
+  "garde": true,
+  "niche": "plaids",
+  "vendeur": "EcomWill",
+  "raison": "petit site de niche"
+ },
+ "univers-plaid.com": {
+  "domaine": "univers-plaid.com",
+  "garde": true,
+  "niche": "plaids",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "couette-castex.com": {
+  "domaine": "couette-castex.com",
+  "garde": true,
+  "niche": "couettes",
+  "vendeur": "Manufacture Alphonse Castex, fabricant",
+  "raison": "petit site de niche"
+ },
+ "monoreilleretmoi.com": {
+  "domaine": "monoreilleretmoi.com",
+  "garde": true,
+  "niche": "oreillers",
+  "vendeur": "WILLEFERT SAS",
+  "raison": "petit site de niche"
+ },
+ "loreillerparfait.com": {
+  "domaine": "loreillerparfait.com",
+  "garde": true,
+  "niche": "oreillers",
+  "vendeur": "SAS SARELIS",
+  "raison": "petit site de niche"
+ },
+ "lamaisondeloreiller.com": {
+  "domaine": "lamaisondeloreiller.com",
+  "garde": true,
+  "niche": "oreillers",
+  "vendeur": "ECOFORM SARL",
+  "raison": "petit site de niche"
+ },
+ "coussinea.fr": {
+  "domaine": "coussinea.fr",
+  "garde": true,
+  "niche": "coussins",
+  "vendeur": "DLJ E-commerce",
+  "raison": "petit site de niche"
+ },
+ "coussinlab.com": {
+  "domaine": "coussinlab.com",
+  "garde": true,
+  "niche": "coussins",
+  "vendeur": "Coussin lab",
+  "raison": "petit site de niche"
+ },
+ "thecoussin.com": {
+  "domaine": "thecoussin.com",
+  "garde": true,
+  "niche": "coussins",
+  "vendeur": "The Coussin",
+  "raison": "petit site de niche"
+ },
+ "mon-coussin.fr": {
+  "domaine": "mon-coussin.fr",
+  "garde": true,
+  "niche": "coussins",
+  "vendeur": "Hugo Faure, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "lilocoussins.com": {
+  "domaine": "lilocoussins.com",
+  "garde": true,
+  "niche": "coussins",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "coussindejardin.fr": {
+  "domaine": "coussindejardin.fr",
+  "garde": true,
+  "niche": "coussins de jardin",
+  "vendeur": "Etrias Holding B.V., société néerlandaise",
+  "raison": "petit site de niche"
+ },
+ "coussins-surmesure.fr": {
+  "domaine": "coussins-surmesure.fr",
+  "garde": true,
+  "niche": "coussins sur mesure",
+  "vendeur": "D&R Partners B.V., société néerlandaise",
+  "raison": "petit site de niche"
+ },
+ "matelas.lu": {
+  "domaine": "matelas.lu",
+  "garde": false,
+  "niche": "",
+  "vendeur": "STOLL MAITRE MATELASSIER",
+  "raison": "site luxembourgeois (.lu), pas un site français"
+ },
+ "lematelas.fr": {
+  "domaine": "lematelas.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "DTLM SAS",
+  "raison": "petit site de niche"
+ },
+ "ecomatelas.fr": {
+  "domaine": "ecomatelas.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "EcoMatelas",
+  "raison": "petit site de niche"
+ },
+ "cashmatelas.com": {
+  "domaine": "cashmatelas.com",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "Bedroom",
+  "raison": "petit site de niche"
+ },
+ "mello-matelas.fr": {
+  "domaine": "mello-matelas.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "ViscoSoft SAS",
+  "raison": "petit site de niche"
+ },
+ "matelasvaudou.fr": {
+  "domaine": "matelasvaudou.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "SAS Vaudou Sport",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lematelasvert.fr": {
+  "domaine": "lematelasvert.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "SAS Le Matelas Vert",
+  "raison": "petit site de niche"
+ },
+ "leroidumatelas.fr": {
+  "domaine": "leroidumatelas.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "OKI SAS",
+  "raison": "petit site de niche"
+ },
+ "direct-matelas.fr": {
+  "domaine": "direct-matelas.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "Galeries Magnan",
+  "raison": "petit site de niche"
+ },
+ "matelasnostress.fr": {
+  "domaine": "matelasnostress.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "Literie Bruno Haese",
+  "raison": "petit site de niche"
+ },
+ "matelas-morphee.fr": {
+  "domaine": "matelas-morphee.fr",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "SARL Lofatex",
+  "raison": "petit site de niche"
+ },
+ "lematelasfrancais.com": {
+  "domaine": "lematelasfrancais.com",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "SAS MATELOO",
+  "raison": "petit site de niche"
+ },
+ "kit-linge.com": {
+  "domaine": "kit-linge.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Kit Linge France",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "les-nappes.com": {
+  "domaine": "les-nappes.com",
+  "garde": true,
+  "niche": "nappes",
+  "vendeur": "ELTEON",
+  "raison": "petit site de niche"
+ },
+ "nappedetable.fr": {
+  "domaine": "nappedetable.fr",
+  "garde": true,
+  "niche": "nappes",
+  "vendeur": "Vergoo",
+  "raison": "petit site de niche"
+ },
+ "rondedesnappes.com": {
+  "domaine": "rondedesnappes.com",
+  "garde": true,
+  "niche": "nappes",
+  "vendeur": "Ronde des nappes",
+  "raison": "petit site de niche"
+ },
+ "tissusetnappeswesteel.com": {
+  "domaine": "tissusetnappeswesteel.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Géraldine Deswarte",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "my-housse.fr": {
+  "domaine": "my-housse.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Quattro diffusion",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "housseauto.com": {
+  "domaine": "housseauto.com",
+  "garde": true,
+  "niche": "housses de siège auto",
+  "vendeur": "Cosy Car Diffusion",
+  "raison": "petit site de niche"
+ },
+ "housseexpert.fr": {
+  "domaine": "housseexpert.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "GWM GmbH Gartengeräte-, Werkzeuge- und Maschinenvertrieb",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "acarhousses.com": {
+  "domaine": "acarhousses.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Karapharm",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "protecthousse.com": {
+  "domaine": "protecthousse.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "PROTECT-HOUSSE SAS",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "france-housses.fr": {
+  "domaine": "france-housses.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "FRANCE HOUSSES",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "voiturehousses.com": {
+  "domaine": "voiturehousses.com",
+  "garde": true,
+  "niche": "housses de voiture",
+  "vendeur": "ASA Brands Inc., société américaine",
+  "raison": "petit site de niche"
+ },
+ "housse-de-reve.com": {
+  "domaine": "housse-de-reve.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Planete Discount",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lecoindeshousses.fr": {
+  "domaine": "lecoindeshousses.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Hootsen innovative solutions",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "mahousseparfaite.com": {
+  "domaine": "mahousseparfaite.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "PRISMATIQUE",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "housseautomobile.com": {
+  "domaine": "housseautomobile.com",
+  "garde": true,
+  "niche": "housses auto",
+  "vendeur": "SAS GLOBAL 2M",
+  "raison": "petit site de niche"
+ },
+ "lamaisondeshousses.fr": {
+  "domaine": "lamaisondeshousses.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Webdagan LLC",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "housses-tendances.com": {
+  "domaine": "housses-tendances.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Ecom-Corp",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lamaisondelahousse.com": {
+  "domaine": "lamaisondelahousse.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "SARL MJKSEO",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "meubles.fr": {
+  "domaine": "meubles.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "moebel.de Einrichten & Wohnen GmbH",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "meublespin.fr": {
+  "domaine": "meublespin.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL JORI",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "skxmeubles.fr": {
+  "domaine": "skxmeubles.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SKX TRADE GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "easymeubles.fr": {
+  "domaine": "easymeubles.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Steiner Shopping GmbH",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "novomeuble.com": {
+  "domaine": "novomeuble.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL GROUPE ATTITUDE MEUBLE",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meubleslufe.fr": {
+  "domaine": "meubleslufe.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "TODOLUFE S.L.",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meubletmoi.com": {
+  "domaine": "meubletmoi.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL AFFAIRE DE GOUT",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "lanomeubles.fr": {
+  "domaine": "lanomeubles.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "LANO MEBLE SIWIK CEZARY",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "kayumeuble.com": {
+  "domaine": "kayumeuble.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "G WEB",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meuble-house.fr": {
+  "domaine": "meuble-house.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL LUMADO",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meublescosy.com": {
+  "domaine": "meublescosy.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Furnish1",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "abc-meubles.com": {
+  "domaine": "abc-meubles.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "WEREPO GmbH",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meublesatlas.fr": {
+  "domaine": "meublesatlas.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "ATLAS NEWCO",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meublezvous.com": {
+  "domaine": "meublezvous.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "MEUBLEZVOUS.COM",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "urbanmeuble.com": {
+  "domaine": "urbanmeuble.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Fit@home",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meublesthiry.com": {
+  "domaine": "meublesthiry.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Meubles et Literie Thiry",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meublesthomas.fr": {
+  "domaine": "meublesthomas.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL POLARD LE GALL",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "akord-meubles.fr": {
+  "domaine": "akord-meubles.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Akord Fabryka Mebli M.Zając W.Zając Spółka Komandytowo-Akcyjna",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meubles-ubaud.fr": {
+  "domaine": "meubles-ubaud.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "PROCONFORT",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "meublesdufour.fr": {
+  "domaine": "meublesdufour.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DUFOUR M M",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "petits-meubles.fr": {
+  "domaine": "petits-meubles.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "NAPKINS",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "litable.fr": {
+  "domaine": "litable.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "société Litable",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "suitable.fr": {
+  "domaine": "suitable.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "ShopForward B.V.",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "ojetables.fr": {
+  "domaine": "ojetables.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Ojetables.fr",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "chaisebureau.fr": {
+  "domaine": "chaisebureau.fr",
+  "garde": true,
+  "niche": "chaises de bureau",
+  "vendeur": "Van den Brink's High Tech Parts BV, société néerlandaise (aussi chaisebureau.fr et tableaublanc24.fr)",
+  "raison": "petit site de niche"
+ },
+ "chaisesandco.com": {
+  "domaine": "chaisesandco.com",
+  "garde": true,
+  "niche": "chaises",
+  "vendeur": "SARL FICAU",
+  "raison": "petit site de niche"
+ },
+ "patindechaise.fr": {
+  "domaine": "patindechaise.fr",
+  "garde": true,
+  "niche": "patins de chaise",
+  "vendeur": "Möbeltassen Sweden AB, société suédoise",
+  "raison": "petit site de niche"
+ },
+ "lachaiselongue.fr": {
+  "domaine": "lachaiselongue.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "La Chaise Longue",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ "chaisebureau365.fr": {
+  "domaine": "chaisebureau365.fr",
+  "garde": true,
+  "niche": "chaises de bureau",
+  "vendeur": "DECO ONLINE SANT BOI SL, société espagnole",
+  "raison": "petit site de niche"
+ },
+ "mapetitechaise.com": {
+  "domaine": "mapetitechaise.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Ma Petite Chaise",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "embouts-chaises.com": {
+  "domaine": "embouts-chaises.com",
+  "garde": true,
+  "niche": "embouts de chaise",
+  "vendeur": "PARIS EP",
+  "raison": "petit site de niche"
+ },
+ "chaise-collectivites.fr": {
+  "domaine": "chaise-collectivites.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "DIRECT EQUIPEMENTS BY S.A",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "chaisesdenfantdoccasion.fr": {
+  "domaine": "chaisesdenfantdoccasion.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "Ven der Woods",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "lachaisebleuecollection.com": {
+  "domaine": "lachaisebleuecollection.com",
+  "garde": null,
+  "niche": "",
+  "vendeur": "LCB",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "canapeo.fr": {
+  "domaine": "canapeo.fr",
+  "garde": true,
+  "niche": "canapés",
+  "vendeur": "SOFA KING LILLE",
+  "raison": "petit site de niche"
+ },
+ "canape-show.fr": {
+  "domaine": "canape-show.fr",
+  "garde": true,
+  "niche": "canapés",
+  "vendeur": "Home by Home / Canapés Show",
+  "raison": "petit site de niche"
+ },
+ "art-canapes.com": {
+  "domaine": "art-canapes.com",
+  "garde": true,
+  "niche": "canapés",
+  "vendeur": "CNTS Cuir Nubuck Textile",
+  "raison": "petit site de niche"
+ },
+ "expertcanape.com": {
+  "domaine": "expertcanape.com",
+  "garde": true,
+  "niche": "canapés",
+  "vendeur": "LVM INTERNATIONAL",
+  "raison": "petit site de niche"
+ },
+ "ledepot-canape.fr": {
+  "domaine": "ledepot-canape.fr",
+  "garde": true,
+  "niche": "canapés",
+  "vendeur": "EURL LE DEPOT CANAPE",
+  "raison": "petit site de niche"
+ },
+ "malampedechevet.com": {
+  "domaine": "malampedechevet.com",
+  "garde": true,
+  "niche": "lampes de chevet",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "petit site de niche"
+ },
+ "atelier-lampe-de-chevet.com": {
+  "domaine": "atelier-lampe-de-chevet.com",
+  "garde": true,
+  "niche": "lampes de chevet",
+  "vendeur": "Semih Cakici, entrepreneur individuel",
+  "raison": "petit site de niche"
+ },
+ "goujonbureau.fr": {
+  "domaine": "goujonbureau.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "GOUJON BUREAU",
+  "raison": "généraliste : plusieurs familles de produits"
+ },
+ "bureau-store.fr": {
+  "domaine": "bureau-store.fr",
+  "garde": null,
+  "niche": "",
+  "vendeur": "DALIE'S",
+  "raison": "à vérifier avec le catalogue"
+ },
+ "bureauxlocaux.com": {
+  "domaine": "bureauxlocaux.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "COMREAL INFO SAS",
+  "raison": "service ou B2B, pas une boutique de produits"
+ },
+ "seloger-bureaux-commerces.com": {
+  "domaine": "seloger-bureaux-commerces.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "WEBIMM",
+  "raison": "service ou B2B, pas une boutique de produits"
+ }
+}
