@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from datetime import date
 
+from regle import AFFICHAGES_MIN, JOURS_MIN
+
 PLANCHER = "2023-03-01"  # date la plus ancienne que Transparency affiche pour la France
 
 
@@ -40,8 +42,8 @@ def rendre_note(sites: list[dict], passe: int, aujourdhui: date) -> str:
         "---", "type: recherche", f"date: {aujourdhui.isoformat()}", "tags: [chasse-niche, google-shopping, transparency]", "---", "",
         f"# Chasse aux sites de niche FR, passe {passe} ({jour})", "",
         "Hub : [[00_Cerveau NICHE]].", "",
-        "Règle de Raji : une même annonce Shopping tourne en France depuis au moins 90 jours, tourne encore cette semaine "
-        "et a des affichages. Chaque lien ouvre l'annonce qui le prouve sur le Centre de transparence publicitaire.", "",
+        f"Règle de Raji : une même annonce produit Shopping tourne en France depuis au moins {JOURS_MIN} jours, tourne encore cette semaine "
+        f"et a au moins {_nombre(AFFICHAGES_MIN)} affichages en France. Chaque lien ouvre l'annonce qui le prouve sur le Centre de transparence publicitaire.", "",
         f"{len(sites)} sites.", "",
         "| Site | Niche | Vendeur | Pub Shopping en France depuis | Affichages en France | Lien de l'annonce | Déjà vu |",
         "|---|---|---|---|---|---|---|",

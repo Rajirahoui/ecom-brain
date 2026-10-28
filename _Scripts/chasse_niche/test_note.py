@@ -46,6 +46,8 @@ def test_rendre_note():
     check("lien de l'annonce", "[annonce](https://adstransparency.google.com/advertiser/AR1/creative/CR1?region=FR)" in md)
     check("tri par niche puis site", md.index("[beaumiroir.fr]") < md.index("[miroirsdesign.fr]") < md.index("[italpouf.fr]") < md.index("[gros.fr]"))
     check("nombre de sites", "4 sites" in md)
+    check("règle : annonce produit", "une même annonce produit Shopping" in md)
+    check("règle : 20 000 affichages", "au moins 20 000 affichages en France" in md)
 
 
 def test_nom_fichier():
