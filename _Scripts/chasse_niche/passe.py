@@ -219,14 +219,27 @@ def _appel(reg: dict, client, sous_commande: str, elements: list[str], traiter, 
     return resultats
 
 
-def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fichier, sauver) -> None:
-    for i in base_publique.prochains_fichiers(reg, n_fichiers) if n_fichiers else []:
+def _lire_base(reg: dict, n_fichiers: int, aujourdhui: date, lire_fichier, sauver) -> None:
+    """Lit les fichiers de la base publique qui manquent pour en avoir n_fichiers en attente, sans appeler Transparency :
+    la base est servie par Cloud Storage, que la page « sorry » ne bloque pas. On garde la plus ancienne annonce de
+    chaque annonceur neuf ; son domaine se cherche ensuite sur Transparency."""
+    lue = reg.setdefault("base_lue", {})
+    for i in base_publique.prochains_fichiers(reg, max(0, n_fichiers - len(lue))):
         meilleures: dict[str, dict] = {}
         for ligne in lire_fichier(i, aujourdhui):
             if ligne["annonceur"] in reg["annonceurs"] or est_grande_enseigne(ligne.get("nom") or ""):
                 continue
             if ligne["annonceur"] not in meilleures or ligne["debut"] < meilleures[ligne["annonceur"]]["debut"]:
                 meilleures[ligne["annonceur"]] = ligne
+        lue[str(i)] = list(meilleures.values())
+        sauver(reg)
+
+
+def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fichier, sauver) -> None:
+    _lire_base(reg, n_fichiers, aujourdhui, lire_fichier, sauver)
+    for i, lignes in list(reg["base_lue"].items()):
+        # Un annonceur présent dans deux fichiers lus d'avance n'est cherché qu'une fois.
+        meilleures = {l["annonceur"]: l for l in lignes if l["annonceur"] not in reg["annonceurs"]}
         noms = {a: nom_nettoye(l.get("nom") or "") for a, l in meilleures.items()}
         a_chercher = sorted({n for n in noms.values() if len(n) >= 3})
         proposes: dict[str, list[str]] = {}
@@ -245,8 +258,16 @@ def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fich
                 preuve = {k: ligne[k] for k in ("lien", "debut", "fin", "aff_min", "aff_max", "annonceur")}
                 preuve["nom"] = ligne.get("nom")
                 registre.noter_verification(reg, domaine, True, preuve, aujourdhui)
-        reg["fichiers_base"].append(i)
+        reg["fichiers_base"].append(int(i))
+        del reg["base_lue"][i]
         sauver(reg)
+
+
+def pendant_frein(reg: dict, n_fichiers: int, aujourdhui: date, lire_fichier, lire_boutique, dormir, sauver=lambda reg: None) -> None:
+    """Transparency bloque : on avance ce qui ne passe pas par lui (Raji, 2026-10-28 : « continuer autre part »).
+    Les fichiers de la base publique qui manquent à la passe, puis les catalogues Shopify des sites déjà validés."""
+    _lire_base(reg, n_fichiers, aujourdhui, lire_fichier, sauver)
+    _catalogues(reg, lire_boutique, dormir, sauver)
 
 
 def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
@@ -373,10 +394,16 @@ def main(argv: list[str]) -> int:
                 except Frein:
                     if essai == ESSAIS_FREIN:
                         raise
-                    reprise = time.strftime("%H:%M", time.localtime(time.time() + PAUSE_FREIN))
-                    print(f"FREIN à {time.strftime('%H:%M')} : Transparency bloque ou freine. Nouvel essai à {reprise} "
-                          f"({essai}/{ESSAIS_FREIN - 1}).", flush=True)
-                    dormir_mural(PAUSE_FREIN)
+                    fin = time.time() + PAUSE_FREIN
+                    print(f"FREIN à {time.strftime('%H:%M')} : Transparency bloque ou freine. Travail sans Transparency, puis "
+                          f"nouvel essai vers {time.strftime('%H:%M', time.localtime(fin))} ({essai}/{ESSAIS_FREIN - 1}).", flush=True)
+                    manquants = max(0, args.fichiers_base - (len(reg.get("fichiers_base", [])) - lus_avant))
+                    try:
+                        pendant_frein(reg, manquants, aujourdhui, base_publique.lire_fichier, catalogue.lire_boutique, dormir_mural,
+                                      sauver=lambda r: registre.sauver(r, chemin))
+                    except Exception as e:  # réseau coupé aussi : ce travail-là reprendra avec la passe
+                        print(f"Travail sans Transparency interrompu ({e}).", flush=True)
+                    dormir_mural(max(0, round(fin - time.time())))
         except TriAttendu as tri:
             code = 6
             (dossier / "a_trier.txt").write_text("".join(d + "\n" for d in tri.domaines), encoding="utf-8")

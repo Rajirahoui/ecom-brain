@@ -39,6 +39,8 @@ def test_fichiers():
     print("fichiers")
     check("prochains fichiers : saute les lus", bp.prochains_fichiers({"fichiers_base": [0, 1, 3]}, 3) == [2, 4, 5])
     check("fin de la base", bp.prochains_fichiers({"fichiers_base": list(range(4998))}, 5) == [4998, 4999])
+    check("prochains fichiers : saute aussi les lus d'avance pendant un frein",
+          bp.prochains_fichiers({"fichiers_base": [0], "base_lue": {"1": [], "2": []}}, 2) == [3, 4])
     check("URL du fichier 7", bp.URL.format(7).endswith("creative-stats/data-000000000007.json"))
 
 

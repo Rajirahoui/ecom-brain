@@ -188,6 +188,30 @@ def test_source_base():
     check("annonceur sans site noté « introuvable »", reg["annonceurs"]["AR10"]["domaine"] is None)
 
 
+def test_pendant_frein():
+    print("pendant un frein : le travail sans Transparency avance")
+    reg = vide()
+    rg.noter_verification(reg, "beaumiroir.fr", True, {"lien": "L", "debut": "2026-07-23", "fin": "2026-10-27"}, J)
+    lus = []
+    def lire_fichier(i, j):
+        lus.append(i)
+        return [LIGNE_BASE_AR9, LIGNE_BASE_AR10]
+    ps.pendant_frein(reg, 2, J, lire_fichier, faux_catalogue, sans_pause)
+    check("fichiers de base lus d'avance", lus == [0, 1] and sorted(reg["base_lue"]) == ["0", "1"], (lus, reg.get("base_lue")))
+    check("pas encore notés lus : leurs domaines restent à trouver", reg["fichiers_base"] == [])
+    check("catalogue du site validé lu", "catalogue" in reg["domaines"]["beaumiroir.fr"])
+    ps.pendant_frein(reg, 2, J, lire_fichier, faux_catalogue, sans_pause)
+    check("un second frein ne lit pas plus de fichiers que la passe n'en demande", lus == [0, 1], lus)
+    client = FauxClient()
+    def interdit(i, j):
+        raise AssertionError(f"fichier {i} relu")
+    sites = ps.collecte(reg, [], 2, J, client, interdit, faux_catalogue, sans_pause)
+    check("reprise : domaines trouvés depuis les fichiers lus d'avance, sans les relire",
+          [s["domaine"] for s in sites] == ["beaumiroir.fr", "petitemendigote.fr"], [s["domaine"] for s in sites])
+    check("reprise : un annonceur présent dans deux fichiers cherché une seule fois", client.appels == ["suggestions", "paires"], client.appels)
+    check("reprise : fichiers notés lus, file vidée", reg["fichiers_base"] == [0, 1] and reg["base_lue"] == {}, (reg["fichiers_base"], reg["base_lue"]))
+
+
 def test_illisible():
     print("réponse illisible")
     reg = vide()
@@ -304,20 +328,25 @@ def test_dormir_mural():
     check("réveil du Mac : une attente déjà écoulée s'arrête aussitôt", pauses == [30], pauses)
 
 
-def _collecte_cli(collecte_factice, fichiers_base=0):
+def _collecte_cli(collecte_factice, fichiers_base=0, travail_qui_plante=False):
     dossier = Path(tempfile.mkdtemp())
     mots_p = dossier / "mots.txt"
     mots_p.write_text("miroir\n", encoding="utf-8")
-    attentes = []
-    vraie, vraie_attente = ps.collecte, ps.dormir_mural
+    attentes, travaux = [], []
+    vraie, vraie_attente, vrai_travail = ps.collecte, ps.dormir_mural, ps.pendant_frein
     ps.collecte, ps.dormir_mural = collecte_factice, attentes.append
+    def travail(reg, n_fichiers, *a, **k):
+        travaux.append(n_fichiers)
+        if travail_qui_plante:
+            raise OSError("réseau coupé")
+    ps.pendant_frein = travail
     try:
         with contextlib.redirect_stdout(io.StringIO()):
             code = ps.main(["collecte", "--mots", str(mots_p), "--fichiers-base", str(fichiers_base), "--dossier", str(dossier / "p"),
                             "--registre", str(dossier / "registre.json")])
     finally:
-        ps.collecte, ps.dormir_mural = vraie, vraie_attente
-    return code, attentes
+        ps.collecte, ps.dormir_mural, ps.pendant_frein = vraie, vraie_attente, vrai_travail
+    return code, attentes, travaux
 
 
 def test_cli_frein_attend_puis_reprend():
@@ -328,14 +357,15 @@ def test_cli_frein_attend_puis_reprend():
         if len(essais) <= 2:
             raise ps.Frein([])
         return []
-    code, attentes = _collecte_cli(freine_deux_fois)
+    code, attentes, travaux = _collecte_cli(freine_deux_fois)
     check("frein : la passe reprend seule et finit (sortie 0)", code == 0 and len(essais) == 3, (code, len(essais)))
     check("frein : 30 min sur l'horloge murale avant chaque reprise", attentes == [1800, 1800], attentes)
+    check("frein : le travail sans Transparency avance pendant chaque attente", len(travaux) == 2, travaux)
     essais.clear()
     def freine_toujours(reg, *a, **k):
         essais.append(1)
         raise ps.Frein([])
-    code, attentes = _collecte_cli(freine_toujours)
+    code, attentes, _ = _collecte_cli(freine_toujours)
     check("frein qui dure 12 h : sortie 3", code == 3 and len(essais) == 25 and len(attentes) == 24, (code, len(essais), len(attentes)))
     demandes = []
     def lit_30_fichiers_puis_freine(reg, mots, n_fichiers, *a, **k):
@@ -344,8 +374,13 @@ def test_cli_frein_attend_puis_reprend():
             reg.setdefault("fichiers_base", []).extend(range(30))
             raise ps.Frein([])
         return []
-    _collecte_cli(lit_30_fichiers_puis_freine, fichiers_base=50)
+    _, _, travaux = _collecte_cli(lit_30_fichiers_puis_freine, fichiers_base=50)
     check("reprise après frein : lit seulement les fichiers de base qui manquent", demandes == [50, 20], demandes)
+    check("pendant le frein : lit d'avance les fichiers de base qui manquent", travaux == [20], travaux)
+    essais.clear()
+    code, attentes, travaux = _collecte_cli(freine_deux_fois, travail_qui_plante=True)
+    check("travail sans Transparency en panne : la passe attend quand même puis reprend",
+          code == 0 and len(essais) == 3 and attentes == [1800, 1800], (code, len(essais), attentes))
 
 
 def test_cli_tri():
@@ -388,6 +423,7 @@ def main():
     test_tri_avant_controle()
     test_tri_garde()
     test_source_base()
+    test_pendant_frein()
     test_illisible()
     test_sites_pour_note()
     test_decisions_retenues()

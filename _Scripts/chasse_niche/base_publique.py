@@ -39,5 +39,6 @@ def lire_fichier(i: int, aujourdhui: date, pays: str = "FR") -> list[dict]:
 
 
 def prochains_fichiers(reg: dict, n: int) -> list[int]:
-    lus = set(reg.get("fichiers_base", []))
+    # « base_lue » : fichiers lus d'avance pendant un frein, dont les domaines restent à trouver sur Transparency.
+    lus = set(reg.get("fichiers_base", [])) | {int(i) for i in reg.get("base_lue", {})}
     return [i for i in range(NB_FICHIERS) if i not in lus][:n]
