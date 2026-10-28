@@ -58,9 +58,9 @@ def entree(couts_kawaii, cout_b1_b6, pid=None, fichiers=()):
     """Entrée productSet. couts_kawaii : {animal: coût} ; fichiers : [(url, alt)].
     pid obligatoire au second passage (sinon doublon)."""
     f = FICHE
-    e = {"title": f["titre"], "handle": HANDLE, "descriptionHtml": fp._description(f), "productType": "Coffret",
+    e = {"title": f["titre"], "handle": HANDLE, "descriptionHtml": fp.sj.description_fiche(HANDLE, fp._description(f)), "productType": "Coffret",
          "vendor": "Calinuage", "status": "DRAFT", "tags": f["tags"],
-         "seo": {"title": f["seo_titre"], "description": f["seo_desc"]}, "metafields": fp.metachamps(f),
+         "seo": fp.sj.seo(HANDLE, f["seo_titre"], f["seo_desc"]), "metafields": fp.metachamps(f),
          "productOptions": [{"name": "Peluche", "values": [{"name": a} for a in ANIMAUX]}],
          "variants": [{"optionValues": [{"optionName": "Peluche", "name": a}], "price": PRIX, "taxable": False,
                        "inventoryPolicy": "CONTINUE",

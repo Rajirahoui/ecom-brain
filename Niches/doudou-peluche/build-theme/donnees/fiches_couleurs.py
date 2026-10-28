@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
+import seo_jotaro as sj  # noqa: E402
 
 BOUTIQUE = "016bth-kb.myshopify.com"
 GID = "gid://shopify/Product/"
@@ -277,8 +278,8 @@ def pages_publiees():
 
 
 def _description(f):
-    return ("".join(f"<p>{p}</p>" for p in f["histoire"])
-            + "<ul>" + "".join(f"<li>{d}</li>" for d in f["details"]) + "</ul>")
+    return sj.description_fiche(f.get("handle"), "".join(f"<p>{p}</p>" for p in f["histoire"])
+                                + "<ul>" + "".join(f"<li>{d}</li>" for d in f["details"]) + "</ul>")
 
 
 def _mf(cle, valeur, type_="single_line_text_field"):
@@ -366,7 +367,7 @@ def creer_famille(env, famille, transport=None, familles=None, valeurs=None):
         entree = {
             "title": f["titre"], "handle": f["handle"], "status": statut, "productType": conf.get("type", "Peluche"),
             "vendor": "Calinuage", "tags": f["tags"], "descriptionHtml": _description(f),
-            "seo": {"title": f["seo_titre"], "description": f["seo_desc"]}, "metafields": metachamps(f, famille, familles),
+            "seo": sj.seo(f["handle"], f["seo_titre"], f["seo_desc"]), "metafields": metachamps(f, famille, familles),
             "files": [{"id": i} for i in photo + slides_famille],
         }
         if conf.get("gabarit_theme"):
@@ -420,7 +421,7 @@ def basculer_famille(env, famille, membres, transport=None, familles=None):
     _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
                 {"p": {"id": src, "title": f["titre"], "handle": f["handle"], "redirectNewHandle": True,
                        "descriptionHtml": _description(f), "tags": f["tags"],
-                       "seo": {"title": f["seo_titre"], "description": f["seo_desc"]},
+                       "seo": sj.seo(f["handle"], f["seo_titre"], f["seo_desc"]),
                        "metafields": metachamps(f, famille, familles),
                        **({"templateSuffix": conf["gabarit_theme"]} if conf.get("gabarit_theme") else {})}},
                 transport=transport), f"{famille} vedette")
@@ -443,7 +444,7 @@ def actualiser_famille(env, famille, membres, transport=None, familles=None):
         f = fiche(famille, valeur, familles)
         _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { field message } } }""",
                     {"p": {"id": pid, "title": f["titre"], "descriptionHtml": _description(f),
-                           "seo": {"title": f["seo_titre"], "description": f["seo_desc"]},
+                           "seo": sj.seo(f["handle"], f["seo_titre"], f["seo_desc"]),
                            "metafields": metachamps(f, famille, familles)}}, transport=transport), f"{famille} {valeur}")
     print(f"famille {famille} : {len(membres)} pages actualisees", flush=True)
 

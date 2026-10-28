@@ -15,6 +15,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ICI))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
+import seo_jotaro as sj  # noqa: E402
 
 BOUTIQUE = "016bth-kb.myshopify.com"
 
@@ -246,14 +247,14 @@ def poser(env, transport=None):
             if n["copy"]:
                 c = n["copy"]
                 _ok(graphql(env, """mutation($c: CollectionInput!) { collectionUpdate(input: $c) { collection { id } userErrors { field message } } }""",
-                            {"c": {"id": ex["id"], "title": c["title"], "seo": c["seo"], "descriptionHtml": f"<p>{c['intro']}</p>"}},
+                            {"c": {"id": ex["id"], "title": c["title"], "seo": sj.seo(n["handle"], c["seo"]["title"], c["seo"]["description"]), "descriptionHtml": f"<p>{c['intro']}</p>"}},
                             transport=transport), n["handle"])
             continue
         if not n["copy"]:
             raise SystemExit(f"{n['handle']} absente et sans copy : la creer par catalogue.py")
         c = n["copy"]
         rep = _ok(graphql(env, """mutation($c: CollectionInput!) { collectionCreate(input: $c) { collection { id } userErrors { field message } } }""",
-                          {"c": {"title": c["title"], "handle": n["handle"], "seo": c["seo"], "descriptionHtml": f"<p>{c['intro']}</p>",
+                          {"c": {"title": c["title"], "handle": n["handle"], "seo": sj.seo(n["handle"], c["seo"]["title"], c["seo"]["description"]), "descriptionHtml": f"<p>{c['intro']}</p>",
                                  "ruleSet": {"appliedDisjunctively": n["disjonctif"], "rules": [
                                      {"column": a, "relation": b, "condition": d} for a, b, d in n["regle"]]}}}, transport=transport), n["handle"])
         ids[n["handle"]] = rep["collection"]["id"]
@@ -282,7 +283,7 @@ def poser(env, transport=None):
             c = f["copy"]
             if c:
                 mfs += [{"ownerId": o, **_mf("intro", c["intro"])}, {"ownerId": o, **_mf("seo_h2", c["seo_h2"])},
-                        {"ownerId": o, **_mf("seo_texte", _rich(c["seo_texte"]), "rich_text_field")},
+                        {"ownerId": o, **_mf("seo_texte", sj.seo_texte_collection(f["handle"], _rich(c["seo_texte"])), "rich_text_field")},
                         {"ownerId": o, **_mf("faq", json.dumps([{"q": q, "a": a} for q, a in c["faq"]], ensure_ascii=False), "json")}]
         for i in range(0, len(mfs), 25):
             _ok(graphql(env, """mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { metafields { id } userErrors { field message } } }""",

@@ -13,6 +13,7 @@ sys.path.insert(0, str(ICI))
 sys.path.insert(0, str(ICI / "maquette-v2"))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
 import cats_seo  # noqa: E402
+import seo_jotaro as sj  # noqa: E402
 
 BOUTIQUE = "016bth-kb.myshopify.com"
 
@@ -61,12 +62,12 @@ def _rich(paragraphes):
         {"type": "paragraph", "children": [{"type": "text", "value": p}]} for p in paragraphes]}, ensure_ascii=False)
 
 
-def _metachamps(x):
+def _metachamps(x, handle):
     m = [{"namespace": "cal", "key": "intro", "type": "single_line_text_field", "value": x["intro"]}]
     if x["seo_h2"]:
         m.append({"namespace": "cal", "key": "seo_h2", "type": "single_line_text_field", "value": x["seo_h2"]})
     if x["seo_texte"]:
-        m.append({"namespace": "cal", "key": "seo_texte", "type": "rich_text_field", "value": _rich(x["seo_texte"])})
+        m.append({"namespace": "cal", "key": "seo_texte", "type": "rich_text_field", "value": sj.seo_texte_collection(handle, _rich(x["seo_texte"]))})
     if x["faq"]:
         m.append({"namespace": "cal", "key": "faq", "type": "json",
                   "value": json.dumps([{"q": q, "a": a} for q, a in x["faq"]], ensure_ascii=False)})
@@ -87,7 +88,7 @@ def poser(env, transport=None):
         existante = graphql(env, "query($h: String!) { collectionByHandle(handle: $h) { id } }",
                             {"h": handle}, transport=transport)["data"]["collectionByHandle"]
         entree = {"title": x["title"], "handle": handle, "descriptionHtml": f"<p>{x['intro']}</p>",
-                  "seo": x["seo"], "metafields": _metachamps(x)}
+                  "seo": sj.seo(handle, x["seo"]["title"], x["seo"]["description"]), "metafields": _metachamps(x, handle)}
         if existante:
             entree["id"] = existante["id"]
             rep = _verifier(graphql(env, """mutation($c: CollectionInput!) {

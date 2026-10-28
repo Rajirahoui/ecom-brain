@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
+import seo_jotaro as sj  # noqa: E402
 
 BOUTIQUE = "016bth-kb.myshopify.com"
 GID = "gid://shopify/Product/"
@@ -466,7 +467,7 @@ FICHES = {
 
 def _description(f):
     corps = "".join(f"<p>{p}</p>" for p in f["histoire"])
-    return corps + "<ul>" + "".join(f"<li>{d}</li>" for d in f["details"]) + "</ul>"
+    return sj.description_fiche(f.get("handle"), corps + "<ul>" + "".join(f"<li>{d}</li>" for d in f["details"]) + "</ul>")
 
 
 def _mf(cle, valeur, type_="single_line_text_field"):
@@ -541,7 +542,7 @@ def poser_fiche(env, cle, transport=None, fiches=None):
             v["selectedOptions"] = [so for so in v["selectedOptions"] if so["name"] not in retirees]
     maj = {"id": f["id"], "title": f["titre"], "handle": f["handle"], "redirectNewHandle": True,
            "descriptionHtml": _description(f), "productType": f.get("type", "Peluche"), "vendor": "Calinuage",
-           "tags": f["tags"], "seo": {"title": f["seo_titre"], "description": f["seo_desc"]}, "metafields": metachamps(f)}
+           "tags": f["tags"], "seo": sj.seo(f["handle"], f["seo_titre"], f["seo_desc"]), "metafields": metachamps(f)}
     if "statut" in f:
         maj["status"] = f["statut"]
     _ok(graphql(env, """mutation($p: ProductUpdateInput!) { productUpdate(product: $p) {

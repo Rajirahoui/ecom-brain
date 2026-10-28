@@ -152,7 +152,10 @@ def recolter(c, requete):
     for x in avant + paa():
         if x not in vues and x.lower() != requete.lower():
             vues.append(x)
-    return {"q": requete, "paa": vues}
+    # Liens bleus du haut de page : sert a caler la longueur d'un texte sur le top 3 (Jotaro 9.7).
+    top = c.js("[...document.querySelectorAll('#search a h3')].map(h=>h.closest('a').href)"
+               ".filter(u=>!u.includes('google.')).slice(0,5)") or []
+    return {"q": requete, "paa": vues, "top": top}
 
 
 def main(argv):

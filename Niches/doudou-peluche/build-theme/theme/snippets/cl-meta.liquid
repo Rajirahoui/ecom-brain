@@ -13,6 +13,17 @@
   endunless
   assign description = page_description | default: shop.description | strip_html | strip_newlines | truncate: 160
   assign og_image = page_image | default: settings.og_image
+  comment
+    Accueil : title et meta de la passe SEO du 28/10, tant que les préférences boutique (hors API) restent vides.
+  endcomment
+  if request.page_type == 'index'
+    if page_title == shop.name
+      assign titre = 'Calinuage, peluches toutes douces et premiers doudous'
+    endif
+    if page_description == blank
+      assign description = 'Offrir une peluche toute douce, un doudou brodé au prénom ou un cadeau de naissance : Calinuage choisit chaque premier ami. Livraison offerte.'
+    endif
+  endif
 -%}
 <title>{{ titre }}</title>
 {%- if description != blank -%}

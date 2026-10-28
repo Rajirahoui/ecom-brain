@@ -120,8 +120,8 @@ def test_catalogue_refuse_une_autre_boutique():
 def test_namespace_au_moins_trois_caracteres():
     import metachamps, catalogue
     espaces = {d["namespace"] for d in metachamps.definitions()}
-    for x in catalogue.collections_attendues().values():
-        espaces |= {m["namespace"] for m in catalogue._metachamps(x)}
+    for h, x in catalogue.collections_attendues().items():
+        espaces |= {m["namespace"] for m in catalogue._metachamps(x, h)}
     assert all(len(e) >= 3 for e in espaces), espaces
 
 
