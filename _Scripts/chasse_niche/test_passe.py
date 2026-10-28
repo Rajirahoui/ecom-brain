@@ -7,6 +7,7 @@ Le client Transparency et les lectures réseau sont remplacés par des faux : au
 
 import contextlib
 import io
+import json
 import sys
 import tempfile
 from datetime import date
@@ -14,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import note  # noqa: E402
 import passe as ps  # noqa: E402
 import registre as rg  # noqa: E402
 
@@ -254,6 +256,26 @@ def test_sites_pour_note():
     check("gardé mais plus validé -> pas rendu", [s["domaine"] for s in ps.sites_pour_note(reg, decisions)] == ["beaumiroir.fr"])
 
 
+def test_cli_note_ecrit_la_page():
+    print("cli note : la note et la page de liens")
+    dossier = Path(tempfile.mkdtemp())
+    reg_p, dec_p = dossier / "registre.json", dossier / "decisions.json"
+    reg = rg.charger(reg_p)
+    preuve = {"lien": "https://adstransparency.google.com/advertiser/AR1/creative/CR1?region=FR", "debut": "2026-07-23", "fin": "2026-10-27",
+              "aff_min": 30000, "aff_max": 35000, "annonceur": "AR1"}
+    rg.noter_verification(reg, "beaumiroir.fr", True, preuve, date.today())
+    rg.sauver(reg, reg_p)
+    dec_p.write_text(json.dumps([{"domaine": "beaumiroir.fr", "garde": True, "niche": "miroirs", "vendeur": "W"}]), encoding="utf-8")
+    with contextlib.redirect_stdout(io.StringIO()) as sortie:
+        code = ps.main(["note", "--decisions", str(dec_p), "--registre", str(reg_p), "--sortie", str(dossier)])
+    passe = rg.charger(reg_p)["derniere_passe"]
+    page = dossier / note.nom_page(passe, date.today())
+    check("sortie 0", code == 0, code)
+    check("note écrite", (dossier / note.nom_fichier(passe, date.today())).exists())
+    check("page de liens écrite à côté", page.exists() and "beaumiroir.fr" in page.read_text(encoding="utf-8"))
+    check("chemin de la page affiché", str(page) in sortie.getvalue(), sortie.getvalue())
+
+
 STUB = """const [code, attente] = [process.argv[3], +(process.argv[4] || 0)];
 if (attente) await new Promise(r => setTimeout(r, attente));
 process.stdout.write(JSON.stringify({mot: 'fait'}) + '\\n');
@@ -426,6 +448,7 @@ def main():
     test_pendant_frein()
     test_illisible()
     test_sites_pour_note()
+    test_cli_note_ecrit_la_page()
     test_decisions_retenues()
     test_client_node()
     test_cli()

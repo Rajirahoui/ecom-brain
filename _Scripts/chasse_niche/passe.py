@@ -433,11 +433,14 @@ def main(argv: list[str]) -> int:
         passe = reg["derniere_passe"] + 1
         fichier = Path(args.sortie) / note.nom_fichier(passe, aujourdhui)
         fichier.write_text(note.rendre_note(sites, passe, aujourdhui), encoding="utf-8")
+        page = Path(args.sortie) / note.nom_page(passe, aujourdhui)
+        page.write_text(note.rendre_page(sites, passe, aujourdhui), encoding="utf-8")
         noter_decisions(reg, decisions, passe)
         registre.noter_rendu(reg, [s["domaine"] for s in sites if not s["deja_vu"]], passe, aujourdhui)
         reg["derniere_passe"] = passe
         registre.sauver(reg, chemin)
         print(fichier)
+        print(page)
         return 0
 
     if args.commande == "reponse":

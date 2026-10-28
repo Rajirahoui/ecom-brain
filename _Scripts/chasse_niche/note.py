@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 from datetime import date
 
 from regle import AFFICHAGES_MIN, JOURS_MIN
@@ -36,6 +37,38 @@ def nom_fichier(passe: int, aujourdhui: date) -> str:
     return f"{aujourdhui.isoformat()} — Chasse sites de niche FR (passe {passe}).md"
 
 
+def nom_page(passe: int, aujourdhui: date) -> str:
+    return f"{aujourdhui.isoformat()} — Chasse sites de niche FR (passe {passe}) — liens à vérifier.html"
+
+
+def _ordre(sites: list[dict]) -> list[dict]:
+    return sorted(sites, key=lambda s: (s["niche"], s["domaine"]))
+
+
+def rendre_page(sites: list[dict], passe: int, aujourdhui: date) -> str:
+    """Page à ouvrir dans le navigateur : le site et l'annonce qui le prouve, un clic chacun (Raji, 2026-10-28)."""
+    e = html.escape
+    lien = lambda url, texte: f'<a href="{e(url)}" target="_blank" rel="noopener">{e(texte)}</a>'
+    lignes = "\n".join(f"<tr><td>{i}</td><td>{e(s['niche'])}</td><td>{lien('https://' + s['domaine'], s['domaine'])}</td>"
+                       f"<td>{lien(s['lien'], 'voir la pub')}</td></tr>" for i, s in enumerate(_ordre(sites), 1))
+    return f"""<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Passe {passe} : liens à vérifier</title>
+<style>
+body {{ font: 15px/1.4 -apple-system, sans-serif; margin: 24px; }}
+table {{ border-collapse: collapse; }}
+th, td {{ padding: 6px 12px; border-bottom: 1px solid #ddd; text-align: left; }}
+th {{ position: sticky; top: 0; background: #fff; }}
+td:first-child {{ color: #888; }}
+a:visited {{ color: #7a3e9d; }}
+</style></head><body>
+<h1>Passe {passe} : {len(sites)} sites, liens à vérifier</h1>
+<p>Note du {aujourdhui.strftime("%d-%m-%Y")}. Chaque lien s'ouvre dans un nouvel onglet. « voir la pub » ouvre l'annonce qui prouve le site, chiffres pour la France. Un lien déjà ouvert change de couleur.</p>
+<table><thead><tr><th>#</th><th>Niche</th><th>Site</th><th>Pub Transparency</th></tr></thead><tbody>
+{lignes}
+</tbody></table></body></html>
+"""
+
+
 def rendre_note(sites: list[dict], passe: int, aujourdhui: date) -> str:
     jour = aujourdhui.strftime("%d-%m-%Y")
     lignes = [
@@ -48,7 +81,7 @@ def rendre_note(sites: list[dict], passe: int, aujourdhui: date) -> str:
         "| Site | Niche | Vendeur | Pub Shopping en France depuis | Affichages en France | Lien de l'annonce | Déjà vu |",
         "|---|---|---|---|---|---|---|",
     ]
-    for s in sorted(sites, key=lambda s: (s["niche"], s["domaine"])):
+    for s in _ordre(sites):
         lignes.append(f"| [{s['domaine']}](https://{s['domaine']}) | {s['niche']} | {s['vendeur']} | {_depuis(s['debut'])} | "
                       f"{_affichages(s['aff_min'], s['aff_max'])} | [annonce]({s['lien']}) | {'oui' if s['deja_vu'] else 'non'} |")
     return "\n".join(lignes) + "\n"

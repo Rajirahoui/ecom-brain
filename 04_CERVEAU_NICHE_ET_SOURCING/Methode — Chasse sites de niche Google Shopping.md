@@ -50,6 +50,8 @@ Google Search n'est pas une source. Il demande un navigateur, et il a bloqué l'
 
 ## Ce que Claude rend, et ce qu'il ne fait pas
 
-Claude rend un tableau avec, pour chaque site : le site, la niche, le vendeur, la date de début des pubs Shopping en France, les affichages en France, le lien de l'annonce et la mention « déjà vu ». Raji a validé ce format le 2026-10-27.
+Claude rend un tableau avec, pour chaque site : le site, la niche, le vendeur, la date de début des pubs Shopping en France, les affichages en France, le lien de l'annonce et la mention « déjà vu ». Raji a validé ce format le 2026-10-27. À côté de la note, une page « liens à vérifier » s'ouvre dans le navigateur : le site et l'annonce, un clic chacun. Raji l'a demandée le 2026-10-28 pour vérifier plus vite.
+
+Sur Transparency, une annonce produit porte le format « Image ». Selon l'endroit où elle passe, elle s'affiche en carte avec prix (résultats Google, onglet Shopping) ou en photo, titre et nom de la boutique (YouTube, Discover). Les deux sont la même annonce, tirée du flux de produits. Une bannière ne passe jamais dans la recherche Google ni dans l'onglet Shopping. L'essentiel des affichages d'une annonce produit se fait dans les résultats Google, au carrousel « produits sponsorisés ».
 
 La rentabilité, le volume de recherche en France et le sourcing restent à Raji. Le registre `Recherches/_registre-chasse-niche.json` garde ce qui a été cherché, vérifié et rendu, ainsi que les réponses de Raji.

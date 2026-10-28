@@ -53,11 +53,27 @@ def test_rendre_note():
 def test_nom_fichier():
     print("nom_fichier")
     check("nom de fichier", n.nom_fichier(1, J) == "2026-10-27 — Chasse sites de niche FR (passe 1).md", n.nom_fichier(1, J))
+    check("nom de la page de liens", n.nom_page(1, J) == "2026-10-27 — Chasse sites de niche FR (passe 1) — liens à vérifier.html", n.nom_page(1, J))
+
+
+def test_rendre_page():
+    # Raji, 2026-10-28 : « une colonne avec les liens des sites et du Google Transparency, c'est plus rapide pour vérifier ».
+    print("rendre_page")
+    louche = dict(SITE_MIROIRSDESIGN, niche="miroirs <ronds> & co")
+    page = n.rendre_page([SITE_GROS, SITE_ITALPOUF, SITE_BEAUMIROIR, louche], 1, J)
+    check("page HTML complète", page.startswith("<!DOCTYPE html>") and page.rstrip().endswith("</html>"))
+    check("titre avec la passe et le nombre de sites", "Passe 1 : 4 sites, liens à vérifier" in page)
+    check("une ligne par site", page.count("<tr><td>") == 4, page.count("<tr><td>"))
+    check("lien du site", '<a href="https://beaumiroir.fr" target="_blank" rel="noopener">beaumiroir.fr</a>' in page)
+    check("lien de l'annonce", '<a href="https://adstransparency.google.com/advertiser/AR1/creative/CR1?region=FR" target="_blank" rel="noopener">voir la pub</a>' in page)
+    check("même ordre que la note", page.index(">beaumiroir.fr<") < page.index(">miroirsdesign.fr<") < page.index(">italpouf.fr<") < page.index(">gros.fr<"))
+    check("texte échappé", "miroirs &lt;ronds&gt; &amp; co" in page and "<ronds>" not in page)
 
 
 def main():
     test_rendre_note()
     test_nom_fichier()
+    test_rendre_page()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")
