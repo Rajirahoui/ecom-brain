@@ -5,7 +5,8 @@ import { pathToFileURL } from 'node:url';
 
 export const FR = 2250;
 const SHOPPING = 4;
-const ECART_MS = 5000;
+// 15 s entre deux appels : à 5 s, l'adresse belge de Raji a pris la page « sorry » après ~220 appels (2026-10-28, 2 h 48).
+export const ECART_MS = 15000;
 const JOUR_MS = 864e5;
 
 export const ymd = date => +date.toISOString().slice(0, 10).replace(/-/g, '');

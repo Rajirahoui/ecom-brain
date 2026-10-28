@@ -6,7 +6,8 @@
   python3 passe.py reponse <domaine> "<texte>" [--registre <chemin>]
   python3 passe.py exclure <mot> [--registre <chemin>]
 
-Sorties de `collecte` : 0 fini, 3 Transparency freine (relancer plus tard, la passe reprend où elle en est),
+Sorties de `collecte` : 0 fini, 3 Transparency freine ou bloque encore après 12 h d'attente sur place (relancer plus tard,
+la passe reprend où elle en est),
 4 réponse de Transparency illisible (s'arrêter et regarder), 5 une passe tourne déjà,
 6 tri attendu : des domaines neufs sont listés dans <dossier>/a_trier.txt. Claude écrit dans un fichier ceux qui ne sont
 pas des sites de niche, lance `tri --ecarter <fichier>`, puis relance la collecte.
@@ -39,6 +40,18 @@ LOT = 20
 LIMITE_SUGGESTIONS = 50  # résultats au plus par mot dans la barre de recherche (reqSuggestions)
 ESSAIS_DOMAINE = 3  # domaines proposés vérifiés au plus par annonceur de la base publique
 PAUSE_BOUTIQUE = 10
+# Une adresse que Google renvoie vers sa page « sorry » le reste des heures (le 2026-10-28 : de 2 h 48 à plus de 7 h 23).
+# La passe attend donc sur place et réessaie toutes les 30 min, 24 fois (12 h), avant de sortir en frein.
+PAUSE_FREIN = 1800
+ESSAIS_FREIN = 25
+
+
+def dormir_mural(secondes: float, maintenant=time.time, pause=time.sleep) -> None:
+    # time.sleep s'arrête quand le Mac dort : capot fermé le 2026-10-28 à 7 h 32, une pause de 30 min a duré 6 h.
+    # On attend donc sur l'horloge murale, par tranches de 30 s, pour repartir dès le réveil.
+    fin = maintenant() + secondes
+    while maintenant() < fin:
+        pause(min(30, fin - maintenant()))
 
 
 class Arret(Exception):
@@ -349,9 +362,21 @@ def main(argv: list[str]) -> int:
         verrou.write_text(str(os.getpid()), encoding="utf-8")
         mots = Path(args.mots).read_text(encoding="utf-8").split()
         code = 0
+        lus_avant = len(reg.get("fichiers_base", []))
         try:
-            collecte(reg, mots, args.fichiers_base, aujourdhui, client_node, base_publique.lire_fichier, catalogue.lire_boutique,
-                     time.sleep, sauver=lambda r: registre.sauver(r, chemin))
+            for essai in range(1, ESSAIS_FREIN + 1):
+                manquants = max(0, args.fichiers_base - (len(reg.get("fichiers_base", [])) - lus_avant))
+                try:
+                    collecte(reg, mots, manquants, aujourdhui, client_node, base_publique.lire_fichier, catalogue.lire_boutique,
+                             dormir_mural, sauver=lambda r: registre.sauver(r, chemin))
+                    break
+                except Frein:
+                    if essai == ESSAIS_FREIN:
+                        raise
+                    reprise = time.strftime("%H:%M", time.localtime(time.time() + PAUSE_FREIN))
+                    print(f"FREIN à {time.strftime('%H:%M')} : Transparency bloque ou freine. Nouvel essai à {reprise} "
+                          f"({essai}/{ESSAIS_FREIN - 1}).", flush=True)
+                    dormir_mural(PAUSE_FREIN)
         except TriAttendu as tri:
             code = 6
             (dossier / "a_trier.txt").write_text("".join(d + "\n" for d in tri.domaines), encoding="utf-8")
@@ -359,7 +384,8 @@ def main(argv: list[str]) -> int:
                   "des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.")
         except Frein:
             code = 3
-            print("ARRÊT : Transparency freine (HTTP 429 ou 5xx, ou délai dépassé). Relancer plus tard, la passe reprendra où elle en est.")
+            print("ARRÊT : Transparency freine ou bloque encore après 12 h d'attente (page « sorry », HTTP 429 ou 5xx, délai dépassé). "
+                  "Relancer plus tard, la passe reprendra où elle en est.")
         except Illisible:
             code = 4
             print("ARRÊT : réponse de Transparency illisible ou appel refusé. Rien n'a été conclu sur le lot en cours.")

@@ -2,7 +2,7 @@
 type: methode
 title: "Chasse aux sites de niche Google Shopping"
 cerveau: NICHE
-updated: 2026-10-27
+updated: 2026-10-28
 tags: [methode, chasse-niche, google-shopping, transparency, concurrents]
 ---
 
@@ -40,9 +40,12 @@ Google Search n'est pas une source. Il demande un navigateur, et il a bloqué l'
 ## Les pièges
 
 - **Annonces mélangées** : c'est l'erreur thomaskent. La preuve vient d'une seule annonce.
+- **Annonces texte** : le filtre Shopping de Transparency renvoie aussi les annonces texte qui ont débordé sur l'onglet Shopping. Seule une annonce produit (format 2 dans la recherche, avec photo et prix) prouve une vente sur Google Shopping. Le 2026-10-28, my-housse.fr avait été validé par une annonce texte de 2021 : environ 1 000 affichages sur Shopping, le reste sur la recherche Google.
 - **Extensions étrangères** : la barre de recherche renvoie aussi des .nl, .de ou .hu. Elles sont écartées.
 - **Marques** : les montres et les bijoux ramènent surtout des marques (Yema, Chopard, Fred). Claude juge au cas par cas, sur le nom de l'annonceur, le site et le volume d'affichages.
-- **Freins** : Transparency et Shopify répondent 429 si on va trop vite. Le rythme est de 5 s entre deux appels Transparency et de 10 s entre deux boutiques. Une coupure de connexion est réessayée trois fois, à 30 s d'intervalle, puis la passe s'arrête comme sur un frein. Une passe arrêtée reprend là où elle s'était arrêtée.
+- **Freins** : Transparency et Shopify répondent 429 si on va trop vite. Le rythme est de 15 s entre deux appels Transparency et de 10 s entre deux boutiques. Une coupure de connexion est réessayée trois fois, à 30 s d'intervalle, puis compte comme un frein. Seul le 429 de Shopify arrête la lecture des catalogues : celui d'un autre hébergeur (défi anti-robot de Vercel ou de Cloudflare) ne bloque que ce site, noté « bloque ». Le 2026-10-28, un site sur Vercel avait coupé les catalogues de 356 sites.
+- **Page « sorry »** : Google renvoie vers sa page « sorry » une adresse qui l'appelle trop, et la lui ferme pendant des heures. Le 2026-10-28, le VPN de Strasbourg puis l'adresse belge de Raji y sont passés, la seconde après environ 220 appels espacés de 5 s : d'où les 15 s. Sur un frein, la passe attend sur place et réessaie toutes les 30 min, 12 h au plus, avant de sortir en frein. On ne teste jamais l'accès avec curl : curl reçoit toujours la page « sorry ».
+- **Mac endormi** : capot fermé, le Mac dort et rien ne tourne. La passe se lance sous `caffeinate -i`, qui empêche la veille tant que le capot reste ouvert, et ses attentes suivent l'horloge murale : au réveil, elle repart aussitôt. Le 2026-10-28, une pause de 30 min a duré 6 h, parce qu'elle suivait une horloge arrêtée pendant la veille.
 - **Aucun clic sur une publicité** : un clic fait payer le concurrent, et des clics automatiques comptent comme de la fraude.
 
 ## Ce que Claude rend, et ce qu'il ne fait pas

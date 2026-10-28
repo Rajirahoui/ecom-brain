@@ -5,6 +5,8 @@ Lancer : python3 _Scripts/chasse_niche/test_passe.py
 Le client Transparency et les lectures réseau sont remplacés par des faux : aucun appel réel.
 """
 
+import contextlib
+import io
 import sys
 import tempfile
 from datetime import date
@@ -286,6 +288,66 @@ def test_cli():
     check("verrou libéré", not reg_p.with_suffix(".verrou").exists())
 
 
+def test_dormir_mural():
+    print("attente sur l'horloge murale")
+    horloge, pauses = [0.0], []
+    def pause(secondes):
+        pauses.append(secondes)
+        horloge[0] += secondes
+    ps.dormir_mural(65, maintenant=lambda: horloge[0], pause=pause)
+    check("attente découpée en tranches de 30 s au plus", pauses == [30, 30, 5], pauses)
+    horloge, pauses = [0.0], []
+    def mac_endormi(secondes):
+        pauses.append(secondes)
+        horloge[0] += 6 * 3600  # capot fermé : l'horloge murale avance de 6 h pendant la tranche
+    ps.dormir_mural(1800, maintenant=lambda: horloge[0], pause=mac_endormi)
+    check("réveil du Mac : une attente déjà écoulée s'arrête aussitôt", pauses == [30], pauses)
+
+
+def _collecte_cli(collecte_factice, fichiers_base=0):
+    dossier = Path(tempfile.mkdtemp())
+    mots_p = dossier / "mots.txt"
+    mots_p.write_text("miroir\n", encoding="utf-8")
+    attentes = []
+    vraie, vraie_attente = ps.collecte, ps.dormir_mural
+    ps.collecte, ps.dormir_mural = collecte_factice, attentes.append
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = ps.main(["collecte", "--mots", str(mots_p), "--fichiers-base", str(fichiers_base), "--dossier", str(dossier / "p"),
+                            "--registre", str(dossier / "registre.json")])
+    finally:
+        ps.collecte, ps.dormir_mural = vraie, vraie_attente
+    return code, attentes
+
+
+def test_cli_frein_attend_puis_reprend():
+    print("CLI : un frein fait attendre la passe, qui reprend seule")
+    essais = []
+    def freine_deux_fois(reg, *a, **k):
+        essais.append(1)
+        if len(essais) <= 2:
+            raise ps.Frein([])
+        return []
+    code, attentes = _collecte_cli(freine_deux_fois)
+    check("frein : la passe reprend seule et finit (sortie 0)", code == 0 and len(essais) == 3, (code, len(essais)))
+    check("frein : 30 min sur l'horloge murale avant chaque reprise", attentes == [1800, 1800], attentes)
+    essais.clear()
+    def freine_toujours(reg, *a, **k):
+        essais.append(1)
+        raise ps.Frein([])
+    code, attentes = _collecte_cli(freine_toujours)
+    check("frein qui dure 12 h : sortie 3", code == 3 and len(essais) == 25 and len(attentes) == 24, (code, len(essais), len(attentes)))
+    demandes = []
+    def lit_30_fichiers_puis_freine(reg, mots, n_fichiers, *a, **k):
+        demandes.append(n_fichiers)
+        if len(demandes) == 1:
+            reg.setdefault("fichiers_base", []).extend(range(30))
+            raise ps.Frein([])
+        return []
+    _collecte_cli(lit_30_fichiers_puis_freine, fichiers_base=50)
+    check("reprise après frein : lit seulement les fichiers de base qui manquent", demandes == [50, 20], demandes)
+
+
 def test_cli_tri():
     print("CLI : arrêt pour tri (sortie 6), puis commande tri")
     import os
@@ -332,6 +394,8 @@ def main():
     test_client_node()
     test_cli()
     test_cli_tri()
+    test_dormir_mural()
+    test_cli_frein_attend_puis_reprend()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")
