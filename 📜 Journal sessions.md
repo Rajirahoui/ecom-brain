@@ -8,6 +8,19 @@ updated: 2026-10-28
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-28] — Chasse aux sites de niche : passe 3 livrée (127 sites), passe 4 lancée
+
+**Fait.**
+- Passe 3 sur 100 mots neufs et sur la base publique. 2 705 domaines ont été triés sur leur nom, et 570 ont été gardés. Leurs campagnes ont été contrôlées annonce par annonce. Sur les 162 sites validés, jugés sur leur nom, leur page d'accueil ou leur catalogue, 127 sites de niche sont gardés, dans 82 niches. Un script a revérifié chaque site contre la règle.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-28 — Chasse sites de niche FR (passe 3)`, avec sa page « liens à vérifier » (commit 5504037).
+- `passe.py note` écrit désormais aussi la page « liens à vérifier » : un clic pour le site, un pour l'annonce (commit 9fa2a0b). Raji l'avait demandée pour vérifier plus vite.
+- Les 22 sites de la passe 2 validés par Raji sont notés au registre : appliques murales, chapeaux, cravates, jouets en bois, tableaux blancs, théières, vasques, veilleuses.
+- Écartés au tri : les généralistes d'un loisir (pêche, cuisine, bébé), les enseignes à plusieurs magasins et les sites étrangers.
+
+**Décision de Raji.** « Quand t'as fini, continue la passe 4, t'arrête pas » : les passes s'enchaînent sans attendre son feu vert.
+
+**Prochaine étape.** Passe 4 lancée à 23 h 17 sur 100 mots neufs (voilage, claustra, poussette, padel, coran…). À l'arrêt « tri attendu », tri sur le nom, puis contrôle des campagnes, note et passe 5. Le capot doit rester ouvert.
+
 ## [2026-10-28] — Chasse aux sites de niche : passe 2 livrée (246 sites), la chasse ne cale plus sur un blocage Google
 
 **Contexte.** La passe 2 s'est arrêtée dans la nuit. Vers 2 h 48, Google a mis l'adresse belge de Raji sur sa page « sorry », après environ 220 appels espacés de 5 s ; l'adresse était rouverte à 13 h 27. À 7 h 32, le Mac s'est endormi capot fermé : une pause de 30 min a duré 6 h. Raji : « trouve un moyen pour que ça ne se reproduise plus du tout », puis « si ça rebloque, continue autre part ».
