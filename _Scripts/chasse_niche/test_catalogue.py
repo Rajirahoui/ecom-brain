@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests de catalogue.py : résumé d'un catalogue Shopify et classement des erreurs.
+"""Tests de catalogue.py : produits lus dans le plan du site et classement des erreurs.
 
 Lancer : python3 _Scripts/chasse_niche/test_catalogue.py
 """
@@ -23,18 +23,6 @@ def check(nom, condition, detail=""):
     else:
         FAILED.append(nom)
         print(f"  ECHEC {nom} {detail}")
-
-
-def test_resume():
-    print("resume")
-    res = cat.resume([{"title": "Miroir arche doré", "product_type": "Miroir"}, {"title": "Miroir rond", "product_type": "Miroir"},
-                      {"title": "Crochet", "product_type": ""}])
-    check("compte", res["nb"] == 3)
-    check("type le plus fréquent d'abord", res["types"][0] == ["Miroir", 2], res["types"])
-    check("type vide -> ?", ["?", 1] in res["types"])
-    check("titres", res["titres"] == ["Miroir arche doré", "Miroir rond", "Crochet"])
-    check("titre coupé à 60", len(cat.resume([{"title": "x" * 80}])["titres"][0]) == 60)
-    check("catalogue vide", cat.resume([]) == {"nb": 0, "types": [], "titres": []})
 
 
 def test_erreurs():
@@ -74,7 +62,7 @@ def test_lire_boutique_429():
     vercel = _erreur_http(429, {"Server": "Vercel", "X-Vercel-Mitigated": "challenge"}, b"<html>challenge</html>")
     try:
         res = _lire_boutique(vercel)
-        check("défi anti-robot d'un autre hébergeur : ce site seul est bloqué", res == {"shopify": False, "titre": None, "erreur": "bloque"}, res)
+        check("défi anti-robot d'un autre hébergeur : ce site seul est bloqué", res == {"shopify": False, "nb": 0, "titres": [], "titre": None, "erreur": "bloque"}, res)
     except cat.Frein:
         check("défi anti-robot d'un autre hébergeur : ce site seul est bloqué", False, "Frein levé")
     for nom, erreur in (("corps local_rate_limited", _erreur_http(429, {}, b"local_rate_limited")),
@@ -86,10 +74,89 @@ def test_lire_boutique_429():
             check(f"frein de Shopify ({nom}) : Frein", True)
 
 
+def _avec_site(pages):
+    """lire_boutique sur un site dont seules ces adresses répondent ; toute autre adresse répond 404."""
+    def lire(url):
+        if url in pages:
+            return pages[url]
+        raise _erreur_http(404)
+    cat._lire, avant = lire, cat._lire
+    try:
+        return cat.lire_boutique("site.fr")
+    finally:
+        cat._lire = avant
+
+
+ACCUEIL = b'<html><head><title>Volets &amp; stores | Site</title></head><body><a href="/contact">Contact</a></body></html>'
+
+
+def test_plan_shopify():
+    print("lire_boutique : plan du site d'une boutique Shopify")
+    index = (b'<sitemapindex><sitemap><loc>https://site.fr/sitemap_pages_1.xml</loc></sitemap>'
+             b'<sitemap><loc>https://site.fr/sitemap_products_1.xml?from=1&amp;to=9</loc></sitemap></sitemapindex>')
+    produits = (b'<urlset><url><loc>https://site.fr/</loc></url><url><loc>https://site.fr/products/tipi-renard-ours</loc>'
+                b'<image:image><image:title>Tipi</image:title></image:image></url><url><loc>https://site.fr/products/tipi</loc></url></urlset>')
+    res = _avec_site({"https://site.fr/sitemap.xml": index, "https://site.fr/sitemap_products_1.xml?from=1&to=9": produits})
+    check("boutique Shopify reconnue", res.get("shopify") is True, res)
+    check("compte les produits, pas l'accueil", res.get("nb") == 2, res)
+    check("titres tirés des adresses, mot seul compris", res.get("titres") == ["tipi renard ours", "tipi"], res)
+
+
+def test_plan_du_site():
+    print("lire_boutique : plan du site annoncé dans robots.txt")
+    index = (b'<?xml version="1.0"?><sitemapindex><sitemap><loc>https://site.fr/sitemap-pages.xml</loc></sitemap>'
+             b'<sitemap><loc>https://site.fr/sitemap-produits.xml</loc></sitemap></sitemapindex>')
+    produits = (b'<urlset><url><loc>https://site.fr/produit/moustiquaire-enroulable-blanche</loc></url>'
+                b'<url><loc>https://site.fr/12-moustiquaire-plissee.html</loc></url>'
+                b'<url><loc>https://site.fr/fr/moustiquaire-fenetre-sur-mesure-p-45.html</loc></url></urlset>')
+    res = _avec_site({"https://site.fr/robots.txt": b"User-agent: *\nSitemap: https://site.fr/plan.xml\n",
+                      "https://site.fr/plan.xml": index, "https://site.fr/sitemap-produits.xml": produits})
+    check("pas Shopify", res.get("shopify") is False, res)
+    check("compte les pages produit", res.get("nb") == 3, res)
+    check("titres tirés des adresses", res.get("titres") == ["moustiquaire enroulable blanche", "moustiquaire plissee",
+                                                             "moustiquaire fenetre sur mesure"], res)
+    plat = (b'<urlset><url><loc>https://site.fr/contact</loc></url><url><loc>https://site.fr/conditions-generales</loc></url>'
+            b'<url><loc>https://site.fr/paillasson-coco-naturel</loc></url><url><loc>https://site.fr/paillasson-welcome</loc></url></urlset>')
+    seul = _avec_site({"https://site.fr/sitemap.xml": plat})
+    check("plan sans index : pages de service écartées", seul.get("titres") == ["paillasson coco naturel", "paillasson welcome"], seul)
+
+
+def test_sans_plan():
+    print("lire_boutique : site sans plan lisible")
+    res = _avec_site({"https://site.fr/": ACCUEIL})
+    check("aucun produit, titre de l'accueil décodé", res == {"shopify": False, "nb": 0, "titres": [], "titre": "Volets & stores | Site",
+                                                              "erreur": "sans-plan"}, res)
+
+
+def test_lire_plans():
+    print("lire_plans : boutiques Shopify une par une avec pause, les autres en parallèle")
+    pauses, lus = [], []
+    def lire(d):
+        lus.append(d)
+        return {"shopify": d.startswith("s"), "nb": 1, "titres": [d]}
+    heb = {"s1.fr": "shopify", "s2.fr": "shopify", "a.fr": "autre", "b.fr": "autre", "m.fr": "mort"}.get
+    res, freine = cat.lire_plans(["s1.fr", "a.fr", "s2.fr", "b.fr", "m.fr"], pauses.append, lire=lire, hebergeur=heb)
+    check("chaque domaine a son plan", sorted(res) == ["a.fr", "b.fr", "m.fr", "s1.fr", "s2.fr"], res)
+    check("site mort : pas lu, noté mort", "m.fr" not in lus and res.get("m.fr", {}).get("erreur") == "mort", res.get("m.fr"))
+    check("10 s de pause après chaque boutique Shopify, aucune après les autres", pauses == [10, 10], pauses)
+    check("pas de frein", freine is False)
+    def freinee(d):
+        if d == "s1.fr":
+            raise cat.Frein(d)
+        return lire(d)
+    lus.clear()
+    res, freine = cat.lire_plans(["s1.fr", "s2.fr", "a.fr"], pauses.append, lire=freinee, hebergeur=heb)
+    check("frein de Shopify : signalé, les boutiques suivantes attendent", freine is True and "s1.fr" not in res and "s2.fr" not in res, res)
+    check("frein de Shopify : les autres sites sont lus quand même", "a.fr" in res, res)
+
+
 def main():
-    test_resume()
     test_erreurs()
     test_lire_boutique_429()
+    test_plan_shopify()
+    test_plan_du_site()
+    test_sans_plan()
+    test_lire_plans()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")

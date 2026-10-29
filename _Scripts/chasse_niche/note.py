@@ -33,11 +33,11 @@ def _affichages(aff_min: int | None, aff_max: int | None) -> str:
     return "?"
 
 
-def nom_fichier(passe: int, aujourdhui: date) -> str:
+def nom_fichier(passe: int | str, aujourdhui: date) -> str:
     return f"{aujourdhui.isoformat()} — Chasse sites de niche FR (passe {passe}).md"
 
 
-def nom_page(passe: int, aujourdhui: date) -> str:
+def nom_page(passe: int | str, aujourdhui: date) -> str:
     return f"{aujourdhui.isoformat()} — Chasse sites de niche FR (passe {passe}) — liens à vérifier.html"
 
 
@@ -45,7 +45,7 @@ def _ordre(sites: list[dict]) -> list[dict]:
     return sorted(sites, key=lambda s: (s["niche"], s["domaine"]))
 
 
-def rendre_page(sites: list[dict], passe: int, aujourdhui: date) -> str:
+def rendre_page(sites: list[dict], passe: int | str, aujourdhui: date) -> str:
     """Page à ouvrir dans le navigateur : le site et l'annonce qui le prouve, un clic chacun (Raji, 2026-10-28)."""
     e = html.escape
     lien = lambda url, texte: f'<a href="{e(url)}" target="_blank" rel="noopener">{e(texte)}</a>'
@@ -69,7 +69,7 @@ a:visited {{ color: #7a3e9d; }}
 """
 
 
-def rendre_note(sites: list[dict], passe: int, aujourdhui: date) -> str:
+def rendre_note(sites: list[dict], passe: int | str, aujourdhui: date) -> str:
     jour = aujourdhui.strftime("%d-%m-%Y")
     lignes = [
         "---", "type: recherche", f"date: {aujourdhui.isoformat()}", "tags: [chasse-niche, google-shopping, transparency]", "---", "",

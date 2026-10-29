@@ -2,15 +2,15 @@
 
   python3 passe.py collecte --mots <fichier> --fichiers-base 50 --dossier <dossier> [--registre <chemin>]
   python3 passe.py tri --ecarter <fichier> [--registre <chemin>]
-  python3 passe.py note --decisions <fichier> [--registre <chemin>] [--sortie <dossier des notes>]
+  python3 passe.py note --decisions <fichier> [--rattrapage] [--registre <chemin>] [--sortie <dossier des notes>]
   python3 passe.py reponse <domaine> "<texte>" [--registre <chemin>]
   python3 passe.py exclure <mot> [--registre <chemin>]
 
 Sorties de `collecte` : 0 fini, 3 Transparency freine ou bloque encore après 12 h d'attente sur place (relancer plus tard,
 la passe reprend où elle en est),
 4 réponse de Transparency illisible (s'arrêter et regarder), 5 une passe tourne déjà,
-6 tri attendu : des domaines neufs sont listés dans <dossier>/a_trier.txt. Claude écrit dans un fichier ceux qui ne sont
-pas des sites de niche, lance `tri --ecarter <fichier>`, puis relance la collecte.
+6 tri attendu : des domaines neufs sont listés dans <dossier>/a_trier.txt, avec les produits lus dans leur plan du site.
+Claude écrit dans un fichier ceux qui ne sont pas des sites de niche, lance `tri --ecarter <fichier>`, puis relance la collecte.
 """
 
 from __future__ import annotations
@@ -169,13 +169,15 @@ def a_trier(reg: dict) -> list[str]:
 
 
 def trier(reg: dict, ecarter: list[str]) -> tuple[int, int, list[str]]:
-    """Tri sur le nom : les domaines listés sortent de la file pour de bon, les autres domaines en attente sont gardés.
+    """Tri sur le plan du site : les domaines listés sortent de la file pour de bon, les autres domaines en attente sont gardés.
     Rend (gardés, écartés, domaines listés qui n'attendaient pas de tri)."""
     attente = a_trier(reg)
     ecartes = {normalise_domaine(d) for d in ecarter if d.strip()}
     for d in attente:
         reg["tri"][d] = "écarté" if d in ecartes else "gardé"
     reg["a_controler"] = [d for d in reg["a_controler"] if reg["tri"].get(d) != "écarté"]
+    for d in ecartes & set(attente):
+        reg.get("plans", {}).pop(d, None)
     n_ecartes = len(ecartes & set(attente))
     return len(attente) - n_ecartes, n_ecartes, sorted(ecartes - set(attente))
 
@@ -270,10 +272,32 @@ def pendant_frein(reg: dict, n_fichiers: int, aujourdhui: date, lire_fichier, li
     _catalogues(reg, lire_boutique, dormir, sauver)
 
 
+def _plans(reg: dict, domaines: list[str], lire_boutique, dormir, sauver, hebergeur) -> None:
+    """Plan du site de chaque domaine en attente de tri : la niche se juge sur les produits, jamais sur le nom seul
+    (Raji, 2026-10-29). Lu par lots de 200, sauvé après chaque lot ; un frein de Shopify fait attendre 30 min."""
+    plans = reg.setdefault("plans", {})
+    for _ in range(3):
+        freine = False
+        for lot in _lots([d for d in domaines if d not in plans], 200):
+            lus, freine = catalogue.lire_plans(lot, dormir, lire=lire_boutique, hebergeur=hebergeur, pause=PAUSE_BOUTIQUE)
+            plans.update(lus)
+            sauver(reg)
+            if freine:
+                break
+        if not freine:
+            return
+        dormir(PAUSE_FREIN)
+
+
 def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
     premier = True
+    plans = reg.get("plans", {})
     for domaine, entree in reg["domaines"].items():
         if not entree.get("valide") or entree.get("rendu") or "catalogue" in entree or "decision" in entree:
+            continue
+        if domaine in plans:  # lu au tri
+            entree["catalogue"] = plans.pop(domaine)
+            sauver(reg)
             continue
         if not premier:
             dormir(PAUSE_BOUTIQUE)
@@ -283,6 +307,14 @@ def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
         except catalogue.Frein:
             return  # Shopify freine : les catalogues manquants seront lus à la prochaine passe
         sauver(reg)
+
+
+def ligne_tri(domaine: str, plan: dict | None) -> str:
+    if not plan:
+        return domaine
+    if plan.get("nb"):
+        return f"{domaine} | {plan['nb']} produits : {' · '.join(plan['titres'][:8])}"
+    return f"{domaine} | sans plan : {plan.get('titre') or plan.get('erreur')}"
 
 
 def candidats(reg: dict) -> list[dict]:
@@ -298,7 +330,7 @@ def noter_decisions(reg: dict, decisions: list[dict], passe: int) -> None:
 
 
 def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, client, lire_fichier, lire_boutique, dormir,
-             sauver=lambda reg: None) -> list[dict]:
+             sauver=lambda reg: None, hebergeur=lambda domaine: "autre") -> list[dict]:
     reg.setdefault("a_controler", [])
     # La barre de recherche trouve les noms qui contiennent le mot : « lampe » trouve déjà les « lampes ». Le pluriel
     # n'apporte quelque chose que si le singulier a atteint la limite de résultats (LIMITE_SUGGESTIONS).
@@ -311,12 +343,16 @@ def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, clie
     _source_base(reg, n_fichiers, aujourdhui, client, lire_fichier, sauver)
     attente = a_trier(reg)
     if attente:
+        _plans(reg, attente, lire_boutique, dormir, sauver, hebergeur)
         sauver(reg)
         raise TriAttendu(attente)
     while reg["a_controler"]:
         lot = reg["a_controler"][:LOT]
         _appel(reg, client, "controle", lot, lambda res: _noter_controles(reg, res, aujourdhui), sauver)
         reg["a_controler"] = [d for d in reg["a_controler"] if d not in lot]
+    plans = reg.get("plans", {})
+    for d in [d for d in plans if (reg["domaines"].get(d) or {}).get("verifie") and not reg["domaines"][d].get("valide")]:
+        del plans[d]
     _catalogues(reg, lire_boutique, dormir, sauver)
     return candidats(reg)
 
@@ -350,6 +386,7 @@ def main(argv: list[str]) -> int:
     p.add_argument("--ecarter", required=True)
     p = sous.add_parser("note", parents=[commun])
     p.add_argument("--decisions", required=True)
+    p.add_argument("--rattrapage", action="store_true", help="passe de rattrapage : ne prend pas de numéro de passe")
     p.add_argument("--sortie", default=str(registre.CHEMIN.parent))
     p = sous.add_parser("reponse", parents=[commun])
     p.add_argument("domaine")
@@ -389,7 +426,7 @@ def main(argv: list[str]) -> int:
                 manquants = max(0, args.fichiers_base - (len(reg.get("fichiers_base", [])) - lus_avant))
                 try:
                     collecte(reg, mots, manquants, aujourdhui, client_node, base_publique.lire_fichier, catalogue.lire_boutique,
-                             dormir_mural, sauver=lambda r: registre.sauver(r, chemin))
+                             dormir_mural, sauver=lambda r: registre.sauver(r, chemin), hebergeur=catalogue.hebergeur_du)
                     break
                 except Frein:
                     if essai == ESSAIS_FREIN:
@@ -406,8 +443,9 @@ def main(argv: list[str]) -> int:
                     dormir_mural(max(0, round(fin - time.time())))
         except TriAttendu as tri:
             code = 6
-            (dossier / "a_trier.txt").write_text("".join(d + "\n" for d in tri.domaines), encoding="utf-8")
-            print(f"TRI : {len(tri.domaines)} domaines à trier sur leur nom -> {dossier / 'a_trier.txt'}. Écris ceux qui ne sont pas "
+            plans = reg.get("plans", {})
+            (dossier / "a_trier.txt").write_text("".join(ligne_tri(d, plans.get(d)) + "\n" for d in tri.domaines), encoding="utf-8")
+            print(f"TRI : {len(tri.domaines)} domaines à trier sur les produits de leur plan du site -> {dossier / 'a_trier.txt'}. Écris ceux qui ne sont pas "
                   "des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.")
         except Frein:
             code = 3
@@ -430,14 +468,17 @@ def main(argv: list[str]) -> int:
     if args.commande == "note":
         decisions = json.loads(Path(args.decisions).read_text(encoding="utf-8"))
         sites = sites_pour_note(reg, decisions)
-        passe = reg["derniere_passe"] + 1
+        # Passe de rattrapage (Raji, 2026-10-29) : les domaines écartés sur leur seul nom, rejugés sur leur plan du site.
+        passe = "de rattrapage" if args.rattrapage else reg["derniere_passe"] + 1
         fichier = Path(args.sortie) / note.nom_fichier(passe, aujourdhui)
         fichier.write_text(note.rendre_note(sites, passe, aujourdhui), encoding="utf-8")
         page = Path(args.sortie) / note.nom_page(passe, aujourdhui)
         page.write_text(note.rendre_page(sites, passe, aujourdhui), encoding="utf-8")
-        noter_decisions(reg, decisions, passe)
-        registre.noter_rendu(reg, [s["domaine"] for s in sites if not s["deja_vu"]], passe, aujourdhui)
-        reg["derniere_passe"] = passe
+        marque = "rattrapage" if args.rattrapage else passe
+        noter_decisions(reg, decisions, marque)
+        registre.noter_rendu(reg, [s["domaine"] for s in sites if not s["deja_vu"]], marque, aujourdhui)
+        if not args.rattrapage:
+            reg["derniere_passe"] = passe
         registre.sauver(reg, chemin)
         print(fichier)
         print(page)

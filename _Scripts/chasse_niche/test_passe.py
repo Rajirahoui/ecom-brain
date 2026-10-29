@@ -165,6 +165,43 @@ def test_tri_avant_controle():
         check("écarté : ne revient pas avec un autre mot", False, tri.domaines)
 
 
+def test_plans_avant_tri():
+    print("plan du site lu avant le tri, jamais le nom seul (règle de Raji, 2026-10-29)")
+    reg = vide()
+    lus = []
+    def lire(d):
+        lus.append(d)
+        return {"shopify": False, "nb": 2, "titres": ["miroir rond", "miroir ovale"]}
+    try:
+        ps.collecte(reg, ["miroir"], 0, J, FauxClient(), None, lire, sans_pause)
+        check("arrêt pour tri", False)
+    except ps.TriAttendu as tri:
+        check("arrêt pour tri", tri.domaines == ["beaumiroir.fr"], tri.domaines)
+    check("plan lu avant le tri", reg.get("plans", {}).get("beaumiroir.fr", {}).get("nb") == 2, reg.get("plans"))
+    try:
+        ps.collecte(reg, ["miroir"], 0, J, FauxClient(), None, lire, sans_pause)
+    except ps.TriAttendu:
+        pass
+    check("relance avant le tri : plan pas relu", lus == ["beaumiroir.fr"], lus)
+    ps.trier(reg, [])
+    lus.clear()
+    sites = ps.collecte(reg, ["miroir"], 0, J, FauxClient(), None, lire, sans_pause)
+    check("catalogue = plan lu au tri, sans nouvelle lecture",
+          len(sites) == 1 and sites[0]["catalogue"]["titres"] == ["miroir rond", "miroir ovale"] and lus == [], (sites, lus))
+    check("plan rangé dans le catalogue", "beaumiroir.fr" not in reg.get("plans", {}), reg.get("plans"))
+
+
+def test_plan_ecarte_oublie():
+    print("domaine écarté au tri : son plan est oublié")
+    reg = vide()
+    try:
+        ps.collecte(reg, ["miroir"], 0, J, FauxClient(), None, faux_catalogue, sans_pause)
+    except ps.TriAttendu:
+        pass
+    ps.trier(reg, ["beaumiroir.fr"])
+    check("plan oublié", reg.get("plans") == {}, reg.get("plans"))
+
+
 def test_tri_garde():
     print("domaine gardé au tri : contrôlé, sans second tri")
     reg = vide()
@@ -274,6 +311,28 @@ def test_cli_note_ecrit_la_page():
     check("note écrite", (dossier / note.nom_fichier(passe, date.today())).exists())
     check("page de liens écrite à côté", page.exists() and "beaumiroir.fr" in page.read_text(encoding="utf-8"))
     check("chemin de la page affiché", str(page) in sortie.getvalue(), sortie.getvalue())
+
+
+def test_cli_note_rattrapage():
+    print("cli note --rattrapage : passe de rattrapage, sans toucher au numéro des passes")
+    dossier = Path(tempfile.mkdtemp())
+    reg_p, dec_p = dossier / "registre.json", dossier / "decisions.json"
+    reg = rg.charger(reg_p)
+    reg["derniere_passe"] = 4
+    preuve = {"lien": "https://adstransparency.google.com/advertiser/AR1/creative/CR1?region=FR", "debut": "2026-07-23", "fin": "2026-10-27",
+              "aff_min": 30000, "aff_max": 35000, "annonceur": "AR1"}
+    rg.noter_verification(reg, "beaumiroir.fr", True, preuve, date.today())
+    rg.sauver(reg, reg_p)
+    dec_p.write_text(json.dumps([{"domaine": "beaumiroir.fr", "garde": True, "niche": "miroirs", "vendeur": "W"}]), encoding="utf-8")
+    with contextlib.redirect_stdout(io.StringIO()):
+        code = ps.main(["note", "--rattrapage", "--decisions", str(dec_p), "--registre", str(reg_p), "--sortie", str(dossier)])
+    reg = rg.charger(reg_p)
+    fichier = dossier / f"{date.today().isoformat()} — Chasse sites de niche FR (passe de rattrapage).md"
+    check("sortie 0", code == 0, code)
+    check("note « passe de rattrapage »", fichier.exists() and "passe de rattrapage" in fichier.read_text(encoding="utf-8"), list(dossier.iterdir()))
+    check("numéro des passes inchangé", reg["derniere_passe"] == 4, reg["derniere_passe"])
+    entree = reg["domaines"]["beaumiroir.fr"]
+    check("rendu et décision notés « rattrapage »", entree.get("passe") == "rattrapage" and entree["decision"]["passe"] == "rattrapage", entree)
 
 
 STUB = """const [code, attente] = [process.argv[3], +(process.argv[4] || 0)];
@@ -414,6 +473,8 @@ def test_cli_tri():
     vraie = ps.collecte
     def tri_attendu(reg, *a, **k):
         reg.setdefault("a_controler", []).extend(["a.fr", "b.fr"])
+        reg["plans"] = {"a.fr": {"shopify": False, "nb": 2, "titres": ["miroir rond", "miroir ovale"]},
+                        "b.fr": {"shopify": False, "nb": 0, "titres": [], "titre": "Miroirs | B", "erreur": "sans-plan"}}
         raise ps.TriAttendu(["a.fr", "b.fr"])
     ps.collecte = tri_attendu
     try:
@@ -422,7 +483,9 @@ def test_cli_tri():
         ps.collecte = vraie
     check("tri attendu -> sortie 6", code == 6, code)
     a_trier = dossier / "p" / "a_trier.txt"
-    check("a_trier.txt : un domaine par ligne", a_trier.exists() and a_trier.read_text(encoding="utf-8") == "a.fr\nb.fr\n")
+    check("a_trier.txt : un domaine par ligne, avec les produits de son plan",
+          a_trier.exists() and a_trier.read_text(encoding="utf-8") == "a.fr | 2 produits : miroir rond · miroir ovale\nb.fr | sans plan : Miroirs | B\n",
+          a_trier.read_text(encoding="utf-8") if a_trier.exists() else None)
     ecarter = dossier / "ecarter.txt"
     ecarter.write_text("b.fr\n", encoding="utf-8")
     reg_p.with_suffix(".verrou").write_text(str(os.getpid()), encoding="utf-8")
@@ -443,12 +506,15 @@ def main():
     test_pluriel_si_limite()
     test_frein_et_reprise()
     test_tri_avant_controle()
+    test_plans_avant_tri()
+    test_plan_ecarte_oublie()
     test_tri_garde()
     test_source_base()
     test_pendant_frein()
     test_illisible()
     test_sites_pour_note()
     test_cli_note_ecrit_la_page()
+    test_cli_note_rattrapage()
     test_decisions_retenues()
     test_client_node()
     test_cli()
