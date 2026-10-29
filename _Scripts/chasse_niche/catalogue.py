@@ -100,13 +100,15 @@ def lire_boutique(domaine: str) -> dict:
         if not brut:
             continue
         shopify = shopify or b"sitemap_products_" in brut
-        adresses = [_propre(a.decode("utf-8", "ignore")) for a in re.findall(rb"<loc>(.*?)</loc>", brut, re.S | re.I)]
+        # PrestaShop met ses adresses en CDATA.
+        adresses = [_propre(re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", a.decode("utf-8", "ignore"), flags=re.S))
+                    for a in re.findall(rb"<loc>(.*?)</loc>", brut, re.S | re.I)]
         if b"<sitemapindex" in brut.lower():
             produits = [a for a in adresses if re.search(r"produ|product", a, re.I)]
             a_lire = (produits or adresses) + a_lire
             continue
         des_produits = bool(re.search(r"produ|product", url, re.I))
-        titres = [t for t in map(_titre_adresse, adresses) if t and (des_produits or (" " in t and not SERVICE.search(t)))]
+        titres = list(dict.fromkeys(t for t in map(_titre_adresse, adresses) if t and (des_produits or (" " in t and not SERVICE.search(t)))))
         if titres:
             return {"shopify": shopify, "nb": len(titres), "titres": [t[:60] for t in titres[:12]]}
     titre = None

@@ -119,6 +119,15 @@ def test_plan_du_site():
             b'<url><loc>https://site.fr/paillasson-coco-naturel</loc></url><url><loc>https://site.fr/paillasson-welcome</loc></url></urlset>')
     seul = _avec_site({"https://site.fr/sitemap.xml": plat})
     check("plan sans index : pages de service écartées", seul.get("titres") == ["paillasson coco naturel", "paillasson welcome"], seul)
+    # Cas de cotepaillasson.com (PrestaShop) : adresses en CDATA ; cas d'avosdim.com : un même produit en plusieurs adresses.
+    presta = (b'<sitemapindex><sitemap><loc>https://www.site.fr/1_fr_0_sitemap.xml</loc></sitemap></sitemapindex>')
+    pages = (b'<urlset><url><loc><![CDATA[https://www.site.fr/contactez-nous]]></loc></url>'
+             b'<url><loc><![CDATA[https://www.site.fr/securite-des-sols/397-tapis-d-evier-versa-lite-79x158-cm.html]]></loc></url>'
+             b'<url><loc><![CDATA[https://www.site.fr/attaches-souples-volet-12.html]]></loc></url>'
+             b'<url><loc><![CDATA[https://www.site.fr/attaches-souples-volet-13.html]]></loc></url></urlset>')
+    res = _avec_site({"https://site.fr/1_index_sitemap.xml": presta, "https://www.site.fr/1_fr_0_sitemap.xml": pages})
+    check("adresses en CDATA lues, doublons fusionnés", res.get("titres") == ["tapis evier versa lite 79x158 cm", "attaches souples volet"]
+          and res.get("nb") == 2, res)
 
 
 def test_sans_plan():
