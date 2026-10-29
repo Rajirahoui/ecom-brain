@@ -16,7 +16,8 @@ updated: 2026-10-05
 - **Outils** : `build-theme/donnees/seo_jotaro*.py` (moteur, gate, textes), `outils/poser_seo.py` (à blanc, puis `--ecrire` avec sauvegarde dans `backup-seo-2026-10-28/` et relecture). Les 5 générateurs lisent le texte Jotaro d'abord : une relance ne l'écrase plus.
 - **Corrigé au passage** : intro de `doudou-personnalise` qui annonçait « lapin, lion, panda ou oie » (seules des oies existent) ; H2 absents sur `bebe` et `coffret-naissance`.
 - **Performances 28 j** : 159 impressions, 0 clic, position moyenne 62 ; `ours-en-peluche` porte 51 impressions avec 4 produits ; le doudou plat léopard est à la position 9,8.
-- **Reste à Raji** : demander l'indexation des 20 fiches hors index dans l'Inspection d'URL (non pilotable par CDP, 3 essais) ; vérifier en relisant 3 ou 4 fiches que le ton lui va.
+- **Indexation (29/10)** : 11 demandes acceptées avant « Quota dépassé » (`_Scripts/gsc_indexer.py`). Reste pour demain : stégosaure vert, oie beige, trio naissance, hérisson, oie blanche, singe orange, oie personnalisée crème et kaki, doudou plat oursons câlins. Le stégosaure vert, l'oie beige et le trio sont déjà indexés depuis.
+- **Reste à Raji** : relire 3 ou 4 fiches pour valider le ton.
 
 ## [2026-10-23] : Calinuage, trio naissance, photos maison des variantes, pages par variante, thème v3 en ligne
 
