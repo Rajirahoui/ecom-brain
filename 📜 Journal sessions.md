@@ -8,6 +8,16 @@ updated: 2026-10-05
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-28/29] : Calinuage, passe SEO format Jotaro sur tout le site
+
+- **Search Console (26/10)** : rien de cassé, aucune pénalité ; 131 pages indexées, 88 fiches sur 106. Accès : compte loris09890 (Chrome debug, authuser=2), l'ADC n'a pas la propriété.
+- **Décisions Raji** : publication directe derrière un gate auto, collections + fiches + metas, vraies questions Google pour les H3, fiches de 150 à 200 mots. Plan : `Niches/doudou-peluche/Plan, SEO format Jotaro toutes pages (2026-10-28).md`.
+- **En ligne et vérifié sur la page servie** : 106 fiches (puces, H2, P, H3, P, 2 à 4 strong, b sur les caractéristiques, un lien collection, meta à l'infinitif) ; 34 collections non vides (intro + 3 ou 4 H3 uniques, 250 à 300 mots, liens vers les sœurs) ; 11 pages (title et meta) ; accueil (title et meta par repli dans `cl-meta`, préférences boutique vides et hors API).
+- **Outils** : `build-theme/donnees/seo_jotaro*.py` (moteur, gate, textes), `outils/poser_seo.py` (à blanc, puis `--ecrire` avec sauvegarde dans `backup-seo-2026-10-28/` et relecture). Les 5 générateurs lisent le texte Jotaro d'abord : une relance ne l'écrase plus.
+- **Corrigé au passage** : intro de `doudou-personnalise` qui annonçait « lapin, lion, panda ou oie » (seules des oies existent) ; H2 absents sur `bebe` et `coffret-naissance`.
+- **Performances 28 j** : 159 impressions, 0 clic, position moyenne 62 ; `ours-en-peluche` porte 51 impressions avec 4 produits ; le doudou plat léopard est à la position 9,8.
+- **Reste à Raji** : demander l'indexation des 20 fiches hors index dans l'Inspection d'URL (non pilotable par CDP, 3 essais) ; vérifier en relisant 3 ou 4 fiches que le ton lui va.
+
 ## [2026-10-23] : Calinuage, trio naissance, photos maison des variantes, pages par variante, thème v3 en ligne
 
 - **Panier** : l'image du panier était la photo AliExpress de la variante sur 23 fiches. Variantes repointées sur la couverture du carrousel (`photos_fournisseur.py`, reconnaît aussi les noms en H).

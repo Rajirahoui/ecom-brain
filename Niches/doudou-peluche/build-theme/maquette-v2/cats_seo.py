@@ -38,7 +38,7 @@ CATS = {
     "perso": {
         "nom": "CollectionPersoV2", "url": "/collections/doudou-personnalise", "tab": "Doudou personnalisé", "court": "Doudou personnalisé",
         "h1": "Doudou personnalisé au prénom",
-        "sous": "Un doudou plat tout doux, brodé au prénom de bébé : lapin, lion, panda ou oie. Le cadeau qui n'appartient qu'à lui.",
+        "sous": "Un doudou plat en gaze, brodé au prénom de bébé : une oie toute ronde, en seize coloris. Le cadeau qui n'appartient qu'à lui.",
         "filtre": "p.type === 'perso'",
         "title": "Doudou personnalisé au prénom de bébé, brodé | Calinuage",
         "meta": "Doudou personnalisé brodé au prénom de bébé : lapin, lion, panda ou oie en gaze de coton. Le cadeau qui n'appartient qu'à lui. Livraison offerte.",

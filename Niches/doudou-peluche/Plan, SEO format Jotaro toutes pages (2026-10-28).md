@@ -103,3 +103,11 @@ Exécution native (une session, un rédacteur) : les tâches s'enchaînent sur l
 
 - [ ] Demandes d'indexation des 20 fiches hors index (Inspection d'URL, compte loris).
 - [ ] Journal, DASHBOARD, `wiki/log` ; commit.
+
+## Bilan (29/10)
+
+Exécuté : tâches 1 à 5 en ligne, vérifiées sur la page servie (thème main). Écarts au plan :
+
+- **Longueur des collections** : la capture du top organique dans `paa_google.py` a rendu des listes vides ; pas de médiane concurrente. Bornes fixées à 250-600 mots, textes écrits entre 250 et 300 mots.
+- **Questions H3** : les requêtes animales rendent surtout des questions parasites (publicité d'une enseigne, Labubu, prix de la viande). Gardées quand elles servent l'acheteur (symbolique du lion, du tigre, du singe, girafon, pingouin, loutre protégée, taille et tissu du plaid, gigoteuse) ; questions d'achat rédigées sinon. Chaque question n'apparaît qu'une fois sur le site (gate).
+- **Indexation** : demandes non faites, l'Inspection d'URL ne se pilote pas par CDP. À faire à la main (quota d'une dizaine par jour) : d'abord les 8 fiches « explorées, non indexées ».

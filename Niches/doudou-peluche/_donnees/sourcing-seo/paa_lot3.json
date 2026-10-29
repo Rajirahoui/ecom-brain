@@ -1,0 +1,99 @@
+{
+ "peluche poussin": {
+  "q": "peluche poussin",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche lion": {
+  "q": "peluche lion",
+  "paa": [
+   "Quelle est la symbolique des lions ?",
+   "Quelle est la peluche la plus rare ?",
+   "Quel cadeau offrir à quelqu'un qui est lion ?",
+   "Quel est le prix d'un bébé lion ?",
+   "0.5",
+   "Quel est le défaut du signe du lion ?",
+   "Quelle est la signification des lions devant une maison ?"
+  ],
+  "top": []
+ },
+ "peluche éléphant": {
+  "q": "peluche éléphant",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche tigre": {
+  "q": "peluche tigre",
+  "paa": [
+   "Où puis-je trouver une peluche tigre pas chère ?",
+   "Quel est le symbolisme du tigre ?",
+   "Quelle est la peluche la plus rare ?",
+   "Quel est le pire ennemi du tigre ?",
+   "0.5",
+   "Où trouver des peluches pas cher ?",
+   "Où peut-on trouver des tigres ?",
+   "Quel est le point faible du tigre ?",
+   "Pourquoi appelle-t-on le tigre de l'amour ?",
+   "Le tigre est-il un animal totem ?"
+  ],
+  "top": []
+ },
+ "peluche panda": {
+  "q": "peluche panda",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche singe": {
+  "q": "peluche singe",
+  "paa": [
+   "Quelle est la peluche à la mode en ce moment ?",
+   "Comment s'appelle la peluche singe ?",
+   "Quelle est la symbolique du singe ?",
+   "Où trouver la peluche Popi ?"
+  ],
+  "top": []
+ },
+ "peluche girafe": {
+  "q": "peluche girafe",
+  "paa": [
+   "Quelle est la symbolique de la girafe ?",
+   "Quelle est la peluche la plus rare au monde ?",
+   "Où trouver le doudou de Sophie la girafe ?",
+   "Quelle est la girafe célèbre ?",
+   "0.5",
+   "Quel est l'ennemi de la girafe ?",
+   "Quel est le nom du bébé de la girafe ?",
+   "Quelle est la peluche la plus vendue au monde ?",
+   "Quelle peluche est à la mode ?",
+   "C'est quoi Labubu ?"
+  ],
+  "top": []
+ },
+ "peluche pingouin": {
+  "q": "peluche pingouin",
+  "paa": [
+   "Quelle est la peluche la plus rare au monde ?",
+   "Le pingouin existe-t-il encore ?",
+   "Quelle est la peluche la plus vendue au monde ?",
+   "Comment s'appelle le bébé d'un pingouin ?",
+   "Quelles sont les peluches qui ont de la valeur ?",
+   "C'est quoi Labubu ?",
+   "Quelle est la symbolique du pingouin ?",
+   "Quel est le pingouin le plus rare du monde ?",
+   "Quel est le nom de la femelle du pingouin ?",
+   "Quelle peluche est à la mode ?",
+   "Quel est le plus vieux doudou du monde ?",
+   "Quelle peluche est tendance sur TikTok ?",
+   "Quel est le nom du cri du pingouin ?",
+   "Comment s'appelle un bébé gorille ?",
+   "Quel est le cousin du pingouin ?"
+  ],
+  "top": []
+ }
+}

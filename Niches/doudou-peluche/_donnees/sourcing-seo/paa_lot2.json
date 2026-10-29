@@ -1,0 +1,60 @@
+{
+ "peluche lapin": {
+  "q": "peluche lapin",
+  "paa": [
+   "Est-il bon de donner une peluche à son lapin ?",
+   "Quelle est la signification d'une peluche de lapin ?",
+   "Quel est le prix d'un Jellycat lapin ?",
+   "Où puis-je trouver un doudou en forme de lapin ?",
+   "0.5",
+   "Quel est le jouet préféré des lapins ?",
+   "Comment dire un lapin je t'aime ?"
+  ],
+  "top": []
+ },
+ "peluche renard": {
+  "q": "peluche renard",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche loup": {
+  "q": "peluche loup",
+  "paa": [
+   "Où acheter la peluche du loup de la pub ?",
+   "Quand va sortir la peluche du loup d'Intermarché ?",
+   "Quel est le prix de la peluche loup Intermarché ?",
+   "Quelle est la peluche la plus rare au monde ?",
+   "Où peut-on trouver le loup de la pub Intermarché ?",
+   "Quelle est la polémique entourant la publicité du loup \"Mal Aimé\" d'Intermarché ?",
+   "Qui fabrique la peluche loup Intermarché ?",
+   "Quel est le prix de la viande de bœuf chez Intermarché ?",
+   "Quel est le prix de la joue de boeuf chez Intermarché ?",
+   "Quelle est la peluche la plus vendue au monde ?",
+   "C'est quoi Labubu ?",
+   "Combien coûte un Labubu ?"
+  ],
+  "top": []
+ },
+ "peluche hérisson": {
+  "q": "peluche hérisson",
+  "erreur": "exception: le pair a ferme le websocket"
+ },
+ "peluche panda roux": {
+  "q": "peluche panda roux",
+  "erreur": "exception: le pair a ferme le websocket"
+ },
+ "peluche vache": {
+  "q": "peluche vache",
+  "erreur": "exception: le pair a ferme le websocket"
+ },
+ "peluche cochon": {
+  "q": "peluche cochon",
+  "erreur": "exception: le pair a ferme le websocket"
+ },
+ "peluche mouton": {
+  "q": "peluche mouton",
+  "erreur": "exception: le pair a ferme le websocket"
+ }
+}

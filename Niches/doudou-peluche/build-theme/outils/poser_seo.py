@@ -84,8 +84,10 @@ def ecrire(env, quoi, donnees, avant, transport=None):
                                                "seo": {"title": d["title"], "description": d["desc"]}}}, transport=transport), h)
         elif quoi == "collections":
             _ok(graphql(env, MAJ_COLL, {"c": {"id": a["id"], "seo": {"title": d["title"], "description": d["desc"]}}}, transport=transport), h)
-            _ok(graphql(env, MFS, {"m": [{"ownerId": a["id"], "namespace": "cal", "key": "seo_texte", "type": "rich_text_field",
-                                          "value": sj.rich(d["blocs"])}]}, transport=transport), h + " seo_texte")
+            m = [{"ownerId": a["id"], "namespace": "cal", "key": "seo_texte", "type": "rich_text_field", "value": sj.rich(d["blocs"])}]
+            m += [{"ownerId": a["id"], "namespace": "cal", "key": k, "type": "single_line_text_field", "value": d[c]}
+                  for c, k in (("h2", "seo_h2"), ("intro", "intro")) if d.get(c)]
+            _ok(graphql(env, MFS, {"m": m}, transport=transport), h + " metachamps")
         else:
             _ok(graphql(env, MFS, {"m": [
                 {"ownerId": a["id"], "namespace": "global", "key": "title_tag", "type": "single_line_text_field", "value": d["title"]},

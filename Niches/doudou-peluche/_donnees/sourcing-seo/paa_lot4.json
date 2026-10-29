@@ -1,0 +1,86 @@
+{
+ "peluche phoque": {
+  "q": "peluche phoque",
+  "paa": [],
+  "top": []
+ },
+ "peluche requin": {
+  "q": "peluche requin",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche loutre": {
+  "q": "peluche loutre",
+  "paa": [
+   "Quels sont les avis sur la peluche loutre ?",
+   "Où puis-je trouver la peluche \"Loutre Qui Respire\" ?",
+   "Est-ce légal d'avoir une loutre ?",
+   "Quel est le prix d'une loutre doudou ?",
+   "0.5",
+   "Est-ce que le doudou loutre s'éteint tout seul ?",
+   "Où puis-je trouver la peluche loutre qui respire de Smyths Toys ?",
+   "Quels sont les avis sur la peluche anti-stress qui respire ?",
+   "Où puis-je trouver un doudou loutre qui respire pour adulte ?",
+   "Où puis-je trouver la peluche Ma Loutre Câlins Bonne Nuit de Fisher-Price ?"
+  ],
+  "top": []
+ },
+ "peluche chat": {
+  "q": "peluche chat",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche chien": {
+  "q": "peluche chien",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "peluche dinosaure": {
+  "q": "peluche dinosaure",
+  "paa": [],
+  "top": []
+ },
+ "couverture doudou": {
+  "q": "couverture doudou",
+  "paa": [
+   "Quel âge un bébé peut-il dormir avec une couverture ?",
+   "Où puis-je trouver une couverture en peluche ?",
+   "Est-il bon pour un bébé de dormir avec un doudou ?",
+   "Quelle est la meilleure couverture pour un bébé ?",
+   "0.5",
+   "Pourquoi gigoteuse et pas couverture ?",
+   "Quand passer de la gigoteuse à la couverture ?",
+   "Quelle peluche peut aider un bébé à dormir ?",
+   "Que faire si ma couverture peluche ?",
+   "Quelle est la couverture la plus douce ?"
+  ],
+  "top": []
+ },
+ "plaid bébé": {
+  "q": "plaid bébé",
+  "paa": [
+   "Quelle taille de plaid pour bébé ?",
+   "Quelle est la meilleure couverture pour bébé ?",
+   "Quel âge mettre une couverture à bébé ?",
+   "Pourquoi gigoteuse et pas couverture ?",
+   "Quelles sont les dimensions d'un plaid pour bébé en tricot ?",
+   "Où puis-je trouver des couvertures pour bébé ?",
+   "Quand bébé dort avec une couverture ?",
+   "Quel tissu pour une couverture bébé ?",
+   "Quelle est la meilleure marque pour les bébés ?",
+   "Quand passer de la gigoteuse à la couverture ?",
+   "Faut-il couvrir un bébé la nuit ?",
+   "Quelle taille pour une couverture de landau ?",
+   "Quels sont les signes qu'un bébé a froid ?",
+   "Est-ce que bébé doit dormir dans le noir ?",
+   "Comment puis-je habiller mon bébé pour dormir la nuit sans gigoteuse ?"
+  ],
+  "top": []
+ }
+}

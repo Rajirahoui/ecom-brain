@@ -1,0 +1,85 @@
+{
+ "doudou bébé": {
+  "q": "doudou bébé",
+  "paa": [
+   "Quand un bébé prend un doudou ?",
+   "Comment dit-on doudou en français ?",
+   "Quel est le doudou préféré des enfants ?",
+   "Quels sont les essentiels pour un bébé de 0 à 6 mois ?",
+   "0.5",
+   "Pourquoi pas de doudou avant 6 mois ?",
+   "Est-il possible de laisser un bébé dormir avec un doudou sur la tête ?"
+  ],
+  "top": []
+ },
+ "doudou personnalisé": {
+  "q": "doudou personnalisé",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "doudou lapin": {
+  "q": "doudou lapin",
+  "paa": [
+   "0.5"
+  ],
+  "top": []
+ },
+ "ours en peluche": {
+  "q": "ours en peluche",
+  "paa": [
+   "Quelle est la signification d'un ours en peluche ?",
+   "Où puis-je trouver des ours en peluche fabriqués en France ?",
+   "Comment s'appelle l'ours en peluche ?",
+   "Quel est le nom d'un ours en peluche connu ?"
+  ],
+  "top": []
+ },
+ "doudou plat": {
+  "q": "doudou plat",
+  "paa": [
+   "Comment faire un doudou plat ?",
+   "Quelle est la taille d'un doudou plat ?",
+   "Quel est le prix d'un doudou zizi ?",
+   "C'est quoi un doudou ?"
+  ],
+  "top": []
+ },
+ "cadeau de naissance": {
+  "q": "cadeau de naissance",
+  "paa": [
+   "Quel cadeau offrir lors d'une naissance ?",
+   "Quel est un cadeau symbolique pour une naissance ?",
+   "Quel est le cadeau de naissance offert ?",
+   "Que puis-je offrir à une femme qui vient d'accoucher ?",
+   "Quel est le cadeau idéal pour un nouveau-né ?",
+   "Quelle est la règle des 4 cadeaux ?",
+   "Quel est un cadeau original pour un bébé ?",
+   "Quel est un bon cadeau de naissance ?",
+   "Quelles sont les traditions de cadeaux de naissance ?",
+   "Quel est un cadeau de naissance typiquement français ?",
+   "Quel est un cadeau utile pour la naissance d'une fille ?",
+   "Quelle somme offrir pour une naissance ?",
+   "Qu'est-ce qui fait plaisir à une femme qui vient d'accoucher ?",
+   "Quel est le cadeau idéal pour une nouvelle maman ?",
+   "Qu'est-ce qu'on offre pour une naissance ?"
+  ],
+  "top": []
+ },
+ "coffret naissance": {
+  "q": "coffret naissance",
+  "paa": [],
+  "top": []
+ },
+ "peluche": {
+  "q": "peluche",
+  "paa": [
+   "Quelle est la peluche à la mode en ce moment ?",
+   "Qui signifie peluche ?",
+   "Quelle est la peluche la plus rare ?",
+   "Quelle est la différence entre peluche et nounours ?"
+  ],
+  "top": []
+ }
+}
