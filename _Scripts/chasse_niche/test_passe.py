@@ -345,6 +345,15 @@ def test_cli_note_rattrapage():
     check("numéro des passes inchangé", reg["derniere_passe"] == 4, reg["derniere_passe"])
     entree = reg["domaines"]["beaumiroir.fr"]
     check("rendu et décision notés « rattrapage »", entree.get("passe") == "rattrapage" and entree["decision"]["passe"] == "rattrapage", entree)
+    rg.noter_verification(reg, "deuxmiroirs.fr", True, preuve, date.today())
+    rg.sauver(reg, reg_p)
+    dec_p.write_text(json.dumps([{"domaine": "deuxmiroirs.fr", "garde": True, "niche": "miroirs", "vendeur": "X"}]), encoding="utf-8")
+    with contextlib.redirect_stdout(io.StringIO()):
+        code = ps.main(["note", "--rattrapage", "2", "--decisions", str(dec_p), "--registre", str(reg_p), "--sortie", str(dossier)])
+    partie = dossier / f"{date.today().isoformat()} — Chasse sites de niche FR (passe de rattrapage, partie 2).md"
+    check("partie 2 : sa propre note, la première n'est pas écrasée", code == 0 and partie.exists() and fichier.exists()
+          and "beaumiroir.fr" in fichier.read_text(encoding="utf-8") and "deuxmiroirs.fr" in partie.read_text(encoding="utf-8"),
+          list(dossier.iterdir()))
 
 
 STUB = """const [code, attente] = [process.argv[3], +(process.argv[4] || 0)];

@@ -2,7 +2,7 @@
 
   python3 passe.py collecte --mots <fichier> --fichiers-base 50 --dossier <dossier> [--registre <chemin>]
   python3 passe.py tri --ecarter <fichier> [--registre <chemin>]
-  python3 passe.py note --decisions <fichier> [--rattrapage] [--registre <chemin>] [--sortie <dossier des notes>]
+  python3 passe.py note --decisions <fichier> [--rattrapage [<partie>]] [--registre <chemin>] [--sortie <dossier des notes>]
   python3 passe.py reponse <domaine> "<texte>" [--registre <chemin>]
   python3 passe.py exclure <mot> [--registre <chemin>]
 
@@ -387,7 +387,8 @@ def main(argv: list[str]) -> int:
     p.add_argument("--ecarter", required=True)
     p = sous.add_parser("note", parents=[commun])
     p.add_argument("--decisions", required=True)
-    p.add_argument("--rattrapage", action="store_true", help="passe de rattrapage : ne prend pas de numéro de passe")
+    p.add_argument("--rattrapage", nargs="?", const="", default=None, metavar="PARTIE",
+                   help="passe de rattrapage, livrée en une ou plusieurs parties : ne prend pas de numéro de passe")
     p.add_argument("--sortie", default=str(registre.CHEMIN.parent))
     p = sous.add_parser("reponse", parents=[commun])
     p.add_argument("domaine")
@@ -470,15 +471,16 @@ def main(argv: list[str]) -> int:
         decisions = json.loads(Path(args.decisions).read_text(encoding="utf-8"))
         sites = sites_pour_note(reg, decisions)
         # Passe de rattrapage (Raji, 2026-10-29) : les domaines écartés sur leur seul nom, rejugés sur leur plan du site.
-        passe = "de rattrapage" if args.rattrapage else reg["derniere_passe"] + 1
+        rattrapage = args.rattrapage is not None
+        passe = (f"de rattrapage, partie {args.rattrapage}" if args.rattrapage else "de rattrapage") if rattrapage else reg["derniere_passe"] + 1
         fichier = Path(args.sortie) / note.nom_fichier(passe, aujourdhui)
         fichier.write_text(note.rendre_note(sites, passe, aujourdhui), encoding="utf-8")
         page = Path(args.sortie) / note.nom_page(passe, aujourdhui)
         page.write_text(note.rendre_page(sites, passe, aujourdhui), encoding="utf-8")
-        marque = "rattrapage" if args.rattrapage else passe
+        marque = "rattrapage" if rattrapage else passe
         noter_decisions(reg, decisions, marque)
         registre.noter_rendu(reg, [s["domaine"] for s in sites if not s["deja_vu"]], marque, aujourdhui)
-        if not args.rattrapage:
+        if not rattrapage:
             reg["derniere_passe"] = passe
         registre.sauver(reg, chemin)
         print(fichier)
