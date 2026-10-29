@@ -20,10 +20,10 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - **1** : erreur inattendue. Lis `collecte.log` avant de relancer.
    - **4** : réponse illisible. Arrête-toi et préviens Raji.
    - **6** : des domaines attendent le tri, passe à l'étape 5.
-5. **Tri.** Règles de Raji : un site se juge sur ses produits, jamais sur son seul nom, et avant qu'on regarde ses campagnes. La collecte a lu le plan du site (sitemap) de chaque domaine. Chaque ligne de `_donnees/a_trier.txt` donne le domaine, son nombre de produits et leurs noms ; sans plan lisible, le titre de l'accueil. Lis le fichier en entier. Écris dans un fichier de `_donnees/`, un par ligne, chaque domaine qui n'est pas une boutique française de niche :
+5. **Tri.** Règles de Raji : un site se juge sur ses produits, jamais sur son seul nom, et avant qu'on regarde ses campagnes. La collecte a lu le plan du site (sitemap) de chaque domaine. Chaque ligne de `_donnees/a_trier.txt` donne le domaine, son nombre de produits et leurs noms ; sans plan lisible, le titre de l'accueil. Lis le fichier en entier. Écris dans un fichier de `_donnees/`, un par ligne, chaque domaine qui n'est pas une boutique de niche. Le pays et la langue ne comptent pas : Raji veut tout site qui a des campagnes en France, et la collecte les vérifie ensuite. Écarte un domaine quand :
    - ses produits couvrent plusieurs familles : généraliste, enseigne, place de marché ;
    - ses produits ne sont pas ceux du mot cherché (« arrangement » pour « rangement ») ;
-   - c'est un site en langue étrangère, un service, un commerce local, un média, un blog ou une marque connue ;
+   - c'est un service, un commerce local, un média, un blog ou une marque connue ;
    - le site est mort.
 
    Un site sans plan lisible se juge sur le titre de son accueil ; dans le doute, garde-le. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.

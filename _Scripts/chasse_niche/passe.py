@@ -32,7 +32,7 @@ import base_publique  # noqa: E402
 import catalogue  # noqa: E402
 import note  # noqa: E402
 import registre  # noqa: E402
-from filtres import est_etranger, est_grande_enseigne, nom_nettoye, normalise_domaine  # noqa: E402
+from filtres import est_grande_enseigne, nom_nettoye, normalise_domaine  # noqa: E402
 from regle import annonce_valide  # noqa: E402
 
 TRANSPARENCY = Path(__file__).with_name("transparency.mjs")
@@ -159,7 +159,8 @@ def dedoublonne(candidats: list[dict]) -> list[dict]:
 
 
 def _a_garder(reg: dict, domaine: str, aujourdhui: date) -> bool:
-    return (bool(domaine) and not est_etranger(domaine) and not est_grande_enseigne(domaine)
+    # Pas de filtre de pays : Raji veut tout site qui a des campagnes en France, où qu'il soit basé (2026-10-29).
+    return (bool(domaine) and not est_grande_enseigne(domaine)
             and reg.get("tri", {}).get(domaine) != "écarté" and registre.a_verifier(reg, domaine, aujourdhui))
 
 
@@ -247,7 +248,7 @@ def _source_base(reg: dict, n_fichiers: int, aujourdhui: date, client, lire_fich
         proposes: dict[str, list[str]] = {}
         for r in client("suggestions", a_chercher) if a_chercher else []:
             doms = [normalise_domaine(x) for x in r.get("domaines") or []]
-            proposes[r["mot"]] = [d for d in dict.fromkeys(doms) if d and not est_etranger(d) and not est_grande_enseigne(d)][:ESSAIS_DOMAINE]
+            proposes[r["mot"]] = [d for d in dict.fromkeys(doms) if d and not est_grande_enseigne(d)][:ESSAIS_DOMAINE]
         paires = [f"{a}={d}" for a, n in noms.items() for d in proposes.get(n, [])]
         trouves: dict[str, str] = {}
         for r in client("paires", paires) if paires else []:

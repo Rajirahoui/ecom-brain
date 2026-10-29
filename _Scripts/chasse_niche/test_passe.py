@@ -58,7 +58,8 @@ class FauxClient:
                 return [{"mot": "table", "domaines": [f"table{i}.fr" for i in range(50)], "annonceurs": []}]
             if elements == ["tables"]:
                 return [{"mot": "tables", "domaines": ["tables-basses.fr"], "annonceurs": []}]
-            return [{"mot": m, "domaines": ["beaumiroir.fr", "horloge.nl", "leroymerlin.fr"], "annonceurs": []} for m in elements]
+            return [{"mot": m, "domaines": ["beaumiroir.fr", "leroymerlin.fr"] + (["horloge.nl"] if m == "horloge" else []), "annonceurs": []}
+                    for m in elements]
         if sous_commande == "controle":
             return [{"domaine": d, "actives7j": 3, "annonces": [ANNONCE_OK]} for d in elements]
         if sous_commande == "annonceur":
@@ -107,7 +108,7 @@ def test_source_mots():
     print("collecte, source mots")
     reg = vide()
     sites = collecte_triee(reg, ["miroir"], 0, FauxClient())
-    check("étranger et enseigne écartés", [s["domaine"] for s in sites] == ["beaumiroir.fr"], sites)
+    check("enseigne écartée", [s["domaine"] for s in sites] == ["beaumiroir.fr"], sites)
     check("preuve en entiers", sites and sites[0]["preuve"]["aff_max"] == 225000, sites)
     check("catalogue joint", sites and sites[0]["catalogue"]["nb"] == 10)
     check("mot noté cherché, pas de pluriel quand le singulier n'atteint pas 50 résultats", "miroir" in reg["mots"] and "miroirs" not in reg["mots"], list(reg["mots"]))
@@ -163,6 +164,17 @@ def test_tri_avant_controle():
         check("écarté : ne revient pas avec un autre mot", reg["a_controler"] == [], reg["a_controler"])
     except ps.TriAttendu as tri:
         check("écarté : ne revient pas avec un autre mot", False, tri.domaines)
+
+
+def test_etranger_garde():
+    print("domaine étranger gardé : seules comptent ses campagnes en France (Raji, 2026-10-29)")
+    reg = vide()
+    try:
+        ps.collecte(reg, ["horloge"], 0, J, FauxClient(), None, faux_catalogue, sans_pause)
+        check("horloge.nl attend le tri", False)
+    except ps.TriAttendu as tri:
+        check("horloge.nl attend le tri", "horloge.nl" in tri.domaines, tri.domaines)
+        check("l'enseigne reste écartée", "leroymerlin.fr" not in tri.domaines, tri.domaines)
 
 
 def test_plans_avant_tri():
@@ -506,6 +518,7 @@ def main():
     test_pluriel_si_limite()
     test_frein_et_reprise()
     test_tri_avant_controle()
+    test_etranger_garde()
     test_plans_avant_tri()
     test_plan_ecarte_oublie()
     test_tri_garde()
