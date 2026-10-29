@@ -34,742 +34,512 @@
   }
  },
  {
-  "domaine": "3drap.com",
+  "domaine": "jouettoys.com",
   "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR14711537528935022593/creative/CR01810143018057990145?region=FR",
-   "debut": "2025-12-03",
+   "lien": "https://adstransparency.google.com/advertiser/AR01878969370760183809/creative/CR17547528451940941825?region=FR",
+   "debut": "2023-10-31",
    "fin": "2026-10-28",
-   "aff_min": 500000,
-   "aff_max": 600000,
-   "annonceur": "AR14711537528935022593",
-   "nom": "3DRap s.r.l."
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR01878969370760183809",
+   "nom": "Sa Lacroix"
   },
   "catalogue": {
-   "shopify": true,
-   "nb": 163,
+   "shopify": false,
+   "nb": 940,
    "titres": [
-    "electronics 3drap feeling pro pc simhub",
-    "wind generators turbine fan 3drap feeling pro",
-    "additional rumbles 3drap feeling upgrade",
-    "brake pedal mod new gen logitech g25 g27 g29 g920 g923 pc ps",
-    "throttle and clutch pedals mod logitech g25 g27 g29 g920 g92",
-    "logitech pro pedals elastomer brake mod pro pc ps xbox",
-    "logitech pro pedals clutch pro kit and throttle mod pc ps xb",
-    "pedals pad extension logitech g25 g27 g29 g920 g923 pc ps xb",
-    "zero backlash pedals mod logitech g25 g27 g29 g920 g923 pc p",
-    "magnetic paddles mod logitech pc ps3 ps4 ps5 xbox",
-    "paddle extenders logitech g27 g29 g920 g923",
-    "clamp bracket replacement morsetto di ricambio logitech pc p"
+    "jouets miniatures agricoles bruder multimarques",
+    "jouets batiments agricoles fermes ecuries bruder kidsglobe",
+    "jouets tracteurs miniatures agricoles bruder multimarques",
+    "jouets machines miniatures agricoles bruder multimarques",
+    "jouets remorques miniatures agricoles bruder multimarques",
+    "jouets animaux figurines miniatures agricoles bruder multima",
+    "jouets accessoires miniatures agricoles bruder multimarques",
+    "jouets figurines miniatures agricoles bruder",
+    "jouets camions miniatures agricoles bruder",
+    "jouets accessoires miniatures agricoles 1st farming fun mult",
+    "porte cles tracteur miniature agricole",
+    "jouets forestier vehicules figurines bruder multimarques"
    ]
   }
  },
  {
-  "domaine": "arrowaybracelets.com",
+  "domaine": "k2skates.com",
   "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR15991121896888336385/creative/CR05456151269712330753?region=FR",
-   "debut": "2025-06-25",
+   "lien": "https://adstransparency.google.com/advertiser/AR11184915280616751105/creative/CR16704246532865523713?region=FR",
+   "debut": "2025-11-17",
    "fin": "2026-10-28",
-   "aff_min": 25000,
-   "aff_max": 30000,
-   "annonceur": "AR15991121896888336385",
-   "nom": "Arroway Modular Bracelets, LLC"
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR11184915280616751105",
+   "nom": "K2 Sports LLC"
   },
   "catalogue": {
-   "shopify": true,
-   "nb": 5,
+   "shopify": false,
+   "nb": 215,
    "titres": [
-    "milanese mesh bracelet amb 19mm",
-    "milanese mesh bracelet amb 20mm",
-    "milanese mesh bracelet amb 21mm",
-    "milanese mesh bracelet amb 22mm",
-    "milanese mesh bracelet amb 18mm"
+    "varsity pro helmet",
+    "alexis ice boa womens ice skate",
+    "alexis ice pro sk262244",
+    "strobe 80mm pack",
+    "varsity helmet purple",
+    "alexis boa inline skates",
+    "alexis ice boa figure blade womens ice skates",
+    "jacquard beanie ks240878",
+    "chain logo hoodie ks251353",
+    "marlee beam ice skate",
+    "alexis pro inline skates",
+    "varsity pro unisex helmet"
    ]
   }
  },
  {
-  "domaine": "bao-aquarium.com",
+  "domaine": "kaiser-remorques.com",
   "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR11889356162736324609/creative/CR04995939115854725121?region=FR",
-   "debut": "2023-11-02",
+   "lien": "https://adstransparency.google.com/advertiser/AR13488287051547672577/creative/CR13409333320580333569?region=FR",
+   "debut": "2025-09-12",
+   "fin": "2026-10-29",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR13488287051547672577",
+   "nom": "Kliken GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 310,
+   "titres": [
+    "la remorque compact",
+    "la standard en 2m 05m 16m",
+    "grande largeur 42m 05m 42m brenderup",
+    "nouvelle xl ridelles de 55cm",
+    "kg brenderup",
+    "plateau basculant kg brenderup",
+    "nouvelle freinee 750kg brenderup",
+    "lider robust kg essieux",
+    "remorque en alu freinee 2m10 1350kg",
+    "lider robust freinee 53m kg",
+    "serie limitee anssems bsx black coal edition",
+    "bockmann alu 2700kg pack pro"
+   ]
+  }
+ },
+ {
+  "domaine": "lunettesalamaison.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16585951691740807169/creative/CR13364103793080270849?region=FR",
+   "debut": "2024-03-21",
+   "fin": "2026-10-29",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR16585951691740807169",
+   "nom": "VADEVER SOLUTIONS, S.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 401,
+   "titres": [
+    "lunettes de soleil",
+    "lunettes de vue",
+    "mia ferguson",
+    "tom harris",
+    "aura sunglasses",
+    "light air",
+    "londonbe hero",
+    "londonbe rock star",
+    "londonbe electric",
+    "londonbe nasty",
+    "hokito ac22",
+    "hokito ac24"
+   ]
+  }
+ },
+ {
+  "domaine": "maroquinerie-badinier.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08292320227702603777/creative/CR11467925811214942209?region=FR",
+   "debut": "2024-12-02",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR08292320227702603777",
+   "nom": "maroquinerie badinier"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 793,
+   "titres": [
+    "sacs mains",
+    "sacs banane sacs bandouliere",
+    "sacs dos",
+    "sac business",
+    "sacs de voyage",
+    "bagages cabine",
+    "trousses de toilette",
+    "porte cartes",
+    "porte monnaie",
+    "etuis cles",
+    "etuis lunettes",
+    "coffrets bijoux"
+   ]
+  }
+ },
+ {
+  "domaine": "minella-maroquinerie.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17777737960272166913/creative/CR11057926712720359425?region=FR",
+   "debut": "2026-03-02",
+   "fin": "2026-10-29",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR17777737960272166913",
+   "nom": "SAVERY II"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 958,
+   "titres": [
+    "sac petite maroquinerie femme",
+    "cartable alexa",
+    "trousse mae",
+    "cabas beck de taille moyenne en cuir logo",
+    "foulard guess",
+    "portefeuille compact zippe ninon de lancel bleu glacier",
+    "portefeuille compact zippe ninon de lancel forest",
+    "trousse oscar",
+    "trousse leila marine",
+    "sac bandouliere giully tweed noir multi",
+    "echarpe unie en cachemire gretel marine gd",
+    "echarpe imprime cachemire et sequins genevia vert"
+   ]
+  }
+ },
+ {
+  "domaine": "mouluresdunord.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17067924537921765377/creative/CR14927620065195982849?region=FR",
+   "debut": "2025-10-02",
+   "fin": "2026-10-28",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR17067924537921765377",
+   "nom": "LES MOULURES DU NORD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 450,
+   "titres": [
+    "boutique",
+    "frise parquet dalles versailles",
+    "parquet teck pont de bateau",
+    "plinthe bois marron fonce 13x100mm arrondie",
+    "plinthe bois blanchie mm arrondie",
+    "parquet merbau massif vernis",
+    "parquet contrecolle chene ep mm long teinte brune",
+    "parquet contrecolle chene ep mm long naturel",
+    "lot baguette dangle pin mm",
+    "lot baguette angle placage chene mm",
+    "baguette angle pin",
+    "parquet baton rompus chene massif salin mm"
+   ]
+  }
+ },
+ {
+  "domaine": "parapluiedecherbourg.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15865400215495245825/creative/CR09673443309070057473?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR15865400215495245825",
+   "nom": "MAPACHE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 66,
+   "titres": [
+    "la boutique",
+    "porsche casting deauville",
+    "le parapluie de cherbourg guillaume larquemain passeport",
+    "le parapluie de cherbourg guillaume larquemain",
+    "le parapluie de cherbourg tournaire paris",
+    "carte cadeau",
+    "hiver de mucha",
+    "day 75e",
+    "le titanic antibourrasque",
+    "housse de transport elysee",
+    "housse de transport le demoiselle",
+    "housse de transport le golf"
+   ]
+  }
+ },
+ {
+  "domaine": "parquets-et-lambris-de-vallereuil.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01664565256178892801/creative/CR02191110156266242049?region=FR",
+   "debut": "2025-02-28",
+   "fin": "2026-10-29",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR01664565256178892801",
+   "nom": "Scierie Parqueterie De Vallereuil"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 80,
+   "titres": [
+    "cire",
+    "colle parquet flottant d3 500g",
+    "colle parquet colle ms polymere soudal",
+    "manche avec rouleau pour vitrificateur mm",
+    "parquet chene colle brut cm de large",
+    "parquet pin cloue simple face cm de large",
+    "huile dure biofa aqua incolore",
+    "vitrificateur mat biofa",
+    "sous couche biofa avant cire",
+    "Parquet chataignier pose cloue simple face cm de large",
+    "huile cire plastor mat",
+    "lambris chataignier brut grain d'orge"
+   ]
+  }
+ },
+ {
+  "domaine": "pergolaswiss.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18156816197633441793/creative/CR00998663467793645569?region=FR",
+   "debut": "2026-03-22",
+   "fin": "2026-10-29",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR18156816197633441793",
+   "nom": "ClimatSun"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 68,
+   "titres": [
+    "meilleures ventes",
+    "plan site",
+    "pergola classic line",
+    "pergola premium",
+    "pergola premium luxe",
+    "store vertical",
+    "paroi vitree",
+    "persienne aluminium",
+    "lampe chauffante",
+    "bandes led",
+    "paroi vitree vitrage fixe",
+    "pergola sur mesure"
+   ]
+  }
+ },
+ {
+  "domaine": "perlesabalorios.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14597855826283593729/creative/CR10296636707168059393?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR14597855826283593729",
+   "nom": "Lianyue Wei"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 597,
+   "titres": [
+    "shop",
+    "terrazo silicona 15mm gris",
+    "hexagonos de silicona terrazo menta 14mm",
+    "hexagonos de silicona terrazo menta 17mm",
+    "clip de chupetero redonda de silicona",
+    "bola de silicona 12mm leopardo dorado",
+    "arcoiris de madera haya",
+    "bolsas de organza naranja",
+    "bolsas de yute",
+    "bolitas de silicona 15mm perla oro",
+    "φ15mm bola de silicona leopardo amarillo",
+    "φ15mm bola de silicona oso leopardo"
+   ]
+  }
+ },
+ {
+  "domaine": "poelesagranulesitalia.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04464803703181803521/creative/CR14296380166128009217?region=FR",
+   "debut": "2024-09-09",
    "fin": "2026-10-28",
    "aff_min": 10000000,
    "aff_max": null,
-   "annonceur": "AR11889356162736324609",
-   "nom": "Asia Importation"
+   "annonceur": "AR04464803703181803521",
+   "nom": "STUFE A PELLET ITALIA S.R.L."
   },
   "catalogue": {
-   "shopify": true,
-   "nb": 833,
+   "shopify": false,
+   "nb": 154,
    "titres": [
-    "pompe newa jet",
-    "pompe compacton eheim jusqua",
-    "multilux led juwel pour vision",
-    "eclairage led leddy slim duo sunny plant aquael noir 16w",
-    "sterilisateur mini uv aquael",
-    "diffuseur dair bubble air led hobby 21cm",
-    "sterilisateur clear uvc eheim 9w",
-    "sterilisateur clear uvc eheim 7w",
-    "detendeur co2 eheim pour bouteille jetable co2",
-    "detendeur co2 double manometre eheim pour bouteille recharge",
-    "indicateur co2 set eheim liquide ml",
-    "diffuseur co2 inox"
+    "shop",
+    "module wifi pour chaudiere granules vulkano assistance dista",
+    "sonde de fumee",
+    "sonde de temperature ambiante",
+    "kit professionnel tresse en fibre de verre",
+    "coudes et te pour poele non hermetique",
+    "conduit fumisterie pour poele non hermetique",
+    "finitions fumisterie pour poele non hermetique",
+    "kit ramonage poele",
+    "kit nettoyage poele granules",
+    "kit de tuyaux evacuation de fumee pour poeles granules non h",
+    "kit ramonage conduits fumee"
    ]
   }
  },
  {
-  "domaine": "coursacs.com",
+  "domaine": "quadrapol.com",
   "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR12990268207548858369/creative/CR05965597020231041025?region=FR",
-   "debut": "2026-04-29",
+   "lien": "https://adstransparency.google.com/advertiser/AR11122110214365511681/creative/CR12198528189537976321?region=FR",
+   "debut": "2026-02-18",
+   "fin": "2026-10-29",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR11122110214365511681",
+   "nom": "Quadrapol Sp. z o.o."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 191,
+   "titres": [
+    "interview laetitia founder of ekovida our new partner",
+    "toilettes seches",
+    "tiny house travel in total freedom",
+    "der boom der tiny houses kleine holzhaeuser auf raedern",
+    "interview mit emilie parthuisot gründerin von atmosylva",
+    "le voilier",
+    "quadrapol designer of tiny house wooden chalets garden studi",
+    "se deplacer en tiny house",
+    "quadrapols erster messeauftritt in frankreich",
+    "le nid",
+    "fishermans hut",
+    "reasons to use wood in construction"
+   ]
+  }
+ },
+ {
+  "domaine": "ruitertassen.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00605432677536890881/creative/CR01845308921787449345?region=FR",
+   "debut": "2023-03-01",
    "fin": "2026-10-28",
    "aff_min": 1000000,
    "aff_max": 1250000,
-   "annonceur": "AR12990268207548858369",
-   "nom": "Antoine, Agbégnégan Seddoh"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 257,
-   "titres": [
-    "sac bandouliere de cours minimaliste",
-    "sac de cours en cotonk",
-    "sac de cours leopard",
-    "sac de cours cuir souple",
-    "sac de cours matelasse",
-    "tote bag de cours ourson en velours",
-    "tote bag elegant",
-    "sac de cours dore",
-    "sac besace de cours kawaii",
-    "sac cabas de cours en velours fraise",
-    "grand sac cabas de cours en simili cuir",
-    "grand sac cabas en velours"
-   ]
-  }
- },
- {
-  "domaine": "deguisementsjarana.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR12381746366194384897/creative/CR07172026833729224705?region=FR",
-   "debut": "2023-12-11",
-   "fin": "2026-10-28",
-   "aff_min": 8000000,
-   "aff_max": 9000000,
-   "annonceur": "AR12381746366194384897",
-   "nom": "JARANA RETAIL, SL"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 997,
-   "titres": [
-    "deguisement superwoman",
-    "perruque elvis king rock",
-    "perruque elvis",
-    "deguisement gomez famille addams homme",
-    "lunettes rockstar couleurs",
-    "maquillage eau jaune",
-    "deguisement the beatles bleu",
-    "deguisement barman smoking seconde peau",
-    "deguisement ensemble moustache",
-    "deguisement fakir homme",
-    "deguisement wilma",
-    "deguisement pirate corsaire sexy"
-   ]
-  }
- },
- {
-  "domaine": "dsg-paddles.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR02967282335168331777/creative/CR16788644512837664769?region=FR",
-   "debut": "2025-11-19",
-   "fin": "2026-10-28",
-   "aff_min": 70000,
-   "aff_max": 80000,
-   "annonceur": "AR02967282335168331777",
-   "nom": "Foamee Pty Ltd"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 124,
-   "titres": [
-    "gti clubsport steering wheel cover",
-    "alcantara steering wheel cover vw",
-    "gti clubsport steering wheel cover mk6",
-    "vw mk7 paddle shifters",
-    "v4 carbon fiber paddles for audi",
-    "deluxe aluminum paddles for audi v4",
-    "custom steering wheel cover for audi",
-    "custom steering wheel cover for bmw",
-    "carbon fiber mk7 paddles for vw",
-    "carbon fiber s6x paddles for vw",
-    "audi carbon fiber v2 paddle shifters",
-    "audi carbon fiber v1 paddle shifters"
-   ]
-  }
- },
- {
-  "domaine": "guedo-outillage.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR10679515002743816193/creative/CR07044769564088860673?region=FR",
-   "debut": "2024-03-15",
-   "fin": "2026-10-28",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR10679515002743816193",
-   "nom": "ETABLISSEMENTS GUEDO SARL"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 953,
-   "titres": [
-    "freud lame de scie onglet bois",
-    "helly hansen polo homme classic",
-    "makita meuleuse mm 2000w ga9050kx coffret",
-    "beta ciseaux electricien acier inoxydable 1128bax",
-    "bosch filtre eau ghp f016800334",
-    "festool sortainer sys sort ref",
-    "hitachi hikoki coffret forets sds plus o5",
-    "festool sac filtre longlife fis ct sys",
-    "gys pince de masse croco t40070 400a",
-    "general pneumatique ponceuse orbitale 150mm gp4643",
-    "festool jeu de lames de scie sauteuses sts sort 25w",
-    "scab cloueur de finition pneumatique lnf50ac"
-   ]
-  }
- },
- {
-  "domaine": "hotwok.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR05161178430561058817/creative/CR02545490785487290369?region=FR",
-   "debut": "2026-04-13",
-   "fin": "2026-10-28",
-   "aff_min": 60000,
-   "aff_max": 70000,
-   "annonceur": "AR05161178430561058817",
-   "nom": "HOT WOK ApS"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 71,
-   "titres": [
-    "hot wok original kw gasstove",
-    "top line table",
-    "hot wok professional kw",
-    "hot wok silverline kw",
-    "hot wok grill pan 325cm",
-    "hot wok paella pan cm",
-    "hot wok paella pan 35cm",
-    "hot wok wok cm",
-    "hot wok dishmat",
-    "hot wok flat burner ring kw",
-    "hot wok storage bag",
-    "hot wok windshield"
-   ]
-  }
- },
- {
-  "domaine": "le-globe-trotteur.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR07602425369022431233/creative/CR09040060461839548417?region=FR",
-   "debut": "2024-03-09",
-   "fin": "2026-10-28",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR07602425369022431233",
-   "nom": "OPUS"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 414,
-   "titres": [
-    "sac de voyage pour costume",
-    "sac de sport cuir homme vintage",
-    "sac de voyage avec rangement chaussures",
-    "sac week end avec compartiment chaussures",
-    "sac de voyage homme en toile",
-    "sac dos vintage",
-    "sac doudoune femme",
-    "sac polochon voyage",
-    "sac dos voyage homme",
-    "sac dos voyage cabine",
-    "sac de voyage cuir noir",
-    "sac de voyage cuir vintage"
-   ]
-  }
- },
- {
-  "domaine": "le-portailfrancais.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR17186422891776835585/creative/CR02586163928211914753?region=FR",
-   "debut": "2025-02-11",
-   "fin": "2026-10-28",
-   "aff_min": 900000,
-   "aff_max": 1000000,
-   "annonceur": "AR17186422891776835585",
-   "nom": "Coprometal SA"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 136,
-   "titres": [
-    "portail battant aluminium mercantour",
-    "portail battant aluminium port cros",
-    "portail battant aluminium provence",
-    "portail battant aluminium ecrins",
-    "portail battant aluminium luberon",
-    "portail battant aluminium bretagne",
-    "portail battant aluminium vosges",
-    "portail battant aluminium paradou",
-    "portail battant aluminium quiberon",
-    "portail battant aluminium occitan",
-    "portail battant aluminium sainte croix",
-    "portail battant aluminium ferrat"
-   ]
-  }
- },
- {
-  "domaine": "mabriq.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR03239189688111595521/creative/CR15100907633218945025?region=FR",
-   "debut": "2025-12-02",
-   "fin": "2026-10-28",
-   "aff_min": 250000,
-   "aff_max": 300000,
-   "annonceur": "AR03239189688111595521",
-   "nom": "MaBriq.fr"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 63,
-   "titres": [
-    "lyken",
-    "blower",
-    "formule",
-    "adventurer",
-    "fantasma",
-    "cadillac eldorado",
-    "chariot elevateur",
-    "skyline gtr r34",
-    "countach",
-    "buggy du desert",
-    "restaurant japonais",
-    "cafe japonais"
-   ]
-  }
- },
- {
-  "domaine": "opticabassol.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR13979415754391420929/creative/CR16880838803344850945?region=FR",
-   "debut": "2025-03-27",
-   "fin": "2026-10-28",
-   "aff_min": 5000000,
-   "aff_max": 6000000,
-   "annonceur": "AR13979415754391420929",
-   "nom": "BASSOL OPTIC, S.L."
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 439,
-   "titres": [
-    "ray ban rj9052s junior new wayfarer",
-    "ray ban rb3548n hexagonal z2",
-    "ray ban rj9060s junior erika 70084v",
-    "ray ban rb4340 wayfarer 63973m",
-    "ray ban rx3582v david",
-    "ray ban rb4165 justin 5x",
-    "ray ban rb3548n hexagonal 91233m",
-    "ray ban rx5206",
-    "ray ban rb4165 justin t5",
-    "ray ban rb4171 erika",
-    "ray ban rb4165 justin 8g",
-    "ray ban rb4165 justin"
-   ]
-  }
- },
- {
-  "domaine": "permaculture-potager.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR14299697409888878593/creative/CR14080498771775455233?region=FR",
-   "debut": "2023-04-22",
-   "fin": "2026-10-28",
-   "aff_min": 6000000,
-   "aff_max": 7000000,
-   "annonceur": "AR14299697409888878593",
-   "nom": "Julien Terziman"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 286,
-   "titres": [
-    "clapier lapin exterieur",
-    "clapier lapin bois",
-    "clapier lapin",
-    "enclos lapin",
-    "enclos lapin exterieur",
-    "cage lapin exterieur",
-    "niche lapin",
-    "enclos lapin xxl",
-    "poulailler metal",
-    "enclos poulailler",
-    "poulailler galvanise",
-    "poulailler xxl"
-   ]
-  }
- },
- {
-  "domaine": "scorepetanque.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR14451331857339383809/creative/CR14538114909960404993?region=FR",
-   "debut": "2025-11-17",
-   "fin": "2026-10-28",
-   "aff_min": 700000,
-   "aff_max": 800000,
-   "annonceur": "AR14451331857339383809",
-   "nom": "AIG DESIGN"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 45,
-   "titres": [
-    "support h125 petanque",
-    "support h125 petanque copie",
-    "support h70 petanque",
-    "support h70 petanque copie",
-    "support roll",
-    "plug classic",
-    "plug fanny gris",
-    "plug fanny rouille",
-    "paire de pions de marquage supplementaire",
-    "roll",
-    "roll bleu",
-    "roll rouille"
-   ]
-  }
- },
- {
-  "domaine": "stick-olivier.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR01239054445208141825/creative/CR03384910463811715073?region=FR",
-   "debut": "2026-03-16",
-   "fin": "2026-10-29",
-   "aff_min": 400000,
-   "aff_max": 450000,
-   "annonceur": "AR01239054445208141825",
-   "nom": "OLIVIER CHRISTOPHE PEREIRA-DAVID"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 937,
-   "titres": [
-    "plaque lumineuse camion prenom personnalisee logos enseigne ",
-    "plaque lumineuse camion prenom personnalisee enseigne led ca",
-    "fond de cabine miroir marseille",
-    "fond de cabine miroir olympique lyonnais plaque lumineuse pe",
-    "fond de cabine miroir stade",
-    "fond de cabine miroir psg deco lumineuse supporter stick oli",
-    "fond de cabine miroir lumineux ovale scania",
-    "fond de cabine miroir lumineux ovale scania pedalier",
-    "fond de cabine miroir lumineux ovale volvo",
-    "fond de cabine miroir lumineux ovale monster",
-    "fond de cabine miroir ovale om plaque lumineuse personnalise",
-    "fond de cabine miroir lumineux ovale assassins creed"
-   ]
-  }
- },
- {
-  "domaine": "telescoperche.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR02128949661526917121/creative/CR07374622880622968833?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-28",
-   "aff_min": 5000000,
-   "aff_max": 6000000,
-   "annonceur": "AR02128949661526917121",
-   "nom": "FOSA"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 74,
-   "titres": [
-    "kit hydro",
-    "tete de loup chevre",
-    "brosse de lavage souple",
-    "report dangle",
-    "tuyau extensible 15m",
-    "cueille fruits adaptateur",
-    "double systeme raclette mouilleur",
-    "brosse gouttieres",
-    "echenilloir",
-    "doseur savon",
-    "buse darrosage jets",
-    "brosse dure faces"
-   ]
-  }
- },
- {
-  "domaine": "twistboxes.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR16954124612000546817/creative/CR16165565592797970433?region=FR",
-   "debut": "2026-01-27",
-   "fin": "2026-10-29",
-   "aff_min": 25000,
-   "aff_max": 30000,
-   "annonceur": "AR16954124612000546817",
-   "nom": "Twistboxes AB"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 9,
-   "titres": [
-    "twistboxes",
-    "locks",
-    "twistboxes mounting kit",
-    "vacme tech ski bag",
-    "vacme tech duffelbag 55l",
-    "vacme tech duffelbag 100l",
-    "vacme tech golfbag",
-    "vacme tech pump",
-    "twistboxes roof box rental"
-   ]
-  }
- },
- {
-  "domaine": "velodrom.cc",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR13178191323309539329/creative/CR15210506917915918337?region=FR",
-   "debut": "2025-04-01",
-   "fin": "2026-10-29",
-   "aff_min": 2500000,
-   "aff_max": 3000000,
-   "annonceur": "AR13178191323309539329",
-   "nom": "Velodrom 5.0 barcelona sl"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 979,
-   "titres": [
-    "maillot pas normal studios manga corta mechanism light anato",
-    "maillot pas normal studios manga corta mechanism dark anatom",
-    "skinsuit pas normal studios mechanism anatomy",
-    "maillot velodrom cycling coterie manga larga olive",
-    "velodrom vcc jersey grey",
-    "maillot velodrom cycling coterie manga corta white vcc",
-    "velodrom handlebar bag orange",
-    "velodrom saddle bag tool black",
-    "velodrom saddle bag tool british green",
-    "velodrom vcc jersey olive",
-    "bolsa manillar velodrom granate",
-    "maillot velodrom coterie manga larga gris"
-   ]
-  }
- },
- {
-  "domaine": "ain-carrelages.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR10788437434954678273/creative/CR11345116564325138433?region=FR",
-   "debut": "2024-01-05",
-   "fin": "2026-10-29",
-   "aff_min": 1500000,
-   "aff_max": 1750000,
-   "annonceur": "AR10788437434954678273",
-   "nom": "SARL AIN CARRELAGES"
+   "annonceur": "AR00605432677536890881",
+   "nom": "Magna Media INC"
   },
   "catalogue": {
    "shopify": false,
-   "nb": 247,
+   "nb": 183,
    "titres": [
-    "piscine et terrasse",
-    "salle de bain",
-    "fournitures et outils",
-    "mis en avant",
-    "carrelage effet bois et parquet",
-    "carrelage effet beton",
-    "carrelage effet marbre",
-    "carrelage effet pierre naturelle",
-    "carrelage effet terrazzo",
-    "les autres effets du carrelage",
-    "carrelage blanc",
-    "carrelage gris"
+    "full grain tan leather briefcase student bag",
+    "veg tan professor satchel briefcase",
+    "brown full grain veg tan leather satchel briefcase",
+    "veg tan classic leather briefcase",
+    "vegetable tanned leather balm",
+    "vegetable tan leather wallet",
+    "veg tan leather pencil case",
+    "black leather pencil bag",
+    "brown full grain leather pencil case",
+    "red full grain leather satchel briefcase for women",
+    "full grain vegetable tan leather professor satchel briefcase",
+    "full grain tan leather satchel briefcase"
    ]
   }
  },
  {
-  "domaine": "alsabrico.fr",
+  "domaine": "serres-tonneau.com",
   "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR02595362906346356737/creative/CR12624595224543363073?region=FR",
-   "debut": "2024-07-17",
+   "lien": "https://adstransparency.google.com/advertiser/AR14474589165376765953/creative/CR11353005817952468993?region=FR",
+   "debut": "2025-01-21",
    "fin": "2026-10-28",
-   "aff_min": 1250000,
-   "aff_max": 1500000,
-   "annonceur": "AR02595362906346356737",
-   "nom": "AKISO SAS"
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR14474589165376765953",
+   "nom": "Les Serres Tonneau"
   },
   "catalogue": {
    "shopify": false,
-   "nb": 598,
+   "nb": 555,
    "titres": [
-    "plaque de liege naturel brut un isolant thermique et phoniqu",
-    "plaque de liege naturel poncee dense isolante",
-    "plaque de liege expanse amorim",
-    "plaque liege expanse rainure languette",
-    "granules de liege en vrac naturel isolant",
-    "sous couche liege en rouleau standard pour sols",
-    "rouleau de liege sous couche isolante haute densite",
-    "sous couche caoutchouc et liege en rouleau",
-    "dalles de liege en sous couche ou parement mural",
-    "steico therm panneau en fibre de bois rigide chants droits",
-    "panneau pare pluie universal en fibre de bois steico",
-    "sous couche parquet ecosilent underfloor en fibre de bois st"
+    "serres tunnel",
+    "serre pied droit",
+    "la serre compacte",
+    "la serre saisons",
+    "abri potager",
+    "la serre saisons plus",
+    "la serre 5eme saison",
+    "la serre primeur",
+    "la serre abri cultures",
+    "serre tomates",
+    "serres arrondies",
+    "tunnel de forcage"
    ]
   }
  },
  {
-  "domaine": "arrca-carrelage.fr",
+  "domaine": "stickerapp.fr",
   "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR05235207448947589121/creative/CR09036917525031419905?region=FR",
-   "debut": "2025-09-06",
-   "fin": "2026-10-29",
-   "aff_min": 150000,
-   "aff_max": 175000,
-   "annonceur": "AR05235207448947589121",
-   "nom": "MDSA"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 295,
-   "titres": [
-    "round lampe boule avec telecommande sans fil",
-    "deimos noir applique exterieure murale",
-    "mauri noir applique exterieure murale",
-    "goura noir applique exterieure murale",
-    "gilvus noir applique exterieure murale",
-    "sibus noir applique exterieure murale",
-    "film geotextile 100gr terrasse 1x25m soit 25m",
-    "greenplac vert plaque consolidation pour gazon jouplast",
-    "ecarteur de mm pour dalle jouplast 80pcs",
-    "cross dalle 3mm croisillon stabilisateur jouplast 48pcs",
-    "plogom souple pour dalles jouplast mm",
-    "plot reglable jouplast terrasse dalles 20mm mm"
-   ]
-  }
- },
- {
-  "domaine": "bachet.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR00923058531416932353/creative/CR08123333476721098753?region=FR",
-   "debut": "2026-02-18",
-   "fin": "2026-10-29",
-   "aff_min": 50000,
-   "aff_max": 60000,
-   "annonceur": "AR00923058531416932353",
-   "nom": "D.BACHET"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 157,
-   "titres": [
-    "mot de passe oublie",
-    "details de la commande",
-    "suivi commande invite",
-    "nouveaux produits",
-    "meilleures ventes",
-    "way to love",
-    "sweet side of love",
-    "alliance homme diamants noirs sweet side of love grand model",
-    "bridge to unity",
-    "sense of light",
-    "wrapped in love",
-    "light in paris"
-   ]
-  }
- },
- {
-  "domaine": "bicistickers.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR11855012779603787777/creative/CR16780092786274729985?region=FR",
-   "debut": "2025-11-30",
-   "fin": "2026-10-28",
-   "aff_min": 40000,
-   "aff_max": 45000,
-   "annonceur": "AR11855012779603787777",
-   "nom": "Brdy Ventures s.r.o."
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 25,
-   "titres": [
-    "stranka nenalezena",
-    "mapa stránek",
-    "paypal repeat",
-    "hokejove samolepky",
-    "samolepky na helmy",
-    "vseobecne obchodni podminky",
-    "samolepky se jmenem na helmu proc je skvely napad mit na hel",
-    "nejlehci kolo na svete roce",
-    "samolepky se jmenem na cyklistiku hokej dalsi sporty persona",
-    "nejdulezitejsich vitaminu doplnku stravy pro cyklisty",
-    "top nejlehcich silnicnich kol sezony",
-    "nejlepsich cyklistickych aplikaci roce snadno sledujte sve j"
-   ]
-  }
- },
- {
-  "domaine": "clotures-emilio.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR07826560058430324737/creative/CR00383655083360911361?region=FR",
-   "debut": "2024-10-26",
-   "fin": "2026-10-29",
-   "aff_min": 500000,
-   "aff_max": 600000,
-   "annonceur": "AR07826560058430324737",
-   "nom": "Wolabu Comunicaciones S.L."
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 126,
-   "titres": [
-    "shop",
-    "rollo malla plastificada verde",
-    "alambre",
-    "alambre de espino galvanise kilos mm",
-    "grapadora con cargador profesional grapas",
-    "grapas galvanise cajas de unidades vr18",
-    "grapas verdes cajas de unidades vr18",
-    "tensor para alambre galvanise",
-    "tensor para alambre verde",
-    "abrazadera arranque galvanise",
-    "abrazadera central galvanise",
-    "abrazadera esquina galvanise"
-   ]
-  }
- },
- {
-  "domaine": "deboxe.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR14342985217034158081/creative/CR04583154447600844801?region=FR",
+   "lien": "https://adstransparency.google.com/advertiser/AR10167239135065014273/creative/CR05771517610017423361?region=FR",
    "debut": "2023-03-01",
    "fin": "2026-10-29",
-   "aff_min": 600000,
-   "aff_max": 700000,
-   "annonceur": "AR14342985217034158081",
-   "nom": "บริษัท บ็อกเซนส์ จำกัด"
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR10167239135065014273",
+   "nom": "StickerApp Sweden AB"
   },
   "catalogue": {
    "shopify": false,
-   "nb": 760,
+   "nb": 542,
    "titres": [
-    "cust shorts",
-    "cust shorts kids",
-    "knbsh custom",
-    "cust boxing gloves",
-    "kids custom gloves",
-    "knbsh custom kids",
-    "cust fight robe",
-    "nationman ankle blue",
-    "nationman ankle lemon",
-    "nationman ankle black",
-    "nationman ankle purple",
-    "nationman ankle pink"
+    "llms ctx.txt",
+    "sticker academy",
+    "etiquettes pour bougies meilleures etiquettes pour pots",
+    "signe astrologique materiau sticker",
+    "difference stickers pixie dust pailletes",
+    "stickers miroir prismatiques ou pailletes quel effet choisir",
+    "stickers reflechissants visibles meme dans le noir",
+    "comment utiliser lediteur stickerapp astuces pour creer vos ",
+    "pourquoi les tatouages temporaires sont ils les favoris des ",
+    "les meilleurs autocollants pour ton ordinateur portable",
+    "stickers pour gourdes",
+    "pourquoi les stickers mats sont ils si populaires"
+   ]
+  }
+ },
+ {
+  "domaine": "toppuzzleshop.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18388411082025730049/creative/CR07663906709173174273?region=FR",
+   "debut": "2025-05-10",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR18388411082025730049",
+   "nom": "Liu Pei Pei"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 999,
+   "titres": [
+    "products",
+    "bill bell painting jigsaw puzzle 900pcs vox puzzle christmas",
+    "bill bell painting jigsaw puzzle 1000pcs vox puzzle circus",
+    "afternoon on the veranda jigsaw puzzle 900pcs vox puzzle bar",
+    "barbara mock painting jigsaw puzzle 900pcs vox puzzle summer",
+    "victorian poetry jigsaw puzzle 900pcs vox puzzle barbara moc",
+    "grandmas garden jigsaw puzzle 1000pcs vox puzzle barbara moc",
+    "1000pcs jigsaw puzzle botop nordic town scenery",
+    "1000pcs jigsaw puzzle botop kanagawa",
+    "waiting for friends jigsaw puzzle 1000pcs vox puzzle barbara",
+    "1000pcs art puzzle vox puzzle world landmarks",
+    "1000pcs art puzzle vox puzzle greece view"
    ]
   }
  }
