@@ -8,6 +8,21 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-29] — Chasse aux sites de niche : passe de rattrapage livrée (45 sites), passe 5 reprise
+
+**Contexte.** Les passes 2 à 4 avaient écarté 3 887 domaines sur leur seul nom. Raji : « base-toi sur leur sitemap à chaque fois ». Il a mis la passe 5 en pause et demandé une passe de rattrapage, sans remontrer les sites déjà vus en passes 1 à 4. Il a aussi corrigé une règle que j'avais ajoutée : seuls comptent les sites qui ont des campagnes Google Ads en France, quels que soient leur pays et leur langue.
+
+**Fait.**
+- Tri refait sur le plan du site (sitemap) de chaque domaine : 1 420 domaines français gardés sur 3 887, plus 225 étrangers sur 612. Les 1 645 ont été contrôlés en 4 parties, en commençant par les boutiques Shopify de 2 à 1 000 produits.
+- Livré : partie 1, 23 sites (commit 6b31e8f) ; partie 2, 12 sites (a92c2e7) ; partie 3, 10 sites (c05d59a). La partie 4 n'a donné que 3 sites neufs, tous illisibles (708eed8). Notes : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-29 — Chasse sites de niche FR (passe de rattrapage, partie N)`, chacune avec sa page « liens à vérifier ».
+- Écartés au jugement : les généralistes de l'outillage, de la piscine, de la pêche et de la maroquinerie, les commerces locaux, les marques connues (K2, Le Parapluie de Cherbourg, Hirsch) et la mode femme (gate HALAL).
+- Correctif (commit a1eefba) : certains sites n'ont de certificat que pour « www. », et leur catalogue revenait vide (avospas.com, bocca-sacs.com, wilhelminadesigns.com). Le script les relit désormais sur www.
+- Au total, 564 sites livrés depuis le 27-10.
+
+**En attente.** armoireplus.fr, latour-remorques.fr, master-outillage.com, outillage2000.com et sacet.com passent la règle, mais leur page répond 403 (protection anti-robot). Pas de contournement : ils restent candidats.
+
+**Prochaine étape.** Passe 5 reprise à 21 h 08 (Raji : « continue avec la 5 et enchaîne »). Elle lit les 42 fichiers de la base publique qui lui manquent, puis le plan du site des 1 250 domaines en attente. Ensuite : tri sur les produits, contrôle des campagnes, note, puis passe 6 sur des mots neufs, sans attendre.
+
 ## [2026-10-29] — Chasse aux sites de niche : passe 4 livrée (85 sites), passe 5 lancée
 
 **Fait.**
