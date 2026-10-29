@@ -6,7 +6,7 @@ date: 2026-10-29
 
 # Six statiques répliques concurrents : plan d'exécution
 
-> **Pour l'agent :** exécuter avec `superpowers:executing-plans`, tâche par tâche, cases `- [ ]`.
+> **Pour l'agent :** exécuter avec `superpowers:executing-plans`, tâche par tâche, cases `- [x]`.
 
 **But :** six statiques Meta Calinuage répliquées des statiques concurrentes prouvées (méthode Qamar 055/067 : visuel du concurrent + notre produit → img2img, texte posé par code), filtre HALAL. Aucune pub n'est créée : Raji valide les images puis lance.
 
@@ -42,7 +42,7 @@ date: 2026-10-29
 Obtenu dans `refs/ads-concurrents/` : corolle (callouts « compagnon pour la vie »), kaloo-retarg-a/b (packshot + prix CTA), jellycat-crea-1 (héros fond bleu + avion), jellycat-crea-2 (flat-lay collection), jellycat-crea-3/4/5 (scène narrative, packshots), bekebobo-crea-0 (boîte kraft cadeau), bekebobo-1452867516438893 (modal), keeplove-contraste (angle ennemi, texte seulement). Doudou et Compagnie et ma-peluche.fr : zéro statique active au 29/10.
 
 - [x] Captures faites et triées (déchets hors marché supprimés).
-- [ ] Commit `docs(calinuage): captures statiques concurrents (ads library)`.
+- [x] Commit `docs(calinuage): captures statiques concurrents (ads library)`.
 
 ### Tâche 2 : six entrées dans statiques.py
 
@@ -61,25 +61,25 @@ Obtenu dans `refs/ads-concurrents/` : corolle (callouts « compagnon pour la vie
 | meta-coffret | cadeau | bekebobo-crea-0 | couverture-doudou + plaid-bebe | « Prêt à offrir. » | img2img : boîte kraft nouée, étiquette vierge, sur plaid |
 | meta-banc | native | lapetitenuit (forme seule) | doudou-plat-lapin | aucun texte | img2img : photo style smartphone, doudou oublié sur un banc, fin de journée |
 
-- [ ] Ajouter les entrées, le rendu post-it (bloc jaune pâle incliné, texte Fraunces) et les callouts (pastilles texte, valeurs reprises verbatim des `details` de la fiche doudou plat).
-- [ ] Lancer `python3 statiques.py --rendre` à blanc sur les clés sans base : le script saute proprement, les 3 anciennes se re-rendent à l'identique (octets comparés).
-- [ ] Commit `feat(calinuage): six statiques repliques, rendu post-it et callouts`.
+- [x] Ajouter les entrées, le rendu post-it (bloc jaune pâle incliné, texte Fraunces) et les callouts (pastilles texte, valeurs reprises verbatim des `details` de la fiche doudou plat).
+- [x] Lancer `python3 statiques.py --rendre` à blanc sur les clés sans base : le script saute proprement, les 3 anciennes se re-rendent à l'identique (octets comparés).
+- [x] Commit `feat(calinuage): six statiques repliques, rendu post-it et callouts`.
 
 ### Tâche 3 : génération des bases
 
-- [ ] `python3 statiques.py --bases` sur meta-reste, meta-calin, meta-coffret, meta-mains, meta-banc (5 images, 1 chat ChatGPT par produit, référence concurrent jointe en inspiration + photo produit réelle).
-- [ ] Contrôle à l'œil de chaque base : aucune femme, produit fidèle au catalogue, cadre haut calme (sauf meta-banc).
-- [ ] Base ratée → une seule relance avec correction ; au-delà, marquer la clé en attente et continuer.
+- [x] `python3 statiques.py --bases` sur meta-reste, meta-calin, meta-coffret, meta-mains, meta-banc (5 images, 1 chat ChatGPT par produit, référence concurrent jointe en inspiration + photo produit réelle).
+- [x] Contrôle à l'œil de chaque base : aucune femme, produit fidèle au catalogue, cadre haut calme (sauf meta-banc).
+- [x] Base ratée → une seule relance avec correction ; au-delà, marquer la clé en attente et continuer.
 
 ### Tâche 4 : rendu, README, validation Raji
 
 **Fichiers :** modifier `statiques/README.md`.
 
-- [ ] `python3 statiques.py --rendre` : 1080 × 1350 vérifié par l'assert existant.
-- [ ] README : ajouter les 6 lignes au tableau (fichier, type Qamar, modèle concurrent, titre, texte principal, destination). Textes principaux : formules relevées (question d'ouverture, « Pas X. Mais Z. », bullets réassurance finissant sur la livraison offerte) ; meta-banc : copy longue 2e personne, scène de la soirée sans le doudou, aucun faux personnage.
-- [ ] Gate final sur les 6 rendus (contraintes globales), puis montrer les 6 à Raji (AskUserQuestion : GO / retouches). Aucune pub créée.
-- [ ] Commit `feat(calinuage): six statiques meta repliques concurrents`.
+- [x] `python3 statiques.py --rendre` : 1080 × 1350 vérifié par l'assert existant.
+- [x] README : ajouter les 6 lignes au tableau (fichier, type Qamar, modèle concurrent, titre, texte principal, destination). Textes principaux : formules relevées (question d'ouverture, « Pas X. Mais Z. », bullets réassurance finissant sur la livraison offerte) ; meta-banc : copy longue 2e personne, scène de la soirée sans le doudou, aucun faux personnage.
+- [x] Gate final sur les 6 rendus (contraintes globales), puis montrer les 6 à Raji (AskUserQuestion : GO / retouches). Aucune pub créée.
+- [x] Commit `feat(calinuage): six statiques meta repliques concurrents`.
 
 ### Fin
 
-- [ ] Ligne au `📜 Journal sessions.md`, `etape_suivante` de `_index.md`.
+- [x] Ligne au `📜 Journal sessions.md`, `etape_suivante` de `_index.md`.

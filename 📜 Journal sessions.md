@@ -8,6 +8,15 @@ updated: 2026-10-05
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-29] : Calinuage, six statiques Meta répliques concurrents (méthode Qamar 055/067)
+
+- Analyse du module créatives Qamar (8 types de statiques, réplique img2img du concurrent avec notre produit, texte jamais par le modèle) croisée avec le relevé TrendTrack du 12/10.
+- Correction Raji en route : modèles visuels = vendeurs de peluches uniquement (Corolle, Jellycat, Kaloo, Béké-Bobo), pas le marché cadeau large ; Keep'Love gardé comme formule de texte à contrer.
+- Captures des statiques concurrentes actives dans `refs/ads-concurrents/` (Chrome visible profil neuf, l'Ads Library sert une page blanche au headless).
+- `statiques/statiques.py` étendu : 6 clés neuves, post-it par code, pastilles callouts (faits vrais de la fiche), collage collection depuis les couvertures maison, base réutilisée pour le jumeau (itération majeure, zéro quota). Les 3 statiques du 24/10 re-rendues identiques à l'octet.
+- 6 rendus 1080 × 1350 gate passé (aucune femme, produits fidèles aux verrous, offres réelles) ; textes principaux dans `statiques/README.md`. Validation Raji en attente, aucune pub créée.
+- Garde-fou : meta-coffret ne part en pub que si le coffret expédié contient une vraie boîte.
+
 ## [2026-10-28/29] : Calinuage, passe SEO format Jotaro sur tout le site
 
 - **Search Console (26/10)** : rien de cassé, aucune pénalité ; 131 pages indexées, 88 fiches sur 106. Accès : compte loris09890 (Chrome debug, authuser=2), l'ADC n'a pas la propriété.
