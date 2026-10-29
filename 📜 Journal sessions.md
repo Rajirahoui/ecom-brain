@@ -1,12 +1,24 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-10-29] — Chasse aux sites de niche : passe 4 livrée (85 sites), passe 5 lancée
+
+**Fait.**
+- Passe 4 sur 100 mots neufs et sur la base publique. 1 591 domaines ont été triés sur leur nom, et 442 ont été gardés. Leurs campagnes ont été contrôlées annonce par annonce : 92 sites validés, plus 36 candidats de la base publique. Sur ces 128 candidats, jugés sur leur catalogue, leur annonceur ou leur page d'accueil, 85 sites de niche sont gardés, dans 65 niches. Deux restent en attente, leur page d'accueil étant derrière un contrôle anti-robot. Un script a revérifié chaque site contre la règle.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-29 — Chasse sites de niche FR (passe 4)`, avec sa page « liens à vérifier » (commit 80ac764).
+- Écartés au jugement : les enseignes (groupe LDLC, Univers Poussette), les marques connues (Baumaux, France Trampoline, La Bonne Brosse), la mode femme, et un site d'encens vendu avec lithothérapie et neuvaines (gate HALAL).
+- Raji a gardé trois sites de la passe 3 : coconberceau.com, monamidoudou.com (doudous) et decorations-macrame.com. coconberceau.com était noté « berceaux », mais son catalogue compte 76 gigoteuses sur 76 produits : la niche est corrigée en « gigoteuses » dans la note de la passe 3.
+
+**Incident.** À 3 h 25, le Mac s'est mis en veille sur batterie à 1 %, capot ouvert, jusqu'à 9 h 13 : la passe 4 a perdu 6 heures. `caffeinate -i` n'empêche pas cette veille, il faut le chargeur branché.
+
+**Prochaine étape.** Passe 5 lancée à 10 h 52 sur 102 mots neufs (tajine, girouette, motobineuse, babyphone, sarouel, siwak, piolet, visiophone, mappemonde…). À l'arrêt « tri attendu » : tri sur le nom, contrôle des campagnes, note, puis passe 6. Réponses de Raji en file dans `…(passe 5)/_donnees/reponses-raji.tsv`, à inscrire au registre à la pause. Capot ouvert et chargeur branché.
 
 ## [2026-10-28] — Chasse aux sites de niche : passe 3 livrée (127 sites), passe 4 lancée
 
