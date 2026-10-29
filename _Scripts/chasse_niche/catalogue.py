@@ -14,6 +14,7 @@ import ipaddress
 import json
 import re
 import socket
+import ssl
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -67,8 +68,11 @@ def _titre_adresse(url: str) -> str:
 def lire_boutique(domaine: str) -> dict:
     """{"shopify", "nb", "titres"} des pages produit du plan du site ; sans produit, le titre de l'accueil et l'erreur."""
     erreurs: list[str] = []
+    # Certains sites n'ont de certificat que pour « www. » (avospas.com, 2026-10-29) : on les lit alors sur www.
+    hote = [domaine]
 
     def lire(url: str) -> bytes | None:
+        url = url.replace(f"://{domaine}/", f"://{hote[0]}/", 1)
         try:
             return _lire(url)
         except urllib.error.HTTPError as e:
@@ -76,7 +80,12 @@ def lire_boutique(domaine: str) -> dict:
             if classe == "frein":
                 raise Frein(domaine) from e
             erreurs.append(classe)
-        except (urllib.error.URLError, OSError, ValueError):
+        except urllib.error.URLError as e:
+            if isinstance(e.reason, ssl.SSLError) and hote[0] == domaine and not domaine.startswith("www."):
+                hote[0] = f"www.{domaine}"
+                return lire(url)
+            erreurs.append("autre")
+        except (OSError, ValueError):
             erreurs.append("autre")
         return None
 

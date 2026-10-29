@@ -5,6 +5,7 @@ Lancer : python3 _Scripts/chasse_niche/test_catalogue.py
 """
 
 import io
+import ssl
 import sys
 import urllib.error
 from email.message import Message
@@ -137,6 +138,30 @@ def test_sans_plan():
                                                               "erreur": "sans-plan"}, res)
 
 
+def test_certificat_www():
+    print("lire_boutique : certificat valable pour www seulement")
+    # Cas d'avospas.com et bocca-sacs.com (2026-10-29) : sans « www. », le certificat ne correspond pas au nom.
+    plat = (b'<urlset><url><loc>https://www.site.fr/spa-couverture-isolante</loc></url>'
+            b'<url><loc>https://www.site.fr/spa-filtre-cartouche</loc></url></urlset>')
+    pages = {"https://www.site.fr/sitemap.xml": plat, "https://www.site.fr/": ACCUEIL}
+
+    def lire(url):
+        if url.startswith("https://site.fr/"):
+            raise urllib.error.URLError(ssl.SSLCertVerificationError(1, "Hostname mismatch"))
+        if url in pages:
+            return pages[url]
+        raise _erreur_http(404)
+    cat._lire, avant = lire, cat._lire
+    try:
+        res = cat.lire_boutique("site.fr")
+        del pages["https://www.site.fr/sitemap.xml"]
+        seul = cat.lire_boutique("site.fr")
+    finally:
+        cat._lire = avant
+    check("plan du site lu sur www", res.get("titres") == ["spa couverture isolante", "spa filtre cartouche"], res)
+    check("sans plan : titre de l'accueil lu sur www", seul.get("titre") == "Volets & stores | Site", seul)
+
+
 def test_lire_plans():
     print("lire_plans : boutiques Shopify une par une avec pause, les autres en parallèle")
     pauses, lus = [], []
@@ -165,6 +190,7 @@ def main():
     test_plan_shopify()
     test_plan_du_site()
     test_sans_plan()
+    test_certificat_www()
     test_lire_plans()
     print()
     if FAILED:
