@@ -20,14 +20,14 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - **1** : erreur inattendue. Lis `collecte.log` avant de relancer.
    - **4** : réponse illisible. Arrête-toi et préviens Raji.
    - **6** : des domaines attendent le tri, passe à l'étape 5.
-5. **Tri.** Règle de Raji : avant de regarder les campagnes d'un site, regarde si c'est un site de niche, pour ne pas perdre de temps. Lis `_donnees/a_trier.txt` en entier. Écris dans un fichier de `_donnees/`, un par ligne, chaque domaine dont le nom montre que ce n'est pas une boutique française de niche :
-   - le mot cherché est pris dans un autre mot (« arrangement » pour « rangement ») ;
-   - le nom est dans une autre langue que le français ;
-   - c'est un service ou un commerce local : installateur, artisan, location, immobilier, nom de ville ;
-   - c'est un généraliste, une enseigne, une place de marché, une marque connue, un média ou un blog.
+5. **Tri.** Règles de Raji : un site se juge sur ses produits, jamais sur son seul nom, et avant qu'on regarde ses campagnes. La collecte a lu le plan du site (sitemap) de chaque domaine. Chaque ligne de `_donnees/a_trier.txt` donne le domaine, son nombre de produits et leurs noms ; sans plan lisible, le titre de l'accueil. Lis le fichier en entier. Écris dans un fichier de `_donnees/`, un par ligne, chaque domaine qui n'est pas une boutique française de niche :
+   - ses produits couvrent plusieurs familles : généraliste, enseigne, place de marché ;
+   - ses produits ne sont pas ceux du mot cherché (« arrangement » pour « rangement ») ;
+   - c'est un site en langue étrangère, un service, un commerce local, un média, un blog ou une marque connue ;
+   - le site est mort.
 
-   Dans le doute, garde-le : ses campagnes et son catalogue trancheront. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
-6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue, le nom de l'annonceur et, au besoin, la page d'accueil. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
+   Un site sans plan lisible se juge sur le titre de son accueil ; dans le doute, garde-le. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
+6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue (les produits du plan du site), le nom de l'annonceur et, au besoin, la page d'accueil. Nomme la niche d'après les noms des produits, pas d'après le domaine : coconberceau.com vendait 76 gigoteuses et aucun berceau. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
    - la niche est licite et se montre sans femme (gate HALAL) ;
