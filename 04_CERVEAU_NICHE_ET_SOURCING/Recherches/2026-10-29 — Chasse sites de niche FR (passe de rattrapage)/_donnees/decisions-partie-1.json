@@ -1,0 +1,177 @@
+[
+ {
+  "domaine": "3drap.com",
+  "garde": true,
+  "niche": "accessoires de simulation de course (mods de pédaliers)",
+  "vendeur": "3DRap s.r.l., société italienne, fabricant",
+  "raison": "petit site de niche (catalogue : mods de pédaliers Logitech, palettes, ventilateurs pour simulation de course)"
+ },
+ {
+  "domaine": "arrowaybracelets.com",
+  "garde": true,
+  "niche": "bracelets de montre en maille milanaise (mono-produit, 5 largeurs)",
+  "vendeur": "Arroway Modular Bracelets, LLC, société américaine",
+  "raison": "petit site de niche (catalogue : un bracelet en maille milanaise, 5 largeurs)"
+ },
+ {
+  "domaine": "bao-aquarium.com",
+  "garde": true,
+  "niche": "matériel d'aquarium",
+  "vendeur": "Asia Importation",
+  "raison": "petit site de niche (catalogue : pompes, éclairages LED, stérilisateurs UV, CO2 pour aquarium)"
+ },
+ {
+  "domaine": "coursacs.com",
+  "garde": true,
+  "niche": "sacs de cours (tote bags)",
+  "vendeur": "Antoine, Agbégnégan Seddoh, entreprise individuelle",
+  "raison": "petit site de niche (catalogue : sacs de cours, tote bags, cabas, besaces)"
+ },
+ {
+  "domaine": "deguisementsjarana.com",
+  "garde": true,
+  "niche": "déguisements",
+  "vendeur": "JARANA RETAIL, SL, société espagnole",
+  "raison": "petit site de niche (catalogue : déguisements, perruques, accessoires de fête)"
+ },
+ {
+  "domaine": "dsg-paddles.com",
+  "garde": true,
+  "niche": "palettes de volant (VW, Audi, BMW)",
+  "vendeur": "Foamee Pty Ltd, société australienne",
+  "raison": "petit site de niche (catalogue : palettes de changement de vitesse et housses de volant)"
+ },
+ {
+  "domaine": "guedo-outillage.fr",
+  "garde": false,
+  "niche": "outillage multimarque",
+  "vendeur": "ETABLISSEMENTS GUEDO SARL",
+  "raison": "généraliste de l'outillage : électroportatif, pneumatique, lames, vêtements de travail de grandes marques"
+ },
+ {
+  "domaine": "hotwok.com",
+  "garde": true,
+  "niche": "réchauds à wok au gaz",
+  "vendeur": "HOT WOK ApS, société danoise, fabricant",
+  "raison": "petit site de niche (catalogue : réchauds à wok, poêles à paella, accessoires)"
+ },
+ {
+  "domaine": "le-globe-trotteur.com",
+  "garde": true,
+  "niche": "sacs de voyage",
+  "vendeur": "OPUS",
+  "raison": "petit site de niche (catalogue : sacs de voyage, sacs week-end, sacs à dos de voyage)"
+ },
+ {
+  "domaine": "le-portailfrancais.fr",
+  "garde": true,
+  "niche": "portails en aluminium",
+  "vendeur": "Coprometal SA, fabricant",
+  "raison": "petit site de niche (catalogue : portails battants en aluminium)"
+ },
+ {
+  "domaine": "mabriq.fr",
+  "garde": true,
+  "niche": "kits de briques de construction",
+  "vendeur": "MaBriq.fr",
+  "raison": "petit site de niche (catalogue : kits de briques, voitures et bâtiments à construire)"
+ },
+ {
+  "domaine": "opticabassol.com",
+  "garde": true,
+  "niche": "lunettes Ray-Ban (revendeur)",
+  "vendeur": "BASSOL OPTIC, S.L., opticien espagnol",
+  "raison": "petit site de niche (catalogue : lunettes de soleil et de vue Ray-Ban, une seule marque)"
+ },
+ {
+  "domaine": "permaculture-potager.com",
+  "garde": true,
+  "niche": "clapiers et poulaillers",
+  "vendeur": "Julien Terziman, entreprise individuelle",
+  "raison": "petit site de niche (catalogue : clapiers, enclos à lapins, poulaillers)"
+ },
+ {
+  "domaine": "scorepetanque.com",
+  "garde": true,
+  "niche": "marqueurs de score de pétanque",
+  "vendeur": "AIG DESIGN",
+  "raison": "petit site de niche (catalogue : supports et marqueurs de points de pétanque)"
+ },
+ {
+  "domaine": "stick-olivier.fr",
+  "garde": true,
+  "niche": "plaques lumineuses pour camion",
+  "vendeur": "OLIVIER CHRISTOPHE PEREIRA-DAVID, entreprise individuelle",
+  "raison": "petit site de niche (catalogue : plaques lumineuses personnalisées et fonds de cabine pour camion)"
+ },
+ {
+  "domaine": "telescoperche.com",
+  "garde": true,
+  "niche": "perches télescopiques de nettoyage",
+  "vendeur": "FOSA",
+  "raison": "petit site de niche (catalogue : perches télescopiques et leurs brosses, raclettes, cueille-fruits)"
+ },
+ {
+  "domaine": "twistboxes.com",
+  "garde": true,
+  "niche": "coffres de toit (un modèle et ses accessoires)",
+  "vendeur": "Twistboxes AB, société suédoise, fabricant",
+  "raison": "petit site de niche (catalogue : un coffre de toit, ses fixations, sacs de rangement)"
+ },
+ {
+  "domaine": "velodrom.cc",
+  "garde": true,
+  "niche": "vêtements de cyclisme",
+  "vendeur": "Velodrom 5.0 barcelona sl, boutique espagnole, revend Pas Normal Studios",
+  "raison": "petit site de niche (catalogue : maillots, combinaisons et sacoches de vélo)"
+ },
+ {
+  "domaine": "ain-carrelages.com",
+  "garde": true,
+  "niche": "carrelage",
+  "vendeur": "SARL AIN CARRELAGES",
+  "raison": "petit site de niche (catalogue : carrelages effet bois, béton, marbre, pierre, et leurs fournitures)"
+ },
+ {
+  "domaine": "alsabrico.fr",
+  "garde": true,
+  "niche": "isolants naturels (liège, fibre de bois)",
+  "vendeur": "AKISO SAS",
+  "raison": "petit site de niche (catalogue : plaques, granulés et sous-couches de liège, panneaux de fibre de bois)"
+ },
+ {
+  "domaine": "arrca-carrelage.fr",
+  "garde": true,
+  "niche": "terrasses et clôtures en composite",
+  "vendeur": "MDSA",
+  "raison": "petit site de niche (catalogue : lames de terrasse et de clôture en composite, plots, gazon synthétique ; aucun carrelage malgré le nom)"
+ },
+ {
+  "domaine": "bachet.fr",
+  "garde": false,
+  "niche": "joaillerie",
+  "vendeur": "D.BACHET, joaillier",
+  "raison": "gate HALAL : marque de joaillerie, alliances et bijoux en or et diamants"
+ },
+ {
+  "domaine": "bicistickers.com",
+  "garde": true,
+  "niche": "autocollants de prénom pour casque",
+  "vendeur": "Brdy Ventures s.r.o., société tchèque",
+  "raison": "petit site de niche (catalogue : autocollants de prénom pour casques de vélo et de hockey ; site en tchèque)"
+ },
+ {
+  "domaine": "clotures-emilio.fr",
+  "garde": true,
+  "niche": "grillages et clôtures",
+  "vendeur": "Wolabu Comunicaciones S.L., société espagnole",
+  "raison": "petit site de niche (catalogue : grillage, fil barbelé, tendeurs et agrafes pour clôture)"
+ },
+ {
+  "domaine": "deboxe.com",
+  "garde": true,
+  "niche": "équipement de boxe thaï",
+  "vendeur": "บริษัท บ็อกเซนส์ จำกัด, société thaïlandaise",
+  "raison": "petit site de niche (catalogue : shorts, gants et peignoirs de boxe thaï personnalisés)"
+ }
+]
