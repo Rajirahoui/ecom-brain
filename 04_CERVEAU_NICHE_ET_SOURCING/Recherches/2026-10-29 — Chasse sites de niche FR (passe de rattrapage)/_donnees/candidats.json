@@ -1,22 +1,5 @@
 [
  {
-  "domaine": "wilhelminadesigns.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR10163470215363428353/creative/CR13980178952900050945?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-27",
-   "aff_min": 70000,
-   "aff_max": 80000,
-   "annonceur": "AR10163470215363428353",
-   "nom": "Wilhelmina Designs B.V."
-  },
-  "catalogue": {
-   "shopify": false,
-   "titre": null,
-   "erreur": "autre"
-  }
- },
- {
   "domaine": "armoireplus.fr",
   "preuve": {
    "lien": "https://adstransparency.google.com/advertiser/AR02201781913046220801/creative/CR13378945069751468033?region=FR",
@@ -34,575 +17,6 @@
   }
  },
  {
-  "domaine": "aellecarrelage.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR08821944396002885633/creative/CR16072370394522189825?region=FR",
-   "debut": "2024-07-05",
-   "fin": "2026-10-29",
-   "aff_min": 6000000,
-   "aff_max": 7000000,
-   "annonceur": "AR08821944396002885633",
-   "nom": "L'ART A LA CONSTRUCTION"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 1809,
-   "titres": [
-    "revetement de sol",
-    "carrelage chevron",
-    "carrelage octogone hexagone",
-    "carrelage deco patchwork",
-    "carrelage ecaille losange",
-    "carrelage uni colore",
-    "carrelage maxi format",
-    "parquet stratifie",
-    "parquet massif contrecolle",
-    "carrelage aspect carreaux de ciment",
-    "carrelage aspect bois",
-    "carrelage aspect beton"
-   ]
-  }
- },
- {
-  "domaine": "artipistilos.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR11416399999097896961/creative/CR03504852399124643841?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-28",
-   "aff_min": 5000000,
-   "aff_max": 6000000,
-   "annonceur": "AR11416399999097896961",
-   "nom": "ARTIPISTILOS, S.L."
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 3461,
-   "titres": [
-    "cercle de roseau",
-    "bobine fil de maillechort mm",
-    "sac fil en coton cms",
-    "bande thermocollante pour ourlets",
-    "filigrane etoile cms",
-    "ruban coto mm",
-    "ruban coto cms",
-    "hortensia velour",
-    "corde tresse mm",
-    "ruban crochet en cotton cms",
-    "fil de cuivre mm",
-    "fil de cuivre mm mts"
-   ]
-  }
- },
- {
-  "domaine": "ifd-outillage.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR11447249512234483713/creative/CR18279386068815970305?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-28",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR11447249512234483713",
-   "nom": "Ile de France Diffusion"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 9414,
-   "titres": [
-    "adaptateur de compas pour les fraiseuses ofz bosch",
-    "adaptateur de rails de guidage pour toutes les defonceuses b",
-    "adaptateur flexiclick gfa bosch",
-    "adaptateur pour kit debouchage ghp bosch",
-    "adaptateur ra pour fsn ofa bosch",
-    "adaptateur rail de guidage fsn sa bosch",
-    "affleureuse gkf coffret bosch",
-    "affleureuse gkf boxx bosch",
-    "affleureuse sans fil gkf 12v batteries ah boxx bosch",
-    "agitateur grw 12e bosch",
-    "agitateur grw bosch",
-    "buse jet moussant bosch"
-   ]
-  }
- },
- {
-  "domaine": "irripiscine.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR11927971148542771201/creative/CR03765981540228530177?region=FR",
-   "debut": "2026-02-02",
-   "fin": "2026-10-28",
-   "aff_min": 7000000,
-   "aff_max": 8000000,
-   "annonceur": "AR11927971148542771201",
-   "nom": "IRRIJARDIN sas"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 1482,
-   "titres": [
-    "elegir su piscina",
-    "piscinas exteriores",
-    "kits de piscinas",
-    "piscinas interiores",
-    "piscinas elevadas",
-    "piscina de madera",
-    "piscina tubular",
-    "piscinas de composite",
-    "accesorios piezas de repuesto",
-    "mantenimiento de piscina elevada",
-    "construccion renovacion de piscinas",
-    "electricidad para piscina"
-   ]
-  }
- },
- {
-  "domaine": "montres-colmar.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR02306228181880799233/creative/CR01398613846054141953?region=FR",
-   "debut": "2026-05-08",
-   "fin": "2026-10-28",
-   "aff_min": 3000000,
-   "aff_max": 3500000,
-   "annonceur": "AR02306228181880799233",
-   "nom": "HDK developpement"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 1477,
-   "titres": [
-    "prise de rendez vous",
-    "paiement securise",
-    "click and collect",
-    "intervention minute",
-    "atelier groupe",
-    "garantie supplementaire",
-    "nous rejoindre",
-    "droit retractation",
-    "bracelets de montres",
-    "accessoires casio",
-    "accessoires cluse",
-    "accessoires fossil"
-   ]
-  }
- },
- {
-  "domaine": "parquetsprotat.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR12597401793727561729/creative/CR12753417545906651137?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-28",
-   "aff_min": 1000000,
-   "aff_max": 1250000,
-   "annonceur": "AR12597401793727561729",
-   "nom": "Parquets Protat"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 2221,
-   "titres": [
-    "parquet massif",
-    "parquets massifs bruts",
-    "parquet huile",
-    "verni vitrifie",
-    "point de hongrie",
-    "baton rompu",
-    "parquet contrecolle",
-    "parquet contrecolle brut",
-    "lame large",
-    "planchette chene",
-    "parquet mosaique",
-    "parquet chene panneaux"
-   ]
-  }
- },
- {
-  "domaine": "piscineale.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR13910794409068199937/creative/CR15596676550009815041?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-29",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR13910794409068199937",
-   "nom": "SARL PROMOLOISIR - INSTITUT DE LA PISCINE"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 3489,
-   "titres": [
-    "chauffage p2",
-    "chauffage p3",
-    "chauffage p4",
-    "pompe chaleur piscine",
-    "pompe chaleur piscine p2",
-    "pompe chaleur piscine p3",
-    "pompe chaleur zodiac",
-    "pompe chaleur pac",
-    "pompe chaleur poolex",
-    "pompe chaleur hayward",
-    "rechauffeur piscine",
-    "echangeur piscine"
-   ]
-  }
- },
- {
-  "domaine": "provence-outillage.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR08586359873539670017/creative/CR17049138496997949441?region=FR",
-   "debut": "2026-03-19",
-   "fin": "2026-10-29",
-   "aff_min": 1500000,
-   "aff_max": 1750000,
-   "annonceur": "AR08586359873539670017",
-   "nom": "SA PROVENCE OUTILLAGE"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 10645,
-   "titres": [
-    "auto moto",
-    "carte fidelite",
-    "paiement paypal",
-    "les catalogues provence outillage",
-    "ventes flash",
-    "prix cadeaux",
-    "prix rentree",
-    "offres speciales",
-    "les offres de noel",
-    "fete des peres",
-    "en attendant le printemps",
-    "chauffage bain huile 900wplusthermostat"
-   ]
-  }
- },
- {
-  "domaine": "sacpub.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR00352402478953660417/creative/CR09588945806115733505?region=FR",
-   "debut": "2024-01-05",
-   "fin": "2026-10-27",
-   "aff_min": 3500000,
-   "aff_max": 4000000,
-   "annonceur": "AR00352402478953660417",
-   "nom": "CADOA"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 1039,
-   "titres": [
-    "sac coton bio gots 38x42",
-    "sacoche ordinateur solution",
-    "sac bandouliere retro",
-    "sac coton naturel anses longues personnalise",
-    "sac polypropylene tisse",
-    "pochette coton xs 10x14 cm",
-    "pochette coton 15x20 cm",
-    "sac coton anses courtes 22x26cm",
-    "sac coton publicitaire anses courtes 28x32 cm",
-    "sac coton marin cordon 25x30 cm",
-    "sac coton marin cordon 30x45 cm",
-    "sac coton anse longue unique"
-   ]
-  }
- },
- {
-  "domaine": "serresvaldeloire.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR09606100420892033025/creative/CR15634293282337456129?region=FR",
-   "debut": "2024-01-18",
-   "fin": "2026-10-29",
-   "aff_min": 60000,
-   "aff_max": 70000,
-   "annonceur": "AR09606100420892033025",
-   "nom": "SVL SERRES VAL DE LOIRE"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 1211,
-   "titres": [
-    "meilleures ventes",
-    "lot vis autoforeuses tete cylindrique bombee",
-    "lot vis autoforeuses tete hexagonale",
-    "feutre geotextile",
-    "gripple medium pour fil mm maxi",
-    "amarres frapper brackets",
-    "collier serrage serflex pour gaine",
-    "lot de equerres",
-    "clapet pour raccord plastique",
-    "raccord plastique pour film",
-    "table de culture fond grillage",
-    "chape cremaillere equipee et"
-   ]
-  }
- },
- {
-  "domaine": "spaan.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR03720461681529192449/creative/CR10334191798125068289?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-29",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR03720461681529192449",
-   "nom": "INTERNATIONAL SYSTEMS"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 1207,
-   "titres": [
-    "my review",
-    "review activities",
-    "all reviews",
-    "supports sacoches laterales bmw r850 1200c",
-    "barre protection bmw nine",
-    "porte bagages bmw nine",
-    "sacoche arriere bmw nine",
-    "couvre reservoir bmw nine",
-    "sacoche laterale droite bmw nine",
-    "sacoche laterale gauche bmw nine",
-    "supports sacoches laterales bmw nine",
-    "barre protection clipic guepard"
-   ]
-  }
- },
- {
-  "domaine": "triangle-outillage.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR10929269206432088065/creative/CR06217552918644523009?region=FR",
-   "debut": "2023-05-22",
-   "fin": "2026-10-28",
-   "aff_min": 5000000,
-   "aff_max": 6000000,
-   "annonceur": "AR10929269206432088065",
-   "nom": "Triangle"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 3879,
-   "titres": [
-    "nouveaux produits",
-    "plan site",
-    "pince tuteurer grande capacite simes mm",
-    "siege multi vigne max kg",
-    "corps de secateur futura",
-    "lame pour felcomatic f70 f75 f76 f77 f73",
-    "raccord instantane tuyau diam ext 6mm",
-    "secateur pneumatique baby paterlini",
-    "secateur pneumatique futura paterlini arbo",
-    "adaptateur perche pour secateur futura",
-    "perche fixe",
-    "perche alu telescopique 225m"
-   ]
-  }
- },
- {
-  "domaine": "code-remorques.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR09424444469870067713/creative/CR05579936504970477569?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-29",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR09424444469870067713",
-   "nom": "CODE REMORQUES"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "Accessoires et pièces détachées pour remorque",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "labourseauxlivres.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR00822669786906361857/creative/CR07793254287856893953?region=FR",
-   "debut": "2025-12-02",
-   "fin": "2026-10-29",
-   "aff_min": 10000000,
-   "aff_max": null,
-   "annonceur": "AR00822669786906361857",
-   "nom": "BAL"
-  },
-  "catalogue": {
-   "shopify": true,
-   "nb": 0,
-   "titres": [],
-   "titre": "La Bourse aux Livres : Acheter des livres d'occasion pas cher",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "marketoutillage.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR00089111328622379009/creative/CR04026195784578891777?region=FR",
-   "debut": "2025-11-17",
-   "fin": "2026-10-28",
-   "aff_min": 700000,
-   "aff_max": 800000,
-   "annonceur": "AR00089111328622379009",
-   "nom": "Ferretería Ortiz S.A."
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "Marketoutillage",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "massip-maroquinerie.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR14628580854088073217/creative/CR15090059078405193729?region=FR",
-   "debut": "2023-03-01",
-   "fin": "2026-10-29",
-   "aff_min": 4500000,
-   "aff_max": 5000000,
-   "annonceur": "AR14628580854088073217",
-   "nom": "Morris'son sarl"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "MASSIP maroquinerie et bagagerie haut de gamme - Massip Maroquinerie",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "pecheur.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR06172588528065576961/creative/CR00015324408952389633?region=FR",
-   "debut": "2024-07-25",
-   "fin": "2026-10-29",
-   "aff_min": 7000000,
-   "aff_max": 8000000,
-   "annonceur": "AR06172588528065576961",
-   "nom": "FUGAM sas"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "Pecheur.com boutique & magasin de peche en ligne pour les passionnés de pêche",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "piscinestoi.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR02540436802980806657/creative/CR07861826275415949313?region=FR",
-   "debut": "2024-04-15",
-   "fin": "2026-10-29",
-   "aff_min": 225000,
-   "aff_max": 250000,
-   "annonceur": "AR02540436802980806657",
-   "nom": "TORRENTE INDUSTRIAL S.L."
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "Piscines hors sol | Boutique Officielle Piscines Toi",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "rottner-coffrefort.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR04986135560943828993/creative/CR02881806799441231873?region=FR",
-   "debut": "2024-09-06",
-   "fin": "2026-10-29",
-   "aff_min": 80000,
-   "aff_max": 90000,
-   "annonceur": "AR04986135560943828993",
-   "nom": "Rottner Tresor GmbH"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "Coffres-forts, armoires à fusils, boîtes aux lettres | Rottner Security",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "triangle-outillage.fr",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR10929269206432088065/creative/CR06217552918644523009?region=FR",
-   "debut": "2023-05-22",
-   "fin": "2026-10-28",
-   "aff_min": 5000000,
-   "aff_max": 6000000,
-   "annonceur": "AR10929269206432088065",
-   "nom": "Triangle"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": "Matériel horticole professionnel | Triangle Outillage",
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "avospas.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR04538578614123233281/creative/CR08439716066417967105?region=FR",
-   "debut": "2025-04-30",
-   "fin": "2026-10-29",
-   "aff_min": 800000,
-   "aff_max": 900000,
-   "annonceur": "AR04538578614123233281",
-   "nom": "BE SPA INTERNATIONAL"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": null,
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "bocca-sacs.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR10112564184207065089/creative/CR07225249638964527105?region=FR",
-   "debut": "2024-11-07",
-   "fin": "2026-10-29",
-   "aff_min": 250000,
-   "aff_max": 300000,
-   "annonceur": "AR10112564184207065089",
-   "nom": "Bocca-Sacs"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": null,
-   "erreur": "sans-plan"
-  }
- },
- {
-  "domaine": "hirschthebracelet.com",
-  "preuve": {
-   "lien": "https://adstransparency.google.com/advertiser/AR09783917495785095169/creative/CR04804136596653735937?region=FR",
-   "debut": "2023-10-03",
-   "fin": "2026-10-28",
-   "aff_min": 6000000,
-   "aff_max": 7000000,
-   "annonceur": "AR09783917495785095169",
-   "nom": "Hirsch Armbänder GmbH"
-  },
-  "catalogue": {
-   "shopify": false,
-   "nb": 0,
-   "titres": [],
-   "titre": null,
-   "erreur": "sans-plan"
-  }
- },
- {
   "domaine": "latour-remorques.fr",
   "preuve": {
    "lien": "https://adstransparency.google.com/advertiser/AR06864911280218570753/creative/CR00335944112735780865?region=FR",
@@ -612,6 +26,63 @@
    "aff_max": 1500000,
    "annonceur": "AR06864911280218570753",
    "nom": "ETABLISSEMENTS LATOUR SPORTS VACANCES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "master-outillage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01893704888156684289/creative/CR16177530950777831425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01893704888156684289",
+   "nom": "RCDE-FRANCE (RÉSEAU CENTRAL DISTRIBUTION ENTREPRISES) SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "outillage2000.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17553822778052837377/creative/CR10404920254403706881?region=FR",
+   "debut": "2024-05-14",
+   "fin": "2026-10-28",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR17553822778052837377",
+   "nom": "Outillage 2000"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sacet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16213629326266990593/creative/CR17560565515930304513?region=FR",
+   "debut": "2025-05-29",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR16213629326266990593",
+   "nom": "NEVE JEWELS LIMITED"
   },
   "catalogue": {
    "shopify": false,
