@@ -1,0 +1,548 @@
+[
+ {
+  "domaine": "vannerie-hollande.fr",
+  "garde": true,
+  "niche": "vannerie et meubles en rotin",
+  "vendeur": "Aangeenbrug's Mandenmakerij & Rotan Meubelen B.V., fabricant néerlandais",
+  "raison": "vannerie et rotin d'un fabricant (titre de l'accueil)"
+ },
+ {
+  "domaine": "vannerie-delamotte.fr",
+  "garde": true,
+  "niche": "vannerie",
+  "vendeur": "Vannerie Delamotte, vannier",
+  "raison": "24 produits en osier : corbeilles, plateaux, huches à pain, chariots de marché"
+ },
+ {
+  "domaine": "comptoirdelavannerie.fr",
+  "garde": true,
+  "niche": "vannerie (paniers, cabas, rotin)",
+  "vendeur": "comptoir de la vannerie",
+  "raison": "171 produits en fibres naturelles : paniers, cabas, rotin, kits de cannage, quelques jouets en bois"
+ },
+ {
+  "domaine": "sunvolet.fr",
+  "garde": true,
+  "niche": "volets roulants solaires sur mesure",
+  "vendeur": "CIEMI NORMANDIE, fabricant français",
+  "raison": "fabricant de volets roulants solaires en aluminium, vente en ligne (accueil)"
+ },
+ {
+  "domaine": "ecovolet.fr",
+  "garde": true,
+  "niche": "moteurs de volets roulants",
+  "vendeur": "Cyga Consulting",
+  "raison": "133 produits : moteurs Somfy, Bubendorff, Simu et pièces"
+ },
+ {
+  "domaine": "tatonvolet.fr",
+  "garde": true,
+  "niche": "kits de dépannage de volets roulants",
+  "vendeur": "TATON VOLET",
+  "raison": "9 kits à monter soi-même : axe, moteur, manivelle, télécommande"
+ },
+ {
+  "domaine": "clic-volet.fr",
+  "garde": true,
+  "niche": "volets roulants sur mesure",
+  "vendeur": "AD GRAPHIC",
+  "raison": "5 985 fiches : volets roulants et tabliers sur mesure, quelques portes de garage"
+ },
+ {
+  "domaine": "univolets.com",
+  "garde": true,
+  "niche": "pièces de volets roulants",
+  "vendeur": "Univolets",
+  "raison": "3 045 pièces détachées par marque : embouts, moteurs"
+ },
+ {
+  "domaine": "planetevolet.fr",
+  "garde": true,
+  "niche": "volets roulants et portes de garage",
+  "vendeur": "Rolladen Group Jacek Pisarczyk, site en allemand",
+  "raison": "58 produits : volets roulants et portes de garage sur mesure"
+ },
+ {
+  "domaine": "store-volet.com",
+  "garde": true,
+  "niche": "volets roulants",
+  "vendeur": "AMC Production, fabricant",
+  "raison": "volets roulants et stores sur mesure, guides de pose"
+ },
+ {
+  "domaine": "ateliervolet.fr",
+  "garde": true,
+  "niche": "moteurs de volets roulants",
+  "vendeur": "ECO ASSISTANCES",
+  "raison": "757 produits : moteurs Somfy et commandes"
+ },
+ {
+  "domaine": "volet-dumont.fr",
+  "garde": true,
+  "niche": "volets roulants sur mesure",
+  "vendeur": "JAB Capital, fabrication à Cholet",
+  "raison": "7 produits : volets roulants motorisés Somfy, solaires, commandes"
+ },
+ {
+  "domaine": "volet-system.com",
+  "garde": true,
+  "niche": "volets roulants et battants",
+  "vendeur": "GROUPE CJDI",
+  "raison": "volets aluminium ou PVC à poser soi-même (titre de l'accueil)"
+ },
+ {
+  "domaine": "volet-francais.fr",
+  "garde": true,
+  "niche": "volets roulants",
+  "vendeur": "NIWAK FABRICATION, fabricant",
+  "raison": "fabricant de volets roulants, pièces et commandes Somfy"
+ },
+ {
+  "domaine": "distri-volets.com",
+  "garde": true,
+  "niche": "pièces de volets roulants",
+  "vendeur": "xolin diffusion",
+  "raison": "111 produits : télécommandes, émetteurs, caissons, kits de motorisation"
+ },
+ {
+  "domaine": "ventedalledemoquette.fr",
+  "garde": true,
+  "niche": "dalles de moquette",
+  "vendeur": "Kaspers Projecten BV, société néerlandaise",
+  "raison": "dalles de moquette, échantillons, guides de pose"
+ },
+ {
+  "domaine": "ateliervinyle.com",
+  "garde": true,
+  "niche": "tourne-disques",
+  "vendeur": "Elie ESCUDIE (nom de personne)",
+  "raison": "9 produits : tourne-disques, brosses et pochettes pour vinyles"
+ },
+ {
+  "domaine": "laplatinevinyle.com",
+  "garde": true,
+  "niche": "platines vinyle",
+  "vendeur": "Aubin Derigon (nom de personne)",
+  "raison": "20 produits : platines vinyle à son nom, enceintes"
+ },
+ {
+  "domaine": "sol-vinyle-sur-mesure.fr",
+  "garde": true,
+  "niche": "sols vinyle sur mesure",
+  "vendeur": "Sur Mesure Factory",
+  "raison": "653 produits : plaques et tapis en PVC sur mesure, à motifs"
+ },
+ {
+  "domaine": "le-mitigeur.com",
+  "garde": true,
+  "niche": "robinets mitigeurs",
+  "vendeur": "ARRAJJ VENTURES",
+  "raison": "988 produits : mitigeurs de cuisine en déclinaisons"
+ },
+ {
+  "domaine": "tole-imitation-tuile.fr",
+  "garde": true,
+  "niche": "tôles imitation tuile",
+  "vendeur": "MARIN ECO BOIS",
+  "raison": "76 produits : tôles imitation tuile, gouttières, faîtages"
+ },
+ {
+  "domaine": "citerne-rain-o.fr",
+  "garde": true,
+  "niche": "citernes souples",
+  "vendeur": "TEXIPOOL sas",
+  "raison": "63 produits : citernes souples de 1 à 15 m³"
+ },
+ {
+  "domaine": "la-citerne-verte.com",
+  "garde": true,
+  "niche": "citernes souples",
+  "vendeur": "CITERNEO",
+  "raison": "11 produits : citerne souple et accessoires"
+ },
+ {
+  "domaine": "citernesouplepascher.fr",
+  "garde": true,
+  "niche": "citernes souples",
+  "vendeur": "ABEKO",
+  "raison": "73 produits : citernes souples, bâches et bacs de rétention"
+ },
+ {
+  "domaine": "granulebox.fr",
+  "garde": true,
+  "niche": "rangements à granulés",
+  "vendeur": "Actual Confort, fabricant français",
+  "raison": "rangements pour granulés de bois fabriqués en France (titre de l'accueil)"
+ },
+ {
+  "domaine": "piecespoelegranules.fr",
+  "garde": true,
+  "niche": "pièces de poêles à granulés",
+  "vendeur": "Team Spareparts Group ApS, société danoise",
+  "raison": "pièces détachées de poêles à granulés (titre de l'accueil)"
+ },
+ {
+  "domaine": "terredezellige.com",
+  "garde": true,
+  "niche": "carreaux de ciment et zellige",
+  "vendeur": "DISTRIBUTION DU BATIMENT",
+  "raison": "191 produits : carreaux de ciment traditionnels, plinthes, zellige"
+ },
+ {
+  "domaine": "stabilisateur-gravier.fr",
+  "garde": true,
+  "niche": "stabilisateurs de graviers",
+  "vendeur": "SARL VERT AMENAGEMENT",
+  "raison": "110 produits : stabilisateurs de graviers, géotextiles, dalles alvéolaires"
+ },
+ {
+  "domaine": "lekiosquedescouleurs.fr",
+  "garde": true,
+  "niche": "huiles et lasures pour bois",
+  "vendeur": "VPI",
+  "raison": "710 produits : huiles, cires et lasures Osmo"
+ },
+ {
+  "domaine": "instagrume.com",
+  "garde": true,
+  "niche": "presse-agrumes professionnels",
+  "vendeur": "SAS Instagrume",
+  "raison": "204 produits : presse-agrumes automatiques Zumex et pièces"
+ },
+ {
+  "domaine": "perchoirduchat.com",
+  "garde": true,
+  "niche": "arbres à chat",
+  "vendeur": "Emir Sen (nom de personne)",
+  "raison": "258 produits : arbres à chat"
+ },
+ {
+  "domaine": "ma-santiag.com",
+  "garde": true,
+  "niche": "santiags",
+  "vendeur": "LLL ASSETS LIMITED, même vendeur que mon-blazer.com",
+  "raison": "355 produits : santiags homme et femme"
+ },
+ {
+  "domaine": "bottespluie.fr",
+  "garde": true,
+  "niche": "bottes de pluie",
+  "vendeur": "Etrias Holding B.V., société néerlandaise (aussi bottesmolletslarges.fr)",
+  "raison": "bottes de pluie, de travail, fourrées et de neige, multimarque (accueil)"
+ },
+ {
+  "domaine": "avenue-poncho.fr",
+  "garde": true,
+  "niche": "ponchos",
+  "vendeur": "ECOM DDTL LIMITED",
+  "raison": "203 produits : ponchos, dont 27 pour homme"
+ },
+ {
+  "domaine": "mon-blazer.com",
+  "garde": true,
+  "niche": "blazers",
+  "vendeur": "LLL ASSETS LIMITED, même vendeur que ma-santiag.com",
+  "raison": "402 produits : blazers homme et femme"
+ },
+ {
+  "domaine": "sajada.com",
+  "garde": true,
+  "niche": "tapis de prière",
+  "vendeur": "ABC Print limited",
+  "raison": "71 produits : tapis de prière et chapelets"
+ },
+ {
+  "domaine": "bagagesavivre.fr",
+  "garde": true,
+  "niche": "valises",
+  "vendeur": "GMS Diffusion",
+  "raison": "122 produits : valises, sacs cabine, sacs trolley"
+ },
+ {
+  "domaine": "njgolf.fr",
+  "garde": true,
+  "niche": "balles de golf",
+  "vendeur": "NJ Golf Handelsbolag, société suédoise",
+  "raison": "balles de golf (titre de l'accueil)"
+ },
+ {
+  "domaine": "shoptcrampons.com",
+  "garde": true,
+  "niche": "crampons de football",
+  "vendeur": "shoptcrampons (nom du site)",
+  "raison": "548 produits : crampons Nike, Adidas, Puma en éditions limitées et d'occasion, de 180 à 570 €"
+ },
+ {
+  "domaine": "esprit-equitation.com",
+  "garde": true,
+  "niche": "matériel d'équitation",
+  "vendeur": "Rouage Communication (agence), boutique Esprit Équitation",
+  "raison": "sellerie en ligne : cheval et cavalier (accueil)"
+ },
+ {
+  "domaine": "boutiqueducerfvolant.com",
+  "garde": true,
+  "niche": "cerfs-volants",
+  "vendeur": "Powerkiter SARL",
+  "raison": "plus de 500 cerfs-volants (accueil)"
+ },
+ {
+  "domaine": "modelisme-rc.net",
+  "garde": true,
+  "niche": "modélisme radiocommandé",
+  "vendeur": "AEBB",
+  "raison": "438 produits : voitures, hélicoptères et avions RC"
+ },
+ {
+  "domaine": "breizh-modelisme.com",
+  "garde": true,
+  "niche": "pièces de modélisme RC",
+  "vendeur": "BREIZH MODELISME",
+  "raison": "973 produits : pièces Traxxas, FTX, Maverick"
+ },
+ {
+  "domaine": "linfusion.fr",
+  "garde": true,
+  "niche": "maté",
+  "vendeur": "PYOURS",
+  "raison": "44 produits : yerba maté, bombillas, calebasses"
+ },
+ {
+  "domaine": "infusiona.fr",
+  "garde": true,
+  "niche": "théières",
+  "vendeur": "Tom Arend (nom de personne), produits de type AliExpress",
+  "raison": "100 produits : théières et bouilloires"
+ },
+ {
+  "domaine": "drageesanahita.com",
+  "garde": true,
+  "niche": "dragées",
+  "vendeur": "Dragees Anahita",
+  "raison": "dragées et boîtes à dragées en déclinaisons"
+ },
+ {
+  "domaine": "orthese-cryo.com",
+  "garde": true,
+  "niche": "attelles de cryothérapie",
+  "vendeur": "SARL ORTHESIA",
+  "raison": "68 produits : attelles et genouillères de cryothérapie"
+ },
+ {
+  "domaine": "basdecontentionboutique.fr",
+  "garde": true,
+  "niche": "chaussettes de contention",
+  "vendeur": "Pil-Pak A/S, société danoise",
+  "raison": "chaussettes de contention (titre de l'accueil)"
+ },
+ {
+  "domaine": "sud-claviers.com",
+  "garde": true,
+  "niche": "pianos numériques",
+  "vendeur": "Sud-Claviers",
+  "raison": "176 produits : pianos numériques et claviers"
+ },
+ {
+  "domaine": "clavier-express.com",
+  "garde": true,
+  "niche": "claviers de PC portable",
+  "vendeur": "CALLEMART amandine (nom de personne)",
+  "raison": "4 138 claviers de remplacement par modèle"
+ },
+ {
+  "domaine": "universduchevalet.fr",
+  "garde": true,
+  "niche": "chevalets",
+  "vendeur": "DYB LTD",
+  "raison": "98 produits : chevalets de table et d'atelier"
+ },
+ {
+  "domaine": "immunoctem.fr",
+  "garde": true,
+  "niche": "housses anti-acariens",
+  "vendeur": "IMMUNOCTEM, fabricant français",
+  "raison": "housses, parures et matelas anti-acariens"
+ },
+ {
+  "domaine": "craftine.com",
+  "garde": true,
+  "niche": "tissus et kits de couture",
+  "vendeur": "Craftine, box couture par abonnement",
+  "raison": "tissus au mètre et kits de couture"
+ },
+ {
+  "domaine": "netjuggler.net",
+  "garde": true,
+  "niche": "matériel de jonglerie",
+  "vendeur": "NetJuggler",
+  "raison": "balles, massues, diabolos, portiques"
+ },
+ {
+  "domaine": "nelinkia.com",
+  "garde": true,
+  "niche": "revêtements et rideaux à lanières pour locaux alimentaires",
+  "vendeur": "NELINKIA SAS, vente aux professionnels",
+  "raison": "panneaux PVC, plafonds, rideaux à lanières"
+ },
+ {
+  "domaine": "ecovegetal.com",
+  "garde": true,
+  "niche": "dalles de stabilisation et toitures végétalisées",
+  "vendeur": "ECOVEGETAL SA, fabricant",
+  "raison": "parkings perméables, toitures végétales"
+ },
+ {
+  "domaine": "anatae.fr",
+  "garde": true,
+  "niche": "matcha",
+  "vendeur": "ANATAE",
+  "raison": "matcha, fouets chasen, bols, hojicha"
+ },
+ {
+  "domaine": "voletshop.fr",
+  "garde": false,
+  "niche": "menuiserie",
+  "vendeur": "ADEVA",
+  "raison": "généraliste de la menuiserie : volets, fenêtres, claustras, clôtures, verrières, meubles"
+ },
+ {
+  "domaine": "mesvinyles.fr",
+  "garde": false,
+  "niche": "disques vinyles",
+  "vendeur": "GDLP",
+  "raison": "grande surface du disque vinyle, 8 582 pages, tous artistes"
+ },
+ {
+  "domaine": "vinyle-vintage.com",
+  "garde": false,
+  "niche": "hi-fi et disques",
+  "vendeur": "Vinyle hi-fi vintage Amiens",
+  "raison": "magasin d'Amiens : réparation, location, hi-fi et disques"
+ },
+ {
+  "domaine": "dome-granules.fr",
+  "garde": false,
+  "niche": "granulés de bois",
+  "vendeur": "Dome Granules",
+  "raison": "livraison locale à Clermont-Ferrand et dans le Puy-de-Dôme"
+ },
+ {
+  "domaine": "naturareptiles.fr",
+  "garde": false,
+  "niche": "animalerie",
+  "vendeur": "DECONAT",
+  "raison": "animalerie généraliste : chiens, chats et reptiles"
+ },
+ {
+  "domaine": "miccostumes.com",
+  "garde": false,
+  "niche": "cosplay",
+  "vendeur": "Chengdu Luodedao Technology Co., Ltd.",
+  "raison": "marque connue de cosplay, milliers de costumes, surtout femme"
+ },
+ {
+  "domaine": "labagagerie.com",
+  "garde": false,
+  "niche": "maroquinerie et bagages",
+  "vendeur": "LA BAGAGERIE",
+  "raison": "maison connue depuis 1954, sacs à main femme"
+ },
+ {
+  "domaine": "mesbagages.com",
+  "garde": false,
+  "niche": "bagages",
+  "vendeur": "UNIVERS SELL SARL",
+  "raison": "grand e-commerçant du bagage, plus de 100 grandes marques"
+ },
+ {
+  "domaine": "rayondor-bagages.fr",
+  "garde": false,
+  "niche": "bagages",
+  "vendeur": "SONAT SAS",
+  "raison": "magasin parisien de bagages multimarque, 2 397 produits"
+ },
+ {
+  "domaine": "bottesmolletslarges.fr",
+  "garde": false,
+  "niche": "bottes femme",
+  "vendeur": "Etrias Holding B.V.",
+  "raison": "bottes femme pour mollets larges (gate HALAL)"
+ },
+ {
+  "domaine": "tediber.com",
+  "garde": false,
+  "niche": "matelas",
+  "vendeur": "Tediber",
+  "raison": "marque connue (matelas Tediber)"
+ },
+ {
+  "domaine": "bledina.com",
+  "garde": false,
+  "niche": "alimentation bébé",
+  "vendeur": "Bledina SASU",
+  "raison": "marque connue (Blédina, groupe Danone)"
+ },
+ {
+  "domaine": "maisonsarahlavoine.com",
+  "garde": false,
+  "niche": "décoration",
+  "vendeur": "SARAH LAVOINE SAS",
+  "raison": "marque connue (Sarah Lavoine, décoratrice)"
+ },
+ {
+  "domaine": "dodo.it",
+  "garde": false,
+  "niche": "couettes et oreillers",
+  "vendeur": "DODO S.R.L.",
+  "raison": "marque connue (Dodo)"
+ },
+ {
+  "domaine": "auditorium.de",
+  "garde": false,
+  "niche": "hi-fi",
+  "vendeur": "Auditorium GmbH",
+  "raison": "revendeur hi-fi multimarque (B&W, Devialet, Technics, KEF), généraliste"
+ },
+ {
+  "domaine": "geeksnfans.com",
+  "garde": false,
+  "niche": "figurines",
+  "vendeur": "GeeksnFans",
+  "raison": "grande surface de figurines de collection (4 438 titres, Hasbro, Mattel, Bandai)"
+ },
+ {
+  "domaine": "zoanthus.fr",
+  "garde": false,
+  "niche": "aquariophilie",
+  "vendeur": "Zoanthus",
+  "raison": "grande surface de l'aquariophilie (7 000 articles)"
+ },
+ {
+  "domaine": "biciescapa.com",
+  "garde": false,
+  "niche": "vélo",
+  "vendeur": "Biciescapa SL",
+  "raison": "grande surface du vélo (14 074 titres, Shimano, Specialized)"
+ },
+ {
+  "domaine": "magequip.com",
+  "garde": false,
+  "niche": "mobilier urbain",
+  "vendeur": "MAGEQUIP SAS",
+  "raison": "mobilier urbain généraliste (bancs, poubelles, barrières, vitrines)"
+ },
+ {
+  "domaine": "ylea.eu",
+  "garde": false,
+  "niche": "secourisme et incendie",
+  "vendeur": "YLEA",
+  "raison": "secourisme et incendie multimarque (3 842 titres), généraliste"
+ },
+ {
+  "domaine": "offroadattitude.fr",
+  "garde": false,
+  "niche": "accessoires 4x4",
+  "vendeur": "OFF ROAD ATTITUDE",
+  "raison": "grande surface d'accessoires 4x4 (10 490 titres, ARB, OME, Ironman)"
+ }
+]

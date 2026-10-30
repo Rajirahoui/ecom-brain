@@ -1,0 +1,2352 @@
+[
+ {
+  "domaine": "armoireplus.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02201781913046220801/creative/CR13378945069751468033?region=FR",
+   "debut": "2023-12-07",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR02201781913046220801",
+   "nom": "DESTINATION BUREAU ET ATELIER"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "latour-remorques.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06864911280218570753/creative/CR00335944112735780865?region=FR",
+   "debut": "2025-02-20",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR06864911280218570753",
+   "nom": "ETABLISSEMENTS LATOUR SPORTS VACANCES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "master-outillage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01893704888156684289/creative/CR16177530950777831425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01893704888156684289",
+   "nom": "RCDE-FRANCE (RÉSEAU CENTRAL DISTRIBUTION ENTREPRISES) SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "outillage2000.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17553822778052837377/creative/CR10404920254403706881?region=FR",
+   "debut": "2024-05-14",
+   "fin": "2026-10-28",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR17553822778052837377",
+   "nom": "Outillage 2000"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sacet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16213629326266990593/creative/CR17560565515930304513?region=FR",
+   "debut": "2025-05-29",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR16213629326266990593",
+   "nom": "NEVE JEWELS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sellero.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12820655920350494721/creative/CR02357347037256613889?region=FR",
+   "debut": "2025-01-21",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR12820655920350494721",
+   "nom": "Miroslav Janků"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Sellero.eu",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "archonia.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17236558491699642369/creative/CR14049465777635983361?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR17236558491699642369",
+   "nom": "Archonia"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "tissuslionel.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10338832424389050369/creative/CR03621152794876051457?region=FR",
+   "debut": "2023-09-25",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR10338832424389050369",
+   "nom": "Houri Lionel"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "resines-et-moulages.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03398626871368220673/creative/CR18071488984306941953?region=FR",
+   "debut": "2025-12-02",
+   "fin": "2026-10-29",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR03398626871368220673",
+   "nom": "RUEL, ENGINEERING, APPLICATIONS, AND LAMINATES (REAL)"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "auditorium.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10260058738450759681/creative/CR01343122378963550209?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR10260058738450759681",
+   "nom": "Auditorium GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 317,
+   "titres": [
+    "acoustic signature",
+    "phono vorverstaerker",
+    "anthem electronics",
+    "av prozessoren verstaerker",
+    "av receiver",
+    "mehrkanal endstufen",
+    "architettura sonora",
+    "astell kern",
+    "audio physic",
+    "audio physic classic serie",
+    "audio physic reference serie",
+    "audio physic unsichtbare lautspecher"
+   ]
+  }
+ },
+ {
+  "domaine": "geeksnfans.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09624981062765510657/creative/CR05515200112185311233?region=FR",
+   "debut": "2023-08-24",
+   "fin": "2026-10-29",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR09624981062765510657",
+   "nom": "GeeksnFans"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2039,
+   "titres": [
+    "star wars the mandalorian presentoir boite mystere figurines",
+    "minecraft vinyl figurine zombified piglin cm youtooz",
+    "minecraft vinyl figurine villager cm youtooz",
+    "kpop demon hunters vinyl figurines derpy sussie monitor budd",
+    "kpop demon hunters vinyl figurines mira zoey monitor buddiez",
+    "kpop demon hunters vinyl figurines jinu rumi monitor buddiez",
+    "sly cooper figurine sly cooper cm youtooz",
+    "minecraft vinyl figurine happy ghast youtooz",
+    "minecraft vinyl figurine chicken jockey youtooz",
+    "superman figurine vinyle superman krypto youtooz",
+    "harry potter figurine vinyl hermione granger cm youtooz",
+    "harry potter figurine vinyl ron weasley cm youtooz"
+   ]
+  }
+ },
+ {
+  "domaine": "immunoctem.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16834557592972820481/creative/CR06611386438841794561?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR16834557592972820481",
+   "nom": "IMMUNOCTEM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3,
+   "titres": [
+    "legal sitemap.xml",
+    "produtcs sitemap.xml",
+    "shop sitemap.xml"
+   ]
+  }
+ },
+ {
+  "domaine": "dodo.it",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01871405572574674945/creative/CR06962517023360286721?region=FR",
+   "debut": "2024-04-05",
+   "fin": "2026-10-28",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR01871405572574674945",
+   "nom": "DODO S.R.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "bloque"
+  }
+ },
+ {
+  "domaine": "craftine.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09539104085035188225/creative/CR03254885027619536897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR09539104085035188225",
+   "nom": "Craftine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Craftine - Mercerie en ligne - Tissus, Couture, Box | Craftine",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "zoanthus.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02916686795787730945/creative/CR04883071532844187649?region=FR",
+   "debut": "2023-04-12",
+   "fin": "2026-10-29",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR02916686795787730945",
+   "nom": "Zoanthus"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 6580,
+   "titres": [
+    "pour aquarium eau de mer",
+    "per acquario marino",
+    "para acuario de agua salada",
+    "for saltwater aquarium",
+    "fur meerwasseraquarium",
+    "za akvarij morskom vodom",
+    "para aquarios de agua salgada",
+    "voor zeewateraquarium",
+    "za akvarij morsko vodo",
+    "produits balling",
+    "prodotti da ballo",
+    "productos de bolas"
+   ]
+  }
+ },
+ {
+  "domaine": "netjuggler.net",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08462418112493387777/creative/CR02225214103561961473?region=FR",
+   "debut": "2023-03-02",
+   "fin": "2026-10-28",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR08462418112493387777",
+   "nom": "NetJuggler"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Grand Magasin de Jonglerie - NetJuggler",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nelinkia.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12667471608181424129/creative/CR09968215865306382337?region=FR",
+   "debut": "2024-10-23",
+   "fin": "2026-10-29",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR12667471608181424129",
+   "nom": "NELINKIA SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1409,
+   "titres": [
+    "conge angle male pvc rouge levres souples",
+    "conge angle male pvc blanc levres souples",
+    "conge angle male pvc vert levres souples",
+    "conge angle male pvc noir levres souples",
+    "conge angle male pvc jaune levres souples",
+    "conge angle male pvc blanc gris levres souples",
+    "conge angle femelle pvc pour conge angle male pvc",
+    "conge angle femelle aluminium pour conge angle male pvc",
+    "plinthe pvc levres souples blanche",
+    "plinthe pvc levres souples blanc gris",
+    "plinthe pvc levres souples noire",
+    "plinthe pvc levres souples gris fonce"
+   ]
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gastrotiger.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06186732714364764161/creative/CR12029469128487075841?region=FR",
+   "debut": "2023-04-26",
+   "fin": "2026-10-29",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR06186732714364764161",
+   "nom": "gastrotiger GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "biciescapa.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12889179331829432321/creative/CR18412243821191495681?region=FR",
+   "debut": "2025-03-14",
+   "fin": "2026-10-29",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR12889179331829432321",
+   "nom": "Biciescapa SL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 5412,
+   "titres": [
+    "alforjas ortlieb back roller pro plus",
+    "cubierta maxxis minion dhr ii 3ct exo tr",
+    "calcetines endura coolmax race pack",
+    "radios dt champion 242x20 pl",
+    "bicisport blt my19 sj fsr j1 carbon alloy bolt kit",
+    "protector pantalla panzerglass bosch kiox",
+    "zapatillas specialized 2fo dh flat",
+    "mavic ust square foot valve",
+    "camara hutchinson standard",
+    "casco giro artex mips",
+    "pastillas shimano resina g03s incl spring split pin",
+    "unior juego desmontables unidades"
+   ]
+  }
+ },
+ {
+  "domaine": "ecovegetal.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13067065023120015361/creative/CR15510032731638595585?region=FR",
+   "debut": "2024-03-14",
+   "fin": "2026-10-29",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR13067065023120015361",
+   "nom": "ECOVEGETAL SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 198,
+   "titres": [
+    "quel poids pour une toiture vegetalisee",
+    "toit et toundra meme combat",
+    "pourquoi entretenir sa toiture vegetale",
+    "connaissez vous le sedum album",
+    "realisation dune toiture vegetale pour le groupe scolaire le",
+    "sedum la star des toitures vegetalisees",
+    "la toiture de la ferme aventure ans",
+    "ecovegetal participe la vegetalisation de lascaux iv",
+    "vegetalisation en pente au lac du bourget",
+    "leffet isolant dune toiture vegetalisee",
+    "nouveau plan biodiversite comment sy preparer",
+    "maitriser la chaleur et si vous etiez elue maire dune grande"
+   ]
+  }
+ },
+ {
+  "domaine": "tediber.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17726887832410128385/creative/CR12402287854741356545?region=FR",
+   "debut": "2024-03-07",
+   "fin": "2026-10-29",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR17726887832410128385",
+   "nom": "Tediber"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 299,
+   "titres": [
+    "carte cadeau tediber",
+    "alese bebe",
+    "drap housse lin ecru naturel",
+    "protege matelas",
+    "taie oreiller gaze coton jaune safran",
+    "housse couette gaze coton orange corail",
+    "drap housse percale coton bleu ocean",
+    "sommier noir anthracite",
+    "sommier boxspring ressort bouclette ivoire",
+    "sommier coffre bleu",
+    "taie oreiller lin ecru naturel",
+    "housse couette satin coton lave blanc grand frais"
+   ]
+  }
+ },
+ {
+  "domaine": "magequip.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10431727344321298433/creative/CR07017030809865420801?region=FR",
+   "debut": "2024-04-02",
+   "fin": "2026-10-29",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR10431727344321298433",
+   "nom": "MAGEQUIP SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2908,
+   "titres": [
+    "equipement magasin",
+    "porte etiquette",
+    "broche et bras gondole",
+    "separateur tablette",
+    "gondole magasin",
+    "corbeille fil acier",
+    "affichage plv",
+    "miroir surveillance",
+    "chevalet ardoise",
+    "mannequin vitrine boutique",
+    "mobilier professionnel",
+    "collecteur piles usagees"
+   ]
+  }
+ },
+ {
+  "domaine": "bledina.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08798075716550787073/creative/CR14996173876453441537?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR08798075716550787073",
+   "nom": "Bledina SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1896,
+   "titres": [
+    "petits pots",
+    "cereales bebe",
+    "biscuits crackers",
+    "nos produits lactes",
+    "laits bebe",
+    "1er age",
+    "2eme age",
+    "lait de croissance",
+    "plats cuisines bebe",
+    "gamme vegetale",
+    "coupelles gourdes fruits",
+    "nos produits bio"
+   ]
+  }
+ },
+ {
+  "domaine": "ylea.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17722759990881550337/creative/CR11737738010391740417?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR17722759990881550337",
+   "nom": "YLEA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1893,
+   "titres": [
+    "secourisme a1407",
+    "defibrillateurs a1417",
+    "trousses de secours a1425",
+    "accessoires materiel de soins a1547",
+    "materiel daspiration a1548",
+    "materiel doxygenotherapie a1549",
+    "reanimation a1463",
+    "immobilisation et transfert a1443",
+    "pansement a1512",
+    "materiel diagnostic a1477",
+    "materiel de sauvetage a1435",
+    "mobilier medical a1561"
+   ]
+  }
+ },
+ {
+  "domaine": "offroadattitude.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13038388419837820929/creative/CR03069012586944004097?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR13038388419837820929",
+   "nom": "OFF ROAD ATTITUDE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 7308,
+   "titres": [
+    "page introuvable",
+    "nouveaux produits",
+    "customers reviews",
+    "front runner chai002",
+    "front runner chai008",
+    "front runner ecom065",
+    "front runner ecom103",
+    "front runner fsli001",
+    "front runner fsli002",
+    "front runner fsli005",
+    "front runner fsli006",
+    "front runner gwld006"
+   ]
+  }
+ },
+ {
+  "domaine": "anatae.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13172060721350967297/creative/CR17240500034726789121?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR13172060721350967297",
+   "nom": "ANATAE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 34,
+   "titres": [
+    "matcha classique",
+    "fouet en bambou",
+    "matcha ceremonie",
+    "matcha premium",
+    "genmaicha",
+    "mousseur lait electrique",
+    "hojicha",
+    "the shincha",
+    "echantillon the matcha ceremonie",
+    "bol en gres emaille balade dans les theiers",
+    "matcha ceremonie fouet bambou",
+    "infusette en ceramique"
+   ]
+  }
+ },
+ {
+  "domaine": "maisonsarahlavoine.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08991621580157091841/creative/CR06901015496863252481?region=FR",
+   "debut": "2023-07-20",
+   "fin": "2026-10-29",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR08991621580157091841",
+   "nom": "SARAH LAVOINE SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 541,
+   "titres": [
+    "luminaire loulou inox aubergine module inox aubergine",
+    "luminaire loulou inox aubergine modules inox aubergine",
+    "luminaire loulou laiton bleu minuit modules laiton bleu minu",
+    "luminaire loulou laiton bleu minuit module laiton bleu minui",
+    "fauteuil bozzolo ascot ecru noyer 110x91x102 ascot ecru noye",
+    "fauteuil bozzolo ascot ecru chenec102 l75x72xp71 ascot ecru ",
+    "fauteuil bozzolo b68 ocre noyer l75x72xp71 b68 ocre noyer",
+    "fauteuil bozzolo b74 pdtilleul noyer l75x72xp71 b74 pdtilleu",
+    "fauteuil bozzolo b78 vertforet noyer l75x72xp71 b78 vertfore",
+    "tapis abstrait bleu sarah bleu sarah",
+    "bougeoir slave fauve h20cm fauve",
+    "bougeoir slave fauve h25cm fauve"
+   ]
+  }
+ },
+ {
+  "domaine": "vannerie-hollande.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10787367541421375489/creative/CR03978398390621831169?region=FR",
+   "debut": "2026-02-03",
+   "fin": "2026-10-30",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR10787367541421375489",
+   "nom": "Aangeenbrug's Mandenmakerij & Rotan Meubelen B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Vannerie et rotin d’Aangeenbrug",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "vannerie-delamotte.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06775927632383967233/creative/CR02601530582462627841?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR06775927632383967233",
+   "nom": "Vannerie Delamotte"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 24,
+   "titres": [
+    "Chariots de marche vente",
+    "Cuisine Arts de la table vente",
+    "Plateaux vente",
+    "Coupes fruits vente",
+    "Corbeilles vente",
+    "Huches pain vente",
+    "Presentation Decoration vente",
+    "Presentoir vente",
+    "Animaux vente",
+    "Niches vente",
+    "Cheminee Bois vente",
+    "Corbeilles Reserves bois vente"
+   ]
+  }
+ },
+ {
+  "domaine": "comptoirdelavannerie.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10441361471362301953/creative/CR12143136168120156161?region=FR",
+   "debut": "2025-12-29",
+   "fin": "2026-10-29",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR10441361471362301953",
+   "nom": "comptoir de la vannerie"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 171,
+   "titres": [
+    "comptoir de la vannerie",
+    "paiement securise",
+    "donnees personnelles",
+    "mesures sanitaires",
+    "notre histoire",
+    "tour bancale en bois",
+    "cube de plusieurs jeux en bois",
+    "micado geant",
+    "circuit de voiture en bois",
+    "cabas en corde vegetal",
+    "corbeille ronde bambou pm",
+    "corbeille pain longue doublee tissu en toile de jute"
+   ]
+  }
+ },
+ {
+  "domaine": "sunvolet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10558452587772772353/creative/CR04194356055003627521?region=FR",
+   "debut": "2025-09-05",
+   "fin": "2026-10-29",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR10558452587772772353",
+   "nom": "CIEMI NORMANDIE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ecovolet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05428718506138927105/creative/CR11141440642394095617?region=FR",
+   "debut": "2025-10-29",
+   "fin": "2026-10-30",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR05428718506138927105",
+   "nom": "Cyga Consulting"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 133,
+   "titres": [
+    "notre boutique",
+    "simu t5 ehz io",
+    "moteur bubendorff ccm i1",
+    "moteur somfy lt50 atlas filaire",
+    "moteur solus pa lt50",
+    "pignon bubendorff",
+    "moteur bubendorff radio ci2 id2 10nm 16trs",
+    "moteur somfy lt50 jet filaire",
+    "moteur simu auto nm",
+    "moteur somfy oximo rts",
+    "supplement garantie ans",
+    "moteur altus rts"
+   ]
+  }
+ },
+ {
+  "domaine": "voletshop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03658496092405760001/creative/CR00136380553271181313?region=FR",
+   "debut": "2025-02-18",
+   "fin": "2026-10-30",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR03658496092405760001",
+   "nom": "ADEVA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 740,
+   "titres": [
+    "volets roulants",
+    "moustiquaire surmesure",
+    "fenetres baies",
+    "claustra bois",
+    "cloture sur mesure",
+    "verriere interieure",
+    "claustra bois lames verticales",
+    "claustra bois niches",
+    "claustra bois design",
+    "pieces de claustra bois",
+    "tasseau bois mural",
+    "meuble entree"
+   ]
+  }
+ },
+ {
+  "domaine": "tatonvolet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13860018377981952001/creative/CR05306184944609918977?region=FR",
+   "debut": "2024-03-05",
+   "fin": "2026-10-30",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR13860018377981952001",
+   "nom": "TATON VOLET"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 9,
+   "titres": [
+    "boutique",
+    "kit axe moteur volet roulant",
+    "kit changement manivelle volet roulant",
+    "kit depannage moteur volet roulant",
+    "telecommande radio moteur volet roulant",
+    "kit verrous",
+    "chargeur batterie moteur solaire",
+    "box domotique",
+    "rallonge pour panneau solaire"
+   ]
+  }
+ },
+ {
+  "domaine": "clic-volet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16350427127021043713/creative/CR14946443412205731841?region=FR",
+   "debut": "2024-03-08",
+   "fin": "2026-10-30",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR16350427127021043713",
+   "nom": "AD GRAPHIC"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 5985,
+   "titres": [
+    "butee ep8 noire la paire",
+    "tablier de volet roulant x1 2500mm 900mm blanc et ral",
+    "volet roulant renovation solaire sur mesure x1 751mm 701mm r",
+    "porte de garage sur mesure x1 1701mm 1701mm blanc",
+    "volet roulant renovation solaire sur mesure x1 1396mm 1196mm",
+    "volet roulant ite x1 1596mm 2396mm isomaxx marron et ral mar",
+    "volet roulant renovation sur mesure x1 2366mm 1246mm thermor",
+    "volet bubendorff solaire sur mesure x1 1106mm 1001mm blanc",
+    "tablier de volet roulant x1 1500mm 1130mm ral",
+    "porte de garage sur mesure x1 2796mm 3696mm blanc",
+    "volet roulant ite x1 1576mm 2286mm ral blanc",
+    "volet roulant ite x1 1576mm 2286mm ral marron"
+   ]
+  }
+ },
+ {
+  "domaine": "univolets.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10616124498090393601/creative/CR02496728655976202241?region=FR",
+   "debut": "2025-11-27",
+   "fin": "2026-10-29",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR10616124498090393601",
+   "nom": "Univolets"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3045,
+   "titres": [
+    "embout de tube volet roulant Deprat D10097",
+    "embout de tube volet roulant Deprat D2026",
+    "embout de tube volet roulant Deprat DRMC918",
+    "embout de tube volet roulant Deprat DSE1020",
+    "embout de tube volet roulant Deprat DT1027C10",
+    "embout de tube volet roulant Deprat DT1027C8",
+    "embout de tube volet roulant Deprat DT1027H10",
+    "embout de tube volet roulant Deprat DT1029C10",
+    "embout de tube volet roulant Deprat DT1029H10",
+    "embout de tube volet roulant Simu S6219",
+    "embout de tube volet roulant Simu S6220",
+    "embout de tube volet roulant Geiger SOPDAX50"
+   ]
+  }
+ },
+ {
+  "domaine": "planetevolet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16718494829171965953/creative/CR02725042417282580481?region=FR",
+   "debut": "2025-01-30",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR16718494829171965953",
+   "nom": "Rolladen Group Jacek Pisarczyk"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 58,
+   "titres": [
+    "vorbaurolllaeden",
+    "aluminium panzer alu",
+    "kunststoff panzer pvc",
+    "rolltore auf mass rp52",
+    "rolltore auf mass rp55",
+    "basic rolltore auf mass rp77",
+    "premium rolltore auf mass rp77",
+    "sektionaltor modern 40mm",
+    "sektionaltor premium 45mm",
+    "sektionaltor holzdekor 40mm",
+    "sektionaltor kassette modern",
+    "sektionaltor kassette holzdekor"
+   ]
+  }
+ },
+ {
+  "domaine": "store-volet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11663178889961668609/creative/CR12885734372921049089?region=FR",
+   "debut": "2025-01-08",
+   "fin": "2026-10-29",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR11663178889961668609",
+   "nom": "AMC Production"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 201,
+   "titres": [
+    "conseils pratiques",
+    "nos partenaires",
+    "la pose",
+    "store roulant",
+    "informations techniques",
+    "tablier volet roulant",
+    "vidéo de pose de volet roulant",
+    "bon savoir",
+    "info amc production",
+    "les dispositifs de verrouillage des volets roulants",
+    "quel volet roulant pour une porte dentree",
+    "store volet des volets roulants pas chers"
+   ]
+  }
+ },
+ {
+  "domaine": "ateliervolet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11551072546954674177/creative/CR03891876197134499841?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR11551072546954674177",
+   "nom": "ECO ASSISTANCES"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 757,
+   "titres": [
+    "oximo io moteur somfy radio io",
+    "so rs100 io moteur somfy",
+    "so rs100 io nm moteur somfy",
+    "oximo th rts tete etroite",
+    "oximo io",
+    "oximo th io",
+    "oximo io court auto",
+    "oximo rts nm",
+    "oximo rts th tete etroite",
+    "altus rts",
+    "lt csi rts jet avec commande de secours",
+    "oximo rts"
+   ]
+  }
+ },
+ {
+  "domaine": "volet-dumont.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05023560342593077249/creative/CR05638482149075058689?region=FR",
+   "debut": "2025-01-26",
+   "fin": "2026-10-29",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR05023560342593077249",
+   "nom": "JAB Capital"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 7,
+   "titres": [
+    "tahoma switch",
+    "volet roulant electrique aluminium motorise somfy",
+    "volet roulant solaire aluminium motorise somfy",
+    "somfy amy io",
+    "somfy smoove io telecommande intelligente pour volets roulan",
+    "somfy situo io ii emetteur mobile",
+    "somfy situo bi radio io emetteur mobile pour volets roulants"
+   ]
+  }
+ },
+ {
+  "domaine": "volet-system.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01840735090854854657/creative/CR17127131400831500289?region=FR",
+   "debut": "2024-11-15",
+   "fin": "2026-10-30",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR01840735090854854657",
+   "nom": "GROUPE CJDI"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Volet roulant et battant aluminium ou PVC, électrique ou manuel, pose facile !",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "volet-francais.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12739620435914653697/creative/CR12555930379791368193?region=FR",
+   "debut": "2023-10-27",
+   "fin": "2026-10-30",
+   "aff_min": 4500000,
+   "aff_max": 5000000,
+   "annonceur": "AR12739620435914653697",
+   "nom": "NIWAK FABRICATION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 132,
+   "titres": [
+    "boutique",
+    "sav sur cde del carmine",
+    "sav sur cde conde jimenez",
+    "sav sur cde augard marie christine",
+    "sav sur cde pascal lecoq",
+    "sav sur cde mercier michel",
+    "sav sur cde villetorte dominique",
+    "kits deportes toles koch",
+    "forfait installation cde",
+    "frais de port",
+    "situo io arctic",
+    "situo io natural"
+   ]
+  }
+ },
+ {
+  "domaine": "distri-volets.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00326542240346275841/creative/CR14635094086093111297?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR00326542240346275841",
+   "nom": "xolin diffusion"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 111,
+   "titres": [
+    "horloge radio bubendorff",
+    "telecommande radio bubendorff",
+    "caisson titan",
+    "boitier emetteur vide v2",
+    "boitier emetteur vide version",
+    "telecommande canaux",
+    "interface universelle",
+    "mono id",
+    "sachet to secours",
+    "sachet to tradi mono",
+    "sortie de caisson bloc tr45 geiger",
+    "kit pour motorisation radio bloc largeur"
+   ]
+  }
+ },
+ {
+  "domaine": "ventedalledemoquette.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00934646937297092609/creative/CR08866611781003378689?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR00934646937297092609",
+   "nom": "Kaspers Projecten BV"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4686,
+   "titres": [
+    "commander un enchatillon",
+    "nettoyer dalles moquette",
+    "instructions installation",
+    "dalles de moquette pas cher",
+    "dalles de moquette ecologiques",
+    "assortiment de dalle de moquette",
+    "foire aux questions",
+    "service installation",
+    "utilisations chambre salon",
+    "couleurs gris marques interface",
+    "utilisations chauffageparlesol",
+    "utilisations chaisesdebureau"
+   ]
+  }
+ },
+ {
+  "domaine": "mesvinyles.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18098103711229280257/creative/CR12283393642340548609?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR18098103711229280257",
+   "nom": "GDLP"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 8582,
+   "titres": [
+    "vinyles neufs et occasions le plus grand choix au meilleur p",
+    "meilleures ventes",
+    "nouveaux produits",
+    "mot de passe oublie",
+    "historique des commandes",
+    "details de la commande",
+    "commande rapide",
+    "suivi commande invite",
+    "confirmation commande",
+    "comparaison de produits",
+    "liste des artistes",
+    "wilko johnson the best of vol mesvinylesfr"
+   ]
+  }
+ },
+ {
+  "domaine": "ateliervinyle.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14055150398780473345/creative/CR03188665986353987585?region=FR",
+   "debut": "2026-07-01",
+   "fin": "2026-10-29",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR14055150398780473345",
+   "nom": "Elie ESCUDIE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 9,
+   "titres": [
+    "tourne disque",
+    "tourne disque valise",
+    "tourne disque hifi stereo",
+    "chiffon microfibre",
+    "brosse antistatique speciale vinyle",
+    "tourne disque retro prestige",
+    "tampon antiderapant en liege",
+    "brosse antistatique moderne",
+    "pochette de protection vinyle"
+   ]
+  }
+ },
+ {
+  "domaine": "vinyle-vintage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11081209395424526337/creative/CR16592962229419114497?region=FR",
+   "debut": "2025-11-01",
+   "fin": "2026-10-29",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR11081209395424526337",
+   "nom": "Vinyle hi-fi vintage Amiens"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1011,
+   "titres": [
+    "nos vinyles",
+    "trouvez votre cellule hifi",
+    "reparation materiel hi fi",
+    "location sonos",
+    "amiens vintage",
+    "mini chaines",
+    "platines cd lecteur laser",
+    "platine vinyle",
+    "platines vinyle dj",
+    "cellules dj ortofon",
+    "enceintes materiel de sonorisation",
+    "table de mixage"
+   ]
+  }
+ },
+ {
+  "domaine": "laplatinevinyle.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03795136534148022273/creative/CR12871766924526092289?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-23",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR03795136534148022273",
+   "nom": "Aubin Derigon"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 20,
+   "titres": [
+    "platine vinyle solan",
+    "platine vinyle argon",
+    "platine vinyle enova",
+    "platine vinyle malo",
+    "platine vinyle corin",
+    "platine vinyle dario",
+    "platine vinyle brio",
+    "platine vinyle leno",
+    "platine vinyle celin",
+    "platine vinyle ravel",
+    "platine vinyle nils",
+    "enceintes actives bluetooth 100w"
+   ]
+  }
+ },
+ {
+  "domaine": "sol-vinyle-sur-mesure.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17772340758339125249/creative/CR05272542517319958529?region=FR",
+   "debut": "2025-11-29",
+   "fin": "2026-10-29",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR17772340758339125249",
+   "nom": "Sur Mesure Factory"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 653,
+   "titres": [
+    "echantillon cm de pvc ou mm epaisseur",
+    "plaque pvc rouge sur mesure",
+    "plaque pvc bleue sur mesure",
+    "plaque pvc verte sur mesure",
+    "plaque pvc blanche sur mesure",
+    "plaque pvc grise sur mesure",
+    "plaque pvc grise anthracite sur mesure",
+    "plaque pvc motif geometrique en forme de losanges bleus et b",
+    "plaque pvc motif geometrique en forme de losanges sur mesure",
+    "plaque pvc motif cubes geometriques en 3d sur mesure",
+    "plaque pvc motif cabanes de plage nautiques",
+    "plaque pvc motif carrelage floral geometrique"
+   ]
+  }
+ },
+ {
+  "domaine": "le-mitigeur.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01493401300375699457/creative/CR11804279947298603009?region=FR",
+   "debut": "2026-05-13",
+   "fin": "2026-10-30",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR01493401300375699457",
+   "nom": "ARRAJJ VENTURES"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 988,
+   "titres": [
+    "robinet mitigeur cuisine avec douchette flexible noir",
+    "robinet mitigeur cuisine avec douchette flexible dore",
+    "robinet mitigeur cuisine avec douchette flexible acier",
+    "robinet mitigeur cuisine avec douchette flexible chrome",
+    "robinet mitigeur cuisine avec douchette extractible noir",
+    "robinet mitigeur cuisine avec douchette extractible acier",
+    "robinet mitigeur mural cuisine avec douchette separee chrome",
+    "robinet mitigeur cuisine avec douchette col de cygne noir",
+    "robinet mitigeur cuisine avec douchette col de cygne acier",
+    "robinet mitigeur cuisine avec douchette col de cygne chrome",
+    "robinet mitigeur cuisine avec douchette col de cygne dore",
+    "robinet mitigeur cuisine avec douchette col de cygne blanc"
+   ]
+  }
+ },
+ {
+  "domaine": "tole-imitation-tuile.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05763871107941662721/creative/CR13984454343735115777?region=FR",
+   "debut": "2026-03-19",
+   "fin": "2026-10-30",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR05763871107941662721",
+   "nom": "MARIN ECO BOIS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 76,
+   "titres": [
+    "tole imitation tuile",
+    "gouttiere pour systeme eaux pluviales en metal",
+    "tuyau de descente pour systeme eaux pluviales rond en metal ",
+    "fond de gouttiere pour systeme eaux pluviales en metal mm",
+    "manchon assemblage de gouttiere en metal couleur brique ral ",
+    "bordure de fronton mm",
+    "noue mm",
+    "bordure basse mat mm",
+    "about de faitage mat mm",
+    "vis auto perceuse pour tole metallique imitation tuile piece",
+    "faitage mm",
+    "coude evacuation pour tuyau de descente en metal finition br"
+   ]
+  }
+ },
+ {
+  "domaine": "citerne-rain-o.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14291329748444381185/creative/CR06318266336912867329?region=FR",
+   "debut": "2026-03-04",
+   "fin": "2026-10-29",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR14291329748444381185",
+   "nom": "TEXIPOOL sas"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 63,
+   "titres": [
+    "citerne souple",
+    "citerne eau pluie litres",
+    "citerne souple 5m3",
+    "citerne souple 1m3",
+    "citerne souple 2m3",
+    "citerne souple 3m3",
+    "citerne souple 4m3",
+    "citerne souple 6m3",
+    "citerne souple 7m3",
+    "citerne souple 8m3",
+    "citerne souple 9m3",
+    "citerne souple 15m3"
+   ]
+  }
+ },
+ {
+  "domaine": "la-citerne-verte.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01185647712293355521/creative/CR00676909806744764417?region=FR",
+   "debut": "2026-04-30",
+   "fin": "2026-10-29",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR01185647712293355521",
+   "nom": "CITERNEO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 11,
+   "titres": [
+    "nos produits",
+    "collier de serrage",
+    "kit assemblage tuyau dn50",
+    "te de raccordement avec raccords canneles dn50",
+    "kit pompe et assemblage dn25",
+    "kit assemblage tuyau dn25",
+    "vanne de tour pvc dn",
+    "clapet anti retour pour pompe hydropro",
+    "collecteur de gouttiere sws gris",
+    "tuyau spirale dn",
+    "citerne souple de m³"
+   ]
+  }
+ },
+ {
+  "domaine": "citernesouplepascher.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11290639920697180161/creative/CR02273138757400002561?region=FR",
+   "debut": "2023-12-07",
+   "fin": "2026-10-29",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR11290639920697180161",
+   "nom": "ABEKO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 73,
+   "titres": [
+    "boutique",
+    "aucun",
+    "bac de retention sur murets m3",
+    "bache plate pour retention sur talus 60m3 1470m",
+    "bache plate pour retention sur talus 99m3 1470m",
+    "bache plate pour retention sur talus 90m3 1900m",
+    "bache plate pour retention sur talus 70m3 1610m",
+    "vanne dn50 bride inox",
+    "bache plate pour retention sur talus 50m3 1350m",
+    "bache plate pour retention sur talus 40m3 1220m",
+    "bache plate pour retention sur talus 30m3 1100m",
+    "vanne dn50 bride inox vanne dn80 bride inox"
+   ]
+  }
+ },
+ {
+  "domaine": "granulebox.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01620136370712346625/creative/CR08365035364053680129?region=FR",
+   "debut": "2024-04-20",
+   "fin": "2026-10-30",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR01620136370712346625",
+   "nom": "Actual Confort"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Rangements pellets design pour les granulés de bois - Fabriqué en France - Granulebox",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "dome-granules.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02537124129065140225/creative/CR01222617811524780033?region=FR",
+   "debut": "2025-07-23",
+   "fin": "2026-10-29",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR02537124129065140225",
+   "nom": "Dome Granules"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4,
+   "titres": [
+    "boutique",
+    "granules bois limousin",
+    "granules bois total energies",
+    "granules de bois du limousin"
+   ]
+  }
+ },
+ {
+  "domaine": "piecespoelegranules.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17213202871860854785/creative/CR14688053317775392769?region=FR",
+   "debut": "2025-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR17213202871860854785",
+   "nom": "Team Spareparts Group ApS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Pièces détachées poêle à granulés | Cheminée, ventilateur et tube incandescent pour poêle à granulés",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terredezellige.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08968403553890598913/creative/CR01063461579258855425?region=FR",
+   "debut": "2025-07-09",
+   "fin": "2026-10-29",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08968403553890598913",
+   "nom": "DISTRIBUTION DU BATIMENT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 191,
+   "titres": [
+    "boutique",
+    "etancheite liquide sel hydro ban 5kg",
+    "echantillon veritable carreau de ciment traditionnel 20x20x1",
+    "echantillon veritable carreau de ciment traditionnel 20x20x1",
+    "veritable carreau de ciment traditionnel plinthe ciment 10x2",
+    "veritable carreau de ciment traditionnel 20x20x1 uni vert",
+    "veritable carreau de ciment traditionnel plinthe ciment 10x2",
+    "veritable carreau de ciment traditionnel 20x20x1 uni taupe",
+    "veritable carreau de ciment traditionnel plinthe ciment 10x2",
+    "veritable carreau de ciment traditionnel 20x20x1 uni rouge",
+    "veritable carreau de ciment traditionnel plinthe ciment 10x2",
+    "veritable carreau de ciment traditionnel 20x20x1 uni parme"
+   ]
+  }
+ },
+ {
+  "domaine": "stabilisateur-gravier.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10745195566779596801/creative/CR02830998830978170881?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR10745195566779596801",
+   "nom": "SARL VERT AMENAGEMENT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 110,
+   "titres": [
+    "geotextile fibertex f20",
+    "geotextile fibertex f33",
+    "dalle alveolaire nidagreen",
+    "palette de stabilisateur de graviers blanc cm 3552m2",
+    "plaque stabilisateur de graviers professionnelle epaisseur 3",
+    "stabilisateur de graviers unite",
+    "stabilisateur de graviers palette",
+    "stabilisateur mixte graviers gazon",
+    "voliges volige acier dalle stabilisatrice graviers",
+    "vente en ligne geotextile discount",
+    "vente en ligne de graviers big bag",
+    "terreau de plantation terre de bruyere et toile tissee pour "
+   ]
+  }
+ },
+ {
+  "domaine": "lekiosquedescouleurs.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05929720789040365569/creative/CR07546960504959270913?region=FR",
+   "debut": "2024-03-11",
+   "fin": "2026-10-30",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR05929720789040365569",
+   "nom": "VPI"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 710,
+   "titres": [
+    "produit",
+    "copie de top oil osmo",
+    "cire deco omso",
+    "teinture lhuile osmo",
+    "lasure naturelle lhuile osmo",
+    "huile cire effet osmo",
+    "huile cire express",
+    "lasure monocouche osmo",
+    "peinture de campagne osmo",
+    "cire applicable pistolet osmo",
+    "huile pour terrasses osmo",
+    "huile antiderapante pour terrasses osmo"
+   ]
+  }
+ },
+ {
+  "domaine": "instagrume.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01771422977351483393/creative/CR10532789986380480513?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR01771422977351483393",
+   "nom": "SAS Instagrume"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 204,
+   "titres": [
+    "versatile pro 1step presse agrumes automatique zumex",
+    "le mandat administratif n79",
+    "distributeur automatique ananas",
+    "minex presse agrumes automatique zumex",
+    "centrifugeuse multifruit zumex",
+    "pieces detachees",
+    "presse agrumes",
+    "presse oranges professionnel",
+    "presse agrumes automatique",
+    "nos promos du moment",
+    "zumex zitrux",
+    "essential pro presse agrumes automatique zumex"
+   ]
+  }
+ },
+ {
+  "domaine": "perchoirduchat.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01726782882573189121/creative/CR17344244050638667777?region=FR",
+   "debut": "2026-05-12",
+   "fin": "2026-10-30",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR01726782882573189121",
+   "nom": "Emir Sen"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 258,
+   "titres": [
+    "arbre chat 114cm hamac bois gris pumori",
+    "arbre chat 133cm griffoir bois beige mont serein",
+    "arbre chat 133cm griffoir bois gris fonce mont serein",
+    "arbre chat 133cm griffoir bois marron rouge mont erein",
+    "arbre chat 143cm hamac bois gris aneto",
+    "arbre chat 143cm hamac bois gris numbur",
+    "arbre chat 144cm hamac bois beige grand sommet",
+    "arbre chat 145cm hamac moderne gris fonce sommet doux",
+    "arbre chat 170cm hamac bois beige source",
+    "arbre chat 170cm hamac bois fonce clair source",
+    "arbre chat 170cm hamac bois gris clair source",
+    "arbre chat 175cm hamac bois gris sommet doux"
+   ]
+  }
+ },
+ {
+  "domaine": "naturareptiles.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01947594581553971201/creative/CR03463229252583817217?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR01947594581553971201",
+   "nom": "DECONAT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "naturadogandcat - Accueil",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "miccostumes.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03215542955389485057/creative/CR09248137514068213761?region=FR",
+   "debut": "2026-05-11",
+   "fin": "2026-10-30",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR03215542955389485057",
+   "nom": "Chengdu Luodedao Technology Co., Ltd."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ma-santiag.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03193588096184614913/creative/CR03601026629666603009?region=FR",
+   "debut": "2024-12-21",
+   "fin": "2026-10-29",
+   "aff_min": 7000000,
+   "aff_max": 8000000,
+   "annonceur": "AR03193588096184614913",
+   "nom": "LLL ASSETS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 355,
+   "titres": [
+    "boutique",
+    "boots santiag rivets decoratifs",
+    "santiag homme tendance style retro",
+    "bottines homme santiag rustiques style vintage",
+    "santiag homme americaine vintage audacieuse",
+    "santiag basse femme minimaliste simili cuir noir",
+    "santiag vintage femme noire motif etoile",
+    "bottines homme santiag noires elegantes modernes",
+    "bottines homme santiag style cowboy retro",
+    "santiag mi haute femme tendance motif floral",
+    "santiag jean bleu brode style western chic",
+    "santiag vintage noire broderies argentees"
+   ]
+  }
+ },
+ {
+  "domaine": "bottespluie.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16698446883906912257/creative/CR13641019344178642945?region=FR",
+   "debut": "2026-07-01",
+   "fin": "2026-10-29",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR16698446883906912257",
+   "nom": "Etrias Holding B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "avenue-poncho.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09726489573969625089/creative/CR17129608016413327361?region=FR",
+   "debut": "2025-11-17",
+   "fin": "2026-10-29",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR09726489573969625089",
+   "nom": "ECOM DDTL LIMITED"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 199,
+   "titres": [
+    "poncho coton motifs barioles",
+    "poncho cape courte",
+    "poncho col fourrure",
+    "manteau poncho hiver",
+    "chale plaid cachemire",
+    "plain 110cm big size wrinkle square bubble chiffon instant h",
+    "poncho surf bord de mer",
+    "peignoir microfibre poncho",
+    "cape poncho chaud",
+    "poncho plaid chaud",
+    "poncho noir blanc",
+    "poncho ethnique femme"
+   ]
+  }
+ },
+ {
+  "domaine": "mon-blazer.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03961091295916589057/creative/CR07184710645248425985?region=FR",
+   "debut": "2024-10-29",
+   "fin": "2026-10-29",
+   "aff_min": 4000000,
+   "aff_max": 4500000,
+   "annonceur": "AR03961091295916589057",
+   "nom": "LLL ASSETS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 402,
+   "titres": [
+    "boutique",
+    "blazer court femme ete",
+    "manteau blazer homme extra long",
+    "blazer croise carreaux homme",
+    "blazer manches simple boutonnage homme",
+    "blazer ete ajuste homme",
+    "blazer homme grande taille tres fin ete",
+    "blazer decontracte denim homme",
+    "blazer hiver tweed femme",
+    "blazer court femme rouge",
+    "blazer homme sport chic elegant",
+    "blazer faux suede femme vintage"
+   ]
+  }
+ },
+ {
+  "domaine": "sajada.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06151868111181053953/creative/CR17183671346748456961?region=FR",
+   "debut": "2025-04-30",
+   "fin": "2026-10-30",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR06151868111181053953",
+   "nom": "ABC Print limited"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 71,
+   "titres": [
+    "rawdah mehrab prayer mat",
+    "al haramain al aqsa premium prayer mat",
+    "kaaba door premium prayer mat",
+    "floral kaaba premium prayer mat",
+    "step by step salah",
+    "dome of the rock watercolor",
+    "floral padded prayer mat",
+    "barakah premium prayer mat",
+    "moroccan premium prayer mat",
+    "noorain premium prayer mat",
+    "couple premium prayer mat",
+    "tasbeh pearls prayer beads"
+   ]
+  }
+ },
+ {
+  "domaine": "mesbagages.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02798499002427899905/creative/CR13720674245736923137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR02798499002427899905",
+   "nom": "UNIVERS SELL SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Mes Bagages | Bagagerie pas cher : valise, sac de voyage, bagages cabine, valises Samsonite, sac Eastpak, valises Delsey",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "labagagerie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04992369156218159105/creative/CR04680827029023621121?region=FR",
+   "debut": "2026-04-20",
+   "fin": "2026-10-29",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR04992369156218159105",
+   "nom": "LA BAGAGERIE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 518,
+   "titres": [
+    "document case black snc",
+    "serviette adam",
+    "nh",
+    "besace greenwich",
+    "rptr",
+    "porte document laurent",
+    "doc case",
+    "reportergm",
+    "porte ordinateur lois",
+    "portefeuille compact mais complet",
+    "serviette cuir soufflets",
+    "portefeuille de grande taille marine sans porte monnaie"
+   ]
+  }
+ },
+ {
+  "domaine": "bagagesavivre.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03336957463189520385/creative/CR05465549852156887041?region=FR",
+   "debut": "2026-03-24",
+   "fin": "2026-10-30",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR03336957463189520385",
+   "nom": "GMS Diffusion"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 122,
+   "titres": [
+    "sac dos cabine 55x35x20cm aerial",
+    "running valise trolley",
+    "valise rigide new manhattan horizon",
+    "aerial pack et go valise trolley 55x35x20cm polyester noir b",
+    "sac trolley trophy horizon",
+    "valise underseat cabine rigide bari travels",
+    "valise rigide ultra horizon premium",
+    "beauty case kelly horizon",
+    "valise souple pillow horizon",
+    "raid sac trolley multipoches camouflage",
+    "aerial business pilot case 41x23x33cm nylon 900d noir",
+    "sac dos ordinateur aerial business"
+   ]
+  }
+ },
+ {
+  "domaine": "rayondor-bagages.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18132336043687411713/creative/CR01952957707216486401?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR18132336043687411713",
+   "nom": "SONAT SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2397,
+   "titres": [
+    "valise cabine rigide lite shock cm bleu",
+    "valise cabine rigide lite shock cm marron",
+    "valise cabine rigide lite shock cm noir",
+    "valise cabine rigide cure cm dark blue",
+    "valise cabine rigide cure cm gris",
+    "valise cabine rigide cure cm noir",
+    "valise cabine rigide cure cm crimson red",
+    "valise rigide lite shock cm bleu",
+    "valise rigide lite shock cm marron",
+    "valise rigide lite shock cm noir",
+    "valise rigide cure cm gris",
+    "valise rigide cure cm noir"
+   ]
+  }
+ },
+ {
+  "domaine": "bottesmolletslarges.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16698446883906912257/creative/CR17116411591957413889?region=FR",
+   "debut": "2023-11-30",
+   "fin": "2026-10-30",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR16698446883906912257",
+   "nom": "Etrias Holding B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "njgolf.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13428614854701219841/creative/CR18015364327367770113?region=FR",
+   "debut": "2023-12-22",
+   "fin": "2026-10-30",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR13428614854701219841",
+   "nom": "NJ Golf Handelsbolag"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Golfbollar Online | Hög kvalité och Bra priser | NJGolf.se",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "shoptcrampons.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06131357752557043713/creative/CR05155755441644371969?region=FR",
+   "debut": "2026-02-03",
+   "fin": "2026-10-30",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR06131357752557043713",
+   "nom": "shoptcrampons"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 548,
+   "titres": [
+    "adidas predator edge lz fg pack unite football edition limit",
+    "adidas ace primeknit sg blackout",
+    "adidas speedflow fg pack sapphire edge",
+    "nike magista opus sg pro pack floodlights",
+    "nike tiempo legend elite fg pack new lights",
+    "nike mercurial vapor fg pack shadow",
+    "nike phantom gt elite fg pack impulse",
+    "adidas speedflow sg pack sapphire edge",
+    "adidas glitch fg ag aura skin",
+    "adidas glitch fg ag cuir nocturnal skin",
+    "adidas glitch fg ag haze skin",
+    "adidas fg"
+   ]
+  }
+ },
+ {
+  "domaine": "esprit-equitation.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07034398729897508865/creative/CR12282746596927471617?region=FR",
+   "debut": "2025-04-07",
+   "fin": "2026-10-30",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR07034398729897508865",
+   "nom": "Rouage Communication"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Matériel d’équitation, cheval et cavalier | Esprit Équitation",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "boutiqueducerfvolant.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10881426156972670977/creative/CR04195277196639600641?region=FR",
+   "debut": "2026-04-14",
+   "fin": "2026-10-29",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR10881426156972670977",
+   "nom": "Powerkiter SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "modelisme-rc.net",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07877667695351562241/creative/CR06629025294000848897?region=FR",
+   "debut": "2026-04-20",
+   "fin": "2026-10-29",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR07877667695351562241",
+   "nom": "AEBB"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 438,
+   "titres": [
+    "plan site",
+    "buggy rc thermique rtr vrx racing vrx",
+    "rovan rofun 5b buggy rc essence 29cc kmh rtr",
+    "syma s5 helicoptere radiocommande rtf",
+    "syma s107h phantom helicoptere rc rtf",
+    "piper cub 340mm avion rc electrique rtf",
+    "t28 trojan 400mm avion rc electrique rtf avec batteries lipo",
+    "banc de demarrage starter box",
+    "rotostart demarreur electrique pour voiture thermique",
+    "stand de maintenance rotatif pour voitures rc",
+    "kit de demarrage voiture thermique necessaire pour demarrer ",
+    "chauffe bougie glowstarter avec chargeur"
+   ]
+  }
+ },
+ {
+  "domaine": "breizh-modelisme.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10461459650564849665/creative/CR13956136791128932353?region=FR",
+   "debut": "2024-07-10",
+   "fin": "2026-10-30",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR10461459650564849665",
+   "nom": "BREIZH MODELISME"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 973,
+   "titres": [
+    "support damortisseurs avant ftx carnage vantage ftx6200",
+    "cardan arriere hobbytech rev",
+    "traxxas pignon moteur acier dts",
+    "entretoises plasitques 4x7x2 5mm traxxas",
+    "pieces maverick ion reference mv28007",
+    "adaptateur ec2 femelle dean male",
+    "clips carrosserie t2m t4911",
+    "hexagones de roues goupilles traxxas",
+    "lot de clips de carrosserie maverick mv22029",
+    "batterie lipo 2s traxxas 2843x 4v mah 25c id",
+    "cordon servo femelle futaba 30cm",
+    "ecrous nylstop acier epaules 4mm m4 traxxas"
+   ]
+  }
+ },
+ {
+  "domaine": "linfusion.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12969089878431105025/creative/CR07338464444311142401?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR12969089878431105025",
+   "nom": "PYOURS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 44,
+   "titres": [
+    "yerba mate taragui energia",
+    "amanda yerba mate traditionnelle 250g",
+    "brosse fine",
+    "douceur hiver bio",
+    "tasse transparente avec anse",
+    "bombilla ressort",
+    "calebasse pot mate en verre",
+    "brosse poils longs",
+    "bombilla filtre demontable",
+    "bombilla plate inox",
+    "calebasse elegante",
+    "bombilla coco design"
+   ]
+  }
+ },
+ {
+  "domaine": "infusiona.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07371360775652245505/creative/CR13933264861917085697?region=FR",
+   "debut": "2026-05-29",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR07371360775652245505",
+   "nom": "Tom Arend"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 100,
+   "titres": [
+    "theiere nordique inox 1l 5l avec filtre service the elegant",
+    "theiere en verre samadoyo resistante la chaleur avec filtre ",
+    "bouteille isotherme inox 500ml tasse cafe glace portable pou",
+    "theiere inox 2l avec passoire amovible ideale pour the kung ",
+    "bouilloire artisanale en cuivre theiere vintage pour service",
+    "petite theiere en verre 300ml avec manche en bois ideale pou",
+    "cafetiere froid cold brew en verre preparation artisanale et",
+    "theiere artisanale violette ru avec infuseur et passoire ide",
+    "theiere crapaud jianshui en poterie violette artisanat peint",
+    "bouilloire kadax en fonte blanche avec infuseur design champ",
+    "theiere chinoise artisanale en fonte et cuivre style traditi",
+    "bouilloire emaillee retro coreenne theiere design paysage po"
+   ]
+  }
+ },
+ {
+  "domaine": "drageesanahita.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10788784468312195073/creative/CR15711166024340471809?region=FR",
+   "debut": "2026-02-06",
+   "fin": "2026-10-30",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR10788784468312195073",
+   "nom": "Dragees Anahita"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3723,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "boite dragees costards noir et blanc",
+    "dragees amande rose 1kg",
+    "dragees amande bleu ciel",
+    "dragees amande blanc",
+    "dragees amande bordeaux",
+    "dragees amande lilas 1kg",
+    "dragees amande ivoire",
+    "dragees chocolat blanc",
+    "dragees chocolat ivoire",
+    "dragees chocolat rouge"
+   ]
+  }
+ },
+ {
+  "domaine": "orthese-cryo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00339915703354130433/creative/CR12323067268865982465?region=FR",
+   "debut": "2025-02-06",
+   "fin": "2026-10-29",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR00339915703354130433",
+   "nom": "SARL ORTHESIA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 68,
+   "titres": [
+    "produits attelles cryogeniques",
+    "handfreez attelle de poignet de cryotherapie",
+    "kneefreez genouillere de cryotherapie freezsnow",
+    "kneefreez post op genouillere de cryotherapie freezsnow",
+    "attelle de genou cryogenique perform ice knee donjoy",
+    "attelle de genou 3p rigide cryogenique freezsnow",
+    "attelle de genou reprise activite de cryotherapie ort40gen r",
+    "kit de cryotherapie compressive genou",
+    "kit de cryotherapie compressive coude orthonov",
+    "pack attelle de cheville talaria ort40tala orthonov",
+    "knee universal ice donjoy",
+    "knee universal excell ice donjoy"
+   ]
+  }
+ },
+ {
+  "domaine": "basdecontentionboutique.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15668179028114669569/creative/CR17368691098976780289?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR15668179028114669569",
+   "nom": "Pil-Pak A/S"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Chaussettes de contention pour le quotidien et le travail.",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sud-claviers.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16809907229472849921/creative/CR07265628567839440897?region=FR",
+   "debut": "2023-03-15",
+   "fin": "2026-10-30",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR16809907229472849921",
+   "nom": "Sud-Claviers"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 176,
+   "titres": [
+    "boutique",
+    "mypianova hd glacier white",
+    "mypianova hd blazing red",
+    "mypianova hd warm sun orange",
+    "mypianova hd starry black",
+    "roland tm",
+    "mypianova hd ultra grey",
+    "roland rdh 120a",
+    "roland vh",
+    "mypianova hd aqua blue",
+    "mypianova hd bay blue",
+    "mypianova hd deep sea blue"
+   ]
+  }
+ },
+ {
+  "domaine": "clavier-express.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16856980930030469121/creative/CR12665809524557348865?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR16856980930030469121",
+   "nom": "CALLEMART amandine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4138,
+   "titres": [
+    "clavier azerty pc portable redonnez vie votre ordinateur",
+    "nouveaux produits",
+    "plan site",
+    "clavier acer aspire series pk130io1b14",
+    "clavier acer aspire series mp 10k26f0",
+    "clavier acer aspire series kbl140a274",
+    "clavier acer aspire series v12160zakz",
+    "clavier acer aspire series rk702001",
+    "clavier acer aspire 3830t series pk130io1b14",
+    "clavier acer aspire 3830t series mp 10k26f0",
+    "clavier acer aspire 3830t series kbl140a274",
+    "clavier acer aspire 3830t series v12160zakz"
+   ]
+  }
+ },
+ {
+  "domaine": "universduchevalet.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13123311270583336961/creative/CR12761233639061061633?region=FR",
+   "debut": "2026-04-09",
+   "fin": "2026-10-26",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR13123311270583336961",
+   "nom": "DYB LTD"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 98,
+   "titres": [
+    "chevalet de table en bois de hetre",
+    "chevalet en metal retractable",
+    "mini chevalet pour enfant",
+    "petit chevalet de table",
+    "chevalet de table pliable",
+    "chevalet de table en acrylique",
+    "chevalet metallique colore",
+    "chevalet de table reglable",
+    "chevalet de table avec ecran transparent",
+    "chevalet en bois de studio",
+    "chevalet exposition en metal",
+    "chevalet en bois format cadre"
+   ]
+  }
+ }
+]

@@ -9,6 +9,7 @@ Raji cherche des **boutiques de niche** qui font de la publicité Google Shoppin
 - `domaine | N produits : titre · titre · …` : noms des pages produit lus dans le plan du site (12 au plus, coupés à 60 caractères). **Juge sur ces produits**, jamais sur le seul nom de domaine.
 - `domaine | sans plan : <titre>` : plan du site illisible ; il ne reste que le titre de la page d'accueil. Juge sur ce titre.
 - `domaine | sans plan : bloque` : site protégé. Garde-le.
+- `domaine | sans plan : mort` : le domaine ne répond plus (DNS). Juge-le comme un « sans-plan » : écarte-le seulement si son nom montre nettement un service, un artisan, un commerce local, une enseigne ou une marque connue.
 
 ## Ne fait jamais écarter un site
 
@@ -50,3 +51,5 @@ Raji cherche des **boutiques de niche** qui font de la publicité Google Shoppin
 - Règle des artisans : écarte quand les titres situent l'activité dans des villes ou une région, ou montrent surtout un service (pose, installation, entretien, réalisations par commune) ; garde quand ils montrent des modèles ou un catalogue.
 - Passe 6, jugement final, gardés : boutiques de tissus au mètre et de mercerie ; un seul loisir (modélisme naval, kits de broderie, broderie diamant, laine et crochet).
 - Passe 6, jugement final, écartés : les grandes surfaces d'un univers entier, avec des milliers de produits et de grandes marques (pièce moto, nautisme, plongée, modélisme toutes échelles, salle de bain et plomberie) ; les grands e-commerçants européens, même sur une seule niche (Benuta pour le tapis, stoffe.de pour le tissu).
+- Passe 7, écartés : décorations et costumes de Noël (objets d'une fête chrétienne) ; protoxyde d'azote vendu pour un usage récréatif ; grandes surfaces d'un seul sport ou loisir avec plusieurs milliers de produits de toutes marques (golf, airsoft, skate, déguisement) ; marques connues (VICE et L.A.B. Golf, Gibbon pour la slackline, Morey pour le bodyboard, DPA pour les micros).
+- Passe 7, gardés : boutiques d'un seul sport ou loisir autour de 1 000 produits ou moins ; boutiques de déguisements dont l'échantillon ne montre que des costumes femme (les titres sont souvent pris dans l'ordre alphabétique) ; pages qui vendent une seule offre (Matcha Slim), en mono-produit ; fabricant d'un seul produit, même médical.
