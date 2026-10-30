@@ -101,7 +101,8 @@ def tirer_rendu(sortie, attendu):
         assert attendu in c.js('document.querySelector("main").innerText'), "fil inattendu"
         n = c.js("""(() => {
           const ims = [...document.querySelectorAll('img')].filter(i =>
-            /^\\s*(image g[ée]n[ée]r[ée]e|generated image)/i.test(i.alt || '') && i.naturalWidth >= 1000);
+            /^\\s*(image g[ée]n[ée]r[ée]e|generated image)/i.test(i.alt || '') &&
+            Math.max(i.naturalWidth, i.naturalHeight) >= 1000);  // 9:16 sort en 941 de large
           if (!ims.length) return 0;
           const im = ims[ims.length - 1];
           const cv = document.createElement('canvas');

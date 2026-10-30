@@ -903,7 +903,7 @@ def consigne(conf, slide):
                       "Image 1 also shows the only people allowed: a father and his baby boy. The father and "
                       "the baby of the final image are a different man and a different baby who do not exist, "
                       "with the same natural emotion, real skin texture and photographic grain.")
-    lignes += [f"Scene: {DECOR}.", scene]
+    lignes += [f"Scene: {conf.get('decor', DECOR)}.", scene]
     if texte:
         lignes.append(GRAVURE.format(texte=texte))
     elif "engrave" not in scene.lower() and "annotation" not in scene.lower():
@@ -914,7 +914,7 @@ def consigne(conf, slide):
         ("One single boy and nobody else: no adult, no woman, no girl, no other hand or silhouette."
          if vivant else "Only one father and one baby boy: no woman, no girl, no other adult, no other hand or silhouette."
          if papa else "No people in frame: no man, no woman, no child, no hand, no arm, no silhouette."),
-        "Photorealistic, 4K, square 1:1.",
+        f"Photorealistic, 4K, {conf.get('ratio', 'square 1:1')}.",
     ]
     return " ".join(lignes)
 

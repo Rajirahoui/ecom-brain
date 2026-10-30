@@ -66,3 +66,54 @@ python3 tiktok.py --controle     # tout doit être en 1080 x 1920 et durer 5 à 
 ## Protocole de test, quand Raji publie
 
 Trois paires, une par peluche : carrousel contre photo seule, même son, même légende, même heure, 24 h d'écart. La photo seule EST le slide 01 du carrousel, sinon le test compare deux visuels au lieu de deux formats. Ce qui compte : temps de visionnage moyen, enregistrements, clics profil. Pas les likes. Sous 1 000 vues par post, le chiffre ne dit rien.
+
+## Carrousels Halloween racontés (30/10)
+
+Deux carrousels de 5 slides, une légende par slide, carte CTA en 05. Même DA que les photos
+citrouille du 29/10 : la base Flora de chaque histoire sert d'image d'ambiance à ses propres
+scènes, pour que le lot ChatGPT ne dérive pas vers une autre lumière. Aucune publication ici.
+
+| Dossier | Histoire | Slides | Page de destination |
+|---|---|---|---|
+| `sorties/histoire-panda-citrouille/` | la peluche sort quand la porte claque, rapporte la plus petite citrouille, rentre avant l'enfant | 01 champ · 02 grosse citrouille · 03 paillasson · 04 l'enfant endormi · 05 CTA | `/products/peluche-panda-roux-kawaii-16-cm` |
+| `sorties/histoire-ours-citrouille/` | le seul monstre de la maison veille jusqu'au lit | 01 salon du soir · 02 fenêtre de nuit · 03 couloir · 04 l'enfant endormi · 05 CTA | `/products/peluche-ours-beige-tout-boucle` |
+
+Légendes, dans l'ordre : « Dès que la porte claque, il sort. » / « Il lui faut la plus petite
+citrouille du champ. » / « Le plus dur, c'est de rentrer avant lui. » / « Il ne saura jamais. »
+puis « Cette nuit, il y a un monstre dans la maison. » / « Il attend que tout le monde dorme. »
+/ « Il surveille le couloir. » / « Son poste pour la nuit. »
+
+La carte 05 porte `Calinuage.com`, le packshot du catalogue, le nom du produit, `Livraison
+offerte` et le bouton `Je l'adopte`. Le packshot n'est jamais généré.
+
+L'ours reste **assis** sur ses quatre scènes : il est assis au catalogue, le faire tenir debout
+trahirait le produit (ruling du 29/10).
+
+### Génération
+
+Flora était à sec (0,079 $ de solde), le lot passe donc par le pilote ChatGPT de
+`carrousel_peluches`, comme les statiques Meta. `consigne()` accepte maintenant deux clés de
+produit, `decor` et `ratio`, sinon tout sortait en 1:1 dans la chambre bleue par défaut.
+
+```
+python3 tiktok.py --scenes      # les 6 scenes manquantes, img2img ChatGPT, reprend ou ca s'arrete
+python3 tiktok.py --histoires   # legendes + carte CTA -> sorties/histoire-<cle>/01..05.png
+python3 tiktok.py --controle    # tout doit etre en 1080 x 1920
+```
+
+### Deux pièges rencontrés
+
+- **Le rendu 9:16 de ChatGPT fait 941 px de large**, pas 1024. Le filtre `naturalWidth >= 1000`
+  de `tirer_rendu` le rejetait alors que l'image était chargée : le pilote attendait 40 min un
+  compteur qui ne bougeait plus. Le filtre porte désormais sur le plus grand côté.
+- **Un brouillon resté dans le composer après un envoi raté** fait repartir le prompt sans ses
+  pièces jointes. Deux séries ont été arrêtées par `envoyer_avec_references`, qui compte les
+  références du message réellement parti. Vider le composer avant de relancer.
+
+### Gate HALAL
+
+Les 10 slides passent : aucune femme, un seul garçon sur les deux slides 04, produit contrôlé
+contre son packshot fournisseur, citrouilles lisses jamais sculptées, aucun chiffre ni avis
+inventé, aucune urgence ni rareté fabriquée, aucun prix barré. `Livraison offerte` est l'offre
+réelle et permanente du site. Les deux pages de destination sont ACTIVE et servies
+(`onlineStoreUrl` relu le 30/10).

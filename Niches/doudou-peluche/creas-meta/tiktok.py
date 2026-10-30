@@ -32,13 +32,13 @@ BASCULE = 4.4          # secondes : la legende cede la place a la carte de fin
 # marche=False : peluche assise au catalogue, aucune video, elle ne peut pas marcher sans
 # trahir le produit (ruling du 29/10). carrousel=False : video seule, hors test de format.
 LOTS = {
-    "panda-citrouille": ("kawaii-16-panda-roux", "Peluche panda roux kawaii · 16 cm",
+    "panda-citrouille": ("kawaii-16-panda-roux", "Peluche panda roux kawaii · 16 cm",
                          "Il a trouvé sa citrouille.", "Il a trouvé son automne.", True, True),
-    "renard-automne":   ("kawaii-16-renard", "Peluche renard kawaii · 16 cm",
+    "renard-automne":   ("kawaii-16-renard", "Peluche renard kawaii · 16 cm",
                          "Le roux de la saison.", "Le roux de la saison.", True, True),
-    "pingouin-neige":   ("kawaii-16-pingouin", "Peluche pingouin kawaii · 16 cm",
+    "pingouin-neige":   ("kawaii-16-pingouin", "Peluche pingouin kawaii · 16 cm",
                          "Premier hiver, premier câlin.", "Premier hiver, premier câlin.", True, False),
-    "ours-citrouille":  ("ours-boucle", "Peluche ours beige tout bouclé · 29 cm",
+    "ours-citrouille":  ("ours-boucle", "Peluche ours beige tout bouclé · 29 cm",
                          "Le seul monstre de la maison.", "Les soirées se font douces.", False, True),
 }
 HABILLAGES = ("halloween", "automne")
@@ -230,9 +230,160 @@ def controle():
     print(f"controle : {vus} fichiers, tous en {LARGEUR} x {HAUTEUR}")
 
 
+
+
+# --- Histoires Halloween (30/10) : deux carrousels de 5 slides, une legende par slide, CTA en 05 ---
+# Meme DA que les photos citrouille du 29/10 : la base Flora de chaque histoire sert d'image
+# d'ambiance a toutes ses scenes, pour que le lot ChatGPT ne derive pas vers une autre lumiere.
+
+RATIO = "vertical 9:16"
+CADRE = (" Leave the upper quarter of the image calm and uncluttered for a title added later, and keep the "
+         "subject inside the central 70% of the width: the sides are cropped to 9:16.")
+CITROUILLES = (" Smooth uncarved pumpkins only: no carved faces, no candles, no skulls, no cobwebs, "
+               "no Halloween decoration of any kind.")
+
+# cle -> produit, nom affiche, decor de base, puis 4 slides (numero, legende, ambiance, scene, enfant)
+# scene None = la base Flora du 29/10 est deja la, aucune generation.
+HISTOIRES = {
+    "panda-citrouille": {
+        "produit": "kawaii-16-panda-roux",
+        "nom": "Peluche panda roux kawaii · 16 cm",
+        "page": "/products/peluche-panda-roux-kawaii-16-cm",
+        "decor": ("an autumn pumpkin field and a cosy family home, warm golden light, cream and rust "
+                  "palette, soft natural photography like image 1"),
+        "slides": [
+            (1, "Dès que la porte claque, il sort.", None, None, None),
+            (2, "Il lui faut la plus petite citrouille du champ.", "cal-citrouille-champ.jpg",
+             "The plush sits upright in the same golden late afternoon pumpkin field as image 1, seen from a low "
+             "angle very close to one huge orange pumpkin that towers over it, so the plush looks tiny beside "
+             "it. Short grass, dried leaves, warm backlight, shallow depth of field." + CITROUILLES + CADRE,
+             None),
+            (3, "Le plus dur, c'est de rentrer avant lui.", "cal-citrouille-champ.jpg",
+             "Seen from inside a family entrance hall: the plush sitting upright alone on the doormat just inside a "
+             "half open front door, one very small orange pumpkin tucked between its stubby arms. "
+             "Late afternoon golden light spills in from outside, a few autumn leaves blown onto the mat, "
+             "warm wooden floor." + CITROUILLES + CADRE, None),
+            (4, "Il ne saura jamais.", "cal-emotion-calin.png",
+             "Evening in the child's bedroom: a boy about five years old lies in his bed under the pale blue "
+             "knitted blanket, eyes closed, hugging the plush against his cheek with both arms, calm and "
+             "asleep. One very small orange pumpkin sits on the bedside table beside a warm little lamp."
+             + CITROUILLES + CADRE, "vivants/garcon-calin-pexels-27176097.jpg"),
+        ],
+    },
+    "ours-citrouille": {
+        "produit": "ours-boucle",
+        "nom": "Peluche ours beige tout bouclé · 29 cm",
+        "page": "/products/peluche-ours-beige-tout-boucle",
+        "decor": ("a cosy family home in the evening, cream walls, warm lamp light, pale blue knitted "
+                  "blanket, soft natural photography like image 1"),
+        "slides": [
+            (1, "Cette nuit, il y a un monstre dans la maison.", None, None, None),
+            (2, "Il attend que tout le monde dorme.", "cal-citrouille-soir.jpg",
+             "The teddy bear SITTING on a window seat in a cosy living room at night, facing the window: deep "
+             "blue night sky and bare branches outside, one small smooth orange pumpkin beside it, a warm lamp "
+             "glow coming from the side of the room. The bear is sitting, never standing."
+             + CITROUILLES + CADRE, None),
+            (3, "Il surveille le couloir.", "cal-citrouille-soir.jpg",
+             "Seen from inside a dark child's bedroom: the teddy bear SITTING on the wooden floor in a half "
+             "open doorway, back to the camera and head turned slightly, the warm hallway light behind it "
+             "drawing a long rectangle of light across the floor. The bear is sitting, never standing."
+             + CITROUILLES + CADRE, None),
+            (4, "Son poste pour la nuit.", "cal-emotion-calin.png",
+             "Night in the child's bedroom: a boy about five years old asleep in his bed under the pale blue "
+             "knitted blanket, both arms around the teddy bear held against his chest. One small smooth "
+             "orange pumpkin on the bedside table, a soft night light, deep blue window behind."
+             + CITROUILLES + CADRE, "vivants/garcon-calin-pexels-27176097.jpg"),
+        ],
+    },
+}
+
+# la carte de fin du carrousel : fond creme, packshot du catalogue, et le CTA demande par Raji
+CARTE = COMMUN + """
+body{{background:transparent;color:{encre}}}
+.marque{{position:absolute;left:0;right:0;top:112px;margin:0;text-align:center;
+  font:700 68px/1 F,Georgia,serif;letter-spacing:-.01em}}
+.nom{{position:absolute;left:80px;right:80px;top:1336px;height:150px;margin:0;text-align:center;
+  display:flex;align-items:center;justify-content:center;font:700 52px/1.18 F,Georgia,serif}}
+.port{{position:absolute;left:0;right:0;top:1508px;margin:0;text-align:center;
+  font:600 34px/1 N,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.72}}
+.cta{{position:absolute;left:50%;top:1624px;transform:translateX(-50%);
+  padding:38px 104px;border-radius:999px;background:{encre};color:{creme};
+  font:700 46px/1 N,sans-serif;letter-spacing:.06em}}
+</style>
+<p class="marque">Calinuage.com</p><p class="nom">{nom}</p>
+<p class="port">Livraison offerte</p><div class="cta">Je l'adopte</div>"""
+
+
+def _conf_histoire(cle):
+    """Conf produit temporaire : meme pilote ChatGPT que les statiques, mais en 9:16 et hors chambre."""
+    import carrousel_peluches as cp
+    h = HISTOIRES[cle]
+    conf = dict(cp.PRODUITS[h["produit"]])
+    conf["dossier"] = f"histoires-tiktok/{cle}"
+    conf["ratio"], conf["decor"] = RATIO, h["decor"]
+    conf["slides"] = [(f"{n:02d}", f"{n:02d}.png", amb, None, scene) + ((enfant,) if enfant else ())
+                      for n, _legende, amb, scene, enfant in h["slides"] if scene]
+    return conf
+
+
+def scenes():
+    """Genere les scenes 02 a 04 de chaque histoire (ChatGPT img2img). Reprend ou ca s'est arrete."""
+    sys.path.insert(0, str(NICHE / "build-theme"))
+    import carrousel_peluches as cp
+    for cle in HISTOIRES:
+        cp.PRODUITS[f"hist-{cle}"] = _conf_histoire(cle)
+        cp.generer(f"hist-{cle}")
+
+
+def histoires():
+    """Assemble les deux carrousels : 01 la base Flora, 02-04 les scenes, 05 la carte CTA."""
+    from PIL import Image
+    sys.path.insert(0, str(NICHE / "build-theme"))
+    import carrousel_peluches as cp
+    calq, sorties = LOT / "calques", LOT / "sorties"
+    calq.mkdir(parents=True, exist_ok=True)
+    c = _chrome()
+    try:
+        for cle, h in HISTOIRES.items():
+            dossier = sorties / f"histoire-{cle}"
+            dossier.mkdir(parents=True, exist_ok=True)
+            gen = NICHE / "assets" / f"histoires-tiktok/{cle}"
+            manquantes = [n for n, _l, _a, scene, _e in h["slides"]
+                          if scene and not (gen / f"{n:02d}.png").exists()]
+            if manquantes:
+                print(f"histoire {cle} : scenes {manquantes} absentes, carrousel ecarte")
+                for reste in dossier.glob("*.png"):
+                    reste.unlink()
+                dossier.rmdir()
+                continue
+            for n, legende, _amb, scene, _e in h["slides"]:
+                source = (gen / f"{n:02d}.png") if scene else (LOT / "bases" / f"tk-{cle}-01.png")
+                assert source.exists(), f"slide {n} absente : {source}"
+                titre = calq / f"hist-{cle}-{n:02d}.png"
+                _poser(c, TITRE, {"titre": legende}, titre)
+                fond = _cadrer(Image.open(source).convert("RGBA"))
+                fond = Image.alpha_composite(fond, Image.open(titre).convert("RGBA"))
+                fond.convert("RGB").save(dossier / f"{n:02d}.png")
+            # slide 05 : packshot du catalogue sur fond creme, jamais genere, plus le CTA
+            packshot = NICHE / "assets" / cp.PRODUITS[h["produit"]]["dossier"] / "01-couverture.png"
+            assert packshot.exists(), f"packshot absent : {packshot}"
+            cadre = Image.new("RGBA", (LARGEUR, HAUTEUR), CREME)
+            p = Image.open(packshot).convert("RGB")
+            echelle = min((LARGEUR - 120) / p.width, 1020 / p.height)
+            p = p.resize((round(p.width * echelle), round(p.height * echelle)), Image.LANCZOS)
+            cadre.paste(p, ((LARGEUR - p.width) // 2, 300 + (1020 - p.height) // 2))
+            carte = calq / f"hist-{cle}-cta.png"
+            _poser(c, CARTE, {"nom": h["nom"], "creme": CREME, "encre": ENCRE}, carte)
+            cadre = Image.alpha_composite(cadre, Image.open(carte).convert("RGBA"))
+            cadre.convert("RGB").save(dossier / "05.png")
+            print("histoire :", dossier.name, len(list(dossier.glob("*.png"))), "slides ->", h["page"])
+    finally:
+        c.close()
+
+
 if __name__ == "__main__":
-    etapes = {"--calques": calques, "--monter": monter,
-              "--carrousels": carrousels, "--controle": controle}
+    etapes = {"--calques": calques, "--monter": monter, "--carrousels": carrousels,
+              "--scenes": scenes, "--histoires": histoires, "--controle": controle}
     choisies = [etapes[a] for a in sys.argv[1:] if a in etapes] or list(etapes.values())
     for etape in choisies:
         etape()
