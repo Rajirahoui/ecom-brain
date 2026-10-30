@@ -1,0 +1,597 @@
+[
+ {
+  "domaine": "reinededijon.fr",
+  "garde": true,
+  "niche": "moutardes",
+  "vendeur": "Reine de Dijon SAS, moutarderie (fabricant)",
+  "raison": "petit site de niche (catalogue : moutardes en lots, flacons et coffrets)"
+ },
+ {
+  "domaine": "likoolis.fr",
+  "garde": true,
+  "niche": "canapés et fauteuils convertibles",
+  "vendeur": "SAS Likoolis",
+  "raison": "petit site de niche (catalogue : fauteuils, canapés et lits convertibles)"
+ },
+ {
+  "domaine": "gobeletcup.fr",
+  "garde": true,
+  "niche": "gobelets réutilisables",
+  "vendeur": "Gobeletcup",
+  "raison": "petit site de niche (catalogue : gobelets réutilisables, plus assiettes et couverts assortis)"
+ },
+ {
+  "domaine": "eco-gobelets.com",
+  "garde": true,
+  "niche": "gobelets réutilisables",
+  "vendeur": "Collavet Plastiques, fabricant",
+  "raison": "petit site de niche (catalogue : gobelets personnalisables, pichets, porte-gobelets)"
+ },
+ {
+  "domaine": "legobeletfrancais.fr",
+  "garde": true,
+  "niche": "gobelets réutilisables personnalisés",
+  "vendeur": "Le Gobelet Français",
+  "raison": "petit site de niche (catalogue : gobelets personnalisés par thème de fête)"
+ },
+ {
+  "domaine": "plafonniermoderne.com",
+  "garde": true,
+  "niche": "plafonniers",
+  "vendeur": "LLL Assets LTD, société étrangère",
+  "raison": "petit site de niche (catalogue : plafonniers et suspensions)"
+ },
+ {
+  "domaine": "plafonnier-univers.fr",
+  "garde": true,
+  "niche": "plafonniers",
+  "vendeur": "Raphaël Guillon, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : plafonniers LED)"
+ },
+ {
+  "domaine": "plafonnier-prestige.fr",
+  "garde": true,
+  "niche": "plafonniers",
+  "vendeur": "EcomSphere Labs LLC, société américaine",
+  "raison": "petit site de niche (catalogue : plafonniers design)"
+ },
+ {
+  "domaine": "universabatjour.com",
+  "garde": true,
+  "niche": "abat-jour",
+  "vendeur": "Florian Ngalle, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : abat-jour de suspension et de lampe)"
+ },
+ {
+  "domaine": "mon-gueridon.fr",
+  "garde": true,
+  "niche": "guéridons",
+  "vendeur": "SAS Mon Beau Produit",
+  "raison": "petit site de niche (catalogue : guéridons et bouts de canapé)"
+ },
+ {
+  "domaine": "futons.fr",
+  "garde": true,
+  "niche": "futons",
+  "vendeur": "Futon Elite Distribution SARL",
+  "raison": "petit site de niche (catalogue : futons et tatamis)"
+ },
+ {
+  "domaine": "futonlove.fr",
+  "garde": true,
+  "niche": "futons",
+  "vendeur": "Pascall sp. z o.o., fabricant polonais",
+  "raison": "catalogue illisible ; page d'accueil : matelas futon en vente directe du fabricant, plus canapés et fauteuils"
+ },
+ {
+  "domaine": "futon-mania.fr",
+  "garde": true,
+  "niche": "futons",
+  "vendeur": "Futon Mania SAS",
+  "raison": "petit site de niche (catalogue : futons, tatamis et accessoires)"
+ },
+ {
+  "domaine": "storesenrouleur.com",
+  "garde": true,
+  "niche": "stores d'intérieur",
+  "vendeur": "Industrie du Décor",
+  "raison": "petit site de niche (catalogue : stores enrouleurs, stores bateau, stores jour-nuit et tringles)"
+ },
+ {
+  "domaine": "ihoverboard.fr",
+  "garde": true,
+  "niche": "trottinettes électriques et hoverboards",
+  "vendeur": "王会中, particulier chinois",
+  "raison": "petit site de niche (catalogue : hoverboards, trottinettes électriques et pièces détachées)"
+ },
+ {
+  "domaine": "monsacantivol.com",
+  "garde": true,
+  "niche": "sacs antivol",
+  "vendeur": "Shine",
+  "raison": "petit site de niche (catalogue : sacs à dos, sacoches et portefeuilles antivol, homme et femme)"
+ },
+ {
+  "domaine": "detect-antivol.fr",
+  "garde": true,
+  "niche": "antivols pour magasin",
+  "vendeur": "S Detect",
+  "raison": "petit site de niche (page d'accueil : portiques, badges et étiquettes antivol pour commerces)"
+ },
+ {
+  "domaine": "cornholeacademy.fr",
+  "garde": true,
+  "niche": "cornhole",
+  "vendeur": "VJ Media",
+  "raison": "petit site de niche (catalogue : planches et sacs de cornhole, 11 produits)"
+ },
+ {
+  "domaine": "lemondedelamarionnette.com",
+  "garde": true,
+  "niche": "marionnettes",
+  "vendeur": "SAS LMM",
+  "raison": "petit site de niche (catalogue : marionnettes)"
+ },
+ {
+  "domaine": "cap-maquettes.com",
+  "garde": true,
+  "niche": "maquettes de bateaux",
+  "vendeur": "New Cap Maquettes",
+  "raison": "petit site de niche (catalogue : kits de modélisme naval, accastillage, plans)"
+ },
+ {
+  "domaine": "boisetmaquettes.com",
+  "garde": true,
+  "niche": "maquettes en bois",
+  "vendeur": "Laure-Anne Tassel, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : maquettes en bois de monuments et d'animaux)"
+ },
+ {
+  "domaine": "porteclepersonnalise.com",
+  "garde": true,
+  "niche": "porte-clés personnalisés",
+  "vendeur": "Atryos DMCC, société de Dubaï",
+  "raison": "petit site de niche (catalogue : porte-clés gravés personnalisés)"
+ },
+ {
+  "domaine": "eco-verriere.fr",
+  "garde": true,
+  "niche": "verrières d'intérieur",
+  "vendeur": "Esprit d'atelier",
+  "raison": "petit site de niche (catalogue : verrières d'atelier en kit, portes et cloisons vitrées)"
+ },
+ {
+  "domaine": "verriere-bois.fr",
+  "garde": true,
+  "niche": "verrières en bois",
+  "vendeur": "Mise En Déco",
+  "raison": "petit site de niche (catalogue : verrières d'atelier en bois sur mesure)"
+ },
+ {
+  "domaine": "escalier-oeba.ch",
+  "garde": true,
+  "niche": "escaliers",
+  "vendeur": "Bellier SAS, fabricant",
+  "raison": "petit site de niche (catalogue : escaliers droits, quart tournant et demi-tour)"
+ },
+ {
+  "domaine": "escalier-direct.fr",
+  "garde": true,
+  "niche": "escaliers",
+  "vendeur": "Matisere SARL",
+  "raison": "petit site de niche (catalogue : escaliers escamotables, droits et hélicoïdaux)"
+ },
+ {
+  "domaine": "marchetteescalier.fr",
+  "garde": true,
+  "niche": "marchettes d'escalier",
+  "vendeur": "Van den Brink's High Tech Parts BV, société néerlandaise",
+  "raison": "petit site de niche (catalogue : marchettes d'escalier en moquette, sisal, aluminium et caoutchouc)"
+ },
+ {
+  "domaine": "gardecorps-glass.fr",
+  "garde": true,
+  "niche": "garde-corps en verre",
+  "vendeur": "Coprometal SA (marque CoproGlass)",
+  "raison": "catalogue illisible ; page d'accueil : garde-corps en verre, 4 modèles, commande en ligne"
+ },
+ {
+  "domaine": "sonnette-deco.com",
+  "garde": true,
+  "niche": "boutons de sonnette",
+  "vendeur": "DKO Elec, Villeurbanne",
+  "raison": "petit site de niche (catalogue : boutons de sonnette décoratifs)"
+ },
+ {
+  "domaine": "grossiste-presentoir.com",
+  "garde": true,
+  "niche": "présentoirs et emballages pour bijoux",
+  "vendeur": "Import34",
+  "raison": "petit site de niche (catalogue : présentoirs, boîtes et pochettes pour bijoutiers)"
+ },
+ {
+  "domaine": "adoucisseur-eau.com",
+  "garde": true,
+  "niche": "adoucisseurs et filtres à eau",
+  "vendeur": "Toodo",
+  "raison": "petit site de niche (catalogue : adoucisseurs, porte-filtres et filtres à eau)"
+ },
+ {
+  "domaine": "osmoseur-optima.fr",
+  "garde": true,
+  "niche": "osmoseurs",
+  "vendeur": "Groupe Optima",
+  "raison": "petit site de niche (catalogue : osmoseurs domestiques et pièces)"
+ },
+ {
+  "domaine": "neonsfeer.fr",
+  "garde": true,
+  "niche": "mono-produit (néons personnalisés)",
+  "vendeur": "Neonsfeer EU B.V., société néerlandaise",
+  "raison": "néon sur mesure à configurer, plus lettres néon ; le reste du plan, ce sont des pages par ville"
+ },
+ {
+  "domaine": "epicesdumonde.com",
+  "garde": true,
+  "niche": "épices",
+  "vendeur": "Épices du monde",
+  "raison": "petit site de niche (catalogue : épices, poivres et mélanges, quelques coffrets de rhum)"
+ },
+ {
+  "domaine": "concept-epices.fr",
+  "garde": true,
+  "niche": "épices",
+  "vendeur": "Concept Épices SARL",
+  "raison": "petit site de niche (catalogue : épices et mélanges pour bouchers, marinades, boyaux ; quelques articles au porc)"
+ },
+ {
+  "domaine": "maison-nougatine.com",
+  "garde": true,
+  "niche": "linge de lit pour bébé",
+  "vendeur": "Dina couture et Maison nougatine",
+  "raison": "petit site de niche (catalogue : gigoteuses, parures, couffins et tours de lit)"
+ },
+ {
+  "domaine": "nougat-chabert-guillot.com",
+  "garde": true,
+  "niche": "nougats",
+  "vendeur": "Nougat Chabert et Guillot, fabricant de Montélimar",
+  "raison": "petit site de niche (catalogue : nougats)"
+ },
+ {
+  "domaine": "tricotins.com",
+  "garde": true,
+  "niche": "peluches au crochet",
+  "vendeur": "Les Tricotins d'Aubin",
+  "raison": "petit site de niche (catalogue : animaux en crochet)"
+ },
+ {
+  "domaine": "tricotparis.com",
+  "garde": true,
+  "niche": "pulls en cachemire",
+  "vendeur": "Tricot",
+  "raison": "petit site de niche (catalogue : pulls en cachemire, homme et femme)"
+ },
+ {
+  "domaine": "lidiacrochettricot.com",
+  "garde": true,
+  "niche": "laine et crochet",
+  "vendeur": "Laine Lidia Crochet Tricot SL, société espagnole",
+  "raison": "petit site de niche (catalogue : laines, crochets, aiguilles à tricoter)"
+ },
+ {
+  "domaine": "broderies-cie.com",
+  "garde": true,
+  "niche": "broderie",
+  "vendeur": "SARL EJM",
+  "raison": "petit site de niche (catalogue : kits et supports à broder)"
+ },
+ {
+  "domaine": "universbroderie.com",
+  "garde": true,
+  "niche": "broderie et point de croix",
+  "vendeur": "Univers Broderie",
+  "raison": "petit site de niche (catalogue : kits de broderie et de point de croix)"
+ },
+ {
+  "domaine": "broderiediamantclub.com",
+  "garde": true,
+  "niche": "broderie diamant",
+  "vendeur": "Qiuling LLC, société américaine",
+  "raison": "petit site de niche (catalogue : kits de broderie diamant ; quelques motifs sous licence, Marvel)"
+ },
+ {
+  "domaine": "mymercerie.com",
+  "garde": true,
+  "niche": "mercerie",
+  "vendeur": "Laurianne Benoit",
+  "raison": "petit site de niche (catalogue : fils, cordons, rubans et galons)"
+ },
+ {
+  "domaine": "mercerie-durand.com",
+  "garde": true,
+  "niche": "tissus et mercerie",
+  "vendeur": "SARL Durand Fils",
+  "raison": "petit site de niche (catalogue : tissus au mètre et articles de mercerie)"
+ },
+ {
+  "domaine": "merceriedecharonne.com",
+  "garde": true,
+  "niche": "mercerie",
+  "vendeur": "La Petite Bobine",
+  "raison": "petit site de niche (catalogue : boutons, rubans, dentelles et élastiques)"
+ },
+ {
+  "domaine": "etissus.com",
+  "garde": true,
+  "niche": "tissus",
+  "vendeur": "Textiles Connection",
+  "raison": "petit site de niche (catalogue : tissus au mètre)"
+ },
+ {
+  "domaine": "bubutissus.fr",
+  "garde": true,
+  "niche": "tissus",
+  "vendeur": "Bubulákovo s.r.o., société tchèque",
+  "raison": "petit site de niche (catalogue : tissus au mètre, élastiques et biais)"
+ },
+ {
+  "domaine": "alltissus.com",
+  "garde": true,
+  "niche": "tissus",
+  "vendeur": "Texel",
+  "raison": "petit site de niche (catalogue : tissus au mètre)"
+ },
+ {
+  "domaine": "tissuspapi.com",
+  "garde": true,
+  "niche": "tissus",
+  "vendeur": "Les Deux Oncles SARL",
+  "raison": "petit site de niche (catalogue : tissus au mètre et fils)"
+ },
+ {
+  "domaine": "papintissus.fr",
+  "garde": true,
+  "niche": "tissus",
+  "vendeur": "Man Eco",
+  "raison": "petit site de niche (catalogue : tissus d'ameublement et d'habillement, fils)"
+ },
+ {
+  "domaine": "madeintissus.fr",
+  "garde": true,
+  "niche": "tissus et mercerie",
+  "vendeur": "JPL Textiles",
+  "raison": "petit site de niche (catalogue : tissus au mètre, fils et mercerie)"
+ },
+ {
+  "domaine": "tissus-price.com",
+  "garde": true,
+  "niche": "tissus et mercerie",
+  "vendeur": "DH International",
+  "raison": "petit site de niche (catalogue : tissus au mètre, coupons et mercerie)"
+ },
+ {
+  "domaine": "boulevardtissus.fr",
+  "garde": true,
+  "niche": "tissus",
+  "vendeur": "Cecatris",
+  "raison": "petit site de niche (catalogue : tissus au mètre)"
+ },
+ {
+  "domaine": "magasintissus.com",
+  "garde": true,
+  "niche": "tissus et mercerie",
+  "vendeur": "Ribes y Casals SA, société espagnole",
+  "raison": "petit site de niche (catalogue : tissus au mètre et mercerie)"
+ },
+ {
+  "domaine": "tissus-hemmers.fr",
+  "garde": true,
+  "niche": "tissus et mercerie",
+  "vendeur": "Stoffe Brünink & Hemmers GmbH, société allemande",
+  "raison": "petit site de niche (catalogue : tissus et mercerie)"
+ },
+ {
+  "domaine": "tryje-trophee.com",
+  "garde": true,
+  "niche": "trophées",
+  "vendeur": "Tryje Trophée, fabricant",
+  "raison": "petit site de niche (catalogue : trophées en plexiglas pour entreprises)"
+ },
+ {
+  "domaine": "trophee-pas-cher.com",
+  "garde": true,
+  "niche": "trophées",
+  "vendeur": "Trophées des vainqueurs",
+  "raison": "catalogue illisible ; page d'accueil : coupes, trophées et médailles en déstockage"
+ },
+ {
+  "domaine": "tropheesdiffusion.com",
+  "garde": true,
+  "niche": "trophées",
+  "vendeur": "Trophées Diffusion",
+  "raison": "petit site de niche (catalogue : trophées et coupes sportives)"
+ },
+ {
+  "domaine": "modz.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Modz",
+  "raison": "généraliste : déstockage de vêtements et chaussures de grandes marques"
+ },
+ {
+  "domaine": "chateaunet.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Chateaunet",
+  "raison": "vins de Bordeaux (gate HALAL : alcool)"
+ },
+ {
+  "domaine": "provencephotovideo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Provence Photo Vidéo",
+  "raison": "revendeur photo et vidéo multimarque (Canon, Nikon, Sony, Manfrotto)"
+ },
+ {
+  "domaine": "sanipousse.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SAS Sanipousse",
+  "raison": "fournisseur des cuisines professionnelles : vêtements, hygiène, housses, lubrifiants"
+ },
+ {
+  "domaine": "havensurf.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Haven Surf",
+  "raison": "surf shop qui mêle surf, bougies, livres et vêtements"
+ },
+ {
+  "domaine": "smallable.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Smallable SAS",
+  "raison": "concept store multimarque enfant et maison"
+ },
+ {
+  "domaine": "cyrillus.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Cyrillus SA",
+  "raison": "marque de mode connue"
+ },
+ {
+  "domaine": "privatesportshop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Privatesportshop SARL",
+  "raison": "site de ventes privées d'articles de sport"
+ },
+ {
+  "domaine": "charlymoto.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Charlymoto",
+  "raison": "généraliste de la pièce moto, près de 6 000 produits"
+ },
+ {
+  "domaine": "mathon.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Mathon SAS",
+  "raison": "généraliste des ustensiles de cuisine et de pâtisserie"
+ },
+ {
+  "domaine": "bergfreunde.de",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Bergfreunde GmbH",
+  "raison": "grand e-commerçant allemand de l'outdoor"
+ },
+ {
+  "domaine": "micromania.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Micromania SAS",
+  "raison": "enseigne de jeux vidéo"
+ },
+ {
+  "domaine": "onlineprinters.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Onlineprinters GmbH",
+  "raison": "imprimeur en ligne (étiquettes, bannières, papier à lettres)"
+ },
+ {
+  "domaine": "nootica.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Nootica",
+  "raison": "généraliste du nautisme, plus de 12 000 produits"
+ },
+ {
+  "domaine": "rituals.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Rituals",
+  "raison": "marque connue de cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "steelcase.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Steelcase GmbH",
+  "raison": "marque connue de mobilier de bureau"
+ },
+ {
+  "domaine": "gs27.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "GS27",
+  "raison": "marque d'entretien auto vendue en grande surface"
+ },
+ {
+  "domaine": "benuta.ch",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Benuta GmbH",
+  "raison": "grand e-commerçant européen du tapis"
+ },
+ {
+  "domaine": "globalneoprene.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL Global Neoprene",
+  "raison": "généraliste de la plongée et de la chasse sous-marine (Seac, Beuchat, Cressi)"
+ },
+ {
+  "domaine": "rubinetteriashop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Rubinetteria Shop SRL",
+  "raison": "généraliste salle de bain et plomberie, plus de 30 000 produits"
+ },
+ {
+  "domaine": "rue-des-maquettes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Asent",
+  "raison": "généraliste du modélisme (maquettes, trains miniatures, peintures), plus de 12 000 produits"
+ },
+ {
+  "domaine": "miele.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "MMS Communications Netherlands BV",
+  "raison": "marque connue d'électroménager (Miele)"
+ },
+ {
+  "domaine": "broderie-elea.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL Miguras",
+  "raison": "cadeaux brodés personnalisés (peignoirs, tabliers, bavoirs), boutiques au Pays basque"
+ },
+ {
+  "domaine": "broderie-stoiber.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Stoiber GmbH & Co. KG",
+  "raison": "objets publicitaires brodés et imprimés pour entreprises"
+ },
+ {
+  "domaine": "tissus-print.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DH International",
+  "raison": "service d'impression personnalisée : tissus, vêtements, étiquettes, film DTF"
+ },
+ {
+  "domaine": "tissus.net",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SewIY GmbH",
+  "raison": "grand e-commerçant allemand du tissu (stoffe.de) ; le plan du site ne montre que des tutoriels"
+ }
+]
