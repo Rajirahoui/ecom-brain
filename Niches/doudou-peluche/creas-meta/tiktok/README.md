@@ -1,62 +1,58 @@
-# Lot TikTok Calinuage (29/10) — partiel, bloqué sur les crédits Flora
+# Lot TikTok Calinuage — paysages (30/10)
 
-Premier lot TikTok : vidéos où la peluche marche dans un décor, photos univers titrées, carrousels de 5 slides. Aucune publication n'est faite ici : Raji publie. Plan : `Niches/doudou-peluche/Plan, TikTok univers et peluches qui marchent (2026-10-29).md`.
+Vidéos où la peluche marche dans un vrai paysage, photos univers titrées, carrousels de 5 slides. Aucune publication n'est faite ici : Raji publie sur @calinuage. Plan : `Niches/doudou-peluche/Plan, TikTok univers et peluches qui marchent (2026-10-29).md`.
 
-Tout passe par `creas-meta/tiktok.py`, qui réutilise le pattern de `habillage.py` (calques PNG transparents par `cdp_headless`, composite ffmpeg) et les locks produit de `build-theme/carrousel_peluches.py`.
+Tout passe par `creas-meta/tiktok.py`, qui réutilise le pattern de `habillage.py` (calques PNG transparents par `cdp_headless`, composite ffmpeg) et les locks produit de `build-theme/carrousel_peluches.py`. Les bases viennent de `creas-meta/paysages.py`.
+
+## Le virage du 30/10 : des paysages, plus des gros plans
+
+Raji a écarté les fonds du 29/10 (champ de citrouilles, forêt, neige en gros plan, tous écrasés en bokeh derrière la peluche) et désigné `ca-hiver.png` et `ca-highland.png` comme référence de rendu : **un vrai paysage, vaste, la peluche petite dans le cadre, une lumière d'heure bleue ou dorée, un horizon visible**. L'univers citrouille est abandonné, Halloween n'ayant plus de rampe.
+
+Les deux bases Flora sans texte sont devenues les références d'ambiance du pilote : `visuels/ambiance/cal-paysage-hiver.png` et `cal-paysage-colline.png`. La consigne commune aux trois porte le correctif qui manquait : `no bokeh wall right behind the plush`.
 
 ## Ce qui est fini et publiable
 
-| Fichier | Format | Texte porté | Page de destination |
+| Fichier | Format | Titre porté | Page de destination |
 |---|---|---|---|
-| `sorties/tk-pingouin-neige-automne.mp4` | 1080 × 1920, 6,6 s, muet | « Premier hiver, premier câlin. » puis carte de fin | `/products/peluche-pingouin-kawaii-16-cm` |
-| `sorties/photo-panda-citrouille-halloween.png` | 1080 × 1920 | « Il a trouvé sa citrouille. » | `/products/peluche-panda-roux-kawaii-16-cm` |
-| `sorties/photo-panda-citrouille-automne.png` | 1080 × 1920 | « Il a trouvé son automne. » | idem |
-| `sorties/photo-ours-citrouille-halloween.png` | 1080 × 1920 | « Le seul monstre de la maison. » | `/products/peluche-ours-beige-tout-boucle` |
-| `sorties/photo-ours-citrouille-automne.png` | 1080 × 1920 | « Les soirées se font douces. » | idem |
-| `sorties/photo-renard-automne-automne.png` | 1080 × 1920 | « Le roux de la saison. » | `/products/peluche-renard-kawaii-16-cm` |
+| `sorties/photo-panda-roux.png` | 1080 × 1920 | Des montagnes. À ses bras. | `/products/peluche-panda-roux-kawaii-16-cm` |
+| `sorties/photo-renard.png` | 1080 × 1920 | Des grands bois. À son lit. | `/products/peluche-renard-kawaii-16-cm` |
+| `sorties/photo-pingouin.png` | 1080 × 1920 | Du grand froid. À sa couette. | `/products/peluche-pingouin-kawaii-16-cm` |
+
+Un paysage par peluche, suivant l'animal : forêt de montagne brumeuse à l'aube pour le panda roux, lande de bruyère et bouleaux dorés au couchant pour le renard, étendue de neige à l'heure bleue pour le pingouin. Les titres suivent la formule de `ca-highland`, déjà validée : le lieu, puis le lit.
 
 Les sorties sont **muettes** : le son tendance se choisit dans l'app TikTok.
 
-## Ce qui manque, et pourquoi
+## Ce qui manque
 
-Les crédits Flora se sont épuisés en cours de lot (`BILLING_NOT_ENOUGH_CREDITS`). Ont échoué sans rien coûter :
+Flora est toujours à sec (`BILLING_NOT_ENOUGH_CREDITS` depuis le 29/10), et c'est le seul moteur image-to-video branché ici. Manquent donc :
 
-- les rushes **panda roux** et **renard** (la peluche qui marche dans son décor) ;
-- 8 des 9 scènes de carrousel (slides 02, 03, 04 des trois peluches).
+- les **trois rushes** de marche, un par paysage ;
+- les **scènes 02 et 04** des trois carrousels (la macro fourrure du panda, `bases/tk-panda-roux-03.png`, est conservée : elle ne dépend pas du décor).
 
-Les carrousels incomplets ne sont pas écrits : `tiktok.py --carrousels` écarte tout dossier sous 4 scènes, pour qu'un carrousel bancal ne parte jamais en ligne. Recharger Flora puis relancer les générations manquantes suffit, les bases 9:16 sont déjà là.
+Les carrousels incomplets ne sont pas écrits : `tiktok.py --carrousels` écarte tout dossier sous 4 scènes, pour qu'un carrousel bancal ne parte jamais en ligne.
 
 ## Ruling du 29/10 : qui peut marcher
 
-`ours-boucle` (29 cm) et `highland-25` sont décrits **assis** au catalogue. Leur faire marcher des jambes trahirait le produit, ce que le gate interdit. La marche sur deux pattes ne vaut que pour les peluches debout à jambes : la série `kawaii-16` et les dinosaures. L'ours garde donc son univers citrouille en photo et en carrousel, sans vidéo ; la vache highland sort du lot vidéo.
-
-## Deux habillages, une seule base
-
-Chaque base porte deux textes : `halloween` (à publier les 30 et 31/10) et `automne` (qui vit jusqu'à décembre). Même image, deux sorties, zéro génération en double. Quand les deux titres sont identiques, `tiktok.py` n'écrit qu'un fichier.
+`ours-boucle` (29 cm) et `highland-25` sont décrits **assis** au catalogue. Leur faire marcher des jambes trahirait le produit, ce que le gate interdit. La marche sur deux pattes ne vaut que pour les peluches debout à jambes : la série `kawaii-16` et les dinosaures. L'ours bouclé est sorti du lot paysage le 30/10 ; son univers citrouille vit dans `sorties/histoire-ours-citrouille`.
 
 ## Résolution
 
-Les rushes sortent en 768P (768 × 1344) puis sont recadrés en 1080 × 1920 au montage, comme les six créas Meta du 29/10. Le 1080P natif coûte 1,15 $ par vidéo contre 0,576 $, soit le budget du lot entier pour trois vidéos.
+Les bases ChatGPT sortent en 941 × 1672 (9:16), recadrées au centre en 1080 × 1920 par `_cadrer`, jamais étirées. Les rushes, quand Flora remontera, sortent en 768P puis sont recadrés au montage : le 1080P natif coûte 1,15 $ par vidéo contre 0,576 $, soit le budget du lot entier pour trois vidéos.
 
-## Coût réel
+## Coût
 
-| Poste | Dépensé |
-|---|---|
-| 4 bases univers 9:16 | 0,72 $ |
-| 2 reprises de l'ours bouclé | 0,36 $ |
-| 1 rush pingouin (768P, 6 s) | 0,576 $ |
-| 1 scène de carrousel (macro panda) | 0,18 $ |
-| **Total** | **1,84 $** |
+Les trois bases paysage du 30/10 n'ont rien coûté en crédits : pilote ChatGPT, quota images de Raji. Le lot du 29/10 avait dépensé 1,84 $ sur Flora, dont 0,36 $ de reprises sur l'ours bouclé.
 
-Les deux reprises de l'ours : la première sortait un poil lisse au lieu des rosettes bouclées du vrai produit, la seconde collait un second ours fantôme dans le haut du cadre.
+Restent à produire, une fois Flora rechargé : 3 rushes (1,73 $) et 6 scènes de carrousel (1,08 $), soit **2,81 $**.
 
 ## Gate HALAL
 
-Les six sorties passent : aucune personne, aucun visage, aucune femme, produit contrôlé contre son packshot fournisseur (`refs/<produit>/produit/*.jpg`), aucun chiffre ni avis inventé, aucune urgence ni rareté fabriquée, aucun prix barré. Citrouilles lisses, jamais sculptées : l'univers est l'automne cosy, pas Halloween gore. Le persona est un parent de jeune enfant.
+Les trois sorties passent : aucune personne, aucun visage, aucune femme, produit contrôlé contre son packshot fournisseur (`refs/<produit>/produit/*.jpg`), aucun chiffre ni avis inventé, aucune urgence ni rareté fabriquée, aucun prix barré, aucun texte généré par un modèle.
 
 ## Refaire
 
 ```
+python3 paysages.py              # les 3 bases paysage (pilote ChatGPT, un chat par image)
 python3 tiktok.py --calques      # titres et cartes de fin, 1080 x 1920
 python3 tiktok.py --monter       # rushes -> sorties habillées
 python3 tiktok.py --carrousels   # titres sur les scènes + photos seules
