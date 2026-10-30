@@ -4,6 +4,7 @@
 Lancer : python3 _Scripts/chasse_niche/test_catalogue.py
 """
 
+import http.client
 import io
 import ssl
 import sys
@@ -162,6 +163,46 @@ def test_certificat_www():
     check("sans plan : titre de l'accueil lu sur www", seul.get("titre") == "Volets & stores | Site", seul)
 
 
+class _CorpsTronque(io.BytesIO):
+    """Corps plus court que son Content-Length : la lecture s'arrête avant la fin annoncée."""
+    def read(self, *args):
+        raise http.client.IncompleteRead(self.getvalue(), 6)
+
+
+def test_corps_tronque():
+    print("lire_boutique : réponse coupée avant la fin annoncée")
+    # Cas de la passe 7 (2026-10-30) : une page d'erreur de 36 470 octets sur 36 476 annoncés a arrêté toute la passe.
+    erreur = urllib.error.HTTPError("https://x/", 404, "erreur", Message(), _CorpsTronque(b"<html>404"))
+    try:
+        res = _lire_boutique(erreur)
+        check("page d'erreur coupée : ce site seul reste sans plan", res == {"shopify": False, "nb": 0, "titres": [], "titre": None,
+                                                                            "erreur": "sans-plan"}, res)
+    except Exception as e:
+        check("page d'erreur coupée : ce site seul reste sans plan", False, repr(e))
+    try:
+        _lire_boutique(urllib.error.HTTPError("https://x/", 429, "erreur", Message(), _CorpsTronque(b"local_rate_limited")))
+        check("429 de Shopify coupé : Frein, lu sur la partie reçue", False, "pas de Frein")
+    except cat.Frein:
+        check("429 de Shopify coupé : Frein, lu sur la partie reçue", True)
+    except Exception as e:
+        check("429 de Shopify coupé : Frein, lu sur la partie reçue", False, repr(e))
+
+    def lire(url):
+        if url == "https://site.fr/":
+            return ACCUEIL
+        if url == "https://site.fr/sitemap.xml":
+            raise http.client.IncompleteRead(b"<urlset>")
+        raise _erreur_http(404)
+    cat._lire, avant = lire, cat._lire
+    try:
+        res = cat.lire_boutique("site.fr")
+        check("plan du site coupé : page illisible, le site continue", res.get("titre") == "Volets & stores | Site", res)
+    except Exception as e:
+        check("plan du site coupé : page illisible, le site continue", False, repr(e))
+    finally:
+        cat._lire = avant
+
+
 def test_lire_plans():
     print("lire_plans : boutiques Shopify une par une avec pause, les autres en parallèle")
     pauses, lus = [], []
@@ -191,6 +232,7 @@ def main():
     test_plan_du_site()
     test_sans_plan()
     test_certificat_www()
+    test_corps_tronque()
     test_lire_plans()
     print()
     if FAILED:

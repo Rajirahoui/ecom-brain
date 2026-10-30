@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import concurrent.futures
 import html
+import http.client
 import ipaddress
 import json
 import re
@@ -49,7 +50,9 @@ def _lire(url: str) -> bytes:
 def _classe(e: urllib.error.HTTPError) -> str:
     try:
         corps = e.read()
-    except (OSError, ValueError, AttributeError):
+    except http.client.IncompleteRead as coupe:  # corps plus court que son Content-Length (passe 7, 2026-10-30)
+        corps = coupe.partial
+    except (OSError, ValueError, AttributeError, http.client.HTTPException):
         corps = b""
     return classe_erreur(e.code, e.headers, corps or b"")
 
@@ -85,7 +88,7 @@ def lire_boutique(domaine: str) -> dict:
                 hote[0] = f"www.{domaine}"
                 return lire(url)
             erreurs.append("autre")
-        except (OSError, ValueError):
+        except (OSError, ValueError, http.client.HTTPException):  # IncompleteRead n'est pas une OSError
             erreurs.append("autre")
         return None
 
