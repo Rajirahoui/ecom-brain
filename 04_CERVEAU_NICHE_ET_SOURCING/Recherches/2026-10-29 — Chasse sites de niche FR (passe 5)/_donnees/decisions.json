@@ -1,0 +1,457 @@
+[
+ {
+  "domaine": "manelli.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "MANELLI",
+  "raison": "généraliste : vêtements de travail (cuisine, santé, sécurité) de grandes marques comme Lafont ou Portwest, et couteaux"
+ },
+ {
+  "domaine": "vetsecurite.com",
+  "garde": true,
+  "niche": "vêtements de sécurité",
+  "vendeur": "VET SECURITE SAS",
+  "raison": "petit site de niche (nom et annonceur : vêtements de sécurité ; site en 403, catalogue illisible)"
+ },
+ {
+  "domaine": "guardindustrie.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Guard Industrie, fabricant",
+  "raison": "fabricant : produits de traitement et de nettoyage des matériaux, plusieurs familles de produits"
+ },
+ {
+  "domaine": "kanirope.fr",
+  "garde": true,
+  "niche": "cordes",
+  "vendeur": "Kanirope GmbH, société allemande",
+  "raison": "petit site de niche (accueil : spécialiste des cordes et cordages ; plan du site illisible)"
+ },
+ {
+  "domaine": "toutembal.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Toutembal",
+  "raison": "B2B : fournitures d'emballage pour professionnels, plus de 3 000 produits"
+ },
+ {
+  "domaine": "misterpro.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "MISTER PRO",
+  "raison": "généraliste : robinetterie, panneaux de douche et outillage (Stanley, Facom), plusieurs familles de produits"
+ },
+ {
+  "domaine": "officeeasy.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "OfficeEasy",
+  "raison": "généraliste : téléphonie et bureautique, plus de 10 000 produits"
+ },
+ {
+  "domaine": "manieredevoir.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "MANIERE DE VOIR LIMITED, société britannique",
+  "raison": "gate HALAL : mode femme (marque Maniere De Voir)"
+ },
+ {
+  "domaine": "casaomnia.it",
+  "garde": false,
+  "niche": "",
+  "vendeur": "CASAOMNIA SRL, société italienne",
+  "raison": "généraliste salle de bain : robinetterie, lavabos, radiateurs et machines à café, plus de 7 000 produits"
+ },
+ {
+  "domaine": "iherb.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "iHerb, LLC, société américaine",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ {
+  "domaine": "planetediscount.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Planete Discount SAS",
+  "raison": "généraliste : linge de lit, décoration, cuisine et cadeaux"
+ },
+ {
+  "domaine": "guerlain.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Guerlain SAS",
+  "raison": "marque connue (Guerlain) ; gate HALAL : parfums et cosmétiques"
+ },
+ {
+  "domaine": "ambientedirect.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Ambiente Direct GmbH, société allemande",
+  "raison": "généraliste : mobilier et luminaires de design, plus de 9 000 produits"
+ },
+ {
+  "domaine": "raja.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "RAJA SA",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ {
+  "domaine": "joinsezame.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Sezame",
+  "raison": "service : coffrets cadeaux d'expériences (hôtels, spas, massages)"
+ },
+ {
+  "domaine": "aircco.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "aircco",
+  "raison": "généraliste : accessoires de climatisation pour professionnels, plus de 17 000 produits"
+ },
+ {
+  "domaine": "aureliacar.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "AURELIA CAR SRL, société roumaine",
+  "raison": "généraliste : pièces auto, plus de 22 000 produits"
+ },
+ {
+  "domaine": "skatedeluxe.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "skatedeluxe GmbH, société allemande",
+  "raison": "généraliste : skate et mode streetwear (chaussures, vêtements), près de 4 000 produits"
+ },
+ {
+  "domaine": "deniseroobol.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DENISE ROOBOL, marque néerlandaise",
+  "raison": "gate HALAL : maroquinerie femme"
+ },
+ {
+  "domaine": "rustica.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "RUSTICA SA",
+  "raison": "média : magazine de jardinage"
+ },
+ {
+  "domaine": "aeyde.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "aeyde GmbH, marque berlinoise",
+  "raison": "gate HALAL : chaussures femme"
+ },
+ {
+  "domaine": "izipizi.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "IZIPIZI SAS",
+  "raison": "marque connue (Izipizi)"
+ },
+ {
+  "domaine": "otrium.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Otrium B.V., société néerlandaise",
+  "raison": "enseigne, place de marché ou réseau"
+ },
+ {
+  "domaine": "ancdalle.fr",
+  "garde": true,
+  "niche": "dalles de sol",
+  "vendeur": "ANC dalle",
+  "raison": "petit site de niche (catalogue : dalles PVC, dalles de garage clipsables, dalles de terrasse)"
+ },
+ {
+  "domaine": "clic-and-dalle.fr",
+  "garde": true,
+  "niche": "dalles de garage",
+  "vendeur": "TRYOME",
+  "raison": "petit site de niche (catalogue : dalles de garage clipsables)"
+ },
+ {
+  "domaine": "eaurel-broyeur-pompe.com",
+  "garde": true,
+  "niche": "broyeurs sanitaires",
+  "vendeur": "EAU'REL PLOMBERIE, plombier",
+  "raison": "petit site de niche (catalogue : broyeurs et pompes SFA)"
+ },
+ {
+  "domaine": "bambouland.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BBB LTD INTERNATIONAL / SARL LE PETIT TO",
+  "raison": "généraliste du bambou : clôtures de jardin, écharpes, pailles, plusieurs familles de produits"
+ },
+ {
+  "domaine": "comptoirdubambou.com",
+  "garde": true,
+  "niche": "linge de maison en bambou",
+  "vendeur": "Comptoir du Bambou",
+  "raison": "petit site de niche (catalogue : draps de bain, peignoirs, linge de lit en bambou)"
+ },
+ {
+  "domaine": "lesbulbesafleurs.com",
+  "garde": true,
+  "niche": "bulbes à fleurs",
+  "vendeur": "Koeman Flowerbulbs B.V., société néerlandaise",
+  "raison": "petit site de niche (nom et annonceur : bulbes à fleurs ; site en 403, catalogue illisible)"
+ },
+ {
+  "domaine": "tonnerredengrais.com",
+  "garde": true,
+  "niche": "mono-produit (engrais)",
+  "vendeur": "SARL Loojabry",
+  "raison": "petit site de niche (catalogue : un engrais en 3 formats)"
+ },
+ {
+  "domaine": "blondeetbruneenlayette.com",
+  "garde": true,
+  "niche": "sacs à langer",
+  "vendeur": "Bebel (marque Blonde et Brune en Layette)",
+  "raison": "petit site de niche (catalogue : sacs à langer, trousses de toilette, langes)"
+ },
+ {
+  "domaine": "petitmanteau.com",
+  "garde": true,
+  "niche": "vestes et manteaux",
+  "vendeur": "Marie Thomas, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : vestes légères, parkas, homme et femme)"
+ },
+ {
+  "domaine": "sarouel-de-bain.fr",
+  "garde": true,
+  "niche": "sarouels de bain",
+  "vendeur": "Alhoudah (marque Al Houdah)",
+  "raison": "petit site de niche (catalogue : sarouels de bain et ensembles pour homme)"
+ },
+ {
+  "domaine": "le-mocassin.com",
+  "garde": true,
+  "niche": "mocassins",
+  "vendeur": "ELAA LLC, société américaine",
+  "raison": "petit site de niche (catalogue : mocassins homme et femme)"
+ },
+ {
+  "domaine": "le-mocassin-chic.com",
+  "garde": true,
+  "niche": "mocassins",
+  "vendeur": "Egron Robin, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : mocassins homme et femme)"
+ },
+ {
+  "domaine": "mocassinheritage.com",
+  "garde": true,
+  "niche": "mocassins",
+  "vendeur": "Julien Charretoire, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : mocassins homme, femme et enfant)"
+ },
+ {
+  "domaine": "signature-mocassin.fr",
+  "garde": true,
+  "niche": "mocassins",
+  "vendeur": "LDR Ecom Group",
+  "raison": "petit site de niche (catalogue : mocassins homme et femme)"
+ },
+ {
+  "domaine": "lesmocassinstropeziens.com",
+  "garde": true,
+  "niche": "mocassins",
+  "vendeur": "Regicom SASU (Les Mocassins Tropéziens, aussi en magasin)",
+  "raison": "petit site de niche (catalogue : mocassins homme et femme, quelques accessoires)"
+ },
+ {
+  "domaine": "sabotexpert.fr",
+  "garde": true,
+  "niche": "sabots",
+  "vendeur": "Etrias Holding B.V., groupe néerlandais",
+  "raison": "petit site de niche (accueil : sabots médicaux, de jardin et en bois ; plan du site illisible)"
+ },
+ {
+  "domaine": "lepetitsabotier.com",
+  "garde": true,
+  "niche": "sabots",
+  "vendeur": "E-Infinity",
+  "raison": "petit site de niche (catalogue : sabots, quelques sandales et bottes)"
+ },
+ {
+  "domaine": "monchausson.com",
+  "garde": true,
+  "niche": "chaussons",
+  "vendeur": "Jade Fatima Meledje, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : chaussons homme, femme et enfant)"
+ },
+ {
+  "domaine": "lecoinduchausson.fr",
+  "garde": true,
+  "niche": "chaussons",
+  "vendeur": "Sacarabany Constantin, Rama",
+  "raison": "petit site de niche (catalogue : chaussons et pantoufles)"
+ },
+ {
+  "domaine": "maisonduchausson.com",
+  "garde": true,
+  "niche": "chaussons",
+  "vendeur": "Manon David, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : chaussons homme et femme)"
+ },
+ {
+  "domaine": "chausson-univers.com",
+  "garde": true,
+  "niche": "chaussons",
+  "vendeur": "LLL Assets LTD (aussi mon-blouson.com, ma-parure.com, univers-cartable.com, mon-gilet.com)",
+  "raison": "petit site de niche (catalogue : chaussons homme et femme)"
+ },
+ {
+  "domaine": "univers-chaussons.com",
+  "garde": true,
+  "niche": "chaussons",
+  "vendeur": "Akla Tabadi épouse Pardessus, entrepreneur individuel",
+  "raison": "petit site de niche (catalogue : chaussons et charentaises)"
+ },
+ {
+  "domaine": "boutique-chaussons.fr",
+  "garde": true,
+  "niche": "chaussons",
+  "vendeur": "WoolFit GmbH, société allemande (chaussons Varomed et WoolFit)",
+  "raison": "petit site de niche (catalogue : chaussons en feutre et chaussons médicaux)"
+ },
+ {
+  "domaine": "maroc-argan.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "LONG Yan",
+  "raison": "gate HALAL : cosmétiques (huile d'argan, crèmes, soins)"
+ },
+ {
+  "domaine": "badminton-shop.fr",
+  "garde": true,
+  "niche": "badminton",
+  "vendeur": "Racket House ApS, société danoise",
+  "raison": "petit site de niche (catalogue : raquettes, chaussures et vêtements de badminton)"
+ },
+ {
+  "domaine": "espritbadminton.com",
+  "garde": true,
+  "niche": "badminton",
+  "vendeur": "Esprit Badminton",
+  "raison": "petit site de niche (nom et annonceur : badminton ; site en 403, catalogue illisible)"
+ },
+ {
+  "domaine": "snowboards.eu",
+  "garde": true,
+  "niche": "snowboard",
+  "vendeur": "Sideways Europe B.V., société néerlandaise",
+  "raison": "petit site de niche (catalogue : planches, fixations, vêtements de snowboard de grandes marques)"
+ },
+ {
+  "domaine": "snowboardpascher.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "KOREMI",
+  "raison": "généraliste glisse : snowboards, rollers, trottinettes, ski"
+ },
+ {
+  "domaine": "ok-patinage.com",
+  "garde": true,
+  "niche": "hockey sur glace et patinage",
+  "vendeur": "OK SPORTS OK PATINAGE",
+  "raison": "petit site de niche (catalogue : patins, lames, crosses et protections de hockey)"
+ },
+ {
+  "domaine": "pneus.fr",
+  "garde": true,
+  "niche": "pneus",
+  "vendeur": "ShopForward B.V., société néerlandaise (aussi ampoulepascher.fr)",
+  "raison": "petit site de niche (catalogue : pneus auto et moto)"
+ },
+ {
+  "domaine": "autoradioplaza.fr",
+  "garde": true,
+  "niche": "autoradios GPS",
+  "vendeur": "Avison B.V., société néerlandaise",
+  "raison": "petit site de niche (catalogue : autoradios GPS par modèle de voiture, caméras de recul)"
+ },
+ {
+  "domaine": "autoradios-gps.com",
+  "garde": true,
+  "niche": "autoradios GPS",
+  "vendeur": "HighTech Privee",
+  "raison": "petit site de niche (catalogue : écrans CarPlay et Android par modèle de voiture)"
+ },
+ {
+  "domaine": "sebastoautoradio.net",
+  "garde": true,
+  "niche": "autoradios et sono auto",
+  "vendeur": "SEBASTO AUTO RADIO",
+  "raison": "petit site de niche (catalogue : autoradios, haut-parleurs, caissons de basse, supports)"
+ },
+ {
+  "domaine": "retroviseurcaravane.fr",
+  "garde": true,
+  "niche": "rétroviseurs de caravane",
+  "vendeur": "D-Solution internet & reclamebureau, agence néerlandaise",
+  "raison": "petit site de niche (accueil : miroirs de caravane sur mesure ; plan du site illisible)"
+ },
+ {
+  "domaine": "misterechappement.fr",
+  "garde": true,
+  "niche": "échappements auto",
+  "vendeur": "SATISFACTION SAS",
+  "raison": "petit site de niche (accueil : catalyseurs ; plan du site illisible)"
+ },
+ {
+  "domaine": "dominator-echappement.fr",
+  "garde": true,
+  "niche": "échappements moto",
+  "vendeur": "Dominator Group, fabricant polonais",
+  "raison": "petit site de niche (accueil : fabricant d'échappements moto ; plan du site illisible)"
+ },
+ {
+  "domaine": "stylopub.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "STYLO PUB",
+  "raison": "B2B : stylos publicitaires pour entreprises"
+ },
+ {
+  "domaine": "stylosenligne.com",
+  "garde": true,
+  "niche": "stylos",
+  "vendeur": "ALPHA CONCEPT PLUS",
+  "raison": "petit site de niche (catalogue : stylos et recharges de grandes marques)"
+ },
+ {
+  "domaine": "stylos-declinaisons.com",
+  "garde": true,
+  "niche": "stylos en bois",
+  "vendeur": "Tecoueres Benjamin, artisan (fabrication en France)",
+  "raison": "petit site de niche (catalogue : stylos en bois personnalisables)"
+ },
+ {
+  "domaine": "cotemosaique.com",
+  "garde": true,
+  "niche": "mosaïque",
+  "vendeur": "Côté Mosaïque SARL",
+  "raison": "petit site de niche (catalogue : émaux de Briare et supports à décorer)"
+ },
+ {
+  "domaine": "mosaique-photo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "XXLPIX GmbH, imprimeur allemand",
+  "raison": "service : impression de photos en mosaïque"
+ },
+ {
+  "domaine": "concept-mosaique.com",
+  "garde": true,
+  "niche": "mosaïque",
+  "vendeur": "CONCEPT MOSAIQUE",
+  "raison": "petit site de niche (catalogue : émaux de verre, colles et outils de pose)"
+ }
+]

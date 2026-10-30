@@ -59747,6 +59747,5939 @@
    "rendu": null,
    "passe": null,
    "reponse": null
+  },
+  "manelli.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15537136758415163393/creative/CR10278187073852669953?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 30000,
+    "aff_max": 35000,
+    "annonceur": "AR15537136758415163393",
+    "nom": "MANELLI"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 977,
+    "titres": [
+     "tunique medicale homme",
+     "blouse blanche medicale longue",
+     "blouse medicale blanche asymetrique lavable manelli",
+     "blouse medicale longue",
+     "pantalon coton",
+     "pantalon couleur",
+     "sabot de travail couleur vert",
+     "sabot de travail blanc",
+     "sabot de travail perfore",
+     "sabot de travail noir",
+     "tunique cuisine confort noir",
+     "tunique confort blanc"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : vêtements de travail (cuisine, santé, sécurité) de grandes marques comme Lafont ou Portwest, et couteaux",
+    "passe": 5
+   }
+  },
+  "vetsecurite.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15348104321321402369/creative/CR02457786891878006785?region=FR",
+    "debut": "2023-10-30",
+    "fin": "2026-10-28",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "AR15348104321321402369",
+    "nom": "VET SECURITE SAS"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (nom et annonceur : vêtements de sécurité ; site en 403, catalogue illisible)",
+    "passe": 5
+   }
+  },
+  "guardindustrie.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05713345473448771585/creative/CR11851504925194321921?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "AR05713345473448771585",
+    "nom": "Guard Industrie"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 104,
+    "titres": [
+     "shop",
+     "netguard detartrant",
+     "texclean anti punaises",
+     "supergomguard",
+     "super gomguard",
+     "pulverisateur 15l bleu",
+     "kem bitume remover",
+     "dcoffre guard vegetal",
+     "guard tech yellow max",
+     "kem bitume protect mineral",
+     "kem bitume protect plus",
+     "kem bitume protect"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "fabricant : produits de traitement et de nettoyage des matériaux, plusieurs familles de produits",
+    "passe": 5
+   }
+  },
+  "kanirope.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05821312223896666113/creative/CR09646012521181609985?region=FR",
+    "debut": "2023-09-17",
+    "fin": "2026-10-27",
+    "aff_min": 40000,
+    "aff_max": 45000,
+    "annonceur": "AR05821312223896666113",
+    "nom": "Kanirope GmbH"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Kanirope - spécialiste des cordes, EPI et matériel d'escalade",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (accueil : spécialiste des cordes et cordages ; plan du site illisible)",
+    "passe": 5
+   }
+  },
+  "toutembal.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06339811327388680193/creative/CR18005187556978720769?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "AR06339811327388680193",
+    "nom": "Toutembal"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 3336,
+    "titres": [
+     "rubans adhesifs techniques ruban adhesif aluminium isolation",
+     "rubans adhesifs techniques ruban adhesif arme chaine et tram",
+     "rubans adhesifs techniques ruban adhesif arme fil fil ADHARM",
+     "rubans adhesifs emballages pp pvc ruban adhesif biodegradabl",
+     "rubans adhesifs emballages pp pvc petit rouleau adhesif de b",
+     "rubans adhesifs emballages pp pvc ruban adhesif couleur ADHC",
+     "rubans adhesifs techniques ruban adhesif double face de fixa",
+     "devidoirs de rubans adhesifs humecteur manuel pour bande gom",
+     "devidoirs de rubans adhesifs humecteur electronique pour ban",
+     "devidoirs de rubans adhesifs devidoir pour ruban adhesif dou",
+     "devidoirs de rubans adhesifs devidoir adhesif economique ADH",
+     "devidoirs de rubans adhesifs devidoir adhesif arme ADHDEVIAR"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "B2B : fournitures d'emballage pour professionnels, plus de 3 000 produits",
+    "passe": 5
+   }
+  },
+  "misterpro.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09956538794121363457/creative/CR03714211061004500993?region=FR",
+    "debut": "2023-05-05",
+    "fin": "2026-10-28",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "AR09956538794121363457",
+    "nom": "MISTER PRO"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 961,
+    "titres": [
+     "mitigeur de lavabo focus chrome avec tirette et vidage hansg",
+     "mitigeur de lavabo talis select chrome avec tirette et vidag",
+     "mitigeur de lavabo focus chrome bec haut avec tirette et vid",
+     "mitigeur de cuisine focus m41 avec douchette extractible jet",
+     "mitigeur de lavabo logis chrome avec tirette et vidage synth",
+     "mitigeur de lavabo logis chrome avec tirette et vidage hansg",
+     "mitigeur de lavabo logis bec haut chrome sans tirette ni vid",
+     "mitigeur bain douche chrome logis hansgrohe",
+     "mitigeur de lavabo talis chrome avec tirette et vidage hansg",
+     "mitigeur de cuisine logis m31 jet chrome hansgrohe",
+     "mitigeur de cuisine focus m41 avec douchette extractible jet",
+     "mitigeur de cuisine focus m41 jet chrome hansgrohe"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : robinetterie, panneaux de douche et outillage (Stanley, Facom), plusieurs familles de produits",
+    "passe": 5
+   }
+  },
+  "officeeasy.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09548717046477357057/creative/CR00528530875785150465?region=FR",
+    "debut": "2023-06-30",
+    "fin": "2026-10-29",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR09548717046477357057",
+    "nom": "OfficeEasy"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 10358,
+    "titres": [
+     "telephone filaire",
+     "casque telephonique",
+     "gps kits bluetooth",
+     "talkie walkie",
+     "casques telephoniques sans fil",
+     "telephone conference",
+     "casque telephonique filaire",
+     "semi professionnel",
+     "poids lourds",
+     "pour telephone fixe",
+     "oreillettes et casques",
+     "chargeurs et batteries"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : téléphonie et bureautique, plus de 10 000 produits",
+    "passe": 5
+   }
+  },
+  "manieredevoir.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02268819119811854337/creative/CR10142947779291381761?region=FR",
+    "debut": "2024-11-13",
+    "fin": "2026-10-28",
+    "aff_min": 30000,
+    "aff_max": 35000,
+    "annonceur": "AR02268819119811854337",
+    "nom": "MANIERE DE VOIR LIMITED"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 999,
+    "titres": [
+     "gift cards",
+     "anya leather beret black",
+     "vegan leather suede ribbed legging chocolate brown",
+     "black",
+     "signature basketball black",
+     "piece de resistance van gogh shirt black",
+     "knitted two tone jumpsuit with belt grey black",
+     "woven interlock puffer jacket black",
+     "somme braided chain leather shoulder bag beige",
+     "rosa ripstop parachute cargo pants sage",
+     "corset blazer dress with chain black",
+     "reversible eiffel towel grey"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "gate HALAL : mode femme (marque Maniere De Voir)",
+    "passe": 5
+   }
+  },
+  "casaomnia.it": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05254923693888372737/creative/CR09317765866013589505?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 40000,
+    "aff_max": 45000,
+    "annonceur": "AR05254923693888372737",
+    "nom": "CASAOMNIA SRL"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 886,
+    "titres": [
+     "shop",
+     "hydromassage badewanne capri",
+     "hydromassage bathtub capri",
+     "baignoire hydromassage capri",
+     "baignoire capri relax design",
+     "bathtub capri relax design",
+     "badewanne capri relax design",
+     "wall mounted kitchen mixer capri palazzani",
+     "mitigeur mural de cuisine capri palazzani",
+     "spueltischmischer fuer wandmontage capri palazzani",
+     "kitchen sink mixer capri palazzani",
+     "mitigeur evier de cuisne capri palazzani"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste salle de bain : robinetterie, lavabos, radiateurs et machines à café, plus de 7 000 produits",
+    "passe": 5
+   }
+  },
+  "iherb.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11920289341835837441/creative/CR07895943399671332865?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 2500000,
+    "aff_max": 3000000,
+    "annonceur": "AR11920289341835837441",
+    "nom": "iHerb, LLC"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "enseigne, place de marché ou réseau",
+    "passe": 5
+   }
+  },
+  "planetediscount.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05021936106220814337/creative/CR09001605248816513025?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR05021936106220814337",
+    "nom": "Planete Discount SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Linge de lit, Décoration, Cuisine et cadeaux originaux - Planete Discount",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : linge de lit, décoration, cuisine et cadeaux",
+    "passe": 5
+   }
+  },
+  "guerlain.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00007147650214264833/creative/CR07295737869132365825?region=FR",
+    "debut": "2023-06-05",
+    "fin": "2026-10-29",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "AR00007147650214264833",
+    "nom": "Guerlain SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "marque connue (Guerlain) ; gate HALAL : parfums et cosmétiques",
+    "passe": 5
+   }
+  },
+  "ambientedirect.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04598465559334486017/creative/CR12906833537201602561?region=FR",
+    "debut": "2024-06-14",
+    "fin": "2026-10-28",
+    "aff_min": 70000,
+    "aff_max": 80000,
+    "annonceur": "AR04598465559334486017",
+    "nom": "Ambiente Direct GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 9338,
+    "titres": [
+     "bibo beistelltisch 37cm rund pid",
+     "outdoors armlehnstuhl stapelbar pid",
+     "ocean large sitzer outdoor sofa pid",
+     "margin portable led tischleuchte mit akku pid",
+     "oak weihnachtsbaumdecke 120cm pid",
+     "f24 bank pid",
+     "zero stuhl pid",
+     "over me d20 wand deckenleuchte pid",
+     "novo gartenhocker pid",
+     "shapes vase pid",
+     "voronoi iii led e27 filament 5w 22w pid",
+     "gravity topfuntersetzer pid"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : mobilier et luminaires de design, plus de 9 000 produits",
+    "passe": 5
+   }
+  },
+  "raja.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13754655786464706561/creative/CR05958445581855621121?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR13754655786464706561",
+    "nom": "RAJA SA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 4594,
+    "titres": [
+     "assiette en fibres vegetales ronde OFF FR",
+     "ruban adhesif double face pvc universel rajatape OFF FR",
+     "sachet papier imprime pour viennoiserie PDT157586",
+     "rouleaux essuie tout raja OFF",
+     "pantalon denim coton poches flottantes blaklader OFF FR",
+     "pack ruban papier kraft adhesif rajatape devidoir OFF FR",
+     "mini colis de pochettes adhesives documents ci inclus rajali",
+     "enveloppe mecanisable sans fenetre la couronne OFF FR",
+     "tendeur pour feuillard textile PDT01230",
+     "chariot derouleur pour feuillard textile PDT02503",
+     "sacs poubelle liens coulissants brabantia OFF FR",
+     "ruban adhesif polypropylene silencieux rajatape resistant mi"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "enseigne, place de marché ou réseau",
+    "passe": 5
+   }
+  },
+  "joinsezame.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03897908839478984705/creative/CR13941656480689160193?region=FR",
+    "debut": "2025-03-18",
+    "fin": "2026-10-28",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR03897908839478984705",
+    "nom": "Sezame"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1213,
+    "titres": [
+     "hotels paca",
+     "hotels bretagne",
+     "luxury gift for year old woman",
+     "luxury hotel cocktails",
+     "auvergne rhone alpes",
+     "christmas wellness gift",
+     "gift ideas for women",
+     "facial treatment in paris",
+     "private spa ile de france",
+     "massage gift card",
+     "fathers day gift",
+     "hotel spa"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "service : coffrets cadeaux d'expériences (hôtels, spas, massages)",
+    "passe": 5
+   }
+  },
+  "aircco.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07441593034359177217/creative/CR08605900359828766721?region=FR",
+    "debut": "2023-10-05",
+    "fin": "2026-10-28",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR07441593034359177217",
+    "nom": "aircco"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 17741,
+    "titres": [
+     "support sol pvc",
+     "goulotte 80x60 ivoire 2ml carton de pieces",
+     "carton accessoires ivoire",
+     "goulotte 80x60 blanche 2ml carton de pieces",
+     "carton de accessoires blanc",
+     "goulotte 110x75 ivoire 2ml carton de pieces",
+     "goulotte 110x75 blanche 2ml carton de pieces",
+     "joint lineraire 110x75mm ivoire carton de pieces",
+     "joint lineraire 110x75mm blanc carton de pieces",
+     "angle interieur 110x75mm ivoire carton de pieces",
+     "angle interieur 110x75mm blanc carton de pieces",
+     "angle exterieur 110x75mm ivoire carton de pieces"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : accessoires de climatisation pour professionnels, plus de 17 000 produits",
+    "passe": 5
+   }
+  },
+  "aureliacar.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05897016829284450305/creative/CR00386338355589152769?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 300000,
+    "aff_max": 350000,
+    "annonceur": "AR05897016829284450305",
+    "nom": "AURELIA CAR SRL"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 22527,
+    "titres": [
+     "service clients",
+     "suivi commande",
+     "formulaire retractation",
+     "batterie varta blue dynamic c112x654144",
+     "alfa romeo c102x2286225",
+     "audi c102x2286226",
+     "bmw c102x2609052",
+     "citroen c102x2277092",
+     "dacia c102x2609071",
+     "fiat c102x2277095",
+     "ford c102x2286227",
+     "mercedes benz c102x2286231"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : pièces auto, plus de 22 000 produits",
+    "passe": 5
+   }
+  },
+  "skatedeluxe.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04193953324510216193/creative/CR06424071164032712705?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "AR04193953324510216193",
+    "nom": "skatedeluxe GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 3991,
+    "titres": [
+     "etnies kingpin schuh black black p319",
+     "es accel schuh brown gum p1277",
+     "jessup standard griptape black p1339",
+     "doh doh soft lenkgummi blue 88a 2er pack p1342",
+     "shortys dooks riser pads black 2er pack p2630",
+     "shortys dooks riser pads black 2er pack p2631",
+     "vans authentic schuh black white p2663",
+     "bones bearings reds kugellager red p2729",
+     "bones bearings super swiss kugellager inkl spacer blue p2731",
+     "tsg all terrain ellenbogenschuetzer black p2747",
+     "tsg all terrain knieschuetzer black p2748",
+     "shortys montageset kreuzschlitz p3058"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste : skate et mode streetwear (chaussures, vêtements), près de 4 000 produits",
+    "passe": 5
+   }
+  },
+  "deniseroobol.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14998238621851451393/creative/CR11859523388617785345?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR14998238621851451393",
+    "nom": "DENISE ROOBOL"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 89,
+    "titres": [
+     "xl shopper",
+     "xl shopper cafe latte",
+     "day night chain",
+     "mini wallet milky green",
+     "mini wallet white",
+     "mini messenger lila",
+     "physical giftcard",
+     "kopie van physical giftcard",
+     "dr cardholder cafe latte",
+     "dr cardholder black",
+     "dr cardholder cognac",
+     "dr cardholder vegan creme croco"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "gate HALAL : maroquinerie femme",
+    "passe": 5
+   }
+  },
+  "rustica.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03117284995694067713/creative/CR11569332342715580417?region=FR",
+    "debut": "2024-07-19",
+    "fin": "2026-10-28",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "AR03117284995694067713",
+    "nom": "RUSTICA SA"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Jardinage : conseils et actualités sur Rustica.fr",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "média : magazine de jardinage",
+    "passe": 5
+   }
+  },
+  "aeyde.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10364036529432559617/creative/CR03864352294355075073?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR10364036529432559617",
+    "nom": "aeyde GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 608,
+    "titres": [
+     "gift card",
+     "leandra black calf",
+     "moa black nappa",
+     "moa creamy nappa",
+     "betty black nappa",
+     "betty creamy nappa",
+     "noel black calf",
+     "anna black nappa",
+     "anna hazelnut nappa",
+     "kirsten black nappa",
+     "kirsten creamy nappa",
+     "elise black nappa"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "gate HALAL : chaussures femme",
+    "passe": 5
+   }
+  },
+  "izipizi.com": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02098703539755810817/creative/CR15378559831338123265?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "AR02098703539755810817",
+    "nom": "IZIPIZI SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 399,
+    "titres": [
+     "sun road golden canyon",
+     "sun navy blue",
+     "reading golden green",
+     "sun road black road",
+     "child yellow honey",
+     "reading frozen blue",
+     "screen light tortoise",
+     "child turquoise stone",
+     "screen kaki green",
+     "reading navy blue",
+     "sun kaki green",
+     "child tortoise"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "marque connue (Izipizi)",
+    "passe": 5
+   }
+  },
+  "otrium.fr": {
+   "verifie": "2026-10-29",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05838547755856822273/creative/CR08957161236475150337?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR05838547755856822273",
+    "nom": "Otrium B.V."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 44524,
+    "titres": [
+     "flats tulip140men latte",
+     "trouser navy navy",
+     "trouser mid grey mid grey",
+     "jacket white white",
+     "suit grey dark grey",
+     "essentials mott super slim fit contains organic cotton wal",
+     "ds james beach pants chimera",
+     "ds jagger shirt army green",
+     "ds victor high loafer provincial blue",
+     "grey tropical light grey",
+     "ds charlie shorts pearl",
+     "flats tulip144men blue greyness pearled ivory"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "enseigne, place de marché ou réseau",
+    "passe": 5
+   }
+  },
+  "montajine.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tajinexpress.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "samovartea.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lepoivrier.mu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lebrun-couverts.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "couvertsdetoiles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "myciseauxcoiffure.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mysterefeuilleciseaux.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "laiguiseur.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "girouette.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "galeto.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "legalett.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "galeticia.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "galethandpan.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "petitegalette.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "galettes-penven.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tarologaleticia.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ancdalle.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12108907331765403649/creative/CR08099013937372069889?region=FR",
+    "debut": "2024-11-03",
+    "fin": "2026-10-29",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "AR12108907331765403649",
+    "nom": "ANC dalle"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 391,
+    "titres": [
+     "calculateur terrasse composite formes rectangle",
+     "calculateur bardage composite",
+     "dalle cubique 3d2",
+     "boutique en ligne",
+     "dalle de sol helice",
+     "dalles sol eco 3d cubiques",
+     "dalles 3d amnoca",
+     "dalle eco damier",
+     "dalle de sol ultra light",
+     "dalles sol effet bois clipbois",
+     "dalle pleine pro damier",
+     "dalle sol larmee metal"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : dalles PVC, dalles de garage clipsables, dalles de terrasse)",
+    "passe": 5
+   }
+  },
+  "dalleih.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "vidalles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "verdallee.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dalleva.com.ar": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "drchadallen.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "modallergen.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "heywardallen.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dalle-express.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "entandallergy.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dallengeng.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dallemolle.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "clic-and-dalle.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13275817355876761601/creative/CR06185476230272253953?region=FR",
+    "debut": "2025-10-13",
+    "fin": "2026-10-29",
+    "aff_min": 300000,
+    "aff_max": 350000,
+    "annonceur": "AR13275817355876761601",
+    "nom": "TRYOME"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 78,
+    "titres": [
+     "dalle de garage clipsable classic noir effet damier polyprop",
+     "dalle de garage clipsable classic gris anthracite effet dami",
+     "dalle de garage clipsable classic gris clair effet damier po",
+     "dalle de garage clipsable classic brun effet damier polyprop",
+     "dalle de garage clipsable classic blanc effet damier polypro",
+     "dalle de garage clipsable classic bleu fonce effet damier po",
+     "dalle de garage clipsable classic bleu clair effet damier po",
+     "dalle de garage clipsable classic vert effet damier polyprop",
+     "dalle de garage clipsable classic vert vif effet damier poly",
+     "dalle de garage clipsable classic jaune effet damier polypro",
+     "dalle de garage clipsable classic orange effet damier polypr",
+     "dalle de garage clipsable classic rouge effet damier polypro"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : dalles de garage clipsables)",
+    "passe": 5
+   }
+  },
+  "isabelledalle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chaine-tronconneuse.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "boutique-tronconneuse.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ma-fendeuse.net": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "broyeursani.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monbroyeur.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "broyeur-vert.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "expert-sanibroyeur.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lebroyeurdecouleurs.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "eaurel-broyeur-pompe.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08210161093922783233/creative/CR03350718821873745921?region=FR",
+    "debut": "2024-09-18",
+    "fin": "2026-10-29",
+    "aff_min": 1500000,
+    "aff_max": 1750000,
+    "annonceur": "AR08210161093922783233",
+    "nom": "EAU'REL PLOMBERIE"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 71,
+    "titres": [
+     "shop",
+     "granules de neutralisation",
+     "sfa connect",
+     "kit de fixation",
+     "detartrant nettoyant sfa litres lot de",
+     "sanialarm",
+     "saniaccess",
+     "sanibest pro",
+     "sanibroyeur up",
+     "sanipack pro up",
+     "sanicompact",
+     "sanicompact elite"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : broyeurs et pompes SFA)",
+    "passe": 5
+   }
+  },
+  "mybambou.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monbambou.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bambouland.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01913805850498039809/creative/CR02525646937068142593?region=FR",
+    "debut": "2026-01-19",
+    "fin": "2026-10-29",
+    "aff_min": 1750000,
+    "aff_max": 2000000,
+    "annonceur": "AR01913805850498039809",
+    "nom": "BBB LTD INTERNATIONAL / SARL LE PETIT TO"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 117,
+    "titres": [
+     "boutique bambou stock dispo",
+     "lot de goupillons",
+     "echarpes en fibres de bambou green roots",
+     "echarpes en fibres de bambou violet hill",
+     "echarpes en fibres de bambou rain purple",
+     "foulards en fibres de bambou sky blue",
+     "panneaux en lattes de bambou epaisseur 19mm",
+     "kit de massage de rouleaux de bambous",
+     "lot de touillettes en bambou et un goupillon",
+     "lot de touillettes en bambou et goupillons",
+     "lot de touillettes en bambou",
+     "lot de pailles en bambou et goupillons"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste du bambou : clôtures de jardin, écharpes, pailles, plusieurs familles de produits",
+    "passe": 5
+   }
+  },
+  "badabambou.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bambounoir.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "espritbambou.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ruedubambou.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bambouprovence.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-bambou-vert.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bambou-ecopack.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "comptoirdubambou.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08064704140883787777/creative/CR13551516692495990785?region=FR",
+    "debut": "2026-03-25",
+    "fin": "2026-10-29",
+    "aff_min": 150000,
+    "aff_max": 175000,
+    "annonceur": "AR08064704140883787777",
+    "nom": "Comptoir du Bambou"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 133,
+    "titres": [
+     "boutique",
+     "plaid haut de gamme bambou",
+     "drap bain absorbant bambou",
+     "drap bain bambou moelleux",
+     "drap bain spa luxe",
+     "parure de lit",
+     "carte cadeau 100e",
+     "set bain design epure",
+     "set bain hotel luxe",
+     "couette plumette oie",
+     "couette plumette canard",
+     "taies doreiller volant satin de bambou"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : draps de bain, peignoirs, linge de lit en bambou)",
+    "passe": 5
+   }
+  },
+  "villa-bambou-rayol.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bambouseraiedeparis.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lorchidee.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "orchideeart.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "enricoorchidee.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lorchideedeparis.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "orchideenettunia.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "institut-lorchidee.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "est-dalles.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thedalles.org": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dalles-valisol.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dallescaoutchouc.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dalles-de-protection.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "underrinerfordofthedalles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "underrinernissanofthedalles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "jamesdallesandroinsuranceagency.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "byb-lavanderia.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bulbes.net": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bulbeenergia.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lesbulbesafleurs.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03471314064662069249/creative/CR14023954711279828993?region=FR",
+    "debut": "2026-01-05",
+    "fin": "2026-10-29",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "AR03471314064662069249",
+    "nom": "Koeman Flowerbulbs B.V."
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (nom et annonceur : bulbes à fleurs ; site en 403, catalogue illisible)",
+    "passe": 5
+   }
+  },
+  "ventebulbesafran.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "istanbulbezcanta.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "istanbulbestcitytours.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bulbesdesafrancrocussativus.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "istanbulbeyazesyateknikservisi.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "terreauflorebleue.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tonnerredengrais.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05486054945150992385/creative/CR11500323230565007361?region=FR",
+    "debut": "2025-05-05",
+    "fin": "2026-10-29",
+    "aff_min": 500000,
+    "aff_max": 600000,
+    "annonceur": "AR05486054945150992385",
+    "nom": "SARL Loojabry"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 3,
+    "titres": [
+     "tonnerre dengrais grammes",
+     "tonnerre dengrais 8kg",
+     "tonnerre dengrais kg"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : un engrais en 3 formats)",
+    "passe": 5
+   }
+  },
+  "sellero.eu": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12820655920350494721/creative/CR02357347037256613889?region=FR",
+    "debut": "2025-01-21",
+    "fin": "2026-10-29",
+    "aff_min": 1250000,
+    "aff_max": 1500000,
+    "annonceur": "AR12820655920350494721",
+    "nom": "Miroslav Janků"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Sellero.eu",
+    "erreur": "sans-plan"
+   }
+  },
+  "selleism.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "caselles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rbroselle.co": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tesselle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "euroselle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "selletodo.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "caraselle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "policolchoes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "amplicolor.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "delicollective.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "policolchoes.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monopropilenglicol.mx": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pellicolepervetri.net": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "propilenglicol.com.mx": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pellicolepervetri.org": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "vmafenetrier.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "la-friandise-bio.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "friandises-chien.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tricycle.sa": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "buytricycle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "toptricycle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tricycles-zs.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "boyetricycle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cnhntricycle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "electricycle.store": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "jorviktricycles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "zlcargotricycles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "letricycle-adulte.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tricycleconversionkit.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monbabyphone.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "babyphone-akku.shop": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "batterie-babyphone.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "landau.com.ar": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "waylandauto.net": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "islandautoac.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "zotz-landau.audi": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "toolslandauto.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "newhollandauto.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pineislandauto.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "vblayetteetcie.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bellalayette.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "moonlightlayette.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lamanufacturedelayette.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "blondeetbruneenlayette.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04886822344963653633/creative/CR11107166760422342657?region=FR",
+    "debut": "2026-06-18",
+    "fin": "2026-10-29",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR04886822344963653633",
+    "nom": "Bebel"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 76,
+    "titres": [
+     "cbat",
+     "cbc",
+     "cbm",
+     "cbpc",
+     "cbtt",
+     "mm",
+     "new mini",
+     "sac langer",
+     "trousse de toilette",
+     "trousse de toilette mini",
+     "pack de langes creme et amande",
+     "coffret 48h"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : sacs à langer, trousses de toilette, langes)",
+    "passe": 5
+   }
+  },
+  "dinettes.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "jhdinettesnj.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "midinette.online": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dinetteonline.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chemises.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chemiseed.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chemisette.com.mx": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "artdelachemise.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chemises-exquises.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pierrechemise.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sellestic.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "casellestudio.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "balancesuniverselles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "controle-technique-linselles.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "manteaux.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "petitmanteau.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10270075375279144961/creative/CR17395103824997253121?region=FR",
+    "debut": "2024-11-26",
+    "fin": "2026-10-28",
+    "aff_min": 6000000,
+    "aff_max": 7000000,
+    "annonceur": "AR10270075375279144961",
+    "nom": "Marie Thomas"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 304,
+    "titres": [
+     "veste legere bombardier",
+     "veste legere matelasse",
+     "veste legere femme grise",
+     "veste legere blazer",
+     "veste legere elegante",
+     "veste legere en cuir",
+     "veste legere vintage",
+     "veste legere capuche",
+     "veste legere",
+     "veste polaire vintage homme copie",
+     "parka bleu marine homme",
+     "parka courte homme"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : vestes légères, parkas, homme et femme)",
+    "passe": 5
+   }
+  },
+  "portes-manteaux.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mon-porte-manteau.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-porte-manteau.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "latelierdumanteau.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "les-porte-manteaux.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "porte-manteau-design.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "parkan.info": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "parkavebmw.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "parkavendo.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "washparkart.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bermudabkk.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "escbermuda.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bermudacim.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bermudagas.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tabsbermuda.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "umamibermuda.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sonivabermuda.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cometbermudarun.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bermudaproducts.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonori.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonoji.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "unkimono.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "shikimono.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimono-365.jp": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonohub.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimono.net.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonoshi.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kavkimono.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "yakimono.co.jp": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cheche.cafe": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cheche.com.ar": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nichechennai.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "marchecheztoi.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lanchechegando.shop": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "porschecherryhill.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "steustachechevrolet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "papayerasmedellinrecheche.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "o-sarouel.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sarouel-de-bain.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07990635093402058753/creative/CR05511901070495842305?region=FR",
+    "debut": "2026-06-29",
+    "fin": "2026-10-29",
+    "aff_min": 175000,
+    "aff_max": 200000,
+    "annonceur": "AR07990635093402058753",
+    "nom": "Alhoudah"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 329,
+    "titres": [
+     "boutique",
+     "shop",
+     "winkelen",
+     "store",
+     "loja",
+     "tienda",
+     "negozio",
+     "sarouel swimshort de bain kaki",
+     "harel swimshort khaki",
+     "ensemble combo ecru wassat",
+     "combo set ecru wassat",
+     "wassat combo set in ecru"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : sarouels de bain et ensembles pour homme)",
+    "passe": 5
+   }
+  },
+  "sarouel-de-bain.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sarouel-de-bain-haytam.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "gandoura.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-mocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00241558272216137729/creative/CR05986194815799263233?region=FR",
+    "debut": "2024-07-13",
+    "fin": "2026-10-29",
+    "aff_min": 5000000,
+    "aff_max": 6000000,
+    "annonceur": "AR00241558272216137729",
+    "nom": "ELAA LLC"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 534,
+    "titres": [
+     "mocassins velours talon femme",
+     "mocassins souples elegants cuir veritable femme",
+     "mocassins glands classiques cuir lisse",
+     "mocassins bateau style vintage effet cuir homme",
+     "mocassins vernis chaine brillante fille",
+     "mocassins talons cuir verni femmes",
+     "mocassins decontractes toile jean homme",
+     "mocassins souples cuir veritable femme",
+     "mocassins semelles souples daim",
+     "mocassins souples en daim pour hommes",
+     "mocassins souples bout rond femmes",
+     "mocassins souples antiderapantes daim homme"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : mocassins homme et femme)",
+    "passe": 5
+   }
+  },
+  "mon-mocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mocassinparis.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "votremocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mocassin-club.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mocassin-paris.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mocassin-avenue.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonmocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "atlantamocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mocassin-avenue.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "le-mocassin-chic.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16337552000478609409/creative/CR18309928002164621313?region=FR",
+    "debut": "2026-01-20",
+    "fin": "2026-10-29",
+    "aff_min": 3000000,
+    "aff_max": 3500000,
+    "annonceur": "AR16337552000478609409",
+    "nom": "Egron Robin"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 593,
+    "titres": [
+     "mocassin homme cuir noir vernis",
+     "mocassin en cuir noir vernis talon",
+     "mocassin homme cuir marron vernis talon",
+     "mocassin en daim beige pour homme",
+     "mocassin daim bleu marine homme",
+     "mocassin daim camel homme chic",
+     "mocassin en daim beige talon pour homme",
+     "mocassin daim homme marron",
+     "mocassin homme daim noir",
+     "mocassin en cuir bleu lacet pour femme",
+     "mocassin lacets femme cuir noir",
+     "mocassin femme cuir souple dore"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : mocassins homme et femme)",
+    "passe": 5
+   }
+  },
+  "mocassinheritage.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02049805380040523777/creative/CR18232852924252291073?region=FR",
+    "debut": "2026-03-20",
+    "fin": "2026-10-29",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "AR02049805380040523777",
+    "nom": "Julien Charretoire"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 118,
+    "titres": [
+     "mocassins homme orthopediques en cuir noir souple",
+     "mocassins en cuir marron homme",
+     "mocassins en cuir vernis noir plateforme pour homme",
+     "mocassins en cuir marron glands pour homme",
+     "mocassins orthopediques femme en cuir noir",
+     "mocassins en cuir noir plateforme pour femme",
+     "mocassins plateforme vernis noir pour femme",
+     "mocassins vernis noir noeud papillon pour femme",
+     "mocassins noirs talon style british pour femme",
+     "mocassins marron pour enfant",
+     "mocassins marron pour bebe fille",
+     "mocassins orthopediques noir pour femme"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : mocassins homme, femme et enfant)",
+    "passe": 5
+   }
+  },
+  "signature-mocassin.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01809392764580790273/creative/CR02917659872168247297?region=FR",
+    "debut": "2026-07-17",
+    "fin": "2026-10-27",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "AR01809392764580790273",
+    "nom": "LDR Ecom Group"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 157,
+    "titres": [
+     "mocassin homme semelle epaisse en suedine",
+     "mocassin compense confort",
+     "mocassin homme en suedine avec lacets",
+     "mocassin habille imprime floral",
+     "mocassin homme classique mors en cuir",
+     "mocassin homme plateau en cuir suede",
+     "mocassin homme picots en cuir tricolore avec lacets",
+     "mocassin homme confort ferme",
+     "mocassin picots en daim",
+     "mocassin daim classique bande",
+     "mocassin homme mors semelle epaisse",
+     "mocassin femme confort en tissu"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : mocassins homme et femme)",
+    "passe": 5
+   }
+  },
+  "laboutiquedumocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "comptoir-du-mocassin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lesmocassinstropeziens.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR07714183819678449665/creative/CR17532404824119705601?region=FR",
+    "debut": "2025-06-01",
+    "fin": "2026-10-29",
+    "aff_min": 300000,
+    "aff_max": 350000,
+    "annonceur": "AR07714183819678449665",
+    "nom": "Regicom SASU"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 16,
+    "titres": [
+     "accessoires mode xsl",
+     "mocassins femme xsl",
+     "mocassins homme xsl",
+     "boutique promotions xsl",
+     "entretien chaussures xsl",
+     "accessoires socquettes invisibles et xsl",
+     "ceintures en cuir xsl",
+     "accessoires cabas tendance xsl",
+     "chaussures mocassins xsl",
+     "destockage homme baskets homme xsl",
+     "magasin mocassins pxl",
+     "actualites magasin de mocassins pxl"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : mocassins homme et femme, quelques accessoires)",
+    "passe": 5
+   }
+  },
+  "fourseasonsinnbottineau.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sosabots.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotmedi.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotawmg.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotexpert.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16698446883906912257/creative/CR11906030196442005505?region=FR",
+    "debut": "2026-04-21",
+    "fin": "2026-10-29",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "AR16698446883906912257",
+    "nom": "Etrias Holding B.V."
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (accueil : sabots médicaux, de jardin et en bois ; plan du site illisible)",
+    "passe": 5
+   }
+  },
+  "saboteur.world": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotmedi.shop": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotminis.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "wasabottle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotageclo.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lepetitsabotier.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01042414281003368449/creative/CR02111984557887586305?region=FR",
+    "debut": "2024-11-22",
+    "fin": "2026-10-29",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR01042414281003368449",
+    "nom": "E-Infinity"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 32,
+    "titres": [
+     "sandale daim double boucle verona",
+     "sabot mocassin napoli",
+     "sabot bostoni confort moelleux",
+     "bottes pluie chelsea impermeables femme",
+     "bottes fourrees plateforme nora",
+     "sabot daim fourre stockholm",
+     "products sandales double bride duosoft",
+     "brosse daim lepetitsabotier",
+     "spray impermeabilisant daim lepetitsabotier 100ml",
+     "products tokio sabots bride maintien",
+     "sabot daim enfant oslo",
+     "chausette lepetitsabotier"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : sabots, quelques sandales et bottes)",
+    "passe": 5
+   }
+  },
+  "hotelcasabotero.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sabotagequant.click": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "peinture-entreprise-sabot.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sandale.co": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "terliksandalet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sandales-lamarine.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "hipposandales-france.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bochausson.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monchausson.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15444780745209413633/creative/CR17481509349992955905?region=FR",
+    "debut": "2026-03-11",
+    "fin": "2026-10-29",
+    "aff_min": 225000,
+    "aff_max": 250000,
+    "annonceur": "AR15444780745209413633",
+    "nom": "JADE FATIMA MELEDJE"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 179,
+    "titres": [
+     "chaussondouxhomme",
+     "chaussoncuirhomme",
+     "chaussons hiver homme",
+     "chaussons mules femme",
+     "chaussons femme et homme",
+     "chaussons coton femme",
+     "chaussonsdouxfemme",
+     "chaussonsfemmehiver",
+     "chaussons thermiques homme",
+     "chaussons hiver",
+     "chaussonsdouxenfant",
+     "chaussons souple enfant"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : chaussons homme, femme et enfant)",
+    "passe": 5
+   }
+  },
+  "chaussonplus.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "petit-chausson.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lachaussonniere.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lecoinduchausson.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04353805307118354433/creative/CR12481287507499024385?region=FR",
+    "debut": "2025-10-04",
+    "fin": "2026-10-28",
+    "aff_min": 1000000,
+    "aff_max": 1250000,
+    "annonceur": "AR04353805307118354433",
+    "nom": "Sacarabany Constantin, Rama"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 201,
+    "titres": [
+     "boutique",
+     "chaussons chaussettes yoga antiderapants",
+     "chausson flash",
+     "pantoufle one piece adulte",
+     "claquettes sport scratch homme",
+     "bottines pantoufles",
+     "chausson sans semelle",
+     "lot de chaussons chaussettes femme",
+     "pantoufle semelle epaisse adulte",
+     "chaussons sabots fourres femme",
+     "chausson anti chute personne agee",
+     "sabots kawaii hello kitty"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : chaussons et pantoufles)",
+    "passe": 5
+   }
+  },
+  "tousenchaussons.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dadouxchaussons.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonduchausson.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09963723947990056961/creative/CR08602724540751020033?region=FR",
+    "debut": "2025-02-08",
+    "fin": "2026-10-29",
+    "aff_min": 1500000,
+    "aff_max": 1750000,
+    "annonceur": "AR09963723947990056961",
+    "nom": "Manon David"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 363,
+    "titres": [
+     "chausson classique hiver femme",
+     "chausson classique homme",
+     "chaussons pour femme fraise",
+     "chausson sandale en velours",
+     "chausson claquette femme",
+     "chaussons sandales ete",
+     "chausson hiver femme lapin",
+     "chausson femme fourres",
+     "chaussons bottes femme",
+     "chausson femme hiver panda",
+     "chaussons fourres pour homme",
+     "chausson smiley femme"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : chaussons homme et femme)",
+    "passe": 5
+   }
+  },
+  "lepaysduchausson.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chausson-univers.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10171459765067055105/creative/CR07135474849564065793?region=FR",
+    "debut": "2026-05-26",
+    "fin": "2026-10-29",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "AR10171459765067055105",
+    "nom": "LLL Assets LTD"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 679,
+    "titres": [
+     "boutique",
+     "chaussette chausson epais carreaux femme",
+     "chausson chaussette molletonnee antiderapante femme",
+     "chaussons fausse peau fourrure homme",
+     "chausson chaussette motif lapin mignon",
+     "chaussons pantoufles fausse fourrure femmes",
+     "chausson chaussette doudou femme",
+     "chaussons classique fausse fourrure homme",
+     "chaussons fausse peau fourrure femmes",
+     "chaussons sandales croisees fausse fourrure femmes",
+     "chausson laine epais chaud femme",
+     "chausson confortable laine tressee"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : chaussons homme et femme)",
+    "passe": 5
+   }
+  },
+  "univers-chaussons.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12666709311615926273/creative/CR10952924700887482369?region=FR",
+    "debut": "2025-12-10",
+    "fin": "2026-10-28",
+    "aff_min": 1750000,
+    "aff_max": 2000000,
+    "annonceur": "AR12666709311615926273",
+    "nom": "Akla TABADI Epse Pardessus"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 971,
+    "titres": [
+     "chausson polair coton oursons",
+     "chaussons femme ballerines chaudes elegantes",
+     "charentaises homme chaudes traditionnelles noirs et bleu",
+     "chaussons originaux homme rigolo cocooning cadeau",
+     "bottine chausson homme cuir souple",
+     "chausson de jazz en cuir",
+     "chaussons cuir homme modernes semelle flexible",
+     "chaussons cuir bout ouvert homme ete",
+     "chaussons cuir bout ouvert homme ete noirs et blancs",
+     "chaussons cuir semelle lisse homme interieur rouges",
+     "chaussons cuir semelle lisse homme interieur bordeaux",
+     "chaussons cuir semelle lisse homme interieur cafes"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : chaussons et charentaises)",
+    "passe": 5
+   }
+  },
+  "boutique-chaussons.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13405568266349314049/creative/CR00037830467080159233?region=FR",
+    "debut": "2025-09-08",
+    "fin": "2026-10-29",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "AR13405568266349314049",
+    "nom": "WoolFit GmbH"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 867,
+    "titres": [
+     "Individueller Geschenkgutschein",
+     "Varomed vital Genua marine",
+     "Varomed vital Genua schwarz",
+     "Varomed vital Genua Winter II bordo",
+     "Varomed vital Genua Winter II marine",
+     "WoolFit Filzpantoffeln Footprint mit Herzen pink",
+     "Varomed Verbandschuhe Genua Colour burgund",
+     "Varomed Verbandschuhe Genua Colour malve",
+     "Varomed Verbandschuhe Genua Colour petrol",
+     "Varomed vital Damen Hausschuhe Genua Colour aquamarin",
+     "Varomed vital Genua bordo",
+     "WoolFit Yeti hohe Filzhausschuhe mit Naturgummisohle dunkelr"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : chaussons en feutre et chaussons médicaux)",
+    "passe": 5
+   }
+  },
+  "latelierduchausson.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "chaussonsesperluette.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lacets.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "laceter.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lacethegame.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "placetochat.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "enlacetech.com.mx": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "gloriapalaceth.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "placethemoment.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cirage.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cciragendaonline.sbs": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "laboutiqueducirage.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "siwakf.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "siwaksmile.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "modernsiwak.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "siwakfindonesia.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bakhoor.ae": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bakhoorstoreincense.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bermudasandsapparel.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "vitalkimonos.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "suavekimonos.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonosugata.info": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "the-kimonoshop.jp": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kruganskimonos.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonosdojo.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "grinta-kimonos.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "vitalkimonos.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "onagakimonos.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonoshonra.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "suertekimonos.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "yukiwa-kimonoshop.jp": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tokyokimonoshoes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonosdragao.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kruganskimonos.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kimonosoudanmadoguchi-matsuya.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "meslacets.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "onigelle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maisonigelle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "secretsdenigelle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ruche-et-nigelle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "huiles-de-nigelle.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "arganway.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "maroc-argan.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16899429053889511425/creative/CR09413273844048723969?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-28",
+    "aff_min": 6000000,
+    "aff_max": 7000000,
+    "annonceur": "AR16899429053889511425",
+    "nom": "LONG Yan"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Maroc Argan",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "gate HALAL : cosmétiques (huile d'argan, crèmes, soins)",
+    "passe": 5
+   }
+  },
+  "garganocpa.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "arganpackage.sa": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "e-caviargan.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "savonyc.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thesavon.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "usavontires.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "perle-savon.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "savonpavers.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "telsavon.com.im": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "meobadminton.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "badmintonbay.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "badmintonmall.in": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pnxbadminton.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "badminton-shop.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00947036577916256257/creative/CR05347362840481103873?region=FR",
+    "debut": "2025-06-25",
+    "fin": "2026-10-29",
+    "aff_min": 400000,
+    "aff_max": 450000,
+    "annonceur": "AR00947036577916256257",
+    "nom": "Racket House ApS"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 931,
+    "titres": [
+     "shop",
+     "rsl cambridge dame jakke sort",
+     "mizuno wave luminous women white glacial patgreen",
+     "asics gel sky elite gs white lagoon",
+     "mizuno wave luminous neon flame black",
+     "mizuno wave mirage neon flame black",
+     "asics blade ff black safety yellow",
+     "asics sky elite ff illusion blue white",
+     "victor vghs hendra setiawan black gold",
+     "victor a970 ace junior black",
+     "victor p9200td black gold",
+     "mizuno wave stealth neo black oyster mp gold"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : raquettes, chaussures et vêtements de badminton)",
+    "passe": 5
+   }
+  },
+  "badmintonoutlet.in": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "badminton-shop.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "nexusbadminton.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "volantbadminton.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "espritbadminton.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11709427029085519873/creative/CR10112648623264104449?region=FR",
+    "debut": "2024-04-03",
+    "fin": "2026-10-28",
+    "aff_min": 1750000,
+    "aff_max": 2000000,
+    "annonceur": "AR11709427029085519873",
+    "nom": "Esprit Badminton"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (nom et annonceur : badminton ; site en 403, catalogue illisible)",
+    "passe": 5
+   }
+  },
+  "badmintontoronto.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "conquestbadminton.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "badmintonwarehouse.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "snowboards.eu": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09812243268958683137/creative/CR07722614273544814593?region=FR",
+    "debut": "2024-11-25",
+    "fin": "2026-10-29",
+    "aff_min": 175000,
+    "aff_max": 200000,
+    "annonceur": "AR09812243268958683137",
+    "nom": "Sideways Europe B.V."
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 3533,
+    "titres": [
+     "holmenkol natural wax fluid ml",
+     "holmenkol natural skiwax stick",
+     "holmenkol natural skiwax paste",
+     "holmenkol natural wax spray",
+     "holmenkol natural wax bar",
+     "holmenkol alphamix yellow liquid",
+     "holmenkol betamix red liquid",
+     "holmenkol ultramix blue liquid",
+     "holmenkol schuss liquid yellow red blue 3x100ml",
+     "holmenkol betamix liquid set",
+     "holmenkol alphamix yellow 150g",
+     "holmenkol betamix red"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : planches, fixations, vêtements de snowboard de grandes marques)",
+    "passe": 5
+   }
+  },
+  "snowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "wiredsnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "snowboardpascher.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01933071390160715777/creative/CR14668481856182157313?region=FR",
+    "debut": "2023-03-05",
+    "fin": "2026-10-29",
+    "aff_min": 500000,
+    "aff_max": 600000,
+    "annonceur": "AR01933071390160715777",
+    "nom": "KOREMI"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 341,
+    "titres": [
+     "fixation rage mp180 pale mixte snowboard",
+     "boots c20 nidus homme snowboard",
+     "protection dorsale komperdell ski snowboard",
+     "textile wash 250ml toko",
+     "crosse de hockey tac",
+     "luge pelle avec poignee hamax",
+     "masque neoprene komperdell ski snowboard",
+     "bonnet khan elementerre",
+     "bonnet commanche elementerre",
+     "bonnet cheyenne elementerre",
+     "bonnet foulard multifonction violet fuse",
+     "bonnet foulard multifonction enfant fuse"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste glisse : snowboards, rollers, trottinettes, ski",
+    "passe": 5
+   }
+  },
+  "snowboard-asylum.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "snowboardingdays.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "westsnowboarding.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "snowboard-zezula.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "signalsnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "clew-snowboarding.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "proteussnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "darksidesnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "snowboardaddiction.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stompede-snowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "undergroundsnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "peopleskateandsnowboard.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitesurf.mu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitesurf313.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tropikitesurf.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "myway-kitesurf.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "yankkitesurf.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "gulfkitesurfing.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitesurfpiraten.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitesurfing-sylt.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "aguavivakitesurf.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitesurfdownwind.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "moulinets-electriques.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tricoleurres.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "leurrepeche.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "peche-leurre-evolution.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvet.co.za": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvetti.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvet.com.sa": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvet.com.ar": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvetbeds.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvetica.co.kr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "smartduvet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "devonduvets.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvetsuisse.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "duvetsungava.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "aduvetaffair.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thedualduvet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "oldeuropeduvet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "biglittleduvet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "southdownduvets.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "laduvetnordique.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cottonduvetcover.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monrechaud.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "petiteboussole.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+    "debut": "2024-11-06",
+    "fin": "2026-10-28",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "AR00346681685594603521",
+    "nom": "PETITE BOUSSOLE"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   }
+  },
+  "thepiolet.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patin.vn": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lapatine.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lopatin.dev": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinete.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinuva.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "unipatins.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "4patinhas.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patins.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinahouse.eu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tupatinete.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tupatineta.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ok-patinage.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04382842670473543681/creative/CR08297774612830224385?region=FR",
+    "debut": "2025-04-26",
+    "fin": "2026-10-29",
+    "aff_min": 600000,
+    "aff_max": 700000,
+    "annonceur": "AR04382842670473543681",
+    "nom": "OK SPORTS OK PATINAGE"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2013,
+    "titres": [
+     "best sellers",
+     "new products",
+     "prices drop",
+     "tape noir mm",
+     "wilson lames majestic",
+     "wilson lames coronation ace",
+     "wilson lames four ace",
+     "wilson lames gold seal",
+     "mk lames professional",
+     "mk lames dance",
+     "paramount lames",
+     "paramount lames dance"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : patins, lames, crosses et protections de hockey)",
+    "passe": 5
+   }
+  },
+  "sweetpatina.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinesperu.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thegioipatin.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "poppyspatina.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patineteplus.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "1pneu.eu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pneus.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15511961721710313473/creative/CR14508916502511484929?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR15511961721710313473",
+    "nom": "ShopForward B.V."
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 54,
+    "titres": [
+     "pneus ete",
+     "pneus hiver",
+     "pneus toutes saisons",
+     "chopper cruiser",
+     "quad tout terrain",
+     "pneus competition",
+     "scooter cyclomoteur",
+     "supersport route",
+     "sport tourisme",
+     "tout terrain offroad suv 4x4",
+     "tout terrain",
+     "pneus autoroute"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : pneus auto et moto)",
+    "passe": 5
+   }
+  },
+  "pneum.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "bonpneu.ma": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pneub2b.eu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pneudeal.gp": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "xlpneus.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mojepneu.eu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pneusgom.gf": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lepommeaudedouche.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradio.re": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradio.eu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradioplaza.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15360311219672055809/creative/CR09548208110032650241?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 8000000,
+    "aff_max": 9000000,
+    "annonceur": "AR15360311219672055809",
+    "nom": "Avison B.V."
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 230,
+    "titres": [
+     "navigation for vw seat skoda carplay android",
+     "car radio navigation for seat ibiza playstore dab wifi 16gb",
+     "universal din navigation playstore dab wifi 16gb",
+     "car radio nav gps for mercedes touchscreen playstore dab wif",
+     "universal dab antenna with usb module",
+     "hd universal reversing camera compact waterproof rca",
+     "mib quadlock new to old connector",
+     "license plate holder with camera nightvision rca universal",
+     "rns fascia panel for vw polo",
+     "antenna amplifier with fakra connector universal",
+     "car radio nav gps for bmw e39 playstore dab wifi 16gb",
+     "car radio gps for opel piano black playstore dab wifi 16gb"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : autoradios GPS par modèle de voiture, caméras de recul)",
+    "passe": 5
+   }
+  },
+  "autoradioplaza.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradios-gps.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10489245065312993281/creative/CR16123993719576723457?region=FR",
+    "debut": "2025-10-10",
+    "fin": "2026-10-29",
+    "aff_min": 5000000,
+    "aff_max": 6000000,
+    "annonceur": "AR10489245065312993281",
+    "nom": "HighTech Privee"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2402,
+    "titres": [
+     "android apple carplay toyota chr de",
+     "ecran tactile carplay et android dodge charger",
+     "navigation gps bmw x1 e84",
+     "navigation gps citroen crosser",
+     "autoradio carplay android hummer h2 de ecran qled gps",
+     "carplay gps peugeot",
+     "carplay gps iveco daily",
+     "carplay gps alfa romeo mito",
+     "carplay gps citroen c3 picasso",
+     "carplay gps hummer h2",
+     "carplay gps opel mokka",
+     "ecran tactile carplay et android auto mazda cx cx"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : écrans CarPlay et Android par modèle de voiture)",
+    "passe": 5
+   }
+  },
+  "code-autoradio.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "goautoradio-gps.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mundoautoradio.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sebastoautoradio.net": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15824447264241221633/creative/CR15003608774080462849?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR15824447264241221633",
+    "nom": "SEBASTO AUTO RADIO"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2731,
+    "titres": [
+     "haut parleur",
+     "gps video",
+     "caisson de basse",
+     "connectiques et supports",
+     "meilleures ventes",
+     "ecran video",
+     "gamme marine",
+     "interface commande volant",
+     "support autoradio",
+     "connecteur autoradio",
+     "support haut parleurs",
+     "connecteur haut parleurs"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : autoradios, haut-parleurs, caissons de basse, supports)",
+    "passe": 5
+   }
+  },
+  "autoradiocanario.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradios-carplay.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradiospecialist.eu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "codeautoradiorenault.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradio-multimedia.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "autoradiomultimedia.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "instantautoradiocodes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "dwt-auvent.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "auventdore.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "arauvent.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "auvent-retractable.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "auvent-marquise-france.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stonesnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pallassnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "strandasnowboards.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "snowboardstomppads.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "kitesurfsudouest.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinsrio.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "riopatins.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinsrye.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinsbrasil.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinsryerj.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "urbanpatins.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "patinsbrasil.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "retroviseurcaravane.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR18428780845440434177/creative/CR08899381900435521537?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 2500000,
+    "aff_max": 3000000,
+    "annonceur": "AR18428780845440434177",
+    "nom": "D-Solution internet & reclamebureau"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "La plus large gamme de miroirs de caravane sur mesure",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (accueil : miroirs de caravane sur mesure ; plan du site illisible)",
+    "passe": 5
+   }
+  },
+  "misterechappement.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17358944649951051777/creative/CR01163795038950391809?region=FR",
+    "debut": "2025-07-28",
+    "fin": "2026-10-28",
+    "aff_min": 1250000,
+    "aff_max": 1500000,
+    "annonceur": "AR17358944649951051777",
+    "nom": "SATISFACTION SAS"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Misterechappement",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (accueil : catalyseurs ; plan du site illisible)",
+    "passe": 5
+   }
+  },
+  "dominator-echappement.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00407716709923815425/creative/CR16206431390575624193?region=FR",
+    "debut": "2025-12-04",
+    "fin": "2026-10-29",
+    "aff_min": 2000000,
+    "aff_max": 2250000,
+    "annonceur": "AR00407716709923815425",
+    "nom": "DOMINATOR GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Échappement de la moto Dominator - fabricant",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (accueil : fabricant d'échappements moto ; plan du site illisible)",
+    "passe": 5
+   }
+  },
+  "echappement-ragazzon.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "grabot.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "therabot.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rabotila.icu": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rabotavdodo.by": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "rabotdbois.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "adolperabot.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mon-verrou.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "coverroute.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "silverroute.top": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "artisanverrou.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "verrouartisan.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "udeliverroute.site": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "leader-extincteur.ma": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "extincteurdesign.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "fireshopextincteur.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "eurofeu-extincteur.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "extincteurs-conseils.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "onduleurs.ma": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "onduleur.shop": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylora.jp": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylopub.fr": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR01603362006570631169/creative/CR12977605510088884225?region=FR",
+    "debut": "2025-03-30",
+    "fin": "2026-10-29",
+    "aff_min": 150000,
+    "aff_max": 175000,
+    "annonceur": "AR01603362006570631169",
+    "nom": "STYLO PUB"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 103,
+    "titres": [
+     "sty maxs",
+     "sty gladiator",
+     "sty maxco",
+     "sty winnercl",
+     "sty doppioct",
+     "sty doppiosa",
+     "sty metal2",
+     "sty joa",
+     "sty a302",
+     "sty b1c1f",
+     "sty a125",
+     "sty sonis"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "B2B : stylos publicitaires pour entreprises",
+    "passe": 5
+   }
+  },
+  "stylox.co.in": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylohome.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "revestylo.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylostech.mx": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monstylo3d.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylowy-dom.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylo-france.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "glober.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globe.co.il": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globenir.ae": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globe.com.ph": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globeius.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globebag.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globecuves.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "barsglobes-et-mappemondes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "thebaklavabox.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "seyyarlavabom.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lavaboardgames.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ponttolavabo.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "perabotsekolah.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylosophy.shop": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylosenligne.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05946260879895953409/creative/CR09641881930873962497?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 8000000,
+    "aff_max": 9000000,
+    "annonceur": "AR05946260879895953409",
+    "nom": "ALPHA CONCEPT PLUS"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1131,
+    "titres": [
+     "fisher stylo pocket navette",
+     "recharge bille noire moyenne swiss type parker generique",
+     "cartouches bleues effacables standards pelikan boite de",
+     "recharge sheaffer roller bleue",
+     "stylo roller swift finition palladium lamy",
+     "stylo roller lamy swift finition laque noire mate",
+     "stylo bille multifonction couleurs lamy multi system noir ma",
+     "stylo lamy multi fonctions cp1 tri pen acier mat bille noire",
+     "recharge roller bleue p8127 p8126 schmidt",
+     "recharge roller m66 bleue effacable moyenne pour roller sans",
+     "recharge roller m66 noire moyenne sans capuchon lamy",
+     "recharge geante m16 bleue lamy epaisseur moyenne pour stylo "
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : stylos et recharges de grandes marques)",
+    "passe": 5
+   }
+  },
+  "artstylosbois.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylosbones.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylos-cross-syll.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "stylos-declinaisons.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06854845629223403521/creative/CR12278009024661684225?region=FR",
+    "debut": "2023-10-25",
+    "fin": "2026-10-29",
+    "aff_min": 700000,
+    "aff_max": 800000,
+    "annonceur": "AR06854845629223403521",
+    "nom": "TECOUERES BENJAMIN"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 111,
+    "titres": [
+     "stylo bois personnalisable chene sud fabrique main france ca",
+     "stylo bois personnalisable ebene macassar fabrique main fran",
+     "stylo bois personnalisable noyer hautes pyrenees fabrique ma",
+     "stylo bois personnalisable olivier italie fabrique main fran",
+     "stylo bois personnalisable padouk rouge afrique fabrique mai",
+     "stylo roller premium bois olivier italie fabrique main franc",
+     "stylo roller premium bois chene sud fabrique main france cad",
+     "stylo roller premium bois ebene macassar fabrique main franc",
+     "stylo roller premium bois noyer hautes pyrenees fabrique mai",
+     "stylo roller premium bois padouk rouge afrique fabrique main",
+     "stylo plume premium bois noyer hautes pyrenees fabrique main",
+     "stylo plume premium bois chene sud francais fabrique main fr"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : stylos en bois personnalisables)",
+    "passe": 5
+   }
+  },
+  "swglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globesailor.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "movaglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globestore.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "1worldglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "movaglobes.store": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "shoptheglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "theglobesailor.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "yourglobestore.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ultimateglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "coolsnowglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "lamppostglobes.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globesquadindia.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "alfibraglobeshop.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "globestocksafety.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "faiencerie-figueres.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mamosaique.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "getmosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cotemosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03057227574640902145/creative/CR01559217748586790913?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-10-29",
+    "aff_min": 3500000,
+    "aff_max": 4000000,
+    "annonceur": "AR03057227574640902145",
+    "nom": "Côté Mosaïque SARL"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1299,
+    "titres": [
+     "support bois bougeoir coeur decorer mosaique",
+     "mosaique emaux briare aster ag34 bleu azur",
+     "emaux de briare bahamas ag75 bleu turquoise",
+     "emaux de briare bahia ag73 vert amande",
+     "emaux de briare buis ag31 vert sapin",
+     "emaux de briare californie ag17 bleu vert eau",
+     "mosaique emaux briare camel ag13 jaune paille",
+     "emaux de briare camelia ag71 rose layette",
+     "mosaique emaux briare caraibes ag6 bleu fonce",
+     "emaux de briare clairiere ag21 vert printemps",
+     "mosaique emaux briare coriandre ag35 caramel",
+     "mosaique emaux briare danube ag33 bleu nuit"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : émaux de Briare et supports à décorer)",
+    "passe": 5
+   }
+  },
+  "opusmosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tablemosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mosaique-photo.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14615340019670319105/creative/CR01336916580717559809?region=FR",
+    "debut": "2025-05-14",
+    "fin": "2026-10-29",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "AR14615340019670319105",
+    "nom": "XXLPIX GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 25,
+    "titres": [
+     "poster photo mosaique",
+     "montage photo mosaique",
+     "application mosaique photo",
+     "mosaique photo",
+     "toile mosaique",
+     "creer mosaique",
+     "protection des donnees",
+     "cheque cadeau",
+     "voici une photo mosaique",
+     "mosaique plexiglas",
+     "image mosaique",
+     "mosaique photo en ligne"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "service : impression de photos en mosaïque",
+    "passe": 5
+   }
+  },
+  "universmosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "concept-mosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11173607078402981889/creative/CR04360324981574336513?region=FR",
+    "debut": "2024-07-16",
+    "fin": "2026-10-28",
+    "aff_min": 3500000,
+    "aff_max": 4000000,
+    "annonceur": "AR11173607078402981889",
+    "nom": "CONCEPT MOSAIQUE"
+   },
+   "rendu": "2026-10-30",
+   "passe": 5,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 3549,
+    "titres": [
+     "meilleures ventes",
+     "emaux de verre onix",
+     "peigne 35mm",
+     "cermijoint hrc blanc pot de kg",
+     "colle litoelastic evo pour revetement polyester",
+     "disque diamant special mosaiques",
+     "emaux de verre 25002c",
+     "emaux de verre 25007c",
+     "emaux de verre 2502a",
+     "emaux de verre 2508a",
+     "emaux de verre 2514b",
+     "emaux de verre 2516b"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "petit site de niche (catalogue : émaux de verre, colles et outils de pose)",
+    "passe": 5
+   }
+  },
+  "mosaiquecarrelage.fr": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mosaiquejogos.com.br": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mosaiquedepiscine.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "tablejardinmosaique.com": {
+   "verifie": "2026-10-30",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
   }
  },
  "annonceurs": {
@@ -61949,6 +67882,610 @@
   "AR09722541536951926785": {
    "vu": "2026-10-28",
    "domaine": null
+  },
+  "AR10859482172624994305": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13999846604580847617": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03304845805193527297": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14465065041038147585": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05036431964442198017": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08387694065319149569": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16869791769502416897": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR00554199902448517121": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR07238258699767119873": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14697978660778934273": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR17429749487928082433": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14764957438809473025": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15537136758415163393": {
+   "vu": "2026-10-29",
+   "domaine": "manelli.fr"
+  },
+  "AR12568073558007218177": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15348104321321402369": {
+   "vu": "2026-10-29",
+   "domaine": "vetsecurite.com"
+  },
+  "AR01172963445507620865": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR00381166648029085697": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05713345473448771585": {
+   "vu": "2026-10-29",
+   "domaine": "guardindustrie.com"
+  },
+  "AR04642468770592325633": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13488328162974629889": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05821312223896666113": {
+   "vu": "2026-10-29",
+   "domaine": "kanirope.fr"
+  },
+  "AR03322420983167451137": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15914618857080225793": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR11915570718965760001": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09124283293045358593": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR01842556706744172545": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR11894179041642545153": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14372741145597837313": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14386811784877047809": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04606022915069050881": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10930068413946527745": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR06339811327388680193": {
+   "vu": "2026-10-29",
+   "domaine": "toutembal.fr"
+  },
+  "AR10814752261490606081": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14922215055012397057": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16660497892909252609": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09617662335413911553": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03187914650545029121": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR12005541625162891265": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08930305501757964289": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04810846263283023873": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR17699603176488960001": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03413725562609336321": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10146928269081968641": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR17952733018313457665": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10483286055887831041": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09498677378944073729": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13153790626258485249": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR06657444448353386497": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15712734125490176001": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR01919067700831715329": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16049213133453000705": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10124212101154078721": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03858554913139195905": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15952068669798875137": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16085237532425453569": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16467017690762969089": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03007366955704254465": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR06525275986689261569": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09956538794121363457": {
+   "vu": "2026-10-29",
+   "domaine": "misterpro.com"
+  },
+  "AR09548717046477357057": {
+   "vu": "2026-10-29",
+   "domaine": "officeeasy.fr"
+  },
+  "AR10846570401421590529": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR02268819119811854337": {
+   "vu": "2026-10-29",
+   "domaine": "manieredevoir.com"
+  },
+  "AR02828356635817148417": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16718494829171965953": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10559268562839535617": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR11724788477835870209": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR06830814668726992897": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR02353245910424616961": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13115015343682617345": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09003642746941997057": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR07100650009187581953": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR02458872144214360065": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08488791685591990273": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05254923693888372737": {
+   "vu": "2026-10-29",
+   "domaine": "casaomnia.it"
+  },
+  "AR11920289341835837441": {
+   "vu": "2026-10-29",
+   "domaine": "iherb.com"
+  },
+  "AR05021936106220814337": {
+   "vu": "2026-10-29",
+   "domaine": "planetediscount.fr"
+  },
+  "AR07078780155975434241": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR11633948270258028545": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14594572993800699905": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13462003123006472193": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR06849163318771318785": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04807332361559605249": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10695946619905376257": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04367884364533465089": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR16573974230543106049": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14221736366122729473": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR00007147650214264833": {
+   "vu": "2026-10-29",
+   "domaine": "guerlain.com"
+  },
+  "AR17218232656521592833": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04598465559334486017": {
+   "vu": "2026-10-29",
+   "domaine": "ambientedirect.com"
+  },
+  "AR01768489755206483969": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15427233149515464705": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR17127239625417424897": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04791876526607958017": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13754655786464706561": {
+   "vu": "2026-10-29",
+   "domaine": "raja.fr"
+  },
+  "AR02346058746511228929": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR01672910583793451009": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03504707469748207617": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR07102474098978062337": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10912456436692811777": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR12350742028076711937": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05351798390646636545": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13721925386890117121": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14140135578091388929": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08050871047655784449": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05160947258241318913": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15487359101066805249": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14948028014619787265": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09932607339427266561": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04089615632448880641": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08978728157053976577": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR06376171764602372097": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR12509636198618103809": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15374405738969432065": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR00399048641286766593": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03602185102605418497": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR13187750889718284289": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05690304932410818561": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03897908839478984705": {
+   "vu": "2026-10-29",
+   "domaine": "joinsezame.com"
+  },
+  "AR01444306379618648065": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04152227889028268033": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR07441593034359177217": {
+   "vu": "2026-10-29",
+   "domaine": "aircco.fr"
+  },
+  "AR05153419795479134209": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10888846898387484673": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05275776266916593665": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09572083867590852609": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08906118814337335297": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR08900231685484838913": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR09078780966402523137": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10386274633140666369": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR01687884832652132353": {
+   "vu": "2026-10-29",
+   "domaine": "laudate.fr"
+  },
+  "AR14071208413916823553": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03547460742443696129": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05750485945442893825": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR15934264140571344897": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR00498473955913367553": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05897016829284450305": {
+   "vu": "2026-10-29",
+   "domaine": "aureliacar.com"
+  },
+  "AR04193953324510216193": {
+   "vu": "2026-10-29",
+   "domaine": "skatedeluxe.com"
+  },
+  "AR04195713625446416385": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR05637448247367696385": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR04540890706687819777": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR14998238621851451393": {
+   "vu": "2026-10-29",
+   "domaine": "deniseroobol.com"
+  },
+  "AR05301069707279859713": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR00409386180891639809": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR02959952715779670017": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR03117284995694067713": {
+   "vu": "2026-10-29",
+   "domaine": "rustica.fr"
+  },
+  "AR13145588741961678849": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR10364036529432559617": {
+   "vu": "2026-10-29",
+   "domaine": "aeyde.com"
+  },
+  "AR02098703539755810817": {
+   "vu": "2026-10-29",
+   "domaine": "izipizi.com"
+  },
+  "AR05838547755856822273": {
+   "vu": "2026-10-29",
+   "domaine": "otrium.fr"
+  },
+  "AR03046213491787563009": {
+   "vu": "2026-10-29",
+   "domaine": null
+  },
+  "AR11538165964071763969": {
+   "vu": "2026-10-29",
+   "domaine": null
   }
  },
  "mots": {
@@ -62708,10 +69245,60 @@
   146,
   147,
   148,
-  149
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
  ],
  "niches_exclues": [],
- "derniere_passe": 4,
+ "derniere_passe": 5,
  "a_controler": [],
  "tri": {
   "muziparquet.com": "gardé",
@@ -68869,7 +75456,1257 @@
   "wounddressing.in": "écarté",
   "yokoi-beret.jp": "gardé",
   "zealpadel.cl": "gardé",
-  "zolotoy-ruchey.by": "gardé"
+  "zolotoy-ruchey.by": "gardé",
+  "montajine.fr": "gardé",
+  "tajinebanane.fr": "écarté",
+  "tajineottawa.com": "écarté",
+  "tajinexpress.com": "gardé",
+  "tajinehouserestaurant.com": "écarté",
+  "samovartea.com": "gardé",
+  "lepoivrier.mu": "gardé",
+  "lebrun-couverts.fr": "gardé",
+  "couvertsdetoiles.com": "gardé",
+  "lesciseauxmagiques.fr": "écarté",
+  "myciseauxcoiffure.com": "gardé",
+  "mysterefeuilleciseaux.com": "gardé",
+  "laiguiseur.com": "gardé",
+  "torchonwaterproofing.co.za": "écarté",
+  "girouette.fr": "gardé",
+  "lesgirouettes.fr": "écarté",
+  "galeto.com": "gardé",
+  "legalet.fr": "écarté",
+  "galetti.ae": "écarté",
+  "galeton.com": "écarté",
+  "galeticia.fr": "écarté",
+  "legalett.com": "gardé",
+  "galetti.co.za": "écarté",
+  "galeticia.com": "gardé",
+  "galetoyota.com": "écarté",
+  "galetos.com.br": "écarté",
+  "legalethics.in": "écarté",
+  "galettecafe.fr": "écarté",
+  "legaletica.com": "écarté",
+  "lazagaleta.com": "écarté",
+  "galet-plage.com": "écarté",
+  "maison-galet.fr": "écarté",
+  "galettos.com.br": "écarté",
+  "galethandpan.com": "gardé",
+  "dogaletkasap.com": "écarté",
+  "galetodeouro.shop": "écarté",
+  "petitegalette.com": "gardé",
+  "galetobrasile.com": "écarté",
+  "bargaletim.com.br": "écarté",
+  "campinglesgalets.fr": "écarté",
+  "galetoitalia.com.br": "écarté",
+  "grelhagaleteria.com": "écarté",
+  "lesgaletsrouges.com": "écarté",
+  "galettes-penven.com": "gardé",
+  "psicologaletycia.com": "écarté",
+  "lagaletapercussio.com": "écarté",
+  "galetocuiabano.com.br": "écarté",
+  "studiolegaletesco.com": "écarté",
+  "angelicagaleti.com.br": "écarté",
+  "nightingaletherapy.com": "écarté",
+  "tarologaleticia.com.br": "gardé",
+  "festivaldelagalette.com": "écarté",
+  "studiolegaletorino.info": "écarté",
+  "nscarmenportugalete.com": "écarté",
+  "dallem.com": "écarté",
+  "ancdalle.fr": "gardé",
+  "dalletek.co": "écarté",
+  "gladalle.re": "écarté",
+  "dalleih.com": "gardé",
+  "vidalles.com": "gardé",
+  "verdallee.fr": "gardé",
+  "dallecom.com": "écarté",
+  "dallespvc.fr": "écarté",
+  "sondalle.care": "écarté",
+  "ninadalle.com": "écarté",
+  "g-ladalle.com": "écarté",
+  "dalleva.com.ar": "gardé",
+  "dallenogare.bz": "écarté",
+  "dallepezze.com": "écarté",
+  "foodallergy.org": "écarté",
+  "drchadallen.com": "gardé",
+  "lavidallena.org": "écarté",
+  "craigdallen.com": "écarté",
+  "mazdalleida.com": "écarté",
+  "modallergen.com": "gardé",
+  "thedallesinn.com": "écarté",
+  "heywardallen.com": "gardé",
+  "ohdallentown.com": "écarté",
+  "garage-dalle.com": "écarté",
+  "dalle-express.fr": "gardé",
+  "modallevo.com.br": "écarté",
+  "entandallergy.com": "gardé",
+  "allenandallen.com": "écarté",
+  "dallepizza.com.br": "écarté",
+  "randalleonard.com": "écarté",
+  "maviedallergik.fr": "écarté",
+  "dallengeng.com.br": "gardé",
+  "tombsandallen.com": "écarté",
+  "dallemolle.com.br": "gardé",
+  "clic-and-dalle.fr": "gardé",
+  "isabelledalle.com": "gardé",
+  "lafoodallergy.com": "écarté",
+  "tronconneuses-est.fr": "écarté",
+  "chaine-tronconneuse.com": "gardé",
+  "boutique-tronconneuse.fr": "gardé",
+  "moustache-et-tronconneuse.com": "écarté",
+  "ma-fendeuse.net": "gardé",
+  "fendeuseagricole-moderne.fr": "écarté",
+  "broyeursani.fr": "gardé",
+  "monbroyeur.com": "gardé",
+  "broyeur-vert.fr": "gardé",
+  "lecamionbroyeur.fr": "écarté",
+  "expert-sanibroyeur.fr": "gardé",
+  "lebroyeurdecouleurs.fr": "gardé",
+  "eaurel-broyeur-pompe.com": "gardé",
+  "mybambou.com": "gardé",
+  "monbambou.fr": "gardé",
+  "lebambouh.fr": "écarté",
+  "bambouland.fr": "gardé",
+  "badabambou.fr": "gardé",
+  "bambounoir.com": "gardé",
+  "espritbambou.fr": "gardé",
+  "petitbambou.com": "écarté",
+  "ruedubambou.com": "gardé",
+  "bamboucanoe.com": "écarté",
+  "krambamboul.com": "écarté",
+  "bamboubeaute.com": "écarté",
+  "bambouresort.com": "écarté",
+  "bamboumassage.com": "écarté",
+  "bambouprovence.fr": "gardé",
+  "parcauxbambous.com": "écarté",
+  "le-bambou-vert.com": "gardé",
+  "bambou-ecopack.com": "gardé",
+  "comptoirdubambou.com": "gardé",
+  "entreprise-bambou.fr": "écarté",
+  "villa-bambou-rayol.fr": "gardé",
+  "bambouseraiedeparis.fr": "gardé",
+  "bamboujaunemassage.com": "écarté",
+  "lorchidee.fr": "gardé",
+  "lorchidee31.fr": "écarté",
+  "lorchidee64.fr": "écarté",
+  "orchideeart.com": "gardé",
+  "enricoorchidee.com": "gardé",
+  "orchideesmassage.fr": "écarté",
+  "lorchideedeparis.fr": "gardé",
+  "orchideeproprete.fr": "écarté",
+  "gitelesorchidees.com": "écarté",
+  "orchideenettunia.com": "gardé",
+  "lorchideecosmique.com": "écarté",
+  "garderieorchidees.com": "écarté",
+  "lesorchideesrouges.org": "écarté",
+  "institut-lorchidee.com": "gardé",
+  "orchidee-consulting.com": "écarté",
+  "restaurant-lorchidee.fr": "écarté",
+  "hotelorchidee-paris.com": "écarté",
+  "orchidee-funeraire-06.fr": "écarté",
+  "laboratoire-lesorchidees.ma": "écarté",
+  "villas-orchidees-nosybe.com": "écarté",
+  "briquesetgalets-lezat.fr": "écarté",
+  "campinglesgaletsdelamolliere.com": "écarté",
+  "est-dalles.fr": "gardé",
+  "thedalles.org": "gardé",
+  "bruchunddalles.com": "écarté",
+  "dalles-valisol.com": "gardé",
+  "dallesdulac-lpa.fr": "écarté",
+  "moodallestimenti.eu": "écarté",
+  "dallescaoutchouc.com": "gardé",
+  "dalalu-dallesdulac.fr": "écarté",
+  "dalles-alveolaires.com": "écarté",
+  "dalles-de-protection.fr": "gardé",
+  "thedallesmoldremoval.com": "écarté",
+  "pineridgedentalthedalles.com": "écarté",
+  "underrinerfordofthedalles.com": "gardé",
+  "underrinernissanofthedalles.com": "gardé",
+  "jamesdallesandroinsuranceagency.com": "gardé",
+  "lavandes.fr": "écarté",
+  "lavandery.co": "écarté",
+  "balavander.com": "écarté",
+  "lavande-pt.com": "écarté",
+  "portlavande.com": "écarté",
+  "bleulavande.com": "écarté",
+  "uplavanderia.com": "écarté",
+  "txlavanderia.com": "écarté",
+  "nglavanderias.com": "écarté",
+  "malaodlavande.com": "écarté",
+  "lavanderiacil.com": "écarté",
+  "uselavanderia.com": "écarté",
+  "lavanderiaaki.com": "écarté",
+  "byb-lavanderia.com": "gardé",
+  "lavanderia1.com.br": "écarté",
+  "milalavanderia.com": "écarté",
+  "lavanderiafast.com": "écarté",
+  "lavanderialave.com": "écarté",
+  "maslavanderias.com": "écarté",
+  "lavandeciftlik.com": "écarté",
+  "freshlavanderia.com": "écarté",
+  "lavanderiaflora.com": "écarté",
+  "lavanderiaideal.com": "écarté",
+  "alvaslavanderia.com": "écarté",
+  "oasislavanderia.com": "écarté",
+  "a7lavanderia.com.br": "écarté",
+  "nichimlavanderia.mx": "écarté",
+  "mklavanderia.com.br": "écarté",
+  "lavaylavanderia.com": "écarté",
+  "voyages-lavande.com": "écarté",
+  "lavanderablanca.com": "écarté",
+  "jclavanderia.com.br": "écarté",
+  "bulbes.net": "gardé",
+  "istanbulbez.com": "écarté",
+  "istanbulbebek.com": "écarté",
+  "crossbulbedge.shop": "écarté",
+  "bulbeenergia.com.br": "gardé",
+  "lightbulbedtech.com": "écarté",
+  "lesbulbesafleurs.com": "gardé",
+  "ventebulbesafran.com": "gardé",
+  "istanbulbezcanta.com": "gardé",
+  "istanbulberatesti.com": "écarté",
+  "istanbulberftaksi.com": "écarté",
+  "istanbulbetonsilim.com": "écarté",
+  "istanbulbeachhotel.com": "écarté",
+  "istanbulbetonsilimi.com": "écarté",
+  "istanbulbestmassage.com": "écarté",
+  "istanbulbeyincerrahi.com": "écarté",
+  "istanbulbeyazesyaalim.com": "écarté",
+  "istanbulbestcitytours.com": "gardé",
+  "istanbulbeyazesyaservis.com": "écarté",
+  "bulbesdesafrancrocussativus.com": "gardé",
+  "istanbulbeyazesyateknikservisi.com": "gardé",
+  "istanbulbeylikduzutemizliksirketi.com": "écarté",
+  "terreaudition.fr": "écarté",
+  "terreauflorebleue.fr": "gardé",
+  "lesateliersterreaux.fr": "écarté",
+  "boutique-terreau-plus.com": "écarté",
+  "hotel-lyon-grandhoteldesterreaux.fr": "écarté",
+  "tonnerredengrais.com": "gardé",
+  "sellero.eu": "gardé",
+  "coselle.eu": "écarté",
+  "oiselle.com": "écarté",
+  "beseller.by": "écarté",
+  "selletx.com": "écarté",
+  "oaselle.com": "écarté",
+  "caselle.com": "écarté",
+  "sellero.org": "écarté",
+  "sellego.com": "écarté",
+  "sellezo.com": "écarté",
+  "seller.work": "écarté",
+  "yeselle.com": "écarté",
+  "selleism.fr": "gardé",
+  "upseller.com": "écarté",
+  "caselles.com": "gardé",
+  "vesselle.com": "écarté",
+  "rbroselle.co": "gardé",
+  "tesselle.com": "gardé",
+  "casellea.com": "écarté",
+  "euroselle.com": "gardé",
+  "bigseller.com": "écarté",
+  "jumpseller.mx": "écarté",
+  "modaselle.com": "écarté",
+  "selleck.co.jp": "écarté",
+  "selletodo.com": "gardé",
+  "tseller.co.za": "écarté",
+  "selleramp.com": "écarté",
+  "tpmoselle.com": "écarté",
+  "sellermate.ai": "écarté",
+  "jumpseller.cl": "écarté",
+  "caraselle.com": "gardé",
+  "policolor.md": "écarté",
+  "licoli-lp.com": "écarté",
+  "colicolin.com": "écarté",
+  "silicol.co.za": "écarté",
+  "legalicol.com": "écarté",
+  "applicolor.fr": "écarté",
+  "basilicolv.com": "écarté",
+  "holicolour.com": "écarté",
+  "duplicolor.com": "écarté",
+  "policolchoes.com": "gardé",
+  "rosidelicoli.com": "écarté",
+  "jolicolor.com.br": "écarté",
+  "calicolombian.com": "écarté",
+  "amplicolor.com.br": "gardé",
+  "mulicollection.com": "écarté",
+  "delicollective.com": "gardé",
+  "farinapellicole.com": "écarté",
+  "policolchoes.com.br": "gardé",
+  "hazlicollection.com": "écarté",
+  "costarellicolors.com": "écarté",
+  "monopropilenglicol.mx": "gardé",
+  "cinellicolombini.shop": "écarté",
+  "pellicolepervetri.net": "gardé",
+  "propilenglicol.com.mx": "gardé",
+  "pellicolepervetri.org": "gardé",
+  "gemellicollections.com": "écarté",
+  "fratellicolombosrl.com": "écarté",
+  "ravellicolchoes.com.br": "écarté",
+  "etrier.eu": "écarté",
+  "etrier.fr": "écarté",
+  "fenetrier-rcm.fr": "écarté",
+  "vmafenetrier.com": "gardé",
+  "nasvetrierte.pro": "écarté",
+  "afrodancetrier.com": "écarté",
+  "etriersdelaplage.fr": "écarté",
+  "fenetrier-atout-fermeture.fr": "écarté",
+  "la-friandise-bio.fr": "gardé",
+  "friandises-chien.com": "gardé",
+  "tricycle.sa": "gardé",
+  "tricycle.org": "écarté",
+  "buytricycle.com": "gardé",
+  "toptricycle.com": "gardé",
+  "tricycles-zs.com": "gardé",
+  "boyetricycle.com": "gardé",
+  "cnhntricycle.com": "gardé",
+  "electricycle.store": "gardé",
+  "jorviktricycles.com": "gardé",
+  "zlcargotricycles.com": "gardé",
+  "letricycle-adulte.fr": "gardé",
+  "tricycleconversionkit.com": "gardé",
+  "babyphone.fr": "écarté",
+  "monbabyphone.fr": "gardé",
+  "babyphone-akku.shop": "gardé",
+  "batterie-babyphone.fr": "gardé",
+  "landauer.com": "écarté",
+  "landauuk.com": "écarté",
+  "landauai.com": "écarté",
+  "landauinc.com": "écarté",
+  "landau.com.ar": "gardé",
+  "inlandauto.com": "écarté",
+  "joellandau.com": "écarté",
+  "waylandauto.net": "gardé",
+  "landaumusic.com": "écarté",
+  "kevinlandau.com": "écarté",
+  "hartlandauto.com": "écarté",
+  "islandautoac.com": "gardé",
+  "zotz-landau.audi": "gardé",
+  "landauschool.com": "écarté",
+  "clevelandaudi.com": "écarté",
+  "jilllandaulaw.com": "écarté",
+  "julialandauer.com": "écarté",
+  "campus-landau.com": "écarté",
+  "marshlandauto.com": "écarté",
+  "toolslandauto.com": "gardé",
+  "ammerlandauto.com": "écarté",
+  "landaugoodman.com": "écarté",
+  "delandautofix.com": "écarté",
+  "mymarylandauto.com": "écarté",
+  "landautocenter.com": "écarté",
+  "erlandautobody.com": "écarté",
+  "copelandaustin.com": "écarté",
+  "newhollandauto.com": "gardé",
+  "pineislandauto.com": "gardé",
+  "islandautocare.org": "écarté",
+  "nalandauniv.edu.in": "écarté",
+  "adriennelandau.com": "écarté",
+  "thelandaugroup.com": "écarté",
+  "ashlandauction.com": "écarté",
+  "celinecouffin-osteo.fr": "écarté",
+  "vblayetteetcie.fr": "gardé",
+  "bellalayette.com.br": "gardé",
+  "moonlightlayette.com": "gardé",
+  "lamanufacturedelayette.fr": "gardé",
+  "blondeetbruneenlayette.com": "gardé",
+  "dinettes.fr": "gardé",
+  "jhdinettesnj.com": "gardé",
+  "midinette.online": "gardé",
+  "dinetteonline.com": "gardé",
+  "sunnysdinette.com": "écarté",
+  "afgjardinette.com.br": "écarté",
+  "ladinettedumoulin.fr": "écarté",
+  "dinettesunlimited.com": "écarté",
+  "hamptonhomedinettes.com": "écarté",
+  "castoolsbarsdinettes.com": "écarté",
+  "chemises.fr": "gardé",
+  "chemise.co.il": "écarté",
+  "chemiseed.com": "gardé",
+  "chemiseimola.com": "écarté",
+  "chemisette.com.mx": "gardé",
+  "madamechemise.com": "écarté",
+  "artdelachemise.com": "gardé",
+  "chemises-exquises.fr": "gardé",
+  "pierrechemise.com.br": "gardé",
+  "mesjolieschemises.com": "écarté",
+  "chemisettedemexico.com": "écarté",
+  "compagnie-chemiseurs.com": "écarté",
+  "lemasdeslavandes.fr": "écarté",
+  "le-clos-des-lavandes.com": "écarté",
+  "sellesmp.com": "écarté",
+  "sellestic.com": "gardé",
+  "sellescala.com": "écarté",
+  "rosellespas.in": "écarté",
+  "lessenselles.com": "écarté",
+  "gysellesouza.com": "écarté",
+  "sellesanmarco.com": "écarté",
+  "citroen-selles.fr": "écarté",
+  "casellestudio.com": "gardé",
+  "novusellesalon.com": "écarté",
+  "lesdemoiselles.tel": "écarté",
+  "gisellesagging.com": "écarté",
+  "loisellesports.com": "écarté",
+  "chrisellestudio.com": "écarté",
+  "gisellesauer.com.br": "écarté",
+  "desviesetdeselles.com": "écarté",
+  "gisellespiritueel.com": "écarté",
+  "abrasellesterj.com.br": "écarté",
+  "arte-marbre-selles.fr": "écarté",
+  "portesuniverselles.com": "écarté",
+  "hartsellestowandgo.com": "écarté",
+  "mesdemoisellesparis.com": "écarté",
+  "gisellesoarespsi.com.br": "écarté",
+  "desellesetdesracines.fr": "écarté",
+  "coaching-ana-selles.com": "écarté",
+  "mademoiselleshoeshoe.com": "écarté",
+  "balancesuniverselles.com": "gardé",
+  "jackrussellestates.co.za": "écarté",
+  "cellierdesdemoiselles.com": "écarté",
+  "clinicasbeatrizselles.com": "écarté",
+  "lesdemoisellesdemadame.fr": "écarté",
+  "sellescarrosserie-nice.com": "écarté",
+  "mademoisellesaopedro.com.br": "écarté",
+  "lesdemoisellesdulissage.com": "écarté",
+  "lesdemoisellesjacquanes.com": "écarté",
+  "camping-demoiselles-plage.fr": "écarté",
+  "controle-technique-linselles.com": "gardé",
+  "groupelecarre-selles-sur-cher.fr": "écarté",
+  "groupelecarre-selles-sur-cher-lpa.fr": "écarté",
+  "groupelecarre-selles-sur-cher-lpe.fr": "écarté",
+  "manteaux.com": "gardé",
+  "petitmanteau.com": "gardé",
+  "portes-manteaux.com": "gardé",
+  "mon-porte-manteau.fr": "gardé",
+  "le-porte-manteau.com": "gardé",
+  "latelierdumanteau.com": "gardé",
+  "les-porte-manteaux.com": "gardé",
+  "diamanteautoescola.com": "écarté",
+  "porte-manteau-design.fr": "gardé",
+  "performanteautodetail.com": "écarté",
+  "univers-porte-manteau.com": "écarté",
+  "anne-manteau-dieteticienne.fr": "écarté",
+  "parka.app": "écarté",
+  "parkapp.com": "écarté",
+  "parkan.info": "gardé",
+  "parkade.com": "écarté",
+  "parkalot.io": "écarté",
+  "sparkasse.mk": "écarté",
+  "sparkasse.ba": "écarté",
+  "parkatoy.com": "écarté",
+  "parkable.com": "écarté",
+  "parkatanc.com": "écarté",
+  "parkavepd.com": "écarté",
+  "parkavebmw.com": "gardé",
+  "parkat33rd.com": "écarté",
+  "parkavenue.org": "écarté",
+  "sparkag.com.br": "écarté",
+  "parkavendo.com": "gardé",
+  "parkand3rd.com": "écarté",
+  "parkaround.com": "écarté",
+  "sparkanauts.com": "écarté",
+  "washparkart.com": "gardé",
+  "parkandford.com": "écarté",
+  "parkatsiena.com": "écarté",
+  "bermuda.com": "écarté",
+  "kwbermuda.com": "écarté",
+  "bermudabkk.com": "gardé",
+  "bermudagolf.bm": "écarté",
+  "escbermuda.com": "gardé",
+  "bermudacim.com": "gardé",
+  "bermudagas.com": "gardé",
+  "lilibermuda.com": "écarté",
+  "tabsbermuda.com": "gardé",
+  "gotobermuda.com": "écarté",
+  "sailbermuda.com": "écarté",
+  "littbermuda.com": "écarté",
+  "ridebermuda.com": "écarté",
+  "telebermuda.com": "écarté",
+  "flybermudair.com": "écarté",
+  "azurabermuda.com": "écarté",
+  "bermudakings.com": "écarté",
+  "bermudaclubs.com": "écarté",
+  "bermudacoders.bm": "écarté",
+  "bermudasands.com": "écarté",
+  "scarsbermuda.com": "écarté",
+  "umamibermuda.com": "gardé",
+  "bermudamotors.bm": "écarté",
+  "bermudarentals.bm": "écarté",
+  "bermudacruise.com": "écarté",
+  "bermudarealty.com": "écarté",
+  "sonivabermuda.com": "gardé",
+  "rubis-bermuda.com": "écarté",
+  "ecopestbermuda.com": "écarté",
+  "hartleybermuda.com": "écarté",
+  "bermudavillage.net": "écarté",
+  "bermudarentals.com": "écarté",
+  "bermudaendtoend.bm": "écarté",
+  "lesliesbermuda.com": "écarté",
+  "travelerbermuda.com": "écarté",
+  "bermudabranding.com": "écarté",
+  "cometbermudarun.com": "gardé",
+  "bermudathailand.com": "écarté",
+  "bermudaproducts.com": "gardé",
+  "h2osportsbermuda.com": "écarté",
+  "bermuda-plumbing.com": "écarté",
+  "kimono.vip": "écarté",
+  "kimonori.fr": "gardé",
+  "atkimono.jp": "écarté",
+  "kimonoji.com": "gardé",
+  "kimonozen.fr": "écarté",
+  "unkimono.com": "gardé",
+  "shikimono.com": "gardé",
+  "kimono123.com": "écarté",
+  "kimonokien.jp": "écarté",
+  "kimono-365.jp": "gardé",
+  "kimonohub.com": "gardé",
+  "kimonorie.com": "écarté",
+  "miukimono.com": "écarté",
+  "kimono.net.br": "gardé",
+  "kimonoshi.com": "gardé",
+  "kavkimono.com": "gardé",
+  "kimono-life.jp": "écarté",
+  "rikokimono.com": "écarté",
+  "gionkimono.com": "écarté",
+  "yakimono.co.jp": "gardé",
+  "kimono-aoki.jp": "écarté",
+  "rurikimono.com": "écarté",
+  "kimonorock.com": "écarté",
+  "kimono-zen.com": "écarté",
+  "new-kimono.com": "écarté",
+  "kimono-ice.com": "écarté",
+  "robekimono.com": "écarté",
+  "kimono-sell.jp": "écarté",
+  "kimono-jpn.com": "écarté",
+  "miss-kimono.com": "écarté",
+  "kimono-tuji.com": "écarté",
+  "kimonokanon.com": "écarté",
+  "kimono-renta.jp": "écarté",
+  "kimono-koike.jp": "écarté",
+  "kimono-ikisa.jp": "écarté",
+  "photokimono.net": "écarté",
+  "kashikimono.com": "écarté",
+  "kimono-best.com": "écarté",
+  "kimono-ogata.jp": "écarté",
+  "nihonkimono.com": "écarté",
+  "cheche.cafe": "gardé",
+  "kichechef.lu": "écarté",
+  "cheche.studio": "écarté",
+  "cheche.com.ar": "gardé",
+  "schechetlaw.com": "écarté",
+  "nichechennai.com": "gardé",
+  "marchecheztoi.com": "gardé",
+  "chechepopsicle.fun": "écarté",
+  "cosechechevrolet.cl": "écarté",
+  "medischecheckup.com": "écarté",
+  "lanchechegando.shop": "gardé",
+  "porschecherryhill.com": "gardé",
+  "steustachechevrolet.com": "gardé",
+  "mobiliariochechen.com.mx": "écarté",
+  "imbirnaya-chechevitsa.com": "écarté",
+  "chechesseecreekgolfclub.com": "écarté",
+  "papayerasmedellinrecheche.com": "gardé",
+  "o-sarouel.com": "gardé",
+  "sarouel-de-bain.fr": "gardé",
+  "sarouel-de-bain.com": "gardé",
+  "sarouel-de-bain-haytam.com": "gardé",
+  "gandoura.com": "gardé",
+  "besacevre.com": "écarté",
+  "le-mocassin.com": "gardé",
+  "mon-mocassin.com": "gardé",
+  "mocassino.com.ar": "écarté",
+  "mocassinparis.com": "gardé",
+  "votremocassin.com": "gardé",
+  "mocassin-club.com": "gardé",
+  "mocassin-paris.com": "gardé",
+  "mocassin-avenue.fr": "gardé",
+  "maisonmocassin.com": "gardé",
+  "atlantamocassin.com": "gardé",
+  "mocassin-avenue.com": "gardé",
+  "le-mocassin-chic.com": "gardé",
+  "mocassinheritage.com": "gardé",
+  "mocassin-univers.com": "écarté",
+  "signature-mocassin.fr": "gardé",
+  "laboutiquedumocassin.com": "gardé",
+  "comptoir-du-mocassin.com": "gardé",
+  "lesmocassinstropeziens.com": "gardé",
+  "labottine.com": "écarté",
+  "bottes-bottines.fr": "écarté",
+  "bottinesouriante.com": "écarté",
+  "mes-bottines-femme.com": "écarté",
+  "fourseasonsinnbottineau.com": "gardé",
+  "sabot.tv": "écarté",
+  "sabot.org": "écarté",
+  "casabot.com": "écarté",
+  "usabots.com": "écarté",
+  "sosabots.com": "gardé",
+  "basabots.com": "écarté",
+  "sabotmedi.com": "gardé",
+  "sabotawmg.com": "gardé",
+  "sabotexpert.fr": "gardé",
+  "saboteur.world": "gardé",
+  "sabotmedi.shop": "gardé",
+  "sabotminis.com": "gardé",
+  "wasabottle.com": "gardé",
+  "sabotageclo.com": "gardé",
+  "hasabotravel.com": "écarté",
+  "arbaux4sabots.fr": "écarté",
+  "arbaux4sabots.com": "écarté",
+  "campingdusabot.fr": "écarté",
+  "lepetitsabotier.com": "gardé",
+  "hotelcasabotero.com": "gardé",
+  "sabotage-tattoo.com": "écarté",
+  "sabotenkenjutsu.com": "écarté",
+  "sabotagequant.click": "gardé",
+  "tonkatsu-saboten.com": "écarté",
+  "larissabottrel.com.br": "écarté",
+  "les-sabots-de-venus.com": "écarté",
+  "kasugaisabotensekkotu.com": "écarté",
+  "metodoantissabotagem.com.br": "écarté",
+  "peinture-entreprise-sabot.fr": "gardé",
+  "sandale.co": "gardé",
+  "acesandales.com": "écarté",
+  "pinsandales.com": "écarté",
+  "sursandalet.com": "écarté",
+  "jamesandalex.com": "écarté",
+  "viajesandale.com": "écarté",
+  "sandalentools.com": "écarté",
+  "terliksandalet.com": "gardé",
+  "boutique-sandales.com": "écarté",
+  "sandales-lamarine.com": "gardé",
+  "hipposandales-france.com": "gardé",
+  "chausson.fr": "écarté",
+  "bochausson.com": "gardé",
+  "monchausson.com": "gardé",
+  "chaussonplus.fr": "gardé",
+  "petit-chausson.com": "gardé",
+  "lachaussonniere.fr": "gardé",
+  "lecoinduchausson.fr": "gardé",
+  "tousenchaussons.com": "gardé",
+  "dadouxchaussons.com": "gardé",
+  "maisonduchausson.com": "gardé",
+  "lepaysduchausson.com": "gardé",
+  "chausson-univers.com": "gardé",
+  "univers-chaussons.com": "gardé",
+  "boutique-chaussons.fr": "gardé",
+  "latelierduchausson.com": "gardé",
+  "chaussonsesperluette.fr": "gardé",
+  "chausson-motorhomes.com": "écarté",
+  "latelierduchaussons.com": "écarté",
+  "claquetteschaussons.com": "écarté",
+  "chausson-camping-cars.fr": "écarté",
+  "lacets.fr": "gardé",
+  "lacetto.mx": "écarté",
+  "laceter.com": "gardé",
+  "placetie.com": "écarté",
+  "placetobe.com": "écarté",
+  "placetribe.cl": "écarté",
+  "wallacetn.com": "écarté",
+  "lacetolove.com": "écarté",
+  "lacethegame.com": "gardé",
+  "theplacetobe.pe": "écarté",
+  "placetochat.com": "gardé",
+  "palacetours.com": "écarté",
+  "placetoearn.com": "écarté",
+  "placetostay.org": "écarté",
+  "hopeplacetx.com": "écarté",
+  "theplacetosee.fr": "écarté",
+  "theplacetobe.lat": "écarté",
+  "palacetravel.com": "écarté",
+  "palacete1620.com": "écarté",
+  "xqelpalacete.com": "écarté",
+  "aplacetobeva.org": "écarté",
+  "akidsplacetb.org": "écarté",
+  "mypalacetuzla.com": "écarté",
+  "dulacetduparc.com": "écarté",
+  "enlacetech.com.mx": "gardé",
+  "escolaceta.com.br": "écarté",
+  "solacetourism.com": "écarté",
+  "gloriapalaceth.com": "gardé",
+  "placethemoment.com": "gardé",
+  "elmwoodplacetx.com": "écarté",
+  "solacetherapy.info": "écarté",
+  "aplacetoshop.co.za": "écarté",
+  "palacetemolina.com": "écarté",
+  "greatplacetowork.me": "écarté",
+  "cirage.fr": "gardé",
+  "cirageparis.com": "écarté",
+  "cciragendaonline.sbs": "gardé",
+  "laboutiqueducirage.com": "gardé",
+  "siwakf.com": "gardé",
+  "siwakpure.com": "écarté",
+  "siwaksmile.com": "gardé",
+  "usiwakamaru.jp": "écarté",
+  "modernsiwak.com": "gardé",
+  "siwakfindonesia.com": "gardé",
+  "siwakorn-slideon.com": "écarté",
+  "bakhoor.ae": "gardé",
+  "bakhoorstoreincense.com": "gardé",
+  "bermudasandsapparel.com": "gardé",
+  "bermudascholarships.com": "écarté",
+  "kimonosk.com": "écarté",
+  "kimonoshoji.com": "écarté",
+  "vitalkimonos.com": "gardé",
+  "suavekimonos.com": "gardé",
+  "kimonosenyo.site": "écarté",
+  "kimonosugata.info": "gardé",
+  "the-kimonoshop.jp": "gardé",
+  "kruganskimonos.com": "gardé",
+  "kimonosdojo.com.br": "gardé",
+  "grinta-kimonos.com": "gardé",
+  "getawaykimonos.com": "écarté",
+  "vitalkimonos.com.br": "gardé",
+  "onagakimonos.com.br": "gardé",
+  "kimonoshonra.com.br": "gardé",
+  "suertekimonos.com.br": "gardé",
+  "yukiwa-kimonoshop.jp": "gardé",
+  "tokyokimonoshoes.com": "gardé",
+  "kimonosdragao.com.br": "gardé",
+  "kruganskimonos.com.br": "gardé",
+  "toyama-kimonoshow.com": "écarté",
+  "kimonosoudanmadoguchi-matsuya.com": "gardé",
+  "meslacets.fr": "gardé",
+  "mecalligraphie.fr": "écarté",
+  "onigelle.com": "gardé",
+  "maisonigelle.com": "gardé",
+  "secretsdenigelle.com": "gardé",
+  "ruche-et-nigelle.com": "gardé",
+  "huiles-de-nigelle.com": "gardé",
+  "argan.com": "écarté",
+  "arganie.jp": "écarté",
+  "arganino.ma": "écarté",
+  "arganway.fr": "gardé",
+  "arganour.com": "écarté",
+  "kerargan.com": "écarté",
+  "amargant.com": "écarté",
+  "argan-il.com": "écarté",
+  "argantair.fr": "écarté",
+  "arganizm.com": "écarté",
+  "sugargang.com": "écarté",
+  "arganonly.com": "écarté",
+  "argana-spa.fr": "écarté",
+  "wildargan.com": "écarté",
+  "targan.com.br": "écarté",
+  "maroc-argan.fr": "gardé",
+  "nashiargan.com": "écarté",
+  "marganzola.com": "écarté",
+  "arganriaya.com": "écarté",
+  "carganorte.com": "écarté",
+  "arganishop.com": "écarté",
+  "arganza.com.br": "écarté",
+  "descargando.cl": "écarté",
+  "garganocpa.com": "gardé",
+  "lagarganta.com": "écarté",
+  "alargan.com.sa": "écarté",
+  "alvinargana.eu": "écarté",
+  "arganpackage.sa": "gardé",
+  "sahralargan.com": "écarté",
+  "legargantua.com": "écarté",
+  "e-caviargan.com": "gardé",
+  "remargandia.com": "écarté",
+  "arganiernoir.com": "écarté",
+  "savons.com": "écarté",
+  "savonbys.fr": "écarté",
+  "savonyc.com": "gardé",
+  "drsavon.com": "écarté",
+  "savonpr.com": "écarté",
+  "thesavon.com": "gardé",
+  "lebonsavon.eu": "écarté",
+  "savonches.com": "écarté",
+  "savonnable.fr": "écarté",
+  "savonrix.shop": "écarté",
+  "savonnemoi.fr": "écarté",
+  "savondujura.fr": "écarté",
+  "savoncorse.com": "écarté",
+  "mesldesavon.fr": "écarté",
+  "saint-savon.com": "écarté",
+  "savonpiippu.com": "écarté",
+  "utsavonline.com": "écarté",
+  "usavontires.com": "gardé",
+  "quentisavon.com": "écarté",
+  "perle-savon.com": "gardé",
+  "savonpavers.com": "gardé",
+  "telsavon.com.im": "gardé",
+  "nouslesavons.fr": "écarté",
+  "ybadminton.co": "écarté",
+  "cbadminton.com": "écarté",
+  "bgbadminton.com": "écarté",
+  "badminton.coach": "écarté",
+  "meobadminton.com": "gardé",
+  "badmintonbay.com": "gardé",
+  "badmintonmall.in": "gardé",
+  "pnxbadminton.com": "gardé",
+  "badminton-shop.fr": "gardé",
+  "badmintonoutlet.in": "gardé",
+  "liningbadminton.vn": "écarté",
+  "badminton-shop.com": "gardé",
+  "karpetbadminton.id": "écarté",
+  "nexusbadminton.com": "gardé",
+  "badmintonfamly.com": "écarté",
+  "volantbadminton.com": "gardé",
+  "espritbadminton.com": "gardé",
+  "badmintonquebec.com": "écarté",
+  "karpetbadminton.com": "écarté",
+  "mba101badminton.com": "écarté",
+  "e-badmintonclub.com": "écarté",
+  "badmintontoronto.com": "gardé",
+  "karpetbadminton.co.id": "écarté",
+  "navickasbadminton.com": "écarté",
+  "conquestbadminton.com": "gardé",
+  "sterlingbadminton.com": "écarté",
+  "badmintonwarehouse.com": "gardé",
+  "snowboards.eu": "gardé",
+  "snowboards.com": "gardé",
+  "romesnowboards.com": "écarté",
+  "ridesnowboards.com": "écarté",
+  "jonessnowboards.com": "écarté",
+  "wiredsnowboards.com": "gardé",
+  "snowboardpascher.com": "gardé",
+  "snowboard-asylum.com": "gardé",
+  "snowboardingdays.com": "gardé",
+  "westsnowboarding.com": "gardé",
+  "snowboard-zezula.com": "gardé",
+  "epicskisnowboard.com": "écarté",
+  "signalsnowboards.com": "gardé",
+  "clew-snowboarding.com": "gardé",
+  "easkiandsnowboard.com": "écarté",
+  "camp3snowboarding.com": "écarté",
+  "proteussnowboards.com": "gardé",
+  "darksidesnowboards.com": "gardé",
+  "capitasnowboarding.com": "écarté",
+  "snowboardaddiction.com": "gardé",
+  "stompede-snowboards.com": "gardé",
+  "undergroundsnowboards.com": "gardé",
+  "peopleskateandsnowboard.com": "gardé",
+  "independentsnowboarding.com": "écarté",
+  "kitesurf.mu": "gardé",
+  "kitesurf.ae": "écarté",
+  "kitesurf313.com": "gardé",
+  "kitesurfsoul.com": "écarté",
+  "kitesurf-var.com": "écarté",
+  "purekitesurf.com": "écarté",
+  "microkitesurf.com": "écarté",
+  "stevokitesurf.com": "écarté",
+  "flyitkitesurf.com": "écarté",
+  "solidkitesurf.com": "écarté",
+  "gardakitesurf.com": "écarté",
+  "tropikitesurf.com": "gardé",
+  "myway-kitesurf.com": "gardé",
+  "kitesurfmexico.com": "écarté",
+  "kitesurfhyeres.com": "écarté",
+  "kitesurfnosybe.com": "écarté",
+  "saltyskitesurf.com": "écarté",
+  "justinkitesurf.com": "écarté",
+  "yankkitesurf.com.br": "gardé",
+  "islakitesurfing.com": "écarté",
+  "gulfkitesurfing.com": "gardé",
+  "kitesurfpiraten.com": "gardé",
+  "alacatikitesurf.com": "écarté",
+  "kitesurf-hyeres.com": "écarté",
+  "kitesurf-sicily.com": "écarté",
+  "kitesurfing-sylt.com": "gardé",
+  "thekitesurflodge.com": "écarté",
+  "aguavivakitesurf.com": "gardé",
+  "tropikalkitesurf.com": "écarté",
+  "wearekitesurfing.com": "écarté",
+  "kitesurf-algarve.com": "écarté",
+  "kitesurfdownwind.com": "gardé",
+  "kitesurfsizilien.com": "écarté",
+  "gokitesurfdakhla.com": "écarté",
+  "wavesky-kitesurf.com": "écarté",
+  "domaine-du-moulinet.fr": "écarté",
+  "moulinets-electriques.com": "gardé",
+  "monleurre.fr": "écarté",
+  "tricoleurres.fr": "gardé",
+  "leurrepeche.com": "gardé",
+  "leurredelapeche.fr": "écarté",
+  "lafleurrenovation.com": "écarté",
+  "specialiste-leurres.com": "écarté",
+  "peche-leurre-evolution.com": "gardé",
+  "duvet.co.za": "gardé",
+  "eduvetra.ai": "écarté",
+  "duvetti.com": "gardé",
+  "duvet.com.sa": "gardé",
+  "duvetnor.com": "écarté",
+  "duvet.com.ar": "gardé",
+  "stayduvet.com": "écarté",
+  "duvetbeds.com": "gardé",
+  "duvetica.co.kr": "gardé",
+  "smartduvet.com": "gardé",
+  "devonduvets.com": "gardé",
+  "duvetsuisse.com": "gardé",
+  "duvetsungava.com": "gardé",
+  "aduvetaffair.com": "gardé",
+  "thedualduvet.com": "gardé",
+  "oldeuropeduvet.com": "gardé",
+  "biglittleduvet.com": "gardé",
+  "southdownduvets.com": "gardé",
+  "laduvetnordique.com": "gardé",
+  "cottonduvetcover.com": "gardé",
+  "ncanduvetclinic.co.za": "écarté",
+  "laurent-duvet-assainissement.fr": "écarté",
+  "monrechaud.com": "gardé",
+  "casadorechaud.com.br": "écarté",
+  "boussoleo.fr": "écarté",
+  "boussole.com.br": "écarté",
+  "boussole-sa.com": "écarté",
+  "boussoleverte.com": "écarté",
+  "laboussolepro.com": "écarté",
+  "projetboussole.fr": "écarté",
+  "petiteboussole.com": "gardé",
+  "boussolecivique.fr": "écarté",
+  "maboussoleaidants.fr": "écarté",
+  "theatrelaboussole.com": "écarté",
+  "laboussoledesreves.fr": "écarté",
+  "maboussolescolaire.com": "écarté",
+  "conciergerielaboussole.fr": "écarté",
+  "lepiolet.com": "écarté",
+  "thepiolet.com": "gardé",
+  "parkpiolets.com": "écarté",
+  "hotelalpiolet.com": "écarté",
+  "pioletvodkabar.com": "écarté",
+  "mousqueton.eu": "écarté",
+  "lesmousquetonsduglacier.fr": "écarté",
+  "patin.vn": "gardé",
+  "repatin.one": "écarté",
+  "lapatine.fr": "gardé",
+  "patinai.com": "écarté",
+  "lopatin.dev": "gardé",
+  "patinete.com": "gardé",
+  "patinuva.com": "gardé",
+  "ecopatin.com": "écarté",
+  "unipatins.com": "gardé",
+  "4patinhas.com": "gardé",
+  "patina.com.tw": "écarté",
+  "patins.com.br": "gardé",
+  "carpatina.com": "écarté",
+  "guapatini.com": "écarté",
+  "karenpatin.fr": "écarté",
+  "patinahati.com": "écarté",
+  "patinahouse.eu": "gardé",
+  "misspatina.com": "écarté",
+  "tupatinete.com": "gardé",
+  "drpatinojm.com": "écarté",
+  "tupatineta.com": "gardé",
+  "ok-patinage.com": "gardé",
+  "sweetpatina.com": "gardé",
+  "expatinsure.com": "écarté",
+  "patiniferro.com": "écarté",
+  "patinesperu.com": "gardé",
+  "patinagroup.com": "écarté",
+  "thegioipatin.com": "gardé",
+  "drjuanpatino.com": "écarté",
+  "poppyspatina.com": "gardé",
+  "patinahotels.com": "écarté",
+  "patineteplus.com": "gardé",
+  "europatinhas.com": "écarté",
+  "1pneu.eu": "gardé",
+  "pneus.fr": "gardé",
+  "pneu.com": "écarté",
+  "eapneu.fr": "écarté",
+  "pneum.com": "gardé",
+  "bonpneu.ma": "gardé",
+  "pneub2b.eu": "gardé",
+  "gopneu.com": "écarté",
+  "pneusgo.fr": "écarté",
+  "pneudeal.gp": "gardé",
+  "xlpneus.com": "gardé",
+  "123pneus.fr": "écarté",
+  "mojepneu.eu": "gardé",
+  "i9pneus.com": "écarté",
+  "jjpneus.com": "écarté",
+  "pneusgom.gf": "gardé",
+  "pommeauto.fr": "écarté",
+  "lepommeaudedouche.com": "gardé",
+  "autoradio.re": "gardé",
+  "autoradio.eu": "gardé",
+  "iautoradio.com": "écarté",
+  "autoradioplaza.fr": "gardé",
+  "wincautoradio.com": "écarté",
+  "autoradioplaza.com": "gardé",
+  "autoradios-gps.com": "gardé",
+  "code-autoradio.com": "gardé",
+  "goautoradio-gps.fr": "gardé",
+  "mundoautoradio.com": "gardé",
+  "sebastoautoradio.net": "gardé",
+  "autoradiocanario.com": "gardé",
+  "autoradiocarxtreme.com": "écarté",
+  "autoradios-carplay.com": "gardé",
+  "autoradiospecialist.eu": "gardé",
+  "codeautoradiorenault.fr": "gardé",
+  "autoradio-multimedia.fr": "gardé",
+  "autoradiomultimedia.com": "gardé",
+  "instantautoradiocodes.com": "gardé",
+  "autoradioelectronica.com.ar": "écarté",
+  "coteauvent.fr": "écarté",
+  "dwt-auvent.com": "gardé",
+  "auventsstl.com": "écarté",
+  "auventsetc.com": "écarté",
+  "auventdore.com": "gardé",
+  "arauvent.com.br": "gardé",
+  "auventspolo.com": "écarté",
+  "sherauvents.com": "écarté",
+  "semellesauvent.com": "écarté",
+  "auventsverandas.com": "écarté",
+  "auventswlecours.com": "écarté",
+  "auventprudhomme.com": "écarté",
+  "auventsmultiples.com": "écarté",
+  "lamaisondelauvent.com": "écarté",
+  "auventsvalleyfield.com": "écarté",
+  "auvent-retractable.com": "gardé",
+  "auvent-marquise-france.fr": "gardé",
+  "larganshop.com.tw": "écarté",
+  "theargansprings.com": "écarté",
+  "savons-gemme.jp": "écarté",
+  "savonstorage.com": "écarté",
+  "savons-arthur.bio": "écarté",
+  "lessavonsdejoya.com": "écarté",
+  "marseille-savons.eu": "écarté",
+  "lessavonsdepierre.com": "écarté",
+  "savonspotionsetcie.com": "écarté",
+  "lessavonsdeprovence.fr": "écarté",
+  "savons-liquides-luberon.fr": "écarté",
+  "stonesnowboards.com": "gardé",
+  "pallassnowboards.com": "gardé",
+  "strandasnowboards.com": "gardé",
+  "snowboardsizechart.com": "écarté",
+  "snowboardstomppads.com": "gardé",
+  "stumptownsnowboards.com": "écarté",
+  "lezionisnowboardsestriere.com": "écarté",
+  "kitesurfsudouest.com": "gardé",
+  "kitesurfstagnoneitaly.com": "écarté",
+  "patinsrio.com.br": "gardé",
+  "riopatins.com.br": "gardé",
+  "patinsrye.com.br": "gardé",
+  "patinsbrasil.com": "gardé",
+  "expatinsurance.eu": "écarté",
+  "patinsenfolie.com": "écarté",
+  "patinsryerj.com.br": "gardé",
+  "urbanpatins.com.br": "gardé",
+  "patinsbrasil.com.br": "gardé",
+  "caserexpatinsurance.com": "écarté",
+  "pneux.io": "écarté",
+  "pneuxpert.com": "écarté",
+  "redepneux.com.br": "écarté",
+  "urgencepneuxcreve.fr": "écarté",
+  "retroviseurcaravane.fr": "gardé",
+  "jds-echappement.fr": "écarté",
+  "misterechappement.fr": "gardé",
+  "dominator-echappement.fr": "gardé",
+  "echappement-ragazzon.com": "gardé",
+  "visseuseautomatique.com": "écarté",
+  "ponceuseongle.fr": "écarté",
+  "rabota.by": "écarté",
+  "rabota.md": "écarté",
+  "grabot.com": "gardé",
+  "dorabot.io": "écarté",
+  "rabotka.top": "écarté",
+  "e-rabota.by": "écarté",
+  "rabotim.com": "écarté",
+  "rabotarf.su": "écarté",
+  "therabot.com": "gardé",
+  "rabot.energy": "écarté",
+  "otrabotka.by": "écarté",
+  "rabotila.icu": "gardé",
+  "rabot-auto.fr": "écarté",
+  "rabotenko.com": "écarté",
+  "neurabot.tech": "écarté",
+  "cuadrabot.com": "écarté",
+  "rabotnikby.by": "écarté",
+  "rabotaoae.com": "écarté",
+  "rabotavdodo.by": "gardé",
+  "rabotdbois.com": "gardé",
+  "rabotimise.com": "écarté",
+  "otrabotka.site": "écarté",
+  "aurabot.com.br": "écarté",
+  "santehraboti.by": "écarté",
+  "yandexrabota.kz": "écarté",
+  "kjperabot.co.id": "écarté",
+  "buhobrabotki.kz": "écarté",
+  "rabotomatis.net": "écarté",
+  "therabotica.com": "écarté",
+  "adolperabot.com": "gardé",
+  "verrouille.fr": "écarté",
+  "mon-verrou.fr": "gardé",
+  "verrousur.com": "écarté",
+  "coverroute.com": "gardé",
+  "silverroute.top": "gardé",
+  "artisanverrou.com": "gardé",
+  "verrouartisan.com": "gardé",
+  "udeliverroute.site": "gardé",
+  "le-verrou-francais.fr": "écarté",
+  "laverrouxjeanpierre.com": "écarté",
+  "psychologue-verroust-lpa.fr": "écarté",
+  "fiverroutsourcinginstitute.com": "écarté",
+  "extincteur66.fr": "écarté",
+  "spi-extincteur.fr": "écarté",
+  "extincteursjmb.com": "écarté",
+  "apsi-extincteur.fr": "écarté",
+  "rpci-extincteur.fr": "écarté",
+  "extincteurs-abp.com": "écarté",
+  "extincteur-nice.com": "écarté",
+  "directextincteur.fr": "écarté",
+  "odile-extincteurs.fr": "écarté",
+  "leader-extincteur.ma": "gardé",
+  "extincteurdesign.com": "gardé",
+  "fireshopextincteur.fr": "gardé",
+  "savoie-extincteurs.fr": "écarté",
+  "eurofeu-extincteur.fr": "gardé",
+  "omnium-extincteurs.com": "écarté",
+  "extincteur-dubernard.fr": "écarté",
+  "extincteurs-conseils.fr": "gardé",
+  "extincteur-dijon-besancon.fr": "écarté",
+  "location-extincteurs-nice.fr": "écarté",
+  "incendie-extincteur-sarlat.fr": "écarté",
+  "pro-extincteur-lorraine-lpa.fr": "écarté",
+  "onduleurs.ma": "gardé",
+  "onduleur.shop": "gardé",
+  "onduleur-photovoltaique.com": "écarté",
+  "sav-onduleur-photovoltaique.com": "écarté",
+  "onduleur-photovoltaique-yneos.fr": "écarté",
+  "viewatmanette.com": "écarté",
+  "manettegrill971.fr": "écarté",
+  "manetterealestate.com": "écarté",
+  "stylo.pk": "écarté",
+  "stylo.ma": "écarté",
+  "stylox.io": "écarté",
+  "stylora.jp": "gardé",
+  "stylopub.fr": "gardé",
+  "stylo10.com": "écarté",
+  "stylori.com": "écarté",
+  "stylorbd.com": "écarté",
+  "stylooer.com": "écarté",
+  "stylox.co.in": "gardé",
+  "novostylo.com": "écarté",
+  "stylos.net.br": "écarté",
+  "stylos.com.ec": "écarté",
+  "stylohome.com": "gardé",
+  "revestylo.com": "gardé",
+  "stylostech.mx": "gardé",
+  "monstylo3d.fr": "gardé",
+  "stylodanza.com": "écarté",
+  "stylowo.online": "écarté",
+  "thestylore.com": "écarté",
+  "twistylocks.in": "écarté",
+  "stylophane.com": "écarté",
+  "stylodecor.com": "écarté",
+  "stylowamoda.com": "écarté",
+  "stylowy-dom.com": "gardé",
+  "stylo-france.fr": "gardé",
+  "globe.st": "écarté",
+  "globe3.com": "écarté",
+  "glober.com": "gardé",
+  "globe.wien": "écarté",
+  "globe.co.il": "gardé",
+  "winglobe.jp": "écarté",
+  "opglobe.com": "écarté",
+  "globenir.ae": "gardé",
+  "globetek.in": "écarté",
+  "higlobe.com": "écarté",
+  "globeia.com": "écarté",
+  "globe.com.ph": "gardé",
+  "globeius.com": "gardé",
+  "globework.eu": "écarté",
+  "ictglobe.com": "écarté",
+  "globecar.com": "écarté",
+  "globelink.eu": "écarté",
+  "sunglobe.net": "écarté",
+  "fly2globe.in": "écarté",
+  "globealu.com": "écarté",
+  "cbiglobe.com": "écarté",
+  "globexvn.com": "écarté",
+  "techglobe.pk": "écarté",
+  "globebag.com": "gardé",
+  "lglglobe.com": "écarté",
+  "globerove.com": "écarté",
+  "globecuves.fr": "gardé",
+  "meriglobe.com": "écarté",
+  "speedglobe.in": "écarté",
+  "biglobe.ne.jp": "écarté",
+  "barsglobes-et-mappemondes.com": "gardé",
+  "lavabo-dielna.fr": "écarté",
+  "thebaklavabox.com": "gardé",
+  "balaclavaboyz.com": "écarté",
+  "seyyarlavabom.com": "gardé",
+  "bulsanlavabos.com": "écarté",
+  "lavaboardgames.com": "gardé",
+  "ponttolavabo.com.br": "gardé",
+  "konyalavaboacma.com": "écarté",
+  "aiguablavaboats.com": "écarté",
+  "tuvaletlavabotikanikacma.com": "écarté",
+  "antalyalavabotikanikligi.com": "écarté",
+  "sakaryamutfaklavabotikanikligi.com": "écarté",
+  "konyalavabotesisattikaniklikacma.com": "écarté",
+  "perabotsekolah.com": "gardé",
+  "stylosophy.shop": "gardé",
+  "stylosenligne.com": "gardé",
+  "artstylosbois.com": "gardé",
+  "smilesbystylos.com": "écarté",
+  "styloseleto.com.br": "écarté",
+  "stylosbones.com.br": "gardé",
+  "stylosadvisory.com": "écarté",
+  "stylos-cross-syll.fr": "gardé",
+  "stylosdanceacademy.com": "écarté",
+  "stylos-declinaisons.com": "gardé",
+  "marmorariastylos.com.br": "écarté",
+  "stylossomeacessorios.com.br": "écarté",
+  "globes.co.jp": "écarté",
+  "globes.co.il": "écarté",
+  "swglobes.com": "gardé",
+  "globesome.in": "écarté",
+  "globesign.com": "écarté",
+  "globesailor.fr": "gardé",
+  "movaglobes.com": "gardé",
+  "globestore.com": "gardé",
+  "joyglobesg.com": "écarté",
+  "globescribe.ai": "écarté",
+  "globeschool.com": "écarté",
+  "globesrlbari.eu": "écarté",
+  "globesecret.com": "écarté",
+  "1worldglobes.com": "gardé",
+  "movaglobes.store": "gardé",
+  "globesystems.net": "écarté",
+  "globes-ads.co.il": "écarté",
+  "globes-adv.co.il": "écarté",
+  "globestreaks.com": "écarté",
+  "globeseekers.com": "écarté",
+  "globestudioss.com": "écarté",
+  "globestamping.com": "écarté",
+  "globeskymoving.in": "écarté",
+  "shoptheglobes.com": "gardé",
+  "theglobesailor.com": "gardé",
+  "yourglobestore.com": "gardé",
+  "ultimateglobes.com": "gardé",
+  "coolsnowglobes.com": "gardé",
+  "lamppostglobes.com": "gardé",
+  "replogleglobes.com": "écarté",
+  "globesecurity.co.in": "écarté",
+  "globescientific.com": "écarté",
+  "globeshipsodexo.com": "écarté",
+  "globesystems.com.br": "écarté",
+  "globesonpackers.com": "écarté",
+  "globesquadindia.com": "gardé",
+  "alfibraglobeshop.com": "gardé",
+  "globestocksafety.com": "gardé",
+  "cathy-faiences.com": "écarté",
+  "faiencerie-figueres.com": "gardé",
+  "mamosaique.fr": "gardé",
+  "getmosaique.com": "gardé",
+  "cotemosaique.com": "gardé",
+  "opusmosaique.com": "gardé",
+  "tablemosaique.com": "gardé",
+  "mosaique-photo.com": "gardé",
+  "universmosaique.com": "gardé",
+  "hotellemosaique.com": "écarté",
+  "concept-mosaique.com": "gardé",
+  "mosaiquecoiffure.com": "écarté",
+  "quartiermosaique.com": "écarté",
+  "mosaiquemodas.com.br": "écarté",
+  "mosaiquecarrelage.fr": "gardé",
+  "mosaiquejogos.com.br": "gardé",
+  "mosaique.photography": "écarté",
+  "mosaiquedepiscine.com": "gardé",
+  "restaurantmosaique.fr": "écarté",
+  "tablejardinmosaique.com": "gardé",
+  "mosaique-distribution.fr": "écarté",
+  "mosaique-ingenierie-france.com": "écarté"
  },
  "base_lue": {},
  "plans": {}

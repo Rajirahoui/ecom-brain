@@ -1,0 +1,1931 @@
+[
+ {
+  "domaine": "armoireplus.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02201781913046220801/creative/CR13378945069751468033?region=FR",
+   "debut": "2023-12-07",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR02201781913046220801",
+   "nom": "DESTINATION BUREAU ET ATELIER"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "latour-remorques.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06864911280218570753/creative/CR00335944112735780865?region=FR",
+   "debut": "2025-02-20",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR06864911280218570753",
+   "nom": "ETABLISSEMENTS LATOUR SPORTS VACANCES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "master-outillage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01893704888156684289/creative/CR16177530950777831425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01893704888156684289",
+   "nom": "RCDE-FRANCE (RÉSEAU CENTRAL DISTRIBUTION ENTREPRISES) SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "outillage2000.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17553822778052837377/creative/CR10404920254403706881?region=FR",
+   "debut": "2024-05-14",
+   "fin": "2026-10-28",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR17553822778052837377",
+   "nom": "Outillage 2000"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sacet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16213629326266990593/creative/CR17560565515930304513?region=FR",
+   "debut": "2025-05-29",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR16213629326266990593",
+   "nom": "NEVE JEWELS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "manelli.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15537136758415163393/creative/CR10278187073852669953?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR15537136758415163393",
+   "nom": "MANELLI"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 977,
+   "titres": [
+    "tunique medicale homme",
+    "blouse blanche medicale longue",
+    "blouse medicale blanche asymetrique lavable manelli",
+    "blouse medicale longue",
+    "pantalon coton",
+    "pantalon couleur",
+    "sabot de travail couleur vert",
+    "sabot de travail blanc",
+    "sabot de travail perfore",
+    "sabot de travail noir",
+    "tunique cuisine confort noir",
+    "tunique confort blanc"
+   ]
+  }
+ },
+ {
+  "domaine": "vetsecurite.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15348104321321402369/creative/CR02457786891878006785?region=FR",
+   "debut": "2023-10-30",
+   "fin": "2026-10-28",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR15348104321321402369",
+   "nom": "VET SECURITE SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "guardindustrie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05713345473448771585/creative/CR11851504925194321921?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05713345473448771585",
+   "nom": "Guard Industrie"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 104,
+   "titres": [
+    "shop",
+    "netguard detartrant",
+    "texclean anti punaises",
+    "supergomguard",
+    "super gomguard",
+    "pulverisateur 15l bleu",
+    "kem bitume remover",
+    "dcoffre guard vegetal",
+    "guard tech yellow max",
+    "kem bitume protect mineral",
+    "kem bitume protect plus",
+    "kem bitume protect"
+   ]
+  }
+ },
+ {
+  "domaine": "kanirope.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05821312223896666113/creative/CR09646012521181609985?region=FR",
+   "debut": "2023-09-17",
+   "fin": "2026-10-27",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR05821312223896666113",
+   "nom": "Kanirope GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Kanirope - spécialiste des cordes, EPI et matériel d'escalade",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "toutembal.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06339811327388680193/creative/CR18005187556978720769?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR06339811327388680193",
+   "nom": "Toutembal"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3336,
+   "titres": [
+    "rubans adhesifs techniques ruban adhesif aluminium isolation",
+    "rubans adhesifs techniques ruban adhesif arme chaine et tram",
+    "rubans adhesifs techniques ruban adhesif arme fil fil ADHARM",
+    "rubans adhesifs emballages pp pvc ruban adhesif biodegradabl",
+    "rubans adhesifs emballages pp pvc petit rouleau adhesif de b",
+    "rubans adhesifs emballages pp pvc ruban adhesif couleur ADHC",
+    "rubans adhesifs techniques ruban adhesif double face de fixa",
+    "devidoirs de rubans adhesifs humecteur manuel pour bande gom",
+    "devidoirs de rubans adhesifs humecteur electronique pour ban",
+    "devidoirs de rubans adhesifs devidoir pour ruban adhesif dou",
+    "devidoirs de rubans adhesifs devidoir adhesif economique ADH",
+    "devidoirs de rubans adhesifs devidoir adhesif arme ADHDEVIAR"
+   ]
+  }
+ },
+ {
+  "domaine": "misterpro.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09956538794121363457/creative/CR03714211061004500993?region=FR",
+   "debut": "2023-05-05",
+   "fin": "2026-10-28",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR09956538794121363457",
+   "nom": "MISTER PRO"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 961,
+   "titres": [
+    "mitigeur de lavabo focus chrome avec tirette et vidage hansg",
+    "mitigeur de lavabo talis select chrome avec tirette et vidag",
+    "mitigeur de lavabo focus chrome bec haut avec tirette et vid",
+    "mitigeur de cuisine focus m41 avec douchette extractible jet",
+    "mitigeur de lavabo logis chrome avec tirette et vidage synth",
+    "mitigeur de lavabo logis chrome avec tirette et vidage hansg",
+    "mitigeur de lavabo logis bec haut chrome sans tirette ni vid",
+    "mitigeur bain douche chrome logis hansgrohe",
+    "mitigeur de lavabo talis chrome avec tirette et vidage hansg",
+    "mitigeur de cuisine logis m31 jet chrome hansgrohe",
+    "mitigeur de cuisine focus m41 avec douchette extractible jet",
+    "mitigeur de cuisine focus m41 jet chrome hansgrohe"
+   ]
+  }
+ },
+ {
+  "domaine": "officeeasy.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09548717046477357057/creative/CR00528530875785150465?region=FR",
+   "debut": "2023-06-30",
+   "fin": "2026-10-29",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR09548717046477357057",
+   "nom": "OfficeEasy"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 10358,
+   "titres": [
+    "telephone filaire",
+    "casque telephonique",
+    "gps kits bluetooth",
+    "talkie walkie",
+    "casques telephoniques sans fil",
+    "telephone conference",
+    "casque telephonique filaire",
+    "semi professionnel",
+    "poids lourds",
+    "pour telephone fixe",
+    "oreillettes et casques",
+    "chargeurs et batteries"
+   ]
+  }
+ },
+ {
+  "domaine": "manieredevoir.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02268819119811854337/creative/CR10142947779291381761?region=FR",
+   "debut": "2024-11-13",
+   "fin": "2026-10-28",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR02268819119811854337",
+   "nom": "MANIERE DE VOIR LIMITED"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 999,
+   "titres": [
+    "gift cards",
+    "anya leather beret black",
+    "vegan leather suede ribbed legging chocolate brown",
+    "black",
+    "signature basketball black",
+    "piece de resistance van gogh shirt black",
+    "knitted two tone jumpsuit with belt grey black",
+    "woven interlock puffer jacket black",
+    "somme braided chain leather shoulder bag beige",
+    "rosa ripstop parachute cargo pants sage",
+    "corset blazer dress with chain black",
+    "reversible eiffel towel grey"
+   ]
+  }
+ },
+ {
+  "domaine": "casaomnia.it",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05254923693888372737/creative/CR09317765866013589505?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR05254923693888372737",
+   "nom": "CASAOMNIA SRL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 886,
+   "titres": [
+    "shop",
+    "hydromassage badewanne capri",
+    "hydromassage bathtub capri",
+    "baignoire hydromassage capri",
+    "baignoire capri relax design",
+    "bathtub capri relax design",
+    "badewanne capri relax design",
+    "wall mounted kitchen mixer capri palazzani",
+    "mitigeur mural de cuisine capri palazzani",
+    "spueltischmischer fuer wandmontage capri palazzani",
+    "kitchen sink mixer capri palazzani",
+    "mitigeur evier de cuisne capri palazzani"
+   ]
+  }
+ },
+ {
+  "domaine": "iherb.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11920289341835837441/creative/CR07895943399671332865?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR11920289341835837441",
+   "nom": "iHerb, LLC"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "planetediscount.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05021936106220814337/creative/CR09001605248816513025?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR05021936106220814337",
+   "nom": "Planete Discount SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Linge de lit, Décoration, Cuisine et cadeaux originaux - Planete Discount",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "guerlain.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00007147650214264833/creative/CR07295737869132365825?region=FR",
+   "debut": "2023-06-05",
+   "fin": "2026-10-29",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR00007147650214264833",
+   "nom": "Guerlain SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ambientedirect.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04598465559334486017/creative/CR12906833537201602561?region=FR",
+   "debut": "2024-06-14",
+   "fin": "2026-10-28",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR04598465559334486017",
+   "nom": "Ambiente Direct GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 9338,
+   "titres": [
+    "bibo beistelltisch 37cm rund pid",
+    "outdoors armlehnstuhl stapelbar pid",
+    "ocean large sitzer outdoor sofa pid",
+    "margin portable led tischleuchte mit akku pid",
+    "oak weihnachtsbaumdecke 120cm pid",
+    "f24 bank pid",
+    "zero stuhl pid",
+    "over me d20 wand deckenleuchte pid",
+    "novo gartenhocker pid",
+    "shapes vase pid",
+    "voronoi iii led e27 filament 5w 22w pid",
+    "gravity topfuntersetzer pid"
+   ]
+  }
+ },
+ {
+  "domaine": "raja.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13754655786464706561/creative/CR05958445581855621121?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR13754655786464706561",
+   "nom": "RAJA SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4594,
+   "titres": [
+    "assiette en fibres vegetales ronde OFF FR",
+    "ruban adhesif double face pvc universel rajatape OFF FR",
+    "sachet papier imprime pour viennoiserie PDT157586",
+    "rouleaux essuie tout raja OFF",
+    "pantalon denim coton poches flottantes blaklader OFF FR",
+    "pack ruban papier kraft adhesif rajatape devidoir OFF FR",
+    "mini colis de pochettes adhesives documents ci inclus rajali",
+    "enveloppe mecanisable sans fenetre la couronne OFF FR",
+    "tendeur pour feuillard textile PDT01230",
+    "chariot derouleur pour feuillard textile PDT02503",
+    "sacs poubelle liens coulissants brabantia OFF FR",
+    "ruban adhesif polypropylene silencieux rajatape resistant mi"
+   ]
+  }
+ },
+ {
+  "domaine": "joinsezame.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03897908839478984705/creative/CR13941656480689160193?region=FR",
+   "debut": "2025-03-18",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03897908839478984705",
+   "nom": "Sezame"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1213,
+   "titres": [
+    "hotels paca",
+    "hotels bretagne",
+    "luxury gift for year old woman",
+    "luxury hotel cocktails",
+    "auvergne rhone alpes",
+    "christmas wellness gift",
+    "gift ideas for women",
+    "facial treatment in paris",
+    "private spa ile de france",
+    "massage gift card",
+    "fathers day gift",
+    "hotel spa"
+   ]
+  }
+ },
+ {
+  "domaine": "aircco.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07441593034359177217/creative/CR08605900359828766721?region=FR",
+   "debut": "2023-10-05",
+   "fin": "2026-10-28",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR07441593034359177217",
+   "nom": "aircco"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 17741,
+   "titres": [
+    "support sol pvc",
+    "goulotte 80x60 ivoire 2ml carton de pieces",
+    "carton accessoires ivoire",
+    "goulotte 80x60 blanche 2ml carton de pieces",
+    "carton de accessoires blanc",
+    "goulotte 110x75 ivoire 2ml carton de pieces",
+    "goulotte 110x75 blanche 2ml carton de pieces",
+    "joint lineraire 110x75mm ivoire carton de pieces",
+    "joint lineraire 110x75mm blanc carton de pieces",
+    "angle interieur 110x75mm ivoire carton de pieces",
+    "angle interieur 110x75mm blanc carton de pieces",
+    "angle exterieur 110x75mm ivoire carton de pieces"
+   ]
+  }
+ },
+ {
+  "domaine": "aureliacar.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05897016829284450305/creative/CR00386338355589152769?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR05897016829284450305",
+   "nom": "AURELIA CAR SRL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 22527,
+   "titres": [
+    "service clients",
+    "suivi commande",
+    "formulaire retractation",
+    "batterie varta blue dynamic c112x654144",
+    "alfa romeo c102x2286225",
+    "audi c102x2286226",
+    "bmw c102x2609052",
+    "citroen c102x2277092",
+    "dacia c102x2609071",
+    "fiat c102x2277095",
+    "ford c102x2286227",
+    "mercedes benz c102x2286231"
+   ]
+  }
+ },
+ {
+  "domaine": "skatedeluxe.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04193953324510216193/creative/CR06424071164032712705?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR04193953324510216193",
+   "nom": "skatedeluxe GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 3991,
+   "titres": [
+    "etnies kingpin schuh black black p319",
+    "es accel schuh brown gum p1277",
+    "jessup standard griptape black p1339",
+    "doh doh soft lenkgummi blue 88a 2er pack p1342",
+    "shortys dooks riser pads black 2er pack p2630",
+    "shortys dooks riser pads black 2er pack p2631",
+    "vans authentic schuh black white p2663",
+    "bones bearings reds kugellager red p2729",
+    "bones bearings super swiss kugellager inkl spacer blue p2731",
+    "tsg all terrain ellenbogenschuetzer black p2747",
+    "tsg all terrain knieschuetzer black p2748",
+    "shortys montageset kreuzschlitz p3058"
+   ]
+  }
+ },
+ {
+  "domaine": "deniseroobol.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14998238621851451393/creative/CR11859523388617785345?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR14998238621851451393",
+   "nom": "DENISE ROOBOL"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 89,
+   "titres": [
+    "xl shopper",
+    "xl shopper cafe latte",
+    "day night chain",
+    "mini wallet milky green",
+    "mini wallet white",
+    "mini messenger lila",
+    "physical giftcard",
+    "kopie van physical giftcard",
+    "dr cardholder cafe latte",
+    "dr cardholder black",
+    "dr cardholder cognac",
+    "dr cardholder vegan creme croco"
+   ]
+  }
+ },
+ {
+  "domaine": "rustica.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03117284995694067713/creative/CR11569332342715580417?region=FR",
+   "debut": "2024-07-19",
+   "fin": "2026-10-28",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR03117284995694067713",
+   "nom": "RUSTICA SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Jardinage : conseils et actualités sur Rustica.fr",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "aeyde.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10364036529432559617/creative/CR03864352294355075073?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR10364036529432559617",
+   "nom": "aeyde GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 608,
+   "titres": [
+    "gift card",
+    "leandra black calf",
+    "moa black nappa",
+    "moa creamy nappa",
+    "betty black nappa",
+    "betty creamy nappa",
+    "noel black calf",
+    "anna black nappa",
+    "anna hazelnut nappa",
+    "kirsten black nappa",
+    "kirsten creamy nappa",
+    "elise black nappa"
+   ]
+  }
+ },
+ {
+  "domaine": "izipizi.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02098703539755810817/creative/CR15378559831338123265?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR02098703539755810817",
+   "nom": "IZIPIZI SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 399,
+   "titres": [
+    "sun road golden canyon",
+    "sun navy blue",
+    "reading golden green",
+    "sun road black road",
+    "child yellow honey",
+    "reading frozen blue",
+    "screen light tortoise",
+    "child turquoise stone",
+    "screen kaki green",
+    "reading navy blue",
+    "sun kaki green",
+    "child tortoise"
+   ]
+  }
+ },
+ {
+  "domaine": "otrium.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05838547755856822273/creative/CR08957161236475150337?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR05838547755856822273",
+   "nom": "Otrium B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 44524,
+   "titres": [
+    "flats tulip140men latte",
+    "trouser navy navy",
+    "trouser mid grey mid grey",
+    "jacket white white",
+    "suit grey dark grey",
+    "essentials mott super slim fit contains organic cotton wal",
+    "ds james beach pants chimera",
+    "ds jagger shirt army green",
+    "ds victor high loafer provincial blue",
+    "grey tropical light grey",
+    "ds charlie shorts pearl",
+    "flats tulip144men blue greyness pearled ivory"
+   ]
+  }
+ },
+ {
+  "domaine": "ancdalle.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12108907331765403649/creative/CR08099013937372069889?region=FR",
+   "debut": "2024-11-03",
+   "fin": "2026-10-29",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR12108907331765403649",
+   "nom": "ANC dalle"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 391,
+   "titres": [
+    "calculateur terrasse composite formes rectangle",
+    "calculateur bardage composite",
+    "dalle cubique 3d2",
+    "boutique en ligne",
+    "dalle de sol helice",
+    "dalles sol eco 3d cubiques",
+    "dalles 3d amnoca",
+    "dalle eco damier",
+    "dalle de sol ultra light",
+    "dalles sol effet bois clipbois",
+    "dalle pleine pro damier",
+    "dalle sol larmee metal"
+   ]
+  }
+ },
+ {
+  "domaine": "clic-and-dalle.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13275817355876761601/creative/CR06185476230272253953?region=FR",
+   "debut": "2025-10-13",
+   "fin": "2026-10-29",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR13275817355876761601",
+   "nom": "TRYOME"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 78,
+   "titres": [
+    "dalle de garage clipsable classic noir effet damier polyprop",
+    "dalle de garage clipsable classic gris anthracite effet dami",
+    "dalle de garage clipsable classic gris clair effet damier po",
+    "dalle de garage clipsable classic brun effet damier polyprop",
+    "dalle de garage clipsable classic blanc effet damier polypro",
+    "dalle de garage clipsable classic bleu fonce effet damier po",
+    "dalle de garage clipsable classic bleu clair effet damier po",
+    "dalle de garage clipsable classic vert effet damier polyprop",
+    "dalle de garage clipsable classic vert vif effet damier poly",
+    "dalle de garage clipsable classic jaune effet damier polypro",
+    "dalle de garage clipsable classic orange effet damier polypr",
+    "dalle de garage clipsable classic rouge effet damier polypro"
+   ]
+  }
+ },
+ {
+  "domaine": "eaurel-broyeur-pompe.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08210161093922783233/creative/CR03350718821873745921?region=FR",
+   "debut": "2024-09-18",
+   "fin": "2026-10-29",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR08210161093922783233",
+   "nom": "EAU'REL PLOMBERIE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 71,
+   "titres": [
+    "shop",
+    "granules de neutralisation",
+    "sfa connect",
+    "kit de fixation",
+    "detartrant nettoyant sfa litres lot de",
+    "sanialarm",
+    "saniaccess",
+    "sanibest pro",
+    "sanibroyeur up",
+    "sanipack pro up",
+    "sanicompact",
+    "sanicompact elite"
+   ]
+  }
+ },
+ {
+  "domaine": "bambouland.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01913805850498039809/creative/CR02525646937068142593?region=FR",
+   "debut": "2026-01-19",
+   "fin": "2026-10-29",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR01913805850498039809",
+   "nom": "BBB LTD INTERNATIONAL / SARL LE PETIT TO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 117,
+   "titres": [
+    "boutique bambou stock dispo",
+    "lot de goupillons",
+    "echarpes en fibres de bambou green roots",
+    "echarpes en fibres de bambou violet hill",
+    "echarpes en fibres de bambou rain purple",
+    "foulards en fibres de bambou sky blue",
+    "panneaux en lattes de bambou epaisseur 19mm",
+    "kit de massage de rouleaux de bambous",
+    "lot de touillettes en bambou et un goupillon",
+    "lot de touillettes en bambou et goupillons",
+    "lot de touillettes en bambou",
+    "lot de pailles en bambou et goupillons"
+   ]
+  }
+ },
+ {
+  "domaine": "comptoirdubambou.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08064704140883787777/creative/CR13551516692495990785?region=FR",
+   "debut": "2026-03-25",
+   "fin": "2026-10-29",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR08064704140883787777",
+   "nom": "Comptoir du Bambou"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 133,
+   "titres": [
+    "boutique",
+    "plaid haut de gamme bambou",
+    "drap bain absorbant bambou",
+    "drap bain bambou moelleux",
+    "drap bain spa luxe",
+    "parure de lit",
+    "carte cadeau 100e",
+    "set bain design epure",
+    "set bain hotel luxe",
+    "couette plumette oie",
+    "couette plumette canard",
+    "taies doreiller volant satin de bambou"
+   ]
+  }
+ },
+ {
+  "domaine": "lesbulbesafleurs.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03471314064662069249/creative/CR14023954711279828993?region=FR",
+   "debut": "2026-01-05",
+   "fin": "2026-10-29",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR03471314064662069249",
+   "nom": "Koeman Flowerbulbs B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "tonnerredengrais.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05486054945150992385/creative/CR11500323230565007361?region=FR",
+   "debut": "2025-05-05",
+   "fin": "2026-10-29",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR05486054945150992385",
+   "nom": "SARL Loojabry"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 3,
+   "titres": [
+    "tonnerre dengrais grammes",
+    "tonnerre dengrais 8kg",
+    "tonnerre dengrais kg"
+   ]
+  }
+ },
+ {
+  "domaine": "sellero.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12820655920350494721/creative/CR02357347037256613889?region=FR",
+   "debut": "2025-01-21",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR12820655920350494721",
+   "nom": "Miroslav Janků"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Sellero.eu",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "blondeetbruneenlayette.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04886822344963653633/creative/CR11107166760422342657?region=FR",
+   "debut": "2026-06-18",
+   "fin": "2026-10-29",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR04886822344963653633",
+   "nom": "Bebel"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 76,
+   "titres": [
+    "cbat",
+    "cbc",
+    "cbm",
+    "cbpc",
+    "cbtt",
+    "mm",
+    "new mini",
+    "sac langer",
+    "trousse de toilette",
+    "trousse de toilette mini",
+    "pack de langes creme et amande",
+    "coffret 48h"
+   ]
+  }
+ },
+ {
+  "domaine": "petitmanteau.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10270075375279144961/creative/CR17395103824997253121?region=FR",
+   "debut": "2024-11-26",
+   "fin": "2026-10-28",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR10270075375279144961",
+   "nom": "Marie Thomas"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 304,
+   "titres": [
+    "veste legere bombardier",
+    "veste legere matelasse",
+    "veste legere femme grise",
+    "veste legere blazer",
+    "veste legere elegante",
+    "veste legere en cuir",
+    "veste legere vintage",
+    "veste legere capuche",
+    "veste legere",
+    "veste polaire vintage homme copie",
+    "parka bleu marine homme",
+    "parka courte homme"
+   ]
+  }
+ },
+ {
+  "domaine": "sarouel-de-bain.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07990635093402058753/creative/CR05511901070495842305?region=FR",
+   "debut": "2026-06-29",
+   "fin": "2026-10-29",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR07990635093402058753",
+   "nom": "Alhoudah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 329,
+   "titres": [
+    "boutique",
+    "shop",
+    "winkelen",
+    "store",
+    "loja",
+    "tienda",
+    "negozio",
+    "sarouel swimshort de bain kaki",
+    "harel swimshort khaki",
+    "ensemble combo ecru wassat",
+    "combo set ecru wassat",
+    "wassat combo set in ecru"
+   ]
+  }
+ },
+ {
+  "domaine": "le-mocassin.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00241558272216137729/creative/CR05986194815799263233?region=FR",
+   "debut": "2024-07-13",
+   "fin": "2026-10-29",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00241558272216137729",
+   "nom": "ELAA LLC"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 534,
+   "titres": [
+    "mocassins velours talon femme",
+    "mocassins souples elegants cuir veritable femme",
+    "mocassins glands classiques cuir lisse",
+    "mocassins bateau style vintage effet cuir homme",
+    "mocassins vernis chaine brillante fille",
+    "mocassins talons cuir verni femmes",
+    "mocassins decontractes toile jean homme",
+    "mocassins souples cuir veritable femme",
+    "mocassins semelles souples daim",
+    "mocassins souples en daim pour hommes",
+    "mocassins souples bout rond femmes",
+    "mocassins souples antiderapantes daim homme"
+   ]
+  }
+ },
+ {
+  "domaine": "le-mocassin-chic.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16337552000478609409/creative/CR18309928002164621313?region=FR",
+   "debut": "2026-01-20",
+   "fin": "2026-10-29",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR16337552000478609409",
+   "nom": "Egron Robin"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 593,
+   "titres": [
+    "mocassin homme cuir noir vernis",
+    "mocassin en cuir noir vernis talon",
+    "mocassin homme cuir marron vernis talon",
+    "mocassin en daim beige pour homme",
+    "mocassin daim bleu marine homme",
+    "mocassin daim camel homme chic",
+    "mocassin en daim beige talon pour homme",
+    "mocassin daim homme marron",
+    "mocassin homme daim noir",
+    "mocassin en cuir bleu lacet pour femme",
+    "mocassin lacets femme cuir noir",
+    "mocassin femme cuir souple dore"
+   ]
+  }
+ },
+ {
+  "domaine": "mocassinheritage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02049805380040523777/creative/CR18232852924252291073?region=FR",
+   "debut": "2026-03-20",
+   "fin": "2026-10-29",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR02049805380040523777",
+   "nom": "Julien Charretoire"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 118,
+   "titres": [
+    "mocassins homme orthopediques en cuir noir souple",
+    "mocassins en cuir marron homme",
+    "mocassins en cuir vernis noir plateforme pour homme",
+    "mocassins en cuir marron glands pour homme",
+    "mocassins orthopediques femme en cuir noir",
+    "mocassins en cuir noir plateforme pour femme",
+    "mocassins plateforme vernis noir pour femme",
+    "mocassins vernis noir noeud papillon pour femme",
+    "mocassins noirs talon style british pour femme",
+    "mocassins marron pour enfant",
+    "mocassins marron pour bebe fille",
+    "mocassins orthopediques noir pour femme"
+   ]
+  }
+ },
+ {
+  "domaine": "signature-mocassin.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01809392764580790273/creative/CR02917659872168247297?region=FR",
+   "debut": "2026-07-17",
+   "fin": "2026-10-27",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR01809392764580790273",
+   "nom": "LDR Ecom Group"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 157,
+   "titres": [
+    "mocassin homme semelle epaisse en suedine",
+    "mocassin compense confort",
+    "mocassin homme en suedine avec lacets",
+    "mocassin habille imprime floral",
+    "mocassin homme classique mors en cuir",
+    "mocassin homme plateau en cuir suede",
+    "mocassin homme picots en cuir tricolore avec lacets",
+    "mocassin homme confort ferme",
+    "mocassin picots en daim",
+    "mocassin daim classique bande",
+    "mocassin homme mors semelle epaisse",
+    "mocassin femme confort en tissu"
+   ]
+  }
+ },
+ {
+  "domaine": "lesmocassinstropeziens.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07714183819678449665/creative/CR17532404824119705601?region=FR",
+   "debut": "2025-06-01",
+   "fin": "2026-10-29",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR07714183819678449665",
+   "nom": "Regicom SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 16,
+   "titres": [
+    "accessoires mode xsl",
+    "mocassins femme xsl",
+    "mocassins homme xsl",
+    "boutique promotions xsl",
+    "entretien chaussures xsl",
+    "accessoires socquettes invisibles et xsl",
+    "ceintures en cuir xsl",
+    "accessoires cabas tendance xsl",
+    "chaussures mocassins xsl",
+    "destockage homme baskets homme xsl",
+    "magasin mocassins pxl",
+    "actualites magasin de mocassins pxl"
+   ]
+  }
+ },
+ {
+  "domaine": "sabotexpert.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16698446883906912257/creative/CR11906030196442005505?region=FR",
+   "debut": "2026-04-21",
+   "fin": "2026-10-29",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR16698446883906912257",
+   "nom": "Etrias Holding B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "lepetitsabotier.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01042414281003368449/creative/CR02111984557887586305?region=FR",
+   "debut": "2024-11-22",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01042414281003368449",
+   "nom": "E-Infinity"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 32,
+   "titres": [
+    "sandale daim double boucle verona",
+    "sabot mocassin napoli",
+    "sabot bostoni confort moelleux",
+    "bottes pluie chelsea impermeables femme",
+    "bottes fourrees plateforme nora",
+    "sabot daim fourre stockholm",
+    "products sandales double bride duosoft",
+    "brosse daim lepetitsabotier",
+    "spray impermeabilisant daim lepetitsabotier 100ml",
+    "products tokio sabots bride maintien",
+    "sabot daim enfant oslo",
+    "chausette lepetitsabotier"
+   ]
+  }
+ },
+ {
+  "domaine": "monchausson.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15444780745209413633/creative/CR17481509349992955905?region=FR",
+   "debut": "2026-03-11",
+   "fin": "2026-10-29",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR15444780745209413633",
+   "nom": "JADE FATIMA MELEDJE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 179,
+   "titres": [
+    "chaussondouxhomme",
+    "chaussoncuirhomme",
+    "chaussons hiver homme",
+    "chaussons mules femme",
+    "chaussons femme et homme",
+    "chaussons coton femme",
+    "chaussonsdouxfemme",
+    "chaussonsfemmehiver",
+    "chaussons thermiques homme",
+    "chaussons hiver",
+    "chaussonsdouxenfant",
+    "chaussons souple enfant"
+   ]
+  }
+ },
+ {
+  "domaine": "lecoinduchausson.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04353805307118354433/creative/CR12481287507499024385?region=FR",
+   "debut": "2025-10-04",
+   "fin": "2026-10-28",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR04353805307118354433",
+   "nom": "Sacarabany Constantin, Rama"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 201,
+   "titres": [
+    "boutique",
+    "chaussons chaussettes yoga antiderapants",
+    "chausson flash",
+    "pantoufle one piece adulte",
+    "claquettes sport scratch homme",
+    "bottines pantoufles",
+    "chausson sans semelle",
+    "lot de chaussons chaussettes femme",
+    "pantoufle semelle epaisse adulte",
+    "chaussons sabots fourres femme",
+    "chausson anti chute personne agee",
+    "sabots kawaii hello kitty"
+   ]
+  }
+ },
+ {
+  "domaine": "maisonduchausson.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09963723947990056961/creative/CR08602724540751020033?region=FR",
+   "debut": "2025-02-08",
+   "fin": "2026-10-29",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR09963723947990056961",
+   "nom": "Manon David"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 363,
+   "titres": [
+    "chausson classique hiver femme",
+    "chausson classique homme",
+    "chaussons pour femme fraise",
+    "chausson sandale en velours",
+    "chausson claquette femme",
+    "chaussons sandales ete",
+    "chausson hiver femme lapin",
+    "chausson femme fourres",
+    "chaussons bottes femme",
+    "chausson femme hiver panda",
+    "chaussons fourres pour homme",
+    "chausson smiley femme"
+   ]
+  }
+ },
+ {
+  "domaine": "chausson-univers.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10171459765067055105/creative/CR07135474849564065793?region=FR",
+   "debut": "2026-05-26",
+   "fin": "2026-10-29",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR10171459765067055105",
+   "nom": "LLL Assets LTD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 679,
+   "titres": [
+    "boutique",
+    "chaussette chausson epais carreaux femme",
+    "chausson chaussette molletonnee antiderapante femme",
+    "chaussons fausse peau fourrure homme",
+    "chausson chaussette motif lapin mignon",
+    "chaussons pantoufles fausse fourrure femmes",
+    "chausson chaussette doudou femme",
+    "chaussons classique fausse fourrure homme",
+    "chaussons fausse peau fourrure femmes",
+    "chaussons sandales croisees fausse fourrure femmes",
+    "chausson laine epais chaud femme",
+    "chausson confortable laine tressee"
+   ]
+  }
+ },
+ {
+  "domaine": "univers-chaussons.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12666709311615926273/creative/CR10952924700887482369?region=FR",
+   "debut": "2025-12-10",
+   "fin": "2026-10-28",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR12666709311615926273",
+   "nom": "Akla TABADI Epse Pardessus"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 971,
+   "titres": [
+    "chausson polair coton oursons",
+    "chaussons femme ballerines chaudes elegantes",
+    "charentaises homme chaudes traditionnelles noirs et bleu",
+    "chaussons originaux homme rigolo cocooning cadeau",
+    "bottine chausson homme cuir souple",
+    "chausson de jazz en cuir",
+    "chaussons cuir homme modernes semelle flexible",
+    "chaussons cuir bout ouvert homme ete",
+    "chaussons cuir bout ouvert homme ete noirs et blancs",
+    "chaussons cuir semelle lisse homme interieur rouges",
+    "chaussons cuir semelle lisse homme interieur bordeaux",
+    "chaussons cuir semelle lisse homme interieur cafes"
+   ]
+  }
+ },
+ {
+  "domaine": "boutique-chaussons.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13405568266349314049/creative/CR00037830467080159233?region=FR",
+   "debut": "2025-09-08",
+   "fin": "2026-10-29",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR13405568266349314049",
+   "nom": "WoolFit GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 867,
+   "titres": [
+    "Individueller Geschenkgutschein",
+    "Varomed vital Genua marine",
+    "Varomed vital Genua schwarz",
+    "Varomed vital Genua Winter II bordo",
+    "Varomed vital Genua Winter II marine",
+    "WoolFit Filzpantoffeln Footprint mit Herzen pink",
+    "Varomed Verbandschuhe Genua Colour burgund",
+    "Varomed Verbandschuhe Genua Colour malve",
+    "Varomed Verbandschuhe Genua Colour petrol",
+    "Varomed vital Damen Hausschuhe Genua Colour aquamarin",
+    "Varomed vital Genua bordo",
+    "WoolFit Yeti hohe Filzhausschuhe mit Naturgummisohle dunkelr"
+   ]
+  }
+ },
+ {
+  "domaine": "maroc-argan.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16899429053889511425/creative/CR09413273844048723969?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR16899429053889511425",
+   "nom": "LONG Yan"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Maroc Argan",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "badminton-shop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00947036577916256257/creative/CR05347362840481103873?region=FR",
+   "debut": "2025-06-25",
+   "fin": "2026-10-29",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR00947036577916256257",
+   "nom": "Racket House ApS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 931,
+   "titres": [
+    "shop",
+    "rsl cambridge dame jakke sort",
+    "mizuno wave luminous women white glacial patgreen",
+    "asics gel sky elite gs white lagoon",
+    "mizuno wave luminous neon flame black",
+    "mizuno wave mirage neon flame black",
+    "asics blade ff black safety yellow",
+    "asics sky elite ff illusion blue white",
+    "victor vghs hendra setiawan black gold",
+    "victor a970 ace junior black",
+    "victor p9200td black gold",
+    "mizuno wave stealth neo black oyster mp gold"
+   ]
+  }
+ },
+ {
+  "domaine": "espritbadminton.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11709427029085519873/creative/CR10112648623264104449?region=FR",
+   "debut": "2024-04-03",
+   "fin": "2026-10-28",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR11709427029085519873",
+   "nom": "Esprit Badminton"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "snowboards.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09812243268958683137/creative/CR07722614273544814593?region=FR",
+   "debut": "2024-11-25",
+   "fin": "2026-10-29",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR09812243268958683137",
+   "nom": "Sideways Europe B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 3533,
+   "titres": [
+    "holmenkol natural wax fluid ml",
+    "holmenkol natural skiwax stick",
+    "holmenkol natural skiwax paste",
+    "holmenkol natural wax spray",
+    "holmenkol natural wax bar",
+    "holmenkol alphamix yellow liquid",
+    "holmenkol betamix red liquid",
+    "holmenkol ultramix blue liquid",
+    "holmenkol schuss liquid yellow red blue 3x100ml",
+    "holmenkol betamix liquid set",
+    "holmenkol alphamix yellow 150g",
+    "holmenkol betamix red"
+   ]
+  }
+ },
+ {
+  "domaine": "snowboardpascher.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01933071390160715777/creative/CR14668481856182157313?region=FR",
+   "debut": "2023-03-05",
+   "fin": "2026-10-29",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR01933071390160715777",
+   "nom": "KOREMI"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 341,
+   "titres": [
+    "fixation rage mp180 pale mixte snowboard",
+    "boots c20 nidus homme snowboard",
+    "protection dorsale komperdell ski snowboard",
+    "textile wash 250ml toko",
+    "crosse de hockey tac",
+    "luge pelle avec poignee hamax",
+    "masque neoprene komperdell ski snowboard",
+    "bonnet khan elementerre",
+    "bonnet commanche elementerre",
+    "bonnet cheyenne elementerre",
+    "bonnet foulard multifonction violet fuse",
+    "bonnet foulard multifonction enfant fuse"
+   ]
+  }
+ },
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ok-patinage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04382842670473543681/creative/CR08297774612830224385?region=FR",
+   "debut": "2025-04-26",
+   "fin": "2026-10-29",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR04382842670473543681",
+   "nom": "OK SPORTS OK PATINAGE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2013,
+   "titres": [
+    "best sellers",
+    "new products",
+    "prices drop",
+    "tape noir mm",
+    "wilson lames majestic",
+    "wilson lames coronation ace",
+    "wilson lames four ace",
+    "wilson lames gold seal",
+    "mk lames professional",
+    "mk lames dance",
+    "paramount lames",
+    "paramount lames dance"
+   ]
+  }
+ },
+ {
+  "domaine": "pneus.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15511961721710313473/creative/CR14508916502511484929?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR15511961721710313473",
+   "nom": "ShopForward B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 54,
+   "titres": [
+    "pneus ete",
+    "pneus hiver",
+    "pneus toutes saisons",
+    "chopper cruiser",
+    "quad tout terrain",
+    "pneus competition",
+    "scooter cyclomoteur",
+    "supersport route",
+    "sport tourisme",
+    "tout terrain offroad suv 4x4",
+    "tout terrain",
+    "pneus autoroute"
+   ]
+  }
+ },
+ {
+  "domaine": "autoradioplaza.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15360311219672055809/creative/CR09548208110032650241?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR15360311219672055809",
+   "nom": "Avison B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 230,
+   "titres": [
+    "navigation for vw seat skoda carplay android",
+    "car radio navigation for seat ibiza playstore dab wifi 16gb",
+    "universal din navigation playstore dab wifi 16gb",
+    "car radio nav gps for mercedes touchscreen playstore dab wif",
+    "universal dab antenna with usb module",
+    "hd universal reversing camera compact waterproof rca",
+    "mib quadlock new to old connector",
+    "license plate holder with camera nightvision rca universal",
+    "rns fascia panel for vw polo",
+    "antenna amplifier with fakra connector universal",
+    "car radio nav gps for bmw e39 playstore dab wifi 16gb",
+    "car radio gps for opel piano black playstore dab wifi 16gb"
+   ]
+  }
+ },
+ {
+  "domaine": "autoradios-gps.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10489245065312993281/creative/CR16123993719576723457?region=FR",
+   "debut": "2025-10-10",
+   "fin": "2026-10-29",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR10489245065312993281",
+   "nom": "HighTech Privee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2402,
+   "titres": [
+    "android apple carplay toyota chr de",
+    "ecran tactile carplay et android dodge charger",
+    "navigation gps bmw x1 e84",
+    "navigation gps citroen crosser",
+    "autoradio carplay android hummer h2 de ecran qled gps",
+    "carplay gps peugeot",
+    "carplay gps iveco daily",
+    "carplay gps alfa romeo mito",
+    "carplay gps citroen c3 picasso",
+    "carplay gps hummer h2",
+    "carplay gps opel mokka",
+    "ecran tactile carplay et android auto mazda cx cx"
+   ]
+  }
+ },
+ {
+  "domaine": "sebastoautoradio.net",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15824447264241221633/creative/CR15003608774080462849?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR15824447264241221633",
+   "nom": "SEBASTO AUTO RADIO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2731,
+   "titres": [
+    "haut parleur",
+    "gps video",
+    "caisson de basse",
+    "connectiques et supports",
+    "meilleures ventes",
+    "ecran video",
+    "gamme marine",
+    "interface commande volant",
+    "support autoradio",
+    "connecteur autoradio",
+    "support haut parleurs",
+    "connecteur haut parleurs"
+   ]
+  }
+ },
+ {
+  "domaine": "retroviseurcaravane.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18428780845440434177/creative/CR08899381900435521537?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR18428780845440434177",
+   "nom": "D-Solution internet & reclamebureau"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "La plus large gamme de miroirs de caravane sur mesure",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "misterechappement.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17358944649951051777/creative/CR01163795038950391809?region=FR",
+   "debut": "2025-07-28",
+   "fin": "2026-10-28",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR17358944649951051777",
+   "nom": "SATISFACTION SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Misterechappement",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "dominator-echappement.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00407716709923815425/creative/CR16206431390575624193?region=FR",
+   "debut": "2025-12-04",
+   "fin": "2026-10-29",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR00407716709923815425",
+   "nom": "DOMINATOR GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Échappement de la moto Dominator - fabricant",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stylopub.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01603362006570631169/creative/CR12977605510088884225?region=FR",
+   "debut": "2025-03-30",
+   "fin": "2026-10-29",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR01603362006570631169",
+   "nom": "STYLO PUB"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 103,
+   "titres": [
+    "sty maxs",
+    "sty gladiator",
+    "sty maxco",
+    "sty winnercl",
+    "sty doppioct",
+    "sty doppiosa",
+    "sty metal2",
+    "sty joa",
+    "sty a302",
+    "sty b1c1f",
+    "sty a125",
+    "sty sonis"
+   ]
+  }
+ },
+ {
+  "domaine": "stylosenligne.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05946260879895953409/creative/CR09641881930873962497?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR05946260879895953409",
+   "nom": "ALPHA CONCEPT PLUS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1131,
+   "titres": [
+    "fisher stylo pocket navette",
+    "recharge bille noire moyenne swiss type parker generique",
+    "cartouches bleues effacables standards pelikan boite de",
+    "recharge sheaffer roller bleue",
+    "stylo roller swift finition palladium lamy",
+    "stylo roller lamy swift finition laque noire mate",
+    "stylo bille multifonction couleurs lamy multi system noir ma",
+    "stylo lamy multi fonctions cp1 tri pen acier mat bille noire",
+    "recharge roller bleue p8127 p8126 schmidt",
+    "recharge roller m66 bleue effacable moyenne pour roller sans",
+    "recharge roller m66 noire moyenne sans capuchon lamy",
+    "recharge geante m16 bleue lamy epaisseur moyenne pour stylo "
+   ]
+  }
+ },
+ {
+  "domaine": "stylos-declinaisons.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06854845629223403521/creative/CR12278009024661684225?region=FR",
+   "debut": "2023-10-25",
+   "fin": "2026-10-29",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR06854845629223403521",
+   "nom": "TECOUERES BENJAMIN"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 111,
+   "titres": [
+    "stylo bois personnalisable chene sud fabrique main france ca",
+    "stylo bois personnalisable ebene macassar fabrique main fran",
+    "stylo bois personnalisable noyer hautes pyrenees fabrique ma",
+    "stylo bois personnalisable olivier italie fabrique main fran",
+    "stylo bois personnalisable padouk rouge afrique fabrique mai",
+    "stylo roller premium bois olivier italie fabrique main franc",
+    "stylo roller premium bois chene sud fabrique main france cad",
+    "stylo roller premium bois ebene macassar fabrique main franc",
+    "stylo roller premium bois noyer hautes pyrenees fabrique mai",
+    "stylo roller premium bois padouk rouge afrique fabrique main",
+    "stylo plume premium bois noyer hautes pyrenees fabrique main",
+    "stylo plume premium bois chene sud francais fabrique main fr"
+   ]
+  }
+ },
+ {
+  "domaine": "cotemosaique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03057227574640902145/creative/CR01559217748586790913?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR03057227574640902145",
+   "nom": "Côté Mosaïque SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1299,
+   "titres": [
+    "support bois bougeoir coeur decorer mosaique",
+    "mosaique emaux briare aster ag34 bleu azur",
+    "emaux de briare bahamas ag75 bleu turquoise",
+    "emaux de briare bahia ag73 vert amande",
+    "emaux de briare buis ag31 vert sapin",
+    "emaux de briare californie ag17 bleu vert eau",
+    "mosaique emaux briare camel ag13 jaune paille",
+    "emaux de briare camelia ag71 rose layette",
+    "mosaique emaux briare caraibes ag6 bleu fonce",
+    "emaux de briare clairiere ag21 vert printemps",
+    "mosaique emaux briare coriandre ag35 caramel",
+    "mosaique emaux briare danube ag33 bleu nuit"
+   ]
+  }
+ },
+ {
+  "domaine": "mosaique-photo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14615340019670319105/creative/CR01336916580717559809?region=FR",
+   "debut": "2025-05-14",
+   "fin": "2026-10-29",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR14615340019670319105",
+   "nom": "XXLPIX GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 25,
+   "titres": [
+    "poster photo mosaique",
+    "montage photo mosaique",
+    "application mosaique photo",
+    "mosaique photo",
+    "toile mosaique",
+    "creer mosaique",
+    "protection des donnees",
+    "cheque cadeau",
+    "voici une photo mosaique",
+    "mosaique plexiglas",
+    "image mosaique",
+    "mosaique photo en ligne"
+   ]
+  }
+ },
+ {
+  "domaine": "concept-mosaique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11173607078402981889/creative/CR04360324981574336513?region=FR",
+   "debut": "2024-07-16",
+   "fin": "2026-10-28",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR11173607078402981889",
+   "nom": "CONCEPT MOSAIQUE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3549,
+   "titres": [
+    "meilleures ventes",
+    "emaux de verre onix",
+    "peigne 35mm",
+    "cermijoint hrc blanc pot de kg",
+    "colle litoelastic evo pour revetement polyester",
+    "disque diamant special mosaiques",
+    "emaux de verre 25002c",
+    "emaux de verre 25007c",
+    "emaux de verre 2502a",
+    "emaux de verre 2508a",
+    "emaux de verre 2514b",
+    "emaux de verre 2516b"
+   ]
+  }
+ }
+]
