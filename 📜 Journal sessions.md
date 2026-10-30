@@ -8,6 +8,23 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-30] — Chasse aux sites de niche : passe 6 livrée (59 sites), passe 7 lancée
+
+**Contexte.** La passe 6 a cherché 102 mots neufs, lancés à 2 h 49. Pendant ce temps, Raji a vérifié la passe 5 et retenu 8 sites.
+
+**Fait.**
+- Tri sur les produits du plan du site : 1 711 domaines à trier, 1 131 gardés, 580 écartés. Le tri a été réparti en 4 parts, jugées en parallèle avec les mêmes règles écrites.
+- Contrôle des campagnes : 95 candidats passent la règle de l'annonce, et 59 sont gardés après lecture de leur catalogue. Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-30 — Chasse sites de niche FR (passe 6)`, avec sa page « liens à vérifier » (commit 6b43a68).
+- Écartés au jugement : les généralistes (pièce moto, nautisme, plongée, salle de bain, modélisme, ustensiles de cuisine), les marques et enseignes connues (Cyrillus, Micromania, Miele, Rituals, Steelcase, Benuta), le vin (gate HALAL) et les services d'impression.
+- Choix de Raji sur la passe 5, inscrits au registre : les 5 boutiques de mocassins, lepetitsabotier.com, blondeetbruneenlayette.com et sarouel-de-bain.fr.
+- Règle précisée : une boutique alimentaire d'un seul produit reste gardée quand un seul article contient de l'alcool, comme la boutique de friandises pour chien avec un article au porc.
+- Correction de l'entrée précédente : la passe 5 comptait 6 boutiques de chaussons, pas 7.
+- Au total, 662 sites livrés depuis le 27-10.
+
+**En attente.** 10 sites passent la règle mais restent sans décision. Six répondent 403 : armoireplus.fr, latour-remorques.fr, master-outillage.com, outillage2000.com, sacet.com et petiteboussole.com. Les pages de sellero.eu, archonia.com, tissuslionel.com et resines-et-moulages.com ne se lisent pas.
+
+**Prochaine étape.** Passe 7 lancée à 13 h 39 sur 102 mots neufs. Ensuite : tri sur les produits, contrôle des campagnes, note, puis passe 8 sur des mots neufs.
+
 ## [2026-10-30] — Chasse aux sites de niche : passe 5 livrée (39 sites), passe 6 lancée
 
 **Contexte.** La passe 5 avait repris le 29-10 à 21 h 08, après la passe de rattrapage. Règle de Raji : juger la niche sur les produits du plan du site, jamais sur le seul nom.
