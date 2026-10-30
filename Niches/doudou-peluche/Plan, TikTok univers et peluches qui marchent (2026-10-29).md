@@ -15,6 +15,9 @@ date: 2026-10-29
 > [!warning] Lot partiel au 29/10, bloqué sur les crédits Flora
 > `BILLING_NOT_ENOUGH_CREDITS` en cours de lot. Obtenu : 4 bases 9:16, le rush pingouin, une scène de carrousel, 6 sorties publiables. Manquent les rushes panda et renard et 8 scènes de carrousel. État détaillé et coût réel : `creas-meta/tiktok/README.md`.
 
+> [!important] Virage du 30/10 : paysages, citrouille abandonnée
+> Raji écarte les fonds du 29/10 (gros plans écrasés en bokeh) et désigne `ca-hiver.png` et `ca-highland.png` comme référence de rendu : vrai paysage, peluche petite, horizon visible. Trois bases refaites par `creas-meta/paysages.py` (pilote ChatGPT, Flora toujours à sec). L'univers citrouille et l'habillage Halloween sont abandonnés, un seul titre par peluche. L'ours bouclé sort du lot. Détail : `creas-meta/tiktok/README.md`.
+
 ## Décisions de Raji (29/10)
 
 1. Le mouvement jambes et corps des `rushes/kw-*.mp4` va **dans le décor univers**, pas sur fond studio uni.
