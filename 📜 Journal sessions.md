@@ -8,6 +8,20 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-30] — Chasse aux sites de niche : passe 5 livrée (39 sites), passe 6 lancée
+
+**Contexte.** La passe 5 avait repris le 29-10 à 21 h 08, après la passe de rattrapage. Règle de Raji : juger la niche sur les produits du plan du site, jamais sur le seul nom.
+
+**Fait.**
+- Tri sur les produits : 1 250 domaines lus, 482 gardés, 768 écartés (services, généralistes, marques connues, mode femme et cosmétiques au gate HALAL, 25 sites morts).
+- Contrôle des campagnes : 72 candidats. 39 gardés après lecture de leur catalogue complet, dont chaussons (7), mocassins (5), sabots, badminton, autoradios GPS, mosaïque, stylos et dalles. Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-30 — Chasse sites de niche FR (passe 5)`, avec sa page « liens à vérifier » (commit 499b94b).
+- Écartés au jugement : les généralistes (vêtements de travail, salle de bain, téléphonie, pièces auto, glisse), les enseignes (RAJA, iHerb, Otrium), les marques connues (Guerlain, Izipizi) et, au gate HALAL, la mode femme, la maroquinerie femme et les cosmétiques à l'argan.
+- Au total, 603 sites livrés depuis le 27-10.
+
+**En attente.** Sept candidats restent sans décision, faute de page lisible : armoireplus.fr, latour-remorques.fr, master-outillage.com, outillage2000.com, sacet.com et petiteboussole.com répondent 403 ; sellero.eu (boutique tchèque) n'affiche aucun produit sur son accueil.
+
+**Prochaine étape.** Passe 6 lancée le 30-10 à 2 h 49 sur 102 mots neufs (`2026-10-30 — Chasse sites de niche FR (passe 6)/_donnees/mots.txt`) : cuisine, maison, jardin, sport, mode homme, alimentation, santé. Ensuite : tri sur les produits, contrôle des campagnes, note, puis passe 7 sans attendre.
+
 ## [2026-10-29] — Chasse aux sites de niche : passe de rattrapage livrée (45 sites), passe 5 reprise
 
 **Contexte.** Les passes 2 à 4 avaient écarté 3 887 domaines sur leur seul nom. Raji : « base-toi sur leur sitemap à chaque fois ». Il a mis la passe 5 en pause et demandé une passe de rattrapage, sans remontrer les sites déjà vus en passes 1 à 4. Il a aussi corrigé une règle que j'avais ajoutée : seuls comptent les sites qui ont des campagnes Google Ads en France, quels que soient leur pays et leur langue.
