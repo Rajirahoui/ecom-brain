@@ -1,0 +1,52 @@
+# Tri d'une passe de la chasse aux sites de niche — règles
+
+Raji cherche des **boutiques de niche** qui font de la publicité Google Shopping en France : un site dont les produits tiennent en un mot (miroirs, horloges murales, poufs, mocassins, chaussons, dalles de garage, sacs à langer, rétroviseurs de caravane). Plusieurs modèles d'une même chose, chez un petit vendeur. Ce tri vient AVANT le contrôle des campagnes : il retire seulement ce qui n'est clairement pas une boutique de niche. Le catalogue et les campagnes trancheront le reste plus tard.
+
+**Règle de doute : dans le doute, GARDE.** Un site gardé à tort coûte un contrôle ; un site écarté à tort est perdu pour Raji.
+
+## Format des lignes
+
+- `domaine | N produits : titre · titre · …` : noms des pages produit lus dans le plan du site (12 au plus, coupés à 60 caractères). **Juge sur ces produits**, jamais sur le seul nom de domaine.
+- `domaine | sans plan : <titre>` : plan du site illisible ; il ne reste que le titre de la page d'accueil. Juge sur ce titre.
+- `domaine | sans plan : bloque` : site protégé. Garde-le.
+
+## Ne fait jamais écarter un site
+
+- Le pays, la langue ou l'extension du domaine (Québec, Allemagne, .br, .jp, site en anglais) : Raji veut tous ceux qui ont des campagnes en France.
+- Le fait d'être fabricant.
+
+## Garde
+
+- Une boutique d'un seul type de produit, étrangère comprise.
+- Un site « sans plan » dont le titre évoque une boutique d'un seul type de produit ; un fabricant B2B d'un seul produit, dans le doute.
+- Une boutique mixte homme et femme quand il y a des produits pour homme (mocassins, chaussons, kimonos de JJB, manteaux).
+- Un spécialiste d'un seul sport (badminton, boxe thaï, hockey, snowboard).
+- Une boutique de friandises pour chien, même avec un article au porc.
+- Les articles musulmans : siwak, nigelle, bakhoor, sarouel, gandoura, qamis, layette.
+- Les boutiques en ligne de globes, pneus, autoradios, couettes, mosaïque, extincteurs, onduleurs, et en général de toute famille de produits étroite.
+- Une boutique alimentaire d'un seul produit (miel, safran, pistaches, nougat, loukoums, chocolats, desserts), même si un article contient de l'alcool (truffe au rhum) : la niche reste licite, comme la boutique de friandises pour chien avec un article au porc. Écarte seulement quand l'alcool ou le porc est le cœur du catalogue.
+
+## Écarte
+
+- **Services et commerces locaux** : restaurants (fréquents : un mot comme « mandoline » ou « pichet » ramène des restaurants), traiteurs, hôtels, gîtes, laveries, avocats, dentistes, médecins, écoles, cours, clubs, écoles de sport, serruriers, entreprises de dépannage, installateurs et artisans qui vendent une pose dans leur région, entretien d'extincteurs, location, immobilier, concessionnaires auto, magasins physiques d'une seule ville.
+- **Pas une boutique** : logiciel, SaaS, application, blog, média, magazine, forum, wiki, annuaire, site d'entreprise industrielle (semi-conducteurs, chimie lourde), site vide ou de démonstration (« hello world », lorem ipsum), domaine parqué ou à vendre, site d'articles sans produit (contenu SEO, articles en indonésien, etc.).
+- **Généralistes** : plusieurs familles de produits sans lien (meubles + déco + cuisine ; fournitures de bureau ; cadeaux ; grand magasin ; place de marché ; enseigne ou grande chaîne comme Amazon, Leroy Merlin, Decathlon, Cdiscount, Manomano ; généraliste de la pêche ; généraliste de la glisse qui mêle plusieurs sports).
+- **Marques connues** : grandes marques grand public (maisons de mode, Duplicolor, Selle SMP, Selle San Marco, snowboards Rome, Ride, Jones ou Capita, Li-Ning, 123pneus, Nashi Argan, Guerlain, Izipizi).
+- **Gate HALAL (veto)** :
+  - mode femme, bijoux femme, chaussures femme, lingerie, maroquinerie femme ;
+  - cosmétiques : savons, huile d'argan et huiles cosmétiques, soins de la peau, soins des cheveux, parfums, maquillage ;
+  - alcool (vin, bière, spiritueux, cidre, kits de vinification), porc, bonbons à la gélatine ;
+  - jeux d'argent, CBD et cannabis, produits pour adultes ;
+  - objets religieux d'autres cultes (statues de Bouddha, objets hindous ou chrétiens, poudre de Holi), astrologie, numérologie, lithothérapie, tarot, voyance ;
+  - contrefaçons, IPTV ;
+  - tout produit qui ne se montre pas sans femme.
+
+## Exemples des passes précédentes
+
+- Écartés : restaurant « Mandoline Grill Haus » ; infineon.com (semi-conducteurs) ; installateurs de stores au Québec ; leurredelapeche.fr (généraliste de la pêche) ; savonches.com (fausses doudounes Canada Goose) ; dalletek.co (IPTV) ; sugargang.com (bonbons) ; boutiques de savon et d'argan ; boutiques de vin.
+- Gardés : boutiques de mocassins, de chaussons, de sabots ; boutique de dalles de garage ; boutique de bulbes à fleurs ; boutique de sacs à langer ; boutiques d'autoradios GPS ; boutique de kimonos de JJB ; boutique de siwak.
+- Passe 6, écartés : poseurs de sols en résine, d'escaliers ou de carports avec des pages par ville ; réseau de la marque Jacuzzi et ses concessionnaires ; Aquarelle (livraison de fleurs) ; kamadojoe.com (marque connue) ; boutiques de tricot brésiliennes (mode femme) ; chocolats-yannickalleno.com (marque de grand chef).
+- Passe 6, gardés : fabricants de jacuzzis d'un seul produit ; catalogues d'enseignes néon ; chocolatiers avec une truffe alcoolisée.
+- Règle des artisans : écarte quand les titres situent l'activité dans des villes ou une région, ou montrent surtout un service (pose, installation, entretien, réalisations par commune) ; garde quand ils montrent des modèles ou un catalogue.
+- Passe 6, jugement final, gardés : boutiques de tissus au mètre et de mercerie ; un seul loisir (modélisme naval, kits de broderie, broderie diamant, laine et crochet).
+- Passe 6, jugement final, écartés : les grandes surfaces d'un univers entier, avec des milliers de produits et de grandes marques (pièce moto, nautisme, plongée, modélisme toutes échelles, salle de bain et plomberie) ; les grands e-commerçants européens, même sur une seule niche (Benuta pour le tapis, stoffe.de pour le tissu).
