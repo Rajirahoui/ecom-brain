@@ -113,3 +113,45 @@ contre son packshot fournisseur, citrouilles lisses jamais sculptées, aucun chi
 inventé, aucune urgence ni rareté fabriquée, aucun prix barré. `Livraison offerte` est l'offre
 réelle et permanente du site. Les deux pages de destination sont ACTIVE et servies
 (`onlineStoreUrl` relu le 30/10).
+
+## Carrousel « sous la pluie » (30/10)
+
+L'ours beige tout bouclé abandonné une nuit de pluie, qui regarde par la fenêtre un enfant dormir avec sa peluche. Sept slides, quatre ouvertures et deux fins à tester, soit **huit carrousels** depuis le même pool de dix images. Script : `creas-meta/pluie.py`, séparé de `tiktok.py` dont il importe les helpers.
+
+| # | Image | Légende |
+|---|---|---|
+| 1 | l'ours caché, méconnaissable (4 variantes) | Personne ne l'a cherché. |
+| 2 | révélation : il est assis, trempé, sur le trottoir | Lui, il n'a jamais eu de chambre. |
+| 3 | la rue vide sous la pluie, lui tout petit au bord | Il connaît le bruit des portes qui se ferment. |
+| 4 | la fenêtre éclairée, vue d'en bas, lui de dos | Et puis il y a cette fenêtre. |
+| 5 | vu depuis la rue : un enfant dort, sa peluche floue contre lui | Quelqu'un, là-haut, dort bien. |
+| 6 | **fin `adopte`** l'enfant le serre, l'ours sec et propre | Cette nuit, ils sont deux à ne plus avoir froid. |
+| 6 | **fin `attend`** lui de dos, seul, la fenêtre toujours allumée | Il attend encore. |
+| 7 | packshot catalogue + CTA, zéro génération | Peluche ours beige tout bouclé · 29 cm |
+
+Les huit dossiers : `pluie-{carton,sac,feuilles,vitre}-{adopte,attend}`.
+
+### Les appels pris
+
+- **L'ours est trempé mais intact** : aucune déchirure, tache, couture défaite ni œil manquant. On vend du neuf, montrer le produit abîmé serait une description fausse autant qu'un mauvais signal. La pluie fait la tristesse, pas l'usure.
+- **Il est toujours assis**, jamais debout, jamais en marche : c'est sa posture au catalogue (ruling du 29/10).
+- **Le slide 05 ne montre pas notre ours.** L'enfant dort avec une peluche floue vue de dos : y mettre notre produit viderait l'histoire de son sens.
+- **Slides en JPEG qualité 92.** Huit carrousels de sept slides en PNG pesaient 140 Mo dans le dépôt, contre 23 Mo en JPEG. TikTok réencode de toute façon.
+- **Les slides 02 à 05 sont générés une fois** et partagés par les huit : dix images au lieu de cinquante-six.
+- **Fin `attend` : la fenêtre reste allumée** alors que la consigne demandait qu'elle s'éteigne. Gardé tel quel, la vie qui continue là-haut sert mieux « Il attend encore. » que le noir.
+- **Espace insécable dans « 29 cm »** sur la carte CTA, sinon le nom se coupe entre le nombre et l'unité.
+
+### Gate HALAL
+
+Aucune femme, aucun visage d'homme, un seul garçon sur les slides 05 et 06 `adopte`, la peluche déjà aimée reste floue et de dos. Produit contrôlé contre son packshot fournisseur et intact sur toutes les scènes. Aucun texte généré par un modèle, aucun chiffre ni avis inventé, aucune urgence fabriquée. Page de destination ACTIVE et servie le 30/10.
+
+### Coût
+
+Dix scènes sur le quota images ChatGPT de Raji, zéro crédit Flora. Aucune reprise.
+
+### Refaire
+
+```
+python3 pluie.py --scenes    # les 10 scènes, reprend où ça s'est arrêté
+python3 pluie.py --monter    # les 8 carrousels de 7 slides
+```
