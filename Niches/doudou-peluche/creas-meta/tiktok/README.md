@@ -116,7 +116,7 @@ réelle et permanente du site. Les deux pages de destination sont ACTIVE et serv
 
 ## Carrousel « sous la pluie » (30/10)
 
-L'ours beige tout bouclé abandonné une nuit de pluie, qui regarde par la fenêtre un enfant dormir avec sa peluche. Sept slides, quatre ouvertures et deux fins à tester, soit **huit carrousels** depuis le même pool de dix images. Script : `creas-meta/pluie.py`, séparé de `tiktok.py` dont il importe les helpers.
+L'ours beige tout bouclé abandonné une nuit de pluie, qui regarde par la fenêtre un enfant dormir avec sa peluche. Sept slides, quatre ouvertures et deux fins à tester, soit **huit carrousels** depuis le même pool de onze images. Script : `creas-meta/pluie.py`, séparé de `tiktok.py` dont il importe les helpers.
 
 | # | Image | Légende |
 |---|---|---|
@@ -127,7 +127,7 @@ L'ours beige tout bouclé abandonné une nuit de pluie, qui regarde par la fenê
 | 5 | vu depuis la rue : un enfant dort, sa peluche floue contre lui | Quelqu'un, là-haut, dort bien. |
 | 6 | **fin `adopte`** l'enfant le serre, l'ours sec et propre | Cette nuit, ils sont deux à ne plus avoir froid. |
 | 6 | **fin `attend`** lui de dos, seul, la fenêtre toujours allumée | Il attend encore. |
-| 7 | packshot catalogue + CTA, zéro génération | Peluche ours beige tout bouclé · 29 cm |
+| 7 | l'ours sec, chez lui, sur un lit fait au matin, CTA posé sur un voile bas | Peluche ours beige tout bouclé · 29 cm |
 
 Les huit dossiers : `pluie-{carton,sac,feuilles,vitre}-{adopte,attend}`.
 
@@ -137,7 +137,8 @@ Les huit dossiers : `pluie-{carton,sac,feuilles,vitre}-{adopte,attend}`.
 - **Il est toujours assis**, jamais debout, jamais en marche : c'est sa posture au catalogue (ruling du 29/10).
 - **Le slide 05 ne montre pas notre ours.** L'enfant dort avec une peluche floue vue de dos : y mettre notre produit viderait l'histoire de son sens.
 - **Slides en JPEG qualité 92.** Huit carrousels de sept slides en PNG pesaient 140 Mo dans le dépôt, contre 23 Mo en JPEG. TikTok réencode de toute façon.
-- **Les slides 02 à 05 sont générés une fois** et partagés par les huit : dix images au lieu de cinquante-six.
+- **Les slides 02 à 05 sont générés une fois** et partagés par les huit : onze images au lieu de cinquante-six.
+- **La slide 7 est une scène, plus un packshot sur fond crème** (changement du 30/10). L'ours sec et propre au milieu d'un lit fait, plein cadre, le CTA posé sur un voile dégradé en bas : la fin de l'histoire montre la maison qu'il a trouvée, au lieu d'une vignette produit qui casse le récit. Le contrôle de transparence de `tiktok._poser` vise y=1400, en plein dans ce voile bas : `pluie.py` a son propre `_poser_carte` qui teste en haut.
 - **Fin `attend` : la fenêtre reste allumée** alors que la consigne demandait qu'elle s'éteigne. Gardé tel quel, la vie qui continue là-haut sert mieux « Il attend encore. » que le noir.
 - **Espace insécable dans « 29 cm »** sur la carte CTA, sinon le nom se coupe entre le nombre et l'unité.
 
@@ -147,11 +148,11 @@ Aucune femme, aucun visage d'homme, un seul garçon sur les slides 05 et 06 `ado
 
 ### Coût
 
-Dix scènes sur le quota images ChatGPT de Raji, zéro crédit Flora. Aucune reprise.
+Onze scènes sur le quota images ChatGPT de Raji, zéro crédit Flora. Aucune reprise.
 
 ### Refaire
 
 ```
-python3 pluie.py --scenes    # les 10 scènes, reprend où ça s'est arrêté
+python3 pluie.py --scenes    # les 11 scènes, reprend où ça s'est arrêté
 python3 pluie.py --monter    # les 8 carrousels de 7 slides
 ```

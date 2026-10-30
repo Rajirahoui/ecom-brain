@@ -23,8 +23,26 @@ NICHE = ICI.parent
 sys.path.insert(0, str(NICHE / "build-theme"))
 sys.path.insert(0, str(NICHE.parents[1] / "_Scripts"))
 
-from tiktok import CADRE, CARTE, CREME, ENCRE, HAUTEUR, LARGEUR, LOT, RATIO, TITRE, _cadrer, _chrome, _poser
+from tiktok import CADRE, COMMUN, CREME, ENCRE, HAUTEUR, LARGEUR, LOT, RATIO, TITRE, _cadrer, _chrome, _poser
 
+# carte finale posee SUR la photo : voile en bas, le produit reste visible en entier
+CARTE = COMMUN + """
+.marque{{position:absolute;left:0;right:0;top:96px;margin:0;text-align:center;
+  font:700 58px/1 F,Georgia,serif;letter-spacing:-.01em;text-shadow:0 2px 18px rgba(12,24,38,.55)}}
+.voile{{position:absolute;left:0;right:0;bottom:0;height:720px;
+  background:linear-gradient(to top,rgba(12,24,38,.90),rgba(12,24,38,.62) 42%,rgba(12,24,38,0))}}
+.nom{{position:absolute;left:80px;right:80px;bottom:376px;margin:0;text-align:center;
+  font:700 54px/1.18 F,Georgia,serif;text-shadow:0 2px 14px rgba(12,24,38,.6)}}
+.port{{position:absolute;left:0;right:0;bottom:308px;margin:0;text-align:center;
+  font:600 32px/1 N,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.86}}
+.cta{{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);
+  padding:38px 104px;border-radius:999px;background:{creme};color:{encre};
+  font:700 46px/1 N,sans-serif;letter-spacing:.06em}}
+</style><div class="voile"></div>
+<p class="marque">Calinuage.com</p><p class="nom">{nom}</p>
+<p class="port">Livraison offerte</p><div class="cta">Je l'adopte</div>"""
+
+POLICES = NICHE / "build-theme" / "theme" / "assets"
 PRODUIT = "ours-boucle"
 NOM = "Peluche ours beige tout bouclé · 29\u00a0cm"   # insecable : sinon « 29 » et « cm » se separent
 PAGE = "/products/peluche-ours-beige-tout-boucle"
@@ -86,10 +104,34 @@ SCENES = {
             "The teddy bear of image 2 sitting alone on the wet pavement, seen from behind at its own eye "
             "level, looking up at the window above which is now completely dark. Only the street lamp lights "
             "the rain." + TREMPE + NUIT, None),
+    "07":  ("", "cal-chambre.jpg",
+            "Morning in a bright child's bedroom: the teddy bear of image 2 sitting in the middle of a made "
+            "bed, completely DRY and clean, its beige curly plush soft and full, a pale blue knitted blanket "
+            "folded beside it, soft daylight from the window, cream and sky blue palette, warm and calm. The "
+            "bear fills the central third of the frame and is sharp and fully visible. Keep the lower third "
+            "of the image calm and uncluttered: a plain bedspread only, for a caption added later." + CADRE,
+            None),
 }
 # noms parlants : c'est Raji qui publie, il doit savoir quel carrousel il poste
 OUVERTURES = {"01a": "carton", "01b": "sac", "01c": "feuilles", "01d": "vitre"}
 FINS = {"06a": "adopte", "06b": "attend"}
+
+
+def _poser_carte(c, sortie):
+    """Comme _poser, mais le point de transparence est teste EN HAUT : le voile de la carte est
+    en bas, et le controle de tiktok._poser vise y=1400, donc en plein dedans."""
+    from PIL import Image
+    html = ICI / "_pluie-carte.html"
+    html.write_text(CARTE.format(fraunces=(POLICES / "fraunces-latin.woff2").as_uri(),
+                                 nunito=(POLICES / "nunito-latin.woff2").as_uri(),
+                                 nom=NOM, creme=CREME, encre=ENCRE))
+    c.goto(html.as_uri(), wait=2)
+    c.shot(str(sortie))
+    html.unlink()
+    image = Image.open(sortie)
+    assert image.size == (LARGEUR, HAUTEUR), f"{sortie} : {image.size}"
+    assert image.mode == "RGBA" and image.getpixel((5, 600))[3] == 0, \
+        f"{sortie} : calque opaque au-dessus du voile, il masquerait le produit"
 
 
 def _conf(cle):
@@ -104,7 +146,7 @@ def _conf(cle):
 
 
 def scenes():
-    """Genere les dix scenes du pool. Reprend ou ca s'est arrete : cp.generer saute l'existant."""
+    """Genere les onze scenes du pool. Reprend ou ca s'est arrete : cp.generer saute l'existant."""
     import carrousel_peluches as cp
     for cle in SCENES:
         cp.PRODUITS[f"pluie-{cle}"] = _conf(cle)
@@ -114,7 +156,6 @@ def scenes():
 def monter():
     """Huit carrousels : quatre ouvertures x deux fins, meme pool, slides 02 a 05 partages."""
     from PIL import Image
-    import carrousel_peluches as cp
     gen = NICHE / "assets" / DOSSIER
     calq, sorties = LOT / "calques", LOT / "sorties"
     calq.mkdir(parents=True, exist_ok=True)
@@ -126,20 +167,15 @@ def monter():
     try:
         titres = {}
         for cle, (legende, _a, _s, _v) in SCENES.items():
+            if not legende:                    # la slide 07 porte la carte, pas un titre
+                continue
             titres[cle] = calq / f"pluie-{cle}.png"
             _poser(c, TITRE, {"titre": legende}, titres[cle])
         carte = calq / "pluie-cta.png"
-        _poser(c, CARTE, {"nom": NOM, "creme": CREME, "encre": ENCRE}, carte)
+        _poser_carte(c, carte)
     finally:
         c.close()
-    # slide 07 : packshot du catalogue sur fond creme, jamais genere, plus la carte CTA
-    packshot = NICHE / "assets" / cp.PRODUITS[PRODUIT]["dossier"] / "01-couverture.png"
-    assert packshot.exists(), f"packshot absent : {packshot}"
-    fin_de_carrousel = Image.new("RGBA", (LARGEUR, HAUTEUR), CREME)
-    p = Image.open(packshot).convert("RGB")
-    echelle = min((LARGEUR - 120) / p.width, 1020 / p.height)
-    p = p.resize((round(p.width * echelle), round(p.height * echelle)), Image.LANCZOS)
-    fin_de_carrousel.paste(p, ((LARGEUR - p.width) // 2, 300 + (1020 - p.height) // 2))
+    fin_de_carrousel = _cadrer(Image.open(gen / "07.png").convert("RGBA"))
     fin_de_carrousel = Image.alpha_composite(fin_de_carrousel, Image.open(carte).convert("RGBA"))
 
     for ouverture in OUVERTURES:
