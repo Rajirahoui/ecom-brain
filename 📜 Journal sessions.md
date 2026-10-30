@@ -8,6 +8,23 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-30] — Chasse aux sites de niche : passe 7 livrée (57 sites), passe 8 lancée
+
+**Contexte.** La passe 7 a cherché 102 mots neufs, lancés à 13 h 39. Elle s'est arrêtée deux fois : le navigateur sans fenêtre s'est fermé au premier lancement, puis une page d'erreur tronquée a fait tomber la collecte à 16 h 56.
+
+**Fait.**
+- Correctif : une page d'erreur plus courte que sa taille annoncée levait `IncompleteRead`, qui n'est pas une `OSError`, et arrêtait la collecte. `catalogue.py` garde maintenant le morceau reçu et continue (commit 1e490ae, test `test_corps_tronque`).
+- Tri sur les produits du plan du site : 1 969 domaines à trier, 1 033 gardés, 936 écartés. Le tri a été réparti en 5 parts jugées en parallèle, et 14 domaines écartés à tort ont été repris. Les nouvelles règles (Noël, protoxyde d'azote, grandes surfaces d'un seul sport, domaines morts) sont dans le `regles-tri.md` de la passe 7, copié pour la passe 8.
+- Contrôle des campagnes : 90 candidats passent la règle de l'annonce, dont 19 venus de la base publique et les 10 indécis de la passe 6. 57 sont gardés après lecture du catalogue. Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-30 — Chasse sites de niche FR (passe 7)`, avec sa page « liens à vérifier » (commit a256abd).
+- Gardés notables : 12 boutiques de volets roulants (fabricants, moteurs, pièces), 3 de vannerie, 3 de citernes souples, des platines vinyle, des tapis de prière (sajada.com), des cerfs-volants, des crampons de football et des pianos numériques.
+- Écartés au jugement : les marques connues (Tediber, Blédina, Sarah Lavoine, Dodo, La Bagagerie, Miccostumes), les grandes surfaces (vélo, aquariophilie, figurines, 4x4, disques vinyles, bagages multimarque), un livreur local de granulés, une animalerie généraliste et des bottes femme (gate HALAL).
+- Choix de Raji sur la passe 6, inscrits au registre à 17 h : plafonnier-prestige.fr, plafonnier-univers.fr et plafonniermoderne.com (plafonniers), porteclepersonnalise.com (porte-clés personnalisés).
+- Au total, 719 sites livrés depuis le 27-10.
+
+**En attente.** 12 sites passent la règle mais restent sans décision : les 10 de la passe 6, plus nedgis.com et gastrotiger.de, qui répondent 403 et dont le nom ne montre aucun produit.
+
+**Prochaine étape.** Passe 8 lancée à 22 h 27 sur 103 mots neufs. Raji a demandé d'enchaîner toute la nuit sans s'arrêter : la passe 9 suivra, sur d'autres mots neufs.
+
 ## [2026-10-30] — Chasse aux sites de niche : passe 6 livrée (59 sites), passe 7 lancée
 
 **Contexte.** La passe 6 a cherché 102 mots neufs, lancés à 2 h 49. Pendant ce temps, Raji a vérifié la passe 5 et retenu 8 sites.
