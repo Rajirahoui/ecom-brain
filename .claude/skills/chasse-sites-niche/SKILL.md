@@ -24,12 +24,14 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - ses produits couvrent plusieurs familles : généraliste, enseigne, place de marché ;
    - ses produits ne sont pas ceux du mot cherché (« arrangement » pour « rangement ») ;
    - c'est un service, un commerce local, un média, un blog ou une marque connue ;
+   - ce n'est pas un site de drop (définition dans la note de méthode) : fournisseur pour professionnels, l'industrie ou le chantier, fabricant ou artisan, pièces détachées par référence, alimentaire ;
    - le site est mort.
 
    Un site sans plan lisible se juge sur le titre de son accueil ; un site « non lu » (Shopify freinait) se garde ; dans le doute, garde-le. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
 6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue (les produits du plan du site), le nom de l'annonceur et, au besoin, la page d'accueil. Nomme la niche d'après les noms des produits, pas d'après le domaine : coconberceau.com vendait 76 gigoteuses et aucun berceau. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
+   - c'est un site de drop : ses produits ressemblent à ceux des fournisseurs chinois (AliExpress, Temu) ;
    - la niche est licite et se montre sans femme (gate HALAL) ;
    - sa niche n'est pas dans `niches_exclues` du registre (au singulier comme au pluriel) ;
    - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.
