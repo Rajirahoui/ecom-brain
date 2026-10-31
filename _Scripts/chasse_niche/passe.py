@@ -21,6 +21,7 @@ import os
 import signal
 import subprocess
 import sys
+import threading
 import time
 import unicodedata
 from datetime import date
@@ -98,6 +99,47 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
     if proc.returncode != 0:
         raise RuntimeError(erreurs.strip() or f"transparency.mjs : sortie {proc.returncode}")
     return resultats
+
+
+# Test de Raji, 2026-10-31 : deux Chrome ensemble, soit deux fois le rythme, 28 min sans aucun refus de Google.
+# Chacun garde ses 15 s entre deux appels ; le second part 7,5 s après le premier, Google voit un appel toutes les 7,5 s.
+CHROMES = 2
+DECALAGE_CHROMES = 7.5
+
+
+def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int = CHROMES, pause=time.sleep) -> list[dict]:
+    """Partage un lot entre plusieurs Chrome, une moitié chacun, et rend les résultats dans l'ordre du lot."""
+    client = client or client_node
+    taille = -(-len(elements) // chromes)
+    parts = [elements[i:i + taille] for i in range(0, len(elements), taille)] if elements else []
+    if len(parts) <= 1:
+        return client(sous_commande, elements)
+    resultats: list = [None] * len(parts)
+    erreurs: list = [None] * len(parts)
+
+    def travailler(k: int) -> None:
+        try:
+            resultats[k] = client(sous_commande, parts[k])
+        except Exception as e:  # remontée une fois les autres Chrome finis, pour garder leurs résultats
+            erreurs[k] = e
+
+    fils = []
+    for k in range(len(parts)):
+        if k:
+            pause(DECALAGE_CHROMES)
+        fil = threading.Thread(target=travailler, args=(k,))
+        fil.start()
+        fils.append(fil)
+    for fil in fils:
+        fil.join()
+    partiels = [r for k in range(len(parts)) for r in (resultats[k] if erreurs[k] is None else getattr(erreurs[k], "partiels", []))]
+    for e in erreurs:
+        if e is not None and not isinstance(e, Arret):
+            raise e
+    for classe in (Illisible, Frein):
+        if any(isinstance(e, classe) for e in erreurs):
+            raise classe(partiels)
+    return partiels
 
 
 def _lots(liste: list, n: int) -> list[list]:
@@ -429,7 +471,7 @@ def main(argv: list[str]) -> int:
             for essai in range(1, ESSAIS_FREIN + 1):
                 manquants = max(0, args.fichiers_base - (len(reg.get("fichiers_base", [])) - lus_avant))
                 try:
-                    collecte(reg, mots, manquants, aujourdhui, client_node, base_publique.lire_fichier, catalogue.lire_boutique,
+                    collecte(reg, mots, manquants, aujourdhui, client_paralleles, base_publique.lire_fichier, catalogue.lire_boutique,
                              dormir_mural, sauver=lambda r: registre.sauver(r, chemin), hebergeur=catalogue.hebergeur_du)
                     break
                 except Frein:

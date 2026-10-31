@@ -419,6 +419,67 @@ def test_client_node():
         check("délai dépassé -> Frein", True)
 
 
+def test_client_paralleles():
+    print("deux Chrome ensemble")
+    import time as horloge
+    lots = []
+    def faux(sous_commande, part):
+        lots.append(list(part))
+        return [{"mot": m} for m in part]
+    obtenu = ps.client_paralleles("suggestions", list("abcde"), client=faux, pause=lambda s: None)
+    check("deux Chrome : le lot est coupé en deux moitiés qui se suivent", sorted(lots) == [["a", "b", "c"], ["d", "e"]], lots)
+    check("deux Chrome : les résultats gardent l'ordre du lot", obtenu == [{"mot": m} for m in "abcde"], obtenu)
+    lots.clear()
+    ps.client_paralleles("suggestions", ["a"], client=faux, pause=lambda s: None)
+    check("un seul élément : un seul Chrome", lots == [["a"]], lots)
+    pauses = []
+    ps.client_paralleles("suggestions", ["a", "b"], client=faux, pause=pauses.append)
+    check("le second Chrome part 7,5 s après le premier : Google voit un appel toutes les 7,5 s", pauses == [7.5], pauses)
+    def lent(sous_commande, part):
+        horloge.sleep(0.4)
+        return [{"mot": m} for m in part]
+    debut = horloge.time()
+    ps.client_paralleles("suggestions", ["a", "b"], client=lent, pause=lambda s: None)
+    check("les deux Chrome travaillent en même temps", horloge.time() - debut < 0.7, horloge.time() - debut)
+    def freine_la_fin(sous_commande, part):
+        if "d" in part:
+            raise ps.Frein([{"mot": "d"}])
+        return [{"mot": m} for m in part]
+    try:
+        ps.client_paralleles("suggestions", list("abcde"), client=freine_la_fin, pause=lambda s: None)
+        check("frein sur une moitié -> Frein", False)
+    except ps.Frein as e:
+        check("frein sur une moitié -> Frein, avec les résultats des deux moitiés", e.partiels == [{"mot": m} for m in "abcd"], e.partiels)
+    def frein_et_illisible(sous_commande, part):
+        if "a" in part:
+            raise ps.Frein([{"mot": "a"}])
+        raise ps.Illisible([{"mot": "c"}])
+    try:
+        ps.client_paralleles("suggestions", list("abcd"), client=frein_et_illisible, pause=lambda s: None)
+        check("frein et réponse illisible -> Illisible", False)
+    except ps.Illisible as e:
+        check("frein et réponse illisible -> Illisible, résultats partiels gardés", e.partiels == [{"mot": "a"}, {"mot": "c"}], e.partiels)
+    def plante(sous_commande, part):
+        if "c" in part:
+            raise RuntimeError("panne")
+        return [{"mot": m} for m in part]
+    try:
+        ps.client_paralleles("suggestions", list("abcd"), client=plante, pause=lambda s: None)
+        check("erreur inattendue -> remontée telle quelle", False)
+    except RuntimeError as e:
+        check("erreur inattendue -> remontée telle quelle", str(e) == "panne", e)
+
+
+def test_cli_deux_chrome():
+    print("CLI : la passe appelle Google avec deux Chrome")
+    clients = []
+    def note_le_client(reg, mots, n, aujourdhui, client, *a, **k):
+        clients.append(client)
+        return []
+    code, _, _ = _collecte_cli(note_le_client)
+    check("collecte : client_paralleles", code == 0 and clients == [ps.client_paralleles], clients)
+
+
 def test_cli():
     print("CLI")
     import os
@@ -592,6 +653,8 @@ def main():
     test_cli_note_rattrapage()
     test_decisions_retenues()
     test_client_node()
+    test_client_paralleles()
+    test_cli_deux_chrome()
     test_cli()
     test_cli_tri()
     test_cli_tri_plan_non_lu()
