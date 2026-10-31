@@ -31,7 +31,7 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
 6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue (les produits du plan du site), le nom de l'annonceur et, au besoin, la page d'accueil. Nomme la niche d'après les noms des produits, pas d'après le domaine : coconberceau.com vendait 76 gigoteuses et aucun berceau. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
-   - c'est un site de drop : ses produits ressemblent à ceux des fournisseurs chinois (AliExpress, Temu) ;
+   - c'est un site de drop : un catalogue grand public du genre des choix de Raji, jugé à l'œil (définition dans la note de méthode) ;
    - la niche est licite et se montre sans femme (gate HALAL) ;
    - sa niche n'est pas dans `niches_exclues` du registre (au singulier comme au pluriel) ;
    - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.
