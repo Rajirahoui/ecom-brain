@@ -51,9 +51,10 @@ ESSAIS_FREIN = 25
 def dormir_mural(secondes: float, maintenant=time.time, pause=time.sleep) -> None:
     # time.sleep s'arrête quand le Mac dort : capot fermé le 2026-10-28 à 7 h 32, une pause de 30 min a duré 6 h.
     # On attend donc sur l'horloge murale, par tranches de 30 s, pour repartir dès le réveil.
+    # Le reste se lit une seule fois par tour : relu après le test, il pouvait passer sous zéro (passe 10, 2026-10-31).
     fin = maintenant() + secondes
-    while maintenant() < fin:
-        pause(min(30, fin - maintenant()))
+    while (reste := fin - maintenant()) > 0:
+        pause(min(30, reste))
 
 
 class Arret(Exception):

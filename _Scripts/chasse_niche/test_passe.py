@@ -565,6 +565,19 @@ def test_dormir_mural():
         horloge[0] += 6 * 3600  # capot fermé : l'horloge murale avance de 6 h pendant la tranche
     ps.dormir_mural(1800, maintenant=lambda: horloge[0], pause=mac_endormi)
     check("réveil du Mac : une attente déjà écoulée s'arrête aussitôt", pauses == [30], pauses)
+    # Passe 10, 2026-10-31 vers 23 h 50 : l'horloge a passé la fin entre deux lectures, time.sleep a reçu une durée négative
+    # (« sleep length must be non-negative ») et la passe s'est arrêtée juste avant le tri.
+    lectures, pauses = iter([0.0, 9.9999, 10.0001, 10.0002]), []
+    def stricte(secondes):
+        if secondes < 0:
+            raise ValueError("sleep length must be non-negative")
+        pauses.append(secondes)
+    try:
+        ps.dormir_mural(10, maintenant=lambda: next(lectures), pause=stricte)
+        sans_erreur = True
+    except ValueError:
+        sans_erreur = False
+    check("fin d'attente : jamais de pause négative, même si l'horloge passe la fin entre deux lectures", sans_erreur, pauses)
 
 
 def _collecte_cli(collecte_factice, fichiers_base=0, travail_qui_plante=False):
