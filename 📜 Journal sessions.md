@@ -8,6 +8,22 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-31] — Chasse aux sites de niche : passe 9 livrée (50 sites), passe 10 lancée
+
+**Contexte.** La passe 9 a cherché 100 mots neufs, lancés le 31-10 à 11 h 45. À 16 h 51, la collecte s'est arrêtée sur le tri : 1 684 domaines à juger sur les produits de leur plan du site.
+
+**Fait.**
+- Choix de Raji sur la passe 8, inscrits au registre : monreveil.com (réveils) et tirelire-piggybank.com (tirelires).
+- Tri en 5 parts, puis relecture des écartés : 973 domaines gardés, 711 écartés. Deux sites ont été remis dans la liste : auxboisflottes.fr (plateaux et pieds de table) et bigbagny.com (sacs pour homme et femme). Les nouvelles règles sont dans le `regles-tri.md` de la passe 10 : grands e-commerçants européens, imprimeurs de publicité, commerces d'une seule région, grandes surfaces de plusieurs milliers de produits, filiales de groupes mondiaux.
+- Contrôle des campagnes relancé à 17 h 07, fini à 21 h 31 : 91 candidats passent la règle de l'annonce. 50 sont gardés après lecture du catalogue, 25 écartés, 16 restent sans décision. Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 9)`, avec sa page « liens à vérifier », ouverte dans le Chrome de Raji.
+- Gardés notables : 8 boutiques d'étiquettes, 6 de télécommandes, 3 de big bags, 2 de foutas, 2 d'adhésifs décoratifs du même annonceur (WOSS), des barrières (Vauban, d'escalier, poteaux à sangle), du polycarbonate et du plexiglas, des caillebotis, des aimants industriels, des conteneurs maritimes, du tadelakt, du bioéthanol, des voiles d'ombrage, des espaliers, des peluches, des pantalons pour homme et des jeux d'échecs. DR DISTRIBUTION SARL, qui tient matelecommandetv.com, tient aussi robinetterie-design.com.
+- Écartés au jugement : les grandes surfaces (outillage, pièces de quad et de scooter, équipement moto, aquariophilie, emballage, nutrition sportive, sublimation), les marques et les groupes (Make Up For Ever, Fauchon, Faguo, Caran d'Ache, Revitive, Palram), deux imprimeurs de publicité, un magasin hi-fi local, un livreur de terre végétale en Île-de-France, un généraliste de l'automatisme et de l'alarme, une boutique de culture pop.
+- Au total, 832 sites livrés depuis le 27-10.
+
+**En attente.** 16 sites passent la règle mais restent sans décision : 15 de ceux de la passe 8 (archonia.com, lisible cette fois, est écarté) et laregletteled.fr, qui répond 403 et dont l'annonceur ne nomme pas le produit.
+
+**Prochaine étape.** Passe 10 lancée à 21 h 40 sur 100 mots neufs, vérifiés contre les 1 090 mots du registre.
+
 ## [2026-10-31] — Chasse aux sites de niche : passe 8 livrée (63 sites), passe 9 lancée
 
 **Contexte.** La passe 8 a cherché 103 mots neufs, lancés le 30-10 à 22 h 27. À 00 h 37, un frein de Shopify (429) a coupé la lecture du plan du site de tous les domaines restants, pas seulement des boutiques Shopify : 1 999 des 2 742 lignes du tri sont arrivées sans produit, et les premiers verdicts ont été rendus sur le seul nom, contre la règle de Raji.

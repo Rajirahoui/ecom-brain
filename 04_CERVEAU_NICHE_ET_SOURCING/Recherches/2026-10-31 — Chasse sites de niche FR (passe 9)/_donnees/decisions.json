@@ -1,0 +1,527 @@
+[
+ {
+  "domaine": "teddymix.com",
+  "garde": true,
+  "niche": "peluches et doudous",
+  "vendeur": "TeddyMix",
+  "raison": "petit site de niche : 406 produits, ours en peluche, doudous, lapins et hochets"
+ },
+ {
+  "domaine": "lepantalon.fr",
+  "garde": true,
+  "niche": "pantalons",
+  "vendeur": "Le Pantalon, marque française",
+  "raison": "une seule pièce : pantalons, chinos et jeans pour homme ; la partie femme est à laisser de côté"
+ },
+ {
+  "domaine": "servovendi.com",
+  "garde": false,
+  "niche": "culture en intérieur (grow shop)",
+  "vendeur": "ServoVendi S.L., société espagnole",
+  "raison": "grow shop généraliste : engrais, substrats, graines, LED, arrosage, pots"
+ },
+ {
+  "domaine": "wesco.fr",
+  "garde": false,
+  "niche": "équipement des crèches et écoles",
+  "vendeur": "WESCO SA",
+  "raison": "équipementier des collectivités : mobilier, jeux, matériel éducatif (plusieurs familles)"
+ },
+ {
+  "domaine": "supspace.fr",
+  "garde": false,
+  "niche": "nutrition sportive",
+  "vendeur": "Supspace B.V., société néerlandaise",
+  "raison": "grande surface de la nutrition sportive : 2 601 produits de toutes marques"
+ },
+ {
+  "domaine": "cenpac.fr",
+  "garde": false,
+  "niche": "emballages professionnels",
+  "vendeur": "Cenpac",
+  "raison": "grande surface de l'emballage : plus de 6 000 références en 15 familles, des cartons aux machines"
+ },
+ {
+  "domaine": "toomanytools.com",
+  "garde": false,
+  "niche": "outillage électroportatif et pièces détachées",
+  "vendeur": "SARL MANYTOOL",
+  "raison": "grande surface de l'outillage : 7 224 produits Makita, Milwaukee, DeWalt, Bosch"
+ },
+ {
+  "domaine": "quadyland.com",
+  "garde": false,
+  "niche": "pièces de quad",
+  "vendeur": "QUADYLAND",
+  "raison": "grande surface de la pièce quad : 145 098 pages produit"
+ },
+ {
+  "domaine": "brentinyparis.com",
+  "garde": false,
+  "niche": "mode homme et femme",
+  "vendeur": "Brentiny Paris",
+  "raison": "généraliste de la mode : vêtements, chaussures et accessoires homme et femme"
+ },
+ {
+  "domaine": "revitive.com",
+  "garde": false,
+  "niche": "stimulateurs de circulation",
+  "vendeur": "REVITIVE SAS",
+  "raison": "marque connue d'appareil médical, vendue en pharmacie et à la télévision"
+ },
+ {
+  "domaine": "moretotrade.it",
+  "garde": false,
+  "niche": "épicerie italienne",
+  "vendeur": "MoreToTrade srl, société italienne",
+  "raison": "épicerie italienne de 2 976 produits : huile d'olive, pâtes, café, sauces (plusieurs familles)"
+ },
+ {
+  "domaine": "packmoto.com",
+  "garde": false,
+  "niche": "équipement moto",
+  "vendeur": "PACK-MOTO",
+  "raison": "grande surface de l'équipement moto : 4 522 produits Givi, Shad, Alpinestars"
+ },
+ {
+  "domaine": "zandri.fr",
+  "garde": false,
+  "niche": "pièces de scooter",
+  "vendeur": "Zandri B.V., société néerlandaise",
+  "raison": "grande surface néerlandaise de la pièce scooter : 152 651 pages produit"
+ },
+ {
+  "domaine": "akouashop.com",
+  "garde": false,
+  "niche": "aquariophilie",
+  "vendeur": "AKOUA'SHOP",
+  "raison": "grande surface de l'aquariophilie : 8 575 pages, toutes marques (JBL, Eheim, Tetra)"
+ },
+ {
+  "domaine": "makeupforever.com",
+  "garde": false,
+  "niche": "maquillage",
+  "vendeur": "MAKE UP FOR EVER SA",
+  "raison": "gate HALAL : cosmétiques ; marque connue"
+ },
+ {
+  "domaine": "fauchon.com",
+  "garde": false,
+  "niche": "épicerie fine",
+  "vendeur": "Fauchon SAS",
+  "raison": "marque connue ; champagne au catalogue"
+ },
+ {
+  "domaine": "faguo-store.com",
+  "garde": false,
+  "niche": "vêtements",
+  "vendeur": "FAGUO",
+  "raison": "marque de mode connue (site en 403)"
+ },
+ {
+  "domaine": "carandache.com",
+  "garde": false,
+  "niche": "instruments d'écriture et beaux-arts",
+  "vendeur": "CARAN D'ACHE SA, société suisse",
+  "raison": "marque connue"
+ },
+ {
+  "domaine": "bergzeit.de",
+  "garde": false,
+  "niche": "équipement outdoor",
+  "vendeur": "Bergzeit GmbH, société allemande",
+  "raison": "grand e-commerçant européen de l'outdoor, toutes marques"
+ },
+ {
+  "domaine": "matelecommandetv.com",
+  "garde": true,
+  "niche": "télécommandes de remplacement",
+  "vendeur": "DR DISTRIBUTION SARL, qui tient aussi robinetterie-design.com",
+  "raison": "une seule pièce : télécommandes TV et audio de toutes marques, rangées par référence (116 000 pages, avec quelques pièces détachées)"
+ },
+ {
+  "domaine": "allotelecommande.com",
+  "garde": true,
+  "niche": "télécommandes de portail",
+  "vendeur": "Silver stone Monaco",
+  "raison": "898 pages de télécommandes de portail et de garage, par marque et modèle (FAAC, Casali, Tedsen)"
+ },
+ {
+  "domaine": "1001telecommandes.com",
+  "garde": true,
+  "niche": "télécommandes de portail",
+  "vendeur": "1001 telecommandes sarl",
+  "raison": "télécommandes de portail et de garage classées par marque (King Gates, Wayne Dalton, La Toulousaine)"
+ },
+ {
+  "domaine": "tout-telecommandes.fr",
+  "garde": true,
+  "niche": "télécommandes",
+  "vendeur": "Mandis Shop S.L., société espagnole",
+  "raison": "boutique de télécommandes d'origine et universelles pour tous appareils (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "telecommande-esma.com",
+  "garde": true,
+  "niche": "télécommandes de portail",
+  "vendeur": "AUTOMATISMOS ESMA S.L., société espagnole",
+  "raison": "3 981 pages, dont la moitié de télécommandes de portail ; le reste en pièces d'automatisme (moteurs, récepteurs, cartes)"
+ },
+ {
+  "domaine": "telecommandeportail.net",
+  "garde": false,
+  "niche": "automatismes et sécurité de la maison",
+  "vendeur": "bakonline",
+  "raison": "plusieurs familles : motorisations de portail, volets roulants, portes de garage, interphones et alarmes (3 599 pages, 99 télécommandes)"
+ },
+ {
+  "domaine": "telecommande-express.com",
+  "garde": true,
+  "niche": "télécommandes de portail",
+  "vendeur": "Telecommande Express SAS",
+  "raison": "télécommandes et récepteurs de portail par marque (Came, Hörmann, FAAC, Sommer)"
+ },
+ {
+  "domaine": "voitures-telecommandees.com",
+  "garde": true,
+  "niche": "voitures télécommandées",
+  "vendeur": "LLL ASSETS LIMITED, société étrangère",
+  "raison": "200 pages de voitures télécommandées sous licence (Porsche, Lamborghini, Mercedes, Ferrari)"
+ },
+ {
+  "domaine": "franceinfrarouge.fr",
+  "garde": true,
+  "niche": "caméras thermiques",
+  "vendeur": "FRANCE INFRA ROUGE, distributeur pour professionnels",
+  "raison": "612 pages : caméras thermiques FLIR et HIKMICRO, portes soufflantes Retrotec, capteurs de vibration ; vente et location"
+ },
+ {
+  "domaine": "chauffage-infrarouge.com",
+  "garde": true,
+  "niche": "radiateurs infrarouges",
+  "vendeur": "VOLENDIS SAS",
+  "raison": "107 produits : radiateurs rayonnants extra-plats et miroirs chauffants"
+ },
+ {
+  "domaine": "teckwrap.fr",
+  "garde": true,
+  "niche": "films de covering auto",
+  "vendeur": "Teckwrap Europe sp. z o.o., filiale polonaise de la marque TeckWrap",
+  "raison": "269 produits : films vinyle de covering par couleur et finition"
+ },
+ {
+  "domaine": "fouta619.com",
+  "garde": true,
+  "niche": "foutas",
+  "vendeur": "Malsishop",
+  "raison": "218 pages : foutas de plage et de bain, jetés de canapé, plaids et sacs en fouta"
+ },
+ {
+  "domaine": "foutatunisia.com",
+  "garde": true,
+  "niche": "foutas",
+  "vendeur": "FOUTA TUNISIE",
+  "raison": "991 produits : foutas plates et nid d'abeille, toutes couleurs"
+ },
+ {
+  "domaine": "barrieres24.fr",
+  "garde": true,
+  "niche": "poteaux de guidage à sangle",
+  "vendeur": "Snelder Gruppen AB, société suédoise",
+  "raison": "568 produits : poteaux à sangle Beltrac, barrières de file d'attente, panneaux d'information"
+ },
+ {
+  "domaine": "barrieres-vauban.fr",
+  "garde": true,
+  "niche": "barrières Vauban",
+  "vendeur": "DIRECT EQUIPEMENTS BY S.A",
+  "raison": "210 pages : barrières de police et de sécurité, remorques porte-barrières"
+ },
+ {
+  "domaine": "barriere-securite.fr",
+  "garde": true,
+  "niche": "barrières de sécurité pour escaliers",
+  "vendeur": "Tiltak B.V., société néerlandaise",
+  "raison": "barrières d'escalier et de porte à visser, autoportantes ou à pression ; quelques chaises hautes"
+ },
+ {
+  "domaine": "etiquettespro.fr",
+  "garde": true,
+  "niche": "étiquettes en rouleau",
+  "vendeur": "KTSYS",
+  "raison": "205 produits : rouleaux d'étiquettes thermiques et adhésives"
+ },
+ {
+  "domaine": "c-monetiquette.fr",
+  "garde": true,
+  "niche": "étiquettes pour vêtements d'enfant",
+  "vendeur": "LEA",
+  "raison": "étiquettes de marquage pour vêtements, plus gourdes, lunch box et sacs personnalisés ; les objets de Noël sont à laisser de côté"
+ },
+ {
+  "domaine": "agis-etiquette.fr",
+  "garde": true,
+  "niche": "étiquettes adhésives industrielles",
+  "vendeur": "Graciet & Co",
+  "raison": "301 pages d'étiquettes autocollantes : aluminium, polyéthylène, contact alimentaire, sécurité"
+ },
+ {
+  "domaine": "etiquette-ruban.fr",
+  "garde": true,
+  "niche": "étiquettes tissées personnalisées",
+  "vendeur": "namensbaender.de GmbH, société allemande",
+  "raison": "étiquettes textiles avec logo, étiquettes de lavage, rubans imprimés (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "etiquettestar.shop",
+  "garde": true,
+  "niche": "autocollants et étiquettes",
+  "vendeur": "EtiquetteStar",
+  "raison": "1 834 pages : autocollants (drapeaux, signalisation, hologrammes) et étiquettes adhésives, plus du papier photo"
+ },
+ {
+  "domaine": "etiquettes-folies.fr",
+  "garde": true,
+  "niche": "étiquettes pour vêtements",
+  "vendeur": "ART ET PUB",
+  "raison": "750 pages d'étiquettes thermocollantes et autocollantes pour vêtements et chaussures"
+ },
+ {
+  "domaine": "etiquettes-expert.com",
+  "garde": true,
+  "niche": "étiquettes en rouleau",
+  "vendeur": "BUSITEL",
+  "raison": "561 pages : rouleaux d'étiquettes, bobines thermiques, dérouleurs, douchettes"
+ },
+ {
+  "domaine": "etiquette-photovoltaique.com",
+  "garde": true,
+  "niche": "étiquettes de sécurité photovoltaïque",
+  "vendeur": "ETIPV",
+  "raison": "47 pages d'étiquettes réglementaires pour installations solaires"
+ },
+ {
+  "domaine": "tacticalsurvie.com",
+  "garde": true,
+  "niche": "matériel de survie",
+  "vendeur": "Aqua-techniques",
+  "raison": "rations, lampes et purification d'eau pour la survie (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "planchez-moi.fr",
+  "garde": true,
+  "niche": "plancher chauffant",
+  "vendeur": "Schueller Jonathan Pierre Guillaume, entrepreneur individuel",
+  "raison": "87 pages : tubes, collecteurs, thermostats et régulation de plancher chauffant"
+ },
+ {
+  "domaine": "banderolestop.fr",
+  "garde": false,
+  "niche": "impression publicitaire",
+  "vendeur": "Bannerstop GmbH, société allemande",
+  "raison": "imprimeur de PLV : banderoles, drapeaux, cadres, roll-up, stands, comptoirs (plusieurs familles)"
+ },
+ {
+  "domaine": "france-banderole.com",
+  "garde": false,
+  "niche": "impression publicitaire",
+  "vendeur": "France Banderole",
+  "raison": "imprimeur de PLV : banderoles, oriflammes, stands, enseignes, totems, autocollants (plusieurs familles)"
+ },
+ {
+  "domaine": "le-caillebotis-diamond.fr",
+  "garde": true,
+  "niche": "caillebotis",
+  "vendeur": "Le Caillebotis Diamond",
+  "raison": "113 pages de caillebotis en polyester, aluminium et inox"
+ },
+ {
+  "domaine": "aimant-france.fr",
+  "garde": true,
+  "niche": "aimants industriels",
+  "vendeur": "First Magnetic France",
+  "raison": "530 pages : aimants de levage, séparateurs magnétiques, aimants néodyme"
+ },
+ {
+  "domaine": "hb-conteneurs.com",
+  "garde": true,
+  "niche": "conteneurs maritimes",
+  "vendeur": "HB Conteneurs Experts",
+  "raison": "conteneurs de stockage et maritimes, modules de bureau"
+ },
+ {
+  "domaine": "easytadelakt.com",
+  "garde": true,
+  "niche": "tadelakt",
+  "vendeur": "Marcel Louis Gauss, entrepreneur individuel",
+  "raison": "192 pages : enduit tadelakt, outils et savon noir pour le poser"
+ },
+ {
+  "domaine": "bardage.fr",
+  "garde": true,
+  "niche": "bardage vinyle",
+  "vendeur": "Benoit Monpontet, entrepreneur individuel",
+  "raison": "93 pages de lames et profils de bardage en vinyle"
+ },
+ {
+  "domaine": "polycarbonate-plexi.com",
+  "garde": true,
+  "niche": "plaques de polycarbonate",
+  "vendeur": "NEXYRA",
+  "raison": "155 produits : plaques de polycarbonate et de plexiglas, profils de pose"
+ },
+ {
+  "domaine": "plaque-polycarbonate.fr",
+  "garde": false,
+  "niche": "plaques de polycarbonate",
+  "vendeur": "PALRAM DIY FRANCE",
+  "raison": "filiale française du groupe industriel Palram, fabricant mondial de plaques"
+ },
+ {
+  "domaine": "plexiglasssurmesure.fr",
+  "garde": true,
+  "niche": "plexiglas sur mesure",
+  "vendeur": "Plaque Plastique",
+  "raison": "plaques de plexiglas découpées sur mesure : transparent, opaque, coloré, miroir"
+ },
+ {
+  "domaine": "bigbagstore.eu",
+  "garde": true,
+  "niche": "big bags",
+  "vendeur": "RuGo Bags GmbH, société allemande",
+  "raison": "big bags standard, amiante et sur mesure (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "bigbagmarket.fr",
+  "garde": true,
+  "niche": "big bags",
+  "vendeur": "MPO",
+  "raison": "big bags et sacs vrac en polypropylène, plus de 300 modèles d'après l'accueil"
+ },
+ {
+  "domaine": "bigbagselect.com",
+  "garde": false,
+  "niche": "matériaux de jardin en big bag",
+  "vendeur": "Bigbagselect - Alfariva",
+  "raison": "commerce local : terre végétale, graviers et sable livrés par ses camions en Île-de-France"
+ },
+ {
+  "domaine": "bigbagseurope.fr",
+  "garde": true,
+  "niche": "big bags",
+  "vendeur": "Big Bags Europa BV, société néerlandaise",
+  "raison": "70 pages : big bags, sacs à amiante, sacs de jardin"
+ },
+ {
+  "domaine": "adhesif-deco.com",
+  "garde": true,
+  "niche": "adhésifs décoratifs",
+  "vendeur": "WOSS, qui tient aussi tendance-adhesif.fr",
+  "raison": "rouleaux de vinyle adhésif de la marque Vénilia (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "tendance-adhesif.fr",
+  "garde": true,
+  "niche": "adhésifs décoratifs",
+  "vendeur": "WOSS, qui tient aussi adhesif-deco.com",
+  "raison": "stickers muraux et rouleaux adhésifs pour meubles (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "concept-adhesif.com",
+  "garde": true,
+  "niche": "autocollants de rallye",
+  "vendeur": "DEPLATIERE PUBLICITE",
+  "raison": "kits déco de casque et de voiture, bandeaux pare-soleil, noms de pilote"
+ },
+ {
+  "domaine": "ruban-adhesif-print.fr",
+  "garde": true,
+  "niche": "ruban adhésif imprimé",
+  "vendeur": "ADHIM ADHESIFS IMPRESSIONS",
+  "raison": "441 pages de rubans adhésifs en polypropylène et PVC, neutres ou imprimés"
+ },
+ {
+  "domaine": "rb-acoustique.com",
+  "garde": false,
+  "niche": "hi-fi haut de gamme",
+  "vendeur": "ACCUSIGN",
+  "raison": "magasin hi-fi local (Digne, Gap, Manosque), revendeur de marques"
+ },
+ {
+  "domaine": "pochonetsachet.fr",
+  "garde": true,
+  "niche": "pochons et sachets",
+  "vendeur": "Shingyo BV, société néerlandaise",
+  "raison": "54 pages : pochons en coton, lin et jute, sachets cadeaux, sacs à bouteille"
+ },
+ {
+  "domaine": "esv-sachetsousvide.com",
+  "garde": true,
+  "niche": "sachets sous vide",
+  "vendeur": "Regicom SASU, l'agence web qui a aussi passé l'annonce de lesmocassinstropeziens.com",
+  "raison": "sachets de conservation et machines sous vide"
+ },
+ {
+  "domaine": "espace-ombrage.com",
+  "garde": true,
+  "niche": "voiles d'ombrage",
+  "vendeur": "MSC CONCEPT",
+  "raison": "348 pages de voiles d'ombrage, site en quatre langues"
+ },
+ {
+  "domaine": "paragonmicrofibre.com",
+  "garde": true,
+  "niche": "chiffons microfibre",
+  "vendeur": "Paragon Microfibre d.o.o, site en anglais",
+  "raison": "78 produits : chiffons, serviettes et microfibre au rouleau"
+ },
+ {
+  "domaine": "espalier-bois.fr",
+  "garde": true,
+  "niche": "espaliers",
+  "vendeur": "Daforib Sécurité",
+  "raison": "espaliers en sapin, hêtre ou frêne, barres de danse et tapis"
+ },
+ {
+  "domaine": "vente-bioethanol.com",
+  "garde": true,
+  "niche": "bioéthanol",
+  "vendeur": "EMMANOL",
+  "raison": "bioéthanol pour cheminée fabriqué en France (plan du site illisible, jugé sur l'accueil)"
+ },
+ {
+  "domaine": "jelyasublimation.fr",
+  "garde": true,
+  "niche": "supports vierges pour sublimation",
+  "vendeur": "Tendance Cadeau",
+  "raison": "objets vierges à personnaliser (gants, peluches, verres, t-shirts) ; les chaussettes de Noël sont à laisser de côté"
+ },
+ {
+  "domaine": "bestsublimation24.eu",
+  "garde": false,
+  "niche": "sublimation",
+  "vendeur": "广州百赛贸易有限公司 (Guangzhou), site polonais",
+  "raison": "grande surface de la sublimation : plus de 10 000 produits de toutes marques (Sawgrass, Epson)"
+ },
+ {
+  "domaine": "mon-totebag.com",
+  "garde": true,
+  "niche": "tote bags",
+  "vendeur": "POLE BOX",
+  "raison": "685 pages : tote bags vierges, imprimés ou brodés, plus quelques textiles personnalisés"
+ },
+ {
+  "domaine": "lejeudechecs.fr",
+  "garde": true,
+  "niche": "jeux d'échecs",
+  "vendeur": "Franck Jeux Intelligents",
+  "raison": "échiquiers magnétiques et en bois, pendules, pièces"
+ },
+ {
+  "domaine": "archonia.com",
+  "garde": false,
+  "niche": "mangas et culture pop",
+  "vendeur": "Archonia",
+  "raison": "plusieurs familles : mangas, comics, jeux de société, jeux de rôle, figurines Funko"
+ }
+]
