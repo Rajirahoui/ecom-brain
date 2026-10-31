@@ -1,0 +1,576 @@
+[
+ {
+  "domaine": "edenly.com",
+  "garde": false,
+  "niche": "bijoux",
+  "vendeur": "Edenly SA",
+  "raison": "bijoux femme (alliances, bagues de fiançailles), gate HALAL ; marque connue"
+ },
+ {
+  "domaine": "dalbe.fr",
+  "garde": false,
+  "niche": "fournitures beaux-arts",
+  "vendeur": "Dalbe",
+  "raison": "enseigne : « 1er réseau spécialisé » de magasins beaux-arts"
+ },
+ {
+  "domaine": "lacompagniedesanimaux.com",
+  "garde": false,
+  "niche": "santé animale",
+  "vendeur": "La Compagnie des Animaux",
+  "raison": "grande surface de la santé animale, 2 735 produits de toutes marques (Virbac, Vetbond)"
+ },
+ {
+  "domaine": "quirumed.com",
+  "garde": false,
+  "niche": "matériel médical",
+  "vendeur": "Quirumed S.L., société espagnole",
+  "raison": "grande surface du matériel médical, 22 262 produits"
+ },
+ {
+  "domaine": "maisondelasoie.com",
+  "garde": true,
+  "niche": "linge de lit en soie",
+  "vendeur": "Maison de la Soie, marque française (depuis 2010)",
+  "raison": "couettes, oreillers, taies, draps et plaids en soie (150 produits) ; aussi vêtements de nuit femme et cosmétiques, en marge"
+ },
+ {
+  "domaine": "jpg.fr",
+  "garde": false,
+  "niche": "fournitures de bureau",
+  "vendeur": "JPG SAS",
+  "raison": "généraliste des fournitures de bureau, 37 117 produits"
+ },
+ {
+  "domaine": "laprocure.com",
+  "garde": false,
+  "niche": "librairie",
+  "vendeur": "La Procure",
+  "raison": "enseigne de librairies catholiques (objets religieux chrétiens), gate HALAL"
+ },
+ {
+  "domaine": "alpagga.com",
+  "garde": false,
+  "niche": "matériel de cuisine professionnelle",
+  "vendeur": "Alpagga",
+  "raison": "généraliste du matériel CHR (6 112 références), avec dépannage et maintenance"
+ },
+ {
+  "domaine": "comtessedubarry.com",
+  "garde": false,
+  "niche": "épicerie fine (foie gras)",
+  "vendeur": "COMTESSE DU BARRY SAS",
+  "raison": "marque connue avec réseau de boutiques"
+ },
+ {
+  "domaine": "nostalux.fr",
+  "garde": true,
+  "niche": "éclairage extérieur",
+  "vendeur": "Nostalux B.V., société néerlandaise",
+  "raison": "« spécialiste de l'éclairage extérieur et de l'éclairage de jardin » (page d'accueil) ; plan du site vide, taille du catalogue inconnue"
+ },
+ {
+  "domaine": "simogas.com",
+  "garde": true,
+  "niche": "planchas et braseros",
+  "vendeur": "Simogas S.L., fabricant espagnol",
+  "raison": "planchas à gaz et électriques, braseros, accessoires (297 produits)"
+ },
+ {
+  "domaine": "missnumerique.com",
+  "garde": false,
+  "niche": "photo et vidéo",
+  "vendeur": "Miss Numerique",
+  "raison": "grande surface photo-vidéo, 9 772 produits de toutes marques (Samsung, Godox, Manfrotto)"
+ },
+ {
+  "domaine": "equirodi.com",
+  "garde": false,
+  "niche": "équitation",
+  "vendeur": "EQUIRODI SARL",
+  "raison": "grande surface de l'équitation, 9 309 produits de toutes marques"
+ },
+ {
+  "domaine": "voussert.fr",
+  "garde": false,
+  "niche": "produits d'entretien professionnels",
+  "vendeur": "Voussert SAS",
+  "raison": "grand distributeur d'hygiène et d'entretien professionnels (90 marques, depuis 1981)"
+ },
+ {
+  "domaine": "flaconi.fr",
+  "garde": false,
+  "niche": "parfums et cosmétiques",
+  "vendeur": "Flaconi GmbH",
+  "raison": "cosmétiques (gate HALAL) ; grand e-commerçant"
+ },
+ {
+  "domaine": "jmweston.com",
+  "garde": false,
+  "niche": "chaussures",
+  "vendeur": "J.M. Weston",
+  "raison": "marque connue"
+ },
+ {
+  "domaine": "58facettes.fr",
+  "garde": false,
+  "niche": "bijoux de seconde main",
+  "vendeur": "58 Facettes",
+  "raison": "bijoux femme de luxe (Van Cleef & Arpels, Poiray), gate HALAL"
+ },
+ {
+  "domaine": "lafabriquedescasiers.fr",
+  "garde": true,
+  "niche": "casiers de vestiaire",
+  "vendeur": "Soluciones Técnicas Fernández Cucalón, S.L., fabricant espagnol",
+  "raison": "casiers phénoliques et bancs pour vestiaires de gymnases et piscines"
+ },
+ {
+  "domaine": "dko-interrupteur.com",
+  "garde": true,
+  "niche": "interrupteurs décorés",
+  "vendeur": "DKO INTERRUPTEUR",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "c-macredence.com",
+  "garde": true,
+  "niche": "crédences de cuisine",
+  "vendeur": "PIXEL PRODUCTION",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "ma-credence-deco.com",
+  "garde": true,
+  "niche": "crédences sur mesure",
+  "vendeur": "Verre&Image",
+  "raison": "4 966 pages, toutes des modèles de crédence"
+ },
+ {
+  "domaine": "credence-salle-de-bain.fr",
+  "garde": true,
+  "niche": "crédences en PVC sur mesure",
+  "vendeur": "Sur Mesure Factory",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "credence-cuisine-sur-mesure.fr",
+  "garde": true,
+  "niche": "crédences en PVC sur mesure",
+  "vendeur": "Sur Mesure Factory, même vendeur et même catalogue que credence-salle-de-bain.fr",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "maison-sisal.com",
+  "garde": true,
+  "niche": "arbres à chat",
+  "vendeur": "ALTIS COMMERCE LLC, société américaine",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "decorberbere.com",
+  "garde": true,
+  "niche": "tapis berbères",
+  "vendeur": "EDESIGN PRO LLC, société américaine",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "tirelire-piggybank.com",
+  "garde": true,
+  "niche": "tirelires",
+  "vendeur": "Lilia Zaher, annonceur à son nom",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "monreveil.com",
+  "garde": true,
+  "niche": "réveils",
+  "vendeur": "Chloe Ramillon, annonceur à son nom",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "lebonreveil.com",
+  "garde": true,
+  "niche": "réveils vintage",
+  "vendeur": "LESCURE SASU",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "reveilexpress.com",
+  "garde": true,
+  "niche": "réveils",
+  "vendeur": "CNF Group",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "combi-pyjama.fr",
+  "garde": true,
+  "niche": "combinaisons pyjama",
+  "vendeur": "BN-ECOM",
+  "raison": "homme et femme"
+ },
+ {
+  "domaine": "tousenpyjama.com",
+  "garde": true,
+  "niche": "pyjamas",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche (dont monbeauberet.com)",
+  "raison": "pyjamas homme, femme et enfant ; sa collection de Noël est à laisser de côté (gate HALAL)"
+ },
+ {
+  "domaine": "pyjama-pilou-pilou.com",
+  "garde": true,
+  "niche": "vêtements en pilou-pilou",
+  "vendeur": "WORTH SITE ECOM",
+  "raison": "pyjamas, chaussons et plaids, homme et femme ; quelques articles de Noël à laisser de côté (gate HALAL)"
+ },
+ {
+  "domaine": "canifou.com",
+  "garde": true,
+  "niche": "accessoires pour chien",
+  "vendeur": "Ecom Nebular",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "detecteurs.fr",
+  "garde": true,
+  "niche": "détecteurs de métaux",
+  "vendeur": "FRANCE DETECTION SERVICE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "alarme-gps.fr",
+  "garde": true,
+  "niche": "alarmes GPS pour camping-car (mono-produit)",
+  "vendeur": "JL Commerce",
+  "raison": "3 produits"
+ },
+ {
+  "domaine": "jb-gonflables.fr",
+  "garde": true,
+  "niche": "châteaux gonflables",
+  "vendeur": "JB Inflatable BV, fabricant néerlandais qui se dit le plus grand d'Europe",
+  "raison": "fabricant, vente et non location"
+ },
+ {
+  "domaine": "palettblad.com",
+  "garde": true,
+  "niche": "graines de coléus",
+  "vendeur": "Menrva AB, société suédoise",
+  "raison": "site suédois"
+ },
+ {
+  "domaine": "monfairepart.com",
+  "garde": true,
+  "niche": "faire-part",
+  "vendeur": "BAC@IDEES",
+  "raison": "faire-part de naissance et de mariage ; la partie baptême et communion (objets chrétiens) est à laisser de côté (gate HALAL)"
+ },
+ {
+  "domaine": "lamaisondukakemono.fr",
+  "garde": true,
+  "niche": "kakémonos et PLV",
+  "vendeur": "So Artistic",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "barnumraybot.com",
+  "garde": true,
+  "niche": "barnums",
+  "vendeur": "Professional Tent srl, société italienne",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "barnum-pliant.com",
+  "garde": true,
+  "niche": "barnums",
+  "vendeur": "Maxxega",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "france-barnums.com",
+  "garde": true,
+  "niche": "barnums",
+  "vendeur": "France Diffusion",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "lovelytruffe.com",
+  "garde": true,
+  "niche": "médailles pour chien et chat",
+  "vendeur": "Happy Corp, à Bordeaux depuis 2017",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "truffer-serra.com",
+  "garde": true,
+  "niche": "truffes et plants truffiers",
+  "vendeur": "PAULINO LEON MURCIANO, producteur espagnol",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "la-truffe-pimpante.com",
+  "garde": true,
+  "niche": "manteaux pour chien",
+  "vendeur": "Fernandez Diffusion",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "pralineparis.com",
+  "garde": true,
+  "niche": "sacs faits main",
+  "vendeur": "Philippe Kévin TEIXEIRA, atelier parisien avec une boutique dans le Marais",
+  "raison": "sacs unisexes en tissu d'ameublement, plus casquettes et vestes"
+ },
+ {
+  "domaine": "carameletcie.fr",
+  "garde": true,
+  "niche": "cartables et trousses pour enfant",
+  "vendeur": "CARAMEL & CIE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "pimentmotor.com",
+  "garde": true,
+  "niche": "lève-vitres",
+  "vendeur": "Turbo Pro",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "apiculture.net",
+  "garde": true,
+  "niche": "matériel d'apiculture",
+  "vendeur": "LUBERON APICULTURE sarl",
+  "raison": "1 837 produits, un seul loisir"
+ },
+ {
+  "domaine": "shop-apiculture.com",
+  "garde": true,
+  "niche": "matériel d'apiculture",
+  "vendeur": "BRETAGNE APICULTURE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "violon.com",
+  "garde": true,
+  "niche": "accessoires pour violon",
+  "vendeur": "Crystal Music (tient aussi guitare.org)",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "maison-orthopedique.fr",
+  "garde": true,
+  "niche": "chaussures orthopédiques",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs sites de niche",
+  "raison": "homme et femme"
+ },
+ {
+  "domaine": "le-defibrillateur.com",
+  "garde": true,
+  "niche": "défibrillateurs",
+  "vendeur": "Citycare SAS",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "dae-defibrillateur.com",
+  "garde": true,
+  "niche": "défibrillateurs",
+  "vendeur": "France DAE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "plainecafe.com",
+  "garde": true,
+  "niche": "café de spécialité",
+  "vendeur": "plaine café, torréfacteur artisan",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "laines-des-pyrenees.com",
+  "garde": true,
+  "niche": "lainages des Pyrénées",
+  "vendeur": "sarl dutilleul",
+  "raison": "chaussons, écharpes, étoles et chapkas en laine, homme et femme"
+ },
+ {
+  "domaine": "lilywools-amigurumisetcrochets.com",
+  "garde": true,
+  "niche": "fils pour amigurumi",
+  "vendeur": "LilyWools",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "capornumismatique.com",
+  "garde": true,
+  "niche": "billets de banque anciens",
+  "vendeur": "Cap Or Numismatique",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "tmphilatelie.com",
+  "garde": true,
+  "niche": "timbres de collection",
+  "vendeur": "TM Philatelie",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "wagendass.com",
+  "garde": true,
+  "niche": "pièces de carburateur",
+  "vendeur": "WAGENDASS",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "chatmedaille.fr",
+  "garde": true,
+  "niche": "médailles pour chat",
+  "vendeur": "EURISKO INTERNATIONAL LLC, société américaine (tient aussi chienmedaille.fr)",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "chienmedaille.fr",
+  "garde": true,
+  "niche": "médailles pour chien",
+  "vendeur": "EURISKO INTERNATIONAL LLC, société américaine (tient aussi chatmedaille.fr)",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "medailleschien.com",
+  "garde": true,
+  "niche": "médailles pour chien",
+  "vendeur": "INN-AND-CO",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "coupes-medailles.com",
+  "garde": true,
+  "niche": "trophées et médailles sportives",
+  "vendeur": "Les Bons Points SAS",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "medaillechienacier.fr",
+  "garde": true,
+  "niche": "médailles et accessoires pour chien",
+  "vendeur": "Custom Wizard LLC, société américaine",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "medailles-officielles.com",
+  "garde": true,
+  "niche": "décorations officielles",
+  "vendeur": "MOURET MEDAILLES, maison familiale centenaire",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "la-lampe-torche.com",
+  "garde": true,
+  "niche": "lampes torches",
+  "vendeur": "LES BOUTIQUES DU NET",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "lampe-torche-fenix.fr",
+  "garde": true,
+  "niche": "lampes torches Fenix",
+  "vendeur": "CAPAM, revendeur de la marque Fenix",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "equip-rayonnage.com",
+  "garde": true,
+  "niche": "rayonnages",
+  "vendeur": "EQUIP-RAYONNAGE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "rayonnage-prive.com",
+  "garde": true,
+  "niche": "rayonnages",
+  "vendeur": "RAYONNAGE PRIVE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "rayonnage-direct.fr",
+  "garde": true,
+  "niche": "rayonnages et racks à palettes",
+  "vendeur": "Matisere SARL",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "mister-rayonnage.com",
+  "garde": true,
+  "niche": "rayonnages",
+  "vendeur": "SAS Rayonnage De Magasin (tient aussi rayonnagedemagasin.com)",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "rayonnage-system.com",
+  "garde": true,
+  "niche": "rayonnages industriels",
+  "vendeur": "RAYONNAGE SYSTEM",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "rayonnagedemagasin.com",
+  "garde": true,
+  "niche": "rayonnages de magasin",
+  "vendeur": "SAS Rayonnage de Magasin (tient aussi mister-rayonnage.com)",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "refaire-mon-cannage.fr",
+  "garde": true,
+  "niche": "cannage",
+  "vendeur": "COMPTOIR DE LA VANNERIE",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "mister-arrosage.com",
+  "garde": true,
+  "niche": "arrosage",
+  "vendeur": "BP IMPERIAL SA",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "arrosage-distribution.fr",
+  "garde": true,
+  "niche": "irrigation",
+  "vendeur": "Arrosage Diffusion",
+  "raison": "petit site de niche"
+ },
+ {
+  "domaine": "espace-domotique.fr",
+  "garde": false,
+  "niche": "domotique",
+  "vendeur": "ECFV2D",
+  "raison": "grand spécialiste de la domotique et de l'alarme, toutes marques, catalogue en 5 langues (3 477 pages)"
+ },
+ {
+  "domaine": "faireparterie.fr",
+  "garde": false,
+  "niche": "faire-part",
+  "vendeur": "die kartenmacherei GmbH",
+  "raison": "marque d'une grande entreprise allemande (7 145 pages), avec collections de baptême et d'astrologie"
+ },
+ {
+  "domaine": "maisondelamedaille.com",
+  "garde": false,
+  "niche": "médailles en or",
+  "vendeur": "SMILY",
+  "raison": "bijouterie en or (médailles de naissance, chaînes, gourmettes) dont des médailles chrétiennes : gate HALAL"
+ },
+ {
+  "domaine": "apiculture-magasin.fr",
+  "garde": false,
+  "niche": "apiculture",
+  "vendeur": "Imkershop",
+  "raison": "grande surface néerlandaise de l'apiculture et des bougies (2 791 pages)"
+ },
+ {
+  "domaine": "guitare.org",
+  "garde": false,
+  "niche": "accessoires de musique",
+  "vendeur": "Crystal Music",
+  "raison": "grande surface des accessoires de musique (3 270 produits)"
+ }
+]

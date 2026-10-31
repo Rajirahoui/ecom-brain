@@ -8,6 +8,24 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-10-31] — Chasse aux sites de niche : passe 8 livrée (63 sites), passe 9 lancée
+
+**Contexte.** La passe 8 a cherché 103 mots neufs, lancés le 30-10 à 22 h 27. À 00 h 37, un frein de Shopify (429) a coupé la lecture du plan du site de tous les domaines restants, pas seulement des boutiques Shopify : 1 999 des 2 742 lignes du tri sont arrivées sans produit, et les premiers verdicts ont été rendus sur le seul nom, contre la règle de Raji.
+
+**Fait.**
+- Correctif (commit b78a269) : le frein de Shopify n'arrête plus que les boutiques Shopify. Les autres sites sont lus quand même, et les boutiques réessaient toutes les 30 min, trois fois au plus. Une boutique encore illisible arrive au tri notée « sans plan : non lu », et on la garde. Tests `test_lire_plans_sans_shopify`, `test_plans_frein_shopify`, `test_plans_attente_entre_tours` et `test_cli_tri_plan_non_lu`.
+- Relance à 03 h 35 : les 1 999 plans manquants ont été lus. Les verdicts rendus sur le seul nom ont été jetés, et ces domaines rejugés sur leurs produits, en 5 parts.
+- Tri appliqué à 05 h 37 : 1 353 domaines gardés, 1 389 écartés. Les nouvelles règles sont dans le `regles-tri.md` de la passe 8, copié pour la passe 9. Écartés : jeux préchargés (HyperSpin, RetroPie), médailles de baptême, hijabs, loueurs de gonflables, logiciels de rendez-vous, domaines expirés repris par des jeux d'argent. Gardés : handpans, défibrillateurs, fil à tricoter, timbres, sirop d'érable.
+- Contrôle des campagnes fini à 11 h 39 : 98 candidats passent la règle de l'annonce. 63 sont gardés après lecture du catalogue, 19 écartés, 16 restent sans décision. Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 8)`, avec sa page « liens à vérifier ».
+- Gardés notables : 6 boutiques de rayonnages, 5 de médailles pour chien et chat, 4 de crédences, 3 de barnums, 3 de réveils, 2 de défibrillateurs, 2 de lampes torches, 2 d'apiculture, ainsi que des arbres à chat, des tapis berbères, des tirelires, des détecteurs de métaux, des châteaux gonflables, du café de spécialité, des timbres et des billets anciens. LLL Assets LTD, qui tient monbeauberet.com, tient aussi tousenpyjama.com et maison-orthopedique.fr.
+- Écartés au jugement : les marques et enseignes (Edenly, Dalbe, Comtesse du Barry, J.M. Weston, die Kartenmacherei), les grandes surfaces (santé animale, matériel médical, fournitures de bureau, matériel CHR, photo-vidéo, équitation, hygiène professionnelle, domotique, apiculture néerlandaise, accessoires de musique), et au gate HALAL les bijoux femme, les cosmétiques, une librairie catholique et des médailles en or dont des médailles chrétiennes.
+- Choix de Raji sur la passe 7, inscrits au registre le 31-10 : avenue-poncho.fr (ponchos) et sajada.com (tapis de prière).
+- Au total, 782 sites livrés depuis le 27-10.
+
+**En attente.** 16 sites passent la règle mais restent sans décision : les 12 de la passe 7, goodiespub.fr (HTTP 426), et defibrillateurshop.fr, madlaine.fr et glycinestore.eu, qui répondent 403 et dont l'annonceur ne nomme aucun produit.
+
+**Prochaine étape.** Passe 9 lancée à 11 h 45 sur 100 mots neufs, vérifiés contre le registre, y compris quand un mot est contenu dans un mot déjà cherché. La liste de la passe 10 est prête.
+
 ## [2026-10-30] — Chasse aux sites de niche : passe 7 livrée (57 sites), passe 8 lancée
 
 **Contexte.** La passe 7 a cherché 102 mots neufs, lancés à 13 h 39. Elle s'est arrêtée deux fois : le navigateur sans fenêtre s'est fermé au premier lancement, puis une page d'erreur tronquée a fait tomber la collecte à 16 h 56.
