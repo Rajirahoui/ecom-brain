@@ -76,6 +76,8 @@ export function codeSortie(message) {
   const http = /^HTTP (\d{3})/.exec(message);
   if (http) return +http[1] === 429 || +http[1] >= 500 ? 3 : 4;
   if (message === 'réseau coupé' || message === 'page bloquée') return 3;
+  // Chrome fermé en cours de passe (mémoire saturée, plantage) : la passe attend sur place et reprend avec un Chrome neuf.
+  if (/Target page, context or browser has been closed/.test(message)) return 3;
   return message === 'réponse illisible' ? 4 : 1;
 }
 

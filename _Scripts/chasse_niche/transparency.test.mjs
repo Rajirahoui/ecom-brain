@@ -88,6 +88,12 @@ test('codeSortie : 429 et 5xx = frein (3), autres 4xx = appel changé (4)', () =
   assert.equal(codeSortie('réponse illisible'), 4);
   assert.equal(codeSortie('page.goto: Timeout 60000ms exceeded'), 1);
 });
+// Le 2026-10-31 à 21 h 46, macOS a forcé son Chrome à quitter (mémoire saturée) ; le 2026-10-30, un plantage de
+// MTLCompilerService l'avait fermé. Le message ne dépend que de l'appel en cours.
+test('codeSortie : Chrome fermé en cours de passe = frein (3), la passe reprend avec un Chrome neuf', () => {
+  assert.equal(codeSortie('page.waitForTimeout: Target page, context or browser has been closed'), 3);
+  assert.equal(codeSortie('page.evaluate: Target page, context or browser has been closed'), 3);
+});
 const coupure = () => new Error('page.evaluate: TypeError: Failed to fetch');
 
 test('avecReprises : coupure réseau -> pause puis nouvel essai', async () => {

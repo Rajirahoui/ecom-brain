@@ -2,7 +2,7 @@
 type: methode
 title: "Chasse aux sites de niche Google Shopping"
 cerveau: NICHE
-updated: 2026-10-28
+updated: 2026-10-31
 tags: [methode, chasse-niche, google-shopping, transparency, concurrents]
 ---
 
@@ -46,6 +46,7 @@ Google Search n'est pas une source. Il demande un navigateur, et il a bloqué l'
 - **Freins** : Transparency et Shopify répondent 429 si on va trop vite. Le rythme est de 15 s entre deux appels Transparency et de 10 s entre deux boutiques Shopify. Les boutiques Shopify se reconnaissent à leur adresse IP, sans requête ; les autres sites se lisent en parallèle. Une coupure de connexion est réessayée trois fois, à 30 s d'intervalle, puis compte comme un frein. Le 429 de Shopify n'arrête que la lecture des boutiques Shopify : les autres sites sont lus quand même, et les boutiques réessaient toutes les 30 min, trois fois au plus. Une boutique dont le plan n'est toujours pas lu arrive au tri notée « sans plan : non lu », et on la garde. Le 2026-10-31, un frein de Shopify avait coupé la lecture de tous les sites : 1 999 domaines de la passe 8 étaient arrivés au tri sans plan. Le 429 d'un autre hébergeur (défi anti-robot de Vercel ou de Cloudflare) ne bloque que ce site, noté « bloque ». Le 2026-10-28, un site sur Vercel avait coupé les catalogues de 356 sites.
 - **Page « sorry »** : Google renvoie vers sa page « sorry » une adresse qui l'appelle trop, et la lui ferme pendant des heures. Le 2026-10-28, le VPN de Strasbourg puis l'adresse belge de Raji y sont passés, la seconde après environ 220 appels espacés de 5 s : d'où les 15 s. Sur un frein, la passe avance d'abord ce qui ne passe pas par Transparency : les fichiers de la base publique qui lui manquent (servis par Cloud Storage) et les catalogues Shopify des sites déjà validés. Puis elle réessaie toutes les 30 min, 12 h au plus, avant de sortir en frein. On attend que Google rouvre l'adresse : changer d'adresse pour passer quand même (autre VPN, autre machine), ce serait contourner sa protection. On ne teste jamais l'accès avec curl : curl reçoit toujours la page « sorry ».
 - **Mac endormi** : capot fermé, le Mac dort et rien ne tourne. La passe se lance sous `caffeinate -i`, qui empêche la veille tant que le capot reste ouvert, et ses attentes suivent l'horloge murale : au réveil, elle repart aussitôt. Le 2026-10-28, une pause de 30 min a duré 6 h, parce qu'elle suivait une horloge arrêtée pendant la veille.
+- **Chrome fermé** : le Chrome sans fenêtre qui porte les appels peut mourir en cours de passe. Le 2026-10-30, un plantage de MTLCompilerService l'a fermé ; le 2026-10-31 à 21 h 46, macOS l'a forcé à quitter, mémoire saturée. C'est un frein comme un autre : la passe garde ce qui est fait, attend 30 min sur place, puis reprend avec un Chrome neuf.
 - **Aucun clic sur une publicité** : un clic fait payer le concurrent, et des clics automatiques comptent comme de la fraude.
 
 ## Ce que Claude rend, et ce qu'il ne fait pas
