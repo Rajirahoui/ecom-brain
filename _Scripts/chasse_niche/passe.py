@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import queue
 import signal
 import subprocess
 import sys
@@ -374,18 +375,88 @@ def noter_decisions(reg: dict, decisions: list[dict], passe: int) -> None:
             entree["decision"] = {"garde": bool(decision.get("garde")), "raison": decision.get("raison", ""), "passe": passe}
 
 
+class LecteurPlans:
+    """Lit d'avance, dans un fil à part, le plan du site des domaines trouvés pendant que les Chrome cherchent sur Google
+    (Raji, 2026-10-31) : Shopify et Transparency gardent chacun leur rythme, et le tri n'attend plus la lecture. Seul le
+    fil principal touche au registre : les plans lus attendent dans `_lus` qu'il les verse avant chaque sauvegarde."""
+
+    def __init__(self, lire_boutique, dormir, hebergeur, groupe: int = 20):
+        self._file: queue.Queue = queue.Queue()
+        self._vus: set[str] = set()
+        self._lus: dict[str, dict] = {}
+        self._verrou = threading.Lock()
+        self._fin = threading.Event()
+        self.erreur: Exception | None = None
+        self._fil = threading.Thread(target=self._tourner, args=(lire_boutique, dormir, hebergeur, groupe), name="lecteur-plans", daemon=True)
+        self._fil.start()
+
+    def ajouter(self, domaines: list[str]) -> None:
+        for d in domaines:
+            if d not in self._vus:
+                self._vus.add(d)
+                self._file.put(d)
+
+    def _tourner(self, lire, dormir, hebergeur, groupe: int) -> None:
+        shopify = True
+        while not self._fin.is_set():
+            try:
+                lot = [self._file.get(timeout=0.1)]
+            except queue.Empty:
+                continue
+            while len(lot) < groupe and not self._file.empty():
+                lot.append(self._file.get_nowait())
+            try:
+                lus, freine = catalogue.lire_plans(lot, dormir, lire=lire, hebergeur=hebergeur, pause=PAUSE_BOUTIQUE, shopify=shopify)
+            except Exception as e:  # les plans manquants seront lus avant le tri, comme avant
+                self.erreur = e
+                return
+            with self._verrou:
+                self._lus.update(lus)
+            # Shopify freine : ses boutiques attendront la lecture d'avant le tri, qui sait patienter 30 min.
+            shopify = shopify and not freine
+
+    def verser(self, reg: dict) -> None:
+        with self._verrou:
+            reg.setdefault("plans", {}).update(self._lus)
+            self._lus.clear()
+
+    def arreter(self, reg: dict) -> None:
+        self._fin.set()
+        self._fil.join()
+        self.verser(reg)
+        if self.erreur:
+            print(f"Lecture d'avance des plans interrompue ({self.erreur}).", flush=True)
+
+
+def _sans_plan(reg: dict) -> list[str]:
+    plans = reg.get("plans", {})
+    return [d for d in a_trier(reg) if d not in plans]
+
+
 def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, client, lire_fichier, lire_boutique, dormir,
              sauver=lambda reg: None, hebergeur=lambda domaine: "autre") -> list[dict]:
     reg.setdefault("a_controler", [])
-    # La barre de recherche trouve les noms qui contiennent le mot : « lampe » trouve déjà les « lampes ». Le pluriel
-    # n'apporte quelque chose que si le singulier a atteint la limite de résultats (LIMITE_SUGGESTIONS).
-    for lot in _lots(mots_a_chercher(reg, mots), LOT):
-        resultats = _appel(reg, client, "suggestions", lot, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
-        pleins = [pluriel(r["mot"]) for r in resultats if len(r.get("domaines") or []) >= LIMITE_SUGGESTIONS]
-        pleins = [p for p in dict.fromkeys(pleins) if p and p not in reg["mots"]]
-        if pleins:
-            _appel(reg, client, "suggestions", pleins, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver)
-    _source_base(reg, n_fichiers, aujourdhui, client, lire_fichier, sauver)
+    lecteur = LecteurPlans(lire_boutique, dormir, hebergeur)
+
+    def sauver_avec_plans(r: dict) -> None:
+        lecteur.verser(r)
+        sauver(r)
+
+    try:
+        lecteur.ajouter(_sans_plan(reg))
+        # La barre de recherche trouve les noms qui contiennent le mot : « lampe » trouve déjà les « lampes ». Le pluriel
+        # n'apporte quelque chose que si le singulier a atteint la limite de résultats (LIMITE_SUGGESTIONS).
+        for lot in _lots(mots_a_chercher(reg, mots), LOT):
+            resultats = _appel(reg, client, "suggestions", lot, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver_avec_plans)
+            lecteur.ajouter(_sans_plan(reg))
+            pleins = [pluriel(r["mot"]) for r in resultats if len(r.get("domaines") or []) >= LIMITE_SUGGESTIONS]
+            pleins = [p for p in dict.fromkeys(pleins) if p and p not in reg["mots"]]
+            if pleins:
+                _appel(reg, client, "suggestions", pleins, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver_avec_plans)
+                lecteur.ajouter(_sans_plan(reg))
+        _source_base(reg, n_fichiers, aujourdhui, client, lire_fichier, sauver_avec_plans)
+    finally:
+        lecteur.arreter(reg)
     attente = a_trier(reg)
     if attente:
         _plans(reg, attente, lire_boutique, dormir, sauver, hebergeur)

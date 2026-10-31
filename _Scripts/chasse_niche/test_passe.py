@@ -203,6 +203,54 @@ def test_plans_avant_tri():
     check("plan rangé dans le catalogue", "beaumiroir.fr" not in reg.get("plans", {}), reg.get("plans"))
 
 
+def test_plans_lus_pendant_google():
+    print("plans lus pendant que les Chrome cherchent sur Google (Raji, 2026-10-31)")
+    import threading
+    reg = vide()
+    lu, lus = threading.Event(), []
+    def lire(d):
+        lus.append(d)
+        lu.set()
+        return {"shopify": False, "nb": 2, "titres": ["miroir rond", "miroir ovale"]}
+    pendant = []
+    class BaseLente(FauxClient):
+        def __call__(self, sous_commande, elements):
+            if sous_commande == "suggestions" and "sybille accessoires" in elements:
+                pendant.append(lu.wait(2))  # la base est cherchée sur Google : le plan du mot doit se lire en même temps
+            return super().__call__(sous_commande, elements)
+    try:
+        ps.collecte(reg, ["miroir"], 1, J, BaseLente(), lambda i, j: [LIGNE_BASE_AR9], lire, sans_pause)
+        check("arrêt pour tri", False)
+    except ps.TriAttendu:
+        pass
+    check("plan du mot lu pendant la recherche de la base", pendant == [True], pendant)
+    check("plan gardé pour le tri, lu une seule fois", reg.get("plans", {}).get("beaumiroir.fr", {}).get("nb") == 2 and lus == ["beaumiroir.fr"],
+          (reg.get("plans"), lus))
+    reg = vide()
+    lu.clear()
+    class FreineLaBase(FauxClient):
+        def __call__(self, sous_commande, elements):
+            if sous_commande == "suggestions" and "sybille accessoires" in elements:
+                lu.wait(2)
+                raise ps.Frein([])
+            return super().__call__(sous_commande, elements)
+    try:
+        ps.collecte(reg, ["miroir"], 1, J, FreineLaBase(), lambda i, j: [LIGNE_BASE_AR9], lire, sans_pause)
+        check("frein de Google pendant la base -> Frein", False)
+    except ps.Frein:
+        check("frein de Google : les plans déjà lus sont gardés", "beaumiroir.fr" in reg.get("plans", {}), reg.get("plans"))
+    check("frein de Google : la lecture d'avance s'arrête avec la passe (pas deux lecteurs Shopify pendant l'attente)",
+          not any(f.name == "lecteur-plans" and f.is_alive() for f in threading.enumerate()))
+    reg = vide()
+    reg["a_controler"] = ["deja.fr"]
+    lus.clear()
+    try:
+        ps.collecte(reg, [], 0, J, FauxClient(), None, lire, sans_pause)
+    except ps.TriAttendu:
+        pass
+    check("reprise : les domaines déjà en file sont lus aussi", lus == ["deja.fr"], lus)
+
+
 def test_plans_frein_shopify():
     print("frein de Shopify pendant les plans : les autres sites de tous les lots sont lus quand même (passe 8, 2026-10-31)")
     reg = vide()
@@ -641,6 +689,7 @@ def main():
     test_tri_avant_controle()
     test_etranger_garde()
     test_plans_avant_tri()
+    test_plans_lus_pendant_google()
     test_plans_frein_shopify()
     test_plans_attente_entre_tours()
     test_plan_ecarte_oublie()
