@@ -26,7 +26,7 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - c'est un service, un commerce local, un média, un blog ou une marque connue ;
    - le site est mort.
 
-   Un site sans plan lisible se juge sur le titre de son accueil ; dans le doute, garde-le. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
+   Un site sans plan lisible se juge sur le titre de son accueil ; un site « non lu » (Shopify freinait) se garde ; dans le doute, garde-le. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
 6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue (les produits du plan du site), le nom de l'annonceur et, au besoin, la page d'accueil. Nomme la niche d'après les noms des produits, pas d'après le domaine : coconberceau.com vendait 76 gigoteuses et aucun berceau. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;

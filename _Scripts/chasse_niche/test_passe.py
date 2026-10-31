@@ -203,6 +203,34 @@ def test_plans_avant_tri():
     check("plan rangé dans le catalogue", "beaumiroir.fr" not in reg.get("plans", {}), reg.get("plans"))
 
 
+def test_plans_frein_shopify():
+    print("frein de Shopify pendant les plans : les autres sites de tous les lots sont lus quand même (passe 8, 2026-10-31)")
+    reg = vide()
+    autres = [f"a{i}.fr" for i in range(1000)]
+    essais = []
+    def lire(d):
+        if d.startswith("s"):
+            essais.append(d)
+            raise ps.catalogue.Frein(d)
+        return {"shopify": False, "nb": 1, "titres": [d]}
+    heb = lambda d: "shopify" if d.startswith("s") else "autre"
+    ps._plans(reg, ["s0.fr"] + autres, lire, sans_pause, lambda r: None, heb)
+    plans = reg.get("plans", {})
+    check("tous les autres sites lus malgré le frein", all(d in plans for d in autres), sum(d in plans for d in autres))
+    check("boutique Shopify freinée : pas de plan", "s0.fr" not in plans, plans.get("s0.fr"))
+    check("Shopify retenté une fois par tour, pas plus", essais == ["s0.fr"] * 3, essais)
+
+
+def test_plans_attente_entre_tours():
+    print("frein de Shopify qui dure : 30 min d'attente entre deux tours, aucune après le dernier")
+    reg = vide()
+    attentes = []
+    def lire(d):
+        raise ps.catalogue.Frein(d)
+    ps._plans(reg, ["s0.fr"], lire, attentes.append, lambda r: None, lambda d: "shopify")
+    check("deux attentes pour trois tours", attentes == [ps.PAUSE_FREIN] * 2, attentes)
+
+
 def test_plan_ecarte_oublie():
     print("domaine écarté au tri : son plan est oublié")
     reg = vide()
@@ -520,6 +548,29 @@ def test_cli_tri():
           (reg.get("tri"), reg.get("a_controler")))
 
 
+def test_cli_tri_plan_non_lu():
+    print("CLI : plan non lu (Shopify freine) -> « sans plan : non lu », compté dans le journal, jamais le nom seul")
+    dossier = Path(tempfile.mkdtemp())
+    reg_p, mots_p = dossier / "registre.json", dossier / "mots.txt"
+    mots_p.write_text("miroir\n", encoding="utf-8")
+    vraie = ps.collecte
+    def tri_attendu(reg, *a, **k):
+        reg.setdefault("a_controler", []).extend(["a.fr", "c.fr"])
+        reg["plans"] = {"a.fr": {"shopify": False, "nb": 2, "titres": ["miroir rond", "miroir ovale"]}}
+        raise ps.TriAttendu(["a.fr", "c.fr"])
+    ps.collecte = tri_attendu
+    sortie = io.StringIO()
+    try:
+        with contextlib.redirect_stdout(sortie):
+            code = ps.main(["collecte", "--mots", str(mots_p), "--fichiers-base", "0", "--dossier", str(dossier / "p"), "--registre", str(reg_p)])
+    finally:
+        ps.collecte = vraie
+    texte = (dossier / "p" / "a_trier.txt").read_text(encoding="utf-8")
+    check("tri attendu -> sortie 6", code == 6, code)
+    check("plan non lu : noté comme tel", texte == "a.fr | 2 produits : miroir rond · miroir ovale\nc.fr | sans plan : non lu\n", texte)
+    check("plans non lus comptés dans le journal", "PLANS NON LUS : 1 sur 2" in sortie.getvalue(), sortie.getvalue())
+
+
 def main():
     test_mots_a_chercher()
     test_dedoublonne()
@@ -529,6 +580,8 @@ def main():
     test_tri_avant_controle()
     test_etranger_garde()
     test_plans_avant_tri()
+    test_plans_frein_shopify()
+    test_plans_attente_entre_tours()
     test_plan_ecarte_oublie()
     test_tri_garde()
     test_source_base()
@@ -541,6 +594,7 @@ def main():
     test_client_node()
     test_cli()
     test_cli_tri()
+    test_cli_tri_plan_non_lu()
     test_dormir_mural()
     test_cli_frein_attend_puis_reprend()
     print()

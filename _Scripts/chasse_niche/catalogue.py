@@ -141,10 +141,11 @@ def hebergeur_du(domaine: str) -> str:
     return "shopify" if any(":" not in a and ipaddress.ip_address(a) in SHOPIFY for a in adresses) else "autre"
 
 
-def lire_plans(domaines: list[str], dormir, lire=None, hebergeur=None, pause: float = 10, travailleurs: int = 8) -> tuple[dict, bool]:
+def lire_plans(domaines: list[str], dormir, lire=None, hebergeur=None, pause: float = 10, travailleurs: int = 8,
+               shopify: bool = True) -> tuple[dict, bool]:
     """Plans de plusieurs sites. Les boutiques Shopify passent une par une, `pause` secondes après chacune ; les autres
     sites sont lus en parallèle pendant ce temps. Rend (plans, freine) : au premier frein de Shopify, les boutiques
-    restantes ne sont pas lues."""
+    restantes ne sont pas lues. Avec shopify=False (Shopify freine déjà), seuls les autres sites sont lus."""
     lire, hebergeur = lire or lire_boutique, hebergeur or hebergeur_du
     plans: dict[str, dict] = {}
     freine = False
@@ -154,7 +155,7 @@ def lire_plans(domaines: list[str], dormir, lire=None, hebergeur=None, pause: fl
             if classes[d] == "mort":
                 plans[d] = {"shopify": False, "nb": 0, "titres": [], "titre": None, "erreur": "mort"}
         autres = {pool.submit(lire, d): d for d in domaines if classes[d] == "autre"}
-        for d in (x for x in domaines if classes[x] == "shopify"):
+        for d in (x for x in domaines if shopify and classes[x] == "shopify"):
             try:
                 plans[d] = lire(d)
             except Frein:

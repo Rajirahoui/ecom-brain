@@ -225,6 +225,20 @@ def test_lire_plans():
     check("frein de Shopify : les autres sites sont lus quand même", "a.fr" in res, res)
 
 
+def test_lire_plans_sans_shopify():
+    print("lire_plans après un frein de Shopify : les boutiques Shopify attendent, les autres sites sont lus")
+    pauses, lus = [], []
+    def lire(d):
+        lus.append(d)
+        return {"shopify": False, "nb": 1, "titres": [d]}
+    heb = {"s1.fr": "shopify", "a.fr": "autre"}.get
+    res, freine = cat.lire_plans(["s1.fr", "a.fr"], pauses.append, lire=lire, hebergeur=heb, shopify=False)
+    check("boutique Shopify : ni lue ni notée", "s1.fr" not in lus and "s1.fr" not in res, (lus, res))
+    check("autre site lu", res.get("a.fr", {}).get("nb") == 1, res)
+    check("aucune pause sans boutique Shopify lue", pauses == [], pauses)
+    check("pas de nouveau frein", freine is False)
+
+
 def main():
     test_erreurs()
     test_lire_boutique_429()
@@ -234,6 +248,7 @@ def main():
     test_certificat_www()
     test_corps_tronque()
     test_lire_plans()
+    test_lire_plans_sans_shopify()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")

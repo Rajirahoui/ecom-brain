@@ -275,19 +275,21 @@ def pendant_frein(reg: dict, n_fichiers: int, aujourdhui: date, lire_fichier, li
 
 def _plans(reg: dict, domaines: list[str], lire_boutique, dormir, sauver, hebergeur) -> None:
     """Plan du site de chaque domaine en attente de tri : la niche se juge sur les produits, jamais sur le nom seul
-    (Raji, 2026-10-29). Lu par lots de 200, sauvé après chaque lot ; un frein de Shopify fait attendre 30 min."""
+    (Raji, 2026-10-29). Lu par lots de 200, sauvé après chaque lot. Un frein de Shopify ne touche que ses boutiques :
+    les autres sites des lots suivants sont lus quand même, les boutiques attendent 30 min."""
     plans = reg.setdefault("plans", {})
-    for _ in range(3):
+    for tour in range(3):
+        if tour:
+            dormir(PAUSE_FREIN)
         freine = False
         for lot in _lots([d for d in domaines if d not in plans], 200):
-            lus, freine = catalogue.lire_plans(lot, dormir, lire=lire_boutique, hebergeur=hebergeur, pause=PAUSE_BOUTIQUE)
+            lus, frein_lot = catalogue.lire_plans(lot, dormir, lire=lire_boutique, hebergeur=hebergeur, pause=PAUSE_BOUTIQUE,
+                                                  shopify=not freine)
             plans.update(lus)
             sauver(reg)
-            if freine:
-                break
+            freine = freine or frein_lot
         if not freine:
             return
-        dormir(PAUSE_FREIN)
 
 
 def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
@@ -311,8 +313,8 @@ def _catalogues(reg: dict, lire_boutique, dormir, sauver) -> None:
 
 
 def ligne_tri(domaine: str, plan: dict | None) -> str:
-    if not plan:
-        return domaine
+    if not plan:  # Shopify freinait : plan pas lu, le nom seul ne juge rien
+        return f"{domaine} | sans plan : non lu"
     if plan.get("nb"):
         return f"{domaine} | {plan['nb']} produits : {' · '.join(plan['titres'][:8])}"
     return f"{domaine} | sans plan : {plan.get('titre') or plan.get('erreur')}"
@@ -449,6 +451,10 @@ def main(argv: list[str]) -> int:
             (dossier / "a_trier.txt").write_text("".join(ligne_tri(d, plans.get(d)) + "\n" for d in tri.domaines), encoding="utf-8")
             print(f"TRI : {len(tri.domaines)} domaines à trier sur les produits de leur plan du site -> {dossier / 'a_trier.txt'}. Écris ceux qui ne sont pas "
                   "des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.")
+            non_lus = sum(1 for d in tri.domaines if not plans.get(d))
+            if non_lus:
+                print(f"PLANS NON LUS : {non_lus} sur {len(tri.domaines)} (Shopify freine). Ils sont notés « sans plan : non lu » "
+                      "dans a_trier.txt : garde-les, leur catalogue sera lu au jugement.")
         except Frein:
             code = 3
             print("ARRÊT : Transparency freine ou bloque encore après 12 h d'attente (page « sorry », HTTP 429 ou 5xx, délai dépassé). "
