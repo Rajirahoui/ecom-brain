@@ -108,11 +108,19 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
 
 # Test de Raji, 2026-10-31 : deux Chrome ensemble, soit deux fois le rythme, 28 min sans aucun refus de Google.
 # Raji, 2026-11-01 : quatre Chrome à l'essai (« si ça marche pas, tu repasses »), sans aucun frein pendant toute la passe 14 ;
-# le soir même, six Chrome. Chacun garde ses 15 s entre deux appels, les départs s'étalent sur ces 15 s : à six, Google voit
-# un appel toutes les 2,5 s. Au premier frein, la passe repasse à deux.
-CHROMES = 6
+# le soir même, six puis onze Chrome. Chacun garde ses 15 s entre deux appels, les départs s'étalent sur ces 15 s : à onze,
+# Google voit un appel toutes les 1,4 s environ. Au premier frein, la passe repasse à deux.
+CHROMES = 11
 CHROMES_APRES_FREIN = 2
 ECART_CHROME = 15  # secondes entre deux appels d'un même Chrome (ECART_MS de transparency.mjs)
+# Mots ou domaines par Chrome et par lot : avec des lots de 20, six Chrome ne faisaient que 4 appels chacun après leur
+# lancement (15 sites contrôlés par minute au lieu de 18), et onze n'en feraient que 2.
+PAR_CHROME = 5
+
+
+def taille_lot() -> int:
+    """Taille d'un lot d'appels à Transparency : LOT au moins, PAR_CHROME par Chrome."""
+    return max(LOT, CHROMES * PAR_CHROME)
 
 
 def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int | None = None, pause=time.sleep) -> list[dict]:
@@ -456,7 +464,7 @@ def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, clie
         lecteur.ajouter(_sans_plan(reg))
         # La barre de recherche trouve les noms qui contiennent le mot : « lampe » trouve déjà les « lampes ». Le pluriel
         # n'apporte quelque chose que si le singulier a atteint la limite de résultats (LIMITE_SUGGESTIONS).
-        for lot in _lots(mots_a_chercher(reg, mots), LOT):
+        for lot in _lots(mots_a_chercher(reg, mots), taille_lot()):
             resultats = _appel(reg, client, "suggestions", lot, lambda res: _noter_suggestions(reg, res, aujourdhui), sauver_avec_plans)
             lecteur.ajouter(_sans_plan(reg))
             pleins = [pluriel(r["mot"]) for r in resultats if len(r.get("domaines") or []) >= LIMITE_SUGGESTIONS]
@@ -473,7 +481,7 @@ def collecte(reg: dict, mots: list[str], n_fichiers: int, aujourdhui: date, clie
         sauver(reg)
         raise TriAttendu(attente)
     while reg["a_controler"]:
-        lot = reg["a_controler"][:LOT]
+        lot = reg["a_controler"][:taille_lot()]
         _appel(reg, client, "controle", lot, lambda res: _noter_controles(reg, res, aujourdhui), sauver)
         reg["a_controler"] = [d for d in reg["a_controler"] if d not in lot]
     plans = reg.get("plans", {})

@@ -557,7 +557,38 @@ def test_client_paralleles_six_chrome():
     ps.client_paralleles("suggestions", list("abcdefghijkl"), chromes=6, client=faux, pause=pauses.append)
     check("six Chrome : le lot est coupé en six parts", len(lots) == 6 and sorted(sum(lots, [])) == list("abcdefghijkl"), lots)
     check("six Chrome : un départ toutes les 2,5 s", pauses == [2.5] * 5, pauses)
-    check("six Chrome par défaut", ps.CHROMES == 6, ps.CHROMES)
+
+
+def test_lots_suivent_les_chromes():
+    # Raji, 2026-11-01 : onze Chrome. Un lot de 20 ne donnerait que deux appels à chaque Chrome, après son lancement :
+    # chaque Chrome reçoit cinq mots ou cinq domaines par lot.
+    print("taille des lots : cinq par Chrome")
+    avant = ps.CHROMES
+    try:
+        ps.CHROMES = 2
+        check("deux Chrome : lots de 20", ps.taille_lot() == 20, ps.taille_lot())
+        ps.CHROMES = 11
+        check("onze Chrome : lots de 55", ps.taille_lot() == 55, ps.taille_lot())
+        reg = vide()
+        doms = [f"d{i}.fr" for i in range(60)]
+        reg["a_controler"] = list(doms)
+        reg.setdefault("tri", {}).update({d: "gardé" for d in doms})
+        tailles = []
+        base = FauxClient()
+        def client(sous_commande, elements):
+            tailles.append((sous_commande, len(elements)))
+            return base(sous_commande, elements)
+        ps.collecte(reg, [], 0, J, client, None, faux_catalogue, sans_pause)
+        check("contrôle des pubs par lots de 55 avec onze Chrome", tailles == [("controle", 55), ("controle", 5)], tailles)
+        tailles.clear()
+        try:
+            ps.collecte(vide(), [f"mot{i}" for i in range(60)], 0, J, client, None, faux_catalogue, sans_pause)
+        except ps.TriAttendu:
+            pass
+        check("mots cherchés par lots de 55 avec onze Chrome", tailles == [("suggestions", 55), ("suggestions", 5)], tailles)
+    finally:
+        ps.CHROMES = avant
+    check("onze Chrome par défaut", ps.CHROMES == 11, ps.CHROMES)
 
 
 def test_client_paralleles_lit_chromes_a_l_appel():
@@ -794,6 +825,7 @@ def main():
     test_client_paralleles()
     test_client_paralleles_quatre_chrome()
     test_client_paralleles_six_chrome()
+    test_lots_suivent_les_chromes()
     test_client_paralleles_lit_chromes_a_l_appel()
     test_cli_frein_repasse_a_deux_chrome()
     test_cli_deux_chrome()
