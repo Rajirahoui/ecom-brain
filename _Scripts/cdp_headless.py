@@ -1,5 +1,6 @@
 # Mini client CDP : websocket RFC6455 en stdlib, juste ce qu'il faut pour Runtime.evaluate.
-import base64, json, os, socket, ssl, struct, subprocess, time, urllib.request
+import base64, json, os, socket, ssl, struct, subprocess, tempfile, time, urllib.request
+from pathlib import Path
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
@@ -139,3 +140,27 @@ class Chrome:
             self.proc.terminate()
         except Exception:
             pass
+
+
+def imprimer_pdf(url, sortie, largeur_po=8.27, hauteur_po=11.69, attente=4.0, port=9334):
+    """Imprime une page en PDF et rend le chemin ecrit.
+
+    Attend `document.fonts.ready` avant le tir : une page imprimee trop tot sort
+    en police de secours, sans erreur et sans rien qui le signale.
+    Profil neuf a chaque appel (un profil persistant epingle un ancien apercu).
+    `preferCSSPageSize` laisse la regle @page de la page decider du format.
+    """
+    c = Chrome(port=port, profile=tempfile.mkdtemp(prefix="cdp-pdf-"))
+    try:
+        c.goto(url, wait=attente)
+        for _ in range(40):
+            if c.js("document.fonts.ready.then(() => document.fonts.status)") == "loaded":
+                break
+            time.sleep(0.5)
+        r = c.cmd("Page.printToPDF", printBackground=True, preferCSSPageSize=True,
+                  paperWidth=largeur_po, paperHeight=hauteur_po,
+                  marginTop=0, marginBottom=0, marginLeft=0, marginRight=0)
+        Path(sortie).write_bytes(base64.b64decode(r["data"]))
+        return Path(sortie)
+    finally:
+        c.close()
