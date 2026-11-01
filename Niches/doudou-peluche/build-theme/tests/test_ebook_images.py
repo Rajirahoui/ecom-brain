@@ -36,6 +36,22 @@ def test_chaque_consigne_verrouille_le_produit():
         assert "curly" in images.consigne(s), s["cle"]
 
 
+def test_chaque_consigne_interdit_le_decor_de_nourrisson():
+    """Cible 3 a 12 ans : un lit a barreaux ou un mobile contredit tout le guide."""
+    for s in images.SCENES:
+        c = images.consigne(s).lower()
+        assert "no crib" in c and "no cot" in c, s["cle"]
+        assert "no baby mobile" in c and "no nursery" in c, s["cle"]
+
+
+def test_la_reference_de_rendu_suit_la_serie():
+    """Une fois la couverture validee, c'est elle la reference, pas la chambre de bebe."""
+    if (images.SORTIE / "couverture.png").exists():
+        assert images.reference_rendu() == images.SORTIE / "couverture.png"
+    else:
+        assert images.reference_rendu() == images.AMBIANCE
+
+
 def test_les_references_existent():
     for r in images.REFERENCES:
         assert r.exists(), r

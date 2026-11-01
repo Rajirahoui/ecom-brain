@@ -25,8 +25,18 @@ NICHE = BUILD.parent
 sys.path.insert(0, str(BUILD))
 
 import carrousel_peluches as cp  # noqa: E402
-from carrousel_peluches import (ATTENTE_MAX, PAS, DECOR, _chat, _ferme, compte,  # noqa: E402
+from carrousel_peluches import (ATTENTE_MAX, PAS, _chat, _ferme, compte,  # noqa: E402
                                 doublon, envoyer_avec_references, tirer_rendu)
+
+# Le DECOR des carrousels decrit une chambre d'enfant, mais la reference de rendu est une
+# chambre de bebe : la premiere serie a rendu cinq lits a barreaux et deux mobiles. Le guide
+# s'adresse au parent d'un enfant de 3 a 12 ans, le berceau le contredit page apres page.
+DECOR = ("a sunlit bedroom belonging to a child of about six, in the same style as image 1: soft "
+         "sky blue walls #CFE3F2, cream and white furniture #FBF8F2, white cotton bedding, a pale "
+         "blue knitted blanket #EAF3FA, light oak floor, a fluffy cream rug, soft daylight from a "
+         "window, gentle shadows, shallow depth of field, real photographic grain. A grown child's "
+         "room, never a nursery: no crib, no cot, no bed with bars or rails, no baby mobile, no "
+         "changing table, no nursery furniture of any kind, anywhere in the frame")
 
 SORTIE = NICHE / "assets" / "ebook"
 AMBIANCE = NICHE / "visuels" / "ambiance" / "cal-chambre.jpg"
@@ -67,6 +77,16 @@ SCENES = [
 ]
 
 
+def reference_rendu():
+    """La couverture une fois validée, sinon la chambre d'ambiance.
+
+    Chaîner sur une image déjà bonne garde la lumière ET évite de réimporter le
+    berceau de `cal-chambre.jpg`, qui n'est là que comme référence de rendu.
+    """
+    couverture = SORTIE / "couverture.png"
+    return couverture if couverture.exists() else AMBIANCE
+
+
 def consigne(scene):
     """Le prompt envoyé pour une scène. Les règles qui ne bougent jamais sont en tête."""
     lignes = [
@@ -102,20 +122,21 @@ def generer(cles=None):
             print(f"  {scene['cle']} déjà là, passe", flush=True)
             continue
         texte = consigne(scene)
-        print(f"  {scene['cle']} -> {sortie.name}", flush=True)
+        refs = [reference_rendu()] + LOCKS
+        print(f"  {scene['cle']} -> {sortie.name} (rendu : {refs[0].name})", flush=True)
         for essai in range(3):  # coupure AVANT envoi : rien n'est parti, on peut reprendre
             c = _chat()
             try:
                 c.fil_neuf()
                 avant = c.compte_rendus()
-                c.joindre([str(r) for r in REFERENCES])
+                c.joindre([str(r) for r in refs])
                 c.ecrire(texte)
             except (ConnectionResetError, BrokenPipeError, OSError, SystemExit) as e:
                 _ferme(c)
                 print(f"    coupure avant envoi ({e}), essai {essai + 2}/3", flush=True)
                 time.sleep(15)
                 continue
-            envoyer_avec_references(c, len(REFERENCES))
+            envoyer_avec_references(c, len(refs))
             break
         else:
             raise SystemExit(f"{scene['cle']} : trois coupures avant envoi")

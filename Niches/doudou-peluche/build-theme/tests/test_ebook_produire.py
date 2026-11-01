@@ -56,6 +56,29 @@ def test_le_gate_de_copy_bloque_la_production():
         produire.gate_ebook.controler = secours
 
 
+def test_une_page_trop_haute_est_detectee():
+    """Un bloc de trop depasse sous le pied sans erreur : il faut le mesurer."""
+    with tempfile.TemporaryDirectory() as d:
+        page = Path(d) / "trop.html"
+        page.write_text(
+            "<!doctype html><meta charset=utf-8><style>"
+            ".page{width:794px;height:1123px;overflow:hidden;position:relative}</style>"
+            '<section class="page"><div style="height:2000px">x</div></section>'
+            '<section class="page"><div style="height:200px">y</div></section>',
+            encoding="utf-8")
+        debordements = produire.mesurer_debordements(page)
+        assert debordements and debordements[0][0] == 1, debordements
+        assert all(i != 2 for i, _ in debordements), debordements
+
+
+def test_aucune_page_du_guide_ne_deborde():
+    with tempfile.TemporaryDirectory() as d:
+        page = Path(d) / "guide.html"
+        page.write_text(produire.rendu.html(produire.contenu.PAGES, produire.table_images()),
+                        encoding="utf-8")
+        assert produire.mesurer_debordements(page) == []
+
+
 def test_les_images_viennent_des_scenes():
     """Le nommage des fichiers n'a qu'une source : images.SCENES."""
     table = produire.table_images()

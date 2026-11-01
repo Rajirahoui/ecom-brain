@@ -41,6 +41,14 @@ def test_une_image_fournie_est_inlinee():
     assert "data:image/jpeg;base64," in out
 
 
+def test_aucune_classe_de_bloc_ne_porte_le_nom_d_un_type_de_page():
+    """La section porte son type en classe : un bloc interne du meme nom stylerait
+    aussi l'entete et le pied. Vu le 01/11 : .memo span repeignait le folio en 28 px."""
+    out = rendu.html(contenu.PAGES, None)
+    for t in {p["type"] for p in contenu.PAGES}:
+        assert f'<div class="{t}"' not in out, t
+
+
 def test_le_pied_numerote_les_douze_pages():
     out = rendu.html(contenu.PAGES, None)
     assert "01 / 12" in out and "12 / 12" in out

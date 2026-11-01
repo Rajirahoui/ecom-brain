@@ -9,7 +9,9 @@ Trois refus bloquants, chacun pour une raison vécue ailleurs :
 Usage : python3 ebook/produire.py
 """
 import io
+import json
 import sys
+import tempfile
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
@@ -51,6 +53,24 @@ def alleger(source, cible):
     return cible
 
 
+def mesurer_debordements(page_html):
+    """Numéros de page dont le contenu dépasse la hauteur A4, et de combien.
+
+    `overflow: hidden` coupe le dépassement en silence : un bloc de trop se glisse
+    sous le pied, l'impression ne proteste pas, et ça ne se voit qu'à l'oeil.
+    """
+    chrome = cdp_headless.Chrome(port=9336, profile=tempfile.mkdtemp(prefix="cdp-mesure-"))
+    try:
+        chrome.goto(Path(page_html).as_uri(), wait=2.5)
+        chrome.js("document.fonts.ready")
+        mesures = chrome.js(
+            "JSON.stringify([...document.querySelectorAll('.page')].map((s, i) => "
+            "[i + 1, s.scrollHeight - s.clientHeight]))")
+    finally:
+        chrome.close()
+    return [(n, trop) for n, trop in json.loads(mesures) if trop > 1]
+
+
 def controler(pdf):
     """Rend la liste des refus sur le PDF produit. Vide = il peut partir."""
     import fitz
@@ -85,6 +105,12 @@ def main(hors_ligne=False):
 
     page = TRAVAIL / "guide.html"
     page.write_text(rendu.html(contenu.PAGES, legeres), encoding="utf-8")
+
+    trop = mesurer_debordements(page)
+    if trop:
+        raise SystemExit("pages qui débordent sous le pied : "
+                         + ", ".join(f"page {n} de {px} px" for n, px in trop))
+
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     cdp_headless.imprimer_pdf(page.as_uri(), SORTIE)
 

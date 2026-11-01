@@ -37,3 +37,6 @@ Niches/arbre-a-chat/build-theme/.venv/
 # Ledger et artefacts des plans superpowers, le git est le vrai record
 .superpowers/
 Niches/doudou-peluche/build-theme/theme/.theme_id
+
+# Guide ebook : HTML et JPEG intermediaires, reproduits par ebook/produire.py
+Niches/doudou-peluche/build-theme/assets/_ebook/

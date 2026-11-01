@@ -92,7 +92,7 @@ def _corps(page, images):
         points = "".join(f'<p><span>{i:02d}</span> {_e(p)}</p>'
                          for i, p in enumerate(page["points"], 1))
         lignes = "".join(f"<b>{_e(l)}</b><div></div>" for l in page["lignes"])
-        return (f'{eyebrow}<h2>{_e(page["titre"])}</h2><div class="memo">{points}</div>'
+        return (f'{eyebrow}<h2>{_e(page["titre"])}</h2><div class="memo-points">{points}</div>'
                 f'<div class="lignes">{lignes}</div>{_note(page)}')
 
     sources = "".join(f'<a href="{u}">{_e(libelle)} &#8599;</a>' for libelle, u in page["sources"])
@@ -133,17 +133,17 @@ b{{font-size:16px}}
 .note{{background:{ENCRE};color:{CREME};padding:20px 24px;border-radius:16px;margin-top:20px}}
 .note p{{font-size:19px}}
 .puces p{{font-size:21px;margin:15px 0}}
-.cover{{position:absolute;left:64px;top:430px;width:666px;height:520px;object-fit:cover;object-position:center 50%;border-radius:200px 200px 16px 16px;display:block}}
+.cover{{position:absolute;left:64px;top:430px;width:666px;height:520px;object-fit:cover;object-position:center 62%;border-radius:200px 200px 16px 16px;display:block}}
 .cover.vide{{position:absolute;left:64px;top:430px;width:666px;height:520px;border-radius:200px 200px 16px 16px}}
 .bas{{position:absolute;left:64px;top:980px;font-size:19px}}
 .cas>div{{padding:17px 0;border-bottom:1px solid {FILET}}}
 .cas b{{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:24px}}
 .cas p{{font-size:19px}}
-.memo{{margin:28px 0}}
-.memo p{{display:flex;gap:18px;align-items:center;font-size:21px;padding:16px 0;border-bottom:1px solid {FILET}}}
-.memo span{{font-family:'Fraunces',Georgia,serif;color:{BLEU};font-size:28px}}
-.lignes{{margin-top:22px}}
-.lignes div{{height:42px;border-bottom:1px solid {FILET};margin-bottom:18px}}
+.memo-points{{margin:24px 0}}
+.memo-points p{{display:flex;gap:18px;align-items:center;font-size:21px;padding:13px 0;border-bottom:1px solid {FILET}}}
+.memo-points span{{font-family:'Fraunces',Georgia,serif;color:{BLEU};font-size:28px}}
+.lignes{{margin-top:16px}}
+.lignes div{{height:36px;border-bottom:1px solid {FILET};margin-bottom:18px}}
 .dayline{{display:flex;align-items:center;justify-content:space-between}}
 .progress{{display:flex;gap:6px}}
 .progress i{{height:5px;width:24px;background:{FILET};border-radius:3px}}
