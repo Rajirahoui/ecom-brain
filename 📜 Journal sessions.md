@@ -8,6 +8,20 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 15 livrée (87 sites), six puis onze Chrome, passe 16 lancée
+
+**Contexte.** Passe 15 lancée le 01-11 vers 20 h 50 sur 725 mots (objets du quotidien en mots composés, plus outils, auto et matériel pro). Raji a demandé deux Chrome de plus vers 21 h 50, puis cinq de plus vers 23 h 40.
+
+**Fait.**
+- Six Chrome (commit f17b1b8), puis onze (commit edeb3c9, en TDD). Les lots passent à 5 mots ou domaines par Chrome (55 à onze), parce que des lots de 20 laissaient chaque Chrome faire trop peu d'appels après son lancement. Retour à deux Chrome au premier frein. Aucun frein de Google. Vitesse du contrôle des pubs : environ 7 sites par minute à deux Chrome, 12 à quatre, 15 à six, 29 à onze.
+- Choix de Raji inscrit au registre : spotbebe.fr (tresses de lit bébé).
+- Tri en 8 parts par sous-agents : 3 605 domaines, 2 084 écartés, 1 521 gardés.
+- Jugement : 112 candidats, 87 gardés, 15 écartés, 10 sans décision (sites en 403 ou muets). Beaucoup de fournisseurs et de pièces, désormais acceptés : échafaudages, injecteurs, catalyseurs, courroies, batteries, filtres, emballages, mini-pelles, fenêtres, vannes. Et des boutiques grand public : lampes champignon, serres, tables de pique-nique, tapis de voiture, chaussures de sécurité, cordes de guitare et de macramé, boxe, carrelage, poignées de porte, dashcams, literie.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 15).md`, page ouverte dans le Chrome de Raji. Commit 03eec39.
+- Au total, 1 066 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 16 lancée le 02-11 vers 0 h 30 : 524 mots du quotidien (personnalisé, pliable, bois, LED, enfant, chat et chien, pâtisserie, salle de bain, styles de déco, luminaires, homme, articles musulmans, sport, camping), 100 fichiers de base, onze Chrome.
+
 ## [2026-11-01] — Chasse aux sites de niche : passe 14 livrée (60 sites), essai réussi à quatre Chrome, passe 15 lancée
 
 **Contexte.** Première passe avec les mots de la vie de tous les jours demandés par Raji (506 mots, mots composés attachés et avec tirets), et avec 100 fichiers de la base publique. À 18 h 30, Raji a demandé deux Chrome de plus (« on s'en fout, je veux tester, si ça marche pas tu repasses »).
