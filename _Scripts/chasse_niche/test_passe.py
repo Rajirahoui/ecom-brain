@@ -490,27 +490,27 @@ def test_client_paralleles():
     def faux(sous_commande, part):
         lots.append(list(part))
         return [{"mot": m} for m in part]
-    obtenu = ps.client_paralleles("suggestions", list("abcde"), client=faux, pause=lambda s: None)
+    obtenu = ps.client_paralleles("suggestions", list("abcde"), chromes=2, client=faux, pause=lambda s: None)
     check("deux Chrome : le lot est coupé en deux moitiés qui se suivent", sorted(lots) == [["a", "b", "c"], ["d", "e"]], lots)
     check("deux Chrome : les résultats gardent l'ordre du lot", obtenu == [{"mot": m} for m in "abcde"], obtenu)
     lots.clear()
-    ps.client_paralleles("suggestions", ["a"], client=faux, pause=lambda s: None)
+    ps.client_paralleles("suggestions", ["a"], chromes=2, client=faux, pause=lambda s: None)
     check("un seul élément : un seul Chrome", lots == [["a"]], lots)
     pauses = []
-    ps.client_paralleles("suggestions", ["a", "b"], client=faux, pause=pauses.append)
+    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=faux, pause=pauses.append)
     check("le second Chrome part 7,5 s après le premier : Google voit un appel toutes les 7,5 s", pauses == [7.5], pauses)
     def lent(sous_commande, part):
         horloge.sleep(0.4)
         return [{"mot": m} for m in part]
     debut = horloge.time()
-    ps.client_paralleles("suggestions", ["a", "b"], client=lent, pause=lambda s: None)
+    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=lent, pause=lambda s: None)
     check("les deux Chrome travaillent en même temps", horloge.time() - debut < 0.7, horloge.time() - debut)
     def freine_la_fin(sous_commande, part):
         if "d" in part:
             raise ps.Frein([{"mot": "d"}])
         return [{"mot": m} for m in part]
     try:
-        ps.client_paralleles("suggestions", list("abcde"), client=freine_la_fin, pause=lambda s: None)
+        ps.client_paralleles("suggestions", list("abcde"), chromes=2, client=freine_la_fin, pause=lambda s: None)
         check("frein sur une moitié -> Frein", False)
     except ps.Frein as e:
         check("frein sur une moitié -> Frein, avec les résultats des deux moitiés", e.partiels == [{"mot": m} for m in "abcd"], e.partiels)
@@ -519,7 +519,7 @@ def test_client_paralleles():
             raise ps.Frein([{"mot": "a"}])
         raise ps.Illisible([{"mot": "c"}])
     try:
-        ps.client_paralleles("suggestions", list("abcd"), client=frein_et_illisible, pause=lambda s: None)
+        ps.client_paralleles("suggestions", list("abcd"), chromes=2, client=frein_et_illisible, pause=lambda s: None)
         check("frein et réponse illisible -> Illisible", False)
     except ps.Illisible as e:
         check("frein et réponse illisible -> Illisible, résultats partiels gardés", e.partiels == [{"mot": "a"}, {"mot": "c"}], e.partiels)
@@ -528,10 +528,56 @@ def test_client_paralleles():
             raise RuntimeError("panne")
         return [{"mot": m} for m in part]
     try:
-        ps.client_paralleles("suggestions", list("abcd"), client=plante, pause=lambda s: None)
+        ps.client_paralleles("suggestions", list("abcd"), chromes=2, client=plante, pause=lambda s: None)
         check("erreur inattendue -> remontée telle quelle", False)
     except RuntimeError as e:
         check("erreur inattendue -> remontée telle quelle", str(e) == "panne", e)
+
+
+def test_client_paralleles_quatre_chrome():
+    # Raji, 2026-11-01 : quatre Chrome à l'essai. Chacun garde ses 15 s ; les départs s'étalent sur ces 15 s.
+    print("quatre Chrome ensemble")
+    lots, pauses = [], []
+    def faux(sous_commande, part):
+        lots.append(list(part))
+        return [{"mot": m} for m in part]
+    obtenu = ps.client_paralleles("suggestions", list("abcdefgh"), chromes=4, client=faux, pause=pauses.append)
+    check("quatre Chrome : le lot est coupé en quatre parts", sorted(lots) == [["a", "b"], ["c", "d"], ["e", "f"], ["g", "h"]], lots)
+    check("quatre Chrome : les résultats gardent l'ordre du lot", obtenu == [{"mot": m} for m in "abcdefgh"], obtenu)
+    check("quatre Chrome : un départ toutes les 3,75 s", pauses == [3.75] * 3, pauses)
+
+
+def test_client_paralleles_lit_chromes_a_l_appel():
+    print("le nombre de Chrome se lit à chaque lot")
+    lots = []
+    def faux(sous_commande, part):
+        lots.append(list(part))
+        return [{"mot": m} for m in part]
+    avant = ps.CHROMES
+    ps.CHROMES = 3
+    try:
+        ps.client_paralleles("suggestions", list("abcdef"), client=faux, pause=lambda s: None)
+    finally:
+        ps.CHROMES = avant
+    check("CHROMES changé en cours de passe : pris au lot suivant", len(lots) == 3, lots)
+
+
+def test_cli_frein_repasse_a_deux_chrome():
+    # Raji, 2026-11-01 : « si ça marche pas, tu repasses » à deux Chrome.
+    print("CLI : au premier frein, la passe repasse à deux Chrome")
+    vus = []
+    def freine_une_fois(reg, *a, **k):
+        vus.append(ps.CHROMES)
+        if len(vus) == 1:
+            raise ps.Frein([])
+        return []
+    avant = ps.CHROMES
+    ps.CHROMES = 4
+    try:
+        code, _, _ = _collecte_cli(freine_une_fois)
+    finally:
+        ps.CHROMES = avant
+    check("premier essai à quatre Chrome, reprise à deux", code == 0 and vus == [4, 2], (code, vus))
 
 
 def test_cli_deux_chrome():
@@ -733,6 +779,9 @@ def main():
     test_decisions_retenues()
     test_client_node()
     test_client_paralleles()
+    test_client_paralleles_quatre_chrome()
+    test_client_paralleles_lit_chromes_a_l_appel()
+    test_cli_frein_repasse_a_deux_chrome()
     test_cli_deux_chrome()
     test_cli()
     test_cli_tri()

@@ -107,14 +107,18 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
 
 
 # Test de Raji, 2026-10-31 : deux Chrome ensemble, soit deux fois le rythme, 28 min sans aucun refus de Google.
-# Chacun garde ses 15 s entre deux appels ; le second part 7,5 s après le premier, Google voit un appel toutes les 7,5 s.
-CHROMES = 2
-DECALAGE_CHROMES = 7.5
+# Raji, 2026-11-01 : quatre Chrome à l'essai (« si ça marche pas, tu repasses »). Chacun garde ses 15 s entre deux appels,
+# les départs s'étalent sur ces 15 s : à quatre, Google voit un appel toutes les 3,75 s. Au premier frein, la passe repasse à deux.
+CHROMES = 4
+CHROMES_APRES_FREIN = 2
+ECART_CHROME = 15  # secondes entre deux appels d'un même Chrome (ECART_MS de transparency.mjs)
 
 
-def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int = CHROMES, pause=time.sleep) -> list[dict]:
-    """Partage un lot entre plusieurs Chrome, une moitié chacun, et rend les résultats dans l'ordre du lot."""
+def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int | None = None, pause=time.sleep) -> list[dict]:
+    """Partage un lot entre plusieurs Chrome, une part chacun, et rend les résultats dans l'ordre du lot.
+    Sans `chromes`, prend CHROMES au moment de l'appel : un frein en cours de passe le fait baisser."""
     client = client or client_node
+    chromes = CHROMES if chromes is None else chromes
     taille = -(-len(elements) // chromes)
     parts = [elements[i:i + taille] for i in range(0, len(elements), taille)] if elements else []
     if len(parts) <= 1:
@@ -131,7 +135,7 @@ def client_paralleles(sous_commande: str, elements: list[str], client=None, chro
     fils = []
     for k in range(len(parts)):
         if k:
-            pause(DECALAGE_CHROMES)
+            pause(ECART_CHROME / chromes)
         fil = threading.Thread(target=travailler, args=(k,))
         fil.start()
         fils.append(fil)
@@ -495,6 +499,7 @@ def sites_pour_note(reg: dict, decisions: list[dict]) -> list[dict]:
 
 
 def main(argv: list[str]) -> int:
+    global CHROMES
     parseur = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commun = argparse.ArgumentParser(add_help=False)
     commun.add_argument("--registre", default=str(registre.CHEMIN))
@@ -553,6 +558,9 @@ def main(argv: list[str]) -> int:
                 except Frein:
                     if essai == ESSAIS_FREIN:
                         raise
+                    if CHROMES > CHROMES_APRES_FREIN:
+                        print(f"FREIN avec {CHROMES} Chrome : la passe repasse à {CHROMES_APRES_FREIN} Chrome.", flush=True)
+                        CHROMES = CHROMES_APRES_FREIN
                     fin = time.time() + PAUSE_FREIN
                     print(f"FREIN à {time.strftime('%H:%M')} : Transparency bloque ou freine. Travail sans Transparency, puis "
                           f"nouvel essai vers {time.strftime('%H:%M', time.localtime(fin))} ({essai}/{ESSAIS_FREIN - 1}).", flush=True)
