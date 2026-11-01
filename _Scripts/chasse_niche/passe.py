@@ -46,6 +46,9 @@ PAUSE_BOUTIQUE = 10
 # La passe attend donc sur place et réessaie toutes les 30 min, 24 fois (12 h), avant de sortir en frein.
 PAUSE_FREIN = 1800
 ESSAIS_FREIN = 25
+# Boutiques Shopify restantes au plus pour aller au tri sans plan plutôt que d'attendre 30 min que Shopify rouvre.
+# Gardées au tri, elles coûtent quelques appels Transparency ; le catalogue se lit au jugement.
+PLANS_SANS_ATTENTE = 50
 
 
 def dormir_mural(secondes: float, maintenant=time.time, pause=time.sleep) -> None:
@@ -320,7 +323,8 @@ def pendant_frein(reg: dict, n_fichiers: int, aujourdhui: date, lire_fichier, li
 def _plans(reg: dict, domaines: list[str], lire_boutique, dormir, sauver, hebergeur) -> None:
     """Plan du site de chaque domaine en attente de tri : la niche se juge sur les produits, jamais sur le nom seul
     (Raji, 2026-10-29). Lu par lots de 200, sauvé après chaque lot. Un frein de Shopify ne touche que ses boutiques :
-    les autres sites des lots suivants sont lus quand même, les boutiques attendent 30 min."""
+    les autres sites des lots suivants sont lus quand même, les boutiques attendent 30 min. S'il en reste
+    PLANS_SANS_ATTENTE au plus, elles vont au tri sans plan (passe 10 : 1 h d'attente pour 18 boutiques)."""
     plans = reg.setdefault("plans", {})
     for tour in range(3):
         if tour:
@@ -332,7 +336,7 @@ def _plans(reg: dict, domaines: list[str], lire_boutique, dormir, sauver, heberg
             plans.update(lus)
             sauver(reg)
             freine = freine or frein_lot
-        if not freine:
+        if not freine or sum(d not in plans for d in domaines) <= PLANS_SANS_ATTENTE:
             return
 
 

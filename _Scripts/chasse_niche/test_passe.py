@@ -262,21 +262,37 @@ def test_plans_frein_shopify():
             raise ps.catalogue.Frein(d)
         return {"shopify": False, "nb": 1, "titres": [d]}
     heb = lambda d: "shopify" if d.startswith("s") else "autre"
-    ps._plans(reg, ["s0.fr"] + autres, lire, sans_pause, lambda r: None, heb)
+    boutiques = [f"s{i}.fr" for i in range(ps.PLANS_SANS_ATTENTE + 1)]
+    ps._plans(reg, boutiques + autres, lire, sans_pause, lambda r: None, heb)
     plans = reg.get("plans", {})
     check("tous les autres sites lus malgré le frein", all(d in plans for d in autres), sum(d in plans for d in autres))
-    check("boutique Shopify freinée : pas de plan", "s0.fr" not in plans, plans.get("s0.fr"))
+    check("boutiques Shopify freinées : pas de plan", not any(d in plans for d in boutiques), [d for d in boutiques if d in plans])
     check("Shopify retenté une fois par tour, pas plus", essais == ["s0.fr"] * 3, essais)
 
 
 def test_plans_attente_entre_tours():
-    print("frein de Shopify qui dure : 30 min d'attente entre deux tours, aucune après le dernier")
+    print("frein de Shopify qui dure, beaucoup de boutiques restantes : 30 min d'attente entre deux tours, aucune après le dernier")
     reg = vide()
     attentes = []
     def lire(d):
         raise ps.catalogue.Frein(d)
-    ps._plans(reg, ["s0.fr"], lire, attentes.append, lambda r: None, lambda d: "shopify")
+    boutiques = [f"s{i}.fr" for i in range(ps.PLANS_SANS_ATTENTE + 1)]
+    ps._plans(reg, boutiques, lire, attentes.append, lambda r: None, lambda d: "shopify")
     check("deux attentes pour trois tours", attentes == [ps.PAUSE_FREIN] * 2, attentes)
+
+
+def test_plans_peu_de_boutiques_sans_attente():
+    # Passe 10, 2026-11-01 : 19 boutiques restaient, Shopify a freiné, la passe a attendu 2 x 30 min pour en lire 18.
+    # Gardées sans plan, elles coûtent quelques appels Transparency ; le catalogue se lit au jugement.
+    print("frein de Shopify avec 19 boutiques restantes : aucune attente, elles vont au tri sans plan")
+    reg = vide()
+    attentes = []
+    boutiques = [f"s{i}.fr" for i in range(19)]
+    def lire(d):
+        raise ps.catalogue.Frein(d)
+    ps._plans(reg, boutiques, lire, attentes.append, lambda r: None, lambda d: "shopify")
+    check("aucune attente de 30 min", attentes == [], attentes)
+    check("boutiques laissées sans plan", not any(d in reg.get("plans", {}) for d in boutiques), reg.get("plans"))
 
 
 def test_plan_ecarte_oublie():
@@ -705,6 +721,7 @@ def main():
     test_plans_lus_pendant_google()
     test_plans_frein_shopify()
     test_plans_attente_entre_tours()
+    test_plans_peu_de_boutiques_sans_attente()
     test_plan_ecarte_oublie()
     test_tri_garde()
     test_source_base()
