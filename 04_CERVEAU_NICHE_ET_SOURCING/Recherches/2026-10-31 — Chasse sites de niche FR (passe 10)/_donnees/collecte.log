@@ -1,0 +1,31 @@
+--- lancement 2026-10-31 21:40 ---
+ARRÊT : erreur inattendue (page.waitForTimeout: Target page, context or browser has been closed). Relancer plus tard, la passe reprendra où elle en est.
+16 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 10)/_donnees/candidats.json
+--- reprise 2026-10-31 21:51 après correctif 2b43af9 (Chrome fermé = frein) ---
+Traceback (most recent call last):
+  File "/Users/redle/Desktop/Ecom Brain/_Scripts/chasse_niche/passe.py", line 505, in <module>
+    code = 4
+  File "/Users/redle/Desktop/Ecom Brain/_Scripts/chasse_niche/passe.py", line 432, in main
+    p = sous.add_parser("note", parents=[commun])
+  File "/Users/redle/Desktop/Ecom Brain/_Scripts/chasse_niche/passe.py", line 346, in collecte
+    continue
+  File "/Users/redle/Desktop/Ecom Brain/_Scripts/chasse_niche/passe.py", line 249, in _source_base
+    preuve = _preuve(r, aujourdhui)
+  File "/Users/redle/Desktop/Ecom Brain/_Scripts/chasse_niche/passe.py", line 87, in client_node
+    try:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1134, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1979, in _communicate
+    ready = selector.select(timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/selectors.py", line 416, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+--- reprise 2026-10-31 23:04 avec deux Chrome (commit ea89f87), 17 fichiers de base lus restent à traiter ---
+ARRÊT : erreur inattendue (sleep length must be non-negative). Relancer plus tard, la passe reprendra où elle en est.
+31 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 10)/_donnees/candidats.json
+--- reprise 2026-11-01 00:07 après correctif de l'attente (sleep négatif) ---
+TRI : 707 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 10)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
+PLANS NON LUS : 1 sur 707 (Shopify freine). Ils sont notés « sans plan : non lu » dans a_trier.txt : garde-les, leur catalogue sera lu au jugement.
+31 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 10)/_donnees/candidats.json
+--- reprise 2026-11-01 01:42 après le tri (207 gardés, 500 écartés), contrôle des pubs à deux Chrome ---
+39 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-31 — Chasse sites de niche FR (passe 10)/_donnees/candidats.json

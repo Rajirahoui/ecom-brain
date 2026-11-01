@@ -1,0 +1,928 @@
+[
+ {
+  "domaine": "armoireplus.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02201781913046220801/creative/CR13378945069751468033?region=FR",
+   "debut": "2023-12-07",
+   "fin": "2026-10-28",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR02201781913046220801",
+   "nom": "DESTINATION BUREAU ET ATELIER"
+  },
+  "catalogue": {
+   "shopify": false,
+   "titre": null,
+   "erreur": "pas-shopify"
+  }
+ },
+ {
+  "domaine": "latour-remorques.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06864911280218570753/creative/CR00335944112735780865?region=FR",
+   "debut": "2025-02-20",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR06864911280218570753",
+   "nom": "ETABLISSEMENTS LATOUR SPORTS VACANCES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "master-outillage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01893704888156684289/creative/CR16177530950777831425?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01893704888156684289",
+   "nom": "RCDE-FRANCE (RÉSEAU CENTRAL DISTRIBUTION ENTREPRISES) SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "outillage2000.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17553822778052837377/creative/CR10404920254403706881?region=FR",
+   "debut": "2024-05-14",
+   "fin": "2026-10-28",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR17553822778052837377",
+   "nom": "Outillage 2000"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sacet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16213629326266990593/creative/CR17560565515930304513?region=FR",
+   "debut": "2025-05-29",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR16213629326266990593",
+   "nom": "NEVE JEWELS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sellero.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12820655920350494721/creative/CR02357347037256613889?region=FR",
+   "debut": "2025-01-21",
+   "fin": "2026-10-29",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR12820655920350494721",
+   "nom": "Miroslav Janků"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Sellero.eu",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "tissuslionel.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10338832424389050369/creative/CR03621152794876051457?region=FR",
+   "debut": "2023-09-25",
+   "fin": "2026-10-29",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR10338832424389050369",
+   "nom": "Houri Lionel"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "resines-et-moulages.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03398626871368220673/creative/CR18071488984306941953?region=FR",
+   "debut": "2025-12-02",
+   "fin": "2026-10-29",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR03398626871368220673",
+   "nom": "RUEL, ENGINEERING, APPLICATIONS, AND LAMINATES (REAL)"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gastrotiger.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06186732714364764161/creative/CR12029469128487075841?region=FR",
+   "debut": "2023-04-26",
+   "fin": "2026-10-29",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR06186732714364764161",
+   "nom": "gastrotiger GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "goodiespub.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15449065739591352321/creative/CR01670024580518903809?region=FR",
+   "debut": "2026-01-20",
+   "fin": "2026-10-29",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR15449065739591352321",
+   "nom": "GOODIES PUB"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "defibrillateurshop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09815572160670859265/creative/CR10591895625500983297?region=FR",
+   "debut": "2025-04-07",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR09815572160670859265",
+   "nom": "Medisol B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "glycinestore.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14838841544999436289/creative/CR16026759439566503937?region=FR",
+   "debut": "2025-06-12",
+   "fin": "2026-10-30",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR14838841544999436289",
+   "nom": "Glycine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "laregletteled.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05902579499127537665/creative/CR18401590807648796673?region=FR",
+   "debut": "2024-04-16",
+   "fin": "2026-10-31",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR05902579499127537665",
+   "nom": "ECCE'LECTRO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "chronodrive.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18366341804892094465/creative/CR00811706419026853889?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR18366341804892094465",
+   "nom": "CHRONODRIVE SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 272,
+   "titres": [
+    "auchan billes de mozzarella P606243",
+    "apericube campagne des de fromage multi varietes P3700",
+    "apericube des de fromage nature P3699",
+    "apericube des de fromage multi varietes P406156",
+    "apericube best of des de fromage multi varietes P350276",
+    "apericube bella italia des de fromage multi varietes P424243",
+    "apericube soiree match des de fromage multi varietes P577601",
+    "apericube fromages du monde des de fromage multi varietes P5",
+    "apericube incontournable apero des de fromage multi varietes",
+    "apericube best of des de fromage multi varietes P53111",
+    "auchan des de fromage mimolette et edam P143574",
+    "auchan des de fromage au gouda au cumin P168291"
+   ]
+  }
+ },
+ {
+  "domaine": "nooance-paris.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13317597303083630593/creative/CR08083427999271092225?region=FR",
+   "debut": "2023-06-05",
+   "fin": "2026-10-30",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR13317597303083630593",
+   "nom": "NOOANCE SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 76,
+   "titres": [
+    "serum bulles hydratation apaisant regenerant",
+    "serum hydratant repulpant multi actifs acides hyaluroniques",
+    "serum jeunesse peptides de cuivre",
+    "soin concentre anti age nuit retinol rechargeable",
+    "elixir nourrissant aux prebiotiques huiles precieuses",
+    "soin intense contour des yeux decongestionne lisse et illumi",
+    "roller massant drainant",
+    "baume aerien jeunesse du regard multi actifs",
+    "soin intense contour des yeux recharge",
+    "carte cadeau",
+    "roller picot",
+    "cuillere cryo"
+   ]
+  }
+ },
+ {
+  "domaine": "iguanasell.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00637246720069074945/creative/CR18126891777502740481?region=FR",
+   "debut": "2023-06-29",
+   "fin": "2026-10-30",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR00637246720069074945",
+   "nom": "Iguana Sell S.L."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 946,
+   "titres": [
+    "stylo plume aurora alpha sky resine attributs chromes h11ca",
+    "stylo roller pelikan souveran r400 noir et rouge",
+    "stylo plume aurora alpha resine noire attributs chromes h11c",
+    "stylo bille aurora tu noir t31cn",
+    "stylo plume aurora tu resine attributs chromes noir t11cn",
+    "stylo plume aurora tu resine attributs chromes bleu t11cb",
+    "stylo plume aurora tu resine pvd or rose noir t11cpn",
+    "stylo plume aurora ipsilon resine noir b12n",
+    "stylo plume aurora ipsilon de luxe noir b12b",
+    "plume stylo pelikan toledo m900 or 18k rhodiee",
+    "stylo roller pelikan souveran r800 noir et bleu",
+    "stylo roller pelikan souveran r400 noire et verte"
+   ]
+  }
+ },
+ {
+  "domaine": "podexpert.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04445009332785905665/creative/CR01775628471888773121?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR04445009332785905665",
+   "nom": "POD EXPERT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 75,
+   "titres": [
+    "cat pathologie metatarsalgie xsl",
+    "cat pathologie epine calcaneenne xsl",
+    "cat pathologie pied large basket xsl",
+    "cat orthopedique basket xsl",
+    "cat orthopedique xsl",
+    "cat selection chaussures maison xsl",
+    "cat selection xsl",
+    "cat selection senior femme xsl",
+    "cat selection senior xsl",
+    "cat chaussure securite basket xsl",
+    "cat chaussure securite orthopedique xsl",
+    "cat orthopedique enfant xsl"
+   ]
+  }
+ },
+ {
+  "domaine": "dentalprive.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04214494246121504769/creative/CR04602892880342679553?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR04214494246121504769",
+   "nom": "DENTALPRIVE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2388,
+   "titres": [
+    "meilleures ventes",
+    "plan site",
+    "soft clamp general kit",
+    "limes hyflex",
+    "gradia gum recharges",
+    "films dentus m2 comfort",
+    "gants latex poudres",
+    "sable cojet",
+    "com fit plush cfp2",
+    "variolink esthetic dc reassort",
+    "fraises cylindriques",
+    "fraises cylindriques extremite plate"
+   ]
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "artfire.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02889402964500283393/creative/CR15972750586596556801?region=FR",
+   "debut": "2023-07-04",
+   "fin": "2026-10-30",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR02889402964500283393",
+   "nom": "ARTFIRE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 180,
+   "titres": [
+    "cortenea pelle cendres",
+    "cortenea tisonnier",
+    "housse protection cortenea tradition",
+    "cortenea pack grilladin du dimanche tablier gants pince spat",
+    "cortenea pack entretien brasero housse pelle spatule burette",
+    "plateau pour buches ceramique planika",
+    "cortenea grille de cuisson brasero tradition",
+    "rebord de securite brasero cortenea tradition",
+    "cortenea gants de protection",
+    "cortenea spatule inox et bois",
+    "cortenea pince de service",
+    "cortenea kit de roulettes"
+   ]
+  }
+ },
+ {
+  "domaine": "studioplant.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00109395703247142913/creative/CR02818348228146102273?region=FR",
+   "debut": "2023-10-03",
+   "fin": "2026-10-30",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR00109395703247142913",
+   "nom": "Studioplant B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 651,
+   "titres": [
+    "indoor plants",
+    "areca palm",
+    "banana plant",
+    "pineapple plant",
+    "string of hearts",
+    "chinese money plant",
+    "coffee plant",
+    "rubber plant",
+    "kentia palm",
+    "lipstick plant",
+    "olive tree",
+    "money tree"
+   ]
+  }
+ },
+ {
+  "domaine": "vetsak.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16370296642164752385/creative/CR16837786961702813697?region=FR",
+   "debut": "2023-07-10",
+   "fin": "2026-10-30",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR16370296642164752385",
+   "nom": "vetsak GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 584,
+   "titres": [
+    "fabric samples",
+    "vetsak big pillow leather beige",
+    "vetsak big pillow leather brown",
+    "vetsak big pillow leather olive",
+    "vetsak big pillow leather stone",
+    "vetsak footsak leather beige",
+    "vetsak footsak leather olive",
+    "vetsak footsak leather brown",
+    "vetsak footsak leather stone",
+    "vetsak jumbo pillow leather beige",
+    "vetsak jumbo pillow leather brown",
+    "vetsak jumbo pillow leather olive"
+   ]
+  }
+ },
+ {
+  "domaine": "suitsupply.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02772956368062119937/creative/CR10706589617584340993?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR02772956368062119937",
+   "nom": "Suit Supply B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Men's Suits | Wedding, Formal & Custom Suits | SUITSUPPLY",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "zaboform.it",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16163627076488790017/creative/CR15227394574704967681?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR16163627076488790017",
+   "nom": "Zabo form srl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Zaboform",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "burolia.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16451145450142040065/creative/CR16925533109200355329?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR16451145450142040065",
+   "nom": "BUROLIA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1490,
+   "titres": [
+    "montage installation",
+    "sur mesure",
+    "service client",
+    "bureau etudes",
+    "mobilier de collectivite",
+    "mobilier de direction",
+    "mobilier de reunion",
+    "mobilier operatif",
+    "bureaux individuels",
+    "bureau individuel etner",
+    "bureau individuel mdd",
+    "bureau individuel marque exmob"
+   ]
+  }
+ },
+ {
+  "domaine": "pyrenex.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14463945755380940801/creative/CR11864109004940640257?region=FR",
+   "debut": "2023-08-30",
+   "fin": "2026-10-30",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR14463945755380940801",
+   "nom": "PYRENEX"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 881,
+   "titres": [
+    "plaid caresse tourterelle",
+    "plaid caresse mango",
+    "plaid caresse bleu de nimes",
+    "plaid caresse vert de gris",
+    "plaid caresse lin",
+    "plaid caresse orage",
+    "plaid caresse ocre",
+    "plaid caresse raisin",
+    "plaid caresse rouille",
+    "plaid caresse chianti",
+    "plaid caresse gris nuit",
+    "coussin pyrenex blanc"
+   ]
+  }
+ },
+ {
+  "domaine": "capska.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08930979321997164545/creative/CR15538747783468023809?region=FR",
+   "debut": "2023-10-04",
+   "fin": "2026-10-30",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR08930979321997164545",
+   "nom": "CAPSKA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1741,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "vitre marque et forme",
+    "protection murale",
+    "plaque de sol",
+    "pieces sur mesure",
+    "vitre plate de forme rectangulaire sur mesure",
+    "kit de fixation protection poele ref dn",
+    "barriere de protection integrale pour poele et cheminee",
+    "rangement bois granules feutrine",
+    "rangement boisgranules feutrine noir felt11",
+    "rangement boisgranules feutrine rouge felt11"
+   ]
+  }
+ },
+ {
+  "domaine": "myvariations.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10928544404931084289/creative/CR07317367015197376513?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR10928544404931084289",
+   "nom": "VARIATIONS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 41,
+   "titres": [
+    "brosse dents electrique",
+    "tetes de brosse",
+    "pack tetes de brosse",
+    "brosse dents electrique duo",
+    "tete de brosse gencives sensibles",
+    "etui de voyage",
+    "cable charge brosse",
+    "chargeur usb",
+    "cle dentifrice",
+    "cable de charge brosse usb",
+    "brossettes interdentaires",
+    "fil dentaire"
+   ]
+  }
+ },
+ {
+  "domaine": "toile-de-paillage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08051830612069187585/creative/CR13400023068433186817?region=FR",
+   "debut": "2025-12-12",
+   "fin": "2026-10-31",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR08051830612069187585",
+   "nom": "MV DIFFUSION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Toile de paillage, rouleau toile de paillage tisse hors sol, 86g/m2, 90g, 100g, 130g, anti mauvaise herbe, bache, film",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "la-salopette.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16539236328894627841/creative/CR01099562463008915457?region=FR",
+   "debut": "2025-10-25",
+   "fin": "2026-10-31",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR16539236328894627841",
+   "nom": "LA SALOPETTE OÜ"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 521,
+   "titres": [
+    "salopette denim classique marin",
+    "salopette short noire femme smooth",
+    "salopette short bleu cerulean",
+    "salopette short bleue marine",
+    "salopette short ample creme",
+    "salopette beige femme",
+    "salopette en jean pantalon stickers",
+    "salopette lin bleue unie",
+    "salopette en jean longue motif",
+    "salopette robe grande taille hippie",
+    "salopette jean troue cubana",
+    "salopette pantalon large black"
+   ]
+  }
+ },
+ {
+  "domaine": "majoliesalopette.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14645814204204843009/creative/CR02504420203668963329?region=FR",
+   "debut": "2024-01-18",
+   "fin": "2026-10-30",
+   "aff_min": 9000000,
+   "aff_max": 10000000,
+   "annonceur": "AR14645814204204843009",
+   "nom": "MN & OC LTD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 201,
+   "titres": [
+    "boutique",
+    "salopette velours cotele bebe",
+    "salopette velours cotele marron ensemble bebe garcon",
+    "salopette pantalon large toile homme",
+    "lot attaches salopette bouton metal",
+    "salopette large coupe sarouel velours cotele femme",
+    "salopette velours vintage",
+    "robe salopette evasee jean",
+    "jupe salopette mi longue jean",
+    "salopette travail jean denim homme",
+    "salopette pantalon bretelles volants fille",
+    "salopette ample denim total look garcon"
+   ]
+  }
+ },
+ {
+  "domaine": "filimprimante3d.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11603401878733324289/creative/CR00819532570994671617?region=FR",
+   "debut": "2023-05-27",
+   "fin": "2026-10-31",
+   "aff_min": 4000000,
+   "aff_max": 4500000,
+   "annonceur": "AR11603401878733324289",
+   "nom": "JUDEAUX Sylvain"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 875,
+   "titres": [
+    "easypla formfutura blanc mm",
+    "easyfil formfutura pla light blue mm",
+    "pla mat mm stealth black noir formfutura 750g",
+    "easyfil epla formfutura pla economique traffic black 75mm 1k",
+    "pla mm formfutura easyfil epla 1kg gris aluminium",
+    "pla epla easyfil formfutura white aluminium 1kg mm",
+    "pla mm blanc easyfil epla formfutura kg signal white",
+    "epla easyfil fomrfutura mm 1kg marron beige brown",
+    "pla mm formfutura easyfil epla gris anthracite 1kg",
+    "filament pla mm gris easyfil epla formfutura kg iron grey",
+    "formfutura easyfil epla kaki khaki grey 75mm 1kg",
+    "fil pla mm formfutura easyfil epla gris kg squirrel grey"
+   ]
+  }
+ },
+ {
+  "domaine": "receveurdedouchenatural.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13223730071275044865/creative/CR16043264912985686017?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR13223730071275044865",
+   "nom": "CALA SIBARA SL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 24,
+   "titres": [
+    "page non trouvee",
+    "meilleures ventes",
+    "nouveaux produits",
+    "bons de reduction",
+    "historique des commandes",
+    "details de la commande",
+    "suivi commande invite",
+    "receveur douche extra plat gris ardoise ral",
+    "receveur douche extra plat blanc ral",
+    "receveur douche extra plat beige ral",
+    "receveur douche extra plat noir graphite ral",
+    "receveur douche extra plat chocolate ral"
+   ]
+  }
+ },
+ {
+  "domaine": "templeducordage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05720952719523446785/creative/CR07149523438481178625?region=FR",
+   "debut": "2023-04-21",
+   "fin": "2026-10-31",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR05720952719523446785",
+   "nom": "Estim Friends"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 217,
+   "titres": [
+    "cordage tennis toalson t8",
+    "cordage head intellitour",
+    "cordage stringlab supreme natural gut",
+    "balle head padel pro",
+    "balle tennis tecnifibre club",
+    "balle tennis unlimited code black",
+    "balle tennis unlimited code red",
+    "elastocross cordage tourna",
+    "elastocross cordage west gut",
+    "grip tecnifibre xtra full",
+    "surgrip tecnifibre pro contact x3",
+    "surgrip tourna mega tac unites"
+   ]
+  }
+ },
+ {
+  "domaine": "feutrine-express.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07213808309944451073/creative/CR13851551210735140865?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 9000000,
+   "aff_max": 10000000,
+   "annonceur": "AR07213808309944451073",
+   "nom": "WOSS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "canevas.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02772940081546133505/creative/CR08454871459817324545?region=FR",
+   "debut": "2025-06-12",
+   "fin": "2026-10-31",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR02772940081546133505",
+   "nom": "LA MAISON DU CANEVAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ }
+]
