@@ -1,0 +1,191 @@
+[
+ {
+  "domaine": "lepetitcordon.com",
+  "garde": true,
+  "niche": "cordons à lunettes",
+  "vendeur": "Le Petit Cordon ; chaînes fantaisie pour femme à laisser de côté",
+  "raison": "186 produits : cordons et chaînes à lunettes, cordons de sport et pour enfant, étuis"
+ },
+ {
+  "domaine": "ma-veste.com",
+  "garde": true,
+  "niche": "vestes",
+  "vendeur": "LLL ASSETS LIMITED, société britannique qui tient plusieurs boutiques de niche (monpolaire.com, monbeauberet.com) ; partie femme à laisser de côté",
+  "raison": "810 pages : vestes matelassées, polaires, de randonnée et militaires, pour homme et pour femme"
+ },
+ {
+  "domaine": "chauffageterrasse.fr",
+  "garde": true,
+  "niche": "chauffages de terrasse",
+  "vendeur": "Tuunn",
+  "raison": "87 produits : chauffages de terrasse infrarouges sur pied, muraux, suspendus et de table"
+ },
+ {
+  "domaine": "motointercom.eu",
+  "garde": true,
+  "niche": "intercoms moto",
+  "vendeur": "Eliggi Umberto, annonceur en nom propre ; site illisible pour moi (403), jugé sur son nom",
+  "raison": "site en 403, jugé sur son nom : intercoms pour casque de moto"
+ },
+ {
+  "domaine": "manucurist.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Manucurist SARL",
+  "raison": "marque de vernis à ongles, gate HALAL (cosmétiques)"
+ },
+ {
+  "domaine": "motoin.de",
+  "garde": false,
+  "niche": "",
+  "vendeur": "motoin GmbH",
+  "raison": "grande surface de l'équipement moto, grandes marques"
+ },
+ {
+  "domaine": "fullcartuning.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Fullcartuning B.V.",
+  "raison": "46 094 pages : jantes et freins de marques (EBC, Rotinger), pièces par modèle"
+ },
+ {
+  "domaine": "doctibike.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Doctibike",
+  "raison": "17 160 pages : batteries, écrans et contrôleurs de vélo électrique par modèle (Bosch, Shimano)"
+ },
+ {
+  "domaine": "polydis.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "POLYDIS",
+  "raison": "449 pages : profilés et plaques en PVC et en PMMA, matériaux de bricolage"
+ },
+ {
+  "domaine": "woodup.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "woodup",
+  "raison": "4 740 pages : escaliers et rampes en bois, sur mesure, travaux"
+ },
+ {
+  "domaine": "officinegenerale.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "OFFICINE GENERALE",
+  "raison": "marque de mode connue (Officine Générale)"
+ },
+ {
+  "domaine": "t1tan.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "T1TAN GmbH",
+  "raison": "marque qui fabrique ses gants de gardien (T1TAN)"
+ },
+ {
+  "domaine": "dalber.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DALBER, S.L.",
+  "raison": "2 296 pages : marque espagnole de luminaires pour enfants, collections propres"
+ },
+ {
+  "domaine": "percko.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "PERCKO SAS",
+  "raison": "marque française qui fabrique ses vêtements correcteurs de posture"
+ },
+ {
+  "domaine": "yellowkorner.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Yellow Korner",
+  "raison": "enseigne de galeries de photographie d'art"
+ },
+ {
+  "domaine": "greenweez.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "GREENWEEZ SA",
+  "raison": "épicerie bio en ligne, généraliste et alimentaire"
+ },
+ {
+  "domaine": "accupart.co.uk",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Accupart Ltd",
+  "raison": "509 pages : écrans et pièces d'ordinateurs portables par modèle (Acer)"
+ },
+ {
+  "domaine": "resee.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "RESEE",
+  "raison": "mode femme de luxe d'occasion, gate HALAL"
+ },
+ {
+  "domaine": "nutripure.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "NUTRIPURE",
+  "raison": "compléments alimentaires, alimentaire"
+ },
+ {
+  "domaine": "polyfab3d.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Polyfab3D",
+  "raison": "2 993 pages : filaments et imprimantes 3D de marques (Bambu Lab, Creality, Polymaker)"
+ },
+ {
+  "domaine": "coteverre.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SARL COTE VERRE",
+  "raison": "1 298 pages : verre découpé sur mesure (crédences, parois de douche), travaux"
+ },
+ {
+  "domaine": "figurine-jdr.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SMBT",
+  "raison": "978 produits : figurines de jeu de rôle en résine et peintures de marques (Vallejo, Citadel), pas du drop"
+ },
+ {
+  "domaine": "figurinesethobby.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Figurines & Hobby",
+  "raison": "boutique de jeux de figurines et de peinture de marques (Army Painter, Conquest)"
+ },
+ {
+  "domaine": "figurinemangafrance.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Rouabah Rayan",
+  "raison": "928 produits : figurines de personnages sous licence (Demon Slayer), contrefaçon probable"
+ },
+ {
+  "domaine": "accessoires-figurines.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Marion Ronfet",
+  "raison": "fabricant français de supports en acrylique"
+ },
+ {
+  "domaine": "valdeloiretreillage.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "VAL DE LOIRE TREILLAGE",
+  "raison": "105 pages : ornements de jardin en pierre fabriqués par l'entreprise"
+ },
+ {
+  "domaine": "geckox.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Klaus Wegner",
+  "raison": "terrariums en bois sur mesure du fabricant allemand holzterrarium.de"
+ }
+]
