@@ -8,6 +8,20 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-01] — Chasse aux sites de niche : passe 11 livrée (13 sites de drop), passe 12 lancée
+
+**Contexte.** La passe 11 a cherché 104 mots neufs choisis pour des produits de drop (gadgets, bébé, animaux, accessoires auto, vêtements homme, déco), lancés le 01-11 à 2 h 17 avec deux Chrome.
+
+**Fait.**
+- Collecte : 3 024 domaines au tri, dont 178 boutiques Shopify au plan non lu (Shopify freinait). La correction de la veille a joué : la passe ne les a pas attendus.
+- Tri en 8 parts par sous-agents : 2 036 écartés, puis 9 remis en jeu après audit. Ce sont bivouac.cafe (« .cafe » est l'extension, pas un aliment) et des boutiques grand public de t-shirts, sweats et rubans personnalisés : Raji a déjà pris des porte-clés gravés et des tote bags imprimés. Bilan : 2 027 écartés, 997 gardés. La règle est écrite dans le `regles-tri.md` de la passe.
+- Contrôle des pubs à deux Chrome de 5 h 46 à 8 h 04 : 47 candidats, dont 17 venus de la base publique et 5 sites en 403 des passes précédentes.
+- Jugement : 13 gardés, 29 écartés, 5 sans décision (sites en 403). Gardés : WC japonais, caleçons photo (site en 403, jugé sur son nom), caméras de surveillance sans fil, diabolos, filets de camouflage, fleurs artificielles, fourmilières, deux sites de rubans personnalisés d'une même société, répulsifs à ultrasons, sabres laser (modèles Star Wars à laisser de côté), sacs banane, vêtements polaires (la partie femme est à laisser de côté pour ces deux derniers). Écartés : revendeurs de marques (camping, kitesurf, photo), kits solaires, insecticides pro, fournitures de maroquinerie, marques connues, cosmétiques, alimentaire.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 11).md`, avec sa page « liens à vérifier », ouverte dans le Chrome de Raji. Commit 4dbed37.
+- Au total, 849 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 12 lancée le 01-11 vers 8 h 10 : 106 mots neufs de produits de drop (cuisine, bébé, animaux, auto, plein air, jouets, musique), deux Chrome.
+
 ## [2026-11-01] — Chasse aux sites de niche : passe 10 livrée (4 sites de drop), passe 11 lancée
 
 **Contexte.** La passe 10 a cherché 100 mots neufs, lancés le 31-10 vers 21 h 40. Pendant la passe, Raji a posé une nouvelle règle : seulement des sites de drop, jugés à l'œil sur le catalogue (« viens pas me valider des sites qui sont pas des sites de drop »).
