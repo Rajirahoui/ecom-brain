@@ -8,6 +8,22 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-01] — Chasse aux sites de niche : passe 10 livrée (4 sites de drop), passe 11 lancée
+
+**Contexte.** La passe 10 a cherché 100 mots neufs, lancés le 31-10 vers 21 h 40. Pendant la passe, Raji a posé une nouvelle règle : seulement des sites de drop, jugés à l'œil sur le catalogue (« viens pas me valider des sites qui sont pas des sites de drop »).
+
+**Fait.**
+- Deux arrêts de la collecte corrigés par TDD. À 21 h 46, Raji a fermé le Chrome sans fenêtre depuis la fenêtre « mémoire saturée » de macOS : c'est désormais un frein (commit 2b43af9). Vers 23 h 50, une attente a reçu une durée négative (`dormir_mural`, commit 64a9616).
+- Vitesse : deux Chrome se partagent chaque lot Transparency (commit ea89f87), après un test de 40 min demandé par Raji, sans aucun refus. La base publique est passée d'environ 1 à 2,2 fichiers par minute. Les plans des sites se lisent pendant la recherche Google (commit aadab35). La passe n'attend plus Shopify 30 min quand il reste 50 boutiques au plus (commit 63d4e44) : à la fin de la collecte, elle avait attendu 1 h pour 18 catalogues.
+- Règle drop écrite dans la méthode, le skill et le `regles-tri.md`. Sortent les fournisseurs pro et de chantier, les fabricants et artisans (sur mesure, fabrication française), les pièces vendues par référence et l'alimentaire. Les exemples gardés avant la règle (chocolatiers, sirop d'érable, étiquettes, big bags, caillebotis) s'écartent désormais.
+- Choix de Raji inscrits au registre : teckwrap.fr (films de covering auto) et mon-totebag.com (tote bags).
+- Tri en 3 parts : 707 domaines, 500 écartés, 207 gardés. Contrôle des pubs à deux Chrome, de 1 h 42 à 2 h 14 : 39 candidats passent la règle de l'annonce.
+- Jugement : 4 gardés, 30 écartés, 5 sans décision (sites en 403). Gardés : la-salopette.fr et majoliesalopette.com (salopettes, la partie femme est à laisser de côté), laregletteled.fr (réglettes LED) et canevas.com (canevas). Les deux derniers sont illisibles pour Claude et jugés sur leur nom. Écartés : outillage pro, mobilier de bureau, matériel dentaire et de restauration, Chronodrive, marques (Pyrenex, Suitsupply, vetsak, Glycine), revendeurs de grandes marques, cosmétiques.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 10).md`, avec sa page « liens à vérifier », ouverte dans le Chrome de Raji. Commit ffd3373.
+- Au total, 836 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 11 lancée le 01-11 à 2 h 17 : 104 mots choisis pour des produits de drop (gadgets, bébé, animaux, accessoires auto, vêtements homme, déco), deux Chrome, plans lus pendant la recherche.
+
 ## [2026-10-31] — Chasse aux sites de niche : passe 9 livrée (50 sites), passe 10 lancée
 
 **Contexte.** La passe 9 a cherché 100 mots neufs, lancés le 31-10 à 11 h 45. À 16 h 51, la collecte s'est arrêtée sur le tri : 1 684 domaines à juger sur les produits de leur plan du site.
