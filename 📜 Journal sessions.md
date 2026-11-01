@@ -8,6 +8,20 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-01] — Chasse aux sites de niche : passe 12 livrée (4 sites de drop), passe 13 lancée
+
+**Contexte.** La passe 12 a cherché 106 mots neufs de produits de drop (cuisine, bébé, animaux, auto, plein air, jouets, musique), lancés le 01-11 à 8 h 08 avec deux Chrome.
+
+**Fait.**
+- Collecte : 962 domaines au tri, tous avec leur plan du site lu.
+- Tri en 3 parts par sous-agents : 626 écartés, 336 gardés, aucun écart à reprendre à l'audit. Nouvelles règles écrites dans le `regles-tri.md` de la passe. Sortent les animaux vivants, la décoration d'Halloween (fête d'un autre culte, comme Noël), les figurines de personnages féminins d'anime, les revendeurs de Funko Pop, les grandes surfaces de la fête et les bâches de camion. Restent les bâches grand public, les squishies, les kendamas et les articles du Ramadan.
+- Contrôle des pubs à deux Chrome de 10 h 14 à 11 h 02 : 32 candidats, dont 18 venus de la base publique et 5 sites en 403 des passes précédentes.
+- Jugement : 4 gardés, 23 écartés, 5 sans décision (sites en 403). Gardés : chauffages de terrasse, cordons à lunettes, intercoms moto (site en 403, jugé sur son nom), vestes (même société que monpolaire.com, partie femme à laisser de côté). Écartés : figurines de jeu de rôle et de licence, fabricants (supports acryliques, ornements en pierre, terrariums sur mesure), marques, revendeurs de marques, pièces par modèle, cosmétiques, alimentaire.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 12).md`, avec sa page « liens à vérifier », ouverte dans le Chrome de Raji. Commit d63eccd.
+- Au total, 853 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 13 lancée le 01-11 vers 11 h 10 : 98 mots neufs (maison, auto, sport, bébé, animaux, articles musulmans, papeterie), deux Chrome.
+
 ## [2026-11-01] — Chasse aux sites de niche : passe 11 livrée (13 sites de drop), passe 12 lancée
 
 **Contexte.** La passe 11 a cherché 104 mots neufs choisis pour des produits de drop (gadgets, bébé, animaux, accessoires auto, vêtements homme, déco), lancés le 01-11 à 2 h 17 avec deux Chrome.
