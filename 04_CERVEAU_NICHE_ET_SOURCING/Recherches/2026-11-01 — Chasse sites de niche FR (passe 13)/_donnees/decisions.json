@@ -1,0 +1,233 @@
+[
+ {
+  "domaine": "comptoirdesjardins.fr",
+  "garde": true,
+  "niche": "produits de jardinage bio",
+  "vendeur": "Comptoir des Jardins",
+  "raison": "874 pages : engrais bio, graines, gazon, pièges et protection des plantes"
+ },
+ {
+  "domaine": "velobrival.com",
+  "garde": true,
+  "niche": "vélos",
+  "vendeur": "SAS Velobrival, magasin de vélos depuis 1928, revendeur de marques",
+  "raison": "2 153 pages : vélos et VAE de marques (Cube, Orbea, Lapierre, Trek), livrés montés"
+ },
+ {
+  "domaine": "cotrac.fr",
+  "garde": true,
+  "niche": "pièces d'engins de chantier",
+  "vendeur": "COTRAC",
+  "raison": "20 014 pages : chenilles, galets et filtres par modèle de pelleteuse (Caterpillar, Komatsu)"
+ },
+ {
+  "domaine": "julesjenn.com",
+  "garde": true,
+  "niche": "chaussures en cuir",
+  "vendeur": "JULES & JENN, marque propre ; partie femme à laisser de côté",
+  "raison": "1 151 produits : bottes, baskets, mocassins et ceintures en cuir, pour homme et pour femme"
+ },
+ {
+  "domaine": "animallovers.fr",
+  "garde": true,
+  "niche": "accessoires pour chiens et chats",
+  "vendeur": "Animal Lovers",
+  "raison": "209 produits : colliers, gamelles, harnais et bandanas pour chiens et chats, personnalisables"
+ },
+ {
+  "domaine": "postery.com",
+  "garde": true,
+  "niche": "affiches décoratives",
+  "vendeur": "Postery AB, société suédoise, marque propre",
+  "raison": "195 pages : affiches pour la maison, chambres d'enfant et commerces"
+ },
+ {
+  "domaine": "posterexpo.fr",
+  "garde": true,
+  "niche": "affiches",
+  "vendeur": "POSTER EXPO ; site illisible pour moi, jugé sur son nom",
+  "raison": "site illisible (HTTP 426), domaine et annonceur nomment l'affiche"
+ },
+ {
+  "domaine": "komposter.com",
+  "garde": true,
+  "niche": "composteurs",
+  "vendeur": "green-practice-systems e.U., société autrichienne",
+  "raison": "4 produits : composteurs en plastique et en bois thermotraité"
+ },
+ {
+  "domaine": "autocollants-stickers.com",
+  "garde": true,
+  "niche": "stickers et autocollants",
+  "vendeur": "SAS M.P.A",
+  "raison": "6 128 pages : stickers et autocollants, avec conseils de pose"
+ },
+ {
+  "domaine": "trapilhoetpelote.fr",
+  "garde": true,
+  "niche": "fils à tricoter et trapilho",
+  "vendeur": "LANAS GAYFIL SL, fabricant espagnol de fils",
+  "raison": "637 pages : trapilho et pelotes de fil"
+ },
+ {
+  "domaine": "olibetta.fr",
+  "garde": true,
+  "niche": "aquariophilie",
+  "vendeur": "niceshops GmbH, groupe autrichien qui tient de nombreuses boutiques de niche",
+  "raison": "161 pages : aquariums, éclairage LED, filtration et aération"
+ },
+ {
+  "domaine": "deflecteur.fr",
+  "garde": true,
+  "niche": "déflecteurs de vent auto",
+  "vendeur": "Vento Defletor",
+  "raison": "97 pages : déflecteurs de vent par modèle de voiture"
+ },
+ {
+  "domaine": "franceaileron.fr",
+  "garde": true,
+  "niche": "becquets et ailerons auto",
+  "vendeur": "EIRL CHARDIN VIKING AUTO",
+  "raison": "911 pages : becquets et ailerons par modèle de voiture"
+ },
+ {
+  "domaine": "multipriseshop.fr",
+  "garde": true,
+  "niche": "multiprises",
+  "vendeur": "Stekkerblokkenshop bv, société néerlandaise",
+  "raison": "448 pages : multiprises, blocs de prises, prises encastrables et escamotables"
+ },
+ {
+  "domaine": "decoferforge.com",
+  "garde": true,
+  "niche": "ferronnerie de portail",
+  "vendeur": "Deco Fer Forge Ferronnerie",
+  "raison": "2 760 pages : accessoires de portail, équerres, crapaudines et éléments en fer forgé"
+ },
+ {
+  "domaine": "centralemicrostation.fr",
+  "garde": true,
+  "niche": "micro-stations d'épuration",
+  "vendeur": "P8F SAS",
+  "raison": "30 pages : micro-stations d'épuration et postes de relevage"
+ },
+ {
+  "domaine": "lanyardstomorrow.fr",
+  "garde": true,
+  "niche": "tours de cou et porte-badges",
+  "vendeur": "CKB ltd",
+  "raison": "207 pages : tours de cou, porte-badges et clips"
+ },
+ {
+  "domaine": "toptraceur.com",
+  "garde": true,
+  "niche": "traceurs grand format",
+  "vendeur": "LARCHER TECHNOLOGIES",
+  "raison": "685 pages : traceurs et imprimantes grand format de marques (HP, Canon, Roland)"
+ },
+ {
+  "domaine": "traceurs-ouest.com",
+  "garde": true,
+  "niche": "traceurs grand format",
+  "vendeur": "HAPPY SHARE",
+  "raison": "556 pages : traceurs, scanners et papiers grand format (Canon)"
+ },
+ {
+  "domaine": "uwcamerastore.com",
+  "garde": true,
+  "niche": "caissons photo sous-marins",
+  "vendeur": "Onderwaterhuis.nl, société néerlandaise",
+  "raison": "941 pages : caissons étanches, joints et accessoires de photo sous-marine"
+ },
+ {
+  "domaine": "bivouac-evasion.com",
+  "garde": true,
+  "niche": "tentes de toit et bagagerie Thule",
+  "vendeur": "CENTRACHALPES SARL, revendeur de marques",
+  "raison": "3 204 pages : tentes de toit, sacs et coffres Thule"
+ },
+ {
+  "domaine": "omnicuiseur.com",
+  "garde": true,
+  "niche": "cuiseurs basse température",
+  "vendeur": "L'OMNICUISEUR VITALITE, marque propre",
+  "raison": "44 pages : omnicuiseurs, paniers et plats par modèle"
+ },
+ {
+  "domaine": "figurine-collector.fr",
+  "garde": true,
+  "niche": "figurines de collection",
+  "vendeur": "Figurine collector ; figurines de personnages féminins à laisser de côté",
+  "raison": "1 879 pages : figurines et bustes de collection sous licence officielle (Sideshow, Weta)"
+ },
+ {
+  "domaine": "steppermotor.fr",
+  "garde": true,
+  "niche": "moteurs pas à pas",
+  "vendeur": "Tianshidong, fournisseur chinois",
+  "raison": "plan du site illisible ; l'accueil vend moteurs pas à pas, servomoteurs et drivers, au détail et en OEM"
+ },
+ {
+  "domaine": "shop-justforgames.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "JUST FOR GAMES",
+  "raison": "boutique d'un éditeur de jeux vidéo (Just For Games)"
+ },
+ {
+  "domaine": "burberry.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BURBERRY LIMITED",
+  "raison": "marque connue (Burberry)"
+ },
+ {
+  "domaine": "creavea.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "CREAVEA SARL",
+  "raison": "généraliste des loisirs créatifs"
+ },
+ {
+  "domaine": "voltex.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Voltex",
+  "raison": "6 254 pages : meubles, luminaires, tapis et miroirs de design : généraliste de la maison"
+ },
+ {
+  "domaine": "cristel.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "CRISTEL",
+  "raison": "marque connue d'ustensiles de cuisine (Cristel)"
+ },
+ {
+  "domaine": "bastideleconfortmedical.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Bastide Le Confort Medical",
+  "raison": "enseigne de magasins de matériel médical"
+ },
+ {
+  "domaine": "espritjeu.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "ESPRIT JEU SARL",
+  "raison": "11 738 pages : grande surface des jeux de société, toutes marques"
+ },
+ {
+  "domaine": "jolicloset.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Joli Closet",
+  "raison": "dépôt-vente de mode femme, gate HALAL"
+ },
+ {
+  "domaine": "kitchenshop.eu",
+  "garde": false,
+  "niche": "",
+  "vendeur": "KITCHEN SHOP S.R.L.",
+  "raison": "83 306 pages : grand e-commerçant européen d'ustensiles de cuisine de marques"
+ }
+]

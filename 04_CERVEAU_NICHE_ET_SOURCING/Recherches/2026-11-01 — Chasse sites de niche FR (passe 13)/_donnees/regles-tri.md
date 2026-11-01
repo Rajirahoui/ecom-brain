@@ -80,3 +80,5 @@ Depuis le 2026-11-01, la règle des sites de drop est retirée. Seuls restent le
 - Passe 11, gardés : boutiques de produits personnalisés d'une seule famille (t-shirts, sweats, rubans, caleçons photo), comme les deux choix de Raji porteclepersonnalise.com et mon-totebag.com ; boutiques de CarPlay sans marque.
 - Passe 12, écartés : animaux vivants (pas des objets) ; décoration d'Halloween ; figurines de personnages féminins d'anime ; grandes surfaces de la fête (plus de 4 000 produits).
 - Passe 12, gardés : bâches ; squishies et kendamas ; articles du Ramadan.
+- Passe 13, écartés : réparation par envoi (calculateurs d'airbag) ; magnétothérapie vendue pour guérir ; columbariums (crémation) ; charbon et accessoires pour chicha ou cannabis ; grands e-commerçants présents dans 10 à 19 pays (posterstore, europosters, compass24) ; marques connues (Yoder, Bradley, Nontron, Tubadzin).
+- Passe 13, gardés : fournisseurs pour professionnels, fabricants, revendeurs de marques et pièces détachées, sous la règle du 2026-11-01 ; magasins de jouets de moins de 1 000 produits ; petites boutiques présentes dans plusieurs pays (olibetta, environ 150 produits par site).
