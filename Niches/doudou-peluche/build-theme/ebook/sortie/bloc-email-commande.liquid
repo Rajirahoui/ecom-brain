@@ -1,0 +1,31 @@
+{% comment %} CALINUAGE guide debut : pose par ebook/diffusion.py {% endcomment %}
+{% assign cl_guide = false %}
+{% for line in subtotal_line_items %}
+  {% if line.product.type contains 'Peluche' %}{% assign cl_guide = true %}{% endif %}
+{% endfor %}
+{% if cl_guide %}
+          <table class="row section">
+  <tr>
+    <td class="section__cell">
+      <center>
+        <table class="container">
+          <tr>
+            <td>
+              <h3>Votre guide « Les 7 premiers jours »</h3>
+              <p>Un geste par jour pour que la peluche devienne la sienne. Vous pouvez le lire dès maintenant, avant l’arrivée du colis.</p>
+              <table class="button main-action-cell" style="margin-top: 20px;">
+                <tr>
+                  <td class="button__cell"><a href="https://calinuage.com/guide-pdf" class="button__text">Télécharger le guide (PDF)</a></td>
+                </tr>
+              </table>
+              <p style="margin-top: 20px;">Il se lit aussi <a href="https://calinuage.com/pages/guide-7-premiers-jours">en ligne</a>.</p>
+            </td>
+          </tr>
+        </table>
+      </center>
+    </td>
+  </tr>
+</table>
+{% endif %}
+{% comment %} CALINUAGE guide fin {% endcomment %}
+
