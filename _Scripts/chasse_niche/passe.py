@@ -16,9 +16,12 @@ Claude écrit dans un fichier ceux qui ne sont pas des sites de niche, lance `tr
 from __future__ import annotations
 
 import argparse
+import glob
 import json
 import os
 import queue
+import re
+import shutil
 import signal
 import subprocess
 import sys
@@ -108,9 +111,9 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
 
 # Test de Raji, 2026-10-31 : deux Chrome ensemble, soit deux fois le rythme, 28 min sans aucun refus de Google.
 # Raji, 2026-11-01 : quatre Chrome à l'essai (« si ça marche pas, tu repasses »), sans aucun frein pendant toute la passe 14 ;
-# le soir même, six puis onze Chrome. Chacun garde ses 15 s entre deux appels, les départs s'étalent sur ces 15 s : à onze,
-# Google voit un appel toutes les 1,4 s environ. Au premier frein, la passe repasse à deux.
-CHROMES = 11
+# le soir même, six puis onze Chrome, et vingt la nuit suivante. Chacun garde ses 15 s entre deux appels, les départs
+# s'étalent sur ces 15 s : à vingt, Google voit un appel toutes les 0,75 s. Au premier frein, la passe repasse à deux.
+CHROMES = 20
 CHROMES_APRES_FREIN = 2
 ECART_CHROME = 15  # secondes entre deux appels d'un même Chrome (ECART_MS de transparency.mjs)
 # Mots ou domaines par Chrome et par lot : avec des lots de 20, six Chrome ne faisaient que 4 appels chacun après leur
@@ -123,11 +126,81 @@ def taille_lot() -> int:
     return max(LOT, CHROMES * PAR_CHROME)
 
 
-def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int | None = None, pause=time.sleep) -> list[dict]:
+# Raji, 2026-11-02 : « nettoie-les à chaque fois pour pas qu'il surcharge mon PC ». Sous MEMOIRE_MIN % de mémoire libre,
+# un lot part avec moitié moins de Chrome ; après chaque lot, les Chrome de la chasse restés sans parent sont tués.
+MEMOIRE_MIN = 15
+MARQUE_PROFIL = "playwright_chromiumdev_profile"
+
+
+def lire_memoire_libre(sortie: str) -> int | None:
+    m = re.search(r"memory free percentage:\s*(\d+)%", sortie)
+    return int(m.group(1)) if m else None
+
+
+def memoire_libre_pct() -> int | None:
+    try:
+        return lire_memoire_libre(subprocess.run(["memory_pressure"], capture_output=True, text=True, timeout=20).stdout)
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def _processus() -> list[tuple[int, int, str]]:
+    sortie = subprocess.run(["ps", "-axo", "pid=,ppid=,command="], capture_output=True, text=True, timeout=20).stdout
+    lignes = []
+    for ligne in sortie.splitlines():
+        morceaux = ligne.split(None, 2)
+        if len(morceaux) == 3 and morceaux[0].isdigit() and morceaux[1].isdigit():
+            lignes.append((int(morceaux[0]), int(morceaux[1]), morceaux[2]))
+    return lignes
+
+
+def nettoyer_chrome_orphelins(lister=None, tuer=None, profils=None, supprimer=None) -> int:
+    """Tue les Chrome sans fenêtre de la chasse dont le Node est mort (parent 1), puis supprime les profils temporaires
+    qu'aucun Chrome vivant n'utilise. Ne touche jamais un autre Chrome : seuls portent MARQUE_PROFIL ceux de Playwright."""
+    lister = lister or _processus
+    tuer = tuer or (lambda pid: os.kill(pid, signal.SIGKILL))
+    profils = profils or (lambda: glob.glob(os.path.join(os.environ.get("TMPDIR", "/tmp"), MARQUE_PROFIL + "-*")))
+    supprimer = supprimer or (lambda chemin: shutil.rmtree(chemin, ignore_errors=True))
+    orphelins, vivants = [], []
+    for pid, ppid, commande in lister():
+        if MARQUE_PROFIL not in commande:
+            continue
+        (orphelins if ppid == 1 and "--headless" in commande else vivants).append((pid, commande))
+    for pid, _ in orphelins:
+        try:
+            tuer(pid)
+        except ProcessLookupError:
+            pass
+    utilises = " ".join(commande for _, commande in vivants)
+    for chemin in profils():
+        if os.path.basename(chemin.rstrip("/")) not in utilises:
+            supprimer(chemin)
+    return len(orphelins)
+
+
+def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int | None = None, pause=time.sleep,
+                      memoire_libre=None, nettoyer=None) -> list[dict]:
     """Partage un lot entre plusieurs Chrome, une part chacun, et rend les résultats dans l'ordre du lot.
-    Sans `chromes`, prend CHROMES au moment de l'appel : un frein en cours de passe le fait baisser."""
+    Sans `chromes`, prend CHROMES au moment de l'appel : un frein en cours de passe le fait baisser.
+    `memoire_libre` et `nettoyer` protègent le Mac de Raji (voir client_surveille)."""
     client = client or client_node
     chromes = CHROMES if chromes is None else chromes
+    libre = memoire_libre() if memoire_libre else None
+    if libre is not None and libre < MEMOIRE_MIN:
+        chromes = max(CHROMES_APRES_FREIN, chromes // 2)
+    try:
+        return _repartir(sous_commande, elements, client, chromes, pause)
+    finally:
+        if nettoyer:
+            nettoyer()
+
+
+def client_surveille(sous_commande: str, elements: list[str]) -> list[dict]:
+    """Client de la passe : mémoire du Mac lue avant chaque lot, Chrome orphelins nettoyés après (Raji, 2026-11-02)."""
+    return client_paralleles(sous_commande, elements, memoire_libre=memoire_libre_pct, nettoyer=nettoyer_chrome_orphelins)
+
+
+def _repartir(sous_commande: str, elements: list[str], client, chromes: int, pause) -> list[dict]:
     taille = -(-len(elements) // chromes)
     parts = [elements[i:i + taille] for i in range(0, len(elements), taille)] if elements else []
     if len(parts) <= 1:
@@ -561,7 +634,7 @@ def main(argv: list[str]) -> int:
             for essai in range(1, ESSAIS_FREIN + 1):
                 manquants = max(0, args.fichiers_base - (len(reg.get("fichiers_base", [])) - lus_avant))
                 try:
-                    collecte(reg, mots, manquants, aujourdhui, client_paralleles, base_publique.lire_fichier, catalogue.lire_boutique,
+                    collecte(reg, mots, manquants, aujourdhui, client_surveille, base_publique.lire_fichier, catalogue.lire_boutique,
                              dormir_mural, sauver=lambda r: registre.sauver(r, chemin), hebergeur=catalogue.hebergeur_du)
                     break
                 except Frein:

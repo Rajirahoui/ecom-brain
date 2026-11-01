@@ -588,7 +588,41 @@ def test_lots_suivent_les_chromes():
         check("mots cherchés par lots de 55 avec onze Chrome", tailles == [("suggestions", 55), ("suggestions", 5)], tailles)
     finally:
         ps.CHROMES = avant
-    check("onze Chrome par défaut", ps.CHROMES == 11, ps.CHROMES)
+
+
+def test_vingt_chrome_et_nettoyage():
+    # Raji, 2026-11-02 : vingt Chrome, « nettoie-les à chaque fois pour pas qu'il surcharge mon PC ».
+    print("vingt Chrome, mémoire surveillée, Chrome orphelins nettoyés")
+    check("vingt Chrome par défaut", ps.CHROMES == 20, ps.CHROMES)
+    check("lots de 100 à vingt Chrome", ps.taille_lot() == 100, ps.taille_lot())
+    lots = []
+    def faux(sous_commande, part):
+        lots.append(list(part))
+        return [{"mot": m} for m in part]
+    ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=faux, pause=lambda s: None,
+                         memoire_libre=lambda: 10)
+    check("mémoire libre sous 15 % : moitié moins de Chrome", len(lots) == 10, len(lots))
+    lots.clear()
+    ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=faux, pause=lambda s: None,
+                         memoire_libre=lambda: 30)
+    check("mémoire suffisante : tous les Chrome", len(lots) == 20, len(lots))
+    nettoyages = []
+    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=faux, pause=lambda s: None, nettoyer=lambda: nettoyages.append(1))
+    check("nettoyage après chaque lot", nettoyages == [1], nettoyages)
+    profil = "/tmp/playwright_chromiumdev_profile-"
+    processus = [
+        (101, 1, f"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome --headless --user-data-dir={profil}orphelin --remote-debugging-pipe"),
+        (102, 500, f"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome --headless --user-data-dir={profil}vivant --remote-debugging-pipe"),
+        (103, 1, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome --profile-directory=Profile 2"),
+        (104, 1, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome --remote-debugging-port=9444 --user-data-dir=/Users/redle/pw-google-profile"),
+    ]
+    tues, supprimes = [], []
+    n = ps.nettoyer_chrome_orphelins(lister=lambda: processus, tuer=tues.append,
+                                     profils=lambda: [f"{profil}orphelin", f"{profil}vivant", f"{profil}ancien"], supprimer=supprimes.append)
+    check("seul le Chrome de la chasse sans parent est tué", tues == [101] and n == 1, tues)
+    check("profils temporaires sans Chrome vivant supprimés", sorted(supprimes) == [f"{profil}ancien", f"{profil}orphelin"], supprimes)
+    check("mémoire libre lue sur la sortie de memory_pressure", ps.lire_memoire_libre("System-wide memory free percentage: 27%") == 27)
+    check("sortie illisible : pas de chiffre", ps.lire_memoire_libre("rien") is None)
 
 
 def test_client_paralleles_lit_chromes_a_l_appel():
@@ -631,7 +665,7 @@ def test_cli_deux_chrome():
         clients.append(client)
         return []
     code, _, _ = _collecte_cli(note_le_client)
-    check("collecte : client_paralleles", code == 0 and clients == [ps.client_paralleles], clients)
+    check("collecte : client de la passe surveillé", code == 0 and clients == [ps.client_surveille], clients)
 
 
 def test_cli():
@@ -826,6 +860,7 @@ def main():
     test_client_paralleles_quatre_chrome()
     test_client_paralleles_six_chrome()
     test_lots_suivent_les_chromes()
+    test_vingt_chrome_et_nettoyage()
     test_client_paralleles_lit_chromes_a_l_appel()
     test_cli_frein_repasse_a_deux_chrome()
     test_cli_deux_chrome()
