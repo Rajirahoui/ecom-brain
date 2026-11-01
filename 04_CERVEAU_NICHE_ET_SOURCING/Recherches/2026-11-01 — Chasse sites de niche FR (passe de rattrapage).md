@@ -1,0 +1,58 @@
+---
+type: recherche
+date: 2026-11-01
+tags: [chasse-niche, google-shopping, transparency]
+---
+
+# Chasse aux sites de niche FR, passe de rattrapage (01-11-2026)
+
+Hub : [[00_Cerveau NICHE]].
+
+Règle de Raji : une même annonce produit Shopping tourne en France depuis au moins 90 jours, tourne encore cette semaine et a au moins 20 000 affichages en France. Chaque lien ouvre l'annonce qui le prouve sur le Centre de transparence publicitaire.
+
+42 sites.
+
+| Site | Niche | Vendeur | Pub Shopping en France depuis | Affichages en France | Lien de l'annonce | Déjà vu |
+|---|---|---|---|---|---|---|
+| [stop-insecte.fr](https://stop-insecte.fr) | antinuisibles et insecticides | DECOR VISUEL | 07-11-2025 | 1 000 000 à 1 250 000 | [annonce](https://adstransparency.google.com/advertiser/AR01373946586152828929/creative/CR12354434514540298241?region=FR) | non |
+| [podexpert.com](https://podexpert.com) | chaussures orthopédiques | POD EXPERT ; partie femme à laisser de côté | au moins 03-2023 | 40 000 à 45 000 | [annonce](https://adstransparency.google.com/advertiser/AR04445009332785905665/creative/CR01775628471888773121?region=FR) | non |
+| [artfire.fr](https://artfire.fr) | cheminées décoratives | ARTFIRE | 04-07-2023 | 30 000 à 35 000 | [annonce](https://adstransparency.google.com/advertiser/AR02889402964500283393/creative/CR15972750586596556801?region=FR) | non |
+| [templeducordage.com](https://templeducordage.com) | cordages de tennis | Estim Friends | 21-04-2023 | 35 000 à 40 000 | [annonce](https://adstransparency.google.com/advertiser/AR05720952719523446785/creative/CR07149523438481178625?region=FR) | non |
+| [defibrillateurshop.fr](https://defibrillateurshop.fr) | défibrillateurs | Medisol B.V. ; site illisible pour moi (403), jugé sur son nom | 07-04-2025 | 70 000 à 80 000 | [annonce](https://adstransparency.google.com/advertiser/AR09815572160670859265/creative/CR10591895625500983297?region=FR) | non |
+| [vinuovo.com](https://vinuovo.com) | escaliers d'extérieur | Vinuovo SASU | au moins 03-2023 | 90 000 à 100 000 | [annonce](https://adstransparency.google.com/advertiser/AR10150848783949234177/creative/CR01909698521733267457?region=FR) | non |
+| [woodup.fr](https://woodup.fr) | escaliers et rampes en bois | woodup | au moins 03-2023 | 200 000 à 225 000 | [annonce](https://adstransparency.google.com/advertiser/AR08377305003286593537/creative/CR06979819316292091905?region=FR) | non |
+| [feutrine-express.fr](https://feutrine-express.fr) | feutrine | WOSS | au moins 03-2023 | 9 000 000 à 10 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR07213808309944451073/creative/CR13851551210735140865?region=FR) | non |
+| [figurine-jdr.com](https://figurine-jdr.com) | figurines de jeu de rôle | SMBT | 02-07-2026 | 175 000 à 200 000 | [annonce](https://adstransparency.google.com/advertiser/AR16181374989457424385/creative/CR04767529499468234753?region=FR) | non |
+| [filimprimante3d.fr](https://filimprimante3d.fr) | filaments 3D | JUDEAUX Sylvain | 27-05-2023 | 4 000 000 à 4 500 000 | [annonce](https://adstransparency.google.com/advertiser/AR11603401878733324289/creative/CR00819532570994671617?region=FR) | non |
+| [decocuir.com](https://decocuir.com) | fournitures pour le travail du cuir | DECO CUIR | au moins 03-2023 | 45 000 à 50 000 | [annonce](https://adstransparency.google.com/advertiser/AR15454091332364009473/creative/CR13586081000156299265?region=FR) | non |
+| [t1tan.com](https://t1tan.com) | gants de gardien de but | T1TAN GmbH | au moins 03-2023 | 175 000 à 200 000 | [annonce](https://adstransparency.google.com/advertiser/AR07592812029623140353/creative/CR11700084306985615361?region=FR) | non |
+| [polyfab3d.fr](https://polyfab3d.fr) | impression 3D | Polyfab3D | 19-12-2024 | 35 000 à 40 000 | [annonce](https://adstransparency.google.com/advertiser/AR16870578968288296961/creative/CR01971226591128190977?region=FR) | non |
+| [figurinesethobby.com](https://figurinesethobby.com) | jeux de figurines et peinture | Figurines & Hobby | 25-06-2024 | 4 500 000 à 5 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR00419512579904241665/creative/CR00911347495630536705?region=FR) | non |
+| [kitsolaire.fr](https://kitsolaire.fr) | kits solaires | BH55 | 31-03-2026 | 300 000 à 350 000 | [annonce](https://adstransparency.google.com/advertiser/AR11488188264326627329/creative/CR17450778549752430593?region=FR) | non |
+| [monkitsolaire.fr](https://monkitsolaire.fr) | kits solaires | GREEN IDEAS ; site illisible pour moi (403), jugé sur son nom | 07-05-2025 | 1 250 000 à 1 500 000 | [annonce](https://adstransparency.google.com/advertiser/AR09810025571185328129/creative/CR10110731298323562497?region=FR) | non |
+| [dalber.com](https://dalber.com) | luminaires pour enfants | DALBER, S.L. | au moins 03-2023 | 100 000 à 125 000 | [annonce](https://adstransparency.google.com/advertiser/AR07219818103062921217/creative/CR11169352243281395713?region=FR) | non |
+| [monbivouac.com](https://monbivouac.com) | matériel de bivouac | Aventure Nordique | au moins 03-2023 | 2 250 000 à 2 500 000 | [annonce](https://adstransparency.google.com/advertiser/AR07704290276612767745/creative/CR06482591570909462529?region=FR) | non |
+| [gastrotiger.de](https://gastrotiger.de) | matériel de restauration | gastrotiger GmbH ; site illisible pour moi (403), jugé sur son nom | 26-04-2023 | 100 000 à 125 000 | [annonce](https://adstransparency.google.com/advertiser/AR06186732714364764161/creative/CR12029469128487075841?region=FR) | non |
+| [directmedical.fr](https://directmedical.fr) | matériel de secours | DIRECT MEDICAL | 05-05-2023 | 20 000 à 25 000 | [annonce](https://adstransparency.google.com/advertiser/AR12458088585247064065/creative/CR17844174799329296385?region=FR) | non |
+| [dentalprive.fr](https://dentalprive.fr) | matériel dentaire | DENTALPRIVE | au moins 03-2023 | 100 000 à 125 000 | [annonce](https://adstransparency.google.com/advertiser/AR04214494246121504769/creative/CR04602892880342679553?region=FR) | non |
+| [armoireplus.fr](https://armoireplus.fr) | mobilier de bureau et d'atelier | DESTINATION BUREAU ET ATELIER ; site illisible pour moi (403), jugé sur son nom | 07-12-2023 | 2 250 000 à 2 500 000 | [annonce](https://adstransparency.google.com/advertiser/AR02201781913046220801/creative/CR13378945069751468033?region=FR) | non |
+| [valdeloiretreillage.fr](https://valdeloiretreillage.fr) | ornements de jardin en pierre | VAL DE LOIRE TREILLAGE | 09-04-2025 | 600 000 à 700 000 | [annonce](https://adstransparency.google.com/advertiser/AR10539581205848784897/creative/CR02078097815677960193?region=FR) | non |
+| [master-outillage.com](https://master-outillage.com) | outillage | RCDE-FRANCE (RÉSEAU CENTRAL DISTRIBUTION ENTREPRISES) SAS ; site illisible pour moi (403), jugé sur son nom | au moins 03-2023 | plus de 10 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR01893704888156684289/creative/CR16177530950777831425?region=FR) | non |
+| [outillage2000.com](https://outillage2000.com) | outillage | Outillage 2000 ; site illisible pour moi (403), jugé sur son nom | 14-05-2024 | 8 000 000 à 9 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR17553822778052837377/creative/CR10404920254403706881?region=FR) | non |
+| [piganiol.fr](https://piganiol.fr) | parapluies | PIGANIOL SAS | 06-10-2023 | 35 000 à 40 000 | [annonce](https://adstransparency.google.com/advertiser/AR08719392774681526273/creative/CR08905688802211659777?region=FR) | non |
+| [accupart.co.uk](https://accupart.co.uk) | pièces d'ordinateurs portables | Accupart Ltd | au moins 03-2023 | 20 000 à 25 000 | [annonce](https://adstransparency.google.com/advertiser/AR14956886264408702977/creative/CR06184324852619411457?region=FR) | non |
+| [doctibike.com](https://doctibike.com) | pièces de vélo électrique | Doctibike | au moins 03-2023 | 100 000 à 125 000 | [annonce](https://adstransparency.google.com/advertiser/AR07212213846285484033/creative/CR15656061825861025793?region=FR) | non |
+| [polydis.fr](https://polydis.fr) | plaques et profilés en plastique | POLYDIS | au moins 03-2023 | 150 000 à 175 000 | [annonce](https://adstransparency.google.com/advertiser/AR03566355918486503425/creative/CR09336011161964904449?region=FR) | non |
+| [vetsak.com](https://vetsak.com) | poufs et canapés | vetsak GmbH | 10-07-2023 | 30 000 à 35 000 | [annonce](https://adstransparency.google.com/advertiser/AR16370296642164752385/creative/CR16837786961702813697?region=FR) | non |
+| [accessoires-figurines.com](https://accessoires-figurines.com) | présentoirs en acrylique | Marion Ronfet | au moins 03-2023 | 4 500 000 à 5 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR07737437356734545921/creative/CR11214128308134346753?region=FR) | non |
+| [carpecentre.fr](https://carpecentre.fr) | pêche à la carpe | KarperCentrale.nl | 01-06-2026 | 40 000 à 45 000 | [annonce](https://adstransparency.google.com/advertiser/AR05096713101751877633/creative/CR07235258828319621121?region=FR) | non |
+| [receveurdedouchenatural.fr](https://receveurdedouchenatural.fr) | receveurs de douche | CALA SIBARA SL | au moins 03-2023 | 5 000 000 à 6 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR13223730071275044865/creative/CR16043264912985686017?region=FR) | non |
+| [resines-et-moulages.com](https://resines-et-moulages.com) | résines et moulage | RUEL, ENGINEERING, APPLICATIONS, AND LAMINATES (REAL) ; site illisible pour moi (403), jugé sur son nom | 02-12-2025 | 700 000 à 800 000 | [annonce](https://adstransparency.google.com/advertiser/AR03398626871368220673/creative/CR18071488984306941953?region=FR) | non |
+| [darche.shop](https://darche.shop) | tentes de toit | DachzeltMeister | 16-07-2026 | 20 000 à 25 000 | [annonce](https://adstransparency.google.com/advertiser/AR02122106996940341249/creative/CR00048849317347196929?region=FR) | non |
+| [geckox.fr](https://geckox.fr) | terrariums en bois | Klaus Wegner | 14-11-2023 | 6 000 000 à 7 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR12900591953288101889/creative/CR13203886875690926081?region=FR) | non |
+| [tissuslionel.com](https://tissuslionel.com) | tissus au mètre | Houri Lionel ; site illisible pour moi (403), jugé sur son nom | 25-09-2023 | plus de 10 000 000 | [annonce](https://adstransparency.google.com/advertiser/AR10338832424389050369/creative/CR03621152794876051457?region=FR) | non |
+| [toile-de-paillage.com](https://toile-de-paillage.com) | toiles de paillage | MV DIFFUSION | 12-12-2025 | 25 000 à 30 000 | [annonce](https://adstransparency.google.com/advertiser/AR08051830612069187585/creative/CR13400023068433186817?region=FR) | non |
+| [ventouses-soufflets.com](https://ventouses-soufflets.com) | ventouses industrielles | Bee4 | 02-03-2023 | 700 000 à 800 000 | [annonce](https://adstransparency.google.com/advertiser/AR15209122890474586113/creative/CR02334943439868657665?region=FR) | non |
+| [coteverre.fr](https://coteverre.fr) | verre sur mesure | SARL COTE VERRE | 07-04-2023 | 80 000 à 90 000 | [annonce](https://adstransparency.google.com/advertiser/AR13052414580435714049/creative/CR08914724313890816001?region=FR) | non |
+| [capska.com](https://capska.com) | vitres de poêle | CAPSKA | 04-10-2023 | 30 000 à 35 000 | [annonce](https://adstransparency.google.com/advertiser/AR08930979321997164545/creative/CR15538747783468023809?region=FR) | non |
+| [percko.com](https://percko.com) | vêtements correcteurs de posture | PERCKO SAS | 26-12-2024 | 20 000 à 25 000 | [annonce](https://adstransparency.google.com/advertiser/AR02734191857264230401/creative/CR04386231313770741761?region=FR) | non |

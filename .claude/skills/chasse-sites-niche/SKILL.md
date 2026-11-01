@@ -13,8 +13,8 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
 
 1. **Pays.** Demande à Raji dans quel pays chercher : c'est sa règle, il règle son VPN en conséquence. L'outil ne couvre que la France pour l'instant. Si Raji en nomme un autre, dis-le et propose la France.
 2. **Dossier.** Lis `derniere_passe` dans `04_CERVEAU_NICHE_ET_SOURCING/Recherches/_registre-chasse-niche.json`. La passe N vaut cette valeur plus 1. Crée `04_CERVEAU_NICHE_ET_SOURCING/Recherches/<AAAA-MM-JJ> — Chasse sites de niche FR (passe N)/_donnees/`.
-3. **Mots.** Écris environ 100 mots de produits **neufs**, d'un seul terme (« miroir », « pouf », « hamac »). C'est la règle de Raji : à chaque passe, des mots jamais cherchés. Lis d'abord `mots` et `niches_exclues` dans le registre, puis cherche des produits que la liste n'a pas encore couverts, dans les familles demandées, sinon maison, jardin, mode et autres. Écris le tout dans `_donnees/mots.txt`. L'étape est finie quand aucun mot ne figure déjà dans le registre, sous aucune forme (accent, pluriel). Le script écarte de toute façon les déjà cherchés, mais un mot écarté est une place perdue dans la passe.
-4. **Collecte.** Lance, en arrière-plan : `caffeinate -i python3 _Scripts/chasse_niche/passe.py collecte --mots <_donnees>/mots.txt --fichiers-base 50 --dossier <_donnees>`. Une passe dure plusieurs heures, et rien ne tourne capot fermé : si elle doit tourner pendant l'absence de Raji, dis-lui de laisser le capot ouvert. Les sorties possibles :
+3. **Mots.** Écris 250 à 300 mots de produits **neufs**, des objets, d'un seul terme (« miroir », « pouf », « hamac »). Ce sont deux règles de Raji : à chaque passe, des mots jamais cherchés, et beaucoup de mots pour beaucoup de sites (2026-11-01). Lis d'abord `mots` et `niches_exclues` dans le registre, puis cherche des produits que la liste n'a pas encore couverts, dans les familles demandées, sinon maison, jardin, mode et autres. Écris le tout dans `_donnees/mots.txt`. L'étape est finie quand aucun mot ne figure déjà dans le registre, sous aucune forme (accent, pluriel). Le script écarte de toute façon les déjà cherchés, mais un mot écarté est une place perdue dans la passe.
+4. **Collecte.** Lance, en arrière-plan : `caffeinate -i python3 _Scripts/chasse_niche/passe.py collecte --mots <_donnees>/mots.txt --fichiers-base 100 --dossier <_donnees>`. Une passe dure plusieurs heures, et rien ne tourne capot fermé : si elle doit tourner pendant l'absence de Raji, dis-lui de laisser le capot ouvert. Les sorties possibles :
    - **0** : la collecte est finie et `candidats.json` est écrit.
    - **3** : Transparency freine ou bloque encore après 12 h : la passe a déjà attendu sur place et réessayé toutes les 30 min. Relance plus tard, la passe reprend où elle s'est arrêtée. Chaque lancement lit `--fichiers-base` fichiers neufs de la base publique : en reprise, passe seulement ceux qui manquent à la passe (0 si ses 50 fichiers sont lus).
    - **1** : erreur inattendue. Lis `collecte.log` avant de relancer.
@@ -24,14 +24,14 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - ses produits couvrent plusieurs familles : généraliste, enseigne, place de marché ;
    - ses produits ne sont pas ceux du mot cherché (« arrangement » pour « rangement ») ;
    - c'est un service, un commerce local, un média, un blog ou une marque connue ;
-   - ce n'est pas un site de drop (définition dans la note de méthode) : fournisseur pour professionnels, l'industrie ou le chantier, fabricant ou artisan, pièces détachées par référence, alimentaire ;
+   - il ne vend pas d'objet, ou il vend de la nourriture (Raji, 2026-11-01) ;
    - le site est mort.
 
    Un site sans plan lisible se juge sur le titre de son accueil ; un site « non lu » (Shopify freinait) se garde ; dans le doute, garde-le. Lance `python3 _Scripts/chasse_niche/passe.py tri --ecarter <fichier>`, puis relance la collecte avec `--fichiers-base 0`. L'étape est finie quand la collecte ne sort plus en 6.
 6. **Jugement.** Pour chaque site de `candidats.json`, regarde le catalogue (les produits du plan du site), le nom de l'annonceur et, au besoin, la page d'accueil. Nomme la niche d'après les noms des produits, pas d'après le domaine : coconberceau.com vendait 76 gigoteuses et aucun berceau. Écris `_donnees/decisions.json`, au format `[{"domaine", "garde", "niche", "vendeur", "raison"}]`. On garde un site quand :
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
-   - c'est un site de drop : un catalogue grand public du genre des choix de Raji, jugé à l'œil (définition dans la note de méthode) ;
+   - il vend des produits, des objets, pas de la nourriture. Un fournisseur pour professionnels, un fabricant, un artisan ou un revendeur de marques se garde aussi : Raji a retiré la règle « sites de drop » le 2026-11-01 ;
    - la niche est licite et se montre sans femme (gate HALAL) ;
    - sa niche n'est pas dans `niches_exclues` du registre (au singulier comme au pluriel) ;
    - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.

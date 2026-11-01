@@ -2,7 +2,7 @@
 type: methode
 title: "Chasse aux sites de niche Google Shopping"
 cerveau: NICHE
-updated: 2026-10-31
+updated: 2026-11-01
 tags: [methode, chasse-niche, google-shopping, transparency, concurrents]
 ---
 
@@ -30,7 +30,7 @@ La règle ne se vérifie que dans l'Union européenne. Au Royaume-Uni et aux Ét
 
 Un site de niche vend une seule famille de produits, qu'on dit en un mot : miroirs, horloges murales, poufs, carillons. Il propose plusieurs modèles de la même chose. C'est un petit vendeur, pas une grande enseigne, une place de marché ou une marque connue. Une boutique de 1 à 3 produits reste dans la liste, avec la mention « mono-produit ». La niche doit être licite et pouvoir se montrer sans femme (gate HALAL), sinon elle sort dès la recherche.
 
-Depuis le 2026-10-31, Raji ne veut que des sites de drop (« viens pas me valider des sites qui sont pas des sites de drop ») : une boutique grand public, du genre de ses choix (réveils, tirelires, tote bags, films de covering auto, ponchos, mocassins, plafonniers, gigoteuses). Ça se voit au catalogue, sans aller chercher les produits chez AliExpress ou Temu (« juste ça se voit, les trucs de travaux, c'est pas du drop »). Sortent donc, dès le tri : les fournisseurs pour professionnels, l'industrie ou le chantier, les fabricants et artisans (sur mesure, fabrication française), les pièces détachées vendues par référence de modèle et l'alimentaire. Au jugement, sortent aussi les revendeurs de grandes marques, même sur une seule famille (stylos de luxe, cheminées Dimplex, filaments Formfutura), et la matière vendue en rouleaux ou au mètre (feutrine, toile de paillage, tissu) : une boutique de drop montre des noms de produits génériques, ou une marque chinoise comme TeckWrap.
+Le site vend un produit, un objet, et pas de la nourriture (Raji, 2026-11-01). Du 2026-10-31 au 2026-11-01, Raji avait demandé seulement des sites de drop, et Claude en avait tiré des exclusions : fournisseurs pour professionnels, fabricants et artisans, revendeurs de marques, pièces par référence, matière au mètre. Les passes 10 à 12 n'ont plus livré que 4 à 13 sites. Raji a retiré ces exclusions (« retire ta règle qui écarte des sites, je crois que tu le fais mal ; le site doit vendre un produit, pas de la nourriture ») et veut beaucoup plus de sites par passe, avec beaucoup plus de mots de produits.
 
 ## Les deux sources, en appels API
 
