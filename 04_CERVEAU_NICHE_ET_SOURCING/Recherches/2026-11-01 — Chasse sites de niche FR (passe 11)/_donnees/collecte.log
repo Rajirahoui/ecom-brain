@@ -1,0 +1,6 @@
+--- lancement 2026-11-01 02:17 : 104 mots, 50 fichiers de base, deux Chrome, lecture d'avance des plans ---
+TRI : 3024 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 11)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
+PLANS NON LUS : 178 sur 3024 (Shopify freine). Ils sont notés « sans plan : non lu » dans a_trier.txt : garde-les, leur catalogue sera lu au jugement.
+22 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 11)/_donnees/candidats.json
+--- reprise 2026-11-01 05:46 après le tri (997 gardés, 2027 écartés), contrôle des pubs à deux Chrome ---
+47 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 11)/_donnees/candidats.json

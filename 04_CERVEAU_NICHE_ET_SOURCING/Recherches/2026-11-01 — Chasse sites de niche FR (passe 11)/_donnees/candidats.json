@@ -1,0 +1,1264 @@
+[
+ {
+  "domaine": "sacet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16213629326266990593/creative/CR17560565515930304513?region=FR",
+   "debut": "2025-05-29",
+   "fin": "2026-10-28",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR16213629326266990593",
+   "nom": "NEVE JEWELS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "bakonline.net",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02959656947151798273/creative/CR04535789685699510273?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR02959656947151798273",
+   "nom": "BAKONLINE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3231,
+   "titres": [
+    "solaire kit nice",
+    "alarme domotique",
+    "visiophone interphone alarme",
+    "alarme maison",
+    "alarme maison nice",
+    "kit alarme maison nice",
+    "visiophone aiphone",
+    "interphone aiphone",
+    "interphone came",
+    "visiophone couleur",
+    "visiophone couleur aiphone",
+    "visiophone couleur came"
+   ]
+  }
+ },
+ {
+  "domaine": "decocuir.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15454091332364009473/creative/CR13586081000156299265?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR15454091332364009473",
+   "nom": "DECO CUIR"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 914,
+   "titres": [
+    "scalpel cutter mozart coupe cuir lame rechange",
+    "concho aigle dollar 25mm argent vieilli",
+    "concho etoile argent dore",
+    "concho rosace celtique 25mm argent vieilli",
+    "concho croix celtique 25mm argent vieilli",
+    "concho chien celtique 25mm argent vieilli",
+    "concho trisquel celtique 25mm argent vieilli",
+    "adaptateurs bouton pressionconcho",
+    "porte cle concho visser argent vieilli",
+    "embout lacer concho visser argent vieilli",
+    "lot embout lacet 4mm nickele",
+    "bouton pression fleur nickele"
+   ]
+  }
+ },
+ {
+  "domaine": "willemsefrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00606420863612354561/creative/CR17748615127067787265?region=FR",
+   "debut": "2025-08-04",
+   "fin": "2026-10-30",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR00606420863612354561",
+   "nom": "Willemse France Sarl"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 998,
+   "titres": [
+    "lavande de grasse",
+    "kit champignon brun de paris",
+    "bulbes oeils de paon en melange",
+    "phlox mousse rose pale",
+    "bulbes freesias fleurs simples en melange",
+    "bulbes narcisses fleurs doubles en melange",
+    "bulbes allium de bulgarie",
+    "hortensia annabelle",
+    "fuchsia lady thumb",
+    "campanule des murailles",
+    "terreau deshydrate pour bacs et jardinieres",
+    "bulbes renoncules en melange"
+   ]
+  }
+ },
+ {
+  "domaine": "piganiol.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08719392774681526273/creative/CR08905688802211659777?region=FR",
+   "debut": "2023-10-06",
+   "fin": "2026-10-31",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR08719392774681526273",
+   "nom": "PIGANIOL SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 237,
+   "titres": [
+    "nouveaux produits",
+    "carte cadeau",
+    "parapluie de berger bleu",
+    "parapluie de berger noir",
+    "parapluie de berger rouge",
+    "parapluie de berger vert",
+    "parapluie aurillac homme noir",
+    "parapluie aurillac homme bleu",
+    "parapluie aurillac homme rouge",
+    "parapluie aurillac homme vert",
+    "parapluie aurillac femme bleu",
+    "parapluie aurillac femme noir"
+   ]
+  }
+ },
+ {
+  "domaine": "directmedical.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12458088585247064065/creative/CR17844174799329296385?region=FR",
+   "debut": "2023-05-05",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR12458088585247064065",
+   "nom": "DIRECT MEDICAL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 672,
+   "titres": [
+    "canule yankauer 30cm regvidetub 3m",
+    "tubulure aspiration sterile 210m",
+    "aspirateur manuel res cue pump ambu",
+    "flacon ml jeu de sondes pour aspirateur bvac",
+    "flacon collecteur usage unique pour aspirateur manuel res cu",
+    "kit tuyaufiltreracordbocal 800ml patient unique tuyau",
+    "bocal pour sachet receptable 1000ml",
+    "sachet receptable 1000ml",
+    "poche serres 1000ml",
+    "accuvac lite systeme usage unique",
+    "accuvac pro bocal usage unique",
+    "tensiometre poignet autotensio spengler"
+   ]
+  }
+ },
+ {
+  "domaine": "thecornershop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04912456908809437185/creative/CR03712282792487288833?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR04912456908809437185",
+   "nom": "Corner Shop"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 5321,
+   "titres": [
+    "kiteshop specialise en kitesurf et wakeboard",
+    "page non trouvee",
+    "meilleures ventes",
+    "nouveaux produits",
+    "commande rapide",
+    "ventes flash",
+    "mystic neo glove",
+    "reel leash",
+    "go pro chesty mount",
+    "go pro accessoire surf hero kit",
+    "ion quickdry pants",
+    "ion quickdry top ls"
+   ]
+  }
+ },
+ {
+  "domaine": "cozeymaison.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12647829082059309057/creative/CR15349236070973702145?region=FR",
+   "debut": "2026-04-23",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR12647829082059309057",
+   "nom": "Cozey Maison LLC"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 1000,
+   "titres": [
+    "architectura keramik waschbecken robust elegant in chromit f",
+    "architectura keramik waschbecken elegant pflegeleicht in tie",
+    "sofasafe polyester sofabezug fur schutz und komfort im wohnb",
+    "artglow drehbare led wandleuchte kabellos stilvoll fur jede ",
+    "flameaura glas ollampe nachfullbar stilvoll fur drinnen drau",
+    "flameglow tragbarer bioethanol tischkamin fur stilvolles fla",
+    "bamboofresh keramik vorratsdosen luftdicht stilvoll fur jede",
+    "nopull hundegeschirr reflektierend und ausbruchsicher fur si",
+    "flauschnest kuscheliger komfort fur hunde",
+    "rucksitz hundelounge wasserdichter schutz fur sichere komfor",
+    "aquacloud premium badekissen ergonomisch rutschfest fur ents",
+    "nordicshelf kleberegal furs bad bohrfrei stilvoll fur jedes "
+   ]
+  }
+ },
+ {
+  "domaine": "nutritienda.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08040548832494223361/creative/CR16903833147714568193?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR08040548832494223361",
+   "nom": "Nutritienda S.L"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "chanel.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08710971924362035201/creative/CR05790397856753909761?region=FR",
+   "debut": "2025-06-23",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR08710971924362035201",
+   "nom": "Chanel SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2976,
+   "titres": [
+    "extrait de camelia earrings",
+    "le rouge refill matte lipstick",
+    "socks cashmere",
+    "chance eau fraiche eau de parfum spray",
+    "skirt silk mixed fibers",
+    "trench coat silk",
+    "chance eau fraiche hair mist",
+    "square scarf silk twill",
+    "butterfly sunglasses tortoise",
+    "rouge coco longwear satin lipstick hydrating and smoothing l",
+    "turtleneck pullover wool",
+    "midi skirt mixed fibers"
+   ]
+  }
+ },
+ {
+  "domaine": "devialet.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05483620248449974273/creative/CR07685240413027827713?region=FR",
+   "debut": "2023-05-12",
+   "fin": "2026-10-30",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR05483620248449974273",
+   "nom": "DEVIALET SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "frojo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17425646247972175873/creative/CR01963208952338448385?region=FR",
+   "debut": "2024-12-16",
+   "fin": "2026-10-30",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR17425646247972175873",
+   "nom": "Frojo"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 6561,
+   "titres": [
+    "conseils services horlogerie joaillerie",
+    "vendre ma montre",
+    "retrait gratuit magasin",
+    "paiement securise",
+    "paiement en plusieurs fois",
+    "ecrin cadeau",
+    "creations sur mesure",
+    "prise de rendez vous",
+    "actualites frojo",
+    "lacydon 200m le dernier ne des gardes temps frojo",
+    "scala art deco reinvente par la maison frojo",
+    "offrez une nouvelle vie votre montre avec frojo"
+   ]
+  }
+ },
+ {
+  "domaine": "calicote.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00750350509101023233/creative/CR00803798731399888897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR00750350509101023233",
+   "nom": "CALICOTE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1101,
+   "titres": [
+    "marques fournisseurs",
+    "biscuits aperitifs sans gluten et sans allergenes",
+    "biscuits aperitifs sans gluten lhuile dolive et sans allerge",
+    "biscuits aperitifs aux graines de chia sans gluten et sans a",
+    "biscuits aperitifs au sarrasin et huile dolive sans gluten e",
+    "biscuits aperitifs au sarrasin et riz noir sans gluten et sa",
+    "mini gressins aperitifs aux graines de tournesol sans gluten",
+    "biscuits aperitifs lhuile dolive et origan sans gluten",
+    "chapelure sans gluten et sans allergenes",
+    "biscuits secs sans gluten et bio au chocolat",
+    "biscuits secs bio et sans gluten aux pommes",
+    "biscuits secs bio et sans gluten aux dattes"
+   ]
+  }
+ },
+ {
+  "domaine": "vinuovo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10150848783949234177/creative/CR01909698521733267457?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR10150848783949234177",
+   "nom": "Vinuovo SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 239,
+   "titres": [
+    "balustrade trap",
+    "angelim vermelho hardhout",
+    "geimpregneerd hout",
+    "lariks hout",
+    "hkc hout kunststof composiet",
+    "buitentrap accessoires onderdelen",
+    "red balau bangkirai hardhout",
+    "mahonie hardhout",
+    "picknick bank",
+    "picknicktafel voor kinderen",
+    "rugleuning voor tuinbank",
+    "trapleuning buiten"
+   ]
+  }
+ },
+ {
+  "domaine": "delcourt.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14395005586045403137/creative/CR11835895983248506881?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR14395005586045403137",
+   "nom": "DELCOURT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4352,
+   "titres": [
+    "shampoing peau sensible ml novamex eur eur par",
+    "lave main femoral et distributeur savon",
+    "cale porte caoutchouc",
+    "mottez b409s2ron",
+    "mottez b409s2lon",
+    "mottez hublot metal",
+    "creme hydratante mains stokolan light pure 100ml",
+    "desodorisant air textile professionnel",
+    "repulsif chiens et chats liquide 5l",
+    "digrain",
+    "digrain i8704a i8705a",
+    "armoire pharmacie porte"
+   ]
+  }
+ },
+ {
+  "domaine": "lemieux.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00647424126113284097/creative/CR17238521154314960897?region=FR",
+   "debut": "2023-12-04",
+   "fin": "2026-10-31",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR00647424126113284097",
+   "nom": "LeMieux Ltd"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4214,
+   "titres": [
+    "gift card",
+    "signature leather belt black",
+    "signature leather belt brown",
+    "elasticated belt black",
+    "elasticated belt navy",
+    "elasticated belt aubergine",
+    "mesh baseball cap carbon grey",
+    "mesh baseball cap navy",
+    "baseball cap burgundy",
+    "baseball cap grey",
+    "baseball cap navy",
+    "floral baseball cap carbon grey"
+   ]
+  }
+ },
+ {
+  "domaine": "beautysuccess.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13524293531916566529/creative/CR16768639500065701889?region=FR",
+   "debut": "2023-10-05",
+   "fin": "2026-10-31",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR13524293531916566529",
+   "nom": "Beauty Success"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3600,
+   "titres": [
+    "maquillage atelier maquillage paris energicil mascara noir f",
+    "accessoire beauty success duo de serviettes demaquillantes r",
+    "maquillage beauty success long stay base yeux femme bsm34328",
+    "maquillage beauty success nude attitude palette fards paupie",
+    "maquillage beauty success belles techniques kit correction t",
+    "maquillage beauty success effaceur fantastique correcteur ma",
+    "soin beauty success sos anti fatigue patchs yeux femme bsm57",
+    "soin beauty success sos soif eau masque monodose femme bsm58",
+    "soin beauty success sos jeunesse masque monodose femme bsm58",
+    "soin beauty success sos bonne mine masque monodose femme bsm",
+    "soin beauty success laits corps sous la douche bouche en coe",
+    "soin beauty success lait corps sous la douche des etoiles da"
+   ]
+  }
+ },
+ {
+  "domaine": "benefitcosmetics.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13774651711085871105/creative/CR02065672045793902593?region=FR",
+   "debut": "2023-10-18",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR13774651711085871105",
+   "nom": "Benefit Cosmetics SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "artificielflower.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15424590061001244673/creative/CR01865236745407168513?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 4000000,
+   "aff_max": 4500000,
+   "annonceur": "AR15424590061001244673",
+   "nom": "ARTIFICIELFLOWER"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 997,
+   "titres": [
+    "fleur artificielle lys fleur et bouton creation de bouquet c",
+    "fleur la tige orchidee artificielle phalaenopsis haute quali",
+    "fleur artificielle marguerite geante decoration dinterieur 1",
+    "fleur la tige orchidee artificielle phalaenopsis haute quali",
+    "gardenia artificielle fleur coupee creation florale interieu",
+    "plante artificielle fleurie bruyere plastique en pot interie",
+    "fleur artificielle orchidee phalaenopsis fleurs fresh touch ",
+    "fleur artificielle agapanthe en motte plante dinterieur 90cm",
+    "fleur artificielle gypsophile composition bouquet 60cm blanc",
+    "guirlande artificielle glycine feuillage pour interieur 180c",
+    "fleur coupee orchidee cymbidium creation bouquet artificiel ",
+    "fleur artificielle pivoine fleurs boutons plante fleurie en "
+   ]
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "furnicher.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10391787936629653505/creative/CR08807295602586025985?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR10391787936629653505",
+   "nom": "Republic Group B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1704,
+   "titres": [
+    "tables desks",
+    "dining chairs",
+    "office chairs",
+    "lounge chairs",
+    "bar stools",
+    "low stools",
+    "footstools ottomans",
+    "dining tables",
+    "coffee tables",
+    "console tables",
+    "side tables",
+    "cafe tables"
+   ]
+  }
+ },
+ {
+  "domaine": "bascom-cameras.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12230153227739332609/creative/CR02975200863292751873?region=FR",
+   "debut": "2025-07-29",
+   "fin": "2026-10-31",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR12230153227739332609",
+   "nom": "Bascom Camera's B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 88,
+   "titres": [
+    "camera dome sans fil",
+    "camera bullet sans fil",
+    "camera dome sans fil pro",
+    "camera dome sans fil pro noire",
+    "camera bullet sans fil pro",
+    "camera dome sans fil plus",
+    "camera dome sans fil plus noire",
+    "camera bullet sans fil plus",
+    "camera dome filaire",
+    "camera bullet filaire",
+    "camera dome filaire pro",
+    "camera dome filaire pro noire"
+   ]
+  }
+ },
+ {
+  "domaine": "monpolaire.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10171459765067055105/creative/CR14251114251665014785?region=FR",
+   "debut": "2024-01-10",
+   "fin": "2026-10-31",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR10171459765067055105",
+   "nom": "LLL Assets LTD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 473,
+   "titres": [
+    "boutique",
+    "combinaison polaire homme beige pilou capuche",
+    "jogging polaire homme fourre noir poche fermeture eclair",
+    "gant polaire chaud enfant ans",
+    "legging double polaire femme taille haute thermique poches",
+    "legging polaire taille haute elastique bleu double velours f",
+    "peignoir polaire femme long thermique hiver",
+    "chausson polaire cuir interieur fourre homme",
+    "pyjama polaire femme sexy short capuche",
+    "veste polaire femme courte capuche toute douce",
+    "doudoune polaire fausse fourrure style retro capuche femme",
+    "blouson polaire mi long capuche fausse fourrure femme"
+   ]
+  }
+ },
+ {
+  "domaine": "maphotocalecon.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13008336945984569345/creative/CR04938982403491233793?region=FR",
+   "debut": "2025-03-04",
+   "fin": "2026-10-31",
+   "aff_min": 8000000,
+   "aff_max": 9000000,
+   "annonceur": "AR13008336945984569345",
+   "nom": "SOUFEEL JEWELRY LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "lesacbanane.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02398831147116134401/creative/CR11046502211382149121?region=FR",
+   "debut": "2025-11-04",
+   "fin": "2026-10-30",
+   "aff_min": 2000000,
+   "aff_max": 2250000,
+   "annonceur": "AR02398831147116134401",
+   "nom": "Matthieu Rallier du Baty"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 201,
+   "titres": [
+    "boutique",
+    "sac banane waterproof",
+    "sac photo banane",
+    "sac banane simili cuir",
+    "banane velours votele rouge zip tresse",
+    "grand sac banane cuir noir homme",
+    "grand sac banane noir femme multipoches urban casual",
+    "sac banane velours cotele jaune zip tresse",
+    "sac banane velours cotele gris ardoise zip tresse",
+    "sac banane transparent holographique",
+    "sac banane toile kaki militaire bandouliere cuir veritable",
+    "sac banane simili cuir impermeable minimaliste"
+   ]
+  }
+ },
+ {
+  "domaine": "kitsolaire.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11488188264326627329/creative/CR17450778549752430593?region=FR",
+   "debut": "2026-03-31",
+   "fin": "2026-10-31",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR11488188264326627329",
+   "nom": "BH55"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 654,
+   "titres": [
+    "kits solaires",
+    "micro onduleurs",
+    "kits autoconsommation dualsun enphase",
+    "panneau en mode portrait",
+    "panneau en mode paysage",
+    "kits autoconsommation voltec enphase",
+    "kits autoconsommation apsystems",
+    "onduleur central alimentation fiable et efficace",
+    "kits autoconsommation voltec huawei",
+    "chauffe eau solaire pour eau sanitaire",
+    "kit solaire autoconsommation hybride pvt",
+    "kit piscine solaire dualsun"
+   ]
+  }
+ },
+ {
+  "domaine": "monkitsolaire.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09810025571185328129/creative/CR10110731298323562497?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-30",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR09810025571185328129",
+   "nom": "GREEN IDEAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "darche.shop",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02122106996940341249/creative/CR00048849317347196929?region=FR",
+   "debut": "2026-07-16",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR02122106996940341249",
+   "nom": "DachzeltMeister"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 66,
+   "titres": [
+    "freestanding awning",
+    "backtrack tailgate bag",
+    "mesh wall set",
+    "spinner stool",
+    "full moon chair",
+    "eclipse mesh wall set",
+    "supreme primaloft rtt quilt",
+    "hardshell awning wall set",
+    "eclipse shower awning g2",
+    "freestd hardshell awning",
+    "eclipse shower awning floor",
+    "freestanding rtt entry"
+   ]
+  }
+ },
+ {
+  "domaine": "mon-repulsif.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08315964847300804609/creative/CR14051914750808293377?region=FR",
+   "debut": "2024-09-14",
+   "fin": "2026-10-31",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR08315964847300804609",
+   "nom": "RankForge LLC"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 19,
+   "titres": [
+    "repulsif zerochat",
+    "repulsif chasspigeon",
+    "repulsif chien k9 shield",
+    "buzzblock",
+    "molevox",
+    "foxout",
+    "rabbitblock",
+    "sqrlock",
+    "zerobird",
+    "caretrap",
+    "shield",
+    "deerdefender"
+   ]
+  }
+ },
+ {
+  "domaine": "stop-insecte.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01373946586152828929/creative/CR12354434514540298241?region=FR",
+   "debut": "2025-11-07",
+   "fin": "2026-10-30",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR01373946586152828929",
+   "nom": "DECOR VISUEL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 97,
+   "titres": [
+    "solutions anti insectes et anti nuisibles",
+    "piege cafard",
+    "pics anti pigeons repulsif efficace et discret",
+    "digrain pal choc insecticide prete emploi",
+    "produit hivernage piscine triple action",
+    "insecticide pyrethre naturel 6x250ml avec un diffuseur offer",
+    "rallonge piege chenille protecta",
+    "dobol fumigateur insecticide 20gr lot",
+    "pyrethrafresh pyrethre naturel diffuseur automatique",
+    "pack de fumigateurs dobol grammes special professionnels",
+    "neudorff insecticide jardin spruzit concentre 100ml",
+    "lot de exemplaires fumigateurs insecticides dobol"
+   ]
+  }
+ },
+ {
+  "domaine": "lafermeauxinsectes.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15277920758953672705/creative/CR14296762950793297921?region=FR",
+   "debut": "2023-11-09",
+   "fin": "2026-10-31",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR15277920758953672705",
+   "nom": "GNG DISTRIBUTION SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 148,
+   "titres": [
+    "best sales",
+    "new products",
+    "prices drop",
+    "lasius niger",
+    "messor barbarus colonie",
+    "colonie lasius emarginatus",
+    "colonie lasius flavus",
+    "desinfectant physiologique pour fourmis 15ml exp 24h",
+    "mangeoire abreuvoir pour fourmis",
+    "tube de liaison pour nids exp24h",
+    "fourmiliere pyramide inca",
+    "fourmiliere just black flavius"
+   ]
+  }
+ },
+ {
+  "domaine": "diabolofocus.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00555586807517937665/creative/CR17510562020611588097?region=FR",
+   "debut": "2026-04-18",
+   "fin": "2026-10-31",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR00555586807517937665",
+   "nom": "Guillaume Julien Karpowicz"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 392,
+   "titres": [
+    "all products",
+    "axle sets",
+    "axle sets bearing",
+    "axles and parts",
+    "bearing axle",
+    "bearing sticks",
+    "best sellers",
+    "lite sticks",
+    "deos string",
+    "deos string 100m",
+    "dragon tail",
+    "echo bearing"
+   ]
+  }
+ },
+ {
+  "domaine": "monbivouac.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07704290276612767745/creative/CR06482591570909462529?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR07704290276612767745",
+   "nom": "Aventure Nordique"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 328,
+   "titres": [
+    "randonnee itinerance",
+    "randonnee ultralegere",
+    "expedition haute montagne",
+    "abris bivy",
+    "piquets de tente",
+    "haubans de tente",
+    "arceaux de tente",
+    "tapis de sol footprint",
+    "auvents et absides",
+    "housses et sacs",
+    "reparation et entretien",
+    "fabrique en europe"
+   ]
+  }
+ },
+ {
+  "domaine": "carpecentre.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05096713101751877633/creative/CR07235258828319621121?region=FR",
+   "debut": "2026-06-01",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR05096713101751877633",
+   "nom": "KarperCentrale.nl"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 978,
+   "titres": [
+    "belachan block 250g",
+    "belachan pva bag mix 1kg",
+    "all season bag mix 1kg",
+    "amino blend 500ml",
+    "belachan pellets 1kg",
+    "belachan pellets 5kg",
+    "belachan powder",
+    "belachan session pack",
+    "belachan wafters 10x14mm",
+    "betaine super pure",
+    "bloodworm pva bag mix 1kg",
+    "bloodworm floater hookbaits 12x14mm"
+   ]
+  }
+ },
+ {
+  "domaine": "filetdecamouflage.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15837360744841609217/creative/CR16610063878658719745?region=FR",
+   "debut": "2024-02-26",
+   "fin": "2026-10-31",
+   "aff_min": 3500000,
+   "aff_max": 4000000,
+   "annonceur": "AR15837360744841609217",
+   "nom": "SAS VICKEL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Filet de camouflage : N°1 en France filets, bâche, toiles, voiles d'ombrage",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "idrubans.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07949707190397304833/creative/CR16643278449896587265?region=FR",
+   "debut": "2026-06-01",
+   "fin": "2026-10-31",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR07949707190397304833",
+   "nom": "Choucroute Rose"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 53,
+   "titres": [
+    "brassard elastique fermeture velcro",
+    "tour de chapeau finition elastique",
+    "tour de chapeau finition velcro",
+    "ruban echarpe fermeture cousue",
+    "ruban menu imprime",
+    "ruban menu imprime nominatif",
+    "ruban satin vierge",
+    "ruban dipome satin vierge",
+    "ruban dipome satin personnalise",
+    "impression sur elastique client",
+    "etiquettes textiles sans pli",
+    "etiquettes textiles avec pli"
+   ]
+  }
+ },
+ {
+  "domaine": "rubanbydesign.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13656211974944456705/creative/CR06434232575618711553?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-30",
+   "aff_min": 2250000,
+   "aff_max": 2500000,
+   "annonceur": "AR13656211974944456705",
+   "nom": "CHOUCROUTE ROSE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Ruban By Design | Ruban personnalisé et bracelet personnalisé",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ventouses-soufflets.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15209122890474586113/creative/CR02334943439868657665?region=FR",
+   "debut": "2023-03-02",
+   "fin": "2026-10-31",
+   "aff_min": 700000,
+   "aff_max": 800000,
+   "annonceur": "AR15209122890474586113",
+   "nom": "Bee4"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1467,
+   "titres": [
+    "page introuvable",
+    "meilleures ventes",
+    "nouveaux produits",
+    "plan site",
+    "comparaison produits",
+    "double face ventouse 35mm",
+    "ventouse 30mm avec tige m4 6mm en inox",
+    "ventouse 30mm tige m4 11mm en inox",
+    "ventouse 40mm avec tige m4 6mm en inox",
+    "ventouse 40mm tige m4 11mm en inox",
+    "ventouse 35mm tige m4 6mm en inox",
+    "ventouse 35mm tige m4 11mm en inox"
+   ]
+  }
+ },
+ {
+  "domaine": "sanibulle.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05204687050564960257/creative/CR15962374787423010817?region=FR",
+   "debut": "2025-06-06",
+   "fin": "2026-10-31",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR05204687050564960257",
+   "nom": "Sanibulle"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 7,
+   "titres": [
+    "boutique",
+    "filtre cartouche pour wc japonais",
+    "bati support elysee",
+    "garantie ans",
+    "wc suspendu elysee",
+    "abattant net",
+    "wc pose au sol eden"
+   ]
+  }
+ },
+ {
+  "domaine": "sabre-paris.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11171810338964242433/creative/CR13359995021206487041?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR11171810338964242433",
+   "nom": "Sabre"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 69,
+   "titres": [
+    "set de pieces bistrot uni noir",
+    "fourchette de table bistrot vintage uni bleu marine",
+    "service pieces icone nacre",
+    "set de pieces bistrot uni orange",
+    "set de pieces jonc bois clair",
+    "pop unis vert",
+    "pop unis noir",
+    "icone orange",
+    "bistrot uni orange",
+    "bistrot uni noir",
+    "bistrot uni vert",
+    "bistrot vintage uni noir"
+   ]
+  }
+ },
+ {
+  "domaine": "le-sabre-laser.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07198815747345219585/creative/CR00730991442230509569?region=FR",
+   "debut": "2024-04-25",
+   "fin": "2026-10-30",
+   "aff_min": 1250000,
+   "aff_max": 1500000,
+   "annonceur": "AR07198815747345219585",
+   "nom": "Ecom Light"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 188,
+   "titres": [
+    "sabre laser junior",
+    "sabre laser noir",
+    "sabre laser de combat",
+    "sabre laser laser dark maul",
+    "star wars sabre laser",
+    "sabre laser comte dooku",
+    "sabre laser de rey edition acces",
+    "kylo ren sabre laser",
+    "sabre laser kylo ren edition acces",
+    "sabre laser replique",
+    "sabre laser ts01",
+    "sabre laser lumineux"
+   ]
+  }
+ },
+ {
+  "domaine": "tortuedejade.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05977264651077943297/creative/CR18269662176958480385?region=FR",
+   "debut": "2025-04-04",
+   "fin": "2026-10-31",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR05977264651077943297",
+   "nom": "SAS TORTUE DE JADE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 460,
+   "titres": [
+    "video dvd",
+    "produits la une tdj",
+    "qi gong",
+    "taichi chuan",
+    "chaussons chinois",
+    "taichi chuan taijiquan",
+    "phyto aromatherapie",
+    "psychologie chinoise",
+    "sweat shirts",
+    "dietetique et pharmacopee chinoise",
+    "sets zafu zabuton",
+    "batons de massage"
+   ]
+  }
+ },
+ {
+  "domaine": "tortue-paradise.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09774115143465041921/creative/CR14627832430266941441?region=FR",
+   "debut": "2024-02-06",
+   "fin": "2026-10-30",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR09774115143465041921",
+   "nom": "Smarteo Llc"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 991,
+   "titres": [
+    "bague tortue discrete",
+    "bague tortue de mer ocean",
+    "bague tortue de mer",
+    "bague tortue multicolore",
+    "bague tortue turquoise",
+    "bague tortue famille",
+    "bague tortue de mer pacifique",
+    "bague tortue crepuscule",
+    "bague tortue crystal",
+    "bague tortue argent boheme",
+    "bague tortue en argent baby",
+    "bague en forme de tortue mosaic"
+   ]
+  }
+ }
+]

@@ -1,0 +1,296 @@
+[
+ {
+  "domaine": "artificielflower.com",
+  "garde": true,
+  "niche": "fleurs artificielles",
+  "vendeur": "ARTIFICIELFLOWER",
+  "raison": "997 produits : fleurs artificielles à la tige et en bouquet (orchidées, lys, marguerites)"
+ },
+ {
+  "domaine": "bascom-cameras.fr",
+  "garde": true,
+  "niche": "caméras de surveillance sans fil",
+  "vendeur": "Bascom Camera's B.V., société néerlandaise, marque propre",
+  "raison": "88 pages : caméras dôme et bullet sans fil de sa marque"
+ },
+ {
+  "domaine": "monpolaire.com",
+  "garde": true,
+  "niche": "vêtements polaires",
+  "vendeur": "LLL Assets LTD, société britannique qui tient plusieurs boutiques de niche (monbeauberet.com)",
+  "raison": "473 pages : combinaisons, joggings, gants et leggings en polaire ; la partie femme est à laisser de côté"
+ },
+ {
+  "domaine": "maphotocalecon.fr",
+  "garde": true,
+  "niche": "caleçons photo personnalisés",
+  "vendeur": "SOUFEEL JEWELRY LIMITED, bijoux et cadeaux personnalisés",
+  "raison": "site illisible pour moi (403), jugé sur son nom : caleçons imprimés avec une photo"
+ },
+ {
+  "domaine": "lesacbanane.com",
+  "garde": true,
+  "niche": "sacs banane",
+  "vendeur": "Matthieu Rallier du Baty, annonceur en nom propre",
+  "raison": "201 pages : sacs banane imperméables, en cuir ou en velours, pour homme et pour femme ; la partie femme est à laisser de côté"
+ },
+ {
+  "domaine": "mon-repulsif.com",
+  "garde": true,
+  "niche": "répulsifs à ultrasons",
+  "vendeur": "RankForge LLC, société américaine",
+  "raison": "19 produits : répulsifs pour chats, pigeons, chiens, taupes, renards et lapins, vendus sous des noms de gadgets"
+ },
+ {
+  "domaine": "lafermeauxinsectes.com",
+  "garde": true,
+  "niche": "fourmilières",
+  "vendeur": "GNG DISTRIBUTION SARL",
+  "raison": "414 pages : fourmilières, kits et colonies de fourmis vivantes ; les colonies vivantes ne se vendent pas en drop"
+ },
+ {
+  "domaine": "diabolofocus.com",
+  "garde": true,
+  "niche": "diabolos",
+  "vendeur": "Guillaume Julien Karpowicz, annonceur en nom propre",
+  "raison": "4 308 pages : diabolos, bâtons, axes et ficelles, de marques spécialisées (Sundia, Magforce, VOTW)"
+ },
+ {
+  "domaine": "filetdecamouflage.fr",
+  "garde": true,
+  "niche": "filets de camouflage",
+  "vendeur": "SAS VICKEL",
+  "raison": "plan du site illisible ; l'accueil montre des filets de camouflage renforcés, par taille et par couleur, plus des bâches et des voiles d'ombrage"
+ },
+ {
+  "domaine": "idrubans.fr",
+  "garde": true,
+  "niche": "rubans personnalisés",
+  "vendeur": "Choucroute Rose, même société que rubanbydesign.fr",
+  "raison": "53 produits : rubans imprimés au nom, tours de chapeau, brassards, rubans de satin vierges"
+ },
+ {
+  "domaine": "rubanbydesign.fr",
+  "garde": true,
+  "niche": "rubans personnalisés",
+  "vendeur": "CHOUCROUTE ROSE, même société que idrubans.fr",
+  "raison": "plan du site illisible ; l'accueil annonce des rubans et des bracelets personnalisés"
+ },
+ {
+  "domaine": "sanibulle.com",
+  "garde": true,
+  "niche": "WC japonais",
+  "vendeur": "Sanibulle, marque propre",
+  "raison": "7 pages : WC japonais lavants, suspendus ou posés au sol, avec abattant, filtre et bâti"
+ },
+ {
+  "domaine": "le-sabre-laser.fr",
+  "garde": true,
+  "niche": "sabres laser",
+  "vendeur": "Ecom Light",
+  "raison": "188 produits : sabres laser de combat et pour enfant ; les modèles aux noms de Star Wars sont à laisser de côté (licence)"
+ },
+ {
+  "domaine": "furnicher.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Republic Group B.V.",
+  "raison": "7 693 pages : tables, chaises, canapés et déco murale en quatre langues, généraliste du meuble"
+ },
+ {
+  "domaine": "kitsolaire.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BH55",
+  "raison": "654 pages : kits solaires et micro-onduleurs de marques (DualSun, Enphase, APsystems), matériel d'installation"
+ },
+ {
+  "domaine": "monkitsolaire.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "GREEN IDEAS",
+  "raison": "site en 403 ; kits solaires d'installation, comme kitsolaire.fr : travaux"
+ },
+ {
+  "domaine": "darche.shop",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DachzeltMeister",
+  "raison": "66 produits : tentes de toit et camping de la marque australienne Darche, revendeur de marque"
+ },
+ {
+  "domaine": "stop-insecte.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DECOR VISUEL",
+  "raison": "137 pages : insecticides et diffuseurs de marques professionnelles (Digrain, Protecta, Dobol)"
+ },
+ {
+  "domaine": "monbivouac.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Aventure Nordique",
+  "raison": "419 pages : tentes et couchage de grandes marques (MSR, Robens, Nordisk, Vaude), revendeur de marques"
+ },
+ {
+  "domaine": "carpecentre.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "KarperCentrale.nl",
+  "raison": "978 produits : appâts et matériel de pêche à la carpe, site français de l'enseigne néerlandaise KarperCentrale"
+ },
+ {
+  "domaine": "ventouses-soufflets.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Bee4",
+  "raison": "1 467 pages : ventouses et soufflets industriels par référence, fournisseur pour professionnels"
+ },
+ {
+  "domaine": "sabre-paris.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Sabre",
+  "raison": "marque connue qui fabrique ses couverts (Sabre Paris)"
+ },
+ {
+  "domaine": "tortuedejade.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SAS TORTUE DE JADE",
+  "raison": "460 pages : DVD de qi gong et de tai-chi, chaussons chinois, aromathérapie : généraliste"
+ },
+ {
+  "domaine": "tortue-paradise.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Smarteo Llc",
+  "raison": "991 produits : bagues et bijoux à motif de tortue, gate HALAL (bijoux)"
+ },
+ {
+  "domaine": "sacet.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "NEVE JEWELS LIMITED",
+  "raison": "site en 403 ; annonceur NEVE JEWELS LIMITED, bijoux : gate HALAL"
+ },
+ {
+  "domaine": "bakonline.net",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BAKONLINE",
+  "raison": "3 231 pages : motorisations de portail, alarmes et visiophones de grandes marques (Nice, FAAC, Came), travaux"
+ },
+ {
+  "domaine": "decocuir.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DECO CUIR",
+  "raison": "8 266 pages : fournitures pour le travail du cuir, peaux, fils et teintures de marques (Tandy, Angelus), matière première"
+ },
+ {
+  "domaine": "willemsefrance.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Willemse France Sarl",
+  "raison": "998 produits : plantes, bulbes et kits de champignons, vente par correspondance généraliste du jardin"
+ },
+ {
+  "domaine": "piganiol.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "PIGANIOL SAS",
+  "raison": "509 pages : parapluies fabriqués à Aurillac, fabrication française"
+ },
+ {
+  "domaine": "directmedical.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DIRECT MEDICAL",
+  "raison": "672 pages : matériel de secours et médical pour professionnels"
+ },
+ {
+  "domaine": "thecornershop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Corner Shop",
+  "raison": "5 321 pages : grande surface du kitesurf et du surf, grandes marques (Naish, Duotone, North)"
+ },
+ {
+  "domaine": "cozeymaison.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Cozey Maison LLC",
+  "raison": "1 000 produits : vasques Villeroy & Boch, housses de canapé et autres familles, généraliste de la maison"
+ },
+ {
+  "domaine": "nutritienda.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Nutritienda S.L",
+  "raison": "grand e-commerçant espagnol de nutrition sportive, alimentaire"
+ },
+ {
+  "domaine": "chanel.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Chanel SAS",
+  "raison": "marque connue (Chanel), gate HALAL (mode femme, cosmétiques)"
+ },
+ {
+  "domaine": "devialet.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DEVIALET SAS",
+  "raison": "marque connue (Devialet)"
+ },
+ {
+  "domaine": "frojo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Frojo",
+  "raison": "6 561 pages : bijouterie et montres de luxe (Messika, Fred, Chopard), gate HALAL"
+ },
+ {
+  "domaine": "calicote.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "CALICOTE",
+  "raison": "1 101 pages : épicerie sans gluten, alimentaire"
+ },
+ {
+  "domaine": "vinuovo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Vinuovo SASU",
+  "raison": "239 pages : escaliers d'extérieur et bois de construction, travaux"
+ },
+ {
+  "domaine": "delcourt.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DELCOURT",
+  "raison": "4 352 pages : produits d'hygiène et quincaillerie pour collectivités"
+ },
+ {
+  "domaine": "lemieux.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "LeMieux Ltd",
+  "raison": "4 214 pages : marque connue d'équitation (LeMieux)"
+ },
+ {
+  "domaine": "beautysuccess.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Beauty Success",
+  "raison": "enseigne de parfumerie, gate HALAL (cosmétiques)"
+ },
+ {
+  "domaine": "benefitcosmetics.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Benefit Cosmetics SAS",
+  "raison": "marque connue de cosmétiques, gate HALAL"
+ }
+]
