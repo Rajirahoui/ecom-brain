@@ -8,6 +8,19 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-01] — Chasse aux sites de niche : passe 14 livrée (60 sites), essai réussi à quatre Chrome, passe 15 lancée
+
+**Contexte.** Première passe avec les mots de la vie de tous les jours demandés par Raji (506 mots, mots composés attachés et avec tirets), et avec 100 fichiers de la base publique. À 18 h 30, Raji a demandé deux Chrome de plus (« on s'en fout, je veux tester, si ça marche pas tu repasses »).
+
+**Fait.**
+- Quatre Chrome (commit 7cc9b95, en TDD) : les départs s'étalent sur les 15 s de chaque Chrome, Google voit un appel toutes les 3,75 s. Au premier frein, la passe repasse d'elle-même à deux. Aucun frein pendant toute la passe 14 : environ 12 sites contrôlés par minute, contre 7 à deux Chrome.
+- Tri en 5 parts par sous-agents : 1 793 domaines, 930 écartés, 863 gardés.
+- Jugement : 84 candidats, 60 gardés, 16 écartés, 8 sans décision (sites en 403 ou muets). Gardés entre autres : puzzles 3D en bois, horloges murales, salle de bain (cinq boutiques), linge de maison, mobilier d'enfant et de bébé, canapés, rotin, fauteuils club, sacs bandoulière, tissus, vêtements de travail, bouteilles GPL, flacons, boîtes à montres, accessoires de voiture, climatiseurs, watercooling, mobilier urbain, kits solaires. Écartés : grandes surfaces (basket, golf, sport auto), marques connues, parfums et cosmétiques, capes d'allaitement, Noël.
+- Note : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-01 — Chasse sites de niche FR (passe 14).md`, page ouverte dans le Chrome de Raji. Commit 095b715.
+- Au total, 979 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 15 lancée vers 20 h 50 : 725 mots (255 objets du quotidien en mots composés, attachés et avec tirets, et les mots d'outils, d'auto et de matériel pro mis de côté), 100 fichiers de base, quatre Chrome.
+
 ## [2026-11-01] — Chasse aux sites de niche : règle drop retirée, rattrapage de 42 sites, passe 13 livrée (24 sites), passe 14 lancée
 
 **Contexte.** Après les passes 10 à 12 (4, 13 et 4 sites), Raji a jugé la chasse trop maigre et mes exclusions mal faites. Il a retiré la règle « sites de drop » : le site doit vendre un produit, pas de la nourriture. Il veut beaucoup plus de sites, et des mots de la vie de tous les jours dans toutes les familles. Il a fixé la règle des mots : « lampe » et « lampes » sont un seul mot, « lampe de chevet » en est un autre.
