@@ -1,0 +1,716 @@
+[
+ {
+  "domaine": "hadjime.com",
+  "garde": true,
+  "niche": "équipement de boxe et d'arts martiaux",
+  "vendeur": "HADJIME, revendeur de marques",
+  "raison": "2 265 pages : gants, sacs de frappe, kimonos et protections (Venum, Adidas, Fujimae)"
+ },
+ {
+  "domaine": "atelierdesignmecanique.fr",
+  "garde": true,
+  "niche": "accessoires pour Alpine A110",
+  "vendeur": "Atelier Design Mecanique",
+  "raison": "250 pages : accessoires et pièces de style pour Alpine A110, coques de téléphone"
+ },
+ {
+  "domaine": "megacase.com",
+  "garde": true,
+  "niche": "flight cases",
+  "vendeur": "MegaCase GmbH, société allemande",
+  "raison": "6 028 pages : flight cases, racks et caisses de transport sur roulettes"
+ },
+ {
+  "domaine": "multirex.net",
+  "garde": true,
+  "niche": "mini-outillage de modélisme",
+  "vendeur": "Multirex, revendeur de marques",
+  "raison": "1 229 pages : mini-outils Proxxon, disques, fraises et pièces de modélisme"
+ },
+ {
+  "domaine": "heode.fr",
+  "garde": true,
+  "niche": "fenêtres pour fourgons",
+  "vendeur": "HEODE",
+  "raison": "1 579 pages : fenêtres coulissantes et fixes, habillages et rideaux pour fourgons (Trafic, Vivaro, Transporter)"
+ },
+ {
+  "domaine": "toutpourlejeu.com",
+  "garde": true,
+  "niche": "accessoires de jeux de société",
+  "vendeur": "SARL Tout Pour Le Jeu",
+  "raison": "499 pages : pions, jetons, dés, cartes et boîtes de jeu"
+ },
+ {
+  "domaine": "italiangres.com",
+  "garde": true,
+  "niche": "carrelage",
+  "vendeur": "ItalianGres SRL, société italienne",
+  "raison": "carrelage et grès cérame italien"
+ },
+ {
+  "domaine": "restonoble.fr",
+  "garde": true,
+  "niche": "matériel de restauration",
+  "vendeur": "RESTONOBLE",
+  "raison": "matériel et équipement pour la restauration"
+ },
+ {
+  "domaine": "handlestore.com",
+  "garde": true,
+  "niche": "poignées de porte",
+  "vendeur": "Handlestore Ltd, société britannique",
+  "raison": "poignées de porte et de fenêtre"
+ },
+ {
+  "domaine": "nextbase.eu",
+  "garde": true,
+  "niche": "dashcams",
+  "vendeur": "Nextbase, marque propre",
+  "raison": "caméras embarquées pour voiture"
+ },
+ {
+  "domaine": "audioledcar.com",
+  "garde": true,
+  "niche": "audio et LED auto",
+  "vendeur": "AUDIOLEDCAR S.L., société espagnole",
+  "raison": "autoradios, haut-parleurs et éclairage LED pour voiture"
+ },
+ {
+  "domaine": "morpheabed.com",
+  "garde": true,
+  "niche": "literie",
+  "vendeur": "Morphea, marque propre",
+  "raison": "matelas et lits"
+ },
+ {
+  "domaine": "calcuso.com",
+  "garde": true,
+  "niche": "calculatrices",
+  "vendeur": "CALCUSO GmbH, société allemande ; plan du site illisible, jugé sur l'accueil",
+  "raison": "l'accueil vend des calculatrices, avec remise pour les écoles"
+ },
+ {
+  "domaine": "malampechampignon.fr",
+  "garde": true,
+  "niche": "lampes champignon",
+  "vendeur": "LLL ASSETS LIMITED",
+  "raison": "354 pages : boutique · lampadaire champignon metal croise · lampe champignon en verre de murano · lampe table champignon design elance"
+ },
+ {
+  "domaine": "ma-serre-de-jardin.com",
+  "garde": true,
+  "niche": "serres et abris de jardin",
+  "vendeur": "Creative Commerce Partners",
+  "raison": "2397 pages : sauna dangle places en bois massif 68mm avec poele 9kw karib · sauna dangle traditionnel places avec poele kw karibu larin  · sauna dangle places en bois massif 68mm avec poele 9kw"
+ },
+ {
+  "domaine": "serre-de-jardin-crysland.com",
+  "garde": true,
+  "niche": "serres de jardin",
+  "vendeur": "SERRES CRYSLAND",
+  "raison": "75 pages : serres et tunnels de jardin xsl · tunnel tomates tomstore crysland xsl · abri de jardin xsl · notice de montage tutos transport tutos et montage accessoir"
+ },
+ {
+  "domaine": "table-pique-nique.fr",
+  "garde": true,
+  "niche": "tables de pique-nique",
+  "vendeur": "DIRECT EQUIPEMENTS BY S.A",
+  "raison": "731 pages : page introuvable · meilleures ventes · nouveaux produits · suivi commande invite"
+ },
+ {
+  "domaine": "rockwood-table-pique-nique.fr",
+  "garde": true,
+  "niche": "tables de pique-nique",
+  "vendeur": "MRproducts Nederland B.V.",
+  "raison": "7 pages : tables de pique nique · fiches techniques · questions frequentes · salle exposition"
+ },
+ {
+  "domaine": "tapisvoiture.fr",
+  "garde": true,
+  "niche": "tapis de voiture sur mesure",
+  "vendeur": "Just Carpets B.V.",
+  "raison": "16 pages : qui somme nous · tapis voiture sur mesure · tapis de sol personnalise · tapis voiture caoutchouc"
+ },
+ {
+  "domaine": "camerasurveillance.net",
+  "garde": true,
+  "niche": "caméras de surveillance",
+  "vendeur": "Grantek",
+  "raison": "187 pages : meilleures ventes · nouveaux produits · videosurveillance discount · camera wifi interieure maison intelligente spotcam fhd2"
+ },
+ {
+  "domaine": "chaussuresrobustes.com",
+  "garde": true,
+  "niche": "chaussures de sécurité légères",
+  "vendeur": "A&A Marketing Group",
+  "raison": "40 pages : chaussures de travail legeres et indestructibles · chaussures de securite avec semelle anti perforation · chaussure indestructible de securite legere unisexe · chaussures de securi"
+ },
+ {
+  "domaine": "cordes.fr",
+  "garde": true,
+  "niche": "cordes de guitare",
+  "vendeur": "Crystal Music ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Cordes de Guitare : Vente en ligne de cordes pour guitare."
+ },
+ {
+  "domaine": "echafaudagedirect.fr",
+  "garde": true,
+  "niche": "échafaudages",
+  "vendeur": "Matisere SARL",
+  "raison": "796 pages : echafaudage aluminium · echafaudage roulant · echafaudage roulant 4m80 · echafaudage roulant alu grande stabilite"
+ },
+ {
+  "domaine": "france-echafaudage.com",
+  "garde": true,
+  "niche": "échafaudages",
+  "vendeur": "FRANCE ECHAFAUDAGE",
+  "raison": "160 pages : remorque echafaudage comment bien la choisir · realite augmentee btp echafaudages · plate forme de rayonnage loutil indispensable · solution fixation echelle vehicule en toute secu"
+ },
+ {
+  "domaine": "bobbinycordes.fr",
+  "garde": true,
+  "niche": "cordes de macramé",
+  "vendeur": "Ankyu",
+  "raison": "651 pages : bobbiny corde macrame tressee junior 3mm 100m beige · bobbiny corde macrame tressee junior 3mm 100m black · bobbiny corde macrame tressee junior 3mm 100m mustard · bobbiny corde ma"
+ },
+ {
+  "domaine": "cordesenstock.com",
+  "garde": true,
+  "niche": "cordes d'instruments",
+  "vendeur": "Cordes en Stock",
+  "raison": "1452 pages : argentine extra light · argentine 1610mf light · argentine jeux mandoline · elixir nanoweb phosphore bronze light"
+ },
+ {
+  "domaine": "echafaudages-stephanois.com",
+  "garde": true,
+  "niche": "échafaudages et échelles",
+  "vendeur": "Echafaudages Stephanois",
+  "raison": "1159 pages : echafaudage fixe · echafaudage roulant · echelle aluminium · echelle de toit"
+ },
+ {
+  "domaine": "blime.co",
+  "garde": true,
+  "niche": "peinture murale",
+  "vendeur": "SUBLIME",
+  "raison": "513 pages : honey moon · blank page · greasy peasy · moon wolf"
+ },
+ {
+  "domaine": "beegrill.fr",
+  "garde": true,
+  "niche": "planchas et barbecues en fonte",
+  "vendeur": "BEE GRILL",
+  "raison": "28 pages : demi plancha en fonte · cocotte en fonte cm 6l · gants en cuir · pelle et racloir pour bee grill mini"
+ },
+ {
+  "domaine": "isolant-polyurethane.com",
+  "garde": true,
+  "niche": "panneaux isolants",
+  "vendeur": "JUSTOL SAS",
+  "raison": "26 pages : plan site · eurosol panneau isolant polyurethane · eurotoit panneau isolant polyurethane · bande peripherique avec bavette"
+ },
+ {
+  "domaine": "vanneco.fr",
+  "garde": true,
+  "niche": "vannes industrielles",
+  "vendeur": "NAE",
+  "raison": "1061 pages : brides joints et equipements · vannes commandes pneumatiques · filtres tamis en · filtres tamis en tamis acier"
+ },
+ {
+  "domaine": "vannes24.fr",
+  "garde": true,
+  "niche": "vannes et électrovannes",
+  "vendeur": "BMT Fluid Control Solutions GmbH ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Électrovannes, pneumatiques, vannes d'arrêt et accessoires - Vannes24 boutique en ligne"
+ },
+ {
+  "domaine": "potelet.eu",
+  "garde": true,
+  "niche": "potelets et barrières",
+  "vendeur": "Wisecom Group SRL",
+  "raison": "1918 pages : absperrpfosten zubehoer · toebehoren afzetpalen · accessori controllo folla · crowd control barrier accessories"
+ },
+ {
+  "domaine": "vestiaire-pro.fr",
+  "garde": true,
+  "niche": "vêtements de travail",
+  "vendeur": "Tg developpement ; partie femme à laisser de côté",
+  "raison": "591 pages : boutique · combinaison travail integrale femme capuche · chaussures securite habillees femme type chelsea · salopette travail vintage jean femme"
+ },
+ {
+  "domaine": "vestiaireonline.fr",
+  "garde": true,
+  "niche": "vestiaires métalliques",
+  "vendeur": "HARTMANN TRESORE FRANCE",
+  "raison": "17 pages : vestiaire colonne monobloc · vestiaire industrie salissante colonne monobloc · vestiaire multicase cases · vestiaire multicase cases 30cm"
+ },
+ {
+  "domaine": "le-vestiaire-sechant.fr",
+  "garde": true,
+  "niche": "vestiaires séchants",
+  "vendeur": "Destination Bureau et Atelier ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : sans titre"
+ },
+ {
+  "domaine": "injecteurfrance.fr",
+  "garde": true,
+  "niche": "injecteurs diesel",
+  "vendeur": "INJECTEUR FRANCE SASU",
+  "raison": "337 pages : injecteur bosch vw amarok transporter multivan tdi · injecteur bosch bmw 120d 320d 325d · injecteur denso 6c1q 9k546 ac hdi tdci jumper transit boxer · injecteur hdi tdci citroen p"
+ },
+ {
+  "domaine": "injecteurdiesel24.fr",
+  "garde": true,
+  "niche": "injecteurs diesel",
+  "vendeur": "M & C Autoteile GmbH",
+  "raison": "141 pages : gk2q 9k546 ab · ejdr00701d · 4s7q9k546bd · ejbr01801z"
+ },
+ {
+  "domaine": "injecteur-direct.com",
+  "garde": true,
+  "niche": "injecteurs diesel",
+  "vendeur": "HAMDANI MOUSSA ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Injecteur Direct : Expert en injecteur Diesel pas cher & Reconditionnement"
+ },
+ {
+  "domaine": "catalyseur24.fr",
+  "garde": true,
+  "niche": "catalyseurs et FAP",
+  "vendeur": "SATISFACTION SAS ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Catalyseur auto, voiture, pot catalytique, filtre a particule - Catalyseur24"
+ },
+ {
+  "domaine": "e-catalyseur.fr",
+  "garde": true,
+  "niche": "catalyseurs et FAP",
+  "vendeur": "Meca-Express",
+  "raison": "2182 pages : page introuvable · meilleures ventes · recuperation mot de passe · historique commandes"
+ },
+ {
+  "domaine": "catalyseur-auto.com",
+  "garde": true,
+  "niche": "catalyseurs",
+  "vendeur": "Fournitures-Auto-Ouest SARL",
+  "raison": "135 pages : plan site · livre or · signer le livre or · klaxon italien trompes tour de france"
+ },
+ {
+  "domaine": "soscourroie.com",
+  "garde": true,
+  "niche": "courroies",
+  "vendeur": "MV BELTING",
+  "raison": "61 pages : plan site · courroies poly profil pk · courroies poly profil ph · courroies poly profil pj"
+ },
+ {
+  "domaine": "123courroies.com",
+  "garde": true,
+  "niche": "courroies",
+  "vendeur": "2MO DISTRIBUTION, même société que roulements-courroies.com ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Courroies de transmission - Toutes marques | 123Courroies"
+ },
+ {
+  "domaine": "roulements-courroies.com",
+  "garde": true,
+  "niche": "courroies et roulements",
+  "vendeur": "2MO DISTRIBUTION, même société que 123courroies.com ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Courroies, Roulements, Joints - Transmission mécanique | Roulements Courroies"
+ },
+ {
+  "domaine": "labeche.com",
+  "garde": true,
+  "niche": "outils de jardin (Felco)",
+  "vendeur": "EURL LA BECHE",
+  "raison": "186 pages : pierre aiguisoir acier trempe diamantee f903 felco · ressort butees caoutchouc pour secateurs p5 nouveau modele b · etui holster pour secateur electrique bahco · ensemble de sangle"
+ },
+ {
+  "domaine": "tunershop.fr",
+  "garde": true,
+  "niche": "jantes et accessoires de tuning",
+  "vendeur": "TUNERSHOP GmbH ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Jantes, Boulonnerie, Élargisseurs & Suspensions| TUNERSHOP"
+ },
+ {
+  "domaine": "repeteur-gsm.fr",
+  "garde": true,
+  "niche": "répéteurs GSM",
+  "vendeur": "OstMan International BV",
+  "raison": "223 pages : amplificateur gsm · antenne gsm 4g 5g exterieures · cable coaxial · repartiteurs coupleurs"
+ },
+ {
+  "domaine": "synthetikaeu.com",
+  "garde": true,
+  "niche": "réactifs et matériel de laboratoire",
+  "vendeur": "SYNTHETIKA Sp. z o.o. ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Chemical reagents, lab equipment - SYNTHETIKA"
+ },
+ {
+  "domaine": "emballagefute.com",
+  "garde": true,
+  "niche": "emballages alimentaires",
+  "vendeur": "AMBELYS",
+  "raison": "392 pages : brochettes piques bois · hatelets et papillottes · blocs restaurant · bobine thermique caisse carte bleue"
+ },
+ {
+  "domaine": "kingemballage.com",
+  "garde": true,
+  "niche": "papier kraft et emballages",
+  "vendeur": "VEG26",
+  "raison": "1245 pages : papier kraft alios · papier kraft super en rouleau · papier kraft super en format · papier kraft standard en format"
+ },
+ {
+  "domaine": "mon-emballage.com",
+  "garde": true,
+  "niche": "papiers et emballages alimentaires",
+  "vendeur": "PAIERS SERVICE EMBALLAGES",
+  "raison": "352 pages : papiers films alimentaires · papier thermoscellable · papier ingraissable · papier kraft"
+ },
+ {
+  "domaine": "jasminemballage.fr",
+  "garde": true,
+  "niche": "emballages alimentaires",
+  "vendeur": "Sarl Jasmin ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Jasmin emballage : fournisseur d'emballages alimentaires"
+ },
+ {
+  "domaine": "csj-emballages.com",
+  "garde": true,
+  "niche": "emballages",
+  "vendeur": "c.s.j",
+  "raison": "928 pages : boutique · shop · negozio · tienda"
+ },
+ {
+  "domaine": "rocabaemballage.fr",
+  "garde": true,
+  "niche": "emballages",
+  "vendeur": "Rocaba Packaging Limited ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : sans titre"
+ },
+ {
+  "domaine": "sacsetemballages.fr",
+  "garde": true,
+  "niche": "sacs et emballages",
+  "vendeur": "MILHE ET AVONS",
+  "raison": "167 pages : meilleures ventes · sacs bretelle tenadurable · sac cabas plastique cabadurable · sacs en rouleaux"
+ },
+ {
+  "domaine": "laura-emballages.fr",
+  "garde": true,
+  "niche": "emballages de pâtisserie",
+  "vendeur": "SARL LAURA",
+  "raison": "910 pages : carre raine · boites patissieres · boite buche blanche · bolducs et rubans"
+ },
+ {
+  "domaine": "chauffeeau.shop",
+  "garde": true,
+  "niche": "chauffe-eau à gaz",
+  "vendeur": "KIIP B.V.",
+  "raison": "199 pages : ttulpe meister p30 eco erplow nox room sealed gas water heat · ttulpe meister p37 eco erplow nox room sealed gas water heat · ttulpe indoor p37 eco propane instantaneous gas water "
+ },
+ {
+  "domaine": "jeanfourche.fr",
+  "garde": true,
+  "niche": "accessoires de vélo électrique",
+  "vendeur": "Jean Fourche, marque propre",
+  "raison": "88 pages : siege velo bebe 9mois ans · bequille laterale · rack avant jean fourche · batterie velo electrique"
+ },
+ {
+  "domaine": "motokitchaine.fr",
+  "garde": true,
+  "niche": "kits chaîne moto",
+  "vendeur": "BPOWER SAS, même société que batteriepower.com",
+  "raison": "1231 pages : page introuvable · meilleures ventes · nouveaux produits · plan site"
+ },
+ {
+  "domaine": "filtreairbmc.com",
+  "garde": true,
+  "niche": "filtres à air moto",
+  "vendeur": "MOTO24H",
+  "raison": "16967 pages : filtre air moto bmc · filtre conique moto bmc · filtre conique moto twinair · filtre conique bmc harley"
+ },
+ {
+  "domaine": "etoilebad.fr",
+  "garde": true,
+  "niche": "badminton",
+  "vendeur": "Etoile du Badminton",
+  "raison": "411 pages : polos tshirts · guides conseils · service badminton · revers badminton"
+ },
+ {
+  "domaine": "zimeo-toile.fr",
+  "garde": true,
+  "niche": "tableaux personnalisés",
+  "vendeur": "JS E-Commerce GmbH ; tableaux montrant une femme à laisser de côté",
+  "raison": "330 pages : date de naissance des enfants · panneau de signalisation vintage pour couples · panneau de signalisation vintage pour les familles · panneau indicateur sur la plage"
+ },
+ {
+  "domaine": "minipelle-imx.fr",
+  "garde": true,
+  "niche": "mini-pelles",
+  "vendeur": "Imex-Co",
+  "raison": "72 pages : shop · betonniere autochargeuse sur chenilles imx · cloche enfonce pieux · debroussailleuse hydraulique imx 1t 1t2 1t5"
+ },
+ {
+  "domaine": "france-minipelle.com",
+  "garde": true,
+  "niche": "mini-pelles",
+  "vendeur": "MAB technique ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : sans titre"
+ },
+ {
+  "domaine": "minipellerhinoceros.com",
+  "garde": true,
+  "niche": "mini-pelles",
+  "vendeur": "S.IN.SER",
+  "raison": "250 pages : como pedir · demande envoyee · devis envoye · devis envoye mini pelle"
+ },
+ {
+  "domaine": "filtre-de-hotte.fr",
+  "garde": true,
+  "niche": "filtres de hotte et de purificateur",
+  "vendeur": "Power Components B.V.",
+  "raison": "1624 pages : purificateur air · filtres pour purificateur air · filtres pour humidificateur · filtres charbon pour purificateur air"
+ },
+ {
+  "domaine": "b-autoclave.fr",
+  "garde": true,
+  "niche": "autoclaves",
+  "vendeur": "B-autoclaaf.nl",
+  "raison": "55 pages : autoclave sense · autoclave sense compact · autoclave super compact · test bowie dick pieces"
+ },
+ {
+  "domaine": "cloud7.de",
+  "garde": true,
+  "niche": "accessoires pour chiens",
+  "vendeur": "Cloud7 GmbH",
+  "raison": "339 pages : hundebett sleepy deluxe tweed grey · hunde spielzeug lovebone white · halsband tiergarten nubukleder mocca · hundeleine tiergarten nubukleder mocca"
+ },
+ {
+  "domaine": "verinauto.eu",
+  "garde": true,
+  "niche": "vérins de coffre",
+  "vendeur": "ETABLISSEMENTS BERTHOLD MARX ET CIE",
+  "raison": "18 pages : tutos conseils · toutes les marques · est ce normal que je arrive pas compresser les verins la mai · vos verins possedent ils une cosse de degivrage pour la lune"
+ },
+ {
+  "domaine": "fenetre24.com",
+  "garde": true,
+  "niche": "fenêtres",
+  "vendeur": "Neuffer Fenster + Türen GmbH",
+  "raison": "870 pages : legal guarantee fr.pdf · bois alu · valeurs uw · croquis detailles"
+ },
+ {
+  "domaine": "fenetresdetoit.fr",
+  "garde": true,
+  "niche": "fenêtres de toit",
+  "vendeur": "SAS SARIS FRANCE",
+  "raison": "166 pages : kit dinstallation pour fenetre de toit pour toit incline 100 · kit dinstallation pour fenetre de toit pour toit incline 100 · kit dinstallation pour fenetre de toit pour toit incli"
+ },
+ {
+  "domaine": "cutter-olfa.fr",
+  "garde": true,
+  "niche": "cutters OLFA",
+  "vendeur": "Trade Alchemy",
+  "raison": "233 pages : d1014 Guide des cutters OLFA · d2063 Historique cutter olfa · d2060 Conseils · d2091 Partenariats cutters olfa"
+ },
+ {
+  "domaine": "chariotshop.fr",
+  "garde": true,
+  "niche": "chariots et rangements",
+  "vendeur": "PUBLICIS WEBFORMANCE SAS (annonces gérées par une agence)",
+  "raison": "14 pages : boutique stockage xsl · boutique portillon xsl · boutique abri xsl · boutique chariot xsl"
+ },
+ {
+  "domaine": "novi-clous.fr",
+  "garde": true,
+  "niche": "clous et agrafes pour cloueurs",
+  "vendeur": "NOVI DIFFUSION",
+  "raison": "988 pages : meilleures ventes · paslode spit im90i cloueur gaz clous en bande · agrafes hogring c23 inox a4 pour agrafeuse bcrs c23 · tuyau air spirale pu senco 6ml"
+ },
+ {
+  "domaine": "direct-fenetres.fr",
+  "garde": true,
+  "niche": "fenêtres et portes",
+  "vendeur": "DISTRIFEN",
+  "raison": "16 pages : FENETRES vente · PORTES FENETRES vente · PORTES ENTREE vente · PORTES DE SERVICE vente"
+ },
+ {
+  "domaine": "topfiltre.com",
+  "garde": true,
+  "niche": "filtres de ventilation",
+  "vendeur": "FISA",
+  "raison": "87 pages : meilleures ventes · nouveaux produits · plan site · filtre miniplis f7 cadre galva 440x177x25 plis"
+ },
+ {
+  "domaine": "lebonfiltre.fr",
+  "garde": true,
+  "niche": "filtres",
+  "vendeur": "Avantic",
+  "raison": "112 pages : nouveaux produits · recuperation mot de passe · plan site · comparaison produits"
+ },
+ {
+  "domaine": "filtres-spa.com",
+  "garde": true,
+  "niche": "filtres de spa",
+  "vendeur": "Filtres2spa",
+  "raison": "1442 pages : meilleures ventes · filtre am00243 wellis spa pwl25 p4 darlly aku1610 · filtre spa pww50 pleatco darlly sc714 6ch unicel wy45 · hth anti phosphates non moussant 1l hth piscine"
+ },
+ {
+  "domaine": "e-batteries.fr",
+  "garde": true,
+  "niche": "batteries",
+  "vendeur": "E-Batteries SAS",
+  "raison": "180 pages : boutique · accessoire gys bobine papier o50mm 57mm 28m bt2010 pbt700 re · accessoire gys mini clavier usb azerty ref gys · accessoire gys mini clavier usb qwerty ref gys"
+ },
+ {
+  "domaine": "achatbatterie.fr",
+  "garde": true,
+  "niche": "batteries auto",
+  "vendeur": "SARL ECO BATTERIES SERVICES",
+  "raison": "1920 pages : batterie demarrage voiture c102x3048913 · batteries start stop c102x4408513 · batterie demarrage camion trac c102x3048914 · batterie demarrage tondeuse c102x3049019"
+ },
+ {
+  "domaine": "chronobatterie.fr",
+  "garde": true,
+  "niche": "batteries",
+  "vendeur": "FONEREPAIR ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : sans titre"
+ },
+ {
+  "domaine": "batteriepower.com",
+  "garde": true,
+  "niche": "batteries moto",
+  "vendeur": "BPOWER SAS, même société que motokitchaine.fr",
+  "raison": "17339 pages : meilleures ventes · nouveaux produits · batterie 12n14 3a kyoto · 12n55 4a"
+ },
+ {
+  "domaine": "frbatteriespc.com",
+  "garde": true,
+  "niche": "chargeurs et batteries d'ordinateur",
+  "vendeur": "周贵英, vendeur chinois ; plan du site illisible, jugé sur l'accueil ou le nom",
+  "raison": "plan du site illisible ; accueil : Chargeurs, Adaptateurs"
+ },
+ {
+  "domaine": "urinoir.fr",
+  "garde": true,
+  "niche": "urinoirs",
+  "vendeur": "NDDC",
+  "raison": "64 pages : urinoirs · urimat ceramic sans eau · urimat ceramic20 · urinoir keg infrarouge 24v ext"
+ },
+ {
+  "domaine": "pilesbatteries.com",
+  "garde": true,
+  "niche": "piles",
+  "vendeur": "ECOBAT BATTERY FRANCE SAS ( site Piles et batteries)",
+  "raison": "121 pages : Piles classiques · Piles Duracell · Piles industrielles · Piles rechargeables"
+ },
+ {
+  "domaine": "thegolftrolleystore.co.uk",
+  "garde": true,
+  "niche": "chariots de golf (pièces)",
+  "vendeur": "Lambeg Golf Shop Ltd",
+  "raison": "596 pages : shop · powakaddy fw7 fw7s fw5 lower central tube · golfstream revolution top board · motocaddy m3 prom5 lower handle"
+ },
+ {
+  "domaine": "givenchy.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Givenchy SA",
+  "raison": "marque connue (Givenchy)"
+ },
+ {
+  "domaine": "berluti.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BERLUTI SA",
+  "raison": "marque connue (Berluti)"
+ },
+ {
+  "domaine": "fredperry.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "FRED PERRY LIMITED",
+  "raison": "marque connue (Fred Perry)"
+ },
+ {
+  "domaine": "soapandthecity.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SOAP AND THE CITY",
+  "raison": "savons, gate HALAL (cosmétiques)"
+ },
+ {
+  "domaine": "unbottled.co",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Unbottled",
+  "raison": "cosmétiques solides, gate HALAL"
+ },
+ {
+  "domaine": "5octobre.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "5 Octobre",
+  "raison": "bijoux, gate HALAL"
+ },
+ {
+  "domaine": "kimai.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Kimai Ltd",
+  "raison": "bijoux en diamant, gate HALAL"
+ },
+ {
+  "domaine": "photoweb.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "PHOTOWEB SAS",
+  "raison": "service de tirage photo et cadeaux personnalisés : service et généraliste"
+ },
+ {
+  "domaine": "adrenactive.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "ADRENACTIVE SARL",
+  "raison": "coffrets d'activités (stages de pilotage, baptêmes) : des services"
+ },
+ {
+  "domaine": "labombilla.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "La Bombilla",
+  "raison": "maté et ses accessoires : surtout alimentaire"
+ },
+ {
+  "domaine": "nvgallery.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "NV GALLERY",
+  "raison": "8 387 pages : meubles et déco de design : généraliste"
+ },
+ {
+  "domaine": "lordelmusique.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "EURL Lordel musique",
+  "raison": "14 214 pages : grande surface de la musique, tous instruments"
+ },
+ {
+  "domaine": "bpsracing.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "BPS RACING",
+  "raison": "grand distributeur de marques du sport automobile depuis 1993"
+ },
+ {
+  "domaine": "conscient.be",
+  "garde": false,
+  "niche": "",
+  "vendeur": "conscient",
+  "raison": "produits écologiques de plusieurs familles (peinture, cuisine) : généraliste"
+ },
+ {
+  "domaine": "audio-synthese.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Audio-Synthèse",
+  "raison": "magasin hi-fi de Paris depuis 1983, avec installation : commerce local et revendeur de grandes marques"
+ }
+]
