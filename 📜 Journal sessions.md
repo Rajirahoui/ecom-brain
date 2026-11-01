@@ -8,6 +8,21 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-01] — Chasse aux sites de niche : règle drop retirée, rattrapage de 42 sites, passe 13 livrée (24 sites), passe 14 lancée
+
+**Contexte.** Après les passes 10 à 12 (4, 13 et 4 sites), Raji a jugé la chasse trop maigre et mes exclusions mal faites. Il a retiré la règle « sites de drop » : le site doit vendre un produit, pas de la nourriture. Il veut beaucoup plus de sites, et des mots de la vie de tous les jours dans toutes les familles. Il a fixé la règle des mots : « lampe » et « lampes » sont un seul mot, « lampe de chevet » en est un autre.
+
+**Fait.**
+- Règles du tri, note de méthode et skill réécrits (commits a3e66f8 et 411de8f). Les fournisseurs pour professionnels, les fabricants, les revendeurs de marques, les pièces détachées et la matière au mètre se gardent. La définition du site de niche et le gate HALAL restent.
+- Page des 73 sites écartés au jugement depuis la passe 10, ouverte pour Raji. Il a répondu de continuer.
+- Rattrapage : les 42 sites écartés au jugement qui vendent des produits ont été livrés (note « passe de rattrapage » du 2026-11-01). Les 469 domaines écartés au tri par l'ancienne règle ont été remis en jeu dans la passe 13.
+- Choix de Raji inscrits au registre : la-salopette.fr et majoliesalopette.com (salopettes).
+- Passe 13 : 1 770 domaines au tri, 1 011 gardés, 39 candidats, 24 sites livrés. Ce sont stickers, aquariophilie, ailerons et déflecteurs auto, multiprises, ferronnerie de portail, traceurs grand format, caissons sous-marins, figurines de collection, moteurs pas à pas, vélos, jardinage bio, entre autres. Commit e078b16.
+- Méthode des mots : la recherche de Transparency lit le nom de domaine tel qu'il est écrit et rend 50 domaines au plus par mot. Un mot composé se cherche donc attaché et avec des tirets. La liste des catégories de Google Shopping en français sert de réserve de mots.
+- Au total, 919 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 14 lancée vers 17 h 25 : 506 mots de la vie de tous les jours (bébé, enfant, maison, déco, cuisine, homme, animaux, salle de bain, linge, jardin, voyage), 100 fichiers de la base publique, deux Chrome.
+
 ## [2026-11-01] — Chasse aux sites de niche : passe 12 livrée (4 sites de drop), passe 13 lancée
 
 **Contexte.** La passe 12 a cherché 106 mots neufs de produits de drop (cuisine, bébé, animaux, auto, plein air, jouets, musique), lancés le 01-11 à 8 h 08 avec deux Chrome.
