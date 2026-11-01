@@ -20,6 +20,8 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 SORTIE = ICI / "sortie"
+THEME_ASSETS = ICI.parent / "theme" / "assets"
+APERCU = "guide-apercu.png"
 
 LIEN_PDF = "https://calinuage.com/guide-pdf"
 LIEN_PAGE = "https://calinuage.com/pages/guide-7-premiers-jours"
@@ -28,26 +30,45 @@ CONTACT = "contact@calinuage.com"
 DEBUT = "{% comment %} CALINUAGE guide debut : pose par ebook/diffusion.py {% endcomment %}"
 FIN = "{% comment %} CALINUAGE guide fin {% endcomment %}"
 
-# Le bloc se glisse avant la section que ce titre ouvre, dans les deux gabarits.
-REPERE = "<h3>Résumé de la commande</h3>"
-
+# Chaque gabarit Shopify expose ses propres variables. « Confirmation d'expedition »
+# n'a ni subtotal_line_items ni resume de commande : y reprendre la boucle du gabarit
+# de commande laisserait cl_guide a faux et le bloc invisible, sans la moindre erreur.
 GABARITS = {
-    "commande": ("Votre guide « Les 7 premiers jours »",
-                 "Un geste par jour pour que la peluche devienne la sienne. Vous pouvez le lire "
-                 "dès maintenant, avant l’arrivée du colis."),
-    "expedition": ("Le guide « Les 7 premiers jours » vous attend",
-                   "La peluche arrive. Le guide donne les sept gestes des premiers jours, à lire "
-                   "avant de la donner."),
+    "commande": dict(
+        titre="Votre guide « Les 7 premiers jours »",
+        phrase="Un geste par jour pour que la peluche devienne la sienne. Vous pouvez le lire "
+               "dès maintenant, avant l’arrivée du colis.",
+        boucle="{% for line in subtotal_line_items %}",
+        type_ligne="line.product.type",
+        ou_coller="Paramètres > Notifications > Confirmation de commande > Modifier le code, "
+                  "juste avant la ligne « <h3>Résumé de la commande</h3> ».",
+    ),
+    "expedition": dict(
+        titre="Le guide « Les 7 premiers jours » vous attend",
+        phrase="La peluche arrive. Le guide donne les sept gestes des premiers jours, à lire "
+               "avant de la donner.",
+        boucle="{% for line in fulfillment.fulfillment_line_items %}",
+        type_ligne="line.line_item.product.type",
+        ou_coller="Paramètres > Notifications > Confirmation d’expédition > Modifier le code, "
+                  "juste avant la ligne « {% for line in fulfillment.fulfillment_line_items %} » "
+                  "qui ouvre la liste des articles expédiés.",
+    ),
 }
+
+
+def ou_coller(gabarit):
+    """Où Raji colle ce bloc. Aucune API n'écrit les gabarits de notification."""
+    return GABARITS[gabarit]["ou_coller"]
 
 
 def bloc_email(gabarit):
     """Le bloc Liquid à coller dans une notification, marqueurs compris."""
-    titre, phrase = GABARITS[gabarit]
+    conf = GABARITS[gabarit]
+    titre, phrase = conf["titre"], conf["phrase"]
     return DEBUT + f"""
 {{% assign cl_guide = false %}}
-{{% for line in subtotal_line_items %}}
-  {{% if line.product.type contains 'Peluche' %}}{{% assign cl_guide = true %}}{{% endif %}}
+{conf["boucle"]}
+  {{% if {conf["type_ligne"]} contains 'Peluche' %}}{{% assign cl_guide = true %}}{{% endif %}}
 {{% endfor %}}
 {{% if cl_guide %}}
           <table class="row section">
@@ -74,25 +95,6 @@ def bloc_email(gabarit):
 </table>
 {{% endif %}}
 """ + FIN + "\n\n"
-
-
-def retirer(gabarit):
-    """Le gabarit sans le bloc, qu'il y soit ou non."""
-    if DEBUT not in gabarit:
-        return gabarit
-    avant, reste = gabarit.split(DEBUT, 1)
-    if FIN not in reste:
-        raise ValueError("marqueur de début sans marqueur de fin")
-    return avant + reste.split(FIN, 1)[1].lstrip("\n")
-
-
-def poser(gabarit, nom):
-    """Pose le bloc avant le résumé de commande. Rejouable : il remplace celui qui y est déjà."""
-    propre = retirer(gabarit)
-    if REPERE not in propre:
-        raise ValueError(f"repère « {REPERE} » absent du gabarit {nom}")
-    avant, apres = propre.split(REPERE, 1)
-    return avant + bloc_email(nom) + REPERE + apres
 
 
 def texte_page():
@@ -125,5 +127,6 @@ if __name__ == "__main__":
         (SORTIE / f"bloc-email-{nom}.liquid").write_text(bloc_email(nom), encoding="utf-8")
     for f in sorted(SORTIE.iterdir()):
         print("écrit", f)
-    print("\nRaji : coller chaque bloc dans Paramètres > Notifications, "
-          "avant le « Résumé de la commande ». Aucune API n'écrit les gabarits de notification.")
+    print()
+    for nom in GABARITS:
+        print(f"bloc-email-{nom}.liquid  ->  {ou_coller(nom)}")

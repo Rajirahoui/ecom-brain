@@ -16,7 +16,7 @@ def test_le_bloc_est_conditionne_au_type_peluche():
     for g in diffusion.GABARITS:
         bloc = diffusion.bloc_email(g)
         assert "Peluche" in bloc, g
-        assert "line.product.type" in bloc, g
+        assert "product.type" in bloc, g
 
 
 def test_les_deux_blocs_pointent_le_lien_stable_pas_le_cdn():
@@ -32,17 +32,26 @@ def test_chaque_bloc_porte_ses_deux_marqueurs():
         assert diffusion.DEBUT in bloc and diffusion.FIN in bloc, g
 
 
-def test_retirer_rend_le_gabarit_intact():
-    origine = "<p>avant</p>\n<h3>Résumé de la commande</h3>\n<p>après</p>"
-    pose = diffusion.poser(origine, "commande")
-    assert diffusion.DEBUT in pose
-    assert diffusion.retirer(pose) == origine
+def test_chaque_gabarit_boucle_sur_sa_propre_variable():
+    """« Confirmation d'expedition » n'expose pas subtotal_line_items : le bloc
+    resterait invisible en silence."""
+    assert "subtotal_line_items" in diffusion.bloc_email("commande")
+    expedition = diffusion.bloc_email("expedition")
+    assert "fulfillment.fulfillment_line_items" in expedition
+    assert "subtotal_line_items" not in expedition
 
 
-def test_poser_deux_fois_ne_duplique_pas():
-    origine = "<p>avant</p>\n<h3>Résumé de la commande</h3>\n<p>après</p>"
-    une = diffusion.poser(origine, "commande")
-    assert diffusion.poser(une, "commande") == une
+def test_chaque_gabarit_dit_ou_le_coller():
+    for g in diffusion.GABARITS:
+        assert diffusion.ou_coller(g), g
+
+
+def test_l_apercu_de_la_page_existe_dans_le_theme():
+    """La page reference un asset ; s'il manque, l'image est cassee le jour du push."""
+    import re
+    page = diffusion.page_liquid()
+    nom = re.search(r"'([^']+\.png)' \| asset_url", page).group(1)
+    assert (diffusion.THEME_ASSETS / nom).exists(), nom
 
 
 def test_la_page_est_en_noindex():

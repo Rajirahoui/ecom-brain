@@ -24,31 +24,65 @@ def test_refuse_le_tiret_cadratin():
 
 def test_refuse_le_pivot_en_capitales():
     piege = [{**contenu.PAGES[0], "chapeau": "DÈS LA NAISSANCE"}]
-    assert gate_ebook.controler(piege, hors_ligne=True) != []
+    assert any("pivot" in r for r in gate_ebook.controler(piege, hors_ligne=True))
 
 
 def test_refuse_le_pivot_avec_apostrophe_typographique():
     piege = [{**contenu.PAGES[0], "chapeau": "il n’a pas de certificat"}]
-    assert gate_ebook.controler(piege, hors_ligne=True) != []
+    assert any("pivot" in r for r in gate_ebook.controler(piege, hors_ligne=True))
 
 
 def test_refuse_un_mot_banni():
     piege = [{**contenu.PAGES[0], "chapeau": "une peluche incroyable"}]
-    assert gate_ebook.controler(piege, hors_ligne=True) != []
+    assert any("mot banni" in r for r in gate_ebook.controler(piege, hors_ligne=True))
 
 
 def test_refuse_une_promesse_de_sommeil():
     piege = [{**contenu.PAGES[0], "chapeau": "elle fera dormir votre enfant"}]
-    assert gate_ebook.controler(piege, hors_ligne=True) != []
+    assert any("sommeil" in r for r in gate_ebook.controler(piege, hors_ligne=True))
 
 
 def test_refuse_un_prix():
     piege = [{**contenu.PAGES[0], "chapeau": "5 € de moins sur le second"}]
-    assert gate_ebook.controler(piege, hors_ligne=True) != []
+    assert any("prix" in r for r in gate_ebook.controler(piege, hors_ligne=True))
 
 
 def test_refuse_un_nombre_de_pages_faux():
     assert any("12 pages" in r for r in gate_ebook.controler(contenu.PAGES[:11], hors_ligne=True))
+
+
+def test_refuse_un_espace_insecable_dans_un_interdit():
+    """« des la naissance » avec une insecable passait : la copy en pose deja (« 9 h a 18 h »)."""
+    for espace in ("\u00a0", "\u202f"):
+        piege = [{**contenu.PAGES[0], "chapeau": f"des{espace}la naissance"}]
+        assert any("pivot" in r for r in gate_ebook.controler(piege, hors_ligne=True)), repr(espace)
+
+
+def test_refuse_une_ligature_typographique():
+    piege = [{**contenu.PAGES[0], "chapeau": "un certi\ufb01cat fourni"}]
+    assert any("pivot" in r for r in gate_ebook.controler(piege, hors_ligne=True))
+
+
+def test_controle_les_libelles_de_sources():
+    """Un libelle de source est du texte client imprime page 12."""
+    piege = [{**contenu.PAGES[11], "sources": [("Le meilleur doudou", "https://exemple.invalid/")]}]
+    assert any("mot banni" in r for r in gate_ebook.controler(piege, hors_ligne=True))
+
+
+def test_refuse_un_lien_de_contact_mort():
+    piege = [{**contenu.PAGES[11], "lien_contact": "https://exemple.invalid/contact"}]
+    assert any("lien" in r for r in gate_ebook.controler(piege))
+
+
+def test_refuse_un_prix_sans_symbole():
+    for forme in ("19,90 EUR", "5 eur de moins"):
+        piege = [{**contenu.PAGES[0], "chapeau": forme}]
+        assert any("prix" in r for r in gate_ebook.controler(piege, hors_ligne=True)), forme
+
+
+def test_refuse_un_lien_produit():
+    piege = [{**contenu.PAGES[0], "chapeau": "https://calinuage.com/products/ours-boucle"}]
+    assert any("lien produit" in r for r in gate_ebook.controler(piege, hors_ligne=True))
 
 
 def test_refuse_un_lien_mort_page_12():

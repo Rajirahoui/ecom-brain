@@ -1,7 +1,7 @@
 {% comment %} CALINUAGE guide debut : pose par ebook/diffusion.py {% endcomment %}
 {% assign cl_guide = false %}
-{% for line in subtotal_line_items %}
-  {% if line.product.type contains 'Peluche' %}{% assign cl_guide = true %}{% endif %}
+{% for line in fulfillment.fulfillment_line_items %}
+  {% if line.line_item.product.type contains 'Peluche' %}{% assign cl_guide = true %}{% endif %}
 {% endfor %}
 {% if cl_guide %}
           <table class="row section">

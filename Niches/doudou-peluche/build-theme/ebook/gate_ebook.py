@@ -14,6 +14,7 @@ import re
 import sys
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -28,10 +29,13 @@ PROMESSES_SOMMEIL = ["fera dormir", "fait dormir", "endort votre enfant", "dormi
                      "nuits completes", "nuit complete", "favorise le sommeil", "aide a dormir",
                      "aide a s'endormir", "garantit"]
 # Un prix dans un fichier deja parti par e-mail ne se corrige plus (design, tache 1).
-PRIX = re.compile(r"[€$£]|\d+\s*(euros?|centimes?)", re.I)
+PRIX = re.compile(r"[€$£]|\d+\s*(euros?|eur\b|centimes?)|\d+,\d{2}\s*(eur|e)\b", re.I)
+# Un lien produit dans un PDF deja parti ne se corrige plus, et le guide est un cadeau.
+LIEN_PRODUIT = re.compile(r"/products?/", re.I)
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿]")
-# Les champs qui portent du texte client ; les autres (type, cle, image, numero) n'en portent pas.
-IGNORES = {"type", "cle", "image", "numero", "sources", "lien_contact", "contact"}
+# Champs sans texte client. `sources` en porte (les libelles), il est traite a part ;
+# `contact` et `lien_contact` sont des adresses, controlees comme liens, pas comme copy.
+IGNORES = {"type", "cle", "image", "numero", "lien_contact", "contact"}
 
 NAVIGATEUR = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
                             "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
@@ -43,7 +47,9 @@ def normaliser(texte):
     Sans ca, « DES LA NAISSANCE » et « n’a pas de certificat » passent sous le radar.
     """
     plat = texte.replace("’", "'").replace("ʼ", "'")
-    plat = unicodedata.normalize("NFD", plat)
+    # NFKD, pas NFD : il rabat l'espace insecable et l'espace fine sur l'espace ordinaire
+    # et casse les ligatures. Sans lui, « des<NBSP>la naissance » et « certificat » ligature passent.
+    plat = unicodedata.normalize("NFKD", plat)
     plat = "".join(c for c in plat if unicodedata.category(c) != "Mn")
     return plat.lower()
 
@@ -55,6 +61,9 @@ def _textes(page):
             continue
         if isinstance(valeur, str):
             yield cle, valeur
+        elif cle == "sources":
+            for libelle, _url in valeur:   # le libelle est imprime page 12, l'url ne l'est pas
+                yield cle, libelle
         elif isinstance(valeur, (list, tuple)):
             for element in valeur:
                 for morceau in (element if isinstance(element, (list, tuple)) else [element]):
@@ -95,12 +104,17 @@ def controler(pages, hors_ligne=False):
             for mot in PROMESSES_SOMMEIL:
                 if normaliser(mot) in plat:
                     refus.append(f"{ou}.{cle} : promesse de sommeil, « {mot} »")
-            if PRIX.search(texte):
+            if PRIX.search(plat):
                 refus.append(f"{ou}.{cle} : prix dans le guide")
+            if LIEN_PRODUIT.search(plat):
+                refus.append(f"{ou}.{cle} : lien produit dans le guide")
             if EMOJI.search(texte):
                 refus.append(f"{ou}.{cle} : emoji")
         if not hors_ligne:
-            for libelle, url in page.get("sources", []):
+            liens = list(page.get("sources", []))
+            if page.get("lien_contact"):   # imprime page 12, il doit repondre comme les autres
+                liens.append(("lien de contact", page["lien_contact"]))
+            for libelle, url in liens:
                 raison = _lien_vivant(url)
                 if raison:
                     refus.append(f"{ou} : lien mort, « {libelle} » {raison}")

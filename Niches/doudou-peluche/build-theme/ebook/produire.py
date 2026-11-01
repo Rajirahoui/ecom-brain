@@ -56,16 +56,27 @@ def alleger(source, cible):
 def mesurer_debordements(page_html):
     """Numéros de page dont le contenu dépasse la hauteur A4, et de combien.
 
-    `overflow: hidden` coupe le dépassement en silence : un bloc de trop se glisse
-    sous le pied, l'impression ne proteste pas, et ça ne se voit qu'à l'oeil.
+    La limite est le HAUT DU PIED, pas la hauteur de page : le pied est en
+    `position: absolute`, donc un bloc peut le recouvrir sans déborder la page et
+    sans que `overflow: hidden` ne coupe quoi que ce soit. Mesuré contre la page
+    seule, ce cas rendait zéro.
     """
     chrome = cdp_headless.Chrome(port=9336, profile=tempfile.mkdtemp(prefix="cdp-mesure-"))
     try:
         chrome.goto(Path(page_html).as_uri(), wait=2.5)
         chrome.js("document.fonts.ready")
         mesures = chrome.js(
-            "JSON.stringify([...document.querySelectorAll('.page')].map((s, i) => "
-            "[i + 1, s.scrollHeight - s.clientHeight]))")
+            "JSON.stringify([...document.querySelectorAll('.page')].map((s, i) => {"
+            "  const f = s.querySelector('footer');"
+            "  const limite = f ? f.getBoundingClientRect().top"
+            "                   : s.getBoundingClientRect().bottom;"
+            "  let bas = 0;"
+            "  for (const el of s.children) {"
+            "    if (el === f) continue;"
+            "    bas = Math.max(bas, el.getBoundingClientRect().bottom);"
+            "  }"
+            "  return [i + 1, Math.round(bas - limite)];"
+            "}))")
     finally:
         chrome.close()
     return [(n, trop) for n, trop in json.loads(mesures) if trop > 1]
@@ -85,6 +96,19 @@ def controler(pdf):
     with fitz.open(pdf) as doc:
         if doc.page_count != PAGES_ATTENDUES:
             refus.append(f"{doc.page_count} pages au lieu de {PAGES_ATTENDUES} pages")
+        # Le gate amont lit les donnees ; le rendu a sa propre copy (intertitres, mention
+        # legale de la page 12) que personne n'avait jamais relue. Seul le PDF dit ce qui part.
+        for n, page in enumerate(doc, 1):
+            texte = page.get_text()
+            plat = gate_ebook.normaliser(texte)
+            if "\u2014" in texte:
+                refus.append(f"page {n} : tiret cadratin dans le PDF")
+            for mot in gate_ebook.MOTS_BANNIS:
+                if gate_ebook.normaliser(mot) in plat:
+                    refus.append(f"page {n} : mot banni « {mot} » dans le PDF")
+            for mot in gate_ebook.PIVOT_INTERDIT:
+                if gate_ebook.normaliser(mot) in plat:
+                    refus.append(f"page {n} : pivot du 20/10, « {mot} » dans le PDF")
     return refus
 
 
@@ -101,7 +125,10 @@ def main(hors_ligne=False):
             continue
         legeres[cle] = alleger(source, TRAVAIL / f"{cle}.jpg")
     if absentes:
-        print("images absentes, bloc vide a leur place :", ", ".join(absentes), flush=True)
+        raise SystemExit(
+            "images absentes : " + ", ".join(absentes) + ". Le PDF ferait quand meme 12 pages "
+            "et moins de 4 Mo, avec un pave gris a leur place. Relancer "
+            "`python3 ebook/images.py " + " ".join(absentes) + "` avant de reconstruire.")
 
     page = TRAVAIL / "guide.html"
     page.write_text(rendu.html(contenu.PAGES, legeres), encoding="utf-8")
