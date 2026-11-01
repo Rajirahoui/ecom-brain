@@ -1,0 +1,534 @@
+[
+ {
+  "domaine": "maxishirt.fr",
+  "garde": true,
+  "niche": "t-shirts humoristiques",
+  "vendeur": "Maxi Shirt ; partie femme à laisser de côté",
+  "raison": "2 415 pages : t-shirts imprimés humoristiques et personnalisés, quelques mugs"
+ },
+ {
+  "domaine": "topequip.fr",
+  "garde": true,
+  "niche": "mobilier urbain",
+  "vendeur": "Top Equip, fournisseur pour collectivités",
+  "raison": "2 702 pages : bancs, tables, poubelles, barrières et abris (Procity)"
+ },
+ {
+  "domaine": "visioncenter.fr",
+  "garde": true,
+  "niche": "lunettes de lecture",
+  "vendeur": "VISION CENTER",
+  "raison": "316 pages : lunettes de lecture et de soleil, loupes, étuis"
+ },
+ {
+  "domaine": "larrieufreres.fr",
+  "garde": true,
+  "niche": "filets",
+  "vendeur": "SAS LARRIEU FRERES",
+  "raison": "297 pages : filets de pêche, nasses, filets de volière et de protection"
+ },
+ {
+  "domaine": "boutiqueshafferpro.com",
+  "garde": true,
+  "niche": "outillage de carreleur",
+  "vendeur": "SHAFFER PRO",
+  "raison": "355 pages : croisillons, systèmes autonivelants et cales pour carrelage, kits de ramonage"
+ },
+ {
+  "domaine": "cosyneo.com",
+  "garde": true,
+  "niche": "meubles de salle de bain",
+  "vendeur": "SAS Cosyneo",
+  "raison": "2 469 pages : meubles de salle de bain, vasques et miroirs"
+ },
+ {
+  "domaine": "surfpirates.de",
+  "garde": true,
+  "niche": "windsurf et kitesurf",
+  "vendeur": "Surfpirates GmbH, société allemande, revendeur de marques",
+  "raison": "1 943 pages : voiles, ailes, harnais et planches de marques (ION, North, Naish)"
+ },
+ {
+  "domaine": "beemenergy.fr",
+  "garde": true,
+  "niche": "kits solaires prêts à brancher",
+  "vendeur": "Beem Energy, marque propre",
+  "raison": "kits solaires à brancher sur une prise"
+ },
+ {
+  "domaine": "cpapstore.eu",
+  "garde": true,
+  "niche": "appareils CPAP",
+  "vendeur": "CPAP Store Ltd",
+  "raison": "appareils et masques CPAP contre l'apnée du sommeil"
+ },
+ {
+  "domaine": "francecasse.fr",
+  "garde": true,
+  "niche": "pièces auto d'occasion",
+  "vendeur": "SAS FRANCECASSE",
+  "raison": "pièces auto d'occasion de casse, par modèle"
+ },
+ {
+  "domaine": "distrimed.com",
+  "garde": true,
+  "niche": "matériel médical",
+  "vendeur": "Distrimed",
+  "raison": "4 474 pages : matériel médical pour professionnels et particuliers"
+ },
+ {
+  "domaine": "evolussem.com",
+  "garde": true,
+  "niche": "pièces de performance moteur",
+  "vendeur": "Evolussem",
+  "raison": "plan du site illisible ; l'accueil vend des pièces pour gagner de la puissance moteur"
+ },
+ {
+  "domaine": "climfactory.com",
+  "garde": true,
+  "niche": "climatiseurs",
+  "vendeur": "Clim Factory",
+  "raison": "plan du site illisible ; l'accueil vend des climatiseurs réversibles et leurs accessoires"
+ },
+ {
+  "domaine": "docmicro.com",
+  "garde": true,
+  "niche": "watercooling",
+  "vendeur": "DOC MICRO",
+  "raison": "plan du site illisible ; l'accueil se dit spécialiste du watercooling"
+ },
+ {
+  "domaine": "chambre-enfant-bebe.fr",
+  "garde": true,
+  "niche": "mobilier de chambre d'enfant",
+  "vendeur": "FRANCE MOBILIER KIDS",
+  "raison": "2 551 pages : lits superposés, étagères et rangements pour chambre d'enfant"
+ },
+ {
+  "domaine": "puzzle-bois-3d.fr",
+  "garde": true,
+  "niche": "puzzles 3D en bois",
+  "vendeur": "SAS DJOULIA IMPORT",
+  "raison": "142 pages : maquettes mécaniques en bois à monter (gramophone, globe, locomotive)"
+ },
+ {
+  "domaine": "vetement-hommes.com",
+  "garde": true,
+  "niche": "vêtements homme",
+  "vendeur": "CPM Consulting FZ-LLC, société de Dubaï ; plan du site illisible, jugé sur l'accueil",
+  "raison": "l'accueil vend chaussures, vêtements et accessoires pour homme"
+ },
+ {
+  "domaine": "masalledebain.com",
+  "garde": true,
+  "niche": "salle de bain",
+  "vendeur": "Masalledebain.com ; site illisible pour moi, jugé sur son nom",
+  "raison": "l'accueil se dit spécialiste de la salle de bain depuis 40 ans"
+ },
+ {
+  "domaine": "salledebain-rea.fr",
+  "garde": true,
+  "niche": "équipements de salle de bain",
+  "vendeur": "PODLASIAK ANDRZEJ CYLWIK SPÓŁKA, société polonaise",
+  "raison": "8 pages : marques de salle de bain (REA, Calani, Toolight)"
+ },
+ {
+  "domaine": "salledebainsdeco.com",
+  "garde": true,
+  "niche": "accessoires de salle de bain",
+  "vendeur": "DIRECTIS",
+  "raison": "556 pages : distributeurs de savon, raclettes de douche et accessoires (Blomus)"
+ },
+ {
+  "domaine": "decorasalledebain.fr",
+  "garde": true,
+  "niche": "meubles et sanitaires de salle de bain",
+  "vendeur": "ARSE BAÑOS 3000 SL, société espagnole",
+  "raison": "23 pages : marques de meubles et de sanitaires de salle de bain"
+ },
+ {
+  "domaine": "salledebain-online.com",
+  "garde": true,
+  "niche": "robinetterie de salle de bain",
+  "vendeur": "S.A.R.L DISTRIBAIN",
+  "raison": "504 pages : robinets mitigeurs et équipements de salle de bain"
+ },
+ {
+  "domaine": "olingedemaison.com",
+  "garde": true,
+  "niche": "linge de maison",
+  "vendeur": "O LINGE DE MAISON, revendeur de marques",
+  "raison": "992 produits : housses de couette, draps et linge de toilette (Blanc des Vosges)"
+ },
+ {
+  "domaine": "lesacbandouliere.fr",
+  "garde": true,
+  "niche": "sacs bandoulière en cuir",
+  "vendeur": "Thibaud Fourcade, annonceur en nom propre ; partie femme à laisser de côté",
+  "raison": "280 produits : sacoches et sacs bandoulière en cuir, pour homme et pour femme"
+ },
+ {
+  "domaine": "bebe2luxe.fr",
+  "garde": true,
+  "niche": "articles de puériculture",
+  "vendeur": "KANDK ; site illisible pour moi, jugé sur son nom",
+  "raison": "site illisible (HTTP 426), le nom annonce des articles pour bébé"
+ },
+ {
+  "domaine": "theo-bebe.fr",
+  "garde": true,
+  "niche": "mobilier bébé",
+  "vendeur": "MADEI CREATIONS PTE LTD, société de Singapour",
+  "raison": "140 pages : lits, commodes, box à langer et linge de lit pour bébé"
+ },
+ {
+  "domaine": "7amenfant.fr",
+  "garde": true,
+  "niche": "accessoires de poussette",
+  "vendeur": "7 A.M. Enfant, marque propre",
+  "raison": "216 produits : chancelières, moufles de poussette et sacs (Warmmuffs, Plushpod)"
+ },
+ {
+  "domaine": "revedenfant.eu",
+  "garde": true,
+  "niche": "jouets",
+  "vendeur": "SARL REVE D'ENFANT",
+  "raison": "889 pages : jouets d'éveil et décoration de chambre (Janod)"
+ },
+ {
+  "domaine": "lamaison.fr",
+  "garde": true,
+  "niche": "outillage",
+  "vendeur": "ZAACOM",
+  "raison": "562 pages : outillage à main, électroportatif, machines d'atelier"
+ },
+ {
+  "domaine": "maisonic.com",
+  "garde": true,
+  "niche": "motorisation de portail",
+  "vendeur": "ShopForward B.V., société néerlandaise",
+  "raison": "1 090 pages : moteurs de portail, de porte de garage, de volet et de store"
+ },
+ {
+  "domaine": "maisonjune.fr",
+  "garde": true,
+  "niche": "faire-part et invitations",
+  "vendeur": "Carteland SAS ; faire-part religieux à laisser de côté",
+  "raison": "795 produits : faire-part et invitations personnalisés"
+ },
+ {
+  "domaine": "kokmaison.com",
+  "garde": true,
+  "niche": "mobilier en rotin",
+  "vendeur": "KOK Distribution",
+  "raison": "278 pages : fauteuils, chaises et tables en rotin"
+ },
+ {
+  "domaine": "homemaison.com",
+  "garde": true,
+  "niche": "rideaux et déco",
+  "vendeur": "HOME MAISON",
+  "raison": "3 537 pages : rideaux, voilages, paniers et patères"
+ },
+ {
+  "domaine": "chienvert.com",
+  "garde": true,
+  "niche": "tissus au mètre",
+  "vendeur": "TGF",
+  "raison": "4 865 pages : tissus en coton et autres tissus"
+ },
+ {
+  "domaine": "vetementpro.com",
+  "garde": true,
+  "niche": "vêtements de travail",
+  "vendeur": "COMMERSENS SARL, revendeur de marques",
+  "raison": "2 877 pages : vêtements de travail (Lafont)"
+ },
+ {
+  "domaine": "vetementspropres.fr",
+  "garde": true,
+  "niche": "t-shirts et polos",
+  "vendeur": "ITeON sro, société tchèque ; partie femme à laisser de côté",
+  "raison": "172 pages : t-shirts, polos et chemises pour homme et pour femme"
+ },
+ {
+  "domaine": "hommeprive.com",
+  "garde": true,
+  "niche": "vêtements homme de marques",
+  "vendeur": "yannick seccia, annonceur en nom propre",
+  "raison": "151 pages : vêtements homme de marques (Hugo Boss, Ralph Lauren) et lots"
+ },
+ {
+  "domaine": "aluhome.fr",
+  "garde": true,
+  "niche": "pliages en aluminium",
+  "vendeur": "ALUHOME",
+  "raison": "477 pages : pliages et habillages en aluminium sur mesure à poser soi-même"
+ },
+ {
+  "domaine": "popsofa.com",
+  "garde": true,
+  "niche": "canapés",
+  "vendeur": "Lighthouse International B.V., société néerlandaise",
+  "raison": "250 produits : canapés d'angle et fauteuils en bouclette et velours côtelé"
+ },
+ {
+  "domaine": "laplanetedesenfants.com",
+  "garde": true,
+  "niche": "articles pour enfants",
+  "vendeur": "ARLIS ; site illisible pour moi, jugé sur son nom",
+  "raison": "site en 403, le nom annonce des articles pour enfants"
+ },
+ {
+  "domaine": "maisonsengler.fr",
+  "garde": true,
+  "niche": "panneaux muraux en bois",
+  "vendeur": "MAISON SENGLER SARL",
+  "raison": "58 pages : panneaux et lames de chêne sculpté, profils"
+ },
+ {
+  "domaine": "maisonsejour.com",
+  "garde": true,
+  "niche": "bougies parfumées",
+  "vendeur": "Maison Séjour",
+  "raison": "133 produits : bougies votives parfumées en forme de fleur"
+ },
+ {
+  "domaine": "decostock.fr",
+  "garde": true,
+  "niche": "fauteuils club",
+  "vendeur": "SARL DECOSTOCK",
+  "raison": "1 378 pages : fauteuils club et fauteuils industriels en cuir"
+ },
+ {
+  "domaine": "laboutiquedeshommes.com",
+  "garde": true,
+  "niche": "bijoux homme",
+  "vendeur": "KANL CONSULTING OÜ, société estonienne ; pièces en or à laisser de côté",
+  "raison": "753 produits : bagues en tungstène et en argent, bracelets en cuir, montres"
+ },
+ {
+  "domaine": "veobabys.com",
+  "garde": true,
+  "niche": "chauffe-biberons portables",
+  "vendeur": "EPM Studio SRLS, société italienne",
+  "raison": "28 produits : chauffe-biberon portable et ses adaptateurs"
+ },
+ {
+  "domaine": "babysense.fr",
+  "garde": true,
+  "niche": "babyphones",
+  "vendeur": "HISENSE LTD, marque Babysense",
+  "raison": "28 produits : babyphones vidéo et moniteurs de respiration"
+ },
+ {
+  "domaine": "mes-verrines.com",
+  "garde": true,
+  "niche": "verrines jetables",
+  "vendeur": "FIRPLAST ; site illisible pour moi, jugé sur son nom",
+  "raison": "page d'accueil vide, domaine et annonceur (plasturgiste) nomment les verrines"
+ },
+ {
+  "domaine": "bouteillegpl.fr",
+  "garde": true,
+  "niche": "bouteilles GPL rechargeables",
+  "vendeur": "AIR GPL",
+  "raison": "517 pages : bouteilles GPL rechargeables et kits de remplissage pour camping-car"
+ },
+ {
+  "domaine": "bouteilles-et-bocaux.com",
+  "garde": true,
+  "niche": "bouteilles et bocaux",
+  "vendeur": "Flaschenland GmbH, société allemande ; plan du site illisible, jugé sur l'accueil",
+  "raison": "l'accueil se dit grossiste en bouteilles, bocaux et accessoires"
+ },
+ {
+  "domaine": "flacons.fr",
+  "garde": true,
+  "niche": "flacons",
+  "vendeur": "SUNASAR AG ; plan du site illisible, jugé sur l'accueil",
+  "raison": "l'accueil vend des flacons en verre et en plastique"
+ },
+ {
+  "domaine": "boite-montre.com",
+  "garde": true,
+  "niche": "boîtes à montres",
+  "vendeur": "TB DIGITAL SRL, société roumaine",
+  "raison": "96 produits : boîtes et coffrets à montres en bois et en cuir"
+ },
+ {
+  "domaine": "verrebeldi.fr",
+  "garde": true,
+  "niche": "verres beldi",
+  "vendeur": "Dross Concept",
+  "raison": "203 pages : verres beldi et photophores"
+ },
+ {
+  "domaine": "topverres.com",
+  "garde": true,
+  "niche": "verres de rechange pour lunettes",
+  "vendeur": "OPTIMEGO SL, société espagnole",
+  "raison": "1 911 pages : verres et branches de rechange pour Ray-Ban et Oakley"
+ },
+ {
+  "domaine": "verre-insert.fr",
+  "garde": true,
+  "niche": "vitres d'insert de cheminée",
+  "vendeur": "SARL AVI - Appro Verre Insert ; plan du site illisible, jugé sur l'accueil",
+  "raison": "l'accueil vend des vitres d'insert et de poêle à bois"
+ },
+ {
+  "domaine": "spotbebe.fr",
+  "garde": true,
+  "niche": "tresses de lit bébé",
+  "vendeur": "Carline Deschamps, annonceuse en nom propre",
+  "raison": "703 produits : tresses de lit pour bébé"
+ },
+ {
+  "domaine": "cosy2road.fr",
+  "garde": true,
+  "niche": "accessoires de voiture",
+  "vendeur": "GC CARS",
+  "raison": "283 produits : plateaux de volant, supports de téléphone, chargeurs"
+ },
+ {
+  "domaine": "calicosy.com",
+  "garde": true,
+  "niche": "rangement",
+  "vendeur": "SOSMART SAS",
+  "raison": "1 553 pages : clips, corbeilles et racks de rangement"
+ },
+ {
+  "domaine": "bandanashop.it",
+  "garde": true,
+  "niche": "équipement équestre",
+  "vendeur": "Profar S.a.s., société italienne",
+  "raison": "982 produits : guêtres et protections pour chevaux"
+ },
+ {
+  "domaine": "climamarket.fr",
+  "garde": true,
+  "niche": "climatiseurs",
+  "vendeur": "CLIMAMARKET EUROPE SL, même boutique dans 5 pays ; plan du site illisible, jugé sur l'accueil",
+  "raison": "l'accueil vend des systèmes de climatisation"
+ },
+ {
+  "domaine": "horlogedesign.fr",
+  "garde": true,
+  "niche": "horloges murales",
+  "vendeur": "SL ECOM LLC, société américaine",
+  "raison": "504 produits : horloges murales et à poser"
+ },
+ {
+  "domaine": "basket4ballers.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "SAS BASKET4BALLERS",
+  "raison": "5 482 pages : grande surface du basket, maillots NBA et chaussures Nike et Jordan"
+ },
+ {
+  "domaine": "driftshop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "DRIFTSHOP",
+  "raison": "51 299 pages : grande surface des pièces de sport auto de marques"
+ },
+ {
+  "domaine": "bisquegolf.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Bisque Golf B.V.",
+  "raison": "6 839 pages : grande surface de vêtements de golf de marques"
+ },
+ {
+  "domaine": "sourcedessens.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Source des Sens",
+  "raison": "extraits de parfum : gate HALAL (parfums)"
+ },
+ {
+  "domaine": "aime.co",
+  "garde": false,
+  "niche": "",
+  "vendeur": "AIME INC.",
+  "raison": "compléments et cosmétiques : alimentaire et gate HALAL"
+ },
+ {
+  "domaine": "cabesto.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "CABESTO",
+  "raison": "grande surface du nautisme et de la pêche"
+ },
+ {
+  "domaine": "redbubble.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "RedBubble, Inc.",
+  "raison": "place de marché"
+ },
+ {
+  "domaine": "famiflora.be",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Famiflora",
+  "raison": "enseigne de jardineries en Belgique"
+ },
+ {
+  "domaine": "amiparis.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "AMI PARIS",
+  "raison": "marque de mode connue (AMI Paris)"
+ },
+ {
+  "domaine": "leslipfrancais.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "LE SLIP FRANCAIS",
+  "raison": "marque connue (Le Slip Français)"
+ },
+ {
+  "domaine": "balsamhill.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Balsam Hill, LLC",
+  "raison": "sapins de Noël artificiels : gate HALAL (Noël)"
+ },
+ {
+  "domaine": "k4g.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "K4G LTD",
+  "raison": "place de marché de clés de jeux numériques, pas un objet"
+ },
+ {
+  "domaine": "mon-sac-bandouliere.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "KRAKEN SHOPS",
+  "raison": "708 pages : surtout des sacs en macramé pour femme, gate HALAL (maroquinerie femme)"
+ },
+ {
+  "domaine": "maman-bebeshop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Charline Djiende Ndjiende",
+  "raison": "capes d'allaitement portées par la mère, gate HALAL"
+ },
+ {
+  "domaine": "maisonsolfin.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "B Solfin",
+  "raison": "pulls pour femme, gate HALAL (mode femme)"
+ },
+ {
+  "domaine": "lesbabys.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "ShopForward B.V.",
+  "raison": "boutique Shopify fermée (HTTP 402)"
+ }
+]
