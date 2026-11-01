@@ -107,9 +107,10 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
 
 
 # Test de Raji, 2026-10-31 : deux Chrome ensemble, soit deux fois le rythme, 28 min sans aucun refus de Google.
-# Raji, 2026-11-01 : quatre Chrome à l'essai (« si ça marche pas, tu repasses »). Chacun garde ses 15 s entre deux appels,
-# les départs s'étalent sur ces 15 s : à quatre, Google voit un appel toutes les 3,75 s. Au premier frein, la passe repasse à deux.
-CHROMES = 4
+# Raji, 2026-11-01 : quatre Chrome à l'essai (« si ça marche pas, tu repasses »), sans aucun frein pendant toute la passe 14 ;
+# le soir même, six Chrome. Chacun garde ses 15 s entre deux appels, les départs s'étalent sur ces 15 s : à six, Google voit
+# un appel toutes les 2,5 s. Au premier frein, la passe repasse à deux.
+CHROMES = 6
 CHROMES_APRES_FREIN = 2
 ECART_CHROME = 15  # secondes entre deux appels d'un même Chrome (ECART_MS de transparency.mjs)
 

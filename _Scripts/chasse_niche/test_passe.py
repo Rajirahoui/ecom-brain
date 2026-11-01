@@ -547,6 +547,19 @@ def test_client_paralleles_quatre_chrome():
     check("quatre Chrome : un départ toutes les 3,75 s", pauses == [3.75] * 3, pauses)
 
 
+def test_client_paralleles_six_chrome():
+    # Raji, 2026-11-01 au soir : six Chrome, un départ toutes les 2,5 s.
+    print("six Chrome ensemble")
+    lots, pauses = [], []
+    def faux(sous_commande, part):
+        lots.append(list(part))
+        return [{"mot": m} for m in part]
+    ps.client_paralleles("suggestions", list("abcdefghijkl"), chromes=6, client=faux, pause=pauses.append)
+    check("six Chrome : le lot est coupé en six parts", len(lots) == 6 and sorted(sum(lots, [])) == list("abcdefghijkl"), lots)
+    check("six Chrome : un départ toutes les 2,5 s", pauses == [2.5] * 5, pauses)
+    check("six Chrome par défaut", ps.CHROMES == 6, ps.CHROMES)
+
+
 def test_client_paralleles_lit_chromes_a_l_appel():
     print("le nombre de Chrome se lit à chaque lot")
     lots = []
@@ -780,6 +793,7 @@ def main():
     test_client_node()
     test_client_paralleles()
     test_client_paralleles_quatre_chrome()
+    test_client_paralleles_six_chrome()
     test_client_paralleles_lit_chromes_a_l_appel()
     test_cli_frein_repasse_a_deux_chrome()
     test_cli_deux_chrome()
