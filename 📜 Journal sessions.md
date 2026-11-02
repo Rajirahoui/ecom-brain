@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 23 livrée (9 sites), passe 24 lancée
+
+**Contexte.** Passe 23 sur 267 mots d'équipement (mobilité, piscine et sauna, animaux, apiculture, machines d'atelier, maison connectée, ventilation) en six langues, lancée le 02-11 à 23:13.
+
+**Fait.**
+- 1 480 domaines triés en trois morceaux (cinq sous-agents) pendant le chargement des plans du site : 519 écartés, surtout des poseurs et dépanneurs locaux (portes de garage, volets roulants, monte-escaliers, chatières), 961 contrôlés en 26 minutes. Aucun des 961 n'a d'annonce valide en France, et aucun n'est en .fr : le rendement des domaines triés tombe depuis la passe 18 (13, 11, 1, 5, 6, puis 0).
+- 17 candidats neufs jugés : 9 gardés (barnums pliants, aides à l'autonomie, soudage, coupons de tissu, flexibles de turbo, sport automobile, baskets en édition limitée, électrodes de défibrillateurs, panneaux de bois massif), 8 écartés (marque connue, magasins multi-familles, alimentaire, compléments, BD numériques). Commit c178c45, page ouverte dans le Chrome de Raji. 1 235 sites rendus au total.
+
+**Prochaine étape.** Passe 24 lancée à 00:40 sur 328 mots de maison et jardin (poêles, barbecues, mobilier et abris de jardin, culture, clôtures, nuisibles, entrée, étagères, plantes artificielles) en cinq langues.
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 22 livrée (14 sites), passe 23 lancée
 
 **Contexte.** Passe 22 sur 313 mots d'équipement (solaire, éclairage, outillage, nettoyage, salle de bain, jardin, vélos) en six langues, lancée à 21:35.
