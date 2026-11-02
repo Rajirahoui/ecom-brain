@@ -1,12 +1,16 @@
 {%- comment -%}
-  Formule 1 peluche ou 1 + 1 (22/10). Le 1 + 1 ajoute deux lignes au panier : le produit de la fiche
-  et le 2e animal choisi parmi les fiches soeurs (même animal par défaut). Les 5 € viennent de la
-  remise automatique « 1 + 1 : 5 € de moins sur le 2e », pas d'une variante : la carte ne promet que ce que le panier applique.
+  Formule 1 peluche, 1 + 1 (22/10) ou 1 + 1 + 1 (02/11). Chaque formule multiple ajoute ses lignes au
+  panier : le produit de la fiche, puis les animaux choisis parmi les fiches soeurs (même animal par
+  défaut). Les remises viennent de deux règles automatiques, pas d'une variante : « 1 + 1 : 5 € de
+  moins sur le 2e » (achat 1, le 2e à -5 €) et « 1 + 1 + 1 : 15 € de moins sur le trio » (achat 2, le
+  3e à -15 €, 1 usage par commande). Les deux ne se combinent pas, Shopify garde la meilleure : -5 € à
+  deux articles, -15 € à trois. Mesuré au panier réel le 02/11, 74,70 € devient 59,70 €.
+  La carte ne promet que ce que le panier applique : les 15 € s'annoncent sur le trio entier, pas
+  ligne par ligne, et le plancher de 19,90 € du périmètre garantit qu'ils tombent en entier.
   Paramètres : produit, variante, formulaire.
 {%- endcomment -%}
 {%- liquid
   assign m = produit.metafields.cal
-  assign soeurs = m.fratrie.value
   assign article = 'peluche'
   if produit.type == 'Doudou'
     assign article = 'doudou'
@@ -17,6 +21,8 @@
   if produit.tags contains 'format:perso'
     assign produit_brode = true
   endif
+  assign titre2 = 'Votre 2e ' | append: article
+  assign titre3 = 'Votre 3e ' | append: article
   for c in produit.collections
     if c.handle == 'doudou' or c.handle == 'peluche'
       assign remise = true
@@ -49,35 +55,26 @@
       <span class="clf-t"><strong>1 + 1</strong><span data-clf="duo">{{ m.pastille | default: 'Le même' | escape }} + {{ m.pastille | default: 'le même' | escape }}, des jumeaux</span></span>
       <span class="clf-p"><strong data-clf="total"></strong><span data-clf="p2"></span></span>
     </label>
-    <div class="clf-l2" hidden>
-      <p id="clf-titre-{{ formulaire }}">Votre 2e {{ article }}</p>
-      <div class="clf-rang" role="radiogroup" aria-labelledby="clf-titre-{{ formulaire }}">
-        {%- for s in soeurs -%}
-          {%- assign sv = s.selected_or_first_available_variant -%}
-          {%- if sv.available -%}
-            {%- assign meme = false -%}{%- if s.id == produit.id -%}{%- assign meme = true -%}{%- endif -%}
-            <button type="button" class="clf-a" role="radio" aria-checked="{{ meme }}" data-id="{{ sv.id }}" data-prix="{{ sv.price }}" data-nom="{{ s.metafields.cal.pastille | default: s.title | escape }}" data-img="{{ s.featured_image | image_url: width: 112, height: 112, crop: 'center' }}"{% if meme %} data-meme{% endif %}>
-              <span class="clf-ai">{%- if s.featured_image -%}{{ s.featured_image | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}</span>
-              <span>{{ s.metafields.cal.pastille | default: s.title | escape }}</span>
-              {%- if meme -%}<em>même</em>{%- endif -%}
-            </button>
-          {%- endif -%}
-        {%- else -%}
-          {%- comment -%} Sans fiches soeurs : le 2e se choisit parmi les variantes de la fiche (imprimés, coloris, tailles). {%- endcomment -%}
-          {%- for x in produit.variants -%}
-            {%- if x.available -%}
-              {%- assign meme = false -%}{%- if x.id == variante.id -%}{%- assign meme = true -%}{%- endif -%}
-              {%- assign img = x.featured_image | default: produit.featured_image -%}
-              {%- assign nom = x.title -%}{%- if produit.variants.size == 1 -%}{%- assign nom = 'le même' -%}{%- endif -%}
-              <button type="button" class="clf-a" role="radio" aria-checked="{{ meme }}" data-id="{{ x.id }}" data-prix="{{ x.price }}" data-nom="{{ nom | escape }}" data-img="{{ img | image_url: width: 112, height: 112, crop: 'center' }}"{% if meme %} data-meme{% endif %}>
-                <span class="clf-ai">{%- if img -%}{{ img | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}</span>
-                <span>{{ nom | capitalize | escape }}</span>
-                {%- if meme and produit.variants.size > 1 -%}<em>même</em>{%- endif -%}
-              </button>
-            {%- endif -%}
-          {%- endfor -%}
-        {%- endfor -%}
-      </div>
+    <div class="clf-l2" data-clf-l2="2" hidden>
+      {%- render 'cl-formule-rang', produit: produit, variante: variante, rang: 'duo', formulaire: formulaire, titre: titre2 -%}
+    </div>
+  </div>
+  <div class="clf-c clf-cc">
+    <span class="clf-tag">15 € DE MOINS SUR LE TRIO</span>
+    <label class="clf-l1">
+      <input type="radio" class="visually-hidden" name="clf-{{ formulaire }}" value="3">
+      <span class="clf-r" aria-hidden="true"></span>
+      <span class="clf-v trois">
+        {%- if produit.featured_image -%}{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 42, height: 42, loading: 'lazy', alt: '' }}{%- endif -%}
+        <img data-clf="v3a" src="{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' }}" width="42" height="42" loading="lazy" alt="">
+        <img data-clf="v3b" src="{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' }}" width="42" height="42" loading="lazy" alt="">
+      </span>
+      <span class="clf-t"><strong>1 + 1 + 1</strong><span data-clf="trio">{{ m.pastille | default: 'Le même' | escape }} + {{ m.pastille | default: 'le même' | escape }} + {{ m.pastille | default: 'le même' | escape }}, des triplés</span></span>
+      <span class="clf-p"><strong data-clf="total3"></strong><span data-clf="p3">15 € de moins</span></span>
+    </label>
+    <div class="clf-l2" data-clf-l2="3" hidden>
+      {%- render 'cl-formule-rang', produit: produit, variante: variante, rang: 't2', formulaire: formulaire, titre: titre2 -%}
+      {%- render 'cl-formule-rang', produit: produit, variante: variante, rang: 't3', formulaire: formulaire, titre: titre3 -%}
     </div>
   </div>
 </fieldset>
@@ -98,6 +95,10 @@
   .clf-v.deux{position:relative;width:66px;background:transparent;overflow:visible}
   .clf-v.deux img{position:absolute;top:0;left:0;width:46px;height:46px;border-radius:12px;border:2px solid #fff;background:#EAF3FA;box-shadow:0 4px 10px rgba(39,52,68,.12)}
   .clf-v.deux img+img{left:18px;top:6px}
+  .clf-v.trois{position:relative;width:80px;background:transparent;overflow:visible}
+  .clf-v.trois img{position:absolute;top:0;left:0;width:42px;height:42px;border-radius:11px;border:2px solid #fff;background:#EAF3FA;box-shadow:0 4px 10px rgba(39,52,68,.12)}
+  .clf-v.trois img+img{left:17px;top:5px}
+  .clf-v.trois img+img+img{left:34px;top:10px}
   .clf-t{flex:1;display:flex;flex-direction:column;line-height:1.3;min-width:0}
   .clf-t strong{font-size:16px}
   .clf-t span{font-size:13px;opacity:.8}
@@ -108,6 +109,7 @@
   .clf-l2{margin-top:14px;padding-top:12px;border-top:1px dashed #C9D6E2;display:flex;flex-direction:column;gap:8px;min-width:0}
   .clf-l2[hidden]{display:none}
   .clf-l2 p{margin:0;font-size:13.5px;font-weight:800}
+  .clf-l2 .clf-rang+p{margin-top:6px}
   .clf-rang{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:4px 14px;scroll-snap-type:x proximity}
   .clf-rang::-webkit-scrollbar{display:none}
   .clf-a{flex:none;scroll-snap-align:start;position:relative;width:64px;min-height:44px;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;padding:0;font:inherit;font-size:12px;color:#273444;cursor:pointer}
@@ -127,67 +129,92 @@
     if (!form) return;
     var prixVariantes = JSON.parse(bloc.querySelector('[data-clf-prix]').textContent);
     var cartes = bloc.querySelectorAll('.clf-c'), radios = bloc.querySelectorAll('input[type="radio"]');
-    var ligne2 = bloc.querySelector('.clf-l2'), choix = bloc.querySelectorAll('.clf-a');
     var champId = form.querySelector('[data-cl="variante-id"]'), champQte = form.querySelector('[data-cl="quantite"]');
     var compteur = champQte ? champQte.parentNode : null;
     /* Le compteur porte display:flex en ligne : l'attribut hidden ne le masque pas, et vider display le casse. */
     var affichageCompteur = compteur ? compteur.style.display : '';
     var bouton = form.querySelector('[data-cl="ajouter"]'), prixHaut = document.querySelector('[data-cl="prix"]');
     var euros = function (c) { return (c / 100).toFixed(2).replace('.', ',') + ' €'; };
-    var second = bloc.querySelector('.clf-a[aria-checked="true"]') || choix[0] || null;
-    var extra = [];
+    /* Une pastille cochée par rangée : 'duo' pour le 1 + 1, 't2' et 't3' pour le trio. */
+    var choisi = {}, extra = [];
 
     function mode() { return bloc.querySelector('input[type="radio"]:checked').value; }
+    function p1() { return prixVariantes[champId.value] || 0; }
+    /* Rangée vide (fiche sans soeur ni variante) : l'article en plus est la variante de la fiche. */
+    function prix(rang) { return choisi[rang] ? +choisi[rang].dataset.prix : p1(); }
+    function ident(rang) { return choisi[rang] ? choisi[rang].dataset.id : champId.value; }
+    function nom(rang) { return choisi[rang] ? choisi[rang].dataset.nom : 'le même'; }
+    function jumeau(rang) { return !choisi[rang] || choisi[rang].hasAttribute('data-meme'); }
+    function texte(cle, valeur) { var e = bloc.querySelector('[data-clf="' + cle + '"]'); if (e) e.textContent = valeur; }
+    function image(cle, src) { var e = bloc.querySelector('[data-clf="' + cle + '"]'); if (e && src) e.src = src; }
 
-    function afficher() {
-      var p1 = prixVariantes[champId.value] || 0;
-      var p2 = second ? Math.max(0, +second.dataset.prix - 500) : p1 - 500;
-      bloc.querySelector('[data-clf="p1"]').textContent = euros(p1);
-      bloc.querySelector('[data-clf="total"]').textContent = euros(p1 + p2);
-      bloc.querySelector('[data-clf="p2"]').textContent = 'le 2e à ' + euros(p2);
-      if (second) {
-        /* Sans pastille, « moi » est la variante choisie sur la fiche (imprimé, coloris), pas le titre entier. */
-        var lib = document.querySelector('[data-cl-option-libelle]');
-        var moi = !bloc.hasAttribute('data-moi-fixe') && lib ? lib.textContent.trim() : bloc.dataset.moi;
-        bloc.querySelector('[data-clf="duo"]').textContent = moi + ' + ' + second.dataset.nom + (second.hasAttribute('data-meme') ? ', des jumeaux' : '');
-        bloc.querySelector('[data-clf="v2"]').src = second.dataset.img;
-      }
-      var double = mode() === '2';
-      if (prixHaut) prixHaut.textContent = euros(double ? p1 + p2 : p1);
-      if (bouton && !bouton.disabled) bouton.textContent = double ? 'Ajouter les 2 au panier' : 'Ajouter au panier';
+    function moi() {
+      /* Sans pastille, « moi » est la variante choisie sur la fiche (imprimé, coloris), pas le titre entier. */
+      var lib = document.querySelector('[data-cl-option-libelle]');
+      return !bloc.hasAttribute('data-moi-fixe') && lib ? lib.textContent.trim() : bloc.dataset.moi;
     }
 
-    /* Le formulaire envoie items[0] et items[1] en 1 + 1 : le script du panier poste le formulaire tel quel. */
+    /* Les 5 € de la règle « 1 + 1 » tombent sur le 2e ; les 15 € de la règle « 1 + 1 + 1 » sur le trio entier. */
+    function totalDuo() { return p1() + Math.max(0, prix('duo') - 500); }
+    function totalTrio() { return Math.max(0, p1() + prix('t2') + prix('t3') - 1500); }
+
+    function rangee(rang) {
+      var r = bloc.querySelector('[data-clf-rang="' + rang + '"]');
+      if (!r) return;
+      var pastilles = r.querySelectorAll('.clf-a');
+      choisi[rang] = r.querySelector('.clf-a[aria-checked="true"]') || pastilles[0] || null;
+      pastilles.forEach(function (b) {
+        b.addEventListener('click', function () {
+          pastilles.forEach(function (x) { x.setAttribute('aria-checked', x === b ? 'true' : 'false'); });
+          choisi[rang] = b;
+          brancher();
+        });
+      });
+    }
+
+    function afficher() {
+      var p2 = Math.max(0, prix('duo') - 500);
+      texte('p1', euros(p1()));
+      texte('total', euros(p1() + p2));
+      texte('p2', 'le 2e à ' + euros(p2));
+      texte('duo', moi() + ' + ' + nom('duo') + (jumeau('duo') ? ', des jumeaux' : ''));
+      image('v2', choisi.duo ? choisi.duo.dataset.img : null);
+      texte('total3', euros(totalTrio()));
+      texte('trio', moi() + ' + ' + nom('t2') + ' + ' + nom('t3') + (jumeau('t2') && jumeau('t3') ? ', des triplés' : ''));
+      image('v3a', choisi.t2 ? choisi.t2.dataset.img : null);
+      image('v3b', choisi.t3 ? choisi.t3.dataset.img : null);
+      var m = mode();
+      if (prixHaut) prixHaut.textContent = euros(m === '3' ? totalTrio() : m === '2' ? totalDuo() : p1());
+      if (bouton && !bouton.disabled) bouton.textContent = m === '1' ? 'Ajouter au panier' : 'Ajouter les ' + m + ' au panier';
+    }
+
+    /* Le formulaire envoie items[0] à items[2] dès qu'on quitte la formule simple : le script du panier le poste tel quel. */
     function brancher() {
-      var double = mode() === '2';
-      cartes.forEach(function (c, i) { c.toggleAttribute('data-on', double ? i === 1 : i === 0); });
-      ligne2.hidden = !double;
+      var m = mode(), suite = m === '3' ? ['t2', 't3'] : m === '2' ? ['duo'] : [];
+      cartes.forEach(function (c, i) { c.toggleAttribute('data-on', i === +m - 1); });
+      bloc.querySelectorAll('[data-clf-l2]').forEach(function (l) { l.hidden = l.dataset.clfL2 !== m; });
       extra.forEach(function (e) { e.remove(); });
       extra = [];
-      if (double) {
+      if (suite.length) {
         champId.name = 'items[0][id]';
         if (champQte) { champQte.value = 1; champQte.name = 'items[0][quantity]'; }
-        /* Sans fiches soeurs, le 2e est la même variante : des jumeaux. */
-        [['items[1][id]', second ? second.dataset.id : champId.value], ['items[1][quantity]', '1']].forEach(function (kv) {
-          var e = document.createElement('input'); e.type = 'hidden'; e.name = kv[0]; e.value = kv[1];
-          form.appendChild(e); extra.push(e);
+        /* Sans fiches soeurs, les suivants sont la même variante : des jumeaux, des triplés. */
+        suite.forEach(function (rang, i) {
+          [['items[' + (i + 1) + '][id]', ident(rang)], ['items[' + (i + 1) + '][quantity]', '1']].forEach(function (kv) {
+            var e = document.createElement('input'); e.type = 'hidden'; e.name = kv[0]; e.value = kv[1];
+            form.appendChild(e); extra.push(e);
+          });
         });
       } else {
         champId.name = 'id';
         if (champQte) champQte.name = 'quantity';
       }
-      if (compteur) compteur.style.display = double ? 'none' : affichageCompteur;
+      if (compteur) compteur.style.display = m === '1' ? affichageCompteur : 'none';
       afficher();
     }
 
+    ['duo', 't2', 't3'].forEach(rangee);
     radios.forEach(function (r) { r.addEventListener('change', brancher); });
-    choix.forEach(function (b) {
-      b.addEventListener('click', function () {
-        choix.forEach(function (x) { x.setAttribute('aria-checked', x === b ? 'true' : 'false'); });
-        second = b;
-        brancher();
-      });
-    });
     /* Le script de la fiche réécrit prix et bouton au changement de variante : on repasse après lui. */
     form.addEventListener('change', function () { setTimeout(afficher, 0); });
     document.addEventListener('change', function (e) { if (e.target.closest('[data-cl-option]')) setTimeout(afficher, 0); });

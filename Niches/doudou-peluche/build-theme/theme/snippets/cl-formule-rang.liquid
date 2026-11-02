@@ -1,0 +1,54 @@
+{%- comment -%}
+  Une rangée de pastilles du bloc Formule (cl-formule.liquid) : le 2e animal du 1 + 1, puis le 2e
+  et le 3e du 1 + 1 + 1. Rendue trois fois, un nom de rangée par appel (data-clf-rang), pour ne
+  pas tripler le même for dans la carte.
+
+  Les pastilles ne proposent QUE des articles que la remise couvre : une sœur hors des collections
+  doudou et peluche, ou un doudou brodé (le 2e partirait sans prénom), ferait promettre une remise
+  que le panier n'applique pas. Sans fiche sœur, le 2e se choisit parmi les variantes de la fiche.
+
+  Paramètres : produit, variante, rang ('duo', 't2', 't3'), formulaire, titre, article.
+{%- endcomment -%}
+{%- liquid
+  assign soeurs = produit.metafields.cal.fratrie.value
+  assign id_titre = 'clf-' | append: rang | append: '-' | append: formulaire
+-%}
+<p id="{{ id_titre }}">{{ titre }}</p>
+<div class="clf-rang" data-clf-rang="{{ rang }}" role="radiogroup" aria-labelledby="{{ id_titre }}">
+  {%- for s in soeurs -%}
+    {%- liquid
+      assign sv = s.selected_or_first_available_variant
+      assign couverte = false
+      for c in s.collections
+        if c.handle == 'doudou' or c.handle == 'peluche'
+          assign couverte = true
+          break
+        endif
+      endfor
+      if s.tags contains 'format:perso'
+        assign couverte = false
+      endif
+    -%}
+    {%- if sv.available and couverte -%}
+      {%- assign meme = false -%}{%- if s.id == produit.id -%}{%- assign meme = true -%}{%- endif -%}
+      <button type="button" class="clf-a" role="radio" aria-checked="{{ meme }}" data-id="{{ sv.id }}" data-prix="{{ sv.price }}" data-nom="{{ s.metafields.cal.pastille | default: s.title | escape }}" data-img="{{ s.featured_image | image_url: width: 112, height: 112, crop: 'center' }}"{% if meme %} data-meme{% endif %}>
+        <span class="clf-ai">{%- if s.featured_image -%}{{ s.featured_image | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}</span>
+        <span>{{ s.metafields.cal.pastille | default: s.title | escape }}</span>
+        {%- if meme -%}<em>même</em>{%- endif -%}
+      </button>
+    {%- endif -%}
+  {%- else -%}
+    {%- for x in produit.variants -%}
+      {%- if x.available -%}
+        {%- assign meme = false -%}{%- if x.id == variante.id -%}{%- assign meme = true -%}{%- endif -%}
+        {%- assign img = x.featured_image | default: produit.featured_image -%}
+        {%- assign nom = x.title -%}{%- if produit.variants.size == 1 -%}{%- assign nom = 'le même' -%}{%- endif -%}
+        <button type="button" class="clf-a" role="radio" aria-checked="{{ meme }}" data-id="{{ x.id }}" data-prix="{{ x.price }}" data-nom="{{ nom | escape }}" data-img="{{ img | image_url: width: 112, height: 112, crop: 'center' }}"{% if meme %} data-meme{% endif %}>
+          <span class="clf-ai">{%- if img -%}{{ img | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}</span>
+          <span>{{ nom | capitalize | escape }}</span>
+          {%- if meme and produit.variants.size > 1 -%}<em>même</em>{%- endif -%}
+        </button>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+</div>

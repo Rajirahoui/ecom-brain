@@ -279,6 +279,18 @@ def test_carte_trio_du_mega_menu_jamais_dans_une_colonne_trop_etroite():
     assert "link.links.size >= 6" in mega and "grid-column: 1 / span 2" in mega
 
 
+def test_formule_trio_ne_promet_que_ce_que_la_remise_applique():
+    """02/11 : la carte 1 + 1 + 1 est adossée à la règle auto « 15 € de moins sur le trio », mesurée au
+    panier réel (74,70 devient 59,70, y compris en triplés fusionnés en une ligne). Les 15 € s'annoncent
+    sur le trio entier, et les pastilles ne proposent que des articles couverts par la remise."""
+    f = (THEME / "snippets/cl-formule.liquid").read_text()
+    assert 'value="3"' in f and "15 € DE MOINS SUR LE TRIO" in f
+    assert "prix('t2') + prix('t3') - 1500" in f, "le total du trio doit retirer les 15 € de la règle"
+    assert f.count("render 'cl-formule-rang'") == 3, "une rangée pour le duo, deux pour le trio"
+    rang = (THEME / "snippets/cl-formule-rang.liquid").read_text()
+    assert "c.handle == 'doudou' or c.handle == 'peluche'" in rang, "périmètre de la remise"
+    assert "s.tags contains 'format:perso'" in rang, "un 2e brodé partirait sans prénom"
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
