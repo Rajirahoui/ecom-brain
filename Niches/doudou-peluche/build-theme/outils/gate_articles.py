@@ -476,7 +476,14 @@ def main():
     refus_par_handle, liens = {}, {}
     for fiche in manifeste["articles"]:
         handle = fiche["handle"]
-        html = (ICI / "articles" / f"{handle}.html").read_text()
+        chemin = ICI / "articles" / f"{handle}.html"
+        if not chemin.exists():
+            # Un corps absent est un refus, pas une exception : sinon le gate s'arrete
+            # au premier manquant et ne dit rien des autres articles.
+            refus_par_handle[handle] = [f"corps absent : {chemin.name}"]
+            liens[handle] = set()
+            continue
+        html = chemin.read_text()
         forme = fiche.get("format", "long")
         refus = []
         controler_corps(html, refus, forme)

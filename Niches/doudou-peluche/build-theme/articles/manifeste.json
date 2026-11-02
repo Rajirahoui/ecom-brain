@@ -107,6 +107,168 @@
    "produit_encart": "couverture-doudou-elephant-taupe",
    "collection": "doudou-plat",
    "format": "long"
+  },
+  {
+   "handle": "regression-sommeil-bebe",
+   "titre": "La régression du sommeil, mois par mois",
+   "format": "court",
+   "tags": [
+    "repères",
+    "régression",
+    "sommeil"
+   ],
+   "title_tag": "Régression du sommeil de bébé, mois par mois | Calinuage",
+   "description_tag": "Les nuits se cassent d'un coup vers quatre mois, puis encore plus tard. Ce qui se passe vraiment, combien de temps ça dure, et ce qui aide le soir.",
+   "resume": "Les nuits se cassent d'un coup, puis repartent. Ce qui change dans le sommeil à chaque étape, combien de temps ça dure, et ce qui aide à traverser.",
+   "image": "une-regression-sommeil-bebe.png",
+   "alt": "Bébé endormi dans son lit à barreaux, vu à travers les montants",
+   "produit_encart": "doudou-plat-lapin-blanc-uni",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-06T08:00:00Z"
+  },
+  {
+   "handle": "sommeil-bebe-4-mois",
+   "titre": "Le sommeil de bébé à 4 mois",
+   "format": "court",
+   "tags": [
+    "4 mois",
+    "régression",
+    "sommeil"
+   ],
+   "title_tag": "Le sommeil de bébé à 4 mois : ce qui change | Calinuage",
+   "description_tag": "Quatre mois, c'est le mois où le sommeil se réorganise et où les nuits se cassent. Ce qui change dans sa tête, et comment traverser la période.",
+   "resume": "Quatre mois, c'est le mois où le sommeil se réorganise et où les nuits se cassent. Ce qui change vraiment, et comment traverser cette période.",
+   "image": "une-sommeil-bebe-4-mois.png",
+   "alt": "Doudou lapin blanc tout doux posé contre un coussin gris",
+   "produit_encart": "doudou-plat-lapin-petites-fleurs",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-10T08:00:00Z"
+  },
+  {
+   "handle": "dette-de-sommeil-bebe",
+   "titre": "La dette de sommeil chez le bébé",
+   "format": "court",
+   "tags": [
+    "dette",
+    "fatigue",
+    "sommeil"
+   ],
+   "title_tag": "La dette de sommeil chez le bébé : les signes | Calinuage",
+   "description_tag": "Un bébé trop fatigué ne s'endort pas mieux, il s'endort moins bien. Comment repérer la dette, d'où elle vient, et comment la rattraper sans forcer.",
+   "resume": "Un bébé trop fatigué ne s'endort pas mieux, il s'endort moins bien. Comment repérer la dette, d'où elle vient, et comment la rattraper en douceur.",
+   "image": "une-dette-de-sommeil-bebe.png",
+   "alt": "Lit en bois avec une couverture et une figurine en bois, chambre calme",
+   "produit_encart": "doudou-plat-lapin-arc-en-ciel-gris",
+   "collection": "doudou",
+   "publier_le": "2026-11-12T08:00:00Z"
+  },
+  {
+   "handle": "idee-cadeau-naissance",
+   "titre": "Idées de cadeau de naissance qui servent vraiment",
+   "format": "court",
+   "tags": [
+    "cadeau",
+    "naissance",
+    "sélection"
+   ],
+   "title_tag": "Idée cadeau de naissance : ce qui sert vraiment | Calinuage",
+   "description_tag": "Le cadeau de naissance utile est celui qui sert encore à six mois. Les familles d'idées, ce qui fait doublon, et comment choisir selon le lien.",
+   "resume": "Le cadeau de naissance utile est celui qui sert encore six mois plus tard. Les familles d'idées, ce qui fait doublon, et comment choisir sans risque.",
+   "image": "une-idee-cadeau-naissance.png",
+   "alt": "Ours en crochet et chaussons de naissance posés sur un tabouret en bois",
+   "produit_encart": "trio-naissance-peluche-doudou-plat-lange",
+   "collection": "cadeau-naissance",
+   "publier_le": "2026-11-13T08:00:00Z"
+  },
+  {
+   "handle": "doudou-perdu-que-faire",
+   "titre": "Doudou perdu : la marche à suivre",
+   "format": "court",
+   "tags": [
+    "doudou perdu",
+    "second doudou",
+    "urgence"
+   ],
+   "title_tag": "Doudou perdu : la marche à suivre ce soir | Calinuage",
+   "description_tag": "Le doudou a disparu et la nuit approche. Les démarches qui retrouvent vraiment un doudou, quoi faire dans l'intervalle, et comment éviter la suite.",
+   "resume": "Le doudou a disparu et la nuit approche. Les démarches qui en retrouvent un, quoi faire le soir même, et comment ne plus jamais revivre la scène.",
+   "image": "une-doudou-perdu-que-faire.png",
+   "alt": "Doudou lapin beige un peu usé, appuyé contre l'encadrement d'une fenêtre",
+   "produit_encart": "doudou-plat-lapin-oursons-calins",
+   "collection": "doudou",
+   "publier_le": "2026-11-14T08:00:00Z"
+  },
+  {
+   "handle": "lange-doudou-bebe",
+   "titre": "Le lange doudou : à quoi il sert vraiment",
+   "format": "court",
+   "tags": [
+    "lange",
+    "matières",
+    "mousseline"
+   ],
+   "title_tag": "Le lange doudou pour bébé : à quoi il sert | Calinuage",
+   "description_tag": "Le lange sert de doudou avant même d'être choisi comme tel. Pourquoi il marche si bien, comment l'entretenir, et quelle taille prendre au départ.",
+   "resume": "Le lange devient doudou avant même d'être choisi comme tel. Pourquoi il marche si bien, comment l'entretenir, et quelle taille prendre au départ.",
+   "image": "une-lange-doudou-bebe.png",
+   "alt": "Langes en mousseline imprimés d'animaux, pliés les uns sur les autres",
+   "produit_encart": "lange-bebe-mousseline-oursons",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-15T08:00:00Z"
+  },
+  {
+   "handle": "doudou-gaze-de-coton",
+   "titre": "Le doudou en gaze de coton",
+   "format": "court",
+   "tags": [
+    "entretien",
+    "gaze de coton",
+    "matières"
+   ],
+   "title_tag": "Le doudou en gaze de coton : ce qu'il vaut | Calinuage",
+   "description_tag": "La gaze de coton sèche vite et s'adoucit au lavage. Ce que la matière change vraiment à l'usage, ses limites, et comment la laver sans l'abîmer.",
+   "resume": "La gaze de coton sèche vite et s'adoucit à chaque lavage. Ce que la matière change à l'usage, ses limites réelles, et comment la laver sans l'abîmer.",
+   "image": "une-doudou-gaze-de-coton.png",
+   "alt": "Gros plan d'une gaze de coton crème, dans ses plis froissés",
+   "produit_encart": "doudou-plat-lapin-leopard",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-16T08:00:00Z"
+  },
+  {
+   "handle": "couverture-doudou-bebe",
+   "titre": "La couverture doudou : format, usage, entretien",
+   "format": "court",
+   "tags": [
+    "couverture",
+    "format",
+    "matières"
+   ],
+   "title_tag": "La couverture doudou pour bébé : format et usage | Calinuage",
+   "description_tag": "Entre le doudou plat et la vraie couverture, il y a la couverture doudou. Le format qui marche, ce qu'on en fait, et comment bien l'entretenir.",
+   "resume": "Entre le doudou plat et la vraie couverture, il y a la couverture doudou. Le format qui marche, ce qu'on en fait, et comment la garder longtemps.",
+   "image": "une-couverture-doudou-bebe.png",
+   "alt": "Couverture tricotée posée à plat avec un bonnet, des chaussons et un petit ours",
+   "produit_encart": "couverture-doudou-agneau-blanc",
+   "collection": "doudou",
+   "publier_le": "2026-11-17T08:00:00Z"
+  },
+  {
+   "handle": "a-quel-age-donner-un-doudou",
+   "titre": "À quel âge donner un doudou à son bébé ?",
+   "format": "court",
+   "tags": [
+    "premier doudou",
+    "repères",
+    "âge"
+   ],
+   "title_tag": "À quel âge donner un doudou à son bébé | Calinuage",
+   "description_tag": "Le doudou n'a pas d'âge officiel, mais il a un moment où il prend. Quand le proposer, comment savoir qu'il a pris, et quoi faire s'il est ignoré.",
+   "resume": "Le doudou n'a pas d'âge officiel, mais il a un moment où il prend. Quand le proposer, comment savoir qu'il a pris, et quoi faire s'il est ignoré.",
+   "image": "une-a-quel-age-donner-un-doudou.png",
+   "alt": "Ours en peluche brun posé seul sur un fond clair",
+   "produit_encart": "doudou-plat-lapin-fleurs-jaunes",
+   "collection": "doudou",
+   "publier_le": "2026-11-18T08:00:00Z"
   }
  ]
 }
