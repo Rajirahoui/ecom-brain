@@ -1,0 +1,899 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "agriconomie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01702831868598026241/creative/CR09698636693875195905?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR01702831868598026241",
+   "nom": "Agriconomie SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "insenio.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08116047142012846081/creative/CR16781305770938466305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR08116047142012846081",
+   "nom": "INSENIO GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Boutique incontinence et fuite urinaire | Achetez ici • INSENIO",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "redlabeloutlet.co.uk",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04772032746908286977/creative/CR15132003144902377473?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR04772032746908286977",
+   "nom": "Red Label Outlet"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 987,
+   "titres": [
+    "adidas pure game eau de toilette 50ml men spray",
+    "tommy hilfiger tommy eau de cologne 30ml men spray",
+    "azzaro pour homme leau eau de toilette 50ml men spray",
+    "baldessarini eau de cologne 75ml men spray",
+    "moschino uomo eau de toilette 125ml men spray",
+    "versace eros eau de toilette 50ml men spray",
+    "laura biagiotti roma passione uomo eau de toilette 40ml men ",
+    "tom prune lavender musk eau de toilette 75ml men spray",
+    "paco rabanne xs eau de toilette 100ml men spray",
+    "hugo boss bottled united eau de toilette 50ml men spray",
+    "designer french collection cool storm eau de toilette 100ml ",
+    "designer french collection victory eau de toilette 100ml men"
+   ]
+  }
+ },
+ {
+  "domaine": "asphaltgold.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04464477869782859777/creative/CR05676859588830298113?region=FR",
+   "debut": "2024-06-25",
+   "fin": "2026-11-01",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR04464477869782859777",
+   "nom": "asphaltgold GmbH"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 965,
+   "titres": [
+    "asphaltgold geschenkgutschein",
+    "new balance m992ba made in usa purple grey",
+    "asphaltgold stack logo lighter",
+    "patagonia p6 logo responsibili tee black",
+    "patagonia ls p6 logo responsibili tee black",
+    "veja leather extra white camel",
+    "daily paper etype socks black white",
+    "nike dunk hi sp pure platinum white pure platinum",
+    "new balance ml2002rq atlas lemon haze",
+    "carhartt wip madison logo cap black white",
+    "virgil abloh nike icons",
+    "patagonia better sweater vest stonewash"
+   ]
+  }
+ },
+ {
+  "domaine": "naturveda.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17056744222654201857/creative/CR08452266871389945857?region=FR",
+   "debut": "2023-06-23",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR17056744222654201857",
+   "nom": "NATURVEDA"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 29,
+   "titres": [
+    "migspray traitement migraine",
+    "herbamig maux de tete",
+    "allinone immunite vitalite complement alimentaire",
+    "soins des pieds baume artisanal podoveda",
+    "baume anti inflammatoire arthroveda",
+    "antiscar traitement des plaies chroniques escarres ulceres",
+    "complexe fm",
+    "cassis macerat bourgeons frais bio",
+    "figuier macerat bourgeons frais bio",
+    "olivier macerat bourgeons frais bio",
+    "charbon actif premium aide la digestion et confort intestina",
+    "minceur perte poids"
+   ]
+  }
+ },
+ {
+  "domaine": "chaussea.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00920533090646884353/creative/CR16545523198943297537?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 1500000,
+   "aff_max": 1750000,
+   "annonceur": "AR00920533090646884353",
+   "nom": "CHAUSSEA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "supersmart.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02848699980342886401/creative/CR16086092574514741249?region=FR",
+   "debut": "2024-08-30",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR02848699980342886401",
+   "nom": "SuperSmart SA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "idaw.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06502434388536459265/creative/CR11085107490562506753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06502434388536459265",
+   "nom": "IDAW SRL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 181,
+   "titres": [
+    "condizioni di vendita",
+    "condizioni di consegna",
+    "chi siamo",
+    "note legali",
+    "come prendere le misure",
+    "armadi per ambienti piccoli",
+    "metodi di pagamento",
+    "privacy policy",
+    "ottimizzare gli spazi",
+    "le nostre realizzazioni",
+    "quali accessori non possono mancare",
+    "armadio su misura"
+   ]
+  }
+ },
+ {
+  "domaine": "maxesport.gg",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18056085290258268161/creative/CR16883038170197786625?region=FR",
+   "debut": "2024-12-05",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR18056085290258268161",
+   "nom": "MAXESPORT"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 973,
+   "titres": [
+    "rekt gg1 black",
+    "rekt gg1 white",
+    "rekt roller wheels",
+    "fnatic jacket",
+    "overwatch tracer mug",
+    "overwatch blackwatch metal keychain",
+    "overwatch tracer metal keychain",
+    "flicks kennys",
+    "overwatch zarya",
+    "fortnite tower recon specialist",
+    "destiny ikora",
+    "destiny hawthorne hawk"
+   ]
+  }
+ },
+ {
+  "domaine": "lemondedubain.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17989678704950771713/creative/CR13944765882392641537?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR17989678704950771713",
+   "nom": "LE MONDE DU BAIN"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 855,
+   "titres": [
+    "vidage chainette laiton chrome baignoire en fonte",
+    "siphon pour baignoires en fonte crawley",
+    "baignoire ancienne fonte emaillee southport coloris blanc",
+    "siphon horizontal pour baignoires en fonte crawley",
+    "robinet melangeur retro sur pieds cisal arcana pour baignoir",
+    "robinet melangeur retro mural cisal arcana avec support douc",
+    "robinet melangeur retro mural cisal arcana pour baignoire an",
+    "robinet melangeur mural cisal arcana avec colonne de douche ",
+    "robinet mitigeur bain douche mural cisal barcelona pour baig",
+    "robinet mitigeur bain douche sur plage cisal barcelona pour ",
+    "robinet melangeur sur pieds cisal barcelona pour baignoire i",
+    "baignoire en fonte doree or ashford gold"
+   ]
+  }
+ },
+ {
+  "domaine": "lookdeparis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05374951889324474369/creative/CR03165165892405297153?region=FR",
+   "debut": "2025-09-12",
+   "fin": "2026-11-01",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR05374951889324474369",
+   "nom": "LookDeParis"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 907,
+   "titres": [
+    "protection de lexpedition",
+    "confortmax",
+    "manteau elegant pour femme chic et confort",
+    "gilet zippe classique pour homme confort quotidien",
+    "anais",
+    "camille",
+    "cardigan raffine pour homme habille et classique",
+    "josephine",
+    "chaussures diabetiques extra larges pour pieds enfles confor",
+    "ensemble blazer et pantalon pour femme chic et sophistique",
+    "eulalie robe elegante et sophistiquee pour toutes les occasi",
+    "eugenie robe en dentelle raffinee et elegante pour un style "
+   ]
+  }
+ },
+ {
+  "domaine": "bazaravenue.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06562356878897053697/creative/CR00181952338125127681?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR06562356878897053697",
+   "nom": "BAZAR AVENUE SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2614,
+   "titres": [
+    "bazar avenue deco ustensiles de cuisine electromenager",
+    "meilleures ventes",
+    "nouveaux produits",
+    "plan site",
+    "ma commande",
+    "hamac headdemock fatboy",
+    "porte goupillon avec brosse wc brabantia",
+    "jeannette de repassage brabantia",
+    "housse metallisee brabantia",
+    "sacs poubelles 30l brabantia",
+    "palette anti adherente brabantia",
+    "fouet large anti adherent profile brabantia"
+   ]
+  }
+ },
+ {
+  "domaine": "maisonfertile.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00825087578616102913/creative/CR16869389949542072321?region=FR",
+   "debut": "2023-06-01",
+   "fin": "2026-11-01",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR00825087578616102913",
+   "nom": "MAISON FERTILE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 272,
+   "titres": [
+    "bokashi organko blanc",
+    "poubelle compost organko daily gris clair",
+    "bokashi organko ocean noir",
+    "bokashi organko vert",
+    "pot en ceramique autonome wetpot xs",
+    "set seau compost et bokashi organko",
+    "pot en ceramique autonome wet pot",
+    "activateur de compost pour bokashi 1kg",
+    "pack de recharges de charbon actif",
+    "gourde eau good 800ml bleu",
+    "gourde filtrante en tritan 800ml rouge",
+    "gourde filtrante black blum vert olive"
+   ]
+  }
+ },
+ {
+  "domaine": "ultrajeux.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05532803602583650305/creative/CR06420707861042561025?region=FR",
+   "debut": "2023-10-26",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR05532803602583650305",
+   "nom": "ULTRA JEUX"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Boutique de Jeux de socit, cartes collectionner Pokmon, Yu-Gi-Oh",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "simplyfeu.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11156724901992202241/creative/CR13751418961671487489?region=FR",
+   "debut": "2023-03-03",
+   "fin": "2026-11-01",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR11156724901992202241",
+   "nom": "SIMPLY FEU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1192,
+   "titres": [
+    "vitre insert propre avec buches de bois compresse",
+    "utiliser buche bois compresse jour",
+    "utiliser allume feu demarrer feu de bois densifie",
+    "tracabilite au sac des pellets pourquoi est ce important",
+    "taux de cendre buche densifie",
+    "stocker ranger buches compresses",
+    "sbn ref buche densifiee de nuit bois compresse longue duree",
+    "sbj ref buches compressees bois densifie",
+    "pavj ref briquette de bois compresse haut rendement",
+    "decouv ref bois compresse offre decouverte",
+    "chcar ref simplygrill charbon de bois compresse haute qualit",
+    "bdc ref bois de chauffage"
+   ]
+  }
+ },
+ {
+  "domaine": "diymicro.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15223541473644380161/creative/CR17858200444531113985?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR15223541473644380161",
+   "nom": "DIY MICRO"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 887,
+   "titres": [
+    "mini humidificateur dair ultrasonique silencieux pour maison",
+    "nt156whm n10 dalle ecran led slim pin pour ordinateur portab",
+    "b156xtn04 ecran dordinateur portable",
+    "nv156fhm n42 dalle ecran led slim pin fhd pour ordinateur po",
+    "nt156fhm n61 v8 dalle ecran led epais pin fhd pour ordinateu",
+    "nt140whm n41 v8 dalle ecran led slim pin pour ordinateur por",
+    "nv140fhm n49 dalle ecran led slim pin fhd pour ordinateur po",
+    "nt140whm n43 v8 dalle ecran led slim pin pour ordinateur por",
+    "nt140fhm n4k dalle ecran led slim pin fhd pour ordinateur po",
+    "b101aw06 dalle ecran led pour pc portable",
+    "ltn116at01 dalle ecran led pin pour ordinateur portable",
+    "n116whm n23 v4 dalle ecran led slim pin ultra slim pour ordi"
+   ]
+  }
+ },
+ {
+  "domaine": "powerlab.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01078672102858424321/creative/CR08958054039916904449?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR01078672102858424321",
+   "nom": "powerlab"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "PowerLab — PC Gaming & Pro Haut de gamme sur-mesure",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "waterontharder.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10156829113592053761/creative/CR15157936964889477121?region=FR",
+   "debut": "2025-10-03",
+   "fin": "2026-11-01",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR10156829113592053761",
+   "nom": "Julio Josephus Christiaan Rosier"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "thevintagelightbulbcompany.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10274809614650310657/creative/CR02028388568568692737?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR10274809614650310657",
+   "nom": "The Vintage Light Bulb Company Limited"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 779,
+   "titres": [
+    "about us w.asp",
+    "gallery w.asp",
+    "trade discount application w.asp",
+    "shipping information w.asp",
+    "our returns policy w.asp",
+    "e27 socket instructions w.asp",
+    "join the loyalty program w.asp",
+    "classic quad loop b22 p.asp",
+    "classic e27 40w60w p.asp",
+    "edison large squirrel b22 p.asp",
+    "edison large e27 40w60w p.asp",
+    "radio valve b22 p.asp"
+   ]
+  }
+ },
+ {
+  "domaine": "buyledstrip.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11534009260362956801/creative/CR14241414119566606337?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 800000,
+   "aff_max": 900000,
+   "annonceur": "AR11534009260362956801",
+   "nom": "Groenlicht ontwerp"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 490,
+   "titres": [
+    "payment methods",
+    "privacy policy",
+    "shipping returns",
+    "eagle rise",
+    "self electronics gmbh",
+    "led diversen",
+    "led wall washers",
+    "lichttherapie lampen",
+    "accessoires voor ip68 led strips",
+    "silicone sealant",
+    "aluminium led strip profielen",
+    "flexibele profielen voor neon"
+   ]
+  }
+ },
+ {
+  "domaine": "starwaterfilter.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17428373431946051585/creative/CR17095686364709519361?region=FR",
+   "debut": "2025-06-20",
+   "fin": "2026-11-01",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR17428373431946051585",
+   "nom": "PREMIUM WATER DISTRIBUTION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 59,
+   "titres": [
+    "filtre eau mini star 6l inox",
+    "filtre eau mini star 6l creme",
+    "filtre eau mini star 6l noir",
+    "filtre eau big star 8l inox",
+    "filtre eau big star 8l creme",
+    "filtre eau big star 8l noir",
+    "filtre eau super star 12l inox",
+    "filtre eau super star 12l creme",
+    "filtre eau super star 12l noir",
+    "rehausseur swf inox",
+    "rehausseur swf creme",
+    "rehausseur swf noir"
+   ]
+  }
+ },
+ {
+  "domaine": "paragonfaucets.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08830274381994262529/creative/CR05604461876332199937?region=FR",
+   "debut": "2026-04-09",
+   "fin": "2026-11-01",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR08830274381994262529",
+   "nom": "Atlas Advertising Agency Inc."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 157,
+   "titres": [
+    "bali waterfall three hole bathroom faucet",
+    "atlant kitchen sink rack",
+    "sarpsborg three way kitchen faucet with filter tap reverse o",
+    "drammen kitchen faucet with sprayer",
+    "stavanger professional pull down kitchen faucet with high ar",
+    "halden pull out kitchen faucet",
+    "gothenburg pull down spray dual handle swivel spout kitchen ",
+    "halmstad single hole pre rinse pull down sprayer spring spou",
+    "touch kitchen faucet falkenberg",
+    "helsingborg intelligent waterfall bathroom faucet",
+    "leiden smart rotating kitchen bathroom faucet",
+    "year warranty"
+   ]
+  }
+ },
+ {
+  "domaine": "phoenixwaterfilters.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05526272211456884737/creative/CR04344679326248075265?region=FR",
+   "debut": "2025-03-09",
+   "fin": "2026-11-02",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR05526272211456884737",
+   "nom": "Phoenix Water Filters LTD"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 11,
+   "titres": [
+    "filtre eau teak wood stands",
+    "bouchons pp",
+    "the phoenix gravity filtre eau",
+    "vision tap inox acier",
+    "cartouche rechargeable pour filtre eau postreat fluoride rem",
+    "le phoenix gravity mini 1l",
+    "robinet en acier inoxydable",
+    "supports pour filtres eau",
+    "recharge postreat fluorure",
+    "stainless steel water bottle 900ml",
+    "kokocarb cartouches"
+   ]
+  }
+ }
+]

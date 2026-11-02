@@ -1,0 +1,163 @@
+[
+ {
+  "domaine": "agriconomie.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant agricole"
+ },
+ {
+  "domaine": "insenio.fr",
+  "garde": true,
+  "niche": "protections contre l'incontinence",
+  "vendeur": "INSENIO GmbH (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "redlabeloutlet.co.uk",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "parfumerie (gate HALAL)"
+ },
+ {
+  "domaine": "asphaltgold.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grande boutique de sneakers de marques"
+ },
+ {
+  "domaine": "naturveda.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "remèdes et compléments alimentaires"
+ },
+ {
+  "domaine": "chaussea.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "enseigne connue"
+ },
+ {
+  "domaine": "supersmart.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "compléments alimentaires"
+ },
+ {
+  "domaine": "idaw.eu",
+  "garde": true,
+  "niche": "armoires pour petits espaces",
+  "vendeur": "IDAW SRL, fabricant italien",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "maxesport.gg",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "produits dérivés d'e-sport, plusieurs familles"
+ },
+ {
+  "domaine": "lemondedubain.com",
+  "garde": true,
+  "niche": "baignoires en fonte et salle de bain rétro",
+  "vendeur": "LE MONDE DU BAIN",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lookdeparis.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste de la mode"
+ },
+ {
+  "domaine": "bazaravenue.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste maison"
+ },
+ {
+  "domaine": "maisonfertile.com",
+  "garde": true,
+  "niche": "composteurs bokashi et pots autonomes",
+  "vendeur": "MAISON FERTILE",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "ultrajeux.com",
+  "garde": true,
+  "niche": "jeux de société et cartes à collectionner",
+  "vendeur": "ULTRA JEUX (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "simplyfeu.com",
+  "garde": true,
+  "niche": "bûches compressées et granulés",
+  "vendeur": "SIMPLY FEU",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "diymicro.fr",
+  "garde": true,
+  "niche": "écrans d'ordinateur portable (pièces)",
+  "vendeur": "DIY MICRO",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "powerlab.fr",
+  "garde": true,
+  "niche": "PC gaming sur mesure",
+  "vendeur": "powerlab (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "waterontharder.com",
+  "garde": true,
+  "niche": "adoucisseurs d'eau",
+  "vendeur": "Julio Josephus Christiaan Rosier, entreprise individuelle (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "thevintagelightbulbcompany.com",
+  "garde": true,
+  "niche": "ampoules vintage",
+  "vendeur": "The Vintage Light Bulb Company Limited, société britannique",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "buyledstrip.com",
+  "garde": true,
+  "niche": "rubans LED",
+  "vendeur": "Groenlicht ontwerp",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "starwaterfilter.com",
+  "garde": true,
+  "niche": "filtres à eau par gravité",
+  "vendeur": "PREMIUM WATER DISTRIBUTION",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "paragonfaucets.com",
+  "garde": true,
+  "niche": "robinetterie",
+  "vendeur": "Atlas Advertising Agency Inc., société américaine",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "phoenixwaterfilters.fr",
+  "garde": true,
+  "niche": "filtres à eau par gravité",
+  "vendeur": "Phoenix Water Filters LTD",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
