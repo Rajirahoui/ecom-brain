@@ -1,0 +1,261 @@
+[
+ {
+  "domaine": "outilslebricoleur.fr",
+  "garde": true,
+  "niche": "outillage électroportatif (DeWalt)",
+  "vendeur": "SAS OUTILS LE BRICOLEUR",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "magnosphere.fr",
+  "garde": true,
+  "niche": "aimants néodyme",
+  "vendeur": "Magnosphere GmbH",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "probikeshop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du vélo"
+ },
+ {
+  "domaine": "kenzai.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste des matériaux de construction"
+ },
+ {
+  "domaine": "agrieuro.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du matériel de jardin et agricole"
+ },
+ {
+  "domaine": "planetee.fr",
+  "garde": true,
+  "niche": "t-shirts humoristiques",
+  "vendeur": "SAS PLANETEE (motifs alcool à laisser de côté)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "idmarket.es",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste maison et jardin"
+ },
+ {
+  "domaine": "plaqueplastique.fr",
+  "garde": true,
+  "niche": "plaques plastiques",
+  "vendeur": "Plaque Plastique SARL",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mpb.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "place de marché connue (matériel photo d'occasion)"
+ },
+ {
+  "domaine": "linnea.fr",
+  "garde": true,
+  "niche": "linge de maison",
+  "vendeur": "LINNEA",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "rouepepinieres.com",
+  "garde": true,
+  "niche": "camélias et plantes de pépinière",
+  "vendeur": "SARL ROUE PEPINIERES",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "ifixit.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue"
+ },
+ {
+  "domaine": "aurlane.fr",
+  "garde": true,
+  "niche": "pièces de cabine de douche",
+  "vendeur": "AURLANE",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "plussante.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste du matériel médical"
+ },
+ {
+  "domaine": "distribain.fr",
+  "garde": true,
+  "niche": "baignoires balnéo",
+  "vendeur": "S.A.R.L DISTRIBAIN",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "soboutargue.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "nourriture (boutargue)"
+ },
+ {
+  "domaine": "delife.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du meuble"
+ },
+ {
+  "domaine": "juniqe.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant de l'affiche"
+ },
+ {
+  "domaine": "carross.eu",
+  "garde": true,
+  "niche": "produits de carrosserie",
+  "vendeur": "Carross",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "florencekooijman.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "chaussures et pochettes femme (gate HALAL)"
+ },
+ {
+  "domaine": "quaisud.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "nourriture (épices et tisanes)"
+ },
+ {
+  "domaine": "polyestershoppen.fr",
+  "garde": true,
+  "niche": "résine polyester",
+  "vendeur": "Polyestershoppen BV (site peu lisible pour moi)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "thefootfactory.co.uk",
+  "garde": true,
+  "niche": "chaussures de marques",
+  "vendeur": "The Foot Factory Limited, société britannique (partie femme à laisser de côté)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "visiondirect.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant des lentilles"
+ },
+ {
+  "domaine": "lubexcel.com",
+  "garde": true,
+  "niche": "lubrifiants",
+  "vendeur": "Lubexcel (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "prixtel.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "opérateur téléphonique, pas un objet"
+ },
+ {
+  "domaine": "myprojectorlamps.eu",
+  "garde": true,
+  "niche": "lampes de vidéoprojecteur",
+  "vendeur": "Boon Trading Netherlands B.V., pièces par référence",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "projectorledcar.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "logos Audi sur des éclairages de porte : contrefaçon probable (gate HALAL)"
+ },
+ {
+  "domaine": "nothingprojector.com",
+  "garde": true,
+  "niche": "vidéoprojecteurs",
+  "vendeur": "ShedLight Limited",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "coolerbox.com",
+  "garde": true,
+  "niche": "conteneurs isothermes",
+  "vendeur": "ADFEED",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "iscooter.fr",
+  "garde": true,
+  "niche": "trottinettes électriques",
+  "vendeur": "RuiYi (Hong Kong) Network Technology, société chinoise",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "yumescooter.com",
+  "garde": true,
+  "niche": "trottinettes électriques",
+  "vendeur": "société chinoise de Shenzhen",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "sev-stromerzeuger.com",
+  "garde": true,
+  "niche": "groupes électrogènes",
+  "vendeur": "SEV GmbH",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "wettywetsuit.com",
+  "garde": true,
+  "niche": "combinaisons et chaussons néoprène",
+  "vendeur": "SARL NEONEO (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "saintjacques-wetsuits.com",
+  "garde": true,
+  "niche": "vêtements en néoprène",
+  "vendeur": "NEPTUNEUM (partie femme à laisser de côté)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "envelopespackaging.fr",
+  "garde": true,
+  "niche": "enveloppes",
+  "vendeur": "Envelopes Limited, même catalogue dans cinq pays",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mcbillard.de",
+  "garde": true,
+  "niche": "billards",
+  "vendeur": "McBillard (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
