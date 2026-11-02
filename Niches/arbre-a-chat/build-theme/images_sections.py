@@ -14,6 +14,7 @@ GABARITS = {
     # le schema cote est en portrait et servi en object-fit: contain :
     # le recadrer en paysage couperait la ligne de cote qu'il porte
     "schema": (1128, 1400),
+    "une": (1600, 900),      # image a la une d'un article de blog
 }
 
 # (cle_maquette, indice_bande) -> (fichier, gabarit, alt)

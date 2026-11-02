@@ -17,6 +17,9 @@ from televerser_images import televerser  # noqa: E402
 RACINE = Path(__file__).parent
 URLS = RACINE / "images_urls.json"
 SECTIONS = RACINE.parent / "assets" / "sections"
+# Les images a la une des lots d'articles ne sont pas des images de sections : leur alt
+# vit dans cette carte {fichier: alt} plutot que dans les constantes de images_sections.
+UNES = RACINE / "articles" / "unes.json"
 
 
 def alt_de(nom):
@@ -26,6 +29,10 @@ def alt_de(nom):
     for (c, i), (_, _, a) in BANDES.items():
         if fichier_de(c, i) == nom:
             return a
+    if UNES.exists():
+        alt = json.loads(UNES.read_text(encoding="utf-8")).get(nom)
+        if alt:
+            return alt
     raise SystemExit(f"alt inconnu pour {nom}")
 
 

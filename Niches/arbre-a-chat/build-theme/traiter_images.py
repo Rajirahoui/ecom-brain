@@ -5,6 +5,7 @@
 Usage : python3 traiter_images.py <dossier_brut> <fichier.webp> [<fichier.webp> ...]
 Le brut porte le meme nom avec l'extension .png.
 """
+import json
 import sys
 from pathlib import Path
 from PIL import Image
@@ -13,6 +14,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from images_sections import BANDES, MASSIF, VIGNETTES, GABARITS, fichier_de  # noqa: E402
 
 PLAFOND = 250 * 1024
+# Meme fichier que televerser_lot.alt_de : une image listee la est une image a la une
+# d'article, donc paysage 1600 x 900. Un seul endroit dit « cette image est une une ».
+UNES = Path(__file__).parent / "articles" / "unes.json"
 
 def gabarit_de(nom):
     for f, g, _ in list(MASSIF.values()) + list(VIGNETTES.values()):
@@ -21,6 +25,8 @@ def gabarit_de(nom):
     for (c, i), (_, g, _) in BANDES.items():
         if fichier_de(c, i) == nom:
             return g
+    if UNES.exists() and nom in json.loads(UNES.read_text(encoding="utf-8")):
+        return "une"
     raise SystemExit(f"gabarit inconnu pour {nom}")
 
 def traiter(brut_dir, nom):
