@@ -149,10 +149,18 @@ def controler_carte(fiche, html, refus):
 # (76 x 76 cm), un prix (44,90 euros), un libellé d'axe de tableau, un décompte du texte
 # et une composition de matière (100 % coton) n'y entrent pas, par construction du motif
 # plutôt que par exception. Recette § 8.
-# Une part s'écrit « N % de/des/du … » ; une composition s'écrit « N % <matière> ».
-# shortcut: « 100 % de coton » serait pris pour une part, à corriger si cette tournure
-# entre dans la copie ; la maison écrit « 100 % coton ».
-MOTIFS_STAT = re.compile(r"\d+\s*(?:heures?|minutes?|h|min)\b|\d+\s*%\s+d(?:es?|u)\b", re.I)
+# Une part s'écrit « N % de/des/du/d'… » ; une composition s'écrit « N % <matière> ».
+#
+# L'unité `h` seule est volontairement ABSENTE du motif : « 19 h 30 » et « 20 h » sont
+# des heures au cadran, pas des durées, et dans une niche sommeil ce sont les phrases
+# les plus courantes qui soient. La maison écrit les durées en toutes lettres.
+# shortcut: « il dort 14 h par nuit » ne serait pas vu ; écrire « 14 heures ».
+#
+# shortcut: « 100 % de coton » serait pris pour une part ; la maison écrit « 100 % coton ».
+COMMERCIAL = r"(?:remises?|réductions?|reductions?|économies?|economies?|promotions?)"
+MOTIFS_STAT = re.compile(
+    r"\d+\s*(?:heures?|minutes?|min)\b"
+    r"|\d+\s*%\s+d(?:es?|u|['’])(?!\s*" + COMMERCIAL + r")", re.I)
 
 
 def decouper_phrases(t):
@@ -288,7 +296,10 @@ def controler_prix(manifeste, refus_par_handle):
         reels.add(round(float(p["priceRangeV2"]["minVariantPrice"]["amount"]), 2))
         reels.add(round(float(p["priceRangeV2"]["maxVariantPrice"]["amount"]), 2))
     for fiche in manifeste["articles"]:
-        html = (ICI / "articles" / f"{fiche['handle']}.html").read_text()
+        chemin = ICI / "articles" / f"{fiche['handle']}.html"
+        if not chemin.exists():
+            continue   # main l'a deja compte en refus « corps absent »
+        html = chemin.read_text()
         for cite in sorted(set(re.findall(r"(\d{1,3},\d{2}) euros", texte(html)))):
             if round(float(cite.replace(",", ".")), 2) not in reels:
                 refus_par_handle[fiche["handle"]].append(
@@ -307,11 +318,14 @@ def controler_liens_guides(manifeste, refus_par_handle):
     quand = {a["handle"]: a.get("publier_le") for a in manifeste["articles"]}
     for fiche in manifeste["articles"]:
         source = fiche["handle"]
+        chemin = ICI / "articles" / f"{source}.html"
+        if not chemin.exists():
+            continue   # main l'a deja compte en refus « corps absent »
         if fiche.get("publier_le") and date_depassee(fiche["publier_le"], en_ligne.get(source)):
             refus_par_handle[source].append(
                 f"publier_le déjà passé : {fiche['publier_le']} et l'article n'est pas en ligne "
                 f"(Shopify refuse une programmation au passé)")
-        html = (ICI / "articles" / f"{source}.html").read_text()
+        html = chemin.read_text()
         ma_date = quand.get(source) or etat.get(source) or ""
         for cible in liens_guides(html):
             prevue = quand.get(cible) or etat.get(cible)
@@ -435,6 +449,18 @@ def _cas_statistiques():
          "une durée dans une question PAA citée mot à mot"),
         (f'<h2>{H2_PAA}</h2><h3>Une question ?</h3><p>Il dort 14 heures.</p>', {}, True,
          "une durée dans la réponse, elle, reste refusée"),
+        ("<p>Couchez-le avant 19 h 30.</p>", {}, False,
+         "une heure au cadran n'est pas une durée"),
+        ("<p>Le rituel commence à 20 h, pas avant.</p>", {}, False,
+         "une heure au cadran, forme courte"),
+        ("<p>Profitez de 20 % de remise sur le coffret.</p>", {}, False,
+         "une remise est un fait commercial, pas une part de population"),
+        ("<p>30 % d'entre eux sont concernés.</p>", {}, True,
+         "une part de population à l'article élidé"),
+        ("<p>Il dort 14 heures par nuit.</p>", {}, True,
+         "une durée en toutes lettres reste refusée"),
+        ("<p>Une sieste de 45 minutes suffit rarement.</p>", {}, True,
+         "une durée en minutes reste refusée"),
     ]
     rates = []
     for html, fiche, doit_refuser, libelle in cas:

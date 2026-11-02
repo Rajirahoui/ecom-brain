@@ -50,7 +50,7 @@ LIENS = [
 
 def etat_en_ligne():
     """{handle: isPublished} pour tout le blog."""
-    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:80){
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:250){
       nodes{ handle isPublished } } } } }"""
     noeuds = gql(requete, {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
     return {a["handle"]: a["isPublished"] for a in noeuds["articles"]["nodes"]}
@@ -63,7 +63,7 @@ def cible_de(phrase):
 
 def corps_en_ligne(handle):
     """Le corps HTML servi par Shopify, pas celui du disque."""
-    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:60){
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:250){
       nodes{ handle body } } } } }"""
     noeuds = gql(requete, {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
     for a in noeuds["articles"]["nodes"]:
@@ -84,7 +84,7 @@ def inserer(corps, phrase):
 
 def _ecrire(handle, corps):
     ident = gql("""query($q:String!){ blogs(first:1, query:$q){ nodes{
-                 articles(first:80){ nodes{ id handle } } } } }""",
+                 articles(first:250){ nodes{ id handle } } } } }""",
                 {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
     gid = next(a["id"] for a in ident["articles"]["nodes"] if a["handle"] == handle)
     r = gql("""mutation($id:ID!, $article:ArticleUpdateInput!){
@@ -106,7 +106,7 @@ def poser_lien(handle, phrase, ecrire=True):
           articleUpdate(id:$id, article:$article){ article{ id handle }
           userErrors{ field message } } }"""
         ident = gql("""query($q:String!){ blogs(first:1, query:$q){ nodes{
-                     articles(first:60){ nodes{ id handle } } } } }""",
+                     articles(first:250){ nodes{ id handle } } } } }""",
                     {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
         gid = next(a["id"] for a in ident["articles"]["nodes"] if a["handle"] == handle)
         r = gql(requete, {"id": gid, "article": {"body": neuf}})["data"]["articleUpdate"]
@@ -174,7 +174,12 @@ def main():
             print(f"  retire   {handle}")
             poses += 1
             continue
-        change, _ = poser_lien(handle, phrase, ecrire=not blanc)
+        change, neuf = poser_lien(handle, phrase, ecrire=not blanc)
+        if change and not blanc:
+            local = RACINE / "articles" / f"{handle}.html"
+            if local.exists():
+                local.write_text(inserer(local.read_text(encoding="utf-8"), phrase),
+                                 encoding="utf-8")
         print(f"  {'poserait' if blanc else ('pose' if change else 'deja la')}  {handle}")
         poses += change
     print(f"{poses} lien(s) traités")

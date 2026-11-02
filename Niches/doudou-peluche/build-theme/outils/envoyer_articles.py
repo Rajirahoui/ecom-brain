@@ -177,7 +177,11 @@ def main():
     gate = subprocess.run([sys.executable, str(ICI / "outils" / "gate_articles.py")],
                           capture_output=True, text=True)
     if gate.returncode:
+        # stderr aussi : un gate qui plante n'ecrit rien sur stdout, et l'operateur
+        # se retrouvait devant un message vide sans savoir pourquoi.
         print(gate.stdout)
+        if gate.stderr.strip():
+            print(gate.stderr)
         print("Gate en échec : rien n'est envoyé.")
         return 1
 
