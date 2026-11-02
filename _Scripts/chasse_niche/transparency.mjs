@@ -103,15 +103,62 @@ export function lirePaire(paire) {
   return { annonceur: paire.slice(0, i), domaine: paire.slice(i + 1) };
 }
 
-export async function ouvrirSession() {
+// Raji, 2026-11-02 : « c'est pas normal que tes sessions Chrome ont 40 Go ». Une passe ouvre un seul Chrome et y
+// partage son lot entre des onglets séparés : chaque onglet a ses propres cookies et garde ses 15 s entre deux appels.
+// Vingt Chrome pesaient ~490 Mo chacun, dont ~260 Mo de moteur (Node, navigateur, réseau) que les onglets partagent.
+// Chaque fenêtre de Chrome préchargeait aussi, cachés, les deux menus de sa barre d'adresse (~100 Mo) : on les coupe.
+// Chrome ne garde que la dernière option --disable-features : la liste reprend celle de Playwright (le test le vérifie).
+const FONCTIONS_PLAYWRIGHT = ['AvoidUnnecessaryBeforeUnloadCheckSync', 'BoundaryEventDispatchTracksNodeRemoval', 'DestroyProfileOnBrowserClose',
+  'DialMediaRouteProvider', 'GlobalMediaControls', 'HttpsUpgrades', 'LensOverlay', 'MediaRouter', 'PaintHolding',
+  'ThirdPartyStoragePartitioning', 'BlockOriginHeaderModificationOnRedirect', 'Translate', 'AutoDeElevate', 'OptimizationHints',
+  'msForceBrowserSignIn', 'msEdgeUpdateLaunchServicesPreferredVersion'];
+export const ARGS_CHROME = [`--disable-features=${[...FONCTIONS_PLAYWRIGHT, 'WebUIOmniboxPopup', 'WebUIOmniboxAimPopup'].join(',')}`];
+
+export function partager(elements, pages) {
+  const taille = Math.ceil(elements.length / pages);
+  const parts = [];
+  for (let i = 0; i < elements.length; i += taille) parts.push(elements.slice(i, i + taille));
+  return parts;
+}
+
+// Les onglets partent un par un, étalés sur les 15 s : à vingt, Google voit un appel toutes les 0,75 s.
+// Un onglet arrêté (frein, réponse illisible) laisse finir les autres ; ce qu'il a déjà lu est gardé.
+export async function enParallele(parts, travailler, { ecartMs = ECART_MS, attendre = ms => new Promise(r => setTimeout(r, ms)) } = {}) {
+  const sorties = parts.map(() => []);
+  const erreurs = [];
+  await Promise.all(parts.map(async (part, k) => {
+    if (k) await attendre(k * ecartMs / parts.length);
+    try {
+      await travailler(part, sorties[k]);
+    } catch (e) {
+      erreurs.push(e);
+    }
+  }));
+  return { lignes: sorties.flat(), erreurs };
+}
+
+// L'arrêt rendu à la passe quand plusieurs onglets s'arrêtent : l'erreur inattendue d'abord, puis l'illisible, puis le frein.
+export function pireErreur(erreurs) {
+  for (const code of [1, 4, 3]) {
+    const e = erreurs.find(x => codeSortie(x.message) === code);
+    if (e) return e;
+  }
+  return null;
+}
+
+export async function ouvrirNavigateur() {
   const require = createRequire('/Users/redle/.claude/mcp-servers/playwright-google/node_modules/');
   const { chromium } = require('playwright');
-  const navigateur = await chromium.launch({ channel: 'chrome', headless: true });
-  const page = await (await navigateur.newContext({ locale: 'fr-FR' })).newPage();
+  return chromium.launch({ channel: 'chrome', headless: true, args: ARGS_CHROME });
+}
+
+export async function ouvrirSession(navigateur) {
+  const contexte = await navigateur.newContext({ locale: 'fr-FR' });
+  const page = await contexte.newPage();
   await page.goto('https://adstransparency.google.com/?region=FR&preset-date=Last+7+days&platform=SHOPPING', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForTimeout(6000);
   if (pageBloquee(page.url())) {
-    await navigateur.close();
+    await contexte.close();
     throw new Error('page bloquée');
   }
   let dernier = 0;
@@ -127,7 +174,7 @@ export async function ouvrirSession() {
       if (r.statut !== 200) throw new Error(`HTTP ${r.statut}`);
       return r.texte;
     },
-    fermer: () => navigateur.close(),
+    fermer: () => contexte.close(),
   };
 }
 
@@ -149,27 +196,50 @@ export async function controle(session, domaine) {
   return sortie;
 }
 
+const COMMANDES = ['brut', 'suggestions', 'controle', 'paires', 'annonceur'];
+
+// Une part du lot, lue dans un onglet : chaque résultat va dans `sortie`.
+async function traiter(session, commande, elements, sortie) {
+  if (commande === 'brut') sortie.push(await session.appel(elements[0], JSON.parse(elements[1])));
+  else if (commande === 'suggestions') for (const mot of elements) sortie.push({ mot, ...lireSuggestions(await session.appel('SearchService/SearchSuggestions', reqSuggestions(mot))) });
+  else if (commande === 'controle') for (const domaine of elements) sortie.push(await controle(session, domaine));
+  else if (commande === 'paires') {
+    const annoncesDe = new Map();
+    for (const { annonceur, domaine } of elements.map(lirePaire)) {
+      if (!annoncesDe.has(domaine)) annoncesDe.set(domaine, lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine }))));
+      sortie.push({ annonceur, domaine, correspond: annoncesDe.get(domaine).some(a => a.annonceur === annonceur) });
+    }
+  } else {
+    const [annonceur, ...domaines] = elements;
+    for (const domaine of domaines) {
+      const annonces = lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine })));
+      sortie.push({ annonceur, domaine, correspond: annonces.some(a => a.annonceur === annonceur) });
+    }
+  }
+}
+
+// node transparency.mjs <commande> [--pages N] <éléments…> : N onglets d'un seul Chrome se partagent les éléments.
 async function cli([commande, ...args]) {
-  const session = await ouvrirSession();
+  let pages = 1;
+  if (args[0] === '--pages') [pages, args] = [Math.max(1, +args[1] || 1), args.slice(2)];
+  if (!COMMANDES.includes(commande)) throw new Error(`commande inconnue : ${commande}`);
+  const parts = ['brut', 'annonceur'].includes(commande) ? [args] : partager(args, pages);
+  if (!parts.length) return;
+  const navigateur = await ouvrirNavigateur();
   try {
-    if (commande === 'brut') process.stdout.write(await session.appel(args[0], JSON.parse(args[1])));
-    else if (commande === 'suggestions') for (const mot of args) ligne({ mot, ...lireSuggestions(await session.appel('SearchService/SearchSuggestions', reqSuggestions(mot))) });
-    else if (commande === 'controle') for (const domaine of args) ligne(await controle(session, domaine));
-    else if (commande === 'paires') {
-      const annoncesDe = new Map();
-      for (const { annonceur, domaine } of args.map(lirePaire)) {
-        if (!annoncesDe.has(domaine)) annoncesDe.set(domaine, lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine }))));
-        ligne({ annonceur, domaine, correspond: annoncesDe.get(domaine).some(a => a.annonceur === annonceur) });
+    const { lignes, erreurs } = await enParallele(parts, async (part, sortie) => {
+      const session = await ouvrirSession(navigateur);
+      try {
+        await traiter(session, commande, part, sortie);
+      } finally {
+        await session.fermer().catch(() => {});
       }
-    } else if (commande === 'annonceur') {
-      const [annonceur, ...domaines] = args;
-      for (const domaine of domaines) {
-        const annonces = lireAnnonces(await session.appel('SearchService/SearchCreatives', reqAnnonces({ domaine })));
-        ligne({ annonceur, domaine, correspond: annonces.some(a => a.annonceur === annonceur) });
-      }
-    } else throw new Error(`commande inconnue : ${commande}`);
+    });
+    for (const l of lignes) typeof l === 'string' ? process.stdout.write(l) : ligne(l);
+    const erreur = pireErreur(erreurs);
+    if (erreur) throw erreur;
   } finally {
-    await session.fermer();
+    await navigateur.close();
   }
 }
 

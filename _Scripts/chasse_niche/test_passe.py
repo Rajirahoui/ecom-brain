@@ -481,82 +481,38 @@ def test_client_node():
         check("délai dépassé -> Frein", False)
     except ps.Frein:
         check("délai dépassé -> Frein", True)
+    echo = Path(tempfile.mkdtemp()) / "echo.mjs"
+    echo.write_text("process.stdout.write(JSON.stringify({args: process.argv.slice(2)}) + '\\n');", encoding="utf-8")
+    check("plusieurs onglets : --pages passé avant les éléments",
+          ps.client_node("controle", ["a.fr", "b.fr"], script=echo, pages=2) == [{"args": ["controle", "--pages", "2", "a.fr", "b.fr"]}])
+    check("un onglet : pas d'option", ps.client_node("controle", ["a.fr"], script=echo) == [{"args": ["controle", "a.fr"]}])
+    check("délai : 30 s par élément de l'onglet le plus chargé, plus 2 min", ps.delai_node(100, 20) == 270 and ps.delai_node(5, 1) == 270
+          and ps.delai_node(101, 20) == 300, (ps.delai_node(100, 20), ps.delai_node(5, 1), ps.delai_node(101, 20)))
 
 
 def test_client_paralleles():
-    print("deux Chrome ensemble")
-    import time as horloge
-    lots = []
-    def faux(sous_commande, part):
-        lots.append(list(part))
-        return [{"mot": m} for m in part]
-    obtenu = ps.client_paralleles("suggestions", list("abcde"), chromes=2, client=faux, pause=lambda s: None)
-    check("deux Chrome : le lot est coupé en deux moitiés qui se suivent", sorted(lots) == [["a", "b", "c"], ["d", "e"]], lots)
-    check("deux Chrome : les résultats gardent l'ordre du lot", obtenu == [{"mot": m} for m in "abcde"], obtenu)
-    lots.clear()
-    ps.client_paralleles("suggestions", ["a"], chromes=2, client=faux, pause=lambda s: None)
-    check("un seul élément : un seul Chrome", lots == [["a"]], lots)
-    pauses = []
-    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=faux, pause=pauses.append)
-    check("le second Chrome part 7,5 s après le premier : Google voit un appel toutes les 7,5 s", pauses == [7.5], pauses)
-    def lent(sous_commande, part):
-        horloge.sleep(0.4)
-        return [{"mot": m} for m in part]
-    debut = horloge.time()
-    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=lent, pause=lambda s: None)
-    check("les deux Chrome travaillent en même temps", horloge.time() - debut < 0.7, horloge.time() - debut)
-    def freine_la_fin(sous_commande, part):
-        if "d" in part:
-            raise ps.Frein([{"mot": "d"}])
-        return [{"mot": m} for m in part]
+    # Raji, 2026-11-02 : « c'est pas normal que tes sessions Chrome ont 40 Go ». Un Chrome par part pesait ~490 Mo :
+    # le lot part maintenant dans un seul Chrome, un onglet séparé par part (cookies à part, 15 s chacun, départs étalés).
+    print("un seul Chrome, un onglet par part")
+    appels = []
+    def faux(sous_commande, elements, pages=1):
+        appels.append((sous_commande, list(elements), pages))
+        return [{"mot": m} for m in elements]
+    obtenu = ps.client_paralleles("suggestions", list("abcde"), chromes=2, client=faux)
+    check("deux onglets : un seul appel, tout le lot", appels == [("suggestions", list("abcde"), 2)], appels)
+    check("les résultats du client sont rendus tels quels", obtenu == [{"mot": m} for m in "abcde"], obtenu)
+    appels.clear()
+    ps.client_paralleles("suggestions", ["a"], chromes=2, client=faux)
+    check("un seul élément : un seul onglet", appels == [("suggestions", ["a"], 1)], appels)
+    nettoyages = []
+    def freine(sous_commande, elements, pages=1):
+        raise ps.Frein([{"mot": "a"}])
     try:
-        ps.client_paralleles("suggestions", list("abcde"), chromes=2, client=freine_la_fin, pause=lambda s: None)
-        check("frein sur une moitié -> Frein", False)
+        ps.client_paralleles("suggestions", list("ab"), chromes=2, client=freine, nettoyer=lambda: nettoyages.append(1))
+        check("frein -> Frein", False)
     except ps.Frein as e:
-        check("frein sur une moitié -> Frein, avec les résultats des deux moitiés", e.partiels == [{"mot": m} for m in "abcd"], e.partiels)
-    def frein_et_illisible(sous_commande, part):
-        if "a" in part:
-            raise ps.Frein([{"mot": "a"}])
-        raise ps.Illisible([{"mot": "c"}])
-    try:
-        ps.client_paralleles("suggestions", list("abcd"), chromes=2, client=frein_et_illisible, pause=lambda s: None)
-        check("frein et réponse illisible -> Illisible", False)
-    except ps.Illisible as e:
-        check("frein et réponse illisible -> Illisible, résultats partiels gardés", e.partiels == [{"mot": "a"}, {"mot": "c"}], e.partiels)
-    def plante(sous_commande, part):
-        if "c" in part:
-            raise RuntimeError("panne")
-        return [{"mot": m} for m in part]
-    try:
-        ps.client_paralleles("suggestions", list("abcd"), chromes=2, client=plante, pause=lambda s: None)
-        check("erreur inattendue -> remontée telle quelle", False)
-    except RuntimeError as e:
-        check("erreur inattendue -> remontée telle quelle", str(e) == "panne", e)
-
-
-def test_client_paralleles_quatre_chrome():
-    # Raji, 2026-11-01 : quatre Chrome à l'essai. Chacun garde ses 15 s ; les départs s'étalent sur ces 15 s.
-    print("quatre Chrome ensemble")
-    lots, pauses = [], []
-    def faux(sous_commande, part):
-        lots.append(list(part))
-        return [{"mot": m} for m in part]
-    obtenu = ps.client_paralleles("suggestions", list("abcdefgh"), chromes=4, client=faux, pause=pauses.append)
-    check("quatre Chrome : le lot est coupé en quatre parts", sorted(lots) == [["a", "b"], ["c", "d"], ["e", "f"], ["g", "h"]], lots)
-    check("quatre Chrome : les résultats gardent l'ordre du lot", obtenu == [{"mot": m} for m in "abcdefgh"], obtenu)
-    check("quatre Chrome : un départ toutes les 3,75 s", pauses == [3.75] * 3, pauses)
-
-
-def test_client_paralleles_six_chrome():
-    # Raji, 2026-11-01 au soir : six Chrome, un départ toutes les 2,5 s.
-    print("six Chrome ensemble")
-    lots, pauses = [], []
-    def faux(sous_commande, part):
-        lots.append(list(part))
-        return [{"mot": m} for m in part]
-    ps.client_paralleles("suggestions", list("abcdefghijkl"), chromes=6, client=faux, pause=pauses.append)
-    check("six Chrome : le lot est coupé en six parts", len(lots) == 6 and sorted(sum(lots, [])) == list("abcdefghijkl"), lots)
-    check("six Chrome : un départ toutes les 2,5 s", pauses == [2.5] * 5, pauses)
+        check("frein -> Frein, résultats partiels gardés, Chrome nettoyés quand même", e.partiels == [{"mot": "a"}] and nettoyages == [1],
+              (e.partiels, nettoyages))
 
 
 def test_lots_suivent_les_chromes():
@@ -595,19 +551,20 @@ def test_vingt_chrome_et_nettoyage():
     print("vingt Chrome, mémoire surveillée, Chrome orphelins nettoyés")
     check("vingt Chrome par défaut", ps.CHROMES == 20, ps.CHROMES)
     check("lots de 100 à vingt Chrome", ps.taille_lot() == 100, ps.taille_lot())
-    lots = []
-    def faux(sous_commande, part):
-        lots.append(list(part))
-        return [{"mot": m} for m in part]
-    ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=faux, pause=lambda s: None,
+    pages = []
+    def faux(sous_commande, elements, onglets=1):
+        pages.append(onglets)
+        return [{"mot": m} for m in elements]
+    ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=lambda c, e, pages=1: faux(c, e, pages),
                          memoire_libre=lambda: 10)
-    check("mémoire libre sous 15 % : moitié moins de Chrome", len(lots) == 10, len(lots))
-    lots.clear()
-    ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=faux, pause=lambda s: None,
+    check("mémoire libre sous 15 % : moitié moins d'onglets", pages == [10], pages)
+    pages.clear()
+    ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=lambda c, e, pages=1: faux(c, e, pages),
                          memoire_libre=lambda: 30)
-    check("mémoire suffisante : tous les Chrome", len(lots) == 20, len(lots))
+    check("mémoire suffisante : tous les onglets", pages == [20], pages)
     nettoyages = []
-    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=faux, pause=lambda s: None, nettoyer=lambda: nettoyages.append(1))
+    ps.client_paralleles("suggestions", ["a", "b"], chromes=2, client=lambda c, e, pages=1: faux(c, e, pages),
+                         nettoyer=lambda: nettoyages.append(1))
     check("nettoyage après chaque lot", nettoyages == [1], nettoyages)
     profil = "/tmp/playwright_chromiumdev_profile-"
     processus = [
@@ -625,19 +582,32 @@ def test_vingt_chrome_et_nettoyage():
     check("sortie illisible : pas de chiffre", ps.lire_memoire_libre("rien") is None)
 
 
+def test_pression_memoire():
+    # Raji, 2026-11-02 : « c'est pas normal que tes sessions Chrome ont 40 Go ». La mémoire libre restait à 27-37 % pendant que
+    # le swap était plein : la passe lit aussi le niveau d'alerte mémoire de macOS (1 normal, 2 alerte, 4 critique).
+    print("alerte mémoire de macOS : moins de Chrome")
+    pages = []
+    def faux(sous_commande, elements, onglets=1):
+        pages.append(onglets)
+        return []
+    for niveau, attendu in ((1, 20), (2, 10), (4, 2)):
+        pages.clear()
+        ps.client_paralleles("suggestions", [f"m{i}" for i in range(40)], chromes=20, client=lambda c, e, pages=1: faux(c, e, pages),
+                             pression=lambda: niveau)
+        check(f"niveau d'alerte {niveau} : {attendu} onglets", pages == [attendu], pages)
+    check("niveau d'alerte lu sur sysctl", ps.lire_pression("2\n") == 2 and ps.lire_pression("") is None)
+
+
 def test_client_paralleles_lit_chromes_a_l_appel():
     print("le nombre de Chrome se lit à chaque lot")
-    lots = []
-    def faux(sous_commande, part):
-        lots.append(list(part))
-        return [{"mot": m} for m in part]
+    lus = []
     avant = ps.CHROMES
     ps.CHROMES = 3
     try:
-        ps.client_paralleles("suggestions", list("abcdef"), client=faux, pause=lambda s: None)
+        ps.client_paralleles("suggestions", list("abcdef"), client=lambda c, e, pages=1: lus.append(pages) or [])
     finally:
         ps.CHROMES = avant
-    check("CHROMES changé en cours de passe : pris au lot suivant", len(lots) == 3, lots)
+    check("CHROMES changé en cours de passe : pris au lot suivant", lus == [3], lus)
 
 
 def test_cli_frein_repasse_a_deux_chrome():
@@ -857,10 +827,9 @@ def main():
     test_decisions_retenues()
     test_client_node()
     test_client_paralleles()
-    test_client_paralleles_quatre_chrome()
-    test_client_paralleles_six_chrome()
     test_lots_suivent_les_chromes()
     test_vingt_chrome_et_nettoyage()
+    test_pression_memoire()
     test_client_paralleles_lit_chromes_a_l_appel()
     test_cli_frein_repasse_a_deux_chrome()
     test_cli_deux_chrome()

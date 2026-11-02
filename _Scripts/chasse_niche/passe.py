@@ -86,11 +86,18 @@ class TriAttendu(Exception):
         self.domaines = domaines
 
 
-def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPARENCY, delai: float | None = None) -> list[dict]:
+def delai_node(n_elements: int, pages: int = 1) -> int:
+    """Délai d'un appel à transparency.mjs : 30 s par élément de l'onglet le plus chargé, plus 2 min de lancement."""
+    return 120 + 30 * -(-n_elements // max(1, pages))
+
+
+def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPARENCY, delai: float | None = None,
+                pages: int = 1) -> list[dict]:
     # Un Chrome figé ne doit pas bloquer une chasse de plusieurs jours : passé le délai, on tue tout le groupe
     # (Node et son Chrome) et on traite l'arrêt comme un frein, la passe reprendra où elle en est.
-    delai = delai if delai is not None else 120 + 30 * len(elements)
-    proc = subprocess.Popen(["node", str(script), sous_commande, *elements], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+    delai = delai if delai is not None else delai_node(len(elements), pages)
+    option = ["--pages", str(pages)] if pages > 1 else []
+    proc = subprocess.Popen(["node", str(script), sous_commande, *option, *elements], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                             text=True, start_new_session=True)
     try:
         sortie, erreurs = proc.communicate(timeout=delai)
@@ -113,9 +120,10 @@ def client_node(sous_commande: str, elements: list[str], script: Path = TRANSPAR
 # Raji, 2026-11-01 : quatre Chrome à l'essai (« si ça marche pas, tu repasses »), sans aucun frein pendant toute la passe 14 ;
 # le soir même, six puis onze Chrome, et vingt la nuit suivante. Chacun garde ses 15 s entre deux appels, les départs
 # s'étalent sur ces 15 s : à vingt, Google voit un appel toutes les 0,75 s. Au premier frein, la passe repasse à deux.
+# Depuis le 2026-11-02 (« tes sessions Chrome ont 40 Go »), ce sont vingt onglets séparés d'un seul Chrome, chacun avec
+# ses cookies et ses 15 s : vingt Chrome pesaient ~490 Mo chacun, dont ~260 Mo de moteur que les onglets partagent.
 CHROMES = 20
 CHROMES_APRES_FREIN = 2
-ECART_CHROME = 15  # secondes entre deux appels d'un même Chrome (ECART_MS de transparency.mjs)
 # Mots ou domaines par Chrome et par lot : avec des lots de 20, six Chrome ne faisaient que 4 appels chacun après leur
 # lancement (15 sites contrôlés par minute au lieu de 18), et onze n'en feraient que 2.
 PAR_CHROME = 5
@@ -135,6 +143,20 @@ MARQUE_PROFIL = "playwright_chromiumdev_profile"
 def lire_memoire_libre(sortie: str) -> int | None:
     m = re.search(r"memory free percentage:\s*(\d+)%", sortie)
     return int(m.group(1)) if m else None
+
+
+def lire_pression(sortie: str) -> int | None:
+    sortie = sortie.strip()
+    return int(sortie) if sortie.isdigit() else None
+
+
+def pression_memoire() -> int | None:
+    """Niveau d'alerte mémoire de macOS : 1 normal, 2 alerte, 4 critique (Raji, 2026-11-02 : swap plein à 27 % de mémoire libre)."""
+    try:
+        return lire_pression(subprocess.run(["sysctl", "-n", "kern.memorystatus_vm_pressure_level"], capture_output=True, text=True,
+                                            timeout=20).stdout)
+    except (OSError, subprocess.SubprocessError):
+        return None
 
 
 def memoire_libre_pct() -> int | None:
@@ -178,18 +200,22 @@ def nettoyer_chrome_orphelins(lister=None, tuer=None, profils=None, supprimer=No
     return len(orphelins)
 
 
-def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int | None = None, pause=time.sleep,
-                      memoire_libre=None, nettoyer=None) -> list[dict]:
-    """Partage un lot entre plusieurs Chrome, une part chacun, et rend les résultats dans l'ordre du lot.
+def client_paralleles(sous_commande: str, elements: list[str], client=None, chromes: int | None = None,
+                      memoire_libre=None, nettoyer=None, pression=None) -> list[dict]:
+    """Envoie un lot à un seul Chrome, qui le partage entre plusieurs onglets séparés (une part chacun, ses propres
+    cookies, 15 s entre deux appels, départs étalés sur ces 15 s) et rend les résultats dans l'ordre du lot.
     Sans `chromes`, prend CHROMES au moment de l'appel : un frein en cours de passe le fait baisser.
-    `memoire_libre` et `nettoyer` protègent le Mac de Raji (voir client_surveille)."""
+    `memoire_libre`, `pression` et `nettoyer` protègent le Mac de Raji (voir client_surveille)."""
     client = client or client_node
     chromes = CHROMES if chromes is None else chromes
     libre = memoire_libre() if memoire_libre else None
-    if libre is not None and libre < MEMOIRE_MIN:
+    niveau = pression() if pression else None
+    if niveau is not None and niveau >= 4:
+        chromes = CHROMES_APRES_FREIN
+    elif (libre is not None and libre < MEMOIRE_MIN) or (niveau is not None and niveau >= 2):
         chromes = max(CHROMES_APRES_FREIN, chromes // 2)
     try:
-        return _repartir(sous_commande, elements, client, chromes, pause)
+        return client(sous_commande, elements, pages=max(1, min(chromes, len(elements))))
     finally:
         if nettoyer:
             nettoyer()
@@ -197,40 +223,8 @@ def client_paralleles(sous_commande: str, elements: list[str], client=None, chro
 
 def client_surveille(sous_commande: str, elements: list[str]) -> list[dict]:
     """Client de la passe : mémoire du Mac lue avant chaque lot, Chrome orphelins nettoyés après (Raji, 2026-11-02)."""
-    return client_paralleles(sous_commande, elements, memoire_libre=memoire_libre_pct, nettoyer=nettoyer_chrome_orphelins)
-
-
-def _repartir(sous_commande: str, elements: list[str], client, chromes: int, pause) -> list[dict]:
-    taille = -(-len(elements) // chromes)
-    parts = [elements[i:i + taille] for i in range(0, len(elements), taille)] if elements else []
-    if len(parts) <= 1:
-        return client(sous_commande, elements)
-    resultats: list = [None] * len(parts)
-    erreurs: list = [None] * len(parts)
-
-    def travailler(k: int) -> None:
-        try:
-            resultats[k] = client(sous_commande, parts[k])
-        except Exception as e:  # remontée une fois les autres Chrome finis, pour garder leurs résultats
-            erreurs[k] = e
-
-    fils = []
-    for k in range(len(parts)):
-        if k:
-            pause(ECART_CHROME / chromes)
-        fil = threading.Thread(target=travailler, args=(k,))
-        fil.start()
-        fils.append(fil)
-    for fil in fils:
-        fil.join()
-    partiels = [r for k in range(len(parts)) for r in (resultats[k] if erreurs[k] is None else getattr(erreurs[k], "partiels", []))]
-    for e in erreurs:
-        if e is not None and not isinstance(e, Arret):
-            raise e
-    for classe in (Illisible, Frein):
-        if any(isinstance(e, classe) for e in erreurs):
-            raise classe(partiels)
-    return partiels
+    return client_paralleles(sous_commande, elements, memoire_libre=memoire_libre_pct, nettoyer=nettoyer_chrome_orphelins,
+                             pression=pression_memoire)
 
 
 def _lots(liste: list, n: int) -> list[list]:
