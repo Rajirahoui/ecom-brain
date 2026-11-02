@@ -65,6 +65,20 @@ def article_ids(env, blog_handle):
     return blog["id"], {a["handle"]: a for a in blog["articles"]["nodes"]}
 
 
+def entree_creation(blog_id, fiche, auteur):
+    """L'entree d'articleCreate : brouillon, SANS date.
+
+    `isPublished: False` est obligatoire, sinon articleCreate publie sur-le-champ.
+    `publishDate` est volontairement ABSENT : la poser ici programmerait un article
+    dont le corps est encore le placeholder. Si `envoyer` echoue juste apres, l'article
+    partirait en ligne a sa date avec « En cours. » Sans date, il reste un brouillon
+    muet qui ne peut jamais surfacer. C'est `envoyer` qui pose la date, une fois le
+    corps rempli.
+    """
+    return {"blogId": blog_id, "title": fiche["titre"], "handle": fiche["handle"],
+            "author": {"name": auteur}, "body": "<p>En cours.</p>", "isPublished": False}
+
+
 def creer_vide(env, blog_id, fiche, auteur):
     """Cree l'article en brouillon, sans corps : `envoyer` le remplit juste apres.
 
@@ -75,18 +89,22 @@ def creer_vide(env, blog_id, fiche, auteur):
     requete = """mutation($article: ArticleCreateInput!){
       articleCreate(article: $article){
         article{ id handle isPublished } userErrors{ field message } } }"""
-    entree = {"blogId": blog_id, "title": fiche["titre"], "handle": fiche["handle"],
-              "author": {"name": auteur}, "body": "<p>En cours.</p>",
-              "isPublished": False}
-    if fiche.get("publier_le"):
-        entree["publishDate"] = fiche["publier_le"]
-    r = graphql(env, requete, {"article": entree})["data"]["articleCreate"]
+    r = graphql(env, requete,
+                {"article": entree_creation(blog_id, fiche, auteur)})["data"]["articleCreate"]
     if r["userErrors"]:
         raise RuntimeError(f"{fiche['handle']} : {r['userErrors']}")
     return r["article"]
 
 
-def envoyer(env, fiche, auteur, article, publier):
+def envoyer(env, fiche, auteur, article, publier, forcer=False):
+    """Pousse le corps local sur la boutique.
+
+    Un article DEJA PUBLIE n'est pas touche sans `--forcer` : Raji corrige dans
+    l'admin en parallele, et ecraser une page indexee par le fichier local lui ferait
+    perdre ses retouches sans que rien ne le signale.
+    """
+    if article["isPublished"] and not forcer:
+        return None, 0
     html = (ICI / "articles" / f"{fiche['handle']}.html").read_text()
     faq = faq_du_corps(html)
     if len(faq) < 4:
@@ -121,12 +139,38 @@ def envoyer(env, fiche, auteur, article, publier):
     return r["article"], len(faq)
 
 
+def autotest():
+    rates = []
+    e = entree_creation("gid://b/1", {"titre": "T", "handle": "h",
+                                      "publier_le": "2099-01-01T08:00:00Z"}, "Raji R.")
+    if "publishDate" in e:
+        rates.append("entree_creation pose une date : un placeholder pourrait etre programme")
+    if e.get("isPublished") is not False:
+        rates.append("entree_creation ne force pas isPublished a False")
+
+    vu = {}
+    faux = {"id": "gid://a/1", "handle": "deja", "isPublished": True}
+    rendu, n = envoyer(vu, {"handle": "deja"}, "Raji R.", faux, True)
+    if rendu is not None:
+        rates.append("un article deja publie a ete pousse sans --forcer")
+
+    for r in rates:
+        print("   -", r)
+    print("ECHEC des cas" if rates else "Cas d'envoi : conformes.")
+    return 1 if rates else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--publier", action="store_true")
     ap.add_argument("--brouillon", action="store_true")
     ap.add_argument("--un")
+    ap.add_argument("--forcer", action="store_true",
+                    help="ecrase le corps d'un article deja publie")
+    ap.add_argument("--autotest", action="store_true")
     args = ap.parse_args()
+    if args.autotest:
+        return autotest()
     if args.publier == args.brouillon:
         ap.error("choisir --publier ou --brouillon")
 
@@ -149,7 +193,11 @@ def main():
         if not article:
             article = creer_vide(env, blog_id, fiche, manifeste["auteur"])
             print(f"{fiche['handle']:28} créé en brouillon")
-        rendu, n = envoyer(env, fiche, manifeste["auteur"], article, args.publier)
+        rendu, n = envoyer(env, fiche, manifeste["auteur"], article, args.publier,
+                           args.forcer)
+        if rendu is None:
+            print(f"{fiche['handle']:28} déjà publié, non touché (--forcer pour écraser)")
+            continue
         if rendu["isPublished"]:
             etat = "publié"
         elif rendu["publishedAt"]:

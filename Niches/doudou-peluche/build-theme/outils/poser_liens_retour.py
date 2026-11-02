@@ -40,10 +40,15 @@ LIENS = [
 
 def articles_en_ligne():
     env = charger_env(ENV)
-    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:60){
-      nodes{ id handle body } } } } }"""
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:250){
+      nodes{ id handle body isPublished } } } } }"""
     noeuds = graphql(env, requete, {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
     return {a["handle"]: a for a in noeuds["articles"]["nodes"]}
+
+
+def cible_de(phrase):
+    m = re.search(r'href="/blogs/conseils/([a-z0-9\-]+)"', phrase)
+    return m.group(1) if m else None
 
 
 def inserer(corps, phrase):
@@ -68,6 +73,13 @@ def test():
             rates.append(f"{handle} : inserer n'est pas idempotente")
         if H2_PAA in c and une.index(phrase) > une.index(H2_PAA):
             rates.append(f"{handle} : phrase posee apres la H2 des PAA")
+        # Le garde-fou de date : poser vers une cible non publiee sert un 404.
+        cible = cible_de(phrase)
+        if not cible:
+            rates.append(f"{handle} : aucune cible lisible dans la phrase")
+        elif (en_ligne.get(cible) or {}).get("isPublished"):
+            rates.append(f"{handle} : la cible {cible} est deja en ligne, "
+                         f"le cas du garde-fou ne se teste plus")
     for r in rates:
         print("   -", r)
     print("ECHEC des cas" if rates else f"Cas : conformes ({len(LIENS)} liens prevus).")
@@ -86,7 +98,14 @@ def main():
     retirer = "--retirer" in sys.argv
     poses = 0
     for handle, phrase in LIENS:
-        a = en_ligne[handle]
+        a = en_ligne.get(handle)
+        if a is None:
+            raise SystemExit(f"article introuvable en ligne : {handle}")
+        cible = cible_de(phrase)
+        if not retirer and not (en_ligne.get(cible) or {}).get("isPublished"):
+            print(f"  SAUTE     {handle} : la cible {cible} n'est pas en ligne, "
+                  f"le lien serait un 404")
+            continue
         neuf = a["body"].replace(phrase + "\n", "").replace(phrase, "") if retirer \
             else inserer(a["body"], phrase)
         if neuf == a["body"]:
