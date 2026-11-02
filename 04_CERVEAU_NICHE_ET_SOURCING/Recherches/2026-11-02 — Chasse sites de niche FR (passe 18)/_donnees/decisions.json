@@ -1,0 +1,240 @@
+[
+ {
+  "domaine": "frenchybeauty.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "championhelmets.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste de l'équipement moto (3 417 produits)"
+ },
+ {
+  "domaine": "chiaracolombini.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste du mobilier et de la déco de designers"
+ },
+ {
+  "domaine": "connox.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du design"
+ },
+ {
+  "domaine": "parfumerie-burdin.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "parfumerie (gate HALAL)"
+ },
+ {
+  "domaine": "gilac.com",
+  "garde": true,
+  "niche": "bacs et caisses plastiques",
+  "vendeur": "GILAC, fabricant français pour professionnels",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "gemmyo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de bijoux femme"
+ },
+ {
+  "domaine": "reins.cc",
+  "garde": true,
+  "niche": "chaussures de cyclisme",
+  "vendeur": "Reins",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "classicride.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste de l'équipement moto vintage (3 216 produits)"
+ },
+ {
+  "domaine": "gabaky.com",
+  "garde": true,
+  "niche": "jeu Gabaky (mono-produit)",
+  "vendeur": "Gabaky",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "nicolasleforestier.fr",
+  "garde": true,
+  "niche": "matériel forestier (fendeuses, scies, câbles)",
+  "vendeur": "Nicolas le Forestier",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lycamobile.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "opérateur téléphonique, pas un objet"
+ },
+ {
+  "domaine": "profolio.eu",
+  "garde": true,
+  "niche": "films de protection de table",
+  "vendeur": "Profolio GmbH",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lafourche.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "nourriture (épicerie bio)"
+ },
+ {
+  "domaine": "77diamonds.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux en diamant (gate HALAL)"
+ },
+ {
+  "domaine": "allpneus.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du pneu"
+ },
+ {
+  "domaine": "tresordupatrimoine.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste des objets de collection"
+ },
+ {
+  "domaine": "trmgarage.com",
+  "garde": true,
+  "niche": "mobilier de garage",
+  "vendeur": "TRM GARAGE SAS",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "rainette-shop.com",
+  "garde": true,
+  "niche": "accessoires réfléchissants",
+  "vendeur": "Rainette",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "inkstore.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste des fournitures de bureau et loisirs créatifs"
+ },
+ {
+  "domaine": "bazarchic.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "ventes privées généralistes"
+ },
+ {
+  "domaine": "juicers.ie",
+  "garde": true,
+  "niche": "extracteurs de jus",
+  "vendeur": "ENHANCING HEALTH & WELLNESS LIMITED (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "omjuicers.fr",
+  "garde": true,
+  "niche": "extracteurs de jus",
+  "vendeur": "Om Juicers Sàrl, société suisse",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "angeljuicers.eu",
+  "garde": true,
+  "niche": "extracteurs de jus",
+  "vendeur": "Angeljuicers.eu",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "itluggage.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de bagages (boutique officielle)"
+ },
+ {
+  "domaine": "beka-cookware.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue d'ustensiles de cuisson"
+ },
+ {
+  "domaine": "maletasgreenwich.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "enseigne de bagagerie avec magasins"
+ },
+ {
+  "domaine": "billy-trimmer.com",
+  "garde": true,
+  "niche": "tondeuse Billy (mono-produit)",
+  "vendeur": "Billy trimmer",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "vancassotableware.com",
+  "garde": true,
+  "niche": "services de table",
+  "vendeur": "société chinoise de Shenzhen",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "sensepro-toothbrush.com",
+  "garde": true,
+  "niche": "brosse à dents SensePro (mono-produit)",
+  "vendeur": "ECOM CONCEPT SP. Z O.O., société polonaise",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "tbdeyewear.com",
+  "garde": true,
+  "niche": "lunettes",
+  "vendeur": "AVFA SRLS, société italienne",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "engoeyewear.com",
+  "garde": true,
+  "niche": "lunettes connectées (mono-produit)",
+  "vendeur": "Engo",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "jiffysteamer.biz",
+  "garde": true,
+  "niche": "défroisseurs vapeur Jiffy et pièces",
+  "vendeur": "Van der A Naaimachines B.V.",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "gecko-steamer.com",
+  "garde": true,
+  "niche": "nettoyeurs vapeur",
+  "vendeur": "SALAMANDRES DEVELOPPEMENT (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
