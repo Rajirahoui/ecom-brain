@@ -10,9 +10,15 @@ FileNotFoundError.
 La phrase est inseree juste avant la H2 des PAA, et la fonction est idempotente : une
 phrase deja presente n'est pas reposee.
 
+ATTENTION a la date : un lien ne se pose que si sa CIBLE est deja en ligne. Les trois
+cibles ci-dessous paraissent entre le 09 et le 20/11, alors que les trois sources sont
+publiees depuis longtemps. Poser avant la parution de la cible, c'est servir un 404 au
+lecteur. Le script refuse donc de poser un lien dont la cible n'est pas publiee.
+
 Usage : python3 poser_liens_retour.py --test   # les cas, sans rien ecrire
         python3 poser_liens_retour.py --blanc  # montre ce qui serait pose
-        python3 poser_liens_retour.py          # pose les liens
+        python3 poser_liens_retour.py          # pose les liens dont la cible est en ligne
+        python3 poser_liens_retour.py --retirer
 """
 import re
 import sys
@@ -42,6 +48,19 @@ LIENS = [
 ]
 
 
+def etat_en_ligne():
+    """{handle: isPublished} pour tout le blog."""
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:80){
+      nodes{ handle isPublished } } } } }"""
+    noeuds = gql(requete, {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
+    return {a["handle"]: a["isPublished"] for a in noeuds["articles"]["nodes"]}
+
+
+def cible_de(phrase):
+    m = re.search(r'href="/blogs/conseils/([a-z0-9\-]+)"', phrase)
+    return m.group(1) if m else None
+
+
 def corps_en_ligne(handle):
     """Le corps HTML servi par Shopify, pas celui du disque."""
     requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:60){
@@ -61,6 +80,19 @@ def inserer(corps, phrase):
     if not m:
         return corps + "\n" + phrase
     return corps[:m.start()] + phrase + "\n" + corps[m.start():]
+
+
+def _ecrire(handle, corps):
+    ident = gql("""query($q:String!){ blogs(first:1, query:$q){ nodes{
+                 articles(first:80){ nodes{ id handle } } } } }""",
+                {"q": f"handle:{BLOG}"})["data"]["blogs"]["nodes"][0]
+    gid = next(a["id"] for a in ident["articles"]["nodes"] if a["handle"] == handle)
+    r = gql("""mutation($id:ID!, $article:ArticleUpdateInput!){
+             articleUpdate(id:$id, article:$article){ article{ handle }
+             userErrors{ field message } } }""",
+            {"id": gid, "article": {"body": corps}})["data"]["articleUpdate"]
+    if r["userErrors"]:
+        raise SystemExit(f"{handle} : {r['userErrors']}")
 
 
 def poser_lien(handle, phrase, ecrire=True):
@@ -117,12 +149,35 @@ def main():
     if "--test" in sys.argv:
         return test()
     blanc = "--blanc" in sys.argv
+    retirer = "--retirer" in sys.argv
+    etat = etat_en_ligne()
     poses = 0
     for handle, phrase in LIENS:
+        cible = cible_de(phrase)
+        if not retirer and not etat.get(cible):
+            print(f"  SAUTE     {handle} : la cible {cible} n'est pas en ligne, "
+                  f"le lien serait un 404")
+            continue
+        if retirer:
+            corps = corps_en_ligne(handle)
+            neuf = corps.replace(phrase + "\n", "").replace(phrase, "")
+            if neuf == corps:
+                print(f"  rien     {handle}")
+                continue
+            if not blanc:
+                _ecrire(handle, neuf)
+                local = RACINE / "articles" / f"{handle}.html"
+                if local.exists():
+                    tl = local.read_text(encoding="utf-8")
+                    local.write_text(tl.replace(phrase + "\n", "").replace(phrase, ""),
+                                     encoding="utf-8")
+            print(f"  retire   {handle}")
+            poses += 1
+            continue
         change, _ = poser_lien(handle, phrase, ecrire=not blanc)
         print(f"  {'poserait' if blanc else ('pose' if change else 'deja la')}  {handle}")
         poses += change
-    print(f"{poses} lien(s) {'a poser' if blanc else 'posés'}")
+    print(f"{poses} lien(s) traités")
     return 0
 
 
