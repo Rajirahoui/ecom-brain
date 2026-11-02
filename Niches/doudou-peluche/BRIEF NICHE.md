@@ -139,6 +139,7 @@ Pistes issues du terrain : doudou seul ; **lot de deux identiques** (maison et c
 **Décisions de Raji du 11/10 (maquette v2)** :
 - **Livraison toujours offerte** : affichée comme telle, sans seuil ni barre de progression.
 - **« En double »** : le deuxième doudou identique avec un **petit avantage réel et permanent** (**5 € de moins sur le second**, fixé par Raji le 2026-10-22), jamais de prix barré fictif.
+- **Palier trio ajouté le 2026-11-02** : **15 € de moins sur un trio** (remise automatique « 1 + 1 + 1 », achat 2 le 3e à -15 €, 1 usage par commande, périmètre doudou et peluche). Les deux remises ne se combinent pas : Shopify garde la meilleure, donc -5 € à deux articles et -15 € dès trois, plafond compris. Mesuré au panier réel : 74,70 € devient 59,70 €.
 
 ## 5. Preuve
 
