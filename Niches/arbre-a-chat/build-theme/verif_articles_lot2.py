@@ -75,7 +75,10 @@ def controles_corps(a, body):
         e.append("H2 des PAA absente")
     else:
         qs = [texte(q) for q in re.findall(r"<h3[^>]*>(.*?)</h3>", m.group(1), re.S)]
-        if len(qs) < 5:
+        if forme == "court":
+            if not 4 <= len(qs) <= 5:
+                e.append(f"{len(qs)} PAA dans le corps, attendu 4 a 5")
+        elif len(qs) < 5:
             e.append(f"{len(qs)} PAA, 5 minimum")
         manquantes = [q["q"] for q in faq if q["q"] not in qs]
         if manquantes:
@@ -197,7 +200,25 @@ ARTICLE_PIEGE_COURT = (
 FICHE_PIEGE_COURT = {"format": "court", "faq": [], "enrichi": True}
 
 
+PAA_PIEGE_COURT = (
+    '<div class="ch-retenir"><li></li><li></li><li></li><li></li></div>'
+    '<div class="ch-toc"><span class="ch-toc-t">SOMMAIRE</span></div>'
+    '<h2>Les questions que Google pose</h2>'
+    + "".join(f"<h3>Question {i} ?</h3><p>Reponse.</p>" for i in range(1, 7))
+)
+
+
 def negatif():
+    # En format court la FAQ est bornee des deux cotes : 6 questions est un refus,
+    # 4 n'en est pas un. Le controle du corps doit dire la meme chose que celui
+    # de la fiche, sinon un article a 4 PAA passe la fiche et echoue sur le corps.
+    _, e6 = controles_corps({"format": "court", "faq": []}, PAA_PIEGE_COURT)
+    trop = [x for x in e6 if "PAA" in x]
+    if not trop:
+        print("ECHEC : 6 PAA en format court devrait etre refuse")
+        return 1
+    print("  6 PAA en court :", trop[0])
+
     mots, e = controles_corps(FICHE_PIEGE_COURT, ARTICLE_PIEGE_COURT)
     # Motifs choisis pour n'etre satisfaits QUE par le controle visé : « H2 » tout court
     # etait deja leve par « H2 des PAA absente », qui n'a rien a voir avec le compte.
