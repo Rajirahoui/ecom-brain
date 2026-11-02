@@ -8,6 +8,19 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : vingt Chrome avec nettoyage, passe 16 livrée (14 sites), mots simples en six langues pour la passe 17
+
+**Contexte.** Raji a demandé vingt Chrome et plus de sous-agents pour le tri, « et nettoie-les à chaque fois pour pas qu'il surcharge mon PC ». Il a validé vestiaire-pro.fr (vêtements de travail, passe 15).
+
+**Fait.**
+- Vingt Chrome (commit d89f898, en TDD) : lots de 100. Avant chaque lot, la passe lit la mémoire libre du Mac (sous 15 %, moitié moins de Chrome). Après chaque lot, elle tue les Chrome de la chasse restés sans parent et supprime leurs profils temporaires. Un Chrome orphelin tournait depuis 13 h. La mémoire libre est remontée de 27 % à 37 %. Aucun frein de Google.
+- Mesure du rendement des mots : en passes 14 et 15, les mots composés n'ont ramené que 19 à 100 domaines, contre 1 716 à 3 588 pour les mots simples. La passe 16, faite seulement de mots composés, n'a trouvé que 29 domaines neufs, mais très ciblés.
+- Passe 16 : 29 domaines triés, 23 gardés, 33 candidats, 14 sites livrés (vélos pliants, pergolas en bois, buts de foot, lampes 3D, balles de golf, billards et babyfoots, piscines, canicross, pierre naturelle, bulbes, salle de bain, traitement de l'eau, kayak et surf, bois de décoration). Commit 8b0568c.
+- vestiaire-pro.fr inscrit au registre.
+- Au total, 1 080 sites livrés depuis le 27-10.
+
+**Prochaine étape.** Passe 17 lancée vers 1 h 15 : 424 mots simples en six langues (français, anglais, allemand, néerlandais, espagnol, italien), 100 fichiers de base, vingt Chrome. Les boutiques étrangères qui font de la pub en France comptent.
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 15 livrée (87 sites), six puis onze Chrome, passe 16 lancée
 
 **Contexte.** Passe 15 lancée le 01-11 vers 20 h 50 sur 725 mots (objets du quotidien en mots composés, plus outils, auto et matériel pro). Raji a demandé deux Chrome de plus vers 21 h 50, puis cinq de plus vers 23 h 40.
