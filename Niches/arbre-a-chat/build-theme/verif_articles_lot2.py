@@ -308,19 +308,22 @@ def negatif_liens_guides():
     etat = {a["handle"]: a for a in noeuds["articles"]["nodes"]}
     rates = []
 
-    err = controler_liens_guides({"a": ("2026-11-10T08:00:00Z", set())}, etat)
+    err = controler_liens_guides({"a": ("2026-11-10T08:00:00Z", set(), "court")}, etat)
     if not any("aucun lien" in x for x in err.get("a", [])):
-        rates.append(f"un article sans lien de guide n'est pas refuse : {err}")
+        rates.append(f"un article court sans lien de guide n'est pas refuse : {err}")
+    err = controler_liens_guides({"a": ("2026-11-10T08:00:00Z", set(), "long")}, etat)
+    if err.get("a"):
+        rates.append(f"un article long sans lien de guide est refuse a tort : {err}")
 
     tard = next((h for h, a in etat.items()
                  if not a["isPublished"] and a["publishedAt"] > "2026-11-10"), None)
     if tard:
-        err = controler_liens_guides({"a": ("2026-11-06T08:00:00Z", {tard})}, etat)
+        err = controler_liens_guides({"a": ("2026-11-06T08:00:00Z", {tard}, "long")}, etat)
         if not any("apr" in x for x in err.get("a", [])):
             rates.append(f"un lien vers un guide publie plus tard n'est pas refuse : {err}")
 
     tot = next((h for h, a in etat.items() if a["isPublished"]), None)
-    err = controler_liens_guides({"a": ("2026-11-20T08:00:00Z", {tot})}, etat)
+    err = controler_liens_guides({"a": ("2026-11-20T08:00:00Z", {tot}, "court")}, etat)
     if err.get("a"):
         rates.append(f"un lien vers un guide deja paru est refuse a tort : {err}")
 
@@ -331,11 +334,18 @@ def negatif_liens_guides():
 
 
 def controler_liens_guides(par_handle, etat):
-    """{handle: [erreurs]} — par_handle vaut {handle: (date de parution, {cibles})}."""
+    """{handle: [erreurs]} — par_handle vaut {handle: (date, {cibles}, format)}.
+
+    Deux exigences de portee differente :
+    - le lien vers un autre guide est une regle du FORMAT COURT (recette section 8).
+      Les lots longs lui sont anterieurs, on ne les refuse pas retroactivement.
+    - le lien vers un guide publie plus tard est un 404 pour le lecteur, quel que
+      soit le format et quel que soit l'age de l'article.
+    """
     erreurs = {}
-    for handle, (ma_date, cibles) in par_handle.items():
+    for handle, (ma_date, cibles, forme) in par_handle.items():
         e = []
-        if not cibles:
+        if forme == "court" and not cibles:
             e.append("aucun lien vers un autre guide : le lot ne se tient pas")
         for c in sorted(cibles):
             a = etat.get(c)
@@ -405,7 +415,7 @@ def main():
         mots_de[a["handle"]], e = controles_corps(a, body)
         fautes[a["handle"]] = e + controles_fiche(a)
         liens[a["handle"]] = liens_internes(body)
-        guides[a["handle"]] = (a["publish"], liens_guides(body))
+        guides[a["handle"]] = (a["publish"], liens_guides(body), a.get("format", "long"))
 
     if not hors_ligne and liens:
         for handle, erreurs in controler_cibles(liens).items():
