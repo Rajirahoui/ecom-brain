@@ -1,0 +1,827 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "megadental.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09271241268434829313/creative/CR15279273931349950465?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR09271241268434829313",
+   "nom": "MEGA Dental"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "demivolte.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13687156630196584449/creative/CR00999208610812657665?region=FR",
+   "debut": "2023-06-08",
+   "fin": "2026-11-01",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR13687156630196584449",
+   "nom": "DEMI-VOLTE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Sellerie en ligne Demivolte - Spécialiste matériel équitation 100% français",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "aparanjanparis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06397951852998033409/creative/CR00936813250081718273?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06397951852998033409",
+   "nom": "APARANJAN"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 980,
+   "titres": [
+    "bague manele",
+    "boucle star",
+    "boucle boule xxs",
+    "collier osiris",
+    "bracelet osiris",
+    "bague fidji",
+    "bague contour zircon",
+    "bague napoleon",
+    "bracelet andalouse",
+    "bracelet madone",
+    "collier cancun",
+    "chaine de cheville cancun"
+   ]
+  }
+ },
+ {
+  "domaine": "minuitsurterre.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10209610636707495937/creative/CR15879537014450683905?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR10209610636707495937",
+   "nom": "Minuit sur Terre"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 407,
+   "titres": [
+    "virgule noir",
+    "mira noir",
+    "stellan grand cru",
+    "stellan noir",
+    "virevolte renard",
+    "virevolte blanc",
+    "virevolte cannelle",
+    "stellan bleu minuit",
+    "ceres camel",
+    "anse lacage bleu minuit",
+    "anse lacage rouge baiser",
+    "anse lacage grand cru"
+   ]
+  }
+ },
+ {
+  "domaine": "streamingvalley.nl",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17735950557002072065/creative/CR16547769501198843905?region=FR",
+   "debut": "2023-05-16",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR17735950557002072065",
+   "nom": "Streaming Valley BV"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "textrend.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15861511071069110273/creative/CR16799807905934082049?region=FR",
+   "debut": "2023-05-30",
+   "fin": "2026-11-01",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR15861511071069110273",
+   "nom": "TexTrend Sp. z o.o."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4116,
+   "titres": [
+    "page introuvable",
+    "meilleures ventes",
+    "nouveaux produits",
+    "tissu brut en coton 120gm2 160cm",
+    "tissu brut en coton 260g m2 155cm",
+    "tissu brut en coton 260g m2 220cm",
+    "coton imprime etoiles 20mm blanches sur fond bleu fonce",
+    "coton imprime pois 4mm blancs sur fond beige",
+    "coton imprime pois 4mm bleus sur fond blanc",
+    "coton imprime pois 4mm blancs sur fond bleu marine",
+    "coton imprime pois 4mm blancs sur fond rose",
+    "coton imprime pois 4mm blancs sur fond gris"
+   ]
+  }
+ },
+ {
+  "domaine": "sykz.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18291357259361419265/creative/CR13189390673872158721?region=FR",
+   "debut": "2023-05-25",
+   "fin": "2026-11-01",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR18291357259361419265",
+   "nom": "Sykz"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 998,
+   "titres": [
+    "parfums de niche oud kamari eau de parfum mixte",
+    "tiziana terenzi kirke extrait de parfum pour homme",
+    "hugo boss unlimited for man eau de toilette pour homme",
+    "dolce gabbana by eau de parfum pour homme",
+    "montblanc lady emblem eau de parfum pour femme",
+    "versace eros eau de parfum pour homme",
+    "jean paul gaultier scandal eau de toilette pour homme",
+    "burberry london for men eau de toilette pour homme",
+    "jacomo jacomo de jacomo eau de toilette pour homme",
+    "korloff pour homme eau de parfum pour homme",
+    "korloff miss korloff eau de parfum pour femme",
+    "rochas girl eau de toilette pour femme"
+   ]
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "automation24.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18140905018839007233/creative/CR07058816855925850113?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR18140905018839007233",
+   "nom": "Automation24 GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "techbuyer.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03244914175142526977/creative/CR16706985381970575361?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR03244914175142526977",
+   "nom": "Techbuyer limited"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 8032,
+   "titres": [
+    "hynix 029gm8 64gb 4drx4 pc4 19200t ddr4 2400mhz ram 029gm8",
+    "dell adnh 64gb 4rx4 pc4 21300v ddr4 2666mhz server memory ad",
+    "dell 04gn49 300gb 6gbps sas 5in sff 15k hdd 04gn49",
+    "hpe storefabric sn1200e port 16gb fc pcie hba lp",
+    "hpe q0l14a storefabric sn1200e port 16gb fc pcie hba q0l14a ",
+    "hpe b21 hp 25gb port 621sfp28 adapter b21 hp",
+    "hp flexfabic b21 port 10gb rj flexlom nic b21",
+    "hp aruba 1gb rj45 10gb rj45 layer switch j9586",
+    "hp 1gb rj45 10gb xfp se switch module jc617",
+    "hp j9309 port 10gbe sfp zl module j9309",
+    "hp j9309a port 10gbe sfp zl module j9309a",
+    "dell mellanox 10gb ethernet pass thru module m1601p"
+   ]
+  }
+ },
+ {
+  "domaine": "garden7.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17297936323138551809/creative/CR15951510152251703297?region=FR",
+   "debut": "2024-08-26",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR17297936323138551809",
+   "nom": "GARDEN7"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1344,
+   "titres": [
+    "boutique",
+    "tronconneuse thermique mark ii husqvarna",
+    "sac dos xplorer kids husqvarna",
+    "casquette verte husqvarna cap green",
+    "casquette grise camionneur husqvarna mesh",
+    "casquette orange husqvarna cap orange",
+    "casquette grise husqvarna cap asphalt",
+    "casquette orange camionneur husqvarna trucker cap orange",
+    "gants function universal stihl",
+    "chaine stihl",
+    "hp super bidon 1l stihl",
+    "jouet casque enfant stihl"
+   ]
+  }
+ },
+ {
+  "domaine": "rbmperformance.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11785220316958031873/creative/CR14096248176331718657?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR11785220316958031873",
+   "nom": "RBM Performance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 10695,
+   "titres": [
+    "pieces detachees saab neuves FR va",
+    "saab spare parts parts for saabs brand new saab parts for EN",
+    "recambios saab piezas sueltas saab piezas de auto saab ES va",
+    "pieces et accessoires pour saab cabriolet FR va",
+    "parts and accessories for saab convertible EN va",
+    "recambios accesorios para saab convertible ES va",
+    "pieces carrosserie saab cabriolet FR va",
+    "body parts for saab convertible EN va",
+    "recambios carroceria saab convertible ES va",
+    "autres pieces essuie glace tiges antenne FR va",
+    "others parts wiper blade anten mast EN va",
+    "otros recambios limpia parabrisas antenas ES va"
+   ]
+  }
+ },
+ {
+  "domaine": "acquadiparma.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05397833052716007425/creative/CR08055579293884874753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR05397833052716007425",
+   "nom": "Acqua di Parma Srl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "surplus-lemarsouin.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05545579515381547009/creative/CR15331551311204188161?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR05545579515381547009",
+   "nom": "LE MARSOUIN"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Surplus Militaire Le MARSOUIN - Equipement Militaire et Outdoor",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "lacentraleduverre.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15916355020300222465/creative/CR10380712135096270849?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR15916355020300222465",
+   "nom": "La Centrale du Verre"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 80,
+   "titres": [
+    "verre clair de 15mm",
+    "verre extra clair",
+    "double vitrage faces identiques de 4mm",
+    "double vitrage faces identiques de 5mm",
+    "double vitrage faces identiques de 6mm",
+    "double vitrage faces identiques de 8mm",
+    "double vitrage faces identiques de 10mm",
+    "double vitrage faces differentes",
+    "double vitrage feuillete face en mm",
+    "double vitrage feuillete faces feuillete",
+    "double vitrage pose en renovation",
+    "triple vitrage"
+   ]
+  }
+ },
+ {
+  "domaine": "stahlkunst.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02278607049631727617/creative/CR10511888923171487745?region=FR",
+   "debut": "2023-09-25",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR02278607049631727617",
+   "nom": "Stahlkunst GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 141,
+   "titres": [
+    "stahlkunst rezensionen",
+    "exzentrik feuerschale video",
+    "vertrag widerrufen",
+    "warenkorb info",
+    "stahlkunst meisterwerk",
+    "kaufen info",
+    "feuerschale edelstahl",
+    "fragen antworten",
+    "echtheit von bewertungen",
+    "stahlkunst manufaktur",
+    "designer ethanol kamin bottom",
+    "designer ethanol kamin top"
+   ]
+  }
+ },
+ {
+  "domaine": "animatec.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04188245605031608321/creative/CR14976661771308236801?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR04188245605031608321",
+   "nom": "Animatec"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 282,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "plan site",
+    "comparaison produits",
+    "rollup banner premium de de haut",
+    "rollup eco 2m recto verso",
+    "mini roll up a4 et a3",
+    "support lcd pouces integre dans un stand parapluie",
+    "etageres pour stand parapluie en pvc",
+    "vitrine pour stand parapluie",
+    "support sur mesure",
+    "valise de transport transforme en comptoir"
+   ]
+  }
+ },
+ {
+  "domaine": "happyearsearplugs.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09458841866511319041/creative/CR07984552706746351617?region=FR",
+   "debut": "2026-04-09",
+   "fin": "2026-11-02",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR09458841866511319041",
+   "nom": "Happy Ears AB"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 10,
+   "titres": [
+    "happy ears transparent",
+    "happy ears transparent discovery pack",
+    "happy ears ocean plastics green",
+    "happy ears yellow pack",
+    "happy ears green pack",
+    "happy ears purple pack",
+    "happy ears pink pack",
+    "happy ears blue pack",
+    "happy ears ocean plastics green discovery pack",
+    "happy ears discovery pack pack bundle"
+   ]
+  }
+ },
+ {
+  "domaine": "cuckoopalace.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02068708312794267649/creative/CR13329490600102199297?region=FR",
+   "debut": "2025-02-27",
+   "fin": "2026-11-02",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR02068708312794267649",
+   "nom": "WIBROS GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Coucou Horloges de la Forêt-Noire | Cuckoo-Palace",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "phonecasecenter.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12681787953949704193/creative/CR04629644084145815553?region=FR",
+   "debut": "2024-11-25",
+   "fin": "2026-11-02",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR12681787953949704193",
+   "nom": "TAK YUET INTERNATIONAL (ASIA) TRADING CO., LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "valenciaviolins.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05661559609651888129/creative/CR03017585206887448577?region=FR",
+   "debut": "2026-03-03",
+   "fin": "2026-11-02",
+   "aff_min": 300000,
+   "aff_max": 350000,
+   "annonceur": "AR05661559609651888129",
+   "nom": "Taller de Lutheria, S.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4365,
+   "titres": [
+    "mas vendidos",
+    "productos rebajados",
+    "my sales",
+    "affiliate products",
+    "my friends",
+    "how to refer friends",
+    "loyalty program",
+    "affiliate dashboard",
+    "reward history",
+    "affiliate withdraw",
+    "convert into vouchers",
+    "register program"
+   ]
+  }
+ },
+ {
+  "domaine": "luxdesigncarmats.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01443070923686019073/creative/CR02559397795102457857?region=FR",
+   "debut": "2025-11-11",
+   "fin": "2026-11-02",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR01443070923686019073",
+   "nom": "CEK WOLF GROUP LLC"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 56,
+   "titres": [
+    "bmw leather luxurycarfloormat19",
+    "audi leather luxurycarfloormat5",
+    "bmw leather luxurycarfloormat16",
+    "bmw leather luxurycarfloormat15",
+    "bmw leather luxurycarfloormat14",
+    "bmw leather luxurycarfloormat13",
+    "bmw leather luxurycarfloormat12",
+    "bmw leather luxurycarfloormat11",
+    "bmw leather luxurycarfloormat10",
+    "bmw leather luxurycarfloormat9",
+    "bmw leather luxurycarfloormat8",
+    "bmw leather luxurycarfloormat7"
+   ]
+  }
+ }
+]

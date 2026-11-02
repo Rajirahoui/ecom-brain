@@ -1,0 +1,149 @@
+[
+ {
+  "domaine": "megadental.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand distributeur de fournitures dentaires (plusieurs familles)"
+ },
+ {
+  "domaine": "demivolte.fr",
+  "garde": true,
+  "niche": "équipement d'équitation",
+  "vendeur": "DEMI-VOLTE (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "aparanjanparis.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux femme (gate HALAL)"
+ },
+ {
+  "domaine": "minuitsurterre.com",
+  "garde": true,
+  "niche": "chaussures véganes",
+  "vendeur": "Minuit sur Terre (partie femme à laisser de côté)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "streamingvalley.nl",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "service de streaming, pas un objet"
+ },
+ {
+  "domaine": "textrend.fr",
+  "garde": true,
+  "niche": "tissus au mètre",
+  "vendeur": "TexTrend Sp. z o.o., société polonaise",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "sykz.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "parfumerie (gate HALAL)"
+ },
+ {
+  "domaine": "automation24.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant de l'automatisme"
+ },
+ {
+  "domaine": "techbuyer.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du matériel serveur reconditionné"
+ },
+ {
+  "domaine": "garden7.fr",
+  "garde": true,
+  "niche": "matériel de jardin Husqvarna",
+  "vendeur": "GARDEN7, revendeur",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "rbmperformance.com",
+  "garde": true,
+  "niche": "pièces Saab",
+  "vendeur": "RBM Performance, pièces par référence",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "acquadiparma.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue (parfums)"
+ },
+ {
+  "domaine": "surplus-lemarsouin.com",
+  "garde": true,
+  "niche": "surplus militaire et outdoor",
+  "vendeur": "LE MARSOUIN (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lacentraleduverre.com",
+  "garde": true,
+  "niche": "verre et double vitrage sur mesure",
+  "vendeur": "La Centrale du Verre",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "stahlkunst.de",
+  "garde": true,
+  "niche": "braseros en acier",
+  "vendeur": "Stahlkunst GmbH, fabricant allemand",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "animatec.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "supports publicitaires (roll-up, stands)"
+ },
+ {
+  "domaine": "happyearsearplugs.com",
+  "garde": true,
+  "niche": "bouchons d'oreilles (mono-produit)",
+  "vendeur": "Happy Ears AB, société suédoise",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "cuckoopalace.fr",
+  "garde": true,
+  "niche": "horloges coucou de la Forêt-Noire",
+  "vendeur": "WIBROS GmbH, présent dans trois pays",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "phonecasecenter.com",
+  "garde": true,
+  "niche": "coques de téléphone",
+  "vendeur": "TAK YUET INTERNATIONAL, société de Hong Kong (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "valenciaviolins.com",
+  "garde": true,
+  "niche": "violons et instruments à cordes",
+  "vendeur": "Taller de Lutheria, S.L., luthier espagnol",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "luxdesigncarmats.com",
+  "garde": true,
+  "niche": "tapis de voiture en cuir",
+  "vendeur": "CEK WOLF GROUP LLC, société américaine",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
