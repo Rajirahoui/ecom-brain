@@ -21,6 +21,12 @@ RACINE = Path(__file__).parent
 MANIFESTE = Path(sys.argv[1]) if len(sys.argv) > 1 else RACINE / "articles" / "lot2.json"
 IMAGES = json.load(open(RACINE / "images_urls.json"))
 MARQUEUR = "[[PRODUIT]]"
+# Fourchette de mots par format. « long » est la norme La Meute (2 000 minimum, pas de
+# plafond), « court » la variante arretee le 02/11 : recette section 8, bornes fermees.
+FOURCHETTES = {"court": (700, 900), "long": (2000, 10 ** 6)}
+# Sections du gabarit long supprimees du format court : exigees en long, refusees en court.
+SECTIONS_DU_GABARIT_LONG = (("Pour qui est ce guide", 3), ("En résumé", 3))
+H2_DU_SQUELETTE = 2  # la H2 de FAQ et la H2 commerciale, hors du compte des H2 de fond
 
 
 def texte(html):
@@ -35,16 +41,23 @@ def sections_h2(body):
 
 def controles_corps(a, body):
     faq = a["faq"]
+    forme = a.get("format", "long")
+    lo, hi = FOURCHETTES[forme]
     e = []
     mots = len(texte(body).split())
-    if mots < 2000:
-        e.append(f"{mots} mots, 2 000 minimum")
+    if not lo <= mots <= hi:
+        e.append(f"{mots} mots, attendu {lo} a {hi}" if forme == "court"
+                 else f"{mots} mots, {lo} minimum")
     if "<h1" in body:
         e.append("un <h1> dans le corps")
     solitaires = [i for i, n in enumerate(sections_h2(body), 1) if n == 1]
     if solitaires:
         e.append(f"H3 solitaire sous les H2 n° {solitaires}")
-    if len(re.findall(r"<h2\b", body)) < 6:
+    h2 = len(re.findall(r"<h2\b", body))
+    if forme == "court":
+        if not 3 <= h2 - H2_DU_SQUELETTE <= 5:
+            e.append(f"{h2} H2, attendu 5 a 7 (soit 3 a 5 de fond, FAQ et commerciale exclues)")
+    elif h2 < 6:
         e.append("moins de 6 H2")
     ret = re.findall(r'<div class="ch-retenir">(.*?)</div>', body, re.S)
     if len(ret) != 1 or len(re.findall(r"<li\b", ret[0])) != 4:
@@ -52,8 +65,8 @@ def controles_corps(a, body):
     toc = re.findall(r'<div class="ch-toc"[^>]*>(.*?)</div>', body, re.S)
     if len(toc) != 1 or re.sub(r"<span[^>]*>.*?</span>|\s", "", toc[0]):
         e.append("sommaire absent ou non vide")
-    if "<table" not in body:
-        e.append("aucun tableau")
+    if body.count("<table") != 1:
+        e.append(f"{body.count('<table')} tableau(x), attendu exactement 1")
     m = re.search(r"<h2[^>]*>Les questions que Google pose[^<]*</h2>(.*?)(?=<h2\b|$)", body, re.S)
     if not m:
         e.append("H2 des PAA absente")
@@ -120,9 +133,13 @@ def controles_enrichis(a, body, hrefs):
         avant, apres = body[max(0, pos - 400):pos], body[pos:pos + 400]
         if "<figure" not in avant or "<figcaption" not in apres:
             e.append(f"image sans figure/figcaption : {img[:60]}")
-    for titre, mini in (("Pour qui est ce guide", 3), ("En résumé", 3)):
+    court = a.get("format", "long") == "court"
+    for titre, mini in SECTIONS_DU_GABARIT_LONG:
         b = bloc_h2(body, titre)
-        if b is None:
+        if court:
+            if b is not None:
+                e.append(f"section « {titre} » : supprimee du format court")
+        elif b is None:
             e.append(f"section « {titre} » absente")
         elif len(re.findall(r"<li\b", b)) < mini:
             e.append(f"section « {titre} » : moins de {mini} puces")
@@ -145,8 +162,10 @@ def controles_fiche(a):
         e.append(f"image a la une inconnue : {a['image']}")
     if not a["image_alt"]:
         e.append("alt de l'image a la une vide")
-    if len(a["faq"]) < 5 or not all(q["q"].endswith("?") and q["a"] for q in a["faq"]):
-        e.append("faq : 5 entrees minimum, questions terminees par ?")
+    bornes = "4 a 5" if a.get("format", "long") == "court" else "5 minimum"
+    assez = (4 <= len(a["faq"]) <= 5) if a.get("format", "long") == "court" else len(a["faq"]) >= 5
+    if not assez or not all(q["q"].endswith("?") and q["a"] for q in a["faq"]):
+        e.append(f"faq : {bornes} entrees, questions terminees par ?")
     if a["collection"] not in ("arbres-a-chat", "griffoirs", "arbres-muraux", "accessoires", "pieces-de-rechange"):
         e.append("collection inconnue")
     m = re.match(r"2026-(\d\d)-(\d\d)T(\d\d):(\d\d):00Z$", a["publish"])
@@ -158,7 +177,41 @@ def controles_fiche(a):
     return e
 
 
+# Piege du format court : 9 H2 (7 de fond + les deux sections supprimees du format),
+# environ 2 100 mots donc au-dessus du plafond de 900, zero tableau, un cadratin.
+# La fiche porte `enrichi` : sans lui `controles_enrichis` ne tourne pas, et c'est elle
+# qui juge les deux sections supprimees.
+ARTICLE_PIEGE_COURT = (
+    '<div class="ch-retenir"><li></li><li></li><li></li><li></li></div>'
+    '<div class="ch-toc"><span class="ch-toc-t">SOMMAIRE</span></div>'
+    + "".join(f"<h2>Section {i}</h2><p>{'mot ' * 300}</p>" for i in range(1, 8))
+    + "<h2>En résumé</h2><ul><li>un</li><li>deux</li><li>trois</li></ul>"
+    + "<h2>Pour qui est ce guide</h2><ul><li>un</li><li>deux</li><li>trois</li></ul>"
+    + "<p>Un tiret cadratin — ici.</p>"
+)
+FICHE_PIEGE_COURT = {"format": "court", "faq": [], "enrichi": True}
+
+
+def negatif():
+    mots, e = controles_corps(FICHE_PIEGE_COURT, ARTICLE_PIEGE_COURT)
+    # Motifs choisis pour n'etre satisfaits QUE par le controle visé : « H2 » tout court
+    # etait deja leve par « H2 des PAA absente », qui n'a rien a voir avec le compte.
+    attendus = ["700 a 900", "attendu 5 a 7", "tableau(x), attendu exactement 1",
+                "En résumé", "Pour qui est ce guide", "cadratin"]
+    for x in e:
+        print("  piege :", x)
+    manquants = [x for x in attendus if not any(x in r for r in e)]
+    if manquants:
+        print("ECHEC du controle negatif, non detecte :", manquants)
+        return 1
+    print(f"Controle negatif : {len(e)} refus leves sur l'article piege ({mots} mots), "
+          f"dont tous les attendus.")
+    return 0
+
+
 def main():
+    if "--negatif" in sys.argv:
+        return negatif()
     lot = json.load(open(MANIFESTE, encoding="utf-8"))
     echecs = 0
     for a in lot:
