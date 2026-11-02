@@ -1,0 +1,26 @@
+{
+  "choisir-premier-doudou": {
+    "alt": "Doudou lapin en peluche crème, oreilles tombantes, posé contre un coussin gris.",
+    "legende": "Un doudou déjà vécu : les oreilles s'aplatissent là où l'enfant tire toujours, et c'est ce relief qu'il reconnaît les yeux fermés."
+  },
+  "doudou-endormissement": {
+    "alt": "Lit à barreaux blanc avec un drap clair, une chaise en bois et un linge posé dessus.",
+    "legende": "Le lit du nourrisson reste dégagé : le doudou accompagne le rituel, puis attend hors du lit."
+  },
+  "laver-un-doudou": {
+    "alt": "Bassine rose remplie de linge blanc et de vêtements d'enfant colorés.",
+    "legende": "Le doudou part avec le linge délicat, dans un filet, jamais avec les jeans et les fermetures éclair."
+  },
+  "cadeau-naissance-filleule": {
+    "alt": "Lit à barreaux de bébé décoré de fanions roses, oreilles de peluche dépassant du matelas.",
+    "legende": "Le cadeau d'une marraine finit dans cette pièce : il doit encore servir quand les vêtements de naissance seront rangés."
+  },
+  "cadeau-naissance-original": {
+    "alt": "Peluche lapin blanche assise dans un panier en osier, devant un mur rose pâle.",
+    "legende": "Un objet doux offert en deux exemplaires reste plus original que le gadget dont personne ne se sert."
+  },
+  "doudou-plat-ou-peluche": {
+    "alt": "Doudou lapin en tissu beige à noeud, cousu à plat, posé sur un lit clair.",
+    "legende": "Le doudou plat tient dans une main et sèche vite ; la peluche se serre à deux bras et sèche lentement."
+  }
+}
