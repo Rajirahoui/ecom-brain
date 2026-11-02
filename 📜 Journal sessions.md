@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 22 livrée (14 sites), passe 23 lancée
+
+**Contexte.** Passe 22 sur 313 mots d'équipement (solaire, éclairage, outillage, nettoyage, salle de bain, jardin, vélos) en six langues, lancée à 21:35.
+
+**Fait.**
+- 2 119 domaines ; tri en deux lots (1 140 puis 979 lignes, trois sous-agents chacun). Relecture : écarté en plus un vendeur d'alambics d'amateur ; remis en jeu une marque de robinetterie pour professionnels et un nom ambigu. 795 écartés, 1 324 contrôlés.
+- 23 candidats neufs jugés : 14 gardés (incontinence, armoires pour petits espaces, baignoires en fonte, composteurs bokashi, jeux de société, bûches compressées, écrans de portable, PC gaming, adoucisseurs, ampoules vintage, rubans LED, filtres à eau, robinetterie), 9 écartés (parfums, compléments, enseignes, généralistes). Commit c603407, page ouverte dans le Chrome de Raji. 1 226 sites rendus au total.
+
+**Prochaine étape.** Passe 23 lancée vers 23:15 sur 267 mots (mobilité, piscine et sauna, animaux, apiculture, machines d'atelier, maison connectée, ventilation).
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 21 livrée (13 sites), passe 22 lancée
 
 **Contexte.** Passe 21 sur 347 mots (auto, téléphone, bureau, musique, sécurité, santé, voyage) en six langues, lancée à 20:00.
