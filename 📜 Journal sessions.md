@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 21 livrée (13 sites), passe 22 lancée
+
+**Contexte.** Passe 21 sur 347 mots (auto, téléphone, bureau, musique, sécurité, santé, voyage) en six langues, lancée à 20:00.
+
+**Fait.**
+- 1 842 domaines ; tri en deux lots (800 puis 1 042 lignes, trois sous-agents chacun). Relecture : écartés en plus des copies d'une marque de probiotiques et un réseau de magasins de peinture ; gardés deux vendeurs sous le seuil de cinq pays (bouchons d'oreilles, horloges coucou). 788 écartés, 1 054 contrôlés.
+- 21 candidats neufs jugés : 13 gardés (équitation, tissus au mètre, pièces Saab, verre sur mesure, braseros, horloges coucou, violons, tapis de voiture…), 8 écartés (parfums, bijoux femme, grands e-commerçants, supports publicitaires). Commit 0027209, page ouverte dans le Chrome de Raji. 1 212 sites rendus au total.
+
+**Prochaine étape.** Passe 22 lancée vers 21:45 sur 313 mots d'équipement (solaire, éclairage, outillage, nettoyage, salle de bain, jardin, vélos).
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 20 livrée (7 sites), passe 21 lancée
 
 **Contexte.** Passe 20 sur 322 mots (couture, déco, jardin, bassin, cuisine, café) en six langues, dont 20 mots composés écrits des deux façons ; lancée à 18:05.
