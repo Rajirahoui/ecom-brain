@@ -1,0 +1,779 @@
+[
+ {
+  "domaine": "epodex.com",
+  "garde": true,
+  "niche": "résine époxy",
+  "vendeur": "EPODEX GmbH, fabricant allemand",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "poissonplume-bijoux.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux femme (gate HALAL), site illisible"
+ },
+ {
+  "domaine": "tiptoe.fr",
+  "garde": true,
+  "niche": "pieds de table et mobilier modulable",
+  "vendeur": "TIP TOE, fabricant français",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "fpdistribution.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste du matériel de cuisine professionnelle (cuisson, froid, plonge)"
+ },
+ {
+  "domaine": "vestiairecollective.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "place de marché connue"
+ },
+ {
+  "domaine": "officialveganshop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cosmétiques et généraliste (gate HALAL)"
+ },
+ {
+  "domaine": "sauronsecurite.com",
+  "garde": true,
+  "niche": "caméras de surveillance",
+  "vendeur": "Sauron Securite",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "nohowstyle.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de vêtements, plusieurs familles"
+ },
+ {
+  "domaine": "tech2roo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grande surface moto (5 351 produits de toutes marques)"
+ },
+ {
+  "domaine": "ledger.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue"
+ },
+ {
+  "domaine": "lights4fun.fr",
+  "garde": true,
+  "niche": "guirlandes lumineuses",
+  "vendeur": "Lights4fun Limited, société britannique (partie Noël à laisser de côté)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "jellycat.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue"
+ },
+ {
+  "domaine": "metzler.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue (pneus moto)"
+ },
+ {
+  "domaine": "casanera.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "cardiodepot.fr",
+  "garde": true,
+  "niche": "appareils de cardio-training",
+  "vendeur": "CARDIO DEPOT (site illisible pour moi, jugé sur son nom)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "coreme.fr",
+  "garde": true,
+  "niche": "clic-clac et banquettes-lits",
+  "vendeur": "Coreme, fabricant français",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "civeco.fr",
+  "garde": true,
+  "niche": "caisses et conteneurs grillagés",
+  "vendeur": "CIVECO, fournisseur pour professionnels",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "identitashoes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "chaussures femme (gate HALAL)"
+ },
+ {
+  "domaine": "digixo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste photo et électronique (16 968 produits)"
+ },
+ {
+  "domaine": "jules.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "enseigne connue"
+ },
+ {
+  "domaine": "topwagen.com",
+  "garde": true,
+  "niche": "pièces d'échappement auto",
+  "vendeur": "TOP WAGEN, pièces par référence",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "printabout.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "imprimeur en ligne, plusieurs familles"
+ },
+ {
+  "domaine": "daexal.fr",
+  "garde": true,
+  "niche": "défibrillateurs",
+  "vendeur": "DAEXAL SARL",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "123secours.com",
+  "garde": true,
+  "niche": "matériel de premiers secours",
+  "vendeur": "123 Secours",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "paelladusud.com",
+  "garde": true,
+  "niche": "poêles et réchauds à paella",
+  "vendeur": "Paella du sud",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "les2marmottes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "nourriture (tisanes)"
+ },
+ {
+  "domaine": "silamp.fr",
+  "garde": true,
+  "niche": "éclairage LED",
+  "vendeur": "Mandarin & Co",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "emilyspillow.com",
+  "garde": true,
+  "niche": "linge de lit en soie",
+  "vendeur": "Cedric Lagarde, entreprise individuelle (chouchous et kimonos à laisser de côté)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "wickedcushions.com",
+  "garde": true,
+  "niche": "coussinets de casque audio",
+  "vendeur": "Amzaleg's LLC, société américaine",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "wallpapermural.fr",
+  "garde": true,
+  "niche": "papiers peints panoramiques",
+  "vendeur": "MFL-COM",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "basketzone.net",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant du basket, présent dans de nombreux pays"
+ },
+ {
+  "domaine": "basketsold.com",
+  "garde": true,
+  "niche": "baskets en édition limitée (revente)",
+  "vendeur": "Baskets sold, revente au-dessus du prix neuf (Air Max 1 à 625 €)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "ballonbasket.fr",
+  "garde": true,
+  "niche": "ballons de basket",
+  "vendeur": "SARL LB82",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "wardrobebyme.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "patrons de couture numériques, pas un objet"
+ },
+ {
+  "domaine": "bench4home.fr",
+  "garde": true,
+  "niche": "bancs",
+  "vendeur": "bench4home Kamila Garczyk (site illisible pour moi, jugé sur son nom)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "covercouch.com",
+  "garde": true,
+  "niche": "housses de canapé",
+  "vendeur": "CoverCouch Ltd.",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "plushshop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "perruques de cosplay de personnages de jeu, surtout féminins (gate HALAL)"
+ },
+ {
+  "domaine": "cartelskateboard.com",
+  "garde": true,
+  "niche": "skateboards",
+  "vendeur": "AUPA (même vendeur que flyingwheelskateboards.com)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "sandalini.fr",
+  "garde": true,
+  "niche": "sandales",
+  "vendeur": "Ecom Vision (partie femme à laisser de côté)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "nycjackets.com",
+  "garde": true,
+  "niche": "chaussures en cuir homme",
+  "vendeur": "Faizan Gilani, entreprise individuelle",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "angeljackets.fr",
+  "garde": true,
+  "niche": "vestes en cuir",
+  "vendeur": "ESIRE INC, société américaine (partie femme à laisser de côté)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "jackettailor.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "noms de marques (Avirex, Aeropostale) sur des vestes : contrefaçon probable (gate HALAL)"
+ },
+ {
+  "domaine": "imajeans.fr",
+  "garde": true,
+  "niche": "jeans de marques",
+  "vendeur": "Hoffmann Jean-Luc (site illisible pour moi, jugé sur son titre : « spécialiste du jean Levis, Lee, Wrangler »)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "apneeswimwear.com",
+  "garde": true,
+  "niche": "shorts de bain homme",
+  "vendeur": "Apnée Swimwear",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "backpack.paris",
+  "garde": true,
+  "niche": "sacs de voyage Patagonia (revendeur)",
+  "vendeur": "Clovis Houdart, entreprise individuelle",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "sunglasses2u.com",
+  "garde": true,
+  "niche": "lunettes de soleil de marques",
+  "vendeur": "Watches2U International Limited, société britannique (site illisible pour moi, jugé sur son titre)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "withmysunglasses.com",
+  "garde": true,
+  "niche": "lunettes de soleil de marques",
+  "vendeur": "BUY WELL SL, société espagnole",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "headphone.shop",
+  "garde": true,
+  "niche": "casques audio haut de gamme",
+  "vendeur": "headphone.shop GmbH",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "xptent.com",
+  "garde": true,
+  "niche": "barnums pliants",
+  "vendeur": "ACTIEXPRESS",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "intent24.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant (TOOLPORT GmbH, présent dans plus de cinq pays)"
+ },
+ {
+  "domaine": "tentbox.com",
+  "garde": true,
+  "niche": "tentes de toit",
+  "vendeur": "TentBox Limited, fabricant britannique",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "skylantern.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste : éclairage, toile de paillage, Halloween"
+ },
+ {
+  "domaine": "casasgreenhouse.com",
+  "garde": true,
+  "niche": "serres de jardin",
+  "vendeur": "Green House de Lliria, S.L, fabricant espagnol",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "proregal.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste de l'équipement d'entreprise (rayonnages, bureau)"
+ },
+ {
+  "domaine": "proflamps.com",
+  "garde": true,
+  "niche": "éclairage industriel",
+  "vendeur": "Special Industrial Lighting B.V. (site illisible pour moi, jugé sur son nom)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "lampsempire.com",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "IMPERIUM DESIGN SP Z O O, société polonaise (site illisible pour moi, jugé sur son titre)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "mimospillows.com",
+  "garde": true,
+  "niche": "oreillers bébé contre la tête plate",
+  "vendeur": "MECBO International (marque Mimos)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "flyingwheelskateboards.com",
+  "garde": true,
+  "niche": "surfskates",
+  "vendeur": "AUPA (même vendeur que cartelskateboard.com)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "pro-candles.com",
+  "garde": true,
+  "niche": "fournitures pour bougies",
+  "vendeur": "MA",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "briefkasten-manufaktur.de",
+  "garde": true,
+  "niche": "boîtes aux lettres",
+  "vendeur": "Briefkasten Manufaktur Lippe GmbH, fabricant allemand (site illisible pour moi, jugé sur son titre)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "onlinetapijten.be",
+  "garde": true,
+  "niche": "tapis de designers",
+  "vendeur": "RUGSMAN BV",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "agrispeelgoed.nl",
+  "garde": true,
+  "niche": "jouets agricoles",
+  "vendeur": "Elephant B.V.",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "bruder-speelgoed.nl",
+  "garde": true,
+  "niche": "jouets Bruder",
+  "vendeur": "Remiko, revendeur avec un magasin à Ommen",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "overhemden.com",
+  "garde": true,
+  "niche": "chemises homme",
+  "vendeur": "Shirts of Europe GmbH (site illisible pour moi, jugé sur son titre)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "colchonesaznar.com",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "Colchones Aznar, S.L.",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "lepantalon.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de vêtements homme, plusieurs familles"
+ },
+ {
+  "domaine": "meyer-pantalons.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue (MEYER-Hosen)"
+ },
+ {
+  "domaine": "lepantalondetravail.com",
+  "garde": true,
+  "niche": "pantalons de travail",
+  "vendeur": "LE PANTALON DE TRAVAIL",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "mi-invernadero.com",
+  "garde": true,
+  "niche": "serres et tunnels",
+  "vendeur": "CASELLES FONT SL",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "casetact.com",
+  "garde": true,
+  "niche": "coques de téléphone personnalisées",
+  "vendeur": "JOUMAD Said, entreprise individuelle",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "aquadecornice.fr",
+  "garde": true,
+  "niche": "aquariophilie",
+  "vendeur": "ANIMO DISTRI",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "occhialimoto.it",
+  "garde": true,
+  "niche": "lunettes de moto",
+  "vendeur": "Bertoni iWear SRL, fabricant italien (même vendeur que sportocchiali.com et occhiali-ciclismo.com)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "sportocchiali.com",
+  "garde": true,
+  "niche": "lunettes de sport",
+  "vendeur": "Bertoni iWear SRL, fabricant italien",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "occhiali-ciclismo.com",
+  "garde": true,
+  "niche": "lunettes de cyclisme",
+  "vendeur": "Bertoni iWear SRL, fabricant italien",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "occhialivernaleone.com",
+  "garde": true,
+  "niche": "lunettes de marques",
+  "vendeur": "ALCOlab",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "literie10.com",
+  "garde": true,
+  "niche": "matelas",
+  "vendeur": "SAS SYBB LITERIE 10",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "literie62.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin local de literie (Noyelles-Godault)"
+ },
+ {
+  "domaine": "kidsliterie.com",
+  "garde": true,
+  "niche": "lits coffres",
+  "vendeur": "KIDS LITERIE",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "cosme-literie.com",
+  "garde": true,
+  "niche": "literie naturelle (matelas, couettes, oreillers)",
+  "vendeur": "ATBD",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "olympe-literie.fr",
+  "garde": true,
+  "niche": "literie",
+  "vendeur": "Fabien Bully, entreprise individuelle (site illisible pour moi, jugé sur son nom)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "someo-literie.com",
+  "garde": true,
+  "niche": "matelas et sommiers",
+  "vendeur": "DTLM",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "mania-literie.com",
+  "garde": true,
+  "niche": "parures de lit",
+  "vendeur": "SRL RDB AGENCY",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "1000lingettes.com",
+  "garde": true,
+  "niche": "lingettes désinfectantes et distributeurs",
+  "vendeur": "RIBA PARTNER",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "bouchons-doreilles.fr",
+  "garde": true,
+  "niche": "bouchons d'oreilles et casques anti-bruit",
+  "vendeur": "Easy e-Sales",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "bouchon-plastique.com",
+  "garde": true,
+  "niche": "bouchons et protections plastiques",
+  "vendeur": "PLASTEM, fournisseur pour professionnels",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "malentille.com",
+  "garde": true,
+  "niche": "lentilles de contact",
+  "vendeur": "ShopForward B.V., société néerlandaise",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "1000lentilles.fr",
+  "garde": true,
+  "niche": "lentilles de contact",
+  "vendeur": "WEISS OPTIK S.A.",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "fashionlentilles.com",
+  "garde": true,
+  "niche": "lentilles de couleur",
+  "vendeur": "SAS AUVA VISION (même vendeur que meslentillesdecouleur.com ; partie Halloween à laisser de côté)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "meslentillesdecouleur.com",
+  "garde": true,
+  "niche": "lentilles de couleur",
+  "vendeur": "SAS Auva vision",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "pellicule-photo.com",
+  "garde": true,
+  "niche": "pellicules photo",
+  "vendeur": "cornouaille photo SARL",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "condensateurs.net",
+  "garde": true,
+  "niche": "condensateurs de moteur",
+  "vendeur": "LES ATELIERS DE L'AIX",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "toner.fr",
+  "garde": true,
+  "niche": "toners et cartouches",
+  "vendeur": "Toner Services Fr Sarl",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "abctoner.de",
+  "garde": true,
+  "niche": "toners et cartouches",
+  "vendeur": "Frager GmbH (site illisible pour moi, jugé sur son titre)",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "helloballon.com",
+  "garde": true,
+  "niche": "ballons de fête",
+  "vendeur": "CGM HELLO BALLON",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "enveloppes.com",
+  "garde": true,
+  "niche": "enveloppes",
+  "vendeur": "ENVESEUR SL, société espagnole",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "sisilapaillette.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "paillettes cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "strass-paillettes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "vêtements femme à paillettes (gate HALAL)"
+ },
+ {
+  "domaine": "cadeaux.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste des cadeaux personnalisés"
+ },
+ {
+  "domaine": "cadeauplus.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste des cadeaux personnalisés"
+ },
+ {
+  "domaine": "cadeaucity.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "figurines Disney sous licence"
+ },
+ {
+  "domaine": "mamiecadeau.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste de gadgets"
+ },
+ {
+  "domaine": "cadeauxfolies.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste du cadeau (Firebox)"
+ },
+ {
+  "domaine": "boisetchiffons.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "enseigne connue (Bois & Chiffon, magasins)"
+ },
+ {
+  "domaine": "ballons-a-gogo.com",
+  "garde": true,
+  "niche": "ballons de fête",
+  "vendeur": "FESTIVALYA",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "totalement-ballons-publicitaires.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "ballons publicitaires pour les entreprises (imprimeur)"
+ },
+ {
+  "domaine": "cadeauxyz.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "vêtements imprimés, plusieurs familles"
+ },
+ {
+  "domaine": "cartescadeaux.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cartes cadeaux, pas un objet"
+ },
+ {
+  "domaine": "sublime-cadeaux.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "logos de marques auto sur des mugs : contrefaçon probable (gate HALAL)"
+ },
+ {
+  "domaine": "boutiquecadeaux.fr",
+  "garde": true,
+  "niche": "coffrets de roses éternelles",
+  "vendeur": "Gaussorgues",
+  "raison": "sort un objet d'une seule famille"
+ },
+ {
+  "domaine": "cadeauxdeparis.shop",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "gadgets de deux familles sans lien (peluches, coussins de chaise)"
+ },
+ {
+  "domaine": "cadeauxdefamille.com",
+  "garde": true,
+  "niche": "cadeaux de naissance en argent",
+  "vendeur": "Internet Optimiz (partie baptême à laisser de côté)",
+  "raison": "sort un objet d'une seule famille"
+ }
+]
