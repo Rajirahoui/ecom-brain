@@ -405,6 +405,66 @@
     }
   };
 
+  /* Article de blog : sommaire auto depuis les H2, tableaux qui glissent sur mobile. */
+  Cl.guide = {
+    init: function () {
+      var corps = Cl.une('.cl-texte-seo');
+      if (!corps) return;
+
+      Cl.toutes('table', corps).forEach(function (t) {
+        if (t.parentNode.classList.contains('cl-tab')) return;
+        var boite = document.createElement('div');
+        boite.className = 'cl-tab';
+        t.parentNode.insertBefore(boite, t);
+        boite.appendChild(t);
+      });
+
+      /* Barre de progression : part du premier mot du corps, finit au dernier. */
+      var barre = Cl.une('.cl-progress-bar');
+      if (barre) {
+        var avance = function () {
+          var haut = corps.offsetTop, hauteur = corps.offsetHeight,
+              vu = window.scrollY + window.innerHeight * 0.5 - haut;
+          barre.style.width = Math.max(0, Math.min(1, vu / hauteur)) * 100 + '%';
+        };
+        avance();
+        window.addEventListener('scroll', avance, { passive: true });
+        window.addEventListener('resize', avance);
+      }
+
+      /* Le bloc « Résumer ce guide avec » remonte juste avant le sommaire. */
+      var ia = Cl.une('.cl-ia');
+      var toc = Cl.une('.cl-toc', corps);
+      if (ia && toc) corps.insertBefore(ia, toc);
+
+      /* Copier le lien de partage. */
+      var copier = Cl.une('.cl-copier');
+      if (copier) {
+        copier.addEventListener('click', function () {
+          navigator.clipboard.writeText(copier.dataset.url).then(function () {
+            var avant = copier.textContent;
+            copier.textContent = 'Lien copié';
+            setTimeout(function () { copier.textContent = avant; }, 2000);
+          }, function () {});
+        });
+      }
+
+      if (!toc) return;
+      var titres = Cl.toutes('h2', corps);
+      if (titres.length < 2) { toc.remove(); return; }
+      var ol = document.createElement('ol');
+      titres.forEach(function (h, i) {
+        if (!h.id) h.id = 's' + (i + 1);
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        li.appendChild(a);
+        ol.appendChild(li);
+      });
+      toc.appendChild(ol);
+    }
+  };
+
   document.addEventListener('DOMContentLoaded', function () {
     Object.keys(Cl).forEach(function (nom) {
       if (Cl[nom] && typeof Cl[nom].init === 'function') Cl[nom].init();

@@ -269,6 +269,81 @@
    "produit_encart": "doudou-plat-lapin-fleurs-jaunes",
    "collection": "doudou",
    "publier_le": "2026-11-18T08:00:00Z"
+  },
+  {
+   "handle": "tableau-sommeil-bebe",
+   "titre": "Le sommeil de bébé mois par mois : le tableau",
+   "format": "court",
+   "tags": [
+    "repères",
+    "sommeil",
+    "tableau"
+   ],
+   "title_tag": "Tableau du sommeil de bébé, mois par mois | Calinuage",
+   "description_tag": "Combien d'heures un bébé dort selon son âge, siestes comprises. Le tableau complet, ce qu'il faut en faire, et pourquoi votre bébé peut en sortir.",
+   "resume": "Combien d'heures un bébé dort selon son âge, siestes comprises. Le tableau mois par mois, et pourquoi votre bébé peut parfaitement en sortir.",
+   "image": "une-tableau-sommeil-bebe.png",
+   "alt": "Bébé allongé sur un lit dans la lumière chaude d'une veilleuse",
+   "produit_encart": "doudou-plat-lapin-arc-en-ciel",
+   "collection": "doudou",
+   "publier_le": "2026-11-07T08:00:00Z",
+   "sources": [
+    "National Sleep Foundation"
+   ]
+  },
+  {
+   "handle": "cycle-de-sommeil-bebe",
+   "titre": "Le cycle de sommeil d'un bébé, expliqué simplement",
+   "format": "court",
+   "tags": [
+    "cycle",
+    "endormissement",
+    "sommeil"
+   ],
+   "title_tag": "Le cycle de sommeil d'un bébé, expliqué | Calinuage",
+   "description_tag": "Un cycle de bébé est bien plus court que le vôtre, et il se termine par un réveil. Ce que ça change pour vos nuits, et où se place le doudou.",
+   "resume": "Un cycle de bébé est plus court que le vôtre et finit par un micro-réveil. Ce que ça change pour vos nuits, et où le doudou intervient vraiment.",
+   "image": "une-cycle-de-sommeil-bebe.png",
+   "alt": "Nouveau-né endormi, enveloppé dans une couverture blanche toute douce",
+   "produit_encart": "doudou-plat-lapin-oursons",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-08T08:00:00Z"
+  },
+  {
+   "handle": "rythme-sommeil-bebe",
+   "titre": "Installer un rythme de sommeil, sans forcer",
+   "format": "court",
+   "tags": [
+    "rituel",
+    "rythme",
+    "sommeil"
+   ],
+   "title_tag": "Installer un rythme de sommeil chez bébé | Calinuage",
+   "description_tag": "Un rythme se propose, il ne s'impose pas. Les repères qui marchent, l'ordre des gestes du soir, et la place du doudou dans le rituel du coucher.",
+   "resume": "Un rythme se propose, il ne s'impose pas. Les repères qui tiennent, l'ordre des gestes du soir, et la place du doudou dans le rituel du coucher.",
+   "image": "une-rythme-sommeil-bebe.png",
+   "alt": "Couverture et vêtements de nuit posés sur un lit, prêts pour le soir",
+   "produit_encart": "doudou-plat-lapin-pissenlits",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-09T08:00:00Z"
+  },
+  {
+   "handle": "sommeil-bebe-6-mois",
+   "titre": "Le sommeil de bébé à 6 mois",
+   "format": "court",
+   "tags": [
+    "6 mois",
+    "nuits",
+    "sommeil"
+   ],
+   "title_tag": "Le sommeil de bébé à 6 mois : siestes et nuits | Calinuage",
+   "description_tag": "À six mois, les siestes se regroupent et la nuit s'allonge. Ce qui est attendu à cet âge, ce qui ne l'est pas, et ce que la diversification change.",
+   "resume": "À six mois les siestes se regroupent et la nuit s'allonge. Ce qui est attendu à cet âge, ce qui ne l'est pas, et ce que la diversification change.",
+   "image": "une-sommeil-bebe-6-mois.png",
+   "alt": "Bébé endormi dans sa gigoteuse, une main posée près du visage",
+   "produit_encart": "doudou-plat-lapin-bouquet",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-11T08:00:00Z"
   }
  ]
 }

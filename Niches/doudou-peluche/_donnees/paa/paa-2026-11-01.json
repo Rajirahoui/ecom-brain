@@ -1,0 +1,82 @@
+{
+ "comment choisir un doudou": {
+  "q": "comment choisir un doudou",
+  "paa": [
+   "Quel âge pour le choix du doudou ?",
+   "Quelle est la taille idéale d'un doudou ?",
+   "Quel est le doudou idéal pour un bébé ?",
+   "Quelle est la meilleure marque de doudou ?",
+   "À quel âge est-il conseillé d'arrêter de donner un doudou à un enfant ?",
+   "Quel est l'âge le plus difficile avec un enfant ?",
+   "Est-il bon pour un bébé de dormir avec un doudou ?",
+   "Quelle est la dimension idéale d'un doudou pour bébé ?",
+   "Est-il possible de laisser un bébé dormir avec un doudou sur la tête ?",
+   "Quel est le doudou le plus vendu ?",
+   "Pourquoi pas de doudou avant 6 mois ?",
+   "Quel est le doudou préféré des enfants ?"
+  ],
+  "top": []
+ },
+ "doudou endormissement": {
+  "q": "doudou endormissement",
+  "paa": [],
+  "top": []
+ },
+ "laver un doudou": {
+  "q": "laver un doudou",
+  "paa": [
+   "Est-ce que je peux laver un doudou en machine ?",
+   "Comment nettoyer une peluche sans l'abimer ?",
+   "Doit-on laver un doudou neuf ?",
+   "Est-ce que je peux laver mon doudou à 60 degrés ?",
+   "Comment puis-je rendre ma peluche plus douce après le lavage ?",
+   "Comment redonner du gonflant à une peluche ?",
+   "Quel programme pour laver une peluche ?",
+   "Comment laver une peluche à la main ?",
+   "Comment faire du lavage à sec ?"
+  ],
+  "top": []
+ },
+ "cadeau naissance filleule": {
+  "q": "cadeau naissance filleule",
+  "paa": [
+   "Quel cadeau puis-je offrir à ma filleule ?",
+   "Quel est un cadeau utile pour la naissance d'une fille ?",
+   "Qu'offre une marraine à la naissance ?",
+   "Quel cadeau faire en tant que marraine ?",
+   "Quel est un bon cadeau de naissance pour une filleule ?",
+   "Quel est un cadeau symbolique pour une naissance ?",
+   "Quel est un cadeau original pour la naissance d'un bébé ?",
+   "Qu'est-ce qui fait plaisir à une femme qui vient d'accoucher ?",
+   "Quel est un cadeau de naissance vraiment utile ?"
+  ],
+  "top": []
+ },
+ "cadeau naissance original": {
+  "q": "cadeau naissance original",
+  "paa": [
+   "Quel est un cadeau de naissance original et utile ?",
+   "Quel est un cadeau symbolique pour une naissance ?",
+   "Quel cadeau de naissance offrir ?",
+   "Quel est le cadeau idéal pour un nouveau-né ?",
+   "Quel cadeau faire à une maman qui vient d'accoucher ?",
+   "Quel est le cadeau original et fait main pour une naissance ?",
+   "Quelles sont les traditions de cadeaux de naissance ?",
+   "Comment offrir un cadeau de façon originale ?",
+   "Quel est un cadeau de naissance typiquement français ?"
+  ],
+  "top": []
+ },
+ "doudou plat ou peluche": {
+  "q": "doudou plat ou peluche",
+  "paa": [
+   "Quelle est la différence entre doudou et peluche ?",
+   "Quel est le doudou idéal pour un bébé ?",
+   "Quel est le doudou préféré des enfants ?",
+   "À quel âge un bébé peut-il dormir avec une peluche ?",
+   "Est-il bon pour un bébé de dormir avec un doudou ?",
+   "Est-il normal qu'un adulte ait besoin d'un doudou ?"
+  ],
+  "top": []
+ }
+}

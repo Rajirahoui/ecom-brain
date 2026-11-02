@@ -1,16 +1,68 @@
 {%- assign mots = article.content | strip_html | split: ' ' | size -%}
 {%- assign minutes = mots | divided_by: 200 | at_least: 1 -%}
+{%- comment -%}
+  Le marqueur [[PRODUIT]] du corps devient une carte rendue depuis l'objet product :
+  un prix écrit en dur dans un article se périme sans prévenir. Métachamp vide ou
+  handle inconnu : le marqueur disparaît au lieu d'être servi tel quel.
+{%- endcomment -%}
+{%- capture encart_produit -%}{%- render 'cl-encart-produit', handle: article.metafields.cal.produit_encart -%}{%- endcapture -%}
+{%- assign coll = collections[article.metafields.cal.collection] -%}
+<div class="cl-progress" aria-hidden="true"><div class="cl-progress-bar"></div></div>
 <div class="wrap" style="padding-top: 20px">{% render 'cl-fil-ariane', courant: article.title, parent_titre: blog.title, parent_url: blog.url %}</div>
 <article style="padding-bottom: 72px">
   <header class="prose" style="padding: 32px 20px 0; display: flex; flex-direction: column; gap: 14px">
     {%- if article.tags.size > 0 -%}<span style="align-self: flex-start; background: #EAF3FA; color: #3D6A8E; font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px">{{ article.tags.first | escape }}</span>{%- endif -%}
     <h1 class="serif h1 h1s" style="font-weight: 600">{{ article.title | escape }}</h1>
-    <span style="font-size: 15px; opacity: .75"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d/%m/%Y' }}</time> · {{ minutes }} min de lecture</span>
+    {%- assign jour_pub = article.published_at | date: '%Y-%m-%d' -%}
+    {%- assign jour_maj = article.updated_at | date: '%Y-%m-%d' -%}
+    <span style="font-size: 15px; opacity: .75">Par {{ article.author | escape }} · Publié le <time datetime="{{ jour_pub }}">{{ article.published_at | date: '%d/%m/%Y' }}</time>{% if jour_maj != jour_pub %} · Mis à jour le <time datetime="{{ jour_maj }}">{{ article.updated_at | date: '%d/%m/%Y' }}</time>{% endif %} · {{ minutes }} min de lecture</span>
   </header>
   {%- if article.image -%}
     <div class="wrap" style="padding-top: 32px"><div class="card" style="aspect-ratio: 16 / 7">{{ article.image | image_url: width: 1600 | image_tag: class: 'photo', loading: 'eager', fetchpriority: 'high', widths: '600, 1000, 1600', sizes: '100vw', alt: article.image.alt | default: article.title }}</div></div>
   {%- endif -%}
-  <div class="prose cl-texte-seo" style="padding: 0 20px">{{ article.content }}</div>
+  <div class="prose cl-texte-seo" style="padding: 0 20px">{{ article.content | replace: '[[PRODUIT]]', encart_produit }}</div>
+
+  {%- comment -%} Rendu ici pour rester lisible sans JS ; le script le remonte avant le sommaire. {%- endcomment -%}
+  <div class="prose" style="padding: 0 20px">{%- render 'cl-resume-ia' -%}</div>
+
+  <div class="prose" style="padding: 0 20px">
+    <div class="cl-partage">
+      <span class="cl-partage-t">Ce guide a servi ? Passez-le à quelqu'un que ça concerne.</span>
+      <div class="cl-partage-l">
+        <a href="https://wa.me/?text={{ article.title | url_encode }}%20{{ shop.url }}{{ article.url }}" target="_blank" rel="noopener nofollow">WhatsApp</a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ shop.url }}{{ article.url }}" target="_blank" rel="noopener nofollow">Facebook</a>
+        <a href="mailto:?subject={{ article.title | url_encode }}&body={{ shop.url }}{{ article.url }}">E-mail</a>
+        <button type="button" class="cl-copier" data-url="{{ shop.url }}{{ article.url }}">Copier le lien</button>
+      </div>
+    </div>
+  </div>
+
+  {%- comment -%} Maillage descendant : la collection citée par l'article, puis deux de ses produits. {%- endcomment -%}
+  {%- if coll != blank and coll.products_count > 0 -%}
+  <div class="prose" style="padding: 0 20px">
+    <div class="cl-maillage">
+      {%- comment -%} Titre fixe : les titres de collection portent des virgules et des mots-clés,
+         les injecter dans une phrase donne « Les doudou bébé, tous nos doudous dont parle ce guide ». {%- endcomment -%}
+      {%- assign coll_court = coll.title | split: ',' | first -%}
+      <h2 class="serif" style="font-weight: 600; font-size: 26px; margin: 0 0 16px">À voir dans la boutique</h2>
+      <div class="cl-maillage-g">
+        <a href="{{ coll.url }}" class="cl-maillage-c">
+          <span class="cl-maillage-k">La collection</span>
+          <span class="cl-maillage-t">{{ coll_court }}</span>
+        </a>
+        {%- for p in coll.products limit: 2 -%}
+        <a href="{{ p.url }}" class="cl-maillage-c">
+          <span class="cl-maillage-k">Une fiche</span>
+          <span class="cl-maillage-t">{{ p.title }}</span>
+          <span class="cl-maillage-p">{{ p.price | money_without_currency }} €</span>
+        </a>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+  {%- endif -%}
+
+  <div class="prose" style="padding: 0 20px">{%- render 'cl-auteur' -%}</div>
 </article>
 
 <section class="wrap" style="padding-top: 24px; padding-bottom: 96px">
@@ -34,11 +86,30 @@
   "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
   "dateModified": {{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
   {%- if article.image %}"image": [{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}],{%- endif %}
-  "author": { "@type": "Organization", "name": {{ shop.name | json }} },
+  "author": { "@type": "Person", "name": {{ article.author | json }} },
   "publisher": { "@type": "Organization", "name": {{ shop.name | json }} },
   "mainEntityOfPage": {{ shop.url | append: article.url | json }}
 }
 </script>
+
+{%- assign faq = article.metafields.cal.faq.value -%}
+{%- if faq != blank and faq.size > 0 -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq -%}
+    {
+      "@type": "Question",
+      "name": {{ item.q | json }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | json }} }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endif -%}
 
 {% schema %}
 { "name": "Article" }

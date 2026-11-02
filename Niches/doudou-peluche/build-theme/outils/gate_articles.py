@@ -168,6 +168,19 @@ def nomme_un_organisme(phrase, sources):
     return any(re.search(rf"\b{re.escape(s)}\b", phrase, re.I) for s in sources)
 
 
+def sans_questions_paa(html):
+    """Retire les <h3> de la section FAQ : ce sont les mots de Google, pas les nôtres.
+
+    Une question posée par Google et reprise verbatim n'affirme rien ; la réponse qui
+    la suit, elle, reste contrôlée.
+    """
+    def nettoyer(m):
+        return m.group(0).split("</h2>")[0] + "</h2>" + re.sub(
+            r"<h3>.*?</h3>", " ", m.group(0).split("</h2>", 1)[1], flags=re.S)
+    motif = rf"<h2>[^<]*{re.escape(H2_PAA)}[^<]*</h2>.*?(?=<h2>|$)"
+    return re.sub(motif, nettoyer, html, flags=re.S)
+
+
 def phrases_avec_chiffre(html):
     """[(motif trouvé, phrase porteuse)] pour le texte courant.
 
@@ -190,7 +203,8 @@ def controler_statistiques(html, fiche, refus):
     devine pas une liste d'autorités, il vérifie celle que l'article revendique.
     """
     sources = fiche.get("sources", [])
-    corps = re.sub(r"<figure\b.*?</figure>", " ", html, flags=re.S | re.I)
+    corps = sans_questions_paa(html)
+    corps = re.sub(r"<figure\b.*?</figure>", " ", corps, flags=re.S | re.I)
 
     # Un tableau est couvert par la phrase d'attribution qui le précède : aucune de ses
     # cellules n'est une phrase, et sans cette règle un tableau mois par mois est inécrivable.
@@ -416,6 +430,11 @@ def _cas_statistiques():
          "une part de population sans organisme"),
         ("<p>Selon l'Inserm, 30 % des bébés sont concernés.</p>", {"sources": ["Inserm"]}, False,
          "une part de population avec son organisme"),
+        (f'<h2>{H2_PAA}</h2><h3>Mon bébé se réveille 30 minutes après le coucher ?</h3>'
+         "<p>C'est la fin d'un cycle.</p>", {}, False,
+         "une durée dans une question PAA citée mot à mot"),
+        (f'<h2>{H2_PAA}</h2><h3>Une question ?</h3><p>Il dort 14 heures.</p>', {}, True,
+         "une durée dans la réponse, elle, reste refusée"),
     ]
     rates = []
     for html, fiche, doit_refuser, libelle in cas:

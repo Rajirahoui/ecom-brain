@@ -1,0 +1,36 @@
+{%- comment -%}
+  CALINUAGE : encadré auteur en fin d'article.
+
+  Signal de confiance demandé par la norme La Meute : un vrai prénom et nom, jamais
+  « l'équipe » ni « admin ». Le même nom part en Person dans le JSON-LD de
+  cl-article.liquid, sinon la page dit une chose et le balisage une autre.
+
+  Aucune photo dans Files : un monogramme tient la place. Le jour où une photo existe,
+  la téléverser et poser son URL dans `photo`, le monogramme s'efface tout seul.
+  La bio ne vaut que pour Raji : un autre auteur n'a que son nom.
+{%- endcomment -%}
+{%- liquid
+  assign nom = article.author | default: 'Raji R.'
+  assign photo = ''
+  assign mots = nom | split: ' '
+  capture initiales
+    for m in mots limit: 2
+      echo m | slice: 0, 1 | upcase
+    endfor
+  endcapture
+-%}
+<div class="cl-auteur">
+  {%- if photo != blank -%}
+  <img class="cl-auteur-photo" src="{{ photo }}" alt="{{ nom | escape }}" width="72" height="72" loading="lazy">
+  {%- else -%}
+  <span class="cl-auteur-mono" aria-hidden="true">{{ initiales }}</span>
+  {%- endif -%}
+  <div class="cl-auteur-txt">
+    <span class="cl-auteur-kicker">Rédigé par</span>
+    <span class="cl-auteur-nom">{{ nom }}</span>
+    {%- if nom contains 'Raji' -%}
+    <span class="cl-auteur-role">Fondateur de Calinuage</span>
+    <p class="cl-auteur-bio">Je choisis un par un les doudous et les peluches que nous vendons, et je publie la matière, les dimensions et le prix tels que le fournisseur nous les donne. Quand une information manque, nous l'écrivons aussi.</p>
+    {%- endif -%}
+  </div>
+</div>

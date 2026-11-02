@@ -22,6 +22,7 @@ tags: [ecom, niche]
 
 ## Artefacts de la niche
 
+- Saisie Merchant Center (valeurs au caractère près, contrôlées sur le live le 02/11) : `Niches/doudou-peluche/GMC — fiche de saisie (2026-11-02).md`
 - [[BRIEF NICHE]] : racine. § 0 écrit le 2026-10-11 (Calinuage) ; § 1-3 et 5-8 à produire.
 - Analyse mots-clés et preuves : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-11 — Doudou-nounours et plaid/Synthèse.md`
 - **Copy de la maquette validée par Raji le 11/10** (« Le tout premier ami de votre enfant. », « Chaque doudou porte sa preuve », etc.) : elle sert de base à la copy du store, on la reprend telle quelle.

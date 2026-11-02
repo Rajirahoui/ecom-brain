@@ -1,0 +1,478 @@
+{
+ "doudou": {
+  "id": "gid://shopify/Collection/707181609291",
+  "title": "Doudou bébé, tous nos doudous",
+  "productsCount": {
+   "count": 27
+  },
+  "seo": {
+   "title": "Doudou bébé : des doudous tout doux à câliner | Calinuage",
+   "description": "Choisir un doudou bébé tout doux : doudou plat lapin en gaze de coton ou doudou oie brodé au prénom. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un \"},{\"type\":\"text\",\"value\":\"doudou bébé\",\"bold\":true},{\"type\":\"text\",\"value\":\", c'est le premier objet qu'un enfant choisit d'aimer. Chez Calinuage, il prend deux formes : le \"},{\"type\":\"link\",\"url\":\"/collections/doudou-plat\",\"children\":[{\"type\":\"text\",\"value\":\"doudou plat lapin\"}]},{\"type\":\"text\",\"value\":\", carré de gaze de coton de 30 x 30 cm aux quatre coins noués, et le \"},{\"type\":\"link\",\"url\":\"/collections/doudou-personnalise\",\"children\":[{\"type\":\"text\",\"value\":\"doudou personnalisé\"}]},{\"type\":\"text\",\"value\":\" en forme d'oie, brodé au prénom de l'enfant. Les deux sont légers, se tiennent d'une main et se glissent partout : sac à langer, poussette, sac de crèche.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quand un bébé prend-il un doudou ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Il n'y a pas d'âge fixé : l'attachement se fait à son rythme, souvent au cours de la première année, quand l'enfant commence à chercher un repère rassurant pour s'endormir ou se séparer de ses parents. Le doudou fait le lien entre la maison et le reste du monde. Le plus souvent, c'est l'enfant qui choisit : un doudou présent tous les jours, à portée de main, a plus de chances d'être adopté.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quel est le doudou préféré des enfants ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le lapin et l'ours restent les grands classiques, faciles à reconnaître et à nommer. Mais la forme compte autant que l'animal : le \"},{\"type\":\"text\",\"value\":\"doudou plat\",\"bold\":true},{\"type\":\"text\",\"value\":\" se froisse, se tient par un coin et se porte contre la joue, ce qui en fait souvent le compagnon préféré des tout-petits. Voir nos \"},{\"type\":\"link\",\"url\":\"/collections/doudou-lapin\",\"children\":[{\"type\":\"text\",\"value\":\"doudous lapin\"}]},{\"type\":\"text\",\"value\":\" et nos \"},{\"type\":\"link\",\"url\":\"/collections/ours-en-peluche\",\"children\":[{\"type\":\"text\",\"value\":\"ours en peluche\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Doudou plat ou doudou personnalisé : lequel offrir ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le doudou plat lapin existe en onze imprimés, du blanc uni au léopard : on le choisit selon la chambre ou le style des parents. Le doudou oie porte le prénom brodé sur la gaze : c'est le \"},{\"type\":\"text\",\"value\":\"cadeau de naissance\",\"bold\":true},{\"type\":\"text\",\"value\":\" qui n'appartient qu'à un seul enfant, et qu'on retrouve sans hésiter dans le panier de la crèche. Un article brodé n'est ni repris ni échangé : relisez bien l'orthographe du prénom avant de commander.\"}]}]}"
+  }
+ },
+ "doudou-personnalise": {
+  "id": "gid://shopify/Collection/707181642059",
+  "title": "Doudou personnalisé au prénom",
+  "productsCount": {
+   "count": 16
+  },
+  "seo": {
+   "title": "Doudou personnalisé au prénom de bébé, brodé | Calinuage",
+   "description": "Offrir un doudou personnalisé brodé au prénom de bébé : doudou plat oie en gaze, seize coloris. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le \"},{\"type\":\"text\",\"value\":\"doudou personnalisé\",\"bold\":true},{\"type\":\"text\",\"value\":\" Calinuage est un doudou plat en forme d'oie : une tête toute ronde, un grand triangle de gaze, deux petites pattes, et le prénom de l'enfant brodé sur la gaze. Il existe en seize coloris : des unis (bleu, brique, crème, gris, kaki, rose poudré, vert sapin) et des imprimés (dinosaures, lapins, oursons, étoiles, cerises, vichy, fleuri, petits nœuds, feuillages). Tous sont aussi rangés parmi \"},{\"type\":\"link\",\"url\":\"/collections/doudou-plat\",\"children\":[{\"type\":\"text\",\"value\":\"nos doudous plats\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Pourquoi offrir un doudou brodé au prénom ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Parce qu'il n'appartient qu'à un seul enfant. Le prénom en fait un \"},{\"type\":\"text\",\"value\":\"cadeau de naissance\",\"bold\":true},{\"type\":\"text\",\"value\":\" personnel, qu'on garde longtemps après l'âge du doudou, parfois jusqu'à le transmettre. Il a aussi un avantage très concret : à la crèche, chez la nounou ou chez les grands-parents, impossible de le confondre avec celui d'un autre.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Comment bien saisir le prénom à broder ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le prénom se saisit sur la fiche, au moment de l'ajout au panier. Relisez l'orthographe, les accents et les traits d'union : la broderie reproduit exactement ce qui est écrit. Un article personnalisé est fabriqué pour vous : il n'est ni repris ni échangé, mais un défaut de fabrication reste toujours pris en charge.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quel coloris choisir pour une fille ou un garçon ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Les unis crème, gris, kaki et brique conviennent à tous et laissent toute la place au prénom. Les imprimés racontent une histoire : dinosaures pour un futur passionné, lapins ou oursons pour les amoureux des animaux, cerises ou petits nœuds pour une touche coquette. En cas de doute, un \"},{\"type\":\"text\",\"value\":\"doudou brodé\",\"bold\":true},{\"type\":\"text\",\"value\":\" au ton neutre plaît toujours. D'autres idées dans \"},{\"type\":\"link\",\"url\":\"/collections/cadeau-naissance\",\"children\":[{\"type\":\"text\",\"value\":\"nos cadeaux de naissance\"}]},{\"type\":\"text\",\"value\":\".\"}]}]}"
+  }
+ },
+ "doudou-lapin": {
+  "id": "gid://shopify/Collection/707181674827",
+  "title": "Doudou lapin",
+  "productsCount": {
+   "count": 11
+  },
+  "seo": {
+   "title": "Doudou lapin bébé, tout doux aux grandes oreilles | Calinuage",
+   "description": "Choisir un doudou lapin bébé : doudou plat en gaze de coton aux oreilles souples, onze imprimés. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le \"},{\"type\":\"text\",\"value\":\"doudou lapin\",\"bold\":true},{\"type\":\"text\",\"value\":\" Calinuage est un doudou plat : une petite tête de lapin aux oreilles souples, cousue sur un carré de \"},{\"type\":\"text\",\"value\":\"gaze de coton\",\"bold\":true},{\"type\":\"text\",\"value\":\" de 30 x 30 cm aux quatre coins noués. Il pèse 38 g, se tient d'une main et existe en onze imprimés, du blanc uni aux fleurs des champs, des oursons au léopard. Il fait partie de \"},{\"type\":\"link\",\"url\":\"/collections/doudou-plat\",\"children\":[{\"type\":\"text\",\"value\":\"nos doudous plats\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Où trouver un doudou en forme de lapin ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ici même : les onze imprimés de notre doudou plat lapin sont réunis sur cette page, et chaque fiche montre les autres juste au-dessus. Si vous cherchez plutôt un lapin à serrer dans les bras, avec du volume, passez par \"},{\"type\":\"link\",\"url\":\"/collections/peluche-lapin\",\"children\":[{\"type\":\"text\",\"value\":\"nos peluches lapin\"}]},{\"type\":\"text\",\"value\":\" : un petit lapin kawaii, un lapin allongé tout mou et un lapin grognon tout bouclé.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Pourquoi le lapin plaît-il autant aux tout-petits ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ses longues oreilles se prennent comme une poignée, se mâchonnent du regard, se caressent pour s'endormir. Le lapin est aussi l'un des premiers animaux que l'enfant reconnaît dans les imagiers et les comptines : il lui est familier avant même de savoir parler. Un \"},{\"type\":\"text\",\"value\":\"doudou lapin bébé\",\"bold\":true},{\"type\":\"text\",\"value\":\" devient ainsi un compagnon qu'il nomme vite, et qu'il réclame.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quel imprimé de doudou lapin choisir ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pour une chambre sobre : blanc uni, arc-en-ciel gris ou têtes d'ours. Pour de la gaieté : fleurs jaunes, bouquet ou arc-en-ciel. Pour un style affirmé : le léopard. Et si l'enfant s'attache, prévoir le même imprimé en double évite bien des drames le soir où le doudou reste à la crèche.\"}]}]}"
+  }
+ },
+ "ours-en-peluche": {
+  "id": "gid://shopify/Collection/707181707595",
+  "title": "Ours en peluche",
+  "productsCount": {
+   "count": 4
+  },
+  "seo": {
+   "title": "Ours en peluche tout doux, le premier ami | Calinuage",
+   "description": "Offrir un ours en peluche tout doux : nounours bouclé, petit ours kawaii ou ours au cœur « Love ». Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"L'\"},{\"type\":\"text\",\"value\":\"ours en peluche\",\"bold\":true},{\"type\":\"text\",\"value\":\" est le premier ami de bien des enfants, celui qu'on serre pour s'endormir et qu'on garde ensuite des années. Notre sélection en réunit quatre : deux nounours assis au poil tout bouclé de 29 cm, en beige ou en brun, un ours de 25 cm qui serre un cœur rouge brodé « Love », et une petite \"},{\"type\":\"text\",\"value\":\"peluche ours\",\"bold\":true},{\"type\":\"text\",\"value\":\" kawaii de 16 cm qui tient dans la main. D'autres compagnons vous attendent dans \"},{\"type\":\"link\",\"url\":\"/collections/peluche\",\"children\":[{\"type\":\"text\",\"value\":\"toutes nos peluches\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quelle est la signification d'un ours en peluche ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"L'ours en peluche symbolise la protection et la tendresse : un animal puissant dans la nature, devenu tout doux pour veiller sur le sommeil. Offrir un nounours, c'est dire « je suis là » sans un mot. C'est pour cela qu'on le choisit si souvent pour une naissance, un anniversaire ou pour consoler.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Comment s'appelle l'ours en peluche ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"En français, on dit volontiers \"},{\"type\":\"text\",\"value\":\"nounours\",\"bold\":true},{\"type\":\"text\",\"value\":\", un mot d'enfant devenu le nom de tous les oursons. En anglais, c'est le teddy bear, en hommage au président américain Theodore « Teddy » Roosevelt, à qui l'on doit la légende de l'ourson épargné lors d'une chasse au début du vingtième siècle. Depuis, l'ours en peluche n'a plus quitté les chambres d'enfant.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Ours bouclé, kawaii ou au cœur : lequel choisir ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le nounours bouclé est l'ours classique, à serrer dans les bras et à garder longtemps. L'ours au cœur « Love » porte un message, pour dire qu'on aime sans attendre d'occasion. Le petit ours kawaii se glisse dans une poche et suit partout. Pour un doudou plus plat, voir aussi \"},{\"type\":\"link\",\"url\":\"/collections/doudou\",\"children\":[{\"type\":\"text\",\"value\":\"nos doudous\"}]},{\"type\":\"text\",\"value\":\".\"}]}]}"
+  }
+ },
+ "doudou-plat": {
+  "id": "gid://shopify/Collection/707181740363",
+  "title": "Doudou plat",
+  "productsCount": {
+   "count": 27
+  },
+  "seo": {
+   "title": "Doudou plat bébé : doudou lange tout doux | Calinuage",
+   "description": "Choisir un doudou plat bébé en gaze : doudou lange lapin ou doudou oie brodé au prénom. Léger, à nouer. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le \"},{\"type\":\"text\",\"value\":\"doudou plat\",\"bold\":true},{\"type\":\"text\",\"value\":\", qu'on appelle aussi \"},{\"type\":\"text\",\"value\":\"doudou lange\",\"bold\":true},{\"type\":\"text\",\"value\":\", associe une tête d'animal à un carré ou un triangle de tissu. C'est le format des premiers câlins : léger, facile à attraper, tout doux contre la joue. Le nôtre existe en deux modèles, tous deux en gaze : le \"},{\"type\":\"link\",\"url\":\"/collections/doudou-lapin\",\"children\":[{\"type\":\"text\",\"value\":\"doudou plat lapin\"}]},{\"type\":\"text\",\"value\":\" en onze imprimés et le doudou oie \"},{\"type\":\"link\",\"url\":\"/collections/doudou-personnalise\",\"children\":[{\"type\":\"text\",\"value\":\"brodé au prénom\"}]},{\"type\":\"text\",\"value\":\" en seize coloris.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quelle est la taille d'un doudou plat ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Il n'existe pas de taille standard : un bon doudou plat doit être assez grand pour se froisser dans la main, et assez petit pour ne pas encombrer. Notre doudou plat lapin mesure 30 x 30 cm pour 38 g, ce qui le rend facile à glisser dans une poche de manteau ou dans le sac de crèche.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Pourquoi la gaze de coton pour un doudou ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La \"},{\"type\":\"text\",\"value\":\"gaze de coton\",\"bold\":true},{\"type\":\"text\",\"value\":\" est légère et respirante : elle ne tient pas chaud, se froisse sans s'abîmer et devient plus douce au fil des câlins. C'est la matière des langes d'autrefois, celle que l'on retrouve aujourd'hui dans les plus beaux doudous plats. Sa texture fine se reconnaît du bout des doigts.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Doudou plat ou peluche : que préfère un tout-petit ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le doudou plat se tient par un coin, se porte au visage et se froisse : il convient bien aux tout-petits qui explorent avec les mains. La peluche, plus volumineuse, se serre dans les bras quand l'enfant grandit. Beaucoup de familles finissent par avoir les deux : le doudou plat pour la nuit, une \"},{\"type\":\"link\",\"url\":\"/collections/peluche\",\"children\":[{\"type\":\"text\",\"value\":\"peluche\"}]},{\"type\":\"text\",\"value\":\" pour jouer.\"}]}]}"
+  }
+ },
+ "cadeau-naissance": {
+  "id": "gid://shopify/Collection/707181773131",
+  "title": "Cadeau de naissance",
+  "productsCount": {
+   "count": 34
+  },
+  "seo": {
+   "title": "Cadeau de naissance : idées doudou et coffret naissance | Calinuage",
+   "description": "Trouver une idée cadeau naissance tout doux : doudou brodé au prénom, plaid bébé, lange ou trio naissance. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un \"},{\"type\":\"text\",\"value\":\"cadeau de naissance\",\"bold\":true},{\"type\":\"text\",\"value\":\" réussi accompagne le bébé dès ses premiers jours et touche les parents. Notre sélection réunit ce qui sert vraiment, en douceur : doudous plats en gaze, doudous brodés au prénom, plaids bébé tricotés en coton, lange en mousseline et le \"},{\"type\":\"link\",\"url\":\"/collections/coffret-naissance\",\"children\":[{\"type\":\"text\",\"value\":\"trio naissance\"}]},{\"type\":\"text\",\"value\":\" tout assorti. Chaque pièce peut être livrée directement chez les parents, et la livraison est offerte.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quel est un cadeau symbolique pour une naissance ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le doudou est sans doute le plus symbolique : c'est le premier ami de l'enfant, celui qu'il garde parfois toute sa vie. Brodé à son prénom, il devient un souvenir unique, la trace de sa toute première année. Voir \"},{\"type\":\"link\",\"url\":\"/collections/doudou-personnalise\",\"children\":[{\"type\":\"text\",\"value\":\"nos doudous personnalisés\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quel est le cadeau idéal pour un nouveau-né ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Celui qui sert tous les jours. Un \"},{\"type\":\"text\",\"value\":\"plaid bébé\",\"bold\":true},{\"type\":\"text\",\"value\":\" en coton pour la poussette, un lange pour les petits soins, un doudou plat pour les moments de câlin : ce sont des objets qu'on attrape sans y penser, et qu'on remercie d'avoir reçus. Notre \"},{\"type\":\"link\",\"url\":\"/collections/bebe\",\"children\":[{\"type\":\"text\",\"value\":\"univers bébé\"}]},{\"type\":\"text\",\"value\":\" rassemble ces essentiels.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quelle est la règle des quatre cadeaux ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Elle propose d'offrir quatre choses : quelque chose qu'il veut, quelque chose dont il a besoin, quelque chose à porter et quelque chose à lire. Pour une naissance, on l'adapte volontiers : un doudou pour l'envie, un lange pour le besoin, un plaid pour envelopper, et un livre de comptines. Une \"},{\"type\":\"text\",\"value\":\"idée cadeau naissance\",\"bold\":true},{\"type\":\"text\",\"value\":\" simple, qui évite les doublons.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Que peut-on offrir à une femme qui vient d'accoucher ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un cadeau pour le bébé qui pense aussi à elle : un plaid tout doux pour les tétées sur le canapé, un lange qui lui facilite les journées, ou un doudou brodé qu'elle aura plaisir à montrer. Et surtout, une livraison directement chez elle, pour qu'elle n'ait rien à aller chercher.\"}]}]}"
+  }
+ },
+ "coffret-naissance": {
+  "id": "gid://shopify/Collection/707181871435",
+  "title": "Coffret naissance",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Coffret naissance : peluche, doudou et lange | Calinuage",
+   "description": "Offrir un coffret naissance : peluche kawaii au choix, doudou plat lapin et lange en mousseline assortis. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Notre \"},{\"type\":\"text\",\"value\":\"coffret naissance\",\"bold\":true},{\"type\":\"text\",\"value\":\" s'appelle le trio naissance : une petite peluche kawaii de 16 cm dont vous choisissez l'animal, un doudou plat lapin en gaze de coton et un lange en mousseline, tous deux imprimés d'ours. Un \"},{\"type\":\"text\",\"value\":\"coffret cadeau naissance\",\"bold\":true},{\"type\":\"text\",\"value\":\" pensé pour couvrir les premiers besoins de bébé, du câlin au petit soin. Pour composer autrement, voir \"},{\"type\":\"link\",\"url\":\"/collections/cadeau-naissance\",\"children\":[{\"type\":\"text\",\"value\":\"tous nos cadeaux de naissance\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Que contient le trio naissance ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Trois pièces, chacune identique à celle de sa propre fiche : la peluche kawaii toute ronde de 16 cm, le doudou plat lapin de 30 x 30 cm imprimé de têtes d'ours, et le lange de 80 x 65 cm en mousseline imprimé d'oursons. Les imprimés se répondent, pour un cadeau cohérent, qu'on peut offrir dès la maternité ou lors de la première visite à la maison.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Comment le coffret est-il livré ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Les trois pièces sont expédiées séparément, en trois colis, sans boîte cadeau. Elles peuvent donc arriver séparément. Vous pouvez les faire livrer directement chez les parents, et la livraison est offerte. Pensez à indiquer leur nom complet et leur adresse exacte au moment de la commande : chaque colis porte son propre numéro de suivi.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quel animal choisir pour la peluche ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche kawaii existe en quatorze animaux : ours, lapin, chat, chien, panda, panda roux, renard, tigre, éléphant, cochon, mouton, pingouin, poussin et loutre. L'ours prolonge les imprimés du doudou et du lange ; le lapin rappelle la tête du doudou. Le chat, le panda ou le renard font sourire les parents qui aiment l'originalité. Voir \"},{\"type\":\"link\",\"url\":\"/collections/ours-en-peluche\",\"children\":[{\"type\":\"text\",\"value\":\"nos ours en peluche\"}]},{\"type\":\"text\",\"value\":\".\"}]}]}"
+  }
+ },
+ "peluche": {
+  "id": "gid://shopify/Collection/707648979275",
+  "title": "Peluches toutes douces, à câliner et à offrir",
+  "productsCount": {
+   "count": 67
+  },
+  "seo": {
+   "title": "Peluche toute douce à offrir, de 9 à 100 cm | Calinuage",
+   "description": "Choisir une peluche toute douce à offrir, de 9 à 100 cm : chats, vaches, dinosaures, phoques, oies géantes. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Une \"},{\"type\":\"text\",\"value\":\"peluche toute douce\",\"bold\":true},{\"type\":\"text\",\"value\":\" se choisit d'abord au toucher, puis au caractère. Notre collection en réunit plus de soixante : petites peluches kawaii de 16 cm qui tiennent dans la main, peluches allongées toutes molles, oies géantes de 50 cm, T-rex jusqu'à 100 cm. Les animaux ont chacun leur page : \"},{\"type\":\"link\",\"url\":\"/collections/peluche-dinosaure\",\"children\":[{\"type\":\"text\",\"value\":\"peluches dinosaure\"}]},{\"type\":\"text\",\"value\":\", \"},{\"type\":\"link\",\"url\":\"/collections/peluche-chat\",\"children\":[{\"type\":\"text\",\"value\":\"peluches chat\"}]},{\"type\":\"text\",\"value\":\", \"},{\"type\":\"link\",\"url\":\"/collections/peluche-vache\",\"children\":[{\"type\":\"text\",\"value\":\"peluches vache\"}]},{\"type\":\"text\",\"value\":\" ou \"},{\"type\":\"link\",\"url\":\"/collections/ours-en-peluche\",\"children\":[{\"type\":\"text\",\"value\":\"ours en peluche\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quelle est la différence entre peluche et nounours ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche désigne tout animal en tissu doux et rembourré ; le nounours, c'est l'ours en peluche en particulier, le plus ancien et le plus célèbre d'entre eux. Tout nounours est donc une peluche, mais toutes les peluches ne sont pas des nounours : chats, dinosaures et vaches ont aussi leurs fans.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"D'où vient le mot peluche ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"À l'origine, la peluche est une étoffe à poils longs et doux, tissée pour l'ameublement et les vêtements. Le mot a ensuite désigné les jouets fabriqués dans ce tissu, jusqu'à devenir le nom de l'animal lui-même. On parle aujourd'hui de \"},{\"type\":\"text\",\"value\":\"peluche\",\"bold\":true},{\"type\":\"text\",\"value\":\" pour tout compagnon moelleux, quelle que soit sa matière.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quelle peluche offrir à un enfant qui a déjà tout ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Misez sur l'inattendu : un avocat géant qui fait coussin, une vache highland à la frange en bataille, un singe aux bras à scratch qui s'accroche partout, ou une \"},{\"type\":\"text\",\"value\":\"grande peluche\",\"bold\":true},{\"type\":\"text\",\"value\":\" oie toute molle. Un animal qu'il n'a pas encore, dans un format qui le surprend, fera toujours plus d'effet qu'un énième ourson, et trouvera vite sa place dans le lit.\"}]}]}"
+  }
+ },
+ "bebe": {
+  "id": "gid://shopify/Collection/708099998027",
+  "title": "Bébé, plaid, lange et couverture doudou",
+  "productsCount": {
+   "count": 11
+  },
+  "seo": {
+   "title": "Cadeau bébé : plaid, lange et couverture doudou | Calinuage",
+   "description": "Trouver un cadeau bébé utile et doux : plaid tricoté en coton, lange en mousseline, couverture doudou. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un \"},{\"type\":\"text\",\"value\":\"cadeau bébé\",\"bold\":true},{\"type\":\"text\",\"value\":\" utile, c'est un objet qu'on attrape tous les jours. Cette page rassemble les textiles doux qui accompagnent les premiers mois : \"},{\"type\":\"link\",\"url\":\"/collections/plaid-bebe\",\"children\":[{\"type\":\"text\",\"value\":\"plaids bébé\"}]},{\"type\":\"text\",\"value\":\" tricotés en 100 % coton, lange en mousseline imprimé d'oursons et \"},{\"type\":\"link\",\"url\":\"/collections/couverture-doudou\",\"children\":[{\"type\":\"text\",\"value\":\"couvertures doudou\"}]},{\"type\":\"text\",\"value\":\" qui se roulent en doudou ou se déplient en plaid.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Quels sont les essentiels pour un bébé de 0 à 6 mois ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Côté textile, trois indispensables reviennent sur toutes les listes : un \"},{\"type\":\"text\",\"value\":\"lange bébé\",\"bold\":true},{\"type\":\"text\",\"value\":\" pour l'épaule au moment du rot et les petits soins, un \"},{\"type\":\"text\",\"value\":\"plaid bébé\",\"bold\":true},{\"type\":\"text\",\"value\":\" pour la poussette et le transat, et un doudou ou une couverture doudou pour les moments de câlin. Ce sont des cadeaux qu'on est sûr de voir servir, matin et soir, bien au-delà des premières semaines.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Plaid, lange ou couverture doudou : à quoi sert chacun ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le plaid tricoté de 90 x 70 cm couvre les jambes en promenade et habille la chambre. Le lange de 80 x 65 cm, léger, sert à tout : protège-épaule, petite couverture des jours chauds, carré propre pour poser bébé. La couverture doudou de 76 x 76 cm fait les deux : roulée, c'est un doudou ; dépliée, un petit plaid.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Comment composer un cadeau assorti ?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Jouez sur les couleurs : un plaid crème avec la couverture doudou agneau blanc, un plaid rose avec l'éléphant rose, un plaid bleu avec l'ours bleu. Ajoutez un lange, et vous avez un ensemble cohérent, prêt à offrir, sans fausse note. D'autres idées dans \"},{\"type\":\"link\",\"url\":\"/collections/cadeau-naissance\",\"children\":[{\"type\":\"text\",\"value\":\"nos cadeaux de naissance\"}]},{\"type\":\"text\",\"value\":\".\"}]}]}"
+  }
+ },
+ "peluche-lapin": {
+  "id": "gid://shopify/Collection/707680665931",
+  "title": "Peluche lapin, toute douce à câliner",
+  "productsCount": {
+   "count": 3
+  },
+  "seo": {
+   "title": "Peluche lapin toute douce à offrir | Calinuage",
+   "description": "Peluche lapin aux grandes oreilles qu'on tient pour s'endormir, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche lapin aux grandes oreilles qu'on tient pour s'endormir : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche lapin à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille forêt vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-renard": {
+  "id": "gid://shopify/Collection/707680698699",
+  "title": "Peluche renard, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche renard toute douce à offrir | Calinuage",
+   "description": "Peluche renard à la queue touffue et au museau malicieux, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche renard à la queue touffue et au museau malicieux : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche renard à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille forêt vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-loup": {
+  "id": "gid://shopify/Collection/707680764235",
+  "title": "Peluche loup, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche loup toute douce à offrir | Calinuage",
+   "description": "Peluche loup au regard tendre, bien loin du grand méchant loup, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche loup au regard tendre, bien loin du grand méchant loup : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche loup à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille forêt vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-herisson": {
+  "id": "gid://shopify/Collection/707680797003",
+  "title": "Peluche hérisson, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche hérisson toute douce à offrir | Calinuage",
+   "description": "Peluche hérisson tout rond, aux piquants si doux qu'ils ne piquent pas, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche hérisson tout rond, aux piquants si doux qu'ils ne piquent pas : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche hérisson à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille forêt vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-panda-roux": {
+  "id": "gid://shopify/Collection/707680829771",
+  "title": "Peluche panda roux, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche panda roux toute douce à offrir | Calinuage",
+   "description": "Peluche panda roux au pelage roux et à la petite bouille ronde, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche panda roux au pelage roux et à la petite bouille ronde : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche panda roux à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille forêt vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-vache": {
+  "id": "gid://shopify/Collection/707680862539",
+  "title": "Peluche vache, toute douce à câliner",
+  "productsCount": {
+   "count": 8
+  },
+  "seo": {
+   "title": "Peluche vache toute douce à offrir | Calinuage",
+   "description": "Peluche vache au grand museau et aux taches toutes douces, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche vache au grand museau et aux taches toutes douces : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche vache à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille ferme vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-cochon": {
+  "id": "gid://shopify/Collection/707680895307",
+  "title": "Peluche cochon, toute douce à câliner",
+  "productsCount": {
+   "count": 2
+  },
+  "seo": {
+   "title": "Peluche cochon toute douce à offrir | Calinuage",
+   "description": "Peluche cochon tout rose, au groin rond et aux petites oreilles, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche cochon tout rose, au groin rond et aux petites oreilles : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche cochon à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille ferme vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-mouton": {
+  "id": "gid://shopify/Collection/707680928075",
+  "title": "Peluche mouton, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche mouton toute douce à offrir | Calinuage",
+   "description": "Peluche mouton à la toison toute bouclée, toute douce, à câliner ou à offrir. Petite ou grande, trouvez celle qui va illuminer ses yeux. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche mouton à la toison toute bouclée : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche mouton à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille ferme vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-poussin": {
+  "id": "gid://shopify/Collection/707681026379",
+  "title": "Peluche poussin, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche poussin toute douce à offrir | Calinuage",
+   "description": "Peluche poussin jaune comme un rayon de soleil, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche poussin jaune comme un rayon de soleil : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche poussin à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille ferme vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-lion": {
+  "id": "gid://shopify/Collection/707681059147",
+  "title": "Peluche lion, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche lion toute douce à offrir | Calinuage",
+   "description": "Peluche lion à la belle crinière, roi des câlins, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche lion à la belle crinière, roi des câlins : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche lion à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-elephant": {
+  "id": "gid://shopify/Collection/707681091915",
+  "title": "Peluche éléphant, toute douce à câliner",
+  "productsCount": {
+   "count": 2
+  },
+  "seo": {
+   "title": "Peluche éléphant toute douce à offrir | Calinuage",
+   "description": "Peluche éléphant aux grandes oreilles et à la trompe toute douce, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche éléphant aux grandes oreilles et à la trompe toute douce : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche éléphant à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-tigre": {
+  "id": "gid://shopify/Collection/707681124683",
+  "title": "Peluche tigre, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche tigre toute douce à offrir | Calinuage",
+   "description": "Peluche tigre aux rayures toutes douces, un fauve qui ne griffe pas, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche tigre aux rayures toutes douces, un fauve qui ne griffe pas : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche tigre à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-panda": {
+  "id": "gid://shopify/Collection/707681157451",
+  "title": "Peluche panda, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche panda toute douce à offrir | Calinuage",
+   "description": "Peluche panda en noir et blanc, champion de la sieste, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche panda en noir et blanc, champion de la sieste : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche panda à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-singe": {
+  "id": "gid://shopify/Collection/707681222987",
+  "title": "Peluche singe, toute douce à câliner",
+  "productsCount": {
+   "count": 4
+  },
+  "seo": {
+   "title": "Peluche singe toute douce à offrir | Calinuage",
+   "description": "Peluche singe farceur, aux longs bras faits pour les câlins, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche singe farceur, aux longs bras faits pour les câlins : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche singe à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-girafe": {
+  "id": "gid://shopify/Collection/707681288523",
+  "title": "Peluche girafe, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche girafe toute douce à offrir | Calinuage",
+   "description": "Peluche girafe au long cou et aux taches dorées, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche girafe au long cou et aux taches dorées : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche girafe à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-pingouin": {
+  "id": "gid://shopify/Collection/707681354059",
+  "title": "Peluche pingouin, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche pingouin toute douce à offrir | Calinuage",
+   "description": "Peluche pingouin qui se dandine tout droit jusque dans les bras, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche pingouin qui se dandine tout droit jusque dans les bras : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche pingouin à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille savane et banquise vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-phoque": {
+  "id": "gid://shopify/Collection/707681386827",
+  "title": "Peluche phoque, toute douce à câliner",
+  "productsCount": {
+   "count": 3
+  },
+  "seo": {
+   "title": "Peluche phoque toute douce à offrir | Calinuage",
+   "description": "Peluche phoque tout rond, aux yeux endormis, toute douce, à câliner ou à offrir. Petite ou grande, trouvez celle qui va illuminer ses yeux. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche phoque tout rond, aux yeux endormis : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche phoque à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille mer et rivière vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-requin": {
+  "id": "gid://shopify/Collection/707681419595",
+  "title": "Peluche requin, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche requin toute douce à offrir | Calinuage",
+   "description": "Peluche requin qui a l'air féroce mais adore les câlins, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche requin qui a l'air féroce mais adore les câlins : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche requin à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille mer et rivière vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-loutre": {
+  "id": "gid://shopify/Collection/707681452363",
+  "title": "Peluche loutre, toute douce à câliner",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Peluche loutre toute douce à offrir | Calinuage",
+   "description": "Peluche loutre joueuse, au pelage tout doux, toute douce, à câliner ou à offrir. Petite ou grande, trouvez celle qui va illuminer ses yeux. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche loutre joueuse, au pelage tout doux : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche loutre à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille mer et rivière vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-chat": {
+  "id": "gid://shopify/Collection/707681550667",
+  "title": "Peluche chat, toute douce à câliner",
+  "productsCount": {
+   "count": 6
+  },
+  "seo": {
+   "title": "Peluche chat toute douce à offrir | Calinuage",
+   "description": "Peluche chat qui se roule en boule sans jamais griffer, toute douce, à câliner ou à offrir. Petite ou grande, il y a forcément la sienne. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche chat qui se roule en boule sans jamais griffer : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche chat à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille domestiques vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-chien": {
+  "id": "gid://shopify/Collection/707681583435",
+  "title": "Peluche chien, toute douce à câliner",
+  "productsCount": {
+   "count": 2
+  },
+  "seo": {
+   "title": "Peluche chien toute douce à offrir | Calinuage",
+   "description": "Peluche chien le meilleur ami à quatre pattes, sans les promenades sous la pluie, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche chien le meilleur ami à quatre pattes, sans les promenades sous la pluie : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche chien à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille domestiques vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "peluche-dinosaure": {
+  "id": "gid://shopify/Collection/707681616203",
+  "title": "Peluche dinosaure, toute douce à câliner",
+  "productsCount": {
+   "count": 11
+  },
+  "seo": {
+   "title": "Peluche dinosaure toute douce à offrir | Calinuage",
+   "description": "Peluche dinosaure venu tout droit du Crétacé pour faire des câlins, toute douce, à câliner ou à offrir. Trouvez la sienne, livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La peluche dinosaure venu tout droit du Crétacé pour faire des câlins : un compagnon qu'on serre le soir, qu'on emmène en vacances et à qui l'on confie ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche dinosaure à glisser dans la poche, ou grande pour les câlins du soir : choisissez la taille selon les câlins qu'elle va recevoir. Les autres animaux de la famille fantastiques vous attendent juste en dessous.\"}]}]}"
+  }
+ },
+ "couverture-doudou": {
+  "id": "gid://shopify/Collection/708095869259",
+  "title": "Couverture doudou, à rouler ou à déplier",
+  "productsCount": {
+   "count": 5
+  },
+  "seo": {
+   "title": "Couverture doudou toute douce | Calinuage",
+   "description": "Couverture doudou avec une tête d'animal en peluche : roulée, c'est un doudou, dépliée, une couverture de 76 x 76 cm. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"La couverture doudou réunit deux câlins en un : une tête d'animal en peluche à serrer, et un grand carré de 76 x 76 cm qui couvre les genoux dans la poussette ou sur le canapé.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Lapin, agneau, éléphant ou ours : choisissez l'animal qui lui ressemble. Chaque couverture arrive roulée et nouée d'un ruban, prête à offrir.\"}]}]}"
+  }
+ },
+ "plaid-bebe": {
+  "id": "gid://shopify/Collection/708095902027",
+  "title": "Plaid bébé, tricoté en coton",
+  "productsCount": {
+   "count": 5
+  },
+  "seo": {
+   "title": "Plaid bébé tricoté 100 % coton | Calinuage",
+   "description": "Plaid bébé tricoté en 100 % coton, 90 x 70 cm, avec ses petits jours ajourés et son bord picot. Cinq coloris doux. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le plaid bébé tricoté se pose sur les jambes dans la poussette, habille le transat ou le canapé. Ses 90 x 70 cm en font un compagnon facile à emporter.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Rose, crème, beige, vert sauge ou bleu : chaque coloris a sa page, avec ses photos.\"}]}]}"
+  }
+ },
+ "lange-bebe": {
+  "id": "gid://shopify/Collection/708095934795",
+  "title": "Lange bébé, en mousseline",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Lange bébé en mousseline imprimé | Calinuage",
+   "description": "Lange bébé en mousseline de coton et polyester, 80 x 65 cm, imprimé oursons et bordé de franges. Léger, il sert du matin au soir. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Protège-épaule au moment du rot, petite couverture des jours chauds, tapis à langer d'appoint : le lange en mousseline sert du matin au soir.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Coton et polyester, 80 x 65 cm : il se plie dans le sac à langer et se lave facilement.\"}]}]}"
+  }
+ }
+}

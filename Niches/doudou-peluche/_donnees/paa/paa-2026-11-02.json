@@ -22,15 +22,60 @@
  },
  "tableau sommeil bébé": {
   "q": "tableau sommeil bébé",
-  "erreur": "exception: [Errno 54] Connection reset by peer"
+  "paa": [
+   "Combien d'heures par jour un bébé devrait-il dormir ?",
+   "Quand bébé dort 12h d'affilée ?",
+   "Quelle heure coucher bébé de 5 mois ?",
+   "Quel âge bébé dort toute la nuit ?",
+   "0.5",
+   "Mon bébé se réveille 30 minutes après son coucher du soir. Est-ce normal ?",
+   "Quand bébé dort 8h d'affilé ?",
+   "Qu'est-ce que le syndrome du bébé koala ?",
+   "Quel âge bébé ne se réveille plus la nuit ?",
+   "Quand passer de 3 à 2 siestes bébé ?"
+  ],
+  "top": []
  },
  "cycle de sommeil bébé": {
   "q": "cycle de sommeil bébé",
-  "erreur": "exception: [Errno 54] Connection reset by peer"
+  "paa": [
+   "Quand bébé enchaîne les cycles de sommeil ?",
+   "Quels sont les 4 cycles du sommeil ?",
+   "Quand bébé dort 8h d'affilé ?",
+   "Quel temps de sommeil par âge ?",
+   "Quelle est la période la plus difficile avec un bébé ?",
+   "Quels sont les signes d'une dette de sommeil chez un bébé ?",
+   "Quelle est la phase de sommeil la plus réparatrice ?",
+   "Est-il bon de se coucher à 21h30 ?",
+   "Pourquoi je me réveille entre 3h et 5h du matin ?",
+   "À quel âge un bébé fait-il ses nuits complètes ?",
+   "Qu'est-ce que le syndrome du bébé koala ?",
+   "Quand bébé dort 12h la nuit ?",
+   "Quel est le tableau de sommeil normal d'un bébé ?",
+   "À quelle heure est-il recommandé de coucher mon bébé ?",
+   "Quelles sont les heures de sommeil les plus réparatrices ?"
+  ],
+  "top": []
  },
  "rythme sommeil bébé": {
   "q": "rythme sommeil bébé",
-  "erreur": "exception: [Errno 54] Connection reset by peer"
+  "paa": [
+   "Quand bébé dort 12h d'affilée ?",
+   "Quand passer de 3 à 2 siestes bébé ?",
+   "Quel est le tableau de sommeil normal d'un bébé ?",
+   "Quand bébé dort 8h d'affilé ?",
+   "Est-il normal qu'un bébé dort 10 heures par nuit ?",
+   "Est-il normal qu'un bébé de 2 mois dorme 12 heures la nuit ?",
+   "Est-ce qu'une sieste de 45 minutes est suffisante pour un bébé ?",
+   "Mon bébé de 2 mois dort 10 heures sans manger, est-ce normal ?",
+   "Quelle est la règle des 5 10 15 minutes ?",
+   "Mon bébé se réveille 30 minutes après son coucher du soir. Est-ce normal ?",
+   "Quelle est la période la plus difficile avec un bébé ?",
+   "Quel est le calendrier du sommeil d'un bébé ?",
+   "Qu'est-ce que le syndrome du bébé koala ?",
+   "À quel âge un bébé fait-il ses nuits complètes ?"
+  ],
+  "top": []
  },
  "sommeil bébé 4 mois": {
   "q": "sommeil bébé 4 mois",
@@ -49,7 +94,19 @@
  },
  "sommeil bébé 6 mois": {
   "q": "sommeil bébé 6 mois",
-  "erreur": "captcha"
+  "paa": [
+   "Quel rythme pour un bébé de 6 mois ?",
+   "Est-ce qu'il y a une régression du sommeil à 6 mois ?",
+   "Quelle est la routine de sommeil normale pour un bébé de 6 mois ?",
+   "Pourquoi bébé de 6 mois se réveille la nuit ?",
+   "0.5",
+   "Quelle heure dernière sieste pour un bébé de 6 mois ?",
+   "Quel est le rythme de journée type d'un bébé de 6 mois ?",
+   "Comment faire pour que bébé de 6 mois fasse ses nuits ?",
+   "Quelle est la période la plus difficile avec bébé ?",
+   "Qu'est-ce qu'une crise de croissance à 6 mois ?"
+  ],
+  "top": []
  },
  "dette de sommeil bébé": {
   "q": "dette de sommeil bébé",

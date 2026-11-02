@@ -1,0 +1,124 @@
+{
+ "doudou": {
+  "id": "gid://shopify/Collection/707181609291",
+  "title": "Doudou bébé, tous nos doudous",
+  "productsCount": {
+   "count": 27
+  },
+  "seo": {
+   "title": "Doudou bébé : des doudous tout doux à câliner | Calinuage",
+   "description": "Doudou bébé, doudou lapin, ours en peluche : des doudous tout doux, choisis pour les câlins du soir. Prévu en double. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un doudou accompagne bébé dès les premiers mois : il se serre, se traîne, se mâchouille et passe à la machine. Chez Calinuage, chaque doudou est choisi pour sa douceur et pour sa bouille.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Doudou plat léger pour les premiers câlins, doudou lapin ou ourson à serrer pour s'endormir : choisissez celui qui tient bien dans ses mains. Et pensez à son jumeau : le même doudou en double, un pour la maison, un pour la crèche.\"}]}]}"
+  }
+ },
+ "doudou-personnalise": {
+  "id": "gid://shopify/Collection/707181642059",
+  "title": "Doudou personnalisé au prénom",
+  "productsCount": {
+   "count": 16
+  },
+  "seo": {
+   "title": "Doudou personnalisé au prénom de bébé, brodé | Calinuage",
+   "description": "Doudou personnalisé brodé au prénom de bébé : lapin, lion, panda ou oie en gaze de coton. Le cadeau qui n'appartient qu'à lui. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le prénom brodé fait du doudou un cadeau qui n'appartient qu'à lui. Vous choisissez l'animal, le coloris, l'écriture et la couleur du fil ; l'aperçu vous montre le résultat avant de commander.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le jour où il le découvre, son prénom brodé lui dit qu'il a été choisi rien que pour lui.\"}]}]}"
+  }
+ },
+ "doudou-lapin": {
+  "id": "gid://shopify/Collection/707181674827",
+  "title": "Doudou lapin",
+  "productsCount": {
+   "count": 11
+  },
+  "seo": {
+   "title": "Doudou lapin bébé, tout doux aux grandes oreilles | Calinuage",
+   "description": "Doudou lapin pour bébé, tout doux, aux grandes oreilles qui consolent. Prévu en double pour la crèche. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ses longues oreilles se saisissent facilement, et ce sont souvent elles que bébé attrape en premier. Le doudou lapin existe en doudou plat, léger pour les premiers mois, et en lapin en peluche, plus rond, à serrer contre soi.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ses longues oreilles se tiennent, se mâchouillent, se caressent pour s'endormir : c'est souvent le doudou qu'on ne lâche plus.\"}]}]}"
+  }
+ },
+ "ours-en-peluche": {
+  "id": "gid://shopify/Collection/707181707595",
+  "title": "Ours en peluche",
+  "productsCount": {
+   "count": 4
+  },
+  "seo": {
+   "title": "Ours en peluche tout doux, le premier ami | Calinuage",
+   "description": "Ours en peluche tout doux, à la frimousse qui rassure. Crème, bleu ciel ou cacao, prévu en double. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le nounours est souvent le tout premier ami : une frimousse qui rassure, un corps rond à serrer. Nos oursons sont pensés comme des doudous, à la bonne taille pour les petites mains.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Crème, bleu ciel ou cacao : choisissez celui qui deviendra son confident des nuits et des siestes.\"}]}]}"
+  }
+ },
+ "doudou-plat": {
+  "id": "gid://shopify/Collection/707181740363",
+  "title": "Doudou plat",
+  "productsCount": {
+   "count": 27
+  },
+  "seo": {
+   "title": "Doudou plat bébé : doudou lange tout doux | Calinuage",
+   "description": "Doudou plat et doudou lange pour bébé, légers et tout doux, pour les premiers câlins. Prévu en double. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un doudou plat est un petit carré de tissu doux avec une tête d'animal. Léger, il se glisse dans la main de bébé et l'accompagne dès les premiers mois.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Léger comme un mouchoir, doux comme une caresse : il se froisse, se serre et se retrouve toujours au creux du cou.\"}]}]}"
+  }
+ },
+ "cadeau-naissance": {
+  "id": "gid://shopify/Collection/707181773131",
+  "title": "Cadeau de naissance",
+  "productsCount": {
+   "count": 34
+  },
+  "seo": {
+   "title": "Cadeau de naissance : idées doudou et coffret naissance | Calinuage",
+   "description": "Idées de cadeau de naissance : coffret doudou et plaid bébé prêt à offrir, doudou en double, ours en peluche. Livraison offerte, même chez les parents."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Un doudou est un cadeau de naissance qui sert dès les premiers jours. Pour aller plus loin, le coffret naissance réunit un doudou, un plaid bébé tout doux et une carte avec votre message, dans une boîte qui se garde.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"L'ourson crème et le lapin conviennent à tous les bébés. Et pour les parents, le doudou en double est un cadeau qui sert : un pour la maison, un pour la crèche.\"}]}]}"
+  }
+ },
+ "coffret-naissance": {
+  "id": "gid://shopify/Collection/707181871435",
+  "title": "Coffret naissance",
+  "productsCount": {
+   "count": 1
+  },
+  "seo": {
+   "title": "Coffret naissance : peluche, doudou et lange | Calinuage",
+   "description": "Cadeau de naissance : une peluche kawaii au choix, un doudou plat lapin et un lange assortis, livrés en trois colis. Livraison offerte."
+  },
+  "texte": null
+ },
+ "peluche": {
+  "id": "gid://shopify/Collection/707648979275",
+  "title": "Peluches toutes douces, à câliner et à offrir",
+  "productsCount": {
+   "count": 67
+  },
+  "seo": {
+   "title": "Peluche toute douce à offrir, de 9 à 100 cm | Calinuage",
+   "description": "Peluche chat, vache, phoque, requin ou dinosaure : des peluches toutes douces de 9 à 100 cm. Le cadeau qui fait fondre. Livraison offerte."
+  },
+  "texte": {
+   "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Une peluche, c'est souvent le premier confident : on la serre le soir, on l'emmène en vacances, on lui raconte ses secrets. Chez Calinuage, chaque peluche est choisie pour sa douceur et pour sa bouille, celle qui donne envie de la prendre dans les bras.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Petite peluche à glisser dans la poche, peluche allongée pour la sieste ou grand dinosaure qui veille sur la chambre : choisissez la taille selon les câlins qu'elle va recevoir.\"}]}]}"
+  }
+ },
+ "bebe": {
+  "id": "gid://shopify/Collection/708099998027",
+  "title": "Bébé, plaid, lange et couverture doudou",
+  "productsCount": {
+   "count": 11
+  },
+  "seo": {
+   "title": "Cadeau bébé : plaid, lange et couverture doudou | Calinuage",
+   "description": "Plaid bébé tricoté en coton, lange en mousseline et couverture doudou : des douceurs pour bébé, à offrir ou à garder. Livraison offerte."
+  },
+  "texte": null
+ }
+}

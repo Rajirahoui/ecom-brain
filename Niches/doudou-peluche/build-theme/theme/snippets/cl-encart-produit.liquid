@@ -1,0 +1,45 @@
+{%- comment -%}
+  CALINUAGE : carte produit posée DANS le corps d'un article.
+
+  Jamais écrite en dur : l'article porte le marqueur [[PRODUIT]], cl-article.liquid
+  le remplace par ce rendu, et le titre, le prix et les bénéfices sont lus sur l'objet
+  product. Une fiche qui change de prix ne laisse donc pas de carte périmée derrière
+  elle. Si le métachamp est vide ou le handle inconnu, le marqueur disparaît au lieu
+  d'être servi tel quel.
+
+  Paramètre : handle (chaîne), posé dans le métachamp cal.produit_encart de l'article.
+  La phrase de contexte qui amène la carte appartient à l'article, pas au produit :
+  elle se pose dans un <p> juste avant le marqueur.
+{%- endcomment -%}
+{%- liquid
+  assign p = all_products[handle]
+  assign benefices = p.metafields.cal.benefices.value
+-%}
+{%- if p != blank and p.title != blank -%}
+<div class="cl-encart-prod">
+  <a class="cl-encart-prod-lien" href="{{ p.url }}">
+    <span class="cl-encart-prod-img">
+      {%- if p.featured_media -%}
+      <img src="{{ p.featured_media | image_url: width: 700 }}"
+           srcset="{{ p.featured_media | image_url: width: 400 }} 400w, {{ p.featured_media | image_url: width: 700 }} 700w"
+           sizes="(max-width: 767px) 100vw, 260px"
+           alt="{{ p.featured_media.alt | default: p.title | escape }}"
+           width="700" height="700" loading="lazy" decoding="async">
+      {%- endif -%}
+    </span>
+    <span class="cl-encart-prod-corps">
+      <span class="cl-encart-prod-pastille">Le modèle dont parle ce guide</span>
+      <span class="cl-encart-prod-t">{{ p.title }}</span>
+      {%- if benefices != blank -%}
+      <span class="cl-encart-prod-b">
+        {%- for b in benefices limit: 3 -%}<span>{{ b | strip_html | strip }}</span>{%- endfor -%}
+      </span>
+      {%- endif -%}
+      <span class="cl-encart-prod-pied">
+        <span class="cl-encart-prod-prix">{{ p.price | money_without_currency }} €</span>
+        <span class="cl-encart-prod-cta">Voir la fiche <span aria-hidden="true">→</span></span>
+      </span>
+    </span>
+  </a>
+</div>
+{%- endif -%}

@@ -1,0 +1,79 @@
+{
+ "contact": {
+  "id": "gid://shopify/Page/721477239115",
+  "handle": "contact",
+  "title": "Contact",
+  "t": null,
+  "d": null
+ },
+ "securite-doudou": {
+  "id": "gid://shopify/Page/721487200587",
+  "handle": "securite-doudou",
+  "title": "Sécurité de nos doudous",
+  "t": null,
+  "d": null
+ },
+ "aide": {
+  "id": "gid://shopify/Page/721487233355",
+  "handle": "aide",
+  "title": "Aide et contact",
+  "t": null,
+  "d": null
+ },
+ "livraison": {
+  "id": "gid://shopify/Page/721990222155",
+  "handle": "livraison",
+  "title": "Livraison",
+  "t": null,
+  "d": null
+ },
+ "retours": {
+  "id": "gid://shopify/Page/721990254923",
+  "handle": "retours",
+  "title": "Retours et remboursements",
+  "t": null,
+  "d": null
+ },
+ "cgv": {
+  "id": "gid://shopify/Page/721990287691",
+  "handle": "cgv",
+  "title": "Conditions générales de vente",
+  "t": null,
+  "d": null
+ },
+ "cgu": {
+  "id": "gid://shopify/Page/721990320459",
+  "handle": "cgu",
+  "title": "Conditions générales d'utilisation",
+  "t": null,
+  "d": null
+ },
+ "mentions-legales": {
+  "id": "gid://shopify/Page/721990353227",
+  "handle": "mentions-legales",
+  "title": "Mentions légales",
+  "t": null,
+  "d": null
+ },
+ "confidentialite": {
+  "id": "gid://shopify/Page/721990385995",
+  "handle": "confidentialite",
+  "title": "Politique de confidentialité",
+  "t": null,
+  "d": null
+ },
+ "suivi-de-commande": {
+  "id": "gid://shopify/Page/721990418763",
+  "handle": "suivi-de-commande",
+  "title": "Suivi de commande",
+  "t": null,
+  "d": null
+ },
+ "plan-du-site": {
+  "id": "gid://shopify/Page/721990451531",
+  "handle": "plan-du-site",
+  "title": "Plan du site",
+  "t": null,
+  "d": null
+ }
+}
