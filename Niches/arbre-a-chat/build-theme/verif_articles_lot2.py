@@ -239,6 +239,18 @@ def liens_internes(body):
     return set(re.findall(r'href="(/(?:collections|products)/[^"#?]+)"', body))
 
 
+def liens_guides(body):
+    return set(re.findall(r'href="/blogs/conseils/([a-z0-9\-]+)"', body))
+
+
+def etat_du_blog():
+    from shopify import gql
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:250){
+      nodes{ handle isPublished publishedAt } } } } }"""
+    noeuds = gql(requete, {"q": "handle:conseils"})["data"]["blogs"]["nodes"][0]
+    return {a["handle"]: a for a in noeuds["articles"]["nodes"]}
+
+
 def controler_cibles(liens_par_handle):
     """{handle d'article: [erreurs]} pour chaque cible de lien interne citee.
 
@@ -281,6 +293,59 @@ def collection_a_un_produit_actif(handle):
     if not col:
         return False
     return any(n["status"] == "ACTIVE" for n in col["products"]["nodes"])
+
+
+def negatif_liens_guides():
+    """Un article du lot doit lier un autre guide, et ce guide doit paraitre AVANT lui.
+
+    Les deux sens comptent : sans lien le maillage n'existe pas, avec un lien vers un
+    guide publie plus tard le lecteur recoit un 404.
+    """
+    from shopify import gql
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:250){
+      nodes{ handle isPublished publishedAt } } } } }"""
+    noeuds = gql(requete, {"q": "handle:conseils"})["data"]["blogs"]["nodes"][0]
+    etat = {a["handle"]: a for a in noeuds["articles"]["nodes"]}
+    rates = []
+
+    err = controler_liens_guides({"a": ("2026-11-10T08:00:00Z", set())}, etat)
+    if not any("aucun lien" in x for x in err.get("a", [])):
+        rates.append(f"un article sans lien de guide n'est pas refuse : {err}")
+
+    tard = next((h for h, a in etat.items()
+                 if not a["isPublished"] and a["publishedAt"] > "2026-11-10"), None)
+    if tard:
+        err = controler_liens_guides({"a": ("2026-11-06T08:00:00Z", {tard})}, etat)
+        if not any("apr" in x for x in err.get("a", [])):
+            rates.append(f"un lien vers un guide publie plus tard n'est pas refuse : {err}")
+
+    tot = next((h for h, a in etat.items() if a["isPublished"]), None)
+    err = controler_liens_guides({"a": ("2026-11-20T08:00:00Z", {tot})}, etat)
+    if err.get("a"):
+        rates.append(f"un lien vers un guide deja paru est refuse a tort : {err}")
+
+    for r in rates:
+        print("   -", r)
+    print("ECHEC des cas de liens de guides" if rates else "Cas de liens de guides : conformes.")
+    return 1 if rates else 0
+
+
+def controler_liens_guides(par_handle, etat):
+    """{handle: [erreurs]} — par_handle vaut {handle: (date de parution, {cibles})}."""
+    erreurs = {}
+    for handle, (ma_date, cibles) in par_handle.items():
+        e = []
+        if not cibles:
+            e.append("aucun lien vers un autre guide : le lot ne se tient pas")
+        for c in sorted(cibles):
+            a = etat.get(c)
+            if not a:
+                e.append(f"lien vers un guide inexistant : {c}")
+            elif a["publishedAt"] and a["publishedAt"] > ma_date:
+                e.append(f"lien vers {c}, publie le {a['publishedAt'][:10]}, "
+                         f"apres ce guide : 404 pour le lecteur")
+        erreurs[handle] = e
+    return erreurs
 
 
 def negatif_reseau():
@@ -327,10 +392,10 @@ def main():
     if "--negatif" in sys.argv:
         return negatif()
     if "--negatif-reseau" in sys.argv:
-        return negatif_reseau()
+        return negatif_reseau() or negatif_liens_guides()
     lot = json.load(open(MANIFESTE, encoding="utf-8"))
     hors_ligne = "--hors-ligne" in sys.argv
-    fautes, liens, mots_de = {}, {}, {}
+    fautes, liens, mots_de, guides = {}, {}, {}, {}
     for a in lot:
         chemin = RACINE / "articles" / f"{a['handle']}.html"
         if not chemin.exists():
@@ -340,9 +405,12 @@ def main():
         mots_de[a["handle"]], e = controles_corps(a, body)
         fautes[a["handle"]] = e + controles_fiche(a)
         liens[a["handle"]] = liens_internes(body)
+        guides[a["handle"]] = (a["publish"], liens_guides(body))
 
     if not hors_ligne and liens:
         for handle, erreurs in controler_cibles(liens).items():
+            fautes[handle] += erreurs
+        for handle, erreurs in controler_liens_guides(guides, etat_du_blog()).items():
             fautes[handle] += erreurs
         # La carte produit n'est exigee en format court que si la collection visee
         # porte un produit ACTIVE : sinon le lien de collection seul suffit.

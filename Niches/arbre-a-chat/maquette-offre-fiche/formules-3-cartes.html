@@ -1,0 +1,700 @@
+<title>Formules Chateliers</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Young+Serif&display=swap">
+<style>
+  /* Layout : page de revue claire ou sombre, qui encadre des maquettes de store
+     toujours en couleurs Chateliers (la boutique n'a pas de mode sombre). */
+  :root {
+    --page-fond: #F4F1EC;
+    --page-encre: #2B1F14;
+    --page-doux: #6E6054;
+    --page-carte: #FFFFFF;
+    --page-bord: #DED5C7;
+    --page-accent: #B4532A;
+
+    /* Tokens du theme Chateliers, lus dans assets/chatelier.css. Figes. */
+    --ch-papier: #FDFBF7;
+    --ch-sombre: #2B1F14;
+    --ch-bord: #E2D7C3;
+    --ch-sable: #C9B99F;
+    --ch-gris: #8A7860;
+    --ch-gris-fonce: #5C4B3A;
+    --ch-terracotta: #B4532A;
+    --ch-vert: #2B7A3F;
+    --ch-vert-clair: #E8F3EA;
+    --ch-creme: #FFF9F1;
+    --ch-tuile: #EFEAE1;
+
+    --fonte-titre: 'Young Serif', Georgia, serif;
+    --fonte-corps: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page-fond: #1A1512;
+      --page-encre: #F2EBE1;
+      --page-doux: #A2958A;
+      --page-carte: #241D18;
+      --page-bord: #3A3029;
+      --page-accent: #E08457;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --page-fond: #1A1512;
+    --page-encre: #F2EBE1;
+    --page-doux: #A2958A;
+    --page-carte: #241D18;
+    --page-bord: #3A3029;
+    --page-accent: #E08457;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--page-fond);
+    color: var(--page-encre);
+    font-family: var(--fonte-corps);
+    font-size: 16px;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .enveloppe {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 32px 64px;
+  }
+
+  h1 {
+    font-family: var(--fonte-titre);
+    font-size: clamp(26px, 5vw, 38px);
+    line-height: 1.15;
+    margin: 0 0 8px;
+    text-wrap: balance;
+  }
+  .chapo { color: var(--page-doux); max-width: 62ch; margin: 0; }
+  .chapo strong { color: var(--page-encre); font-weight: 600; }
+
+  h2 { font-family: var(--fonte-titre); font-size: 20px; margin: 0 0 4px; }
+  .sous { color: var(--page-doux); font-size: 14px; margin: 0 0 16px; max-width: 60ch; }
+
+  .barre-reglage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    background: var(--page-carte);
+    border: 1px solid var(--page-bord);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 24px 0 8px;
+  }
+  .barre-reglage p { margin: 0; font-size: 14px; font-weight: 600; }
+  .choix { display: flex; gap: 8px; flex-wrap: wrap; }
+  .choix button {
+    font: inherit;
+    font-size: 14px;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 8px;
+    border: 1px solid var(--page-bord);
+    background: transparent;
+    color: var(--page-encre);
+    cursor: pointer;
+    transition: background .18s ease, border-color .18s ease;
+  }
+  .choix button[aria-pressed="true"] {
+    background: var(--page-accent);
+    border-color: var(--page-accent);
+    color: #FFFFFF;
+    font-weight: 600;
+  }
+  .choix button:focus-visible { outline: 3px solid var(--page-accent); outline-offset: 2px; }
+  .note-reglage { font-size: 13px; color: var(--page-doux); margin: 8px 0 0; }
+
+  .grille-cadres {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 28px;
+    margin-top: 28px;
+    align-items: start;
+  }
+  .colonne { min-width: 0; }
+
+  /* ---------- Cadres ---------- */
+  .tel {
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    background: var(--ch-papier);
+    color: var(--ch-sombre);
+    border: 1px solid var(--page-bord);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(43, 31, 20, .10);
+  }
+  .tel-large { max-width: 860px; }
+  .tel-entete {
+    font-size: 11px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--page-doux);
+    background: var(--page-carte);
+    border-bottom: 1px solid var(--page-bord);
+    padding: 7px 12px;
+    font-weight: 600;
+  }
+  .ecran { padding: 18px 14px 22px; }
+  .tel-large .ecran { padding: 26px 24px 30px; }
+
+  /* ---------- Titre de bloc ---------- */
+  .titre-bloc {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 14px;
+  }
+  .titre-bloc span {
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .titre-bloc::before,
+  .titre-bloc::after { content: ""; height: 1px; background: var(--ch-sable); flex: 1; }
+
+  /* ---------- Les 3 formules ---------- */
+  .cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    align-items: stretch;
+  }
+  .carte {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: var(--ch-papier);
+    border: 1.5px solid var(--ch-bord);
+    border-radius: 11px;
+    overflow: hidden;
+    cursor: pointer;
+    min-width: 0;
+    transition: border-color .18s ease, box-shadow .18s ease;
+  }
+  .carte:hover { border-color: var(--ch-sable); }
+  .carte input { position: absolute; opacity: 0; pointer-events: none; }
+  .carte:has(input:focus-visible) { outline: 3px solid var(--ch-vert); outline-offset: 2px; }
+  .carte:has(input:checked) {
+    border-color: var(--ch-vert);
+    box-shadow: 0 0 0 1.5px var(--ch-vert);
+  }
+
+  /* Le bandeau du haut : plein cadre, comme la reference. La carte sans
+     bandeau en garde la hauteur, pour que les trois corps restent alignes. */
+  .bandeau {
+    background: var(--ch-sombre);
+    color: var(--ch-papier);
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    padding: 6px 4px;
+    line-height: 1.25;
+  }
+  .bandeau-vide { padding: 6px 4px; font-size: 12px; line-height: 1.25; visibility: hidden; }
+  .corps {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px 7px 13px;
+    background: var(--ch-papier);
+    transition: background .18s ease;
+  }
+  .carte:has(input:checked) .corps { background: var(--ch-vert-clair); }
+
+  .vignette {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 3px;
+    height: 56px;
+    margin-bottom: 6px;
+  }
+  .vignette i { display: block; background: var(--ch-sable); border-radius: 2px; }
+  .v-arbre { width: 15px; height: 50px; }
+  .v-griffoir { width: 9px; height: 30px; background: var(--ch-gris-fonce) !important; }
+  .v-herbe { width: 13px; height: 15px; background: var(--ch-vert) !important; border-radius: 7px 7px 2px 2px !important; }
+
+  .carte-titre {
+    font-size: clamp(17px, 4.6vw, 22px);
+    font-weight: 800;
+    letter-spacing: -.01em;
+    line-height: 1.1;
+    margin: 0;
+  }
+  .carte-sous {
+    font-size: 11.5px;
+    font-style: italic;
+    color: var(--ch-gris-fonce);
+    line-height: 1.25;
+    margin: 3px 0 0;
+    min-height: 2.5em;
+  }
+  .carte-prix {
+    font-size: clamp(16px, 4.4vw, 21px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    margin: 9px 0 0;
+  }
+  .carte-barre {
+    font-size: 12.5px;
+    font-style: italic;
+    color: var(--ch-gris);
+    text-decoration: line-through;
+    font-variant-numeric: tabular-nums;
+    margin: 1px 0 0;
+    min-height: 1.3em;
+  }
+  .carte-just {
+    font-size: 9.5px;
+    line-height: 1.3;
+    color: var(--ch-gris);
+    margin: 4px 0 0;
+  }
+  .etiquette {
+    display: inline-block;
+    margin-top: 7px;
+    background: var(--ch-terracotta);
+    color: #FFFFFF;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: .03em;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- Les cadeaux inclus ---------- */
+  .inclus {
+    margin-top: 18px;
+    background: var(--ch-creme);
+    border: 1px solid var(--ch-bord);
+    border-radius: 12px;
+    padding: 16px 12px 14px;
+  }
+  .inclus-titre {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    margin: 0 0 16px;
+  }
+  /* Toujours sur une ligne, mobile compris : tuile de 78 px de cote a 390 px. */
+  .cadeaux { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 5px; }
+
+  .cadeau { min-width: 0; text-align: center; }
+  .cadeau-chip {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 3px;
+    background: var(--ch-vert);
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .02em;
+    border-radius: 5px;
+    padding: 3px 5px;
+    margin-bottom: -8px;
+    position: relative;
+    z-index: 2;
+    white-space: nowrap;
+  }
+  .tel-large .cadeau-chip { font-size: 11px; padding: 3px 8px; gap: 4px; margin-bottom: -10px; }
+  .cadeau-chip s { font-weight: 600; opacity: .85; }
+
+  .tuile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    max-width: 100%;
+    background: var(--ch-tuile);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .qte {
+    position: absolute;
+    left: 5px;
+    bottom: 5px;
+    background: var(--ch-sombre);
+    color: var(--ch-papier);
+    font-size: 9px;
+    font-weight: 700;
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+  .tel-large .qte { font-size: 11px; padding: 1px 7px; left: 8px; bottom: 8px; }
+  .cadeau-nom {
+    font-size: 10.5px;
+    font-weight: 500;
+    line-height: 1.25;
+    margin: 6px 0 0;
+  }
+  .tel-large .cadeau-nom { font-size: 13px; margin-top: 8px; }
+
+  /* Objets schematiques, dessines en CSS : ni photo, ni emoji. */
+  .obj { position: relative; }
+  .obj-guide {
+    width: 44%; height: 62%;
+    background: var(--ch-sombre);
+    border-radius: 2px 4px 4px 2px;
+    box-shadow: -3px 0 0 rgba(43,31,20,.35);
+  }
+  .obj-guide::after {
+    content: "";
+    position: absolute;
+    left: 18%; right: 18%; top: 26%;
+    height: 2px;
+    background: var(--ch-sable);
+    box-shadow: 0 7px 0 rgba(201,185,159,.6), 0 14px 0 rgba(201,185,159,.35);
+  }
+  .obj-carte {
+    width: 64%; height: 40%;
+    background: var(--ch-sombre);
+    border-radius: 6px;
+  }
+  .obj-carte::after {
+    content: "";
+    position: absolute;
+    right: 12%; bottom: 18%;
+    width: 22%; height: 30%;
+    border-radius: 50%;
+    background: var(--ch-vert);
+  }
+  .obj-jouet {
+    width: 38%; aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--ch-sable);
+    box-shadow: inset -5px -5px 0 rgba(138,120,96,.35);
+  }
+  .obj-jouet::after {
+    content: "";
+    position: absolute;
+    left: 50%; top: -42%;
+    width: 2px; height: 42%;
+    background: var(--ch-gris);
+  }
+  .obj-colis {
+    width: 58%; height: 46%;
+    background: var(--ch-sable);
+    border-radius: 3px;
+  }
+  .obj-colis::after {
+    content: "";
+    position: absolute;
+    left: 50%; top: 0; bottom: 0;
+    width: 12%;
+    transform: translateX(-50%);
+    background: rgba(138,120,96,.45);
+  }
+
+  .inclus-note {
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--ch-gris);
+    text-align: center;
+    margin: 14px 0 0;
+  }
+
+  /* ---------- Bouton, reassurance, paiements ---------- */
+  .acheter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 56px;
+    margin-top: 16px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--ch-vert);
+    color: #FFFFFF;
+    font-family: var(--fonte-corps);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .acheter s { font-weight: 500; opacity: .75; letter-spacing: 0; text-transform: none; }
+  .acheter:focus-visible { outline: 3px solid var(--ch-sombre); outline-offset: 3px; }
+
+  .reassurance {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 14px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 11.5px;
+    color: var(--ch-gris-fonce);
+  }
+  .reassurance li { display: flex; align-items: center; gap: 5px; }
+  .reassurance svg { color: var(--ch-vert); flex: none; }
+
+  .paiements {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .paiements span {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    color: var(--ch-gris-fonce);
+    border: 1px solid var(--ch-bord);
+    border-radius: 4px;
+    padding: 4px 7px;
+    background: #FFFFFF;
+  }
+
+  /* ---------- Notes de revue ---------- */
+  .notes {
+    margin-top: 44px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .note {
+    background: var(--page-carte);
+    border: 1px solid var(--page-bord);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .note h3 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    margin: 0 0 6px;
+    color: var(--page-accent);
+  }
+  .note p, .note li { font-size: 14px; margin: 0 0 6px; }
+  .note ul { margin: 0; padding-left: 18px; }
+  .note li:last-child, .note p:last-child { margin-bottom: 0; }
+  .note code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12.5px;
+    background: var(--page-fond);
+    border-radius: 3px;
+    padding: 1px 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="enveloppe">
+  <h1>Formules Chateliers</h1>
+  <p class="chapo">Fiche <strong>le-massif</strong>. Les formules reprennent la mise en page des flacons, les cadeaux celle de la fontaine. Chiffres du relevé live du <strong>2026-11-02</strong>, lus dans le catalogue Shopify. Objets dessinés en CSS : la maquette juge la structure, pas la photo.</p>
+
+  <div class="grille-cadres">
+    <div class="colonne">
+      <h2>Mobile, 390 px</h2>
+      <p class="sous">Les 3 formules sur une ligne, bandeau plein cadre sur les deux packs, fond vert sur la carte choisie. Les 4 cadeaux tiennent sur une ligne, tuile de 78 px.</p>
+      <div class="tel">
+        <div class="tel-entete">390 px</div>
+        <div class="ecran mq-frame" data-frame="mobile"></div>
+      </div>
+    </div>
+
+    <div class="colonne">
+      <h2>Ce que chaque carte dit</h2>
+      <div class="note">
+        <h3>Le titre, c'est le nombre de pièces</h3>
+        <p>La référence vend des jours de cure. Ici l'équivalent honnête est le nombre de pièces du pack, avec son contenu en italique dessous. Aucun palier ne promet une durée.</p>
+      </div>
+      <div class="note" style="margin-top:12px">
+        <h3>Le barré garde sa preuve</h3>
+        <p>Sous chaque barré, la somme réellement pratiquée : « 189,00 + 68,90 achetés séparément ». C'est elle qui le rend licite, pas une promo.</p>
+      </div>
+      <div class="note" style="margin-top:12px">
+        <h3>Livraison et guide sans montant</h3>
+        <p>La livraison est incluse pour tout le monde, le guide n'est pas vendu : leur tuile ne porte donc aucun prix barré. Le bon de 20,00 € et le jouet à 4,90 € en portent un, ce sont de vrais montants.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:28px">
+    <h2>Bureau</h2>
+    <p class="sous">Le même bloc dans la colonne de droite d'une fiche, à 860 px.</p>
+    <div class="tel tel-large">
+      <div class="tel-entete">Colonne fiche, 860 px</div>
+      <div class="ecran mq-frame" data-frame="bureau"></div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <div class="note">
+      <h3>Ce qui change dans le code</h3>
+      <ul>
+        <li>Les paliers sont des <strong>données</strong> (<code>product.metafields.fiche.paliers</code>, écrites par <code>paliers.py</code>). Seul le rendu change : <code>snippets/ch-formules.liquid</code>.</li>
+        <li>Un 3e palier à générer sur 15 fiches, contrôle du plancher x2 sur chacune.</li>
+        <li>La pré-sélection passe au palier du milieu : décision n°4 du 13/09 à rouvrir, GMC à re-vérifier.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <h3>Le bon de 20 €</h3>
+      <p>Code de réduction sur la commande suivante, envoyé par e-mail, pas une carte cadeau. Aucun passif tant qu'il n'est pas utilisé. Il porte un montant minimal de commande, calculé sur le plancher de marge de 1,75, et non cumulable avec l'offre tournante « 20 € dès 200 € ».</p>
+    </div>
+    <div class="note">
+      <h3>L'herbe à chat garde sa fiche</h3>
+      <p>Elle reste achetable seule sur sa propre fiche, un seul palier, sans rangée de cadeaux (décision n°9 du 13/09). Elle est la troisième pièce du palier « 3 pièces » des 14 autres fiches, au plein tarif : Shopify ne remise qu'une pièce par déclencheur. Ici, sur le Massif, la troisième pièce reste le poteau de rechange.</p>
+    </div>
+    <div class="note">
+      <h3>Les cadeaux ne dépendent plus du palier</h3>
+      <p>Les 4 tuiles partent avec n'importe quelle formule, comme sur ta référence. Plus de cadenas, plus d'escalier, donc le coût des cadeaux s'applique aussi au palier « 1 pièce ».</p>
+    </div>
+    <div class="note">
+      <h3>Ce que la tuile promet</h3>
+      <p>Guide et carte cadeau par e-mail, jouet dans le colis : la note sous les tuiles le dit, sinon un client attend quatre objets dans son carton.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  const PALIERS = [
+    {
+      titre: '1 pièce',
+      sous: "l'arbre seul",
+      prix: '189,00',
+      barre: null,
+      just: null,
+      eco: null,
+      bandeau: null,
+      vignette: ['v-arbre']
+    },
+    {
+      titre: '2 pièces',
+      sous: 'arbre + griffoir sisal',
+      prix: '223,45',
+      barre: '257,90',
+      just: '189,00 + 68,90 achetés séparément',
+      eco: '34,45',
+      bandeau: 'Le plus choisi',
+      vignette: ['v-arbre', 'v-griffoir']
+    },
+    {
+      titre: '3 pièces',
+      sous: 'arbre + griffoir + poteau de rechange',
+      prix: '273,35',
+      barre: '307,80',
+      just: '189,00 + 68,90 + 49,90 achetés séparément',
+      eco: '34,45',
+      bandeau: 'Meilleure offre',
+      vignette: ['v-arbre', 'v-griffoir', 'v-herbe']
+    }
+  ];
+
+  const CADEAUX = [
+    { nom: 'Guide du grimpeur', valeur: null, objet: 'obj-guide' },
+    { nom: 'Bon de 20 €', valeur: '20,00', objet: 'obj-carte' },
+    { nom: 'Jouet à mâcher', valeur: '4,90', objet: 'obj-jouet' },
+    { nom: 'Livraison offerte', valeur: null, objet: 'obj-colis' }
+  ];
+
+  const ICO_CAMION = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V6h11v10M14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>';
+  const ICO_RETOUR = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 4v4h4"/></svg>';
+  const PAIEMENTS = ['VISA', 'MASTERCARD', 'APPLE PAY', 'GOOGLE PAY', 'PAYPAL', 'SHOP PAY'];
+
+  let choisi = 1;
+
+  function htmlCartes(frame) {
+    const cartes = PALIERS.map(function (p, i) {
+      const vign = p.vignette.map(function (v) { return '<i class="' + v + '"></i>'; }).join('');
+      return '' +
+        '<label class="carte">' +
+          '<input type="radio" name="palier-' + frame + '" value="' + i + '"' + (i === choisi ? ' checked' : '') + '>' +
+          (p.bandeau
+            ? '<span class="bandeau">' + p.bandeau + '</span>'
+            : '<span class="bandeau-vide" aria-hidden="true">.</span>') +
+          '<span class="corps">' +
+            '<span class="vignette" aria-hidden="true">' + vign + '</span>' +
+            '<p class="carte-titre">' + p.titre + '</p>' +
+            '<p class="carte-sous">' + p.sous + '</p>' +
+            '<p class="carte-prix">' + p.prix + ' €</p>' +
+            '<p class="carte-barre">' + (p.barre ? p.barre + ' €' : '') + '</p>' +
+            (p.just ? '<p class="carte-just">' + p.just + '</p>' : '') +
+            (p.eco ? '<span class="etiquette">ÉCONOMISEZ ' + p.eco + ' €</span>' : '') +
+          '</span>' +
+        '</label>';
+    }).join('');
+    return '<div class="cartes">' + cartes + '</div>';
+  }
+
+  function htmlInclus() {
+    const tuiles = CADEAUX.map(function (c) {
+      return '' +
+        '<div class="cadeau">' +
+          '<span class="cadeau-chip">OFFERT' + (c.valeur ? ' <s>' + c.valeur + ' €</s>' : '') + '</span>' +
+          '<div class="tuile">' +
+            '<span class="obj ' + c.objet + '" aria-hidden="true"></span>' +
+            '<span class="qte">x1</span>' +
+          '</div>' +
+          '<p class="cadeau-nom">' + c.nom + '</p>' +
+        '</div>';
+    }).join('');
+    return '' +
+      '<div class="inclus">' +
+        '<p class="inclus-titre">Inclus avec votre arbre</p>' +
+        '<div class="cadeaux">' + tuiles + '</div>' +
+        '<p class="inclus-note">Guide et bon de 20 € envoyés par e-mail, le bon valable sur votre prochaine commande · jouet à mâcher inclus dans votre colis, avec la visserie et les tenons.</p>' +
+      '</div>';
+  }
+
+  function htmlPied() {
+    return '' +
+      '<button type="button" class="acheter">' +
+        '<span>Ajouter au panier</span>' +
+        '<span class="btn-prix"></span>' +
+      '</button>' +
+      '<ul class="reassurance">' +
+        '<li>' + ICO_CAMION + 'Livraison offerte en France métropolitaine</li>' +
+        '<li>' + ICO_RETOUR + 'Retours sous 30 jours</li>' +
+      '</ul>' +
+      '<div class="paiements">' + PAIEMENTS.map(function (p) { return '<span>' + p + '</span>'; }).join('') + '</div>';
+  }
+
+  function peindre(frame) {
+    const nom = frame.dataset.frame;
+    frame.innerHTML =
+      '<p class="titre-bloc"><span>Choisissez votre formule</span></p>' +
+      htmlCartes(nom) +
+      htmlInclus() +
+      htmlPied();
+
+    frame.querySelectorAll('input[type="radio"]').forEach(function (r) {
+      r.addEventListener('change', function () {
+        choisi = Number(r.value);
+        document.querySelectorAll('.mq-frame').forEach(peindre);
+      });
+    });
+
+    majPrix(frame);
+  }
+
+  function majPrix(frame) {
+    const p = PALIERS[choisi];
+    frame.querySelector('.btn-prix').innerHTML =
+      p.prix + ' €' + (p.barre ? ' <s>' + p.barre + ' €</s>' : '');
+  }
+
+  document.querySelectorAll('.mq-frame').forEach(peindre);
+</script>
