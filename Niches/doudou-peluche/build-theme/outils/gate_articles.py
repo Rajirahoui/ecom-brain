@@ -145,6 +145,70 @@ def controler_carte(fiche, html, refus):
         refus.append("collection absente du manifeste")
 
 
+# Périmètre du refus : les durées et les parts de population, et rien d'autre. Une cote
+# (76 x 76 cm), un prix (44,90 euros), un libellé d'axe de tableau, un décompte du texte
+# et une composition de matière (100 % coton) n'y entrent pas, par construction du motif
+# plutôt que par exception. Recette § 8.
+# Une part s'écrit « N % de/des/du … » ; une composition s'écrit « N % <matière> ».
+# shortcut: « 100 % de coton » serait pris pour une part, à corriger si cette tournure
+# entre dans la copie ; la maison écrit « 100 % coton ».
+MOTIFS_STAT = re.compile(r"\d+\s*(?:heures?|minutes?|h|min)\b|\d+\s*%\s+d(?:es?|u)\b", re.I)
+
+
+def decouper_phrases(t):
+    """Découpe sur la ponctuation forte suivie d'une majuscule : « l'Inserm. » ne coupe pas."""
+    return [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Þ«])", t) if p.strip()]
+
+
+def nomme_un_organisme(phrase, sources):
+    """Un organisme déclaré est-il nommé dans cette phrase ?
+
+    Aux frontières de mot : sans elles, « prénoms » nommerait l'OMS.
+    """
+    return any(re.search(rf"\b{re.escape(s)}\b", phrase, re.I) for s in sources)
+
+
+def phrases_avec_chiffre(html):
+    """[(motif trouvé, phrase porteuse)] pour le texte courant.
+
+    Les `<figure>` entières sortent d'abord : une légende n'est pas une phrase, et la
+    valeur d'un attribut disparaît déjà avec sa balise dans `texte()`.
+    """
+    corps = re.sub(r"<figure\b.*?</figure>", " ", html, flags=re.S | re.I)
+    trouves = []
+    for phrase in decouper_phrases(texte(corps)):
+        for m in MOTIFS_STAT.finditer(phrase):
+            trouves.append((m.group(0), phrase))
+    return trouves
+
+
+def controler_statistiques(html, fiche, refus):
+    """Une durée ou une part exige l'organisme qui la publie, nommé dans sa phrase.
+
+    Un chiffre sans source nommée est un chiffre inventé au sens du gate HALAL.
+    Les organismes autorisés sont déclarés par la fiche, dans `sources` : le gate ne
+    devine pas une liste d'autorités, il vérifie celle que l'article revendique.
+    """
+    sources = fiche.get("sources", [])
+    corps = re.sub(r"<figure\b.*?</figure>", " ", html, flags=re.S | re.I)
+
+    # Un tableau est couvert par la phrase d'attribution qui le précède : aucune de ses
+    # cellules n'est une phrase, et sans cette règle un tableau mois par mois est inécrivable.
+    for m in re.finditer(r"<table\b.*?</table>", corps, flags=re.S | re.I):
+        if not MOTIFS_STAT.search(texte(m.group(0))):
+            continue
+        avant = decouper_phrases(texte(corps[:m.start()]))
+        if not nomme_un_organisme(avant[-1] if avant else "", sources):
+            refus.append("tableau avec des durées sans phrase d'attribution juste avant : "
+                         "y nommer l'organisme qui les publie")
+    corps = re.sub(r"<table\b.*?</table>", " ", corps, flags=re.S | re.I)
+
+    for motif, phrase in phrases_avec_chiffre(corps):
+        if not nomme_un_organisme(phrase, sources):
+            refus.append(f"« {motif} » sans organisme nommé dans sa phrase : "
+                         f"« {phrase[:70]}… »")
+
+
 def date_depassee(publier_le, publie_en_ligne):
     """La date de programmation est-elle passée alors que l'article n'est pas en ligne ?
 
@@ -324,6 +388,50 @@ def _cas_date_depassee():
     return 0
 
 
+def _cas_statistiques():
+    """Les deux sens du contrôle. Quatre cas sur six doivent RESTER verts :
+    un contrôle qui refuse tout ne contrôle rien de plus qu'un contrôle qui refuse rien.
+    """
+    cas = [
+        # (html, fiche, doit_refuser, libellé)
+        ("<p>Un bébé de 4 mois dort 14 heures par jour.</p>", {}, True,
+         "durée sans organisme"),
+        ("<p>Selon l'OMS, il dort 14 heures par jour.</p>", {"sources": ["OMS"]}, False,
+         "durée avec organisme dans la phrase"),
+        ("<p>Les durées ci-dessous sont celles publiées par l'Inserm.</p>"
+         "<table><tr><td>14 heures</td></tr></table>", {"sources": ["Inserm"]}, False,
+         "phrase d'attribution avant le tableau"),
+        ("<p>La couverture mesure 76 x 76 cm, coûte 44,90 euros, en trois gestes.</p>", {}, False,
+         "cote, prix et décompte hors périmètre"),
+        ("<p>Le doudou se lave à la main.</p>", {}, False,
+         "article sans aucune durée"),
+        ('<figure><img alt="Bébé qui dort 14 heures">'
+         "<figcaption>14 heures de sommeil</figcaption></figure>", {}, False,
+         "durée dans un alt ou une légende"),
+        ("<p>Les prénoms sont libres : il dort 14 heures.</p>", {"sources": ["OMS"]}, True,
+         "« prénoms » ne nomme pas l'OMS"),
+        ("<p>Nos plaids tricotés sont en 100 % coton, au format 90 x 70 cm.</p>", {}, False,
+         "une composition de matière est un fait du catalogue, hors périmètre"),
+        ("<p>Près de 30 % des bébés sont concernés.</p>", {}, True,
+         "une part de population sans organisme"),
+        ("<p>Selon l'Inserm, 30 % des bébés sont concernés.</p>", {"sources": ["Inserm"]}, False,
+         "une part de population avec son organisme"),
+    ]
+    rates = []
+    for html, fiche, doit_refuser, libelle in cas:
+        refus = []
+        controler_statistiques(html, fiche, refus)
+        if bool(refus) is not doit_refuser:
+            rates.append(f"{libelle} : attendu refus={doit_refuser}, obtenu {refus}")
+    if rates:
+        print("ÉCHEC des cas de statistique :")
+        for r in rates:
+            print("   -", r)
+        return 1
+    print(f"Cas de statistique : {len(cas)} cas conformes.")
+    return 0
+
+
 def negatif():
     sorties = 0
 
@@ -351,6 +459,7 @@ def negatif():
 
     sorties |= _cas_format_absent()
     sorties |= _cas_date_depassee()
+    sorties |= _cas_statistiques()
     return sorties
 
 
@@ -371,6 +480,7 @@ def main():
         forme = fiche.get("format", "long")
         refus = []
         controler_corps(html, refus, forme)
+        controler_statistiques(html, fiche, refus)
         controler_fiche(fiche, refus)
         controler_faq(html, refus, connues, forme)
         controler_carte(fiche, html, refus)
