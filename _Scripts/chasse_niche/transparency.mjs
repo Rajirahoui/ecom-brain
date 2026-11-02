@@ -76,19 +76,22 @@ export function codeSortie(message) {
   const http = /^HTTP (\d{3})/.exec(message);
   if (http) return +http[1] === 429 || +http[1] >= 500 ? 3 : 4;
   if (message === 'réseau coupé' || message === 'page bloquée') return 3;
+  // Erreur réseau de Chrome (réseau changé, connexion perdue) : la passe attend sur place et reprend.
+  if (/net::ERR_/.test(message)) return 3;
   // Chrome fermé en cours de passe (mémoire saturée, plantage) : la passe attend sur place et reprend avec un Chrome neuf.
   if (/Target page, context or browser has been closed/.test(message)) return 3;
   return message === 'réponse illisible' ? 4 : 1;
 }
 
-// La connexion (VPN de Raji, wifi) lâche parfois quelques secondes : l'appel en cours échoue en « Failed to fetch ».
+// La connexion (VPN de Raji, wifi) lâche parfois quelques secondes : l'appel en cours échoue en « Failed to fetch »,
+// l'ouverture d'une page en « net::ERR_NETWORK_CHANGED » (2026-11-02).
 // On attend et on réessaie ; si la coupure dure, la passe s'arrête comme sur un frein et reprendra plus tard.
 export async function avecReprises(appel, { essais = 3, pauseMs = 30000, attendre }) {
   for (let essai = 1; ; essai++) {
     try {
       return await appel();
     } catch (e) {
-      if (!/Failed to fetch/.test(e.message)) throw e;
+      if (!/Failed to fetch|net::ERR_/.test(e.message)) throw e;
       if (essai >= essais) throw new Error('réseau coupé');
       await attendre(pauseMs);
     }
@@ -155,7 +158,8 @@ export async function ouvrirNavigateur() {
 export async function ouvrirSession(navigateur) {
   const contexte = await navigateur.newContext({ locale: 'fr-FR' });
   const page = await contexte.newPage();
-  await page.goto('https://adstransparency.google.com/?region=FR&preset-date=Last+7+days&platform=SHOPPING', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await avecReprises(() => page.goto('https://adstransparency.google.com/?region=FR&preset-date=Last+7+days&platform=SHOPPING', { waitUntil: 'domcontentloaded', timeout: 60000 }),
+    { attendre: ms => page.waitForTimeout(ms) });
   await page.waitForTimeout(6000);
   if (pageBloquee(page.url())) {
     await contexte.close();
