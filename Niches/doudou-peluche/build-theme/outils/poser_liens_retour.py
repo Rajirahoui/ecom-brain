@@ -9,7 +9,12 @@ deplacer sa date. Ici, un articleUpdate sur le seul champ `body`.
 Le corps est lu en ligne, comme chez Chateliers, pour ne jamais ecraser le servi par le
 local. Les fichiers locaux sont resynchronises ensuite, pour que le gate garde la main.
 
-Usage : python3 outils/poser_liens_retour.py --test | --blanc | (rien)
+Un spoke ne peut pointer son hub que si le hub parait AVANT lui. Ici les deux spokes
+sont en ligne depuis le 02 et le 05/11 et le hub parait le 13 : le lien retour serait un
+404 pour le lecteur, ce que le gate refuse a juste titre. D'ou `--retirer`, a lancer
+maintenant, et le passage normal a relancer une fois le hub paru.
+
+Usage : python3 outils/poser_liens_retour.py --test | --blanc | --retirer | (rien)
 """
 import re
 import sys
@@ -78,10 +83,12 @@ def main():
     requete = """mutation($id:ID!, $article:ArticleUpdateInput!){
       articleUpdate(id:$id, article:$article){ article{ handle }
       userErrors{ field message } } }"""
+    retirer = "--retirer" in sys.argv
     poses = 0
     for handle, phrase in LIENS:
         a = en_ligne[handle]
-        neuf = inserer(a["body"], phrase)
+        neuf = a["body"].replace(phrase + "\n", "").replace(phrase, "") if retirer \
+            else inserer(a["body"], phrase)
         if neuf == a["body"]:
             print(f"  deja la  {handle}")
             continue
@@ -91,9 +98,12 @@ def main():
                 raise SystemExit(f"{handle} : {r['userErrors']}")
             local = ICI / "articles" / f"{handle}.html"
             if local.exists():
-                local.write_text(inserer(local.read_text(encoding="utf-8"), phrase),
-                                 encoding="utf-8")
-        print(f"  {'poserait' if blanc else 'pose'}  {handle}")
+                texte_local = local.read_text(encoding="utf-8")
+                local.write_text(
+                    texte_local.replace(phrase + "\n", "").replace(phrase, "") if retirer
+                    else inserer(texte_local, phrase), encoding="utf-8")
+        verbe = "retire" if retirer else ("poserait" if blanc else "pose")
+        print(f"  {verbe}  {handle}")
         poses += 1
     print(f"{poses} lien(s) {'a poser' if blanc else 'posés'}")
     return 0
