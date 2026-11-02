@@ -109,3 +109,39 @@ Le gate refuse un lien vers une collection ou un produit absent ou non ACTIVE : 
 6. Zéro tiret cadratin. Puces d'une ligne.
 7. Publication un article par jour, 9 h Paris, `isPublished: false` + `publishDate` futur. Les quatre articles du 01/11 occupent déjà le 02 au 05/11 : ce lot démarre le 06/11.
 8. Cloisonnement : aucun canvas, dossier ni image de référence partagé avec la niche plaid.
+
+## Fait le 2026-11-02
+
+| Phase | Résultat |
+|---|---|
+| Gate | `gate_articles.py` paramétré par `format` : 700 à 900 mots en court, 1 200 à 1 700 en long, défaut long pour que les six du 01/11 passent sans être réécrits. Figure devenue optionnelle. Corps absent devenu un refus au lieu d'une exception |
+| Statistique sourcée | `controler_statistiques` : une durée ou une part de population exige l'organisme, nommé dans sa phrase et déclaré dans `sources`. Hors périmètre par construction : cotes, prix, axes de tableau, décomptes, compositions de matière. 12 cas au contrôle négatif dont 8 qui doivent rester verts |
+| Date de publication | Le refus « publier_le déjà passé » passe en passe en ligne : hors ligne, on ne sait pas si l'article est déjà paru, et une seule date périmée bloquait tout envoi |
+| Images | 13 unes sourcées sur Pexels, 322 candidates, 13 planches regardées à l'œil. **Zéro personne sur les treize** : la photo de bébé ramène des femmes sur la majorité des résultats, les requêtes ont donc visé l'objet et la scène |
+| PAA | 13 requêtes, 4 à 15 questions. Quatre ont pris un captcha (`tableau`, `cycle`, `rythme`, `6 mois`), rattrapées une par une |
+| Corps | 13 articles, 700 à 763 mots, gate complet en ligne **0 refus sur les 19 fiches** |
+| Envoi | 13 créés et programmés du 06 au 18/11 à 08:00Z, les six du 01/11 intacts |
+
+**FAQ : 62 questions, zéro doublon entre les 13.**
+
+### Les chiffres de sommeil
+
+Un seul article porte des durées : `tableau-sommeil-bebe`. Source lue et vérifiée, pas supposée : les recommandations 2015 de la **National Sleep Foundation** (Hirshkowitz et al., *Sleep Health*), relayées par Vidal. L'organisme est nommé dans la phrase qui précède le tableau, et la fiche le déclare dans `sources`.
+
+Les six autres articles sommeil n'avancent **aucune durée**. Écrire « selon l'OMS, un bébé de 4 mois dort N heures » sans avoir lu ce que l'OMS publie aurait été exactement le chiffre inventé que le gate HALAL interdit.
+
+Les deux articles de couchage, `couverture-doudou-bebe` et `a-quel-age-donner-un-doudou`, renvoient explicitement au professionnel de santé au lieu d'avancer un âge. Ce sont des questions de sécurité.
+
+### Incident : treize articles publiés d'un coup
+
+`articleCreate` publie par défaut. La création ajoutée à `envoyer_articles.py` omettait `isPublished`, en supposant l'inverse. Les treize articles sont partis **en ligne** le 02/11 vers 13h01, au lieu d'être étalés du 06 au 18.
+
+Détecté à la lecture de la sortie (« publié » au lieu de « programmé »), corrigé dans la foulée par un `articleUpdate` qui dépublie et repose la date. Fenêtre d'exposition : environ deux minutes. Cause corrigée dans le script, qui passe désormais `isPublished: False` et `publishDate` dès la création.
+
+À savoir : si Google a crawlé pendant ces deux minutes, il a pu voir treize articles publiés le même jour.
+
+### Reste à faire
+
+- **Les deux liens retour** vers `idee-cadeau-naissance`, après sa parution le 13/11 : `python3 outils/poser_liens_retour.py`.
+- **Relire le rendu en ligne** du premier article basculé, le 06/11.
+- **Relevé GSC à J+30.** La propriété Calinuage n'est pas sur le compte qui porte Chateliers : elle se lit par Chrome debug, `authuser=2`, compte `loris09890`.

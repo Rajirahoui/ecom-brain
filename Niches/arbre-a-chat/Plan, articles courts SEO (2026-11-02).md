@@ -122,3 +122,30 @@ Donc, comme les lots 4, 5 et 6 l'ont fait : **sourcing libre, 15 photos**, voie 
 4. Auteur `Raji R.`, trois tags, kicker = premier tag par ordre alphabétique.
 5. Publication un article par jour, 9 h Paris, par `isPublished: false` + `publishDate` futur.
 6. Avant toute écriture sur le thème : relire le fichier **en ligne** (un thème recopié perd les fichiers ajoutés après, une session parallèle peut avoir poussé).
+
+## Fait le 2026-11-02
+
+| Phase | Résultat |
+|---|---|
+| Gate | `verif_articles_lot2.py` étendu : fourchette 700 à 900 mots, 5 à 7 `<h2>`, exactement 1 tableau, 4 à 5 PAA **dans la fiche et dans le corps**, sections du gabarit long refusées en court. Contrôle négatif créé, il n'en avait aucun |
+| Cibles en ligne | `controler_cibles` ajouté : collection absente, produit inexistant ou non ACTIVE. Prouvé sur 27 cibles réelles du lot 6 plus deux cibles mortes injectées, signalées sur le seul article concerné |
+| Images | 15 unes sourcées sur Pexels, 386 candidates énumérées, 180 téléchargées, 15 planches de contact regardées à l'œil. Zéro humain. WebP 1600 x 900 sous 250 Ko, en ligne sur le CDN |
+| PAA | 15 requêtes récoltées, 9 à 15 questions chacune. `espérance de vie chat appartement` a pris un captcha, rattrapée seule après dix minutes de refroidissement |
+| Corps | 15 articles, 701 à 794 mots, `verif_articles_lot2.py` **15/15 conformes**, cibles vérifiées en ligne |
+| Envoi | `creer_articles.py --manifeste articles/lot7.json` : 15 créés, `isPublished: false` avec `publishDate`, un par jour du 06 au 20/11 à 08:00Z. Vérifié en lecture directe, aucun publié par erreur |
+
+**FAQ : 70 questions, zéro doublon entre les 15.** Google sert les mêmes génériques sur plusieurs requêtes (« Quels sont les signes d'un chat malheureux ? » vue sur 6 des 15) : les poser en FAQPage sur six pages du même domaine, c'est se cannibaliser. Les questions sont choisies par article, pas prises dans l'ordre.
+
+**Zéro statistique**, conformément à la contrainte globale. Aucun article n'avance de durée de vie, de température ni de pourcentage.
+
+### Incident : trois liens morts servis en ligne
+
+Les trois liens retour ont été posés dans des articles publiés **avant** que leurs cibles n'existent sur le blog. Pendant quelques minutes, `pourquoi-mon-chat-me-suit-partout`, `chat-qui-miaule-la-nuit` et `herbe-a-chat-a-quoi-ca-sert` pointaient vers des URL en 404. Retirés et vérifiés en ligne.
+
+Cause : le vérificateur Chateliers n'a pas l'équivalent de `controler_liens_guides` du gate Calinuage, qui a attrapé exactement la même faute une minute plus tôt sur l'autre store. Le garde-fou est posé dans `poser_liens_retour.py`, qui refuse désormais de poser un lien dont la cible n'est pas publiée.
+
+### Reste à faire
+
+- **Les trois liens retour**, après parution de leur cible : `chat-qui-miaule-tout-le-temps` le 09/11, `pourquoi-mon-chat-mange-de-l-herbe` le 18/11, `pourquoi-mon-chat-me-suit-aux-toilettes` le 20/11. Relancer `python3 build-theme/poser_liens_retour.py`, il saute tout seul ce qui n'est pas prêt.
+- **Relire le rendu en ligne** du premier article basculé, le 06/11 : kicker, image non coupée, sommaire, FAQPage, zéro débordement à 390 px.
+- **Relevé GSC à J+30**, vers le 06/12. C'est la seule mesure qui dira si le format court valait le changement.
