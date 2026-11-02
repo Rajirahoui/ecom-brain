@@ -1,0 +1,93 @@
+[
+ {
+  "domaine": "jardiprotec.fr",
+  "garde": true,
+  "niche": "barrières anti-racines et bâches",
+  "vendeur": "JARDIPROTEC, fournisseur pour professionnels",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "fibreverte.com",
+  "garde": true,
+  "niche": "paillages",
+  "vendeur": "Fibre Verte",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "rosepassion.com",
+  "garde": true,
+  "niche": "pièces Porsche",
+  "vendeur": "ROSE PASSION, pièces par référence",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "myswim.fr",
+  "garde": true,
+  "niche": "équipement de natation",
+  "vendeur": "MySwim (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "rad.eu",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste de l'équipement moto (3 140 produits de toutes marques)"
+ },
+ {
+  "domaine": "gerflor.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue (revêtements de sol)"
+ },
+ {
+  "domaine": "nebuleusebijoux.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux femme (gate HALAL)"
+ },
+ {
+  "domaine": "rosefieldwatches.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de montres femme"
+ },
+ {
+  "domaine": "memorypc.fr",
+  "garde": true,
+  "niche": "PC de jeu sur mesure",
+  "vendeur": "Memory PC GmbH (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "suv4x4custom.com",
+  "garde": true,
+  "niche": "équipement 4x4 et van",
+  "vendeur": "SUV 4X4 CUSTOM",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "castafiore.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux femme (gate HALAL)"
+ },
+ {
+  "domaine": "madamedutilleul.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "sacs et ceintures femme (gate HALAL)"
+ },
+ {
+  "domaine": "robsballoons.de",
+  "garde": true,
+  "niche": "ballons à hélium (mono-produit)",
+  "vendeur": "Robin von Contzen, entreprise individuelle",
+  "raison": "vend un objet d'une seule famille"
+ }
+]

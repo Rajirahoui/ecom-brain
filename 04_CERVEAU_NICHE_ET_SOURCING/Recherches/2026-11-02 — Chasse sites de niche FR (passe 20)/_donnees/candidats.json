@@ -1,0 +1,617 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "jardiprotec.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07335892858412466177/creative/CR17192865067842928641?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR07335892858412466177",
+   "nom": "JARDIPROTEC"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2610,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "professional account creation",
+    "tree protect",
+    "bache epdm 1mm firestone",
+    "barrieres anti racine et anti rhizomes 2mm",
+    "green route protec paroi guide racine ex tree root guide",
+    "kits de jonction",
+    "butyl plantex tape adhesif double face",
+    "arbotape pansement cicatrisant pour arbre",
+    "bite protect gaine de protection pour tronc arbre",
+    "collier de maintien"
+   ]
+  }
+ },
+ {
+  "domaine": "fibreverte.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15221334994325602305/creative/CR15643487673446825985?region=FR",
+   "debut": "2023-11-19",
+   "fin": "2026-10-31",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR15221334994325602305",
+   "nom": "Fibre Verte"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 209,
+   "titres": [
+    "demande de catalogue",
+    "informations devis",
+    "brique roulee orange",
+    "copeaux de feuillus",
+    "coque de cacao",
+    "ecorce de pin paillage",
+    "ecorce de pin paysage",
+    "plaquette naturelle",
+    "schiste ardoisier",
+    "galet de granite noir blanc",
+    "galet mats",
+    "galet noir zebre"
+   ]
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rosepassion.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08203461821114351617/creative/CR12189428553997090817?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR08203461821114351617",
+   "nom": "ROSE PASSION"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3708,
+   "titres": [
+    "comment ouvrir un capot porsche batterie morte",
+    "comment changer courroie distribution porsche cayenne",
+    "quelle huile moteur selon votre modele porsche",
+    "comment trouver numero serie moteur porsche",
+    "quelle est la consommation moyenne des porsche",
+    "comment detecter faux carnet entretien porsche",
+    "quel liquide de refroidissement pour sa porsche",
+    "quand changer essuie glaces porsche",
+    "comment changer pile cle porsche",
+    "comment changer courroie distribution porsche boxster",
+    "comment changer batterie porsche boxster",
+    "comment desactiver airbag frontal dans une porsche"
+   ]
+  }
+ },
+ {
+  "domaine": "myswim.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01784662712257609729/creative/CR00036896620930924545?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01784662712257609729",
+   "nom": "MySwim"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Équipements de Natation - Aqua Fitness, Indoor, Open Water",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rad.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05669411668862435329/creative/CR10226653462075015169?region=FR",
+   "debut": "2025-01-14",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR05669411668862435329",
+   "nom": "RAD"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3140,
+   "titres": [
+    "givi e79z rugsteun voor e460 zwart",
+    "givi e95s rugsteun voor e52 v46 of v45 arena zwart",
+    "held dillon zwart",
+    "held h9059 zwart",
+    "held aqua zwart universeel",
+    "held contigo zwart",
+    "held h9250 zwart",
+    "held h9543 zwart",
+    "held h9572 zwart",
+    "held h9353 zwart",
+    "daytona road star gtx normaal",
+    "daytona star gtx zwart"
+   ]
+  }
+ },
+ {
+  "domaine": "gerflor.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07005806514132746241/creative/CR09626501549907771393?region=FR",
+   "debut": "2023-11-02",
+   "fin": "2026-10-27",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR07005806514132746241",
+   "nom": "Gerflor"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nebuleusebijoux.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12309703993520553985/creative/CR00978796022824173569?region=FR",
+   "debut": "2025-06-16",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR12309703993520553985",
+   "nom": "NEBULEUSE SAS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 472,
+   "titres": [
+    "boule doree",
+    "chaine milla",
+    "diana",
+    "carte cadeau",
+    "jade",
+    "emma",
+    "noora",
+    "fermoir piercing plat",
+    "june blanche",
+    "rym blanche",
+    "livie",
+    "julianne"
+   ]
+  }
+ },
+ {
+  "domaine": "rosefieldwatches.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04171401155613556737/creative/CR18272647986683052033?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR04171401155613556737",
+   "nom": "Rosefield Watches B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 518,
+   "titres": [
+    "the boxy white steel gold",
+    "the boxy white silver gold",
+    "silver rose gold strap 38mm",
+    "the boxy black steel gold",
+    "the ace silver rose gold duo",
+    "the ace black gold",
+    "the mercer black black",
+    "the tribeca white silver",
+    "the west village soft pink rose gold",
+    "the west village elephant grey rose gold",
+    "the upper east side white gold",
+    "the upper east side white silver"
+   ]
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "memorypc.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09422957071155855361/creative/CR03549558069463613441?region=FR",
+   "debut": "2026-01-30",
+   "fin": "2026-11-01",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR09422957071155855361",
+   "nom": "Memory PC GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Configurer et commander un PC de jeu au meilleur prix",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "suv4x4custom.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03840032059221344257/creative/CR17009535797562441729?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR03840032059221344257",
+   "nom": "SUV 4X4 CUSTOM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 926,
+   "titres": [
+    "boutique",
+    "climatiseur de toit dometic freshjet fjx4",
+    "tente de toit gonflable dometic trt air",
+    "refrigerateur congelateur portable dometic cff 44l",
+    "glaciere compression dometic cfx5 45l",
+    "refrigerateur congelateur portable dometic cfx2 37l classe",
+    "electrovanne pneumatique 24v mm pour klaxon",
+    "rampe led siberia xpa lm ip69k",
+    "pare buffle avant avec barre transversale renault master noi",
+    "pare buffle avant sans barre transversale renault master noi",
+    "pare buffle type lame renault master noir ou chrome",
+    "pare buffle avant avec grille renault master noir ou chrome"
+   ]
+  }
+ },
+ {
+  "domaine": "castafiore.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17296763006792761345/creative/CR05365773406773968897?region=FR",
+   "debut": "2025-11-26",
+   "fin": "2026-10-31",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR17296763006792761345",
+   "nom": "CASTAFIORE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 924,
+   "titres": [
+    "bague jonc en or jaune pavee de diamants",
+    "bague en or jaune et perle noire",
+    "collier en or jaune signe sautoir maillon vintage de belormo",
+    "collier en or jaune et pendentif panthere",
+    "paire de clips en or jaune tresse et pavage de diamants",
+    "bracelet jonc en or jaune et diamants",
+    "paire de clips doreilles",
+    "bague en or blanc et diamants",
+    "bague en or jaune peridot et diamants",
+    "bague en or jaune rubis et diamants",
+    "bague en or jaune de forme bombee",
+    "broche chaumet en or jaune feuillage diamants et emeraudes v"
+   ]
+  }
+ },
+ {
+  "domaine": "madamedutilleul.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05826623311735422977/creative/CR04225188474170376193?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR05826623311735422977",
+   "nom": "sarl dutilleul"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1190,
+   "titres": [
+    "nouveaux produits",
+    "plan site",
+    "menbur pochette bijou",
+    "menbur sac noir tresse",
+    "menbur sac burgundy",
+    "christian lacroix pochette framboise",
+    "moschino sac inscriptions noir",
+    "berge grosse ceinture doree",
+    "berge grosse ceinture noire",
+    "berge ceinture doree et strass",
+    "berge ceinture argent et strass",
+    "berge ceinture noire fine"
+   ]
+  }
+ },
+ {
+  "domaine": "robsballoons.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07119749419515248641/creative/CR09214001655165485057?region=FR",
+   "debut": "2023-07-08",
+   "fin": "2026-10-30",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR07119749419515248641",
+   "nom": "Robin von Contzen"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4,
+   "titres": [
+    "helium ballons",
+    "cancellation rights",
+    "legal disclosure",
+    "privacy policy"
+   ]
+  }
+ }
+]
