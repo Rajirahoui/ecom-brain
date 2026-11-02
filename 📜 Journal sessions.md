@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 19 livrée (22 sites), passe 20 lancée
+
+**Contexte.** Passe 19 sur 312 mots simples en six langues (outillage, son, papeterie, jeux, puériculture, sport, plein air), lancée à 15:13.
+
+**Fait.**
+- 4 079 domaines ; tri par lots pendant la lecture des plans (cinq lots, 1 à 4 sous-agents chacun, plus 59 lignes jugées à la main). Relecture : remis en jeu les boutiques de pêche de moins de 1 000 produits, un catalogue d'enveloppes vendu dans cinq pays seulement, un spécialiste du puzzle et des revendeurs de compresseurs ; écartés en plus les cartouches de protoxyde d'azote parfumées et un fabricant industriel d'aliments pour bétail. 1 701 écartés, 2 378 contrôlés.
+- Contrôle des pubs sans frein ni coupure ; 37 candidats jugés : 22 gardés (outillage DeWalt, aimants, baignoires balnéo, trottinettes électriques, groupes électrogènes, néoprène…), 15 écartés (grands e-commerçants, alimentaire, logos Audi sur des éclairages). Commit 40593cd, page « liens à vérifier » ouverte dans le Chrome de Raji. 1 192 sites rendus au total.
+
+**Prochaine étape.** Passe 20 lancée vers 18:15 sur 322 mots (couture, déco, jardin, bassin, cuisine, café) en six langues, dont 20 mots composés écrits des deux façons.
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 18 livrée (17 sites), réseau changé réessayé, passe 19 lancée
 
 **Contexte.** Passe 18 sur 295 mots simples en six langues (maison, cuisine, bébé, jardin, vêtements, animaux). Raji a validé wallpapermural.fr (papiers peints panoramiques) et onlinetapijten.be (tapis de designers) de la passe 17.
