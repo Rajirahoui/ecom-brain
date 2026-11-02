@@ -8,6 +8,18 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 17 livrée (73 sites), tri par lots pendant la lecture des plans, passe 18 lancée
+
+**Contexte.** La passe 17 cherchait 424 mots simples en six langues. Raji a demandé à 03:17 si ça allait plus vite (« bah non du coup ça va pas du tout plus vite »). Les Chrome n'étaient plus le goulet : 10 624 domaines trouvés, trois fois plus qu'en passe 15, et le plan du site de chaque boutique Shopify se lit une par une, 10 s d'écart.
+
+**Fait.**
+- Proposé à Raji d'inverser l'ordre (pubs d'abord, plan du site ensuite pour les seuls validés). Pas de réponse : sa règle du 2026-10-27 reste en place.
+- Tri par lots pendant la lecture des plans : six lots de 675 à 3 195 domaines, jugés par 2 à 8 sous-agents, relus et corrigés (remis en jeu les écarts douteux, ajouté les incohérences). Une consigne fausse (« sans plan = site mort ») a été corrigée en cours de lot 5 : la règle juge ces lignes sur le nom. Tri appliqué à 07:58 : 6 651 gardés, 3 973 écartés.
+- Contrôle des pubs dans un seul Chrome, dix onglets (macOS signalait la mémoire en alerte) : environ 1,6 Go, 32 puis 60 sites par minute, aucun frein de Google. Le Mac a dormi de 09:11 à 10:12, capot fermé.
+- 123 candidats jugés : 73 gardés, 38 écartés, 12 sans décision (pages illisibles). Commit 808aa4e, page « liens à vérifier » ouverte dans le Chrome de Raji. 1 153 sites rendus au total.
+
+**Prochaine étape.** Passe 18 lancée vers 12:10 sur 295 mots simples neufs en six langues (`mots.txt` de la passe 18).
+
 ## [2026-11-02] — Chasse aux sites de niche : un seul Chrome à vingt onglets au lieu de vingt Chrome
 
 **Contexte.** Raji : « c'est pas normal que tes sessions Chrome ont 40 Go, les fenêtres doivent se fermer quand t'en as plus besoin ». Les Chrome de la chasse se fermaient bien après chaque lot, mais vingt tournaient ensemble, à environ 490 Mo chacun.
