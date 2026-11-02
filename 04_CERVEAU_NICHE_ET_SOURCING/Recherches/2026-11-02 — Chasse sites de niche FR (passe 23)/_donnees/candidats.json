@@ -1,0 +1,715 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "spidtec.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11695976119227383809/creative/CR11167197028692262913?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 800000,
+   "aff_max": 900000,
+   "annonceur": "AR11695976119227383809",
+   "nom": "SPIDTEC SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 333,
+   "titres": [
+    "comparez nos tentes c102x4104229",
+    "barnum pliant professionnel c102x4400242",
+    "tente pliante pro c102x3957822",
+    "tente pliante 2x3 pro40 couleur au choix c2x33037957",
+    "tente pliante 2x4 pro40 couleur au choix c2x33040342",
+    "tente pliante 3x3 pro40 couleur au choix c2x33040362",
+    "tente ultra pliante 3x3 pro40 couleur au choix c2x33040374",
+    "tente pliante 5x5 pro40 couleur au choix c2x33040343",
+    "tente pliante 3x4 pro40 couleur au choix c2x33040388",
+    "tente pliante 4x4 pro40 couleur au choix c2x33040413",
+    "tente pliante 3x6 pro40 couleur au choix c2x33040401",
+    "tente pliante 4x8 pro40 couleur au choix c2x33040424"
+   ]
+  }
+ },
+ {
+  "domaine": "musto.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10624994773787738113/creative/CR09526382804221296641?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR10624994773787738113",
+   "nom": "Musto Limited"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "43einhalb.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08195116192852082689/creative/CR05583672404963491841?region=FR",
+   "debut": "2024-07-10",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR08195116192852082689",
+   "nom": "43einhalb GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "companimo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07537993678397112321/creative/CR12142415635816644609?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR07537993678397112321",
+   "nom": "Companimo SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "aidealautonomie.net",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15097360969484992513/creative/CR15240192890052280321?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR15097360969484992513",
+   "nom": "AIDE A L AUTONOMIE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2305,
+   "titres": [
+    "fauteuil roulant electrique storm",
+    "verticalisation standing lv rupiani",
+    "lit medicalise euro alzheimer",
+    "chauffe matelas",
+    "cape chauffante",
+    "rollator foxy enfant handicape taille",
+    "fauteuil douche et wc enfant seahorse taille",
+    "rollator enfant foxy taille",
+    "rollator fauteuil de transfert victor",
+    "rollator interieur neo indoor",
+    "cadre de marche releveur pliant",
+    "rollator roues air ultra leger maniable"
+   ]
+  }
+ },
+ {
+  "domaine": "hdsoudage.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02957136179306168321/creative/CR00397595980268044289?region=FR",
+   "debut": "2023-05-17",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR02957136179306168321",
+   "nom": "HD SOUDAGE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1431,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "plan site",
+    "chal s0 livre avec cle et becs de",
+    "chal s0 bi becs livre becs au choix maxi suivant plan fourni",
+    "chal s0 avec arpf avec cle et becs de",
+    "chal s1 bec multidard de ox ad",
+    "chal s2 avec cle et becs de ox ad",
+    "chalumeau s2 bec multidard de ox ad",
+    "chalumeau s2 chauffeur braseur bruleur au choix ox propane",
+    "chalumeau s0m avec cle becs et lances malleables",
+    "chalumeau chauffeur braseur so bruleurs multidards ox pro"
+   ]
+  }
+ },
+ {
+  "domaine": "mylittlecoupon.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14883127004328099841/creative/CR05487351544238047233?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR14883127004328099841",
+   "nom": "My Little Coupon"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 18,
+   "titres": [
+    "carte cadeau",
+    "taffetas coupe vent marine coupon de metres",
+    "taffetas fantaisie rayure caramel coupon de metres",
+    "tissu coupe vent beige sable coupon de metres",
+    "toile froissee noir stretch coupon de tissu de metres",
+    "box tissus surprise",
+    "doublure ponginette cupro prune coupon de tissu de metres",
+    "doublure fond de poche noire",
+    "crepe marocain viscose pois epaisse fond noir",
+    "toile de lin terre de sienne",
+    "tissu lyocell blanc casse",
+    "crepe leger nuit marine"
+   ]
+  }
+ },
+ {
+  "domaine": "britishessentials.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08515322007817027585/creative/CR11088696227796090881?region=FR",
+   "debut": "2024-07-22",
+   "fin": "2026-11-01",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR08515322007817027585",
+   "nom": "BRITISH ESSENTIALS"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 995,
+   "titres": [
+    "walkers sensations roasted chicken thyme 150g bags",
+    "hipp organic combiotic growing up milk stage from mths onwar",
+    "dove beauty cream bar 100g",
+    "doritos lightly salted 6x200g",
+    "ellas kitchen stage from months organic wonderfully warming ",
+    "mr kipling french fancies pack 150g",
+    "kelloggs coco pops 550g",
+    "persil auto non bio powder washes 4250g",
+    "mcvities jamaica ginger cake 200g",
+    "ellas kitchen stage from months organic sweet potato pumpkin",
+    "vanish oxi action power foam 600ml",
+    "colmans spaghetti bolognese recipe mix 44gm"
+   ]
+  }
+ },
+ {
+  "domaine": "flexturbo.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03414488623679012865/creative/CR08528726188430983169?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03414488623679012865",
+   "nom": "Flexturbo"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "izneo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10793432378840711169/creative/CR08760975376731078657?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 800000,
+   "aff_max": 900000,
+   "annonceur": "AR10793432378840711169",
+   "nom": "IZNEO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gt2i.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12186221141139914753/creative/CR10193092948401324033?region=FR",
+   "debut": "2023-06-30",
+   "fin": "2026-11-02",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR12186221141139914753",
+   "nom": "GT2i"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "wehaveit.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14460460097362460673/creative/CR04954644328153612289?region=FR",
+   "debut": "2024-11-29",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR14460460097362460673",
+   "nom": "WE HAVE IT"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 989,
+   "titres": [
+    "new balance 2002r protection pack black",
+    "nike dunk low light iron ore black",
+    "air jordan low black white diamond",
+    "nike dunk low retro white grey",
+    "air jordan low bred toe",
+    "air jordan retro thunder",
+    "nike dunk low rose whisper",
+    "new balance 2002r protection pack grey",
+    "nike dunk low grey fog",
+    "new balance 2002r protection pack navy",
+    "adidas yeezy slide onyx",
+    "air jordan retro white cement reimagined"
+   ]
+  }
+ },
+ {
+  "domaine": "procardio.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08029616354019508225/creative/CR14126033121694449665?region=FR",
+   "debut": "2023-08-24",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR08029616354019508225",
+   "nom": "ProCardio B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 26,
+   "titres": [
+    "philips heartstart electrodes fr3",
+    "philips electrodes et pile hs1 heartstart",
+    "philips electrodes hs1 pediatrique m5072a",
+    "philips heartstart pile hs1 frx m5070a",
+    "phililps heartstart electrodes fr fr2 pieces",
+    "philips electrodes fr3",
+    "philips electrodes heartstart frx",
+    "philips electrodes hs1 m5071a",
+    "philips heartstart electrodes fr2",
+    "philips heartstart frx dae pack complet co1",
+    "aivia boitier exterieur",
+    "pack complet philips heartstart hs1 dae avec housse de prote"
+   ]
+  }
+ },
+ {
+  "domaine": "ajcnature.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06591033791416893441/creative/CR11446871177155313665?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR06591033791416893441",
+   "nom": "AJC NATURE SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "energyson.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07423186385076486145/creative/CR17515754902360424449?region=FR",
+   "debut": "2023-09-12",
+   "fin": "2026-11-01",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR07423186385076486145",
+   "nom": "ENERGYSON"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 7092,
+   "titres": [
+    "sm58 lce",
+    "e845",
+    "wh20 xlr",
+    "beta58",
+    "sm86",
+    "e935",
+    "e945",
+    "sh t2",
+    "e865",
+    "beta87",
+    "kms105",
+    "ksm9 cg"
+   ]
+  }
+ },
+ {
+  "domaine": "infinibois.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16243562396461826049/creative/CR10798710446970896385?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR16243562396461826049",
+   "nom": "INFINI BOIS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 7,
+   "titres": [
+    "restauration table muiracatiararestauration table avec des l",
+    "les kits brise soleil sam kit pour creer votre pergola",
+    "consignes de stockage",
+    "entretien de vos panneaux bois",
+    "bien choisir son panneau bois massif",
+    "quel format pour une table",
+    "meuble exterieur"
+   ]
+  }
+ },
+ {
+  "domaine": "dynveo.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12331268715076124673/creative/CR12081091989685141505?region=FR",
+   "debut": "2023-11-16",
+   "fin": "2026-11-01",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR12331268715076124673",
+   "nom": "Dynveo"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 160,
+   "titres": [
+    "trans resveratrol",
+    "extrait de pepins de raisin",
+    "chardon marie bio",
+    "huile de foie de morue",
+    "cycloastragenol",
+    "artichaut",
+    "bromelaine",
+    "pterostilbene",
+    "carte club dynveo",
+    "carnosine",
+    "quercetine",
+    "berberine pure"
+   ]
+  }
+ }
+]

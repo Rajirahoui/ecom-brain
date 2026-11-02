@@ -1,0 +1,121 @@
+[
+ {
+  "domaine": "spidtec.com",
+  "garde": true,
+  "niche": "tentes pliantes et barnums professionnels",
+  "vendeur": "SPIDTEC SARL, 333 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "musto.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de vêtements de voile connue"
+ },
+ {
+  "domaine": "43einhalb.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de baskets et de vêtements de toutes marques (comme asphaltgold.com en passe 22)"
+ },
+ {
+  "domaine": "companimo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "animalerie généraliste, aliments compris (site illisible pour moi : réponse 403)"
+ },
+ {
+  "domaine": "aidealautonomie.net",
+  "garde": true,
+  "niche": "aides à l'autonomie : fauteuils roulants, rollators, lits médicalisés",
+  "vendeur": "AIDE A L AUTONOMIE, 2 305 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "hdsoudage.fr",
+  "garde": true,
+  "niche": "matériel de soudage (chalumeaux, postes à souder)",
+  "vendeur": "HD SOUDAGE, 1 431 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mylittlecoupon.fr",
+  "garde": true,
+  "niche": "coupons de tissu",
+  "vendeur": "My Little Coupon, boutique Shopify de 18 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "britishessentials.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "épicerie britannique (alimentaire)"
+ },
+ {
+  "domaine": "flexturbo.fr",
+  "garde": true,
+  "niche": "flexibles et durites de turbo (supposé d'après le nom)",
+  "vendeur": "Flexturbo (site illisible pour moi : page Cloudflare, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "izneo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "BD numériques (pas un objet) et grande plateforme"
+ },
+ {
+  "domaine": "gt2i.com",
+  "garde": true,
+  "niche": "équipement de sport automobile (sièges baquets, harnais, équipement pilote)",
+  "vendeur": "GT2i (site illisible pour moi : page Cloudflare, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "wehaveit.fr",
+  "garde": true,
+  "niche": "baskets en édition limitée (revente)",
+  "vendeur": "WE HAVE IT, boutique Shopify de 989 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "procardio.fr",
+  "garde": true,
+  "niche": "électrodes et piles de défibrillateurs",
+  "vendeur": "ProCardio B.V., société néerlandaise, boutique Shopify de 26 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "ajcnature.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "soins de phytothérapie et d'aromathérapie (pas un objet)"
+ },
+ {
+  "domaine": "energyson.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de musique de plusieurs familles (sono, éclairage, DJ, claviers), 7 092 produits"
+ },
+ {
+  "domaine": "infinibois.fr",
+  "garde": true,
+  "niche": "panneaux de bois massif et kits brise-soleil",
+  "vendeur": "INFINI BOIS, 7 pages dont des guides",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "dynveo.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "compléments alimentaires (pas un objet)"
+ }
+]

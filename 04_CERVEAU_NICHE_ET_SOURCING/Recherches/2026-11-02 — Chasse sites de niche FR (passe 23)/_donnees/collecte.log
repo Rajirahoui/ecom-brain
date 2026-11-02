@@ -1,0 +1,6 @@
+--- lancement 2026-11-02 23:13 : 267 mots d'équipement (mobilité, piscine et sauna, animaux, apiculture, machines d'atelier, maison connectée, ventilation) en six langues, 100 fichiers de base, un seul Chrome à onglets ---
+TRI : 1480 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 23)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
+32 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 23)/_donnees/candidats.json
+--- reprise 2026-11-03 00:03 : tri fait (961 gardés, 519 écartés), vérification des pubs, 0 fichier de base ---
+32 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 23)/_donnees/candidats.json
+sortie 0
