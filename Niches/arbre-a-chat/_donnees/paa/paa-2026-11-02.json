@@ -88,7 +88,24 @@
  },
  "espérance de vie chat appartement": {
   "q": "espérance de vie chat appartement",
-  "erreur": "captcha"
+  "paa": [
+   "Est-ce qu'un chat est heureux en appartement ?",
+   "Est-ce qu'un chat peut vivre 20 ans ?",
+   "Quelle est l'espérance de vie d'un chat stérilisé d'intérieur ?",
+   "Est-ce que 14 ans est vieux pour un chat ?",
+   "Quels sont les signes qu'un chat est malheureux ?",
+   "Quelles sont les 5 choses à ne pas faire avec un chat ?",
+   "Quelle est la dernière chose que fait un chat avant de mourir ?",
+   "Quels sont les signes d'un chat vieillissant ?",
+   "Comment le chat dit-il \"je t'aime\" ?",
+   "Quelle est la première cause de mortalité chez les chats ?",
+   "Quels sont les signes annonciateurs de la fin de vie d'un chat ?",
+   "Quelle est l'espérance de vie d'un chat qui vit dans un appartement ?",
+   "Mon chat a 16 ans. Est-ce normal ?",
+   "Est-ce que les chats deviennent plus câlins en vieillissant ?",
+   "Pourquoi mon chat de 16 ans miaule tout le temps ?"
+  ],
+  "top": []
  },
  "pourquoi mon chat gratte autour de sa gamelle": {
   "q": "pourquoi mon chat gratte autour de sa gamelle",

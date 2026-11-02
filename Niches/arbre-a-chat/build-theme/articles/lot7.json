@@ -324,6 +324,48 @@
   "publish": "2026-11-13T08:00:00Z"
  },
  {
+  "handle": "esperance-de-vie-chat-appartement",
+  "title": "Espérance de vie d'un chat en appartement",
+  "format": "court",
+  "enrichi": true,
+  "tags": [
+   "appartement",
+   "santé",
+   "âge"
+  ],
+  "summary": "Un chat d'intérieur vit plus longtemps qu'un chat qui sort. Pourquoi, ce qui fait la différence au quotidien, et les repères par tranche d'âge.",
+  "author": "Raji R.",
+  "image": "ch-l7-age-fenetre",
+  "image_alt": "Chat gris aux yeux dorés posé sur un rebord de fenêtre intérieur",
+  "collection": "arbres-muraux",
+  "produit_encart": "perchoir-mural-chat-incurve",
+  "title_tag": "Espérance de vie d'un chat en appartement : repères",
+  "description_tag": "Un chat d'intérieur vit plus longtemps qu'un chat qui sort, et les raisons sont simples. Ce qui allonge ou raccourcit vraiment ses années de vie.",
+  "faq": [
+   {
+    "q": "Est-ce qu'un chat est heureux en appartement ?",
+    "a": "Oui, si l'appartement lui rend ce que l'extérieur offrait : de la hauteur, des postes d'observation, des surfaces à griffer et de la chasse simulée."
+   },
+   {
+    "q": "Est-ce qu'un chat peut vivre 20 ans ?",
+    "a": "Cela arrive, et presque toujours chez des chats d'intérieur suivis régulièrement. C'est un cas favorable, pas une attente raisonnable."
+   },
+   {
+    "q": "Quelle est l'espérance de vie d'un chat stérilisé d'intérieur ?",
+    "a": "La stérilisation et la vie à l'intérieur jouent dans le même sens, en écartant les fugues, les bagarres et les portées. Votre vétérinaire situera le vôtre."
+   },
+   {
+    "q": "Est-ce que 14 ans est vieux pour un chat ?",
+    "a": "C'est un âge où le suivi change de rythme et où l'aménagement compte davantage. Ce n'est pas une fin de parcours, c'est une autre étape."
+   },
+   {
+    "q": "Quels sont les signes d'un chat vieillissant ?",
+    "a": "Il saute moins haut, dort davantage, se toilette moins bien à l'arrière, et hésite devant des hauteurs qu'il franchissait sans réfléchir."
+   }
+  ],
+  "publish": "2026-11-14T08:00:00Z"
+ },
+ {
   "handle": "pourquoi-mon-chat-ronronne",
   "title": "Pourquoi les chats ronronnent-ils ?",
   "format": "court",
