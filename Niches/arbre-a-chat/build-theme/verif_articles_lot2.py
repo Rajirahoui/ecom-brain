@@ -2,7 +2,8 @@
 # -*- coding: utf-8 -*-
 """Verifie le lot d'articles AVANT creation : la norme de la formation et le gabarit Chateliers.
 
-Lit `articles/lot2.json` (manifeste) et les corps HTML qu'il nomme. Aucun reseau.
+Lit `articles/lot2.json` (manifeste) et les corps HTML qu'il nomme. Verifie les cibles
+des liens internes sur la boutique, sauf avec --hors-ligne.
 Regles : 2 000 mots minimum, un H3 ne vit jamais seul, encart A retenir de 4 puces,
 sommaire vide (le JS le remplit), un tableau, une H2 de PAA avec au moins 5 questions
 reprises verbatim dans le metachamp faq, maillage vers une collection ET un produit sans
@@ -10,7 +11,9 @@ lien repete, 2 a 6 strong hors des Hn, images sur le CDN avec alt, zero cadratin
 resume 140-160 c, title 50-60 c, description 140-155 c, 3 tags, publication entre
 9 h et 18 h Paris (07:00-16:00 UTC), auteur Raji R.
 
-Usage : python3 verif_articles_lot2.py [articles/lot2.json]
+Usage : python3 verif_articles_lot2.py [articles/lot2.json] [--hors-ligne]
+        python3 verif_articles_lot2.py --negatif          # le gate doit refuser un piege
+        python3 verif_articles_lot2.py --negatif-reseau   # les cas qui demandent la boutique
 """
 import json
 import re
@@ -82,7 +85,9 @@ def controles_corps(a, body):
     hrefs = re.findall(r'href="([^"]+)"', body)
     if not any(h.startswith("/collections/") for h in hrefs):
         e.append("aucun lien collection")
-    if not any(h.startswith("/products/") for h in hrefs):
+    if forme != "court" and not any(h.startswith("/products/") for h in hrefs):
+        # En format court, l'exigence se juge en ligne : elle ne tient que si la
+        # collection visee porte un produit ACTIVE (voir controler_cibles).
         e.append("aucun lien produit")
     doublons = sorted({h for h in hrefs if hrefs.count(h) > 1})
     if doublons:
@@ -209,26 +214,137 @@ def negatif():
     return 0
 
 
+def liens_internes(body):
+    return set(re.findall(r'href="(/(?:collections|products)/[^"#?]+)"', body))
+
+
+def controler_cibles(liens_par_handle):
+    """{handle d'article: [erreurs]} pour chaque cible de lien interne citee.
+
+    Un lien vers une collection absente ou un produit DRAFT est un lien mort pour le
+    lecteur. Forme reprise du gate Calinuage (outils/gate_articles.py) plutot que
+    reinventee : une requete par cible, avec cache.
+    """
+    from shopify import gql
+    requete = """query($h:String!){ collectionByHandle(handle:$h){ id }
+                 productByHandle(handle:$h){ id status } }"""
+    erreurs, cache = {}, {}
+    for handle, liens in liens_par_handle.items():
+        erreurs[handle] = []
+        for lien in sorted(liens):
+            genre, cible = lien.strip("/").split("/", 1)
+            if lien not in cache:
+                cache[lien] = gql(requete, {"h": cible})["data"]
+            d = cache[lien]
+            if genre == "collections" and not d["collectionByHandle"]:
+                erreurs[handle].append(f"collection inexistante : {lien}")
+            if genre == "products":
+                prod = d["productByHandle"]
+                if not prod:
+                    erreurs[handle].append(f"produit inexistant : {lien}")
+                elif prod["status"] != "ACTIVE":
+                    erreurs[handle].append(f"produit {prod['status']} : {lien}")
+    return erreurs
+
+
+def collection_a_un_produit_actif(handle):
+    """La collection porte-t-elle au moins un produit ACTIVE ?
+
+    C'est la condition de la carte produit : sans produit a mettre en carte, le lien
+    de collection seul suffit, et exiger une carte forcerait a inventer une cible.
+    """
+    from shopify import gql
+    requete = """query($h:String!){ collectionByHandle(handle:$h){
+                   products(first:50){ nodes{ status } } } }"""
+    col = gql(requete, {"h": handle})["data"]["collectionByHandle"]
+    if not col:
+        return False
+    return any(n["status"] == "ACTIVE" for n in col["products"]["nodes"])
+
+
+def negatif_reseau():
+    """Les cas qui demandent la boutique. Separes de `negatif()`, qui reste hors reseau :
+    un controle negatif qui exige le reseau ne peut pas servir de pre-vol.
+    """
+    from shopify import gql
+    draft = gql('{ products(first:1, query:"status:draft"){ nodes{ handle } } }')
+    draft = draft["data"]["products"]["nodes"]
+    actif = gql('{ products(first:1, query:"status:active"){ nodes{ handle } } }')
+    actif = actif["data"]["products"]["nodes"][0]["handle"]
+    rates = []
+
+    err = controler_cibles({"a": {"/collections/nexiste-pas-du-tout"}})
+    if not any("collection inexistante" in r for r in err.get("a", [])):
+        rates.append(f"collection inexistante non refusee : {err}")
+
+    if draft:
+        err = controler_cibles({"a": {f"/products/{draft[0]['handle']}"}})
+        if not any("DRAFT" in r for r in err.get("a", [])):
+            rates.append(f"produit DRAFT non refuse : {err}")
+    else:
+        print("  (aucun produit DRAFT sur la boutique, cas non couvert aujourd'hui)")
+
+    err = controler_cibles({"a": {f"/products/{actif}", "/collections/arbres-a-chat"}})
+    if err.get("a"):
+        rates.append(f"cibles valides refusees a tort : {err}")
+
+    if not collection_a_un_produit_actif("arbres-a-chat"):
+        rates.append("arbres-a-chat devrait porter au moins un produit ACTIVE")
+    if collection_a_un_produit_actif("nexiste-pas-du-tout"):
+        rates.append("une collection inexistante ne porte aucun produit ACTIVE")
+
+    if rates:
+        print("ECHEC des cas reseau :")
+        for r in rates:
+            print("   -", r)
+        return 1
+    print("Cas reseau : conformes.")
+    return 0
+
+
 def main():
     if "--negatif" in sys.argv:
         return negatif()
+    if "--negatif-reseau" in sys.argv:
+        return negatif_reseau()
     lot = json.load(open(MANIFESTE, encoding="utf-8"))
-    echecs = 0
+    hors_ligne = "--hors-ligne" in sys.argv
+    fautes, liens, mots_de = {}, {}, {}
     for a in lot:
         chemin = RACINE / "articles" / f"{a['handle']}.html"
         if not chemin.exists():
-            print(f"FAIL  {a['handle']} : corps absent ({chemin.name})")
-            echecs += 1
+            fautes[a["handle"]] = [f"corps absent ({chemin.name})"]
             continue
-        mots, e1 = controles_corps(a, chemin.read_text(encoding="utf-8"))
-        e2 = controles_fiche(a)
-        if e1 or e2:
+        body = chemin.read_text(encoding="utf-8")
+        mots_de[a["handle"]], e = controles_corps(a, body)
+        fautes[a["handle"]] = e + controles_fiche(a)
+        liens[a["handle"]] = liens_internes(body)
+
+    if not hors_ligne and liens:
+        for handle, erreurs in controler_cibles(liens).items():
+            fautes[handle] += erreurs
+        # La carte produit n'est exigee en format court que si la collection visee
+        # porte un produit ACTIVE : sinon le lien de collection seul suffit.
+        for a in lot:
+            if a.get("format", "long") != "court" or a["handle"] not in liens:
+                continue
+            if any(l.startswith("/products/") for l in liens[a["handle"]]):
+                continue
+            if collection_a_un_produit_actif(a["collection"]):
+                fautes[a["handle"]].append(
+                    f"aucun lien produit, alors que {a['collection']} porte un produit ACTIVE")
+
+    echecs = 0
+    for a in lot:
+        handle = a["handle"]
+        e = fautes.get(handle, [])
+        if e:
             echecs += 1
-            print(f"FAIL  {a['handle']} ({mots} mots)")
-            for x in e1 + e2:
+            print(f"FAIL  {handle} ({mots_de.get(handle, 0)} mots)")
+            for x in e:
                 print("      -", x)
         else:
-            print(f"PASS  {a['handle']} ({mots} mots, publie {a['publish']})")
+            print(f"PASS  {handle} ({mots_de[handle]} mots, publie {a['publish']})")
     print(f"\n{len(lot) - echecs}/{len(lot)} articles conformes")
     return 1 if echecs else 0
 
