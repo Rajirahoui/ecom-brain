@@ -64,3 +64,66 @@ La recette dit *quoi* ; le squelette HTML, les classes, les métachamps et les c
 
 > [!warning] Le piège de la règle 1
 > Passer de 800 à 2 000 mots ne se fait pas en délayant : la formation dit elle-même que le pavé de texte est ce qui tue une page. Les mots ajoutés doivent être de la matière (mécanismes, cotes, cas limites, comparaisons), pas des phrases. Sur une niche où l'on s'interdit d'inventer un chiffre, ça veut dire **plus de recherche par article**, pas plus de rédaction.
+
+## 8. Variante format court (décision de Raji du 2026-11-02)
+
+> [!important] Elle remplace la règle 1 sur les deux stores, Chateliers et Calinuage
+> Les 2 000 mots de la norme La Meute ne sont plus la cible. **700 à 900 mots, fourchette fermée : plancher ET plafond.** Les huit autres règles tiennent toutes.
+
+Pourquoi : relevé GSC du 2026-11-02 sur `sc-domain:chateliers.com`, 90 jours. Les trois articles d'information de Chateliers tiennent position 7,8 à 9,0 (`combien-de-m2-pour-un-chat-en-appartement` 207 impressions, `herbe-a-chat-a-quoi-ca-sert` 168, `chat-court-partout` 141). Les pages de collection sont position 62 à 79. `pourtoimonchat.com`, autorité 22, porte son trafic par des articles d'information purs (`chat-noir-signification` 289, `mon-chat-perd-ses-poils` 187). À autorité faible, l'article d'information rank et la longueur n'est pas le facteur : c'est la **couverture de requêtes** qui manque. Trois fois plus d'articles au même budget de rédaction bat trois fois plus de mots sur le même sujet.
+
+### Le squelette resserré
+
+```
+intro : réponse directe en 2 phrases (pas 3 paragraphes)
+→ encart RÉPONSE RAPIDE : 2 phrases + 3 puces
+→ encart À RETENIR : 4 puces d'une ligne
+→ sommaire auto
+→ 3 à 5 H2 de fond (viser 4), 90 à 150 mots chacun
+→ 1 tableau récapitulatif, exactement un
+→ 0 ou 1 figure légendée, au choix du rédacteur
+→ H2 FAQ : 4 à 5 PAA verbatim, réponse de 2 lignes
+→ H2 commerciale courte + maillage
+```
+
+Ce qui **sort** du gabarit long, et ne doit plus apparaître : la section « Pour qui est ce guide », la section « En résumé » (doublon de À retenir), les H2 de fond au-delà du cinquième. Un H3 reste interdit en solitaire : sous ce format, le plus souvent on n'en met aucun.
+
+**La figure devient optionnelle, 0 ou 1** (arbitrage du 2026-11-02). Le gate Calinuage refusait « aucune figure dans le corps » : ce refus tombe, parce qu'une figure par article sur 28 articles est une phase de sourcing à part entière, et parce que la règle 8 de la norme demande une image *utile*, pas une image. Les trois autres refus de figure tiennent quand une figure est présente : sans texte alternatif, sans légende, sans dimensions. Le motif « aucune figure » sort aussi du contrôle négatif du gate, sinon le contrôle négatif cesse de contrôler.
+
+**Compter les H2.** « 3 à 5 H2 de fond » exclut la H2 de FAQ et la H2 commerciale, qui sont au squelette. Dans le HTML, cela fait **5 à 7 `<h2>`** au total. Le gate compte les `<h2>` et retire les deux du squelette : c'est cette soustraction qui doit être écrite dans le code, pas une borne devinée.
+
+### Ce que le gate doit refuser en plus
+
+| # | Refus | Raison |
+|---|---|---|
+| a | moins de 700 ou plus de 900 mots | la fourchette est fermée des deux côtés |
+| b | moins de 3 ou plus de 5 H2 dans le corps | au-delà, l'article redevient long |
+| c | zéro ou plus d'un tableau | le tableau remplace les sections coupées, il n'est pas optionnel |
+| d | moins de 4 ou plus de 5 entrées dans la FAQ | 7 ou 8 PAA ramenaient la longueur |
+| e | présence de « En résumé » ou « Pour qui est ce guide » | sections supprimées du format |
+| f | une **durée ou une part** dans le corps, dont la phrase ne nomme aucun des organismes déclarés dans la fiche | voir ci-dessous. Ne vise **pas** les cotes, les prix, les matières, les âges en axe de tableau ni les décomptes du texte |
+
+### Le chiffre sourcé (règle du 2026-11-02, périmètre arrêté le même jour)
+
+Le gate Calinuage interdisait toute statistique de sommeil, ce qui fermait le plus gros gisement mesuré de la niche. Règle remplaçante, décidée par Raji : **une statistique est autorisée si et seulement si l'organisme qui la publie est nommé en clair dans la même phrase** (OMS, Inserm, Santé publique France, AAP…). Une statistique sans source nommée est un chiffre inventé au sens du gate HALAL : refus bloquant. Ce que ça n'autorise pas : un diagnostic, un conseil médical, une posologie. On décrit ce qui est publié, on renvoie au professionnel pour le reste.
+
+**Le périmètre, parce que la règle lue au mot tue les deux lots.** Elle ne vise que les **statistiques de durée et de part** : combien d'heures un bébé dort, quelle proportion de bébés, à quel âge une étape arrive. Elle ne vise pas :
+
+| Hors périmètre | Exemples |
+|---|---|
+| Les faits du catalogue | `76 x 76 cm`, `42 cm`, `19,90 euros`, gaze de coton, doudou plat |
+| Les libellés d'axe d'un tableau | la colonne « 4 mois », la ligne « sieste du matin » |
+| Les décomptes du texte | « trois gestes », « deux coloris », « quatre niveaux » |
+| Un âge qui désigne un lecteur | « un bébé de quatre mois », tant qu'aucune durée n'est affirmée |
+
+**Le tableau.** Une phrase d'attribution placée **immédiatement avant** le `<table>` couvre toutes ses cellules. Sans cette autorisation, un tableau mois par mois est inécrivable, puisqu'aucune cellule n'est une phrase. Le gate lit la phrase qui précède le tableau et y cherche un organisme déclaré.
+
+**Comment le gate sait.** Il ne devine pas. Chaque fiche du manifeste porte `sources`, une liste d'organismes nommés. Le gate cherche dans le corps les motifs de durée (`N heures`, `N h`, `N à N heures`, `N minutes`) et de part (`N %`), isole la phrase de chaque occurrence, et refuse celle qui ne nomme aucun organisme de `sources`. Une fiche sans durée dans le corps n'a pas besoin de `sources` : le refus ne se déclenche jamais, et c'est volontaire.
+
+**Le lien sortant.** Nommer l'organisme suffit. Aucun lien cliquable n'est exigé, et `LIENS_EXTERNES_AUTORISES` reste à son seul domaine : une liste blanche qui grandit à chaque article est une liste blanche qui ne garde plus rien.
+
+**Chateliers n'a pas d'organisme à citer sur le léchage, la morsure de jeu ou le pipi hors litière, et n'en a pas besoin : ses 15 articles s'écrivent à zéro statistique.** Le refus (f) ne se déclenche donc jamais chez lui. On n'invente pas une liste d'autorités pour avoir le droit de poser un chiffre dont l'article n'a pas besoin.
+
+### Ce que ce format ne change pas
+
+Le budget de crawl n'est **pas** le facteur limitant mesuré : `chateliers.com` compte 64 pages indexées, Google les crawle toutes et le sitemap est lu sans erreur. Ce qui limite, c'est le nombre de requêtes couvertes (245 requêtes, environ 2 500 impressions sur 90 jours) et la position sur les pages qui vendent. Le format court est le bon choix parce qu'il multiplie les articles à budget constant, pas parce qu'il économise du crawl.
