@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : un seul Chrome à vingt onglets au lieu de vingt Chrome
+
+**Contexte.** Raji : « c'est pas normal que tes sessions Chrome ont 40 Go, les fenêtres doivent se fermer quand t'en as plus besoin ». Les Chrome de la chasse se fermaient bien après chaque lot, mais vingt tournaient ensemble, à environ 490 Mo chacun.
+
+**Fait.**
+- Mesure : chaque Chrome portait environ 260 Mo de moteur (Node, navigateur, carte graphique, réseau, stockage) et préchargeait, cachés, les deux menus de la barre d'adresse (environ 100 Mo). La mémoire libre restait à 27-38 % pendant que le swap était plein : la passe lit aussi le niveau d'alerte mémoire de macOS (moitié moins d'onglets en alerte, deux au niveau critique).
+- Commit 009ae9b, en TDD : un lot part dans un seul Chrome, partagé entre vingt onglets séparés. Chaque onglet a ses cookies et ses 15 s entre deux appels, et les départs s'étalent sur ces 15 s : Google voit le même rythme. Les menus cachés sont coupés, la liste de réglages de Playwright est gardée (un test la compare à celle installée). Essai réel : trois onglets 667 Mo, contre environ 1 470 Mo pour trois Chrome ; mêmes résultats, dans l'ordre.
+- La passe 17 s'était arrêtée avec la session précédente ; ses 424 mots étaient déjà cherchés et 83 fichiers de base lus. Relancée à 01:39 avec le nouveau code : environ 450 Mo pour la chasse pendant la base publique.
+
+**Prochaine étape.** Plans du site des 10 624 domaines, puis tri en 12 parts, contrôle des pubs et note de la passe 17.
+
 ## [2026-11-02] — Chasse aux sites de niche : vingt Chrome avec nettoyage, passe 16 livrée (14 sites), mots simples en six langues pour la passe 17
 
 **Contexte.** Raji a demandé vingt Chrome et plus de sous-agents pour le tri, « et nettoie-les à chaque fois pour pas qu'il surcharge mon PC ». Il a validé vestiaire-pro.fr (vêtements de travail, passe 15).
