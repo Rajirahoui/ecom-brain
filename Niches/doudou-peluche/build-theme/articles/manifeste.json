@@ -1,0 +1,112 @@
+{
+ "blog": "conseils",
+ "auteur": "Raji R.",
+ "articles": [
+  {
+   "handle": "choisir-premier-doudou",
+   "titre": "Comment choisir le premier doudou de bébé",
+   "tags": [
+    "bien choisir",
+    "confort",
+    "premier doudou"
+   ],
+   "title_tag": "Comment choisir le premier doudou de bébé | Calinuage",
+   "description_tag": "Choisir un premier doudou : la forme qui tient dans une main, la matière qui se lave vite, et le modèle que l'on peut racheter à l'identique.",
+   "resume": "La forme, la matière et la possibilité d'un second exemplaire : les trois critères qui décident du premier doudou, bien avant la couleur choisie.",
+   "image": "une-choisir-premier-doudou.png",
+   "alt": "Un jeune enfant serre un ours en peluche crème, assis dans son lit à barreaux.",
+   "produit_encart": "couverture-doudou-lapin-gris",
+   "collection": "doudou",
+   "format": "long"
+  },
+  {
+   "handle": "doudou-endormissement",
+   "titre": "Le doudou et l'endormissement, ce qui aide vraiment",
+   "tags": [
+    "endormissement",
+    "rituel",
+    "sommeil"
+   ],
+   "title_tag": "Doudou et endormissement : ce qui aide vraiment | Calinuage",
+   "description_tag": "Le doudou ne fait pas dormir, le rituel oui. Où placer l'objet dans la séquence du soir, ce que demande le lit, et quel format aide le plus.",
+   "resume": "Le doudou ne fait pas dormir, c'est le rituel qui agit. Où placer l'objet dans la séquence du soir, et quel format aide le plus votre enfant.",
+   "image": "une-doudou-endormissement.png",
+   "alt": "Un enfant endormi dans son lit, la joue posée contre un ours en peluche crème.",
+   "produit_encart": "couverture-doudou-ours-bleu",
+   "collection": "doudou-plat",
+   "format": "long"
+  },
+  {
+   "handle": "laver-un-doudou",
+   "titre": "Laver un doudou sans l'abîmer",
+   "tags": [
+    "entretien",
+    "lavage",
+    "matières"
+   ],
+   "title_tag": "Laver un doudou sans l'abîmer : la méthode | Calinuage",
+   "description_tag": "Filet, cycle délicat, essorage au minimum et séchage à plat : la méthode complète pour laver un doudou ou une peluche sans perdre son relief.",
+   "resume": "Filet, cycle délicat, essorage au minimum et séchage à l'air libre : la méthode complète pour laver un doudou sans le feutrer ni le déformer.",
+   "image": "une-laver-un-doudou.png",
+   "alt": "Un ours en peluche crème assis seul sur le drap blanc d'un lit à barreaux.",
+   "publier_le": "2026-11-03T08:00:00Z",
+   "produit_encart": "doudou-plat-lapin-tetes-d-ours",
+   "collection": "doudou",
+   "format": "long"
+  },
+  {
+   "handle": "cadeau-naissance-filleule",
+   "titre": "Cadeau de naissance pour une filleule : nos idées tout douces",
+   "tags": [
+    "cadeau",
+    "filleule",
+    "naissance"
+   ],
+   "title_tag": "Cadeau de naissance pour une filleule : idées | Calinuage",
+   "description_tag": "Marraine, offrez ce qui reste : un doudou brodé au prénom, une couverture doudou ou un plaid tricoté. Nos idées, les prix, le conseil du double.",
+   "resume": "Le cadeau d'une marraine est celui qui reste. Doudou brodé, couverture doudou ou plaid tricoté : nos idées, les prix, et le conseil du double.",
+   "image": "une-cadeau-naissance-filleule.png",
+   "alt": "Un ours en peluche crème et un plaid tricoté bleu rangés dans un coffret cadeau.",
+   "publier_le": "2026-11-02T08:00:00Z",
+   "produit_encart": "doudou-oie-personnalise-creme",
+   "collection": "cadeau-naissance",
+   "format": "long"
+  },
+  {
+   "handle": "cadeau-naissance-original",
+   "titre": "Un cadeau de naissance original, qui sert vraiment",
+   "tags": [
+    "cadeau",
+    "original",
+    "personnalisé"
+   ],
+   "title_tag": "Cadeau de naissance original et utile : 6 idées | Calinuage",
+   "description_tag": "Original ne veut pas dire insolite : six idées de cadeau de naissance qui servent chaque semaine, à commencer par le doudou offert en double.",
+   "resume": "Original ne veut pas dire insolite. Six idées de cadeau de naissance qui servent vraiment, à commencer par le doudou offert en deux exemplaires.",
+   "image": "une-cadeau-naissance-original.png",
+   "alt": "Deux ours en peluche identiques, l'un assis dans le lit, l'autre dans un petit sac à dos bleu.",
+   "publier_le": "2026-11-05T08:00:00Z",
+   "produit_encart": "plaid-bebe-tricote-creme",
+   "collection": "doudou-personnalise",
+   "format": "long"
+  },
+  {
+   "handle": "doudou-plat-ou-peluche",
+   "titre": "Doudou plat ou peluche : lequel pour bébé ?",
+   "tags": [
+    "comparatif",
+    "doudou plat",
+    "peluche"
+   ],
+   "title_tag": "Doudou plat ou peluche : lequel choisir ? | Calinuage",
+   "description_tag": "Prise en main, transport, séchage, lit : tout ce qui sépare un doudou plat d'une peluche, et l'âge où chacun des deux devient le bon cadeau.",
+   "resume": "Prise en main, transport, séchage et lit : tout ce qui sépare le doudou plat de la peluche, et l'âge où chacun des deux devient le bon cadeau.",
+   "image": "une-doudou-plat-ou-peluche.png",
+   "alt": "Un enfant endormi tient un doudou plat lapin crème contre sa joue.",
+   "publier_le": "2026-11-04T08:00:00Z",
+   "produit_encart": "couverture-doudou-elephant-taupe",
+   "collection": "doudou-plat",
+   "format": "long"
+  }
+ ]
+}
