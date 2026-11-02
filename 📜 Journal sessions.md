@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 20 livrée (7 sites), passe 21 lancée
+
+**Contexte.** Passe 20 sur 322 mots (couture, déco, jardin, bassin, cuisine, café) en six langues, dont 20 mots composés écrits des deux façons ; lancée à 18:05.
+
+**Fait.**
+- 2 247 domaines ; tri en deux lots (780 puis 1 467 lignes, 2 et 4 sous-agents). Relecture : remis en jeu un fabricant de déshydrateurs présent dans cinq pays (le .eu ne compte pas comme un pays). 1 000 écartés, 1 247 contrôlés.
+- 15 candidats neufs jugés : 7 gardés (barrières anti-racines, paillages, pièces Porsche, natation, PC de jeu, équipement 4x4, ballons à hélium), 6 écartés (bijoux et sacs femme, marques, généraliste moto), 2 sans décision. Commit 2560c41, page ouverte dans le Chrome de Raji. 1 199 sites rendus au total. Les mots de couture et de cuisine ramènent surtout des restaurants, des services et des bijoutiers.
+
+**Prochaine étape.** Passe 21 lancée vers 20:10 sur 347 mots (auto, téléphone, bureau, musique, sécurité, santé, voyage) en six langues.
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 19 livrée (22 sites), passe 20 lancée
 
 **Contexte.** Passe 19 sur 312 mots simples en six langues (outillage, son, papeterie, jeux, puériculture, sport, plein air), lancée à 15:13.
