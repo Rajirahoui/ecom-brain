@@ -65,6 +65,27 @@ def article_ids(env, blog_handle):
     return blog["id"], {a["handle"]: a for a in blog["articles"]["nodes"]}
 
 
+def creer_vide(env, blog_id, fiche, auteur):
+    """Cree l'article en brouillon, sans corps : `envoyer` le remplit juste apres.
+
+    `isPublished: False` est OBLIGATOIRE ici : sans lui, articleCreate publie
+    immediatement. Constate le 2026-11-02, treize articles partis en ligne d'un coup
+    au lieu d'etre etales, et remis en programmation dans la foulee.
+    """
+    requete = """mutation($article: ArticleCreateInput!){
+      articleCreate(article: $article){
+        article{ id handle isPublished } userErrors{ field message } } }"""
+    entree = {"blogId": blog_id, "title": fiche["titre"], "handle": fiche["handle"],
+              "author": {"name": auteur}, "body": "<p>En cours.</p>",
+              "isPublished": False}
+    if fiche.get("publier_le"):
+        entree["publishDate"] = fiche["publier_le"]
+    r = graphql(env, requete, {"article": entree})["data"]["articleCreate"]
+    if r["userErrors"]:
+        raise RuntimeError(f"{fiche['handle']} : {r['userErrors']}")
+    return r["article"]
+
+
 def envoyer(env, fiche, auteur, article, publier):
     html = (ICI / "articles" / f"{fiche['handle']}.html").read_text()
     faq = faq_du_corps(html)
@@ -119,15 +140,15 @@ def main():
     manifeste = json.loads((ICI / "articles" / "manifeste.json").read_text())
     env = charger_env(ENV)
     verifier_boutique(env, DOMAINE)
-    _, existants = article_ids(env, manifeste["blog"])
+    blog_id, existants = article_ids(env, manifeste["blog"])
 
     for fiche in manifeste["articles"]:
         if args.un and fiche["handle"] != args.un:
             continue
         article = existants.get(fiche["handle"])
         if not article:
-            print(f"{fiche['handle']:28} ABSENT de la boutique, à créer d'abord")
-            continue
+            article = creer_vide(env, blog_id, fiche, manifeste["auteur"])
+            print(f"{fiche['handle']:28} créé en brouillon")
         rendu, n = envoyer(env, fiche, manifeste["auteur"], article, args.publier)
         if rendu["isPublished"]:
             etat = "publié"
