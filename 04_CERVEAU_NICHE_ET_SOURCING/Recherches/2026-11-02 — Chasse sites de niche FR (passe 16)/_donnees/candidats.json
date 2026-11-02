@@ -1,0 +1,816 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "bebeboutik.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02581077364083523585/creative/CR13416591196835282945?region=FR",
+   "debut": "2025-09-10",
+   "fin": "2026-10-31",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR02581077364083523585",
+   "nom": "Bebeboutik"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Bebeboutik - La boutique des parents : tous les produits pour maman et bébé",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "loisirs3000.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11733220391991115777/creative/CR18301101835781406721?region=FR",
+   "debut": "2023-11-23",
+   "fin": "2026-10-31",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR11733220391991115777",
+   "nom": "LOISIRS 3000"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4695,
+   "titres": [
+    "kayak de mer",
+    "kayak sit on top mono",
+    "kayak de riviere",
+    "kayak accessoires",
+    "kayak occasions",
+    "windsurf planche voile",
+    "planche de surf",
+    "derives surf",
+    "pad surf grip",
+    "leash surf",
+    "housse surf",
+    "transport de surf"
+   ]
+  }
+ },
+ {
+  "domaine": "farmergracy.co.uk",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08927321384250507265/creative/CR10098746776199626753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR08927321384250507265",
+   "nom": "Farmer Gracy BV"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 995,
+   "titres": [
+    "hyacinth carnegie bulbs uk",
+    "hyacinth china pink bulbs uk",
+    "city of haarlem bulbs uk",
+    "hyacinth gipsy queen bulbs uk",
+    "hyacinth jan bos bulbs uk",
+    "hyacinth miss saigon bulbs uk",
+    "hyacinth pink pearl bulbs uk",
+    "hyacinth woodstock bulbs uk",
+    "hyacinth blue star bulbs uk",
+    "hyacinths mixed colours bulbs uk",
+    "hyacinth royal navy bulbs uk",
+    "hyacinth hollyhock bulbs uk"
+   ]
+  }
+ },
+ {
+  "domaine": "contorion.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05266537895342112769/creative/CR00006030305882275841?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-29",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR05266537895342112769",
+   "nom": "Contorion SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "horslimits.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13828407453043130369/creative/CR01830830552672894977?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR13828407453043130369",
+   "nom": "Horslimits"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 510,
+   "titres": [
+    "bridgestone tourb rxs balle de golf blanc",
+    "mizuno tour balle de golf blanc",
+    "bridgestone e6 soft balle de golf blanc",
+    "srixon soft feel blanc",
+    "srixon soft feel lady blanches balles de golf",
+    "srixon qstar blanches balles de golf",
+    "volvik vimat balle de golf multicolore",
+    "volvik vivid matte balle de golf jaune",
+    "bridgestone tour xs blanches balles de golf",
+    "bridgestone tour rxs blanches balles de golf",
+    "bridgestone speed blanches balles de golf",
+    "bridgestone e6 soft feel blanches balles de golf"
+   ]
+  }
+ },
+ {
+  "domaine": "romanature.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14588668341481635841/creative/CR07458654706043191297?region=FR",
+   "debut": "2023-06-08",
+   "fin": "2026-11-01",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR14588668341481635841",
+   "nom": "Ro'ma Nature"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2163,
+   "titres": [
+    "realisations clients",
+    "gravier blanc pur mm",
+    "stabilisateur de gravier blanc",
+    "carrelage zellige marocain noir",
+    "lithofin mn multi nettoyant",
+    "mosaique sol et mur travertin beige",
+    "margelle piscine pierre naturelle atlas beige bord rond",
+    "marche bloc kandla grey",
+    "gazon synthetique mm",
+    "vasque poser ronde bol pierre naturelle travertin beige",
+    "primaire accrochage support absorbant sopro gd",
+    "primaire accrochage carrelage support non absorbant sopro hp"
+   ]
+  }
+ },
+ {
+  "domaine": "caaa.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09289499174410125313/creative/CR14233698399797903361?region=FR",
+   "debut": "2023-06-12",
+   "fin": "2026-10-29",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR09289499174410125313",
+   "nom": "CAAA"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 692,
+   "titres": [
+    "plan site",
+    "billes 508mm pour billard americain",
+    "balles de baby foot brutes en liege x50",
+    "tapis de billard gorina largeur 185cm vert bleu",
+    "balles de baby foot blanches en liege x5",
+    "balles de baby foot jaunes en liege x5",
+    "balles de baby foot blanches en plastique x5",
+    "balle de baby foot x1 itsf",
+    "balles de baby foot blanches en liege x50",
+    "billes 524mm pour billard americain",
+    "billes 572mm pour billard americain",
+    "billes 508mm pour billard pool anglais"
+   ]
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "repossi.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01455532255899287553/creative/CR04381082799034073089?region=FR",
+   "debut": "2024-03-28",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR01455532255899287553",
+   "nom": "Repossi"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 121,
+   "titres": [
+    "serti sur vide earring in white gold",
+    "antifer ring in white gold",
+    "serti sur vide earring in pink gold",
+    "berbere earring in pink gold",
+    "serti sur vide earcuff in black gold",
+    "serti sur vide earcuff in white gold",
+    "serti sur vide ring in white gold",
+    "serti sur vide ring in pink gold",
+    "berbere earcuff in pink gold",
+    "berbere ring in pink gold",
+    "antifer bracelet in pink gold",
+    "antifer ring in pink gold"
+   ]
+  }
+ },
+ {
+  "domaine": "holograbme.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03928034770885279745/creative/CR04362495658045734913?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR03928034770885279745",
+   "nom": "Holograbme"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 546,
+   "titres": [
+    "lampe 3d maitre yoda",
+    "lampe 3d droide bb",
+    "lampe 3d ballon de foot",
+    "lampe 3d ballon de foot champion",
+    "lampe 3d guitare electrique",
+    "lampe 3d moto harley davidson chopper",
+    "lampe 3d r2 d2",
+    "lampe 3d etoile de la mort",
+    "lampe 3d note de musique",
+    "lampe 3d avion de ligne",
+    "lampe 3d avion de chasse",
+    "lampe 3d formule"
+   ]
+  }
+ },
+ {
+  "domaine": "netatmo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16530749129920348161/creative/CR10117721426317279233?region=FR",
+   "debut": "2023-07-12",
+   "fin": "2026-10-28",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR16530749129920348161",
+   "nom": "NETATMO SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "okaidi.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06813129024194215937/creative/CR09908713783524589569?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR06813129024194215937",
+   "nom": "Okaidi SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "banio.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14256602360875843585/creative/CR01912842025477079041?region=FR",
+   "debut": "2023-04-12",
+   "fin": "2026-11-01",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR14256602360875843585",
+   "nom": "BANIO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3133,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "professional account creation",
+    "pack wc noir mat suspendu geberit sans brid et attache invis",
+    "baignoire porte et siege banio baselica pour salle de bain p",
+    "banio allo receveur de douche acrylique renforce avec une ha",
+    "paroi de douche italienne de 120x200 cm vitrage transparent ",
+    "baignoire de coin balneotherapie angle jets complete de coin",
+    "baignoire duravit code 160x70 cm",
+    "resitance de chauffage electrique avec thermostat 900w",
+    "pack complet wc suspendu avec bati support cuvette en porcel",
+    "hansgrohe focus mitigeur"
+   ]
+  }
+ },
+ {
+  "domaine": "mercimamanboutique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02185155613607067649/creative/CR15902624971927584769?region=FR",
+   "debut": "2023-11-17",
+   "fin": "2026-11-01",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR02185155613607067649",
+   "nom": "Merci Maman"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1158,
+   "titres": [
+    "mix match",
+    "boucles oreilles",
+    "cadeaux bijoux personnalises pour jeunes mamans",
+    "cadeau bijou personnalise bapteme et communion",
+    "cadeaux bijoux personnalises pour homme",
+    "collection perlee",
+    "collection pierre de naissance",
+    "collection naissance",
+    "collection fleur de naissance",
+    "collection initiale",
+    "fete des peres",
+    "collection famille"
+   ]
+  }
+ },
+ {
+  "domaine": "tryvite.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16669090816798490625/creative/CR03526953785433784321?region=FR",
+   "debut": "2023-10-10",
+   "fin": "2026-10-31",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR16669090816798490625",
+   "nom": "TRYVITE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 24,
+   "titres": [
+    "energy perf",
+    "sleep zen",
+    "detox slim",
+    "digest slim",
+    "burn slim",
+    "just good to be fit",
+    "just good to be active",
+    "just good to be light",
+    "just good to be strong",
+    "just good to feel well",
+    "just good to be slim",
+    "just good to be young"
+   ]
+  }
+ },
+ {
+  "domaine": "azialo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11026343026464129025/creative/CR14780830950740721665?region=FR",
+   "debut": "2023-05-23",
+   "fin": "2026-10-31",
+   "aff_min": 400000,
+   "aff_max": 450000,
+   "annonceur": "AR11026343026464129025",
+   "nom": "AZIALO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1451,
+   "titres": [
+    "piscine bois lagon h120m",
+    "piscine bois lagon h130m",
+    "piscine bois azura h120m",
+    "piscine bois azura h126m",
+    "piscine bois ocea h120m",
+    "piscine bois ocea h130m",
+    "piscine bois linea h140m",
+    "piscine bois linea h155m",
+    "cartouche de filtration intex",
+    "cartouche pure spa intex s1",
+    "chauffage solaire intex",
+    "coffre de filtration ubbink"
+   ]
+  }
+ },
+ {
+  "domaine": "canemvictoria.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17498905436420571137/creative/CR00860075138123563009?region=FR",
+   "debut": "2023-09-09",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR17498905436420571137",
+   "nom": "CANEM VICTORIA SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 499,
+   "titres": [
+    "trottinette crussis one cobra",
+    "canitrottinette gravity pulka",
+    "canitrottinette gravity mushing pro",
+    "canitrottinette gravity fat sapo",
+    "canitrottinette gravity m10",
+    "canitrottinette enfant gravity pixies",
+    "barre canivtt crussis",
+    "barre de traction gravity mushing",
+    "laisse canivtt inlandsis bikejor leash",
+    "essential foods superior living poulet canard poissons 10kg",
+    "essential foods stamina chien sportif 10kg",
+    "essential foods superior living petit chien adulte poulet ca"
+   ]
+  }
+ },
+ {
+  "domaine": "forestea.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02921086216688369665/creative/CR17032641106707218433?region=FR",
+   "debut": "2024-04-29",
+   "fin": "2026-10-31",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR02921086216688369665",
+   "nom": "Forestea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Forestea, le spécialiste du bois",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "waterconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18260871839192449025/creative/CR16387229808427270145?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR18260871839192449025",
+   "nom": "SARL WATERCONCEPT"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2070,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "customers reviews",
+    "couvercle de securite",
+    "circlips de verrouillage",
+    "reduction incorporee mm pvc pression",
+    "event purge pour carter pentek std et big blue",
+    "equerre filete",
+    "fourrure tube",
+    "joint carter porte filtre pentek slimline",
+    "manchon coller mm femelle femelle pvc pression",
+    "collier mm"
+   ]
+  }
+ },
+ {
+  "domaine": "peggysage.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17073875507168149505/creative/CR16945624725692874753?region=FR",
+   "debut": "2024-02-06",
+   "fin": "2026-10-31",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR17073875507168149505",
+   "nom": "Peggy Sage"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2702,
+   "titres": [
+    "fr FR",
+    "soins des ongles",
+    "nail art",
+    "prothesie ongulaire",
+    "bb cc cremes",
+    "fonds de teint",
+    "crayons levres",
+    "ombres paupieres",
+    "faux cils",
+    "eponges et houppettes",
+    "accessoires pro",
+    "materiel marketing"
+   ]
+  }
+ },
+ {
+  "domaine": "levelopliant.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12742082508737216513/creative/CR17187862272756678657?region=FR",
+   "debut": "2025-07-16",
+   "fin": "2026-11-01",
+   "aff_min": 450000,
+   "aff_max": 500000,
+   "annonceur": "AR12742082508737216513",
+   "nom": "LB82"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 93,
+   "titres": [
+    "velo pliant",
+    "accessoires velo pliant",
+    "velo pliant promotions",
+    "velo pliant meilleures ventes",
+    "velo electrique pliant",
+    "velo pliant domicile travail",
+    "avantages velo pliant",
+    "comment choisir velo pliant",
+    "conseils entretien velo pliant",
+    "decouverte univers velo pliant",
+    "differences velo pliant velo classique",
+    "velo pliant pouces"
+   ]
+  }
+ },
+ {
+  "domaine": "mapergolabois.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00553795900644786177/creative/CR12874062060559794177?region=FR",
+   "debut": "2025-10-21",
+   "fin": "2026-11-01",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00553795900644786177",
+   "nom": "Ma Pergola Bois"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 74,
+   "titres": [
+    "rive",
+    "contrefiche courte",
+    "vis inox pergola a2",
+    "vis bac acier carport",
+    "rail",
+    "creation pente",
+    "polycarbonate",
+    "lame pin 27x145",
+    "lattage",
+    "pergola bois en kit",
+    "ventelle",
+    "contrefiche"
+   ]
+  }
+ },
+ {
+  "domaine": "butdefoot.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07243476432196730881/creative/CR05634250455237263361?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR07243476432196730881",
+   "nom": "SARL LB82"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 213,
+   "titres": [
+    "but de foot",
+    "cage de foot professionnel",
+    "ballon de foot",
+    "but de foot accessoires",
+    "cage de foot",
+    "but de foot pas cher",
+    "ete foot",
+    "achat but de foot",
+    "acheter but de foot",
+    "but de foot 205cms",
+    "but de foot 3m",
+    "but de foot 3m 2m"
+   ]
+  }
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "domaine": "loisirs3000.fr",
+  "garde": true,
+  "niche": "kayak, surf et longe-côte",
+  "vendeur": "LOISIRS 3000, surfshop de Brest ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend kayaks de mer, planches de surf et combinaisons"
+ },
+ {
+  "domaine": "romanature.fr",
+  "garde": true,
+  "niche": "pierre naturelle",
+  "vendeur": "Ro'ma Nature ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend parements, margelles, travertin et dallage en pierre naturelle"
+ },
+ {
+  "domaine": "caaa.fr",
+  "garde": true,
+  "niche": "billards et babyfoot",
+  "vendeur": "CAAA, revendeur de marques depuis 1978 ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend billards et babyfoots"
+ },
+ {
+  "domaine": "azialo.com",
+  "garde": true,
+  "niche": "piscines et accessoires",
+  "vendeur": "AZIALO ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend piscines hors-sol, robots, bâches, alarmes et pompes"
+ },
+ {
+  "domaine": "canemvictoria.com",
+  "garde": true,
+  "niche": "matériel de canicross",
+  "vendeur": "CANEM VICTORIA SAS ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend du matériel de canicross et de cani-VTT, et de l'alimentation pour chien"
+ },
+ {
+  "domaine": "forestea.com",
+  "garde": true,
+  "niche": "bois de bricolage et de décoration",
+  "vendeur": "Forestea ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend du bois pour le bricolage et la décoration"
+ },
+ {
+  "domaine": "horslimits.com",
+  "garde": true,
+  "niche": "balles de golf",
+  "vendeur": "Horslimits ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend des balles de golf neuves, d'occasion et personnalisées"
+ },
+ {
+  "domaine": "holograbme.com",
+  "garde": true,
+  "niche": "lampes 3D gravées",
+  "vendeur": "Holograbme ; plan du site non lu, jugé sur l'accueil",
+  "raison": "l'accueil vend des lampes 3D à effet hologramme, néons LED et boîtes lumineuses"
+ },
+ {
+  "domaine": "farmergracy.co.uk",
+  "garde": true,
+  "niche": "bulbes à fleurs",
+  "vendeur": "Farmer Gracy BV, société néerlandaise",
+  "raison": "bulbes et plantes à fleurs"
+ },
+ {
+  "domaine": "banio.fr",
+  "garde": true,
+  "niche": "salle de bain",
+  "vendeur": "BANIO",
+  "raison": "vasques, robinetterie et équipements de salle de bain"
+ },
+ {
+  "domaine": "waterconcept.fr",
+  "garde": true,
+  "niche": "traitement de l'eau",
+  "vendeur": "SARL WATERCONCEPT",
+  "raison": "adoucisseurs et traitement de l'eau"
+ },
+ {
+  "domaine": "levelopliant.fr",
+  "garde": true,
+  "niche": "vélos pliants",
+  "vendeur": "LB82, même société que butdefoot.fr",
+  "raison": "93 pages : vélos pliants, électriques ou non, et leurs accessoires"
+ },
+ {
+  "domaine": "mapergolabois.fr",
+  "garde": true,
+  "niche": "pergolas en bois",
+  "vendeur": "Ma Pergola Bois",
+  "raison": "74 pages : pergolas et carports en bois, pièces et visserie"
+ },
+ {
+  "domaine": "butdefoot.fr",
+  "garde": true,
+  "niche": "buts de foot",
+  "vendeur": "SARL LB82, même société que levelopliant.fr",
+  "raison": "213 pages : buts et cages de foot, ballons et accessoires"
+ },
+ {
+  "domaine": "bebeboutik.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Bebeboutik",
+  "raison": "grande boutique de puériculture, des milliers de produits de marques"
+ },
+ {
+  "domaine": "contorion.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Contorion SAS",
+  "raison": "grand e-commerçant de l'outillage et de la quincaillerie (groupe Hornbach)"
+ },
+ {
+  "domaine": "repossi.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Repossi",
+  "raison": "joaillerie de luxe, gate HALAL"
+ },
+ {
+  "domaine": "mercimamanboutique.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Merci Maman",
+  "raison": "bijoux personnalisés pour femme, gate HALAL"
+ },
+ {
+  "domaine": "peggysage.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Peggy Sage",
+  "raison": "cosmétiques pour les ongles, gate HALAL"
+ },
+ {
+  "domaine": "netatmo.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "NETATMO SAS",
+  "raison": "marque connue (Netatmo)"
+ },
+ {
+  "domaine": "okaidi.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "Okaidi SAS",
+  "raison": "enseigne de vêtements pour enfants"
+ },
+ {
+  "domaine": "tryvite.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "TRYVITE",
+  "raison": "compléments alimentaires"
+ }
+]
