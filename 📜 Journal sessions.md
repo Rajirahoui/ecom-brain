@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-02] — Chasse aux sites de niche : passe 18 livrée (17 sites), réseau changé réessayé, passe 19 lancée
+
+**Contexte.** Passe 18 sur 295 mots simples en six langues (maison, cuisine, bébé, jardin, vêtements, animaux). Raji a validé wallpapermural.fr (papiers peints panoramiques) et onlinetapijten.be (tapis de designers) de la passe 17.
+
+**Fait.**
+- 3 110 domaines ; tri par lots pendant la lecture des plans (quatre lots et un reste, 1 à 3 sous-agents chacun). Un même catalogue de porte-clés gravés sur sept domaines et six pays a été écarté comme grand e-commerçant. 1 297 écartés, 1 813 contrôlés.
+- À 14:28, le réseau du Mac a changé pendant l'ouverture d'un onglet : `net::ERR_NETWORK_CHANGED` sortait en erreur inattendue et arrêtait la passe. Commit d7a2064, en TDD : les erreurs réseau de Chrome se réessaient comme une coupure (trois essais à 30 s, ouverture de la page comprise), puis sortent en frein. Les tests du Chrome à onglets ont rejoint `transparency.test.mjs` (37 tests).
+- 34 candidats jugés : 17 gardés, 17 écartés (cosmétiques, marques et enseignes, généralistes de l'équipement moto). Commit 28d0437, page « liens à vérifier » ouverte dans le Chrome de Raji. Les deux choix de Raji sont au registre. 1 170 sites rendus au total.
+
+**Prochaine étape.** Passe 19 lancée vers 15:25 sur 312 mots simples (outillage, son, papeterie, jeux, puériculture, sport, plein air).
+
 ## [2026-11-02] — Chasse aux sites de niche : passe 17 livrée (73 sites), tri par lots pendant la lecture des plans, passe 18 lancée
 
 **Contexte.** La passe 17 cherchait 424 mots simples en six langues. Raji a demandé à 03:17 si ça allait plus vite (« bah non du coup ça va pas du tout plus vite »). Les Chrome n'étaient plus le goulet : 10 624 domaines trouvés, trois fois plus qu'en passe 15, et le plan du site de chaque boutique Shopify se lit une par une, 10 s d'écart.
