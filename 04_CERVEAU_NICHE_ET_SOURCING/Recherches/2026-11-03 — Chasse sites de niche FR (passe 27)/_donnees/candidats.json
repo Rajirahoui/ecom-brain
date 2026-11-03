@@ -1,0 +1,772 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "freepeople.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02362618216259256321/creative/CR14066159559601291265?region=FR",
+   "debut": "2024-03-21",
+   "fin": "2026-11-01",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR02362618216259256321",
+   "nom": "Free People, LLC"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "articonnex.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12639938196344406017/creative/CR00287292389654003713?region=FR",
+   "debut": "2024-01-22",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR12639938196344406017",
+   "nom": "ARTICONNEX"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 107,
+   "titres": [
+    "contreplaque okoume contreplaque okoume mm defaut de collage",
+    "contreplaque peuplier contreplaque peuplier mm defaut de col",
+    "contreplaque okoume contreplaque okoume mm defaut visuel ean",
+    "contreplaque okoume contreplaque okoume xl mm defaut de coll",
+    "divers gants reca ean",
+    "divers pinceau ean",
+    "divers clous et pointes de menuisier charpentier ean",
+    "divers serrure ean",
+    "divers tige filetee ean",
+    "divers veste ean",
+    "panneau osb panneau osb swiss krono mm ean",
+    "osb dalle osb swiss krono mm ean"
+   ]
+  }
+ },
+ {
+  "domaine": "knuffelwuff.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16293035609348374529/creative/CR15867732554535665665?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR16293035609348374529",
+   "nom": "Knuffelwuff GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "jwpei.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04051377469893115905/creative/CR07676089968023830529?region=FR",
+   "debut": "2023-11-23",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR04051377469893115905",
+   "nom": "JW PEI INC."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 998,
+   "titres": [
+    "the card holder claret",
+    "the card holder black",
+    "eva shoulder bag brown croc",
+    "eva shoulder bag black croc",
+    "the fae top handle bag",
+    "the fae top handle bag black croc",
+    "the fae top handle bag nutella croc",
+    "quinn phone bag black grained vegan leather",
+    "carly bag brown croc",
+    "eva shoulder bag dark green croc",
+    "mini flap bag black croc",
+    "mini flap bag black"
+   ]
+  }
+ },
+ {
+  "domaine": "lepetitpousse.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11268880860461400065/creative/CR00824822218356686849?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR11268880860461400065",
+   "nom": "Le Petit Pousse SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 228,
+   "titres": [
+    "plan site",
+    "my shopping carts",
+    "casier souvenirs",
+    "album photo bebe taupe",
+    "boite coffret cadeau",
+    "journal de bebe",
+    "toise en bois",
+    "album photos de classe bleu",
+    "boites dents de lait",
+    "papi mamie et moi",
+    "mois attendre",
+    "telle mere telle fille"
+   ]
+  }
+ },
+ {
+  "domaine": "novap.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02657951368806924289/creative/CR03996974459184480257?region=FR",
+   "debut": "2024-03-05",
+   "fin": "2026-11-02",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR02657951368806924289",
+   "nom": "Novap"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3455,
+   "titres": [
+    "balise de signalisation modulable complete coloris rouge bla",
+    "kit de balises de signalisation modulables coloris rouge bla",
+    "balise de signalisation modulable complete coloris jaune noi",
+    "kit de balises de signalisation modulables coloris jaune noi",
+    "balise de signalisation modulable complete coloris vert blan",
+    "balise de signalisation modulable complete coloris orange fl",
+    "balise de signalisation modulable complete coloris bleu blan",
+    "balise de signalisation modulable retroreflechissante equipe",
+    "kit de balises de signalisation modulables retroreflechissan",
+    "balise de signalisation modulable retroreflechissante equipe",
+    "balise de signalisation modulable retroreflechissante equipe",
+    "balise de signalisation modulable retroreflechissante equipe"
+   ]
+  }
+ },
+ {
+  "domaine": "lylylacomtesse.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08045222822064160769/creative/CR13787171609473187841?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR08045222822064160769",
+   "nom": "SAS LYLY LA COMTESSE"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 898,
+   "titres": [
+    "cindy top marine taille",
+    "cindy top noir taille",
+    "cindy top cyclamen taille",
+    "cindy top blanc taille",
+    "cindy top kaki taille",
+    "cindy top rose taille",
+    "cindy top turquoise taille",
+    "christa top sous vetement jaune taille",
+    "cindy top marron taille",
+    "caprio pull marine en maille fluide jusqua la taille",
+    "cartes cadeaux lyly la comtesse",
+    "sacha jegging christy lilas t42"
+   ]
+  }
+ },
+ {
+  "domaine": "revolutionbeauty.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09730642171689697281/creative/CR13027232053307899905?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR09730642171689697281",
+   "nom": "Revolution Beauty Limited"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 712,
+   "titres": [
+    "revolution lash stash compact eyelash curler",
+    "revolution on the glow travel brush set",
+    "revolution pro miracle travel bag",
+    "blueberry crush bath fizzer",
+    "relove by revolution power fix primer",
+    "relove by revolution h2o hydrate fix mist setting spray",
+    "relove by revolution h2o hydrate primer",
+    "revolution back to base ics starter essentials makeup brush ",
+    "revolution cheek chisel blush bronze duo brush",
+    "revolution flawless flex duo face brush",
+    "revolution eye do it all shadow brush set",
+    "revolution magic touch concealer brush r14"
+   ]
+  }
+ },
+ {
+  "domaine": "larmorieofficiel.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08978089443877453825/creative/CR10081963933792468993?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR08978089443877453825",
+   "nom": "Larmorie Officiel"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 336,
+   "titres": [
+    "gift card",
+    "gustave cuir nubuck volets noir cest noir",
+    "paul cuir graine porte cartes noir cest noir",
+    "paul cuir graine porte cartes terre brunie",
+    "paul cuir graine porte cartes lune bleue",
+    "paul cuir nubuck porte cartes lune bleue",
+    "paul cuir nubuck porte cartes noir cest noir",
+    "paul cuir nubuck porte cartes mer indigo",
+    "paul cuir nubuck porte cartes nuage gris",
+    "paul cuir nubuck porte cartes terre brunie",
+    "paul cuir lisse porte cartes noir cest noir",
+    "paul cuir lisse porte cartes terre brunie"
+   ]
+  }
+ },
+ {
+  "domaine": "lumenxl.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10187961836872138753/creative/CR13043298289011654657?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR10187961836872138753",
+   "nom": "Lumen XL B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3667,
+   "titres": [
+    "afmetingen prikkabels",
+    "comprendre la couleur et lintensite de la lumiere",
+    "dimensions des cables",
+    "eclairage sur rail",
+    "handleiding railverlichting",
+    "het einde van de kortingscode",
+    "payment methods",
+    "privacy policy",
+    "procedure de plainte",
+    "shipping returns",
+    "verzenden en voorraad",
+    "werken bij"
+   ]
+  }
+ },
+ {
+  "domaine": "surplusmotos.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18376959513803620353/creative/CR15249866496432668673?region=FR",
+   "debut": "2023-10-03",
+   "fin": "2026-11-01",
+   "aff_min": 350000,
+   "aff_max": 400000,
+   "annonceur": "AR18376959513803620353",
+   "nom": "SURPLUS MOTOS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 4362,
+   "titres": [
+    "capteur abs",
+    "groupe abs",
+    "composants electriques",
+    "partie cycle",
+    "treuil quad",
+    "manuel utilisation",
+    "trousse outil",
+    "bobine allumage",
+    "amortisseur avant",
+    "amortisseur complet",
+    "double amortisseur",
+    "mono amortisseur"
+   ]
+  }
+ },
+ {
+  "domaine": "infinimentcoty.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07918264069830737921/creative/CR01133792579263922177?region=FR",
+   "debut": "2024-04-09",
+   "fin": "2026-11-02",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR07918264069830737921",
+   "nom": "Infiniment Coty"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 76,
+   "titres": [
+    "apres lamour",
+    "aristo chypre",
+    "atomes crochus",
+    "encore une fois",
+    "entre genres",
+    "am dawn",
+    "am dusk",
+    "am day",
+    "jai trois amours",
+    "lamour pourpre",
+    "les mots doux",
+    "matin de jade"
+   ]
+  }
+ },
+ {
+  "domaine": "camping-car-plus.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01793442896720953345/creative/CR15420565573565677569?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR01793442896720953345",
+   "nom": "Camping-car plus"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Magasin et Accessoires pour vhicules de loisirs • Camping Car Plus",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "accastillage-fips.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10206206823585808385/creative/CR05745212979733856257?region=FR",
+   "debut": "2024-11-21",
+   "fin": "2026-11-02",
+   "aff_min": 800000,
+   "aff_max": 900000,
+   "annonceur": "AR10206206823585808385",
+   "nom": "FIPS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2232,
+   "titres": [
+    "page introuvable",
+    "meilleures ventes",
+    "nouveaux produits",
+    "inscription professionnelle",
+    "wahl tete tondeuse wide detailer 38mm",
+    "tondeuse wahl detailer cordless gold",
+    "wahl tete de coupe vanish grille or",
+    "wahl tete tondeuse senior magic clip surgical",
+    "wahl tete staggertooth tondeuse magic clip",
+    "wahl tete tondeuse detailer 32mm",
+    "wahl socle de charge tondeuse cordless",
+    "wahl tete staggertooth gold magic clip"
+   ]
+  }
+ },
+ {
+  "domaine": "remorque-bateauservice.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02641181376941916161/creative/CR08743442598674300929?region=FR",
+   "debut": "2024-06-20",
+   "fin": "2026-11-02",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR02641181376941916161",
+   "nom": "REMORQUE BATEAU SERVICE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 560,
+   "titres": [
+    "bungalow de stockage neuf pour produits phytosanitaires",
+    "bungalow neuf de stockage metres",
+    "bungalow neuf type snack metres",
+    "bungalow neuf billetterie metres",
+    "bungalow neuf guerite de gardien metres",
+    "container de stockage neuf pieds open side",
+    "container de stockage de pieds avec ouverture porte garage s",
+    "container de stockage neuf pieds",
+    "bloc sanitaire ssdu 4m neuf avec wc douche lavabo et urinoir",
+    "bloc sanitaire pmr neuf avec wc pmr lavabo pmr wc standard e",
+    "bloc sanitaire pmr neuf avec wc douche et lavabo pmr",
+    "bloc sanitaire pmr neuf avec wc pmr et lavabo pmr"
+   ]
+  }
+ },
+ {
+  "domaine": "mon-papier-peint-panoramique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15962608296204959745/creative/CR10869786984579072001?region=FR",
+   "debut": "2025-07-15",
+   "fin": "2026-11-02",
+   "aff_min": 1750000,
+   "aff_max": 2000000,
+   "annonceur": "AR15962608296204959745",
+   "nom": "SIA \"AFDS GLOBAL\""
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 698,
+   "titres": [
+    "papier peint cerisier japonais",
+    "papier peint japonais zen",
+    "papier peint motif japonais",
+    "papier peint oiseaux japonais",
+    "papier peint style japonais",
+    "papier peint poisson japonais",
+    "papier peint japonais chambre",
+    "papier peint paysage japonais",
+    "papier peint arbre japonais",
+    "papier peint japonais fleurs",
+    "papier peint japonais noir et blanc",
+    "papier peint japonais bleu"
+   ]
+  }
+ },
+ {
+  "domaine": "coiffeusesenligne.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17877555353873285121/creative/CR16430582692917018625?region=FR",
+   "debut": "2024-02-08",
+   "fin": "2026-11-02",
+   "aff_min": 7000000,
+   "aff_max": 8000000,
+   "annonceur": "AR17877555353873285121",
+   "nom": "OK Living GmbH & Co. KG"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Acheter une coiffeuse table de maquillage ♥ Coiffeusesenligne",
+   "erreur": "sans-plan"
+  }
+ }
+]

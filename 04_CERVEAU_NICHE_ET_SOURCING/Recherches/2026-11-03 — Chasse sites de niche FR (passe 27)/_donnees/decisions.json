@@ -1,0 +1,121 @@
+[
+ {
+  "domaine": "freepeople.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de mode femme (gate HALAL)"
+ },
+ {
+  "domaine": "articonnex.com",
+  "garde": true,
+  "niche": "contreplaqué déclassé (okoumé, peuplier)",
+  "vendeur": "ARTICONNEX, boutique Shopify de 107 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "knuffelwuff.fr",
+  "garde": true,
+  "niche": "lits et paniers pour chiens",
+  "vendeur": "Knuffelwuff GmbH, société allemande (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "jwpei.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de sacs à main pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "lepetitpousse.fr",
+  "garde": true,
+  "niche": "souvenirs de naissance (albums, boîtes à dents de lait, toises)",
+  "vendeur": "Le Petit Pousse SAS, 228 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "novap.fr",
+  "garde": true,
+  "niche": "balises et équipements de signalisation et de sécurité",
+  "vendeur": "Novap, 3 455 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lylylacomtesse.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "vêtements pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "revolutionbeauty.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de maquillage (gate HALAL)"
+ },
+ {
+  "domaine": "larmorieofficiel.fr",
+  "garde": true,
+  "niche": "petite maroquinerie en cuir (porte-cartes, portefeuilles)",
+  "vendeur": "Larmorie Officiel, boutique Shopify de 336 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lumenxl.fr",
+  "garde": true,
+  "niche": "éclairage (guirlandes guinguette, éclairage sur rail)",
+  "vendeur": "Lumen XL B.V., société néerlandaise, 3 667 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "surplusmotos.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "pièces d'occasion pour toutes les motos, 4 362 produits"
+ },
+ {
+  "domaine": "infinimentcoty.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "parfums (gate HALAL)"
+ },
+ {
+  "domaine": "camping-car-plus.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin d'accessoires pour tous les véhicules de loisirs (site illisible pour moi, jugé sur son titre)"
+ },
+ {
+  "domaine": "accastillage-fips.fr",
+  "garde": true,
+  "niche": "matériel de barbier (tondeuses Wahl et têtes de coupe)",
+  "vendeur": "FIPS, 2 232 produits ; le domaine parle d'accastillage mais le catalogue montre du matériel de coiffure",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "remorque-bateauservice.com",
+  "garde": true,
+  "niche": "bungalows et conteneurs de stockage",
+  "vendeur": "REMORQUE BATEAU SERVICE, 560 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mon-papier-peint-panoramique.com",
+  "garde": true,
+  "niche": "papiers peints panoramiques",
+  "vendeur": "SIA « AFDS GLOBAL », société lettone, boutique Shopify de 698 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "coiffeusesenligne.fr",
+  "garde": true,
+  "niche": "coiffeuses (meubles)",
+  "vendeur": "OK Living GmbH & Co. KG, société allemande qui tient plusieurs boutiques d'un seul meuble (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
