@@ -1,0 +1,100 @@
+[
+ {
+  "domaine": "ordumonde.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "joaillerie (bagues et bijoux, gate HALAL)"
+ },
+ {
+  "domaine": "londonstore.it",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de mode de toutes marques"
+ },
+ {
+  "domaine": "callmewine.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "vin (alcool, gate HALAL)"
+ },
+ {
+  "domaine": "ginandger.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "streetmotorbike.com",
+  "garde": true,
+  "niche": "équipement du motard (casques, accessoires)",
+  "vendeur": "STREETMOTORBIKE, 166 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "tikimob.fr",
+  "garde": true,
+  "niche": "meubles de rangement (bibliothèques, dressings)",
+  "vendeur": "TIKIMOB, 680 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lamodeuse.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "mode et lingerie pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "fireless.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "services de sécurité incendie sur devis"
+ },
+ {
+  "domaine": "pixinvader.com",
+  "garde": true,
+  "niche": "bornes d'arcade (mono-produit)",
+  "vendeur": "Pixinvader, 5 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "aufilducoupon.com",
+  "garde": true,
+  "niche": "coupons de tissu et kits de couture",
+  "vendeur": "Au fil du coupon, 354 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lunii.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de conteuses audio pour enfant"
+ },
+ {
+  "domaine": "amevista.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand revendeur de lunettes de marques (Ray-Ban, Persol) dans plusieurs pays"
+ },
+ {
+  "domaine": "agatha.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de bijoux (gate HALAL)"
+ },
+ {
+  "domaine": "mon-gazon-synthetique.com",
+  "garde": true,
+  "niche": "gazon synthétique et accessoires de pose",
+  "vendeur": "AG'CO SAS, 1 056 produits",
+  "raison": "vend un objet d'une seule famille"
+ }
+]

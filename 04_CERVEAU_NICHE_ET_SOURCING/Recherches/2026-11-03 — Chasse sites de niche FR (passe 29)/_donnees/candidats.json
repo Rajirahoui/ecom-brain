@@ -1,0 +1,697 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ordumonde.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02772547418456064001/creative/CR00728269704275165185?region=FR",
+   "debut": "2023-05-11",
+   "fin": "2026-11-02",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR02772547418456064001",
+   "nom": "OR DU MONDE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "londonstore.it",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12352565920298696705/creative/CR09931680382405574657?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR12352565920298696705",
+   "nom": "London Store S.r.l."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 968,
+   "titres": [
+    "asics us5 gel quantum kinetic moss bamboo scarpe uomo multic",
+    "asics us5 gel quantum light indigo peacoat scarpe uomo multi",
+    "guess originals go kit carpenter pant go laurie tan wash pan",
+    "guess originals go pleated denim tennis skirt dark wash gonn",
+    "guess originals go david cargo pant sandy shore pantaloni uo",
+    "guess originals go kit bootcut pant go aged white wash panta",
+    "vagabond blanca cinnamon cow leather scarpe profilo basso do",
+    "steve madden gameplan black stivaletti stringati profilo all",
+    "steve madden foremost tan croco stivaletti donna marroni bei",
+    "happy socks argyle sock calzini multicolore multicolor acces",
+    "steve madden city soul org sil scarpe stringate profilo bass",
+    "dickies oc dickies tweed shirt black check camicia uomo nera"
+   ]
+  }
+ },
+ {
+  "domaine": "callmewine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14214557311107596289/creative/CR16590847370342694913?region=FR",
+   "debut": "2023-10-23",
+   "fin": "2026-11-01",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR14214557311107596289",
+   "nom": "CALLMEWINE S.R.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ginandger.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14339073566979391489/creative/CR04380207415979671553?region=FR",
+   "debut": "2023-04-09",
+   "fin": "2026-11-01",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR14339073566979391489",
+   "nom": "GINANDGER"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 325,
+   "titres": [
+    "collier justine quartz rose",
+    "collier justine labradorite",
+    "collier justine pierre de lune",
+    "collier abby amazonite",
+    "collier abby pierre de soleil",
+    "boucles doreilles manon amazonite",
+    "boucles manonpierredesoleil",
+    "boucles doreilles prisca turquoise",
+    "bracelet camille",
+    "bracelet abby amazonite",
+    "bracelet abby pierre de lune orangee",
+    "bracelet paola turquoise"
+   ]
+  }
+ },
+ {
+  "domaine": "streetmotorbike.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05829895183461777409/creative/CR02286925671139639297?region=FR",
+   "debut": "2023-04-06",
+   "fin": "2026-11-01",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05829895183461777409",
+   "nom": "STREETMOTORBIKE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 166,
+   "titres": [
+    "equipement motard",
+    "accessoire moto",
+    "pieces entretien moto",
+    "casque moto",
+    "casque integral",
+    "casque modulable",
+    "casque replica",
+    "casque jet",
+    "visieres accessoires casques",
+    "blouson moto veste moto",
+    "blouson veste cuir moto",
+    "blouson veste textile moto"
+   ]
+  }
+ },
+ {
+  "domaine": "tikimob.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13117925304284741633/creative/CR10309032395101175809?region=FR",
+   "debut": "2024-04-10",
+   "fin": "2026-10-27",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR13117925304284741633",
+   "nom": "TIKIMOB"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 680,
+   "titres": [
+    "nos coloris accessoires",
+    "bibliotheque contemporaine coloris melamine chene bardolino ",
+    "bibliotha¨que contemporaine coloris melamine chene bardolino",
+    "dressing sans porte coloris melamine chene bardolino naturel",
+    "bibliotheque contemporaine coloris melamine rouge cerise dim",
+    "bibliotheque contemporaine coloris melamine chene halifax na",
+    "buffet commode coloris melamine chene bardolino naturel dime",
+    "bibliotheque etagere coloris melamine bleu outremer dimensio",
+    "dressing sans porte coloris melamine chene bardolino naturel",
+    "bibliotheque etagere coloris melamine chene bardolino nature",
+    "bibliotheque etagere coloris melamine chene bardolino nature",
+    "bibliotheque etagere coloris melamine chene bardolino nature"
+   ]
+  }
+ },
+ {
+  "domaine": "lamodeuse.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15979826734195277825/creative/CR07445426481649418241?region=FR",
+   "debut": "2023-06-27",
+   "fin": "2026-11-01",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR15979826734195277825",
+   "nom": "La Modeuse"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1308,
+   "titres": [
+    "nouveaux produits",
+    "plan site",
+    "sac cabas noir contour et anses en chaine",
+    "sac cabas moyen anses en chaines",
+    "sac en bandouliere matelasse",
+    "echarpe duveteuse franges",
+    "cycliste gainant taille haute",
+    "shorty sculptant action minceur",
+    "culotte gainante taille haute",
+    "maillot de bain avec tulle",
+    "maillot de bain fleuri taille haute",
+    "coques adhesives bonnets"
+   ]
+  }
+ },
+ {
+  "domaine": "fireless.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03106761157587763201/creative/CR09829507164882862081?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR03106761157587763201",
+   "nom": "FIRELESS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 26,
+   "titres": [
+    "devis en ligne",
+    "extinction automatique",
+    "devis de fourniture et pose de blocs declairage de securite",
+    "devis extincteur",
+    "centrale incendie",
+    "porte coupe feu",
+    "engagement qualite",
+    "devis de plans devacuation conformes la norme ms",
+    "devis de maintenance annuel avec une visite an",
+    "la barriere pietonne",
+    "devis de fourniture et pose dun systeme dalarme incendie de ",
+    "devis de fourniture et pose dun systeme dalarme incendie de "
+   ]
+  }
+ },
+ {
+  "domaine": "pixinvader.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08992646977829208065/creative/CR08165814233741656065?region=FR",
+   "debut": "2023-09-13",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR08992646977829208065",
+   "nom": "Pixinvader"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 5,
+   "titres": [
+    "borne classic lcd",
+    "bartop xl joueurs",
+    "bartop xl joueur",
+    "mini borne pi kit prete jouer",
+    "pi kit la mini borne assembler"
+   ]
+  }
+ },
+ {
+  "domaine": "aufilducoupon.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06353606590544740353/creative/CR11030031853615579137?region=FR",
+   "debut": "2023-07-10",
+   "fin": "2026-11-01",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR06353606590544740353",
+   "nom": "Au fil du coupon"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 354,
+   "titres": [
+    "coupons tissu poly coton journal",
+    "offre duo kit couture tuto debutant tablier porte bouteilles",
+    "patron de couture noel burda",
+    "kit couture paniere enduit doublee coton et ses lingettes de",
+    "panneau tissu coton enfant petit faon",
+    "tissu coton uni vert sapin",
+    "tissu coton motif poule",
+    "tissu imprime vin grand cru par 50cm",
+    "tissu imprime shopping par 50cm",
+    "tissu coton cretonne legumes du potager aubergine par 50cm",
+    "coffret couture fleuri edition speciale fete des meres",
+    "patron couture burda style manteau pour chien"
+   ]
+  }
+ },
+ {
+  "domaine": "lunii.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11645188577628782593/creative/CR05937840733951098881?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR11645188577628782593",
+   "nom": "LUNII SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 569,
+   "titres": [
+    "les aventuriers des royaumes zoe et leo",
+    "les histoires de suzanne et gaston volume",
+    "dans espace",
+    "est merveilleux",
+    "oh les pirates",
+    "joyeux noel",
+    "dino dino",
+    "suzanne et gaston fetent paques",
+    "le cirque des animaux",
+    "bienvenue au poney club",
+    "le royaume arc en ciel",
+    "citrouilles sorcieres et cie"
+   ]
+  }
+ },
+ {
+  "domaine": "amevista.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15401921292332433409/creative/CR16246150182977142785?region=FR",
+   "debut": "2024-10-22",
+   "fin": "2026-11-02",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR15401921292332433409",
+   "nom": "Amevista s.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1246,
+   "titres": [
+    "ray ban rb3183 rb3183",
+    "ray ban rb2140 wayfarer",
+    "ray ban rb4455 zuri",
+    "ray ban rb4456 zaya",
+    "ray ban rb4420",
+    "ray ban rb4340 wayfarer",
+    "ray ban rb2198 bill",
+    "ray ban rb4441d",
+    "persol 0po3292s",
+    "marc jacobs marc j5g ir",
+    "versace ve4361 gb1",
+    "gucci gg1579s"
+   ]
+  }
+ },
+ {
+  "domaine": "agatha.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11612873106254725121/creative/CR05776916366728626177?region=FR",
+   "debut": "2025-03-10",
+   "fin": "2026-11-02",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR11612873106254725121",
+   "nom": "Agatha, SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 107,
+   "titres": [
+    "lookbooks nouveautes",
+    "bijoux fins",
+    "piercings accessoires",
+    "back in stock",
+    "boucles oreilles",
+    "boucles oreilles puces",
+    "creoles unite",
+    "boucles oreilles pendantes",
+    "boucles oreilles clips",
+    "boucles oreilles fantaisies",
+    "boucles oreilles dormeuses",
+    "boucles oreilles cercle"
+   ]
+  }
+ },
+ {
+  "domaine": "mon-gazon-synthetique.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11309226477569966081/creative/CR07699047994150092801?region=FR",
+   "debut": "2025-09-30",
+   "fin": "2026-11-02",
+   "aff_min": 3000000,
+   "aff_max": 3500000,
+   "annonceur": "AR11309226477569966081",
+   "nom": "AG'CO SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1056,
+   "titres": [
+    "pot de colle gazon synthetique de kg pour jonction ou collag",
+    "bande pre encollee gazon synthetique",
+    "mp bande de jonction pre encollee 20m pour gazon synthetique",
+    "bande encollage gazon synthetique",
+    "tube de colle gazon synthetique",
+    "boite de clous de 5kg 140x55 boite pour 50m",
+    "boite de clous 140x55 pour 10m2 de gazon",
+    "nettoyant anti bacterien gazon synthetique",
+    "bande double face 10ml",
+    "pack de hooks pour geotextile",
+    "rouleau de geotextile indechirable 150grs",
+    "spirit nice 35mm gazon synthetique"
+   ]
+  }
+ }
+]

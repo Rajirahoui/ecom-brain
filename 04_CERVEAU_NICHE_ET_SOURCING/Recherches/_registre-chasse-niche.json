@@ -304647,6 +304647,579 @@
    "rendu": null,
    "passe": null,
    "reponse": null
+  },
+  "ordumonde.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02772547418456064001/creative/CR00728269704275165185?region=FR",
+    "debut": "2023-05-11",
+    "fin": "2026-11-02",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "AR02772547418456064001",
+    "nom": "OR DU MONDE"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "joaillerie (bagues et bijoux, gate HALAL)",
+    "passe": 29
+   }
+  },
+  "londonstore.it": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12352565920298696705/creative/CR09931680382405574657?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR12352565920298696705",
+    "nom": "London Store S.r.l."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 968,
+    "titres": [
+     "asics us5 gel quantum kinetic moss bamboo scarpe uomo multic",
+     "asics us5 gel quantum light indigo peacoat scarpe uomo multi",
+     "guess originals go kit carpenter pant go laurie tan wash pan",
+     "guess originals go pleated denim tennis skirt dark wash gonn",
+     "guess originals go david cargo pant sandy shore pantaloni uo",
+     "guess originals go kit bootcut pant go aged white wash panta",
+     "vagabond blanca cinnamon cow leather scarpe profilo basso do",
+     "steve madden gameplan black stivaletti stringati profilo all",
+     "steve madden foremost tan croco stivaletti donna marroni bei",
+     "happy socks argyle sock calzini multicolore multicolor acces",
+     "steve madden city soul org sil scarpe stringate profilo bass",
+     "dickies oc dickies tweed shirt black check camicia uomo nera"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "magasin de mode de toutes marques",
+    "passe": 29
+   }
+  },
+  "callmewine.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14214557311107596289/creative/CR16590847370342694913?region=FR",
+    "debut": "2023-10-23",
+    "fin": "2026-11-01",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "AR14214557311107596289",
+    "nom": "CALLMEWINE S.R.L."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "vin (alcool, gate HALAL)",
+    "passe": 29
+   }
+  },
+  "ginandger.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR14339073566979391489/creative/CR04380207415979671553?region=FR",
+    "debut": "2023-04-09",
+    "fin": "2026-11-01",
+    "aff_min": 90000,
+    "aff_max": 100000,
+    "annonceur": "AR14339073566979391489",
+    "nom": "GINANDGER"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 325,
+    "titres": [
+     "collier justine quartz rose",
+     "collier justine labradorite",
+     "collier justine pierre de lune",
+     "collier abby amazonite",
+     "collier abby pierre de soleil",
+     "boucles doreilles manon amazonite",
+     "boucles manonpierredesoleil",
+     "boucles doreilles prisca turquoise",
+     "bracelet camille",
+     "bracelet abby amazonite",
+     "bracelet abby pierre de lune orangee",
+     "bracelet paola turquoise"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "bijoux pour femme (gate HALAL)",
+    "passe": 29
+   }
+  },
+  "streetmotorbike.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05829895183461777409/creative/CR02286925671139639297?region=FR",
+    "debut": "2023-04-06",
+    "fin": "2026-11-01",
+    "aff_min": 90000,
+    "aff_max": 100000,
+    "annonceur": "AR05829895183461777409",
+    "nom": "STREETMOTORBIKE"
+   },
+   "rendu": "2026-11-03",
+   "passe": 29,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 166,
+    "titres": [
+     "equipement motard",
+     "accessoire moto",
+     "pieces entretien moto",
+     "casque moto",
+     "casque integral",
+     "casque modulable",
+     "casque replica",
+     "casque jet",
+     "visieres accessoires casques",
+     "blouson moto veste moto",
+     "blouson veste cuir moto",
+     "blouson veste textile moto"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 29
+   }
+  },
+  "tikimob.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13117925304284741633/creative/CR10309032395101175809?region=FR",
+    "debut": "2024-04-10",
+    "fin": "2026-10-27",
+    "aff_min": 45000,
+    "aff_max": 50000,
+    "annonceur": "AR13117925304284741633",
+    "nom": "TIKIMOB"
+   },
+   "rendu": "2026-11-03",
+   "passe": 29,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 680,
+    "titres": [
+     "nos coloris accessoires",
+     "bibliotheque contemporaine coloris melamine chene bardolino ",
+     "bibliotha¨que contemporaine coloris melamine chene bardolino",
+     "dressing sans porte coloris melamine chene bardolino naturel",
+     "bibliotheque contemporaine coloris melamine rouge cerise dim",
+     "bibliotheque contemporaine coloris melamine chene halifax na",
+     "buffet commode coloris melamine chene bardolino naturel dime",
+     "bibliotheque etagere coloris melamine bleu outremer dimensio",
+     "dressing sans porte coloris melamine chene bardolino naturel",
+     "bibliotheque etagere coloris melamine chene bardolino nature",
+     "bibliotheque etagere coloris melamine chene bardolino nature",
+     "bibliotheque etagere coloris melamine chene bardolino nature"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 29
+   }
+  },
+  "lamodeuse.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15979826734195277825/creative/CR07445426481649418241?region=FR",
+    "debut": "2023-06-27",
+    "fin": "2026-11-01",
+    "aff_min": 225000,
+    "aff_max": 250000,
+    "annonceur": "AR15979826734195277825",
+    "nom": "La Modeuse"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1308,
+    "titres": [
+     "nouveaux produits",
+     "plan site",
+     "sac cabas noir contour et anses en chaine",
+     "sac cabas moyen anses en chaines",
+     "sac en bandouliere matelasse",
+     "echarpe duveteuse franges",
+     "cycliste gainant taille haute",
+     "shorty sculptant action minceur",
+     "culotte gainante taille haute",
+     "maillot de bain avec tulle",
+     "maillot de bain fleuri taille haute",
+     "coques adhesives bonnets"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "mode et lingerie pour femme (gate HALAL)",
+    "passe": 29
+   }
+  },
+  "fireless.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03106761157587763201/creative/CR09829507164882862081?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "AR03106761157587763201",
+    "nom": "FIRELESS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 26,
+    "titres": [
+     "devis en ligne",
+     "extinction automatique",
+     "devis de fourniture et pose de blocs declairage de securite",
+     "devis extincteur",
+     "centrale incendie",
+     "porte coupe feu",
+     "engagement qualite",
+     "devis de plans devacuation conformes la norme ms",
+     "devis de maintenance annuel avec une visite an",
+     "la barriere pietonne",
+     "devis de fourniture et pose dun systeme dalarme incendie de ",
+     "devis de fourniture et pose dun systeme dalarme incendie de "
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "services de sécurité incendie sur devis",
+    "passe": 29
+   }
+  },
+  "pixinvader.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08992646977829208065/creative/CR08165814233741656065?region=FR",
+    "debut": "2023-09-13",
+    "fin": "2026-11-01",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR08992646977829208065",
+    "nom": "Pixinvader"
+   },
+   "rendu": "2026-11-03",
+   "passe": 29,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 5,
+    "titres": [
+     "borne classic lcd",
+     "bartop xl joueurs",
+     "bartop xl joueur",
+     "mini borne pi kit prete jouer",
+     "pi kit la mini borne assembler"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 29
+   }
+  },
+  "aufilducoupon.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06353606590544740353/creative/CR11030031853615579137?region=FR",
+    "debut": "2023-07-10",
+    "fin": "2026-11-01",
+    "aff_min": 40000,
+    "aff_max": 45000,
+    "annonceur": "AR06353606590544740353",
+    "nom": "Au fil du coupon"
+   },
+   "rendu": "2026-11-03",
+   "passe": 29,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 354,
+    "titres": [
+     "coupons tissu poly coton journal",
+     "offre duo kit couture tuto debutant tablier porte bouteilles",
+     "patron de couture noel burda",
+     "kit couture paniere enduit doublee coton et ses lingettes de",
+     "panneau tissu coton enfant petit faon",
+     "tissu coton uni vert sapin",
+     "tissu coton motif poule",
+     "tissu imprime vin grand cru par 50cm",
+     "tissu imprime shopping par 50cm",
+     "tissu coton cretonne legumes du potager aubergine par 50cm",
+     "coffret couture fleuri edition speciale fete des meres",
+     "patron couture burda style manteau pour chien"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 29
+   }
+  },
+  "lunii.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11645188577628782593/creative/CR05937840733951098881?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "AR11645188577628782593",
+    "nom": "LUNII SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 569,
+    "titres": [
+     "les aventuriers des royaumes zoe et leo",
+     "les histoires de suzanne et gaston volume",
+     "dans espace",
+     "est merveilleux",
+     "oh les pirates",
+     "joyeux noel",
+     "dino dino",
+     "suzanne et gaston fetent paques",
+     "le cirque des animaux",
+     "bienvenue au poney club",
+     "le royaume arc en ciel",
+     "citrouilles sorcieres et cie"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "marque connue de conteuses audio pour enfant",
+    "passe": 29
+   }
+  },
+  "amevista.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15401921292332433409/creative/CR16246150182977142785?region=FR",
+    "debut": "2024-10-22",
+    "fin": "2026-11-02",
+    "aff_min": 200000,
+    "aff_max": 225000,
+    "annonceur": "AR15401921292332433409",
+    "nom": "Amevista s.r.l."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1246,
+    "titres": [
+     "ray ban rb3183 rb3183",
+     "ray ban rb2140 wayfarer",
+     "ray ban rb4455 zuri",
+     "ray ban rb4456 zaya",
+     "ray ban rb4420",
+     "ray ban rb4340 wayfarer",
+     "ray ban rb2198 bill",
+     "ray ban rb4441d",
+     "persol 0po3292s",
+     "marc jacobs marc j5g ir",
+     "versace ve4361 gb1",
+     "gucci gg1579s"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "grand revendeur de lunettes de marques (Ray-Ban, Persol) dans plusieurs pays",
+    "passe": 29
+   }
+  },
+  "agatha.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11612873106254725121/creative/CR05776916366728626177?region=FR",
+    "debut": "2025-03-10",
+    "fin": "2026-11-02",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR11612873106254725121",
+    "nom": "Agatha, SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 107,
+    "titres": [
+     "lookbooks nouveautes",
+     "bijoux fins",
+     "piercings accessoires",
+     "back in stock",
+     "boucles oreilles",
+     "boucles oreilles puces",
+     "creoles unite",
+     "boucles oreilles pendantes",
+     "boucles oreilles clips",
+     "boucles oreilles fantaisies",
+     "boucles oreilles dormeuses",
+     "boucles oreilles cercle"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "marque connue de bijoux (gate HALAL)",
+    "passe": 29
+   }
+  },
+  "le-gazon-synthetique.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mon-gazon-synthetique.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11309226477569966081/creative/CR07699047994150092801?region=FR",
+    "debut": "2025-09-30",
+    "fin": "2026-11-02",
+    "aff_min": 3000000,
+    "aff_max": 3500000,
+    "annonceur": "AR11309226477569966081",
+    "nom": "AG'CO SAS"
+   },
+   "rendu": "2026-11-03",
+   "passe": 29,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1056,
+    "titres": [
+     "pot de colle gazon synthetique de kg pour jonction ou collag",
+     "bande pre encollee gazon synthetique",
+     "mp bande de jonction pre encollee 20m pour gazon synthetique",
+     "bande encollage gazon synthetique",
+     "tube de colle gazon synthetique",
+     "boite de clous de 5kg 140x55 boite pour 50m",
+     "boite de clous 140x55 pour 10m2 de gazon",
+     "nettoyant anti bacterien gazon synthetique",
+     "bande double face 10ml",
+     "pack de hooks pour geotextile",
+     "rouleau de geotextile indechirable 150grs",
+     "spirit nice 35mm gazon synthetique"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 29
+   }
+  },
+  "gazon-synthetique-premium.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "la-corde-a-linge.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "monsac-a-langer.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "un-sac-a-langer.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mon-sac-a-langer.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "ma-boite-a-musique.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
   }
  },
  "annonceurs": {
@@ -318633,6 +319206,302 @@
   "AR11739130473148841985": {
    "vu": "2026-11-03",
    "domaine": null
+  },
+  "AR02772547418456064001": {
+   "vu": "2026-11-03",
+   "domaine": "ordumonde.com"
+  },
+  "AR07960002149696405505": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12352565920298696705": {
+   "vu": "2026-11-03",
+   "domaine": "londonstore.it"
+  },
+  "AR08930905551638888449": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13269671223316447233": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11929251667272269825": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05339791139555770369": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02201781913046220801": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14214557311107596289": {
+   "vu": "2026-11-03",
+   "domaine": "callmewine.fr"
+  },
+  "AR13072405522894815233": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14339073566979391489": {
+   "vu": "2026-11-03",
+   "domaine": "ginandger.com"
+  },
+  "AR05829895183461777409": {
+   "vu": "2026-11-03",
+   "domaine": "streetmotorbike.com"
+  },
+  "AR09206632934394560513": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08450822800305815553": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05742083408863952897": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10440724098215575553": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15311235153821433857": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13117925304284741633": {
+   "vu": "2026-11-03",
+   "domaine": "tikimob.fr"
+  },
+  "AR17929383686306791425": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15979826734195277825": {
+   "vu": "2026-11-03",
+   "domaine": "lamodeuse.com"
+  },
+  "AR16641321001371566081": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02663677556644904961": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11670803041027620865": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08457945436630548481": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07219187533144391681": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16421367720324366337": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08814602544547364865": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11274616548767039489": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07862384655524167681": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01792199898825752577": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11816664081769693185": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04584436581238046721": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10866780662090694657": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03106761157587763201": {
+   "vu": "2026-11-03",
+   "domaine": "fireless.fr"
+  },
+  "AR12490953949873963009": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02939789459232653313": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01572758131203637249": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12643048122033897473": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05765112542468767745": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11049204209667801089": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08992646977829208065": {
+   "vu": "2026-11-03",
+   "domaine": "pixinvader.com"
+  },
+  "AR06328490446431453185": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02719870641003036673": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13807488007374110721": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05350959909951242241": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07534031553886683137": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06353606590544740353": {
+   "vu": "2026-11-03",
+   "domaine": "aufilducoupon.com"
+  },
+  "AR05023522151743881217": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05901389724467068929": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09183718493596418049": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR00856449532890710017": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12704616650020749313": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11645188577628782593": {
+   "vu": "2026-11-03",
+   "domaine": "lunii.com"
+  },
+  "AR00775569869868367873": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10650148009238593537": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16730675012826038273": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR00633587871789350913": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15401921292332433409": {
+   "vu": "2026-11-03",
+   "domaine": "amevista.com"
+  },
+  "AR07664024339737477121": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16310936483282288641": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02704572448531021825": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04809525887257018369": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11612873106254725121": {
+   "vu": "2026-11-03",
+   "domaine": "agatha.fr"
+  },
+  "AR09902782742926458881": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04529120735360188417": {
+   "vu": "2026-11-03",
+   "domaine": "lacasserolerie.com"
+  },
+  "AR15691999397774622721": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06092041604749590529": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16906036156699770881": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR18298665438273339393": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09515351043282567169": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR17951169787656667137": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06860913112342593537": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01853906930917965825": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01789071891323944961": {
+   "vu": "2026-11-03",
+   "domaine": null
   }
  },
  "mots": {
@@ -326004,7 +326873,279 @@
   "coffret-de-douilles": "2026-11-03",
   "cle-dynamometrique": "2026-11-03",
   "jeu-de-tournevis": "2026-11-03",
-  "pince-multiprise": "2026-11-03"
+  "pince-multiprise": "2026-11-03",
+  "lampe-frontale-rechargeable": "2026-11-03",
+  "lampe-torche-led": "2026-11-03",
+  "projecteur-de-chantier": "2026-11-03",
+  "baladeuse-led": "2026-11-03",
+  "lampe-detecteur-de-mouvement": "2026-11-03",
+  "eclairage-de-placard": "2026-11-03",
+  "reglette-sous-meuble": "2026-11-03",
+  "spot-led-exterieur": "2026-11-03",
+  "borne-lumineuse": "2026-11-03",
+  "hublot-exterieur": "2026-11-03",
+  "applique-murale-exterieure": "2026-11-03",
+  "lanterne-murale": "2026-11-03",
+  "lampadaire-exterieur": "2026-11-03",
+  "boule-lumineuse-jardin": "2026-11-03",
+  "pot-lumineux": "2026-11-03",
+  "mobilier-lumineux": "2026-11-03",
+  "cube-lumineux": "2026-11-03",
+  "lampe-de-chevet-tactile": "2026-11-03",
+  "lampe-a-lave": "2026-11-03",
+  "lampe-veilleuse-lune": "2026-11-03",
+  "horloge-murale-design": "2026-11-03",
+  "horloge-murale-silencieuse": "2026-11-03",
+  "horloge-a-poser": "2026-11-03",
+  "horloge-gare": "2026-11-03",
+  "pendule-a-balancier": "2026-11-03",
+  "station-meteo-connectee": "2026-11-03",
+  "thermometre-hygrometre": "2026-11-03",
+  "detecteur-de-co2": "2026-11-03",
+  "detecteur-de-monoxyde": "2026-11-03",
+  "detecteur-de-fuite-d-eau": "2026-11-03",
+  "extincteur-maison": "2026-11-03",
+  "couverture-anti-feu": "2026-11-03",
+  "echelle-de-secours": "2026-11-03",
+  "coffre-fort-mural": "2026-11-03",
+  "coffre-fort-a-cle": "2026-11-03",
+  "armoire-a-cles": "2026-11-03",
+  "boite-a-cles-murale": "2026-11-03",
+  "cadenas-velo": "2026-11-03",
+  "chaine-antivol": "2026-11-03",
+  "bloque-volant": "2026-11-03",
+  "alarme-sans-fil": "2026-11-03",
+  "camera-ip-exterieure": "2026-11-03",
+  "camera-solaire": "2026-11-03",
+  "sonnette-sans-fil": "2026-11-03",
+  "interphone-video": "2026-11-03",
+  "judas-electronique": "2026-11-03",
+  "serrure-biometrique": "2026-11-03",
+  "poignee-connectee": "2026-11-03",
+  "volet-roulant-solaire": "2026-11-03",
+  "store-banne": "2026-11-03",
+  "store-exterieur": "2026-11-03",
+  "voile-d-ombrage-rectangulaire": "2026-11-03",
+  "pergola-alu": "2026-11-03",
+  "pergola-en-bois": "2026-11-03",
+  "tonnelle-de-jardin": "2026-11-03",
+  "abri-de-terrasse": "2026-11-03",
+  "paravent-exterieur": "2026-11-03",
+  "claustra-bois": "2026-11-03",
+  "claustra-composite": "2026-11-03",
+  "panneau-occultant": "2026-11-03",
+  "brise-vue-bambou": "2026-11-03",
+  "canisse-pvc": "2026-11-03",
+  "haie-artificielle": "2026-11-03",
+  "gazon-synthetique": "2026-11-03",
+  "dalle-clipsable": "2026-11-03",
+  "caillebotis-bois": "2026-11-03",
+  "bordure-acier": "2026-11-03",
+  "pas-japonais": "2026-11-03",
+  "galets-decoratifs": "2026-11-03",
+  "ecorces-de-pin": "2026-11-03",
+  "toile-hors-sol": "2026-11-03",
+  "bache-de-sol": "2026-11-03",
+  "piquet-de-tente": "2026-11-03",
+  "corde-a-linge": "2026-11-03",
+  "sechoir-parapluie": "2026-11-03",
+  "etendoir-mural": "2026-11-03",
+  "etendoir-sur-pied": "2026-11-03",
+  "panier-a-linge-pliable": "2026-11-03",
+  "housse-de-protection-meuble": "2026-11-03",
+  "couverture-de-demenagement": "2026-11-03",
+  "diable-escalier": "2026-11-03",
+  "chariot-pliant": "2026-11-03",
+  "sangle-de-demenagement": "2026-11-03",
+  "monte-meuble": "2026-11-03",
+  "marchepied-pliant": "2026-11-03",
+  "echelle-a-plateforme": "2026-11-03",
+  "treteau-pliant": "2026-11-03",
+  "etabli-mobile": "2026-11-03",
+  "scie-a-onglet-radiale": "2026-11-03",
+  "rabot-electrique": "2026-11-03",
+  "lime-electrique": "2026-11-03",
+  "outil-multifonction": "2026-11-03",
+  "aspirateur-d-atelier": "2026-11-03",
+  "compresseur-silencieux": "2026-11-03",
+  "cloueur-pneumatique": "2026-11-03",
+  "agrafeuse-murale": "2026-11-03",
+  "pistolet-a-peinture": "2026-11-03",
+  "rouleau-de-peinture": "2026-11-03",
+  "bache-de-protection-peinture": "2026-11-03",
+  "ruban-de-masquage": "2026-11-03",
+  "mastic-acrylique": "2026-11-03",
+  "colle-de-montage": "2026-11-03",
+  "cheville-placo": "2026-11-03",
+  "vis-a-bois": "2026-11-03",
+  "boulonnerie-inox": "2026-11-03",
+  "charniere-invisible": "2026-11-03",
+  "coulisse-tiroir": "2026-11-03",
+  "poignee-de-meuble": "2026-11-03",
+  "bouton-de-meuble": "2026-11-03",
+  "pied-de-meuble": "2026-11-03",
+  "roulette-de-meuble": "2026-11-03",
+  "equerre-de-fixation": "2026-11-03",
+  "support-etagere": "2026-11-03",
+  "cremaillere-murale": "2026-11-03",
+  "housse-de-couette-enfant": "2026-11-03",
+  "parure-de-lit-enfant": "2026-11-03",
+  "drap-housse-bebe": "2026-11-03",
+  "tour-de-lit-bebe": "2026-11-03",
+  "matelas-a-langer": "2026-11-03",
+  "table-a-langer-murale": "2026-11-03",
+  "commode-a-langer": "2026-11-03",
+  "etagere-murale-enfant": "2026-11-03",
+  "coffre-a-jouets-bois": "2026-11-03",
+  "bac-de-rangement-jouets": "2026-11-03",
+  "tapis-de-chambre-enfant": "2026-11-03",
+  "lampe-veilleuse-bebe": "2026-11-03",
+  "mobile-bebe-bois": "2026-11-03",
+  "arche-d-eveil": "2026-11-03",
+  "portique-d-eveil": "2026-11-03",
+  "jouet-d-eveil": "2026-11-03",
+  "cube-d-activite": "2026-11-03",
+  "table-d-activite": "2026-11-03",
+  "chaise-haute-evolutive": "2026-11-03",
+  "rehausseur-de-chaise": "2026-11-03",
+  "balancelle-bebe": "2026-11-03",
+  "berceau-cododo": "2026-11-03",
+  "poussette-trio": "2026-11-03",
+  "siege-auto-isofix": "2026-11-03",
+  "nacelle-bebe": "2026-11-03",
+  "sac-a-langer": "2026-11-03",
+  "porte-bebe-physiologique": "2026-11-03",
+  "ombrelle-poussette": "2026-11-03",
+  "protection-pluie-poussette": "2026-11-03",
+  "barriere-de-lit": "2026-11-03",
+  "barriere-escalier": "2026-11-03",
+  "bloque-porte": "2026-11-03",
+  "cache-prise": "2026-11-03",
+  "coin-de-table": "2026-11-03",
+  "thermometre-de-bain": "2026-11-03",
+  "baignoire-pliable": "2026-11-03",
+  "transat-de-bain": "2026-11-03",
+  "anneau-de-bain": "2026-11-03",
+  "cape-de-bain-bebe": "2026-11-03",
+  "mouche-bebe": "2026-11-03",
+  "babyphone-video": "2026-11-03",
+  "humidificateur-bebe": "2026-11-03",
+  "boite-a-musique": "2026-11-03",
+  "peluche-musicale": "2026-11-03",
+  "coussin-prenom": "2026-11-03",
+  "lettre-decorative": "2026-11-03",
+  "prenom-en-bois": "2026-11-03",
+  "cadre-de-naissance": "2026-11-03",
+  "empreinte-bebe": "2026-11-03",
+  "moulage-bebe": "2026-11-03",
+  "tirelire-personnalisee": "2026-11-03",
+  "coffret-naissance-garcon": "2026-11-03",
+  "album-de-naissance": "2026-11-03",
+  "livre-personnalise-enfant": "2026-11-03",
+  "jeu-de-memoire": "2026-11-03",
+  "jeu-de-loto": "2026-11-03",
+  "jeu-de-peche": "2026-11-03",
+  "jeu-d-equilibre": "2026-11-03",
+  "jeu-d-adresse": "2026-11-03",
+  "jeu-de-billes": "2026-11-03",
+  "circuit-de-billes": "2026-11-03",
+  "garage-en-bois": "2026-11-03",
+  "ferme-en-bois": "2026-11-03",
+  "chateau-fort-jouet": "2026-11-03",
+  "figurine-animaux": "2026-11-03",
+  "dinosaure-jouet": "2026-11-03",
+  "camion-de-pompier-jouet": "2026-11-03",
+  "tracteur-a-pedales": "2026-11-03",
+  "voiture-a-pedales": "2026-11-03",
+  "quad-enfant": "2026-11-03",
+  "moto-electrique-enfant": "2026-11-03",
+  "voiture-electrique-enfant": "2026-11-03",
+  "kart-a-pedales": "2026-11-03",
+  "patinette-trois-roues": "2026-11-03",
+  "siege-velo-avant": "2026-11-03",
+  "remorque-velo-enfant": "2026-11-03",
+  "housse-voiture-exterieure": "2026-11-03",
+  "bache-voiture-anti-grele": "2026-11-03",
+  "tapis-voiture-sur-mesure": "2026-11-03",
+  "couvre-volant": "2026-11-03",
+  "pommeau-de-vitesse": "2026-11-03",
+  "siege-baquet": "2026-11-03",
+  "harnais-auto": "2026-11-03",
+  "volant-sport": "2026-11-03",
+  "jante-tole": "2026-11-03",
+  "cache-moyeu": "2026-11-03",
+  "plaque-d-immatriculation": "2026-11-03",
+  "porte-plaque": "2026-11-03",
+  "deflecteur-de-vent": "2026-11-03",
+  "pare-buffle": "2026-11-03",
+  "marchepied-4x4": "2026-11-03",
+  "treuil-electrique": "2026-11-03",
+  "sangle-de-remorquage": "2026-11-03",
+  "cric-bouteille": "2026-11-03",
+  "chandelles-de-garage": "2026-11-03",
+  "rampe-de-garage": "2026-11-03",
+  "lampe-de-garage": "2026-11-03",
+  "servante-de-garage": "2026-11-03",
+  "nettoyeur-vapeur-voiture": "2026-11-03",
+  "polisseuse-voiture": "2026-11-03",
+  "kit-renovation-phares": "2026-11-03",
+  "film-teinte-vitre": "2026-11-03",
+  "film-covering": "2026-11-03",
+  "wrapping-voiture": "2026-11-03",
+  "sticker-voiture": "2026-11-03",
+  "autocollant-moto": "2026-11-03",
+  "bulle-moto": "2026-11-03",
+  "retroviseur-moto": "2026-11-03",
+  "poignees-chauffantes": "2026-11-03",
+  "selle-moto": "2026-11-03",
+  "sacoche-de-reservoir": "2026-11-03",
+  "sacoche-cavaliere": "2026-11-03",
+  "valise-moto": "2026-11-03",
+  "support-gps-moto": "2026-11-03",
+  "gants-moto-hiver": "2026-11-03",
+  "veste-moto-homme": "2026-11-03",
+  "pantalon-moto": "2026-11-03",
+  "bottes-moto": "2026-11-03",
+  "casque-modulable": "2026-11-03",
+  "casque-jet": "2026-11-03",
+  "cagoule-moto": "2026-11-03",
+  "housse-scooter": "2026-11-03",
+  "tablier-scooter": "2026-11-03",
+  "top-case-scooter": "2026-11-03",
+  "antivol-u": "2026-11-03",
+  "alarme-moto": "2026-11-03",
+  "chargeur-moto": "2026-11-03",
+  "batterie-moto": "2026-11-03",
+  "bidon-d-huile": "2026-11-03",
+  "jerrican-carburant": "2026-11-03",
+  "pompe-a-carburant": "2026-11-03",
+  "cuve-gasoil": "2026-11-03",
+  "compteur-gasoil": "2026-11-03",
+  "aspirateur-souffleur": "2026-11-03",
+  "souffleur-thermique": "2026-11-03",
+  "tronconneuse-electrique": "2026-11-03",
+  "tronconneuse-a-batterie": "2026-11-03",
+  "taille-haie-thermique": "2026-11-03",
+  "coupe-bordure-batterie": "2026-11-03",
+  "tondeuse-a-batterie": "2026-11-03",
+  "tondeuse-autoportee": "2026-11-03",
+  "tracteur-tondeuse": "2026-11-03",
+  "remorque-tracteur-tondeuse": "2026-11-03",
+  "scarificateur-electrique": "2026-11-03",
+  "aerateur-gazon": "2026-11-03",
+  "rouleau-a-gazon": "2026-11-03",
+  "epandeur-engrais": "2026-11-03",
+  "semoir-gazon": "2026-11-03",
+  "pulverisateur-a-dos": "2026-11-03",
+  "desherbeur-electrique": "2026-11-03",
+  "balai-desherbeur": "2026-11-03",
+  "brosse-a-joints": "2026-11-03",
+  "nettoyeur-terrasse": "2026-11-03",
+  "balai-de-cantonnier": "2026-11-03",
+  "pelle-a-neige": "2026-11-03",
+  "souffleuse-a-neige": "2026-11-03",
+  "grattoir-a-glace": "2026-11-03",
+  "chaine-a-neige-textile": "2026-11-03"
  },
  "fichiers_base": [
   0,
@@ -328123,10 +329264,110 @@
   2113,
   2114,
   2115,
-  2116
+  2116,
+  2117,
+  2118,
+  2119,
+  2120,
+  2121,
+  2122,
+  2123,
+  2124,
+  2125,
+  2126,
+  2127,
+  2128,
+  2129,
+  2130,
+  2131,
+  2132,
+  2133,
+  2134,
+  2135,
+  2136,
+  2137,
+  2138,
+  2139,
+  2140,
+  2141,
+  2142,
+  2143,
+  2144,
+  2145,
+  2146,
+  2147,
+  2148,
+  2149,
+  2150,
+  2151,
+  2152,
+  2153,
+  2154,
+  2155,
+  2156,
+  2157,
+  2158,
+  2159,
+  2160,
+  2161,
+  2162,
+  2163,
+  2164,
+  2165,
+  2166,
+  2167,
+  2168,
+  2169,
+  2170,
+  2171,
+  2172,
+  2173,
+  2174,
+  2175,
+  2176,
+  2177,
+  2178,
+  2179,
+  2180,
+  2181,
+  2182,
+  2183,
+  2184,
+  2185,
+  2186,
+  2187,
+  2188,
+  2189,
+  2190,
+  2191,
+  2192,
+  2193,
+  2194,
+  2195,
+  2196,
+  2197,
+  2198,
+  2199,
+  2200,
+  2201,
+  2202,
+  2203,
+  2204,
+  2205,
+  2206,
+  2207,
+  2208,
+  2209,
+  2210,
+  2211,
+  2212,
+  2213,
+  2214,
+  2215,
+  2216
  ],
  "niches_exclues": [],
- "derniere_passe": 28,
+ "derniere_passe": 29,
  "a_controler": [],
  "tri": {
   "muziparquet.com": "gardé",
@@ -382190,7 +383431,37 @@
   "abris-box-chevaux.be": "gardé",
   "filet-a-foin.fr": "gardé",
   "ma-serre-en-verre.shop": "gardé",
-  "cache-pot.fr": "gardé"
+  "cache-pot.fr": "gardé",
+  "reparation-store-banne-lyon.fr": "écarté",
+  "le-gazon-synthetique.com": "gardé",
+  "mon-gazon-synthetique.com": "gardé",
+  "gazon-synthetique-premium.fr": "gardé",
+  "la-corde-a-linge.com": "gardé",
+  "monte-meubles.ch": "écarté",
+  "cm-monte-meuble.fr": "écarté",
+  "nice-monte-meubles.fr": "écarté",
+  "monte-meuble-lyon.com": "écarté",
+  "monte-meuble-suisse.ch": "écarté",
+  "monier-monte-meuble.fr": "écarté",
+  "alsace-monte-meubles.fr": "écarté",
+  "adequat-monte-meuble.fr": "écarté",
+  "illico-monte-meubles.fr": "écarté",
+  "hop-up-monte-meubles.fr": "écarté",
+  "monte-meuble-bordeaux.fr": "écarté",
+  "lbfrance-monte-meuble.fr": "écarté",
+  "capital-monte-meuble.com": "écarté",
+  "monte-meuble-grenoble.com": "écarté",
+  "katapult-monte-meubles.com": "écarté",
+  "location-monte-meubles.com": "écarté",
+  "vg-location-monte-meuble.fr": "écarté",
+  "monte-meubles-express-59.fr": "écarté",
+  "location-monte-meuble-idf.fr": "écarté",
+  "location-monte-meubles-montpellier.fr": "écarté",
+  "monsac-a-langer.fr": "gardé",
+  "un-sac-a-langer.com": "gardé",
+  "mon-sac-a-langer.com": "gardé",
+  "boite-a-musique.ch": "écarté",
+  "ma-boite-a-musique.fr": "gardé"
  },
  "base_lue": {},
  "plans": {}
