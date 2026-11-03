@@ -1,0 +1,674 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "grosseron.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15076847930801389569/creative/CR12877201664473300993?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 80000,
+   "aff_max": 90000,
+   "annonceur": "AR15076847930801389569",
+   "nom": "GROSSERON SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "GROSSERON – Matériel de laboratoire – Equipement consommables et réactifs",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "cassyshoes.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14095399885931020289/creative/CR01745468678960316417?region=FR",
+   "debut": "2024-10-08",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR14095399885931020289",
+   "nom": "CASSY"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 249,
+   "titres": [
+    "carte cadeau",
+    "kallie bottes hautes noires talon aiguille et bout pointu",
+    "taylor bottes talon et bout pointu style cowboy",
+    "chaussettes initial brodee cream",
+    "grace bottes noires talon bloc et bout pointu",
+    "alyssa bottes santiags talon et bout pointu en suedine beige",
+    "april bottes santiags beiges motifs brodes style cowboy",
+    "sweat oversized cassy design studio chocolat",
+    "sweat oversized cassy design studio creme",
+    "short sweat cassy design studio chocolat",
+    "short sweat cassy design studio creme",
+    "sweat oversized cassy design studio bonbon"
+   ]
+  }
+ },
+ {
+  "domaine": "usuals.be",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07132739668361084929/creative/CR11560831949601767425?region=FR",
+   "debut": "2024-01-03",
+   "fin": "2026-11-02",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR07132739668361084929",
+   "nom": "Usuals"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 404,
+   "titres": [
+    "viola eetkamerstoel beige",
+    "mila eetkamerstoel zwart velvet",
+    "viola eetkamerstoel zwart",
+    "amsterdam barkruk zwart",
+    "amsterdam barkruk cognac",
+    "jesper eetkamerstoel beige or velvet",
+    "jesper eetkamerstoel off white or velvet",
+    "mobiele airco dlt4a",
+    "julia eetkamerstoel koper",
+    "elise eetkamerstoel beige velvet",
+    "jesper eetkamerstoel zwart or velvet",
+    "nova eetkamerstoel beige weave"
+   ]
+  }
+ },
+ {
+  "domaine": "thebohosociety.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14182982498253799425/creative/CR12339743613264068609?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR14182982498253799425",
+   "nom": "THE BOHO SOCIETY"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1599,
+   "titres": [
+    "bracelet twist twist cuff",
+    "bague open open ring",
+    "shanti collier or carats diamant gold necklace 18k rose cut ",
+    "boucles oreille lara lara earrings",
+    "super bordeaux bag super burgundy by paris",
+    "bague mora mora ring",
+    "bracelet gourmette boyish boyish bracelet",
+    "bracelet ginkgo ginkgo bangle",
+    "boucles oreilles bow bow earrings",
+    "collier ginkgo ginkgo necklace",
+    "sasha bague calcédoine sasha ring",
+    "bague vila vila ring"
+   ]
+  }
+ },
+ {
+  "domaine": "personello.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05976636589420314625/creative/CR14598643248407773185?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR05976636589420314625",
+   "nom": "Personello GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Personello Fotogeschenke: Personalisierte Geschenke selber machen",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "maisondeladetection.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08856477513610690561/creative/CR17686513902877147137?region=FR",
+   "debut": "2023-03-29",
+   "fin": "2026-11-02",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR08856477513610690561",
+   "nom": "MAISON DE LA DETECTION"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 690,
+   "titres": [
+    "blocs piles xp",
+    "casque sans fil xp ws1",
+    "chargeur batteries xp",
+    "housse de protection boitier xp",
+    "repose bras",
+    "kit de serrage xp",
+    "garrett ace",
+    "polo xp",
+    "casquette xp",
+    "disque garrett cm ace",
+    "extracteur garrett plastique",
+    "protege disque cm gti"
+   ]
+  }
+ },
+ {
+  "domaine": "maeshillscollection.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13848133791157059585/creative/CR15665327857024892929?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR13848133791157059585",
+   "nom": "Maes & Hills Collection"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1137,
+   "titres": [
+    "laptop bags",
+    "backpack eol",
+    "inch laptop bags",
+    "ladies briefcase",
+    "briefcase for men",
+    "italian leather bags",
+    "spanish leather bags",
+    "shoulder bag",
+    "bum bag",
+    "handmade bags",
+    "clutch bag",
+    "cross body bag"
+   ]
+  }
+ },
+ {
+  "domaine": "altag.nl",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13565277037567934465/creative/CR15711491230674190337?region=FR",
+   "debut": "2023-07-09",
+   "fin": "2026-11-02",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR13565277037567934465",
+   "nom": "Altag B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 189,
+   "titres": [
+    "shop",
+    "boutique",
+    "tienda",
+    "negozio",
+    "bevestigingsmateriaal kemp",
+    "mounting material kemp",
+    "materiel de montage kemp",
+    "montagematerial kemp",
+    "material de montaje kemp",
+    "materiale di montaggio kemp",
+    "monteringsmateriale kemp",
+    "material mocujacy kemp"
+   ]
+  }
+ },
+ {
+  "domaine": "mekanika.io",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15095610959290433537/creative/CR08913816289084964865?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR15095610959290433537",
+   "nom": "Mekanika SRL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 42,
+   "titres": [
+    "screen printing",
+    "project library",
+    "cnc autumn deals",
+    "privacy policy",
+    "become reseller",
+    "get started cnc milling",
+    "regeneration the beach attitude",
+    "studio lemercier",
+    "financing options",
+    "get started screen printing",
+    "ice cube",
+    "vulcan alpha"
+   ]
+  }
+ },
+ {
+  "domaine": "boozyshop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10623537027527737345/creative/CR00683383207223099393?region=FR",
+   "debut": "2024-01-02",
+   "fin": "2026-11-02",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR10623537027527737345",
+   "nom": "Boozyshop BV"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 968,
+   "titres": [
+    "matcha premium",
+    "duck pump lip plumper clairement epice",
+    "aloes apaisant apres le soleil",
+    "gel de pulverisation spf avec bronzer",
+    "bronzing spray lhuile seche",
+    "lotion spf avec bronzer",
+    "madagascar centella propio cica intensive ampoule",
+    "madagascar centella propio cica enrich cream",
+    "madagascar centella porimiser ampoule frais",
+    "madagascar centella hyalu cica fit de soleil silky stick spf",
+    "clip de crocodile en plastique recycle 3pc blush",
+    "madagascar centella pormizer la creme de gel leger"
+   ]
+  }
+ },
+ {
+  "domaine": "boutique-resine-epoxy.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12664495367643987969/creative/CR16541560936993914881?region=FR",
+   "debut": "2023-07-12",
+   "fin": "2026-11-02",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR12664495367643987969",
+   "nom": "SICOMIN"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 241,
+   "titres": [
+    "meilleures ventes",
+    "plan site",
+    "sicomin chat",
+    "resine epoxy sr durcisseur standard sd",
+    "resine epoxy sr durcisseur lent sd",
+    "resine epoxy sr white durcisseur rapide sd black",
+    "resine epoxy pb durcisseur sd",
+    "resine epoxy sr ca durcisseur lent sd",
+    "sb ck",
+    "gobelets gradues ml",
+    "robinet flo king pour fut de",
+    "robinet pour jerrican de"
+   ]
+  }
+ },
+ {
+  "domaine": "drone-fpv-racer.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15876575376802054145/creative/CR10407832688906993665?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-03",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR15876575376802054145",
+   "nom": "DFR"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 3197,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "comparaison de produits",
+    "xt60 male charger cable 4mm banana plug",
+    "m3 nylon hex spacers malefemale 10pces",
+    "8s lipo battery voltage tester low voltage buzzer alarm",
+    "capacity controller cellmeter fpv",
+    "imax b6 v2 acdc dual power charger",
+    "angled rp sma adapter",
+    "sma angled adapter",
+    "m3 nylon screws 8mm 10pces",
+    "m3x20mm hex standoff femalefemale 10pces"
+   ]
+  }
+ },
+ {
+  "domaine": "lave-mains.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08717833564114124801/creative/CR12567460245267283969?region=FR",
+   "debut": "2026-01-19",
+   "fin": "2026-11-02",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR08717833564114124801",
+   "nom": "ATLANTIC BAIN ETS MORISSEAU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 186,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "plan site",
+    "lave mains mikro",
+    "lave mains mikro couleur",
+    "lave mains mikro court gauche",
+    "lave mains mikro court droit",
+    "lave mains mikro long droit",
+    "lave mains mikro long gauche",
+    "lave mains mikro court couleur",
+    "lave mains mikro long couleur",
+    "lave mains mikro bois massif"
+   ]
+  }
+ }
+]

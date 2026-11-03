@@ -1,0 +1,93 @@
+[
+ {
+  "domaine": "grosseron.com",
+  "garde": true,
+  "niche": "matériel et consommables de laboratoire",
+  "vendeur": "GROSSERON SAS, fournisseur pour professionnels (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "cassyshoes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bottes et chaussures pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "usuals.be",
+  "garde": true,
+  "niche": "chaises de salle à manger et tabourets de bar",
+  "vendeur": "Usuals, boutique Shopify belge de 404 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "thebohosociety.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "bijoux pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "personello.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant de cadeaux photo personnalisés (Allemagne)"
+ },
+ {
+  "domaine": "maisondeladetection.com",
+  "garde": true,
+  "niche": "détecteurs de métaux et accessoires",
+  "vendeur": "MAISON DE LA DETECTION, boutique Shopify de 690 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "maeshillscollection.com",
+  "garde": true,
+  "niche": "sacs en cuir (porte-documents, sacs pour ordinateur)",
+  "vendeur": "Maes & Hills Collection, 1 137 produits ; la partie femme se laisse de côté",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "altag.nl",
+  "garde": true,
+  "niche": "matériel de montage et de fixation (Kemp)",
+  "vendeur": "Altag B.V., société néerlandaise, 189 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mekanika.io",
+  "garde": true,
+  "niche": "fraiseuses CNC en kit",
+  "vendeur": "Mekanika SRL, société belge, 42 pages",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "boozyshop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "boutique-resine-epoxy.fr",
+  "garde": true,
+  "niche": "résines époxy",
+  "vendeur": "SICOMIN, fabricant, 241 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "drone-fpv-racer.com",
+  "garde": true,
+  "niche": "drones FPV et pièces",
+  "vendeur": "DFR, 3 197 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lave-mains.fr",
+  "garde": true,
+  "niche": "lave-mains",
+  "vendeur": "ATLANTIC BAIN ETS MORISSEAU, 186 produits",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
