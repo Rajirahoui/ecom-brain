@@ -38,6 +38,9 @@ CHEMIN_PDF = "/guide-7-premiers-jours-e397518fac9b08f7"
 LIEN_PDF = "https://calinuage.com" + CHEMIN_PDF
 LIEN_PAGE = "https://calinuage.com/pages/guide-7-premiers-jours"
 CONTACT = "contact@calinuage.com"
+# Le bon de 5 euros, cree le 03/11. Code volontairement illisible : un « MERCI5 » se tape
+# au hasard, et le bon est reserve a celles qui ont commande.
+CODE_BON = "MERCI5-TSW8X52A"
 
 DEBUT = "{% comment %} CALINUAGE guide debut : pose par ebook/diffusion.py {% endcomment %}"
 FIN = "{% comment %} CALINUAGE guide fin {% endcomment %}"
@@ -98,6 +101,7 @@ def bloc_email(gabarit):
                 </tr>
               </table>
               <p style="margin-top: 20px;">Ce lien est le vôtre, gardez-le : le guide n'est pas en téléchargement sur le site.</p>
+              <p style="margin-top: 20px;">Et votre bon de 5 €, à saisir au panier sur votre prochaine commande : <strong>{CODE_BON}</strong></p>
             </td>
           </tr>
         </table>

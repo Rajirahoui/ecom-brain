@@ -297,25 +297,46 @@ def test_formule_trio_ne_promet_que_ce_que_la_remise_applique():
     assert "s.tags contains 'format:perso'" in rang, "un 2e brodé partirait sans prénom"
 
 
-def test_la_carte_du_guide_ne_s_affiche_que_la_ou_le_guide_part():
-    """03/11 : le guide part avec les peluches seulement, comme les deux blocs d'e-mail. La carte
-    pointe une page qui doit exister, et son image doit être dans le thème."""
-    carte = (THEME / "snippets/cl-guide-offert.liquid").read_text()
-    assert "produit.type contains 'Peluche'" in carte, "même périmètre que les blocs d'e-mail"
-    assert "/pages/guide-7-premiers-jours" in carte
-    nom = re.search(r"'([^']+\.png)' \| asset_url", carte).group(1)
+def test_la_bande_des_cadeaux_ne_s_affiche_que_la_ou_les_cadeaux_partent():
+    """03/11 : guide et bon partent avec les peluches seulement, comme les deux blocs d'e-mail.
+    La tuile du guide pointe une page qui doit exister, et son image doit être dans le thème."""
+    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    assert "produit.type contains 'Peluche'" in bande, "même périmètre que les blocs d'e-mail"
+    assert "/pages/guide-7-premiers-jours" in bande
+    nom = re.search(r"'([^']+\.png)' \| asset_url", bande).group(1)
     assert (THEME / "assets" / nom).exists(), nom
     produit = (THEME / "sections/cl-produit.liquid").read_text()
-    assert "render 'cl-guide-offert'" in produit, "la carte doit être rendue par la fiche"
-    assert ">Offert<" in carte and "#2A6E52" in carte, "la pastille verte « Offert » (Raji, 03/11)"
+    assert "render 'cl-cadeaux-inclus'" in produit, "la bande doit être rendue par la fiche"
+    assert "cl-guide-offert" not in produit, "la bande remplace la carte, elle ne s'y ajoute pas"
+    assert bande.count(">Offert<") == 3 and "#2A6E52" in bande, "trois pastilles vertes"
 
 
-def test_la_carte_du_guide_ne_promet_rien_sur_le_colis():
+def test_la_bande_ne_barre_que_de_vrais_montants():
+    """Un barré n'existe que s'il est un prix pratiqué. Le guide n'a jamais été vendu, la livraison
+    est offerte à tout le monde : seul le bon porte sa valeur."""
+    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
+    assert client.count("<s>") == 1, "un seul montant barré, celui du bon"
+    assert "5,00 €" in client
+    for invente in ("de cadeaux offerts", "Valeur", "valeur :", "14,90"):
+        assert invente not in client, invente
+
+
+def test_la_bande_ne_promet_rien_sur_le_colis():
     """Zéro commande reçue : rien ne s'affirme sur ce que contient le carton (design du 01/11)."""
-    carte = (THEME / "snippets/cl-guide-offert.liquid").read_text()
-    client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", carte, flags=re.S)
-    for interdit in ("dans le colis", "dans votre colis", "glissé", "imprimé", "€"):
+    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
+    for interdit in ("dans le colis", "dans votre colis", "glissé", "imprimé"):
         assert interdit not in client, interdit
+
+
+def test_le_delai_de_livraison_vient_du_reglage():
+    """Un délai écrit en dur sur la fiche finit par contredire le réglage de boutique."""
+    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    assert "settings.delai_livraison" in bande
+    client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
+    # « 7 premiers jours » est un titre, pas un délai : on cherche un nombre collé au mot.
+    assert re.search(r"\d+\s*(à\s*\d+\s*)?jours?\b", client.replace("7 premiers jours", "")) is None
 
 
 if __name__ == "__main__":

@@ -134,7 +134,7 @@
       <span style="{{ reas_item }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement<small style="{{ reas_sous }}">sécurisé</small></span>
     </div>
 
-    {% render 'cl-guide-offert', produit: product %}
+    {% render 'cl-cadeaux-inclus', produit: product %}
 
     {%- if collections['coffret-naissance'].products_count > 0 and product.type != 'Coffret' -%}
     <a href="{{ section.settings.coffret_lien | default: '/collections/coffret-naissance' }}" class="card" style="background: #CFE3F2; padding: 18px 20px; display: flex; gap: 16px; align-items: center">
