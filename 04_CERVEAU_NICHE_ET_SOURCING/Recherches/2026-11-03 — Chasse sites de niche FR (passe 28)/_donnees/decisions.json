@@ -1,0 +1,86 @@
+[
+ {
+  "domaine": "burdis.fr",
+  "garde": true,
+  "niche": "cages et matériel pour volailles",
+  "vendeur": "BURDIS, 524 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "miaustore.com",
+  "garde": true,
+  "niche": "fontaines à eau pour chats",
+  "vendeur": "Miaustore S.L., société espagnole, 42 pages",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "firn.fr",
+  "garde": true,
+  "niche": "matériel de rééducation (kinésithérapie)",
+  "vendeur": "FIRN, depuis 1958, 1 795 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "hylton.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de baskets de toutes marques (Converse, Vans)"
+ },
+ {
+  "domaine": "websilor.com",
+  "garde": true,
+  "niche": "équipement de travail en hauteur et câbles (harnais, descendeurs)",
+  "vendeur": "Websilor, 2 842 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "shikeratine.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "soins capillaires à la kératine (gate HALAL)"
+ },
+ {
+  "domaine": "fleurancenature.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "compléments alimentaires et cosmétiques (pas un objet)"
+ },
+ {
+  "domaine": "papiertigre.fr",
+  "garde": true,
+  "niche": "papeterie (marque propre)",
+  "vendeur": "Papier Tigre (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "onedirect.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant de téléphonie présent dans plusieurs pays"
+ },
+ {
+  "domaine": "serax.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque de design de plusieurs familles (meubles, vaisselle)"
+ },
+ {
+  "domaine": "chiensetchatsnaturellement.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "animalerie de soins et d'alimentation"
+ },
+ {
+  "domaine": "stockpadel.com",
+  "garde": true,
+  "niche": "matériel de padel",
+  "vendeur": "STOCK PADEL S.L., société espagnole, boutique Shopify de 951 produits ; la partie femme se laisse de côté",
+  "raison": "vend un objet d'une seule famille"
+ }
+]

@@ -1,0 +1,644 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "burdis.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10995569757586980865/creative/CR11898822957851475969?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR10995569757586980865",
+   "nom": "BURDIS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 524,
+   "titres": [
+    "page introuvable",
+    "meilleures ventes",
+    "nouveaux produits",
+    "plan site",
+    "commande rapide",
+    "cage volaille pliante mondial carfed",
+    "cage transport volaille super carfed portes",
+    "cage de transport volaille super carfed portes",
+    "cage transport dinde maxi carfed",
+    "cage transport caille mini carfed",
+    "cage volaille",
+    "caisse volaille ff blanche"
+   ]
+  }
+ },
+ {
+  "domaine": "miaustore.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08833648559841607681/creative/CR11917020150169075713?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR08833648559841607681",
+   "nom": "Miaustore S.L"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 42,
+   "titres": [
+    "meine katze geht zum nachbarn",
+    "warum trinkbrunnen fuer katzen aus keramik besser als plasti",
+    "die vorteile des miaustore katzen trinkbrunnens",
+    "fotograf faengt die mystische schoehnheit von maine coon kat",
+    "warum hauskatzen einen trinkbrunnen brauchen",
+    "die gruende probleme von geringer wasseraufnahme bei katze",
+    "meine katze trinkt aus der dusche",
+    "meine katze trinkt aus dem klo fliessendes wasser durch trin",
+    "meine katze hat papier gefressen",
+    "meine katze wirft nicht warum und was kann ich tun",
+    "meine katze geht oft auf die toilette",
+    "meine katze geht auf toilette aber es kommt nichts"
+   ]
+  }
+ },
+ {
+  "domaine": "firn.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11610093128542846977/creative/CR03931163843538976769?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR11610093128542846977",
+   "nom": "FIRN"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1795,
+   "titres": [
+    "meilleures ventes",
+    "my sales",
+    "affiliate products",
+    "my friends",
+    "how to refer friends",
+    "loyalty program",
+    "affiliate dashboard",
+    "reward history",
+    "affiliate withdraw",
+    "convert into vouchers",
+    "register program",
+    "steranios desinfectant cubi"
+   ]
+  }
+ },
+ {
+  "domaine": "hylton.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08412289281439039489/creative/CR03840460954655522817?region=FR",
+   "debut": "2024-01-04",
+   "fin": "2026-11-02",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR08412289281439039489",
+   "nom": "HYLTON"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1642,
+   "titres": [
+    "allstarhi converse all star hi",
+    "allstarox converse all star ox",
+    "semellelatex semelle latex",
+    "semelleduke semelle duke",
+    "classicslip onu veyebww black",
+    "allstarhi m9621c",
+    "sk8 hi vd5ib8c bkbk",
+    "authenticu vee3blk",
+    "sk8 hiplatfrm va3tkn6bt",
+    "1460smooth black",
+    "1461wvirginia blk",
+    "oldskool vd3hy28"
+   ]
+  }
+ },
+ {
+  "domaine": "websilor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08931556496882270209/creative/CR13480588803705929729?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-11-01",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR08931556496882270209",
+   "nom": "Websilor"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2842,
+   "titres": [
+    "architecture par cable",
+    "harnais de securite",
+    "descendeur bloqueur assureurs",
+    "longes sangles amarrages",
+    "casques de protection",
+    "accessoires architecture cable",
+    "accessoires sertir",
+    "montage manuel",
+    "gamme hydraulique",
+    "maillons de jonction connecteurs",
+    "anneaux de levage",
+    "serre cable"
+   ]
+  }
+ },
+ {
+  "domaine": "shikeratine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14253049151611731969/creative/CR17062224394765467649?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR14253049151611731969",
+   "nom": "Shi Keratine"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 259,
+   "titres": [
+    "honey therapy",
+    "sleeker plus oil therapy",
+    "sleeker plus oil therapy violet",
+    "mango therapy",
+    "salvatore blue gold",
+    "lissage au tanin salvatore tanino",
+    "prime bio tanix",
+    "honey therapy 100ml",
+    "salvatore tanino therapy 2x100ml",
+    "duo mango et honey therapy 100ml",
+    "mango therapy 100ml",
+    "mini kit sleeker plus oil therapy 150ml"
+   ]
+  }
+ },
+ {
+  "domaine": "fleurancenature.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13658718526448336897/creative/CR18101671626461413377?region=FR",
+   "debut": "2023-05-03",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR13658718526448336897",
+   "nom": "FLEURANCE NATURE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "papiertigre.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02105439629023903745/creative/CR02202098245977505793?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02105439629023903745",
+   "nom": "Papier Tigre"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Papier Tigre : des articles de papeterie qui sortent de l’ordinaire",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "onedirect.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06551592385183219713/creative/CR15853807067971190785?region=FR",
+   "debut": "2023-08-11",
+   "fin": "2026-10-30",
+   "aff_min": 225000,
+   "aff_max": 250000,
+   "annonceur": "AR06551592385183219713",
+   "nom": "OneDirect Sas"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 443,
+   "titres": [
+    "aastra",
+    "aastra 5370ip",
+    "aastra 6730a",
+    "aastra 6731i",
+    "aastra 6863i",
+    "aastra 6865i",
+    "aastra 6867i",
+    "aastra 6869i",
+    "aetelex telephone atex gaz et poussieres",
+    "alcatel 4018ee ip touch reconditionne1",
+    "alcatel",
+    "telephone numerique alcatel reconditionne"
+   ]
+  }
+ },
+ {
+  "domaine": "serax.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11285461255290093569/creative/CR01964431385930235905?region=FR",
+   "debut": "2023-06-26",
+   "fin": "2026-11-01",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR11285461255290093569",
+   "nom": "Serax"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 728,
+   "titres": [
+    "chair beech cream ele",
+    "side table with led light oak stained black aura",
+    "side table with led light oak brown aura",
+    "side table with led light oak light brown aura",
+    "side table with led light beech black aura",
+    "side table with led light beech off white aura",
+    "side table oak stained black aura",
+    "side table oak stained brown aura",
+    "side table beech black aura",
+    "side table beech off white aura",
+    "side table beech creme aura",
+    "side table beech black male"
+   ]
+  }
+ },
+ {
+  "domaine": "chiensetchatsnaturellement.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13490814502362415105/creative/CR04976051733647065089?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR13490814502362415105",
+   "nom": "Chiens et chats naturellement"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 894,
+   "titres": [
+    "alimentation et friandises",
+    "peau et poil",
+    "comportement et education",
+    "soin et hygiene",
+    "jouets et accessoires",
+    "boutique de noel",
+    "etat general",
+    "nettoyants et desinfectants",
+    "echantillon hydratation intense tous pelages tauro pro line",
+    "nouveaux produits",
+    "tummy tastic proflax",
+    "masque 3en1 special taches tauro pro line"
+   ]
+  }
+ },
+ {
+  "domaine": "stockpadel.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03405753553552146433/creative/CR08527332454363561985?region=FR",
+   "debut": "2023-04-10",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR03405753553552146433",
+   "nom": "STOCK PADEL S.L."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 951,
+   "titres": [
+    "nox ml10 pro cup silver",
+    "paddle coach airbox attack",
+    "wilson pro staff lt",
+    "zapatillas nox at10 luxury blancas",
+    "adidas gamecourt core black",
+    "pantalon chandal mujer tour nox",
+    "top hoppo neba marino",
+    "paletero nox pro series azul",
+    "bote bullpadel premium pro",
+    "munequeras adidas lila",
+    "paletero nox at10 team grey",
+    "munequera nox negra"
+   ]
+  }
+ }
+]
