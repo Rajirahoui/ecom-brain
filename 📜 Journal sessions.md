@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 28 livrée (6 sites), 4 choix de Raji, passe 29 lancée
+
+**Contexte.** Passe 28 sur 280 mots composés en français (articles islamiques, scolaire, jeux, impression 3D, électroménager, fitness, sports de combat, golf, camping, chasse, pêche, apiculture, poulailler, chevaux, serre et potager, bassin, sécurité au travail), lancée à 12:44. Raji a demandé les pages des passes 18 à 27 dans l'ordre (ouvertes à 12:5x dans son Chrome) et les relit.
+
+**Fait.**
+- Choix de Raji inscrits au registre à la pause du tri : luxdesigncarmats.com (tapis de voiture en cuir, passe 21), paragonfaucets.com (robinetterie, passe 22), la-lunch-box.com (lunch box, passe 25), mon-papier-peint-panoramique.com (papiers peints panoramiques, passe 27). Il trouve le papier peint intéressant (beaucoup de concurrents, tous en Shopping) ; prix relevés : 29,90 à 44,95 € le m², soit environ 225 à 450 € par mur. Liste de ses 35 niches validées (59 sites) donnée.
+- sac-cabine.com : son compte Google Ads (COFOUNDERS CORP LLP, Londres) ne fait de la publicité que pour sac-cabine.com, en France, Belgique et Suisse. Aucune autre boutique trouvée par ce compte.
+- Passe 28 : 12 domaines au tri, 11 gardés, aucun valide ; la base publique a apporté 12 candidats, 6 gardés (cages pour volailles, fontaines à eau pour chats, matériel de rééducation, travail en hauteur, papeterie, padel), 6 écartés. Commit 4bdcbeb. 1 289 sites rendus au total.
+
+**Prochaine étape.** Passe 29 lancée à 13:46 sur 272 mots composés en français (éclairage, horloges, sécurité, stores et pergolas, outillage, puériculture, jouets, auto et moto, outils de jardin, déneigement).
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 27 livrée (10 sites), passe 28 lancée
 
 **Contexte.** Passe 27 sur 293 mots composés en français (camping-car et bateau, remorques, animaux, bassin et jardin, arrosage, terrasse, serrurerie, déco murale, mobilier, luminaires, enfant et bébé, accessoires homme, voyage, high-tech, jeux, barbecue et cuisine), lancée à 11:48.
