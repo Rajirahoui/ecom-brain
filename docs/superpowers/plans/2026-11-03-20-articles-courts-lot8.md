@@ -45,10 +45,10 @@
 ### Task 1: Pré-vol des cibles de maillage (les deux stores)
 
 **Files:**
-- Create: `.superpowers/sdd/2026-11-03-lot8/verif-t1.py`
+- Create: `.superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t1.py`
 
 **Interfaces:**
-- Produces: `.superpowers/sdd/2026-11-03-lot8/cibles.json`, `{"chateliers": {"<collection>": ["<handle produit ACTIVE>", ...]}, "calinuage": {...}}`. Les tâches 4 et 5 y lisent le `produit_encart` et la `collection` de chaque fiche, au lieu de les inventer.
+- Produces: `.superpowers/sdd/2026-11-03-20-articles-courts-lot8/cibles.json`, `{"chateliers": {"<collection>": ["<handle produit ACTIVE>", ...]}, "calinuage": {...}}`. Les tâches 4 et 5 y lisent le `produit_encart` et la `collection` de chaque fiche, au lieu de les inventer.
 
 - [ ] **Step 1: Écrire le contrôle qui distingue « collection vide » de « API muette »**
 
@@ -62,7 +62,7 @@ def test_collection_vide_nest_pas_un_pass():
 
 - [ ] **Step 2: Lancer, vérifier l'échec**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t1.py`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t1.py`
 Expected: FAIL, `etat_collection` non défini.
 
 - [ ] **Step 3: Implémenter `etat_collection(handle) -> "ACTIVE" | "VIDE" | "ABSENTE"` dans `verif-t1.py`**
@@ -75,13 +75,13 @@ Chateliers : `arbres-a-chat`, `griffoirs`, `arbres-muraux`, `accessoires`, `piec
 
 - [ ] **Step 5: Lancer, vérifier le PASS et lire la sortie**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t1.py`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t1.py`
 Expected: PASS, et la sortie nomme l'état des 11 collections. Toute collection `VIDE` ou `ABSENTE` est **substituée dans la spec concernée** avant d'aller plus loin, et la substitution est notée en ruling.
 
 - [ ] **Step 6: Commit**
 
 ```bash
-git add .superpowers/sdd/2026-11-03-lot8/
+git add .superpowers/sdd/2026-11-03-20-articles-courts-lot8/
 git commit -m "feat(lot8): pre-vol des cibles de maillage, 11 collections"
 ```
 
@@ -91,7 +91,7 @@ git commit -m "feat(lot8): pre-vol des cibles de maillage, 11 collections"
 
 **Files:**
 - Create: `Niches/arbre-a-chat/_donnees/paa/paa-2026-11-03.json`, `Niches/doudou-peluche/_donnees/paa/paa-2026-11-03.json`
-- Create: `.superpowers/sdd/2026-11-03-lot8/verif-t2.py`
+- Create: `.superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t2.py`
 
 **Interfaces:**
 - Consumes: les requêtes principales des deux specs § 3.
@@ -115,7 +115,7 @@ def test_quatre_paa_minimum_par_requete():
 
 - [ ] **Step 2: Lancer, vérifier l'échec**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t2.py`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t2.py`
 Expected: FAIL, fichiers absents.
 
 - [ ] **Step 3: Récolter les PAA, Chrome visible, profil neuf**
@@ -128,13 +128,13 @@ Les questions entrent **verbatim**. Le choix n'est pas « les 4 premières » : 
 
 - [ ] **Step 5: Lancer, vérifier le PASS**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t2.py`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t2.py`
 Expected: PASS, 20 requêtes à 4 PAA minimum, zéro question partagée.
 
 - [ ] **Step 6: Commit**
 
 ```bash
-git add Niches/arbre-a-chat/_donnees/paa/ Niches/doudou-peluche/_donnees/paa/ .superpowers/sdd/2026-11-03-lot8/
+git add Niches/arbre-a-chat/_donnees/paa/ Niches/doudou-peluche/_donnees/paa/ .superpowers/sdd/2026-11-03-20-articles-courts-lot8/
 git commit -m "feat(lot8): PAA des 20 requetes, zero doublon inter-articles"
 ```
 
@@ -145,7 +145,7 @@ git commit -m "feat(lot8): PAA des 20 requetes, zero doublon inter-articles"
 **Files:**
 - Modify: `Niches/arbre-a-chat/build-theme/articles/images_urls.json`, `Niches/arbre-a-chat/build-theme/articles/unes.json`
 - Create: `Niches/doudou-peluche/build-theme/articles/une-<handle>.png` × 10
-- Create: `.superpowers/sdd/2026-11-03-lot8/verif-t3.py`
+- Create: `.superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t3.py`
 
 **Interfaces:**
 - Produces: clés `ch-l8-<sujet>` dans `images_urls.json` (sans extension dans la clé, `.webp` servi), et les 10 PNG Calinuage. Les tâches 4 et 5 posent `image` et `image_alt` / `alt` depuis `alts.json`.
@@ -164,7 +164,7 @@ def test_dix_alt_pour_dix_images():
 
 - [ ] **Step 2: Lancer, vérifier l'échec**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t3.py`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t3.py`
 Expected: FAIL, `CLES_L8` vide ou `alts.json` absent.
 
 - [ ] **Step 3: Sourcer, recadrer, téléverser**
@@ -177,13 +177,13 @@ Un `alt` qui décrit une intention plutôt que le fichier servi est une descript
 
 - [ ] **Step 5: Lancer, vérifier le PASS, puis relire le CDN**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t3.py`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t3.py`
 Expected: PASS. Puis `curl` d'une URL `ch-l8-*` téléversée et comparaison de taille avant/après, pour prouver que Files n'a pas servi une ancienne image.
 
 - [ ] **Step 6: Commit**
 
 ```bash
-git add Niches/arbre-a-chat/build-theme/articles/ Niches/doudou-peluche/build-theme/articles/ .superpowers/sdd/2026-11-03-lot8/
+git add Niches/arbre-a-chat/build-theme/articles/ Niches/doudou-peluche/build-theme/articles/ .superpowers/sdd/2026-11-03-20-articles-courts-lot8/
 git commit -m "feat(lot8): 20 images a la une, prefixe ch-l8 neuf"
 ```
 
@@ -292,7 +292,7 @@ git commit -m "feat(calinuage): 10 corps courts, sieste et cadeau"
 ### Task 8: Gates complets en ligne, les deux stores
 
 **Files:**
-- Create: `.superpowers/sdd/2026-11-03-lot8/verif-t8.py`
+- Create: `.superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t8.py`
 
 - [ ] **Step 1: Écrire le contrôle d'ordre de parution des liens internes**
 
@@ -305,7 +305,7 @@ def test_un_lien_de_guide_ne_vise_jamais_une_cible_plus_tardive():
 
 - [ ] **Step 2: Lancer, vérifier l'échec sur un lien volontairement inversé**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t8.py --negatif`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t8.py --negatif`
 Expected: FAIL annoncé, le contrôle attrape l'inversion.
 
 - [ ] **Step 3: Lancer les deux gates en ligne**
@@ -317,7 +317,7 @@ Expected: 10/10 côté Chateliers, zéro refus côté Calinuage, contrôles nég
 - [ ] **Step 4: Commit**
 
 ```bash
-git add .superpowers/sdd/2026-11-03-lot8/
+git add .superpowers/sdd/2026-11-03-20-articles-courts-lot8/
 git commit -m "test(lot8): ordre de parution des liens internes, gates verts"
 ```
 
@@ -326,7 +326,7 @@ git commit -m "test(lot8): ordre de parution des liens internes, gates verts"
 ### Task 9: Envoi programmé
 
 **Files:**
-- Create: `.superpowers/sdd/2026-11-03-lot8/verif-t9.py`
+- Create: `.superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t9.py`
 
 **Interfaces:**
 - Consumes: `lot8.json` et `manifeste.json`, pour la liste des 20 handles et leur date attendue.
@@ -349,18 +349,18 @@ Expected: la sortie dit **« programmé »**, pas « publié ». Si elle dit « 
 
 - [ ] **Step 3: Lancer le contrôle sur cet article**
 
-Run: `python3 .superpowers/sdd/2026-11-03-lot8/verif-t9.py --un sieste-bebe`
+Run: `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t9.py --un sieste-bebe`
 Expected: PASS, `isPublished` faux et date future.
 
 - [ ] **Step 4: Envoyer les 19 restants, puis contrôler les 20**
 
-Run: les deux envoyeurs, puis `python3 .superpowers/sdd/2026-11-03-lot8/verif-t9.py`
+Run: les deux envoyeurs, puis `python3 .superpowers/sdd/2026-11-03-20-articles-courts-lot8/verif-t9.py`
 Expected: 20/20 programmés, aucune date au passé.
 
 - [ ] **Step 5: Commit**
 
 ```bash
-git add .superpowers/sdd/2026-11-03-lot8/
+git add .superpowers/sdd/2026-11-03-20-articles-courts-lot8/
 git commit -m "feat(lot8): 20 articles programmes, 19 au 30/11"
 ```
 
