@@ -100,19 +100,6 @@
   ],
   "top": []
  },
- "arbre à chat occasion": {
-  "q": "arbre à chat occasion",
-  "paa": [
-   "Où puis-je acheter un arbre à chat pas cher ?",
-   "Quel est le meilleur arbre à chat pour un chat ?",
-   "Où puis-je trouver un arbre à chat pas cher chez Lidl ?",
-   "Quel est le prix d'un arbre à chat chez Leclerc ?",
-   "0.5",
-   "Où puis-je trouver un arbre à chat pas cher sur Action ?",
-   "Où puis-je trouver un arbre à chat pas cher chez Centrakor ?"
-  ],
-  "top": []
- },
  "meilleure litière chat appartement": {
   "q": "meilleure litière chat appartement",
   "paa": [
@@ -161,6 +148,27 @@
    "Est-ce qu'un arbre à chat est indispensable ?",
    "Quelle est la hauteur idéale d'un arbre à chat ?",
    "Comment choisir un bon arbre à chat ?"
+  ],
+  "top": []
+ },
+ "couper les griffes d'un chat": {
+  "q": "couper les griffes d'un chat",
+  "paa": [
+   "Est-il bon de couper les griffes d'un chat ?",
+   "Comment savoir si les griffes du chat sont trop longues ?",
+   "Quand commencer à couper les griffes d'un chat ?",
+   "Comment couper les griffes d'un chat qui ne se laisse pas faire ?",
+   "Quel est le meilleur truc pour couper les griffes d'un chat ?",
+   "Quelles sont les 5 choses à ne jamais faire à son chat ?",
+   "Quel prix pour faire couper les griffes d'un chat ?",
+   "À quelle fréquence faut-il couper les griffes d'un chat ?",
+   "Que se passe-t-il si je couper les griffes de mon chat trop court ?",
+   "Comment couper les griffes de son chat seul ?",
+   "Quel est le prix d'une coupe de griffes chez le vétérinaire ?",
+   "Où couper les griffes d'un chat ?",
+   "Comment immobiliser un chat pour couper les griffes ?",
+   "Que faire si mon chat refuse de couper ses griffes ?",
+   "Que faire si les griffes de mon chat sont trop longues ?"
   ],
   "top": []
  }
