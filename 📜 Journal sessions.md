@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : la base publique se relit ; passe 33 livrée (19 sites), passe 34 lancée
+
+**Contexte.** Passe 33 sur 300 composés courts et 300 fichiers de base (2617 à 2916), lancée à 17:37 : zéro candidat neuf.
+
+**Fait.**
+- Diagnostic : le lecteur fonctionne (le fichier 2700 a 37 787 lignes), mais à partir du fichier 2600 environ la base ne porte que des annonces vues pour la dernière fois en 2025 ; aucune ne passe la règle des 7 jours. La partie vivante va de 0 à 2599, déjà lue. Google refait la base chaque jour : relire les fichiers 50, 800, 1500 et 2300 a donné 2 à 4 annonceurs neufs chacun.
+- Correction (aucune collecte en cours, copie de sauvegarde du registre dans le scratchpad) : `fichiers_base` ne garde que 2600-4999, donc 0-2599 se relisent. Fiche méthode mise à jour (commit 80c022d).
+- Relance de la passe 33 sur 400 fichiers relus (0 à 399) : 221 annonceurs neufs, 36 candidats neufs, 19 gardés (coffrets de jeux en cuir, pièces d'électroménager, roues de vélo, LEGO, meubles d'enfant, tables de ping-pong en béton, gourdes, mobilité, pâtisserie, masques pour chevaux, carbone moto, LED, toilettage, Ducati, jouets traditionnels, fitness, bornes de recharge, stickers de cadre, spa), 17 écartés (marques connues, généralistes, mode femme, alimentaire, multi-pays). Commit a1cf362. 1 333 sites rendus au total.
+
+**Prochaine étape.** Passe 34 lancée à 22:18 sur les 410 derniers composés courts et 600 fichiers relus (400 à 999). Proposition à Raji toujours en attente : chercher par formes de noms de boutique.
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 32 livrée (4 sites), passe 33 lancée
 
 **Contexte.** Passe 32 sur 300 composés courts de deux mots (produit + matière, style ou public) et 200 fichiers de base, lancée à 16:31.
