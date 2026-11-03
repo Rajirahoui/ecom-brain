@@ -1,0 +1,254 @@
+[
+ {
+  "domaine": "dodo.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de literie"
+ },
+ {
+  "domaine": "hectorsaxeparis.com",
+  "garde": true,
+  "niche": "coffrets de jeux en cuir (échecs, morpion)",
+  "vendeur": "Hector Saxe, boutique Shopify de 73 produits ; le backgammon et les cartes se laissent de côté (gate HALAL)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "spareka.fr",
+  "garde": true,
+  "niche": "pièces détachées d'électroménager",
+  "vendeur": "Spareka SASU (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "legendwheels.com",
+  "garde": true,
+  "niche": "roues de vélo et pièces de roues",
+  "vendeur": "SARL LEGEND WHEELS, 195 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "elbenwald.it",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "produits dérivés de la culture pop de toutes sortes"
+ },
+ {
+  "domaine": "toypro.com",
+  "garde": true,
+  "niche": "pièces et sets LEGO",
+  "vendeur": "Toy Pro B.V., société néerlandaise",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "morgaella.com",
+  "garde": true,
+  "niche": "chambres de bébé et meubles d'enfant",
+  "vendeur": "Morgaella, 197 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "oris.ch",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de montres"
+ },
+ {
+  "domaine": "heblad.fr",
+  "garde": true,
+  "niche": "tables de ping-pong et de jeux en béton",
+  "vendeur": "HeBlad B.V., société néerlandaise, 595 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "gobilab.com",
+  "garde": true,
+  "niche": "gourdes personnalisables",
+  "vendeur": "Gobilab, boutique Shopify de 47 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "everdrop.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "produits ménagers de marque (consommables)"
+ },
+ {
+  "domaine": "mobio.be",
+  "garde": true,
+  "niche": "accessoires de mobilité (rollators, trottinettes)",
+  "vendeur": "Mobio, société belge, 660 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "massivmoebel24.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand e-commerçant allemand de meubles présent dans plusieurs pays"
+ },
+ {
+  "domaine": "cerfdellier.com",
+  "garde": true,
+  "niche": "matériel de pâtisserie",
+  "vendeur": "CERF DELLIER, 3 831 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "peragashop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste italien (jardin, animaux, salle de bain)"
+ },
+ {
+  "domaine": "michaelstewart.co.uk",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de vêtements de marques pour homme"
+ },
+ {
+  "domaine": "norev.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de voitures miniatures"
+ },
+ {
+  "domaine": "equidiva.com",
+  "garde": true,
+  "niche": "masques anti-mouches pour chevaux",
+  "vendeur": "Equidiva, boutique Shopify de 66 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "ffcarbon.com",
+  "garde": true,
+  "niche": "pièces en carbone pour moto",
+  "vendeur": "F&F Carbon GmbH, société allemande (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "greenice.com",
+  "garde": true,
+  "niche": "ampoules et éclairage LED",
+  "vendeur": "Green Ice, S.L., société espagnole, boutique Shopify de 970 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "baobabcollection.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de bougies parfumées de luxe"
+ },
+ {
+  "domaine": "wardow.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grand magasin de sacs et bagages de marques"
+ },
+ {
+  "domaine": "transgroom.com",
+  "garde": true,
+  "niche": "toilettage pour chien (supposé d'après le nom)",
+  "vendeur": "Transgroom (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "slashop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "catalogue mélangé (t-shirts, draps, couvertures)"
+ },
+ {
+  "domaine": "genialmotor.it",
+  "garde": true,
+  "niche": "accessoires pour motos Ducati",
+  "vendeur": "Genial Motor srl, société italienne, 2 009 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "bacanha.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "sirops (alimentaire)"
+ },
+ {
+  "domaine": "caats.co",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "nourriture pour chat (alimentaire)"
+ },
+ {
+  "domaine": "revedepan.com",
+  "garde": true,
+  "niche": "jouets traditionnels",
+  "vendeur": "REVE DE PAN, 942 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "sveltus.com",
+  "garde": true,
+  "niche": "accessoires de fitness",
+  "vendeur": "Sveltus, concepteur et fabricant (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "carplug.com",
+  "garde": true,
+  "niche": "bornes de recharge pour voiture électrique",
+  "vendeur": "Carplug, 246 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "minodusud.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "mode pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "merrachi.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "robes pour femme (gate HALAL)"
+ },
+ {
+  "domaine": "starsamstickers.com",
+  "garde": true,
+  "niche": "stickers pour cadres de vélo et de moto",
+  "vendeur": "STAR SAM S.L., société espagnole, 8 296 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "merimerieu.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue d'articles de fête"
+ },
+ {
+  "domaine": "mecatechnic.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grande surface de pièces auto, 17 094 produits"
+ },
+ {
+  "domaine": "boospa.net",
+  "garde": true,
+  "niche": "pièces et accessoires de spa",
+  "vendeur": "BOOSPA, 4 760 produits",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
