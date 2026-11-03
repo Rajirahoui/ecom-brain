@@ -16,6 +16,7 @@
         {%- for item in cart.items -%}
           {% render 'cl-panier-ligne', item: item, taille: 64 %}
         {%- endfor -%}
+        {% render 'cl-cadeaux-panier' %}
         {%- assign suggestion = settings.panier_suggestion -%}
         {%- if suggestion != blank and suggestion.available -%}
           {%- assign deja = cart.items | where: 'product_id', suggestion.id -%}

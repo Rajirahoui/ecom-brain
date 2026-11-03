@@ -311,6 +311,17 @@ def test_la_bande_des_cadeaux_ne_s_affiche_que_la_ou_les_cadeaux_partent():
     assert bande.count(">Offert<") == 3 and "#2A6E52" in bande, "trois pastilles vertes"
 
 
+def test_le_panier_rappelle_les_cadeaux_quand_il_contient_une_peluche():
+    """03/11 : la promesse de la fiche doit se retrouver au panier, au même périmètre, sans
+    répéter la livraison que les deux vues annoncent déjà dans leur bandeau bleu."""
+    rappel = (THEME / "snippets/cl-cadeaux-panier.liquid").read_text()
+    assert "item.product.type contains 'Peluche'" in rappel, "même périmètre que la bande"
+    client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", rappel, flags=re.S)
+    assert "Livraison offerte" not in client, "le bandeau bleu le dit déjà"
+    for ou in ("snippets/cl-tiroir-panier.liquid", "sections/cl-panier.liquid"):
+        assert "render 'cl-cadeaux-panier'" in (THEME / ou).read_text(), ou
+
+
 def test_la_bande_ne_barre_que_de_vrais_montants():
     """Un barré n'existe que s'il est un prix pratiqué. Le guide n'a jamais été vendu, la livraison
     est offerte à tout le monde : seul le bon porte sa valeur."""

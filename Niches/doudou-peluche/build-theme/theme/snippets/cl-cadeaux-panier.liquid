@@ -1,0 +1,32 @@
+{%- comment -%}
+  Rappel des cadeaux dans le panier, posé le 2026-11-03. Version courte de `cl-cadeaux-inclus` :
+  la fiche vend les trois cadeaux, le panier se contente de rappeler ceux qui partent par e-mail.
+
+  La livraison n'y figure pas : le tiroir et la page panier portent déjà leur bandeau bleu
+  « livraison offerte », une ligne de plus dirait deux fois la même chose.
+
+  Périmètre : au moins une ligne dont le type contient « Peluche », exactement celui de la bande
+  et des deux blocs d'e-mail. Un panier de langes seuls n'affiche rien.
+
+  Le tiroir est rendu par la Section Rendering API, donc ce bloc se recalcule à chaque ajout.
+{%- endcomment -%}
+{%- assign a_peluche = false -%}
+{%- for item in cart.items -%}
+  {%- if item.product.type contains 'Peluche' -%}
+    {%- assign a_peluche = true -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if a_peluche -%}
+  {%- capture coche -%}<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2A6E52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg>{%- endcapture -%}
+  {%- capture ligne -%}display: flex; gap: 8px; align-items: flex-start; font-size: 13px; line-height: 1.35{%- endcapture -%}
+  <div style="border: 1px solid #E3DDD2; background: #ffffff; border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+    <span style="display: flex; align-items: center; gap: 8px">
+      <span style="background: #2A6E52; color: #ffffff; font-size: 9.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px">Offert</span>
+      <strong style="font-size: 13.5px">Avec votre peluche</strong>
+    </span>
+    <span style="{{ ligne }}">{{ coche }}Le guide « Les 7 premiers jours », 12 pages</span>
+    <span style="{{ ligne }}">{{ coche }}Un bon de 5 € sur votre prochaine commande</span>
+    <span style="font-size: 11.5px; color: #6B7684; line-height: 1.4">Les deux vous sont envoyés par e-mail, avec votre commande.</span>
+  </div>
+{%- endif -%}
