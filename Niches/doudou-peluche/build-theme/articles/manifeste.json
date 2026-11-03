@@ -344,6 +344,186 @@
    "produit_encart": "doudou-plat-lapin-bouquet",
    "collection": "doudou-plat",
    "publier_le": "2026-11-11T08:00:00Z"
+  },
+  {
+   "handle": "sieste-bebe",
+   "titre": "La sieste de bébé : repères pour s'y retrouver",
+   "format": "court",
+   "tags": [
+    "repères",
+    "sieste",
+    "sommeil"
+   ],
+   "title_tag": "La sieste de bébé : repères et rythme du jour | Calinuage",
+   "description_tag": "Combien de siestes, à quelle heure, pendant combien de temps : chaque bébé a son rythme. Les repères qui aident, et le doudou pour se poser.",
+   "resume": "Nombre, heure, durée : chaque bébé a son rythme de sieste. Les repères qui aident à s'y retrouver, et la place du doudou au moment de se poser.",
+   "image": "une-sieste-bebe.png",
+   "alt": "Nouveau-né endormi sur le côté, un nœud rose dans les cheveux, sur un drap blanc",
+   "produit_encart": "doudou-plat-lapin-blanc-uni",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-19T08:00:00Z"
+  },
+  {
+   "handle": "comment-faire-dormir-bebe",
+   "titre": "Comment faire dormir bébé dans son lit",
+   "format": "court",
+   "tags": [
+    "coucher",
+    "endormissement",
+    "sommeil"
+   ],
+   "title_tag": "Comment faire dormir bébé dans son lit | Calinuage",
+   "description_tag": "Un coucher qui se répète, une chambre calme, un objet familier : les gestes simples qui aident bébé à s'endormir dans son lit, soir après soir.",
+   "resume": "Un coucher qui se répète, une chambre calme, un objet familier. Les gestes simples qui aident bébé à s'endormir dans son lit, soir après soir.",
+   "image": "une-comment-faire-dormir-bebe.png",
+   "alt": "Lit de bébé blanc à barreaux avec un plaid gris à éléphants roses accroché au bord, dans une chambre vert sauge",
+   "produit_encart": "doudou-oie-personnalise-creme",
+   "collection": "doudou",
+   "publier_le": "2026-11-20T08:00:00Z"
+  },
+  {
+   "handle": "sieste-bebe-3-mois",
+   "titre": "La sieste de bébé à 3 mois",
+   "format": "court",
+   "tags": [
+    "3 mois",
+    "nouveau-né",
+    "sieste"
+   ],
+   "title_tag": "La sieste de bébé à 3 mois : ce que l'on observe | Calinuage",
+   "description_tag": "À trois mois, les siestes sont encore courtes et peu régulières. Ce que les parents observent, pourquoi c'est fréquent, et comment l'accompagner.",
+   "resume": "À trois mois, les siestes sont souvent courtes et peu régulières. Ce que les parents observent, et comment accompagner ces journées sans les cadrer.",
+   "image": "une-sieste-bebe-3-mois.png",
+   "alt": "Gros plan d'un nourrisson endormi, la joue sur un drap clair, enveloppé dans un tissu à petites étoiles",
+   "produit_encart": "doudou-plat-lapin-petites-fleurs",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-21T08:00:00Z"
+  },
+  {
+   "handle": "sieste-bebe-1-an",
+   "titre": "La sieste de bébé à 1 an",
+   "format": "court",
+   "tags": [
+    "1 an",
+    "rythme",
+    "sieste"
+   ],
+   "title_tag": "La sieste de bébé à 1 an : rythme et rituel | Calinuage",
+   "description_tag": "Autour d'un an, la journée prend forme et la sieste aussi. Ce que les parents constatent, un rituel simple, et la peluche qui rassure avant de dormir.",
+   "resume": "Autour d'un an, la journée prend forme et la sieste aussi. Ce que les parents constatent, et un petit rituel avant de dormir avec sa peluche.",
+   "image": "une-sieste-bebe-1-an.png",
+   "alt": "Lit de bébé blanc à barreaux garni d'un plaid brun et d'un coussin orangé, posé contre un mur gris",
+   "produit_encart": "peluche-lapin-allongee-35-cm",
+   "collection": "peluche-lapin",
+   "publier_le": "2026-11-22T08:00:00Z"
+  },
+  {
+   "handle": "sieste-bebe-9-mois",
+   "titre": "La sieste de bébé à 9 mois",
+   "format": "court",
+   "tags": [
+    "9 mois",
+    "sieste",
+    "éveil"
+   ],
+   "title_tag": "La sieste de bébé à 9 mois : ce qui change | Calinuage",
+   "description_tag": "À neuf mois, bébé bouge, observe, s'agite parfois avant de dormir. Ce que les parents remarquent sur la sieste, et un doudou plat pour se calmer.",
+   "resume": "À neuf mois, bébé bouge beaucoup et s'agite parfois avant de dormir. Ce que les parents remarquent sur la sieste, et le doudou pour se poser.",
+   "image": "une-sieste-bebe-9-mois.png",
+   "alt": "Bébé endormi seul sur le côté, la joue contre un oreiller clair, le bras replié, des bracelets fins au poignet",
+   "produit_encart": "doudou-plat-lapin-arc-en-ciel",
+   "collection": "doudou-plat",
+   "publier_le": "2026-11-23T08:00:00Z"
+  },
+  {
+   "handle": "bebe-pleure-la-nuit",
+   "titre": "Bébé pleure la nuit : comprendre et accompagner",
+   "format": "court",
+   "tags": [
+    "nuit",
+    "pleurs",
+    "réconfort"
+   ],
+   "title_tag": "Bébé pleure la nuit : comprendre et rassurer | Calinuage",
+   "description_tag": "Faim, inconfort, besoin de présence : un bébé qui pleure la nuit cherche souvent du réconfort. Les pistes à explorer, calmement, et le rôle du doudou.",
+   "resume": "Faim, inconfort, besoin de présence : un bébé qui pleure la nuit cherche souvent du réconfort. Les pistes à explorer calmement, et le rôle du doudou.",
+   "image": "une-bebe-pleure-la-nuit.png",
+   "alt": "Chambre de bébé à la lumière chaude d'une lampe, avec un lit à barreaux en bois sombre, un fauteuil et un tapis",
+   "produit_encart": "doudou-oie-personnalise-gris",
+   "collection": "doudou",
+   "publier_le": "2026-11-24T08:00:00Z"
+  },
+  {
+   "handle": "cadeau-naissance-maman",
+   "titre": "Un cadeau de naissance pour la maman",
+   "format": "court",
+   "tags": [
+    "cadeau",
+    "maman",
+    "naissance"
+   ],
+   "title_tag": "Cadeau de naissance pour la maman : idées utiles | Calinuage",
+   "description_tag": "On pense au bébé, et la maman passe souvent après. Des idées de cadeau de naissance pensées pour elle, ou qui lui font plaisir à travers son bébé.",
+   "resume": "On pense au bébé, et la maman passe après. Des idées de cadeau de naissance pensées pour elle, ou qui lui font plaisir à travers son enfant.",
+   "image": "une-cadeau-naissance-maman.png",
+   "alt": "Bouquet de fleurs blanches dans un pot crème, à côté de deux petits chaussons de bébé en laine blanche",
+   "produit_encart": "plaid-bebe-tricote-creme",
+   "collection": "cadeau-naissance",
+   "publier_le": "2026-11-25T08:00:00Z"
+  },
+  {
+   "handle": "cadeau-naissance-papa",
+   "titre": "Un cadeau de naissance pour le papa",
+   "format": "court",
+   "tags": [
+    "cadeau",
+    "naissance",
+    "papa"
+   ],
+   "title_tag": "Cadeau de naissance pour papa : que lui offrir ? | Calinuage",
+   "description_tag": "Le papa aussi vit une naissance, et on l'oublie souvent. Des idées de cadeau qui lui parlent, dont un coffret à partager avec son bébé, sans chercher loin.",
+   "resume": "Le papa aussi vit une naissance, et on l'oublie souvent. Des idées de cadeau qui lui parlent, dont un coffret prêt à offrir, à partager avec son bébé.",
+   "image": "une-cadeau-naissance-papa.png",
+   "alt": "Paire de petits chaussons de bébé en cuir brun à lacets, posée sur un tissu à carreaux bleus et motifs d'oursons",
+   "produit_encart": "trio-naissance-peluche-doudou-plat-lange",
+   "collection": "coffret-naissance",
+   "publier_le": "2026-11-26T08:00:00Z"
+  },
+  {
+   "handle": "cadeau-naissance-qui-dure",
+   "titre": "Un cadeau de naissance qui dure",
+   "format": "court",
+   "tags": [
+    "cadeau",
+    "durable",
+    "naissance"
+   ],
+   "title_tag": "Un cadeau de naissance qui dure : que choisir ? | Calinuage",
+   "description_tag": "Un cadeau de naissance qui sert encore à un an, c'est possible. Les critères qui comptent : matière, solidité, usage, et la personnalisation qui reste.",
+   "resume": "Un cadeau de naissance qui sert encore à un an, c'est possible. Les critères qui comptent : matière, solidité, usage, et la personnalisation qui reste.",
+   "image": "une-cadeau-naissance-qui-dure.png",
+   "alt": "Petit train en bois aux roues colorées dont les wagons portent des bougies, posé sur un plaid tricoté crème",
+   "produit_encart": "doudou-oie-personnalise-kaki",
+   "collection": "doudou-personnalise",
+   "publier_le": "2026-11-27T08:00:00Z"
+  },
+  {
+   "handle": "remerciement-cadeau-naissance",
+   "titre": "Remercier pour un cadeau de naissance : quels mots ?",
+   "format": "court",
+   "tags": [
+    "message",
+    "naissance",
+    "remerciement"
+   ],
+   "title_tag": "Remercier d'un cadeau de naissance : modèles | Calinuage",
+   "description_tag": "Un petit mot sincère suffit. Des formules simples et chaleureuses pour remercier d'un cadeau de naissance, selon que l'on connaît bien la personne ou non.",
+   "resume": "Un petit mot sincère suffit. Des formules simples et chaleureuses pour remercier d'un cadeau de naissance, que l'on connaisse bien la personne ou pas du tout.",
+   "image": "une-remerciement-cadeau-naissance.png",
+   "alt": "Carte blanche sortant d'une enveloppe grise, posée près d'un stylo noir et de tranches d'agrumes séchés, sur un fond beige",
+   "produit_encart": "lange-bebe-mousseline-oursons",
+   "collection": "cadeau-naissance",
+   "publier_le": "2026-11-28T08:00:00Z"
   }
  ]
 }
