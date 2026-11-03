@@ -1,0 +1,205 @@
+[
+ {
+  "domaine": "maisondunreve.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de meubles et de déco de toutes sortes, 1 731 produits"
+ },
+ {
+  "domaine": "pcspecialist.fr",
+  "garde": true,
+  "niche": "PC montés sur mesure (gaming)",
+  "vendeur": "PC Specialist Ltd, société britannique (site illisible pour moi, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "philantologie.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "philatélie de toutes marques, 5 799 produits (un loisir au-delà de 1 000 produits)"
+ },
+ {
+  "domaine": "podowell.fr",
+  "garde": true,
+  "niche": "chaussures de confort et médicales",
+  "vendeur": "Podowell, 522 produits ; la partie femme se laisse de côté",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "myvolts.fr",
+  "garde": true,
+  "niche": "chargeurs et adaptateurs secteur",
+  "vendeur": "myVolts Ltd, société irlandaise (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "deryan.com",
+  "garde": true,
+  "niche": "lits de voyage et de camping pour bébé",
+  "vendeur": "Deryan B.V., société néerlandaise, boutique Shopify de 444 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "abrivert.com",
+  "garde": true,
+  "niche": "abris en bois",
+  "vendeur": "Abrivert, 584 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "toystreet.co.uk",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin de jouets de toutes marques (Lego, Playmobil)"
+ },
+ {
+  "domaine": "patoutatis.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste, 17 053 produits (vêtements, sacs, accessoires)"
+ },
+ {
+  "domaine": "corolle.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de poupées"
+ },
+ {
+  "domaine": "hexagona.com",
+  "garde": true,
+  "niche": "maroquinerie en cuir (cartables, sacoches, besaces)",
+  "vendeur": "Hexagona, boutique Shopify de 176 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "panostock.fr",
+  "garde": true,
+  "niche": "panneaux de signalisation de chantier",
+  "vendeur": "PANOSTOCK, 668 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "pogliani.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "concessionnaire de motos et scooters en Italie"
+ },
+ {
+  "domaine": "blitzhandel24.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "licences de logiciels (pas un objet)"
+ },
+ {
+  "domaine": "vitre-insert-cheminee.fr",
+  "garde": true,
+  "niche": "vitres d'insert et de poêle",
+  "vendeur": "Vitre Insert Cheminée, 71 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "pelle-a-pizza.com",
+  "garde": true,
+  "niche": "pelles à pizza",
+  "vendeur": "Dria Haroune, entreprise individuelle, boutique Shopify de 89 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mon-abri-de-jardin.com",
+  "garde": true,
+  "niche": "abris de jardin",
+  "vendeur": "Creative Commerce Partners, 2 387 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "brise-vue.com",
+  "garde": true,
+  "niche": "brise-vue de jardin fabriqués en France",
+  "vendeur": "BOUILLON (site illisible pour moi, jugé sur son titre)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "cloture-electrique.expert",
+  "garde": true,
+  "niche": "clôtures électriques",
+  "vendeur": "VOSS GmbH & Co.KG, société allemande, 2 258 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "la-lunch-box.com",
+  "garde": true,
+  "niche": "lunch box",
+  "vendeur": "BENOMAR ZACHARIA, entreprise individuelle, boutique Shopify de 108 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "erobot-piscine.fr",
+  "garde": true,
+  "niche": "robots de piscine et douches solaires",
+  "vendeur": "Piscine Bulle D'Or, 757 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "barre-de-toit.fr",
+  "garde": true,
+  "niche": "barres de toit par modèle de voiture",
+  "vendeur": "ACCESSOIRES WEB MARKET, 381 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "pieces-velo-electrique.fr",
+  "garde": true,
+  "niche": "kits de conversion et pièces de vélo électrique",
+  "vendeur": "Ebikesets, 858 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "batterie-velo-electriques.fr",
+  "garde": true,
+  "niche": "batteries de vélo électrique",
+  "vendeur": "Accurate B.V., société néerlandaise, 854 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "transpalettemanuel.com",
+  "garde": true,
+  "niche": "transpalettes",
+  "vendeur": "SARL Transpalette manuel, 403 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "transpalette-direct.fr",
+  "garde": true,
+  "niche": "transpalettes",
+  "vendeur": "Matisere SARL, 874 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "mes-toilettes-seches.fr",
+  "garde": true,
+  "niche": "toilettes sèches",
+  "vendeur": "Mobilbois, 562 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "moteur-volet-roulant.fr",
+  "garde": true,
+  "niche": "moteurs et pièces de volets roulants",
+  "vendeur": "I-DISTRI, 2 035 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "centpourcent-volet-roulant.fr",
+  "garde": true,
+  "niche": "pièces détachées de volets roulants",
+  "vendeur": "SAS VAD FRANCE, 2 276 produits",
+  "raison": "vend un objet d'une seule famille"
+ }
+]

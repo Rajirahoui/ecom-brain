@@ -301357,6 +301357,1258 @@
    "rendu": null,
    "passe": null,
    "reponse": null
+  },
+  "maisondunreve.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16062176375544479745/creative/CR14116421637721030657?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "AR16062176375544479745",
+    "nom": "MAISON D'UN REVE"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 1731,
+    "titres": [
+     "page introuvable",
+     "meilleures ventes",
+     "nouveaux produits",
+     "plan site",
+     "bibliotheque colonne en teck massif blanc lave alex",
+     "table chevet acajou finition vieillie blanc",
+     "chaise alceste en acajou et coton",
+     "chaise de bar bruges en acajou et coton",
+     "chaise pliante en metal gris effet vieilli",
+     "fauteuil brooklyn chesterfield en cuir place",
+     "fauteuil club en cuir brun vieilli georgio",
+     "pouf repose pieds vintage en cuir marron"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "magasin de meubles et de déco de toutes sortes, 1 731 produits",
+    "passe": 25
+   }
+  },
+  "pcspecialist.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10100966484017676289/creative/CR13660159496566079489?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "AR10100966484017676289",
+    "nom": "PC Specialist Ltd"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "philantologie.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03246806778251313153/creative/CR09231397028628529153?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 150000,
+    "aff_max": 175000,
+    "annonceur": "AR03246806778251313153",
+    "nom": "Philantologie"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 5799,
+    "titres": [
+     "plan site",
+     "cartes cadeaux",
+     "ventes flash",
+     "telechargement catalogues",
+     "catalogue encyclopedique de carnets de france volume",
+     "loupe pliable lumineuse led grossissement 10x",
+     "reliure regular multi collect lindner",
+     "boitier de protection pour la reliure multi collect lindner",
+     "album multi collect lindner avec boitier de protection",
+     "cartes de classement bandes pour timbres mm",
+     "pochettes de protection pour cartes postales anciennes hp10",
+     "pochettes de protection pour cartes postales modernes hp20"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "philatélie de toutes marques, 5 799 produits (un loisir au-delà de 1 000 produits)",
+    "passe": 25
+   }
+  },
+  "podowell.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05361249835548672001/creative/CR06567555043455664129?region=FR",
+    "debut": "2024-03-09",
+    "fin": "2026-11-01",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR05361249835548672001",
+    "nom": "Podowell"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 522,
+    "titres": [
+     "chaussures femme",
+     "chaussures homme",
+     "ou nous trouver",
+     "gamme confort",
+     "gamme active",
+     "gamme medicale",
+     "douleurs plantaires",
+     "fasciite plantaire",
+     "pied diabetique",
+     "chaussures post operatoire",
+     "post operatoire",
+     "deformation des orteils"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "myvolts.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06545755009231880193/creative/CR06122796010130374657?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "AR06545755009231880193",
+    "nom": "myVolts Ltd"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "MyVolts - Chargeurs et solutions de charge",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "deryan.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09194282171819360257/creative/CR01173217406923833345?region=FR",
+    "debut": "2024-09-23",
+    "fin": "2026-11-02",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR09194282171819360257",
+    "nom": "Deryan B.V."
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 444,
+    "titres": [
+     "campingbed baby luxe cream",
+     "campingbed baby luxe ocean",
+     "campingbed baby luxe black",
+     "campingbed baby luxe navy",
+     "campingbed baby luxe camel",
+     "campingbed baby luxe blue",
+     "campingbed baby luxe zilver",
+     "campingbed peuter luxe cream",
+     "campingbed peuter luxe black",
+     "campingbed peuter luxe ocean",
+     "campingbed peuter luxe silver",
+     "campingbed peuter luxe navy"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "abrivert.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16859831242126786561/creative/CR03244169427813400577?region=FR",
+    "debut": "2024-01-22",
+    "fin": "2026-11-02",
+    "aff_min": 40000,
+    "aff_max": 45000,
+    "annonceur": "AR16859831242126786561",
+    "nom": "Abrivert"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 584,
+    "titres": [
+     "abris c1",
+     "abris simples c2",
+     "abri bardage p1",
+     "abri avec reserve p151906",
+     "abri panneaux p2",
+     "abri panneaux avec toit double pente p3",
+     "abri ossature metallique en bois p4",
+     "abri avec ouvertures en facade et sur pignon p9",
+     "abri avec ouverture sur pignon p10",
+     "abri avec avancee p11",
+     "abri avec distributeur de foin p12",
+     "abri avec graineterie p13"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "toystreet.co.uk": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13430884727737286657/creative/CR01626998517270577153?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "AR13430884727737286657",
+    "nom": "Toy Street Limited"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 966,
+    "titres": [
+     "sylvanian families latte cat family",
+     "space alert",
+     "stomp the plank",
+     "lego magical unicorn",
+     "express passenger train",
+     "play doh donut bakery",
+     "floriferous",
+     "bananagrams",
+     "playmobil troll with treasure",
+     "exploding kittens grab game",
+     "avalon hill betrayal legacy",
+     "zbp gb02 german"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "magasin de jouets de toutes marques (Lego, Playmobil)",
+    "passe": 25
+   }
+  },
+  "patoutatis.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06933553619341934593/creative/CR01926131375845408769?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 80000,
+    "aff_max": 90000,
+    "annonceur": "AR06933553619341934593",
+    "nom": "PATOUTATIS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 17053,
+    "titres": [
+     "doudoune femme sans manches james nicholson jn1005",
+     "sac banane belt bag sacoche ceinture bg42 noir",
+     "housse de transport stockage vetements costumes chemises qd3",
+     "cartable sacoche porte documents bandouliere qd65 bleu marin",
+     "sac de voyage toile look use style vintage marron qd613 dese",
+     "bob bonnet marin velours mb022 bonnet rouge cousteau",
+     "sacoche voyage pour transport chaussures housse sport foot n",
+     "sacoche voyage pour transport stockage bottes qd86",
+     "sac dos haute visibilite securite cycliste motard shugon hi ",
+     "sacoche ado adolescent etudiant sac bandouliere bg14 retro s",
+     "sacoche etudiant ado adolescent jeune sac bandouliere bg16 r",
+     "sac bandouliere sacoche porte documents mesenger bag bg21 no"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "généraliste, 17 053 produits (vêtements, sacs, accessoires)",
+    "passe": 25
+   }
+  },
+  "corolle.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16690721268533559297/creative/CR15579930798940225537?region=FR",
+    "debut": "2024-10-01",
+    "fin": "2026-11-01",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR16690721268533559297",
+    "nom": "COROLLE SAS"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "marque connue de poupées",
+    "passe": 25
+   }
+  },
+  "hexagona.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR05745484593465655297/creative/CR07127415833059393537?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 40000,
+    "aff_max": 45000,
+    "annonceur": "AR05745484593465655297",
+    "nom": "Hexagona"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 176,
+    "titres": [
+     "cartable a4 cuir",
+     "sac porte epaule anses a4 cuir",
+     "pochette dragonne cuir",
+     "sac porte travers cuir",
+     "baisenville cuir",
+     "sac dos cuir",
+     "besace cuir",
+     "sac porte main poignees a4 cuir",
+     "sac porte main poignees cuir",
+     "sac transformable cuir",
+     "porte cartes volet cuir",
+     "portefeuille europeen volets cuir"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "panostock.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10147741701528092673/creative/CR02044542455965024257?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR10147741701528092673",
+    "nom": "PANOSTOCK"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 668,
+    "titres": [
+     "panneau signalisation de chantier",
+     "panneau de danger",
+     "panneau de prescription",
+     "panneau indication",
+     "panneau de deviation",
+     "panneau lumineux",
+     "panneau triflash",
+     "lampe de chantier",
+     "kit triflash",
+     "batterie chargeur",
+     "panneau de barrage",
+     "panneaux chantier interdit au public"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "pogliani.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06674588978546475009/creative/CR14399172047919906817?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR06674588978546475009",
+    "nom": "Pogliani S.R.L."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 170,
+    "titres": [
+     "promozioni scooter piaggio ottobre scopri tutti vantaggi fin",
+     "promozioni aprilia moto ottobre scopri tutti vantaggi esclus",
+     "promozioni aprilia scooter ottobre scopri vantaggi esclusivi",
+     "promozioni moto guzzi ottobre scopri tutti vantaggi esclusiv",
+     "promozioni moto morini cape sconti fino da pogliani fino al ",
+     "attiva unipolmove da pogliani anno gratis secondo dispositiv",
+     "promozioni nuovi scooter aprilia settembre scopri sconti fin",
+     "promozioni vespa di settembre bonus esclusivi finanziamenti ",
+     "promozioni scooter piaggio settembre sconti esclusivi finanz",
+     "le promozioni moto guzzi di settembre sconti esclusivi finan",
+     "promozioni moto aprilia settembre scopri sconti esclusivi fi",
+     "promozioni kymco driving change sconti esclusivi da pogliani"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "concessionnaire de motos et scooters en Italie",
+    "passe": 25
+   }
+  },
+  "blitzhandel24.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03282036780072697857/creative/CR08891067393506279425?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR03282036780072697857",
+    "nom": "Blitzhandel24 GmbH"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Blitzhandel24 – Licences logiciels et cloud",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "licences de logiciels (pas un objet)",
+    "passe": 25
+   }
+  },
+  "vitre-insert-cheminee.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08290255490894528513/creative/CR03132079027725008897?region=FR",
+    "debut": "2023-09-14",
+    "fin": "2026-11-02",
+    "aff_min": 8000000,
+    "aff_max": 9000000,
+    "annonceur": "AR08290255490894528513",
+    "nom": "Vitre Insert Cheminée"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 71,
+    "titres": [
+     "Vitres vitroceramique mm et mm pour cheminees inserts et poe",
+     "vitre insert de marque",
+     "vitres speciales",
+     "protection feu",
+     "accessoires vitre insert",
+     "service en ligne de remplacement de vitres insert",
+     "insert godin philippe supra",
+     "plaques de sol",
+     "ACR HEAT PRODUCTS",
+     "ALL BLACKS",
+     "ALLTRADE TOPO",
+     "BeF Home"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "cheminee-electrique.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "my-cheminee-electrique.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pelle-a-pizza.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR00019301248020774913/creative/CR14834886661803868161?region=FR",
+    "debut": "2026-07-01",
+    "fin": "2026-11-02",
+    "aff_min": 150000,
+    "aff_max": 175000,
+    "annonceur": "AR00019301248020774913",
+    "nom": "Dria Haroune"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 89,
+    "titres": [
+     "pelle pizza bois cm",
+     "pelle pizza bois ronde",
+     "pelle pizza perforee manche antiderapant",
+     "pelle pizza perforee cm manche bois",
+     "pelle pizza perforee manche bleu",
+     "pelle pizza four bois",
+     "pelle pizza professionnelle",
+     "pelle pizza en bois professionnel",
+     "pelle pizza en acacia cm bois robuste",
+     "pelle pizza coulissante",
+     "pelle pizza long manche",
+     "petite pelle pizza"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "mon-abri-de-jardin.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17318165412944281601/creative/CR00945285914886668289?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR17318165412944281601",
+    "nom": "Creative Commerce Partners"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2387,
+    "titres": [
+     "meilleures ventes",
+     "kit de etageres pour abris duramax surfaces 413m et 768m",
+     "abri de jardin en pvc woodstyle premium 768m duramax",
+     "abri de jardin en pvc woodstyle premium 413m duramax",
+     "garage en metal anthracite 1995m grande hauteur h260m durama",
+     "plancher pour abri velos en metal 174m 1750l trimetals",
+     "abri velos en metal 1750l creme 174m trimetals",
+     "abri velos en metal 1750l vert 174m trimetals",
+     "coffre de rangement en metal anthracite 800l duramax",
+     "coffre abri multifonctions en bois massif traite teinte miel",
+     "coffre de rangement en metal storegard 1500l creme 174m trim",
+     "coffre de rangement en metal storegard 1500l vert 174m trime"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "abri-de-jardin-pas-cher.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "abri-de-jardin-cerisier.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "brise-vue.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16535486307049144321/creative/CR16237402193588649985?region=FR",
+    "debut": "2024-11-18",
+    "fin": "2026-11-02",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR16535486307049144321",
+    "nom": "BOUILLON"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": "Brise-Vue de jardin occultant fabriqué en France",
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "cloture-brise-vue.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "arche-de-jardin.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "cloture-electrique.expert": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR03673458332535881729/creative/CR18394788507164868609?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR03673458332535881729",
+    "nom": "VOSS GmbH & Co.KG"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2258,
+    "titres": [
+     "filet electrifiable cm filet pour les chiens les chats pour ",
+     "piquet de rechange pour filets de cm pointe noir",
+     "ruban de signalisation bleu pour la cloture contre le gibier",
+     "filet pour chevaux voss farming cm acier inoxydable piquets ",
+     "filet de protection contre le gibier filet contre les sangli",
+     "filet de cloture universelle longueur hauteur cm",
+     "5x isolateur embout pour filets",
+     "butee de sol pour filets voss farming",
+     "filet pour petits animaux animaux sauvages cm avec pointe",
+     "filet de cloture de voss farming renforts verticaux cm point",
+     "filet de cloture electrique de voss farming filet pour ovins",
+     "filet de cloture electrique de voss farming filet pour les o"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "tete-de-lit.net": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "protege-matelas.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "la-lunch-box.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02114221617373511681/creative/CR15376431915561123841?region=FR",
+    "debut": "2025-09-27",
+    "fin": "2026-11-02",
+    "aff_min": 1750000,
+    "aff_max": 2000000,
+    "annonceur": "AR02114221617373511681",
+    "nom": "BENOMAR ZACHARIA"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 108,
+    "titres": [
+     "lunch box enfant inox",
+     "lunch box sans plastique",
+     "lunch box isotherme rectangulaire",
+     "lunch box inox litre",
+     "lunch box portable",
+     "lunch box japonais",
+     "lunch box compartiments",
+     "lunch box enfant sans bpa",
+     "lunch box eco",
+     "lunch box isotherme inox",
+     "1pcs stainless steel vacuum insulation lunch box portable la",
+     "lunch box isotherme compartiment"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "latelier-lunch-box.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "parc-bebe.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "linsoluble-casse-tete.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "erobot-piscine.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02174914470248185857/creative/CR06471947112941617153?region=FR",
+    "debut": "2025-09-11",
+    "fin": "2026-11-02",
+    "aff_min": 250000,
+    "aff_max": 300000,
+    "annonceur": "AR02174914470248185857",
+    "nom": "Piscine Bulle D'Or"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 757,
+    "titres": [
+     "meilleures ventes",
+     "nouveaux produits",
+     "zodiac t5 duo",
+     "polaris sport",
+     "douche solaire giordano en teck",
+     "douche solaire giordano teck droite",
+     "douche solaire giordano de couleur",
+     "douche solaire giordano droite en inox",
+     "douche solaire giordano sable 185l",
+     "douche solaire giordano courbee sable 20l",
+     "douche solaire giordano courbee inox",
+     "aqualarm alarme piscine"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "barre-de-toit.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02057181376486047745/creative/CR07846633567340724225?region=FR",
+    "debut": "2023-12-06",
+    "fin": "2026-11-02",
+    "aff_min": 5000000,
+    "aff_max": 6000000,
+    "annonceur": "AR02057181376486047745",
+    "nom": "ACCESSOIRES WEB MARKET"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 381,
+    "titres": [
+     "opel agila",
+     "mitsubishi space wagon",
+     "nissan kubistar",
+     "opel karl rocks",
+     "peugeot partner tepee",
+     "peugeot ranch",
+     "renault kangoo",
+     "rover zt",
+     "skoda fabia",
+     "subaru impreza",
+     "suzuki ignis",
+     "suzuki wagon"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "velo-electrique-shop.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "pieces-velo-electrique.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR13421459507905560577/creative/CR07629494701053181953?region=FR",
+    "debut": "2026-01-02",
+    "fin": "2026-11-02",
+    "aff_min": 450000,
+    "aff_max": 500000,
+    "annonceur": "AR13421459507905560577",
+    "nom": "Ebikesets"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 858,
+    "titres": [
+     "kits de conversion",
+     "moteur central",
+     "moteur roue arriere",
+     "moteurs velo electrique",
+     "velo electrique moteur avant",
+     "moteurs centraux velo electrique",
+     "moteurs de roue arriere velo electrique",
+     "chargeur batterie velo electrique",
+     "batteries pieces velo electrique",
+     "pieces detachees velo electrique",
+     "cables velo electrique",
+     "ecran pour velo electrique"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "batterie-velo-electriques.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR18315041049061359617/creative/CR03418587551487754241?region=FR",
+    "debut": "2024-11-13",
+    "fin": "2026-11-02",
+    "aff_min": 500000,
+    "aff_max": 600000,
+    "annonceur": "AR18315041049061359617",
+    "nom": "Accurate B.V."
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 854,
+    "titres": [
+     "batterie velo electrique",
+     "ansmann batteries de velo",
+     "impulse evo",
+     "bike vision",
+     "urban arrow",
+     "dutch id",
+     "chargeurs universels",
+     "batterie velo electrique occasion",
+     "eclairage velo",
+     "securite et protection",
+     "protection batterie",
+     "pieces de rechange pour velos"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "velo-electrique-marseille.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "niveau-laser.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "transpalettemanuel.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR12368817861798395905/creative/CR15310550467314974721?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 1500000,
+    "aff_max": 1750000,
+    "annonceur": "AR12368817861798395905",
+    "nom": "SARL Transpalette manuel"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 403,
+    "titres": [
+     "potence de levage mobile",
+     "transpalettes electriques",
+     "transpalettes haute levée",
+     "transpalette peseur",
+     "transpalettes courts",
+     "transpalettes longs",
+     "transpalette inox",
+     "transpalettes spécifiques",
+     "tire palettes électriques",
+     "transpalette ciseaux",
+     "tables elévatrices",
+     "tables elévatrices manuelles"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "transpalette-direct.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04802148439112548353/creative/CR02511799713397735425?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR04802148439112548353",
+    "nom": "Matisere SARL"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 874,
+    "titres": [
+     "transpalette standard",
+     "transpalette manuel",
+     "transpalette manuel economique",
+     "transpalette manuel usage intensif 2500kg",
+     "transpalette manuel usage intensif kg roues polyurethanes",
+     "cale pour transpalette",
+     "transpalette manuel usage intensif kg",
+     "transapalette manuel couleur",
+     "transpalette manuel 2500kg gris",
+     "transpalette manuel vert 2500kg",
+     "transpalette manuel usage intensif kg roues polyamide",
+     "transpalette manuel roues boggies polyamide"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "france-transpalette.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mes-toilettes-seches.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17325293134510292993/creative/CR01253508212750024705?region=FR",
+    "debut": "2025-03-03",
+    "fin": "2026-11-02",
+    "aff_min": 3000000,
+    "aff_max": 3500000,
+    "annonceur": "AR17325293134510292993",
+    "nom": "Mobilbois"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 562,
+    "titres": [
+     "page introuvable",
+     "nouveaux produits",
+     "plan site",
+     "bac cube complete",
+     "kit fabrication toilette seche",
+     "abattant toilette seche",
+     "bavette inox",
+     "seau 20l pour toilette seche",
+     "cube complete",
+     "bac copeaux de bois avec couvercle",
+     "rustique bac",
+     "sciure copeaux toilette 20L"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "toilettes-seches-biologiques.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "sacops-coffre-fort-lpa.fr": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "moteur-volet-roulant.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR15078648243652919297/creative/CR06008029828236705793?region=FR",
+    "debut": "2025-06-06",
+    "fin": "2026-11-02",
+    "aff_min": 1000000,
+    "aff_max": 1250000,
+    "annonceur": "AR15078648243652919297",
+    "nom": "I-DISTRI"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2035,
+    "titres": [
+     "meilleures ventes",
+     "moteur simu t5 newtons",
+     "bagues zf moteur simu t5 dmi5",
+     "moteur simu t5 auto msr newtons",
+     "moteur simu t5 hz02 newtons",
+     "bagues octogonales moteur simu t5 dmi5",
+     "bagues octo simbac moteur simu t5 dmi5",
+     "bagues deprat moteur simu t5 dmi5",
+     "support moteur simu t5 universel",
+     "support moteur simu t5 universel double pince",
+     "support moteur simu t5 etrier",
+     "support moteur simu t5 papillon butterfly"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "arenas-volet-roulant.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "volet-roulant-horizon.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "volet-roulant-solaire.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "volet-roulant-en-ligne.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "centpourcent-volet-roulant.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08533576168580841473/creative/CR10995690978743943169?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 10000000,
+    "aff_max": null,
+    "annonceur": "AR08533576168580841473",
+    "nom": "SAS VAD FRANCE"
+   },
+   "rendu": "2026-11-03",
+   "passe": 25,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2276,
+    "titres": [
+     "pieces detachees",
+     "nouveaux produits",
+     "schema volet roulant",
+     "professional account creation",
+     "treuil 1420b simu volet roulant",
+     "treuil simu volet roulant",
+     "treuil simu 6p7 c16",
+     "treuil simu c8 c10",
+     "treuil simu 6p7 c10",
+     "treuil ace simu 6p7 c13m",
+     "treuil ace simu c8 c13m simbac",
+     "treuil ace simu 6p7 c10 simbac"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 25
+   }
+  },
+  "arenas-porte-de-garage.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
   }
  },
  "annonceurs": {
@@ -314011,6 +315263,346 @@
   "AR08114273973354627073": {
    "vu": "2026-11-03",
    "domaine": null
+  },
+  "AR07675592542091476993": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02215862860246941697": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14280913799916552193": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16062176375544479745": {
+   "vu": "2026-11-03",
+   "domaine": "maisondunreve.com"
+  },
+  "AR09653053278249811969": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15459088750151204865": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10100966484017676289": {
+   "vu": "2026-11-03",
+   "domaine": "pcspecialist.fr"
+  },
+  "AR11803171218671009793": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11229440003983540225": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12088394911557091329": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14667426359379230721": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08205716850743443457": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08782488885096611841": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08231572485145886721": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06802077351787102209": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14069841239927160833": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03609380495676145665": {
+   "vu": "2026-11-03",
+   "domaine": "conscient.be"
+  },
+  "AR16412669827434414081": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR00230646830491238401": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03246806778251313153": {
+   "vu": "2026-11-03",
+   "domaine": "philantologie.fr"
+  },
+  "AR11453787895568007169": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12020193854553587713": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07648811788913344513": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05361249835548672001": {
+   "vu": "2026-11-03",
+   "domaine": "podowell.fr"
+  },
+  "AR15250797267385319425": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06545755009231880193": {
+   "vu": "2026-11-03",
+   "domaine": "myvolts.fr"
+  },
+  "AR17888140008716500993": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04847425984346980353": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03404057419427348481": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09194282171819360257": {
+   "vu": "2026-11-03",
+   "domaine": "deryan.com"
+  },
+  "AR16859831242126786561": {
+   "vu": "2026-11-03",
+   "domaine": "abrivert.com"
+  },
+  "AR18170315065096404993": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06008828915492061185": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11758604954380533761": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16409215230619418625": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03518960095381684225": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04090314715685715969": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11469522216199127041": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07127273171425689601": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13430884727737286657": {
+   "vu": "2026-11-03",
+   "domaine": "toystreet.co.uk"
+  },
+  "AR10842067050902323201": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01802650207091949569": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01581559996661891073": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06933553619341934593": {
+   "vu": "2026-11-03",
+   "domaine": "patoutatis.com"
+  },
+  "AR04231394220876759041": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04175543428232249345": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12021478084134830081": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03844986733494009857": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08927620107815878657": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13371762544402759681": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16690721268533559297": {
+   "vu": "2026-11-03",
+   "domaine": "corolle.com"
+  },
+  "AR01092788457769533441": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01961236617456779265": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02586647112032714753": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02462323889171070977": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05872019157549056001": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14197241652237565953": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12834761477713821697": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08392374205282254849": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05745484593465655297": {
+   "vu": "2026-11-03",
+   "domaine": "hexagona.com"
+  },
+  "AR05983106699953700865": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02193711686676905985": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03947063846828507137": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13196312546245607425": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12826167351233740801": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02131762624587628545": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16409548331103027201": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01929722638519762945": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02311568647295860737": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR17197342347910709249": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13229498882368471041": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15890818089651011585": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10147741701528092673": {
+   "vu": "2026-11-03",
+   "domaine": "panostock.fr"
+  },
+  "AR14050189393726013441": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06674588978546475009": {
+   "vu": "2026-11-03",
+   "domaine": "pogliani.com"
+  },
+  "AR03956021224462614529": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10817531758166147073": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04797348108784631809": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15370132624467034113": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09882178719655657473": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15401760291188375553": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR13930815210139942913": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03282036780072697857": {
+   "vu": "2026-11-03",
+   "domaine": "blitzhandel24.fr"
+  },
+  "AR07614737356632883201": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR18093573345365721089": {
+   "vu": "2026-11-03",
+   "domaine": null
   }
  },
  "mots": {
@@ -320208,7 +321800,309 @@
   "erbapampas": "2026-11-03",
   "piante-artificiali": "2026-11-03",
   "pianteartificiali": "2026-11-03",
-  "fioriseta": "2026-11-03"
+  "fioriseta": "2026-11-03",
+  "poele-a-bois": "2026-11-03",
+  "poele-a-granules": "2026-11-03",
+  "insert-cheminee": "2026-11-03",
+  "cheminee-ethanol": "2026-11-03",
+  "cheminee-electrique": "2026-11-03",
+  "seau-a-cendres": "2026-11-03",
+  "serviteur-cheminee": "2026-11-03",
+  "porte-buches": "2026-11-03",
+  "range-buches": "2026-11-03",
+  "abri-buches": "2026-11-03",
+  "pare-feu": "2026-11-03",
+  "barbecue-electrique": "2026-11-03",
+  "four-a-pizza": "2026-11-03",
+  "pelle-a-pizza": "2026-11-03",
+  "cuisine-exterieure": "2026-11-03",
+  "salon-de-jardin": "2026-11-03",
+  "banc-de-jardin": "2026-11-03",
+  "fauteuil-suspendu": "2026-11-03",
+  "transat-jardin": "2026-11-03",
+  "bain-de-soleil": "2026-11-03",
+  "abri-de-jardin": "2026-11-03",
+  "abri-velo": "2026-11-03",
+  "cache-poubelle": "2026-11-03",
+  "serre-tunnel": "2026-11-03",
+  "pot-autoarrosant": "2026-11-03",
+  "lampe-horticole": "2026-11-03",
+  "tente-de-culture": "2026-11-03",
+  "engrais-liquide": "2026-11-03",
+  "bordure-de-jardin": "2026-11-03",
+  "dalle-gazon": "2026-11-03",
+  "toile-de-paillage": "2026-11-03",
+  "voile-d-hivernage": "2026-11-03",
+  "voile-d-ombrage": "2026-11-03",
+  "brise-vent": "2026-11-03",
+  "brise-vue": "2026-11-03",
+  "arche-de-jardin": "2026-11-03",
+  "voile-d-ombrage-triangulaire": "2026-11-03",
+  "pied-de-parasol": "2026-11-03",
+  "moustiquaire-fenetre": "2026-11-03",
+  "moustiquaire-porte": "2026-11-03",
+  "lampe-anti-moustique": "2026-11-03",
+  "tapette-a-souris": "2026-11-03",
+  "piege-a-rat": "2026-11-03",
+  "piege-a-taupe": "2026-11-03",
+  "pique-anti-pigeon": "2026-11-03",
+  "filet-anti-oiseaux": "2026-11-03",
+  "cloture-electrique": "2026-11-03",
+  "poteau-de-cloture": "2026-11-03",
+  "grillage-rigide": "2026-11-03",
+  "gond-de-portail": "2026-11-03",
+  "loquet-portail": "2026-11-03",
+  "numero-de-maison": "2026-11-03",
+  "heurtoir-de-porte": "2026-11-03",
+  "poignee-de-porte": "2026-11-03",
+  "patere-murale": "2026-11-03",
+  "banc-a-chaussures": "2026-11-03",
+  "etagere-flottante": "2026-11-03",
+  "etagere-echelle": "2026-11-03",
+  "etagere-cube": "2026-11-03",
+  "porte-plante": "2026-11-03",
+  "suspension-plante": "2026-11-03",
+  "cadre-vegetal": "2026-11-03",
+  "fleurs-sechees": "2026-11-03",
+  "herbe-de-pampa": "2026-11-03",
+  "plante-artificielle": "2026-11-03",
+  "olivier-artificiel": "2026-11-03",
+  "bonsai-artificiel": "2026-11-03",
+  "couronne-de-porte": "2026-11-03",
+  "rideau-occultant": "2026-11-03",
+  "store-enrouleur": "2026-11-03",
+  "store-bateau": "2026-11-03",
+  "tringle-a-rideau": "2026-11-03",
+  "embrasse-rideau": "2026-11-03",
+  "tete-de-lit": "2026-11-03",
+  "pied-de-lit": "2026-11-03",
+  "sommier-coffre": "2026-11-03",
+  "protege-matelas": "2026-11-03",
+  "couette-ete": "2026-11-03",
+  "plaid-polaire": "2026-11-03",
+  "jete-de-lit": "2026-11-03",
+  "dessus-de-lit": "2026-11-03",
+  "pouf-poire": "2026-11-03",
+  "fauteuil-poire": "2026-11-03",
+  "fauteuil-relax": "2026-11-03",
+  "fauteuil-releveur": "2026-11-03",
+  "repose-pieds": "2026-11-03",
+  "table-gigogne": "2026-11-03",
+  "table-d-appoint": "2026-11-03",
+  "bout-de-canape": "2026-11-03",
+  "console-murale": "2026-11-03",
+  "bureau-assis-debout": "2026-11-03",
+  "chaise-ergonomique": "2026-11-03",
+  "repose-poignet": "2026-11-03",
+  "lampe-d-architecte": "2026-11-03",
+  "spot-encastrable": "2026-11-03",
+  "borne-solaire": "2026-11-03",
+  "guirlande-guinguette": "2026-11-03",
+  "lanterne-solaire": "2026-11-03",
+  "diffuseur-huiles-essentielles": "2026-11-03",
+  "humidificateur-d-air": "2026-11-03",
+  "purificateur-d-air": "2026-11-03",
+  "ventilateur-colonne": "2026-11-03",
+  "climatiseur-mobile": "2026-11-03",
+  "radiateur-bain-d-huile": "2026-11-03",
+  "seche-serviettes": "2026-11-03",
+  "armoire-de-toilette": "2026-11-03",
+  "pare-douche": "2026-11-03",
+  "barre-d-appui": "2026-11-03",
+  "tabouret-de-douche": "2026-11-03",
+  "siege-de-douche": "2026-11-03",
+  "rehausseur-wc": "2026-11-03",
+  "abattant-wc": "2026-11-03",
+  "porte-savon": "2026-11-03",
+  "etendoir-a-linge": "2026-11-03",
+  "seche-linge-mural": "2026-11-03",
+  "housse-de-table-a-repasser": "2026-11-03",
+  "centrale-vapeur": "2026-11-03",
+  "aspirateur-balai": "2026-11-03",
+  "balai-vapeur": "2026-11-03",
+  "nettoyeur-vapeur": "2026-11-03",
+  "lave-vitre": "2026-11-03",
+  "raclette-vitre": "2026-11-03",
+  "poubelle-de-cuisine": "2026-11-03",
+  "poubelle-de-tri": "2026-11-03",
+  "compost-cuisine": "2026-11-03",
+  "range-couverts": "2026-11-03",
+  "organisateur-de-tiroir": "2026-11-03",
+  "porte-epices": "2026-11-03",
+  "balance-de-cuisine": "2026-11-03",
+  "moule-a-gateau": "2026-11-03",
+  "tapis-de-cuisson": "2026-11-03",
+  "rouleau-a-patisserie": "2026-11-03",
+  "sous-videuse": "2026-11-03",
+  "plancha-electrique": "2026-11-03",
+  "friteuse-sans-huile": "2026-11-03",
+  "cuiseur-riz": "2026-11-03",
+  "cuiseur-vapeur": "2026-11-03",
+  "cocotte-en-fonte": "2026-11-03",
+  "poele-en-fer": "2026-11-03",
+  "wok-en-acier": "2026-11-03",
+  "theiere-en-fonte": "2026-11-03",
+  "mousseur-a-lait": "2026-11-03",
+  "lunch-box": "2026-11-03",
+  "sac-isotherme": "2026-11-03",
+  "echarpe-de-portage": "2026-11-03",
+  "siege-auto": "2026-11-03",
+  "tour-de-lit": "2026-11-03",
+  "barriere-de-securite": "2026-11-03",
+  "parc-bebe": "2026-11-03",
+  "baignoire-bebe": "2026-11-03",
+  "thermometre-bain": "2026-11-03",
+  "veilleuse-projecteur": "2026-11-03",
+  "mobile-musical": "2026-11-03",
+  "tapis-d-activite": "2026-11-03",
+  "porteur-bebe": "2026-11-03",
+  "cheval-a-bascule": "2026-11-03",
+  "tipi-enfant": "2026-11-03",
+  "maison-de-poupee": "2026-11-03",
+  "cuisine-en-bois": "2026-11-03",
+  "etabli-enfant": "2026-11-03",
+  "circuit-train-bois": "2026-11-03",
+  "jeu-de-societe": "2026-11-03",
+  "casse-tete": "2026-11-03",
+  "cerf-volant": "2026-11-03",
+  "pistolet-a-eau": "2026-11-03",
+  "bouee-gonflable": "2026-11-03",
+  "matelas-gonflable": "2026-11-03",
+  "piscine-hors-sol": "2026-11-03",
+  "piscine-tubulaire": "2026-11-03",
+  "spa-gonflable": "2026-11-03",
+  "robot-piscine": "2026-11-03",
+  "bache-piscine": "2026-11-03",
+  "pompe-a-chaleur-piscine": "2026-11-03",
+  "douche-solaire": "2026-11-03",
+  "echelle-piscine": "2026-11-03",
+  "filtre-a-sable": "2026-11-03",
+  "bac-a-sable": "2026-11-03",
+  "cage-de-foot": "2026-11-03",
+  "table-de-ping-pong": "2026-11-03",
+  "cible-flechettes": "2026-11-03",
+  "billard-americain": "2026-11-03",
+  "baby-foot": "2026-11-03",
+  "barre-de-traction": "2026-11-03",
+  "corde-a-sauter": "2026-11-03",
+  "sac-de-frappe": "2026-11-03",
+  "housse-de-siege-auto": "2026-11-03",
+  "tapis-de-voiture": "2026-11-03",
+  "support-telephone-voiture": "2026-11-03",
+  "organisateur-de-coffre": "2026-11-03",
+  "coffre-de-toit": "2026-11-03",
+  "barre-de-toit": "2026-11-03",
+  "porte-velo": "2026-11-03",
+  "cric-hydraulique": "2026-11-03",
+  "chandelle-auto": "2026-11-03",
+  "chargeur-batterie-auto": "2026-11-03",
+  "compresseur-portatif": "2026-11-03",
+  "camera-de-recul": "2026-11-03",
+  "radar-de-recul": "2026-11-03",
+  "enceinte-voiture": "2026-11-03",
+  "housse-moto": "2026-11-03",
+  "bache-moto": "2026-11-03",
+  "casque-moto": "2026-11-03",
+  "gants-moto": "2026-11-03",
+  "blouson-moto": "2026-11-03",
+  "top-case": "2026-11-03",
+  "sacoche-moto": "2026-11-03",
+  "antivol-moto": "2026-11-03",
+  "bequille-moto": "2026-11-03",
+  "intercom-moto": "2026-11-03",
+  "sacoche-velo": "2026-11-03",
+  "panier-velo": "2026-11-03",
+  "siege-velo-enfant": "2026-11-03",
+  "remorque-velo": "2026-11-03",
+  "antivol-velo": "2026-11-03",
+  "eclairage-velo": "2026-11-03",
+  "compteur-velo": "2026-11-03",
+  "casque-velo": "2026-11-03",
+  "pompe-velo": "2026-11-03",
+  "porte-bagage-velo": "2026-11-03",
+  "velo-electrique": "2026-11-03",
+  "kit-velo-electrique": "2026-11-03",
+  "trottinette-electrique": "2026-11-03",
+  "skate-electrique": "2026-11-03",
+  "casque-trottinette": "2026-11-03",
+  "enclos-chien": "2026-11-03",
+  "cage-de-transport": "2026-11-03",
+  "caisse-de-transport": "2026-11-03",
+  "sac-de-transport-chien": "2026-11-03",
+  "collier-gps": "2026-11-03",
+  "litiere-autonettoyante": "2026-11-03",
+  "maison-de-toilette": "2026-11-03",
+  "aquarium-tropical": "2026-11-03",
+  "eclairage-aquarium": "2026-11-03",
+  "mangeoire-oiseaux": "2026-11-03",
+  "abreuvoir-poules": "2026-11-03",
+  "caisse-a-outils": "2026-11-03",
+  "servante-atelier": "2026-11-03",
+  "etabli-pliant": "2026-11-03",
+  "serre-joint": "2026-11-03",
+  "scie-sauteuse": "2026-11-03",
+  "scie-circulaire": "2026-11-03",
+  "scie-onglet": "2026-11-03",
+  "perceuse-visseuse": "2026-11-03",
+  "visseuse-a-choc": "2026-11-03",
+  "perforateur": "2026-11-03",
+  "decapeur-thermique": "2026-11-03",
+  "pistolet-a-colle": "2026-11-03",
+  "fer-a-souder": "2026-11-03",
+  "niveau-laser": "2026-11-03",
+  "telemetre-laser": "2026-11-03",
+  "detecteur-de-metaux": "2026-11-03",
+  "echelle-telescopique": "2026-11-03",
+  "diable-de-manutention": "2026-11-03",
+  "transpalette": "2026-11-03",
+  "nettoyeur-haute-pression": "2026-11-03",
+  "souffleur-de-feuilles": "2026-11-03",
+  "fendeuse-a-buches": "2026-11-03",
+  "broyeur-de-vegetaux": "2026-11-03",
+  "tondeuse-robot": "2026-11-03",
+  "recuperateur-eau-de-pluie": "2026-11-03",
+  "cuve-a-eau": "2026-11-03",
+  "pompe-immergee": "2026-11-03",
+  "arrosage-goutte-a-goutte": "2026-11-03",
+  "programmateur-arrosage": "2026-11-03",
+  "groupe-electrogene": "2026-11-03",
+  "station-electrique-portable": "2026-11-03",
+  "panneau-solaire-portable": "2026-11-03",
+  "batterie-nomade": "2026-11-03",
+  "kit-solaire": "2026-11-03",
+  "tente-de-camping": "2026-11-03",
+  "matelas-autogonflant": "2026-11-03",
+  "sac-de-couchage": "2026-11-03",
+  "rechaud-camping": "2026-11-03",
+  "lampe-frontale": "2026-11-03",
+  "couteau-de-poche": "2026-11-03",
+  "hamac-camping": "2026-11-03",
+  "toilettes-seches": "2026-11-03",
+  "canne-a-peche": "2026-11-03",
+  "longue-vue": "2026-11-03",
+  "casque-audio": "2026-11-03",
+  "barre-de-son": "2026-11-03",
+  "platine-vinyle": "2026-11-03",
+  "radio-vintage": "2026-11-03",
+  "lecteur-cd": "2026-11-03",
+  "microphone-usb": "2026-11-03",
+  "clavier-mecanique": "2026-11-03",
+  "souris-ergonomique": "2026-11-03",
+  "tapis-de-souris": "2026-11-03",
+  "chaise-gamer": "2026-11-03",
+  "bureau-gamer": "2026-11-03",
+  "support-pc-portable": "2026-11-03",
+  "station-d-accueil": "2026-11-03",
+  "coque-telephone": "2026-11-03",
+  "cable-usb": "2026-11-03",
+  "serrure-connectee": "2026-11-03",
+  "alarme-maison": "2026-11-03",
+  "detecteur-de-fumee": "2026-11-03",
+  "coffre-fort": "2026-11-03",
+  "thermostat-connecte": "2026-11-03",
+  "volet-roulant": "2026-11-03",
+  "motorisation-portail": "2026-11-03",
+  "porte-de-garage": "2026-11-03"
  },
  "fichiers_base": [
   0,
@@ -321927,10 +323821,110 @@
   1713,
   1714,
   1715,
-  1716
+  1716,
+  1717,
+  1718,
+  1719,
+  1720,
+  1721,
+  1722,
+  1723,
+  1724,
+  1725,
+  1726,
+  1727,
+  1728,
+  1729,
+  1730,
+  1731,
+  1732,
+  1733,
+  1734,
+  1735,
+  1736,
+  1737,
+  1738,
+  1739,
+  1740,
+  1741,
+  1742,
+  1743,
+  1744,
+  1745,
+  1746,
+  1747,
+  1748,
+  1749,
+  1750,
+  1751,
+  1752,
+  1753,
+  1754,
+  1755,
+  1756,
+  1757,
+  1758,
+  1759,
+  1760,
+  1761,
+  1762,
+  1763,
+  1764,
+  1765,
+  1766,
+  1767,
+  1768,
+  1769,
+  1770,
+  1771,
+  1772,
+  1773,
+  1774,
+  1775,
+  1776,
+  1777,
+  1778,
+  1779,
+  1780,
+  1781,
+  1782,
+  1783,
+  1784,
+  1785,
+  1786,
+  1787,
+  1788,
+  1789,
+  1790,
+  1791,
+  1792,
+  1793,
+  1794,
+  1795,
+  1796,
+  1797,
+  1798,
+  1799,
+  1800,
+  1801,
+  1802,
+  1803,
+  1804,
+  1805,
+  1806,
+  1807,
+  1808,
+  1809,
+  1810,
+  1811,
+  1812,
+  1813,
+  1814,
+  1815,
+  1816
  ],
  "niches_exclues": [],
- "derniere_passe": 24,
+ "derniere_passe": 25,
  "a_controler": [],
  "tri": {
   "muziparquet.com": "gardé",
@@ -375687,7 +377681,66 @@
   "recinto-elettrico.it": "gardé",
   "maxifleur-piante-artificiali.it": "gardé",
   "bmpianteartificiali.com": "gardé",
-  "trefpianteartificiali.it": "gardé"
+  "trefpianteartificiali.it": "gardé",
+  "vitre-insert-cheminee.fr": "gardé",
+  "cheminee-electrique.fr": "gardé",
+  "my-cheminee-electrique.com": "gardé",
+  "pelle-a-pizza.com": "gardé",
+  "mon-abri-de-jardin.com": "gardé",
+  "abri-de-jardin-toulouse.fr": "écarté",
+  "abri-de-jardin-pas-cher.fr": "gardé",
+  "abri-de-jardin-cerisier.fr": "gardé",
+  "brise-vue.com": "gardé",
+  "cloture-brise-vue.fr": "gardé",
+  "arche-de-jardin.fr": "gardé",
+  "cloture-electrique.expert": "gardé",
+  "tete-de-lit.net": "gardé",
+  "protege-matelas.com": "gardé",
+  "la-lunch-box.com": "gardé",
+  "latelier-lunch-box.fr": "gardé",
+  "parc-bebe.com": "gardé",
+  "casse-tete.shop": "écarté",
+  "linsoluble-casse-tete.fr": "gardé",
+  "erobot-piscine.fr": "gardé",
+  "barre-de-toit.fr": "gardé",
+  "velo-electrique-shop.fr": "gardé",
+  "pieces-velo-electrique.fr": "gardé",
+  "batterie-velo-electriques.fr": "gardé",
+  "velo-electrique-marseille.fr": "gardé",
+  "aquarium-tropical.fr": "écarté",
+  "niveau-laser.com": "gardé",
+  "transpalettemanuel.com": "gardé",
+  "transpalette-direct.fr": "gardé",
+  "france-transpalette.com": "gardé",
+  "mes-toilettes-seches.fr": "gardé",
+  "toilettes-seches-biologiques.com": "gardé",
+  "avis-casque-audio.com": "écarté",
+  "alarme-maison-france.com": "écarté",
+  "sacops-coffre-fort-lpa.fr": "gardé",
+  "volet-roulant-06.fr": "écarté",
+  "volet-roulant-91.fr": "écarté",
+  "volet-roulant-33.fr": "écarté",
+  "sos-volet-roulant-33.fr": "écarté",
+  "moteur-volet-roulant.fr": "gardé",
+  "arenas-volet-roulant.com": "gardé",
+  "france-volet-roulant.com": "écarté",
+  "lambert-volet-roulant.com": "écarté",
+  "volet-roulant-horizon.com": "gardé",
+  "volet-roulant-solaire.com": "gardé",
+  "volet-roulant-en-ligne.com": "gardé",
+  "volet-roulant-strasbourg.fr": "écarté",
+  "normandie-volet-roulant.com": "écarté",
+  "centpourcent-volet-roulant.fr": "gardé",
+  "depannage-volet-roulant-33.fr": "écarté",
+  "volet-roulant-paris-service.fr": "écarté",
+  "depannage-volet-roulant-lyon.fr": "écarté",
+  "reparation-volet-roulant-lyon.fr": "écarté",
+  "home-assistance-volet-roulant.fr": "écarté",
+  "vitrerie-serrurerie-volet-roulant.com": "écarté",
+  "reparateur-volet-roulant-villeurbanne.fr": "écarté",
+  "artisan-lambert-expert-volet-roulant.com": "écarté",
+  "porte-de-garage-38.fr": "écarté",
+  "arenas-porte-de-garage.com": "gardé"
  },
  "base_lue": {},
  "plans": {}
