@@ -154,7 +154,7 @@
       },
       {
         "q": "Quel produit pour nettoyer la litière d'un chat ?",
-        "a": "Du savon de Marseille ou un liquide vaisselle doux suffit. Bannissez l'eau de Javel, l'ammoniaque et les désinfectants parfumés : un résidu d'ammoniaque sent le marquage pour un chat, qui revient marquer par-dessus."
+        "a": "Du savon de Marseille ou un liquide vaisselle doux suffit. Bannissez l'eau de Javel, l'ammoniaque et les désinfectants parfumés : leur odeur éloigne le chat, et un résidu d'ammoniaque sent le marquage pour lui."
       },
       {
         "q": "Est-ce que le vinaigre blanc est efficace pour laver la litière ?",
@@ -310,7 +310,7 @@
     "faq": [
       {
         "q": "Quelle est la meilleure litière pour chat en appartement ?",
-        "a": "Une litière agglomérante ou végétale compressée convient bien à un petit logement, car les déjections se retirent en blocs ou en granulés. Retirez-les chaque jour : c'est ce qui tient l'odeur."
+        "a": "Une litière agglomérante ou végétale compressée convient bien à un petit logement, car les déjections se retirent en blocs ou en granulés. Dans un petit logement, un bac saturé se fait sentir d'une pièce à l'autre, et non dans un seul couloir."
       },
       {
         "q": "Où placer la litière d'un chat dans un appartement ?",
@@ -326,7 +326,7 @@
       },
       {
         "q": "Quelle est la litière la plus saine pour chat ?",
-        "a": "Une litière naturelle, sans parfum ajouté, et le moins poudreuse possible. Mieux vaut éviter les additifs aromatiques, un nez de chat est bien plus sensible que le nôtre."
+        "a": "Une litière naturelle, sans parfum ajouté, et le moins poudreuse possible : dans un petit logement, le bac est à quelques pas des meubles et du canapé. Mieux vaut éviter les additifs aromatiques, un nez de chat est bien plus sensible que le nôtre."
       }
     ],
     "publish": "2026-11-28T08:00:00Z"
