@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 24 livrée (6 sites), passe 25 lancée
+
+**Contexte.** Passe 24 sur 328 mots de maison et jardin (poêles, barbecues, mobilier et abris de jardin, culture, clôtures, nuisibles, entrée, étagères, plantes artificielles) en cinq langues, lancée à 00:32 (et non 00:40 comme écrit dans l'entrée précédente).
+
+**Fait.**
+- 1 321 domaines triés en trois morceaux (sept sous-agents) pendant le chargement des plans : 409 écartés (poseurs locaux de moustiquaires, filets et voiles, growshops et engrais pour le cannabis, paillis livré dans une seule région, deux vendeurs sur plus de cinq pays), 912 contrôlés en 20 minutes, dont 3 valides et aucun en .fr.
+- 13 candidats neufs jugés : 6 gardés (voitures radiocommandées, lunettes de soleil, bois de terrasse, cuisines d'extérieur, carabines à air comprimé, parapluies faits main), 7 écartés (marques connues, cosmétiques, thé, compléments pour le bétail, généraliste, magasin moto toutes marques). Commit b411738, page ouverte dans le Chrome de Raji. 1 241 sites rendus au total.
+
+**Prochaine étape.** Passe 25 lancée à 01:39 sur 302 mots composés en français (poêles, jardin, chambre, salle de bain, cuisine, bébé, jeux, piscine, auto, moto, vélo, animaux, outillage, camping, audio, maison connectée) : les mots étrangers ne ramènent presque plus de domaines .fr.
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 23 livrée (9 sites), passe 24 lancée
 
 **Contexte.** Passe 23 sur 267 mots d'équipement (mobilité, piscine et sauna, animaux, apiculture, machines d'atelier, maison connectée, ventilation) en six langues, lancée le 02-11 à 23:13.
