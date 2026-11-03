@@ -64,7 +64,7 @@ REDIRIGER = """mutation($r:UrlRedirectInput!){ urlRedirectCreate(urlRedirect:$r)
 REPOINTER = """mutation($id:ID!,$r:UrlRedirectInput!){ urlRedirectUpdate(id:$id, urlRedirect:$r){
   urlRedirect{ id path target } userErrors{ message } } }"""
 FICHIER_SUPPR = """mutation($ids:[ID!]!){ fileDelete(fileIds:$ids){ deletedFileIds userErrors{ message } } }"""
-REDIR_SUPPR = """mutation($ids:[ID!]!){ urlRedirectBulkDeleteByIds(ids:$ids){ job{ id } userErrors{ message } } }"""
+REDIR_SUPPR = """mutation($id:ID!){ urlRedirectDelete(id:$id){ deletedUrlRedirectId userErrors{ message } } }"""
 PAGES = """query($q:String!){ pages(first:5, query:$q){ nodes{ id handle title isPublished } } }"""
 PAGE_CREER = """mutation($page:PageCreateInput!){ pageCreate(page:$page){
   page{ id handle } userErrors{ field message } } }"""
@@ -148,10 +148,10 @@ def fichier(env, chemin, resource, mime, remplacer, alt=None, nom=None):
         arret("les fichiers locaux", f"{chemin} est absent")
     existant = None if remplacer else deja_en_ligne(env, Path(nom or chemin.name))
     if existant:
-        print(f"deja en ligne  {chemin.name}")
+        print(f"deja en ligne  {nom or chemin.name}")
         return url_du_noeud(existant)
     url = televerser(env, chemin, resource, mime, alt, nom)
-    print(f"depose         {chemin.name}")
+    print(f"depose         {nom or chemin.name}")
     return url
 
 
@@ -159,9 +159,9 @@ def retirer_public(env):
     """Le PDF et le lien courts, exposes publiquement le 03/11 : on les retire."""
     d = donnees(graphql(env, REDIRECTIONS, {"q": f"path:{ANCIEN_CHEMIN}"}), "la lecture des redirections")
     vieilles = [n["id"] for n in d["urlRedirects"]["nodes"] if n["path"] == ANCIEN_CHEMIN]
-    if vieilles:
-        erreurs(donnees(graphql(env, REDIR_SUPPR, {"ids": vieilles}), "la suppression du lien public")
-                ["urlRedirectBulkDeleteByIds"], "la suppression du lien public")
+    for rid in vieilles:
+        erreurs(donnees(graphql(env, REDIR_SUPPR, {"id": rid}), "la suppression du lien public")
+                ["urlRedirectDelete"], "la suppression du lien public")
         print(f"supprime       {ANCIEN_CHEMIN}")
     d = donnees(graphql(env, CHERCHER, {"q": f"filename:{Path(ANCIEN_PDF).stem}"}), "la recherche du vieux PDF")
     vieux = [n["id"] for n in d["files"]["nodes"]
