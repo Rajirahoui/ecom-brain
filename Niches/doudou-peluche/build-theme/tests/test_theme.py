@@ -307,6 +307,7 @@ def test_la_carte_du_guide_ne_s_affiche_que_la_ou_le_guide_part():
     assert (THEME / "assets" / nom).exists(), nom
     produit = (THEME / "sections/cl-produit.liquid").read_text()
     assert "render 'cl-guide-offert'" in produit, "la carte doit être rendue par la fiche"
+    assert ">Offert<" in carte and "#2A6E52" in carte, "la pastille verte « Offert » (Raji, 03/11)"
 
 
 def test_la_carte_du_guide_ne_promet_rien_sur_le_colis():
