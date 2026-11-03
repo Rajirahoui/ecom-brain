@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 27 livrée (10 sites), passe 28 lancée
+
+**Contexte.** Passe 27 sur 293 mots composés en français (camping-car et bateau, remorques, animaux, bassin et jardin, arrosage, terrasse, serrurerie, déco murale, mobilier, luminaires, enfant et bébé, accessoires homme, voyage, high-tech, jeux, barbecue et cuisine), lancée à 11:48.
+
+**Fait.**
+- 73 domaines au tri, triés sans sous-agent : 58 écartés (concessionnaires, salons, loueurs et racheteurs de camping-cars, vidangeurs, sociétés d'informatique). 15 contrôlés, dont 5 valides. La base publique a apporté 12 candidats.
+- 17 candidats neufs : 10 gardés (contreplaqué, lits pour chiens, souvenirs de naissance, balises de signalisation, petite maroquinerie, éclairage guinguette, matériel de barbier, bungalows de stockage, papiers peints panoramiques, coiffeuses), 7 écartés (mode, sacs et maquillage pour femme, parfums, pièces pour toutes les motos, magasin pour tous les véhicules de loisirs). Commit ab58bfc, page ouverte dans le Chrome de Raji. 1 283 sites rendus au total.
+
+**Prochaine étape.** Passe 28 lancée à 12:44 sur 280 mots composés en français (articles islamiques, scolaire, jeux et kits, impression 3D, électroménager, fitness, sports de combat, golf, camping, chasse, pêche, apiculture, poulailler, chevaux, serre et potager, bassin, sécurité au travail).
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 26 livrée (10 sites), passe 27 lancée
 
 **Contexte.** Passe 26 sur 299 mots composés en français (mode homme, bien-être, bureau, literie, sport, glisse, équitation, pêche, musique, atelier, plomberie, chauffage, arts de la table, emballage), lancée à 10:02. Capot fermé de 10:11 à 10:58 : la passe a repris seule au réveil.
