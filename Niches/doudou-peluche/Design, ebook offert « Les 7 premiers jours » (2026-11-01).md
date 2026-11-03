@@ -205,3 +205,32 @@ gestes, vérifiés sur le site servi :
 Conséquence directe : le seul circuit de livraison est désormais les deux blocs d'e-mail de
 `ebook/sortie/`, à coller à la main. Tant qu'ils ne sont pas collés, la carte de la fiche promet
 un cadeau que rien ne livre et doit sortir de la fiche.
+
+## 9. La bande des cadeaux inclus, 2026-11-03
+
+Raji a vu la rangée de tuiles de La Fontaine Chat et l'a voulue pour Calinuage. Maquette validée
+le jour même (`Niches/doudou-peluche/maquette-cadeaux/bande-cadeaux-inclus.html`), variante à trois
+tuiles, en ligne dans la foulée. Elle **remplace** la carte du guide : deux blocs qui annoncent le
+même cadeau se contrediraient.
+
+| Tuile | Barré | Pourquoi |
+|---|---|---|
+| Le guide des 7 premiers jours, 12 pages | aucun | il n'a jamais été vendu |
+| Un bon de 5 € | 5,00 € | c'est sa valeur réelle |
+| Livraison offerte, délai du réglage | aucun | elle est offerte à tout le monde |
+
+Pas de total annoncé en haut de bande, contrairement à la référence : avec deux lignes sans
+montant, il n'y a pas de somme à faire. Même règle que la décision n°7 du plan Chateliers du 02/11.
+
+**Le bon** est une remise de classe ORDER, un usage par cliente, code `MERCI5-TSW8X52A`. Le code est
+illisible exprès : un « MERCI5 » se tape au hasard, et le bon est réservé à celles qui ont commandé,
+comme le PDF. Les deux règles automatiques ont été passées en `orderDiscounts: true` pour qu'il se
+cumule avec les paliers, `productDiscounts` reste à `false` pour que les deux paliers continuent de
+s'exclure. Mesuré au panier réel : trois peluches, 79,70 devient 59,70, soit 15 € de palier plus 5 €
+de bon.
+
+Deux défauts corrigés après la première mise en ligne, mesurés sur le site servi : la couverture
+rendue à 72 px se lisait comme une page blanche, et les trois valeurs ne s'alignaient pas.
+
+Le circuit de livraison reste le même, et il reste à la main : tant que les deux blocs d'e-mail ne
+sont pas collés, ni le guide ni le bon ne partent, et la bande doit sortir de la fiche.
