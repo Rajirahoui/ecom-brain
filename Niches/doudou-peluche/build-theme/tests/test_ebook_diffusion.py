@@ -22,8 +22,22 @@ def test_le_bloc_est_conditionne_au_type_peluche():
 def test_les_deux_blocs_pointent_le_lien_stable_pas_le_cdn():
     for g in diffusion.GABARITS:
         bloc = diffusion.bloc_email(g)
-        assert "calinuage.com/guide-pdf" in bloc, g
+        assert diffusion.LIEN_PDF in bloc, g
         assert "cdn.shopify.com" not in bloc, g
+
+
+def test_le_lien_du_pdf_n_est_pas_devinable():
+    """Le guide est reserve aux clientes : /guide-pdf se tapait a la main (Raji, 03/11)."""
+    assert diffusion.CHEMIN_PDF != "/guide-pdf"
+    jeton = diffusion.CHEMIN_PDF.rsplit("-", 1)[-1]
+    assert len(jeton) >= 12 and jeton.isalnum(), diffusion.CHEMIN_PDF
+
+
+def test_la_page_ne_donne_pas_le_pdf():
+    """Seuls les deux e-mails portent le lien. La page le presente, elle ne le sert pas."""
+    page = diffusion.page_html(FAUX_APERCU)
+    assert diffusion.CHEMIN_PDF not in page
+    assert ".pdf" not in page
 
 
 def test_chaque_bloc_porte_ses_deux_marqueurs():
@@ -73,9 +87,9 @@ def test_la_page_ne_promet_ni_prix_ni_delai():
         assert interdit not in page, interdit
 
 
-def test_la_page_porte_le_lien_de_telechargement_et_le_contact():
+def test_la_page_dit_comment_recevoir_le_guide_et_donne_le_contact():
     page = diffusion.page_html(FAUX_APERCU)
-    assert "/guide-pdf" in page
+    assert "e-mail" in page and "commande" in page
     assert "contact@calinuage.com" in page
 
 

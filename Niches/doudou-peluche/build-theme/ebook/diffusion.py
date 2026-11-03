@@ -7,8 +7,13 @@ Le guide part avec les peluches seulement : la ligne bébé (langes, plaids, cou
 doudous plats) n'a ni rituel du soir ni enfant qui adopte. Le bloc teste donc le type
 du produit, comme celui de Chateliers teste le type « Arbre » (`arbre-a-chat/build-theme/guide_email.py`).
 
-Les e-mails pointent `calinuage.com/guide-pdf`, jamais le CDN : le jour où le PDF est
-remplacé, les e-mails déjà partis continuent de mener au bon fichier.
+Le guide est réservé aux clientes (Raji, 03/11) : le PDF ne se télécharge nulle part sur le site,
+son seul lien part dans les deux e-mails de commande. Un fichier des Fichiers Shopify reste
+servi à qui connaît son URL, on ne le verrouille pas sans app : il est donc déposé sous un nom
+tiré au hasard, et son lien stable porte un jeton. Introuvable, pas protégé.
+
+Les e-mails pointent ce lien, jamais le CDN : le jour où le PDF est remplacé, les e-mails déjà
+partis continuent de mener au bon fichier.
 
 La page est en noindex : `doudou-endormissement` et `laver-un-doudou`, publiés le 01/11,
 tiennent déjà ce terrain, et une page de plus leur mangerait leurs mots-clés. Le noindex est posé
@@ -29,7 +34,8 @@ SORTIE = ICI / "sortie"
 THEME_ASSETS = ICI.parent / "theme" / "assets"
 APERCU = "guide-apercu.png"
 
-LIEN_PDF = "https://calinuage.com/guide-pdf"
+CHEMIN_PDF = "/guide-7-premiers-jours-e397518fac9b08f7"
+LIEN_PDF = "https://calinuage.com" + CHEMIN_PDF
 LIEN_PAGE = "https://calinuage.com/pages/guide-7-premiers-jours"
 CONTACT = "contact@calinuage.com"
 
@@ -91,7 +97,7 @@ def bloc_email(gabarit):
                   <td class="button__cell"><a href="{LIEN_PDF}" class="button__text">Télécharger le guide (PDF)</a></td>
                 </tr>
               </table>
-              <p style="margin-top: 20px;">Il se lit aussi <a href="{LIEN_PAGE}">en ligne</a>.</p>
+              <p style="margin-top: 20px;">Ce lien est le vôtre, gardez-le : le guide n'est pas en téléchargement sur le site.</p>
             </td>
           </tr>
         </table>
@@ -107,15 +113,17 @@ def texte_page():
     """Le texte client de la page, isolé pour que le gate de copy puisse le lire."""
     return ("Un geste par jour pour que la peluche devienne la sienne. Sept repères courts, "
             "de la découverte du paquet au premier bain, plus un mémo à garder sur votre "
-            "téléphone. Le guide est offert avec chaque peluche, et il se lit ici sans rien donner "
-            "en échange. Une question sur votre enfant ou sur le modèle reçu, écrivez-nous.")
+            "téléphone. Le guide est réservé à nos clientes : il part par e-mail avec la commande, "
+            "il ne se télécharge pas ici. Voici deux de ses pages. Une question sur votre "
+            "enfant ou sur le modèle reçu, écrivez-nous.")
 
 
 def page_html(url_apercu):
     """Le corps de la page /pages/guide-7-premiers-jours. Le thème pose le titre et le fil."""
     return f"""<p>{texte_page()}</p>
 <p><img src="{url_apercu}" alt="Deux pages du guide Les 7 premiers jours" width="1000" height="704" loading="lazy" decoding="async"></p>
-<p><a class="btn" href="{LIEN_PDF}">Télécharger le guide (PDF)</a></p>
+<p><strong>Comment le recevoir :</strong> commandez une peluche. Le lien du PDF vous est envoyé
+par e-mail, avec la confirmation de commande, puis avec l'expédition.</p>
 <p>Une question ? <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 """
 

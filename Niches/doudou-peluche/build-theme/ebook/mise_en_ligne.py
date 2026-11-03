@@ -4,12 +4,14 @@
 
 Quatre gestes, rejouables, dans cet ordre :
   1. depose le PDF et l'apercu dans Fichiers Shopify (rien si un fichier du meme nom est deja en
-     ligne, sauf --remplacer) ;
-  2. pointe `https://calinuage.com/guide-pdf` sur le PDF. Les e-mails et la page citent ce lien,
-     jamais l'URL du CDN : le jour ou le PDF est remplace, ce qui est deja parti mene au bon
-     fichier ;
-  3. cree ou met a jour la page `/pages/guide-7-premiers-jours`, dont le corps vient de
-     `diffusion.page_html()`. Le noindex est pose dans le head par `snippets/cl-meta.liquid` ;
+     ligne, sauf --remplacer). Le PDF porte un nom tire au hasard : il est reserve aux clientes
+     (Raji, 03/11), et un fichier Shopify reste servi a qui connait son URL. Introuvable, pas
+     protege : sans app, on ne sait pas faire mieux ;
+  2. pointe le lien stable `diffusion.CHEMIN_PDF`, qui porte un jeton, sur le PDF. Seuls les deux
+     e-mails de commande le citent. Il remplace `/guide-pdf`, devine en une seconde, que ce
+     script supprime avec le PDF depose sous ce nom-la ;
+  3. cree ou met a jour la page `/pages/guide-7-premiers-jours`, qui presente le guide sans le
+     donner. Le noindex est pose dans le head par `snippets/cl-meta.liquid` ;
   4. depose `guide-couverture.png` dans les assets du theme MAIN : c'est l'image de la carte
      `cl-guide-offert`, qui ne doit pas afficher un carre vide le jour ou la fiche part.
 
@@ -33,11 +35,14 @@ import diffusion  # noqa: E402
 
 BOUTIQUE = "016bth-kb.myshopify.com"
 PDF = RACINE / "assets" / "guide-7-premiers-jours.pdf"
+NOM_DISTANT_PDF = "guide-7-premiers-jours-e397518fac9b08f7.pdf"   # jamais le nom local, trop devinable
 APERCU = RACINE / "theme" / "assets" / "guide-apercu.png"
 COUVERTURE = RACINE / "theme" / "assets" / "guide-couverture.png"
 THEME_ID = (RACINE / "theme" / ".theme_id").read_text().strip()
 
-CHEMIN_PDF = "/guide-pdf"
+CHEMIN_PDF = diffusion.CHEMIN_PDF
+ANCIEN_CHEMIN = "/guide-pdf"                       # public pendant 40 minutes le 03/11, supprime
+ANCIEN_PDF = "guide-7-premiers-jours.pdf"          # depose sous ce nom le meme jour, supprime
 HANDLE = "guide-7-premiers-jours"
 TITRE = "Les 7 premiers jours"
 
@@ -58,6 +63,8 @@ REDIRIGER = """mutation($r:UrlRedirectInput!){ urlRedirectCreate(urlRedirect:$r)
   urlRedirect{ id path target } userErrors{ message } } }"""
 REPOINTER = """mutation($id:ID!,$r:UrlRedirectInput!){ urlRedirectUpdate(id:$id, urlRedirect:$r){
   urlRedirect{ id path target } userErrors{ message } } }"""
+FICHIER_SUPPR = """mutation($ids:[ID!]!){ fileDelete(fileIds:$ids){ deletedFileIds userErrors{ message } } }"""
+REDIR_SUPPR = """mutation($ids:[ID!]!){ urlRedirectBulkDeleteByIds(ids:$ids){ job{ id } userErrors{ message } } }"""
 PAGES = """query($q:String!){ pages(first:5, query:$q){ nodes{ id handle title isPublished } } }"""
 PAGE_CREER = """mutation($page:PageCreateInput!){ pageCreate(page:$page){
   page{ id handle } userErrors{ field message } } }"""
@@ -96,7 +103,7 @@ def deja_en_ligne(env, fichier):
     return None
 
 
-def deposer(cible, fichier, mime):
+def deposer(cible, fichier, mime, nom):
     """POST multipart vers la cible signee. urllib ne sait pas le faire tout seul."""
     limite = "----calinuage"
     corps = b""
@@ -104,7 +111,7 @@ def deposer(cible, fichier, mime):
         corps += (f'--{limite}\r\nContent-Disposition: form-data; name="{p["name"]}"'
                   f'\r\n\r\n{p["value"]}\r\n').encode()
     corps += (f'--{limite}\r\nContent-Disposition: form-data; name="file"; '
-              f'filename="{fichier.name}"\r\nContent-Type: {mime}\r\n\r\n').encode()
+              f'filename="{nom}"\r\nContent-Type: {mime}\r\n\r\n').encode()
     corps += fichier.read_bytes() + f"\r\n--{limite}--\r\n".encode()
     req = urllib.request.Request(cible["url"], data=corps, headers={
         "Content-Type": f"multipart/form-data; boundary={limite}"})
@@ -113,14 +120,15 @@ def deposer(cible, fichier, mime):
             arret(f"le depot de {fichier.name}", r.status)
 
 
-def televerser(env, fichier, resource, mime, alt=None):
+def televerser(env, fichier, resource, mime, alt=None, nom=None):
     """Depose le fichier et attend qu'il soit READY : son URL n'existe pas avant."""
+    nom = nom or fichier.name
     d = donnees(graphql(env, CIBLE, {"input": [{
-        "resource": resource, "filename": fichier.name, "mimeType": mime,
+        "resource": resource, "filename": nom, "mimeType": mime,
         "httpMethod": "POST", "fileSize": str(fichier.stat().st_size)}]}), "la cible de depot")
     cible = erreurs(d["stagedUploadsCreate"], "la cible de depot")["stagedTargets"][0]
-    deposer(cible, fichier, mime)
-    entree = {"originalSource": cible["resourceUrl"], "contentType": resource}
+    deposer(cible, fichier, mime, nom)
+    entree = {"originalSource": cible["resourceUrl"], "contentType": resource, "filename": nom}
     if alt:
         entree["alt"] = alt
     d = donnees(graphql(env, CREER, {"files": [entree]}), f"la creation de {fichier.name}")
@@ -135,16 +143,33 @@ def televerser(env, fichier, resource, mime, alt=None):
     arret(f"l'attente de {fichier.name}", "toujours pas READY apres deux minutes")
 
 
-def fichier(env, chemin, resource, mime, remplacer, alt=None):
+def fichier(env, chemin, resource, mime, remplacer, alt=None, nom=None):
     if not chemin.exists():
         arret("les fichiers locaux", f"{chemin} est absent")
-    existant = None if remplacer else deja_en_ligne(env, chemin)
+    existant = None if remplacer else deja_en_ligne(env, Path(nom or chemin.name))
     if existant:
         print(f"deja en ligne  {chemin.name}")
         return url_du_noeud(existant)
-    url = televerser(env, chemin, resource, mime, alt)
+    url = televerser(env, chemin, resource, mime, alt, nom)
     print(f"depose         {chemin.name}")
     return url
+
+
+def retirer_public(env):
+    """Le PDF et le lien courts, exposes publiquement le 03/11 : on les retire."""
+    d = donnees(graphql(env, REDIRECTIONS, {"q": f"path:{ANCIEN_CHEMIN}"}), "la lecture des redirections")
+    vieilles = [n["id"] for n in d["urlRedirects"]["nodes"] if n["path"] == ANCIEN_CHEMIN]
+    if vieilles:
+        erreurs(donnees(graphql(env, REDIR_SUPPR, {"ids": vieilles}), "la suppression du lien public")
+                ["urlRedirectBulkDeleteByIds"], "la suppression du lien public")
+        print(f"supprime       {ANCIEN_CHEMIN}")
+    d = donnees(graphql(env, CHERCHER, {"q": f"filename:{Path(ANCIEN_PDF).stem}"}), "la recherche du vieux PDF")
+    vieux = [n["id"] for n in d["files"]["nodes"]
+             if n.get("id") and (url_du_noeud(n) or "").split("/")[-1].split("?")[0] == ANCIEN_PDF]
+    if vieux:
+        erreurs(donnees(graphql(env, FICHIER_SUPPR, {"ids": vieux}), "la suppression du vieux PDF")["fileDelete"],
+                "la suppression du vieux PDF")
+        print(f"supprime       {ANCIEN_PDF}")
 
 
 def redirection(env, cible):
@@ -200,7 +225,8 @@ def main(args):
     remplacer = "--remplacer" in args
     env = charger_env("~/.shopify-calinuage.env")
     verifier_boutique(env, BOUTIQUE)
-    url_pdf = fichier(env, PDF, "FILE", "application/pdf", remplacer)
+    retirer_public(env)
+    url_pdf = fichier(env, PDF, "FILE", "application/pdf", remplacer, nom=NOM_DISTANT_PDF)
     url_apercu = fichier(env, APERCU, "IMAGE", "image/png", remplacer,
                          alt="Deux pages du guide Les 7 premiers jours")
     redirection(env, url_pdf)
@@ -210,6 +236,7 @@ def main(args):
     print("PDF    ", url_pdf)
     print("apercu ", url_apercu)
     print("page    https://calinuage.com/pages/" + HANDLE)
+    print("lien des e-mails, a ne pas publier :", diffusion.LIEN_PDF)
     print()
     print("Reste a coller a la main, admin > Parametres > Notifications :")
     for nom in diffusion.GABARITS:
