@@ -116,7 +116,7 @@
       },
       {
         "q": "Où puis-je trouver des pièces détachées pour mon arbre à chat ?",
-        "a": "Cherchez d'abord auprès de la marque de votre arbre. À défaut, un poteau vissé standard se remplace par un poteau de rechange de même diamètre, comme ceux de notre collection."
+        "a": "Cherchez d'abord auprès de la marque de votre arbre. À défaut, mesurez le diamètre et le filetage de votre poteau avant de commander : la compatibilité se vérifie. Nos poteaux de rechange mesurent 6,5 cm de diamètre."
       },
       {
         "q": "Où trouver de la corde sisal ?",
@@ -146,7 +146,7 @@
     "faq": [
       {
         "q": "Quelle fréquence nettoyer la litière ?",
-        "a": "Retirez les déjections chaque jour et videz le bac entièrement selon le type de litière : une agglomérante se change moins souvent qu'une litière non agglomérante, qui se remplace vite."
+        "a": "Retirez les déjections chaque jour. Videz et lavez le bac en entier quand le fond reste humide ou que l'odeur persiste après le retrait : une agglomérante s'y prête moins souvent qu'une litière non agglomérante, qui se sature vite."
       },
       {
         "q": "Comment bien nettoyer la litière du chat ?",
@@ -284,7 +284,7 @@
       },
       {
         "q": "À quelle fréquence faut-il couper les griffes d'un chat ?",
-        "a": "Elle varie selon l'usure naturelle du chat. Contrôlez-les régulièrement et ne coupez que la pointe, loin de la partie rosée où se trouvent les vaisseaux."
+        "a": "Pas selon un calendrier, mais selon le contrôle : regardez les griffes régulièrement et ne coupez que lorsqu'elles accrochent, claquent ou courbent. Coupez la pointe seule, loin de la partie rosée où se trouvent les vaisseaux."
       }
     ],
     "publish": "2026-11-27T08:00:00Z"
