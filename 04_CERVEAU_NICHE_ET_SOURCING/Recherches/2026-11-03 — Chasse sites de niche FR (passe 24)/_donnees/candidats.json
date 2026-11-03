@@ -1,0 +1,644 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "tractive.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03326335210202595329/creative/CR15817634406727680001?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR03326335210202595329",
+   "nom": "Tractive GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 47,
+   "titres": [
+    "shipping costs",
+    "vulnerability disclosure",
+    "live pet gps tracking for dogs and cats",
+    "health monitoring for dogs and cats",
+    "bark monitoring",
+    "tractive vs airtag",
+    "virtual fences",
+    "danger reports",
+    "why tractive",
+    "mounting clip",
+    "clips gps lte",
+    "spare clips"
+   ]
+  }
+ },
+ {
+  "domaine": "terredoc.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01462876237658587137/creative/CR10613740602262552577?region=FR",
+   "debut": "2024-04-29",
+   "fin": "2026-11-01",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR01462876237658587137",
+   "nom": "terre d'Oc"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 487,
+   "titres": [
+    "nouveaux produits",
+    "whislist list",
+    "whislist view",
+    "cartes cadeaux",
+    "asaki the vert bio",
+    "rooibos bio vanille",
+    "the blanc bio",
+    "the noir bio",
+    "thes noirs bio",
+    "the bleu vert bio",
+    "the vert bio",
+    "boule the"
+   ]
+  }
+ },
+ {
+  "domaine": "rcteam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02777984640894369793/creative/CR11019752691206193153?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 250000,
+   "aff_max": 300000,
+   "annonceur": "AR02777984640894369793",
+   "nom": "RC TEAM"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 947,
+   "titres": [
+    "absima ciseaux lexan",
+    "ofna convertisseur vers mm",
+    "hpi jantes warlock 83x56mm chrome x2",
+    "hpi pneus dirt claws 145x84mm x2",
+    "absima clips carrosserie grand argent x10",
+    "hpi couronne dts savage",
+    "hpi roulement one way",
+    "hpi pneus phlatline 140x70mm x2",
+    "hpi lanceur nitro star",
+    "hpi kit pignons differentiel conique",
+    "hpi filtre air",
+    "hpi contre ecrou collerette m5x8mm z680"
+   ]
+  }
+ },
+ {
+  "domaine": "caudalie.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03011530050324398081/creative/CR15730903555139174401?region=FR",
+   "debut": "2023-05-12",
+   "fin": "2026-11-01",
+   "aff_min": 500000,
+   "aff_max": 600000,
+   "annonceur": "AR03011530050324398081",
+   "nom": "Caudalie SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "CAUDALIE : Soins de la peau & expertise dermatologique",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "vallon.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR14744467214992146433/creative/CR06191276617965240321?region=FR",
+   "debut": "2023-09-20",
+   "fin": "2026-11-01",
+   "aff_min": 45000,
+   "aff_max": 50000,
+   "annonceur": "AR14744467214992146433",
+   "nom": "Vallon B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 58,
+   "titres": [
+    "mountain glasses",
+    "glacier glasses",
+    "waylons",
+    "watchtowers",
+    "ski aviators",
+    "mini waylons",
+    "junior waylons",
+    "heron ocean",
+    "surf aviators",
+    "howlin",
+    "stairways",
+    "freebirds"
+   ]
+  }
+ },
+ {
+  "domaine": "nilabeautys.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06589580065246281729/creative/CR17329364935305592833?region=FR",
+   "debut": "2024-03-17",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR06589580065246281729",
+   "nom": "Nilabeautys"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 985,
+   "titres": [
+    "creme au nila bleu",
+    "gommage au nila",
+    "pack soin matin au nila",
+    "creme au nila louban dakar",
+    "savon poudre nila bleu 100g",
+    "savon nila bleu 100g eclat douceur",
+    "savon noir au nila 200g",
+    "poudre nila bleu 100g eclat teint",
+    "lait corporel nila bleu 250ml",
+    "tabrima au poudre de nila",
+    "gommage nila bleu sel marin 180g",
+    "chantilly nila bleu"
+   ]
+  }
+ },
+ {
+  "domaine": "boiscenter.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11083614147613556737/creative/CR06069003228375154689?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR11083614147613556737",
+   "nom": "BOIS CENTER"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 450,
+   "titres": [
+    "nos produits",
+    "terrasse bois",
+    "bardage bois",
+    "bois construction",
+    "bois exterieur",
+    "bois interieur",
+    "demande informations",
+    "bonnes affaires",
+    "les points de retrait",
+    "bardage bois exterieur vertical",
+    "terrasse bois exotique ipe",
+    "parquet rustique avec systeme clic"
+   ]
+  }
+ },
+ {
+  "domaine": "tectake.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10107759266854076417/creative/CR15649071904025739265?region=FR",
+   "debut": "2025-12-19",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR10107759266854076417",
+   "nom": "TecTake GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "comptoirdesplantes.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12151748015635300353/creative/CR10507745138724306945?region=FR",
+   "debut": "2023-08-03",
+   "fin": "2026-11-01",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR12151748015635300353",
+   "nom": "Comptoir des plantes"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 253,
+   "titres": [
+    "aliment complementaire mineral",
+    "avant mise bas complementation",
+    "vermifuge bio vache",
+    "equilibre digestif",
+    "troubles digestifs",
+    "digestion rumination",
+    "germes ensemencement veau",
+    "equilibre digestif thym",
+    "equilibre digestif ail",
+    "equilibre immunitaire",
+    "complementation avant mise bas",
+    "equilibre digestif ovins caprins"
+   ]
+  }
+ },
+ {
+  "domaine": "wrs.it",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13827224859567980545/creative/CR07854735628007636993?region=FR",
+   "debut": "2023-04-18",
+   "fin": "2026-11-01",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR13827224859567980545",
+   "nom": "WRS s.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Vendita Accessori Moto e ricambi moto sportive, da turismo ed Harley",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "noxoutdoorkitchens.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10652065677776519169/creative/CR00236920643839328257?region=FR",
+   "debut": "2026-05-14",
+   "fin": "2026-11-01",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR10652065677776519169",
+   "nom": "REALE PATRIMOINE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 60,
+   "titres": [
+    "votre projet",
+    "your project",
+    "creneaux de pose",
+    "installation slots",
+    "echange decouverte",
+    "discovery call",
+    "legal notice",
+    "privacy policy",
+    "devenir revendeur",
+    "les sables olonne",
+    "cedric corse piscine",
+    "pacy sur eure"
+   ]
+  }
+ },
+ {
+  "domaine": "carbinstore.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18379076674982510593/creative/CR15639083691290918913?region=FR",
+   "debut": "2026-03-09",
+   "fin": "2026-11-01",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR18379076674982510593",
+   "nom": "Grupo Algatec S.L"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 936,
+   "titres": [
+    "gamo shadow",
+    "gamo hunter",
+    "gamo cfx",
+    "gamo maxima",
+    "pantalon deerhunter canopy",
+    "gamo ts target shooting cal 5mm ud",
+    "banco arma visor gamo",
+    "abatible rata gamo",
+    "gamo red fire cal 5mm",
+    "marsupio suede pf",
+    "aitor jungle king ii negro",
+    "gamo compact"
+   ]
+  }
+ },
+ {
+  "domaine": "european-umbrellas.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04589076606206607361/creative/CR17684852729786138625?region=FR",
+   "debut": "2025-10-17",
+   "fin": "2026-11-02",
+   "aff_min": 200000,
+   "aff_max": 225000,
+   "annonceur": "AR04589076606206607361",
+   "nom": "Schirm Oertel, Inh. Dorrit Gramke e.Kfr."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 154,
+   "titres": [
+    "brigg prince of wales",
+    "brigg hickory wood",
+    "brigg oak wood",
+    "brigg cherry wood",
+    "brigg ash wood",
+    "oertel handmade no leather stripes",
+    "oertel handmade classic maple ribs",
+    "oertel handmade classic",
+    "oertel handmade sport tartan brown geen",
+    "oertel handmade sport stripes red beige",
+    "oertel handmade sport pin stripes olive blue",
+    "oertel handmade classic ladies uni red"
+   ]
+  }
+ }
+]

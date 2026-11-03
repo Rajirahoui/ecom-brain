@@ -1,0 +1,93 @@
+[
+ {
+  "domaine": "tractive.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de traceurs GPS pour animaux"
+ },
+ {
+  "domaine": "terredoc.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "thés et infusions (alimentaire)"
+ },
+ {
+  "domaine": "rcteam.fr",
+  "garde": true,
+  "niche": "voitures radiocommandées et leurs pièces",
+  "vendeur": "RC TEAM, boutique Shopify de 947 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "caudalie.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "vallon.com",
+  "garde": true,
+  "niche": "lunettes de soleil (marque propre)",
+  "vendeur": "Vallon B.V., société néerlandaise, boutique Shopify de 58 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "nilabeautys.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cosmétiques au nila (gate HALAL)"
+ },
+ {
+  "domaine": "boiscenter.com",
+  "garde": true,
+  "niche": "bois de terrasse et bardage",
+  "vendeur": "BOIS CENTER, 450 produits, avec des points de retrait",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "tectake.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "généraliste (maison, jardin, sport)"
+ },
+ {
+  "domaine": "comptoirdesplantes.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "compléments alimentaires pour le bétail (pas un objet)"
+ },
+ {
+  "domaine": "wrs.it",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin d'accessoires et de pièces pour toutes les motos (site illisible pour moi, jugé sur son titre)"
+ },
+ {
+  "domaine": "noxoutdoorkitchens.com",
+  "garde": true,
+  "niche": "cuisines d'extérieur",
+  "vendeur": "REALE PATRIMOINE, fabricant aux Sables-d'Olonne, pose et revendeurs",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "carbinstore.com",
+  "garde": true,
+  "niche": "carabines à air comprimé et équipement de tir",
+  "vendeur": "Grupo Algatec S.L., société espagnole, boutique Shopify de 936 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "european-umbrellas.com",
+  "garde": true,
+  "niche": "parapluies faits main",
+  "vendeur": "Schirm Oertel (Dorrit Gramke, entreprise individuelle allemande), boutique Shopify de 154 produits",
+  "raison": "vend un objet d'une seule famille"
+ }
+]
