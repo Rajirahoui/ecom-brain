@@ -46,7 +46,7 @@ Volumes Ubersuggest FR, locId 2250, graphie sans accents, relevé du 2026-11-03.
 | 2 | `comment-faire-dormir-bebe` | comment faire dormir bebe | 880 | 13 | dans son lit 210+110 · musique pour 210 · faire dormir bebe 170 (**~1 580**) | `doudou` | `doudou-endormissement` parle du rôle du doudou, celui-ci de la méthode du coucher |
 | 3 | `sieste-bebe-3-mois` | sieste bebe 3 mois | 480 | 18 | combien de sieste 3 mois 90 · nombre de sieste 3 mois 20 · duree 20 (**~610**) | `doudou-plat` | aucun article sommeil à 3 mois |
 | 4 | `sieste-bebe-1-an` | sieste bebe 1 an | 480 | 25 | combien de sieste 1 an 90 · heure 40 · rythme 30 · duree 40 (**~680**) | `peluche-lapin` | aucun |
-| 5 | `sieste-bebe-9-mois` | sieste bebe 9 mois | 320 | 14 | heure sieste 9 mois 30 (**350**) | `doudou-ours` | aucun |
+| 5 | `sieste-bebe-9-mois` | sieste bebe 9 mois | 320 | 14 | heure sieste 9 mois 30 (**350**) | `doudou-plat` | aucun. Collection corrigée le 03/11 : `doudou-ours` existe mais ne porte aucun produit ACTIVE |
 | 6 | `bebe-pleure-la-nuit` | bebe pleure la nuit | 260 | 14 | pourquoi les bebe pleurent 50 · que faire 30 · sans raison 30 · en dormant 20 (**~390**) | `doudou` | distinct de `regression-sommeil-bebe` (une étape datée) et de `dette-de-sommeil-bebe` (un cumul) |
 | 7 | `cadeau-naissance-maman` | cadeau de naissance pour maman | 1 600 | 15 | pour la maman 1 000 · meilleur pour la maman 170 · idee pour la maman 90 · tradition 90+70 (**~3 020**) | `cadeau-naissance` | les deux articles cadeau en ligne visent la filleule et l'original, pas la mère |
 | 8 | `cadeau-naissance-papa` | cadeau de naissance pour le papa | 720 | 34 | papa 390 · idee pour le papa 30 · pour un papa 30 (**~1 170**) | `coffret-naissance` | aucun |
@@ -65,7 +65,7 @@ Chaque article porte un lien vers un guide **déjà en ligne le jour de sa parut
 | 2 | `doudou-endormissement` (en ligne) | couverture doudou |
 | 3 | #1 `sieste-bebe` (19/11) | doudou plat lapin |
 | 4 | #1 (19/11) | peluche lapin allongée |
-| 5 | #1 (19/11) | couverture doudou ours |
+| 5 | #1 (19/11) | un doudou plat de `cibles.json` |
 | 6 | `regression-sommeil-bebe` (06/11) | doudou plat |
 | 7 | `cadeau-naissance-filleule` (en ligne) | doudou oie personnalisé |
 | 8 | `cadeau-naissance-original` (05/11) | coffret |
