@@ -8,6 +8,19 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 29 livrée (5 sites), sélection et CPC pour Raji, passe 30 lancée
+
+**Contexte.** Passe 29 sur 272 mots composés en français, lancée à 13:46. En parallèle, Raji a relu ses sites validés et commencé une sélection finale.
+
+**Fait.**
+- Page de ses 59 sites validés avec l'annonce de preuve et la page de toutes les pubs de chaque annonceur : `Recherches/Sites validés par Raji — campagnes Google Ads.html` (script `page_valides.py` du scratchpad, commit d7bab89).
+- Sélection de Raji notée dans `Recherches/_selection-raji.tsv` : laboutiqueduchapeau.com (c'est le béret qui l'attire), lacravatefrancaise.fr (cravates), coconberceau.com (gigoteuses). Il juge les quatre boutiques de niche, monbeauberet.com compris (à confirmer).
+- Google Trends France sur 5 ans (fichiers de Raji) : cravate en hausse (+15 % sur un an, record en décembre 2025, pics décembre et mai-juin), gigoteuse en hausse en 2026 (pics septembre-octobre et janvier), béret stable et très saisonnier (novembre-décembre). Recommandation : cravate, puis gigoteuse, puis béret (images surtout féminines, gate HALAL).
+- CPC relevés dans le Planificateur de mots-clés du compte Estrora (France, français ; il était sur Belgique et néerlandais), 100 idées par mot, moyenne pondérée par le volume sans marques ni « femme » : gigoteuse 0,36 € (mot principal 0,41 €, ~134 000 recherches par mois), béret 0,44 € (0,49 €, ~42 000), cravate 0,91 € (1,19 €, ~64 000). Accès par un relais local vers l'extension Playwright de son Chrome, avec le nouveau jeton qu'il a donné.
+- Passe 29 : 30 domaines au tri (surtout des loueurs de monte-meubles), 8 gardés ; 14 candidats, 5 gardés (gazon synthétique, équipement motard, meubles de rangement, bornes d'arcade, coupons de tissu), 9 écartés (bijoux, mode femme, vin, marques connues, services). Commit d2ef069. 1 294 sites rendus au total.
+
+**Prochaine étape.** Passe 30 lancée à 14:39 sur 245 mots composés en français (beaux-arts, couture, loisirs créatifs, modélisme, astronomie, radio, salle de bain, chaussures et vêtements homme, cadeaux personnalisés, bureau, sommeil, literie).
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 28 livrée (6 sites), 4 choix de Raji, passe 29 lancée
 
 **Contexte.** Passe 28 sur 280 mots composés en français (articles islamiques, scolaire, jeux, impression 3D, électroménager, fitness, sports de combat, golf, camping, chasse, pêche, apiculture, poulailler, chevaux, serre et potager, bassin, sécurité au travail), lancée à 12:44. Raji a demandé les pages des passes 18 à 27 dans l'ordre (ouvertes à 12:5x dans son Chrome) et les relit.
