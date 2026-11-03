@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passes arrêtées sur ordre de Raji
+
+**Contexte.** À 22:38, Raji a écrit « arrête les passes stp stop ». La passe 34 tournait depuis 22:18 (410 composés courts, 600 fichiers de base relus).
+
+**Fait.**
+- Passe 34 coupée proprement : le Python et le Node arrêtés par SIGTERM, aucun Chrome sans fenêtre restant, le verrou du processus mort retiré, le registre relu sans erreur. Rien n'a été livré pour la passe 34.
+- La règle HALAL ayant été supprimée à 19:06 (autre session), les mentions HALAL ont été retirées de la note de la passe 33 (commit 4c966d5). merrachi.com, écarté ce soir à ce titre, reste à livrer.
+- 71 sites écartés au jugement pour la seule règle HALAL (passes 1 à 33) sont listés dans `Recherches/_rattrapage-halal-a-faire.tsv` pour une passe de rattrapage ; les cas de contrefaçon probable restent écartés.
+
+**Prochaine étape.** Plus aucune passe sans demande de Raji. À lui de dire s'il veut le rattrapage HALAL et la reprise de la chasse.
+
 ## [2026-11-03] — Chasse aux sites de niche : la base publique se relit ; passe 33 livrée (19 sites), passe 34 lancée
 
 **Contexte.** Passe 33 sur 300 composés courts et 300 fichiers de base (2617 à 2916), lancée à 17:37 : zéro candidat neuf.
