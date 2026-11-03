@@ -1,0 +1,86 @@
+[
+ {
+  "domaine": "le-besson.com",
+  "garde": true,
+  "niche": "outils de taille et leurs pièces de rechange (sécateurs, coupe-branches)",
+  "vendeur": "BESSON, 1 826 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "noixdarec.com",
+  "garde": true,
+  "niche": "maroquinerie et bagagerie de marques",
+  "vendeur": "sarl noix d'arec, 2 259 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "commentfer.fr",
+  "garde": true,
+  "niche": "profilés métalliques (cornières, tubes, fers)",
+  "vendeur": "Comment fer, 405 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "germancarparts-tuning.eu",
+  "garde": true,
+  "niche": "pièces de tuning pour voitures allemandes",
+  "vendeur": "GermanCarParts B.V., société néerlandaise, 1 163 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "franklinpetfood.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "croquettes pour animaux (alimentaire)"
+ },
+ {
+  "domaine": "duux.com",
+  "garde": true,
+  "niche": "ventilateurs, humidificateurs et purificateurs d'air (marque propre)",
+  "vendeur": "Duux B.V., société néerlandaise, boutique Shopify de 333 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "madeleinejeux-shop.fr",
+  "garde": true,
+  "niche": "jeux et équipements pour aires de jeux et cours d'école",
+  "vendeur": "Madeleine Jeux, 380 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "maxandthecity.com",
+  "garde": true,
+  "niche": "stickers réfléchissants et casques pour le vélo en ville",
+  "vendeur": "Max and The City, boutique Shopify de 990 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "shopforcovers.com",
+  "garde": true,
+  "niche": "housses de protection (supposé d'après le nom)",
+  "vendeur": "Shop for Covers BV, société néerlandaise (site illisible pour moi : page Cloudflare, jugé sur son nom)",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "sotel.de",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "magasin d'électronique de toutes sortes"
+ },
+ {
+  "domaine": "lit-cabane-cabania.com",
+  "garde": true,
+  "niche": "lits cabanes pour enfant",
+  "vendeur": "Victor GENANS BOITEUX, entreprise individuelle, boutique Shopify de 83 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "le-filtre-a-eau.com",
+  "garde": true,
+  "niche": "filtres à eau",
+  "vendeur": "AFIMO, 132 produits",
+  "raison": "vend un objet d'une seule famille"
+ }
+]

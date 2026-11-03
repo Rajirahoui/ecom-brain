@@ -1,0 +1,644 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "le-besson.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR15308473249331937281/creative/CR06552188457924427777?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR15308473249331937281",
+   "nom": "BESSON"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1826,
+   "titres": [
+    "enclume de rechange pour secateur lowe",
+    "lame de rechange pour secateur lowe",
+    "boulon ecrou pour secateur lowe",
+    "vis enclume pour secateur lowe",
+    "ressort vis pour secateur lowe",
+    "lame pour coupe branche freund",
+    "boulon articulation ecrou rondelle",
+    "scie gomtaro pour bois vert dents sur cm",
+    "lame de rechange pour gomtaro bois vert dents",
+    "scie gomtaro de 30cm pour bois sec silky",
+    "lame de rechange gomtaro pour bois sec dents",
+    "lame de rechange pour scie pliante f180 silky"
+   ]
+  }
+ },
+ {
+  "domaine": "noixdarec.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04578775092787412993/creative/CR10931524579658563585?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR04578775092787412993",
+   "nom": "sarl noix d'arec"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2259,
+   "titres": [
+    "eastpak padded sunday grey",
+    "eastpak pinnacle noir",
+    "eastpak benchmark sunday grey",
+    "ateliers foures baroudeur porte monnaie fer cheval eleos f92",
+    "ateliers foures baroudeur grand portefeuille promethee f9226",
+    "ateliers foures baroudeur grand portefeuille cartes de credi",
+    "ateliers foures baroudeur holster porte droite gauche dionys",
+    "ateliers foures baroudeur pochette mini croisee f9007 noir",
+    "lancaster basic et sport pompon sac porte croise noir",
+    "ateliers foures baroudeur porte monnaie fer cheval eleos f92",
+    "ateliers foures baroudeur grand portefeuille cartes f9120 co",
+    "ateliers foures baroudeur grand portefeuille promethee f9226"
+   ]
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "commentfer.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02167868387420536833/creative/CR04851179613964992513?region=FR",
+   "debut": "2023-11-09",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR02167868387420536833",
+   "nom": "Comment fer"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 405,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "corniere alu 50x50",
+    "corniere alu 40x40",
+    "tube carre inox mm",
+    "fer carre alu 12x12 mm",
+    "corniere alu 20x20",
+    "corniere alu 25x25",
+    "corniere alu 30x30",
+    "corniere alu 60x60",
+    "corniere inegale alu 20x15",
+    "corniere inegale alu 30x20"
+   ]
+  }
+ },
+ {
+  "domaine": "germancarparts-tuning.eu",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17594067102652694529/creative/CR06808383463289257985?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR17594067102652694529",
+   "nom": "GermanCarParts B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 1163,
+   "titres": [
+    "mercedes benz",
+    "gla glc gl glk klasse",
+    "ml klasse",
+    "sl klasse",
+    "slk klasse",
+    "clk klasse",
+    "cls klasse",
+    "sprinter viano vito klasse",
+    "bmw serie",
+    "w176 klasse heute",
+    "w203 klasse",
+    "w204 klasse"
+   ]
+  }
+ },
+ {
+  "domaine": "franklinpetfood.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03449965740738740225/creative/CR08464052296009908225?region=FR",
+   "debut": "2024-06-20",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03449965740738740225",
+   "nom": "FRANKLIN PET FOOD"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 159,
+   "titres": [
+    "croquettes chien adulte digestion sensible",
+    "croquettes chaton poulet saumon carotte",
+    "poulet courge myrtille",
+    "saumon truite persil",
+    "canard pomme carotte",
+    "poulet thon saumon",
+    "dinde courge poire",
+    "poulet saumon fenouil",
+    "huile de chanvre",
+    "complement elixir felin",
+    "sacs crottes",
+    "saumon courge camomille"
+   ]
+  }
+ },
+ {
+  "domaine": "duux.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04972019687069057025/creative/CR04605910593084325889?region=FR",
+   "debut": "2023-09-26",
+   "fin": "2026-11-02",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR04972019687069057025",
+   "nom": "Duux B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 333,
+   "titres": [
+    "filter cartridge for tag",
+    "in hepa activated carbon filter for sphere",
+    "sense hygrometer thermometer",
+    "aromatherapy for air purifier humidifier",
+    "storage bag for whisper family",
+    "hepa h13 activated carbon filter for bright",
+    "dock battery pack for whisper flex ultimate gen",
+    "pet nylon filter for ovi",
+    "filter capsules for beam mini",
+    "dock battery pack for whisper flex",
+    "insulation sleeve for exhaust hose mobile airco conditioner",
+    "filter capsules for beam"
+   ]
+  }
+ },
+ {
+  "domaine": "madeleinejeux-shop.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11168383023781511169/creative/CR14731059460965400577?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR11168383023781511169",
+   "nom": "Madeleine Jeux"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 380,
+   "titres": [
+    "accessoires de piste de balle magnetique",
+    "protection de descente eau pluviale",
+    "protection de poteau ipe",
+    "lot de anneaux en pvc antiderapants",
+    "protection de radiateur en tubes pvc",
+    "jeu de morpion geant",
+    "kit chasubles et balle velcros",
+    "tuyau geant metres pour jeux cooperatifs",
+    "banc exterieur assise reglable maternelle",
+    "cordes ondulatoires de cooperation",
+    "anneau de cooperation xxl",
+    "bande de cooperation metres"
+   ]
+  }
+ },
+ {
+  "domaine": "maxandthecity.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13550529803500650497/creative/CR00467654662166675457?region=FR",
+   "debut": "2023-05-08",
+   "fin": "2026-11-01",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR13550529803500650497",
+   "nom": "Max and The City"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 990,
+   "titres": [
+    "sticker reflechissant glace",
+    "sticker reflechissant ooto",
+    "sticker reflechissant eclair",
+    "sticker reflechissant lets ride",
+    "sticker reflechissant cassette",
+    "sticker reflechissant",
+    "sticker reflechissant phone",
+    "sticker reflechissant bird",
+    "casque thousand heritage",
+    "gants thousand little five creme mitaines cuir",
+    "gants courier stealth black mitaines cuir",
+    "gants thousand de franc mitaines cuir"
+   ]
+  }
+ },
+ {
+  "domaine": "shopforcovers.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06401945279230115841/creative/CR08300077694553423873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR06401945279230115841",
+   "nom": "Shop for Covers BV"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "sotel.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10498504808644739073/creative/CR14210053196084150273?region=FR",
+   "debut": "2024-02-12",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR10498504808644739073",
+   "nom": "Sotel GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": "Sotel.de | Startseite | Technikfachhandel seit 1973",
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "lit-cabane-cabania.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR12924448177335042049/creative/CR12214637821591289857?region=FR",
+   "debut": "2026-04-10",
+   "fin": "2026-11-03",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR12924448177335042049",
+   "nom": "Victor GENANS BOITEUX"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 83,
+   "titres": [
+    "lit cabane paris modele montessori",
+    "lit cabane chamonix",
+    "lit cabane chamonix etage",
+    "lit cabane oleron",
+    "lit cabane sherwood",
+    "lit cabane sherwood etage",
+    "coussin patchwork",
+    "coussin feuille en velours",
+    "coussin boho brode",
+    "coussin velours doux caramel avec franges",
+    "tipi amis de la foret",
+    "tipi uni beige"
+   ]
+  }
+ },
+ {
+  "domaine": "le-filtre-a-eau.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16752890129869176833/creative/CR05989781663247237121?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 1000000,
+   "aff_max": 1250000,
+   "annonceur": "AR16752890129869176833",
+   "nom": "AFIMO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 132,
+   "titres": [
+    "container big blue pouces charbon actif granules rechargeabl",
+    "cartouche anti sediments big blue pouces microns",
+    "anti calcaire magnetique pour flexible de douche pouce",
+    "cartouche inox lavable microns",
+    "armature pour manchon inox",
+    "ouble porte filtre eau pouce",
+    "pack double porte filtre big blue pouces pouce avec cartouch",
+    "kit de cartouches pour porte filtre triple standard",
+    "cartouche charbon actif kdf microns",
+    "lot de cartouches sediments bobinees microns",
+    "kit de cartouches charbon standard container charbon kdf 350",
+    "conteneur cartouche polyphosphates anti calcaire"
+   ]
+  }
+ }
+]
