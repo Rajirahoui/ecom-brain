@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 31 livrée (7 sites), passe 32 lancée sur des composés courts
+
+**Contexte.** Passe 31 sur 236 mots composés en français (mobilier par style, éclairage, café, jardin, animaux, confort, sécurité, bagagerie, camping, auto), lancée à 15:44.
+
+**Fait.**
+- Les composés de 3 ou 4 mots (« chaise-de-salle-a-manger ») ne figurent presque jamais dans un nom de domaine : 3 domaines seulement au tri, 2 gardés. Les candidats viennent maintenant surtout de la base publique.
+- 16 candidats neufs : 7 gardés (robotique éducative, cordes d'instruments, spots LED d'extérieur, pieds de table, cabines acoustiques de bureau, pianos, luminaires), 8 écartés (cartes de jeux numériques, chantier toutes sortes, golf de toutes marques, cosmétiques, onglerie, compléments, concept store, catalogue de jardin mélangé), 1 laissé en attente (vieffetrade.com, sans plan, nom muet). Commit 17250ff. 1 310 sites rendus au total.
+- Raji a rouvert les pages concurrents gigoteuse et béret.
+
+**Prochaine étape.** Passe 32 lancée à 16:31 sur 300 composés courts de deux mots (produit + matière, style ou public, sans « de ») et 200 fichiers de base au lieu de 100. 710 autres composés de ce type sont en réserve (`scratchpad/p33-reserve.txt`).
+
 ## [2026-11-03] — Gigoteuse ou béret : concurrents Shopping validés ; chasse : passe 30 livrée (9 sites), passe 31 lancée
 
 **Contexte.** Raji hésite entre béret et gigoteuse (ma recommandation : gigoteuse). Il a demandé l'analyse de tous les concurrents Shopping des deux mots, en navigation privée (VPN France), en gardant ceux qui ont une pub Shopping active, puis validés avec la même règle que la chasse.
