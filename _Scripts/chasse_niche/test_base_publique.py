@@ -44,9 +44,62 @@ def test_fichiers():
     check("URL du fichier 7", bp.URL.format(7).endswith("creative-stats/data-000000000007.json"))
 
 
+class Reponse:
+    """Réponse HTTP factice : itère ses lignes ; une exception dans la liste est levée au moment de la lire."""
+
+    def __init__(self, lignes):
+        self.lignes = lignes
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+    def __iter__(self):
+        for l in self.lignes:
+            if isinstance(l, BaseException):
+                raise l
+            yield l
+
+
+def ouvreur(reponses):
+    appels = []
+
+    def ouvrir(url, timeout):
+        appels.append(url)
+        r = reponses[min(len(appels), len(reponses)) - 1]
+        if isinstance(r, BaseException):
+            raise r
+        return r
+    return ouvrir, appels
+
+
+def test_reprises_reseau():
+    print("reprises réseau (02:34 le 2026-11-03 : « The read operation timed out » arrêtait la passe)")
+    pauses = []
+    ouvrir, appels = ouvreur([Reponse([LIGNE_OK_JSON, TimeoutError("The read operation timed out")]), Reponse([LIGNE_OK_JSON])])
+    lignes = bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=pauses.append)
+    check("lecture coupée en cours : le fichier est relu en entier", len(lignes) == 1 and len(appels) == 2, (lignes, appels))
+    check("une pause avant la relecture", pauses == [bp.PAUSE_RESEAU], pauses)
+
+    ouvrir, appels = ouvreur([ConnectionResetError("reset"), Reponse([LIGNE_OK_JSON])])
+    check("connexion refusée puis rétablie : lu", len(bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None)) == 1)
+
+    ouvrir, appels = ouvreur([TimeoutError("The read operation timed out")])
+    try:
+        bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None)
+        leve = None
+    except TimeoutError as e:
+        leve = e
+    check("réseau toujours coupé : l'erreur remonte après ESSAIS_RESEAU lectures",
+          leve is not None and len(appels) == bp.ESSAIS_RESEAU, (leve, len(appels)))
+
+
 def main():
     test_lire_lignes()
     test_fichiers()
+    test_reprises_reseau()
     print()
     if FAILED:
         print(f"{len(FAILED)} test(s) en echec : {', '.join(FAILED)}")
