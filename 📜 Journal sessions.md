@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Gigoteuse ou béret : concurrents Shopping validés ; chasse : passe 30 livrée (9 sites), passe 31 lancée
+
+**Contexte.** Raji hésite entre béret et gigoteuse (ma recommandation : gigoteuse). Il a demandé l'analyse de tous les concurrents Shopping des deux mots, en navigation privée (VPN France), en gardant ceux qui ont une pub Shopping active, puis validés avec la même règle que la chasse.
+
+**Fait.**
+- Onglet Shopping de Google France lu dans un contexte privé neuf du Chrome robot (CDP direct, aucun clic, une recherche toutes les 45 s ; la page « Tous » a pris la page « sorry », non contournée). Gigoteuse : 8 recherches, 50 annonceurs ; béret : 7 recherches, 91 annonceurs (13 places de marché et grandes marques mises de côté).
+- Contrôle Transparency avec la règle de Raji (annonce Shopping en France depuis au moins 90 jours, active ces 7 derniers jours, au moins 20 000 affichages) : gigoteuse 42 validés sur 50 (19 spécialistes, slumbersac.fr seul pur gigoteuse ; 23 enseignes) ; béret 60 sur 78 (18 spécialistes du chapeau, monbeauberet.com seul pur béret ; 42 enseignes et généralistes). Pages : `Recherches/2026-11-03 — Concurrents Shopping gigoteuse (validés).html` et `… béret (validés).html`, commit f0d16f6. laboutiqueduchapeau.com et coconberceau.com repassent la règle aujourd'hui.
+- Passe 30 : 72 domaines au tri (49 écartés, surtout « cibi » pris dans d'autres mots), 13 candidats, 9 gardés (laboratoire, chaises et tabourets de bar, détecteurs de métaux, sacs en cuir, fixations, fraiseuses CNC, résine époxy, drones FPV, lave-mains). Commit 590c7c6. 1 303 sites rendus au total.
+
+**Prochaine étape.** Décision de Raji entre béret et gigoteuse, puis étape 0-1 de l'usine. Passe 31 lancée à 15:44 sur 236 mots composés en français.
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 29 livrée (5 sites), sélection et CPC pour Raji, passe 30 lancée
 
 **Contexte.** Passe 29 sur 272 mots composés en français, lancée à 13:46. En parallèle, Raji a relu ses sites validés et commencé une sélection finale.
