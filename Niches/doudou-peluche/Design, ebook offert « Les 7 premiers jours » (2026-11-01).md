@@ -185,3 +185,23 @@ Le corps de la page est devenu du HTML simple : Shopify ne rend aucun filtre Liq
 Reste à la main, admin > Paramètres > Notifications : les deux blocs de `ebook/sortie/`. Tant
 qu'ils ne sont pas collés, le guide ne part pas avec la commande, il se lit sur le site. La carte
 est écrite pour ça : elle ne parle ni du colis ni de l'e-mail.
+
+## 8. Réservé aux clientes, 2026-11-03
+
+Raji, le même jour : le PDF ne doit pas être téléchargeable, il est offert à qui achète. Trois
+gestes, vérifiés sur le site servi :
+
+- `/guide-pdf` supprimé (404), et le PDF déposé sous ce nom supprimé lui aussi : il a été public
+  quarante minutes, on ne le garde pas en ligne.
+- Le PDF redéposé sous un nom tiré au hasard, derrière un lien stable à jeton que seuls les deux
+  e-mails citent. Contrôlé : 200, `application/pdf`, 2 259 387 octets.
+- La page `/pages/guide-7-premiers-jours` présente le guide et dit comment le recevoir. Elle ne
+  porte plus aucun lien vers le PDF. La carte de la fiche envoie sur elle, pas sur le fichier.
+
+> [!warning] Ce n'est pas un verrou
+> Un fichier des Fichiers Shopify reste servi à qui connaît son URL. Sans app de produit
+> numérique, on rend introuvable, on ne protège pas. Qui reçoit le lien peut le transmettre.
+
+Conséquence directe : le seul circuit de livraison est désormais les deux blocs d'e-mail de
+`ebook/sortie/`, à coller à la main. Tant qu'ils ne sont pas collés, la carte de la fiche promet
+un cadeau que rien ne livre et doit sortir de la fiche.
