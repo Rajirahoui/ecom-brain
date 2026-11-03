@@ -1,0 +1,486 @@
+<title>Le guide sur la fiche</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:wght@400;700;800&display=swap">
+<style>
+  /* Chrome d'atelier sombre et froid, trois cadres telephone cote a cote qui portent les couleurs Calinuage. */
+  :root {
+    --page: #EDF0F3;
+    --page-2: #FFFFFF;
+    --encre: #1B2430;
+    --encre-douce: #5A6775;
+    --trait: #D3DAE2;
+    --accent: #2F5C7E;
+    --accent-doux: #E2ECF4;
+    --reco: #1D7A5F;
+    --reco-doux: #DDF0E8;
+
+    /* Jetons du theme Calinuage, identiques en clair et en sombre : ce sont les couleurs du site. */
+    --cal-encre: #273444;
+    --cal-bleu: #3D6A8E;
+    --cal-ciel: #EAF3FA;
+    --cal-ciel-fort: #CFE3F2;
+    --cal-sable: #E3DDD2;
+    --cal-creme: #FBF7F0;
+    --cal-blanc: #FFFFFF;
+    --cal-miel: #F2C14E;
+
+    --serif: 'Fraunces', Georgia, serif;
+    --sans: 'Nunito', system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page: #10161D;
+      --page-2: #18212B;
+      --encre: #E8EDF2;
+      --encre-douce: #9AA8B6;
+      --trait: #2A3744;
+      --accent: #7FB2D6;
+      --accent-doux: #1B2A36;
+      --reco: #5DC9A3;
+      --reco-doux: #16302A;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --page: #10161D;
+    --page-2: #18212B;
+    --encre: #E8EDF2;
+    --encre-douce: #9AA8B6;
+    --trait: #2A3744;
+    --accent: #7FB2D6;
+    --accent-doux: #1B2A36;
+    --reco: #5DC9A3;
+    --reco-doux: #16302A;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--page);
+    color: var(--encre);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 36px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.1;
+    margin: 0;
+    text-wrap: balance;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 0;
+  }
+  p { margin: 0; max-width: 68ch; }
+  .intro { display: flex; flex-direction: column; gap: 14px; }
+  .sur-titre {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0;
+  }
+  .faits { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .faits li {
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--accent-doux);
+    color: var(--accent);
+  }
+  .faits li.alerte { background: #FBECD8; color: #8A5A12; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .faits li.alerte { background: #33250F; color: #E8B765; }
+  }
+  :root[data-theme="dark"] .faits li.alerte { background: #33250F; color: #E8B765; }
+
+  .cadres {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .colonne {
+    flex: 0 0 min(390px, calc(100vw - 56px));
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+  .etiquette { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .etiquette strong { font-size: 17px; }
+  .badge {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 6px;
+    background: var(--reco-doux);
+    color: var(--reco);
+  }
+  .badge.neutre { background: var(--trait); color: var(--encre-douce); }
+  .note { font-size: 14px; color: var(--encre-douce); }
+  .note b { color: var(--encre); font-weight: 800; }
+
+  /* Le telephone : tout ce qui est dedans reprend les mesures reelles du theme. */
+  .tel {
+    border: 10px solid #0E141A;
+    border-radius: 34px;
+    overflow: hidden;
+    background: var(--cal-creme);
+    box-shadow: 0 14px 34px rgba(16, 26, 36, .22);
+  }
+  .fiche {
+    font-family: var(--sans);
+    color: var(--cal-encre);
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .fiche .zone { padding: 18px 16px; display: flex; flex-direction: column; gap: 16px; }
+  .coupe {
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #9AA3AE;
+    text-align: center;
+    padding: 8px 0 0;
+    font-weight: 800;
+  }
+  .ligne-ajout { display: flex; gap: 12px; align-items: stretch; }
+  .qte {
+    display: flex; align-items: center;
+    border: 2px solid var(--cal-sable);
+    border-radius: 999px;
+    background: var(--cal-blanc);
+    font-weight: 800;
+  }
+  .qte span { width: 40px; height: 48px; display: grid; place-items: center; font-size: 20px; color: var(--cal-encre); }
+  .qte .n { width: 28px; }
+  .cta {
+    flex: 1;
+    border: 0;
+    border-radius: 999px;
+    background: var(--cal-bleu);
+    color: #fff;
+    font: inherit;
+    font-weight: 800;
+    font-size: 17px;
+    min-height: 52px;
+    cursor: default;
+  }
+  .reas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 8px;
+    font-size: 12.5px;
+    font-weight: 800;
+    text-align: center;
+    padding: 14px 4px;
+    border-top: 1px solid var(--cal-sable);
+    border-bottom: 1px solid var(--cal-sable);
+  }
+  .reas.quatre { grid-template-columns: repeat(4, 1fr); font-size: 12px; }
+  .reas span { display: flex; flex-direction: column; align-items: center; gap: 6px; line-height: 1.25; min-width: 0; }
+  .reas svg { flex: none; }
+  .reas small { font-weight: 700; font-size: 11.5px; opacity: .75; }
+
+  /* Variante A : la carte cadeau, calquee sur la carte coffret deja presente. */
+  .carte-guide {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    background: var(--cal-ciel);
+    border: 1px solid var(--cal-ciel-fort);
+    border-radius: 22px;
+    padding: 14px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .carte-guide img {
+    width: 74px;
+    flex: 0 0 74px;
+    border-radius: 10px;
+    display: block;
+    box-shadow: 0 4px 12px rgba(39, 52, 68, .18);
+  }
+  .carte-guide .texte { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .kick {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--cal-bleu);
+  }
+  .carte-guide strong { font-family: var(--serif); font-weight: 600; font-size: 18px; line-height: 1.2; }
+  .carte-guide p { font-size: 13.5px; line-height: 1.45; }
+  .lien { font-weight: 800; color: var(--cal-bleu); font-size: 14px; }
+
+  /* Variante B : une ligne de plus dans les reassurances. */
+  .reas .guide { color: var(--cal-encre); }
+  .reas .guide em { font-style: normal; font-weight: 800; color: var(--cal-bleu); }
+
+  /* Variante C : la bande pleine largeur sous le bloc d'achat. */
+  .bande {
+    background: var(--cal-ciel);
+    padding: 26px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+    align-items: center;
+  }
+  .bande img { width: 100%; max-width: 320px; border-radius: 12px; box-shadow: 0 8px 20px rgba(39, 52, 68, .16); }
+  .bande h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.15; margin: 0; }
+  .bande ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; }
+  .bande .puce { display: flex; gap: 8px; align-items: flex-start; text-align: left; }
+  .bande .puce b { color: var(--cal-bleu); }
+
+  .carte-coffret {
+    display: flex; gap: 14px; align-items: center;
+    background: var(--cal-ciel-fort);
+    border-radius: 22px;
+    padding: 16px;
+  }
+  .carte-coffret .texte { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .carte-coffret strong { font-size: 16px; }
+  .carte-coffret small { font-size: 13px; }
+  .accordeon {
+    border-top: 1px solid var(--cal-sable);
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 15.5px;
+  }
+  .accordeon div { display: flex; justify-content: space-between; }
+  .accordeon span { color: var(--cal-bleu); }
+
+  .bloc {
+    background: var(--page-2);
+    border: 1px solid var(--trait);
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bloc h2 { font-size: 21px; }
+  .deux { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+  .liste { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 7px; font-size: 15px; }
+  .liste li::marker { color: var(--accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13.5px;
+    background: var(--accent-doux);
+    color: var(--accent);
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+  .copie {
+    border-left: 3px solid var(--accent);
+    padding-left: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 15px;
+  }
+  .copie .r { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-douce); }
+  footer { font-size: 14px; color: var(--encre-douce); }
+</style>
+
+<div class="wrap">
+  <header class="intro">
+    <p class="sur-titre">Calinuage, fiche produit</p>
+    <h1>Offrir le guide sur la fiche produit</h1>
+    <p>Trois placements pour annoncer « Les 7 premiers jours » sur la fiche d'une peluche. Le PDF existe, le circuit de diffusion aussi. La fiche est le seul endroit où le cadeau ne se voit pas encore, alors qu'il se décide avant l'achat, pas après.</p>
+    <ul class="faits">
+      <li>Peluches seulement</li>
+      <li>12 pages, 2,2 Mo</li>
+      <li>Lien envoyé par e-mail</li>
+      <li class="alerte">Page et PDF pas encore en ligne</li>
+    </ul>
+  </header>
+
+  <section class="cadres">
+
+    <article class="colonne">
+      <div class="etiquette"><strong>A. La carte cadeau</strong><span class="badge">Recommandé</span></div>
+      <p class="note">Sous les réassurances, juste avant la carte coffret. Même forme que la carte coffret déjà sur la fiche, donc rien de nouveau à apprendre pour l'œil. La couverture du PDF fait le travail : on voit ce qu'on reçoit.</p>
+      <div class="tel">
+        <div class="fiche">
+          <p class="coupe">··· haut de fiche ···</p>
+          <div class="zone">
+            <div class="ligne-ajout">
+              <div class="qte"><span>&minus;</span><span class="n">1</span><span>+</span></div>
+              <button class="cta" type="button">Ajouter au panier</button>
+            </div>
+            <div class="reas">
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte<small>8 à 14 jours</small></span>
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours<small>sous 14 jours</small></span>
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement<small>sécurisé</small></span>
+            </div>
+            <a class="carte-guide" href="#A">
+              <img src="guide-couverture.png" alt="Couverture du guide Les 7 premiers jours">
+              <span class="texte">
+                <span class="kick">Offert avec votre peluche</span>
+                <strong>Le guide « Les 7 premiers jours »</strong>
+                <p>12 pages, un geste par jour pour qu'elle devienne sa peluche. Le lien arrive par e-mail avec votre confirmation.</p>
+                <span class="lien">Voir un extrait &rarr;</span>
+              </span>
+            </a>
+            <div class="carte-coffret">
+              <svg width="56" height="42" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="#EAF3FA"></rect><circle cx="46" cy="18" r="10" fill="#EADBC6"></circle></svg>
+              <span class="texte"><strong>Le coffret naissance</strong><small>Tout doux, prêt à offrir</small></span>
+              <span class="lien">Voir</span>
+            </div>
+            <div class="accordeon">
+              <div>Détails<span>+</span></div>
+              <div>Entretien<span>+</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="colonne">
+      <div class="etiquette"><strong>B. La colonne de réassurance</strong><span class="badge neutre">Le minimum</span></div>
+      <p class="note">Une quatrième colonne à côté de la livraison et du paiement. Zéro surface prise, zéro risque de détourner du bouton. En échange, le titre du guide ne tient plus, le cadeau se lit comme un détail logistique et personne ne voit le PDF.</p>
+      <div class="tel">
+        <div class="fiche">
+          <p class="coupe">··· haut de fiche ···</p>
+          <div class="zone">
+            <div class="ligne-ajout">
+              <div class="qte"><span>&minus;</span><span class="n">1</span><span>+</span></div>
+              <button class="cta" type="button">Ajouter au panier</button>
+            </div>
+            <div class="reas quatre">
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison<small>offerte</small></span>
+              <span class="guide"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5zM19 18v3H6.5"></path></svg><em>Guide offert</em><small>par e-mail</small></span>
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours<small>sous 14 j</small></span>
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement<small>sécurisé</small></span>
+            </div>
+            <div class="carte-coffret">
+              <svg width="56" height="42" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="#EAF3FA"></rect><circle cx="46" cy="18" r="10" fill="#EADBC6"></circle></svg>
+              <span class="texte"><strong>Le coffret naissance</strong><small>Tout doux, prêt à offrir</small></span>
+              <span class="lien">Voir</span>
+            </div>
+            <div class="accordeon">
+              <div>Détails<span>+</span></div>
+              <div>Entretien<span>+</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="colonne">
+      <div class="etiquette"><strong>C. La bande sous l'achat</strong><span class="badge neutre">Le maximum</span></div>
+      <p class="note">Une section pleine largeur après le bloc d'achat, avant « Prévu en double ». C'est le placement qui vend le plus le cadeau, et celui qui pousse le plus bas tout ce qui suit. À réserver au jour où le guide devient un argument de marque, pas un bonus.</p>
+      <div class="tel">
+        <div class="fiche">
+          <p class="coupe">··· haut de fiche ···</p>
+          <div class="zone">
+            <div class="ligne-ajout">
+              <div class="qte"><span>&minus;</span><span class="n">1</span><span>+</span></div>
+              <button class="cta" type="button">Ajouter au panier</button>
+            </div>
+            <div class="reas">
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte<small>8 à 14 jours</small></span>
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours<small>sous 14 jours</small></span>
+              <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement<small>sécurisé</small></span>
+            </div>
+          </div>
+          <div class="bande">
+            <span class="kick">Offert avec votre peluche</span>
+            <h3>Les 7 premiers jours</h3>
+            <img src="guide-double-page.png" alt="Deux pages du guide : la couverture et le rituel du soir">
+            <ul>
+              <li class="puce"><b>&middot;</b><span>Un geste par jour, de la découverte au premier bain.</span></li>
+              <li class="puce"><b>&middot;</b><span>12 pages à lire sur le téléphone, avant même l'arrivée du colis.</span></li>
+              <li class="puce"><b>&middot;</b><span>Le lien arrive par e-mail avec votre confirmation.</span></li>
+            </ul>
+            <span class="lien">Voir un extrait &rarr;</span>
+          </div>
+          <div class="zone">
+            <div class="carte-coffret">
+              <svg width="56" height="42" viewBox="0 0 64 48" aria-hidden="true"><rect x="4" y="18" width="56" height="26" rx="8" fill="#ffffff"></rect><rect x="12" y="6" width="22" height="20" rx="6" fill="#EAF3FA"></rect><circle cx="46" cy="18" r="10" fill="#EADBC6"></circle></svg>
+              <span class="texte"><strong>Le coffret naissance</strong><small>Tout doux, prêt à offrir</small></span>
+              <span class="lien">Voir</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="deux">
+    <div class="bloc">
+      <h2>Ce que la carte promet, et rien d'autre</h2>
+      <p class="note">Le guide part par e-mail, pas dans le colis. La copie le dit, sinon on promet un carton qu'aucune commande n'a encore reçu.</p>
+      <div class="copie">
+        <span class="r">Sur-titre</span>
+        <span>Offert avec votre peluche</span>
+      </div>
+      <div class="copie">
+        <span class="r">Titre</span>
+        <span>Le guide « Les 7 premiers jours »</span>
+      </div>
+      <div class="copie">
+        <span class="r">Phrase</span>
+        <span>12 pages, un geste par jour pour qu'elle devienne sa peluche. Le lien arrive par e-mail avec votre confirmation.</span>
+      </div>
+      <div class="copie">
+        <span class="r">Lien</span>
+        <span>Voir un extrait, vers <code>/pages/guide-7-premiers-jours</code></span>
+      </div>
+      <p class="note">Aucun prix, aucune valeur affichée, aucune promesse de sommeil, aucun chiffre invérifiable. Le guide lui-même ne cite ni prix ni lien produit, il ne périme donc pas quand la remise bouge.</p>
+    </div>
+
+    <div class="bloc">
+      <h2>Où ça se branche</h2>
+      <ul class="liste">
+        <li>Un snippet <code>cl-guide-offert</code>, rendu depuis <code>cl-produit.liquid</code> après le bloc de réassurances, avant la carte coffret.</li>
+        <li>Condition d'affichage : <code>product.type == 'Peluche'</code>, la même qui filtre déjà les deux blocs d'e-mail. La ligne bébé, les doudous plats et le doudou brodé n'affichent rien.</li>
+        <li>Image : <code>guide-apercu.png</code> est déjà dans <code>theme/assets</code>. Pour la carte, il faut la couverture seule, recadrée, autour de 340 px de large.</li>
+        <li>Un test dans <code>tests/test_theme.py</code> sur le même modèle que celui du trio : la carte n'apparaît que sur le type Peluche, et elle pointe une page qui existe.</li>
+      </ul>
+      <h2>Avant de pousser quoi que ce soit</h2>
+      <ul class="liste">
+        <li>La page <code>/pages/guide-7-premiers-jours</code> n'est pas publiée.</li>
+        <li><code>calinuage.com/guide-pdf</code> répond 404, le PDF n'est pas hébergé.</li>
+        <li>Les deux blocs d'e-mail attendent d'être collés dans l'admin.</li>
+      </ul>
+      <p class="note">Le thème en ligne est MAIN : tout push est public à la seconde. Tant que ces trois points tiennent, <b>la carte annoncerait un cadeau que rien ne livre.</b></p>
+    </div>
+  </section>
+
+  <footer>Maquette, Calinuage, 2 novembre 2026. Les cadres reprennent les mesures et les couleurs du thème en ligne, pas une capture.</footer>
+</div>

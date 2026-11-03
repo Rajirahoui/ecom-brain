@@ -125,11 +125,16 @@
       <button type="submit" class="btn" data-cl="ajouter" style="flex: 1; background: #3D6A8E; color: #ffffff" {% unless v.available %}disabled{% endunless %}>{% if v.available %}Ajouter au panier{% else %}Épuisé{% endif %}</button>
     </form>
 
-    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
-      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte{% if settings.delai_livraison != blank %} : {{ settings.delai_livraison | escape }}{% endif %}</span>
-{%- unless brode -%}      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours sous 14 jours</span>{%- endunless -%}
-      <span style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement sécurisé</span>
+    {%- comment -%} Les trois réassurances sur une rangée (03/11) : icône au-dessus du mot, le délai en sous-ligne. {%- endcomment -%}
+    {%- capture reas_item -%}flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; line-height: 1.25{%- endcapture -%}
+    {%- capture reas_sous -%}font-weight: 700; font-size: 11.5px; opacity: .75{%- endcapture -%}
+    <div style="display: flex; gap: 8px; text-align: center; font-size: 12.5px; font-weight: 800; border-top: 1px solid #E3DDD2; border-bottom: 1px solid #E3DDD2; padding: 14px 0">
+      <span style="{{ reas_item }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>Livraison offerte{% if settings.delai_livraison != blank %}<small style="{{ reas_sous }}">{{ settings.delai_livraison | escape }}</small>{% endif %}</span>
+{%- unless brode -%}      <span style="{{ reas_item }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"></path></svg>Retours<small style="{{ reas_sous }}">sous 14 jours</small></span>{%- endunless -%}
+      <span style="{{ reas_item }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z"></path></svg>Paiement<small style="{{ reas_sous }}">sécurisé</small></span>
     </div>
+
+    {% render 'cl-guide-offert', produit: product %}
 
     {%- if collections['coffret-naissance'].products_count > 0 and product.type != 'Coffret' -%}
     <a href="{{ section.settings.coffret_lien | default: '/collections/coffret-naissance' }}" class="card" style="background: #CFE3F2; padding: 18px 20px; display: flex; gap: 16px; align-items: center">

@@ -108,7 +108,12 @@ def test_puce_rassurance_remplace_livraison():
     assert "Livraison offerte, retours 14 jours" not in s
     assert "la nuit fait moins peur" in s and "Dans ses bras, tout fait moins peur" in s
     assert "product.type == 'Peluche'" in s and "Sa jumelle" in s  # elle sur les fiches au féminin
-    assert "Retours sous 14 jours" in s  # la promesse reste dans le bandeau de réassurance
+    # La promesse reste dans le bandeau de réassurance, passé sur une rangée le 03/11 :
+    # le mot et son détail sont séparés par un <small>, on les cherche donc dans le bandeau.
+    debut = s.index("border-top: 1px solid #E3DDD2; border-bottom")
+    bandeau = s[debut:s.index("</div>", debut)]
+    for promesse in ("Livraison offerte", "Retours", "sous 14 jours", "Paiement"):
+        assert promesse in bandeau, promesse
 
 
 def test_perso_proprietes_et_mention_L221_28():
@@ -290,6 +295,27 @@ def test_formule_trio_ne_promet_que_ce_que_la_remise_applique():
     rang = (THEME / "snippets/cl-formule-rang.liquid").read_text()
     assert "c.handle == 'doudou' or c.handle == 'peluche'" in rang, "périmètre de la remise"
     assert "s.tags contains 'format:perso'" in rang, "un 2e brodé partirait sans prénom"
+
+
+def test_la_carte_du_guide_ne_s_affiche_que_la_ou_le_guide_part():
+    """03/11 : le guide part avec les peluches seulement, comme les deux blocs d'e-mail. La carte
+    pointe une page qui doit exister, et son image doit être dans le thème."""
+    carte = (THEME / "snippets/cl-guide-offert.liquid").read_text()
+    assert "produit.type contains 'Peluche'" in carte, "même périmètre que les blocs d'e-mail"
+    assert "/pages/guide-7-premiers-jours" in carte
+    nom = re.search(r"'([^']+\.png)' \| asset_url", carte).group(1)
+    assert (THEME / "assets" / nom).exists(), nom
+    produit = (THEME / "sections/cl-produit.liquid").read_text()
+    assert "render 'cl-guide-offert'" in produit, "la carte doit être rendue par la fiche"
+
+
+def test_la_carte_du_guide_ne_promet_rien_sur_le_colis():
+    """Zéro commande reçue : rien ne s'affirme sur ce que contient le carton (design du 01/11)."""
+    carte = (THEME / "snippets/cl-guide-offert.liquid").read_text()
+    client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", carte, flags=re.S)
+    for interdit in ("dans le colis", "dans votre colis", "glissé", "imprimé", "€"):
+        assert interdit not in client, interdit
+
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

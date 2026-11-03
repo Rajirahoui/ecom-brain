@@ -1,0 +1,23 @@
+{%- comment -%}
+  La carte du guide offert, posée sur la fiche le 2026-11-03.
+
+  Périmètre : le type contient « Peluche », exactement celui des deux blocs d'e-mail de
+  `ebook/diffusion.py`. La ligne bébé (langes, plaids, couvertures, doudous plats) n'a ni rituel
+  du soir ni enfant qui adopte, elle n'affiche rien.
+
+  La carte ne promet que ce que la page livre à la seconde : le guide se lit et se télécharge
+  sur `/pages/guide-7-premiers-jours`. Rien n'est affirmé sur le contenu du colis, aucune commande
+  n'a encore été reçue. Le jour où les deux blocs d'e-mail sont collés dans l'admin, ils ajoutent
+  le lien à la confirmation, sans rien changer ici.
+{%- endcomment -%}
+{%- if produit.type contains 'Peluche' -%}
+  <a href="/pages/guide-7-premiers-jours" class="card lift" style="background: #EAF3FA; border: 1px solid #CFE3F2; padding: 14px; display: flex; gap: 14px; align-items: center; text-decoration: none; color: inherit">
+    <img src="{{ 'guide-couverture.png' | asset_url }}" alt="Couverture du guide Les 7 premiers jours" width="74" height="112" loading="lazy" decoding="async" style="width: 74px; height: auto; flex: none; border-radius: 10px; display: block; box-shadow: 0 4px 12px rgba(39, 52, 68, .18)">
+    <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+      <span class="kick" style="color: #3D6A8E">Offert avec votre peluche</span>
+      <strong class="serif" style="font-size: 18px; line-height: 1.2; font-weight: 600">Le guide « Les 7 premiers jours »</strong>
+      <span style="font-size: 13.5px; line-height: 1.45">12 pages, un geste par jour pour qu'elle devienne sa peluche. À lire dès maintenant.</span>
+      <span style="font-weight: 800; color: #3D6A8E; font-size: 14px">Voir le guide →</span>
+    </span>
+  </a>
+{%- endif -%}

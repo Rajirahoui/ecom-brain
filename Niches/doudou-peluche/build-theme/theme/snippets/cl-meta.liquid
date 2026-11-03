@@ -33,6 +33,10 @@
 {%- if request.page_type == 'collection' and collection.products_count == 0 -%}
   <meta name="robots" content="noindex, follow">
 {%- endif -%}
+{%- comment -%} Le guide reste hors index : doudou-endormissement et laver-un-doudou tiennent déjà ce terrain (design du 01/11). {%- endcomment -%}
+{%- if page.handle == 'guide-7-premiers-jours' -%}
+  <meta name="robots" content="noindex, follow">
+{%- endif -%}
 <meta property="og:site_name" content="{{ shop.name }}">
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:title" content="{{ titre | escape }}">

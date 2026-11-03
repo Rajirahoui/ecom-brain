@@ -11,7 +11,13 @@ Les e-mails pointent `calinuage.com/guide-pdf`, jamais le CDN : le jour où le P
 remplacé, les e-mails déjà partis continuent de mener au bon fichier.
 
 La page est en noindex : `doudou-endormissement` et `laver-un-doudou`, publiés le 01/11,
-tiennent déjà ce terrain, et une page de plus leur mangerait leurs mots-clés.
+tiennent déjà ce terrain, et une page de plus leur mangerait leurs mots-clés. Le noindex est posé
+par `snippets/cl-meta.liquid`, dans le head : un `<meta robots>` écrit dans le corps d'une page
+n'est pas lu par Google.
+
+Le corps de la page est du HTML simple, sans Liquid : Shopify rend `page.content` tel quel, un
+filtre `asset_url` y resterait du texte. L'image vient donc des Fichiers Shopify, et son URL est
+passée par `ebook/mise_en_ligne.py`.
 
 Usage : python3 ebook/diffusion.py   écrit la page et les deux blocs dans ebook/sortie/
 """
@@ -105,24 +111,19 @@ def texte_page():
             "en échange. Une question sur votre enfant ou sur le modèle reçu, écrivez-nous.")
 
 
-def page_liquid():
-    """La page /pages/guide-7-premiers-jours, en noindex."""
-    return f"""{{% comment %}} CALINUAGE guide, page produite par ebook/diffusion.py. Ne pas editer a la main. {{% endcomment %}}
-<meta name="robots" content="noindex, follow">
-<div class="cn" style="max-width: 760px; margin: 0 auto; padding: 48px 20px 64px;">
-  <div style="font-size: 12px; font-weight: 800; letter-spacing: .14em; color: #3D6A8E;">LE GUIDE OFFERT</div>
-  <h1 class="serif" style="font-size: 40px; line-height: 1.12; margin: 14px 0 18px; color: #273444;">Les 7 premiers jours</h1>
-  <p style="font-size: 18px; line-height: 1.6; color: #273444;">{texte_page()}</p>
-  <img src="{{{{ 'guide-apercu.png' | asset_url }}}}" alt="Deux pages du guide Les 7 premiers jours" width="760" height="420" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 20px; margin: 28px 0; display: block;">
-  <a class="btn" href="{LIEN_PDF}" style="background: #3D6A8E; color: #ffffff; text-decoration: none;">Télécharger le guide (PDF)</a>
-  <p style="font-size: 15px; color: #273444; opacity: .8; margin-top: 28px;">Une question ? <a href="mailto:{CONTACT}" style="color: #3D6A8E;">{CONTACT}</a></p>
-</div>
+def page_html(url_apercu):
+    """Le corps de la page /pages/guide-7-premiers-jours. Le thème pose le titre et le fil."""
+    return f"""<p>{texte_page()}</p>
+<p><img src="{url_apercu}" alt="Deux pages du guide Les 7 premiers jours" width="1000" height="704" loading="lazy" decoding="async"></p>
+<p><a class="btn" href="{LIEN_PDF}">Télécharger le guide (PDF)</a></p>
+<p>Une question ? <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 """
 
 
 if __name__ == "__main__":
     SORTIE.mkdir(parents=True, exist_ok=True)
-    (SORTIE / "page-guide-7-premiers-jours.liquid").write_text(page_liquid(), encoding="utf-8")
+    (SORTIE / "page-guide-7-premiers-jours.html").write_text(
+        page_html("https://cdn.shopify.com/.../guide-apercu.png"), encoding="utf-8")
     for nom in GABARITS:
         (SORTIE / f"bloc-email-{nom}.liquid").write_text(bloc_email(nom), encoding="utf-8")
     for f in sorted(SORTIE.iterdir()):

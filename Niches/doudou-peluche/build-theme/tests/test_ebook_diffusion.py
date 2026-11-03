@@ -46,27 +46,35 @@ def test_chaque_gabarit_dit_ou_le_coller():
         assert diffusion.ou_coller(g), g
 
 
-def test_l_apercu_de_la_page_existe_dans_le_theme():
-    """La page reference un asset ; s'il manque, l'image est cassee le jour du push."""
-    import re
-    page = diffusion.page_liquid()
-    nom = re.search(r"'([^']+\.png)' \| asset_url", page).group(1)
-    assert (diffusion.THEME_ASSETS / nom).exists(), nom
+FAUX_APERCU = "https://cdn.shopify.com/s/files/1/0/guide-apercu.png?v=1"
 
 
-def test_la_page_est_en_noindex():
-    page = diffusion.page_liquid()
-    assert 'name="robots"' in page and "noindex" in page
+def test_la_page_est_du_html_simple():
+    """Shopify rend page.content tel quel : un filtre Liquid y resterait du texte visible."""
+    page = diffusion.page_html(FAUX_APERCU)
+    assert "{{" not in page and "{%" not in page
+
+
+def test_la_page_montre_l_apercu_qu_on_lui_donne():
+    page = diffusion.page_html(FAUX_APERCU)
+    assert FAUX_APERCU in page
+
+
+def test_le_noindex_de_la_page_est_pose_dans_le_head():
+    """Un <meta robots> ecrit dans le corps d'une page n'est pas lu : il vit dans cl-meta."""
+    meta = (Path(__file__).resolve().parents[1] / "theme" / "snippets" / "cl-meta.liquid").read_text()
+    bloc = meta[meta.index("guide-7-premiers-jours"):]
+    assert "noindex" in bloc[:200]
 
 
 def test_la_page_ne_promet_ni_prix_ni_delai():
-    page = diffusion.page_liquid()
-    for interdit in ("€", "jours ouvrés", "sous 48", "livraison en"):
+    page = diffusion.page_html(FAUX_APERCU)
+    for interdit in ("\u20ac", "jours ouvr\u00e9s", "sous 48", "livraison en"):
         assert interdit not in page, interdit
 
 
 def test_la_page_porte_le_lien_de_telechargement_et_le_contact():
-    page = diffusion.page_liquid()
+    page = diffusion.page_html(FAUX_APERCU)
     assert "/guide-pdf" in page
     assert "contact@calinuage.com" in page
 
