@@ -318,6 +318,7 @@ def test_le_panier_rappelle_les_cadeaux_quand_il_contient_une_peluche():
     assert "item.product.type contains 'Peluche'" in rappel, "même périmètre que la bande"
     client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", rappel, flags=re.S)
     assert "Livraison offerte" not in client, "le bandeau bleu le dit déjà"
+    assert client.count(">Offert<") == 2, "une pastille par cadeau : on doit voir qu'il y en a deux"
     for ou in ("snippets/cl-tiroir-panier.liquid", "sections/cl-panier.liquid"):
         assert "render 'cl-cadeaux-panier'" in (THEME / ou).read_text(), ou
 

@@ -1,0 +1,290 @@
+<title>Le minuteur du panier</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:wght@400;700;800&display=swap">
+<style>
+  /* Atelier froid, trois tiroirs de panier en 390 px, un minuteur par hypothese. */
+  :root {
+    --page: #EDF0F3; --page-2: #FFFFFF; --encre: #1B2430; --encre-douce: #5A6775;
+    --trait: #D3DAE2; --accent: #2F5C7E; --accent-doux: #E2ECF4;
+    --reco: #1D7A5F; --reco-doux: #DDF0E8; --veto: #8A2F2F; --veto-doux: #F7E4E2;
+
+    --cal-encre: #273444; --cal-bleu: #3D6A8E; --cal-ciel: #EAF3FA; --cal-ciel-fort: #CFE3F2;
+    --cal-sable: #E3DDD2; --cal-creme: #FBF8F2; --cal-blanc: #FFFFFF; --cal-vert: #2A6E52;
+    --cal-miel: #F2C14E; --cal-miel-doux: #FFF7E8;
+
+    --serif: 'Fraunces', Georgia, serif; --sans: 'Nunito', system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page: #10161D; --page-2: #18212B; --encre: #E8EDF2; --encre-douce: #9AA8B6;
+      --trait: #2A3744; --accent: #7FB2D6; --accent-doux: #1B2A36; --reco: #5DC9A3;
+      --reco-doux: #16302A; --veto: #E98A80; --veto-doux: #30201F; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --page: #10161D; --page-2: #18212B; --encre: #E8EDF2; --encre-douce: #9AA8B6;
+    --trait: #2A3744; --accent: #7FB2D6; --accent-doux: #1B2A36; --reco: #5DC9A3;
+    --reco-doux: #16302A; --veto: #E98A80; --veto-doux: #30201F; color-scheme: dark;
+  }
+
+  body { background: var(--page); color: var(--encre); font-family: var(--sans); font-size: 16px; line-height: 1.55; }
+  .wrap {
+    max-width: 1180px; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 36px 56px; display: flex; flex-direction: column; gap: 34px;
+  }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; margin: 0; text-wrap: balance; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 22px; line-height: 1.2; margin: 0; }
+  p { margin: 0; max-width: 68ch; }
+  .intro { display: flex; flex-direction: column; gap: 14px; }
+  .sur-titre { font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0; }
+
+  .veto { background: var(--veto-doux); border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+  .veto .titre { font-weight: 800; color: var(--veto); }
+  .veto code { background: transparent; color: var(--veto); font-weight: 700; }
+
+  .cadres {
+    display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px;
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .colonne { flex: 0 0 min(390px, calc(100vw - 56px)); scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .etiquette { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .etiquette strong { font-size: 17px; }
+  .badge { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 4px 9px; border-radius: 6px; background: var(--reco-doux); color: var(--reco); }
+  .badge.neutre { background: var(--trait); color: var(--encre-douce); }
+  .badge.rouge { background: var(--veto-doux); color: var(--veto); }
+  .note { font-size: 14px; color: var(--encre-douce); }
+  .note b { color: var(--encre); font-weight: 800; }
+
+  .tel { border: 10px solid #0E141A; border-radius: 34px; overflow: hidden; background: var(--cal-creme); box-shadow: 0 14px 34px rgba(16, 26, 36, .22); }
+  .tiroir { font-family: var(--sans); color: var(--cal-encre); display: flex; flex-direction: column; min-height: 520px; background: var(--cal-creme); }
+  .tiroir .entete { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--cal-sable); }
+  .tiroir .entete strong { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+  .tiroir .entete span { font-size: 24px; color: #8A94A0; }
+  .tiroir .corps { padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+  .tiroir .pied { padding: 16px 20px; border-top: 1px solid var(--cal-sable); display: flex; flex-direction: column; gap: 10px; }
+  .total { display: flex; justify-content: space-between; font-weight: 800; }
+  .cta { border: 0; border-radius: 999px; background: var(--cal-bleu); color: #fff; font: inherit; font-weight: 800; font-size: 17px; min-height: 52px; width: 100%; }
+  .rassure { font-size: 13px; text-align: center; opacity: .75; }
+
+  .livraison { background: var(--cal-ciel); border-radius: 16px; padding: 12px 16px; font-weight: 800; font-size: 14px; color: var(--cal-bleu); }
+  .article { display: flex; gap: 12px; align-items: center; }
+  .article .vignette { width: 64px; height: 64px; border-radius: 12px; background: var(--cal-ciel-fort); flex: none; display: grid; place-items: center; }
+  .article .txt { display: flex; flex-direction: column; font-size: 14px; min-width: 0; }
+  .article .txt strong { font-size: 14.5px; }
+  .article .txt span { color: #6B7684; font-size: 13px; }
+
+  /* Le rappel des cadeaux, tel qu'il est en ligne. */
+  .cadeaux { border: 1px solid var(--cal-sable); background: var(--cal-blanc); border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+  .cadeaux .tete { display: flex; align-items: center; gap: 8px; }
+  .pastille { background: var(--cal-vert); color: #fff; font-size: 9.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; }
+  .cadeaux .l { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; line-height: 1.35; }
+  .cadeaux .fin { font-size: 11.5px; color: #6B7684; line-height: 1.4; }
+
+  /* Les minuteurs. */
+  .minuteur {
+    display: flex; align-items: center; gap: 10px;
+    padding: 11px 16px; font-size: 13px; font-weight: 700; line-height: 1.3;
+  }
+  .minuteur.miel { background: var(--cal-miel-doux); border-bottom: 1px solid var(--cal-miel); color: var(--cal-encre); }
+  .minuteur.bleu { background: var(--cal-ciel); border-bottom: 1px solid var(--cal-ciel-fort); color: var(--cal-encre); }
+  .minuteur .chiffres {
+    font-variant-numeric: tabular-nums; font-weight: 800; font-size: 14.5px;
+    background: var(--cal-blanc); border-radius: 8px; padding: 3px 8px; flex: none;
+  }
+  .minuteur svg { flex: none; }
+
+  .bloc { background: var(--page-2); border: 1px solid var(--trait); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .deux-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--trait); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--encre-douce); }
+  td.oui { color: var(--reco); font-weight: 800; }
+  td.non { color: var(--veto); font-weight: 800; }
+  .liste { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 7px; font-size: 15px; }
+  .liste li::marker { color: var(--accent); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; background: var(--accent-doux); color: var(--accent); padding: 2px 6px; border-radius: 5px; }
+  footer { font-size: 14px; color: var(--encre-douce); }
+</style>
+
+<div class="wrap">
+  <header class="intro">
+    <p class="sur-titre">Calinuage, tiroir panier</p>
+    <h1>Un minuteur qui compte quelque chose</h1>
+    <p>Trois tiroirs à 390 px, trois hypothèses de minuteur en haut, plus celui que je n'écrirai pas. Le reste du tiroir est ce qui est en ligne ce soir : bandeau livraison, l'article, le rappel des cadeaux.</p>
+  </header>
+
+  <section class="veto">
+    <span class="titre">Ce que je ne poserai pas</span>
+    <p><code>Votre panier est réservé 09:58</code>. Shopify ne réserve rien dans le panier, le stock part au premier qui paie. Le compte à rebours qui redémarre à chaque visite est le compteur bidon que le gate HALAL interdit, et c'est aussi le premier truc qu'une cliente reconnaît.</p>
+    <p class="note">Un minuteur n'est licite que s'il compte vers un moment qui existe en dehors de la page : une promo datée, une heure de commande fournisseur. Les trois variantes ci-dessous comptent vers quelque chose de réel, à condition que tu le rendes réel.</p>
+  </section>
+
+  <section class="cadres">
+
+    <article class="colonne">
+      <div class="etiquette"><strong>A. La promo datée</strong><span class="badge">Recommandé</span></div>
+      <p class="note">Le minuteur compte vers la fin réelle des paliers. Il devient vrai le jour où tu poses une date de fin sur les deux remises automatiques : Shopify les éteint tout seul à l'heure dite, et le bandeau disparaît avec elles.</p>
+      <div class="tel">
+        <div class="tiroir">
+          <div class="minuteur miel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9 2h6"></path></svg>
+            <span>Les paliers finissent dimanche 23h59</span>
+            <span class="chiffres" data-fin="dimanche">2 j 04:11:38</span>
+          </div>
+          <div class="entete"><strong>Panier</strong><span>×</span></div>
+          <div class="corps">
+            <div class="livraison">Livraison offerte dès le premier article</div>
+            <div class="article">
+              <span class="vignette"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="13" fill="#EADBC6"></circle><circle cx="16" cy="15" r="6" fill="#EADBC6"></circle><circle cx="32" cy="15" r="6" fill="#EADBC6"></circle><circle cx="20" cy="25" r="1.8" fill="#273444"></circle><circle cx="28" cy="25" r="1.8" fill="#273444"></circle></svg></span>
+              <span class="txt"><strong>Peluche cochon allongée 35 cm</strong><span>1 × 34,90 €</span></span>
+            </div>
+            <div class="cadeaux">
+              <span class="tete"><span class="pastille">Offert</span><strong style="font-size: 13.5px">Avec votre peluche</strong></span>
+              <span class="l">✓ Le guide « Les 7 premiers jours », 12 pages</span>
+              <span class="l">✓ Un bon de 5 € sur votre prochaine commande</span>
+              <span class="fin">Les deux vous sont envoyés par e-mail, avec votre commande.</span>
+            </div>
+          </div>
+          <div class="pied">
+            <div class="total"><span>Sous-total</span><span>34,90 €</span></div>
+            <button class="cta" type="button">Commander</button>
+            <span class="rassure">Paiement sécurisé · Retours sous 14 jours</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="colonne">
+      <div class="etiquette"><strong>B. L'heure de commande</strong><span class="badge neutre">Vrai tous les jours</span></div>
+      <p class="note">Le minuteur compte vers l'heure à laquelle tu passes tes commandes au fournisseur. Rien à créer, rien à brader : il faut seulement que tu le fasses vraiment tous les jours avant cette heure. Il se remet à zéro chaque matin.</p>
+      <div class="tel">
+        <div class="tiroir">
+          <div class="minuteur bleu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>
+            <span>Commandé avant 18h00, préparé aujourd'hui</span>
+            <span class="chiffres" data-fin="18h">01:34:12</span>
+          </div>
+          <div class="entete"><strong>Panier</strong><span>×</span></div>
+          <div class="corps">
+            <div class="livraison">Livraison offerte dès le premier article</div>
+            <div class="article">
+              <span class="vignette"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="13" fill="#EADBC6"></circle><circle cx="16" cy="15" r="6" fill="#EADBC6"></circle><circle cx="32" cy="15" r="6" fill="#EADBC6"></circle><circle cx="20" cy="25" r="1.8" fill="#273444"></circle><circle cx="28" cy="25" r="1.8" fill="#273444"></circle></svg></span>
+              <span class="txt"><strong>Peluche cochon allongée 35 cm</strong><span>1 × 34,90 €</span></span>
+            </div>
+            <div class="cadeaux">
+              <span class="tete"><span class="pastille">Offert</span><strong style="font-size: 13.5px">Avec votre peluche</strong></span>
+              <span class="l">✓ Le guide « Les 7 premiers jours », 12 pages</span>
+              <span class="l">✓ Un bon de 5 € sur votre prochaine commande</span>
+              <span class="fin">Les deux vous sont envoyés par e-mail, avec votre commande.</span>
+            </div>
+          </div>
+          <div class="pied">
+            <div class="total"><span>Sous-total</span><span>34,90 €</span></div>
+            <button class="cta" type="button">Commander</button>
+            <span class="rassure">Paiement sécurisé · Retours sous 14 jours</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="colonne">
+      <div class="etiquette"><strong>C. Le palier à atteindre</strong><span class="badge neutre">Sans minuteur</span></div>
+      <p class="note">Pas de temps du tout : une barre qui dit ce qu'il manque pour le palier suivant. C'est la seule urgence qui ne dépend d'aucune date, elle est vraie en permanence, et elle fait monter le panier au lieu de presser la cliente.</p>
+      <div class="tel">
+        <div class="tiroir">
+          <div class="minuteur bleu" style="align-items: flex-start; flex-direction: column; gap: 7px">
+            <span style="display: flex; gap: 8px; align-items: center"><span class="pastille" style="background: var(--cal-bleu)">Palier</span>Une deuxième peluche, et vous économisez 5 €</span>
+            <span style="display: block; width: 100%; height: 6px; border-radius: 999px; background: #ffffff; overflow: hidden"><span style="display: block; width: 50%; height: 100%; background: var(--cal-bleu)"></span></span>
+          </div>
+          <div class="entete"><strong>Panier</strong><span>×</span></div>
+          <div class="corps">
+            <div class="livraison">Livraison offerte dès le premier article</div>
+            <div class="article">
+              <span class="vignette"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="13" fill="#EADBC6"></circle><circle cx="16" cy="15" r="6" fill="#EADBC6"></circle><circle cx="32" cy="15" r="6" fill="#EADBC6"></circle><circle cx="20" cy="25" r="1.8" fill="#273444"></circle><circle cx="28" cy="25" r="1.8" fill="#273444"></circle></svg></span>
+              <span class="txt"><strong>Peluche cochon allongée 35 cm</strong><span>1 × 34,90 €</span></span>
+            </div>
+            <div class="cadeaux">
+              <span class="tete"><span class="pastille">Offert</span><strong style="font-size: 13.5px">Avec votre peluche</strong></span>
+              <span class="l">✓ Le guide « Les 7 premiers jours », 12 pages</span>
+              <span class="l">✓ Un bon de 5 € sur votre prochaine commande</span>
+              <span class="fin">Les deux vous sont envoyés par e-mail, avec votre commande.</span>
+            </div>
+          </div>
+          <div class="pied">
+            <div class="total"><span>Sous-total</span><span>34,90 €</span></div>
+            <button class="cta" type="button">Commander</button>
+            <span class="rassure">Paiement sécurisé · Retours sous 14 jours</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="deux-col">
+    <div class="bloc">
+      <h2>Ce que chaque variante exige</h2>
+      <table>
+        <tr><th>Variante</th><th>Vraie ?</th><th>Ce qu'il faut</th></tr>
+        <tr>
+          <td><b>A, promo datée</b></td>
+          <td class="non">À décider</td>
+          <td>Une date de fin sur les deux remises automatiques. Le minuteur lit cette date, et le bandeau disparaît quand Shopify les éteint. Les cartes de formule de la fiche doivent tomber en même temps.</td>
+        </tr>
+        <tr>
+          <td><b>B, heure de commande</b></td>
+          <td class="non">À tenir</td>
+          <td>Que tu passes vraiment tes commandes fournisseur avant l'heure annoncée, tous les jours ouvrés. Le jour où tu ne le fais pas, le bandeau ment.</td>
+        </tr>
+        <tr>
+          <td><b>C, palier</b></td>
+          <td class="oui">Déjà vraie</td>
+          <td>Rien. Les deux paliers existent et sont mesurés. Le bandeau lit le panier.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="bloc">
+      <h2>Ce que j'en pense</h2>
+      <p class="note">A est la seule qui crée une raison d'acheter ce soir plutôt que la semaine prochaine, et c'est exactement ce que la référence imite en le truquant. Elle coûte une décision : une promo qui se termine doit vraiment se terminer, sinon elle redevient un décor et la cliente qui revient le voit.</p>
+      <p class="note">C ne presse personne mais fait monter le panier, et elle est vraie sans que tu signes quoi que ce soit. A et C tiennent ensemble dans le tiroir : la barre de palier en haut pendant la promo, le minuteur au-dessus.</p>
+      <ul class="liste">
+        <li>Le minuteur se calcule côté navigateur, l'heure du client peut être fausse : la date de fin vient du serveur, jamais d'un <code>localStorage</code> qui redémarre.</li>
+        <li>Il ne clignote pas, il ne passe pas au rouge sous une minute. Un compte à rebours calme reste crédible.</li>
+        <li>Quand il atteint zéro, le bandeau sort du DOM. Un minuteur à <code>00:00:00</code> qui reste à l'écran est pire que pas de minuteur.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>Maquette, Calinuage, 3 novembre 2026. Les tiroirs reprennent le contenu réellement en ligne ce soir.</footer>
+</div>
+
+<script>
+  (function () {
+    var fin = new Date(Date.now() + 2 * 86400000 + 4 * 3600000 + 11 * 60000 + 38000);
+    var finJour = new Date(Date.now() + 1 * 3600000 + 34 * 60000 + 12000);
+    function deuxChiffres(n) { return (n < 10 ? '0' : '') + n; }
+    function battre() {
+      var maintenant = Date.now();
+      var cibles = document.querySelectorAll('[data-fin]');
+      cibles.forEach(function (el) {
+        var cible = el.dataset.fin === 'dimanche' ? fin : finJour;
+        var reste = Math.max(0, cible - maintenant);
+        var j = Math.floor(reste / 86400000);
+        var h = Math.floor(reste % 86400000 / 3600000);
+        var m = Math.floor(reste % 3600000 / 60000);
+        var s = Math.floor(reste % 60000 / 1000);
+        el.textContent = (j > 0 ? j + ' j ' : '') + deuxChiffres(h) + ':' + deuxChiffres(m) + ':' + deuxChiffres(s);
+      });
+    }
+    battre();
+    setInterval(battre, 1000);
+  })();
+</script>
