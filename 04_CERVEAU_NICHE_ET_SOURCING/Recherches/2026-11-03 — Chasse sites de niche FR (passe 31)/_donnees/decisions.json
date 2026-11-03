@@ -1,0 +1,107 @@
+[
+ {
+  "domaine": "technologieservices.fr",
+  "garde": true,
+  "niche": "robotique éducative et cartes programmables",
+  "vendeur": "Technologie Services SAS, 333 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "startselect.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cartes de jeux et cartes cadeaux numériques (pas un objet)"
+ },
+ {
+  "domaine": "lamaisondelacorde.com",
+  "garde": true,
+  "niche": "cordes d'instruments de musique",
+  "vendeur": "LA MAISON DE LA CORDE, 2 137 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "altpservice.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "équipement de chantier de toutes sortes"
+ },
+ {
+  "domaine": "lumihome.com",
+  "garde": true,
+  "niche": "spots LED d'extérieur et de piscine",
+  "vendeur": "Lumihome, boutique Shopify de 161 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lafabriquedespieds.com",
+  "garde": true,
+  "niche": "pieds de table et plateaux",
+  "vendeur": "La Fabrique des Pieds, 145 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "meavo.com",
+  "garde": true,
+  "niche": "cabines acoustiques de bureau",
+  "vendeur": "MEAVO Limited, 216 pages",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "justeunpiano.fr",
+  "garde": true,
+  "niche": "pianos neufs et d'occasion",
+  "vendeur": "Juste un Piano, 201 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "golfone64.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "golf de toutes marques, 2 091 produits (un loisir au-delà de 1 000 produits)"
+ },
+ {
+  "domaine": "ohmycream.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "cosmétiques (gate HALAL)"
+ },
+ {
+  "domaine": "lesarchives-shop.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "concept store (bougies, sous-vêtements)"
+ },
+ {
+  "domaine": "perfectlights.be",
+  "garde": true,
+  "niche": "luminaires",
+  "vendeur": "PerfectLights BV, société belge, boutique Shopify de 731 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "doonails.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "onglerie (gate HALAL)"
+ },
+ {
+  "domaine": "livehelfi.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "compléments alimentaires (pas un objet)"
+ },
+ {
+  "domaine": "mon-bassin-de-jardin.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "catalogue de jardin de toutes sortes (saunas, serres), même vendeur que mon-abri-de-jardin.com"
+ }
+]

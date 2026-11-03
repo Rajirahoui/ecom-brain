@@ -305865,6 +305865,611 @@
    "rendu": null,
    "passe": null,
    "reponse": null
+  },
+  "technologieservices.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR16061889299930415105/creative/CR06612625485367083009?region=FR",
+    "debut": "2024-05-13",
+    "fin": "2026-11-02",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR16061889299930415105",
+    "nom": "Technologie Services SAS"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 333,
+    "titres": [
+     "robotique et programmation",
+     "cartes programmables",
+     "valises et packs",
+     "robots programmables",
+     "option robot",
+     "micro bit",
+     "cartes programmables et extensions",
+     "options robots",
+     "cartes et modules rj25",
+     "cartes et modules mbuild",
+     "composants modules",
+     "legor education"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "startselect.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR18006675814686392321/creative/CR09983806029655179265?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "AR18006675814686392321",
+    "nom": "Startselect B.V."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   },
+   "decision": {
+    "garde": false,
+    "raison": "cartes de jeux et cartes cadeaux numériques (pas un objet)",
+    "passe": 31
+   }
+  },
+  "lamaisondelacorde.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09099928973051166721/creative/CR03300905602196176897?region=FR",
+    "debut": "2023-11-02",
+    "fin": "2026-11-02",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR09099928973051166721",
+    "nom": "LA MAISON DE LA CORDE"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2137,
+    "titres": [
+     "meilleures ventes",
+     "nouveaux produits",
+     "jeu de cordes violon alliance",
+     "corde violon alliance mi",
+     "corde violon alliance re",
+     "corde violon alliance sol",
+     "jeu de cordes petites tailles violon chromcor",
+     "corde violon chromcor la petites tailles",
+     "corde violon chromcor mi petites tailles",
+     "corde violon chromcor re petites tailles",
+     "corde violon chromcor sol petites tailles",
+     "jeu de cordes violon chromcor"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "altpservice.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR11375682850138357761/creative/CR08257432689393532929?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 35000,
+    "aff_max": 40000,
+    "annonceur": "AR11375682850138357761",
+    "nom": "ALTP Service"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2542,
+    "titres": [
+     "entretien et manutention c102x3802087",
+     "eclairage et electricite c102x3948010",
+     "equipement base vie c102x3949176",
+     "manutention c102x3802136",
+     "materiel de levage et attelage c102x3802100",
+     "produits entretien c102x3802088",
+     "outillages c102x3786350",
+     "brosserie c102x3786531",
+     "macons et coffreurs c102x3786562",
+     "manches c102x3786525",
+     "outils manche c102x3786524",
+     "outillage atelier c102x3786576"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "équipement de chantier de toutes sortes",
+    "passe": 31
+   }
+  },
+  "lumihome.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09015794480732700673/creative/CR00387380984670060545?region=FR",
+    "debut": "2025-04-03",
+    "fin": "2026-11-02",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR09015794480732700673",
+    "nom": "Lumihome"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 161,
+    "titres": [
+     "spot encastrable inox diametre 10cm",
+     "spot led encastre 12v abords piscine lumens",
+     "spot piquet led cob blanc chaud",
+     "transformateur electronique 12v 36w ip67",
+     "connecteur etanche ip68",
+     "connecteur etanche tube ip68",
+     "rallonges connectiques etanches pour spot 24v 5m",
+     "telecommande rgbw pour ampoules connectees lumihome",
+     "spot rond encastrable 230v gu10",
+     "applique led exterieure solaire venus noire avec detecteur d",
+     "borne led solaire venus detecteur",
+     "applique led solaire pulsar"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "lafabriquedespieds.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06107908244733165569/creative/CR12792885168620699649?region=FR",
+    "debut": "2023-09-19",
+    "fin": "2026-11-02",
+    "aff_min": 90000,
+    "aff_max": 100000,
+    "annonceur": "AR06107908244733165569",
+    "nom": "La Fabrique des Pieds"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 145,
+    "titres": [
+     "quel bord de plateau choisir guide des chants pour plateaux ",
+     "patere en metal le support mural pratique et design pour tou",
+     "quelles dimensions choisir pour une table exterieure",
+     "table dappoint pour canape dimensions et conseils",
+     "pied central ou pieds comment choisir",
+     "combien coute une table sur mesure",
+     "table qui bouge solutions stabilite",
+     "quel pied choisir pour un plateau en bois massif",
+     "poids supporte par un pied de table la fabrique des pieds",
+     "creer une table de jardin",
+     "top des bancs de lit",
+     "la couleur taupe la couleur intemporelle"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "meavo.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09713374960050765825/creative/CR07388017234351751169?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 25000,
+    "aff_max": 30000,
+    "annonceur": "AR09713374960050765825",
+    "nom": "MEAVO Limited"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 216,
+    "titres": [
+     "meavo ist jetzt in den groessten maerkten europas praesent",
+     "how many phone booths and meeting pods does your office need",
+     "how tdc uses meeting pods to improve their work environment ",
+     "don be one of the",
+     "the negative effects of remote work",
+     "why your business needs office phone booths",
+     "cost of productivity loss due to noise in office",
+     "it doesn have to be crazy at work",
+     "why london office spaces are getting tighter",
+     "things to look for when purchasing an office phone booth",
+     "sales manager france",
+     "meavo now has local sales and showrooms in europes largest m"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "justeunpiano.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04863244726855270401/creative/CR17861186185536208897?region=FR",
+    "debut": "2025-03-14",
+    "fin": "2026-11-02",
+    "aff_min": 60000,
+    "aff_max": 70000,
+    "annonceur": "AR04863244726855270401",
+    "nom": "Juste un Piano"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 201,
+    "titres": [
+     "catalogue",
+     "yamaha yus5",
+     "yamaha clavinova csp piano numerique meuble",
+     "yamaha clp piano numerique meuble",
+     "roland hp piano numerique meuble occasion",
+     "yamaha c3x",
+     "kawai kg2 piano quart de queue",
+     "yamaha mp70n silent noir laque piano droit",
+     "yamaha b30 piano droit en option silent",
+     "yamaha b20 piano droit en option silent",
+     "yamaha b10 piano droit en option silent",
+     "yamaha modele c3 noir laque piano quart de queue occasion"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "golfone64.fr": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR02623170345686794241/creative/CR04225229568417464321?region=FR",
+    "debut": "2024-02-08",
+    "fin": "2026-11-01",
+    "aff_min": 70000,
+    "aff_max": 80000,
+    "annonceur": "AR02623170345686794241",
+    "nom": "Golf one 64"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2091,
+    "titres": [
+     "callaway kit junior xj sets level",
+     "driver homme taylor made sim2 max",
+     "driver femme taylor made sim2 max",
+     "bois de parcours homme taylormade sim2 max",
+     "bois de parcours femme taylormade sim2 max",
+     "serie de fers taylormade sim2 max acier",
+     "serie de fers taylormade sim2 max graphite femme",
+     "hybride homme taylormade sim2 max",
+     "taylormade rescue femme sim2 max",
+     "parapluie pour chariot electrique justar gris",
+     "chariot izycart evergolf 3r new white white",
+     "pack complet wilson staff tpx homme droitier regular"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "golf de toutes marques, 2 091 produits (un loisir au-delà de 1 000 produits)",
+    "passe": 31
+   }
+  },
+  "ohmycream.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR09881552616503115777/creative/CR02412791062138454017?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 100000,
+    "aff_max": 125000,
+    "annonceur": "AR09881552616503115777",
+    "nom": "OH MY CREAM"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 995,
+    "titres": [
+     "amore",
+     "bikini co",
+     "caicos",
+     "cherie",
+     "clean",
+     "dry finish",
+     "eau dissolvante hydratante la rose",
+     "fabulous",
+     "french nude",
+     "french white",
+     "fuji",
+     "glam"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "cosmétiques (gate HALAL)",
+    "passe": 31
+   }
+  },
+  "lesarchives-shop.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08451318645690204161/creative/CR06559806802194595841?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-01",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR08451318645690204161",
+    "nom": "SARL LES ARCHIVES"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 988,
+    "titres": [
+     "bougie parfumee encens n6",
+     "bougie parfumee cologne n1",
+     "calecon cabourg blanc",
+     "calecon cabourg gris",
+     "calecon cabourg noir",
+     "bougie parfumee lola james harper the promenade in vincennes",
+     "bougie parfumee lola james harper the fun fair of les tuiler",
+     "bougie parfumee lola james harper the woody office of daddy",
+     "bougie parfumee lola james harper the surf shop of stephane",
+     "bougie parfumee lola james harper rue saint honore air",
+     "jean petit new standard brut",
+     "lola james harper parfum dambiance the surf shop of stephane"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "concept store (bougies, sous-vêtements)",
+    "passe": 31
+   }
+  },
+  "vieffetrade.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR10288258737802051585/creative/CR04427802577106632705?region=FR",
+    "debut": "2025-12-12",
+    "fin": "2026-11-02",
+    "aff_min": 30000,
+    "aff_max": 35000,
+    "annonceur": "AR10288258737802051585",
+    "nom": "VIEFFETRADE S.R.L."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 0,
+    "titres": [],
+    "titre": null,
+    "erreur": "sans-plan"
+   }
+  },
+  "perfectlights.be": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR04075475706757251073/creative/CR10525454044799959041?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 175000,
+    "aff_max": 200000,
+    "annonceur": "AR04075475706757251073",
+    "nom": "PerfectLights BV"
+   },
+   "rendu": "2026-11-03",
+   "passe": 31,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 731,
+    "titres": [
+     "ledvance led spot gu10 100w",
+     "xirax plafondspot wit lucide",
+     "vivo tafellamp mat zwart chroom lucide",
+     "wells hanglamp roest bruin lucide",
+     "vidal hanglamp mat goud messing lucide",
+     "zenith vloerlamp zwart lucide",
+     "wells wandlamp roest bruin lucide",
+     "wanda wandlamp zwart lucide",
+     "tubule hanglamp zwart lucide",
+     "unar plafonniere wit lucide",
+     "taylor plafondspot zwart lucide",
+     "thesi led wandlamp zwart lucide"
+    ]
+   },
+   "decision": {
+    "garde": true,
+    "raison": "vend un objet d'une seule famille",
+    "passe": 31
+   }
+  },
+  "doonails.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR08981935724529975297/creative/CR14628248509518708737?region=FR",
+    "debut": "2024-10-09",
+    "fin": "2026-11-01",
+    "aff_min": 20000,
+    "aff_max": 25000,
+    "annonceur": "AR08981935724529975297",
+    "nom": "Doonails LTD"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 344,
+    "titres": [
+     "giftcard",
+     "accessories set",
+     "pinzette",
+     "strasssteine bunt",
+     "strasssteine transparent",
+     "glitzer silver french sticker",
+     "glitzer silver nailart sticker",
+     "gold folien",
+     "silver folien",
+     "nagelfraser pro",
+     "glas nagelhautschieber",
+     "glas nagelbuffer"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "onglerie (gate HALAL)",
+    "passe": 31
+   }
+  },
+  "livehelfi.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR06679133844219625473/creative/CR07017501778799230977?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 50000,
+    "aff_max": 60000,
+    "annonceur": "AR06679133844219625473",
+    "nom": "Livehelfi B.V."
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": true,
+    "nb": 373,
+    "titres": [
+     "bioptimizers cognibiotics",
+     "quicksilver scientific liposomal vitamin",
+     "kaapa mushrooms organic shiitake soma tincture 50ml",
+     "kaapa mushrooms organic reishi soma tincture 50ml",
+     "kaapa mushrooms organic chaga soma tincture 50ml",
+     "life extension liquid vitamin d3",
+     "life extension glutamine",
+     "life extension enhanced zinc lozenges",
+     "life extension taurine",
+     "bioptimizers magnesium breakthrough caps",
+     "bioptimizers hcl breakthrough",
+     "bioptimizers p3 om caps"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "compléments alimentaires (pas un objet)",
+    "passe": 31
+   }
+  },
+  "rocking-chairy.com": {
+   "verifie": "2026-11-03",
+   "valide": false,
+   "preuve": null,
+   "rendu": null,
+   "passe": null,
+   "reponse": null
+  },
+  "mon-bassin-de-jardin.com": {
+   "verifie": "2026-11-03",
+   "valide": true,
+   "preuve": {
+    "lien": "https://adstransparency.google.com/advertiser/AR17318165412944281601/creative/CR02042408475694202881?region=FR",
+    "debut": "2023-03-01",
+    "fin": "2026-11-02",
+    "aff_min": 6000000,
+    "aff_max": 7000000,
+    "annonceur": "AR17318165412944281601",
+    "nom": "Creative Commerce Partners"
+   },
+   "rendu": null,
+   "passe": null,
+   "reponse": null,
+   "catalogue": {
+    "shopify": false,
+    "nb": 2395,
+    "titres": [
+     "sauna dangle places en bois massif 68mm avec poele 9kw karib",
+     "sauna dangle traditionnel places avec poele kw karibu larin ",
+     "sauna dangle places en bois massif 68mm avec poele 9kw karib",
+     "serre de jardin polycarbonate 25m2 comet vitavia gris avec e",
+     "serre de jardin polycarbonate 25m2 vitavia comet vert emerau",
+     "serre de jardin polycarbonate 25m2 comet vitavia noir avec p",
+     "serre de jardin polycarbonate 38m2 comet vitavia gris avec p",
+     "serre de jardin polycarbonate 38m2 vitavia comet vert emerau",
+     "serre de jardin polycarbonate 38m2 comet vitavia noir avec p",
+     "serre de jardin polycarbonate 5m2 comet vitavia gris avec em",
+     "serre de jardin 5m2 polycarbonate 4mm vitavia comet vert eme",
+     "serre de jardin 5m2 polycarbonate 4mm comet vitavia noir ave"
+    ]
+   },
+   "decision": {
+    "garde": false,
+    "raison": "catalogue de jardin de toutes sortes (saunas, serres), même vendeur que mon-abri-de-jardin.com",
+    "passe": 31
+   }
   }
  },
  "annonceurs": {
@@ -320359,6 +320964,238 @@
   "AR16897471373436256257": {
    "vu": "2026-11-03",
    "domaine": null
+  },
+  "AR03756413650173165569": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10139218768425910273": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05689202500205281281": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16061889299930415105": {
+   "vu": "2026-11-03",
+   "domaine": "technologieservices.fr"
+  },
+  "AR16730894090517872641": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08966870473904226305": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05446421777217486849": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR18006675814686392321": {
+   "vu": "2026-11-03",
+   "domaine": "startselect.com"
+  },
+  "AR17915872715625988097": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR17224834330493190145": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03378711477383856129": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12104220526013054977": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07161783955203555329": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05016791113357328385": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16348450686150639617": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR12611516499371229185": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR17749031515557199873": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09099928973051166721": {
+   "vu": "2026-11-03",
+   "domaine": "lamaisondelacorde.com"
+  },
+  "AR11375682850138357761": {
+   "vu": "2026-11-03",
+   "domaine": "altpservice.com"
+  },
+  "AR16827239655895203841": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09015794480732700673": {
+   "vu": "2026-11-03",
+   "domaine": "lumihome.com"
+  },
+  "AR13494175099523170305": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07385586214142738433": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06107908244733165569": {
+   "vu": "2026-11-03",
+   "domaine": "lafabriquedespieds.com"
+  },
+  "AR17419435793981636609": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR17970609015796793345": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR18344583534930296833": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR15495137750696329217": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR16214022813990780929": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02446311598256553985": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06087700732843130881": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03271097326571094017": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR09713374960050765825": {
+   "vu": "2026-11-03",
+   "domaine": "meavo.com"
+  },
+  "AR13249327183006007297": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04863244726855270401": {
+   "vu": "2026-11-03",
+   "domaine": "justeunpiano.fr"
+  },
+  "AR16960684083623493633": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR02623170345686794241": {
+   "vu": "2026-11-03",
+   "domaine": "golfone64.fr"
+  },
+  "AR09881552616503115777": {
+   "vu": "2026-11-03",
+   "domaine": "ohmycream.com"
+  },
+  "AR08451318645690204161": {
+   "vu": "2026-11-03",
+   "domaine": "lesarchives-shop.com"
+  },
+  "AR17761599414499016705": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03209935995843641345": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR10288258737802051585": {
+   "vu": "2026-11-03",
+   "domaine": "vieffetrade.com"
+  },
+  "AR15474886739377520641": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04075475706757251073": {
+   "vu": "2026-11-03",
+   "domaine": "perfectlights.be"
+  },
+  "AR18271533940885946369": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06242268771805822977": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR03826795794648793089": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR07200735803884961793": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11592372789264252929": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR11059254433140441089": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR14486244985063604225": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR08981935724529975297": {
+   "vu": "2026-11-03",
+   "domaine": "doonails.com"
+  },
+  "AR15584614770014158849": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06000004647484391425": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR05264211809774075905": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR04552496352566706177": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR01577411401851338753": {
+   "vu": "2026-11-03",
+   "domaine": null
+  },
+  "AR06679133844219625473": {
+   "vu": "2026-11-03",
+   "domaine": "livehelfi.com"
   }
  },
  "mots": {
@@ -328248,7 +329085,243 @@
   "lit-gigogne": "2026-11-03",
   "banquette-lit": "2026-11-03",
   "fauteuil-convertible": "2026-11-03",
-  "pouf-convertible": "2026-11-03"
+  "pouf-convertible": "2026-11-03",
+  "chaise-de-salle-a-manger": "2026-11-03",
+  "chaise-scandinave": "2026-11-03",
+  "chaise-en-velours": "2026-11-03",
+  "chaise-en-rotin": "2026-11-03",
+  "fauteuil-scandinave": "2026-11-03",
+  "fauteuil-club": "2026-11-03",
+  "fauteuil-cuir": "2026-11-03",
+  "fauteuil-de-bureau": "2026-11-03",
+  "fauteuil-oeuf": "2026-11-03",
+  "fauteuil-a-bascule": "2026-11-03",
+  "rocking-chair": "2026-11-03",
+  "canape-d-angle": "2026-11-03",
+  "canape-convertible": "2026-11-03",
+  "canape-chesterfield": "2026-11-03",
+  "banquette-de-salon": "2026-11-03",
+  "pouf-en-cuir": "2026-11-03",
+  "pouf-marocain": "2026-11-03",
+  "table-basse-marbre": "2026-11-03",
+  "table-basse-en-verre": "2026-11-03",
+  "table-de-chevet-suspendue": "2026-11-03",
+  "table-de-nuit": "2026-11-03",
+  "console-en-bois": "2026-11-03",
+  "meuble-de-rangement": "2026-11-03",
+  "meuble-a-chaussures-entree": "2026-11-03",
+  "vestiaire-d-entree": "2026-11-03",
+  "miroir-mural-dore": "2026-11-03",
+  "miroir-arche": "2026-11-03",
+  "miroir-rotin": "2026-11-03",
+  "paravent-en-bois": "2026-11-03",
+  "tapis-scandinave": "2026-11-03",
+  "tapis-kilim-berbere": "2026-11-03",
+  "tapis-en-jute": "2026-11-03",
+  "tapis-rond-salon": "2026-11-03",
+  "tapis-d-entree": "2026-11-03",
+  "lampadaire-en-bois": "2026-11-03",
+  "lampadaire-design": "2026-11-03",
+  "lampe-de-table-design": "2026-11-03",
+  "suspension-en-verre": "2026-11-03",
+  "suspension-boule": "2026-11-03",
+  "applique-en-laiton": "2026-11-03",
+  "spot-sur-rail": "2026-11-03",
+  "eclairage-led-ruban": "2026-11-03",
+  "bougie-led-flamme": "2026-11-03",
+  "lanterne-decorative": "2026-11-03",
+  "vase-design": "2026-11-03",
+  "vase-sur-pied": "2026-11-03",
+  "cache-pot-en-osier": "2026-11-03",
+  "plante-sechee": "2026-11-03",
+  "cadre-en-bois": "2026-11-03",
+  "affiche-murale": "2026-11-03",
+  "toile-imprimee": "2026-11-03",
+  "tableau-abstrait": "2026-11-03",
+  "sculpture-decorative": "2026-11-03",
+  "horloge-de-gare": "2026-11-03",
+  "pendule-murale-design": "2026-11-03",
+  "etagere-en-metal": "2026-11-03",
+  "etagere-industrielle": "2026-11-03",
+  "bibliotheque-industrielle": "2026-11-03",
+  "table-industrielle": "2026-11-03",
+  "tabouret-industriel": "2026-11-03",
+  "meuble-industriel": "2026-11-03",
+  "desserte-industrielle": "2026-11-03",
+  "porte-revues-bois": "2026-11-03",
+  "range-bouteilles-mural": "2026-11-03",
+  "casier-a-vin": "2026-11-03",
+  "plateau-en-bois": "2026-11-03",
+  "planche-de-service": "2026-11-03",
+  "vaisselle-en-ceramique": "2026-11-03",
+  "assiette-en-ceramique": "2026-11-03",
+  "tasse-en-ceramique": "2026-11-03",
+  "theiere-japonaise": "2026-11-03",
+  "cafetiere-a-piston": "2026-11-03",
+  "moulin-a-cafe-manuel": "2026-11-03",
+  "bouilloire-col-de-cygne": "2026-11-03",
+  "balance-a-cafe": "2026-11-03",
+  "dripper-cafe": "2026-11-03",
+  "machine-a-espresso": "2026-11-03",
+  "broyeur-a-cafe": "2026-11-03",
+  "salon-de-jardin-resine": "2026-11-03",
+  "salon-de-jardin-aluminium": "2026-11-03",
+  "salon-de-jardin-bois": "2026-11-03",
+  "table-de-jardin-extensible": "2026-11-03",
+  "chaise-de-jardin-empilable": "2026-11-03",
+  "fauteuil-de-jardin": "2026-11-03",
+  "canape-de-jardin": "2026-11-03",
+  "lit-de-jardin": "2026-11-03",
+  "balancelle-de-jardin": "2026-11-03",
+  "parasol-inclinable": "2026-11-03",
+  "voile-d-ombrage-carree": "2026-11-03",
+  "pergola-autoportante": "2026-11-03",
+  "abri-de-jardin-metal": "2026-11-03",
+  "abri-de-jardin-resine": "2026-11-03",
+  "serre-de-jardin-polycarbonate": "2026-11-03",
+  "composteur-en-bois": "2026-11-03",
+  "bac-a-compost-bois": "2026-11-03",
+  "jardiniere-en-bois": "2026-11-03",
+  "jardiniere-metal": "2026-11-03",
+  "pot-de-fleur-geant": "2026-11-03",
+  "bac-a-fleurs-rectangulaire": "2026-11-03",
+  "fontaine-murale": "2026-11-03",
+  "fontaine-a-eau-jardin": "2026-11-03",
+  "bassin-de-jardin": "2026-11-03",
+  "eclairage-de-jardin-solaire": "2026-11-03",
+  "spot-encastrable-sol": "2026-11-03",
+  "borne-eclairage-exterieur": "2026-11-03",
+  "cloture-bois": "2026-11-03",
+  "cloture-pvc": "2026-11-03",
+  "portillon-de-jardin": "2026-11-03",
+  "grillage-a-poule": "2026-11-03",
+  "filet-de-protection": "2026-11-03",
+  "cage-a-oiseaux": "2026-11-03",
+  "mangeoire-a-oiseaux": "2026-11-03",
+  "nichoir-a-oiseaux": "2026-11-03",
+  "abreuvoir-a-oiseaux": "2026-11-03",
+  "maison-pour-chat": "2026-11-03",
+  "cabane-pour-chat": "2026-11-03",
+  "arbre-a-chat-design": "2026-11-03",
+  "litiere-pour-chat": "2026-11-03",
+  "bac-a-litiere": "2026-11-03",
+  "gamelle-surelevee": "2026-11-03",
+  "fontaine-pour-chien": "2026-11-03",
+  "panier-pour-chien": "2026-11-03",
+  "coussin-pour-chien": "2026-11-03",
+  "lit-pour-chien": "2026-11-03",
+  "canape-pour-chien": "2026-11-03",
+  "manteau-pour-chien": "2026-11-03",
+  "harnais-pour-chien": "2026-11-03",
+  "laisse-pour-chien": "2026-11-03",
+  "collier-pour-chien": "2026-11-03",
+  "jouet-pour-chien": "2026-11-03",
+  "jouet-pour-chat": "2026-11-03",
+  "cage-pour-chien": "2026-11-03",
+  "parc-pour-chien": "2026-11-03",
+  "rampe-pour-chien": "2026-11-03",
+  "siege-auto-pour-chien": "2026-11-03",
+  "sac-a-dos-pour-chat": "2026-11-03",
+  "poussette-pour-chien": "2026-11-03",
+  "brosse-pour-chat": "2026-11-03",
+  "tondeuse-pour-chien": "2026-11-03",
+  "porte-serviettes-mural": "2026-11-03",
+  "seche-serviettes-electrique": "2026-11-03",
+  "radiateur-seche-serviettes": "2026-11-03",
+  "miroir-grossissant-lumineux": "2026-11-03",
+  "armoire-a-pharmacie": "2026-11-03",
+  "boite-a-pharmacie": "2026-11-03",
+  "trousse-de-secours": "2026-11-03",
+  "oxymetre-de-pouls": "2026-11-03",
+  "tensiometre-bras": "2026-11-03",
+  "balance-impedancemetre": "2026-11-03",
+  "thermometre-infrarouge": "2026-11-03",
+  "humidificateur-ultrasonique": "2026-11-03",
+  "diffuseur-d-arome": "2026-11-03",
+  "lampe-de-sel-himalaya": "2026-11-03",
+  "purificateur-d-air-hepa": "2026-11-03",
+  "deshumidificateur-d-air": "2026-11-03",
+  "ventilateur-de-plafond": "2026-11-03",
+  "ventilateur-sur-pied": "2026-11-03",
+  "climatiseur-portable": "2026-11-03",
+  "chauffage-electrique": "2026-11-03",
+  "radiateur-mobile": "2026-11-03",
+  "poele-a-petrole-electronique": "2026-11-03",
+  "cheminee-decorative": "2026-11-03",
+  "insert-a-bois": "2026-11-03",
+  "poele-a-granules-etanche": "2026-11-03",
+  "recuperateur-de-chaleur": "2026-11-03",
+  "thermostat-d-ambiance": "2026-11-03",
+  "programmateur-chauffage": "2026-11-03",
+  "detecteur-de-fumee-connecte": "2026-11-03",
+  "camera-de-surveillance-wifi": "2026-11-03",
+  "camera-exterieure-wifi": "2026-11-03",
+  "interphone-sans-fil": "2026-11-03",
+  "sonnette-connectee": "2026-11-03",
+  "serrure-electronique": "2026-11-03",
+  "cadenas-connecte": "2026-11-03",
+  "coffre-fort-electronique": "2026-11-03",
+  "armoire-forte": "2026-11-03",
+  "boite-aux-lettres-design": "2026-11-03",
+  "boite-a-colis": "2026-11-03",
+  "numero-de-rue": "2026-11-03",
+  "plaque-de-rue": "2026-11-03",
+  "enseigne-murale": "2026-11-03",
+  "tapis-personnalise": "2026-11-03",
+  "mug-personnalise-photo": "2026-11-03",
+  "trousse-personnalisee": "2026-11-03",
+  "sac-de-voyage-homme": "2026-11-03",
+  "sac-week-end": "2026-11-03",
+  "sac-a-dos-cuir": "2026-11-03",
+  "sacoche-bandouliere-homme": "2026-11-03",
+  "porte-monnaie-cuir": "2026-11-03",
+  "etui-a-lunettes-cuir": "2026-11-03",
+  "pochette-ordinateur": "2026-11-03",
+  "housse-macbook": "2026-11-03",
+  "sac-photo": "2026-11-03",
+  "sac-a-dos-photo": "2026-11-03",
+  "sac-de-randonnee-leger": "2026-11-03",
+  "sac-etanche": "2026-11-03",
+  "sac-de-plage": "2026-11-03",
+  "sac-isotherme-pique-nique": "2026-11-03",
+  "panier-pique-nique": "2026-11-03",
+  "couverture-pique-nique": "2026-11-03",
+  "glaciere-souple": "2026-11-03",
+  "bouteille-isotherme": "2026-11-03",
+  "boite-bento": "2026-11-03",
+  "popote-inox": "2026-11-03",
+  "couverts-de-camping": "2026-11-03",
+  "hamac-de-voyage": "2026-11-03",
+  "oreiller-de-camping": "2026-11-03",
+  "lampe-solaire-camping": "2026-11-03",
+  "chargeur-solaire": "2026-11-03",
+  "batterie-solaire": "2026-11-03",
+  "power-bank-solaire": "2026-11-03",
+  "radio-solaire": "2026-11-03",
+  "lampe-dynamo": "2026-11-03",
+  "sifflet-de-survie": "2026-11-03",
+  "couverture-de-survie": "2026-11-03",
+  "trousse-de-survie": "2026-11-03",
+  "filtre-a-eau-portable": "2026-11-03",
+  "pastilles-purification": "2026-11-03",
+  "tente-de-randonnee": "2026-11-03",
+  "tente-instantanee": "2026-11-03",
+  "tente-de-toit-voiture": "2026-11-03",
+  "auvent-de-toit": "2026-11-03",
+  "matelas-de-voiture": "2026-11-03",
+  "rideaux-de-voiture": "2026-11-03",
+  "organisateur-de-siege": "2026-11-03",
+  "poubelle-de-voiture": "2026-11-03",
+  "desodorisant-voiture": "2026-11-03",
+  "housse-de-volant": "2026-11-03",
+  "couvre-siege-cuir": "2026-11-03",
+  "tapis-de-coffre-sur-mesure": "2026-11-03",
+  "grille-de-coffre": "2026-11-03",
+  "coffre-de-rangement-voiture": "2026-11-03",
+  "chargeur-allume-cigare": "2026-11-03",
+  "support-telephone-magnetique": "2026-11-03",
+  "camera-embarquee": "2026-11-03",
+  "gps-voiture": "2026-11-03"
  },
  "fichiers_base": [
   0,
@@ -330567,10 +331640,110 @@
   2313,
   2314,
   2315,
-  2316
+  2316,
+  2317,
+  2318,
+  2319,
+  2320,
+  2321,
+  2322,
+  2323,
+  2324,
+  2325,
+  2326,
+  2327,
+  2328,
+  2329,
+  2330,
+  2331,
+  2332,
+  2333,
+  2334,
+  2335,
+  2336,
+  2337,
+  2338,
+  2339,
+  2340,
+  2341,
+  2342,
+  2343,
+  2344,
+  2345,
+  2346,
+  2347,
+  2348,
+  2349,
+  2350,
+  2351,
+  2352,
+  2353,
+  2354,
+  2355,
+  2356,
+  2357,
+  2358,
+  2359,
+  2360,
+  2361,
+  2362,
+  2363,
+  2364,
+  2365,
+  2366,
+  2367,
+  2368,
+  2369,
+  2370,
+  2371,
+  2372,
+  2373,
+  2374,
+  2375,
+  2376,
+  2377,
+  2378,
+  2379,
+  2380,
+  2381,
+  2382,
+  2383,
+  2384,
+  2385,
+  2386,
+  2387,
+  2388,
+  2389,
+  2390,
+  2391,
+  2392,
+  2393,
+  2394,
+  2395,
+  2396,
+  2397,
+  2398,
+  2399,
+  2400,
+  2401,
+  2402,
+  2403,
+  2404,
+  2405,
+  2406,
+  2407,
+  2408,
+  2409,
+  2410,
+  2411,
+  2412,
+  2413,
+  2414,
+  2415,
+  2416
  ],
  "niches_exclues": [],
- "derniere_passe": 30,
+ "derniere_passe": 31,
  "a_controler": [],
  "tri": {
   "muziparquet.com": "gardé",
@@ -384736,7 +385909,10 @@
   "lave-mains.fr": "gardé",
   "un-cadeau-personnalise.com": "gardé",
   "monmarque-page.com": "gardé",
-  "petit-ciel-de-lit.com": "gardé"
+  "petit-ciel-de-lit.com": "gardé",
+  "rocking-chairy.com": "gardé",
+  "mon-bassin-de-jardin.com": "gardé",
+  "sac-etancheite.fr": "écarté"
  },
  "base_lue": {},
  "plans": {}

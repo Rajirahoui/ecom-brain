@@ -1,0 +1,764 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "technologieservices.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR16061889299930415105/creative/CR06612625485367083009?region=FR",
+   "debut": "2024-05-13",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR16061889299930415105",
+   "nom": "Technologie Services SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 333,
+   "titres": [
+    "robotique et programmation",
+    "cartes programmables",
+    "valises et packs",
+    "robots programmables",
+    "option robot",
+    "micro bit",
+    "cartes programmables et extensions",
+    "options robots",
+    "cartes et modules rj25",
+    "cartes et modules mbuild",
+    "composants modules",
+    "legor education"
+   ]
+  }
+ },
+ {
+  "domaine": "startselect.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18006675814686392321/creative/CR09983806029655179265?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR18006675814686392321",
+   "nom": "Startselect B.V."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "lamaisondelacorde.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09099928973051166721/creative/CR03300905602196176897?region=FR",
+   "debut": "2023-11-02",
+   "fin": "2026-11-02",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR09099928973051166721",
+   "nom": "LA MAISON DE LA CORDE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2137,
+   "titres": [
+    "meilleures ventes",
+    "nouveaux produits",
+    "jeu de cordes violon alliance",
+    "corde violon alliance mi",
+    "corde violon alliance re",
+    "corde violon alliance sol",
+    "jeu de cordes petites tailles violon chromcor",
+    "corde violon chromcor la petites tailles",
+    "corde violon chromcor mi petites tailles",
+    "corde violon chromcor re petites tailles",
+    "corde violon chromcor sol petites tailles",
+    "jeu de cordes violon chromcor"
+   ]
+  }
+ },
+ {
+  "domaine": "altpservice.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR11375682850138357761/creative/CR08257432689393532929?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR11375682850138357761",
+   "nom": "ALTP Service"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2542,
+   "titres": [
+    "entretien et manutention c102x3802087",
+    "eclairage et electricite c102x3948010",
+    "equipement base vie c102x3949176",
+    "manutention c102x3802136",
+    "materiel de levage et attelage c102x3802100",
+    "produits entretien c102x3802088",
+    "outillages c102x3786350",
+    "brosserie c102x3786531",
+    "macons et coffreurs c102x3786562",
+    "manches c102x3786525",
+    "outils manche c102x3786524",
+    "outillage atelier c102x3786576"
+   ]
+  }
+ },
+ {
+  "domaine": "lumihome.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09015794480732700673/creative/CR00387380984670060545?region=FR",
+   "debut": "2025-04-03",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR09015794480732700673",
+   "nom": "Lumihome"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 161,
+   "titres": [
+    "spot encastrable inox diametre 10cm",
+    "spot led encastre 12v abords piscine lumens",
+    "spot piquet led cob blanc chaud",
+    "transformateur electronique 12v 36w ip67",
+    "connecteur etanche ip68",
+    "connecteur etanche tube ip68",
+    "rallonges connectiques etanches pour spot 24v 5m",
+    "telecommande rgbw pour ampoules connectees lumihome",
+    "spot rond encastrable 230v gu10",
+    "applique led exterieure solaire venus noire avec detecteur d",
+    "borne led solaire venus detecteur",
+    "applique led solaire pulsar"
+   ]
+  }
+ },
+ {
+  "domaine": "lafabriquedespieds.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06107908244733165569/creative/CR12792885168620699649?region=FR",
+   "debut": "2023-09-19",
+   "fin": "2026-11-02",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR06107908244733165569",
+   "nom": "La Fabrique des Pieds"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 145,
+   "titres": [
+    "quel bord de plateau choisir guide des chants pour plateaux ",
+    "patere en metal le support mural pratique et design pour tou",
+    "quelles dimensions choisir pour une table exterieure",
+    "table dappoint pour canape dimensions et conseils",
+    "pied central ou pieds comment choisir",
+    "combien coute une table sur mesure",
+    "table qui bouge solutions stabilite",
+    "quel pied choisir pour un plateau en bois massif",
+    "poids supporte par un pied de table la fabrique des pieds",
+    "creer une table de jardin",
+    "top des bancs de lit",
+    "la couleur taupe la couleur intemporelle"
+   ]
+  }
+ },
+ {
+  "domaine": "meavo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09713374960050765825/creative/CR07388017234351751169?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR09713374960050765825",
+   "nom": "MEAVO Limited"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 216,
+   "titres": [
+    "meavo ist jetzt in den groessten maerkten europas praesent",
+    "how many phone booths and meeting pods does your office need",
+    "how tdc uses meeting pods to improve their work environment ",
+    "don be one of the",
+    "the negative effects of remote work",
+    "why your business needs office phone booths",
+    "cost of productivity loss due to noise in office",
+    "it doesn have to be crazy at work",
+    "why london office spaces are getting tighter",
+    "things to look for when purchasing an office phone booth",
+    "sales manager france",
+    "meavo now has local sales and showrooms in europes largest m"
+   ]
+  }
+ },
+ {
+  "domaine": "justeunpiano.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04863244726855270401/creative/CR17861186185536208897?region=FR",
+   "debut": "2025-03-14",
+   "fin": "2026-11-02",
+   "aff_min": 60000,
+   "aff_max": 70000,
+   "annonceur": "AR04863244726855270401",
+   "nom": "Juste un Piano"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 201,
+   "titres": [
+    "catalogue",
+    "yamaha yus5",
+    "yamaha clavinova csp piano numerique meuble",
+    "yamaha clp piano numerique meuble",
+    "roland hp piano numerique meuble occasion",
+    "yamaha c3x",
+    "kawai kg2 piano quart de queue",
+    "yamaha mp70n silent noir laque piano droit",
+    "yamaha b30 piano droit en option silent",
+    "yamaha b20 piano droit en option silent",
+    "yamaha b10 piano droit en option silent",
+    "yamaha modele c3 noir laque piano quart de queue occasion"
+   ]
+  }
+ },
+ {
+  "domaine": "golfone64.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02623170345686794241/creative/CR04225229568417464321?region=FR",
+   "debut": "2024-02-08",
+   "fin": "2026-11-01",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02623170345686794241",
+   "nom": "Golf one 64"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2091,
+   "titres": [
+    "callaway kit junior xj sets level",
+    "driver homme taylor made sim2 max",
+    "driver femme taylor made sim2 max",
+    "bois de parcours homme taylormade sim2 max",
+    "bois de parcours femme taylormade sim2 max",
+    "serie de fers taylormade sim2 max acier",
+    "serie de fers taylormade sim2 max graphite femme",
+    "hybride homme taylormade sim2 max",
+    "taylormade rescue femme sim2 max",
+    "parapluie pour chariot electrique justar gris",
+    "chariot izycart evergolf 3r new white white",
+    "pack complet wilson staff tpx homme droitier regular"
+   ]
+  }
+ },
+ {
+  "domaine": "ohmycream.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09881552616503115777/creative/CR02412791062138454017?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 100000,
+   "aff_max": 125000,
+   "annonceur": "AR09881552616503115777",
+   "nom": "OH MY CREAM"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 995,
+   "titres": [
+    "amore",
+    "bikini co",
+    "caicos",
+    "cherie",
+    "clean",
+    "dry finish",
+    "eau dissolvante hydratante la rose",
+    "fabulous",
+    "french nude",
+    "french white",
+    "fuji",
+    "glam"
+   ]
+  }
+ },
+ {
+  "domaine": "lesarchives-shop.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08451318645690204161/creative/CR06559806802194595841?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR08451318645690204161",
+   "nom": "SARL LES ARCHIVES"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 988,
+   "titres": [
+    "bougie parfumee encens n6",
+    "bougie parfumee cologne n1",
+    "calecon cabourg blanc",
+    "calecon cabourg gris",
+    "calecon cabourg noir",
+    "bougie parfumee lola james harper the promenade in vincennes",
+    "bougie parfumee lola james harper the fun fair of les tuiler",
+    "bougie parfumee lola james harper the woody office of daddy",
+    "bougie parfumee lola james harper the surf shop of stephane",
+    "bougie parfumee lola james harper rue saint honore air",
+    "jean petit new standard brut",
+    "lola james harper parfum dambiance the surf shop of stephane"
+   ]
+  }
+ },
+ {
+  "domaine": "vieffetrade.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10288258737802051585/creative/CR04427802577106632705?region=FR",
+   "debut": "2025-12-12",
+   "fin": "2026-11-02",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR10288258737802051585",
+   "nom": "VIEFFETRADE S.R.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "perfectlights.be",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04075475706757251073/creative/CR10525454044799959041?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 175000,
+   "aff_max": 200000,
+   "annonceur": "AR04075475706757251073",
+   "nom": "PerfectLights BV"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 731,
+   "titres": [
+    "ledvance led spot gu10 100w",
+    "xirax plafondspot wit lucide",
+    "vivo tafellamp mat zwart chroom lucide",
+    "wells hanglamp roest bruin lucide",
+    "vidal hanglamp mat goud messing lucide",
+    "zenith vloerlamp zwart lucide",
+    "wells wandlamp roest bruin lucide",
+    "wanda wandlamp zwart lucide",
+    "tubule hanglamp zwart lucide",
+    "unar plafonniere wit lucide",
+    "taylor plafondspot zwart lucide",
+    "thesi led wandlamp zwart lucide"
+   ]
+  }
+ },
+ {
+  "domaine": "doonails.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08981935724529975297/creative/CR14628248509518708737?region=FR",
+   "debut": "2024-10-09",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR08981935724529975297",
+   "nom": "Doonails LTD"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 344,
+   "titres": [
+    "giftcard",
+    "accessories set",
+    "pinzette",
+    "strasssteine bunt",
+    "strasssteine transparent",
+    "glitzer silver french sticker",
+    "glitzer silver nailart sticker",
+    "gold folien",
+    "silver folien",
+    "nagelfraser pro",
+    "glas nagelhautschieber",
+    "glas nagelbuffer"
+   ]
+  }
+ },
+ {
+  "domaine": "livehelfi.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06679133844219625473/creative/CR07017501778799230977?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06679133844219625473",
+   "nom": "Livehelfi B.V."
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 373,
+   "titres": [
+    "bioptimizers cognibiotics",
+    "quicksilver scientific liposomal vitamin",
+    "kaapa mushrooms organic shiitake soma tincture 50ml",
+    "kaapa mushrooms organic reishi soma tincture 50ml",
+    "kaapa mushrooms organic chaga soma tincture 50ml",
+    "life extension liquid vitamin d3",
+    "life extension glutamine",
+    "life extension enhanced zinc lozenges",
+    "life extension taurine",
+    "bioptimizers magnesium breakthrough caps",
+    "bioptimizers hcl breakthrough",
+    "bioptimizers p3 om caps"
+   ]
+  }
+ },
+ {
+  "domaine": "mon-bassin-de-jardin.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR17318165412944281601/creative/CR02042408475694202881?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 6000000,
+   "aff_max": 7000000,
+   "annonceur": "AR17318165412944281601",
+   "nom": "Creative Commerce Partners"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 2395,
+   "titres": [
+    "sauna dangle places en bois massif 68mm avec poele 9kw karib",
+    "sauna dangle traditionnel places avec poele kw karibu larin ",
+    "sauna dangle places en bois massif 68mm avec poele 9kw karib",
+    "serre de jardin polycarbonate 25m2 comet vitavia gris avec e",
+    "serre de jardin polycarbonate 25m2 vitavia comet vert emerau",
+    "serre de jardin polycarbonate 25m2 comet vitavia noir avec p",
+    "serre de jardin polycarbonate 38m2 comet vitavia gris avec p",
+    "serre de jardin polycarbonate 38m2 vitavia comet vert emerau",
+    "serre de jardin polycarbonate 38m2 comet vitavia noir avec p",
+    "serre de jardin polycarbonate 5m2 comet vitavia gris avec em",
+    "serre de jardin 5m2 polycarbonate 4mm vitavia comet vert eme",
+    "serre de jardin 5m2 polycarbonate 4mm comet vitavia noir ave"
+   ]
+  }
+ }
+]
