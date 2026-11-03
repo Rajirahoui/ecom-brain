@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 32 livrée (4 sites), passe 33 lancée
+
+**Contexte.** Passe 32 sur 300 composés courts de deux mots (produit + matière, style ou public) et 200 fichiers de base, lancée à 16:31.
+
+**Fait.**
+- Les composés courts n'ont trouvé que 2 domaines (1 gardé). Les 200 fichiers de base ont donné 8 candidats neufs : 4 gardés (gazon synthétique, abrasifs, bains nordiques, cadeaux personnalisés pour enfant), 4 écartés (grande surface du vélo, place de marché d'occasion, compléments, marque de sacs pour femme). Commit 3f3fc53. 1 314 sites rendus au total.
+- Le rendement baisse : la barre de recherche ne trouve presque plus rien en français, et la base renvoie surtout des annonceurs déjà vus.
+
+**Prochaine étape.** Passe 33 lancée à 17:37 sur 300 autres composés courts et 300 fichiers de base. Piste à soumettre à Raji : chercher par formes de noms de boutiques (« laboutiquedu », « lamaisondu », « monbeau »…) au lieu de mots de produits, ce qui sort de sa règle « mots de produits ».
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 31 livrée (7 sites), passe 32 lancée sur des composés courts
 
 **Contexte.** Passe 31 sur 236 mots composés en français (mobilier par style, éclairage, café, jardin, animaux, confort, sécurité, bagagerie, camping, auto), lancée à 15:44.
