@@ -8,6 +8,17 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 25 livrée (22 sites), passe 26 lancée
+
+**Contexte.** Passe 25 sur 302 mots composés en français (`poele-a-granules`, `abri-de-jardin`, `lunch-box`…), lancée à 01:39 pour ramener des boutiques en .fr : depuis la passe 18, les mots étrangers ne donnaient presque plus de domaines .fr.
+
+**Fait.**
+- La passe s'est arrêtée deux fois (02:34 et 03:20) sur « The read operation timed out ». J'ai d'abord cru à un réseau lent. En réalité, le Mac dormait capot fermé de 01:50 à 08:16 et ne se réveillait que 45 s toutes les 5 minutes. Deux corrections testées restent : un fichier de la base qui échoue est relu (commit b0daa4a), et la base se lit par tranches de 16 Mo relues une à une (d44f575, fichier 1717 lu en 38 s). Relance à 08:21.
+- Les mots composés français ne trouvent que 59 domaines, mais 15 des 37 gardés au tri ont une annonce valide, contre 0 à 3 pour les mots étrangers des passes 23 et 24. La base publique a apporté 14 candidats de plus.
+- 29 candidats neufs jugés : 22 gardés (vitres d'insert, pelles à pizza, abris de jardin, brise-vue, clôtures électriques, lunch box, robots de piscine, barres de toit, pièces et batteries de vélo électrique, transpalettes, toilettes sèches, moteurs et pièces de volets roulants, PC sur mesure, chaussures de confort, chargeurs, lits de voyage pour bébé, abris en bois, maroquinerie en cuir, signalisation de chantier), 7 écartés (généralistes, jouets de toutes marques, philatélie, marque connue, concessionnaire, logiciels). Commit f83cd2a, page ouverte dans le Chrome de Raji. 1 263 sites rendus au total.
+
+**Prochaine étape.** Passe 26 lancée à 10:05 sur 299 autres mots composés en français (mode homme, bien-être, bureau, literie, sport, glisse, équitation, pêche, musique, atelier, plomberie, chauffage, arts de la table, emballage).
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 24 livrée (6 sites), passe 25 lancée
 
 **Contexte.** Passe 24 sur 328 mots de maison et jardin (poêles, barbecues, mobilier et abris de jardin, culture, clôtures, nuisibles, entrée, étagères, plantes artificielles) en cinq langues, lancée à 00:32 (et non 00:40 comme écrit dans l'entrée précédente).
