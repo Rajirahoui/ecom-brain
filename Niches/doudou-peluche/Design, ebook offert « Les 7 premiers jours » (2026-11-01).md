@@ -3,7 +3,7 @@ type: design
 niche: doudou-peluche
 marque: Calinuage
 date: 2026-11-01
-statut: en attente de GO
+statut: en ligne le 2026-11-03
 ---
 
 # Design — ebook offert « Les 7 premiers jours » (Calinuage)
@@ -164,3 +164,24 @@ Un lien qui ne répond pas, ou qui ne dit pas ce qu'on lui fait dire, est retir�
 - Le délai de livraison réel n'est pas constaté. Le guide ne cite aucun délai.
 - Ce que contient le colis : aucune commande reçue. Rien ne s'affirme dessus.
 - Le quota d'images ChatGPT du jour. S'il casse en cours de série, les pages déjà illustrées restent bonnes et la série reprend le lendemain.
+
+## 7. Mise en ligne, 2026-11-03
+
+GO de Raji. `ebook/mise_en_ligne.py` a déposé le PDF et l'aperçu dans les Fichiers, créé la 301
+`calinuage.com/guide-pdf`, publié `/pages/guide-7-premiers-jours` et poussé l'image de la carte
+dans le thème MAIN. Vérifié sur le site servi : page 200 en noindex, PDF 200 de 2 259 387 octets
+(l'octet près du fichier local), carte présente sur une fiche peluche et absente d'un doudou plat.
+
+Deux décisions prises à ce moment, contre le design du 01/11 :
+
+| Point | Avant | Maintenant | Pourquoi |
+|---|---|---|---|
+| Mention sur les fiches | non-objectif du lot | carte `cl-guide-offert` sur les fiches de type Peluche | Raji l'a demandée le 03/11 ; le cadeau se décide avant l'achat, pas après |
+| Noindex | `<meta robots>` dans le corps de la page | posé dans le head par `snippets/cl-meta.liquid` | une balise robots écrite dans `page.content` n'est pas lue, la page serait restée indexable |
+
+Le corps de la page est devenu du HTML simple : Shopify ne rend aucun filtre Liquid dans
+`page.content`, l'aperçu vient donc des Fichiers et non d'un `asset_url`.
+
+Reste à la main, admin > Paramètres > Notifications : les deux blocs de `ebook/sortie/`. Tant
+qu'ils ne sont pas collés, le guide ne part pas avec la commande, il se lit sur le site. La carte
+est écrite pour ça : elle ne parle ni du colis ni de l'e-mail.
