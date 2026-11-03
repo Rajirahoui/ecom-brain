@@ -66,7 +66,7 @@
       },
       {
         "q": "Quelle litière les vétérinaires recommandent-ils ?",
-        "a": "Aucune litière ne s'impose comme la seule bonne : testez-en une à la fois selon l'acceptation de votre chat. Si votre chat a un souci de santé précis, votre vétérinaire vous orientera."
+        "a": "Votre vétérinaire regarde d'abord l'historique du chat : pour un chat aux voies respiratoires ou urinaires fragiles, il conseillera une litière sans parfum et peu poussiéreuse. Le changement se fait progressivement, jamais du jour au lendemain."
       },
       {
         "q": "Quels sont les inconvénients de la litière agglomérante ?",
@@ -78,7 +78,7 @@
       },
       {
         "q": "Quelle est la meilleure litière sans poussière pour chat ?",
-        "a": "Cherchez une litière annoncée sans poussière et versez-la doucement, bac proche du sol. Les granulés de bois ou végétaux compressés lèvent peu de poussière."
+        "a": "Cherchez une litière annoncée sans poussière et versez-la doucement, sac tenu près du bac pour ne pas soulever de nuage. Les granulés de bois ou végétaux compressés lèvent peu de poussière."
       }
     ],
     "publish": "2026-11-22T08:00:00Z"
@@ -200,7 +200,7 @@
       },
       {
         "q": "Quel est l'effet de l'arbre à chat sur les chats ?",
-        "a": "Il lui offre un poste d'observation, des appuis pour griffer et un endroit à lui en hauteur. Un chat qui peut grimper et se cacher dépense son énergie sans abîmer vos meubles."
+        "a": "L'arbre est la zone où le chat observe et se repose, en hauteur et au calme. C'est pourquoi le bac n'y a pas sa place : repos et toilette se vivent mieux dans deux zones distinctes."
       }
     ],
     "publish": "2026-11-25T08:00:00Z"
@@ -242,7 +242,7 @@
       },
       {
         "q": "Quel tissu pour éviter les griffes de chat ?",
-        "a": "Les tissus serrés et lisses, comme le microfibre dense ou le cuir, offrent moins de prise aux griffes. Les bouclés, tricotés et velours sont les plus attaqués."
+        "a": "Les tissus serrés et lisses, comme le microfibre dense, offrent moins de prise aux griffes. Les tissus bouclés, tricotés et le velours sont les plus attaqués."
       }
     ],
     "publish": "2026-11-26T08:00:00Z"
@@ -318,7 +318,7 @@
       },
       {
         "q": "Quelle est la meilleure marque de litière pour chat ?",
-        "a": "Aucune marque ne s'impose à tous : jugez la litière à la poussière, à la tenue des blocs et à l'acceptation par votre chat. Testez en petit sac avant de changer."
+        "a": "Jugez la marque sur quatre critères : la poussière au versement, la tenue du bloc quand on le soulève, la durée sans odeur dans une pièce fermée, et les grains emportés sur le sol."
       },
       {
         "q": "Quelle litière choisir pour un chat qui urine beaucoup ?",
@@ -402,11 +402,11 @@
       },
       {
         "q": "Quelle est la hauteur idéale d'un arbre à chat ?",
-        "a": "Pour un chaton, restez modeste au début : la hauteur doit rester sûre pour une chute. Un adulte appréciera ensuite l'étage supérieur."
+        "a": "La bonne hauteur est celle dont le chaton redescend seul, marche après marche, sans sauter. Choisissez un arbre à étages rapprochés et à base large, qui pourra grandir avec lui."
       },
       {
         "q": "Quels sont les avantages d'un arbre à chat pour les chats ?",
-        "a": "Il lui offre un lieu pour griffer, grimper et se reposer. Il canalise son énergie et protège vos meubles."
+        "a": "Un chaton y apprend à grimper et à redescendre en sécurité, ce qu'un adulte maîtrise déjà. Il y prend aussi l'habitude de griffer le sisal, avant d'adopter votre canapé."
       },
       {
         "q": "Est-ce qu'un arbre à chat est indispensable ?",
