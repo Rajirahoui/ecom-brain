@@ -54,12 +54,12 @@ Volumes Ubersuggest FR, locId 2250, graphie sans accents, relevé du 2026-11-03.
 | 4 | `nettoyer-la-litiere-de-son-chat` | nettoyage litiere chat | 480 | 14 | changer litiere 480 · nettoyer litiere 390 (**~1 350**) | `arbres-a-chat` | spoke de #2 |
 | 5 | `arbre-a-chat-avec-litiere` | arbre a chat litiere | 590 | 14 | avec litiere 210 · avec litiere integree 170 · meuble litiere 110 · avec cache litiere 170 (**~1 250**) | `arbres-a-chat` | **preuve concurrente** : `catium.fr/arbre-a-chat-avec-litiere` est la page n°1 de son site (teardown du 13/10). Pont entre le cluster litière et le catalogue |
 | 6 | `chat-qui-griffe-le-canape` | griffoir chat canape | 590 | 17 | griffoir canape 170 · meilleur griffoir 260 · fabriquer griffoir 140 (**~1 160**) | `griffoirs` | aucun article sur le canapé ; `griffoir-chat-action` et `-gifi` sont des pages d'enseigne, requête différente |
-| 7 | `arbre-a-chat-d-occasion` | arbre a chat le bon coin | 320 | 22 | occasion 170 (**490**) | `arbres-a-chat` | aucun |
+| 7 | `couper-les-griffes-de-son-chat` | couper les griffes d un chat | 880 | 16 | — | `griffoirs` | aucun article sur l'entretien des griffes ; #6 traite la protection du mobilier, requête distincte |
 | 8 | `litiere-du-chat-en-appartement` | meilleure litiere chat appartement | 320 | 17 | odeur litiere chat appartement 90 (**410**) | `arbres-a-chat` | cluster appartement, hub = `combien-de-m2-pour-un-chat-en-appartement` ; spoke de #2 |
 | 9 | `arbre-a-chat-pour-deux-chats` | arbre a chat pour 2 chats | 170 | 14 | — | `arbres-a-chat` | aucun |
 | 10 | `quel-arbre-a-chat-pour-un-chaton` | arbre a chat chaton | 140 | 13 | — | `arbres-a-chat` | catium ranke `quel-arbre-pour-chaton` ; distinct de `arbre-a-chat-solide` |
 
-Volume cumulé ~15 500. Les trois spokes litière (#2, #4, #8) pointent #5, qui pointe `/collections/arbres-a-chat` : le cluster de trafic est relié au catalogue par un seul article, pas par quatre liens commerciaux forcés.
+Volume cumulé ~15 900. Les trois spokes litière (#2, #4, #8) pointent #5, qui pointe `/collections/arbres-a-chat` : le cluster de trafic est relié au catalogue par un seul article, pas par quatre liens commerciaux forcés.
 
 ## 4. Maillage interne
 
@@ -73,7 +73,7 @@ Chaque article porte **un lien vers un guide déjà en ligne le jour de sa parut
 | 4 | #2 `quelle-litiere-choisir-pour-son-chat` (22/11) | — |
 | 5 | #2 (22/11) | le-massif |
 | 6 | `pourquoi-mon-chat-patoune` (16/11) | un griffoir ACTIVE |
-| 7 | `arbre-a-chat-solide` (en ligne) | le-massif |
+| 7 | `comment-eduquer-un-chat` (en ligne) | un griffoir ACTIVE |
 | 8 | `combien-de-m2-pour-un-chat-en-appartement` (en ligne) | — |
 | 9 | #10 (30/11) → **non**, voir ci-dessous | le-massif |
 | 10 | `races-de-chat-appartement` (19/11) | le-massif |
