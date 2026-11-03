@@ -1,0 +1,565 @@
+[
+ {
+  "domaine": "petiteboussole.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00346681685594603521/creative/CR17582385289823780865?region=FR",
+   "debut": "2024-11-06",
+   "fin": "2026-10-28",
+   "aff_min": 600000,
+   "aff_max": 700000,
+   "annonceur": "AR00346681685594603521",
+   "nom": "PETITE BOUSSOLE"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nedgis.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03650848714156670977/creative/CR11545534753562165249?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-28",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR03650848714156670977",
+   "nom": "NEDGIS SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "madlaine.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02610636230957727745/creative/CR16395587342338883585?region=FR",
+   "debut": "2026-07-09",
+   "fin": "2026-10-30",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR02610636230957727745",
+   "nom": "Studio Adagio - Madlaine"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mymaillots.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00867558912478412801/creative/CR07814957161330507777?region=FR",
+   "debut": "2026-03-16",
+   "fin": "2026-10-30",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00867558912478412801",
+   "nom": "MY MAILLOTS LIMITED"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "nicheena.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR08215613125408325633/creative/CR12136981900891783169?region=FR",
+   "debut": "2025-11-05",
+   "fin": "2026-10-31",
+   "aff_min": 2500000,
+   "aff_max": 3000000,
+   "annonceur": "AR08215613125408325633",
+   "nom": "JURGEN ALFRED STELLJES"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "terraelements.de",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR03276773967666348033/creative/CR12397295625274654721?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR03276773967666348033",
+   "nom": "Terra Elements GmbH"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "w3cam.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05844826035970899969/creative/CR12532932754066636801?region=FR",
+   "debut": "2023-06-21",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR05844826035970899969",
+   "nom": "SARL W3CAM"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "distrimotor.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR05785313869605896193/creative/CR12597424333715931137?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR05785313869605896193",
+   "nom": "DISTRIMOTOR sarl"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "gacd.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07599049284209606657/creative/CR12476529216311001089?region=FR",
+   "debut": "2024-05-31",
+   "fin": "2026-10-30",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR07599049284209606657",
+   "nom": "GACD SASU"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "palanquee.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07354475369426059265/creative/CR13780463660830818305?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 10000000,
+   "aff_max": null,
+   "annonceur": "AR07354475369426059265",
+   "nom": "La Palanquee"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "mobilifiver.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR13891988430906195969/creative/CR03975889777533648897?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-10-31",
+   "aff_min": 900000,
+   "aff_max": 1000000,
+   "annonceur": "AR13891988430906195969",
+   "nom": "Mobili Fiver S.r.l."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "stootsconcept.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00801057099156029441/creative/CR17048484897464778753?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 5000000,
+   "aff_max": 6000000,
+   "annonceur": "AR00801057099156029441",
+   "nom": "STOOTS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "kronos360.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR18198117968951377921/creative/CR09433858247908917249?region=FR",
+   "debut": "2024-02-19",
+   "fin": "2026-10-31",
+   "aff_min": 90000,
+   "aff_max": 100000,
+   "annonceur": "AR18198117968951377921",
+   "nom": "KRONOS 360 SAS"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "materfrance.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR09225957778965659649/creative/CR00484874783784173569?region=FR",
+   "debut": "2025-05-07",
+   "fin": "2026-10-31",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR09225957778965659649",
+   "nom": "MaterFrance"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "rvea.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR01161886029066534913/creative/CR03454529950944591873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-01",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR01161886029066534913",
+   "nom": "SASU Rvea"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "albayyinah.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06478813580236947457/creative/CR04078691915707449345?region=FR",
+   "debut": "2023-03-21",
+   "fin": "2026-11-02",
+   "aff_min": 50000,
+   "aff_max": 60000,
+   "annonceur": "AR06478813580236947457",
+   "nom": "Al Bayyinah"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "vieffetrade.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10288258737802051585/creative/CR04427802577106632705?region=FR",
+   "debut": "2025-12-12",
+   "fin": "2026-11-02",
+   "aff_min": 30000,
+   "aff_max": 35000,
+   "annonceur": "AR10288258737802051585",
+   "nom": "VIEFFETRADE S.R.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 0,
+   "titres": [],
+   "titre": null,
+   "erreur": "sans-plan"
+  }
+ },
+ {
+  "domaine": "ciclimattio.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06756799840912408577/creative/CR03231610565482774529?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 70000,
+   "aff_max": 80000,
+   "annonceur": "AR06756799840912408577",
+   "nom": "CICLIMATTIO S.R.L."
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 14330,
+   "titres": [
+    "black friday",
+    "componenti pezzi di ricambio",
+    "accessori bici",
+    "abbigliamento bici",
+    "caschi occhiali bici",
+    "creme olii cura",
+    "integratori alimentari",
+    "sportswear casual",
+    "bici da corsa",
+    "freno disco",
+    "bici da pista fixed",
+    "cronometro triathlon"
+   ]
+  }
+ },
+ {
+  "domaine": "exelgreen.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR00680698371626762241/creative/CR06231449061992431617?region=FR",
+   "debut": "2024-02-02",
+   "fin": "2026-11-01",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR00680698371626762241",
+   "nom": "EXELGREEN SARL"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 191,
+   "titres": [
+    "nouveaux produits",
+    "mot de passe oublie",
+    "echantillons gazon synthetique jardin sport decoration",
+    "references gazon synthetique",
+    "bien choisir gazon synthetique",
+    "create client account",
+    "account formulary",
+    "gazon synthetique en destockage",
+    "professional account creation",
+    "prospect customer",
+    "agrafes galvanisees",
+    "agrafes galvanisees 200pcs"
+   ]
+  }
+ },
+ {
+  "domaine": "lebonabrasif.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04300466709564751873/creative/CR18305453462285975553?region=FR",
+   "debut": "2023-05-26",
+   "fin": "2026-11-02",
+   "aff_min": 20000,
+   "aff_max": 25000,
+   "annonceur": "AR04300466709564751873",
+   "nom": "LE BON ABRASIF"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 318,
+   "titres": [
+    "disque lamelles",
+    "disque abrasif velcro",
+    "disque abrasif mm",
+    "plateau disque semi flexible",
+    "ecrou plateau disque fibre pour plateau de mm et mm",
+    "plateau support disque fibre",
+    "roue abrasive de decapage",
+    "disque de decapage pour meuleuse",
+    "manchon abrasif",
+    "papier poncer special pour le bois et la peinture",
+    "papier abrasif eau carrosserie",
+    "toile abrasive tres souple mm"
+   ]
+  }
+ },
+ {
+  "domaine": "terveo.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR02058580917349253121/creative/CR10781910149816647681?region=FR",
+   "debut": "2023-11-07",
+   "fin": "2026-11-02",
+   "aff_min": 25000,
+   "aff_max": 30000,
+   "annonceur": "AR02058580917349253121",
+   "nom": "TERVEO"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 185,
+   "titres": [
+    "piece de rechange vanne motorisee voies",
+    "housse de protection barbecue 9k",
+    "bain nordique kirami tiny cult pack promotion doctobre",
+    "boitier de conversion 1n ac jusqua kw",
+    "bouchon de purge avec joint",
+    "porte boissons kirami pour bain nordique cm",
+    "kit de bouchon pour vanne de vidange kirami",
+    "raccord en caoutchouc souple diam",
+    "grille de protection thermique pour cheminee o120 o150 mm ki",
+    "myharvia smart sauna sensor wifi sam001w capteur intelligent",
+    "tuyau gris piece de rechange pompe",
+    "offre speciale detente sauna finvision dawn bain nordique st"
+   ]
+  }
+ },
+ {
+  "domaine": "campsider.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR06809943257972211713/creative/CR05961263432589115393?region=FR",
+   "debut": "2026-01-22",
+   "fin": "2026-11-02",
+   "aff_min": 40000,
+   "aff_max": 45000,
+   "annonceur": "AR06809943257972211713",
+   "nom": "Campsider"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 859,
+   "titres": [
+    "chaussures ski plus",
+    "chaussures ski entre et",
+    "chaussures ski moins",
+    "velo route polygon occasion",
+    "velo tout chemin vtc cannondale occasion",
+    "velo gravel felt occasion",
+    "velo gravel fuji occasion",
+    "velo gravel 3t occasion",
+    "velo route sava occasion",
+    "bons plans velo route promotions",
+    "vtt electrique corratec occasion",
+    "vtt electrique conway occasion"
+   ]
+  }
+ },
+ {
+  "domaine": "nutritionpro.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR07939063634372591617/creative/CR15941683507596623873?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 125000,
+   "aff_max": 150000,
+   "annonceur": "AR07939063634372591617",
+   "nom": "NUTRITION PRO"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 149,
+   "titres": [
+    "programme alpha prise de masse",
+    "programme evolution perte de poids",
+    "programme spartan seche",
+    "programme fasting jeune intermittent",
+    "spiruline bio en poudre",
+    "actifminceur",
+    "psyllium blond bio en poudre",
+    "le guide des plantes medicinales",
+    "apprendre manger sainement",
+    "spiruline bio comprimes",
+    "multivitamines gelules",
+    "konjac pur gelules"
+   ]
+  }
+ },
+ {
+  "domaine": "kontiki.fr",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR04049288054202957825/creative/CR00185225962198138881?region=FR",
+   "debut": "2023-03-31",
+   "fin": "2026-11-02",
+   "aff_min": 35000,
+   "aff_max": 40000,
+   "annonceur": "AR04049288054202957825",
+   "nom": "KONTIKI"
+  },
+  "catalogue": {
+   "shopify": false,
+   "nb": 960,
+   "titres": [
+    "boutique",
+    "gobelet personnalise enfant",
+    "cadre photo personnalise",
+    "pochette smartphone",
+    "livre ours polaire personnalise",
+    "porte cles vinyl",
+    "porte cles cycliste",
+    "porte cles appareil photo",
+    "porte cles astronaute et planete saturne",
+    "porte cles platine vinyl",
+    "porte cles chouette et son livre",
+    "porte cles club et balle de golf"
+   ]
+  }
+ },
+ {
+  "domaine": "lancaster.com",
+  "preuve": {
+   "lien": "https://adstransparency.google.com/advertiser/AR10571191392053231617/creative/CR00650168369697259521?region=FR",
+   "debut": "2023-03-01",
+   "fin": "2026-11-02",
+   "aff_min": 150000,
+   "aff_max": 175000,
+   "annonceur": "AR10571191392053231617",
+   "nom": "LANCASTER SARL"
+  },
+  "catalogue": {
+   "shopify": true,
+   "nb": 532,
+   "titres": [
+    "pochette pur element city",
+    "sac bourse ikon",
+    "sac cabas epaule ikon",
+    "grand sac cabas epaule ikon",
+    "sac dos ikon",
+    "grand sac bourse pur element city",
+    "petit sac bourse pur element city",
+    "sac trotteur city flore",
+    "sac baguette exotic lezard croco fr",
+    "sac main suave ace",
+    "sac trotteur suave ace",
+    "sac trotteur smooth"
+   ]
+  }
+ }
+]

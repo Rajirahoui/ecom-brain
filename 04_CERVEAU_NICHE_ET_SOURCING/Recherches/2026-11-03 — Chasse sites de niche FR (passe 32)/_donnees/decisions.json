@@ -1,0 +1,58 @@
+[
+ {
+  "domaine": "ciclimattio.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "grande surface du vélo, 14 330 produits"
+ },
+ {
+  "domaine": "exelgreen.com",
+  "garde": true,
+  "niche": "gazon synthétique",
+  "vendeur": "EXELGREEN SARL, 191 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lebonabrasif.com",
+  "garde": true,
+  "niche": "disques et abrasifs",
+  "vendeur": "LE BON ABRASIF, 318 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "terveo.com",
+  "garde": true,
+  "niche": "bains nordiques et leurs pièces",
+  "vendeur": "TERVEO, 185 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "campsider.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "place de marché de matériel de sport d'occasion"
+ },
+ {
+  "domaine": "nutritionpro.fr",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "compléments alimentaires (pas un objet)"
+ },
+ {
+  "domaine": "kontiki.fr",
+  "garde": true,
+  "niche": "cadeaux personnalisés pour enfant",
+  "vendeur": "KONTIKI, 960 produits",
+  "raison": "vend un objet d'une seule famille"
+ },
+ {
+  "domaine": "lancaster.com",
+  "garde": false,
+  "niche": "",
+  "vendeur": "",
+  "raison": "marque connue de sacs pour femme (gate HALAL)"
+ }
+]
