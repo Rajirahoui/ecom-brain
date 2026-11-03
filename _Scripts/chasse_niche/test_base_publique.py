@@ -44,11 +44,21 @@ def test_fichiers():
     check("URL du fichier 7", bp.URL.format(7).endswith("creative-stats/data-000000000007.json"))
 
 
-class Reponse:
-    """Réponse HTTP factice : itère ses lignes ; une exception dans la liste est levée au moment de la lire."""
+class Horloge:
+    def __init__(self):
+        self.t = 0.0
 
-    def __init__(self, lignes):
-        self.lignes = lignes
+    def __call__(self):
+        return self.t
+
+
+class Tranche:
+    """Réponse HTTP 206 factice : read(n) rend la tranche par morceaux de 4 octets, ou lève l'erreur prévue.
+    Une tranche « lente » fait avancer l'horloge d'une minute à chaque morceau (une connexion qui goutte)."""
+
+    def __init__(self, donnees, debut, total, erreur=None, horloge=None, lente=False):
+        self.donnees, self.erreur, self.horloge, self.lente, self.pos = donnees, erreur, horloge, lente, 0
+        self.headers = {"Content-Range": f"bytes {debut}-{debut + len(donnees) - 1}/{total}"}
 
     def __enter__(self):
         return self
@@ -56,49 +66,74 @@ class Reponse:
     def __exit__(self, *exc):
         return False
 
-    def __iter__(self):
-        for l in self.lignes:
-            if isinstance(l, BaseException):
-                raise l
-            yield l
+    def read(self, n=-1):
+        if self.erreur:
+            raise self.erreur
+        if self.lente:
+            self.horloge.t += 60
+        morceau = self.donnees[self.pos:self.pos + 4]
+        self.pos += len(morceau)
+        return morceau
 
 
-def ouvreur(reponses):
-    appels = []
+def serveur(contenu: bytes, erreurs=None, lents=(), horloge=None):
+    """Cloud Storage factice qui répond aux en-têtes Range ; erreurs = {numéro d'appel: exception}, lents = numéros d'appel lents."""
+    erreurs, appels = erreurs or {}, []
 
-    def ouvrir(url, timeout):
-        appels.append(url)
-        r = reponses[min(len(appels), len(reponses)) - 1]
-        if isinstance(r, BaseException):
-            raise r
-        return r
+    def ouvrir(requete, timeout):
+        appels.append(requete.get_header("Range"))
+        a, b = (int(x) for x in requete.get_header("Range").removeprefix("bytes=").split("-"))
+        erreur = erreurs.get(len(appels))
+        if isinstance(erreur, ConnectionResetError):
+            raise erreur
+        return Tranche(contenu[a:b + 1], a, len(contenu), erreur, horloge, len(appels) in lents)
     return ouvrir, appels
+
+
+FICHIER = LIGNE_OK_JSON + b"\n" + LIGNE_DE_JSON.encode() + b"\n" + LIGNE_OK_JSON + b"\n"
+
+
+def test_tranches():
+    print("lecture par tranches (2026-11-03 : un fichier demandé d'un bloc stagne sous 1 Ko/s, une tranche de 20 Mo arrive en 8 s)")
+    ouvrir, appels = serveur(FICHIER)
+    lignes = bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None, tranche=40)
+    check("les lignes coupées entre deux tranches sont recollées", len(lignes) == 2, lignes)
+    check("une requête Range par tranche", len(appels) == -(-len(FICHIER) // 40) and appels[0] == "bytes=0-39", appels)
 
 
 def test_reprises_reseau():
     print("reprises réseau (02:34 le 2026-11-03 : « The read operation timed out » arrêtait la passe)")
     pauses = []
-    ouvrir, appels = ouvreur([Reponse([LIGNE_OK_JSON, TimeoutError("The read operation timed out")]), Reponse([LIGNE_OK_JSON])])
-    lignes = bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=pauses.append)
-    check("lecture coupée en cours : le fichier est relu en entier", len(lignes) == 1 and len(appels) == 2, (lignes, appels))
+    ouvrir, appels = serveur(FICHIER, {2: TimeoutError("The read operation timed out")})
+    lignes = bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=pauses.append, tranche=40)
+    check("tranche coupée en cours : seule cette tranche est relue", len(lignes) == 2 and appels[1] == appels[2], (lignes, appels))
     check("une pause avant la relecture", pauses == [bp.PAUSE_RESEAU], pauses)
 
-    ouvrir, appels = ouvreur([ConnectionResetError("reset"), Reponse([LIGNE_OK_JSON])])
-    check("connexion refusée puis rétablie : lu", len(bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None)) == 1)
+    ouvrir, appels = serveur(FICHIER, {1: ConnectionResetError("reset")})
+    check("connexion refusée puis rétablie : lu", len(bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None, tranche=40)) == 2)
 
-    ouvrir, appels = ouvreur([TimeoutError("The read operation timed out")])
+    ouvrir, appels = serveur(FICHIER, {k: TimeoutError("The read operation timed out") for k in range(2, 20)})
     try:
-        bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None)
+        bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None, tranche=40)
         leve = None
     except TimeoutError as e:
         leve = e
-    check("réseau toujours coupé : l'erreur remonte après ESSAIS_RESEAU lectures",
-          leve is not None and len(appels) == bp.ESSAIS_RESEAU, (leve, len(appels)))
+    check("réseau toujours coupé : l'erreur remonte après ESSAIS_RESEAU essais de la même tranche",
+          leve is not None and len(appels) == 1 + bp.ESSAIS_RESEAU, (leve, len(appels)))
+
+    # 03:30 le 2026-11-03 : certaines connexions gouttent à 1 Ko/s sans jamais rester muettes 300 s ; le délai du
+    # socket ne se déclenche pas et la passe attend des heures. Une tranche plus longue que DELAI_TRANCHE est relue.
+    horloge = Horloge()
+    ouvrir, appels = serveur(FICHIER, lents={1}, horloge=horloge)
+    lignes = bp.lire_fichier(7, J, ouvrir=ouvrir, attendre=lambda s: None, tranche=40, horloge=horloge)
+    check("tranche qui goutte : abandonnée puis relue sur une nouvelle connexion",
+          len(lignes) == 2 and appels[0] == appels[1], (lignes, appels))
 
 
 def main():
     test_lire_lignes()
     test_fichiers()
+    test_tranches()
     test_reprises_reseau()
     print()
     if FAILED:
