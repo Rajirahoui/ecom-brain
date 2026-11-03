@@ -8,6 +8,16 @@ updated: 2026-10-29
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-03] — Chasse aux sites de niche : passe 26 livrée (10 sites), passe 27 lancée
+
+**Contexte.** Passe 26 sur 299 mots composés en français (mode homme, bien-être, bureau, literie, sport, glisse, équitation, pêche, musique, atelier, plomberie, chauffage, arts de la table, emballage), lancée à 10:02. Capot fermé de 10:11 à 10:58 : la passe a repris seule au réveil.
+
+**Fait.**
+- 163 domaines au tri, triés sans sous-agent : 119 écartés. Ce sont surtout des mots pris dans d'autres mots ou dans des noms de lieux (« palmes », « biwak » dans Biwako, « appat » dans zappatos), des dépanneurs de chauffe-eau et des sociétés de vidange. 44 contrôlés, dont 2 valides. La base publique a apporté 11 candidats.
+- 13 candidats neufs : 10 gardés (pièces de sécateurs, maroquinerie, profilés métalliques, tuning pour voitures allemandes, purificateurs et humidificateurs, jeux pour aires de jeux, stickers réfléchissants pour vélo, housses, lits cabanes, filtres à eau), 2 écartés (croquettes, magasin d'électronique), 1 laissé en attente (albayyinah.fr, page Cloudflare et nom qui ne montre aucun produit). Commit 9bfec03, page ouverte dans le Chrome de Raji. 1 273 sites rendus au total.
+
+**Prochaine étape.** Passe 27 lancée à 11:48 sur 293 mots composés en français (camping-car et bateau, remorques, animaux, bassin et jardin, arrosage, terrasse et clôture, serrurerie, déco murale, mobilier, luminaires, enfant et bébé, accessoires homme, voyage, high-tech, jeux, barbecue et cuisine).
+
 ## [2026-11-03] — Chasse aux sites de niche : passe 25 livrée (22 sites), passe 26 lancée
 
 **Contexte.** Passe 25 sur 302 mots composés en français (`poele-a-granules`, `abri-de-jardin`, `lunch-box`…), lancée à 01:39 pour ramener des boutiques en .fr : depuis la passe 18, les mots étrangers ne donnaient presque plus de domaines .fr.
