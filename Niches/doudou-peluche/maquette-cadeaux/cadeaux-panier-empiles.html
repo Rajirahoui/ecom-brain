@@ -1,0 +1,242 @@
+<title>Les cadeaux empilés</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:wght@400;700;800&display=swap">
+<style>
+  /* Trois paniers a 390 px : les deux cadeaux l'un sous l'autre, trois facons de les poser. */
+  :root {
+    --page: #EDF0F3; --page-2: #FFFFFF; --encre: #1B2430; --encre-douce: #5A6775;
+    --trait: #D3DAE2; --accent: #2F5C7E; --accent-doux: #E2ECF4;
+    --reco: #1D7A5F; --reco-doux: #DDF0E8;
+
+    --cal-encre: #273444; --cal-bleu: #3D6A8E; --cal-ciel: #EAF3FA; --cal-ciel-fort: #CFE3F2;
+    --cal-sable: #E3DDD2; --cal-creme: #FBF8F2; --cal-blanc: #FFFFFF; --cal-vert: #2A6E52;
+
+    --serif: 'Fraunces', Georgia, serif; --sans: 'Nunito', system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page: #10161D; --page-2: #18212B; --encre: #E8EDF2; --encre-douce: #9AA8B6;
+      --trait: #2A3744; --accent: #7FB2D6; --accent-doux: #1B2A36; --reco: #5DC9A3;
+      --reco-doux: #16302A; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --page: #10161D; --page-2: #18212B; --encre: #E8EDF2; --encre-douce: #9AA8B6;
+    --trait: #2A3744; --accent: #7FB2D6; --accent-doux: #1B2A36; --reco: #5DC9A3;
+    --reco-doux: #16302A; color-scheme: dark;
+  }
+
+  body { background: var(--page); color: var(--encre); font-family: var(--sans); font-size: 16px; line-height: 1.55; }
+  .wrap {
+    max-width: 1180px; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 36px 56px; display: flex; flex-direction: column; gap: 32px;
+  }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; margin: 0; text-wrap: balance; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 22px; line-height: 1.2; margin: 0; }
+  p { margin: 0; max-width: 68ch; }
+  .intro { display: flex; flex-direction: column; gap: 14px; }
+  .sur-titre { font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0; }
+
+  .cadres {
+    display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px;
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .colonne { flex: 0 0 min(390px, calc(100vw - 56px)); scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .etiquette { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .etiquette strong { font-size: 17px; }
+  .badge { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 4px 9px; border-radius: 6px; background: var(--reco-doux); color: var(--reco); }
+  .badge.neutre { background: var(--trait); color: var(--encre-douce); }
+  .note { font-size: 14px; color: var(--encre-douce); }
+  .note b { color: var(--encre); font-weight: 800; }
+
+  .tel { border: 10px solid #0E141A; border-radius: 34px; overflow: hidden; background: var(--cal-creme); box-shadow: 0 14px 34px rgba(16, 26, 36, .22); }
+  .panier { font-family: var(--sans); color: var(--cal-encre); display: flex; flex-direction: column; }
+  .panier .entete { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--cal-sable); }
+  .panier .entete strong { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+  .panier .entete span { font-size: 24px; color: #8A94A0; }
+  .panier .corps { padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; }
+  .panier .pied { padding: 16px 20px; border-top: 1px solid var(--cal-sable); display: flex; flex-direction: column; gap: 10px; }
+  .total { display: flex; justify-content: space-between; font-weight: 800; }
+  .cta { border: 0; border-radius: 999px; background: var(--cal-bleu); color: #fff; font: inherit; font-weight: 800; font-size: 17px; min-height: 52px; width: 100%; }
+  .rassure { font-size: 13px; text-align: center; opacity: .75; }
+  .livraison { background: var(--cal-ciel); border-radius: 16px; padding: 12px 16px; font-weight: 800; font-size: 14px; color: var(--cal-bleu); }
+
+  /* La ligne article, telle qu'elle est en ligne : vignette 64, titre, prix a droite. */
+  .article { display: flex; gap: 12px; align-items: flex-start; }
+  .article .vign { width: 64px; height: 64px; border-radius: 12px; background: var(--cal-ciel-fort); flex: none; display: grid; place-items: center; overflow: hidden; }
+  .article .txt { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .article .txt .nom { font-size: 14.5px; font-weight: 800; line-height: 1.25; }
+  .article .txt .var { font-size: 13px; color: #6B7684; }
+  .article .prix { font-weight: 800; font-size: 14.5px; white-space: nowrap; }
+
+  .pastille { background: var(--cal-vert); color: #fff; font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; }
+  .encadre { background: var(--cal-blanc); border: 1px solid var(--cal-sable); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .encadre .titre { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .fin { font-size: 11.5px; color: #6B7684; line-height: 1.4; }
+
+  /* A : deux lignes compactes, pastille a gauche. */
+  .ligneA { display: flex; gap: 10px; align-items: center; border: 1px solid var(--cal-sable); border-radius: 14px; padding: 10px 12px; }
+  .ligneA .ico { width: 30px; height: 30px; border-radius: 9px; background: var(--cal-ciel); display: grid; place-items: center; flex: none; }
+  .ligneA .txt { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .ligneA .txt strong { font-size: 13px; line-height: 1.25; }
+  .ligneA .txt span { font-size: 11.5px; color: #6B7684; }
+
+  /* B : chaque cadeau prend la forme d'une ligne article, « Offert » a la place du prix. */
+  .cadeauB { display: flex; gap: 12px; align-items: center; }
+  .cadeauB .vign { width: 64px; height: 64px; border-radius: 12px; background: var(--cal-ciel); flex: none; display: grid; place-items: center; overflow: hidden; }
+  .cadeauB .vign img { width: 74%; height: auto; display: block; border-radius: 3px; border: 1px solid var(--cal-sable); }
+  .cadeauB .txt { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .cadeauB .txt .nom { font-size: 14.5px; font-weight: 800; line-height: 1.25; }
+  .cadeauB .txt .var { font-size: 13px; color: #6B7684; }
+
+  .bloc { background: var(--page-2); border: 1px solid var(--trait); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .deux-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+  .liste { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 7px; font-size: 15px; }
+  .liste li::marker { color: var(--accent); }
+  footer { font-size: 14px; color: var(--encre-douce); }
+</style>
+
+<div class="wrap">
+  <header class="intro">
+    <p class="sur-titre">Calinuage, panier</p>
+    <h1>Les deux cadeaux, l'un sous l'autre</h1>
+    <p>Côte à côte, les deux tuiles sont serrées à 155 px et le nom du guide se coupe en trois lignes. Empilées, chacune a toute la largeur. Trois façons de les poser, de la plus discrète à celle qui les fait lire comme des articles du panier.</p>
+  </header>
+
+  <section class="cadres">
+
+    <article class="colonne">
+      <div class="etiquette"><strong>A. Deux lignes compactes</strong><span class="badge neutre">Le moins de place</span></div>
+      <p class="note">Même encadré qu'aujourd'hui, mais une ligne par cadeau : pastille, petite icône, nom, détail. Prend 24 px de plus que la version côte à côte, et plus rien ne se coupe.</p>
+      <div class="tel">
+        <div class="panier">
+          <div class="entete"><strong>Panier</strong><span>×</span></div>
+          <div class="corps">
+            <div class="livraison">Livraison offerte sur toute la commande</div>
+            <div class="article">
+              <span class="vign"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 38c-6 0-10-5-10-11s4-13 11-13 12 5 12 12c3 0 6 2 6 5s-3 5-6 5z" fill="#9BD07A"></path><circle cx="18" cy="22" r="2" fill="#273444"></circle></svg></span>
+              <span class="txt"><span class="nom">Peluche T-rex vert tout doux, 30 cm</span><span class="var">Vert / 30 cm</span></span>
+              <span class="prix">24,90 €</span>
+            </div>
+            <div class="encadre">
+              <span class="titre">Inclus avec votre peluche</span>
+              <div class="ligneA">
+                <span class="pastille">Offert</span>
+                <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5zM19 18v3H6.5"></path></svg></span>
+                <span class="txt"><strong>Le guide des 7 premiers jours</strong><span>12 pages</span></span>
+              </div>
+              <div class="ligneA">
+                <span class="pastille">Offert</span>
+                <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"></rect><path d="M2.5 10.5h19M6 14.5h3"></path></svg></span>
+                <span class="txt"><strong>Un bon de 5 €</strong><span>sur votre prochaine commande</span></span>
+              </div>
+              <span class="fin">Les deux vous sont envoyés par e-mail, avec votre commande.</span>
+            </div>
+          </div>
+          <div class="pied">
+            <div class="total"><span>Sous-total</span><span>24,90 €</span></div>
+            <button class="cta" type="button">Commander</button>
+            <span class="rassure">Paiement sécurisé · Retours sous 14 jours</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="colonne">
+      <div class="etiquette"><strong>B. Comme des articles</strong><span class="badge">Recommandé</span></div>
+      <p class="note">Chaque cadeau prend la forme exacte d'une ligne du panier : vignette de 64 px, nom, détail, et <b>Offert</b> en vert là où le prix se trouve. La cliente lit trois choses dans son panier, dont deux à zéro euro.</p>
+      <div class="tel">
+        <div class="panier">
+          <div class="entete"><strong>Panier</strong><span>×</span></div>
+          <div class="corps">
+            <div class="livraison">Livraison offerte sur toute la commande</div>
+            <div class="article">
+              <span class="vign"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 38c-6 0-10-5-10-11s4-13 11-13 12 5 12 12c3 0 6 2 6 5s-3 5-6 5z" fill="#9BD07A"></path><circle cx="18" cy="22" r="2" fill="#273444"></circle></svg></span>
+              <span class="txt"><span class="nom">Peluche T-rex vert tout doux, 30 cm</span><span class="var">Vert / 30 cm</span></span>
+              <span class="prix">24,90 €</span>
+            </div>
+            <div class="encadre">
+              <span class="titre">Inclus avec votre peluche</span>
+              <div class="cadeauB">
+                <span class="vign"><img src="guide-couverture.png" alt="Couverture du guide Les 7 premiers jours"></span>
+                <span class="txt"><span class="nom">Le guide des 7 premiers jours</span><span class="var">12 pages, par e-mail</span></span>
+                <span class="pastille">Offert</span>
+              </div>
+              <div class="cadeauB">
+                <span class="vign"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"></rect><path d="M2.5 10.5h19M6 14.5h3"></path></svg></span>
+                <span class="txt"><span class="nom">Un bon de 5 €</span><span class="var">sur votre prochaine commande</span></span>
+                <span class="pastille">Offert</span>
+              </div>
+              <span class="fin">Les deux vous sont envoyés par e-mail, avec votre commande.</span>
+            </div>
+          </div>
+          <div class="pied">
+            <div class="total"><span>Sous-total</span><span>24,90 €</span></div>
+            <button class="cta" type="button">Commander</button>
+            <span class="rassure">Paiement sécurisé · Retours sous 14 jours</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="colonne">
+      <div class="etiquette"><strong>C. Dans la liste</strong><span class="badge neutre">Le plus fort, et le plus risqué</span></div>
+      <p class="note">Plus d'encadré : les deux cadeaux deviennent des lignes du panier, juste sous l'article, sur un fond vert très pâle qui les distingue sans les souligner. Effet maximal, mais une cliente peut croire qu'elle peut les retirer ou les changer.</p>
+      <div class="tel">
+        <div class="panier">
+          <div class="entete"><strong>Panier</strong><span>×</span></div>
+          <div class="corps">
+            <div class="livraison">Livraison offerte sur toute la commande</div>
+            <div class="article">
+              <span class="vign"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 38c-6 0-10-5-10-11s4-13 11-13 12 5 12 12c3 0 6 2 6 5s-3 5-6 5z" fill="#9BD07A"></path><circle cx="18" cy="22" r="2" fill="#273444"></circle></svg></span>
+              <span class="txt"><span class="nom">Peluche T-rex vert tout doux, 30 cm</span><span class="var">Vert / 30 cm</span></span>
+              <span class="prix">24,90 €</span>
+            </div>
+            <div class="cadeauB" style="background: #F1F7F4; border-radius: 14px; padding: 8px 10px">
+              <span class="vign"><img src="guide-couverture.png" alt="Couverture du guide Les 7 premiers jours"></span>
+              <span class="txt"><span class="nom">Le guide des 7 premiers jours</span><span class="var">Inclus, envoyé par e-mail</span></span>
+              <span class="prix" style="color: #2A6E52">Offert</span>
+            </div>
+            <div class="cadeauB" style="background: #F1F7F4; border-radius: 14px; padding: 8px 10px">
+              <span class="vign"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"></rect><path d="M2.5 10.5h19M6 14.5h3"></path></svg></span>
+              <span class="txt"><span class="nom">Un bon de 5 €</span><span class="var">Inclus, pour la prochaine commande</span></span>
+              <span class="prix" style="color: #2A6E52">Offert</span>
+            </div>
+          </div>
+          <div class="pied">
+            <div class="total"><span>Sous-total</span><span>24,90 €</span></div>
+            <button class="cta" type="button">Commander</button>
+            <span class="rassure">Paiement sécurisé · Retours sous 14 jours</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="deux-col">
+    <div class="bloc">
+      <h2>Pourquoi B</h2>
+      <p class="note">C'est le style que tu as déjà : la vignette, le nom, le détail dessous, et la valeur à droite. Les cadeaux se lisent comme des articles, donc comme quelque chose qui part dans le colis, sans emprunter la place de l'article payant. La couverture du guide y tient à 64 px, on voit un livre.</p>
+      <p class="note">C va plus loin mais efface la frontière : une ligne qui ressemble à un article du panier appelle un bouton « Retirer » qui n'existe pas, et la cliente peut croire qu'elle choisit. A est le repli si tu trouves que le panier se charge trop.</p>
+    </div>
+    <div class="bloc">
+      <h2>Ce que ça coûte</h2>
+      <ul class="liste">
+        <li>Un seul fichier touché, <code>snippets/cl-cadeaux-panier.liquid</code>, rendu au même endroit dans le tiroir et sur la page panier.</li>
+        <li>La vignette du guide réutilise l'image déjà dans le thème, aucun nouvel asset.</li>
+        <li>Hauteur, mesurée sur ces cadres : A ajoute environ 24 px à ce qui est en ligne, B environ 60 px, C environ 20 px puisqu'il perd l'encadré.</li>
+        <li>Rien ne change côté promesse : même périmètre peluche, mêmes deux cadeaux, même note d'envoi par e-mail.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>Maquette, Calinuage, 3 novembre 2026. Le reste du panier reprend ce qui est en ligne ce soir.</footer>
+</div>
