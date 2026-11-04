@@ -82,8 +82,15 @@ def main():
         if err:
             raise SystemExit(f"{handle} : {err}")
         relu = gql("query($id:ID!){product(id:$id){descriptionHtml}}", {"id": x["id"]})
-        n = mots(relu["product"]["descriptionHtml"])
-        print(f"{'':46} relu {n} mots")
+        servi = relu["product"]["descriptionHtml"] or ""
+        if retour:
+            assert MARQUEUR not in servi, f"{handle} : le marqueur est encore la apres --retour"
+        else:
+            assert MARQUEUR in servi, f"{handle} : marqueur absent apres ecriture"
+            noyau = re.sub(r"\s+", " ", bloc.strip())[:60]
+            assert re.sub(r"\s+", " ", servi)[-400:].find(noyau[:40]) >= 0 or noyau[:40] in re.sub(r"\s+", " ", servi), \
+                f"{handle} : bloc absent de la description relue"
+        print(f"{'':46} relu {mots(servi)} mots, marqueur controle")
     return 0
 
 

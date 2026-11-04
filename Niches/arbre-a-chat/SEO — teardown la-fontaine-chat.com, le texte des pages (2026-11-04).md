@@ -83,8 +83,8 @@ Le texte lui-même est faible : tout est au conditionnel (« peut attirer », «
 | Gras dans le texte de collection | 6 à 10, sur la requête | **1** |
 | Liens sortants du texte de collection | 1, vers une collection sœur | 3 à 4 |
 | Collections sans aucun texte | 5 sur 16 (les dernières créées) | **4 sur 9** : `accessoires`, `hamac-chat`, `niche-pour-chat`, `frontpage` |
-| FAQ dans la fiche | 26 sur 45 | **0 sur 38** |
-| Contenu du colis dans la fiche | 26 sur 45 | **0 sur 38** |
+| FAQ dans la fiche | 26 sur 45 | **37 sur 38** (corrigé le 2026-11-04 après revue : la FAQ n'est pas dans la description mais dans une bande `fiche.bandes` rendue par `ch-fiche-socle.liquid`. Le relevé lisait le champ, pas la page) |
+| Contenu du colis dans la fiche | 26 sur 45 | **17 sur 38** (corrigé le 2026-11-04 après revue : le relevé disait 0, le motif cherché ne voyait pas « Ce que vous recevez » ; 2 fiches de plus portent « Ce que c'est ») |
 | Liens internes dans la description de fiche | médiane 1 | **0 sur 38** |
 | Gras dans la fiche | médiane 4, sur les gestes | médiane 2 |
 | Longueur de titre produit | médiane 73 c | médiane 45 c |
@@ -98,7 +98,7 @@ Deux réserves à tenir, sinon la comparaison ment :
 
 **On prend, dans cet ordre :**
 
-1. **Le gabarit de fiche.** Contenu du colis, FAQ de 5 questions, mécanisme expliqué comme à un enfant, et un lien vers la fiche sœur avec ancre descriptive. C'est de la matière réelle, pas du délayage : conforme au piège de la règle 1 de la recette d'article.
+1. **Le lien vers la fiche sœur, et lui seul.** ~~Le gabarit de fiche : contenu du colis, FAQ de 5 questions, mécanisme.~~ **Révisé le 2026-11-04 après revue.** Le contenu du colis et la FAQ sont déjà sur nos pages : 17 fiches portent une liste « Ce que vous recevez » dans leur description, et 37 sur 38 portent une bande `faq` rendue par `ch-fiche-socle.liquid` depuis le métachamp `fiche.bandes`. Les ajouter dans la description a posé une seconde FAQ, une seconde liste de colis et une contradiction sur le contenu du carton, corrigées le même jour. Ce qui manquait vraiment, et que la section générique ne rend pas, ce sont les deux liens internes du § 6 de `Mots_Cles_SEO_GEO` : zéro `/products/` et zéro `/collections/` dans les 38 descriptions. C'est la seule chose qui a été posée.
 2. **Le gras sur la requête dans les textes de collection.** Nous en posons 1, la zone chaude est vide. Le plafond du vault est de 2 à 6 par texte, jamais dans un Hn.
 3. **La chaîne de liens entre collections sœurs**, ancre = le nom de la collection visée.
 4. **Les 4 collections nues.** `accessoires` et `frontpage` ont une ligne dans la carte de mots-clés, `hamac-chat` et `niche-pour-chat` n'en ont aucune : deux collections en ligne sans requête attribuée, donc hors contrat.
