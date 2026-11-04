@@ -204,3 +204,104 @@ Mots : 572 (balises exclues, ponctuation isolée non comptée).
 <h3>Quelle hauteur sous plafond pour un arbre à chat sol-plafond ?</h3>
 <p>Les modèles 252 et 256 cm couvrent ensemble de 190 à 210 cm et de 230 à 256 cm. Choisissez la plage qui contient votre mesure.</p>
 <!-- fin -->
+
+## hamac-chat
+
+Mot-clé visé : `hamac pour chat` (5 400, SD 18, carte § 14.1) ; secondaires `hamac chat`, `hamac radiateur chat`. `hamac chat fenetre` reste à la fiche.
+Écrit le 2026-11-04. Cotes et charges reprises des trois fiches, telles qu'annoncées par le fabricant.
+
+<!-- debut -->
+<h2>Quel hamac pour chat selon l'endroit ?</h2>
+<p>Un chat choisit d'abord un endroit, ensuite un couchage. Près de la vitre pour la lumière et la rue, au-dessus du radiateur en hiver, en hauteur sur un mur le reste du temps. Un <strong>hamac pour chat</strong> se choisit donc par son mode de fixation, pas par sa forme. Les trois de cette collection ne tiennent pas de la même façon.</p>
+<ul>
+<li>À la vitre : quatre ventouses, rien à percer, le rebord reste libre.</li>
+<li>Sur le radiateur : un cadre qui passe par-dessus, posé et retiré à la main.</li>
+<li>Au mur : deux vis, et il ne bouge plus.</li>
+</ul>
+<p>Un <strong>hamac chat</strong> fixé au mur est le seul des trois qui se place où vous voulez. Les deux autres dépendent d'un support existant, une vitre lisse ou un radiateur. Pour un trajet complet en hauteur plutôt qu'un seul couchage, voir nos <a href="/collections/arbres-muraux">arbres à chat muraux</a>.</p>
+<h2>Hamac de fenêtre : la ventouse tient, à une condition</h2>
+<p>Le couchage ovale de 50 × 36 cm se colle à la vitre par <strong>quatre ventouses de 85 mm</strong>, réparties sur deux supports verticaux. Le fabricant annonce 30 livres, soit 13,6 kg, et montre un test de charge sur sa fiche. La condition est dans la pose : <strong>nettoyez la vitre avant de poser le hamac</strong>, une ventouse ne tient que sur une surface lisse, propre et sèche.</p>
+<p>Le fabricant cite aussi le marbre, le métal, l'acrylique, le carrelage et le panneau peint comme surfaces d'accroche. Le <a href="/products/hamac-fenetre-chat-ventouses">hamac de fenêtre pour chat à ventouses</a> change de fenêtre quand vous voulez, ce qu'aucun modèle vissé ne permet.</p>
+<h2>Hamac de radiateur : 5 kg au plus</h2>
+<p>Le cadre en acier antirouille passe par-dessus le radiateur et tient sur deux crochets de 6 et 8 cm. Rien à visser. Le fabricant cite aussi le garde-corps et le cadre de porte comme appuis. Sa housse en peluche beige se retire et passe en machine, ce qui compte sur un couchage qui prend les poils toute la saison.</p>
+<p><strong>Le fabricant annonce une charge de 5 kg et nous nous en tenons à ce chiffre.</strong> Pesez votre chat avant de choisir : au-dessus de 5 kg, le <a href="/products/hamac-radiateur-chat-beige">hamac de radiateur pour chat</a> n'est pas pour lui, et un couchage posé au sol lui ira mieux. Ses cotes sont 46 × 30 × 25 cm.</p>
+<h2>Hamac mural : il se visse et ne bouge plus</h2>
+<p>Toile de coton écrue matelassée, piquée en carrés, sur traverse et tourillons en pin massif. 53 × 37 cm de surface de couchage, un pompon de feutrine au cordon. Pas de ventouse : le <a href="/products/hamac-mural">hamac mural pour chat</a> se visse au mur, à hauteur de fenêtre si vous le pouvez, et c'est la place que les chats s'attribuent d'eux-mêmes.</p>
+<p>C'est aussi celui qui termine un parcours mural : le chat monte par les étagères et finit la journée dans la toile.</p>
+<h2>Questions fréquentes</h2>
+<h3>Les chats aiment-ils les hamacs ?</h3>
+<p>Ils aiment la hauteur, la lumière et la chaleur. Un hamac placé là où le chat va déjà est adopté vite ; posé ailleurs, il reste vide.</p>
+<h3>Comment fixer un hamac pour chat à la fenêtre ?</h3>
+<p>Par ventouses, sur une vitre nettoyée. Les quatre ventouses de 85 mm du modèle ovale se pressent une par une, supports à la verticale.</p>
+<h3>Quel poids peut supporter un hamac pour chat ?</h3>
+<p>Celui que le fabricant annonce : 13,6 kg pour le modèle de fenêtre, 5 kg pour celui de radiateur. Nous ne dépassons pas ces chiffres.</p>
+<h3>Un hamac de radiateur est-il dangereux pour le chat ?</h3>
+<p>Il se décroche si la charge dépasse celle annoncée. Vérifiez les deux crochets à la main et respectez les 5 kg.</p>
+<!-- fin -->
+
+## niche-pour-chat
+
+Mot-clé visé : `niche pour chat` (3 600, SD 18, carte § 14.2) ; secondaire `cabane pour chat` (3 600, même objet, même page). Collection à une fiche, priorité 3, condition de fusion écrite au § 14.2.
+Écrit le 2026-11-04. Cotes reprises de la fiche, telles qu'annoncées par le fabricant.
+
+<!-- debut -->
+<h2>Niche ou cabane pour chat : le même objet</h2>
+<p>Les deux mots désignent la même chose pour un chat d'intérieur : un volume fermé, à sa taille, où il dort hors de vue. Une <strong>niche pour chat</strong> d'appartement n'a rien de la niche de jardin : pas d'isolation, pas de toit étanche, pas de bâche. Ce qu'on cherche ici, c'est une <strong>cabane pour chat</strong> qui tienne au salon sans faire cabane de jardin.</p>
+<p>Un chat se cache pour dormir vraiment. Un couchage ouvert lui sert à surveiller, un volume fermé lui sert à décrocher. Les deux ont leur place, et ils ne se remplacent pas.</p>
+<h2>Ce qu'une cabane apporte en plus d'un panier</h2>
+<p>La nôtre fait deux choses. Le fabricant la vend comme un deux-en-un : une tente pour dormir et une zone à griffer. <strong>Le toit en pente est couvert de sisal</strong>, et un tapis à griffer de 35 cm attend devant l'entrée, là où le chat s'étire en sortant.</p>
+<ul>
+<li>Un cadre en bois clair à assembler, vis fournies.</li>
+<li>Un toit couvert de sisal, qui se griffe.</li>
+<li>Un tapis à griffer en sisal de 35 cm devant l'entrée.</li>
+<li>Une entrée à rideaux, pour le volume fermé.</li>
+</ul>
+<p>Si c'est la surface à griffer qui manque d'abord, et pas la cachette, nos <a href="/collections/griffoirs">griffoirs pour chat</a> traitent ce besoin seul.</p>
+<h2>Les cotes, avant de lui faire une place</h2>
+<p><strong>Elle mesure 50 × 40 × 40 cm</strong> et arrive en pièces, à assembler avec les vis du colis. Mesurez votre chat couché avant de commander : un chat de grand gabarit, Maine Coon ou Norvégien, remplit un volume de 40 cm de côté sans pouvoir s'étendre. Pour lui, une niche fermée intégrée à un arbre laisse plus de longueur.</p>
+<p>Nos <a href="/collections/arbres-a-chat">arbres à chat</a> en portent une ou deux selon le modèle, à des hauteurs différentes, ce qui règle aussi le cas de deux chats qui ne partagent pas une cachette.</p>
+<h2>Où la poser dans la pièce</h2>
+<p>Dos à un mur, dans la pièce où vous vivez, l'entrée tournée vers la pièce et non vers le mur. Un chat n'entre pas dans un volume dont il ne voit pas la sortie. Évitez le passage, le couloir et le pied d'une porte qui claque : une cachette sert à ne pas être dérangé.</p>
+<h2>Questions fréquentes</h2>
+<h3>Un chat d'intérieur a-t-il besoin d'une niche ?</h3>
+<p>Il a besoin d'une cachette. Un volume fermé en tient le rôle, et une niche fermée en haut d'un arbre à chat aussi.</p>
+<h3>Quelle taille de niche pour un chat ?</h3>
+<p>Assez pour qu'il se couche en rond sans toucher les parois. La nôtre fait 50 × 40 × 40 cm, ce qui convient à un chat de gabarit courant.</p>
+<h3>Quelle différence entre une niche et une cabane pour chat ?</h3>
+<p>Aucune en intérieur. Le mot change, l'objet non : un volume fermé où le chat dort à l'abri du passage.</p>
+<h3>Comment faire pour que mon chat utilise sa cabane ?</h3>
+<p>Posez-la où il dort déjà, entrée vers la pièce, et laissez-la en place. Un peu d'herbe à chat sur le tapis de sisal peut l'y amener les premiers jours.</p>
+<!-- fin -->
+
+## accessoires
+
+Mot-clé visé : `herbe a chat` (14 800, carte § 1, conservé par arbitrage de Raji du 03/09) ; secondaires `herbe a chat pour griffoir` (110, SD 12), `accessoire arbre a chat` (110, SD 18).
+Écrit le 2026-11-04. Produit d'agrément : aucune allégation de santé, règle du § 11.1 de la carte.
+
+<!-- debut -->
+<h2>À quoi sert l'herbe à chat sur un griffoir ?</h2>
+<p>Un griffoir neuf ne sent rien. Il n'a pas l'odeur du chat, ni celle du canapé qu'il griffe depuis deux ans. L'<strong>herbe à chat</strong> séchée se saupoudre sur la surface à faire adopter, et c'est ce qui décide souvent un chat à s'y intéresser les premiers jours. Le reste se joue sur l'emplacement, pas sur l'odeur.</p>
+<ul>
+<li><strong>Saupoudrez sur le sisal, pas autour.</strong></li>
+<li>Laissez le griffoir là où le chat griffe déjà.</li>
+<li>Renouvelez une fois ou deux, le temps que l'habitude prenne.</li>
+</ul>
+<p>Le calendrier des premières semaines est détaillé dans notre guide <a href="/blogs/conseils/chat-griffe-canape">pourquoi votre chat griffe le canapé, et quoi faire</a>, et les surfaces à faire adopter sont nos <a href="/collections/griffoirs">griffoirs pour chat</a>.</p>
+<h2>Ce que l'herbe à chat n'est pas</h2>
+<p><strong>C'est un produit d'agrément, pas un complément alimentaire.</strong> Nous ne lui prêtons aucun effet sur la santé de votre chat, ni sur sa digestion, ni sur son comportement au-delà de l'attirance qu'elle provoque. Notre sachet est de l'<strong>herbe à chat séchée</strong>, sans additif annoncé.</p>
+<p><strong>Tous les chats n'y réagissent pas</strong>, et c'est normal et connu. Si le vôtre l'ignore, ce n'est pas le sachet qui est en cause, et insister ne sert à rien : déplacez plutôt le griffoir de quelques centimètres vers la zone qu'il travaille.</p>
+<h2>Le jouet garni d'herbe à chat</h2>
+<p>Une peluche en forme de tête de chat, garnie d'herbe à chat, qui émet un son quand le chat la mord. C'est ce bruit qui l'occupe seul, sans vous. Petit format, environ la taille d'une souris, vendu à l'unité.</p>
+<p>Le <a href="/products/jouet-a-macher-a-lherbe-a-chat">jouet à mâcher à l'herbe à chat</a> s'ajoute à n'importe quelle commande, seul ou avec un arbre. Le prix affiché est le prix payé.</p>
+<h2>Quel accessoire avec un arbre à chat neuf ?</h2>
+<p>Un seul, et dans cet ordre : le sachet d'<a href="/products/herbe-a-chat-sechee">herbe à chat séchée</a> le jour de la pose, pour que le chat aille voir. Le jouet vient après, quand l'arbre est devenu le sien. Multiplier les objets le premier jour ne fait pas adopter un arbre plus vite.</p>
+<h2>Questions fréquentes</h2>
+<h3>Comment utiliser l'herbe à chat sur un arbre à chat ?</h3>
+<p>Saupoudrée sur le sisal des poteaux et sur les plateaux, le jour où vous posez l'arbre. Renouvelez une fois si le chat passe sans s'arrêter.</p>
+<h3>L'herbe à chat est-elle dangereuse pour le chat ?</h3>
+<p>C'est un produit d'agrément courant, pas un médicament. Nous ne lui prêtons aucun effet sur la santé et nous ne conseillons pas d'en faire un usage alimentaire.</p>
+<h3>Pourquoi mon chat ne réagit pas à l'herbe à chat ?</h3>
+<p>Une partie des chats n'y réagit pas, c'est connu. Dans ce cas, c'est l'emplacement du griffoir qu'il faut corriger, pas la dose.</p>
+<h3>Combien de temps dure un sachet d'herbe à chat ?</h3>
+<p>Le temps de faire adopter une surface, soit quelques pincées sur deux ou trois semaines. Il n'est pas fait pour un usage quotidien.</p>
+<!-- fin -->

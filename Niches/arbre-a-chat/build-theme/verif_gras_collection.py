@@ -17,7 +17,7 @@ import sys
 import urllib.request
 
 HANDLES = ["arbres-a-chat", "griffoirs", "arbres-muraux", "pieces-de-rechange",
-           "arbre-a-chat-sol-plafond"]
+           "arbre-a-chat-sol-plafond", "hamac-chat", "niche-pour-chat", "accessoires"]
 MINI, MAXI = 4, 6
 
 

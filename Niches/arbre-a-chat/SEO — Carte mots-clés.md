@@ -39,6 +39,8 @@ Volumes et SERP : Ubersuggest FR locId 2250, relevés le **2026-08-30**. Occupan
 | `griffoir mural chat` | 720 | 18 | non relevé, à faire à l'ouverture de la fiche | griffoir plat à fixer | Transactional | `/products/griffoir-mural-sisal-forme-souris` | à réécrire | **1** | `griffoir a fixer au mur` |
 | `herbe a chat` | 14 800 | 15 | 2 blocs produits populaires + 4 marchands sur 10 (relevé § 11.1) | herbe séchée en sachet | **Transactional** (SERP lue en direct par Raji, 03/09) | `/collections/accessoires` | **conservé** | **2** | `herbe a chat pour griffoir` (110, SD 12), `accessoire arbre a chat` (110, SD 18), `herbe a chat sachet` |
 | `piece detachee arbre a chat` | 110 | **14** | non relevé | poteau et pièces d'usure | Commercial | `/collections/pieces-de-rechange` | **en ligne** (03/09) | **1** | `poteau de rechange arbre a chat`. Remplace `poteau sisal arbre a chat` (30, SD 36), écarté au § 11.2 |
+| `hamac pour chat` | 5 400 | 18 | 2 enseignes (e.leclerc DA 76, gifi 61) · 1 comparateur (lionshome 31) · 1 média (aucomptoirdenoe 18) · **3 boutiques** (minouland 41 en position 2, amaccas 28, chatounette 18) | hamac de fenêtre et hamac mural | Transactional | `/collections/hamac-chat` | à réécrire | **2** | `hamac chat` (5 400, SD 17), `hamac radiateur chat`. `hamac chat fenetre` (1 900, SD 20) laissé à la fiche |
+| `niche pour chat` | 3 600 | 18 | **5 enseignes** (maxizoo DA 50 en n°1, animalis 52, zoomalia 52, castorama 80, amazon 93) · 2 médias (jardiland 59, youtube 100) · **1 boutique** (chatounette 18, position 3) | niche fermée et cabane d'intérieur | Transactional | `/collections/niche-pour-chat` | à réécrire | **3** | `cabane pour chat` (3 600, SD 18), `niche chat interieur` (720, SD 18) |
 | **`arbre a chat bois`** | **6 600** | 31 | **3 boutiques à faible autorité** (boisflottebecquet DA 17, katzimini DA 12, feli-nature DA 11) · 1 enseigne (animalis 52) · 1 boutique installée (arbresauxchats 15, **pos 1**) | arbre structure bois visible, massif | Transactional | `/collections/arbres-a-chat` | à réécrire | **2** | `arbre a chat en bois`, `arbre a chat bois massif` |
 
 **Statuts** : `à créer` · `en ligne` · `à réécrire` · `à fusionner` · `écartée` (+ raison).
@@ -54,6 +56,7 @@ Elles restent au tableau : sans ça, elles seront reproposées à chaque passe.
 | `grand arbre a chat` | 1 000 (SD 23) | **Produit attendu incompatible.** La SERP est tenue par le XXL : arbresauxchats « Grand et XL », Amazon « arbre à chat xxl », petrebels « XXL », zooplus « XXL », idealo « XXL ». Le nôtre pèse 15-20 kg quand le XXL du marché en pèse 77. Viser la requête reviendrait à promettre un objet qu'on n'a pas, et le mot XXL est interdit en fiche tant que le sourcing lourd n'est pas prouvé (`_index`, risque 2). Relevé 2026-08-30 |
 | `arbre a chat design` | 4 400 (SD 26) | Intention **Informational** dans la graphie sans accents. Ne convertit pas. Peut devenir un guide, jamais une collection. **Devenu le guide `/blogs/conseils/arbre-a-chat-design` le 2026-09-20 (§ 16). La collection reste interdite.** |
 | `arbre a chat xxl` | 2 400 | Description fausse : le XXL du marché pèse 77 kg avec des poteaux de 15 à 20 cm de diamètre, le nôtre 15 à 20 kg. Interdit par le gate, pas par le SEO . **Re-testé le 2026-09-20 pour le blog : SERP 100 % collections marchandes, zéro page éditoriale. Fermé au contenu aussi (§ 16.2)** |
+| `/collections/frontpage` | sans objet | **Page sans requête, et elle doit le rester.** C'est la collection « Page d'accueil » par défaut de Shopify, 4 produits, aucun texte, aucun title SEO. Elle est pourtant dans le sitemap, donc indexable. Aucune requête ne lui est attribuée : l'accueil `/` porte `arbre a chat` et une deuxième page sur le même sujet serait un doublon. La sortir de l'index demande une balise `robots` posée dans le thème, ce qui relève du cerveau TECHNIQUE et d'un push live : à faire dans la même passe que le contrôle storefront reporté. Relevé 2026-11-04 |
 
 ## 3. Ce que porte `/collections/arbres-a-chat` : tranché le 2026-08-30
 
@@ -1196,3 +1199,24 @@ Huit recherches, 95 candidates sur planches de contrôle, huit retenues et **rev
 - [ ] Liens de désambiguïsation : `python3 lier_lot6.py --ecrire` après le 14/10
 - [ ] Bascule des titres en 2027, avec relecture des prix : janvier 2027
 - [ ] Relevé Search Console à 30 jours, vers le 2026-11-17
+
+## 14. Hamac et niche entrent au contrat : 2026-11-04
+
+Deux collections étaient en ligne depuis le 13/10 sans aucune ligne ici : `hamac-chat` (3 fiches) et `niche-pour-chat` (1 fiche). Une page sans requête attribuée est hors contrat, donc hors SEO. Relevé Ubersuggest FR locId 2250, graphie sans accents, volumes du 2026-11-04, SERP servies en cache aux dates indiquées.
+
+### 14.1 `hamac pour chat`, 5 400, SD 18, pour `/collections/hamac-chat`
+
+SERP du 2026-10-10. **Trois boutiques dans le top 10**, et le n°2 est une page de collection (`minouland.com/collections/hamac-pour-chat`, DA 41) : la SERP demande une collection, pas une fiche. amaccas (DA 28) y place sa collection `hamac-chat-fenetre`, chatounette (DA 18) la sienne. Features relevées : produits populaires en position 1, « Autres questions posées » en 4, images en 8.
+
+Priorité 2 : SD 18, aucune enseigne au-dessus de la position 9, et un DA 18 tient le top 10. Mais notre collection n'a que 3 fiches contre 48 chez amaccas, et c'est du sourcing, pas du SEO.
+
+**Contrôles de cannibalisation (§ 4), les trois passés.** Un : `hamac pour chat` et `hamac chat` se confondent après normalisation à l'intention près, ils forment **une seule ligne**, le second en secondaire. Deux : le domaine ne consomme aucun terme de la niche. Trois : `hamac chat fenetre` (1 900) reste à la fiche `hamac-fenetre-chat-ventouses` et `hamac pour arbre a chat` (590) au `hamac-mural` depuis le § 7 bis : la collection prend le générique, les fiches gardent les attributs, c'est la règle du § 5 appliquée sans exception.
+
+### 14.2 `niche pour chat`, 3 600, SD 18, pour `/collections/niche-pour-chat`
+
+SERP du 2026-10-04. **Cinq enseignes dans le top 10**, dont maxizoo en n°1 et castorama à DA 80, deux médias installés (jardiland en page conseil, une vidéo YouTube), **une seule boutique** (chatounette, DA 18, position 3). Terrain nettement plus fermé que le hamac, pour un volume plus faible.
+
+`cabane pour chat` pèse exactement le même volume, 3 600, SD 18, et c'est le mot qu'emploie notre unique fiche (« Cabane pour chat en bois, toit en sisal »). Les deux requêtes désignent le même objet et la même intention : **une seule page les porte**, la collection, avec `niche pour chat` en principal parce que c'est le libellé du handle et du title déjà en ligne.
+
+**Priorité 3, et une condition écrite.** Une collection à une fiche qui porte la même requête que sa fiche est une cannibalisation en attente. Tant que le catalogue reste à un produit, la collection est la page qui se positionne et la fiche garde la longue traîne du modèle (`cabane chat bois`, non relevée). Si le catalogue ne passe pas à trois fiches, la collection se fusionne par redirection permanente vers la fiche : décision à rejouer au prochain relevé, pas plus tard que le passage en revue du trimestre.
+
