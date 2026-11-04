@@ -63,14 +63,14 @@ Règles :
 |---|---|---|---|---|
 | **0 anti-doublon** | [[🗂️ DASHBOARD]] | — (lecture DASHBOARD + wiki) | `search_products` (si doute sur un store existant) | Niche confirmée nouvelle, ou stop |
 | **1 intake niche** | [[📖 PLAYBOOK]] | mode INTELLIGENCE `query` sur [[wiki/index]] · `deep-research` (scan marché si niche inconnue) | — | `Niches/<niche>/` créé, BRIEF vide copié, acquis wiki chargés |
-| **2 persona → BRIEF** | `02_CERVEAU_CREATION_ET_CONVERSION/persona` | `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `marketing-skills:competitor-profiling` · `deep-research` · `keyword-research` · `serp-analysis` | Ubersuggest : `keyword_overview` · `keyword_suggestions` · `serp_analysis` · `competitors` · `domain_keywords` (chiffres FR réels — §2bis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli (sauf offre) + teardowns → `04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)` |
+| **2 persona → BRIEF** | `02_CERVEAU_CREATION_ET_CONVERSION/persona` | `marketing-skills:customer-research` · `marketing-skills:marketing-psychology` · `marketing-skills:competitor-profiling` · `deep-research` · `keyword-research` · `serp-analysis` · `distilly` (verbatims minés → profil structuré, § 2ter) | Ubersuggest : `keyword_overview` · `keyword_suggestions` · `serp_analysis` · `competitors` · `domain_keywords` (chiffres FR réels — §2bis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli (sauf offre) + teardowns → `04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)` |
 | **3 offre** | `02_CERVEAU_CREATION_ET_CONVERSION/offres` | `marketing-skills:pricing-strategy` · `marketing-skills:marketing-psychology` · `marketing-skills:lead-magnets` · `marketing-skills:referral-program` | (`create-discount` exécuté à l'étape 6) | Section `offre` du BRIEF : prix, stack, garantie, urgence RÉELLE, variantes A/B |
 | **4 blueprint design** | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design` | `ui-ux-pro-max:ui-ux-pro-max` · `marketing-skills:page-cro` · `marketing-skills:form-cro` · `marketing-skills:popup-cro` · `marketing-skills:site-architecture` | Figma `generate_design` (maquettes) · `get_screenshot` · `create_new_file` · design : `mcp__21st__search` · shadcn (`@kokonutui`) · reactbits · anime.js (règle 7 §1) | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)` rempli + `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens` instanciés |
 | **5 copy** | `02_CERVEAU_CREATION_ET_CONVERSION/copy` | `marketing-skills:copywriting` · `marketing-skills:marketing-psychology` (partagé) · `marketing-skills:copy-editing` · `humanizer:humanizer` · `seo-content-writer` · `marketing-skills:product-marketing-context` · `marketing-skills:email-sequence` | — | `Niches/<niche>/Copy.md` : hero, produits (`02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)`), FAQ, légal, emails |
 | **6 build Shopify** | `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)` · code thème : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Code_Theme_Liquid` | `shopify-liquid-themes` (écrire sections/blocks/snippets) · `liquid-theme-a11y` (composants interactifs, WCAG 2.2) · `shopify-plugin:shopify-liquid` (référence objets/filtres/tags) · `shopify-plugin:shopify-custom-data` (metafields) · `playwright-cli` (vérif visuelle) | `get-new-store-previews` (→ **Raji signe**) · `switch-shop` · `get-shop-info` · `create-product` (DRAFT) · `update-product` · `create-collection` · `add-to-collection` · `set-inventory` · `create-discount` · `graphql_mutation` / `graphql_query` / `graphql_schema` · `search_docs_chunks` · `validate_graphql_codeblocks` · nanobanana `gemini_generate_image` / `gemini_edit_image` / `set_aspect_ratio` (images, règles halal) | Store complet en DRAFT, mot de passe activé, rien de live |
 | **7 passe SEO** | § 4 ci-dessous | `meta-tags-optimizer` · `on-page-seo-auditor` · `claude-seo:seo-schema` · `schema-markup-generator` · `claude-seo:seo-ecommerce` · `claude-seo:seo-technical` · `keyword-research` · `marketing-skills:ai-seo` | `update-product` · `graphql_mutation` (metafields SEO, pages) · Ubersuggest : `site_audit` · `pagespeed_audit` · `page_overview` · `backlinks_overview` · `seo_opportunities` (§2bis) | Checklist SEO du SHIP GATE pré-validée |
 | **8 SHIP GATE** | `00_CERVEAU_MERE/05_SHIP GATE` | § 5 ci-dessous : `playwright-cli` · `claude-seo:seo-visual` · `marketing-skills:page-cro` · `claude-seo:seo-page` · `claude-seo:seo-technical` | `bulk-update-product-status` (DRAFT→ACTIVE **après GO Raji**) | Verdict 5 gates + screenshots → **GO de Raji = seul déclencheur du live** |
-| **9 lancement** | `05_CERVEAU_META_ADS/marketing` | `marketing-skills:launch-strategy` · `marketing-skills:paid-ads` · `marketing-skills:ad-creative` · `marketing-skills:social-content` · `marketing-skills:email-sequence` · `marketing-skills:analytics-tracking` · `marketing-skills:ab-test-setup` · `marketing-skills:marketing-ideas` (débloque un canal qui patine) · `marketing-skills:image` · `marketing-skills:video` | nanobanana (visuels ads, règles halal) · `create-discount` (promo lancement réelle) | `05_CERVEAU_META_ADS/Plan lancement (template)` rempli : plan 30 j + créas + plan de mesure |
+| **9 lancement** | `05_CERVEAU_META_ADS/marketing` | `marketing-skills:launch-strategy` · `marketing-skills:paid-ads` · `marketing-skills:ad-creative` · `marketing-skills:social-content` · `marketing-skills:email-sequence` · `marketing-skills:analytics-tracking` · `marketing-skills:ab-test-setup` · `marketing-skills:marketing-ideas` (débloque un canal qui patine) · `marketing-skills:image` · `marketing-skills:video` · **famille `claude-ads`** (§ 2quater) : `claude-ads:ads-setup` → `claude-ads:ads-plan` → `claude-ads:ads-google` / `claude-ads:ads-meta` / `claude-ads:ads-tiktok` → `claude-ads:ads-launch` (**--draft**) → `claude-ads:ads-monitor` · `claude-ads:ads-optimize` · `claude-ads:ads-landing` (audit post-clic) · `claude-ads:ads-audit` | nanobanana (visuels ads, règles halal) · `create-discount` (promo lancement réelle) | `05_CERVEAU_META_ADS/Plan lancement (template)` rempli : plan 30 j + créas + plan de mesure |
 | **10 feedback loop** | mode INTELLIGENCE | `performance-reporter` · `rank-tracker` · `alert-manager` · `dataviz` (visualiser les exports) | `run-analytics-query` · `list-orders` · `list-customers` · Ubersuggest : `create_project` · `add_project_keywords` · `project_position_info` (suivi positions du store) | Export → `raw/` → ingest wiki : offre gagnante, copy qui vend, patterns CRO |
 
 ---
@@ -101,6 +101,58 @@ Règles :
 | **AI/GEO (optionnel)** | `brand_config` · `brand_prompts` · `brand_visibility_overview` | visibilité de la marque dans les réponses IA → complète `marketing-skills:ai-seo` |
 
 Overlap assumé : `serp_analysis`, `backlinks*`, `site_audit`, `pagespeed_audit` recoupent `serp-analysis` / `backlink-analyzer` / `claude-seo:seo-technical`. Règle : pour un **chiffre FR précis** → Ubersuggest ; pour une **analyse/reco structurée** → le skill. Les deux se nourrissent.
+
+---
+
+## 2ter. distilly — profils de personne (matière humaine → profil réutilisable)
+
+> [!info] Ce que c'est
+> `distilly` (installé dans `.claude/skills/distilly`, dépôt `github.com/titanwings/distilly`) n'est pas un skill qui rédige : c'est un **créateur de skills**. Il prend la matière d'une personne (transcripts, messages, documents, sources publiques), l'analyse sur deux pistes — **work** (standards, méthode, cadres de décision) et **persona** (expression, déclencheurs, comportement) — et en sort un profil packagé comme skill invocable. Quatre familles : `owner` (Raji lui-même), `colleague`, `relationship`, `celebrity` (figures publiques, avec une chaîne de recherche en six dimensions pour les sous-titres et transcripts).
+
+| Usage dans l'usine | Famille | Matière | Sortie |
+|---|---|---|---|
+| **Mentor** — la méthode d'un formateur consultable à l'arbitrage (ex. corpus EcomBoss, 172 leçons) | `celebrity` (budget-friendly par défaut) ou `colleague` | `raw/transcripts/` | skill `celebrity-<slug>` : cadres de décision, heuristiques, ADN d'expression, contradictions assumées |
+| **Profil opérateur** — l'agent sait pour qui il travaille (refus, ton anti-IA, gate halal) | `owner` | sources déjà présentes sur la machine, détectées par `tools/owner_sources.py discover` | `~/.distilly/owner/profile.md` + bloc entre marqueurs dans `~/.claude/CLAUDE.md` |
+| **Persona acheteur** (étape 2 — optionnel) | `relationship` ou `colleague` | verbatims minés par `persona` § 3c : avis, Reddit, TikTok | profil structuré qui **alimente** le BRIEF § 1-3 |
+
+> [!danger] `persona` garde l'autorité sur le BRIEF
+> distilly modélise **une personne identifiée à partir de son propre matériel** ; le persona acheteur est un agrégat d'inconnus. Sur l'étape 2, distilly est un **outil de structuration des verbatims**, jamais le pilote : la méthode reste `02_CERVEAU_CREATION_ET_CONVERSION/persona`, et les champs § 1-3 du BRIEF sont écrits par le cerveau CRÉATION. Un profil distilly qui contredit le BRIEF a tort par définition.
+
+> [!warning] Règles d'appel
+> - **Écriture** : les profils générés passent par `tools/skill_writer.py` uniquement — jamais de fichier de profil écrit ou corrigé à la main (une correction se fait par le flow `evolve`).
+> - **Stockage** : `--base-dir _Systeme/profils` (la source versionnée, visible dans le vault), puis `--install-claude-skill` pour la copie exécutable dans `.claude/skills/<famille>-<slug>/`. Les profils ne portent **aucun wikilink** : ce sont des artefacts générés, pas des notes du graph.
+> - **Ancrage** : un profil est source-grounded. Zéro trait inventé, les contradictions de la personne sont gardées telles quelles, et le profil ne prétend pas cloner qui que ce soit. C'est le GATE HALAL appliqué à une personne : pas de citation fabriquée.
+> - **Secrets** : les collecteurs Lark / DingTalk / Slack ne servent pas ici. Aucun token, App Secret ou code OAuth n'entre dans la conversation — si un collecteur devient nécessaire, Raji lance son `--setup` dans son propre terminal.
+> - **Wiki** : le profil est un outil, pas une note. Ce qui mérite d'être cité (un pattern, un seuil, une offre gagnante) part au wiki par `ingest` en mode INTELLIGENCE.
+> - **Mise à jour du dépôt** : re-cloner et remplacer `.claude/skills/distilly` en entier. Dépendance unique : `requests` (déjà présent). Les extras de `requirements-optional.txt` ne s'installent que si un collecteur est utilisé.
+
+Routes : `00_CERVEAU_MERE/00_Orchestrateur` § 3C (deux lignes : `distille` / `profil owner`) et § 3A étape 2b.
+
+---
+
+## 2quater. claude-ads (opérations payantes, étape 9) et diagram-design (figures d'article)
+
+> [!info] Ce qui est entré le 2026-11-01
+> Deux familles installées depuis `github.com/topics/agent-skills`, après constat que tout le reste de la liste (anthropic, impeccable, taste, humanizer, marketing-skills, mattpocock, karpathy, ponytail) était déjà en place.
+> - `claude-ads` (dépôt `agricidaniel/claude-ads`, même auteur que `claude-seo` et `claude-blog`) : 33 skills, 25 sous-agents, 12 régies. Propriétaire : `05_CERVEAU_META_ADS`. **Partagé** avec `01_CERVEAU_INTENTION_ET_VEILLE` pour tout ce qui est Google/Shopping, qui capte une intention et non une interruption.
+> - `diagram-design` (dépôt `cathrynlavery/diagram-design`) : 45 types de diagrammes éditoriaux rendus en HTML/SVG autonomes, sans dépendance. Propriétaire : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE` pour les schémas, consommé à l'étape 7 pour les figures d'article.
+
+| Besoin réel | Skill | Produit → atterrit dans |
+|---|---|---|
+| **Cadrer le compte** avant toute campagne (client, objectif, garde-fous) | `claude-ads:ads-setup` | profil de contraintes relu à chaque run. C'est là qu'on inscrit les refus halal et le marché FR |
+| **Plan de lancement chiffré** (canaux, budgets, mesure) | `claude-ads:ads-plan` · `claude-ads:ads-budget` · `claude-ads:ads-math` | complète `05_CERVEAU_META_ADS/Plan lancement (template)`, ne le remplace pas |
+| **Par régie** | `claude-ads:ads-google` · `claude-ads:ads-meta` · `claude-ads:ads-tiktok` · `claude-ads:ads-pinterest` | réglages et pièges spécifiques à la plateforme |
+| **Créa** | `claude-ads:ads-creative` · `claude-ads:ads-create` · `claude-ads:ads-photoshoot` | **gate halal avant tout usage** : ces skills proposent spontanément des visages et des femmes en visuel. La production d'images reste `nanobanana` ou la recette carrousel du cerveau 03 |
+| **Audit post-clic** de la page qui reçoit le clic payant | `claude-ads:ads-landing` | message match, mobile, perf, friction. Double utile du gate CRO, à 390 px d'abord |
+| **Surveillance et arbitrage** | `claude-ads:ads-monitor` · `claude-ads:ads-optimize --draft` · `claude-ads:ads-test` · `claude-ads:ads-attribution` | constats sourcés → étape 10, puis wiki |
+| **Figures d'un article, schéma du vault** | `diagram-design` (+ `export-diagram`, `import-mermaid`) | HTML/SVG autonome → `Niches/<niche>/build-theme/articles/`, puis `televerser_figures.py` |
+
+> [!warning] Trois règles d'appel
+> - **Jamais d'écriture compte sans GO de Raji.** `ads-launch` et `ads-optimize` s'appellent avec `--draft`. Mettre une campagne en ligne est du même ordre que passer un produit DRAFT→ACTIVE : décision de Raji, pas de l'agent.
+> - **Le gate HALAL passe après le skill, pas avant.** `ads-creative`, `ads-photoshoot` et `ads-dna` sont des skills génériques de régie : ils produisent de la fausse rareté, des compteurs et des personnes en visuel. Tout output traverse `00_CERVEAU_MERE/04_Conformité HALAL` avant d'entrer dans un livrable.
+> - **Coût de contexte assumé.** `claude-ads` ajoute ~6 600 tokens toujours chargés à **chaque** session, y compris une session wiki ou un build Liquid. `diagram-design` ~600. Si une passe longue sur un thème devient serrée : `claude plugin disable claude-ads`, puis `enable` à l'étape 9.
+
+Routes : `claude-ads` est inscrit dans `00_CERVEAU_MERE/00_Orchestrateur` § 3A étape 9 (signaux ajoutés : `google ads`, `la campagne`, `audit de campagne`, `la landing`). `diagram-design` n'a **pas** de ligne de route : le blog n'en a aucune dans § 3, il s'appelle depuis l'étape 7 contenu (§ 4 ci-dessous). Trou connu, à traiter quand une route blog sera écrite.
 
 ---
 
@@ -192,7 +244,7 @@ Ordre d'exécution (chaque bloc écrit via `update-product` / `graphql_mutation`
 2. **Schema** : `claude-seo:seo-schema` (détection + validation) + `schema-markup-generator` (génération JSON-LD Product / Organization / BreadcrumbList / FAQ). Jamais d'`aggregateRating` sans avis réels (HALAL).
 3. **E-commerce** : `claude-seo:seo-ecommerce` — schema produit complet, visibilité Google Shopping, gaps marketplace.
 4. **Technique** : `claude-seo:seo-technical` — sitemap, robots.txt, canonicals, index, vitesse. Alimente directement le gate Perf.
-5. **Contenu long terme** (post-live, trafic gratuit) : `keyword-research` (cluster autour de la niche) → `content-gap-analysis` (ce que les concurrents couvrent et pas nous) → `claude-blog:blog-write` (articles FR répondant aux requêtes longue traîne du BRIEF) → `geo-content-optimizer` (citations dans ChatGPT/Perplexity/AI Overviews — le SEO de 2026 inclut les moteurs IA).
+5. **Contenu long terme** (post-live, trafic gratuit) : `keyword-research` (cluster autour de la niche) → `content-gap-analysis` (ce que les concurrents couvrent et pas nous) → `claude-blog:blog-write` (articles FR répondant aux requêtes longue traîne du BRIEF) → `geo-content-optimizer` (citations dans ChatGPT/Perplexity/AI Overviews — le SEO de 2026 inclut les moteurs IA) → `diagram-design` (figures éditoriales HTML/SVG autonomes d'un article : comparatif, timeline, funnel, arbre de décision, téléversées par `build-theme/outils/televerser_figures.py`, zéro personne représentée).
 6. **Suivi** (étape 10) : `rank-tracker` (positions sur les mots-clés du BRIEF) · `performance-reporter` (dashboard périodique) · `alert-manager` (alerte chute de position/trafic).
 
 Complément : `marketing-skills:ai-seo` (stratégie citations IA au niveau store) · `internal-linking-optimizer` (maillage produits ↔ collections ↔ blog, une fois le contenu publié).
@@ -232,7 +284,7 @@ En cas d'hésitation entre deux skills proches (`marketing-skills:seo-audit` vs 
 
 | Manque | Réalité | Palliatif |
 |---|---|---|
-| **Régies pub** (Meta Ads, TikTok Ads, Google Ads) | Aucun MCP. Impossible de lancer une campagne automatiquement. | `marketing-skills:paid-ads` + `marketing-skills:ad-creative` produisent plans + créas prêts à uploader ; **lancement manuel par Raji** (API régies = extension future). |
+| **Régies pub** (Meta Ads, TikTok Ads, Google Ads) | Aucun MCP régie. `claude-ads` (installé le 2026-11-01) audite, planifie, surveille et optimise, mais ses écritures compte sont *capability-gated* : en pratique il sort des **plans de changement en brouillon**, pas une campagne en ligne. | `claude-ads:ads-plan` + `claude-ads:ads-launch --draft` + `marketing-skills:ad-creative` produisent plan + créas prêts à uploader ; **mise en ligne manuelle par Raji** (interface pilotée sous Playwright si besoin, mémoire `google-ads-piloter-interface-playwright`). |
 | **Création du store** | Le lien `get-new-store-previews` doit être **signé par Raji** — incompressible. | Préparer 2-3 previews, Raji choisit et signe, la suite est full-auto. |
 | **Paiements** (Shopify Payments, PayPal) | Configuration = identité + coordonnées bancaires → **manuel Raji**. | Bloquer un créneau à l'étape 6 ; le SHIP GATE CRO vérifie que le checkout passe réellement. |
 | **Apps Shopify tierces** (reviews, upsell) | Pas d'installation d'app via MCP. | Faire sans (sections natives + metafields via `graphql_mutation`) ou installation manuelle Raji si indispensable. |

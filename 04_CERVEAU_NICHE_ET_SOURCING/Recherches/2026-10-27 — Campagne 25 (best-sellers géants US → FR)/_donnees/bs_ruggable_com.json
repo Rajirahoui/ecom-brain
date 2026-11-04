@@ -1,0 +1,15 @@
+{
+ "domain": "ruggable.com",
+ "ok": true,
+ "products": [
+  {
+   "handle": "e-gift-card",
+   "err": "HTTP Error 404: Not Found"
+  },
+  {
+   "handle": "spot-cleaner",
+   "err": "HTTP Error 404: Not Found"
+  }
+ ],
+ "note": ""
+}

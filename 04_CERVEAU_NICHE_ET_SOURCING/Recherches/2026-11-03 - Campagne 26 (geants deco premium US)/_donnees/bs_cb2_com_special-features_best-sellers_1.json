@@ -1,0 +1,602 @@
+[
+ {
+  "rang": 1,
+  "produit": "Coco Round Smoked Amber Glass Hurricane Candle Holder Large",
+  "prix_usd": 27.0,
+  "prix_brut": "Sale $27.00 reg. $39.95"
+ },
+ {
+  "rang": 2,
+  "produit": "Enyo Rectangular Black Marble Coffee Table (55\"- 76\")",
+  "prix_usd": 1899.0,
+  "prix_brut": "$1,899.00 - $2,299.00"
+ },
+ {
+  "rang": 3,
+  "produit": "Berkeley Jade Performance Velvet Sofa (78\"-106\")",
+  "prix_usd": 2299.0,
+  "prix_brut": "$2,299.00 - $2,799.00"
+ },
+ {
+  "rang": 4,
+  "produit": "Koa Grey Marbled Resin Side Table",
+  "prix_usd": 349.0,
+  "prix_brut": "$349.00"
+ },
+ {
+  "rang": 5,
+  "produit": "Andes Acacia Wood Platform Bed with Nightstands",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00 - $1,199.00"
+ },
+ {
+  "rang": 6,
+  "produit": "Neat Cooler Glasses Set of 6",
+  "prix_usd": 13.5,
+  "prix_brut": "Sale $13.50 reg. $21.00"
+ },
+ {
+  "rang": 7,
+  "produit": "Forte Channeled Saddle Leather Sofa with Walnut Base (81\"-101\")",
+  "prix_usd": 2239.0,
+  "prix_brut": "Sale $2,239.00 - $2,399.00 reg. $2,799.00 - $2,999.00"
+ },
+ {
+  "rang": 8,
+  "produit": "Anya Brown Swirled Resin Catchall Dish",
+  "prix_usd": 31.0,
+  "prix_brut": "Sale $31.00 reg. $39.95"
+ },
+ {
+  "rang": 9,
+  "produit": "Bixby Bronze Cast Aluminum Console Table (52\" - 80\")",
+  "prix_usd": 1199.0,
+  "prix_brut": "$1,199.00 - $2,199.00"
+ },
+ {
+  "rang": 10,
+  "produit": "Socca Taupe Sheepskin Upholstered Bench (55\"-67\")",
+  "prix_usd": 1329.0,
+  "prix_brut": "Sale $1,329.00 - $1,439.00 reg. $1,799.00 - $1,899.00"
+ },
+ {
+  "rang": 11,
+  "produit": "Marta Double Old-Fashioned Glasses Set of 6",
+  "prix_usd": 10.0,
+  "prix_brut": "Sale $10.00 reg. $15.00"
+ },
+ {
+  "rang": 12,
+  "produit": "Elton Brushed Brass Bath Accessories",
+  "prix_usd": 17.0,
+  "prix_brut": "Sale $17.00 - $64.95 reg. $29.95 - $64.95"
+ },
+ {
+  "rang": 13,
+  "produit": "Kalman Polished Stainless Steel and Walnut Wood Serving Bowl Trio",
+  "prix_usd": 44.95,
+  "prix_brut": "$44.95"
+ },
+ {
+  "rang": 14,
+  "produit": "Fiora Hand-Knotted Light Brown New Zealand Wool Area Rug",
+  "prix_usd": 1899.0,
+  "prix_brut": "$1,899.00 - $7,799.00"
+ },
+ {
+  "rang": 15,
+  "produit": "Foley Mink Velvet Dining Armchair",
+  "prix_usd": 339.0,
+  "prix_brut": "Sale $339.00 reg. $399.00"
+ },
+ {
+  "rang": 16,
+  "produit": "Gianna Dishes with Lid",
+  "prix_usd": 23.0,
+  "prix_brut": "Sale $23.00 - $31.00 reg. $32.95 - $39.95"
+ },
+ {
+  "rang": 17,
+  "produit": "Potted Faux Eucalyptus 8\"",
+  "prix_usd": 55.0,
+  "prix_brut": "Sale $55.00 reg. $64.95"
+ },
+ {
+  "rang": 18,
+  "produit": "Muse Red Wine Glass Set of 4",
+  "prix_usd": 36.0,
+  "prix_brut": "Sale $36.00 reg. $43.80"
+ },
+ {
+  "rang": 19,
+  "produit": "Buchanan Smoked Stacking Double Old-Fashioned Glasses Set of 6",
+  "prix_usd": 53.7,
+  "prix_brut": "$53.70"
+ },
+ {
+  "rang": 20,
+  "produit": "Babylon 30\" Round Torrento Grey Marble Bistro Table",
+  "prix_usd": 1699.0,
+  "prix_brut": "$1,699.00"
+ },
+ {
+  "rang": 21,
+  "produit": "Clio Bubble Green Glass Vase",
+  "prix_usd": 90.0,
+  "prix_brut": "Sale $90.00 reg. $129.00"
+ },
+ {
+  "rang": 22,
+  "produit": "Jackson Sage Green Velvet Upholstered Bed",
+  "prix_usd": 1299.0,
+  "prix_brut": "Sale $1,299.00 - $1,499.00 reg. $1,799.00 - $1,999.00"
+ },
+ {
+  "rang": 23,
+  "produit": "Teak Natural Round Bathroom Stool",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 24,
+  "produit": "Eve Coupe Glasses Set of 8",
+  "prix_usd": 41.0,
+  "prix_brut": "Sale $41.00 reg. $71.60"
+ },
+ {
+  "rang": 25,
+  "produit": "Davison Fluted Warm Brown Wood Bed",
+  "prix_usd": 1699.0,
+  "prix_brut": "Sale $1,699.00 - $2,199.00 reg. $1,999.00 - $2,199.00"
+ },
+ {
+  "rang": 26,
+  "produit": "Tara 3-Piece Tortoise Stoneware Serving Bowls",
+  "prix_usd": 39.0,
+  "prix_brut": "Sale $39.00 reg. $49.95"
+ },
+ {
+  "rang": 27,
+  "produit": "Mixed Metallic Ball Holiday Garland 72\"",
+  "prix_usd": 34.95,
+  "prix_brut": "$34.95"
+ },
+ {
+  "rang": 28,
+  "produit": "Mori Matte White Dip Bowl",
+  "prix_usd": 7.95,
+  "prix_brut": "$7.95"
+ },
+ {
+  "rang": 29,
+  "produit": "Alpena 90\" Dark Acacia Wood Credenza",
+  "prix_usd": 2699.0,
+  "prix_brut": "$2,699.00"
+ },
+ {
+  "rang": 30,
+  "produit": "Viggo Rectangular Dark Mango Wood Dining Table (84\" - 108\")",
+  "prix_usd": 1999.0,
+  "prix_brut": "$1,999.00 - $2,199.00"
+ },
+ {
+  "rang": 31,
+  "produit": "Betty Smoked Glass Tealight Candle Holder",
+  "prix_usd": 4.95,
+  "prix_brut": "$4.95"
+ },
+ {
+  "rang": 32,
+  "produit": "Ambroise Black Leather Sofa (80\"-104\")",
+  "prix_usd": 2249.0,
+  "prix_brut": "Sale $2,249.00 - $2,849.00 reg. $2,999.00 - $3,799.00"
+ },
+ {
+  "rang": 33,
+  "produit": "Vincent Double Old-Fashioned Glasses Set of 4",
+  "prix_usd": 39.8,
+  "prix_brut": "$39.80"
+ },
+ {
+  "rang": 34,
+  "produit": "Boucle Ivory White Pouf",
+  "prix_usd": 143.0,
+  "prix_brut": "Sale $143.00 reg. $179.00"
+ },
+ {
+  "rang": 35,
+  "produit": "Lavish Hand-Knotted Black Floral Wool Area Rug",
+  "prix_usd": 599.0,
+  "prix_brut": "Sale $599.00 - $3,499.00 reg. $799.00 - $3,499.00"
+ },
+ {
+  "rang": 36,
+  "produit": "Neat Double Old-Fashioned Glass Set of 6",
+  "prix_usd": 13.5,
+  "prix_brut": "Sale $13.50 reg. $21.00"
+ },
+ {
+  "rang": 37,
+  "produit": "Ciccio Green Marble Side Table",
+  "prix_usd": 349.0,
+  "prix_brut": "Sale $349.00 reg. $449.00"
+ },
+ {
+  "rang": 38,
+  "produit": "Macron 90\" Dark Brown Oak Media Console",
+  "prix_usd": 1999.0,
+  "prix_brut": "$1,999.00"
+ },
+ {
+  "rang": 39,
+  "produit": "Teardrops Capiz Chandelier",
+  "prix_usd": 349.0,
+  "prix_brut": "Sale $349.00 reg. $499.00"
+ },
+ {
+  "rang": 40,
+  "produit": "Russell Mink Faux Mohair Upholstered Storage Bed",
+  "prix_usd": 2499.0,
+  "prix_brut": "$2,499.00 - $2,699.00"
+ },
+ {
+  "rang": 41,
+  "produit": "Valleta Gold Cake Servers Set of 2",
+  "prix_usd": 38.0,
+  "prix_brut": "Sale $38.00 reg. $54.95"
+ },
+ {
+  "rang": 42,
+  "produit": "Espira Round Cream Marbled Resin Coffee Table (35\"- 50\")",
+  "prix_usd": 699.0,
+  "prix_brut": "$699.00 - $1,699.00"
+ },
+ {
+  "rang": 43,
+  "produit": "Faux Eucalyptus Stem 41\"",
+  "prix_usd": 13.99,
+  "prix_brut": "Sale $13.99 reg. $16.95"
+ },
+ {
+  "rang": 44,
+  "produit": "Davison Fluted Warm Brown Wood Bed with Nightstands",
+  "prix_usd": 2549.0,
+  "prix_brut": "Sale $2,549.00 - $3,199.00 reg. $2,999.00 - $3,199.00"
+ },
+ {
+  "rang": 45,
+  "produit": "Diana White Boucle Upholstered Bed",
+  "prix_usd": 1499.0,
+  "prix_brut": "Sale $1,499.00 - $1,599.00 reg. $1,799.00 - $1,999.00"
+ },
+ {
+  "rang": 46,
+  "produit": "Fitz Channeled Green Velvet Swivel Chair",
+  "prix_usd": 1099.0,
+  "prix_brut": "$1,099.00"
+ },
+ {
+  "rang": 47,
+  "produit": "Kole Mink Brown Solid Performance Nylon Area Rug",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00 - $3,299.00"
+ },
+ {
+  "rang": 48,
+  "produit": "Pavo Champagne Brass Double Floor Lamp",
+  "prix_usd": 399.0,
+  "prix_brut": "Sale $399.00 reg. $499.00"
+ },
+ {
+  "rang": 49,
+  "produit": "Black Acrylic Globe",
+  "prix_usd": 71.0,
+  "prix_brut": "Sale $71.00 reg. $89.95"
+ },
+ {
+  "rang": 50,
+  "produit": "Glass Cloche with Unlacquered Brass Knob",
+  "prix_usd": 20.0,
+  "prix_brut": "Sale $20.00 reg. $34.95"
+ },
+ {
+  "rang": 51,
+  "produit": "Viggo Round Dark Mango Wood Dining Table (42\" - 60\")",
+  "prix_usd": 1499.0,
+  "prix_brut": "Sale $1,499.00 each reg. $1,499.00 - $1,799.00"
+ },
+ {
+  "rang": 52,
+  "produit": "Ruched Dark Beige Velvet Pouf",
+  "prix_usd": 199.0,
+  "prix_brut": "$199.00"
+ },
+ {
+  "rang": 53,
+  "produit": "Scorpio Brass Cocktail Picks Set of 4",
+  "prix_usd": 12.5,
+  "prix_brut": "Sale $12.50 reg. $17.95"
+ },
+ {
+  "rang": 54,
+  "produit": "Nexus Black Marble Bath Accessories",
+  "prix_usd": 24.95,
+  "prix_brut": "Sale $24.95 - $64.95"
+ },
+ {
+  "rang": 55,
+  "produit": "Eve Coupe Glasses Set of 4",
+  "prix_usd": 22.0,
+  "prix_brut": "Sale $22.00 reg. $35.80"
+ },
+ {
+  "rang": 56,
+  "produit": "Anders Grey Area Rug",
+  "prix_usd": 549.0,
+  "prix_brut": "Sale $549.00 - $2,999.00"
+ },
+ {
+  "rang": 57,
+  "produit": "Jacqueline Brown Handblown Glass Vase",
+  "prix_usd": 119.0,
+  "prix_brut": "Sale $119.00 reg. $149.00"
+ },
+ {
+  "rang": 58,
+  "produit": "Lulu Polished Brass Catchall Dish",
+  "prix_usd": 39.95,
+  "prix_brut": "$39.95"
+ },
+ {
+  "rang": 59,
+  "produit": "Cusco Textured Black Terracotta Vase Wide",
+  "prix_usd": 69.0,
+  "prix_brut": "Sale $69.00 reg. $99.95"
+ },
+ {
+  "rang": 60,
+  "produit": "Black Ceramic Pedestal Bowl",
+  "prix_usd": 55.0,
+  "prix_brut": "Sale $55.00 reg. $79.95"
+ },
+ {
+  "rang": 61,
+  "produit": "Potted Faux Succulent 14\"",
+  "prix_usd": 44.0,
+  "prix_brut": "Sale $44.00 reg. $54.95"
+ },
+ {
+  "rang": 62,
+  "produit": "Hudson 90\" Lacquered Dark Brown Wood 6-Drawer Dresser",
+  "prix_usd": 1999.0,
+  "prix_brut": "$1,999.00"
+ },
+ {
+  "rang": 63,
+  "produit": "Aimes Brass and Travertine Bookstand",
+  "prix_usd": 119.0,
+  "prix_brut": "$119.00"
+ },
+ {
+  "rang": 64,
+  "produit": "Gwyneth Light Blue Velvet Swivel Chair by goop",
+  "prix_usd": 899.0,
+  "prix_brut": "$899.00"
+ },
+ {
+  "rang": 65,
+  "produit": "Tavola Walnut and Green Upholstered Bed",
+  "prix_usd": 2299.0,
+  "prix_brut": "$2,299.00 - $2,499.00"
+ },
+ {
+  "rang": 66,
+  "produit": "Terre Light Taupe Velvet Sphere Throw Pillow 12\"",
+  "prix_usd": 44.0,
+  "prix_brut": "Sale $44.00 reg. $59.95"
+ },
+ {
+  "rang": 67,
+  "produit": "Ridge 66\" Bleached Wood Desk with Drawer",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00"
+ },
+ {
+  "rang": 68,
+  "produit": "Odetta White Marble and Cast Brass Serving Bowl",
+  "prix_usd": 55.0,
+  "prix_brut": "Sale $55.00 reg. $69.95"
+ },
+ {
+  "rang": 69,
+  "produit": "Piero Polished Stainless Steel Serving Bowls by Gianfranco Frattini",
+  "prix_usd": 39.95,
+  "prix_brut": "$39.95 - $79.95"
+ },
+ {
+  "rang": 70,
+  "produit": "Small Glass Cloche with Black Matches",
+  "prix_usd": 23.0,
+  "prix_brut": "Sale $23.00 reg. $39.95"
+ },
+ {
+  "rang": 71,
+  "produit": "Matin Wavy Organic Cotton White Bath Towels",
+  "prix_usd": 8.0,
+  "prix_brut": "Sale $8.00 - $55.00 $9.95 - $74.85"
+ },
+ {
+  "rang": 72,
+  "produit": "Fitz Channeled Green Velvet Sofa (72.5\"-97.5\")",
+  "prix_usd": 1799.0,
+  "prix_brut": "$1,799.00 - $2,299.00"
+ },
+ {
+  "rang": 73,
+  "produit": "Curvo White Performance Fabric Sofa by goop (75\"-96.5\")",
+  "prix_usd": 1954.0,
+  "prix_brut": "Sale $1,954.00 - $1,999.00 reg. $1,999.00 - $2,299.00"
+ },
+ {
+  "rang": 74,
+  "produit": "Auburn Warm White Boucle Upholstered Bed",
+  "prix_usd": 1799.0,
+  "prix_brut": "$1,799.00 - $1,999.00"
+ },
+ {
+  "rang": 75,
+  "produit": "Dover 95\" Warm White Lacquered 9-Drawer Dresser with Travertine Top",
+  "prix_usd": 2999.0,
+  "prix_brut": "$2,999.00"
+ },
+ {
+  "rang": 76,
+  "produit": "Groove Alabaster Pendant Light 13\"",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00"
+ },
+ {
+  "rang": 77,
+  "produit": "Orcino Green Marble Fruit Bowl",
+  "prix_usd": 104.0,
+  "prix_brut": "Sale $104.00 reg. $149.00"
+ },
+ {
+  "rang": 78,
+  "produit": "Oberlin 62\" Black Vegan Leather and Wood 4-Drawer Dresser",
+  "prix_usd": 1299.0,
+  "prix_brut": "$1,299.00"
+ },
+ {
+  "rang": 79,
+  "produit": "Snake Bronze Table Lamp",
+  "prix_usd": 119.0,
+  "prix_brut": "Sale $119.00 reg. $149.00"
+ },
+ {
+  "rang": 80,
+  "produit": "Tower 20-Piece Brushed Silver Flatware Set",
+  "prix_usd": 55.0,
+  "prix_brut": "Sale $55.00 reg. $79.95"
+ },
+ {
+  "rang": 81,
+  "produit": "Kole Charcoal Solid Performance Nylon Area Rug",
+  "prix_usd": 599.0,
+  "prix_brut": "Sale $599.00 - $3,299.00 reg. $749.00 - $3,299.00"
+ },
+ {
+  "rang": 82,
+  "produit": "Oriole 4-Piece L-Shaped Dark Brown Performance Velvet Modular Sectional Sofa",
+  "prix_usd": 6396.0,
+  "prix_brut": "$6,396.00"
+ },
+ {
+  "rang": 83,
+  "produit": "Anya White Swirled Resin Catchall Dish",
+  "prix_usd": 39.95,
+  "prix_brut": "$39.95"
+ },
+ {
+  "rang": 84,
+  "produit": "Kirnan 72\" Dark Green High-Gloss Lacquered Credenza",
+  "prix_usd": 1899.0,
+  "prix_brut": "$1,899.00"
+ },
+ {
+  "rang": 85,
+  "produit": "Natalia Onyx Stone Wall Sconce 21.5\"",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 86,
+  "produit": "Bianca White Marble Table Lamp",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 87,
+  "produit": "Santoro 37\" Round White Quartz Coffee Table",
+  "prix_usd": 1199.0,
+  "prix_brut": "$1,199.00"
+ },
+ {
+  "rang": 88,
+  "produit": "Montero Walnut Wood Storage Bed",
+  "prix_usd": 1699.0,
+  "prix_brut": "Sale $1,699.00 - $1,899.00 reg. $2,199.00 - $2,399.00"
+ },
+ {
+  "rang": 89,
+  "produit": "Ambroise Light Taupe Velvet Sofa (80\"-104\")",
+  "prix_usd": 1399.0,
+  "prix_brut": "Sale $1,399.00 - $2,299.00 reg. $1,999.00 - $2,299.00"
+ },
+ {
+  "rang": 90,
+  "produit": "Muir Oxblood Velvet Swivel Chair",
+  "prix_usd": 1399.0,
+  "prix_brut": "$1,399.00"
+ },
+ {
+  "rang": 91,
+  "produit": "Enyo Rectangular Travertine Coffee Table (55\" - 76\")",
+  "prix_usd": 1899.0,
+  "prix_brut": "$1,899.00 - $2,299.00"
+ },
+ {
+  "rang": 92,
+  "produit": "Providence 73\"-103\" Rectangular Cerused Oak Extendable Dining Table",
+  "prix_usd": 1999.0,
+  "prix_brut": "$1,999.00"
+ },
+ {
+  "rang": 93,
+  "produit": "Egan 70\" Mahogany Wood 6-Drawer Dresser",
+  "prix_usd": 3499.0,
+  "prix_brut": "$3,499.00"
+ },
+ {
+  "rang": 94,
+  "produit": "Estela Black and White Organic Cotton Duvet Cover",
+  "prix_usd": 160.0,
+  "prix_brut": "Sale $160.00 - $174.00 reg. $229.00 - $249.00"
+ },
+ {
+  "rang": 95,
+  "produit": "Tide Teak Outdoor Lounge Chair with Ivory Sunbrella® Cushions Set of 2",
+  "prix_usd": 2998.0,
+  "prix_brut": "$2,998.00"
+ },
+ {
+  "rang": 96,
+  "produit": "Kibo 83\" Steel and Oak Wood Media Console by Kravitz Design",
+  "prix_usd": 2999.0,
+  "prix_brut": "$2,999.00"
+ },
+ {
+  "rang": 97,
+  "produit": "Crescent 80\" Travertine Console Table",
+  "prix_usd": 1699.0,
+  "prix_brut": "Sale $1,699.00 reg. $1,999.00"
+ },
+ {
+  "rang": 98,
+  "produit": "Mori Matte White Pedestal Serving Bowl",
+  "prix_usd": 31.0,
+  "prix_brut": "Sale $31.00 reg. $44.95"
+ },
+ {
+  "rang": 99,
+  "produit": "Scatola 60\" Rectangle Brown Tiled Resin Coffee Table",
+  "prix_usd": 1199.0,
+  "prix_brut": "Sale $1,199.00 reg. $1,499.00"
+ },
+ {
+  "rang": 100,
+  "produit": "Welling Black Metal Outdoor Lounge Chair with White Cushions Set of 2",
+  "prix_usd": 1398.0,
+  "prix_brut": "$1,398.00"
+ }
+]

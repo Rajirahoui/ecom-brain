@@ -1,0 +1,22 @@
+{
+ "domain": "luluandgeorgia.com",
+ "ok": true,
+ "products": [
+  {
+   "handle": "rise-ai-giftcard",
+   "title": "Gift Card",
+   "price": 50.0,
+   "type": "Gift Card",
+   "tags": [
+    "algolia_update10.7",
+    "algolia_update10.72",
+    "exclude_from_discounts",
+    "Gift Card",
+    "Gifts Under 150 Collection",
+    "Gifts Under 60 Collection"
+   ],
+   "vendor": "Rise.ai"
+  }
+ ],
+ "note": ""
+}

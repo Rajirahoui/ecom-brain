@@ -46,8 +46,10 @@ contredit pas : `Spec — bloc formules (2026-09-13)`.
 6. **Quatre cadeaux, sur une seule ligne, tous inclus quel que soit le palier** : guide, carte
    cadeau 20 €, jouet à mâcher, livraison offerte. Plus de cadenas, plus d'escalier par palier.
 7. **Guide et livraison sans montant barré.** Le guide n'est pas vendu, la livraison est offerte
-   pour tout le monde : leur attribuer un prix barré serait un chiffre inventé. Carte cadeau
-   20,00 € et jouet 4,90 € en portent un, ce sont de vrais prix pratiqués.
+   pour tout le monde : leur attribuer un prix barré serait un chiffre inventé. Bon de 20,00 € et
+   jouet en portent un, ce sont de vrais prix pratiqués. Le montant du jouet se lit au catalogue
+   (9,90 € au 2026-11-02, et non 4,90 € comme l'écrivaient la spec du 13/09 et la maquette), jamais
+   en dur.
 8. **La livraison garde sa tuile** sous l'intitulé « INCLUS AVEC VOTRE ARBRE », jamais « à
    débloquer » : elle est incluse, elle n'est pas déverrouillée par un palier.
 9. **L'herbe à chat reste achetable seule sur sa fiche**, un seul palier, sans rangée de cadeaux,

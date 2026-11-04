@@ -1,0 +1,20 @@
+{
+ "cadre photo": {
+  "n": 76,
+  "q1": 6.9,
+  "mediane": 10.5,
+  "q3": 19.99
+ },
+ "tapis de bain": {
+  "n": 147,
+  "q1": 4.99,
+  "mediane": 12.6,
+  "q3": 20.0
+ },
+ "rideau occultant": {
+  "n": 127,
+  "q1": 19.99,
+  "mediane": 44.9,
+  "q3": 59.99
+ }
+}

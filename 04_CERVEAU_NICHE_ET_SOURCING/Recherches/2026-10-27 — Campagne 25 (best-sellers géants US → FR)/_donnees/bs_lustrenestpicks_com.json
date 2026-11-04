@@ -1,0 +1,127 @@
+{
+ "domain": "lustrenestpicks.com",
+ "ok": true,
+ "products": [
+  {
+   "handle": "123123shipping-protection",
+   "title": "Garantierte Zustellung",
+   "price": 3.99,
+   "type": "",
+   "tags": [],
+   "vendor": "Garantierte Zustellung"
+  },
+  {
+   "handle": "waterless-carpet-stain-remover",
+   "title": "Teppich- & Polster-Fleckenentferner ohne Ausspülen",
+   "price": 19.99,
+   "type": "Tools & Gadgets",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "multifocal-glasses",
+   "title": "Gleitsichtbrille mit selbsttönenden Gläsern",
+   "price": 23.99,
+   "type": "",
+   "tags": [],
+   "vendor": "Health & Beauty"
+  },
+  {
+   "handle": "mikrowellen-eierkocher",
+   "title": "🍳 Microwave Egg Poacher — Faster Egg Breakfasts, Less Cleanup",
+   "price": 16.99,
+   "type": "Houseware & Kitchen",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "drain-deodorizer-pods",
+   "title": "Bio-Enzym-Geruchsentferner für Abflüsse – 50 Stück",
+   "price": 22.98,
+   "type": "",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "sink-organizer",
+   "title": "Ausziehbarer Spülen-Organizer für mehr Ordnung",
+   "price": 19.99,
+   "type": "Hot Sale",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "grillreiniger",
+   "title": "Backofen- & Grillreiniger – Tiefenwirksame Fettlöser",
+   "price": 17.98,
+   "type": "Haushaltswaren & Küche",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "witch-cauldron-light",
+   "title": "Halloween-Hexenkessel-Gartenleuchte",
+   "price": 39.99,
+   "type": "",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "whisk",
+   "title": "Halbautomatischer Hand-Eierschläger aus Edelstahl🥚🔥",
+   "price": 16.99,
+   "type": "NHY",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "storage-compression-bags",
+   "title": "No-Pump Large Vacuum Storage Compression Bags",
+   "price": 19.99,
+   "type": "Hot Sale",
+   "tags": [],
+   "vendor": "upsell"
+  },
+  {
+   "handle": "nailpens",
+   "title": "24-Farben Doppelseitige Nagel-Art-Stifte Set",
+   "price": 24.99,
+   "type": "QJX",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "winter-balaclava",
+   "title": "3-in-1 Fleece-Kapuze – Wärme für Kopf, Gesicht und Hals",
+   "price": 25.98,
+   "type": "",
+   "tags": [],
+   "vendor": "Home & Garden"
+  },
+  {
+   "handle": "pocket-carbide-sharpener",
+   "title": "🔥 NUR HEUTE: 1+1 GRATIS — Kompakter Hartmetallschärfer",
+   "price": 16.99,
+   "type": "",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "shower-limescale-remover",
+   "title": "Kalkentferner-Spray gegen Kalkablagerungen & Wasserflecken",
+   "price": 19.98,
+   "type": "",
+   "tags": [],
+   "vendor": "BG"
+  },
+  {
+   "handle": "2-eggs-60-seconds-zero-pan",
+   "title": "2 EGGS. 60 SECONDS. ZERO PAN.",
+   "price": 16.99,
+   "type": "Houseware & Kitchen",
+   "tags": [],
+   "vendor": "upsell 2"
+  }
+ ],
+ "note": ""
+}

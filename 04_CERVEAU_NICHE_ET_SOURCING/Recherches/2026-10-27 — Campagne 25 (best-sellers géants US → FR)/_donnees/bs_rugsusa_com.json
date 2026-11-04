@@ -1,0 +1,187 @@
+{
+ "domain": "rugsusa.com",
+ "ok": true,
+ "products": [
+  {
+   "handle": "premium-rug-pad-grey",
+   "title": "Premium Rug Pad | Grey",
+   "price": 35.0,
+   "type": "Accessory",
+   "tags": [
+    "Style: 200AFPD01A-P",
+    "Type: Stitched",
+    "YGroup_200afpd01a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "standard-rug-pad-white",
+   "title": "Standard Indoor/Outdoor Rug Pad | White",
+   "price": 29.0,
+   "type": "Accessory",
+   "tags": [
+    "Style: 1320002C-P",
+    "Type: Stitched",
+    "YGroup_1320002c-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "premium-rug-pad-grey-runner",
+   "title": "Premium Rug Pad | Grey",
+   "price": 35.0,
+   "type": "Accessory",
+   "tags": [
+    "Style: 200AFPD01A-P",
+    "Type: Stitched",
+    "YGroup_200afpd01a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "standard-rug-pad-white-runner",
+   "title": "Standard Indoor/Outdoor Rug Pad | White",
+   "price": 29.0,
+   "type": "Accessory",
+   "tags": [
+    "Style: 1320002C-P",
+    "Type: Stitched",
+    "YGroup_1320002c-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "perfect-handwoven-juteblend-rug-natural",
+   "title": "Perfect Handwoven Jute-Blend Rug | Natural",
+   "price": 49.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200HMMT01A-P",
+    "Type: Stitched",
+    "YGroup_200hmmt01a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "moroccan-trellis-rug-grey",
+   "title": "Moroccan Trellis Rug | Grey",
+   "price": 29.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200RZBD16A-P",
+    "Type: Stitched",
+    "YGroup_200rzbd16a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "jute-braided-rug-natural",
+   "title": "Jute Braided Rug | Natural",
+   "price": 49.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200TAJT03-P",
+    "Type: Stitched",
+    "YGroup_200tajt03-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "softest-knit-wool-rug-off-white",
+   "title": "Softest Knit Wool Rug | Off White",
+   "price": 44.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200CB01A-P",
+    "Type: Stitched",
+    "YGroup_200cb01a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "carpet-rug-cleaner-clear",
+   "title": "Carpet & Rug Cleaner | Clear",
+   "price": 29.0,
+   "type": "Accessory",
+   "tags": [
+    "Style: 200SICC01A-P",
+    "Type: Stitched",
+    "YGroup_200sicc01a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "jute-braided-rug-off-white",
+   "title": "Jute Braided Rug | Off White",
+   "price": 59.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200TAJT03-P",
+    "Type: Stitched",
+    "YGroup_200tajt03-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "maren-hazy-swirls-rug-beige",
+   "title": "Maren Hazy Swirls Rug | Beige",
+   "price": 44.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200KSCM05A-P",
+    "Type: Stitched",
+    "YGroup_200kscm05a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "keyara-spill-proof-washable-rug-stone",
+   "title": "Keyara Spill Proof Washable Rug | Stone",
+   "price": 49.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200HJTH03A-P",
+    "Type: Stitched",
+    "YGroup_200hjth03a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "chunky-jute-tasseled-rug-off-white",
+   "title": "Chunky Jute Tasseled Rug | Off White",
+   "price": 49.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200NCCL01-P",
+    "Type: Stitched",
+    "YGroup_200nccl01-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "floral-ornament-rug-ivory",
+   "title": "Floral Ornament Rug | Ivory",
+   "price": 29.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200RZBD21A-P",
+    "Type: Stitched",
+    "YGroup_200rzbd21a-p"
+   ],
+   "vendor": "Rugs USA"
+  },
+  {
+   "handle": "fading-herati-medallion-rug-beige",
+   "title": "Fading Herati Medallion Rug | Beige",
+   "price": 29.0,
+   "type": "Rug",
+   "tags": [
+    "Style: 200GRWS04A-P",
+    "Type: Stitched",
+    "YGroup_200grws04a-p"
+   ],
+   "vendor": "Rugs USA"
+  }
+ ],
+ "note": ""
+}

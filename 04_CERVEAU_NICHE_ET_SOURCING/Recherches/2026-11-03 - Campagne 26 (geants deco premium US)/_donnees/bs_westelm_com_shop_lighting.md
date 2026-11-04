@@ -1,0 +1,11 @@
+[![west elm](https://www.westelm.com/netstorage/images/logo_we.gif)](https://www.westelm.com/?error=unavailable-_-HPlink)
+
+CUSTOMER SERVICE: 1.888.922.4119
+
+
+# Sorry
+
+Sorry, due to website restrictions we are unable to display the requested page.
+
+
+for questions or assistance, call 24 hours a day 1.888.922.4119

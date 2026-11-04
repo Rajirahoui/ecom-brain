@@ -77,7 +77,7 @@ DINO_PASTEL = {"1": "Tricératops turquoise", "2": "Brontosaure vert", "3": "Pt�
 DINO_DOUX = {"A": "Tricératops vert", "B": "Stégosaure vert", "C": "Brachiosaure turquoise", "D": "T-rex vert"}
 # Coût DSERS par valeur finale (relevé 23/10), pour le test de coefficient.
 COUT_PASTEL = {"1": (9.14, 18.02), "2": (7.35, 14.56), "3": (7.95, 18.41), "4": (9.92, 20.53), "5": (7.61, 15.69)}
-PRIX_PASTEL = {"1": ("29.90", "54.90"), "2": ("24.90", "44.90"), "3": ("24.90", "54.90"), "4": ("29.90", "59.90"), "5": ("24.90", "44.90")}
+PRIX_PASTEL = {"1": ("29.90", "54.90"), "2": ("29.90", "44.90"), "3": ("29.90", "54.90"), "4": ("29.90", "59.90"), "5": ("29.90", "44.90")}
 
 FICHES_NOUV = {
     "girafe": {**BASE, "id": GID + "16108589351243",
@@ -100,7 +100,7 @@ FICHES_NOUV = {
         "details": ["Tailles : 20 ou 30 cm", "Toucher : peluche douce, rembourrage en fibre", "Debout sur quatre pattes"],
         "dimensions": "20 ou 30 cm", "matiere": "Peluche douce, rembourrage en fibre",
         "options": {"Height": ("Taille", {"20cm": "20 cm", "30cm": "30 cm"})}, "options_retirees": ["Color"],
-        "prix": {"20 cm": "19.90", "30 cm": "29.90"}, "couts": {"20 cm": 5.42, "30 cm": 9.15},
+        "prix": {"20 cm": "29.90", "30 cm": "29.90"}, "couts": {"20 cm": 5.42, "30 cm": 9.15},
         "photos": _photos(["74926452146507", "74926452179275", "74926452212043", "74926452244811", "74926452277579",
                            "74926452310347"], "Peluche girafe tachetée debout")},
     "dino-pastel": {**BASE, "id": GID + "16108589384011", **dino_pastel("Tricératops turquoise"),
@@ -113,7 +113,7 @@ FICHES_NOUV = {
     "dino-doux": {**BASE, "id": GID + "16108589416779", **dino_doux("Tricératops vert"),
         "handle": "peluche-triceratops-vert-tout-doux",
         "options": {"Color": ("Dinosaure", DINO_DOUX)},
-        "prix": {"*": "24.90"}, "couts": {"*": 7.33},
+        "prix": {"*": "29.90"}, "couts": {"*": 7.33},
         "photos": _photos(["74926452932939", "74926453096779", "74926453129547", "74926453162315", "74926453195083",
                            "74926453227851"], "Peluche dinosaure à poil doux")},
     "tortue": {**BASE, "id": GID + "16108589285707",
@@ -135,7 +135,7 @@ FICHES_NOUV = {
         "details": ["Tailles : 22 ou 28 cm", "Toucher : peluche douce, rembourrage en fibre", "Carapace à motifs"],
         "dimensions": "22 ou 28 cm", "matiere": "Peluche douce, rembourrage en fibre",
         "options": {"Height": ("Taille", {"22cm": "22 cm", "28cm": "28 cm"})}, "options_retirees": ["Color"],
-        "prix": {"22 cm": "24.90", "28 cm": "34.90"}, "couts": {"22 cm": 6.44, "28 cm": 10.29},
+        "prix": {"22 cm": "29.90", "28 cm": "34.90"}, "couts": {"22 cm": 6.44, "28 cm": 10.29},
         "photos": _photos(["74926451720523", "74926451818827", "74926451851595", "74926451917131"], "Peluche tortue de mer verte")},
     "herisson": {**BASE, "id": GID + "16108589252939",
         "titre": "Peluche hérisson tout doux, de 11 à 22 cm",
@@ -157,7 +157,7 @@ FICHES_NOUV = {
         "dimensions": "11, 13, 17 ou 22 cm", "matiere": "Peluche douce, rembourrage en fibre",
         "options": {"Height": ("Taille", {"11cm": "11 cm", "13cm": "13 cm", "17cm": "17 cm", "22cm": "22 cm"})},
         "options_retirees": ["Color"],
-        "prix": {"11 cm": "19.90", "13 cm": "24.90", "17 cm": "29.90", "22 cm": "39.90"},
+        "prix": {"11 cm": "29.90", "13 cm": "29.90", "17 cm": "29.90", "22 cm": "39.90"},
         "couts": {"11 cm": 4.40, "13 cm": 7.68, "17 cm": 9.29, "22 cm": 12.50},
         "photos": _photos(["74926451589451"], "Peluche hérisson assis, ventre beige")},
 }
@@ -238,7 +238,7 @@ SINGE = {"01": "Rose", "02": "Rouge", "03": "Orange", "04": "Brun"}
 FICHES_NOUV.update({
     "oie-50": {**BASE, "id": GID + "16108589678923", **oie("Blanche"), "handle": "peluche-oie-blanche",
         "options": {"Color": ("Coloris", OIE)}, "options_retirees": ["Height"],
-        "prix": {"*": "24.90"}, "couts": {"*": 7.50},
+        "prix": {"*": "29.90"}, "couts": {"*": 7.50},
         "photos": _photos(["74926456176971", "74926456209739", "74926456242507", "74926456275275", "74926456340811",
                            "74926456373579", "74926456406347", "74926456439115", "74926456471883", "74926456504651",
                            "74926456537419", "74926456570187"], "Grande peluche oie toute molle")},
@@ -249,7 +249,7 @@ FICHES_NOUV.update({
                            "74926456078667", "74926456111435", "74926456144203"], "Peluche ours tout bouclé assis")},
     "singe": {**BASE, "id": GID + "16108589121867", **singe("Rose"), "handle": "peluche-singe-rose-a-longs-bras",
         "options": {"Color": ("Coloris", SINGE)},
-        "prix": {"*": "24.90"}, "couts": {"*": 6.48},
+        "prix": {"*": "29.90"}, "couts": {"*": 6.48},
         "photos": _photos(["74926449262923", "74926449361227", "74926449393995", "74926449426763", "74926449459531"],
                           "Peluche singe à longs bras")},
     "avocat": {**BASE, "id": GID + "16108588990795",
@@ -293,7 +293,7 @@ FICHES_NOUV.update({
         "details": ["Taille : 25 cm, assis", "Toucher : poil soyeux", "Cœur rouge brodé « Love »"],
         "dimensions": "25 cm", "matiere": "Peluche douce, rembourrage en fibre",
         "options": {"Height": ("Taille", {"25cm": "25 cm"})}, "options_retirees": ["Color"],
-        "prix": {"*": "24.90"}, "couts": {"*": 6.05},
+        "prix": {"*": "29.90"}, "couts": {"*": 6.05},
         "photos": _photos(["74926447821131", "74926447853899", "74926447952203"], "Peluche ours beige avec cœur rouge Love")},
 })
 

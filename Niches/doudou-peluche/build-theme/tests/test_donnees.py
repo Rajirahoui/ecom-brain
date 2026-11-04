@@ -217,7 +217,7 @@ def test_peluches_hors_collections_naissance():
 def test_fiches_peluches_prix_au_dessus_du_plancher():
     import fiches_peluches as fp
     for cle, f in fp.FICHES.items():
-        assert all(float(p) >= 19.90 for p in f["prix"].values()), cle
+        assert all(float(p) >= 29.90 for p in f["prix"].values()), cle
 
 
 def test_fiches_couleurs_h1_seo_et_copy():

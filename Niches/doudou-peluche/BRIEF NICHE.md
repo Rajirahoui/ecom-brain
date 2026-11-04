@@ -131,6 +131,9 @@ Niveau 3, **solution aware** : elle sait ce qu'est un doudou et le cherche ; mar
 
 ## 4. Offre (entrée pour `offres.md`, non arrêtée ici)
 
+> [!important] Plancher de prix, décision de Raji du 2026-11-04
+> **Aucun article Calinuage ne descend sous 29,90 €.** Appliqué le jour même à 66 variantes de 61 fiches (doudous plats et langes à 19,90 et 24,90, peluches kawaii 16 cm, oies, singes, dinos doux, chats couchés, vaches, hérisson, girafe, tortue). Les générateurs `donnees/fiches_*.py` portent le plancher et les tests `test_donnees` et `test_bebe` le vérifient : une relance ne peut plus redescendre. Le plancher protège aussi les deux remises automatiques, qui tombent en entier à partir de 29,90 €.
+
 > [!note] Décision de Raji du 16/10
 > Doudous plats en gaze vendus **29,90 €** ; ligne **doudou personnalisé au prénom** (lapin, lion, panda, oie), non retournable (art. L221-28, affiché avant l'achat). Ours, éléphant, renard, koala reportés : rien de conforme sur AliExpress au prix. Détail : `Sourcing SEO, relevé du 15-10.md`.
 

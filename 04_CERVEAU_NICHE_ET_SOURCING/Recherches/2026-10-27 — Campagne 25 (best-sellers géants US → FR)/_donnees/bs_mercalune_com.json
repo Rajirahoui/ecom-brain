@@ -1,0 +1,101 @@
+{
+ "domain": "mercalune.com",
+ "ok": true,
+ "products": [
+  {
+   "handle": "yrf2",
+   "title": "🔥 LETZTER TAG – 49 % RABATT 🔥 ❄️ Warmer Damen-Daunenmantel mit Kapuze und abnehmbarem Kunstfellkragen",
+   "price": 68.0,
+   "type": "",
+   "tags": [],
+   "vendor": "Birdexa"
+  },
+  {
+   "handle": "warmer-wollfutterung",
+   "title": "LETZTER TAG – 49 % RABATT 🔥 Damen Winterstiefel mit orthopädischer Unterstützung, Schleifendetail & warmer Wollfütterung",
+   "price": 59.96,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  },
+  {
+   "handle": "damen-winterstiefel",
+   "title": "🔥 LETZTER TAG – 49 % RABATT 🔥 Damen Winterstiefel mit orthopädischer Unterstützung, Schleifendetail & warmer Wollfütterung",
+   "price": 59.96,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  },
+  {
+   "handle": "doppelhaken-auto-kopfstuetze-kunstwildleder",
+   "title": "🌟Nur heute: BIS ZU 47 % RABATT😍  Luxus-Doppelhaken für Auto-Kopfstützen – Mehr Ordnung & Stil im Auto! 🚗✨",
+   "price": 23.97,
+   "type": "Auto-Organizer",
+   "tags": [
+    "Auto-Organizer",
+    "Autozubehör",
+    "Innenraum-Aufbewahrung",
+    "Kopfstützenhaken",
+    "Taschenhaken"
+   ],
+   "vendor": "Vivanoura"
+  },
+  {
+   "handle": "orthotic-bootsz",
+   "title": "🔥 LETZTER TAG: 49 % RABATT | Orthopädische, wasserdichte Leder-Schneestiefel mit Wollfutter",
+   "price": 52.96,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  },
+  {
+   "handle": "pump-3d",
+   "title": "☀️LETZTER TAG: AKTUELLES ANGEBOT⏰ 𝐕𝐚𝐤𝐮𝐮𝐦𝐛𝐞𝐮𝐭𝐞𝐥 𝐦𝐢𝐭 𝐠𝐫𝐨ß𝐞𝐦 𝐅𝐚𝐬𝐬𝐮𝐧𝐠𝐬𝐯𝐞𝐫𝐦ö𝐠𝐞𝐧 – 𝐊𝐞𝐢𝐧𝐞 𝐏𝐮𝐦𝐩𝐞 𝐧ö𝐭𝐢𝐠! 🎁",
+   "price": 21.0,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  },
+  {
+   "handle": "elektrischer-spin-schrubber",
+   "title": "🔥 Nur noch heute: 49% Rabatt! ⚡ 8-in-1 Akku-Reinigungsbürste mit Teleskopstiel – kraftvoll sauber ohne Bücken, für Bad & Küche",
+   "price": 49.99,
+   "type": "Elektrische Reinigungsbürste",
+   "tags": [
+    "Haushalt",
+    "Reinigung",
+    "Spin-Schrubber"
+   ],
+   "vendor": "Mercalune"
+  },
+  {
+   "handle": "winter-scarf-for-women-chunky-warm-oversized-blanket-scarfs-b0gsz5lkc3",
+   "title": "Oversized-Winterschal für Damen – weich, warm & kuschelig mit Quasten",
+   "price": 59.96,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  },
+  {
+   "handle": "50-rabatt-",
+   "err": "HTTP Error 404: Not Found"
+  },
+  {
+   "handle": "vakuumbeutel-ohne-pumpe-de",
+   "title": "⏰LETZTER TAG: BIS ZU 84 % RABATT 𝐕𝐚𝐤𝐮𝐮𝐦𝐛𝐞𝐮𝐭𝐞𝐥 𝐦𝐢𝐭 𝐠𝐫𝐨ß𝐞𝐦 𝐅𝐚𝐬𝐬𝐮𝐧𝐠𝐬𝐯𝐞𝐫𝐦ö𝐠𝐞𝐧 – 𝐊𝐞𝐢𝐧𝐞 𝐏𝐮𝐦𝐩𝐞 𝐧ö𝐭𝐢𝐠! 🎁",
+   "price": 21.0,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  },
+  {
+   "handle": "yd",
+   "title": "🔥 𝑳𝑬𝑻𝒁𝑻𝑬𝑹 𝑻𝑨𝑮 – 𝟖𝟎 % 𝑹𝑨𝑩𝑨𝑻𝑻 🔥 2-in-1 Dampfglätter & Dampfbügeleisen 1200W – Schnell Aufheizend, Kompakt & Ideal für Reisen",
+   "price": 36.98,
+   "type": "",
+   "tags": [],
+   "vendor": "mysite"
+  }
+ ],
+ "note": ""
+}

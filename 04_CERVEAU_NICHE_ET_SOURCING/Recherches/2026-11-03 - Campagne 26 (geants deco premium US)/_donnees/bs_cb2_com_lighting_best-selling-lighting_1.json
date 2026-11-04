@@ -1,0 +1,530 @@
+[
+ {
+  "rang": 1,
+  "produit": "Teardrops Capiz Chandelier",
+  "prix_usd": 349.0,
+  "prix_brut": "Sale $349.00 reg. $499.00"
+ },
+ {
+  "rang": 2,
+  "produit": "Polar White Cement Table Lamp",
+  "prix_usd": 249.0,
+  "prix_brut": "$249.00"
+ },
+ {
+  "rang": 3,
+  "produit": "Astr Floral Jade Marble Wall Sconce",
+  "prix_usd": 119.0,
+  "prix_brut": "Sale $119.00 reg. $149.00"
+ },
+ {
+  "rang": 4,
+  "produit": "Snake Bronze Table Lamp",
+  "prix_usd": 119.0,
+  "prix_brut": "Sale $119.00 reg. $149.00"
+ },
+ {
+  "rang": 5,
+  "produit": "Bianca White Marble Table Lamp",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 6,
+  "produit": "Drum Flush Mount Light with Black Trim 19.75\"",
+  "prix_usd": 99.0,
+  "prix_brut": "Sale $99.00 reg. $129.00"
+ },
+ {
+  "rang": 7,
+  "produit": "Corvina Unlacquered Polished Brass Chandelier",
+  "prix_usd": 799.0,
+  "prix_brut": "Sale $799.00 reg. $999.00"
+ },
+ {
+  "rang": 8,
+  "produit": "Pavo Champagne Brass Double Floor Lamp",
+  "prix_usd": 399.0,
+  "prix_brut": "Sale $399.00 reg. $499.00"
+ },
+ {
+  "rang": 9,
+  "produit": "Polar White Cement Floor Lamp",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 10,
+  "produit": "Viator Wrapped Black Leather Table Lamp",
+  "prix_usd": 279.0,
+  "prix_brut": "Sale $279.00 reg. $349.00"
+ },
+ {
+  "rang": 11,
+  "produit": "Augustine 5-Bulb Glass Chandelier by goop",
+  "prix_usd": 599.0,
+  "prix_brut": "$599.00"
+ },
+ {
+  "rang": 12,
+  "produit": "Totora Natural Oak Pendant Light",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 13,
+  "produit": "Enoki Natural Dome Table Lamp",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 14,
+  "produit": "Valis White Resin Table Lamp",
+  "prix_usd": 199.0,
+  "prix_brut": "$199.00"
+ },
+ {
+  "rang": 15,
+  "produit": "Bruna Walnut Wood and Linen Pendant Light",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 16,
+  "produit": "Big Dipper Arc Brass Floor Lamp",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 17,
+  "produit": "Astr White Onyx Wall Sconce",
+  "prix_usd": 149.0,
+  "prix_brut": "$149.00"
+ },
+ {
+  "rang": 18,
+  "produit": "Tova Ribbed Glass Round Pendant Light 10\"",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 19,
+  "produit": "Tens White Enamel Flush Mount Light",
+  "prix_usd": 299.0,
+  "prix_brut": "Sale $299.00 reg. $399.00"
+ },
+ {
+  "rang": 20,
+  "produit": "Bianca Red Marble Table Lamp",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 21,
+  "produit": "Totora Natural Oak Linear Pendant Light",
+  "prix_usd": 479.0,
+  "prix_brut": "Sale $479.00 reg. $599.00"
+ },
+ {
+  "rang": 22,
+  "produit": "Polar Black Cement Floor Lamp",
+  "prix_usd": 319.0,
+  "prix_brut": "Sale $319.00 reg. $399.00"
+ },
+ {
+  "rang": 23,
+  "produit": "Delphine Natural Jute Semi-Flush Mount Light 20\"",
+  "prix_usd": 399.0,
+  "prix_brut": "Sale $399.00 reg. $499.00"
+ },
+ {
+  "rang": 24,
+  "produit": "Archive Aged Brass 12.25\" Wall Mount Picture Light",
+  "prix_usd": 199.0,
+  "prix_brut": "$199.00"
+ },
+ {
+  "rang": 25,
+  "produit": "Polo Travertine Floor Lamp",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 26,
+  "produit": "Ramble Tall Dark Brown Ceramic Table Lamp with Jute Shade by Kravitz Design",
+  "prix_usd": 399.0,
+  "prix_brut": "Sale $399.00 reg. $499.00"
+ },
+ {
+  "rang": 27,
+  "produit": "Pavo Black Marble Double Floor Lamp",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 28,
+  "produit": "Roxane White Marble Wall Sconce by goop",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 29,
+  "produit": "Carmichael Small Aged Brass Table Lamp with Pleated White Shade",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 30,
+  "produit": "Block Tall Floral Jade Marble Table Lamp",
+  "prix_usd": 479.0,
+  "prix_brut": "Sale $479.00 reg. $599.00"
+ },
+ {
+  "rang": 31,
+  "produit": "Astr Travertine Wall Sconce",
+  "prix_usd": 149.0,
+  "prix_brut": "$149.00"
+ },
+ {
+  "rang": 32,
+  "produit": "Gigi Polished Stainless Steel Floor Lamp",
+  "prix_usd": 799.0,
+  "prix_brut": "$799.00"
+ },
+ {
+  "rang": 33,
+  "produit": "Groove Alabaster Pendant Light 13\"",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00"
+ },
+ {
+  "rang": 34,
+  "produit": "Moon Globe Pendant Light with Brass Chain 21\"",
+  "prix_usd": 699.0,
+  "prix_brut": "$699.00"
+ },
+ {
+  "rang": 35,
+  "produit": "Fresco Ivory Enamel Pendant Light 21.7\"",
+  "prix_usd": 599.0,
+  "prix_brut": "$599.00"
+ },
+ {
+  "rang": 36,
+  "produit": "Polar Black Cement Table Lamp",
+  "prix_usd": 249.0,
+  "prix_brut": "$249.00"
+ },
+ {
+  "rang": 37,
+  "produit": "Drum Flush Mount Light 19.75\"",
+  "prix_usd": 89.95,
+  "prix_brut": "$89.95"
+ },
+ {
+  "rang": 38,
+  "produit": "Augustine 3-Bulb Glass Chandelier by goop",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 39,
+  "produit": "Calandra Glass and Travertine Pendant Light Large",
+  "prix_usd": 279.0,
+  "prix_brut": "Sale $279.00 reg. $349.00"
+ },
+ {
+  "rang": 40,
+  "produit": "Lecko Milky Glass Pendant Light",
+  "prix_usd": 999.0,
+  "prix_brut": "Sale $999.00 reg. $1,299.00"
+ },
+ {
+  "rang": 41,
+  "produit": "Astr Black Marble Wall Sconce",
+  "prix_usd": 149.0,
+  "prix_brut": "$149.00"
+ },
+ {
+  "rang": 42,
+  "produit": "Bruna Walnut Wood and Linen Floor Lamp",
+  "prix_usd": 699.0,
+  "prix_brut": "$699.00"
+ },
+ {
+  "rang": 43,
+  "produit": "Curie Polished Champagne Chandelier",
+  "prix_usd": 549.0,
+  "prix_brut": "$549.00"
+ },
+ {
+  "rang": 44,
+  "produit": "Boum Raw Silk Drum Flush Mount Light 19.75\"",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 45,
+  "produit": "Forna Aged Brass Wall Sconce",
+  "prix_usd": 199.0,
+  "prix_brut": "$199.00"
+ },
+ {
+  "rang": 46,
+  "produit": "Atelier Aged Brass Semi-Flush Mount Light by Todd Snyder",
+  "prix_usd": 599.0,
+  "prix_brut": "$599.00"
+ },
+ {
+  "rang": 47,
+  "produit": "Enoki Mini Natural Dome Table Lamp",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 48,
+  "produit": "Block Mini Floral Jade Marble Table Lamp",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 49,
+  "produit": "Saxon White High-Gloss Resin Floor Lamp with Silk Shade",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 50,
+  "produit": "Graziano Indoor/Outdoor Dark Grey Travertine Wall Sconce",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 51,
+  "produit": "Calandra Glass And Black Marble Pendant Light Large",
+  "prix_usd": 279.0,
+  "prix_brut": "Sale $279.00 reg. $349.00"
+ },
+ {
+  "rang": 52,
+  "produit": "Big Dipper Arc Brushed-Nickel Floor Lamp",
+  "prix_usd": 319.0,
+  "prix_brut": "Sale $319.00 reg. $399.00"
+ },
+ {
+  "rang": 53,
+  "produit": "Tova Ribbed Glass Round Pendant Light 7\"",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 54,
+  "produit": "Groove Alabaster Pendant Light 9\"",
+  "prix_usd": 699.0,
+  "prix_brut": "$699.00"
+ },
+ {
+  "rang": 55,
+  "produit": "Iona Round Ribbed Cast Glass Indoor/Outdoor Wall Sconce",
+  "prix_usd": 149.0,
+  "prix_brut": "$149.00"
+ },
+ {
+  "rang": 56,
+  "produit": "Delphine Natural Jute Pendant Light 23\"",
+  "prix_usd": 449.0,
+  "prix_brut": "Sale $449.00 reg. $599.00"
+ },
+ {
+  "rang": 57,
+  "produit": "Viator Wrapped White Leather Table Lamp",
+  "prix_usd": 349.0,
+  "prix_brut": "$349.00"
+ },
+ {
+  "rang": 58,
+  "produit": "Walden Crystal Table Lamp Short",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 59,
+  "produit": "Moon Globe Pendant Light with Black Chain 21\"",
+  "prix_usd": 399.0,
+  "prix_brut": "Sale $399.00 reg. $499.00"
+ },
+ {
+  "rang": 60,
+  "produit": "Calandra Glass and Travertine Pendant Light Small",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 61,
+  "produit": "Viator Wrapped Black Leather Floor Lamp",
+  "prix_usd": 799.0,
+  "prix_brut": "$799.00"
+ },
+ {
+  "rang": 62,
+  "produit": "Natalia Onyx and Aged Brass Flush Mount Light",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00"
+ },
+ {
+  "rang": 63,
+  "produit": "Carmichael Large Aged Brass Table Lamp with Pleated White Shade",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 64,
+  "produit": "Baird Jute Pendant Light",
+  "prix_usd": 999.0,
+  "prix_brut": "$999.00"
+ },
+ {
+  "rang": 65,
+  "produit": "Venus Champagne Brass Arc Floor Lamp with White Marble Base",
+  "prix_usd": 1499.0,
+  "prix_brut": "$1,499.00"
+ },
+ {
+  "rang": 66,
+  "produit": "Boum Pleated Linen Drum Flush Mount Light 34\"",
+  "prix_usd": 559.0,
+  "prix_brut": "Sale $559.00 reg. $699.00"
+ },
+ {
+  "rang": 67,
+  "produit": "Atelier Aged Brass Table Lamp by Todd Snyder",
+  "prix_usd": 479.0,
+  "prix_brut": "Sale $479.00 reg. $599.00"
+ },
+ {
+  "rang": 68,
+  "produit": "Natalia Onyx Table Lamp 21.9\"",
+  "prix_usd": 499.0,
+  "prix_brut": "$499.00"
+ },
+ {
+  "rang": 69,
+  "produit": "Calandra Glass And Black Marble Pendant Light Small",
+  "prix_usd": 239.0,
+  "prix_brut": "Sale $239.00 reg. $299.00"
+ },
+ {
+  "rang": 70,
+  "produit": "Graziano Indoor/Outdoor Travertine Wall Sconce",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 71,
+  "produit": "Boum Raw Silk Drum Flush Mount Light 34\"",
+  "prix_usd": 699.0,
+  "prix_brut": "$699.00"
+ },
+ {
+  "rang": 72,
+  "produit": "Moon Globe Pendant Light with Brass Chain 14\"",
+  "prix_usd": 399.0,
+  "prix_brut": "Sale $399.00 reg. $499.00"
+ },
+ {
+  "rang": 73,
+  "produit": "Turno Cast Glass Wall Sconce/Flush Mount",
+  "prix_usd": 349.0,
+  "prix_brut": "$349.00"
+ },
+ {
+  "rang": 74,
+  "produit": "Ariel Fluted White Marble Wall Sconce",
+  "prix_usd": 299.0,
+  "prix_brut": "Sale $299.00 reg. $399.00"
+ },
+ {
+  "rang": 75,
+  "produit": "Natalia Onyx Stone Wall Sconce 21.5\"",
+  "prix_usd": 399.0,
+  "prix_brut": "$399.00"
+ },
+ {
+  "rang": 76,
+  "produit": "Archive Aged Brass 19.75\" Wall Mount Picture Light",
+  "prix_usd": 239.0,
+  "prix_brut": "Sale $239.00 reg. $299.00"
+ },
+ {
+  "rang": 77,
+  "produit": "Iona Oval Ribbed Cast Glass Indoor/Outdoor Wall Sconce",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 78,
+  "produit": "Moon Globe Pendant Light with Black Chain 14\"",
+  "prix_usd": 299.0,
+  "prix_brut": "Sale $299.00 reg. $399.00"
+ },
+ {
+  "rang": 79,
+  "produit": "Forna White Enamel Wall Sconce",
+  "prix_usd": 159.0,
+  "prix_brut": "Sale $159.00 reg. $199.00"
+ },
+ {
+  "rang": 80,
+  "produit": "Ollina Indoor/Outdoor Alabaster Wall Sconce 6\"",
+  "prix_usd": 349.0,
+  "prix_brut": "$349.00"
+ },
+ {
+  "rang": 81,
+  "produit": "Tova Ribbed Glass Oblong Pendant Light 6\"",
+  "prix_usd": 349.0,
+  "prix_brut": "$349.00"
+ },
+ {
+  "rang": 82,
+  "produit": "Block Golden Calacatta Marble Table Lamp",
+  "prix_usd": 899.0,
+  "prix_brut": "$899.00"
+ },
+ {
+  "rang": 83,
+  "produit": "Natalia Onyx Table Lamp 18.5\"",
+  "prix_usd": 749.0,
+  "prix_brut": "Sale $749.00 reg. $999.00"
+ },
+ {
+  "rang": 84,
+  "produit": "Venus Black Arc Floor Lamp with Marble Base",
+  "prix_usd": 1299.0,
+  "prix_brut": "$1,299.00"
+ },
+ {
+  "rang": 85,
+  "produit": "Archive Blackened Brass 19.75\" Wall Mount Picture Light",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 86,
+  "produit": "Ollina Indoor/Outdoor Alabaster Wall Sconce 10\"",
+  "prix_usd": 359.0,
+  "prix_brut": "Sale $359.00 reg. $449.00"
+ },
+ {
+  "rang": 87,
+  "produit": "Natalia Onyx Stone Wall Sconce 13.5\"",
+  "prix_usd": 299.0,
+  "prix_brut": "$299.00"
+ },
+ {
+  "rang": 88,
+  "produit": "Archive Blackened Brass 12.25\" Wall Mount Picture Light",
+  "prix_usd": 199.0,
+  "prix_brut": "$199.00"
+ }
+]

@@ -1,0 +1,36 @@
+HTTP/2 200 
+access-control-allow-origin: *
+access-control-expose-headers: WWW-Authenticate,MCP-Protocol-Version,X-Request-Id,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,X-RateLimit-Plan,X-RateLimit-Window,X-Concurrency-Plan,X-Concurrency-Limit,X-Concurrency-Remaining,X-Concurrency-In-Flight,X-Concurrency-Class,X-Concurrency-Scope,X-Usage-Cost,X-Credits-Used,X-Credits-Remaining,X-Credits-Source,Retry-After
+alt-svc: h3=":443"; ma=2592000
+content-type: application/json; charset=utf-8
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+date: Tue, 27 Oct 2026 20:36:45 GMT
+etag: W/"2c9db-07kKwTkCbdIUMu1YHkc4+gSmWmw"
+origin-agent-cluster: ?1
+ratelimit-limit: 40
+ratelimit-remaining: 39
+ratelimit-reset: 1
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-concurrency-class: heavy
+x-concurrency-in-flight: 1
+x-concurrency-limit: 4
+x-concurrency-plan: business
+x-concurrency-remaining: 3
+x-concurrency-scope: workspace
+x-content-type-options: nosniff
+x-credits-remaining: 20822
+x-credits-source: recurring
+x-credits-used: 200
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-plan: business
+x-ratelimit-window: second
+x-request-id: b2002145-54ed-491e-a3b5-154e1515c984
+x-usage-cost: 200
+x-xss-protection: 0
+content-length: 182747
+

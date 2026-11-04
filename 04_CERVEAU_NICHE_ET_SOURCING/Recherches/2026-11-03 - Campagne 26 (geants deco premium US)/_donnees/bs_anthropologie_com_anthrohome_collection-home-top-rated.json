@@ -1,0 +1,32 @@
+[
+ {
+  "rang": 1,
+  "produit": "Icon Embellished Hand Blown Juice Glass",
+  "prix_usd": 16.0,
+  "prix_brut": "$16.00"
+ },
+ {
+  "rang": 2,
+  "produit": "Hale Canvas Nine-Drawer Dresser",
+  "prix_usd": 2498.0,
+  "prix_brut": "$2,498.00"
+ },
+ {
+  "rang": 3,
+  "produit": "Sophie Faux Fur Throw Blanket",
+  "prix_usd": 98.0,
+  "prix_brut": "$98.00 – $128.00"
+ },
+ {
+  "rang": 4,
+  "produit": "The Fern Marble Top Three-Drawer Storage Cabinet",
+  "prix_usd": 2698.0,
+  "prix_brut": "$2,698.00 – $2,998.00"
+ },
+ {
+  "rang": 5,
+  "produit": "Caramel",
+  "prix_usd": 1598.0,
+  "prix_brut": "$1,598.00"
+ }
+]

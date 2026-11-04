@@ -440,7 +440,7 @@ def test_fiches_peluches_23_copy_et_coefficient():
         assert len(f["benefices"]) == 3 and len(f["pourquoi"]["cartes"]) == 3 and max(map(len, f["benefices"])) <= 38, cle
         assert len(f["seo_titre"]) <= 60 and 120 <= len(f["seo_desc"]) <= 160, (cle, len(f["seo_titre"]), len(f["seo_desc"]))
         for k, prix in f["prix"].items():
-            assert float(prix) / (f["couts"][k] + 1.99) >= 2.5 and float(prix) >= 19.90, (cle, k, prix)
+            assert float(prix) / (f["couts"][k] + 1.99) >= 2.5 and float(prix) >= 29.90, (cle, k, prix)
     for fam, vals in fn.VALEURS_NOUV.items():
         for v in vals:
             f = fn.fc.fiche(fam, v, fn.FAMILLES_NOUV)
