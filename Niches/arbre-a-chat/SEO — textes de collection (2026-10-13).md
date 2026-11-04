@@ -21,11 +21,11 @@ Mots : 616 (balises exclues, ponctuation isolée non comptée).
 
 <!-- debut -->
 <h2>Comment choisir un arbre à chat ?</h2>
-<p>Partez du chat, pas de la photo. Combien sont-ils, quel âge ont-ils, grimpent-ils ou restent-ils au sol ? Viennent ensuite la place disponible et la hauteur sous plafond. Un <strong>arbre à chat</strong> se juge sur sa hauteur, sa stabilité, ses couchages et sa surface à griffer.</p>
+<p>Partez du chat, pas de la photo. Combien sont-ils, quel âge ont-ils, grimpent-ils ou restent-ils au sol ? Viennent ensuite la place disponible et la hauteur sous plafond. Un <strong>arbre à chat</strong> se juge sur sa hauteur, sa stabilité, ses couchages et sa surface à griffer. Pour la surface à griffer prise seule, voir nos <a href="/collections/griffoirs">griffoirs pour chat</a>.</p>
 <h3>La hauteur</h3>
-<p>Un chat d'appartement cherche un poste d'où il voit toute la pièce. Plus l'arbre monte, plus il a de chances de devenir ce poste, s'il ne bouge pas sous ses pattes. Notre gamme va du petit arbre compact de 71,8 cm à l'arbre de 184 cm avec hamac, et Le Massif se règle entre 144 et 180 cm. Si le sol manque, un arbre calé entre sol et plafond occupe une colonne au lieu d'un coin : voir nos <a href="/collections/arbre-a-chat-sol-plafond">arbres à chat sol-plafond</a>.</p>
+<p>Un <strong>arbre à chat</strong> haut donne au chat d'appartement le poste d'où il voit toute la pièce. Plus l'arbre monte, plus il a de chances de devenir ce poste, s'il ne bouge pas sous ses pattes. Notre gamme va du petit arbre compact de 71,8 cm à l'arbre de 184 cm avec hamac, et Le Massif se règle entre 144 et 180 cm. Si le sol manque, un arbre calé entre sol et plafond occupe une colonne au lieu d'un coin : voir nos <a href="/collections/arbre-a-chat-sol-plafond">arbres à chat sol-plafond</a>.</p>
 <h2>Un arbre à chat stable : le calcul à faire avant d'acheter</h2>
-<p>Divisez la hauteur par le plus petit côté de la base. Un arbre bascule dans le sens où sa base est la plus courte, c'est donc cette cote qui compte. Sous 3, posé contre un mur, il ne bouge pas. Au-dessus de 4, il lui faut une fixation murale.</p>
+<p><strong>Divisez la hauteur par le plus petit côté de la base.</strong> Un arbre bascule dans le sens où sa base est la plus courte, c'est donc cette cote qui compte. Sous 3, posé contre un mur, il ne bouge pas. <strong>Au-dessus de 4, il lui faut une fixation murale.</strong></p>
 <ul>
 <li>Petit arbre compact : 71,8 cm sur 27 cm de profondeur, rapport de 2,7.</li>
 <li>Arbre de 184 cm : 184 cm sur 43 cm, rapport de 4,3, à plaquer au mur et à sangler.</li>
@@ -34,7 +34,7 @@ Mots : 616 (balises exclues, ponctuation isolée non comptée).
 <p>La méthode complète, avec les gestes qui stabilisent un arbre déjà monté, se trouve dans notre guide <a href="/blogs/conseils/arbre-a-chat-solide">arbre à chat solide : les trois chiffres qui décident</a>.</p>
 <h2>Combien de chats, et de quel gabarit ?</h2>
 <h3>Deux chats</h3>
-<p>Deux chats se partagent mal une seule niche. Comptez une cachette par chat, à des hauteurs différentes, pour que chacun puisse se retirer sans croiser l'autre. L'arbre pour 2 chats et l'arbre de 184 cm portent chacun deux niches fermées.</p>
+<p>Deux chats se partagent mal une seule niche. <strong>Comptez une cachette par chat, à des hauteurs différentes</strong>, pour que chacun puisse se retirer sans croiser l'autre. L'arbre pour 2 chats et l'arbre de 184 cm portent chacun deux niches fermées.</p>
 <h3>Un chaton</h3>
 <p>Un chaton n'a pas besoin de deux mètres. Il lui faut un endroit fermé où il se sent à l'abri, et quelque chose à escalader qui reste en place. C'est le rôle de l'<a href="/products/arbre-a-chat-nid-ferme-entree-de-gamme">arbre à chat pour chaton à nid fermé</a>, en feutre épais et bois.</p>
 <h3>Un grand chat</h3>
@@ -66,14 +66,14 @@ Mots : 558 (balises exclues, ponctuation isolée non comptée).
 <li>Il griffe à plat : une planche posée ou une base large.</li>
 </ul>
 <h3>Sur pied, c'est la base qui décide</h3>
-<p>Un griffoir qui bouge quand le chat tire, il l'abandonne. La griffade est une traction vers le bas, et c'est la base qui retient l'objet. Le <a href="/products/griffoir-vertical-42-cm-base-stable">poteau griffoir de 42 cm à base ronde de 30 cm</a> se pose contre l'accoudoir. Le griffoir cactus monte à 83 cm sur une base de 40 cm de diamètre. Ses troncs de 83, 58 et 33 cm laissent un chat adulte s'étirer de tout son long, et le plus petit attire les chatons.</p>
+<p>Un griffoir qui bouge quand le chat tire, il l'abandonne. <strong>La griffade est une traction vers le bas</strong>, et c'est la base qui retient l'objet. Le <a href="/products/griffoir-vertical-42-cm-base-stable">poteau griffoir de 42 cm à base ronde de 30 cm</a> se pose contre l'accoudoir. Le griffoir cactus monte à 83 cm sur une base de 40 cm de diamètre. Ses troncs de 83, 58 et 33 cm laissent un chat adulte s'étirer de tout son long, et le plus petit attire les chatons.</p>
 <h2>Griffoir mural : épargner le mur et le canapé</h2>
-<p>Le griffoir mural se fixe à la hauteur où le chat s'étire. Il ne prend rien au sol et couvre la zone déjà abîmée, papier peint ou cloison. Nos formes feuille et souris se posent seules ou ensemble. La feuille se fixe avec les chevilles fournies, la souris se suspend par sa boucle à un crochet existant.</p>
+<p>Le <strong>griffoir mural</strong> se fixe à la hauteur où le chat s'étire. Il ne prend rien au sol et couvre la zone déjà abîmée, papier peint ou cloison. Nos formes feuille et souris se posent seules ou ensemble. Pour un trajet complet en hauteur, voir nos <a href="/collections/arbres-muraux">arbres à chat muraux</a>. La feuille se fixe avec les chevilles fournies, la souris se suspend par sa boucle à un crochet existant.</p>
 <p>Pour une zone plus large, les <a href="/products/planche-murale-sisal-lot-de-2">planches murales en sisal, par lot de 2</a> mesurent 60 × 30 cm chacune. L'une au-dessus de l'autre, elles couvrent 60 cm de hauteur. Côte à côte, elles protègent une bande le long du canapé.</p>
 <h2>Pourquoi un griffoir en sisal ?</h2>
-<p>Le sisal est une fibre dure, enroulée en corde serrée. La griffe y accroche, tire, et la couche usée de l'ongle se détache : c'est précisément ce que le chat cherche. Une moquette bouclée, elle, s'effiloche sous les griffes. Tous nos griffoirs ont une surface en sisal, naturel ou teinté selon le modèle.</p>
+<p>Un <strong>griffoir en sisal</strong> présente une fibre dure, enroulée en corde serrée. La griffe y accroche, tire, et la couche usée de l'ongle se détache : c'est précisément ce que le chat cherche. Une moquette bouclée, elle, s'effiloche sous les griffes. Tous nos griffoirs ont une surface en sisal, naturel ou teinté selon le modèle.</p>
 <h2>Où placer le griffoir ?</h2>
-<p>Contre la zone que le chat griffe déjà, à moins de vingt centimètres. Il garde son emplacement et ne change que de matière, ce qui lui demande très peu. Posé à l'autre bout de la pièce, le griffoir sera ignoré. Une fois l'habitude prise, vous pourrez le déplacer de quelques centimètres par semaine. Le calendrier des premières semaines est détaillé dans notre guide <a href="/blogs/conseils/chat-griffe-canape">pourquoi votre chat griffe le canapé, et quoi faire</a>.</p>
+<p>Contre la zone que le chat griffe déjà, <strong>à moins de vingt centimètres</strong>. Il garde son emplacement et ne change que de matière, ce qui lui demande très peu. Posé à l'autre bout de la pièce, le griffoir sera ignoré. Une fois l'habitude prise, vous pourrez le déplacer de quelques centimètres par semaine. Le calendrier des premières semaines est détaillé dans notre guide <a href="/blogs/conseils/chat-griffe-canape">pourquoi votre chat griffe le canapé, et quoi faire</a>.</p>
 <h2>Questions fréquentes</h2>
 <h3>Quel est le meilleur griffoir pour un chat ?</h3>
 <p>Celui qui reprend sa posture et son endroit. Un poteau parfait posé dans le couloir servira moins qu'une planche fixée là où il griffe.</p>
@@ -95,20 +95,20 @@ Mots : 553 (balises exclues, ponctuation isolée non comptée).
 <p>Un chat ne vit pas sur la surface au sol. Il vit sur des trajets et des hauteurs. Dans un petit appartement, l'<strong>arbre à chat mural</strong> lui donne les deux sans rien poser par terre : plateformes, poteau et hamac sont fixés au mur et reliés entre eux. Le sol reste à vous, et le chat gagne un poste d'où il surveille la pièce.</p>
 <p>Notre guide <a href="/blogs/conseils/combien-de-m2-pour-un-chat-en-appartement">combien de m² pour un chat en appartement</a> explique pourquoi le volume compte davantage que la surface.</p>
 <h2>Parcours mural chat : penser un trajet</h2>
-<p>Trois étagères vissées au hasard ne font pas un parcours. Un parcours mural qui sert s'enchaîne : le chat monte, traverse, se cache, puis redescend. Quatre points suffisent.</p>
+<p>Trois étagères vissées au hasard ne font pas un parcours. Un <strong>parcours mural</strong> qui sert s'enchaîne : le chat monte, traverse, se cache, puis redescend. Quatre points suffisent.</p>
 <ul>
 <li>Une marche à hauteur d'épaule, pour quitter le sol.</li>
 <li>Une passerelle plus haut, pour le trajet.</li>
 <li>Un couchage près de la fenêtre, pour la journée.</li>
 <li>Un retour vers un meuble existant, pour la descente.</li>
 </ul>
-<p>La descente est celle qu'on oublie. Sans point intermédiaire, le chat saute, et un saut répété sur du carrelage n'a rien de souhaitable.</p>
+<p><strong>La descente est celle qu'on oublie.</strong> Sans point intermédiaire, le chat saute, et un saut répété sur du carrelage n'a rien de souhaitable.</p>
 <p>Le <a href="/products/parcours-mural-5-elements">parcours mural en pin massif à 5 éléments</a> réunit une maisonnette fermée, un poteau de sisal, une échelle et des étagères, en pin massif selon le fabricant. Le parcours à 3 éléments relie deux murs par un pont suspendu, avec une échelle, une cachette et un lit mural.</p>
 <h2>Étagère murale chat : composer selon votre mur</h2>
-<p>L'<a href="/products/ensemble-mural-chat-5-pieces-bois-clair">ensemble mural pour chat en 5 pièces</a> se pose dans l'ordre que vous voulez. Il comprend une plateforme de 84 × 30 cm, un perchoir de 42 × 30 cm, un poteau de sisal de 64 cm avec sa corde d'escalade, un escalier à deux marches et un tapis à griffer. Le fabricant annonce une charge de 18 kg. Deux coloris : bois clair, ou brun foncé et noir.</p>
+<p>L'<a href="/products/ensemble-mural-chat-5-pieces-bois-clair">ensemble mural pour chat en 5 pièces</a> se pose dans l'ordre que vous voulez. Chaque pièce sert d'<strong>étagère murale pour chat</strong> prise seule. Il comprend une plateforme de 84 × 30 cm, un perchoir de 42 × 30 cm, un poteau de sisal de 64 cm avec sa corde d'escalade, un escalier à deux marches et un tapis à griffer. Le fabricant annonce une charge de 18 kg. Deux coloris : bois clair, ou brun foncé et noir.</p>
 <p>Le <a href="/products/hamac-mural">hamac mural pour chat</a> termine le trajet. Toile de coton matelassée sur traverse en pin massif, 53 × 37 cm de couchage, à visser à hauteur de fenêtre si vous le pouvez.</p>
 <h2>Fixer un arbre à chat au mur : cloison ou mur plein</h2>
-<p>Au mur, la charge ne repose plus sur une base mais sur les fixations. C'est donc votre mur qui décide. Dans le plein, béton ou brique, prenez des chevilles adaptées au plein. Sur une plaque de plâtre, il faut des chevilles faites pour la cloison sèche, et l'ensemble 5 pièces est livré avec. La perceuse, elle, n'est pas fournie. Un chat qui saute applique bien plus que son poids : tirez sur chaque élément à la main avant de le laisser monter.</p>
+<p>Au mur, la charge ne repose plus sur une base mais sur les fixations. <strong>C'est donc votre mur qui décide.</strong> Dans le plein, béton ou brique, prenez des chevilles adaptées au plein. Sur une plaque de plâtre, il faut des chevilles faites pour la cloison sèche, et l'ensemble 5 pièces est livré avec. La perceuse, elle, n'est pas fournie. Un chat qui saute applique bien plus que son poids : tirez sur chaque élément à la main avant de le laisser monter. Si percer est exclu, les <a href="/collections/arbre-a-chat-sol-plafond">arbres à chat sol-plafond</a> tiennent par simple appui.</p>
 <h2>Questions fréquentes</h2>
 <h3>Comment fixer un arbre à chat au mur ?</h3>
 <p>Avec des vis et des chevilles adaptées à votre paroi. Posez un élément, éprouvez-le à la main, puis passez au suivant.</p>
@@ -127,7 +127,7 @@ Mots : 525 (balises exclues, ponctuation isolée non comptée).
 
 <!-- debut -->
 <h2>Pourquoi remplacer une pièce plutôt que l'arbre ?</h2>
-<p>Sur un arbre à chat, la structure dure. Ce qui s'use, c'est la corde des poteaux, parce que c'est elle qui prend les griffes. Quand elle est creusée, le chat cherche une autre surface, souvent le canapé. Changer le poteau remet l'arbre en service et garde tout le reste : plateformes, niche, base. Une <strong>pièce détachée pour arbre à chat</strong>, c'est un meuble qu'on ne jette pas pour une corde mangée.</p>
+<p>Sur un arbre à chat, la structure dure. Ce qui s'use, c'est la corde des poteaux, parce que c'est elle qui prend les griffes. Quand elle est creusée, le chat cherche une autre surface, souvent le canapé. Changer le poteau remet l'arbre en service et garde tout le reste : plateformes, niche, base. Une <strong>pièce détachée pour arbre à chat</strong>, c'est un meuble qu'on ne jette pas pour une corde mangée. Si c'est la structure qui a lâché, nos <a href="/collections/arbres-a-chat">arbres à chat</a> repartent de zéro.</p>
 <h2>Poteaux de rechange en sisal et en jute</h2>
 <p>Quatre versions, mêmes cotes.</p>
 <ul>
@@ -136,9 +136,9 @@ Mots : 525 (balises exclues, ponctuation isolée non comptée).
 <li>Sisal vert, qui marque la zone à griffer.</li>
 <li>Jute, une autre fibre, au toron plus gros et plus souple.</li>
 </ul>
-<p>Le <a href="/products/poteau-sisal-de-rechange">poteau de rechange en sisal</a> comme le <a href="/products/poteau-jute-de-rechange">poteau de rechange en jute</a> font 6,5 cm de diamètre, en 10, 20, 30, 40 ou 50 cm de long. Chaque extrémité porte un insert fileté M8. La visserie est fournie : une vis M8 de 3,5 cm et une tige double filetage de 7 cm. Ils se vendent à l'unité, par 2 ou par 4.</p>
+<p>Le <a href="/products/poteau-sisal-de-rechange">poteau de rechange en sisal</a> comme le <a href="/products/poteau-jute-de-rechange">poteau de rechange en jute</a> font <strong>6,5 cm de diamètre</strong>, en 10, 20, 30, 40 ou 50 cm de long. Chaque extrémité porte un insert fileté M8. La visserie est fournie : une vis M8 de 3,5 cm et une tige double filetage de 7 cm. Ils se vendent à l'unité, par 2 ou par 4.</p>
 <h2>Comment changer un poteau d'arbre à chat ?</h2>
-<p>Le remplacement tient en deux vis. Retirez d'abord le coussin ou l'objet posé sur le plateau du dessus.</p>
+<p><strong>Le remplacement tient en deux vis.</strong> Retirez d'abord le coussin ou l'objet posé sur le plateau du dessus.</p>
 <ul>
 <li>Dévissez le plateau qui repose sur le poteau usé.</li>
 <li>Dévissez le poteau de sa base.</li>
@@ -147,7 +147,7 @@ Mots : 525 (balises exclues, ponctuation isolée non comptée).
 <li>Secouez l'arbre à la main avant de le rendre au chat.</li>
 </ul>
 <h3>Vérifier la compatibilité avant de commander</h3>
-<p>Ces poteaux sont conçus pour <a href="/products/le-massif">Le Massif</a>. Sur un autre arbre, prenez trois mesures sur le poteau que vous retirez.</p>
+<p>Ces poteaux sont conçus pour <a href="/products/le-massif">Le Massif</a>. Une <strong>pièce détachée pour arbre à chat</strong> ne vaut que si elle s'ajuste : sur un autre arbre, <strong>prenez trois mesures sur le poteau que vous retirez</strong>.</p>
 <ul>
 <li>La longueur, d'un plateau à l'autre.</li>
 <li>Le diamètre, corde comprise.</li>
@@ -176,24 +176,24 @@ Mots : 572 (balises exclues, ponctuation isolée non comptée).
 <h2>Comment tient un arbre à chat sol-plafond ?</h2>
 <p>Un <strong>arbre à chat sol-plafond</strong> est une colonne réglable qui se serre entre le parquet et le plafond. Elle tient par appui, sans une vis dans le mur. Le chat monte jusqu'en haut de la pièce, et l'arbre n'occupe au sol que sa base : 40 × 44 cm sur nos modèles de 252 cm, 48 × 40 cm sur celui de 256 cm. C'est la réponse des appartements où le sol est déjà pris, et des locataires qui ne veulent pas percer.</p>
 <h2>Mesurer sa hauteur sous plafond avant de choisir</h2>
-<p>C'est la cote qui décide de tout. Mesurez du sol au plafond à l'endroit exact où l'arbre ira, et non au milieu de la pièce : une poutre, une corniche ou un plafond en pente changent la mesure. Comparez ensuite avec la plage de réglage.</p>
+<p>C'est la cote qui décide de tout. <strong>Mesurez du sol au plafond à l'endroit exact où l'arbre ira</strong>, et non au milieu de la pièce : une poutre, une corniche ou un plafond en pente changent la mesure. Comparez ensuite avec la plage de réglage.</p>
 <ul>
 <li>Arbres sol-plafond 252 cm, brun ou vert : de 230 à 252 cm, ou de 190 à 210 cm en montage court.</li>
 <li><a href="/products/arbre-a-chat-sol-plafond-256-cm-beige">Arbre à chat sol-plafond 256 cm, beige et hamac</a> : de 237 à 256 cm.</li>
 <li><a href="/products/arbre-a-chat-du-sol-au-plafond-5-niveaux">Arbre à chat du sol au plafond à 5 niveaux</a> : hauteur réglable selon votre plafond.</li>
 </ul>
-<p>Votre cote doit tomber dans une plage. Un plafond à 220 cm, par exemple, ne correspond à aucune des deux plages du modèle 252 cm.</p>
+<p><strong>Votre cote doit tomber dans une plage.</strong> Un plafond à 220 cm, par exemple, ne correspond à aucune des deux plages du modèle 252 cm.</p>
 <h2>Fixation et stabilité</h2>
 <p>La colonne se serre entre le sol et le plafond. C'est cet appui, en haut et en bas, qui la maintient. Trois conditions comptent.</p>
 <ul>
-<li>Un plafond plein et plat, jamais une dalle de faux plafond.</li>
+<li>Un plafond plein et plat, <strong>jamais une dalle de faux plafond</strong>.</li>
 <li>Un serrage vérifié à la main de temps en temps.</li>
 <li>La charge annoncée : 20,5 kg de charge statique totale selon le fabricant des modèles 252 et 256 cm.</li>
 </ul>
 <p>Démonté, l'arbre se remonte ailleurs. Après un déménagement ou sous un autre plafond, il suffit de régler la hauteur de nouveau.</p>
 <p>Chaque modèle porte du sisal sur ses poteaux et au moins un hamac en hauteur. Les deux 252 cm ont deux hamacs et une niche fermée. Le 256 cm en a trois, avec une niche et un tunnel. Le modèle à 5 niveaux étage ses plateaux jusqu'à un hamac sous le plafond.</p>
 <h2>Sol-plafond, arbre classique ou mural ?</h2>
-<p>L'arbre classique doit sa stabilité à sa base et se cale contre un mur. Le parcours mural libère tout le sol, mais il faut percer. Le sol-plafond se place entre les deux : la hauteur de la pièce, une base réduite, et pas de trou. Si votre plafond sort des plages de réglage, les <a href="/collections/arbres-muraux">arbres à chat muraux</a> prennent le relais. Le cas du locataire qui ne peut pas percer est traité dans notre guide <a href="/blogs/conseils/combien-de-m2-pour-un-chat-en-appartement">combien de m² pour un chat en appartement</a>.</p>
+<p>L'arbre classique doit sa stabilité à sa base et se cale contre un mur. Le parcours mural libère tout le sol, mais il faut percer. L'<strong>arbre à chat au plafond</strong> se place entre les deux : la hauteur de la pièce, une base réduite, et pas de trou. Si votre plafond sort des plages de réglage, les <a href="/collections/arbres-muraux">arbres à chat muraux</a> prennent le relais. Le cas du locataire qui ne peut pas percer est traité dans notre guide <a href="/blogs/conseils/combien-de-m2-pour-un-chat-en-appartement">combien de m² pour un chat en appartement</a>.</p>
 <h2>Questions fréquentes</h2>
 <h3>Comment fixer un arbre à chat au plafond ?</h3>
 <p>Il ne se fixe pas, il se serre. La colonne se règle jusqu'au plafond et y prend appui, sans vis ni cheville.</p>

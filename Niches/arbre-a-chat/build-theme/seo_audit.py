@@ -161,6 +161,20 @@ def check_hn_motscles(pages, fails):
             fails.append(f"MOTCLE {chemin} : aucun des {len(p['h2_textes'])} H2 ne porte de requete")
 
 
+def check_page_servie(pages, fails):
+    """Refuse de juger une page qu'on n'a pas lue : 429, 404, ou title vide.
+
+    Sous throttle, `get()` rend ("", code) et tous les compteurs tombent a zero ;
+    les autres controles sautent alors la page au lieu de la signaler.
+    """
+    for p in pages:
+        chemin = p["url"].replace(BASE, "") or "/"
+        if p["status"] != 200:
+            fails.append(f"SERVIE {chemin} : HTTP {p['status']}, page non lue, aucun verdict possible")
+        elif not p["title"]:
+            fails.append(f"SERVIE {chemin} : title vide, page probablement servie vide")
+
+
 def check_h1(pages, fails):
     for p in pages:
         if p["h1"] != 1:
@@ -310,6 +324,7 @@ def main():
               f"{len(p['liens_produit']):>5}")
 
     fails = []
+    check_page_servie(pages, fails)
     todo = list(CHECKS) if a.check == "all" else ([a.check] if a.check != "maillage" else [])
     for name in todo:
         if name == "profondeur" and a.url:
