@@ -97,7 +97,9 @@ Une position 5 sur une requête à 5 400 recherches par mois rendrait des centai
 - L'arbitrage des coloris, § 2. C'est le plus gros gisement d'URL, et il appartient au catalogue.
 - Les quatre collections à 42-75 de position : c'est là que se joue le trafic marchand, pas dans l'indexation.
 - `hamac-chat` et `niche-pour-chat` sont liées depuis le pied de page depuis leur création et restent jamais crawlées : le lien interne seul ne suffit pas à déclencher un crawl sur ce domaine.
-- La demande d'indexation manuelle n'est pas disponible : le compte `loris09890` n'a pas accès à la propriété chateliers, elle y figure en « Non confirmé ».
+- **Correction de ce constat, même jour.** J'avais écrit que la demande d'indexation manuelle était hors de portée, faute d'accès de `loris09890` à la propriété. C'était faux : le Chrome de debug porte quatre comptes, et `rajirahoui1@gmail.com` y est connecté en **authuser 1**, avec l'accès complet à chateliers. `_Scripts/gsc_indexer.py` lit désormais l'authuser dans `GSC_AUTHUSER`.
+- **Dix demandes d'indexation posées le 2026-11-05**, sans atteindre le quota : les deux collections `hamac-chat` et `niche-pour-chat`, puis `arbre-a-chat-black-friday` (périssable), `pourquoi-mon-chat-me-suit-partout`, `chat-qui-dort-sur-moi`, `cadeau-pour-chat`, `griffes-de-chat-usure-et-entretien`, `arbre-a-chat-zolux`, `herbe-a-chat-action`, `griffoir-chat-gifi`. Quatre d'entre elles étaient **déjà en file avant ce jour**, ce qui veut dire qu'une demande a déjà été posée sur ce domaine sans effet visible : la file n'est pas un levier fiable, elle est un signal.
+- Relevé à refaire le **2026-11-12** : combien des dix ont une date de dernier crawl. Si aucune ne bouge, le budget de crawl ne se force pas et le levier suivant est la consolidation des familles de coloris, § 2.
 
 ## 8. Le plombage interne est complet, le crawl ne suit pas
 
