@@ -87,10 +87,11 @@ class WS:
                 morceaux, op_message = [], None
 
 class Chrome:
-    def __init__(self, port=9333, profile="/tmp/cdp-profile"):
+    def __init__(self, port=9333, profile="/tmp/cdp-profile", visible=False):
+        # visible=True : AliExpress sert un captcha au headless, pas au Chrome affiche.
         self.port = port
         self.proc = subprocess.Popen(
-            [CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+            [CHROME, *([] if visible else ["--headless=new"]), "--disable-gpu", "--hide-scrollbars",
              f"--remote-debugging-port={port}", f"--user-data-dir={profile}",
              "--no-first-run", "--window-size=390,900", "about:blank"],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

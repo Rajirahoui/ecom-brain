@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-05 10:32",
+ "soft_ban": false,
+ "pause_s": 25,
+ "lots": [
+  {
+   "captcha": false,
+   "titre_page": "phone case - Achat en ligne | Aliexpress",
+   "n_cartes": 3,
+   "articles": [
+    {
+     "id": "1005007823486360",
+     "titre": "Coque transparente en silicone TPU souple pour iPhone, coque arrière transparente, luxe, iPhone 16, 15, 11, 12, 13, 14 Pro Max, Poly XS Max, 8 Plus",
+     "prix": "0,89",
+     "ventes": " 50 000 ",
+     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sba03fd9e2b8d40aea726e1a6bdd0f922i.jpg_480x480q75.jpg_.avif"
+    },
+    {
+     "id": "1005002749971682",
+     "titre": "phone case louis vuitton",
+     "prix": null,
+     "ventes": null,
+     "image": null
+    },
+    {
+     "id": "1005004887813957",
+     "titre": "ifruit phone case",
+     "prix": null,
+     "ventes": null,
+     "image": null
+    }
+   ],
+   "requete": "phone case"
+  }
+ ]
+}
