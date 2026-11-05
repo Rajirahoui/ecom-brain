@@ -98,3 +98,35 @@ Une position 5 sur une requête à 5 400 recherches par mois rendrait des centai
 - Les quatre collections à 42-75 de position : c'est là que se joue le trafic marchand, pas dans l'indexation.
 - `hamac-chat` et `niche-pour-chat` sont liées depuis le pied de page depuis leur création et restent jamais crawlées : le lien interne seul ne suffit pas à déclencher un crawl sur ce domaine.
 - La demande d'indexation manuelle n'est pas disponible : le compte `loris09890` n'a pas accès à la propriété chateliers, elle y figure en « Non confirmé ».
+
+## 8. Le plombage interne est complet, le crawl ne suit pas
+
+Vérifié le 2026-11-05, page servie :
+
+- Le **plan du site HTML** liste **45 articles, 38 fiches et 8 collections**. Il est indexé et crawlé le 30/10. Toute URL du store est donc à deux clics d'une page que Google visite.
+- Les **8 collections** sont liées depuis le pied de page, sur toutes les pages, depuis la correction du jour.
+- L'index du blog montre 12 articles par page et pagine. **8 des 10 articles jamais crawlés sont pourtant en page 1 de cet index**, lui-même crawlé le 28/10.
+
+| Article jamais crawlé | Publié | Âge |
+|---|---|---|
+| `griffes-de-chat-usure-et-entretien` | 07/09 | 59 j |
+| `arbre-a-chat-temu` | 20/09 | 46 j |
+| `pourquoi-mon-chat-me-suit-partout` | 08/10 | 28 j |
+| `chat-qui-dort-sur-moi` | 09/10 | 26 j |
+| `arbre-a-chat-black-friday` | 10/10 | 26 j |
+| `cadeau-pour-chat` | 11/10 | 24 j |
+| `griffoir-chat-gifi` | 12/10 | 24 j |
+| `herbe-a-chat-action` | 14/10 | 21 j |
+| `arbre-a-chat-zolux` | 15/10 | 20 j |
+| `jouet-chat-action` | 16/10 | 19 j |
+
+Pendant ce temps, `arbre-a-chat-botanic` et `arbre-a-chat-petrebels` ont été crawlés le 03/11, `action`, `ikea` et `shein` le 04/11. Google visite donc le domaine tous les jours, et choisit. Ce n'est pas un défaut de maillage : c'est un budget de crawl qui se concentre sur ce qu'il connaît déjà.
+
+**Conséquence pour la file éditoriale** : 26 articles sont programmés à partir du 06/11, un par jour, tous sur le comportement du chat (`pourquoi mon chat me lèche`, `me mord`, `miaule tout le temps`...). C'est un bien meilleur terrain que les requêtes d'enseigne, qui amènent des gens qui cherchent Gifi. Mais si le rythme de crawl ne change pas, la file s'allongera plus vite qu'elle ne se fait visiter. Le relevé à refaire vers le 2026-11-20 doit mesurer **combien des 26 ont été crawlés**, pas combien ont été publiés.
+
+## 9. Ce qui n'est pas en cause, vérifié ce jour
+
+- Le title de l'accueil porte bien le mot-clé de tête : « Arbre à chat en bois et sisal pour le salon | Chateliers », 55 caractères. La note du § 7 de la carte, qui le dit à « Chateliers », est périmée.
+- La description de collection n'est plus rendue deux fois. Il reste deux titres de niveau 1 dans le DOM, un `<h1>` et un `div role="heading" aria-level="1"`, de texte identique : mineur, laissé en l'état.
+- `frontpage`, `blogs/actualites` et `informations-legales` sont en `noindex, follow` par `snippets/ch-schema.liquid`. Ce ne sont pas des défauts.
+- Les 26 articles comptés « non publiés » par l'audit d'indexabilité sont **programmés**, pas en brouillon.
