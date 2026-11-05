@@ -10,6 +10,7 @@ premier « Quota dépassé ». Lancer toutes les URL dans UN appel, sinon l'arr�
   python3 _Scripts/gsc_indexer.py https://calinuage.com/products/a https://calinuage.com/products/b
 """
 import json
+import os
 import sys
 import time
 import urllib.parse
@@ -19,9 +20,10 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 from cdp_headless import WS
 # la propriete se deduit du domaine des URL passees : une seule boutique par appel
 _hote = urllib.parse.urlsplit(sys.argv[1]).hostname if len(sys.argv) > 1 else "calinuage.com"
-url = ("https://search.google.com/u/2/search-console?resource_id="
+_user = os.environ.get("GSC_AUTHUSER", "2")
+url = ("https://search.google.com/u/" + _user + "/search-console?resource_id="
        + urllib.parse.quote("sc-domain:" + _hote, safe="") + "&hl=fr")
-print("propriete :", _hote)
+print("propriete :", _hote, "| authuser", _user)
 t=json.load(urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:9222/json/new?"+urllib.parse.quote(url,safe=""),method="PUT")))
 ws=WS(t["webSocketDebuggerUrl"]); i=[0]
 def cmd(m, **p):
@@ -44,7 +46,7 @@ for u in sys.argv[1:]:
     for _ in range(20):
         time.sleep(4)
         txt=ev("document.body.innerText") or ""
-        if "DEMANDER UNE INDEXATION" in txt.upper(): etat="inspectee"; break
+        if "DEMANDER UNE INDEXATION" in txt.upper() or "REDEMANDER" in txt.upper(): etat="inspectee"; break
     if not etat:
         txt=ev("document.body.innerText") or ""; k=txt.find("Inspection de l'URL", 200)
         print(u.rsplit('/',1)[1], "| inspection pas affichee |", ev("location.href")); print(txt[txt.find("Conditions d'utilisation"):][:1500]); continue
