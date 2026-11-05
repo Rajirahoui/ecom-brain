@@ -2,15 +2,26 @@
 """Demande l'indexation d'URL dans la Search Console via le Chrome debug (port 9222), compte authuser=2.
 
 Le compte loris09890 (authuser=2 dans ~/.chrome-debug-claude) est le seul à voir sc-domain:calinuage.com.
+La propriété visée est déduite du domaine de la première URL passée, une seule boutique par appel.
 Passe par le champ « Inspecter n'importe quelle URL » (l'URL inspect?id= directe rend une 404), bouton
 « DEMANDER UNE INDEXATION ». Quota Google : environ 10 demandes par jour et par propriété ; s'arrête au
 premier « Quota dépassé ». Lancer toutes les URL dans UN appel, sinon l'arrêt au quota ne joue pas.
 
   python3 _Scripts/gsc_indexer.py https://calinuage.com/products/a https://calinuage.com/products/b
 """
+import json
+import sys
+import time
+import urllib.parse
+import urllib.request
+
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 from cdp_headless import WS
-url="https://search.google.com/u/2/search-console?resource_id=sc-domain%3Acalinuage.com&hl=fr"
+# la propriete se deduit du domaine des URL passees : une seule boutique par appel
+_hote = urllib.parse.urlsplit(sys.argv[1]).hostname if len(sys.argv) > 1 else "calinuage.com"
+url = ("https://search.google.com/u/2/search-console?resource_id="
+       + urllib.parse.quote("sc-domain:" + _hote, safe="") + "&hl=fr")
+print("propriete :", _hote)
 t=json.load(urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:9222/json/new?"+urllib.parse.quote(url,safe=""),method="PUT")))
 ws=WS(t["webSocketDebuggerUrl"]); i=[0]
 def cmd(m, **p):
