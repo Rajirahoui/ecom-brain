@@ -18,13 +18,10 @@ Code retour non nul au premier controle KO.
 """
 import argparse
 import html as htmlmod
-import http.cookiejar
 import json
 import re
 import sys
 import time
-import urllib.error
-import urllib.request
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/122 Safari/537.36")
@@ -88,14 +85,16 @@ def _ok(nom, cond, detail=""):
 def controles_collection(page, nb_produits):
     main = _main(page)
     r = []
-    mob = re.search(r'class="[^"]*\bch-mob\b', page) is not None
+    mob = re.search(r'class="[^"]*\bch-mob\b', main) is not None
     nb_h1 = len(re.findall(r"<h1\b", page))
     r.append(_ok("grille unique", not mob and nb_h1 == 1, "ch-mob présent" if mob else "%d h1" % nb_h1))
 
+    # une carte porte jusqu'a trois liens vers sa fiche : visuel, titre, et le badge
+    # d'offre ou les etoiles (ch-badge-offre / ch-etoiles) ; la grille doublee en portait six
     liens = re.findall(r'href="(?:/collections/[^"/]+)?/products/([^"#?]+)', main)
     uniques = set(liens)
     r.append(_ok("liens produit = produits + navigation",
-                 len(uniques) == nb_produits and len(liens) <= 2 * len(uniques),
+                 len(uniques) == nb_produits and len(liens) <= 3 * len(uniques),
                  "%d uniques pour %d produits, %d liens" % (len(uniques), nb_produits, len(liens))))
 
     intro = _texte(_bloc(page, "ch-coll-desc"))
@@ -147,25 +146,29 @@ def controles_accueil(page):
 
 # ---------------------------------------------------------------- reseau
 
+def _curl(url, jar):
+    """GET par curl : la protection anti-bot de Shopify rend 429 a l'empreinte TLS de
+    urllib alors que curl obtient 200 sur la meme URL, meme UA, meme IP (2026-11-08)."""
+    import subprocess
+    for essai in (1, 2):
+        r = subprocess.run(["curl", "-s", "-L", "-A", UA, "-H", "Accept: text/html", "-b", jar, "-c", jar,
+                            "-o", jar + ".body", "-w", "%{http_code}", url], capture_output=True, text=True)
+        code = r.stdout.strip()
+        if code == "429" and essai == 1:
+            time.sleep(20)
+            continue
+        if code != "200":
+            raise SystemExit("HTTP %s sur %s" % (code, url))
+        with open(jar + ".body", encoding="utf-8", errors="ignore") as fd:
+            return fd.read()
+
+
 def lire(url, theme_id=None):
-    jar = http.cookiejar.CookieJar()
-    ouvreur = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
-    ouvreur.addheaders = [("User-Agent", UA), ("Accept", "text/html")]
-
-    def get(u):
-        for essai in (1, 2):
-            try:
-                with ouvreur.open(u, timeout=40) as rep:
-                    return rep.read().decode("utf-8", "ignore")
-            except urllib.error.HTTPError as e:
-                if e.code == 429 and essai == 1:
-                    time.sleep(20)
-                    continue
-                raise SystemExit("HTTP %d sur %s" % (e.code, u))
-
+    import tempfile
+    jar = tempfile.mktemp(prefix="ch-cookies-")
     if theme_id:
-        get("%s/?preview_theme_id=%s" % (SITE, theme_id))
-    page = get(url)
+        _curl("%s/?preview_theme_id=%s" % (SITE, theme_id), jar)
+    page = _curl(url, jar)
     if theme_id:
         m = re.search(r'Shopify\.theme\s*=\s*\{[^}]*"id":(\d+)', page)
         servi = m.group(1) if m else "inconnu"

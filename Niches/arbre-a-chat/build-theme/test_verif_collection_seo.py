@@ -39,6 +39,12 @@ def test_article_ancre_exacte():
     assert r["vignettes avec alt"] is False
 
 
+def test_grille_unique_ignore_le_header_et_le_footer():
+    # le header et le footer du thème portent leurs propres .ch-desk/.ch-mob : seul le <main> compte
+    html = FIX_CIBLE.replace("<main>", '<header><div class="ch-mob">menu</div></header><main>').replace("</main>", '</main><footer><div class="ch-mob">pied</div></footer>')
+    assert _d(controles_collection(html, 17))["grille unique"] is True
+
+
 def test_accueil_ancres_vides():
     html = '<html><head><title>Arbre à chat en bois | Chateliers</title></head><body><a href="/collections/arbres-a-chat" aria-label="Arbres à chat"></a></body></html>'
     r = _d(controles_accueil(html))

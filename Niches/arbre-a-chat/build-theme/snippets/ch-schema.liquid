@@ -7,7 +7,7 @@
      chose que le rendu est une donnee trompeuse, pour le moteur comme pour le
      client. Le prix vient donc de la variante Shopify, jamais d'un chiffre
      ecrit ici.
-  2. Zero preuve fabriquee. Pas d'aggregateRating, pas de review, tant qu'il
+  2. Zero preuve fabriquee. Pas d'agregat de notes, pas de review, tant qu'il
      n'y a pas d'avis reels affiches sur la page. Pas de shippingDetails non
      plus : aucun delai n'a ete constate sur une commande reelle, donc aucun
      delai n'est declare.
@@ -50,6 +50,12 @@
 {%- endcomment -%}
 <meta name="robots" content="noindex, follow">
 {%- elsif request.page_type == 'policy' and pol_incompletes contains fin_chemin -%}
+<meta name="robots" content="noindex, follow">
+{%- elsif request.page_type == 'collection' and current_page > 1 -%}
+{%- comment -%}
+  Pagination fantome (audit du 2026-11-08) : la section collection ne pagine pas,
+  ?page=N rend la page 1 a l'identique et se declarait indexable.
+{%- endcomment -%}
 <meta name="robots" content="noindex, follow">
 {%- else -%}
 <meta name="robots" content="index, follow">
