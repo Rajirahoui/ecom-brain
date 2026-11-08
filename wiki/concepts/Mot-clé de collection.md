@@ -1,15 +1,16 @@
 ---
 type: concept
 title: Mot-clé de collection
-aliases: [Mot-clé de catégorie, Collection, Page de collection, Mot-clé moyenne traîne]
+aliases: [Mot-clé de catégorie, Collection, Page de collection, Mot-clé moyenne traîne, Page business]
 topics: [[[Acquisition payante]]]
 cerveaux: [INTENTION, TECHNIQUE, NICHE]
 knowledge_domain: ecommerce
 relations:
   - {type: dépend_de, target: "[[Longue traîne]]"}
   - {type: permet, target: "[[Méga menu]]"}
+  - {type: utilise, target: "[[Maillage interne]]"}
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-11-08
 tags: [seo, mots-cles, architecture, collection]
 ---
 
@@ -28,6 +29,7 @@ Son importance dépasse le SEO : **la disponibilité de mots-clés de collection
 - **Le mot-clé principal ne peut pas devenir une collection.** Il sert de nom de domaine et sature déjà la page d'accueil ; en faire aussi une collection produit une [[Cannibalisation]].
 - **Le retrait des marques coûte cher.** En excluant les noms de marque et les termes parasites, on perd facilement 30 % du volume total annoncé par l'outil.
 - **La collection est un objectif de moyen terme.** Les ventes du début viennent des fiches produits ; la position 1 sur une collection à fort volume se joue à huit mois-un an.
+- Les pages business (collections, fiches, pages de service) « doivent être optimisées au même titre que tes articles. Et pourtant 90 % des gens les laissent avec un contenu vide ou générique ». « Une page qui essaie de tout couvrir ne se positionne sur rien. Une page par sujet. Toujours. » `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 3.5)
 
 ## Méthodes
 
@@ -36,6 +38,7 @@ Son importance dépasse le SEO : **la disponibilité de mots-clés de collection
 3. Retenir en collection les mots-clés de deux à trois mots au-dessus de 1 000 de volume.
 4. Vérifier qu'ils s'organisent en collections mères et filles — voir [[Méga menu]].
 5. Fixer une seule source de volumes pour tout le tri, sans mélanger les outils.
+- Checklist page business : H1 avec le mot-clé exact tapé par les clients · description qui couvre le [[Champ lexical]] du sujet · liens internes depuis les articles de blog · FAQ en bas de page pour les objections · réassurance (avis, garanties). `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 3.5) Complète La Meute 9.8 (texte avant la grille via métachamp).
 
 ## Chiffres
 
@@ -53,9 +56,13 @@ Son importance dépasse le SEO : **la disponibilité de mots-clés de collection
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-12-12-confirmer-notre-niche]] @00:04:28 — pourquoi le mot-clé principal ne peut pas être une collection.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:21:26 — la règle des trois mots maximum.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:14:34 — la collection comme objectif de moyen terme.
+- [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks (2026)]] § Étape 3.5 — les pages business optimisées comme des articles.
 
 ## Concepts liés
 
 - [[Longue traîne]] — relation déclarée `dépend_de` : la collection est l'étage moyen de la même taxonomie.
 - [[Méga menu]] — relation déclarée `permet` : les collections disponibles déterminent la navigation constructible.
 - [[Cannibalisation]] — voisinage : le risque quand deux collections visent des mots-clés trop proches.
+- [[Maillage interne]] — la collection reçoit les liens des articles (`utilise`).
+- [[Champ lexical]] — la description de collection le déploie.
+

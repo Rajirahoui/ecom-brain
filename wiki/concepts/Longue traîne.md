@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Volume de recherche]]"}
   - {type: permet, target: "[[Intention de recherche]]"}
 created: 2026-08-14
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [seo, mots-cles, architecture, conversion]
 ---
 
@@ -29,6 +29,7 @@ Classement des mots-clés par longueur et par précision, qui commande **l'archi
 - **La courte traîne ne se vise qu'après domination**, éventuellement à trois ans. Avant, c'est du temps et de l'argent perdus.
 - **Un site positionné sur 4 000 mots-clés n'a pas 4 000 pages** : un seul mot-clé cible génère des dizaines de variantes positionnées.
 - **L'article de blog est le format de la traîne** : il vise ce que ni la fiche produit ni la collection ne peuvent revendiquer sans cannibaliser la tête. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]]) — `asserted`
+- « Tout volume est bon à prendre » : un mot-clé à 30 recherches par mois avec la bonne intention « vaut 10x » un mot-clé à 3 000 mal ciblé ; « arrête d'éliminer les petits volumes ». Au niveau page, pas au niveau niche (le plancher de 15 000 de la grille porte sur la tête). `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 1)
 
 ## Méthodes
 
@@ -37,6 +38,7 @@ Classement des mots-clés par longueur et par précision, qui commande **l'archi
 3. Mots-clés de produit : la longue traîne, de 20 à 1 000 recherches mensuelles.
 4. Vérifier que le produit proposé correspond aux modèles affichés dans la SERP du mot-clé — voir [[Intention de recherche]].
 5. Aux élèves qui stagnent : multiplier les mots-clés de longue traîne plutôt que forcer sur la collection.
+- Relevé gratuit : [[Google Suggest]] avec les 26 lettres en suffixe, PAA, recherches associées, forums et groupes de la niche, avis clients (Google, Trustpilot) pour le vocabulaire exact. Classer chaque mot-clé par intention. `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 1)
 
 ## Chiffres
 
@@ -56,6 +58,7 @@ Classement des mots-clés par longueur et par précision, qui commande **l'archi
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:14:34 — la séquence temporelle : longue traîne d'abord, collection ensuite.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-13-13-analyse-de-la-concurrence]] @00:14:41 — un mot-clé cible génère des dizaines de variantes positionnées.
 - [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] — l'article comme véhicule de la traîne.
+- [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks (2026)]] § Étape 1 — tout volume compte, cinq sources gratuites de mots-clés.
 
 ## Concepts liés
 
@@ -63,3 +66,6 @@ Classement des mots-clés par longueur et par précision, qui commande **l'archi
 - [[Intention de recherche]] — relation déclarée `permet` : la longueur de la requête est le meilleur proxy de l'intention d'achat.
 - [[Mot-clé de collection]] — voisinage : l'étage au-dessus dans la même taxonomie.
 - [[Cannibalisation]] — voisinage : le risque que crée un découpage trop fin.
+- [[Google Suggest]] — la méthode gratuite de relevé.
+- [[Angles de recherche]] — les angles émotion et décision vivent en longue traîne.
+

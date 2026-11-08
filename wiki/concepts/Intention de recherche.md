@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[SERP]]"}
   - {type: permet, target: "[[Validation de niche]]"}
 created: 2026-08-14
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [seo, mots-cles, intention, conversion]
 ---
 
@@ -40,6 +40,8 @@ Quatre intentions : **informationnelle** (apprendre), **commerciale** (comparer 
 3. Vérifier le type de sites qui rankent : e-commerce = transactionnel, blogs et comparatifs = informationnel ou commercial.
 4. Aligner le produit proposé sur les modèles réellement affichés dans la SERP.
 5. Mapper l'intention au type de page : transactionnel → fiche produit ([[Longue traîne]]), commercial → collection ([[Mot-clé de collection]]), informationnel → blog.
+- Avant de créer une page, taper le mot-clé et lire le **type de page** dans le top 10 : si des fiches produit s'y classent, ne pas faire de collection mais faire ranker **une seule fiche**, le best-seller ; « tu ne rankeras jamais même avec le meilleur contenu au monde » sinon. `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 1)
+- Avant de rédiger, analyser les 5 premiers résultats et adopter leur format : guides → guide, comparatifs → comparatif, fiches → optimiser la fiche. « Ignorer l'intention est la première raison pour laquelle un article ne se positionne pas. » `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 3)
 
 ## Chiffres
 
@@ -57,6 +59,7 @@ Quatre intentions : **informationnelle** (apprendre), **commerciale** (comparer 
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-15-15-recherche-de-mots-cles]] @00:08:09 — l'intention porte sur le produit affiché, pas seulement sur les mots.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-06-6-les-outils]] @00:04:31 — répartition mesurée sur un site installé.
 - [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:42 — la répartition des articles par intention.
+- [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks (2026)]] § Étapes 1 et 3 — le type de page classée décide du type de page à créer.
 
 ## Concepts liés
 
@@ -65,3 +68,5 @@ Quatre intentions : **informationnelle** (apprendre), **commerciale** (comparer 
 - [[Longue traîne]] — voisinage : plus la requête est détaillée, plus l'intention d'achat est haute.
 - [[Mot-clé de collection]] — voisinage : chaque famille d'intention appelle un type de page.
 - [[Demande existante vs interruption]] — voisinage : l'existence même d'une intention formulée est ce qui distingue Google des canaux d'interruption.
+- [[Champ lexical]] — le vocabulaire se lit sur les pages qui répondent à l'intention.
+

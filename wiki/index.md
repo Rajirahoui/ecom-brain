@@ -253,6 +253,9 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/Google Search Console|Google Search Console]] — couverture, performance, inspection d'URL ; 10 demandes d'indexation par jour (mesuré), délai 1 à 3 jours sur 5/8 ; lire l'API, le rapport affiché peut être périmé.
+- [[wiki/entities/Google Suggest|Google Suggest]] — autocomplétion comme gisement gratuit de longue traîne, méthode des 26 lettres ; aucun volume.
+- [[wiki/entities/Jotaroo SEO|Jotaroo SEO]] — consultant SEO français, @JotaroSeo, Head of SEO TrendTrack, agence seostronaute ; auteur de dix sources du corpus, thèse contenu avant liens.
 - [[wiki/entities/Fullstack (thème Shopify)|Fullstack (thème Shopify)]] — thème alternatif hors Theme Store, partenaire La Meute ; candidat au déblocage du chantier socle thème, question ouverte.
 - [[wiki/entities/Alibaba|Alibaba]] — la fiche acheteur est visible du vendeur ; Trade Assurance plafonnée par usine ; Accio, l'IA interne, pour trouver usines et transitaires.
 - [[wiki/entities/Kalodata|Kalodata]] — CA mensuel par produit sur TikTok Shop US ; source de preuve de ventes, non câblée au vault.
@@ -299,6 +302,10 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Angles de recherche|Angles de recherche]] — six portes d'entrée d'un produit (direct, occasion, destinataire, émotion, matière, comparatif) à cartographier avant les mots-clés ; distinct de l'angle marketing. Jotaroo 2026.
+- [[wiki/concepts/Cadence de publication|Cadence de publication]] — lancement 1/j ou 3/sem, croissance 3/sem + indexation manuelle, maturité 2 + 1 MAJ ; Obsess AI dit 2/sem. La décision du 02/11 est en phase lancement.
+- [[wiki/concepts/Champ lexical|Champ lexical]] — le vocabulaire complet du sujet remplace la densité ; se lit dans le top 3, les PAA et chez le praticien ; côté CREATION = vocabulaire exact du persona.
+- [[wiki/concepts/Signaux comportementaux|Signaux comportementaux]] — CTR, dwell time, trafic et mentions de marque comme substituts aux liens ; **contesté**, Google nie ; à confronter aux sources fuite API du 24/08.
 - [[wiki/concepts/Critère anti-vanité|Critère anti-vanité]] — on juge sur la moyenne des relevés récents, jamais sur un pic isolé ni un cumul historique. Même règle que le creux Trends, le compteur d'annonces et le score d'outil.
 - [[wiki/concepts/Retargeting|Retargeting]] — 97-99 % des clics payés ne convertissent pas ; le trafic Google se recible sur Meta/TikTok à CPM bas. Qualifié ≠ chaud, 7 à 15 points de contact.
 - [[wiki/concepts/Lead magnet|Lead magnet]] — « avoir une audience, c'est toujours mieux qu'avoir du trafic » ; la capture d'email transforme les visites d'articles en liste. Ce que le SEO doit devenir.

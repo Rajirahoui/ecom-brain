@@ -10,7 +10,7 @@ relations:
   - {type: permet, target: "[[Authority Score]]"}
   - {type: complète, target: "[[Ancre de lien]]"}
 created: 2026-08-14
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [seo, on-site, architecture, liens]
 ---
 
@@ -33,6 +33,7 @@ C'est le levier on-site le plus direct, parce qu'il ne dépend de personne d'aut
 - **La bascule article → fiche produit** passe par une phrase de transition et un CTA, pas par un lien nu (source: [[wiki/sources/2026-08-26-la-meute-app-recherche-de-niche-seo-15-strategie-semantique-2]] @00:02:25) `asserted`.
 - **Le lien d'un article vers sa fiche produit a un double rôle** : répondre à la question du client — se poser en solution — et transmettre de la puissance à la page qui vend. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:29) — `asserted`
 - **Deux liens répétés vers la même cible dans un même article sont un défaut** — relevé tel quel lors d'une lecture de concurrent. L'ancre doit être descriptive, courte et cohérente avec la destination (cf. [[Ancre de lien]]). (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:03:40) — `asserted`
+- Les liens depuis les articles qui rankent vers les pages business font « circuler en permanence » l'autorité vers les pages qui génèrent le chiffre ; « ta page boutique devient plus forte sans que tu aies fait quoi que ce soit dessus ». `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 2)
 
 ## Méthodes
 
@@ -41,6 +42,7 @@ C'est le levier on-site le plus direct, parce qu'il ne dépend de personne d'aut
 3. Soigner les ancres : le mot-clé cible, jamais un mot générique.
 4. Depuis chaque article de blog, renvoyer vers une collection ou une fiche produit.
 5. Dans le méga menu, ordonner les collections par volume décroissant — l'ordre est une transmission de force.
+- Depuis un article, lier les articles du même univers et toujours la page commerciale ; ancre = sujet de la page cible, « jamais cliquez ici, jamais en savoir plus ». `asserted` (source: [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks]] § Étape 2)
 
 ## Chiffres
 
@@ -72,6 +74,7 @@ Trois précisions qui changent l'application :
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-17-17-mega-menu-obligatoire]] @00:16:03 — le coût d'une ancre générique.
 - [[wiki/sources/2026-08-14-la-meute-05-5-recherche-de-niche-01-1-vos-premiers-pas-dans-le-seo]] @00:21:59 — la formule on-site / off-site.
 - [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:00:29 — le double rôle du lien article → produit.
+- [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo, sans backlinks (2026)]] § Étapes 2 et 3.5 — maillage article → page business, ancres descriptives.
 
 ## Concepts liés
 
@@ -80,3 +83,5 @@ Trois précisions qui changent l'application :
 - [[Méga menu]] — voisinage : le principal réseau de liens internes.
 - [[Intention de recherche]] — voisinage : c'est le maillage qui convertit le trafic informationnel en trafic transactionnel.
 - [[Ancre de lien]] — `complète` : le seul terrain où l'on contrôle entièrement ses ancres.
+- [[Mot-clé de collection]] — la page business qui doit recevoir les liens des articles.
+
