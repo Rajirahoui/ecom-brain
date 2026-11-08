@@ -15,6 +15,10 @@ A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ rece
 
 ## Sources
 
+**Pack Agents Ads La Meute** (ingest du 2026-11-08) : l'outillage livré avec la formation, 4 agents Claude Code et 10 skills, lu pour sa mécanique de production ; trois piliers refusés par le gate.
+
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|La Meute : Pack Agents Ads (omar, hamid, ziad, yassine)]] : ⭐⭐ **image de départ validée, puis vidéo 480p, puis rendu Wan 3.0 Prime ; deux échecs sur un plan = changer d'approche** · ⭐ **zone sûre 9:16 : 269 px haut, 440 px bas, 80 px côtés**, sous-titres 56 px, mot courant jaune · ⭐ **voix ElevenLabs v4 : stabilité 3-10 %, similarité 91-96 %, une prise, pauses ≤ 0,35 s, -14 LUFS** · ⭐ **produit ≥ 22 % de la hauteur d'un static, test du pouce à 150 px** · conformité Meta (jamais « your » + condition, une pub refusée se recrée) · naming en 7 morceaux · 7 éléments du buy box · ⛔ avatars IA qui témoignent, avis « de démonstration », claims du concurrent mot pour mot · ⚠️ « l'API ne modifie pas un thème publié » est faux (MAIN poussé depuis le 14/09) · arbitrage Raji : musique instrumentale en second plan tolérée, alignée sur le cerveau 05.
+
 **Dépôt SEO JOTARO** (ingest du 2026-11-08) : 14 clippings déposés par Raji, lus pendant l'analyse « volume attendu contre obtenu » des deux stores. Le guide RayEcom du même dossier était déjà ingéré (12/08).
 
 - [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo SEO, gros résultats sans backlinks (2026)]] : **six angles produit** avant tout mot-clé (direct, occasion, destinataire, émotion, matière, comparatif) · tout volume compte, 30 recherches bien ciblées valent 3 000 mal ciblées · lire le type de page classée avant de créer · **pages business** : H1 exact, champ lexical, FAQ, liens depuis les articles · cadence lancement 1 par jour ou 3 par semaine, croissance 3 par semaine, maturité 2 + 1 mise à jour · indexation manuelle 10 par jour · « les backlinks amplifient une base, ils ne la remplacent pas », voix de plus pour la préférence non arbitrée de Netlinking § 3.

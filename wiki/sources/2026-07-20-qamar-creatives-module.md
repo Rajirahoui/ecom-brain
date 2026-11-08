@@ -2,7 +2,7 @@
 type: source
 title: "Formation Qamar Ecom — Modules 5.1 Créative + 5.2 Créative IA (20 vidéos)"
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-11-08
 tags: [meta-ads, formation, qamar-ecom, creas, ia, montage]
 sources: "raw/formation-qamar-ecom/ (transcripts 052 à 071)"
 auteur: "Ismail (5.1), Samy (statiques IA), Jawed (5.2)"
@@ -46,3 +46,6 @@ Pipeline complet : mock-up Gemini → statiques Nano Banana → vidéos courtes 
 ## Alerte gate transversale
 
 Compatible : sans-visage/mains, ugly ads produit, statiques factuelles, cartoon non-humain, pas de musique (structurel). NON conforme : témoignages joués ou générés (UGC classique et IA), pages tierces à faux personnages, fausse urgence CTA, avatars féminins, before/after.
+
+> [!note] Annotation du 2026-11-08
+> « Pas de musique » était un positionnement de la formation Qamar, pas une règle du gate. Arbitrage de Raji du 2026-11-08 sur [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|le pack La Meute]] : musique instrumentale libre de droits tolérée en second plan, sous la voix, comme l'écrit déjà `05_CERVEAU_META_ADS/Creatives_et_Briefs/Briefs_UGC_et_Editeurs.md`.
