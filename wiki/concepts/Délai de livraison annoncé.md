@@ -8,7 +8,7 @@ knowledge_domain: ecommerce
 relations: []
   - {type: complète, target: "[[Bai Salam]]"}
 created: 2026-08-08
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [livraison, merchant-center, conformite, halal]
 ---
 
@@ -29,6 +29,8 @@ Durée que la boutique affiche publiquement entre la validation de la commande e
 - **Rappel de conflit d'intérêt** : les valeurs ci-dessous sont un exemple de saisie filmé à l'écran par un auteur qui vend un accompagnement e-commerce. Ce sont des ordres de grandeur d'illustration, jamais une exigence chiffrée publiée par Google ni une mesure. Les seuls chiffres légitimes sur un store sont ceux mesurés sur son propre fournisseur.
 - ⚠️ **Nouvel An chinois** : chaque partenaire — usine, agent, transitaire — a **son propre calendrier de congés**, à relever un par un et en amont. Sur cette période, un délai standard devient intenable : soit le délai affiché change **avant**, soit on cesse de vendre les références concernées (source: [[wiki/sources/2026-08-26-la-meute-app-sourcing-13-17-nouvel-an-chinois]] @00:01:30) `asserted`.
 - ⭐ **Le délai ne suffit pas : il faut dire aussi que le stock n'est pas là.** Une mention de transparence de type Salam existe, prête à adapter — « les produits proposés ne sont pas nécessairement disponibles en stock dans l'immédiat, mais nous nous engageons à les fournir et à les livrer dans les délais prévus ». Elle ne porte ni le pays d'expédition ni le délai décomposé : à combiner, pas à recopier. Cf. [[Bai Salam]]. (source: [[wiki/sources/2026-08-27-la-meute-app-fiqh-ethique-et-transparence-salam]] @00:10:48) — `asserted`
+- Côté conversion : une fourchette courte et réelle (« 5 à 6 jours » plutôt que « 2 à 6 jours ») affichée près du bouton ; « expédié sous 24 h » seulement si c'est vrai. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § grille psycho)
+
 
 ## Méthodes
 
@@ -84,6 +86,8 @@ Trois autorités sans rapport entre elles imposent la même écriture. Là où l
 > Les horodatages @00:21:21, @00:21:54 et @00:23:07 ne sont pas indexés comme claims autonomes dans la page source : ils encadrent la claim @00:22:31 et en portent donc le label, `asserted`. Aucun label n'a été relevé.
 - [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-17-21-logistique-et-transport]] @00:01:14 — les délais par implantation, et le plafond de 10 jours.
 - [[wiki/sources/2026-08-27-la-meute-app-fiqh-ethique-et-transparence-salam]] @00:10:48 — la formulation de transparence Salam et son appui institutionnel.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § grille psycho : la fourchette courte et réelle comme ancrage de livraison.
+
 
 ## Concepts liés
 

@@ -253,6 +253,10 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Entities
 
+- [[wiki/entities/kie.ai|kie.ai]] : agrégateur d'API image et vidéo payé au crédit (Nano Banana, Wan, Kling, Seedance, Veo), pont kie.py avec devis avant envoi ; non testé dans le vault.
+- [[wiki/entities/ElevenLabs|ElevenLabs]] : voix et musique IA ; réglages v4, bibliothèque publique écoutée avant, Speech to Text pour vérifier la prise ; déjà dans le pipeline Qamar 5.2.
+- [[wiki/entities/Nano Banana|Nano Banana]] : génération d'images Gemini ; quatre modèles et tarifs au 2026-08-04, 14 références, prompts en anglais, texte d'abord puis image ; 18 crédits via kie.ai.
+- [[wiki/entities/AdSpy|AdSpy]] : spy tool payant à historique depuis 2016-2017, préféré à Minea par Qamar ; tri partages + engagement 90 jours comme critère de winner (08/11).
 - [[wiki/entities/Google Search Console|Google Search Console]] — couverture, performance, inspection d'URL ; 10 demandes d'indexation par jour (mesuré), délai 1 à 3 jours sur 5/8 ; lire l'API, le rapport affiché peut être périmé.
 - [[wiki/entities/Google Suggest|Google Suggest]] — autocomplétion comme gisement gratuit de longue traîne, méthode des 26 lettres ; aucun volume.
 - [[wiki/entities/Jotaroo SEO|Jotaroo SEO]] — consultant SEO français, @JotaroSeo, Head of SEO TrendTrack, agence seostronaute ; auteur de dix sources du corpus, thèse contenu avant liens.
@@ -302,6 +306,28 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 
 ## Concepts
 
+- [[wiki/concepts/Image de départ validée|Image de départ validée]] : aucune vidéo avant une image fixe validée ; 480p puis rendu Prime ; deux échecs sur un plan = autre approche ; packshot placé jamais décrit ; tarifs kie.ai datés.
+- [[wiki/concepts/Zone sûre 9:16|Zone sûre 9:16]] : 269 px haut, 440 px bas, 80 px côtés sur 1080 × 1920 ; sous-titres 56 px, 3-5 mots, 2 lignes, mot courant jaune ; gabarit ffmpeg de contrôle.
+- [[wiki/concepts/Voix IA|Voix IA]] : ElevenLabs v4 stabilité 3-10 %, similarité 91-96 %, une prise entière, pauses ≤ 0,35 s, -14 LUFS, chaîne micro iPhone ; musique en second plan tolérée (arbitrage 08/11) ; jamais un client.
+- [[wiki/concepts/Static design|Static design]] : dirigé, pas mis en page : trois lectures, règle de la demi-seconde, format facile = copy exigeante, 13 templates AdSpy, 7 familles ; produit ≥ 22 % de la hauteur, test du pouce 150 px.
+- [[wiki/concepts/Naming convention des pubs|Naming convention des pubs]] : Lot_N°_SousAngle_Avatar_Stage_Format_Concept, fichier = nom de pub + taille, une gagnante ne se renomme jamais ; adoptée pour le cerveau 05 le 08/11.
+- [[wiki/concepts/Politique publicitaire Meta|Politique publicitaire Meta]] : jamais « your » + maladie, âge, religion, poids ; pas d'avant/après santé ni de faux média ; une pub refusée se recrée, on ne modifie pas l'active ; pubs créées en pause.
+- [[wiki/concepts/Buy box|Buy box]] : un seul job, l'ajout au panier ; images à gauche, bloc d'achat à droite ; 7 éléments dans l'ordre, 6 images, 8 erreurs, ordre de correction ; garantie près du prix ; abonnement jamais coché.
+- [[wiki/concepts/Tics d'écriture IA|Tics d'écriture IA]] : dix familles, kill list, lint mécanique puis relecteur indépendant, trois checks par ligne, Hemingway ≤ 6 ; un mot n'est pas un verdict, le regroupement l'est.
+- [[wiki/concepts/Hook body CTA|Hook body CTA]] : structure universelle d'une pub vidéo : hook 0-3 s « pareto de la vidéo », body émotionnel entrecoupé de preuve produit, CTA ; huit types de hooks et cinq briques du body ajoutés le 08/11.
+- [[wiki/concepts/Preuve invérifiable|Preuve invérifiable]] : élément présenté comme preuve que personne d'extérieur ne peut recontrôler, indistinguable d'une invention ; avatars IA qui témoignent et faux UI y tombent.
+- [[wiki/concepts/Avis importés et conformité|Avis importés et conformité]] : la formation Qamar se contredit, le gate tranche : zéro avis importé ni « de démonstration », verbatim fournisseur ou rien.
+- [[wiki/concepts/Liquid|Liquid]] : langage de template Shopify côté serveur ; neuf pièges de thème relevés le 08/11 et procédure dupliquer puis publier adoptée par Raji.
+- [[wiki/concepts/Trois piliers CRO|Trois piliers CRO]] : offre, rareté réelle, confiance, dès le testing ; terminaisons ,95/,99 adoptées le 08/11, garantie à côté du prix, abonnement jamais coché.
+- [[wiki/concepts/Délai de livraison annoncé|Délai de livraison annoncé]] : traitement plus acheminement, délai total recopié au mot près entre page, compte et flux ; fourchette courte et réelle près du bouton.
+- [[wiki/concepts/Valeur perçue et marge x3|Valeur perçue et marge x3]] : x3-x4 minimum sur le prix total fournisseur, plafonné par le concurrent et non par le coût ; pack ≥ 3,5× par palier.
+- [[wiki/concepts/Upsell|Upsell]] : complément qui monte le panier moyen sans coût d'acquisition ; un seul au-dessus du bouton, bundles dessous, abonnement après les offres.
+- [[wiki/concepts/Objections et preuves|Objections et preuves]] : chaque objection récoltée reçoit sa preuve dans les pubs et le site ; un avis lève une objection, les sections de support suivent les objections réelles.
+- [[wiki/concepts/Stages of awareness|Stages of awareness]] : grille Schwartz du niveau de conscience, champ awareness du BRIEF ; le CTA se durcit avec le stage.
+- [[wiki/concepts/Taux de conversion|Taux de conversion]] : conversions sur clics, mesure de la page et de l'offre, ratio piégeux hors contexte ; se joue au premier écran.
+- [[wiki/concepts/Fuite de conversion|Fuite de conversion]] — « mieux vaut être sûr qu'il n'y a aucun trou dans la raquette plutôt que d'améliorer cette raquette » ; le biais est d'attention, et aucune boutique n'en est exempte.
+- [[wiki/concepts/Projets IA|Projets IA]] — un espace par domaine métier, instructions en rôle/projet/tâches/ressources ; appui stratégique, jamais remplaçant. 3ᵉ source qui converge vers le contexte confiné du vault.
+- [[wiki/concepts/Swipe copy|Swipe copy]] — les textes d'annonces du centre de transparence : ce que les concurrents paient pour diffuser ; toute affirmation reprise doit rester vraie pour notre produit.
 - [[wiki/concepts/Angles de recherche|Angles de recherche]] — six portes d'entrée d'un produit (direct, occasion, destinataire, émotion, matière, comparatif) à cartographier avant les mots-clés ; distinct de l'angle marketing. Jotaroo 2026.
 - [[wiki/concepts/Cadence de publication|Cadence de publication]] — lancement 1/j ou 3/sem, croissance 3/sem + indexation manuelle, maturité 2 + 1 MAJ ; Obsess AI dit 2/sem. La décision du 02/11 est en phase lancement.
 - [[wiki/concepts/Champ lexical|Champ lexical]] — le vocabulaire complet du sujet remplace la densité ; se lit dans le top 3, les PAA et chez le praticien ; côté CREATION = vocabulaire exact du persona.
@@ -315,7 +341,6 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[wiki/concepts/Prestataire et sous-traitance|Prestataire et sous-traitance]] — règle de compétence, sous-traitance permise par défaut sauf clause ou style propre, donneur d'ordre seul responsable ; un service différé se paie licitement à crédit.
 - [[wiki/concepts/Indexation|Indexation]] — crawl ≠ indexation ≠ position ; demande manuelle à chaque publication, et un lien porté par une page hors index ne vaut rien.
 - [[wiki/concepts/Ancre de lien|Ancre de lien]] — descriptive, courte, cohérente avec la destination ; trois familles à répartir, une uniformité trop nette est une empreinte.
-- [[wiki/concepts/Fuite de conversion|Fuite de conversion]] — « mieux vaut être sûr qu'il n'y a aucun trou dans la raquette plutôt que d'améliorer cette raquette » ; le biais est d'attention, et aucune boutique n'en est exempte.
 - [[wiki/concepts/Position moyenne|Position moyenne]] — ne veut rien dire au niveau site ni page, seulement au mot-clé ; ignore les encarts ; la SERP bouge toute seule. Filtre > 9,9 pour la file page 2 → page 1.
 - [[wiki/concepts/Balise title|Balise title]] — critère de positionnement direct, contrairement à la meta description qui n'agit que sur le clic ; Google tronque **en pixels**.
 - [[wiki/concepts/Payment terms|Payment terms]] — l'escalier 30/70 → 100 % à 60 j après réception ; le solde impayé est ce qui rend le contrôle qualité opposable. Chaîne PI → PO → CI.
@@ -325,11 +350,9 @@ _Backlog : ~/Documents/E-Commerce/ via raw/_
 - [[wiki/concepts/Négociation fournisseur|Négociation fournisseur]] — cadre win-win, projection de ventes documentée, **négocier juste après le Nouvel An chinois**, prix par paliers ; décomposer chaque poste pour savoir où attaquer.
 - [[wiki/concepts/Incoterm|Incoterm]] — EXW / FOB / DDP : où s'arrête la responsabilité du vendeur. **DDP au démarrage, FOB ensuite.**
 - [[wiki/concepts/Nouvel An chinois|Nouvel An chinois]] — deux faces opposées : la période qui met le délai en défaut, et juste après la fenêtre de négociation la plus favorable de l'année.
-- [[wiki/concepts/Projets IA|Projets IA]] — un espace par domaine métier, instructions en rôle/projet/tâches/ressources ; appui stratégique, jamais remplaçant. 3ᵉ source qui converge vers le contexte confiné du vault.
 - [[wiki/concepts/Conformité produit|Conformité produit]] — le vendeur français est l'IMPORTATEUR donc le responsable ; le logo CE ne prouve rien, le document si (référence exacte, date récente, organisme reconnu).
 - [[wiki/concepts/Validation d'usine|Validation d'usine]] — 5 ans mini, livraison > 90-95 %, score > 4,5, réponse < 3-4 h, zone de production cohérente ; tout se relève sur la fiche avant tout échange.
 - [[wiki/concepts/Campagne Shopping|Campagne Shopping]] — la campagne principale de l'e-commerce : 80 % du budget, CTR cible 1 %, leviers prix/image/avis ; dépend entièrement du flux Merchant Center.
-- [[wiki/concepts/Swipe copy|Swipe copy]] — les textes d'annonces du centre de transparence : ce que les concurrents paient pour diffuser ; toute affirmation reprise doit rester vraie pour notre produit.
 - [[wiki/concepts/Veille concurrentielle|Veille concurrentielle]] — routine quotidienne, filtrée par canal : un concurrent Meta n'est pas un concurrent Google ; viser l'angle sous-exploité.
 - [[wiki/concepts/Nature des campagnes Google|Nature des campagnes Google]] — ce qui tranche un compteur d'annonces : durée de diffusion, search défensive vs acquisition, ratio trafic÷créas, apps Shopify installées.
 - [[wiki/concepts/Protocole de recherche produit|Protocole de recherche produit]] — 4 sources d'idées, un seul point de validation (le volume, bloquant) ; ordre volume → tendance → veille → sourcing.

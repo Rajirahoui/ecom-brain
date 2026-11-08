@@ -10,7 +10,7 @@ relations:
   - {type: complète, target: "[[Taux de conversion]]"}
   - {type: complète, target: "[[Upsell]]"}
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-11-08
 tags: [conversion, cro, boutique, offre]
 ---
 
@@ -36,6 +36,9 @@ Une offre qui ne se vend **jamais** se garde quand même : sa fonction est de fa
 **Justifier l'offre** par un mini-visuel sous le bouton (une occasion datée et vraie). ⚠️ Changer d'offre trop souvent **casse l'apprentissage de Meta** — et l'équivalent Google : cohérence annonce → page ([[Phase d'apprentissage]]).
 
 **Psychologie des prix** (148) : jamais de prix rond ni de décimales issues d'un calcul de bundle (60,20 EUR). Terminer en **.99** ou **.90/.95**. À l'inverse, afficher les **cadeaux à prix ronds** (10 EUR) — signale une valeur réelle.
+- Terminaison des prix : jamais de prix rond, tout prix affiché finit en ,95 ou ,99, prix barrés, valeurs de cadeaux et totaux de pack compris ; devise explicite hors États-Unis. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § REGLES-MAISON § 7, yassine § offres) **Arbitrage de Raji du 2026-11-08 : adopté partout**, à la place de la règle « x4,90 / x9 selon les codes de la niche » de `02_CERVEAU_CREATION_ET_CONVERSION/offres.md` § 5 ; promotion et mise à jour des prix Chateliers et Calinuage à faire séparément (fiche `docs/superpowers/reconciliation/2026-11-08-02-CREATION.md`).
+- Un libellé d'offre fort se reprend mot pour mot (« 2+1 OFFERT »), on ne l'affadit pas ; s'il devient faux avec les vrais prix, on renomme l'offre, on n'affiche pas un calcul faux. L'abonnement se place après les offres de pack et n'est jamais coché par défaut. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § REGLES-MAISON § 7, yassine § offres)
+
 
 ## 2. Rareté / urgence
 
@@ -50,6 +53,8 @@ Une offre qui ne se vend **jamais** se garde quand même : sa fonction est de fa
 - Témoignages courts (2 lignes) placés tôt ; conformité : [[Avis importés et conformité]].
 - « Vu dans les médias » : ne pas inventer (le concurrent qui l'affiche est « probablement faux », 051).
 - Claims autorisées seulement si vraies : « recommandé par les pédiatres », « résultats en 1 semaine » (050) — même famille que [[Preuve invérifiable]].
+- La garantie se place à côté du prix, jamais en pied de page ni dans la FAQ ; « satisfaction garantie » ne veut rien dire ; au moins deux sources d'autorité réelles (tests, normes, ancienneté, « + de N clients » vérifiable). `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § cro-pdp § 8 erreurs, yassine § grille psycho)
+
 
 ## Frictions à supprimer (045-047)
 
@@ -58,9 +63,12 @@ Livraison 0 EUR en testing (puis tester 3,99-4,99) · max 4 choix de couleurs (i
 ## Sources
 
 - [[wiki/sources/2026-07-20-qamar-boutique-module]] — les 3 piliers, decoy, frictions.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § REGLES-MAISON § 7, yassine § offres et § grille psycho, cro-pdp : terminaisons de prix, libellés d'offre, place de la garantie.
+
 
 ## Concepts liés
 
 - [[Fausse urgence]] — relation déclarée `complète` : la frontière du pilier 2.
 - [[Panier moyen]] / [[Upsell]] — le bundle comme levier de panier.
 - [[Les gens ne lisent pas]] — le pilier invisible : le branding-gate.
+- [[Buy box]] : les trois piliers mis en scène au premier écran de la fiche.

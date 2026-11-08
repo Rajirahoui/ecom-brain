@@ -7,7 +7,7 @@ knowledge_domain: technical
 cerveaux: []
 relations: []
 created: 2026-08-27
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [concept, ia, methode, outillage]
 ---
 
@@ -26,6 +26,8 @@ Le gain n'est pas la puissance du modèle mais la **qualité du contexte** : un 
 - **Les documents de référence portent le domaine** : transcriptions de formations converties en PDF, y compris d'autres auteurs, pour croiser les méthodes.
 - ⭐ **Le cadre d'usage est explicite : appui stratégique, jamais remplaçant.** « Ne vous dites pas que c'est lui qui va négocier pour vous — c'est lui qui va vous conseiller pour mieux négocier. » Toute sortie se relit et se réadapte.
 - **Le cas d'usage type est une question de décision**, pas de rédaction : « il me reste 300 pièces, mon lead time est de X, je vends Y par jour — quand dois-je commander ? »
+- Un pack d'agents complète le modèle « projet = contexte, skill = méthode » : un spécialiste par métier (statics, vidéo, page) et un contrôleur qui ne produit rien et ne dépense rien, verdict binaire PASS ou CORRIGER localisé et rattaché à la ligne de prompt à réécrire, deux corrections au plus puis changement d'approche. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § LISEZ-MOI, omar)
+
 
 ## Méthodes
 
@@ -34,6 +36,8 @@ Le gain n'est pas la puissance du modèle mais la **qualité du contexte** : un 
 3. Écrire les instructions en quatre blocs — rôle, projet, tâches, ressources.
 4. Interroger avec les données réelles du moment, pas en abstrait.
 5. Relire et réadapter la sortie : ce qui revient est un conseil, pas une décision.
+- Une fiche produit est la seule source des faits (« un fait qui n'est pas ici n'existe pas »), avec allégations numérotées et liste « Interdit de dire » ; un registre des éléments non sourcés dont rien n'entre dans une créa ; chaque correction de l'utilisateur devient une règle écrite ; un agent ne dit jamais « c'est fait » sans contrôle par un outil. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § modeles/PRODUIT.example, REGLES-MAISON § 1 et § 10, CLAUDE.md du pack)
+
 
 ## Chiffres
 
@@ -51,7 +55,10 @@ Le gain n'est pas la puissance du modèle mais la **qualité du contexte** : un 
 - [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-13-16-conformite-inspection-et-ia]] @00:02:22 — la structure rôle/projet/tâches/ressources.
 - [[wiki/sources/2026-08-27-la-meute-app-passage-en-marque-13-16-conformite-inspection-et-ia]] @00:04:59 — appui stratégique, jamais remplaçant.
 - [[wiki/sources/2026-08-26-la-meute-app-intelligence-artificielle-01-05-claude-projets-et-skills]] — la distinction projet / skill, relevée un jour plus tôt.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § LISEZ-MOI, omar, modeles/PRODUIT.example, REGLES-MAISON : architecture à quatre agents et fiche produit source de vérité.
+
 
 ## Concepts liés
 
 Aucune relation encodée : ce concept est un outillage transverse, il ne dépend d'aucun autre concept du vault et n'en conditionne aucun.
+- [[Image de départ validée]] : la méthode de production que cette architecture applique.

@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE]
 relations:
   - {type: utilise, target: "[[Shopify]]"}
 created: 2026-08-12
-updated: 2026-08-26
+updated: 2026-11-08
 tags: [liquid, shopify, theme, template, outillage]
 ---
 
@@ -32,6 +32,9 @@ Liquid est le langage de template de Shopify : il s'exécute côté serveur et d
 > [!warning] Ce que la documentation ne dit pas
 > Elle décrit ce que la plateforme **permet**, jamais ce qui est prudent commercialement ni ce qui est licite au sens du gate. Un compteur d'urgence est parfaitement écrivable en Liquid et parfaitement documenté ; il reste interdit ici. La doc est une source de capacité, pas d'autorisation.
 - ⭐ **Reproduire une section d'un concurrent sans développeur** : capture de la section **et** capture de la version mobile via l'inspecteur, envoyées à l'assistant qui rend le Liquid prêt à coller. Sans la capture mobile, la section ne tient pas sur téléphone (source: [[wiki/sources/2026-08-26-la-meute-app-intelligence-artificielle-01-05-claude-projets-et-skills]] @00:00:44) `asserted`.
+- Pièges de thème relevés par le pack La Meute : `themeFilesUpsert` avec `body.type: URL` n'écrit rien de fiable, TEXT seulement ; dans un gabarit JSON l'ensemble des clés de `sections` doit égaler `order` sinon tout le fichier est rejeté ; la préversion d'un produit en DRAFT rend le thème publié, vérifier `window.Shopify.theme` avant de conclure ; 25 sections par gabarit, 50 blocs par section ; `presets` obligatoires sinon la section n'est pas ajoutable ; `{{ block.shopify_attributes }}` sur la racine de chaque bloc ; jamais `block.id` en dur, tester `block.type` ; un snippet appelé par `render` n'a pas accès à `section.settings` ; remplacement ciblé et MD5 comparé au `checksumMd5` ; `render`, jamais `include`. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § shopify-liquid § 2, 3, 7 ; yassine § pièges)
+- Clonage d'une section concurrente : on relève une structure et une intention, jamais des octets ; tout ce qui varie devient un setting ou un bloc ; palette et polices de la marque, jamais du concurrent ; classes préfixées par la section. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § shopify-liquid § 6)
+
 
 ## Méthodes
 
@@ -43,12 +46,20 @@ Ordre d'usage quand on écrit du Liquid :
 
 Le détail d'écriture (sections, blocks, snippets, schema, budget de poids, accessibilité) est une méthode de cerveau, pas une connaissance wiki : `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Code_Theme_Liquid`.
 
+## Contradictions / points de vue
+
+- **[[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § 02-CLES, yassine § pièges, shopify-liquid § 7** : « l'API ne peut pas modifier un thème déjà publié », il faut toujours dupliquer d'abord (`asserted`).
+- **Pratique du vault, hors wiki** : les stores Chateliers et Calinuage reçoivent des `themeFilesUpsert` sur le thème MAIN depuis le 2026-09-14 (journal de session, thème 200017871231). La règle du pack est une politique de sécurité présentée comme une limite technique ; sa justification est fausse. **Arbitrage de Raji du 2026-11-08 : adopter la procédure dupliquer, prévisualiser, feu vert, publier** pour le cerveau 03 ; promotion à faire dans la recette build Shopify (fiche `docs/superpowers/reconciliation/2026-11-08-03-TECHNIQUE.md`).
+
 ## Sources
 
 - [[wiki/sources/2026-08-12-shopify-dev-liquid-reference]] — variantes hors thèmes, exclusion explicite de la référence, outillage officiel. Page vivante, consultée le 2026-08-12.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § shopify-liquid, yassine § pièges Shopify, 02-CLES § Shopify : pièges de thème, clonage propre, procédure fail-closed.
+
 
 ## Concepts liés
 
 - [[Shopify]] — relation déclarée `utilise` : Liquid est le langage de template de la plateforme.
 - [[Flux produit]] — voisinage : le flux Merchant Center se construit à partir des données produit que le Liquid affiche par ailleurs ; les deux doivent dire la même chose (prix, disponibilité, délai).
 - [[Délai de livraison annoncé]] — voisinage : le délai doit être identique dans le thème **et** dans le notification template.
+- [[Buy box]] : la structure de page produit à mettre en œuvre en sections OS 2.0.

@@ -7,7 +7,7 @@ cerveaux: [TECHNIQUE, CREATION, INTENTION]
 knowledge_domain: ecommerce
 relations: []
 created: 2026-08-11
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [cro, metrique, conversion, google-shopping]
 ---
 
@@ -29,6 +29,8 @@ Le taux de conversion est la part des visiteurs qui achètent : conversions / cl
 > - **Interdit** : le monter par une fausse urgence, une fausse rareté, un compteur inventé, un prix barré fictif ou des avis fabriqués. Voir `00_CERVEAU_MERE/04_Conformité HALAL` — un point de conversion gagné par un mensonge est un point nul.
 - ⭐⭐ **97 à 99 % des clics payés ne convertissent pas** — corollaire direct d'un taux de 1 à 3 %. « 99 % du trafic pour lequel vous payez, vous ne le rentabilisez pas. » Même rentable, une campagne laisse l'essentiel du budget sans retour : c'est ce qui justifie [[Retargeting]] et [[Lead magnet]]. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:01:15) — `asserted`
 - **Un lecteur d'article de blog n'est pas chaud** : il compare, il réfléchit, et la plupart repartent. Sans point de capture, « on a une visite en plus, et c'est tout ». (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:02:42) — `asserted`
+- Sur une page produit, l'essentiel du pouvoir de conversion se joue au premier écran (images et bloc d'achat) ; plus l'acheteur doit réfléchir, plus la conversion baisse, la décision est quasi inconsciente. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § cro-pdp § principes)
+
 
 ## Méthodes
 
@@ -67,6 +69,8 @@ S'y ajoutent l'**appareil** — le taux est souvent **deux fois plus élevé sur
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:04:44 — pourquoi Shopping qualifie avant le clic.
 - [[wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites]] @00:47:12 — taux observé sur un produit réel pendant l'arbitrage.
 - [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:01:15 — la part du trafic payé qui ne convertit jamais.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § cro-pdp § principes : premier écran et charge cognitive.
+
 
 ## Concepts liés
 

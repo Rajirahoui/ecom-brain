@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Preuve invérifiable]]"}
   - {type: contredit, target: "[[Taux de conversion]]"}
 created: 2026-07-20
-updated: 2026-08-15
+updated: 2026-11-08
 tags: [avis, halal, conformite, boutique, refuse]
 ---
 
@@ -38,6 +38,8 @@ La technique 043/049 est **NON CONFORME** (tromperie sur l'attribution) — mêm
 5. Transition la plus rapide possible vers de vrais avis clients (email post-achat J+30 — le flow que l'invité Malcom applique ; app gratuite ≤ 50 commandes/mois).
 
 Extension aux **témoignages IA** (055, 138) : générer des « avis » ou unboxings par avatars de personnes inexistantes = fabrication de témoignages → même veto.
+- Avis « de démonstration » codés en dur dans la section de la page produit, adaptés au marché (prénoms, villes) et listés pour être remplacés plus tard par de vrais avis : faux avis au sens du gate, et contraire à la propre règle du pack qui les propose (« aucun chiffre inventé, aucune étude imaginaire »). Un store neuf n'a pas d'avis ; garantie et transparence compensent. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § avis, REGLES-MAISON § 1 et § 9)
+
 
 ## Risques non religieux (`asserted`)
 
@@ -47,9 +49,13 @@ Faux avis = pratique commerciale trompeuse (DGCCRF, France) et violation des rè
 
 - [[wiki/sources/2026-07-20-qamar-boutique-module]] — la mécanique enseignée et la contradiction.
 - [[wiki/sources/2026-07-20-qamar-coachings-groupes]] — témoignages IA (138), flow J+30.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § avis, REGLES-MAISON § 1 et § 9 : la pratique des avis de démonstration, refusée.
+
 
 ## Concepts liés
 
 - [[Preuve invérifiable]] — relation déclarée `complète` : même famille de refus.
 - [[Fausse urgence]] — l'autre veto CRO du gate.
 - [[Trois piliers CRO]] — le pilier trust, version licite.
+- [[Buy box]] : l'élément 2 du bloc d'achat (note, nombre d'avis, citation) n'affiche que du réel.
+- [[Politique publicitaire Meta]] : les avis fabriqués tombent sous les deux régimes.

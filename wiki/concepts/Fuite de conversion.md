@@ -8,7 +8,7 @@ cerveaux: [TECHNIQUE, MERE]
 relations:
   - {type: dépend_de, target: "[[Taux de conversion]]"}
 created: 2026-08-27
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [cro, shopify, ship-gate, build, confiance]
 ---
 
@@ -40,6 +40,8 @@ Le principe qui en découle est un ordre de priorité : **« mieux vaut être s�
 **Ce qui doit être dynamique plutôt que saisi en dur** : les conditions de livraison affichées se lient aux vraies conditions du back-office. Une valeur recopiée à la main dans le thème est une incohérence en attente.
 
 **Le contrôle du contenu rédigé** se fait sur trois questions, avant publication : chaque affirmation chiffrée est-elle **sourcée** ? Une affirmation a-t-elle été **inventée** pour combler un vide ? Une **promesse de résultat** expose-t-elle juridiquement ? Ces trois questions s'automatisent avec un assistant.
+- Grille des dix points avant livraison d'une page : un seul appel à l'action dominant · réduction justifiée (sans raison, elle passe pour une fausse promo) · fourchette de livraison courte et réelle près du bouton · « en stock, expédié sous 24 h » seulement si vrai · image 1 du carrousel = produit + 1 à 4 badges · un avis par sous-avatar, aucun ne contredit la pub · congruence pub/page au mot près (titres, sections, chiffres, avis) · au moins 2 autorités réelles · e-mail SAV visible, remboursement et délais clairs, FAQ qui répond aux vraies objections · panier avec économie affichée, suivi ou protection offerts, un avis, peu d'upsells. Le visiteur cherche à confirmer ce qu'il pensait en cliquant ; la page le rassure contre trois peurs : l'arnaque, le produit inefficace, les zones grises. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § grille psycho)
+
 
 ## Chiffres
 
@@ -56,9 +58,13 @@ Aucune valeur chiffrée — c'est un principe de priorité, pas une métrique.
 - [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-01-09-fondations-et-contenu]] @00:00:49 — la méthode de test et la cohérence des prix.
 - [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-10-15-build-tests-et-conversion]] @00:00:00 — la revue page par page en responsive.
 - [[wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-10-15-build-tests-et-conversion]] @00:01:28 — les trois questions de relecture du contenu.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § grille psycho, REGLES-MAISON § 9 : la revue en dix points et les trois peurs.
+
 
 ## Concepts liés
 
 - [[Taux de conversion]] — `dépend_de` : une fuite se lit dans le taux, mais ne se corrige pas en optimisant.
 - [[Objections et preuves]] — voisinage : l'incohérence crée une objection que rien ne lève.
 - [[Trois piliers CRO]] — voisinage : la chasse aux fuites vient avant les trois piliers, pas à leur place.
+- [[Buy box]] : le premier écran que la grille contrôle en priorité.
+- [[Static design]] : la congruence pub/page commence dans la créa (loi 7).

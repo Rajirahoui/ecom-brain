@@ -9,7 +9,7 @@ relations:
   - {type: complète, target: "[[Panier moyen]]"}
   - {type: complète, target: "[[ROAS]]"}
 created: 2026-07-19
-updated: 2026-08-15
+updated: 2026-11-08
 tags: [recherche-produit, marge, pricing, meta-ads]
 ---
 
@@ -25,6 +25,8 @@ Le critère économique de la grille produit côté interruption. Source : [[wik
 - x2,7 : « chaud ». x2 : « pas ouf ». x1,5 : refus.
 - Valeur unitaire trop faible → packs/bundles (ex. chiffon 1 EUR + 4 EUR livraison → packs de 3 à 19/24/29 EUR).
 - Stratégie d'entrée contre une marque chère : même produit en pack agressif (couteaux 245 EUR → pack de 3 à 50-75 EUR).
+- Pack La Meute : chaque palier de pack vaut au moins 3,5 fois le coût fournisseur converti dans la devise de vente, tout en restant proche des prix concurrents ; le multiple se vérifie palier par palier avant de présenter la grille. Complément à l'intérieur de la fourchette x3-x4. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § offres, REGLES-MAISON § 7)
+
 
 ## Fourchette de prix de vente (débutant, canal Meta)
 
@@ -62,6 +64,8 @@ Si la marge du concurrent est impossible (vend 55 EUR un produit à 40-45 EUR su
 
 - [[wiki/sources/2026-07-19-qamar-recherche-produit-module]] — la règle, la fourchette, le break-even.
 - [[wiki/sources/2026-07-20-qamar-coachings-groupes]] — le prix plafonné par le concurrent (live 142).
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § yassine § offres, REGLES-MAISON § 7 : le plancher 3,5× par palier de pack.
+
 
 ## Concepts liés
 

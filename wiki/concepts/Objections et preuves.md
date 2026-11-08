@@ -9,7 +9,7 @@ relations:
   - {type: dépend_de, target: "[[Persona par l'enquête]]"}
   - {type: complète, target: "[[Stages of awareness]]"}
 created: 2026-07-19
-updated: 2026-08-27
+updated: 2026-11-08
 tags: [creas, copywriting, objections, persona]
 ---
 
@@ -34,6 +34,8 @@ Chaque objection récoltée (forums, avis, Q&A) doit recevoir sa preuve ou son t
 - ⭐⭐ **L'obstacle n°1 est la confiance, pas le prix ni le produit.** « Le prix peut être bon, le produit peut être bon — les gens se demandent : est-ce que je peux leur faire confiance ? » L'objection la plus fréquente est « je dois réfléchir » — la remise à plus tard. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:05:48) — `asserted`
 - ⭐⭐ **Chaque objection connue devient une créa de reciblage.** Les quatre familles, dans l'ordre d'efficacité annoncé : preuve sociale · démonstration produit · traitement d'objection · relance douce. (source: [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:05:30) — `asserted`
 - ⭐⭐ **Le nom d'auteur est un signal de confiance, et il doit être un vrai prénom et nom.** « Ne mettez pas un truc du genre l'équipe ou admin, c'est trop impersonnel. » Recoupe le socle E-E-A-T des Quality Rater Guidelines, atteint ici par un chemin indépendant. (source: [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:30) — `asserted`
+- Sur une page produit, les sections de support n'existent que si elles répondent à une objection réelle ; mieux vaut moins que trop. Chaque avis lève une objection (livraison, efficacité, facilité), un par profil de client, et aucun ne contredit la promesse de la pub. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § cro-pdp, yassine § avis)
+
 
 ## Transposition Google
 
@@ -47,6 +49,8 @@ Le même tableau alimente : la FAQ de la page produit (les concurrents la placen
 - [[wiki/sources/2026-07-19-qamar-persona-module]] — tableau et principes.
 - [[wiki/sources/2026-08-27-la-meute-app-retargeting-augmenter-son-ca]] @00:05:48 — la confiance comme obstacle n°1, et les quatre familles de créas.
 - [[wiki/sources/2026-08-27-la-meute-app-blogs-02-22-redaction-et-capture]] @00:01:30 — le nom d'auteur réel.
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § cro-pdp, yassine § avis : objections comme filtre des sections et des avis.
+
 
 ## Concepts liés
 
@@ -54,3 +58,4 @@ Le même tableau alimente : la FAQ de la page produit (les concurrents la placen
 - [[Reddit]] / [[Avis Amazon comme source persona]] — les gisements.
 - [[Trois piliers CRO]] — la garantie comme dérisquage, côté offre.
 - [[Retargeting]] — voisinage : le canal qui traite les objections après la visite.
+- [[Buy box]] : la structure qui dépend de ce tableau.

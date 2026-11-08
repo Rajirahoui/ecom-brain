@@ -10,7 +10,7 @@ relations:
   - {type: permet, target: "[[Produits saisonniers Q4]]"}
   - {type: permet, target: "[[Saturation produit vs créas]]"}
 created: 2026-07-19
-updated: 2026-08-15
+updated: 2026-11-08
 tags: [outil, spy-tool, recherche-produit]
 ---
 
@@ -39,13 +39,18 @@ Filtrer 2017-2019, produits à 10-20 k likes → relancer aux standards actuels 
 ## Red flags de lecture
 
 Likes achetés au Pakistan/Inde (pub à bas coût pour crédibiliser avant diffusion US) · croiser avec [[Google Trends]] pour vérifier une tendance.
+- Tri par partages et engagement sur 90 jours : donné par le pack La Meute comme plus corrélé aux winners que « l'ad tourne depuis longtemps » (Foreplay et Atria restent en « longest running »). C'est le tri qui a validé les 13 templates de statics. `asserted` (source: [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § static-design partie 3)
+
 
 ## Sources
 
 - [[wiki/sources/2026-07-19-qamar-recherche-produit-module]] — les 3 sous-méthodes.
 - [[wiki/sources/2026-07-20-qamar-analyse-concurrentielle-module]] — usage concurrentiel (027).
+- [[wiki/sources/2026-11-08-la-meute-pack-agents-ads|pack La Meute]] § static-design partie 3 : le tri 90 jours comme critère de validation des templates.
+
 
 ## Concepts / entités liés
 
 - [[Meta Ads Library]] — le présent ; AdSpy = le passé.
 - [[Minea]] — l'alternative moins profonde en historique.
+- [[Static design]] : les 13 templates validés par ce tri.
