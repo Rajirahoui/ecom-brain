@@ -2,7 +2,7 @@
 type: index
 title: Wiki index — catalogue
 created: 2026-07-07
-updated: 2026-10-10
+updated: 2026-11-08
 tags: [ecom, index]
 aliases:
   - Wiki
@@ -14,6 +14,12 @@ aliases:
 A lire en premier pour toute requete (query). Une ligne par page, tri = MAJ recente d'abord. Regles : CLAUDE.md § INTELLIGENCE.
 
 ## Sources
+
+**Dépôt SEO JOTARO** (ingest du 2026-11-08) : 14 clippings déposés par Raji, lus pendant l'analyse « volume attendu contre obtenu » des deux stores. Le guide RayEcom du même dossier était déjà ingéré (12/08).
+
+- [[wiki/sources/2026-11-08-jotaroo-seo-gros-resultats-sans-backlinks|Jotaroo SEO, gros résultats sans backlinks (2026)]] : **six angles produit** avant tout mot-clé (direct, occasion, destinataire, émotion, matière, comparatif) · tout volume compte, 30 recherches bien ciblées valent 3 000 mal ciblées · lire le type de page classée avant de créer · **pages business** : H1 exact, champ lexical, FAQ, liens depuis les articles · cadence lancement 1 par jour ou 3 par semaine, croissance 3 par semaine, maturité 2 + 1 mise à jour · indexation manuelle 10 par jour · « les backlinks amplifient une base, ils ne la remplacent pas », voix de plus pour la préférence non arbitrée de Netlinking § 3.
+- [[wiki/sources/2026-11-08-obsessai-quatre-guides-shopify-seo|Obsess AI, quatre guides Shopify]] : scores PageSpeed des comparatifs sans valeur, Dawn suffit · **changer de thème = action SEO la plus risquée**, procédure en 6 points avec GSC quotidienne 2 semaines · FID remplacé par INP (mars 2024) · liste de ce qui ne sert à rien sur Shopify (cache, CDN, minification, AMP) · ⛔ « le JS des apps est presque toujours le goulot » contredit la mesure Chateliers (73 % du LCP dans un `@import` de polices) · images source 500 Ko contre 100 à 300 Ko au vault · Agentic Storefront depuis mai 2026.
+- [[wiki/sources/2026-11-08-jotaroo-seo-threads-x-2023-2024|Jotaroo SEO, neuf threads X (2023-2024)]] : fondamentaux débutant ; valeur dans deux contradictions : canonique par app sur Shopify (périmé, native) et cannibalisation par mot-clé commun (le vault garde l'intention) · images 100 Ko max, borne la plus stricte du corpus · PBN et bookmarklets tronqués par la capture.
 
 **Méthode e-com TikTok** (ingest du 2026-10-10) : une méthode dropshipping complète en 5 min, lue contre le corpus Qamar et le gate HALAL.
 

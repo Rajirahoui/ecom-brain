@@ -128,3 +128,9 @@ Append-only. Format : `## [YYYY-MM-DD] <op> | <sujet> | <detail 1 ligne>` — op
 ## [2026-10-15] synthesis | Statique gagnante e-commerce (recherche web + X) | Motion 2026 (550 000 pubs), cas Obvi, posts X (Adam Taylor, Pawliw, Epstein, Cooper, Denney), Barry Hott, Statiq. Distinction statique Meta / carrousel organique ; formats et règles ; filtre HALAL.
 
 ## [2026-10-25] synthesis | Teardown The Fleece Company (thefleececompany.com, demande de Raji pour Douce Veillée) | Firecrawl (accueil, 2 fiches, best-sellers, à propos ; storefront en 429 au curl) + TrendTrack (fiche boutique, 25 pubs Meta, 42 crédits) + Ubersuggest FR (4 mots-clés). Brut dans raw/web/2026-10-25-thefleececompany/.
+
+## [2026-11-08] ingest | Jotaroo SEO, « gros résultats en SEO sans backlinks » (X, 2026-07-06) | article long de 3 475 mots, 10 claims `asserted`, six angles produit, cadence, pages business ; contenu-avant-liens noté comme voix pour la préférence non arbitrée de Netlinking § 3. Brut : raw/web/2026-11-08-seo-jotaro/.
+
+## [2026-11-08] ingest | Obsess AI, quatre guides Shopify (blogs, thèmes, vitesse, recherche IA) | source vendeur, chiffres non sourcés en `speculation` ; deux contradictions avec le vault (goulot de vitesse, poids d'image source) ; procédure de bascule de thème à proposer au cerveau TECHNIQUE.
+
+## [2026-11-08] ingest | Jotaroo SEO, neuf threads X 2023-2024 | une page pour neuf threads débutant ; canonique par app périmée (Shopify native), cannibalisation par mot-clé contredite par SEO On-Site 1-21 ; deux captures tronquées (PBN, bookmarklets). RayEcom du même dossier ignoré, déjà ingéré le 12/08 ; zip vinted-obsidian ignoré, hors sujet.
