@@ -77,3 +77,55 @@ Contrôle demandé après coup : **0 impression sur 28 jours** pour les 18, sur 
 - La demande d'indexation ne garantit rien : elle met en file, Google décide. À remesurer le 12/11 sur les 8 collections.
 - Les volumes Ubersuggest restent non confirmés par le terrain, comme sur Chateliers : `ours en peluche` produit 24 impressions en 28 jours à la position 69,9, ce qui ne dit rien de son volume réel.
 - Les familles quasi identiques (6 oies personnalisées, 3 phoques, 8 vaches) vont continuer à ne garder qu'une page chacune. L'arbitrage variantes contre fiches séparées n'est pas tranché.
+
+## 8. Remesure du 08/11 : cinq collections sur huit sont rentrées
+
+Inspection par l'API (ADC, `x-goog-user-project: rajiseo`) des 8 collections du § 2 :
+
+| Collection | Verdict 08/11 | Dernier crawl |
+|---|---|---|
+| `/collections/doudou` | indexée | 06/11 |
+| `/collections/doudou-plat` | indexée | 05/11 |
+| `/collections/doudou-lapin` | indexée | 05/11 |
+| `/collections/coffret-naissance` | indexée | 05/11 |
+| `/collections/peluche-singe` | indexée | 08/11 |
+| `/collections/cadeau-naissance` | noindex périmé | 22/10 |
+| `/collections/doudou-personnalise` | noindex périmé | 22/10 |
+| `/collections/peluche-girafe` | noindex périmé | 22/10 |
+
+Le rapport que Raji lisait dans l'interface pour `peluche-singe` (« Exclue par la balise noindex », crawl du 23/10) était la mémoire du crawl d'octobre : la même URL inspectée par l'API ce jour rend « Envoyée et indexée », crawl du 08/11. Les trois restantes servent toujours 200 sans balise `robots` (63, 48 et 2 cartes).
+
+Actions du jour (`_Scripts/gsc_indexer.py`, authuser 2) : `cadeau-naissance` demandée et confirmée · `doudou-personnalise` déjà en file depuis le 05/11 · `peluche-girafe` : premier clic sans confirmation, second « Quota dépassé », **à redemander le 09/11**. Un clic sans confirmation n'est pas une demande prise : au contrôle suivant la page ne portait pas « Indexation demandée ».
+
+## 9. Pourquoi les impressions sont basses malgré les volumes (question de Raji, 08/11)
+
+Une impression n'est comptée que si l'URL s'affiche sur une page de résultats qu'un internaute a réellement chargée. Position 70 = page 7 : personne n'y va, donc un mot-clé à 100 000 recherches rend zéro impression tant qu'on n'est pas en page 1 ou 2. Le volume Ubersuggest mesure la demande, pas ce qu'on voit.
+
+Relevé GSC du 23/10 au 07/11 (453 impressions, 6 clics, 76 requêtes) :
+
+| Tranche de position | Impressions |
+|---|---|
+| 1 à 10 | 1 |
+| 21 à 50 | 26 |
+| 51 à 100 | **303** |
+
+Cause : domaine créé le **21/10** (18 jours), autorité **1**, **0 backlink, 0 domaine référent** (Ubersuggest). La page 1 d'`ours en peluche` (SERP du 04/10) tient 3 fiches locales, un bloc produits populaires, un bloc images, un bloc PAA, et des marchands d'autorité 21 à 45 (histoiredours 24, mailou 28, doudouetcompagnie 45), king-jouet 65 et Pinterest 94 derrière.
+
+Repère : Chateliers au même âge faisait 91 puis 147 impressions par semaine, 381 en semaine 3, 962 en semaine 5 à la position 12,9. Calinuage fait 212 puis 189 : en avance sur la trajectoire. Ce qui perce déjà : accueil 3,4 (marque), `peluche-singe-rose-a-longs-bras` 3,9, et `doudou-endormissement` **8,2** après une semaine, quand les collections restent à 58 à 85. Confirme la décision du 02/11 : à cette autorité l'article rank, la collection non.
+
+## 10. Les quatre notifications du 09/11 : validations en échec, aucun défaut du site
+
+Search Console a envoyé le 09/11 trois « Échec de certaines corrections » et un « De nouvelles raisons empêchent l'indexation des pages d'un sitemap ». Les trois échecs portent sur les validations lancées le 27/10. Lu dans le rapport Pages, URL par URL :
+
+| Motif | Pages | Ce que c'est | Action |
+|---|---|---|---|
+| Autre page avec balise canonique correcte | 48 | `?filter.v.availability=1`, `?variant=`, `?_pos=` de la recherche interne, `?page=1` : la canonique pointe la bonne page | aucune, comportement voulu ; ne plus lancer de validation sur ce motif |
+| Page avec redirection | 4 | `http://`, `www.`, et l'ancien handle `doudou-plat-lapin-gaze-de-coton` | aucune |
+| Explorée, actuellement non indexée | 48 | 44 flux `.atom`, `agents.md`, `?page=3`, plus 2 vraies fiches (cochon allongé 35 cm, T-rex gris) | indexation demandée sur les 2 ; famille dupliquée déjà notée au § 3 |
+| Introuvable (404) | 6 | `/v1/produce`, `/b`, `/${t}`, `/cdn`, `/wpm` sont des chaînes de JavaScript lues comme liens ; `laver-un-doudou` crawlé la veille de sa parution | indexation demandée sur le guide, servi en 200 |
+| Détectée, actuellement non indexée | 5 | oies personnalisées crème et kaki, hérisson, oie blanche, singe orange | toutes en file |
+| Bloquée par robots.txt | 178 | panier, recherche, filtres combinés : robots.txt standard Shopify | aucune |
+
+Inspection API des 165 URL du sitemap le 09/11 : 147 indexées. `cadeau-naissance` est rentrée ; `doudou-personnalise` et `peluche-girafe` portent toujours le noindex du 22/10 alors qu'elles servent 200 sans balise robots.
+
+Demandes d'indexation du 09/11 (`gsc_indexer.py`, authuser 2) : `laver-un-doudou`, `peluche-girafe`, `peluche-oie-blanche` demandées ; hérisson, oies personnalisées, singe orange, cochon allongé et T-rex déjà en file. Quatre demandes ont d'abord rendu « Échec » puis sont passées au second essai : l'échec est passager côté Search Console. Remesure le 12/11.
