@@ -1,0 +1,26 @@
+<section class="tdl-faq tdl-scope tdl-faq--{{ section.settings.fond }}">
+  <div class="tdl-faq__liste">
+    {%- for block in section.blocks -%}
+      <details {{ block.shopify_attributes }}>
+        <summary><span class="q">?</span><span>{{ block.settings.question }}</span>{% render 'tdl-icone', nom: 'chevron' %}</summary>
+        <div class="tdl-faq__rep">{{ block.settings.reponse }}</div>
+      </details>
+    {%- endfor -%}
+  </div>
+  {%- if section.settings.fond == 'corail' -%}
+    <svg class="tdl-faq__vague" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 300 70, 700 70, 1000 50 S 1300 20, 1440 22 V70 H0 Z" fill="#f4bdbb"/><path d="M0 52 C 320 80, 760 70, 1080 54 S 1360 36, 1440 40 V70 H0 Z" fill="#fff"/></svg>
+  {%- endif -%}
+</section>
+{% schema %}
+{
+  "name": "Tildane · FAQ",
+  "settings": [
+    { "type": "select", "id": "fond", "label": "Fond", "options": [ { "value": "corail", "label": "Corail" }, { "value": "blanc", "label": "Blanc" } ], "default": "corail" }
+  ],
+  "blocks": [ { "type": "question", "name": "Question", "settings": [
+    { "type": "text", "id": "question", "label": "Question" },
+    { "type": "richtext", "id": "reponse", "label": "Réponse" }
+  ] } ],
+  "presets": [{ "name": "Tildane · FAQ" }]
+}
+{% endschema %}

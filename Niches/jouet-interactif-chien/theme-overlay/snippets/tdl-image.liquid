@@ -1,0 +1,17 @@
+{%- comment -%}
+  Image d'une section tdl-* : l'image choisie dans l'éditeur si elle existe, sinon le fichier du thème (assets/).
+  Usage : {% render 'tdl-image', image: section.settings.image, asset: section.settings.image_asset, alt: '...', largeur: 1200, eager: false %}
+{%- endcomment -%}
+{%- liquid
+  assign w = largeur | default: 1200
+  if eager
+    assign charge = 'eager'
+  else
+    assign charge = 'lazy'
+  endif
+-%}
+{%- if image != blank -%}
+  {{ image | image_url: width: w | image_tag: alt: alt, loading: charge, sizes: '(max-width: 749px) 100vw, 50vw' }}
+{%- elsif asset != blank -%}
+  <img src="{{ asset | asset_url }}" alt="{{ alt | escape }}" loading="{{ charge }}">
+{%- endif -%}

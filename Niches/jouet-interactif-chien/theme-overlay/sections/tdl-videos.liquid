@@ -1,0 +1,18 @@
+<div class="tdl-videos tdl-scope">
+  <div class="tdl-videos__row">
+    {%- for block in section.blocks -%}
+      <div {{ block.shopify_attributes }}>{% render 'tdl-image', image: block.settings.image, asset: block.settings.asset, alt: block.settings.alt, largeur: 600 %}</div>
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Vidéos clients",
+  "blocks": [ { "type": "video", "name": "Vidéo (image animée)", "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image animée (GIF ou WebP)" },
+    { "type": "text", "id": "asset", "label": "Fichier du thème (si aucune image)" },
+    { "type": "text", "id": "alt", "label": "Texte alternatif", "default": "Un chien joue avec le jouet interactif" }
+  ] } ],
+  "presets": [{ "name": "Tildane · Vidéos clients" }]
+}
+{% endschema %}

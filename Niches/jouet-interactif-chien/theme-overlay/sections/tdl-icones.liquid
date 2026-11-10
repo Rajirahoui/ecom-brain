@@ -1,0 +1,17 @@
+<div class="tdl-icones tdl-scope">
+  <div class="tdl-icones__grid" style="--cols: {{ section.blocks.size | at_least: 1 }}">
+    {%- for block in section.blocks -%}
+      <div class="tdl-icones__item" {{ block.shopify_attributes }}>
+        {% render 'tdl-icone', nom: 'coche' %}
+        <p>{{ block.settings.texte }}</p>
+      </div>
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Icônes",
+  "blocks": [ { "type": "item", "name": "Élément", "settings": [ { "type": "text", "id": "texte", "label": "Texte" } ] } ],
+  "presets": [{ "name": "Tildane · Icônes" }]
+}
+{% endschema %}

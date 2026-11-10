@@ -1,0 +1,60 @@
+<section class="tf-reviews tdl-scope">
+  <div class="tf-reviews-header">
+    <span class="tf-reviews-label">{{ section.settings.label }}</span>
+    <h2 class="tf-reviews-title">{{ section.settings.titre }} <em>{{ section.settings.titre_couleur }}</em></h2>
+    <div class="tf-reviews-meta">
+      <div class="tf-reviews-stars">{%- for i in (1..5) -%}<span class="tf-reviews-star"></span>{%- endfor -%}</div>
+      <span class="tf-reviews-rating">{{ section.settings.note }}</span>
+      <div class="tf-reviews-divider"></div>
+      <span class="tf-reviews-count">{{ section.settings.note_texte }}</span>
+    </div>
+  </div>
+  <div class="tf-reviews-grid">
+    {%- for block in section.blocks -%}
+      <div class="tf-review-card" {{ block.shopify_attributes }}>
+        <div class="tf-review-stars">{%- for i in (1..5) -%}<span class="tf-review-star"></span>{%- endfor -%}</div>
+        <p class="tf-review-headline">{{ block.settings.titre }}</p>
+        <p class="tf-review-body">{{ block.settings.texte }}</p>
+        <div class="tf-review-footer">
+          <div class="tf-review-avatar">{{ block.settings.initiales }}</div>
+          <div>
+            <p class="tf-review-author">{{ block.settings.auteur }}</p>
+            <p class="tf-review-breed">{{ block.settings.race }}</p>
+            <p class="tf-review-ordered">{{ block.settings.commande }}</p>
+          </div>
+          <span class="tf-review-verified">✓ Vérifié</span>
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+  <div class="tf-reviews-cta">
+    <p class="tf-reviews-cta-text">{{ section.settings.cta_texte }}</p>
+    <a href="{{ section.settings.lien | default: routes.all_products_collection_url }}" class="tf-reviews-btn">{{ section.settings.bouton }}</a>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Avis (accueil)",
+  "settings": [
+    { "type": "text", "id": "label", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre (noir)" },
+    { "type": "text", "id": "titre_couleur", "label": "Titre (corail)" },
+    { "type": "text", "id": "note", "label": "Note" },
+    { "type": "text", "id": "note_texte", "label": "Texte de la note" },
+    { "type": "inline_richtext", "id": "cta_texte", "label": "Phrase du bas" },
+    { "type": "text", "id": "bouton", "label": "Bouton" },
+    { "type": "url", "id": "lien", "label": "Lien du bouton" }
+  ],
+  "blocks": [
+    { "type": "avis", "name": "Avis", "settings": [
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "textarea", "id": "texte", "label": "Texte" },
+      { "type": "text", "id": "initiales", "label": "Initiales" },
+      { "type": "text", "id": "auteur", "label": "Auteur" },
+      { "type": "text", "id": "race", "label": "Chien" },
+      { "type": "text", "id": "commande", "label": "Commande" }
+    ]}
+  ],
+  "presets": [{ "name": "Tildane · Avis (accueil)" }]
+}
+{% endschema %}

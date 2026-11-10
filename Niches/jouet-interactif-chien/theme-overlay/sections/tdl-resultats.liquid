@@ -1,0 +1,35 @@
+<section class="tdl-res tdl-scope">
+  <div class="tdl-res__grid">
+    <h2 class="tdl-res__titre">{{ section.settings.titre }}</h2>
+    <div>
+      {%- for block in section.blocks -%}
+        {%- assign pct = block.settings.pourcentage -%}
+        <div class="tdl-res__ligne" {{ block.shopify_attributes }}>
+          <div class="tdl-res__cercle">
+            <svg viewBox="0 0 72 72"><circle cx="36" cy="36" r="31" fill="none" stroke="#f9d6d4" stroke-width="5"/><circle cx="36" cy="36" r="31" fill="none" stroke="#EF5C57" stroke-width="5" stroke-linecap="round" stroke-dasharray="{{ 194.8 | times: pct | divided_by: 100.0 }} 194.8"/></svg>
+            <b>{{ pct }} %</b>
+          </div>
+          <p>{{ block.settings.texte }}</p>
+        </div>
+      {%- endfor -%}
+      <p class="tdl-res__note">{{ section.settings.note }}</p>
+      <a class="tdl-res__cta" href="{{ section.settings.lien | default: '#tdl-achat' }}">{{ section.settings.bouton }}</a>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Résultats",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "text", "id": "note", "label": "Note sous la liste" },
+    { "type": "text", "id": "bouton", "label": "Bouton" },
+    { "type": "text", "id": "lien", "label": "Lien du bouton (par défaut : le bloc d'achat)" }
+  ],
+  "blocks": [ { "type": "ligne", "name": "Résultat", "settings": [
+    { "type": "range", "id": "pourcentage", "label": "Pourcentage", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 98 },
+    { "type": "text", "id": "texte", "label": "Texte" }
+  ] } ],
+  "presets": [{ "name": "Tildane · Résultats" }]
+}
+{% endschema %}

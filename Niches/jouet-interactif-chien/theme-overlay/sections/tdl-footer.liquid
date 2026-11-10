@@ -1,0 +1,43 @@
+<footer class="tdl-footer tdl-scope">
+  <svg class="tdl-footer__vague" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 300 0, 520 0, 760 14 S 1200 30, 1440 6 V70 H0 Z" fill="#bdbdbd"/><path d="M0 30 C 320 10, 560 8, 800 22 S 1220 38, 1440 14 V70 H0 Z" fill="#2C2C2C"/></svg>
+  <div class="tdl-footer__grid">
+    <div class="tdl-footer__mission">
+      <strong>{{ section.settings.mission }}</strong>
+      <p>{{ section.settings.texte }}</p>
+      {%- if section.settings.email != blank -%}<a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a>{%- endif -%}
+    </div>
+    <div class="tdl-footer__menu">
+      <h3>{{ section.settings.titre_menu }}</h3>
+      <ul>
+        {%- for link in linklists[section.settings.menu].links -%}
+          <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  </div>
+  <div class="tdl-footer__social">
+    {%- if section.settings.facebook != blank -%}<a href="{{ section.settings.facebook }}" aria-label="Facebook">{% render 'tdl-icone', nom: 'facebook' %}</a>{%- endif -%}
+    {%- if section.settings.instagram != blank -%}<a href="{{ section.settings.instagram }}" aria-label="Instagram">{% render 'tdl-icone', nom: 'instagram' %}</a>{%- endif -%}
+  </div>
+  <div class="tdl-footer__bas">
+    <div class="tdl-footer__paiements">
+      {%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag }}{%- endfor -%}
+    </div>
+    <p class="tdl-footer__copy">© {{ 'now' | date: '%Y' }}, {{ shop.name }} | Tous droits réservés.</p>
+  </div>
+</footer>
+{% schema %}
+{
+  "name": "Tildane · Pied de page",
+  "settings": [
+    { "type": "text", "id": "mission", "label": "Phrase en gras" },
+    { "type": "textarea", "id": "texte", "label": "Texte" },
+    { "type": "text", "id": "email", "label": "Adresse e-mail" },
+    { "type": "text", "id": "titre_menu", "label": "Titre du menu", "default": "Service client" },
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" },
+    { "type": "url", "id": "facebook", "label": "Facebook" },
+    { "type": "url", "id": "instagram", "label": "Instagram" }
+  ],
+  "presets": [{ "name": "Tildane · Pied de page" }]
+}
+{% endschema %}

@@ -1,0 +1,23 @@
+<div class="tdl-avis tdl-scope">
+  <div class="tdl-avis__grid">
+    {%- for block in section.blocks -%}
+      <div class="tdl-avis__carte" {{ block.shopify_attributes }}>
+        <span class="tdl-tp tdl-tp--sm">{%- for i in (1..5) -%}<span></span>{%- endfor -%}</span>
+        <h3>{{ block.settings.titre }}</h3>
+        <p>{{ block.settings.texte }}</p>
+        <div class="tdl-avis__auteur">{{ block.settings.auteur }}</div>
+      </div>
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Cartes d'avis",
+  "blocks": [ { "type": "avis", "name": "Avis", "settings": [
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "textarea", "id": "texte", "label": "Texte" },
+    { "type": "text", "id": "auteur", "label": "Auteur" }
+  ] } ],
+  "presets": [{ "name": "Tildane · Cartes d'avis" }]
+}
+{% endschema %}

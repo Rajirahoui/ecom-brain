@@ -1,0 +1,24 @@
+<section class="tdl-it tdl-scope{% if section.settings.position == 'droite' %} tdl-it--droite{% endif %}">
+  <div class="tdl-wrap tdl-it__grid">
+    <div class="tdl-it__media">
+      {% render 'tdl-image', image: section.settings.image, asset: section.settings.asset, alt: section.settings.titre, largeur: 1400 %}
+    </div>
+    <div class="tdl-it__contenu">
+      <h2 class="tdl-it__titre">{{ section.settings.titre }}</h2>
+      <div class="tdl-it__texte">{{ section.settings.texte }}</div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Image et texte",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "asset", "label": "Fichier du thème (si aucune image)" },
+    { "type": "select", "id": "position", "label": "Image", "options": [ { "value": "gauche", "label": "À gauche" }, { "value": "droite", "label": "À droite" } ], "default": "gauche" },
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "richtext", "id": "texte", "label": "Texte" }
+  ],
+  "presets": [{ "name": "Tildane · Image et texte" }]
+}
+{% endschema %}

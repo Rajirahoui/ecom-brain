@@ -1,0 +1,17 @@
+<div class="tdl-sep" aria-hidden="true">
+  {%- case section.settings.style -%}
+    {%- when 'lentille' -%}
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path d="M0 38 C 360 6, 900 -2, 1440 38 L1440 62 C 900 108, 360 104, 0 70 Z" fill="#f4bdbb"/><path d="M0 44 C 400 14, 860 8, 1440 46 L1440 58 C 860 96, 400 98, 0 64 Z" fill="#EF5C57" opacity=".85"/></svg>
+    {%- when 'vague-haut' -%}
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path d="M0 110 V30 C 300 70, 700 0, 1100 30 S 1440 40, 1440 40 V110 Z" fill="#f4bdbb"/><path d="M0 110 V48 C 320 82, 760 14, 1120 46 S 1440 56, 1440 56 V110 Z" fill="#EF5C57" opacity=".85"/></svg>
+  {%- endcase -%}
+</div>
+{% schema %}
+{
+  "name": "Tildane · Séparateur",
+  "settings": [
+    { "type": "select", "id": "style", "label": "Forme", "options": [ { "value": "lentille", "label": "Lentille corail" }, { "value": "vague-haut", "label": "Vague corail" } ], "default": "lentille" }
+  ],
+  "presets": [{ "name": "Tildane · Séparateur" }]
+}
+{% endschema %}

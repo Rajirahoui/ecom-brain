@@ -1,0 +1,33 @@
+<section class="tf-hero tdl-scope" style="background: linear-gradient(to bottom, #fce8d8 0%, #fdf0e8 35%, #fef7f3 65%, #ffffff 100%);">
+  {% render 'tdl-hero-fond' %}
+  <div class="tf-inner">
+    <h2 class="tf-headline">{{ section.settings.titre }} <em>{{ section.settings.titre_couleur }}</em></h2>
+    <p class="tf-sub">{{ section.settings.sous_titre }}</p>
+    <div class="tf-btns">
+      {%- for block in section.blocks -%}
+        <a href="{{ block.settings.lien | default: '#' }}" class="tf-btn" {{ block.shopify_attributes }}>
+          <span class="tf-btn-label">{{ block.settings.petit }}</span>
+          <span class="tf-btn-name">{{ block.settings.nom }}</span>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Accroche",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre (noir)", "default": "Pour un chien plus heureux" },
+    { "type": "text", "id": "titre_couleur", "label": "Titre (corail)", "default": "et en pleine forme." },
+    { "type": "text", "id": "sous_titre", "label": "Sous-titre" }
+  ],
+  "blocks": [
+    { "type": "bouton", "name": "Bouton", "settings": [
+      { "type": "text", "id": "petit", "label": "Petit texte" },
+      { "type": "text", "id": "nom", "label": "Texte principal" },
+      { "type": "url", "id": "lien", "label": "Lien" }
+    ]}
+  ],
+  "presets": [{ "name": "Tildane · Accroche" }]
+}
+{% endschema %}

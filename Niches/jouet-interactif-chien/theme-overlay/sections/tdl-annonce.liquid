@@ -1,0 +1,14 @@
+<div class="tdl-annonce">
+  {%- if section.settings.lien != blank -%}<a href="{{ section.settings.lien }}">{{ section.settings.texte }}</a>{%- else -%}{{ section.settings.texte }}{%- endif -%}
+</div>
+{% schema %}
+{
+  "name": "Tildane · Annonce",
+  "class": "tdl-annonce-section",
+  "settings": [
+    { "type": "text", "id": "texte", "label": "Texte", "default": "VENTE FLASH - 50 % DE RÉDUCTION AUJOURD'HUI" },
+    { "type": "url", "id": "lien", "label": "Lien" }
+  ],
+  "presets": [{ "name": "Tildane · Annonce" }]
+}
+{% endschema %}

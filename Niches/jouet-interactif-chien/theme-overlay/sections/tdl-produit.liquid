@@ -1,0 +1,162 @@
+{%- liquid
+  assign p = product
+  assign choisie = p.selected_or_first_available_variant
+  if section.settings.offre_par_defaut == 'derniere' and p.variants.size > 1
+    unless p.selected_variant
+      assign choisie = p.variants.last
+    endunless
+  endif
+  assign images = p.media | where: 'media_type', 'image'
+-%}
+<section class="tdl-pdp tdl-scope" id="tdl-achat" data-tdl-pdp>
+  <div class="tdl-pdp__wrap">
+    <div class="tdl-pdp__gallery">
+      <div class="tdl-pdp__main" data-tdl-main>
+        {%- if images.size > 0 -%}
+          {%- for m in images -%}
+            <div class="tdl-pdp__slide" id="tdl-slide-{{ forloop.index0 }}">
+              {{ m | image_url: width: 1500 | image_tag: alt: m.alt | default: p.title, loading: 'eager', sizes: '(max-width: 989px) 100vw, 55vw' }}
+            </div>
+          {%- endfor -%}
+        {%- else -%}
+          {%- assign fichiers = section.settings.assets_galerie | split: ',' -%}
+          {%- for f in fichiers -%}
+            <div class="tdl-pdp__slide" id="tdl-slide-{{ forloop.index0 }}"><img src="{{ f | strip | asset_url }}" alt="{{ p.title | escape }}"></div>
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+      <div class="tdl-pdp__thumbs" role="tablist">
+        {%- if images.size > 0 -%}
+          {%- for m in images -%}
+            <button type="button" class="tdl-pdp__thumb" data-tdl-thumb="{{ forloop.index0 }}" {% if forloop.first %}aria-current="true"{% endif %} aria-label="Image {{ forloop.index }}">
+              {{ m | image_url: width: 300 | image_tag: alt: '' , loading: 'lazy' }}
+            </button>
+          {%- endfor -%}
+        {%- else -%}
+          {%- for f in fichiers -%}
+            <button type="button" class="tdl-pdp__thumb" data-tdl-thumb="{{ forloop.index0 }}" {% if forloop.first %}aria-current="true"{% endif %} aria-label="Image {{ forloop.index }}"><img src="{{ f | strip | asset_url }}" alt=""></button>
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="tdl-pdp__info">
+      {%- if section.settings.badge != blank -%}<p class="tdl-pdp__badge"><span class="tdl-dot"></span>{{ section.settings.badge }}</p>{%- endif -%}
+      <h1 class="tdl-pdp__title">{{ p.title }}</h1>
+      {%- if section.settings.sous_titre != blank -%}<p class="tdl-pdp__subtitle">{{ section.settings.sous_titre }}</p>{%- endif -%}
+      {%- if section.settings.note_texte != blank -%}
+        <div class="tdl-pdp__rating">
+          <span class="tdl-stars-green">{%- for i in (1..5) -%}{% render 'tdl-icone', nom: 'etoile' %}{%- endfor -%}</span>
+          <span>{{ section.settings.note_texte }}</span>
+        </div>
+      {%- endif -%}
+      <ul class="tdl-pdp__benefits">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'avantage' -%}
+            <li {{ block.shopify_attributes }}>{% render 'tdl-icone', nom: block.settings.icone %}<span>{{ block.settings.texte }}</span></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+      {%- if section.settings.separateur != blank -%}<p class="tdl-pdp__sep">{{ section.settings.separateur }}</p>{%- endif -%}
+
+      {%- form 'product', p, class: 'tdl-pdp__form', data-tdl-form: '' -%}
+        <input type="hidden" name="id" value="{{ choisie.id }}" data-tdl-id>
+        <div class="tdl-offers">
+          {%- for v in p.variants -%}
+            {%- liquid
+              assign badge = ''
+              if forloop.index == 1
+                assign badge = section.settings.badge_offre_1
+              elsif forloop.index == 2
+                assign badge = section.settings.badge_offre_2
+              elsif forloop.index == 3
+                assign badge = section.settings.badge_offre_3
+              endif
+            -%}
+            <label class="tdl-offer">
+              <input type="radio" name="tdl-offre" value="{{ v.id }}" {% if v.id == choisie.id %}checked{% endif %} {% unless v.available %}disabled{% endunless %}>
+              <span class="tdl-offer__radio"></span>
+              <span class="tdl-offer__txt">
+                <span class="tdl-offer__nom">{{ v.title }}</span>
+                <span class="tdl-offer__sous">{{ section.settings.sous_texte_offre }}</span>
+              </span>
+              <span class="tdl-offer__prix">
+                <b>{{ v.price | money_without_trailing_zeros }}</b>
+                {%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money_without_trailing_zeros }}</s>{%- endif -%}
+              </span>
+              {%- if badge != blank -%}<span class="tdl-offer__badge">{{ badge }}</span>{%- endif -%}
+            </label>
+          {%- endfor -%}
+        </div>
+        <button type="submit" class="tdl-pdp__atc" {% unless p.available %}disabled{% endunless %}>
+          {%- if p.available -%}{{ section.settings.bouton }}{%- else -%}Épuisé{%- endif -%}
+        </button>
+      {%- endform -%}
+
+      {%- if section.settings.stock_texte != blank or section.settings.regardent_texte != blank -%}
+        <p class="tdl-pdp__stock"><span class="tdl-dot tdl-dot--rouge"></span><span>{{ section.settings.regardent_texte }} | <em>{{ section.settings.stock_texte }}</em></span></p>
+      {%- endif -%}
+      {%- if section.settings.livraison_texte != blank -%}
+        <p class="tdl-pdp__livraison">{% render 'tdl-icone', nom: 'camion' %}<span>{{ section.settings.livraison_texte }} <b data-tdl-date data-jours="{{ section.settings.livraison_jours }}"></b></span></p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.currentScript.previousElementSibling;
+    if (!root) return;
+    var idInput = root.querySelector('[data-tdl-id]');
+    root.querySelectorAll('input[name="tdl-offre"]').forEach(function (r) {
+      r.addEventListener('change', function () { if (r.checked) idInput.value = r.value; });
+    });
+    var main = root.querySelector('[data-tdl-main]');
+    var thumbs = root.querySelectorAll('[data-tdl-thumb]');
+    thumbs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        var i = +t.dataset.tdlThumb;
+        main.scrollTo({ left: main.clientWidth * i, behavior: 'smooth' });
+      });
+    });
+    main.addEventListener('scroll', function () {
+      var i = Math.round(main.scrollLeft / main.clientWidth);
+      thumbs.forEach(function (t, k) { t.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+    }, { passive: true });
+    var d = root.querySelector('[data-tdl-date]');
+    if (d) {
+      var x = new Date(); x.setDate(x.getDate() + (+d.dataset.jours || 3));
+      var s = x.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+      d.textContent = s.charAt(0).toUpperCase() + s.slice(1);
+    }
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Tildane · Produit",
+  "settings": [
+    { "type": "text", "id": "badge", "label": "Pastille au-dessus du titre" },
+    { "type": "text", "id": "sous_titre", "label": "Sous-titre" },
+    { "type": "text", "id": "note_texte", "label": "Texte à côté des étoiles" },
+    { "type": "text", "id": "separateur", "label": "Ligne au-dessus des offres" },
+    { "type": "text", "id": "sous_texte_offre", "label": "Sous-texte des offres" },
+    { "type": "text", "id": "badge_offre_1", "label": "Badge offre 1" },
+    { "type": "text", "id": "badge_offre_2", "label": "Badge offre 2" },
+    { "type": "text", "id": "badge_offre_3", "label": "Badge offre 3" },
+    { "type": "select", "id": "offre_par_defaut", "label": "Offre cochée par défaut", "options": [ { "value": "premiere", "label": "La première" }, { "value": "derniere", "label": "La dernière" } ], "default": "derniere" },
+    { "type": "text", "id": "bouton", "label": "Bouton", "default": "Ajouter au panier" },
+    { "type": "text", "id": "regardent_texte", "label": "Texte « regardent »" },
+    { "type": "text", "id": "stock_texte", "label": "Texte de stock" },
+    { "type": "text", "id": "livraison_texte", "label": "Texte de livraison" },
+    { "type": "number", "id": "livraison_jours", "label": "Jours avant la date affichée", "default": 3 },
+    { "type": "text", "id": "assets_galerie", "label": "Galerie de secours (fichiers du thème, séparés par des virgules)" }
+  ],
+  "blocks": [
+    { "type": "avantage", "name": "Avantage", "settings": [
+      { "type": "select", "id": "icone", "label": "Icône", "options": [ { "value": "coeur", "label": "Cœur" }, { "value": "bouclier", "label": "Bouclier" } ], "default": "coeur" },
+      { "type": "text", "id": "texte", "label": "Texte" }
+    ]}
+  ]
+}
+{% endschema %}

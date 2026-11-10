@@ -1,0 +1,11 @@
+{%- comment -%} Icônes des sections tdl-*. Usage : {% render 'tdl-icone', nom: 'coeur' %} {%- endcomment -%}
+{%- case nom -%}
+  {%- when 'coeur' -%}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+  {%- when 'bouclier' -%}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+  {%- when 'coche' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>
+  {%- when 'camion' -%}<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h17v14H2zM19 13h6l4 5v4h-10z"/><circle cx="8" cy="24" r="2.5" fill="#fff"/><circle cx="24" cy="24" r="2.5" fill="#fff"/></svg>
+  {%- when 'etoile' -%}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+  {%- when 'chevron' -%}<svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+  {%- when 'facebook' -%}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 2H2v20h10.65v-7.74H10v-3.03h2.65V9c0-2.6 1.6-4.02 3.92-4.02 1.11 0 2.07.08 2.35.12v2.72h-1.61c-1.27 0-1.51.6-1.51 1.48v1.93h3.02l-.39 3.03h-2.63V22H22z"/></svg>
+  {%- when 'instagram' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+{%- endcase -%}

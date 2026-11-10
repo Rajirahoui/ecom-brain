@@ -1,0 +1,13 @@
+{%- comment -%} Graisses de Poppins utilisées par les sections tdl-*, servies par le CDN Shopify (pas Google Fonts). {%- endcomment -%}
+{%- assign base = settings.type_body_font -%}
+{%- if base.family == 'Poppins' -%}
+<style>
+  {%- for g in '500,600,700,800' | split: ',' -%}
+    {%- assign f = base | font_modify: 'weight', g -%}
+    {%- if f -%}{{ f | font_face: font_display: 'swap' }}{%- endif -%}
+    {%- assign fi = f | font_modify: 'style', 'italic' -%}
+    {%- if fi -%}{{ fi | font_face: font_display: 'swap' }}{%- endif -%}
+  {%- endfor -%}
+</style>
+{%- endif -%}
+{{ 'tdl.css' | asset_url | stylesheet_tag }}

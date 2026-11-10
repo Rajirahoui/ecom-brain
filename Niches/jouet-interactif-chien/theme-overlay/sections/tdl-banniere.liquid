@@ -1,0 +1,23 @@
+<div class="tdl-banniere">
+  <picture>
+    {%- if section.settings.image_mobile != blank -%}
+      <source media="(max-width: 749px)" srcset="{{ section.settings.image_mobile | image_url: width: 1500 }}">
+    {%- elsif section.settings.asset_mobile != blank -%}
+      <source media="(max-width: 749px)" srcset="{{ section.settings.asset_mobile | asset_url }}">
+    {%- endif -%}
+    {% render 'tdl-image', image: section.settings.image, asset: section.settings.asset, alt: section.settings.alt, largeur: 2560, eager: true %}
+  </picture>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Bannière image",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image ordinateur" },
+    { "type": "text", "id": "asset", "label": "Fichier du thème (si aucune image)", "default": "tdl-banniere-accueil.jpg" },
+    { "type": "image_picker", "id": "image_mobile", "label": "Image mobile" },
+    { "type": "text", "id": "asset_mobile", "label": "Fichier du thème mobile", "default": "tdl-banniere-accueil-mobile.jpg" },
+    { "type": "text", "id": "alt", "label": "Texte alternatif", "default": "Des chiens heureux, clients Tildane" }
+  ],
+  "presets": [{ "name": "Tildane · Bannière image" }]
+}
+{% endschema %}

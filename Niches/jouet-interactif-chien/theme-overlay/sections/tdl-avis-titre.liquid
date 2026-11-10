@@ -1,0 +1,17 @@
+<div class="tdl-avis-titre tdl-scope">
+  <h2>{{ section.settings.titre }}</h2>
+  <div class="tdl-avis-titre__note"><span class="tdl-tp">{%- for i in (1..5) -%}<span></span>{%- endfor -%}</span><b>{{ section.settings.note }}</b><span>{{ section.settings.nombre }}</span></div>
+  {%- if section.settings.texte != blank -%}<p>{{ section.settings.texte }}</p>{%- endif -%}
+</div>
+{% schema %}
+{
+  "name": "Tildane · Titre d'avis",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "text", "id": "note", "label": "Note" },
+    { "type": "text", "id": "nombre", "label": "Nombre d'avis" },
+    { "type": "text", "id": "texte", "label": "Phrase" }
+  ],
+  "presets": [{ "name": "Tildane · Titre d'avis" }]
+}
+{% endschema %}
